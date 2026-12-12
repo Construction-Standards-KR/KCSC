@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 35 10",
+  "latest_key": "2024-08-22-5383",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4e8ae40e82bdca5aefdafef308d80b4d9c7663bf8f4feb0dfe50a7b97c40ce9a",
+      "api_updated_at": "2024-08-28T14:02:00",
+      "code": "KDS 32 35 10",
+      "derived_sha256": {
+        "catalogue": "f20f0aafb896b7261cffe25a757b7690219fee7a45bf04a6d2fe84681efb88ee",
+        "keywords": "4acf9e99f9d71bc7fcecd5ba691bdf492378e45c66f96b25dba0efaa20403993",
+        "references": "745a06209e0b31c17cae8353b411006c7f569385f1744f89bfaf1d04995e75d7"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5383",
+      "latest_markdown_sha256": "244b86f804d949b49ca63f85afeae89725736f146aa44cbf289e31fbcefbfd28",
+      "markdown_sha256": "244b86f804d949b49ca63f85afeae89725736f146aa44cbf289e31fbcefbfd28",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "감시제어설비 (전기분야)",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 160,
+      "source_id": 5383,
+      "source_sha256": "5c8c7b4ccd14a3d280dc39af164a952c8e1e8bf302f9a8fe130bb846eebdd7ae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2035%2010:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

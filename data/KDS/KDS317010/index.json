@@ -1,0 +1,43 @@
+{
+  "code": "KDS 31 70 10",
+  "latest_key": "2026-02-23-5918",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "de0978e649d4054ce55426f026d694741742c7169f98ff117452ae72a3b8bdbb",
+      "api_updated_at": "2026-02-24T14:58:30.933484",
+      "code": "KDS 31 70 10",
+      "derived_sha256": {
+        "catalogue": "6240a195709289c8526fddcd1ff8f0b90005701b66072b7db41d590dd59f7d85",
+        "keywords": "e2c80a6db39ce58815581e5ddb6498dc8c8110754d21579ad69e26ed5fde7aae",
+        "references": "9413f622bc2199dc90eac6b379d1f9a9ca655d5c108d90844b87fad642087f53"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5918",
+      "latest_markdown_sha256": "77f5a9b26aa10fe1ea6032b7b9efe592c44e73ef5fcfb93d00c79067ea5848bf",
+      "markdown_sha256": "918cdd78dbe52602dd99147791f1e5dc86466238de79eb60b0d48ed761204311",
+      "media": [
+        "1a519c724ad0c4adca0b1ae5a6a300e44e8a6fec06216c41866842c03e0cacbb.png",
+        "381bbe2523bd00e70376cdc808809ffa8d85d73021f88ba621a1f74a2d698859.gif",
+        "6516c46b1a20e73bceff453ebe1652a23fc2dbfd86f7256f088dbafa26bc65c3.gif",
+        "a15ee3e11802346b771ba228eac0e06a07ef895e0ef083a8e3671eae0068014b.gif",
+        "a2237813f1871094fd97691c0fda65f000b630ca436412217533aba9aa9eddb6.gif",
+        "b9a7096d86977c7f2fb9353f4324a9aecdeff9cc9f47714b4e36220712633fa6.gif",
+        "bcac1dced64ad8661da602977c645789bd07b4f59c18436034a4a0e6ad44feb0.gif",
+        "d8d0fac4b4e7d237c22555f5baba28ee10fe34026872901f953c3335b51e12bc.gif",
+        "e03ec27edab2e468b98e5c9877bdbd18908aed8d014905285dfd0d1b7796735d.gif",
+        "ede60121b1905f0d5a60847a77e911129265babbf5325fd93dc36617318cd95e.gif",
+        "f7d0ca1c745ddce73c28863839d368f6774c47c432648f530842356ef3893d38.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "방음설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 37,
+      "source_id": 5918,
+      "source_sha256": "60e8536dddcb6f0a3adf5e6a2d54e25908c01c2234297151bd15528ea826d0a0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2070%2010:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

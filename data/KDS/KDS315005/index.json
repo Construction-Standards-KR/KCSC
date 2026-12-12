@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 50 05",
+  "latest_key": "2026-02-23-5916",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "496882f04bb40aa97bf7a70a8a498404d66eaa803a153eef142dd1a9a0c7f646",
+      "api_updated_at": "2026-02-24T14:35:02.213114",
+      "code": "KDS 31 50 05",
+      "derived_sha256": {
+        "catalogue": "d532304cda651c83f9af659af9bfb1ab985d2567f2ecaaaa5106bbc7b062f8d6",
+        "keywords": "29f5edfbdfd8e2ad9a67c2d8fe2f3a6b5b99c05d60fb5a0aee4a7cbe80771edf",
+        "references": "fa2af46a42b352d13efe76b30dd6a1e0bcbdf2024699ce60ae521d8bb0207f0d"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5916",
+      "latest_markdown_sha256": "63d106548883dcc50b183361e3bec38b50a3913a4300a88acf41a4605cd70f34",
+      "markdown_sha256": "63d106548883dcc50b183361e3bec38b50a3913a4300a88acf41a4605cd70f34",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가스설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 44,
+      "source_id": 5916,
+      "source_sha256": "a62e183030e44c2de560abf76e6e13008c83fc430698a31bc0adc5d22ab97847",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2050%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

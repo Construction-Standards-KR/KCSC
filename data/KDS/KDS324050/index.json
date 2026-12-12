@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 40 50",
+  "latest_key": "2024-08-22-5391",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a33fb255dab6b8679575e43fae1da66fbb942368da006a640db2e54ed35cccbf",
+      "api_updated_at": "2024-08-28T14:06:00",
+      "code": "KDS 32 40 50",
+      "derived_sha256": {
+        "catalogue": "1512df1f11d426d63c6b191d87fb064364603ab40b54b91810a9780d62451879",
+        "keywords": "d8ec5c4ad12827122d7aadaf3e033b5d5c68a6162d3791ead3a9d54e127b085a",
+        "references": "4386f599e2f79becf0d6dc6101407933b89b11f0faf6ced29042035741f1d4a7"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5391",
+      "latest_markdown_sha256": "05e2f4564bb2f7fdff7630e01d4fe99290e5052e5b6a4b1285a151aa8dbeb09d",
+      "markdown_sha256": "05e2f4564bb2f7fdff7630e01d4fe99290e5052e5b6a4b1285a151aa8dbeb09d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "항공장애표시등설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 14,
+      "source_id": 5391,
+      "source_sha256": "4c423c5393fe9ae8cd3d36a1d76dab84a25e6293acf65691799e16a468871e47",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2040%2050:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

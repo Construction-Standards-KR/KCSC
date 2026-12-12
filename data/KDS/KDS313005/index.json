@@ -1,0 +1,33 @@
+{
+  "code": "KDS 31 30 05",
+  "latest_key": "2026-02-23-5900",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c59ae57d14853a4a502453e2bf17fbfbeccd35541b0bf0f52490a29dbb9c74ea",
+      "api_updated_at": "2026-02-24T13:56:04.721055",
+      "code": "KDS 31 30 05",
+      "derived_sha256": {
+        "catalogue": "42b8ed5b16622e507b43ee1aaed5291b349563b08c70d525ea22b7d7b52b4fd8",
+        "keywords": "aeb290eb1e1809bb3f777042a76ff71655b814cf42c89dd01763257b945e986a",
+        "references": "f45e2769a3f99b5c466e865926f95cdccec866d0396f65a8f5a2a027dba5558d"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5900",
+      "latest_markdown_sha256": "d279f8ebe03570926873fc16f7970f7a4360f8dd63af3de114cd29e29328e78a",
+      "markdown_sha256": "e8a84de0265e0975d129f8a482ac87417d7e0c856b2a92f09d0af3b9de86ca3e",
+      "media": [
+        "720381fd70b24dc1151c935c32cf3fd54f8177acac43e111b43103971334c109.png"
+      ],
+      "media_occurrences": 1,
+      "name": "위생설비 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 39,
+      "source_id": 5900,
+      "source_sha256": "81494bd3a599d37c58eb82e0f770ac91fc156169b979c24d51384a2f8e9d0a4c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 35 30",
+  "latest_key": "2024-08-22-5385",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "32ad885b415b69327cbd36fd5220406e71dc75c4f674c75ad3f0c821140a0e86",
+      "api_updated_at": "2024-08-28T14:02:00",
+      "code": "KDS 32 35 30",
+      "derived_sha256": {
+        "catalogue": "1998893c2e13d4e45dd6f3edbec60bce24dde63336c9617969186f4bca2c3274",
+        "keywords": "42c7c9a13918ddb62b6e3d2ba52c36a7f43f38936577846e7903db88516e0e68",
+        "references": "5626a637f0697765520d1d83c88d9b2d567aa360ad0537dd70733aa66bf4e15f"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5385",
+      "latest_markdown_sha256": "182bf8d4e4e5872d53ab9e6bc28d0b230476acb80088304a7869ec3e434d558f",
+      "markdown_sha256": "182bf8d4e4e5872d53ab9e6bc28d0b230476acb80088304a7869ec3e434d558f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "정보설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 154,
+      "source_id": 5385,
+      "source_sha256": "181535bd8b83254113bbe2926c69a66eabf25a28591c573e89f75229f900c386",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2035%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

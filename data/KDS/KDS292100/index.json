@@ -1,0 +1,31 @@
+{
+  "code": "KDS 29 21 00",
+  "latest_key": "2021-05-12-4205",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0ab0c590e8141f67c9fd8068219fa6907e767813a4620681b762b5993fd7b9af",
+      "api_updated_at": "2021-05-13T13:15:00",
+      "code": "KDS 29 21 00",
+      "derived_sha256": {
+        "catalogue": "91f9e107f44a9587cc68a73b7a3c20c9c25d2a635313ebac1e1628221aeaa73c",
+        "keywords": "2ccc9d0d8fc90b1f966748caa2f07a0ab0eaea0932e6da198d31c895fd5cd075",
+        "references": "38bf3cc91dca7afad2c91ceae97393f325c52476e7851bdf834e3d28d58d0602"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4205",
+      "latest_markdown_sha256": "f847b0ccdf9ad4049f8cba1dcf423f57debd0f491132537d099a58bafe1c45a7",
+      "markdown_sha256": "f847b0ccdf9ad4049f8cba1dcf423f57debd0f491132537d099a58bafe1c45a7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 가설구조물 설계",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 32,
+      "source_id": 4205,
+      "source_sha256": "98bf0e09fc1a0d1925c720a1e4e2974257236792d0becfbf843aab8552d555c8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2029%2021%2000:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

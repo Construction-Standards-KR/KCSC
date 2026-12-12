@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 35 10",
+  "latest_key": "2026-02-23-5908",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "00371a0bd7db6446de822557b4d47654f52c16c503a99ff68dc63922d9651e3a",
+      "api_updated_at": "2026-02-24T14:08:41.509519",
+      "code": "KDS 31 35 10",
+      "derived_sha256": {
+        "catalogue": "4747397cbd3e16a9f22133d9403533aa83f6ab4db3438061071c26b1f84e24fc",
+        "keywords": "975d30732a846658d25c75df1ccefaff22e60d987a0c02bc75e60b5cafca2a64",
+        "references": "c58427ce972d5c2de1e05a1b6ed7a66a4eb31d76ff6c934e0fa5a3e1fa6a0796"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5908",
+      "latest_markdown_sha256": "e03a979f8667520d3f2028a3183f301dd56d7b6f110e8f746e9516b99346807a",
+      "markdown_sha256": "e03a979f8667520d3f2028a3183f301dd56d7b6f110e8f746e9516b99346807a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "중앙관제설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 75,
+      "source_id": 5908,
+      "source_sha256": "4f46890437d776241b5a26a9fa3ef5e0e8bb0c54beaa52a83ba4ad44fbb1de54",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2035%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

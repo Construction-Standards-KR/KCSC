@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS323510",
+    "key": "2024-08-22-5383",
+    "revision_date": "2024-08-22",
+    "source_id": 5383
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "232.84",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS323510_040402_02_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "232",
+          "84"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

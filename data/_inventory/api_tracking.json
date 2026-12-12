@@ -27947,6 +27947,531 @@
       ],
       "status": "archived"
     },
+    "KDS276000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5226
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 31
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:34:00",
+        "api_version": "2023",
+        "code": "KDS 27 60 00",
+        "name": "터널 환기, 조명, 방재시설",
+        "source_id": 5226
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 31
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS290000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:45:00",
+        "api_version": "2021",
+        "code": "KDS 29 00 00",
+        "name": "공동구 설계기준",
+        "source_id": 4239
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS291000": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4202
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 2455
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 241
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:13:00",
+        "api_version": "2021",
+        "code": "KDS 29 10 00",
+        "name": "공동구 설계 일반",
+        "source_id": 4202
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 2455
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 241
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS291400": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4203
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:14:00",
+        "api_version": "2021",
+        "code": "KDS 29 14 00",
+        "name": "공동구 본체 설계",
+        "source_id": 4203
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS291700": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4204
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:14:00",
+        "api_version": "2021",
+        "code": "KDS 29 17 00",
+        "name": "공동구 내진 설계",
+        "source_id": 4204
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS292100": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4205
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:15:00",
+        "api_version": "2021",
+        "code": "KDS 29 21 00",
+        "name": "공동구 가설구조물 설계",
+        "source_id": 4205
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS293100": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4206
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:15:00",
+        "api_version": "2021",
+        "code": "KDS 29 31 00",
+        "name": "공동구 부대설비 설계",
+        "source_id": 4206
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS310000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:46:00",
+        "api_version": "2021",
+        "code": "KDS 31 00 00",
+        "name": "설비설계기준",
+        "source_id": 4179
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS311010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5892
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2498
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 715
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T10:58:22.693653",
+        "api_version": "2026",
+        "code": "KDS 31 10 10",
+        "name": "기계설비설계 일반",
+        "source_id": 5892
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2498
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 715
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS312505": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5893
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4043
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2502
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 719
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T10:59:50.456768",
+        "api_version": "2026",
+        "code": "KDS 31 25 05",
+        "name": "공기조화설비 일반",
+        "source_id": 5893
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4043
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2502
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 719
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS312506": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5894
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4044
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2503
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 720
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:01:29.096025",
+        "api_version": "2026",
+        "code": "KDS 31 25 06",
+        "name": "에너지절약 친환경",
+        "source_id": 5894
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4044
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2503
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 720
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS312510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5895
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4045
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2504
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 721
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:02:38.319071",
+        "api_version": "2026",
+        "code": "KDS 31 25 10",
+        "name": "열원기기",
+        "source_id": 5895
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4045
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2504
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 721
+        }
+      ],
+      "reason": "API sort 33: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS312515": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5896
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4046
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2505
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 722
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:03:38.929765",
+        "api_version": "2026",
+        "code": "KDS 31 25 15",
+        "name": "공기조화기기",
+        "source_id": 5896
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4046
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2505
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 722
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS312520": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5897
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4047
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2506
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 723
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:04:37.472519",
+        "api_version": "2026",
+        "code": "KDS 31 25 20",
+        "name": "환기설비 설계기준",
+        "source_id": 5897
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4047
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2506
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 723
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KDS312525": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5898
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4048
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2507
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 724
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:05:40.349755",
+        "api_version": "2026",
+        "code": "KDS 31 25 25",
+        "name": "배관설비",
+        "source_id": 5898
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4048
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2507
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 724
+        }
+      ],
+      "reason": "API sort 147: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS312530": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5899
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4049
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2508
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 725
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T11:06:20.040198",
+        "api_version": "2026",
+        "code": "KDS 31 25 30",
+        "name": "덕트설비",
+        "source_id": 5899
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4049
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2508
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 725
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313005": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5900
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4050
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2509
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 726
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T13:56:04.721055",
+        "api_version": "2026",
+        "code": "KDS 31 30 05",
+        "name": "위생설비 일반",
+        "source_id": 5900
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4050
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2509
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 726
+        }
+      ],
+      "status": "archived"
+    },
     "KDS313010": {
       "history": [
         {
@@ -27989,6 +28514,481 @@
       ],
       "status": "archived"
     },
+    "KDS313015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5902
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4052
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2511
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 728
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T13:58:31.282315",
+        "api_version": "2026",
+        "code": "KDS 31 30 15",
+        "name": "급수설비",
+        "source_id": 5902
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4052
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2511
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 728
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5903
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4053
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2512
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 729
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:03:17.588977",
+        "api_version": "2026",
+        "code": "KDS 31 30 20",
+        "name": "급탕설비",
+        "source_id": 5903
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4053
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2512
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 729
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313025": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5904
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4054
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2513
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 730
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:04:10.200853",
+        "api_version": "2026",
+        "code": "KDS 31 30 25",
+        "name": "배수통기설비",
+        "source_id": 5904
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4054
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2513
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 730
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KDS313030": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5905
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4055
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 32
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:05:27.448785",
+        "api_version": "2026",
+        "code": "KDS 31 30 30",
+        "name": "오수처리 물재이용설비",
+        "source_id": 5905
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4055
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 32
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313035": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5906
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4056
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2514
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 731
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:06:10.730983",
+        "api_version": "2026",
+        "code": "KDS 31 30 35",
+        "name": "우수설비",
+        "source_id": 5906
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4056
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2514
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 731
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313505": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5907
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4057
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2515
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 732
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:07:20.395706",
+        "api_version": "2026",
+        "code": "KDS 31 35 05",
+        "name": "자동제어설비 일반",
+        "source_id": 5907
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4057
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2515
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 732
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5908
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4058
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2516
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 733
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:08:41.509519",
+        "api_version": "2026",
+        "code": "KDS 31 35 10",
+        "name": "중앙관제설비",
+        "source_id": 5908
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4058
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2516
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 733
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313512": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5909
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4166
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:09:21.193455",
+        "api_version": "2026",
+        "code": "KDS 31 35 12",
+        "name": "건물에너지관리 시스템",
+        "source_id": 5909
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4166
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313515": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5910
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4059
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2517
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 734
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:10:03.971474",
+        "api_version": "2026",
+        "code": "KDS 31 35 15",
+        "name": "현장제어설비",
+        "source_id": 5910
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4059
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2517
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 734
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313520": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5911
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4060
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2518
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 735
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:10:42.602371",
+        "api_version": "2026",
+        "code": "KDS 31 35 20",
+        "name": "원격검침설비",
+        "source_id": 5911
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4060
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2518
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 735
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS314005": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5912
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4173
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:12:47.9842",
+        "api_version": "2026",
+        "code": "KDS 31 40 05",
+        "name": "냉동냉장설비 일반",
+        "source_id": 5912
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4173
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS314010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5913
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4174
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:14:44.824097",
+        "api_version": "2026",
+        "code": "KDS 31 40 10",
+        "name": "냉동냉장 부하계산",
+        "source_id": 5913
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4174
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS314015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5914
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4175
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:15:46.119423",
+        "api_version": "2026",
+        "code": "KDS 31 40 15",
+        "name": "냉동냉장설비",
+        "source_id": 5914
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4175
+        }
+      ],
+      "status": "archived"
+    },
     "KDS314020": {
       "history": [
         {
@@ -28011,6 +29011,1250 @@
         {
           "revision_date": "2021-02-19",
           "source_id": 4176
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS315005": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5916
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4061
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2519
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 736
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:35:02.213114",
+        "api_version": "2026",
+        "code": "KDS 31 50 05",
+        "name": "가스설비",
+        "source_id": 5916
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4061
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2519
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 736
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS316010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5917
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5417
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4171
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:35:57.317512",
+        "api_version": "2026",
+        "code": "KDS 31 60 10",
+        "name": "지열원열펌프설비",
+        "source_id": 5917
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5417
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4171
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS316025": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5925
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5418
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4172
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:13:34.696232",
+        "api_version": "2026",
+        "code": "KDS 31 60 25",
+        "name": "클린룸설비",
+        "source_id": 5925
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5418
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4172
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS317010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5918
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5419
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4169
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:58:30.933484",
+        "api_version": "2026",
+        "code": "KDS 31 70 10",
+        "name": "방음설비",
+        "source_id": 5918
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5419
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4169
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS317015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5919
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5420
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4170
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:59:05.361726",
+        "api_version": "2026",
+        "code": "KDS 31 70 15",
+        "name": "방진설비",
+        "source_id": 5919
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5420
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4170
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS317020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5920
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T15:01:42.468981",
+        "api_version": "2026",
+        "code": "KDS 31 70 20",
+        "name": "기계설비 내진",
+        "source_id": 5920
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS321010": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5372
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3356
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2500
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2499
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 717
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 716
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:54:00",
+        "api_version": "2024",
+        "code": "KDS 32 10 10",
+        "name": "전기설비 일반사항",
+        "source_id": 5372
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3356
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2500
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2499
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 717
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 716
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS321011": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5373
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3357
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2501
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 718
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:55:00",
+        "api_version": "2024",
+        "code": "KDS 32 10 11",
+        "name": "전기설비 관련 시설 공간",
+        "source_id": 5373
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3357
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2501
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 718
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS321710": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5830
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-23T16:33:17.373652",
+        "api_version": "2026",
+        "code": "KDS 32 17 10",
+        "name": "건축물 전기설비 내진 설계기준",
+        "source_id": 5830
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS322010": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5374
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3358
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2520
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 737
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:56:00",
+        "api_version": "2024",
+        "code": "KDS 32 20 10",
+        "name": "수변전설비",
+        "source_id": 5374
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3358
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2520
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 737
+        }
+      ],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS322020": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5375
+        },
+        {
+          "revision_date": "2021-06-08",
+          "source_id": 4423
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2521
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 738
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:56:00",
+        "api_version": "2024",
+        "code": "KDS 32 20 20",
+        "name": "예비전원설비",
+        "source_id": 5375
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-06-08",
+          "source_id": 4423
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2521
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 738
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS322030": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5376
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3359
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2522
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 739
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:57:00",
+        "api_version": "2024",
+        "code": "KDS 32 20 30",
+        "name": "신전원설비",
+        "source_id": 5376
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3359
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2522
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 739
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS322510": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5377
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3360
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2523
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 740
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 33
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:57:00",
+        "api_version": "2024",
+        "code": "KDS 32 25 10",
+        "name": "간선 및 배선설비",
+        "source_id": 5377
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3360
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2523
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 740
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 33
+        }
+      ],
+      "reason": "API sort 186: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS322520": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5378
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3361
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2524
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 741
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:58:00",
+        "api_version": "2024",
+        "code": "KDS 32 25 20",
+        "name": "동력설비",
+        "source_id": 5378
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3361
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2524
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 741
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS322530": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5379
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3362
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2525
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 742
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:58:00",
+        "api_version": "2024",
+        "code": "KDS 32 25 30",
+        "name": "반송설비(전기분야)",
+        "source_id": 5379
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3362
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2525
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 742
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323010": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5380
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3363
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2526
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 743
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T13:59:00",
+        "api_version": "2024",
+        "code": "KDS 32 30 10",
+        "name": "옥내조명설비",
+        "source_id": 5380
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3363
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2526
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 743
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323020": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5381
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3364
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2528
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2527
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 745
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 744
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:00:00",
+        "api_version": "2024",
+        "code": "KDS 32 30 20",
+        "name": "옥외 및 경관조명설비",
+        "source_id": 5381
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3364
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2528
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2527
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 745
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 744
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323030": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5382
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3365
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2530
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2529
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 747
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 746
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:00:00",
+        "api_version": "2024",
+        "code": "KDS 32 30 30",
+        "name": "도로 및 터널조명설비",
+        "source_id": 5382
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3365
+        },
+        {
+          "revision_date": "2018-08-31",
+          "source_id": 2530
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2529
+        },
+        {
+          "revision_date": "2016-07-01",
+          "source_id": 747
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 746
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323510": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5383
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3366
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2531
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 748
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:02:00",
+        "api_version": "2024",
+        "code": "KDS 32 35 10",
+        "name": "감시제어설비 (전기분야)",
+        "source_id": 5383
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3366
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2531
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 748
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323520": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5384
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3367
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2532
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 749
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:02:00",
+        "api_version": "2024",
+        "code": "KDS 32 35 20",
+        "name": "전기통신설비",
+        "source_id": 5384
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3367
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2532
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 749
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323530": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5385
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3368
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2533
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 750
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:02:00",
+        "api_version": "2024",
+        "code": "KDS 32 35 30",
+        "name": "정보설비",
+        "source_id": 5385
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3368
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2533
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 750
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS323540": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5386
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3369
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2534
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 751
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:03:00",
+        "api_version": "2024",
+        "code": "KDS 32 35 40",
+        "name": "약전설비",
+        "source_id": 5386
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3369
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2534
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 751
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324010": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5387
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3370
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2535
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 752
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:04:00",
+        "api_version": "2024",
+        "code": "KDS 32 40 10",
+        "name": "피뢰설비",
+        "source_id": 5387
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3370
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2535
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 752
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324020": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5388
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3371
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2536
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 753
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:04:00",
+        "api_version": "2024",
+        "code": "KDS 32 40 20",
+        "name": "접지설비",
+        "source_id": 5388
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3371
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2536
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 753
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324030": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5389
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3372
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2537
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 754
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:05:00",
+        "api_version": "2024",
+        "code": "KDS 32 40 30",
+        "name": "소방전기설비",
+        "source_id": 5389
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3372
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2537
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 754
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324040": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5390
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3373
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2538
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 755
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:05:00",
+        "api_version": "2024",
+        "code": "KDS 32 40 40",
+        "name": "방범설비",
+        "source_id": 5390
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3373
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2538
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 755
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324050": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5391
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3374
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2539
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 756
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:06:00",
+        "api_version": "2024",
+        "code": "KDS 32 40 50",
+        "name": "항공장애표시등설비",
+        "source_id": 5391
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3374
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2539
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 756
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324520": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5392
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3375
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2541
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 758
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:07:00",
+        "api_version": "2024",
+        "code": "KDS 32 45 20",
+        "name": "공동구 전기설비",
+        "source_id": 5392
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3375
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2541
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 758
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS324560": {
+      "history": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5393
+        },
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3376
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2542
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 759
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-08-28T14:08:00",
+        "api_version": "2024",
+        "code": "KDS 32 45 60",
+        "name": "조경 전기설비",
+        "source_id": 5393
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-11",
+          "source_id": 3376
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2542
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 759
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS331010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5831
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5318
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4062
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2543
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 760
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-23T16:37:12.768093",
+        "api_version": "2026",
+        "code": "KDS 33 10 10",
+        "name": "산업환경설비 설계 일반",
+        "source_id": 5831
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5318
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4062
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2543
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 760
         }
       ],
       "status": "archived"

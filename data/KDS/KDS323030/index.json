@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 30 30",
+  "latest_key": "2024-08-22-5382",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "76451977a00ef0a79dda3f3bb4f32296b1eb477f0be09ff29579f3dc93d3fcc2",
+      "api_updated_at": "2024-08-28T14:00:00",
+      "code": "KDS 32 30 30",
+      "derived_sha256": {
+        "catalogue": "6addd28885f4d14c576e8b271622d3a3780ef45215fa9b147c6901b113815cea",
+        "keywords": "3079494765f6214fdf7753962c27cb1966e6d85c6b0d816920bf3d6c96ba8371",
+        "references": "44d93f5b7c10744053f55025443764f6c2459c361853caf4188dbff86ecb5ebc"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5382",
+      "latest_markdown_sha256": "20ec1e165dd553f978ea98d53dd1fb92472581f85d3c47a61c18e9832e03d771",
+      "markdown_sha256": "20ec1e165dd553f978ea98d53dd1fb92472581f85d3c47a61c18e9832e03d771",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도로 및 터널조명설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 94,
+      "source_id": 5382,
+      "source_sha256": "7a731d61fee3f841c0db8d6c3965ff79e16323081148f4e009faf68917f597f2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2030%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

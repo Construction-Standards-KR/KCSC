@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 45 60",
+  "latest_key": "2024-08-22-5393",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "850cab51cc055991e45e5cd9f0851a63b3dca545976177e91591ca3705ef7a03",
+      "api_updated_at": "2024-08-28T14:08:00",
+      "code": "KDS 32 45 60",
+      "derived_sha256": {
+        "catalogue": "226d9c7b1d9c77eae35759fd4838db3763b6b3357756583a6c73fe6f70be2c7c",
+        "keywords": "a10080a3fd67fd057b4d6b71a77854a144c4777fc2d336617023b92f576f0981",
+        "references": "9c5eeab7d1c464381faf485ea6d86aa5aa2b47072f33d8d642f454075d5b811e"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5393",
+      "latest_markdown_sha256": "db751d478c185477a30b2f020ab06c33bd79f4269bbf714c5664cf760860dff7",
+      "markdown_sha256": "db751d478c185477a30b2f020ab06c33bd79f4269bbf714c5664cf760860dff7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경 전기설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 26,
+      "source_id": 5393,
+      "source_sha256": "21bd8fbdff59bc0f6cd75219c411527184fb112d22019c49a2c306ee31a6373e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2045%2060:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 35 20",
+  "latest_key": "2024-08-22-5384",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6a8910ffb7ce15790ee6ab77a1a6fcccb7d4eb02a666d17835ea3e83e2a387fb",
+      "api_updated_at": "2024-08-28T14:02:00",
+      "code": "KDS 32 35 20",
+      "derived_sha256": {
+        "catalogue": "82177fb7994a002a9ccb080f72cc3a397e0d9c8cd804a9477b5659d8f99c2284",
+        "keywords": "a9c7d50fca219fb5afaef8738603ed19b0b90c13c3e58a6e5bc9f2691495d003",
+        "references": "a2f9cc16a838fdddc1cd28f5a5d56e7f4c3c00ba724ee29405c99a437a0b4dc5"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5384",
+      "latest_markdown_sha256": "44c84eb1ceeccb65f29eece1537d3af67c93a04f385f561b46a82365247c85a0",
+      "markdown_sha256": "44c84eb1ceeccb65f29eece1537d3af67c93a04f385f561b46a82365247c85a0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기통신설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 88,
+      "source_id": 5384,
+      "source_sha256": "8089842a49d497fedc39710a3e98309ac4dffb261d2f2a6094ebbe8e12e7a854",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2035%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 30 35",
+  "latest_key": "2026-02-23-5906",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "86a19f8a8bd18441a484c49285304208f54588ca1c92d83e2c7e4fe1d5dd849c",
+      "api_updated_at": "2026-02-24T14:06:10.730983",
+      "code": "KDS 31 30 35",
+      "derived_sha256": {
+        "catalogue": "5253a103d51f6ac099e7b17da37ce4f608c8e63019348ffd5732ab7eb67c881b",
+        "keywords": "77eff16b0ac1754246e878b7a398e82459c8d2e435f86e7ec732134c06d4562e",
+        "references": "fbaa26587466f82cbbc46568655aa2a97dffc65e3789e4b34aa708072825dba9"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5906",
+      "latest_markdown_sha256": "e5f57a5b5632014192ed3d7a9681e51bd06dd11d2803af31c22d63d555c00f79",
+      "markdown_sha256": "e5f57a5b5632014192ed3d7a9681e51bd06dd11d2803af31c22d63d555c00f79",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "우수설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 41,
+      "source_id": 5906,
+      "source_sha256": "b9e67ca93d09da124824f7b65f6bac5c13c397292f88ff068fe2641bf8ddf6d7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2035:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,44 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.7.1"
+      ],
+      "source_code": "KDS322520_0402_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS322520",
+        "code": "KDS322520_010701",
+        "id": "KDS322520_010701",
+        "kind": "section",
+        "revision": "2024-08-22-5378"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.7.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS322520_0402_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS322520",
+          "code": "KDS322520_010701",
+          "id": "KDS322520_010701",
+          "kind": "section",
+          "revision": "2024-08-22-5378"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS322520",
+    "key": "2024-08-22-5378",
+    "revision_date": "2024-08-22",
+    "source_id": 5378
+  },
+  "schema": 1,
+  "unresolved": []
+}

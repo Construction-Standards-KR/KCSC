@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 10 10",
+  "latest_key": "2024-08-22-5372",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3cdde449c307d5b26917cca89b8dbda79429298474534a7745a404562a711f81",
+      "api_updated_at": "2024-08-28T13:54:00",
+      "code": "KDS 32 10 10",
+      "derived_sha256": {
+        "catalogue": "3c6610d4e314a1b9cd8df90a9d8e4f6e98d1d628d715c16c5e4adfc31b584563",
+        "keywords": "3110f553f1414853fced773dfcc3d1d015f2ad233792fc5a32b5a4d56c095a64",
+        "references": "f56a335c7936dde03fa489b802e7a572c5c5ba0bfea964c4fa64f40e0cd7d417"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5372",
+      "latest_markdown_sha256": "a840c4ac5b11fb59b4912ba02987c1fda69e65f5102382512cfc4fcdf883c49b",
+      "markdown_sha256": "a840c4ac5b11fb59b4912ba02987c1fda69e65f5102382512cfc4fcdf883c49b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기설비 일반사항",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 78,
+      "source_id": 5372,
+      "source_sha256": "7a5b5c6cccd473b2e2cf6d0d7a216315d926ed8551054678b473510f9433379f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2010%2010:2024-08-22",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

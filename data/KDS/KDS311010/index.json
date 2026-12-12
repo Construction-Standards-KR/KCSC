@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 10 10",
+  "latest_key": "2026-02-23-5892",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "27b4831a8a218906595c21dcf887386d1ef079fb6168f46fea9f37c3f5a270a5",
+      "api_updated_at": "2026-02-24T10:58:22.693653",
+      "code": "KDS 31 10 10",
+      "derived_sha256": {
+        "catalogue": "2928156e2cb9e7c7a3317e780675fe52f0803d6aab154efdc010c16244907a15",
+        "keywords": "79b29a844add3ea97084cb2ad2b2a0783abcf0ac612749d9d567de7c35230f19",
+        "references": "2d987e48c24b38a33c52853e4b4a83186f36367405cd57f0c61d9d366303494d"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5892",
+      "latest_markdown_sha256": "8d87733f5e11eb11af5d680c8d0217b1d2fd159bbc1b7b78054f0c9e00bf0ddf",
+      "markdown_sha256": "8d87733f5e11eb11af5d680c8d0217b1d2fd159bbc1b7b78054f0c9e00bf0ddf",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기계설비설계 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 38,
+      "source_id": 5892,
+      "source_sha256": "1604ac41785208f1bb41afc8ed152901422cba43355cee23275b28547f9b97a7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2010%2010:2026-02-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

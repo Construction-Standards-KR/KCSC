@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 35 40",
+  "latest_key": "2024-08-22-5386",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cca4435916b2f991122db8f13a6f4e4ee6bc873db96ab2162930d6d6dbfe7197",
+      "api_updated_at": "2024-08-28T14:03:00",
+      "code": "KDS 32 35 40",
+      "derived_sha256": {
+        "catalogue": "fae6b2d0ad24012f75e5e1f0b7c23240aae53cebe06de981cf57eb053a381c6c",
+        "keywords": "a04a4d3284a795f35e7060759f6a43a877b61cb0bf5c1753d1b1fd2bea1ac033",
+        "references": "80e9bd862770d37da1cbb91af6c1fc05dda8e60d349c13fb947626b72718f320"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5386",
+      "latest_markdown_sha256": "d669c73a64adeb9da2fe851b4513f6a558dc10dcaf0d64c594a8751d2a70caf7",
+      "markdown_sha256": "d669c73a64adeb9da2fe851b4513f6a558dc10dcaf0d64c594a8751d2a70caf7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "약전설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 87,
+      "source_id": 5386,
+      "source_sha256": "9963e283ce666ea6258485f36f978757da40fe4e7607c36fcd2dc3840e92f990",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2035%2040:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

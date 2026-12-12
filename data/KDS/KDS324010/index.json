@@ -1,0 +1,38 @@
+{
+  "code": "KDS 32 40 10",
+  "latest_key": "2024-08-22-5387",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "87140228f34e856d73933ca27ef04a0342e6f4944572badb9911a58572992a1a",
+      "api_updated_at": "2024-08-28T14:04:00",
+      "code": "KDS 32 40 10",
+      "derived_sha256": {
+        "catalogue": "e3578816089cb290f31bc0c9349c7cc2e54a000e38738190dadbbe3fa99323b3",
+        "keywords": "c947ef03f2832c46232d2ad597b5e739d18ff69e5bf28414a4fae202cd4eecd2",
+        "references": "99b7a12cc05200100496259c7a89034b7b7211f3719e7b42b86f68276907eb60"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5387",
+      "latest_markdown_sha256": "30751e73cf9c21fc051dac94bba0fc07a04130b9646ff5ee59fbe05ea0306087",
+      "markdown_sha256": "180be23428b3d88e7a4e4b9e53d326523e76b60b6d16013382516bc889340056",
+      "media": [
+        "0aeacc2e41c9ce699565a5fc16d2ecf9a1d1f37c81c363deaa33568437934633.gif",
+        "5dd93498f4cb49f9e1c9340c9868a717722a1bc1b371101e22a00e24c269a123.gif",
+        "7c1ba47495e07f8fd9733fd24ab523d2166d71c4968ad6c2b7e27ea66212f502.gif",
+        "7cc0c190b5d5ec58017d1f7513009199a6a12b156965c2ea14fa6429a7dd7c3e.gif",
+        "bb9e57c94f4baf59192e54949fe02d97b8043bbdd4cdbc6562ab16e19944e6c3.gif",
+        "f720aabe750cec6ab752a250eb8a1db821ac7f41793e47909f40803309b05387.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "피뢰설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 100,
+      "source_id": 5387,
+      "source_sha256": "f5a65b2c1574cd70db9b2c8cef7597ca6e624e2373add8b55d56db64835b7b46",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2040%2010:2024-08-22",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

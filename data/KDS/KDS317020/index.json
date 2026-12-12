@@ -1,0 +1,35 @@
+{
+  "code": "KDS 31 70 20",
+  "latest_key": "2026-02-23-5920",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "80f6a33d09615ccd4768f700bb4c7c5faff771455c378efe9bc66ab4aff74e86",
+      "api_updated_at": "2026-02-24T15:01:42.468981",
+      "code": "KDS 31 70 20",
+      "derived_sha256": {
+        "catalogue": "db5f2550aa7e15f213c6ea8e7d7571e1cacab25697a70e25a23fc865687cd53f",
+        "keywords": "fe78f6f4898ce9c0ee881bd4faed6ca555bd92667dd3fe25e15cf0fe97852d59",
+        "references": "27829ebc826f67e011c2a92cfe6b52f14ad36bca646d1b11c78b154c5bb37a2f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5920",
+      "latest_markdown_sha256": "4ef0eabc47b0b22a44c5a75cb99fbbfc3e5be2faa8e1585be015c19d12b189b7",
+      "markdown_sha256": "af007923cca9dc78fb73df60292aa6f105f65675838f15e01ae92d4b4c8cc838",
+      "media": [
+        "1fe94f9635f73e00ce2da2a88f7c8ef5511e90d6b84a72cdc2814cc51638628d.gif",
+        "723a9f28db2921c179aba099fb17723d77aa0b6ec4c5160bfc80bcac74ee0cca.gif",
+        "a6fa201b27052a4a42ab08308626d8c98fa69fc48d3f24d09a056fee0e7206ec.png"
+      ],
+      "media_occurrences": 3,
+      "name": "기계설비 내진",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 125,
+      "source_id": 5920,
+      "source_sha256": "edd69a43da76196750ed39e82b6cdf54128b1d8a0bc13901238f92810bda129e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2070%2020:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 10 11",
+  "latest_key": "2024-08-22-5373",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f7d8177bb67670c67bc1f96fe949dffa38f267542db625538787bd13d7b8ee71",
+      "api_updated_at": "2024-08-28T13:55:00",
+      "code": "KDS 32 10 11",
+      "derived_sha256": {
+        "catalogue": "98829d164f62d6b0d64d410996080faed7dd828b873c69628eaf9a0cdd8f1273",
+        "keywords": "3a81e1c3cf37fc89c9886c797d8ee928e9a6cbee4cc5bc301ce0847460c56f71",
+        "references": "0a4a37c364994519a0f388efe03136fdf9d6949b577e773f68b3a604f99effea"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5373",
+      "latest_markdown_sha256": "7dd62fcf0c4b1e01e8789960213d05a15c38bacfb6d61b24271cedba3828c358",
+      "markdown_sha256": "7dd62fcf0c4b1e01e8789960213d05a15c38bacfb6d61b24271cedba3828c358",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기설비 관련 시설 공간",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 104,
+      "source_id": 5373,
+      "source_sha256": "1bd780e3174eaf3eb3a33a672c741ad5f9eb388353c85c04e57ca5b9eb3fa79d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2010%2011:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

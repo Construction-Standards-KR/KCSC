@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS313030",
+    "key": "2026-02-23-5905",
+    "revision_date": "2026-02-23",
+    "source_id": 5905
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 31 20 15(2.1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS313030_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS312015",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

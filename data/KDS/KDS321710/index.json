@@ -1,0 +1,35 @@
+{
+  "code": "KDS 32 17 10",
+  "latest_key": "2026-02-23-5830",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a8486b3b5d0592b653247277d6c7b35060ccbae8fb9c9a10367eb2f12242310a",
+      "api_updated_at": "2026-02-23T16:33:17.373652",
+      "code": "KDS 32 17 10",
+      "derived_sha256": {
+        "catalogue": "a768ad9882059a4bb6da4ec311339348103d75798ea05eb8d2dc75c899a3cf07",
+        "keywords": "4d68f613b2bbaa1beee168cf680a3f7aa91a5ea7e17610ba0b8a5d589733353c",
+        "references": "d483cb5e94e7742b48fbbbed877faa5e77aabf94cafe51891209152ba7445b6f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5830",
+      "latest_markdown_sha256": "59dc3ba0007f08e6d9196fcf4c411942c2abd64f5f6a6556245f3051eff6a076",
+      "markdown_sha256": "385846615001001e7361b1de6d87cf6bdc370f67c275893b1de099cfffc0c38f",
+      "media": [
+        "15e55403192ab4c605ebb5c60d15ff9fc63a0646bae51f74daa6aa7227de710b.gif",
+        "8c939df59f40b54da5d0b89a2decf53018ba00860418df15f5a011648ce9c70d.gif",
+        "dc40f7c2940e0f3d7d2c780e1acc0f180ab29aae0b2ad72619a76abcfa3297b6.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "건축물 전기설비 내진 설계기준",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 89,
+      "source_id": 5830,
+      "source_sha256": "c5d84134852745fc1b35e42b9c7bf9a01756b9f06072dd2e4f6d65d4e65c5bbb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2017%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

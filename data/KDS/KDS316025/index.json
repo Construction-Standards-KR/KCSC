@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 60 25",
+  "latest_key": "2026-02-23-5925",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "245c7e649603d757b045efeb8145292d3993d2adbbde840e65f5d460b0f94d31",
+      "api_updated_at": "2026-02-24T16:13:34.696232",
+      "code": "KDS 31 60 25",
+      "derived_sha256": {
+        "catalogue": "4ad8d4e55b70a98e6567234ecaa30b4efa8991fda8cd9a173bd947609adfb4de",
+        "keywords": "05cf9d8ab729f5f8954cc591afd81a56a5d3bc6b0606a4715366fe4f2cc61ddf",
+        "references": "a40c4f9053729ca68304fae98e32d8aa4b468edeb2e68a7558a8fd6e24d96c9f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5925",
+      "latest_markdown_sha256": "be993d54cd84160f7f27c50656aba62760069075cb35f492105e99f20bbaa269",
+      "markdown_sha256": "be993d54cd84160f7f27c50656aba62760069075cb35f492105e99f20bbaa269",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "클린룸설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 118,
+      "source_id": 5925,
+      "source_sha256": "175f7852eef5e1af46105de4dd4de1c6cdfeefc2d581993dae01a448e31b50d6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2060%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 29 10 00",
+  "latest_key": "2021-05-12-4202",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "23e203bb5255842f237aa25c49858261cd678b6386156a049219c88bd4ba7d94",
+      "api_updated_at": "2021-05-13T13:13:00",
+      "code": "KDS 29 10 00",
+      "derived_sha256": {
+        "catalogue": "988366c3e6b2d504d852720b26238397d4e002532bfcedd5f8ca952b7f926533",
+        "keywords": "5bf691fa0ca219d3246cb474c60445a45e08dd85ee6423f60200dc49a5ab0311",
+        "references": "4d3c7fd0146cc8f09f5a3dfd02c9eadcccb135a66bc38011401c0adff95f86b9"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4202",
+      "latest_markdown_sha256": "8f3c3774c3fc9ffa96f45d3b99970dd96dd962edd3dc791e19cfdf0c707e785c",
+      "markdown_sha256": "8f3c3774c3fc9ffa96f45d3b99970dd96dd962edd3dc791e19cfdf0c707e785c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 설계 일반",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 94,
+      "source_id": 4202,
+      "source_sha256": "5ea653e5d800a3d03d94db94e87bd7bc0ef0c357e9ac0ef308a11e56af79f1ec",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2029%2010%2000:2021-05-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

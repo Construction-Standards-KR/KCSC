@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 35 15",
+  "latest_key": "2026-02-23-5910",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fc461d5098c5d9485ae53aa956a9dd7f6f80d6d25578fe3dadc09e6f0ec598de",
+      "api_updated_at": "2026-02-24T14:10:03.971474",
+      "code": "KDS 31 35 15",
+      "derived_sha256": {
+        "catalogue": "b680abc88f10b622605aeba5f8b0081ddb33c2dcb18419628fba067e3131e74e",
+        "keywords": "249c144502d38b2ed41924482d195f2d842ae60502d7424408eba7c3b76bad1d",
+        "references": "29543deeda116eaa42e717254981dc79b225ba9ffe0dd8828267a9d7ef588c69"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5910",
+      "latest_markdown_sha256": "0b9179d6b2534e7ce5e7bfdd11333ef252549af0793d93219c5e4fa8df090245",
+      "markdown_sha256": "0b9179d6b2534e7ce5e7bfdd11333ef252549af0793d93219c5e4fa8df090245",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "현장제어설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 120,
+      "source_id": 5910,
+      "source_sha256": "95a22ada07d005c57d6f1a61211890b853d516a82355536d3da021bafd6c963a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2035%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

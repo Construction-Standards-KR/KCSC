@@ -1,0 +1,42 @@
+{
+  "code": "KDS 32 40 20",
+  "latest_key": "2024-08-22-5388",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa7c01cf4d5d4afb4e30fc15423914c24ea720c5e59f3d1458c022d3ec1141ba",
+      "api_updated_at": "2024-08-28T14:04:00",
+      "code": "KDS 32 40 20",
+      "derived_sha256": {
+        "catalogue": "c9c641ec2336ba6727f6b81ac2b8dac7b9030b0f531f17106d62c95ca2d999a6",
+        "keywords": "0dec0969d37d5f9d621d4f68bd78d21d1db0c272297044f591590dd0be88f8a8",
+        "references": "d508366c206d7e1c748e81dcb8d4bbcf8d05aff5234f3807b49353a7ecb80087"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5388",
+      "latest_markdown_sha256": "c16ba11652077b40d9e933a722d1cf0a6f8193440145ed5c0c0bc4a45aaaf35f",
+      "markdown_sha256": "d9ea14706da4ff633dd22ff7b5a2d3800a6fbcc3c891ee7a6f1d334c50f1f106",
+      "media": [
+        "03f356cb199001f5b8d8c5e0f1f74593d70b3ccaf3e0551138ea67e72e716aad.gif",
+        "3b8acd656873f57932f08d3f3b06c41b8d13057596f427e1921936b2771cf048.gif",
+        "417bd350edf3990efff28f65d39b3060d2c74adafb7358c48acdf7ab12daae1c.gif",
+        "42af26ae6df97d890236e919ee1ab7aa1e5b1fad296506834c6d8634ad6cc433.gif",
+        "48c151734a00382a0bb08ae014c8762233c8a3e8e3a64b2ae774e1498578d971.gif",
+        "5bcfa9b0c1069d9c07a4e6eb941429615f6e056e47d5807f509c6676a8ec42d5.gif",
+        "6f194b0602b7d7c92cef26a465caf7f573f56b5719135ff36b7ca4049fd6fbda.gif",
+        "9a6a527a90999a48958ed5a089f4239a126134b3f4e71f107816470845496f7b.gif",
+        "9d2b0d52d1e90467f489a5a98dae15ff75c5bc31e815abed4ffb4f64493485d1.gif",
+        "eacaf29ab9442847e58a312b11b4489b405e9b1f5e1a83be240f2e33a52e1eb6.gif"
+      ],
+      "media_occurrences": 10,
+      "name": "접지설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 101,
+      "source_id": 5388,
+      "source_sha256": "f7002347701d5fac152b9f2e2624d123bad9d3d4b62f91bb723ba32333aa2fe3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2040%2020:2024-08-22",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

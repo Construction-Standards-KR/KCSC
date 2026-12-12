@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 30 20",
+  "latest_key": "2024-08-22-5381",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "364879ffbd3c5ceb8a2cdd6b6539416f62eb8c4fddea991da964cb64133d4b03",
+      "api_updated_at": "2024-08-28T14:00:00",
+      "code": "KDS 32 30 20",
+      "derived_sha256": {
+        "catalogue": "dbf2abe22e666cc46824e129683d50fe9a1742aa81338306a7bcbdf507e4fac0",
+        "keywords": "d662eb154d9414b03aa79c332b7482d220f00cb32175da1170d4d276c722c245",
+        "references": "66a8a44cad72447cf385448f2e41ddf8aeec48a84e0419a7b9f2bdfca89a8f31"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5381",
+      "latest_markdown_sha256": "0d44743936f8033fab55063324905c000734ec62d996cc06f8cc19330f8525ff",
+      "markdown_sha256": "0d44743936f8033fab55063324905c000734ec62d996cc06f8cc19330f8525ff",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥외 및 경관조명설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 83,
+      "source_id": 5381,
+      "source_sha256": "d1d5a6e6d5da418752685b438d5729e5b76e77c219f6b2dc710e2db11a9f2876",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2030%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

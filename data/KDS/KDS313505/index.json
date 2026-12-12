@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 35 05",
+  "latest_key": "2026-02-23-5907",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9333831acd412de8b2b8cbdd227b21e0a46842684bfa633d3f5299cff86a14cd",
+      "api_updated_at": "2026-02-24T14:07:20.395706",
+      "code": "KDS 31 35 05",
+      "derived_sha256": {
+        "catalogue": "ac4742acc2a355d774006ed5706ae366e1e40a3cb9df1273ba80819b4d3cb96b",
+        "keywords": "5defa2c47edc2b81021d6c8f06d2351fdfc4a1e6d27b5d79a0556408500fa262",
+        "references": "49c50c34798497b53d3e97671e60b26c12c7369e01f2ef5472a369d6c8ab630b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5907",
+      "latest_markdown_sha256": "9360bcd31e52cc5c4683a3c4860d31ff0f01b9dc1d9b4b2ec628007246ce666e",
+      "markdown_sha256": "9360bcd31e52cc5c4683a3c4860d31ff0f01b9dc1d9b4b2ec628007246ce666e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자동제어설비 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 46,
+      "source_id": 5907,
+      "source_sha256": "d4d73e2c1c4c50f9a387ce050bf361dd726b197cd94d1ee7bb4abdf620c287a6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2035%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

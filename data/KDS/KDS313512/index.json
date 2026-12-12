@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 35 12",
+  "latest_key": "2026-02-23-5909",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "08a147f8ac8ae6f71f21a7c20b6a207a4a8b9ae5329215d3b6363ad16378cdc5",
+      "api_updated_at": "2026-02-24T14:09:21.193455",
+      "code": "KDS 31 35 12",
+      "derived_sha256": {
+        "catalogue": "bc44b18bacbaa2da3993c9fd1cccd55834c8d1dc2b61b66ecef80f8388278035",
+        "keywords": "f751b841b733b97c71c0a483a55c2f06c73637dc512d398165d8140987b87b7d",
+        "references": "e6174fee0dec2b398c77fe62464ed9b4d3585a59cfe8f641882e6f1df394de95"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5909",
+      "latest_markdown_sha256": "a0cc6545c040c27d3be8ca58555fcebd1318f9aaa58e14a6af4ae9fe09ce6f98",
+      "markdown_sha256": "a0cc6545c040c27d3be8ca58555fcebd1318f9aaa58e14a6af4ae9fe09ce6f98",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건물에너지관리 시스템",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 69,
+      "source_id": 5909,
+      "source_sha256": "73666010dfc30914dc333f7e17ccf9251810a43d14c2e6648457f1c052867bc6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2035%2012:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

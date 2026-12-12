@@ -1,0 +1,34 @@
+{
+  "code": "KDS 31 60 10",
+  "latest_key": "2026-02-23-5917",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8c2ec9c30a7f68e44c5f408e376e29ffbe0bbd34a59366b85e4c7df32c630e7c",
+      "api_updated_at": "2026-02-24T14:35:57.317512",
+      "code": "KDS 31 60 10",
+      "derived_sha256": {
+        "catalogue": "7b34fbb03e5f42b44d288e5e1e3f436bf99cf6f3b126ba8469c990d4c1d6a086",
+        "keywords": "dd8e63a8436146b7cd9c13c66ae6ff023f177aedb1df8b5b99fa48e65a6c218c",
+        "references": "6370564566271cb602a4ef8f049ffc26e276dd4ac85cc26badf6e9d8ffe2b9eb"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5917",
+      "latest_markdown_sha256": "236eeff359481e75b131e8381d9a66f3fd44fa2cecc4540951c9ccb608a43d18",
+      "markdown_sha256": "5734e7ef03ed9644ca223fab1e914b9f96482256a3d1444beace592ec0e7ec1a",
+      "media": [
+        "424179e07a1b71a044f92d285ebe402776d6d8ea8ea34355794c2592afe1fe68.gif",
+        "84b48e81ebc77892686231b70b4058e6b1ff6699df27fe89bf8c20280888a915.png"
+      ],
+      "media_occurrences": 2,
+      "name": "지열원열펌프설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 48,
+      "source_id": 5917,
+      "source_sha256": "455f010dc68b6f99bc2696f9f9c666229a9c67a7be7ff8baa37f4257293f0f08",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2060%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

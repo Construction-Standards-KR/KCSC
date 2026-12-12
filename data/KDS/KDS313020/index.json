@@ -1,0 +1,33 @@
+{
+  "code": "KDS 31 30 20",
+  "latest_key": "2026-02-23-5903",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f43d249b84d966d0f82fcddd266168e18c9c5f3aa66664a959a7b3a0560a4ae0",
+      "api_updated_at": "2026-02-24T14:03:17.588977",
+      "code": "KDS 31 30 20",
+      "derived_sha256": {
+        "catalogue": "0890721c9ce0ca7a7638bdab660c514989b7cb09b37609edfdc5d4616052f44f",
+        "keywords": "29fff7bcc9c3df521b8eedb3282d2b1aae24a4b1611b4e4aed719d140d4d497a",
+        "references": "b24045e763b1bd1493d7038a8bda8bf62b0f2842141afa47f70ff0275f6aad46"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5903",
+      "latest_markdown_sha256": "d8c3f16ab1ce240c19069392da6bb59cb23a4bb90c916ed832a0bdcbcf493ac4",
+      "markdown_sha256": "9255f21365b424b753eff06ddbb00c06ea109414d1885d29ff3eb8d6f06fba76",
+      "media": [
+        "d95ac886ff1f6912be8b88d200790e58086137e06b94b5b81579298d1d747bbc.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "급탕설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 56,
+      "source_id": 5903,
+      "source_sha256": "2db9b3b675e259ba51f0d17dde72cd98eabc889b8de9f42123ae39275d940046",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

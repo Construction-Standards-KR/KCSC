@@ -1,0 +1,33 @@
+{
+  "code": "KDS 32 25 20",
+  "latest_key": "2024-08-22-5378",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8f4f44336cf3a8f4a1454a27dea1f123a20eba3a9282342e6f8c6e672031cf3c",
+      "api_updated_at": "2024-08-28T13:58:00",
+      "code": "KDS 32 25 20",
+      "derived_sha256": {
+        "catalogue": "312fdf5cea57b4697389fbeb70c160ae0c14431e75559e46920567e21bdf67b6",
+        "keywords": "00c666e28ef0b25918dd3d932f52f19b6c82906643ba700ea4c04b080927e8d9",
+        "references": "c7e525e6c37e065b8f20c32859b9815bf3a92c0704ae48ac16308e6f8961fc74"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5378",
+      "latest_markdown_sha256": "4425dd9bf0b43adb866e5761be38ab4f80f4c6154da215e7ca4fa59168bbe432",
+      "markdown_sha256": "358d17a32f614fbb50a762c4c438cfd363fca58b58e6c4063b6c2d93471f1863",
+      "media": [
+        "47e52393cfe3e059a3d269e90435aeb11d02d19c279f4fb6a2d1c29f616fb9fe.png"
+      ],
+      "media_occurrences": 1,
+      "name": "동력설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 44,
+      "source_id": 5378,
+      "source_sha256": "1d878b1b802e1a82fdf7ef44068ff682e14453ae86b56380bb41b7908380b8ba",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2025%2020:2024-08-22",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 32 45 20",
+  "latest_key": "2024-08-22-5392",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f62ff9d7561609ac7fa1c1ab1d8d6296a170e49df7bf1466cbf85f7660d1f7eb",
+      "api_updated_at": "2024-08-28T14:07:00",
+      "code": "KDS 32 45 20",
+      "derived_sha256": {
+        "catalogue": "a292d4a1b917ec7b3d38993a13a464e8c23c0f8a7f53a9ff84a0c2f5ca0e38bd",
+        "keywords": "9de2ab629a1009942848b3bf8a6d00e382949856659fa2bfffcc2f768f1277ae",
+        "references": "377649d4f0989d9a8c2e89b82c21e39af424cb0a6d5b638731d45dfb1815a0fd"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5392",
+      "latest_markdown_sha256": "40a079be74564ea5a28f5c5260744823ee97f14a2c750200ae3376f6f16ab4be",
+      "markdown_sha256": "40a079be74564ea5a28f5c5260744823ee97f14a2c750200ae3376f6f16ab4be",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 전기설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 48,
+      "source_id": 5392,
+      "source_sha256": "2e2c1f4af593b67a17d42a94c38f066e36ab9fc49e16e74249053b4015eec0cf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2045%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

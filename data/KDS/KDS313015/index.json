@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 30 15",
+  "latest_key": "2026-02-23-5902",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "83aabfe02375d5a703ca909e2909b0ad5ee387efc273be8659f1b2b7b877c0f4",
+      "api_updated_at": "2026-02-24T13:58:31.282315",
+      "code": "KDS 31 30 15",
+      "derived_sha256": {
+        "catalogue": "e2a25508ec7ab6a3ba99f54a3717a95f312cd5e223dbe6a4978c5b2d4bcf4669",
+        "keywords": "1cc16f671e7b3709aff5144d8c315c6a730fdb262a49eef2484997c53ef6e7c7",
+        "references": "c76b3e4c865ec8aca694f16623316130d1439e71f95236bc11949b0eeea3a936"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5902",
+      "latest_markdown_sha256": "3807986fd62f76a97ed413b68ddf9c7890592199348e0278784e6cbb40837311",
+      "markdown_sha256": "3807986fd62f76a97ed413b68ddf9c7890592199348e0278784e6cbb40837311",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "급수설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 47,
+      "source_id": 5902,
+      "source_sha256": "e5a7be45ee396fc7cdbc7deb5c61417ae84e4fbb1f13da5c7b5102de92f14fbb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2015:2026-02-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

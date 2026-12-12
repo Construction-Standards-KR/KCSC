@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 25 15",
+  "latest_key": "2026-02-23-5896",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc80d3e027f5c4c51cf1dff2a58d0aef3dfe86a7b88912b52e58b760ef5b0c7d",
+      "api_updated_at": "2026-02-24T11:03:38.929765",
+      "code": "KDS 31 25 15",
+      "derived_sha256": {
+        "catalogue": "799422884886fbb69314082a1f288938f37051844c97f2bca4de4e1453d34db9",
+        "keywords": "6fd78694403e1be374c0fd7badfa30e75c556caff909db1e3ef9b3bd51372617",
+        "references": "bac5f989a7e2d0d445e119b57f1c2d1b3f190321680065ce431fdebdabf31971"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5896",
+      "latest_markdown_sha256": "31aa241a13c707988d77e042a1601fc03e4b34b77450071a8f000a8f6b8fdb2e",
+      "markdown_sha256": "31aa241a13c707988d77e042a1601fc03e4b34b77450071a8f000a8f6b8fdb2e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공기조화기기",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 138,
+      "source_id": 5896,
+      "source_sha256": "79c2c53a75d040c980db43f2a6c1e6c3b36d4d27529b1240671f841e5d63a5f5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

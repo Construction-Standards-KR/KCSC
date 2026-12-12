@@ -1,0 +1,238 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "그림 4.3-1"
+      ],
+      "source_code": "KDS322030_040301_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS322030",
+        "code": "KDS322030_040301_02",
+        "id": "KDS322030_040301_02:figure:4.3-1",
+        "kind": "figure",
+        "number": "4.3-1",
+        "revision": "2024-08-22-5376"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.2와 4.3.3"
+      ],
+      "source_code": "KDS322030_0404_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS322030",
+        "code": "KDS322030_040302",
+        "id": "KDS322030_040302",
+        "kind": "section",
+        "revision": "2024-08-22-5376"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.2와 4.3.3"
+      ],
+      "source_code": "KDS322030_0404_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS322030",
+        "code": "KDS322030_040303",
+        "id": "KDS322030_040303",
+        "kind": "section",
+        "revision": "2024-08-22-5376"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "그림 4.3-1",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS322030_040301_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS322030",
+          "code": "KDS322030_040301_02",
+          "id": "KDS322030_040301_02:figure:4.3-1",
+          "kind": "figure",
+          "number": "4.3-1",
+          "revision": "2024-08-22-5376"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.2와 4.3.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS322030_0404_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS322030",
+          "code": "KDS322030_040302",
+          "id": "KDS322030_040302",
+          "kind": "section",
+          "revision": "2024-08-22-5376"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.2와 4.3.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS322030_0404_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS322030",
+          "code": "KDS322030_040303",
+          "id": "KDS322030_040303",
+          "kind": "section",
+          "revision": "2024-08-22-5376"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS322030",
+    "key": "2024-08-22-5376",
+    "revision_date": "2024-08-22",
+    "source_id": 5376
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "제6절",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_010604_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "06"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.17",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_010606_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "17"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "532.2",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_040201_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "532",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "532.3",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_040203_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "532",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.17",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_040501_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "17"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.17",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS322030_040503_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "17"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

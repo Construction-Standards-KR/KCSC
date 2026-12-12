@@ -1,0 +1,31 @@
+{
+  "code": "KDS 33 10 10",
+  "latest_key": "2026-02-23-5831",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dfcfc332ac3f05632671654a47563939654bca08f8a8569667bfea06f58b797d",
+      "api_updated_at": "2026-02-23T16:37:12.768093",
+      "code": "KDS 33 10 10",
+      "derived_sha256": {
+        "catalogue": "75bddeefce8b1ffb292418f77e1ff5046e341dfea0e7b28a841511a52d6416ee",
+        "keywords": "73b670a3b5e63866d61a65c59d717489318b9fe067192ac6549fb9cfdf932789",
+        "references": "559b9a39486475b031dab846bde51dbebbadd2c7487e32c8b309593c4929b039"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5831",
+      "latest_markdown_sha256": "406fd4b3f4f2b1829a5cea310e0cb8f9431596c5dbb67dd7e30de2b08b2c307d",
+      "markdown_sha256": "406fd4b3f4f2b1829a5cea310e0cb8f9431596c5dbb67dd7e30de2b08b2c307d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "산업환경설비 설계 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 1115,
+      "source_id": 5831,
+      "source_sha256": "7ad2b3d551ac5ac6951a954d0c55beae1ac5fc82c5d1a65a795356afbb3b09d8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2010%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

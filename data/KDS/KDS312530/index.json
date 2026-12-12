@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 25 30",
+  "latest_key": "2026-02-23-5899",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65bb8c6210c88005290d56bdfa9261282daf0df6613bb28deb324a9219242cd9",
+      "api_updated_at": "2026-02-24T11:06:20.040198",
+      "code": "KDS 31 25 30",
+      "derived_sha256": {
+        "catalogue": "f5a97c0dd5179769158420dea0abb9345048a51df0fedb6a846cce45df5d95d7",
+        "keywords": "6253bed3ad82770c0732935f890122f1eff9f36fbc749024e8f5367e709180f9",
+        "references": "7d9e157c8b7b552d24397bf08d3786f16eccb2066d573ddb0ff186d2b4534248"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5899",
+      "latest_markdown_sha256": "cc6cc0bea24b248c3882c6852053409d1b41a0e25f5b721c4296bdf5280cd5d1",
+      "markdown_sha256": "cc6cc0bea24b248c3882c6852053409d1b41a0e25f5b721c4296bdf5280cd5d1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "덕트설비",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 56,
+      "source_id": 5899,
+      "source_sha256": "4ebf1ccc30a4343820d9e6e0797161c4e1a7e427e67d8bf0ba4062844c7ec921",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2030:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

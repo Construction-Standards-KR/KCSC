@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 25 05",
+  "latest_key": "2026-02-23-5893",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "de2ed6d6a1d4509f2ce8b4174196586d1b0a7ef9e8e9747fbe1d91b3751bfe7f",
+      "api_updated_at": "2026-02-24T10:59:50.456768",
+      "code": "KDS 31 25 05",
+      "derived_sha256": {
+        "catalogue": "0da5ceb6a88bfb0d6401cd7e762854e0c23a03bb5abc26ae094dfcef3bd0e416",
+        "keywords": "26a1295a09823ff18a869aba31dedb80d220a176f85caa5e04f67f7372d5a9dd",
+        "references": "7919f342dca2c344bd102cc8d5fdd708005cf3cbce1e02229a4c6d39e2a15e30"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5893",
+      "latest_markdown_sha256": "6b7437470faf9f029add499d63a5672bd2cd947361706fbb8bf26d3457c652cd",
+      "markdown_sha256": "6b7437470faf9f029add499d63a5672bd2cd947361706fbb8bf26d3457c652cd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공기조화설비 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 32,
+      "source_id": 5893,
+      "source_sha256": "6599e60384928bd6266556af818fd695f4dbdfc5b76b80858be76a15eb0d21c4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

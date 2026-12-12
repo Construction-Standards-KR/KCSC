@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 25 06",
+  "latest_key": "2026-02-23-5894",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4f1428042cae18c1ba8616f394a977b6f303953f1db8ea77b809c0cfb58726fa",
+      "api_updated_at": "2026-02-24T11:01:29.096025",
+      "code": "KDS 31 25 06",
+      "derived_sha256": {
+        "catalogue": "c21e227f64bf03ff4adddab3b4adaec6b00d98db3c013c03fe09421269d20bb7",
+        "keywords": "429b8f0aaf0d6d1c3829dca5b8d23f5a5f1e3642afdda4b826031c25a67e9562",
+        "references": "b00dc4a0e0b7aec044dbb544b0df2e942c805f5fd8aa159de3ace68d0dcacb90"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5894",
+      "latest_markdown_sha256": "b7f26affc178958927c5a5e49826a9ab726f19cb76e00513de6deb3ed62cb3b2",
+      "markdown_sha256": "b7f26affc178958927c5a5e49826a9ab726f19cb76e00513de6deb3ed62cb3b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "에너지절약 친환경",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 24,
+      "source_id": 5894,
+      "source_sha256": "8670562d04937f8b31ceb19a3f57360fc628399f2d4d61be970b44f024330cef",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2006:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 40 05",
+  "latest_key": "2026-02-23-5912",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "74e40ab1327f3b1de76fea0ab5668c4645ae0fa4bb4b335d7da9435c1df9ae21",
+      "api_updated_at": "2026-02-24T14:12:47.9842",
+      "code": "KDS 31 40 05",
+      "derived_sha256": {
+        "catalogue": "ae2d46f91e63699a1751a31d0ea26a4b666cc4ecc2a18b645474d95d39019e36",
+        "keywords": "2150345ff16aa6e7ffd2454a96c35cd4ce88ffa46ccbcc2162153d4ddcd6f769",
+        "references": "575bc69d59bf2d882d14e0d42a5080bc09c3a411c2406c735d8f5ce44829e521"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5912",
+      "latest_markdown_sha256": "8d2a62d2bc752b1f634e8dc1f20e74d80889db9e755b203fda6c57181bfe7f15",
+      "markdown_sha256": "8d2a62d2bc752b1f634e8dc1f20e74d80889db9e755b203fda6c57181bfe7f15",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "냉동냉장설비 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 11,
+      "source_id": 5912,
+      "source_sha256": "ef2ce755250afb883cc958165986c64ec69b8d8e8af0954cd1de28a89e66e6bb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2040%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

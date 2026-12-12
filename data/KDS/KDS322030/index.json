@@ -1,0 +1,33 @@
+{
+  "code": "KDS 32 20 30",
+  "latest_key": "2024-08-22-5376",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "de93a162713634776c0d9327a3e7d6efb6ea3ee36352a47d5195a8e45f1e4bbf",
+      "api_updated_at": "2024-08-28T13:57:00",
+      "code": "KDS 32 20 30",
+      "derived_sha256": {
+        "catalogue": "3ac0811ba060868a91a94b91311032f74dd0b063b147aa5537387b8d8d3c6eed",
+        "keywords": "85a1618291903f888bfb88296b9dfc573e80d10ef20e607f4ac234a9ffd82fe1",
+        "references": "4ebce5aee6ee991f404815c0e40a491676c0a2cb4979b010d7ea4adf695e36b5"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5376",
+      "latest_markdown_sha256": "4ed3f73dfbd1c8f0ccf8f0051ed6f84ef5dd6b9de9d63d86678008576db85757",
+      "markdown_sha256": "5cf2b5f58b3e55246c2a5f842d34d223adef665ac7e94fca7849201dbdbb8084",
+      "media": [
+        "8c954f94d5196357a243e350d9bfebd1ee5b5384de824d57f723b41f12f7cc65.png"
+      ],
+      "media_occurrences": 1,
+      "name": "신전원설비",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 83,
+      "source_id": 5376,
+      "source_sha256": "e7613d0a8f930ed33ae35534dedc6ce75d8a1fd47624dd4eeea04172127732f7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2020%2030:2024-08-22",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}
