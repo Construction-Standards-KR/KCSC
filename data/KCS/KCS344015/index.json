@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 40 15",
+  "latest_key": "2024-12-10-5516",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "21f0bf7762bf5a2b84a493809f72a25e897ff1a89c17d1696fe1d5af06cdc8b2",
+      "api_updated_at": "2024-12-12T16:49:00",
+      "code": "KCS 34 40 15",
+      "derived_sha256": {
+        "catalogue": "a8b7e02ee46a523fb0326c200607f2f1dd6217f9b409d3bb3cd4da8d7b2c978d",
+        "keywords": "13f0d2e5c93e72c84658ea0a0eb262ed537b4bf6d2bceea62aa66cc5a833bf19",
+        "references": "9ab0c861ac4c7ad3581bb37d7c4ffd826021e4ff3ccdd36fb0048cf15609b7f3"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5516",
+      "latest_markdown_sha256": "435e8a8545d69a1cc8ae33fc5fd922c942afde4350248bfd86b09d504c904b27",
+      "markdown_sha256": "435e8a8545d69a1cc8ae33fc5fd922c942afde4350248bfd86b09d504c904b27",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "인공식재기반 식재",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 117,
+      "source_id": 5516,
+      "source_sha256": "be04f65021d45a0ec524cfd8cde8561043ef9191905115be281aa5c09ba069d1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2040%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

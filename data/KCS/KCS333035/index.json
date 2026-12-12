@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 35",
+  "latest_key": "2026-02-23-5868",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "52d86265402f2f3eb2f98f91d51480b2e3251b9f94e3c4c1520588182ce4b3ec",
+      "api_updated_at": "2026-02-24T10:20:30.733157",
+      "code": "KCS 33 30 35",
+      "derived_sha256": {
+        "catalogue": "71fe34ae086b632fba616948ce70f9071bb06a197c0bcdc85593b643be6c8dad",
+        "keywords": "35d52b800e450818383eda31ec0c2084cd59a0fa41dc8066ba810451f0d2b67e",
+        "references": "8e57766559f5094ba6211a6257c21bdd215056c3ff118e18525698037e91e2df"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5868",
+      "latest_markdown_sha256": "d6123e1bdb8e9ce63e0bb7f80976f528b20637d8ab8f117d1143f3b4f2c70935",
+      "markdown_sha256": "d6123e1bdb8e9ce63e0bb7f80976f528b20637d8ab8f117d1143f3b4f2c70935",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "열병합발전시설 보온공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 71,
+      "source_id": 5868,
+      "source_sha256": "0ae3637ea13c87cf56aecf8306970eb2c7b1cdae4a53702fe26307696880b364",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2035:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 60 05",
+  "latest_key": "2024-12-10-5528",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3dec429d39be983226ce7c6c167969268968aef4198607a1b8c3f9f51bc6fbc1",
+      "api_updated_at": "2024-12-12T17:42:00",
+      "code": "KCS 34 60 05",
+      "derived_sha256": {
+        "catalogue": "9cbb3c515b532725fd6080282597eac2daff325361081a7913c49b51ec1e1aa8",
+        "keywords": "f3aebf7f806f39f1b3609a08caa7cabf8768e66f9a5ab039abf368b722af6866",
+        "references": "7c60cd6ba47e11421458ffa83a0cf02fc18ebf8d7aecc4cb66c01d99f1cdc709"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5528",
+      "latest_markdown_sha256": "d415d536bdde87928afe908042b49fb89126f5c6504ef53a0445dadaa9334c2c",
+      "markdown_sha256": "d415d536bdde87928afe908042b49fb89126f5c6504ef53a0445dadaa9334c2c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경포장공통",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 117,
+      "source_id": 5528,
+      "source_sha256": "6a9bc7e5513243b3e4bc517b03c71d62693fd405048d6fe79e4bc047030833ca",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2060%2005:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

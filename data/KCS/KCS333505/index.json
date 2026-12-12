@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 35 05",
+  "latest_key": "2026-02-23-5869",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e1445fedbc6474554f56d30de46f2c406d53b9679f1005395bc52de1256b859d",
+      "api_updated_at": "2026-02-24T10:23:13.832121",
+      "code": "KCS 33 35 05",
+      "derived_sha256": {
+        "catalogue": "036692585b49529a65c0a5bf37e015f3179089567d8f9f2991b8269d76936a22",
+        "keywords": "f15dab8b5120e7d2bae059670d8beedd4a4aa46bd7ed21b7f86337059489c4ac",
+        "references": "bdd090b228007fdea96d18b0648acd0310951ca1d093ca3effe37f55143887a1"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5869",
+      "latest_markdown_sha256": "577ef88b7d514afd9608039112a27e7179fd676715948baa9eee88d69c96bdf9",
+      "markdown_sha256": "577ef88b7d514afd9608039112a27e7179fd676715948baa9eee88d69c96bdf9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지역난방시설공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 163,
+      "source_id": 5869,
+      "source_sha256": "d01d2560fd2484a2cd4eeefa60ea3ad1316f65d3d69ad66b32fb68228369a8b0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2035%2005:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

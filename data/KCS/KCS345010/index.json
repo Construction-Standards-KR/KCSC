@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 10",
+  "latest_key": "2024-12-10-5520",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "be8081769b48f8f3a444ee336cf81ac5fa7a0dfc7cfb7c6e2847f5e349fc894f",
+      "api_updated_at": "2024-12-12T17:16:00",
+      "code": "KCS 34 50 10",
+      "derived_sha256": {
+        "catalogue": "4be4514a44c911e8d7fc5dc07495d4cbcbbc908284303ec5ea4e1d68ed3fb788",
+        "keywords": "e084679efaaf42e7e59856b8302ab9073a71ef9e41ed98cd34ed7dbf88d9c259",
+        "references": "c1e3749459e0d095fe9aeac9a702673feb4d90a2b97b67c0a86e9ef813975366"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5520",
+      "latest_markdown_sha256": "3251ed23918052b273b7299bf58a215bcfb4c7e3a79291a8cd915c334b23b1e0",
+      "markdown_sha256": "3251ed23918052b273b7299bf58a215bcfb4c7e3a79291a8cd915c334b23b1e0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경구조물",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 147,
+      "source_id": 5520,
+      "source_sha256": "9adf767de76cd5cbb9085202cfbd25203c2bc729e5fb4eec8fd5567e8846f381",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2010:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

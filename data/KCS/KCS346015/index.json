@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 60 15",
+  "latest_key": "2024-12-10-5530",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "93ea75eb6a67701d52c9041af4304fae526a2817380d745c6849c199510e9805",
+      "api_updated_at": "2024-12-12T17:43:00",
+      "code": "KCS 34 60 15",
+      "derived_sha256": {
+        "catalogue": "ae706f6b0fb4b1404ad7a8a04d75840b9ccb90d47042e1fee7d651c51fc42861",
+        "keywords": "c8df87cc5e7cf62f16a102795a27d42dbd8f9258d806f4bc05ad265176dd4274",
+        "references": "2e49110f991350fbacd7e0b930f5f072714b100bdda2b73ac771f8b5c8cfe0c4"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5530",
+      "latest_markdown_sha256": "83fd620ecd8e1ae531fd28be6dfe6664c66ff1727dafbc5c36acf3ecc7529f0d",
+      "markdown_sha256": "83fd620ecd8e1ae531fd28be6dfe6664c66ff1727dafbc5c36acf3ecc7529f0d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "친환경블록포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 49,
+      "source_id": 5530,
+      "source_sha256": "165214dff8e5b3dfe0dc438ec6e0ce47ef0ef37ed6cdbbd6e7cdd7b731ba9a55",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2060%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

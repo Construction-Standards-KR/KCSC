@@ -1,0 +1,33 @@
+{
+  "code": "KCS 34 40 20",
+  "latest_key": "2024-12-10-5517",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2a620745ed2af1884af99f02955739c83f113a3c65e86bc7f5db5e963b91622b",
+      "api_updated_at": "2024-12-12T16:49:00",
+      "code": "KCS 34 40 20",
+      "derived_sha256": {
+        "catalogue": "a4d55c0cf6b0a4315ee56d32becdaa638dec0a30f2700ce2be1fb1b28d07776c",
+        "keywords": "da8aaa56392c146e366e48d5e4fb90361c2642bc1ee1efc6ea2155cdf650078e",
+        "references": "f9cd08a753f9015e43d3699801a5dabb4dd04bd791d48cde797236ae8b5438d0"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5517",
+      "latest_markdown_sha256": "d4405b31b430e84c9e032bc8ec4ddd381826dea295209ae7c89d8620b9b37f52",
+      "markdown_sha256": "45cc2679a7b360c5bb9b5f93c71e185a165eb4fb2c1416c19287aa9624479067",
+      "media": [
+        "05249e7b39aea3f084a5429ea24e4fdaaebf6ddb31e10ceba37f1551d7f3610d.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "수목이식",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 48,
+      "source_id": 5517,
+      "source_sha256": "82cc98777111584bdf4337ca144e00a68302f9f7941188d867ab20eb9f4d1635",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2040%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

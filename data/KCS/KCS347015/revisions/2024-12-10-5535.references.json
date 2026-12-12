@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS347015",
+    "key": "2024-12-10-5535",
+    "revision_date": "2024-12-10",
+    "source_id": 5535
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS347015_0301_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

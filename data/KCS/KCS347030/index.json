@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 30",
+  "latest_key": "2024-12-10-5538",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bbd5bad7ba51d3392313212efca3d2c281f1f51909c24fac0ae10db591eaa1cd",
+      "api_updated_at": "2024-12-12T17:53:00",
+      "code": "KCS 34 70 30",
+      "derived_sha256": {
+        "catalogue": "d0e1809bf7f886709df49dc4fc44ec2572d7d74178c9d51de69dd888fe8359ac",
+        "keywords": "5dfea61d45d6544ee0ffa848079cf5b9fde847ed4b307989410b7dd2db67bc52",
+        "references": "c4b41e50d0263a76688769ceab6c7499184d722dfd6e1224f5fe8ac02acab943"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5538",
+      "latest_markdown_sha256": "af7d5d0a8ad753024e256e2fdd3884727afb0ebb78225728fdb5d6babe94a309",
+      "markdown_sha256": "af7d5d0a8ad753024e256e2fdd3884727afb0ebb78225728fdb5d6babe94a309",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "비탈면녹화 및 복원(조경)",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 266,
+      "source_id": 5538,
+      "source_sha256": "ab03bea00acff8413b994c0b2164ef5882754ff4ad47d0c98d986f575daa7c36",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2030:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

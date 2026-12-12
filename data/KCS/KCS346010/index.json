@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 60 10",
+  "latest_key": "2024-12-10-5529",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8b1049b02de3bf765a7eaa79192d19c5c9f2e6fec19ea65abb49fbbda0c7fa39",
+      "api_updated_at": "2024-12-12T17:42:00",
+      "code": "KCS 34 60 10",
+      "derived_sha256": {
+        "catalogue": "4b0e0193c713ae9fb4cb58b1eec5f938adfe096c27ccb5e5026f808661c0216b",
+        "keywords": "aae022dbfd0c7e5b40b2e15da41404529f1390f7e629736ac3a44e894c44d626",
+        "references": "73560c8bd96afa4a33ce018f46a483b4c46623420b6df8888169feb1a0d2a752"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5529",
+      "latest_markdown_sha256": "c7059f939011b6d6aab10d28cd00db507102b7ed79081215007f677935961325",
+      "markdown_sha256": "c7059f939011b6d6aab10d28cd00db507102b7ed79081215007f677935961325",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "친환경흙포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 80,
+      "source_id": 5529,
+      "source_sha256": "c0fac6d3a57648ee952630289f9b9e4b851f44bc1de4365e1b6b798f97ed6020",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2060%2010:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 45 10",
+  "latest_key": "2026-02-23-5877",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d63598d6fbe07ccb64f3e4d5f27014f1b0bd605867e0c5ea210f3a4e37d3ffaa",
+      "api_updated_at": "2026-02-24T10:35:37.048994",
+      "code": "KCS 33 45 10",
+      "derived_sha256": {
+        "catalogue": "4cefc7ef0763c97a36054ce38a520b94a552e52e7c4ea891e8418c5c3bee029c",
+        "keywords": "25c1605fa40ad885d0982d0bf62d80571e17fcddade0904e474d0f1dd0d9c9d0",
+        "references": "de977fe332d3fa4fc1421952b9a1c78ee47867879aebc865ba3c9557acf2ef3e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5877",
+      "latest_markdown_sha256": "29b8778884db1b9f6cd9513479ef7cdde459b13d45980ee0a828279cf6c776a8",
+      "markdown_sha256": "29b8778884db1b9f6cd9513479ef7cdde459b13d45980ee0a828279cf6c776a8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가스공급 배관설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 205,
+      "source_id": 5877,
+      "source_sha256": "a800129291c20bbc52f6df29dc604449c93f245a57da8a2497419e75efe554a6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2045%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,46 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS347010",
+    "key": "2024-12-10-5534",
+    "revision_date": "2024-12-10",
+    "source_id": 5534
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "11"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(9)~(11)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS347010_0202_12",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "09"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

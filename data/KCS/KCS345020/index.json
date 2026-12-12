@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 20",
+  "latest_key": "2024-12-10-5719",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bf7004a6c6ccb7a97f05fba1768c60954afe1fa5f833f61ff6dd94689a373e82",
+      "api_updated_at": "2024-12-12T17:17:00",
+      "code": "KCS 34 50 20",
+      "derived_sha256": {
+        "catalogue": "96fd968e5beafb9928ec49e74e0f5a2568b5eea7992200ae802d5be43cc58636",
+        "keywords": "8f6fc348aa22f78aeb78d5543a5fe1df314ab59385032475c049d0bbe63e77e2",
+        "references": "b653978e6c22ce32ba2734c4ef9397fec687d82a0b58b9a3f795ca11fce19f91"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5719",
+      "latest_markdown_sha256": "7ef84ccba93c795adb716026810e50b2aaf900689b9ea0e6b339863f6de65260",
+      "markdown_sha256": "7ef84ccba93c795adb716026810e50b2aaf900689b9ea0e6b339863f6de65260",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥외시설물",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 205,
+      "source_id": 5719,
+      "source_sha256": "80cd05b1f7bb2c2d3dd67a6dfc1ce4325487a9c528f3f43798ef72e535987da9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 65",
+  "latest_key": "2024-12-10-5527",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2f31f83ff412af9dee5b4cded7131368775a636f1b6b648ce07fb93215bc684f",
+      "api_updated_at": "2024-12-12T17:20:00",
+      "code": "KCS 34 50 65",
+      "derived_sha256": {
+        "catalogue": "af9a47b9385987fc90ec26c98d2397b93dd7f067538a9fada92bdbb0050a7a38",
+        "keywords": "efda0e1caf136b65d73348c73915f77c7018d1b9adc3aa1d90ed8cbf5f9e8e01",
+        "references": "f77ad178ab9f443bdf5ce84e67d3058dd7e59a40aca08cce5663174e75ddf480"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5527",
+      "latest_markdown_sha256": "9936584912f9d003490d647ccb14ed712136c713af52b32c2f63462eb72eb7f1",
+      "markdown_sha256": "9936584912f9d003490d647ccb14ed712136c713af52b32c2f63462eb72eb7f1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경 급․배수 및 관수",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 307,
+      "source_id": 5527,
+      "source_sha256": "5c0f06eb80b760d3b30bf8afc56c44a28bac375c245e7ccb2593088c002b9099",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2065:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

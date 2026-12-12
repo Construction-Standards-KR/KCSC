@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 05",
+  "latest_key": "2024-12-10-5533",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f5627002fd71aa18b12e53c5e7109bca0c2f32acd4ac5a1eccfd717b15fc6cf5",
+      "api_updated_at": "2024-12-12T17:51:00",
+      "code": "KCS 34 70 05",
+      "derived_sha256": {
+        "catalogue": "9f4ee6be8cc180464413ddf2e955f329844ad274e3c8b7c435dfd3853e381af5",
+        "keywords": "cdf6e3fdf4ab37bc393408c5565443e2451d4119e86f97bfeab04f30db540417",
+        "references": "97d4a870b9830d292c5f1255fe1583830b19bf44195eb9637a3f690d0c726a70"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5533",
+      "latest_markdown_sha256": "ac22dc2689351539b6bf8c130dda5e693e9af01c34989396bff3fda13f3b91e5",
+      "markdown_sha256": "ac22dc2689351539b6bf8c130dda5e693e9af01c34989396bff3fda13f3b91e5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생태복원공통",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 146,
+      "source_id": 5533,
+      "source_sha256": "3dfa0725c3c69d4d5be000935082380654e49b72761ceacbe5f923929969854c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2005:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

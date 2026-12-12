@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 40 25",
+  "latest_key": "2024-12-10-5518",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d7231c321a539e59f26605088e56e3a1c4e4e0cd03befb62e3a68ec5a89a6c28",
+      "api_updated_at": "2024-12-12T16:51:00",
+      "code": "KCS 34 40 25",
+      "derived_sha256": {
+        "catalogue": "0b567367b9d48f0b9b11a28bb096dc386a088e561e5b08b77fe21488f983c097",
+        "keywords": "fdf0601210dd544c648005d85bf12a6f1523a51367dcf9d8b1330b514cabc0ef",
+        "references": "5d77aec6595515f3880de3fd3082a6c66c4cd4bf352f63645bc3b7d21a8aaffe"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5518",
+      "latest_markdown_sha256": "3caf9cd3efce7368630a219f280ec90894b2bc8f7fa28e517df6599360194b1f",
+      "markdown_sha256": "3caf9cd3efce7368630a219f280ec90894b2bc8f7fa28e517df6599360194b1f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "잔디식재",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 95,
+      "source_id": 5518,
+      "source_sha256": "1b044c586b49578dc44c9529f0dd60c18c19428c9f5ea9e84d7e795e1128d9dc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2040%2025:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

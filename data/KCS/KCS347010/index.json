@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 10",
+  "latest_key": "2024-12-10-5534",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "83bb6ec54b0c6c397ca02198f2eb443bcc88b9ac0587abf1b8178adcf3c5fef3",
+      "api_updated_at": "2024-12-12T17:51:00",
+      "code": "KCS 34 70 10",
+      "derived_sha256": {
+        "catalogue": "35dc115bb10961483d55dffe43d2906d6d68cb1ef1b3d3366cc1b91bd232dbcd",
+        "keywords": "0e92ce98430b946d52d625423b88c7140e576ba655fe7d9b4cddf292c109d071",
+        "references": "83054857ec92680e465471a294e2520ae99419cd10d0e670aa5c1a8a4c279b8b"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5534",
+      "latest_markdown_sha256": "63cf538c4569bdec4785a43a8e8a3307b1f06174d82934b03c28862b3996420f",
+      "markdown_sha256": "63cf538c4569bdec4785a43a8e8a3307b1f06174d82934b03c28862b3996420f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자연친화적 하천조경",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 452,
+      "source_id": 5534,
+      "source_sha256": "b6febe2d1ed79bf37fdccfe455258cb42cc94ab375ee5f6239bb588ed2db2829",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2010:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

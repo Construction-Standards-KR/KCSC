@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 60 25",
+  "latest_key": "2024-12-10-5532",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b6daec7661004b85733e5fb430727e6208e612f630a1c72c71c74124429240dd",
+      "api_updated_at": "2024-12-12T17:44:00",
+      "code": "KCS 34 60 25",
+      "derived_sha256": {
+        "catalogue": "272f16d4bc6881af17c92297bdafc7a2cbd806ce5e2aac25200295f14f88a037",
+        "keywords": "f7ff256d1b1f14ebe238ac1cd0f3072c8fc898b4dd9555f7ee2ac3ead9b7fee5",
+        "references": "9ff8f702f3abc6a1e1326f97b029ce3f82ba78ab94fbeda73a9625b0965cc322"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5532",
+      "latest_markdown_sha256": "8756938664aef1954e9195d964f799d7e9fb6e341835fc6a8acda3b08a72c240",
+      "markdown_sha256": "8756938664aef1954e9195d964f799d7e9fb6e341835fc6a8acda3b08a72c240",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경포장경계",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 50,
+      "source_id": 5532,
+      "source_sha256": "642c13b730a41fa316a87fdcb1ca0d27ead48be62465a430f8353d540967927f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2060%2025:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

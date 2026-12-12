@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 15",
+  "latest_key": "2024-12-10-5535",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c8b63fa82a7814f50de205425c6c722625a81206d4c40fd1e449de227df3ef17",
+      "api_updated_at": "2024-12-12T17:51:00",
+      "code": "KCS 34 70 15",
+      "derived_sha256": {
+        "catalogue": "5188e7c7726cd6e4422f43ee43587051f8414d6a6c3c246eb0c8bf049cd28b5b",
+        "keywords": "14d1d81d5acdab7762986e426ffdba21d6805dfacc22f1fec6b69060be6e2f33",
+        "references": "42f25e70c41d68c120dbe8eab90905c54c30f7f9c27c7e9b2f2dbbd5c306aa74"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5535",
+      "latest_markdown_sha256": "647572b9e6435aba04ac4d08b1040824bdba8a3beba416886a14e67bee01cf62",
+      "markdown_sha256": "647572b9e6435aba04ac4d08b1040824bdba8a3beba416886a14e67bee01cf62",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자연친화형 빗물처리시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 37,
+      "source_id": 5535,
+      "source_sha256": "30c4d0f47bebefb9a2810222a42ce201740d969b7c9a7e4df49cf1d18377d957",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

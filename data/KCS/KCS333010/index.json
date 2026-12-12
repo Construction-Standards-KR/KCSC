@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 10",
+  "latest_key": "2026-02-23-5863",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9e3d1050fc3459664b1d640465dcb7ba1ff523bb2e3e68cc203d28bcfd022026",
+      "api_updated_at": "2026-02-24T10:02:40.404283",
+      "code": "KCS 33 30 10",
+      "derived_sha256": {
+        "catalogue": "37370522219bab3fccb5126ec4e63793a14f7cf9e41c82d1d1a80dab5f4d9b8e",
+        "keywords": "28ddde1e11b557fef89f8722d5edda2b79589bd9f1fb5289534e92d9de702656",
+        "references": "36ed5d2b8faf64aac7ba5a8e292a2e5e4b47360905bcd219644d0cd0899913e4"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5863",
+      "latest_markdown_sha256": "dcacef5af7ba2b9febbf961b093dd3fe2cf307c1aa850305f0e9e0f4b4d1c12f",
+      "markdown_sha256": "dcacef5af7ba2b9febbf961b093dd3fe2cf307c1aa850305f0e9e0f4b4d1c12f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가스터빈,발전기 및 부속설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 184,
+      "source_id": 5863,
+      "source_sha256": "53de715700db006e8ad58bebe28f5ac9fe2aeb20be4b065e7fc9f9c85f474501",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

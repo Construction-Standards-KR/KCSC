@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 60 25",
+  "latest_key": "2026-02-23-5890",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "164238803a008b1349860957359b8f4abb2bd5203300ebb83fdd513ad7d458b7",
+      "api_updated_at": "2026-02-24T10:53:34.708251",
+      "code": "KCS 33 60 25",
+      "derived_sha256": {
+        "catalogue": "9286ae6ed6a985817c9576a7d9049c1a104cb6d4dbb9e01d9c0d1fcaa4412e38",
+        "keywords": "e793ec69e940d02ae9e49c16e47ebdd8773f50336382a0e4192a2b4c2a5721b8",
+        "references": "6765224861af15407030023a6a5429f2e8b8b7286d8069ca9b5542b71609868b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5890",
+      "latest_markdown_sha256": "e85e386a3415f852ce8696babf748b319f3d91b31d7bd1b71c7ea3823be69721",
+      "markdown_sha256": "e85e386a3415f852ce8696babf748b319f3d91b31d7bd1b71c7ea3823be69721",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "부대설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 120,
+      "source_id": 5890,
+      "source_sha256": "584ed1f7293201a941687be7bc6c95af89bd4d705a46803060df9b1442d23136",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2060%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

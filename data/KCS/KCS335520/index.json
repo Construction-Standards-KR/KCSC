@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 55 20",
+  "latest_key": "2026-02-23-5885",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b6ab5612ee4829afffc927a474658015461c6de70d4ccc61a25a6f08717aca96",
+      "api_updated_at": "2026-02-24T10:49:31.571577",
+      "code": "KCS 33 55 20",
+      "derived_sha256": {
+        "catalogue": "a66a49c5cd0d16370dcf1d00901b6ba5e6116ff90155a2ff9e13f034af956468",
+        "keywords": "170dda205a935dbdf6cb0b8e5c0160bf8c452618934c0fec69cfd5187049878c",
+        "references": "98a9965ffeffc38840cf2961db5296d219e60fbbcc961b262275c198b3014fef"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5885",
+      "latest_markdown_sha256": "89c6ba10d012bd7564bc9714f6d2546e67287c5436c691e77773a447f08cd661",
+      "markdown_sha256": "89c6ba10d012bd7564bc9714f6d2546e67287c5436c691e77773a447f08cd661",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생활폐기물 이송관로 및 집하시설 자동제어설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 77,
+      "source_id": 5885,
+      "source_sha256": "04332ff7ae391a2ab02bdd6be94cd394af6a0e5c65ff0e6ed1e7636ef90cdb76",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2055%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

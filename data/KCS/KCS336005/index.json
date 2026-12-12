@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 60 05",
+  "latest_key": "2026-02-23-5886",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2819fda3009e2a85d9aba3ea4cd9e87271231c8d00e45e52b4e308a75c6fc996",
+      "api_updated_at": "2026-02-24T10:50:52.958096",
+      "code": "KCS 33 60 05",
+      "derived_sha256": {
+        "catalogue": "01b89e05a9d106ae6bea51ed6bb5adfd5d7362b10bbdbcf6b75a327515e3c9f4",
+        "keywords": "815ea496c684a7d0af505cf20e90d795a2f5e3689130189e6f8ae3d4acb819b3",
+        "references": "0567d85a0b96bc5f3795b0ab208154348a85cfce45737f376584b8581b6fd2e7"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5886",
+      "latest_markdown_sha256": "a5e3e25f6119804be213a5cf319d4ad3d5879de59eb600036417b264783789be",
+      "markdown_sha256": "a5e3e25f6119804be213a5cf319d4ad3d5879de59eb600036417b264783789be",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "중수처리시설공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 122,
+      "source_id": 5886,
+      "source_sha256": "8dc702952bdf0c383d542eb8adff68aeb35d732296f5914c33cbf5f38262c2a6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2060%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

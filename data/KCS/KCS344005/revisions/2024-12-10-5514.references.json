@@ -1,0 +1,180 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 34 20 10 (3.4)"
+      ],
+      "source_code": "KCS344005_010503_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS342010",
+        "code": "KCS342010_0304",
+        "id": "KCS342010_0304",
+        "kind": "section",
+        "revision": "2024-12-10-5512"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 34 20 10 (3.4)"
+      ],
+      "source_code": "KCS344005_0106_04",
+      "target": {
+        "appendix": "",
+        "book": "KCS342010",
+        "code": "KCS342010_0304",
+        "id": "KCS342010_0304",
+        "kind": "section",
+        "revision": "2024-12-10-5512"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 34 30 10 (3.1.1)"
+      ],
+      "source_code": "KCS344005_0106_07",
+      "target": {
+        "appendix": "",
+        "book": "KCS343010",
+        "code": "KCS343010_030101",
+        "id": "KCS343010_030101",
+        "kind": "section",
+        "revision": "2024-12-10-5513"
+      }
+    },
+    {
+      "evidence": [
+        "1.2"
+      ],
+      "source_code": "KCS344005_0201_02_01_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS344005",
+        "code": "KCS344005_0102",
+        "id": "KCS344005_0102",
+        "kind": "section",
+        "revision": "2024-12-10-5514"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 34 20 10 (3.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS344005_010503_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS342010",
+          "code": "KCS342010_0304",
+          "id": "KCS342010_0304",
+          "kind": "section",
+          "revision": "2024-12-10-5512"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 34 20 10 (3.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS344005_0106_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS342010",
+          "code": "KCS342010_0304",
+          "id": "KCS342010_0304",
+          "kind": "section",
+          "revision": "2024-12-10-5512"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 34 30 10 (3.1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS344005_0106_07",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS343010",
+          "code": "KCS343010_030101",
+          "id": "KCS343010_030101",
+          "kind": "section",
+          "revision": "2024-12-10-5513"
+        }
+      ]
+    },
+    {
+      "expression": "1.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS344005_0201_02_01_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS344005",
+          "code": "KCS344005_0102",
+          "id": "KCS344005_0102",
+          "kind": "section",
+          "revision": "2024-12-10-5514"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS344005",
+    "key": "2024-12-10-5514",
+    "revision_date": "2024-12-10",
+    "source_id": 5514
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 34 30 10 (3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS344005_0106_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS343010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 34 10 00 (1.7.5)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS344005_0106_11_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS341000",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "07",
+          "05"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

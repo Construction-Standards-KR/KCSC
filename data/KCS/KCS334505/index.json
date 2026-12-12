@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 45 05",
+  "latest_key": "2026-02-23-5876",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "95e9ec8cb661e91c5662b3c90c79010e4161f030bdc2c2f385f2479c02520367",
+      "api_updated_at": "2026-02-24T10:34:15.088956",
+      "code": "KCS 33 45 05",
+      "derived_sha256": {
+        "catalogue": "8094ef6bfd310d6d3fbbb69169804fbb0e334d8c3708442b0a72a32d8b6da0c9",
+        "keywords": "11838136b302f8cf8ccbd876f6fd5d73a91e189020e55b05f826e9280686a8e0",
+        "references": "082b0b141571c3b794940bb46a10c76d8884c5b9fbf6fa02182f051ee2cf95de"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5876",
+      "latest_markdown_sha256": "be6cbc90a08db707e0362f3449058c59f7731bbea091a15d6204d82bd2054943",
+      "markdown_sha256": "be6cbc90a08db707e0362f3449058c59f7731bbea091a15d6204d82bd2054943",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가스공급시설공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 97,
+      "source_id": 5876,
+      "source_sha256": "551a7f175aef459cc603ff0e55e923844f78727f1797edfe0ac7c644dd841ab1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2045%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 30",
+  "latest_key": "2026-02-23-5867",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3ecbe09e6e8ba4ede47a849125244451aa4158aaf3ba7910b8e3344d19fb0aff",
+      "api_updated_at": "2026-02-24T10:19:50.40086",
+      "code": "KCS 33 30 30",
+      "derived_sha256": {
+        "catalogue": "e8466fe6d96c8a3b1391cfae9c52f878718bc304523a692ead649c90d8ce64aa",
+        "keywords": "2a6ec468003b68f0281d1cdcb9982e472322678501c716e9b1c2e031684b8228",
+        "references": "01d5a0df3c232b18fabee85e330ce257a63aeab5136b9016bf1d4956af28c76c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5867",
+      "latest_markdown_sha256": "377cdf5ca399977af1b9059d18148d42bcd70b5e0760460d6370a9380f8b8fbb",
+      "markdown_sha256": "377cdf5ca399977af1b9059d18148d42bcd70b5e0760460d6370a9380f8b8fbb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "발전설비건물배관공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 59,
+      "source_id": 5867,
+      "source_sha256": "74a499240f2c74ee05623ae07897426fa29b4f2e126406d0ab5a6f6d6549c893",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2030:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

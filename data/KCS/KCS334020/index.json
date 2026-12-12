@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 40 20",
+  "latest_key": "2026-02-23-5875",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e37aae5e9f3bb67dce7a62093c7ae33bb1820dd39aa997c5629fe5306deee37d",
+      "api_updated_at": "2026-02-24T10:33:00.619279",
+      "code": "KCS 33 40 20",
+      "derived_sha256": {
+        "catalogue": "1313cb3c72fa52d541c463a9ce0524ac01703ccd9f607cbecdf0ad7a8ec27099",
+        "keywords": "419a067584bd709d473990b4f168a1526f6c4dc3b523ef8e49b4bb330864b66f",
+        "references": "0804f96f51d7fe95fac8d975c0998b538473ed4099d57def9c52df64ed1c31a6"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5875",
+      "latest_markdown_sha256": "c045ec2956e92ca929e31c6f37c30e0cd455dc816e650eaa71912c3e289571a0",
+      "markdown_sha256": "c045ec2956e92ca929e31c6f37c30e0cd455dc816e650eaa71912c3e289571a0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "송유관 공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 280,
+      "source_id": 5875,
+      "source_sha256": "b75ea2066e210fd50ee8b4d87e737ad87902cc43a0aff981e151b9088150d4f9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2040%2020:2026-02-23",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

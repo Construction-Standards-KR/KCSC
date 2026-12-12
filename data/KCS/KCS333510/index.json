@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 35 10",
+  "latest_key": "2026-02-23-5870",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2370536686cff87223e0a2e5279b97677e1e371d5b30f67aaf8c995ab8f3d762",
+      "api_updated_at": "2026-02-24T10:23:52.054823",
+      "code": "KCS 33 35 10",
+      "derived_sha256": {
+        "catalogue": "cf515c98ba01bddd0f0ea9bbdbcc99f7a25bfdabe0eb3ba0faefbfa0d41967bd",
+        "keywords": "1bf61c3916c1369984b38c790cf4d4c65360890f051f22d5780d3125fd47912a",
+        "references": "6084dc1dc4b7685ef19a08e121e965bbcee6a61c7474510cfe29640dc2ff480f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5870",
+      "latest_markdown_sha256": "7ed49ac582a8c289f3a7e3c262657c834d379dfef4594d6b0a8e0b8c4c2aa709",
+      "markdown_sha256": "7ed49ac582a8c289f3a7e3c262657c834d379dfef4594d6b0a8e0b8c4c2aa709",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "열생산시설공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 244,
+      "source_id": 5870,
+      "source_sha256": "b5cb6caff3d5425fada67e94a26a06fccb72cb9f22c0f9791d930bc17a8c3e1f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2035%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

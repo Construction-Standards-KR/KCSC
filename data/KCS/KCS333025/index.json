@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 25",
+  "latest_key": "2026-02-23-5866",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2b0dcd15fa3a3f1a759159c5fb92fd2cf5679530ad11309fe508ebbd18e8575a",
+      "api_updated_at": "2026-02-24T10:18:43.033327",
+      "code": "KCS 33 30 25",
+      "derived_sha256": {
+        "catalogue": "f87aaacc75a2b46ff3fb174ba4474009f1a4b1f87284deaa8013b12373e64b6f",
+        "keywords": "bb0ddda9d7deab77feabef9612912da548773b60aa68bca83cc51885af85d4b3",
+        "references": "16ebb9e74b982ed2498dd85dd67aa9c2cda4c4a1e5dfdce160b5dd9dcff590b8"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5866",
+      "latest_markdown_sha256": "accef4ba912b423a0ed5a6993d83d17ba711a717a1a3dbaaa8ddd51f682ea0ad",
+      "markdown_sha256": "accef4ba912b423a0ed5a6993d83d17ba711a717a1a3dbaaa8ddd51f682ea0ad",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "복수급수냉각수공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 122,
+      "source_id": 5866,
+      "source_sha256": "002d47ce3904f3a6f04c385589ccc846969f6e6472960a397bff852283f43d82",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

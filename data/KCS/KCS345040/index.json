@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 40",
+  "latest_key": "2024-12-10-5525",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8258b9ff5bca9bd81c750dafaa778c82caa9773edfe327901f6f0a7b41bbddb2",
+      "api_updated_at": "2024-12-12T17:19:00",
+      "code": "KCS 34 50 40",
+      "derived_sha256": {
+        "catalogue": "319d61a520ad450e572d3097efda94346c4d1e59611fb15d7f24d20b3ba9530d",
+        "keywords": "ea866c02c7562cd626b269c24399c856f10f5a0da3d2c8dab535198afe0f31d7",
+        "references": "bbb81a8a4d9bab70627e95461f4ac5333148e0171e938fe6caf4dbcacdda51aa"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5525",
+      "latest_markdown_sha256": "398ddf7fae430173562201ee2f354abaf8995afec071af31408881addc202381",
+      "markdown_sha256": "398ddf7fae430173562201ee2f354abaf8995afec071af31408881addc202381",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "환경조형시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 16,
+      "source_id": 5525,
+      "source_sha256": "55169cb909064202fe98462b5a7eca14e3b2a94c33d48d219effe0f810ac0470",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2040:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KCS 34 40 05",
+  "latest_key": "2024-12-10-5514",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0089633c1a40eb19b433762d54a040e33f34edd7d34bb010143bd222e773b46e",
+      "api_updated_at": "2024-12-12T16:48:00",
+      "code": "KCS 34 40 05",
+      "derived_sha256": {
+        "catalogue": "8553deb8ac72bc9153638d70117fe68c11876764a93c322a0554537577680b6f",
+        "keywords": "e2c0bd13f2d6c07319cae508864bffca01a321a5b8fe320fcc4a47c2a258447d",
+        "references": "f83291a48cc6d3bdf4e7d017c985127aec9e744e9068fe1acef113643801a947"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5514",
+      "latest_markdown_sha256": "b2537b909c9016dfbc73cf8560b2ccec8999029ec407713ee3ac692fbbdf87c2",
+      "markdown_sha256": "e9af1a1bbc3e852d7145d8fa02a0d12d8c2cd7b2a48e1ecb4cfa14ef02405e31",
+      "media": [
+        "204a879a2346cb3f95c5ae453b217b625f632c204cf51d70615bf6044fd4fee7.png"
+      ],
+      "media_occurrences": 1,
+      "name": "식재공통",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 89,
+      "source_id": 5514,
+      "source_sha256": "eb324e8f39873efe5540613652ad42a6ab67951d565a2bb61f8b3b85b2fa5e54",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2040%2005:2024-12-10",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

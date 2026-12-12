@@ -1,0 +1,636 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS333030",
+    "key": "2026-02-23-5867",
+    "revision_date": "2026-02-23",
+    "source_id": 5867
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0101",
+      "keywords": [
+        "적용범위",
+        "기준은 열병합발전시설의 경계선을 기준하여",
+        "발전시설",
+        "배관",
+        "지역난방용 배관을 제외한 배관의",
+        "설계 제작",
+        "설치",
+        "배관재 등에 적용된다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0102",
+      "keywords": [
+        "참고 기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0102_01",
+      "keywords": [
+        "참고 기준",
+        "KCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0102_02",
+      "keywords": [
+        "참고 기준",
+        "KCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0102_03",
+      "keywords": [
+        "참고 기준",
+        "파이프제작협회 PFI"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0103",
+      "keywords": [
+        "지급자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0103_01",
+      "keywords": [
+        "지급자재",
+        "주증기",
+        "바이패스 계통 배관자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0103_02",
+      "keywords": [
+        "지급자재",
+        "복수",
+        "급수계통 배관자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0103_03",
+      "keywords": [
+        "지급자재",
+        "보조 증기 계통",
+        "밀봉용 증기공급 배관자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0103_04",
+      "keywords": [
+        "지급자재",
+        "기타 발주자가 공급하는 배관자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0104",
+      "keywords": [
+        "시스템 허용오차",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0105",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_01",
+      "keywords": [
+        "제출물",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02",
+      "keywords": [
+        "제출물",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_01",
+      "keywords": [
+        "제출물",
+        "시공 상세도면"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_02",
+      "keywords": [
+        "제출물",
+        "시공 상세도면 책임"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_03",
+      "keywords": [
+        "제출물",
+        "시공 상세도면 요구사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_04",
+      "keywords": [
+        "제출물",
+        "제품자료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_05",
+      "keywords": [
+        "제출물",
+        "제작자의 자격"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_06",
+      "keywords": [
+        "제출물",
+        "시공계획서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_07",
+      "keywords": [
+        "제출물",
+        "견본"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_08",
+      "keywords": [
+        "제출물",
+        "품질보증서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_09",
+      "keywords": [
+        "제출물",
+        "확인서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0105_02_10",
+      "keywords": [
+        "제출물",
+        "품질인증서류"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0106",
+      "keywords": [
+        "공사기록서류",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0107",
+      "keywords": [
+        "품질보증"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_01",
+      "keywords": [
+        "품질보증",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_02",
+      "keywords": [
+        "품질보증",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_02_01",
+      "keywords": [
+        "품질보증",
+        "자격"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_02_02",
+      "keywords": [
+        "품질보증",
+        "현장견본"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_02_03",
+      "keywords": [
+        "품질보증",
+        "시험시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0107_02_04",
+      "keywords": [
+        "품질보증",
+        "공사",
+        "협의"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0108",
+      "keywords": [
+        "운반",
+        "보관",
+        "취급",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0109",
+      "keywords": [
+        "환경요구사항",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0110",
+      "keywords": [
+        "현장수량 검측",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0111",
+      "keywords": [
+        "공정계획",
+        "공정표에 따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0112",
+      "keywords": [
+        "공정과의 협력작업",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0113",
+      "keywords": [
+        "유지관리 장비",
+        "자재",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0114",
+      "keywords": [
+        "여유자재",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_02_01",
+      "keywords": [
+        "자재",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_02_02",
+      "keywords": [
+        "자재",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_02_03",
+      "keywords": [
+        "자재",
+        "배관 자재는 금속관과 비금속관으로",
+        "구분된다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_02_04",
+      "keywords": [
+        "자재",
+        "배관부속",
+        "재질은 배관내부의 압력",
+        "온도",
+        "화학적 조건을 고려하고",
+        "해당자재들이 물리적",
+        "화학적으로 충분한 내구성을 갖추도록",
+        "하여 문제가 없도록 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0301",
+      "keywords": [
+        "시공기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0301_01",
+      "keywords": [
+        "시공기준",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0301_02",
+      "keywords": [
+        "시공기준",
+        "배관 열응력 해석을 수행한",
+        "고온고압의 증기배관은 반드시 배관",
+        "서포트 형식을 설계서와 일치하도록",
+        "하여 서포트 변경 등에",
+        "따른 배관 열팽창 불균형으로",
+        "의한 사고를 예방하도록 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS333030_0302",
+      "keywords": [
+        "현장품질관리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01",
+      "keywords": [
+        "현장품질관리",
+        "수급인은 아래 열거한 사항들에",
+        "대한 작업절차서를 발주자에게 제출하여",
+        "승인을 얻은",
+        "작업에 착수한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_01",
+      "keywords": [
+        "현장품질관리",
+        "제작 fabrication"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_02",
+      "keywords": [
+        "현장품질관리",
+        "재질의 종류 material group",
+        "배관 두께별 용접"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_03",
+      "keywords": [
+        "현장품질관리",
+        "용접 보수 performing repair",
+        "of welds"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_04",
+      "keywords": [
+        "현장품질관리",
+        "세척 cleaning"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_05",
+      "keywords": [
+        "현장품질관리",
+        "수압 시험 hydrostatic test"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_06",
+      "keywords": [
+        "현장품질관리",
+        "현장 자재 인수 시의",
+        "검사",
+        "취급",
+        "저장"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_07",
+      "keywords": [
+        "현장품질관리",
+        "용접사 기량 시험 welder",
+        "qualification test"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_08",
+      "keywords": [
+        "현장품질관리",
+        "열처리 heat treatment"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_01_09",
+      "keywords": [
+        "현장품질관리",
+        "용접 절차서 인증 기록",
+        "procedure qualification record"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_02",
+      "keywords": [
+        "현장품질관리",
+        "수급인은 제작",
+        "용접",
+        "보수",
+        "수압시험",
+        "비파괴검사를 행한 모든 배관재의",
+        "기록을 발주자에 제출함은 물론",
+        "현장에 보관한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_03",
+      "keywords": [
+        "현장품질관리",
+        "수급인은 제작",
+        "설치",
+        "모든 배관재",
+        "부속재의 기능을 신뢰할",
+        "있도록 품질 관리에 최선을",
+        "다한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_04",
+      "keywords": [
+        "현장품질관리",
+        "수급인은 발주자가 영구 보관할",
+        "있는 수급인 지입과 관련된",
+        "기자재의 준공도면을 제출토록 하며",
+        "여기에는 현장 설치와 설계도면과의",
+        "전반적이고 구체적인 차이점이 정확히",
+        "기록한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_05",
+      "keywords": [
+        "현장품질관리",
+        "수급인은 규격서와 일치하지 않는",
+        "절차서를 적용하거나 설계 변경사항이",
+        "있을 즉시 발주자에",
+        "보고한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_06",
+      "keywords": [
+        "현장품질관리",
+        "보수에 관한 보고서에는 결함의",
+        "내용",
+        "보수방법",
+        "비파괴검사 결과 등이 기록한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_07",
+      "keywords": [
+        "현장품질관리",
+        "열처리에 대한 보고서에는",
+        "온도측정기에 의하여 측정된 온도가",
+        "초과하였을 열처리 전기간에",
+        "걸쳐",
+        "온도측정기가 기록한 온도가 기록한다",
+        "보고서에는 배관조립번호",
+        "용접점",
+        "굽힘부의 번호",
+        "기타 날짜와 시간 등이",
+        "기록한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_08",
+      "keywords": [
+        "현장품질관리",
+        "공사범위는 기자재 제작업체의 기술",
+        "규격 확정에 따라 용량",
+        "수량",
+        "중량 등의 증감으로 인한",
+        "물량 변동",
+        "설계 변경을",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS333030_0302_09",
+      "keywords": [
+        "현장품질관리",
+        "수급인 저압 배관에 대한",
+        "배관자재 규격은 추후 작성되는",
+        "배관재질 등급표에 따라야 한다"
+      ]
+    }
+  ]
+}

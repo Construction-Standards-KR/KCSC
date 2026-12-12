@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 15",
+  "latest_key": "2026-02-23-5864",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4e4120fd809a2d08044cff1778b5de7035319203933fd5ab9cc4e1f85717a0ab",
+      "api_updated_at": "2026-02-24T10:15:21.801817",
+      "code": "KCS 33 30 15",
+      "derived_sha256": {
+        "catalogue": "afa4cbfddb336402759aadb5a36bfde7bae236282c2cabc84ddf37641f9da40e",
+        "keywords": "42f7dfadbed283b190819588c3dd234804cfa660154cef392cf472e07a8561e2",
+        "references": "fee4be17574314597933a0611dbb3ef7c045aa8245540e468ca1e750ee57f39f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5864",
+      "latest_markdown_sha256": "f11ec1e5eb220f39af19a6d69a45b4aa78ee5145a7990e03ed981c85a4c5379b",
+      "markdown_sha256": "f11ec1e5eb220f39af19a6d69a45b4aa78ee5145a7990e03ed981c85a4c5379b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배열회수보일러공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 141,
+      "source_id": 5864,
+      "source_sha256": "a5ef8d9ac786b0cdf6788f6010efb924a37103f37a1ef42926c202affc1da01d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

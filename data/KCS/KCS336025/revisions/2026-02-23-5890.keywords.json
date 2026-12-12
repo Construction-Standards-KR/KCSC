@@ -1,0 +1,1433 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS336025",
+    "key": "2026-02-23-5890",
+    "revision_date": "2026-02-23",
+    "source_id": 5890
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101",
+      "keywords": [
+        "적용범위",
+        "기준은 중수처리시설의 부대설비공사로서 슬러지",
+        "sludge 처리설비",
+        "탈취설비",
+        "배관",
+        "부속품",
+        "밸브 valve",
+        "등으로 구성되는 처리수 분배",
+        "이용 설비의 제작",
+        "공급",
+        "인수",
+        "저장",
+        "설치",
+        "품질관리",
+        "시험",
+        "시운전 등에 적용한다 수급인이",
+        "수행할 일체의 업무를 포함하며",
+        "주요내용은 아래와 같다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101_01",
+      "keywords": [
+        "적용범위",
+        "슬러지 sludge 처리설비",
+        "탈취설비",
+        "처리수 분배",
+        "이용 설비의 제작",
+        "공급"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101_02",
+      "keywords": [
+        "적용범위",
+        "슬러지 sludge 처리설비",
+        "탈취설비",
+        "처리수 분배",
+        "이용 설비의 인수",
+        "보관",
+        "설치에 관한 사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101_03",
+      "keywords": [
+        "적용범위",
+        "슬러지 sludge 처리설비",
+        "탈취설비",
+        "처리수 분배",
+        "이용 설비 설치",
+        "시운전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101_04",
+      "keywords": [
+        "적용범위",
+        "품질관리",
+        "검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0101_05",
+      "keywords": [
+        "적용범위",
+        "관련 공사와의 연계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0102",
+      "keywords": [
+        "참고 기준",
+        "KS",
+        "주철 MPa Y형 증기",
+        "여과기 KS",
+        "나사식 가단 주철제",
+        "이음쇠 KS",
+        "청동 밸브 valve KS",
+        "제수밸브 valve KS",
+        "버터플라이밸브 butterfly valve KS",
+        "주철밸브 valve KS",
+        "열간 압연 스테인리스 stainless",
+        "강판",
+        "강대 KS",
+        "상수도용 도복장 강관 KS",
+        "상수도용 도복장 강관 이형관",
+        "수도용 액상 에폭시 epoxy",
+        "수지 도료",
+        "도장 방법 KS",
+        "수도용 플라스틱 plastic 배관시스템",
+        "system",
+        "폴리에틸렌 PE",
+        "폴리에틸렌관 PE",
+        "이음관 KS",
+        "고무 제품 분석 방법",
+        "일반용",
+        "고무 벨트 belt KS",
+        "방진 고무용 고무 재료",
+        "고무 용어 KS",
+        "고무 라이닝 lining 제품의",
+        "제작 기준 MSS SP",
+        "배관 행거 hanger",
+        "지지물 MSS SP 버터플라이밸브",
+        "butterfly valve MSS SP",
+        "주철제 플러그 밸브 plug",
+        "valve MSS SP 배관",
+        "행거 hanger",
+        "지지물 제작",
+        "설치 요령 AWWA",
+        "고무 실링 버터플라이밸브 rubber",
+        "sealing butterfly valve",
+        "대한 기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0103",
+      "keywords": [
+        "시스템 system 설명"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0103_01",
+      "keywords": [
+        "시스템 system 설명",
+        "슬러지 sludge 처리설비는 원수",
+        "중에 포함되어 있는 고형물을",
+        "공정 밖으로 제거하고 탈수",
+        "압착하여",
+        "처리장으로 반출하는 기능을 가지고",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0103_02",
+      "keywords": [
+        "시스템 system 설명",
+        "탈취설비는 중수처리공정 중에 발생되는",
+        "악취를 포집하여 처리하여 기준치",
+        "이상의 공기를 배출하는 기능을",
+        "갖는다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0103_03",
+      "keywords": [
+        "시스템 system 설명",
+        "처리수 분배설비는 배관",
+        "부속품",
+        "밸브 valve",
+        "보온재 등으로 구성되며",
+        "사용처에 적합한 재이용수의 공급",
+        "분배기능을 갖는다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_0103_04",
+      "keywords": [
+        "시스템 system 설명",
+        "기기별 세부사항은 승인된 기기",
+        "공급자 도서에 기술된 설명에",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_010401",
+      "keywords": [
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_010402",
+      "keywords": [
+        "기기 공급자가 제출하는 설치지침서",
+        "또는 관련도면을 참조하여 설치계획서를",
+        "제출한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_010403",
+      "keywords": [
+        "슬러지 sludge 처리설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010403_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "시공 상세도면",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010403_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "기타 공사와 관련된 도면",
+        "자료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_010404",
+      "keywords": [
+        "탈취설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010404_01",
+      "keywords": [
+        "탈취설비",
+        "탈취기 시공상세도면"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010404_02",
+      "keywords": [
+        "탈취설비",
+        "최대",
+        "정격",
+        "최소조건의 시험보고서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010404_03",
+      "keywords": [
+        "탈취설비",
+        "탈취기의 효율",
+        "성능곡선도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010404_04",
+      "keywords": [
+        "탈취설비",
+        "탈취필터 filter",
+        "성적서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010404_05",
+      "keywords": [
+        "탈취설비",
+        "기타 공사와 관련된 도면",
+        "자료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_010405",
+      "keywords": [
+        "처리수 분배설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010405_01",
+      "keywords": [
+        "처리수 분배설비",
+        "평면도",
+        "입면도",
+        "기기 배치도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010405_02",
+      "keywords": [
+        "처리수 분배설비",
+        "배관도 평면도",
+        "입면도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010405_03",
+      "keywords": [
+        "처리수 분배설비",
+        "배관 지지표시 도면",
+        "표준도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_010405_04",
+      "keywords": [
+        "처리수 분배설비",
+        "기타 공사와 관련된 도면",
+        "자료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0201",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020101",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020101_01",
+      "keywords": [
+        "공통사항",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020101_02",
+      "keywords": [
+        "공통사항",
+        "승인된 기기 제작업체의 규격서",
+        "관련규격에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020102",
+      "keywords": [
+        "슬러지 sludge 처리설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020102_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "원심식 농축기",
+        "탈수기",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020102_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "케익 호퍼 cake hopper",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020102_03",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "모노펌프 mono pump",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020102_04",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020103",
+      "keywords": [
+        "탈취설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01",
+      "keywords": [
+        "탈취설비",
+        "건식탈취기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01_01",
+      "keywords": [
+        "탈취설비",
+        "본체 KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01_02",
+      "keywords": [
+        "탈취설비",
+        "탈취제 지지판 KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01_03",
+      "keywords": [
+        "탈취설비",
+        "제습용 가열기 KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01_04",
+      "keywords": [
+        "탈취설비",
+        "스프레이 노즐 spray nozzle",
+        "STS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_01_05",
+      "keywords": [
+        "탈취설비",
+        "탈취 컨테이너 container STS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020103_02",
+      "keywords": [
+        "탈취설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020104",
+      "keywords": [
+        "처리수 분배설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01",
+      "keywords": [
+        "처리수 분배설비",
+        "배관재",
+        "피팅 fitting"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_01",
+      "keywords": [
+        "처리수 분배설비",
+        "강관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_01_01",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_01_02",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_01_03",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_02",
+      "keywords": [
+        "처리수 분배설비",
+        "소구경 강관 강관의 직경이",
+        "mm 미만인 경우에는",
+        "규격에 따를"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_02_01",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_02_02",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_02_03",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_02_04",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_03",
+      "keywords": [
+        "처리수 분배설비",
+        "스테인리스 stainless 강관 KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_04",
+      "keywords": [
+        "처리수 분배설비",
+        "도복장 강관",
+        "이형관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_04_01",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_04_02",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_04_03",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_05",
+      "keywords": [
+        "처리수 분배설비",
+        "PE"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_05_01",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_01_05_02",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02",
+      "keywords": [
+        "처리수 분배설비",
+        "밸브 valve"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_01",
+      "keywords": [
+        "처리수 분배설비",
+        "관경 mm KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_02",
+      "keywords": [
+        "처리수 분배설비",
+        "관경 mm 초과 KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_03",
+      "keywords": [
+        "처리수 분배설비",
+        "슬루스 밸브 sluice valve",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_04",
+      "keywords": [
+        "처리수 분배설비",
+        "버터플라이 밸브 butterfly valve"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_04_01",
+      "keywords": [
+        "처리수 분배설비",
+        "AWWA"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_04_02",
+      "keywords": [
+        "처리수 분배설비",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_05",
+      "keywords": [
+        "처리수 분배설비",
+        "게이트 밸브 gate valve",
+        "KS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020104_02_06",
+      "keywords": [
+        "처리수 분배설비",
+        "스윙 체크밸브 swing check",
+        "valve KS"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0202",
+      "keywords": [
+        "구성품"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020201",
+      "keywords": [
+        "슬러지 sludge 처리설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "원심식 농축기",
+        "탈수기",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "케익 호퍼 cake hopper",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_03",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "벨트압착기 belt press",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_04",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "필터압착기 filter press",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_05",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "모노펌프 mono pump",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020201_06",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020202",
+      "keywords": [
+        "탈취설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020202_01",
+      "keywords": [
+        "탈취설비",
+        "건식탈취기",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020202_02",
+      "keywords": [
+        "탈취설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020203",
+      "keywords": [
+        "처리수 분배설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020203_01",
+      "keywords": [
+        "처리수 분배설비",
+        "자동 용수공급장치",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020203_02",
+      "keywords": [
+        "처리수 분배설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0203",
+      "keywords": [
+        "조립"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020301",
+      "keywords": [
+        "탈취설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020301_01",
+      "keywords": [
+        "탈취설비",
+        "탈취기",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020301_02",
+      "keywords": [
+        "탈취설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_020302",
+      "keywords": [
+        "처리수 분배설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020302_01",
+      "keywords": [
+        "처리수 분배설비",
+        "자동 용수공급장치",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_020302_02",
+      "keywords": [
+        "처리수 분배설비",
+        "기타 사항은 승인된 제작업체",
+        "제품 시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0301",
+      "keywords": [
+        "작업준비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030101",
+      "keywords": [
+        "일반사항",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_030102",
+      "keywords": [
+        "처리수 분배설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_01",
+      "keywords": [
+        "처리수 분배설비",
+        "배관의 불규칙하게 절단한 부분을",
+        "평평하게 절단",
+        "연마하여 제거한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_02",
+      "keywords": [
+        "처리수 분배설비",
+        "배관 안팎에 있는 이물질",
+        "오염물들을 제거한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_03",
+      "keywords": [
+        "처리수 분배설비",
+        "배관과 장비를 연결할",
+        "있도록 플랜지 flange 또는",
+        "유니언 union",
+        "준비한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_04",
+      "keywords": [
+        "처리수 분배설비",
+        "배관공이 배관을 잘못 연결하는",
+        "것을 방지하기 위하여 용수관과",
+        "중수관을 구별하여 표시한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_05",
+      "keywords": [
+        "처리수 분배설비",
+        "밸브 valve",
+        "양변기 등의 적절한 위치에",
+        "재이용수임을 표시한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030102_06",
+      "keywords": [
+        "처리수 분배설비",
+        "재이용수의 수조",
+        "주요 기기 등에도 알아보기",
+        "쉬운 위치에 재이용수인 것을",
+        "표시한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_0302",
+      "keywords": [
+        "시공기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_030201",
+      "keywords": [
+        "슬러지 sludge 처리설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_01_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_01_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "관련 기기의 설계조건을 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_01_03",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "투입",
+        "토출측 접속관의 직경은 명시된",
+        "크기에 따르며",
+        "플랜지 flange 규격은 KS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "원심 농축기",
+        "탈수기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_02_01",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "회전통은 요구되는 원심력에 충분히",
+        "견딜",
+        "있는 강도를 가진 것으로",
+        "균일한 재질을 보증하여야 하며",
+        "고속 회전 시에는 진동을",
+        "일으키지 않도록 동적 평형이",
+        "잡힌 것으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_02_02",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "스크류 컨베이어 screw conveyor",
+        "회전 에너지 energy",
+        "역구동 전동기로 전환시켜 인버터",
+        "inverter 에서",
+        "전력을 회수함으로써 에너지 energy",
+        "절약이 가능한 구조로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030201_02_03",
+      "keywords": [
+        "슬러지 sludge 처리설비",
+        "본체는 진동 방지장치에 놓아",
+        "기계 본체의 진동이 가대에",
+        "전달되지 않도록 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_030202",
+      "keywords": [
+        "탈취 설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_01",
+      "keywords": [
+        "탈취 설비",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_02",
+      "keywords": [
+        "탈취 설비",
+        "관련 기기의 설계조건을 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_03",
+      "keywords": [
+        "탈취 설비",
+        "투입",
+        "토출측 접속관의 크기는 명시된",
+        "크기에 따르며",
+        "플랜지 flange 규격은 KS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_04",
+      "keywords": [
+        "탈취 설비",
+        "세정부는 제진과 제습을 효율적으로",
+        "수행할",
+        "있도록 구성하며",
+        "과다한 물방울이 유입되지 않도록",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_05",
+      "keywords": [
+        "탈취 설비",
+        "세정부는 주기적으로 순환수를 배출시키고",
+        "자동적으로 청수를 보충시킬",
+        "있도록 타이머 timer",
+        "의해 배출 밸브 valve",
+        "작동시키는 구조로 설계한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_06",
+      "keywords": [
+        "탈취 설비",
+        "악취가스는 컨테이너 container 하부에",
+        "위치한 흡입구를 통하여 유입되고",
+        "유입가스는 담체층을 통과하면서 생물학적",
+        "작용으로 상부 또는 측면으로",
+        "배출되도록 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_07",
+      "keywords": [
+        "탈취 설비",
+        "탈취기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_07_01",
+      "keywords": [
+        "탈취 설비",
+        "반입된 탈취기 본체는 채널",
+        "channel",
+        "설치하고 수평 상태를 확인한",
+        "하단 부위부터 조립",
+        "설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_07_02",
+      "keywords": [
+        "탈취 설비",
+        "플랜지 flange 조립으로 되어",
+        "있는 경우에는 플랜지 flange",
+        "사이에 패킹 packing",
+        "삽입하여 본체의 조립을 완료한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_07_03",
+      "keywords": [
+        "탈취 설비",
+        "볼트 bolt",
+        "너트 nut",
+        "번에 무리하게 조이지 말고",
+        "전체적으로 조금씩 균형이 맞도록",
+        "조인다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_07_04",
+      "keywords": [
+        "탈취 설비",
+        "전체가 조립이",
+        "세트 set 기초볼트 bolt",
+        "설치",
+        "본체를 고정한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_08",
+      "keywords": [
+        "탈취 설비",
+        "fan",
+        "흡입",
+        "토출 측에는 플렉시블 flexible",
+        "이음관을 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_09",
+      "keywords": [
+        "탈취 설비",
+        "현장제어반은 수동",
+        "자동으로 운전이 가능하도록 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030202_10",
+      "keywords": [
+        "탈취 설비",
+        "대기환경보전법",
+        "관련 규정과의 적합성 여부를",
+        "확인할",
+        "있는 공인기관의 성능검사서를 첨부한",
+        "부하시 운전 결과 보고서를",
+        "제출한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_030203",
+      "keywords": [
+        "처리수 분배설비 시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_01",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_02",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "재이용수의 배관은 기타 설비의",
+        "배관과 직접 연결해서는",
+        "된다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_03",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "재이용수 배관을 지하에 매설할",
+        "경우에는 다른 배관과의 연관성을",
+        "고려하여 매설한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_04",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "지중 매설배관은 부식되기 쉬우므로",
+        "방식 대책을 수립한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_05",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "급수관과 급수관 이외의 관이",
+        "연결되는 크로스커넥션 cross connection",
+        "부에 대하여는 KCS",
+        "의거하여 위해성오염방지가 가능한 역류방지밸브",
+        "valve",
+        "설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_06",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "지하 매설 배관의 이격거리",
+        "설치 순서는 수도법",
+        "하수도법",
+        "관련 법규",
+        "프로젝트 project",
+        "관로 종합계획에 따르되",
+        "어떠한 경우에도 중수관이 상수관",
+        "상부에 위치해서는",
+        "되며 규정된 안전 이격거리를",
+        "확보한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_07",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "접합",
+        "설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_07_01",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "배관의 배열은 도면에 지시된",
+        "바와 같이 한다 실제",
+        "현장조건이나 혹은 다른 이유로",
+        "인하여 상세도면을 변경할 때는",
+        "감독자의 승인을 득한 후에",
+        "시행한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_07_02",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "배관이 다른 기기에 결합할",
+        "최초 밸브 valve 까지의",
+        "배관은 관을 포함하여 높은",
+        "등급",
+        "배관의 시방에 따르는 것으로",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030203_07_03",
+      "keywords": [
+        "처리수 분배설비 시공",
+        "체크밸브 check valve",
+        "게이트 gate",
+        "밸브 valve 하류에 있는",
+        "등급의 시방에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336025_030204",
+      "keywords": [
+        "현장품질관리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030204_01",
+      "keywords": [
+        "현장품질관리",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030204_02",
+      "keywords": [
+        "현장품질관리",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030204_03",
+      "keywords": [
+        "현장품질관리",
+        "배관 규격의 준수 여부",
+        "검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030204_04",
+      "keywords": [
+        "현장품질관리",
+        "직선도",
+        "수직도",
+        "표준고",
+        "제시 도면 준수여부 검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336025_030204_05",
+      "keywords": [
+        "현장품질관리",
+        "공사에 필요하다고 인정하는",
+        "검사를 행할",
+        "있다"
+      ]
+    }
+  ]
+}

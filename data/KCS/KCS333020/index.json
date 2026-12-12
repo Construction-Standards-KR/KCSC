@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 30 20",
+  "latest_key": "2026-02-23-5865",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7c323665df564eb867431335406e2ae639c3553d70f4d82016bbd92461ff27a1",
+      "api_updated_at": "2026-02-24T10:17:54.487257",
+      "code": "KCS 33 30 20",
+      "derived_sha256": {
+        "catalogue": "633643967d54bcafef9a68d4504105a017b1f7936ea49118838f78905dcae370",
+        "keywords": "a2a5b252a29f57a473c6e3c1a22e54292bcbb24676be27b11a577ddbf12fc08c",
+        "references": "cd596e1f89ed4d04bab7ea2470725c9a7fd32ecdebc7f725c1f170818bffcb5e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5865",
+      "latest_markdown_sha256": "9aec9c40320b1c3c3ea6b6054f75fc9b7fdf0fe869e6f9926703217715cb4585",
+      "markdown_sha256": "9aec9c40320b1c3c3ea6b6054f75fc9b7fdf0fe869e6f9926703217715cb4585",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "증기터빈, 발전기 및 부속설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 171,
+      "source_id": 5865,
+      "source_sha256": "21561a57ff5c69e26088acc401ff7b2daf4545734f20d2f9374a6ed8b01097f8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2030%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

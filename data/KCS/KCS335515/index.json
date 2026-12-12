@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 55 15",
+  "latest_key": "2026-02-23-5884",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa9ad7f39de8d962314051af7f18844563861a4297b41ada45d8a8c5b35fb25f",
+      "api_updated_at": "2026-02-24T10:47:10.246359",
+      "code": "KCS 33 55 15",
+      "derived_sha256": {
+        "catalogue": "282c3372d911cb1caba3bb727e6af67d72850ae5340d328e143c7b208d776e27",
+        "keywords": "4f8720d3eeda1cea8ac1292d1f1b93cdfab60b3ba68e9d1a863b0329d59c1d88",
+        "references": "679ec188c48b44c71847227e67cf13955a1b04d645edc420669aa5f431581b83"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5884",
+      "latest_markdown_sha256": "959ac2278d375c5c5f58244ea5f8becd96eaee08e8ed07e2f1813b59ab5d8a5d",
+      "markdown_sha256": "959ac2278d375c5c5f58244ea5f8becd96eaee08e8ed07e2f1813b59ab5d8a5d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생활폐기물 자동집하설비 및 부속설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 350,
+      "source_id": 5884,
+      "source_sha256": "cf09852ca5350fe151f213cc80be144f2b1bd031096d28281ebd800b4889503d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2055%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

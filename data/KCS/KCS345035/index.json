@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 35",
+  "latest_key": "2024-12-10-5524",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "270a9bf98cbd10d62e17bcbdfdf0958b593bf7141a91a754bb0e8f928d673671",
+      "api_updated_at": "2024-12-12T17:18:00",
+      "code": "KCS 34 50 35",
+      "derived_sha256": {
+        "catalogue": "3cc81f63b11ba6e461496a05e10f965ffd05f62fb6e0f4e1e0340ab9216ac242",
+        "keywords": "6d94f54175b5cffc106dda87f8e0f5c2320574fb121d04cef7b2698e59bfac68",
+        "references": "a9c6e614bb85a6975a51a6a75e58b2570fb688b68d589987df8f595cf1d0f687"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5524",
+      "latest_markdown_sha256": "45f050c0c8a642c3a9321e8a9b074a00a7b4244156685f14a49efc05e4ee85db",
+      "markdown_sha256": "45f050c0c8a642c3a9321e8a9b074a00a7b4244156685f14a49efc05e4ee85db",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수경시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 431,
+      "source_id": 5524,
+      "source_sha256": "372cd8cc2668f7b3963cb8cb9aeba35e92557f714803ef81018a9f94672608d8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2035:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

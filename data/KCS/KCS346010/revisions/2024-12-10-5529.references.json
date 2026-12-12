@@ -1,0 +1,104 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 34 60 05 (1.6)"
+      ],
+      "source_code": "KCS346010_0105_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS346005",
+        "code": "KCS346005_0106",
+        "id": "KCS346005_0106",
+        "kind": "section",
+        "revision": "2024-12-10-5528"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 34 60 05 (3.3)"
+      ],
+      "source_code": "KCS346010_030101_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS346005",
+        "code": "KCS346005_0303",
+        "id": "KCS346005_0303",
+        "kind": "section",
+        "revision": "2024-12-10-5528"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 34 60 05 (3.4)"
+      ],
+      "source_code": "KCS346010_0302_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS346005",
+        "code": "KCS346005_0304",
+        "id": "KCS346005_0304",
+        "kind": "section",
+        "revision": "2024-12-10-5528"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 34 60 05 (1.6)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS346010_0105_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS346005",
+          "code": "KCS346005_0106",
+          "id": "KCS346005_0106",
+          "kind": "section",
+          "revision": "2024-12-10-5528"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 34 60 05 (3.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS346010_030101_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS346005",
+          "code": "KCS346005_0303",
+          "id": "KCS346005_0303",
+          "kind": "section",
+          "revision": "2024-12-10-5528"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 34 60 05 (3.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS346010_0302_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS346005",
+          "code": "KCS346005_0304",
+          "id": "KCS346005_0304",
+          "kind": "section",
+          "revision": "2024-12-10-5528"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS346010",
+    "key": "2024-12-10-5529",
+    "revision_date": "2024-12-10",
+    "source_id": 5529
+  },
+  "schema": 1,
+  "unresolved": []
+}

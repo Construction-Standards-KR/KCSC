@@ -1,0 +1,33 @@
+{
+  "code": "KCS 34 50 05",
+  "latest_key": "2024-12-10-5519",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0da85baae3db881cbab4c7812e1b9dfcb42cabb8d6a4c663f1c14adead9ef3b0",
+      "api_updated_at": "2024-12-12T17:15:00",
+      "code": "KCS 34 50 05",
+      "derived_sha256": {
+        "catalogue": "df883321aaeb1d5251499b2b9e4cf2f701188ea9359e7f4029cd419d9d1e53a8",
+        "keywords": "2f52d8997d110d855a5ff679d046e0cbb43f85b94e3448cd10e2105a3146e88f",
+        "references": "7ad46044b4344bbac7461592d38f5c4cc9176171f8b4dc06473ef0e0948ba0e2"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5519",
+      "latest_markdown_sha256": "8add0eba4cc332c3c60add16825d0f55369c18ab6bf9ea062c2e15dab1b75c12",
+      "markdown_sha256": "7c8ffa9293824d592b25720062ff8868ac8ab09b055552d0e45b2f37d20aa393",
+      "media": [
+        "e8a371ee539503c1bd283b25adb835417aaaa4ba1ad9c86d314b1762de90f926.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "조경시설물공통",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 270,
+      "source_id": 5519,
+      "source_sha256": "49018d61744342feee6224eda193837b8a6c45634b9019f0be29f64415806afe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2005:2024-12-10",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

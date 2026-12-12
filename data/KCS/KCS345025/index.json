@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 25",
+  "latest_key": "2024-12-10-5522",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e3229f25173757d157dd4b6f7fba33e6b78e1e99388c4175ffcf5e45dbb16e20",
+      "api_updated_at": "2024-12-12T17:18:00",
+      "code": "KCS 34 50 25",
+      "derived_sha256": {
+        "catalogue": "1041885f9a4d2e6c455336d9fc05d6c2951b09744ebe84f3ba8fcb0584cac3d7",
+        "keywords": "17834d509f5261ebdeb333501e34f87670aa29758fa41972aeab58173713847b",
+        "references": "2e6269e1b9441f6ba3d2386d0e6699512c3bfc65f27c59080ec5ab435b516fd5"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5522",
+      "latest_markdown_sha256": "63d9181413213262383e3dc995d94f7dbb050d086a0e1120395119921d984bf1",
+      "markdown_sha256": "63d9181413213262383e3dc995d94f7dbb050d086a0e1120395119921d984bf1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "놀이시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 143,
+      "source_id": 5522,
+      "source_sha256": "0dfa0bb652a23d4937ff5e632202333cf89b93c7be3b8e754563f9c7328bcaf7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2025:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

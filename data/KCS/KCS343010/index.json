@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 30 10",
+  "latest_key": "2024-12-10-5513",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e4ce2991f775fdd2c0809dccc40fc45b85533b331d7fce10358b4ff7b34290b6",
+      "api_updated_at": "2024-12-12T16:46:00",
+      "code": "KCS 34 30 10",
+      "derived_sha256": {
+        "catalogue": "5b83ba8022eaf69e25f4b94c6f62556afadc9f19693fd1d4192483255b57bd4e",
+        "keywords": "ea60aa479ab7584afe4eb690859feec761545d980cc3cd3d939d6c343664200e",
+        "references": "8527e4f2627f3c2703f180c447b987ce113a2cc02fbade570d2fa949021e86d4"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5513",
+      "latest_markdown_sha256": "1c27ea2e4de3dea6f8ef5e8e67d488b4bbd766e86729292df62822c01da67040",
+      "markdown_sha256": "1c27ea2e4de3dea6f8ef5e8e67d488b4bbd766e86729292df62822c01da67040",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "식재기반 조성",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 139,
+      "source_id": 5513,
+      "source_sha256": "88f993d902ddd4683ce28f24eb1cffde356e9ba8aa5cdc6957f70bd729fddf1b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2030%2010:2024-12-10",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 25",
+  "latest_key": "2024-12-10-5537",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e8445f7116801abffd4222601bdb6f27d240e11a4c371ce21029f67f203486a8",
+      "api_updated_at": "2024-12-12T17:52:00",
+      "code": "KCS 34 70 25",
+      "derived_sha256": {
+        "catalogue": "7efb2b0c071ce14f5b4473b05e3278e4f27fc286ab850303b430e83d17f1ec86",
+        "keywords": "778e4f25a684a223046c331bb27a70c235c513213bf7b51b9ca746dbb3aa3023",
+        "references": "30bbfa12fb2770bf0228a49c4ed7e34ac438eadb0c0af52a14fccbcde0c8f50c"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5537",
+      "latest_markdown_sha256": "0d0d4bbe31e31579d8e8ef120ce28f9721e71f0738ef5b110dd706799f4a824c",
+      "markdown_sha256": "0d0d4bbe31e31579d8e8ef120ce28f9721e71f0738ef5b110dd706799f4a824c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "훼손지 생태복원",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 199,
+      "source_id": 5537,
+      "source_sha256": "13b264c1f57a8e9c5cab97dfee115d3b01a938f8efd7d7732c854e54fe8f4a12",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2025:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

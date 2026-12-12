@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 50 30",
+  "latest_key": "2024-12-10-5523",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "087a8649609b5baefcdaa6085adde43b53e059f825f366a90a689061849e9039",
+      "api_updated_at": "2024-12-12T17:18:00",
+      "code": "KCS 34 50 30",
+      "derived_sha256": {
+        "catalogue": "1ff6decf37d83420d416a1a0378d474ae86bbe35ab9a6ad1af88595f8992cc6c",
+        "keywords": "3deb07ca75b3dc921242e0e7607f253e601ad85853dd3f7faa9f0aa44724f426",
+        "references": "c760de722210d15ae5e8cbb4ecea53a8e799b6136fdf00297e70b6e6062a1436"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5523",
+      "latest_markdown_sha256": "f7f7c8a5476b4ecc762c85bba3dd0bd0a746423965e57ad4c4380052a9e79a4f",
+      "markdown_sha256": "f7f7c8a5476b4ecc762c85bba3dd0bd0a746423965e57ad4c4380052a9e79a4f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "운동 및 체력단련시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 154,
+      "source_id": 5523,
+      "source_sha256": "5df4ba34b9a419a957cce4f553cbc1a588c1380a1ec799e7e43cc54939278104",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2050%2030:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

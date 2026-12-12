@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 60 20",
+  "latest_key": "2024-12-10-5531",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "db2e48787c31fb8dd95f1f9817dda2e0b935ee6df8aced6208406f6a41044f5d",
+      "api_updated_at": "2024-12-12T17:43:00",
+      "code": "KCS 34 60 20",
+      "derived_sha256": {
+        "catalogue": "1b88970dcf04b3f4c2d2363e37392098f552be50a38739e185b577b986f0adb8",
+        "keywords": "c36545e9096e6cbe10d55c1b6365514e5d096ae1adf15b47b1f2b1aee2dc674e",
+        "references": "d0db2f1bff06c9c9565c731d5164a87f18c156f0c185c778c91cfb7c5e44383f"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5531",
+      "latest_markdown_sha256": "de8c71beaf9d2e410c5e98472e8cf01253826e189370e01444698d674c75dff7",
+      "markdown_sha256": "de8c71beaf9d2e410c5e98472e8cf01253826e189370e01444698d674c75dff7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경일체형포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 136,
+      "source_id": 5531,
+      "source_sha256": "14003805d886367de2a8071bd57eb0ba20e840304acf92fd26a1b546d8359cb6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2060%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
