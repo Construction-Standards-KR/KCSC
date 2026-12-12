@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 70",
+  "latest_key": "2022-01-11-4935",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b0093177ee9799884302802a073cc97a9a61e68350281dde0aa1a0faf8245091",
+      "api_updated_at": "2022-01-13T14:08:00",
+      "code": "KCS 14 20 70",
+      "derived_sha256": {
+        "catalogue": "bf964efda17ca5e69e2bfcd0124d74a2327226454c5cc3b41270688508c216d1",
+        "keywords": "cf9cc97983292b5b703a42a574f52a558fb056b8673bade7bc80fd53aa98ec68",
+        "references": "cf8cec5286b7d92ee33f057e5119d9eab38897f52f5813453675189de75fb3b9"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4935",
+      "latest_markdown_sha256": "9c2dd55f104e76041df80dd865236b888b7941d385b500dca6651324c38e4ef3",
+      "markdown_sha256": "9c2dd55f104e76041df80dd865236b888b7941d385b500dca6651324c38e4ef3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "합성구조콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 41,
+      "source_id": 4935,
+      "source_sha256": "27b094423f721e79ca9291b2d984f25402b41c64ce116a29e4f009448d5e36ba",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2070:2022-01-11",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

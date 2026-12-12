@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 20 10",
+  "latest_key": "2024-11-15-5467",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "246112ce7304d4a67223cec55b0b996167dd1e69d73ab14a90d0f0b94d0184a9",
+      "api_updated_at": "2024-11-15T09:15:00",
+      "code": "KCS 12 20 10",
+      "derived_sha256": {
+        "catalogue": "eb24bde94dde42546923820d25627d95723e34744079a27212d4af19c65f0e1b",
+        "keywords": "5fa1d40bfdb3332faea883b55d2c0ba4f3574985a9366961d5b9bdadb051b323",
+        "references": "8c83a849ac316fb719fbd88ba7d70b1d600bbd42b0f9b34278bdcc67db23d2cd"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5467",
+      "latest_markdown_sha256": "c26508892a17fc6a122ebc1425948e75941dc3b57303e21b5ab619144584e397",
+      "markdown_sha256": "c26508892a17fc6a122ebc1425948e75941dc3b57303e21b5ab619144584e397",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배수공사 측량",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 69,
+      "source_id": 5467,
+      "source_sha256": "a630856265b11d7abc8e5e2144b07c0ab4c442bc7580c3b83121781ed15e45a0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2020%2010:2024-11-15",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

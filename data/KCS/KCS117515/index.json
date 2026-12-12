@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 75 15",
+  "latest_key": "2025-12-24-5800",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bca4ec9eb300ede3b55091428be8de605931604f8e1227e74881832cb0fcdfbf",
+      "api_updated_at": "2025-12-30T17:03:02.375947",
+      "code": "KCS 11 75 15",
+      "derived_sha256": {
+        "catalogue": "1378ba4c60a3729f0545e2aae94d6cd72e12bf4eb9acab5cca5a645859e52cfb",
+        "keywords": "0fe0b4d7bd185db621263eeff8680e84554c6b2cc74aef4d657d241399feeaaf",
+        "references": "94439199ed574981ed898aaaf86c73457ced4197f7da2f0a07e3a30053d9999f"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5800",
+      "latest_markdown_sha256": "22888a781c2ca7b908b7adddd34749572f3a9ea0439b1fb2c6337409a1d00dc8",
+      "markdown_sha256": "22888a781c2ca7b908b7adddd34749572f3a9ea0439b1fb2c6337409a1d00dc8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "낙석방지옹벽",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 19,
+      "source_id": 5800,
+      "source_sha256": "a5d1f5a3d31adf7b02b449f0739ffc6ff9779dd5946088b6f69c2022eedb81aa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2075%2015:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

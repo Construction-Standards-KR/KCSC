@@ -1,0 +1,33 @@
+{
+  "code": "KCS 14 20 34",
+  "latest_key": "2021-02-18-4029",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4a9ce1f40f561d429f740fc68e220f5595aff8d377088146cbcbf879e62cb81d",
+      "api_updated_at": "2021-02-22T09:34:00",
+      "code": "KCS 14 20 34",
+      "derived_sha256": {
+        "catalogue": "ef12c63b410222ded96a1c1429e9f4a8ea9af3105c4dd4f99ae8a989d77505f5",
+        "keywords": "301b257b1cf9f2462b9f3369b07193612f657fb6eeb16690e5007cc3891aa4cf",
+        "references": "fc9583e2631aa2d8513c5373715a3b906e07fcab3f6aca097acfdd057f49ecf4"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4029",
+      "latest_markdown_sha256": "a3b877fc26823fbdaf51b0b440e45329a2db58d0033730d4a20de820b45fbf13",
+      "markdown_sha256": "226d8481479bc962380793ebf35a12a8cc388f0c7cc7adc915dc316c73c34958",
+      "media": [
+        "617bf4e0c1b2a670948bbefe5615ccb0553d5101e7fb0f8ea724e2b0aee8f4ca.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "방사선 차폐용 콘크리트",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 26,
+      "source_id": 4029,
+      "source_sha256": "bc080f3be17b1cd4d63ac8086bc6e15820f74065ef3a64ebc67052428d5867df",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2034:2021-02-18",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

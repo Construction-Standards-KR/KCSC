@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 20 20",
+  "latest_key": "2024-11-15-5469",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7b39f2f2b350c23b11b4896673da504e3039e079fec329b79276c7ef9d885cfd",
+      "api_updated_at": "2024-11-15T09:17:00",
+      "code": "KCS 12 20 20",
+      "derived_sha256": {
+        "catalogue": "b6d5200f8f530ef271d9c6951070631a674fd60c8679d9506c06ba87dce416d1",
+        "keywords": "80d980fa8891cd18afc0c5cf4d8532a3ec0faf890efb4237f2a75977f957a36e",
+        "references": "94aea2ee9988a81f527085cfde7b5ab5431f5dfd4f479e31a8823a769e5766a9"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5469",
+      "latest_markdown_sha256": "51cd0309c2016856cfda9fe3ea858ebd4d57de7250fdc3cb00ffdf4777a1443d",
+      "markdown_sha256": "51cd0309c2016856cfda9fe3ea858ebd4d57de7250fdc3cb00ffdf4777a1443d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "포장공사 측량",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 64,
+      "source_id": 5469,
+      "source_sha256": "cd0c6e2178d72c4f8c6cafcb1cb66ce6f5b6fe265a8d02f255145b30e1821edc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2020%2020:2024-11-15",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

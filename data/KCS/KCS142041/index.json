@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 41",
+  "latest_key": "2025-12-24-5819",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e7fa596a2c17a677babf596ca54d7de93a90e972f9af435411ef6acb02c7ead0",
+      "api_updated_at": "2026-01-06T16:45:34.251919",
+      "code": "KCS 14 20 41",
+      "derived_sha256": {
+        "catalogue": "959517be10c858eecd1f8b7ad4440710f8ada1eacfcf80fcb8824d364cee6f8a",
+        "keywords": "d307fcb8dc09e14297b08789cadf4bed7ff8aafded3cd55a5d12f8fd7166011b",
+        "references": "4d459356dbabbfa7227f316f09abb27e883ab09ac5b6aab1823844b2e27d8f6a"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5819",
+      "latest_markdown_sha256": "e25323a9936f494863faa41d924654d6c9621a38434957e0613698e305da0d35",
+      "markdown_sha256": "e25323a9936f494863faa41d924654d6c9621a38434957e0613698e305da0d35",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "서중 콘크리트",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 26,
+      "source_id": 5819,
+      "source_sha256": "af19ff1ab68190fe888b3d013d0631c6c34e52e597e29ff608f16e6569292c9f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2041:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

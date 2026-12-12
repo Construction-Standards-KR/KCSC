@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 31 05",
+  "latest_key": "2024-05-03-5296",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "88c522e1df4c32fbb92812ecdfb03087dcd8e6062d3001ad0be7f51241f4369d",
+      "api_updated_at": "2024-05-08T09:41:00",
+      "code": "KCS 14 31 05",
+      "derived_sha256": {
+        "catalogue": "3e9884ce08b208743b2c8089cd03ac49c8cc7d56c535f012255c5d0b7d733b28",
+        "keywords": "3fc734204e5c3885e95ffbb84a9bdad829cebfa70ef6ae2c166a4ce9ca2457ce",
+        "references": "3821b80043c8700c640c2e1c154fb1e6526de751f1fbd2b0b0c5375aec623bca"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5296",
+      "latest_markdown_sha256": "520df6cd17ae608554d78c578e2c265f4d258cc3c78344a76fc0f6f03fe63f26",
+      "markdown_sha256": "520df6cd17ae608554d78c578e2c265f4d258cc3c78344a76fc0f6f03fe63f26",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "강구조공사 일반사항",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 71,
+      "source_id": 5296,
+      "source_sha256": "23de7067d2ecf54aa6575291e54f828e5abe96793f26745c9e280c621fa16f8d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2005:2024-05-03",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

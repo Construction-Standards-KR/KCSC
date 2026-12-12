@@ -1,0 +1,206 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 2.2-4"
+      ],
+      "source_code": "KCS142043_020203_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS142043",
+        "code": "KCS142043_020203_04",
+        "id": "KCS142043_020203_04:table:2.2-4",
+        "kind": "table",
+        "number": "2.2-4",
+        "revision": "2022-01-11-4931"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 2.2-4",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS142043_020203_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS142043",
+          "code": "KCS142043_020203_04",
+          "id": "KCS142043_020203_04:table:2.2-4",
+          "kind": "table",
+          "number": "2.2-4",
+          "revision": "2022-01-11-4931"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS142043",
+    "key": "2022-01-11-4931",
+    "revision_date": "2022-01-11",
+    "source_id": 4931
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(1.6)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0105_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "06"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0201_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(3.5.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0203_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "05",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(3.5.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0203_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "05",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(3.5.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0203_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "05",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0302_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(3.4)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS142043_0304_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "04"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

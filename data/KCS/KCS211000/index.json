@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 10 00",
+  "latest_key": "2022-02-23-4958",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3ebb82a4a70598a93f8f62db9be82e0efc39216ced8addd6c07a5044f50648b1",
+      "api_updated_at": "2022-05-11T16:42:00",
+      "code": "KCS 21 10 00",
+      "derived_sha256": {
+        "catalogue": "8226e03b8940c491a124c924e31835bea87c21e94f483b0363771d5969f68d98",
+        "keywords": "291afbe45d7614fe6ba0075ca3470a4aa459eed2535a94f3905607f3abadfe24",
+        "references": "f5e15f84db70d9a932709a63c3e2d69c5c4990765b7cfa710754a9ad72bde4b9"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4958",
+      "latest_markdown_sha256": "838b472c6aa7819156d6ef5ff6f49d3a7174c2834ed002d1e46e010d8add8677",
+      "markdown_sha256": "838b472c6aa7819156d6ef5ff6f49d3a7174c2834ed002d1e46e010d8add8677",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가설공사 일반사항",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 92,
+      "source_id": 4958,
+      "source_sha256": "12183b3ed65b5f8d857ba174bdcd3d171a412667d1b286171fd81062e545c62a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2010%2000:2022-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

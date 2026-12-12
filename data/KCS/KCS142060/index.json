@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 60",
+  "latest_key": "2022-01-11-4934",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4cda33ada51781cff86647fe891f3d2f0e0d62758d29c6754fd90c632ffc00af",
+      "api_updated_at": "2022-01-13T14:08:00",
+      "code": "KCS 14 20 60",
+      "derived_sha256": {
+        "catalogue": "d4adee6c5e6adba0e4b9009fd681679d7d1cfbae5f0d9b65501c96cbeda16e8a",
+        "keywords": "80d3cf38f51ffc671261d03d6dc701f0ad77718ab9e7783dac5cb7533f622573",
+        "references": "5f9ec5c1955599433da65fae0f2deee552d4b8f6c7a35d6267bf063f697a683e"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4934",
+      "latest_markdown_sha256": "cb493e4274872e8d0c1cc97434055574b08e1f74c8c27cda8dac484901102322",
+      "markdown_sha256": "cb493e4274872e8d0c1cc97434055574b08e1f74c8c27cda8dac484901102322",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "외장용 노출 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 80,
+      "source_id": 4934,
+      "source_sha256": "cda68a1c6b890b949b289da37bd4e6546835b32a44294bdbf6c3abeae1daf72d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2060:2022-01-11",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

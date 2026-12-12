@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 21",
+  "latest_key": "2022-01-11-4925",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "662001f526ee060da8d47c8f0d774d2ff3b3520f517828754ea6d9f3f4fe1844",
+      "api_updated_at": "2022-01-13T14:05:00",
+      "code": "KCS 14 20 21",
+      "derived_sha256": {
+        "catalogue": "fcf4bc6f999cbc03ef7e5aca27754ad62f674aa5c1160bf5126cb979b5f1a5db",
+        "keywords": "f4c14d84f5e06c7cd8552eb170071979bccd571e048be98f29d19fa85e0007a7",
+        "references": "de31008d1154c3cbe699215d2181fc98525b57fd9c652fe4ed36aaa0ee4957da"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4925",
+      "latest_markdown_sha256": "8139269c71f22101abdfedc716c142c7303b3ca174f31a763b920ab5d941cbfa",
+      "markdown_sha256": "8139269c71f22101abdfedc716c142c7303b3ca174f31a763b920ab5d941cbfa",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "순환골재 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 30,
+      "source_id": 4925,
+      "source_sha256": "d9625ccc5c34349028d78f907d033d3d6af220d247de991ae145092834e9193a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2021:2022-01-11",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

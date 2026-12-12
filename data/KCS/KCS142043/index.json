@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 43",
+  "latest_key": "2022-01-11-4931",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9b99727583df0c7e520e495016e98a09cc15a5c27d86309cc530eafedbe3b0af",
+      "api_updated_at": "2022-01-13T14:07:00",
+      "code": "KCS 14 20 43",
+      "derived_sha256": {
+        "catalogue": "129f618f392d8533323732c176ef1a65b2b0f312584161d2c5b76e0900171df4",
+        "keywords": "bfb9af455056045806e30884e5652cac390a5b8814cf7a5727fda9a1be52a9f7",
+        "references": "7a1d5cf90c6088888e63a04943addf0306d80e2d7111289ccbdde8b75a351ad7"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4931",
+      "latest_markdown_sha256": "13c81cf5a4b763fd54678f3396a0a929954facdfa5604ca60c8637788015aaa6",
+      "markdown_sha256": "13c81cf5a4b763fd54678f3396a0a929954facdfa5604ca60c8637788015aaa6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수중 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 72,
+      "source_id": 4931,
+      "source_sha256": "3285616e8b9adf3a33d6c3c91c83cb687672259d6f2155cbaeeb244be58d23af",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2043:2022-01-11",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

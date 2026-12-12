@@ -1,0 +1,47 @@
+{
+  "code": "KCS 14 31 20",
+  "latest_key": "2024-05-03-5298",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5f814d520f345daf45c4ccbc3a1fe6380846a27d6d299d8ed80a486e17ead0af",
+      "api_updated_at": "2024-05-08T09:43:00",
+      "code": "KCS 14 31 20",
+      "derived_sha256": {
+        "catalogue": "4694e0ebda3c2c997703d478bb000809614072e437e9c4bf35d6ad933985cef0",
+        "keywords": "77095c5f2bd5bd7595a0d0b41d8bce1fb2cb71cf6317ef72f8811b6059459744",
+        "references": "558ff4fecc1b506835f407d35d467b7df521091100ac6c08470ecbf24308e9cd"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5298",
+      "latest_markdown_sha256": "6097514236efd1626d291fff86209f50237833edc7d7ffac0324eba3f6f5dd4c",
+      "markdown_sha256": "3ab05ccf52b20481d67865b7a2b1302c9a6c85cd40ef7ca5118ccfad2eeae9f7",
+      "media": [
+        "119bd9d83466f888664bebc63dae43d91fb2e0ffb7f0d465d0f9a79ea6481eb2.gif",
+        "337d14abb9d87f1d0e876523b30996ef9502b931f0ab917b918c8217f62aedbd.gif",
+        "49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif",
+        "4c48da8433c35ebf2d1a2da96ede0f45393248d103a0d01b63e05f82d9a5f543.gif",
+        "68718c63f980dd8b0770ae1c2a844e805996a144644883c5caea25e849824630.gif",
+        "7c4debe97cc4c1f22e0078c9dc6e9b77ea382dd909e255f2f33e03c4e22468f3.gif",
+        "85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif",
+        "9f07e2c3baf0855c14a3430fbd013f59d273dd53125cece9f67bc8b53e3ffbf5.gif",
+        "a0a344ecbe5321ec56b53cced7a1b49abfcf446f602f55511accce3c9522fb2a.gif",
+        "c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif",
+        "da7d3cfa576495de93330f8d6744b0aa2d4c8b6485ea35299a8f0b3884a8a334.gif",
+        "dd576aa88f172fd2065c13df26774b67b73cc3bc35fe298e20e6c7a66716af21.gif",
+        "ed1def020873473d50014d87b412a1c80ec66991a1c1189183d030b4090b246e.gif",
+        "f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif",
+        "fece524dfe0f4204fc2583600c87a249ca5e2afa7ebd544cf02513d3f0d11a7b.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "용접",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 377,
+      "source_id": 5298,
+      "source_sha256": "74680d3f2f802c620add86d407758a23c0d16b8a0b17e5db671071b7a6138f52",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2020:2024-05-03",
+      "table_count": 29
+    }
+  ],
+  "schema": 1
+}

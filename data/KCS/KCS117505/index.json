@@ -1,0 +1,34 @@
+{
+  "code": "KCS 11 75 05",
+  "latest_key": "2025-12-24-5798",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65ea8199bf8b2f4f15b9c4cdb1f6bb02436558ce8b54c0aa0fee54528abf62a8",
+      "api_updated_at": "2025-12-30T17:00:23.029385",
+      "code": "KCS 11 75 05",
+      "derived_sha256": {
+        "catalogue": "7e7d99462b0d4737cab7b12bddf3b4aab8f64b6d2a4f74890a05afe3a3d06f32",
+        "keywords": "33f6330b6ed115e24485ca3418866405df0e6ca1ac44f6d00e37bb1884d5788b",
+        "references": "bc7945fa5ad22bcd73e2e08e42dc7bf8e6b48cac5ff0808fc5469b24e3e8c3f0"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5798",
+      "latest_markdown_sha256": "593e9db5511247d6f4fd522c4e926996cfa5cd85356bf07090764e7fb92ee22d",
+      "markdown_sha256": "bdedc4aff1d2a58a7a4f6a980e1475ceadd0c420572440538fcb47d53830c0b5",
+      "media": [
+        "391deb093fc57f130fd49d6663dd562376a6d63b50261f3c65930870bc4ced9c.gif",
+        "f9252084d0cf41c8192d7f22fc555f48875e1d161569c9366152b262f7cb6de2.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "낙석방지망",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 53,
+      "source_id": 5798,
+      "source_sha256": "06c4a5f1a6952a47ad7d9f09d4070311c72d2dce2aa73b90880d50fb8775f0c0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2075%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

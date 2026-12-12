@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 44",
+  "latest_key": "2022-01-11-4932",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6b82a5dec672af7fe3e3a857d87f3c32e9dd630df773353947197a60acef30ff",
+      "api_updated_at": "2022-01-13T14:07:00",
+      "code": "KCS 14 20 44",
+      "derived_sha256": {
+        "catalogue": "570c0ca6c4c85a687ec943fada027bcb78ca84e724e05719a09cb2cda8b00950",
+        "keywords": "badb1bb6e95b439c58fa085f5b3ab08d45ec206fa6171c927709a6e4fe148d12",
+        "references": "df5f8459a845fe6e90beacee71b12b91a520aafc9641203f1bf3e30008b924a4"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4932",
+      "latest_markdown_sha256": "1d90c62d0238b3dda3ad15c5f2fdf8045ee7897667bfa5169f5cb1639ee71b02",
+      "markdown_sha256": "1d90c62d0238b3dda3ad15c5f2fdf8045ee7897667bfa5169f5cb1639ee71b02",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해양 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 38,
+      "source_id": 4932,
+      "source_sha256": "d5fd6212ad83f72eca23b4fd6324cd53aafa1ffdaecd49e4f58ed318382b8642",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2044:2022-01-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

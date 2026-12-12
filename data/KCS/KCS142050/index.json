@@ -1,0 +1,45 @@
+{
+  "code": "KCS 14 20 50",
+  "latest_key": "2021-02-18-4035",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "aba25d4354508741d059de0d8e567e4946e235d82503418257139d5c65636432",
+      "api_updated_at": "2021-02-22T09:37:00",
+      "code": "KCS 14 20 50",
+      "derived_sha256": {
+        "catalogue": "a27cbc80247dcee0e8e44420df9d011c3c1978c836238c96ca220938f2840827",
+        "keywords": "fb152944d41e7bfa0a5d0e8d6b163ae16a5bca6f037a101b6adbb6e066af5f3f",
+        "references": "2dd6d81f1f6f11c9cd392fb4e464d468560ba5b779f234131c1751b605145fa8"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4035",
+      "latest_markdown_sha256": "eb8b44d0cfb6b60ba2d453989fe2eb84e24d5b233ca2cae465ab95cf31099c72",
+      "markdown_sha256": "67c8f489061f7a2a34d96a624f2b59ba76aa454cfee8e111f6d8c157a00dc555",
+      "media": [
+        "0f2a3c8e25f760eadb7db9c99345fa72fe467b3936b3e51edbcb8d6e05a9976a.gif",
+        "11ac347435e2385f34784a8ed6bcb0c03fb3ca99f2d2a03620630679e33a67ef.gif",
+        "20a21bec30222f0f5f145e6c626608e02b972c774c0d8058db93c33ad4006a7a.gif",
+        "38c3f34dd06d2af8c9c4feb1e95caf5b514a98d29933e4bfb9d2d104ffaf8e3f.gif",
+        "61f93d3fb191355d352c41793f845e73d67f18cac6f721c505b13d3d47c5b890.gif",
+        "6e4481d056f8404dacc435df673d91dc69c6c6643f5ed640d26749316c162c71.gif",
+        "76abcd528d1e4ed28fa396682b133632c6a53391ae3a9f4852006964e434e5d5.gif",
+        "7e51657bbf2d702eb193dac9c230bfe621f7a78e2829408f198714f141376979.gif",
+        "98c9799a520b261958085285980a4a0a03b45ffedb27abcad2f12ecc810c8c06.gif",
+        "a67c0db23887d0f781c5033ec7599403acd9a4d3445c8f101d7afbdc0c5f9d6a.gif",
+        "b52e8c06595d09c60716b636dc39bac13f2980775c26a3bed7ba5413a71528e2.gif",
+        "d53cdd44995315032db99ed4cafd4738e94e0b53292f090bfb0a21b119f751d1.gif",
+        "ff601d969ed5c685404d75b3b7b8623fd6ff815e00f850dcd29919402b3d32a5.gif"
+      ],
+      "media_occurrences": 14,
+      "name": "프리플레이스트 콘크리트",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 113,
+      "source_id": 4035,
+      "source_sha256": "c19266aa427c11d6cdbe12680ddd1f588f671b4443ccde4588dcdd32dd79e19b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2050:2021-02-18",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

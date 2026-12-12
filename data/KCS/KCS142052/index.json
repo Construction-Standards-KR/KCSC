@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 52",
+  "latest_key": "2021-02-18-4037",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0e9034eda0d04f14abd48bf4a120bed1207980ef709382caef3a05597628deeb",
+      "api_updated_at": "2021-02-22T09:38:00",
+      "code": "KCS 14 20 52",
+      "derived_sha256": {
+        "catalogue": "efad03f853e902ffbc63c3953524778c616f6e1e88699e80092e81a520efd6a4",
+        "keywords": "de3dbee8e5aecbc589ee71a27ab5852b02bcd5d5054abc8ee0f06d63ceec4721",
+        "references": "146013d0d6efcffa3a3414f1cc9aa2a5f2deda9139b6d2baf943c52450faa2ec"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4037",
+      "latest_markdown_sha256": "16bcb6c4b5194904964f749909354feba89465b4c57c666d340e308fad7166c4",
+      "markdown_sha256": "16bcb6c4b5194904964f749909354feba89465b4c57c666d340e308fad7166c4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "프리캐스트 콘크리트",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 61,
+      "source_id": 4037,
+      "source_sha256": "c52e98c24a329ddda195049a4de3b36c3ba94cbe6e1344e2e0bdc6cc3a878c39",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2052:2021-02-18",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

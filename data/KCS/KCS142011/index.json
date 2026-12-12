@@ -1,0 +1,33 @@
+{
+  "code": "KCS 14 20 11",
+  "latest_key": "2024-12-30-5708",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "25743c1458cb40a270dafb4731986a0831510bf6692e097b12d247bf19a45f76",
+      "api_updated_at": "2024-12-31T11:01:00",
+      "code": "KCS 14 20 11",
+      "derived_sha256": {
+        "catalogue": "48be7e4540f022e2a9612b68383bba1065a0561f963a9bc25c9e5ee1d03a377c",
+        "keywords": "132f599b72be2a67ec60a7d92785c17f1775f637e30c8876b6c3bec25af61c28",
+        "references": "70bf9d006e4c294e6dcb68d29918dc1652aefd5e0e1ebd54357bbab080b1d30a"
+      },
+      "effective_date": "2024-12-30",
+      "key": "2024-12-30-5708",
+      "latest_markdown_sha256": "681d57446152c7470faee33ffd8ab74be7479d61d5915608918f3ec9b77659b7",
+      "markdown_sha256": "52d0618cea53733b38a39d7a19252ec767a05c7d9090cdbdedb2365c1e0da84c",
+      "media": [
+        "b9f0eb26dbb0a72c53325568808efe2655ec576801a62487db89d3cc4b0ff6d1.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "철근공사",
+      "revision_date": "2024-12-30",
+      "ruleunit_count": 112,
+      "source_id": 5708,
+      "source_sha256": "02824b96d31b2da0a7404c1a33cbf86d0fa6633cd3697728475179cc9d25431b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2011:2024-12-30",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

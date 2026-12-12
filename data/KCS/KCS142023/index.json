@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 23",
+  "latest_key": "2021-02-18-4024",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b900d52d43118ceac502a56f16223991da61a9224502362d00f716040e902285",
+      "api_updated_at": "2021-02-22T09:31:00",
+      "code": "KCS 14 20 23",
+      "derived_sha256": {
+        "catalogue": "1aac6fe00c0f4b7b6a6609d98aa282f6ce49f6ccbdc0b9b76b67610cae87755d",
+        "keywords": "609d077bb09514de8208d7f448bed404dbdf3dbaacce8f5727148adeef3788a7",
+        "references": "885270038562200af7026b9802749233e3e9a1f56e4d85455935204e0cadd9f4"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4024",
+      "latest_markdown_sha256": "9dc323583a6729279c28eb44ff8e5e5c2f4b2197e2d9aec17a3c1e43b5bdac41",
+      "markdown_sha256": "9dc323583a6729279c28eb44ff8e5e5c2f4b2197e2d9aec17a3c1e43b5bdac41",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "폴리머시멘트 콘크리트",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 37,
+      "source_id": 4024,
+      "source_sha256": "a63dd4c02323cb4212feeace5ef6130a31b32b7824943fcf871f4d37251c0604",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2023:2021-02-18",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

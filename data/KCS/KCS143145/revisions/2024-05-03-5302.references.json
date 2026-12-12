@@ -1,0 +1,106 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 14 31 05(1.2)"
+      ],
+      "source_code": "KCS143145_0102_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS143105",
+        "code": "KCS143105_0102",
+        "id": "KCS143105_0102",
+        "kind": "section",
+        "revision": "2024-05-03-5296"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 14 31 05(1.3)"
+      ],
+      "source_code": "KCS143145_0103_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS143105",
+        "code": "KCS143105_0103",
+        "id": "KCS143105_0103",
+        "kind": "section",
+        "revision": "2024-05-03-5296"
+      }
+    },
+    {
+      "evidence": [
+        "표 1.1-2"
+      ],
+      "source_code": "KCS143145_030303_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS143145",
+        "code": "KCS143145_0104_01",
+        "id": "KCS143145_0104_01:table:1.1-2",
+        "kind": "table",
+        "number": "1.1-2",
+        "revision": "2024-05-03-5302"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 14 31 05(1.2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS143145_0102_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS143105",
+          "code": "KCS143105_0102",
+          "id": "KCS143105_0102",
+          "kind": "section",
+          "revision": "2024-05-03-5296"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 14 31 05(1.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS143145_0103_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS143105",
+          "code": "KCS143105_0103",
+          "id": "KCS143105_0103",
+          "kind": "section",
+          "revision": "2024-05-03-5296"
+        }
+      ]
+    },
+    {
+      "expression": "표 1.1-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS143145_030303_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS143145",
+          "code": "KCS143145_0104_01",
+          "id": "KCS143145_0104_01:table:1.1-2",
+          "kind": "table",
+          "number": "1.1-2",
+          "revision": "2024-05-03-5302"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS143145",
+    "key": "2024-05-03-5302",
+    "revision_date": "2024-05-03",
+    "source_id": 5302
+  },
+  "schema": 1,
+  "unresolved": []
+}

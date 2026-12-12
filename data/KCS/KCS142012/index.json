@@ -1,0 +1,51 @@
+{
+  "code": "KCS 14 20 12",
+  "latest_key": "2024-12-30-5709",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "992bb521eed9a90c94559f5d7f4876fa96670abfb86d118066107b596666a0cb",
+      "api_updated_at": "2024-12-31T11:01:00",
+      "code": "KCS 14 20 12",
+      "derived_sha256": {
+        "catalogue": "bd23ea3cab395bb0dcd6ac78b68087e78be4992dda5fdf930ead9aeaa4ad9349",
+        "keywords": "dc099f25df8dc7308b22e77d3cb4c4ac297c3c89f914d831171359149fdd7b13",
+        "references": "21f7b1bdfa124890b38b00de8651fd826470968281e937875587c516ecf96f9e"
+      },
+      "effective_date": "2024-12-30",
+      "key": "2024-12-30-5709",
+      "latest_markdown_sha256": "1a4b05eee67693be563d47ebba53b35facd6531e729e334d9322c8845d72e615",
+      "markdown_sha256": "3c2c519545af1e6f9e1b86a963b5be1cd8c5852eea195e5b848efb3e189c7161",
+      "media": [
+        "219a828ce2250d14fd1176d73ecc5a5b71167300851bdd132b8ea3f60b81d954.gif",
+        "3c039366df61090844636434dbefca3cfe9d47ab1b2ff8e293bcb0d914b97d4a.gif",
+        "56479df6aab6572ff96a6243c456c41e598ff9fbf7320951303078cecf743f6c.gif",
+        "5a4049fadf1fb71c85121c3504e823d6defc0ef23c5faa6de3b096e32345a355.gif",
+        "5d3ffa5893187db91a7608a8c9dcdcf221b830df510f681e97d589f3033f78e0.gif",
+        "5e78a42208be26a873b7fd0856997dcbd39a7b6d34cb9e72e9d5ba390439ba68.gif",
+        "616dde944f922472e6afc17e885a5cc857064ff08910d9b5312ce41a59257f62.gif",
+        "78e763416ad34c94ff7c557753843eece3b27e3e88838bb6ac7a3cbe1748629c.gif",
+        "81694baee3f294d5e0adb3ca3decabe94ba60d3dc0b480891187dc258f9584cc.gif",
+        "8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif",
+        "9e3caca962beacc3dc4ff370433ebd36eb38fe37a9790009d859d24687e46449.gif",
+        "b60bdf44e6647b891a8317ed76699f7d374fa67dadc4b02976a203ff6268bb01.gif",
+        "c461ca01be331d6745638fdbb6afbea6e934662067d90a4d216bd0073315e12a.gif",
+        "cbf9f476c0c1aee259d1205e9e52b07892d2e950a360a40df815de41feec4598.gif",
+        "dd13382261258807680ba4c11db6b50aaf8478e722aeb195236b91cd631151d2.gif",
+        "e24380dc77d06ba6c6bf328fce04e5438b5e764e21c7797f5456ec57e080cd45.gif",
+        "e6ba0bd8159b7e3b0763f2a05491a569a2934894c18e2894bb31b54005716147.gif",
+        "e83d165ce5b6570cf7cfe34b273bc630f60907114bcf7bfe6474bbec8a03e2b1.gif",
+        "ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif"
+      ],
+      "media_occurrences": 21,
+      "name": "거푸집 및 동바리",
+      "revision_date": "2024-12-30",
+      "ruleunit_count": 160,
+      "source_id": 5709,
+      "source_sha256": "a90cda9c944aa669dbffd1629e8c5a28d68ace53a949c450cf071a531df5760b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2012:2024-12-30",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

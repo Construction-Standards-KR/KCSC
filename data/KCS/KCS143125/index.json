@@ -1,0 +1,39 @@
+{
+  "code": "KCS 14 31 25",
+  "latest_key": "2024-05-03-5299",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ed1f6d2ed84b429cd2c3daae027420795dc9f19727afe5921753f14523dc52e8",
+      "api_updated_at": "2024-05-08T09:43:00",
+      "code": "KCS 14 31 25",
+      "derived_sha256": {
+        "catalogue": "6256220541acdd3ad010e41435a111c4697cb9f94f82c8319936db68f2cc20a3",
+        "keywords": "2cb2544128b3de15830b89aabd6d08e6196d723e967f12d566268856cd9cfd7e",
+        "references": "ace41fa677d19fb63c2dbfc22b866d3e110ecc908bfe65179be9064fe6ebdcf4"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5299",
+      "latest_markdown_sha256": "9c44027a85615579ca335ee07252ab5785d2c4dac2c22063a5d51396c6c907af",
+      "markdown_sha256": "443da8161107ebcb5ff9e47430e1b934acdeaf2e76dd3b2a7cbd09bdb397dfb0",
+      "media": [
+        "1fc451f5d8c2b367429984080b691033ef8ed904abbfbded21e0d0fc00f287f2.png",
+        "2e23f034c397790f82af0be9a82663ed9ab47edbba6832888681bfdafa94cf14.gif",
+        "322956ba6377f98da21edcd1102095b91d5ed849595d79bea3230c8329d8ee8c.gif",
+        "5181cce6128bffb2640cf9d1902605fddcce28fccf9660cba11d238206e682f1.png",
+        "92011a9e7841c64ba204b4eebe85ff0540248400636fccfa81a92831ed9f4220.png",
+        "b36f0d2366be13b65e7597e9e90a99c7a195e83d390a53cb61d5c1425388f1c7.png",
+        "b472175ff7d8891e21178c2dc2aee3519b935bb3b631e43a510005e11496ddea.png"
+      ],
+      "media_occurrences": 7,
+      "name": "볼트 접합 및 핀 연결",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 153,
+      "source_id": 5299,
+      "source_sha256": "06825142aa463b1b94dc469450a213c5b51bf9a2e0d9af750471cd74b0bd18c9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2025:2024-05-03",
+      "table_count": 14
+    }
+  ],
+  "schema": 1
+}

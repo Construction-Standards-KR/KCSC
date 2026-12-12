@@ -1,0 +1,34 @@
+{
+  "code": "KCS 14 31 40",
+  "latest_key": "2024-05-03-5301",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c20720290112c4b5402e846cc7bba18d26b4ec2e1274c28bbb576dc73e9e37a4",
+      "api_updated_at": "2024-05-08T09:44:00",
+      "code": "KCS 14 31 40",
+      "derived_sha256": {
+        "catalogue": "e867b56302ea250bde61376c71279d7764006ad4d1161808dff3e06d47b5e612",
+        "keywords": "3d4accccf4918d43666382b56c61f85ac77502433ccc461df7c0f768813782c7",
+        "references": "8c1e2fee5f91d08242af049ab835636b21db605309021fb5f709520c2caa033e"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5301",
+      "latest_markdown_sha256": "e6c8d98f72cc509236242072bd9a633e0c3b3e5db1a0725235352154f3f80be9",
+      "markdown_sha256": "74ad30ee12eda8fe294bd5acc711278fd61a3fca117da5840f549410425367d4",
+      "media": [
+        "0f8a9464f5a05b31cc144a90da2a06bfd31d11511254589a2a562811e5c79a8f.gif",
+        "6877220d6ca14a84401a686bec10ff5a98047fed0b44140b849d4653256ba585.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "도장",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 253,
+      "source_id": 5301,
+      "source_sha256": "87e4a743d152af55537142657919618b4c51c00835864a39a893e4e0cb0121d1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2040:2024-05-03",
+      "table_count": 71
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 20",
+  "latest_key": "2022-01-11-4924",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3727939994365550d86ae714ae09f767bf7788f89b1bde940b6b38be99ae748b",
+      "api_updated_at": "2022-01-13T14:05:00",
+      "code": "KCS 14 20 20",
+      "derived_sha256": {
+        "catalogue": "324a4db8a0c341864d21c7d4e7eb2dfcdfac87c180e9c04af5ba438cf7dfe93b",
+        "keywords": "e1870b6b99809a86442325e84fd31bcc981bc8847a663184a3d5717b1b1737e8",
+        "references": "6ea14842855fdd41d75300976e27e348657c86863cef89a03a4c19f3b84d5cbc"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4924",
+      "latest_markdown_sha256": "5ed1f9e6b0ef43d8baedb234bd9fe14da1671a57f2f740e863666b7229e300f2",
+      "markdown_sha256": "5ed1f9e6b0ef43d8baedb234bd9fe14da1671a57f2f740e863666b7229e300f2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경량골재 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 64,
+      "source_id": 4924,
+      "source_sha256": "fca2ebda63cc83e06224b465e56c9af7226529da6132750b81069da4b775f28f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2020:2022-01-11",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 32",
+  "latest_key": "2022-01-11-4928",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9e14ecf151acbfe2c033ca50aa7470526ef2ff9fc6f5e63a9c93daebeb400d2a",
+      "api_updated_at": "2022-01-13T14:06:00",
+      "code": "KCS 14 20 32",
+      "derived_sha256": {
+        "catalogue": "f96c62c139126777a7cd6122ab9402a4e3386a42dd4e689fb830e806d5abe278",
+        "keywords": "6d03030be97538bdd890d0a4261130afaabef0889e8e6d6a3636af8fd25e4060",
+        "references": "72e6a4769126d31dcf2a67b04b9ee9c0da3282af6f72e52d391fea3bbb153dc2"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4928",
+      "latest_markdown_sha256": "f80fde19df11d87e1fabd2b628a88a466b349c33d4308a306c748c658d18ade8",
+      "markdown_sha256": "f80fde19df11d87e1fabd2b628a88a466b349c33d4308a306c748c658d18ade8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "고유동 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 55,
+      "source_id": 4928,
+      "source_sha256": "61b4ce668b9cfb98e4b74f2101b42026257e5514196971547d50c0c2d9ce7082",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2032:2022-01-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

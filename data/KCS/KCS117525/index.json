@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 75 25",
+  "latest_key": "2025-12-24-5802",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5ddff3b9064fcf8fcc4c3ed06d51b76e677991b25300bdaad31b2e084bf9cc38",
+      "api_updated_at": "2025-12-30T17:05:02.791361",
+      "code": "KCS 11 75 25",
+      "derived_sha256": {
+        "catalogue": "7289d5043784a9bead5a92cb25ce2c88b85c06320d28023b70a4d57ff83b87fc",
+        "keywords": "89cbc31dce47792d900a1c0f50c1aae439bbbee841583d0fa583b9d8c27ccff4",
+        "references": "ddd7db4e66d8b62ebb949f4154ce838aed6d1ccfa0090e46abe3f8eb7cef8fba"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5802",
+      "latest_markdown_sha256": "319ba3ed06152e63eb83d2b6410ce7ab8cefe13fb42761a4161e9bcb5999b05e",
+      "markdown_sha256": "319ba3ed06152e63eb83d2b6410ce7ab8cefe13fb42761a4161e9bcb5999b05e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "토석류 대책시설",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 93,
+      "source_id": 5802,
+      "source_sha256": "e6dbc41857d27e2f2f9ad8c3f5d2b2d8e681cc5096b8ce7f5e050a2403ba975f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2075%2025:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

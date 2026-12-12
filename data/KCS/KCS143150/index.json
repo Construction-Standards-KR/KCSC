@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 31 50",
+  "latest_key": "2024-05-03-5303",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f19b6500c5263fd52b3b0bf6c8ca83765ee0e4cca1a872ecf30181b81e32e791",
+      "api_updated_at": "2024-05-08T09:45:00",
+      "code": "KCS 14 31 50",
+      "derived_sha256": {
+        "catalogue": "b6bdc5215470e339c775428478bbcb9406dc98e3768d06650dbe8564ecdd467e",
+        "keywords": "8fa1aabf665f992cab0ac75aa3db83ae663d0f3ddf71a100e6f439b12d27dd17",
+        "references": "96b890961d66ab67c5d69e4bd12480c09d2a7b4747bbe8b59dbbed4111b8e754"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5303",
+      "latest_markdown_sha256": "4b33de344ce2cc6f2f878f4be9156753617e144dcd9c49c08b19bfcae1708d49",
+      "markdown_sha256": "4b33de344ce2cc6f2f878f4be9156753617e144dcd9c49c08b19bfcae1708d49",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내화 피복",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 40,
+      "source_id": 5303,
+      "source_sha256": "c7275ce436d6559beb4c9ab4e8cea2b6c5da059ca565eee7f8b674ebb00a35db",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2050:2024-05-03",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

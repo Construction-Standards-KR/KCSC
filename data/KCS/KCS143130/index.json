@@ -1,0 +1,36 @@
+{
+  "code": "KCS 14 31 30",
+  "latest_key": "2024-05-03-5300",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2eb368a18aa4f1e565a423a429fab2b97da8f5585b6b04b0afa459f7608fca29",
+      "api_updated_at": "2024-05-08T09:44:00",
+      "code": "KCS 14 31 30",
+      "derived_sha256": {
+        "catalogue": "57a03701deb0707f5220ae44e5446cda85eb34d9dbda2eb5c468597e3c560b1c",
+        "keywords": "7bf65123040a2f57689013ad09943f921946de8181a1ec7dc861cd9b2481fa1f",
+        "references": "13ab410900816492c518238e7f1dc436e4e0143e02fa67b903b6c3ec51fa773e"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5300",
+      "latest_markdown_sha256": "90a98a649aaa75be8dea27ae2ee240ff0c09a7e396b8182d8883de204bfdfe8a",
+      "markdown_sha256": "7caaf451294dfcc501dbf3708d93d7d6a8e65609e6762992bb654170bc2d188f",
+      "media": [
+        "7b02573a7481464440cea73578e1bfade604b165c49d57a2a75b22cc36341991.gif",
+        "87a0e1060b44fa2fbcd7d309c8ea5436bbce970bd486596e73f12b14467089eb.gif",
+        "a6313fc909091435cd5f2e1749d638144be6581e9aa190b894bb9353da44ac0f.gif",
+        "e076d4137b865f6a38daf5eae93abf782685e12a069da17cfb8b6bd538829395.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "조립 및 설치",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 260,
+      "source_id": 5300,
+      "source_sha256": "197dc4c10ea0aef9d5fddb18eb4118197eaf6ff9010a755286f69d743ffdd592",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2030:2024-05-03",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 33",
+  "latest_key": "2022-01-11-4929",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7f1e044378a0fe60552b11439713b043c426822844d1c8edad56499c6837fc2b",
+      "api_updated_at": "2022-01-13T14:06:00",
+      "code": "KCS 14 20 33",
+      "derived_sha256": {
+        "catalogue": "8785f5a8aa74fa8054f570785df597fb3da290852e7112de8d60961e13fc369b",
+        "keywords": "5c107341a828a50add8c486842d608d46974fac557fd25e217f01926ccb99378",
+        "references": "887cf9c7c0cf7a65527cea70727e5aceb6937d4e24fe51700283bbcdfc461c03"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4929",
+      "latest_markdown_sha256": "29281d98cb530326bba1fa51bcf4953cbdbf9c8bac5d0b7100fb85bbeaadc332",
+      "markdown_sha256": "29281d98cb530326bba1fa51bcf4953cbdbf9c8bac5d0b7100fb85bbeaadc332",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "고강도 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 59,
+      "source_id": 4929,
+      "source_sha256": "219bf6e9cb065870877fd0ab7a9f3e2c869e7f7ca62e4189d50ba2bcd8c3aaa0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2033:2022-01-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

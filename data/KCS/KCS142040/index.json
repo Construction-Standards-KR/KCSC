@@ -1,0 +1,37 @@
+{
+  "code": "KCS 14 20 40",
+  "latest_key": "2024-12-30-5710",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1cc6fd8ea126fb40556f0c8d24a984fcf0767cf1ba768b47e884bb610e8a2799",
+      "api_updated_at": "2024-12-31T11:02:00",
+      "code": "KCS 14 20 40",
+      "derived_sha256": {
+        "catalogue": "8d063144789b4687611df7d25891384dbd795b1892462c5632967905571c8821",
+        "keywords": "d0518a8a225db8e69dbda58f68522f4edba5fc4c4c8e0932ed92025ab5ce1f7b",
+        "references": "66ac1d0c623a9c4649db747edfb1921e78135ae628f289b644b73481b65c89a6"
+      },
+      "effective_date": "2024-12-30",
+      "key": "2024-12-30-5710",
+      "latest_markdown_sha256": "0d6fcf17027790e4b27053e373b20a1376b5ae17cdf0e081d0ae7be8d6df66d2",
+      "markdown_sha256": "83b17ac5d5e3c0cfe1eaf6229433d044fd6ac4d7c2d91cc569f63116e16fc3dd",
+      "media": [
+        "1d092242c6076da0dafc47aae68f6fb0e4af14ae0b6bcbaee82c05f5d22833dc.gif",
+        "42fb8df5e93c7021fc763f7778873ef58c9b209702169e00ce8ee28a37c9a753.gif",
+        "76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif",
+        "8a0b338830b8d4bef03eb2b9ebda8379a72dfeedd60803c9d61cba13274f2bce.gif",
+        "c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "한중 콘크리트",
+      "revision_date": "2024-12-30",
+      "ruleunit_count": 62,
+      "source_id": 5710,
+      "source_sha256": "0ee3b2346560864cdc18af819363be391a40e718a053d58989a1123ffefb3044",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2040:2024-12-30",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

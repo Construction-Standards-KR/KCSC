@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 80 15",
+  "latest_key": "2025-12-24-5805",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "42bf300c5913df27cef29b117812b83b30409e42e767f62e3febf9bac052b9cd",
+      "api_updated_at": "2025-12-30T17:09:34.453186",
+      "code": "KCS 11 80 15",
+      "derived_sha256": {
+        "catalogue": "08f00bb7d10e182fc2cd7758a20e2ce36f5df55c5e68799417a2c61d09db3b86",
+        "keywords": "1841b4a7a56780af63bd0cb66d8c5de9042f2c26640298458aad98e0fe0414a5",
+        "references": "695aa808d3fa4f4670d2f1ee6640350d36dc165bc79514e51d7c26e618caf2f6"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5805",
+      "latest_markdown_sha256": "8bec6c98da1e137abfd917d33e98787252393d3e478fe83b03de693b46d2178c",
+      "markdown_sha256": "8bec6c98da1e137abfd917d33e98787252393d3e478fe83b03de693b46d2178c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "돌망태옹벽공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 31,
+      "source_id": 5805,
+      "source_sha256": "8b3b556657a90e9a7d8fd0d92624572e1a68e1ea88339ad00261b6c3f30e6986",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2080%2015:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

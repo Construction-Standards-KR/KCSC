@@ -1,0 +1,47 @@
+{
+  "code": "KCS 11 80 10",
+  "latest_key": "2025-12-24-5804",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "af617c43d50ab00f1983e55c0b997ac2f2222010c178ae50b73e772cddd1a2e2",
+      "api_updated_at": "2025-12-30T17:08:05.96807",
+      "code": "KCS 11 80 10",
+      "derived_sha256": {
+        "catalogue": "020158d6888a517118037e4ce9405332bef1f3f98a84bce79eca18d5613a21bd",
+        "keywords": "a58341465630d8bb1c109f163a4294e87cca9097ece1f7e8e8f6e3800b956735",
+        "references": "46fd07d5ac9b47445da3cc9d39879b50fce080b6fc53a0543872c130b84b9a57"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5804",
+      "latest_markdown_sha256": "6fec6a0f6d21957f5d450468c90b4e9134338f9364359bccc1c3ec30578cb983",
+      "markdown_sha256": "626e82c94afb07b17627a839cbd8bf6e53a83aaf4cf337d2ae0067ca4a927253",
+      "media": [
+        "167144a8cdf3d2f80d90be84e977560d89de8491b8d3cf136cede1ce4a9b69e1.gif",
+        "24dc184b44b361c86943d3e84980cb6bf540b1d948a3378fab2bdc1887e97718.png",
+        "2fc8377039f79ecdae87b17f3d2f64fe421c388d16aa8d3e4a78784a7f2155d7.png",
+        "4e40fd5e8b9dcb4b7d02733ac670e74a7747215a3787810d36939b5135e03cf5.png",
+        "536dcb9a8e6b6a658f004da60f5fc3c48e0587ea789663271196d613af7fa14f.png",
+        "67103d707c88bca70e76e0e8c61578dfdcd6508ff9a9d236cd08fe86c360350e.png",
+        "713e365550312e0b926b28f1734433a9e8984ccca8e5c19180d1a875870a076e.png",
+        "7b31e40b9f5a94ff6d4be7899226b1300d4af5dfaffac6ddce7ff6dae41c7f52.png",
+        "7d9ff0fb46f2604254d4d209994d401fae3dddd26eb50413e6d59001a7dc25ef.gif",
+        "95e4d8a178df60c5370781e765f85a57ae0a2334739db9f115bcb8d1692afd59.png",
+        "99b044156b3d8af7523dcfb497a2404509944fec9793cd720f170daed2bc6679.gif",
+        "a48ef5414a8e9486837540dfc74b458ad07df557f52c50ea12a3238c6d97741f.gif",
+        "a7e86112e8b3c5cfdff5f99f2c830b3ea64d3e74a1dfb2910cbd84c99da83520.gif",
+        "ae46f3660aef748cccf9bc440c96d0c8ebea8c41f80f1740421334566ffcfcd1.png",
+        "b1afe0231af5a4fd0726a280bb3eae193f54ac33d2e8b7b90a86c5354d5c089f.png"
+      ],
+      "media_occurrences": 15,
+      "name": "보강토옹벽공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 148,
+      "source_id": 5804,
+      "source_sha256": "0ae85cdb0e9e770675bf6ad19aab2dbb3ee98752b5bf4b672b81ed999088239d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2080%2010:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

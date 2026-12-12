@@ -1,0 +1,34 @@
+{
+  "code": "KCS 11 80 05",
+  "latest_key": "2025-12-24-5803",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "867aea1356ebacd9b89c2ac698b95c279285d6f0aa0baacc0be52e7c4bf1e27c",
+      "api_updated_at": "2025-12-30T17:06:55.090088",
+      "code": "KCS 11 80 05",
+      "derived_sha256": {
+        "catalogue": "7b87b3b24c927a0ebad0b20649f6d9cb262786a074d397c22321bd28e34080d4",
+        "keywords": "228fe5bd5ca050b529232874c1263505c0782d1e8a23e83940e7c7958023bb3f",
+        "references": "3f9d53403c9ecde71dc8cb7c5b777c689c9215ed5bf6bf9b7f148607c1fb46f9"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5803",
+      "latest_markdown_sha256": "c335392fff712249d599213c6f25b8422f9ddf07630201e684ba0c41fe6ff748",
+      "markdown_sha256": "b72df47d4ac14c708bcc4ceafb44734cc36eed5d988c60df22366cce44cf2380",
+      "media": [
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "d58be5626317d57f1ba78c8b6a8287b32c127075d4ce7a2cf95bf06b9a8d16f8.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "콘크리트옹벽공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 140,
+      "source_id": 5803,
+      "source_sha256": "8cd5d36aa59aa770768beb0bbf4fd843a872ee98404fab3c6f89c809101b1f6b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2080%2005:2025-12-24",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

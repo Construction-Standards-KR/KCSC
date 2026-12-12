@@ -1,0 +1,33 @@
+{
+  "code": "KCS 14 31 70",
+  "latest_key": "2024-05-03-5304",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a5758e588bb81fd059191610464c3e176788cbc54c711bf25b668e540189003e",
+      "api_updated_at": "2024-05-08T09:46:00",
+      "code": "KCS 14 31 70",
+      "derived_sha256": {
+        "catalogue": "b28f95a0ad5668b4cff95cd46f86d918e861c0268ac887b87bddbe33abedef58",
+        "keywords": "7ac46646458a951f7846291aa5eb539a4ebf8cf5c54f25a5d030697fadfa8f64",
+        "references": "712cd72bcc0cc8b294a88a851a75afb2e48ac4b5061dbb289047443389c5ca6e"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5304",
+      "latest_markdown_sha256": "1e8072df57b9d6dec40465ac431cd39432d5df0804ca333edadead9e9226ce37",
+      "markdown_sha256": "e5c63eb0007cbb689c0314c5ee65e4a4c8f1e0040cb45324f4ac26d4bc48d7b0",
+      "media": [
+        "d49feb7522755169e5cba78c67c6b6cf27e7515ee7eab476ec2884dba946ccd7.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "데크플레이트 바닥슬래브",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 65,
+      "source_id": 5304,
+      "source_sha256": "64adec5a208c353b7ad5cc94968c3b4c9ee4ab206c559542aeffb9c8fa55d854",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2031%2070:2024-05-03",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

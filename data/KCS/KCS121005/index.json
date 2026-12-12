@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 10 05",
+  "latest_key": "2024-11-15-5465",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0d5e131f72a6cafc065fa157d522e6ed8911b36930bc90179f000248c8512fb7",
+      "api_updated_at": "2024-11-15T09:14:00",
+      "code": "KCS 12 10 05",
+      "derived_sha256": {
+        "catalogue": "ec6c325ad403b3062a03b669bc15774ce31f3ea72ccd7c3af9618c86e7ce324f",
+        "keywords": "e10a0ca6ad2f6520ea7581346ecbc97107d625a32dca1979990ca454d3b1d543",
+        "references": "e7f01092844664a0d2141636b112ba66720a5b12b9d3381903f8fb6fd490e63d"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5465",
+      "latest_markdown_sha256": "9c13d7bd07240f539c650dbd93828d425c256bcef37fd0356a54db9f95179c26",
+      "markdown_sha256": "9c13d7bd07240f539c650dbd93828d425c256bcef37fd0356a54db9f95179c26",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건설공사 측량 일반",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 98,
+      "source_id": 5465,
+      "source_sha256": "790281f1d2bcba96756cc035d7a9f59a99280554928bf0aca3ba943ebf09c4ea",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2010%2005:2024-11-15",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

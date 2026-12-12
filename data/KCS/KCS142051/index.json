@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 51",
+  "latest_key": "2021-02-18-4036",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a4f9b2a0b14d73203669c138cdf4f7129ac84c9ba5c669b936703550048d1a62",
+      "api_updated_at": "2021-02-22T09:38:00",
+      "code": "KCS 14 20 51",
+      "derived_sha256": {
+        "catalogue": "5cc0f19b07d725cc76e7c9610e2bd75a4554b8826823f1afdf233e13695d8973",
+        "keywords": "0bb03ac09ee9b66178ca681926830098a4b20253e1f0bd11ef6344e9a1c6dd5d",
+        "references": "1e74a1e03741f597a6e796fb782eede0cc01e5c5b55843555ce4aba4eb279bd2"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4036",
+      "latest_markdown_sha256": "b1e304fe05b7a34c0fd451b31e80defa123feb8b58ebf90a12878f99ccf853cd",
+      "markdown_sha256": "b1e304fe05b7a34c0fd451b31e80defa123feb8b58ebf90a12878f99ccf853cd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "숏크리트",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 143,
+      "source_id": 4036,
+      "source_sha256": "5386607317d7e573a26ff964e784d5b77d0c12cb66ec385202f8d3763fc6d32b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2051:2021-02-18",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

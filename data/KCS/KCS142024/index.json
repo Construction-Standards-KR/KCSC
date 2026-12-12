@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 24",
+  "latest_key": "2022-01-10-4918",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "654220f0b100e73cf2a8092c29187ebdf8c2509fe556f9e071e711b3c1917a39",
+      "api_updated_at": "2022-01-13T14:06:00",
+      "code": "KCS 14 20 24",
+      "derived_sha256": {
+        "catalogue": "ccfbee3c27c30de4276dec9a2292d704d42fdfdad7fa8253a659e33034e9e51d",
+        "keywords": "41290b7a29ce9d951afaa7c4ca12464b9b3037e38cf0332ad13ef8c002cad0aa",
+        "references": "f98a7d0dcc32d1bf8c9e0c5216741d18d3490848df5fa9aef6e55eb40ba22a1b"
+      },
+      "effective_date": "2022-01-10",
+      "key": "2022-01-10-4918",
+      "latest_markdown_sha256": "e1590b7e82f79e6cfc07ab8fd913a4f80bc96f4bd876c82c248e835f70258ddf",
+      "markdown_sha256": "e1590b7e82f79e6cfc07ab8fd913a4f80bc96f4bd876c82c248e835f70258ddf",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "팽창 콘크리트",
+      "revision_date": "2022-01-10",
+      "ruleunit_count": 57,
+      "source_id": 4918,
+      "source_sha256": "9c8424dd89c0089b980c95de35d9b2753d3d4ff7ec6269aa89a62c4491a5a08f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2024:2022-01-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

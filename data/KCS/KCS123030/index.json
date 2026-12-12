@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 30 30",
+  "latest_key": "2026-08-06-6012",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "38b70aafc51e28c6f85f49410044667dcba0703ba6897b0a0c454e31357f955b",
+      "api_updated_at": "2026-08-12T09:28:52.801169",
+      "code": "KCS 12 30 30",
+      "derived_sha256": {
+        "catalogue": "e72a0b11ea7a2d554b54b544a086df1ee883933f9ee2a1eca17f8ac9ab49011a",
+        "keywords": "ca1c4a154c542db9fb3c348d63d6bce698b95037138bbc5f0a2ef10f3505ee13",
+        "references": "77c503ea475144399a8ce59d8be0b98edf98a406fb895e0d68cd453c24c5c8a0"
+      },
+      "effective_date": "2026-08-06",
+      "key": "2026-08-06-6012",
+      "latest_markdown_sha256": "3fd5058f3fdc71916ff02201cdea5b2d74b93733bac15245e23579f38249aae2",
+      "markdown_sha256": "3fd5058f3fdc71916ff02201cdea5b2d74b93733bac15245e23579f38249aae2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량공사 측량",
+      "revision_date": "2026-08-06",
+      "ruleunit_count": 181,
+      "source_id": 6012,
+      "source_sha256": "e4bda6e7653f1a109305ff47e9868cc8d16ec5fb0cdfd1e4372ccc41ec89a224",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2030%2030:2026-08-06",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

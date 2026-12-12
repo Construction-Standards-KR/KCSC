@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 20 05",
+  "latest_key": "2024-11-15-5466",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "90e816ac7313c555529585d7425b35a74108deb02ae5d6596be6300aa3d58fa6",
+      "api_updated_at": "2024-11-15T09:15:00",
+      "code": "KCS 12 20 05",
+      "derived_sha256": {
+        "catalogue": "5038c185dd0f3fd3ce40fa65e977681b9b60fdf319ed5f82c250196f3034f579",
+        "keywords": "e21137a3b6104e21c9213b3b109a43d243c68d44624ea555e9d3330ef74ac1e9",
+        "references": "aef1366787535b977b6564c22abe0333247c5531e1620c1df45a6e3b42fb9ecb"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5466",
+      "latest_markdown_sha256": "0c16331e48cea335736dfe91daec40dcba2cd3c287b3732ac1aa9c93488c641b",
+      "markdown_sha256": "0c16331e48cea335736dfe91daec40dcba2cd3c287b3732ac1aa9c93488c641b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "토공사 측량",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 110,
+      "source_id": 5466,
+      "source_sha256": "10f01d17e05e74a0cf1eba6407296275c503e08dbd103b07d0080626d6ec73bf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2020%2005:2024-11-15",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

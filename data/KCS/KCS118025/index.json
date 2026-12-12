@@ -1,0 +1,33 @@
+{
+  "code": "KCS 11 80 25",
+  "latest_key": "2025-12-24-5807",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6b5c67c1be7742198aae56eefb8246f3656ffb91c93021bf66aab53b2fd29ecd",
+      "api_updated_at": "2025-12-30T17:11:43.282668",
+      "code": "KCS 11 80 25",
+      "derived_sha256": {
+        "catalogue": "20f7244b97d014479093d9de1e671f59578df66b5a07a526c5a9769c4a8d70ee",
+        "keywords": "6c81f295925a1454714cb59b563f49e1d8a2d3477cc7314976d2a8c11b44cec3",
+        "references": "1ea28f0c8c75116d319a2f9946bf6e54f012e90536ba2b69675c9f00ef6016d4"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5807",
+      "latest_markdown_sha256": "f55f47fb4ce40cc2811eafabdb3ecf6ac9b2fb6ed481a21eaa6e16ce9b8d2c4b",
+      "markdown_sha256": "7599a6d236b9501b72c3614a93700158d363844b620b53fdf977697ddaa78ab2",
+      "media": [
+        "83ed118d073df337d5522e44c0570ee06573cd84c6e7933c6541272ead5bf0b3.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "돌(블록)쌓기옹벽공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 172,
+      "source_id": 5807,
+      "source_sha256": "63b323535fbfdfadd0a5377739bd55b28e322aa79b2701446104669dcf980094",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2080%2025:2025-12-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

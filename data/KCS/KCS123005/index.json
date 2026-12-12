@@ -1,0 +1,34 @@
+{
+  "code": "KCS 12 30 05",
+  "latest_key": "2026-08-06-6010",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2fc42d768bd79c286be1784fbcf886389bb8481c92715ef9faf2f4c2eed8bd48",
+      "api_updated_at": "2026-08-12T09:27:30.02459",
+      "code": "KCS 12 30 05",
+      "derived_sha256": {
+        "catalogue": "62866b01ef7ddc9dc047378c5fd527b377a12156f2e8b398e9305e532a5eb533",
+        "keywords": "351e363de82da7e6c8c273171161d190554cf0c028c13722f18fe577eaf8565e",
+        "references": "efbfb5fd15164439bcf94687148d77f79a0b3689550c50ba7c007042c7526354"
+      },
+      "effective_date": "2026-08-06",
+      "key": "2026-08-06-6010",
+      "latest_markdown_sha256": "f049a8db8011b057211ac06f507d1c4cdb219908a6707da14358c6e70dc18661",
+      "markdown_sha256": "09f8ebfa86a1bd0f07f2e00b39a4cdf1d410e1de518654f8623b3172994fae2b",
+      "media": [
+        "229e7d1200a15f5338d468c0ce2fd282d036de838b939e2e6766cddd479091aa.gif",
+        "7f727316ab1f6f841b050182a7c0ea38ae63f5dc797566f988ac87469f5f408d.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "도로 및 철도공사 측량",
+      "revision_date": "2026-08-06",
+      "ruleunit_count": 252,
+      "source_id": 6010,
+      "source_sha256": "ac32a17adf65f46b15d2b0e13418db7706df38f4d2e189c35a9c3536afac37ae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2030%2005:2026-08-06",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 80 20",
+  "latest_key": "2025-12-24-5806",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e8611645794e3a883a509bd35c0ceabb02b69ddd3c2efbca6b25bccc427a4e9c",
+      "api_updated_at": "2025-12-30T17:10:33.935487",
+      "code": "KCS 11 80 20",
+      "derived_sha256": {
+        "catalogue": "dc02daecb4eabd6ff4ea67ed4175392a45c0e3e24d2a804f82e0562d6b636723",
+        "keywords": "2acfae1e48cd2a1da621838c6c5c19d3260c88367f4f6b0660e3cfa50100edcf",
+        "references": "e23c4b360e2015541fa3cf38c31120c1e8141fde80609037d0db5f3b3dab53e3"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5806",
+      "latest_markdown_sha256": "daeba2033fc8c939850636d244844d4acb293ecd814c636d50277dac112367b6",
+      "markdown_sha256": "daeba2033fc8c939850636d244844d4acb293ecd814c636d50277dac112367b6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기대기옹벽공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 31,
+      "source_id": 5806,
+      "source_sha256": "b85666b6564fbee3752ddb466e09d2eb13fef98d147cb3607c17e840a6843ca7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2080%2020:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

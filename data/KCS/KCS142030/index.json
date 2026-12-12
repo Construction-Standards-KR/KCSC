@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 30",
+  "latest_key": "2022-01-11-4927",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5cfe54574a83b8fe043ad0fb18f3aa82fa415b038721393d0a79f66b452062a9",
+      "api_updated_at": "2022-01-13T14:06:00",
+      "code": "KCS 14 20 30",
+      "derived_sha256": {
+        "catalogue": "a6d8ba6d4d17c762cafbd6c0e0fc0244b1270b9d80f3de8d65e2d665daad1543",
+        "keywords": "9a02b936cfbc0a86dded668ee89f578be820ef96f5d735facc6af7bd8d475b3e",
+        "references": "a7ad36544b13e72ffa816f0d8c2c96689ce659c6a379924cdd909ca7b75bcb4e"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4927",
+      "latest_markdown_sha256": "dcd18ed5be20fa95998871331fa75ca621fffe9a5ab365ae53d21d70e13959a6",
+      "markdown_sha256": "dcd18ed5be20fa95998871331fa75ca621fffe9a5ab365ae53d21d70e13959a6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수밀 콘크리트",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 40,
+      "source_id": 4927,
+      "source_sha256": "d5ced700583afda4c7e4947646f6b953023e97c370936884951f0bd361cc4e13",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2030:2022-01-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

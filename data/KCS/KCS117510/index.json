@@ -1,0 +1,34 @@
+{
+  "code": "KCS 11 75 10",
+  "latest_key": "2025-12-24-5799",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cc2cf2fb4d48a91d05c1dc05c8255e9ab710e3b9b789556592bdc4cf9c4e0224",
+      "api_updated_at": "2025-12-30T17:01:47.470585",
+      "code": "KCS 11 75 10",
+      "derived_sha256": {
+        "catalogue": "ab2bf57b506d1b98975e2f7c963043d9378d9e8398e9cd1a13c6bc4ac206a27a",
+        "keywords": "5de15d62f5c1a7730c83bb172b6f545292de8b2d1e21f34b3bb9ffd0f17df751",
+        "references": "115fb7a08befe1106714e9e8cd171666245ebbd36c1e8531364e990861f8a902"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5799",
+      "latest_markdown_sha256": "9135b01a2c4e74fea531660d6daf2bb7d0a35a0671bbef14f3e57b69ff0d53e5",
+      "markdown_sha256": "3b6c632cc88743d28ad94f72947a6a6ba1212bc06feea389a8cc99576b26ecbb",
+      "media": [
+        "5ae9ff37c210d167b594a2e503746b1c04e547481ae36b4a2f465b55373733a1.gif",
+        "6ef43ae5a334518f9114859cb541740d11e8cbc54be8183b3ee10b490bab4ece.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "낙석방지울타리",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 69,
+      "source_id": 5799,
+      "source_sha256": "ee3ffcdadf7705f13dbd78d02d0b23b3a1171bb0ddb95d4e5257436c053f0a69",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2075%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

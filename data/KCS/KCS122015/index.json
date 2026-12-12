@@ -1,0 +1,31 @@
+{
+  "code": "KCS 12 20 15",
+  "latest_key": "2024-11-15-5468",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ed443017ea213ea5b2444f84d59a85129a6c243e31db2ecd27a06a00e0c02184",
+      "api_updated_at": "2024-11-15T09:16:00",
+      "code": "KCS 12 20 15",
+      "derived_sha256": {
+        "catalogue": "fa66407f4bc12c17fe2aac496251f9bcab5c927162fb73c9672c8d4cc091d8c3",
+        "keywords": "0c6d759ebc4e18d38bd9e925da982e458042c89b5e972e914d145d2b45d2cf75",
+        "references": "7c27db253e89982957c770e791303fe17f30f2954dbec7b11e9136a827ac77dd"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5468",
+      "latest_markdown_sha256": "0ee325a9720db4d42bfbb4408df57b21220432464ae689725d3070740a266edb",
+      "markdown_sha256": "0ee325a9720db4d42bfbb4408df57b21220432464ae689725d3070740a266edb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옹벽 및 흙막이 가시설물공사 측량",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 64,
+      "source_id": 5468,
+      "source_sha256": "194f89f94f93237096ed2042759d208eebe3227e4d0e57f2a2703c11d111fdab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2012%2020%2015:2024-11-15",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}
