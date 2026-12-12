@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 70 40",
+  "latest_key": "2018-04-24-1096",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "59da8a0b844c208b3139db8ddf21a59f164b7947472fdf26d1db4acb044a9db6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 70 40",
+      "derived_sha256": {
+        "catalogue": "6294557650988d71d6f5eb057d0b7d2059c7bde690c45b061ff9266042b31253",
+        "keywords": "dd7b55a46ead96b25d1e2a1d66344c976f87a02c0d5ae5b8e916d07385f1cdc7",
+        "references": "c9770ae859ccf5dd4bccf48447100c2e3f1c0eb4128d154adab333fcb43b56d2"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1096",
+      "latest_markdown_sha256": "09b5116f0fd263036691f7a6e6d73e4720c83311eaad445a669eb3a9e71f5c3e",
+      "markdown_sha256": "09b5116f0fd263036691f7a6e6d73e4720c83311eaad445a669eb3a9e71f5c3e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지보전 사업효과",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 28,
+      "source_id": 1096,
+      "source_sha256": "ee0b099c491602b857087bc8b08536dcd499cee93cde49ce1b93a3983cdde194",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2070%2040:2018-04-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

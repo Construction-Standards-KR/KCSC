@@ -1,7 +1,7 @@
 {
   "books": {
     "KCS100000": {
-      "attempts": 1,
+      "attempts": 2,
       "listing": {
         "api_updated_at": "2024-01-02T14:52:00",
         "api_version": "2023",
@@ -537,7 +537,7 @@
       "status": "archived"
     },
     "KCS110000": {
-      "attempts": 1,
+      "attempts": 2,
       "listing": {
         "api_updated_at": "2025-12-30T17:22:00.432087",
         "api_version": "2025",
@@ -1617,7 +1617,7 @@
       "status": "archived"
     },
     "KCS114400": {
-      "attempts": 1,
+      "attempts": 2,
       "listing": {
         "api_updated_at": "2021-05-24T17:36:00",
         "api_version": "2021",
@@ -40009,6 +40009,295 @@
         "code": "KDS 67 70 10",
         "name": "농지보전 계획",
         "source_id": 1100
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677015": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1099
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 15",
+        "name": "농지보전 조사",
+        "source_id": 1099
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1098
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 20",
+        "name": "농지보전 설계",
+        "source_id": 1098
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677030": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1097
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 30",
+        "name": "농지보전 공법",
+        "source_id": 1097
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677040": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1096
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 40",
+        "name": "농지보전 사업효과",
+        "source_id": 1096
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678005": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1114
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 05",
+        "name": "농업 수질 및 환경 일반사항",
+        "source_id": 1114
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1113
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 10",
+        "name": "농업 수질 및 환경 저수지 일반사항",
+        "source_id": 1113
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678015": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1112
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 15",
+        "name": "농업 수질 및 환경 저수지 조사",
+        "source_id": 1112
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1111
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 20",
+        "name": "농업 수질 및 환경 저수지 계획",
+        "source_id": 1111
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678025": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1110
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 25",
+        "name": "농업 수질 및 환경 저수지 설계",
+        "source_id": 1110
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678030": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1109
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 30",
+        "name": "농업 수질 및 환경 용배수로 일반사항",
+        "source_id": 1109
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678035": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1108
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 35",
+        "name": "농업 수질 및 환경 용배수로 조사",
+        "source_id": 1108
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678040": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1107
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 40",
+        "name": "농업 수질 및 환경 용배수로 계획",
+        "source_id": 1107
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678045": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1106
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 45",
+        "name": "농업 수질 및 환경 용배수로 설계",
+        "source_id": 1106
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678050": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1105
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 50",
+        "name": "농업 수질 및 환경 양배수장 일반사항",
+        "source_id": 1105
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678055": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1104
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 55",
+        "name": "농업 수질 및 환경 양배수장 조사",
+        "source_id": 1104
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678060": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1103
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 60",
+        "name": "농업 수질 및 환경 양배수장 설계",
+        "source_id": 1103
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS678090": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1102
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 80 90",
+        "name": "농업 수질 및 환경 유지관리",
+        "source_id": 1102
       },
       "past_bodies_not_collected": [],
       "status": "archived"

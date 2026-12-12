@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 80 60",
+  "latest_key": "2018-04-24-1103",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4bb81cc33ef0d80dd6189505892a642224de5565f288fb4a44d1ae96999a4623",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 60",
+      "derived_sha256": {
+        "catalogue": "e575d4635c75d80fa8b98a1d52d42ca59402a567c874da02f5034f99bbfcceb3",
+        "keywords": "fee4ef2a7a6ac07b0f8b385256cb5b45dacef2c3d6f31223dd5fce04250fbd8e",
+        "references": "907d3dd2711e07a79716730ce927f84fcf7f557ecd99a304de78620e06179518"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1103",
+      "latest_markdown_sha256": "28f341f9aed55e260cd88fe5996205d9b80cdae63060650bbd47f85c1981c7ba",
+      "markdown_sha256": "805e112e75c3786c018f386d477b5a3772c9a87eacd923ae53b5fd6a4a37b61b",
+      "media": [
+        "27ec3b2976a8b07359a69f0f2a59b24db4e58bea49dcec395d2da9c5691dffe8.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "농업 수질 및 환경 양배수장 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 148,
+      "source_id": 1103,
+      "source_sha256": "c4a755b2a37162156af8c294d930d77b12255d3c0a5c77cc7e344e7ab47f4b29",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2060:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

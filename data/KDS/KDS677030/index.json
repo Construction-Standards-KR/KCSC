@@ -1,0 +1,44 @@
+{
+  "code": "KDS 67 70 30",
+  "latest_key": "2018-04-24-1097",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0f85d7e5457a734de845eb3cd2093a1656403f23afadf723879bf759248b4045",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 70 30",
+      "derived_sha256": {
+        "catalogue": "8288c7501f5c87d4ef692252e88a0007ca26289fa68eaeb7a15fbfa25d6cf21e",
+        "keywords": "c05118c7414b7ca63737fed6b175ae264ce2b1d7145c0949de534d778490970c",
+        "references": "df67aa515af3465dc88751814c0aa25e970671d5a400e7242649f723b753b015"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1097",
+      "latest_markdown_sha256": "7d160e1c7bf3cf911fe220257cdbf0ebefd062f71a3f56dfed19d2f5ed918368",
+      "markdown_sha256": "ba1fca7994bf0566941badc9423b5c2d9f2634d655024ce70ba449963f190db5",
+      "media": [
+        "03ad5a577ca76d3d9c5d837dd6683d4da6401971c0a8ef760a52da5617302d47.gif",
+        "11c2e455953241d9639eb38d6048b118ea2a09a3361a27a11de32439b516fbe1.gif",
+        "160ad5d862ae757dbb0da9d7aafc5eda678952703273d2d6b1465d19cb0243c9.png",
+        "20c1c96eadaa908a08bacd0edee30b537779180a0756186f09ea9e5c64afd4d2.png",
+        "43f8adbd6181459a6d49685b9d618029708740af2b34304daa3f447f69e42121.png",
+        "722b58530da2c6afeaa5ded53b4221b5f84800e21af678e3dec38291861ad0f4.gif",
+        "7a7b30bc344de10a71d9ed0ef3337c338a3652e1b7e73b3526f497990d2a3fa8.gif",
+        "a197aad76e35ffbf880f7a9891f4c1668af4cd48121630e2fbaf470729931ef0.png",
+        "c69dafe07c45f36f28b1ef1fca5f94cde581d8290ed89d3b1f80467bced7f380.gif",
+        "c96f1430c0b5afe22fe4c7ea495f5266c5a2b3f996a909eac77fdf319dd566e3.gif",
+        "ca31f224ec7d13b845e012450b6039d94f429f863cb343506e27835345bdc370.png",
+        "feb7bfa9e0c0db8af69c84225b8c675dccab40c084e4616bb4a544f6768fe563.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "농지보전 공법",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 92,
+      "source_id": 1097,
+      "source_sha256": "4b0182f6e5d248a3a23e76b5129af4ffb54f6fa84f2310abd053c076bffa3117",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2070%2030:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

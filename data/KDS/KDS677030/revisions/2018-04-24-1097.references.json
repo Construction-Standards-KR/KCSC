@@ -1,0 +1,44 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.5"
+      ],
+      "source_code": "KDS677030_040303_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS677030",
+        "code": "KDS677030_0105",
+        "id": "KDS677030_0105",
+        "kind": "section",
+        "revision": "2018-04-24-1097"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS677030_040303_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS677030",
+          "code": "KDS677030_0105",
+          "id": "KDS677030_0105",
+          "kind": "section",
+          "revision": "2018-04-24-1097"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS677030",
+    "key": "2018-04-24-1097",
+    "revision_date": "2018-04-24",
+    "source_id": 1097
+  },
+  "schema": 1,
+  "unresolved": []
+}

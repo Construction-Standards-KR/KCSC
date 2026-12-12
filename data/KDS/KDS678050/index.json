@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 80 50",
+  "latest_key": "2018-04-24-1105",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eeb3e119deb2b930399753e18298ac22c69a7927c990a9fe2db177bb5d6bfe89",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 50",
+      "derived_sha256": {
+        "catalogue": "72fe40e002212631f7dcd259004c4d49d1cfc733fcdf2ec74e9193e7d0129c6e",
+        "keywords": "65987686981a5681ab061d77155cd74c16fecf530779d1872a54b615648ed4f7",
+        "references": "07f909145e7a099a06f296743a8eaeb9182f09f5ab3b7aea98c14afc3bc0882b"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1105",
+      "latest_markdown_sha256": "3d565f1d1e32e68960370afeed94051e7975a32a6907d6eaa87d12043fa802e2",
+      "markdown_sha256": "6eff919de0702fec35e1ae50fffaa544252eb1cef0b7ec3ff22308d3f6737cb9",
+      "media": [
+        "c06be6db33bed6f4a671b6def066a911b9656c8bac4c581bb5939648c2173a8d.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "농업 수질 및 환경 양배수장 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 12,
+      "source_id": 1105,
+      "source_sha256": "c751642ccfb01be0f1e6f82b67ffe8eda6b701bc75ac44b1754b60c8f48a1f36",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2050:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 80 25",
+  "latest_key": "2018-04-24-1110",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc83a5b236725bf9d15dcb098b15b92ab8e5254cb9693f5d52599e307f4154dc",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 25",
+      "derived_sha256": {
+        "catalogue": "9e440f6adea351b33bbec1ed9d02732b0ab385ff1041531b520fc01edea89a37",
+        "keywords": "82c54dc274e3e99a50f1d93d7fb2739795419e1b4f54dfc72288067e474ab465",
+        "references": "4922019838a458422d06b93bdc49edd1a4d9b3ffaf5177447c915103ea14f7d2"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1110",
+      "latest_markdown_sha256": "33dd4df29a03e45d00c635d527da2700b358fd884ac0ae28185b8c64d66421b2",
+      "markdown_sha256": "8aed551a64a97be0c0a371da199c5f318009091872065070fcfe46c4830669d5",
+      "media": [
+        "a5432de0dcab837aadfabdcbc5b3ba285d3623cfed596124a8b1d51b02185156.png"
+      ],
+      "media_occurrences": 1,
+      "name": "농업 수질 및 환경 저수지 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 353,
+      "source_id": 1110,
+      "source_sha256": "19325ef4efdf676d90b3d9593523eb437b6fab7862843e82698f1f0007fd6987",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2025:2018-04-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

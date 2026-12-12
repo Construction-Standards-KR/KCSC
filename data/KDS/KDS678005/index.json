@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 80 05",
+  "latest_key": "2018-04-24-1114",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "57426aa30efef271eec11c4a62240a5d9ce1483191fd48e64a4b6dae863f1320",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 05",
+      "derived_sha256": {
+        "catalogue": "9117fb4ac565fae69a9fb543af4bba163c76ad38921739074dcd93c502e16fad",
+        "keywords": "f81604110d7e603f3a7e8f414ee9874e42d74e908ae68e22d469fccc0b3c7af4",
+        "references": "1fb4849264f1567ee3cd073a95ffa17b55309ae2a7df27f12c86e1bc7335ffe6"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1114",
+      "latest_markdown_sha256": "126b73b09c3262c963ca39dd26f014dee2fb55fdad15af865355e7be0b7acb5b",
+      "markdown_sha256": "126b73b09c3262c963ca39dd26f014dee2fb55fdad15af865355e7be0b7acb5b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 23,
+      "source_id": 1114,
+      "source_sha256": "9aeef3ee5c8a554637e5cf960fe6b45af75eac21a5e8528fad49818163cb3a1b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

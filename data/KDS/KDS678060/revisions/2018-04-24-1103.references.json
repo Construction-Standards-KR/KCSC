@@ -1,0 +1,32 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS678060",
+    "key": "2018-04-24-1103",
+    "revision_date": "2018-04-24",
+    "source_id": 1103
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표4.3-1",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS678060_0403_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "4.3-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

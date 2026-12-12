@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 80 35",
+  "latest_key": "2018-04-24-1108",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7d26ced68e55cfeca214a880fd844db4dea11645a93b503d851698bf40050a52",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 35",
+      "derived_sha256": {
+        "catalogue": "a3daebc5202ee37f88090cbb105778f90d0235125c4c9fcd243b537f7c307eeb",
+        "keywords": "ad96983b341cddbf195f84282d9debe8172661b0bda3efec093a10db46a16612",
+        "references": "c4e151f4d3ba0dc870696b7cad77b7c1a59f79d79642a1575c353ff17d5bfb0f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1108",
+      "latest_markdown_sha256": "a511c421961073007f22c1bcfb792e2a3bc188b3b2e83b47d3bfc818cbc83502",
+      "markdown_sha256": "a511c421961073007f22c1bcfb792e2a3bc188b3b2e83b47d3bfc818cbc83502",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 용배수로 조사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 106,
+      "source_id": 1108,
+      "source_sha256": "bf09e2786626f3e600dd2166b999c8391901b61fc923741d4766d9b6f0fc5b01",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2035:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

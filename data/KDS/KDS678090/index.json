@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 80 90",
+  "latest_key": "2018-04-24-1102",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3a15eac8673ec8d1fe4d59095a404b7864e78a6e4f3c5d3ef3fcc14ec0dddc27",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 90",
+      "derived_sha256": {
+        "catalogue": "bf2687933acecfe50c03c08be688434ea799970d90dd537064daae68579ea4c9",
+        "keywords": "85f59fd406871da15ae8a4fdaf756ceb206a4ca0160ad4292204f83570abac95",
+        "references": "5f1533762f2fa3b4a08659b82af2437e0a84b1ecdeee530ea1671adcf66f618d"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1102",
+      "latest_markdown_sha256": "40d67bdc94c9f4aeeb1c774ab44c18940e23e18cb9c2c05905657a31a997fba5",
+      "markdown_sha256": "40d67bdc94c9f4aeeb1c774ab44c18940e23e18cb9c2c05905657a31a997fba5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 유지관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 108,
+      "source_id": 1102,
+      "source_sha256": "e7ff8dd155c40cacd1f79006f384c3b23a139959d5825546c845d5fdbc2056b7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2090:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

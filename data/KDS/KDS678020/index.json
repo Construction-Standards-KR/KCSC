@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 80 20",
+  "latest_key": "2018-04-24-1111",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "768e461efb0812024c2a9b7f4ad5c93fbd0da1909dc4137acb97fd6cb3dbe9a6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 20",
+      "derived_sha256": {
+        "catalogue": "feb581e53c2b04437758fc43db0a0c266fd0fa593c23cebc8051e005f28ebb10",
+        "keywords": "fd4fd36b7d76c59844850cab918b3098868eaf0313d850ff5640e89e095e53b5",
+        "references": "fc8ff8073864a75e4c027c852c8cc0fc51ead8ecccd5d278904b33ab70bac368"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1111",
+      "latest_markdown_sha256": "ff2f0957bfbf0e40d42440b6f70d7175b5723349796c2803408f60661f01cd70",
+      "markdown_sha256": "ff2f0957bfbf0e40d42440b6f70d7175b5723349796c2803408f60661f01cd70",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 저수지 계획",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 127,
+      "source_id": 1111,
+      "source_sha256": "fa78f4f9e4b472a4c21898c466d196693a70b8f0baf0aae87c0e9b8eb9c667f0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

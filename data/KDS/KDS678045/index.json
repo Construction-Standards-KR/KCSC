@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 80 45",
+  "latest_key": "2018-04-24-1106",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0d82a50fdef6f2c8f59417bed4aa0b9d0d565a199ce4b0a8d27525b7c51bad4d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 80 45",
+      "derived_sha256": {
+        "catalogue": "48e75e177621f34c1cf4339e726279516b97b54104ddbb4bbd0fb287765aee5a",
+        "keywords": "be984323989cd79ef836aaa65ca9892ea2d5a5bd601cee5481dd844f9984351a",
+        "references": "b494105965b7a51df505f849f63dc7bd08a7f5cb7cf53640264e1996b2a1463e"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1106",
+      "latest_markdown_sha256": "745dbb5f04f386c1bb1eda8ae9a2667498908ae3767a11b0943299bf4e08e4af",
+      "markdown_sha256": "745dbb5f04f386c1bb1eda8ae9a2667498908ae3767a11b0943299bf4e08e4af",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 용배수로 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 95,
+      "source_id": 1106,
+      "source_sha256": "1f7cbf8630ce3160bf69120d0b94e9ce9dcdbaf03cf7de3c305e3d28055b9091",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2080%2045:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
