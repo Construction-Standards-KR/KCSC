@@ -1,0 +1,31 @@
+{
+  "code": "KCS 14 20 01",
+  "latest_key": "2022-01-11-4920",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "25aa3cf88d81ee24e4f5ace95700e8dabb8541b450f4309aa844f41144410a41",
+      "api_updated_at": "2022-01-13T14:01:00",
+      "code": "KCS 14 20 01",
+      "derived_sha256": {
+        "catalogue": "6d920cfcb95d4a5cec6fc33823c8e735df0a75924fb6cd4ff8facea51b8acf1a",
+        "keywords": "e394c5b971b1d2cdc6e7f5176407ae1626c3f6f4fe2b4fc6fbe0860d69693d04",
+        "references": "2f48bda38dea19a612d2b1741de05f5ba339b7d53944b47512f84d0018e3cac3"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4920",
+      "latest_markdown_sha256": "0b33dfb7ecc62017a34401d815628d5d8141f3691fa8c76081e685b10b68a8d2",
+      "markdown_sha256": "0b33dfb7ecc62017a34401d815628d5d8141f3691fa8c76081e685b10b68a8d2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트공사 일반사항",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 32,
+      "source_id": 4920,
+      "source_sha256": "c94dde8becf8ae3919a25efa21e899d6fa949b0920bb013ceebac6d6835fc192",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2014%2020%2001:2022-01-11",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

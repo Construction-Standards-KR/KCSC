@@ -1,0 +1,54 @@
+{
+  "code": "KDS 31 40 20",
+  "latest_key": "2026-02-23-5915",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9475b987f69b78d632ba328629f3efeca35a85b63488a0b9dd2911c5dd255e62",
+      "api_updated_at": "2026-02-24T14:16:40.180762",
+      "code": "KDS 31 40 20",
+      "derived_sha256": {
+        "catalogue": "d701b03552f41ca8cd5ba3b7ed20cd8750816bbe5519543c82ac6ec10c0ff1c1",
+        "keywords": "d0c252f409454b14c55325a80eadb58b59b58c321a0803b2facac6e598773f88",
+        "references": "e8cd4e81636aa37889db33cbc140d4c162b4a56682ac485c8ff2ff24f399ad75"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5915",
+      "latest_markdown_sha256": "a7c079703140fe8bf6eed66151fb1f5a9688aa03accda992507c0d059ee81491",
+      "markdown_sha256": "1db0f357b487d3872b6066f173040b943064f49dd40a2d3c581648621e39d7cc",
+      "media": [
+        "0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif",
+        "16a7ce81350d9f16c2ce3a574f6b68deab1357d8e37a82e482263b6e3a9e0925.gif",
+        "1aa8be8fdabb616510480391457acfa055fc5f871c0dbdc56a02be5502284f82.png",
+        "29c882fa32f82098f13a3f2b797a3581529dd4c8041d066430b41a87702096de.gif",
+        "394cd7977f416a42abac8362b5328bd1067930b6ea327668e2077f831871071a.gif",
+        "4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif",
+        "4e49e051907b676106ba642ff1529d482b96d2ae1e5b73d9a5751f916bc93cb7.gif",
+        "5a4049fadf1fb71c85121c3504e823d6defc0ef23c5faa6de3b096e32345a355.gif",
+        "5dad1ebe098552401482a5f0473378f95226464e604f41effda7bed2eda03da4.gif",
+        "626fa4ba5d6d091dabf94d686d34716a637e5974270ee42677e5a3bdf3e3e4b2.gif",
+        "70a8a22b52f4e54d5143803635b38c82ca8a6e7720ca87033eae143b37f8bf06.gif",
+        "7462e819d04be8305027a283905fc2179eaa975d628636922f87e49fc1e18a0c.gif",
+        "762b6b89264d16149b05125e287be879d035ed6335bc791f3087d9872413d724.gif",
+        "7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif",
+        "9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif",
+        "a75c0242eaeddde9f4f45fec2b6f2ec98ac0da8a84fc4762e6f74e1f964567bf.gif",
+        "cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif",
+        "d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif",
+        "d93a6c0ea0b50e62de34d1959b0fcb385600ac7014e93da7da0079abc56825b3.gif",
+        "ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif",
+        "ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif",
+        "f9a114a53aea49bfabd534827b03ef75ee066dd3228ab603eb0114738ecc4ef2.gif"
+      ],
+      "media_occurrences": 28,
+      "name": "제빙저빙",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 82,
+      "source_id": 5915,
+      "source_sha256": "39b94056c4aa580a632768cc6d14f1041b778996a3701c6c65daef0afb67cc9a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2040%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

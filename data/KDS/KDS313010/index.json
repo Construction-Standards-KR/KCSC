@@ -1,0 +1,31 @@
+{
+  "code": "KDS 31 30 10",
+  "latest_key": "2026-02-23-5901",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "90f9a43c119f088d5cae6a01d7f23a873ac7e130f831f65bd68c0ad93899b218",
+      "api_updated_at": "2026-02-24T13:57:33.309428",
+      "code": "KDS 31 30 10",
+      "derived_sha256": {
+        "catalogue": "db6a0edf536b08ea5b2103b3eccecb89a7c439df9b0216b5941396d03dcba218",
+        "keywords": "513e42ef5cbf76ae6a92f53f50ae39dfdf1991712c4da523b45d9727b719413a",
+        "references": "d24083593403cc6097d6fe032ccb2199ca404bfbc4a5b6108e0b4d96d24d2e1a"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5901",
+      "latest_markdown_sha256": "de033e00b85bd405374298c4723889e596c799389adc2e6a1dc696f153e648a2",
+      "markdown_sha256": "de033e00b85bd405374298c4723889e596c799389adc2e6a1dc696f153e648a2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "위생기구",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 65,
+      "source_id": 5901,
+      "source_sha256": "539ea6ff17b49df40b9c56c7252b69e4421036219d65ae19eceabe3eee6dd0f5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2010:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

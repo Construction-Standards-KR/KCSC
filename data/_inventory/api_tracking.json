@@ -1,0 +1,199 @@
+{
+  "books": {
+    "KCS112015": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5768
+        },
+        {
+          "revision_date": "2020-12-03",
+          "source_id": 3436
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2656
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 215
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-12-30T10:58:35.271371",
+        "api_version": "2025",
+        "code": "KCS 11 20 15",
+        "name": "터파기",
+        "source_id": 5768
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2020-12-03",
+          "source_id": 3436
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2656
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 215
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS142001": {
+      "history": [
+        {
+          "revision_date": "2022-01-11",
+          "source_id": 4920
+        },
+        {
+          "revision_date": "2021-02-18",
+          "source_id": 4018
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2700
+        },
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 880
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 842
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-01-13T14:01:00",
+        "api_version": "2022",
+        "code": "KCS 14 20 01",
+        "name": "콘크리트공사 일반사항",
+        "source_id": 4920
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-18",
+          "source_id": 4018
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2700
+        },
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 880
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 842
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143110": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5306
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1012
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 642
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:04:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 10",
+        "name": "강구조 부재 설계기준 (하중저항계수설계법)",
+        "source_id": 5306
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1012
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 642
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS313010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5901
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4051
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2510
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 727
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T13:57:33.309428",
+        "api_version": "2026",
+        "code": "KDS 31 30 10",
+        "name": "위생기구",
+        "source_id": 5901
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4051
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2510
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 727
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS314020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5915
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4176
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T14:16:40.180762",
+        "api_version": "2026",
+        "code": "KDS 31 40 20",
+        "name": "제빙저빙",
+        "source_id": 5915
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4176
+        }
+      ],
+      "status": "archived"
+    }
+  },
+  "schema": 1
+}

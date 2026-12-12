@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 20 15",
+  "latest_key": "2025-12-24-5768",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "250bd866faf23ae9bf8e7fe86771c073ef8995e1d2ddd162c805e54f1f6e3ad9",
+      "api_updated_at": "2025-12-30T10:58:35.271371",
+      "code": "KCS 11 20 15",
+      "derived_sha256": {
+        "catalogue": "09b9d82dc3a0353300d373bcd70a10ff7181ca8611f220e7a72f2399bb64bc71",
+        "keywords": "a5ea49813e19581598cb2b0d4ba72a1830a545848cac7fd16802de2c2080f2e2",
+        "references": "5f0d6fec0367b4c5a7ee174b5599ea76875fa7974ad880306a6a2791aea310d1"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5768",
+      "latest_markdown_sha256": "6ffd9da69b9dc1f9e8073d8bed599713c51564445d479236bcde9731766dd433",
+      "markdown_sha256": "6ffd9da69b9dc1f9e8073d8bed599713c51564445d479236bcde9731766dd433",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터파기",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 183,
+      "source_id": 5768,
+      "source_sha256": "d743efd7ce01f0c0723ec979557fd209ae8f203a988473812df27cb5645143d6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2020%2015:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

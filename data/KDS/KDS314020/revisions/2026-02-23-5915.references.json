@@ -1,0 +1,46 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "그림 4.2-1"
+      ],
+      "source_code": "KDS314020_040202_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS314020",
+        "code": "KDS314020_040202_01",
+        "id": "KDS314020_040202_01:figure:4.2-1",
+        "kind": "figure",
+        "number": "4.2-1",
+        "revision": "2026-02-23-5915"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "그림 4.2-1",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS314020_040202_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS314020",
+          "code": "KDS314020_040202_01",
+          "id": "KDS314020_040202_01:figure:4.2-1",
+          "kind": "figure",
+          "number": "4.2-1",
+          "revision": "2026-02-23-5915"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS314020",
+    "key": "2026-02-23-5915",
+    "revision_date": "2026-02-23",
+    "source_id": 5915
+  },
+  "schema": 1,
+  "unresolved": []
+}

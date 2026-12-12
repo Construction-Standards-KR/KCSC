@@ -1,0 +1,106 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "4.2.3"
+      ],
+      "source_code": "KDS313010_0401_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS313010",
+        "code": "KDS313010_040203",
+        "id": "KDS313010_040203",
+        "kind": "section",
+        "revision": "2026-02-23-5901"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.1-1"
+      ],
+      "source_code": "KDS313010_0401_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS313010",
+        "code": "KDS313010_0401_01",
+        "id": "KDS313010_0401_01:table:4.1-1",
+        "kind": "table",
+        "number": "4.1-1",
+        "revision": "2026-02-23-5901"
+      }
+    },
+    {
+      "evidence": [
+        "4.2.1(7)"
+      ],
+      "source_code": "KDS313010_040206",
+      "target": {
+        "appendix": "",
+        "book": "KDS313010",
+        "code": "KDS313010_040201_07",
+        "id": "KDS313010_040201_07",
+        "kind": "section",
+        "revision": "2026-02-23-5901"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "4.2.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS313010_0401_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS313010",
+          "code": "KDS313010_040203",
+          "id": "KDS313010_040203",
+          "kind": "section",
+          "revision": "2026-02-23-5901"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.1-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS313010_0401_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS313010",
+          "code": "KDS313010_0401_01",
+          "id": "KDS313010_0401_01:table:4.1-1",
+          "kind": "table",
+          "number": "4.1-1",
+          "revision": "2026-02-23-5901"
+        }
+      ]
+    },
+    {
+      "expression": "4.2.1(7)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS313010_040206",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS313010",
+          "code": "KDS313010_040201_07",
+          "id": "KDS313010_040201_07",
+          "kind": "section",
+          "revision": "2026-02-23-5901"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS313010",
+    "key": "2026-02-23-5901",
+    "revision_date": "2026-02-23",
+    "source_id": 5901
+  },
+  "schema": 1,
+  "unresolved": []
+}
