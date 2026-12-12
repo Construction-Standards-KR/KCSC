@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 10 50",
+  "latest_key": "2019-04-08-3219",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9cf9535832a74c6413ff9698ac3affcb0114e05903fd6d8b229f46ad8b1433e5",
+      "api_updated_at": "2019-05-20T11:10:00",
+      "code": "KDS 47 10 50",
+      "derived_sha256": {
+        "catalogue": "f54762a69bf6a282dc4d917f7a747dbc9034f970473e2344c24d7b0738134307",
+        "keywords": "db76ba8637452ba3d789664a45a8d28bfae82209a61101bc3de8a55afce33613",
+        "references": "069f80f5f7535a046852ffdddcaa19c5ddb51fd08f93873a78d2e0350998bf96"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3219",
+      "latest_markdown_sha256": "e647f8f78de194102628631ccca1ffebb82102033645209ff6527e78bd350553",
+      "markdown_sha256": "e647f8f78de194102628631ccca1ffebb82102033645209ff6527e78bd350553",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "강교 및 강합성교",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 20,
+      "source_id": 3219,
+      "source_sha256": "ded7906c7f524b308712fb0e3c1daa349cec50f153a8e9ca55ceaaa4bf47de86",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

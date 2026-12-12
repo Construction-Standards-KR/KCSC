@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 50",
+  "latest_key": "2019-04-08-3247",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d2efe9d711504b0a6e09cb4502fad2c42aa2c931eeb6b836f6477f071f3925f7",
+      "api_updated_at": "2019-05-28T13:44:00",
+      "code": "KDS 47 40 50",
+      "derived_sha256": {
+        "catalogue": "8f1ad417bb7cd130d19937c5e8c2bce3b670fd2b8f76df4ae0773699a8799d41",
+        "keywords": "407b73525f0db1bfabbc3f6729631867eee7e86c4fea118f1b1f1d4e16bb80d0",
+        "references": "0020c59e0236ec9da97b9ea7efbaeea6b0378f078507ce7355deab9f3e1fb94d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3247",
+      "latest_markdown_sha256": "a70336b0e0af637ca813a9f76bb484483d484888532fc7f608480e9493de8c73",
+      "markdown_sha256": "a70336b0e0af637ca813a9f76bb484483d484888532fc7f608480e9493de8c73",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "신호기능실",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 10,
+      "source_id": 3247,
+      "source_sha256": "8654548c9424a93bba65ad84575863b4a6da4b54cf7858f954c046b3a0f817dc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 15",
+  "latest_key": "2019-04-08-3241",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "948e3dee143066a12820e2454a968da69bb65f5d2a73794c82540604127cec4d",
+      "api_updated_at": "2019-05-24T10:06:00",
+      "code": "KDS 47 40 15",
+      "derived_sha256": {
+        "catalogue": "9fbb33f4b7d71b2064f2aabec0b5cbd9cd49a73031a573c94ab94264fb944bb5",
+        "keywords": "bdd1a59eaa5213573abeec6c9e066f75089e9641b1b799617cb15affd41b38bd",
+        "references": "abb28306b08e5398cfd64eefcf20c71bb2637b7c6b9a76781602e150660bf7c0"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3241",
+      "latest_markdown_sha256": "63a2625eef55402c58d27d9defa38fc62fa3e038e63b786d1bb524792d81bb19",
+      "markdown_sha256": "63a2625eef55402c58d27d9defa38fc62fa3e038e63b786d1bb524792d81bb19",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "선로전환기",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 7,
+      "source_id": 3241,
+      "source_sha256": "2822a792a44ee8d8dc000093f8a17d321fbd9b7255a5cd22ea5c0164098539ce",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2015:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

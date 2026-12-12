@@ -1,0 +1,181 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS474030",
+    "key": "2019-04-08-3244",
+    "revision_date": "2019-04-08",
+    "source_id": 3244
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS474030_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474030_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 연동장치에 대하여",
+        "조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474030_010101",
+      "keywords": [
+        "연동장치의 주요기능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010101_01",
+      "keywords": [
+        "연동장치의 주요기능",
+        "제어구간 운행관리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010101_02",
+      "keywords": [
+        "연동장치의 주요기능",
+        "운행과 관련된 진로제어"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010101_03",
+      "keywords": [
+        "연동장치의 주요기능",
+        "열차자동제어시스템 과의 인터페이스 기능"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474030_0102",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474030_010201",
+      "keywords": [
+        "연동장치 적용기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010201_01",
+      "keywords": [
+        "연동장치 적용기준",
+        "분기기가 있는 정거장",
+        "기지에는 그에 적합한 연동장치를",
+        "설치하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010201_02",
+      "keywords": [
+        "연동장치 적용기준",
+        "선구 단위의 개량",
+        "신설 시에는 전자연동장치로 설치하는",
+        "것을 원칙으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010201_03",
+      "keywords": [
+        "연동장치 적용기준",
+        "역의 일부 또는 전면",
+        "개량",
+        "내구연한을 감안 기존 연동장치를",
+        "개수하여 사용할",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010201_04",
+      "keywords": [
+        "연동장치 적용기준",
+        "연동부",
+        "통신부등 주요장치는 이중계로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_010201_05",
+      "keywords": [
+        "연동장치 적용기준",
+        "연동장치는 안전측 동작 Fail",
+        "Safe 이어야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474030_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474030_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474030_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474030_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

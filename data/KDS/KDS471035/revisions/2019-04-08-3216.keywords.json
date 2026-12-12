@@ -1,0 +1,160 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS471035",
+    "key": "2019-04-08-3216",
+    "revision_date": "2019-04-08",
+    "source_id": 3216
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS471035_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471035_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 흙막이 구조물에 대하여",
+        "시설물의 조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471035_0102",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0102_01",
+      "keywords": [
+        "적용범위",
+        "기준은 철도 설계",
+        "흙막이를 위한 구조물",
+        "옹벽",
+        "흙막이벽 등의 흙막이 구조물",
+        "설계에 대한 일반적인 기준을",
+        "나타낸 것으로 흙막이 구조물은",
+        "이를 바탕으로 하여 현장의",
+        "실정에 맞도록 설계",
+        "시공을 해야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0102_02",
+      "keywords": [
+        "적용범위",
+        "특별한 검토를 해야 하는",
+        "별도의 기준이나 공법을",
+        "검토하여 적용할",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0102_03",
+      "keywords": [
+        "적용범위",
+        "여기서 언급하지 않은 내용은",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0103",
+      "keywords": [
+        "참고 기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471035_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0201",
+      "keywords": [
+        "조사",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS471035_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471035_04",
+      "keywords": [
+        "설계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0401",
+      "keywords": [
+        "하중",
+        "하중의 조합",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471035_0402",
+      "keywords": [
+        "옹벽",
+        "흙막이벽",
+        "비탈면보호벽",
+        "KDS",
+        "따른다"
+      ]
+    }
+  ]
+}

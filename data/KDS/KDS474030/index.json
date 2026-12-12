@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 30",
+  "latest_key": "2019-04-08-3244",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fe3312483c0d4b3f1f353c30ccdb32380f95568a8b83ca7737475a6b8a56fc12",
+      "api_updated_at": "2019-05-24T10:20:00",
+      "code": "KDS 47 40 30",
+      "derived_sha256": {
+        "catalogue": "db8999342189ce37f1ef5d21fe1665797a2c0690f6f5357cbec7352679bf8d47",
+        "keywords": "d0584bd55a3777f39408298701c4269f99ad255e4e78f25492ba299ba8ec7187",
+        "references": "090406e7bd95c56d86834bfc12e27eeaba627cacfc9ab6f52ca51faaf44dbba0"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3244",
+      "latest_markdown_sha256": "a0d93eafd5f2c795e96fe57400bd9a8a1d3950968797b7fed13400752e75478f",
+      "markdown_sha256": "a0d93eafd5f2c795e96fe57400bd9a8a1d3950968797b7fed13400752e75478f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연동장치",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 12,
+      "source_id": 3244,
+      "source_sha256": "6a2cdfdd22fc55eee94c13fdf452183815c45dd4199bbd992c38b3df355a1b15",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2030:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

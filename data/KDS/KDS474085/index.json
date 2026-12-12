@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 85",
+  "latest_key": "2019-04-08-3253",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "836169d04c340b109290bef9c2802d272a7200aeda084c2281cb1b7d5f355108",
+      "api_updated_at": "2019-05-29T10:28:00",
+      "code": "KDS 47 40 85",
+      "derived_sha256": {
+        "catalogue": "b130ae521cb3a6ee3e69ab0eb04c4a26cda86e71449df96f605e904c8fc53792",
+        "keywords": "1d62292c62453a2ea21731c658e02c287e26520d1f1c40819a866512ff0d5007",
+        "references": "f97c4b7d5eec74ef452b613b852153b536335ebc20efd6a0f5dc6cebb1352742"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3253",
+      "latest_markdown_sha256": "2d3cbbd720e2d1bac1453df1fbcc4d88a2150fbc17f60a0ad399eb3f3728b6f8",
+      "markdown_sha256": "2d3cbbd720e2d1bac1453df1fbcc4d88a2150fbc17f60a0ad399eb3f3728b6f8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "신호설비 원격 집중장치",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 9,
+      "source_id": 3253,
+      "source_sha256": "ec8d26e118f159df928ed4c0cdff6b853a10c40f664b8c28a894c1093442eb5d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2085:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

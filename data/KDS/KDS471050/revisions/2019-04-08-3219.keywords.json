@@ -1,0 +1,219 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS471050",
+    "key": "2019-04-08-3219",
+    "revision_date": "2019-04-08",
+    "source_id": 3219
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS471050_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471050_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 강교",
+        "강합성교에 대하여 시설물의 조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0102",
+      "keywords": [
+        "적용범위",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0103",
+      "keywords": [
+        "참고 기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0104",
+      "keywords": [
+        "용어의 정의",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_02",
+      "keywords": [
+        "조사",
+        "계획",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_03",
+      "keywords": [
+        "재료",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471050_04",
+      "keywords": [
+        "설계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0401",
+      "keywords": [
+        "설계일반",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0402",
+      "keywords": [
+        "허용응력",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0403",
+      "keywords": [
+        "부재에 관한 일반사항",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0404",
+      "keywords": [
+        "판요소의",
+        "두께비와 보강재",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0405",
+      "keywords": [
+        "바닥틀과 바닥판",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0406",
+      "keywords": [
+        "연결",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0407",
+      "keywords": [
+        "브레이싱",
+        "다이아프램",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0408",
+      "keywords": [
+        "플레이트거더",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0409",
+      "keywords": [
+        "합성거더교",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0410",
+      "keywords": [
+        "트러스",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0411",
+      "keywords": [
+        "아치",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0412",
+      "keywords": [
+        "라멘구조",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471050_0413",
+      "keywords": [
+        "인성요구조건",
+        "KDS",
+        "따른다"
+      ]
+    }
+  ]
+}

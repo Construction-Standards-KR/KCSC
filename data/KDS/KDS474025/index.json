@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 25",
+  "latest_key": "2019-04-08-3243",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1eef8b86680c1dff5aca131e1ee7bc7d26879ef15f45dd5b9f53c4a6d8b7074a",
+      "api_updated_at": "2019-05-24T10:15:00",
+      "code": "KDS 47 40 25",
+      "derived_sha256": {
+        "catalogue": "007735f9334ee76b6e4ddffe395a1d937e59471fd838048ab63cfc6f0787bb68",
+        "keywords": "8dc1946c65f4be44db0682cfb2eb17c22bc644a83031b889e62ed3366e2ca25a",
+        "references": "e5a873d8603a020e1e1d7f97a50f6db5194af227e4611b17573c792187983922"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3243",
+      "latest_markdown_sha256": "c70357af4a0af349d9f3c38fe592ff4278e14f0b1688096b4efd0758ca7d136c",
+      "markdown_sha256": "c70357af4a0af349d9f3c38fe592ff4278e14f0b1688096b4efd0758ca7d136c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "폐색장치",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 17,
+      "source_id": 3243,
+      "source_sha256": "dcfae4d27fc1a4cdad06928122226b32624f1aeab9b0949ec611ba0b1007c1dc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2025:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

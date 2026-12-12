@@ -1,0 +1,33 @@
+{
+  "code": "KDS 44 50 25",
+  "latest_key": "2026-10-02-6119",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b5bca77b39ed23922d496f7e4bd1ea2ec536419535034925c5bf2c5451aea704",
+      "api_updated_at": "2026-10-07T17:38:55.735401",
+      "code": "KDS 44 50 25",
+      "derived_sha256": {
+        "catalogue": "c32f7f8c60e8b94732e67563ab0add4eed3fe0b2b06602b8870accfd8ea14d3b",
+        "keywords": "bdae2a0b8b89e4ffe232fedeaf3e7094456a530f207ed99a2388546b43f0d8b1",
+        "references": "72ee1d4ce0e80921e4193c8faa6c74e5c24334b7e682ae6a0a41c44a48507d54"
+      },
+      "effective_date": "2026-10-02",
+      "key": "2026-10-02-6119",
+      "latest_markdown_sha256": "3d2a81d8ca487d87deb70ec5b41c5807950127609b26599d503cce3af60f37bc",
+      "markdown_sha256": "e5ae24af29aa54a8c78aba5eda73b07ccbdb4cb2613cc46cf7122fecdd96a2c5",
+      "media": [
+        "d7b7acb464bfb591ce0978786f0eec45625650cc435352d3b5e05a6bcf6ba6c5.png"
+      ],
+      "media_occurrences": 1,
+      "name": "차도용  블록포장설계",
+      "revision_date": "2026-10-02",
+      "ruleunit_count": 41,
+      "source_id": 6119,
+      "source_sha256": "3918f7716a0df2ce2132b2287035852131bec6bbd74a7b227286554d2bd77cde",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2050%2025:2026-10-02",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

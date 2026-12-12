@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 75",
+  "latest_key": "2019-04-08-3252",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c59e0cf8067810adb0c25a3b435a8ef7f688a238ccf157228f2509a0788de1cc",
+      "api_updated_at": "2019-05-29T10:24:00",
+      "code": "KDS 47 40 75",
+      "derived_sha256": {
+        "catalogue": "74acb8bea013cfce7f6fca2dc6b4837b4c995bdef337962e554cdb526603c02b",
+        "keywords": "3f9f9b652037eca11849f7b6ee647eccf8049ddb1abeab4a255ee4bef3490613",
+        "references": "85295c14f599906d7ec92f6a4f4848632c7a866721e2ef72d2fbd2b7e960f1ee"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3252",
+      "latest_markdown_sha256": "05ec3b346e25dacab18be0b7c96505188cf28a7a54ce80ff1b9fc984d0555528",
+      "markdown_sha256": "05ec3b346e25dacab18be0b7c96505188cf28a7a54ce80ff1b9fc984d0555528",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "안전설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 33,
+      "source_id": 3252,
+      "source_sha256": "7555713af2d1e8c7a2e3b49f42bf42cab40e8cab53c5b9c5f39d32973373a503",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2075:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

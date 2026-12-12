@@ -1,0 +1,37 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS471020",
+    "key": "2019-04-08-3213",
+    "revision_date": "2019-04-08",
+    "source_id": 3213
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "2.2(3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS471020_020102_02_01_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [
+          "02",
+          "02"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

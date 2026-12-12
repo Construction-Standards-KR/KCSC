@@ -1,0 +1,220 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS471045",
+    "key": "2019-04-08-3218",
+    "revision_date": "2019-04-08",
+    "source_id": 3218
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_01",
+      "keywords": [
+        "일반사"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도분야 교량에 대하여",
+        "시설물의 조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0102",
+      "keywords": [
+        "적용범위",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0103",
+      "keywords": [
+        "참고 기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_0106",
+      "keywords": [
+        "해석과 설계원칙"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010601",
+      "keywords": [
+        "설계의 원칙",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010602",
+      "keywords": [
+        "설계 계산",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_0107",
+      "keywords": [
+        "설계 고려사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010701",
+      "keywords": [
+        "설계도",
+        "설계 계산서",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010702",
+      "keywords": [
+        "철도교의 요구사항",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010703",
+      "keywords": [
+        "기록",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_010704",
+      "keywords": [
+        "하중",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0108",
+      "keywords": [
+        "설계방법",
+        "하중조합",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0201",
+      "keywords": [
+        "조사",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0202",
+      "keywords": [
+        "철도교량 계획",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS471045_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471045_04",
+      "keywords": [
+        "설계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0401",
+      "keywords": [
+        "사용성",
+        "내구성",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0402",
+      "keywords": [
+        "운행을 위한 한계조건",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471045_0403",
+      "keywords": [
+        "부속설비",
+        "KDS",
+        "따른다"
+      ]
+    }
+  ]
+}

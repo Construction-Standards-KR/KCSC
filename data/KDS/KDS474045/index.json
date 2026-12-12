@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 45",
+  "latest_key": "2019-04-08-3246",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a825adab96b10dc80846dae4fcb08a69f1f3c94b77db4845d11ca4b9eac0509b",
+      "api_updated_at": "2019-05-24T11:24:00",
+      "code": "KDS 47 40 45",
+      "derived_sha256": {
+        "catalogue": "67eca3fd77620723297e1323c3d60ee40a16fec1636fecb2048ede99de4dad4a",
+        "keywords": "af0478bc0688a6242c4b9b799a6d4266c3caeb02176609f2f29fe2133886515e",
+        "references": "c4ab2ed4db64a26483fe9e75c7c230dce576515ef6d6ae3f3b228f81992af593"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3246",
+      "latest_markdown_sha256": "c5386962605978d20a75430118b509974872a6cc2f5ce35f2b9d20771aee0d6d",
+      "markdown_sha256": "c5386962605978d20a75430118b509974872a6cc2f5ce35f2b9d20771aee0d6d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전원설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 10,
+      "source_id": 3246,
+      "source_sha256": "d7107a2bbd790bb4584cb34c15973929e07f0e3a59a93e68a46220731a9b80d6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2045:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

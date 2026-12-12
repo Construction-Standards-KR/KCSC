@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 55",
+  "latest_key": "2019-04-08-3248",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a5984c750e0c76fa187efcb2889b760b7a7c1b4c811cbe655862c9f8042fd6e0",
+      "api_updated_at": "2019-05-29T10:01:00",
+      "code": "KDS 47 40 55",
+      "derived_sha256": {
+        "catalogue": "f8b3eca18af18cc2deffb7674afe2305d8f2773b74c09ebe93763bc78a39a240",
+        "keywords": "ad6c3bb6427f80b85e2d251fc48fbd0f4134cd03540247d09967f53daf85a7ee",
+        "references": "1752297ee0111cea4c9397dfb9dc0c0af9966ee59a53463e49715b218f764595"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3248",
+      "latest_markdown_sha256": "6eea5ae006e29b4b2fcb1bb6dbb4af08dacc19a30cc0cc5aa9dfd51de2534bf7",
+      "markdown_sha256": "6eea5ae006e29b4b2fcb1bb6dbb4af08dacc19a30cc0cc5aa9dfd51de2534bf7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전선로",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 11,
+      "source_id": 3248,
+      "source_sha256": "77bcb140da101b8d38af90fb2a54ed3704b5552391360e44ee0b10ce43bf3bdf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2055:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

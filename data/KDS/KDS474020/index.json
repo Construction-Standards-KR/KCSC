@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 20",
+  "latest_key": "2019-04-08-3242",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "096326cc07d0653ca43baba2043df99a720ce9f00b070fa5ae3d9bbd6940844b",
+      "api_updated_at": "2019-05-24T10:11:00",
+      "code": "KDS 47 40 20",
+      "derived_sha256": {
+        "catalogue": "dcdfc4d30ab57ad99a7f1035fc120856700e845cb30a598f3d9dab4ac051c9b5",
+        "keywords": "c197bba3aa1b9f24a46f8f213604d1ffb8944c9da6e6d35d0e1cc069d6666764",
+        "references": "deebef0b40f9f4c0e470d7862d341dc6fc6e24aad1b006ab15e524e5b2a1722b"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3242",
+      "latest_markdown_sha256": "ccef1ad23930e0f76d05b34378c42cdbbbab864e966b3e61ccf23c2110573bcd",
+      "markdown_sha256": "ccef1ad23930e0f76d05b34378c42cdbbbab864e966b3e61ccf23c2110573bcd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도회로",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 12,
+      "source_id": 3242,
+      "source_sha256": "071d8d586af1582faf96029cb968f07c3c2ba3ce9204b2376a879e36b3c94261",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2020:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 40",
+  "latest_key": "2019-04-08-3257",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7db971f18dbdca12ded8f36196e698bbae70e2b838aab601ee2a9765b3ed011f",
+      "api_updated_at": "2019-05-29T11:19:00",
+      "code": "KDS 47 50 40",
+      "derived_sha256": {
+        "catalogue": "6078fa40ab82b140c5726a2c0bf78bbd2e50b365feb75a2a6c1d94c909bdb36b",
+        "keywords": "80fc9e5b8ec707db69b2674bebf44bcd7147facc0265effda1587d1fdb0f4289",
+        "references": "52b55dbcac680bfb38416e5776de1d8613080d4d4c615ca7adac1076def3ea11"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3257",
+      "latest_markdown_sha256": "5146b2f99535d758b8a073a31b8855c836d41f4476d064840172fa367e12e030",
+      "markdown_sha256": "5146b2f99535d758b8a073a31b8855c836d41f4476d064840172fa367e12e030",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "열차무선설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 81,
+      "source_id": 3257,
+      "source_sha256": "90f77c517931f117bab2498ad3b7ce776ca2b19392a81d5169805a95fe94eb53",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2040:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

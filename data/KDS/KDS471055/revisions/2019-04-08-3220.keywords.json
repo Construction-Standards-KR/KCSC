@@ -1,0 +1,99 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS471055",
+    "key": "2019-04-08-3220",
+    "revision_date": "2019-04-08",
+    "source_id": 3220
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS471055_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS471055_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 콘크리트교에 대하여",
+        "시설물의 조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_0102",
+      "keywords": [
+        "적용범위",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS471055_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_03",
+      "keywords": [
+        "재료",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS471055_04",
+      "keywords": [
+        "설계",
+        "KDS",
+        "따른다"
+      ]
+    }
+  ]
+}

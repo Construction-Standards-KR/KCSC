@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 10 45",
+  "latest_key": "2019-04-08-3218",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79e5ff7dafa9db63eba5424fbcace9e97f233a67de9763b3b34e92b6f6ace872",
+      "api_updated_at": "2019-05-20T10:44:00",
+      "code": "KDS 47 10 45",
+      "derived_sha256": {
+        "catalogue": "a7eaf579ffeedf8286965b92428dae823077d5739944c54dd446f567c0bff32a",
+        "keywords": "6c34e0177b490dbc4a99dd6a0eb0710536b4aab631e444b90e019180d33d85bd",
+        "references": "83714a2bf6fb5585bdc37917649ece4df20d43cd8e5fec7605b9309383e642d1"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3218",
+      "latest_markdown_sha256": "e57e35d01036aabc3ef7550d95ae811bcc3ebbeee6c209244438b90f0a05eead",
+      "markdown_sha256": "e57e35d01036aabc3ef7550d95ae811bcc3ebbeee6c209244438b90f0a05eead",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량 일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 17,
+      "source_id": 3218,
+      "source_sha256": "c51181a383df33fcc71f7acacf9e8e2ed55f7a0cd0a68918f81b36d768a56689",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2045:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

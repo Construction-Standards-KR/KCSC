@@ -1,0 +1,49 @@
+{
+  "code": "KDS 47 10 25",
+  "latest_key": "2021-04-12-4191",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1befba3528c424681adad93c773119dd4d07bc2acec0fe26fe4bdd8c76c8c998",
+      "api_updated_at": "2021-04-15T11:53:00",
+      "code": "KDS 47 10 25",
+      "derived_sha256": {
+        "catalogue": "62c2cc11d536da91954e3527c7ba67f4830fc648c74b31ef47e76a271d0dff63",
+        "keywords": "0b14219db271aa20fe21cad5be701b95fcba76da40f8f7a9ed20b1461c4d82a8",
+        "references": "0fbc61bf699bc846828a42c7c9b7754e1d292dd69d27bb73f2d52cf5d1eb3aaa"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4191",
+      "latest_markdown_sha256": "4463bbc5c5e5e134da900599549a23a9e60a9c51369dde4f1ce17264f0c9271a",
+      "markdown_sha256": "b4efbb5d90d996a9f90e6da464c73864addf825c44d8c6107b990f1c675fc6dc",
+      "media": [
+        "00caf91d3ef1598cf074eeb26c25ef8abc31655969f7cb55ac9cdb0c5b49870b.gif",
+        "0cfb3e69c23f47ace589983a9c45b92504b0e6b86b0d01ab0de4f0f997a33d62.gif",
+        "1ecaa7791b9c322c0b0805c001bf428cb3ec41da7ba775807407e432b73e512a.gif",
+        "1f951b1ad924b490624aa6ec3d249ca206edb1bd4c83394f4e546ac45239e68e.gif",
+        "32d162c4d4cf89a04711cac25d6b000875989b03070e37cfb11f1cb9828b4338.gif",
+        "4bcea236ed592f93a873a5e123818cfc87fd178b9a64db4f4a133c7a0320826f.gif",
+        "7970f56c153e9c61e56bcefef5b46218655b9836d4aeb6dac959e5d518c25463.gif",
+        "836829d0991fc6321616c129d1cff387444c0123471dd52c7639d0c28e65fb1f.gif",
+        "8ae7f89e35b4e44ecbe208086aa4acb4021710f350d358ce6bc4fb1f0e96ffb9.gif",
+        "8bbad6545f03dd2fec40a4c212e35eee8e7946a0f79d2739c4fcd1329ae8c694.gif",
+        "ae48c457d5ec8f2f67f727d0b1518e68dbfe610049303fa3f9f4b03b3214c055.gif",
+        "b25d5b587bc339205d81f5237a06b24207c4b975af35d6776b9ffe7e56d6ac35.gif",
+        "b83641ee05b7c62b9c4051631181c86909f9ef69b031b893a9ce2db8d04c507a.gif",
+        "bea7e7c03f31c7b57d8e31a87aaf53927c21f6d7d512e2cb954973871732e241.gif",
+        "c8551d461ecbd30fe95495c784210aadd42e4be4af879e9d2ab4a04443091fc7.gif",
+        "dc655d70e1042cf85e142e4acd012dd634618a5466c46cdd1ae46fab7d66f60d.gif",
+        "e351128876db94c277f12a23b7c13eba64e6350f1bacef7b047fa90f319fb75d.gif"
+      ],
+      "media_occurrences": 26,
+      "name": "흙구조물",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 241,
+      "source_id": 4191,
+      "source_sha256": "d4960467e9a56e95b9e1ea7d4f92025c9145f0820efe10386ec1b44f91405212",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2025:2021-04-12",
+      "table_count": 31
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 10 20",
+  "latest_key": "2019-04-08-3213",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c2e44badedf894f48a0e9a04eee7a3890fdddd992206ea09b6f03af9b2d08a18",
+      "api_updated_at": "2019-05-17T16:03:00",
+      "code": "KDS 47 10 20",
+      "derived_sha256": {
+        "catalogue": "eb8a679c63cee6c38597eff7ff1331d68071651ba13ee5ff3c17768a5a8a7577",
+        "keywords": "b1abb77f0a86a768b80e3d3c5ae21c4732e0d5e01d57f8ccc2ea3a9a3dc79c51",
+        "references": "90a30001453c52985942e3c1f3e7893e6c71160426a61a19e88c0df0c8b765ed"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3213",
+      "latest_markdown_sha256": "53aeb8213c3903155cc19249d0f16c9a69cbb7432a740af9c4d943215ed1170c",
+      "markdown_sha256": "00f13dbe062cec89f6ac6c026983d9033325bfd08babac0a521292cfd1666315",
+      "media": [
+        "1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif",
+        "3cf0194ed3948af137eee6cebe031b605ab77eb40865264c18ca93776985fe15.gif",
+        "49eb5f7cb17904400ad13bc89f9c27db9de6b3dcce8c7427baa27e5e8d38ecb4.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "측량 및 지반조사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 132,
+      "source_id": 3213,
+      "source_sha256": "fb6bc7a54dff2c524ab92cb4cd276d07256a265796742baa88967da561519092",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2020:2019-04-08",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

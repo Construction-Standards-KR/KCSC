@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 70",
+  "latest_key": "2019-04-08-3260",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d320d52583f18352be54abe505885150f08c70d3ef19b108b11076f6abf1b7af",
+      "api_updated_at": "2019-05-29T16:25:00",
+      "code": "KDS 47 50 70",
+      "derived_sha256": {
+        "catalogue": "cfdb562a4a220dc44b50b56fbf6d95ca6458c09837562f945ddc4742765ca890",
+        "keywords": "4d8322651949852f49e59b0dde6f1ca257e6b9e689c5eb301e9732f4e926c93f",
+        "references": "fcc43afb92bcc22ec66826a767f2cfca3e975e2f3cd583b9051ece0efbf84984"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3260",
+      "latest_markdown_sha256": "a9fbfbf32d07fb2ddcd89966d3a37c7afb20358c82d5b97fd388fd260c8c9123",
+      "markdown_sha256": "a9fbfbf32d07fb2ddcd89966d3a37c7afb20358c82d5b97fd388fd260c8c9123",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "정보통신설비 전원, 접지설비 및 유도대책",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 26,
+      "source_id": 3260,
+      "source_sha256": "721fefc016a6a562376098d5ba3579c683ef60d31800c79f2e74ef6211614e3c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2070:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 30 50",
+  "latest_key": "2019-04-08-3238",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "553f0fc0d8436833ac76df9aab1c4658151bae5ce58a8b783a3a0ec3d22a7109",
+      "api_updated_at": "2019-05-22T14:44:00",
+      "code": "KDS 47 30 50",
+      "derived_sha256": {
+        "catalogue": "495781ff48ea656b0ccf61e71ecd2a9fe5b242d9dc65214aa926518c28c02afb",
+        "keywords": "25a8c9aa00c7e74226f0811b1e71c886b12ade4df641ffbb987344ac74624246",
+        "references": "86b65e7364401c6dfbf1f29e4c046d553eda3280f2cdb38205b27158f02d825a"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3238",
+      "latest_markdown_sha256": "3a637cded08c0ddbe4c618fc22acb7ac272f637d952350e03095106fc5d79a1f",
+      "markdown_sha256": "3a637cded08c0ddbe4c618fc22acb7ac272f637d952350e03095106fc5d79a1f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "원격감시제어 설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 15,
+      "source_id": 3238,
+      "source_sha256": "8b1379b931dfe777fda997ebfb4c7d005c75a7df44fb56a80091d4e218d1afa7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2030%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

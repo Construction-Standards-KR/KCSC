@@ -1,0 +1,36 @@
+{
+  "code": "KDS 47 10 70",
+  "latest_key": "2019-04-08-3221",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "910b5b6f987f8ea0b9c3b554d55a58a8ed99b969a7a6523280ab389dd1519e85",
+      "api_updated_at": "2019-05-20T11:37:00",
+      "code": "KDS 47 10 70",
+      "derived_sha256": {
+        "catalogue": "4ea9bcfb003fe638fb3c4f6268442ab19920d1a9795033b19baa210cbd58d2b2",
+        "keywords": "3b7c9125bf16afe30c763a25ad26487c79c80f94311c3f6ab89276b192e698be",
+        "references": "2d3ad056211d437422ab43ba5cd2d7b430a0891d081862a55373e1ee240a7ac4"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3221",
+      "latest_markdown_sha256": "03774ef4959e8f6ce6116a98000299b0bb7574082695d93d34e495c95c34d6b6",
+      "markdown_sha256": "3d048bb2a1a8b3bfbaacd0ea0269572e9c5b06d7e40eca9cb4b9d620ebc4afef",
+      "media": [
+        "198baa6d5728e41fb4ef352cdea48845d1f05d69f603a21c9cbb2ce92d3ad1f5.png",
+        "274f8ca3ce4d32a72a823a2cee6fe75a56c62ef10fe9655eed5f1a2e3cadd027.png",
+        "edf8d6636eae88a4e9f7ea796e3292790e215f12c5f5cd01e23d7a624d8e51aa.png",
+        "f04fb076e9a505b122e52b6f13e73a7a519123b86732aa4afa03fe1193c4a797.png"
+      ],
+      "media_occurrences": 4,
+      "name": "터널",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 96,
+      "source_id": 3221,
+      "source_sha256": "2ff9f33acf0ef6b18549f3f12f3ef972c3f65eedc5115e87960f9f6781e2d224",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2070:2019-04-08",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

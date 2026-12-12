@@ -1,0 +1,229 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS474060",
+    "key": "2019-04-08-3249",
+    "revision_date": "2019-04-08",
+    "source_id": 3249
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 건널목안전설비에 대하여",
+        "조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_0102",
+      "keywords": [
+        "적용범위",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_0106",
+      "keywords": [
+        "해석과 설계원칙"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_010601",
+      "keywords": [
+        "건널목안전설비 설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010601_01",
+      "keywords": [
+        "건널목안전설비 설치",
+        "철도와 도로가 평면으로 교차하는",
+        "개소에는 건널목안전설비를 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010601_02",
+      "keywords": [
+        "건널목안전설비 설치",
+        "건널목 안전설비는 안전측 동작",
+        "Fail",
+        "Safe 이어야 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_010602",
+      "keywords": [
+        "공급전원"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010602_01",
+      "keywords": [
+        "공급전원",
+        "교류전원은 철도 전원을 사용하는",
+        "것을 원칙으로 하며 현장",
+        "여건상 부득이한 경우에는 한전전원을",
+        "직접 수전하는 방법으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010602_02",
+      "keywords": [
+        "공급전원",
+        "국가건설기준 통합코드화 공통편 참조"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_010603",
+      "keywords": [
+        "경보제어"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010603_01",
+      "keywords": [
+        "경보제어",
+        "경보는 진입하는 열차에 대하여",
+        "건널목을 통과하는 차량이나 사람들이",
+        "충분이 대피할",
+        "있는 시간을 확보하여야 하며",
+        "어떠한 경우라도 무경보가 되어서는",
+        "된다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474060_010604",
+      "keywords": [
+        "건널목안전설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01",
+      "keywords": [
+        "건널목안전설비",
+        "건널목 보안장치에는 현장여건",
+        "열차운행상황을 고려하여 건널목안전설비를 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01_01",
+      "keywords": [
+        "건널목안전설비",
+        "정시간제어기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01_02",
+      "keywords": [
+        "건널목안전설비",
+        "출구측차단봉검지기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01_03",
+      "keywords": [
+        "건널목안전설비",
+        "신호정보분석장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01_04",
+      "keywords": [
+        "건널목안전설비",
+        "건널목원격감시장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474060_010604_01_05",
+      "keywords": [
+        "건널목안전설비",
+        "지장물검지장치"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474060_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474060_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474060_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

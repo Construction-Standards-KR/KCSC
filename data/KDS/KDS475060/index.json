@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 60",
+  "latest_key": "2019-04-08-3259",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "07df67584e66eda262b47e8e7615d9df046798b08b24d0a7ac16b739d6448eb2",
+      "api_updated_at": "2019-05-29T16:01:00",
+      "code": "KDS 47 50 60",
+      "derived_sha256": {
+        "catalogue": "448c5ca71b9d1b16cb108c8567c70332273e5d7788b42cc69585fecf5fb662ea",
+        "keywords": "60647de6ba3faa028a9c45a357b13e8dcc978e0fc49f8acb6e461d0442b541f9",
+        "references": "1751c9cae91180654242d4057e79e778bb47d9b0691576dde943877a36a5942e"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3259",
+      "latest_markdown_sha256": "18e1288e082f811db63429b194071685015032db8474943b20de274affcd55c4",
+      "markdown_sha256": "18e1288e082f811db63429b194071685015032db8474943b20de274affcd55c4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "역무자동화설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 11,
+      "source_id": 3259,
+      "source_sha256": "cb12741e6e7c0760ad0fb942aa4710b7f6f2d2c39eb4afa9e99aca122a82d8ba",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2060:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 05",
+  "latest_key": "2019-04-08-3239",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6daa4156d88fa2135025aca58406e4f40538af348ee4227551121a78bf7dd75c",
+      "api_updated_at": "2019-05-22T14:48:00",
+      "code": "KDS 47 40 05",
+      "derived_sha256": {
+        "catalogue": "04202dc32130c271ac2ff201be1a9bb9f3328c37eb886c732d74e4887784b08d",
+        "keywords": "78a6a7782ce03ffe4cf68011da24e460d17af522f692d2c7b08680fd9588f753",
+        "references": "b38045136212d4357929717147027d680feabf177d25e5ef9d916f3326470e4d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3239",
+      "latest_markdown_sha256": "b6918464b88dd70e12dae6a70baea114d989f3f34d3d327b88f45a4237b3ae65",
+      "markdown_sha256": "b6918464b88dd70e12dae6a70baea114d989f3f34d3d327b88f45a4237b3ae65",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "신호설계일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 38,
+      "source_id": 3239,
+      "source_sha256": "e8c2da50f8b63687524a0e50399a8d752fd50b0146ea08eeddcae9526c8d2dab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2005:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,207 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS474055",
+    "key": "2019-04-08-3248",
+    "revision_date": "2019-04-08",
+    "source_id": 3248
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 전선로에 대하여",
+        "조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_0102",
+      "keywords": [
+        "적용범위",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_0106",
+      "keywords": [
+        "해석과 설계원칙"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_010601",
+      "keywords": [
+        "케이블"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010601_01",
+      "keywords": [
+        "케이블",
+        "케이블의 규격은 KS IEC",
+        "표준을 적용하며",
+        "터널",
+        "지하 구간은 저독성 난연",
+        "케이블을 사용하고 지상구간은 난연성케이블을",
+        "사용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010601_02",
+      "keywords": [
+        "케이블",
+        "가청주파수 AF 궤도회로용 제어케이블은",
+        "데이터 보호를 위하여 차폐케이블을",
+        "사용하며 케이블 특성은 당해",
+        "설비의 고유 사양에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_010602",
+      "keywords": [
+        "회선보호"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010602_01",
+      "keywords": [
+        "회선보호",
+        "신호용 전선 또는 케이블은",
+        "파손",
+        "화재",
+        "감전의 우려가 없도록 전선관",
+        "트로프",
+        "케이블트레이 등에 수용하여 보호한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_010603",
+      "keywords": [
+        "맨홀"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010603_01",
+      "keywords": [
+        "맨홀",
+        "케이블이 주전선로에서 인출되는 개소나",
+        "궤도를 횡단하는 개소에는 맨홀을",
+        "설치한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474055_010604",
+      "keywords": [
+        "접속함",
+        "기구함"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010604_01",
+      "keywords": [
+        "접속함",
+        "기구함",
+        "신호계전기실 설비와 선로변 설비",
+        "간에 케이블로서 연결할",
+        "현장이 많이 떨어져 있는",
+        "케이블을 연장하거나 많은",
+        "양의 제어회선 또는 표시회선을",
+        "필요로",
+        "적정지점에 케이블을 연장하여",
+        "연결할",
+        "있도록 접속함을 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474055_010604_02",
+      "keywords": [
+        "접속함",
+        "기구함",
+        "기구함의 내부의 열을",
+        "방출할",
+        "있도록 방열형 구조 또는",
+        "이와 동등 이상의 구조로",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474055_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474055_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474055_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

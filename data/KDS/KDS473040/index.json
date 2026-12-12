@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 30 40",
+  "latest_key": "2021-04-12-4193",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3252f3f5c3acfac4a93ccadda39a14e6b2bba157d1fe7f8c1a834270d04bd872",
+      "api_updated_at": "2021-04-15T11:54:00",
+      "code": "KDS 47 30 40",
+      "derived_sha256": {
+        "catalogue": "d3b6766d7d1d85248763699b451346607a245d680815de088e1b02e3e54df002",
+        "keywords": "ae87f39f960d396d8f6c308b08661751f24fe463377fef9595c5036ee569d341",
+        "references": "aa0dda9d5fc6bbe810af0cc385edc23458bdf2313cf563de105b4ef431bb2797"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4193",
+      "latest_markdown_sha256": "04e183a438dbc4ec175bbcf81eeeb63f414d9931f2ea8af15765b8cee7e831d4",
+      "markdown_sha256": "04e183a438dbc4ec175bbcf81eeeb63f414d9931f2ea8af15765b8cee7e831d4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배전선로와 터널전력 설비",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 71,
+      "source_id": 4193,
+      "source_sha256": "2333d1cfa153a192cd95c7d9a66950a055b136c00cb39726e94d4e9bcdaca8f0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2030%2040:2021-04-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

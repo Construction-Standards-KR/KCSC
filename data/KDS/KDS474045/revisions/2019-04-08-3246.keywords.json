@@ -1,0 +1,195 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS474045",
+    "key": "2019-04-08-3246",
+    "revision_date": "2019-04-08",
+    "source_id": 3246
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 전원설비에 대하여",
+        "조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_0102",
+      "keywords": [
+        "적용범위",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_0106",
+      "keywords": [
+        "시설물의 구성"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_010601",
+      "keywords": [
+        "전원설비 구성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_010601_01",
+      "keywords": [
+        "전원설비 구성",
+        "전원설비의 구성은 입력측 수전반",
+        "입력전원 자동절체스위치",
+        "무정전전원장치 UPS",
+        "정류기",
+        "축전지",
+        "신호배전반 등으로 구성한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_0107",
+      "keywords": [
+        "해석과 설계원칙"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_010701",
+      "keywords": [
+        "신호전원 공급"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_010701_01",
+      "keywords": [
+        "신호전원 공급",
+        "일반철도의 전자연동장치",
+        "열차자동제어장치 ATC",
+        "열차집중제어장치 CTC",
+        "고속철도의 신호제어설비 전원공급은 무순단",
+        "전원공급이 되도록 무정전전원장치 UPS",
+        "등을 통하여 공급한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_010702",
+      "keywords": [
+        "신호전원 수전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_010702_01",
+      "keywords": [
+        "신호전원 수전",
+        "신호용 전원의 수전은 상용",
+        "예비 이중화로 수전하여 상용전원이",
+        "정전 또는 고장 시에는",
+        "예비전원으로 자동절체 되도록 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474045_010703",
+      "keywords": [
+        "축전지"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_010703_01",
+      "keywords": [
+        "축전지",
+        "축전지 용량은 정전예비시간",
+        "보수시간을 고려하여 충분한 백업시간에",
+        "견딜",
+        "있도록 산정하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474045_010703_02",
+      "keywords": [
+        "축전지",
+        "축전지 설치",
+        "열차 진동에 대비 하여야",
+        "하며 유지보수가 용이한 구조로",
+        "설치한다"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474045_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474045_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474045_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

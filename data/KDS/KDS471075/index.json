@@ -1,0 +1,47 @@
+{
+  "code": "KDS 47 10 75",
+  "latest_key": "2021-04-12-4192",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "100ac67dbc56cdbb3647ab26ff1c448531edd3d12c8861bbaa49950aeb4b9cf4",
+      "api_updated_at": "2021-04-15T11:53:00",
+      "code": "KDS 47 10 75",
+      "derived_sha256": {
+        "catalogue": "5ab89139fcca325fdf1725252cf7e0b00c5d369b18dddc5fd7a8f08884c75626",
+        "keywords": "c32bf18b209ffeda986442de110ec78c02098500225cf8dc95482dc62c19da44",
+        "references": "a1f1e63c189474ee32b11e225d2a7b91220de0a25bed848b7f1f4ce313ca3c63"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4192",
+      "latest_markdown_sha256": "245247518b78ff413e31c5dbe837f2b7dd952afcc84e0b30c72612fcb4d67cdd",
+      "markdown_sha256": "675d4c03e4facbb7f7a99de33c49289ba097a6ea53992254a9e8f841e3ff628b",
+      "media": [
+        "012db52df90ed94f3b188b39913ee7f65ac498a51c82a692e265334a9f8ffaef.gif",
+        "0d5332e122e847e86d692b9f5ddd2996e2692db5de55d9d14dbebf0f0af25073.gif",
+        "0d8edc5197eb8e54ac853ab0b3492d3e30c73fe082d29dd877af09cbb96b4e20.gif",
+        "365c41b40b3a332d48a04fcc66f93eb1933e089745885fc444165539bd6c2550.png",
+        "4662aa2b6899fa558367411bb04812337f67532b97d38a2e9a77fdbba9930db0.gif",
+        "6b31379265eed5303d9a0822f179105750ed338bc5e7c5fc66eaac03865cab20.gif",
+        "70c1f71e35124a4767e2e8f51692a3dd8b44fde8b44aa331930d519b13eccea0.gif",
+        "72b3a105911dfc3361d54bc747667b2e5a2b34ebd9ee2cee00113f5973dd9dbd.gif",
+        "7c685edea95e66f8655d11a4b7557a87bc2474ac01355939048c049bb6bb0abc.png",
+        "91e2afce649b626df7be58d157730b2f7039afd3ae6d5999d8fb54c83f726b8a.gif",
+        "a0ee459b64c714fa29156a27f79f0855c51854d50995d18f5d9bc5c1f731497e.gif",
+        "abc3f0f7cfc17b868856fb47533c96c9e42901c2319282f955ce6065a0790a52.gif",
+        "cb642d7169151bdd27787026149cf048863b2b01e11671024acf4b77ee1d84b6.png",
+        "da6873b05384d48149bed01038e41f9f8687ab6e305eac44324856bff50595ae.gif",
+        "df2ce42e1b1ce5ce60fc08b93f8a0a4445ce0187a542042897cc3cda1f745ac5.gif"
+      ],
+      "media_occurrences": 15,
+      "name": "정거장",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 577,
+      "source_id": 4192,
+      "source_sha256": "d5862bafd38e4da6b6c14de9aaf42ac5a4606849e899568cea93c079f6f642ea",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2075:2021-04-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,85 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 4.3-1"
+      ],
+      "source_code": "KDS446005_040301_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS446005",
+        "code": "KDS446005_040301_07",
+        "id": "KDS446005_040301_07:table:4.3-1",
+        "kind": "table",
+        "number": "4.3-1",
+        "revision": "2023-01-06-5127"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 4.3-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS446005_040301_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS446005",
+          "code": "KDS446005_040301_07",
+          "id": "KDS446005_040301_07:table:4.3-1",
+          "kind": "table",
+          "number": "4.3-1",
+          "revision": "2023-01-06-5127"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS446005",
+    "key": "2023-01-06-5127",
+    "revision_date": "2023-01-06",
+    "source_id": 5127
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "그림 4.3-2, 그림 4.3-3",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS446005_040302_01_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "4.3-3",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 4.3-3",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS446005_040302_01_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "4.3-3",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

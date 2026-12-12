@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 10 35",
+  "latest_key": "2019-04-08-3216",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "55da78e00cdc9b55cc6ba4721310abbb75e8bb0266c0fccc32340612934a2d59",
+      "api_updated_at": "2019-05-20T09:44:00",
+      "code": "KDS 47 10 35",
+      "derived_sha256": {
+        "catalogue": "01d6a426e57760d1dea6a52a30b61def75029e0499ffbb8d4199606fdb567b06",
+        "keywords": "650b0cdd8ad336ef5254679afa6710a9233bbfc6fdef713ab4e00b7e9cf69e23",
+        "references": "3d526efa0eb5b4106ffa3e3f994895a093c3c8db86b42581470e78d6b37071f8"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3216",
+      "latest_markdown_sha256": "39727f348123be9985b7b4834a82a8fa86587ad5bb138d2c93600c10992e66cf",
+      "markdown_sha256": "39727f348123be9985b7b4834a82a8fa86587ad5bb138d2c93600c10992e66cf",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "흙막이 구조물",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 10,
+      "source_id": 3216,
+      "source_sha256": "54f1de1dd24b28fccedea4eef53bf4574387e87d384b178347247f61bbffc036",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2035:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,157 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS474085",
+    "key": "2019-04-08-3253",
+    "revision_date": "2019-04-08",
+    "source_id": 3253
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS474085_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474085_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_0101_01",
+      "keywords": [
+        "목적",
+        "기준은 철도 신호설비 원격",
+        "집중장치에 대하여 조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리에 필요한 기술적 사항을",
+        "제시하는 것을 목적으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_0102",
+      "keywords": [
+        "적용범위",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_0103",
+      "keywords": [
+        "참고기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_0104",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_0105",
+      "keywords": [
+        "기호의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474085_0106",
+      "keywords": [
+        "해석과 설계원칙"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS474085_010601",
+      "keywords": [
+        "신호설비 원격 집중장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_010601_01",
+      "keywords": [
+        "신호설비 원격 집중장치",
+        "현장에 분산 설치되어 있는",
+        "신호제어설비의 각종 데이터를 수집",
+        "분석하여 통합관리",
+        "있어야 하고",
+        "설비와 인터페이스가 가능토록 하여",
+        "설비의 정보를 통합 표출하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_010601_02",
+      "keywords": [
+        "신호설비 원격 집중장치",
+        "고속선 신호제어기계실",
+        "ATC 지상장치가 비정상 동작할",
+        "철도교통관제센터에서 원격으로 초기화할",
+        "있어야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_010601_03",
+      "keywords": [
+        "신호설비 원격 집중장치",
+        "현장에 분산 설치되어 있는",
+        "궤도회로장치의 측정정보를 원격으로 집중",
+        "감시하여야 하며",
+        "고속선의 불연속정보전송장치",
+        "지장물검지장치",
+        "끌림검지장치의 기능을 추가하여 감시하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS474085_010601_04",
+      "keywords": [
+        "신호설비 원격 집중장치",
+        "고속선구간에서 이례사항 발생",
+        "철도교통관제센터에서 원격으로 개소별로 속도제한을",
+        "있어야 한다"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474085_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474085_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS474085_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 40 65",
+  "latest_key": "2019-04-08-3250",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3db7bd60abaa57ad2ba41cc1493d42fd886f167045496128b716a3e2edafa896",
+      "api_updated_at": "2019-05-29T10:16:00",
+      "code": "KDS 47 40 65",
+      "derived_sha256": {
+        "catalogue": "dcac2de2d36839aec5a0e9d6340f5eafc8a9e6c32bae6a1b724720795adb0567",
+        "keywords": "cf9dc55b62d0daae862e5f81f285100d587791efec7aad6d5cfa21462181e540",
+        "references": "1096a414eeedbbdefe831723c34eff67039d41d95b7132ae5fffd1cd0240bb66"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3250",
+      "latest_markdown_sha256": "718c0d28cbc71a29b5e659250fb70452f328dc00e73d7e4493bbedee83c589dd",
+      "markdown_sha256": "718c0d28cbc71a29b5e659250fb70452f328dc00e73d7e4493bbedee83c589dd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "열차자동정지장치",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 8,
+      "source_id": 3250,
+      "source_sha256": "f29a89f8b9fafe1ea565f294414fefb4b77da071f739ff535d09d36c9858bac2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2040%2065:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

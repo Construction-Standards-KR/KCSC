@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 60",
+  "latest_key": "2019-04-08-3231",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9c4efdda0970f69dc2af4169346282c2a4045ebe60de1b84a314d779a8f130f7",
+      "api_updated_at": "2019-05-21T11:18:00",
+      "code": "KDS 47 20 60",
+      "derived_sha256": {
+        "catalogue": "2affef549df24fd5de429544a9be55e088aee13f302ef59feff695e5641872a2",
+        "keywords": "b01d1df2d9c966ced4a1ec32ecb69e746ef78d3bf037318ebc4cab7d68184c72",
+        "references": "67fd79069610f9b712b959f42279481dff3b286b7a846253dcf71d22d419415d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3231",
+      "latest_markdown_sha256": "1724b6ea9e64d4218e70bc9f8d23e0669a889782fd955a032f7e57146af31a31",
+      "markdown_sha256": "1724b6ea9e64d4218e70bc9f8d23e0669a889782fd955a032f7e57146af31a31",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도안전 부대시설",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 17,
+      "source_id": 3231,
+      "source_sha256": "9ab35bd357c7964b8a8bbf280afe233dd11ae762b94dc111cd93034a00481a30",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2060:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 15",
+  "latest_key": "2019-04-08-3225",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e844bb5b145166ea5c8569695eabfd67499e89e23268852b4f0980b4c03b0212",
+      "api_updated_at": "2019-05-20T13:54:00",
+      "code": "KDS 47 20 15",
+      "derived_sha256": {
+        "catalogue": "2ded924b82f081a68360adceab4c7ac02ab238625acb2c97b6001f1b2158b040",
+        "keywords": "7fe4ba76d211450d4d967b660ef97c23d78ce0bb945a80f7a99a548e5c05c96a",
+        "references": "1c83fa702c529b09da6ec34b8aacf976e79f6aae134729afc57a5a7c9eec3c5c"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3225",
+      "latest_markdown_sha256": "798c4794066aea7318e7803ba58b44b1c9276fad38138cd42488559d5d12b46c",
+      "markdown_sha256": "798c4794066aea7318e7803ba58b44b1c9276fad38138cd42488559d5d12b46c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자갈궤도",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 14,
+      "source_id": 3225,
+      "source_sha256": "e8d424bcf3745e43d0cf08ba6237e13c32c2211b78f47bb31b444eb038df30b2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2015:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

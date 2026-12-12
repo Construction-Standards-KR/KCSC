@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 20",
+  "latest_key": "2019-04-08-3255",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0a25b460f0c23e1fbedaadc21d9b77c5222fe10d594dd9f651feb756a1605da0",
+      "api_updated_at": "2019-05-29T11:06:00",
+      "code": "KDS 47 50 20",
+      "derived_sha256": {
+        "catalogue": "b212b2d2f4ec972db2da49df38df67184a8e23b1925be8492ca006f37a70a3d3",
+        "keywords": "ff125a8287ac74bb36219b2f5d2cad179d98cedee9bc198aca3276e9ac019387",
+        "references": "5724d2598ce501727b12c795f5dea9c3e1cb94be7da19301ade3b4ebbe7cba3f"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3255",
+      "latest_markdown_sha256": "9b6fe9d6f6b3ea9bf85e90ba94f1ed2d380b2b295acbc34edf740696e17acc05",
+      "markdown_sha256": "9b6fe9d6f6b3ea9bf85e90ba94f1ed2d380b2b295acbc34edf740696e17acc05",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "통신선로설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 21,
+      "source_id": 3255,
+      "source_sha256": "e0c48a6cc04627b51887991f6a559e0a38c88f1b23e1374470de62cbbdd8595e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2020:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

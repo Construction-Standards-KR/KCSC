@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 55",
+  "latest_key": "2019-04-08-3230",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6f42546981b7805fc7add68ee43bcdb66d8ccdb1f5835041a3dbb467c3058f16",
+      "api_updated_at": "2019-05-20T15:27:00",
+      "code": "KDS 47 20 55",
+      "derived_sha256": {
+        "catalogue": "3df3fd664e09a08da1c066f1ddc555d280a8f837e7be617f388842b29c6e7a97",
+        "keywords": "48a00faed62c6354ea99e39b8020b1b3792145d023783932d1adc43b12f1360c",
+        "references": "9cbf6ff548143830f913b363065dc37aaab551c8e1f4bb2f1b9afa09c5299b04"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3230",
+      "latest_markdown_sha256": "7be3186ec729faaca4ced30eca48415e5841efda4f9f5bf727252bac60ef4836",
+      "markdown_sha256": "7be3186ec729faaca4ced30eca48415e5841efda4f9f5bf727252bac60ef4836",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도와 타분야 인터페이스",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 15,
+      "source_id": 3230,
+      "source_sha256": "cc77324ae94f5d0a46143cb14b78136ed14fbca49dc507412e558d6d57f4adbf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2055:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

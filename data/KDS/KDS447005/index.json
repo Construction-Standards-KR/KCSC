@@ -1,0 +1,35 @@
+{
+  "code": "KDS 44 70 05",
+  "latest_key": "2023-01-06-5130",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "769077209114f030a83bd27b50a32b3d617a3c7fad0aa1f53c3cf0ef579c446e",
+      "api_updated_at": "2023-01-13T17:01:00",
+      "code": "KDS 44 70 05",
+      "derived_sha256": {
+        "catalogue": "b1a1ec5666a1b8fced78f5206ffba0b7410927fcd2e2797cf60a1c3561f07cbb",
+        "keywords": "6e09892682a0ba27b762dd8dd645b0d09d7553e25af32a1ef4c695b521a817c7",
+        "references": "d11d5a263a095fb155b678d2bcc6f2c711d63d96f8a436273c31ce4fbfb579d3"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5130",
+      "latest_markdown_sha256": "3a5058aef8a576549333e264609a762ee905eb07cc30f4a48bd54bbbf851c2f2",
+      "markdown_sha256": "31473ed3b94f9b8df1f3f2f5b86a621a2b3e3897c9be420752af61d02c0c2d8e",
+      "media": [
+        "570e34519de1bc9313426a94aa7d3b3825e643309f20fb5d510e18e7bf85abdf.gif",
+        "a9563ab8b4867e544c2833baf4bef818d76fe93d384d0a034d72be9186bc4481.png",
+        "ce2e0d1a8e1e12ea3be6b410cb79408bc2dfc76146d78ef38201e5b105ab6c97.png"
+      ],
+      "media_occurrences": 3,
+      "name": "주차장",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 147,
+      "source_id": 5130,
+      "source_sha256": "b1059f9ef9a10bb9803efbcd7910e5cf6d5503491820990cae99bb822e9d3dcf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2070%2005:2023-01-06",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

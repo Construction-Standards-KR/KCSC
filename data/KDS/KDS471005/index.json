@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 10 05",
+  "latest_key": "2021-04-12-4190",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0973eb5ea1bae17fb3c13af6539e4dd88e7645f513381f8270f507e053ec9162",
+      "api_updated_at": "2021-04-15T11:52:00",
+      "code": "KDS 47 10 05",
+      "derived_sha256": {
+        "catalogue": "5c4f477c7ebeb6df12bd5c921073ac2cb555b356f5935799577170a7aa0bdaba",
+        "keywords": "6179cdbdd24973962eb64cca5a26b2c7b2fee3b902012906454f1fed4c687625",
+        "references": "69e2e76257167837830bdb02f2c32f1d6ffbac3b1a1732996b409453228b4e11"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4190",
+      "latest_markdown_sha256": "0eb53080b88060badb52513a5dc959bd5583f17a754e0264bc991af9b45bf9b6",
+      "markdown_sha256": "0eb53080b88060badb52513a5dc959bd5583f17a754e0264bc991af9b45bf9b6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "노반설계 일반사항",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 11,
+      "source_id": 4190,
+      "source_sha256": "4c2778122a7257af6867f30b868856c36fbf4f939b038c68a42da209dc592a3c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2005:2021-04-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

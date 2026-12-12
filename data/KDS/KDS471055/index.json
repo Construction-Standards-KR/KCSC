@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 10 55",
+  "latest_key": "2019-04-08-3220",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1d3d71897a527eb4a4d8668977162dbf0316deafc83a1e9abe259838c9c8e35d",
+      "api_updated_at": "2019-05-20T11:24:00",
+      "code": "KDS 47 10 55",
+      "derived_sha256": {
+        "catalogue": "8f0e813996be4a5cc2f7118bc337ca1cd7da110664c78f40840d5fb0d7c9dbe7",
+        "keywords": "c2df87d339e125515d1e74dbda79d831db0a832930f7e53ce94c6ce5ef86048d",
+        "references": "e3257ccdadd68b92bd06d6cd6018a025a4af1de47cf40e37c073853fa29f9cfc"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3220",
+      "latest_markdown_sha256": "f9735e98779bd0f0fdf459724826a88b15b2f6e0d1211c773e3530bb9425d20b",
+      "markdown_sha256": "f9735e98779bd0f0fdf459724826a88b15b2f6e0d1211c773e3530bb9425d20b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트교",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 7,
+      "source_id": 3220,
+      "source_sha256": "636f886ba60bc143494dff1cce509a57b58d6f45ed29cf2a0a37576fd5de7919",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2055:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

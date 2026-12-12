@@ -33733,6 +33733,1923 @@
         }
       ],
       "status": "archived"
+    },
+    "KDS445025": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6119
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:38:55.735401",
+        "api_version": "2026",
+        "code": "KDS 44 50 25",
+        "name": "차도용  블록포장설계",
+        "source_id": 6119
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS446000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5126
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 793
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:59:00",
+        "api_version": "2023",
+        "code": "KDS 44 60 00",
+        "name": "도로안전 교통관리시설",
+        "source_id": 5126
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 793
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS446005": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5127
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2587
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 814
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:59:00",
+        "api_version": "2023",
+        "code": "KDS 44 60 05",
+        "name": "도로안전시설",
+        "source_id": 5127
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2587
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 814
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS446010": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5128
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2588
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 815
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T17:00:00",
+        "api_version": "2023",
+        "code": "KDS 44 60 10",
+        "name": "교통관리시설",
+        "source_id": 5128
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2588
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 815
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS447000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5129
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 794
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T17:01:00",
+        "api_version": "2023",
+        "code": "KDS 44 70 00",
+        "name": "도로부대시설",
+        "source_id": 5129
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 794
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS447005": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5130
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2589
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 816
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T17:01:00",
+        "api_version": "2023",
+        "code": "KDS 44 70 05",
+        "name": "주차장",
+        "source_id": 5130
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2589
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 816
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS447010": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5131
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2590
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 817
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T17:02:00",
+        "api_version": "2023",
+        "code": "KDS 44 70 10",
+        "name": "방호시설",
+        "source_id": 5131
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2590
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 817
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS448000": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6120
+        },
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5132
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2591
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 813
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:40:35.922378",
+        "api_version": "2026",
+        "code": "KDS 44 80 00",
+        "name": "도로환경시설",
+        "source_id": 6120
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5132
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2591
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 813
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS449000": {
+      "history": [
+        {
+          "revision_date": "2021-09-07",
+          "source_id": 4721
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-11-02T15:23:00",
+        "api_version": "2021",
+        "code": "KDS 44 90 00",
+        "name": "도로암거구조설계기준",
+        "source_id": 4721
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS470000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:49:00",
+        "api_version": "2021",
+        "code": "KDS 47 00 00",
+        "name": "철도설계기준",
+        "source_id": 4200
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS471005": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4190
+        },
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3211
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2592
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 676
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:52:00",
+        "api_version": "2021",
+        "code": "KDS 47 10 05",
+        "name": "노반설계 일반사항",
+        "source_id": 4190
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3211
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2592
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 676
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471015": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3212
+        },
+        {
+          "revision_date": "2018-12-25",
+          "source_id": 3132
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2593
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 947
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 677
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-17T15:43:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 15",
+        "name": "철도계획",
+        "source_id": 3212
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-25",
+          "source_id": 3132
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2593
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 947
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 677
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3213
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2594
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 678
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-17T16:03:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 20",
+        "name": "측량 및 지반조사",
+        "source_id": 3213
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2594
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 678
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471025": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4191
+        },
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3214
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2595
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 948
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 679
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:53:00",
+        "api_version": "2021",
+        "code": "KDS 47 10 25",
+        "name": "흙구조물",
+        "source_id": 4191
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3214
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2595
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 948
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 679
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3215
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2596
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 949
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 680
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-17T17:10:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 30",
+        "name": "구교 및 배수시설",
+        "source_id": 3215
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2596
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 949
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 680
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471035": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3216
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2597
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 681
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T09:44:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 35",
+        "name": "흙막이 구조물",
+        "source_id": 3216
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2597
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 681
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471040": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3217
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2598
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 682
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T10:36:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 40",
+        "name": "지하구조물",
+        "source_id": 3217
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2598
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 682
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471045": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3218
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2599
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 683
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T10:44:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 45",
+        "name": "교량 일반사항",
+        "source_id": 3218
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2599
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 683
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3219
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 70
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T11:10:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 50",
+        "name": "강교 및 강합성교",
+        "source_id": 3219
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 70
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471055": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3220
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2600
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 684
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T11:24:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 55",
+        "name": "콘크리트교",
+        "source_id": 3220
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2600
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 684
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471070": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3221
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2601
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 685
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T11:37:00",
+        "api_version": "2019",
+        "code": "KDS 47 10 70",
+        "name": "터널",
+        "source_id": 3221
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2601
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 685
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS471075": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4192
+        },
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3222
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2602
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 950
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 686
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:53:00",
+        "api_version": "2021",
+        "code": "KDS 47 10 75",
+        "name": "정거장",
+        "source_id": 4192
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3222
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2602
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 950
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 686
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472005": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3223
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2603
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 687
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T13:42:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 05",
+        "name": "궤도설계 일반사항",
+        "source_id": 3223
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2603
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 687
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3224
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2604
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 688
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T13:48:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 10",
+        "name": "선형 및 배선",
+        "source_id": 3224
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2604
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 688
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472015": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3225
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2605
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 689
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T13:54:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 15",
+        "name": "자갈궤도",
+        "source_id": 3225
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2605
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 689
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3226
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2606
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 690
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T14:00:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 20",
+        "name": "콘크리트궤도",
+        "source_id": 3226
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2606
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 690
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472040": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3227
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 71
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T14:13:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 40",
+        "name": "장대레일",
+        "source_id": 3227
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 71
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472045": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3228
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 72
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T14:37:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 45",
+        "name": "궤도재료",
+        "source_id": 3228
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 72
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3229
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2607
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 691
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T15:21:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 50",
+        "name": "차량기지궤도",
+        "source_id": 3229
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2607
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 691
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472055": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3230
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 73
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-20T15:27:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 55",
+        "name": "궤도와 타분야 인터페이스",
+        "source_id": 3230
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 73
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472060": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3231
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 74
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-21T11:18:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 60",
+        "name": "궤도안전 부대시설",
+        "source_id": 3231
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 74
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS472065": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3232
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2608
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 692
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-21T13:40:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 65",
+        "name": "궤도분야 소음.진동 저감방안",
+        "source_id": 3232
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2608
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 692
+        }
+      ],
+      "reason": "API sort 15: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS472070": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3233
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 75
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T09:24:00",
+        "api_version": "2019",
+        "code": "KDS 47 20 70",
+        "name": "공사계획수립",
+        "source_id": 3233
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 75
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS473010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3234
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2609
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 693
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T11:37:00",
+        "api_version": "2019",
+        "code": "KDS 47 30 10",
+        "name": "전철전력설계 일반사항",
+        "source_id": 3234
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2609
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 693
+        }
+      ],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS473020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3235
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2610
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 694
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T13:50:00",
+        "api_version": "2019",
+        "code": "KDS 47 30 20",
+        "name": "전철전원 설비",
+        "source_id": 3235
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2610
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 694
+        }
+      ],
+      "reason": "2 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS473030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3236
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2611
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 695
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T13:59:00",
+        "api_version": "2019",
+        "code": "KDS 47 30 30",
+        "name": "전차선로",
+        "source_id": 3236
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2611
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 695
+        }
+      ],
+      "reason": "2 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS473040": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4193
+        },
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3237
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2612
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 696
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:54:00",
+        "api_version": "2021",
+        "code": "KDS 47 30 40",
+        "name": "배전선로와 터널전력 설비",
+        "source_id": 4193
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3237
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2612
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 696
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS473050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3238
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2613
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 697
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T14:44:00",
+        "api_version": "2019",
+        "code": "KDS 47 30 50",
+        "name": "원격감시제어 설비",
+        "source_id": 3238
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2613
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 697
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474005": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3239
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2614
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 698
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-22T14:48:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 05",
+        "name": "신호설계일반사항",
+        "source_id": 3239
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2614
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 698
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3240
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 76
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T10:01:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 10",
+        "name": "신호기 장치",
+        "source_id": 3240
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 76
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474015": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3241
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 77
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T10:06:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 15",
+        "name": "선로전환기",
+        "source_id": 3241
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 77
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3242
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 78
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T10:11:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 20",
+        "name": "궤도회로",
+        "source_id": 3242
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 78
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474025": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3243
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 79
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T10:15:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 25",
+        "name": "폐색장치",
+        "source_id": 3243
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 79
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3244
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 80
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T10:20:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 30",
+        "name": "연동장치",
+        "source_id": 3244
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 80
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474035": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3245
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 81
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T11:20:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 35",
+        "name": "열차제어장치",
+        "source_id": 3245
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 81
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474045": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3246
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 82
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-24T11:24:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 45",
+        "name": "전원설비",
+        "source_id": 3246
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 82
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3247
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 83
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-28T13:44:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 50",
+        "name": "신호기능실",
+        "source_id": 3247
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 83
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474055": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3248
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 84
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:01:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 55",
+        "name": "전선로",
+        "source_id": 3248
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 84
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474060": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3249
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 85
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:08:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 60",
+        "name": "건널목안전설비",
+        "source_id": 3249
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 85
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474065": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3250
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 86
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:16:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 65",
+        "name": "열차자동정지장치",
+        "source_id": 3250
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 86
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474070": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3251
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2615
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 699
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:19:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 70",
+        "name": "보호설비",
+        "source_id": 3251
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2615
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 699
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474075": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3252
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 87
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:24:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 75",
+        "name": "안전설비",
+        "source_id": 3252
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 87
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS474085": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3253
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 88
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:28:00",
+        "api_version": "2019",
+        "code": "KDS 47 40 85",
+        "name": "신호설비 원격 집중장치",
+        "source_id": 3253
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 88
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3254
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 870
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 700
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T10:38:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 10",
+        "name": "정보통신설계 일반사항",
+        "source_id": 3254
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 870
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 700
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3255
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2616
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 873
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 701
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T11:06:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 20",
+        "name": "통신선로설비",
+        "source_id": 3255
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2616
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 873
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 701
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3256
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 871
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 702
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T11:11:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 30",
+        "name": "전송망설비",
+        "source_id": 3256
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 871
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 702
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475040": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3257
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2617
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 874
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 703
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T11:19:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 40",
+        "name": "열차무선설비",
+        "source_id": 3257
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2617
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 874
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 703
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3258
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2618
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 875
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 704
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T15:26:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 50",
+        "name": "역무용 통신설비",
+        "source_id": 3258
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2618
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 875
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 704
+        }
+      ],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS475060": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3259
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 89
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T16:01:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 60",
+        "name": "역무자동화설비",
+        "source_id": 3259
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 89
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS475070": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3260
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 872
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 705
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T16:25:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 70",
+        "name": "정보통신설비 전원, 접지설비 및 유도대책",
+        "source_id": 3260
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 872
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 705
+        }
+      ],
+      "status": "archived"
     }
   },
   "schema": 1

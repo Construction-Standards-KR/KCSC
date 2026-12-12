@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 10",
+  "latest_key": "2019-04-08-3224",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0f464deff2b4acd5a2db5d81dbc26c05bec0b081ba242d235bbc6945a4934a73",
+      "api_updated_at": "2019-05-20T13:48:00",
+      "code": "KDS 47 20 10",
+      "derived_sha256": {
+        "catalogue": "fa05642ee22cd7c8de9d4aafc9d0ed28d6db48b717b5b1c8f51e2ded61138024",
+        "keywords": "3531f81070cc5460b24b5a20b9472b412946db5a385dc2cb6c758ec8852411b1",
+        "references": "705b7b0806d66088e52d38ae3397116f4d1747f1af4e730cb22bcd8961de4d23"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3224",
+      "latest_markdown_sha256": "e54149afe5db6d30ef8037e2ee40eae54ed4f76e24c18f0ac256f1c7a4158e2a",
+      "markdown_sha256": "e54149afe5db6d30ef8037e2ee40eae54ed4f76e24c18f0ac256f1c7a4158e2a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "선형 및 배선",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 17,
+      "source_id": 3224,
+      "source_sha256": "05c6ac15bf8dc4fa9b833ae21f2e0fc913fa8bd3a610e4ae1fe62b90b580a653",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2010:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

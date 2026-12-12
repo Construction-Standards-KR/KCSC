@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 60 10",
+  "latest_key": "2023-01-06-5128",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a90debabb661e0484372c79e520ecd80875d12a917c5bed2d3338fb1c379b175",
+      "api_updated_at": "2023-01-13T17:00:00",
+      "code": "KDS 44 60 10",
+      "derived_sha256": {
+        "catalogue": "66b0078803313e14bfd249d61bb7c34126059adde6f9f730d05a9813a0c442d8",
+        "keywords": "c8087d3ba24930232db7989db5d7c00e97ad7feb4eb460059d7e518d28f4f2f6",
+        "references": "f11414de82a83e0877d3c5e231d25a6ceba79d1c9d3bab2d97efdfc2b3ef464c"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5128",
+      "latest_markdown_sha256": "7e2aba9d426c9a25396bf3b7f325028fd605d71fd2f5018522589f3b4f2604a8",
+      "markdown_sha256": "7e2aba9d426c9a25396bf3b7f325028fd605d71fd2f5018522589f3b4f2604a8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교통관리시설",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 82,
+      "source_id": 5128,
+      "source_sha256": "dcdcc440c669932daeab7a4addc492605c09813e61ceb396438e6298af1a6c95",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2060%2010:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

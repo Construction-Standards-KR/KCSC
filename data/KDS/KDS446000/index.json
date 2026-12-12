@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 60 00",
+  "latest_key": "2023-01-06-5126",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e843cf0b48abbdb4c042548f52d6305f755ff3a862e29d06d40f3d6f8015b122",
+      "api_updated_at": "2023-01-13T16:59:00",
+      "code": "KDS 44 60 00",
+      "derived_sha256": {
+        "catalogue": "4df7710da13dd37ce04e807070c84473de4a739a23ca9cdb5c93afc437a728d6",
+        "keywords": "4f784246fb8755a2e433aa4685edce2cbe1fd83001582e1f5e6c306505b7bb27",
+        "references": "bcdfa2b21ba8e04a4f7674f3b787ebe3bbbb3cc93b6852e840dfeab96de3ebda"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5126",
+      "latest_markdown_sha256": "55cb74fe48d1af9c4ee4762131ea05a010ad4389b922f5812092e97477fef3d6",
+      "markdown_sha256": "55cb74fe48d1af9c4ee4762131ea05a010ad4389b922f5812092e97477fef3d6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도로안전 교통관리시설",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 14,
+      "source_id": 5126,
+      "source_sha256": "4a859aed3c7260724f2673a8a1488c3c5266b7cfce3d414054af3776457f455b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2060%2000:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,47 @@
+{
+  "code": "KDS 47 10 30",
+  "latest_key": "2019-04-08-3215",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d3e9a178972e20dce87e6d53494977f6247b0201cf808d69a45949a0aed15a28",
+      "api_updated_at": "2019-05-17T17:10:00",
+      "code": "KDS 47 10 30",
+      "derived_sha256": {
+        "catalogue": "410a01017305cc8fcf0b53652aca3886afa33dad3bc5f794899c47b0cbaaba10",
+        "keywords": "b5c093d1a79e6690fb1a926e8d96c691404830a1c6691699dc1ef19205e28603",
+        "references": "37eb7f1960b904ad45c5a13bc71a0220b9991769911266ef533c00f420a7df73"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3215",
+      "latest_markdown_sha256": "56e10eaa4cf892a12191216231e2da743b931d1ec879052f4e381bd9e2941e41",
+      "markdown_sha256": "bc69b4d37945aa7a16e5fb2a6bb8d737b6770bf305bba0f8f7acb07f1aa6ff22",
+      "media": [
+        "0e53ac85a61c7f044c0e9fe56ab0ddc619fba45b1c4cc09b4af4de0710b95503.gif",
+        "11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif",
+        "16a032f7c9799ad39cc586bb10881fc6400204c0ec08f7ebc3ca5c38fe2e9180.gif",
+        "179ac15eb3a61d0fb13d796e919bd31d3ba6189bc2103d415d1763e9939bf881.gif",
+        "3037bf1d15c07ebd95341a37ef146d2696efb438a214076e145116f505a34544.gif",
+        "331ee9785a0be6ce1b018b0ca627266789c6e06889569aab6956ca994f0373c7.gif",
+        "5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif",
+        "616150fb98b2b1792435b60d2aa3365a35508532ff669ffe787f03d54047da10.gif",
+        "a580b92a70954664590b94266441df4fb79fa5d2249d29a0df490cf07cae78cd.gif",
+        "c882697107c745dd961ac44a1933e5ab35752e8d2e8ff88fd96a822c769569bc.gif",
+        "cb4268983f3169037bb6c40e12708893fb3bce69880b1143a979b50b4bbd6d6c.gif",
+        "cfa5a3556f0b1d5d0c6dda710f9f5ed761eff65952201f9c8932d506782c5d20.gif",
+        "ddbf980e79254bf57267196f6de41d402b627f7262507036db0c95d13ac886e8.gif",
+        "e835e2591c81b13ff6b69fb440427285017d235fd1a43e3148835090ed9eb647.gif",
+        "fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif"
+      ],
+      "media_occurrences": 17,
+      "name": "구교 및 배수시설",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 154,
+      "source_id": 3215,
+      "source_sha256": "62d051a7daee414773d6f597d3f027827ba9d76372652c9af36f5a1227f91e67",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2030:2019-04-08",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

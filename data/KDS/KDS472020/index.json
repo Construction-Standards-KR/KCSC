@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 20",
+  "latest_key": "2019-04-08-3226",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "07274f17a62fc067d46dc7e8d391a908ade65e146fea5ac0c47c13d3af2e87da",
+      "api_updated_at": "2019-05-20T14:00:00",
+      "code": "KDS 47 20 20",
+      "derived_sha256": {
+        "catalogue": "8c949465872de97c0b99517ba70de8639c40000852354583019fab53c356073a",
+        "keywords": "e6a3acf8f2838568247475e0cb18d051743536a2b6ad20cc23f5ef50064c0658",
+        "references": "8644e27dc267e13d09a46f2a915041c0a76db5410304f516f4a41491d073c8ff"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3226",
+      "latest_markdown_sha256": "5f5d392a6d188647b004f28dbd442ecedb62637968ac91c183c823eefecc7b64",
+      "markdown_sha256": "5f5d392a6d188647b004f28dbd442ecedb62637968ac91c183c823eefecc7b64",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트궤도",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 21,
+      "source_id": 3226,
+      "source_sha256": "efd13a41c715c709b05dd50fc3177f3853f38d27191b20968d73c66ff5e69bd3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2020:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

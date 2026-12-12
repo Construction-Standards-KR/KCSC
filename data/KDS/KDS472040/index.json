@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 40",
+  "latest_key": "2019-04-08-3227",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "479b3455a7432f2b13bb80c68544c2809c2abe6319537f3a91977657d72c2896",
+      "api_updated_at": "2019-05-20T14:13:00",
+      "code": "KDS 47 20 40",
+      "derived_sha256": {
+        "catalogue": "a0dacfd97238049afa23efab0407601c86cfa7ebfa1c17379a4b473b07951dd4",
+        "keywords": "c58ae715eef03b3070a3285d9609b22a3df0968256044f48848b8c7cc50ddbf4",
+        "references": "aa05aa11accc2075d8048af30dad3c192d3f5fe7273cb501fe266353252ce2d4"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3227",
+      "latest_markdown_sha256": "aceb58eedf35a15b92d8835805c753cf338675332a3dc7f1b7cef4f2d628505a",
+      "markdown_sha256": "aceb58eedf35a15b92d8835805c753cf338675332a3dc7f1b7cef4f2d628505a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "장대레일",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 12,
+      "source_id": 3227,
+      "source_sha256": "492ca9aa55579af4e469d5c053a9bd053c33d943faf9ef48b0df4c9d3fd096d4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2040:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

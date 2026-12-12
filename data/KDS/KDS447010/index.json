@@ -1,0 +1,34 @@
+{
+  "code": "KDS 44 70 10",
+  "latest_key": "2023-01-06-5131",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6038162b7debb057a9d7d8266bcc5254fc8f0b1a818d1855120968908bb126f3",
+      "api_updated_at": "2023-01-13T17:02:00",
+      "code": "KDS 44 70 10",
+      "derived_sha256": {
+        "catalogue": "5e1e81d6e35a79a87856a5e5520829c6d15ee824232a1078a744ff904a4b0427",
+        "keywords": "4f9e7adab152263ddf549aeb470b70b0d63a9143562ac92c9bfe56f9b074cf88",
+        "references": "710e96edcb0003ad330e127fada5d66472bac9a6ebfb46a1941faf82d368e3cc"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5131",
+      "latest_markdown_sha256": "f69ee938f6c5322aba91b8eaac48fa07d7cc9b18ff436152878e1bc24eb0bcc6",
+      "markdown_sha256": "532980d073bd8c7e50ac72a9f3fca0570fc57933f9b293fe014ad19d9d0d1a93",
+      "media": [
+        "6ae628f8769b03f2e9a94855d218ea6dc8761ec6a8f15b16942aad4fe0ad43d0.gif",
+        "d9d0a9befffa1364425410f435861e35f7fab044b785ee97538f81054bee5d59.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "방호시설",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 67,
+      "source_id": 5131,
+      "source_sha256": "4089a500ef7d549e665a0aed1fc4a85cbfc809ed67fed946b65db11ad829ece6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2070%2010:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

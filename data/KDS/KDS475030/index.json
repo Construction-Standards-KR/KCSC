@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 30",
+  "latest_key": "2019-04-08-3256",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3c1c03d8157523812061bc5c5450fa02ff14001aa26250f2b5d415548c7fc753",
+      "api_updated_at": "2019-05-29T11:11:00",
+      "code": "KDS 47 50 30",
+      "derived_sha256": {
+        "catalogue": "4450074b9edd7af3fe360dda57d881d9d0e35f661dd0bac22ffaad5f3d3e1edd",
+        "keywords": "112a664a3acbc7f6ef40ec6e1dfa6bf07b1cd25872df9996665a6bb2cc5a4923",
+        "references": "f4bc9aa09cd874cbc5bffcf9ce44d50e9093608bdd6168953de6ae47a2a340d3"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3256",
+      "latest_markdown_sha256": "1985d69cd292a2f3c5062b8570e863616a174be5c1dd81f0bd1c93a6ce23ba7b",
+      "markdown_sha256": "1985d69cd292a2f3c5062b8570e863616a174be5c1dd81f0bd1c93a6ce23ba7b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전송망설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 21,
+      "source_id": 3256,
+      "source_sha256": "d9ac4aa4d5d7ed3872d0715324bae9b6ad3d700bdbe677e828c81f82abe5bfa7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2030:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 10",
+  "latest_key": "2019-04-08-3254",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e58f16c3fc2234fb0abd1a86134acf9996c6588027ce05e55884c49202a388ad",
+      "api_updated_at": "2019-05-29T10:38:00",
+      "code": "KDS 47 50 10",
+      "derived_sha256": {
+        "catalogue": "0835bdfa01a9076f6be662112a8f4dadd27d0b6895512ac5873f8e30cfcc47d6",
+        "keywords": "60376455d0b82ddefbcaf1bcbc48d5a5cf582ec918e3131ebfb7e1465b5be52a",
+        "references": "1da18aa63f5418d59d8bfd68f19daf947cf9b5cbfcde9780465763c6fde8cc92"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3254",
+      "latest_markdown_sha256": "f24018a9d13ed7662c43f6eeb951d7435cd965aac9a83cdbf14966ac3040a73c",
+      "markdown_sha256": "f24018a9d13ed7662c43f6eeb951d7435cd965aac9a83cdbf14966ac3040a73c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "정보통신설계 일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 70,
+      "source_id": 3254,
+      "source_sha256": "5fc01c3f022b3aefdfc48a98416a1a05741c770f8ab9f80d421e4070ee61c3da",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2010:2019-04-08",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

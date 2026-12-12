@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 20 05",
+  "latest_key": "2019-04-08-3223",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "45afb1f3f6281825eda0360c6ec6a911be56a22dfdfc2e9ff823fadb44ca4c85",
+      "api_updated_at": "2019-05-20T13:42:00",
+      "code": "KDS 47 20 05",
+      "derived_sha256": {
+        "catalogue": "2a840a51f26f44faab8265d19aa09b6c00d872859c9805ff485f222f5f1f02e3",
+        "keywords": "a009aa3333eef8c4ed605b814763cfc778bd2c5af984fd6d772f41a0dfdb72ca",
+        "references": "4091c3e53783165124729da843be3e139331bb1aff2437e8db57cd1fe66e0e1d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3223",
+      "latest_markdown_sha256": "04d01d9a79c83a65d9f6b43963b2faf53312eb954ad126681033ce9a934e0df0",
+      "markdown_sha256": "04d01d9a79c83a65d9f6b43963b2faf53312eb954ad126681033ce9a934e0df0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도설계 일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 5,
+      "source_id": 3223,
+      "source_sha256": "e894a670922e9e6f4726a5e63e2fa2960846aaa4afb9485c497ef07642f5800e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2005:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
