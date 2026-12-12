@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 30 15",
+  "latest_key": "2025-01-08-5733",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "952a36d815fd8d4f0dc6a7a3d04d39611940164d95735b53182b028d9802cf2a",
+      "api_updated_at": "2025-07-04T17:06:58.759241",
+      "code": "KDS 67 30 15",
+      "derived_sha256": {
+        "catalogue": "86708170c435835adc12c61e284418eb6a1f217aedf6efdcf15d258a1c1a065c",
+        "keywords": "e9816d14d862c202efd8552d9b15c7e67b56f97c533bc8adeed34780088bcae5",
+        "references": "0f1cc076f73328a4444dd9323e448a231364934119fb876c91135eedcffa2f14"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5733",
+      "latest_markdown_sha256": "45c99a94ab886ecbf0c42f12e0af4695e410239de6b388499aa51c3368c83b50",
+      "markdown_sha256": "45c99a94ab886ecbf0c42f12e0af4695e410239de6b388499aa51c3368c83b50",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 조사",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 57,
+      "source_id": 5733,
+      "source_sha256": "4c3c7bcab4a8745446eef89463d39271d291ed53ba2184bf7b84734ff07ff402",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2015:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

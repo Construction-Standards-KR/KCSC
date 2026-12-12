@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 25 40",
+  "latest_key": "2026-01-26-5997",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a7119dc63f08bd4dc11c33f42cb164797e189abc1d703f7dda016bf7bbea1d74",
+      "api_updated_at": "2026-03-30T09:04:31.171033",
+      "code": "KDS 67 25 40",
+      "derived_sha256": {
+        "catalogue": "64e75518e57822b1e8c6267fe7ada0c51daa64f1c9e14d606c37c4a2c5230f1a",
+        "keywords": "acafe68730173ea48b31c794150ee01725475337c793760065da43087cd79fe6",
+        "references": "52eea58f1e480f21838cb232198babf1d987de6f3a1de8565d091ee295f5963a"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5997",
+      "latest_markdown_sha256": "9d1f258542366e2b696231ec22d02d312a5a1de9048b1fd5f21b251166d4b355",
+      "markdown_sha256": "9d1f258542366e2b696231ec22d02d312a5a1de9048b1fd5f21b251166d4b355",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 관수로 밸브 설계",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 61,
+      "source_id": 5997,
+      "source_sha256": "131301041fe244963c3ff97685458a8973f812e531f0389df3df11a4ca6be645",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2040:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

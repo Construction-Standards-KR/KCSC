@@ -1,0 +1,42 @@
+{
+  "code": "KDS 67 60 15",
+  "latest_key": "2018-04-24-1085",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "414c9120727c76a08f81c0da77defa4403cf3a071b78d343e533609bdde804a7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 60 15",
+      "derived_sha256": {
+        "catalogue": "d5cfcc5fa07b1f832cd82f89986a4b43f8cfd0e0a84cb60d3f1f2bc6bfef9c1e",
+        "keywords": "75202788b101dac96e7e38822d5c01e6f47fa4a61aea21b9e950e6cd74bffa92",
+        "references": "c153ddf00b4da276259937dc93bcc994eb797a37159dace72f637264b0a3cca4"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1085",
+      "latest_markdown_sha256": "e832d2d7ad00d3db4e3d2a7f544fddd338a0b7352be1c4817a73a9f904e2c96f",
+      "markdown_sha256": "17450c5184ec6ca9723e0b5d602feed648cacd07456129e85027772d180dc6bb",
+      "media": [
+        "389fac78ed5465f96e0fd8998489055b7452aa831c1db2b565c538112e7f3821.png",
+        "3c98dc60f9a8447879613387ef8dfddd14f5799bb34b7147d302e20b889bc47d.gif",
+        "5a1a9855a71b4f96308f9efa775a0224bd797d27a8cc992c21c93c3c8ffb952c.gif",
+        "5ec83eb01cbe285296479f333f137b8294c2bef9422711420374fb906ed31e60.png",
+        "7d0fef43e8033a9c1aba3b6ff52be7cc332df40b47341b685adc672d864aa632.gif",
+        "7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif",
+        "8d476626cef627c5c7f72cf889026aaa2cb96a88fb2602df73f4c81d066375db.gif",
+        "96d5221471a61249611d8091b85eb5023b85ad07388d98d310ca723ce5c161a1.gif",
+        "c8b69827cd0c5c7897494e998164c6945088db59b142f4a4846094144ee3f2e4.gif",
+        "dc6faec7d0dc5f4f9f33f9689ca9bd962433c3cca863d33244936a79abeca49d.gif"
+      ],
+      "media_occurrences": 14,
+      "name": "개간 조사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 122,
+      "source_id": 1085,
+      "source_sha256": "55c3d6acf0fa0f021ebe1b6f72cebb536ed4d600d78197cc771f2d5e87136d76",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2060%2015:2018-04-24",
+      "table_count": 19
+    }
+  ],
+  "schema": 1
+}

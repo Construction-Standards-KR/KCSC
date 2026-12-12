@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 65 90",
+  "latest_key": "2018-04-24-1089",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c418150e445188994526409a0e525c2a50faccf5f804119f962f124e3d1bfe0d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 65 90",
+      "derived_sha256": {
+        "catalogue": "6674296a6549858df795f6b618fb36aa6adda3caef1e309a77cd87c092ab80ca",
+        "keywords": "cc0afeff60f4769b2dee58fa0049d443c6040870e7037c892dfab156eb027c42",
+        "references": "07eeff794ffcf1011fbb97dc1b86a75306bbd520bef340ea135c025c69e8b575"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1089",
+      "latest_markdown_sha256": "9b4f33d2f7128ed9d8afaa0c21cb39e541238445570da250217e263adda58284",
+      "markdown_sha256": "9b4f33d2f7128ed9d8afaa0c21cb39e541238445570da250217e263adda58284",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 유지관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 49,
+      "source_id": 1089,
+      "source_sha256": "9a1081c035caa19b4ee55f110479aebbe0134046a3e3fb2c1db2323f7daec4a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2065%2090:2018-04-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

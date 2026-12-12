@@ -1,0 +1,44 @@
+{
+  "code": "KDS 67 65 40",
+  "latest_key": "2018-04-24-1091",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8667a0b3fc4c559e69f7b4454f23147bd9e073e8fd235eb363bfb52467526f3f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 65 40",
+      "derived_sha256": {
+        "catalogue": "227081beaf4b358af83b35fd18cd350fd352f86e675986db0c7b92e85ee619c2",
+        "keywords": "60c379be7ad03480fcf35e71ae300e7bd4055d629adf8b97db44806eca3df2f8",
+        "references": "846b5f1930ad0b45099e2a51760757a1719cb01ad1dcddc6ac74ce463244081f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1091",
+      "latest_markdown_sha256": "8849e112e84d7c8986898551c97fdd4b409b578af59e2b8a4d91a915cb8725d4",
+      "markdown_sha256": "560af2cc8d7165b076b4a0d384d4dc0fd456c75c1d511e7b9ef63d13151e0f67",
+      "media": [
+        "016a8d348c9de6cc5e47ef25c87a74b47167b03dd165b6009e4b7a5fc3460d47.gif",
+        "2000c881800f5d03fb277e89da3e7e434ead04ddb65994f51a25112ce31e0853.gif",
+        "4112b2eacac95e66a15013cc9c8464c067c9252e245fe321c5d420a6e2021d06.gif",
+        "4e2598a1a1c5dd4d50ef387f4f8d6c8a0c3e79cb420e8577c56665630592cad2.gif",
+        "587e46d3e3564d285a75eb250b4821f23dd1d4e1ef492eb1264fd4b30ec86500.gif",
+        "6193ab8272b8cfb6b00da26cd81d2fb69344593015d570ea1f8875e86618de64.gif",
+        "8bf0846517f283032cb8c163b2ebcbf8a8889b45cd55888dea865a76bffaffd9.gif",
+        "bed0aa7d8168b8c45b3ba4c2969fed4337b5918dccdfdfabb79753d407633577.png",
+        "c69d48bec522a1b11be6007727e5e30ac90cd653315c09eea9d260a65f4f8d61.gif",
+        "cdbec61e4ed9934b63adfe97e9329180c2cbf81e1b9bd465149b8d3d7bbb34df.gif",
+        "e2a369c068a2507249564c6b1244f68ebb7e3bc0d3baf29f256abb5ceb8ea02b.gif",
+        "f6c2e4fae6f5305956561b0f6128cb7c47b5282e343f80a347fc7800f4c207f8.gif"
+      ],
+      "media_occurrences": 12,
+      "name": "해면간척 제염 설계 및 지구내 계획",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 166,
+      "source_id": 1091,
+      "source_sha256": "f1929c2775f17a6f0883939b6713c78b40ac770e8cb16e8ddd72eeb4dbbab60a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2065%2040:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

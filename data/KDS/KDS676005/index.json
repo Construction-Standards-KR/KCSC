@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 60 05",
+  "latest_key": "2018-04-24-1088",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b4846d01f5de46e06ae88d1b3b7bc307b72e53e27ed3092d413e4e61cf6ffc71",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 60 05",
+      "derived_sha256": {
+        "catalogue": "6e96a83776c00e194627674c54282078e31dd14d79339f5ff75a0908fb14e1bb",
+        "keywords": "c112528edfc25050d4034ea3012cd00a8936306de24d25bc2a2a831dad12d5f3",
+        "references": "c3c99e3edd647e82085fa9eed83db16f44a94170adfc1db4f233e1935c50244c"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1088",
+      "latest_markdown_sha256": "318975a3a8f14793da01a5e4acbaaefb880c4777f72b2a39f636bc9e5f61476f",
+      "markdown_sha256": "7a45c05e6c6a89ee0ed941aa18a2b9aa2f8f6b2c5694c12f726c67348cf0bf1c",
+      "media": [
+        "7a58e3272c7d239a68f1b9dbdd6a76579777fc58c32113d6c7af185e981ce8b9.png"
+      ],
+      "media_occurrences": 1,
+      "name": "개간 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 17,
+      "source_id": 1088,
+      "source_sha256": "9dc8889659d68ca4dfbd8d4d69fdf26ffe223109cf507037ca368a051f9c07fc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2060%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

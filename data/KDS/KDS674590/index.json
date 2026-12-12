@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 45 90",
+  "latest_key": "2023-12-28-5263",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f5faadcbb87693611374d1668377b4c8dbb52bf2cc73b340848b76f0bfa09b56",
+      "api_updated_at": "2024-01-10T10:02:00",
+      "code": "KDS 67 45 90",
+      "derived_sha256": {
+        "catalogue": "844ba8015b5aa6cef5f287d01676e2bc2ed09b15ab4f99f52ccbe0b9c0fcaca6",
+        "keywords": "431b7b907564ff9efb460ac449e6e1197228ef6c1609b0602dd5bc5a24727839",
+        "references": "a55d99121c6b493ab8b00b285744942ba8f7dd2cc74b606315b04a0553617f3e"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5263",
+      "latest_markdown_sha256": "9ee414389dfae9bd8db19042449e12b7e04a51656f9193ad8682e35cfcedd86a",
+      "markdown_sha256": "9ee414389dfae9bd8db19042449e12b7e04a51656f9193ad8682e35cfcedd86a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지배수 유지관리",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 281,
+      "source_id": 5263,
+      "source_sha256": "30cb8a106c91fc2de73773adf17f443f5671b67646306e8cec0d4b5cb92e8193",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2045%2090:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

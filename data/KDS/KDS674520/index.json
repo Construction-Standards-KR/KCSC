@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 45 20",
+  "latest_key": "2023-12-28-5260",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b87b7edb54fb1349cc7f845de2d9936a65577083b8c31304d971cbe495ec5a55",
+      "api_updated_at": "2024-01-10T10:00:00",
+      "code": "KDS 67 45 20",
+      "derived_sha256": {
+        "catalogue": "b7c6f509bab8ebee0ee674b64eb085c0077c9978e6a60d66076b5c653b98cd46",
+        "keywords": "a63ef222f61220cb3b4931523e1fe5b3a3b3befa806e7379a9c9399ec0bf2f56",
+        "references": "ed864cf493ea728bd8c3e02ca1235f89ffba0f2eb8814cd3a04ef463660fb7b2"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5260",
+      "latest_markdown_sha256": "d04a51c95a5643df557d3c8107b2e2c339193e26b2f5ae48d7faf1bcbad8cd98",
+      "markdown_sha256": "d04a51c95a5643df557d3c8107b2e2c339193e26b2f5ae48d7faf1bcbad8cd98",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지배수 수문설계",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 240,
+      "source_id": 5260,
+      "source_sha256": "c2ae9e116536d418a499e4efa693e3028cd78575e88e78efe5d216f2e54a8699",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2045%2020:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

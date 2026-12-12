@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 40 30",
+  "latest_key": "2022-01-24-4948",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4cefae68cbe8bcc40b115c16bd77885d6669bc917ce4daed0c2ee21055dd7c13",
+      "api_updated_at": "2022-02-17T16:27:00",
+      "code": "KDS 67 40 30",
+      "derived_sha256": {
+        "catalogue": "2584bac0b2b33e7ca245b83c17e1e1da7e977c622289cefa8a170495c6c730ed",
+        "keywords": "f5219fea5a5563514d8c1b77b18b4fc4dc4dfa202afdd44e395ae77091c4730b",
+        "references": "0fea5d8ab50371ac1f7612f77ac14a9d10152de471c61441ca7dbb313f81d4e7"
+      },
+      "effective_date": "2022-01-24",
+      "key": "2022-01-24-4948",
+      "latest_markdown_sha256": "adcc32d6815e5bbf9ef8b3c41be9e579ba14900453bc5c53c5ddaa71a976e79e",
+      "markdown_sha256": "adcc32d6815e5bbf9ef8b3c41be9e579ba14900453bc5c53c5ddaa71a976e79e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "밭관개",
+      "revision_date": "2022-01-24",
+      "ruleunit_count": 147,
+      "source_id": 4948,
+      "source_sha256": "b4cc593efc1d5461cde8a587b11fc42af8e77eb4c6e9731bd0f968e30b4e92fa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2040%2030:2022-01-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

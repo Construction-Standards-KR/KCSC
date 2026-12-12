@@ -1,0 +1,39 @@
+{
+  "code": "KDS 67 25 20",
+  "latest_key": "2018-04-24-1050",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fd1f33c8ddfe5ce166d6eb047e9dae790e33c5cf3ba5558e3d846a5464ba046e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 25 20",
+      "derived_sha256": {
+        "catalogue": "99acecc4d9106734023ce934a30444d46940042f84a6fe9a7758513bd5e4a25b",
+        "keywords": "d6fe9ace5b546ed1846ba0149d5b4e5c2a5f69d5134b63d281edad5416aa7289",
+        "references": "5c0f9cecabf7f05def4b2f35db371854de66cbe1d4c4c03e77c3d7381fb5b3a7"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1050",
+      "latest_markdown_sha256": "45c865576ac61fe289f296c0f93e67df1efaa49b581b7ac74392ef6c11ae64a5",
+      "markdown_sha256": "6bc7c166a2685d8b74ca587b628cc4cd2b6bd6fac4a74a88f4435c3cbccf7231",
+      "media": [
+        "0080a1aca4e15534ce9d94c2113f7ec19ca9c9c85c0a21fbcf994faf1323f73c.png",
+        "0e477fbc0057ceef6f01cb493eac66c492b7592b25abbfb72c214a4a952c91a8.gif",
+        "0ff5488e7c0c2260cc8f1657b36430d20d7a3bcfd1e743293958bfcca42692b9.gif",
+        "2ed52c58a6d12dcee857eadd0ec52d7fcf0130b0709e116fba48a2c8317590bd.gif",
+        "3d416d3cd0b12c4a08dc6b906bc4261ee878656273b48714594540d935fdd130.png",
+        "81667186ec15ae666d181fbd3b752f30fc2bfdbcd07d795bfc4fd1d6605f4cc3.gif",
+        "90a5c9f5d85fc79940883ec99bc3ea4fede3d9e03c9332303c0ac64aacf2e349.png"
+      ],
+      "media_occurrences": 7,
+      "name": "농업용 관수로 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 194,
+      "source_id": 1050,
+      "source_sha256": "b33a065189c1b5e98ae55e7c278637a9519f2493c16f2ff66bf37b6629eb6ace",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2020:2018-04-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

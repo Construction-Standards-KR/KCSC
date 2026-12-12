@@ -1,0 +1,35 @@
+{
+  "code": "KDS 67 60 13",
+  "latest_key": "2018-04-24-1086",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c54d2c9f99cce1576e42cab373177c06617dc7091d2ee405c34089647ade2054",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 60 13",
+      "derived_sha256": {
+        "catalogue": "a41e707e6825432a0010ea698adbdc6b7307b22becefe47064017bdad125a45c",
+        "keywords": "767d0e1c1a3b1c0daccf9a5074b6dddc191f1dfc60b0eca3f6648b31954869ef",
+        "references": "b7e5c36c7ff12060bda5fd52f5a79be2d6c62aa0d1e644ee952aa42bd667d77e"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1086",
+      "latest_markdown_sha256": "7d97e6044a2b883e235d7a6f40c341871ea73e658b7863d3c243083e3532e720",
+      "markdown_sha256": "12426b0275f047cfbc0e25382794d85318738c2275bd9bbe0572b46b5a0d5313",
+      "media": [
+        "28189d37b30858cbfaaf053c83bcca1e381c25e8a21cc47e66e2298cff6be63f.gif",
+        "596a87452db8d1032516cde680ebdb184123fb59ad6ef7a5c2e0dd6cdd95eb6c.gif",
+        "6f3a1bec53d4fb88d250fbfd0baea40ba207de046cd34368735faa762fa59884.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "개간 영농계획",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 47,
+      "source_id": 1086,
+      "source_sha256": "475b5243c4a1d9acfd21af7c4a2452c1bb12838318c6742dfe26c48c7547eb7a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2060%2013:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

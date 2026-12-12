@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 20 05",
+  "latest_key": "2018-04-24-1044",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8223614bd5a5f8a0d6360b846dfe27560cf400794ffb5e9e4ae99b50af40ef57",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 20 05",
+      "derived_sha256": {
+        "catalogue": "2f730a08a5ddc9c52d3f5bd43e638af7db6bbd98ca3138ebc918f3cda5d62289",
+        "keywords": "2aa70976cc405db0187e5bdb3c5914451fc2d116a00cb2af0d62aa6d9f841349",
+        "references": "1085d85747c653287fe7516c462abbf99a373c7706fa0dc7165d177143745c90"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1044",
+      "latest_markdown_sha256": "a520f76bd7effe76a5d000bb63cf4ed4bef47a2365a11722fbe27304e7e770f6",
+      "markdown_sha256": "a520f76bd7effe76a5d000bb63cf4ed4bef47a2365a11722fbe27304e7e770f6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "용배수로 설계 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 238,
+      "source_id": 1044,
+      "source_sha256": "6e6b091300cd7189ca2d32f06d6948329563da5e354af2bd157a44cacf3a1e61",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2020%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

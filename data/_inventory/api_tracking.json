@@ -38791,6 +38791,1227 @@
       },
       "past_bodies_not_collected": [],
       "status": "archived"
+    },
+    "KDS671590": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1029
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 90",
+        "name": "취입보 유지관리",
+        "source_id": 1029
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672005": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1044
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 20 05",
+        "name": "용배수로 설계 일반사항",
+        "source_id": 1044
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1043
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 20 10",
+        "name": "용배수로 설계 기본사항",
+        "source_id": 1043
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS672020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1042
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 20 20",
+        "name": "용배수로 시설 설계",
+        "source_id": 1042
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672090": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1041
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 20 90",
+        "name": "용배수로 유지관리",
+        "source_id": 1041
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672505": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5991
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1052
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T08:54:38.406499",
+        "api_version": "2026",
+        "code": "KDS 67 25 05",
+        "name": "농업용 관수로 일반",
+        "source_id": 5991
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1052
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672510": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5992
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T08:57:51.685792",
+        "api_version": "2026",
+        "code": "KDS 67 25 10",
+        "name": "농업용 관수로 계획",
+        "source_id": 5992
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672515": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5993
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1051
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T08:59:43.821094",
+        "api_version": "2026",
+        "code": "KDS 67 25 15",
+        "name": "농업용 관수로 조사",
+        "source_id": 5993
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1051
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1050
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 25 20",
+        "name": "농업용 관수로 설계",
+        "source_id": 1050
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS672525": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5994
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1049
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:00:53.870685",
+        "api_version": "2026",
+        "code": "KDS 67 25 25",
+        "name": "농업용 관수로 수리 설계",
+        "source_id": 5994
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1049
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672530": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5995
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1048
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:01:49.244065",
+        "api_version": "2026",
+        "code": "KDS 67 25 30",
+        "name": "농업용 관수로 관체의 구조 설계",
+        "source_id": 5995
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1048
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672535": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5996
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1047
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:03:29.83658",
+        "api_version": "2026",
+        "code": "KDS 67 25 35",
+        "name": "농업용 관수로 부대시설 설계",
+        "source_id": 5996
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1047
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672540": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5997
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1046
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:04:31.171033",
+        "api_version": "2026",
+        "code": "KDS 67 25 40",
+        "name": "농업용 관수로 밸브 설계",
+        "source_id": 5997
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1046
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672545": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5998
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1053
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:05:58.908062",
+        "api_version": "2026",
+        "code": "KDS 67 25 45",
+        "name": "농업용 관수로 물관리 자동화시스템 설계",
+        "source_id": 5998
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1053
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS672590": {
+      "history": [
+        {
+          "revision_date": "2026-01-26",
+          "source_id": 5999
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1045
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-03-30T09:06:52.682996",
+        "api_version": "2026",
+        "code": "KDS 67 25 90",
+        "name": "농업용 관수로 유지관리",
+        "source_id": 5999
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1045
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673005": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5731
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1060
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:00:58.435432",
+        "api_version": "2025",
+        "code": "KDS 67 30 05",
+        "name": "양배수장 일반",
+        "source_id": 5731
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1060
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673010": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5732
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:01:39.369543",
+        "api_version": "2025",
+        "code": "KDS 67 30 10",
+        "name": "양배수장 계획",
+        "source_id": 5732
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS673015": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5733
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1059
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:06:58.759241",
+        "api_version": "2025",
+        "code": "KDS 67 30 15",
+        "name": "양배수장 조사",
+        "source_id": 5733
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1059
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673020": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5734
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1058
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:07:40.025999",
+        "api_version": "2025",
+        "code": "KDS 67 30 20",
+        "name": "양배수장 펌프 설계",
+        "source_id": 5734
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1058
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673025": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5735
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1057
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:08:12.734191",
+        "api_version": "2025",
+        "code": "KDS 67 30 25",
+        "name": "양배수장 구조 설계",
+        "source_id": 5735
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1057
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KDS673030": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5736
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1056
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:08:51.971117",
+        "api_version": "2025",
+        "code": "KDS 67 30 30",
+        "name": "양배수장 부대설비 설계",
+        "source_id": 5736
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1056
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673035": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5737
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1055
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:09:23.979779",
+        "api_version": "2025",
+        "code": "KDS 67 30 35",
+        "name": "양배수장 운전관리 설비 설계",
+        "source_id": 5737
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1055
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673090": {
+      "history": [
+        {
+          "revision_date": "2025-01-08",
+          "source_id": 5738
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1054
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-07-04T17:09:56.260414",
+        "api_version": "2025",
+        "code": "KDS 67 30 90",
+        "name": "양배수장 유지관리",
+        "source_id": 5738
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1054
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS673505": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1066
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 05",
+        "name": "농도 일반사항",
+        "source_id": 1066
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS673510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1065
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 10",
+        "name": "농도 계획",
+        "source_id": 1065
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS673515": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1064
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 15",
+        "name": "농도 조사",
+        "source_id": 1064
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS673520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1063
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 20",
+        "name": "농도 설계",
+        "source_id": 1063
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS673530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1062
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 30",
+        "name": "농도 효과 및 평가",
+        "source_id": 1062
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS673590": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1061
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 35 90",
+        "name": "농도 유지관리",
+        "source_id": 1061
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS674020": {
+      "history": [
+        {
+          "revision_date": "2022-01-24",
+          "source_id": 4952
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1070
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-02-18T12:08:00",
+        "api_version": "2022",
+        "code": "KDS 67 40 20",
+        "name": "논관개",
+        "source_id": 4952
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1070
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674030": {
+      "history": [
+        {
+          "revision_date": "2022-01-24",
+          "source_id": 4948
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1069
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-02-17T16:27:00",
+        "api_version": "2022",
+        "code": "KDS 67 40 30",
+        "name": "밭관개",
+        "source_id": 4948
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1069
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674040": {
+      "history": [
+        {
+          "revision_date": "2022-01-24",
+          "source_id": 4949
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1068
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-02-17T16:52:00",
+        "api_version": "2022",
+        "code": "KDS 67 40 40",
+        "name": "농지관개 수질관리",
+        "source_id": 4949
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1068
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674090": {
+      "history": [
+        {
+          "revision_date": "2022-01-24",
+          "source_id": 4950
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1067
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-02-17T17:11:00",
+        "api_version": "2022",
+        "code": "KDS 67 40 90",
+        "name": "농지관개 유지관리",
+        "source_id": 4950
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1067
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674505": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-10T10:16:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 05",
+        "name": "농지배수 일반사항",
+        "source_id": 5264
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS674510": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-10T10:17:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 10",
+        "name": "농지배수 계획",
+        "source_id": 5265
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS674515": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-10T10:17:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 15",
+        "name": "농지배수 조사",
+        "source_id": 5266
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS674520": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5260
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1075
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-10T10:00:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 20",
+        "name": "농지배수 수문설계",
+        "source_id": 5260
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1075
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674530": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5261
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1074
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-10T10:01:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 30",
+        "name": "농지 지표배수",
+        "source_id": 5261
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1074
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674540": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5262
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1072
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-10T10:01:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 40",
+        "name": "농지 지하배수",
+        "source_id": 5262
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1072
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS674550": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-10T10:18:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 50",
+        "name": "농지배수 효과",
+        "source_id": 5267
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS674590": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5263
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1071
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-10T10:02:00",
+        "api_version": "2023",
+        "code": "KDS 67 45 90",
+        "name": "농지배수 유지관리",
+        "source_id": 5263
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1071
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS675005": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1082
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 50 05",
+        "name": "경지정리 일반사항",
+        "source_id": 1082
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS675010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1081
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 50 10",
+        "name": "경지정리 계획",
+        "source_id": 1081
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS675020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1080
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 50 20",
+        "name": "경지정리 환지계획 설계",
+        "source_id": 1080
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS675090": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1079
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 50 90",
+        "name": "경지정리 유지관리",
+        "source_id": 1079
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676005": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1088
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 05",
+        "name": "개간 일반사항",
+        "source_id": 1088
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1087
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 10",
+        "name": "개간 계획",
+        "source_id": 1087
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS676013": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1086
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 13",
+        "name": "개간 영농계획",
+        "source_id": 1086
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676015": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1085
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 15",
+        "name": "개간 조사",
+        "source_id": 1085
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1084
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 20",
+        "name": "개간 환경성검토",
+        "source_id": 1084
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676090": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1083
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 60 90",
+        "name": "개간 유지관리",
+        "source_id": 1083
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676505": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1095
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 05",
+        "name": "해면간척 일반사항",
+        "source_id": 1095
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676515": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1094
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 15",
+        "name": "해면간척 조사",
+        "source_id": 1094
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676520": {
+      "history": [
+        {
+          "revision_date": "2019-07-11",
+          "source_id": 3317
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1093
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-07-31T11:12:00",
+        "api_version": "2019",
+        "code": "KDS 67 65 20",
+        "name": "해면간척 방조제 설계",
+        "source_id": 3317
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1093
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS676530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1092
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 30",
+        "name": "해면간척 용배수 설계",
+        "source_id": 1092
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS676540": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1091
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 40",
+        "name": "해면간척 제염 설계 및 지구내 계획",
+        "source_id": 1091
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676550": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1090
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 50",
+        "name": "해면간척 환경보전 및 부대시설",
+        "source_id": 1090
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS676590": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1089
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 65 90",
+        "name": "해면간척 유지관리",
+        "source_id": 1089
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677005": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1101
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 05",
+        "name": "농지보전 일반사항",
+        "source_id": 1101
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS677010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1100
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 70 10",
+        "name": "농지보전 계획",
+        "source_id": 1100
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
     }
   },
   "schema": 1

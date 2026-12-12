@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 65 05",
+  "latest_key": "2018-04-24-1095",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "82ac56060676f193e8073a84f95a3a0a58db51876e3ce2d9de5b6a6648695885",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 65 05",
+      "derived_sha256": {
+        "catalogue": "692827f880cecf017879a1242899becebc2b761b4e4a8e76648cdb8c19eb262b",
+        "keywords": "a3072c44496cf0079593b80832d5bdb9dc1b1a47a581f4fcd0116f8ec65a385e",
+        "references": "70f03ecc58a99935be4c9a8a2b494c65ec5e1dcb809896b2c8acf9b953d83204"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1095",
+      "latest_markdown_sha256": "fcaeec818876601ab682aadb51831847b35485201e1396b9c63169bd67a36dfb",
+      "markdown_sha256": "fcaeec818876601ab682aadb51831847b35485201e1396b9c63169bd67a36dfb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 14,
+      "source_id": 1095,
+      "source_sha256": "840774c4554a65261dd26c5c2f6444de7ccaa47c463254e71f128a188f14924c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2065%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

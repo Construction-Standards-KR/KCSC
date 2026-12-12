@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 60 90",
+  "latest_key": "2018-04-24-1083",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "53cd657d9a5324e577208986c79ca30bc08a7a3ca8ea85c1a490e66dfa484d03",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 60 90",
+      "derived_sha256": {
+        "catalogue": "ad77d1c62b9064fda0a2b54f955fe36dcc32387f3b801756f1164f90d63294e1",
+        "keywords": "775cdefecb0aebe5c7ccc87a38aa42cbed371ab33c6c46341ded2eaf0a97b588",
+        "references": "484b24f45a4ca4fdb20ed4cd6e8007eb6a8662fb3efce725df72b4c102379fb3"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1083",
+      "latest_markdown_sha256": "ea4c7c03392717ea6a52c8dae588c5c5a144acd8f712c2330cf88e190077a507",
+      "markdown_sha256": "ea4c7c03392717ea6a52c8dae588c5c5a144acd8f712c2330cf88e190077a507",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "개간 유지관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 43,
+      "source_id": 1083,
+      "source_sha256": "dacf0cfefc7e3cc2b61a9b0a97568c22251981f3a0bdab7d2f0d1f54d9aca878",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2060%2090:2018-04-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

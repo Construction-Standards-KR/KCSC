@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 50 10",
+  "latest_key": "2018-04-24-1081",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "443a7eb253162c853f28371b72d2ead7f16a974ee009aa42e7db6815f3107fe4",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 50 10",
+      "derived_sha256": {
+        "catalogue": "4fc9784ed2c0e982b124ab4e8dadd171263597b2dea5d851173790b41d9f98d8",
+        "keywords": "88e8ccb1dc343f3f17f5dc1bd87bc320bfec46ff8622680080dd927ec963a893",
+        "references": "36d03466499a264ee3bc7739cd09ea21bb31802a918cca75af0809a0337e668f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1081",
+      "latest_markdown_sha256": "731023ebd521f8ec41a76d9a04fcb14f8cd8f0629cf368b8268653fa1972fa69",
+      "markdown_sha256": "731023ebd521f8ec41a76d9a04fcb14f8cd8f0629cf368b8268653fa1972fa69",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 계획",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 183,
+      "source_id": 1081,
+      "source_sha256": "59ef7a7ad4c125f72a018cbfc53989ed86f02a2f8da10392024d3b940609fe02",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2050%2010:2018-04-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

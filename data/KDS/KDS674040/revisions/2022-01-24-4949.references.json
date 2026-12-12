@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 67 10 90  (5.1.5), KDS 67 20 90  (4.6(1)①"
+      ],
+      "source_code": "KDS674040_020302_05",
+      "target": {
+        "appendix": "",
+        "book": "KDS672090",
+        "code": "KDS672090_0406_01_01",
+        "id": "KDS672090_0406_01_01",
+        "kind": "section",
+        "revision": "2018-04-24-1041"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 67 10 90  (5.1.5), KDS 67 20 90  (4.6(1)①",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS674040_020302_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS672090",
+          "code": "KDS672090_0406_01_01",
+          "id": "KDS672090_0406_01_01",
+          "kind": "section",
+          "revision": "2018-04-24-1041"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS674040",
+    "key": "2022-01-24-4949",
+    "revision_date": "2022-01-24",
+    "source_id": 4949
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 67 10 90  (5.1.5), KDS 67 20 90  (4.6(1)①",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS671090",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "05",
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 67 25 90 (4.5), KDS 67 80 20  (2.8), KDS 67 80 35  (2.2.5), KDS 67 80 45  (4.3.3), KDS 67 80 90  (4.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS672590",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "05"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 67 25 90 (4.5), KDS 67 80 20  (2.8), KDS 67 80 35  (2.2.5), KDS 67 80 45  (4.3.3), KDS 67 80 90  (4.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS678020",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "08"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 67 25 90 (4.5), KDS 67 80 20  (2.8), KDS 67 80 35  (2.2.5), KDS 67 80 45  (4.3.3), KDS 67 80 90  (4.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS678035",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "02",
+          "05"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 67 25 90 (4.5), KDS 67 80 20  (2.8), KDS 67 80 35  (2.2.5), KDS 67 80 45  (4.3.3), KDS 67 80 90  (4.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS678045",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "03",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 67 25 90 (4.5), KDS 67 80 20  (2.8), KDS 67 80 35  (2.2.5), KDS 67 80 45  (4.3.3), KDS 67 80 90  (4.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS674040_020302_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS678090",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "01",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

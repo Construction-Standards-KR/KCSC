@@ -1,0 +1,63 @@
+{
+  "code": "KDS 67 30 20",
+  "latest_key": "2025-01-08-5734",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d9115e79621181ecff592590718ffb14c7429c7ade5eb41e76af529343aab1b6",
+      "api_updated_at": "2025-07-04T17:07:40.025999",
+      "code": "KDS 67 30 20",
+      "derived_sha256": {
+        "catalogue": "eb252ab6df0efa84b3cd7586f68d48faf0a3530eddef58a409b573cdc02943db",
+        "keywords": "24f46df244410c7669d62111f247e628ccc67cd11a5be0963574ca1ace9ae5da",
+        "references": "1b78843542a559661cb638f078867542d7ce6d700a4e19d15500cbd47639e698"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5734",
+      "latest_markdown_sha256": "3a4f8f48ed2eeacbdaeaca8796be3b62e3d92509622dd43f77daff22de87acf4",
+      "markdown_sha256": "96b809ed7d592c44c9bb4159030bcaab4507c6657559c281e42d93a1abde2b90",
+      "media": [
+        "01a5146334d1a902fa9871825917e1dea571f844c6a1962eae3aafd4104d99c1.gif",
+        "059f7b3f92fc027b66fbe2293af6fef38c0e9f97437a53920fc763121e5ac579.gif",
+        "158b1a53c9d58c560578327bd520248069b203eb5fc91d4868fc06ced5c51b12.gif",
+        "20fbde222a6a3e906d9deffc3674772b297ca8285767622a74f10dbd1b278831.gif",
+        "263dd4accc0e6d5fe824b6172de9c95c7b78963d3b7c726a47c2f8bf76be9fba.gif",
+        "2ef7070f163ff81d80135e0f6b1bcb139e534f2001c89ab4838e789c4860d493.gif",
+        "3c039366df61090844636434dbefca3cfe9d47ab1b2ff8e293bcb0d914b97d4a.gif",
+        "3f187bfeb1f9e1ab64e35f99c39d4c87153e3b42b63d39bcec032dc181fa4887.gif",
+        "4d3372fe6e91f4f96244e2a3836efed4954e2c5f4ac350353093f467ff7a0b31.gif",
+        "54f0ac80e679f9b2bb5e4b5325c0df6ed08ae99daf421183d6d103b5a4a92478.gif",
+        "5611a6c432acfb06721b1721ae775c584b585454f29e85e3709be06a16be1d0f.gif",
+        "57889fc2db78a0b804e17882ff0efbb94134493ad30f62893608630face40241.gif",
+        "5955323d1dda5e644068e0b7f9e3be770cee9d0b6cd289972551362d663ad230.gif",
+        "601bed6ca17c47dbfd54d87c06c4654421b9c67a56a8c3850700bf73536c32a6.gif",
+        "60bc9431334772bc6e0cbd3b99ad4301685d536d0829d92124212649149083f0.gif",
+        "6a61956337d2f0883d797e0e451aee187bea509387658e86b2d9c657518fdf20.gif",
+        "6bf0d78313a49e55406ef4cb732a1855aab42377c65ad755d78d44655d402501.gif",
+        "78d04186670df31411b5f8365238b8ae4c3342e681d3fb0c044dff57ce3c6745.gif",
+        "7e09c430d1c9bb0faad5be0c50077d7846f4fbfb0a46dc90a0f3f50c1c7b8d23.gif",
+        "8c1fbf114e707ec8c1176471cef2c9e35a0428c5c91aa88f42087f179e70f2ac.gif",
+        "9042c33389a049f7a46693a82e04a6b4915004918bb70932c3f8041b2adddef1.gif",
+        "b7b0d1c91e45432bebdede66638dd83e3f7843f8e91c48af4eb9df9fffb49bd3.gif",
+        "badbd53fd23f9887e332da154f7e3d30574bfcb0c06f372bdde95c08ae69f1fe.gif",
+        "c149b960e57464e28fec91e4d564a409c033bde09a6da4671920fc6ea9a0d1e8.gif",
+        "c5f6b1c3e71b6b747a1be5888378abc63a09ef6ae5f0cac02d029b27273728aa.gif",
+        "ca9be598932fd307c131d8a2ea730e55dabdd8cd66c32fcba6d65a6abf088f8e.gif",
+        "d3ba978290d966024c349ae342f96788cb20d11542fa7bd0ecec6f988f0ea28e.gif",
+        "d51dcf27fe410db98a8ac7e281a63840dec9f7b88a17ad4b4c496c69b07e9711.gif",
+        "f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif",
+        "f3565908674ba9ff9f97ae78832f1e37bb5fa67e1bb77a63a6634ca3bfe26c52.gif",
+        "fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif"
+      ],
+      "media_occurrences": 32,
+      "name": "양배수장 펌프 설계",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 319,
+      "source_id": 5734,
+      "source_sha256": "623da8ee044db05359cc9b32a02a86d57eb9eec503e2b12feb0b229bfd4bdb9b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2020:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

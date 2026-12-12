@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 30 10",
+  "latest_key": "2025-01-08-5732",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cea1b34df7b67977622d24ecf4db1dd18da0d3edfc48de1ebc973f2b1dcde0c2",
+      "api_updated_at": "2025-07-04T17:01:39.369543",
+      "code": "KDS 67 30 10",
+      "derived_sha256": {
+        "catalogue": "1662c707bc11d37eba138210ba0ed5716e7e488e9d67c525e9368804b2e811bd",
+        "keywords": "9c0ef7e205418ff0570c47bdc2ee5d451d013839e21c013c3f38bb1e30d4603c",
+        "references": "4af8d9144300ce9008fac5864ad3b2cfe6cde1c349a50282da27ee79b94969da"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5732",
+      "latest_markdown_sha256": "4aba1a1b9922cb84d8b80591d73b2ab89759877c7f7c24c013f1e110f14806d9",
+      "markdown_sha256": "4aba1a1b9922cb84d8b80591d73b2ab89759877c7f7c24c013f1e110f14806d9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 계획",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 49,
+      "source_id": 5732,
+      "source_sha256": "733c07617b75e3bb69f294163de0ec9a1bcaefbb0e658d5c9ecee9d3db0dca68",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2010:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 25 45",
+  "latest_key": "2026-01-26-5998",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3576bf3616b9fb02c6db2847b275796040fe4c7440eefcf5aab0010303cc77e7",
+      "api_updated_at": "2026-03-30T09:05:58.908062",
+      "code": "KDS 67 25 45",
+      "derived_sha256": {
+        "catalogue": "d88171242702fd0fa17d171d0f9b7f90acaaca8c99a1747a53639d7e958d22b7",
+        "keywords": "fe04879fef15defc3a0798e8977f61f758c5ddfc0737971c980ce60c0e957e2f",
+        "references": "d50cb46be447a2a2f49011eaeb8c95dd32f0ca31140ab8f2b6d4c0113cde0f9c"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5998",
+      "latest_markdown_sha256": "03304be06b5e67730ca4817c2cebbb392ed45a1ef652c4ff476a8ca27fca3427",
+      "markdown_sha256": "dbb05a2a35ee97da8366b615007d0f86258e91cb3ac41342b600784b01543309",
+      "media": [
+        "57ab66e6cb113e819d33f400b5c5af1d8b138f3f62e2bbdf7d0827efb24a0ede.png"
+      ],
+      "media_occurrences": 1,
+      "name": "농업용 관수로 물관리 자동화시스템 설계",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 50,
+      "source_id": 5998,
+      "source_sha256": "22184a128a4e5ab3bc50f8a53f6e276e3ee6ad7967fb7f57eed0d8c30cbbbabe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2045:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 50 05",
+  "latest_key": "2018-04-24-1082",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d527e569d929b8c89454fe876e23c6af64f78622b56f8ee1d25dc59a19b3f2dc",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 50 05",
+      "derived_sha256": {
+        "catalogue": "e8fb5e196b03d9c57537fd9e068a361dcc99136ed295077299af676202b175b8",
+        "keywords": "39c1fcdd3ca41873686abe20db28c813477a611e241c805ab27a3ea13507699c",
+        "references": "e741d89d39454225428abde4477a32c522aeebf9cd8d8f51565ea0d9a7d9fabc"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1082",
+      "latest_markdown_sha256": "bdb24d6aa89eb3c7c2e5523fdd6182d2e56b0d339c5038292f4b4a68049b3f8b",
+      "markdown_sha256": "bdb24d6aa89eb3c7c2e5523fdd6182d2e56b0d339c5038292f4b4a68049b3f8b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 68,
+      "source_id": 1082,
+      "source_sha256": "d418469ac7487dbe276f54f16f5cd780c8759ca4e33f7c5fc7de4df63b123298",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2050%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,43 @@
+{
+  "code": "KDS 67 35 15",
+  "latest_key": "2018-04-24-1064",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ebaabfc9593ebdc570f5b08eb6dd289a170a9a98074d14bae97cf32a7c4e9eb8",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 35 15",
+      "derived_sha256": {
+        "catalogue": "e512cec6d0be3bef5d8e6685c94cbb8bc1a339ec5c14df40634ab0bc5c3b8c52",
+        "keywords": "d404286221fa950dba1ea4bee14208d94a7337d1d0aaea87b58027f854677f3a",
+        "references": "8ad9443eb0a63a9bdaad0b4df3d6290242322a263b3308076e983a8e13f15183"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1064",
+      "latest_markdown_sha256": "9c15d794cc546677e2c70fbc7dc9529581544069219887cf8549c7cbc540f2ae",
+      "markdown_sha256": "1dae0b2d80c51068eda4e9b5c80d4b721791b7211e2f5a435c75a968d98b9369",
+      "media": [
+        "00090cb1a3967ff4733b82dc2d0f4df4e2f84f83ccda6667015684ba36c0d1d4.gif",
+        "19c23ad3e20ffee37ba6f3533b9455e9bec57cb28ce98805f4680294abb30a5c.png",
+        "2899a9bc3d0df0170f7cbe873af1272454db59ea556902d555cc0cb466a91e40.gif",
+        "64edebc7623bf4c00f2e7d47e4638c60833c3c3a2ddccf55d2d4e98cb175aa2f.gif",
+        "84c8591d381be85a5e77788e1b29162dcbd38258594b4d920be409075af857b0.gif",
+        "a0c9084f868cac60c29e9483a52e1c89e79affd1ea83d2a0bb775478e8b60092.gif",
+        "aba584dab4d0da5131453b1e3052075952ae4d5ccf04784b819ed8bfd54b820d.gif",
+        "b1b1424ab2767d5aec2e0e91c6947015ebeac2f180b05a7493964349c9c3da49.png",
+        "c3818972bc6825f34d02ae43dc8c470540103ac91ad08053c81d958c4c9a70f3.gif",
+        "e9f485f5dbe60e0d70e5e8e9a324e0bb87b8da139d962b970931c627a0a510fa.gif",
+        "eb84fbfe687e0f71f9d73e30cba79601810590c9a4c6a7a352fc445f41087a77.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "농도 조사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 127,
+      "source_id": 1064,
+      "source_sha256": "eda49c30db860ea64d8e3a357889ec31e951fab574965fdc3dd7d19ad6e04754",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2035%2015:2018-04-24",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

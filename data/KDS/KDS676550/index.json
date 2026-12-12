@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 65 50",
+  "latest_key": "2018-04-24-1090",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1cadd599c5554a671a0670e4751873bc1fa9ff1d2be25454da3fefa76530f995",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 65 50",
+      "derived_sha256": {
+        "catalogue": "5185dfdbc02ed2a9da61a3e0ca4e88cc8bd02ca366e0147026d8f695f9aa0e03",
+        "keywords": "f32a7b7ede3479a918a293203627f4addf71de429ae08f4d27f2eff6c4133574",
+        "references": "47537cb3913b5ec466b5772a6c3ed68d9461119c90883b863148dc9dc71a51cf"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1090",
+      "latest_markdown_sha256": "3c06998315bddadd499929adcf895cb90627db917d737168118cdc96168de059",
+      "markdown_sha256": "3c06998315bddadd499929adcf895cb90627db917d737168118cdc96168de059",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 환경보전 및 부대시설",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 92,
+      "source_id": 1090,
+      "source_sha256": "1c43906428de0c8ced4da90e738843275a3ead8e9703b7f8ee836b385e5d192c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2065%2050:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

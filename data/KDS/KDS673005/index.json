@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 30 05",
+  "latest_key": "2025-01-08-5731",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "87389499cc52aa7ae190f14450e64a41ac0480dffb22f51f17a37356cb7afd9f",
+      "api_updated_at": "2025-07-04T17:00:58.435432",
+      "code": "KDS 67 30 05",
+      "derived_sha256": {
+        "catalogue": "a421e7e0852f4d545665ab08970fb25250f882b12473293ac16881db92dc757a",
+        "keywords": "cd006a4491f7bf889ef563c65d769c3dee9635a5628493f94342fc7ffd2b8139",
+        "references": "e1de297c20428b54bac0daed6c1c543f8e6d2be549daa92c43ac07af74b76d43"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5731",
+      "latest_markdown_sha256": "02044d4d3c72a6054f2709f4a74efc45faef736677a0f994eff290368940688b",
+      "markdown_sha256": "02044d4d3c72a6054f2709f4a74efc45faef736677a0f994eff290368940688b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 일반",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 15,
+      "source_id": 5731,
+      "source_sha256": "60cfc49d6f1e9017b11b7046f85bb0956bb3991e9d5b8f99120adf629496c0f4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2005:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

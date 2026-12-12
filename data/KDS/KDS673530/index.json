@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 35 30",
+  "latest_key": "2018-04-24-1062",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c7ed616d2100f2d273a7f33bf48e85cfc83fd15b69affff39ec696dbfeaa71af",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 35 30",
+      "derived_sha256": {
+        "catalogue": "0e448b4ab96e40b31dec350d28f849af38f26efe55a61a45764c2f67be5c81de",
+        "keywords": "d063cddba01f5b5f6884403b36308a3febf6943e971ab24be444194b5f436d25",
+        "references": "a0348f33dacf83e2c0c12bdf7c44611c76f62c55ce6688114456b8acbc9986f2"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1062",
+      "latest_markdown_sha256": "949ca3da6799a5b3526a4412b6c97475e21f41971b00206d0dd0a9ee7da08857",
+      "markdown_sha256": "949ca3da6799a5b3526a4412b6c97475e21f41971b00206d0dd0a9ee7da08857",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농도 효과 및 평가",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 11,
+      "source_id": 1062,
+      "source_sha256": "b8c9ae1d83006029f24a3b91a9c576ca4fa155caaa313d74d547681536190646",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2035%2030:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

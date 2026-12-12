@@ -1,0 +1,45 @@
+{
+  "code": "KDS 67 25 35",
+  "latest_key": "2026-01-26-5996",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "19b7714b1234b7bc5a3ca28438f2cdb5332e9f1bdc49c3e0aa5565e829a1d57c",
+      "api_updated_at": "2026-03-30T09:03:29.83658",
+      "code": "KDS 67 25 35",
+      "derived_sha256": {
+        "catalogue": "d4c082b2aa39e66822aebd8321843542263eb92d5e298c216a76374292d1fbd5",
+        "keywords": "7a657bbf7c744fb028fa5fcd65dce1faaf44f284ad59853ccb7edc538108ed60",
+        "references": "e12dd36e10db6927beaab8bd737fda3272490ab4f3b3ee179e624bcf7a846ad3"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5996",
+      "latest_markdown_sha256": "e39915a02b4d6019d35506246b63901320f7ca5647741cecd8ca0c99d8384580",
+      "markdown_sha256": "c7b6abd4df883cf0a125ed1315b3aab49a0943c3dc0c601529ee4e501832bb10",
+      "media": [
+        "0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif",
+        "1bb23b8bc767820305fbbbce35a6c4f28db56313270f5c558eee8e505b450b06.gif",
+        "6f00b65c2b2f1d1a86c20c66f48047afbf58f08d06315d3a80d38344e5c08e3d.gif",
+        "73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif",
+        "7942d92d3bbda087d3df79c30020ac63be9acfbab8452eafcb265e2876c96eea.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "ae9c1f3cdb787d66fc7f41c5894e839f9bce2bbb2fc9c3f07e75ec1a6ca1a817.gif",
+        "b65da1c78b8fa393e4c67894271b1bff750fac8ff6a5329fdae063879d466ce3.gif",
+        "c11cdcb79cf7ad2875ccab08e0eb70a1ae0bf1b98aec2b9db4679023f5126ca7.gif",
+        "cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif",
+        "dc1d767a36b32f02a817ed04ca60aa668bc041a429aa3e089516cf50889f93d8.gif",
+        "e78f89c3dad19cade6bed7ee95f6f248366820b70fa12c93e3ed95f2fea74c98.gif",
+        "ed1def020873473d50014d87b412a1c80ec66991a1c1189183d030b4090b246e.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "농업용 관수로 부대시설 설계",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 214,
+      "source_id": 5996,
+      "source_sha256": "39dafc95bd65e4e47648aff4012d0825e0942c6ba3230fb6046b30fef5a53977",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2035:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

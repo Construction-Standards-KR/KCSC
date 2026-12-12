@@ -1,0 +1,32 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS673515",
+    "key": "2018-04-24-1064",
+    "revision_date": "2018-04-24",
+    "source_id": 1064
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 2.9-2",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS673515_0209_04_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "2.9-2",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

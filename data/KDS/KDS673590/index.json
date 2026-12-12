@@ -1,0 +1,36 @@
+{
+  "code": "KDS 67 35 90",
+  "latest_key": "2018-04-24-1061",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f325e6b2efada6c0af7d404ae4ffca1c93818ce940c48fd3dbd25a5a85993aad",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 35 90",
+      "derived_sha256": {
+        "catalogue": "81c6abdf2d72fcf2985b3d88ea2b5a269f17ab4681aeeec40b6a8e8981f9ed1f",
+        "keywords": "9e8974a796ded893890fc4572e416685fb409cd1eaeb8be8ae23cb5d3965a427",
+        "references": "103cdb5cd33cdba232bee913381a9898c5a6e45f126379f5bb1c2fc33c6def34"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1061",
+      "latest_markdown_sha256": "0fb9e5d91b24a3e14712abcb3ab7e3eddef0cbd8ce12aefd67c153f3265ae555",
+      "markdown_sha256": "281a2e10833853b8b29d0f01a687cc0985f339b7f40dae4fa9bf3783c4781202",
+      "media": [
+        "15db05eab12c7a17216f8d63ac9b986e262712d6e2c4764e8cc858a446ec6938.png",
+        "757fc842c7b0f3bb186c9ff8ead7471c52fa6ae2376cb47d961cf2dd0b8430cd.png",
+        "ab48a9dc0465483821a9ea6f0c5540d2628299a1c344fad7d79feedebe456c3b.png",
+        "f255e41d031c7590463ba6fb5fcd9062a8b8ff1929f8f0ab5b1a9f16e306eb35.png"
+      ],
+      "media_occurrences": 4,
+      "name": "농도 유지관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 76,
+      "source_id": 1061,
+      "source_sha256": "7e2463121fde6ffc9efeb8993e6d1c8200a79e1334d467631119465c229d89bf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2035%2090:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

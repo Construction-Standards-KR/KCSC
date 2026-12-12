@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 25 05",
+  "latest_key": "2026-01-26-5991",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "217ed77f916a6967319ab36e4b01f8ef4a5547b8dac78b737ccfcceed6f628da",
+      "api_updated_at": "2026-03-30T08:54:38.406499",
+      "code": "KDS 67 25 05",
+      "derived_sha256": {
+        "catalogue": "952a2dd1945d5576e388c27ece74e8821eae55942848ec1421ee6bdefa710667",
+        "keywords": "24d2955747bb390bbd7d2eae2bb30a22cc45a081633534b81c7bdaf933c6a172",
+        "references": "e97183664427a59088bb52cfa26aa456879e7d9e9d485e3b1db86290efa3f677"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5991",
+      "latest_markdown_sha256": "4fcfd4151aff13d16589874fc3920ef87dcbd5710173ffb386e9000b2079be91",
+      "markdown_sha256": "4fcfd4151aff13d16589874fc3920ef87dcbd5710173ffb386e9000b2079be91",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 관수로 일반",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 14,
+      "source_id": 5991,
+      "source_sha256": "d7600403fdcc3c98c499e93a1d6c7976620525968c88d58ebd0311609b13aca2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2005:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

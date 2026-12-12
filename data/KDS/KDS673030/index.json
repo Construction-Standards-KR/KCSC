@@ -1,0 +1,37 @@
+{
+  "code": "KDS 67 30 30",
+  "latest_key": "2025-01-08-5736",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0b4ad169921c074155fb3c4a10244498d739237fa3b487b919028add869a5f59",
+      "api_updated_at": "2025-07-04T17:08:51.971117",
+      "code": "KDS 67 30 30",
+      "derived_sha256": {
+        "catalogue": "50912d625099e5925a5e61d7fb3df512daaeb78b9890138693ee7247c979936d",
+        "keywords": "51da0f4c1518d1d1c0936128fd474f3d90a1c9837513050d02d89d836f6aba91",
+        "references": "6357af70a5f82736a58c91f7f5b18bdc7753b5123902d9daa6a08a55b67ab1cd"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5736",
+      "latest_markdown_sha256": "3b5dcbc5f3e88f0eefa61ea76ed6e6a2c82a5e9d8d1a3059ed0dad44fa0daa85",
+      "markdown_sha256": "05bafb6bcc7ff263bdcd700d916b9566d3a7e094577327d33c1214e0e9faa339",
+      "media": [
+        "0da5fef8afc176d30e95b9f886ada06c811c0daf643a8fd8d8095c596e38d2a9.gif",
+        "16c83065cf806a0566a4ea16f0a0992390fe12ecf878c9ae66c81af53e726fad.gif",
+        "9a67318815503cdcf7b5f8485e152e8111918e8bee56e0f35a2267e7c8d98097.gif",
+        "d5e0c4d616f8c5e04708782804f41ecd4dfd38d08e3d25c5efe8129dec012310.gif",
+        "f60a81a1abe6eae30c41af31974b3eb990b5b4985409cd35fbd8afc55d1eff8b.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "양배수장 부대설비 설계",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 138,
+      "source_id": 5736,
+      "source_sha256": "511d0fee842abeb4007ee846dc839a5d92b3c9eff5fe5f4be3d78f545e898702",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2030:2025-01-08",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

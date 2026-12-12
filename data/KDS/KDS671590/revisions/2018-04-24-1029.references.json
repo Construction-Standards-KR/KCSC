@@ -1,0 +1,38 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS671590",
+    "key": "2018-04-24-1029",
+    "revision_date": "2018-04-24",
+    "source_id": 1029
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "3.4.3 라.",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS671590_040203_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "04"
+        ],
+        "kind": "section",
+        "marker_family": "hangul_dot",
+        "number": "",
+        "sections": [
+          "03",
+          "04",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 25 10",
+  "latest_key": "2026-01-26-5992",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4b53ae9b02540d26c655713b8a7b9ea9cf7274a77a89137d43269f52aa729d9e",
+      "api_updated_at": "2026-03-30T08:57:51.685792",
+      "code": "KDS 67 25 10",
+      "derived_sha256": {
+        "catalogue": "e12d28e74f31e31a6447088bdecf9545fd306fa5371cb516aeb485f7d5017d4c",
+        "keywords": "e26a64f55f20016f60e951923e974f13500eb9272ff9d398bdc2ea118c771db0",
+        "references": "21f68a6fe35c1681d72955c8a3364ad1034b9618cb842dc658ec5c74b74c4fe6"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5992",
+      "latest_markdown_sha256": "47c257653c3b9414df4324f2854e071254260544f35eb2a9ed01d35c60f7f664",
+      "markdown_sha256": "47c257653c3b9414df4324f2854e071254260544f35eb2a9ed01d35c60f7f664",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 관수로 계획",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 114,
+      "source_id": 5992,
+      "source_sha256": "6df2fa05135ba32b98830394b803eacc528465201ef89934b9f077b9b316cfc3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2010:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

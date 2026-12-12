@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 30 90",
+  "latest_key": "2025-01-08-5738",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a280db337c299739642e6b3ec8b3279cb4f273a95449077339941ee325e24169",
+      "api_updated_at": "2025-07-04T17:09:56.260414",
+      "code": "KDS 67 30 90",
+      "derived_sha256": {
+        "catalogue": "773d1e7aceb6873603b1c231f2d1359a8d087267ac11ae142b6299a9c63fe2cf",
+        "keywords": "a26d65eb0fdfe47dddbd3e24a9dd7f41de42a7700e3172bda985cda7db621dea",
+        "references": "8cc8d399619946e44844d76d5335151f3877e4b486c2c19722be14ec6bc66b2c"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5738",
+      "latest_markdown_sha256": "89ef7faf43ec61c4851c088b396bb43c0407136bdc99fcb96f742af11c2b9231",
+      "markdown_sha256": "89ef7faf43ec61c4851c088b396bb43c0407136bdc99fcb96f742af11c2b9231",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 유지관리",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 213,
+      "source_id": 5738,
+      "source_sha256": "06886cc3b3a8f221a835066f9c7e9578b7811777c49f4920e9e3d09c5ffdf926",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2090:2025-01-08",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

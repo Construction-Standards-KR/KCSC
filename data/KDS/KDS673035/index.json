@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 30 35",
+  "latest_key": "2025-01-08-5737",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c98d89a23a640602fcce236f9ed18cfefd44e8c9ddcc897aed2a3013343f2592",
+      "api_updated_at": "2025-07-04T17:09:23.979779",
+      "code": "KDS 67 30 35",
+      "derived_sha256": {
+        "catalogue": "f673643c5319a0db116310231a0e9f2120d844f8222e7bb3763a8c652d379f99",
+        "keywords": "519b9cb4dff037d46b2ea3f107ded62d9539fb1f22f4a22a799474d0e6597650",
+        "references": "cf89cfa735b1943d379712b4df218f18c9bf758c13b20f0b2bb1c3311e0a13d5"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5737",
+      "latest_markdown_sha256": "6bcfc343d18eb51cfa4853e7e50fc172775a14a113cb42bbf1d5ed8881c70867",
+      "markdown_sha256": "6bcfc343d18eb51cfa4853e7e50fc172775a14a113cb42bbf1d5ed8881c70867",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 운전관리 설비 설계",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 96,
+      "source_id": 5737,
+      "source_sha256": "7d997e82eca6d021f7b9e9158d260d1dafd005a8df10afd2c6bb3fda4fcdab5d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2035:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KDS 67 50 20",
+  "latest_key": "2018-04-24-1080",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c8244eb6b515a86318e162147d2c0dd2691ef23a21592082817b60cca4d07359",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 50 20",
+      "derived_sha256": {
+        "catalogue": "74d3b4d55da019d633f6b6ac5930ab5aec632e6ea0dc90b2677f2d9e74414b42",
+        "keywords": "93225eb434ba0a64774d6ea7002d704513eefdce049f30975ff2f6e6c19e199e",
+        "references": "b31bc2e8cc41604286b39781a034c05ddd5c32bd42db7e4788ae3daf7d3f4a9e"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1080",
+      "latest_markdown_sha256": "c6bbf3987e40ee634a8cc87badbd9395a40b9cbdc09cb75198165d0626efb1b5",
+      "markdown_sha256": "4d0e42f5549787683a8afc4f7ed28a230be3644bd4cc5af72b65c64b69dd96fa",
+      "media": [
+        "dbe4566e987f7ba3d9ccec7dc5d3a98e9201863cf7ab40ec4c5f4a62b3cdf6da.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "경지정리 환지계획 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 48,
+      "source_id": 1080,
+      "source_sha256": "9fe6da0ec3e0921dea4bebf415b41b31d95d0e1c7091635a810b00719fc235f3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2050%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

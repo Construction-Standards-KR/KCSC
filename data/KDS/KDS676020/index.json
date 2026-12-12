@@ -1,0 +1,35 @@
+{
+  "code": "KDS 67 60 20",
+  "latest_key": "2018-04-24-1084",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "72665ecdafe8c86c14cf7f30370bf206976d6d38c0780200174d5da94609ac0a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 60 20",
+      "derived_sha256": {
+        "catalogue": "b7cb0d3eb7e426a33bbac8fa5d8411f403f57a1f4b4159f220d7c99d2b610712",
+        "keywords": "78006726e9242b25e3f5ea65ea3912598f717843cf91e534f2cb30ce940cdc68",
+        "references": "15261278ebd5c1c2a468952223e0558a848b5161e331b0f0bfa58aa4103bcba5"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1084",
+      "latest_markdown_sha256": "5dda156bd3f9a7c4e221bc1c890b8afdded7b9597a85eae8296fbba9747740d4",
+      "markdown_sha256": "cddedf9e89a9c576c5bd21a5830b0b6021300c81e545f8b1bc1c8170e1a9754e",
+      "media": [
+        "056945f7ea46084614ccf178726b09d2a86ca49ea6bb6db8f15dccf8582aaaff.png",
+        "54b52aed75d807fe7e08f64972e573b95cde9d14861ae234c87f587d025958ae.png",
+        "ddc60308b780b7747b50473cea01d9c8aec177c042a0d422ff524acc7765440d.png"
+      ],
+      "media_occurrences": 3,
+      "name": "개간 환경성검토",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 26,
+      "source_id": 1084,
+      "source_sha256": "689e44c76371ce2002bd4bee0585b5f16b2f9c26bb93e00b35fb4c216bc36ae8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2060%2020:2018-04-24",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

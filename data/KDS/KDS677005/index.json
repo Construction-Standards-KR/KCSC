@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 70 05",
+  "latest_key": "2018-04-24-1101",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b4db53e10cb2e0846b9f38d2e20cba984f8e81c7fa458a4bb9e0df3bb9277350",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 70 05",
+      "derived_sha256": {
+        "catalogue": "9776e7342ae201a1a2c12cf1ba4d8c56f6c3ee9da21453699ed3dae5c0bfc5d8",
+        "keywords": "955c14084dc42cd271bd328be76dd7c1cd623f6b857f2a72b8fc616cf88a4466",
+        "references": "f04d258682be351c46c41b90ce3532cb977ec3396498ef95a7900bd6dbbd60fc"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1101",
+      "latest_markdown_sha256": "389c99acd05bbd73728315a02e72357ff7dd256224f0dae5cd8d08978216189c",
+      "markdown_sha256": "389c99acd05bbd73728315a02e72357ff7dd256224f0dae5cd8d08978216189c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지보전 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 5,
+      "source_id": 1101,
+      "source_sha256": "ec95eebbca73163bed8a2841432c2debacb506f08aff7ff925bd0bf3ed17c5ab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2070%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

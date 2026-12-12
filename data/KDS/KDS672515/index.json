@@ -1,0 +1,38 @@
+{
+  "code": "KDS 67 25 15",
+  "latest_key": "2026-01-26-5993",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "62faa5dcb42ab1fc1a818ecaca684cd6f97ca2d05e49649e67f1f6929c844c74",
+      "api_updated_at": "2026-03-30T08:59:43.821094",
+      "code": "KDS 67 25 15",
+      "derived_sha256": {
+        "catalogue": "2e414137e1ce386b7c229756b258748a478265bfcd2abb616ccd47f89fdcc19c",
+        "keywords": "2af88dd375a783b1260c5525f90fd5c11e5bc321ab5ec75c986eaf4273800cf9",
+        "references": "29ee1040cdd845b183c2268c34bcacaf6a821573da033e05e0388fa46b1939ff"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5993",
+      "latest_markdown_sha256": "856f659b77309c66094842873cc5483a9b0f35a24e3bbb880f4016512677c18d",
+      "markdown_sha256": "77ee571c1a30bfef81815c875037a2643a6cb6b9bc5d9c1462ff76c56c66c2c2",
+      "media": [
+        "177e9d9b68c0f45dc788942f15f1398b668af62dc296be4afb5764bf33f25043.gif",
+        "28f21c794cb99dfdbdad2c9aef7295e0a2fcb17f0944aa78c81468a4e52b60d5.gif",
+        "76a29c53304beb0c8b91d6bb81157b712741dc817774bdc2bd5a85c4e9c5643a.gif",
+        "817f92acc44d0f38837bed877d2cec61435974fa769b4b6ec11cda528113f1d4.gif",
+        "b5684f87c2d96ca12228cea24b20d0b2458f7078264ed650d837f8ae50f08a0c.gif",
+        "bd40a79fcae1bc7752aa1effc5abedf350a571c1b91c2c5c8124d26a2516cf64.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "농업용 관수로 조사",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 58,
+      "source_id": 5993,
+      "source_sha256": "0fb73d49bbc927ca5d3bd70fb6f1403bc14596aa4f6cf382e3335244ce869479",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2015:2026-01-26",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

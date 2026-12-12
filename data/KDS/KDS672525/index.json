@@ -1,0 +1,34 @@
+{
+  "code": "KDS 67 25 25",
+  "latest_key": "2026-01-26-5994",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fc2c3b0c09c8dfe59fdaf0eaa92fbf95900d3f7634ebee129c15b245fce69e55",
+      "api_updated_at": "2026-03-30T09:00:53.870685",
+      "code": "KDS 67 25 25",
+      "derived_sha256": {
+        "catalogue": "3258cfc0283c00fdd5ec3937bc4df523bbbb5da9aa3356df358848826184dd46",
+        "keywords": "abbbbd2b478cc1049aadb7c721cab260337bb4e873cb8a723e0fba037fa3c344",
+        "references": "4294b76421ba9636537c7f759a946b1ca1bdb28e2c6837ac5a5d6eef0bef9402"
+      },
+      "effective_date": "2026-01-26",
+      "key": "2026-01-26-5994",
+      "latest_markdown_sha256": "0bb14d29671ef731c30405b1f1182dc47e6139bf08e958b9421cc2c405efc80b",
+      "markdown_sha256": "29ef84e050fa9e0e7585f10b78acfa6d70186c780a10533ba0028c21c4b53e14",
+      "media": [
+        "5d060d2c0b6a6b8ae096ff47c492a26d3f1a4db0475e62cc24c8dab8c65c2eff.gif",
+        "78f7e432bda2246113bbe51bcf547418454068b3551078482740908c70676f6f.png"
+      ],
+      "media_occurrences": 2,
+      "name": "농업용 관수로 수리 설계",
+      "revision_date": "2026-01-26",
+      "ruleunit_count": 62,
+      "source_id": 5994,
+      "source_sha256": "b78736dc146bf00b40f32c8bc2f28bb03991e4603df3c4f4761d7f6b30c59136",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2025%2025:2026-01-26",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

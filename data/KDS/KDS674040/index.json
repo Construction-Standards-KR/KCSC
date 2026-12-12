@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 40 40",
+  "latest_key": "2022-01-24-4949",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "14375d5f3b1b392934c11fd23bd86882483ab4f071941985c18921826f449aaa",
+      "api_updated_at": "2022-02-17T16:52:00",
+      "code": "KDS 67 40 40",
+      "derived_sha256": {
+        "catalogue": "2eff01658098fd711cc9c43d53752fb3a068188797e919fa10313ea9d63c9ca2",
+        "keywords": "8c325ab4296638af6e1676ad071570a0ee67b90484215fc3fb7fc8fcc86bcf70",
+        "references": "9431ff473e72a75a0994c5a89921c43dcb675735ee8bd4129fe620fa40317a1e"
+      },
+      "effective_date": "2022-01-24",
+      "key": "2022-01-24-4949",
+      "latest_markdown_sha256": "252549be2ffbb528d5a4d628a52d1f276fbd706c832ecb3d364ac7d7e14a0559",
+      "markdown_sha256": "252549be2ffbb528d5a4d628a52d1f276fbd706c832ecb3d364ac7d7e14a0559",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지관개 수질관리",
+      "revision_date": "2022-01-24",
+      "ruleunit_count": 115,
+      "source_id": 4949,
+      "source_sha256": "7a00097f002cac885ccbe319aa01571160cd6098c30e4dd9efb230074a4149a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2040%2040:2022-01-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

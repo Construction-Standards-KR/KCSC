@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 45 30",
+  "latest_key": "2023-12-28-5261",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2e1b693b76ff55a0d0f378da598e876d4eba375c82167c7b843a4d3b48e95ae2",
+      "api_updated_at": "2024-01-10T10:01:00",
+      "code": "KDS 67 45 30",
+      "derived_sha256": {
+        "catalogue": "007b06d6bd57911036a31a018b9ca9a4b80b3f1d0a80cdaefc19e550434511a7",
+        "keywords": "7c8bf0f41a8d8a0693c578531c63e5cc278f4788c063cdd29268e9b0a9c57d8e",
+        "references": "49411cc5fc5548ec3a5ceeb5668c7ba01f55b55e5bf891831d1b7bf0e94bc2f2"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5261",
+      "latest_markdown_sha256": "50a44d78f2a6e2c58963a1ec24b63f538df722d896c2fefe96176fe915f11ca0",
+      "markdown_sha256": "50a44d78f2a6e2c58963a1ec24b63f538df722d896c2fefe96176fe915f11ca0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지 지표배수",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 217,
+      "source_id": 5261,
+      "source_sha256": "08c028fcab3569914cccd5139297607d48758a834148272d4c234f07eb892d89",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2045%2030:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
