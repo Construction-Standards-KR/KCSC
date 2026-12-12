@@ -1,0 +1,42 @@
+{
+  "code": "KCS 24 41 10",
+  "latest_key": "2023-09-12-5202",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8f1f09d72f276eafd2418eb413e2a0b5dd8093982e83e3e081e8581e2b165903",
+      "api_updated_at": "2023-09-12T17:53:00",
+      "code": "KCS 24 41 10",
+      "derived_sha256": {
+        "catalogue": "1ea0fa2a2947a6be22984eb70a665a79b6c690d12de7730b16c4f7811a1d1c98",
+        "keywords": "b9162ce08193766531f8bd804f46ddab649a72cf815b5dcc0aea821df42e92f5",
+        "references": "0d938e56fe9220832ebe592e33063e849f798506854ece65038239c693abfb29"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5202",
+      "latest_markdown_sha256": "3b30f6c67fbe949e022294eed8b06d7f036dbefc7809135b1f010990fce55a47",
+      "markdown_sha256": "295512dff5d3b7139f6c3552b542face9d07af36b39938217f55992a94a78b53",
+      "media": [
+        "0a1994d31397e51da825a6e779a2dcc21af2e9acca66779885fdecee279ec5c8.gif",
+        "2e2dbeb846933b22f1f48432504974ff2b14f646a1cfe53b6bc80ad3c45d343f.gif",
+        "77a1a04b29c6a365be2cfc13adce855b4b44498dca030f4f4669187d1abdfa91.gif",
+        "89bdf32db07f9ee2be123091e26aa7eaa4be7222dfc31eec93b6cbdd4dd2e9e1.gif",
+        "b02fec1b997aa67213c6cd66b5d63a172dad2174bdac01c22a316c34277b04e2.gif",
+        "b0e48e7d7652f7ad8f34eaa74ef9497711df0f1c67db2deb273ad008482022d5.gif",
+        "c6ef4cb9981cbbb9626f6ce2bf9e6fb06ac66c2cd3dd2bbb9e982e398dd745c0.gif",
+        "d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif",
+        "f533792b58d240be54f4eebfc8b984b172e5382d48b6d05994d18181fe442c84.gif",
+        "fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "신축이음(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 95,
+      "source_id": 5202,
+      "source_sha256": "2de271d22eb7d1c2aa797353756d32daddb4bcbea5b607ab8dc55f2ddf779623",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2010:2023-09-12",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

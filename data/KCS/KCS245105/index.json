@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 51 05",
+  "latest_key": "2023-09-12-5209",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2d2c0afd0cc9319ae32b004874935600c268f7cef7d25a8d48b3ef8cb70b8f73",
+      "api_updated_at": "2023-09-12T17:56:00",
+      "code": "KCS 24 51 05",
+      "derived_sha256": {
+        "catalogue": "01f90db8dd3289854569dd87f45e4346653eb0df8f7ba77268a3328fe935f586",
+        "keywords": "44c374c75753e17adcfb1189f1625829a4c577e20831f77e99025cddd3f2e4f4",
+        "references": "b35529ebca3ca3dd7a92dc7bcd478d00e8bc0d15d10513dee1e02ffe8402d305"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5209",
+      "latest_markdown_sha256": "be58267bd47e91163dc3026bfebff333faa7b10dff64018c53cc5dc66a4912fd",
+      "markdown_sha256": "be58267bd47e91163dc3026bfebff333faa7b10dff64018c53cc5dc66a4912fd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "얕은기초(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 82,
+      "source_id": 5209,
+      "source_sha256": "f882c441f0e7f0b02f6db60f2edae26111318a1314151ea37da4bcdaee37a973",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2051%2005:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

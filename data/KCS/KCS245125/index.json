@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 51 25",
+  "latest_key": "2023-09-12-5213",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "88db01ce45b2b6d486e4a76a82d5199b929d4b48a27429bf774b955a1d8a2c7c",
+      "api_updated_at": "2023-09-12T17:59:00",
+      "code": "KCS 24 51 25",
+      "derived_sha256": {
+        "catalogue": "746d5107eb87e9e2ee27161fd4c3c0dc43f9adc487822aa643e909a2ae5de012",
+        "keywords": "53baf8378494c8637fdca67047af5b243e467d57d621d1f3971b2cd3979e2a13",
+        "references": "42cc698a0f0b1e6bacc98ef094daf03fbbf3483dc4e3c07c1297de7c6ac92209"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5213",
+      "latest_markdown_sha256": "bb4983f6a142ac9ac4b1771318abdf78f8e12ad8c716f7da24c07883b8863823",
+      "markdown_sha256": "bb4983f6a142ac9ac4b1771318abdf78f8e12ad8c716f7da24c07883b8863823",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "비탈면보호(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 95,
+      "source_id": 5213,
+      "source_sha256": "2f8c03cfd60ffa6ccf33150d66fb212afd7e96bdfc24fe9d5f93dbcf2eb1a58d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2051%2025:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

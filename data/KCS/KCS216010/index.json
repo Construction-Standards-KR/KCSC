@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 60 10",
+  "latest_key": "2025-12-24-5815",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "69efe512a4766484ff4d6b3fb63ac693f2948d8f15a26b5b6265334d4248f429",
+      "api_updated_at": "2026-01-05T10:32:53.975192",
+      "code": "KCS 21 60 10",
+      "derived_sha256": {
+        "catalogue": "8a63d000630a576b05525223af324b48e5fb0933a3e36a6bec979dd00544fa52",
+        "keywords": "aa232cd16640e670e21d9842acd7ab02dccd44f515db7d7a85c870ba26dbff34",
+        "references": "2e0643db3d81164fa576d8a289c30bf2e423658c0e37bd83f8b099d872464579"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5815",
+      "latest_markdown_sha256": "74e4227dfd3906dbdd9d6c8b10da3ea5cfd6a5060f72d9868fb197775d2d5ae0",
+      "markdown_sha256": "74e4227dfd3906dbdd9d6c8b10da3ea5cfd6a5060f72d9868fb197775d2d5ae0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "비계",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 139,
+      "source_id": 5815,
+      "source_sha256": "04226b437aaa89c155d49bd364c1fa9ffde637c661a2e04275a13a20bca5a70d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2060%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

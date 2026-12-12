@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 50 20",
+  "latest_key": "2022-02-23-4968",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6d577c69e2ed70f45f6560704a56baf215fe90570e842dd9796c3036a53abda5",
+      "api_updated_at": "2022-05-11T17:45:00",
+      "code": "KCS 21 50 20",
+      "derived_sha256": {
+        "catalogue": "4ac010c0681a5fa85bde2f3b0f57b5074e31ea0cc062b2c12f78504e0ee85161",
+        "keywords": "943ad30b08ba3b4b3091eff92323e79a69ecdc8acd4db3a55ef7c2d224937f52",
+        "references": "a55d2d7f9f41b5304d37762047c5e700787bcfbc071ab56ec8b3fce0ff749676"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4968",
+      "latest_markdown_sha256": "e079084a572ce73bf3b523ac8b953d594dcec585bd9b4024cf67492f4348d845",
+      "markdown_sha256": "e079084a572ce73bf3b523ac8b953d594dcec585bd9b4024cf67492f4348d845",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기타 콘크리트용 거푸집 및 동바리",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 112,
+      "source_id": 4968,
+      "source_sha256": "25ed0f808a189d8045ddcd293e504406dfb18a3cd16534b40196a508e75fdd56",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2050%2020:2022-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

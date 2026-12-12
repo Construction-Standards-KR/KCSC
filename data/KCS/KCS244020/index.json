@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 40 20",
+  "latest_key": "2023-09-12-5189",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ac066d229f2d759d8182c3f4aecddbc9c26d18ff94bb1458afb22b5b257dac79",
+      "api_updated_at": "2023-09-12T17:33:00",
+      "code": "KCS 24 40 20",
+      "derived_sha256": {
+        "catalogue": "2342bf8fcd67d1c20f2528014d3d91fe7c6689ca28412bfc2e46aa6decc5c9a2",
+        "keywords": "dfdd4d5aeeecb70e6491b66f545b9f9a7d2bd52c6774df254f124f04f1b8a9ec",
+        "references": "496acae2b280b29146a2b237244b9402b1a1201d1663dcc89ac85d901c7d3b55"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5189",
+      "latest_markdown_sha256": "6162b295e8b4793b9cb3b64bf93037a4e6dc933eff5f5e697555e2176109c2a6",
+      "markdown_sha256": "6162b295e8b4793b9cb3b64bf93037a4e6dc933eff5f5e697555e2176109c2a6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교면방수",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 101,
+      "source_id": 5189,
+      "source_sha256": "9710e2a8b05768adffb189b00f06110562a749ac457d04d711849a0eadc656a4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2020:2023-09-12",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

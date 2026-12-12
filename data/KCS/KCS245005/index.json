@@ -1,0 +1,38 @@
+{
+  "code": "KCS 24 50 05",
+  "latest_key": "2024-01-23-5278",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "32fe0e11f658e5601bb67eed1d37bb63222a6d3e4a498d1835a6da89423ccb86",
+      "api_updated_at": "2024-01-23T09:47:00",
+      "code": "KCS 24 50 05",
+      "derived_sha256": {
+        "catalogue": "8e687dc08ce3e7dc4b26a7aba535cb598c4ad9be6961499525848f6e39096e86",
+        "keywords": "f6cadf5e105eb991300d31a4ec5dec61a9a630b493874d08ca7ebe002eaaba26",
+        "references": "c4322fc283b39185da4922aa3b9be8c46323947d7bdacbfcaf1fb1e675074bef"
+      },
+      "effective_date": "2024-01-23",
+      "key": "2024-01-23-5278",
+      "latest_markdown_sha256": "ff9b7da8c475460c4950d698fd850f9bc1263030adf0f0b49112672dd5e180ca",
+      "markdown_sha256": "b650263516b16289b8b734d8685757b40d307bcf9ace7dd857b8ed9cca18c0bb",
+      "media": [
+        "116664be2e60e6fcc3c3f1fc425e8d9a54e0bb2e57f57c99f76ddbed7338ed26.gif",
+        "317a9e259cecb39a8b2c78d6ff1300a1b5378880ca8671dc2b869dff6c814c3b.gif",
+        "448bd14c0922e78259ccc8f4c2850b22c42dd38626410da7bd42f5dcee9773a4.gif",
+        "606f6c439a9e8bc2f7bd57c48158076f77494b969c73414a7c680842bedc13e7.gif",
+        "97d57dce6e1a145916a29d86cfcd89726e3dfd7963ebf92dc097ba419d6d4452.gif",
+        "d99dafbdd782d3013523cb00cd50beec75779fe6b8abd8a6db529c7fc985248a.gif"
+      ],
+      "media_occurrences": 9,
+      "name": "GFRP 보강근용 콘크리트교 공사",
+      "revision_date": "2024-01-23",
+      "ruleunit_count": 45,
+      "source_id": 5278,
+      "source_sha256": "c70236152e8f96faeb9c35a1356073f33c1c9b0e16ec1baf98fe4a7f87446af9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2050%2005:2024-01-23",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

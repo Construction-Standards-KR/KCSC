@@ -1,0 +1,44 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 21 10 00(1.6.2)"
+      ],
+      "source_code": "KCS214505_02_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS211000",
+        "code": "KCS211000_010602",
+        "id": "KCS211000_010602",
+        "kind": "section",
+        "revision": "2022-02-23-4958"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 21 10 00(1.6.2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS214505_02_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS211000",
+          "code": "KCS211000_010602",
+          "id": "KCS211000_010602",
+          "kind": "section",
+          "revision": "2022-02-23-4958"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS214505",
+    "key": "2024-09-27-5461",
+    "revision_date": "2024-09-27",
+    "source_id": 5461
+  },
+  "schema": 1,
+  "unresolved": []
+}

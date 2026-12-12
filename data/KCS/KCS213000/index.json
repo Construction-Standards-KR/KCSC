@@ -1,0 +1,38 @@
+{
+  "code": "KCS 21 30 00",
+  "latest_key": "2024-09-27-5460",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2de4621c7596b5eeb5c4c49f5de7064236f148a846c4e70418f9f3eebb233a45",
+      "api_updated_at": "2024-09-30T08:42:00",
+      "code": "KCS 21 30 00",
+      "derived_sha256": {
+        "catalogue": "1f9361411b045834fd5101cd034072bc2504e6c40230a6895f310001207e6232",
+        "keywords": "041e24877a1ed2ec6b689a3e0733d621011a81a9f0d3a75a3bbd383b679be588",
+        "references": "c073b6084abe2fbf875bedfd5a3218b01e0aded6e9dfe2b4ef4d2ab2ef95ad86"
+      },
+      "effective_date": "2024-09-27",
+      "key": "2024-09-27-5460",
+      "latest_markdown_sha256": "fde3794b7297f3c5dd73c3abcb84da2db00c0c3a5aceb51cdbbfc7880a226a0b",
+      "markdown_sha256": "610b7560f22f440e9308c0827ff496ac3a1c64d1695dee139f92f3c8bd71aa1e",
+      "media": [
+        "556cf3bec98378a07172d2a532a4909cdbb8e8b23f7bb07b117e5842afb58279.gif",
+        "5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif",
+        "7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif",
+        "92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif",
+        "b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif",
+        "d7ad098f84ca5c852114f18786ea374e939e4b61985bb0c35559a6fde27e2003.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "가설흙막이 공사",
+      "revision_date": "2024-09-27",
+      "ruleunit_count": 431,
+      "source_id": 5460,
+      "source_sha256": "e66eaa146f8e5aea48553b648039286378ae10126a6c60bde12a5410afad7c4d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2030%2000:2024-09-27",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

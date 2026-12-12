@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 40 30",
+  "latest_key": "2023-09-12-5191",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6471fa545694c5f44020b71cf60ac3fed55ece1fe1500ae8e2aa771a4cea510e",
+      "api_updated_at": "2023-09-12T17:34:00",
+      "code": "KCS 24 40 30",
+      "derived_sha256": {
+        "catalogue": "d0f1dfd79969923757a31c2bfa5e1141e757689d6824b87bc5cf3bb9170fc110",
+        "keywords": "5726bea2f724d0b3516bc35c1cc251aae330fd14f81af79b852587581d71e4d8",
+        "references": "75ad5a099732da01fa05a1a25aa8633b7eddd4b486927a6fd85cd774213eb24c"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5191",
+      "latest_markdown_sha256": "dfb4019f0e7e54fadc42f121e7c99dc8552a9c7e7ed25b3eaa7dee5d89b43be2",
+      "markdown_sha256": "dfb4019f0e7e54fadc42f121e7c99dc8552a9c7e7ed25b3eaa7dee5d89b43be2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량점검시설",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 31,
+      "source_id": 5191,
+      "source_sha256": "c32300834c3233cc1f7dcab6753d1036e6492cd9172dce1ff325019226065caa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2030:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

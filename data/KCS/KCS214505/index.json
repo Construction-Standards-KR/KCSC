@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 45 05",
+  "latest_key": "2024-09-27-5461",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6f6546b9ffee6647786482096d2b58a6c5253c04999ce9b2726893ceb0506dda",
+      "api_updated_at": "2024-09-30T08:42:00",
+      "code": "KCS 21 45 05",
+      "derived_sha256": {
+        "catalogue": "64e425a6fa12f38f7f6f06a1775821a60024b74fb9f2790083857d80cc345dc6",
+        "keywords": "99d7f31ff6bbe8613932c7e907e5681434eff65abd1dfb4a6499cf73a8c4c668",
+        "references": "87d4ac369813f3677caea81f580e241deadb4d63f6174155e607ab19abab958b"
+      },
+      "effective_date": "2024-09-27",
+      "key": "2024-09-27-5461",
+      "latest_markdown_sha256": "1e254f9ccae17da2f4ebee8073716db456e70f38b5d7b46582545190643a8b9b",
+      "markdown_sha256": "1e254f9ccae17da2f4ebee8073716db456e70f38b5d7b46582545190643a8b9b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가설교량",
+      "revision_date": "2024-09-27",
+      "ruleunit_count": 52,
+      "source_id": 5461,
+      "source_sha256": "88a278adcec42a9657182681b1c7bef84e3b994a4560d28b7de2e5c33b549317",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2045%2005:2024-09-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 50 10",
+  "latest_key": "2025-12-24-5813",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "aa46f76dad702659cf9ea61290878e7a92a41f4358aad257b40d1913b57fe481",
+      "api_updated_at": "2026-01-05T09:27:26.35993",
+      "code": "KCS 21 50 10",
+      "derived_sha256": {
+        "catalogue": "13f12ec83980bab6eea990a8ae538bd909583f553f47a50adb3c1fc6f5b3acb5",
+        "keywords": "bc626398e806121d8d341d05ef444e3b9df6dd73f58ad8a4ac3d25c472ca8e4e",
+        "references": "b6e13cba4e254f9609b4bf5f8616b4d4b838c876c15522bd3af143d55cf98c7c"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5813",
+      "latest_markdown_sha256": "ee1d4dd2d48e9de953fed78a99ef2403ae1e1aa3683c8198bbb9c82011bffd63",
+      "markdown_sha256": "ee1d4dd2d48e9de953fed78a99ef2403ae1e1aa3683c8198bbb9c82011bffd63",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "작업발판 일체형·특수  거푸집 및 동바리",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 96,
+      "source_id": 5813,
+      "source_sha256": "91132e8e3b0528bff26a220f206bae8b75755625b50ef82b0cf9e99124e16e74",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2050%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

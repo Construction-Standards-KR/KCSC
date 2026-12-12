@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 41 40",
+  "latest_key": "2023-09-12-5208",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "66f759fe1fbebc53a751ccfa097335e8779dc2f2548f5498da2676d292d04f4d",
+      "api_updated_at": "2023-09-12T17:56:00",
+      "code": "KCS 24 41 40",
+      "derived_sha256": {
+        "catalogue": "b5eedfd8c12ac2e5207548dd3f2e6df5135bf50461de8e64cd432220a59e3530",
+        "keywords": "54c47dd69ef3932afc18aad69d3b74f0f7873cd5e21220591ac162ea56f4f4e3",
+        "references": "5cd9631ee3c166873a852a49cba58a59081877da80e761c660d7316f6e1f7511"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5208",
+      "latest_markdown_sha256": "3488711dd872221352beda1659b893684b9445e2dbcee71eb89b8390636674ae",
+      "markdown_sha256": "3488711dd872221352beda1659b893684b9445e2dbcee71eb89b8390636674ae",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "매설앵커(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 23,
+      "source_id": 5208,
+      "source_sha256": "dc943c9835f8e4916b82d2ed8f99971fbcaa6f6787dfdeadb0cd7dbba055b2db",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2040:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

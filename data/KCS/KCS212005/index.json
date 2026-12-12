@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 20 05",
+  "latest_key": "2022-02-23-4961",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "21783b5495d6f21a1c4303a56b792120e5deedce0eebe7bcc26cf46b02eb0b07",
+      "api_updated_at": "2022-05-11T17:13:00",
+      "code": "KCS 21 20 05",
+      "derived_sha256": {
+        "catalogue": "b12e7fd22434fecb8e98afb34dd0aa684703fc00ff1d2ef74ec2cbfdd5e068f0",
+        "keywords": "39859c0161e68586a829d8804757bf893e025c05cfe7390fd8cf58c734f45825",
+        "references": "91b0e97a232c28025fe20d73b389d18c37fa56222505a5383e08a2f6c988bb95"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4961",
+      "latest_markdown_sha256": "293a67d38f40fdf49f2bd62260f1dec71df506254eaf1dba35baa8511d351493",
+      "markdown_sha256": "293a67d38f40fdf49f2bd62260f1dec71df506254eaf1dba35baa8511d351493",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "현장가설공급설비 및 가설시설물",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 194,
+      "source_id": 4961,
+      "source_sha256": "125d53b932d69b3de17ec2df455c59dae1dcf2d1d3037dd233fb2afbbab8a614",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2020%2005:2022-02-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

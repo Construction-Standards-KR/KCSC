@@ -1,0 +1,37 @@
+{
+  "code": "KCS 24 61 10",
+  "latest_key": "2023-09-12-5215",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "138856042995ea757757359dd33bdfa930ae91bfd635ed5c81927557a071ec7b",
+      "api_updated_at": "2023-09-12T18:00:00",
+      "code": "KCS 24 61 10",
+      "derived_sha256": {
+        "catalogue": "fb2a9c44f1f1408a8614e09100b29c00750265e39f51f9c9b29efba0c3ea3d50",
+        "keywords": "e02aa1d7180a2411bcff34547f3cd392e34facba85fc39fc54b2e5538a6ff15a",
+        "references": "994bd390a86b2026b8001f80c6795f363d7841049cd2432ac7323eadf2b50154"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5215",
+      "latest_markdown_sha256": "e624d3c5919a1ee402211c59618598d809e6b12d85160d424205703e80b2ab7d",
+      "markdown_sha256": "2f1b3b309ff5bb05fd859e1bc96fd5a58ff07296b29b673d4ae468795d5e956e",
+      "media": [
+        "1d6946e7ef11fcd66a5bf5c6c9d52e217fed917c07a155f947f86b9f7d61f7fd.gif",
+        "5aee7d07a1d318c25948eba699e5b0bbf79a0fb586722eeb388cdb24e692fb2b.gif",
+        "b1e0ae6a8edc9a4ba7ad810814a100881ce76ee78d1dce0af908ce32bb8984f4.gif",
+        "ca43e93c404e33ea2fae585bc22cde1d82f2ca1a070a007afc9e8415a6f07523.gif",
+        "d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "시멘트콘크리트 교면포장(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 44,
+      "source_id": 5215,
+      "source_sha256": "c6f96a834505d11f101bbb3d5c4fa220b024c6c0ad46b450984ca7f0a600f4c3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2061%2010:2023-09-12",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

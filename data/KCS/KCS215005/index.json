@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 50 05",
+  "latest_key": "2023-01-31-5138",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "612b4a0c157c36034bce018f7c76dc6097d67294bf2a8b452e723d105f227709",
+      "api_updated_at": "2023-02-01T15:02:00",
+      "code": "KCS 21 50 05",
+      "derived_sha256": {
+        "catalogue": "0ed3880bf54a2d731b2aa66624fb2e00b07b0b640b3bf5cbdf965d1c8d46e96e",
+        "keywords": "a8d698ae988a27c8e07f2f001fb3a4704870145781ef69b13a69cda0d46f893d",
+        "references": "5d4b0cfa508a85db7ba86ccc9068e2fb5d5f938f83ea75405e1c49e00abdf50e"
+      },
+      "effective_date": "2023-01-31",
+      "key": "2023-01-31-5138",
+      "latest_markdown_sha256": "a695b8b60676b3edad7c9609312026d09ae99d9ea88ce69fbdceee65d83f9a16",
+      "markdown_sha256": "a695b8b60676b3edad7c9609312026d09ae99d9ea88ce69fbdceee65d83f9a16",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "거푸집 및 동바리공사 일반사항",
+      "revision_date": "2023-01-31",
+      "ruleunit_count": 252,
+      "source_id": 5138,
+      "source_sha256": "6858596a39ab9aee3a07e4ea7c422fa08d037cc48fffb56ce21ccc92c8c1638f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2050%2005:2023-01-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

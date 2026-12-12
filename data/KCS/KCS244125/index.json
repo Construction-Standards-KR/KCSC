@@ -1,0 +1,35 @@
+{
+  "code": "KCS 24 41 25",
+  "latest_key": "2023-09-12-5205",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "93916771f3034892b81feb31f531b5c7dd23fd09d94e3cd94baa05803185d082",
+      "api_updated_at": "2023-09-12T17:55:00",
+      "code": "KCS 24 41 25",
+      "derived_sha256": {
+        "catalogue": "a4cefc4a868a44890b4b3547d24a3248b8da180598c2338df07939f99f29f00c",
+        "keywords": "4939e74775c0119c7e9b78c4da319a9260b2c3619d3997592f3fd37a487e4e44",
+        "references": "4aa6d958a2deefab8276c0860c8bde591a5dd2de607e89f9905fd2dc768d1a0e"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5205",
+      "latest_markdown_sha256": "09520b984a34ae41c2fd009e177caf21b4188feb4e5f46d499a91ef6b839273f",
+      "markdown_sha256": "8400692dc83d599094b0f714adea58b71c37ab4ae97965e112ec5dddd30458ad",
+      "media": [
+        "60acfb791eccebc0a80ebb49279464b2b66f277acb43a8cbd0ba178091e72988.png",
+        "70e25d19cde9e616dba3f5b56ddec9d238f37ac1ae3a5f5528864021836ed590.png",
+        "7b6a1f6744c1f890256ed7e51f32ca901693995d568adf26e705d267e2d6814b.png"
+      ],
+      "media_occurrences": 3,
+      "name": "교면배수(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 41,
+      "source_id": 5205,
+      "source_sha256": "9b15a6049866b2fa0e17aec0c56ebadaaa2bd629386c0a8803e7cc65aa8cb54a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2025:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 20 10",
+  "latest_key": "2022-02-23-4962",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2b3c940f5008bf3cc9f95046b17cc11794bdfacd8d445c0ed929895289c8e090",
+      "api_updated_at": "2022-05-11T17:18:00",
+      "code": "KCS 21 20 10",
+      "derived_sha256": {
+        "catalogue": "601c4e3408d9fcbe0f095448788645fbfe1dc0335f9757f0e0883d5f908cd328",
+        "keywords": "d4f45ea86389b50e2b94a67a23600ec9e70c06a4f6d2529941d3115a3c8105a8",
+        "references": "6e002e121663a1a3ee22f922495f447cf21c4eb72b9dad34bf4b2899fed328c9"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4962",
+      "latest_markdown_sha256": "7633bdb5c8beff6af9a0f6f4a1aa58db7e2f75ae62156eb0e421a608285adb72",
+      "markdown_sha256": "7633bdb5c8beff6af9a0f6f4a1aa58db7e2f75ae62156eb0e421a608285adb72",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건설지원장비",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 356,
+      "source_id": 4962,
+      "source_sha256": "6a9f021b9dd9920bc9886e9245f886db31faf2e27177ea816a762479fc4f7b69",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2020%2010:2022-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

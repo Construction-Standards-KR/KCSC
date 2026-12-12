@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 40 25",
+  "latest_key": "2023-09-12-5190",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5fbc9b34c18a4aefab130584435225e0ea65afa1b4ecf774b867465c63d953e1",
+      "api_updated_at": "2023-09-12T17:34:00",
+      "code": "KCS 24 40 25",
+      "derived_sha256": {
+        "catalogue": "0f3bfee1032bbe2a2253337849603c46559f0b6b04045edc7e539672dfe4b5b7",
+        "keywords": "6d1ef2a451d3e2d67158461af9a8cd29c68d897669c0a745d90debbf531fc943",
+        "references": "0d6573be438f4c01cf665ae684937fe848b6bb293b01c6500e4cc7168ce5d533"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5190",
+      "latest_markdown_sha256": "2205f86e88775079931c8de0a8a1296dc477eb20982bfd9fcac67577fde1c9c2",
+      "markdown_sha256": "2205f86e88775079931c8de0a8a1296dc477eb20982bfd9fcac67577fde1c9c2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량배수시설",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 30,
+      "source_id": 5190,
+      "source_sha256": "74990997e8b29f2bad9a3a41f0b1a1e6d2ea57344540607846c7207b0a7e7bae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2025:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

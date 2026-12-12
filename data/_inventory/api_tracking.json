@@ -4199,6 +4199,1581 @@
       ],
       "status": "archived"
     },
+    "KCS212005": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4961
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3200
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 142
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-11T17:13:00",
+        "api_version": "2022",
+        "code": "KCS 21 20 05",
+        "name": "현장가설공급설비 및 가설시설물",
+        "source_id": 4961
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3200
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 142
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS212010": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4962
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3201
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2725
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 247
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-11T17:18:00",
+        "api_version": "2022",
+        "code": "KCS 21 20 10",
+        "name": "건설지원장비",
+        "source_id": 4962
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3201
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2725
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 247
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS212015": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2726
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 248
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 21 20 15",
+        "name": "환경관리시설",
+        "source_id": 2726
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 248
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS213000": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5460
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4959
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3414
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2727
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 249
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:42:00",
+        "api_version": "2024",
+        "code": "KCS 21 30 00",
+        "name": "가설흙막이 공사",
+        "source_id": 5460
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4959
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3414
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2727
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 249
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS214000": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4960
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3202
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 143
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-11T16:44:00",
+        "api_version": "2022",
+        "code": "KCS 21 40 00",
+        "name": "가설막이, 축도, 가도, 우회도로",
+        "source_id": 4960
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3202
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 143
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS214505": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5461
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4963
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2414
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 250
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:42:00",
+        "api_version": "2024",
+        "code": "KCS 21 45 05",
+        "name": "가설교량",
+        "source_id": 5461
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4963
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2414
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 250
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS214510": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5462
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4964
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2415
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 251
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:43:00",
+        "api_version": "2024",
+        "code": "KCS 21 45 10",
+        "name": "노면 복공",
+        "source_id": 5462
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4964
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2415
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 251
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS215005": {
+      "history": [
+        {
+          "revision_date": "2023-01-31",
+          "source_id": 5138
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4965
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2416
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 252
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-02-01T15:02:00",
+        "api_version": "2023",
+        "code": "KCS 21 50 05",
+        "name": "거푸집 및 동바리공사 일반사항",
+        "source_id": 5138
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4965
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2416
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 252
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS215010": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5813
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4966
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 144
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T09:27:26.35993",
+        "api_version": "2025",
+        "code": "KCS 21 50 10",
+        "name": "작업발판 일체형·특수  거푸집 및 동바리",
+        "source_id": 5813
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4966
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 144
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS215015": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4967
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 145
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-11T17:45:00",
+        "api_version": "2022",
+        "code": "KCS 21 50 15",
+        "name": "노출 콘크리트용 거푸집 및 동바리",
+        "source_id": 4967
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 145
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS215020": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4968
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 146
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-11T17:45:00",
+        "api_version": "2022",
+        "code": "KCS 21 50 20",
+        "name": "기타 콘크리트용 거푸집 및 동바리",
+        "source_id": 4968
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 146
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS216005": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5814
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4969
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3203
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2728
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 253
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T09:29:43.527513",
+        "api_version": "2025",
+        "code": "KCS 21 60 05",
+        "name": "비계공사 일반사항",
+        "source_id": 5814
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4969
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3203
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2728
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 253
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS216010": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5815
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4970
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3415
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3204
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2729
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 254
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T10:32:53.975192",
+        "api_version": "2025",
+        "code": "KCS 21 60 10",
+        "name": "비계",
+        "source_id": 5815
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4970
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3415
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3204
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2729
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 254
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS216015": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5816
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4971
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3205
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 194
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T10:34:04.004528",
+        "api_version": "2025",
+        "code": "KCS 21 60 15",
+        "name": "작업발판 및 통로",
+        "source_id": 5816
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4971
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3205
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 194
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS217005": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5817
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4972
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3206
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 147
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T10:34:54.805533",
+        "api_version": "2025",
+        "code": "KCS 21 70 05",
+        "name": "안전시설공사 일반사항",
+        "source_id": 5817
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4972
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3206
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 147
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS217010": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5818
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4973
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3207
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 148
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T10:35:49.633403",
+        "api_version": "2025",
+        "code": "KCS 21 70 10",
+        "name": "추락재해 방지시설",
+        "source_id": 5818
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4973
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3207
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 148
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS217015": {
+      "history": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4974
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3208
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 149
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-05-12T08:47:00",
+        "api_version": "2022",
+        "code": "KCS 21 70 15",
+        "name": "낙하물재해 방지시설",
+        "source_id": 4974
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3208
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 149
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS240000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2025-12-30T17:31:54.698732",
+        "api_version": "2025",
+        "code": "KCS 24 00 00",
+        "name": "교량공사",
+        "source_id": 5811
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS241000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5180
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2730
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 255
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:18:00",
+        "api_version": "2023",
+        "code": "KCS 24 10 00",
+        "name": "콘크리트교량공사",
+        "source_id": 5180
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2730
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 255
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS241105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5192
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:49:00",
+        "api_version": "2023",
+        "code": "KCS 24 11 05",
+        "name": "콘크리트구조(한계상태설계법)",
+        "source_id": 5192
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS241110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5193
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:49:00",
+        "api_version": "2023",
+        "code": "KCS 24 11 10",
+        "name": "철근(한계상태설계법)",
+        "source_id": 5193
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS241115": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5194
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:50:00",
+        "api_version": "2023",
+        "code": "KCS 24 11 15",
+        "name": "프레스트레싱(한계상태설계법)",
+        "source_id": 5194
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS241120": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5195
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:50:00",
+        "api_version": "2023",
+        "code": "KCS 24 11 20",
+        "name": "프리캐스트 콘크리트암거(한계상태설계법)",
+        "source_id": 5195
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS241125": {
+      "history": [
+        {
+          "revision_date": "2025-08-22",
+          "source_id": 5740
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-08-25T16:38:40.713639",
+        "api_version": "2025",
+        "code": "KCS 24 11 25",
+        "name": "전단면 프리캐스트 바닥판공",
+        "source_id": 5740
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS241130": {
+      "history": [
+        {
+          "revision_date": "2026-09-11",
+          "source_id": 6014
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-09-15T13:36:47.214017",
+        "api_version": "2026",
+        "code": "KCS 24 11 30",
+        "name": "프리스트레스트 콘크리트 거더 공사",
+        "source_id": 6014
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS242005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5181
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 150
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:19:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 05",
+        "name": "ILM 공법",
+        "source_id": 5181
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 150
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS242010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5182
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 151
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:21:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 10",
+        "name": "FCM 공법",
+        "source_id": 5182
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 151
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS242015": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5183
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 152
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:22:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 15",
+        "name": "FSM 공법",
+        "source_id": 5183
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 152
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS242020": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5184
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 153
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:23:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 20",
+        "name": "MSS 공법",
+        "source_id": 5184
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 153
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS242025": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5185
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 154
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:23:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 25",
+        "name": "PSM 공법",
+        "source_id": 5185
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 154
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS242030": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5186
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 155
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:24:00",
+        "api_version": "2023",
+        "code": "KCS 24 20 30",
+        "name": "교량 하부 구조물",
+        "source_id": 5186
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 155
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS243000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5187
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2731
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 256
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:30:00",
+        "api_version": "2023",
+        "code": "KCS 24 30 00",
+        "name": "강교량공사",
+        "source_id": 5187
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2731
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 256
+        }
+      ],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS243105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5196
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:51:00",
+        "api_version": "2023",
+        "code": "KCS 24 31 05",
+        "name": "강구조(한계상태설계법)",
+        "source_id": 5196
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS243110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5197
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:51:00",
+        "api_version": "2023",
+        "code": "KCS 24 31 10",
+        "name": "용접(한계상태설계법)",
+        "source_id": 5197
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS243115": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5198
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:51:00",
+        "api_version": "2023",
+        "code": "KCS 24 31 15",
+        "name": "알루미늄구조(한계상태설계법)",
+        "source_id": 5198
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS243120": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5199
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:52:00",
+        "api_version": "2023",
+        "code": "KCS 24 31 20",
+        "name": "금속암거(한계상태설계법)",
+        "source_id": 5199
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS243125": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5200
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:52:00",
+        "api_version": "2023",
+        "code": "KCS 24 31 25",
+        "name": "도장(한계상태설계법)",
+        "source_id": 5200
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244005": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5140
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2732
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 257
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:32:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 05",
+        "name": "교량받침",
+        "source_id": 5140
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2732
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 257
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244010": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5141
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2733
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 258
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:32:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 10",
+        "name": "신축이음",
+        "source_id": 5141
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2733
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 258
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244015": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5142
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2734
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 259
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:33:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 15",
+        "name": "교량난간",
+        "source_id": 5142
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2734
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 259
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244020": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5189
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 156
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:33:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 20",
+        "name": "교면방수",
+        "source_id": 5189
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 156
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244025": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5190
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2735
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 260
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:34:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 25",
+        "name": "교량배수시설",
+        "source_id": 5190
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2735
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 260
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244030": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5191
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2736
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 261
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:34:00",
+        "api_version": "2023",
+        "code": "KCS 24 40 30",
+        "name": "교량점검시설",
+        "source_id": 5191
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2736
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 261
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS244105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5201
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:53:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 05",
+        "name": "교량받침(한계상태설계법)",
+        "source_id": 5201
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5202
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:53:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 10",
+        "name": "신축이음(한계상태설계법)",
+        "source_id": 5202
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244115": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5203
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:54:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 15",
+        "name": "난간과 방호울타리(한계상태설계법)",
+        "source_id": 5203
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244120": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5204
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:54:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 20",
+        "name": "교면방수(한계상태설계법)",
+        "source_id": 5204
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244125": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5205
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:55:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 25",
+        "name": "교면배수(한계상태설계법)",
+        "source_id": 5205
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244130": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5206
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:55:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 30",
+        "name": "충격분산장치(한계상태설계법)",
+        "source_id": 5206
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244135": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5207
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:55:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 35",
+        "name": "감쇠장치(한계상태설계법)",
+        "source_id": 5207
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS244140": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5208
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:56:00",
+        "api_version": "2023",
+        "code": "KCS 24 41 40",
+        "name": "매설앵커(한계상태설계법)",
+        "source_id": 5208
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245005": {
+      "history": [
+        {
+          "revision_date": "2024-01-23",
+          "source_id": 5278
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-23T09:47:00",
+        "api_version": "2024",
+        "code": "KCS 24 50 05",
+        "name": "GFRP 보강근용 콘크리트교 공사",
+        "source_id": 5278
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5209
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:56:00",
+        "api_version": "2023",
+        "code": "KCS 24 51 05",
+        "name": "얕은기초(한계상태설계법)",
+        "source_id": 5209
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5210
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:57:00",
+        "api_version": "2023",
+        "code": "KCS 24 51 10",
+        "name": "기성말뚝기초(한계상태설계법)",
+        "source_id": 5210
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245115": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5211
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:57:00",
+        "api_version": "2023",
+        "code": "KCS 24 51 15",
+        "name": "현장타설 콘크리트말뚝기초(한계상태설계법)",
+        "source_id": 5211
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245120": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5212
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:59:00",
+        "api_version": "2023",
+        "code": "KCS 24 51 20",
+        "name": "토류구조물(한계상태설계법)",
+        "source_id": 5212
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS245125": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5213
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:59:00",
+        "api_version": "2023",
+        "code": "KCS 24 51 25",
+        "name": "비탈면보호(한계상태설계법)",
+        "source_id": 5213
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS246105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5214
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T18:00:00",
+        "api_version": "2023",
+        "code": "KCS 24 61 05",
+        "name": "아스팔트콘크리트 교면포장(한계상태설계법)",
+        "source_id": 5214
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS246110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5215
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T18:00:00",
+        "api_version": "2023",
+        "code": "KCS 24 61 10",
+        "name": "시멘트콘크리트 교면포장(한계상태설계법)",
+        "source_id": 5215
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS247100": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5218
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-13T15:07:00",
+        "api_version": "2023",
+        "code": "KCS 24 71 00",
+        "name": "케이블공사(한계상태설계법)",
+        "source_id": 5218
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
     "KDS143110": {
       "history": [
         {

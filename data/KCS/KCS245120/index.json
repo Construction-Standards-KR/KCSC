@@ -1,0 +1,33 @@
+{
+  "code": "KCS 24 51 20",
+  "latest_key": "2023-09-12-5212",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5353ade130a8f97e4d1e608c916e49064b24a0093aef9bca13fff8acbb35f68a",
+      "api_updated_at": "2023-09-12T17:59:00",
+      "code": "KCS 24 51 20",
+      "derived_sha256": {
+        "catalogue": "7f65cfb67103411b34b837fa244b365dfb292a20840f148eca21037ea3dac4f2",
+        "keywords": "5fb2f67d6e786219a0d6eefac63f936d8812f4f82a96e3e7b1e0f4b468757d9a",
+        "references": "07cded70b0da26396565e48f85329c0f1b2f66f4ca4049b4cb617a4145706c7c"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5212",
+      "latest_markdown_sha256": "671072defe4b7a6f7ecd464f67f97b68c621274fc72772828c5c6e3f899402cb",
+      "markdown_sha256": "d3b4133b60da7e4293585f8934021d0fb7efcacc013fec94d4d4bdcd34aaa2f4",
+      "media": [
+        "af385d2390d751797200eb484f970389118358eb93886c71c9f802a50274c891.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "토류구조물(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 312,
+      "source_id": 5212,
+      "source_sha256": "f6c27ae416b4ca8fc12de08fc8e0bfe7d543f8f6e21461b8b6787f52bb65c961",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2051%2020:2023-09-12",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

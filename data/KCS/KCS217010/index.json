@@ -1,0 +1,34 @@
+{
+  "code": "KCS 21 70 10",
+  "latest_key": "2025-12-24-5818",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b3a51afaba0726372f39aed8123f11ce4b0b791e9420dc449217c1db0f3a144b",
+      "api_updated_at": "2026-01-05T10:35:49.633403",
+      "code": "KCS 21 70 10",
+      "derived_sha256": {
+        "catalogue": "684e3269504720a033e039f9085cffbbb0294dd6e777eeee50311af1956d81e4",
+        "keywords": "d04766010fbbe7420d890f9798648161ef33edc1afe0e1033db4bdbb1d9794ca",
+        "references": "457273a9770aeb1e36b00094638ed6eaa9302e33f24cff57545fd4e67e6a6a7a"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5818",
+      "latest_markdown_sha256": "589e7f5c20750a922af5fd7e210687d9b9876d21ca7521bbae924dbf4a27b22a",
+      "markdown_sha256": "39052e22c4bd927a6e1c3cda245ffe2b3c8627690bb8b87f4b3df6d4d09009ad",
+      "media": [
+        "be84f0066b8db86207fa26c15394be55a7b817542cefaa407a51593a8d8724c0.gif",
+        "eab5b4fd31581c77247821ef3ced5b64083a1a39200ea005b3e728e5d97d95af.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "추락재해 방지시설",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 93,
+      "source_id": 5818,
+      "source_sha256": "f6ad2e5584ee2f3b4607fe71bc8f5f2f21e0247393bf3a17691140a9120c46fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2070%2010:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,36 @@
+{
+  "code": "KCS 24 11 05",
+  "latest_key": "2023-09-12-5192",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3a5ec13887f9a74b82c0501518ba592ae5ed3c1cc74ebfbff44ec6f039dfe2f5",
+      "api_updated_at": "2023-09-12T17:49:00",
+      "code": "KCS 24 11 05",
+      "derived_sha256": {
+        "catalogue": "ebba4e6f319ed043de407b42a91cc1b3a743d48dd86498ad978b589be0139b46",
+        "keywords": "d994eb63ed91ef174ecab1f96ce62906b52418cfde387ebaa66233dee4d42712",
+        "references": "b6d4fe6037695893b6019c7d01be511b990b0b7f8a9049f9e09dbb23f2a95690"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5192",
+      "latest_markdown_sha256": "253394ad38c111174c985fe137fd9d607e3f0cb5b6170fb6ef9cd519df079267",
+      "markdown_sha256": "78f041661371e3cf83f1c65a342b4608168264f8b14ce970dc569131ba8312b9",
+      "media": [
+        "45d115a79d630ff534e52676ed0c7143e29cabdb1afc3494250d84369ee97951.gif",
+        "5aee7d07a1d318c25948eba699e5b0bbf79a0fb586722eeb388cdb24e692fb2b.gif",
+        "ca43e93c404e33ea2fae585bc22cde1d82f2ca1a070a007afc9e8415a6f07523.gif",
+        "d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "콘크리트구조(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 327,
+      "source_id": 5192,
+      "source_sha256": "fb21f0fd37821259ef7e86084d21cff05b83c0f70f252246490c59ab8d34a0a4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2011%2005:2023-09-12",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

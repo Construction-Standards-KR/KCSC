@@ -1,0 +1,54 @@
+{
+  "code": "KCS 24 41 05",
+  "latest_key": "2023-09-12-5201",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dc119aad09f167f8816fb3ef161baa300a87371f4c34e7f8d9e7c2f8f95e1140",
+      "api_updated_at": "2023-09-12T17:53:00",
+      "code": "KCS 24 41 05",
+      "derived_sha256": {
+        "catalogue": "25f8413f7ce2381b882310c6ec66a0216068614c4088b1aaf7c3368c8d9409ed",
+        "keywords": "34a6574ab14250f877f2c45fccd62873d40536eb8c5cc14533452c5f85ed685c",
+        "references": "97e79f35cf88886fc87bf23527a8c57d5a77549f882ac1de6cbf65aa58ce473b"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5201",
+      "latest_markdown_sha256": "7e0327a61e67c4c7b38c2652ac59f369570eb371eea4842de0d43b0f6769e2a4",
+      "markdown_sha256": "dab471eac15c125744caa9f850625267f7814735506107c6caa9bfec6dfc43c1",
+      "media": [
+        "4a2cdf76fb33f81e17b41de74a82a7a0cd1902512de7614a9ce7914756df74d1.gif",
+        "50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif",
+        "520c9aea667333e7317ed2e43267241ddacadad71ae3a07f5564134d008ca2a6.gif",
+        "54fc03db4acf5a45fdb6048ce33df748ae2c31a9958949ab083513e3badfddf6.gif",
+        "5b237c7dca532ceeab704b9584ad63ade8c8526fa90483569e9506c1469e25e4.gif",
+        "5ddb2399e4977fd2736eaec4d52792ab096a7657f2983338e7652b3c0bb0b0f7.gif",
+        "748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif",
+        "76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif",
+        "86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif",
+        "9350bb7a5c57e5c0a80c21a9538d76e37a122c47d77c92b5567ffa7f6bcbd3b0.gif",
+        "961f120512a450d2b3cc180ba1e800a59a44a33bb1bceb6ad5440422486daf3c.gif",
+        "a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif",
+        "ad840d029708d0c374968782cefaffed49ef6ed123c05ee2f586dfc4b7763010.gif",
+        "d35e30b10037fe16ca6d8ef65752a45ac6bd1fd221537f3bd9220568a3fb1456.gif",
+        "d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif",
+        "d782ec7bf388c68202b0c06a50eabb35cfac69fdce4fd0c7108510d315dd853e.gif",
+        "d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif",
+        "daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif",
+        "dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif",
+        "e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif",
+        "f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif",
+        "fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif"
+      ],
+      "media_occurrences": 32,
+      "name": "교량받침(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 174,
+      "source_id": 5201,
+      "source_sha256": "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e601681b03c1ac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2005:2023-09-12",
+      "table_count": 11
+    }
+  ],
+  "schema": 1
+}

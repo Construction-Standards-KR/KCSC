@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 11 25",
+  "latest_key": "2025-08-22-5740",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bb0a956c7227c1cd8c0fd7b246dcc1bad36c1f2af48135f5f0080dd790d6aa28",
+      "api_updated_at": "2025-08-25T16:38:40.713639",
+      "code": "KCS 24 11 25",
+      "derived_sha256": {
+        "catalogue": "8a8b5acd7645fa8b549687174b068ce522d8d25cd4e048561e288047a86e7baa",
+        "keywords": "65a3b7a179befd42afafcf30fdd7a884bedb45a3e4bd8a9bd9db544ade48352b",
+        "references": "30294e1aff63c0438bd2b07c5990588dc7045b128b6a00b3c9dac0c174221159"
+      },
+      "effective_date": "2025-08-22",
+      "key": "2025-08-22-5740",
+      "latest_markdown_sha256": "df850187326ccb1c03c851e730afa1608e06f981b2b824685a0bd920f7abe946",
+      "markdown_sha256": "df850187326ccb1c03c851e730afa1608e06f981b2b824685a0bd920f7abe946",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전단면 프리캐스트 바닥판공",
+      "revision_date": "2025-08-22",
+      "ruleunit_count": 58,
+      "source_id": 5740,
+      "source_sha256": "d84e82d8c20a2b647a92a58f073661d90caf6dab5fd8e3e0e535455b3237991e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2011%2025:2025-08-22",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

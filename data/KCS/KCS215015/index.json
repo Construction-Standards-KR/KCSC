@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 50 15",
+  "latest_key": "2022-02-23-4967",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e378c1fb20818738d122cf7027a565525468ab9a2f5b90b68f98510280df56b7",
+      "api_updated_at": "2022-05-11T17:45:00",
+      "code": "KCS 21 50 15",
+      "derived_sha256": {
+        "catalogue": "f7c4841e33103e56391edd622f77ba1b5ebf80641aa4cb044e2422043c85ca31",
+        "keywords": "80185786a5cf774968af08ad3073fc9aad3740000aca2128206354d9c6e2f37c",
+        "references": "b02abf82968aeb9da48ab769f16ab58a5e17d6baf4fa50b86da3b7944943dbab"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4967",
+      "latest_markdown_sha256": "0c76d4a0b7f74fb05dce6cc68cce1ce55c89b5237a7d7bc7ea8cdac1bafcf2bb",
+      "markdown_sha256": "0c76d4a0b7f74fb05dce6cc68cce1ce55c89b5237a7d7bc7ea8cdac1bafcf2bb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "노출 콘크리트용 거푸집 및 동바리",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 33,
+      "source_id": 4967,
+      "source_sha256": "608e1b4e29289855246785343bbd77c459e2e618165a8916bdcd18f2791800e6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2050%2015:2022-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

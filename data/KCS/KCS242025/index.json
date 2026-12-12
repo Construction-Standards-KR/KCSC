@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 20 25",
+  "latest_key": "2023-09-12-5185",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9872e051e0fa9c4305f6fa6473834726dc0cd9a66528d77e210bc1d31755ff2b",
+      "api_updated_at": "2023-09-12T17:23:00",
+      "code": "KCS 24 20 25",
+      "derived_sha256": {
+        "catalogue": "bb80b86f8444ddaeb868a2bdc0fc300d1eff6f3d9e9748b96d5e1efe179ab056",
+        "keywords": "705e4b343397f7da8d70c0beb820b602a6c62c0cab4fa1ebe47c468809fa500e",
+        "references": "a73dc82e7e210426733312dc5d610a159bce28ab69e96e805db0262303976f39"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5185",
+      "latest_markdown_sha256": "2d426bda675e9454fbf212c6f8d0d9c525fc42057b811d553bc33d378284fa34",
+      "markdown_sha256": "2d426bda675e9454fbf212c6f8d0d9c525fc42057b811d553bc33d378284fa34",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "PSM 공법",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 56,
+      "source_id": 5185,
+      "source_sha256": "8af3807d5fd7aa94ecf7f5e93637ae2877c2a608bbaeb0d954cbcfa2f63e5c0d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2020%2025:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

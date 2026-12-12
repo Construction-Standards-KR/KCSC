@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 70 05",
+  "latest_key": "2025-12-24-5817",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "522e179ac8d544bff1be131b11c439c489bc158fa95b0653253b8cb546e4cc8b",
+      "api_updated_at": "2026-01-05T10:34:54.805533",
+      "code": "KCS 21 70 05",
+      "derived_sha256": {
+        "catalogue": "8e72ca26e1626e1dfcb8663199bf064354646f200257794bcec3da0636aa1ea7",
+        "keywords": "4a8738b1d587c57282a6b7f20c0ae654bd98594133d86890368dd8d0436565f0",
+        "references": "a377355d67cfad3864dd31873acb9baeb76787ca0389d75a92133fff15582ff9"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5817",
+      "latest_markdown_sha256": "1078a02d7bfbf61e4a3f95f74ab545268acc8868591e5e24ca76213f46134908",
+      "markdown_sha256": "1078a02d7bfbf61e4a3f95f74ab545268acc8868591e5e24ca76213f46134908",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "안전시설공사 일반사항",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 52,
+      "source_id": 5817,
+      "source_sha256": "0f2ade2634bf7bb756d6f775e76c597586cffd664597967c1ef564e8cbff86b1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2070%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

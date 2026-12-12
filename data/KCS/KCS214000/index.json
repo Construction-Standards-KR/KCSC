@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 40 00",
+  "latest_key": "2022-02-23-4960",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f3980c35f3c7a241884dd24413103562b1ea270b3e61f85ba1db877631fe6233",
+      "api_updated_at": "2022-05-11T16:44:00",
+      "code": "KCS 21 40 00",
+      "derived_sha256": {
+        "catalogue": "2631618f2da0ad63875fa37d2bacbd8b10db8b12b806fa8d1ab7608acb646329",
+        "keywords": "d61f51fe90900541dac91389ef4fb40eb6697b3df8a16247ddf65919b3516235",
+        "references": "e9a5fe44a16bec4962e47b13af62bda4e61dbcf7c5e8f3ba25b308f6d08afff5"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4960",
+      "latest_markdown_sha256": "761e57b304948051747b7a83c184f51193576f984804ece0fc30a1bce2053864",
+      "markdown_sha256": "761e57b304948051747b7a83c184f51193576f984804ece0fc30a1bce2053864",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가설막이, 축도, 가도, 우회도로",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 64,
+      "source_id": 4960,
+      "source_sha256": "420d1b0c3c9cc2728e21d90c1416ae8ff777c7ae19b64c69598fb2f549ceeb67",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2040%2000:2022-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 60 05",
+  "latest_key": "2025-12-24-5814",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2b35e95633df22947e23a67667fdf7f453a17e9e148c74a5c40254e5721b967f",
+      "api_updated_at": "2026-01-05T09:29:43.527513",
+      "code": "KCS 21 60 05",
+      "derived_sha256": {
+        "catalogue": "34b08c7bca055e697c0a4345fe48bd0c1ea244c92405f7c705825b5f8e168847",
+        "keywords": "bd42e07118a611849044b8def0ade747f65aef0ca4c172d062413fce67fc214f",
+        "references": "13ad4bed85559881e5673c9afd3a21a4683209d35694c05382aad75719ad6e99"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5814",
+      "latest_markdown_sha256": "5692dbeb9f90687531030fac4ecbd0fcab65b5c03fae8c850a82ae1301c57695",
+      "markdown_sha256": "5692dbeb9f90687531030fac4ecbd0fcab65b5c03fae8c850a82ae1301c57695",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "비계공사 일반사항",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 134,
+      "source_id": 5814,
+      "source_sha256": "123f77773b5d68be08e6ae092599840bc1fc283101f8704b7bb8c169a4881114",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2060%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

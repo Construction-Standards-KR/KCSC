@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 61 05",
+  "latest_key": "2023-09-12-5214",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c80de1d4bf3ca9b30c89dcce36f449fbf240d38f9e284714f1019b67dc3e2ba4",
+      "api_updated_at": "2023-09-12T18:00:00",
+      "code": "KCS 24 61 05",
+      "derived_sha256": {
+        "catalogue": "bfc9f737edef10538d6642b74817d50bbd2fdfecf3492392fb3c97db1faa23eb",
+        "keywords": "97e26fed3520c7f63f90c24fb27e587dbe1c0843f37030912409e236c42a40b5",
+        "references": "a86058bf1349f633dc5ea10aa2314ba2866f742bd3efd78188e77061247ecba6"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5214",
+      "latest_markdown_sha256": "039f049dde3b570359ec0303c7d6378555473ed9a9f24e9ad2bc9be06f367e44",
+      "markdown_sha256": "039f049dde3b570359ec0303c7d6378555473ed9a9f24e9ad2bc9be06f367e44",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "아스팔트콘크리트 교면포장(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 75,
+      "source_id": 5214,
+      "source_sha256": "6d95dfc348767016ccd5f3f8f73a85d25b886982587adb7ecfcd9e9edde4139b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2061%2005:2023-09-12",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

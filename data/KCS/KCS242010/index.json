@@ -1,0 +1,33 @@
+{
+  "code": "KCS 24 20 10",
+  "latest_key": "2023-09-12-5182",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "80dcebb269a16e7b827b530a1aa3c96627f551ac1f7a7ee5841252de98a024c0",
+      "api_updated_at": "2023-09-12T17:21:00",
+      "code": "KCS 24 20 10",
+      "derived_sha256": {
+        "catalogue": "a7b12340fd721f60d20735172c8f22295902335135f1e2437d102c5493bd5c43",
+        "keywords": "db3447a60930e52eb0eeaa41037919315892f5b05c724e21eb235e3c30bd5fb2",
+        "references": "f2d34bf6d86c16bbcd91fe2527f89539be0b6ffb9f613dd4c1cbd1ee4b7e49e3"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5182",
+      "latest_markdown_sha256": "bb6d8367deed9f90405976dfbc01a6ef8c952a4f37af4cbf378671899ab367d7",
+      "markdown_sha256": "15d988b00209fef53b546cd388e2902379ec1065d982b39dca07738710fc6762",
+      "media": [
+        "d16dde49680b84b8392a5c90fb03db94cc82cc1b08a56c80ce0c2cce2a094cb4.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "FCM 공법",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 60,
+      "source_id": 5182,
+      "source_sha256": "a3851e7d491e796839429851ee711a76ce1ec75cd377f3dcf57940f020b9de29",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2020%2010:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

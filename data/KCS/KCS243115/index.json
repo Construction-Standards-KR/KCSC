@@ -1,0 +1,41 @@
+{
+  "code": "KCS 24 31 15",
+  "latest_key": "2023-09-12-5198",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "205337cb76fc96c1d5a446cb72c7d3932c227c5236f6edc067626248213cca11",
+      "api_updated_at": "2023-09-12T17:51:00",
+      "code": "KCS 24 31 15",
+      "derived_sha256": {
+        "catalogue": "8a95732a45315558921338f4e6598b70851c644c8c4d378636dd1c7677d0f5c7",
+        "keywords": "83e4a88b55112eebd27d681e319ac0d84b83a339f710f197337edad60ce296ae",
+        "references": "c686b89877a34e878dc11d9275102b5982eb83f44777b46dbb0bf996891dbc4a"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5198",
+      "latest_markdown_sha256": "fcfc1b205a1c2b048e7c097b31162fa0687ac796d824ecbc985d7c6a5f318a30",
+      "markdown_sha256": "dfa4186f5b8113b5af81eddb7778d5e147c8b63f8ff95935b463995865acccce",
+      "media": [
+        "10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif",
+        "6184ea722bacafc0aee7f0cf227fd37082ebaefa2c7c26da5a6f208e087e0053.gif",
+        "77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif",
+        "87ae5d242f417cf2a489a571aa30734e902404fa8635c2448722114bb2e6fa6d.gif",
+        "a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif",
+        "c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif",
+        "c7f889d2e995a6bdee789b9c29b843d185fbbd39b68e13e44653045df5bc2b03.gif",
+        "d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif",
+        "e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif"
+      ],
+      "media_occurrences": 16,
+      "name": "알루미늄구조(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 191,
+      "source_id": 5198,
+      "source_sha256": "f7279467a94c0ead4bf6e46c9dd24d8fc3993edf7415a4fdc5a41d36fb40e60e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2031%2015:2023-09-12",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

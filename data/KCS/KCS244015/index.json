@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 40 15",
+  "latest_key": "2023-09-01-5142",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "49a48d3dbcaf5160b6b7e407c2d19cda5e4cc51866b388125fb77823bd9b991e",
+      "api_updated_at": "2023-09-12T17:33:00",
+      "code": "KCS 24 40 15",
+      "derived_sha256": {
+        "catalogue": "a0b85bf25c720a57978a790b3d57aee18cae095a35def5c5a71649bf35f8c8d3",
+        "keywords": "e950fa40ee3ff66e7b5b5dc9b3dc01828a87c51074ea1b36f545edcf5bc27010",
+        "references": "dea5e6f39aa54a8ae79fbbb36368b368359d1b4fe2af47997087e2ac145dece8"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5142",
+      "latest_markdown_sha256": "9ba3b621f056ac653fe90a65672062fce11ce5a9e76ccdfd129bf26d540a365b",
+      "markdown_sha256": "9ba3b621f056ac653fe90a65672062fce11ce5a9e76ccdfd129bf26d540a365b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량난간",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 36,
+      "source_id": 5142,
+      "source_sha256": "5eb5f958ec74c6776df3d5317417edec37d59a116f456f274fc0cf3616f6be60",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2015:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

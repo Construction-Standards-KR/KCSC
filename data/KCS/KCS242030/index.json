@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 20 30",
+  "latest_key": "2023-09-12-5186",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3c4b1303bd265866f77984bba9db15350a51aedb517f515755d372f9aa4f1767",
+      "api_updated_at": "2023-09-12T17:24:00",
+      "code": "KCS 24 20 30",
+      "derived_sha256": {
+        "catalogue": "310047ea2c91ae2a5313682ad7b47e8941de0334d7079ee82627ae1487731b96",
+        "keywords": "3351a8b6d1e5f0e7cf9e7c0299bda2bcbb1d31ae33bb3112cb9bec0e06d5ffe6",
+        "references": "acff6888b27bc6305e9ca410adc8a65dfaf95c18cbef068d9dd1897bd1f2ff8e"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5186",
+      "latest_markdown_sha256": "f12e270553bab47b4f3ef1aead9b4f2ffcd8676f197ef42ccd7a1cc495a5af3f",
+      "markdown_sha256": "f12e270553bab47b4f3ef1aead9b4f2ffcd8676f197ef42ccd7a1cc495a5af3f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량 하부 구조물",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 32,
+      "source_id": 5186,
+      "source_sha256": "dad9821310f5ad8e2327023c2a8e12bcca464062ade17907e36d4a128bf956ac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2020%2030:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

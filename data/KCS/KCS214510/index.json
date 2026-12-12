@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 45 10",
+  "latest_key": "2024-09-27-5462",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "64131aa43d11f6578bfce6c7397e5a24fd16a616db464834db3fdcff464f064d",
+      "api_updated_at": "2024-09-30T08:43:00",
+      "code": "KCS 21 45 10",
+      "derived_sha256": {
+        "catalogue": "4cd4bf040efed725eae8033983611e17d83e13e17216ed82cd6a08405c35746e",
+        "keywords": "14bf2f9c0204b6cb293efe9d3e3fffe14d3e73f9adb7568046f450d02bc40012",
+        "references": "f83c632e45e3bd6d011e96c6b53adfbb9a1695adfcbe4087927acdba63ea6cba"
+      },
+      "effective_date": "2024-09-27",
+      "key": "2024-09-27-5462",
+      "latest_markdown_sha256": "2a238c7e9233316ad47e7630e8d19dc8715aaaabedf970d43b516e265dd73f62",
+      "markdown_sha256": "2a238c7e9233316ad47e7630e8d19dc8715aaaabedf970d43b516e265dd73f62",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "노면 복공",
+      "revision_date": "2024-09-27",
+      "ruleunit_count": 74,
+      "source_id": 5462,
+      "source_sha256": "aba19bec6d85d3a3ed1c792ace102d2eb9b27e08ac4b4be40aa9a1f7fee044e5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2045%2010:2024-09-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

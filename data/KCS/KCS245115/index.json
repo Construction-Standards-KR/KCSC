@@ -1,0 +1,33 @@
+{
+  "code": "KCS 24 51 15",
+  "latest_key": "2023-09-12-5211",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "712d994ff4ebdcccbae72792eb1f12c5863d8d197244f7f69a4115b164a75a08",
+      "api_updated_at": "2023-09-12T17:57:00",
+      "code": "KCS 24 51 15",
+      "derived_sha256": {
+        "catalogue": "c302ee8db8d623a576bf25e9fc62dbd03b23aac0a130452eda87c262f23657a3",
+        "keywords": "fcc4535e4a0365c09e97357a4099521b5541252b32537db8bfa8aed13958d293",
+        "references": "54fdfa7bf5fd3af99bebea720bbeb2b340fdef20880e2633797c9f23e6b9e39f"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5211",
+      "latest_markdown_sha256": "007e131ab8b60e1fd80f9b07e0769ee5d7e9dfd70c4b84075a0d4ace6fbdadd7",
+      "markdown_sha256": "1fda4fa535fbfd9838b33d26beb8851c8c299824468e26975c2c3fdd18d1c049",
+      "media": [
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "현장타설 콘크리트말뚝기초(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 129,
+      "source_id": 5211,
+      "source_sha256": "9b7b66d644eb3548a24b8753ce463b7031291a1c957445f5aff9362788c616fa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2051%2015:2023-09-12",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

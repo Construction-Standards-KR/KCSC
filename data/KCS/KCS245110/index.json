@@ -1,0 +1,37 @@
+{
+  "code": "KCS 24 51 10",
+  "latest_key": "2023-09-12-5210",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c2cccb96ca2328d903076d4541edc483d583219e0649422f20942b07264c1728",
+      "api_updated_at": "2023-09-12T17:57:00",
+      "code": "KCS 24 51 10",
+      "derived_sha256": {
+        "catalogue": "cd8766b15b9fdeb4b6d6006d7f39388ecde25b76f5b60d9878df9762e0890dea",
+        "keywords": "2784312d6018665ac3a16fdbd05924c111af6ed77817c84779dae977ccd6052d",
+        "references": "ef7e6a024ecb571e3c938928930ec3ed56839dfa9d64638fee49c49807e486c4"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5210",
+      "latest_markdown_sha256": "bc1636c74b4ceedd1fbc3a24581abfe36508489470d56a3f40f89e2275477273",
+      "markdown_sha256": "ed7e3cc55782f3224531a7fe0ad4826e8865c1cd9d4c8d3dd8d4d4fa6bc8b196",
+      "media": [
+        "77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif",
+        "7b6cd8350da8535907088666691cecd7b71ae6c0738a45ab57b67b13cacf5627.gif",
+        "87818b665361636ee7a7285cdba0e58bf153a15b422c9a0f668bf9218706dc9b.gif",
+        "ea7105bd82df3fd27f502258c6c174e9153a401e66d1422f10be7dab6fa5d619.gif",
+        "ef0397343109471660c8b2f539d096cb3a51f5eda68454ac6428c99759407bc6.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "기성말뚝기초(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 188,
+      "source_id": 5210,
+      "source_sha256": "c0de664b757d22070d2c63b8ba09cb6d3761f79a4047e42fc4b10fd344f61a4b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2051%2010:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

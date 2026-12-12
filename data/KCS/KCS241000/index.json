@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 10 00",
+  "latest_key": "2023-09-12-5180",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cbf5fa8f5518dc6e71a1662a084255127007715d376e3fa447ee68fc484bbe95",
+      "api_updated_at": "2023-09-12T17:18:00",
+      "code": "KCS 24 10 00",
+      "derived_sha256": {
+        "catalogue": "b22cf2601ca399649618239a16c9049517ccdd827d6a6f45d7bdee0049d83755",
+        "keywords": "6a1f3cb35b1c4680a763b01e4e6de1657390695476f5fa84a7670e99d9f0db0a",
+        "references": "b8793987507284b12a0e39a7dbf2b65bedb3c6d043b4902bdaf3cb0e716ad4ea"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5180",
+      "latest_markdown_sha256": "483fae77635aa6622f86d58e800655f0b03f04eb8d2c1cb879c6f22e3664cfe2",
+      "markdown_sha256": "483fae77635aa6622f86d58e800655f0b03f04eb8d2c1cb879c6f22e3664cfe2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트교량공사",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 33,
+      "source_id": 5180,
+      "source_sha256": "336b6828035bee09f61cacbdba92c29793bb7aaaae133f235787f9cb53e215ed",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2010%2000:2023-09-12",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

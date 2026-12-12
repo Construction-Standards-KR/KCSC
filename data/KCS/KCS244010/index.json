@@ -1,0 +1,42 @@
+{
+  "code": "KCS 24 40 10",
+  "latest_key": "2023-09-01-5141",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d50356c01c7967f9b2b6a0606b39c5e8da9b80d629ca68ab618ae1583ae1b58c",
+      "api_updated_at": "2023-09-12T17:32:00",
+      "code": "KCS 24 40 10",
+      "derived_sha256": {
+        "catalogue": "4ce0465d7bdbb4e5aef3fe799f544ef6111c5fa779e90790b85ea7ea9c36b5cb",
+        "keywords": "b45659c1cf1ae8855134b6912732dccc547cd3ade3053601263d28471ad5d0c0",
+        "references": "fd223c1f96b987874dc6752586edc5ab08967b48f84a8fa441dcd948fc42aed4"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5141",
+      "latest_markdown_sha256": "ef95642e1a9004abb31b0c7871de2ef4fa8d721aacf4ce24d923122c4446b425",
+      "markdown_sha256": "0af03a550db91683deab212054a527ecc497c386e1cccc22fa9953499ec85c5a",
+      "media": [
+        "0a1994d31397e51da825a6e779a2dcc21af2e9acca66779885fdecee279ec5c8.gif",
+        "5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif",
+        "57e5809f5552c61278deb5f4f916004110a13957eb66af2221cc18cd71ff52e2.gif",
+        "a0c7362c8c2f0f030408c9d738aea8e6b8d87559116320fb8f8333c53a6dfa6c.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif",
+        "aa6ebb1b5e1477b09ab383647b34459b4c6ea641f4dcd0dead3495628928bf6f.gif",
+        "b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif",
+        "be0887ab22f8b08ff6899bce959b39e0b45b3734f9ccba60497d3444042e7bf6.gif",
+        "c5e43f333f2f73dab5aa13ebb4f2c9a6933c422428468997b6fb7f0905f69dd7.gif",
+        "fb9082ad7f43e77e65c102d80acb9f76bb76bd3b401138becf91fcd9d782f7eb.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "신축이음",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 72,
+      "source_id": 5141,
+      "source_sha256": "d40ddd3630415e317230393a4b7155afe45a654e2bbd462f0c0ce9c7d904dcae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2010:2023-09-01",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

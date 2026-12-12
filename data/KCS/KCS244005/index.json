@@ -1,0 +1,38 @@
+{
+  "code": "KCS 24 40 05",
+  "latest_key": "2023-09-01-5140",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "804c603aceedf3d9b8c4d7ffcdcf9729a04ea5d116f47054ee551401d4b2d531",
+      "api_updated_at": "2023-09-12T17:32:00",
+      "code": "KCS 24 40 05",
+      "derived_sha256": {
+        "catalogue": "4923aa8dbcaeba299afea86684a25a8591af7d1030e0b653249cd5cff372a4c0",
+        "keywords": "6aa974ec1a0621ffcac7963419d6b8b27516d84b1a9cdf0fd146e00b147e8d24",
+        "references": "09487ac5c3e6b1607efe46ffb2f71d2132619866c1b68117dbee3de481fe8902"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5140",
+      "latest_markdown_sha256": "c99036e1ca5202a3d52a3709933c69312d11ba6a159ab1200a26df94bb820c5d",
+      "markdown_sha256": "5ba5524aa316f2f730273f250a27f35b62f10210b293de14c1eb094cf58fc5f8",
+      "media": [
+        "4a2cdf76fb33f81e17b41de74a82a7a0cd1902512de7614a9ce7914756df74d1.gif",
+        "9350bb7a5c57e5c0a80c21a9538d76e37a122c47d77c92b5567ffa7f6bcbd3b0.gif",
+        "961f120512a450d2b3cc180ba1e800a59a44a33bb1bceb6ad5440422486daf3c.gif",
+        "a4004be7dd84825f17e05bad8aa9a25557797aefe23187af564d1b9debb86fb4.gif",
+        "c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif",
+        "f12b0789af1b92761543bf853548523d5dd6f9028bfb9798b99033be6c43e626.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "교량받침",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 162,
+      "source_id": 5140,
+      "source_sha256": "2a8dc06de4486bd52771c29c0154d440acc6dfcff4628a12ed9e231c5b778379",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2005:2023-09-01",
+      "table_count": 11
+    }
+  ],
+  "schema": 1
+}

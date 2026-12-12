@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 41 20",
+  "latest_key": "2023-09-12-5204",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a3383203df0ac603dc8ece9e01f8f80a2754a6a80278406d80ecee1dd1b57844",
+      "api_updated_at": "2023-09-12T17:54:00",
+      "code": "KCS 24 41 20",
+      "derived_sha256": {
+        "catalogue": "49fb88c2b4e31fff6e02d8d2b770e7b8a02a7995c142b215142d406bb729c796",
+        "keywords": "aaa940645492d17449130c3299422fb9960aaaf54cdeef0d966afa4b771dee15",
+        "references": "40b5ae8949fdcc7f27a3f3e9e7ab6f17dfafa7bcf1e02c321f4a7d1c1370c369"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5204",
+      "latest_markdown_sha256": "940965db47fe1be855f4e2a606df380b5dcc6af9bbdc0996cef1465d8876ba08",
+      "markdown_sha256": "940965db47fe1be855f4e2a606df380b5dcc6af9bbdc0996cef1465d8876ba08",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교면방수(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 62,
+      "source_id": 5204,
+      "source_sha256": "2bffde92dd08e457a54f41dd5bb02a78809001bac658a6e8d96870e83f48d1e3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2020:2023-09-12",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

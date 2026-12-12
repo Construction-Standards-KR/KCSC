@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 11 15",
+  "latest_key": "2023-09-12-5194",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f0212688a5276a5a5595e9b0ed8ecd3b1acd3b0aa5ac81e4e2e3b75e5f70663e",
+      "api_updated_at": "2023-09-12T17:50:00",
+      "code": "KCS 24 11 15",
+      "derived_sha256": {
+        "catalogue": "c902eece73a5267cd8ae2dc17f5ff295e9f4b10a40e10437b0b5787771ad78ba",
+        "keywords": "9e2a3c6c8aa0a18c6734b9705027d531fba3454f3b363488522e898f28ddbe86",
+        "references": "c6e6db0c157f65ec2ede67be60024ab24d222c8fd0e982f6cd7a13569097f419"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5194",
+      "latest_markdown_sha256": "d43bcd5bea9faba5bf2de16b9e2f68c924cabbaab285312ff8af9968fcb24ad7",
+      "markdown_sha256": "d43bcd5bea9faba5bf2de16b9e2f68c924cabbaab285312ff8af9968fcb24ad7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "프레스트레싱(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 28,
+      "source_id": 5194,
+      "source_sha256": "7b899f7df239e8005d5ab580ebcbf58cc7f012f9c964d17478bb885b849dd7f1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2011%2015:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

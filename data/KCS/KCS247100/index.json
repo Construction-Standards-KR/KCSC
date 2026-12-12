@@ -1,0 +1,51 @@
+{
+  "code": "KCS 24 71 00",
+  "latest_key": "2023-09-12-5218",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "18707ac307da67bbe5a61c990c791c6ec4b8a1bdb5d26c6ede1170c2547aa266",
+      "api_updated_at": "2023-09-13T15:07:00",
+      "code": "KCS 24 71 00",
+      "derived_sha256": {
+        "catalogue": "51a5875b937908445067d6c35d10e4e9e108e257d5e8ab13397e0a3de7d8114d",
+        "keywords": "4ce54821f4612942432fb06d60216ba03de1208c00fb1b6e9b358bb9de8084c0",
+        "references": "24586f8163506e8ed9f67fe244d69bc76b5ff1babdb34817d3e0c8871985f297"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5218",
+      "latest_markdown_sha256": "da75f4aafb0660aca4021506250e1791cb81ada0cc15a58dd98b88563fd2b496",
+      "markdown_sha256": "bfe1c6918f4bb9f07a929d43b3b087e583a09bc54bde7ae7f04d2966f3a76962",
+      "media": [
+        "0218423207a937edc0c6a6270d8c36b8186580cfd384c7a3783597a902c429d4.gif",
+        "08dd14eda0480186cbc951e5ab725495b53ec2995f440ecbad406d0c5674b875.png",
+        "2b2de14cb13a8e181ee6fae8c63f0065f3dd591f0861c171854ae1e76e8d8896.png",
+        "307e249b832679182392a604480b8aa0516d9b04c3c76f83f8bc684aef5db8b6.png",
+        "40e7bd630f5c855bf8e735a832006824205f9f52e0ef4a302eaa313f97f4b79c.png",
+        "4d58f71ee7aa4ba5a61b78cb61c8c4cc52d62ed989559675e62ffefa9c89c9a3.png",
+        "507b1b962d77c6d91b26ff73aadcc82f3d22406c4d6d3ae67e9e42e4802f8748.png",
+        "5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif",
+        "583e68da4bdcbd6bfab0f58f8fcd0917e13261e7814c5c0fe2ca4f9f725b9c0c.gif",
+        "6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif",
+        "666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif",
+        "83030a7eaf2ac9772ffd1fc4eac167064dfed188c22da51c781b8d9e9193e0d9.gif",
+        "88f31b273cfa85acabe89835ae178fc77b0fb517d5c0f49ac8a42355e3571c6f.png",
+        "ac250aa3f4558f24f645e729eeacc4efb0cb3af82835af8e8b2aaafa36a62620.gif",
+        "b4a6d8c7773b6a3a9fb80264291657ea8c56fbff548562131e78bff4deab8db1.gif",
+        "c27bfca4979dc79994e69a95bbe0dd9777355534542ab951ecf85b121005afc9.gif",
+        "e4e48c266e64505d350da2433345622a26759fbb03ca0d74c633157484e7b696.gif",
+        "ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif",
+        "fe47a833d39a1fe485f4dc3c41d7956fa1f5f459067f951e7aac6f5173582fb8.png"
+      ],
+      "media_occurrences": 22,
+      "name": "케이블공사(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 360,
+      "source_id": 5218,
+      "source_sha256": "3e61965894810d44bd6400a16899fe96f63d83f962aa39c5b7d25070828bda68",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2071%2000:2023-09-12",
+      "table_count": 27
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 41 35",
+  "latest_key": "2023-09-12-5207",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0d976dbde2af66b2e4cf73bf03bcee352f4350756f4a948d08cf44a6fa4fd4dd",
+      "api_updated_at": "2023-09-12T17:55:00",
+      "code": "KCS 24 41 35",
+      "derived_sha256": {
+        "catalogue": "04d7a2d02f6eb81ed6a64b3fee13eb320f21ea72a8926cf48a5b664f4c6db084",
+        "keywords": "9719add41c6d7716f90e2704b80818faeeba9cb56ffebc484e4a0be696ec52e6",
+        "references": "65cf431b9167d3c8bd14f743094da475d12b7004173ac1990fb8770ef5b8b6e6"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5207",
+      "latest_markdown_sha256": "260022490fa0852aeb5087ab4718c7c68b4d6dadac425c8ebacbf4ffe9f909cc",
+      "markdown_sha256": "260022490fa0852aeb5087ab4718c7c68b4d6dadac425c8ebacbf4ffe9f909cc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "감쇠장치(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 66,
+      "source_id": 5207,
+      "source_sha256": "738dddc4264956de35c80d230f464d7d09866c925b67d81d8d06fae4a6dd2e27",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2035:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

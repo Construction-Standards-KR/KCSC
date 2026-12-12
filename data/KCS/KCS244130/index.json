@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 41 30",
+  "latest_key": "2023-09-12-5206",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fc6dc610bc91b0f45f08e0a74a6d7fa7204fac6c7bc34227c2c5407898a4c37f",
+      "api_updated_at": "2023-09-12T17:55:00",
+      "code": "KCS 24 41 30",
+      "derived_sha256": {
+        "catalogue": "64cf27d4dcb604dd61cdb15e64eb799d3107c9ae92c48261f65d9af0d6742855",
+        "keywords": "6abeeb9900712e9c0dc190f57e1b15022f9da628e04725c48af2294b0a9fbe66",
+        "references": "5d527fddec1d3da940e2b229cb519a3391eeedccbf5595c5be927278debef311"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5206",
+      "latest_markdown_sha256": "880279208f7eafb083586f2284b9b170af8cc231b8ebc068bf3e793012bcbb21",
+      "markdown_sha256": "880279208f7eafb083586f2284b9b170af8cc231b8ebc068bf3e793012bcbb21",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "충격분산장치(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 107,
+      "source_id": 5206,
+      "source_sha256": "c9495606c6c4ac8ae80c6d5f38902052a8006cc51b7473a43a2f09191aa2c94c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2030:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

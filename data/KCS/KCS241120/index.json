@@ -1,0 +1,46 @@
+{
+  "code": "KCS 24 11 20",
+  "latest_key": "2023-09-12-5195",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "399f046b3dbb6c997b666f19d2f0e1dade793bb1d4d9998b713bf1c0e7a84938",
+      "api_updated_at": "2023-09-12T17:50:00",
+      "code": "KCS 24 11 20",
+      "derived_sha256": {
+        "catalogue": "708db69923d521326583bd655b592fa5cbbe7dfc8a9b2b5b920936935b9fa1fc",
+        "keywords": "2b8caf6d6ea024a78a6748dcbd204ba8144111e80ec6d941d49e9ba25e9db9bf",
+        "references": "b9a96b4dd8244dd0965c3d7e39e756622ce9dda26885f61c6df654bba5949b19"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5195",
+      "latest_markdown_sha256": "a3a872ee99b1ccf4896afd485589d99a9a853c3d4c6a80f151e724a3c8a2749f",
+      "markdown_sha256": "ab2c8d90d1fb915add08f5391fbd2b1e0c19a1875ad640f17b9dc05f4145bb49",
+      "media": [
+        "0630a85d9575bef2d4005ef4931b9cd0577b1f78b3f54bdd47ce95366a273c36.png",
+        "1085e6c2ac075abc2fc642ab82885590942afea355de14b36c2d27314c23f489.png",
+        "4033f7093559100249ca99aeea032caaaca5bca3258ea30f5f08f32f33d8a7f1.gif",
+        "60529ea2a08796158cbaa6fce2534b832e5cf9b22f7e1975f6b8a574fb196971.png",
+        "7707592e63389c43387bbe9f21ffd27e808fe66d0ec1d732f3537483d20a8c7c.png",
+        "86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif",
+        "884333d12eaaf7070d9d54ae4b6993fb2cc621ffc34c82b3ccf4b0b6732c1d65.png",
+        "8b8267e84605f0a15f812312bc328b370fc49c72a85e6f27e42b99e5fa767cd5.png",
+        "8bb67d7917654b62aff14495c6e8eec85ea7adcc673a58750187b440c30210b1.png",
+        "9b62bfe9b367aa6b90540a15563ffe4c09b337120082272a47963a5993737040.png",
+        "ac0d5b1186c36fd2ae8f2bc481a5c7a2f5ba626cd9b3bbe3fb3d8368732336f5.gif",
+        "af451216642f53fd6befbc36bacef385d5ded5c9600ae576da6e52c7a6bba614.png",
+        "db61a89b8810264c676b99e390dfb0f82f2dee8b5a86691a2da789d408bc0725.png",
+        "ec971e519a0e3c8bad2143468652b529178cf4d22a8c08b96975a9af94d8b68e.png"
+      ],
+      "media_occurrences": 31,
+      "name": "프리캐스트 콘크리트암거(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 84,
+      "source_id": 5195,
+      "source_sha256": "d1cd64a49448598ef26707988d6294fe3e77427dd98bf021a7a0041a6fd3532f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2011%2020:2023-09-12",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

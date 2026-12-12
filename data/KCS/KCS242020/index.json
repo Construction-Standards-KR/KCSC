@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 20 20",
+  "latest_key": "2023-09-12-5184",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "69f07c0ea02d6a66d01bc0739911a122caf0e333b78de90bc5e53920fe736dca",
+      "api_updated_at": "2023-09-12T17:23:00",
+      "code": "KCS 24 20 20",
+      "derived_sha256": {
+        "catalogue": "64665d1a5863eea869fe8b1621abb438ad5cd752e1bc3f4cccf421c1793f8ba4",
+        "keywords": "8b6b4d0ad62aac2587a2bca1296c2d60a4a98751603755974ab1f45ef5b4532c",
+        "references": "8ce85d75f22d3bef22bb61e3b3cefa459bbac05f572c5e2e1d3ab06d674fdf00"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5184",
+      "latest_markdown_sha256": "8e125f5d469fd789682bdd7b2ef2df88c5a46529ce9d57e72848ae8642e91de4",
+      "markdown_sha256": "8e125f5d469fd789682bdd7b2ef2df88c5a46529ce9d57e72848ae8642e91de4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "MSS 공법",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 55,
+      "source_id": 5184,
+      "source_sha256": "08a9bac7df9423ed80a6280694acbca47e3c575df6155a731bb170faf2193f29",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2020%2020:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

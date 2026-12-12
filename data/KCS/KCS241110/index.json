@@ -1,0 +1,34 @@
+{
+  "code": "KCS 24 11 10",
+  "latest_key": "2023-09-12-5193",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "898a20e8e812f9cba86bf4e9998773fc1f310e08db43bc961777b897ab74b05b",
+      "api_updated_at": "2023-09-12T17:49:00",
+      "code": "KCS 24 11 10",
+      "derived_sha256": {
+        "catalogue": "452266694c4b68636b1ce2a2642a295f2093cee3fa4eca7efd54712f8e85d803",
+        "keywords": "1d07f805ae52f7d2ad4f4d3b1c85a3915bbd69a92bdd3440a4eafea7783f4b18",
+        "references": "06d2cb8604ed9fd7852c1ac7271c48cad0356fe8720ae302ba2e6a8b7305d9ae"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5193",
+      "latest_markdown_sha256": "1ffd0dba5140e742b3b215adab48a67c195731d370c3b0619745b392b13c5ed6",
+      "markdown_sha256": "ac2e7368e433fccb770115b511daaf6ca52da431942ce78e5ad5d9255e18c251",
+      "media": [
+        "2a831742d10dc3cf3746a6c0e7ee44560c554ce2e90c82ebacb652e609e8bc11.gif",
+        "f84f45799ea3f6ea6d48585b97c16d13b1558b218991b48b6dfe96880f047630.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "철근(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 14,
+      "source_id": 5193,
+      "source_sha256": "d589af0588259898a7b7bc8559377690f1d0e90fae7c8bf405c32093147ee8f1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2011%2010:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

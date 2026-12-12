@@ -1,0 +1,33 @@
+{
+  "code": "KCS 24 31 25",
+  "latest_key": "2023-09-12-5200",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0aff3f3333f78fe2bb72fcf7154cd238580499bd35a4f7e807b852ebd9990759",
+      "api_updated_at": "2023-09-12T17:52:00",
+      "code": "KCS 24 31 25",
+      "derived_sha256": {
+        "catalogue": "67c044700e84d065ab804db85abcfae93ae9c493fff4c56784641fa8c1acf38f",
+        "keywords": "5186ae5114300cdcddf29497b25532f8eb67ea0c5b93acbd78b99e072344bc1b",
+        "references": "9c8c764ee6977c36f3be7c8946d902cad4480e3054ae7c087bc41b8e76270601"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5200",
+      "latest_markdown_sha256": "a58eae265f6c2877408d1ccfb5b238e6827446f0ec65ba394d8b330e56fe5a37",
+      "markdown_sha256": "a550d3f8734d98d61d59b72d6cb9b0d7bb2aa635efa872750071034d07c8b293",
+      "media": [
+        "63c6e3f91adc7b8722553a0b0806fbc7c6bad033cfd3d60c5242d723636230aa.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "도장(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 289,
+      "source_id": 5200,
+      "source_sha256": "5d75567a2bd616b4451deb44fca4d50d8c5bc7e396f8c93fbfa4a27f07bf5582",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2031%2025:2023-09-12",
+      "table_count": 47
+    }
+  ],
+  "schema": 1
+}

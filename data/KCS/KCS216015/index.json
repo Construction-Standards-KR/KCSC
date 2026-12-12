@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 60 15",
+  "latest_key": "2025-12-24-5816",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fd5b193a1589d033dacad1386909cfc7f079626890691965e7e19f2d05863bb7",
+      "api_updated_at": "2026-01-05T10:34:04.004528",
+      "code": "KCS 21 60 15",
+      "derived_sha256": {
+        "catalogue": "2e48fb2d878de4c23191e30f3f065cff03af855cf4ec338ba1d4fd8f264e6166",
+        "keywords": "f03cf15d2433f302873c1dbc11c625c8d5c24e6d0db4c2a07b741edaaf34d05c",
+        "references": "da1768dd000921326a026a7eb882793378ffc863dd10e76e62ad68f6cc35b3d9"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5816",
+      "latest_markdown_sha256": "5e6484cf16298e2728fd8f6e81c13d3af98be074b688f746831596ddbf70e1a0",
+      "markdown_sha256": "5e6484cf16298e2728fd8f6e81c13d3af98be074b688f746831596ddbf70e1a0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "작업발판 및 통로",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 69,
+      "source_id": 5816,
+      "source_sha256": "bd5a660f7785f9309197bc05f6f8568521c7b04ee27059acb5b00ce7f636b41d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2060%2015:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

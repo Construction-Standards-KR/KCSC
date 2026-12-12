@@ -1,0 +1,31 @@
+{
+  "code": "KCS 21 70 15",
+  "latest_key": "2022-02-23-4974",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "16dbc41f5eedc9b6aaab26dcd45d4e7c9748ee6c56f4d029bba8a92d7747396f",
+      "api_updated_at": "2022-05-12T08:47:00",
+      "code": "KCS 21 70 15",
+      "derived_sha256": {
+        "catalogue": "470bab5d6887136495ccf070045a5e2bf2e3314208c4d4536266065e21572d17",
+        "keywords": "7c552cfb8ad256aa1187f21c47d0c6e4b59305bb7f9b48c252fa4d062bf0ebaa",
+        "references": "106d08c48b145a3ff2f06ba502ec5d7fc418f6f7221055069a6fb8c7cbdcd907"
+      },
+      "effective_date": "2022-02-23",
+      "key": "2022-02-23-4974",
+      "latest_markdown_sha256": "fccc88150283e5c6239e27f04739a0e15f910f63e80f234b3fbb19d62686ab7a",
+      "markdown_sha256": "fccc88150283e5c6239e27f04739a0e15f910f63e80f234b3fbb19d62686ab7a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "낙하물재해 방지시설",
+      "revision_date": "2022-02-23",
+      "ruleunit_count": 51,
+      "source_id": 4974,
+      "source_sha256": "25e7b74531b1ba379694bc594a090f1eb67c698b6a7d7d5756e9059080ed1965",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2021%2070%2015:2022-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
