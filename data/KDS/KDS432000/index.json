@@ -1,0 +1,31 @@
+{
+  "code": "KDS 43 20 00",
+  "latest_key": "2022-10-11-5054",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "00972a018d3908519595a7834ccdf9228187cc3eb8d0b5a9266e61cc6abf995e",
+      "api_updated_at": "2022-10-14T11:20:00",
+      "code": "KDS 43 20 00",
+      "derived_sha256": {
+        "catalogue": "810581ca2dfa7f4d4b0a025fe3c4c67113363d7a0b65945190574444a812710e",
+        "keywords": "d3920ba45e882ecd06d0f12a643e4f0f9784cd74daef02aa83fc1c4b4080a6f3",
+        "references": "df1080b5deb8c630d89fe43b3a2e9bb11f992780f689db409c8323af9941cd1e"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5054",
+      "latest_markdown_sha256": "6599ba46c059285d4e16e1755c73917404ae6387e5c56feced9006980ac72436",
+      "markdown_sha256": "6599ba46c059285d4e16e1755c73917404ae6387e5c56feced9006980ac72436",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "부유식 건축물 기준",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 94,
+      "source_id": 5054,
+      "source_sha256": "cba0f0df80891f1bc5a33830c51ddb462e1929f2b3931edc60d8de32b2f9bb76",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2043%2020%2000:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

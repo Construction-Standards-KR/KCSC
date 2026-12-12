@@ -1,0 +1,34 @@
+{
+  "code": "KDS 44 30 05",
+  "latest_key": "2026-10-02-6121",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c56a71da5ad592eccd18914df1a6751d6fb29d670ca10b49347d217283f3f5cc",
+      "api_updated_at": "2026-10-07T17:48:35.761408",
+      "code": "KDS 44 30 05",
+      "derived_sha256": {
+        "catalogue": "d6c050647cf83f1a4daabae66ea5bfe0aa04648dff49cc3a8d4a29e1ebd6d427",
+        "keywords": "71ba32e24e6c6b18c2c920dedcafcdb5c1f1df467577c905c266ad6a09e57d77",
+        "references": "63a3a16c0be594d3c634062a1ac60d8039f4c2699b87f3c5878ff1e3661f69d0"
+      },
+      "effective_date": "2026-10-02",
+      "key": "2026-10-02-6121",
+      "latest_markdown_sha256": "ec9d5e4acd1fefbd204bfe2bcdbb28142cc059f6ff1f817e609a73f2efad12d7",
+      "markdown_sha256": "3c989bd674ead841242c0c85573de524456b87626a6f7581c737623e40ba9f32",
+      "media": [
+        "4185fb1d65186adf9295d1d43ab54e0ea77f32e4ecd431c45400a25ba6c0820a.png",
+        "92afd24c6a29f3159af992baade41b5681fee8170c8a84fe8ff89bb783b3d126.png"
+      ],
+      "media_occurrences": 2,
+      "name": "도로비탈면 녹화 및 복원",
+      "revision_date": "2026-10-02",
+      "ruleunit_count": 31,
+      "source_id": 6121,
+      "source_sha256": "d1e307671a46060b1a8dacae15d9e25e7514d021ebd9ad39ec4ee4479bd782d8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2030%2005:2026-10-02",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

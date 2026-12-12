@@ -1,0 +1,31 @@
+{
+  "code": "KDS 41 60 10",
+  "latest_key": "2022-10-11-5039",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "213e4620dba618f9c64b2767c1d85ed5e0328227ac382568c24cb2d9d72ee0d6",
+      "api_updated_at": "2022-10-14T10:48:00",
+      "code": "KDS 41 60 10",
+      "derived_sha256": {
+        "catalogue": "ff51b6997db85afbdf22f76d020423a5fa35638eecffa9ba1e2b67961c218c45",
+        "keywords": "7b44b2759abf9fd81066927c5d166133c2a6d37382f711112d6cf143a2df3f67",
+        "references": "7a407b3248757c6a421f1efa21658f3d990c7da50d5232b3167423b5bc12d95b"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5039",
+      "latest_markdown_sha256": "dda80c732484b1f388425318731a8e323b3473d3f310331b160340c8f0d2716c",
+      "markdown_sha256": "dda80c732484b1f388425318731a8e323b3473d3f310331b160340c8f0d2716c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조적식구조 재료의 기준",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 30,
+      "source_id": 5039,
+      "source_sha256": "a13be5981f9502f11128054d5f18077791912813fc67b6f084b3ccec879ca200",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2060%2010:2022-10-11",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

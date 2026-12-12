@@ -1,0 +1,57 @@
+{
+  "code": "KDS 44 50 05",
+  "latest_key": "2023-01-06-5122",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f4f32cd255f112339f5df8d55d4c7b68325d3aeb89e04ba5fb75ea3e0a35b41c",
+      "api_updated_at": "2023-01-13T16:56:00",
+      "code": "KDS 44 50 05",
+      "derived_sha256": {
+        "catalogue": "0d380e5132cf4a6b8432b739e13ba0ffaa682641448405a00cef67615edb290b",
+        "keywords": "1385dc26d57e30cff8b5cfa4c2fffaaa688a14d55af7c29250388b955b1f0046",
+        "references": "95f377b04e680cd07d1ab323c6994380fa4409d1b15a89a2a5f9fca7f1aab953"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5122",
+      "latest_markdown_sha256": "1dbcc9cd78f4c021b0f493eb4f1b75673923d1fb4046f0a253a4360c840de3bc",
+      "markdown_sha256": "8ad84174d8aab02899618f43fd0839dbbfb8412eac80b123154e1451eca0b8ac",
+      "media": [
+        "087ddf0465a14888fd513589d19c6b904ef10a0ea4f98852308d1b588dd9c67a.png",
+        "0c514ef28485d0374e6b9b6f4ecccbb7dfe6685ba76d855a8e788768b0af5305.gif",
+        "0d2d916d769757f4fdeff6da27d295ed3c588e75f27885b9d1435424e9b996cd.png",
+        "131403d990b65f51113fec83192ae743fa5ea7fef10e660d8b0ca708461248ad.png",
+        "1e02506468bcc100eedebfbdfd02801156bfa276b41fb882e23c54bcd7f0fe13.png",
+        "4ae968272579ccece907e1069f91b1ac8c54f22bfb71a40321f79319c838ad43.png",
+        "56109e600b6d3432191481c0ca70065a99360729125b6670b041777ee8ffe87a.gif",
+        "619f76dd8e32a87bf2fe93dbd271d57e8d06f9f554c490fd5d4eef9851f3eda7.png",
+        "675df4aa18e48b28c6f3a544f71bf56936a7eb1d4fe9659a7134eb898cb7ed37.gif",
+        "6a67879827fd8d84c2a594a90bd55cf932e1930f579e9816d43390714a28f354.png",
+        "73b68e58c4715ce8cd1b9b6a5c52089b5dcc6f1c696bef6842ec04a9d0960b60.gif",
+        "743fd4d553f4c01429de15cb5e9792ca38fe53739fde683b0ac07914f3c639f2.gif",
+        "7ac94c8d9011749651611dc3900a9b51975d9812cdd6cc0f7decee453206c60c.gif",
+        "96ff9835683c887b32894c640fb819facdb1c9000a2eff53199f391fc20c506b.gif",
+        "9b5ed827e8d14c8c30a8516f8d20a48f8f55b2bf507b28de2f917b49418a80de.png",
+        "a065b59afc0cd63e044cfe0327aa6aaf15cfd9bc846b621b4afc8d0c90e56b82.png",
+        "a3760b39bf85bf2763735b2e9bed67170297c0aeedf7685c21a4fa83d54fc25b.png",
+        "a93fce5905a172ec96e212edb8a84b3edbcdaab23553ecc73dcfe6652225aef9.gif",
+        "ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif",
+        "d3a1daaf027a8551efe206e162776a0e9d5e4e5d15cbb5707549e6a112be80c5.png",
+        "d4f1b72b641f1aaf62653bf84d32664129c678b50465c7bbe1614562bc914173.png",
+        "e9948a21718bfb31c6249fc5f27a244b35c8975f84bcc7894a8a6ebbfd04a431.gif",
+        "fdd29861c929ba9f33ba0224998faa48fb091084634e2e7e6d70d8db37437e4c.gif",
+        "fe5ed0df62948498ead0ad2124362206e3265cee321202ebce62fc6b31868c1d.gif",
+        "ff2e5276e1f4b3de5db922a0207de0eb8cd8575f40492ef16bf3fe813d50df77.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "아스팔트콘크리트 포장설계",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 27,
+      "source_id": 5122,
+      "source_sha256": "d8593676f1ebe2a5b0a758f306b03c7ee92f53da7c0d64e8380bf3847919e16c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2050%2005:2023-01-06",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

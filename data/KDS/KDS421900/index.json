@@ -1,0 +1,36 @@
+{
+  "code": "KDS 42 19 00",
+  "latest_key": "2022-10-11-5046",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "80d42ddba17a73ea94c228acceca45e1dcd7ecb7657db3853e7a6b9f3387abcc",
+      "api_updated_at": "2022-10-14T11:14:00",
+      "code": "KDS 42 19 00",
+      "derived_sha256": {
+        "catalogue": "ef46a7940d78a769fd880a178754d2b98e88038e063caafcd6a095d7f4edd15c",
+        "keywords": "63a3cd142d5f88a78bfce3bfbbad6de78b149fc5cf320f21775254d8db17937f",
+        "references": "17293234990e8831a2c723764c858ba5271294d0009d0cfe1e883b5237944f33"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5046",
+      "latest_markdown_sha256": "68338979a672cabd9bd905a3e731d58850fd05f0742af05d8829e42d92c6a819",
+      "markdown_sha256": "3ed034170e4ad6a6b49015cd052dcaa29661a39f2ab8fc5cb28c5bca9cef37ec",
+      "media": [
+        "6d78f1c88d653dde1a0e8a88083f5f0a1d298a36c251b4eefb01826c892820d6.png",
+        "6e607c523e4600cca37d58a9b43d43a040d8aabfc8c98cb32c20424bfc5f2515.png",
+        "d2ddcccef4de0931ad503244849e1d4ab40f03dc82f31094a18b9f7b0bede161.png",
+        "ea03488c36151f6d19073cdbc991f5f2a47a815fbd84ba70d4b8ccac058729b0.png"
+      ],
+      "media_occurrences": 4,
+      "name": "소규모건축 기초 및 지하구조",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 33,
+      "source_id": 5046,
+      "source_sha256": "7cd79fa7da6253b397e0dc7892820b136a8ac20f556074da1a0911cbc1ac58fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2042%2019%2000:2022-10-11",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

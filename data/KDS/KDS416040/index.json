@@ -1,0 +1,34 @@
+{
+  "code": "KDS 41 60 40",
+  "latest_key": "2022-10-11-5043",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e76bf71eb703b2e2177efc4386b25875c964f9b806d990879accec3a9422ee34",
+      "api_updated_at": "2022-10-14T10:50:00",
+      "code": "KDS 41 60 40",
+      "derived_sha256": {
+        "catalogue": "8d4b74ab89f2eb7a16e17e5fee3e07b11072f65785cc2b83e0028f34e495365c",
+        "keywords": "17409ca1dd4a67ca834ba61f67159b3d82b3ce500f0c6c27ae7e062be3501cfb",
+        "references": "ae2801c4f0d3f81ac0d903169947232d4bc2d1f989340526256b7e8b6dfffeaf"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5043",
+      "latest_markdown_sha256": "c8e2275fdcdbbec6eb200b2a43049e43862875b15ef2e3465c064c148c08abce",
+      "markdown_sha256": "e5f584a914b1556ca853a87cbfb7123dcb7c1159afd1c94583c4e47a024f7914",
+      "media": [
+        "28d8c1d38f651ef4eb2ce873e43734070f44bdca689e34523e0181951af878aa.gif",
+        "37e1a7a80852c4fa00ecdec2fc54b5bb0599c80a95b0492e7e2357a83894914f.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "조적식구조 경험적 설계법",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 39,
+      "source_id": 5043,
+      "source_sha256": "e7dd0b278754299d8a95f9e37c5fe87ecbf4875b01b68247d9574720cc5c0436",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2060%2040:2022-10-11",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

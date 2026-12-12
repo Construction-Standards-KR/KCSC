@@ -1,0 +1,33 @@
+{
+  "code": "KDS 41 50 70",
+  "latest_key": "2022-10-11-5036",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e008f5bd2a09e5bd0516aeefd29cbfad91015427373685f3326f7f79f7fd8963",
+      "api_updated_at": "2022-10-14T10:18:00",
+      "code": "KDS 41 50 70",
+      "derived_sha256": {
+        "catalogue": "979985ffa8a136ca99dcda3fb6dfa3c17532ebabc6b2fbb066904b0b30e5428c",
+        "keywords": "b2c65c4b21ce4b9f4dbf17bc42a83618d54458f6ff47c9f476b3f38e01d86b66",
+        "references": "ed18cd04d33db7c1a5e677bff1ce444238abd101649c3b03cf09c1dca607adc3"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5036",
+      "latest_markdown_sha256": "975381741aafd63aab70e027f5efa74f84e81f473c6ee29fd90fb779040424dd",
+      "markdown_sha256": "0ea4747fa79bf470e726084ee294e977d1ea22a09d62c8e8906e8171426b12a4",
+      "media": [
+        "72a2ee48ce498d42ff1b8acb59e0ab7d795a418433fe1a548746c6029e49b817.gif"
+      ],
+      "media_occurrences": 10,
+      "name": "목구조 경골목구조",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 39,
+      "source_id": 5036,
+      "source_sha256": "868eb24d218a0d8f4942a13a32e06545878795fad4a211d0fb1a190f427d0618",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2050%2070:2022-10-11",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

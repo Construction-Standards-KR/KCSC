@@ -1,0 +1,37 @@
+{
+  "code": "KDS 44 20 15",
+  "latest_key": "2023-01-06-5110",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d11afbc8090388b10bcaec431fffe46018adf8919f22b54876922cd4f758e201",
+      "api_updated_at": "2023-01-13T16:45:00",
+      "code": "KDS 44 20 15",
+      "derived_sha256": {
+        "catalogue": "e36d7b56c57d596e8c952608807795be3401a342bd5a880af53f8c21ba74bc79",
+        "keywords": "bb2593b013af74937479b2d5ea7550528b0a6d91a5f4980666fbd79a37dc52fb",
+        "references": "ed0fb7e34aa8a4eaa75d91eaee99f726defda03b80adae41f7111de77af8de73"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5110",
+      "latest_markdown_sha256": "68237c01c08a739c8c9f4a04d184207237e4e6c0c016749a468bc93bd4a647d5",
+      "markdown_sha256": "b71c49efefa13e942addcfc9a073f50a0f3f7feae832cb8794753e2f4491beea",
+      "media": [
+        "0e02df174519268f7a9616cca0c597936956c48b095fec67514008e57450abce.png",
+        "776ff55a73d92f93c7c13fcdfbcdc4b4dd4f8fdd52bf6b210e58e22416fe43d9.gif",
+        "83817ef729ebc7c5e734b42e8bfdbea7771f68e505fe2e789ce5ab45ca54ff20.gif",
+        "9292ba72fc9324fabcc1b9c6875b2e51498c527e3f61898e5a4c45dec7a961b6.png",
+        "cd7bb2e29be65c052c3b24ac4bf98d413894a7896851a4998be68fc0fccb027c.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "평면교차",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 147,
+      "source_id": 5110,
+      "source_sha256": "516f6192ea4ec794d9a62e0951a70441e89545079d693e20f9ce0eeac14602cb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2020%2015:2023-01-06",
+      "table_count": 15
+    }
+  ],
+  "schema": 1
+}

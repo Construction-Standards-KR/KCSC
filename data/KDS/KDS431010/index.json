@@ -1,0 +1,56 @@
+{
+  "code": "KDS 43 10 10",
+  "latest_key": "2022-10-11-5052",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6f47054c5b8e8cec70244ea7ede8dd98ebee7ab69398d34e2c01939ad5542036",
+      "api_updated_at": "2022-10-14T11:19:00",
+      "code": "KDS 43 10 10",
+      "derived_sha256": {
+        "catalogue": "89ffa45d56aceb6ec1ceaf91ffd41f4deda59f520dafe38989230130d1c26131",
+        "keywords": "a691bb791104dbf07e24adeba9ccb8d06a2a7466f3feefb7e115d7b7f69280b0",
+        "references": "d13553a5c8a2c1665901e5453c6bbca28350218abfc0831b2377e56b2f04fee5"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5052",
+      "latest_markdown_sha256": "b4fd9d5d8aef4111bf36dc9289a809442bfe8b00aebb21ecc4da395cf46acdbe",
+      "markdown_sha256": "c5e9d93f4f4ed2462076476021015be39ba48281dadbae0ab9cb03b3b551bc61",
+      "media": [
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "10c130b9af2118fa8f958ef3a5c7808f2a3b8b9613e73ab96c0c8176f0c9e87d.gif",
+        "1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif",
+        "23127e7bba37e00c27fd9cbe4d59ec39cd6b864a3c97c7a5f2a731da04fd2bdf.gif",
+        "28e4f44b75cd58a74a75ab8bd083580af815f24dbd91ad965adbb380c9ff0153.gif",
+        "39b94f4a54a9f57250cbe22c9ed58d921937898c67b4381c71e3141dcb7965da.gif",
+        "5422106c3787e4fea73136d250cac2086bb0298a1e43dc95431d158666d94266.gif",
+        "5a0c944bbaae1711bba963f0096fdf3d07696dacbd31e0a8e29390b7be6c498c.gif",
+        "654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif",
+        "66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif",
+        "6f37afc6d6d2c9eee1f828a60e0fd117c82abd8d3710fd4f556d710a716a003f.gif",
+        "71a1ff8b853cc859810eae446a1c3c696820378b432a18edce0db8364dfb9a36.gif",
+        "749dec216014e97ceadf925a4e4b7840f05bcb8ce70b23266fc560e5c7d9cbc3.gif",
+        "8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif",
+        "9635f16b580e884bc570e1a2258a97299cb161426df7becea321dc4392a77cf3.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif",
+        "c7994d7c9cb1374b3418c612347a43fc7d2b03128176fe2850411edd515585c0.gif",
+        "e7b77fc01d3e9e5143cde3a319b7284903937b7f6cdd8978fe78d2494425db9d.gif",
+        "ec705a4133ac9d21ce89f78978fb3b82396c671f3ef2aa3c22cc2df5035bc437.gif",
+        "f411561f47d88152f5f61bf3a3c79f84c44d5a4e7de43ab8f2ed55aa5362b9fe.gif",
+        "f41b306ed5426daac0f9569734252de1136865732755defe3cfe1cd3c2d47b82.gif",
+        "fae52d629d0013a21b8d372abc4a6d5783e83c28bb53deaa425fe4292af009bc.gif",
+        "ffdc55c124b76fb4a490b355dbcc4aeab747fa591aff03c9631bd35136ce2219.gif"
+      ],
+      "media_occurrences": 44,
+      "name": "막구조 설계기준",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 71,
+      "source_id": 5052,
+      "source_sha256": "e5b9990864af96ebad725f71fcafa32439f1878cc1ae456e13dc9d9ce83dbeb0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2043%2010%2010:2022-10-11",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

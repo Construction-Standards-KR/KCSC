@@ -31889,6 +31889,1850 @@
       },
       "past_bodies_not_collected": [],
       "status": "archived"
+    },
+    "KDS413010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5026
+        },
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3196
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2552
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 769
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T18:11:00",
+        "api_version": "2022",
+        "code": "KDS 41 30 10",
+        "name": "건축물 강구조 설계기준",
+        "source_id": 5026
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3196
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2552
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 769
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS413020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5027
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T18:12:00",
+        "api_version": "2022",
+        "code": "KDS 41 30 20",
+        "name": "건축물 강합성구조 설계기준",
+        "source_id": 5027
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS413030": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5013
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:15:00",
+        "api_version": "2022",
+        "code": "KDS 41 30 30",
+        "name": "냉간성형강 설계기준",
+        "source_id": 5013
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 828: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS413040": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5014
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:16:00",
+        "api_version": "2022",
+        "code": "KDS 41 30 40",
+        "name": "냉간성형 스테인리스강 설계기준",
+        "source_id": 5014
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 434: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS414010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5015
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:17:00",
+        "api_version": "2022",
+        "code": "KDS 41 40 10",
+        "name": "건축물 강-콘크리트합성구조 설계기준",
+        "source_id": 5015
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS414020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5016
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:17:00",
+        "api_version": "2022",
+        "code": "KDS 41 40 20",
+        "name": "합성목구조 설계기준",
+        "source_id": 5016
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS415005": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5028
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2560
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 770
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:12:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 05",
+        "name": "목구조 일반",
+        "source_id": 5028
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2560
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 770
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5029
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2561
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 771
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:13:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 10",
+        "name": "목구조 재료 및 허용응력",
+        "source_id": 5029
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2561
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 771
+        }
+      ],
+      "reason": "API sort 50: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS415015": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5030
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2562
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 772
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:14:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 15",
+        "name": "목구조 설계요구사항",
+        "source_id": 5030
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2562
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 772
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5031
+        },
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3197
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2563
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 773
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:15:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 20",
+        "name": "목구조 부재설계",
+        "source_id": 5031
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3197
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2563
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 773
+        }
+      ],
+      "reason": "API sort 71: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS415030": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5032
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2564
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 774
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:16:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 30",
+        "name": "목구조 접합부의 설계",
+        "source_id": 5032
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2564
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 774
+        }
+      ],
+      "reason": "API sort 205: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS415040": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5033
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2567
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 777
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:17:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 40",
+        "name": "목구조 내구계획 및 공법",
+        "source_id": 5033
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2567
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 777
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415050": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5034
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2568
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 778
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:17:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 50",
+        "name": "목구조 방화설계",
+        "source_id": 5034
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2568
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 778
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415060": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5035
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2565
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 775
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:18:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 60",
+        "name": "목구조 전통목구조",
+        "source_id": 5035
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2565
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 775
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415070": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5036
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2566
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 776
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:18:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 70",
+        "name": "목구조 경골목구조",
+        "source_id": 5036
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2566
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 776
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS415080": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5037
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:19:00",
+        "api_version": "2022",
+        "code": "KDS 41 50 80",
+        "name": "목구조 중목구조",
+        "source_id": 5037
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS416005": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5038
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2553
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 779
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:47:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 05",
+        "name": "조적식구조 일반",
+        "source_id": 5038
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2553
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 779
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5039
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2554
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 780
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:48:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 10",
+        "name": "조적식구조 재료의 기준",
+        "source_id": 5039
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2554
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 780
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416015": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5040
+        },
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3198
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2555
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 781
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:49:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 15",
+        "name": "조적식구조 설계 일반",
+        "source_id": 5040
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-03-14",
+          "source_id": 3198
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2555
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 781
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5041
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2556
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 782
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:49:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 20",
+        "name": "조적식구조 허용응력설계법",
+        "source_id": 5041
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2556
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 782
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416030": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5042
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2557
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 783
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:49:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 30",
+        "name": "조적식구조 강도설계법",
+        "source_id": 5042
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2557
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 783
+        }
+      ],
+      "reason": "API sort 227: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS416040": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5043
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2558
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 784
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:50:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 40",
+        "name": "조적식구조 경험적 설계법",
+        "source_id": 5043
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2558
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 784
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416050": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5044
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2559
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 785
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T10:51:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 50",
+        "name": "조적식구조 조적조문화재",
+        "source_id": 5044
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2559
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 785
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS416060": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5017
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:18:00",
+        "api_version": "2022",
+        "code": "KDS 41 60 60",
+        "name": "고온고압증기양생기포콘크리트구조 강도설계법",
+        "source_id": 5017
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 275: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS418010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5018
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:19:00",
+        "api_version": "2022",
+        "code": "KDS 41 80 10",
+        "name": "알루미늄구조 설계기준",
+        "source_id": 5018
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 242: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS418020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5019
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-13T13:19:00",
+        "api_version": "2022",
+        "code": "KDS 41 80 20",
+        "name": "유리구조 설계기준",
+        "source_id": 5019
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS420000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-10-18T09:01:00",
+        "api_version": "2022",
+        "code": "KDS 42 00 00",
+        "name": "소규모 건축 구조기준",
+        "source_id": 5055
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS421000": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5045
+        },
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3400
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3101
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 788
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:14:00",
+        "api_version": "2022",
+        "code": "KDS 42 10 00",
+        "name": "소규모건축구조기준 일반사항",
+        "source_id": 5045
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3400
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3101
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 788
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS421900": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5046
+        },
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 877
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 789
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:14:00",
+        "api_version": "2022",
+        "code": "KDS 42 19 00",
+        "name": "소규모건축 기초 및 지하구조",
+        "source_id": 5046
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 877
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 789
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS422000": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5047
+        },
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 878
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 790
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:15:00",
+        "api_version": "2022",
+        "code": "KDS 42 20 00",
+        "name": "소규모건축 콘크리트구조",
+        "source_id": 5047
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-07-24",
+          "source_id": 878
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 790
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS423000": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5048
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3096
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 869
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:15:00",
+        "api_version": "2022",
+        "code": "KDS 42 30 00",
+        "name": "소규모건축 강구조",
+        "source_id": 5048
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3096
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 869
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS425010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5050
+        },
+        {
+          "revision_date": "2018-07-23",
+          "source_id": 2417
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:18:00",
+        "api_version": "2022",
+        "code": "KDS 42 50 10",
+        "name": "소규모건축 목구조",
+        "source_id": 5050
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-07-23",
+          "source_id": 2417
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS425020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5051
+        },
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3401
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:18:00",
+        "api_version": "2022",
+        "code": "KDS 42 50 20",
+        "name": "소규모건축 전통목구조",
+        "source_id": 5051
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3401
+        }
+      ],
+      "reason": "API sort 213: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS426000": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5049
+        },
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3402
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 1017
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 791
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:16:00",
+        "api_version": "2022",
+        "code": "KDS 42 60 00",
+        "name": "소규모건축 조적식구조",
+        "source_id": 5049
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-10-29",
+          "source_id": 3402
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 1017
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 791
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS430000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-10-18T09:02:00",
+        "api_version": "2022",
+        "code": "KDS 43 00 00",
+        "name": "특수목적 건축기준",
+        "source_id": 5056
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS431010": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5052
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2569
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 786
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:19:00",
+        "api_version": "2022",
+        "code": "KDS 43 10 10",
+        "name": "막구조 설계기준",
+        "source_id": 5052
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2569
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 786
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS431020": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5053
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:20:00",
+        "api_version": "2022",
+        "code": "KDS 43 10 20",
+        "name": "케이블구조 설계기준",
+        "source_id": 5053
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS432000": {
+      "history": [
+        {
+          "revision_date": "2022-10-11",
+          "source_id": 5054
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2570
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 787
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-10-14T11:20:00",
+        "api_version": "2022",
+        "code": "KDS 43 20 00",
+        "name": "부유식 건축물 기준",
+        "source_id": 5054
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2570
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 787
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS440000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2023-03-08T16:35:00",
+        "api_version": "2023",
+        "code": "KDS 44 00 00",
+        "name": "도로설계기준",
+        "source_id": 5135
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS441000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5133
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2571
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 675
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T17:14:00",
+        "api_version": "2023",
+        "code": "KDS 44 10 00",
+        "name": "도로설계 일반사항",
+        "source_id": 5133
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2571
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 675
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5107
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 792
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:44:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 00",
+        "name": "도로의 구조",
+        "source_id": 5107
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 792
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442005": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5108
+        },
+        {
+          "revision_date": "2018-11-13",
+          "source_id": 3128
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 795
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:45:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 05",
+        "name": "횡단구성",
+        "source_id": 5108
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-11-13",
+          "source_id": 3128
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 795
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442010": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5109
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2572
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 796
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:45:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 10",
+        "name": "선형설계",
+        "source_id": 5109
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2572
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 796
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442015": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5110
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2573
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 797
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:45:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 15",
+        "name": "평면교차",
+        "source_id": 5110
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2573
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 797
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442020": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5111
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2574
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 798
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:46:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 20",
+        "name": "입체교차",
+        "source_id": 5111
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2574
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 798
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS442025": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5112
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2575
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 799
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:46:00",
+        "api_version": "2023",
+        "code": "KDS 44 20 25",
+        "name": "철도와의 교차",
+        "source_id": 5112
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2575
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 799
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS443000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5113
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2576
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 800
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:49:00",
+        "api_version": "2023",
+        "code": "KDS 44 30 00",
+        "name": "도로토공",
+        "source_id": 5113
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2576
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 800
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS443005": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6121
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:48:35.761408",
+        "api_version": "2026",
+        "code": "KDS 44 30 05",
+        "name": "도로비탈면 녹화 및 복원",
+        "source_id": 6121
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS444000": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6116
+        },
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5114
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3102
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 801
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:34:21.175035",
+        "api_version": "2026",
+        "code": "KDS 44 40 00",
+        "name": "도로배수시설",
+        "source_id": 6116
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5114
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3102
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 801
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444005": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5115
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2577
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 802
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:50:00",
+        "api_version": "2023",
+        "code": "KDS 44 40 05",
+        "name": "노면배수",
+        "source_id": 5115
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2577
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 802
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444010": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5116
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2578
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 803
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:51:00",
+        "api_version": "2023",
+        "code": "KDS 44 40 10",
+        "name": "지하배수",
+        "source_id": 5116
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2578
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 803
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444015": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6117
+        },
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5117
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2579
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 804
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:36:01.494724",
+        "api_version": "2026",
+        "code": "KDS 44 40 15",
+        "name": "횡단배수",
+        "source_id": 6117
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5117
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2579
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 804
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444020": {
+      "history": [
+        {
+          "revision_date": "2026-10-02",
+          "source_id": 6118
+        },
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5118
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2580
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 805
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-10-07T17:37:24.218612",
+        "api_version": "2026",
+        "code": "KDS 44 40 20",
+        "name": "도시지역 도로배수",
+        "source_id": 6118
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5118
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2580
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 805
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444025": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5119
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2581
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 806
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:54:00",
+        "api_version": "2023",
+        "code": "KDS 44 40 25",
+        "name": "수로 이설",
+        "source_id": 5119
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2581
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 806
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS444030": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5120
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2582
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 807
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:54:00",
+        "api_version": "2023",
+        "code": "KDS 44 40 30",
+        "name": "산지부 도로 배수",
+        "source_id": 5120
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2582
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 807
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS445000": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5121
+        },
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3353
+        },
+        {
+          "revision_date": "2018-11-13",
+          "source_id": 3129
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 808
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:55:00",
+        "api_version": "2023",
+        "code": "KDS 44 50 00",
+        "name": "도로 포장 설계",
+        "source_id": 5121
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3353
+        },
+        {
+          "revision_date": "2018-11-13",
+          "source_id": 3129
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 808
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS445005": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5122
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2583
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 809
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:56:00",
+        "api_version": "2023",
+        "code": "KDS 44 50 05",
+        "name": "아스팔트콘크리트 포장설계",
+        "source_id": 5122
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2583
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 809
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS445010": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5123
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2584
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 810
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:56:00",
+        "api_version": "2023",
+        "code": "KDS 44 50 10",
+        "name": "시멘트콘크리트 포장설계",
+        "source_id": 5123
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2584
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 810
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS445015": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5124
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2585
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 811
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:57:00",
+        "api_version": "2023",
+        "code": "KDS 44 50 15",
+        "name": "특수장소포장",
+        "source_id": 5124
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2585
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 811
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS445020": {
+      "history": [
+        {
+          "revision_date": "2023-01-06",
+          "source_id": 5125
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2586
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 812
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-01-13T16:57:00",
+        "api_version": "2023",
+        "code": "KDS 44 50 20",
+        "name": "포장 유지보수",
+        "source_id": 5125
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2586
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 812
+        }
+      ],
+      "status": "archived"
     }
   },
   "schema": 1

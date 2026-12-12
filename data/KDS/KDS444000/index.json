@@ -1,0 +1,41 @@
+{
+  "code": "KDS 44 40 00",
+  "latest_key": "2026-10-02-6116",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b2d43acfb1faea50ec002311ad97820b87b1a6ee74b093facda6c55d78416637",
+      "api_updated_at": "2026-10-07T17:34:21.175035",
+      "code": "KDS 44 40 00",
+      "derived_sha256": {
+        "catalogue": "ebc9699c8b2b24cd60f57a985234aaf945a927e18bd44522dfa34a7477512c43",
+        "keywords": "4a2b0ba75f1a2955ec102cafb05d86c4f442924200922bb5cb2d90ac5d6c82df",
+        "references": "f6c9be776ad8004ce96e10827072f1bf958cd0ac7701b1ddcc6dbb9cbc110014"
+      },
+      "effective_date": "2026-10-02",
+      "key": "2026-10-02-6116",
+      "latest_markdown_sha256": "bb2c7652ba2da3e6647df9672aa42d9150c6dc1dd6cce3cd07004af09ebfa955",
+      "markdown_sha256": "6099ca360ea8ba7563ce3e644dde9fddc86727aed7192c2a964d4ac677dfb2f4",
+      "media": [
+        "3450d72b8331d66701aab6315b81a8e0d29a49756fff80ca9b5353786485981d.gif",
+        "7b788f7d13827c4760b876c9ce44b8b58f2c6f99ff72f90eee53dbf01112531d.gif",
+        "a8672bcc01a323316597d241263823e24ee8ed8fde361c6b05dafe0502aec589.gif",
+        "a86a767f0eaba1d9f9daa8b6528fa5c14950eae0a2ffcc8cdee99d9ce422da79.gif",
+        "ca7ba7d20ce9075586c1a637d1f808029a48d1efbc746f39f2ead5a3ef64fae7.gif",
+        "d747fec3721f951d234687a82fc0bac74f7bf4b379f019d2666e315d0bc6f4c1.gif",
+        "dcff6389786615cfb0e8bfdccef76abe53e68dfcb8a2ca39693d6f2ea8085c2d.gif",
+        "ddc7603a5c0fa4c47d62493f9a12fa7fd65b4414e5301b8911f369943f7ebe20.gif",
+        "e5f0fd12324fcd1374d9d4d88518424a5b7ecc6bd0d8d2f45ddf31a535c0f041.png"
+      ],
+      "media_occurrences": 9,
+      "name": "도로배수시설",
+      "revision_date": "2026-10-02",
+      "ruleunit_count": 86,
+      "source_id": 6116,
+      "source_sha256": "b15d3f406c4dd9a996d5416d0c20f05c22dc7589b8058f578e37f1530fa7529f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2040%2000:2026-10-02",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

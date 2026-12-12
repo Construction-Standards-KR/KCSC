@@ -1,0 +1,31 @@
+{
+  "code": "KDS 41 50 60",
+  "latest_key": "2022-10-11-5035",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b24d955452ac16554602414b382e361eff5a83e1a4b8690b89f393fb7986ae47",
+      "api_updated_at": "2022-10-14T10:18:00",
+      "code": "KDS 41 50 60",
+      "derived_sha256": {
+        "catalogue": "5c1e09612ffbc5a3b361763a3003632adac1d0e8a59a3af8a6f07ee8a9ceaaff",
+        "keywords": "31697130fc1ad0815aa56fadd2343ff48571f16343de5cd634a7f5542668fb1a",
+        "references": "c224a198a3940103b5187311b4f6e5060db2d7d979fb9c76d65567ae435c37e0"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5035",
+      "latest_markdown_sha256": "55cbf79686a0cabedba860806ab4cd83a060f00ea2a41c27773737e70c81a3c7",
+      "markdown_sha256": "55cbf79686a0cabedba860806ab4cd83a060f00ea2a41c27773737e70c81a3c7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "목구조 전통목구조",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 65,
+      "source_id": 5035,
+      "source_sha256": "8874a83f1a7f8abacba7aa0bebbf380f8ade26ab1d6d2b57b0435ad44fa6a120",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2050%2060:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 40 30",
+  "latest_key": "2023-01-06-5120",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a3a935ac574aa318b7b30d1cfc95a35857c121ea4377233d61594b4e376478fb",
+      "api_updated_at": "2023-01-13T16:54:00",
+      "code": "KDS 44 40 30",
+      "derived_sha256": {
+        "catalogue": "735824ed84943e0dd230a5b8f6b768715cabd4b722b6aee87741cf5d5613c677",
+        "keywords": "e51bd8b4560a8d1f8d9a51d74103982494cd5e1e2bc5e9b55999635455baa8ba",
+        "references": "991982003f7d3b69b1425c25616eee3309fdd48620539dbb819f3240d036935a"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5120",
+      "latest_markdown_sha256": "31ff0bf7056bda957e0290bfe36a667e9e426fe3cc5f6c4f16f4e266c0f027ea",
+      "markdown_sha256": "31ff0bf7056bda957e0290bfe36a667e9e426fe3cc5f6c4f16f4e266c0f027ea",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "산지부 도로 배수",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 38,
+      "source_id": 5120,
+      "source_sha256": "1922c1e266de503c7379ce7ce7d9e3d1ad7d38c409e10101250c94cfbf020c65",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2040%2030:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

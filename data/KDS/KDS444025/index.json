@@ -1,0 +1,34 @@
+{
+  "code": "KDS 44 40 25",
+  "latest_key": "2023-01-06-5119",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "20b97abb6ae15334fe7d1296d8f04629d1b1b2a93dde65ece14932ac88b3dfec",
+      "api_updated_at": "2023-01-13T16:54:00",
+      "code": "KDS 44 40 25",
+      "derived_sha256": {
+        "catalogue": "5dc0b875eceaece77f226a768a5434621e587084c39d4fa059a5f7def20b8779",
+        "keywords": "f91f02076bedcf3c4293f4c8a336c7d64d3e4d4e00a7d2e8547fb0c3e812b7df",
+        "references": "bb8e61b2bdaa11a71386d02644609cfa788ce243b2401b9d2faa61a5b7813c5e"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5119",
+      "latest_markdown_sha256": "ef9f2ebcfeeb24ce5fc33a87da2ec2f801a5bcce7905eaeb9b52a90aff34a7df",
+      "markdown_sha256": "54b94db79b337b9a98710f2d0c75c6d6d36aa1a68ae28b7645080ec9b4f22ebe",
+      "media": [
+        "02ae927a1b78abb75d9d43da9eb3de2eee5abd9b79ed0c7d86e8c0845b448225.gif",
+        "faa39a849da54a4b8f6b1a107707406147a3eef627c39f51b1f1cf8581fc2f4f.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "수로 이설",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 21,
+      "source_id": 5119,
+      "source_sha256": "f41a101770651f8c00f3c9c8a44ce76b5ecf5779e4a9c40bfbbbc19a81c3155e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2040%2025:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

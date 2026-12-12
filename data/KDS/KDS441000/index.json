@@ -1,0 +1,38 @@
+{
+  "code": "KDS 44 10 00",
+  "latest_key": "2023-01-06-5133",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ca614375e5e0cad0a3863a133a28e2389d796258beecd703b50ab5ed55ed3383",
+      "api_updated_at": "2023-01-13T17:14:00",
+      "code": "KDS 44 10 00",
+      "derived_sha256": {
+        "catalogue": "743e13e1f6d65ed7b72054ecc6ec15eb91f7bf8fa534c96841d3c30c3ebe68c6",
+        "keywords": "96314df243bf547fd7b39fdffcb05fc90ec47e0e12cca68135cf2241b1bad455",
+        "references": "f450a6da294bca96870823667f82979e44460faa0f501591d86a867c87136cbc"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5133",
+      "latest_markdown_sha256": "228a42582f88518f3a38ecf5f12d2035db3894b124a6acf1d151989f7e63ce8a",
+      "markdown_sha256": "c0b7cb8db3e5c39ce8f36fd89d376c3f404871b7ab75a076b98d6d43b035c438",
+      "media": [
+        "19e7d65684f2ac5951933e1609144f89b1d9a70810af34d1205359290c3c85fd.gif",
+        "2be024a2016b963f9e1743642ed66e1a0247412674aa69e4a2b8d39737f4a9b2.gif",
+        "b993e321742be6c3125140183033c765ad16e4a00fc19b1e97fb4ac846eeb678.png",
+        "e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif",
+        "f21ec2a49044bc95379dd2acfad2f6246b6c56f406f4b61cd977255cf900092a.gif",
+        "f79cbee5ffd4a6382f659684caf0c9107adb6b6d12be1e05e9f00172c027c860.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "도로설계 일반사항",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 171,
+      "source_id": 5133,
+      "source_sha256": "ec9e0e11e43eec6194e3ea824a4fcc32ac397d1b2fde8db445a6b7a228d14e44",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2010%2000:2023-01-06",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

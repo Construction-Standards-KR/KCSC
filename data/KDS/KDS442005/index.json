@@ -1,0 +1,43 @@
+{
+  "code": "KDS 44 20 05",
+  "latest_key": "2023-01-06-5108",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7b9b860cf5351e110800dd7e3666d594e02f3bde49c9c40c51fdf0759dd6f764",
+      "api_updated_at": "2023-01-13T16:45:00",
+      "code": "KDS 44 20 05",
+      "derived_sha256": {
+        "catalogue": "c0e1ddb97885cb8d0fc6044ecc5a10cba28d680907eb30e3b7e741c2cb83ffb0",
+        "keywords": "75f518bd357f1246e2ac496a13f30744204158089fcbbe06689dc8585238e935",
+        "references": "a73fd544f06ac6ade4a4f9fd3a4e1f5d13e904f90e5445c725015b89a494a12e"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5108",
+      "latest_markdown_sha256": "d23a08bdd9b8e127e254c44f2e0b66be50fea7248110293a32f0ce8b68c0c99c",
+      "markdown_sha256": "1a1a5d4fc43cb05b253ee593040481275230cddefda5c537f5fa660933362496",
+      "media": [
+        "14566a43cc4afc19c7e537c159679d853b6885206609204154943143d6c19cbc.png",
+        "2b95cbdcde8e0ef1cc88e105fac4d334197b95559de9d015f3f474bdb5cd56ca.gif",
+        "4aa87117dbea9fc3e585c38cbd647142f822165c85da12b98f0e59cf4b949500.png",
+        "72214ca33835152de56f15a4f84a709b02e3bf5532ef470d53128872382f4f14.gif",
+        "baa724b3c98ddc977618e13f12a1b05b008fc01cb5cfa5f1bfce8f51ee1d885a.png",
+        "bb9fa3c0aa185cf61ddc4e379dc20c3359e29e08b8c9c18a562b1d6d2f35919d.gif",
+        "bcb48e3a35b30e69744f512821845e22c8d5b534a1f9bb4b49e6f1b6ec94b0fb.gif",
+        "cb128e09f8ef216e9435bf1d03d7ef07f5287a2acada870ac41850c4cdcc257a.png",
+        "ddb4930876a56099657e6a7acd316272c7890a510ddb070a928c4d130bbad50d.gif",
+        "f4916180c705c448546a08246819c330a9652b1f3efab3764c9df2340f56942e.png",
+        "fbbc40797ab83d6e2aa82ba7c50319a2769b2c5b720fea727b1f5cc6b9993cd8.png"
+      ],
+      "media_occurrences": 11,
+      "name": "횡단구성",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 113,
+      "source_id": 5108,
+      "source_sha256": "114ff1b34bb81d8d679f3c4d67e295eae2c45708a924271739f11c0e2467a491",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2020%2005:2023-01-06",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}

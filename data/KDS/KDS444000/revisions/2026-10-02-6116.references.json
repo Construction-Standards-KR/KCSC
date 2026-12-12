@@ -1,0 +1,110 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 2.2-1"
+      ],
+      "source_code": "KDS444000_0202_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS444000",
+        "code": "KDS444000_0202_05",
+        "id": "KDS444000_0202_05:table:2.2-1",
+        "kind": "table",
+        "number": "2.2-1",
+        "revision": "2026-10-02-6116"
+      }
+    },
+    {
+      "evidence": [
+        "표 2.2-1"
+      ],
+      "source_code": "KDS444000_0202_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS444000",
+        "code": "KDS444000_0202_05",
+        "id": "KDS444000_0202_05:table:2.2-1",
+        "kind": "table",
+        "number": "2.2-1",
+        "revision": "2026-10-02-6116"
+      }
+    },
+    {
+      "evidence": [
+        "표 2.7-1"
+      ],
+      "source_code": "KDS444000_020702_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS444000",
+        "code": "KDS444000_020703",
+        "id": "KDS444000_020703:table:2.7-1",
+        "kind": "table",
+        "number": "2.7-1",
+        "revision": "2026-10-02-6116"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 2.2-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS444000_0202_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS444000",
+          "code": "KDS444000_0202_05",
+          "id": "KDS444000_0202_05:table:2.2-1",
+          "kind": "table",
+          "number": "2.2-1",
+          "revision": "2026-10-02-6116"
+        }
+      ]
+    },
+    {
+      "expression": "표 2.2-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS444000_0202_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS444000",
+          "code": "KDS444000_0202_05",
+          "id": "KDS444000_0202_05:table:2.2-1",
+          "kind": "table",
+          "number": "2.2-1",
+          "revision": "2026-10-02-6116"
+        }
+      ]
+    },
+    {
+      "expression": "표 2.7-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS444000_020702_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS444000",
+          "code": "KDS444000_020703",
+          "id": "KDS444000_020703:table:2.7-1",
+          "kind": "table",
+          "number": "2.7-1",
+          "revision": "2026-10-02-6116"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS444000",
+    "key": "2026-10-02-6116",
+    "revision_date": "2026-10-02",
+    "source_id": 6116
+  },
+  "schema": 1,
+  "unresolved": []
+}

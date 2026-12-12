@@ -1,0 +1,96 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "4.4.3"
+      ],
+      "source_code": "KDS416040_040401_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS416040",
+        "code": "KDS416040_040403",
+        "id": "KDS416040_040403",
+        "kind": "section",
+        "revision": "2022-10-11-5043"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.4-1"
+      ],
+      "source_code": "KDS416040_040402_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS416040",
+        "code": "KDS416040_040403_01",
+        "id": "KDS416040_040403_01:table:4.4-1",
+        "kind": "table",
+        "number": "4.4-1",
+        "revision": "2022-10-11-5043"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "4.4.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS416040_040401_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS416040",
+          "code": "KDS416040_040403",
+          "id": "KDS416040_040403",
+          "kind": "section",
+          "revision": "2022-10-11-5043"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.4-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS416040_040402_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS416040",
+          "code": "KDS416040_040403_01",
+          "id": "KDS416040_040403_01:table:4.4-1",
+          "kind": "table",
+          "number": "4.4-1",
+          "revision": "2022-10-11-5043"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS416040",
+    "key": "2022-10-11-5043",
+    "revision_date": "2022-10-11",
+    "source_id": 5043
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 4.4-2",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS416040_040404_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "4.4-2",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

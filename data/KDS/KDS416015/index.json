@@ -1,0 +1,51 @@
+{
+  "code": "KDS 41 60 15",
+  "latest_key": "2022-10-11-5040",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e49fcda594c0c131a4cab77b6452127c2a5cc8dcca722444ce4d834bea29b25b",
+      "api_updated_at": "2022-10-14T10:49:00",
+      "code": "KDS 41 60 15",
+      "derived_sha256": {
+        "catalogue": "45b2af1caeb6badc6820fb3ce8ea0deb09285c3ac9efcaa27168e948da7379c1",
+        "keywords": "030533977c24abb33c77083b37c25b1a0333cc93afa9e4b57bed3497e83ad1ac",
+        "references": "ee5915c8742adbcce11e81f5671e8641c88a14494d59b5170f11e7b92438822a"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5040",
+      "latest_markdown_sha256": "c3736198f98f6ae9887f57843ae2af98a0c426c782eabb2af394efa4baf7bd51",
+      "markdown_sha256": "73d4bae2c2c997880c5813eea3e4ac45acf0197427eec241f25088cb07c19e8f",
+      "media": [
+        "101ec4053e2b2d243d5dfb65d2013b6d21e1f61da26c26211d464bd9af219839.gif",
+        "292574ac43a144fe8528fd4361a00455dc03fbe7c97fcec2f1afd2de23144bdd.gif",
+        "430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif",
+        "463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif",
+        "49e1c0d675738f1c1baab0b8115a0156f74ac1e82ff47456553a1a4d226258bd.gif",
+        "4b918da09a83b299107344d5ea578cbf3bb1d36030d6190833e77ae9a9f636fd.gif",
+        "53a3d50a5b5018f290e20da2a4d8eb85a8d4369ea1cd6087f6cbe6ee41589c7c.gif",
+        "8a0bb2984470e3eaffd00dbc8275a7e6a9207c898bb486e901ff6509b330ce81.gif",
+        "938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif",
+        "aa0b53c45881a281f630e8b85e60ce5d53b35754872d62e26c0150673841b700.gif",
+        "ac4f3797861ceca3128486ba093643f41118e8a3fafd53f7eaffd57d0bed5a91.gif",
+        "bbaffd3925295eb05d39b594cfbf0e2f1d0631fb62f79c7a0093cbffcba669c6.gif",
+        "cfd637ffce84f5001c9ab53e3c3539d2adb87b8f31204614eb1fdb7233238faa.gif",
+        "d35e30b10037fe16ca6d8ef65752a45ac6bd1fd221537f3bd9220568a3fb1456.gif",
+        "dda0a008300420e1eec8f899d0490d3debcf4ee7dc19d7551428c5dc1f9b1a45.gif",
+        "e6a6a11eef289e2a8f124ccb033ead44fa39eac00acc2ef41c1e9a83270f581d.gif",
+        "eec80d3ca05e635ad75620df2cf3d60ddc36cb87d4de24290f7cc7da2e762710.gif",
+        "eee0fcbca5366de38d0bf0244be07bb58c98a9aef8b394ee259605d92a87c2cc.gif",
+        "f03770397c475b26d7fb3047e935a9d3705dd3ece1818131985b1ebaac69138c.gif"
+      ],
+      "media_occurrences": 29,
+      "name": "조적식구조 설계 일반",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 128,
+      "source_id": 5040,
+      "source_sha256": "4a30e681115074f46ed319a9fcd1d8b8907762ec76dd5942d90afd454c533feb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2060%2015:2022-10-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

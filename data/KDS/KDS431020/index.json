@@ -1,0 +1,39 @@
+{
+  "code": "KDS 43 10 20",
+  "latest_key": "2022-10-11-5053",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9985ee43cf3806c6b88f7a181ce409490cf8464df6d657a0c06dab41ce580ce3",
+      "api_updated_at": "2022-10-14T11:20:00",
+      "code": "KDS 43 10 20",
+      "derived_sha256": {
+        "catalogue": "6aa353e4542e0c44b25bdefadd67bff22d8aa4a0d72f59c7a39dad6fd893a4d0",
+        "keywords": "c65662eb0868eef1ddc8a7626eb5b8e2433e1f387cd6ed79642f92cd807e85c7",
+        "references": "15d730f3a0bc3349aa0814b7d9a99b6cc57e15e7af87b94f377a6992a9cc2c64"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5053",
+      "latest_markdown_sha256": "5003411e798a284e5cf6d430fa9df9fb8d32d675d0f071a01bea73953a0ef7c8",
+      "markdown_sha256": "ce229a2f83b6371f684e5a5ac8a577a0fa3cfdde7678656ac35c5a90648a9e2e",
+      "media": [
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif",
+        "234e0a8db4d85387d6ae99ba6dbd1e05607de892d6211b41bbca78cf6fb5f156.gif",
+        "5760eb8d3a7d6b159cfb4e2f7507851539229dc721987f7e685c61221b40d880.gif",
+        "654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "케이블구조 설계기준",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 47,
+      "source_id": 5053,
+      "source_sha256": "2d5cb49e74b33149ccd78ece70dc4aa081a02636d1c04975dd42eaaa3f2615a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2043%2010%2020:2022-10-11",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

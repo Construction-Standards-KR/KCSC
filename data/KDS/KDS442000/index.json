@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 20 00",
+  "latest_key": "2023-01-06-5107",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0816d330e509ca9d83b5e095e9f48123c6da7c05e82516e3c5d8f8da8a13f64e",
+      "api_updated_at": "2023-01-13T16:44:00",
+      "code": "KDS 44 20 00",
+      "derived_sha256": {
+        "catalogue": "f8cefa1204df9c1c833ae785226fbafdefcb425b45de5df83fcd97815abcc1b6",
+        "keywords": "3933b955b810b356d9d7573a7093a29b3765bf6ff38439871f581dc086ecd3fd",
+        "references": "53765d8058e35f596a8037fcd2b85b808609ff5ee002bad491f41e21e31a4eb6"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5107",
+      "latest_markdown_sha256": "5cc3b3561319b616efe957a65e13d03c9837ad4dfaa91aae2ffb6c7d52df6c77",
+      "markdown_sha256": "5cc3b3561319b616efe957a65e13d03c9837ad4dfaa91aae2ffb6c7d52df6c77",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도로의 구조",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 5,
+      "source_id": 5107,
+      "source_sha256": "6f2e0cde86659d278713731f1dc8ca71b0d67a0dbe047833d97669f3f6533c92",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2020%2000:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,37 @@
+{
+  "code": "KDS 44 30 00",
+  "latest_key": "2023-01-06-5113",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "00fbfa0e5af34e9c5c5d7f430e72b0ec5c2068199612b8a70745acd41756322e",
+      "api_updated_at": "2023-01-13T16:49:00",
+      "code": "KDS 44 30 00",
+      "derived_sha256": {
+        "catalogue": "582a604bf3960ed20ad9e46a44ba687afc7d117779b54269e7761288b049c409",
+        "keywords": "3837103c2b26b06fc9e1e238d1d243a5024869fd8cbad9508edbf04b89792211",
+        "references": "776bb7689aa65b0b75ecb0bd81d97c4943088457eb40ab2968443ab1f2aa8c8f"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5113",
+      "latest_markdown_sha256": "2b3ea5490be1eff6423e71885c3bad788891fc54fbe8ebaa38932020a22b99b7",
+      "markdown_sha256": "afc96b0d49e0faea699ef9289ecca2ea1b061e1ec81a2e0fa500f32ab6b48bb1",
+      "media": [
+        "3cc6364fb37e70e070ecf58fa3719d1dd0eecce52f52db130d528f6ad507783e.gif",
+        "4b45b730cc4a1e8a7d106ba8f2cfc10b90ca03d0981083f76010b4d3e48f7d40.gif",
+        "663905e378230dc6cd2ddf3e52319164e73d794df7473f1cd3a6caa223df248e.gif",
+        "978c8e8b6dc3118fdab07d02575a4ce78b29be8581e2aee1749cd6b0684cad6c.gif",
+        "e8b73566a5910ed49d7950d32fa7429dcc0c00933054c4e43f5843289d7f31dc.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "도로토공",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 390,
+      "source_id": 5113,
+      "source_sha256": "002dc2105a4781853505eb26b98b4295242a58ec28ae255de188922c8c55821b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2030%2000:2023-01-06",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

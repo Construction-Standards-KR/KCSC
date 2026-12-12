@@ -1,0 +1,41 @@
+{
+  "code": "KDS 42 10 00",
+  "latest_key": "2022-10-11-5045",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "95b985ce57290de8d006a9a6225354268e92a5eceaa4f25f449b4ff54e58f616",
+      "api_updated_at": "2022-10-14T11:14:00",
+      "code": "KDS 42 10 00",
+      "derived_sha256": {
+        "catalogue": "a76edf2ce57d5e9b680deeff81dbc68d994860baafc8f3db0b171846195872c0",
+        "keywords": "79fef64917e99793e50f26964610b5aa73efe3a4d686976f33dda4c26b0feccd",
+        "references": "3d16297ab6a63015dfff2432736ea9962eabc9c863c54d54a4562e1e9b5b61c8"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5045",
+      "latest_markdown_sha256": "6741cf132776c3ed422d7f525343e747afb629d1d6cf4a03b5b2bb56fd28c452",
+      "markdown_sha256": "94e1bbfb60470014bd25894ceeb2054d878576aeac514da368adea76a768f2ea",
+      "media": [
+        "143c528c772ad5cd2c17af137f696b27cb39ec55a11cf841760133c16c900a03.png",
+        "17dafd2d88ba1770b4a37ca1dc8131867ae90c6232f4cc4bf67f27b93607c081.gif",
+        "24494c27d14a37e60fb5c04fa8ea643416816d862da517abc9e52750b3049dc6.png",
+        "649ae7bd547c572888afab9716d90bfdd8046743c2166802e43868b99d869f3f.png",
+        "87c1d62d7c58ebe9511e22d2ad1c212e8f9c48ba3549ad5c3f3f4c592f0d9ead.gif",
+        "99d8b6e1b44d80f75b2a7ced2ce893b0714af7c8905b8df0ad3e191e7518d2f6.png",
+        "b79e7f59903bb6b7d3a6f52b795cc3406ce4725b739b0e73822f0c2dc3ef536f.png",
+        "e1e1a0f21a048ad60fa158c494f1199555b803ee0bc4b3b007b54d2f42b8640a.gif",
+        "e61d6ba5eb8a1752e21a659f86bf2fef441b79e26325f94ce686154113f0043b.png"
+      ],
+      "media_occurrences": 9,
+      "name": "소규모건축구조기준 일반사항",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 116,
+      "source_id": 5045,
+      "source_sha256": "0f50eaa6820cba86bae93552b32c240d419f2ebc0baf5f67837e18646f7bbe9a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2042%2010%2000:2022-10-11",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

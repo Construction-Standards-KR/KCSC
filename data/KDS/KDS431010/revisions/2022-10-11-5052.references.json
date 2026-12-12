@@ -1,0 +1,98 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 3.1-1"
+      ],
+      "source_code": "KDS431010_0301_01_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS431010",
+        "code": "KDS431010_0301_01_11",
+        "id": "KDS431010_0301_01_11:table:3.1-1",
+        "kind": "table",
+        "number": "3.1-1",
+        "revision": "2022-10-11-5052"
+      }
+    },
+    {
+      "evidence": [
+        "표 3.1-2"
+      ],
+      "source_code": "KDS431010_0301_01_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS431010",
+        "code": "KDS431010_0301_01_11",
+        "id": "KDS431010_0301_01_11:table:3.1-2",
+        "kind": "table",
+        "number": "3.1-2",
+        "revision": "2022-10-11-5052"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 3.1-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS431010_0301_01_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS431010",
+          "code": "KDS431010_0301_01_11",
+          "id": "KDS431010_0301_01_11:table:3.1-1",
+          "kind": "table",
+          "number": "3.1-1",
+          "revision": "2022-10-11-5052"
+        }
+      ]
+    },
+    {
+      "expression": "표 3.1-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS431010_0301_01_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS431010",
+          "code": "KDS431010_0301_01_11",
+          "id": "KDS431010_0301_01_11:table:3.1-2",
+          "kind": "table",
+          "number": "3.1-2",
+          "revision": "2022-10-11-5052"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS431010",
+    "key": "2022-10-11-5052",
+    "revision_date": "2022-10-11",
+    "source_id": 5052
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 3.2-1",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS431010_030201_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "3.2-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

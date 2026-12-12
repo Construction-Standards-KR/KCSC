@@ -1,0 +1,31 @@
+{
+  "code": "KDS 41 60 50",
+  "latest_key": "2022-10-11-5044",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6bd70a893cbc967f94dd209d15c49b098fd6490fd0f28e746939e602d54a1618",
+      "api_updated_at": "2022-10-14T10:51:00",
+      "code": "KDS 41 60 50",
+      "derived_sha256": {
+        "catalogue": "4ed069f743f473be91d801598902a18b0897cc2b3fe1b757e53c2e33679dc7ce",
+        "keywords": "1e4065d3013ab6376410d6aec8dd92894f8244db912de8a7884ddfabcf3dc0bd",
+        "references": "21f42879ece5093cdd3e51ed380f9d7cc91daa2bd3e61fb2795e6854acd6220c"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5044",
+      "latest_markdown_sha256": "decf955f4b5b5ab5bb1d63886b942472a5fed33c6698202592b4c63549f93ff2",
+      "markdown_sha256": "decf955f4b5b5ab5bb1d63886b942472a5fed33c6698202592b4c63549f93ff2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조적식구조 조적조문화재",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 26,
+      "source_id": 5044,
+      "source_sha256": "ea8c8b7cb2ac5554113bfafde696420c4b76fa5d1fd7ecdd50837403f7828be6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2060%2050:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

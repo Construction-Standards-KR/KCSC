@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 20 25",
+  "latest_key": "2023-01-06-5112",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4318b0b37886a36f264e6a4b8abcd44ab0b2764f1f8f537a5e5c5aefe452cb0a",
+      "api_updated_at": "2023-01-13T16:46:00",
+      "code": "KDS 44 20 25",
+      "derived_sha256": {
+        "catalogue": "0085c711939107d85e8f5b59a9590b7f6bdd18701e522fe5e2d292ba0923a5cf",
+        "keywords": "0d5bd1e1069f464fd6d383ac7bdccc4cdaba9207937b7069f55c74cd4df068d1",
+        "references": "72c515744be797298517b09c7a3c399a037d734797d2a763f9ec1ec72b89b51f"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5112",
+      "latest_markdown_sha256": "83e98f5fba1dfa22019aa1554b83266e5d3a0087e251e51695f8941fb6e336cb",
+      "markdown_sha256": "83e98f5fba1dfa22019aa1554b83266e5d3a0087e251e51695f8941fb6e336cb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "철도와의 교차",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 17,
+      "source_id": 5112,
+      "source_sha256": "a62e5a5e66d5d656da3ef83a65558557b39f80e626c9d96705c07b38d6d4edf1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2020%2025:2023-01-06",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,51 @@
+{
+  "code": "KDS 44 50 10",
+  "latest_key": "2023-01-06-5123",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "91241677eee9347aa3ce2c9870d771d99dc3fcfcc576bb637b2fe76adcbafa87",
+      "api_updated_at": "2023-01-13T16:56:00",
+      "code": "KDS 44 50 10",
+      "derived_sha256": {
+        "catalogue": "be94720607d9746e141e5f0a02aa408f82bc49da25376155ad8c821eb0ede8dc",
+        "keywords": "55f00cb5668aaf0e0735e7a6ca890ddb67b5060ad1c03b2a447a47125039a31b",
+        "references": "56514c90938ee5131ad459f12bc363dc6b944ffa20c78c82ab82fdd658af55ca"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5123",
+      "latest_markdown_sha256": "96ee922ec88cef69d1d874b692498b2844fcac3756db2b58e95109b8248c1ea5",
+      "markdown_sha256": "bf09e0c2e2ea23446508cbc5aa238fd610b02e59fdfa38de2ecc77995d538e7c",
+      "media": [
+        "0d2d916d769757f4fdeff6da27d295ed3c588e75f27885b9d1435424e9b996cd.png",
+        "2d02bb6f319fedabe77f6f90438c86b564053a6c3c17f19c935bd6f51b32382f.gif",
+        "49c6d4e1b2ca0b5e91850c9ad804bc443ac8876bf5c3d594b795c4d94fd7573a.gif",
+        "4e903458552e5cb66a89f5f66214999c3170d11950356e5d5252c58692a7c078.gif",
+        "5181ee523bc9ed5df14dba0fed7681fe14c652f20f6af5352b891808a9e21871.png",
+        "5765c353716205be7ef1f4dca4e82d2cd45200e63769554bd25885de76832661.png",
+        "591dc8e1a78d73ec55bfa92895ad58bf1693b1c10aeb8cdafec5bf177c5efa7a.png",
+        "67372d99e74706112182e12bfe783b703b79831c7d92af1a2933c9cd4b58e85c.gif",
+        "67de86e4a77cbb6719d8e5ab901fecfc55f330f652f656d0e0dd21a7a17ae373.png",
+        "7f7b60f407c7fbe646bcd0ed1b78b71fe62039a8b9f3c27df45d315c1fc54285.png",
+        "842ca9bd27a048fbd88ac472f5cbc44f7ad6e3fc0a4cbddd2565e19e52d0e5d0.gif",
+        "9cbb0c28046bc2d28c7dc7192e6b3f9eeaf8180f349aa73e8ea243980fd05ed2.png",
+        "afd8a90fac9c1182dfb0f37201dc24d7d9c86eefa8468bfef7b89e2ec439bcd8.png",
+        "b17901b6044f8e7f4ddefbd9cd1b87b55260656fe5d48cab7f0a10742a5caaf0.png",
+        "bb0ae94aa19dd638963048d6ca1d6cc8f10d967ffc999ae3ab9615cafa6bb52a.png",
+        "c880de926e779b1a192caf5f943dd51534e4926897627a8365a5014c07387bf9.png",
+        "d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif",
+        "d58f6ac013619968f109a041851ddf669871a00474ab75944cef489175d3ec16.gif",
+        "e1ad6a114b52a0545ecbe1d60e7fc838018af0a01aa45422af2cffcf93b1f61f.png"
+      ],
+      "media_occurrences": 19,
+      "name": "시멘트콘크리트 포장설계",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 32,
+      "source_id": 5123,
+      "source_sha256": "4fb6de2039773097ddcef47107645e19fe5a1a7ae2146ecfa1e442b56f8f56cc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2050%2010:2023-01-06",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

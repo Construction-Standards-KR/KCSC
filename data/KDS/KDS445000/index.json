@@ -1,0 +1,34 @@
+{
+  "code": "KDS 44 50 00",
+  "latest_key": "2023-01-06-5121",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "afe5fd54eca5388ed60092c9d7f32083ccc5fb5cdc548cdd768f630150295dc5",
+      "api_updated_at": "2023-01-13T16:55:00",
+      "code": "KDS 44 50 00",
+      "derived_sha256": {
+        "catalogue": "52d325e4876512cdf0caf61ea4e3ea295d22de49ca4450e104b55c7a1fa41b43",
+        "keywords": "d2ce430ae93660bf18628ee705a44b717448adce683c7f92fff182bb245b84b2",
+        "references": "3d63fa1c3defa026e70a6a7d6dd9e21f7b53dc6e85ea7daff383a3b76216e1a0"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5121",
+      "latest_markdown_sha256": "665a18fb2b8798efb6ade8a1e999d9c8ad0554a3761470ccefbdf1ac624df79a",
+      "markdown_sha256": "b1438cc06af1126f7458c42bdffb3204225eea8868da0727b0fae4b6a74c255e",
+      "media": [
+        "5420607b3593aee9edf7c6c62cde871a9fe784263ac564a1b87d4a5031d790f8.gif",
+        "96fadf014591ff275380e237765ccbed29c0a063998776d470666640aeef250f.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "도로 포장 설계",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 35,
+      "source_id": 5121,
+      "source_sha256": "2d0ad88c5781b5ff6bec51db6b2d2daf4f9526d56292f77811cfae0814492650",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2050%2000:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

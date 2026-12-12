@@ -1,0 +1,46 @@
+{
+  "code": "KDS 44 20 20",
+  "latest_key": "2023-01-06-5111",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2bc13c9f7a39a7ae57ca92ca31a7eeae9e24d357220f310f003e779bb9f5e557",
+      "api_updated_at": "2023-01-13T16:46:00",
+      "code": "KDS 44 20 20",
+      "derived_sha256": {
+        "catalogue": "c1e4eb091acdd37ff37909388eec9291b40bc15fbf7cbf65fc82eaf79f1ba39b",
+        "keywords": "57a69b7b69ce802da9b40029d417caf30a8cf87f31b4982e0407928eef93e573",
+        "references": "d28af3fa51143d14f7ac72df5764c205a49e835c826705a338f78a2412d4b55b"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5111",
+      "latest_markdown_sha256": "a0e56fd96d41adf745495f327b3afda8e8a10daf4f234890bfed6fe47cb14162",
+      "markdown_sha256": "419b15fb88cc62af9c10be2796d0128955e31e16e852381bd4fba692fe9bd2c6",
+      "media": [
+        "337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif",
+        "3c6baac1d37fc0b6fd48e8b0aabca74c54ae78342ed6cf66653dd1719403ed03.gif",
+        "48421199a01301854ee8be9f5972d3051eda7ddcb386845961652e7daed4109b.gif",
+        "4aeb23d14b12335c9ed702095ae471ebe4a64b13fbe4ec8a4b0c1d5f1a85fa94.gif",
+        "58c506000617d4d0fb03187d9fce1a4acd81fedc33c7e567eff712c932cf7ce5.gif",
+        "733aa2b8f78ef1c0e5c6b7f857cfb9b62db5add6d3a43787f123ea46ab30d3aa.gif",
+        "757cbd62570d683f721bcf976a79bbc4901dbcb4f5c85e79a16c7d4b4aa58653.gif",
+        "7eab54425b6b016d91d8af28f5bf6f38333b484b2127f1b5044a7ba44ce38bda.gif",
+        "85559fb765f150efb3ee1fe2cbafac6bbd680bf491412155f5f9ba8e9bf5ff9d.gif",
+        "9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif",
+        "b7487f3b0c74778bd0af40a1779b6d77c983469251e562e76226a4d58b162019.gif",
+        "cd4719905a953c2da8a3c24dc24ce5f9784f450393389a40e6371da1f4230400.gif",
+        "e57f5edbee3635d96d7b697158b41f3723c3923210c2b6289d0f68165a6dab42.gif",
+        "fe2c312f8b501c5c5899a7563692e8250a985e204a8ddd77e1f92b0a84593897.gif"
+      ],
+      "media_occurrences": 14,
+      "name": "입체교차",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 101,
+      "source_id": 5111,
+      "source_sha256": "f91a343f8273de76ab977c82dfe9a52dcfdcee14d9cd891dadb88b71cfcae581",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2020%2020:2023-01-06",
+      "table_count": 17
+    }
+  ],
+  "schema": 1
+}

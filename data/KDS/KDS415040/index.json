@@ -1,0 +1,31 @@
+{
+  "code": "KDS 41 50 40",
+  "latest_key": "2022-10-11-5033",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ddc2076b9858a82070adcc063ef5659ac254a4406ec2cdcc712991ba823c51ce",
+      "api_updated_at": "2022-10-14T10:17:00",
+      "code": "KDS 41 50 40",
+      "derived_sha256": {
+        "catalogue": "a49da025e5eeb79675583da8c7312ace925ee3e18e8c3708109d13561a5caff1",
+        "keywords": "cf67c21adec4c31728ae4a5b341d149ed79fd326590b8731747c4d792e96df14",
+        "references": "42b91978a656782d550e79c3012d3652b114b22fbb18d7cd00781571a89798e8"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5033",
+      "latest_markdown_sha256": "f058dd54788c4a97782756ec851ca4078db90920887c9faca46d8c9a030da539",
+      "markdown_sha256": "f058dd54788c4a97782756ec851ca4078db90920887c9faca46d8c9a030da539",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "목구조 내구계획 및 공법",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 24,
+      "source_id": 5033,
+      "source_sha256": "2f773249cbb3a4b2d46ddb80aea5f5198824b716bb9c1ca98413b6a513287a02",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2050%2040:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,38 @@
+{
+  "code": "KDS 41 50 15",
+  "latest_key": "2022-10-11-5030",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f260011f1b429e0b671029c93ec784725e0f481ba974a47fa025197969c9bf3d",
+      "api_updated_at": "2022-10-14T10:14:00",
+      "code": "KDS 41 50 15",
+      "derived_sha256": {
+        "catalogue": "95b182f60a8eb2375a9ffd6ee71d2c23c8ae308b05fc4e2bd5ef3559c8452bf1",
+        "keywords": "a2faf7547edddb691706f4ac2a7a92cf0e41814bb6f8e94aca916f9cbea73201",
+        "references": "724512710190168117df698d5a88c89e89ba29ba548bb939c033d5ee069137b7"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5030",
+      "latest_markdown_sha256": "4abcad6c8f91ec8109f99663d0d8238a95b228c78f30235c605f0f015cc5dc58",
+      "markdown_sha256": "4c3e2e8db7fa37569b20a9e22097b4d9f04b7592cee554a4003382552c015952",
+      "media": [
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif",
+        "654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif",
+        "b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "목구조 설계요구사항",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 88,
+      "source_id": 5030,
+      "source_sha256": "b7890af1444e41b67a86988fd79301beb5905e0336b05743d8bc87def01afb6a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2050%2015:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

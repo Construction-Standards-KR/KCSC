@@ -1,0 +1,31 @@
+{
+  "code": "KDS 44 40 10",
+  "latest_key": "2023-01-06-5116",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "84af47171fc0775b9e444e4ca2ac06e65a44966fe37a18ec164d472ab5755df3",
+      "api_updated_at": "2023-01-13T16:51:00",
+      "code": "KDS 44 40 10",
+      "derived_sha256": {
+        "catalogue": "09f69f402d54c25bdb6970e2f11949091c49e5622d1198781d355469a55987cc",
+        "keywords": "9652ec0764fc655c4dc6f8fc724fb4e862d3b4748782d42103a62d162160b8aa",
+        "references": "e4609f5e74272f8eea31b57b54074060f3540150f15f589c550a5b8f6d8ec94f"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5116",
+      "latest_markdown_sha256": "24e89d6d486a4d2ea603a46f3a6c30b6fba3eb46fd68e5cbac833bd54ce3d9c0",
+      "markdown_sha256": "24e89d6d486a4d2ea603a46f3a6c30b6fba3eb46fd68e5cbac833bd54ce3d9c0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지하배수",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 27,
+      "source_id": 5116,
+      "source_sha256": "343ef7c0fc25cb0f8263237630072a24f81010973da97b8d3d8499c9ab5809ec",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2044%2040%2010:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
