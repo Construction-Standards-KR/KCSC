@@ -9,11 +9,12 @@
       "code": "KCS 24 40 25",
       "derived_sha256": {
         "catalogue": "0f3bfee1032bbe2a2253337849603c46559f0b6b04045edc7e539672dfe4b5b7",
-        "keywords": "6d1ef2a451d3e2d67158461af9a8cd29c68d897669c0a745d90debbf531fc943",
+        "keywords": "acbeba9acb1137ed74dc1d55daa34fea3a1eb6daf8ddf32ebc4899672f76a31a",
         "references": "0d6573be438f4c01cf665ae684937fe848b6bb293b01c6500e4cc7168ce5d533"
       },
       "effective_date": "2023-09-12",
       "key": "2023-09-12-5190",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "2205f86e88775079931c8de0a8a1296dc477eb20982bfd9fcac67577fde1c9c2",
       "markdown_sha256": "2205f86e88775079931c8de0a8a1296dc477eb20982bfd9fcac67577fde1c9c2",
       "media": [],
