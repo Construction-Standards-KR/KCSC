@@ -1,0 +1,166 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 41 80 01 (1.3)"
+      ],
+      "source_code": "KCS418003_0103",
+      "target": {
+        "appendix": "",
+        "book": "KCS418001",
+        "code": "KCS418001_0103",
+        "id": "KCS418001_0103",
+        "kind": "section",
+        "revision": "2021-08-13-4709"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 80 01 (1.4)"
+      ],
+      "source_code": "KCS418003_0104",
+      "target": {
+        "appendix": "",
+        "book": "KCS418001",
+        "code": "KCS418001_0104",
+        "id": "KCS418001_0104",
+        "kind": "section",
+        "revision": "2021-08-13-4709"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 80 01 (1.5)"
+      ],
+      "source_code": "KCS418003_0105",
+      "target": {
+        "appendix": "",
+        "book": "KCS418001",
+        "code": "KCS418001_0105",
+        "id": "KCS418001_0105",
+        "kind": "section",
+        "revision": "2021-08-13-4709"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 80 01 (1.6)"
+      ],
+      "source_code": "KCS418003_0106",
+      "target": {
+        "appendix": "",
+        "book": "KCS418001",
+        "code": "KCS418001_0106",
+        "id": "KCS418001_0106",
+        "kind": "section",
+        "revision": "2021-08-13-4709"
+      }
+    },
+    {
+      "evidence": [
+        "표 3.1-1"
+      ],
+      "source_code": "KCS418003_030101_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS418003",
+        "code": "KCS418003_030101_05",
+        "id": "KCS418003_030101_05:table:3.1-1",
+        "kind": "table",
+        "number": "3.1-1",
+        "revision": "2021-08-13-4711"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 41 80 01 (1.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS418003_0103",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS418001",
+          "code": "KCS418001_0103",
+          "id": "KCS418001_0103",
+          "kind": "section",
+          "revision": "2021-08-13-4709"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 80 01 (1.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS418003_0104",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS418001",
+          "code": "KCS418001_0104",
+          "id": "KCS418001_0104",
+          "kind": "section",
+          "revision": "2021-08-13-4709"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 80 01 (1.5)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS418003_0105",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS418001",
+          "code": "KCS418001_0105",
+          "id": "KCS418001_0105",
+          "kind": "section",
+          "revision": "2021-08-13-4709"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 80 01 (1.6)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS418003_0106",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS418001",
+          "code": "KCS418001_0106",
+          "id": "KCS418001_0106",
+          "kind": "section",
+          "revision": "2021-08-13-4709"
+        }
+      ]
+    },
+    {
+      "expression": "표 3.1-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS418003_030101_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS418003",
+          "code": "KCS418003_030101_05",
+          "id": "KCS418003_030101_05:table:3.1-1",
+          "kind": "table",
+          "number": "3.1-1",
+          "revision": "2021-08-13-4711"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS418003",
+    "key": "2021-08-13-4711",
+    "revision_date": "2021-08-13",
+    "source_id": 4711
+  },
+  "schema": 1,
+  "unresolved": []
+}

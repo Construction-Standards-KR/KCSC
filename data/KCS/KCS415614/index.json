@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 14",
+  "latest_key": "2021-08-13-4701",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ebf9f502adf83acb46f5cdf012156272bf1f31698fef719ef792cb5f3546ec57",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 14",
+      "derived_sha256": {
+        "catalogue": "c7bf581610be5091391033b515f59488f82681b05efc78bc8bc2e6b87ba07063",
+        "keywords": "ee1ba5ce2456a22fd1ff5ab1c55ed18f25037f181db7316c5afcc7700100cded",
+        "references": "9a90266d8c6945134706df6b9eef197cd6e7feffa38de23262e00150e116fafa"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4701",
+      "latest_markdown_sha256": "9c3ea9189014aff8b07adfb261cb2e7e92be20c6bf06f8e79a13c7ea2f0df4a0",
+      "markdown_sha256": "9c3ea9189014aff8b07adfb261cb2e7e92be20c6bf06f8e79a13c7ea2f0df4a0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지붕 부속 자재",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 154,
+      "source_id": 4701,
+      "source_sha256": "27723f83bb1853c74ece8b8a26f4ca1f2be9ad0e540b76c57d14f082d8d79044",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2014:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

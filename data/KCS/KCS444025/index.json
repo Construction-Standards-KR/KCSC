@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 40 25",
+  "latest_key": "2023-01-06-5086",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79989ed5fff98383a7b3f49c13ed3bb68a8e5198bbf96f6b8c63c18a8f1a457d",
+      "api_updated_at": "2023-01-13T16:28:00",
+      "code": "KCS 44 40 25",
+      "derived_sha256": {
+        "catalogue": "110a6e9b9ca4a6de0cb0111ce65a61463d9e8eb349e23b15f50faa86b67977a8",
+        "keywords": "cf58e0367998175189ba13beda40c9e5b545a18b528d1971fa270f3c059b055f",
+        "references": "f4b7fb9351471a2f06d12ffc0dd17554fbdb9ce682c72942115f237c3a9bf996"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5086",
+      "latest_markdown_sha256": "0e9d3ed06a3c4a83644e8679daa795be1ca87e28675bb2844503f4c15b6cf998",
+      "markdown_sha256": "0e9d3ed06a3c4a83644e8679daa795be1ca87e28675bb2844503f4c15b6cf998",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지수공",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 11,
+      "source_id": 5086,
+      "source_sha256": "421c912df3e5944dfc64229e2f604d7326419141d74f0054dfbf797617db9ef3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2040%2025:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

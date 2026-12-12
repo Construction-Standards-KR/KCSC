@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 09",
+  "latest_key": "2021-08-13-4696",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b5d637e8b5e1dfd94e84c8e70ff88e99197ade6550003fe140e618943767e1f1",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 09",
+      "derived_sha256": {
+        "catalogue": "2470a1114eb9b985b7df94dd41bdf262c0610c458b070045fa660791df03b11f",
+        "keywords": "e52d75c62f7c0a2d9c43ed91cc90c2f7cf88b8b58a7d8f8094c7f4d5ea58a9d5",
+        "references": "e9dce627358d006509db10d60bb359b2d8e7fd1715a1f6df99c9e5837299e4d0"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4696",
+      "latest_markdown_sha256": "3863c7b3bef7bfe21e7873dfad4f524e04f55a77cb06a5828f5b64854de14fe7",
+      "markdown_sha256": "3863c7b3bef7bfe21e7873dfad4f524e04f55a77cb06a5828f5b64854de14fe7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속 절판 지붕",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 33,
+      "source_id": 4696,
+      "source_sha256": "d518a3d9e95f89983b38a86664a4186aaae895eec2a3d5e706ac36c51074f12d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2009:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

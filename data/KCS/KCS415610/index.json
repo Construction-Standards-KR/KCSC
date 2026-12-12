@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 10",
+  "latest_key": "2021-08-13-4697",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3ff028da3bd785d1e85e1046bd35a7c10632036e911fed0eade84bd6e318fc5f",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 10",
+      "derived_sha256": {
+        "catalogue": "abcfe38d5cf673a3c23319f2faac7816e840bee8aea3bb2899b5336d6c6aada0",
+        "keywords": "6266b2887122aafe5e41f9c54a3f8ab283219ba0017a586d7da1ee063229657c",
+        "references": "9adae0766267763a4fa1c1393b6774550c7b698cff33f57098a8b825e1f63cb4"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4697",
+      "latest_markdown_sha256": "06dc2a8ef1243d279dbf40c7d40f82d7e958ed9dfb19cfa45652292582bb4e08",
+      "markdown_sha256": "06dc2a8ef1243d279dbf40c7d40f82d7e958ed9dfb19cfa45652292582bb4e08",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "이피디엠(EPDM) 시트 지붕",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 169,
+      "source_id": 4697,
+      "source_sha256": "ce64917b325ad327e3fd8ef238799cc6aef61bb938cb8d0eef56eee84fee5fcb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2010:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

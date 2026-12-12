@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 55 10",
+  "latest_key": "2023-01-06-5092",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "84f89cf56a09883822f09895af3ec19297227e061304b56ff68bcdba73e52c49",
+      "api_updated_at": "2023-01-13T16:32:00",
+      "code": "KCS 44 55 10",
+      "derived_sha256": {
+        "catalogue": "a03e4ab3591a8617dd47f30ca677a85a44b46bafdc0e8ccc957cf560e16bc6af",
+        "keywords": "91956a7fcbbaac7b82687843ff2fe82facd1d6f3e00f82d88d02884a30f4a883",
+        "references": "52480d237ca16f01e1fede445bdaf7a3d8f2025f805fa06d5b470939be11981c"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5092",
+      "latest_markdown_sha256": "32e14178afd400277f6134d1d1081afe1f2d91dfe737e7b5ba0851aaf3e27e0a",
+      "markdown_sha256": "32e14178afd400277f6134d1d1081afe1f2d91dfe737e7b5ba0851aaf3e27e0a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "역청재",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 60,
+      "source_id": 5092,
+      "source_sha256": "1ca6c6249e3a0b51deed03214b27ec67ee7de14163fcb5013d0b75f67d5d69c7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2055%2010:2023-01-06",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

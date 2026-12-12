@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 03",
+  "latest_key": "2021-08-13-4711",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6124a8ca36a3a10c51d59d70f693357abd95871ec2415df6c60d5ba3f6634805",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 03",
+      "derived_sha256": {
+        "catalogue": "f79d1c63603f28cb80e5e81fd81a775f1d9e8242a655fa11b2c6125e2883e0ca",
+        "keywords": "d20087be63fb2a9677190b4d514d3ba33538c21d17b2b3383c4c65430b474b62",
+        "references": "9d9a9d97414364b63c2e51f7549363be90faa75351c6318b305849ff15fca597"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4711",
+      "latest_markdown_sha256": "a43df7312f9786b1b417eadd98f374bef5037ed08ff6b2393205e331401c334f",
+      "markdown_sha256": "a43df7312f9786b1b417eadd98f374bef5037ed08ff6b2393205e331401c334f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 배수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 75,
+      "source_id": 4711,
+      "source_sha256": "f02b717855138848258809f1439c63e8d1736c5f2faac11c3be770b29554e0c8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2003:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

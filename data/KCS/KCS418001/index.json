@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 01",
+  "latest_key": "2021-08-13-4709",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7a49aec25afd44774e2c5625c49ef19c9dfdc72ab54d2993dc1689a00d94e6b4",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 01",
+      "derived_sha256": {
+        "catalogue": "b89439433699ff9cd7276569b658a76e0a80f839f03d2447bc6bf10c6c81e7e7",
+        "keywords": "b56287d01dc0bf4b283e154d4694412c1bf965708b17498de5ee05f783c95ccb",
+        "references": "2e80ec6050bc736d65807008761329d8a21a2c0efe8f31df0daf3ae3c310d822"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4709",
+      "latest_markdown_sha256": "d6adb45d3f3d13c6ad87b0e5c496ac27b094646c412bc3bf06d90ae7469cdb8b",
+      "markdown_sha256": "d6adb45d3f3d13c6ad87b0e5c496ac27b094646c412bc3bf06d90ae7469cdb8b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 부대공사 일반사항",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 49,
+      "source_id": 4709,
+      "source_sha256": "0f8f2cd81329cb184ccfcaf9cc650f4bdec513b20568a6f052a2c1a0c5cf3c8c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 55 07",
+  "latest_key": "2021-08-13-4685",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eea1c75433f42f8f75387ee092507f32bde03775ceabd1bd5b4b4244d9742cf7",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 55 07",
+      "derived_sha256": {
+        "catalogue": "b52340c2118d096dd1321e115482fea2efe942bdd4dbe3a65ed692f406b5d6db",
+        "keywords": "2e92345ee8bd63aa1f90f66114ab3b7719cba1b7fb68e6d1058d7f23a50d32ed",
+        "references": "722ea71f6420cefa0202ff5cad0d5dae3742d9b21ac84ab2337127fd1837d937"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4685",
+      "latest_markdown_sha256": "1fde80c9d8f5bbccd8f60e6c696fc6f0323b66f8d992d31730aa6f9adfa4e7ce",
+      "markdown_sha256": "1fde80c9d8f5bbccd8f60e6c696fc6f0323b66f8d992d31730aa6f9adfa4e7ce",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "스테인리스 스틸 창호공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 35,
+      "source_id": 4685,
+      "source_sha256": "501f65496b93ab02f35b20e3b9df083ed149e9e2a3182390b5f0456f64cca7fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2007:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

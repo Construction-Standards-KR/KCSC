@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 70 02",
+  "latest_key": "2021-08-13-4704",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ec7823f3497bc572384502e13ed83b722270ddd2bc97d97656eed7e418ea0619",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 70 02",
+      "derived_sha256": {
+        "catalogue": "0e574c7789ae273e0d2c5f08b5ef34f00bc8904adaa32eb1048efc16ff67c7fe",
+        "keywords": "f45464463ca5bef5591c556ade2649a415721d1e1e974b5b637f83edfbd6bdd9",
+        "references": "0f9a6873ea80ff6f3654436cb2bd6afda37e9be3a6bff7fac8691daf11f5455b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4704",
+      "latest_markdown_sha256": "fbff9c9352c267c2acde8b585ebd4d70bcd874e533f1b65652dab5149126f588",
+      "markdown_sha256": "fbff9c9352c267c2acde8b585ebd4d70bcd874e533f1b65652dab5149126f588",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "막과 케이블구조공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 372,
+      "source_id": 4704,
+      "source_sha256": "6e8b4fcd703516a7a84d952f63b4cb078279528b5c158c39609b0956d2f6f4a2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2070%2002:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

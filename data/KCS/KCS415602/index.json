@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 02",
+  "latest_key": "2021-08-13-4689",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "acc2fb6c20303ee4c3a3e0acb1249f215ad2c1065d9184de5cb51b53464c1208",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 02",
+      "derived_sha256": {
+        "catalogue": "ded5066de394953cbb49a6803749a09a4530789c0a0faca1c360537f6fb31304",
+        "keywords": "e6094798be6fe7e4c3f86c4aaf63db171b50385adf6375b5dba4cc3e1412bcfb",
+        "references": "70066638a5d28b9e2ef49b0f44104508850223141085ffbe2a25a31a3a9eeca9"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4689",
+      "latest_markdown_sha256": "13f5889df13197bd2edb5b2dbfa9d1211e802d3c403ca32a387b170358cee98a",
+      "markdown_sha256": "13f5889df13197bd2edb5b2dbfa9d1211e802d3c403ca32a387b170358cee98a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "점토 및 시멘트 기와",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 70,
+      "source_id": 4689,
+      "source_sha256": "849f2ec6aa42119f80d7ec70cf3e6a04d903d84d2525ef5dc0fbc6609acf83fd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

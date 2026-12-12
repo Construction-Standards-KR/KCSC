@@ -1,0 +1,35 @@
+{
+  "code": "KCS 44 60 05",
+  "latest_key": "2023-01-06-5095",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "20cd6cbc952b92b43eb541695dea5df72ab78adb491711cfcce4f2a1d04afe91",
+      "api_updated_at": "2023-01-13T16:34:00",
+      "code": "KCS 44 60 05",
+      "derived_sha256": {
+        "catalogue": "2a0f9821df3f860bb81aed925c14c9c56fd7f86df99f654504982d4085977eb9",
+        "keywords": "aeb4d4058ff2c07664d9998180a77daa53978fa65686bacb8b07154ad5c0ed20",
+        "references": "9ed37860efb30435484a31a482f20169835dcb97b39a00d30cec1cf48fbee7ac"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5095",
+      "latest_markdown_sha256": "85cd379dd5c21a1f4598ea4b5c6d14d048704b73521d0f2892cbea1096a0b736",
+      "markdown_sha256": "0d44461073c9f36a4926480f03c1ab5f3279221db126b0c0c01aa1760ab3e9a9",
+      "media": [
+        "019b9f63a336e43b4bd2c7ddf3d59fa9aa554169047a1b3ee44595b682de385f.gif",
+        "2bb2e9ea34c8c472f3cf3f75715548998a992017db091129dde1d36a24ca4e1c.gif",
+        "94a3520b8eafded91c145884b635c85178c72c6b72935b86d3c9a3ea890efb80.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "도로안전시설공사",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 592,
+      "source_id": 5095,
+      "source_sha256": "616edd584ed3506a3dc20f68af0cff7ca4593a625de9e6eed5062cf35079713a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2060%2005:2023-01-06",
+      "table_count": 36
+    }
+  ],
+  "schema": 1
+}

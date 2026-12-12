@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 05",
+  "latest_key": "2021-08-13-4713",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cf7fa9877be8b057c9b84bb79e6bc522a97d2a01a57937d4fa98e2546ad4356f",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 05",
+      "derived_sha256": {
+        "catalogue": "fbec5dd2b2f5dbcdcd55a80eacff71a51e1c342b77d2e628bc86d521bd0a13c8",
+        "keywords": "eb5c4d3eb987cd6c6dd9bc4950f03b903985298c6db275ad3e7da75ec15470f8",
+        "references": "c1639fe8697a6365c71e0bd7414195323e1d1683949277f04e2ad8b437a37ec2"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4713",
+      "latest_markdown_sha256": "c49c5857b4acc3e1ffad8955afe2da3aa8162c054bb39092cd5f3fa806169247",
+      "markdown_sha256": "c49c5857b4acc3e1ffad8955afe2da3aa8162c054bb39092cd5f3fa806169247",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 정화조공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 23,
+      "source_id": 4713,
+      "source_sha256": "bf630b0b13bdaf2662b2888bb4672ddbb378bf37c7df4dea7c28fc91b67ae8c0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2005:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

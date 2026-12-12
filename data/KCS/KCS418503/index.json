@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 85 03",
+  "latest_key": "2021-08-13-4720",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e680f5ac2c80241c70724e8f7be7d308cfbfec4b1835a33b8ce6d04f0666b226",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 85 03",
+      "derived_sha256": {
+        "catalogue": "f2ab52dda155adb772089967fe2466ada10f0d346fd060ed1b41284f1c76d447",
+        "keywords": "fbb43b8c2bcd16de7b62f8df6aa9b7fb5f62f1030d9a20ac764f829f27deab67",
+        "references": "d1e2be01742261e175dd75fe117fda90edc5cdfb9019eac3becfbe88cd0ae2db"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4720",
+      "latest_markdown_sha256": "ad54eee1ced2bbb98cb8598845b75c419d9b104b3b77cf942195180cbcbbb7c2",
+      "markdown_sha256": "ad54eee1ced2bbb98cb8598845b75c419d9b104b3b77cf942195180cbcbbb7c2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해체폐기물의 처리 및 자원 재활용",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 33,
+      "source_id": 4720,
+      "source_sha256": "677042b0800b3c581588dd145fde6c730d395b4cbec12062a78b61408347d3fc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2085%2003:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 70 01",
+  "latest_key": "2021-08-13-4703",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65d5f69440b0f57f67e27cb6bb9e9af0760becd68be71afa82058b7f6f36435b",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 70 01",
+      "derived_sha256": {
+        "catalogue": "07ea7cab657711fe2e0c083bc8faf44283c19c700c65822e4f62684016bf885c",
+        "keywords": "346ce7ba510f264b15a5497d5ac1412e8f25ef02bef609f0b749297bc874b7fd",
+        "references": "6a8b8438d8a4aa8a2a4a629d3c91dbac09e05bb53218775715467cf15e68c96a"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4703",
+      "latest_markdown_sha256": "869acbb1bd8921031f41ed1b56d26e45e17677a51492526dad424f49af37c4f2",
+      "markdown_sha256": "869acbb1bd8921031f41ed1b56d26e45e17677a51492526dad424f49af37c4f2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "특수건축공사 일반사항",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 84,
+      "source_id": 4703,
+      "source_sha256": "34f5b0c5f356188ba035fc6fa742e15a0746f61cb52e41eddceb0a3ec351de40",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2070%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

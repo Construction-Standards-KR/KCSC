@@ -1,0 +1,40 @@
+{
+  "code": "KCS 41 70 06",
+  "latest_key": "2021-08-13-4707",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "01e4cbc239f1a1d6c1f376c51d4723194a2ea25778c998c1aa2bf7a57eb744a8",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 70 06",
+      "derived_sha256": {
+        "catalogue": "ab0a17980b955b0a2048633564cf512b11c6d51ae85ad0f63b8ef3756d8c8fac",
+        "keywords": "1393cff0a7a40335b187cf8bf524e143baca42beb164a84f4ce8ea255c75a5ce",
+        "references": "e44af93acd4e886c97d02fa3b34a65f9db7da8940ef85be61298277b8274bb00"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4707",
+      "latest_markdown_sha256": "eb732bc84e0fffc2a535e503a852d669c8b87ed82e3b90e7b9c80c744440e89f",
+      "markdown_sha256": "5681f19e2d4772f452319722c1a1d9dade586c02d2ae6fbfc475824e19e79d65",
+      "media": [
+        "001cc4a9f0a6b8d5da0d23ea73e1d55d72deb7b21be304371dbe72b4f56ba30a.gif",
+        "1860ec0edd017af2dee022085cf875aad5c88dd491ed49cdf0e203cb165d84a4.gif",
+        "401919192baf3024d4e972ca3c88c7f550e2ca1e2258f6c39c8b321eb32bc11f.gif",
+        "8299f335b39a8c4d8e38f295727855208cd1c4e1517952f7b97e73baa33c6066.gif",
+        "854cc6d3393e398dfba5731333e37285cc3963ae3c9b35e09bedea86ec6d2939.gif",
+        "8b401f0a531e6df80b6059febee209caab748459f64acc6b5da7719014583ea6.png",
+        "e6216860861bbba6daa510181d6d8a98de60e8781b226f3baa3ec87501ca7a4e.png",
+        "ff14331ee09c2d9cf1488811f5b3d4136012f6d1f876f55336034e1a3fb5c234.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "X-선 차폐공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 85,
+      "source_id": 4707,
+      "source_sha256": "720cf6dd5381c0fbf802042fd926c429c2cbab49c93d45e675987844c9bc919e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2070%2006:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

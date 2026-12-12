@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 55 08",
+  "latest_key": "2021-08-13-4686",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3db64d30539e207002171ff0a73bbc30c95e808ccd6331b44d0336ded4e9c9cf",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 55 08",
+      "derived_sha256": {
+        "catalogue": "c153d07018393405c6788c056a8ab0a896fc743b08bcdbfa348109d33f7ac636",
+        "keywords": "2e41120b1e470a673e0d9f941bd38d00364790df25203bbcf1a5f5cc1440b059",
+        "references": "3146e072e90a8162d7f0b7a8bde582c0a943db5a9761b585070ccc68a0e3f85f"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4686",
+      "latest_markdown_sha256": "2091db8fc49f8651e237bff47c5129f61d7756af6d83910d5089ad1155d35ac3",
+      "markdown_sha256": "2091db8fc49f8651e237bff47c5129f61d7756af6d83910d5089ad1155d35ac3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "문공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 127,
+      "source_id": 4686,
+      "source_sha256": "7ae3fa70d5db26e154e7f8be56f4e711205093db8ab7848da8745add2836b04d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2008:2021-08-13",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

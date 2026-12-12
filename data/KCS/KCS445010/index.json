@@ -1,0 +1,35 @@
+{
+  "code": "KCS 44 50 10",
+  "latest_key": "2023-01-06-5089",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f294e46cd0f3e95a3ca631af74f1e00595db6506511d565b87bec175aaaf7a8c",
+      "api_updated_at": "2023-01-13T16:30:00",
+      "code": "KCS 44 50 10",
+      "derived_sha256": {
+        "catalogue": "f9c1ffb65d52eb60924f7e2707be2485749d02bf643c65a454c0f9406b1a6a65",
+        "keywords": "3cb487376c235f9de817c1e7fdbd4472a965be0d080e0dc6800a06dffd7fc249",
+        "references": "5bb7fbb234d3815d3a393aedc2df653b34687fdb85b8c93b5e7f34dcf4dfeb74"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5089",
+      "latest_markdown_sha256": "3c1d5ae0084ed971ecea46ee133855633721cbeb217e46c468fb01dc998673cd",
+      "markdown_sha256": "b8144bdecd7d49e33322233d5b73d88e446c1d82d4a2020e0e11c513904d8f2a",
+      "media": [
+        "007ba45ee1272fe4fabe2e4e765d3e57460a84af147f86677a4d8302befe668d.gif",
+        "04932bef062cd6d405c758c53584d23a0f950da265e544563a00c63365b142c2.gif",
+        "e8a371ee539503c1bd283b25adb835417aaaa4ba1ad9c86d314b1762de90f926.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "아스팔트 콘크리트 포장공사",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 211,
+      "source_id": 5089,
+      "source_sha256": "ed4777bb3ab416e77749d1b95581d438da56c5cc4074d7deec83c60ddd1cf304",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2050%2010:2023-01-06",
+      "table_count": 9
+    }
+  ],
+  "schema": 1
+}

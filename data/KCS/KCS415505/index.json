@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 55 05",
+  "latest_key": "2021-08-13-4683",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4f60281b87a53d43ae1d9b287362c3708e54d682dda1ee048eca52ba074e49ab",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 55 05",
+      "derived_sha256": {
+        "catalogue": "830a36045ad7accd032e40cdfd5a605cba0525abfd5d313a63e17f25b5e43f91",
+        "keywords": "74633177a9a86e4d4c4c6436e3b4ad05e52c9f79e044621273520431f1eb2f3f",
+        "references": "81759a43d5dc5347260fa7dad169800f7ed6e99fb24a62778d7fcdb054bfcdb1"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4683",
+      "latest_markdown_sha256": "284744f612d8c0c2f4fcbc9297ba7448b11398c03a7f08cb253ae6758e2c57de",
+      "markdown_sha256": "6d394f225a44f4b6795f792ac3e74ecfdabd2c4a4249a7e265fea1ef03843d91",
+      "media": [
+        "8019d0e3faf55b8f684e16ff7e92e322f0d6cb5f00cf5c54df2fb3ed20519cae.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "목제 창호공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 103,
+      "source_id": 4683,
+      "source_sha256": "d991893daf9da86a9479f97333aab42bd4a6e28576821e16f391c8a819f0e75d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2005:2021-08-13",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

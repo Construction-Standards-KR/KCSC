@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 30 05",
+  "latest_key": "2026-10-02-6113",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3cee8b88353166328f0036c7dfa27b8d386e40d9f6063d3aabc19213861aabbc",
+      "api_updated_at": "2026-10-07T17:28:32.04126",
+      "code": "KCS 44 30 05",
+      "derived_sha256": {
+        "catalogue": "c3a913c8676bfd47af9ce7887948e2b2bc348674a2b73c2bc69faf25e5a514eb",
+        "keywords": "d2ad885625adaa460a5f491eafa50d9bb33c0dab5493558b2008d7a1360a8e00",
+        "references": "b750cd8d50f2e30006c02b0e7c0287564ad8d942160628e7f0dff743ccf844ea"
+      },
+      "effective_date": "2026-10-02",
+      "key": "2026-10-02-6113",
+      "latest_markdown_sha256": "1d229a5fe4b91cd87b3eafcc62d563bf1466f83d0709a2043a169f6dee8fcfa5",
+      "markdown_sha256": "1d229a5fe4b91cd87b3eafcc62d563bf1466f83d0709a2043a169f6dee8fcfa5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도로비탈면 녹화 및 복원",
+      "revision_date": "2026-10-02",
+      "ruleunit_count": 262,
+      "source_id": 6113,
+      "source_sha256": "48eba400f49b850a5f9979d525ffe6dd913f7fbe86ac5b8a1ee8419e0f6e22f6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2030%2005:2026-10-02",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

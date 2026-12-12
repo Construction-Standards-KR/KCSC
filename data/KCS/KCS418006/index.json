@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 06",
+  "latest_key": "2021-08-13-4714",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "96b7c88e382d2b99ac136e62a8f2aca72ab64dbb9c45320e6c6c4eb7f2a6a443",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 06",
+      "derived_sha256": {
+        "catalogue": "4c5e4bd14dc53ec4716600a0dcab499f079620a1d4063dd42dedf1189cf9289d",
+        "keywords": "84fc2ab431e81afc03af8d9d2d52fc0959ac2e178447a05b636be38527aaca48",
+        "references": "a847b6819b7b4fabc07d0001cea4f5b6b84338dd99d74a993651312df38c2786"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4714",
+      "latest_markdown_sha256": "3de6abb5de472c4730710c6fb6d069758bd95a586b578085ae9c5e27201ccc67",
+      "markdown_sha256": "3de6abb5de472c4730710c6fb6d069758bd95a586b578085ae9c5e27201ccc67",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 우물공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 37,
+      "source_id": 4714,
+      "source_sha256": "2e0c4e459eb847dc55f99cd12115c22e7564be14e2b3fd1ec1c70eabc56168b5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2006:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

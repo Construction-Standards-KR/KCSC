@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 02",
+  "latest_key": "2021-08-13-4710",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8bb8e60bd5f8003676dd23d56020d3bb4736b0905106f92c1dd64ee59cb747c5",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 02",
+      "derived_sha256": {
+        "catalogue": "31ff4f898a960bdd951cf03e024c56923bd87c124335849fc3ef23de98fc4563",
+        "keywords": "358eef20c06226465cc54f3ad4d2b259ec45092c859010e4365453f8ef425326",
+        "references": "e653ae3b8537a5169f79254ba184750871818778b3cb609328ea0faca5c0f638"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4710",
+      "latest_markdown_sha256": "8c877327988b919c735a0e22127811ddadf3571b119133cd38b7c43cc8b8264e",
+      "markdown_sha256": "8c877327988b919c735a0e22127811ddadf3571b119133cd38b7c43cc8b8264e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 대문,담장,울타리공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 84,
+      "source_id": 4710,
+      "source_sha256": "ca3721f68dbe4e9f23e4374470b868f267e60f6ec91312363d13a40c730799c9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2002:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

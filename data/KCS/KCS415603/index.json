@@ -1,0 +1,34 @@
+{
+  "code": "KCS 41 56 03",
+  "latest_key": "2021-08-13-4690",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5ac26f59a4ef76a5ec8e0cd7b648501413946552d8296d09bc6ad663327f19d0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 03",
+      "derived_sha256": {
+        "catalogue": "7c73433e216f57c63d934f6bba375eb87e08b5dc87d2db171f03de3213ae8222",
+        "keywords": "8aad91c61855170bbfce2848cf8308858c6383169a4c6ccc7b4b808dc70efef2",
+        "references": "7523f35c68e59d500a52864e20e23d62c99d1b91cd76dcde0068c02eb4fb834c"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4690",
+      "latest_markdown_sha256": "a26850bc6a6a1cb570eaf221e9889f922dc80a3fcf7e5b0990e641bba7c58bdd",
+      "markdown_sha256": "7be7b4e1339bcda155079333b86cb872514c82b7460574cf131f6edb6048e9a5",
+      "media": [
+        "117cbd3efea9d8c2cc6c3eaf98891d4fd21ada88acd22b873485014bca571c4a.gif",
+        "2d30e0144efabbdfe2daac97e37268bdd7ca76826d0c39b9d69f8378708fd3ba.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "한식 기와",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 159,
+      "source_id": 4690,
+      "source_sha256": "ab68d5d47872e9b24bcf04ad0e8de81e88aa1e8ace3e1e15ca182519dff1b334",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2003:2021-08-13",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

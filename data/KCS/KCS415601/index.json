@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 01",
+  "latest_key": "2021-08-13-4688",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0bced6cafa161fe0199f4df8e4395eab47dd85573323a026c8cf0967394c92a3",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 01",
+      "derived_sha256": {
+        "catalogue": "f979c4697e2f40a9f5677abe73ce077a4fda5a2cf588fa2d89949a7768e25a9f",
+        "keywords": "7e554d3ced79b42c91b0cc11befff1ec6642a84b5c80f6d9c56dda52cf6d8179",
+        "references": "8b655b33b34ada1fa4822d8c20e88cf8c858f62c703c27cdd43fe06a9264cbf0"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4688",
+      "latest_markdown_sha256": "159f6c6a47439568fd467c7ae64b687877999bb696e62e2df18f513c3ffce5ab",
+      "markdown_sha256": "159f6c6a47439568fd467c7ae64b687877999bb696e62e2df18f513c3ffce5ab",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지붕공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 154,
+      "source_id": 4688,
+      "source_sha256": "c093bdd6032a93b684a67e307326fbcba5eaa8b1e2895917cc2cdd6888ec0f6b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

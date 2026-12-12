@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 80 07",
+  "latest_key": "2021-08-13-4715",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5bb9877e703d9ef78c31632c487d8a680fac4aa318d0651866692951113d7f64",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 80 07",
+      "derived_sha256": {
+        "catalogue": "a9cf86dfe8250c44064c86a4ac160082a3caca4bd3c445c6c100f562f26c8605",
+        "keywords": "4b10b500f063603ef13f907e795cbf68ceaf35197f6db98728ca9230c334b4c4",
+        "references": "aaefd8812f08fc9d9ce6fa5e6a1162e5774263a1ed06bc43904e689d4ac02e85"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4715",
+      "latest_markdown_sha256": "c51f5762662cdcaf3074e2d6e4df4a5ece7dd54a651839870c8d87298b6eaeb6",
+      "markdown_sha256": "c51f5762662cdcaf3074e2d6e4df4a5ece7dd54a651839870c8d87298b6eaeb6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 굴뚝공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 48,
+      "source_id": 4715,
+      "source_sha256": "fe48319d4ea544a216f74c590dc7320d9e6938b5b3dd18a7e9ec68c0ed519a3c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2080%2007:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

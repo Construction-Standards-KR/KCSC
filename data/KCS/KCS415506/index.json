@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 55 06",
+  "latest_key": "2021-08-13-4684",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4445580422da8774d767a855551c2086a212ce4d91e259ed0a7dcffde017a9c5",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 55 06",
+      "derived_sha256": {
+        "catalogue": "e7373676394da93e78c67690eb2ccdbe9ad1046acddaa2b1771b0bc7380f0e4e",
+        "keywords": "33e954c92ebb03d76f9d2ea45676d1c1ba92bd79b3220009fb12b95a8fddd610",
+        "references": "dede3ff7d4e810d791a20761854109ed8f8ae26af4a05721105cdd48f227669c"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4684",
+      "latest_markdown_sha256": "1bc54c718e3b77af0f9e53a7d03d693e0168a75473a404d72ca9efc3abc9e961",
+      "markdown_sha256": "1bc54c718e3b77af0f9e53a7d03d693e0168a75473a404d72ca9efc3abc9e961",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "강제 창호공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 52,
+      "source_id": 4684,
+      "source_sha256": "ef91731687b36b4a13e62f226d84e91e74b4532729b3dc3e9d121b69d772a1a0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2006:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

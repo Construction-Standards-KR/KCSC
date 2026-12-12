@@ -1,0 +1,35 @@
+{
+  "code": "KCS 44 50 05",
+  "latest_key": "2023-01-06-5088",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8ab6b08f7b9494c8ca629344b7094f2a66df36e8795307569a7722b88a9f7954",
+      "api_updated_at": "2023-01-13T16:30:00",
+      "code": "KCS 44 50 05",
+      "derived_sha256": {
+        "catalogue": "4fc9702e49b1da76acd7f0fa00cab9dde9a5d508f51ddea140e96fd47ec9804c",
+        "keywords": "cb449b0115b4c738d776829c6a2992a65aab5c353f6c70d2985ea10fd70190fe",
+        "references": "ec533a536667ebb54b527d7469302366800b7238058ac288d6f7645e7ad34dd8"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5088",
+      "latest_markdown_sha256": "e13fc796d5d3ce3c304a0eb4e136587560b1b7623ce57622f59a9b9016799333",
+      "markdown_sha256": "043ae21b4dee7c62442f61df0886e60a1db8a8330a1d53e961ea633f0f673dd7",
+      "media": [
+        "04932bef062cd6d405c758c53584d23a0f950da265e544563a00c63365b142c2.gif",
+        "484aac3bcf04b600a4162fcb1905764c9e65cabf5d609426075d162b93e8e33a.gif",
+        "e8a371ee539503c1bd283b25adb835417aaaa4ba1ad9c86d314b1762de90f926.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "동상방지층, 보조기층 및 기층공사",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 254,
+      "source_id": 5088,
+      "source_sha256": "695f4e5783a916f1fc5fe508a97ae1a297fa883175bf89181ebddbe211e79048",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2050%2005:2023-01-06",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

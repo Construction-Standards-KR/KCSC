@@ -1,0 +1,42 @@
+{
+  "code": "KCS 44 40 10",
+  "latest_key": "2023-01-06-5083",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0e44fbd70e7dbb502299a3f9bf014552ecac812e43a7c60ebdff88e9a8071888",
+      "api_updated_at": "2023-01-13T16:23:00",
+      "code": "KCS 44 40 10",
+      "derived_sha256": {
+        "catalogue": "8ff854025098b1f39b6e6e9d649146d02bb2d4d6539991a72f257518e65191f8",
+        "keywords": "1468795e4a887bde456f002f49ca1999321ac05ddddbce431a222d99cb89079a",
+        "references": "cf8abff8147c73237288e70e1f746f0aae5758b73b02aee3eee4495c0c60001b"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5083",
+      "latest_markdown_sha256": "580408343238fed8a160aea5065d3e48bd017b7e558575b1a697dfe93b879fe2",
+      "markdown_sha256": "bc743d6e31904352da194f87c248a3dd82fd225ae34052ccfe870d8849d01061",
+      "media": [
+        "12eae31c4b916016a663d3139bd94c451b3b2bd267e6c0d42c8656567468b53c.png",
+        "2f97d1dae5ec6bab27cc73135e1c52e56baf3a27e2b9145cf9a5ed062db13eb8.gif",
+        "417b2a01098ef6934829a09203d4caeb88522da0b8386c69058f983fbcac3b84.gif",
+        "4305134204a94cdcbe94d52aa5034a343bec937f3e6f5a23126d0e464f7d3558.gif",
+        "5fe20e6f923e84d7517e4a54d2344fdd5f0dec6a003a0439147706fc45eadd7e.gif",
+        "64192f6fbddc15c130d0d6a2dcc7a3af38ef4135bfb6df44574f8a7508bc9c7b.gif",
+        "6c1e1bc8b42e78250dfbb068a4b76bc786145ff2198280aafc67777d7d86864c.gif",
+        "d123d8cd57cd5ed6e11a73ee7185d442e4b5243eca0f4017b88e10cfa472f3f0.gif",
+        "e31d914290880c0875e7bf737e58302f2913cdafdf3975f929b70a521dce28f0.gif",
+        "ebe558323c4d5461319d415d2c27acc6a2654f4079666d3c548449b96a35ddf5.gif"
+      ],
+      "media_occurrences": 10,
+      "name": "배수관",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 93,
+      "source_id": 5083,
+      "source_sha256": "d552ba836284da14e97263fef686834e25fcebf8774a16a637105aa5777165d9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2040%2010:2023-01-06",
+      "table_count": 17
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 08",
+  "latest_key": "2021-08-13-4695",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dbc23ed545d4df40ade2fa3be225debab55d36868966fe18aef0a9195f4944c7",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 08",
+      "derived_sha256": {
+        "catalogue": "89225ac0e2085a77a7fa43cd96ac89fd6c93a842f9cf1c35540d42612a363f7a",
+        "keywords": "9dd6dcd9edc65242948e895d29b037646d2b3097722cf55dd8a7d328339f72b6",
+        "references": "78ed3725172958ad73691b92a0b2f781ac07637ee2d6d5831d44814fedb0aa65"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4695",
+      "latest_markdown_sha256": "40c0f3604812a689c0ad6912deb7362a7e9d69eef4db568a7ebf77683ad8bcbb",
+      "markdown_sha256": "40c0f3604812a689c0ad6912deb7362a7e9d69eef4db568a7ebf77683ad8bcbb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속 지붕 패널",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 190,
+      "source_id": 4695,
+      "source_sha256": "27af75ae5a9555a24dca65fe804c618f22e0c60ea68714a24599c506f5ac6c19",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2008:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

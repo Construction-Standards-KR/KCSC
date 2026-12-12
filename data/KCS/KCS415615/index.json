@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 15",
+  "latest_key": "2021-08-13-4702",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "da9699ac096efc6016812ad26936a807f6db11f929b5aedda3ad4b5116eb04ef",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 15",
+      "derived_sha256": {
+        "catalogue": "5a388eb257d7132eb2912fdc423f31d4448071ef3e75046d19ebcd6f2d8117cc",
+        "keywords": "fbfdda7c06ef0539483c8501b30407dd816d01540503851d9e2995571700f1ba",
+        "references": "ac452609ff31c30c97069bba0c67279e5196c2069857ee9838a9a586da929d10"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4702",
+      "latest_markdown_sha256": "acb9c5a401c6434b9cf026c78ee942d7ef435a51aabbb1da3783faa552219fbc",
+      "markdown_sha256": "acb9c5a401c6434b9cf026c78ee942d7ef435a51aabbb1da3783faa552219fbc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "피브이씨(PVC) 시트 지붕공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 131,
+      "source_id": 4702,
+      "source_sha256": "e8c42fdf7b49bd5c0a084301dbeb0b9dce4ff9f38ba235c525ca6da9b1dd66cc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2015:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

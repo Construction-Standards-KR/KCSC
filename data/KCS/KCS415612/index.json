@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 12",
+  "latest_key": "2021-08-13-4699",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c6b6b851e9a4c31afb19e697d81a6b34836ae5deb7f1a245fd4d4c9c0561996e",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 12",
+      "derived_sha256": {
+        "catalogue": "b467b92e96136b3fa8d4b827bd17c6bb8e00963cf9573228e4831c311621aaee",
+        "keywords": "31e586db87779daa1f3f9a24cf88043cce87eaf3339e0c8ffc57fd583a567554",
+        "references": "4479b4e744f3511827b3500efeed76dc079ca9dc50774102106c76ee479b4535"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4699",
+      "latest_markdown_sha256": "d76abd43c0afca7b1ac403b84f00bdfbd1cf387ef05c9a9c42b6ad446d424902",
+      "markdown_sha256": "d76abd43c0afca7b1ac403b84f00bdfbd1cf387ef05c9a9c42b6ad446d424902",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "아스팔트 지붕",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 132,
+      "source_id": 4699,
+      "source_sha256": "38d2d3bd0aedcd1fad96d13bf6ffa3e8714883cb9daa17b59d6c3bcd8d70037e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2012:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

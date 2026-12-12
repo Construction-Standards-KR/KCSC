@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 85 02",
+  "latest_key": "2021-08-13-4719",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fd82b01ffa34bda4c4af7fe50a610837e310cfb7c7bc3b1b4dbbbf14fab3f6f0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 85 02",
+      "derived_sha256": {
+        "catalogue": "962149a2f4f2b3876d295555a6474336518bd95bd701ca50de6f60e9e5f62206",
+        "keywords": "7d0e4194b81729a8c7dfbd94e92d8a10e3a5c7c5557dda9dacc60ad261147a94",
+        "references": "8d7cd3332f2cf3bed78747186ae24f021d4d2bd764acb8f85804ac1f82b280e7"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4719",
+      "latest_markdown_sha256": "d58fadbe531b7c016fa9a6422b440bfa7a3fa5479e7b8e5fdc7bffc2740ef807",
+      "markdown_sha256": "d58fadbe531b7c016fa9a6422b440bfa7a3fa5479e7b8e5fdc7bffc2740ef807",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "분별해체 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 121,
+      "source_id": 4719,
+      "source_sha256": "f7221b6004186653213ab6129a67678f33e176c5f59945786ba3579525af1b9f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2085%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

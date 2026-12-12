@@ -1,0 +1,106 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 41 70 01(1.5)"
+      ],
+      "source_code": "KCS417002_0105",
+      "target": {
+        "appendix": "",
+        "book": "KCS417001",
+        "code": "KCS417001_0105",
+        "id": "KCS417001_0105",
+        "kind": "section",
+        "revision": "2021-08-13-4703"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 70 01(1.6)"
+      ],
+      "source_code": "KCS417002_0106",
+      "target": {
+        "appendix": "",
+        "book": "KCS417001",
+        "code": "KCS417001_0106",
+        "id": "KCS417001_0106",
+        "kind": "section",
+        "revision": "2021-08-13-4703"
+      }
+    },
+    {
+      "evidence": [
+        "표 2.5-1"
+      ],
+      "source_code": "KCS417002_020502_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS417002",
+        "code": "KCS417002_020502_02",
+        "id": "KCS417002_020502_02:table:2.5-1",
+        "kind": "table",
+        "number": "2.5-1",
+        "revision": "2021-08-13-4704"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 41 70 01(1.5)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS417002_0105",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS417001",
+          "code": "KCS417001_0105",
+          "id": "KCS417001_0105",
+          "kind": "section",
+          "revision": "2021-08-13-4703"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 70 01(1.6)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS417002_0106",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS417001",
+          "code": "KCS417001_0106",
+          "id": "KCS417001_0106",
+          "kind": "section",
+          "revision": "2021-08-13-4703"
+        }
+      ]
+    },
+    {
+      "expression": "표 2.5-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS417002_020502_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS417002",
+          "code": "KCS417002_020502_02",
+          "id": "KCS417002_020502_02:table:2.5-1",
+          "kind": "table",
+          "number": "2.5-1",
+          "revision": "2021-08-13-4704"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS417002",
+    "key": "2021-08-13-4704",
+    "revision_date": "2021-08-13",
+    "source_id": 4704
+  },
+  "schema": 1,
+  "unresolved": []
+}

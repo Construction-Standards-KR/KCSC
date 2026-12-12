@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 85 01",
+  "latest_key": "2021-08-13-4718",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "53bcb2032c12119000e97efe7c58676e76e6c760d34996fbe7c696ecbf6bd8b6",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 85 01",
+      "derived_sha256": {
+        "catalogue": "05eedbcb0444a684f314d8bacf588cdfa8dc2d4959defa3297363cba1ce8f090",
+        "keywords": "dc1f08e76d4d5b5d57824a78988b613e257dca1a9912ad7fd1541181b675ceb5",
+        "references": "fee70609ac3e3595342e2e5d284b2b70c0f0b412a1c253bb00ae8af8086999df"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4718",
+      "latest_markdown_sha256": "a047d472c411bb0b3151aa599c7053549449a3b93a662b4ea0a9957557165252",
+      "markdown_sha256": "a047d472c411bb0b3151aa599c7053549449a3b93a662b4ea0a9957557165252",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해체공사 및 자원 재활용 일반사항",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 295,
+      "source_id": 4718,
+      "source_sha256": "9388d29155d3e12b067ff8e3c5f0ab96c4016dfcf088893629811ccca9c150b4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2085%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

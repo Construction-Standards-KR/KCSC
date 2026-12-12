@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 40 30",
+  "latest_key": "2023-01-06-5087",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8e85f9f694313db8d48e5643ec6fc50808c52db5503e67a47d73b3b1f0ce39a1",
+      "api_updated_at": "2023-01-13T16:28:00",
+      "code": "KCS 44 40 30",
+      "derived_sha256": {
+        "catalogue": "b94da7c1716b4570faa666055fd5aa7cc06ec4895d5af9a8e155a2cda43ce782",
+        "keywords": "d38f74ed9df0df33759617608557b2e99f23d452755dd8cb38ca538641eb6261",
+        "references": "ca38732884813c2972156aaacff16530b27325e7801d80b320a6f6d32183ca28"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5087",
+      "latest_markdown_sha256": "e0e008fa0ddf151a9b9787acc3e5897ad81ab2c0c04fa0e23d6f762549159c05",
+      "markdown_sha256": "e0e008fa0ddf151a9b9787acc3e5897ad81ab2c0c04fa0e23d6f762549159c05",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기타부대공",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 137,
+      "source_id": 5087,
+      "source_sha256": "916fc6fb74802675bb9d78ac6921bbbced10a90f30fc356adf136ff22cf1fa9f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2040%2030:2023-01-06",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

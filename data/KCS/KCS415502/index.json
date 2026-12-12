@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 55 02",
+  "latest_key": "2023-12-19-5254",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "13eebfe5deb6466b57b1828d5986a018098a71e59b3c8e42df3182885ce2b39a",
+      "api_updated_at": "2023-12-19T11:56:00",
+      "code": "KCS 41 55 02",
+      "derived_sha256": {
+        "catalogue": "0353e3944123e2e199ecd21dbcdf1867d2938b648383ea07e143bf86e34940ef",
+        "keywords": "6879435ff9dfb6587e851222efaf3eb7d8c94fb1d8d1907cada5d60c554fc91b",
+        "references": "84193cc7513f20fd569e2faf8a33163009675e7acb909e53dcb7ae91d8a322e6"
+      },
+      "effective_date": "2023-12-19",
+      "key": "2023-12-19-5254",
+      "latest_markdown_sha256": "476b030208312b93b22e36bc5820a5fc11b3b7fd41e9a03854a621a01df2af35",
+      "markdown_sha256": "476b030208312b93b22e36bc5820a5fc11b3b7fd41e9a03854a621a01df2af35",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "알루미늄 합금제 창호공사",
+      "revision_date": "2023-12-19",
+      "ruleunit_count": 52,
+      "source_id": 5254,
+      "source_sha256": "84af4d22cc0ef47af681c6c5d658e7ad7c3161362a5a7fb41d3c09f987d017bc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2002:2023-12-19",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

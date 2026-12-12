@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 55 20",
+  "latest_key": "2023-01-06-5094",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "203a85fa4382fc52a085fe180ac9d777a40ef6539bd89b50e988edc54ad18abe",
+      "api_updated_at": "2023-01-13T16:33:00",
+      "code": "KCS 44 55 20",
+      "derived_sha256": {
+        "catalogue": "1332ff707dcb77d66afb308462b0d02cd928ad5f7dc25f59452a84b4680cbd89",
+        "keywords": "f5ab59d8ab4c23bb997e3604ad366e0164944cb2430dde3e2aff9debd196bcf2",
+        "references": "9a645fa71bbfd149a8d4f9d597548554eddb42f49ed40c33222347d5896ca445"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5094",
+      "latest_markdown_sha256": "0b4b4386115525afe261753eb38db316b0a8ac85b952659fca6b230b1f5f7e20",
+      "markdown_sha256": "0b4b4386115525afe261753eb38db316b0a8ac85b952659fca6b230b1f5f7e20",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시멘트콘크리트",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 237,
+      "source_id": 5094,
+      "source_sha256": "4b8341ce293e2c5c8c6237b96347cebb7da34f15b63182933a85de7e724ead00",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2055%2020:2023-01-06",
+      "table_count": 17
+    }
+  ],
+  "schema": 1
+}

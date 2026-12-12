@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 70 04",
+  "latest_key": "2021-08-13-4705",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c31b9796065997d10069dd5beffcb3c84c75069fa3b1985ed588c1f0ee987279",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 70 04",
+      "derived_sha256": {
+        "catalogue": "ecb1137a02780b25701751ff8cecb89ae7b8378571087df90988fb56d83aa638",
+        "keywords": "66d53adafcf506abdc13b041ecd4ddcf17929fd4f91d60ae5cbb624c2b4a8c17",
+        "references": "471cf14216273aa75971c59a71b6561db23c1475b0bd7ba5eccd390f79ac2239"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4705",
+      "latest_markdown_sha256": "b5e08952b40ed29fa94d72d82bdcee20d0b1d83e1216f5cb76ad52df1e40b993",
+      "markdown_sha256": "b5e08952b40ed29fa94d72d82bdcee20d0b1d83e1216f5cb76ad52df1e40b993",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "스페이스프레임공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 49,
+      "source_id": 4705,
+      "source_sha256": "03980e3cc32e0572e78de87314a3c3a27a5ed1c648cc79eaefb2079b94f744e7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2070%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

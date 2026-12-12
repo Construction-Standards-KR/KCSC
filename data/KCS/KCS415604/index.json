@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 04",
+  "latest_key": "2021-08-13-4691",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "139a71a26d04e1ddc96f32c92cb9fe8ebaa4c74cae70da770b7e3c3baabae1b1",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 04",
+      "derived_sha256": {
+        "catalogue": "2a71481e6b1ca8c5dc6a913c654340d4c8b931e855d072211baeca657bf65020",
+        "keywords": "9f6685817abd8b211e31b75c72ca164a601730e53f770dd2ec0f5918b12ba662",
+        "references": "cd3a34bc7983af251b8e6f799f4af3539504c44034644adb5c5acd45194e847b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4691",
+      "latest_markdown_sha256": "df057f61a3058f042a6b3286f1d783d52b8b862ab9a06b6f6d7ff8d46c6190c0",
+      "markdown_sha256": "df057f61a3058f042a6b3286f1d783d52b8b862ab9a06b6f6d7ff8d46c6190c0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속 기와",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 68,
+      "source_id": 4691,
+      "source_sha256": "d0060aee86c382571002b21257aad8533260feca7270c94331c89cb783b42c8e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

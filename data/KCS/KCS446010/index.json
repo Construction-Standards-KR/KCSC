@@ -1,0 +1,33 @@
+{
+  "code": "KCS 44 60 10",
+  "latest_key": "2023-01-06-5096",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f6134e51f7a298ce14aa009acdfdde17c0fc361f05ce05ebf5b26caeb518a60a",
+      "api_updated_at": "2023-01-13T16:34:00",
+      "code": "KCS 44 60 10",
+      "derived_sha256": {
+        "catalogue": "13e888253ee647d400e475ebcee03c22d3abb775dee675e671e24ffb9eab8dd0",
+        "keywords": "44b5eb7590e379062fd09ea34175bb49cffbef1d1ac84b4f33641fa0e16d8578",
+        "references": "2db8641796d6010712b9d8563ca5418c748a3f2c8f8a8f904eff3d20eb33e479"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5096",
+      "latest_markdown_sha256": "2f372ca321e14502b8aa427444c0fa9ca54600adcc507ab985abf1c72450003b",
+      "markdown_sha256": "79bf3b096cda4b58cc5734fae1d4ebe577f8782094d4c569b905ee03fe202bc6",
+      "media": [
+        "fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "교통관리시설공사",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 139,
+      "source_id": 5096,
+      "source_sha256": "d7d60cb7b7a3113c741fe86077954d27d8d012b49fe933b4f641de4ab2ff663b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2060%2010:2023-01-06",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

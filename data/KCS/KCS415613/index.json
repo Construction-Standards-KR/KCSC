@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 56 13",
+  "latest_key": "2021-08-13-4700",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "081f3d4593671ff9f19ec63b7f80579e5fac7e6fe9114e2de2ac0f8f0ff4e3d1",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 56 13",
+      "derived_sha256": {
+        "catalogue": "46832cad59f38686e05b8ef84fb64adad2364beb8e3db854443fe450df67bc2a",
+        "keywords": "adb598028725a26e61f03dba7ac44a2ae412432db98a920e8f9e2033ae9b2110",
+        "references": "9d61ea38d8dd3d6c2ad0ed170efd9d285bf4c65b2f8d09aaa9f01b2f11a2c579"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4700",
+      "latest_markdown_sha256": "0b1e3b6342e1ff3ba7cd55351c5cbb81fe2397edcbac41124a37be8150efe316",
+      "markdown_sha256": "0b1e3b6342e1ff3ba7cd55351c5cbb81fe2397edcbac41124a37be8150efe316",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "폼 스프레이 단열 지붕",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 126,
+      "source_id": 4700,
+      "source_sha256": "3699d9c414b4d63ac21a2c5daf28f3a9e22b46cd51c72936425f5741118bc191",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2056%2013:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

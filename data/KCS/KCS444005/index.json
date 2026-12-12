@@ -1,0 +1,33 @@
+{
+  "code": "KCS 44 40 05",
+  "latest_key": "2023-01-06-5082",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e0fb66646cb4593faee941e938ca2369327d2c1c6b77f4a28225d8302a1d7d81",
+      "api_updated_at": "2023-01-13T16:22:00",
+      "code": "KCS 44 40 05",
+      "derived_sha256": {
+        "catalogue": "63efa4840d0509b116e59e85deff2ba169d516a03bb37d7701586ab9d1d972cd",
+        "keywords": "aba3153b07ef0892db230d144639f0fe95db2edef3631796e033967f9fc1fb43",
+        "references": "8a5fd90dd307c35405ea47f2a7806b1b2b00a99166278e92c49713d8c7402071"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5082",
+      "latest_markdown_sha256": "ff00b2111ae634e189469b90b7690e1d293e2abe8b82ce46f21eb177f1706a72",
+      "markdown_sha256": "c546a079a50a7a1a9a8fc3f7c2fb4e897120b2fb65c319ebfe57c0d0fb135456",
+      "media": [
+        "81f84e647347a3eea8d457a6347bab83705d8e2dd5b7258b852e9f871ec62d3a.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "노면배수",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 104,
+      "source_id": 5082,
+      "source_sha256": "feb1fe535500fdf46b3ca4868e722ad571f86492a30e5c716a3892156745b89d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2040%2005:2023-01-06",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}
