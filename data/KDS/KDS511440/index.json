@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 14 40",
+  "latest_key": "2018-12-31-3155",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "38311cf5c2ee887b599895456a63e3e780165a8d4032172948209a49ac4e3246",
+      "api_updated_at": "2019-01-10T16:57:00",
+      "code": "KDS 51 14 40",
+      "derived_sha256": {
+        "catalogue": "c6fb22742d71855dbbf398c568fee531e83090d8030973b0d88dd282c0728373",
+        "keywords": "7a406d3b1588672036faec0c7adcf07a58c89bf2a211ed473fce67c9c054452e",
+        "references": "e01722fe6d158ae81916e0c8cffcad5c9717d91ab9a631f406df5de373471d52"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3155",
+      "latest_markdown_sha256": "211a1b3ea17f79fe33be728d27695887b8eb1b74cdc9c3c6ee15aa8a5ce0bf18",
+      "markdown_sha256": "211a1b3ea17f79fe33be728d27695887b8eb1b74cdc9c3c6ee15aa8a5ce0bf18",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내륙주운 계획",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 32,
+      "source_id": 3155,
+      "source_sha256": "3983d41257553df4b7b9827adb21d6cab84486c57acdb2eef56a6c47d8e41bb4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2040:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

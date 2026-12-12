@@ -35650,6 +35650,1605 @@
         }
       ],
       "status": "archived"
+    },
+    "KDS475080": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3261
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2619
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 876
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 706
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-29T16:53:00",
+        "api_version": "2019",
+        "code": "KDS 47 50 80",
+        "name": "건축통신설비",
+        "source_id": 3261
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2619
+        },
+        {
+          "revision_date": "2017-07-04",
+          "source_id": 876
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 706
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS476000": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3262
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2620
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 707
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T15:00:00",
+        "api_version": "2019",
+        "code": "KDS 47 60 00",
+        "name": "철도시스템 인터페이스",
+        "source_id": 3262
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2620
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 707
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3263
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2621
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 708
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T15:13:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 10",
+        "name": "건축설계 일반사항",
+        "source_id": 3263
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2621
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 708
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3264
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 90
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T15:31:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 20",
+        "name": "건축계획",
+        "source_id": 3264
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 90
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3265
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2622
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 709
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T15:54:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 30",
+        "name": "건축설계",
+        "source_id": 3265
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2622
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 709
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477040": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3266
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2623
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 710
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T16:47:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 40",
+        "name": "건축구조",
+        "source_id": 3266
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2623
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 710
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477050": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3267
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 91
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-10T17:31:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 50",
+        "name": "건축기계설비",
+        "source_id": 3267
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 91
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477060": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2624
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 711
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 47 70 60",
+        "name": "터널 방재설비",
+        "source_id": 2624
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 711
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477070": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3268
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2625
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 712
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-13T10:05:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 70",
+        "name": "조경",
+        "source_id": 3268
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2625
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 712
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS477080": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3269
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2626
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 713
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-13T15:56:00",
+        "api_version": "2019",
+        "code": "KDS 47 70 80",
+        "name": "검수시설",
+        "source_id": 3269
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2626
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 713
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS478010": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3270
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 92
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-13T16:34:00",
+        "api_version": "2019",
+        "code": "KDS 47 80 10",
+        "name": "연계교통시설설계 일반사항",
+        "source_id": 3270
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 92
+        }
+      ],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS478020": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3271
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2627
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 714
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-13T16:37:00",
+        "api_version": "2019",
+        "code": "KDS 47 80 20",
+        "name": "고속ㆍ일반 철도역",
+        "source_id": 3271
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2627
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 714
+        }
+      ],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS478030": {
+      "history": [
+        {
+          "revision_date": "2019-04-08",
+          "source_id": 3272
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 93
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-06-13T16:41:00",
+        "api_version": "2019",
+        "code": "KDS 47 80 30",
+        "name": "광역철도역",
+        "source_id": 3272
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 93
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS479010": {
+      "history": [
+        {
+          "revision_date": "2024-12-31",
+          "source_id": 5704
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-12-31T08:33:00",
+        "api_version": "2024",
+        "code": "KDS 47 90 10",
+        "name": "철도시설 설치 및 유지관리기준",
+        "source_id": 5704
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS510000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2019-01-10T17:30:00",
+        "api_version": "2018",
+        "code": "KDS 51 00 00",
+        "name": "하천설계기준",
+        "source_id": 3177
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS511005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3134
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 94
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T11:09:00",
+        "api_version": "2018",
+        "code": "KDS 51 10 05",
+        "name": "하천 일반사항",
+        "source_id": 3134
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 94
+        }
+      ],
+      "reason": "API sort 13: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511205": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3135
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 95
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T11:12:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 05",
+        "name": "유역특성 조사",
+        "source_id": 3135
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 95
+        }
+      ],
+      "reason": "API block order is missing or duplicated",
+      "status": "compiler_review"
+    },
+    "KDS511210": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3136
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 96
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T11:13:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 10",
+        "name": "강수량 조사",
+        "source_id": 3136
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 96
+        }
+      ],
+      "reason": "API sort 9: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511215": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3137
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 97
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T11:17:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 15",
+        "name": "수위 조사",
+        "source_id": 3137
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 97
+        }
+      ],
+      "reason": "API sort 12: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511220": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3138
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 98
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:33:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 20",
+        "name": "유량 조사",
+        "source_id": 3138
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 98
+        }
+      ],
+      "reason": "API sort 13: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511225": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3139
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 99
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:33:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 25",
+        "name": "지하수 조사",
+        "source_id": 3139
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 99
+        }
+      ],
+      "reason": "API sort 16: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511230": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3140
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 100
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:33:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 30",
+        "name": "유사 및 하상변동 조사",
+        "source_id": 3140
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 100
+        }
+      ],
+      "reason": "API sort 42: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511235": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3141
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 101
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:34:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 35",
+        "name": "하도 조사",
+        "source_id": 3141
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 101
+        }
+      ],
+      "reason": "API sort 9: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511240": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3142
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 102
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:35:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 40",
+        "name": "내수 및 우수유출 조사",
+        "source_id": 3142
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 102
+        }
+      ],
+      "reason": "API sort 24: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511245": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3143
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 103
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T13:55:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 45",
+        "name": "하천환경 조사",
+        "source_id": 3143
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 103
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511250": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3144
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 104
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:13:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 50",
+        "name": "하천이수 조사",
+        "source_id": 3144
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 104
+        }
+      ],
+      "reason": "API sort 6: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511255": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3145
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 105
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:13:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 55",
+        "name": "하천친수 조사",
+        "source_id": 3145
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 105
+        }
+      ],
+      "reason": "API sort 12: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511260": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5821
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3146
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T16:54:37.991637",
+        "api_version": "2025",
+        "code": "KDS 51 12 60",
+        "name": "하천치수경제 조사",
+        "source_id": 5821
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3146
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511265": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3147
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:16:00",
+        "api_version": "2018",
+        "code": "KDS 51 12 65",
+        "name": "하천측량",
+        "source_id": 3147
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 58: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511405": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3148
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 106
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:54:00",
+        "api_version": "2018",
+        "code": "KDS 51 14 05",
+        "name": "하천유역종합 계획",
+        "source_id": 3148
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 106
+        }
+      ],
+      "reason": "API sort 28: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511410": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5822
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3149
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 107
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T16:58:26.405547",
+        "api_version": "2025",
+        "code": "KDS 51 14 10",
+        "name": "설계홍수량",
+        "source_id": 5822
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3149
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 107
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511415": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5823
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3150
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 108
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:00:40.129534",
+        "api_version": "2025",
+        "code": "KDS 51 14 15",
+        "name": "홍수방어 계획",
+        "source_id": 5823
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3150
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 108
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511420": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5824
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3151
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 109
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:04:45.218735",
+        "api_version": "2025",
+        "code": "KDS 51 14 20",
+        "name": "하도 계획",
+        "source_id": 5824
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3151
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 109
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511425": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3152
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 110
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:56:00",
+        "api_version": "2018",
+        "code": "KDS 51 14 25",
+        "name": "유사조절 계획",
+        "source_id": 3152
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 110
+        }
+      ],
+      "reason": "API sort 27: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511430": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5825
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3153
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 111
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:06:42.118693",
+        "api_version": "2025",
+        "code": "KDS 51 14 30",
+        "name": "내수배제 및 우수유출저감 계획",
+        "source_id": 5825
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3153
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 111
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511435": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3154
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 112
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:57:00",
+        "api_version": "2018",
+        "code": "KDS 51 14 35",
+        "name": "이수 계획",
+        "source_id": 3154
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 112
+        }
+      ],
+      "reason": "API sort 8: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511440": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3155
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 113
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:57:00",
+        "api_version": "2018",
+        "code": "KDS 51 14 40",
+        "name": "내륙주운 계획",
+        "source_id": 3155
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 113
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511445": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3156
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:57:00",
+        "api_version": "2018",
+        "code": "KDS 51 14 45",
+        "name": "하천환경 계획",
+        "source_id": 3156
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 10: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS511450": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5826
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3157
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:09:01.589372",
+        "api_version": "2025",
+        "code": "KDS 51 14 50",
+        "name": "하천친수 계획",
+        "source_id": 5826
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3157
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS511700": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3158
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 114
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T16:59:00",
+        "api_version": "2018",
+        "code": "KDS 51 17 00",
+        "name": "하천 내진 설계",
+        "source_id": 3158
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 114
+        }
+      ],
+      "reason": "API sort 48: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS514005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3159
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 115
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:02:00",
+        "api_version": "2018",
+        "code": "KDS 51 40 05",
+        "name": "하천보",
+        "source_id": 3159
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 115
+        }
+      ],
+      "reason": "API sort 8: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS514010": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3160
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 116
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:02:00",
+        "api_version": "2018",
+        "code": "KDS 51 40 10",
+        "name": "하천어도",
+        "source_id": 3160
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 116
+        }
+      ],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS514015": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3161
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 117
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:03:00",
+        "api_version": "2018",
+        "code": "KDS 51 40 15",
+        "name": "하천취수시설",
+        "source_id": 3161
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 117
+        }
+      ],
+      "reason": "API sort 15: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS514020": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3162
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 118
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:03:00",
+        "api_version": "2018",
+        "code": "KDS 51 40 20",
+        "name": "내륙주운시설",
+        "source_id": 3162
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 118
+        }
+      ],
+      "reason": "API sort 34: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS515005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3163
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 119
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:05:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 05",
+        "name": "하천제방",
+        "source_id": 3163
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 119
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515010": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3164
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 120
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:05:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 10",
+        "name": "하천호안",
+        "source_id": 3164
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 120
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515015": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3165
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 121
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:05:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 15",
+        "name": "하천수제",
+        "source_id": 3165
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 121
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515020": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3166
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 122
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:06:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 20",
+        "name": "하천하상유지시설",
+        "source_id": 3166
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 122
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515025": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3167
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 123
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:06:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 25",
+        "name": "하천수문",
+        "source_id": 3167
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 123
+        }
+      ],
+      "reason": "API sort 18: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS515030": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3168
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:07:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 30",
+        "name": "하천통문",
+        "source_id": 3168
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 17: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS515035": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3169
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 124
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:07:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 35",
+        "name": "하천내수배제 및 우수유출저감시설",
+        "source_id": 3169
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 124
+        }
+      ],
+      "reason": "API sort 54: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS515040": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3170
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 125
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:08:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 40",
+        "name": "하천사방시설",
+        "source_id": 3170
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 125
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515045": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3171
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 126
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:08:00",
+        "api_version": "2018",
+        "code": "KDS 51 50 45",
+        "name": "하천하구시설",
+        "source_id": 3171
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 126
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS515050": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5827
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:16:19.994959",
+        "api_version": "2025",
+        "code": "KDS 51 50 50",
+        "name": "지하방수로",
+        "source_id": 5827
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS515055": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5828
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:30:29.140873",
+        "api_version": "2025",
+        "code": "KDS 51 50 55",
+        "name": "하천방수로",
+        "source_id": 5828
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS515060": {
+      "history": [
+        {
+          "revision_date": "2025-12-30",
+          "source_id": 5829
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-03T17:31:24.182495",
+        "api_version": "2025",
+        "code": "KDS 51 50 60",
+        "name": "홍수조절지 및 저류지",
+        "source_id": 5829
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS516005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3172
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:24:00",
+        "api_version": "2018",
+        "code": "KDS 51 60 05",
+        "name": "하천정화시설",
+        "source_id": 3172
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 8: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS517005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3173
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 128
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:24:00",
+        "api_version": "2018",
+        "code": "KDS 51 70 05",
+        "name": "여울과 소",
+        "source_id": 3173
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 128
+        }
+      ],
+      "reason": "API sort 8: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS518005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3174
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:27:00",
+        "api_version": "2018",
+        "code": "KDS 51 80 05",
+        "name": "하천친수시설",
+        "source_id": 3174
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 31: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS519005": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3175
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 127
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:28:00",
+        "api_version": "2018",
+        "code": "KDS 51 90 05",
+        "name": "하천수로터널",
+        "source_id": 3175
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 127
+        }
+      ],
+      "reason": "API sort 41: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
     }
   },
   "schema": 1

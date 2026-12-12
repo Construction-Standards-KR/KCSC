@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 30",
+  "latest_key": "2019-04-08-3265",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "42bf0e274a55228a219203625c3da4ff6596c7af7cd6ff21cf1aaa36dbbf3452",
+      "api_updated_at": "2019-06-10T15:54:00",
+      "code": "KDS 47 70 30",
+      "derived_sha256": {
+        "catalogue": "75fbcb6d89edb622e368caf3481ae721e354ba4eb9210f223fdc5cf9fec2e2d8",
+        "keywords": "70746aa90c6049a9a5dd8bef63b91ddeb4fa30ffad8a78a1721e012b9c34e3c4",
+        "references": "8d3262dd3d6b70cf4a2834ac589fdac9dbebb8d9a5f7446cd4b1f2f783c5dd85"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3265",
+      "latest_markdown_sha256": "545f48ea07657e99ad216f3d4954140a68664f9638324b7d5112f50b21446693",
+      "markdown_sha256": "545f48ea07657e99ad216f3d4954140a68664f9638324b7d5112f50b21446693",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축설계",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 244,
+      "source_id": 3265,
+      "source_sha256": "ad64b49a9be951b017b493bf29a0c84ea976329eeb85c14bc0301e0c8754db07",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2030:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

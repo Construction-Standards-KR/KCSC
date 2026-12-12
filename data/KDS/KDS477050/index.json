@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 50",
+  "latest_key": "2019-04-08-3267",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1a5dbf00adc7945bf0b75f722c69da58d993e14123e8159dfe752625830480a6",
+      "api_updated_at": "2019-06-10T17:31:00",
+      "code": "KDS 47 70 50",
+      "derived_sha256": {
+        "catalogue": "b0c70df7f5bb716301ae5724422934fe70123b28bdd0746784eecf731bf739fc",
+        "keywords": "6c84e0b88dba40750e7ab4ef745c87003fe1224d6eecd618388c581fcb442b2f",
+        "references": "62ead86e898f9b4e885cf72855ab7516421afe9e4867a6bf5202ad10ab38f462"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3267",
+      "latest_markdown_sha256": "0e7aa23cd1cb0e4b474d76388bf64b96a709ea9ee008c6e5ff0e5ff6f90f0405",
+      "markdown_sha256": "0e7aa23cd1cb0e4b474d76388bf64b96a709ea9ee008c6e5ff0e5ff6f90f0405",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축기계설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 78,
+      "source_id": 3267,
+      "source_sha256": "d1a34fc2d8c70c25579a62d743b8c0fb39f96f91221cbf7d0adf9884babdbe45",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

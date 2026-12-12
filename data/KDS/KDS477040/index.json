@@ -1,0 +1,43 @@
+{
+  "code": "KDS 47 70 40",
+  "latest_key": "2019-04-08-3266",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2e575db87e99e6e1a0c0ae240ab1112e4af7bc89431d1a62d87a8e511fedd1c9",
+      "api_updated_at": "2019-06-10T16:47:00",
+      "code": "KDS 47 70 40",
+      "derived_sha256": {
+        "catalogue": "1ba29af124b74b99701446e5987a2e34a2e023427ef17ea061ac2b329d32da21",
+        "keywords": "750e8a41b43ba3121e69117e4aa184b86efe3de856d469c48c20fba14bac9fd6",
+        "references": "f1aab9274b090d4dabf007daa56c4a990b570fa8c6e1470f3f9ee6da916c5fb9"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3266",
+      "latest_markdown_sha256": "86fdc8559e2ba73430dd91105ea9a0d57afb3c2e290d0a711aa14abb0fb062f7",
+      "markdown_sha256": "418e3818ed2ff0ac47e1a987c12b3d216518506ec332a83f1344414b4074d89c",
+      "media": [
+        "199fcb3aa727d5487ae6c674d0b51654eb1d9c365368de74775b5abc589c06a0.gif",
+        "29ca56840f02fe5def3b551391b7a515c2d70691775c0c208eb440b81f7bc745.gif",
+        "34e22398ef642d95e869f08a2932677436ba1d58a0e447d71d9ecc140f5db627.gif",
+        "5b1e00c0df63a1f5da3a00932c67ba423ffecb89de75c26c6235f7f9664a86e7.gif",
+        "99af1e64f5353142ff6fe0a9f070951542dba0bc8a9cebdb1660c9b7216fd402.gif",
+        "a103dc3dc47895115632a7ecb079b62a206e4dd16f5fce0d486e75df72dc24e8.gif",
+        "d04e1cd4786062a89fe0533b5310a401e3fdb2af06a5e26123fc863b760dd865.gif",
+        "d1c5236074027ad3111071359333c3d70e8acdde68305935dcf4e82b32769af8.gif",
+        "d3cd9bcc27002bc7d96e30fc820b8c5470ca88fb0bad944d61fe65fe51098eba.gif",
+        "deaa33610683ef38055f0869828a3083e82c64ddb8d49a709a7196c39c8a892c.gif",
+        "fcab99f6d8f0c8630fc93b90e237a23bc4c33648a0249714a864e6a65221e925.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "건축구조",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 114,
+      "source_id": 3266,
+      "source_sha256": "368af3f0a617368ccbca162ead3a9da5b599011b369fa3385e29ab5594a3586e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2040:2019-04-08",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

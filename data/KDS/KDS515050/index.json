@@ -1,0 +1,36 @@
+{
+  "code": "KDS 51 50 50",
+  "latest_key": "2025-12-30-5827",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "407ff661bf2ab4bfc8047e26aae1e1899ade5161ec3f37b870a24f83242d2a3b",
+      "api_updated_at": "2026-02-03T17:16:19.994959",
+      "code": "KDS 51 50 50",
+      "derived_sha256": {
+        "catalogue": "b50b93b60f372087adef875a71b06c2fdaead58eafdb38e42334cfa3dd64578e",
+        "keywords": "8e32ffcd1b47fce84d90281821aec166b47fe91e80a25c390043cf28689ad21b",
+        "references": "f9d884b63967562fe30c72ef60ef62d739a4be66b96fe6e9990f627d2c1b5549"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5827",
+      "latest_markdown_sha256": "d17bd5a822caa937b034a2d5a580ce177e547535d0e6af5c7fef74a74019df4d",
+      "markdown_sha256": "fd1764326cab6911cabac16947df03c4a4b14975a9e907729944bc772f0e2e21",
+      "media": [
+        "473508d7a01f943ef7080e7ff154d791d30f40dfd52b0a9f62b2da7f538d7374.png",
+        "ab0113fd0c309ed03b582fc70c4097545238e88f58b570c2ad4edee8d18d0310.png",
+        "cbd0cfa83beafbb419b062dcd50603e3bc30a486bbaef965bb9be5404137a7ed.png",
+        "efa7010fef40dcb1cbfa55ac091a6a62513de4ee2f644e0d80aa73c60225eee9.png"
+      ],
+      "media_occurrences": 4,
+      "name": "지하방수로",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 115,
+      "source_id": 5827,
+      "source_sha256": "63d16e9eb50739fc58cabcff0431097559696b90781cc84792ad43cdbe0540d5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2050:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

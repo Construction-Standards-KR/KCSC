@@ -1,0 +1,33 @@
+{
+  "code": "KDS 51 50 55",
+  "latest_key": "2025-12-30-5828",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "414189c24160a2c8161770f3942960de99eef796bf15dd511e0980cf0fc68f5a",
+      "api_updated_at": "2026-02-03T17:30:29.140873",
+      "code": "KDS 51 50 55",
+      "derived_sha256": {
+        "catalogue": "1b52113f2914aa96e4c5fc22d1c122824c25e76cba73064d7a1217e68c98cdaa",
+        "keywords": "ccc551ad4b06693d1b8030aee00e2f28736a31b9736ad58b09fd90f8ce045826",
+        "references": "0c7354edbf66064e26ef74b4d4a8082961c3f6134c9c8c99405ee2524d31de11"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5828",
+      "latest_markdown_sha256": "9b54f1f2c24921d86b86e9881dbabf024977fda07088301f37ab205936ba637c",
+      "markdown_sha256": "828ef91ce80c8ba5a1024d100ac5db0017b6a931b9547067b74d7e8c708d80bb",
+      "media": [
+        "db4f80812be9279f909a57ef5cce12dde46a00dbfcb1386fee0b83626cbf4113.png"
+      ],
+      "media_occurrences": 1,
+      "name": "하천방수로",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 66,
+      "source_id": 5828,
+      "source_sha256": "ca522cb0cee6a338f567d6ca5c64e22edd001aeae1643a9cf3625e19fae032c4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2055:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

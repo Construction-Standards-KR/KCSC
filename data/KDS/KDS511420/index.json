@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 14 20",
+  "latest_key": "2025-12-30-5824",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e959c5f76b59694ae21858a0d1a980ce00ae84a7f6cbe7b83afd1153c605ea44",
+      "api_updated_at": "2026-02-03T17:04:45.218735",
+      "code": "KDS 51 14 20",
+      "derived_sha256": {
+        "catalogue": "2abd1f304882e51130d5f75ab5c9779b2c23453f21ea895357fc01be9cf23c6e",
+        "keywords": "3999b0259ab197c2d1faac8d1ace31446aa06d94e057fe7badf66227952af0b0",
+        "references": "08b451b659b6a67383e8e04cd9b658afd3b3ae8b9fa4a5a811a1e4c4ccd2268b"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5824",
+      "latest_markdown_sha256": "ddb2470d27165813f384b41ad84996ddf7abd5c849bf2eb487670361a05cb84b",
+      "markdown_sha256": "0abce707f2a36a1c5fd4a64f7ae23c86dfe1ef2b61cb3e46975cad299680c908",
+      "media": [
+        "95fe8e7cc2a59a1f94467afddd427728172b778f8f23e724a67a785cf0acc528.png",
+        "a84784a59bda6cd011832a7bfeac8d12a2343a71bc0ecf81e4f6d4afb5a8e296.png",
+        "d3d92fd64594f376bda1e18b51ff2911de81aabe6e499aca89b7ff2bb91bf019.png"
+      ],
+      "media_occurrences": 3,
+      "name": "하도 계획",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 158,
+      "source_id": 5824,
+      "source_sha256": "c1c96e551f2f2ab5363a41d33b8f3587ddebd24a6e940d887d7e983c8caa87dd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2020:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

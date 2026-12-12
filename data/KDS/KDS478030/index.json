@@ -1,0 +1,33 @@
+{
+  "code": "KDS 47 80 30",
+  "latest_key": "2019-04-08-3272",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "226ef6a3ba9215a32f0a4b633b96a6e5d8e39d186653573a7b4435e25afbcdf0",
+      "api_updated_at": "2019-06-13T16:41:00",
+      "code": "KDS 47 80 30",
+      "derived_sha256": {
+        "catalogue": "c1659d0114e02805a1c908059e9fe9483af627b78b0ff78377830676ff8184df",
+        "keywords": "9318e09b878c436ec2fb647fb7396096c0d6ee6e4171211a62442858a48986b4",
+        "references": "3cabe4e109b6a468c4a013330784bb40a1903f36c2b8e50e6920126c67de4516"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3272",
+      "latest_markdown_sha256": "33922ab1cc97d69caadc20b54c8b8d4d0d02c06087f78305e6876bd598bc5b47",
+      "markdown_sha256": "3ea6f32e078fbc82e79b8cf8d607b0a78bb16160e1c3708458fbed603051b0f8",
+      "media": [
+        "9478fa4b9e66dbba9eb875089a5e1be933ea72916576559dea99f6514c26db90.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "광역철도역",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 62,
+      "source_id": 3272,
+      "source_sha256": "7bede5613fa62037a8e03f031636c1deb1f003a8b27155f38540129d3bca9a32",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2080%2030:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

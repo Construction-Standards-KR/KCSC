@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 50 40",
+  "latest_key": "2018-12-31-3170",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa57b36545aa49d805d39dd8e6aff9a70acb8953f007000bb95b49f650259127",
+      "api_updated_at": "2019-01-10T17:08:00",
+      "code": "KDS 51 50 40",
+      "derived_sha256": {
+        "catalogue": "dc475d520be072a95a1e90b5e670fc6ef72572e2757a2d61bd328ffa75f11292",
+        "keywords": "eff6b93f2cffee29a99a1c211cf32c6124c962333e1e47509bb2c47d046a1c56",
+        "references": "4ec175d5fadc8ab5a9e0fac7f67ac5016bf545c5d8181330c69c2caa3f760269"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3170",
+      "latest_markdown_sha256": "f0b3cd0392dcab1070fbba99a24c435b83deb5fe41622d9d8b4d5d7a82bf01b2",
+      "markdown_sha256": "f0b3cd0392dcab1070fbba99a24c435b83deb5fe41622d9d8b4d5d7a82bf01b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천사방시설",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 87,
+      "source_id": 3170,
+      "source_sha256": "6df073f092cc97ff5a0a29cfdbff9cf095b83d766ce0f5b9af07f7d81431d757",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2040:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 20",
+  "latest_key": "2019-04-08-3264",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "80869a75235ed58b9ab9a5d28b5138687fa513b9582b6de810e97bb3cce74b8f",
+      "api_updated_at": "2019-06-10T15:31:00",
+      "code": "KDS 47 70 20",
+      "derived_sha256": {
+        "catalogue": "a1f26d55d3badff488a3da0aa9c3dd1805740eb65ab9d86851a0f878667559ab",
+        "keywords": "89e094093a5c38b89298c0bdac7f534ada880a6082e8967467b5ac9bb1fa98aa",
+        "references": "7f2eba0a063aca0acd3e658514a8312e4d399971124a3e6fcf385aca87baaa88"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3264",
+      "latest_markdown_sha256": "400f27a5829aeb85b6380c1be8b9579ef9a1410eb9e7777c62730028153b77da",
+      "markdown_sha256": "400f27a5829aeb85b6380c1be8b9579ef9a1410eb9e7777c62730028153b77da",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축계획",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 259,
+      "source_id": 3264,
+      "source_sha256": "76608102fb0c1077817eb6bda990a9021808d3902ca4250a54d3872fa1da186b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2020:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

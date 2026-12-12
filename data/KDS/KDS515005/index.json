@@ -1,0 +1,41 @@
+{
+  "code": "KDS 51 50 05",
+  "latest_key": "2018-12-31-3163",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "61583f2707c38b5b199a827b9b0714ff382da75db528d8bdb77ddbd17ce14052",
+      "api_updated_at": "2019-01-10T17:05:00",
+      "code": "KDS 51 50 05",
+      "derived_sha256": {
+        "catalogue": "0b3b8d5aae91877d17ec9ede5fd250803315362116712dc60480a241b23db66b",
+        "keywords": "a8e32df52b82d1620d5c4dceb368153b110202222494c78bc57eb6d3e4a6f63c",
+        "references": "4f2c375430f6f866395ba5f89d81854d44df3bc8a188efd0efe8eba741d1bafa"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3163",
+      "latest_markdown_sha256": "da4bf80a464d090165bec456a0beafa43aa0ef90b95993634de9ee4d1c2bdfc7",
+      "markdown_sha256": "26f902f92a176c3b4af87e7ecd022f13e63f42e953546a73823a248799e3a744",
+      "media": [
+        "15b42a8aac0b4416b235f3654f2e0e019336f670e029467db49e4d9c0691d7cf.gif",
+        "404d8c462f941dbb91546989ef31d94b262f419aadc446aa0d4595d404dc732b.gif",
+        "596ab8bc9c951687e52ec78d4849e48d6815cf753b55a86127f321e51108fd4d.gif",
+        "682b0de1e4a5be829171d59f16d90f1f2e71b853e1237ba122a31a82d72c5008.gif",
+        "6b208878227eef38637be0b00bb6782069a546e4a4c06ee08b63aed2e4d5ed6c.gif",
+        "9df89e53e54082629831ab134ca4e96d58483a31f02150708bb890f314badefa.gif",
+        "b2b50862893793c735607c4830436a064c7db33edb9de42f2643f2db7c0d56a6.gif",
+        "c31c95d6f5b0a8bcaf6c558211b4bdbc66a4782aaf9a048714b0a54ae9727e38.gif",
+        "c5f4739462c3d11a5b69d1801b16da811d656bc31f4ab1ec3b9b513e48fa2b56.gif"
+      ],
+      "media_occurrences": 9,
+      "name": "하천제방",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 180,
+      "source_id": 3163,
+      "source_sha256": "3e60b74d1a288f217995cf9725dab35ba4930d6c4698a89b1977927cac19fc5f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2005:2018-12-31",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

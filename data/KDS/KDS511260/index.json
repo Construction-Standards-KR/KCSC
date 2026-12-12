@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 12 60",
+  "latest_key": "2025-12-30-5821",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c93be27cffc797c994eed907560e816d995921a5e8d7eef995938ade585916d4",
+      "api_updated_at": "2026-02-03T16:54:37.991637",
+      "code": "KDS 51 12 60",
+      "derived_sha256": {
+        "catalogue": "94845058a5f3b3dbe00381c8d8fbe22ed7d33297fee4a5b46cd999698b175d64",
+        "keywords": "d651f83040f48f33da44f8f0c1fc17248ee1daf44e4c612038949c97285ba50a",
+        "references": "7463518fd2a9e859caaae800dae0445cfbd9580dff689aeb0569a2fc61675464"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5821",
+      "latest_markdown_sha256": "63aad67aee78a195d371197df42496eeb69057c9e0a8e6c3c75add475fb87d1e",
+      "markdown_sha256": "63aad67aee78a195d371197df42496eeb69057c9e0a8e6c3c75add475fb87d1e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천치수경제 조사",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 27,
+      "source_id": 5821,
+      "source_sha256": "61c60f775349a5f8eae6876ad28bc3ebb6c02227e9f81c89cba493f3e895d0fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2060:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

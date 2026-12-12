@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 14 30",
+  "latest_key": "2025-12-30-5825",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d9e8a2b60ea408d45bc44066edd4c3f0963ebc5e6d20d217f79d6d49f3f9cdc4",
+      "api_updated_at": "2026-02-03T17:06:42.118693",
+      "code": "KDS 51 14 30",
+      "derived_sha256": {
+        "catalogue": "831234e1c66fef9f412b34f313ee432b18c1c97fe869d5bda23dd7a50fe47e3a",
+        "keywords": "3ed90a22cdd2e78550992c15cabc44dd685b82f50c6ef4884f5072464f65750d",
+        "references": "df66c27876e0e38fc4f7007216c58f94c329f02b8e2a3def72c2cd0df4ee8a6d"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5825",
+      "latest_markdown_sha256": "6b5c0019c264204a92c64e0d8ec6c0168c7d0a535888b5a9f5055759021efa8f",
+      "markdown_sha256": "6b5c0019c264204a92c64e0d8ec6c0168c7d0a535888b5a9f5055759021efa8f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내수배제 및 우수유출저감 계획",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 77,
+      "source_id": 5825,
+      "source_sha256": "9fa4cae46cb1b12b44d34bfe76efd42a6f1b3923f8ba8a7f8d4fb0a49fdb5f1c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2030:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

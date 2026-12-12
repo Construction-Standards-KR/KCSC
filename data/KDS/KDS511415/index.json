@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 14 15",
+  "latest_key": "2025-12-30-5823",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f17d5debd981323f69c15db7dbe7eaa58c1f62e135f5771d6c89b305f28a632e",
+      "api_updated_at": "2026-02-03T17:00:40.129534",
+      "code": "KDS 51 14 15",
+      "derived_sha256": {
+        "catalogue": "df5be711f75473661a64335f77e2dbc107ae4b940eb096bd212ccddf2c9d5aa8",
+        "keywords": "107baed8864118c9180f6dde27d67faa33bbf3d0ad873e6090c75661c39a15a5",
+        "references": "a41e0bf9d6e7ddd32435396c5e02cc14be351402d170494d823b37e32c23cb11"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5823",
+      "latest_markdown_sha256": "631acb4f7d4e9ed6aba09789880625db6be9e4330700a18cb804dac4bb428320",
+      "markdown_sha256": "631acb4f7d4e9ed6aba09789880625db6be9e4330700a18cb804dac4bb428320",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "홍수방어 계획",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 53,
+      "source_id": 5823,
+      "source_sha256": "46b93a3ed3907bfabebe6e0dc029ad965e3095172248bd64db154fdb8960fd72",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2015:2025-12-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

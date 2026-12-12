@@ -1,0 +1,68 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.6.2 및 1.6.3"
+      ],
+      "source_code": "KDS477020_020504_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS477020",
+        "code": "KDS477020_010602",
+        "id": "KDS477020_010602",
+        "kind": "section",
+        "revision": "2019-04-08-3264"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.6.2 및 1.6.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS477020_020504_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS477020",
+          "code": "KDS477020_010602",
+          "id": "KDS477020_010602",
+          "kind": "section",
+          "revision": "2019-04-08-3264"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS477020",
+    "key": "2019-04-08-3264",
+    "revision_date": "2019-04-08",
+    "source_id": 3264
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1.6.2 및 1.6.3",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS477020_020504_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "06",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

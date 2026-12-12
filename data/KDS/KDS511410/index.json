@@ -1,0 +1,53 @@
+{
+  "code": "KDS 51 14 10",
+  "latest_key": "2025-12-30-5822",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cd544923a82791b51f79ea0b6106f85e0e0128e093d907c631cc8b83ba736a8e",
+      "api_updated_at": "2026-02-03T16:58:26.405547",
+      "code": "KDS 51 14 10",
+      "derived_sha256": {
+        "catalogue": "b09279c0ba2955999e24530be3716e2d1127c527e632126f63688c94a54711b4",
+        "keywords": "395b007b352e4622bac4164fd19d79db89aabac9d27654d4c1cda4af0657854d",
+        "references": "c50de80df73868555e800867dcff169a370fcb2ad9db8165d1f5ac4a1954cf4e"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5822",
+      "latest_markdown_sha256": "c4915c4e022d6e3709a03988e3f30a3cf5155ef89de42612438845576156f809",
+      "markdown_sha256": "36e0a6030b56416b6110f30aeda5ec98cd9c7cfd9300f4e88d565ebb3712b775",
+      "media": [
+        "0cc4a3709b1134d41a7451df6d365abd5ef04e7e7ff3de1296882d4c8fbcb877.gif",
+        "0f6798db3a6910d39a70a4e5d11ccfc2f803fe4553ef0de9aa7ccb3bc0eb9ffd.gif",
+        "39b01711e34aef0b1d2df6f0b875365ed09a0ab3eccf0088798dc017f3e7a731.gif",
+        "3ab5ae4fc07452f421d5dddee1b2ebfe181104fbf8901d60464952f0d3abb716.gif",
+        "45b473812dcbc443cfa9b3a24e062abaa4e6c6bb5e5f672ead52710957865712.gif",
+        "4ea61341219b2ad257215f3826cfca1afbe5f6bd7cf775ebfcf8738e9a49aafc.gif",
+        "54c9d9153a74eaab221bea940287172adf1f7f7b7449baf71df88cf4e2759ebe.gif",
+        "5d321c969ec8a3b83d222ac82f69b12e56226f14a279b15584464b5cef03b903.gif",
+        "63a87433d35208e69bf1689f1f9eceb5498c504381afc6ec6caef49275d8ceec.gif",
+        "64b4075850939f12fe146c044051c9da88de5eed8ba339ae3414bd53abb9a007.gif",
+        "76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif",
+        "86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif",
+        "95b948f8bfe5c75997069b8c6ce24fafc3b42b93b15d1116f64d321e9a1c73dd.gif",
+        "9aa66955bb316554193c127cc16e35543f852688873e620108b88bd3b37ce7a8.gif",
+        "abc1f0fb6a73443cb9fdc001c49409da5a8ee886d12a49503cb9d7b6a219a02a.gif",
+        "c5f393abd0312cca3c59128a2d92b2e91bd56acba927f8b388cfc84c4cb5db75.gif",
+        "cb1487bb9ad1384ccbf2c3cb8c7d604e84986c08f58ab43f504af992754eec8a.gif",
+        "dc2cdc83416e276cd3f4f61ff4ce0f612c141982611cc30a1e1f559dd0ec768b.gif",
+        "e7a95d2ae6592c33fe8a363c4fc88fe8b1a5e94df667ea19d17dbd56774874e5.gif",
+        "edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif",
+        "f120d6330f8ad60f9c81322912fd39c5e6dc90b71f41b31452f2e0735e23455e.gif"
+      ],
+      "media_occurrences": 21,
+      "name": "설계홍수량",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 73,
+      "source_id": 5822,
+      "source_sha256": "08718fa279c9dd04fc8f44bd40b280e8fd2706b71574c748361f464dd686f1c1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2010:2025-12-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

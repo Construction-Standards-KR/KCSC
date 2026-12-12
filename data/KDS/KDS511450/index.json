@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 14 50",
+  "latest_key": "2025-12-30-5826",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d19a664d182629fdf5e8ce1ef867834fdb8914ebd73abd7541ba67e40415f2aa",
+      "api_updated_at": "2026-02-03T17:09:01.589372",
+      "code": "KDS 51 14 50",
+      "derived_sha256": {
+        "catalogue": "1da83910579c75a356777e6cb922a2047db09b96da62b53b6f5b0e7ab2acf3b8",
+        "keywords": "71170827a384d6276dd9c94b4c65bd4e4cde9454a02e62a7088d29eb705ab6d1",
+        "references": "c9637320628e220a3e2a4db1b97e586007d0a5862203fd92a19db3a5f209cb64"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5826",
+      "latest_markdown_sha256": "55e7df386832a5773d106f1fc7969c2de06db815d65eb5238b4a80ef5d827efc",
+      "markdown_sha256": "55e7df386832a5773d106f1fc7969c2de06db815d65eb5238b4a80ef5d827efc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천친수 계획",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 23,
+      "source_id": 5826,
+      "source_sha256": "c4385737dc90889128eab0ddc3ca5e97c7eedf906f35ebd37582f1b41d45619d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2050:2025-12-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 50 80",
+  "latest_key": "2019-04-08-3261",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "05a9ba9042d6fcb839824be1aee71ae1f2040e211767b8c1934cefbd2162dfb0",
+      "api_updated_at": "2019-05-29T16:53:00",
+      "code": "KDS 47 50 80",
+      "derived_sha256": {
+        "catalogue": "a13a0d3fe049362a76b8735a52f9447cba5011e7e2373f78391436f7f8d15f6d",
+        "keywords": "5da06d869890b89a0f4e4e8433113ce7056f9985570d399a4970217067139b5b",
+        "references": "df96dd3c43cbb30a1c0c9ec80d237be9ace37ec0c8497e682acec470273e1346"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3261",
+      "latest_markdown_sha256": "c3a1d19b5e8b307e93baea2e431947129b84c02adfb49f7552b4753fbfa082b2",
+      "markdown_sha256": "c3a1d19b5e8b307e93baea2e431947129b84c02adfb49f7552b4753fbfa082b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축통신설비",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 52,
+      "source_id": 3261,
+      "source_sha256": "4834b0fb3f557cb6052d45c19d76543e76995e86e57b039a958ed0f18c0b8caf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2080:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

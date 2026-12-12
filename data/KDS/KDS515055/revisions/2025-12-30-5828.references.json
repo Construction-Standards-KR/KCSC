@@ -1,0 +1,63 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS515055",
+    "key": "2025-12-30-5828",
+    "revision_date": "2025-12-30",
+    "source_id": 5828
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 51 60 50 (2.1.4(3)와 2.1.4(5))",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS515055_0407_06",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS516050",
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [
+          "02",
+          "01",
+          "04"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 51 60 50 (2.1.4(3)와 2.1.4(5))",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS515055_0407_06",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS516050",
+        "items": [
+          "05"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [
+          "02",
+          "01",
+          "04"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

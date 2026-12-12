@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 80",
+  "latest_key": "2019-04-08-3269",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cc5b9c41daff2ff6d0d7849d0e9ff28da8c333babff6a2bbe2999a6421a460bf",
+      "api_updated_at": "2019-06-13T15:56:00",
+      "code": "KDS 47 70 80",
+      "derived_sha256": {
+        "catalogue": "a801af6dd4b21d75cd9897a6bc5c05188402d37f941789162e1ad31ce8cab93a",
+        "keywords": "0a8e00992d39c8b39eb3b1b3a515063f727afbdf04d2805a6b097832e2e42daa",
+        "references": "b6ca34f56caa04e578037c0ab53c2c76f1571d9dec80f6f7c24c10be4c964f87"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3269",
+      "latest_markdown_sha256": "b238daed81263b497bb7b478b2eee8007e722249d71b6cbe9b1d5964d4cac0ff",
+      "markdown_sha256": "b238daed81263b497bb7b478b2eee8007e722249d71b6cbe9b1d5964d4cac0ff",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "검수시설",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 94,
+      "source_id": 3269,
+      "source_sha256": "e38e435709df0bf3e1ba804b13e0951a846b46c357cba4029b5f76eaf3bd8341",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2080:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KDS 51 12 45",
+  "latest_key": "2018-12-31-3143",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "50e625792af51ba2c8cb58f494f73bfd8c2d0ce36194376751244a9ad659c361",
+      "api_updated_at": "2019-01-10T13:55:00",
+      "code": "KDS 51 12 45",
+      "derived_sha256": {
+        "catalogue": "92d4064ad862351bb3fce36656556a6fbb27710846f9921080a9482f61edad6b",
+        "keywords": "039e5b0a4fa03cdb5c3675b4992dee4d368e029c9d63931ca1c922be6ffc08d1",
+        "references": "063383589ede4405c3d89e94bbea30ac85957a58d9dec9e9685b881fb09ca42c"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3143",
+      "latest_markdown_sha256": "0b7998a7fa84daf8340fa9edc3298bc42cc58d11e0d0c4459a115abe9a323010",
+      "markdown_sha256": "06223fa4e89f9854d45e83ba91a282afe1c0b80f91a1d7fb0f11b8a6d2489ea0",
+      "media": [
+        "4772ba2027d550ac7443260b52cd0209846483963cd8c424c637031521b75916.png"
+      ],
+      "media_occurrences": 1,
+      "name": "하천환경 조사",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 247,
+      "source_id": 3143,
+      "source_sha256": "03116eaaa0fc90d3ff9a6ce2179279274a88e24750da04028feb16c0ddaba878",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2045:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

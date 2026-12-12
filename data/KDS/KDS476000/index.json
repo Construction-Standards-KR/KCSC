@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 60 00",
+  "latest_key": "2019-04-08-3262",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6430b0d8dbf9e9f16633b136e10f9be6c2630a3e859cd01a1157b3ca36a9cb09",
+      "api_updated_at": "2019-06-10T15:00:00",
+      "code": "KDS 47 60 00",
+      "derived_sha256": {
+        "catalogue": "b5bb4c19858bad4ab2d78f03f38a8fa18ddad12db16ff465c635762f8f791c5b",
+        "keywords": "89cbc96be5c58bead6067df574716f76ce1a6be214a1ee3f3138d55e6d3f7034",
+        "references": "0e4879254fafb0f5fb7599d4df04631bfa5a02cc6f44a80df6200ab16402e358"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3262",
+      "latest_markdown_sha256": "8a2c3d4003f86b77ea9d4d85b6f927b570a6b2f8049ae9ff5105e2635a6e6b3c",
+      "markdown_sha256": "8a2c3d4003f86b77ea9d4d85b6f927b570a6b2f8049ae9ff5105e2635a6e6b3c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "철도시스템 인터페이스",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 400,
+      "source_id": 3262,
+      "source_sha256": "fe267ba7d7091d3c2e3a0d471ff46aea6ba8183ad709bef17f46c60a347e8932",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2060%2000:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

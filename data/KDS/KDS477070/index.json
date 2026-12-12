@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 70",
+  "latest_key": "2019-04-08-3268",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "503781eb3e1d08ad6fd8b9a6529125a41e7ea993ff5c9f5dea113f7d56307a2d",
+      "api_updated_at": "2019-06-13T10:05:00",
+      "code": "KDS 47 70 70",
+      "derived_sha256": {
+        "catalogue": "63e3a2b2bfdf6b2b5b94121036d3d8f141df1976f41cdec8f8d134de1ec92c62",
+        "keywords": "38169ffc1a29d01bd5a6246a550c6c3407677555e15e006167957c7e209aa8f9",
+        "references": "0611f67db0198fb944dbfc19ee4948ba5ece0e2e073a084e1895828d52709dce"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3268",
+      "latest_markdown_sha256": "81daff45b6c6d05ddf2828fb4e9ced5c66726fae333c7f2cae55750f7b329d25",
+      "markdown_sha256": "81daff45b6c6d05ddf2828fb4e9ced5c66726fae333c7f2cae55750f7b329d25",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 71,
+      "source_id": 3268,
+      "source_sha256": "0634f78cb8cd4e5abd1b03bcfc4a5a468c028375b0310464423e9c1e1aafc1c4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2070:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

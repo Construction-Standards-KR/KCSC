@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 50 10",
+  "latest_key": "2018-12-31-3164",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f29fb62d6e98cacbe8f11cfb7e711caa1be54be063e99182d5c3e4bd0aa6a5c4",
+      "api_updated_at": "2019-01-10T17:05:00",
+      "code": "KDS 51 50 10",
+      "derived_sha256": {
+        "catalogue": "2ec4a4facca7ed659970116b06af255168253705e30b3fd627ee1a4579a21595",
+        "keywords": "0d6bd1a713a2f772f98f00f472765fbcebe3e002c4f23d852b9a05796944568a",
+        "references": "2670c00ac0eb37f414f130a291cb3cc8ae5e9c11e0b76a9438374ae6def20040"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3164",
+      "latest_markdown_sha256": "717176c9c32ff83eeda12c1391bc7cb5d2bb183e5e7b72f0fbf2bc2f3328d218",
+      "markdown_sha256": "717176c9c32ff83eeda12c1391bc7cb5d2bb183e5e7b72f0fbf2bc2f3328d218",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천호안",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 59,
+      "source_id": 3164,
+      "source_sha256": "46c13c6f9d5e658eadc689fd25a0659b6e1069fcb595c22910e9b055810743a7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2010:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

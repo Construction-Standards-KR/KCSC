@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 50 20",
+  "latest_key": "2018-12-31-3166",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f45200ebb44f33b44d427311ef4ca9e44a8b26430c458576d430dbc7d3aff4bd",
+      "api_updated_at": "2019-01-10T17:06:00",
+      "code": "KDS 51 50 20",
+      "derived_sha256": {
+        "catalogue": "975c2606773e0ad27e08982959b11d8de710b2a126c9f5954ed9315bf4206de4",
+        "keywords": "c4cd5d51eab8d26b8dd96dcb6e58d9bfb5cebc18c7cbbbce275accd1b71f6c59",
+        "references": "2d7b68858071bbb65f9a7c0e6e0f2d8bfcf4aa85ad34ce5e78c68e3b982cfc8e"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3166",
+      "latest_markdown_sha256": "4bffaf138a1d9679c52f4e11d0a8f7674ae80aeef94c24ffd1cab7ce46634a97",
+      "markdown_sha256": "4d4df0d135c053079f88624d29b5acf3ff402f9dd4e27a6cda4492b6ee36b377",
+      "media": [
+        "425cb0b25a624efa5a817976c73f672e1b2d59a1181132b8b4c98e109020be3b.gif",
+        "6354048bdb5d37d891c8ae3c7d52c308fd4ea04189777ce5d3a315bc911fb226.gif",
+        "971f7edf40eaa788f7febbede603cbafff4edfb812f4163a2b26dc961bbde3ed.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "하천하상유지시설",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 72,
+      "source_id": 3166,
+      "source_sha256": "88ba005f9462923df5b4b488a0c1a34cc8bd301989c7dc3fb8e3058cc238ce09",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2020:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

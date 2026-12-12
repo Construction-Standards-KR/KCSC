@@ -1,0 +1,31 @@
+{
+  "code": "KDS 51 50 15",
+  "latest_key": "2018-12-31-3165",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f4096eec3ae6577ae9469104b252bc8a84686f36982041e8a1422d1e631aa880",
+      "api_updated_at": "2019-01-10T17:05:00",
+      "code": "KDS 51 50 15",
+      "derived_sha256": {
+        "catalogue": "8e07a57b0651a533a961331fd73ccb35b1758c98d8841a91866310fabe4c7887",
+        "keywords": "f8b5bfadb054dede55b2a9676fb498a773868582fc8e733d0e4df962e85a2d89",
+        "references": "93fe86531d16c97de7360460cce76a1f65eb818c225f50780e5f8192e823438a"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3165",
+      "latest_markdown_sha256": "7d7652fb70c107ff24a8edf70831c001f5c6b495f9bc9583324158db1957efb3",
+      "markdown_sha256": "7d7652fb70c107ff24a8edf70831c001f5c6b495f9bc9583324158db1957efb3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천수제",
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 27,
+      "source_id": 3165,
+      "source_sha256": "902e054afffc01cd018c991cd64c7d5d49288eda3f984b19eccd568f91daca45",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2015:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

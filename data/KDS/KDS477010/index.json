@@ -1,0 +1,31 @@
+{
+  "code": "KDS 47 70 10",
+  "latest_key": "2019-04-08-3263",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9b884142fcf598c58f34bfd25d0d2b54b9d4fd173ebd82907389863699dfb1fe",
+      "api_updated_at": "2019-06-10T15:13:00",
+      "code": "KDS 47 70 10",
+      "derived_sha256": {
+        "catalogue": "9cd1ed904bd3a4f64e12d062377a05b7a2db358d4d53fe3be9ed0a67bf0e6f42",
+        "keywords": "5132bf00843c518ac2490b3adb429324572c784a68bead6ca07adc840488a51e",
+        "references": "700b1d69c0d4bb729c79ffcdb0c90dadfad9db120251a94999421b77bf6f537d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3263",
+      "latest_markdown_sha256": "568a88ed5dc9cde9968705dbbaae2a4d77078cd6732b16ea5daaf25d76252ee2",
+      "markdown_sha256": "568a88ed5dc9cde9968705dbbaae2a4d77078cd6732b16ea5daaf25d76252ee2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축설계 일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 76,
+      "source_id": 3263,
+      "source_sha256": "4570c73229796d31dda58663a805beebf9cdb4f1db443fdfde1fdb4881dcd82c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2070%2010:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
