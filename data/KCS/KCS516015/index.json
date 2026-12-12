@@ -1,0 +1,36 @@
+{
+  "code": "KCS 51 60 15",
+  "latest_key": "2023-09-01-5157",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "054bc7419eee96d226742736a26b6466437b747d1c39c49f9ce2284e308778c6",
+      "api_updated_at": "2023-09-14T09:56:00",
+      "code": "KCS 51 60 15",
+      "derived_sha256": {
+        "catalogue": "ff673186935f9a2f67c7086700786b2814f2dfba16d60b77c8fedc3b8e6f72a2",
+        "keywords": "d1e55f1134251d39f1328085d5eb560e16a52ae00b1de43d609f8e0dc6aacf13",
+        "references": "6783bf52e0bebbbccba0bebc98f42a7c9f42d38ca8bb473aabeab57e0fc32d51"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5157",
+      "latest_markdown_sha256": "1ea8580932c3ed4d2c846895860771d962b6485f9a4555d243643c50bf4b5cfd",
+      "markdown_sha256": "5af0c12cd3d88639b0db91665b1d56c9fd9b16c406c7f92c8451bcbcba6dba93",
+      "media": [
+        "5addd9dda95411bd70874a500f443a56a07bb3520d6a4f1ee314cba0db1dc9a6.gif",
+        "70e07920d692345ce6bf891b26dde31a2fd1e42c1eec8ed8b9d8a989d068d0a5.gif",
+        "b3193ab2239ef221e3e2efb9d231d0d30ee74b55f7394639242fa74ea9b35ea9.gif",
+        "e797144ec08b84716bf23ba2a2b21c2c67ee91e94c93aebed2047682be615e21.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "하천 수제",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 156,
+      "source_id": 5157,
+      "source_sha256": "54077028ce7e0f713719cb569d8608c34ae94a9629eb162b3f955e70c2c67b36",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2015:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

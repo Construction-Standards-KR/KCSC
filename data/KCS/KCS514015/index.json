@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 40 15",
+  "latest_key": "2023-09-01-5153",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8fffd98d84ccd6c678f1fd2e3c57e43fafc7a35cab61028274709ece9b4b5335",
+      "api_updated_at": "2023-09-14T09:38:00",
+      "code": "KCS 51 40 15",
+      "derived_sha256": {
+        "catalogue": "40ab7bb221f384ebb1d8f56c5e2cd92b97cc20c23f2c6a0d74f6c6f7bbacf6de",
+        "keywords": "3aa9fa9238e5fa2f84dd7d5d62ae374e3babbbd1a3eab373c916a77702827c76",
+        "references": "7c74971f14157a9f7f46add5085c40d5992c7b144e8ac18e4dea6fe44ba0a680"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5153",
+      "latest_markdown_sha256": "82f2f224cc077be8d7189d35218edf0d155146eee63cdb3109633b284deb5343",
+      "markdown_sha256": "82f2f224cc077be8d7189d35218edf0d155146eee63cdb3109633b284deb5343",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 취수시설",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 65,
+      "source_id": 5153,
+      "source_sha256": "ab35123a56b257b59c2974dde3c83947978095f758f4727ea3585892ece58274",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2040%2015:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

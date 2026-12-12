@@ -1,0 +1,33 @@
+{
+  "code": "KCS 47 10 85",
+  "latest_key": "2019-04-08-3285",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c9bb6441ba684adb5f33920bb2632f3dd7d84425914d3004210333c2776f4e15",
+      "api_updated_at": "2019-06-25T09:32:00",
+      "code": "KCS 47 10 85",
+      "derived_sha256": {
+        "catalogue": "0a77b7d398498867b69fa911cf76e235cf3fe5d5a4abbd8499a60d3e7b8b2024",
+        "keywords": "f428ae715ca07f6b675f73484d370b6249b379e56a07e1275c759a7b6767146f",
+        "references": "daa0abc0ef8bd2c8f668c1eee27002a9e2e6b0ea40e0af9fb63eacddba1a4541"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3285",
+      "latest_markdown_sha256": "245f978194b3b7425cfad6ea147d7f918324d39f5323f89e67fb86faba2430a0",
+      "markdown_sha256": "1453967ce73cf682e85aa20e9588c31922f95919c93c7b22782cdce2f94604f2",
+      "media": [
+        "883516c7677162662ed6320d0e18933b9409d753e98571b9b5b592b6a412ff70.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "기타공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 323,
+      "source_id": 3285,
+      "source_sha256": "03d193bc380ad221d2ab93e4e41524fcfe5d7c857e485e4488530e30b54477cb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2085:2019-04-08",
+      "table_count": 14
+    }
+  ],
+  "schema": 1
+}

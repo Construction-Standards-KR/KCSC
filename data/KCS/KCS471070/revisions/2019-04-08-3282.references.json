@@ -1,0 +1,113 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "그림 3.1-1"
+      ],
+      "source_code": "KCS471070_020106_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS471070",
+        "code": "KCS471070_030106_01",
+        "id": "KCS471070_030106_01:figure:3.1-1",
+        "kind": "figure",
+        "number": "3.1-1",
+        "revision": "2019-04-08-3282"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "그림 3.1-1",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KCS471070_020106_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS471070",
+          "code": "KCS471070_030106_01",
+          "id": "KCS471070_030106_01:figure:3.1-1",
+          "kind": "figure",
+          "number": "3.1-1",
+          "revision": "2019-04-08-3282"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS471070",
+    "key": "2019-04-08-3282",
+    "revision_date": "2019-04-08",
+    "source_id": 3282
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 27 10 05 (1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471070_0102_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS271005",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 27 10 05 (1.5)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471070_0103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS271005",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS471070_030102_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

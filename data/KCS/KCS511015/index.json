@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 10 15",
+  "latest_key": "2023-09-01-5148",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "85b41ad30a4b6fa044f862f3020d5f68c68cd8828098e6bf9c950be4fa06992e",
+      "api_updated_at": "2023-09-14T09:24:00",
+      "code": "KCS 51 10 15",
+      "derived_sha256": {
+        "catalogue": "c4087d24ca9b28ce62bfda8503c81fc98e4e9f77955cb3b73211bea74e0e3000",
+        "keywords": "1a9eb0d97526f5c8d019b037467c21df1fb58b4dd0040e189249304e6ce5b20a",
+        "references": "d951689bdca962b68816e8e0b7cbe03b7c8938141a4d0ca863d9660a62e4305a"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5148",
+      "latest_markdown_sha256": "2a3690b77c407d2e08588f50c36022a0ea3bf25f24ec19facc053082bcd7ea92",
+      "markdown_sha256": "2a3690b77c407d2e08588f50c36022a0ea3bf25f24ec19facc053082bcd7ea92",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 토공사",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 18,
+      "source_id": 5148,
+      "source_sha256": "971cea8207d620211bc3cc5b2d6121514200ef1f8dfe31810a8e600a5ef016d3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2010%2015:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

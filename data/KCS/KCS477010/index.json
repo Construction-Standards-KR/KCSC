@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 70 10",
+  "latest_key": "2019-04-08-3295",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "110837f17b2f0b485a26346d47c1b387ce459ff38300b62a6ba441a4b3b212d5",
+      "api_updated_at": "2019-06-25T11:43:00",
+      "code": "KCS 47 70 10",
+      "derived_sha256": {
+        "catalogue": "b5c0049fe1d63b97486bced2070e03f9a84a6e3212ffc8d22d5bbb534242ffc8",
+        "keywords": "8baf2b96c3bc0d1fd2a041c28e85bae9221a38505c5629da5efdb1648c94efc5",
+        "references": "fab61f1a470f6e0740c6d3c7cd499bb4797cc5781c93e1e112a14db94601e49c"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3295",
+      "latest_markdown_sha256": "94c23df41f458cdd5c8a584e68311b64cd83e5da75a3609b8f3728a38bc16e95",
+      "markdown_sha256": "94c23df41f458cdd5c8a584e68311b64cd83e5da75a3609b8f3728a38bc16e95",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축공사 일반사항",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 8,
+      "source_id": 3295,
+      "source_sha256": "05b6937f7fb770f2413070ff7f1f805639d083d94062d0dbdfe71c3df9fe5fc5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2070%2010:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

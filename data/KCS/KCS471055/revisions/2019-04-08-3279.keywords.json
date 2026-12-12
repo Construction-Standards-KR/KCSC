@@ -1,0 +1,106 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS471055",
+    "key": "2019-04-08-3279",
+    "revision_date": "2019-04-08",
+    "source_id": 3279
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS471055_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS471055_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS471055_010101",
+      "keywords": [
+        "콘크리트 교량공사 일반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_010101_01",
+      "keywords": [
+        "콘크리트 교량공사 일반",
+        "기준은 철근콘크리트 교량",
+        "프리스트레스트 콘크리트교량의 시공과 콘크리트",
+        "교량 상부 구조물의 성형",
+        "지지를 위해 설치되는 거푸집",
+        "동바리의 시공에 대하여 적용한다",
+        "코드에서 기술하지 않은 내용은",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_010102",
+      "keywords": [
+        "교량상부 가설공법",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_010103",
+      "keywords": [
+        "교량부속 시설공사",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_010104",
+      "keywords": [
+        "교량 하부공사",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_0102",
+      "keywords": [
+        "참고 기준",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471055_0103",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471055_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471055_03",
+      "keywords": [
+        "시공"
+      ]
+    }
+  ]
+}

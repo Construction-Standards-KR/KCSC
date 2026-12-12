@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 10 10",
+  "latest_key": "2019-04-08-3274",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8da18533a6bbe261252676af8b95d7c40201733195d712314eff29c85b66c3a7",
+      "api_updated_at": "2019-06-24T16:51:00",
+      "code": "KCS 47 10 10",
+      "derived_sha256": {
+        "catalogue": "863086f0f4fc08ac79b847d9c7cadcbb1b51ef8ff59761fc5694e1520a566063",
+        "keywords": "248b1a093294b60d8376f335ea0d3b7d5353b8cd8d4d05692943a417bca069b7",
+        "references": "1885224c70636871a37acd276564b138cea032be42dc8a872f07c7f2ebaecad5"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3274",
+      "latest_markdown_sha256": "304567d8537ff5d82e33a06cd947a6b23ad6d22517c4135529c68ac8b8b01a30",
+      "markdown_sha256": "304567d8537ff5d82e33a06cd947a6b23ad6d22517c4135529c68ac8b8b01a30",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공사환경 및 안전관리",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 25,
+      "source_id": 3274,
+      "source_sha256": "321ff3e172feb58edbed0dcc3d7a3edf1fed068f891708a1e7038ef0f96ad475",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2010:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,44 @@
+{
+  "code": "KCS 47 20 35",
+  "latest_key": "2019-04-08-3291",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cee6ba24db7871048f206d190471a14ccff0172cb9d8c08a0b38435624772992",
+      "api_updated_at": "2019-06-25T11:01:00",
+      "code": "KCS 47 20 35",
+      "derived_sha256": {
+        "catalogue": "492c4c92451697f4a1cd09ac70aee69915bd58fa7c7fb83ce2176ae3d9f27930",
+        "keywords": "0c0df8e637e5aea3120743baf4421759c254e3c673a2c4c92141235edb417ce1",
+        "references": "1f1fba6db1552d3dc9fc980f1131baf0e8f3f6bb16f592b358fd133454cd950d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3291",
+      "latest_markdown_sha256": "73b473ddf2cd90bb25658d7a5a1eebbd4da3220a2143b0fd82b848ecad2277ac",
+      "markdown_sha256": "40947d0861ab67d41cbf533acbf296f92a7bf3b6b12e755c941e03e9616210e4",
+      "media": [
+        "14347a24959fabee1767f5f6fe4c1a24ef9984f46810f5a753d3a7bcdff3c758.gif",
+        "229af3af58173a41e838e5919844ea8e7a4d9c1ec440416e8f144b28782545fb.gif",
+        "23f3e915b332459288552de74f32448119feda3cb8d9eefe5d029b136177aee3.gif",
+        "26cec9c1d20a43e4036f6e3d6536a5900351a530cda29f7027f64ad5aacd62fc.gif",
+        "2bdd83c456ef29ded28cb2b5905879520001b82e086131b511676a057fe7cb53.gif",
+        "4386cf54ef31b1707b5ef36fd04d09c8452bf209e7eb433b74b47b5d073c40b1.gif",
+        "69abf85c44d0e33027fe3e8c8e73f044b86b1dc9b12e548c33dcb4a324c4b0b5.gif",
+        "73d934b437bc3b8ff3a685de042142a1b4fba93eb3aa00e1a84d67221f4dd485.gif",
+        "91bdfba635ed90c19aa6e7165be3c99d9b97190387b880fdca15b30582cb65fb.gif",
+        "9b1f3b464af23c93795f6c8edcb7b9ef26d1afca80716aaa2f49512068c44d20.gif",
+        "c03a4a0ffac7477200dbe1a851e5d26426e5bce64710efc041728d15e2e1ea95.gif",
+        "e2cce8aa4386cd605dc511c582944d882325e90ea3599dcd841fad58fd690e06.gif"
+      ],
+      "media_occurrences": 12,
+      "name": "레일용접공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 185,
+      "source_id": 3291,
+      "source_sha256": "bf4776176d3a848b856a0141d567566053c7678f03a85bd559c6d54af2914855",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2020%2035:2019-04-08",
+      "table_count": 16
+    }
+  ],
+  "schema": 1
+}

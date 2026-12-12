@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 10 65",
+  "latest_key": "2019-04-08-3281",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cb8894b3fef6ea348191c20fe721332f34b8d6ac3d5460bf222e43feca165dc4",
+      "api_updated_at": "2019-06-24T17:32:00",
+      "code": "KCS 47 10 65",
+      "derived_sha256": {
+        "catalogue": "08be7538e6c01289a5b0836dc3aacffd53ac3f9fb5bb4898343fb0b85a6b2b30",
+        "keywords": "22170ae753be9624b663cbd84eba34c74edb1b24c09376c6f635a5cf1f9d9ad1",
+        "references": "7abde8c77179e2e4d10dde68971060e5a6edb44b30849607db9aec94cd7445e2"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3281",
+      "latest_markdown_sha256": "ea8eb5b03c81128b479142f6241049bdee2188920f8cf7fc70c0eb1ee4420c2a",
+      "markdown_sha256": "ea8eb5b03c81128b479142f6241049bdee2188920f8cf7fc70c0eb1ee4420c2a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "구조물 기초공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 8,
+      "source_id": 3281,
+      "source_sha256": "fd83ef830c636e22eac9454a21e54a41aecc29bd17add4d6244a07e22e473dfa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2065:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

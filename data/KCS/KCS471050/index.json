@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 10 50",
+  "latest_key": "2019-04-08-3278",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "71c849da52e113441ec2a199cf84b3d91669a835bd0b35c3b5497d87601b94e8",
+      "api_updated_at": "2019-06-24T17:13:00",
+      "code": "KCS 47 10 50",
+      "derived_sha256": {
+        "catalogue": "3e12643ba5dc13a13f65ed498e94ae12892736d8c6cfefa3a794be4a42b289ee",
+        "keywords": "67e709352aa7b8f2591aac95ee9040191befff450cad3839945662d079fd88d3",
+        "references": "6c6ac55ec0463d04b2b16b4d54acc6a5d1b1d3daa6beedaedb19607200ce2b93"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3278",
+      "latest_markdown_sha256": "659b3b6231e88f3455952c6d4000eead5e6d8ec05ae06b94058ce2337de1453f",
+      "markdown_sha256": "659b3b6231e88f3455952c6d4000eead5e6d8ec05ae06b94058ce2337de1453f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "강교 제작 및 가설",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 12,
+      "source_id": 3278,
+      "source_sha256": "505f35c70d84be277955549ef25b86a3e986c5ca395f321f32e5fbb567221021",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

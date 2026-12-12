@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 80 10",
+  "latest_key": "2023-01-06-5102",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7f6ff7725420a2c6f77156535ab2ea5487cdb7bb21bc03feb89345c35b2bb17c",
+      "api_updated_at": "2023-01-13T16:37:00",
+      "code": "KCS 44 80 10",
+      "derived_sha256": {
+        "catalogue": "976d40a90342583dbb070090ba1abc3fdf1ba16ce3dc1a844480e6e2de3251b0",
+        "keywords": "21ef704e1081f57c591e81870414581667af4680b721d89911b75381f0294ec8",
+        "references": "0a9bb233927ff17f09b1cc815cdd3116ccec681050984591f7d6b166959b41fd"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5102",
+      "latest_markdown_sha256": "b96087e06373611e9c36adb9f1cf3797653b302a043ecc286b67c13068d4758e",
+      "markdown_sha256": "b96087e06373611e9c36adb9f1cf3797653b302a043ecc286b67c13068d4758e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생태통로 및 가드펜스",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 34,
+      "source_id": 5102,
+      "source_sha256": "be42ca01c02c867c865620fbee38503588e48fea8acfd6027117377562093130",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2080%2010:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

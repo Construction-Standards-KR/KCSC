@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS471055",
+    "key": "2019-04-08-3279",
+    "revision_date": "2019-04-08",
+    "source_id": 3279
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 24 10 00 (1.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471055_0102",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS241000",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "02"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

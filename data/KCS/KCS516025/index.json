@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 60 25",
+  "latest_key": "2023-09-01-5160",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d20a6a6fe6ecea32f66e91858d26e36b9309239f086ccae195cc1a578b83729d",
+      "api_updated_at": "2023-09-14T09:58:00",
+      "code": "KCS 51 60 25",
+      "derived_sha256": {
+        "catalogue": "6943e771459f80719ed9cbf0581b9ab8523afe6da3ed57ab8c5a93f791ad486d",
+        "keywords": "f4dfb1ad30074b51d26928c6d2a9a1a92020c7c959ff445a7596f859efe6aefa",
+        "references": "a50e223e19a57bb2c74dff849d670c092e88bf7a26e120347d83609fb3742497"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5160",
+      "latest_markdown_sha256": "2f2184fd6784ba1f3d1b216fd163b9576239e8978225092694c3c3b67ccf742e",
+      "markdown_sha256": "2f2184fd6784ba1f3d1b216fd163b9576239e8978225092694c3c3b67ccf742e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 수문",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 356,
+      "source_id": 5160,
+      "source_sha256": "a1668aadbca4b59ff9c3ae2576c6e86007527d895707bb7f514b165650990357",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2025:2023-09-01",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

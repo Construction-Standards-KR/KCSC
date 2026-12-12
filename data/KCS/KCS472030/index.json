@@ -1,0 +1,42 @@
+{
+  "code": "KCS 47 20 30",
+  "latest_key": "2019-04-08-3290",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "832f32b9a194e3c704d641454f3a700d11f4ab68e695655bb1a5f685cafc9a88",
+      "api_updated_at": "2019-06-25T10:52:00",
+      "code": "KCS 47 20 30",
+      "derived_sha256": {
+        "catalogue": "c83610f18cd28ac3dfd34ed21d5530aed13c65b548cf11ba1562277e248c71b5",
+        "keywords": "4a0f9f9921d4ccc1a6f1f5329ff5149735d2fe6c26ed848a2b0e3abdbc655fde",
+        "references": "e81ef9b0c08b51ffdd7a9f0154e0da7376d78adf270ef6deb2a6805688290207"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3290",
+      "latest_markdown_sha256": "3cc18c8c715a45168d76da4d4ffe5eefcedd71bed997af5274a488fcdddd93be",
+      "markdown_sha256": "8e3542c03cec207dfa6dbfece5e73f53737cbf1e7630e956a50e5b223835f5a9",
+      "media": [
+        "0868b326b010ada9d52af06de4ef9679cafcaeef3a3dbcaf393a9cc9d8dfb4bc.gif",
+        "197a5246df82238e975c52fe4937cbd5304a4cd381bfa0eac4e8577ef118b31d.gif",
+        "370880c9058771315790d9732ad43334db84ef0c8fe7aa4051475efdb36a4d95.gif",
+        "77f2056a8416809d5ed837507aaa06a7ae4dcc24721b78b4850ffd8e4950e3a0.gif",
+        "86c5d6779b207dd1329d1272b19089a660fac88a035354501b75b6ae0e102f06.gif",
+        "88559dcd9fb9f085e0594f23d480ecd26f5f6598de953fbecd72ce378615a327.gif",
+        "c87fe8f186266795eaac62215be34700857bedf41d449b263754fdd8e5bd9593.gif",
+        "e462b9f1adeba58bdbddd08d1394bf43c0c221e945e3ae3b61f6a8e646d2bb9c.gif",
+        "e706918b2114f7e213201caf29144e50e7e22bc6d443f9001d95f9b9df0c1a9f.gif",
+        "ec85bf20a8b9c999b9b1dea111f78b8e886b487d18ff60c8fb9625ebac96d2d9.gif"
+      ],
+      "media_occurrences": 22,
+      "name": "레일신축이음장치 설치공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 74,
+      "source_id": 3290,
+      "source_sha256": "3414eb8a517f09ed7738612fe3ba8629e970a3a701e3111f1aea13a1227aaecb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2020%2030:2019-04-08",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

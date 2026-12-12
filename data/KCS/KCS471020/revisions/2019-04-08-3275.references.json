@@ -1,0 +1,111 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 10 20 20 (3.4)"
+      ],
+      "source_code": "KCS471020_0106_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS102020",
+        "code": "KCS102020_0304",
+        "id": "KCS102020_0304",
+        "kind": "section",
+        "revision": "2018-08-30-2649"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 10 20 20 (3.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS471020_0106_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS102020",
+          "code": "KCS102020_0304",
+          "id": "KCS102020_0304",
+          "kind": "section",
+          "revision": "2018-08-30-2649"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS471020",
+    "key": "2019-04-08-3275",
+    "revision_date": "2019-04-08",
+    "source_id": 3275
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 47 10 20 (2.4)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471020_0104_03_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS471020",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "04"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 47 10 20 (2.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471020_0104_06_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS471020",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 47 10 20 (2.4)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS471020_0104_07_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS471020",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "04"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

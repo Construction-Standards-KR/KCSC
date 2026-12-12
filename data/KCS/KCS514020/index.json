@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 40 20",
+  "latest_key": "2023-09-01-5154",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "37fcc4c1c0f441a1019c47e0a1621b4b0e7d1a01274f193d27c8138bc4bfe8bb",
+      "api_updated_at": "2023-09-14T09:46:00",
+      "code": "KCS 51 40 20",
+      "derived_sha256": {
+        "catalogue": "97450b61232f478dc2bca6a64b62fad13871d347287cbd5bc2547435212cc231",
+        "keywords": "bf3ac7d7264de216c2744940e4195289c9c3e469179c1af7497904ef821fa2f7",
+        "references": "b6cf19573cededc7e16a07ccd9303fee8800af56b8514d8e3fee27c48d0a4bd4"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5154",
+      "latest_markdown_sha256": "1ca6a7d539233619ea5de9d326f73c754c3061a3064f807c6ff01dcb90ee1c04",
+      "markdown_sha256": "1ca6a7d539233619ea5de9d326f73c754c3061a3064f807c6ff01dcb90ee1c04",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내륙주운시설",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 89,
+      "source_id": 5154,
+      "source_sha256": "ca8e84f8a1a950b0a5f421f60143e01574e0733dd68801a2cfb2d6c0892e2383",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2040%2020:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

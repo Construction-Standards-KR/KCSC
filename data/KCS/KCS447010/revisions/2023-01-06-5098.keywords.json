@@ -1,0 +1,193 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS447010",
+    "key": "2023-01-06-5098",
+    "revision_date": "2023-01-06",
+    "source_id": 5098
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0101_01",
+      "keywords": [
+        "적용범위",
+        "기준은 표토의 운반",
+        "부설공사에 적용한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_0102",
+      "keywords": [
+        "참고기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0102_01",
+      "keywords": [
+        "참고기준",
+        "KCS 도로공사 일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0103",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0104_01",
+      "keywords": [
+        "제출물",
+        "KCS",
+        "따라 공사의 공사계획에",
+        "맞추어 시공계획서를 작성하여 제출하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_0201",
+      "keywords": [
+        "표토덮기 재료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0201_01",
+      "keywords": [
+        "표토덮기 재료",
+        "표토로 사용하는 흙은 식물이",
+        "성장하는데 적절한 것이어야 하며",
+        "공극이 있고 부서지기 쉬운",
+        "토양으로 암석",
+        "쓰레기",
+        "나무뿌리",
+        "잡초나 덤불",
+        "식물성장을 저해하는 물질을 포함하여서는",
+        "된다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0201_02",
+      "keywords": [
+        "표토덮기 재료",
+        "표토용 흙의 pH는 최소",
+        "최대",
+        "되도록 하여야 하며",
+        "입도분포는",
+        "따른다",
+        "표토용 흙의 입도 호칭",
+        "치수 mm 공칭 입경에",
+        "대한",
+        "통과중량 백분율"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS447010_0301",
+      "keywords": [
+        "표토덮기 시공일반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0301_01",
+      "keywords": [
+        "표토덮기 시공일반",
+        "비탈면의 경사가",
+        "보다 급한 경우에는 공사",
+        "전에 설계도서에 표시된 깊이까지",
+        "비탈면을 긁어 일으켜야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0301_02",
+      "keywords": [
+        "표토덮기 시공일반",
+        "비탈면의 정리가 끝나면 공사감독자의",
+        "확인을 받은",
+        "소정의 두께로 표토를 부설하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0301_03",
+      "keywords": [
+        "표토덮기 시공일반",
+        "지반 또는 표토가 얼었거나",
+        "심하게 젖어 있을 때에는",
+        "표토용 흙을 부설하여서는",
+        "된다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0301_04",
+      "keywords": [
+        "표토덮기 시공일반",
+        "운반",
+        "부설작업이 진행되는 동안에 노면을",
+        "손상하거나 더럽히지 않도록 주의하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS447010_0301_05",
+      "keywords": [
+        "표토덮기 시공일반",
+        "부설 작업이 끝나면",
+        "덩어리",
+        "나무뿌리",
+        "그루터기",
+        "기타 불순물은 긁어내어 제거하여야",
+        "한다"
+      ]
+    }
+  ]
+}

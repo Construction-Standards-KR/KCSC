@@ -1,0 +1,49 @@
+{
+  "code": "KCS 47 70 30",
+  "latest_key": "2019-04-08-3296",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b174e247952cc8269c2d4d5290b56625432ed4c4d2859c89ecb7f29ceab99c74",
+      "api_updated_at": "2019-06-25T11:44:00",
+      "code": "KCS 47 70 30",
+      "derived_sha256": {
+        "catalogue": "f6f8ba0a2d80e5d61445d2fb29323d9a44b9870dea1306e2b87db1aafdb06b58",
+        "keywords": "7cb1d80b2f32b44c0fcb9df77cc5b2d6638d65195822b4409e69a688f854a9d3",
+        "references": "5e8201e83419acb14fa58d88195a7570c27a31ad7092f20adf184250ad0b4c3f"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3296",
+      "latest_markdown_sha256": "0bbb1c16ceae5db6ed53fe9586db4f93a82d54dd944fe646d2c10b21f56ca11e",
+      "markdown_sha256": "0cc1bbb05c3e21c9a1d6d54aca291aebe9adb3b9e76d26fcd8c7dc31e2160eeb",
+      "media": [
+        "18c8d4a4a9d328ac629bb4ceee97059458b4880d58d6ebb6c0e13d3e0f895f00.gif",
+        "1bfd9250d23c4915acfaf641174887012a811e5d8c234ad559c2f03852740fc5.gif",
+        "22e4093955f36db88670a680e501f28d40191481c73b02c0438ca350851211af.gif",
+        "23b36a51e8d30520946c3e2863adf8eb820d0fa595401dbe69d806846dceaf28.gif",
+        "24d70174bf004a7040072f1b9b902116ec034761fee7c230ba3a997796a21df4.gif",
+        "3569e8cc8410d7757c68a0be09dabc96d6d0ea50a241c66d64c6a75d8f61a99c.gif",
+        "69804f545c8364dade69f4ecae132ab117431c04282a0b72ccb7dd82f2b57076.gif",
+        "6b2bab054af95137ca114d597540d705eef5602cb86693aad16fedfc92ab308c.gif",
+        "77b94fa38ea028f054301e43158f479d16fc72dc46649eb4aff739f2b95c1a6a.gif",
+        "7e8c2e8cd85128d6a2ba966cd5075a869a7eec7375162927846f233e34b15199.gif",
+        "81d1b3ad4a4787dd3ef4a4c8817d8441659c21d638555664497c95223b93e3a1.gif",
+        "93375d4ee34056e5e75e4b3029a068bba1e8124e7291d033438638893dbc2c61.gif",
+        "b0033b9cb585ee319b34e2b5ebf39a2b1efb7a9aca09349735cfc6aafe718891.gif",
+        "b0e29509a7a99242f85815857f2e3b9c4e5ae79b503dbc95c4684a3cfad0d903.gif",
+        "b969b949ca0087275abc759f267495c59fce3bdea3935531bb5245f8d0a54f2f.gif",
+        "c9c5ba0d0485eda3c2740944c398023875a940b232c800b759a5154da0e88d04.gif",
+        "e760419eebcd66f3ecca81765b7295413d42b8309ba88bfaae52dcd05c85f1f9.gif"
+      ],
+      "media_occurrences": 20,
+      "name": "건축공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 594,
+      "source_id": 3296,
+      "source_sha256": "5cec3669069e05b650d6eb52f452a8b515df12fb78673d98c319fad0abfd915c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2070%2030:2019-04-08",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,39 @@
+{
+  "code": "KCS 51 60 05",
+  "latest_key": "2023-09-01-5155",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3fecc16c0276ab9c870f17b10a2fcbd34bee40d823e4dd0462b7f7237283977a",
+      "api_updated_at": "2023-09-14T09:55:00",
+      "code": "KCS 51 60 05",
+      "derived_sha256": {
+        "catalogue": "462dbafc9bc9771f89cdc034802828102f1ea22dbc4bf39b7a4a38d81566304b",
+        "keywords": "5541be920522ab98e4ada518bd2728dcd54d857e20052f93c253e4a7bfe66305",
+        "references": "444bdbf9d5f189b244da6503116745741ffec4354faa0b3f203b3efc3d7e47aa"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5155",
+      "latest_markdown_sha256": "7f5594f9d8e4e088a1c53e97cd065eb1c7c7e54eb951e4b86e06651e8eb76e91",
+      "markdown_sha256": "71d23bd5b2f86540481997e4caec51031208eb4ae5e42ab699461345da9bbd28",
+      "media": [
+        "0a56cf2f7cf29ee29c8af79ce3fee5bf8dfd696a1171244ac9e442364991b1c2.gif",
+        "6b9f6c274feeaee93ec966a32df302961ec06fd2c115e93378771d8c8b1f7c85.gif",
+        "828078423ec0b17c66386763b64d352c554654729eef21a40a579e86553d2f4d.gif",
+        "a32e68c941bf97c4e4c7bdcbca446500990b27948007df69d9d0c73b7002b75d.gif",
+        "b327fbf5d7b9f65e8e40d50d734ffa04b24e1ea006c94466ef313805ebe53928.gif",
+        "c4436df8d690aae5a5751b9381bced3e515adbbcd3188299a042e9c0c013944a.gif",
+        "eb99d89fa5ab787a4236fcad6af1e2056707a47fdfcb19a91fbb9b1bd2e39476.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "하천 제방",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 321,
+      "source_id": 5155,
+      "source_sha256": "0ad77fb94aa63a3cb5555f9ebbb0708297c6b7799e1208c8cd7dce81e681f1cb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2005:2023-09-01",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

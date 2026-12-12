@@ -1,0 +1,634 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 51 60 25 (2.1)"
+      ],
+      "source_code": "KCS514015_0201_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS516025",
+        "code": "KCS516025_0201",
+        "id": "KCS516025_0201",
+        "kind": "section",
+        "revision": "2023-09-01-5160"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 15 (3.1)"
+      ],
+      "source_code": "KCS514015_0301_01_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS511015",
+        "code": "KCS511015_0301",
+        "id": "KCS511015_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5148"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 20 (3.1)"
+      ],
+      "source_code": "KCS514015_0301_01_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS511020",
+        "code": "KCS511020_0301",
+        "id": "KCS511020_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5149"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 25 (3.1)"
+      ],
+      "source_code": "KCS514015_0301_01_04",
+      "target": {
+        "appendix": "",
+        "book": "KCS511025",
+        "code": "KCS511025_0301",
+        "id": "KCS511025_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5150"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 25 (3.1)"
+      ],
+      "source_code": "KCS514015_0301_01_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS516025",
+        "code": "KCS516025_0301",
+        "id": "KCS516025_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5160"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 05 (3.1.1)"
+      ],
+      "source_code": "KCS514015_0301_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS511005",
+        "code": "KCS511005_030101",
+        "id": "KCS511005_030101",
+        "kind": "section",
+        "revision": "2023-09-01-5146"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 25 (3.2)"
+      ],
+      "source_code": "KCS514015_0302_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS516025",
+        "code": "KCS516025_0302",
+        "id": "KCS516025_0302",
+        "kind": "section",
+        "revision": "2023-09-01-5160"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 40 05 (3.2.5)"
+      ],
+      "source_code": "KCS514015_030301_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS514005",
+        "code": "KCS514005_030205",
+        "id": "KCS514005_030205",
+        "kind": "section",
+        "revision": "2023-09-01-5151"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 25 (3.3)"
+      ],
+      "source_code": "KCS514015_030302_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS516025",
+        "code": "KCS516025_0303",
+        "id": "KCS516025_0303",
+        "kind": "section",
+        "revision": "2023-09-01-5160"
+      }
+    },
+    {
+      "evidence": [
+        "3.2"
+      ],
+      "source_code": "KCS514015_030302_04",
+      "target": {
+        "appendix": "",
+        "book": "KCS514015",
+        "code": "KCS514015_0302",
+        "id": "KCS514015_0302",
+        "kind": "section",
+        "revision": "2023-09-01-5153"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 20 (3.1)"
+      ],
+      "source_code": "KCS514015_030304_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS511020",
+        "code": "KCS511020_0301",
+        "id": "KCS511020_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5149"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 10 (3.1.1)"
+      ],
+      "source_code": "KCS514015_030305_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS516010",
+        "code": "KCS516010_030101",
+        "id": "KCS516010_030101",
+        "kind": "section",
+        "revision": "2023-09-01-5156"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 20 (3.1)"
+      ],
+      "source_code": "KCS514015_030306_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS511020",
+        "code": "KCS511020_0301",
+        "id": "KCS511020_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5149"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 10 (3.1)"
+      ],
+      "source_code": "KCS514015_030306_08",
+      "target": {
+        "appendix": "",
+        "book": "KCS516010",
+        "code": "KCS516010_0301",
+        "id": "KCS516010_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5156"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 10 20 (3.1)"
+      ],
+      "source_code": "KCS514015_030308_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS511020",
+        "code": "KCS511020_0301",
+        "id": "KCS511020_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5149"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 10 (3.1)"
+      ],
+      "source_code": "KCS514015_030308_08",
+      "target": {
+        "appendix": "",
+        "book": "KCS516010",
+        "code": "KCS516010_0301",
+        "id": "KCS516010_0301",
+        "kind": "section",
+        "revision": "2023-09-01-5156"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 51 60 30 (3.3.3)"
+      ],
+      "source_code": "KCS514015_030308_09",
+      "target": {
+        "appendix": "",
+        "book": "KCS516030",
+        "code": "KCS516030_030303",
+        "id": "KCS516030_030303",
+        "kind": "section",
+        "revision": "2023-09-01-5162"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 51 60 25 (2.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0201_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516025",
+          "code": "KCS516025_0201",
+          "id": "KCS516025_0201",
+          "kind": "section",
+          "revision": "2023-09-01-5160"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 15 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0301_01_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511015",
+          "code": "KCS511015_0301",
+          "id": "KCS511015_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5148"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 20 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0301_01_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511020",
+          "code": "KCS511020_0301",
+          "id": "KCS511020_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5149"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 25 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0301_01_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511025",
+          "code": "KCS511025_0301",
+          "id": "KCS511025_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5150"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 25 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0301_01_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516025",
+          "code": "KCS516025_0301",
+          "id": "KCS516025_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5160"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 05 (3.1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0301_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511005",
+          "code": "KCS511005_030101",
+          "id": "KCS511005_030101",
+          "kind": "section",
+          "revision": "2023-09-01-5146"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 25 (3.2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_0302_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516025",
+          "code": "KCS516025_0302",
+          "id": "KCS516025_0302",
+          "kind": "section",
+          "revision": "2023-09-01-5160"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 40 05 (3.2.5)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030301_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS514005",
+          "code": "KCS514005_030205",
+          "id": "KCS514005_030205",
+          "kind": "section",
+          "revision": "2023-09-01-5151"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 25 (3.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030302_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516025",
+          "code": "KCS516025_0303",
+          "id": "KCS516025_0303",
+          "kind": "section",
+          "revision": "2023-09-01-5160"
+        }
+      ]
+    },
+    {
+      "expression": "3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030302_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS514015",
+          "code": "KCS514015_0302",
+          "id": "KCS514015_0302",
+          "kind": "section",
+          "revision": "2023-09-01-5153"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 20 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030304_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511020",
+          "code": "KCS511020_0301",
+          "id": "KCS511020_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5149"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 10 (3.1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030305_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516010",
+          "code": "KCS516010_030101",
+          "id": "KCS516010_030101",
+          "kind": "section",
+          "revision": "2023-09-01-5156"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 20 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030306_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511020",
+          "code": "KCS511020_0301",
+          "id": "KCS511020_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5149"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 10 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030306_08",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516010",
+          "code": "KCS516010_0301",
+          "id": "KCS516010_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5156"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 10 20 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030308_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS511020",
+          "code": "KCS511020_0301",
+          "id": "KCS511020_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5149"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 10 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030308_08",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516010",
+          "code": "KCS516010_0301",
+          "id": "KCS516010_0301",
+          "kind": "section",
+          "revision": "2023-09-01-5156"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 51 60 30 (3.3.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS514015_030308_09",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS516030",
+          "code": "KCS516030_030303",
+          "id": "KCS516030_030303",
+          "kind": "section",
+          "revision": "2023-09-01-5162"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS514015",
+    "key": "2023-09-01-5153",
+    "revision_date": "2023-09-01",
+    "source_id": 5153
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 51 10 10 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS514015_0301_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS511010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 31 90 40 10",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS514015_030302_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS319040",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "10"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 31 90 15 15",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS514015_030303_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS319015",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "15"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "3.1.2",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS514015_030303_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "01",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 57 20 15 (3.1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS514015_030307_07",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS572015",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "01"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 10 20",
+  "latest_key": "2019-04-08-3275",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f7a0f39ed25596594927505d0230e7fc5d04e2bd5f067c27bed6ed9fbb1c1638",
+      "api_updated_at": "2019-06-24T16:56:00",
+      "code": "KCS 47 10 20",
+      "derived_sha256": {
+        "catalogue": "6700cf1ff9e9a9cf325b94a729c36bb53935c3bce87984d24c93c9d5d1506d3c",
+        "keywords": "64ee2081de10fa8b006bff60f77a05fba06368e690c61c4229ca74bb1c0e90eb",
+        "references": "ae3927c198a2b809e5ae2ffe1a65d640a30337df04d8eef32d12e1ca63d1de2e"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3275",
+      "latest_markdown_sha256": "540452fafa706eb579d6b34e56f2ca714048036a54eee5c14040edb417792485",
+      "markdown_sha256": "540452fafa706eb579d6b34e56f2ca714048036a54eee5c14040edb417792485",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "측량 및 지반조사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 48,
+      "source_id": 3275,
+      "source_sha256": "379aec32f9f669ced48c26ecc64759765d8df49d9fb2ce86313eed525b35c755",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2020:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

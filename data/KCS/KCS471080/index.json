@@ -1,0 +1,55 @@
+{
+  "code": "KCS 47 10 80",
+  "latest_key": "2019-04-08-3284",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "080f3f0de67c3a8d299b63d78488075691dda37a9b5b7aeb13824c4bfc144478",
+      "api_updated_at": "2019-06-25T09:19:00",
+      "code": "KCS 47 10 80",
+      "derived_sha256": {
+        "catalogue": "de3a73c09a8d8b5e0ea7337b38c30d00dfe35f192f9675eb0e77cbe8cc73f362",
+        "keywords": "cdd25d43bcac6d2376331dd79bc4adae0c9826ae09cc5d388eff40bcb7eb4225",
+        "references": "ecfee399ca29d70b1fec403c1ce782c7bba4793404f08ea5d79f8adeccb69f32"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3284",
+      "latest_markdown_sha256": "74da648a75b8e88fc1a2a8f49e54ab4763c605d25793bb9a681472e89c9b35c3",
+      "markdown_sha256": "6263cb39e9cd5be45a302eb9435f33ae9352866380c7ef981a4713b679e616ad",
+      "media": [
+        "1fb8b70a78213326805cd1cfc228c16ab092c72a0613fa57b4a949208bff486a.gif",
+        "30ed3f45a09793068bd0d08b935403caf3a198e325bb9d1a051be8a09709791f.gif",
+        "31601566d8bb12101371fb2e18e3ee8fa205b73ad78075c2df1538d50ad3f543.gif",
+        "39438e06742722e309476a6e751a8d066b395d56ccc66413f8736fad58933d56.gif",
+        "3fa0bb76ca8624bfc0512c6961c162dd7a3d129e435a92f4cfc90765feed5266.gif",
+        "4c9079622d316be5d100ad1e8b9a903710b2d3310b9f3b5eb683c2b8f246096c.gif",
+        "5472e7717931ad24bcbf9df2aa15641d099d509ca7149c41beb812bd6bdcdd37.gif",
+        "88cc7ad201324daa6baf18d1c1f3e54adf825151cfe614152d75335ec1b5c94e.gif",
+        "891783dd2c7bf131a5f97a57bafa9a5dc863bd7c227a170cdd7eb23014f4d1d3.gif",
+        "8b42b53dd1febe17a71abfe79a54382ad98b71b5d15b0b2ed4383db58b5def69.gif",
+        "a0be816ea9bdf0c02f8daa8306fbc0a3eb46015781b11197eb7c2c1d3a254856.gif",
+        "a6e4d0390345387b92d67f2e3a005a5f9a81b73a86553f842cf5e62240bbf9f1.gif",
+        "b5a800b965dab54c4280b8b85336ffcabbc94fac8f530756eddf1f03d3a43f77.gif",
+        "b8cc735f309267304488409a835e41ce786d26d518ded7904f3a0efb8b07a8b7.gif",
+        "ce4d6cf366ae2164d620f278785f060e76524155240901fc6a1cc89a85def4b6.gif",
+        "d27c157141331010b4cdd7080e93fb6d26c54138f8f6b0a8827c1ceaf823e31c.gif",
+        "df6d1ec9c6b8cc070bad65c6f8d56ac1157cb6cb7f525ca6a09162ce3be34f45.gif",
+        "e311b8eeb501a3b0b76c9e6feebf99dff99d8c152de5fc0942f83ffd3b4f888e.gif",
+        "e81be782a886d70e8df16a81f7b941bd00c4bd1837b4b5239e6408362bdb91df.gif",
+        "e853cc5d4f1437a5bde3944eb0bf499aee61b2533ada1a6610dd602ab5e6844c.gif",
+        "eb97eeb5d6fd7501eee120e94088324fc5089bd8128a8ab4da49cf28c75dd599.gif",
+        "f59f651202d288c0bf51a9b8d4faaa9158f8e63bb36dc86fca1a447a95f275a4.gif",
+        "f693481c339aff7b55a252027aeeb74105c43cc9ef48618f54ece4e5022a236b.gif"
+      ],
+      "media_occurrences": 23,
+      "name": "운행선 근접공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 425,
+      "source_id": 3284,
+      "source_sha256": "0542121684d18d4609b7afcd5ad979bcb5a0c7d9bdedffcda7b380488af0c1c2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2080:2019-04-08",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

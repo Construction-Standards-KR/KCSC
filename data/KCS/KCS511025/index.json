@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 10 25",
+  "latest_key": "2023-09-01-5150",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8dd8d8372e555060b3116d1f8e7aa5e443eb8e11251f4f2f2a97c4f8f9bb17bd",
+      "api_updated_at": "2023-09-14T09:25:00",
+      "code": "KCS 51 10 25",
+      "derived_sha256": {
+        "catalogue": "3748d5f4a164d55467bfa046132e3e8fef519a2e1f79477e4501c2d48aa8c274",
+        "keywords": "301eff560d122008e1d6e01d430f6d3205614647798b1fd7b686fdbb329772a6",
+        "references": "5462228f2fc95c51162fcc1820fd2766bcff471afcc060d91c25a3311740ebb3"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5150",
+      "latest_markdown_sha256": "4b75ca776a5c5f56090b6529ec95be3ab66f87116cf3ac8db5dd019cc332909c",
+      "markdown_sha256": "4b75ca776a5c5f56090b6529ec95be3ab66f87116cf3ac8db5dd019cc332909c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 블록공사",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 34,
+      "source_id": 5150,
+      "source_sha256": "9090aa8be453a095ab90fe5aaa2126b0cea88c50dc9cb26735fb5c491e03e658",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2010%2025:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

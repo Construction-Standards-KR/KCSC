@@ -1,0 +1,178 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "3.1.1 (4)"
+      ],
+      "source_code": "KCS472040_030201_14_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS472040",
+        "code": "KCS472040_030101_04",
+        "id": "KCS472040_030101_04",
+        "kind": "section",
+        "revision": "2019-04-08-3292"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "3.1.1 (4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS472040_030201_14_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS472040",
+          "code": "KCS472040_030101_04",
+          "id": "KCS472040_030101_04",
+          "kind": "section",
+          "revision": "2019-04-08-3292"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS472040",
+    "key": "2019-04-08-3292",
+    "revision_date": "2019-04-08",
+    "source_id": 3292
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "",
+      "is_range": false,
+      "kind": "section",
+      "reason": "section_or_item_not_specified",
+      "source_code": "KCS472040_010103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "hangul_paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01",
+          "09"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(1)②~⑨",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS472040_030102_02_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01",
+          "02"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01",
+          "15"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(1)⑪~⑮",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS472040_030102_02_06",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01",
+          "11"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "2.3.1(5)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS472040_030202_01_01_06",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "05"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [
+          "02",
+          "03",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 2.3-1",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS472040_030204_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.3-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

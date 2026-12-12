@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 60 30",
+  "latest_key": "2023-09-01-5162",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b2fa3877d94abaff244b968317e51664f18bb2a0196ce4fdfd484354321eadc0",
+      "api_updated_at": "2023-09-14T09:59:00",
+      "code": "KCS 51 60 30",
+      "derived_sha256": {
+        "catalogue": "31d3913f4c7ee84d971f4fbee7ac036cd6a4c9678fa7c87944c0c4ff2e3272fb",
+        "keywords": "f01b717e68aa0f85422cd1c0ec1d70816cdad82a46829427dd0dd68ed186ddd4",
+        "references": "a10629cbed10a9a606d6bb5c9305f0695e7f25c8067492d66b9188aad729fd8b"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5162",
+      "latest_markdown_sha256": "b85fc358e56be1ac6e976b3bad8828db1d6b3eeaf8e5b70b27ffdd44e611884a",
+      "markdown_sha256": "b85fc358e56be1ac6e976b3bad8828db1d6b3eeaf8e5b70b27ffdd44e611884a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 내수배제시설",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 210,
+      "source_id": 5162,
+      "source_sha256": "9b2f40701c78b5bbd35c9de3cd1a813da4497e741f73cac5376ce67433313ec0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2030:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

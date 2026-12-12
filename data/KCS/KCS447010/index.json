@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 70 10",
+  "latest_key": "2023-01-06-5098",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6027e1f5ae0f94eca3a10a009b45378766162a1e8f1e2debbd7af3016a044860",
+      "api_updated_at": "2023-01-13T16:35:00",
+      "code": "KCS 44 70 10",
+      "derived_sha256": {
+        "catalogue": "9ea06f6ebcf097d485e275dc0ec1ebd135c912ad73b60af5cf8672aee0e5b39b",
+        "keywords": "798b3da37f6b0c66613295a898496662302a2856b4aa5439e975c55acd60fd18",
+        "references": "f6031abfe2c6f4a18b463dcb29f58f82bd83f74437b265ae7d17acff565375cd"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5098",
+      "latest_markdown_sha256": "d8c982c7fb6871fcb9f99691f3ea55b7cc0c76d58f01dc7048aacc6fde375014",
+      "markdown_sha256": "d8c982c7fb6871fcb9f99691f3ea55b7cc0c76d58f01dc7048aacc6fde375014",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "표토덮기",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 11,
+      "source_id": 5098,
+      "source_sha256": "c85b9e788a73f2bf09c590b197cf5bb1336bcd815584928b1dea438a0ae6c519",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2070%2010:2023-01-06",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

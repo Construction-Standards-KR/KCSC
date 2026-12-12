@@ -1,0 +1,31 @@
+{
+  "code": "KCS 47 70 70",
+  "latest_key": "2019-04-08-3297",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9f9d972fe84b58f426ff7af2553d3c53c16a6707408d9aa099415550e5bee722",
+      "api_updated_at": "2019-06-25T11:45:00",
+      "code": "KCS 47 70 70",
+      "derived_sha256": {
+        "catalogue": "820af3558a19b197afbc79eadcee848bc2f17e34c404cd2a762efed22ecb6c78",
+        "keywords": "7fea91a2236544d85c1ee4277193ebbe8e3e54aa36a6762a7884f8963b8d0fd0",
+        "references": "052c2bdabfb642d9bca76c729626ae8457f56f38264b36919f8042f192106440"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3297",
+      "latest_markdown_sha256": "239b342821f79ab91a2e596f09a6c922feffb61d97c5abeb3c770f87eb6937ff",
+      "markdown_sha256": "239b342821f79ab91a2e596f09a6c922feffb61d97c5abeb3c770f87eb6937ff",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 7,
+      "source_id": 3297,
+      "source_sha256": "c1bed0a44710cf1925b63992034c2a51d46b26083eb3b406059f21a64294302a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2070%2070:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

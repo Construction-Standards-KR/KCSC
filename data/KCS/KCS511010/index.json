@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 10 10",
+  "latest_key": "2025-12-30-5820",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "59ef931af421d69071add77b600ffcdf3b19b164d8bc33037d0fe177e0457855",
+      "api_updated_at": "2026-02-03T16:35:28.873063",
+      "code": "KCS 51 10 10",
+      "derived_sha256": {
+        "catalogue": "19b3383c63ebae70e1c09d89fc7de1b4b50e1eacdebcf1e1b90d87d77decba38",
+        "keywords": "833fc2b7d99017ee73c2847f4894b97b6e3d1fa8af3690b8fc9d9c934f641b42",
+        "references": "2119ecc427198b964b8a93600e3d176c66d17d698b5bb24fc642c7673c9cf264"
+      },
+      "effective_date": "2025-12-30",
+      "key": "2025-12-30-5820",
+      "latest_markdown_sha256": "f60cbe272b0e579607608d4c99ac6401b029c5fc625aa2a8113770ac07995ec0",
+      "markdown_sha256": "f60cbe272b0e579607608d4c99ac6401b029c5fc625aa2a8113770ac07995ec0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 가설공사",
+      "revision_date": "2025-12-30",
+      "ruleunit_count": 33,
+      "source_id": 5820,
+      "source_sha256": "4cf0c88d7b472ac39f38a0c3e9336dbd6750e9c24ac7bc4815d82eae88cc2260",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2010%2010:2025-12-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

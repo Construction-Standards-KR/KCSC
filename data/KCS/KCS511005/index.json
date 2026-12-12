@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 10 05",
+  "latest_key": "2023-09-01-5146",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7bb92eadc2c352e4d307abd95b0e33bd6c841e1a8847103e26bad7fbca57b7e4",
+      "api_updated_at": "2023-09-14T09:23:00",
+      "code": "KCS 51 10 05",
+      "derived_sha256": {
+        "catalogue": "1f9d57ada3adea89e62561c35352d0d6cb7fdda097a07716bec6a4989f4a8cf0",
+        "keywords": "f71af7560bcf9900a205a705fafda46d48e5f024e53e6259c5b5e8a3e1bd7c23",
+        "references": "ddfb481c56aabab47c258b5d734b0663fadf61acf607a034cb1ca3ad8523c9a1"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5146",
+      "latest_markdown_sha256": "80d6206b66d0a32e01a4bfe55f0bce47243b28673b25c48b21c93d5619636445",
+      "markdown_sha256": "80d6206b66d0a32e01a4bfe55f0bce47243b28673b25c48b21c93d5619636445",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천공사 일반사항",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 221,
+      "source_id": 5146,
+      "source_sha256": "ac8f4f624181cc276cda59aa0e75c9b7de0e02c9eaaefbc0c7db4158f277a6fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2010%2005:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 70 15",
+  "latest_key": "2023-01-06-5099",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1e5241c7b167f181d93fde8652d0ce76d2ef11a991491944dc97b12f0a3d2e18",
+      "api_updated_at": "2023-01-13T16:36:00",
+      "code": "KCS 44 70 15",
+      "derived_sha256": {
+        "catalogue": "ca5d72cfac58ed9c9f3a0f26bf37a1e0c93486b15e0cbe9de82f472b28df27f5",
+        "keywords": "786fd187a43d38b9d3c07936ba62faebeb73c5d490babd6b9e822ba3850f8ebc",
+        "references": "513abec4f474ce9cb09c9cd896187a80cb1ba02b7551740d242f7ab7de6193bd"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5099",
+      "latest_markdown_sha256": "d1b6c82041e6e62942dc9ed7a359dc08c1bdad4873501e1709e0aa7e2af65a28",
+      "markdown_sha256": "d1b6c82041e6e62942dc9ed7a359dc08c1bdad4873501e1709e0aa7e2af65a28",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "가설사무실",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 14,
+      "source_id": 5099,
+      "source_sha256": "e95d3752631dde3169720948812aa795a977a968ae42e2d417135aee9e2d2a78",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2070%2015:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

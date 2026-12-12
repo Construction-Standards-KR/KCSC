@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 99 10",
+  "latest_key": "2023-01-06-5105",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8f63e447cc2562a4ad926cba57c67271a54e534e5d28a2707974e382a7a24112",
+      "api_updated_at": "2023-01-13T16:40:00",
+      "code": "KCS 44 99 10",
+      "derived_sha256": {
+        "catalogue": "595644a5715d0fbdbef60bf2d2c610a0e1fef5e56003560fe6fb5adc4b6b3c81",
+        "keywords": "18f69845dbe90495928dfd77dfd61a987319316aae60e534deb2591ebc07ecbb",
+        "references": "782749dca1dfb2d2c2a03b799e22a3037eb836412398df1b3259bf4ca7d383c2"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5105",
+      "latest_markdown_sha256": "60fbf99c84c53aba0d217115c6824f4908549aca87c73f2191d30f91716eef36",
+      "markdown_sha256": "60fbf99c84c53aba0d217115c6824f4908549aca87c73f2191d30f91716eef36",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "접착식 콘크리트 덧씌우기 포장",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 102,
+      "source_id": 5105,
+      "source_sha256": "1098d1d91993c6f5499abde0a11bb1774e32eb13374324a719d50dc4465d9d66",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2099%2010:2023-01-06",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

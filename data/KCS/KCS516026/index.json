@@ -1,0 +1,34 @@
+{
+  "code": "KCS 51 60 26",
+  "latest_key": "2023-09-01-5161",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c66beca75ddd38302e9598aca54486d6add7efb09c2dca26efb6c2a0d45780a2",
+      "api_updated_at": "2023-09-14T09:58:00",
+      "code": "KCS 51 60 26",
+      "derived_sha256": {
+        "catalogue": "8da8d2541011aaa19de35d5c7eb7c1accf04d18f795bd1753d3c7f5073f8e44b",
+        "keywords": "1c348d00f572ddd060308928a63d0138117a4c50af9460475ecf55ebf9d4c337",
+        "references": "303af1461ad03d92f661886a4162e6f6e5842b18cd00e0204cb468ae356cfe6c"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5161",
+      "latest_markdown_sha256": "7a0db77589163ee5d923de5b558e6b6522b54ca8e671683fe288cedd01271cbb",
+      "markdown_sha256": "909a842e46ece9e79b7b49bd9965c11246a34f8d3ab3fe77a36be4ff87e4cb2c",
+      "media": [
+        "371a42c7533f06225d3400dc4fa517246b5e6527651438e9dc03eac514d9f6c3.gif",
+        "9f437ac6f0c88794526263c7afe5adbc3c9dd8f4985288e3c7ff30fe2e5681fd.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "하천 통문",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 363,
+      "source_id": 5161,
+      "source_sha256": "2ec8ecdb448d2d9a3bdf430360c1119d7bcd7ecffeb3d86362427f9d8233f26e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2026:2023-09-01",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 51 60 40",
+  "latest_key": "2023-09-01-5165",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8e3f684f1548d0733ff44aaed88ffc29b5d26e91d20db2f4835b6dbacb242b13",
+      "api_updated_at": "2023-09-14T10:00:00",
+      "code": "KCS 51 60 40",
+      "derived_sha256": {
+        "catalogue": "74cf430f9a2df849a707dc098fd6d086315c4f73cb4ddc31c850976b1eed53f1",
+        "keywords": "b2cb72e9a2d34f9b01781d1a6b5eb42c3a8ce490725620ae09d6155e362abf98",
+        "references": "afe926ee3e24e9d69fec71c8850dc80823fa6a534de97be53d6f49373d9f9472"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5165",
+      "latest_markdown_sha256": "b8cebef9070aff8940397863312b5c0eae57b8563997a366f8157c468dc85513",
+      "markdown_sha256": "b39e9ecc18a180105079a71b8754912d57d4bb99a3638920250530b003d15b30",
+      "media": [
+        "2b8a766c296d7f4e57a5b7fbfdac46fe73d3ebe53b6bdf56476f7b63eea6a705.gif",
+        "91dc3a68b63beb1daaf8a24e0720a04121596cfbec7e0b56f692f484e284c6f7.gif",
+        "a7bc86d0bf7feaf8cfa5b83e0efb93d60a2ed9e63b3e7aa550b778986c529379.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "하천 하구공사",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 256,
+      "source_id": 5165,
+      "source_sha256": "5591a9e401920ed49ff250e75128de9f90992e9030994f90fd67ab033cf08282",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2040:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,150 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS471050",
+    "key": "2019-04-08-3278",
+    "revision_date": "2019-04-08",
+    "source_id": 3278
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS471050_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS471050_0101",
+      "keywords": [
+        "적용 범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_0101_01",
+      "keywords": [
+        "적용 범위",
+        "시방서는 철도설계기준에 따라 설계한",
+        "강철도교",
+        "강과 콘크리트의 합성 철도교의",
+        "제작",
+        "가설에 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_0101_02",
+      "keywords": [
+        "적용 범위",
+        "시방서에 기재하지 않은 사항은",
+        "당해 공사의 표준시방서에 따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_0101_03",
+      "keywords": [
+        "적용 범위",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010101",
+      "keywords": [
+        "강재",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010102",
+      "keywords": [
+        "제작",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010103",
+      "keywords": [
+        "용접",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010104",
+      "keywords": [
+        "볼트접합",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010105",
+      "keywords": [
+        "강교도장",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010106",
+      "keywords": [
+        "조립",
+        "설치",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_010107",
+      "keywords": [
+        "상부 슬래브",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_0102",
+      "keywords": [
+        "참고 기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471050_0103",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471050_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471050_03",
+      "keywords": [
+        "시공"
+      ]
+    }
+  ]
+}

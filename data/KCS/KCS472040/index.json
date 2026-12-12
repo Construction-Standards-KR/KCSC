@@ -1,0 +1,49 @@
+{
+  "code": "KCS 47 20 40",
+  "latest_key": "2019-04-08-3292",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "40cc577e031be5587be97a1b88c9e29c9ba438e796b4a065906eb8666a567482",
+      "api_updated_at": "2019-06-25T11:17:00",
+      "code": "KCS 47 20 40",
+      "derived_sha256": {
+        "catalogue": "ffdce93f8b43bda4631520bcf24a21d7e4336e26045b6c031142a333f8ccbd6f",
+        "keywords": "8fa0112517b60e686ece17c1d7c4c17156b5a3640bd5d2598acc57c4777f69e7",
+        "references": "5f356dafbfbb6872c903f9339bbe4d14b2bf4733301e1b1b479d122fd73ec6cb"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3292",
+      "latest_markdown_sha256": "9ad7264345211656b2fe62788e48868b5c8f7a9adb6d8ac387c8ce9add07f612",
+      "markdown_sha256": "9b17bc1291ca1b23bc1b08ca3fcdf49d5bf261c32d66692f04feb2855e37bef4",
+      "media": [
+        "043534d82b2f4d7b2716a36df013db1536dae8c830fac5ac670e2672f6474ef4.gif",
+        "25fb8ab16d52f36346c5dce5a6fe80dcb76962f27e6044d6afe2981f51c32b1e.gif",
+        "36497d2b70b745de10bfc57309700c2fe80e928063db1414bea12d84af570d4d.gif",
+        "3f2c2b610ea545fe908e2bc583c0ca279537499aabe2e7c6385bc3328a372816.gif",
+        "5b88fdb5ead790c1f1eaf990e95141d3c5c04fea7b80378b58b1ac29c80d08f2.gif",
+        "98b0939ef303350640bf949fc6b1dc74427b51b8e8334d04d76c227ee81fcbf3.gif",
+        "9e63adf564d08512d2e9c92d9ebba556630287433e5216efc5cd39f48aa4a2e6.gif",
+        "a2d04e970b7a053c1494e506a673e267211efe0db323ede68865da2dae8cb4f7.gif",
+        "bd14cbcc5ee31ea373b264e6e2b2f025be90375f1b7f8b75b891f6e600ecbee7.gif",
+        "bd38e4b2e84ec029b3e93865287bdcf39f369b95d9b7e0164c6fd4e260019998.gif",
+        "c344c1367cba2583f8c518cd90363bb9647583fc85a54f39c3e01d75fe63addf.gif",
+        "d65824986f0d8e26bd26f041b8f8b2a4ad83acba460a6c7dc8b5b7285f26a139.gif",
+        "d9d030b5b5ef2ca3e5cf985d6bddb27653b2ddd565076087e23e9f555e6d5bbe.gif",
+        "db5bce6c25eb3b6b543545e3b68a713f748e7d4a082e732341fa16a091f3fd9c.gif",
+        "ee4ebc61a451b773d29f66c740a7e8e77a47c911cd9b1dd989cc12d700cdb4f8.gif",
+        "ee7d33a0796c73ea0d37119a30e740f404cf37a6f6f427511ffedb14fc86b453.gif",
+        "fec707cc87850605e6f0e71a52ef6f2d698e83f4b5eb0bda7dbfd5472995a9d3.gif"
+      ],
+      "media_occurrences": 17,
+      "name": "장대레일 설정 및 재설정",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 322,
+      "source_id": 3292,
+      "source_sha256": "77c0b74d1ad1580f2c9886a0d788be5e56a922ecb0429f26cfaa735041b06ab8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2020%2040:2019-04-08",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

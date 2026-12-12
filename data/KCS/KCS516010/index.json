@@ -1,0 +1,33 @@
+{
+  "code": "KCS 51 60 10",
+  "latest_key": "2023-09-01-5156",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ecc8a075515842da39feed33f984256b2b2c553dd825c8a79540d786e7f727a0",
+      "api_updated_at": "2023-09-14T09:56:00",
+      "code": "KCS 51 60 10",
+      "derived_sha256": {
+        "catalogue": "4b7b30e6687705e6749b7a6bd2b7e28695572f944b2436c64f65c2c176fa4edf",
+        "keywords": "f974dd7f21d42311b05e68d75e84ab61c0e1847908e420e3915d255dba81f32c",
+        "references": "6679ca57459da65b403524513d430c2ab3192a4127684e5eccddb3ef83cce357"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5156",
+      "latest_markdown_sha256": "47ff0911f78a00038a3e61317d8716d01d576d2844cd8c273bf9d90e116ffaa2",
+      "markdown_sha256": "2a0edb920590389b6c27fecffd463b8cc02811ee5b2a56b1611f0e629775a8f3",
+      "media": [
+        "f5c06b8512d4dd27dad4ebc37ac2c614cb243f7239717a58d0427abc05af987a.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "하천 호안",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 334,
+      "source_id": 5156,
+      "source_sha256": "e012b5f3730a64cfdfe8d1666f0388fb5d5e759e5e8d641dbe2d866992148914",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2010:2023-09-01",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

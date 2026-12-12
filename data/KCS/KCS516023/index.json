@@ -1,0 +1,34 @@
+{
+  "code": "KCS 51 60 23",
+  "latest_key": "2023-09-01-5159",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2feabd769ace924ef27952adc38cfe992875616c04381768655ebf7554553292",
+      "api_updated_at": "2023-09-14T09:57:00",
+      "code": "KCS 51 60 23",
+      "derived_sha256": {
+        "catalogue": "5fe463f17c77926c9f7849fbd3e3a8a529d9f90f35dd733074345326f8c09ea2",
+        "keywords": "3dd1487ecea34f939eeda64c25841b63779ec063cd432fb37596e98b4ff95d7a",
+        "references": "239db1ed1175b741c6a81ae6ec83c37cb48e8657144ed6c9d517a583f3d77d14"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5159",
+      "latest_markdown_sha256": "98bf2764bd7e083eb712158fd091894d6422a40f1171a771dcd678908178aa9e",
+      "markdown_sha256": "547ec8a9eb1f432328bbe45a770703c586a18b029392b9b2008bf16e598ff80d",
+      "media": [
+        "a1a8f919a75f62d72ca3803af7a38a1fd340817f2017f3e0877a7729bd12151b.gif",
+        "afb062757ad6143ce344b4a85bfc6e837a630c30cc65183804f8fc3d215a9af1.png"
+      ],
+      "media_occurrences": 2,
+      "name": "하천 하상정리공사",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 110,
+      "source_id": 5159,
+      "source_sha256": "947f88083e0cdc460f31565a7917e4c6423f001a7de8ba88bfa4f731f0676a79",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2060%2023:2023-09-01",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

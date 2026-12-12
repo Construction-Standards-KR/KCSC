@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 70 20",
+  "latest_key": "2023-01-06-5100",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "66f0a7386c50f01425f3e1d70c22be91d3ea90bced19cf91043954564ad8d098",
+      "api_updated_at": "2023-01-13T16:36:00",
+      "code": "KCS 44 70 20",
+      "derived_sha256": {
+        "catalogue": "e23dc80416213f204b3adf21fb1675fb62582857cf3047c9b0e4ab3b205f349e",
+        "keywords": "0fdc5c05244155b86ef8c56b0f49bf60cb10a4604d538a141cd6466f7678c1ff",
+        "references": "24208fc31ed7e589e84da5a60c1d44d58f0927b28ef034ef4645ad4008618fb3"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5100",
+      "latest_markdown_sha256": "20ca62b6a5e2b2a3440ecf63316aff31a949d7947f521b03eb2a0e970d8e5f85",
+      "markdown_sha256": "20ca62b6a5e2b2a3440ecf63316aff31a949d7947f521b03eb2a0e970d8e5f85",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "우회도로공",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 13,
+      "source_id": 5100,
+      "source_sha256": "e37a2a535542c0ebf4e15b681e71e4a0210ffa326b00b508745c5fd91e5bdbed",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2070%2020:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

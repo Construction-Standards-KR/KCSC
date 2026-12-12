@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 10 20",
+  "latest_key": "2023-09-01-5149",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2ac6e44cf526bd676f59160bc7d0cd6a87fceef6b9f9234779f5f276d7104ddd",
+      "api_updated_at": "2023-09-14T09:24:00",
+      "code": "KCS 51 10 20",
+      "derived_sha256": {
+        "catalogue": "894fa8416b61db387c6071f9a29d87d9854156e5f0df342661df6f646a19bb1f",
+        "keywords": "196e612f8fb7bd10e50d19c1d3d1bf8757a50efdddbfdbf3bc4505c493b553ee",
+        "references": "86525188a818724b2040c36895cf80eafff9b660e49871175c8d9fd49f044c4a"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5149",
+      "latest_markdown_sha256": "433a81fe9b01d7b1fa7d1c78564959e6d80ed071127a481c4206ef3c5b050c3d",
+      "markdown_sha256": "433a81fe9b01d7b1fa7d1c78564959e6d80ed071127a481c4206ef3c5b050c3d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 콘크리트공사",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 32,
+      "source_id": 5149,
+      "source_sha256": "2b4aed88176db187f28af06f7c2c1ba966111d17f98e36af123fe33d063a2be4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2010%2020:2023-09-01",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

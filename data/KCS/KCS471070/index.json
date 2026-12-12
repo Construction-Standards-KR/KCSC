@@ -1,0 +1,34 @@
+{
+  "code": "KCS 47 10 70",
+  "latest_key": "2019-04-08-3282",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0fef7e2aaa64e89cbf7c6c1b5ac9d2c66fd75ccae730513860714d0200b4a9ea",
+      "api_updated_at": "2019-06-24T17:41:00",
+      "code": "KCS 47 10 70",
+      "derived_sha256": {
+        "catalogue": "50b0a090f1dc24683fdb93a236c422d2544b135821b41a63c0ab23d7ab2f598d",
+        "keywords": "5ad707f177c09c375829047f7d4e05e5430f65858453a5fec3bbb15c6d930288",
+        "references": "5be0c15607a100ba8850a18130a4659c7c2d580e16433eedb542f2bc4f166f00"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3282",
+      "latest_markdown_sha256": "2317ed02d5b45a90949de80c7ae109bdd7a9693e2e6bb98e505fef47d541de0b",
+      "markdown_sha256": "e09b701aa5fe69bdf9fea3eb652cc08220d1ebc65f7b8fa45d77fd87fe29222e",
+      "media": [
+        "2ddf635423d48e8fb1d786771de302c05ef4a40c8f70bcc1c03d91bd20157197.png",
+        "631c336c848e76b6b7c72627a57d2908f378cb2c994d460193f288f5fdcd862b.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "터널공사",
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 76,
+      "source_id": 3282,
+      "source_sha256": "62f0bfce0bea7d0d38dad8b8f578eb182bdf429913be069c1dea8e9ae004197b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2070:2019-04-08",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

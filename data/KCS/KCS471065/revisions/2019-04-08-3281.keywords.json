@@ -1,0 +1,118 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS471065",
+    "key": "2019-04-08-3281",
+    "revision_date": "2019-04-08",
+    "source_id": 3281
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS471065_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS471065_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS471065_010101",
+      "keywords": [
+        "구조물 기초공사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010101_01",
+      "keywords": [
+        "구조물 기초공사",
+        "시방서는 철도노반 구조물의 기초공사에",
+        "적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010101_02",
+      "keywords": [
+        "구조물 기초공사",
+        "시방서에 기재되지 않은 사항은",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010102",
+      "keywords": [
+        "공사준비",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010103",
+      "keywords": [
+        "얕은기초",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010104",
+      "keywords": [
+        "기성 말뚝기초",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_010105",
+      "keywords": [
+        "현장타설 말뚝기초",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_0102",
+      "keywords": [
+        "참고 기준",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS471065_0103",
+      "keywords": [
+        "용어의 정의",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471065_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KCS471065_03",
+      "keywords": [
+        "시공"
+      ]
+    }
+  ]
+}

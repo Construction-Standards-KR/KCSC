@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 40 10",
+  "latest_key": "2023-09-01-5152",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "611259176f5c6b57eeaeda5b91abf9cd560b86bbc8171f0c188faa57f9856dc6",
+      "api_updated_at": "2023-09-14T09:38:00",
+      "code": "KCS 51 40 10",
+      "derived_sha256": {
+        "catalogue": "b1190351085bd756fb48d19afd1bc3a2c1adc7e7733f469082390e2164d24cf0",
+        "keywords": "87dcc876e42d400295c2cf956b9b16b5f20f4a425933499cde343b5a1332ca56",
+        "references": "48698aa973f89d30a301d422ca0ae07346ab2ce6477fd234e2ade4adfd358253"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5152",
+      "latest_markdown_sha256": "65703ba001aa04f53ccbd4fc7c88dd50c761c03ef0dcd592c3e340a7194c5b43",
+      "markdown_sha256": "65703ba001aa04f53ccbd4fc7c88dd50c761c03ef0dcd592c3e340a7194c5b43",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 어도",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 37,
+      "source_id": 5152,
+      "source_sha256": "c0b3d3d5af394384521d0346e9c573645bbfd289bc145457c503d45528808996",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2040%2010:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

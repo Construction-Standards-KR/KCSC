@@ -1,0 +1,193 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 44 55 20 (2.3)"
+      ],
+      "source_code": "KCS447005_020103_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS445520",
+        "code": "KCS445520_0203",
+        "id": "KCS445520_0203",
+        "kind": "section",
+        "revision": "2023-01-06-5094"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 44 50 05(2.3)"
+      ],
+      "source_code": "KCS447005_0202_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS445005",
+        "code": "KCS445005_0203",
+        "id": "KCS445005_0203",
+        "kind": "section",
+        "revision": "2023-01-06-5088"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 44 50 05(3.3)"
+      ],
+      "source_code": "KCS447005_0301_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS445005",
+        "code": "KCS445005_0303",
+        "id": "KCS445005_0303",
+        "kind": "section",
+        "revision": "2023-01-06-5088"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 44 55 20 (2.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS447005_020103_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS445520",
+          "code": "KCS445520_0203",
+          "id": "KCS445520_0203",
+          "kind": "section",
+          "revision": "2023-01-06-5094"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 44 50 05(2.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS447005_0202_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS445005",
+          "code": "KCS445005_0203",
+          "id": "KCS445005_0203",
+          "kind": "section",
+          "revision": "2023-01-06-5088"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 44 50 05(3.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS447005_0301_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS445005",
+          "code": "KCS445005_0303",
+          "id": "KCS445005_0303",
+          "kind": "section",
+          "revision": "2023-01-06-5088"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS447005",
+    "key": "2023-01-06-5097",
+    "revision_date": "2023-01-06",
+    "source_id": 5097
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 44 10 00 (1.5.4)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS447005_0104_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS441000",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05",
+          "04"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 34 60 10(3.2.13)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS447005_0203_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS346010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02",
+          "13"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "(2)와 (3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS447005_0305_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "02"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "(2)와 (3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS447005_0305_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 70 05",
+  "latest_key": "2023-01-06-5097",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c4d312b9693b43893d636327dd333a95d91547035a007d4195c1ad299a2d8ba8",
+      "api_updated_at": "2023-01-13T16:35:00",
+      "code": "KCS 44 70 05",
+      "derived_sha256": {
+        "catalogue": "796f341d5af4f75323cfa4b6d793f1df5c7d5597b52c94d308781bea821f03ac",
+        "keywords": "d010da5df7f0596b7ea1d090a3842ded62807517d6e96c60a965f2db4a16541c",
+        "references": "97c48759d4008389a0016746850365ffda5e0564ef5165ab5dd0ba43ea2a33eb"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5097",
+      "latest_markdown_sha256": "73d7b564bb470ffd9255acfc26c665e6fe6b849a860149931372ae837039357a",
+      "markdown_sha256": "73d7b564bb470ffd9255acfc26c665e6fe6b849a860149931372ae837039357a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시멘트 콘크리트 블록포장",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 52,
+      "source_id": 5097,
+      "source_sha256": "0851f0a291986638bb282bc54a5cda1a7fc9cab8d45134b002a26eaf1c6b0ffc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2070%2005:2023-01-06",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 70 20",
+  "latest_key": "2023-09-01-5144",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3d85e83284686d1b1fcb64689edf39e1ed1a0d1cd62385d1271403e253dbabe2",
+      "api_updated_at": "2023-09-14T09:05:00",
+      "code": "KCS 51 70 20",
+      "derived_sha256": {
+        "catalogue": "99f61dec5d85f8145fccda8a0c48d04d732f1b36b60b8b9e776b1398471a3083",
+        "keywords": "964248094e5334084c04a5c3c4e4f08d1a4bcd4a22a59e2a071f99256384c475",
+        "references": "f3c7c3dd796e0938eba4a1942910c185aeeb3205524c3921b6cf0012ff6efe9e"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5144",
+      "latest_markdown_sha256": "7aa3f575c5f2071c707dd0fd1b1aab4ac274a465709964e3f8bf0fb4d2b7accd",
+      "markdown_sha256": "7aa3f575c5f2071c707dd0fd1b1aab4ac274a465709964e3f8bf0fb4d2b7accd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 복원공간 및 시설",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 179,
+      "source_id": 5144,
+      "source_sha256": "a09ee18283cad99fe20f5211b0445d5a6fe584fc79d7f7bb0ad56370714960ab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2070%2020:2023-09-01",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

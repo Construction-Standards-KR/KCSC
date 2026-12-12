@@ -1,0 +1,31 @@
+{
+  "code": "KCS 44 99 05",
+  "latest_key": "2023-01-06-5104",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "af96d8cd67cde7337d2b6f0291ee47f7b112ae2618ccc0541b4bcc31777bcc5a",
+      "api_updated_at": "2023-01-13T16:39:00",
+      "code": "KCS 44 99 05",
+      "derived_sha256": {
+        "catalogue": "683a18820ba9b900314290314552537fb464368e17f3b87b7f36d09be7076773",
+        "keywords": "62b85230fe4a056c64901e32e223732ed65a61e85c93594f580664775380aa35",
+        "references": "1bd13a951bff6a27055cccda19b15e0a450cb4f212595b1ebba6f7e989871c99"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5104",
+      "latest_markdown_sha256": "83d53b8262bafa7dec5ff98bcf45d62a714b96f9c4233135436bdb82c6c4bf86",
+      "markdown_sha256": "83d53b8262bafa7dec5ff98bcf45d62a714b96f9c4233135436bdb82c6c4bf86",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "아스팔트 콘크리트 덧씌우기 표층",
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 29,
+      "source_id": 5104,
+      "source_sha256": "1577df50de916ed2b0ee3151b912bc45b456785ee5d0cba148c191eaedfca31f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2099%2005:2023-01-06",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
