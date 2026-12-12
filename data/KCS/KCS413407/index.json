@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 07",
+  "latest_key": "2021-08-13-4599",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "99ac744826ee419016cae5662888cd91987df83df9ce9c79295f3e39d833e44a",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 07",
+      "derived_sha256": {
+        "catalogue": "f5b03542314aa5f350bfe06078ebea598d3f48074b28cc72b644fd78ec5504e9",
+        "keywords": "9f41dce5d460128887b8c5c770583b5ac8e12b3121496f42c5521f025ae9871f",
+        "references": "647f81ba3cccac792c45cb281c5076b9e06ce6bb5a78763f9cd95b5807b5dda5"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4599",
+      "latest_markdown_sha256": "f03f964b90d42f56c8de2dd9ad3629924fa44562c3cb2a70ecf5c64cfce4628f",
+      "markdown_sha256": "f03f964b90d42f56c8de2dd9ad3629924fa44562c3cb2a70ecf5c64cfce4628f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "보강 블록공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 48,
+      "source_id": 4599,
+      "source_sha256": "0895f291d82e255bcf0fb160fed1694e7186106c277e702d7e2f1ad013618391",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2007:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

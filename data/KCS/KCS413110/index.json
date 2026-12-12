@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 10",
+  "latest_key": "2022-10-11-5001",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8755c6d6ec5ea719ce7685f82a8e07d4a1267b32b6edceadbb827f69649b62be",
+      "api_updated_at": "2022-10-11T16:43:00",
+      "code": "KCS 41 31 10",
+      "derived_sha256": {
+        "catalogue": "36a18a0ae314a217402ce305c56f3b9124974622659899113db783f158b4a0ad",
+        "keywords": "e93e9ac9b0650eec132ef986eb91aaf54973f6e2c7d91674fb7d19e91be7ce85",
+        "references": "322fd82cdb9a011f9f9ef4a2b800b90b2e794df058545bea9153c53af209b523"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5001",
+      "latest_markdown_sha256": "ca9262e0b43e8f47be29b5c41c958b0d9316c350e5a126afb42aad304b793529",
+      "markdown_sha256": "ca9262e0b43e8f47be29b5c41c958b0d9316c350e5a126afb42aad304b793529",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강구조공사 강재 및 자재",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 37,
+      "source_id": 5001,
+      "source_sha256": "ab4f1a146d88d64dd9857841bbf4e858d185bcd7f4b60ace3782474bfd10b906",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2010:2022-10-11",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 05",
+  "latest_key": "2021-08-13-4618",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "85f30da4312eb08ee8f18a76b38bf714404aee5bad33d8c45814325631841607",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 05",
+      "derived_sha256": {
+        "catalogue": "e697b65803eed858fb853de928f2b39c129c6e9c0863c854d42e490f6efe7fc7",
+        "keywords": "b2ca78dab5a9e3e8f6156bec5ff6865d4cd85126ac42b209e80cceec047c20da",
+        "references": "2f07ffe52145caf491b49c653fdcea386d233bdf4ba021b8f8687a55bf61913b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4618",
+      "latest_markdown_sha256": "bb0d0257f43a525c67f404b125a096f82f96140a5a77fb22b12ab559e9848946",
+      "markdown_sha256": "bb0d0257f43a525c67f404b125a096f82f96140a5a77fb22b12ab559e9848946",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자착형 시트 방수공사 ",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 30,
+      "source_id": 4618,
+      "source_sha256": "16fbcda8279d09ac2609f7262f6fca9dfc91ec80d5f4a4c8ff272d96176b40fa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2005:2021-08-13",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 10",
+  "latest_key": "2021-08-13-4602",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6326d8bc50f7db72f9bfbd2af072a69dc1bfc1ca0be8ea62ffae09fb03e05419",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 10",
+      "derived_sha256": {
+        "catalogue": "db98b0d690c2fec231c6c0171bf111e19632909e4a1c3bfad64553c887900609",
+        "keywords": "f8e6818221d92b926b8ad5217a9ca2f2a6c3095d0cc704339fcb784466784f74",
+        "references": "4a64ae39dc2fe1b8b571c6d74b8e7db946b5f0c2ab76c41e50d4807199ea5d30"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4602",
+      "latest_markdown_sha256": "aef69430b7b7b309bbe7ce5affc01eb55080ab201d82cd2892ddedb6974b8371",
+      "markdown_sha256": "aef69430b7b7b309bbe7ce5affc01eb55080ab201d82cd2892ddedb6974b8371",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조적조 문화재 보존공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 69,
+      "source_id": 4602,
+      "source_sha256": "f2f292a5e2a645ceae897fc077cfb398991b1f51efc306d8bd9f6969ba76e134",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2010:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

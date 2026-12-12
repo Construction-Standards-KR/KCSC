@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 60",
+  "latest_key": "2022-10-11-5011",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "642c61e872deff6a84f0eae41daa622b31f7596e3dad345a954eec06e5f6813c",
+      "api_updated_at": "2022-10-11T16:48:00",
+      "code": "KCS 41 31 60",
+      "derived_sha256": {
+        "catalogue": "58a9894c63a2ebac72c002182d4eb9a21eba1758a9c2010794898211ddff05b7",
+        "keywords": "29399b4679faa5c322ea9757f713220e1c404f0e696b33c335d8d378499a9dc1",
+        "references": "47c2f64673348ed4928f20e449f2b211e9d2a50c04b023ad75f5bdfd91e92b96"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5011",
+      "latest_markdown_sha256": "b14999af4f1c72ec18adbc1e2c2215ba929f09173fb04de173a5016d2f69fa45",
+      "markdown_sha256": "b14999af4f1c72ec18adbc1e2c2215ba929f09173fb04de173a5016d2f69fa45",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 경량강구조공사",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 58,
+      "source_id": 5011,
+      "source_sha256": "75c9774b54e30a13d4155b3192beb960ca5f5d8950c7abc36c31b2eaefd10a03",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2060:2022-10-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

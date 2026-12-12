@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 05",
+  "latest_key": "2021-08-13-4607",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6ab0d4b36037c6b7388f95e9cb830ce8b9872b7fe6ac0b5404eba8300cff8fe8",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 05",
+      "derived_sha256": {
+        "catalogue": "749ebbbb0d9a84fab8cba3325643f51c358c527f12731e8f56938547f79357dc",
+        "keywords": "55f28839f63c8caf6ba506adc4b318c972bb9919013be7281e0ccf73583999b7",
+        "references": "23a642336b70238657690bf642ed23d3d7bd6e06b616084ea30f30feb3eddc19"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4607",
+      "latest_markdown_sha256": "2c74043c167b92c5089f31d459aab26854d937c55fb7c54b63ff0488cf180357",
+      "markdown_sha256": "2c74043c167b92c5089f31d459aab26854d937c55fb7c54b63ff0488cf180357",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기타 통석 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 27,
+      "source_id": 4607,
+      "source_sha256": "07f6bfeb0ae2e6ce54b562cb89bf9751b89096a7c244c0fd1858597fbdb44aca",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2005:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

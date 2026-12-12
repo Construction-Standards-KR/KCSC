@@ -1,0 +1,43 @@
+{
+  "code": "KCS 41 34 03",
+  "latest_key": "2021-08-13-4595",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9c0752688d7217035a5210a0f49a06195708dadb567b56c3f58cdf6f84c4dd54",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 03",
+      "derived_sha256": {
+        "catalogue": "ed930091d2be61cb6fae3eec3eff24b316d8c01159646d3d02b87c0452d1cb02",
+        "keywords": "f907d7634074b59007d0481126683228be4080914f56a78cf5f07c7f1daf0bfb",
+        "references": "368d812048b5eb38d482a305c39750a817677366cc25d7002f842a844277198a"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4595",
+      "latest_markdown_sha256": "1ffe24acd3093537558e05be6b2f72219259bfc07296cc3d27e60571acaf6463",
+      "markdown_sha256": "205f9f10cb16eb69fed85d4b84ce3213375b3542ee26e3b9af335d332a33dfea",
+      "media": [
+        "2164b63c0fb7de523961ee8fd5cc4183fc16fb087a16615250f65d8fee0bf321.gif",
+        "3ce2100d937a1ce32fae3ca19ab14d67ea50aeef28776b6b4dbe6e1c439d580e.gif",
+        "643cac829f4a666a2bdefa6adabf8ffeb7fdba498ad7800493a9d7e932a7205f.gif",
+        "699485eab1b16315764ba836a281dc1c6900d8bd65d50da39509578908d69425.gif",
+        "7b202dbfe0204f4ee03524d97dd0fb237c80e08a7d92b2fcf580353e81f2d988.gif",
+        "9387a0e83fdeb4e210ee1476b78b5208d0f43724b0408df66535e53e2c7d176b.gif",
+        "bb05f56affa93b540ad9779a79233e5073797398bea81272ae3d96f0f05c4ec8.gif",
+        "ccde38336a3a9433b99b6c5fe08ab109e202de3e96fe00398a596c58994c07f5.gif",
+        "d425cb5777257a28209725881290a1bff2ec76611bad58861d5c01e7daf13905.gif",
+        "dbc67927c462532d6a862aeefef547fb6217556a3659c78369112effb358a947.gif",
+        "fdb3df251c280759a5065e90431ef0611f3379ec73c351c1e1f56e597d4ea569.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "내화벽돌쌓기",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 25,
+      "source_id": 4595,
+      "source_sha256": "ff52c686a50095138b5f69d1678b749f7d6ca2fa7123c199c95003255dcfc9d0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2003:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

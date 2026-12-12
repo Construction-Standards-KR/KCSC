@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 35",
+  "latest_key": "2022-10-11-5006",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fc42b6233252802a5a3848e3c91358d431a609025b3e0dcdf5cffb316c2c4025",
+      "api_updated_at": "2022-10-11T16:46:00",
+      "code": "KCS 41 31 35",
+      "derived_sha256": {
+        "catalogue": "9d231a1ab648ed9fe4117ac8186427f58708735bfba516d00cb52963d32f306c",
+        "keywords": "bfa732c6e19cfa9043128a770dd425bbc5156c68dd154eb9163c9d4b97af6e37",
+        "references": "443973b40cc749a2ef6c9f392c87cf9ad1fa49f027412131c7e92cf7d1cf3ffa"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5006",
+      "latest_markdown_sha256": "c56c3b64ac4e5ca9399645667aba7746236a858a00405186a21954d4c38e9995",
+      "markdown_sha256": "c56c3b64ac4e5ca9399645667aba7746236a858a00405186a21954d4c38e9995",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강구조공사 용융아연도금",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 47,
+      "source_id": 5006,
+      "source_sha256": "46be705b55e5b0bbf8afcfd9d04ff844edcbf47ac214c0f680ed4e3f18148b6e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2035:2022-10-11",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

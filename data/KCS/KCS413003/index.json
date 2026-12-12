@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 30 03",
+  "latest_key": "2021-08-13-4584",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e699a03ae938e32133562c3822a7fb1cc07bfef8a56855ac37e84aeb20bf9ea5",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 30 03",
+      "derived_sha256": {
+        "catalogue": "2d2ff7c792d461696028649d840695a73f3497cf0a29f313466c0d7ef622402c",
+        "keywords": "ca5bc02f3554f1326a03edc6c4d8e40c67c811cc1e064666564e623ab2b96716",
+        "references": "c6085592dfac925a6d03ae5408319e72db749210a891b72a5895deed6bd96afb"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4584",
+      "latest_markdown_sha256": "1ea03a391d3843ce22b4cb38f61056428c21b3c88efa3cb787b3d6aadfb5954e",
+      "markdown_sha256": "1ea03a391d3843ce22b4cb38f61056428c21b3c88efa3cb787b3d6aadfb5954e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "고내구성콘크리트공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 62,
+      "source_id": 4584,
+      "source_sha256": "2452924755988c21a2930405f6331b66ac8bb297e6ed7916c0687a46727db7cd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2030%2003:2021-08-13",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

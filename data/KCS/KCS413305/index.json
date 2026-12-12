@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 33 05",
+  "latest_key": "2021-08-13-4592",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5070d73ed81cb666e71987a83e59e1fbdea1274c648966605eb3896ab5f061d8",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 33 05",
+      "derived_sha256": {
+        "catalogue": "0821f61a756daf38de6fba819bbfdafdab24bf2056750c43d1502d168e7af727",
+        "keywords": "9d99f0eaa61e0c35a322437e9dcccd61a3e2e62ea758b3c55e773978c26c3769",
+        "references": "da8eeb6aa4f754bb2dbe7fa984fa0b9c79c06d600a68199e28bb49876e77b67d"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4592",
+      "latest_markdown_sha256": "22182e555ea0e092145c3effc2f267ed237ca20b20a1087b533b0f6772eb6ac3",
+      "markdown_sha256": "22182e555ea0e092145c3effc2f267ed237ca20b20a1087b533b0f6772eb6ac3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "통나무목공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 102,
+      "source_id": 4592,
+      "source_sha256": "6f0c8a23a11f044b2f262b1156d84cb6ddc2f17851602f77660076ec1d90edb0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2033%2005:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

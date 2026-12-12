@@ -1,0 +1,31 @@
+{
+  "code": "KCS 34 70 35",
+  "latest_key": "2024-12-10-5539",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cb93abe7394bcc3b14c75acba30ac549e2150ee0f7f21b12fcaabc0f4285348d",
+      "api_updated_at": "2024-12-12T17:53:00",
+      "code": "KCS 34 70 35",
+      "derived_sha256": {
+        "catalogue": "89604d896a899fc1084de5b0539c0b67b5d0d6e3515cd20f07e7f4976e34079b",
+        "keywords": "b0e3bae355640eeae481d3888b64bd9a59b52d27621c9a539bec419cd2d6ef44",
+        "references": "c6eb7dd6c59637b2d0db2e4431910248a365c77f3d5143381887992c66d9079e"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5539",
+      "latest_markdown_sha256": "d83c707fbd306f823c62e1c3444dda0a4112a34b46b58c20f04787ba1eadf213",
+      "markdown_sha256": "d83c707fbd306f823c62e1c3444dda0a4112a34b46b58c20f04787ba1eadf213",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생태숲 조성",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 137,
+      "source_id": 5539,
+      "source_sha256": "6414dc454785f16011381ea7bf500605c1900cf4aeb165e1d8ca8e669b6a9003",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2034%2070%2035:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

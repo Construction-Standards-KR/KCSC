@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 30 06",
+  "latest_key": "2021-08-13-4587",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "67e2a4f065d74de8787d194a2a04a93e952ffb30df507f11ce71d7014dee3cbd",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 30 06",
+      "derived_sha256": {
+        "catalogue": "d09c92e4dc325ef021a05c343df4bc52384141aab1a3f8b8c76b88a2eff6a203",
+        "keywords": "8961d9d13e6a31ae074bf339502375821892430c8cdc46a147cd8646e9208f4e",
+        "references": "7aa387f0c9886d5644d034b3ecf5e811a33460d2b908987d85d9e10335c7cb8e"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4587",
+      "latest_markdown_sha256": "f4ec85572d8056f7ad1b37d5d371a018511f5241dc4246c7f62ffc67746a6839",
+      "markdown_sha256": "15379d7e16c1f7a97527cb03dc3afafb95e5f9942419041b9b624bdf390b5ef7",
+      "media": [
+        "8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "원자력발전소 콘크리트공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 221,
+      "source_id": 4587,
+      "source_sha256": "e7992831d305a1ca58ce67aaa7525dbd2d537cb1bfe9e24e85bc49dac777025b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2030%2006:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

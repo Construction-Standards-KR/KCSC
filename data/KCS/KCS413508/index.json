@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 08",
+  "latest_key": "2021-08-13-4610",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5c833f500f49e37c84e28c67d7a8dda21e338e0eabb257ed24cda77688847be0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 08",
+      "derived_sha256": {
+        "catalogue": "0e7fe7e0da3695490b359434d6d25708fb057a040ff4eaf2f5b8de35010cb309",
+        "keywords": "dde8e6afddb51daf339ab9a09b5e7bd06a3139688a42349b9751413fcdb5a071",
+        "references": "80c2fadc79d0759a0d9171e0464578c6b70a2fbd0e7ffff696fd0d8b20e101aa"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4610",
+      "latest_markdown_sha256": "c4ffcfef412d7b956dc3fca2d01fece4f0d9a60a6cc4edda240b037a4044bb31",
+      "markdown_sha256": "c4ffcfef412d7b956dc3fca2d01fece4f0d9a60a6cc4edda240b037a4044bb31",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "석축공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 30,
+      "source_id": 4610,
+      "source_sha256": "47bacc522fa7d18cc802e89146520050348cd90a9132930c941ece6849d5b796",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2008:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

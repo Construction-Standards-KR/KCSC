@@ -1,0 +1,61 @@
+{
+  "code": "KCS 41 31 20",
+  "latest_key": "2022-10-11-5003",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e680099f55d97c38f8eb32f3cdb70c7ae7497a362bfd7163c1cba6cec2d74abe",
+      "api_updated_at": "2022-10-11T16:44:00",
+      "code": "KCS 41 31 20",
+      "derived_sha256": {
+        "catalogue": "b637a0b3ccda4ba31abdf2f8d76a4965b8df3190db29f369bf775a43e1d43745",
+        "keywords": "dc3065bd1536d388796e54d48473d7cca0460640e866b7b302bc2be5ee55cc12",
+        "references": "9220862b94a2cfde901677b56082ee35a330068a359b6c6fe53b0f538cd05ced"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5003",
+      "latest_markdown_sha256": "777add404e533b115251229a5d9bff034b5e64972dec324ad6a22e030faa3085",
+      "markdown_sha256": "58ec34c1b248f74437be616438a777425bdbc829f3498514706512a147478253",
+      "media": [
+        "010b86815498def255526f1db67e5a145300d068a50ca68d9e5dd6d6c9030d77.png",
+        "05a16eae524ca22d96f1cbb85d6f4f5aa6ae2d3b18a1ecd2a908854b93ce939e.png",
+        "0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif",
+        "1fe353f05076b3ee865cadc5d9827d898dbfca8002c6da2c21db07d214e5958f.gif",
+        "23859d85cc9958f49e4096f30f8c6b22b2691ecf86ae7949bb4102784b4b4c6d.gif",
+        "350370d3f2823cd26e819e58993de659d61bc6aed8cce8a8d80c8737d0dbf230.png",
+        "499c33d3053e2a793f6e0793878278755b5bdba513fe562bde8399115312e181.png",
+        "4dabd468b066eac6b994d08082b69e4d8aeca03321820f28b8bcb72bebd330cd.gif",
+        "51a387355c1d490fad46210dfa9130e11de722f1b4ee9d3861b4dfdc65efff24.gif",
+        "556cf3bec98378a07172d2a532a4909cdbb8e8b23f7bb07b117e5842afb58279.gif",
+        "62e2913e528543b6192e102338596c74fd5e7109fccda2562f4597c2bd6e0ad7.png",
+        "62fcd8f976fca263c41f1e0d8171197c0cefd8e1c53f4b9bcf023818432d67e3.gif",
+        "708750976a9606e5e7e95371a3c6c29ce7290ae399aaee2370ba5aa8fbb7b578.png",
+        "81bf417b54aab3dfc97e6494a1a439436b02d070656aad5ec48761ca927bac86.gif",
+        "849c5217376dcb0774bbce0c515d4f491724dade3c8d457795dd6c00c00e1ae3.png",
+        "85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif",
+        "92bf1ffefe94a2ba38f572d34988defa3e2a8e0566d099c670b2d105c16a1df1.png",
+        "92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif",
+        "a255b31cbc573db8976430a41bb055cda6c06d65ce7eb72597997b780d321043.gif",
+        "a39afac52f5342f4e1e2274eabbf27cac9bf64f8882616646ebae0fe4948e7bf.png",
+        "a78bdd6698201323e6d89898ee85201be5f638102dab20201b90d0fb036a6e76.gif",
+        "cd46a23416bb0c2e0ab8096a50b3e617f4ba6702cdd3569c0708720dbe5bc428.gif",
+        "db7bf5b44cd647da4a8f50a9bc4e2317fb1ca6e1809c9f26cae85af21211cf26.gif",
+        "df81977003d5dbd45a1b47c2bc3a599ec7bbc1873cb68139824add7ab748e756.png",
+        "e1cdaecae95688dac2562407281c7f1ec609e7211e30ebb113dfdecb77310d0a.png",
+        "e24e751519807151e096b97b1b65d6460d6749bd3b565a0f81722002bf033ff7.png",
+        "e3fad949d91f07ea2d7a3774480739986791eca597d6c528ebe7d513794aa195.gif",
+        "f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif",
+        "f2a2c9952e4a8d2f58de8cb20d7dcb452a10f6c9433a8a3a5371e562faccd023.png"
+      ],
+      "media_occurrences": 30,
+      "name": "건축물 강구조공사 용접",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 228,
+      "source_id": 5003,
+      "source_sha256": "e3c8a555cc16b5d4658cea70a09aed55695cd1d81e04d869cd5851bd68ac8f8b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2020:2022-10-11",
+      "table_count": 15
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 50",
+  "latest_key": "2022-10-11-5009",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "320bd8030d8e45fc36c090368cc456c3a212763dedd113b1c7cc0a27efbfa798",
+      "api_updated_at": "2022-10-11T16:48:00",
+      "code": "KCS 41 31 50",
+      "derived_sha256": {
+        "catalogue": "7b5c2905e22a3995fdd78ef1fc973388fe812ad746fc12d7f82dcf3be7f09ba9",
+        "keywords": "b09e6ae23697e29979e9fd2f6ea4d537dd657347d9fd1495c4b813262a44d6be",
+        "references": "d55eed5245a40e1c63fde3dceb5aeb26b036c8aa679fa5875cbe5f0185dac7e7"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5009",
+      "latest_markdown_sha256": "4711c12cbedd1752cee36133c0f4c5de4d91e2db2d8b9c6d3cbba7dac23cfdf8",
+      "markdown_sha256": "4711c12cbedd1752cee36133c0f4c5de4d91e2db2d8b9c6d3cbba7dac23cfdf8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강구조공사 내화피복",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 50,
+      "source_id": 5009,
+      "source_sha256": "a991c719a8f9b73fddce24c014cc4d09d147cd7ffafce2da7e8d4ae8c6b1c722",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2050:2022-10-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

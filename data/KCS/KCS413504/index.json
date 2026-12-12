@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 04",
+  "latest_key": "2021-08-13-4606",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "483a835ade8ccebbbb53b8dd601acedda550dc5260a8de8abb3fd4daff7c9dbf",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 04",
+      "derived_sha256": {
+        "catalogue": "1e5cf0e6e9379da0bc42410eb05ecc7f964f9c56d24a72a506d2634addddf603",
+        "keywords": "b02e92df2c2dabce00ff5e75673334dc408cafdead1e19cd389da2971d5a551f",
+        "references": "06da11dc60dec72b98176df5b0d8ae471915644102858d78b4915d232a6fef6b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4606",
+      "latest_markdown_sha256": "e2c3499fb426f0304d1b5a3a933bdf008b4dfc0214112b1e98a691f9875e6cd9",
+      "markdown_sha256": "e2c3499fb426f0304d1b5a3a933bdf008b4dfc0214112b1e98a691f9875e6cd9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "테라조(terrazzo)공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 25,
+      "source_id": 4606,
+      "source_sha256": "fbcf82a3b9ae6d7e28a598f87fb3e7edf2376058b247b31f8c7b4ae453b9f05d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

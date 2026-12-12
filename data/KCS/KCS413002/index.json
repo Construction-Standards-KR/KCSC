@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 30 02",
+  "latest_key": "2021-08-13-4583",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "497b0530acb23ce560cd9bfe01fced2ab5f166eba1270c5634b09e94c12cce38",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 30 02",
+      "derived_sha256": {
+        "catalogue": "a7f71b58b79454bd0dbbd697c87a281fd0528689046a9fc1c4a15f677751f889",
+        "keywords": "217af5c12c63371f7dac86ebaf848cd34a70cceeb3756a6c6a1b2274ca2648fe",
+        "references": "7d68513a6b8304e6647410e3bb80e8895f7ced6aef785ddd22230483bac911a5"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4583",
+      "latest_markdown_sha256": "e97fb6a4eea70c2d15a21dcb316ce088fcd241644152504c940cd6dc3dc2df3c",
+      "markdown_sha256": "e97fb6a4eea70c2d15a21dcb316ce088fcd241644152504c940cd6dc3dc2df3c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "무근콘크리트공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 17,
+      "source_id": 4583,
+      "source_sha256": "4cab7d2a3c9db91f2d94f7ff3241ba403f57b3a10bccab0bcdaa962e6d0c9ec9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2030%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

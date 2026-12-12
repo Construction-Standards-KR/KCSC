@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 33 02",
+  "latest_key": "2021-08-13-4589",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7a9639fb090373ffdde243ec31d1ec5ca095ae9944d8a86eedbacb77b0178c26",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 33 02",
+      "derived_sha256": {
+        "catalogue": "2117b0acd209d914b280e6add1808563067b24727d788c0710280f5430f59b4d",
+        "keywords": "fc91ba129844108c85dd13ce206b82a93057112e53b188b4b3b1b61682560c4a",
+        "references": "8e35392d4b64496851e19a4dffb24e2fdbb6eb0b77f35a9755f317578e453dc7"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4589",
+      "latest_markdown_sha256": "c75bb3059a8afda28e6c5b83cfc52b8a6ce171f82fe43d89335688751abb53c6",
+      "markdown_sha256": "c75bb3059a8afda28e6c5b83cfc52b8a6ce171f82fe43d89335688751abb53c6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "한옥목공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 341,
+      "source_id": 4589,
+      "source_sha256": "2853547e82522e05cfdd3c7c5f8957db7a61164263fe5f78609752def29d800a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2033%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

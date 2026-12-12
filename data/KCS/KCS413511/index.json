@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 11",
+  "latest_key": "2021-08-13-4613",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0af6511d372c8108648029af7f161fae37bd005d1aa16c046f960d4b8674c117",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 11",
+      "derived_sha256": {
+        "catalogue": "6b77e333e337185a20a53b9380cb3680f6e4a498d6310a4e32a8281d71a79e90",
+        "keywords": "669db768a11d6a248e1b7bc3160b7042e39ab67a48ac8d03f3aa6d7891279ca9",
+        "references": "44b00023fbf924e55962154111c17d782b706ae1efcfcbb56f97638576621b57"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4613",
+      "latest_markdown_sha256": "1e6e51ed1c441b4d0fb7447486b3c1a26c4d72aef6f662136c26e37ec7152806",
+      "markdown_sha256": "1e6e51ed1c441b4d0fb7447486b3c1a26c4d72aef6f662136c26e37ec7152806",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "엔틱(antique) 대리석 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 19,
+      "source_id": 4613,
+      "source_sha256": "e23156f3641fece33a31d3b994004978ca8f81f14f79062b617dbdb7ecd48174",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2011:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

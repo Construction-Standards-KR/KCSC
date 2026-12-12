@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 04",
+  "latest_key": "2021-08-13-4617",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "68fb1c2dd2fa1777e7a278c49140619af1a9847b35304cedc594eebb11a5e5e0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 04",
+      "derived_sha256": {
+        "catalogue": "be83e97bad00fa92748ba2381626dabf95a0b6365d74475f22d96c1d41c283da",
+        "keywords": "60493adcfb40fd5a629cd19927e203d0e7abd8d5479e687e1010535908323651",
+        "references": "a7fce393982ebe4f0dc4d89646f1768215df10020c083140719ba9c7c154c11b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4617",
+      "latest_markdown_sha256": "64c74a6d5058ab2f3b15eef2020cde51e06f62270ab3d6621eb69d6976437dcd",
+      "markdown_sha256": "64c74a6d5058ab2f3b15eef2020cde51e06f62270ab3d6621eb69d6976437dcd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "합성고분자계 시트 방수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 48,
+      "source_id": 4617,
+      "source_sha256": "11020b2cfac63ee388edf080dbc1d6c91c9a0751e879c98b50f1bb4e9ebc416a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2004:2021-08-13",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 10",
+  "latest_key": "2021-08-13-4612",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "99e820c9731f1f614a489c58c4b993269fe8984e393b0af576a20eedcee5d371",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 10",
+      "derived_sha256": {
+        "catalogue": "5421ff5e6d908b7f6b0ee24279c6c23d9a6cad7dcfc786e30034dfe9cf93999e",
+        "keywords": "e752abbb7a4ed08cf74af46ce9abcf64126bbf95e857da817483d1e93943bbf2",
+        "references": "ef7080fb1ab57727cf384b0f1636b00e5c76aeff7eb38f5d9784f580ddab6c73"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4612",
+      "latest_markdown_sha256": "c1d4535b2f32afdb65540e610bc709c9fd12da8177fe9926419e568b78b33769",
+      "markdown_sha256": "c1d4535b2f32afdb65540e610bc709c9fd12da8177fe9926419e568b78b33769",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "물다듬 무늬석 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 20,
+      "source_id": 4612,
+      "source_sha256": "3e44c36eb1883c96d32f1048c7edcedca7664d1541528e5fc9cc841e9ce84940",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2010:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

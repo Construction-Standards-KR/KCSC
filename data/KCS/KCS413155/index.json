@@ -1,0 +1,37 @@
+{
+  "code": "KCS 41 31 55",
+  "latest_key": "2022-10-11-5010",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dc6f40a433a932ca98a7f0db64efdd7f34061276936235551e70d4b322f62195",
+      "api_updated_at": "2022-10-11T16:48:00",
+      "code": "KCS 41 31 55",
+      "derived_sha256": {
+        "catalogue": "39d33bb64782bb30039e9a4c680dda8f7b0ff5ada7f7f8cc21b4ce0bde5044cf",
+        "keywords": "85fb474721a88405a30ead095127d286787dc2486cc2fb90de3e6ec3b5642552",
+        "references": "241f2ab696e105af95eef68989b78ec206ed6c2dbd9bbf616a5ee069cb1b3d21"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5010",
+      "latest_markdown_sha256": "33bfce7c29d9b6b525f57bbe052c24fc8ba750437e7da5b40d11ec5f6d2ba640",
+      "markdown_sha256": "6eca2d68ca4745ab84f69b4b06347d4f934a5e35bff90e6cb6a1206730ea7068",
+      "media": [
+        "4aee705e01b46f9e83da579318d25176e2eb7f8514da8a0c70adeb858446c542.gif",
+        "644f8fef6354b21342b65e27a4e3e527e84ecf3973da3ecb882488b818562958.gif",
+        "a30045318926dd316058e621b73b220132cdacee5ce7beb7c8cc13d07df24ddd.gif",
+        "de60750016c224e0359bc426822bb864b59c822bae2103668081767aa416c21b.gif",
+        "ed70c55ebbc39d6e7118ab83e2a3f2e3ae576e05f38d7b9c328d9c0f50a775d9.png"
+      ],
+      "media_occurrences": 5,
+      "name": "건축물 강구조공사 데크플레이트",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 54,
+      "source_id": 5010,
+      "source_sha256": "c3b6f3f99e3a668497c04222b046379393071a3e26e2285e35cc82100cd85476",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2055:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

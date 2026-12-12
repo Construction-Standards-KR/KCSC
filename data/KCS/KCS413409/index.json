@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 09",
+  "latest_key": "2021-08-13-4601",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ca02b59a1f5238a85f9a41d52c727a1f930a02dc80fbbee0eba91a14bc350be7",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 09",
+      "derived_sha256": {
+        "catalogue": "ae2df9279b4324da27e6a9f6dd86634d27b5ec1727a59a8d1bc598bcf02beaf7",
+        "keywords": "9f7d03e2d6ec64b53514240e2acfc48ecdfb6be2c7026854feb71863a6cc77b8",
+        "references": "ed40a8768b4253d7eedbfe5285a15548d03951fec7e2b6e23dbff037fcaa38f1"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4601",
+      "latest_markdown_sha256": "922126544cb9983867621312660b1e74788f3ef7175a79ad88074fcda864c541",
+      "markdown_sha256": "922126544cb9983867621312660b1e74788f3ef7175a79ad88074fcda864c541",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "ALC블록공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 127,
+      "source_id": 4601,
+      "source_sha256": "0825a6eed6980765832ed5378c74482abaf1ee068f2e90e42f7b4b3d88bd5f94",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2009:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

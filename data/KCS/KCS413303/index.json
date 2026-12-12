@@ -1,0 +1,34 @@
+{
+  "code": "KCS 41 33 03",
+  "latest_key": "2021-08-13-4590",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c10eaa6a88af968f34dcc3af78815ef92354825ddd4a741ec2cdec8fad380e9d",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 33 03",
+      "derived_sha256": {
+        "catalogue": "02113be00f9c7f7d3e0fc25fd9a7d119a6d90319e7fcd021d68b56d30eb92447",
+        "keywords": "2288c2b817115d0caf398e2bacf95df83fe4a7de817f9071e56fe3e6b824a4c3",
+        "references": "062da1ae27815ff14ce364ca76af9a0c0b6909c5f927598fab0901c654b53c02"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4590",
+      "latest_markdown_sha256": "139a046acef3bd40a3923a1c93f5641c981d60718d1edeb9fc3cf4fba0c515ff",
+      "markdown_sha256": "ec35146c6ba0fc94a7ef89c3d849fea1463e98b3789780bb73965049f598ee32",
+      "media": [
+        "4ba0cff081a443a5df5a10e72f395bddabb50a3b63561a00ec86e099d6a7db52.gif",
+        "a81d5050c7c0c1f0ac170231c161cfefa72b3015dbcc3829a25f5fa7122ef9dc.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "경골목공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 169,
+      "source_id": 4590,
+      "source_sha256": "761c03d888aa0cd7924ab3be071c65aea3b57117249a2c28f01c2a72ed4d1526",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2033%2003:2021-08-13",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

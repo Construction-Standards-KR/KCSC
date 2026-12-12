@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 30",
+  "latest_key": "2022-10-11-5005",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "05c71f9a6924c5fbd18fcf87eb129086c5f3fb6dbe8d89fdbe190b8575f15e88",
+      "api_updated_at": "2022-10-11T16:46:00",
+      "code": "KCS 41 31 30",
+      "derived_sha256": {
+        "catalogue": "df2508d906883a8fedbbfbac191573e60f77428fb51c648cb5d52ddeb71105f0",
+        "keywords": "380de1091cb05fea4550b1ceeed49b0db427651413526cf085e0da4af2e97906",
+        "references": "de28c8f2f6ff976094ca06dd69d79bec046ae326ce210f1577bffec21247ba4f"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5005",
+      "latest_markdown_sha256": "df503a7872929a764983d6ddbcdefaddb92abdc131671487d1223e63b86cca45",
+      "markdown_sha256": "df503a7872929a764983d6ddbcdefaddb92abdc131671487d1223e63b86cca45",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강구조공사 녹막이도장",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 36,
+      "source_id": 5005,
+      "source_sha256": "8d36aff3e418d285c799565ffa0b73ef5ad8975120281287228b59acc6a532e6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2030:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

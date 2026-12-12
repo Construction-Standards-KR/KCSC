@@ -1,0 +1,57 @@
+{
+  "code": "KCS 41 30 10",
+  "latest_key": "2023-12-19-5248",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3046424a11b846af473d892d7e8fa26262a60ddaabb4ff0c3a334b6ba267b204",
+      "api_updated_at": "2023-12-19T11:35:00",
+      "code": "KCS 41 30 10",
+      "derived_sha256": {
+        "catalogue": "8ee8767b319f51a2a6e27025ee6861a4a6cb56b5a2e2c14fd1fb980455e105bd",
+        "keywords": "45645592ffc3495cff0b20138d43a7eda2944ac6271d2101ae28d43c05683f2c",
+        "references": "ab2fd4f3b8f5650e7a3daa4821ddef66ca5ac489272c6f2f65d2fc82081f0c8c"
+      },
+      "effective_date": "2023-12-19",
+      "key": "2023-12-19-5248",
+      "latest_markdown_sha256": "056fe21588f97507110dd99527ecf035cea4aedbc7d9f0104e7a62465dd1d6bb",
+      "markdown_sha256": "04108db333f61f520ca8791888d3e9e3a96b4b3c72c1d22d892beb192e6e567a",
+      "media": [
+        "02c34be79029f07da563d7c857be0b9eeaeda12d9b8dedfea6d673c954ab9cff.gif",
+        "14abe33aae270c0f1cb09149483f4680b7cdcf3d30cb4e8411a163f44e071bd7.gif",
+        "1ebb0c032af81ea82ac5bc45e8db0160ee5858c659f1422d60e43a894fa0ceaa.png",
+        "2a853604fd7dad4c2a60fecc8431c5bf54e0a042c1a00fa10424ebc7e799a39e.png",
+        "34dc317a86160bda6d46a8ecf1426031faa4ec93c4fa57ea0f1daaae53022b5a.png",
+        "3d389bf381d84f5ea9a9046aabedeb752d2962bc24182480d83e71cd52308c18.png",
+        "3eb478fd92ae954a942f6ddc58cc6a2ac0d1a1073165650a42820418428f230d.gif",
+        "3f8d333e1d27fb87f2f2002e00a7440b7abe5d87efc54bd04a6e4a1bb5bdb6e4.gif",
+        "4b67987d96961664c83bb8b08373a61f6e5fbf51e610a163ef1931c7be9df84c.gif",
+        "4c44fcba5e2daec827aeefc1f55213d52769578422944421b0407da8eff95247.gif",
+        "76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif",
+        "7dc06a29261085940d4d314efa34c266a4cd3b608c7773c793a0e8aa65ac5ad3.gif",
+        "8087ceb911621019c9b751039c1bfc7e1c2bd45e3a543738e5ea777ad372d26e.gif",
+        "85ec5014c0d10fe60d41f956e49f2ccc3d23502e5e620096a4a631db2e8d7499.png",
+        "863fdac3fe73ecf84c941074cf26552a4281a42d642f58cf54c38d8fa2caf570.gif",
+        "9ca7bfc0ef8f6c6e989bb8075c198c8f94cbda47fc244cd282a58c092a6bc69b.gif",
+        "b2a92b02c6ccca65414b2b551598c6d90055774defd237d708eb1e9b4b8e2fd8.png",
+        "ba20af9486c50a81e2fd2b2258d105c68d369bdf2d66a5d422abdf651b81b3c5.png",
+        "d05af3ff1e4ce075185df8a3261322d3f1640e1adc5be5b81dcc560dfe51db86.gif",
+        "d4b893871b341e12c2aa1fe3fa272a2d5933842a5503b7ba03d64e507458cf1e.png",
+        "e2eb948c48d6ca8ba0f3329baf0dff992c5dae5d3614c5e65c9a4cd634df7a56.gif",
+        "e395f5476ff8596f8cf42e71823820fbbef514892e9fab7b40d7800283ef9ab0.gif",
+        "e8255bb41154a24b3d69c2607925b34cca9e6c848ef700e785df44cb1801dfa3.gif",
+        "ec8a5abfebf7e102a8faff24593a2d31ddd269b9b9cf201bdfca232df443a2fe.png",
+        "fa2b7575ca8730d5562f0df55dfdd21df605d11fb54f1eaabc866979c79b4baa.png"
+      ],
+      "media_occurrences": 31,
+      "name": "건축물 프리캐스트 콘크리트공사",
+      "revision_date": "2023-12-19",
+      "ruleunit_count": 365,
+      "source_id": 5248,
+      "source_sha256": "ddcfa00187665e073cb75d94ee8d051654166af347564f278634872386ce36ea",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2030%2010:2023-12-19",
+      "table_count": 31
+    }
+  ],
+  "schema": 1
+}

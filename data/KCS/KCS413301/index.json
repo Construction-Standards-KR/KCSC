@@ -1,0 +1,48 @@
+{
+  "code": "KCS 41 33 01",
+  "latest_key": "2021-08-13-4588",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0d939a471f549186adb95b089177843ffc88e46b47a6aed32e7d1e88954d4e89",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 33 01",
+      "derived_sha256": {
+        "catalogue": "fcd3116d1c22eb810aae4f8fe3c7e216a9b3fdd9498ffd6000759407b003b318",
+        "keywords": "05aa857491e485b2ab1e12d80b41fe33fe91a47c09edd626c5f84cf97ded3fe5",
+        "references": "e302a0b3040d6f8a359b30f5cdcb0339ba09c0bf97c3eab703cf282227b1a5d8"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4588",
+      "latest_markdown_sha256": "489d7dbbfee6952fdb27e5e351d474f7e149d9e830a1a1f983a9409b310a3082",
+      "markdown_sha256": "3cd2f748eaebe1c15ef851672438cb5cef6c3215f77512dfa6ad264e5af7767b",
+      "media": [
+        "134117e83ba01dfb9702fa150da214fa73968a14f0c5440e2c451f7bc265c979.gif",
+        "168737053e1b1aaa7190e8920f00af5fa96bc64b36f789ed49682c68e0020541.gif",
+        "19a461e6aa51f5ffcb61ad8ca31a3d18217b3e6af36b2ac5b5cbddf7313ea956.gif",
+        "3a1ec302f642e0e58b23b5f860d8f955a0bd58d1bdd7db17711b9fac9729e217.gif",
+        "3e90682cfc8427ac3c3639e84186151614f79919536e916dfd7870de600b35d4.gif",
+        "50c706d71c65339ba67403e9753c65df5bdf282180443781ce25b58bc70e4071.gif",
+        "581c69f6c3f2bc6a7d46f82f0eca22dc4b1d6157385990a39b78df66685d6bf3.gif",
+        "6b93c86e814994d08e8bee9af339cd9082520cba6d41cea8d36d5251fc581220.gif",
+        "739b6b7ccdae22b3f2b198098dfad85d95fa04137bc1058938cf5a6df475b512.gif",
+        "772bb319edc4ab552781aecbef8d135d2e59f743e95932282510305bad4b5c01.gif",
+        "78a6949a79ebdc73ff38d1d7a8dd71c7cf5ce5adac831791e7709b113ca2147e.gif",
+        "7a9ad52b9af21d16583a5fcf152b35b7e13e85e5c1d284e19f6be179693838c3.gif",
+        "9d63ddc518156b77beaec2ada8320a43ab2704a79d20893bbac54370643a0141.gif",
+        "9de58c5ca45815db12b6d33f5d32b66140aaf3806463b59b3b84e7051f65ec4e.gif",
+        "c2be8a060d237b93cc4946012cc31a680bc8061dcd473e80ec3e1d197e4cc387.gif",
+        "f67e1e4dec8b42f348d91822e3f7decb8da6957858f58ab06171d6c1a5bac4a4.gif"
+      ],
+      "media_occurrences": 42,
+      "name": "목공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 375,
+      "source_id": 4588,
+      "source_sha256": "13a7f04eaf30f0d790dfda152dc3862bd31b5c21ac3e5c6b6f7c8325f66fb406",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2033%2001:2021-08-13",
+      "table_count": 30
+    }
+  ],
+  "schema": 1
+}

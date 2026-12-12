@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 40",
+  "latest_key": "2022-10-11-5007",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "97f1a8688a30ea32ec677be2e4a2459ed0fc082d571f89ef556c0284fa75e41a",
+      "api_updated_at": "2022-10-11T16:47:00",
+      "code": "KCS 41 31 40",
+      "derived_sha256": {
+        "catalogue": "b02eabd270dea3a0287caf77e9901873a773fb9a12fd1352dacbfb61531a470b",
+        "keywords": "07d977a3f0393e68d434c59f240e8ffaf34a853c82242db94ac341e79d54042f",
+        "references": "692b3606e14396059f75524915d924b419d74252d970592acaa767236b0b089c"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5007",
+      "latest_markdown_sha256": "cb782da9d40def02cc6533477f4a2039135bb625f449dc6044bd031fe10702a9",
+      "markdown_sha256": "cb782da9d40def02cc6533477f4a2039135bb625f449dc6044bd031fe10702a9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강구조공사 제품검사 및 발송",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 53,
+      "source_id": 5007,
+      "source_sha256": "40519737080f59da7c10d896623f4855f38cc9e5a7d7ffb3ce178866a5a50668",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2040:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 35 07",
+  "latest_key": "2021-08-13-4609",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "49c2e01bbd4346fd1e47d82d7f4111d912072f7013febd1129fe5fb1e8ad602a",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 07",
+      "derived_sha256": {
+        "catalogue": "30926457335111dcfad046814041cab4770f32d01b066775912bc6311dc84c3e",
+        "keywords": "8751fc81108bfa919b9e5fb6e10c4d7055827ef13e8d397863572488d776c421",
+        "references": "fe651b85a3957b030c4f65b190ddf374ac658bce4a1098f6a53b5fc52697eb9e"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4609",
+      "latest_markdown_sha256": "8478c46966674f3233df5b80d447c91616e4bfcac78d84009e1fa6857a37bd77",
+      "markdown_sha256": "8478c46966674f3233df5b80d447c91616e4bfcac78d84009e1fa6857a37bd77",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "석재 쌓기공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 32,
+      "source_id": 4609,
+      "source_sha256": "e9741a61817ab4f1ddb0650ac208995df3ace92bd3e5fab82adc95387ee94bc2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2007:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

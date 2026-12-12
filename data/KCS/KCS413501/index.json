@@ -1,0 +1,36 @@
+{
+  "code": "KCS 41 35 01",
+  "latest_key": "2021-08-13-4603",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8eb06cfb497c633e3b94fb41d95646862f989194600b147dae01db1a68e9a9d5",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 01",
+      "derived_sha256": {
+        "catalogue": "440215a9ce5481fe4e6cca8782d1cf3def330dfe7fd921748d6c31800f414d5a",
+        "keywords": "024f21b9d47a3537f00c8fc1f30341ee70dc606ed1d51d6065f85e8ac1c222c7",
+        "references": "2df181b86885adf481449acf354ab7b0c32bda24bd339994d917853c00b13e06"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4603",
+      "latest_markdown_sha256": "c160268436bf83dc0b69ac68caf43bc7925411320e35e8beea9b92f444e9dc96",
+      "markdown_sha256": "2e57a0a86a83b9ccbe04993957a2db1a70ab569be6de5729344eb41fee14b5fa",
+      "media": [
+        "0f21e3dc958116f7a31574f847ad3d728fd42f6a5e0bf8b9159e83931b6391a0.gif",
+        "2d44140636c52a9fbe1aafc98100ab5489b827ecc88a6d20f5632958edded688.gif",
+        "50c570b38ca34ae15c4679b4a5af3df4c546ea434b374195a500e05aa204d753.gif",
+        "5bc1b49438b62d50d3384f1664f5bbf62c8c50c9661d65c037405a99860fffd5.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "석공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 93,
+      "source_id": 4603,
+      "source_sha256": "9518256359815b98bcac95d88f6d68216e2b9323248cf5e6dba91f7f855448c8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2001:2021-08-13",
+      "table_count": 9
+    }
+  ],
+  "schema": 1
+}

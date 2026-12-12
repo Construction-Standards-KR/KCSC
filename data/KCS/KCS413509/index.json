@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 35 09",
+  "latest_key": "2021-08-13-4611",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "379872328601fa84cb921da719fe4fa15c2fff98f7908c49218998e3d61c3f76",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 35 09",
+      "derived_sha256": {
+        "catalogue": "4a44c7ddc029f21df817fd93a71807a4b7ce3f7b7dcfc1436068876d85b284ca",
+        "keywords": "73b31353a62d5941e1d79eb6e2e8ba6b4f2fe2ed65a25a94450b09447ea97bbc",
+        "references": "7bfd1141a6d94efa3955563d9b619d42ff9266683aa93ad08228e0334db07a62"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4611",
+      "latest_markdown_sha256": "5f7bb4070c0bbbce16af32c5407689968355d512cf924652db267632e7f57d13",
+      "markdown_sha256": "c1d78b5a1983ab54e271874572a1fddcef4f487dbc0cf31e4c639028fed02d56",
+      "media": [
+        "6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "인조대리석 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 82,
+      "source_id": 4611,
+      "source_sha256": "5ea6cd9653f8b1df8981c9923289af02e3859af8f04caaf6d1988aaa72d1016a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2009:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

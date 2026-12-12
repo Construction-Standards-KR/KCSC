@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 03",
+  "latest_key": "2021-08-13-4616",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e5f3ad34fc4abf672d65b8b44fe639995aaede7c7f8e2be03d75e9f172c0731f",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 03",
+      "derived_sha256": {
+        "catalogue": "d2ec3d220352b5eddda3905803de4e60228ab8c5473e144571727f4bd8bd49a3",
+        "keywords": "aff609c99afe27648ae12addf3671d5bd3d0822a7cf51fd682fc38b1848d16e3",
+        "references": "9982d29f3d47f3125cabc60568dd9b7a469eb633029bf5e0e31d3ae812a8e53f"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4616",
+      "latest_markdown_sha256": "82e97afa98d747bf42e1f3a2f0f28ca759e6530d8f04d99e17fddfe6fca01c51",
+      "markdown_sha256": "82e97afa98d747bf42e1f3a2f0f28ca759e6530d8f04d99e17fddfe6fca01c51",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "개량 아스팔트시트 방수공사 ",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 46,
+      "source_id": 4616,
+      "source_sha256": "dc80c5dad35b4d72aca0a3abb0eb2c1bfcc5a31e62f36b0c0f2c05f51564f54f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2003:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

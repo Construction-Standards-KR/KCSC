@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 31 65",
+  "latest_key": "2022-10-11-5012",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b1738236dc4b7b7d8e342945285b21d40f7ee5f221395626fbd4f71942e3364a",
+      "api_updated_at": "2022-10-11T16:49:00",
+      "code": "KCS 41 31 65",
+      "derived_sha256": {
+        "catalogue": "9ac50f42890c56fb631a5ce012198aee017042185f3915fec849c0866c7aa899",
+        "keywords": "3cddfb5ac89a750c341dceb8f19dbb16c7937c6107948e9695686672d0bb9b4b",
+        "references": "891fd7a35874a6290839045ce522748c12aa8aa83e67cd909f54db1936eb1f61"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5012",
+      "latest_markdown_sha256": "0f84aa33aa08eb4e18edb3ec97b3fe5973a4fed8d44156e19c52b94c63676704",
+      "markdown_sha256": "0f84aa33aa08eb4e18edb3ec97b3fe5973a4fed8d44156e19c52b94c63676704",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축물 강합성구조공사",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 83,
+      "source_id": 5012,
+      "source_sha256": "3a2183498a23620d61a7500d58f50589616584eadd39c5787eda3fac4621307b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2065:2022-10-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

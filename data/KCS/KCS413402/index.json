@@ -1,0 +1,37 @@
+{
+  "code": "KCS 41 34 02",
+  "latest_key": "2021-08-13-4594",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "91d5f6c81f5c9c7b5d1074d1a7dd11265683b4cbbff2b0069e154351573fdf17",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 02",
+      "derived_sha256": {
+        "catalogue": "0fe0b229886376f056430264638c08423778145c4c05f0837b9e9d29b44681fb",
+        "keywords": "e063a70024188f198054f0c64fc9f1ecb65f4ce92ebf548e1c99a7f7ddcb917d",
+        "references": "962ae1e4afa0893829cc36c1d30b07ebdc2a410d43323af6441bf8f4b8ea2790"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4594",
+      "latest_markdown_sha256": "531c259934278be74489efe064d5c65a6d3f88fce9ad8719751d648bb66f104b",
+      "markdown_sha256": "c1fc31f0816ce080028c841099e4a2f3bccb6523c98eaab2f8e0a2abc5e39ccf",
+      "media": [
+        "16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif",
+        "418e253a64165d6f0ff1f60b93bdb9bbc6d080cc4d664e74756cc806b3cb7100.gif",
+        "5b9c0c3c77ae18f84691b375d0b28c55031d40fcef67a0a716ebe85d0554cfab.gif",
+        "8019d0e3faf55b8f684e16ff7e92e322f0d6cb5f00cf5c54df2fb3ed20519cae.gif",
+        "af5a497c708bacccb99fa9514033d0d0424e6792c2d0c0f64939494191101660.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "벽돌공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 225,
+      "source_id": 4594,
+      "source_sha256": "1cf14aad66c517c506e41832885ce3babe147bd80071ddb4d06715c5bd55e0fc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2002:2021-08-13",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

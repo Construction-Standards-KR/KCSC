@@ -1,0 +1,38 @@
+{
+  "code": "KCS 41 31 15",
+  "latest_key": "2022-10-11-5002",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "39bc2d449652c803e3c11da9272431aaea710e83ac2f36acca82e4339d12df6b",
+      "api_updated_at": "2022-10-11T16:44:00",
+      "code": "KCS 41 31 15",
+      "derived_sha256": {
+        "catalogue": "0dd6d59dfa326559dd1a2434820148ebc08a3bf2b6d8d42e185058064cd9c597",
+        "keywords": "1adf9dd6a83a60f4eac081b614b4d43e94cc2bf4c8e37eb29282fdc227845fc9",
+        "references": "113026c57aca6185ee372b50ee9888df03583a7d56276d393f0a03adc025e29a"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5002",
+      "latest_markdown_sha256": "85886f0db41d1a1e55d74c259e00fbd088d71f196f320ad02b6c4f61c83f0f89",
+      "markdown_sha256": "135289d083bc833a771868808830ed80036021935d2120b0944909364e31c300",
+      "media": [
+        "0de1f01397d95eebc60992d88dc85390cb20b7bff3d31316fe3725a52adef11b.gif",
+        "2a244c462f0b09cfa77c1a5fbe35f87e04852dd3047a185ee60f80058cac9b34.png",
+        "5252be2cc15ec09f5fc1ddfd13b48b4d3f8b730baf271ffe54a85749db807cf4.png",
+        "5fc34bd0e816f92e05a9aa4276e74e43f79bde41fa07143a1f579e175e3836ae.png",
+        "94bf17e38ca4bfd34f2b21c82661c11a0a93d4e99e67b8a0715eda1504ed2002.gif",
+        "e7895f3cc03365d67a507316cc32a22cdf1108338a969fdcb0c00fb99baf3a92.png"
+      ],
+      "media_occurrences": 6,
+      "name": "건축물 강구조공사 공장제작",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 132,
+      "source_id": 5002,
+      "source_sha256": "4ab8d822ba1f588eeaf26bad99e209dee96257d875542af9c34236ba23e0c892",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2031%2015:2022-10-11",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

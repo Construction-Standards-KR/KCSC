@@ -1,0 +1,119 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 34 20 10(3.2)"
+      ],
+      "source_code": "KCS347040_030102_05_01_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS342010",
+        "code": "KCS342010_0302",
+        "id": "KCS342010_0302",
+        "kind": "section",
+        "revision": "2024-12-10-5512"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 34 20 10(3.2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS347040_030102_05_01_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS342010",
+          "code": "KCS342010_0302",
+          "id": "KCS342010_0302",
+          "kind": "section",
+          "revision": "2024-12-10-5512"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS347040",
+    "key": "2024-12-10-5540",
+    "revision_date": "2024-12-10",
+    "source_id": 5540
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS342010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02",
+          "04"
+        ],
+        "tagged": false
+      },
+      "expression": "KCS 34 20 10(3.2.1~3.2.4)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS347040_0201_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS342010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS342010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02",
+          "04"
+        ],
+        "tagged": false
+      },
+      "expression": "KCS 34 20 10(3.2.1~3.2.4)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS347040_030102_05_01_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS342010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

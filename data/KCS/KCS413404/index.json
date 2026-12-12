@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 04",
+  "latest_key": "2021-08-13-4596",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dab0a226285274e3b2e12581d9c7f7ae928ecfd53b2338e42d2d56db2057cec0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 04",
+      "derived_sha256": {
+        "catalogue": "60f0609eb5765a57ec9286958886e282f1da008a7062c10c482e1e3611d65279",
+        "keywords": "0b87e30eedd32b8d48476985bb0d6c77e62228c4d774ea097fb583b40327a980",
+        "references": "3fd037d10ceaeb158c27757c382e8b531d7c094c60c14255d39f19e3986bf405"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4596",
+      "latest_markdown_sha256": "bc9b41fedd87677212dd478460ff7158900512f5b8cee078180d742b0779029d",
+      "markdown_sha256": "bc9b41fedd87677212dd478460ff7158900512f5b8cee078180d742b0779029d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "벽돌조 복원 및 청소공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 49,
+      "source_id": 4596,
+      "source_sha256": "50efa6edf12c387fbd9e332bedcc3d36c31f3405fda7559c64e2fac256a5793d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

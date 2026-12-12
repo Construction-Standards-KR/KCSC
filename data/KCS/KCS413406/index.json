@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 06",
+  "latest_key": "2021-08-13-4598",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e2aee66179da90c147c14b5061c2765bb35b155afcbabdc12d0e202afc0cf054",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 06",
+      "derived_sha256": {
+        "catalogue": "c9ccc0afcc7958a4f791a4518e9e9da80cc49f9f2a6b980e62fed8169ea06466",
+        "keywords": "43f5121a7f5a87f3f9f38c3ab1208fbbe24ee438ebc0a6ca633c627ca21903cb",
+        "references": "0ced4aa3ff96215b00794e3a292d1b1a4bdcf8e62ffb176c04c6797f349583ae"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4598",
+      "latest_markdown_sha256": "35d5f7a5eeb5059451ce3ef960d1cc47d165eea3b741bedf8aae363fa09f65ef",
+      "markdown_sha256": "35d5f7a5eeb5059451ce3ef960d1cc47d165eea3b741bedf8aae363fa09f65ef",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "단순조적블록공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 70,
+      "source_id": 4598,
+      "source_sha256": "f2891e66c3ed4935a45737dc647f42af505882964e4fc60abb8949bed86d79b3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2006:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

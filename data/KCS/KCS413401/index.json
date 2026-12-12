@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 34 01",
+  "latest_key": "2021-08-13-4593",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "982192d816ed12a8807b3f33b83fa53a62487a642cf4af093dc412fd82100037",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 01",
+      "derived_sha256": {
+        "catalogue": "63b0c979bf9d6ffb4893788e72b3118d7f14ca2d4adea49119d69c46da24ee67",
+        "keywords": "5449652c9e2cb90a866cdf560fd43edda2e42c88a6de9b12858be49202a15210",
+        "references": "2a66a27e631e0b8a97d6bf3c944cc6a7049e8f267fabe370e5f57245381b1ec1"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4593",
+      "latest_markdown_sha256": "93e08e815136199413946ef6eaf583ac08fef4f358802f39b1ed4e733088d04a",
+      "markdown_sha256": "93e08e815136199413946ef6eaf583ac08fef4f358802f39b1ed4e733088d04a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조적공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 79,
+      "source_id": 4593,
+      "source_sha256": "6226485fea803db3f784dd37b222493321fca3b71ee4d271812218467a3ec840",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2001:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

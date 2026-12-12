@@ -1,0 +1,46 @@
+{
+  "code": "KCS 41 40 06",
+  "latest_key": "2021-08-13-4619",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e14d42ef70beee9657cd0fc8fe5c2762b39a5f2fa8eba5bb02cafba38dab5e46",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 06",
+      "derived_sha256": {
+        "catalogue": "6aaad401f0bd66d9e8c1f4e1b2e329ca4bb8bffe79a5694506d8aee774d99712",
+        "keywords": "4497b8df9637faae449494eff8c0fb5c8806089099f21a962dc4ef29fdf83114",
+        "references": "628857c30d684f488030e0dbde057e53734b5207f65f2d3cead18e8dabab6003"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4619",
+      "latest_markdown_sha256": "ce8231bd0e2b2bfdc28aa105310b452bd01a1407195f632de1d95f5bcadace81",
+      "markdown_sha256": "1242118d7dd5d5b727801dd87006b29e2c342d8fb3f3a49600e73eebacc75a7b",
+      "media": [
+        "074f77c8076f197d8f1ce7b40a1421e82de031d07766fa60d243dd6668ef877d.gif",
+        "084de8d5c725ef8da4212bce4118775395fa52b5aca42877d1aed1b274d922bf.gif",
+        "135139314f1f208c397f494d511bc8571dc2598e052045b13e0f8844396b7c25.gif",
+        "140c3d3583f04d1506dfc7fd65dd0915358e512106c1c535ba6a71209eb1732d.gif",
+        "2410bad9820c54dfa23daf9ad1c2431810630903d9b88714a3e0eba57eb7a072.gif",
+        "6c54f07e8f78a255ee42b35b67ea0be41609480ee8124da84da57db8c3ea4786.gif",
+        "773572f1ddc63cf5640239f4b5eeff3243932c86517085744bb8963f47907504.gif",
+        "7afed03b538b1970e14ee0cadb52592c501c75442ee6fc62166dcccbc62c08be.gif",
+        "8838e117448e4bf2a3bd2abe6c02e74210d1daca9cbf5d77cddfd98dc8a00dec.gif",
+        "88dcfcfc297e5242c44483e713d5e401d7f5f92380b21d36b283187991972312.gif",
+        "8a277d96cdd64631504d1acda7bbd24faa4b32a0c60093cd7ab46fd8e73e2974.gif",
+        "8aef6d029b3410ab2d2f29ad615e90ec015135623e4aa55df03683ce20f17d98.gif",
+        "da4bdc951ad5e2b8f05c0b34e42de4f75eeb6c3367297b4e8e7a36a89c6133c6.gif",
+        "fbc23110e7482cd11b7c3763fccd17edae335e0b2b51140402a879bb74650dde.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "도막방수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 106,
+      "source_id": 4619,
+      "source_sha256": "511578e1c8905077fad3494d9038516fbe04df392c1aa4b71f28efa1ac3ddee4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2006:2021-08-13",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}
