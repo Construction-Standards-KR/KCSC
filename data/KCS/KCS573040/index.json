@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 30 40",
+  "latest_key": "2017-08-23-900",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "847bed68ba8a5668818a7042bc609d543b17c756b01f07258a40e0971c128fd8",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 40",
+      "derived_sha256": {
+        "catalogue": "4903c690d9e7a882d15b9d57212a647d493eb25e4098d9d222593dddd9ccc8b8",
+        "keywords": "cae9e14a8e68fa283a280688acc63abab6e2f6195a0ccc3f11e43ca9129da23f",
+        "references": "01a8aecb447b1f40668269d1278c2d14564bedc5add7588031a2a8bcf048b090"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-900",
+      "latest_markdown_sha256": "7cd9f03736f805dca107aa121e71c03a6204e7eae23f1353fe052939956b4ad3",
+      "markdown_sha256": "7cd9f03736f805dca107aa121e71c03a6204e7eae23f1353fe052939956b4ad3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 통수,수계전환,준공",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 36,
+      "source_id": 900,
+      "source_sha256": "910c18c90d54548e39694202e9464c9e10249dd02331b6cca886fa58ecf53251",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2040:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

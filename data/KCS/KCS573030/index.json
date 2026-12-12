@@ -1,0 +1,39 @@
+{
+  "code": "KCS 57 30 30",
+  "latest_key": "2017-08-23-898",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4107d632a4b4d8cbc53cce92d6e6a57e3f2d4d06fd30eac19512cdf51b4f5597",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 30",
+      "derived_sha256": {
+        "catalogue": "15b18dae5cc20285fdad73398ff9ba03e87cb5de55384260eb59f3c594d3d3eb",
+        "keywords": "1cc0f79d688c338618439828d11264857b2d4e30f519bd30f593e530b1d77e1b",
+        "references": "e3cfb4e87791a2356baeaa72a6d8801c5fa9f6935f984abbeefb34021de4e809"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-898",
+      "latest_markdown_sha256": "c5571eb50e9459604e89e77c33724094b0bf9da668bfe3b4a93903be983f243a",
+      "markdown_sha256": "1bf4147c3b7539aa519a2ee0c3564a23e3351c6b85911af8c1425ddaf3232ab3",
+      "media": [
+        "4a800d49a85d2fe8cf6e720e5661abb84ab4a7f2f50e51d57af40822ebf1a0ee.png",
+        "5af477d1613295fa58198ea0c989c7fb6ef2f75fbe3bffe8be25aaa51ec41eef.gif",
+        "8677d9ed8fa577f94e05e22ad6e21e351e7877dbcd508664d2854edb4e118207.png",
+        "9242b6da43e1f5856c3d6e2bd679e02c135cc06f7bafc10a6a2d349f921cb1ae.gif",
+        "edcd8d39cca5786aa4e558524a51bdccb97ec6f7b37f2ee0a5ded1e8d8475927.gif",
+        "f0094bf8b54d2a7dd37d5b5355fc5c91de7e7fe1417a347d138901c61fc56c73.png",
+        "fe246c5c6c2b94b6b9533afc6e5cdd0785dd0159e7b4a32458ff8d2a00c6e82f.png"
+      ],
+      "media_occurrences": 7,
+      "name": "상수도 밸브 및 부속설비 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 188,
+      "source_id": 898,
+      "source_sha256": "bf98abfa4fcd0af4a55e7e442e901b0be0b55585b489e02f982c2a073c14cb68",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2030:2017-08-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

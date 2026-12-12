@@ -1,0 +1,33 @@
+{
+  "code": "KCS 57 40 20",
+  "latest_key": "2017-08-23-905",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "798273f50f4079277d92f3b54d50619f473aa7852d03a5e0f965cd4bbdcc3467",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 40 20",
+      "derived_sha256": {
+        "catalogue": "58ee0e60c4044d0d893d4d7e87dfdbe492902d6f6825b507c956d7b146e17f80",
+        "keywords": "f4938c1b5beb26c37daaed1813046dd274d8d25c14d7472f1423631f8bf567e8",
+        "references": "b59e932a4433654db88060793d5f85233839ea293dfecfc384deccdc0457445f"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-905",
+      "latest_markdown_sha256": "3537f02b98d83d43f1d55500f36ab1bd0e6dadae5f1d457a7b0bd99ae7386694",
+      "markdown_sha256": "aeff4fd5b6fe7f4a812ff0e3e1502dea5412eab0ac68eaf1ad0c54469e7bac49",
+      "media": [
+        "53916839b929a3d0a19a2c13dce6c8bacd04ffea3ac000538adb39ddb6117543.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "정수장 종합시운전",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 50,
+      "source_id": 905,
+      "source_sha256": "6c686a36c93bf52142a3f032c1beacaee24005680a0706f5c044177e7840d60b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2040%2020:2017-08-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

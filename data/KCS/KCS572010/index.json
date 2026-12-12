@@ -1,0 +1,42 @@
+{
+  "code": "KCS 57 20 10",
+  "latest_key": "2017-08-23-889",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eb552896f8765236dce09706a48a22bcf6d5db6034a8d9347d3a5a4684aca31e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 20 10",
+      "derived_sha256": {
+        "catalogue": "2af9f0c1f7237b9086643fab3193d597adfc9713fa564a5b14876f055140a275",
+        "keywords": "94808dd188c4d216d6d8cc07d49e5fb2f5efb016cf0615f5b02cc4d61daa98cf",
+        "references": "cab1b54610792c6baea3316410b6b161014295a66e3e26e30e6f791baa96a77e"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-889",
+      "latest_markdown_sha256": "af2d35ead1c7e49f412cfad3c99c02f911a978b06ede404264e82f49c09475bd",
+      "markdown_sha256": "703190f1176d6060c77a26ba557a567f9f5bbb33806b62b13c215cfe1bccdf63",
+      "media": [
+        "2883ca79e85ae2e2f6d6374a588d7c2c52d351ad4a7b54171c999324852a654a.png",
+        "2c97d49d441632747d8eec29d9aa9b3b3cca231f4f6a7c6467ae3466a52a599c.png",
+        "2f4dd7160461e6d4a4024dbbfe98b5fedc2785e6a8409cf223d1c3cc80cb7e00.png",
+        "5bbdf51ab250922084f4d13b6b82c269c0b34e912a29a59ec3b6e32baedb9e6d.gif",
+        "84f725f9ede1588d145fe2b00be4e9bb231bb915d45e5c1aefa3c8902cf0748d.gif",
+        "afbf4aa78cd607a98b09d7b51e980ceb852e7ac238c392df146f21c0eb4adba1.png",
+        "b9d5fa9832e66c2ef2f71ae4681379c12f77fe110a3ffdbf22479c42666c3e1c.png",
+        "caf44ce4d067f4dab315bd4f0b03ffda790871ca981d459c755323d2afffef0a.png",
+        "d5d073fd4dbe3da15c7140cacaf5da7982c5bf41710b33360aea5583505bbaf0.png",
+        "fde08a85044981011336adf3018b0a9dd924d4579de1022eb993bfa094050a62.png"
+      ],
+      "media_occurrences": 10,
+      "name": "하천수댐호소수 취수시설 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 49,
+      "source_id": 889,
+      "source_sha256": "626828ac73cc7899c6e9a7808c2662099f138e3699876cc38b385fe30933633d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2020%2010:2017-08-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

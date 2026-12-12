@@ -1,0 +1,33 @@
+{
+  "code": "KCS 57 20 20",
+  "latest_key": "2017-08-23-891",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7d87cd773349761da854b0c065fc2b5288457cbce4153867529693ea4e68c46b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 20 20",
+      "derived_sha256": {
+        "catalogue": "80554b6d4c7d6892e3094f4d3e40149a779e9aeb69e876c6022be5cc04647c66",
+        "keywords": "ee995f7e889384b1c358918507aaaa7ac9378c75c6298465cdb50789f56dc5e4",
+        "references": "86f2ca40820db29d3a648601204f24885a99a979fbfda392b37fcbbf84515847"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-891",
+      "latest_markdown_sha256": "7c2351f6063a2f435403866b1b1c7eadf6253ced72ccb404cac4edeb70c3dc9d",
+      "markdown_sha256": "dbd37e5dfc648c274cd78d2437bae5d5d9ad2b4297a790f66dd4b4a5e5f2387a",
+      "media": [
+        "cf35b59452efe685eb99a39e7f21eb51b31b1df60d0bf6e38520afca0c65df7b.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "지하수 취수시설 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 20,
+      "source_id": 891,
+      "source_sha256": "585aff8429bd79fe6ba3e64b19ca9e10651eb46a7caa303a34e74ba32a911238",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2020%2020:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

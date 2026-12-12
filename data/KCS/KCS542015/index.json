@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 20 15",
+  "latest_key": "2018-08-30-3085",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "af4c63c69cdb7c5518cc02ed13f1970e04232e419c7808feee978252bfa1182c",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 20 15",
+      "derived_sha256": {
+        "catalogue": "e050a342bb89b043dec9cb6a49b724cebce8030993092aa0fc042aa435b811fd",
+        "keywords": "6d9279fc0633569cf0502a13f8bc348c80045465bd2cdaa7ef9ba68831613d2e",
+        "references": "ccbb8d75c944554be154afad26a695b7787baf0e1a109e76f2c22552d827be05"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3085",
+      "latest_markdown_sha256": "2a67504a067b2d10c427b91551eb9a5db4f016ca4e5c40bbe3f785fbfbc29504",
+      "markdown_sha256": "2a67504a067b2d10c427b91551eb9a5db4f016ca4e5c40bbe3f785fbfbc29504",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐기초 굴착공 및 처리공",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 184,
+      "source_id": 3085,
+      "source_sha256": "cbe2d35b4f826ea3ec1913a2579523dd55aa9fbabcc8f8b233ac0f923cddbd78",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2020%2015:2018-08-30",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

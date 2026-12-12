@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 40 05",
+  "latest_key": "2017-08-23-902",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "63a994f4e765ec637875aa7ab368198f37c82c37dc725ecc13114292656e1911",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 40 05",
+      "derived_sha256": {
+        "catalogue": "45d52b9d43890202f7f416de9525ba9096da39d5b88900cd0fc978f71f702272",
+        "keywords": "4738cfddd88c8dcc656878c57ca68732b10fbc172e62184246a83c6a4ed496dc",
+        "references": "ec838a08a8bed9aed876bbcbbf284dc4e0aa44b4e36b949e9240de1c21e1b090"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-902",
+      "latest_markdown_sha256": "d4b1b53d96f915acf872274e56fb5ad2c1675f4ada5adbc83ccb2523ea75ef36",
+      "markdown_sha256": "d4b1b53d96f915acf872274e56fb5ad2c1675f4ada5adbc83ccb2523ea75ef36",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "정수처리시설공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 30,
+      "source_id": 902,
+      "source_sha256": "a6344dddbc6a9cb53f95eb2eee506381edcd0315ec1b024965a7daff7b8d1613",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2040%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

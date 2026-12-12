@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 20 25",
+  "latest_key": "2018-08-30-3087",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f7ce4a6f36e82e5e2e6dbe0d41d4a591bc266a5659abb59e06e45843bc428a60",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 20 25",
+      "derived_sha256": {
+        "catalogue": "30c70e6c20777228201ddec8d3d8a2cd442b8486b3ab13c8898802f50f37de41",
+        "keywords": "5f7185cf6e2ca39fcc9f3953766dc6d04d29440b3b9c31bf72c9055296bcdf2a",
+        "references": "4dc3e374f55d6b37a10a0d7a54c3416bde224b675362d825995319d5904d8fb1"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3087",
+      "latest_markdown_sha256": "e2a181806d5260a24bb9dde762a6f382ac6dfbdc01d07a25abb8419f948d6063",
+      "markdown_sha256": "e2a181806d5260a24bb9dde762a6f382ac6dfbdc01d07a25abb8419f948d6063",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 댐계측설비",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 128,
+      "source_id": 3087,
+      "source_sha256": "d7c09be53987fc5877db7953eb90879305615214ad91f481498f4122cc1452d0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2020%2025:2018-08-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

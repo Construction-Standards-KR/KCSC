@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 20 05",
+  "latest_key": "2017-08-23-888",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "09bab6ca00599a250498391f4e3ea3854f87d6e69ede6bc5cdc64d6b2f9231e4",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 20 05",
+      "derived_sha256": {
+        "catalogue": "1882d63578dd473b6ae7ea21c68d779405c31af913a5e295d127702913e4c0a6",
+        "keywords": "b764d238d6f61483b490130b138edeed49046fcc35d9b31cbd03e2c2c6246bd3",
+        "references": "4d443ca53fbfca8068a4e1297ed22053a7fd5fcb4e674c78c5403d250e9959c8"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-888",
+      "latest_markdown_sha256": "1a4f48037b14ad568a647a79bb5ea17da0f35da9fa522ec43834750c0f5e5f01",
+      "markdown_sha256": "1a4f48037b14ad568a647a79bb5ea17da0f35da9fa522ec43834750c0f5e5f01",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취수시설공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 24,
+      "source_id": 888,
+      "source_sha256": "6f95e13c4f0035deb3c05b801e3e65812ff3b517e69ff8c1ad7592a8e9f03ff9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2020%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KCS 57 10 10",
+  "latest_key": "2017-08-23-884",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2a8add769c5d8b55eca1e41ff9f74c9b7f23ff30b420d08b1ae9031c5a864180",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 10 10",
+      "derived_sha256": {
+        "catalogue": "91c5fce8fbe23d67fcce16b8e17abaa0e18355ae275a646e2c6ad016c7178698",
+        "keywords": "ac22b6b50f52542caf32d1291e48577eaba692528a86a9165fe64334b1f44143",
+        "references": "f7c8d51b3a088c9d217d603e7258018368af3d9c4b44e7d663c352a35f3b089d"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-884",
+      "latest_markdown_sha256": "3f31d008900cf2d04e3edd6cbb0c63dbee73fe787261f982472974d0f14d814d",
+      "markdown_sha256": "f68c04f517793170d1984f086162219ac522b3b69870c340dc393a744c598fd4",
+      "media": [
+        "09d63ee4324146fee5813d66e734f85cd1e5bdff2aa780dc6c67197c43472f50.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "상수도 구조물 및 관로 공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 121,
+      "source_id": 884,
+      "source_sha256": "489767b025523a1fdae138e0fc3b3c80f63ea7a48c84fc56c2f323918427c469",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2010%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

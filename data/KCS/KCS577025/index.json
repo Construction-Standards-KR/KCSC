@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 70 25",
+  "latest_key": "2017-08-23-917",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "85f365723acf435075a3ab18576ab8a95693fa061f2030e5c4e6a1a59a24fb38",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 25",
+      "derived_sha256": {
+        "catalogue": "f9041617d80803ff91e9eb010d89854e0a1cef89ffe7bffecca942f4435714b2",
+        "keywords": "bbf90896e7e125e48257d2756f25ef7948d79b4a4c7960b2382644722a23b9db",
+        "references": "104a38f3db9e05873510067fa5c6c098edf7094a6e8f05a65c575948f8dc22a9"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-917",
+      "latest_markdown_sha256": "c8b55a638fb12d31219870ccd62ad2effa5d72c997304b2eb53434fb86ecc4f9",
+      "markdown_sha256": "c8b55a638fb12d31219870ccd62ad2effa5d72c997304b2eb53434fb86ecc4f9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 파이프루프공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 42,
+      "source_id": 917,
+      "source_sha256": "ea9786ad01cceb9e229b65e40101ff2911b1bd631b8d7c9ed66505e4eb588a67",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2025:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

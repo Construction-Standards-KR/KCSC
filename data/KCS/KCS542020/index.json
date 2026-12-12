@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 20 20",
+  "latest_key": "2018-08-30-3086",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7e9e4910733718569f86cf448b258a7dd4d1296d4da98fbe52d34075385d7909",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 20 20",
+      "derived_sha256": {
+        "catalogue": "014060086712d46a2e3e0fd437f99f7abc431daf239973a07b134170c923a6d0",
+        "keywords": "4a1ae497406e7d9927d18a7ed16f0c05670b22a88dca00142251691c338428fc",
+        "references": "5ff479993166bcc6590a6b7b7178a0a9c23f50cc31457b139e3945124404b87f"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3086",
+      "latest_markdown_sha256": "10c1c8467269f7ac0ad0ee0e0fbfcc3bc6a369b8defa1748a857a7f98d330bc9",
+      "markdown_sha256": "10c1c8467269f7ac0ad0ee0e0fbfcc3bc6a369b8defa1748a857a7f98d330bc9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 여수로",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 126,
+      "source_id": 3086,
+      "source_sha256": "d9dfa97ccaa9cf5d565fa24dc585598aa882c215f120bd804905f8ef8ad19760",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2020%2020:2018-08-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

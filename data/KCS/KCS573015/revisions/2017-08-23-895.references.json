@@ -1,0 +1,97 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 57 30 15  3.1.3"
+      ],
+      "source_code": "KCS573015_01040201_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS573015",
+        "code": "KCS573015_030103",
+        "id": "KCS573015_030103",
+        "kind": "section",
+        "revision": "2017-08-23-895"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 57 30 15  3.1.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS573015_01040201_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS573015",
+          "code": "KCS573015_030103",
+          "id": "KCS573015_030103",
+          "kind": "section",
+          "revision": "2017-08-23-895"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS573015",
+    "key": "2017-08-23-895",
+    "revision_date": "2017-08-23",
+    "source_id": 895
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "08"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "⑴~⑻",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS573015_030103_09",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림3.6-4",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS573015_030604_08",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "3.6-4",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

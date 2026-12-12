@@ -1,0 +1,52 @@
+{
+  "code": "KCS 57 40 10",
+  "latest_key": "2017-08-23-903",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a133dce7c2cbd1f1fbc5263245c0ff6ef347b2b46b34152338c41729511f9704",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 40 10",
+      "derived_sha256": {
+        "catalogue": "cade9d44952be3d30e86be1651b30846b9a16ea391b56e36054e19ca19f3bc4f",
+        "keywords": "7d014c118694d93ea6dbe60d65b8032e243dbcb36045b5c4c4e7d54046f61b15",
+        "references": "0f20d6bc039534accc904752b71b2ad3f9e23fcbdc388a6e6da853a268aabde5"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-903",
+      "latest_markdown_sha256": "f3d0fcd8c0fcb7179c24d1a1af959cc208709b30f52e5f340e1d8b9841954c05",
+      "markdown_sha256": "4457dc1ff2ebc3e27b648936c5978be0902543abd40389f4cafa030ca18303b9",
+      "media": [
+        "0fb09a050e9a56772d3d2e97cb9566ea00704894d26a4885f1a0bbb98fed8134.gif",
+        "1184e1ccd383032587ab8a5bff231d725063c1ec8b024eb0e18c0de9a20ab279.gif",
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "28b1bd15b302523f9567d7020645d8748a6db790fa3aa82dfac9562501a5b6f0.gif",
+        "30eee38fca4903f44a1240b010df073f7992368732482825cfa3701557613ea7.gif",
+        "315ddd631c17a38e896b865da98620b409b0364b8c210d4141e797f9643e0813.gif",
+        "3fb0943a44585473b22b00fe9d46875d475d0bd4faca18365e5968895b5e3d23.gif",
+        "4600c9ec39857a4629668b653a70b08ce6db33b6e50442c1c735fc27c0ad0a50.gif",
+        "4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif",
+        "5eb6dc9b635da27b3d51ba987850cfeba97b9bf34e06e28fcfc1dd3b1c6de5f8.gif",
+        "7487829fb9b9da651154e96872044c720aa267104e921daf38296c944c37b7a9.gif",
+        "7d4ddc66cf0c08d9f0763bd197a95a58b74374cbca8f79a4d3e56c7d232b69c2.gif",
+        "7f585556397e7e64e89ab7b7d1f921561781cd518b35f5cb957854dc3a432564.gif",
+        "81eeaa06251bf4f2fcad442dfa2be28d332daa6e1ee56db550ced79900c9708f.gif",
+        "90f441210e29b0a493f304c7b0ea7ef523a2c6e909ecaac3e6007077cbaf5771.gif",
+        "efdf1d337fe9414b283df58286ff7f49f77892047d8f188b67ecc120ac8c198d.gif",
+        "f3ad69bf0a069ce0198c0c7f7e8d92363282fb451e0ca863714ae7e60626f3e3.gif",
+        "f3d98468cf681c0e3f24cc9f046a0c9774ca1b5a4ee95186d99211d368193f50.gif",
+        "f4039e5945995ef430fc50787f3769d738e18ba3ce3af3dfd081aac9a76b7238.gif",
+        "ff955d3d7259ad51c367c1c5753c9fd280d592a065a3a95635bf1fe2cdbd41b7.gif"
+      ],
+      "media_occurrences": 20,
+      "name": "정수처리시설 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 360,
+      "source_id": 903,
+      "source_sha256": "0a9214654e8496e6b505740757753410fd0120bfea861b7814e1e666f04458c6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2040%2010:2017-08-23",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

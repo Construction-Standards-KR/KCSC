@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 30 05",
+  "latest_key": "2017-08-23-893",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bdc54be380b31aecd6ea5e8accd63469c18c06d520755bd538125c72195594d3",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 05",
+      "derived_sha256": {
+        "catalogue": "cb6c98db3dafc64b05bb2bd06b1ac4a83e4c9128ad6aa8e32f414f54b17e603b",
+        "keywords": "8d617fb3280dd75cc7ec7c714f97e8ed25b2dc44f3b145272a610fe3d6d8651b",
+        "references": "c98a1ea871f5ab4e262c8faadb653b3cfffe9c28ac973d1aa41286ce32e82370"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-893",
+      "latest_markdown_sha256": "e9cbe483371dba2d6a2ba1d2670e70a841ff7d29d5e1d41d06a4a1c51425057a",
+      "markdown_sha256": "e9cbe483371dba2d6a2ba1d2670e70a841ff7d29d5e1d41d06a4a1c51425057a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 관로 부설공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 109,
+      "source_id": 893,
+      "source_sha256": "d78e6ef0a8f2ebc2eeb0a307bb807a66f0f9ef6066e6cdaf9ce7eec9e3565c85",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

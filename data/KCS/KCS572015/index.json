@@ -1,0 +1,48 @@
+{
+  "code": "KCS 57 20 15",
+  "latest_key": "2017-08-23-890",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8f9a1c168ee84e2cc88541169d7261150bbb6caeb36aa0fbf181e2bcd714aba5",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 20 15",
+      "derived_sha256": {
+        "catalogue": "ab478bedf0842905651f56fbd501a6d29a0580735a4f4c54644b088349e2c008",
+        "keywords": "692183fa687a72e510ff1d480e10421ff2632759cc7664ebc36503c643d00568",
+        "references": "5167a7c029a76e1b70b0708a6a9b1c1bed532a4426c27a8a7cd54e6645bddb4a"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-890",
+      "latest_markdown_sha256": "82b1483fc3a444507bd9e2dd3de210b0d32a1f35ef606919e492c4b15dfac9d8",
+      "markdown_sha256": "43e33dd978cf169e71807ef61c1c055183b02671abf90b9b68aa49e121af325a",
+      "media": [
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "21877ab9eb97358406cfd91e5e367ba758edf6b703550aca8b7edfc09e1ac9e5.png",
+        "268b31f07032aca4152e7674fb50678883378bb010347b2cf0df9e95a07fb7e7.png",
+        "52ed14ccfdafda27f7277f86f266969ffd89279b500d8b5246becdd4228cbfc9.png",
+        "62a63b16fdc01aac63e4bea202e07b4741a242b3b0eddd204da3acb371be9ae1.png",
+        "683e4ea18eed44c30fbaa7bfdd1eb91d5b224d95616aad4911b1d5465dd81838.png",
+        "6943e1c717ab53b3f6822665e0977405a12b86626295bd9495ac7abdcfae1af0.png",
+        "7f277f5f26058577267b9bef26ab8846c22ff09a1f3d85d8876e00693687c972.gif",
+        "836cf6d9ce572fabf46249c4e6b79a6ec4bf93d262cfe831920a20af1fd6619a.png",
+        "8502a538c058f59547fe02c053ad4cd026c08a5cf99f298dac14afedac4a5b17.png",
+        "a4e0cc2cdd81dd51b0f4c1387b1d250bb1e59e216b50ca92f863601684146779.png",
+        "b6535be3c7c8911db161160309157c6c62d3f56a73a2a2b175939e7cec8d922a.png",
+        "d28eee26348387b5503a4e0a5bc28fadb2c6b7d73ae60067328b65d75a2575cc.png",
+        "e295ed151a2a9eb20f1c178818efb6a4e5e4220db488dcc1f5b88d1e67384bc2.png",
+        "f4c4aed7a5d673b39283b1f00573cac83467d0b4debef170579da75065c24bef.png",
+        "f5ccfc57daced587096b49591f9018fb72abfdbc6f0adcd7732df6cc0111db4f.gif"
+      ],
+      "media_occurrences": 17,
+      "name": "복류수강변수 취수시설 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 169,
+      "source_id": 890,
+      "source_sha256": "9eff46589cea7143e2c89848ebf342900a986ff2362fea64972a946ddf596afa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2020%2015:2017-08-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

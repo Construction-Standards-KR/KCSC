@@ -1,0 +1,44 @@
+{
+  "code": "KCS 57 30 20",
+  "latest_key": "2017-08-23-896",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "011b184b4af27b75454230c929bd281d9bc4ca1c6242719a1e06e4e8a8f63d2e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 20",
+      "derived_sha256": {
+        "catalogue": "e0910d45243a312c38fc47e3a38407d5015d2e4127703ec5e57d2fd74da01760",
+        "keywords": "b39088037779279e5e653703bd127efc342036e9f864610f0c51525890c2ae21",
+        "references": "69addea30c5973877f762d24267a5cb4f4fec48e5151e464dcd3d0d6a20d93ab"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-896",
+      "latest_markdown_sha256": "21216c98393d99241c3fabb86f29cd3b9df00ffdb6351b06e70430908f6529f2",
+      "markdown_sha256": "bcd5d7027a8b31fba5cbd5d49f39af0128b1787e811a2cdd008afb04f985fee2",
+      "media": [
+        "010f2a5fe3e2ca9e0c853828d97239e84aa1ff724eb9d53965a9c0dbc440ff5d.gif",
+        "0d9e6667ba0dc00bc7450989db108a18ee3ce0042b3666da4abcfb19c7a496b5.png",
+        "1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif",
+        "2b99c41cadd63902464290ad0d376b5183699d2cd772e715fc233a05c0948de3.gif",
+        "6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif",
+        "85be9464d983a4cafa159e53185d4eba117d7d2e6f7deb0b4fffa5434e101c92.gif",
+        "95cc59483d8e48c31dcbd6566bf5f2065ba4e83308033701af4bddd6cbd35c08.gif",
+        "b22650e97d17eff0e57f6e3231cb20466e94a1d82e7e276fbb38492e0c9b8dc4.gif",
+        "c25301fef699cf6ab39c8db451c748dc680c2cd539d7b3b34a596838cbfd49a6.gif",
+        "d15fb562dccbed7545d815bdc156b7a1ede51a78f75b22779a1a24cea7f3b99c.gif",
+        "d40ed5d61e4ab7ab3ea091173f5e3e54b19a152a2a5153dc744eaa5ca3562206.gif",
+        "f889fbc3eb40c961f9f27a2679e38f114754a40700214d95dcf66b6deb4e9b1f.gif"
+      ],
+      "media_occurrences": 17,
+      "name": "상수도 관종별 접합",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 459,
+      "source_id": 896,
+      "source_sha256": "f329f2c4e2c52ffeef16fccf453f34d0d8dfe97a04b621c9c22d7d76f7a9916c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2020:2017-08-23",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

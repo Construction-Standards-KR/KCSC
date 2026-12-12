@@ -1,0 +1,52 @@
+{
+  "code": "KCS 57 60 15",
+  "latest_key": "2017-08-23-911",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3f8b97dc0322580f49eab8a9cc694a0b84bb5fe3ca55c07e1ac49dd73e7d77b7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 60 15",
+      "derived_sha256": {
+        "catalogue": "443af4ea37535074d55e898cfe3f3ea28a89b0fce3c995a81ae1702df3ba6349",
+        "keywords": "8fe6164d2d8c9c886c507eeb714c82a6a2979e5d06184016ef287f2db562188a",
+        "references": "f19735f03fb2ba32ee63363f3282f4cd5e460e12901a8e46141e73586638ac4f"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-911",
+      "latest_markdown_sha256": "49e827439daaed5f38dff4614abdeaf84cf4a836f532a7641735f9ef1f95d4cf",
+      "markdown_sha256": "d3d3e9cae51d650d9cb1130ef119fe42c9a4e73349487c5f9325cbd440329611",
+      "media": [
+        "1210f48fc709b9b9024d3ecfd45317dbe18a104a2fcf2831bf69d78848932cb6.gif",
+        "12408911baf99b6f9059d74b36669cc05041bc3907468b253ad1b3c2fa3a28e5.gif",
+        "14082e168605e198abb4d2a3bdd893cef9378eb8b22d3e788c32bd42bcd31086.gif",
+        "1e32d6f738f3caa5e15b00b557afa278c433374b2424d83ae9bd556c2fc883cd.png",
+        "2c61c4b6e765bf46b2debd3ba4a1c111c30f4a872644be8183def9ccfdf408f7.gif",
+        "2c69ba7f316b5529bee0bd4e4a2edfc2f95efbd6453fc3603994c3f410e72be3.png",
+        "31a4dcf52dfbbc265a03dac9b565e14cde69be3c7b54d637a16f5d45a82b97da.gif",
+        "324a8de5a72dde31e4df65614da1b0a45973576dca5c8a901ba62e14eb793140.gif",
+        "32d263c2cc70ce2d5d388b9cc8a3b5cfb433913daea5d8a37c742d6a88cdac3e.gif",
+        "600ff18bc239f1e22e7f0e1edd43bbd06fda6fab4bd76b81e6cda5751f033d95.gif",
+        "64c6412cf769b434c08d0e879bf537f1aeb638198bab5066c18c3ef8f22f6ddf.png",
+        "6cf7fdc283553094c4b2e182c10264a2f7d753e7a86ce230299fe9b8ec76ddf7.png",
+        "6ffb950b3987a9a68d6931e7b6c43bf6a72af5474c9c2e66dd3f0987c02eb2cf.png",
+        "81bfba023400461c23c26b8c018f6399e31879d9897a17ace8dbe702b2195bb1.png",
+        "aa61af6fe7849b0bd0c8386bf0841b02786d39f8e8a7f512b555387a981908b2.gif",
+        "b5a8363be8c8b7838675375a1f667dbe89f5be46ce8778ae044c253d93d03c91.png",
+        "c86169c3df0aff238343be14a206673988e580d3d839e9703d8bb9f57d81a38f.gif",
+        "f41886ee0aeee00c794f8a6b566efd79b9ca334c4a810bdd319219465f8d1ed5.png",
+        "f75e08a1cab46088a9179c1b9a2d20f789d09e315dca7797334edcda42dbe39a.gif",
+        "fdcbb1a50108bfe588b932620a46be792c602c23aa92d199914b0f3eb427a305.png"
+      ],
+      "media_occurrences": 20,
+      "name": "상수도 갱생공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 204,
+      "source_id": 911,
+      "source_sha256": "f349d97677cbed8d0390e296772fddda104d7ecb6a596aa184412bfb97c94845",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2060%2015:2017-08-23",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

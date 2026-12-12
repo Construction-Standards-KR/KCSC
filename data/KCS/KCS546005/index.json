@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 60 05",
+  "latest_key": "2016-06-30-192",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "deacf75c5b2605563cfc4ce2d35a393c18c8329d3d8a82ab625231456da3a8f6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 60 05",
+      "derived_sha256": {
+        "catalogue": "3a16ebaab57f859ed5e9cbeeef7bdf911dd1118f72c9cba16c94ebb7b0956da6",
+        "keywords": "3f836df94127b5edc37f4ab18710922ea89ab4687fbe971d3bbce81995d884f3",
+        "references": "eb1025c8fefd9312d23778b75cc3908f3e6fd0c2681d34b66eeca62a4f9c06b7"
+      },
+      "effective_date": "2016-06-30",
+      "key": "2016-06-30-192",
+      "latest_markdown_sha256": "dd43b25b65724b1747c44bea16c98e05b7684fa1d75db9f2e2b57e1a208f61a6",
+      "markdown_sha256": "dd43b25b65724b1747c44bea16c98e05b7684fa1d75db9f2e2b57e1a208f61a6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "롤러다짐콘크리트댐 콘크리트 배합공",
+      "revision_date": "2016-06-30",
+      "ruleunit_count": 44,
+      "source_id": 192,
+      "source_sha256": "c6aa338f47c8e7abcbb9c5b15acd03e820c3441b6004e65b574bb3e0a9a98cf4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2060%2005:2016-06-30",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

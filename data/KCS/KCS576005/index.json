@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 60 05",
+  "latest_key": "2017-08-23-909",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "241ccdcbfb81f546baf34a0ff429dcf10175ffcc13e5aaccf3d46226f0b03fc7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 60 05",
+      "derived_sha256": {
+        "catalogue": "55085c357e00739babb94bccf1465398a3b9f131adc8bbc1c285327949d36380",
+        "keywords": "a56bbed87e7abb3a49312babd3ffa1941671071fabda2dd45c1a01ea46807ecf",
+        "references": "49d953f873dd87f654ff751d5e56b990019283b5b43055a53c0397579323faf7"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-909",
+      "latest_markdown_sha256": "dabee2d7338d426d672af89d96404376d454526eb03d8cf651c0a6c6441264ce",
+      "markdown_sha256": "dabee2d7338d426d672af89d96404376d454526eb03d8cf651c0a6c6441264ce",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 기존관의 세척 및 갱생공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 66,
+      "source_id": 909,
+      "source_sha256": "f41931448b7afc2cf5b9b07bf3da8343247b8e3bd55595bbe02daa8b424ba555",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2060%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

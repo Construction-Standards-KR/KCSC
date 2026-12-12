@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 40 10",
+  "latest_key": "2018-08-30-3089",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "54d4e861ce080a897e91ea82fab6d71625877528696a4ebd906847867b9b6f8e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 40 10",
+      "derived_sha256": {
+        "catalogue": "8a6e9186851981ccc0e906a1e60653a994692dc64ea2ab5bd15bda842f959b6b",
+        "keywords": "c4f074de84704ca2bb8c743d97ea9b501d9eb8a8642c9cbd4935aaf333763faa",
+        "references": "376e032881881aafa61198386e5b54c9e1200700cd2aad17db132bce07079005"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3089",
+      "latest_markdown_sha256": "12a70363c81980b931b4b02e374e56a93fec905a79cefa142827d235e85298b2",
+      "markdown_sha256": "12a70363c81980b931b4b02e374e56a93fec905a79cefa142827d235e85298b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "표면차수벽형 석괴댐 프리스 및 차수벽",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 72,
+      "source_id": 3089,
+      "source_sha256": "cdef4710ced8caf26957c91c837e8c8720034002a8cf767217a2f583f6d740f7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2040%2010:2018-08-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

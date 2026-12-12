@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 50 05",
+  "latest_key": "2017-08-23-906",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a2744917d6671ceef0973eebca336bcd73dcca3d2bc61dfd83c4e7e6d5886c7a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 50 05",
+      "derived_sha256": {
+        "catalogue": "7ac8d09a96875faddfd8221989bc4134443f6e5f06ac15bdc70ca93464ac5433",
+        "keywords": "07647b3298e0ce32dc3a065e0c850459215ebda1b4eafbcfdbc782ffd47405cc",
+        "references": "53d789ec10c7d2020b78d02fc57eca41d1bc6be99f4bc40e012de386428d8f98"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-906",
+      "latest_markdown_sha256": "1c1ad49ef05ab933a9f0874dea6ed2d1853a389dcfffecf44421399788ecb4e7",
+      "markdown_sha256": "1c1ad49ef05ab933a9f0874dea6ed2d1853a389dcfffecf44421399788ecb4e7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 급수설비공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 24,
+      "source_id": 906,
+      "source_sha256": "d7c42935f5a705a0382c6cf3f7d09c58444535ccf2a565232145fd3eca44d699",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2050%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

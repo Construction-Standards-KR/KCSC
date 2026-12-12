@@ -1,0 +1,39 @@
+{
+  "code": "KCS 57 30 25",
+  "latest_key": "2017-08-23-897",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a24cfa8b133a528f8ffe18bbe5fad564f80a48b9fbdf5addc0a061273a051625",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 25",
+      "derived_sha256": {
+        "catalogue": "9c0113e45960f6b1d04b49cb2feee589df6964cdacd6195a1914629f805d66f2",
+        "keywords": "2b79513073e6908afcc2e299752f3087b4a15e725cf92e049992ec2b402575c3",
+        "references": "20ed7f93183706bdb09f6d15fbabaee42f57fc89e14350069b20dd8fe64a9e53"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-897",
+      "latest_markdown_sha256": "fe8b066e4ecc0a1124010175e76a6886f91b7b7229009a368c7a3ac2da436dfc",
+      "markdown_sha256": "ad76070f998914701ba32ebde57f5de1e558062d880b42c52494669608c39c0a",
+      "media": [
+        "0b820c944537d63924a2e4c05d14d60c0c4ed09d5fa7b890061882bc9bd2ee10.gif",
+        "3e915233de064968d73a044f4a8fc5e1b044872b7b3fe5eaa202c9e106f77879.gif",
+        "83e5458da0ac2bc0973a5fe701b29a3361b33fd8e18f37977feba4fcf36b471a.gif",
+        "8de3727f9c473e62165cce44976c66e36bf591a32a2771d7bd91c0cb4367abf2.gif",
+        "b94edbe68daa9e5e1d944b8771d40c29436755a9afd957dba76ddccf6708067d.gif",
+        "dd64b5675b70a1c76dcb55881c2d48fb7975eb0a7ed8b472eb0fd9f3e90e906a.gif",
+        "fa7659fbd9bc2542b3a78daaa97b2b6069b4c1751bf599935ee57e8f553de2f7.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "상수도 도복장 공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 130,
+      "source_id": 897,
+      "source_sha256": "829dd98bf4407c45dc48725352ebfe9fc7fe5f584f9f20d26e39c9ffd0900026",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2025:2017-08-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

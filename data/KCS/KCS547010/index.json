@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 70 10",
+  "latest_key": "2018-08-30-3094",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a9a931931656e0f5faf1c140604b91bd9c22d8239692a4f724116b5ec2fe446a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 70 10",
+      "derived_sha256": {
+        "catalogue": "92a6ccc0e782635e6e98c446121f2ac53b5092879974e3bae02eae5c60ea3ec3",
+        "keywords": "970c9f23171058903fa7ba65b7623c0208fb911aabf0494a409f6f4979ad023d",
+        "references": "5f2b02728349c73e8befad34119a5c98583b9c384d61e460c23e9853f46eba3c"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3094",
+      "latest_markdown_sha256": "28f804b1802236142fc80b084537369b98191fb43fa8fa97edae51e71142af45",
+      "markdown_sha256": "28f804b1802236142fc80b084537369b98191fb43fa8fa97edae51e71142af45",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "아치댐 콘크리트 타설 및 축조공",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 178,
+      "source_id": 3094,
+      "source_sha256": "c599e6484cca8bdcbe406696ab0eefccf2cc8e773bf8993ff40a06d42a5c684c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2070%2010:2018-08-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

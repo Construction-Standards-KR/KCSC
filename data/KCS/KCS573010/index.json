@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 30 10",
+  "latest_key": "2017-08-23-894",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f003713936dc932f96502806e5863eddcab521c52cdbfbd8916aec016b6c4e43",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 10",
+      "derived_sha256": {
+        "catalogue": "82ccf9b9f0398e8faf5823db25574b7563b4741c7de7feaafe03e7700030ff9e",
+        "keywords": "08a76f3680a8cd8996ca774820f2235f938ac20d7f3320503cf576373598c2be",
+        "references": "baccdc58377267fa9b09c1df52b9ba86ff61eba111a78803258bf59c06aa5563"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-894",
+      "latest_markdown_sha256": "8da68923e3fc384b438283001732bc5086e34d4a2601810b6bfb4564a9b764a2",
+      "markdown_sha256": "8da68923e3fc384b438283001732bc5086e34d4a2601810b6bfb4564a9b764a2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도관의 취급,운반",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 71,
+      "source_id": 894,
+      "source_sha256": "510e798750be1d4013677e2d86d28a2bdb381c6d7b2e79700b51d52190035466",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

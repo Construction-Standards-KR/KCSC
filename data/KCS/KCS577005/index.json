@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 70 05",
+  "latest_key": "2017-08-23-913",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3f01230dc27125f56ae1210c5e0e4f1f7b0744fc6adb9852edf94142c00fb44b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 05",
+      "derived_sha256": {
+        "catalogue": "179b9284ecd1895f543d1d0d3d2229881f4bb22c354bba7364942059e2961a98",
+        "keywords": "98f62a0b2bbe55e59f9d1b775c2d7b8f4f6fda14320ac6b5fc593f34cf91add0",
+        "references": "6d23b0db8fc78cf265dd27ae9a173d552f3c0bd35179197058525c24cd81f5ac"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-913",
+      "latest_markdown_sha256": "94d31d903e8a1b372ebc97a1bcdd28bef0538a9164f5e49cb1da7d5a71f23e8e",
+      "markdown_sha256": "94d31d903e8a1b372ebc97a1bcdd28bef0538a9164f5e49cb1da7d5a71f23e8e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 특수공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 13,
+      "source_id": 913,
+      "source_sha256": "b3d9bda607a0de806d37d764bf2cdf38c31357048c01015a5121caa3cea749ae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

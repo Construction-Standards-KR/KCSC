@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 10 20",
+  "latest_key": "2017-08-23-886",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7f7df6cbda81987fab776a15fd38000d09de7d45fd0e7a9582ad71b52f4e6369",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 10 20",
+      "derived_sha256": {
+        "catalogue": "e26626a74e8904f063c99c7c5f75f031c0e66582544d3ca6b3713ef704ebd4a9",
+        "keywords": "1b425d5b595617366355619f7bd2dead85b08f273b956d989ed57b9e18ef6d5f",
+        "references": "5894ce87b5e1e069d47947c5b33cef279a959a41b94a1e883f37e6cc96cead0a"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-886",
+      "latest_markdown_sha256": "94681cc100bb745e1ca791c3508446c10563649170a29e4cf7f37b1a63c9f0d1",
+      "markdown_sha256": "94681cc100bb745e1ca791c3508446c10563649170a29e4cf7f37b1a63c9f0d1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 현장조사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 59,
+      "source_id": 886,
+      "source_sha256": "f8e56711e02db1ef43ec860fdf2a2d7b93d13dbb2cd1cee0c62ea2ec2472413a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2010%2020:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

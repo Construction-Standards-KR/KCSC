@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 70 10",
+  "latest_key": "2017-08-23-914",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d0f641cf48499110ee989368a33b3bca5c7aea44e666c21bf9d3c1d258e78301",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 10",
+      "derived_sha256": {
+        "catalogue": "a8618716e98719c6bc6e3ca113ae66adead45cac06969bcdc6bb5ec7dff6f459",
+        "keywords": "1d5843f3252a08f15a21a6041a667202115345092c8194cf7579dcfadecce6bb",
+        "references": "30f4696f1d9257b324647404200daba0c2540a75cd8f1abc28220d5b18dc6164"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-914",
+      "latest_markdown_sha256": "1778c0b2a52ad580e5c524f42565dda16901c3f50d892cdb618f5269e7798b2a",
+      "markdown_sha256": "1778c0b2a52ad580e5c524f42565dda16901c3f50d892cdb618f5269e7798b2a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 수관교 설치공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 36,
+      "source_id": 914,
+      "source_sha256": "80fbf099377fde19c9193438d620393affdec9ef58d10067400930727c334fab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

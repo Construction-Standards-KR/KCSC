@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 20 05",
+  "latest_key": "2018-08-30-3083",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a7c25d4221db35f515f3def50fab6800a356b77eb6e3a542c8b5f28c2820a5d1",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 20 05",
+      "derived_sha256": {
+        "catalogue": "13e40ee325ad7f9e7333357da2652c4fb22609ad8170681896004456c8975d55",
+        "keywords": "e4d731ab57ea467a9b418c0830aaf6d8f4ef7fdb24aa60c8fbb5e101db5de6dc",
+        "references": "71b8dd82d25475a55ecbc6ff11be87e035d35cba11ce92781572723a7d684ff2"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3083",
+      "latest_markdown_sha256": "4b8630a0a30e7d525585c34da728b21bd6f04c297383c8ec8f97c004b573b320",
+      "markdown_sha256": "4b8630a0a30e7d525585c34da728b21bd6f04c297383c8ec8f97c004b573b320",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 가설비공",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 123,
+      "source_id": 3083,
+      "source_sha256": "53b45d489ce52c0303a3bb3e117282f7fcef5c535d36f9169ca80d035ed880ef",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2020%2005:2018-08-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

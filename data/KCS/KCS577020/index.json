@@ -1,0 +1,37 @@
+{
+  "code": "KCS 57 70 20",
+  "latest_key": "2017-08-23-916",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c7a35dda0f79d4a89a8b4f8aa5d7ad820d1261ce6e978beef0a5c02de92a84e2",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 20",
+      "derived_sha256": {
+        "catalogue": "7cb482ff87826e31f4cd001f38ef969feefcc2ad2960573a77918895ba4f072d",
+        "keywords": "c7d9ec8c7ce9efc40a11d8f45075f6ce0ab19ecb55934de716dad9422c68f81f",
+        "references": "6ed4e12520588449421f26d4d27176ea9fd0c813ef417a1627aaf291c6d541dd"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-916",
+      "latest_markdown_sha256": "a5c5566d92bae190253fa8dd8373996e65688fab0d823c95e2e710b8c4b970c0",
+      "markdown_sha256": "0849480c3046a39eb6bd71947823a4782cd44398c030a96523178917a463c20b",
+      "media": [
+        "03a67ba0ef6113597030845bc59ce5a99047b26b61c8fda76c267ea5ae04b117.gif",
+        "85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif",
+        "c7f5030b1f4859877ae71bb005d1f5c0271d321b90e0e710e30c47793293f510.gif",
+        "eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif",
+        "f774fb8f82d6f2b8e5d9e368044887975845d4c1c7da14f82a4532e867c3d248.png"
+      ],
+      "media_occurrences": 6,
+      "name": "상수도 보호관 및 철관 추진공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 125,
+      "source_id": 916,
+      "source_sha256": "8e419ba8bd3bcc98625a27639830100d7aad262009823f172804b8fe27e15a4e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2020:2017-08-23",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

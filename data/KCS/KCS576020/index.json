@@ -1,0 +1,33 @@
+{
+  "code": "KCS 57 60 20",
+  "latest_key": "2017-08-23-912",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eac84f1f66842abc454f4c7ad32f402f1144c654d299272ce2439ee851a8384e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 60 20",
+      "derived_sha256": {
+        "catalogue": "bd5532c793fe0c93598728cef88d2f24a78c77bf690dba6110b5635d3dc64a59",
+        "keywords": "068219d6be390f8f18f3a3f4bd00ffc386a2348f63058810cf06cab539fbc3e5",
+        "references": "e541f8b1d44f2f075d2cbff0d8ca5296a5d7205f0c666cd934dc226712f23092"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-912",
+      "latest_markdown_sha256": "6e5f4a9a13df31b2cab2b54610e82d1c5aec69514851c15f8ed512e6db52267f",
+      "markdown_sha256": "111b07fcca871d7d00cb60ba4b43fb7a270c6b894c3ed0367b13fad967b7f2bc",
+      "media": [
+        "c34a28c6bdbd7f9e00fc2350f7220f1c3107c022f44ee14a16bfc765af5f9463.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "상수도공사 시험 및 검사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 76,
+      "source_id": 912,
+      "source_sha256": "1851d7c23e9202dc5613af62d158f0c7dee98e0f063b82b9f386f64fe153c417",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2060%2020:2017-08-23",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

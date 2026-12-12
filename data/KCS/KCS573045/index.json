@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 30 45",
+  "latest_key": "2017-08-23-901",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "41bcaa6668a52d5958b6e60e4fda364dc806be637c6ccc1cb28623fd76c0cf4f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 30 45",
+      "derived_sha256": {
+        "catalogue": "1a770c89ab353de27940254ce7c76df99ceb5da3dd913c259e6ed0906625c14d",
+        "keywords": "06818fc99af4225f78a2b89e30d8d6d2601660f80e8c3e56c01229f2d72eedb0",
+        "references": "3e994d3ad56834567ac364312ab1a1a4daf64d6d84898e4760d32171c7302b61"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-901",
+      "latest_markdown_sha256": "ff5ef6a0a6f4f59f4b83813186de504c7d1c7dde7008a3d88879a9b084ffdd91",
+      "markdown_sha256": "ff5ef6a0a6f4f59f4b83813186de504c7d1c7dde7008a3d88879a9b084ffdd91",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도관망 최적관리시스템 구축",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 23,
+      "source_id": 901,
+      "source_sha256": "a9c85737ddb614ccba97fedab894d8e671957b010454233bfbe41ec8eb22920f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2030%2045:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

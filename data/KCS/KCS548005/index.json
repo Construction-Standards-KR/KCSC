@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 80 05",
+  "latest_key": "2018-08-30-3095",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fb5e2072466b16aacc0400dec3f284e454b6dc049b7e4c0e684122d915a46f98",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 80 05",
+      "derived_sha256": {
+        "catalogue": "43dba607b81357229e5f506fa866fa0c2a8ad30b8d3cb9ec7d880f138834d39b",
+        "keywords": "6e807e5ed7b6bbc109db83a48f17ac33d21406dd359770780bc956110c62559d",
+        "references": "d9bc40bb16fcc1052d1560d1f869e3b8a0dd9b1cd118443ba24076d58c88a6d7"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3095",
+      "latest_markdown_sha256": "671b37daca7e74731551a888038e8db9af182cc5053b0ce91d6efcdde1a8f6a8",
+      "markdown_sha256": "671b37daca7e74731551a888038e8db9af182cc5053b0ce91d6efcdde1a8f6a8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 부속 수리구조물공사",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 239,
+      "source_id": 3095,
+      "source_sha256": "d52c56dba038ddadff1c9f03b2e85d9a0ec16c17cacc48e63dabefe8e795507b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2080%2005:2018-08-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

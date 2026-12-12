@@ -1,0 +1,34 @@
+{
+  "code": "KCS 54 40 05",
+  "latest_key": "2018-08-30-3088",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6f3b5a366943842e33ca3c1fcc5e92ada8ede782b0040d7d7a8eb33008ea6d15",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 40 05",
+      "derived_sha256": {
+        "catalogue": "00b6db5c5e6d71356a0dc96c83a1133a12daabe944d00ae22237609fb1607771",
+        "keywords": "a83369fb97baa974a6fb18fa6d7b29a182b5b9980ca5db533832cac62f5e8de4",
+        "references": "c23c0b397a51efea67f8f5b6d7b30cda7112e774feed05530a6ee609ba9c6855"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3088",
+      "latest_markdown_sha256": "afb8bf3d4674d839b5747016cdd82a9daa8421a64a68d29e596719408b84f7f3",
+      "markdown_sha256": "d88ca0ff7f93f3bb5715375a28dda7c06112e0176f5185cc67d30bb887ca98b6",
+      "media": [
+        "db2a93d6fa869a8fb41dbc740471a7f41a37dd3a71f9602e7e4788857851834e.gif",
+        "f7f73826abb569300f2c28ff0d7cee7f92abfa268fd9d02676357e8b5393994b.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "표면차수벽형 석괴댐 축조공",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 284,
+      "source_id": 3088,
+      "source_sha256": "50ec74b4fb7b91feb9c912f5adeebcacc579f3fa666c5d110437670055f28e16",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2040%2005:2018-08-30",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}

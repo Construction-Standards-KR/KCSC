@@ -1,0 +1,33 @@
+{
+  "code": "KCS 54 50 10",
+  "latest_key": "2018-08-30-3091",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8948329d7459ef12a56cb9089bb6eeb2bc628e8039b27159bff6a191d31fc571",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 50 10",
+      "derived_sha256": {
+        "catalogue": "f3c8328407684ba8feee0166f7156cae0a0561cd19a38858b0a51e90724e2559",
+        "keywords": "55dc5f9443e556278c18f2b536a989145d56857df0f8a2d0bd20745323ef900f",
+        "references": "04768be9a6588ce9e41ee29dad4eddf8097ca64899ddc97d295e15eed5865115"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3091",
+      "latest_markdown_sha256": "4a1e7a629a3a03c981343eafe75389dce1a70d861ca94c97e0f5465235b023f7",
+      "markdown_sha256": "53ae4a3c001278dda8000d543863fad0aeaff5ceff57a3a526d3ad1bdf777337",
+      "media": [
+        "dc5f5e0387580176bf6f600094b77b5839d7783dbb7b2727bbc8b018cb275086.png"
+      ],
+      "media_occurrences": 1,
+      "name": "콘크리트 중력식 댐 콘크리트타설 및 축조공",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 287,
+      "source_id": 3091,
+      "source_sha256": "201624d51a6573741716c4954821fbbd883fcd3521663bcf2b8db3696481faad",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2050%2010:2018-08-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

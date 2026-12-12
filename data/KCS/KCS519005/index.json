@@ -1,0 +1,31 @@
+{
+  "code": "KCS 51 90 05",
+  "latest_key": "2023-09-01-5166",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "78e69f04bc2cfccab739f43701d479edb624083f03422678efffb20a88cb6a53",
+      "api_updated_at": "2023-09-14T11:08:00",
+      "code": "KCS 51 90 05",
+      "derived_sha256": {
+        "catalogue": "e2d3677c05d8d75dbf9d7aa296ad327763b97d01b6b40d92caa04886faf0f573",
+        "keywords": "b1a4f2ce113e9a519b5b8ed57622302642df0c5e241bec9801862a6ffe81b96c",
+        "references": "37fe436d80790d7bdb1c790b44706a107e321d7ad2b3ea7e28908cca0c7af51e"
+      },
+      "effective_date": "2023-09-01",
+      "key": "2023-09-01-5166",
+      "latest_markdown_sha256": "7e3cbe55b0d25193c219f1d02967ef45c26e779719368a44182731916dbe6243",
+      "markdown_sha256": "7e3cbe55b0d25193c219f1d02967ef45c26e779719368a44182731916dbe6243",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천수로터널",
+      "revision_date": "2023-09-01",
+      "ruleunit_count": 59,
+      "source_id": 5166,
+      "source_sha256": "1f85a2194909eee8dfec1018d58e746bbb14d86bb6ff7e9a59cd2f62b24f75d6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2051%2090%2005:2023-09-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

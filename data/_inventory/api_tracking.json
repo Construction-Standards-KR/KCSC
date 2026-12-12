@@ -21107,6 +21107,1166 @@
       "past_bodies_not_collected": [],
       "status": "archived"
     },
+    "KCS518010": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5145
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T09:06:00",
+        "api_version": "2023",
+        "code": "KCS 51 80 10",
+        "name": "하천 친수시설",
+        "source_id": 5145
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS519005": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5166
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3081
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 356
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T11:08:00",
+        "api_version": "2023",
+        "code": "KCS 51 90 05",
+        "name": "하천수로터널",
+        "source_id": 5166
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3081
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 356
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS519010": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2023-09-14T11:20:00",
+        "api_version": "2023",
+        "code": "KCS 51 90 10",
+        "name": "자연형 하천공사",
+        "source_id": 5168
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS519015": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2023-09-14T11:21:00",
+        "api_version": "2023",
+        "code": "KCS 51 90 15",
+        "name": "하천기타시설",
+        "source_id": 5169
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS519020": {
+      "history": [
+        {
+          "revision_date": "2023-09-01",
+          "source_id": 5167
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T11:09:00",
+        "api_version": "2023",
+        "code": "KCS 51 90 20",
+        "name": "세굴보호시설",
+        "source_id": 5167
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS540000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:36:00",
+        "api_version": "2019",
+        "code": "KCS 54 00 00",
+        "name": "댐공사",
+        "source_id": 3191
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS541000": {
+      "history": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 190
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2016",
+        "code": "KCS 54 10 00",
+        "name": "댐공사 일반사항",
+        "source_id": 190
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 10: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS542005": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3083
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 367
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 20 05",
+        "name": "댐 가설비공",
+        "source_id": 3083
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 367
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS542010": {
+      "history": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3185
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3084
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 368
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-30T09:33:00",
+        "api_version": "2019",
+        "code": "KCS 54 20 10",
+        "name": "댐 유수전환공",
+        "source_id": 3185
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3084
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 368
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS542015": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3085
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 369
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 20 15",
+        "name": "댐기초 굴착공 및 처리공",
+        "source_id": 3085
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 369
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS542020": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3086
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 370
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 20 20",
+        "name": "댐 여수로",
+        "source_id": 3086
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 370
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS542025": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3087
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 371
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 20 25",
+        "name": "댐 댐계측설비",
+        "source_id": 3087
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 371
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS543005": {
+      "history": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3186
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 191
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-30T09:34:00",
+        "api_version": "2019",
+        "code": "KCS 54 30 05",
+        "name": "필댐축조공",
+        "source_id": 3186
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 191
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS544005": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3088
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 372
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 40 05",
+        "name": "표면차수벽형 석괴댐 축조공",
+        "source_id": 3088
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 372
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS544010": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3089
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 373
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 40 10",
+        "name": "표면차수벽형 석괴댐 프리스 및 차수벽",
+        "source_id": 3089
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 373
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS545005": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3090
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 374
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 50 05",
+        "name": "콘크리트 중력식 댐 콘크리트 배합공",
+        "source_id": 3090
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 374
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS545010": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3091
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 375
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 50 10",
+        "name": "콘크리트 중력식 댐 콘크리트타설 및 축조공",
+        "source_id": 3091
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 375
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS546005": {
+      "history": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 192
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2016",
+        "code": "KCS 54 60 05",
+        "name": "롤러다짐콘크리트댐 콘크리트 배합공",
+        "source_id": 192
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS546010": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3092
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 376
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 60 10",
+        "name": "롤러다짐콘크리트댐 콘크리트 타설 및 축조공",
+        "source_id": 3092
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 376
+        }
+      ],
+      "reason": "API sort 100: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS546505": {
+      "history": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3187
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-30T09:36:00",
+        "api_version": "2019",
+        "code": "KCS 54 65 05",
+        "name": "하드필댐 축조공",
+        "source_id": 3187
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 149: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS547005": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3093
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 377
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 70 05",
+        "name": "아치댐 콘크리트배합공",
+        "source_id": 3093
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 377
+        }
+      ],
+      "reason": "API sort 73: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS547010": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3094
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 378
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 70 10",
+        "name": "아치댐 콘크리트 타설 및 축조공",
+        "source_id": 3094
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 378
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS548005": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 3095
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 379
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 54 80 05",
+        "name": "댐 부속 수리구조물공사",
+        "source_id": 3095
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 379
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS549905": {
+      "history": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 193
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2016",
+        "code": "KCS 54 99 05",
+        "name": "댐 보강공",
+        "source_id": 193
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS570000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2018-10-22T15:42:00",
+        "api_version": "2018",
+        "code": "KCS 57 00 00",
+        "name": "상수도공사",
+        "source_id": 2447
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS571005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 883
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 10 05",
+        "name": "상수도공사 공통사항",
+        "source_id": 883
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 134: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS571010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 884
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 10 10",
+        "name": "상수도 구조물 및 관로 공사",
+        "source_id": 884
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS571015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 885
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 10 15",
+        "name": "상수도 기타공사",
+        "source_id": 885
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 184: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS571020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 886
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 10 20",
+        "name": "상수도 현장조사",
+        "source_id": 886
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS571025": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 887
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 10 25",
+        "name": "상수도공사 밀폐공간 보건작업",
+        "source_id": 887
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS572005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 888
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 20 05",
+        "name": "취수시설공사 일반사항",
+        "source_id": 888
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS572010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 889
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 20 10",
+        "name": "하천수댐호소수 취수시설 설치공사",
+        "source_id": 889
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS572015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 890
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 20 15",
+        "name": "복류수강변수 취수시설 설치공사",
+        "source_id": 890
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS572020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 891
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 20 20",
+        "name": "지하수 취수시설 설치공사",
+        "source_id": 891
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS572025": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 892
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 20 25",
+        "name": "해수 취수시설 설치공사",
+        "source_id": 892
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 893
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 05",
+        "name": "상수도 관로 부설공사 일반사항",
+        "source_id": 893
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 894
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 10",
+        "name": "상수도관의 취급,운반",
+        "source_id": 894
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 895
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 15",
+        "name": "상수도 관로부설 공사",
+        "source_id": 895
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 896
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 20",
+        "name": "상수도 관종별 접합",
+        "source_id": 896
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573025": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 897
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 25",
+        "name": "상수도 도복장 공사",
+        "source_id": 897
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573030": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 898
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 30",
+        "name": "상수도 밸브 및 부속설비 설치공사",
+        "source_id": 898
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573035": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 899
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 35",
+        "name": "상수도 수압시험 및 수압검사",
+        "source_id": 899
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573040": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 900
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 40",
+        "name": "상수도 통수,수계전환,준공",
+        "source_id": 900
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS573045": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 901
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 30 45",
+        "name": "상수도관망 최적관리시스템 구축",
+        "source_id": 901
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS574005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 902
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 40 05",
+        "name": "정수처리시설공사 일반사항",
+        "source_id": 902
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS574010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 903
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 40 10",
+        "name": "정수처리시설 설치공사",
+        "source_id": 903
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS574015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 904
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 40 15",
+        "name": "정수처리시설 방수공사",
+        "source_id": 904
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS574020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 905
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 40 20",
+        "name": "정수장 종합시운전",
+        "source_id": 905
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS575005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 906
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 50 05",
+        "name": "상수도 급수설비공사 일반사항",
+        "source_id": 906
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS575010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 907
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 50 10",
+        "name": "상수도 급수설비 설치공사",
+        "source_id": 907
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS575015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 908
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 50 15",
+        "name": "상수도 불용관 정비 및 누수복구공사",
+        "source_id": 908
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS576005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 909
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 60 05",
+        "name": "상수도 기존관의 세척 및 갱생공사 일반사항",
+        "source_id": 909
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS576010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 910
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 60 10",
+        "name": "상수도 세척공사",
+        "source_id": 910
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS576015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 911
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 60 15",
+        "name": "상수도 갱생공사",
+        "source_id": 911
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS576020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 912
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 60 20",
+        "name": "상수도공사 시험 및 검사",
+        "source_id": 912
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 913
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 05",
+        "name": "상수도 특수공사 일반사항",
+        "source_id": 913
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 914
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 10",
+        "name": "상수도 수관교 설치공사",
+        "source_id": 914
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 915
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 15",
+        "name": "상수도 전기방식설비공사",
+        "source_id": 915
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API block order is missing or duplicated",
+      "status": "compiler_review"
+    },
+    "KCS577020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 916
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 20",
+        "name": "상수도 보호관 및 철관 추진공사",
+        "source_id": 916
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577025": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 917
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 25",
+        "name": "상수도 파이프루프공사",
+        "source_id": 917
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
     "KDS143110": {
       "history": [
         {

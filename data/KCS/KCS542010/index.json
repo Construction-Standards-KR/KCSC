@@ -1,0 +1,31 @@
+{
+  "code": "KCS 54 20 10",
+  "latest_key": "2019-01-11-3185",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "16f88e1a1db96a8d8baa533d66b627bb663c3bda8cade90e145f42774362c264",
+      "api_updated_at": "2019-01-30T09:33:00",
+      "code": "KCS 54 20 10",
+      "derived_sha256": {
+        "catalogue": "5631e3ef6b5ef23530ee812abc1d64feb7e50aebedee8fd2938d9f67644e1e1d",
+        "keywords": "c0d2c113d2427390de000045a3f74e8d0ea3dd525be5e79000cecb4c9c7c3330",
+        "references": "28a928f134b8ea7bab798eae32ac4ee058d7add0b10a7f55aae9d828a2cae008"
+      },
+      "effective_date": "2019-01-11",
+      "key": "2019-01-11-3185",
+      "latest_markdown_sha256": "475c86b60b85fa49c324e42bac8c1b39554f4e2f55a6e1b2eacf9ed6d778775d",
+      "markdown_sha256": "475c86b60b85fa49c324e42bac8c1b39554f4e2f55a6e1b2eacf9ed6d778775d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 유수전환공",
+      "revision_date": "2019-01-11",
+      "ruleunit_count": 72,
+      "source_id": 3185,
+      "source_sha256": "8aaccd71da173b785ac0027cf7891431734642b20b62a6bbec65d83a66b21315",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2020%2010:2019-01-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

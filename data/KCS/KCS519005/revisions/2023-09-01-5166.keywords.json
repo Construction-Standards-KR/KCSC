@@ -1,0 +1,988 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS519005",
+    "key": "2023-09-01-5166",
+    "revision_date": "2023-09-01",
+    "source_id": 5166
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_01",
+      "keywords": [
+        "적용범위",
+        "기준은 하천의 분기수로",
+        "용수공급용 도수로",
+        "배수용 터널",
+        "홍수조절용 터널 등의 목적으로",
+        "설치하는 하천 수로터널에 대한",
+        "공사에 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_02",
+      "keywords": [
+        "적용범위",
+        "대심도 터널을 포함한 저류기능을",
+        "가진 지하터널",
+        "압력터널은 공사의 승인된",
+        "설계도서를 따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03",
+      "keywords": [
+        "적용범위",
+        "주요 공종은 다음과",
+        "같다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_01",
+      "keywords": [
+        "적용범위",
+        "터널의 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_02",
+      "keywords": [
+        "적용범위",
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_03",
+      "keywords": [
+        "적용범위",
+        "지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_04",
+      "keywords": [
+        "적용범위",
+        "라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_05",
+      "keywords": [
+        "적용범위",
+        "배수",
+        "방수"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_06",
+      "keywords": [
+        "적용범위",
+        "계측"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0101_03_07",
+      "keywords": [
+        "적용범위",
+        "보조 공법"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0102",
+      "keywords": [
+        "참고 기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_010201",
+      "keywords": [
+        "관련 법규",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_010202",
+      "keywords": [
+        "관련 기준",
+        "KCS 콘크리트공사",
+        "KCS 터널공사",
+        "KCS 조사",
+        "측량",
+        "KCS 터널 굴착",
+        "KCS TBM",
+        "KCS 터널지보재",
+        "KCS 현장타설 라이닝",
+        "KCS 배수",
+        "방수",
+        "KCS 계측",
+        "KCS 보조공법",
+        "KCS 하천 가설공사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0103",
+      "keywords": [
+        "용어의 정의",
+        "압력터널 pressure tunnel",
+        "계획유량이 터널 단면을 가득찬",
+        "상태로 흘러 내수압이 작용하는",
+        "터널",
+        "자유수면터널 free water surface",
+        "tunnel",
+        "계획유량이 자유수면을 가지고 흘러",
+        "내수압이 작용하지 않는 개수로",
+        "흐름 터널"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0104",
+      "keywords": [
+        "시스템 허용오차"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0104_01",
+      "keywords": [
+        "시스템 허용오차",
+        "시스템 허용오차는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0105",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0105_01",
+      "keywords": [
+        "제출물",
+        "수급인은 현장에 반입된 모든",
+        "재료의 종류와 수량을 기재한",
+        "서류를 제출하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0105_02",
+      "keywords": [
+        "제출물",
+        "수급인은 현장에 반입된 재료가",
+        "설계규격에 적합한 재료임을 증명할",
+        "있는 시험성과표",
+        "관련 서류를 공사감독자에게 제출하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0106",
+      "keywords": [
+        "운반",
+        "보관",
+        "취급"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0106_01",
+      "keywords": [
+        "운반",
+        "보관",
+        "취급",
+        "취급은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0107",
+      "keywords": [
+        "환경요구사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0107_01",
+      "keywords": [
+        "환경요구사항",
+        "환경요구사항은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0108",
+      "keywords": [
+        "작업의 연속성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0108_01",
+      "keywords": [
+        "작업의 연속성",
+        "작업의 연속성은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0109",
+      "keywords": [
+        "공정과의 협력 작업"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0109_01",
+      "keywords": [
+        "공정과의 협력 작업",
+        "공정과의 협력 작업은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0110",
+      "keywords": [
+        "유지관리장비",
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_0110_01",
+      "keywords": [
+        "유지관리장비",
+        "자재",
+        "자재는 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0201",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020101",
+      "keywords": [
+        "터널 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020101_01",
+      "keywords": [
+        "터널 굴착",
+        "하천 수로터널 굴착에 사용되는",
+        "재료는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020102",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020102_01",
+      "keywords": [
+        "TBM",
+        "기준의 TBM에 사용되는 재료는",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020103",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020103_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 터널 지보재에 사용되는",
+        "재료는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020104",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020104_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 터널 라이닝에 사용되는",
+        "재료는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020105",
+      "keywords": [
+        "배수공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020105_01",
+      "keywords": [
+        "배수공",
+        "기준의 배수공에 사용되는 재료는",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020106",
+      "keywords": [
+        "보조공법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020106_01",
+      "keywords": [
+        "보조공법",
+        "기준의 보조 공법의 재료는",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0202",
+      "keywords": [
+        "자재품질관리"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020201",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020201_01",
+      "keywords": [
+        "TBM",
+        "기준의 TBM에 사용되는 재료의",
+        "품질관리는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020202",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020202_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 터널 지보재에 사용되는",
+        "재료의 품질관리는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_020203",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_020203_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 터널 라이닝에 사용되는",
+        "재료의 품질관리는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0301",
+      "keywords": [
+        "시공조건 확인"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030101",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030101_01",
+      "keywords": [
+        "공통사항",
+        "시공",
+        "사용되는 장비는 공사 규모",
+        "작업의 종류",
+        "방법 등의 현장조건에 적합하도록",
+        "공사감독자와 협의하여 선정하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030101_02",
+      "keywords": [
+        "공통사항",
+        "가시설물에 대한 시공은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030102",
+      "keywords": [
+        "터널지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030102_01",
+      "keywords": [
+        "터널지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030103",
+      "keywords": [
+        "배수공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030103_01",
+      "keywords": [
+        "배수공",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0302",
+      "keywords": [
+        "작업 준비"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030201",
+      "keywords": [
+        "터널 시공계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030201_01",
+      "keywords": [
+        "터널 시공계획",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030202",
+      "keywords": [
+        "터널 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030202_01",
+      "keywords": [
+        "터널 굴착",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030203",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030203_01",
+      "keywords": [
+        "TBM",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030204",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030204_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030205",
+      "keywords": [
+        "배수공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030205_01",
+      "keywords": [
+        "배수공",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0303",
+      "keywords": [
+        "시공기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030301",
+      "keywords": [
+        "조사",
+        "측량"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030301_01",
+      "keywords": [
+        "조사",
+        "측량",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030302",
+      "keywords": [
+        "터널의 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030302_01",
+      "keywords": [
+        "터널의 굴착",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030303",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030303_01",
+      "keywords": [
+        "TBM",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030304",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030304_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030305",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030305_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 사항은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030306",
+      "keywords": [
+        "배수공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030306_01",
+      "keywords": [
+        "배수공",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030306_02",
+      "keywords": [
+        "배수공",
+        "하천 수로터널 안으로 유입수가",
+        "과다하여 터널의 안전성을 확보하기",
+        "어려울 방수공을 실시할",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030307",
+      "keywords": [
+        "보조 공법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030307_01",
+      "keywords": [
+        "보조 공법",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0304",
+      "keywords": [
+        "시공 허용오차"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030401",
+      "keywords": [
+        "터널 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030401_01",
+      "keywords": [
+        "터널 굴착",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030402",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030402_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030403",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030403_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0305",
+      "keywords": [
+        "보수",
+        "재시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030501",
+      "keywords": [
+        "터널 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030501_01",
+      "keywords": [
+        "터널 굴착",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030502",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030502_01",
+      "keywords": [
+        "TBM",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030503",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030503_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030504",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030504_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_0306",
+      "keywords": [
+        "현장품질관리"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030601",
+      "keywords": [
+        "터널 굴착"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030601_01",
+      "keywords": [
+        "터널 굴착",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030602",
+      "keywords": [
+        "TBM"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030602_01",
+      "keywords": [
+        "TBM",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030603",
+      "keywords": [
+        "터널 지보재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030603_01",
+      "keywords": [
+        "터널 지보재",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030604",
+      "keywords": [
+        "터널 라이닝"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030604_01",
+      "keywords": [
+        "터널 라이닝",
+        "기준의 사항은 KCS",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS519005_030605",
+      "keywords": [
+        "배수",
+        "방수"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS519005_030605_01",
+      "keywords": [
+        "배수",
+        "방수",
+        "기준의 사항은 KCS",
+        "따른다"
+      ]
+    }
+  ]
+}
