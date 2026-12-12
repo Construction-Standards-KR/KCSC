@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 25 20",
+  "latest_key": "2024-08-22-5400",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b290707ba1fff424a5dd0af297fa4d53bf5db8c9bd45f8b25e4160c08e49d627",
+      "api_updated_at": "2024-08-28T14:12:00",
+      "code": "KCS 32 25 20",
+      "derived_sha256": {
+        "catalogue": "94020ae4f1a0d98a2cd0cd77a6a7a867d90a318e6b3a83a5259c9925e0ca019d",
+        "keywords": "0f5de802601d6afd6bca7562d1d54df54a3b3eb9e1a6deb2a366eea5f29a4c23",
+        "references": "5a202aef86b391520e41feb40677a4c1ecc5c5defe711124bdeacd4fad6950da"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5400",
+      "latest_markdown_sha256": "a27ce6e8803c09aa100b2700951abf3e984fdfbd506a398c7daf2c5ad775c925",
+      "markdown_sha256": "a27ce6e8803c09aa100b2700951abf3e984fdfbd506a398c7daf2c5ad775c925",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "동력설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 100,
+      "source_id": 5400,
+      "source_sha256": "995b3e77ab474a9ee1eb7eec7955d4abc064f36c7814f6b9a877e6b267e90cb9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2025%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 10 10",
+  "latest_key": "2024-08-22-5394",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "09745556d2973ec38a1b7f47c512f429a196878e27a2955f95f6bc1697474a76",
+      "api_updated_at": "2024-08-28T14:09:00",
+      "code": "KCS 32 10 10",
+      "derived_sha256": {
+        "catalogue": "f3151ebcfb57d62085f12a45f5646799cc79a7638f181032e37779273e9c6262",
+        "keywords": "88f5b3dec787192bf506abb0cbeb090e7020358df119675352746b06d4af09e6",
+        "references": "c49a798e9825c651ce69924c29f2a491a9d0b7c5768f3ec4a5a7949b753c932b"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5394",
+      "latest_markdown_sha256": "85c40dd7ce5c127eb051353b0cea0b547a5632f06ce146af4e1136f09117c2f1",
+      "markdown_sha256": "85c40dd7ce5c127eb051353b0cea0b547a5632f06ce146af4e1136f09117c2f1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기설비공사 일반사항",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 130,
+      "source_id": 5394,
+      "source_sha256": "cc540c5d5d0fafd3417a5bdecd1e1ee66308550843dc0b2a8574f42823ac4e3d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2010%2010:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

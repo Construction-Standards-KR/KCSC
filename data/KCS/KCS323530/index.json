@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 35 30",
+  "latest_key": "2024-08-22-5407",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c27d728b481df7570df26982f7116f88180e203be41391d1f25ea56c9c7653ae",
+      "api_updated_at": "2024-08-28T14:15:00",
+      "code": "KCS 32 35 30",
+      "derived_sha256": {
+        "catalogue": "88bb0c94350a6c4cc6103714df73bbbfcf58fca18194262538ad34e5ee4b4e91",
+        "keywords": "e25e666e022e8a96e0b9b7e390eb703fc6dcddb2cb106e6a653170c992e71360",
+        "references": "b98d84341db0e53fda7297190cd13a5449c8f9d799ee332bdbb4a0a268fde36c"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5407",
+      "latest_markdown_sha256": "2e9bf4cff62443f52da539baec6a406c3fb0eea5ae8f015aa2a154853970db6c",
+      "markdown_sha256": "2e9bf4cff62443f52da539baec6a406c3fb0eea5ae8f015aa2a154853970db6c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "정보설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 296,
+      "source_id": 5407,
+      "source_sha256": "8cb3bc602e562877dc72587c018fc6646e7240da27c60eb5b9986701c59b48fe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2035%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

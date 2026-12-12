@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 20 50",
+  "latest_key": "2026-02-23-5853",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b03701869d5b7028a18d1059dce8696bdb5a3a194b1171cbe6c3096ffb8be967",
+      "api_updated_at": "2026-02-24T09:29:19.856275",
+      "code": "KCS 33 20 50",
+      "derived_sha256": {
+        "catalogue": "f5009700941d56752a6011969f82c0d8f8d2ff5b143e9d774aa8deb75c9d1134",
+        "keywords": "b2198bf446c222633cda93a6ba8898b8ff5628893d9c89510a30db7c1b02386e",
+        "references": "91ab78814c4b6cce84dff70994ed152dd6835482a6d9a5da87689927787a8e6b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5853",
+      "latest_markdown_sha256": "cec8782b429d07e0683ae29bf023cd9ff806ce973ced4de0990b3d55630f9a89",
+      "markdown_sha256": "cec8782b429d07e0683ae29bf023cd9ff806ce973ced4de0990b3d55630f9a89",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "급배수 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 171,
+      "source_id": 5853,
+      "source_sha256": "858714efb2bef92055b635141881ceb9ecf39a52819588f6a6d1e71af2099ac5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2050:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

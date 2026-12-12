@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 30",
+  "latest_key": "2026-02-23-5959",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4bdbf01c81d5f9826abce928bd2dab0eb8c79df6d699529814db03b8fff85e7a",
+      "api_updated_at": "2026-02-24T17:45:47.30224",
+      "code": "KCS 31 80 30",
+      "derived_sha256": {
+        "catalogue": "31ce6c2b75e129d799e662442ab76586bfafd31179f0457b3e81c1d5502b4ce8",
+        "keywords": "43350710760ffe92d4cb5a00dc5459552d3fd9d2b537893ff5024f993ca14e01",
+        "references": "90450feece288bec9c7a434c56cc7fe044b23065eeb272475e720ff99045c473"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5959",
+      "latest_markdown_sha256": "e9bdfad111bebd3d764195055f833ddd575687b9bc99ce2839af09b5a245f94f",
+      "markdown_sha256": "e9bdfad111bebd3d764195055f833ddd575687b9bc99ce2839af09b5a245f94f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "포소화설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 60,
+      "source_id": 5959,
+      "source_sha256": "df190d4bf94898b17b0652af0fe94d984265bed1a55795af9b33ad1987758320",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2030:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

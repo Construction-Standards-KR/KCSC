@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 20 05",
+  "latest_key": "2024-08-22-5395",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ec2eb5d0bc28bd4ac529a557e5d1402917176dfa8ab4e8f603fb4276d60c3df7",
+      "api_updated_at": "2024-08-28T14:09:00",
+      "code": "KCS 32 20 05",
+      "derived_sha256": {
+        "catalogue": "e857d3fa1fe21f74da71d7de74ed22c9d922771dd3644059ab37a60d513993c7",
+        "keywords": "1c302d0fd4a1e20c3e6ca65f0a1d1d2d3608b5ba133434f7bf084a3a603c0154",
+        "references": "256b70de52740387601685120039a32d81bddd17199c9ec1d2f4445421ebfc62"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5395",
+      "latest_markdown_sha256": "a91485d79cc6c827ca3c158596dad9e8f86dd64a8841699a69cbe0babbe49e0a",
+      "markdown_sha256": "a91485d79cc6c827ca3c158596dad9e8f86dd64a8841699a69cbe0babbe49e0a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥외전기공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 64,
+      "source_id": 5395,
+      "source_sha256": "3a7bfbba652f21227506f53beb15d89efa1a65b587f356ef765c533a69e3b138",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2020%2005:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

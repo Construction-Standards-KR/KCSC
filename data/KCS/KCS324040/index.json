@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 40 40",
+  "latest_key": "2024-08-22-5412",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e6ff21a9cbb5b4e89444737feb67208676c77086773f932cd733e4a3cf91dc9b",
+      "api_updated_at": "2024-08-28T14:18:00",
+      "code": "KCS 32 40 40",
+      "derived_sha256": {
+        "catalogue": "ce2c85298177cefbda91b6c3d2e6f657522505a49772cbe1411885ecea93e9b2",
+        "keywords": "2e63fbe3b60fcd77fd22aab5d5f773a8d04c7f9110fe7ef58e3201a757859beb",
+        "references": "207ba723eff8e1f1698d87667affbddb6fc264849bf429b726df59e40658deea"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5412",
+      "latest_markdown_sha256": "0d776f3a4fbd4ffc00eccac28e4c087621f8624ad003aee986dc6f5d88fff181",
+      "markdown_sha256": "0d776f3a4fbd4ffc00eccac28e4c087621f8624ad003aee986dc6f5d88fff181",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "방범설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 76,
+      "source_id": 5412,
+      "source_sha256": "5aba1823ead756ebfc9d3539e58d1e4f2bb3a1450c900a21a5bb09d2fe6c158b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2040%2040:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

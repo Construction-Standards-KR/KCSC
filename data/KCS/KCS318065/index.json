@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 65",
+  "latest_key": "2026-02-23-5966",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a03daa8b4622455cbcf516c291a2346b1a83b33d3b5183a2af85afab242f410e",
+      "api_updated_at": "2026-02-24T17:51:20.227763",
+      "code": "KCS 31 80 65",
+      "derived_sha256": {
+        "catalogue": "355bd3a5581593670c8f14f515aee1b0eb6871f841ec45cc88dbc11baef3f76f",
+        "keywords": "28e8abb4f8596c415b4a8993e147e4441a53b2b28ce31a10d414f6e0e75d626d",
+        "references": "2cfefd16d1bdfc125a98f361d0d516dae23291027786e1f8274fbbdd9954f9b3"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5966",
+      "latest_markdown_sha256": "bccb8f7744342065a27ad86abc9b500565aa2c6fb65d4a484901cc4b56815629",
+      "markdown_sha256": "bccb8f7744342065a27ad86abc9b500565aa2c6fb65d4a484901cc4b56815629",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "청정소화약제 소화설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 25,
+      "source_id": 5966,
+      "source_sha256": "cd8f7443e023b2aed54077107fe284439638c834c7d0b0a380fdeb4281a7adac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2065:2026-02-23",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

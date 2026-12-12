@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 82 10",
+  "latest_key": "2026-02-23-5969",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79636238fc1e9a4412f2d188a4c34562ebd18269595e9b8c884fb1d596f1e09a",
+      "api_updated_at": "2026-02-24T17:53:37.58453",
+      "code": "KCS 31 82 10",
+      "derived_sha256": {
+        "catalogue": "71cfd757d4bab4a5b0e59bb7665c2cc512614e3532d96de53ca5ef15add63f56",
+        "keywords": "be5e0f2e1ce4216eadb2aa75c8056efdfffb11f0654755df758f2188da4e9d1e",
+        "references": "df9730a9103da5bb9c16a2f093e4e1a3c5c54964c9e396454243c213e7974b55"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5969",
+      "latest_markdown_sha256": "a16bb9e5c3ef9b36537ea1fc7f301cbe9276ab4eac0b5d3740889eb22d3ac1d2",
+      "markdown_sha256": "a16bb9e5c3ef9b36537ea1fc7f301cbe9276ab4eac0b5d3740889eb22d3ac1d2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "제연설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 81,
+      "source_id": 5969,
+      "source_sha256": "a5c47b8fcb6fbf10b02bd6d5a76549d507fec5fb1f3ad59b2e8b67a624f41f2d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2082%2010:2026-02-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 40",
+  "latest_key": "2026-02-23-5961",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9ca13a9cb3f99b61edb2a91772d403e3a1c5db4ca82fcd753e06ed9dd85b55d7",
+      "api_updated_at": "2026-02-24T17:47:28.099034",
+      "code": "KCS 31 80 40",
+      "derived_sha256": {
+        "catalogue": "2901fbedbb3ff8726bd2ec181c4dd4b98a791194af5c9cded0668f6895bedcac",
+        "keywords": "245540ee28e1dcda4bf99fb5edd4cd6b7f66bad8f4e5a12a2b1a8979f91ae810",
+        "references": "9ae61c39dd0e00d82a3b59d4c535ac72667b166d36275163439bf152e06e486b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5961",
+      "latest_markdown_sha256": "15357d055e716d5975d3fe6e64e7a45d7c6385fc5a3701721ef2882cba69b4eb",
+      "markdown_sha256": "15357d055e716d5975d3fe6e64e7a45d7c6385fc5a3701721ef2882cba69b4eb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연결송수관 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 30,
+      "source_id": 5961,
+      "source_sha256": "4528029ae76eabbfd03a1b41d7c1d9e4fc15693dae3b548b411b889b8bb23bbc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2040:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

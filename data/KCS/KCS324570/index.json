@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 45 70",
+  "latest_key": "2024-08-22-5416",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b249cb7fdf13b6647662a465fca58747c4bdc1a3a403d463f20c670fd2154dfc",
+      "api_updated_at": "2024-08-28T14:20:00",
+      "code": "KCS 32 45 70",
+      "derived_sha256": {
+        "catalogue": "df25d02baf37974aaceed514f41ae9b37c375a3f5ab67008f9faadb8c48d6f00",
+        "keywords": "0aaf19cede8e68b6e70a098f4c0c974e185e4e80a09030a6e6c1b1825caec65a",
+        "references": "aceff498022adeb54769eb5fae36ba8c438e57be377cab963f9ea364d17bb2c8"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5416",
+      "latest_markdown_sha256": "2c9a7d43b37b8c5a368137abce79578fff0691db49b56f061c838e493d1a4092",
+      "markdown_sha256": "2c9a7d43b37b8c5a368137abce79578fff0691db49b56f061c838e493d1a4092",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "구조물전기설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 113,
+      "source_id": 5416,
+      "source_sha256": "f63dfad00228e62f00b8af1ff5cf8210f721772b46baa427637b57a0bd0cfa89",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2045%2070:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

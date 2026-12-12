@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 25 30",
+  "latest_key": "2024-08-22-5401",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "021aa9a95df9a7d34777dfd5f31a5f94f0094489a6b7acd35a888e9632342750",
+      "api_updated_at": "2024-08-28T14:12:00",
+      "code": "KCS 32 25 30",
+      "derived_sha256": {
+        "catalogue": "bbebc6f9fab17b4dab36ce5e2561197e4d6627a19ea5953214bbafa72e999070",
+        "keywords": "9d0e044600c221bb6f8e866f19aed395c1d632897d6afea723195fad12622905",
+        "references": "8dd580dde12ca1f5ebf5fd0e5f02d98740d5d24d7976b598db3cb552786c6594"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5401",
+      "latest_markdown_sha256": "4934bc5be099c119f3acfb9c41a94cb4568442f0da68660ab4a0133202d4073e",
+      "markdown_sha256": "4934bc5be099c119f3acfb9c41a94cb4568442f0da68660ab4a0133202d4073e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "반송설비공사 (전기분야)",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 256,
+      "source_id": 5401,
+      "source_sha256": "0db4a44006fd0ffd8ec9c91863ba93da2357fcbbb077caebc1fb5a96a7693655",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2025%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

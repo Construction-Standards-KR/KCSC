@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 55",
+  "latest_key": "2026-02-23-5964",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc0b48f7efdacde170df81a22f7d13ba90b613b6bde40ec511df392b34ed17db",
+      "api_updated_at": "2026-02-24T17:49:13.557342",
+      "code": "KCS 31 80 55",
+      "derived_sha256": {
+        "catalogue": "38486dd52b7eecbbd237c26d46420bfa3baba186e93c4677338be0584cc72759",
+        "keywords": "5c30deda1aa33e5f7df161104e18afcf8aeddc9cdf243b156d2508cb176e35ea",
+        "references": "0dd2decdc1ad27ec31e49927b9d27a5094bcca295d8dfcb836d0daf358efad6b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5964",
+      "latest_markdown_sha256": "ccaebc6477b652c376ae88bf24fc7dfb59b9429b70cc7ee855d68150c7a22434",
+      "markdown_sha256": "ccaebc6477b652c376ae88bf24fc7dfb59b9429b70cc7ee855d68150c7a22434",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "이산화탄소 소화설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 44,
+      "source_id": 5964,
+      "source_sha256": "2dd59560be76c334e4264458bdfe5e9aeda944ee3d11af532a422beef064891c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2055:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

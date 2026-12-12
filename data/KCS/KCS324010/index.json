@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 40 10",
+  "latest_key": "2024-08-22-5409",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "200e20fa40a82601dda20c1432fe26978ff049265f607981b608079e2b2e6229",
+      "api_updated_at": "2024-08-28T14:17:00",
+      "code": "KCS 32 40 10",
+      "derived_sha256": {
+        "catalogue": "8566cc41b8520c412086763ebdfec8346de60591c885f6905cc22d67ea17f173",
+        "keywords": "48cbb6f3c35f87adb772141328219a02e4a8de3196ac30411ae11d114ab26636",
+        "references": "0b24a9ad0914538e032642f23f59f5ca5b32f27a0522f4165c0aba4851a0ffe9"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5409",
+      "latest_markdown_sha256": "f0565cbed4bcf3512aeaf73e135d5fa61e640588d39a8d3c5b6a627e8a07762f",
+      "markdown_sha256": "f0565cbed4bcf3512aeaf73e135d5fa61e640588d39a8d3c5b6a627e8a07762f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "피뢰설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 96,
+      "source_id": 5409,
+      "source_sha256": "af0eb36d2936a9cb6ddde6755f2e527e76531b0c61523d286538d38ba763061d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2040%2010:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

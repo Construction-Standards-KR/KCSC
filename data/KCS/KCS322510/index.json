@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 25 10",
+  "latest_key": "2024-08-22-5399",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "390e204e67f41f7443c525f2ab3c2a7b1432d851b03af655244dabee8d467d2d",
+      "api_updated_at": "2024-08-28T14:11:00",
+      "code": "KCS 32 25 10",
+      "derived_sha256": {
+        "catalogue": "f19559d49e2427da4c47719bec79c399246109dda454ec50ac5146a46020f0b1",
+        "keywords": "303ce0434cb6b81461674925025d38dd687fb06afcba58c6fe3ce8570b1e99fe",
+        "references": "a4ded227c0d9c2b0a8a2e96886ae6cdc3d596c1c2757c6acb345e849e4882be9"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5399",
+      "latest_markdown_sha256": "f8559e9fc461750f1f9e744601efa31e35601930e201b99d33b0c2af45fa623d",
+      "markdown_sha256": "f8559e9fc461750f1f9e744601efa31e35601930e201b99d33b0c2af45fa623d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "간선 및 배선설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 268,
+      "source_id": 5399,
+      "source_sha256": "3b2bd5504060a45299d8371c5e16a3054b0e061925a83de2a710bd12efa1409d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2025%2010:2024-08-22",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

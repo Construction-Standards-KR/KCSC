@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 25 25",
+  "latest_key": "2026-02-23-5859",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d1e2a5d8a1f990e2938bf688e131d871c5ccd01d3bbd16aa7cdb27f52b278713",
+      "api_updated_at": "2026-02-24T09:39:30.189811",
+      "code": "KCS 33 25 25",
+      "derived_sha256": {
+        "catalogue": "a54cfebb07d66b3325d805149b96944517dc2907a0a633316c92d2db620e38dd",
+        "keywords": "eceff7c91247d99573b32d94918988b5cee571a75ca90288dc67053d8944075e",
+        "references": "8bc9fabf5d7177b0075510005ed7f77545886a4b43f584162e7190b0ca1e2bad"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5859",
+      "latest_markdown_sha256": "9eb445381441ff4f68ff47edf40886ee246b3bd16a721be434aa8bb75a0afaa3",
+      "markdown_sha256": "9eb445381441ff4f68ff47edf40886ee246b3bd16a721be434aa8bb75a0afaa3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생물반응조 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 276,
+      "source_id": 5859,
+      "source_sha256": "c859464fe9ae31d81614acbabbf6a623ff47de986b6ed2cd6204f68d7d2b5f20",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2025%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

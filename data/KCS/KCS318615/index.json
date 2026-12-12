@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 86 15",
+  "latest_key": "2026-02-23-5975",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bb3c17c5a00a0f299668771f177e6bd05b98759b581336113f372e6491099f76",
+      "api_updated_at": "2026-02-24T17:58:22.255844",
+      "code": "KCS 31 86 15",
+      "derived_sha256": {
+        "catalogue": "12f3f37fd5d8a0ae77df8dade79ceb41d6ca80ed098e3a3cb755c63c16d089b1",
+        "keywords": "7a86fdb3d419b3ec2ff5f2032cefeb1fdf2c2fed236fc3200c9bba3692d20eff",
+        "references": "22a590d81278a24eb0cc862be43ba3b97d676e75c65c0b75773fd6322faa509f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5975",
+      "latest_markdown_sha256": "1d59a2e48c95966a1ca76462de2264a9e0868979d81d1e789bd3cae47649c089",
+      "markdown_sha256": "1d59a2e48c95966a1ca76462de2264a9e0868979d81d1e789bd3cae47649c089",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지하탱크저장소 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 54,
+      "source_id": 5975,
+      "source_sha256": "72176939c149c7c9cd0b3058e41c3bcc640f81afed759b16dbf68e8c8feb54ec",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2086%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

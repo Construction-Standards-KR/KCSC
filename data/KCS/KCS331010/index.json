@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 10 10",
+  "latest_key": "2026-02-23-5843",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e43f9f02dec25dccf1dcdce3c67eed04cfbbd60e3fb590f165294408c32ca8d9",
+      "api_updated_at": "2026-02-24T08:56:22.912054",
+      "code": "KCS 33 10 10",
+      "derived_sha256": {
+        "catalogue": "5a73ec0ed8eec4767d7ba7cf137b33b75f40e56ad8c272af2699e64b20ccfdef",
+        "keywords": "12a4f03be26601da8abc15e6cc1c71474a3cd090820c5aef11097cf57672ae65",
+        "references": "281f2cb7a3a78924c17be0c4289ca272a176499aeaedaccd9ba5634830a53eef"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5843",
+      "latest_markdown_sha256": "6b6dad7ffb13fa5240812446f5a9bcba705999c639197aeaf3a482a54b2cc630",
+      "markdown_sha256": "6b6dad7ffb13fa5240812446f5a9bcba705999c639197aeaf3a482a54b2cc630",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "산업환경설비 공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 1052,
+      "source_id": 5843,
+      "source_sha256": "47b2152f04e873715d4d75f360b09c36dc9d459281b0c002824de0f2fb9c2b90",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2010%2010:2026-02-23",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

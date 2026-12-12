@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 25 30",
+  "latest_key": "2026-02-23-5860",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9307e603f02b266a113c0960fd84145fd283b8508e41627216a9981b3e915207",
+      "api_updated_at": "2026-02-24T09:57:00.663379",
+      "code": "KCS 33 25 30",
+      "derived_sha256": {
+        "catalogue": "120815fa93a914177e55175a1b19042bb0515640db20d3e0b6bebbc2938489de",
+        "keywords": "08cd228dcabbc8c06c7c808fadcc7d01db3652e54208fd48245cbc84352e8b50",
+        "references": "72ead136aac3b590bdb2b73acb9196010b0ef6ad97e16ffad200975fcf130f2b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5860",
+      "latest_markdown_sha256": "13b2167bdb02dbba17201d2dd126ea60f4fb26c95bbef86e961b62dc5d5f235b",
+      "markdown_sha256": "13b2167bdb02dbba17201d2dd126ea60f4fb26c95bbef86e961b62dc5d5f235b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "약품주입 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 171,
+      "source_id": 5860,
+      "source_sha256": "c81e0f8b87f469fc62104a2058eb73ebea5a57eeb03dffecb38de346394b4aa0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2025%2030:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

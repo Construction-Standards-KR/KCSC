@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 25 35",
+  "latest_key": "2026-02-23-5861",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "abcb950ec39fb1bcb5758a4a5063aaaf5bc1dca49aba04b717cd268da882ce4a",
+      "api_updated_at": "2026-02-24T09:58:12.854031",
+      "code": "KCS 33 25 35",
+      "derived_sha256": {
+        "catalogue": "b5dfa18cdfc3c8887425fc5cdf80741381d7e86934d011ea6fbe7b1e0a14add2",
+        "keywords": "96b9bce07ba22b11203f6e58777c27a6ccccc41b13ddc82779779b6403a966f9",
+        "references": "615643cf0016d9244adcdfae9ada6f7ac078725336c65e94e0ad3f9e0f61d030"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5861",
+      "latest_markdown_sha256": "b3fba8c9bc96ea5f4a4a3ff5fd38a91a5f260e664ce57b672b390123280273b4",
+      "markdown_sha256": "b3fba8c9bc96ea5f4a4a3ff5fd38a91a5f260e664ce57b672b390123280273b4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "슬러지처리 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 359,
+      "source_id": 5861,
+      "source_sha256": "9a7453146133e759d48f56572bd8132379a6aea3016016e9dc108eeecfaa1ac5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2025%2035:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

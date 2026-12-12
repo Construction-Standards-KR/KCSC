@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 25 15",
+  "latest_key": "2026-02-23-5857",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "73052b05d26dfc85f9c4ef31a73730628fee374ea1533667021b6cd5cf0f7b4a",
+      "api_updated_at": "2026-02-24T09:36:37.665472",
+      "code": "KCS 33 25 15",
+      "derived_sha256": {
+        "catalogue": "1195e1131987666133d840e544c91bf7891e3af2ddb0b474582b55f5fee94941",
+        "keywords": "5ae4bbf390cf8bf5f309c4185c0919a29dc4009ecc866c9e58814f56c5a58373",
+        "references": "6e1f5ab0050067bc61023621570f41adacd3490a036db46d4d908a2903182f4c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5857",
+      "latest_markdown_sha256": "01f9deafee856cad300d9c0ed60373a8b2f64f69936d6c72c1b208226cf4f217",
+      "markdown_sha256": "01f9deafee856cad300d9c0ed60373a8b2f64f69936d6c72c1b208226cf4f217",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "침사지 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 409,
+      "source_id": 5857,
+      "source_sha256": "d119e171cd1a706e72217c858fd55009ea157b928ea4e1764a43d32eea5b50e5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2025%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

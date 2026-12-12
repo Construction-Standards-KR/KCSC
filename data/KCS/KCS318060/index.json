@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 60",
+  "latest_key": "2026-02-23-5965",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1dc916d5748905962140b53a76a15b13d011ee4470ddcea3ea38f9e3c2b0da77",
+      "api_updated_at": "2026-02-24T17:50:03.00715",
+      "code": "KCS 31 80 60",
+      "derived_sha256": {
+        "catalogue": "ed4680e4f839e5a05807d9bf11f289f59bc53a8e444c8c99b305727e8f83ae3a",
+        "keywords": "0af9e3466a6a0f660cdf850759ecdfb573e8de17cee33408a4a1c88de615fa1f",
+        "references": "a4a413ae16f886e7c100607d665d73f266b92e8d0b3c72967dfc1a96f0226c95"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5965",
+      "latest_markdown_sha256": "4b428483bef422e501f0111d5ccbd661846b97c3ed359a0e5779515a0629627c",
+      "markdown_sha256": "4b428483bef422e501f0111d5ccbd661846b97c3ed359a0e5779515a0629627c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "할로겐화합물 소화설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 24,
+      "source_id": 5965,
+      "source_sha256": "6191627dd35b0602d8ec3503a7971cda9bec2d861e3f165738371c7c1fa70ee0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2060:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

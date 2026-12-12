@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 84 15",
+  "latest_key": "2026-02-23-5972",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7f1441a8ca9052357078f2531eda2ea6ea42a1a6359749c939f2249711387cb0",
+      "api_updated_at": "2026-02-24T17:55:46.150688",
+      "code": "KCS 31 84 15",
+      "derived_sha256": {
+        "catalogue": "a9d638e3959d6d70da2ce042d1978f3eae8fd6dabdd0b6085eb43df8c503289c",
+        "keywords": "7852a0e4992f9962497041a6f67868838f77fb9a9e077f9f12a80d5899abdc3b",
+        "references": "f1b17865308454f94d5752e15c144fb3d9e04dfd680f08ea8fbbf3a4833aca86"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5972",
+      "latest_markdown_sha256": "1d052276bd1e901285b832022e6f16ef544f8f93f89c85a56625055edf8db078",
+      "markdown_sha256": "1d052276bd1e901285b832022e6f16ef544f8f93f89c85a56625055edf8db078",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "인명구조기구 설치공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 10,
+      "source_id": 5972,
+      "source_sha256": "9f567a01e87f0c7c3ff601949fc3e70dcf0087047149c046f01deccfc8f67d9b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2084%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

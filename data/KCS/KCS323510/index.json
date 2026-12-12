@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 35 10",
+  "latest_key": "2024-08-22-5405",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "da9ce9fd9d518385f2687b98529f91c350d4c6b6169f614dd9359911dfe3c9b1",
+      "api_updated_at": "2024-08-28T14:15:00",
+      "code": "KCS 32 35 10",
+      "derived_sha256": {
+        "catalogue": "166926b4d4af50291f308b3afaae8e9bf63e4589edd6c624a76db331abb619f3",
+        "keywords": "5565a4e69d871955858469709e87b79036fbb4e26d3bd94ebc03ddb02d66c84c",
+        "references": "7e7b203b1dd70dcbf9c3d2d8e8965da33fcd540bf745702e86dbdca7e9a0d0e4"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5405",
+      "latest_markdown_sha256": "f7e251a7dd2151c577225aba00435c26e27173abd714ac8341bcbb0c20482e00",
+      "markdown_sha256": "f7e251a7dd2151c577225aba00435c26e27173abd714ac8341bcbb0c20482e00",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "감시제어설비공사 (전기 분야)",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 146,
+      "source_id": 5405,
+      "source_sha256": "5ff5cf945b1eaf123296e5d945b59a47e174cb75dbd078718a787c3f4ac3c39d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2035%2010:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

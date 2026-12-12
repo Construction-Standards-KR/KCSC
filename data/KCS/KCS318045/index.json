@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 45",
+  "latest_key": "2026-02-23-5962",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "24e3ded8854a90d9c553de38ea1ef43b208b16a69286f8ca9b4a72aacc3a1c90",
+      "api_updated_at": "2026-02-24T17:48:10.574246",
+      "code": "KCS 31 80 45",
+      "derived_sha256": {
+        "catalogue": "f850463cdc60133fd9ad2c34a878351905b93f2c018145d22e44f397b3efbad6",
+        "keywords": "b31ca126b67bcec09bba8b12bd775bc5b375dba3840e1d9a84e5ec89baed76ec",
+        "references": "fbff7000911405d906db5976ffb8f4a9eaa2f723de732c107895a39833f1b986"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5962",
+      "latest_markdown_sha256": "cd75ffe63154b30155389c33e1e12a7da67c6fa14ceb004b66ffdd654fdfdd54",
+      "markdown_sha256": "cd75ffe63154b30155389c33e1e12a7da67c6fa14ceb004b66ffdd654fdfdd54",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연결살수 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 23,
+      "source_id": 5962,
+      "source_sha256": "eb34d4264868d7292fe5ba8a4e969d73b475e28926581fccc9968061b1a1365b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2045:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

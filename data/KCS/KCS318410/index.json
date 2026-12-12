@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 84 10",
+  "latest_key": "2026-02-23-5971",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3eecf4ecee0f507ed306c4593e2dc4966a89a783fd08a560b31e17bbe8bb1691",
+      "api_updated_at": "2026-02-24T17:55:07.466287",
+      "code": "KCS 31 84 10",
+      "derived_sha256": {
+        "catalogue": "4777c3198f452dcbf1a8562fb799fc63f074ec70b1ab9e712bdaa5bd24845bfe",
+        "keywords": "1ce47ca3fba4561710ed584ea45d7f60628d5bb963c1c6c61daf418487ec9a71",
+        "references": "1ca1d8243b8aa58f07c3ebfd348bdcd8e7422a11794aaf07348477ba08cdb752"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5971",
+      "latest_markdown_sha256": "a54728e3e2997342adadd5b2a93977eb5c126c055e38db643658b16f39059e09",
+      "markdown_sha256": "a54728e3e2997342adadd5b2a93977eb5c126c055e38db643658b16f39059e09",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "피난기구 설치공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 14,
+      "source_id": 5971,
+      "source_sha256": "0e8ae94007278a0d171fa2f68801013d69a7cc5ce996b6f3945c7e1ed4a2081e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2084%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

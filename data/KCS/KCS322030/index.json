@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 20 30",
+  "latest_key": "2024-08-22-5398",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "41f9f37e4ce6fe1201d935272e0e278b73d371fcccc6edc7f4eefc383f6eb8ed",
+      "api_updated_at": "2024-08-28T14:11:00",
+      "code": "KCS 32 20 30",
+      "derived_sha256": {
+        "catalogue": "77159ea3fae0e670e6e85060f8b797f672fce911047e7079d173bab6e269da96",
+        "keywords": "ed1650df314ed9077b9b5dbbad9a5941520b4121c49de2ec66703ecd5aedfd00",
+        "references": "46cac67ec5c19b4c15bcbf632ac1e9e2f56c2ebb7fbfff7513cee6b7577b39c1"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5398",
+      "latest_markdown_sha256": "4e4d2130241814643bada30df0aeb2a75f8e006d983c4ea3bc1cb3be3ecb1ba6",
+      "markdown_sha256": "4e4d2130241814643bada30df0aeb2a75f8e006d983c4ea3bc1cb3be3ecb1ba6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "신전원설비 공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 218,
+      "source_id": 5398,
+      "source_sha256": "b47081b2e4d5e53b00d0ce0b69dd305f017aadab1c58ee23528701b18e40e0b3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2020%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

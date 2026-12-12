@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 20 45",
+  "latest_key": "2026-02-23-5852",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3b80e0c1df5ca1e99e2825e6024d98ffeb27aa8e6fff3befb8e75889e3c72ca6",
+      "api_updated_at": "2026-02-24T09:22:39.207716",
+      "code": "KCS 33 20 45",
+      "derived_sha256": {
+        "catalogue": "33be6db22f0dab0130b459cf8fcea5168eba0d6357e0c9b669c5a167ad1f0ee1",
+        "keywords": "23147ff84339fe884e651e5bd3fa4aefaffa967c27bb099fe64c579f6c42e883",
+        "references": "495757c236d965bd699e550272e74779bcafe7e39704191dc835df22bf54051d"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5852",
+      "latest_markdown_sha256": "27524c7036dfc0942cc074cc289fd128883984d20038e892a64ad15ec0c91404",
+      "markdown_sha256": "27524c7036dfc0942cc074cc289fd128883984d20038e892a64ad15ec0c91404",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소각재 반출 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 130,
+      "source_id": 5852,
+      "source_sha256": "604908bbed0b60687987a99355e25673789f73fcc21b92462c3928be55e48138",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2045:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

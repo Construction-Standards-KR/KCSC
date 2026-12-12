@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 20 20",
+  "latest_key": "2026-02-23-5847",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2a0b3dc9cdbae4d36687a5a3b2e4de8e1c3acdce86d481518913afc71c646e7a",
+      "api_updated_at": "2026-02-24T09:09:28.302876",
+      "code": "KCS 33 20 20",
+      "derived_sha256": {
+        "catalogue": "c5ffa98fe76084150b8d5c6f171306b3f4ac387b72afb119f456aa748445933c",
+        "keywords": "6dfe21948ceb2084dfa8921b2c9603a4fd47c9bed6938cf25ac03be71429cb74",
+        "references": "ea26692538f2f6102e740b339fcee43f2309e0a31416a1092f801e0d709457cc"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5847",
+      "latest_markdown_sha256": "df619e98d9e7f65cfb9ba4932f003f04068ad4a22a0e2175fd12ec1139d6def7",
+      "markdown_sha256": "df619e98d9e7f65cfb9ba4932f003f04068ad4a22a0e2175fd12ec1139d6def7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연소가스 냉각 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 233,
+      "source_id": 5847,
+      "source_sha256": "98dd27d8e0da2126e3be869b9b5f93d28510d8c10509fa03d34835d296e13e71",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

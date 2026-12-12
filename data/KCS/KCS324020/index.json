@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 40 20",
+  "latest_key": "2024-08-22-5410",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "27a7fdc483b7ce70ab90554564a5f9edb675ad6018104fe997ae8abeaff43194",
+      "api_updated_at": "2024-08-28T14:17:00",
+      "code": "KCS 32 40 20",
+      "derived_sha256": {
+        "catalogue": "dcf9d7a73f299a847d736f21eb09dace4863a947715f761c0ab50f5e1c89ba8a",
+        "keywords": "129593ca61b9497093e687e7ff877068038617532a1b1392cae835ef5fa1afa3",
+        "references": "2004cbbd832c1bdb26e5eaae7425977b417da62cd281b41c58b360a68bc003ac"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5410",
+      "latest_markdown_sha256": "7ff7176cae829f7b057b712ff5bc250831e5b4c00b41c1c5980bee43172d48b2",
+      "markdown_sha256": "7ff7176cae829f7b057b712ff5bc250831e5b4c00b41c1c5980bee43172d48b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "접지설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 65,
+      "source_id": 5410,
+      "source_sha256": "6893ea34599d99a7393a4ced09e0d51b87783e8de3546d67ef57ef87f34c8b09",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2040%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

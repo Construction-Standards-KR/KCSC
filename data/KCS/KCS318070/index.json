@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 70",
+  "latest_key": "2026-02-23-5967",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "92271f2aee7f9d2ea6d8f0cba1e62c235108e7703527a8ae1e19aa53f1d43b57",
+      "api_updated_at": "2026-02-24T17:51:49.098092",
+      "code": "KCS 31 80 70",
+      "derived_sha256": {
+        "catalogue": "4561e3309610f38270be2566f9cc9ee2be5c031835947537dfeeb52a49f90d46",
+        "keywords": "c2e1b9d83912ae3a84f464af561e971311cfe7fe333a598dd98e935c8414be36",
+        "references": "238765db49c57f7a10021699ac61fe804bb4a99d08e3036a5076b8260ae83b28"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5967",
+      "latest_markdown_sha256": "4b83b1f93d050818fefc24118d01121fa38f336caec0af7049c34f8bd597803a",
+      "markdown_sha256": "4b83b1f93d050818fefc24118d01121fa38f336caec0af7049c34f8bd597803a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소화기구 설치공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 24,
+      "source_id": 5967,
+      "source_sha256": "afa794a67eff7de095543d8a50d270689dfae4e3817747603dc2df5a4370b137",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2070:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

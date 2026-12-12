@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 35 40",
+  "latest_key": "2024-08-22-5408",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d3708f23a87d6085999cd9809c1e2cf58005da69d38ab4c36c0b1b79be634f8d",
+      "api_updated_at": "2024-08-28T14:16:00",
+      "code": "KCS 32 35 40",
+      "derived_sha256": {
+        "catalogue": "4317ebc6274c3b69fe705678f69a68481ee7a64db4e1b326b79eb49c98985efd",
+        "keywords": "1763abc345e742b23b87c20af9ceeb50332785481e84ca3a42b44e2ae208ba25",
+        "references": "1b36b0ac279ef4a127eb2e7c558751f7215fb49cb752cb66393e27c4a821f940"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5408",
+      "latest_markdown_sha256": "47efc2b1519dc1f78f737874dc00487b8bdce9529b578b40d6e10ea11002bbea",
+      "markdown_sha256": "47efc2b1519dc1f78f737874dc00487b8bdce9529b578b40d6e10ea11002bbea",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "약전설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 121,
+      "source_id": 5408,
+      "source_sha256": "3ef73aadd2f0673320ce566263614ce6181219e862091edecaf48cb11ebf6c50",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2035%2040:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

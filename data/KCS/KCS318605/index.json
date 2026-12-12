@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 86 05",
+  "latest_key": "2026-02-23-5973",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e6a7243920221c6b7e4f4c867a4632d283a22d60e7c1720d5980a39b46456019",
+      "api_updated_at": "2026-02-24T17:57:17.305674",
+      "code": "KCS 31 86 05",
+      "derived_sha256": {
+        "catalogue": "26d65f13a9f7d04d48c8c5cd993a431a03f3c1fa23a5ebd2830333bab5687c5a",
+        "keywords": "25c56733d5356885d8eded2f4d252da093c3dc4d5941b34425c06e63d8010069",
+        "references": "ea5b1b74fe90e99079f651033df91fac628c4adb7539cb2bed9e9cd2f2a5a4c2"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5973",
+      "latest_markdown_sha256": "aaba026bce14eced1b04e29f85ab1931342d6375f9253ca98a7b26c8dc1bbdd4",
+      "markdown_sha256": "aaba026bce14eced1b04e29f85ab1931342d6375f9253ca98a7b26c8dc1bbdd4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥외탱크저장소 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 69,
+      "source_id": 5973,
+      "source_sha256": "1b5eb3c45ce808650ef9395aafe6e056e74664b7e802be6a29abcfbd1efce4e3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2086%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

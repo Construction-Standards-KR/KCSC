@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 40 30",
+  "latest_key": "2024-08-22-5411",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "64f295aa320d8df79a3fe098c7b8f2804e1205c3757c77006379cf05da4f4947",
+      "api_updated_at": "2024-08-28T14:17:00",
+      "code": "KCS 32 40 30",
+      "derived_sha256": {
+        "catalogue": "7a5d0d0452013443ea32f9a69c68da643f5db5f5709d70999255163fae6fcdad",
+        "keywords": "8d5283961fac0ad14e59f1cad5ed68bc7b3ef122f240d012b0ae56c2b60c0fec",
+        "references": "dc42cbac3030e4bf393d5e4dc830b06874b30ff595c74c37c410bd30ef531019"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5411",
+      "latest_markdown_sha256": "aba7ffe83d192affbe1adc159958944cc958647cbc78b6ab3be79130e93edc53",
+      "markdown_sha256": "aba7ffe83d192affbe1adc159958944cc958647cbc78b6ab3be79130e93edc53",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소방전기설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 149,
+      "source_id": 5411,
+      "source_sha256": "002fb139c0c9fedc220b33b99374313ca37210fdd9ca51283260de97d737b219",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2040%2030:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

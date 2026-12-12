@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 20 05",
+  "latest_key": "2026-02-23-5844",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "10b2bb72ba79a58b4d1ca7d84dd412dd5939c9bfe0290a67c1dc6af273d14176",
+      "api_updated_at": "2026-02-24T08:59:07.476246",
+      "code": "KCS 33 20 05",
+      "derived_sha256": {
+        "catalogue": "aecfac9fc5e9bb644d4fd3db3f1f9b6cb52b0c2b82bdbff9775d735d070f10d6",
+        "keywords": "c858cc5d7746947e188cdad4ba1d8bc8dc97a19e6120a8215469e0d1b5c6e039",
+        "references": "0d4d9c5158ad4264f6a4284ef533df8fffe2f5663fb74cf885efd98db9fb69ad"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5844",
+      "latest_markdown_sha256": "fc2709dc6c7a3e3356ffbe9072bb03824d412eb502d91da5ca523d760d4e590e",
+      "markdown_sha256": "fc2709dc6c7a3e3356ffbe9072bb03824d412eb502d91da5ca523d760d4e590e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생활폐기물 소각시설공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 118,
+      "source_id": 5844,
+      "source_sha256": "dd2666231f7a43808fe467e62c1d1aa366726aace35d012b6ca0214541d3c22c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

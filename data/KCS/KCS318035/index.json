@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 35",
+  "latest_key": "2026-02-23-5960",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ea10bebbf3420917f3709f9770a6aca22bb4ae73fa55d9eaee79e3a92a28a366",
+      "api_updated_at": "2026-02-24T17:46:56.226132",
+      "code": "KCS 31 80 35",
+      "derived_sha256": {
+        "catalogue": "3db7b40c42f53f98e7a53d76ccced25db6b5b3d63601e7b284c14284a709256f",
+        "keywords": "fd234e458f24c57a276f7f9adfd3b24ef3fd0da9a3629b7c477861a505c93716",
+        "references": "d60b9b5f1748699c4ff586e0f410778b5c9573a26fbe3423dce314f421b4b208"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5960",
+      "latest_markdown_sha256": "4bb108ab6f2efe2ab15043d33e21bd9e84a2d8dd3aed3c1725ec37bdad889ce5",
+      "markdown_sha256": "4bb108ab6f2efe2ab15043d33e21bd9e84a2d8dd3aed3c1725ec37bdad889ce5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소화용수 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 13,
+      "source_id": 5960,
+      "source_sha256": "ae9e422881323a774c923cefc2837a8d9f3afc3ffa439ee8a89c04dc59be4f3d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2035:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

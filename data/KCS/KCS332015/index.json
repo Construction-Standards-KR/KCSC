@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 20 15",
+  "latest_key": "2026-02-23-5846",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f0ef053d8e2ae97b1381d9a2493e3d12de27a529fa9fad9d2b298499971842f0",
+      "api_updated_at": "2026-02-24T09:07:14.153122",
+      "code": "KCS 33 20 15",
+      "derived_sha256": {
+        "catalogue": "7fba361191c023f46e8e03bfddba1aea6477146542076280bd7ac293566ebff4",
+        "keywords": "2c207bd08a0d6f3324945799535859b848928d9c876461815d4778b6122424f1",
+        "references": "a9a81d20d66db01f5e2b304f0e4588d952e0124c718d9fc730e7b18aad681281"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5846",
+      "latest_markdown_sha256": "a2c149208cba7c102f334ca6ca7fabc3acec95c2a73ef0e23771cfef58415ae8",
+      "markdown_sha256": "a2c149208cba7c102f334ca6ca7fabc3acec95c2a73ef0e23771cfef58415ae8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소각로 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 148,
+      "source_id": 5846,
+      "source_sha256": "ca2c9bb16935be5c2d0cb2b48fcab28c729d15a8625d37e119fb887c7ef13533",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

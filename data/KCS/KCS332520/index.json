@@ -1,0 +1,31 @@
+{
+  "code": "KCS 33 25 20",
+  "latest_key": "2026-02-23-5858",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dd715ad60b85bab5e2f8a78f9d390d12f98388c374655ad77cf97a3b8fa60d56",
+      "api_updated_at": "2026-02-24T09:37:47.144308",
+      "code": "KCS 33 25 20",
+      "derived_sha256": {
+        "catalogue": "c66d65ec14fc7055478547fe3de3a8143dc48bae0e4546cf46dcd2251e6bcbbb",
+        "keywords": "c24d233e9241b2041fffbeec8e3a92e06b66360c30ab59d7f76ce99cb512a884",
+        "references": "279e1f242a548f47c5b1c3bd6b697376be850cdcb503613062893703f6b70965"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5858",
+      "latest_markdown_sha256": "2d7275863f516d12883206baaefd5427ce6079d7fc2e962f68b737c20a454a60",
+      "markdown_sha256": "2d7275863f516d12883206baaefd5427ce6079d7fc2e962f68b737c20a454a60",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "여과지 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 201,
+      "source_id": 5858,
+      "source_sha256": "8824ccd758b553510146697b77e92fd46a1b664f62fcef19ad1df377be3c23fb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2025%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

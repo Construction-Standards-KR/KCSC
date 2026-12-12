@@ -1,0 +1,101 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS324570",
+    "key": "2024-08-22-5416",
+    "revision_date": "2024-08-22",
+    "source_id": 5416
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "241.16",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS324570_020103_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "16"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.16",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS324570_030102_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "16"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.16",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS324570_030103_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "16"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "241.16",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS324570_030103_03_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "241",
+          "16"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

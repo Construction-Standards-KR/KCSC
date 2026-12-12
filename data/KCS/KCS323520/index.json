@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 35 20",
+  "latest_key": "2024-08-22-5406",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "57028acbaae793aa590962e1c9cf0934b8cd3cb5ecb8b1cca086497b31809410",
+      "api_updated_at": "2024-08-28T14:15:00",
+      "code": "KCS 32 35 20",
+      "derived_sha256": {
+        "catalogue": "74dde2bd94bde9805df1843d3bf9f4d3b6ef24e733692515c6e9a09d91be21f5",
+        "keywords": "90739bb2bc3c9ccc0786a3f2bb61e3128ad7a4c7807fa69fca1a2e66c24fb7e7",
+        "references": "f56eb6fe5881719bcc2387df03f6f3b73e099930b5589c76a1825abb11cc57e2"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5406",
+      "latest_markdown_sha256": "f0229fcfc251e98a77b02367251ee5fb193477545759b17f3aa6c44fc86513b5",
+      "markdown_sha256": "f0229fcfc251e98a77b02367251ee5fb193477545759b17f3aa6c44fc86513b5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기통신설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 208,
+      "source_id": 5406,
+      "source_sha256": "6bcbf83e0e08715a49790c4bd4f1aa63423f0ca6102b49593baab4373e4ed5ef",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2035%2020:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

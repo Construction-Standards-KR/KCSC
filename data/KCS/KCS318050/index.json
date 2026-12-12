@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 50",
+  "latest_key": "2026-02-23-5963",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3f58450cc605fd5f4472497a12c226de7e31f9bf1675f216a018ca0d97641e4a",
+      "api_updated_at": "2026-02-24T17:48:43.886713",
+      "code": "KCS 31 80 50",
+      "derived_sha256": {
+        "catalogue": "74c89e4c0b568c9e884e5ba2a96cd2ef03e88f53a350fec6ef098320e897ee2d",
+        "keywords": "286ba6b512ae1772a3e65981d7efcbc220087404404136594097427ce2eb0d9e",
+        "references": "9e1325ce60c7296af541712f14f3ab7d4530fadb38be4d4895aa0bae539829e0"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5963",
+      "latest_markdown_sha256": "0c7d7faf444986a35836d70261e90f62206794724013e0f6d48e405514aa1b21",
+      "markdown_sha256": "0c7d7faf444986a35836d70261e90f62206794724013e0f6d48e405514aa1b21",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연소방지 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 20,
+      "source_id": 5963,
+      "source_sha256": "1fdea9b72b2f471ae0ea87cb2b5fec376bdb4230d72102041413d155419c2512",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2050:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

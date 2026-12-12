@@ -1,0 +1,33 @@
+{
+  "code": "KCS 32 20 10",
+  "latest_key": "2024-08-22-5396",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "23164ad3f428b2dc9fe6b7bf7e4df5ec740d4d8f83902b099c33e72f83a156d3",
+      "api_updated_at": "2024-08-28T14:10:00",
+      "code": "KCS 32 20 10",
+      "derived_sha256": {
+        "catalogue": "efb7e4cb9113562749d9cd5c6d0c997a0cf828df5fdc3dbd37edb95784a27e48",
+        "keywords": "7079181d421a7916868615a8ecb36504ba2729132de80339252213960521a4d3",
+        "references": "a3a7ee6d218476ccef7ec06d29e702f93aea742a576470ec999eac55243fa2dd"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5396",
+      "latest_markdown_sha256": "f1c094b90cfcea77a0908382d8118a4d2b744771f80f0931c7aa6740cbcc612f",
+      "markdown_sha256": "4c89ccfa8cbdb42af7fceff26af83794f987cc3cd191a481fa66135ed6f61e38",
+      "media": [
+        "b09a566747fb18b8b441f6f9e6cc047b97b375513a3be7c8c0e8f26097e5ef1b.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "수변전설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 188,
+      "source_id": 5396,
+      "source_sha256": "65bff0647ea0fd48191ffc1ade67dcf7f54625eefa7f3126b3921aee3db6dca4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2020%2010:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

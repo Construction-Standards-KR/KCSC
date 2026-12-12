@@ -1,0 +1,31 @@
+{
+  "code": "KCS 32 40 50",
+  "latest_key": "2024-08-22-5413",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "216c81dcfcca4e7787be0f03cb4a021f937151b857253b16a6e88b43930c8e12",
+      "api_updated_at": "2024-08-28T14:18:00",
+      "code": "KCS 32 40 50",
+      "derived_sha256": {
+        "catalogue": "b996739776b74983801406f7119876c2251fcfb53a7cde9c7664f0b2957005d4",
+        "keywords": "f177bb04321db5966fc58bde55c56377ff142fe36f80c5c1838d1edb01f0821c",
+        "references": "c2dbe6fabae51d3343aed9f45a35d494e5cce819d53dbbd06fb7cf859070064d"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5413",
+      "latest_markdown_sha256": "03f17d58e934160799179f4333013ecd0d18dea760b1aa618829e74096d2a08c",
+      "markdown_sha256": "03f17d58e934160799179f4333013ecd0d18dea760b1aa618829e74096d2a08c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "항공장애표시등 설비공사",
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 65,
+      "source_id": 5413,
+      "source_sha256": "cf5414ab1f6c5221900f8ce658def4bd0be364107e04a580d692809f5851c20c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2032%2040%2050:2024-08-22",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

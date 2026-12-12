@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 82 15",
+  "latest_key": "2026-02-23-5970",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "369ded54cb4cc20b03ee1058557e76734b5006a160f3bfe9bb53e1489a4f4413",
+      "api_updated_at": "2026-02-24T17:54:09.69588",
+      "code": "KCS 31 82 15",
+      "derived_sha256": {
+        "catalogue": "2192cf99d8b2edf10684e33ebd89111f5790225f47f64d12b28f4138e6ce9b43",
+        "keywords": "6f84d3cab221b827b72bee6ebc556383f2faa5c1aa874fbafb08204c3004b2be",
+        "references": "0c0f6e2660c2e89077b768474e4c00469c148234f9cfad70cfedb6cf07ccbe2c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5970",
+      "latest_markdown_sha256": "d3a8720730f57d4a10a9f635b94119237046cc6853c47ad79dad2e75842b503a",
+      "markdown_sha256": "d3a8720730f57d4a10a9f635b94119237046cc6853c47ad79dad2e75842b503a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "특별피난계단 및 비상용 승강기의 승강장 제연설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 90,
+      "source_id": 5970,
+      "source_sha256": "90644ba4461330a6d41900bee5ff77ef5b05fbbb2cf2ba25832a0fe369c155be",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2082%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}
