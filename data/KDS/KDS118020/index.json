@@ -1,0 +1,51 @@
+{
+  "code": "KDS 11 80 20",
+  "latest_key": "2025-12-24-5762",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5d3a24ffa9dac65374f705eb720fdab832fbe57eaf6c84480bd1d473563885b4",
+      "api_updated_at": "2025-12-29T15:21:35.578679",
+      "code": "KDS 11 80 20",
+      "derived_sha256": {
+        "catalogue": "b409f2b7ed5732bc211487ecd040b70b6e381bf36053e1ddff2a27e6a51b913c",
+        "keywords": "4aa7614383af06b7cb13c733427a219aa3355428cb79bd8a922d3bae8489c7ca",
+        "references": "59f1af0e2418eedf7eb2004900e4d8dfb16c148dc8504630ab26881a65a8c094"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5762",
+      "latest_markdown_sha256": "15f1ec608e59aa7c6e263330474fc7acc3d8b0eae45b21f0ca862dfed3cfd9ad",
+      "markdown_sha256": "307aec88728a598afc605861c1aa90ebd0b62fb2cc9d7f3fa082982750d1ff7d",
+      "media": [
+        "1138929f4f492d91388ef2f1e6a0661cda02c2874a875870bbde8dc606af4b4a.gif",
+        "1a69f42f65bc1d7e57b41b2bae86c822c9616a4edc2a8de7ef7ce75a65738d6d.gif",
+        "4774a96ab59edc86f7756adb77e2a95ed8e99854fdd39b99f56f4908856ca634.gif",
+        "54e39189996dd4d4156a7722573830156daf85f140edec5a336c5ec8b524f26e.gif",
+        "55a0628388bfe47e1f805a85493b3c9c3a8cc7cdfa2691773d477ee802dfcfb4.gif",
+        "59388dc9083b0bc5f68553ca655af033eaabd263fbb8868262a991f4951a7c8b.gif",
+        "5adbb7bbb454541e6c07f8284c3af024e088b413dd370ae8ec26c18e349ee529.gif",
+        "6ddf08dc17ec8d2e90c92f54e02597515e1ae1ef175975b25236c1d689c9ab4e.gif",
+        "7278588c78a24070ae12fed1a6756506d09b900ee549ac2adb757c91e4d416fa.gif",
+        "822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif",
+        "86385e23eb99514e17d89cb98558497d23fea7c8ccf78549994d9915266c274a.gif",
+        "87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif",
+        "a12fa84ad1dc08d486f723bfb309c1169b8900dd9a1421729c52751ea5cfe031.gif",
+        "ac0aa69cfaada80c281f2a55d6b1e62526a62360dc94a66d5612a15e6fc57281.gif",
+        "bafcace09bfb75dbacd064f38f1f057ea4a101ff5d92537621669ed3ccee3351.gif",
+        "ed99b918ff80af836a3d77c9d69055da976391bf8a5d58bbf986913461471731.gif",
+        "f8d0396f997021dc87754c5a1d281ab09a227ee5e8796885f3ca8d1f7126018d.gif",
+        "f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif",
+        "fc9c1c11677bbd5f00b81b5d34ad460e79427d917f606b9998abadc010a3a02e.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "기대기옹벽",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 34,
+      "source_id": 5762,
+      "source_sha256": "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3054db5597",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2080%2020:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

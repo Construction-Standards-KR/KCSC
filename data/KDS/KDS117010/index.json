@@ -1,0 +1,33 @@
+{
+  "code": "KDS 11 70 10",
+  "latest_key": "2025-12-24-5755",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ca906961ebe8e7e5311961afcfdb068edd098602d57b2b7d050b394349e5e12e",
+      "api_updated_at": "2025-12-29T15:03:42.788409",
+      "code": "KDS 11 70 10",
+      "derived_sha256": {
+        "catalogue": "bf271a6d9b32b884b148d6439f6fb879e5b4d5d5b0df5ca8c2d8e468740d02c1",
+        "keywords": "4f25226b3d31b490fdaa1aedbcb8c88045aaa4ed2ded79443ab718bbb16fcc39",
+        "references": "4ac1b58993a5947cb0a913e9885368ef88e8ca16424ad06a11c0afd4f5588c6b"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5755",
+      "latest_markdown_sha256": "00db15398321054bd090d83df5d179db4ba9da59c504d38cdf6b01e0e7e5c94b",
+      "markdown_sha256": "79175a89568414afbabb5a23df9825f33ebcb277fb8d75e4a90964fcdf741bb6",
+      "media": [
+        "df8ca94e073f785cfa60ddef68cd2198cc9b156e3e88f8b8ad046407dc539e35.png"
+      ],
+      "media_occurrences": 1,
+      "name": "비탈면 보호공법",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 82,
+      "source_id": 5755,
+      "source_sha256": "44dc3d1be896ab36e900d87eabe6e1f7a16f0f81255b4683914041969acb3cec",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2070%2010:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

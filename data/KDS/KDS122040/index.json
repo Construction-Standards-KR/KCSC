@@ -1,0 +1,33 @@
+{
+  "code": "KDS 12 20 40",
+  "latest_key": "2023-01-02-5079",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d458ec9527aff04b2feb05604e8267445d8e412404a1dff94ca9ab7d0864f180",
+      "api_updated_at": "2023-01-03T15:18:00",
+      "code": "KDS 12 20 40",
+      "derived_sha256": {
+        "catalogue": "1111c085ad5d6c3c400a0af7be01448e073458a3ba4dfe58d72b1732ef3f6c02",
+        "keywords": "043f915483c7a7247c1d2cda8b2ce68b6994ebe60cd98d058fad4f49e07ea6d8",
+        "references": "b6d09c9aadc5137d835982c54bc10ef3b7afa6940365f1603cb7cfbc6ea0b905"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5079",
+      "latest_markdown_sha256": "b81627ad1dd4774b74d705ab38e59376d5e1b4b7854ba9dde38c27ec87dd8bf3",
+      "markdown_sha256": "5fcb2712d1b6aaa65bed45605c19d4b847cec9ede3970e2b28f2c8e3a59267f4",
+      "media": [
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "건축 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 80,
+      "source_id": 5079,
+      "source_sha256": "b5c210338d12a6403f8bc0f02f8ae4dc64e85f7e9ec8c5d9623ae10d383df7b6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2040:2023-01-02",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

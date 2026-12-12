@@ -1,0 +1,33 @@
+{
+  "code": "KDS 11 10 15",
+  "latest_key": "2025-12-24-5746",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "767de3ba3f538bb00982b6242e86cee9a7da62608b402d413e6dc39a892f08c9",
+      "api_updated_at": "2025-12-26T08:38:19.391214",
+      "code": "KDS 11 10 15",
+      "derived_sha256": {
+        "catalogue": "854443f0570fc201e405a991d00aca63173ddaadbfee6b5c3ca9647034533780",
+        "keywords": "2b93b4ae2267e0597534401b9ad9c1872e75abc6c9c2b08d2d721e92cfc9eaa9",
+        "references": "b1cfb3ae2de861d97ffbd0d1221efcdd382491b443a1b03a075a2dc51a298edb"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5746",
+      "latest_markdown_sha256": "d64ea24e39d46e8c5d391868e6f26425ed6e2b30993a9dd10daae21d7c4f0d88",
+      "markdown_sha256": "aa68184bd02fbec5805a3bdba98b963309d6ae50d052eab5c5d2843df618ea40",
+      "media": [
+        "9aa9dcb9f7c4b443ae4966dacdf4e2ad8cee9f2cb5f90cbcdc8b8f7253d36ace.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "지반계측",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 483,
+      "source_id": 5746,
+      "source_sha256": "7a688c2342fc44fa331f124964809fd620058d3335e309672f86004ce24d28c5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2010%2015:2025-12-24",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

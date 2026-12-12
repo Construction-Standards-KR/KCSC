@@ -1,0 +1,41 @@
+{
+  "code": "KDS 12 30 05",
+  "latest_key": "2023-01-02-5080",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1da75dfeab682ed5e83b73f73812ece2e258f4cf419929ad70e321ced8498bbf",
+      "api_updated_at": "2023-01-03T15:18:00",
+      "code": "KDS 12 30 05",
+      "derived_sha256": {
+        "catalogue": "29a71bdab88cfe748e5fdafdd37b913a62fc5d9d76ee424f121a65c57db90401",
+        "keywords": "cedd73751c3a7d305dbc88978be5e14e5ada0bf6e34db1a11b45a42c57582aa1",
+        "references": "3edf272971ecc0c89f99b5ed98a0d77e30ebbf8fb6f2b6ac90bc61687f8afbd3"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5080",
+      "latest_markdown_sha256": "99b92ea63883eb95ab2e29cc969806c52e510bf29c6f1f525c69db9be6b90d4b",
+      "markdown_sha256": "bff43ab2c6d178fc4f9b3d2fa0f8c086c3e53ff409c6ffef28b55345af819caf",
+      "media": [
+        "169b2f8554cf39cfc05b2f467624254186335275e3c3fe6fd1dbe5462146baf5.gif",
+        "51c287e700241c52059338204fdee9b2a1a5dea5e638d5850bfe53fe3b869c07.png",
+        "62ea86883cac2780eec3c974ba1e09e3c00212bc93eebed3da811e1c00dca2c8.png",
+        "68c591c71080dff614e2dbf6b2c0ac32072084d415adaeaa7eb20d61913e8cbf.gif",
+        "8859803c22219829bd6329eafc903f67a1e35fd683d4fedbc2fee6fe6f8b9a5f.gif",
+        "9f362c50c2aaa04bc55285a1f9b60677444f18c406ea82616e8b10b8bcbd537f.png",
+        "b01404e075ee3da59c162c72d8ddaa1897026ce2059a95e54897746b12b4110a.png",
+        "b47fee44c2f0397547e53caf6e631a212c4b4a565c4f2db3b67be107f9be9d43.png",
+        "e78a563661a145ca47f201d9b7b624b7c4b710845f50d167aaaaf7be7a4c83a4.png"
+      ],
+      "media_occurrences": 21,
+      "name": "3차원 디지털 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 556,
+      "source_id": 5080,
+      "source_sha256": "fd60e5a4a99e14bf68a82c50369b3ab2cecbb0f764feb624131bacea579234e4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2030%2005:2023-01-02",
+      "table_count": 28
+    }
+  ],
+  "schema": 1
+}

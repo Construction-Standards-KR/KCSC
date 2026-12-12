@@ -1,0 +1,34 @@
+{
+  "code": "KDS 11 50 30",
+  "latest_key": "2025-12-24-5752",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9362bebfdcfcd87048f4d3d3ba8749c8b1ed690fdb86052343a83ab722eeac3c",
+      "api_updated_at": "2025-12-29T14:58:18.774831",
+      "code": "KDS 11 50 30",
+      "derived_sha256": {
+        "catalogue": "86784bff04fa416c2d819e44d9397f60cdc96fb584136b6be2e1900483d72316",
+        "keywords": "424f991dff79556e2617640b82af40969834c27e61d342fd01871cc53d0df1a0",
+        "references": "a3b18ea1ed7aa1f9b2d4b07a163e550e0b31a57183882a8cd1cf211074f2a97e"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5752",
+      "latest_markdown_sha256": "cee1ad9658be2027a1c1ca3294b669c8d3e9b52d3a8808351817eb0defce447e",
+      "markdown_sha256": "c335c6ce2f896fb1f7b9a975d1151c2ac384fb110c81928c210e2f83a4c09667",
+      "media": [
+        "02be9cb40d831b4bb35707750069291de47014b5cab81e4605bc2ec7ff584700.png",
+        "af29ed95c3dd88b3034863cc84ecc0236c98a2f50fcf7b4e532105aac0ef6b26.png"
+      ],
+      "media_occurrences": 2,
+      "name": "진동기계기초 설계기준",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 27,
+      "source_id": 5752,
+      "source_sha256": "750e379ee5e8db67abe293a240f7c4edff90b1d07f8712cefc5256289d426de1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2050%2030:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,36 @@
+{
+  "code": "KDS 12 20 20",
+  "latest_key": "2023-01-02-5075",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c3a617f64bc17385e71901411a86aa9476becacce98fcd04ec7a2fd45c95a4ee",
+      "api_updated_at": "2023-01-03T15:15:00",
+      "code": "KDS 12 20 20",
+      "derived_sha256": {
+        "catalogue": "f0fa7c8abc8ecbd137af1e193ec02aaec631355b1dd978611cb66e35f24ae3a8",
+        "keywords": "9c1b1b5c738d5e3c4cf25cd779ff78a16c1dc2f0ab975f95334fdaf9d2fdd9b0",
+        "references": "1527ee175dab314e7ea72e7d043b1be9a3414ef6781c18ccbb877aeb7e5d75f2"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5075",
+      "latest_markdown_sha256": "d6ddc2c3a17058cb8b5e065fd39d765164e2a9671d254230b5b53f6bce97afc1",
+      "markdown_sha256": "90fdeef3a411a29cec7d85d00882833369410ef5a0b242f15771c37431974ffc",
+      "media": [
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif",
+        "ac4be54f2b0db7eb08e890b41d449ab90bafd525082dfb716863503bf590ff0e.gif",
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif",
+        "dee569b8f96cc65a9609929259ba44e3e3aa7044628f6ed98d5eecea3911c050.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "상·하수도 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 92,
+      "source_id": 5075,
+      "source_sha256": "2f9a925e53b41cf1678f907bb4bceb55e5c372528d24824dcc1152d40d694bbe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2020:2023-01-02",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

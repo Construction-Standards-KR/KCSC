@@ -1,0 +1,35 @@
+{
+  "code": "KDS 11 70 25",
+  "latest_key": "2025-12-24-5758",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0cbdc1d106fb4bf697a7e606e3b411cd634d77207be53f6cb4760dbccea32bff",
+      "api_updated_at": "2025-12-29T15:13:31.334968",
+      "code": "KDS 11 70 25",
+      "derived_sha256": {
+        "catalogue": "d8ce6df90c741eda033a0788916da31e84d06c1fc14691f1f9e0c492516e31c1",
+        "keywords": "5d7e52d52e610b384d4052be07ed2bad071bf2606d1cb19602086a985f921504",
+        "references": "e85bdba385c750acaa9343945338bf8d1161ec44a54096cd9789a0794dc18423"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5758",
+      "latest_markdown_sha256": "df1b240608bc3e522d5a54865b4c656aeabf27cba3a5cf209b3873e259119e30",
+      "markdown_sha256": "2b3e8a225bb7e5d3b602ab1de572a5f71fe32709c2f46b3f7b5c55be31092063",
+      "media": [
+        "5af2038eb50e30dd847497618fd8d02cdc3dd126784f39756ff5e0bc0c1e6d2b.gif",
+        "826f7015f109b214965647be4545ed44c6d3ff4467601d517e61fe206bf38538.gif",
+        "faa39a849da54a4b8f6b1a107707406147a3eef627c39f51b1f1cf8581fc2f4f.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "비탈면 배수시설",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 115,
+      "source_id": 5758,
+      "source_sha256": "9b13ae44ef2cb502228c6bb06deb5411656e46d86fecf53bd1b26b37312a6c1e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2070%2025:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

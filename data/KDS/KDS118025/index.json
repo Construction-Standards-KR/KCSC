@@ -1,0 +1,31 @@
+{
+  "code": "KDS 11 80 25",
+  "latest_key": "2025-12-24-5763",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b811043e4ab45a57406c1d5e963c9d23a52d12f29adf22bcb23f88ce42f521c8",
+      "api_updated_at": "2025-12-29T15:22:51.344892",
+      "code": "KDS 11 80 25",
+      "derived_sha256": {
+        "catalogue": "2e4a4c0fe1e0bc91152dfbea243f725a30eef2f533fa228aed3f6bc573d7c091",
+        "keywords": "49872f9ae07d5988dd68ec3116533b70fdfda475d19fde9428b0be2567631dd4",
+        "references": "28b229768172438cf303ee4d28d87614452d2058d69447ec3137d42051e7ce78"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5763",
+      "latest_markdown_sha256": "4d190838555360bf3632b846fb530247cc47758950841b24fd2dec199d9bd8dc",
+      "markdown_sha256": "4d190838555360bf3632b846fb530247cc47758950841b24fd2dec199d9bd8dc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "돌(블록)쌓기옹벽",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 53,
+      "source_id": 5763,
+      "source_sha256": "12726dd173387a2dc71843306b6f982bc16aa7285b57fdf96a7e3b2b118204ac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2080%2025:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

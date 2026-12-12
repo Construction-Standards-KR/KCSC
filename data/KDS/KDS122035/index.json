@@ -1,0 +1,36 @@
+{
+  "code": "KDS 12 20 35",
+  "latest_key": "2023-01-02-5078",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "759f308cc8df378a9348a8282feceecd3c796c3e6f26c389226d1de3e1700d34",
+      "api_updated_at": "2023-01-03T15:17:00",
+      "code": "KDS 12 20 35",
+      "derived_sha256": {
+        "catalogue": "5910de56b40e24fd08831b4c833db9dce6429281e49c1754ec515942c461ab39",
+        "keywords": "9efa336141f39478b9536e55adeaa12eb3cfd12603ca0a48ea182ab2272025bf",
+        "references": "874f0e490397c0c24503609a604ecab7e661a5272766443fd66a49f559e087a5"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5078",
+      "latest_markdown_sha256": "d520376b0f9b60ee1e36d5b557e44a6837c9886f7460e283ec9ee507c1ff2018",
+      "markdown_sha256": "5e5648ee876c1597be1a5d9a0ea15964bbde7e4b04b8d36e085e098dcf03d43b",
+      "media": [
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif",
+        "ac4be54f2b0db7eb08e890b41d449ab90bafd525082dfb716863503bf590ff0e.gif",
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif",
+        "dee569b8f96cc65a9609929259ba44e3e3aa7044628f6ed98d5eecea3911c050.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "터널 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 56,
+      "source_id": 5078,
+      "source_sha256": "a503994d6ec7eb7a3455c0a99bb055a05d2c5a8b9e130c0686b57f565cd0235d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2035:2023-01-02",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

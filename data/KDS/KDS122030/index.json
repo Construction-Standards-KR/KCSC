@@ -1,0 +1,36 @@
+{
+  "code": "KDS 12 20 30",
+  "latest_key": "2023-01-02-5077",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5ec212fc1247811d1cb6803fa1c9c68688ac45d3bf24e0b1857f2fa12d971760",
+      "api_updated_at": "2023-01-03T15:16:00",
+      "code": "KDS 12 20 30",
+      "derived_sha256": {
+        "catalogue": "71f7967dcfc898dc1c00ab8435dac82484845992bc258b3c39ec60769ce12813",
+        "keywords": "b591f133cdd39ecda3ed470dcebdbb131b3332ae5948db020497126cd2f41688",
+        "references": "68af50664071b1b66f4f4baafe51e3a6a6b645f2a1747323c623b1bfd6b15e04"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5077",
+      "latest_markdown_sha256": "8f426715e1db4568c1f5136f3e6fd22cd4d3231e7b48a6b14245cd5375b39bf3",
+      "markdown_sha256": "a20ba3f18fbc46be715d4f31dc1e017da8c66e3fe8d4881e2f97034f03770139",
+      "media": [
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif",
+        "ac4be54f2b0db7eb08e890b41d449ab90bafd525082dfb716863503bf590ff0e.gif",
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif",
+        "dee569b8f96cc65a9609929259ba44e3e3aa7044628f6ed98d5eecea3911c050.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "교량 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 61,
+      "source_id": 5077,
+      "source_sha256": "544bae7a9f195b085aedf523322b4f9cf3cf98c29f74c03298da605e3417d4b8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2030:2023-01-02",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

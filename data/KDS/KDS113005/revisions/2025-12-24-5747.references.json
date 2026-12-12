@@ -1,0 +1,168 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 1.6-1"
+      ],
+      "source_code": "KDS113005_0106_03_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS113005",
+        "code": "KDS113005_0106_03_03",
+        "id": "KDS113005_0106_03_03:table:1.6-1",
+        "kind": "table",
+        "number": "1.6-1",
+        "revision": "2025-12-24-5747"
+      }
+    },
+    {
+      "evidence": [
+        "표 2.2-1"
+      ],
+      "source_code": "KDS113005_0202_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS113005",
+        "code": "KDS113005_0202_03",
+        "id": "KDS113005_0202_03:table:2.2-1",
+        "kind": "table",
+        "number": "2.2-1",
+        "revision": "2025-12-24-5747"
+      }
+    },
+    {
+      "evidence": [
+        "3.2.3(10)"
+      ],
+      "source_code": "KDS113005_030204_09",
+      "target": {
+        "appendix": "",
+        "book": "KDS113005",
+        "code": "KDS113005_030203_10",
+        "id": "KDS113005_030203_10",
+        "kind": "section",
+        "revision": "2025-12-24-5747"
+      }
+    },
+    {
+      "evidence": [
+        "3.2.3(10)"
+      ],
+      "source_code": "KDS113005_030205_09",
+      "target": {
+        "appendix": "",
+        "book": "KDS113005",
+        "code": "KDS113005_030203_10",
+        "id": "KDS113005_030203_10",
+        "kind": "section",
+        "revision": "2025-12-24-5747"
+      }
+    },
+    {
+      "evidence": [
+        "3.2.6"
+      ],
+      "source_code": "KDS113005_030208_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS113005",
+        "code": "KDS113005_030206",
+        "id": "KDS113005_030206",
+        "kind": "section",
+        "revision": "2025-12-24-5747"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 1.6-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS113005_0106_03_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS113005",
+          "code": "KDS113005_0106_03_03",
+          "id": "KDS113005_0106_03_03:table:1.6-1",
+          "kind": "table",
+          "number": "1.6-1",
+          "revision": "2025-12-24-5747"
+        }
+      ]
+    },
+    {
+      "expression": "표 2.2-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS113005_0202_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS113005",
+          "code": "KDS113005_0202_03",
+          "id": "KDS113005_0202_03:table:2.2-1",
+          "kind": "table",
+          "number": "2.2-1",
+          "revision": "2025-12-24-5747"
+        }
+      ]
+    },
+    {
+      "expression": "3.2.3(10)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS113005_030204_09",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS113005",
+          "code": "KDS113005_030203_10",
+          "id": "KDS113005_030203_10",
+          "kind": "section",
+          "revision": "2025-12-24-5747"
+        }
+      ]
+    },
+    {
+      "expression": "3.2.3(10)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS113005_030205_09",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS113005",
+          "code": "KDS113005_030203_10",
+          "id": "KDS113005_030203_10",
+          "kind": "section",
+          "revision": "2025-12-24-5747"
+        }
+      ]
+    },
+    {
+      "expression": "3.2.6",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS113005_030208_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS113005",
+          "code": "KDS113005_030206",
+          "id": "KDS113005_030206",
+          "kind": "section",
+          "revision": "2025-12-24-5747"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS113005",
+    "key": "2025-12-24-5747",
+    "revision_date": "2025-12-24",
+    "source_id": 5747
+  },
+  "schema": 1,
+  "unresolved": []
+}

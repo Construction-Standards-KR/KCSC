@@ -1,0 +1,31 @@
+{
+  "code": "KDS 11 50 25",
+  "latest_key": "2021-05-12-4214",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8be25cc69863e0dd706af217c88dfff751a29c8327e7597d7bdb7d246acb1f43",
+      "api_updated_at": "2021-05-18T09:57:00",
+      "code": "KDS 11 50 25",
+      "derived_sha256": {
+        "catalogue": "8f3dc5cf389e3078705b2fe2d4b32f0db4db4075af233a3e5b3d2c11db271be6",
+        "keywords": "bafe95e2f2b0cd06cfadf2e360f9e4e445d60a6703e31f92d0226de11cd33cd7",
+        "references": "667171e2fd34d2c139129e81992c73563d984f00d251994b72925dd47f74ac73"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4214",
+      "latest_markdown_sha256": "96ba0a5a207386cee0b22641d07c38ec6c3e6f5d6232bc0c468363d322b7c4a4",
+      "markdown_sha256": "96ba0a5a207386cee0b22641d07c38ec6c3e6f5d6232bc0c468363d322b7c4a4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기초 내진 설계기준",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 49,
+      "source_id": 4214,
+      "source_sha256": "7f9a4eec5c316b38768732289f2234034f39c37131643712706c16ccc451fdf3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2050%2025:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

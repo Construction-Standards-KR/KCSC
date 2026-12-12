@@ -1,0 +1,121 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.6.1 (1) ②"
+      ],
+      "source_code": "KDS117025_040101_07_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS117025",
+        "code": "KDS117025_010601_01_02",
+        "id": "KDS117025_010601_01_02",
+        "kind": "section",
+        "revision": "2025-12-24-5758"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.6.1 (1) ②",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS117025_040101_07_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS117025",
+          "code": "KDS117025_010601_01_02",
+          "id": "KDS117025_010601_01_02",
+          "kind": "section",
+          "revision": "2025-12-24-5758"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS117025",
+    "key": "2025-12-24-5758",
+    "revision_date": "2025-12-24",
+    "source_id": 5758
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "식(4.1-1)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS117025_040102_02_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식(4.1-2)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS117025_040102_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-2",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식(4.1-1)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS117025_040103_02_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식(4.1-2)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS117025_040103_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-2",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "code": "KDS 11 30 05",
+  "latest_key": "2025-12-24-5747",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "12d8d48380b98b1ffd1d0c1e1c0f2abc80d3280eaa7405dbd8b2b56ce117fe6b",
+      "api_updated_at": "2025-12-26T08:39:21.035518",
+      "code": "KDS 11 30 05",
+      "derived_sha256": {
+        "catalogue": "85feb78757c7b069f5c6ba6cee571e714dfce618abd532e64a3389bfad16cf39",
+        "keywords": "8fe413b46f6c3573b99e9c18d3ad069b068154d4fa21f9605281b47b3f75a9f4",
+        "references": "1d190f0b343c608b69cbc4588de18fef0379e6365b3d0dc443fb0828c8bbd9fa"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5747",
+      "latest_markdown_sha256": "95031376734ab5acba025e614260e2d35c31a4825b2f9056401311a3da9017ef",
+      "markdown_sha256": "52f4c4345a1d2982df53ac6bbfdd7837cbca31cc17d7e21fa9e16c42c33b3e38",
+      "media": [
+        "1b0651ec1fd00c2a47f7821576ede9de33f3767f3bce2f6e2ab6637d4c4b82a6.gif",
+        "779718d2e725c28f4c267ee3699aa8ccd74ff5a1ce08ff1209760c136df01499.gif",
+        "923f9a21fe88d05be607db8ae86b290fa745c5861b27754c8e8f3b1acd048bd7.gif",
+        "b66c94c2a3b7681fc5c956d75034e3d7f7032f4df9a720c99f6c789d1a593c9f.gif",
+        "b82ed45df82db00cc2cd78167b6f7a3394aa8dc0c0f349571a402a3cf89e0344.gif",
+        "bf7294ef2168a762e83bbe620aeb0006e885561ffc8afc385ce29b65f2619f8b.gif",
+        "d4dae8608b8c6d7ad956e36f254a32e32d2cf3742539f3672fa2ca1ddf4d3b11.gif",
+        "e48486a2e9f0963450e2f013366d17517c153e20b28df8c742ccecc3c1cc8e5a.gif",
+        "f15d7624af4b2dc3a7504e0f27778dd2c7a6c4ed79a4fff63df83906548574aa.gif"
+      ],
+      "media_occurrences": 15,
+      "name": "연약지반 설계 일반",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 118,
+      "source_id": 5747,
+      "source_sha256": "d689e064583cbfa4c951a87e42d8cd20b31ca7f33f94da378adcf7ea5095d5ab",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2030%2005:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

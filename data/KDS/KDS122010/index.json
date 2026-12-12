@@ -1,0 +1,33 @@
+{
+  "code": "KDS 12 20 10",
+  "latest_key": "2023-01-02-5073",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9c2f02844f9a990feacdc5edd96b8d9032b6c9b1ad67a2672579b62fde37c9f8",
+      "api_updated_at": "2023-01-03T15:14:00",
+      "code": "KDS 12 20 10",
+      "derived_sha256": {
+        "catalogue": "46f5d96f17b4cdffde49b2f2cc8139058c11cf62e485b2f77c441ce701ebde93",
+        "keywords": "110df54db62497d23051a1d260376beb19a2ab2b5105e0fb5dfa0344da174961",
+        "references": "10bf670efa11e837d55590831ad139f5cafcb33e32259883ece9c9f1bd5b3d5b"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5073",
+      "latest_markdown_sha256": "b3d8b1a1b313bd61a137ac83b2b22a90adb5ef43935bb46b6e16d608c173afbf",
+      "markdown_sha256": "a12a136c5858060ebece19228c7159f2265165175bb64ddc78ae0a6b1c9a5c8e",
+      "media": [
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "단지조성 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 121,
+      "source_id": 5073,
+      "source_sha256": "b8b6653b86bc44efefb1832b295654385630f32c1cd0b235d3fcdb2a919bebeb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2010:2023-01-02",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

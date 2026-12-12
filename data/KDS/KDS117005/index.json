@@ -1,0 +1,31 @@
+{
+  "code": "KDS 11 70 05",
+  "latest_key": "2025-12-24-5754",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "47322669c934865e4beb39d657efe4ee1dcfa0c88507df38a599a63ff3600f98",
+      "api_updated_at": "2025-12-29T15:02:03.330105",
+      "code": "KDS 11 70 05",
+      "derived_sha256": {
+        "catalogue": "9d9fb9b2e23c79f9d14230b4f693b88cc5dbeadad63f7dacb80542aa082d05f4",
+        "keywords": "2390d99bb1d15fa88ae3dfbeb9ac0806c9928a39f5efa7feb94c64c853b8c24b",
+        "references": "00812ebbab37172a566649813ad437a80c0a5046f3c7e685bf4133721be7af32"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5754",
+      "latest_markdown_sha256": "13b97f63cf4aa20eeb1967dfc0d3b4f93031d8607600a0f16d80bbd356635c76",
+      "markdown_sha256": "13b97f63cf4aa20eeb1967dfc0d3b4f93031d8607600a0f16d80bbd356635c76",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "쌓기·깎기",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 183,
+      "source_id": 5754,
+      "source_sha256": "6c4b776f2f712f59c28c0d11356f1fabe5597365ee1d55ae1f7b8d09f377104d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2070%2005:2025-12-24",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

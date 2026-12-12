@@ -1,0 +1,34 @@
+{
+  "code": "KDS 12 20 15",
+  "latest_key": "2023-01-02-5074",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f476f7bec31a51cda781bda9e1a56f0371051f9f0a0db83b186478a69629dbec",
+      "api_updated_at": "2023-01-03T15:14:00",
+      "code": "KDS 12 20 15",
+      "derived_sha256": {
+        "catalogue": "d23905e4569b083bcdf74b89ae9a51f03309e7f0646147845b69f7266969df96",
+        "keywords": "915239f9ac9e2cb58f1959e37134c46c1db638b4bd4774c576b4ff81fcd0d128",
+        "references": "53f70b6c7b481eac8e7d3854062d770f4b3fb9e0d0c5494fc8114af6019814d5"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5074",
+      "latest_markdown_sha256": "e189a961fb3cffd9be1b7e54b30adce2ed47fba7988f4e7d4fae58a5fdc1c447",
+      "markdown_sha256": "2e76c7633cba15fe749ad4f2334593f33c59701e1a5d3b666b2b65cf1630131d",
+      "media": [
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif",
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "하천 및 댐 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 127,
+      "source_id": 5074,
+      "source_sha256": "6217d551df37d23652413514c9d7113178d74b18a3757d1c643807f1dcc8c2c3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2015:2023-01-02",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}

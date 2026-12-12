@@ -1,0 +1,55 @@
+{
+  "code": "KDS 11 80 05",
+  "latest_key": "2025-12-24-5759",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b77626ea67accd8e579b9a5a793e37084de673e6715f6f560dcf284defb16c28",
+      "api_updated_at": "2025-12-29T15:14:45.836781",
+      "code": "KDS 11 80 05",
+      "derived_sha256": {
+        "catalogue": "ff465da164b61df274a656d00f867b9090806661b373dc8e610a0f66312302b6",
+        "keywords": "ef0987609dd51a3ee35b0d16f0d6a8cb871fa76a314d3aafa455d9824b8be1f4",
+        "references": "94279d2dc36381bcb69adc6d57cd1318eb673882686d1a548cedae371fd2c4f9"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5759",
+      "latest_markdown_sha256": "d763b648c4faac2c3528ec8698ba59f7025e7a4ca2091776e84b0ae6ad702c9c",
+      "markdown_sha256": "724821e2cde431afe13ab212a939ec0fd00b9f7c89577882b12967fdc03a59fb",
+      "media": [
+        "08ea7bd9c7768293021586a7b6e722d29a371d3dc7b37b05a8f385182ea97cb8.gif",
+        "0bcd7affac1705d4cfab57bc07ea92c7cb8bd00ae37ec9d4b8b93b5ce175e42d.gif",
+        "1138929f4f492d91388ef2f1e6a0661cda02c2874a875870bbde8dc606af4b4a.gif",
+        "1a69f42f65bc1d7e57b41b2bae86c822c9616a4edc2a8de7ef7ce75a65738d6d.gif",
+        "29ef59020f22a98137dec82bbb5ece9bcd1ecee6fa2012ee6f04202cec05f413.gif",
+        "3d6e230ac22f88f59c44605bc5466728e9cfc3de4ddeeed9818ea68560a0e812.gif",
+        "46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif",
+        "59388dc9083b0bc5f68553ca655af033eaabd263fbb8868262a991f4951a7c8b.gif",
+        "5adbb7bbb454541e6c07f8284c3af024e088b413dd370ae8ec26c18e349ee529.gif",
+        "6ddf08dc17ec8d2e90c92f54e02597515e1ae1ef175975b25236c1d689c9ab4e.gif",
+        "7278588c78a24070ae12fed1a6756506d09b900ee549ac2adb757c91e4d416fa.gif",
+        "7a4478d4b22d401f955299a2cf25d0dc6f4345472e4e8457a7b4aece23100104.gif",
+        "7cb2997dc89370c293bf056d670549d7966aab234500e7e4b8ceaf98a8377695.gif",
+        "7f73de6e3d349d165dbb0d9665288498c008da82dd6764c93ce1481cc03dcb6c.gif",
+        "822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif",
+        "8df59b0ea118a18c77aea8c803c8017942cc50d0c5060c4c7619aaba3b8875b1.gif",
+        "92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif",
+        "9524710a2512c49a8087aa7224d1dde9f15d09c898cd809573fb4cf015ec2ad2.gif",
+        "aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif",
+        "b26a3df7ef16e458c19c997f7a90999459f5cc79a5cd7e1301de21832e126edc.gif",
+        "b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif",
+        "e550b163873cae2c628ed04a94067315ad9118858be709d20dde6e559c41c81c.gif",
+        "fab318343d706b8aab0f80167ee4c86770e914893857467d7b110c9de1dc7609.gif"
+      ],
+      "media_occurrences": 34,
+      "name": "콘크리트옹벽",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 188,
+      "source_id": 5759,
+      "source_sha256": "c557ba968efbe9622cc2721115c5391a15cc07f0466bcf674b26edf71af93183",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2080%2005:2025-12-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

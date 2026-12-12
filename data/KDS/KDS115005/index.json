@@ -1,0 +1,33 @@
+{
+  "code": "KDS 11 50 05",
+  "latest_key": "2025-12-24-5750",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "de15b85017f69c44691030e1d9356228acad25ca4e9fad4b8f83b30a5844491a",
+      "api_updated_at": "2025-12-29T14:53:04.200301",
+      "code": "KDS 11 50 05",
+      "derived_sha256": {
+        "catalogue": "9f2fb2882d37067ad8040a99f5f714d885ae9d1c9c1271f6f9fcff3c8f3a057c",
+        "keywords": "35e422a707d7db01f50c44336ead20fd6fe1aaccb5c67e2ca47b9c409264e7a1",
+        "references": "2955c72f40d9121ac67d854c960eaaca5ac9b40a84b798ff3a1dd0d9ad2d67fa"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5750",
+      "latest_markdown_sha256": "0ea49dac9b48ded988e859863bc4f8f990e3e6a9c393869ec9648e306b2cf81e",
+      "markdown_sha256": "79a2f404562df91a70d47f5b1615604344132b4a7c5dfcfd1ce6c30c0f5b19fe",
+      "media": [
+        "7a48d48d95b6a6cbc04c1459991acf4391b6d2a26b5d597688d2b68f370101b3.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "얕은기초 설계기준(일반설계법)",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 79,
+      "source_id": 5750,
+      "source_sha256": "cfe3dc5f8c6aad4587fdc4d84514dc61fb58b01f74c38a777cf41acf6db6f75a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2050%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 14 20 26",
+  "latest_key": "2021-02-18-4002",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6e8f56521e16edb6c6d4f23df9ddcefdc35157fad30b3b089126449f039dc502",
+      "api_updated_at": "2021-02-18T14:36:00",
+      "code": "KDS 14 20 26",
+      "derived_sha256": {
+        "catalogue": "efe5b5415b848cfe7c05c7bb5cff1a882a7811134a5b0645078bfc54ab7010d3",
+        "keywords": "a79df26f391f901e0202836d9a590686ebcdc8d3de031659876aa194edc9a90c",
+        "references": "21d196ab9eb549d35bd893b26eb286b2bb8a9a7b06c958e20d63b11c41a7ff32"
+      },
+      "effective_date": "2021-02-18",
+      "key": "2021-02-18-4002",
+      "latest_markdown_sha256": "120b0e7eeea415eda10d59feb27f9584830d50fb6790041097c3e536ee08e504",
+      "markdown_sha256": "120b0e7eeea415eda10d59feb27f9584830d50fb6790041097c3e536ee08e504",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트구조 피로 설계기준",
+      "revision_date": "2021-02-18",
+      "ruleunit_count": 11,
+      "source_id": 4002,
+      "source_sha256": "c8d6a3bb6739829c332e9e1a286cde5bce33cdbeedaf5f3b0df10cf1a6a89246",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2020%2026:2021-02-18",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

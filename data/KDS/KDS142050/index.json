@@ -1,0 +1,44 @@
+{
+  "code": "KDS 14 20 50",
+  "latest_key": "2022-01-11-4939",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e2a2e3a73a78fb5dfcf06c8e32ff6c8979672a64e7d74de681b3993645982af2",
+      "api_updated_at": "2022-01-13T14:12:00",
+      "code": "KDS 14 20 50",
+      "derived_sha256": {
+        "catalogue": "ed0de87140f56586373472a60c160d9e548258d9a5235af3507e7530fb1d0964",
+        "keywords": "3d4db0f063aff791a0e6735916cbe65028bf1b5f827c02e1df96ad50fc688057",
+        "references": "047fb53d1545683eec22a905492e5e6262093b7643831b8c3a75a81a27e27ae6"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4939",
+      "latest_markdown_sha256": "0d05a18bb52691044f8036e27f9e066d1a28c1c0e609400c7cd619e1eb6378be",
+      "markdown_sha256": "bf053180dae61abdd272d125dab864cdc1df84b80500adc742e79d6c0e764dae",
+      "media": [
+        "0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif",
+        "19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif",
+        "27b6a3a0d267d765f8d84e5f3289ef91b7d50a799de1e21e2a0ece765f3727bb.gif",
+        "6875940ec96b796e186e2846015ed1de5e3df0eddf315ecb8b8943e625f7f47c.gif",
+        "7c7dd0ef98670905e029b9ca4fd7359cc8682256537e8da1c54ea4d1972ba929.gif",
+        "8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif",
+        "a0e63f7c37bc30abd0c5226eada8449affd0a0b75509eff5d0958849b830a34f.gif",
+        "a6b24f8e78dc24b48de0e96bf68b5ba8e1e4e98d1fbc5a8e4ecae85698f72d73.gif",
+        "baa11e330b54bdd3f7536ba360ff99371d8d2b05022aa2bd370166a1d817a138.gif",
+        "c05b71bb42969e31cbffd71bcdc1f3d7d8ae5b84d2c65fba2905a02d7e1606b0.gif",
+        "d1b81b8acfda66a7b12826dc3ca7f7a62dc79045247213e535ae52c1e0a7429c.gif",
+        "e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif"
+      ],
+      "media_occurrences": 44,
+      "name": "콘크리트구조 철근상세 설계기준",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 175,
+      "source_id": 4939,
+      "source_sha256": "a8079a6eb618b514cb2defdc997d9a62c6b3227d44190e13d00e2c4e771b1391",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2020%2050:2022-01-11",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

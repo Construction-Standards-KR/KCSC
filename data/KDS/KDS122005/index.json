@@ -1,0 +1,37 @@
+{
+  "code": "KDS 12 20 05",
+  "latest_key": "2024-11-15-5464",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8dd6454de68a47eee97d6223f6069b6ec5f50b19d43d26c9edab99e70d6647ed",
+      "api_updated_at": "2024-11-15T09:02:00",
+      "code": "KDS 12 20 05",
+      "derived_sha256": {
+        "catalogue": "d50376c411da158c5a7e9577beae3494bc3da11642a72edf0ef71ffc14232549",
+        "keywords": "e389fcd0688bd27917b8971138a07a6b4796263cdfda6d96915554a5454bb7e4",
+        "references": "912d9377f3b7813f595a6ac79d52b87f7cc6dd8e015949b2deb0766c2a7c3ef0"
+      },
+      "effective_date": "2024-11-15",
+      "key": "2024-11-15-5464",
+      "latest_markdown_sha256": "a0067a3027881fa73bfc3be9e65221ccc904baa63a3d0d7dcb2b8b4d164271db",
+      "markdown_sha256": "f93700aacb1742db09f6b419f730f1e85325aee6d89bfba1aa829a3ef710220d",
+      "media": [
+        "7e42b9e232f4288fc939cb840cb4a9ba9ffbee5fc732f5f56ba248dd4fe84e5a.gif",
+        "7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif",
+        "9bca947b2083d60a2817673aaebbf7dda8b61237c61856080e069f366879cb50.gif",
+        "ac4be54f2b0db7eb08e890b41d449ab90bafd525082dfb716863503bf590ff0e.gif",
+        "c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "도로 및 철도 설계측량",
+      "revision_date": "2024-11-15",
+      "ruleunit_count": 183,
+      "source_id": 5464,
+      "source_sha256": "9b4158dab3aba24eba16c4c1a2f2fdb137449df7e73cd410cd91baa57096f75c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2005:2024-11-15",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

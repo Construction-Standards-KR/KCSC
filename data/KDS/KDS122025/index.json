@@ -1,0 +1,31 @@
+{
+  "code": "KDS 12 20 25",
+  "latest_key": "2023-01-02-5076",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae0075e5067f9db7adfc072623e973ebdec1a5e948a27222791c37be3cc42fdc",
+      "api_updated_at": "2023-01-03T15:16:00",
+      "code": "KDS 12 20 25",
+      "derived_sha256": {
+        "catalogue": "75b0b46e3526c5d1ce9b83923b5d74266295232da7359d0b505dfc42502e6faa",
+        "keywords": "3de8705c8728a4a425a5adb970797fc724db5b669809bd64106df8d9a85cdbd5",
+        "references": "e40dc1e0f98f885fb76c2dbb5ee4c79d3c0554338167daf9ffbad43dff03b5f0"
+      },
+      "effective_date": "2023-01-02",
+      "key": "2023-01-02-5076",
+      "latest_markdown_sha256": "0dff7e1150eb832c75c4151b32dac5766f738358922aa1510dd6b806e948fa7e",
+      "markdown_sha256": "0dff7e1150eb832c75c4151b32dac5766f738358922aa1510dd6b806e948fa7e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업기반시설 설계측량",
+      "revision_date": "2023-01-02",
+      "ruleunit_count": 128,
+      "source_id": 5076,
+      "source_sha256": "9a9baa497634270dde4547bf93d623a6cb7053632962b196737282f770ebe448",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2012%2020%2025:2023-01-02",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

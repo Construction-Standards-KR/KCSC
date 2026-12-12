@@ -1,0 +1,54 @@
+{
+  "code": "KDS 11 70 15",
+  "latest_key": "2025-12-24-5756",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dc3b6a38e03b6aea5dbd1e4a17b50ded0b9b7bc7176a48c102a3e5c0889e53a4",
+      "api_updated_at": "2025-12-29T15:07:53.03607",
+      "code": "KDS 11 70 15",
+      "derived_sha256": {
+        "catalogue": "8c2baa4267ee9959aa522718902a14940fcfdd622d17064eb5109939e2a2181a",
+        "keywords": "6086730e69074fe69068b78035eb4bc1e3ebb0138c79c15be91f63a65c18d56b",
+        "references": "df82621865edf60007bb264f134519273e471143523ae7e987c68b5b601be7a8"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5756",
+      "latest_markdown_sha256": "2e91c7434c4a967897dc97310d31a1734a83c3541761a0a1e55444cdc68b2bb7",
+      "markdown_sha256": "1f179a1c5338cf94315f696fd4e2e9bb0a1a37215aaa2290a5fbe1f1654ba763",
+      "media": [
+        "05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif",
+        "150c3f3fd5c0fc4aaa7d870b5d248717a2e657c7eaf7289f04571b1fc320c404.gif",
+        "19ec08600a47d17df0a65f99d5098be0aae76c417041067ec12d212e039870c8.gif",
+        "1b0f1e0fa9bf225193a8d7dd4d74eb2de8dcb884cc28acaa6700adc374975c60.gif",
+        "2428077069a0fe54b2cc751450827d8cca55059213a5ecb10c99bf2ef00f65ad.gif",
+        "2ae27cc77929e8f90435174f7928fab999640bcc0e4390bf3d6aa488f770cece.gif",
+        "4120e6bc89d38ecec4fe2aa22283d9c974e044f97f9b41b3bdd669e46e62dffb.gif",
+        "45aba9f686f51d5bef213e7e3bb179838d7398ecbb071ed1be1e0de3409c68e6.gif",
+        "4ae54b16e1e5c1d94a38b6693c40e86b63a483359dd11ffb42b207cd7b99f0cd.gif",
+        "582070efd65bad4566a71ddb40e141b33273e6ce9600034af95492bbcc9bd520.gif",
+        "60a446561455ce62fd73b2985d25639ae6ff2f3f113213fa057c3d5aa7624558.gif",
+        "85d05c07ec28ad7c78926d8ab6534dc40a6a1795eea62599dc4f710b60d0243a.gif",
+        "87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif",
+        "95a69eb1c7e218d42a2732e6e60b49a9155afea4a696eeff78f3d49d95961e7f.gif",
+        "a3cd85bd1fe2795c305ed65786f2ed1e9a1c130f289ae8df1cef9d3c07ee5ab8.gif",
+        "a6af9254b527e03385308f8906ad0980237e409385d281f0aa6c05eab8eeb6b6.gif",
+        "b63a122675b1c8e8a815e42da1de4f8a589517be789f1ea6a96504061e6c815a.gif",
+        "be32026fc34a2f9e2690331df68238c6c0d11f3c8b2e832e30c56eb697af89ac.gif",
+        "c5ae284e97de1b9d5f9dabc2c13f468d78f04419fe696c82bcaa8ed778b13140.gif",
+        "cdcef0c3053e186c2120c36c4f2c6efe629c79b8382547b4acd440d8e7ec093b.gif",
+        "dd13382261258807680ba4c11db6b50aaf8478e722aeb195236b91cd631151d2.gif",
+        "e8ebdd99f597217540922b8eb758a3341c6db9f9f339c92ca1f2361e67d0de31.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "비탈면 보강공법",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 112,
+      "source_id": 5756,
+      "source_sha256": "93d7005795602c081d1e6a103f06000bd8d534ed42873061f5fa0bd5ebd73cf1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2070%2015:2025-12-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

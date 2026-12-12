@@ -1,0 +1,31 @@
+{
+  "code": "KDS 11 10 05",
+  "latest_key": "2025-12-24-5748",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ec8118b477fe646603e0a41388ba04da4b8265c15585503eb0a899e48220c78e",
+      "api_updated_at": "2025-12-29T14:48:25.735322",
+      "code": "KDS 11 10 05",
+      "derived_sha256": {
+        "catalogue": "5e70f2dd9b924cd69911584eee4c2c17148afc15de35cf52dd8129c0f7e9e9a5",
+        "keywords": "45ea2fad2493d65dc3148661bcb1b08462bb2c6ae5b6abe56e4f12d965945c7b",
+        "references": "fde17dad9310f9d004a314e51518156782b486e9de76f3c8ce2849614527d83b"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5748",
+      "latest_markdown_sha256": "c6d25b7d56924f15d032d3458d60071a513b931d629f14545b602623d1a50137",
+      "markdown_sha256": "c6d25b7d56924f15d032d3458d60071a513b931d629f14545b602623d1a50137",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지반 설계 일반",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 50,
+      "source_id": 5748,
+      "source_sha256": "b2147c22caa33ca8b999474c4dfcda717c80ce40eed37e1a6a21e304f8e096d0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2010%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

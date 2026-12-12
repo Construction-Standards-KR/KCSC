@@ -1,0 +1,38 @@
+{
+  "code": "KDS 14 30 20",
+  "latest_key": "2024-05-03-5293",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae170b787822e00fd943078ccfeccb9c9d12e8dcc875ab84c01ff2be83b16f6b",
+      "api_updated_at": "2024-05-08T09:25:00",
+      "code": "KDS 14 30 20",
+      "derived_sha256": {
+        "catalogue": "9f57af7cc8b385a4fee21b9e57dd42f23cec7b836261a766fde1b5635fa97fce",
+        "keywords": "4a92a368b3c518f1de87d86cae04a25163143ed71332973893694946aabb0295",
+        "references": "1586e02b26615f48f86456f67295c8688d9f2eb28783964c5b3d871d1e3fb051"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5293",
+      "latest_markdown_sha256": "c859b309ed3e31b8dbd8eeaa155f8988c12e63f7ee8658b251e32e91ee2fcb4a",
+      "markdown_sha256": "9741b8a7a8d701acc2866e3bd69a42f25dde6367dd8a4531b89a994981be7cce",
+      "media": [
+        "11f48b0a03ad599f93c11461e2e9a1c42e8841106e846af04d033a4d1902c3e7.gif",
+        "4ce990993f70a8b779212e59a4bb96b80a01b1b508bf1c71e21af6dc1fa1ef56.gif",
+        "7f85f5b56765d14dbd0c6f121f56da9a2db23a4e3f9e4a728ad47b646025c628.gif",
+        "92acb556a002820d4255b1c775ef318561eaeda038fdf2a4e3ce01519a9a8767.gif",
+        "99da72bf7121608c8d72b13b30638fd861d92f87ec9d87d89618dd82e10b9cf0.gif",
+        "a7963a4c6664d2c145248aec192b0a3b58bc548ec1712ca8b78d98c68f4272ef.gif"
+      ],
+      "media_occurrences": 6,
+      "name": "강구조 피로 및 파단 설계기준 (허용응력설계법)",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 19,
+      "source_id": 5293,
+      "source_sha256": "11985b45c5014598fb83345cacaed2587774e788c92562c1a60fd2b4a32340e0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2030%2020:2024-05-03",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

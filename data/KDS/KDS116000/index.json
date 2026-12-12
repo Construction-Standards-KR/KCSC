@@ -1,0 +1,37 @@
+{
+  "code": "KDS 11 60 00",
+  "latest_key": "2025-12-24-5753",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fd8df3dec423f112a28d840bce75955beab1947526601f4cb1f4682ffcf06256",
+      "api_updated_at": "2025-12-29T15:00:03.823477",
+      "code": "KDS 11 60 00",
+      "derived_sha256": {
+        "catalogue": "ebaa3d4f29aa67f65e161d1efa6f41858aaa6df15103806a88d9d287f7249642",
+        "keywords": "fdf796b55bca54f62b9015eee15da27425f006f0457cf5625dbb74193dbc8d28",
+        "references": "03167ac78deadb0ebe7d44e1844a7da084a8dcafdf0b223472b4c01318489eb6"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5753",
+      "latest_markdown_sha256": "5aac1255b8ca3635a4abfe1c62aa87afc7cf280fc9e744b38784a54bcb91dd6b",
+      "markdown_sha256": "b85852bd2d88cb549d447c181ebc0206e6faf660d000bb205c7ed521acf16b34",
+      "media": [
+        "436ba4235e2d470c578fe26b76a527c3616e45ee88bc28483dcacf8cae7ba248.gif",
+        "81af94dc7494b65659fec059b465a291894f2a35c756f20d65ac6647572eef31.gif",
+        "97d1480717b32c25e718db7dfaa734623adf8daed61d67ad2d451e9c07d8a53a.gif",
+        "b00cd761ae575f1ee601769cb5b841cf0c358a12e7db28bb4cf780fe30c3890f.gif",
+        "b63a122675b1c8e8a815e42da1de4f8a589517be789f1ea6a96504061e6c815a.gif"
+      ],
+      "media_occurrences": 9,
+      "name": "앵커 설계기준",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 55,
+      "source_id": 5753,
+      "source_sha256": "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df809adfab25",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2060%2000:2025-12-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

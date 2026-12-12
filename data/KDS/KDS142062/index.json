@@ -1,0 +1,34 @@
+{
+  "code": "KDS 14 20 62",
+  "latest_key": "2022-01-11-4942",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dde1d47c94c54e5b65246e56d4224652ca6529be4376f6429bfb6e9b5cb5bf5b",
+      "api_updated_at": "2022-01-13T14:13:00",
+      "code": "KDS 14 20 62",
+      "derived_sha256": {
+        "catalogue": "9da018f47c49b0b46e20ddfda8b233d4ca31745ed1b482ff7a761bd1cc286000",
+        "keywords": "0fb985657564df047770934375577c2efb04e3be226fff5717fe1b4953ecbaf9",
+        "references": "681b0373515dbe4ba3ec66288116e0c1e7b4c9143201186f58effd7d0a282e3a"
+      },
+      "effective_date": "2022-01-11",
+      "key": "2022-01-11-4942",
+      "latest_markdown_sha256": "23a7fa8f8e04800a3d30d73edc959450fa65b2c0152633cf5360f54c9efa6b3f",
+      "markdown_sha256": "a90c986e22601143580655107845b3426d17c22ac4a5960903b8535d65674500",
+      "media": [
+        "198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif",
+        "41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "프리캐스트 콘크리트구조 설계기준",
+      "revision_date": "2022-01-11",
+      "ruleunit_count": 71,
+      "source_id": 4942,
+      "source_sha256": "553747ce820098d8dad141ddb63419b9afe966d291fba031d93794e18bbf2d2a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2020%2062:2022-01-11",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
