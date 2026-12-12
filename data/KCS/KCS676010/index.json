@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 60 10",
+  "latest_key": "2018-04-24-1151",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b03f4facdb200ef263f83c8bce6a3bc2bb538b390cb8ae53e3262188b115e247",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 60 10",
+      "derived_sha256": {
+        "catalogue": "34fe9d5e1d6e236bf39693c6ea3dadaa720e544bf67ff784e63138f2b3ed79f9",
+        "keywords": "5628ea0c6679fc9a1884d5f014056f302d249a990d75da80c83aa321f9167db9",
+        "references": "6c3d0f505e64773b32d17e5a2d5311b09843007a5d60685330a80b028879d654"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1151",
+      "latest_markdown_sha256": "1c8d07d478a16ece4f8232ae0d3b1a71db45f92f6cf9d72682666c5f7832eb97",
+      "markdown_sha256": "1c8d07d478a16ece4f8232ae0d3b1a71db45f92f6cf9d72682666c5f7832eb97",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "개간 공사일반",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 20,
+      "source_id": 1151,
+      "source_sha256": "bcb1f0f897ce4866c32b65864ec537f02f401a8cf2c6aad1bcd0d61435bca013",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2060%2010:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

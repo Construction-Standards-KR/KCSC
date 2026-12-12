@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 25 20",
+  "latest_key": "2018-04-24-1138",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1c77e6427c93ac1aa85703bb0303a1c5884b9360c2652ed437a04f0d0003fd9d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 25 20",
+      "derived_sha256": {
+        "catalogue": "f6160f95f9d5f0189d686f45d6281c7052f1ab090f54520a7012fad0d552f80a",
+        "keywords": "bf3c8cb53ba27f69ec6dda90f4c21b2f40e78a390b1da3b83d1c0c6fcac00bc2",
+        "references": "d677bad7d996f4f2458ebcb360fe8fec47ae601d65122b1213a61b7d7514bbea"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1138",
+      "latest_markdown_sha256": "a7da88392faeaf78c98380254ffe0ea8486a41610bfb9eb2eb55db715b88aa89",
+      "markdown_sha256": "a7da88392faeaf78c98380254ffe0ea8486a41610bfb9eb2eb55db715b88aa89",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 관수로 암거 및 잠관 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 40,
+      "source_id": 1138,
+      "source_sha256": "c3f476de19428945ab673e30bd9d3ba2c38cca6b46807de46487f5e4c3a6c26c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2025%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,57 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS618010",
+    "key": "2017-10-27-998",
+    "revision_date": "2017-10-27",
+    "source_id": 998
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1999.8",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618010_010304_01_03_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "1999",
+          "08"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "178.60",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618010_010304_02_06_04_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "178",
+          "60"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

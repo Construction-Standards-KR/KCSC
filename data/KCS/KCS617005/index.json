@@ -1,0 +1,34 @@
+{
+  "code": "KCS 61 70 05",
+  "latest_key": "2017-10-27-992",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9547687f43dd813ac683fc211be70c93e1360a3c8fd05843cd7fe5dba300d8e5",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 70 05",
+      "derived_sha256": {
+        "catalogue": "e90ad7a38d01e64875ed118967ce1d0b9ccfafe93cff3347dfa7a680fa41b30b",
+        "keywords": "0dc4e4f65fc042721b0e7b7b932ac6ba4d53f027a571395d2a518d0cee8f0c9c",
+        "references": "93794edd178277ca8765b574ad474b5f97df0d6f45f57d2e2eb3cc4a118e1ead"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-992",
+      "latest_markdown_sha256": "ceaf7241daf72deaf7f32e243962507afef260ad1921b93e4320ee9021461911",
+      "markdown_sha256": "da49598ce376ca54c11f3b353a8206a2a3953dfd1649f6115e2dd514a705665b",
+      "media": [
+        "5c530d05a5216b971067530e2014da08b9bd99871ef117101f2f1b8ec0e18a4f.gif",
+        "ab2617cf8dcd615abdf9fe9797d51087b6b18627e6e5d01d69a11bd2316d58d4.png"
+      ],
+      "media_occurrences": 2,
+      "name": "추진공사",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 172,
+      "source_id": 992,
+      "source_sha256": "8e7909eb3d1418963e9054c33468eefce527c79ae6a5ce9e22b890918c06191d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2070%2005:2017-10-27",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

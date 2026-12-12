@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 10",
+  "latest_key": "2018-04-24-1124",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "55eaad4a64af18679dcb73c741b5bf21fbd386343f16a9371f3628cda70e19de",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 10",
+      "derived_sha256": {
+        "catalogue": "237d2c78997bd9405b1d9d1fbba22a973b1d4f22dde46c098d496a32cefceb09",
+        "keywords": "363e51eea146ae17bab7cec13e46c7b22c36e6dcd09affbb55cf18c1f710f9bc",
+        "references": "3dd363d3f444ec7df979e0747b15b457f72e910f13423968743f7e21161ef568"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1124",
+      "latest_markdown_sha256": "6b692b2812782e305b35bce9ceff580350aec3d3fd7c2d4cd6a4f00bcc291368",
+      "markdown_sha256": "6b692b2812782e305b35bce9ceff580350aec3d3fd7c2d4cd6a4f00bcc291368",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 계획과 관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 42,
+      "source_id": 1124,
+      "source_sha256": "4de403ae79bd2a0216c2838a2d07a39eb122ab10354fbf39e9539ad06948bc2f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

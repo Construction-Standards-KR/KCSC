@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 20",
+  "latest_key": "2018-04-24-1121",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b0d9118247abbde9588dae6c8d0131c10c32aa35c767975f33951031484dc27d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 20",
+      "derived_sha256": {
+        "catalogue": "b2620c7e3fe8a31ee2e9fa7998a47927f32e4d6eb4a2e5d114893d98149a7d84",
+        "keywords": "8fd59d853cd73b64dac4303fd18200a74f9eec67edfd259b0c971edc691c638f",
+        "references": "68b7c70d6e3d413d6e182cdeff55ff4333b08b0980f1c29186ccd2a159af86b8"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1121",
+      "latest_markdown_sha256": "d32171a3d59bd5c77ed27dabe85d2ea39dcf9f7776a8a8d00e3c04f1cde48fd8",
+      "markdown_sha256": "d32171a3d59bd5c77ed27dabe85d2ea39dcf9f7776a8a8d00e3c04f1cde48fd8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 품질관리 및 계측관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 10,
+      "source_id": 1121,
+      "source_sha256": "20e05a897438e4835f1e85ba756e7bfd1cb473150be5b2939724d536a6de5c35",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

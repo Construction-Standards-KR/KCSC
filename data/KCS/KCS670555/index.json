@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 55",
+  "latest_key": "2018-04-24-1115",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f0951cdb685b97fb5e3727b725b4ef87dfee3c89d725c2846abf23360380ab3d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 55",
+      "derived_sha256": {
+        "catalogue": "20b576849f4047e1087932db545def10d024558312076e77a4626aaadf9054bc",
+        "keywords": "c7b48dd86f7cc68b728c49f1990f0376efc36d54b55b5ea4b54ce9578997bc0c",
+        "references": "71cffb4be3a3a3d5e8395f4dcff704f3871ee57cd8560905244226bb380d4091"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1115",
+      "latest_markdown_sha256": "2cb386b21a1398b3bf11392046fbf0ffa62327cc282f291632bee89f897bae66",
+      "markdown_sha256": "2cb386b21a1398b3bf11392046fbf0ffa62327cc282f291632bee89f897bae66",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 철강구조물 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 164,
+      "source_id": 1115,
+      "source_sha256": "298ba952dbbeb3cb3728919bf2316a986f2d88a64c405b5e5dcf1c131fcba7d7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2055:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

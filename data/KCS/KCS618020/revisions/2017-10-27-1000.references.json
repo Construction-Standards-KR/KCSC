@@ -1,0 +1,139 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS618020",
+    "key": "2017-10-27-1000",
+    "revision_date": "2017-10-27",
+    "source_id": 1000
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "8.75",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030108_03_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "08",
+          "75"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "11.25",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030108_03_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "11",
+          "25"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "8.75",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030206_03_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "08",
+          "75"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "11.25",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030206_03_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "11",
+          "25"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 7-4",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030305",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "7-4",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 7-4",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS618020_030512",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "7-4",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 25",
+  "latest_key": "2018-04-24-1122",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6e9fb6c4be38bd6cb28528cb501126630eddbceb3c800aee47dbb1df09ba187e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 25",
+      "derived_sha256": {
+        "catalogue": "211671b37bb79f046876768f4245ffd90f6cfb55d0370048b906429737eb548b",
+        "keywords": "95d69b30ac0cc1c96968067a0a5e56b9e5989df2d7490ae7e603ae4a54ce2bce",
+        "references": "89aa7bcc7f5bd00f116a2615734d318e6ab4da8814cf6f900db4f446133e8433"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1122",
+      "latest_markdown_sha256": "b2db612a5c28c81cc1ed2c32fdfc0fe7389cab0f6bc2610aad8bc2266d446a71",
+      "markdown_sha256": "b2db612a5c28c81cc1ed2c32fdfc0fe7389cab0f6bc2610aad8bc2266d446a71",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 안전보건 및 환경관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 21,
+      "source_id": 1122,
+      "source_sha256": "b1cfa78957e06616693b17e1ada5703b81d17f6f2857de3b9aaafdf55ece20bc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2025:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

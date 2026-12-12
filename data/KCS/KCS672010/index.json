@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 20 10",
+  "latest_key": "2018-04-24-1137",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b8fe3314a45e7ef73dfc7fc2a34730390c319b9ea3d4c0713065b9eb0d967360",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 20 10",
+      "derived_sha256": {
+        "catalogue": "f648c21a62f01ed200bac5e12200699ebbe20bd44c3041468e7e444d7ae3810b",
+        "keywords": "80aa91544cfff9cc42ff3fcc5f8fee4ec97f3bd4f9dae55304c57dc4ad993d60",
+        "references": "5554b93c8ec18a33d9adfcd7e35b626f9f791d870142f2e905da9473743bb337"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1137",
+      "latest_markdown_sha256": "eed87a784aa113cba2ac64cddb20694ce7fd9cb154179e475a663b5a9a7a5b1a",
+      "markdown_sha256": "eed87a784aa113cba2ac64cddb20694ce7fd9cb154179e475a663b5a9a7a5b1a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "용배수로 흙수로 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 22,
+      "source_id": 1137,
+      "source_sha256": "10778e4c01d2df53cb8518bd134eb488fa89a1be404832e59e005f8ad4f76b21",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2020%2010:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 20 20",
+  "latest_key": "2018-04-24-1136",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8a8644ba4139a0361475ec19c73732c7c5abfd25dc825f47f5c9a1c622479473",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 20 20",
+      "derived_sha256": {
+        "catalogue": "fdec34b58d4dae85037489e02fd695ad1b55c2f4e735e5e84bbb17ad531080f4",
+        "keywords": "4a06242041ba52c02c69e80a7e926491211d7f9f2277e27dd90943f17a25694c",
+        "references": "8a3cad2ce25fb9180d082b4a8d523785bcaaf1f2d45d749a800d7d743ccc0ca8"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1136",
+      "latest_markdown_sha256": "0d4c91e05f1449a9729b316efbe4d3fe62c09dac946bd0542d302bf425f76e8d",
+      "markdown_sha256": "0d4c91e05f1449a9729b316efbe4d3fe62c09dac946bd0542d302bf425f76e8d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "용배수로 콘크리트 수로 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 80,
+      "source_id": 1136,
+      "source_sha256": "97eac8d3ae10e3de68633a64528ff80b131c3e23173a6d11860d21df66a8b55e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2020%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

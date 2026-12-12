@@ -23318,6 +23318,1017 @@
       ],
       "status": "archived"
     },
+    "KCS616010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 991
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 60 10",
+        "name": "저감시설의 종류",
+        "source_id": 991
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS617005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 992
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 70 05",
+        "name": "추진공사",
+        "source_id": 992
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS617010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 993
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 70 10",
+        "name": "압송식 하수도공사",
+        "source_id": 993
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS617015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 994
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 70 15",
+        "name": "진도식 하수도공사",
+        "source_id": 994
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS617020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 995
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 70 20",
+        "name": "압력식 하수도공사",
+        "source_id": 995
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS617025": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 996
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 70 25",
+        "name": "하수도 터널공사",
+        "source_id": 996
+      },
+      "past_bodies_not_collected": [],
+      "reason": "5 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS618005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 997
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 80 05",
+        "name": "일반사항",
+        "source_id": 997
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS618010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 998
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 80 10",
+        "name": "하수도 전체 보수공법",
+        "source_id": 998
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS618015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 999
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 80 15",
+        "name": "하수도 부분 보강공법",
+        "source_id": 999
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS618020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 1000
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 80 20",
+        "name": "기존 암거 보수공법",
+        "source_id": 1000
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2018-10-22T15:44:00",
+        "api_version": "2018",
+        "code": "KCS 67 00 00",
+        "name": "농업생산기반공사",
+        "source_id": 2449
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS670505": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1125
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 05",
+        "name": "농업생산기반시설 공사일반",
+        "source_id": 1125
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1124
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 10",
+        "name": "농업생산기반시설 계획과 관리",
+        "source_id": 1124
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670515": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1123
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 15",
+        "name": "농업생산기반시설 자재관리",
+        "source_id": 1123
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1121
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 20",
+        "name": "농업생산기반시설 품질관리 및 계측관리",
+        "source_id": 1121
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670525": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1122
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 25",
+        "name": "농업생산기반시설 안전보건 및 환경관리",
+        "source_id": 1122
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1120
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 30",
+        "name": "농업생산기반시설 가설시설물",
+        "source_id": 1120
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670535": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1119
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 35",
+        "name": "농업생산기반시설 준공",
+        "source_id": 1119
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670540": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1118
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 40",
+        "name": "농업생산기반시설 재료",
+        "source_id": 1118
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 8: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS670545": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1117
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 45",
+        "name": "농업생산기반시설 공통 공사",
+        "source_id": 1117
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 147: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS670550": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1116
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 50",
+        "name": "농업생산기반시설 단지조성 공사",
+        "source_id": 1116
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS670555": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1115
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 05 55",
+        "name": "농업생산기반시설 철강구조물 공사",
+        "source_id": 1115
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS671010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1127
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 10 10",
+        "name": "농업용 필댐 공사",
+        "source_id": 1127
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS671020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1126
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 10 20",
+        "name": "농업용 콘크리트댐 공사",
+        "source_id": 1126
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS671510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1132
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 15 10",
+        "name": "취입보 공통사항",
+        "source_id": 1132
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 24: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS671520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1131
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 15 20",
+        "name": "취입보 공통공사",
+        "source_id": 1131
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS671530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1130
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 15 30",
+        "name": "취입보 고정보 공사",
+        "source_id": 1130
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS671540": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1129
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 15 40",
+        "name": "취입보 가동보 공사",
+        "source_id": 1129
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS671550": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1128
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 15 50",
+        "name": "취입보 어도공 공사",
+        "source_id": 1128
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1137
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 20 10",
+        "name": "용배수로 흙수로 공사",
+        "source_id": 1137
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1136
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 20 20",
+        "name": "용배수로 콘크리트 수로 공사",
+        "source_id": 1136
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672030": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1135
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 20 30",
+        "name": "용배수로 수로교 공사",
+        "source_id": 1135
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672040": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1134
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 20 40",
+        "name": "용배수로 급류 및 낙차 공사",
+        "source_id": 1134
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672050": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1133
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 20 50",
+        "name": "용배수로 수로터널 공사",
+        "source_id": 1133
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 322: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS672510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1139
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 25 10",
+        "name": "농업용 관수로 공사",
+        "source_id": 1139
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS672520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1138
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 25 20",
+        "name": "농업용 관수로 암거 및 잠관 공사",
+        "source_id": 1138
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS673000": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1140
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 30 00",
+        "name": "양배수장 공사",
+        "source_id": 1140
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS673510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1143
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 35 10",
+        "name": "농도 토공사",
+        "source_id": 1143
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS673520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1142
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 35 20",
+        "name": "농도 배수 공사",
+        "source_id": 1142
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS673530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1141
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 35 30",
+        "name": "농도 포장 공사",
+        "source_id": 1141
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS675010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1149
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 10",
+        "name": "경지정리 공사일반",
+        "source_id": 1149
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 25: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS675020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1148
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 20",
+        "name": "경지정리 땅고르기 공사",
+        "source_id": 1148
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS675030": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1147
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 30",
+        "name": "경지정리 도로 공사",
+        "source_id": 1147
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS675040": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1146
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 40",
+        "name": "경지정리 수로 공사",
+        "source_id": 1146
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS675050": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1145
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 50",
+        "name": "경지정리 암거배수 공사",
+        "source_id": 1145
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS675060": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1144
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 50 60",
+        "name": "대구획 경지정리 공사",
+        "source_id": 1144
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS676010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1151
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 60 10",
+        "name": "개간 공사일반",
+        "source_id": 1151
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS676020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1150
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 60 20",
+        "name": "개간 공사",
+        "source_id": 1150
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS676510": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1155
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 65 10",
+        "name": "해면간척 방조제 공사",
+        "source_id": 1155
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 83: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS676520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1154
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 65 20",
+        "name": "해면간척 배수갑문 공사",
+        "source_id": 1154
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS676530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1153
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 65 30",
+        "name": "해면간척 내부개답 공사",
+        "source_id": 1153
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS676540": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1152
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 65 40",
+        "name": "해면간척 친환경 간척공사",
+        "source_id": 1152
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS677010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1157
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 70 10",
+        "name": "농지보전 공사일반",
+        "source_id": 1157
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS677020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1156
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 70 20",
+        "name": "농지보전 공법 공사",
+        "source_id": 1156
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 2: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS678010": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1160
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 80 10",
+        "name": "농업 수질 및 환경 저수지 공사",
+        "source_id": 1160
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 5: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS678020": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1159
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 80 20",
+        "name": "농업 수질 및 환경 용배수로 공사",
+        "source_id": 1159
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS678030": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1158
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KCS 67 80 30",
+        "name": "농업 수질 및 환경 양배수장 공사",
+        "source_id": 1158
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS100000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2023-03-08T16:27:00",
+        "api_version": "2021",
+        "code": "KDS 10 00 00",
+        "name": "공통설계기준",
+        "source_id": 4240
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS101000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2021-05-18T10:46:00",
+        "api_version": "2021",
+        "code": "KDS 10 10 00",
+        "name": "설계기준 총칙",
+        "source_id": 4231
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS110000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2025-12-30T17:22:54.592879",
+        "api_version": "2025",
+        "code": "KDS 11 00 00",
+        "name": "지반설계기준",
+        "source_id": 5809
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
     "KDS143110": {
       "history": [
         {

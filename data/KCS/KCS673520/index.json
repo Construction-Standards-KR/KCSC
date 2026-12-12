@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 35 20",
+  "latest_key": "2018-04-24-1142",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "61c4d6eb54d5c80a52c70058823a255f80080a7de788d625c399610f96a1964e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 35 20",
+      "derived_sha256": {
+        "catalogue": "8ae13410fd82156464dda175e0a5d3137b5d6c4c3ff2c330e6214180706ba82e",
+        "keywords": "0d80472ef5349ba83da756ca236c24cb180a207c85bc350ddb35379192b872ea",
+        "references": "4ce007cdb90828e4d5e2b8298a240619db13dba2bfa6e59aef21d2f6def3e910"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1142",
+      "latest_markdown_sha256": "6f4aeb793eb91ad23b441e2a46b763fa54f40693a0a244c57590db3318c4081c",
+      "markdown_sha256": "6f4aeb793eb91ad23b441e2a46b763fa54f40693a0a244c57590db3318c4081c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농도 배수 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 20,
+      "source_id": 1142,
+      "source_sha256": "d00ecf1e81db5ff77caabe8de99d1566626ecbca46ebf0acda8248005943cd9b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2035%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

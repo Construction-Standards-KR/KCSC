@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 30 00",
+  "latest_key": "2018-04-24-1140",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "60d854729758a790167d4f262175b9744b62833b36fc3b1bcb7d2a61f7e36fc4",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 30 00",
+      "derived_sha256": {
+        "catalogue": "5c7b6554cefc003f50c909723aa610fb5093181c55beff48eae258561e12fa8c",
+        "keywords": "daecee3081951d99ff0cdf4c94718ff09eedf90b746a19b0ab76353cdd5dff35",
+        "references": "6dc9b941235a36a8e7f751026c008723fe20f904d6b116da859382d323d4ab3f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1140",
+      "latest_markdown_sha256": "36b7228bb9972de5de22f76a9f407d31e74d03d5a64a788f6d9c28e1fe98800d",
+      "markdown_sha256": "36b7228bb9972de5de22f76a9f407d31e74d03d5a64a788f6d9c28e1fe98800d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "양배수장 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 204,
+      "source_id": 1140,
+      "source_sha256": "f23aa2318935a7fbc84cd51dd1db036343c2139a4be72b52b2a3d9c20ab9d654",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2030%2000:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

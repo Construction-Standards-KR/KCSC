@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 15 50",
+  "latest_key": "2018-04-24-1128",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c6252b27aefc5a57342d962f78ecaf8ae8553edcd5d4990157354fb974230a4c",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 15 50",
+      "derived_sha256": {
+        "catalogue": "43737cd7e9d7726846e6947ea62b685a903c1715c90795396c67c493b1d71df4",
+        "keywords": "53becf803bd17899d7099a8ba166e6b23e49695338f9b29a686db99f11679c40",
+        "references": "7f2dad3ceb1ea691a723ef98980d0f93cf407a9418bc59dbd82f08fecc69b345"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1128",
+      "latest_markdown_sha256": "152515387679fcc3ea030f93903b0f55b3011a5b90b562307e66b7a7df1a59dc",
+      "markdown_sha256": "152515387679fcc3ea030f93903b0f55b3011a5b90b562307e66b7a7df1a59dc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 어도공 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 17,
+      "source_id": 1128,
+      "source_sha256": "030cb538a8c95f4cbe9b51294dffb55e067ea79573cad373f339abadb0efba47",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2015%2050:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

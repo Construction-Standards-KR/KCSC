@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 80 30",
+  "latest_key": "2018-04-24-1158",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "71ea6021d037d9276c6aea12628be7463e697dc842a57791dac40a6c88a07727",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 80 30",
+      "derived_sha256": {
+        "catalogue": "41501a003b969cc0ff176ed16387d929a859f98175c06c07d952a10fbc17b25f",
+        "keywords": "2ffe22cf883cc4a440a61c9b99c175708403d57e6ccd925b37d9e1b86f0c2889",
+        "references": "16cecd0b411a565a1f1f5693af148a4d5b10456eb3c910221e3259e741db67f7"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1158",
+      "latest_markdown_sha256": "11a0361e58f5a403f8377849b7b79cf925728207ff50d6a1a87017ae25f6a926",
+      "markdown_sha256": "11a0361e58f5a403f8377849b7b79cf925728207ff50d6a1a87017ae25f6a926",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업 수질 및 환경 양배수장 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 125,
+      "source_id": 1158,
+      "source_sha256": "9863a32de30b49b457c80f1932a7f54c36e4211adf9ee65f714bef45141f2d7d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2080%2030:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,42 @@
+{
+  "code": "KCS 61 80 20",
+  "latest_key": "2017-10-27-1000",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a82429ce8b338d191690cf5e1d7a555c7c2ac4d74d82af672962187490a2fe79",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 80 20",
+      "derived_sha256": {
+        "catalogue": "a271b3e025ed0116f4a2e72b9ec7631a61cd33783b4558a23cac5496d9c5415f",
+        "keywords": "ffb776ee9b51ecfc27f3d6a7a3889c2b7f21cdc95493acad494bad5cdcd20a9e",
+        "references": "1ed216b95774367cedc35fe25dbe835bbbb1a8adeb36ff887224226dcccb7b7c"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-1000",
+      "latest_markdown_sha256": "25d34317221e3a7532654955a0690c1e7fc7e5ef37c5f29967441ad67c600f81",
+      "markdown_sha256": "d0ec9229679eb81a8b7bb0a567ca9d859aa6b986af5f5a6be17cece4df62eab8",
+      "media": [
+        "0d0a8184e661020433f88aa1675d2f3e777a19ccbab46ccb68875972db66fe70.png",
+        "14e1829c6f807c60030b4754a99f66ff87d1bca9cab8e02ab84f71256f2029f4.png",
+        "4c7137786ae34397db06fac313a57d77056c387ce5be3e3bc00d3dd9189f305d.png",
+        "76aa8f3f1f706d93d92b4ab065b30cc642d311ed8f7292958cc658560b886f4a.png",
+        "87f959e750c54edd9dde4e97fe5ccc5aa3fa4b1eab39df34d0e83d7abf211669.png",
+        "8af6abaaf4c8529ca5c2d90b878ebc2266659fec3fc85803a02ce914f22c3603.png",
+        "9ccb0b203bfed2588744222fc94d61e665e622648f0cbfeffd9f1a44b2b7f5ef.png",
+        "9ff33c061dd6dbe695a3702a0e6b2a4ebf0177ada15fb799f3afa2e42c7df958.png",
+        "f4475b8ed56f45853d45c87852893f92d5379717cbb92f6186d5f7dcd8c0b702.png",
+        "fccc00299fc9e2835e14153ac1189982972b9fd3c942d4bbcaf079338d6c686d.png"
+      ],
+      "media_occurrences": 10,
+      "name": "기존 암거 보수공법",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 195,
+      "source_id": 1000,
+      "source_sha256": "86eb8b40ffae20f366344b16a8aa5f2c6cde931d403c503f3658b6f84caf12fb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2080%2020:2017-10-27",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 70 20",
+  "latest_key": "2017-10-27-995",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d8681dda172cb88d6262f9d5e0d93fe3971afb2367e3581969ea99139fa52aff",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 70 20",
+      "derived_sha256": {
+        "catalogue": "ab17d966d9bdd8149b3adefb181102a26a9afdb474477e95030c1f66b9929159",
+        "keywords": "7c43d58dcd03e8b46fb221360084a8ca44e637ab8a6c718170a667c739f8b5e6",
+        "references": "e4ad5714dc8bcbfb1d9ca5132f929614509cac015a4c2a90930ea0510f49f2b6"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-995",
+      "latest_markdown_sha256": "74293b97f603cd91a53318ea61bfdfccf14f27202edb9588eab37730c735201b",
+      "markdown_sha256": "74293b97f603cd91a53318ea61bfdfccf14f27202edb9588eab37730c735201b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "압력식 하수도공사",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 19,
+      "source_id": 995,
+      "source_sha256": "37aeb7e0317159a95d0c31abfb681cc382061c80cdcdb6e4c9a931377530c807",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2070%2020:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

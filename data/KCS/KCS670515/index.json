@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 15",
+  "latest_key": "2018-04-24-1123",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dd5b0cba0aca6579e63eb56d53d4a2b2d02d6400917ac1c121eb531f70024326",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 15",
+      "derived_sha256": {
+        "catalogue": "8776cbd5c960b39eb3fe0f05ab2d78328b27e838d155c5ad27d9685cc854153a",
+        "keywords": "8c3699363069900e195cfe9b8b6f58927c2fa2da7567ed27b0ae75166a834c61",
+        "references": "5116359221baa62c0afad244e2fb8b77b2ad08afbac7bab6b0382dc84ba6dc05"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1123",
+      "latest_markdown_sha256": "7013353b9ff082e7aa30495c7e2d8a1049d0f94cb05e5518dfa742ad7ac5d565",
+      "markdown_sha256": "7013353b9ff082e7aa30495c7e2d8a1049d0f94cb05e5518dfa742ad7ac5d565",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 자재관리",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 16,
+      "source_id": 1123,
+      "source_sha256": "0bf279b92f73d03a8d731b90eda01078bb545415ffbd34cc73c7f4bc15169c9c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2015:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 20 40",
+  "latest_key": "2018-04-24-1134",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d7435f882ce49b10360e882ee824e670771fa341991dabc55c27f9bba2d046e7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 20 40",
+      "derived_sha256": {
+        "catalogue": "6a7cf020835ed05b82d0e75a88f453062cbe7f00fe76ef35a8e283f6c5fc38ac",
+        "keywords": "c7e7a59c285354504b9cd417093cdf3fb2e8b1bd276bd74b4f1076274e1ec470",
+        "references": "e4f061e8abf49077ab705162f0fbccbadfc85895fd8330f1cf689b2631b35987"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1134",
+      "latest_markdown_sha256": "e34eccfa3e8832ab2989b43bd541f65164b9560a50d746a1e10f201882d3b344",
+      "markdown_sha256": "e34eccfa3e8832ab2989b43bd541f65164b9560a50d746a1e10f201882d3b344",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "용배수로 급류 및 낙차 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 44,
+      "source_id": 1134,
+      "source_sha256": "398a994b14036f601a797517d5e975a11a4f6f942fea1136578388a2bc520dc8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2020%2040:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

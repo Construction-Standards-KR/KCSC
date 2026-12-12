@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 50 20",
+  "latest_key": "2018-04-24-1148",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "730c24f02dc9926871957014514f12ffddd80e5cbe285addf8ac009562f8c62a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 20",
+      "derived_sha256": {
+        "catalogue": "bd3b72eb99e2d0045fdf240cc1960ab7c74f6f641b1d19cafab9f0c49f68feef",
+        "keywords": "2af4a5846d0d4b4986d47e42c5f4a62ab66efde550c63d62731f97ee9633c69c",
+        "references": "f776db9e2e52aded1435b8150e52c73021fe00133070fddb9354e75a181e72b6"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1148",
+      "latest_markdown_sha256": "90e695c88b7f43fcf360a8def1da349182a454796d02e56b498865018297440c",
+      "markdown_sha256": "90e695c88b7f43fcf360a8def1da349182a454796d02e56b498865018297440c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 땅고르기 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 42,
+      "source_id": 1148,
+      "source_sha256": "22f920080ebabea54f215466dd75a901ec871476eda7797cf6ef9cb9bcac308e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

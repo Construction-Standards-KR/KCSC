@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 60 10",
+  "latest_key": "2017-10-27-991",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a4c49ff0c460a30bb52f5012661503b7c5273370fb2ca615dbd53d4c1711636c",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 60 10",
+      "derived_sha256": {
+        "catalogue": "a7824e873a1a61280e5d4d0f6a3567053dc9a9c8bc536e2fc1b478b667050bf9",
+        "keywords": "e3691c7feb50ee18cabb8ed040471d6ed3fdf55e5930f4ecf260499baa4ef4ad",
+        "references": "e7abfa4141cc0279fa5690d63a06d3e8d7d4e3cdc44fba6c2001deb3c2403ead"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-991",
+      "latest_markdown_sha256": "86d6088fb698b21bc6a3f1e8585b02d1a9d64cc02fe15905e4c85e77f49f6d32",
+      "markdown_sha256": "86d6088fb698b21bc6a3f1e8585b02d1a9d64cc02fe15905e4c85e77f49f6d32",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "저감시설의 종류",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 99,
+      "source_id": 991,
+      "source_sha256": "70c0c36067cf4e937499700ab3943cc5702a5ecbe9643a7ef8cfb37e54cdbd7d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2060%2010:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

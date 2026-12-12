@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 50 30",
+  "latest_key": "2018-04-24-1147",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "500c11d37297d31b140ee40af5218ec9a6460719af2279042fff61d61bf7012b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 30",
+      "derived_sha256": {
+        "catalogue": "303ce02191c10b94041fddb543b036adb0b683b36dde95191997769570ea4ac2",
+        "keywords": "4daa2ca5d41f81fe78a8cb37eda10eb427f6f75bbf9be24fdcf99c8ff6686d0b",
+        "references": "8641d8d594453c8806b2d600307b8cfab91524c399ad6ab562e8743f24508e21"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1147",
+      "latest_markdown_sha256": "be6a20e5d7c54e5a00dbe46b290f96b5930cfb4e5a213ba60e175c8f6aa47b3e",
+      "markdown_sha256": "be6a20e5d7c54e5a00dbe46b290f96b5930cfb4e5a213ba60e175c8f6aa47b3e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 도로 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 20,
+      "source_id": 1147,
+      "source_sha256": "e42762aa5b4b56e88ae5d60276a862f78f8b48a284bfb51d7717b22b0b3668dd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2030:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

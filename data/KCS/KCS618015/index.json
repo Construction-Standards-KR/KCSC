@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 80 15",
+  "latest_key": "2017-10-27-999",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79039f5c44d676da3eabcc97557ce6834a6d1d741465baeea48e9e8883a47c6a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 80 15",
+      "derived_sha256": {
+        "catalogue": "fa92808a54308a373df9b8323363a25ff437b9c618165e1526bd69b8936ad186",
+        "keywords": "d04c36eae8e559facdb16ea8f92ca49e419b7250ebaf2a3b08399bd3e267c27e",
+        "references": "fa8013b03c38e891b131eb3cd70c109e0f5a5ad58b05aea961e947c1daa01a06"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-999",
+      "latest_markdown_sha256": "515acd2bd5fa19e75010b8edde5f7ecf749f3510212ef1e4c45e617a4e950842",
+      "markdown_sha256": "515acd2bd5fa19e75010b8edde5f7ecf749f3510212ef1e4c45e617a4e950842",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하수도 부분 보강공법",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 155,
+      "source_id": 999,
+      "source_sha256": "b990b80a3dec11beb6a811b3a03d288045ad8df3267b9068218d93c9907f269d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2080%2015:2017-10-27",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

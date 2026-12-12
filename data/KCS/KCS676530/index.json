@@ -1,0 +1,33 @@
+{
+  "code": "KCS 67 65 30",
+  "latest_key": "2018-04-24-1153",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2776b5ff99cdf28bd0f59cc13bf68e22fb701d49ac39410356dcd9f311ff0f9d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 65 30",
+      "derived_sha256": {
+        "catalogue": "d08cd6aaff08e4b30816e888507e7155eae8651f7587d6cd02861254578a99b0",
+        "keywords": "a2830e844bcfa84f9eb7abb3cc5697d8714703fb2b13171d2db7e6009591ef5f",
+        "references": "ada69dac5bf60e6b3042ba8d8ddfad34fc4803d87db295a7b78330918bcb1610"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1153",
+      "latest_markdown_sha256": "be3cbe343827c24ab6df6b077f10a2d03714ccb2b3a6f54295fb1c9b4b2cd998",
+      "markdown_sha256": "a4216af8b9d495e61dcda5c7422a3c266824f1f5c455753138cf1e46fbb5bc99",
+      "media": [
+        "5afe37c77f1f1ac37b344b140cd7b6d9412e0ca56128de9f7a62749a8f386eb8.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "해면간척 내부개답 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 66,
+      "source_id": 1153,
+      "source_sha256": "cbf232d6793d9cd9192a11fdceae4aef376966bf9ac9634f97f53e8becc1d0f3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2065%2030:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

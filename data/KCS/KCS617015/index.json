@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 70 15",
+  "latest_key": "2017-10-27-994",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9b01fe56929cedc73418012c6e22fe56aaebcb5547a15ccabb4dc0dbe058cb8d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 70 15",
+      "derived_sha256": {
+        "catalogue": "efc5203751de3fa18e6ae2d5271feb5f8445779d50eea012415b4bd6f5df6436",
+        "keywords": "254a2488bc51be928dc0b9cbd9bd8cb5984fcd61c0b25901d4947fbd3a608508",
+        "references": "2e86be1cddd3d5e2458c8e6d0ccd9f2b7c8f9970a16280d13177b5c4e2f029e5"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-994",
+      "latest_markdown_sha256": "438b0435eaa013fa9e418131f7b76f501c81ec1976ea184ff0187b6fa1b2135d",
+      "markdown_sha256": "438b0435eaa013fa9e418131f7b76f501c81ec1976ea184ff0187b6fa1b2135d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "진도식 하수도공사",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 9,
+      "source_id": 994,
+      "source_sha256": "d3b7d4d5294f3259c157d1a99d2f4853b44cb29ce916003f79369dfc2fa27f16",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2070%2015:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

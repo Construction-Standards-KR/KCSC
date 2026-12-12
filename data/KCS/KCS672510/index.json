@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 25 10",
+  "latest_key": "2018-04-24-1139",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8736794d485c028e5b19eade302b3af00dbaa540d9616609b43f97f54509c9bd",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 25 10",
+      "derived_sha256": {
+        "catalogue": "506ea24208177c79a3505857c4d200a04550771ba5c6289433c28b2796aaf093",
+        "keywords": "0bd8571cedfc02b2cbb6fcafe2b8d26b9a50e73d88201c39c89722e0c7362ff4",
+        "references": "09edc256b3d06112466274a49be2a3324d1e3c7813a48a653b1d841a96237a67"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1139",
+      "latest_markdown_sha256": "2db9ce35db9d19fa5aea3d40d6cd4bfba229f494913a6664243cfe3e233a5a94",
+      "markdown_sha256": "2db9ce35db9d19fa5aea3d40d6cd4bfba229f494913a6664243cfe3e233a5a94",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 관수로 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 192,
+      "source_id": 1139,
+      "source_sha256": "c9a479bd3021746d5831ad07f76719dfd0c67d139a71033cdabc7a41f0587457",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2025%2010:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

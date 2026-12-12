@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 70 10",
+  "latest_key": "2017-10-27-993",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "23b08fc1521e8332d191cbfa489b352fb87773918f1ac85f14201e40025a5cfc",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 70 10",
+      "derived_sha256": {
+        "catalogue": "b5eb03c7dcdde9d832969f7dd4e850bcf1448b6ebc369e8b786c1802a6b4140c",
+        "keywords": "00fcc98848c0b7b40e2399f1202a7c7471cead0dfc5c31a00a68512d660b3d54",
+        "references": "708812556684bc5f3f341b9362bc3094e13711bc67bc5408e6007a15caa0cb60"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-993",
+      "latest_markdown_sha256": "2e6caede5ae7fd8461c1c092c983d5dc272367df67357614d751f1b257c2e92f",
+      "markdown_sha256": "2e6caede5ae7fd8461c1c092c983d5dc272367df67357614d751f1b257c2e92f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "압송식 하수도공사",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 22,
+      "source_id": 993,
+      "source_sha256": "e821bca5924e60cfa27840e95c8b3f1fc59a50b9acbd9d9d3293102553fa45a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2070%2010:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

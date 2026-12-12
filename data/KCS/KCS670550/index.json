@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 05 50",
+  "latest_key": "2018-04-24-1116",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dab28b025caf54d0fee73066771851248e3af5478a3a3fc7968e5fd079f2809d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 50",
+      "derived_sha256": {
+        "catalogue": "31a7ddee76e58074a493283a92534891d6f5c8fe0612ccfc195c958311410b42",
+        "keywords": "24cacdcdf4d5a6b2bc5369d38a4b909ed05d2423ba5f21755454ab36c0e12e5c",
+        "references": "885865d97b26b2f23ab8e98219d3a110e458ddda9b9bb4506a59f43f24253bfd"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1116",
+      "latest_markdown_sha256": "52817f792aff3c4f3443f5b054a9a92383cf9c739367b43b651321ee9eff3a33",
+      "markdown_sha256": "52817f792aff3c4f3443f5b054a9a92383cf9c739367b43b651321ee9eff3a33",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 단지조성 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 52,
+      "source_id": 1116,
+      "source_sha256": "02e6e15480e746b6d5c45a29bf544414a760d7142e69576a63bc54627f57d17f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2050:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

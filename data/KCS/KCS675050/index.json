@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 50 50",
+  "latest_key": "2018-04-24-1145",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ca0d4292c43736fabb95e0035b9baff54d7af0d5030c4119d8e4c3918298e334",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 50",
+      "derived_sha256": {
+        "catalogue": "2847c461e67c052ba6792a177774c0004ec1d983e7a10fbb33e06e3fee9a41f1",
+        "keywords": "e007dbb110e01a43902a2a57e7f72e282e2a5e74767e18e0ca7fcb7a36ac4713",
+        "references": "4ae6883b75260565f4440350e15e304c17bd9edacc77f40ee029f4681453b501"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1145",
+      "latest_markdown_sha256": "cb289e7608944ba15e6e05e9a7c9199e978d08586c460a11530ad43780fd2f2b",
+      "markdown_sha256": "cb289e7608944ba15e6e05e9a7c9199e978d08586c460a11530ad43780fd2f2b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 암거배수 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 31,
+      "source_id": 1145,
+      "source_sha256": "a3a6876befd3e83463f13fe60300f1284ae55e451a75c9c9cee33fa854e74cc9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2050:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 65 40",
+  "latest_key": "2018-04-24-1152",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5db4e8235aaf9402826649a135cc32c0d57332d36b66b1c1fadf3d54a374ebf9",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 65 40",
+      "derived_sha256": {
+        "catalogue": "a584b60af96ff64333d0b8f8c376557c01bffeb384b03abeacd5cbed106de509",
+        "keywords": "b7c995c47e231e6be4d4e821668dea7c3a820c628b7d364e7012d42ade463949",
+        "references": "74e589d6fa66aa23fbbeefb0014797b193535df2dfa714ece92061cc6dac067b"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1152",
+      "latest_markdown_sha256": "71c7e9925505d837c437d977e132364dbd8d919ff371bad4c3a37bc0089f08c0",
+      "markdown_sha256": "71c7e9925505d837c437d977e132364dbd8d919ff371bad4c3a37bc0089f08c0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 친환경 간척공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 12,
+      "source_id": 1152,
+      "source_sha256": "88e66333aa5344e195b46a18d3e53a174ff04f69d295be7049356fd4bb60a346",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2065%2040:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

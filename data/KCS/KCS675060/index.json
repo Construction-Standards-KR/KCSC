@@ -1,0 +1,33 @@
+{
+  "code": "KCS 67 50 60",
+  "latest_key": "2018-04-24-1144",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f9749cbc37a07ae2d9b14fc59a1dc99f9787ba546397bfed96ea9f150c2371d4",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 60",
+      "derived_sha256": {
+        "catalogue": "682d5e5a3d537f0d3478ded3f61dc11fcad5fbf33015c4890cf01c30b6367c55",
+        "keywords": "b1faf31a36496dc7ad236e486330498b3194d36bbb9a13790023a927828aaa5a",
+        "references": "d4fe75c621fd82f4b332dab50445b979e7d06670aa31df56acbab1c08dabb795"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1144",
+      "latest_markdown_sha256": "2c113b65317df5d8c54e8f696998aa4d39b7e2a59f6eb8e97556b914ad1e2d2f",
+      "markdown_sha256": "6b32fa89b4916f1f0fcbafc9e226c9d0036cad57cf76d2cfd191136f97e1c0b1",
+      "media": [
+        "6b78c0ad4f82425e85d991e9e91676bd6f470016fd7f488541f9fc7308b8f9e1.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "대구획 경지정리 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 21,
+      "source_id": 1144,
+      "source_sha256": "5b93a8dafb8026c1700da5b25581973d53c4bdd1c8c8759ff7189be0d8a425a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2060:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

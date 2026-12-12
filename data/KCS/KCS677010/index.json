@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 70 10",
+  "latest_key": "2018-04-24-1157",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa6f2530b14e39c6c1cd78894e1536498bdcd91b12f473b9595993b7b9094b16",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 70 10",
+      "derived_sha256": {
+        "catalogue": "604e4abd93fdee15c818edf239419176b866788c359c5fa7b475e8e65c2cccd0",
+        "keywords": "2e0d4a14a54cd4b21dff0af24241344cb661fe7c0a6344409fed487f50fb378a",
+        "references": "fea18425c04adfdc4710ac5072122d30e615b6ec913d5822a9e84a4815450d06"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1157",
+      "latest_markdown_sha256": "e0372940eeb59fe9ccda63697aeec36a4d662b3ca44bd132f47309452285e78c",
+      "markdown_sha256": "e0372940eeb59fe9ccda63697aeec36a4d662b3ca44bd132f47309452285e78c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농지보전 공사일반",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 20,
+      "source_id": 1157,
+      "source_sha256": "9c168d43d0ddaa76f21d51d2b852e879a01bb45bf6c803bbd222005d291b2162",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2070%2010:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 50 40",
+  "latest_key": "2018-04-24-1146",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4f99b7671f6acfb39e363cb86f7a19dc85d59642837cc00c180b709252de13ad",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 40",
+      "derived_sha256": {
+        "catalogue": "2f7b00d8d77ad54acb50bee04fcd3e135d8987e3b5bc2c3f957ddc1f37263805",
+        "keywords": "3d924803953a70a94edc3576e01be64af5dfc12324db3db930277090a906405c",
+        "references": "d3350e48d8e9c1071112c499fcfc5aed0f2dec3217f75acc8d586fa6f5c8f0a5"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1146",
+      "latest_markdown_sha256": "f0053f92cefa38caad4b82d8af959b2d2d2373e6e2593897110c30d1e91dcdef",
+      "markdown_sha256": "f0053f92cefa38caad4b82d8af959b2d2d2373e6e2593897110c30d1e91dcdef",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경지정리 수로 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 17,
+      "source_id": 1146,
+      "source_sha256": "5d55e49f6433eb61548e3b7874d42a6cd9b9b6b0ef3fa488ab215de3d0745437",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2040:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

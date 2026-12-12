@@ -1,0 +1,41 @@
+{
+  "code": "KCS 67 15 20",
+  "latest_key": "2018-04-24-1131",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8a643ff5672f0cdd7d941e0aade29c15079d444b9608c99190ada17aaed7a0be",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 15 20",
+      "derived_sha256": {
+        "catalogue": "c789b1fe8ce1bd50c93041d392683b1e0b2c2d37ff76ccf6f20eb7cab22a7dfa",
+        "keywords": "9a263dec4cd8cd0f5b5abfdfff85c6155bd9c8a367c2970395574c353daf5f99",
+        "references": "058c49a4ac82019a301cf895b5cba695450b0ab38724380c4cbddc9441711269"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1131",
+      "latest_markdown_sha256": "914057f4b27367b855758f9df7cf306a2e5420f5726f952cf72cea46dc9ce302",
+      "markdown_sha256": "9a1bbd393852ad54f6edfd444c04fe00d4bfd9d50d2899ac743e633967373fa0",
+      "media": [
+        "0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif",
+        "47d0a3fcf2c29038f242c00445aacb8faebfbd48b011bcd8bb12907a0461803b.png",
+        "572e5d690d7e71977cc35f534a415fd05cda33a87c56921e8ed0130e0a4fc513.png",
+        "943961e571b2a6379c5a28748dc4d57b9700fd2a5379808ad685752de97360b0.gif",
+        "9594e23b2a1bc9d9af6d43addd99a8ca2afb184e7fb772f573970e4958e04468.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif",
+        "cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif",
+        "fd35430d97b1bc263191dc2d19a28e591c41c1bc677ba08f02951dfce3056bff.png"
+      ],
+      "media_occurrences": 9,
+      "name": "취입보 공통공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 89,
+      "source_id": 1131,
+      "source_sha256": "bc1b61b359de166d139875a0698997a543424064714f3827b40f77ca53a953b9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2015%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

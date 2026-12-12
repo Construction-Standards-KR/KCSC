@@ -1,0 +1,34 @@
+{
+  "code": "KCS 67 15 30",
+  "latest_key": "2018-04-24-1130",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "892ade936379a17f356defcbddc9a670518d1eead35bd14b367fdb1ea8415f25",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 15 30",
+      "derived_sha256": {
+        "catalogue": "6b117a9c0f66b71d3caf170c23c2057fb2def079c57f10a5e3ad5e8125e89328",
+        "keywords": "c47ac8009f8a9fe5c2c3cfc20996cb6c6a05419cbdd5b3ee2dbb8426e96e973d",
+        "references": "b50fc4b680dea976e8b2b4aafb5d29e49a3c504d15d45d0f653433d3d01a4a3c"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1130",
+      "latest_markdown_sha256": "00285feffd13a2cc07842b79a068f256252b56fdd00f7a7552fb663b665b51b8",
+      "markdown_sha256": "43f5388ab69b8df533571f6376e6bd58f1e354e9a9a4956e95a06c3d9eef3576",
+      "media": [
+        "792f9afda635cb7c7276be753d08de125fd470386adbb26445251728c1fa422c.png",
+        "fc563fbf664efe9f5151834689025017220ae1a5c1804d20e749b988948c0076.png"
+      ],
+      "media_occurrences": 2,
+      "name": "취입보 고정보 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 131,
+      "source_id": 1130,
+      "source_sha256": "d34a948782060a5cfa5da069c7c21d51e485ad952622c16589fcebfe132a8959",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2015%2030:2018-04-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

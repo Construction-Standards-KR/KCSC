@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 35 10",
+  "latest_key": "2018-04-24-1143",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "974560167ddb17e45b7f5ae28a489df175553f7f6febf58f479e3daad4a5728f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 35 10",
+      "derived_sha256": {
+        "catalogue": "5068899b589b20fc94f5cce46e2a8b8c0342dfa7ebff5f81ea0fe0fe63ddfad8",
+        "keywords": "30073ae6632afc6fdcaf45703264f22440ec1e6ba644b0b0454cc2ddad46440f",
+        "references": "bc939563a2c747acee698f971f7c6bd72f97084cef9a81c395ce2d918957a1f6"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1143",
+      "latest_markdown_sha256": "04d5b7981825e770ac77c22be010ad4db5ac3c01f9186b9c92aa7c1274ee82bf",
+      "markdown_sha256": "04d5b7981825e770ac77c22be010ad4db5ac3c01f9186b9c92aa7c1274ee82bf",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농도 토공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 70,
+      "source_id": 1143,
+      "source_sha256": "726a4831c26af1cd4301876fbc089de0199a05d6300da6a213434efba40754bf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2035%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

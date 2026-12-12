@@ -1,0 +1,31 @@
+{
+  "code": "KCS 67 15 40",
+  "latest_key": "2018-04-24-1129",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "37ce692bae230f308d1ecc2eda59afb39ae7d6be231b165c531e3c25eec097cf",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 15 40",
+      "derived_sha256": {
+        "catalogue": "edef3030ea5a320e57266c92dcd36d41f729ba3920a51b5f195ded81e124e7a8",
+        "keywords": "0f0f53343d00ee31af06a18be30d89150cd6a1e164d55154f505035e32a201c5",
+        "references": "411321e59932ee1e208338a76614e14e5f78239a11f1e072dfce222bae6a7a99"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1129",
+      "latest_markdown_sha256": "5b66fa04fad8db8e7f2b0e8ffe0e50c98e6ed0f67fe5ae76b1493d0740d37469",
+      "markdown_sha256": "5b66fa04fad8db8e7f2b0e8ffe0e50c98e6ed0f67fe5ae76b1493d0740d37469",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 가동보 공사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 22,
+      "source_id": 1129,
+      "source_sha256": "5586b6e1dd711e4a276655ed2b064b9cd571d416beaca25a6761c764730c61b8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2015%2040:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
