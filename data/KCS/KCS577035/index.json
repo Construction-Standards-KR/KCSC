@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 70 35",
+  "latest_key": "2017-08-23-919",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6d3fd552f10f90adad7d22f44f0a3bacc0e718cb57e5f5c25406ae292f911b53",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 35",
+      "derived_sha256": {
+        "catalogue": "7e10d0011835ded9ab07f16c756a72666ff374ef3a2204761d8656634cbb9195",
+        "keywords": "b55cf77d642ef05a82abce09bccf8bfc955c6d443874db392996279a8f5c98e4",
+        "references": "4fbd06511ff467ae97913673c7735db92f859f02d67c55f7afdfbf11dcd2da60"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-919",
+      "latest_markdown_sha256": "ea443da4c7b689fd9c0082929774675d4fd9cd853549d93cd2251a085cba8cc4",
+      "markdown_sha256": "3498656edacef95aecee78550e31c4ef9e33bbdee0cf0b24d8289eda518a44fc",
+      "media": [
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "a8a757117116179e9b0df263ad06704c070383155c5746a3088490cddf8d1869.gif",
+        "fb1b10085ee2481e3774b3b0a1bbb20370e542b568bb1b13c698f2ebcc0de8b8.png"
+      ],
+      "media_occurrences": 3,
+      "name": "상수도 수로터널공사",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 346,
+      "source_id": 919,
+      "source_sha256": "0df080ba3ecd22f200fd1d1e4d28f60526d5d09b1cea21ab23ea587f71316e19",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2035:2017-08-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 60 05",
+  "latest_key": "2022-12-28-5069",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "09df903553a8b23ef4352f156914f77f9dada9eab9512bacb06cd9d2aa86feae",
+      "api_updated_at": "2023-02-06T18:12:00",
+      "code": "KCS 61 60 05",
+      "derived_sha256": {
+        "catalogue": "dab59cf4eff3288dc45f4bf51c40397b4de86fa475a10c562d11e54676652a28",
+        "keywords": "d2d21a28535fe269a0b5cc34277976eb4e2a6b312eca1a7e8370e4b6bf1b8bb6",
+        "references": "09f7806463c6fd25a83175c5c92ab3cb30a92dcd80db9c091b9feb12a59d6037"
+      },
+      "effective_date": "2022-12-28",
+      "key": "2022-12-28-5069",
+      "latest_markdown_sha256": "8911b80be40a13373518a8582789675effb025129236a0339ec586f66eb5fe28",
+      "markdown_sha256": "8911b80be40a13373518a8582789675effb025129236a0339ec586f66eb5fe28",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "일반사항",
+      "revision_date": "2022-12-28",
+      "ruleunit_count": 75,
+      "source_id": 5069,
+      "source_sha256": "d264a2e37fb9a848405f628fcb47c1d01214a35c50d0a4c2eb831b01b1c06047",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2060%2005:2022-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 50",
+  "latest_key": "2017-08-23-943",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e935d8eae17e62c9b5804e309883322235ab1f6468df5581bd91a6e490085485",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 50",
+      "derived_sha256": {
+        "catalogue": "f957899b8c12cb237188e1b076a9a76e480dcc26bf46e33608c270032cfad10a",
+        "keywords": "a29d30d7f833748d5339738c5389481aa5c7e16886a25ded8647a9e50fcae3f7",
+        "references": "544da960487ce82320db279bf1aa1c0999f0056b8119f450a7029ecc987ef5f8"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-943",
+      "latest_markdown_sha256": "f95fd1a763806dca33e83f262c1a6e62b79825296999640a36d0cff372198933",
+      "markdown_sha256": "f95fd1a763806dca33e83f262c1a6e62b79825296999640a36d0cff372198933",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 압력계",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 32,
+      "source_id": 943,
+      "source_sha256": "1e614bfd87c6436e8747a1632d57654c7589c4e92258616924573377de8454fb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2050:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

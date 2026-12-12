@@ -22267,6 +22267,1057 @@
       "past_bodies_not_collected": [],
       "status": "archived"
     },
+    "KCS577030": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 918
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 30",
+        "name": "상수도 세미쉴드 터널공사",
+        "source_id": 918
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577035": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 919
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 35",
+        "name": "상수도 수로터널공사",
+        "source_id": 919
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS577040": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 920
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 70 40",
+        "name": "상수도 쉴드TBM공사",
+        "source_id": 920
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 42: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 921
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 05",
+        "name": "상수도 기계공사 일반사항",
+        "source_id": 921
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS578010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 922
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 10",
+        "name": "상수도공사 펌프설비",
+        "source_id": 922
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS578015": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 923
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 15",
+        "name": "상수도공사 밸브및수문설비",
+        "source_id": 923
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS578020": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 924
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 20",
+        "name": "상수도공사 공기기계설비",
+        "source_id": 924
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 109: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578025": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 925
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 25",
+        "name": "상수도공사 운반하역기계설비",
+        "source_id": 925
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 98: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578030": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 926
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 30",
+        "name": "상수도공사 약품투입설비",
+        "source_id": 926
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 157: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578035": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 927
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 35",
+        "name": "상수도공사 염소주입설비",
+        "source_id": 927
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 54: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578040": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 928
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 40",
+        "name": "상수도공사 약품혼화설비",
+        "source_id": 928
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS578042": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 929
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 42",
+        "name": "상수도공사 응집설비",
+        "source_id": 929
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 78: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578045": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 930
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 45",
+        "name": "상수도공사 슬러지수집설비",
+        "source_id": 930
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 167: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS578050": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 931
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 80 50",
+        "name": "상수도공사 탈수설비",
+        "source_id": 931
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 87: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS579005": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 932
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 90 05",
+        "name": "상수도 전기공사 일반사항",
+        "source_id": 932
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579010": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 933
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 90 10",
+        "name": "상수도공사 전기설비",
+        "source_id": 933
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579505": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 934
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 05",
+        "name": "상수도 계측공사 일반사항",
+        "source_id": 934
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579510": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 935
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 10",
+        "name": "상수도공사 중앙감시제어설비",
+        "source_id": 935
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579515": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 936
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 15",
+        "name": "상수도공사 현장감시제어설비",
+        "source_id": 936
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579520": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 937
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 20",
+        "name": "상수도공사 감시제어소프트웨어",
+        "source_id": 937
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579525": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 938
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 25",
+        "name": "상수도공사 제어반",
+        "source_id": 938
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579530": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 939
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 30",
+        "name": "상수도공사 모자익감시반",
+        "source_id": 939
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579535": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 940
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 35",
+        "name": "상수도공사 영상감시반",
+        "source_id": 940
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579540": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 941
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 40",
+        "name": "상수도공사 수위계",
+        "source_id": 941
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579545": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 942
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 45",
+        "name": "상수도공사 유량계",
+        "source_id": 942
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579550": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 943
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 50",
+        "name": "상수도공사 압력계",
+        "source_id": 943
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579555": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 944
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 55",
+        "name": "상수도공사 수질측정장치",
+        "source_id": 944
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API block order is missing or duplicated",
+      "status": "compiler_review"
+    },
+    "KCS579560": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 945
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 60",
+        "name": "상수도 도압배관공사",
+        "source_id": 945
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS579570": {
+      "history": [
+        {
+          "revision_date": "2017-08-23",
+          "source_id": 946
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 57 95 70",
+        "name": "상수도공사 CCTV설비",
+        "source_id": 946
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS610000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2018-10-22T15:43:00",
+        "api_version": "2018",
+        "code": "KCS 61 00 00",
+        "name": "하수관로공사",
+        "source_id": 2448
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS611005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 961
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 05",
+        "name": "공통사항",
+        "source_id": 961
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 962
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 10",
+        "name": "현장운영절차",
+        "source_id": 962
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 963
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 15",
+        "name": "현장조사",
+        "source_id": 963
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 964
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 20",
+        "name": "품질관리",
+        "source_id": 964
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS611025": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 965
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 25",
+        "name": "현장업무관리",
+        "source_id": 965
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611030": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 966
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 30",
+        "name": "안전 및 환경관리",
+        "source_id": 966
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611035": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 968
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 35",
+        "name": "구조물 및 하수관로 토공사",
+        "source_id": 968
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611040": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 969
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 40",
+        "name": "콘크리트 공사",
+        "source_id": 969
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS611045": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 967
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 45",
+        "name": "포장공사",
+        "source_id": 967
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 113: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS611050": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 970
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 10 50",
+        "name": "부대공사",
+        "source_id": 970
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API block depth is outside the supported range",
+      "status": "compiler_review"
+    },
+    "KCS612005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 971
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 05",
+        "name": "일반사항",
+        "source_id": 971
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 972
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 10",
+        "name": "관의 취급, 운반 및 보관",
+        "source_id": 972
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 973
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 15",
+        "name": "굴착 및 되메우기",
+        "source_id": 973
+      },
+      "past_bodies_not_collected": [],
+      "reason": "4 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 974
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 20",
+        "name": "터파기 지보공",
+        "source_id": 974
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 291: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS612025": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 975
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 25",
+        "name": "기초공사",
+        "source_id": 975
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612030": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 976
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 30",
+        "name": "하수도관 부설공",
+        "source_id": 976
+      },
+      "past_bodies_not_collected": [],
+      "reason": "3 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612035": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 977
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 35",
+        "name": "하수도관 연결",
+        "source_id": 977
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS612040": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 978
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 20 40",
+        "name": "관로 검사 및 시험",
+        "source_id": 978
+      },
+      "past_bodies_not_collected": [],
+      "reason": "2 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS613005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 979
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 30 05",
+        "name": "공통사항",
+        "source_id": 979
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS613010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 980
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 30 10",
+        "name": "배수관",
+        "source_id": 980
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS613015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 981
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 30 15",
+        "name": "물받이",
+        "source_id": 981
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS613020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 982
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 30 20",
+        "name": "연결관",
+        "source_id": 982
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS614005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 983
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 40 05",
+        "name": "일반사항",
+        "source_id": 983
+      },
+      "past_bodies_not_collected": [],
+      "reason": "2 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS614010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 984
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 40 10",
+        "name": "하수도 맨홀 측구 및 표면배수시설",
+        "source_id": 984
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 211: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS614015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 985
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 40 15",
+        "name": "유지관리 모니터링 시스템",
+        "source_id": 985
+      },
+      "past_bodies_not_collected": [],
+      "reason": "3 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS615005": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 986
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 50 05",
+        "name": "건축공사",
+        "source_id": 986
+      },
+      "past_bodies_not_collected": [],
+      "reason": "5 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS615010": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 987
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 50 10",
+        "name": "기계공사",
+        "source_id": 987
+      },
+      "past_bodies_not_collected": [],
+      "reason": "3 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS615015": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 988
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 50 15",
+        "name": "전기 및 계측제어공사",
+        "source_id": 988
+      },
+      "past_bodies_not_collected": [],
+      "reason": "2 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS615020": {
+      "history": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 989
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KCS 61 50 20",
+        "name": "조경공사",
+        "source_id": 989
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KCS616005": {
+      "history": [
+        {
+          "revision_date": "2022-12-28",
+          "source_id": 5069
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 990
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-02-06T18:12:00",
+        "api_version": "2022",
+        "code": "KCS 61 60 05",
+        "name": "일반사항",
+        "source_id": 5069
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 990
+        }
+      ],
+      "status": "archived"
+    },
     "KDS143110": {
       "history": [
         {

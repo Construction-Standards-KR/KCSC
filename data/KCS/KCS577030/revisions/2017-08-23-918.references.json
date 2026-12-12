@@ -1,0 +1,174 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 2.2-8"
+      ],
+      "source_code": "KCS577030_020201_02_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS577030",
+        "code": "KCS577030_020201_02_03_01",
+        "id": "KCS577030_020201_02_03_01:table:2.2-8",
+        "kind": "table",
+        "number": "2.2-8",
+        "revision": "2017-08-23-918"
+      }
+    },
+    {
+      "evidence": [
+        "표 3.3-1"
+      ],
+      "source_code": "KCS577030_0303_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS577030",
+        "code": "KCS577030_0303_02",
+        "id": "KCS577030_0303_02:table:3.3-1",
+        "kind": "table",
+        "number": "3.3-1",
+        "revision": "2017-08-23-918"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 2.2-8",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS577030_020201_02_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS577030",
+          "code": "KCS577030_020201_02_03_01",
+          "id": "KCS577030_020201_02_03_01:table:2.2-8",
+          "kind": "table",
+          "number": "2.2-8",
+          "revision": "2017-08-23-918"
+        }
+      ]
+    },
+    {
+      "expression": "표 3.3-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS577030_0303_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS577030",
+          "code": "KCS577030_0303_02",
+          "id": "KCS577030_0303_02:table:3.3-1",
+          "kind": "table",
+          "number": "3.3-1",
+          "revision": "2017-08-23-918"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS577030",
+    "key": "2017-08-23-918",
+    "revision_date": "2017-08-23",
+    "source_id": 918
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "그림 2.2-3",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577030_020201_02_02_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.2-3",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 2.2-4",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577030_020201_02_02_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.2-4",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 2.2-5",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577030_020201_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.2-5",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 2.2-5",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577030_020201_02_03_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.2-5",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 2.2-6",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577030_020201_02_03_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "2.2-6",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

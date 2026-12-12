@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 90 05",
+  "latest_key": "2017-08-23-932",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "76b57f4eecc8f1019affa6708cbc468b8eaeb16c69d267fc80f44d2236057e7f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 90 05",
+      "derived_sha256": {
+        "catalogue": "cb8f347b10d3814313341c0a59c8f03a54d6dd97ebc622b960ca2ceb9945715d",
+        "keywords": "4a7754200dcc3f1f9ec101f67c5e2cdce02ff665f0b63360bfcdd91ad841c21f",
+        "references": "3b4e8db51a0569f83733f85f85c5f619e2df9e6aefd813d7bf769be41fb0ac2d"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-932",
+      "latest_markdown_sha256": "117ee0b33a28e9669242c7b77f066938db917c9f5afec2b064b976423a49d738",
+      "markdown_sha256": "117ee0b33a28e9669242c7b77f066938db917c9f5afec2b064b976423a49d738",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 전기공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 133,
+      "source_id": 932,
+      "source_sha256": "6dd0fe62ff131024c4e32c12a88865bfee71a1d582a0012764fb010f7649d513",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2090%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

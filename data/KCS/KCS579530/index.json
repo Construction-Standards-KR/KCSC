@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 30",
+  "latest_key": "2017-08-23-939",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "411ee6b555849a43079fb43a91dd3bcc518c7a42b42a7c7e7e48b171ae27188e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 30",
+      "derived_sha256": {
+        "catalogue": "2565d3ac0c506f0f465234cb81a22b0c5146df184d5c7dce39667df2156049fa",
+        "keywords": "8219aede2797c2c0d22ef16791eed08b80bff8bcfb34a69e5f4be3437c937c73",
+        "references": "bf1b56b3b83b0ed61872e49862754752c6c0f32c67ca71daad3637edd0e808e2"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-939",
+      "latest_markdown_sha256": "beafca622a293ffc305e44fe66fbbbc7a3e0af217e0b895c2ee7044164f9d755",
+      "markdown_sha256": "beafca622a293ffc305e44fe66fbbbc7a3e0af217e0b895c2ee7044164f9d755",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 모자익감시반",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 28,
+      "source_id": 939,
+      "source_sha256": "2410e300919eb30e794a7ee117e79addd4a8fb83941586f69c2daaba760cae10",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2030:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

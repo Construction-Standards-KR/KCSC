@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 80 05",
+  "latest_key": "2017-08-23-921",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b46888af553e486ef53c71183c9f809fa7de25c4df91b63f8c6b6fee822e98d3",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 05",
+      "derived_sha256": {
+        "catalogue": "0a590fed8c43bc1b5a66a00804f6e5725da188c8996cc9b46659877c7ab76d93",
+        "keywords": "6c72f564ad857de7be60d380b6a4c37b7e5c02fa74c3a3fac54adeca88bab052",
+        "references": "ea8c01f52ece6ace049dd5e0b6ba6adc18b5194562c0e6869b2a812ab4b353c9"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-921",
+      "latest_markdown_sha256": "a77bee27b6a5ee9f0244588ad2c5a21d34aea8b1c0e91e07fdf77f0bbc9013d4",
+      "markdown_sha256": "a77bee27b6a5ee9f0244588ad2c5a21d34aea8b1c0e91e07fdf77f0bbc9013d4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 기계공사 일반사항",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 214,
+      "source_id": 921,
+      "source_sha256": "c54e64952a47f8d139bb488a97fd80671d697f399304bcbc3b0dbd28e88f1ae7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

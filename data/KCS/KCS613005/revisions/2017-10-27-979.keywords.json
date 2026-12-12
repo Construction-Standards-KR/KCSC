@@ -1,0 +1,132 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS613005",
+    "key": "2017-10-27-979",
+    "revision_date": "2017-10-27",
+    "source_id": 979
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS613005_0101",
+      "keywords": [
+        "적용범위",
+        "시방서는 하수관로공사",
+        "배수설비 사항에 대해 적용한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_0102",
+      "keywords": [
+        "참조기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_010201",
+      "keywords": [
+        "KDS 하수도설계기준 한국상하수도협회"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_0103",
+      "keywords": [
+        "주요내용"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_010301",
+      "keywords": [
+        "배수관"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_010302",
+      "keywords": [
+        "물받이"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_010303",
+      "keywords": [
+        "연결관"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_010304",
+      "keywords": [
+        "기타 부대시설"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS613005_010401",
+      "keywords": [
+        "시공계획서",
+        "시공자는 배수설비설치 예정지를 사전",
+        "조사하고 공사계획",
+        "품질관리 등을 포함한 시공계획서를",
+        "제출하여 공사감독자 건설사업관리자",
+        "승인을 받은",
+        "시공해야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS613005_010402",
+      "keywords": [
+        "제품자료",
+        "사용되는 재료의 각종 물성과",
+        "완성품은",
+        "시방에 적합하여야 한다 시공자는",
+        "공사에 사용되는 모든 재료를",
+        "포함한 공법에 대하여 국내",
+        "외에서 공인된 자료에 근거하여",
+        "작성된 공법고유의 관련 품질관리계획서를",
+        "제출하여 공사감독자 건설사업관리자",
+        "승인을 받아야 하고",
+        "반드시 이에 따른 검사",
+        "시험에 합격한 재료와 공법을",
+        "사용하여야 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS613005_02",
+      "keywords": [
+        "재료",
+        "해당사항 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS613005_03",
+      "keywords": [
+        "시공",
+        "배수관 설치 현황도 예시"
+      ]
+    }
+  ]
+}

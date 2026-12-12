@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 40",
+  "latest_key": "2017-08-23-941",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7a401f493e1a28d1b9a0f57fb9b4559cfba06619b68a8e87e6d6cc1f93db1de2",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 40",
+      "derived_sha256": {
+        "catalogue": "f46639c9f423c683728d21b942849c194c97ccb5a0720bbc63ab2a55b0263f5a",
+        "keywords": "47b1bf0737e525a6e2144bf7c05659846f43ba87ffaa79508ec6eb66f543df8a",
+        "references": "c08e68fc44125a8f5a30e9f970a25f2ab36c26ba44142dcf0d218ff83b3d110d"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-941",
+      "latest_markdown_sha256": "a242a569c77807dc71a0768ddf46d912f1d103084821439e319aab125a066db4",
+      "markdown_sha256": "a242a569c77807dc71a0768ddf46d912f1d103084821439e319aab125a066db4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 수위계",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 39,
+      "source_id": 941,
+      "source_sha256": "8e35e9cf7eb1c5b98251abaf66820d62f083c0782ee73f20d1c7e8d602cd33aa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2040:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

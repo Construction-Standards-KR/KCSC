@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 70",
+  "latest_key": "2017-08-23-946",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5429e6cd03d91e860ad842ff344bb676f268d0d801d1188b242f76e2ab88a4f5",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 70",
+      "derived_sha256": {
+        "catalogue": "10a40f52e6b37f1f3447d488aa47ccd4c462b87572ad9f1baac84abc051b21c6",
+        "keywords": "b90ede442af0467134be3d5c5af7db330d8b67c6cb42d81ab25b45fd7a743726",
+        "references": "9bd2ed7672dcbe7de5b227c60138daca6e80c450d0787aeee3d2865cf1af7276"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-946",
+      "latest_markdown_sha256": "4f7d3b3419986134b26a20adef0183d88c48027c14d3622f82ef151a6fa4bbce",
+      "markdown_sha256": "4f7d3b3419986134b26a20adef0183d88c48027c14d3622f82ef151a6fa4bbce",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 CCTV설비",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 49,
+      "source_id": 946,
+      "source_sha256": "9a88028dc8ec1e9ca1364446b8b9cbfaf300067571f43abaac9b557f83d57618",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2070:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

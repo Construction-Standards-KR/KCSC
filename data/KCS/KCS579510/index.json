@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 10",
+  "latest_key": "2017-08-23-935",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "779db5aaf86496df8aa899d9b05039061cc158a40863c1b5cdd81279d4fabfd8",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 10",
+      "derived_sha256": {
+        "catalogue": "cff2d7b2b8764621cdcff21f07bb6fe61cf96e534488954274788c236ae0acc3",
+        "keywords": "770d4ccc02ad15c248ceed96c8e6b160421c26a25b4ba63d6b9189645dfe6287",
+        "references": "0c043ff4aac09debf85cc0e18c3057ed67bd7326c554783cbdc289c676da2a2d"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-935",
+      "latest_markdown_sha256": "beb3b852599e5fb1c49a88ac0c448aa97f678e970d4c2feb0d91fb525eb44327",
+      "markdown_sha256": "beb3b852599e5fb1c49a88ac0c448aa97f678e970d4c2feb0d91fb525eb44327",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 중앙감시제어설비",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 108,
+      "source_id": 935,
+      "source_sha256": "0170a284934cd6d8d6675b939deaf88a30ea523e025482255e7f5ba380ac44e5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KCS 61 10 30",
+  "latest_key": "2017-10-27-966",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "542f40b2218db44fc4cfc48396a4b99853463039e971d6d90e985b4966763fd2",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 30",
+      "derived_sha256": {
+        "catalogue": "a58af0ed2a944381ec3fcbed17ffb5572c3e5b567e9831e47ba48f191ad31ade",
+        "keywords": "57efba81099506d6c3e673f52836d65de9eb45a705857e8458b7853a18119d73",
+        "references": "4087b37c17789e93391503c968dd8a1f84eddb4289be770c840a5b202b574886"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-966",
+      "latest_markdown_sha256": "169ce3db3672ef6279270598ff365070ce15a8d361b2e43dfc542ebccd891b03",
+      "markdown_sha256": "edb1bea8c14320e21b6723d447e20cda17e8a05d65573ab06e623425d503c706",
+      "media": [
+        "aae3c791548ce3f9ad65dcf2b7678b55e68d6f798cda78a503973f6d1aef567f.png"
+      ],
+      "media_occurrences": 1,
+      "name": "안전 및 환경관리",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 217,
+      "source_id": 966,
+      "source_sha256": "7dbe6dbc2b6a1c6f555950144b416f659199d5e37997eeb3bc5a5acb16228978",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2030:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

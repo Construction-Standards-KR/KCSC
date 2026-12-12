@@ -1,0 +1,400 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS579550",
+    "key": "2017-08-23-943",
+    "revision_date": "2017-08-23",
+    "source_id": 943
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0101_01",
+      "keywords": [
+        "적용범위",
+        "시방서는 상수도 시설을 운영하기",
+        "위해 설치되는 압력계의 설계",
+        "제작",
+        "시험",
+        "운반",
+        "설치",
+        "검사에 대하여 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0101_02",
+      "keywords": [
+        "적용범위",
+        "기타 사항은",
+        "시방서",
+        "KCS 상수도 계측제어공사 일반사항",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0102",
+      "keywords": [
+        "참고기준",
+        "KS",
+        "ISO",
+        "국제단위계 SI",
+        "사용법 KS",
+        "측정",
+        "교정방식 통칙 KS",
+        "ISO 품질경영시스템",
+        "요구사항 한국수도협회 규격 KWWA"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0103",
+      "keywords": [
+        "용어의 정의",
+        "시방서",
+        "KCS 상수도 계측제어공사 일반사항",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0104",
+      "keywords": [
+        "요구조건",
+        "압력계의 구성품들은 완전한 형태의",
+        "시스템으로 구성되고",
+        "압력계의",
+        "단위는 기본센서",
+        "변환기",
+        "필요한 부속품들을 포함한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0105",
+      "keywords": [
+        "제출물",
+        "시방서",
+        "KCS 상수도 전기공사 일반사항",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0106",
+      "keywords": [
+        "품질보증",
+        "시방서",
+        "KCS 상수도 전기공사 일반사항",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0107",
+      "keywords": [
+        "공정과의 협력 작업",
+        "시방서",
+        "KCS 상수도 전기공사 일반사항",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0201",
+      "keywords": [
+        "일반사항",
+        "다음에 명시되지 않은 사항은",
+        "시방서",
+        "KCS 상수도 계측제어공사 일반사항",
+        "따르며",
+        "절의 요구사항",
+        "필요에 따라 제작자의 표준",
+        "기기로 수정될",
+        "있다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0202",
+      "keywords": [
+        "규격",
+        "수량",
+        "별도의 전문시방서에 따르되",
+        "공정",
+        "조건 등을 반영하여",
+        "형식을 결정한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_020201",
+      "keywords": [
+        "다이어프램식압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_01",
+      "keywords": [
+        "다이어프램식압력계",
+        "다이어프램식 STS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_02",
+      "keywords": [
+        "다이어프램식압력계",
+        "측정범위",
+        "MPa",
+        "kg",
+        "cm"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_03",
+      "keywords": [
+        "다이어프램식압력계",
+        "출력신호",
+        "mA DC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_04",
+      "keywords": [
+        "다이어프램식압력계",
+        "현장 설치 상황에 따라",
+        "지정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_05",
+      "keywords": [
+        "다이어프램식압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_06",
+      "keywords": [
+        "다이어프램식압력계",
+        "Digit LCD Display"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020201_07",
+      "keywords": [
+        "다이어프램식압력계",
+        "기타 압력계 부속설비",
+        "설치 부속 설비 일체",
+        "공급"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_020202",
+      "keywords": [
+        "차압식 압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_01",
+      "keywords": [
+        "차압식 압력계",
+        "다이어프램식 STS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_02",
+      "keywords": [
+        "차압식 압력계",
+        "측정범위",
+        "MPa",
+        "kg",
+        "cm"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_03",
+      "keywords": [
+        "차압식 압력계",
+        "출력신호",
+        "mA DC",
+        "선식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_04",
+      "keywords": [
+        "차압식 압력계",
+        "현장 설치 상황에 따라",
+        "지정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_05",
+      "keywords": [
+        "차압식 압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_06",
+      "keywords": [
+        "차압식 압력계",
+        "Digit LCD Display"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_020202_07",
+      "keywords": [
+        "차압식 압력계",
+        "기타 차압식 압력계 부속설비",
+        "설치 부속 설비 일체",
+        "공급"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_0301",
+      "keywords": [
+        "일반사항",
+        "다음에 명시하지 않은 사항은",
+        "시방서",
+        "KCS 상수도 계측제어공사 일반사항",
+        "KCS 도압배관공사",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_0302",
+      "keywords": [
+        "설치"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_030201",
+      "keywords": [
+        "압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030201_01",
+      "keywords": [
+        "압력계",
+        "압력 취출구는 수평보다 아래쪽으로",
+        "이내로 하여 소켓을 용접하여야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030201_02",
+      "keywords": [
+        "압력계",
+        "부식성 유체의 내식",
+        "재질의 파이프를 사용하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030201_03",
+      "keywords": [
+        "압력계",
+        "도압 배관은 내부를",
+        "청소한",
+        "배관하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030201_04",
+      "keywords": [
+        "압력계",
+        "액체가 동결할 우려가 있는",
+        "경우에는 보온하여야 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579550_030202",
+      "keywords": [
+        "차압식 압력계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030202_01",
+      "keywords": [
+        "차압식 압력계",
+        "도압 배관은",
+        "이상의 윗방향",
+        "하부는",
+        "이상의 윗방향으로 기울어지도록 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030202_02",
+      "keywords": [
+        "차압식 압력계",
+        "도압 배관의 구부러짐은 반경",
+        "mm 이상으로 하고 적당한",
+        "지지구에서 고정하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579550_030202_03",
+      "keywords": [
+        "차압식 압력계",
+        "액체가 동결할 우려가 있는",
+        "경우에는 보온하여야 한다"
+      ]
+    }
+  ]
+}

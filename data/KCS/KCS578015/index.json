@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 80 15",
+  "latest_key": "2017-08-23-923",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "85c922ef33986ae26af0402f81287e5cfb186e2613533002576472a465ef7e14",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 15",
+      "derived_sha256": {
+        "catalogue": "6c088b6ddeb592022c59338dd3984abb66f9827b3fcf6ee52c60562c73a570aa",
+        "keywords": "90537a6c3eff3d387398cf10b80afa6ee360758998a4a1b2ba7141340db9bce7",
+        "references": "b27ed12516369179c63b6588398aef64c41cfdaffdd2600348e808914f095aa4"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-923",
+      "latest_markdown_sha256": "3ef97a0e564b8096448d2714cac1afd0c5871414e1ec5ca286ec5bd7aa14d279",
+      "markdown_sha256": "3ef97a0e564b8096448d2714cac1afd0c5871414e1ec5ca286ec5bd7aa14d279",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 밸브및수문설비",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 324,
+      "source_id": 923,
+      "source_sha256": "d43de9a921d6ff7cd659e20512f3136f6ef570fbeab056a994cb95652397a260",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2015:2017-08-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

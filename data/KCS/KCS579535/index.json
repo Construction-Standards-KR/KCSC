@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 35",
+  "latest_key": "2017-08-23-940",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a0c53f024b559ea7baabd97c0f7410de1265ea6dd5168de0d319399cf59901b8",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 35",
+      "derived_sha256": {
+        "catalogue": "c1ad1cd5d76207a01bec619f0421bffa39745336f841e479ef04c2ced18c3772",
+        "keywords": "3b653e7543696206699e3ee765d195b6560ec100711796e78e6c6b27692e1568",
+        "references": "cf1e9ea75d4678f81e3828a484a36e85a7ccebbaf3903529c7887f31a910f2e4"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-940",
+      "latest_markdown_sha256": "dc83610b5dc2f2e281d0bb33ecb93c4c45ac52d87c3b4a07874484af0d69e047",
+      "markdown_sha256": "dc83610b5dc2f2e281d0bb33ecb93c4c45ac52d87c3b4a07874484af0d69e047",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 영상감시반",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 20,
+      "source_id": 940,
+      "source_sha256": "3dab0935ae491931e2185f5f5b2f9311d3c2d4923222a718f7085f33eb9cb9b2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2035:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

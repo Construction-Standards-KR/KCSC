@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 95 25",
+  "latest_key": "2017-08-23-938",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fcc21252f8243402cf617015e3c91398b4ac633232a68b1359b2b9d8b76f3d39",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 25",
+      "derived_sha256": {
+        "catalogue": "f2ae23cd364247a53859d97a1459c82f6516d24976593742b7cdd03abf736c75",
+        "keywords": "51c4358a89359b483584533f7dfd9cb0e3a392b232e248998804cd41a736563a",
+        "references": "6ff7b95468b00057e74f75cc8f90dcb337da7572f0d9e76147816967e2c15d3d"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-938",
+      "latest_markdown_sha256": "230b5e30d837faa33e542e3af043dc3a0698dab267d838740252bc9c953d6578",
+      "markdown_sha256": "230b5e30d837faa33e542e3af043dc3a0698dab267d838740252bc9c953d6578",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 제어반",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 58,
+      "source_id": 938,
+      "source_sha256": "cca8d5469231f8a2ebcd0348807f225e3180a49ec7414ee2e86e8c30c6c72b47",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2025:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

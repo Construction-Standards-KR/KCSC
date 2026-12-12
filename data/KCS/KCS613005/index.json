@@ -1,0 +1,33 @@
+{
+  "code": "KCS 61 30 05",
+  "latest_key": "2017-10-27-979",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cea9e213547a93082c9344358fc55fe43ab42f6899adc49b44dbf516c436598b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 30 05",
+      "derived_sha256": {
+        "catalogue": "9017df14cb1e4dcea3a16f6c8557b7bbe1795304d8a127933d529ef58b7aab1e",
+        "keywords": "451bf9961a290888303176928e3f5b865722c3013afad14d6eb6dada51806df4",
+        "references": "a08e26a42fa5bf26aea6f69a24e95b62458ea8f4b72aa0687ce98588abafaf4b"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-979",
+      "latest_markdown_sha256": "3d44b1efa6331a16a6a367efa5d931b62a7b7a828b4984506985b658216c7fc5",
+      "markdown_sha256": "edaee679ee5cf837339786f226952bd963f54a12c54cb17b6bc121c7dd59fe21",
+      "media": [
+        "2093e9d7561f9e76f1399ca7c9e6f8dde0014871b5daa789bf7646cfc547084c.png"
+      ],
+      "media_occurrences": 1,
+      "name": "공통사항",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 4,
+      "source_id": 979,
+      "source_sha256": "989296d2559a312f2aff7a72907cd7bf403a0ce6f37e0fe6771f845bca25cc7a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2030%2005:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

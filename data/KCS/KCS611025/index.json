@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 10 25",
+  "latest_key": "2017-10-27-965",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4156b971559b5e2287bf3e4834dc0da1e9bd9f78ee81e8658c8408e23cbd759d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 25",
+      "derived_sha256": {
+        "catalogue": "8cfd9ad473a3edaf0c9a42757a28e6733f2a24cc0e54032d6ed4bf04f2fcdcd9",
+        "keywords": "d522071296a54d7212cd25a0d887a3d97c3715e2d7089ce317d59998f4fc9ad6",
+        "references": "43ea1636d915d50824fefc43965efa90a7231f6869b6bc7fd4fc9bfb9e7e4ed0"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-965",
+      "latest_markdown_sha256": "4548d39db32f2725143c8d6ad19e35d12c516c137c3bed51869cec128c8d5110",
+      "markdown_sha256": "4548d39db32f2725143c8d6ad19e35d12c516c137c3bed51869cec128c8d5110",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "현장업무관리",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 168,
+      "source_id": 965,
+      "source_sha256": "2b6ff53e7b94a762b02f8609c91da800463549f642465f781a3d3777068ce0b9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2025:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

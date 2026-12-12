@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 10 40",
+  "latest_key": "2017-10-27-969",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "656a5cc36340b132a2605b30c5c0319afc9f0cbc9f60bf67bd5f5763fe96b755",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 40",
+      "derived_sha256": {
+        "catalogue": "b223fd857d5e17d32a26eae043933ff110cba28f61e6a615ca7223fdb7eb5045",
+        "keywords": "a0d9c672cd5c2affec6953021beb13faddbe6c80ca8e19dc2b6f849f8fa82bdf",
+        "references": "3e194e7ec7e14a0cd6aa9e702aebe2b5da2e299a808c279b1032a92584c1d24c"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-969",
+      "latest_markdown_sha256": "f5c892e64a5e7edb5ccb1ed82f72cb232c60d0b647288d426b024e7b1ccb1e2b",
+      "markdown_sha256": "f5c892e64a5e7edb5ccb1ed82f72cb232c60d0b647288d426b024e7b1ccb1e2b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트 공사",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 72,
+      "source_id": 969,
+      "source_sha256": "f984b9020601ec621bb09528d1b1f1722ae247b388d801fd1c01713d16e8b40f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2040:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

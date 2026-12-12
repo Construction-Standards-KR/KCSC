@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 80 10",
+  "latest_key": "2017-08-23-922",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b31b39b0bf9adccb734c04a53aedb34e409f1b7437a7f94c016ce8318a9a0e08",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 10",
+      "derived_sha256": {
+        "catalogue": "cfe914a8ca5ec5d1ce10662d4a8251cfcaf77ff4bf50ee06549e598ef02b3b4d",
+        "keywords": "e9eecd6c5bc24b44b017f619a103af7cb402865f376df7109ac56e02024c21d5",
+        "references": "6db3d5a955beca66b79409f9524591f3c232380b7cd70df441ba38fd55849c05"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-922",
+      "latest_markdown_sha256": "6ec7d409c06ad163dbf53ff779ef8236316843c6564f70659ace93cd9c0e46c5",
+      "markdown_sha256": "6ec7d409c06ad163dbf53ff779ef8236316843c6564f70659ace93cd9c0e46c5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 펌프설비",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 166,
+      "source_id": 922,
+      "source_sha256": "ba8a1ee94683e0191fd26d36d7216dfe1a42d33a2b5dee11e8adab1e23d4b20b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

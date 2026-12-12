@@ -1,0 +1,31 @@
+{
+  "code": "KCS 57 90 10",
+  "latest_key": "2017-08-23-933",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6a75808b29b5807b9a246c9bd92197414da5fa7f685ab9b2ee8cbf7c3030dcba",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 90 10",
+      "derived_sha256": {
+        "catalogue": "7aba7dcea6ba296298fe612f92ee3336c48b5dd0531001bd434edc58f1afdf73",
+        "keywords": "ee17b4330cf7e3262a8366f2464bcc1bd574c4bdd2bd2cb35e855aab7ca07ca8",
+        "references": "a97b294815b728c20beb64fbbd3790a4cf7c4348576db4374c8b9ef49b9075aa"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-933",
+      "latest_markdown_sha256": "d927944f6af78b924d60c53780c0a3244232c7ed92b74979462ceea3f7e9953c",
+      "markdown_sha256": "d927944f6af78b924d60c53780c0a3244232c7ed92b74979462ceea3f7e9953c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 전기설비",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 36,
+      "source_id": 933,
+      "source_sha256": "9bd5b9cfaa501e8399337902bf912861e84f2c02cb786fd1de3cb7f4bfb0c165",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2090%2010:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,33 @@
+{
+  "code": "KCS 57 95 45",
+  "latest_key": "2017-08-23-942",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8601066e3125cb884435d93490917cf73bf9f3c2c98f0584b6292700dfa7042b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 45",
+      "derived_sha256": {
+        "catalogue": "7dafd5b2d26a875115a33ed9705aef847a951ec86c1982db075f4a01d5540ab5",
+        "keywords": "0c7287dff27414b52b283eb632d685c1b870f9168be5d1a2abebcf28c9fa6f1c",
+        "references": "ac0df29831f862e6ea2118aa29a6a42fa5bedb1911cde411b272617e9294ae0c"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-942",
+      "latest_markdown_sha256": "2ae531e3116c10501e0d297bd61d6ed39cb54a7ac7fd450cc83b68e09aa2e832",
+      "markdown_sha256": "791e2d77154754a02e07062190e8f6ccb713581c44ee013046b75ad0ed384a2a",
+      "media": [
+        "51cecd3a289e56eba78861cdc9e15af9791866cebb92cab2fe858c431fc523ef.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "상수도공사 유량계",
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 39,
+      "source_id": 942,
+      "source_sha256": "6fed9101e0ad4bb1c90448ba36f29fee8168c1171963f1e07f2c14f69d064bfb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2045:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

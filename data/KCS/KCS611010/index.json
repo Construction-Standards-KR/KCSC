@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 10 10",
+  "latest_key": "2017-10-27-962",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "174d1f62251f37aeeaf2239f0900e5c1ab891cca96d66c3b0c9be9fc3d05a478",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 10",
+      "derived_sha256": {
+        "catalogue": "2beca02f7d85d54a74058776c392249d56e67c0e8ee19e1bc9baa0a97dc5520b",
+        "keywords": "cea97ec1012978699976ae404abcde4a2218ec4b477da7211bf71d4642f98937",
+        "references": "80d45d6ba375bf30fe4e7ec106eeef631ae9117af55832e7d664e6726d3dc26a"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-962",
+      "latest_markdown_sha256": "5cfeb202ff94bd07de8d7c2380a9689d064ae0bf2e4282d1b264a231bcf0e289",
+      "markdown_sha256": "5cfeb202ff94bd07de8d7c2380a9689d064ae0bf2e4282d1b264a231bcf0e289",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "현장운영절차",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 153,
+      "source_id": 962,
+      "source_sha256": "98d000381d8b90ee60914fba534168861b32d2f42d439fc9b08fdbfa4a365fd6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2010:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

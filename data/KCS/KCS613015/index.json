@@ -1,0 +1,31 @@
+{
+  "code": "KCS 61 30 15",
+  "latest_key": "2017-10-27-981",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8f2c8b9b3aea85b011b2fa2a36de011b6450a9a21c89b3890a0804026498eaad",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 30 15",
+      "derived_sha256": {
+        "catalogue": "ccebfdd9ef8823a9e82595ca05b77e4970c5827dff85d3f40fdb3d4f13c3036e",
+        "keywords": "01bda6e485919a4c966a58e19c062ce53cc982667ec59de01900af58289b6364",
+        "references": "16e8516ad87b8c4891de9893ec44354488b9dddb0fb3bdfb1de36dc0eb6a4395"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-981",
+      "latest_markdown_sha256": "0b8435f91fe9983b5ff041a3e81e43ec1d17276b8e63852fed6587a1704290cb",
+      "markdown_sha256": "0b8435f91fe9983b5ff041a3e81e43ec1d17276b8e63852fed6587a1704290cb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "물받이",
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 3,
+      "source_id": 981,
+      "source_sha256": "c76a0a746b6ffec4cb3e1d302f6f78659adb0e34a6efc60b6f2eacdacdcc46b3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2030%2015:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
