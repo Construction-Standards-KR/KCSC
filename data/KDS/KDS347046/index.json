@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 70 46",
+  "latest_key": "2024-12-10-5504",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a59554284e958d6575e79d36376d7ff0b46116d392f6caaca647b172fe868221",
+      "api_updated_at": "2024-12-12T13:10:00",
+      "code": "KDS 34 70 46",
+      "derived_sha256": {
+        "catalogue": "326f67a860d4cc2141fdbd27c677e2d64a179e4c1c706ce55dd5436402099ff7",
+        "keywords": "24c602cfbbb7670e5c9d10e82e8a1f91a5f9d37251399aab687ea6d8d8c91c85",
+        "references": "f62473a1ff669a4ca73e3b6e082af1f8ceb25fc451d8fe9fe10e9de54fa47322"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5504",
+      "latest_markdown_sha256": "f14960d4e8316f014965af94bc780c30075b429594685062cdbccf834c03e922",
+      "markdown_sha256": "f14960d4e8316f014965af94bc780c30075b429594685062cdbccf834c03e922",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥상녹화",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 127,
+      "source_id": 5504,
+      "source_sha256": "af93795f65670f4e0e8845a51cf862b3fa8b421a4dfbb93086176f0cdb705dd8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2046:2024-12-10",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

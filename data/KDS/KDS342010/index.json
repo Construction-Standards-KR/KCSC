@@ -1,0 +1,34 @@
+{
+  "code": "KDS 34 20 10",
+  "latest_key": "2024-12-10-5473",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8bc72285bfbb6b0ffe135996d320c1979140e02f1984cfb7eabd5d2bb70dcde1",
+      "api_updated_at": "2024-12-12T09:29:00",
+      "code": "KDS 34 20 10",
+      "derived_sha256": {
+        "catalogue": "9a276346989104788cc0b1f96cf301e4755d12775dd92af9a7c13179d64a7cea",
+        "keywords": "0de14b7231e96e6c71436c2cd369178b76828a767ec85a7621f2dc5fe5485a8b",
+        "references": "002fe94aa5ee51ce942fece1860cdec6c23b11e75831fb8bfe1c6003d30097b4"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5473",
+      "latest_markdown_sha256": "7f761d2a1ce704876a5d83059cadeed88bc15f6bd5b0d35923f938f7a3e70798",
+      "markdown_sha256": "17b631fc6b8c38f01f07ec5b45684651c276993fd340f8256622bc6bb71f1858",
+      "media": [
+        "6d463460095bb25bebdbc5959288be302764ef23979d5b94a13614723affe2b0.png",
+        "86043809be0ca0c2ab43ad586261c5f959c2bc40336298ecb1b24d3d8d5ae5ce.png"
+      ],
+      "media_occurrences": 2,
+      "name": "지형설계",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 115,
+      "source_id": 5473,
+      "source_sha256": "09050ba7879b68384ee53e65021c9ed37435b271f285b65ed402b7a9a297022d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2020%2010:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

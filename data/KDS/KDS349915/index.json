@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 99 15",
+  "latest_key": "2024-12-10-5510",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d845a03c2a625b0d609befb9b35553946815467023bce5ff0c902b16dec7b7d4",
+      "api_updated_at": "2024-12-12T13:27:00",
+      "code": "KDS 34 99 15",
+      "derived_sha256": {
+        "catalogue": "6a0e08360f7bee1546e6bec196a8984a7fe2628c85d531dd3889fc83179e9bcf",
+        "keywords": "c90860285178ed857d7ebe6062905e144f7fafefdd5be956bc133a7e69a83131",
+        "references": "1688e9b62ada64cf05d04613412a21fdc4bf09fa58dd4f845206bc7792d64871"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5510",
+      "latest_markdown_sha256": "4e187ba1d11137702fb15eeca1306c4b162c5aeb89ca207dc38cac7e67b1039d",
+      "markdown_sha256": "4e187ba1d11137702fb15eeca1306c4b162c5aeb89ca207dc38cac7e67b1039d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시설물 관리",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 42,
+      "source_id": 5510,
+      "source_sha256": "586425fb35e4a8a36637fdb6d8084ce6811ab5f32127ae738c56f8bb3fded70a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2099%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

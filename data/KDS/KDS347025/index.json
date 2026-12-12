@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 70 25",
+  "latest_key": "2024-12-10-5499",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f2ab016bfe1d64cb645a2ada20d67a3c386cf23be5573861001a777e47a823c8",
+      "api_updated_at": "2024-12-12T13:08:00",
+      "code": "KDS 34 70 25",
+      "derived_sha256": {
+        "catalogue": "934d0368feb9fb2821d4a551f35bbe94739362d3ba3bab4dc31e5ccc5f09c3e6",
+        "keywords": "a82a1d9ee8ed1d9b0c5bd1f380af853ade153a19721324394e611071feb25a84",
+        "references": "e8c9ac5d8dc97ace871d449d43d0d4a71b64e69998d6f7ce64c59670f129fe57"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5499",
+      "latest_markdown_sha256": "e8f8cacb71477a15ad11b6f46d79333a17f20546ea31a501a95d124af4b4c0b9",
+      "markdown_sha256": "e8f8cacb71477a15ad11b6f46d79333a17f20546ea31a501a95d124af4b4c0b9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "훼손지복원",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 26,
+      "source_id": 5499,
+      "source_sha256": "09591dff54bf0de5b822930cb3756d370f9a5d089bc87c22b6bcb7d42f042f20",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2025:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 50",
+  "latest_key": "2024-12-10-5490",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4dbc6f06c168804a42907be2c1422099df505fcf0d25003556247daf4e7dba51",
+      "api_updated_at": "2024-12-12T11:54:00",
+      "code": "KDS 34 50 50",
+      "derived_sha256": {
+        "catalogue": "fab9034f26d1b4051195380bed4bd9e19abe21a6f66ee549eb6e548859657e75",
+        "keywords": "94ebdf2058407d804112140d47397fd41bb74411a400d57db9cb60e94eb4be82",
+        "references": "ab7038232afc68b4c6a0d7e997838fe8a9462c4fc7e0ac8a907686dbb0ae5260"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5490",
+      "latest_markdown_sha256": "f4a1caba4300e25d89a7daabb7c0ec72cd46d99daa9004d281e018e74ded1bb2",
+      "markdown_sha256": "f4a1caba4300e25d89a7daabb7c0ec72cd46d99daa9004d281e018e74ded1bb2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경동선시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 121,
+      "source_id": 5490,
+      "source_sha256": "2781773b08fe897a42b6ac1cb2ce39bbccef88a9e84f6d029873dfa9bddcd5d4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2050:2024-12-10",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

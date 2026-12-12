@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 65",
+  "latest_key": "2024-12-10-5493",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "58f6944e21df952f23080cb59394b129dc14547cc4c422833dae7c1c650fe4d1",
+      "api_updated_at": "2024-12-12T11:55:00",
+      "code": "KDS 34 50 65",
+      "derived_sha256": {
+        "catalogue": "ec41591f9bafb695c60af59084ce7fa5943f6c6f14c839c42b63d2505364ba1c",
+        "keywords": "ef1c4a53fdc2da8f30a05e228858c391388e1ea5885b32689489b292da3b53f1",
+        "references": "a4b5b87a1ef1119c19fa52489b3b59630e950cb86bf5d9a8c13422a7e328a32b"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5493",
+      "latest_markdown_sha256": "2fece8fe747ae2fa9c0e19cced53c1b53f0b615544d44ce6f84c0429be6298f3",
+      "markdown_sha256": "2fece8fe747ae2fa9c0e19cced53c1b53f0b615544d44ce6f84c0429be6298f3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경급․관수시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 69,
+      "source_id": 5493,
+      "source_sha256": "990a8a6086ef0c80224084189bd231721a787fbdd095bae12c0a81305f22fb2b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2065:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

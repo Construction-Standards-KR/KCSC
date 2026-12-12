@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 30 15",
+  "latest_key": "2024-12-10-5476",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "efc92ef52b49f59e9a808f2742fd90ec9c54c84c39c91eac1a36c435abbeef37",
+      "api_updated_at": "2024-12-12T09:38:00",
+      "code": "KDS 34 30 15",
+      "derived_sha256": {
+        "catalogue": "c81dd2b379b3e75d864a770f73360bd37a76e0f27b7d464f8bbbe21538f28bd1",
+        "keywords": "b03cd44580921b718d2d6625897ba47639d69ce69bc22a1a6b7953c6d757af72",
+        "references": "458ddb86f25ddc3e59da7b5e77846aa10c49ab4e4c02e21feca5fcaef727360b"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5476",
+      "latest_markdown_sha256": "29d1620ac496e0e6d37758d2a097b01bec5619660236441d0316fc9446e6f006",
+      "markdown_sha256": "29d1620ac496e0e6d37758d2a097b01bec5619660236441d0316fc9446e6f006",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "인공지반식재기반",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 85,
+      "source_id": 5476,
+      "source_sha256": "8bc02471d77f9c265d0f3e41b7e9befd4250af33ca5933b5b57ccce33b3fc86c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2030%2015:2024-12-10",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

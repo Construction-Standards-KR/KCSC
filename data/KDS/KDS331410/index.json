@@ -1,0 +1,62 @@
+{
+  "code": "KDS 33 14 10",
+  "latest_key": "2026-02-23-5832",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa816aec76ff8a48170197933360bdf92f87fa96a7b5f973795086ce92b9189d",
+      "api_updated_at": "2026-02-23T16:44:02.960637",
+      "code": "KDS 33 14 10",
+      "derived_sha256": {
+        "catalogue": "0d74fad4ab5054d6260da80addb82d356184040f68a41d876382997a98eba733",
+        "keywords": "23ad88a665159d665017553c4e319fe6a66bfcf42d925c68546c35d7837c4e55",
+        "references": "2e553fad0d72305955ee52767d6ced85d84d832aa3995f87cbc64f53c244af2d"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5832",
+      "latest_markdown_sha256": "0cae1d86cc1167e96082fd418cb8685db6531026fe24bff51e1608e78a282df9",
+      "markdown_sha256": "bfeb835d22603e5044d2ac48e2ef93183599b5ccfb2284995cd4d1251b5f7ffb",
+      "media": [
+        "00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif",
+        "04c9ef12df16590e48f0ab80cd6c24a115f9572b3f93dbd08ef21f21e554adc3.gif",
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "1fb7d812744873cfa88d2410e5ebe9148ec74f73d9534301b786b8ed743c83d3.gif",
+        "240445bb41c206ab3bb03584ccadfd4acf83f3c1c00b99143302cb057e0a2baa.gif",
+        "2d2f8e3a113d9e8e42466cb0cbd8c227182019e4b6ea41110d4ff06aabbcfac0.gif",
+        "30fff2f6e14232661f82d5a38c9330733620f3fda2617333257e624c2320e640.gif",
+        "3c5fc3a4bef07173b0d7a7982c904d386e589f581f02a407ef0883dafe5729ca.gif",
+        "463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif",
+        "555af844fb2a7cd1986c48b275639836fe7ec4651bca2d1f43c92239e75b2556.gif",
+        "57a907b49487905b33d8375edfc48e1c0eb6e63b139ea63bce6b9bcbea335108.gif",
+        "582aca538ba3c1792d5787b3e6de3657cb0164ed6e4a3289ce516599e37501ac.gif",
+        "62d993eef7deb7c1873deeb49b994303c56a1e51c4211450ad336b99e572008d.gif",
+        "66faaf1009d77dd2dad0f1709841ca1bcc755b79633faab211a5140b8ac17c13.gif",
+        "6c58b989849e9559a0f21f6eae05e097230ae6186d199587d204a3ad108170ab.gif",
+        "6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif",
+        "794bda1f12509d7e4a84c6f261c19bde24e745ce622288eebd3994a76d93e1f3.gif",
+        "7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif",
+        "86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif",
+        "8ed25cd53da829a2191ef315c49b39683c87ad077e8d21c75bb674e09f30a985.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif",
+        "b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif",
+        "cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif",
+        "cf882127c739f4d83b7c41ce16526ddbee7afd3bfec257e1fb903843aabf4bc5.gif",
+        "d105b8dcd58152aae865027a871ed6e527515f8e722ae589d1893c9cb954fa55.gif",
+        "d507f15db22e8d0006900a984aa93852e51aeadc5dadab87526027123382c664.gif",
+        "dbdf8ae09585af4972bffb16272856341c983b175439a1950756aa9e639bcf79.gif",
+        "f02e9abe8a79bf3eae290127200eee7774750b596ace43f4e5c7a76dfe6a41e6.gif",
+        "fc3484b89213f690ba981455ca072a41dfa6c209fe8d00ef784e9b5fdeb00878.gif"
+      ],
+      "media_occurrences": 48,
+      "name": "산업환경시설 구조설계기준",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 266,
+      "source_id": 5832,
+      "source_sha256": "02c2263892c128d589286c8c8bca7d4829bfd0a7dcc6fcde2ef8166982fb0dc1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2014%2010:2026-02-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

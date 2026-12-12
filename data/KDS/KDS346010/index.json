@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 60 10",
+  "latest_key": "2024-12-10-5494",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7153199d4037ea5895ca9c9b472f041e8a301ce0010b4bb737686a343c2a1713",
+      "api_updated_at": "2024-12-12T12:59:00",
+      "code": "KDS 34 60 10",
+      "derived_sha256": {
+        "catalogue": "9506c999de31ab2c39a1597cde8610e51247f70ba0844dae8469d0717eb79c4f",
+        "keywords": "eb3b68b32f48388e583852f44ad92fcc66195d6d352c244b777319fab57179c0",
+        "references": "b21e91c731dcaa52614cd1f564a1151445eb314689886ff805db615ba7dd89f4"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5494",
+      "latest_markdown_sha256": "29e7487b04cae8f70286d2f2528caeb978c30a7e0f4411e09384068bc8a4e8f0",
+      "markdown_sha256": "29e7487b04cae8f70286d2f2528caeb978c30a7e0f4411e09384068bc8a4e8f0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "보도포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 81,
+      "source_id": 5494,
+      "source_sha256": "fa0af30b2effdb51097ee950b93fcf9df59e3a37cf39c32ed1df5df92435825a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2060%2010:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

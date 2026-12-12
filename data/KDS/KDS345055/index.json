@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 55",
+  "latest_key": "2024-12-10-5491",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b8d036a34c8f0571e5c90ed3398750a09cd6b89d2172f9ea9399131167a92d76",
+      "api_updated_at": "2024-12-12T11:55:00",
+      "code": "KDS 34 50 55",
+      "derived_sha256": {
+        "catalogue": "3f7668ed5c592475bd1fba25e13f29c06d69349c6e2d816ded6a0203c29a8edb",
+        "keywords": "83437a9f576854588a58f119449fd3cae33e24e8fa2de6b2be400628d8a0db75",
+        "references": "a61c9d4449cfa13a2141e472e350521966a709929396ed6fece87ea4ca2132ae"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5491",
+      "latest_markdown_sha256": "1b38c0459d61fc18485da620b4c1f262d811f82bc6dbec570dda8b6f90c5442b",
+      "markdown_sha256": "1b38c0459d61fc18485da620b4c1f262d811f82bc6dbec570dda8b6f90c5442b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경관리시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 149,
+      "source_id": 5491,
+      "source_sha256": "8a21aab9143337861b3b45f095ec236dc170a5db5b35983bfc675607c20510de",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2055:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

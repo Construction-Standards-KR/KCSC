@@ -1,0 +1,47 @@
+{
+  "code": "KDS 41 10 10",
+  "latest_key": "2022-10-11-5021",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5e72c2a85025b6c8cf726d8e2d9dc79923837c3ecb22f7cd6f660707aa385861",
+      "api_updated_at": "2022-10-13T18:00:00",
+      "code": "KDS 41 10 10",
+      "derived_sha256": {
+        "catalogue": "5a7b164e73ba5589fb338c31279588747a684d477c77440b2bd0b6ac8bd79f7f",
+        "keywords": "75ce78670716a141f321e3b5c975f159b96f1863e1533dbfb68042e16182334f",
+        "references": "d82804bb3b82363f6209b6259a9490856df687ccb22336fdf5ee6e178f543274"
+      },
+      "effective_date": "2022-10-11",
+      "key": "2022-10-11-5021",
+      "latest_markdown_sha256": "bfbd3256e1d40cbb24a115697b10c166141e462370c956713f80f30c6422f87e",
+      "markdown_sha256": "f072b7db9cd89fadcbe36d5802a11a3664295afa5683e9781795f00f55b9b61a",
+      "media": [
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "23b1624aa65d512eb66786ac2a2a834a830638942e540e5ca349f49513da5c17.gif",
+        "3e1343df4bdc01b820d6619f1e155f9e3949c6d0965963f6eb21704fc6627de0.gif",
+        "430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif",
+        "6eacd1aa8c27db21cddd3ec63949e69300f9e2b3916917edfd96f1fdfb93c2d3.gif",
+        "79384ee3f7d1b444ae4b7d53f0605802380907687bf7a89e6028ab11d506e9a4.gif",
+        "88795505bf864501634faff1a701ce437d8901c18eb7c18df3f8367ef2612b59.gif",
+        "9b5e24978a56014706454e98a4f8a80b2f97558350e3cbd122ebf479b364b1a2.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif",
+        "b39483dc6590d70d5495283fd371d196ffc2a564e57374242aacb22408a98d8a.gif",
+        "b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif",
+        "c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif",
+        "df74a0a373cf23921a23feb51a15001beb23fefdb119a2a8d8f43a61b5b7850e.gif",
+        "fd685075f72ab8c7dc39dc525aec79dfeb970152480ccf9765cff3f119db90bb.gif"
+      ],
+      "media_occurrences": 21,
+      "name": "건축구조기준 구조검사 및 실험",
+      "revision_date": "2022-10-11",
+      "ruleunit_count": 182,
+      "source_id": 5021,
+      "source_sha256": "8f1380a2afaffd912a202482f70026b34e32bb986ee839dc92fc501c8fd90caa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2010%2010:2022-10-11",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

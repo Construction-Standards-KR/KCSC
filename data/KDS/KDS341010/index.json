@@ -1,0 +1,36 @@
+{
+  "code": "KDS 34 10 10",
+  "latest_key": "2024-12-10-5472",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "30dfc1c8c2f3e9293cdc9c3e48d6f24295fd51213b8a2bd52c3557084c18d853",
+      "api_updated_at": "2024-12-12T09:28:00",
+      "code": "KDS 34 10 10",
+      "derived_sha256": {
+        "catalogue": "398834525fbdaf92a9bed7242bab27a850c7795b945f5056e1bfd943f1a04c13",
+        "keywords": "e1e7ef0b22e375c77b671d79d3d7bf91e2f71000cea74cba76cbc80b775d76ac",
+        "references": "b340569e74fae55bb204aa3df09038bbda2125dfa48f67764b974002a9ba1056"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5472",
+      "latest_markdown_sha256": "7e80c6586aeb7ae7210ad7b7dfe084cf562733ffd2b801ac81b838dccc117424",
+      "markdown_sha256": "03856d678b1c5c34cc34df9660a087509b31eeeefe4392a776528e552e2dde76",
+      "media": [
+        "5cea228b19b326b5ab7a718d5d78b126048b4f5db358f0749f770e8e5c55ed70.gif",
+        "74a9177b85e7d2ff54b8c5be3d96b714a0f433c16c7e604e52cbc98e2173e66f.gif",
+        "d54a574dc0da2e66da93adc9f18b2592d71c04ac3b5b4ad576383a591d913509.gif",
+        "e2d102a3ff02be68046eae55466811e2890d6b6e03f7ead3ea6f41baae8d27ca.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "조경설계 일반",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 642,
+      "source_id": 5472,
+      "source_sha256": "5a22e287b6423e09d42bee1bc148413d058d78b2b255f207d5de73273d6a127c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2010%2010:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

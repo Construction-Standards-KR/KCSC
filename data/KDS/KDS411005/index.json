@@ -1,0 +1,31 @@
+{
+  "code": "KDS 41 10 05",
+  "latest_key": "2024-12-24-5711",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1c6cae99091b57ff54b78b25a82cbc9d7530441aa08c59bc0716169fd49e99ce",
+      "api_updated_at": "2025-01-02T09:34:00",
+      "code": "KDS 41 10 05",
+      "derived_sha256": {
+        "catalogue": "331c96b5bdc54b83807b8b105fdbb1cb9828cccc9cda7a834026a669358d6bbf",
+        "keywords": "4d56a1677ae0c66bb51822b556078531b1c7c47fb8884822d67593d1adba9075",
+        "references": "56f444af9c1b38a3c892b133e0a650b7fdcd8747c3f0894542a0e0ef65f4bdf4"
+      },
+      "effective_date": "2024-12-24",
+      "key": "2024-12-24-5711",
+      "latest_markdown_sha256": "235d0d61087a7126a1ac80aab13e054a488c693869768ce4a310be8c553a8152",
+      "markdown_sha256": "235d0d61087a7126a1ac80aab13e054a488c693869768ce4a310be8c553a8152",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축구조기준 총칙",
+      "revision_date": "2024-12-24",
+      "ruleunit_count": 98,
+      "source_id": 5711,
+      "source_sha256": "dabc1c7a0c6cc64afcf34dc3afdbceb1a58516b663c6aec6a6b8d92d8b465e75",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2010%2005:2024-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

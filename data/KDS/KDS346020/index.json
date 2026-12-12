@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 60 20",
+  "latest_key": "2024-12-10-5496",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b33f9852a5478520516df481a8637d21fba995bdd840c6796ad982877d29cf6f",
+      "api_updated_at": "2024-12-12T13:00:00",
+      "code": "KDS 34 60 20",
+      "derived_sha256": {
+        "catalogue": "a0ec3f3a955cf2052bbdd33924355f616864a5ae9ad6970cf47a372e9a2154f4",
+        "keywords": "6c588228eb9b91d8b588f66ef6531005911941f4bb8dfc66215cebd592722335",
+        "references": "8425e95860c0e6eb694466114db72f65e3fd51d1b756ec70c37b80c8c34e5912"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5496",
+      "latest_markdown_sha256": "b1b2ac5b8ffc5de3dc91f71f88dce835d2cc0c2bd014e8a8a94b0164c2cb52c3",
+      "markdown_sha256": "b1b2ac5b8ffc5de3dc91f71f88dce835d2cc0c2bd014e8a8a94b0164c2cb52c3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "차도 및 주차장포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 29,
+      "source_id": 5496,
+      "source_sha256": "f0e92b2ca326a62a5255ea09cc8f4ac1b47dee06d15a5d33e80df0205e402d8e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2060%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

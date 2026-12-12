@@ -1,0 +1,40 @@
+{
+  "code": "KDS 34 70 20",
+  "latest_key": "2024-12-10-5498",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7c68b5ba4247a883bc44e064378651b4840b8d6b2dc5f33fb7a75e534c128071",
+      "api_updated_at": "2024-12-12T13:07:00",
+      "code": "KDS 34 70 20",
+      "derived_sha256": {
+        "catalogue": "2ee247e1fd7079b44c49bf2d0f046d11484fb6da8a7d8541f41862d466ecb08f",
+        "keywords": "3f65f7746f1c42a87e749e7892f711a2103b10a1bf6cf713c73f01c8b5401019",
+        "references": "06b88fbdf01e46cdb91c915985ca2a5e7c36f68fdc47744a18d18d81ad6e1c2e"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5498",
+      "latest_markdown_sha256": "fbf06881ff91436a2f0ba1f152d745a40e4831e7b2ccd909c0e77d3692dd14d2",
+      "markdown_sha256": "61f513b1a2959304335bc5d6869cdf78a931d94c027a51ad17914df2d5d5908e",
+      "media": [
+        "286789050d1ec12513c1a4bb1af5a26df35556c0c8ddd2463acaac92d851adc2.png",
+        "3e5f8e3163717a68e443fb30197c1bedf5122c8d8ae5f39eb58b5b3eab94b5df.gif",
+        "4c244f98873954acdb33adfd707ef1ddb5b368620b67379797d8019707dd4fe0.gif",
+        "79d4f93472cec34208832903bf9d1f370d123dbb69e4c9f660c5bf50b936695e.png",
+        "b4a0ea9440719ef0b51304cf9fe771265e47d25fc9d0ea94ab6d38a6f2f91ec6.png",
+        "c53448ff9feb7bdcbae3091a64fcd3ad715730a59745e7d4dc12e7ec335873dd.png",
+        "c78da7f056baff7574b88676c7c1000333b048267ca2fda74aa02f0d97472a51.png",
+        "f9bcdfb18dee193cc7b5b42f58580f0253009feecd79039e3baea1a455248ade.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "생태못 및 인공습지",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 212,
+      "source_id": 5498,
+      "source_sha256": "a30b7e55147b22ef8f8bba8a9db7e04ba0caa41ee30081f4979b547450744f5e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2020:2024-12-10",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

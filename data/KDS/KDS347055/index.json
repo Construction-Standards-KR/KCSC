@@ -1,0 +1,33 @@
+{
+  "code": "KDS 34 70 55",
+  "latest_key": "2024-12-10-5506",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0b513c751b4d29f4384dacf187ff043f1d425b76c9084b91ebb33b8d927bd375",
+      "api_updated_at": "2024-12-12T13:10:00",
+      "code": "KDS 34 70 55",
+      "derived_sha256": {
+        "catalogue": "c8bac6bfa09de32883de38a9214a0c679c6b860fc5d9ce10b5bcb7effe3a2597",
+        "keywords": "b7a01edeac5069c2038865875978e6c09c86fb35406f75934cb547c4670b733c",
+        "references": "4595ad56037f9d6057420054609762760a60ab9f9394f0849e66e4470dd7a267"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5506",
+      "latest_markdown_sha256": "d4c2c1e00a4573537134c2532ccdef4b1c693b2fc4fe7728468fccfa4d8135e6",
+      "markdown_sha256": "0ded4cae77fcf6d9a1b816de87d9690e6abffde4c4cd683659787a3fc9d7fcc4",
+      "media": [
+        "1b830ac7e6081f65b7c2632fe404c14d4b2b4c6ee1cfa5795a11d9c7862e0f03.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "환경친화적 단지조성",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 399,
+      "source_id": 5506,
+      "source_sha256": "437f310b772467ce8a495ed3f9a55f3c3d8aadb9a482b0ac58ec9b1de11d9ff3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2055:2024-12-10",
+      "table_count": 14
+    }
+  ],
+  "schema": 1
+}

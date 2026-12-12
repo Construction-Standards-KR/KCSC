@@ -1,0 +1,388 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS346020",
+    "key": "2024-12-10-5496",
+    "revision_date": "2024-12-10",
+    "source_id": 5496
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0101",
+      "keywords": [
+        "목적",
+        "차량통행의 원활한 기능유지를 목적으로",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0102",
+      "keywords": [
+        "적용범위",
+        "지표면과 차도",
+        "주차장의 선형을 유지하기 위한",
+        "포장",
+        "경계블록 등의 설계에 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0103",
+      "keywords": [
+        "참고기준",
+        "도로의 구조 시설기준에 관한",
+        "규칙",
+        "KDS 보도포장",
+        "SPS",
+        "KAI",
+        "가열 아스팔트 혼합물 단체표준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0104",
+      "keywords": [
+        "용어정의",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_0105",
+      "keywords": [
+        "시설물의 구성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0105_01",
+      "keywords": [
+        "시설물의 구성",
+        "차도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0105_02",
+      "keywords": [
+        "시설물의 구성",
+        "주차장"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0105_03",
+      "keywords": [
+        "시설물의 구성",
+        "경계석",
+        "경계블록"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_0106",
+      "keywords": [
+        "설계고려사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_010601",
+      "keywords": [
+        "전제 조건"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010601_01",
+      "keywords": [
+        "전제 조건",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010601_02",
+      "keywords": [
+        "전제 조건",
+        "도로의 구조 시설기준에 관한",
+        "규칙",
+        "별도의 규정이 있는 것은",
+        "그에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_010602",
+      "keywords": [
+        "설계 일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010602_01",
+      "keywords": [
+        "설계 일반사항",
+        "아스팔트콘크리트포장에는 교통조건",
+        "환경조건",
+        "노상지지계수",
+        "서비스지수 등을",
+        "강성포장에는 교통조건",
+        "응력조건 등을 고려한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010602_02",
+      "keywords": [
+        "설계 일반사항",
+        "나머지 사항 KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010603",
+      "keywords": [
+        "포장의 구조",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010604",
+      "keywords": [
+        "포장구조의 설계원칙",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010605",
+      "keywords": [
+        "시멘트 콘크리트포장의 줄눈",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_010606",
+      "keywords": [
+        "경계처리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010606_01",
+      "keywords": [
+        "경계처리",
+        "보차도경계블록은 차량의 바퀴가 올라설",
+        "없는 높이로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010606_02",
+      "keywords": [
+        "경계처리",
+        "그밖의 사항은 KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010607",
+      "keywords": [
+        "배수처리",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010608",
+      "keywords": [
+        "식재수목 주변의 포장",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_010609",
+      "keywords": [
+        "포장의",
+        "포장의 폭은 포장재료의 규격과",
+        "줄눈을 고려하여 결정한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0201",
+      "keywords": [
+        "조사",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0301",
+      "keywords": [
+        "일반사항",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_0302",
+      "keywords": [
+        "품질",
+        "성능시험"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_030201",
+      "keywords": [
+        "포장용 아스팔트",
+        "포장용 아스팔트 재료 관련",
+        "사항은 가열 아스팔트 혼합물",
+        "단체표준 SPS",
+        "KAI",
+        "준용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_030202",
+      "keywords": [
+        "기타 포장",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_04",
+      "keywords": [
+        "설계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0401",
+      "keywords": [
+        "포장유형 선정",
+        "차도",
+        "주차장은 현장여건에 따라 아스팔트콘크리트포장",
+        "또는 시멘트콘크리트포장이나 기타 포장유형을",
+        "선정한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0402",
+      "keywords": [
+        "차도용 포장 구조",
+        "아스팔트콘크리트포장",
+        "시멘트콘크리트포장의 단면구조는 노상토의 설계",
+        "동결심도",
+        "교통량을 고려하여 도로의 구조",
+        "시설기준에 관한 규칙에 따라",
+        "설계한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_0403",
+      "keywords": [
+        "차도용 포장면 기울기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0403_01",
+      "keywords": [
+        "차도용 포장면 기울기",
+        "차도용 포장면의 횡단경사는 아스팔트콘크리트포장",
+        "시멘트콘크리트포장의",
+        "간이포장도로는",
+        "비포장도로는",
+        "기준으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0403_02",
+      "keywords": [
+        "차도용 포장면 기울기",
+        "차도용 포장면의 종단경사는 도로의",
+        "설계속도와 지형에 따라 달리하며",
+        "도로의 구조",
+        "시설기준에 관한 규칙",
+        "종단경사",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346020_0404",
+      "keywords": [
+        "유지관리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0404_01",
+      "keywords": [
+        "유지관리",
+        "포장도로를 효율적으로 유지보수하기 위해서는",
+        "노면을 종합적으로 평가하여 계획적인",
+        "유지보수를 시행한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346020_0404_02",
+      "keywords": [
+        "유지관리",
+        "예방적인 유지보수의 관점에서 포장의",
+        "내구성을 확보하고",
+        "포장의 구조기능을 유지하며",
+        "안전과 쾌적성을 유지한다"
+      ]
+    }
+  ]
+}

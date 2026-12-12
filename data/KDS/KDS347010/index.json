@@ -1,0 +1,40 @@
+{
+  "code": "KDS 34 70 10",
+  "latest_key": "2024-12-10-5497",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "92b03f63bbd9392702a24b57ba62dbae80e82f8fa2d0d14e97d5e811f983c340",
+      "api_updated_at": "2024-12-12T13:06:00",
+      "code": "KDS 34 70 10",
+      "derived_sha256": {
+        "catalogue": "43e290e31568b1d4e4b3f796f1905c4486ff8aad114b991ba7c129dcdfaf3bef",
+        "keywords": "6721a74b1ce5bceb128349208f6d73a49b23a44e0adc2f059a9c5f15ad76457e",
+        "references": "5186332c2642c9d67828011e07772d4d575c9ccc8688aaa783d00f73dc12c1f2"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5497",
+      "latest_markdown_sha256": "5629b2cccad65b442ce67ebac90f2a8e6b2c03317b5adb93c083a308d2b304f8",
+      "markdown_sha256": "b7479567aab2a46dcd7ab405daf16dca6955e5801806caa013e2534155088e18",
+      "media": [
+        "0551dc150e2267c29d57fe5fc7f13ad7f1bb3bf3c028515999d2012d8c0f7d65.gif",
+        "1b459f0c7b39b271a1ab8081843c4e8995cdd6bf6a18e00c4600ad067d95c623.gif",
+        "287e6d9184e48af8850c747f2d25e1672d06cc5c6da3d9f3169a8629b9aefc90.gif",
+        "948e118019b72f86ed164d17feded8b5e5c5e0537fd25d548efa8aa7d0cae165.gif",
+        "9740bccc16474797780b8a9e23a78ac92526f8f0a4f46374c051168fb8e59c67.gif",
+        "a94feb98f62716170dacb75091b5db5fbdaa7e62b1513e5bf3edd50ebb2bcb1b.gif",
+        "ba70d88910ef06ebb50eb75bb11407a7f869cdf0733561b5a6d981812f22d172.png",
+        "d50519c232218f0c129e36c81fc552acdf741f0a7a6a426b5124b9631c93d8b2.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "자연친화적 하천조경",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 305,
+      "source_id": 5497,
+      "source_sha256": "f1eb395d6c07e8415eda72cca3f5694caf8f8db6718d110f08b1ad9541b30148",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2010:2024-12-10",
+      "table_count": 20
+    }
+  ],
+  "schema": 1
+}

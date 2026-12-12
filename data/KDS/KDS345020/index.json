@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 20",
+  "latest_key": "2024-12-10-5484",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dd4a12a11b8728a857d385c47086e2cccb3bf97a389ec7187b3ffcbc38aa5093",
+      "api_updated_at": "2024-12-12T11:52:00",
+      "code": "KDS 34 50 20",
+      "derived_sha256": {
+        "catalogue": "1e9330730582c8d68167d5181cf56e828434d7d3f1b1cecea98d4f94e85f7abf",
+        "keywords": "b9b9090dd3231b30643832a49a706b79f98bc1829689428567471c9c838018d5",
+        "references": "2dda96390df6254043a4838694fad3a01567b43af77b6aa14e765e932d0403bb"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5484",
+      "latest_markdown_sha256": "5e2484022219406cbdfb4ae2d87b2dc9194e7917ccdbcbc936c9817b443785e4",
+      "markdown_sha256": "5e2484022219406cbdfb4ae2d87b2dc9194e7917ccdbcbc936c9817b443785e4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "안내시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 75,
+      "source_id": 5484,
+      "source_sha256": "a42dc135ee3aab74058ff038bd54a8f09459eb56b764fe53d4af3c11c22f5aff",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

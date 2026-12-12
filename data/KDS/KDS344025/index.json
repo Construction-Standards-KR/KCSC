@@ -1,0 +1,43 @@
+{
+  "code": "KDS 34 40 25",
+  "latest_key": "2024-12-10-5481",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "307aee278f5ad05cdbf8995813bd9cfc21f8d97458d772b5d483f07fda42f780",
+      "api_updated_at": "2024-12-12T11:41:00",
+      "code": "KDS 34 40 25",
+      "derived_sha256": {
+        "catalogue": "13d4e7bb67ce90687e128b4a7a89e02b24eb4bc6d3451f58f77d975878c948dd",
+        "keywords": "e161c352ebdf0f47e7d4b7351621640e668cdc344a611c3e127ede248b3d8681",
+        "references": "ac114f8636d3a7cb906899fb5665d994b4d3e0612e0f200423ac987e5623f026"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5481",
+      "latest_markdown_sha256": "7f54b430d526e9b8e3345f9feec1e3990a5115716708458dc234d2997e26d7d7",
+      "markdown_sha256": "afbb26b823d0e1ba89d761ad0b973f7dcf1bcfcdadb3311f072889ef01ba5e18",
+      "media": [
+        "53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif",
+        "6924b45c0fb6c077918a2cf8c89ad416931e28898cc50eccca5df1c86f86a3a4.gif",
+        "767f65a0f04158400763ef6d49d8dbaee058fc34615c2cf05c59a5d9e30c7500.gif",
+        "78866e652e1eaf934654be5d98941d0b29f1933e501ed50dfe43dc4b87c8dc83.gif",
+        "7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif",
+        "8a3250a5d2be59db81db5c2f07b7ed1368929bc7c36cf111657e9322b89c61b6.gif",
+        "8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif",
+        "8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif",
+        "b63988aafa38516dc67e935ad5692b0d0d4872a74e63d9c53b9a84ff961629af.gif",
+        "dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif",
+        "e178c86e3a6518287e05000f6fb57ac9747d17e3f87035a1b743710471a13cc0.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "잔디 및 초화류식재",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 83,
+      "source_id": 5481,
+      "source_sha256": "875a37e92ac5b22f16df1ce15c91a15d03d84d17689de6722f8e1b3bacd9c893",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2040%2025:2024-12-10",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,32 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS347015",
+    "key": "2024-12-10-5703",
+    "revision_date": "2024-12-10",
+    "source_id": 5703
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "그림 4.3-1",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS347015_0403_11",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "4.3-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 70 40",
+  "latest_key": "2024-12-10-5502",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6b3423c6f72960ee96936cede1b91df6aaf85e1695a0ad177b658734abf5581b",
+      "api_updated_at": "2024-12-12T13:09:00",
+      "code": "KDS 34 70 40",
+      "derived_sha256": {
+        "catalogue": "ae5f1194221d562267631fae2b3e4155c2b5083a5b9c5a40c45ec540c63d8986",
+        "keywords": "8ebbaa1ed335f67f897fa537bd0cedac90128c9d20fc887d882049cef174c465",
+        "references": "ee31ed235e212fdcfd78338d2ba2bb92ff96b7194219bc8cf538db43ec6b6b97"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5502",
+      "latest_markdown_sha256": "bf5fb192b003e8ecc8de0ee956fcaa41a5f4e4522571dcd13e963ba688d1c5b2",
+      "markdown_sha256": "bf5fb192b003e8ecc8de0ee956fcaa41a5f4e4522571dcd13e963ba688d1c5b2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생태통로",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 284,
+      "source_id": 5502,
+      "source_sha256": "ba9eea5f8f557ebc93d77cb6644ea349069aa3720812f632bad0db46fe98ceae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2040:2024-12-10",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

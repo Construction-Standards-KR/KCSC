@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 70 45",
+  "latest_key": "2024-12-10-5503",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a9f21192b8ad0051d555a0838657e6c2e7d8ef1d20940b4e811fe5e0c80b507e",
+      "api_updated_at": "2024-12-12T13:09:00",
+      "code": "KDS 34 70 45",
+      "derived_sha256": {
+        "catalogue": "722ac4ebb0d1aec979bb04e83ac0cfdd223b31db24ac280f3decc64f46c3d102",
+        "keywords": "a8c803fce7c1ea503902f66d19ed5270d6f21959a0ad26810030e3531f06024f",
+        "references": "2a6cd63a004cfbf372002bb09597584c5e2e45691b9fe681773dffd2b535c66b"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5503",
+      "latest_markdown_sha256": "60ad9e56df5c530ae318383943b230722588a5460d272bc68db4d45ec5ab38ed",
+      "markdown_sha256": "60ad9e56df5c530ae318383943b230722588a5460d272bc68db4d45ec5ab38ed",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "입체녹화",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 119,
+      "source_id": 5503,
+      "source_sha256": "5483cc4804ae3ca16a6a2726698b3fd6f495d1d643132e56ced096ef044173c1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2045:2024-12-10",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

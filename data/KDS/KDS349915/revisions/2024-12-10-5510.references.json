@@ -1,0 +1,78 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 34 99 05 (1.1)"
+      ],
+      "source_code": "KDS349915_0102_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS349905",
+        "code": "KDS349905_0101",
+        "id": "KDS349905_0101",
+        "kind": "section",
+        "revision": "2024-12-10-5508"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 34 99 05 (1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS349915_0102_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS349905",
+          "code": "KDS349905_0101",
+          "id": "KDS349905_0101",
+          "kind": "section",
+          "revision": "2024-12-10-5508"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS349915",
+    "key": "2024-12-10-5510",
+    "revision_date": "2024-12-10",
+    "source_id": 5510
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "12"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(3) ~ (12)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS349915_040101_01_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

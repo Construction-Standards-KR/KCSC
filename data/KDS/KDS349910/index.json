@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 99 10",
+  "latest_key": "2024-12-10-5509",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b16f8fdd34ae41144cc9caae08737b1a1c80cf4ec1c71b70cf6ab246d3887f9c",
+      "api_updated_at": "2024-12-12T13:26:00",
+      "code": "KDS 34 99 10",
+      "derived_sha256": {
+        "catalogue": "7de65ca28a4de11143d84f83e3f5daf3f9bc1eec388d912e781220a840cb65e6",
+        "keywords": "a9803dde30a6b81b1faf23d4a01a85c712232e07f553e4ec669da104f4784e08",
+        "references": "4c565b7c2435591af7d953752a132ee5dbf17fda28bfc95e7a68bd414162baa3"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5509",
+      "latest_markdown_sha256": "b83dda1a326357d18337d430e1b14995298451169a71a2930f8ec183ad762c38",
+      "markdown_sha256": "b83dda1a326357d18337d430e1b14995298451169a71a2930f8ec183ad762c38",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "식생 관리",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 140,
+      "source_id": 5509,
+      "source_sha256": "032a88c1f166c5e7778856e0d2209523882de2b9629c1d30ca6e45628e771b61",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2099%2010:2024-12-10",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

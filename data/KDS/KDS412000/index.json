@@ -1,0 +1,57 @@
+{
+  "code": "KDS 41 20 00",
+  "latest_key": "2024-12-24-5713",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b79175465d56515d3d58014c2bed73fcb5c7117e173cd6665d0ee5fa3e2ad1ec",
+      "api_updated_at": "2025-01-02T09:40:00",
+      "code": "KDS 41 20 00",
+      "derived_sha256": {
+        "catalogue": "31eea0d66256cf3f182e5bae3b608ca455351bab56a6365b95a6ee014a49c1a8",
+        "keywords": "305124201e7c0eaf18adf6941d0393f279d588a4909189912c92f82f05f32963",
+        "references": "ae85aeaf1f2b7a0f825b6956dd64c1c12a595766a54112be5e2cbce23c4ecf23"
+      },
+      "effective_date": "2024-12-24",
+      "key": "2024-12-24-5713",
+      "latest_markdown_sha256": "342ac6d8ef9e38d36c10f31a44f57b0dbeb63feefc274dfc8867f37cf90e6d27",
+      "markdown_sha256": "b5bdefd2ef92ddd3805efec3f9587db3be712675bbbddb79999470bc51bec85f",
+      "media": [
+        "0a0d535161a69897a2cdfd64b62ecfccbd91e80c439c196da2aed5aa14141624.gif",
+        "165625df1d8477199bf0dd00c272681f2dec692baf5c220285846836dc1859c4.gif",
+        "16d7ec70b6b04628e572c04f7186e2909db47d7626c3aacae4d9e25eafe9f1ca.gif",
+        "2ad10de7c6f9b4e7320518e828b7cc7c323d9b3787106dcc7bc363c7baed9efe.gif",
+        "2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif",
+        "302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif",
+        "454978b45f8b2c3359a540df5e25c965a9e9d8ef97204bb01d9ea1c7bcd431af.gif",
+        "51a4f96fa1879defdf2f62444c37dceebb5498484c308f217b89668eacfe9a3b.gif",
+        "6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif",
+        "68b8347ee8c27fb2435670feb9b4c39b5b9a34704020a3908548461424c6834d.gif",
+        "724758e9ac9a6ea36294d508d18b73697baba64ac3b83ba92538566e23830cf4.gif",
+        "86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif",
+        "8c22baf5cea6118d5baf616bdd4cba559f0f4273caae2b8fe4d394261ba1296e.gif",
+        "9096b90674323c732fa2e6b30addc16a1b98fff70a3ac1002a12cd5f7f41a5cd.gif",
+        "9f07e2c3baf0855c14a3430fbd013f59d273dd53125cece9f67bc8b53e3ffbf5.gif",
+        "a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif",
+        "bbe9caa81ef0925fbc1ac743c2c6fc5e22413a7533edfb34a5da6d43a7fc8495.png",
+        "c021b8a7784f81c78325ea17af03e1f0cb5b400cbb87394cc2def860bc8a076b.gif",
+        "c35830a9b9c5ae43af3e6d4fd37db4ec95bebcd1477932ce19cc66c3b6398d0c.gif",
+        "c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif",
+        "cb8d7451eec1e3ac331c9fa6ff69c8124444d0e7fa149e68c77107bf31141d99.gif",
+        "d4876546b577618f6ade079e1968ffb3e26956ec21d2774331bb3d9cf6a9de14.gif",
+        "e18914d8014a30bd0f166f83d84b311ef8e5d96e1e21775b7f3075153d7747f9.gif",
+        "e5bbef97284b25446cdf9f2060e4794f3f325b2c5017f871fe6fe77b443432a2.gif",
+        "f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif"
+      ],
+      "media_occurrences": 28,
+      "name": "건축물 콘크리트구조 설계기준",
+      "revision_date": "2024-12-24",
+      "ruleunit_count": 73,
+      "source_id": 5713,
+      "source_sha256": "82761f6414d8ee600fa3f9678b65c58268b7e442b49cc7de687701e85a18b2ff",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2020%2000:2024-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

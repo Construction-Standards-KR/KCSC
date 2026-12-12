@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 30 10",
+  "latest_key": "2024-12-10-5475",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e5a894b95d254c1787bae01a2349b76eebaa2916783c73cd40bd0c8baf98cd4b",
+      "api_updated_at": "2024-12-12T09:34:00",
+      "code": "KDS 34 30 10",
+      "derived_sha256": {
+        "catalogue": "3a10fe8317ca3abe2e406806c8fc56f9660aad0daf8a5bde211ae8db9cba936a",
+        "keywords": "bc33b38bbd714c72f8e7c2872451795a88741471fec9f212b6ff8ac8bc2a3059",
+        "references": "b799358c8743adfc6d360f846c457863dd2681dd98812b4644eec8ecc0e91328"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5475",
+      "latest_markdown_sha256": "46a9abf7a82670695216a2ba7cd81b4c6f4724fdea50d37c2ee09dd210ed9598",
+      "markdown_sha256": "46a9abf7a82670695216a2ba7cd81b4c6f4724fdea50d37c2ee09dd210ed9598",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "일반식재기반",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 43,
+      "source_id": 5475,
+      "source_sha256": "689602e86392cc71bb7eec926a5f9393fc8a507907209cccd5e9a871e9faaa70",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2030%2010:2024-12-10",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

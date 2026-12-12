@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 60",
+  "latest_key": "2024-12-10-5492",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fc9c8b7caabcbb8e57575b990b67727a77f624269314efda7b53a3246dfc7983",
+      "api_updated_at": "2024-12-12T11:55:00",
+      "code": "KDS 34 50 60",
+      "derived_sha256": {
+        "catalogue": "07398fd2765a143b706b37f6da91390fa10cc7a9e9ac4c1c8af8cb046c8667b3",
+        "keywords": "437a944a19674d49523dbd9cbfab51704a6b684e4bcce0aeefa6c79b42f50fd7",
+        "references": "7641be3c0c9e828c92327c9538d8d65a47f49dfa0560a364bfa90d5dc67a8e23"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5492",
+      "latest_markdown_sha256": "198df013dee0f449a58bbe78ba3fbd29f079f979257e1df5d6ee65826677fa04",
+      "markdown_sha256": "198df013dee0f449a58bbe78ba3fbd29f079f979257e1df5d6ee65826677fa04",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "경관조명시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 145,
+      "source_id": 5492,
+      "source_sha256": "6f470e7cd8f45a11896accc2b72144d194710782c7abf45a3b775344bad4fd8e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2060:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

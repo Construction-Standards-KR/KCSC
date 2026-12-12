@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 50 15",
+  "latest_key": "2024-12-10-5483",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a80b168c1bc6d6cd71b362533377fbed5c564fe46a8e18b30b7f3d2769c4788f",
+      "api_updated_at": "2024-12-12T11:51:00",
+      "code": "KDS 34 50 15",
+      "derived_sha256": {
+        "catalogue": "fef8bfa86427d5de70b887589f53ffef6b0ef75429322830eeda383a1166eb65",
+        "keywords": "8e47c9ac7ae61929a1a138562f039d5908e77beb8793e6cc77e6c8ba794c44b0",
+        "references": "fc51a1c5f6a96f0c1a82621a1ef40c356b2af2d5b7d7edf0225fd1cf48f4a5e8"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5483",
+      "latest_markdown_sha256": "e2a458feb659be92ac1de2f17d09dd7b3487059fdeec70214694ad40d6178ed1",
+      "markdown_sha256": "e2a458feb659be92ac1de2f17d09dd7b3487059fdeec70214694ad40d6178ed1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "휴게시설",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 137,
+      "source_id": 5483,
+      "source_sha256": "40c0574e3a46dded05012d08c4f427fdcc7e95beacad1cfeb92aad17c65b7ea4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2050%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

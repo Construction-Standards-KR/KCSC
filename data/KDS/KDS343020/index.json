@@ -1,0 +1,39 @@
+{
+  "code": "KDS 34 30 20",
+  "latest_key": "2024-12-10-5477",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5fb6a667fb289ef9c6d03691be800fdf76a0c4862a7dc41fd31916498c179da0",
+      "api_updated_at": "2024-12-12T09:39:00",
+      "code": "KDS 34 30 20",
+      "derived_sha256": {
+        "catalogue": "6fcfaa9507e3cf4585987b157f89c39ca413430fce4072af3f068de3f1aefed9",
+        "keywords": "ef362438d3cae19693c11f3cf2e1375eff9c97dc90079e261173e729e3770311",
+        "references": "2c8bf5bafce0f6f69d7375b5ccbc4f59c3b95b6082d53bcd8d47bcc83e91c430"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5477",
+      "latest_markdown_sha256": "2eaa53a466ebca1c28c1362656687320af6b95250fc8bcc7a46e485071d16544",
+      "markdown_sha256": "8e658b233258a610afefdbd407479e7899037dbfbcf5ae528a4afaa66ecc8007",
+      "media": [
+        "6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif",
+        "70183571024ab20afbfc6ec483da6b4d6385b58b8dc010f0df53a5800e31a4c6.gif",
+        "891be67008bc3ced77b342488ef418e5020ee307efe4ee78bdac51496753dc92.gif",
+        "ab563b4573ac8e9393340230ff85808c56e9c7b20a103ebd20544d15759fa7d9.gif",
+        "e5eb66e9cbf8d04ac1db98268eb5c1c1aaa21aee9964cf4fa0410c617af316a9.gif",
+        "f1d7b028c1b8d77f98ede390fa8d900f85c87fcd71a267277e721d8755de3ec8.gif",
+        "fe337203518d6ca630afc047a8472d02c49c49958eb23ae8ac6087e33cf3c757.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "특수지반식재기반",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 93,
+      "source_id": 5477,
+      "source_sha256": "f7df8fba003ad96b1531f84a11c8d449578a346f3f2e008bc0b2c4b01406b7a9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2030%2020:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

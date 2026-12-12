@@ -1,0 +1,41 @@
+{
+  "code": "KDS 34 70 30",
+  "latest_key": "2024-12-10-5500",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "75b2c839c4d6a28b7b82293069f9a860e04788006e38f1747bef9679a6ed436c",
+      "api_updated_at": "2024-12-12T13:08:00",
+      "code": "KDS 34 70 30",
+      "derived_sha256": {
+        "catalogue": "b9bb012093e059387f7bdece3276defebe1109f4e8e382e3061397bdb4e2d9d7",
+        "keywords": "0abcef51eae687fa6cdf205797ea2cc675064d260884af6bc416acc6b049fe3e",
+        "references": "199651934cb27d1dc3033a4a6908a8b14b75804b5b4c1df2be594fa1f2b1c5ef"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5500",
+      "latest_markdown_sha256": "ea53fb2e19432a90e5e3f90e928d97ef9c32b919965b3da849594ce7613a8001",
+      "markdown_sha256": "8dadb2af240d92d43c39b1f7eb593f6cb6b35c36accd0389ca41e73f0bef9422",
+      "media": [
+        "2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif",
+        "3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif",
+        "6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif",
+        "7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif",
+        "8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif",
+        "cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif",
+        "d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif",
+        "dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif",
+        "fb078bd279a164c4dea0acf8e52a7bf62f7bfe37c113e79c379c59a26632ef18.gif"
+      ],
+      "media_occurrences": 9,
+      "name": "비탈면 녹화 및 조경",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 214,
+      "source_id": 5500,
+      "source_sha256": "20ea41da03125cb8282083e6deac5da327c746e9a62364b43fbd9bafd422c36f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2030:2024-12-10",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

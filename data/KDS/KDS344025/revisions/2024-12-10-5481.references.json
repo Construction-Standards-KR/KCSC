@@ -1,0 +1,108 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표3.2-1)"
+      ],
+      "source_code": "KDS344025_030201_01_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS344025",
+        "code": "KDS344025_030201_03",
+        "id": "KDS344025_030201_03:table:3.2-1",
+        "kind": "table",
+        "number": "3.2-1",
+        "revision": "2024-12-10-5481"
+      }
+    },
+    {
+      "evidence": [
+        "표 3.2-1"
+      ],
+      "source_code": "KDS344025_030201_02_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS344025",
+        "code": "KDS344025_030201_03",
+        "id": "KDS344025_030201_03:table:3.2-1",
+        "kind": "table",
+        "number": "3.2-1",
+        "revision": "2024-12-10-5481"
+      }
+    },
+    {
+      "evidence": [
+        "1.5까지"
+      ],
+      "source_code": "KDS344025_040201_02_05",
+      "target": {
+        "appendix": "",
+        "book": "KDS344025",
+        "code": "KDS344025_0105",
+        "id": "KDS344025_0105",
+        "kind": "section",
+        "revision": "2024-12-10-5481"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표3.2-1)",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS344025_030201_01_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS344025",
+          "code": "KDS344025_030201_03",
+          "id": "KDS344025_030201_03:table:3.2-1",
+          "kind": "table",
+          "number": "3.2-1",
+          "revision": "2024-12-10-5481"
+        }
+      ]
+    },
+    {
+      "expression": "표 3.2-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS344025_030201_02_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS344025",
+          "code": "KDS344025_030201_03",
+          "id": "KDS344025_030201_03:table:3.2-1",
+          "kind": "table",
+          "number": "3.2-1",
+          "revision": "2024-12-10-5481"
+        }
+      ]
+    },
+    {
+      "expression": "1.5까지",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS344025_040201_02_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS344025",
+          "code": "KDS344025_0105",
+          "id": "KDS344025_0105",
+          "kind": "section",
+          "revision": "2024-12-10-5481"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS344025",
+    "key": "2024-12-10-5481",
+    "revision_date": "2024-12-10",
+    "source_id": 5481
+  },
+  "schema": 1,
+  "unresolved": []
+}

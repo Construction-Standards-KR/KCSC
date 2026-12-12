@@ -1,0 +1,37 @@
+{
+  "code": "KDS 33 55 05",
+  "latest_key": "2026-02-23-5840",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3b62032ae4b1fa9ff2ceb97c0c4ed931782414041fe7a7d881798475b5682352",
+      "api_updated_at": "2026-02-23T17:50:06.875433",
+      "code": "KDS 33 55 05",
+      "derived_sha256": {
+        "catalogue": "455acd62a490f1e29e0390ce5048f19b705ab4940daadfe9e66617d76e0d6889",
+        "keywords": "1c31d52f4ba05aded9748a6291a106ee978b0c9cd5b3b762a04679a842b6adee",
+        "references": "101e7d1678651dd3ee1028a9e96ce7d5c140ab94cf2f44e6e20ad098896061f5"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5840",
+      "latest_markdown_sha256": "60bb2cf5ac940812917133edf342a7d1153173df4b6d6913776d16ee90c3bcae",
+      "markdown_sha256": "980dafafa9b129e6185ef5b9c9b0566a351b7d9e49cef0ac63d1d0ab5c7b8935",
+      "media": [
+        "0609661cd1559f25400d05f41b4e71e264013cd4676db7d8522a6c4f5e5b61b6.gif",
+        "102a48b296e5aa0c8bcbf5b4bed3ece2f95a726355edbc5c9318ce67ef33addd.gif",
+        "32b2e92328cf01fdee43695c7cc05a3a5fd529a6ebd566b790b3a42c7fe65916.gif",
+        "6d242adcc1553fdefca8ad0793bb752945abd4ffa71f62c7e4f52fe6f49d0a78.gif",
+        "c382718728b81c80bdbd5dc34a83a2c3f3719f1326990c386c64942b8af4d24f.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "생활폐기물 이송관로 및 자동집하시설 설계 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 773,
+      "source_id": 5840,
+      "source_sha256": "b19801495c6266873aa54ecfa421d7e33cf5801284d687185822f98896356f9d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2055%2005:2026-02-23",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

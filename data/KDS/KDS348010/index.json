@@ -1,0 +1,33 @@
+{
+  "code": "KDS 34 80 10",
+  "latest_key": "2024-12-10-5507",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "005c95f5709ae6c9264fefdadf73ced51dea760558684ece8a54938557ca6129",
+      "api_updated_at": "2024-12-12T13:24:00",
+      "code": "KDS 34 80 10",
+      "derived_sha256": {
+        "catalogue": "27be0fae2f4e62132e667a67a1ec081280dd60e60865bafe329b6409ae68283e",
+        "keywords": "8ee45e352a2b1b5a717466864d3b22874f0892277840956503f0d9dd63e6ea7f",
+        "references": "56b83c0e349c20dc9c04f63eacf37bfa6596c6a92ac8c92ab336ab750228ea38"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5507",
+      "latest_markdown_sha256": "24ccc7fd4af0d1037a45ffd8e34e9b76ae4eecdab07ee632879b8106b01a35f8",
+      "markdown_sha256": "3bc42256a69eee7e1fab15cf8a48b4515e6387d3f8d2b2e263b53fa2f7a00f5a",
+      "media": [
+        "4ae060ac633714d7290a58a18f614af7366567bdf1b28ece668e8765207879ee.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "도시농업",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 82,
+      "source_id": 5507,
+      "source_sha256": "72f0cc5f7a8f26d5a9fa7fcd577750af82e85a2a13d09697e650c510fad15c0c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2080%2010:2024-12-10",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

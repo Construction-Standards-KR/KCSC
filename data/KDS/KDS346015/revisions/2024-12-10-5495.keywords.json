@@ -1,0 +1,217 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KDS346015",
+    "key": "2024-12-10-5495",
+    "revision_date": "2024-12-10",
+    "source_id": 5495
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0101",
+      "keywords": [
+        "목적",
+        "자전거통행의 원활한 기능유지를 목적으로",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0102",
+      "keywords": [
+        "적용범위",
+        "지표면과 자전거도로의 선형을 유지하기",
+        "위한 포장",
+        "경계블록 등의 설계에 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0103",
+      "keywords": [
+        "참고기준",
+        "KDS 보도포장",
+        "자전거 이용시설의구조 시설기준에 관한",
+        "규칙"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0104",
+      "keywords": [
+        "용어정의",
+        "차도용 포장",
+        "관리용 차량이나 한정된 일반",
+        "차량의 통행에 사용되는 도로로서",
+        "최대 적재량",
+        "이하의 차량이 이용하는 도로의",
+        "포장을 말한다",
+        "간이포장",
+        "KDS",
+        "따른다",
+        "강성포장 rigid pavement",
+        "연성포장"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_0105",
+      "keywords": [
+        "시설물의 구성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0105_01",
+      "keywords": [
+        "시설물의 구성",
+        "자전거도로"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0105_02",
+      "keywords": [
+        "시설물의 구성",
+        "경계석",
+        "경계블록"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_0106",
+      "keywords": [
+        "설계고려사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0106_01",
+      "keywords": [
+        "설계고려사항",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0106_02",
+      "keywords": [
+        "설계고려사항",
+        "자전거도로의 구조와 시설기준에 관하여는",
+        "자전거 이용시설의 구조 시설기준에",
+        "관한 규칙 에서 정하는",
+        "바에 따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0201",
+      "keywords": [
+        "조사",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0301",
+      "keywords": [
+        "일반사항",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0302",
+      "keywords": [
+        "품질",
+        "성능시험",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_04",
+      "keywords": [
+        "설계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0401",
+      "keywords": [
+        "포장유형 선정",
+        "KDS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0402",
+      "keywords": [
+        "포장면 조건",
+        "자전거도로의 포장 시에는 바퀴가",
+        "끼일 우려가 있는 줄눈",
+        "또는 배수시설을 자전거의 진행방향에",
+        "평행하게 설계하지 않는다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS346015_0403",
+      "keywords": [
+        "포장면 기울기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0403_01",
+      "keywords": [
+        "포장면 기울기",
+        "자전거도로 포장면의 종단경사는",
+        "기준으로 하되",
+        "최대",
+        "까지 가능하다 또한",
+        "횡단경사는",
+        "기준으로 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS346015_0403_02",
+      "keywords": [
+        "포장면 기울기",
+        "투수성 포장인 경우에는 횡단경사를",
+        "설치하지 아니할",
+        "있다"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 34 70 10 표 4.10-2"
+      ],
+      "source_code": "KDS345035_040302_05",
+      "target": {
+        "appendix": "",
+        "book": "KDS347010",
+        "code": "KDS347010_0410_06",
+        "id": "KDS347010_0410_06:table:4.10-2",
+        "kind": "table",
+        "number": "4.10-2",
+        "revision": "2024-12-10-5497"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 34 70 10 표 4.10-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS345035_040302_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS347010",
+          "code": "KDS347010_0410_06",
+          "id": "KDS347010_0410_06:table:4.10-2",
+          "kind": "table",
+          "number": "4.10-2",
+          "revision": "2024-12-10-5497"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS345035",
+    "key": "2024-12-10-5487",
+    "revision_date": "2024-12-10",
+    "source_id": 5487
+  },
+  "schema": 1,
+  "unresolved": []
+}

@@ -1,0 +1,126 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 34 10 10(3)"
+      ],
+      "source_code": "KDS345010_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS341010",
+        "code": "KDS341010_03",
+        "id": "KDS341010_03",
+        "kind": "section",
+        "revision": "2024-12-10-5472"
+      }
+    },
+    {
+      "evidence": [
+        "KDS 34 50 10(1.3)"
+      ],
+      "source_code": "KDS345010_040102_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS345010",
+        "code": "KDS345010_0103",
+        "id": "KDS345010_0103",
+        "kind": "section",
+        "revision": "2024-12-10-5482"
+      }
+    },
+    {
+      "evidence": [
+        "1.5"
+      ],
+      "source_code": "KDS345010_040304_02_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS345010",
+        "code": "KDS345010_0105",
+        "id": "KDS345010_0105",
+        "kind": "section",
+        "revision": "2024-12-10-5482"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 34 10 10(3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS345010_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS341010",
+          "code": "KDS341010_03",
+          "id": "KDS341010_03",
+          "kind": "section",
+          "revision": "2024-12-10-5472"
+        }
+      ]
+    },
+    {
+      "expression": "KDS 34 50 10(1.3)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS345010_040102_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS345010",
+          "code": "KDS345010_0103",
+          "id": "KDS345010_0103",
+          "kind": "section",
+          "revision": "2024-12-10-5482"
+        }
+      ]
+    },
+    {
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS345010_040304_02_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS345010",
+          "code": "KDS345010_0105",
+          "id": "KDS345010_0105",
+          "kind": "section",
+          "revision": "2024-12-10-5482"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS345010",
+    "key": "2024-12-10-5482",
+    "revision_date": "2024-12-10",
+    "source_id": 5482
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "①",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS345010_040304_02_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

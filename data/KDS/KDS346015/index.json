@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 60 15",
+  "latest_key": "2024-12-10-5495",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a5e29664ae557bd122fb6c319a1c41ebb5753830591ce81bf917e7ed5a7a3e51",
+      "api_updated_at": "2024-12-12T13:00:00",
+      "code": "KDS 34 60 15",
+      "derived_sha256": {
+        "catalogue": "ec0d80a24142b3564751c5b4e8a5b203128ed391a692b115ae7a1184db2977d7",
+        "keywords": "a1fd83e9a448da69478b0a04a2fab711e6ad7b32bf756d1c646710661cd093ef",
+        "references": "fe8b66850dd3815e7d3191ea40c8fd5be27e0df33b14a920199b6854553ccd38"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5495",
+      "latest_markdown_sha256": "2aea8d4a2627d71dd758b81b42c73f9fbb92211ab93e14e0702c90e2522ec2d0",
+      "markdown_sha256": "2aea8d4a2627d71dd758b81b42c73f9fbb92211ab93e14e0702c90e2522ec2d0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자전거도로포장",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 15,
+      "source_id": 5495,
+      "source_sha256": "c2fc3c9d0be9ff81ca8ccfdf5d461a8408e6471ec357b8a81e82c13c5220a3e4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2060%2015:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

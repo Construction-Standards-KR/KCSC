@@ -1,0 +1,39 @@
+{
+  "code": "KDS 34 40 10",
+  "latest_key": "2024-12-10-5480",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc3339336c12a1d4073429ba79cc63c949158ec08085fa85c60ca1b6e2183748",
+      "api_updated_at": "2024-12-12T11:22:00",
+      "code": "KDS 34 40 10",
+      "derived_sha256": {
+        "catalogue": "c53c882aeb6039d5968dcade1d000460a2493f32f029186887e05d432480afd9",
+        "keywords": "28d55b7c62b26a069063a0baba5dc86d778eed4ea23f0b45c8b52c55024eca07",
+        "references": "5e169a34c80ad23503f862d49304af164b0e37ab3fc970c140e94205d01fdb52"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5480",
+      "latest_markdown_sha256": "b69431eb2efee7995249c80c0d292aaad7d3cfd10c3de6988341fa1e735a9c8f",
+      "markdown_sha256": "6771dea17d435c270fcc0e3ac0c771ed59ef2880d26a2a78f45f2c6ae676d5f2",
+      "media": [
+        "01b20c0beee0e8ec98abe1e2e86a3508ac464e16592d0c3ba7b2eeecd7d3be87.gif",
+        "3a57f9f36cd481985939745250e3f7f61580dde72bfd705b4973501e3da0e125.gif",
+        "75be0eadc85e14d365153db367084b8d34bd56478004138191d49e051feb877c.gif",
+        "7d2fe41152dbf0402f431b5f692e5661a6a1d17c9534f7d4efc376505954bfbc.gif",
+        "817aaf32517e1da709c377f4a88e09cd7d869be30f934f7687e68ab2ebf4b575.gif",
+        "87df4658e121a302407c6bc1771afd00195ca02e3a69515eef9a57d4cf75eb62.gif",
+        "d86166b54e6f3de50f279828cfd9bc68ccf1bb19b8a83d0d95de11f7c20e1bc9.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "수목식재",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 235,
+      "source_id": 5480,
+      "source_sha256": "9b20200c998edbda15993cc32efcbf93246ff092a3bfd391a78394b9fd3905fc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2040%2010:2024-12-10",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

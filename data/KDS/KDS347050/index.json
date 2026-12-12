@@ -1,0 +1,31 @@
+{
+  "code": "KDS 34 70 50",
+  "latest_key": "2024-12-10-5505",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1f1be77d39ada81aa6cd4cf875c561bec4eaa5603b48163715c8bbb53d1f4c53",
+      "api_updated_at": "2024-12-12T13:10:00",
+      "code": "KDS 34 70 50",
+      "derived_sha256": {
+        "catalogue": "bd54e3d12c7bc5f0175b4920149bc0426058bf73ea38e2cee7cca2ab88acc9cd",
+        "keywords": "0c946048495e930a7333978b93cd6786cb2f3b0f098efde8fbee7f09c53bb337",
+        "references": "a2a4dd22aedadf4e489ca06a9d64b9d82e6b476b40b9ff0d2b4c25ca79c3edbf"
+      },
+      "effective_date": "2024-12-10",
+      "key": "2024-12-10-5505",
+      "latest_markdown_sha256": "ec6402711af8370b836451df641b6d30ce5bdc3e759cd5260cdb4aae01bd0c72",
+      "markdown_sha256": "ec6402711af8370b836451df641b6d30ce5bdc3e759cd5260cdb4aae01bd0c72",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "폐도복원",
+      "revision_date": "2024-12-10",
+      "ruleunit_count": 61,
+      "source_id": 5505,
+      "source_sha256": "205d705d6a34d1136bf1b297dbc26889cf9c071ba5a22ce16fcb1d5643854d33",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2034%2070%2050:2024-12-10",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
