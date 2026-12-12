@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 08",
+  "latest_key": "2021-08-13-4621",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "68acd8ebf17bc54a6293620bc720c61acdd6dacb10aee0861e32121640278d34",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 08",
+      "derived_sha256": {
+        "catalogue": "278d1c24eb0d880663587860ac63369a8e2ff3af57060e07a898121b703455ee",
+        "keywords": "81712ecd24cdc41650cff5cf578bcc6871ac3d22bf6b6ba0cff4eba7d6c4b4e0",
+        "references": "e662b1ef9e95e3fd11973d1b3e7287d64800f4e43ea1f531f7b1274e31f1c4c9"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4621",
+      "latest_markdown_sha256": "169c820e38dbc1126580ab056359d9c6bf04f70ebaa257c1726bfb657b0d0725",
+      "markdown_sha256": "169c820e38dbc1126580ab056359d9c6bf04f70ebaa257c1726bfb657b0d0725",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시멘트 모르타르계 방수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 86,
+      "source_id": 4621,
+      "source_sha256": "fd8ce40cda7324cb35d4e75569bd88bb453dd1966506716dd9b62cc9cc6863ea",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2008:2021-08-13",
+      "table_count": 8
+    }
+  ],
+  "schema": 1
+}

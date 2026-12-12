@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 42 03",
+  "latest_key": "2021-08-13-4636",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9ceda897f32d5999b94c619bc587f76c310b46a34544748ed4a56a73b66bd00e",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 42 03",
+      "derived_sha256": {
+        "catalogue": "dec5ad6273e38ba581a422546ba76d944e25952ad2262405ca42148c7203aee3",
+        "keywords": "a24697719a7da61f4ae63eba84a173da38b6d1c82e3bec81f5a477756c472d3b",
+        "references": "f5cea4e0c1f96fa553cd127a8901f3c456466b09a1c654ade25c3febe276e639"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4636",
+      "latest_markdown_sha256": "e3000cb82b8ae6ca310a93259dd50e38f1c9bef59ea0ec2a5bf130e708238969",
+      "markdown_sha256": "e3000cb82b8ae6ca310a93259dd50e38f1c9bef59ea0ec2a5bf130e708238969",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "결로방지 단열공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 33,
+      "source_id": 4636,
+      "source_sha256": "042626c5e71df6165fb793aa12737e73909e1adc0e7c49022cfc5f955da22b5a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2042%2003:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

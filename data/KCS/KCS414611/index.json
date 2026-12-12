@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 11",
+  "latest_key": "2021-08-13-4649",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a16f1a6f5328fd77e49643b4d78841394c1dd63f46129960c9a1ce175afd7d40",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 11",
+      "derived_sha256": {
+        "catalogue": "ed9a7cf136bf76edafdf5851db2977892709891753d067995c742ce3f7111d27",
+        "keywords": "4c2d25b41d38ea7de576a47fc5fdbc79f873882e49ba6e8339aeb2af8c500ab7",
+        "references": "dd66f423acbba2e41d67e426d51b5806438c413c4cfa6a9c3d345aeb743632af"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4649",
+      "latest_markdown_sha256": "22e32cdeb1c762508a22258b0e4208fa2a22457f80a85ffb7b7fb9792d7fe147",
+      "markdown_sha256": "22e32cdeb1c762508a22258b0e4208fa2a22457f80a85ffb7b7fb9792d7fe147",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "합성고분자 바닥바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 42,
+      "source_id": 4649,
+      "source_sha256": "c21957233095bb4911e69c7de8e0e7c535f60549853e010ad95eb09841d345dc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2011:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

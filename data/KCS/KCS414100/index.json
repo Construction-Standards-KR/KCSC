@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 41 00",
+  "latest_key": "2021-08-13-4633",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4a0be01eef0d35a85078eebbd98e5f563175d8db763e28fd5b3626db695a6179",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 41 00",
+      "derived_sha256": {
+        "catalogue": "f64a686d7f990cf4ac1cb016d4c87832df05786664d38213006400f28e58fafe",
+        "keywords": "3e0d6a02f4ace159690bdd8110f5da061362e4938511b2e4d73101c333b3525b",
+        "references": "fe25593eadab4e8a293d6a7a602fc089ba904e57506679fd443a810c80fd2162"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4633",
+      "latest_markdown_sha256": "e539c8fca9eae29498533994cb13bab8fa07ad85828ef7de249b7567701342ae",
+      "markdown_sha256": "e539c8fca9eae29498533994cb13bab8fa07ad85828ef7de249b7567701342ae",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "방습공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 59,
+      "source_id": 4633,
+      "source_sha256": "955f3f2ea9e86766c68c859c7e83c76e2c4c141b29bf44152834f8cc6f61e3c9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2041%2000:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

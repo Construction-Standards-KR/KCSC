@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 11",
+  "latest_key": "2021-08-13-4624",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7466a48765561e3d9f299a770971796771b13d8954b31868ca7dfbb45f64af8b",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 11",
+      "derived_sha256": {
+        "catalogue": "c586fa5bbf41ccc16fcc0875a5f7478b28f847218542e2a0328b27158e2b268f",
+        "keywords": "d15b2f9140b7659897cb756f60214604484d113741b84de6c6e7a550a5ff904c",
+        "references": "d91364c48c6a4e57140049329718df67b2a19672acaa331a6f5d2dfbca261237"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4624",
+      "latest_markdown_sha256": "536dd5eac77450588d80f7d918061e2262f82c05d8617b166e39478026324b31",
+      "markdown_sha256": "536dd5eac77450588d80f7d918061e2262f82c05d8617b166e39478026324b31",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "벤토나이트 방수공사 ",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 84,
+      "source_id": 4624,
+      "source_sha256": "d509f8db874f8f2f9a813a3e13789244efb301a8e7436cab2fec0e5674f6d3ff",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2011:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

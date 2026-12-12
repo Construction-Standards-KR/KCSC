@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 10",
+  "latest_key": "2021-08-13-4623",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "64b391c374815ca0b3abdcf0f3784e9d1d8dc179dc957db5cdc1a44bbb2de754",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 10",
+      "derived_sha256": {
+        "catalogue": "a8f1f0f3bb9963f919d44497718d3bf672827e4f30284f1f69c62b3b4c6ed956",
+        "keywords": "1472725accc4e93cc1a7ee1644f6df7ef5c082d56f52cb258b34d5379fa02ab7",
+        "references": "132b81dfc0ba37ac21f7c371462e5db4638a7748464a0f296edb7e943bf72681"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4623",
+      "latest_markdown_sha256": "6e1b4d47c924902ce784dd40aa14ad17ef7685ffc97efb8aafdd053efca76011",
+      "markdown_sha256": "6e1b4d47c924902ce784dd40aa14ad17ef7685ffc97efb8aafdd053efca76011",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속판 방수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 93,
+      "source_id": 4623,
+      "source_sha256": "8177cd3a143426a9a5baf835786b838352f7340242554640a41bf6c318cbbb56",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2010:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

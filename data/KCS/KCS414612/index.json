@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 12",
+  "latest_key": "2021-08-13-4650",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6ac9e60c6ded40de0d8c48385d7863cebced5c1bb35ed7debce9b7419d1b54d0",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 12",
+      "derived_sha256": {
+        "catalogue": "a5ddd903a34fd79134e471ef1da1da04fe57fb581f21d24c22026441eff94aeb",
+        "keywords": "b187a8c402453ff94f9dcbae0c97dd2b462529194ff86e4a02badc4796bde9b7",
+        "references": "f795c79c61d7812d5362302cfead5b06f80a7c129b4a809dd01d2d1fec532bf5"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4650",
+      "latest_markdown_sha256": "f92193f8230c2a7374e3537d366ebf792d16a43ce2bf1e2afd03f23765a08660",
+      "markdown_sha256": "f92193f8230c2a7374e3537d366ebf792d16a43ce2bf1e2afd03f23765a08660",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "셀프 레벨링재 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 22,
+      "source_id": 4650,
+      "source_sha256": "47cfa5bb8b1e3c0d4a4eca9a0694880e8873c62566ebadd4a18c6a22df5f5031",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2012:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

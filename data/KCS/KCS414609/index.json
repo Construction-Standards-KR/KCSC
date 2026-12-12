@@ -1,0 +1,35 @@
+{
+  "code": "KCS 41 46 09",
+  "latest_key": "2021-08-13-4647",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c3a1abfbf69ceea66aefaa750a32873beba9501f517b4525a47ac3298560b693",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 09",
+      "derived_sha256": {
+        "catalogue": "f31010685d6d5ef5c4901c0370f2be81a245224e049bf92c2f8dc982565028ab",
+        "keywords": "f4b3245aa4a1e9ff3284e56547b4eb0358e145fe623477346844f85a72b7fe16",
+        "references": "0b8586be93580470c20905dc5f9e8c0f86158c7d51f40af77a7f713ab22e37df"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4647",
+      "latest_markdown_sha256": "d9cbc022474ae6497e6ce40b86d8a1987be8d2cb02a1de5aad3ace72ddc1eee6",
+      "markdown_sha256": "868394a5599877e852663442887959faa06923807d7221218b70270592bd32ae",
+      "media": [
+        "450290cc2a11410ba7cbc63a1a80a57f1cb54efc3972be1a8fe531bdcc17aa09.gif",
+        "5976925a0aea7a3848451db15a877bed23d613a8856352815acf4ae4431a9ad0.gif",
+        "6401e1769f293f41fc901b1ec6c00980d27afed9b3d7d3bbb2e008871c509792.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "외바탕 흙벽바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 36,
+      "source_id": 4647,
+      "source_sha256": "a3b1277a36695cdabf54d73707c8ce23a68977dea86973e7d1f384351a08a459",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2009:2021-08-13",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 48 03",
+  "latest_key": "2021-08-13-4660",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "639777ef4c3346b4eba73dff027e18062b7a3f9fa4f55ee56f177d0ae8282945",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 48 03",
+      "derived_sha256": {
+        "catalogue": "cd76adf0ee58df9be98ae8f4d97923039135114efd3e89a0ae7be99b19104044",
+        "keywords": "3783d6489ca259cec8839b0d52fb314fee138427198b78194b5b4f6f18b0e042",
+        "references": "631d1e2f6fa43f1c8288fbf543af2bb47295829eda2da1e49535dcbdf4d7e3dd"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4660",
+      "latest_markdown_sha256": "d294c056be9b11a82a8eb423c69582cde072ccb08b9356dc0084c8dd0e8c870d",
+      "markdown_sha256": "d294c056be9b11a82a8eb423c69582cde072ccb08b9356dc0084c8dd0e8c870d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "테라코타공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 26,
+      "source_id": 4660,
+      "source_sha256": "e329e95e03443701f5c92e043105f25b69548b7e817b004cf3b8073848453dce",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2048%2003:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

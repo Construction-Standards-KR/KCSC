@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 18",
+  "latest_key": "2021-08-13-4656",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b048cb49c0ae9f766c74b0db3fab1112495c548b27fc8115a2580917490bd41c",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 18",
+      "derived_sha256": {
+        "catalogue": "a833d1235c1fde525c5c3174cd715860dd7b2f0027e332546c2d68a8a42c46a9",
+        "keywords": "3957bd88fd912c37f2f0119b9c9677fb64f74e56385d61a03d1129f4c6f6ff97",
+        "references": "5dc2183a6ea178a3eb3129005f2b9db1bc4e1355344e6b7fd25741cb504f03f1"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4656",
+      "latest_markdown_sha256": "18a197c4c06889fdfd008b5b0de494ce9e34941030d88627b75a22c9d649d9f4",
+      "markdown_sha256": "18a197c4c06889fdfd008b5b0de494ce9e34941030d88627b75a22c9d649d9f4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "제물 마감",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 14,
+      "source_id": 4656,
+      "source_sha256": "27f754f809ef709173024a88e56cec5930caeeb6dd7e62d062a98a17f1d8d75c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2018:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

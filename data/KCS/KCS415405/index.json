@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 54 05",
+  "latest_key": "2021-08-13-4678",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5f92422ffe0bf21f36b9deaa0b441cfd54216a4089061d2245be0e647b501e23",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 54 05",
+      "derived_sha256": {
+        "catalogue": "4641e8d9f14cf0e23af643adb6611d53cd522fd3b027b56dd01a00adf4c621d3",
+        "keywords": "9986ff5ab991e6e20fe3cc2be0d30a494c0cef9805606ebd4a9748723d1b6b7c",
+        "references": "5fe01dd482ecd18b92341607f828bf20e5008054c95018e2658c296b1cd59da4"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4678",
+      "latest_markdown_sha256": "2eafaad0485c5c4f4e53fcb0cd010e35a29890d02764fbd1253a50c1a60b5412",
+      "markdown_sha256": "6cd141d7a6e8e5c85d01356bfaa3eb01668ac85596845d3d23ee3759c90f43e5",
+      "media": [
+        "befe7e0eced18af6d89339845121ad042612b5ef22ed6609caa8949441e33c89.png"
+      ],
+      "media_occurrences": 1,
+      "name": "ALC 패널 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 68,
+      "source_id": 4678,
+      "source_sha256": "cea6676fadc1391b021dc9f6307467641a0b845a4633b3a3857964e8fc71e529",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2054%2005:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 06",
+  "latest_key": "2021-08-13-4644",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "42ee493bf5eedb2a449fd2c446b88b943a41d2b995020aa99ed9e8eb4201926d",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 06",
+      "derived_sha256": {
+        "catalogue": "6ff15b4d33ffd3086aed0e7548a6d367195d0c6024b4415248cb402b31995f24",
+        "keywords": "d4af4f35a6243d668013fb983ed026bf9933b09e541186ceb3d265e2310d5cd1",
+        "references": "c810b8832612971357753a4d639d10a3ee58421baea020bff6364dd7b90312ec"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4644",
+      "latest_markdown_sha256": "fa03bff011e4576e0424bc1c54ef01ff9d0ba4934297ca7c17dbef708d15e296",
+      "markdown_sha256": "fa03bff011e4576e0424bc1c54ef01ff9d0ba4934297ca7c17dbef708d15e296",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "석고 플라스터 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 41,
+      "source_id": 4644,
+      "source_sha256": "b34bc8c6792a9193d525fb7c424c276b9ce8009b0ecef656ee197169a1f290e2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2006:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

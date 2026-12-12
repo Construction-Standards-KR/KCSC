@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 43 01",
+  "latest_key": "2021-08-13-4637",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7d6edd9cdfd8ced0e0d99a0179ec335b0d760a52579750b9d818d37b67ce2593",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 43 01",
+      "derived_sha256": {
+        "catalogue": "d57784a0d6e5ce4bf1c81dabef599b2ec1af8f34c9d5e40ff9ccb3f6f1e24640",
+        "keywords": "144635468730e5bfaa454a6e42586857366b4755aff65fa00498f45c07ee3a97",
+        "references": "3e27aacad6984ecf45006089365578f97d9228b872c5e423c41e255446fbde23"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4637",
+      "latest_markdown_sha256": "992547339b2423d73dcfef4f1ef134185ea6b469838135adeaf29d6cf9fdd617",
+      "markdown_sha256": "992547339b2423d73dcfef4f1ef134185ea6b469838135adeaf29d6cf9fdd617",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내화충전시스템공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 133,
+      "source_id": 4637,
+      "source_sha256": "9342bba7c984ad9e443de9edddfa75b71dd9bed06628d0680bcd783746a47104",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2043%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 16",
+  "latest_key": "2021-08-13-4654",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc2d8f6054f675b7d0b2c2b20f2a3aaee737dbb033ff18a0254daf375fca3eaa",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 16",
+      "derived_sha256": {
+        "catalogue": "9e4a489e26a24194a149b0ff0551d7593c7171c990975dc6606e0dbdcaf40ead",
+        "keywords": "62fe6be7e8660b8a87c85b6e13ec108ebd824d9d2f7e36ea0d71dafa66c795ff",
+        "references": "1eede712d0df28c597b0fa53052167706f3edbb8004bfadc3d695ebdc05ac31e"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4654",
+      "latest_markdown_sha256": "5d610b88bd45e229505830041026b00605cf0a6cc78bddf5e442420b4c5c100f",
+      "markdown_sha256": "5d610b88bd45e229505830041026b00605cf0a6cc78bddf5e442420b4c5c100f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내화학 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 29,
+      "source_id": 4654,
+      "source_sha256": "1a4a7d827558b4e5f8f6f487fd031de5e7f0bfcb07b243704aa25adaaf976858",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2016:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 53 02",
+  "latest_key": "2021-08-13-4672",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e9747e9aaf68d317a594ba277b3c19919334240538b339d3a41b009d7c16e20a",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 53 02",
+      "derived_sha256": {
+        "catalogue": "3717ad85cda8df84dfcc3725fbe3edc2a7cc1a1a4344c36a7550d50db2ee5397",
+        "keywords": "650705005f3db8c0a01b2f901bbdcb682ee33ce210cab670d5ab5e93756304c5",
+        "references": "f1a5a95bc5d056bdc977bd170b667190e755e7648887be975a0443ccdb01e839"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4672",
+      "latest_markdown_sha256": "ffdf0b29818fd7df2d9717dbd2164956874bf91a2f2165c043e7d60e5863fb9b",
+      "markdown_sha256": "ffdf0b29818fd7df2d9717dbd2164956874bf91a2f2165c043e7d60e5863fb9b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건식 온돌공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 69,
+      "source_id": 4672,
+      "source_sha256": "b16950541f1923e2374eb45c73dce78246ccdadf1c84b4609e684a3a5920a6a9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2053%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

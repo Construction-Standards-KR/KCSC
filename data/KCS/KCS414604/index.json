@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 04",
+  "latest_key": "2021-08-13-4642",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2f9dedf0a713ed605824d5a9e97a8cabf97c5d3a8e0560be5e489ea7ac8ad2e9",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 04",
+      "derived_sha256": {
+        "catalogue": "5e64450223b8614ccae203fd82687f7b0bdd3bc3958d86da537f0fa8e7d6973e",
+        "keywords": "4bd4f763eed8abf87cdab88112b41ed71c406c397ccd40e6b2f12b24055e854b",
+        "references": "d8fc9489f747a8399cb07b9b4927e1dde3103ed0c6b68d598f295fd0cd926127"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4642",
+      "latest_markdown_sha256": "4c8d5d1b2dbc7216ec93ebe247782dbada03a4b09cee6bd2caab7373609309d6",
+      "markdown_sha256": "4c8d5d1b2dbc7216ec93ebe247782dbada03a4b09cee6bd2caab7373609309d6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "컬러 시멘트 바닥 마무리공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 14,
+      "source_id": 4642,
+      "source_sha256": "9e62b86f9540e2467d118f5d3e713428fccc8fcbb8689c0842d29b2e51439b11",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

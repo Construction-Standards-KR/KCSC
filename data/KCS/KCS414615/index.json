@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 15",
+  "latest_key": "2021-08-13-4653",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "39cde6b546f82f08b2dc018fe236ba2194f57ad58d5305605a294f87cae1b4a6",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 15",
+      "derived_sha256": {
+        "catalogue": "cfaa644515f8057194c347feca77ae6a2ef32a6bffe4f1164c1a88d3a9de296b",
+        "keywords": "1bf86fa939758023ca60fb744465e4370a2b903cf3dddf9580ce85f0429eefd0",
+        "references": "e53b86821cc9d6cacaa9ae4ab63fca2b83d5df2f104e90eafc8bd515e0dc08c8"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4653",
+      "latest_markdown_sha256": "615ec7f60cffc3207ecef218119aae5fe5a2c0b60eee797ba9b355acacf267e5",
+      "markdown_sha256": "615ec7f60cffc3207ecef218119aae5fe5a2c0b60eee797ba9b355acacf267e5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "골재 나타내기 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 33,
+      "source_id": 4653,
+      "source_sha256": "1cbf7e844c80394b52411bb764f3f53713a1cfd6f2c26f9c7ad14896b27fb113",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2015:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

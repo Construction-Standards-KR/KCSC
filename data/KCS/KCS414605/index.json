@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 05",
+  "latest_key": "2021-08-13-4643",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a9f786623e346a6b7a48a246a5bef25f175664ef8dcd7814db61cd282db707c2",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 05",
+      "derived_sha256": {
+        "catalogue": "9dcd17f8a17fe2c6203e7f39b8ff8fbc080ba664086e00759996b20c9eae89e6",
+        "keywords": "3b6e2b759e5f3b3de2c1bf0748cf48829877b47045f909cb102f1019eb70c799",
+        "references": "1226350fa473f53602818f3829480154ea20767441016470278fbc9f4c0517fe"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4643",
+      "latest_markdown_sha256": "a7d08c6fd1464ae2eec27763bfb45caf94865d647245f703742277b414532869",
+      "markdown_sha256": "a7d08c6fd1464ae2eec27763bfb45caf94865d647245f703742277b414532869",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "인조석 바름 및 테라조바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 38,
+      "source_id": 4643,
+      "source_sha256": "a86888cca1a796fa4b9fc1842656dd3294c1ad5346d9726d22c6ae2afa60ffd8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2005:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

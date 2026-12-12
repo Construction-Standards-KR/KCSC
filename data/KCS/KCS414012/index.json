@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 12",
+  "latest_key": "2021-08-13-4625",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "93f40428d6d9d203a574f3105007b8af93c1baf612ea81cd72556ed327d947b9",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 12",
+      "derived_sha256": {
+        "catalogue": "6ac135545b4d4f9205d375260c10eee5952b14074d7385a7966fe5d33f657a53",
+        "keywords": "323c243f2f726a286880123a68c83e5be331133de4d0590555ee16635ac332f6",
+        "references": "2b1b562bc8116ea09938ab0f487eb60d9a439d3f04908aac9470244d20d56f45"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4625",
+      "latest_markdown_sha256": "1302b192618f2828b147b083c6d7d3afc768f88ae26a5a46432421216dd8c79c",
+      "markdown_sha256": "1302b192618f2828b147b083c6d7d3afc768f88ae26a5a46432421216dd8c79c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "실링공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 56,
+      "source_id": 4625,
+      "source_sha256": "3ca4c0e0a99ce651585017208f3bc336c9c5604ebd60737ccdd0af1d224e58e8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2012:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

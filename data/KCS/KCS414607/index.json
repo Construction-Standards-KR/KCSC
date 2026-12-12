@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 07",
+  "latest_key": "2021-08-13-4645",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "311ecab1d7019d112cb60146e50c00f1f1a3c558bf0866d3614109479d2bf519",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 07",
+      "derived_sha256": {
+        "catalogue": "18545b0276a51e7e8c07522bf72518d98c3a0c1c570a7900441a53dbc20fe68f",
+        "keywords": "527b74e59219cd39a1e9329a1d0954177b11ae5ee074883b57e36fe888787bd4",
+        "references": "0c7bb6943c4760b29c52d32cf47e8dc200c00ae98294d01753a1c5566c0e81be"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4645",
+      "latest_markdown_sha256": "c7210eb16bf6f47d59c696fb144d881bba550963e17882bf1cee1162c29a197d",
+      "markdown_sha256": "c7210eb16bf6f47d59c696fb144d881bba550963e17882bf1cee1162c29a197d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "돌로마이트 플라스터 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 35,
+      "source_id": 4645,
+      "source_sha256": "b12efeb239c51f2e9927d0ee30eda833eedeb4d8870b6ea16fdf36179c056b9d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2007:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

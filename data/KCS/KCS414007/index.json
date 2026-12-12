@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 07",
+  "latest_key": "2021-08-13-4620",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "585963035a82e12f57a5d0502cabaf3e7a0ad3acaa66c9fdd48a7282a93740d9",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 07",
+      "derived_sha256": {
+        "catalogue": "3af1192580ea6c08b0423b074e13e6fcfc114d8743b55e441664d75ef133cf6e",
+        "keywords": "b06019abd8c3ca7a9cb1f7dc20f8cc9dbebe873ca42c3b3031e1376967dd1428",
+        "references": "85c48b57245977b6a5e8081ee97ca30d683f6d0b58842dbda3cd2bf49f44a799"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4620",
+      "latest_markdown_sha256": "8799e8dbd2fafd17c7b85f7d5322da6c758116083eee6da13df203f2c4f500bd",
+      "markdown_sha256": "8799e8dbd2fafd17c7b85f7d5322da6c758116083eee6da13df203f2c4f500bd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시트 및 도막 복합방수공사 ",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 31,
+      "source_id": 4620,
+      "source_sha256": "3f882e9d2b1def2c2e64418452220a4953e67f42c528d8f37e99ba572e5eb02f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2007:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

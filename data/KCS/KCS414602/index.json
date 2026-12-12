@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 02",
+  "latest_key": "2021-08-13-4640",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1f2264cbeb0148258fbc44d1a0b886660d43eeb85147659cb22c6246bb7f9e23",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 02",
+      "derived_sha256": {
+        "catalogue": "89efba2ff8b41507015eb2963c909afad63d128d0044f8569d4e2a862ec75a57",
+        "keywords": "2230e32029821e7dc41a2e984711bb0555507f732d3a91626a57b71d907c7232",
+        "references": "67fd35a0846dadcbcaafaad77d30cb40dbed9fca12d0f6603c7c616e764dc483"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4640",
+      "latest_markdown_sha256": "6f5865f17818f48ecd8f8769549a28d315eb5026e5618bea3b6b9e8ab1baeca9",
+      "markdown_sha256": "6f5865f17818f48ecd8f8769549a28d315eb5026e5618bea3b6b9e8ab1baeca9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시멘트 모르타르 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 51,
+      "source_id": 4640,
+      "source_sha256": "13df6351698631a8d8b7128f2ded52227c8995f246dedfa9d8e69048244cc29d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2002:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 51 04",
+  "latest_key": "2021-08-13-4667",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8a8d3a4081f7d2174999aa4583e4f9376ce4b9954ef646ed8f2ea1cfbf15f2cc",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 51 04",
+      "derived_sha256": {
+        "catalogue": "c2c82e2f6b2b0b5cbeb12b02a1efde52b8b986b92f32a2a2c44a18979ee03499",
+        "keywords": "44cc99f83757339ef203904602dfe8f89bdf272633a204fc424c1fa06d175190",
+        "references": "48cee8af1815d5592d5fc86a1f5ff85fb421ec3277767ee689f90d14384421d0"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4667",
+      "latest_markdown_sha256": "472357eb7e501b856523bed07051340a1dd9f144ea70c75969bb288fdbfebce1",
+      "markdown_sha256": "472357eb7e501b856523bed07051340a1dd9f144ea70c75969bb288fdbfebce1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "벽공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 137,
+      "source_id": 4667,
+      "source_sha256": "d2db32c3541646232ddaf8feeb3fac9915329ce22fd837cde809c07753f425f3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2051%2004:2021-08-13",
+      "table_count": 9
+    }
+  ],
+  "schema": 1
+}

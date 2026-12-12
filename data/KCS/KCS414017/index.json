@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 17",
+  "latest_key": "2021-08-13-4630",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1457d3a41255083dc689a77e37021543068f406d44324fbde6ca899eba1f4796",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 17",
+      "derived_sha256": {
+        "catalogue": "9d967700b023eaf56cdd1fafee4fccfd2bab6636072e2fc9cef785a2710df5ea",
+        "keywords": "491c6d8546f6313380b5a4caf57635202e757021b6dcb0d1f21faadc452db236",
+        "references": "e5fee5ad5ea3e245d2b6efd85fe9f0aa2bb7de498f2c7d3bd1f30f782eb814df"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4630",
+      "latest_markdown_sha256": "44ef3638e9849521da8cef767bffbf03bafe4b7f3c9574a84dfe1a13bc52a296",
+      "markdown_sha256": "44ef3638e9849521da8cef767bffbf03bafe4b7f3c9574a84dfe1a13bc52a296",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "누수보수 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 53,
+      "source_id": 4630,
+      "source_sha256": "def23b9e34f79fd6e1611ae45ecda103165da74744f251a56444dedaf2d5cd7e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2017:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

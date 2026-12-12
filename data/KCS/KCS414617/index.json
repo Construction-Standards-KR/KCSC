@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 17",
+  "latest_key": "2021-08-13-4655",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "026db20377a182128f7fba624c353790f162d5d61d26c1ae2c83ea17648a0ec9",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 17",
+      "derived_sha256": {
+        "catalogue": "c7f80a6f41001dbdb86cdb6be12320dfb600e4bab15a2b597d74a084d794edc8",
+        "keywords": "53a7a694ae633297f5ae454f88665dce207d9118106460e72bf88da065705312",
+        "references": "6baa68882c301c00f6cac1af1ba96639b72c932408c42afce38777d2720c8fbe"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4655",
+      "latest_markdown_sha256": "93cd0a3897857f39b6aea565149059c97d8035366f8d469c3a743985bb30b6ea",
+      "markdown_sha256": "93cd0a3897857f39b6aea565149059c97d8035366f8d469c3a743985bb30b6ea",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "롤러 문양 마무리 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 34,
+      "source_id": 4655,
+      "source_sha256": "980e187582e8e9ac9e2b8b35885271c0d30047db23b766f3e8bdbfe10c900d7c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2017:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

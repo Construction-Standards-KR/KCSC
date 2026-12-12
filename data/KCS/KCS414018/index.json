@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 18",
+  "latest_key": "2021-08-13-4631",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9a797f69aa7b040f451da3a1983711bf38a8373ade99de622a415c334f1ce9b1",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 18",
+      "derived_sha256": {
+        "catalogue": "2702fe9850016495ac2d198b2f70843da9ddfcd24606131168407af4951130c4",
+        "keywords": "f9cd71a821286622c1d108a9f0e91707ee155c98ceeb1fcbf3126dbe0741e48f",
+        "references": "e4861f36d2d7a330d46ceea3a16761640bac3fd26edc70b39aad05703b5894f1"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4631",
+      "latest_markdown_sha256": "515ca3132da9bb6af42bc313c4862dca63005852b60e5efd50d5d9db4e95fc35",
+      "markdown_sha256": "515ca3132da9bb6af42bc313c4862dca63005852b60e5efd50d5d9db4e95fc35",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지하수조 내부 방수.방식공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 55,
+      "source_id": 4631,
+      "source_sha256": "3f0913f50c87de4607691d204033a494a792ca6e47fbb9871a161105a67c255e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2018:2021-08-13",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

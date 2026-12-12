@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 52 00",
+  "latest_key": "2021-08-13-4670",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a2658ea75305f84b7260a114e34727487c353d41d9092fe5ad83f29f16fa1d6b",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 52 00",
+      "derived_sha256": {
+        "catalogue": "a49211e330a3c12ed672818ff3f03e933173a335c79e7e514d723e7f85c61c83",
+        "keywords": "100dbd6fb34f1de6e3153c96bbc6100fdb8df7aea7e0b9cbebe10aba78adcc0a",
+        "references": "21397f13189135fc397de5b5f06ba356775de24665caad386cf4c8942c1535e6"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4670",
+      "latest_markdown_sha256": "0b7e7b0984309cbaf1e6dcd80f47491ec56f2393c7fa514e1fda7898d2dd3bee",
+      "markdown_sha256": "b56aebdaee0ead48f68e52a00bfdf0771a1d6eb26a9722babaf15cc4d7e23bd5",
+      "media": [
+        "6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "천장공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 165,
+      "source_id": 4670,
+      "source_sha256": "98156fa8886e2adf30570acced3268ce2ff0a8f344668d1e0ef57f3a1b109723",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2052%2000:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 14",
+  "latest_key": "2021-08-13-4652",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d9ef33a4c6288ccde53b1dc67dabfc2717206bd094dd5380a6a01f8c25319bec",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 14",
+      "derived_sha256": {
+        "catalogue": "7679920b99dcde716d37fd5ec07ce13e8266a94d4fc60d6495580da8afe3cda6",
+        "keywords": "4708ab5882ef403c03d07d3e4e333ac598d2822861566dff9468354164edaf46",
+        "references": "a54d49ae942dfc3b6a3dba5d5efc9024786083d43da780be33a6f9339691a694"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4652",
+      "latest_markdown_sha256": "8b4ad46ad589a0017e6e8b7c35b08fab2272555445c62a13a4b466730335c896",
+      "markdown_sha256": "8b4ad46ad589a0017e6e8b7c35b08fab2272555445c62a13a4b466730335c896",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "단열 모르타르 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 36,
+      "source_id": 4652,
+      "source_sha256": "d21304b49f8491db2fadde2e4681d1eac108cabb807c7ca7d32948280a909999",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2014:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

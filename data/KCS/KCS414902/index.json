@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 49 02",
+  "latest_key": "2021-08-13-4662",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2c771becb8effa6c76928aef9e748198da3b8e5bf3e1b3fd3d3ddde1aa22b4af",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 49 02",
+      "derived_sha256": {
+        "catalogue": "b96ab83f29b1990548e2e3a3910e71b5ac4f6642c14e75ccc2bab26e2750a0a0",
+        "keywords": "ec57290001075be79643fe5c3887f410d4f8d102d607e723e38a4ad8ea4ee00d",
+        "references": "dda3e3fc74ac9d1fa8ac4ee1d31ee49badefa5da730c328236dd3a5b67c17ed7"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4662",
+      "latest_markdown_sha256": "9ab3a8e103f7b0b062d33d13345425eced27ca383b8e2554c1cd27eebd914ece",
+      "markdown_sha256": "9ab3a8e103f7b0b062d33d13345425eced27ca383b8e2554c1cd27eebd914ece",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속 현장제작품 공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 26,
+      "source_id": 4662,
+      "source_sha256": "2ee37a3810cba3a7930c2f6cf16bd4d16cd2c7ca099c5663af91d9090f80708a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2049%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

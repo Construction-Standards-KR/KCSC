@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 54 01",
+  "latest_key": "2021-08-13-4674",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae4155ab38f3126451753b5adef423917e9d03d22584ec27f256fcb6ecdb0d76",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 54 01",
+      "derived_sha256": {
+        "catalogue": "1646662be02422fbf363c9400fd04e2afd0568ac52ddfaae6a8693cc5fd24a24",
+        "keywords": "d236d6eb6c6dfb973ce42edb109a96c2d2ae63baa728a59a0b832b00dfe366b7",
+        "references": "e604038cc8c3e5e6abc54e5ac79da104f0edf003833f38b86024a6ddd4000ec0"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4674",
+      "latest_markdown_sha256": "3bdf838277c007a8a9b555635ea611079962c8d0e6631cb14b69f8760605fd07",
+      "markdown_sha256": "3bdf838277c007a8a9b555635ea611079962c8d0e6631cb14b69f8760605fd07",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "외벽공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 88,
+      "source_id": 4674,
+      "source_sha256": "6e7b29892e0cc7422455b5e1dccefe827aa1615e38f173a6c395e25c378890b4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2054%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

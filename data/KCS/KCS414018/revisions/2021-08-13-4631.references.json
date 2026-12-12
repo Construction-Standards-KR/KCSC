@@ -1,0 +1,175 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 41 40 01 (1.4)"
+      ],
+      "source_code": "KCS414018_0104",
+      "target": {
+        "appendix": "",
+        "book": "KCS414001",
+        "code": "KCS414001_0104",
+        "id": "KCS414001_0104",
+        "kind": "section",
+        "revision": "2021-08-13-4614"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 40 01 (1.5)"
+      ],
+      "source_code": "KCS414018_0105",
+      "target": {
+        "appendix": "",
+        "book": "KCS414001",
+        "code": "KCS414001_0105",
+        "id": "KCS414001_0105",
+        "kind": "section",
+        "revision": "2021-08-13-4614"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 41 40 01 (1.6)"
+      ],
+      "source_code": "KCS414018_0106",
+      "target": {
+        "appendix": "",
+        "book": "KCS414001",
+        "code": "KCS414001_0106",
+        "id": "KCS414001_0106",
+        "kind": "section",
+        "revision": "2021-08-13-4614"
+      }
+    },
+    {
+      "evidence": [
+        "표 3.1-1"
+      ],
+      "source_code": "KCS414018_0304",
+      "target": {
+        "appendix": "",
+        "book": "KCS414018",
+        "code": "KCS414018_0301",
+        "id": "KCS414018_0301:table:3.1-1",
+        "kind": "table",
+        "number": "3.1-1",
+        "revision": "2021-08-13-4631"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 41 40 01 (1.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS414018_0104",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS414001",
+          "code": "KCS414001_0104",
+          "id": "KCS414001_0104",
+          "kind": "section",
+          "revision": "2021-08-13-4614"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 40 01 (1.5)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS414018_0105",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS414001",
+          "code": "KCS414001_0105",
+          "id": "KCS414001_0105",
+          "kind": "section",
+          "revision": "2021-08-13-4614"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 41 40 01 (1.6)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS414018_0106",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS414001",
+          "code": "KCS414001_0106",
+          "id": "KCS414001_0106",
+          "kind": "section",
+          "revision": "2021-08-13-4614"
+        }
+      ]
+    },
+    {
+      "expression": "표 3.1-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS414018_0304",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS414018",
+          "code": "KCS414018_0301",
+          "id": "KCS414018_0301:table:3.1-1",
+          "kind": "table",
+          "number": "3.1-1",
+          "revision": "2021-08-13-4631"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS414018",
+    "key": "2021-08-13-4631",
+    "revision_date": "2021-08-13",
+    "source_id": 4631
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 2.2-1과 표 2.2-2",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KCS414018_0202",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "2.2-2",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "",
+      "is_range": false,
+      "kind": "section",
+      "reason": "section_or_item_not_specified",
+      "source_code": "KCS414018_0301",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "hangul_dot",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

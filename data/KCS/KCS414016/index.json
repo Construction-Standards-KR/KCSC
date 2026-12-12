@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 40 16",
+  "latest_key": "2021-08-13-4629",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a06179de4a0301a6c776efa084953e739060afa4eb32ee570abb3d11b817f214",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 16",
+      "derived_sha256": {
+        "catalogue": "525a08a0c3022f7daa26876a8354b0342ad305f34f4302c4a76751475da240aa",
+        "keywords": "77ae7adada2020c400742b9ff090d15518abd6968ca8f4804062f9a127d001c6",
+        "references": "d06e7ae06309ab2a44ba6a2400020c8f3f6260180c3c5fddb6dc6e06fdaad0fd"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4629",
+      "latest_markdown_sha256": "2be0fb77820d677c70f49e71962cef67d79d2df12545562bc0acb82a0caa022e",
+      "markdown_sha256": "42c609dcb1c38e0e44730c56157f49fd729e27a17a030a0386bd88e144b71eb6",
+      "media": [
+        "f83647cf71c83e783507b37c518cb42178cc69758d90696fad1b283c074386b9.png"
+      ],
+      "media_occurrences": 1,
+      "name": "수팽창 지수재 및 지수판공사 ",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 47,
+      "source_id": 4629,
+      "source_sha256": "078a9dce9a88efa4729de057eb13b937ea16bf62554bbc79ff75b7d986ba0c17",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2016:2021-08-13",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

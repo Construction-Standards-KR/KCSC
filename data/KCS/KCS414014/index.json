@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 40 14",
+  "latest_key": "2021-08-13-4627",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2eea8cdd8c1bb951239ca21d9056303cf09139f11055907ed68713a6593625ab",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 14",
+      "derived_sha256": {
+        "catalogue": "7be21e9989bd01267a7d98b7f7ab83d4df19e7bb532f5fc3a5db7962eaae0bc6",
+        "keywords": "3d6dfe5cbd5d7296a943d0a5bd39ee94512c3e50c2e768785cf14dbeccbe4cc4",
+        "references": "20aed6a19b684aef3239b6b9e76dc3f15331ff3e93a2e8c6196590c9817b3db2"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4627",
+      "latest_markdown_sha256": "944e055cd3a68277572e684ed06914fd4945a14e0ca9f2f787a6b55af11a7463",
+      "markdown_sha256": "4fda8e3981f297c6ad5d725e34b7487e3045c56b7010bf42c4a7d9f8cdd6b49f",
+      "media": [
+        "6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "인공지반녹화 방수방근공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 166,
+      "source_id": 4627,
+      "source_sha256": "f4c4097654122dd53456954a4939eb44682a12dd0a427430c42d82e71c22c33a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2014:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

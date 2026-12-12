@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 08",
+  "latest_key": "2021-08-13-4646",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "863efc9e3f3c988fa77445eca70d8663647305b163e7bd7423ea5060fa4bbd77",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 08",
+      "derived_sha256": {
+        "catalogue": "4dac453cb18ef577c4db33a3be6f25dbc85236e82f5846ffbfa19d919d5c064d",
+        "keywords": "bc3afee9e5e34e3d392b0ed3a5dd3a6e46e5eba2812a7d09685c8fda53b38fb2",
+        "references": "4fbff190adeab3a1fdf6e3572861dd52d1d30c4023985e9fc11ee6d337c757ec"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4646",
+      "latest_markdown_sha256": "9de74f57b7c767bc58e8a57cc7ec5eb54df913fd6b030f2d2ecb04820e8ec153",
+      "markdown_sha256": "9de74f57b7c767bc58e8a57cc7ec5eb54df913fd6b030f2d2ecb04820e8ec153",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "회반죽 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 27,
+      "source_id": 4646,
+      "source_sha256": "f429534ea5682d5ad07e0617fe455f80e5d385feafda6e0cd8094694305e18df",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2008:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

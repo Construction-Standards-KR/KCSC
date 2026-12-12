@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 49 01",
+  "latest_key": "2021-08-13-4661",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "88b0d3be572e9c9188196cad6487e06db7b64c2ec39113b15f33b385e2b92a5d",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 49 01",
+      "derived_sha256": {
+        "catalogue": "66df4d729e5bbe6a6d2e042f68ae49068c28601bb01d7b67ca02d915a3e65265",
+        "keywords": "fbe4de00d404046aada602ce69e219ef5463df6647c8503be0ade950900d4666",
+        "references": "6d62d27c799bd7f0ccf04ff737a0a1eaea1bde7367da2ac2aa4d0298e3e522bc"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4661",
+      "latest_markdown_sha256": "7ad36a9857eb7a2de9161c46c404e5cd36a11a0e72846c87fdc37a9805f6ac02",
+      "markdown_sha256": "7ad36a9857eb7a2de9161c46c404e5cd36a11a0e72846c87fdc37a9805f6ac02",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "금속공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 54,
+      "source_id": 4661,
+      "source_sha256": "264501987c413bfead3d02a65954b800e35e5abd3d4b4e6a6cbeafce62b758b5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2049%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 51 02",
+  "latest_key": "2021-08-13-4665",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65f6ec0ef3859b272cd18dacf3263157cba293f2943e267bb283fe86039044df",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 51 02",
+      "derived_sha256": {
+        "catalogue": "030bbca9ff3f2b2488eefc016f40371d4312a4f4bfa930ea92ada38fd5443b7e",
+        "keywords": "69d8086076e61f875cdaec20b33cc5d2a40b0c250386c6ba0e866e4c2fc8793e",
+        "references": "5c21dbb2af04aecee9f95b4b65bcc8fdb660634c2886d346e61c029e4ad1589a"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4665",
+      "latest_markdown_sha256": "4a121c5d80a39c72e01e7b14753cba3cba27870072bd1b0c11d915eedacf1c2b",
+      "markdown_sha256": "4a121c5d80a39c72e01e7b14753cba3cba27870072bd1b0c11d915eedacf1c2b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "바탕공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 59,
+      "source_id": 4665,
+      "source_sha256": "cd579667f92576edde540d9f0fdfdb4798cc246bb2be9fafc0b61a956cd6d83d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2051%2002:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

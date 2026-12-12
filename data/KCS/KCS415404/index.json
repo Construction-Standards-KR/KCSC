@@ -1,0 +1,33 @@
+{
+  "code": "KCS 41 54 04",
+  "latest_key": "2021-08-13-4677",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a9061df9a34da845d03018ec34a57f4a2dd8654daa4b7888b4997c3cdbbd63c6",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 54 04",
+      "derived_sha256": {
+        "catalogue": "b23ab67a5ca1d6a34c72bec3529071c18104d52df7dc2ddf46572f54ddd93e09",
+        "keywords": "1be8e14191b21002b8f92ac939cd9fbf99e9aa7b7b7da7eba2042023b0926232",
+        "references": "daf43ad9beac9a721620d22018b5ae65a4e9c1336258b5bf7ea4836dd2db3c90"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4677",
+      "latest_markdown_sha256": "a70a3cd4ee9f5c1eecda1f3688c4adf73be0fcd397ac6cab0e8c67e2ad146406",
+      "markdown_sha256": "05bfcc60257559b30e83c71f805272f9b838ce0af74badd1fe32025f3468dac3",
+      "media": [
+        "6812bd53b16eb6970544bc30564cbab0c013bd57911ade1151a650ef3b02b5d8.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "조립식 패널 외벽공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 63,
+      "source_id": 4677,
+      "source_sha256": "ce4acda9119c0ea0192fcae8c848c521d1aafa2ddc2814f9abc2bb56c72473a5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2054%2004:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

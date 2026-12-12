@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 15",
+  "latest_key": "2021-08-13-4628",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "df904156436f216bef8d092ad2413478610e79b1c94ea2f6c60914e5f498f974",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 15",
+      "derived_sha256": {
+        "catalogue": "bbec6eb2aedb986082425c3dea9a8966cd4eb65fce322390de514cedc0a83e44",
+        "keywords": "59bacd7570c8ead8c6d44a69ccf541a306f972b167c7d9e7f540ea97cfecd122",
+        "references": "05e99c034a7a74c9d618251737ca443b1518959b681e348cb4ad4844bfff9486"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4628",
+      "latest_markdown_sha256": "889b10bce967b6cc99865317097eb391c9f382e0dd975e4fbea858498fcf93fd",
+      "markdown_sha256": "889b10bce967b6cc99865317097eb391c9f382e0dd975e4fbea858498fcf93fd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "발수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 51,
+      "source_id": 4628,
+      "source_sha256": "3674a0ab16609f5fc542807106b2aa4608f7dca1390b0f41a8cc4917e573043e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2015:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

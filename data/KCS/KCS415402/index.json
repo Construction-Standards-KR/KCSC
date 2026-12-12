@@ -1,0 +1,40 @@
+{
+  "code": "KCS 41 54 02",
+  "latest_key": "2023-12-19-5252",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae62c4dcb77688ae6d9445306eb8ddcb18ba8d518c03e936a0d774a2ec203cc7",
+      "api_updated_at": "2023-12-19T11:51:00",
+      "code": "KCS 41 54 02",
+      "derived_sha256": {
+        "catalogue": "7fba18b37744d0d18f27b4bdf2618e1f971580d7814ff181d4cd6a0cf7ea575c",
+        "keywords": "1108a1a59cc822479958275d149d2f0a87625d8b33b338a6abfb35e8493e57d9",
+        "references": "9102148912ad2c28d119f63d031dede8221a0f5225dab2ca7a055025e62a0c43"
+      },
+      "effective_date": "2023-12-19",
+      "key": "2023-12-19-5252",
+      "latest_markdown_sha256": "56b6fd21976b686ecc38c252301beb8879997b61e3d41084db245dfb7150a828",
+      "markdown_sha256": "17ad6c26ae9f6e922112686eebb856340d89f33c3887e245e2f9e0336590f38e",
+      "media": [
+        "004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif",
+        "00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif",
+        "0834861f237836ee07a41b2c80725b0b4fbd0d0b948e637b24222afda5962898.gif",
+        "39b8149e9cc3c3523b38c4a788e7145586e0699086bdf3d00092df7a58c6620f.gif",
+        "a48cdee31be1e144b4c4030fca7d2b01e46bc9a64a473b5209c1fe0c566d99b8.gif",
+        "bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif",
+        "d39699431116c6160f6a6d0d3b7e4f424851d80d15426f474603227b286d19db.gif",
+        "e8d7a3f51cf9e200e341bd03a26ffbbf48053187ace2aaf699bbeed0a78dcc8c.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "금속커튼월 공사",
+      "revision_date": "2023-12-19",
+      "ruleunit_count": 328,
+      "source_id": 5252,
+      "source_sha256": "93d6bc0350ba9af84431cd545c9d1a78be08eab2ac3ffe69cf4f5e6ef05cefbe",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2054%2002:2023-12-19",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

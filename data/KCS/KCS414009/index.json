@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 40 09",
+  "latest_key": "2021-08-13-4622",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "71a6765fcebabfc015ac3c7962742313d2624202de5cac716e8565e087b0e1f1",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 40 09",
+      "derived_sha256": {
+        "catalogue": "7b46a2aaca54886369676e076bfe6c4bb630b4bdaabf1691f28fa6039772c0d3",
+        "keywords": "c611c7f81673563282e85fc1ab7b2154f69007a5ff52ead6c097e2b4358fbc6c",
+        "references": "6f9273c194c30b8d737614c3383513fffaa203991e8af55213abf995b3465c97"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4622",
+      "latest_markdown_sha256": "83b63f6e5ed0ea13b06249a13486bb485bd6f8cf90e37c63635fd4442a22e098",
+      "markdown_sha256": "83b63f6e5ed0ea13b06249a13486bb485bd6f8cf90e37c63635fd4442a22e098",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "규산질계 도포방수공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 44,
+      "source_id": 4622,
+      "source_sha256": "fd018e2f0991195ca0cb91fe5f0353b4aaed186b3c7711de619ae03e93b2e7b8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2040%2009:2021-08-13",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

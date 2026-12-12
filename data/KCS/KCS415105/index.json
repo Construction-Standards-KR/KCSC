@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 51 05",
+  "latest_key": "2021-08-13-4668",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d66211203aba25a09b4dbbce5ee891f61886fb6da5c6923c30f5a646ae3add54",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 51 05",
+      "derived_sha256": {
+        "catalogue": "411942c819d82f03c9fada4af7cf23f8ede2c60c16132bf28ea115ab1ed7be9d",
+        "keywords": "b89f6a2f6b8fc3c25aa4e9597ea56a773609297327b06be078c115e38b06d7aa",
+        "references": "1fca161ce03f164855053c6b9b3cd038e6384866057b34aad7108c6fd1bb530b"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4668",
+      "latest_markdown_sha256": "7c00ae496fafb95b50f73bef5373f0aa144b8e59d9e4bd939d8847b95c2185f4",
+      "markdown_sha256": "7c00ae496fafb95b50f73bef5373f0aa144b8e59d9e4bd939d8847b95c2185f4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도배공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 107,
+      "source_id": 4668,
+      "source_sha256": "f94d8aab8b7d974c8f11f12c70587dde07fc3432bfd8cb0d212d8b55b4608536",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2051%2005:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

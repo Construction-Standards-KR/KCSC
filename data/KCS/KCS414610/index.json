@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 46 10",
+  "latest_key": "2021-08-13-4648",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ec4cd73be70d824f0f3a5134cb653c1b683778faeffb81b4497a028f407e6a95",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 46 10",
+      "derived_sha256": {
+        "catalogue": "d002f379d166bca76aca883fe447d8778590b6a18139ed4dc0e5e63d1f2ef727",
+        "keywords": "2e486852ad7bd3cabe318bfd3405c141410b7362a922b62b979b7b13772fda31",
+        "references": "ca4ee9d09ec97d9e9cf064a828f61bd1372bf5a3ca8edc4881390b21821fec0a"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4648",
+      "latest_markdown_sha256": "178577c768cda024d6ea475283ee6392859bed9e84b817703829cab874c5f1f4",
+      "markdown_sha256": "178577c768cda024d6ea475283ee6392859bed9e84b817703829cab874c5f1f4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "합성수지 플라스터 바름",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 17,
+      "source_id": 4648,
+      "source_sha256": "d9c43401463d01fd7ca54a60ae573b167fa592ba1b9194303c46429424f78adb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2046%2010:2021-08-13",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

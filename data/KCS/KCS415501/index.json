@@ -1,0 +1,31 @@
+{
+  "code": "KCS 41 55 01",
+  "latest_key": "2021-08-13-4679",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e497c5e42bada3304127cedd123cf0f900e54a32c4fd0eb0f5560c8602089ca5",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 55 01",
+      "derived_sha256": {
+        "catalogue": "c0efbfcbee65c33e58d024728d2962192b46f9f2a34e309676c47789701a8ee1",
+        "keywords": "fe86ee7265b63aa9973ee8dce4e64d092c04b7239e4b00b22c6faa77835948c6",
+        "references": "9e4d375ca03b1e26a8b3748dc79184874c455e77ff9d5e349ba14abdfa93b64d"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4679",
+      "latest_markdown_sha256": "836eb640c9b654cc57d1609f58b87459018d151f418f7f9715804fb892d9dc76",
+      "markdown_sha256": "836eb640c9b654cc57d1609f58b87459018d151f418f7f9715804fb892d9dc76",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "창호공사 일반",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 66,
+      "source_id": 4679,
+      "source_sha256": "bfa239ecdc2be7ae921d5ebc12fd0c99e13283eda02dcf626ef37e3bfae7eca0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2055%2001:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
