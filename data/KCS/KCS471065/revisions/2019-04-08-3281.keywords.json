@@ -1,5 +1,10 @@
 {
-  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
   "revision": {
     "book": "KCS471065",
     "key": "2019-04-08-3281",
@@ -26,78 +31,72 @@
       "body_state": "heading_only",
       "code": "KCS471065_010101",
       "keywords": [
-        "구조물 기초공사"
+        "구조물",
+        "기초공사"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010101_01",
       "keywords": [
-        "구조물 기초공사",
-        "시방서는 철도노반 구조물의 기초공사에",
-        "적용한다"
+        "구조물",
+        "기초공사",
+        "시방서",
+        "철도노반"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010101_02",
       "keywords": [
-        "구조물 기초공사",
-        "시방서에 기재되지 않은 사항은",
-        "KCS",
-        "따른다"
+        "구조물",
+        "기초공사",
+        "시방서"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010102",
       "keywords": [
-        "공사준비",
-        "KCS",
-        "따른다"
+        "공사준비"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010103",
       "keywords": [
-        "얕은기초",
-        "KCS",
-        "따른다"
+        "얕은기초"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010104",
       "keywords": [
-        "기성 말뚝기초",
-        "KCS",
-        "따른다"
+        "기성",
+        "말뚝기초"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_010105",
       "keywords": [
-        "현장타설 말뚝기초",
-        "KCS",
-        "따른다"
+        "현장타설",
+        "말뚝기초"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_0102",
       "keywords": [
-        "참고 기준",
-        "내용 없음"
+        "참고"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471065_0103",
       "keywords": [
-        "용어의 정의",
-        "내용 없음"
+        "용어",
+        "정의"
       ]
     },
     {

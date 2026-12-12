@@ -1,5 +1,10 @@
 {
-  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
   "revision": {
     "book": "KCS471060",
     "key": "2019-04-08-3280",
@@ -26,35 +31,32 @@
       "body_state": "heading_only",
       "code": "KCS471060_010101",
       "keywords": [
-        "콘크리트 공사 일반"
+        "콘크리트",
+        "공사"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010101_01",
       "keywords": [
-        "콘크리트 공사 일반",
-        "KCS",
-        "따른다"
+        "콘크리트",
+        "공사"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010102",
       "keywords": [
-        "일반 콘크리트",
-        "KCS",
-        "따른다"
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010103",
       "keywords": [
-        "철근의 가공",
-        "조립",
-        "KCS",
-        "따른다"
+        "철근",
+        "가공",
+        "조립"
       ]
     },
     {
@@ -62,115 +64,101 @@
       "code": "KCS471060_010104",
       "keywords": [
         "거푸집",
-        "동바리",
-        "KCS",
-        "따른다"
+        "동바리"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010105",
       "keywords": [
-        "매스 콘크리트",
-        "KCS",
-        "따른다"
+        "매스",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010106",
       "keywords": [
-        "서중 콘크리트",
-        "KCS",
-        "따른다"
+        "서중",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010107",
       "keywords": [
-        "한중 콘크리트",
-        "KCS",
-        "따른다"
+        "한중",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010108",
       "keywords": [
-        "고유동 콘크리트",
-        "KCS",
-        "따른다"
+        "고유동",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010109",
       "keywords": [
-        "고강도 콘크리트",
-        "KCS",
-        "따른다"
+        "강도",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010110",
       "keywords": [
-        "수중 콘크리트",
-        "KCS",
-        "따른다"
+        "수중",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010111",
       "keywords": [
-        "숏크리트",
-        "KCS",
-        "따른다"
+        "숏크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010112",
       "keywords": [
-        "프리캐스트 콘크리트",
-        "KCS",
-        "따른다"
+        "프리캐스트",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010113",
       "keywords": [
-        "프리스트레스트 콘크리트",
-        "KCS",
-        "따른다"
+        "프리스트레스트",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_010114",
       "keywords": [
-        "합성구조 콘크리트",
-        "KCS",
-        "따른다"
+        "합성구조",
+        "콘크리트"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_0102",
       "keywords": [
-        "참고 기준",
-        "내용 없음"
+        "참고"
       ]
     },
     {
       "body_state": "body",
       "code": "KCS471060_0103",
       "keywords": [
-        "용어의 정의",
-        "내용 없음"
+        "용어",
+        "정의"
       ]
     },
     {
