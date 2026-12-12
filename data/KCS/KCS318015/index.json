@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 15",
+  "latest_key": "2026-02-23-5956",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7f84e2eeae6379056ab20e95520fe564faa9fee2a7c4bc65b6ee86095b2b83dd",
+      "api_updated_at": "2026-02-24T17:43:43.534691",
+      "code": "KCS 31 80 15",
+      "derived_sha256": {
+        "catalogue": "4e4e8f877ec9d928743792ac5341ad9beb214d0a706f766bce7e97070a1ab32f",
+        "keywords": "577df2dc62c85d0dae9d8bd8013c861fdd5268da4f7aca26a298320ef5128a0b",
+        "references": "9d71758094c855b3d0281673e8ad5d9d0b68f3fd73d31a86bfe97a791d071bd4"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5956",
+      "latest_markdown_sha256": "282bf30a3614493754d1f23a4ebb4cb4effbcfb493987519ed7807012b80d979",
+      "markdown_sha256": "282bf30a3614493754d1f23a4ebb4cb4effbcfb493987519ed7807012b80d979",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "스프링클러 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 67,
+      "source_id": 5956,
+      "source_sha256": "b7d2a020219e3697ec5e39501206d163765162b0f1eea262f7b63f62fc525395",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2015:2026-02-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

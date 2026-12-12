@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 10 10",
+  "latest_key": "2023-09-12-5232",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "74ee3a0f5e117f7daf6416c98945d4c8346e90426878379f1f18d189c6f0c70a",
+      "api_updated_at": "2023-09-14T14:41:00",
+      "code": "KCS 27 10 10",
+      "derived_sha256": {
+        "catalogue": "1384c036b442ce1a64b4e1a1e9aba1a7623333f6c10eff9b1d50649d15898271",
+        "keywords": "d3af062f6d86614d167d188aa460f6f2822cc2c95a1a426dd85c573b8c36abd4",
+        "references": "b5d6a931ba97d63ea0da867b14108987e41d5b3fd4668d136b0c7ef809a164c8"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5232",
+      "latest_markdown_sha256": "c67171fc6c8f6e1794ed134b9d9d9618062d4bf9b5c3c6d4185b72320107edb5",
+      "markdown_sha256": "c67171fc6c8f6e1794ed134b9d9d9618062d4bf9b5c3c6d4185b72320107edb5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 시공계획",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 76,
+      "source_id": 5232,
+      "source_sha256": "05842322ed9bb80c084e263b6aa1e2d4334d50578407f4307090fa7083629663",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2010%2010:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

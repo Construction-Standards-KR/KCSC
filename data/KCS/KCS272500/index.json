@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 25 00",
+  "latest_key": "2023-09-12-5235",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3cb22e979836489f1e0971d04ff17018909bed65c819d741eb5c6c2bc6f86118",
+      "api_updated_at": "2023-09-14T14:44:00",
+      "code": "KCS 27 25 00",
+      "derived_sha256": {
+        "catalogue": "1c5ee1725eb1016d601730f168e06e63b319ab69742a8be4d715e0ddef9fe615",
+        "keywords": "2db3d73e551d7765a4b715705d784fdfa76a09259d8b94a52dbdf0053581bde4",
+        "references": "98e92c333c7290ae0e4d0bb2a5e8a4c31e4c42e53be29d4cb4da800d8e861fce"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5235",
+      "latest_markdown_sha256": "b9137448ed03ba777f8eaceb8584c95824020e8037fb2c378e679f99f58bba8c",
+      "markdown_sha256": "b9137448ed03ba777f8eaceb8584c95824020e8037fb2c378e679f99f58bba8c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 TBM 공사",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 237,
+      "source_id": 5235,
+      "source_sha256": "ff2def01703333e8deabc9346499f43a454626aa460393fa1888632c1eedfa14",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2025%2000:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

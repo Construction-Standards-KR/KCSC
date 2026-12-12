@@ -1,0 +1,31 @@
+{
+  "code": "KCS 29 11 00",
+  "latest_key": "2021-05-12-4208",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c22dac9f998263ead11b800c7815bb545a50660c7cfe0259a0eb3be1f212699e",
+      "api_updated_at": "2021-05-13T13:26:00",
+      "code": "KCS 29 11 00",
+      "derived_sha256": {
+        "catalogue": "4d9fc9bb1b086ccf4f3a76e99c41cd46bb4badee3713df4c5255b770e04b1b5e",
+        "keywords": "935e7ae3460ec01444158f7812ea784f9617bf4bdfee466b519b6fce3fba4c26",
+        "references": "dcde1603bfe63f1033cf4854d421692db585558bb049a504cb8240a668689d9a"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4208",
+      "latest_markdown_sha256": "d0341da4c624d8b4c2890bcb01dcb708e3cbb28723fbf3726cf0addbefbf5a2a",
+      "markdown_sha256": "d0341da4c624d8b4c2890bcb01dcb708e3cbb28723fbf3726cf0addbefbf5a2a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 조사 및 측량",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 15,
+      "source_id": 4208,
+      "source_sha256": "a85c1483702bce1e33ac733d1da62e008f6fbdb726858db60de4c1af4679a706",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2029%2011%2000:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

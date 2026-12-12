@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 10 15",
+  "latest_key": "2023-09-12-5233",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d32e255eaaf6fa2517a95c24dc4ec51dc9e748df80121fd2814de5085509ab79",
+      "api_updated_at": "2023-09-14T14:41:00",
+      "code": "KCS 27 10 15",
+      "derived_sha256": {
+        "catalogue": "a1769061331a4d398aa06828e9479bedbf2c0d4481bdfa51d3243b59fdd3701c",
+        "keywords": "a65e1fb6eb3532499f180e0fee184f5d2933e4857a3f508025a83ff10c15eeda",
+        "references": "fa251916559064db7d963d3f307a5338ef936e500b0cc62d24e88cf8559d5f53"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5233",
+      "latest_markdown_sha256": "f2c2b59cde8524974a9e605b3cfc1c817db15cfe5171f49511152911f3e41441",
+      "markdown_sha256": "f2c2b59cde8524974a9e605b3cfc1c817db15cfe5171f49511152911f3e41441",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 조사 및 측량",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 112,
+      "source_id": 5233,
+      "source_sha256": "e1a0454f2087ca0104ad08f31a3cb06e2ec2c8503f6ec1eff12fe56a0159340e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2010%2015:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

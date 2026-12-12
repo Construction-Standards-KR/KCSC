@@ -1,0 +1,33 @@
+{
+  "code": "KCS 24 81 10",
+  "latest_key": "2023-09-12-5217",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5ffbbbb569cea692ea93c86aa58bc824c57ec51c504697abd1885b1aac9b92ba",
+      "api_updated_at": "2023-09-12T18:03:00",
+      "code": "KCS 24 81 10",
+      "derived_sha256": {
+        "catalogue": "73b2468ceb64cc91aec0f0981845efa34993514725af029d8a6bd86051f215d7",
+        "keywords": "6cd018b4bc272d955614925d1e99355aa4b4465041a014e0d1c71eebacee2c1f",
+        "references": "79bd42a6f0c574c20757dc66b2a2bd32efd55cd1fc1e032d28b811958bd94f3e"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5217",
+      "latest_markdown_sha256": "89ec0215c798cd65b53a688698bcf1f78c156973ba93c06ee4462d17cd579d01",
+      "markdown_sha256": "42c89c457950cafc686af56dc2fa9c7fa487ead47650905a0a32a2deba953ee3",
+      "media": [
+        "089045f84924ac89646c6f65200083a78da8d597d2e3b2fae1db03d01aac6b86.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "가시설(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 101,
+      "source_id": 5217,
+      "source_sha256": "0ab8c89bed05287a07b41c6aacb0d039d84d876052a414af2e8497a3e0e4b70c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2081%2010:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

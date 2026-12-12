@@ -1,0 +1,287 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS318020",
+    "key": "2026-02-23-5957",
+    "revision_date": "2026-02-23",
+    "source_id": 5957
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0101",
+      "keywords": [
+        "적용범위",
+        "기준은 간이스프링클러 설비공사에 적용한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0102",
+      "keywords": [
+        "참고기준",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0103",
+      "keywords": [
+        "용어의 정의",
+        "기준의 용어 정의는 KCS",
+        "참조한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_0201",
+      "keywords": [
+        "헤드"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_020101",
+      "keywords": [
+        "간이 헤드"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_020101_01",
+      "keywords": [
+        "간이 헤드",
+        "폐쇄형 간이헤드를 원칙으로 하며",
+        "동파 등의 우려가 있는",
+        "장소에는 개방형 간이헤드를 사용할",
+        "있다",
+        "사용해야 하는 개방형 간이헤드는",
+        "반드시 성능 기준을 충족해야",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_020101_02",
+      "keywords": [
+        "간이 헤드",
+        "설치장소의 상황에 따라 적합한",
+        "표시온도",
+        "살수방향을 갖는 디플렉터를 사용하는",
+        "것으로 하고 MPa의 압력에서",
+        "min 이상의 능력을 갖는",
+        "것으로 표에 따라야",
+        "한다",
+        "간이 헤드 실내의 천장",
+        "최대 주위온도",
+        "공칭 작동온도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_020101_03",
+      "keywords": [
+        "간이 헤드",
+        "개방형헤드는 폐쇄형의 감열기구가 없는",
+        "방수구가 개방된 것으로",
+        "동일한 성능을 갖는 것으로",
+        "한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0202",
+      "keywords": [
+        "유수검지장치",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0203",
+      "keywords": [
+        "시험밸브",
+        "유수검지장치에서 가장",
+        "가지배관의 규격과 동일한 구경으로",
+        "하고",
+        "끝에 개폐밸브",
+        "개방형 간이헤드를 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0204",
+      "keywords": [
+        "자동경보장치 모터 사이렌",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_0301",
+      "keywords": [
+        "배관"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS318020_030101",
+      "keywords": [
+        "일반배관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_01",
+      "keywords": [
+        "일반배관",
+        "동결방지 조치 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_02",
+      "keywords": [
+        "일반배관",
+        "배관 보온재의 마감색상 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_03",
+      "keywords": [
+        "일반배관",
+        "가지배관의 배열 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_04",
+      "keywords": [
+        "일반배관",
+        "가지배관의 설치 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_05",
+      "keywords": [
+        "일반배관",
+        "준비작동식 유수검지장치 또는 일제개방밸브를",
+        "사용하는 간이스프링클러설비에 있어서",
+        "밸브",
+        "배관의 부대설비는 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_06",
+      "keywords": [
+        "일반배관",
+        "습식유수검지장치 또는 건식유수검지장치의 시험장치",
+        "KCS",
+        "따르되 시험장치 배관의 끝에",
+        "개방형 간이헤드 등을 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_07",
+      "keywords": [
+        "일반배관",
+        "배관 행거 설치 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030101_08",
+      "keywords": [
+        "일반배관",
+        "급수배관에 설치되어 급수를 차단할",
+        "있는 개폐밸브 KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_030102",
+      "keywords": [
+        "펌프주위배관",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0302",
+      "keywords": [
+        "경보장치",
+        "기동장치",
+        "KCS",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0303",
+      "keywords": [
+        "헤드",
+        "KCS 적용기준의 국가 화재안전성능기준",
+        "NFPC",
+        "화재안전기술기준 NFTC",
+        "따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0304",
+      "keywords": [
+        "관말시험밸브",
+        "KCS",
+        "따르되 시험장치 배관의 끝에는",
+        "개방형 간이헤드를 설치한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS318020_0305",
+      "keywords": [
+        "시험",
+        "검사",
+        "KCS",
+        "따른다"
+      ]
+    }
+  ]
+}

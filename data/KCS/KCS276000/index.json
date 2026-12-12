@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 60 00",
+  "latest_key": "2023-09-12-5237",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1ae3e05f534c843899a73b869ded876778258d4636b111c99a6b3decb74c05ea",
+      "api_updated_at": "2023-09-14T14:45:00",
+      "code": "KCS 27 60 00",
+      "derived_sha256": {
+        "catalogue": "915ed254a3207d8d024494e71653a79d619964fa42a51d2622bc622ebfb30774",
+        "keywords": "4c0308d2ba1a3988fa5cc0973713624dfe1d1e482830ffbe33111f83121fd473",
+        "references": "78afd3a73be98a53aefb36d9a9c25d64caeb37dc8bb953997a58d28a4f10eadb"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5237",
+      "latest_markdown_sha256": "4cfc3621e9128009d5b71c0391c5a23859ba40c784ff9d44e70b952b41996eef",
+      "markdown_sha256": "4cfc3621e9128009d5b71c0391c5a23859ba40c784ff9d44e70b952b41996eef",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 작업 환경",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 63,
+      "source_id": 5237,
+      "source_sha256": "ac9d35b5e53d4383816972624b34824430981af58fc57c02db9a7c111dec25de",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2060%2000:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

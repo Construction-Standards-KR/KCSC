@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 65 10",
+  "latest_key": "2026-02-23-5947",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eab49b311f9a3f78612ec654b191da5afb114811fbc62de4c6d6e36f2c7bc7a9",
+      "api_updated_at": "2026-02-24T17:35:43.600724",
+      "code": "KCS 31 65 10",
+      "derived_sha256": {
+        "catalogue": "52abc1d8159ac50dab117b529598a7b50407c0724f61749b640ed029353aa480",
+        "keywords": "f2846b717dddfb56d48f4363bb05861b7a1bd4e31bc2a1ee9186f786117680f5",
+        "references": "5c177c3db2b693185b6d23dcd931cc9f09a0598bae98b2cac661fd802437f2ef"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5947",
+      "latest_markdown_sha256": "7e63e41bd862610fcd4545127b6845ae7e4f745de90d2df57231f642187c0e32",
+      "markdown_sha256": "7e63e41bd862610fcd4545127b6845ae7e4f745de90d2df57231f642187c0e32",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "클린룸 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 186,
+      "source_id": 5947,
+      "source_sha256": "d43e93ee50bed22ba778f21cbb80bbdda6c5e0dcbfcfb976f010af0925e04b2b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2065%2010:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

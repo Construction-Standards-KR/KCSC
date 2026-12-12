@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 25 20",
+  "latest_key": "2026-02-23-5929",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "585714625bb1515c869f488b3ac2181c75b50d12dc38de1e638e762830b95502",
+      "api_updated_at": "2026-02-24T16:19:28.627608",
+      "code": "KCS 31 25 20",
+      "derived_sha256": {
+        "catalogue": "43b9da9aef175fe0be7df51a4cd71b5efe9d4f7109ac45d84a6d8ff8ad769200",
+        "keywords": "f4c31d2b23efc6b50c5d61bd34cf57eb006df89087879a71d44253e92d75706f",
+        "references": "a43d17ab8d5755877af345cc5e7b04c68f2f5f0523670b908efb0c243e9f5e3a"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5929",
+      "latest_markdown_sha256": "114a53ffdf50474472270752093c7703428cd4a0b1dc89ccacfe27658c7874a5",
+      "markdown_sha256": "114a53ffdf50474472270752093c7703428cd4a0b1dc89ccacfe27658c7874a5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "환기설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 244,
+      "source_id": 5929,
+      "source_sha256": "2369acf103499096d6c2301e5f18a0b3471c2ad7f724e16b2b07be25c4f34280",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2025%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

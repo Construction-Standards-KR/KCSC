@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 10",
+  "latest_key": "2026-02-23-5955",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7c05cafafbd3095294fe716d1af875b69494d2a4f29dcb9c94674be13e4fee73",
+      "api_updated_at": "2026-02-24T17:43:20.272253",
+      "code": "KCS 31 80 10",
+      "derived_sha256": {
+        "catalogue": "b9c43fef23d7b6b33ccd4be964c3fb311670e9833c813c488cd608b57395be58",
+        "keywords": "7fcd73942111b3a728efcdb7a09a5e80d01976c1a12f89d44d7dab9e0c4df85d",
+        "references": "3c2996e00fcc487adfbd6ceb62bd5e2076d65dab30f10b80359f1bf8db5f4198"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5955",
+      "latest_markdown_sha256": "4d9919ba459a352ed6c440b189daadae40099ecc6c4572e857f908f65bb427b0",
+      "markdown_sha256": "4d9919ba459a352ed6c440b189daadae40099ecc6c4572e857f908f65bb427b0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "옥내 및 옥외 소화전 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 24,
+      "source_id": 5955,
+      "source_sha256": "c5cca3c4017f3d6bddb8afb7a6f2d550a37fa30a9035d4b7dcdd6aacfbb9af36",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

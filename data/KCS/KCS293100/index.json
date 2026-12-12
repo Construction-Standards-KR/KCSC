@@ -1,0 +1,31 @@
+{
+  "code": "KCS 29 31 00",
+  "latest_key": "2021-05-12-4211",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6516dd7b0c20f27f965e1726aac188cc7b1cc17fe5cc30fd430c71f0131d8f5d",
+      "api_updated_at": "2021-05-13T13:28:00",
+      "code": "KCS 29 31 00",
+      "derived_sha256": {
+        "catalogue": "336705b1d8b5a6d00973430856a20a3206a336d8acedd42f5c53548294b4e1d4",
+        "keywords": "1ecac4b0343261becccc81745078c4c6e55e5bfcf2a657866c6ae0284680e39d",
+        "references": "218b7e2ca44974aaa1eea749f973317b5f6f2b46dc26717974e3f2b643526556"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4211",
+      "latest_markdown_sha256": "ee3727d7892d173f5f481fd81871c0cee2e6b5e074b5fa256820ab3ee9ef2c3a",
+      "markdown_sha256": "ee3727d7892d173f5f481fd81871c0cee2e6b5e074b5fa256820ab3ee9ef2c3a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 부대설비 공사",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 26,
+      "source_id": 4211,
+      "source_sha256": "1f65840f0d1d9f926a449ca3a2016f3d19fcb3bfbd97f88bc81df8f38092e078",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2029%2031%2000:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

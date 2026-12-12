@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 20 05",
+  "latest_key": "2021-02-19-4067",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "380669013f63415e6f4a7eaa5cf5ffec706c6a54f2eebbb141628ddc91d7e8d9",
+      "api_updated_at": "2021-02-22T18:30:00",
+      "code": "KCS 31 20 05",
+      "derived_sha256": {
+        "catalogue": "316c54645ce4cbe22397d8b63036cbb4c4e0008795c3cedb53b3298e0ed729d3",
+        "keywords": "291c0c96e816d12d0397d5693e9bf014ae3fdcc5f43e84db74af6716375dac72",
+        "references": "ffac55ca58d9daee8ba7a3c10dc281e6f6a071c601b04866d340ce0eed33b8af"
+      },
+      "effective_date": "2021-02-19",
+      "key": "2021-02-19-4067",
+      "latest_markdown_sha256": "1bbb0e834099b68b06e253abafd4fe1eff7b03a0833e59dece95d0ed58167bd1",
+      "markdown_sha256": "1bbb0e834099b68b06e253abafd4fe1eff7b03a0833e59dece95d0ed58167bd1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "보온공사",
+      "revision_date": "2021-02-19",
+      "ruleunit_count": 128,
+      "source_id": 4067,
+      "source_sha256": "4e2808b7f66267a47dd44858901258d06c38c3213b6715261dec96fdfd445688",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2020%2005:2021-02-19",
+      "table_count": 37
+    }
+  ],
+  "schema": 1
+}

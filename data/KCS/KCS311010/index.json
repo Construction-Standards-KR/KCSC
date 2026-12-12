@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 10 10",
+  "latest_key": "2026-02-23-5921",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "18fd34d3d20505c52b15b169727ab4b3a2844c5bb2b2af0a08f84d601c19231c",
+      "api_updated_at": "2026-02-24T15:05:22.89128",
+      "code": "KCS 31 10 10",
+      "derived_sha256": {
+        "catalogue": "047b355f0100b571556b783c8ff10ee370a7e7f89c0091200067fe0b49587f33",
+        "keywords": "5369c6f282e595b6ff8720f0bd817d7fac18762a9f335495048e8ff5e17a631b",
+        "references": "47c66fbda86280a2fddbe85bb7fdec35534802c11d7941d8c0fdf47521e7787c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5921",
+      "latest_markdown_sha256": "6ed6b813c8aa5c786cd98c9447d35dce0bcf8331a7cd6ca0469d509fe681a22b",
+      "markdown_sha256": "6ed6b813c8aa5c786cd98c9447d35dce0bcf8331a7cd6ca0469d509fe681a22b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기계설비공사 일반",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 159,
+      "source_id": 5921,
+      "source_sha256": "e8608c814888f64fe079b40f756d948b285f09b6a4641032050518016cc17f52",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2010%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

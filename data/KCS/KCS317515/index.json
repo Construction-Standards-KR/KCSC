@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 75 15",
+  "latest_key": "2026-02-23-5952",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c1c3296a1f10ca2dba13dc62ec8c99f5db324acb54a309d92597bd434ae3b1ec",
+      "api_updated_at": "2026-02-24T17:40:59.789518",
+      "code": "KCS 31 75 15",
+      "derived_sha256": {
+        "catalogue": "1345c39718871ca25719b838d5e1a7413e9ee0231941200942be358545c68c51",
+        "keywords": "73f51f7501b82fe3a38452121e26cdd14608b241327f4c8bbaa2f1445af035df",
+        "references": "21fca32cd9344105661be15756f323b66fd7f9e7c92395ae83ed755dbfb06bc3"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5952",
+      "latest_markdown_sha256": "5f344632e249e0aca43890a7ec8770d6a2a5090c35c3eb34a5ffddced593e6e9",
+      "markdown_sha256": "5f344632e249e0aca43890a7ec8770d6a2a5090c35c3eb34a5ffddced593e6e9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "에스컬레이터 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 150,
+      "source_id": 5952,
+      "source_sha256": "ed772d4006e5f812e9287441fa10e8d6e5d9827955157091f8dba4ca0fdd9736",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2075%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

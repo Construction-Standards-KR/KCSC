@@ -1,0 +1,36 @@
+{
+  "code": "KCS 27 30 00",
+  "latest_key": "2023-09-12-5236",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "148cae2149bcc1d23afd74f660a36f16f9d8d9953f1fb652e53a0233841f1b36",
+      "api_updated_at": "2023-09-14T14:45:00",
+      "code": "KCS 27 30 00",
+      "derived_sha256": {
+        "catalogue": "dfbab4b5110dd3f7bc9b3a87eceb2ae6eba320b9f392b1b17789e1f7c6611912",
+        "keywords": "4599a0f9c3d01cea1a772664c314713866e4036c06ce786177b72abaf86c535a",
+        "references": "a146e4e12cf301c9278fa7d9e891a813bdff812c16d55ab24398bf7a5a0be86e"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5236",
+      "latest_markdown_sha256": "fdca8c56ba4b656d0dd7a632eddadf705e93ff6cc78ae5cc5afb7d735c787e7d",
+      "markdown_sha256": "8a3bc2f3b7702b7369668b53eaeddb98bfbbe874e2dacc19f4bd98f5c6695d9e",
+      "media": [
+        "33156510aef60d1b93ec3eb7ea8485834a1808759b271518a392e0fbd4ab4a58.gif",
+        "601bbdfa0f88d972f0675bc90bf51295aa402d0d4e6af480628e1462fd78050f.gif",
+        "6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif",
+        "7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "터널 지보재 시공",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 352,
+      "source_id": 5236,
+      "source_sha256": "3d8f08f2e0638cdf29b4aea73b51e7e29360a112f96300503041a8235c1ff0bf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2030%2000:2023-09-12",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

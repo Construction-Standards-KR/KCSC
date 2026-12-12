@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 50 15",
+  "latest_key": "2023-09-12-5242",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3d91734ac29cb1a8fb8cf35dc0878cbc56ba932c1227c8b47c799b3ef6e79f30",
+      "api_updated_at": "2023-09-14T14:51:00",
+      "code": "KCS 27 50 15",
+      "derived_sha256": {
+        "catalogue": "5a84d94c66629e68fc936b3d5140f58583cafe99415bab3717ff0cc84dbeec1d",
+        "keywords": "54bc6be664db15bc9c581109b4e033decfb2aee8d0deed7f311962f324539c29",
+        "references": "d8353b5c310e61e895bf9b1fb8c149a039006d8d09c02244d5ff313c063050ba"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5242",
+      "latest_markdown_sha256": "bff0f62e32120b1425cb823f5551ef97af550586fe2d2d368aeb0f0f737ed1d7",
+      "markdown_sha256": "bff0f62e32120b1425cb823f5551ef97af550586fe2d2d368aeb0f0f737ed1d7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 보조공법",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 69,
+      "source_id": 5242,
+      "source_sha256": "76a5c90cb5a395d7fe5cfc22fed6b46bd1787ebf53a4cf596f969b59521fe14e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2050%2015:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

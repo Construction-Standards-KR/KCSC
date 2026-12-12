@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 35 10",
+  "latest_key": "2026-02-23-5936",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d4d72793855d74308f33dd83efbfb173a76c39a42c21a02a5525ad649a1ad177",
+      "api_updated_at": "2026-02-24T16:25:39.638613",
+      "code": "KCS 31 35 10",
+      "derived_sha256": {
+        "catalogue": "9e21d22aee0949bdb328bb74056b7022773919c9d4e1a15894a8fde8681dcfbb",
+        "keywords": "6f534a9950ff09135e6855e0171b5d50e4f37eb9e845988883f8570c8a2544cd",
+        "references": "2864b4d4083d454a6abf35a14c728be12a0aad92880f6908a9d2fb82cb3f5b74"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5936",
+      "latest_markdown_sha256": "9ae62b7a317e6ee5f6f388cff52ba42dd3a63ce02c1c0dd487b80e8cf7c472a4",
+      "markdown_sha256": "9ae62b7a317e6ee5f6f388cff52ba42dd3a63ce02c1c0dd487b80e8cf7c472a4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "중앙관제 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 175,
+      "source_id": 5936,
+      "source_sha256": "1ed0cea4c282260967ef06abc692d79931c653463427a3041a99b3b896f1442f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2035%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

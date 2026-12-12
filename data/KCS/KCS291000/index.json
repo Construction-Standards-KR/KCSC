@@ -1,0 +1,31 @@
+{
+  "code": "KCS 29 10 00",
+  "latest_key": "2021-05-12-4207",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "21a13352e6e382ca5b77e85078d40225443d7a2b967a41cb9ee62eb0755b51ad",
+      "api_updated_at": "2021-05-13T13:26:00",
+      "code": "KCS 29 10 00",
+      "derived_sha256": {
+        "catalogue": "46594d701f534e693d2b67c1c2ac957a4ff64ea1ea1c9897a3948dd665ffed7d",
+        "keywords": "60c8197429dc2b6499db135eecd4399b27103cba5d6bda0d932b0434d7a46d47",
+        "references": "3748f8214b0bf9b4fdc821bc9d2302a05213f17f573a390044c0ebbc6dc2ba6e"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4207",
+      "latest_markdown_sha256": "2b27c2301d27df89b0804e54ae7f7f667f9e2c0d75bc1f15601bfa6a80c03ef9",
+      "markdown_sha256": "2b27c2301d27df89b0804e54ae7f7f667f9e2c0d75bc1f15601bfa6a80c03ef9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 공사 일반",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 41,
+      "source_id": 4207,
+      "source_sha256": "79c5acc9ced989eec4e8e0fc083e48f0544b67091a312ac7e701957e5d800853",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2029%2010%2000:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

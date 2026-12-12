@@ -1,0 +1,101 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS291000",
+    "key": "2021-05-12-4207",
+    "revision_date": "2021-05-12",
+    "source_id": 4207
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 29 10 00 (1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS291000_0103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS291000",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 27 10 05 (1.5)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS291000_0103_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS271005",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 11 20 15 (3.1, 3.2",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS291000_0105_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS112015",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 11 20 15 (3.1, 3.2",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS291000_0105_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS112015",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

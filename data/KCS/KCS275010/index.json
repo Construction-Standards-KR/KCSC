@@ -1,0 +1,33 @@
+{
+  "code": "KCS 27 50 10",
+  "latest_key": "2026-05-21-6000",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e13a647c19b9fe9395eca5a597377cf9e6d5af0d1032e9f88a456cf9d4203337",
+      "api_updated_at": "2026-06-29T13:57:39.892868",
+      "code": "KCS 27 50 10",
+      "derived_sha256": {
+        "catalogue": "1440cdcf5f06f96b6cd86f59f3256363c4a2dd15a358912112b1d125655cb1d0",
+        "keywords": "9cf04cfe7b0e6e6c7d49f768645d6028382e85a52a06668883bdf8996323cb6d",
+        "references": "5b0a788250da3e0ce22a89f186c3c29ae36f164fae58ac76b55ae096b9b87a0b"
+      },
+      "effective_date": "2026-05-21",
+      "key": "2026-05-21-6000",
+      "latest_markdown_sha256": "c036e062a8f8803d463fd0ebef6db21b989eef33d8bf18002a470d3e1492dc2f",
+      "markdown_sha256": "c2a34f01ac3b21ea4b958f69ab84586fee86cbef65673be7cd70d5b01d72474d",
+      "media": [
+        "e8a371ee539503c1bd283b25adb835417aaaa4ba1ad9c86d314b1762de90f926.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "터널 계측 공사",
+      "revision_date": "2026-05-21",
+      "ruleunit_count": 119,
+      "source_id": 6000,
+      "source_sha256": "e2de323dfec90d2c0c22d1d02d8331f2dc0dc29804f70acfac1d2a48037cfad0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2050%2010:2026-05-21",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

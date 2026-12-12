@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 20",
+  "latest_key": "2026-02-23-5957",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9b7794554d7790b849d59c9c07bcb4a75c3a9f1735cf0aef1f3bf704f11833aa",
+      "api_updated_at": "2026-02-24T17:44:51.86897",
+      "code": "KCS 31 80 20",
+      "derived_sha256": {
+        "catalogue": "cfb3aa3a5d180ef352d62a00d6197576ed42addc88818713f8563c42c92f960f",
+        "keywords": "c6342557d3955f14905c178da7cd33e7944e4f3d4a115b2d6ec1ff2167bae7ce",
+        "references": "d23bdfca26f36cf35342a18e1383be0d41c27c6a41f35f8118688d1c58593ac3"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5957",
+      "latest_markdown_sha256": "8a0353fb66ff5c0700558983d0599550aa2e46a6ac96c4f7b84cb2bffb23f238",
+      "markdown_sha256": "8a0353fb66ff5c0700558983d0599550aa2e46a6ac96c4f7b84cb2bffb23f238",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "간이 스프링클러 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 22,
+      "source_id": 5957,
+      "source_sha256": "e1e15ae252efff508c57292741a82c7d6eb73c3083b9fa0e4fa80b8860296b8c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2020:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

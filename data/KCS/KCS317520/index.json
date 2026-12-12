@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 75 20",
+  "latest_key": "2026-02-23-5953",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7b8760b9471859dbbe02f967ef1db4ce57f960d25db25fbeb296d8d3e13fc3bd",
+      "api_updated_at": "2026-02-24T17:41:28.61209",
+      "code": "KCS 31 75 20",
+      "derived_sha256": {
+        "catalogue": "d15f12f93510eec3807dd1eab6ad9f4a7e1a7886f1bb1251a04e931649b39bcc",
+        "keywords": "a7367a2173ffd6ec769db9e373e475ab82fbf967102a5825a4003c565ac3c4f1",
+        "references": "04f7d624eb2bf531af990c431fbbb146925f529a6110584fd3cb5d6786dc66c1"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5953",
+      "latest_markdown_sha256": "13327aee342344bf3f05991fa4dc4bd6c85f948626ad588d9d2edf9bdd26517f",
+      "markdown_sha256": "13327aee342344bf3f05991fa4dc4bd6c85f948626ad588d9d2edf9bdd26517f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "휠체어리프트 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 77,
+      "source_id": 5953,
+      "source_sha256": "e67949f67d30e54d95b8e2535be14f9112041f6020ae9b725689584bc12fe785",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2075%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

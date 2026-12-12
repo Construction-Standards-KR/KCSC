@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 35 20",
+  "latest_key": "2026-02-23-5939",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "01b44099ea89bd9f06bf36b80889c41f9c509723f182502090789308da170331",
+      "api_updated_at": "2026-02-24T17:27:39.367992",
+      "code": "KCS 31 35 20",
+      "derived_sha256": {
+        "catalogue": "5361839ae0f4b1a4c6b3d4c4ee799ecb86c8a82f2d427354386f4fcd928860c0",
+        "keywords": "16091609b1a61cf54956f304ea48bdde8e57e2b1ecd6bb219651236e647a6b3f",
+        "references": "f01484d87a9d239e70f7b82b3b722f00f5f2c322f66de4990bd916132f4bb285"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5939",
+      "latest_markdown_sha256": "875fe50c5f5f97ab4d9fd46e8897ac8a75b4cf944e69caf503ed60bd8e009021",
+      "markdown_sha256": "875fe50c5f5f97ab4d9fd46e8897ac8a75b4cf944e69caf503ed60bd8e009021",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "원격검침설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 64,
+      "source_id": 5939,
+      "source_sha256": "ce9e52299c4fd8a6c7eecd5288e8916194b052c7d291335132bf76fdf33fcd6a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2035%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

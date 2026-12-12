@@ -1,0 +1,33 @@
+{
+  "code": "KCS 31 30 20",
+  "latest_key": "2026-02-23-5933",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "16af29cd13a3803e6b6470dd599add0592b05f7d483e7ab9957b61bdf72d47b3",
+      "api_updated_at": "2026-02-24T16:23:18.430118",
+      "code": "KCS 31 30 20",
+      "derived_sha256": {
+        "catalogue": "1396140fc13ff26098cacc7422203bacfad0a0c02b25d5e0da89a45a35f004cc",
+        "keywords": "8d683813ebdd3f68dc36f80d5ca1d8d6c19638147c495655326f81c12ac29960",
+        "references": "91fab085656a4cb828c6ca8412f5fe334580f3df065afcb84e7400ac92468303"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5933",
+      "latest_markdown_sha256": "5f6422a8d6d114a7ee397d1dcb99395c6b55d49c0bea3d0c89c6255a8428d870",
+      "markdown_sha256": "bca58b3b5ee01069cf1eb40bcc21d246cd70b42c7d7c6e4f7695b3fa7f4a4d27",
+      "media": [
+        "04afc2e86ea49bc30b737beec596f01c3f56da6c965ea75826a1ab97931c398e.png"
+      ],
+      "media_occurrences": 1,
+      "name": "급탕설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 200,
+      "source_id": 5933,
+      "source_sha256": "4a72a6fe8ee16ce68dad90e9bbb952966fda0827ee072585d51c144eeccaf4e6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2030%2020:2026-02-23",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

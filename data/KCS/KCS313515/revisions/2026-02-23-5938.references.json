@@ -1,0 +1,114 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 31 35 10(1.9)"
+      ],
+      "source_code": "KCS313515_0107",
+      "target": {
+        "appendix": "",
+        "book": "KCS313510",
+        "code": "KCS313510_0109",
+        "id": "KCS313510_0109",
+        "kind": "section",
+        "revision": "2026-02-23-5936"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 31 35 10(1.9)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS313515_0107",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS313510",
+          "code": "KCS313510_0109",
+          "id": "KCS313510_0109",
+          "kind": "section",
+          "revision": "2026-02-23-5936"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS313515",
+    "key": "2026-02-23-5938",
+    "revision_date": "2026-02-23",
+    "source_id": 5938
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 31 35 10(1.4.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS313515_010403",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS313510",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "04",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 31 35 10(1.4.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS313515_010404",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS313510",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "04",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 31 35 10(1.4.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS313515_0105_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS313510",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "04",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

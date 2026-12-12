@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 70 10",
+  "latest_key": "2026-02-23-5948",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5399efc1072ee0371cf38ec09751ce80d67ba216c46248c694b2cdb6e60913ba",
+      "api_updated_at": "2026-02-24T17:36:34.868045",
+      "code": "KCS 31 70 10",
+      "derived_sha256": {
+        "catalogue": "f30d1c34818cb719b64b82283169e6fe489460ded9e00b2be13314182e119106",
+        "keywords": "3f26ede12d042ba4680f1859d466608bb9684b6c66d48bb41127bc80ded87040",
+        "references": "20333d3fe4a84454e71941b0630bfbdbe4cb06db075ecbb6bee8a1c994cdf77e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5948",
+      "latest_markdown_sha256": "66f9257306f87990e00411a3f71722f0d4af96fceee3e1f860e317b58cacc5f3",
+      "markdown_sha256": "66f9257306f87990e00411a3f71722f0d4af96fceee3e1f860e317b58cacc5f3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "방음설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 34,
+      "source_id": 5948,
+      "source_sha256": "4246c0e8b7437d1a56cefc6137b731863dcef6fe05dc510d803ef7fac2a57295",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2070%2010:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

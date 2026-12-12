@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 25 15",
+  "latest_key": "2026-02-23-5928",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2101dcf141ba0edc4853ec23813228f2b73eb589456ec9fedb48fca93107d4ce",
+      "api_updated_at": "2026-02-24T16:18:50.761907",
+      "code": "KCS 31 25 15",
+      "derived_sha256": {
+        "catalogue": "b13b87806c0a3a8dec0c5d2ac6896c6ce4428473199cf782d54a2faf63622408",
+        "keywords": "9eda9bfc199d4687f37e83e013a4d2cb853f2a47a37e93e1e3793d753ca7d353",
+        "references": "b721e7f13771de3661b211f6129930df03da59baa5c9288c1185d132c818127c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5928",
+      "latest_markdown_sha256": "5ee2eacc08bb31558dcdad9840ff0573c4de254ffd9874ff72620c7a2226cafb",
+      "markdown_sha256": "5ee2eacc08bb31558dcdad9840ff0573c4de254ffd9874ff72620c7a2226cafb",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공기조화기기 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 316,
+      "source_id": 5928,
+      "source_sha256": "f13193520566ad1f2e2e91bd5d21209c9172e1a27110c33f49bff6c58e726d39",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2025%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

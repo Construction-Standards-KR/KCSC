@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 40 10",
+  "latest_key": "2023-09-12-5239",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dbb8e46938dcbf02575bb5e2037590e26d2e88ffcd982201f5541d42e9a09975",
+      "api_updated_at": "2023-09-14T14:50:00",
+      "code": "KCS 27 40 10",
+      "derived_sha256": {
+        "catalogue": "e42a48877389be44a3cf36e604790fdaccdbc950aa74f2b13d1d58ae9e062b23",
+        "keywords": "e0139f6e7be5522e3b184ab511ef00b966a140f1ab6300741fe8aa43ac06f476",
+        "references": "d66902749aec53abf36a607e3345256f2ec1996d5b0552dd94582ed1f92423fe"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5239",
+      "latest_markdown_sha256": "848e8e5ed343fb7a0f73871da063b8f9ea8ec5beb954b73073bbfa3d916999a9",
+      "markdown_sha256": "848e8e5ed343fb7a0f73871da063b8f9ea8ec5beb954b73073bbfa3d916999a9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 세그먼트 라이닝 공사",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 50,
+      "source_id": 5239,
+      "source_sha256": "5558461106278a149c6b2f6afe77d687d1da7e050b2f9003ac45ec59ef1fe270",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2040%2010:2023-09-12",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

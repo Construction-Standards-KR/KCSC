@@ -5774,6 +5774,2231 @@
       "past_bodies_not_collected": [],
       "status": "archived"
     },
+    "KCS248105": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5216
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T18:03:00",
+        "api_version": "2023",
+        "code": "KCS 24 81 05",
+        "name": "구조물 해체(한계상태설계법)",
+        "source_id": 5216
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS248110": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5217
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T18:03:00",
+        "api_version": "2023",
+        "code": "KCS 24 81 10",
+        "name": "가시설(한계상태설계법)",
+        "source_id": 5217
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS249905": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5188
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 157
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:31:00",
+        "api_version": "2023",
+        "code": "KCS 24 99 05",
+        "name": "교량계측시설",
+        "source_id": 5188
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 157
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS270000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-26T09:44:00",
+        "api_version": "2023",
+        "code": "KCS 27 00 00",
+        "name": "터널공사",
+        "source_id": 5245
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS271005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5231
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2737
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 262
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:41:00",
+        "api_version": "2023",
+        "code": "KCS 27 10 05",
+        "name": "터널공사 일반",
+        "source_id": 5231
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2737
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 262
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS271010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5232
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2738
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 263
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:41:00",
+        "api_version": "2023",
+        "code": "KCS 27 10 10",
+        "name": "터널 시공계획",
+        "source_id": 5232
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2738
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 263
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS271015": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5233
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2739
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 264
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:41:00",
+        "api_version": "2023",
+        "code": "KCS 27 10 15",
+        "name": "터널 조사 및 측량",
+        "source_id": 5233
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2739
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 264
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS272000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5234
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2740
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 265
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:44:00",
+        "api_version": "2023",
+        "code": "KCS 27 20 00",
+        "name": "터널 굴착공사",
+        "source_id": 5234
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2740
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 265
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS272500": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5235
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2741
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 266
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:44:00",
+        "api_version": "2023",
+        "code": "KCS 27 25 00",
+        "name": "터널 TBM 공사",
+        "source_id": 5235
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2741
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 266
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS273000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5236
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2742
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 267
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:45:00",
+        "api_version": "2023",
+        "code": "KCS 27 30 00",
+        "name": "터널 지보재 시공",
+        "source_id": 5236
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2742
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 267
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS274005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5238
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2743
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 268
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:49:00",
+        "api_version": "2023",
+        "code": "KCS 27 40 05",
+        "name": "터널 현장타설 라이닝 공사",
+        "source_id": 5238
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2743
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 268
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS274010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5239
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2744
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 269
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:50:00",
+        "api_version": "2023",
+        "code": "KCS 27 40 10",
+        "name": "터널 세그먼트 라이닝 공사",
+        "source_id": 5239
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2744
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 269
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS275005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5240
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2745
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 270
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:50:00",
+        "api_version": "2023",
+        "code": "KCS 27 50 05",
+        "name": "터널 배수 및 방수 공사",
+        "source_id": 5240
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2745
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 270
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS275010": {
+      "history": [
+        {
+          "revision_date": "2026-05-21",
+          "source_id": 6000
+        },
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5241
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2746
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 271
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-06-29T13:57:39.892868",
+        "api_version": "2026",
+        "code": "KCS 27 50 10",
+        "name": "터널 계측 공사",
+        "source_id": 6000
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5241
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2746
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 271
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS275015": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5242
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2747
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 272
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:51:00",
+        "api_version": "2023",
+        "code": "KCS 27 50 15",
+        "name": "터널 보조공법",
+        "source_id": 5242
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2747
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 272
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS276000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5237
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2748
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 273
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:45:00",
+        "api_version": "2023",
+        "code": "KCS 27 60 00",
+        "name": "터널 작업 환경",
+        "source_id": 5237
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2748
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 273
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS290000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:28:00",
+        "api_version": "2021",
+        "code": "KCS 29 00 00",
+        "name": "공동구 표준시방서",
+        "source_id": 4238
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS291000": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4207
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 235
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:26:00",
+        "api_version": "2021",
+        "code": "KCS 29 10 00",
+        "name": "공동구 공사 일반",
+        "source_id": 4207
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 235
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS291100": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4208
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:26:00",
+        "api_version": "2021",
+        "code": "KCS 29 11 00",
+        "name": "공동구 조사 및 측량",
+        "source_id": 4208
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS291400": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4209
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:27:00",
+        "api_version": "2021",
+        "code": "KCS 29 14 00",
+        "name": "공동구 구조물 공사",
+        "source_id": 4209
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS292100": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4210
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:27:00",
+        "api_version": "2021",
+        "code": "KCS 29 21 00",
+        "name": "공동구 가설구조물 공사",
+        "source_id": 4210
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS293100": {
+      "history": [
+        {
+          "revision_date": "2021-05-12",
+          "source_id": 4211
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-05-13T13:28:00",
+        "api_version": "2021",
+        "code": "KCS 29 31 00",
+        "name": "공동구 부대설비 공사",
+        "source_id": 4211
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KCS310000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:29:00",
+        "api_version": "2021",
+        "code": "KCS 31 00 00",
+        "name": "설비공사",
+        "source_id": 4178
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KCS311010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5921
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4066
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2749
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 380
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T15:05:22.89128",
+        "api_version": "2026",
+        "code": "KCS 31 10 10",
+        "name": "기계설비공사 일반",
+        "source_id": 5921
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4066
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2749
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 380
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS312005": {
+      "history": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4067
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2751
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 382
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-02-22T18:30:00",
+        "api_version": "2021",
+        "code": "KCS 31 20 05",
+        "name": "보온공사",
+        "source_id": 4067
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2751
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 382
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS312010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5922
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4068
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2752
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 383
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T15:07:56.149193",
+        "api_version": "2026",
+        "code": "KCS 31 20 10",
+        "name": "도장방청방식공사",
+        "source_id": 5922
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4068
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2752
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 383
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS312015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5923
+        },
+        {
+          "revision_date": "2025-10-24",
+          "source_id": 5742
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4069
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2753
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 384
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T15:08:41.130625",
+        "api_version": "2026",
+        "code": "KCS 31 20 15",
+        "name": "배관설비공사",
+        "source_id": 5923
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2025-10-24",
+          "source_id": 5742
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4069
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2753
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 384
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS312020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5924
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4070
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2754
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 385
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T15:09:18.644187",
+        "api_version": "2026",
+        "code": "KCS 31 20 20",
+        "name": "덕트설비공사",
+        "source_id": 5924
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4070
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2754
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 385
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS312025": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5926
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4071
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2755
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 386
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:17:15.078541",
+        "api_version": "2026",
+        "code": "KCS 31 20 25",
+        "name": "빌딩커미셔닝",
+        "source_id": 5926
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4071
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2755
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 386
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS312510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5927
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4072
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2756
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 387
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:18:11.378628",
+        "api_version": "2026",
+        "code": "KCS 31 25 10",
+        "name": "열원기기 설비공사",
+        "source_id": 5927
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4072
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2756
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 387
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS312515": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5928
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4073
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2757
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 388
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:18:50.761907",
+        "api_version": "2026",
+        "code": "KCS 31 25 15",
+        "name": "공기조화기기 설비공사",
+        "source_id": 5928
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4073
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2757
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 388
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS312520": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5929
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4074
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2758
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 389
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:19:28.627608",
+        "api_version": "2026",
+        "code": "KCS 31 25 20",
+        "name": "환기설비공사",
+        "source_id": 5929
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4074
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2758
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 389
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS312525": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5930
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4075
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 158
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:19:58.058888",
+        "api_version": "2026",
+        "code": "KCS 31 25 25",
+        "name": "시험조정및평가",
+        "source_id": 5930
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4075
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 158
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS313010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5931
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4076
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2759
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 390
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:21:58.65856",
+        "api_version": "2026",
+        "code": "KCS 31 30 10",
+        "name": "위생기구 설비공사",
+        "source_id": 5931
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4076
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2759
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 390
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS313015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5932
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4077
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2760
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 391
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:22:35.163516",
+        "api_version": "2026",
+        "code": "KCS 31 30 15",
+        "name": "급수설비공사",
+        "source_id": 5932
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4077
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2760
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 391
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS313020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5933
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4078
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2761
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 392
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:23:18.430118",
+        "api_version": "2026",
+        "code": "KCS 31 30 20",
+        "name": "급탕설비공사",
+        "source_id": 5933
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4078
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2761
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 392
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS313025": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5934
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4079
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2762
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 393
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:23:54.786544",
+        "api_version": "2026",
+        "code": "KCS 31 30 25",
+        "name": "배수통기설비공사",
+        "source_id": 5934
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4079
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2762
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 393
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS313030": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5935
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4080
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 159
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:24:28.511939",
+        "api_version": "2026",
+        "code": "KCS 31 30 30",
+        "name": "오수정화및물재이용설비공사",
+        "source_id": 5935
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4080
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 159
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS313510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5936
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4081
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2764
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 394
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:25:39.638613",
+        "api_version": "2026",
+        "code": "KCS 31 35 10",
+        "name": "중앙관제 설비공사",
+        "source_id": 5936
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4081
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2764
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 394
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS313512": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5937
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4167
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T16:28:43.015555",
+        "api_version": "2026",
+        "code": "KCS 31 35 12",
+        "name": "건물에너지관리시스템 설치공사",
+        "source_id": 5937
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4167
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS313515": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5938
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4082
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2763
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 395
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:27:01.32299",
+        "api_version": "2026",
+        "code": "KCS 31 35 15",
+        "name": "현장제어설비공사",
+        "source_id": 5938
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4082
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2763
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 395
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS313520": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5939
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4083
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2765
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 396
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:27:39.367992",
+        "api_version": "2026",
+        "code": "KCS 31 35 20",
+        "name": "원격검침설비공사",
+        "source_id": 5939
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4083
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2765
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 396
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS313525": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5940
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4084
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2766
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 397
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:28:08.392207",
+        "api_version": "2026",
+        "code": "KCS 31 35 25",
+        "name": "공동주택자동제어설비공사",
+        "source_id": 5940
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4084
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2766
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 397
+        }
+      ],
+      "reason": "API sort 213: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS314000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2026-02-24T17:29:54.336548",
+        "api_version": "2026",
+        "code": "KCS 31 40 00",
+        "name": "냉동냉장설비공사",
+        "source_id": 5941
+      },
+      "reason": "CodeViewer returned a different edition than CodeList",
+      "status": "retry"
+    },
+    "KCS315010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5942
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5421
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4105
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2776
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 419
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:30:34.140733",
+        "api_version": "2026",
+        "code": "KCS 31 50 10",
+        "name": "도시가스 설비공사",
+        "source_id": 5942
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5421
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4105
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2776
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 419
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KCS315015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5943
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5422
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4106
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2777
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 420
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:31:27.067667",
+        "api_version": "2026",
+        "code": "KCS 31 50 15",
+        "name": "액화석유가스 설비공사",
+        "source_id": 5943
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5422
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4106
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2777
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 420
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS316010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5944
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5423
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4110
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2781
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 424
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:32:18.301142",
+        "api_version": "2026",
+        "code": "KCS 31 60 10",
+        "name": "지열원열펌프 설비공사",
+        "source_id": 5944
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5423
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4110
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2781
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 424
+        }
+      ],
+      "reason": "API sort 116: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS316015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5945
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5424
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4111
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2782
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 425
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:32:48.742442",
+        "api_version": "2026",
+        "code": "KCS 31 60 15",
+        "name": "태양열 설비공사",
+        "source_id": 5945
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5424
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4111
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2782
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 425
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS316020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5946
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5425
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4112
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2783
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 426
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:33:09.242724",
+        "api_version": "2026",
+        "code": "KCS 31 60 20",
+        "name": "풍력발전 설비공사",
+        "source_id": 5946
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5425
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4112
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2783
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 426
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS316510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5947
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5426
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4113
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2784
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 400
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:35:43.600724",
+        "api_version": "2026",
+        "code": "KCS 31 65 10",
+        "name": "클린룸 설비공사",
+        "source_id": 5947
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5426
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4113
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2784
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 400
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS317010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5948
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5427
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4107
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2778
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 421
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:36:34.868045",
+        "api_version": "2026",
+        "code": "KCS 31 70 10",
+        "name": "방음설비공사",
+        "source_id": 5948
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5427
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4107
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2778
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 421
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS317015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5949
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5428
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4108
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2779
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 422
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:37:04.920294",
+        "api_version": "2026",
+        "code": "KCS 31 70 15",
+        "name": "방진설비공사",
+        "source_id": 5949
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5428
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4108
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2779
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 422
+        }
+      ],
+      "reason": "API sort 12: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS317020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5950
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5429
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4109
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2780
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 423
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:38:48.098249",
+        "api_version": "2026",
+        "code": "KCS 31 70 20",
+        "name": "내진설비공사",
+        "source_id": 5950
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5429
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4109
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2780
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 423
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS317510": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5951
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5430
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4114
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2785
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 401
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:40:06.328123",
+        "api_version": "2026",
+        "code": "KCS 31 75 10",
+        "name": "엘리베이터 설비공사",
+        "source_id": 5951
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5430
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4114
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2785
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 401
+        }
+      ],
+      "reason": "API sort 144: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KCS317515": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5952
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5431
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4115
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2786
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 402
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:40:59.789518",
+        "api_version": "2026",
+        "code": "KCS 31 75 15",
+        "name": "에스컬레이터 설비공사",
+        "source_id": 5952
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5431
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4115
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2786
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 402
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS317520": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5953
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5432
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4116
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2787
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 403
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:41:28.61209",
+        "api_version": "2026",
+        "code": "KCS 31 75 20",
+        "name": "휠체어리프트 설비공사",
+        "source_id": 5953
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5432
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4116
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2787
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 403
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS318005": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5954
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5440
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4085
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2768
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 399
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:42:39.158957",
+        "api_version": "2026",
+        "code": "KCS 31 80 05",
+        "name": "소방기계설비 공통공사",
+        "source_id": 5954
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5440
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4085
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2768
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 399
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS318010": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5955
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5441
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4086
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 160
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:43:20.272253",
+        "api_version": "2026",
+        "code": "KCS 31 80 10",
+        "name": "옥내 및 옥외 소화전 설비공사",
+        "source_id": 5955
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5441
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4086
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 160
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS318015": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5956
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5442
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4087
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2769
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 412
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:43:43.534691",
+        "api_version": "2026",
+        "code": "KCS 31 80 15",
+        "name": "스프링클러 설비공사",
+        "source_id": 5956
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5442
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4087
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2769
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 412
+        }
+      ],
+      "status": "archived"
+    },
+    "KCS318020": {
+      "history": [
+        {
+          "revision_date": "2026-02-23",
+          "source_id": 5957
+        },
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5444
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4088
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 161
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-02-24T17:44:51.86897",
+        "api_version": "2026",
+        "code": "KCS 31 80 20",
+        "name": "간이 스프링클러 설비공사",
+        "source_id": 5957
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-08-22",
+          "source_id": 5444
+        },
+        {
+          "revision_date": "2021-02-19",
+          "source_id": 4088
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 161
+        }
+      ],
+      "status": "archived"
+    },
     "KDS143110": {
       "history": [
         {

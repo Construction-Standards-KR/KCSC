@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 81 05",
+  "latest_key": "2023-09-12-5216",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "af67093331e4c72cc6170fe569a4f678b6c08968ec1bc604195da7b72bcf87de",
+      "api_updated_at": "2023-09-12T18:03:00",
+      "code": "KCS 24 81 05",
+      "derived_sha256": {
+        "catalogue": "c796b66b8e56348ba8bafddaacbd562e5cd616fdbaebc02fd6d0071e27562ef3",
+        "keywords": "7bb4f80e2d4618eebaaf2e9691312c74c0d040f25ef6f7f30a99dff5384b75e5",
+        "references": "85afec25df89bd42a656f21aa3e704db71e37765d2f9fae923106c5c2a90a362"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5216",
+      "latest_markdown_sha256": "ae34d07e8e15af9f5e5ffda8d20534982775469dad1d68c115afa2d19183e1ca",
+      "markdown_sha256": "ae34d07e8e15af9f5e5ffda8d20534982775469dad1d68c115afa2d19183e1ca",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "구조물 해체(한계상태설계법)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 35,
+      "source_id": 5216,
+      "source_sha256": "56783787cf3d38381c5f9d447a3861652598e0d2bdb2fd2a9d22c6efaaacba65",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2081%2005:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

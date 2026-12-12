@@ -1,0 +1,31 @@
+{
+  "code": "KCS 27 50 05",
+  "latest_key": "2023-09-12-5240",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c80a94c43cc892f45c79a846232591cf90fe3bab5e2e8f724873c2c155c10f87",
+      "api_updated_at": "2023-09-14T14:50:00",
+      "code": "KCS 27 50 05",
+      "derived_sha256": {
+        "catalogue": "8489c7829a88c7faa0ae5fbb1ab7b8013fe15007d92b9bb06d887d7a8067dd91",
+        "keywords": "b32eb8702fac25a7272d88802a104a2b0751e5d9f9cf0e9b006daed8990e6a47",
+        "references": "9304737b321af1f0c856fb6373ffa9f6dac7a067cc864e36079470dadffbdb85"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5240",
+      "latest_markdown_sha256": "2597e04c23b94ed0ca79264e4f2f0203c41e67addb2b3680e55d68490cf2eb3f",
+      "markdown_sha256": "2597e04c23b94ed0ca79264e4f2f0203c41e67addb2b3680e55d68490cf2eb3f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 배수 및 방수 공사",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 88,
+      "source_id": 5240,
+      "source_sha256": "16d5b78e6f94867efb80b451720a9816f5feeb2445122c92c345f5f09a7ba5be",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2027%2050%2005:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

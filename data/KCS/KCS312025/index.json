@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 20 25",
+  "latest_key": "2026-02-23-5926",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79f650e55b4ad039df304eb8204385d19009cc400b5f85bfa5d545fbbcad9a37",
+      "api_updated_at": "2026-02-24T16:17:15.078541",
+      "code": "KCS 31 20 25",
+      "derived_sha256": {
+        "catalogue": "26f1426a7df9277386e67d20a6a9a30c7c58ba51b78edd271f66f17922722a70",
+        "keywords": "1af3853c075fa7ac96fc25d442f2d4a9a41a870314dedd41facfdabc7eff1d1a",
+        "references": "83cf6289a972d8a7db3dc96962445ca4d1410bc27d8b94995e7c71f15fe22b99"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5926",
+      "latest_markdown_sha256": "455b7975665ef33a4e1815a55384c68b7133913778c39425e7e3d348fa337766",
+      "markdown_sha256": "455b7975665ef33a4e1815a55384c68b7133913778c39425e7e3d348fa337766",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "빌딩커미셔닝",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 69,
+      "source_id": 5926,
+      "source_sha256": "45d999d21b581ce84c52a2fa212d169af424fdc3b0c2cacb37ebb9332f14799a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2020%2025:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

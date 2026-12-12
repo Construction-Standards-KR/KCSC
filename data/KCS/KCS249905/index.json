@@ -1,0 +1,31 @@
+{
+  "code": "KCS 24 99 05",
+  "latest_key": "2023-09-12-5188",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fe17a6415df8163b98bea8ca1f8a94811c0456986cfada839effe6193142594b",
+      "api_updated_at": "2023-09-12T17:31:00",
+      "code": "KCS 24 99 05",
+      "derived_sha256": {
+        "catalogue": "a99dfa4aa925fc49cf744945be6a68f22a7cbc5b8ca100591e83396cb51e6204",
+        "keywords": "d26ef3bda7289870739d51c0dd4723056558b26649f9f7bc5d56cb920df4323a",
+        "references": "bdcc2704d9806f2b3eb51854a7945acd3796fd7bcc552e9c70584d616dc850a1"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5188",
+      "latest_markdown_sha256": "ab920cab52675f37f55f0f6309ce72e036639d5b0af315876e0715723b60f30b",
+      "markdown_sha256": "ab920cab52675f37f55f0f6309ce72e036639d5b0af315876e0715723b60f30b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량계측시설",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 96,
+      "source_id": 5188,
+      "source_sha256": "5797ca032d4f171797685d8474f489e1ab88b36943cd8405c69e01d4c75c5fad",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2099%2005:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

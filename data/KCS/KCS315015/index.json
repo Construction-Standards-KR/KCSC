@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 50 15",
+  "latest_key": "2026-02-23-5943",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7632c6fa2cf465f98a1968e96667a2448416861fc067edbd9eb649cbcf95f424",
+      "api_updated_at": "2026-02-24T17:31:27.067667",
+      "code": "KCS 31 50 15",
+      "derived_sha256": {
+        "catalogue": "e85d64d7d00302839e8fa86c82857090a4625195db01597838b52de192f55055",
+        "keywords": "3a82484284c446a4f457880d398d2fcdfcf2ff3e599d035571908b8ac7c697b3",
+        "references": "20420930f6c5090b5ac4f0cebed68fb97100c921d031bee7627826c4f321ec88"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5943",
+      "latest_markdown_sha256": "09215294847978130b22fa8cab152b2e0f8702510c065cee59393d7d4fb07c0c",
+      "markdown_sha256": "09215294847978130b22fa8cab152b2e0f8702510c065cee59393d7d4fb07c0c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "액화석유가스 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 75,
+      "source_id": 5943,
+      "source_sha256": "bbf4455887df97aae56cf09f652189ba98456946ce419c735de0ef5556128eca",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2050%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

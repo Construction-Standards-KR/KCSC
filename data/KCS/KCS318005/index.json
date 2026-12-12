@@ -1,0 +1,31 @@
+{
+  "code": "KCS 31 80 05",
+  "latest_key": "2026-02-23-5954",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "73ac2e05047937aa34f6c20985c7e2be3f1581385d0a7d08cdbb04dd53d300dc",
+      "api_updated_at": "2026-02-24T17:42:39.158957",
+      "code": "KCS 31 80 05",
+      "derived_sha256": {
+        "catalogue": "ebb4858805db6c43915e94c601a054585071b73282e2827dad5f67a4ccb18a33",
+        "keywords": "e20e2d56f4f0fb6c3e8ead48e04ecb9dd464b80ba84fd942e321a4f3855d7136",
+        "references": "cffd5a73a9a3e50437b025b2b69a57a96685fd34f8fbdde757edb9b051d994e8"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5954",
+      "latest_markdown_sha256": "ae365bb3e0bf50138c1a191eddd179d15e3aaf886e8bf22ab53a2e8504d02d0c",
+      "markdown_sha256": "ae365bb3e0bf50138c1a191eddd179d15e3aaf886e8bf22ab53a2e8504d02d0c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "소방기계설비 공통공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 92,
+      "source_id": 5954,
+      "source_sha256": "9dff0ce0f7ad64c9fe2e96552b807d946c1d087d08852716f9625d90e1fb9623",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2005:2026-02-23",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}
