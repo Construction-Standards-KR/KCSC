@@ -9,11 +9,12 @@
       "code": "KCS 41 80 03",
       "derived_sha256": {
         "catalogue": "f79d1c63603f28cb80e5e81fd81a775f1d9e8242a655fa11b2c6125e2883e0ca",
-        "keywords": "d20087be63fb2a9677190b4d514d3ba33538c21d17b2b3383c4c65430b474b62",
+        "keywords": "d4eace804e48eb1c75a0c9cb80cf803df4e9953e63e8f8255bd9d23733cb3ae5",
         "references": "9d9a9d97414364b63c2e51f7549363be90faa75351c6318b305849ff15fca597"
       },
       "effective_date": "2021-08-13",
       "key": "2021-08-13-4711",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "a43df7312f9786b1b417eadd98f374bef5037ed08ff6b2393205e331401c334f",
       "markdown_sha256": "a43df7312f9786b1b417eadd98f374bef5037ed08ff6b2393205e331401c334f",
       "media": [],
