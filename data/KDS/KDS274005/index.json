@@ -1,0 +1,31 @@
+{
+  "code": "KDS 27 40 05",
+  "latest_key": "2023-09-12-5227",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cb5d0be75e1bd2f3f528377b3536b4b776cfb082864482eac4ce37b4a5bfa886",
+      "api_updated_at": "2023-09-14T14:36:00",
+      "code": "KDS 27 40 05",
+      "derived_sha256": {
+        "catalogue": "d70fbf0843a13e8f98d500fd80c0803ef08dabbeb42f09bd29c7b154b7cea08f",
+        "keywords": "8c1f9541c7da2b6144b11fc9a9be64857157be20e4009cd7080252e9aa7005e8",
+        "references": "111ed42d4fbeec6eaee2c24ead9fad4837bfd44ad154426a55169db329786fd4"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5227",
+      "latest_markdown_sha256": "3a91a9435fd9653427f1a319aaf5dec94d8b3646ec25eab24612d211dc0f7fa3",
+      "markdown_sha256": "3a91a9435fd9653427f1a319aaf5dec94d8b3646ec25eab24612d211dc0f7fa3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 현장타설 라이닝",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 96,
+      "source_id": 5227,
+      "source_sha256": "0a89ec7b29dd4317d365c7d64bc8b82b5cf25ab353381788c65c7641862fdf79",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2040%2005:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

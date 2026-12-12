@@ -1,0 +1,33 @@
+{
+  "code": "KDS 27 25 00",
+  "latest_key": "2023-09-12-5224",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5ec2ecdb980b44458c8f058ee550984f57af7f708114e6bb10a007ac482c4726",
+      "api_updated_at": "2023-09-14T14:31:00",
+      "code": "KDS 27 25 00",
+      "derived_sha256": {
+        "catalogue": "67134c090dac78e12dbcfd7bcb175ee5c15ce1b6c79f8f07e1aeed5072baffb6",
+        "keywords": "c799a8a678bfb7dc10a1e69ab021555379f20a919746c3d940aaa9207f6e6597",
+        "references": "9157c56b78496574bd5783a07e04887756b3e1c350d9a8e8ec67f5dff9f64b00"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5224",
+      "latest_markdown_sha256": "be20e19f571dc0fd11bf8f6cd855021991ff7c015a8ce70e04af8a1376e69894",
+      "markdown_sha256": "4827e15214b7dd675b13820d0853db2b075ac9eb38710ea247bc59901c26399b",
+      "media": [
+        "688bbcc6aa2ae6d823b033deb2968b78b973f76bbe7ce83236c0667121ad18b3.png"
+      ],
+      "media_occurrences": 1,
+      "name": "TBM 터널",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 223,
+      "source_id": 5224,
+      "source_sha256": "08b99036738884ef705c33e512ce68ebd451fe22388fa0baa2e774f78c017a26",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2025%2000:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

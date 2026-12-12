@@ -1,0 +1,33 @@
+{
+  "code": "KDS 27 10 20",
+  "latest_key": "2023-09-12-5221",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fb1235979046ac81ecebbbe724099ddec653a855cd7113e5ef77a241f57a5dcf",
+      "api_updated_at": "2023-09-14T14:27:00",
+      "code": "KDS 27 10 20",
+      "derived_sha256": {
+        "catalogue": "beaf114107db737d1ee7bb3cf7f80dca85f6fa737c150ae43a08438845c448e0",
+        "keywords": "6af58b4c94c611019a435cbeca4fd8361cc15b26a774ebdd5482db22dc0abead",
+        "references": "2f4da0c966b2010a90f3557d0d6bdfc003da924ac0faecb51abb0746555b5c9b"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5221",
+      "latest_markdown_sha256": "7495d31e9ce7f684f5e9b5215185e51a3552ce4191b972c1700c574f24c962bd",
+      "markdown_sha256": "0db43760b60e090e0d861e2dcb9c4648811e52c74b3bd128bf584aa58b08e484",
+      "media": [
+        "c382a4182ddd2bd22fce50e759be2bfc1acab5f05d5f8b4a4b83f2620f168af4.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "터널 안정성 해석",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 60,
+      "source_id": 5221,
+      "source_sha256": "365a0656a8ca0b4d9d795b649dc5598e29047a6f31a4df6d558b9af3776bd9c8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2010%2020:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

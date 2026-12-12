@@ -1,0 +1,46 @@
+{
+  "code": "KDS 27 20 00",
+  "latest_key": "2023-09-12-5223",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dabc44a561472aeec0516732482c88d77faf86b46a5f6565a5df9090b4be3dfd",
+      "api_updated_at": "2023-09-14T14:31:00",
+      "code": "KDS 27 20 00",
+      "derived_sha256": {
+        "catalogue": "9ccac160ebc880da2986cdbdfe0bc76ad4ab3ebc012d73291bf3a30eeb769385",
+        "keywords": "819c8713ee6726bb2c13f97a96f88600e79df22ea5d0a4e4d0801b97ca19cf91",
+        "references": "49f0bd0d65fa9b0dec0670aee93bc185b5257ee33825a39a548a13d63d57cebe"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5223",
+      "latest_markdown_sha256": "1bcb2b67e21552d71d21735fbf9f51c86dc5c0eb0f3618d1effff522f4be4a4c",
+      "markdown_sha256": "4e13c0b7d8fc4b35dd150602f2c9182d501abba0ffeb96c873f706248449ffd3",
+      "media": [
+        "10c3b5123263999195fc7782934927213c763fba1275291a8699e78e294dcbad.png",
+        "2086557e15b1fa00bf5b8f4c878357b4841a51e909a2b7a2c0b7cc18416920f1.png",
+        "2c699b2f5d7560704a578bfc8332291383e3bfde6b7c1a9b7bff48e5d5f3bb94.png",
+        "3039112dc694f908020ab178b8bf5f6644226ade0c98daced6ce0d3c278ce62a.png",
+        "4077d5ff0593b1ac065a3085ef358059843148ac9dbcd8f7fd74957ee155ef72.png",
+        "5255c16e322935b088167986a48c871ae63eaf64b2b393dcb22013e8ecc6ec4e.png",
+        "555f613208f9acc6f35292b056e2a1c8ebb3ded7a9267afe3cbee00ad9450053.png",
+        "68bc0ffd48a9a3fc6098a0b774362f02f9d1583626bcb5fb4cf8eb6371b49567.png",
+        "77312eb90bb05a45f09c53f3d8257d7ddc451a0d2e4f740252a370772f44da7b.png",
+        "7801e28e81ab9b7ba13be23a0c9b4eaacb91950bb7ad6d77a8e31a810d1db141.png",
+        "8926b2bfd861ae1c01c143c16caf17ea8f1b9663108ce2f118547da695e311d7.png",
+        "a2d113f1de3ad7df9b49eedfb46278c9613bf0f169b8d16f6ab4928d3ee97d09.png",
+        "bfb61a0eaee1295dbfff5dfd2f242db624dd7bf45a403cbaeb7eaaf61a918c77.png",
+        "d2d9a747fd7fa5dfa3f3c4adb3be0a9a4c33080cbbd0a061409c572e0f4ca854.png"
+      ],
+      "media_occurrences": 14,
+      "name": "터널굴착",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 60,
+      "source_id": 5223,
+      "source_sha256": "812987c2dc67c37d5a756c2545346ea258b3c9544bdac1e755ea6ca43094e56e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2020%2000:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

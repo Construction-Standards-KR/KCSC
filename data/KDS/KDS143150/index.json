@@ -1,0 +1,31 @@
+{
+  "code": "KDS 14 31 50",
+  "latest_key": "2024-05-03-5310",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "08931a50c2765cd61f58792b262f68e544b97c8d6f0313903dd4aee28e27c3b5",
+      "api_updated_at": "2024-05-08T10:08:00",
+      "code": "KDS 14 31 50",
+      "derived_sha256": {
+        "catalogue": "95ab410894594187b2a3701f855139081d6429060ec13a9eebe945c6f90ed782",
+        "keywords": "ee886eac2cfdebc10bc0683b6957e3f4cd0f31e5f2168c744d4d47cc0656ae4d",
+        "references": "f085291a1c365977dc8810997757dfa7a86d53b779aabf961189c2eb573f1e8e"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5310",
+      "latest_markdown_sha256": "b663a50abc57bfd07c553d3eaa61603d8bb650e99be264b5fb2eb7e76def899d",
+      "markdown_sha256": "b663a50abc57bfd07c553d3eaa61603d8bb650e99be264b5fb2eb7e76def899d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "강구조 내화 설계기준 (하중저항계수설계법)",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 22,
+      "source_id": 5310,
+      "source_sha256": "c79317c4f5beb5e1829f61b5bc3a089602639597594208bdcf48cd65e0992221",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2031%2050:2024-05-03",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

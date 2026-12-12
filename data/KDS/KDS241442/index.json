@@ -1,0 +1,57 @@
+{
+  "code": "KDS 24 14 42",
+  "latest_key": "2023-09-12-5175",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "436af5d8ba3023f1cd955e36ecf33854564cdc325788830d68df07fff7c8dc82",
+      "api_updated_at": "2023-09-12T17:08:00",
+      "code": "KDS 24 14 42",
+      "derived_sha256": {
+        "catalogue": "5c4165a607c1970611efbf6fe00d6a0894aa322d5d3157c69b8fb30244e379ba",
+        "keywords": "edd6ae60f5827258e0c077a57797f2b38270db6c919444c8eb996df93127e4da",
+        "references": "2bb48d8a81b77b29bce0e308d3d337627fb8d4cdef221db8449b3ce0a369c2a4"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5175",
+      "latest_markdown_sha256": "cc31ac01613c44db0b8ceabc62a163c06b24f07ab81e54039ea0d67a6c034bff",
+      "markdown_sha256": "40c8684ad743edff703227f6b74cc9f6e3736a229baf3db28ea0bb0efaca9fe5",
+      "media": [
+        "27cc984bb4eda250834996d642a9d30a5ece19aa01c35223543376bc9c159172.gif",
+        "3fe9b889a39836d411475ad7a52fd43b46585046454d7099186cafd71d223201.gif",
+        "4ff45ce5382e8cce084c4f4d656075caa912c60a4c6949e882133b21d5ddf2a3.gif",
+        "5797d0ae5c397d25421cb0cf0cb2f3fde20a8cb84de8502b4acfee701a625ed2.gif",
+        "587c1a8152b0e8a33c8a69fff952e7f10d60a3b526c1b87f1628a5ad6d3a15e3.gif",
+        "73878b6d7ed2e2813f9a8fe4844df8aeea103ffd5dbc69c2d30da2bab3d2e8bd.gif",
+        "73a7a113cfea5e6fdcd5ee16ef7d9ad49ec261d9143e3e8cd84fee001e341ffd.gif",
+        "9410997c407a9d22aed4f7506b668143e6ac32debd20dfaeea35690028a1c023.gif",
+        "9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif",
+        "9e88d2f01c6726001b31dc6b5950d82c45608d7d79425f4fe4ddbc51f61d6424.gif",
+        "a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif",
+        "af6fdc53203fa8f8e290a4aceada801166eb35f5694ca19dc9845d91b8c8961f.gif",
+        "b60864b861f77cbd3682813db5a2b0e0b6b3d3416b8816bb0fb93643b3d05219.gif",
+        "c4c6c46f5bb79786116c1e862389e70c43ffa5c3ccbdd3620a28bce1eef105c9.gif",
+        "c50bb84df657ccaad5c1bec9bc2f0036e32ec064250970c9356ede3e3146274a.gif",
+        "ca641d6999ded70888252de36ec807a1daaac6195c33ccbc384095550fb1cfea.gif",
+        "cca78d3c0cd790089cb32f00fe1739c33ab760d2e780a8d3e475a508fa803c36.gif",
+        "d6ea0ad5b7a7a227ba0486c343ada47bb444f304bcc3f5a6aa799270d34542e4.gif",
+        "d787370829ba6deeb9d82a0575b5aa4cfac8ed4d03b5f31ed1bbce6c633abc9b.gif",
+        "db7bf5b44cd647da4a8f50a9bc4e2317fb1ca6e1809c9f26cae85af21211cf26.gif",
+        "dc711a7683e07abab82c5c82fb726843dafa0447469a0d6c8487d557b413ede6.gif",
+        "e131f842d4282df3a23ca92108a0eba5ba85f16464ebab53a3f528a11426ef55.gif",
+        "f020c064aec129dfb6709c96f17b091e0d03f91574bc027fe7c5a360d5dd5792.gif",
+        "fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif",
+        "fdb302678d7aba1034a44b4ef9aef63175293b1356c787c7e68fdde060690709.gif"
+      ],
+      "media_occurrences": 39,
+      "name": "교량 케이블구조 설계기준",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 58,
+      "source_id": 5175,
+      "source_sha256": "4400901c1be616f3f698ae4b21f8d8da0123457bced6b2741cb7cc904162b5fa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2014%2042:2023-09-12",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

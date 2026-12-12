@@ -1,0 +1,60 @@
+{
+  "code": "KDS 24 12 10",
+  "latest_key": "2016-06-30-18",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2d54b5a977ac71b2273f61580cffef14025c2f51848d89e939fedf3666625b3b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 24 12 10",
+      "derived_sha256": {
+        "catalogue": "adf539bef4e6c32465ef1dcc08182234c6cbada7c5f228d50908bb724acfdfed",
+        "keywords": "8ee4d77cd98cc620b517c80d974305e7406c2e18157480f0da92d0d3311b7d39",
+        "references": "93dabe462e158a5370f5b8aebfc55b3efa62fc955a0699905ac8bd972d2453d8"
+      },
+      "effective_date": "2016-06-30",
+      "key": "2016-06-30-18",
+      "latest_markdown_sha256": "e45e536942ffe64c8de15a0ffbac99efad1ad8ffea4adfb19939b63204445e1a",
+      "markdown_sha256": "4e7ba8efc65e5c662b77a6c004ca959323b23acda05e51094e8318ad9ec7162c",
+      "media": [
+        "04d467b9338c221db79c68d704a2eaf47b9eb63aacdb98173674dd28d7ba1b48.gif",
+        "1d5f0810c89d55e4ad1f312519efc316b9e83b397d0642999f3223de940fbb66.gif",
+        "2128f3142b607179d615a5281dc86a59fde129fe5aaf8f47fa2f4e7b65cc7c2a.gif",
+        "24001fcfa492cea26c872d1944e8177761d13681fa8f51e01910d5c65251c4b5.gif",
+        "24e8a0982832dfb3c6c524fcde8692b6194570010e71d5b1d9c0b677be9cb30a.gif",
+        "2c2e8bdfd23ce9825c2eb9a40b28e49ade444cc596192197b13167c0b0677a8a.gif",
+        "41740e5688bb46e6594917a9ba9e22590b69efbc74c414267b54acedce129fbf.gif",
+        "5b403156fbfce53dd0c2d6fa86434247a5f3bb8efc14d10702a8b4ea9b68140a.gif",
+        "5d02a3313cb91a198be66ef642f4b2bddb6b4f7350c779b5cea3a24282c688ab.gif",
+        "5d873dfc4c4bbe5b0165b183ed9f9a2442afefb4b8f394c4684cae9749c72529.gif",
+        "605dd43a71baeea0214735f5d2b3fce59bf6047652ecc61582026aa8dc1e0fd6.gif",
+        "661104d04f6dfef53dea500a99c114ad7f188ef07d5b77ff6fd0478621d408b9.gif",
+        "67a18b87eb7bdc0c675d0bfec5239e595056df7ddd4e6824182770aec20e3bbb.gif",
+        "8196798f14f194d166d46fc3cacd09f32c5d2fef6fb83f162e2bc3d292965ae3.gif",
+        "81f75464a4a884811ebd45f1c1ed5ae681954957a7d43ac3e705d0c4616693bf.gif",
+        "8e43aed182e0670f30d462b34ab8cff8944a32548037814a7123fbb9634a1bdc.gif",
+        "916c428f3d4365c44938e5e9cb4a5e3fa1ad33ed699fa35194d11d4be62b3771.gif",
+        "94f5e376308056af0b584b32d9be2eb7de046dfb5400356136ae8605167af16c.gif",
+        "b66b289a41eed4b428c2d366363cc7ca809c7535b1a1a5b0a54a513e905bfc6e.gif",
+        "b9a04c0e99d256441423662e6109638cd026f10846a47dc85b18e0577e119d07.gif",
+        "baece809d132463a5706332a7181ab12fc9bd1ecbddfba2a969e72cf5f1ee2b6.gif",
+        "bccb38f23903925bf5a50c9f3a6427accc8d31734ca2c19602533f1f37643c95.gif",
+        "db379ebcf9d28f0632e95d4641ae7eed2555d104f4509f709b3ddfdd2baf9c06.gif",
+        "dfe73e77a0bfe5fac95b63ebe2b55f358d0fbcb1f50af4c505614994df85c8f3.gif",
+        "e0a92e4eb69104d7a7f395619b3e2adc876331417240a9dd9f896935d732c073.gif",
+        "ed727ed6bf1de0cc1a11598fdc5354e8eefc6d35ce04e65205bc78664d08a54f.gif",
+        "ef4a57383e7d96940df53cb7c9be752b5257391cb6e68ddf93bd9f7f2e47dc11.gif",
+        "f438e06df799a95ca8dbe86f48361d697393e43a04319d822312ed76a9bac490.gif"
+      ],
+      "media_occurrences": 28,
+      "name": "교량 설계하중조합(일반설계법)",
+      "revision_date": "2016-06-30",
+      "ruleunit_count": 68,
+      "source_id": 18,
+      "source_sha256": "f5218e6c87276dd92ff3982cf423ead8cfeeafaf02c1bda79395e51b8edbdac3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2012%2010:2016-06-30",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

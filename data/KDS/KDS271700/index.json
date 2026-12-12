@@ -1,0 +1,31 @@
+{
+  "code": "KDS 27 17 00",
+  "latest_key": "2023-09-12-5222",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "12f49899139e436376f5a6dd5c37072b455fde26f49bea25da63bb00ba9b6940",
+      "api_updated_at": "2023-09-14T14:29:00",
+      "code": "KDS 27 17 00",
+      "derived_sha256": {
+        "catalogue": "7f7d26681218eb5cdfddc1aac99e4ec5d075b2924ce32fe38e4ac169131454ba",
+        "keywords": "36fc78e47d2159fc50ab9ab1b401e35d8fa977b7aa4b99e678a0a17448579967",
+        "references": "5a6b1fb21b09161ef8c65c1beb01910d937ed2601549b995418420707881eb93"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5222",
+      "latest_markdown_sha256": "29e30b4bae0022b77c82f5f41d0eb64874739fd007ea47003e456cc31636f511",
+      "markdown_sha256": "29e30b4bae0022b77c82f5f41d0eb64874739fd007ea47003e456cc31636f511",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 내진설계",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 68,
+      "source_id": 5222,
+      "source_sha256": "09352fa58b99df4cf33be19ff06289f7ba5cf042f74949945ed06a5363298167",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2017%2000:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

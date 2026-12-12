@@ -1,0 +1,31 @@
+{
+  "code": "KDS 27 30 00",
+  "latest_key": "2023-09-12-5225",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "30e996e02804a780a2f232e06901d1240815382eee815ee8f9d972ee2243b1e1",
+      "api_updated_at": "2023-09-14T14:33:00",
+      "code": "KDS 27 30 00",
+      "derived_sha256": {
+        "catalogue": "ee68ba5053eba1e01b392b895439385cb8d5f9ffa11699ce82aa277887762f6d",
+        "keywords": "83dbf21c75fba2309508e618d7010ed3f66a258f2f9201e34153a8118bf21e83",
+        "references": "5f1ce4c5c75aa1f14144c12e68b331ea79959f32ca21d8e4130cdaf80e210a2d"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5225",
+      "latest_markdown_sha256": "4ae5366a5fee23278557465c580de3bc95641d2b270af9fbf5968976224b91fe",
+      "markdown_sha256": "4ae5366a5fee23278557465c580de3bc95641d2b270af9fbf5968976224b91fe",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 지보재",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 127,
+      "source_id": 5225,
+      "source_sha256": "7071101d46a3077f112e331914def038b7a9c50fbaca2c580cbe8148973f8284",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2030%2000:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

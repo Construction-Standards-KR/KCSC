@@ -1,0 +1,35 @@
+{
+  "code": "KDS 27 10 05",
+  "latest_key": "2023-09-12-5219",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "42ebc462fc807b6639c6bb9841454ccbc659e98cd2a3b1fa44ec6541815ec24d",
+      "api_updated_at": "2023-09-14T14:25:00",
+      "code": "KDS 27 10 05",
+      "derived_sha256": {
+        "catalogue": "99e770e81de19520757d274306418a5e0f0bb1386b15b783ee4cef1e2273a00e",
+        "keywords": "39b4759ab91369c9daf994dfc80f83a31c0b134c84d003a38f2dc8b7f0f8e9ea",
+        "references": "832877685e4cd84c3feb2e23d8fd58bd60f3ed493db96b71e3495ccaaee83e4f"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5219",
+      "latest_markdown_sha256": "c1adfcc9ff3c054fad235463da70043a35df08503fae209f9a61aa84155354e1",
+      "markdown_sha256": "a9d93061dcaf8afc360415ab68d7ccb4eaa28375b287ad939dcc2bc6e8599aa4",
+      "media": [
+        "342ea8e1715d869b0b1c944353a6644fedaf09d825f639dde8611f0a45e3c058.png",
+        "98e1402898f90c99789b114f473154816a2b502ead33243f35b5200bc3862778.gif",
+        "a608a1c13957f36a2572338026d264794e2ed666669b68d041926559618a2a93.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "터널 설계 개요",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 159,
+      "source_id": 5219,
+      "source_sha256": "b2fd46e3ef87f93f0a671d053ae8d17b0b223067847f6b6cff1935ccdc0139f2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2010%2005:2023-09-12",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -26243,6 +26243,66 @@
       ],
       "status": "archived"
     },
+    "KDS143050": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5295
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 15
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T09:26:00",
+        "api_version": "2024",
+        "code": "KDS 14 30 50",
+        "name": "강구조 사용성 설계 (허용응력설계법)",
+        "source_id": 5295
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 15
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143105": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5305
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1011
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 641
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:04:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 05",
+        "name": "강구조설계 일반사항 (하중저항계수설계법)",
+        "source_id": 5305
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1011
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 641
+        }
+      ],
+      "status": "archived"
+    },
     "KDS143110": {
       "history": [
         {
@@ -26273,6 +26333,1616 @@
         {
           "revision_date": "2016-06-30",
           "source_id": 642
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143115": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5307
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1013
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 643
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:05:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 15",
+        "name": "강구조 골조의 안정성 설계기준 (하중저항계수설계법)",
+        "source_id": 5307
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1013
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 643
+        }
+      ],
+      "reason": "API sort 167: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS143120": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5308
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1014
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 644
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:06:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 20",
+        "name": "강구조 피로 및 파단 설계기준 (하중저항계수설계법)",
+        "source_id": 5308
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1014
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 644
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143125": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5309
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1015
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 645
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:06:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 25",
+        "name": "강구조 연결 설계기준 (하중저항계수설계법)",
+        "source_id": 5309
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1015
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 645
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143150": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5310
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 16
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:08:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 50",
+        "name": "강구조 내화 설계기준 (하중저항계수설계법)",
+        "source_id": 5310
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 16
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143155": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5311
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:09:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 55",
+        "name": "강구조 사용성 및 물고임 설계기준 (하중저항계수설계법)",
+        "source_id": 5311
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS143160": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5312
+        },
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1016
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 646
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:09:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 60",
+        "name": "강구조 내진 설계기준 (하중저항계수설계법)",
+        "source_id": 5312
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-12-20",
+          "source_id": 1016
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 646
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS143170": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5313
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:10:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 70",
+        "name": "강구조 성능기반 설계기준 (하중저항계수설계법)",
+        "source_id": 5313
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS143180": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5314
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:11:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 80",
+        "name": "합성구조 부재 설계기준 (하중저항계수설계법)",
+        "source_id": 5314
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS143185": {
+      "history": [
+        {
+          "revision_date": "2024-05-03",
+          "source_id": 5315
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-05-08T10:12:00",
+        "api_version": "2024",
+        "code": "KDS 14 31 85",
+        "name": "합성구조 내진 설계기준 (하중저항계수설계법)",
+        "source_id": 5315
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS170000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2023-03-08T16:29:00",
+        "api_version": "2018",
+        "code": "KDS 17 00 00",
+        "name": "내진 설계기준",
+        "source_id": 3131
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS171000": {
+      "history": [
+        {
+          "revision_date": "2024-05-18",
+          "source_id": 5316
+        },
+        {
+          "revision_date": "2024-03-21",
+          "source_id": 5288
+        },
+        {
+          "revision_date": "2018-12-06",
+          "source_id": 3130
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-03-21T13:41:00",
+        "api_version": "2024",
+        "code": "KDS 17 10 00",
+        "name": "내진설계 일반",
+        "source_id": 5316
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-03-21",
+          "source_id": 5288
+        },
+        {
+          "revision_date": "2018-12-06",
+          "source_id": 3130
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS210000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:42:00",
+        "api_version": "2022",
+        "code": "KDS 21 00 00",
+        "name": "가설설계기준",
+        "source_id": 4976
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS211000": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5455
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4953
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2411
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 647
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:30:00",
+        "api_version": "2024",
+        "code": "KDS 21 10 00",
+        "name": "가시설물 설계 일반사항",
+        "source_id": 5455
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4953
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2411
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 647
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS213000": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5456
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4954
+        },
+        {
+          "revision_date": "2020-08-19",
+          "source_id": 3433
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3412
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2482
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 648
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:30:00",
+        "api_version": "2024",
+        "code": "KDS 21 30 00",
+        "name": "가설흙막이 설계기준",
+        "source_id": 5456
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4954
+        },
+        {
+          "revision_date": "2020-08-19",
+          "source_id": 3433
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3412
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2482
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 648
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS214500": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5457
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4955
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2412
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 649
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:31:00",
+        "api_version": "2024",
+        "code": "KDS 21 45 00",
+        "name": "가설교량 및 노면 복공 설계기준",
+        "source_id": 5457
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4955
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2412
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 649
+        }
+      ],
+      "reason": "API sort 49: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS215000": {
+      "history": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5458
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4956
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2413
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 650
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-09-30T08:32:00",
+        "api_version": "2024",
+        "code": "KDS 21 50 00",
+        "name": "거푸집 및 동바리 설계기준",
+        "source_id": 5458
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4956
+        },
+        {
+          "revision_date": "2018-06-21",
+          "source_id": 2413
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 650
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS216000": {
+      "history": [
+        {
+          "revision_date": "2025-12-24",
+          "source_id": 5812
+        },
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5459
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4957
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3413
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3209
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 17
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-01-05T09:25:23.341683",
+        "api_version": "2025",
+        "code": "KDS 21 60 00",
+        "name": "비계 및 안전시설물 설계기준",
+        "source_id": 5812
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2024-09-27",
+          "source_id": 5459
+        },
+        {
+          "revision_date": "2022-02-23",
+          "source_id": 4957
+        },
+        {
+          "revision_date": "2020-01-08",
+          "source_id": 3413
+        },
+        {
+          "revision_date": "2019-04-02",
+          "source_id": 3209
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 17
+        }
+      ],
+      "reason": "API body contains text outside supported paragraph/table blocks",
+      "status": "compiler_review"
+    },
+    "KDS240000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2025-12-30T17:31:31.448953",
+        "api_version": "2025",
+        "code": "KDS 24 00 00",
+        "name": "교량설계기준",
+        "source_id": 5810
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS241010": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2483
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 651
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 24 10 10",
+        "name": "교량설계 일반사항(일반설계법)",
+        "source_id": 2483
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 651
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241011": {
+      "history": [
+        {
+          "revision_date": "2021-04-15",
+          "source_id": 4201
+        },
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3354
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2484
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 652
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:09:00",
+        "api_version": "2021",
+        "code": "KDS 24 10 11",
+        "name": "교량 설계 일반사항(한계상태설계법)",
+        "source_id": 4201
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3354
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2484
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 652
+        }
+      ],
+      "reason": "API sort 538: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS241012": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5170
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:04:00",
+        "api_version": "2023",
+        "code": "KDS 24 10 12",
+        "name": "교량설계 일반사항 (케이블교량)",
+        "source_id": 5170
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241210": {
+      "history": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 18
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2016",
+        "code": "KDS 24 12 10",
+        "name": "교량 설계하중조합(일반설계법)",
+        "source_id": 18
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241211": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4182
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2485
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 653
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:33:00",
+        "api_version": "2021",
+        "code": "KDS 24 12 11",
+        "name": "교량 설계하중조합(한계상태설계법)",
+        "source_id": 4182
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2485
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 653
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241212": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5171
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:05:00",
+        "api_version": "2023",
+        "code": "KDS 24 12 12",
+        "name": "교량 설계하중조합(케이블교량)",
+        "source_id": 5171
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241220": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4183
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2486
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 654
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:34:00",
+        "api_version": "2021",
+        "code": "KDS 24 12 20",
+        "name": "교량 설계하중(일반설계법)",
+        "source_id": 4183
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2486
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 654
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241221": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4184
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2487
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 655
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:35:00",
+        "api_version": "2021",
+        "code": "KDS 24 12 21",
+        "name": "교량 설계하중(한계상태설계법)",
+        "source_id": 4184
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2487
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 655
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241222": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5172
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:06:00",
+        "api_version": "2023",
+        "code": "KDS 24 12 22",
+        "name": "교량 설계하중(케이블교량)",
+        "source_id": 5172
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241420": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2488
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 656
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 24 14 20",
+        "name": "콘크리트교 설계기준(극한강도설계법)",
+        "source_id": 2488
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 656
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241421": {
+      "history": [
+        {
+          "revision_date": "2025-08-22",
+          "source_id": 5741
+        },
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4185
+        },
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3355
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2489
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 657
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2025-08-25T16:40:10.546377",
+        "api_version": "2025",
+        "code": "KDS 24 14 21",
+        "name": "콘크리트교 설계기준 (한계상태설계법)",
+        "source_id": 5741
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4185
+        },
+        {
+          "revision_date": "2019-07-29",
+          "source_id": 3355
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2489
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 657
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241422": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5173
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:07:00",
+        "api_version": "2023",
+        "code": "KDS 24 14 22",
+        "name": "콘크리트교 설계기준(케이블교량)",
+        "source_id": 5173
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241430": {
+      "history": [
+        {
+          "revision_date": "2019-05-01",
+          "source_id": 3302
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2490
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 658
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-05-17T10:38:00",
+        "api_version": "2019",
+        "code": "KDS 24 14 30",
+        "name": "강교 설계기준(허용응력설계법)",
+        "source_id": 3302
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2490
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 658
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241431": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2491
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 659
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 24 14 31",
+        "name": "강교 설계기준(한계상태설계법)",
+        "source_id": 2491
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 659
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241432": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5174
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:07:00",
+        "api_version": "2023",
+        "code": "KDS 24 14 32",
+        "name": "강교 설계기준(케이블교량)",
+        "source_id": 5174
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241442": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5175
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:08:00",
+        "api_version": "2023",
+        "code": "KDS 24 14 42",
+        "name": "교량 케이블구조 설계기준",
+        "source_id": 5175
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241450": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2492
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 660
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 24 14 50",
+        "name": "교량 하부구조 설계기준(일반설계법)",
+        "source_id": 2492
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 660
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241451": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4186
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2493
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 661
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:43:00",
+        "api_version": "2021",
+        "code": "KDS 24 14 51",
+        "name": "교량 하부구조 설계기준(한계상태설계법)",
+        "source_id": 4186
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2493
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 661
+        }
+      ],
+      "reason": "API sort 1333: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS241452": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5176
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:09:00",
+        "api_version": "2023",
+        "code": "KDS 24 14 52",
+        "name": "교량 하부구조 설계기준(케이블교량)",
+        "source_id": 5176
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS241710": {
+      "history": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2494
+        },
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 951
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 662
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 24 17 10",
+        "name": "교량 내진설계기준(일반설계법)",
+        "source_id": 2494
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-08-24",
+          "source_id": 951
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 662
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241711": {
+      "history": [
+        {
+          "revision_date": "2022-02-25",
+          "source_id": 4977
+        },
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4187
+        },
+        {
+          "revision_date": "2019-01-01",
+          "source_id": 3178
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2495
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 663
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-02-25T10:22:00",
+        "api_version": "2022",
+        "code": "KDS 24 17 11",
+        "name": "교량내진설계기준(한계상태설계법)",
+        "source_id": 4977
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4187
+        },
+        {
+          "revision_date": "2019-01-01",
+          "source_id": 3178
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2495
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 663
+        }
+      ],
+      "reason": "API sort 112: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS241712": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5179
+        },
+        {
+          "revision_date": "2022-02-25",
+          "source_id": 4978
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3179
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:15:00",
+        "api_version": "2023",
+        "code": "KDS 24 17 12",
+        "name": "교량내진 설계기준(케이블교량)",
+        "source_id": 5179
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-02-25",
+          "source_id": 4978
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3179
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS241812": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5178
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:12:00",
+        "api_version": "2023",
+        "code": "KDS 24 18 12",
+        "name": "교량 내풍 설계기준(케이블교량)",
+        "source_id": 5178
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS245005": {
+      "history": [
+        {
+          "revision_date": "2024-01-23",
+          "source_id": 5279
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-23T09:48:00",
+        "api_version": "2024",
+        "code": "KDS 24 50 05",
+        "name": "GFRP 보강근용 콘크리트교 설계기준",
+        "source_id": 5279
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS249010": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4188
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2496
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 664
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:44:00",
+        "api_version": "2021",
+        "code": "KDS 24 90 10",
+        "name": "교량 기타시설설계기준 (일반설계법)",
+        "source_id": 4188
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2496
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 664
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS249011": {
+      "history": [
+        {
+          "revision_date": "2021-04-12",
+          "source_id": 4189
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2497
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 665
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2021-04-15T11:45:00",
+        "api_version": "2021",
+        "code": "KDS 24 90 11",
+        "name": "교량 기타시설설계기준 (한계상태설계법)",
+        "source_id": 4189
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2497
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 665
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS249012": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5177
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-12T17:11:00",
+        "api_version": "2023",
+        "code": "KDS 24 90 12",
+        "name": "교량 기타시설 설계기준(케이블교량)",
+        "source_id": 5177
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS270000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2024-01-25T17:52:00",
+        "api_version": "2023",
+        "code": "KDS 27 00 00",
+        "name": "터널설계기준",
+        "source_id": 5244
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS271005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5219
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 19
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:25:00",
+        "api_version": "2023",
+        "code": "KDS 27 10 05",
+        "name": "터널 설계 개요",
+        "source_id": 5219
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 19
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS271010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5220
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 20
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:26:00",
+        "api_version": "2023",
+        "code": "KDS 27 10 10",
+        "name": "터널 조사 및 계획",
+        "source_id": 5220
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 20
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS271015": {
+      "history": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 21
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2016",
+        "code": "KDS 27 10 15",
+        "name": "설계일반",
+        "source_id": 21
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS271020": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5221
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 22
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:27:00",
+        "api_version": "2023",
+        "code": "KDS 27 10 20",
+        "name": "터널 안정성 해석",
+        "source_id": 5221
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 22
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS271700": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5222
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3180
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 23
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:29:00",
+        "api_version": "2023",
+        "code": "KDS 27 17 00",
+        "name": "터널 내진설계",
+        "source_id": 5222
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3180
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 23
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS272000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5223
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 24
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:31:00",
+        "api_version": "2023",
+        "code": "KDS 27 20 00",
+        "name": "터널굴착",
+        "source_id": 5223
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 24
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS272500": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5224
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 25
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:31:00",
+        "api_version": "2023",
+        "code": "KDS 27 25 00",
+        "name": "TBM 터널",
+        "source_id": 5224
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 25
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS273000": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5225
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 26
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:33:00",
+        "api_version": "2023",
+        "code": "KDS 27 30 00",
+        "name": "터널 지보재",
+        "source_id": 5225
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 26
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS274005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5227
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 27
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:36:00",
+        "api_version": "2023",
+        "code": "KDS 27 40 05",
+        "name": "터널 현장타설 라이닝",
+        "source_id": 5227
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 27
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS274010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5228
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 28
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:37:00",
+        "api_version": "2023",
+        "code": "KDS 27 40 10",
+        "name": "터널 세그먼트 라이닝",
+        "source_id": 5228
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 28
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS275005": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5229
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 29
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:37:00",
+        "api_version": "2023",
+        "code": "KDS 27 50 05",
+        "name": "터널 배수 및 방수",
+        "source_id": 5229
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 29
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS275010": {
+      "history": [
+        {
+          "revision_date": "2023-09-12",
+          "source_id": 5230
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 30
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2023-09-14T14:38:00",
+        "api_version": "2023",
+        "code": "KDS 27 50 10",
+        "name": "터널 계측",
+        "source_id": 5230
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 30
         }
       ],
       "status": "archived"

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 24 90 12",
+  "latest_key": "2023-09-12-5177",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "348426db4b71ec9348ae411a9f5e86e42ee35f5636152aefeb01d1d450280997",
+      "api_updated_at": "2023-09-12T17:11:00",
+      "code": "KDS 24 90 12",
+      "derived_sha256": {
+        "catalogue": "1799496be872ad133a8dd9ae53b4b634d9745add00f70878a1eb073490202210",
+        "keywords": "6adab8a9d2df2dd53593d5192fbc7751b661757d8cec9cf23d1fc3bfd651a81e",
+        "references": "73973d8b4230d991a9b37e66de87300e8b5aa093837bb02e28be4df7e117b393"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5177",
+      "latest_markdown_sha256": "3f4d13c1a51a0c41fe605efd1ed132bb295e76b4da559840bf22147430682b3b",
+      "markdown_sha256": "3f4d13c1a51a0c41fe605efd1ed132bb295e76b4da559840bf22147430682b3b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "교량 기타시설 설계기준(케이블교량)",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 19,
+      "source_id": 5177,
+      "source_sha256": "ee1de779809c623f5b310cc8c96ed598ba49f39a4d5e458f5a551d196bff0636",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2090%2012:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

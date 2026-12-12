@@ -1,0 +1,1932 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "4.3.4"
+      ],
+      "source_code": "KDS241221_04030102",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_040304",
+        "id": "KDS241221_040304",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.3.1"
+      ],
+      "source_code": "KDS241221_04030103",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403010301",
+        "id": "KDS241221_0403010301",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.3.2"
+      ],
+      "source_code": "KDS241221_04030103",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403010302",
+        "id": "KDS241221_0403010302",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4"
+      ],
+      "source_code": "KDS241221_0403010301",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0404",
+        "id": "KDS241221_0404",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.3-2"
+      ],
+      "source_code": "KDS241221_0403010302_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403010302_02",
+        "id": "KDS241221_0403010302_02:table:4.3-2",
+        "kind": "table",
+        "number": "4.3-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.4(2)"
+      ],
+      "source_code": "KDS241221_04030106_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04030104_02",
+        "id": "KDS241221_04030104_02",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.3"
+      ],
+      "source_code": "KDS241221_04030106_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04030103",
+        "id": "KDS241221_04030103",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.3.1"
+      ],
+      "source_code": "KDS241221_04030201",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403010301",
+        "id": "KDS241221_0403010301",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4"
+      ],
+      "source_code": "KDS241221_04030201",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0404",
+        "id": "KDS241221_0404",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3"
+      ],
+      "source_code": "KDS241221_04030301_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403",
+        "id": "KDS241221_0403",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.3-4"
+      ],
+      "source_code": "KDS241221_040304_01_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_040304_01_03",
+        "id": "KDS241221_040304_01_03:table:4.3-4",
+        "kind": "table",
+        "number": "4.3-4",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3"
+      ],
+      "source_code": "KDS241221_040304_02_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0403",
+        "id": "KDS241221_0403",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.4-1"
+      ],
+      "source_code": "KDS241221_040401_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_040401_03",
+        "id": "KDS241221_040401_03:table:4.4-1",
+        "kind": "table",
+        "number": "4.4-1",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4.1"
+      ],
+      "source_code": "KDS241221_040403",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_040401",
+        "id": "KDS241221_040401",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.4-1"
+      ],
+      "source_code": "KDS241221_040403",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_040401_03",
+        "id": "KDS241221_040401_03:table:4.4-1",
+        "kind": "table",
+        "number": "4.4-1",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4"
+      ],
+      "source_code": "KDS241221_040404_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0404",
+        "id": "KDS241221_0404",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4"
+      ],
+      "source_code": "KDS241221_040404_05",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0404",
+        "id": "KDS241221_0404",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.4"
+      ],
+      "source_code": "KDS241221_040404_08",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0404",
+        "id": "KDS241221_0404",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "(2)"
+      ],
+      "source_code": "KDS241221_0405_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0405_03_02",
+        "id": "KDS241221_0405_03_02",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.10.1"
+      ],
+      "source_code": "KDS241221_04100201_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041001",
+        "id": "KDS241221_041001",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.10.3"
+      ],
+      "source_code": "KDS241221_04100202",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041003",
+        "id": "KDS241221_041003",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.10-4"
+      ],
+      "source_code": "KDS241221_04100203",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04100201_03",
+        "id": "KDS241221_04100201_03:table:4.10-4",
+        "kind": "table",
+        "number": "4.10-4",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.10-3)"
+      ],
+      "source_code": "KDS241221_04100203",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04100202",
+        "id": "KDS241221_04100202:equation:4.10-3",
+        "kind": "equation",
+        "number": "4.10-3",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.10-4)와 표 4.10-2"
+      ],
+      "source_code": "KDS241221_04100301",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04100102_02",
+        "id": "KDS241221_04100102_02:table:4.10-2",
+        "kind": "table",
+        "number": "4.10-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.10-2"
+      ],
+      "source_code": "KDS241221_04100301",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04100202",
+        "id": "KDS241221_04100202:figure:4.10-2",
+        "kind": "figure",
+        "number": "4.10-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.10-5)와 표 4.10-2"
+      ],
+      "source_code": "KDS241221_04100302",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04100102_02",
+        "id": "KDS241221_04100102_02:table:4.10-2",
+        "kind": "table",
+        "number": "4.10-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.11-1"
+      ],
+      "source_code": "KDS241221_041102_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041102_03Z",
+        "id": "KDS241221_041102_03Z:figure:4.11-1",
+        "kind": "figure",
+        "number": "4.11-1",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "표 4.11-2"
+      ],
+      "source_code": "KDS241221_041102_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041102_03Z",
+        "id": "KDS241221_041102_03Z:table:4.11-2",
+        "kind": "table",
+        "number": "4.11-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.3.1.2"
+      ],
+      "source_code": "KDS241221_041501_01_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04030102",
+        "id": "KDS241221_04030102",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.15"
+      ],
+      "source_code": "KDS241221_041501_02_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0415",
+        "id": "KDS241221_0415",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.15.3.1 (2)"
+      ],
+      "source_code": "KDS241221_04150302_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04150301_02",
+        "id": "KDS241221_04150301_02",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.15"
+      ],
+      "source_code": "KDS241221_04150302_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0415",
+        "id": "KDS241221_0415",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.18.10.3"
+      ],
+      "source_code": "KDS241221_041801_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04181003",
+        "id": "KDS241221_04181003",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.18.5"
+      ],
+      "source_code": "KDS241221_041804_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041805",
+        "id": "KDS241221_041805",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.18-1"
+      ],
+      "source_code": "KDS241221_04180502_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180502_04_03",
+        "id": "KDS241221_04180502_04_03:figure:4.18-1",
+        "kind": "figure",
+        "number": "4.18-1",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식(4.18-5) ~ 식(4.18-7)"
+      ],
+      "source_code": "KDS241221_04180502_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180502_04_01",
+        "id": "KDS241221_04180502_04_01:equation:4.18-5",
+        "kind": "equation",
+        "number": "4.18-5",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식(4.18-5) ~ 식(4.18-7)"
+      ],
+      "source_code": "KDS241221_04180502_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180502_04_02",
+        "id": "KDS241221_04180502_04_02:equation:4.18-6",
+        "kind": "equation",
+        "number": "4.18-6",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식(4.18-5) ~ 식(4.18-7)"
+      ],
+      "source_code": "KDS241221_04180502_04",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180502_04_03",
+        "id": "KDS241221_04180502_04_03:equation:4.18-7",
+        "kind": "equation",
+        "number": "4.18-7",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.18-2"
+      ],
+      "source_code": "KDS241221_04180503_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180503_02",
+        "id": "KDS241221_04180503_02:figure:4.18-2",
+        "kind": "figure",
+        "number": "4.18-2",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.18.4"
+      ],
+      "source_code": "KDS241221_04180503_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041804",
+        "id": "KDS241221_041804",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.18.4"
+      ],
+      "source_code": "KDS241221_04180503_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041804",
+        "id": "KDS241221_041804",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.18-13)~식 (4.18-15)"
+      ],
+      "source_code": "KDS241221_04180504",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180504_01",
+        "id": "KDS241221_04180504_01:equation:4.18-13",
+        "kind": "equation",
+        "number": "4.18-13",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.18-13)~식 (4.18-15)"
+      ],
+      "source_code": "KDS241221_04180504",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180504_02",
+        "id": "KDS241221_04180504_02:equation:4.18-14",
+        "kind": "equation",
+        "number": "4.18-14",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.18-13)~식 (4.18-15)"
+      ],
+      "source_code": "KDS241221_04180504",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04180504_03",
+        "id": "KDS241221_04180504_03:equation:4.18-15",
+        "kind": "equation",
+        "number": "4.18-15",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.18-20)"
+      ],
+      "source_code": "KDS241221_04181003",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041809",
+        "id": "KDS241221_041809:equation:4.18-20",
+        "kind": "equation",
+        "number": "4.18-20",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "식 (4.18-25)"
+      ],
+      "source_code": "KDS241221_041811_02_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_041811_02_01",
+        "id": "KDS241221_041811_02_01:equation:4.18-25",
+        "kind": "equation",
+        "number": "4.18-25",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.18-4"
+      ],
+      "source_code": "KDS241221_04181401_03_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_04181401_03_02",
+        "id": "KDS241221_04181401_03_02:figure:4.18-4",
+        "kind": "figure",
+        "number": "4.18-4",
+        "revision": "2021-04-12-4184"
+      }
+    },
+    {
+      "evidence": [
+        "4.21"
+      ],
+      "source_code": "KDS241221_042101_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS241221",
+        "code": "KDS241221_0421",
+        "id": "KDS241221_0421",
+        "kind": "section",
+        "revision": "2021-04-12-4184"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "4.3.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030102",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_040304",
+          "id": "KDS241221_040304",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.3.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030103",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403010301",
+          "id": "KDS241221_0403010301",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030103",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403010302",
+          "id": "KDS241221_0403010302",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_0403010301",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0404",
+          "id": "KDS241221_0404",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.3-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_0403010302_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403010302_02",
+          "id": "KDS241221_0403010302_02:table:4.3-2",
+          "kind": "table",
+          "number": "4.3-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.4(2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030106_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04030104_02",
+          "id": "KDS241221_04030104_02",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030106_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04030103",
+          "id": "KDS241221_04030103",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.3.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030201",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403010301",
+          "id": "KDS241221_0403010301",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030201",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0404",
+          "id": "KDS241221_0404",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04030301_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403",
+          "id": "KDS241221_0403",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.3-4",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_040304_01_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_040304_01_03",
+          "id": "KDS241221_040304_01_03:table:4.3-4",
+          "kind": "table",
+          "number": "4.3-4",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_040304_02_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0403",
+          "id": "KDS241221_0403",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.4-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_040401_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_040401_03",
+          "id": "KDS241221_040401_03:table:4.4-1",
+          "kind": "table",
+          "number": "4.4-1",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_040403",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_040401",
+          "id": "KDS241221_040401",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.4-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_040403",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_040401_03",
+          "id": "KDS241221_040401_03:table:4.4-1",
+          "kind": "table",
+          "number": "4.4-1",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_040404_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0404",
+          "id": "KDS241221_0404",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_040404_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0404",
+          "id": "KDS241221_0404",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_040404_08",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0404",
+          "id": "KDS241221_0404",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "(2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_0405_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0405_03_02",
+          "id": "KDS241221_0405_03_02",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.10.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04100201_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041001",
+          "id": "KDS241221_041001",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.10.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04100202",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041003",
+          "id": "KDS241221_041003",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.10-4",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_04100203",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04100201_03",
+          "id": "KDS241221_04100201_03:table:4.10-4",
+          "kind": "table",
+          "number": "4.10-4",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.10-3)",
+      "is_range": false,
+      "kind": "equation",
+      "source_code": "KDS241221_04100203",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04100202",
+          "id": "KDS241221_04100202:equation:4.10-3",
+          "kind": "equation",
+          "number": "4.10-3",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.10-4)와 표 4.10-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_04100301",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04100102_02",
+          "id": "KDS241221_04100102_02:table:4.10-2",
+          "kind": "table",
+          "number": "4.10-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.10-2",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS241221_04100301",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04100202",
+          "id": "KDS241221_04100202:figure:4.10-2",
+          "kind": "figure",
+          "number": "4.10-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.10-5)와 표 4.10-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_04100302",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04100102_02",
+          "id": "KDS241221_04100102_02:table:4.10-2",
+          "kind": "table",
+          "number": "4.10-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.11-1",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS241221_041102_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041102_03Z",
+          "id": "KDS241221_041102_03Z:figure:4.11-1",
+          "kind": "figure",
+          "number": "4.11-1",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "표 4.11-2",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS241221_041102_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041102_03Z",
+          "id": "KDS241221_041102_03Z:table:4.11-2",
+          "kind": "table",
+          "number": "4.11-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.3.1.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_041501_01_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04030102",
+          "id": "KDS241221_04030102",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.15",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_041501_02_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0415",
+          "id": "KDS241221_0415",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.15.3.1 (2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04150302_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04150301_02",
+          "id": "KDS241221_04150301_02",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.15",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04150302_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0415",
+          "id": "KDS241221_0415",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.18.10.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_041801_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04181003",
+          "id": "KDS241221_04181003",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.18.5",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_041804_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041805",
+          "id": "KDS241221_041805",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.18-1",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS241221_04180502_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180502_04_03",
+          "id": "KDS241221_04180502_04_03:figure:4.18-1",
+          "kind": "figure",
+          "number": "4.18-1",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식(4.18-5) ~ 식(4.18-7)",
+      "is_range": true,
+      "kind": "equation",
+      "source_code": "KDS241221_04180502_04",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180502_04_01",
+          "id": "KDS241221_04180502_04_01:equation:4.18-5",
+          "kind": "equation",
+          "number": "4.18-5",
+          "revision": "2021-04-12-4184"
+        },
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180502_04_02",
+          "id": "KDS241221_04180502_04_02:equation:4.18-6",
+          "kind": "equation",
+          "number": "4.18-6",
+          "revision": "2021-04-12-4184"
+        },
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180502_04_03",
+          "id": "KDS241221_04180502_04_03:equation:4.18-7",
+          "kind": "equation",
+          "number": "4.18-7",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.18-2",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS241221_04180503_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180503_02",
+          "id": "KDS241221_04180503_02:figure:4.18-2",
+          "kind": "figure",
+          "number": "4.18-2",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.18.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04180503_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041804",
+          "id": "KDS241221_041804",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.18.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_04180503_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041804",
+          "id": "KDS241221_041804",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.18-13)~식 (4.18-15)",
+      "is_range": true,
+      "kind": "equation",
+      "source_code": "KDS241221_04180504",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180504_01",
+          "id": "KDS241221_04180504_01:equation:4.18-13",
+          "kind": "equation",
+          "number": "4.18-13",
+          "revision": "2021-04-12-4184"
+        },
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180504_02",
+          "id": "KDS241221_04180504_02:equation:4.18-14",
+          "kind": "equation",
+          "number": "4.18-14",
+          "revision": "2021-04-12-4184"
+        },
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04180504_03",
+          "id": "KDS241221_04180504_03:equation:4.18-15",
+          "kind": "equation",
+          "number": "4.18-15",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.18-20)",
+      "is_range": false,
+      "kind": "equation",
+      "source_code": "KDS241221_04181003",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041809",
+          "id": "KDS241221_041809:equation:4.18-20",
+          "kind": "equation",
+          "number": "4.18-20",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "식 (4.18-25)",
+      "is_range": false,
+      "kind": "equation",
+      "source_code": "KDS241221_041811_02_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_041811_02_01",
+          "id": "KDS241221_041811_02_01:equation:4.18-25",
+          "kind": "equation",
+          "number": "4.18-25",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.18-4",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS241221_04181401_03_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_04181401_03_02",
+          "id": "KDS241221_04181401_03_02:figure:4.18-4",
+          "kind": "figure",
+          "number": "4.18-4",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    },
+    {
+      "expression": "4.21",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS241221_042101_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS241221",
+          "code": "KDS241221_0421",
+          "id": "KDS241221_0421",
+          "kind": "section",
+          "revision": "2021-04-12-4184"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS241221",
+    "key": "2021-04-12-4184",
+    "revision_date": "2021-04-12",
+    "source_id": 4184
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "식 (4.3-1)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04030101_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.3-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.2.1) 과 (4.6.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030106_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.2.1) 과 (4.6.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030106_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.2.1) 과 (4.6.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030106_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.2.1) 과 (4.6.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030106_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.3-3)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04030202_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.3-3",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.11)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030203_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "11"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_04030203_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.7.2.1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_040401_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "07",
+          "02",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(2.6.4(4))",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_040905",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [
+          "04"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [
+          "02",
+          "06",
+          "04"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 4.10-1",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04100201_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "4.10-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "(1) 또는 (2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04100201_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "(1) 또는 (2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04100201_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "02"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 10 11(4.6.13)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_041102_03Z",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241011",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "06",
+          "13"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KDS 24 14 51(3.3.2.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KDS241221_0414",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS241451",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "03",
+          "02",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "4.2.4",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04150302_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "04",
+          "02",
+          "04"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-18",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "식 (4.18-17)~식 (4.18-18)",
+      "is_range": true,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_041807_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-17",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.18-17)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_041809",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-17",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.18-17)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04181001_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-17",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.18-17)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04181002_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-17",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.18-23)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS241221_04181002_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.18-23",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

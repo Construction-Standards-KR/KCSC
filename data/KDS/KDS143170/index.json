@@ -1,0 +1,36 @@
+{
+  "code": "KDS 14 31 70",
+  "latest_key": "2024-05-03-5313",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "97e684a497d2ca433914cf4da828d43efe8aba0d80f8a2fe3a5d98b3d73462db",
+      "api_updated_at": "2024-05-08T10:10:00",
+      "code": "KDS 14 31 70",
+      "derived_sha256": {
+        "catalogue": "1f008b8f3ba4805f24e6198f98320c3202d9395f80fe2e81f96df71876a35190",
+        "keywords": "c5099356476a3ce134ae592363bc2233bcb00207cf1982b881d85a8e422f4db7",
+        "references": "d67442f028f97b50075424288585a6009fc35c4cee237f4716af1b42a1977149"
+      },
+      "effective_date": "2024-05-03",
+      "key": "2024-05-03-5313",
+      "latest_markdown_sha256": "da40c90cedcf60d23a909880d3348c67842a02159ed97b0e80030e5ba6ebce5a",
+      "markdown_sha256": "c619abcdc6a67a2bda7259cff344d8f0e303aae7f452033adcc0db36602a4853",
+      "media": [
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif",
+        "9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif",
+        "a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "강구조 성능기반 설계기준 (하중저항계수설계법)",
+      "revision_date": "2024-05-03",
+      "ruleunit_count": 39,
+      "source_id": 5313,
+      "source_sha256": "52dca0c5a16324a8c3705b88b0eb9b7c7bf3b2d0c9632b717f59d5aaedf614b7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2014%2031%2070:2024-05-03",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

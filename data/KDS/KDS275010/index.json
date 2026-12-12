@@ -1,0 +1,35 @@
+{
+  "code": "KDS 27 50 10",
+  "latest_key": "2023-09-12-5230",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d89b10634d71b4663343ba0698f0c22371787b3205f1e19d42c884fbe6959fb0",
+      "api_updated_at": "2023-09-14T14:38:00",
+      "code": "KDS 27 50 10",
+      "derived_sha256": {
+        "catalogue": "87d037a52c5be50fe90782c01078f5f589d55e28183b10ed8188e934bf8e3281",
+        "keywords": "83396881947f36d1c925f9358442904d4e2ba1bc231778773c5e21bfdb0a6c82",
+        "references": "a9f08c4e264af19ac92fc64539b4ade52a9392740eee70d19d3347b204150e5f"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5230",
+      "latest_markdown_sha256": "79bd478c7f24c9a1e05b37c4e922ace374636cc21fd352f55f5bb41bf0ddfa00",
+      "markdown_sha256": "a7ebe51e900dfe8038ae6eb7d67e967415b773638fcd6e4bffc5c75ae1764e98",
+      "media": [
+        "2f64ae31ce46886a394b14039f9b0cabd4956e5c5795d9d0d2a6a94b7374de67.png",
+        "80b9d850fb30763b8f6c16aee05468d0811a44f17db5db4ff4cb097109dcf33b.png",
+        "bcef08be7a89e379830b52202571e2882a692513a757b95c8425731d09fb8e7d.png"
+      ],
+      "media_occurrences": 3,
+      "name": "터널 계측",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 50,
+      "source_id": 5230,
+      "source_sha256": "ce190a9b1a168ad54330ffaebb2448fdbe09aa630cc9b54ce17a5058c02f0569",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2050%2010:2023-09-12",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

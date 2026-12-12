@@ -1,0 +1,33 @@
+{
+  "code": "KDS 27 10 15",
+  "latest_key": "2016-06-30-21",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1dffd30f96609653fc177011bc1488a1d5674e8ec539ec49363678613eefab93",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 27 10 15",
+      "derived_sha256": {
+        "catalogue": "eaf7638664461c83a4f0db20c0c4b931be6155bb7c231b30db42368667b97fc3",
+        "keywords": "7a9a9cdaa5519e9c5212df18fe364a60a9787e4f67ba5e0c1f6a98a902bbd40c",
+        "references": "95f9f652acc6f8d7d6c990588d6ed43315050157c29d9c6a68d0d6318e80c3d2"
+      },
+      "effective_date": "2016-06-30",
+      "key": "2016-06-30-21",
+      "latest_markdown_sha256": "e69f1d99d2c3e519f2f036081fb17bc9dad7ca033b1aeff0a955b5eb14da7ae4",
+      "markdown_sha256": "705bdb025d0f88488767644e967219b0a5cb26236dd6680906c01daf1707967c",
+      "media": [
+        "d331a262cfea17735e36bce060ccc01ee44e19b2149329acd2e838dcdf22b264.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "설계일반",
+      "revision_date": "2016-06-30",
+      "ruleunit_count": 141,
+      "source_id": 21,
+      "source_sha256": "aafffbee2ce7ad8e5f4ec63be09bb6067c410e48d4a6f6dcd53c0bdbaae24f48",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2010%2015:2016-06-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

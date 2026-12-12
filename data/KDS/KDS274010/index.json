@@ -1,0 +1,31 @@
+{
+  "code": "KDS 27 40 10",
+  "latest_key": "2023-09-12-5228",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8ecf5dfbbd5c1070b9008b2c4eb91c65c08a139a03598ba7d72a7952c0357f88",
+      "api_updated_at": "2023-09-14T14:37:00",
+      "code": "KDS 27 40 10",
+      "derived_sha256": {
+        "catalogue": "1c29af7e18eb34b8391bd831f7c66b98cb37bcfac35f8d4e55761452871ef584",
+        "keywords": "61c72455abf8bf0b48ce9a15d6991e93c7a414263cee07275e039e711ac47d70",
+        "references": "e7675874a29926c8ca54688bc6f8bf67cc43e176a41ee070bdeddf68d8fe4169"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5228",
+      "latest_markdown_sha256": "59117ee75eb05fc557ad5ca0ff583bace9dfc91028b11baef40faabd577b6f7e",
+      "markdown_sha256": "59117ee75eb05fc557ad5ca0ff583bace9dfc91028b11baef40faabd577b6f7e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "터널 세그먼트 라이닝",
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 51,
+      "source_id": 5228,
+      "source_sha256": "9f417564415c2661b108a1f8dad0d3972376b1e8b2b2bb1383930da771345acf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2027%2040%2010:2023-09-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

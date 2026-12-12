@@ -1,0 +1,51 @@
+{
+  "code": "KDS 24 90 10",
+  "latest_key": "2021-04-12-4188",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "602fd053c18e0a4b839be9e959d228ec196710ac107926db1d72243f33509963",
+      "api_updated_at": "2021-04-15T11:44:00",
+      "code": "KDS 24 90 10",
+      "derived_sha256": {
+        "catalogue": "255162c2d5076d92095cdbf4e547063de97f15757f8b7b74e87e1adf84541984",
+        "keywords": "a5f4c4f930a4863972d7eedc4ab1dd2ec6db1b649ad799926f5ca64c712dd459",
+        "references": "f22b6b623650393b44a9d897e2720565cdad91fee327e4aefcce5a6a770fc374"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4188",
+      "latest_markdown_sha256": "4b5b90bee6e93a77a05e48e54635e4a6e99b05b070158b4cc52ec755c5abf42d",
+      "markdown_sha256": "d7d58a11bcf17ebfebaf31dacbf596510d8084655ef89d5de246465c37cc716d",
+      "media": [
+        "064427999f62ec2c356a04c62dc5c428028112c71d4e7b64582e7b80a770037b.gif",
+        "0dd47d27d6270c171be3c016700b45409b453f1797633f306a6558c3934c4ffe.gif",
+        "0ee870a9b890d01540d5c6fbd1679e37a17a71159143286d024d17dc37225a23.gif",
+        "13a843cb64cbea7177938ed549a40d26f1b144d22e988cfd5ca4d543ed08280c.gif",
+        "13c5f27d35cf436b68e0c54cb49dcb710f12cb21077d25d36a8d3cac0ee7578e.gif",
+        "188efdbbe5404b8400229cd67d860efbd9a00eb16660460665fb528ee8885600.gif",
+        "1c411a66cf9ec2992b0ef4dffe5b502ae23519d87a97a9afef5e87f7780e813e.gif",
+        "3172affac41ccf38aaf972c583031761f85b8792b3b656afdc504db6a04c2318.gif",
+        "6812bd53b16eb6970544bc30564cbab0c013bd57911ade1151a650ef3b02b5d8.gif",
+        "77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif",
+        "91c785c30f3a7f10c3ae7fb8e7ec64a72e66c6a1d9137d1363d496df8ca975d0.gif",
+        "977d3055821132903dcf25551f8aa890accc77d6467bf991f852ccc6381d79b4.gif",
+        "9d608e05e496b49fd3446ea134d8364a6bbef234a5907465ee131dedbb8b758f.gif",
+        "b410df9769856dff19367682ec21d8807d4140b12886b80491290ef8eca66711.gif",
+        "c85fbcaea999076fcf9774b9d04dbd238ba49dabbd6269f7c2ae1ccb00419fe9.gif",
+        "e33c032a31e3fc0f333c33c108d3ff01d89ab01c41b12ef49a1c39ebff7439fc.gif",
+        "e4acc96d4e3eb5d725954e2cdc63cec0fcce798097ae288083d81ccdde5682f4.gif",
+        "e95153528da4ad251123492f926b43ab00e3fccc0dcbfe85f5caea7d6e242a49.gif",
+        "effe73dc8fbd9ae1770a51607bcd21db7cbc45a356d57cd6e97de5d5eabee9d5.gif"
+      ],
+      "media_occurrences": 24,
+      "name": "교량 기타시설설계기준 (일반설계법)",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 154,
+      "source_id": 4188,
+      "source_sha256": "d8cbcc55d59ec34e8c584dc0b1d6b890a8f0c1ce73df634932a9c7c63ad7ce14",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2090%2010:2021-04-12",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

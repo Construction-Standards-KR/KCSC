@@ -1,0 +1,46 @@
+{
+  "code": "KDS 24 12 11",
+  "latest_key": "2021-04-12-4182",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8b991906780c1782be347fb951081332933f00a243e4bc267dceac5c84aba995",
+      "api_updated_at": "2021-04-15T11:33:00",
+      "code": "KDS 24 12 11",
+      "derived_sha256": {
+        "catalogue": "3cac5d50c054b88eaec9f2064c06503d0c21120953ae5734cf0f844fdd9c861e",
+        "keywords": "664621994f4e1bef6318332ef380e260400cdba437783ca408a23dcf0c27609f",
+        "references": "d1c3911ba46a645b864572ae8f322786ccc57fbf6c42c19ba1478b1fce2dde06"
+      },
+      "effective_date": "2021-04-12",
+      "key": "2021-04-12-4182",
+      "latest_markdown_sha256": "23fd9635f62d2d4926d894b0da45a99b1788655d00a62c72b44cca8e0f5c15ee",
+      "markdown_sha256": "3a4a52b419bcd930cbe8fd72b0f893cc542d139e8fdbf3ad5fe11c54100e8729",
+      "media": [
+        "19e7f3e26e1bba4e5656106091a0b3df75b7aa3a96562220938ae6157b05ac1f.gif",
+        "1bde944cdbc71063783873c7e79582d4714d7170e30dd1bb6e716bbf35cdda96.gif",
+        "26a5ff1dc204df467cddbe56343a105334f0f0b9320eca02a52f55e667d80b35.gif",
+        "3d9ddc4ec7bd795dd7fe709e29bfd167a1d3f583431f3836271f0429a099d972.gif",
+        "4a184f2200dc29295c779d9e1b260fa2608d8f3d0bf2c0437d7127422824dab6.gif",
+        "670b341786b95d697c7141f940bc11587d0ab01eddc527c190dc16a8a2147321.gif",
+        "6e8ec6f3ab9f20c27e8dccd37e294ed9e5c2da40338ed469948f643c0aeefd4d.gif",
+        "850895b7df17f3cd6335c377606e809d95430dd94f6489e4490f15d75d028e5a.gif",
+        "8a26b29c2f0eef5b840b2400582f0cc4fa44f90c1bbcc7e87126afaa577e5ecf.gif",
+        "9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif",
+        "bb9be8d3db37e9ce3816d7bb5929596ace71a60e0808c67dc1ec0f68500cc472.gif",
+        "cb1e23170cd274b5462f5f308089e6ed7528cc45a16912d18a2afdd383798427.gif",
+        "d57571da0c1b6578cf0731ad3c7f421cf09590d253826d4ca92c837074c61788.gif",
+        "ee6143cef6b95b4f6cbdd5eecbd078ba892df90545d4bc7dc9f192c64a31ab75.gif"
+      ],
+      "media_occurrences": 55,
+      "name": "교량 설계하중조합(한계상태설계법)",
+      "revision_date": "2021-04-12",
+      "ruleunit_count": 30,
+      "source_id": 4182,
+      "source_sha256": "7d5217a252d0045fc5d7c486f5f1d96f6d4f4ddb1ef16eeef087d60bab216bfd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2012%2011:2021-04-12",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}
