@@ -9,11 +9,12 @@
       "code": "KDS 24 14 32",
       "derived_sha256": {
         "catalogue": "4753935e6fce4e32de6d4e7506f0e3c3eacc3f59a3e079187282922fcd9bc8e6",
-        "keywords": "a82ac090bfe852928c726dfa523f4be6d739b09d48e6b3878b4e32d02843798a",
+        "keywords": "e18fbee7f26197541af3aaeea7943edcd2a4a8d7e4e0279f8cd30070d6ea47bd",
         "references": "1a296e3c0f8ca314e25e6a6ed1f9944c0af7e64c653369dbeb19288e5c249d40"
       },
       "effective_date": "2023-09-12",
       "key": "2023-09-12-5174",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "60e5db872612104ec864f583a5575580e8b09add3210ace04f36625aa59f7c99",
       "markdown_sha256": "97031ea131a220e91996603a4b67909e7c70e3be62414527fa5b02acf118ef3c",
       "media": [

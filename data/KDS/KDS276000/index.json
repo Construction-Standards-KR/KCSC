@@ -9,11 +9,12 @@
       "code": "KDS 27 60 00",
       "derived_sha256": {
         "catalogue": "0454453cff83a26b7cc8e290fe93d992f99fd90fb6133afc0edb1b9d4de91175",
-        "keywords": "b7da4bf9cc5254633f117a4406900bbc7d16ec4ea0d72ea822e5b5e1cc7c3183",
+        "keywords": "1540c75a19668c99483a84dee3d0635b7b1e06d81bc3b34d5088d62807473a9b",
         "references": "6073a6af4a7b44bb40376e70dcbe801a236109a914831fe2b5553e282be964b1"
       },
       "effective_date": "2023-09-12",
       "key": "2023-09-12-5226",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "a8fc12eb6b00f1974ce6bf6b148208af29029ac8a29bcb0b4c24d13485ecbc29",
       "markdown_sha256": "a8fc12eb6b00f1974ce6bf6b148208af29029ac8a29bcb0b4c24d13485ecbc29",
       "media": [],
