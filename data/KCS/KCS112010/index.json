@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 20 10",
+  "latest_key": "2025-12-24-5767",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bbdb009c37ffdd35516008c39a948c299fcf0961fb32b2241904b3d9f4670063",
+      "api_updated_at": "2025-12-30T10:55:28.672887",
+      "code": "KCS 11 20 10",
+      "derived_sha256": {
+        "catalogue": "53087f4bb5ff487bb205845927c1391507ef44d83b340f960bc5feb824c086f2",
+        "keywords": "99652b5f49b4542cf6bc4539566414bc52554b2593451c996cb56174ce22d4e6",
+        "references": "cf03e56bc5c799224201c57f9aef686cafdb89f915b9dfe65b1dc4023785503b"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5767",
+      "latest_markdown_sha256": "961121ad3567bb4aa9002e73e12354f98e52d9bb4092fdf068c9f20c8ebe4c12",
+      "markdown_sha256": "961121ad3567bb4aa9002e73e12354f98e52d9bb4092fdf068c9f20c8ebe4c12",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "깎기",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 207,
+      "source_id": 5767,
+      "source_sha256": "64b12b21edcd2149a2e94c93597aa3bf38df2eb67d4f69814fd43f00fbd4115a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2020%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

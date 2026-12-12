@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 50 25",
+  "latest_key": "2021-05-12-4227",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e0a8d089aed1d6420d749c3e3209b46b9bee232c731a93402dd7ec9133c357bd",
+      "api_updated_at": "2021-05-18T10:31:00",
+      "code": "KCS 11 50 25",
+      "derived_sha256": {
+        "catalogue": "89e8454ab15688ba1d427a8818a25102dabde94465c74c8bd9e56fc425e229a0",
+        "keywords": "8a6d8a49a5616dc5c83be1ee4e0a7c89ccda1b8ea6ab66f9591b4300995eb4ca",
+        "references": "16be02fb43296d2521d17694bdb1b5520901df70e3b171b9971aa7a07aaf1e84"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4227",
+      "latest_markdown_sha256": "9d6ba97feb90f5f3126630fe0880128b82507624401e154278e6a135f3a78d05",
+      "markdown_sha256": "9d6ba97feb90f5f3126630fe0880128b82507624401e154278e6a135f3a78d05",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "케이슨기초",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 77,
+      "source_id": 4227,
+      "source_sha256": "d8a0f55037f8c0433b9573d3f31d799ef790ba3ef5220ecd457ee09e7094aa06",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2025:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

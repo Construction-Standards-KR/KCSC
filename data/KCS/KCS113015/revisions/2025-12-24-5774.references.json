@@ -1,0 +1,32 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS113015",
+    "key": "2025-12-24-5774",
+    "revision_date": "2025-12-24",
+    "source_id": 5774
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 2.2-1",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KCS113015_020102_08",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "2.2-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

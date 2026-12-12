@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS104000",
+    "key": "2016-06-30-132",
+    "revision_date": "2016-06-30",
+    "source_id": 132
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "(3) (1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS104000_0102_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03",
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 70 06",
+  "latest_key": "2025-12-24-5743",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "da2c07f60a48baee133867e0c0bb6b351b0dde66ba8883a6c51dad57bc86d60a",
+      "api_updated_at": "2025-12-24T15:12:28.032847",
+      "code": "KCS 10 70 06",
+      "derived_sha256": {
+        "catalogue": "6dad76e8572cda7cc57762ec0e381260fcdc9e6b69902c2c315df1f96f4a528b",
+        "keywords": "41ebadf425df168f453c73e80aaa9353fc626925df0686e3b2d56387d047de9d",
+        "references": "2e821cf84a5162a2cb16b85aa51f519d51e8458a32d2078f2184410f67221e6e"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5743",
+      "latest_markdown_sha256": "5f38bb1758ebee3f4b265276a48d1b259f8e49cf41da967f933f7147edbc914a",
+      "markdown_sha256": "5f38bb1758ebee3f4b265276a48d1b259f8e49cf41da967f933f7147edbc914a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "토공 자동화 시공",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 88,
+      "source_id": 5743,
+      "source_sha256": "fad2e86a2bf2d181c0e844a2c3279d723be198a6134f9b66d04d7a15e2de75e0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2070%2006:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

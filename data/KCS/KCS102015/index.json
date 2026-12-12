@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 20 15",
+  "latest_key": "2018-08-30-2648",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b11e58b712875cde56d6dff671baa6d7054f2ce3b95f05494d8a194aa3205eab",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 20 15",
+      "derived_sha256": {
+        "catalogue": "ee7afab988099db51475f4444799f2a36cb1a9cadad248bba5b8e8cb772a8b5e",
+        "keywords": "d0d6b18abf341c84b621b6c897239d554736b3ab54c0d783625ae5006894db94",
+        "references": "7fb192d54583f7264f44d845305332c57f446257a92da5c8320f66cb40ac0f06"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2648",
+      "latest_markdown_sha256": "f671d91de5e4c6889a2e6705a414e20b18011207425f5e82c13c044447001424",
+      "markdown_sha256": "f671d91de5e4c6889a2e6705a414e20b18011207425f5e82c13c044447001424",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "항만환경조사",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 21,
+      "source_id": 2648,
+      "source_sha256": "34c64137e6184ba2281d7a3a6be32e142fe58f4635c32899dbede2803cfaa383",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2015:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

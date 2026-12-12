@@ -1,0 +1,33 @@
+{
+  "code": "KCS 11 70 05",
+  "latest_key": "2025-12-24-5794",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "70a7bab5f05655ed509a6ae5f0e3e68b8e6fbf732db000e27664877e570e1a9c",
+      "api_updated_at": "2025-12-30T16:49:01.116893",
+      "code": "KCS 11 70 05",
+      "derived_sha256": {
+        "catalogue": "e4100871e5ee396877e90ecfc85c90e901e8d97b9791cf6c8ccc399e68d2cfdd",
+        "keywords": "0ca9f23b5ad98e5e639746d5fcb96a73a65e92f3fa39ce8275f8c9cb4bde8e8f",
+        "references": "ca4f14e4b5b4e09454e6c4c67ce47e0c00f224120029efe299fc2812ba89a12b"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5794",
+      "latest_markdown_sha256": "e2951e2385b7d15a33b268d301bbe70c090bf9d0859f29c7e5898821ce9cc5e1",
+      "markdown_sha256": "229db0c72f401963fb7008cfabf6a0ba9df30e6d523d655e8a4ebf5017648b1b",
+      "media": [
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "네일",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 95,
+      "source_id": 5794,
+      "source_sha256": "35f6bcdb7eda6e9b6da5059b47da46e8efb17a6aa963a1f6732b1cb6d485f61d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2070%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 30 05",
+  "latest_key": "2025-12-24-5772",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7af6711f67f000c43f07ec92a1676b9ff45c04c48076dbf22ce3205e23b90c3a",
+      "api_updated_at": "2025-12-30T11:05:33.241426",
+      "code": "KCS 11 30 05",
+      "derived_sha256": {
+        "catalogue": "8bfee484ec69827d1bc0451b7ba40ed983c84a6bdc956b910222268422a183c4",
+        "keywords": "e5769104b4487fc83ad26f787514b414fd92d9756a79738f86273d725cfab983",
+        "references": "b381214a630bcbbc9c32421a8000f62526bd3db6967c115c3f20e61581a3be1f"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5772",
+      "latest_markdown_sha256": "90b53c3be50a222296a01df2d4f9e192f32b1fe3e534f1f39312443a2107cc0f",
+      "markdown_sha256": "90b53c3be50a222296a01df2d4f9e192f32b1fe3e534f1f39312443a2107cc0f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연약지반 개량공사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 63,
+      "source_id": 5772,
+      "source_sha256": "def09dc0ed7020317e5d9c5dae6f781183c7eb6641354e826afbada9b4c6e9ec",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

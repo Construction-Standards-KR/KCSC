@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 60 00",
+  "latest_key": "2025-12-24-5793",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "308220d05b074fc61f2ddeaa2502b17cdaf94335860ce5be39896e9df92cef64",
+      "api_updated_at": "2025-12-30T16:45:26.360362",
+      "code": "KCS 11 60 00",
+      "derived_sha256": {
+        "catalogue": "f5d0d6c9b2f89c483d9823ff011a41551ffd28d79e477eca9c43be2d53a903c1",
+        "keywords": "3145841ef5d48e74f9f18a551514c00bcf170c7c51ff795c06902b30ab9638b5",
+        "references": "dd6b69caf725c48b08f9cfeb23c459b77c23bf2c4c8673cda53b80c00514453c"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5793",
+      "latest_markdown_sha256": "df490f2189da802d0f4987cbd98a518adf32f899313660a7b17b60d09618d049",
+      "markdown_sha256": "df490f2189da802d0f4987cbd98a518adf32f899313660a7b17b60d09618d049",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "앵커",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 199,
+      "source_id": 5793,
+      "source_sha256": "7e0595ce8c327e2a65fb69cccae3c9a463682388292fa1a607d2cf957964f080",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2060%2000:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

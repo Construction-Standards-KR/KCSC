@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 40 35",
+  "latest_key": "2025-12-24-5788",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f08a88f16ec7df880e2fb67b5c0a81b72b6b49bc8d261630d87edded006fea59",
+      "api_updated_at": "2025-12-30T16:37:13.956353",
+      "code": "KCS 11 40 35",
+      "derived_sha256": {
+        "catalogue": "72d0f7c32d5e16de065ece9baf878a252720d371218b5afaf6208ffa884f4a96",
+        "keywords": "f3cfeb3927486bf8e0f171012197acc2a9a0a34bcfd0971ec0700d514f5cddda",
+        "references": "02e314c172cded75899dbf8820c8871c88e9a44c337b84775bb4f02dcada2bbb"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5788",
+      "latest_markdown_sha256": "6c2356339ccfe1bf4c070824c301a555553d06570d66583f7dae2c2e26fea16f",
+      "markdown_sha256": "6c2356339ccfe1bf4c070824c301a555553d06570d66583f7dae2c2e26fea16f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시공할 때의 배수",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 19,
+      "source_id": 5788,
+      "source_sha256": "bb3e26fd169c9b249d7dd2fd2b522dc05a3d7e293c4eb096dc2fbf1fd262ff96",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2040%2035:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

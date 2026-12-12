@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 40 00",
+  "latest_key": "2016-06-30-132",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7c14b3411589375c235b6602466b86286afd2c4128a2ee58d7f6af2d06efbe3d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 40 00",
+      "derived_sha256": {
+        "catalogue": "cbcb768cd2271f975e028ed4da50811bdb4fe97d747e6020015b4f5a718eb7d4",
+        "keywords": "8cdec294310e72dc63efefa5376928f4efe2838179eb56eba89ef09f0aae196e",
+        "references": "3e4a973f3b4b5082accde8196471ce0834b50ca38dffdaa21b286da76e8583bd"
+      },
+      "effective_date": "2016-06-30",
+      "key": "2016-06-30-132",
+      "latest_markdown_sha256": "165e9e29e7125ab6818fb420b201fd7b62807b3d42085313a7326e6493d512a6",
+      "markdown_sha256": "165e9e29e7125ab6818fb420b201fd7b62807b3d42085313a7326e6493d512a6",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시험",
+      "revision_date": "2016-06-30",
+      "ruleunit_count": 32,
+      "source_id": 132,
+      "source_sha256": "c61dcfd49f4596e4744911636e24f9d3dc45bf75b191812aa865e4d40f5764cc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2040%2000:2016-06-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

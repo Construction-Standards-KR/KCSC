@@ -1,0 +1,43 @@
+{
+  "code": "KCS 11 40 15",
+  "latest_key": "2025-12-24-5784",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f20a1026c168b32b86c78d4a65c0cb4816b3801410a7b86e83974a11e8abad53",
+      "api_updated_at": "2025-12-30T16:31:29.153996",
+      "code": "KCS 11 40 15",
+      "derived_sha256": {
+        "catalogue": "181615cb4bc347d7dd9776a04a48c4f13b549c82f75252bd7c8844851b773384",
+        "keywords": "8a2a6641f767e77878b0626c815262d1591c47351215d9aa6e3d328669bbda6e",
+        "references": "e5799abe68350d4e0c421f64a6139da3880f798db0344af043a2c58fb3433f36"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5784",
+      "latest_markdown_sha256": "ddc5292c9e435d295c87e3ace28a24ab9ce5c0a9b97c874dcf3699246eda74c0",
+      "markdown_sha256": "d84bc39848bcd7bee73dccc31eda11ae70411ec0a538d6b87c406e7fcebe41db",
+      "media": [
+        "0e509364159fbf714b261a057ed52bc8314fff9d4371f2739d777ce0c50969a3.gif",
+        "216d7c45e3465c794f88c7fbf7dd880477d86274466882316aa887f2a29a73f4.gif",
+        "43b72f1ad180dedd7aae185a9eda64bdf2934f22eae79283b58a155ea6d0f994.gif",
+        "5b09c5ac0b51b3dd0e002175f2f0c6e133e342b26d0b169b37c8903e6a21b03c.gif",
+        "605811ec509fda4db8bd9fb299bcaeb01f969b51edb6f7b07bcd5950cc047723.gif",
+        "a81a7a50b668fa916113378a9acbaa2a8ae7a018c522368e3b4c6a7ea344439f.gif",
+        "a911ee75ba28aa21b8c23a5e2bf79dd5879ef5789abbcf0cb635d8c0f66685a5.gif",
+        "b3a0286988a626b6417b3847331d2740b47f896e2dcc5d53b48501ab5ce60744.png",
+        "b8b2f7ae9f8145cc8b6e83d0ccb7c9e6b4e2985f50bb0ce98eac96be0c1a39cd.png",
+        "cabd5308003f7458a578557de77b2fec1a0beb598a19bdcaf3368dbad8081cc8.png",
+        "ce2e76ccbbbdff95a01dad98a427f55a49cfd14330d3816985ff987630794b97.gif"
+      ],
+      "media_occurrences": 11,
+      "name": "배수관",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 101,
+      "source_id": 5784,
+      "source_sha256": "2e0f40934440b5ce21810f0b7fd373c8e91aa212e6ddbc2335ca536018497335",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2040%2015:2025-12-24",
+      "table_count": 18
+    }
+  ],
+  "schema": 1
+}

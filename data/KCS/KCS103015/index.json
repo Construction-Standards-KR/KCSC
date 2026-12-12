@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 30 15",
+  "latest_key": "2021-12-16-4895",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e788667ea2b2a0f796d7e54a55e22e0d53165320dc36e376902b423ff2ea7221",
+      "api_updated_at": "2021-12-27T10:31:00",
+      "code": "KCS 10 30 15",
+      "derived_sha256": {
+        "catalogue": "8d2b8b02831fd0ceda34befa680adebb6a7c5f317df4cb21c44119614283d3c6",
+        "keywords": "dee83691fa89e92af36ee27680245c6002a41c360a41059f3e1dfa8d54ecc557",
+        "references": "8734a126b41f2224dead3571ae633e829ebdfacda21eeaded4a097a79b9feff1"
+      },
+      "effective_date": "2021-12-16",
+      "key": "2021-12-16-4895",
+      "latest_markdown_sha256": "205b0afd3b3fc732fbc820b860a7632dc9e151a80c5a7d7edd02f486854626a8",
+      "markdown_sha256": "205b0afd3b3fc732fbc820b860a7632dc9e151a80c5a7d7edd02f486854626a8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수심측량",
+      "revision_date": "2021-12-16",
+      "ruleunit_count": 71,
+      "source_id": 4895,
+      "source_sha256": "cf86c5642f306ba301a8e776dc1c3fc89d58093b0fc7ab6a64706940880384ca",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2030%2015:2021-12-16",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

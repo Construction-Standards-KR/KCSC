@@ -1,0 +1,34 @@
+{
+  "code": "KCS 11 30 15",
+  "latest_key": "2025-12-24-5774",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7bd924b3fae60d7b982242b8e5b4828afdfb8a4c09ca19935fc2c1785602defe",
+      "api_updated_at": "2025-12-30T11:07:09.498291",
+      "code": "KCS 11 30 15",
+      "derived_sha256": {
+        "catalogue": "0c69f0b204db5a4a71ed5f9f3da86469a04242da54a3a0f7aa11b86bf8ac4aca",
+        "keywords": "a4b41b5b15055b984103b59ff1998f0a16d2d8f0d1b918459a7ab68829f986fb",
+        "references": "fecea439f942c3676b234df1fa7cefdf8bd2b2fbf267b3a9eb2305ff8ef74623"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5774",
+      "latest_markdown_sha256": "a5285a2e21daa7af1de81dcf4dbff81da8af96f00f0bccfc016e2c5e1d66ad6b",
+      "markdown_sha256": "b855bdc2b1f605d20b5616dbd967747a33ab900d0b40d7dd86fee3b04bff87d8",
+      "media": [
+        "8fe1027ad8f9f4d8401deda600e8c2b5893f23b7ac47c5c3901abde1e2091b28.gif",
+        "b28d6ffde2c7d37b9f1fbd1ced320ba55736b01482b148f541fddf8405d04f92.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "연약지반 수평배수층 깔기공",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 70,
+      "source_id": 5774,
+      "source_sha256": "9d67c70b296af864695df2f2f77eca89b77e373a2c68b95c2afccb29d93004df",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2015:2025-12-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

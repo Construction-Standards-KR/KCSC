@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 10 15",
+  "latest_key": "2018-08-30-2639",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "95fb67fc5cfbb8aa9f9730e5ccbe56e0f0ed95863975be439c740422a61bacb6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 10 15",
+      "derived_sha256": {
+        "catalogue": "bd7e4d8ac69d68bdac9562e3affc72153fef2ac5dc2f52148edc90878dceff70",
+        "keywords": "c1f764ee199d11b4c48fc7f43789b2af5d746190073337484d39f9d9dc3a1cd8",
+        "references": "3179856883bf0e4c11beca821ea35d05b61c5534d0abd0ea0acb9a9175fe1b56"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2639",
+      "latest_markdown_sha256": "dc27c49bacef50257a47d415a6368cb87a03103b4f20463c4b61b82449469056",
+      "markdown_sha256": "dc27c49bacef50257a47d415a6368cb87a03103b4f20463c4b61b82449469056",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "품질관리",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 36,
+      "source_id": 2639,
+      "source_sha256": "efcb4b1afa647f525ff62e22fdc6733df162a8c97fbd811be8a8af5a64938ed1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2015:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

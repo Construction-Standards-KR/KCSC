@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 70 50",
+  "latest_key": "2023-12-27-5258",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2f52ca59c068c0fe17e4bb6faf65ba5bfa13a17b1bc36870e2f56d287d2f731c",
+      "api_updated_at": "2023-12-27T10:06:00",
+      "code": "KCS 10 70 50",
+      "derived_sha256": {
+        "catalogue": "e074d7099e4fd7439bef18746ea98db63dafe5ae65dda192113c2573a8078206",
+        "keywords": "7c358dd4c2d1db8ccd9d592c649d31184cb21332d8d90a4a5d7e9e3970789200",
+        "references": "ede5aa918cc5f76cd5fdc494fe1eb1586a930e00443ea02dccc7b0bfb75cd449"
+      },
+      "effective_date": "2023-12-27",
+      "key": "2023-12-27-5258",
+      "latest_markdown_sha256": "1094db15c65aa4e921bd743d5805d966e329f492be66e5dd2ee1405e64441ab2",
+      "markdown_sha256": "1094db15c65aa4e921bd743d5805d966e329f492be66e5dd2ee1405e64441ab2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "OSC 건설공사",
+      "revision_date": "2023-12-27",
+      "ruleunit_count": 91,
+      "source_id": 5258,
+      "source_sha256": "746991a3d83e8d5a5dd7dad6a519a27e85669e849d941250a06d2d6e25fe089b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2070%2050:2023-12-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

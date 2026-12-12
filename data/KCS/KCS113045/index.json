@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 30 45",
+  "latest_key": "2025-12-24-5779",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "01d166f69db687f969bc92457164b4dccb4fe91501a18324d081d1dfed22373f",
+      "api_updated_at": "2025-12-30T16:12:59.663076",
+      "code": "KCS 11 30 45",
+      "derived_sha256": {
+        "catalogue": "5ed1e46e903b4a578d2c57f102b44f6249314487060f05d8fe4313ad09f0f9fb",
+        "keywords": "e5460e8eb8ee66b0feac6dc61709c8b970bf0eb21ff49642d93b075469ca5e5a",
+        "references": "46a37d120cf7df328a0767b92f032273f065caa8a7ff801dbfa5c8d7587ba1b1"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5779",
+      "latest_markdown_sha256": "46f1cfbf5d336976839e2593d6cffde614cedb4395ef916fccd3ced29ee156dd",
+      "markdown_sha256": "46f1cfbf5d336976839e2593d6cffde614cedb4395ef916fccd3ced29ee156dd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연약지반 그라우팅",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 99,
+      "source_id": 5779,
+      "source_sha256": "0491bb1a76f8bd8a2660dc05c78637a757439e3fcf64b160bf6f86a2ba1b861a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2045:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 30 10",
+  "latest_key": "2025-12-24-5773",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9ddff46d0b48d028c0a9c00182d817f59cd41db3ba4a45dba25c9435046f585b",
+      "api_updated_at": "2025-12-30T11:06:01.755481",
+      "code": "KCS 11 30 10",
+      "derived_sha256": {
+        "catalogue": "a861f5be618fa05cefeb56967bd26878781f60e52b2f3cd37476a766cbc032f5",
+        "keywords": "a8d0a59176206f083a9da8492c9de603d02a4bf6afe14ec5bf70d777cebd8c45",
+        "references": "e99fd9742f4ec918576824f45975e389c64ca357c236b81936985e6ac5f0e2c2"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5773",
+      "latest_markdown_sha256": "652f707fc035eac626884473ae6366a0c573f13bbe14b83e38d0d56580e5dec2",
+      "markdown_sha256": "652f707fc035eac626884473ae6366a0c573f13bbe14b83e38d0d56580e5dec2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연약지반 치환공",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 44,
+      "source_id": 5773,
+      "source_sha256": "046c2784a2cea8416b61259eabdb228fd236c4c1fa63eb999f162df067b1a158",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

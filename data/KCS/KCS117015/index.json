@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 70 15",
+  "latest_key": "2020-08-18-3418",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "73d62126772f79c4d67350cc48004e18fa7f213b59792f6a4c80a0373c328e50",
+      "api_updated_at": "2020-08-13T16:06:00",
+      "code": "KCS 11 70 15",
+      "derived_sha256": {
+        "catalogue": "66c4dee073a916a4ed021c8039cb029b93c26cbd7bd9e9780a811e60e5599ea6",
+        "keywords": "91fa7186ae171c622fe362e4e49088e6948d455a65ad81ef71d8716d7338d4c7",
+        "references": "809305ab967d29bd6c02f9968bd461fc04186421c04b422e7528d861756c89fc"
+      },
+      "effective_date": "2020-08-18",
+      "key": "2020-08-18-3418",
+      "latest_markdown_sha256": "15c0d1ed87dbbf1172bfaa096ac8af0299a252b602dddeafd15702858bbf9732",
+      "markdown_sha256": "15c0d1ed87dbbf1172bfaa096ac8af0299a252b602dddeafd15702858bbf9732",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "억지말뚝",
+      "revision_date": "2020-08-18",
+      "ruleunit_count": 66,
+      "source_id": 3418,
+      "source_sha256": "2f102ea1d18ba6b6709bee795b28f63a604e60650f3effd120ab79123ef3f6db",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2070%2015:2020-08-18",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

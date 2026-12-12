@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 10 05",
+  "latest_key": "2021-12-16-4903",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "63490a49750f7671ac8a2339d124e505754cbffd8b5928ebd8f3fe325105bb54",
+      "api_updated_at": "2021-12-27T11:49:00",
+      "code": "KCS 11 10 05",
+      "derived_sha256": {
+        "catalogue": "a4f9ddaf5858368721373882ad14ab6ec39ee90cc0422f7f2ee321b5a660da68",
+        "keywords": "065c06d3fbbfbdd3e6358df4a0585911711ae53968a31dc6ce0e1d9e1c3d5024",
+        "references": "56f93b120b2c4c2a80b5a45fee30e9a5a44a0fbfd84b285a374bd88c98ee26a9"
+      },
+      "effective_date": "2021-12-16",
+      "key": "2021-12-16-4903",
+      "latest_markdown_sha256": "ef0da2a581c2d3016b670e04546a7dadca4275e59c8b62392c0f13f7879c543a",
+      "markdown_sha256": "ef0da2a581c2d3016b670e04546a7dadca4275e59c8b62392c0f13f7879c543a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지반공사 일반",
+      "revision_date": "2021-12-16",
+      "ruleunit_count": 14,
+      "source_id": 4903,
+      "source_sha256": "799662b029116466d8ce314ebad89a3260f632d7dd0238f3d27763ff2de16f5d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2010%2005:2021-12-16",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

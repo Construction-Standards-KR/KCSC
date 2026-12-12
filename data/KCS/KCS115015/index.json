@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 50 15",
+  "latest_key": "2025-12-24-5791",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "48ca7a247f1fe00859a743b2dd825ea7da05d07949e5d2a59c0e25a92fab33ea",
+      "api_updated_at": "2025-12-30T16:41:41.782331",
+      "code": "KCS 11 50 15",
+      "derived_sha256": {
+        "catalogue": "88d410db3774221233c37f5558c33afbc96331f308ee0e539e983c4a3fdbe9a3",
+        "keywords": "f196e79f9d5e6eb82ff560b5f881ddf5d1b45afb75fdfd81c7ff4648e822f2a2",
+        "references": "2b460450b7ce44ca694dc8ab271e7970668e25279718278b54d607f05a5a1d72"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5791",
+      "latest_markdown_sha256": "38fb3bdbaae33cf27cfeaf3ff539379e3df807de0c66701e653b32d9fd002301",
+      "markdown_sha256": "38fb3bdbaae33cf27cfeaf3ff539379e3df807de0c66701e653b32d9fd002301",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "기성말뚝",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 199,
+      "source_id": 5791,
+      "source_sha256": "e614f0d1c9629c35b6c4f5bdc754a6adee0976f4ad07ece56d8f509af865bde8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2015:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

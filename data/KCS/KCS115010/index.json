@@ -1,0 +1,35 @@
+{
+  "code": "KCS 11 50 10",
+  "latest_key": "2025-12-24-5790",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9b1949d4aa9ac5531469f96dae87345965af03fbac4de2c8fa90444ebc06fddc",
+      "api_updated_at": "2025-12-30T16:39:50.293463",
+      "code": "KCS 11 50 10",
+      "derived_sha256": {
+        "catalogue": "75772a29b4bc4fbe117aadc9aeabf3e155542953c54789ae11ea3dba0d4dbf86",
+        "keywords": "692132588e9c631216cbf5bf961ae09d4c6a0ab4fc9b00441073ae4b93614f3a",
+        "references": "6298af095566ff4448ce9d35737b5dbf4e86b298e17cbc1ca5216e45fa65a152"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5790",
+      "latest_markdown_sha256": "9f5110eff0c2d9669ae0d9e449ed90f395d44bae114dc0e421c6079b11fa3a4c",
+      "markdown_sha256": "beb1c868d8832f7b547e6ce8aee53b07d74efcf990890f9bf759b63fe61380c3",
+      "media": [
+        "064aeb31fcc49690e5e67175305a0a2f90dba57c54894f81c6881a83e4f55370.gif",
+        "8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif",
+        "cbd0ac7f214bba0e916144c5e6dc62aaf3e705e43245dc5a0294538acc8d90bf.png"
+      ],
+      "media_occurrences": 3,
+      "name": "현장타설 콘크리트 말뚝",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 118,
+      "source_id": 5790,
+      "source_sha256": "8748b7630cdd1909b58149605cd3a6f1e0c0eefee4473ef61145fbada25d3980",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2010:2025-12-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

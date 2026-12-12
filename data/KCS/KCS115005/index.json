@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 50 05",
+  "latest_key": "2025-12-24-5789",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0a749ceeb6db29f4f4d54f49c46e783fe2d5ba24eab4029d20cc405ba68be477",
+      "api_updated_at": "2025-12-30T16:38:41.27582",
+      "code": "KCS 11 50 05",
+      "derived_sha256": {
+        "catalogue": "565bbeac717fe30bf3166668358406c18203829eee01a970a4010f6b6ea32923",
+        "keywords": "1d42cfa2c03db75f5a36a6b624ee82b3895c9a19c5a25cc5b5eb28cf1046ea70",
+        "references": "94be8953ab68bfcec708b682718c29f1a00d53351a64586d7a3e8bdffcd8dd16"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5789",
+      "latest_markdown_sha256": "ecf946f0f9ed35370edacbc2eee7ced3bc0ea60175f7faf3e5381be05f51ff24",
+      "markdown_sha256": "ecf946f0f9ed35370edacbc2eee7ced3bc0ea60175f7faf3e5381be05f51ff24",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "얕은기초",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 39,
+      "source_id": 5789,
+      "source_sha256": "fd50fd6c14ee1a96ac6be12cee85d0272914246083d565eb1d064b7cc02eda1d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2005:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

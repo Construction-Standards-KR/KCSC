@@ -1,0 +1,470 @@
+{
+  "extractor": "ruleunit_lib.fallback_extract_terms",
+  "revision": {
+    "book": "KCS113025",
+    "key": "2025-12-24-5776",
+    "revision_date": "2025-12-24",
+    "source_id": 5776
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0101_01",
+      "keywords": [
+        "적용범위",
+        "기준은 연약지반의 지하수위를 저하시키기",
+        "위한 공사에 적용한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0102",
+      "keywords": [
+        "참고 기준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_010201",
+      "keywords": [
+        "관련 법규",
+        "내용 없음"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_010202",
+      "keywords": [
+        "관련 기준",
+        "KDS 연약지반 설계일반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0103",
+      "keywords": [
+        "용어의 정의",
+        "지하수",
+        "지상에 내린 강수가 지표면을",
+        "통해 지하로 침투하여 단기간",
+        "내에 하천으로 방출되지 않고",
+        "지하에 머무르면서 흐르는",
+        "필터",
+        "침투수의 침투를 유도함과 동시에",
+        "흙입자의 유출을 막기 위하여",
+        "설치되는 투수성 재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0104_01",
+      "keywords": [
+        "제출물",
+        "수급인은 공사계획에 맞는 시공계획서를",
+        "작성하여 제출하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0104_02",
+      "keywords": [
+        "제출물",
+        "수급인은 사용자재에 대한 품질확인서를",
+        "제출하여야 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0201",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0201_01",
+      "keywords": [
+        "재료",
+        "필터막의 재료로 쓰이는 모래는",
+        "설계도서에 제시된 시방에 맞는",
+        "것으로서 투수성이 좋아야 한다"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0301",
+      "keywords": [
+        "심정공법 Deep Well"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_01",
+      "keywords": [
+        "심정공법 Deep Well",
+        "지반을 굴착하여 지중에 우물을",
+        "설치하고 중력에 의하여 지반",
+        "내의 지하수가 우물 내부로",
+        "흘러 들어오면 이를 양수기로",
+        "양수하여 지하수위를 목표지점까지 저하시켜",
+        "압밀침하를 촉진시키는 공법으로",
+        "투수계수가 비교적",
+        "사질토 지반에 적용하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02",
+      "keywords": [
+        "심정공법 Deep Well",
+        "공사를 착수하기 전에 시공계획서를",
+        "작성하여 공사감독자에게 제출하고 승인을",
+        "받아야 한다 시공계획서에 포함시킬",
+        "사항은 다음과 같다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_01",
+      "keywords": [
+        "심정공법 Deep Well",
+        "외측 강관의 관입방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_02",
+      "keywords": [
+        "심정공법 Deep Well",
+        "강관 내부의 굴착방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_03",
+      "keywords": [
+        "심정공법 Deep Well",
+        "내측 강관의 설치방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_04",
+      "keywords": [
+        "심정공법 Deep Well",
+        "필터용 모래의 재료시험과 충전방안"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_05",
+      "keywords": [
+        "심정공법 Deep Well",
+        "펌프종류",
+        "용량"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_06",
+      "keywords": [
+        "심정공법 Deep Well",
+        "배수대책"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_02_07",
+      "keywords": [
+        "심정공법 Deep Well",
+        "환경영향"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_03",
+      "keywords": [
+        "심정공법 Deep Well",
+        "우물의 위치와 깊이는 설계도면에서",
+        "정한 바를 따른다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04",
+      "keywords": [
+        "심정공법 Deep Well",
+        "시공관리 사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_01",
+      "keywords": [
+        "심정공법 Deep Well",
+        "외측 강관의 깊이"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_02",
+      "keywords": [
+        "심정공법 Deep Well",
+        "필터용 모래의 투입량"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_03",
+      "keywords": [
+        "심정공법 Deep Well",
+        "펌프의 성능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_04",
+      "keywords": [
+        "심정공법 Deep Well",
+        "양수량 또는 우물 내의",
+        "수위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_05",
+      "keywords": [
+        "심정공법 Deep Well",
+        "지하수위 또는 간극수압"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0301_04_06",
+      "keywords": [
+        "심정공법 Deep Well",
+        "공사감독자의 기타 지시사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS113025_0302",
+      "keywords": [
+        "웰포인트 공법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_01",
+      "keywords": [
+        "웰포인트 공법",
+        "강관의 선단에 웰포인트 well",
+        "point",
+        "부착하여 지중에 관입한",
+        "내부를 진공화함으로서 간극수의 집수효과를",
+        "높이는 공법으로 사질토 지반에",
+        "적용하여야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02",
+      "keywords": [
+        "웰포인트 공법",
+        "공사를 착수하기 전에 시공계획서를",
+        "작성하여 공사감독자에게 제출하여 승인을",
+        "받아야 한다 시공계획서에 포함시킬",
+        "사항은 다음과 같다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_01",
+      "keywords": [
+        "웰포인트 공법",
+        "웰포인트의 관입방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_02",
+      "keywords": [
+        "웰포인트 공법",
+        "웰포인트와 강관 riser pipe",
+        "강관과 지상집수관의 연결 방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_03",
+      "keywords": [
+        "웰포인트 공법",
+        "웰포인트와 강관의 연결 방법",
+        "커플러",
+        "작동",
+        "파손 방지대책"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_04",
+      "keywords": [
+        "웰포인트 공법",
+        "강관의 지상과 집수관의 연결부",
+        "누수방지대책"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_05",
+      "keywords": [
+        "웰포인트 공법",
+        "펌프종류",
+        "용량 설계도면에 정한 용량과",
+        "성능을 갖춘"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_06",
+      "keywords": [
+        "웰포인트 공법",
+        "필터용 모래의 충전방안"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_07",
+      "keywords": [
+        "웰포인트 공법",
+        "각종 펌프와 탱크의 배치",
+        "배출수 처리계획"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_08",
+      "keywords": [
+        "웰포인트 공법",
+        "설치집수관의 지표면상 수평 확보",
+        "방법 연결부 누수방지"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_02_09",
+      "keywords": [
+        "웰포인트 공법",
+        "환경영향평가",
+        "지하수위 저하로 인하여 발생할",
+        "있는 농작물 피해여부 조사",
+        "대책"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_03",
+      "keywords": [
+        "웰포인트 공법",
+        "웰포인트의 위치와 깊이는 설계도면에서",
+        "정한 바를 따라야 한다"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04",
+      "keywords": [
+        "웰포인트 공법",
+        "시공관리 사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_01",
+      "keywords": [
+        "웰포인트 공법",
+        "웰포인트의 길이",
+        "간격"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_02",
+      "keywords": [
+        "웰포인트 공법",
+        "필터용 모래의 투입량"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_03",
+      "keywords": [
+        "웰포인트 공법",
+        "각종 작업장비의 성능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_04",
+      "keywords": [
+        "웰포인트 공법",
+        "양수량",
+        "지하수위",
+        "간극수압"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_05",
+      "keywords": [
+        "웰포인트 공법",
+        "배수관",
+        "압력"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS113025_0302_04_06",
+      "keywords": [
+        "웰포인트 공법",
+        "공사감독자의 기타 지시사항"
+      ]
+    }
+  ]
+}

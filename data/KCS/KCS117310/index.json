@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 73 10",
+  "latest_key": "2025-12-24-5796",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bbf8d385e27e98c195a1695b1089ed218f92080eb077c809b3f82634dfaca5a6",
+      "api_updated_at": "2025-12-30T16:57:48.284187",
+      "code": "KCS 11 73 10",
+      "derived_sha256": {
+        "catalogue": "7e1269c3ab72d411d0b104e1ce63d1683d8f0dfc20879451f7bed9f539325138",
+        "keywords": "d09c33659eecaaaac85e8a12e749ef2ee7d0e6679da984fb6e6be5d993a97a8b",
+        "references": "85fe09f0a36692f1fbddccce26d704f0e2e2823f0e152f0d0d9e17acea04805d"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5796",
+      "latest_markdown_sha256": "b0c7bf0c0a1e9b1c746cb98320e908e3b89a99d51f875c952190922cf5a7ad07",
+      "markdown_sha256": "b0c7bf0c0a1e9b1c746cb98320e908e3b89a99d51f875c952190922cf5a7ad07",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "콘크리트 뿜어붙이기",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 29,
+      "source_id": 5796,
+      "source_sha256": "fde054f6fe7cc21ea97c4c17af27f445a67c0ee8b5b4b14770005deb076a35a0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2073%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

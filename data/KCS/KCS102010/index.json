@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 20 10",
+  "latest_key": "2018-08-30-2647",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "66d21f80e20140d5d3f27e11e1d4db57acff628d00f9b90b95614047376c1699",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 20 10",
+      "derived_sha256": {
+        "catalogue": "9905137923bfeb5bd9a99cb5439bf408df7436c029f29b5915432e23fb3ed9af",
+        "keywords": "24e82b92c53df2e1c598c3328c4765c87e8c731813ffeb139a1c5081a0ef3ea9",
+        "references": "eef75f188c3bc21743b10308c615500ab5eb3de6c59d2187aacd1756548d7055"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2647",
+      "latest_markdown_sha256": "ced68dc5a2fa7e2ee429494548bcfa01725618d9a08cd1078d995be3365d9e59",
+      "markdown_sha256": "ced68dc5a2fa7e2ee429494548bcfa01725618d9a08cd1078d995be3365d9e59",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해상조사",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 73,
+      "source_id": 2647,
+      "source_sha256": "9539143e3983a33da8f545ee882164f54bcbf0162c9b7531ecd2516d7c7a351c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2010:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

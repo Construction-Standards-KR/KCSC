@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 30 35",
+  "latest_key": "2025-12-24-5781",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4ba43dd7608f66b908ea456f14f9b417e412413b578c5961a18685c73053d5cf",
+      "api_updated_at": "2025-12-30T16:16:00.059333",
+      "code": "KCS 11 30 35",
+      "derived_sha256": {
+        "catalogue": "a432515a7ae219f6097b5703775898a71a98e7cbdeeba7cc74c08baff989315d",
+        "keywords": "17c320b00937fe9949ff098abdb98309419bc5cdf0646ec29831b45db6978cda",
+        "references": "13f3886c69c3bc56f3e7dc9109aaa2b3dc2f19a15cc7d98a78a72d0b29156231"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5781",
+      "latest_markdown_sha256": "974d03329aee8574b979bc7290b434ea5805697d7fa15c0bdf9eb22cbe3c6cf0",
+      "markdown_sha256": "974d03329aee8574b979bc7290b434ea5805697d7fa15c0bdf9eb22cbe3c6cf0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연약지반 다짐공",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 107,
+      "source_id": 5781,
+      "source_sha256": "4c3717e9c4592aad51ec224c331ec8dd3fa365cbe83c67673bce6cb8f6a5daa3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2035:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

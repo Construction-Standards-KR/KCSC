@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 70 10",
+  "latest_key": "2023-01-19-5136",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ac0ee4d54a050441c8fe1f30d3577ee81a07c808d00f5d27a9c0436bd90c0dca",
+      "api_updated_at": "2023-01-26T09:37:00",
+      "code": "KCS 10 70 10",
+      "derived_sha256": {
+        "catalogue": "21f95d63fb877c1e083670ec841c2cc320fbc9ee54ceb70fbf4ab83fe2bce0a3",
+        "keywords": "e0311be05c60aee0e0e87805265a253698304930523fa22dbd90e170003c18ba",
+        "references": "3ff36a6fcd3c1a5e650c75c53812a66d48bd4d2f95b97804f6fbd133a9fc1cc4"
+      },
+      "effective_date": "2023-01-19",
+      "key": "2023-01-19-5136",
+      "latest_markdown_sha256": "1e180f1d693d04b13686a7e094c1e7c323a1a9652b07ce426d839d145155e28b",
+      "markdown_sha256": "1e180f1d693d04b13686a7e094c1e7c323a1a9652b07ce426d839d145155e28b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "머신가이던스 및 머신컨트롤 시공 일반",
+      "revision_date": "2023-01-19",
+      "ruleunit_count": 55,
+      "source_id": 5136,
+      "source_sha256": "e022d7adfb73dc77e204dfc7c8e399ae38db83d4b3c0ec691242c81eac31ce1f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2070%2010:2023-01-19",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

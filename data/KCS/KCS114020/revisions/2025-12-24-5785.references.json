@@ -1,0 +1,100 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 2.1-3"
+      ],
+      "source_code": "KCS114020_020107_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS114020",
+        "code": "KCS114020_020107_02",
+        "id": "KCS114020_020107_02:table:2.1-3",
+        "kind": "table",
+        "number": "2.1-3",
+        "revision": "2025-12-24-5785"
+      }
+    },
+    {
+      "evidence": [
+        "3.1.6(2)"
+      ],
+      "source_code": "KCS114020_030107_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS114020",
+        "code": "KCS114020_030106_02",
+        "id": "KCS114020_030106_02",
+        "kind": "section",
+        "revision": "2025-12-24-5785"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 2.1-3",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KCS114020_020107_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS114020",
+          "code": "KCS114020_020107_02",
+          "id": "KCS114020_020107_02:table:2.1-3",
+          "kind": "table",
+          "number": "2.1-3",
+          "revision": "2025-12-24-5785"
+        }
+      ]
+    },
+    {
+      "expression": "3.1.6(2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS114020_030107_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS114020",
+          "code": "KCS114020_030106_02",
+          "id": "KCS114020_030106_02",
+          "kind": "section",
+          "revision": "2025-12-24-5785"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS114020",
+    "key": "2025-12-24-5785",
+    "revision_date": "2025-12-24",
+    "source_id": 5785
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 11 20 25 (2.1.3)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS114020_020103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS112025",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "01",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 50 30",
+  "latest_key": "2021-05-12-4228",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "53fe12f069144079b804cc45d8bad8bf0bf9756119192bc191b45a3fc70ae8a2",
+      "api_updated_at": "2021-05-18T10:31:00",
+      "code": "KCS 11 50 30",
+      "derived_sha256": {
+        "catalogue": "6776ac1e97aae99fc9e2f45255d8c062ade5947024423737f1fe465db5639ba5",
+        "keywords": "f2a1e3a7b8af006a4522c2e89e36d16c200c644a80b63ee1201eaa1be81ce054",
+        "references": "671caf8e64cfaae8feb680cd1080ebd60012d48e98ebbd7e395e7928f7a423a7"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4228",
+      "latest_markdown_sha256": "f1e07ce6fabbb32ae14ff5a50b1e2095836bd5701c82d9ec1eca75a951a0471f",
+      "markdown_sha256": "f1e07ce6fabbb32ae14ff5a50b1e2095836bd5701c82d9ec1eca75a951a0471f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "특수기초",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 83,
+      "source_id": 4228,
+      "source_sha256": "d632268ff45b2c58ea6c49813c197925fb124e5504811e79a98bffe2af30cc8b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2030:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

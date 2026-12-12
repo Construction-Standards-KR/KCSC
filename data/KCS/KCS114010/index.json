@@ -1,0 +1,40 @@
+{
+  "code": "KCS 11 40 10",
+  "latest_key": "2025-12-24-5783",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "982923e0b63e1ff4821c3e17323d16b66e326387bf6072dfbd7e80bf1930085e",
+      "api_updated_at": "2025-12-30T16:28:40.63817",
+      "code": "KCS 11 40 10",
+      "derived_sha256": {
+        "catalogue": "1ded1d85691c5293f8481d837fcff7c1e62bcacd86d0b53f9bfa97c7e9c303af",
+        "keywords": "90a663f9eff0b0c2760fd120e92ef2c452c6134de9c20945e971b48c380978c2",
+        "references": "9d41622183fe3c760b651c24a7e9b64a910b0e2156ba8388709bf85bd75db986"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5783",
+      "latest_markdown_sha256": "86a39f38905a76155923a25e3314a0ccaffb58517541bfee94f49408351e218e",
+      "markdown_sha256": "d51aa9fe6ffad367e68b9060e1f99192556971c8c067c8d28877c6430f8df55e",
+      "media": [
+        "229725990b78b0f41a0da3124943fccc622061f74db06d15e58917326b5a059e.gif",
+        "24269b28e7acc50b6380d7b0d12d3a428dfbe41924a70b0f76b2fc6cf2096747.gif",
+        "559b190feedd0ea4184faf650817bc88a030a56ddaa568291686e9937baaf0b5.gif",
+        "624ec63a310135fd15c3a91c26ec5b5ba8599fb1ccda9ab71cfeee5b3cdd0e0a.png",
+        "6c54feee000425f471adca8cae507fbcfc622041e7c1d4dd3512a21a2c13837d.gif",
+        "7b920b4d792370aebfb6905f99da17245ffc25c1c6a1b45c50cb0e314da725d7.gif",
+        "94d123e4d04892e32bd877feae8e8ade69ae8df0b6c555d34c756969ff75be34.gif",
+        "b610bbbc6ff3e74cf6a13322de034761cbc3a5b0e854933daeca561f0df2425c.gif"
+      ],
+      "media_occurrences": 8,
+      "name": "파형강판 암거",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 120,
+      "source_id": 5783,
+      "source_sha256": "cca145e920d7e2c09240907559a3e86630c7b369b2f965c6622879c61d88f66c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2040%2010:2025-12-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

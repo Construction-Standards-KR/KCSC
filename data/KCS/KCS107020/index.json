@@ -1,0 +1,34 @@
+{
+  "code": "KCS 10 70 20",
+  "latest_key": "2025-12-24-5744",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "46738f8fa8d7c17b30cbfc2b5c515436378b9b76e82c671839793488afb4d0c9",
+      "api_updated_at": "2025-12-24T15:14:01.420581",
+      "code": "KCS 10 70 20",
+      "derived_sha256": {
+        "catalogue": "5ab4283f0b21e200cc3673926a91121b38512ff345efae2ce44428e76d1c707a",
+        "keywords": "6beaa0aee528a84670644f6cb36db3557cbc6d85540c31ae7273ae04b2c46878",
+        "references": "e44c9ade1df3482468b9c7b7327bf8a81e3f85df1d862ba395f25a59c05ffabf"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5744",
+      "latest_markdown_sha256": "c4d5ac4209f0d9d417968443c14b51fa5bac18d6d64b7f3d18bf9d035bb1ffba",
+      "markdown_sha256": "9376c5a8a350ff228c0cbb0d858f8bbd4e3878470d297a276a1c098ec5cc4cb8",
+      "media": [
+        "128e416d039f07c0286fff5f5d95732a1638ac04baca54144e2403cdeafce250.png",
+        "58b111840a227c6d171e704f669c55caba8b0a9260847631297f3119c24ae9df.png"
+      ],
+      "media_occurrences": 2,
+      "name": "지능형 다짐공",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 62,
+      "source_id": 5744,
+      "source_sha256": "a129df5de671fccaf688376d75763da7011af9abc1f32de733a01551309fa53f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2070%2020:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

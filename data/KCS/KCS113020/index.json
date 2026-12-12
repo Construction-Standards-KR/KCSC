@@ -1,0 +1,33 @@
+{
+  "code": "KCS 11 30 20",
+  "latest_key": "2025-12-24-5775",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a72e83405282a7884ed2a12967db2cc9b9d672d7044800c317f036d87adb240e",
+      "api_updated_at": "2025-12-30T11:08:00.864035",
+      "code": "KCS 11 30 20",
+      "derived_sha256": {
+        "catalogue": "c21c884de477afdfe30c3bcfcf4fa56086a629e677f8b3838f33b25649745b64",
+        "keywords": "6c513259a4949b42596065271a4b03eef0155d503cf36475839697aa616b6c06",
+        "references": "e63ca36c386fa8ecf2b1f544de7da5448ea53efa0a1f4e3f18241e4f432d884d"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5775",
+      "latest_markdown_sha256": "ed70dde910a88cce8a42ab6143b2dacd6f1f36b55d5f3e0ffbe20ba7e4203796",
+      "markdown_sha256": "f8f035cc5f78269e474aa892720b6c90c1c4e2ebba0f8286541b9d6723e184f8",
+      "media": [
+        "a572be257e81c72d38d28c8afcb2640c856a8890293a1775dec50f6ec43e2059.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "연약지반 연직배수공및선행재하",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 103,
+      "source_id": 5775,
+      "source_sha256": "7bfd5a8f0791c41be260f99dfec8af412ba084c8b595688af417a9d534f2c1f6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2020:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

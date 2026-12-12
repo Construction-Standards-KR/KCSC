@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 20 25",
+  "latest_key": "2025-12-24-5770",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "34fd2e080bf87194d815051031abc2d5cdb3b0e4e6518f7b3f4d7c68effe3db7",
+      "api_updated_at": "2025-12-30T11:00:44.999514",
+      "code": "KCS 11 20 25",
+      "derived_sha256": {
+        "catalogue": "7459de396dec14e9268fbfe56a25dd05a9227d4f4a03cf5bd881aead370f5ca5",
+        "keywords": "8cbe2f22f74ee722112189c7431fb46a7063214d51f1f4bfac291ccd23f0129c",
+        "references": "00bd34b63524482c1c00aedecfb0063f8142e24518d42030bdf9f63fd1540d57"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5770",
+      "latest_markdown_sha256": "4d87378464c81b300b16f5df949ea88d85b797115000005db38fdbb34cde4e1f",
+      "markdown_sha256": "4d87378464c81b300b16f5df949ea88d85b797115000005db38fdbb34cde4e1f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "되메우기 및 뒤채움",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 98,
+      "source_id": 5770,
+      "source_sha256": "dd73649d145b31135a6e314662dd8aa5008fcd0278a7d130bda2bf60c8ef3daa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2020%2025:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

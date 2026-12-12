@@ -1,0 +1,33 @@
+{
+  "code": "KCS 11 40 30",
+  "latest_key": "2025-12-24-5787",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ec0fff9b5207a3f19304a5e5acf8bfe1a0e18480dc50ded57dcf9baf4c6601a5",
+      "api_updated_at": "2025-12-30T16:36:16.154134",
+      "code": "KCS 11 40 30",
+      "derived_sha256": {
+        "catalogue": "928337f6ebea505f8b9390fc585927d7402f6535679de7156b9e594476f2189f",
+        "keywords": "601d84e88dfda7e876dee271246640d1021dc37946bb6307f24bc04d7f9796f3",
+        "references": "07f72e68411c8d2942244408a19168b86770822f45e5d3b8b0d11eac29e578c2"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5787",
+      "latest_markdown_sha256": "4feab8b9456e80adb5c1f46abef968deaf7ae7b8ac9a08d1573fd32bd460209c",
+      "markdown_sha256": "d93cc2a7c0d9b2d2b26a947bea7d59f6e4e3eed7eb5698e29519c4439f412df7",
+      "media": [
+        "1aa9567205b78c6d365d4114cc469b31e9be2e6851c6b6dfb437886fb934111d.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "비탈면 배수",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 42,
+      "source_id": 5787,
+      "source_sha256": "a531dd6973887398cdc978fdeae666d5f94338642bac6b5f18916a7114ea34c2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2040%2030:2025-12-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

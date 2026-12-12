@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 73 05",
+  "latest_key": "2020-08-18-3419",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "77d7434d648727d54a32c8425db9a0614bd4f0ed3f8ca16c6eb37353d689c939",
+      "api_updated_at": "2020-08-13T17:44:00",
+      "code": "KCS 11 73 05",
+      "derived_sha256": {
+        "catalogue": "061ac861475edd3d395027a21e657a8e593eefba4a0716c34da0ef9115c84af3",
+        "keywords": "2ac2844515d7f791348d09a9f5b699356ff9a3b4901032fe79c15f00d5a79936",
+        "references": "ce64bff9341e0d7bd9276b2549c6c6d586b34a52c2838cdac7aedacd7478cd3a"
+      },
+      "effective_date": "2020-08-18",
+      "key": "2020-08-18-3419",
+      "latest_markdown_sha256": "8012f8e60eb1cd3225d38c689eec9178a4753b5a6f5694c8d991c74d1cd1c1d4",
+      "markdown_sha256": "8012f8e60eb1cd3225d38c689eec9178a4753b5a6f5694c8d991c74d1cd1c1d4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "격자블록 및 돌(블록)붙이기",
+      "revision_date": "2020-08-18",
+      "ruleunit_count": 76,
+      "source_id": 3419,
+      "source_sha256": "f50a0e166f9fd9d7afdd32931074b18ea068ff5b5b82788ec34816d4e2309069",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2073%2005:2020-08-18",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

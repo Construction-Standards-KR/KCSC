@@ -1,0 +1,34 @@
+{
+  "code": "KCS 11 40 05",
+  "latest_key": "2025-12-24-5782",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "39433609c347b8d954f323210bf68f08fe92a30ef41dfd0b4501bb96a1ed2408",
+      "api_updated_at": "2025-12-30T16:27:33.519922",
+      "code": "KCS 11 40 05",
+      "derived_sha256": {
+        "catalogue": "bff2368eceabdacb70bb6d89d6d5333029f6c32c3689ab804577d61d53b3af66",
+        "keywords": "a9abd7e0b0e588f6abdd6fefad9cf1663f710cb20517ae1726d41c3d69600983",
+        "references": "7f4b140a879b8bd1207343a9c1005b78a1e07ba913a26e1b6815779bc6635805"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5782",
+      "latest_markdown_sha256": "fcd6ddaf2c1e73ff00226fbace6d79ed820d55a94d095ee2680a3e91888e63ec",
+      "markdown_sha256": "1f4a93974966e19414b6deb86f5b59379b4304c806bacce4d775fe44d619ba88",
+      "media": [
+        "8618b354123cfd6cf6763037326990ec849f97f933a85bfa08de72fa194ce3f3.gif",
+        "dee1a2d83e8377af1c9da6b8984aec1363fd10a7aeba5481b1eb29ba5ec98d30.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "철근 콘크리트 암거",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 134,
+      "source_id": 5782,
+      "source_sha256": "bbacab836efbca3a197ef5682e5e5ca68f4dc5e47680dd5d5d51fe281637ab3f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2040%2005:2025-12-24",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

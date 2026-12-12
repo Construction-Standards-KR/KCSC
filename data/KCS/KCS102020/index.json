@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 20 20",
+  "latest_key": "2018-08-30-2649",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e62ef1920b5ec2ccb23e9183960e7a9ebdc1fa97fe510452096251c3f901c6e1",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 20 20",
+      "derived_sha256": {
+        "catalogue": "3526c02d45cf11fd8f4715e2370ef12fa41cbe224c34729ed8997a2940e380e0",
+        "keywords": "056bcb9a3324bee30f8671f12dfd576a6a2709b1f858fd7c9c810f58d3df7ab7",
+        "references": "5f6130dab0a0d0ce03c9584c12963575a8a813c6ca60afb093c9cd9b51fef94f"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2649",
+      "latest_markdown_sha256": "018f68c4628b138c0227181656efbf0948baae89b00884c4c62f1069a77a67f9",
+      "markdown_sha256": "018f68c4628b138c0227181656efbf0948baae89b00884c4c62f1069a77a67f9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지반조사",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 131,
+      "source_id": 2649,
+      "source_sha256": "c3700f93417928b737de7b379eaeef7ada91f42a0b2e54942eb033ce8d57061b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2020:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

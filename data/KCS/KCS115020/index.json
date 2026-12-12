@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 50 20",
+  "latest_key": "2021-05-12-4226",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "43b31cec5311d80d1a75f5256299a7fe2fe28907ce7cff840935eb2569c06ba5",
+      "api_updated_at": "2021-05-18T10:30:00",
+      "code": "KCS 11 50 20",
+      "derived_sha256": {
+        "catalogue": "3142c4db4fa93a15f41596726b2360808100dacc87070f59807b2db75af6fc24",
+        "keywords": "32f2ba11e100db89f1e1fdff4d03793fbe21cdb40eab060cb53537dd0a622367",
+        "references": "1a291e22e2efcc36e7541a7b66681c759fec6b935e45fea65fc16f0cec4364d7"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4226",
+      "latest_markdown_sha256": "f2bf7377ecd92409d0b2e8b4f84effe555378226df70f677e9f83110a84fecd3",
+      "markdown_sha256": "f2bf7377ecd92409d0b2e8b4f84effe555378226df70f677e9f83110a84fecd3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "널말뚝",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 162,
+      "source_id": 4226,
+      "source_sha256": "d3c847d86dd5cd4c9b3ace16c4c6138df52810ba7d0d1bc33e2c6d862197fed2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2050%2020:2021-05-12",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

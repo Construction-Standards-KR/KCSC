@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 10 30",
+  "latest_key": "2018-08-30-2642",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3696d739ad49d05c8b8842a517997b839014baaee6cd0c53207bdc191f51e516",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 10 30",
+      "derived_sha256": {
+        "catalogue": "5ea4428d04caace852e86650e927e10100f731d4168654da9d51fad0182b19e1",
+        "keywords": "5602abf766ade7c4d038797a4b90f104bc1e5782e8ae6166e205f2c4c0291132",
+        "references": "9c0fcc38bfa5e433ac6a68e467e0f58329f8ea7c33d1ef6d2b55287c1f08cf03"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2642",
+      "latest_markdown_sha256": "61e5355f3c6eebb2a5ffed541f2ab48f75447e0985afa725fb3e5b5eebf3158d",
+      "markdown_sha256": "61e5355f3c6eebb2a5ffed541f2ab48f75447e0985afa725fb3e5b5eebf3158d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "환경관리",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 47,
+      "source_id": 2642,
+      "source_sha256": "7f224b4b70390ed280b0a6737a07d092e2bed120e5a44cf45b3963199f188626",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2030:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

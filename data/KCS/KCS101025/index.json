@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 10 25",
+  "latest_key": "2018-08-30-2641",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "62ea9a5c0504be30237ebe1dec400026e064b5a446bf7b84aa60a1314c82e6d7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 10 25",
+      "derived_sha256": {
+        "catalogue": "affcc030e10c84d5e8a72f1ae4b755f0bde2a5576398116e5817ed0cdd71b5cb",
+        "keywords": "8d0a0f8936d55704985bce44401894d125f3cfe3c4b6774077fe9585a311f5a4",
+        "references": "d4a83841d9b6b16ffead344876658278eb5978287777bc51022fa595f3d7068c"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2641",
+      "latest_markdown_sha256": "6c49408016fe22055a51907ce5abfe5bcedb76863e2a16c061657218b7f3ad52",
+      "markdown_sha256": "6c49408016fe22055a51907ce5abfe5bcedb76863e2a16c061657218b7f3ad52",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "안전 및 보건 관리",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 17,
+      "source_id": 2641,
+      "source_sha256": "fe7510cc4f8bb92bbe187baba722520224ccab9e3ef02ecfa4fcda00bcbf1eb8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2025:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

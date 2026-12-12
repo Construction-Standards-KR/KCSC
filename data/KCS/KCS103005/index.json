@@ -1,0 +1,33 @@
+{
+  "code": "KCS 10 30 05",
+  "latest_key": "2021-12-17-4894",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8814110b473893d46d0f77446c60dcd87c5f5b0a3ad71dec53af6372f3d0c9c8",
+      "api_updated_at": "2021-12-27T10:30:00",
+      "code": "KCS 10 30 05",
+      "derived_sha256": {
+        "catalogue": "114c7d42dcb22d4e0462200bd58127d17f308540fa92b7e25949a25b1e784649",
+        "keywords": "9140c40c04b559e8e16a99faed036e4a0770b9145c17deaf76f9b72d11fbe07c",
+        "references": "71d0f02df89fd5164c97a29a2e5841c73e19332a4d1832c1bca44e0375655456"
+      },
+      "effective_date": "2021-12-16",
+      "key": "2021-12-17-4894",
+      "latest_markdown_sha256": "ece89ad53dbfea61afcc678fbd7a1c24defdb933f4479fb1adc142aa4088b6ed",
+      "markdown_sha256": "d85768b501d670e64a6e9c06cb4ebac0ebbbcc05d7a8414d42881fbb7e314e59",
+      "media": [
+        "a019a9a2123c7bb3e6e332628c94d473370cc2c90ddc466fc97c56d63a484670.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "건설공사 측량",
+      "revision_date": "2021-12-17",
+      "ruleunit_count": 124,
+      "source_id": 4894,
+      "source_sha256": "f8d721a3ddc25233099e1d987837cd30bbf9b4c72b62558e281738ccfee61507",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2030%2005:2021-12-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

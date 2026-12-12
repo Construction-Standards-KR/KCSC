@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 70 10",
+  "latest_key": "2025-12-24-5795",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "03925c520be71c483a28fa446781536d22b080cc34ac32bf867df70679887fb2",
+      "api_updated_at": "2025-12-30T16:56:48.405011",
+      "code": "KCS 11 70 10",
+      "derived_sha256": {
+        "catalogue": "b61bc2205e3a4fe2f91a79121963631dcfff5ad318fccdb7a9d2ed8106d07ffb",
+        "keywords": "4c472da939c9c4ea22939c610361f9e40c7bb975cd7b2bf6519abd9e11638ac9",
+        "references": "61968a4accffb6fe8da04cdfd242c936203e755b663d515c0267a6d598c6a755"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5795",
+      "latest_markdown_sha256": "eacaf7fdaf81f5251aa10055619af58ccf5b2bcc70ae4ce6584cb21bf5c8ba2a",
+      "markdown_sha256": "eacaf7fdaf81f5251aa10055619af58ccf5b2bcc70ae4ce6584cb21bf5c8ba2a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "록볼트",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 42,
+      "source_id": 5795,
+      "source_sha256": "6dc21f457917040e923945f8c31296f09636890931361da6beb66b2cc59c5c8c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2070%2010:2025-12-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

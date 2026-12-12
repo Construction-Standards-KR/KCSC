@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 10 35",
+  "latest_key": "2018-08-30-2643",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d9d9efae75302b665ac540e1dd25aec9caa596977a834ca946561c0d7c5ae070",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 10 10 35",
+      "derived_sha256": {
+        "catalogue": "fd8aa0b4bbfc86f28df28f89d9d28ee18481a3016e2ed7b7ce98c2c24fdab800",
+        "keywords": "40c2a1c7eadaca4448736f5821a2dcc3235c06614952d4779ddefce3f7d51418",
+        "references": "d137cb09e362974278585509949ca3274bc410fee8207d6e96b42dede012c970"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-2643",
+      "latest_markdown_sha256": "069403a40f3a171d10e9b00ac4404f73aed1f5d5e814b3e7b8fdff8ad99c6d71",
+      "markdown_sha256": "069403a40f3a171d10e9b00ac4404f73aed1f5d5e814b3e7b8fdff8ad99c6d71",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시공 및 준공요건",
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 74,
+      "source_id": 2643,
+      "source_sha256": "a0b3e5de5a30fad5588b99f80020a3285effb60891f97f833193f9785c631f81",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2035:2018-08-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

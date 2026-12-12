@@ -1,0 +1,31 @@
+{
+  "code": "KCS 11 10 10",
+  "latest_key": "2025-12-24-5764",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d38aabda85a9a03d021a778a57192394f688b0b454fd625eedcce63be8309145",
+      "api_updated_at": "2025-12-30T09:16:40.351316",
+      "code": "KCS 11 10 10",
+      "derived_sha256": {
+        "catalogue": "dfa632f0cbf0292772b6ffd5def537b0d51b5465e177571d349235c821db5846",
+        "keywords": "9941bb7262871816b94df3f900c1035a5ab4113c52604747f33cb80dd31a971f",
+        "references": "af5fb1c373eea15201a756848ae7a17161ae371351d41b34d69301717861ac82"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5764",
+      "latest_markdown_sha256": "72f482a9446ef6ce405ad31e0ffabca7a47e4477aa34025770b97dc8443638a7",
+      "markdown_sha256": "72f482a9446ef6ce405ad31e0ffabca7a47e4477aa34025770b97dc8443638a7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시공 중 지반조사",
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 30,
+      "source_id": 5764,
+      "source_sha256": "57f00d81b227244c6904ccf98281da3c575dff05cac036c8e041a824cb6493a7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2010%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

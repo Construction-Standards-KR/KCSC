@@ -1,0 +1,36 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS114005",
+    "key": "2025-12-24-5782",
+    "revision_date": "2025-12-24",
+    "source_id": 5782
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KCS 11 20 05 (3.3.2)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS114005_030316_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS112005",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "03",
+          "02"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

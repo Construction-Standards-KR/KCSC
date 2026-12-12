@@ -1,0 +1,31 @@
+{
+  "code": "KCS 10 70 05",
+  "latest_key": "2023-12-27-5257",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc84d5f77b1fb3b6ed71b3b9f48aed8acf2a2ac3455085e909ffe877fae8852a",
+      "api_updated_at": "2023-12-27T10:06:00",
+      "code": "KCS 10 70 05",
+      "derived_sha256": {
+        "catalogue": "c698475250d957dd7cbd0cbf595c1b306821dced5a54fe4e428dd594eb1d22ae",
+        "keywords": "24d5a227692201723171fd0b299f6980a8ab1209c6dac88422a12a2950b1d3dc",
+        "references": "2bf9571980cde03cfff633e3be2f1226f2838b809813bf485c31f8f59b973989"
+      },
+      "effective_date": "2023-12-27",
+      "key": "2023-12-27-5257",
+      "latest_markdown_sha256": "5369457de78f76ebecf70063a64643187541812dd22b14c1d1a08f4359881673",
+      "markdown_sha256": "5369457de78f76ebecf70063a64643187541812dd22b14c1d1a08f4359881673",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건설자동화 일반",
+      "revision_date": "2023-12-27",
+      "ruleunit_count": 42,
+      "source_id": 5257,
+      "source_sha256": "9144241bc95f22d02ed1abd4d68b508326369c05cd93a0aba6e0da9e19333369",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2070%2005:2023-12-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
