@@ -9,11 +9,12 @@
       "code": "KDS 67 15 45",
       "derived_sha256": {
         "catalogue": "bbc9be5f8143c72aa01d6509a642c83b2b544f9a585e36569a8d8f75fc71e970",
-        "keywords": "c53b8d1c663268b54cc4d3f5fbf8d7dd559f22c3fcdbc4764c5e43ee3d321529",
+        "keywords": "3b19a7c958bc3cfe3c42d019f58827a06ab69894669acddfe3bc78d7d398bc84",
         "references": "9157c28618582000c515afd5b90f657321c047c2099c20c3521383283c7c3fe7"
       },
       "effective_date": "2018-04-24",
       "key": "2018-04-24-1033",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "82570f30232317ed12e334de1ca52f4d94deb52368fd976cb2bafcfd1734124b",
       "markdown_sha256": "1b0fa9b5dd21acff8fd005ca590a66efcc4325a35f7ccd5719c72b47c72dfba5",
       "media": [
