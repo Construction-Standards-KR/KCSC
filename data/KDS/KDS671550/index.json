@@ -1,0 +1,47 @@
+{
+  "code": "KDS 67 15 50",
+  "latest_key": "2018-04-24-1032",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7fda84135a2f04d6825f94f5c20457d39898418747b33adb998462aefbafe95e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 50",
+      "derived_sha256": {
+        "catalogue": "624419a96b562c8592d2ff9474ae98414ed780fde9a2579a22390f8b32b2a0a1",
+        "keywords": "0da2c771e92f6a93d551412e54de36667dcc80a8169880e2cf322d7cad99f127",
+        "references": "937298b6e3faa7e391f4d13e59ea4143a6d5011452ecb52e6fd3dee9ad6beb59"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1032",
+      "latest_markdown_sha256": "4c968d4ea06a176bc238105d747b2b41bd3dbab95622a2efdb9f7ae4b72fcec0",
+      "markdown_sha256": "29c5931da8f4f8b6e1bd91af61c7f0f47ec5bd4ad970ffd3277729d654cd0453",
+      "media": [
+        "1f823759d6ca9f96ef2c98b237b5e0f3b81f1c944236942de3855e37fa3104f4.png",
+        "329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png",
+        "4067183dc5c87f421d2abf1c4c943b6438f59d48128386e70c77973e7250d535.png",
+        "4e24ba592b67921176bab07abdb05dd95628545290a925e95039078e30307e3b.png",
+        "501b37158ad4e142fd02d41f6e676d637d72a402da86f55aae3a1adc369a996e.png",
+        "5dc7a4f03071f0673d3868a81884155f578a5e48c01e6f45730199fa9c05f0a1.png",
+        "84c5e9a345bb6e6451b93d719ebd8fe01fca850b3e309074f1f51b12e4afad57.png",
+        "9acc3a6df0e20fb0e18e2f4b69b54db20960ec46e47936cc961ae28ad28f6813.png",
+        "cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png",
+        "cfa15512f482c797b631a9666f99d8760f6bc3365337a2c6c75590434993b15a.png",
+        "e97c5215e8dd2196c787557c854afbb686f98bb0507ad1684c6484ae4ecc31b4.png",
+        "f37294cd40ea0c14f3bd2564d92aad37fb55c0fc8b9161d15654b4c3276d22d5.png",
+        "f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png",
+        "ff72d0759e4f64d0cb574c6dd65468f2fab556fec80f6c17e7a9b62df5d1fefc.png",
+        "ffe59563161f5558feed9ab7d085f9167b378ed06ca38e4bcdd304721878e670.png"
+      ],
+      "media_occurrences": 46,
+      "name": "취입보 바닥보호공 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 72,
+      "source_id": 1032,
+      "source_sha256": "38c90e83f71ca4ca776543395666e45f9ed56c86c442283f033c55f55ee6d4d7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2050:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

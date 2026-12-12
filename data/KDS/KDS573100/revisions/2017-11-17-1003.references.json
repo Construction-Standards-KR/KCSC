@@ -1,0 +1,202 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.3"
+      ],
+      "source_code": "KDS573100_1320",
+      "target": {
+        "appendix": "",
+        "book": "KDS573100",
+        "code": "KDS573100_0103",
+        "id": "KDS573100_0103",
+        "kind": "section",
+        "revision": "2017-11-17-1003"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS573100_1320",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS573100",
+          "code": "KDS573100_0103",
+          "id": "KDS573100_0103",
+          "kind": "section",
+          "revision": "2017-11-17-1003"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS573100",
+    "key": "2017-11-17-1003",
+    "revision_date": "2017-11-17",
+    "source_id": 1003
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1.14.2",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_0201",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "14",
+          "02"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "②와 ③",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_0301_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "02"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "②와 ③",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_0301_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.11.1",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_1101",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "11",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.11.1",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_110102_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "11",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.13.1",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_1301",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "13",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.3.3",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS573100_1303_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "03",
+          "03"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

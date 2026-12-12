@@ -1,0 +1,187 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "14.2.2"
+      ],
+      "source_code": "KDS614000_1503_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS614000",
+        "code": "KDS614000_140202",
+        "id": "KDS614000_140202",
+        "kind": "section",
+        "revision": "2025-10-01-6004"
+      }
+    },
+    {
+      "evidence": [
+        "14.3.2"
+      ],
+      "source_code": "KDS614000_1503_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS614000",
+        "code": "KDS614000_140302",
+        "id": "KDS614000_140302",
+        "kind": "section",
+        "revision": "2025-10-01-6004"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "14.2.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS614000_1503_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS614000",
+          "code": "KDS614000_140202",
+          "id": "KDS614000_140202",
+          "kind": "section",
+          "revision": "2025-10-01-6004"
+        }
+      ]
+    },
+    {
+      "expression": "14.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS614000_1503_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS614000",
+          "code": "KDS614000_140302",
+          "id": "KDS614000_140302",
+          "kind": "section",
+          "revision": "2025-10-01-6004"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS614000",
+    "key": "2025-10-01-6004",
+    "revision_date": "2025-10-01",
+    "source_id": 6004
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1.1.1",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS614000_0102_02_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "01",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "1.1.3",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS614000_0102_02_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "01",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "05"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(4)~(5)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS614000_1503_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "04"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "04"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "(3)~(4)",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS614000_1503_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

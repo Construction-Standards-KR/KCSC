@@ -1,0 +1,31 @@
+{
+  "code": "KDS 61 90 05",
+  "latest_key": "2025-10-01-6009",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a4586be4e3db954b0065fb13b25c3eac2b48ab8e6ba0a1cfce0210696f054a1d",
+      "api_updated_at": "2026-08-03T14:52:52.623734",
+      "code": "KDS 61 90 05",
+      "derived_sha256": {
+        "catalogue": "a73bbc8a5b912429b02c8069169aa2e3699927180e2cafd62343112602ffaf6d",
+        "keywords": "1ad8d8f764f41b86422e511309b1748f2b42d89257b096a91920d89f42d2dca1",
+        "references": "7aa11a69a084bab4a07ddcd2c51c8b314b543921ef5adb9c173f7b1852c8ec0a"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6009",
+      "latest_markdown_sha256": "c8b4dd734e86cf5bfa3b6f5c3b4d35ef34b9e0c958339834f6c4198186fb5674",
+      "markdown_sha256": "c8b4dd734e86cf5bfa3b6f5c3b4d35ef34b9e0c958339834f6c4198186fb5674",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "일반관리시설 및 설계시 고려사항",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 120,
+      "source_id": 6009,
+      "source_sha256": "85af5d92aee87cdcad04c485fc429ef699c64e9671a65b9d221c705306fa04c1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2090%2005:2025-10-01",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

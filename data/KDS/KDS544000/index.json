@@ -1,0 +1,52 @@
+{
+  "code": "KDS 54 40 00",
+  "latest_key": "2022-08-01-4987",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3fbdbfed2ef582142e8bc6f9cf0bad5547a878c1bf476915a6a8d76e9ecf0163",
+      "api_updated_at": "2022-08-08T14:47:00",
+      "code": "KDS 54 40 00",
+      "derived_sha256": {
+        "catalogue": "65249a4a95e451dd1fd7958bd0a923a1e2f43f38131c604ee0c938d2f3fdbca9",
+        "keywords": "63a578c12bb2e3daf6c28562de3717616d6a095b0afcd82d5dc5fea6121c3d2b",
+        "references": "b1c3065cdea6ecdaefb3b6bf6b96679127da390c9d585bf69443e500e00749f7"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4987",
+      "latest_markdown_sha256": "3a5f81fc6e02493d9aa7d36d169f294b7b8a2f9531cf37c391dfc83fd2779b39",
+      "markdown_sha256": "ed30fa096c3baa2d3ba67f0f44287292f664a5d039a7086ed63151285c2e9fb9",
+      "media": [
+        "01a0dc961daad2d78ee7df15a8ab6bdceb6f321d45aff72332029cf0dc9a4c39.gif",
+        "0d0fc2192776640f1077b37778faba0c7373aa6970d607f01ab92a67966e9202.gif",
+        "2eb34d2157f7f6d2e0574857d55788ad5e91575439c8ff40314bf15b4d30d89e.gif",
+        "3359a32fa5923bff5ed8926415d4991a0e9c6dfc4e229cc51d1d856f80df2aef.gif",
+        "38c8e70b40fbb348d8fcae6436733571e52c21f31ab51ea74bb89a7dfb96598e.gif",
+        "3b4c678cbe289577680973c99d4c054195640b28a35c08f714244c982d9565bc.gif",
+        "3dc6443637aa115ead9d91f458bae89306c12e21f20df5d8feb15aa9646141cd.gif",
+        "53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif",
+        "757e29208eef3960956e9beb8e7b2174abebf5b216804509105b86934bfdd732.gif",
+        "7be3002f5c9f7fc82968f77cf8a6ed37ae3d05bcd04a8b6e04b6f595eeb4cdb7.gif",
+        "8b1c7dc223db1cb612d5c2b3b1cc066900b9b032e0a9b0fdd65964fad0122bf0.gif",
+        "c109a31124b43e287d30efb7a523fbd3c352c9cb8937da81c2fe09e86cfa3d63.gif",
+        "c4ee01982fab525c511d4241c1c974b0de1ef4f1ca27e78d0f733e7f222fbe56.gif",
+        "cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif",
+        "cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif",
+        "e0dd612f38072105134cfc6859d42073991104828eb4a595103ec0da1c2d48ef.gif",
+        "e27d29f16820f867633742e3276a76d67cd0417864a32eba3177889be5937987.gif",
+        "e39ee8e51e3c6a5d6af1a4bb0fcf4cbc1ae6b2980d6f2e84a1e013b633507bde.gif",
+        "f893c1c74a82959487d966542d4cfe97cf01543c3784380b71ef11e89f283ad2.gif",
+        "fe86b74e355f0157b6b7b8aa6597d9441768137313d158943d79c8c0c87f8344.gif"
+      ],
+      "media_occurrences": 29,
+      "name": "콘크리트 표면차수벽형 석괴댐",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 135,
+      "source_id": 4987,
+      "source_sha256": "1d08692b158c30bfaccaafda43bff22f27aa8d90b17dd4e46d99bfd1f378d408",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2040%2000:2022-08-01",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

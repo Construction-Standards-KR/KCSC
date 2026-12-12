@@ -1,0 +1,34 @@
+{
+  "code": "KDS 67 15 45",
+  "latest_key": "2018-04-24-1033",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1a679b45cfb6d7620c2cc58f12770ee946cba0133fbb9b311b25658c0c30613a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 45",
+      "derived_sha256": {
+        "catalogue": "bbc9be5f8143c72aa01d6509a642c83b2b544f9a585e36569a8d8f75fc71e970",
+        "keywords": "c53b8d1c663268b54cc4d3f5fbf8d7dd559f22c3fcdbc4764c5e43ee3d321529",
+        "references": "9157c28618582000c515afd5b90f657321c047c2099c20c3521383283c7c3fe7"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1033",
+      "latest_markdown_sha256": "82570f30232317ed12e334de1ca52f4d94deb52368fd976cb2bafcfd1734124b",
+      "markdown_sha256": "1b0fa9b5dd21acff8fd005ca590a66efcc4325a35f7ccd5719c72b47c72dfba5",
+      "media": [
+        "794db5ddd018d70b1e26abc5eb877cb0dacb31792b3bbfe96b1f375acf3da44d.png",
+        "a2eface76ce5262c4d943474a31dacb5f2d005089e9236be926ef8f937e6567e.png"
+      ],
+      "media_occurrences": 2,
+      "name": "취입보 기초공 및 지수벽 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 50,
+      "source_id": 1033,
+      "source_sha256": "be28b873204d61a9dbd33017efb02a87b24678bcb285536202b2f4d8de04af9b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2045:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

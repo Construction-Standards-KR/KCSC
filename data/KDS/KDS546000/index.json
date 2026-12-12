@@ -1,0 +1,33 @@
+{
+  "code": "KDS 54 60 00",
+  "latest_key": "2022-08-01-4989",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "719f7c6d1f98bd9a82f3d0aaebf60fbbf94ad52a460481b722e46c86b0becd88",
+      "api_updated_at": "2022-08-08T14:49:00",
+      "code": "KDS 54 60 00",
+      "derived_sha256": {
+        "catalogue": "edbbcb4fee5869a23be74cb0c6226dd469d1c8313124e7f50ddf8c5366f13ef0",
+        "keywords": "4c64eeea7fa2d47d2757dbf319be89a06b77a101fcb77b1ad7a747151d79546a",
+        "references": "f288b59c1a803297aefec416a28d80c35fe5f14a15d20a9256bff60a34cba047"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4989",
+      "latest_markdown_sha256": "ef7622b17972edb40995e205b7f869dd65c924b46f44f5b6f15df0ff0776c599",
+      "markdown_sha256": "81fa0d1c1086cb4002f912f4d966f1cfd1c8376d6150fb0e1f6bfd7fb1ef5bf9",
+      "media": [
+        "5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "롤러다짐콘크리트댐",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 75,
+      "source_id": 4989,
+      "source_sha256": "24725000a84c796ab8f5fe5fa29b50ef445a5edc4cc3f00e699cf794eedcad7d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2060%2000:2022-08-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

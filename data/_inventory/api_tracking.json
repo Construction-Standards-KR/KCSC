@@ -37249,6 +37249,1548 @@
       ],
       "reason": "API sort 41: printed heading conflicts with title/label metadata",
       "status": "compiler_review"
+    },
+    "KDS519010": {
+      "history": [
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3176
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2019-01-10T17:28:00",
+        "api_version": "2018",
+        "code": "KDS 51 90 10",
+        "name": "하천교량",
+        "source_id": 3176
+      },
+      "past_bodies_not_collected": [],
+      "reason": "API sort 28: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS540000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2022-12-15T13:51:00",
+        "api_version": "2022",
+        "code": "KDS 54 00 00",
+        "name": "댐 설계기준",
+        "source_id": 4995
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS541005": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4980
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2628
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 666
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:35:00",
+        "api_version": "2022",
+        "code": "KDS 54 10 05",
+        "name": "댐 설계 일반사항",
+        "source_id": 4980
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2628
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 666
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS541010": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4981
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 129
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:36:00",
+        "api_version": "2022",
+        "code": "KDS 54 10 10",
+        "name": "댐 설계 조사",
+        "source_id": 4981
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 129
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS541015": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4982
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2629
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 667
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:38:00",
+        "api_version": "2022",
+        "code": "KDS 54 10 15",
+        "name": "댐 설계 계획",
+        "source_id": 4982
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2629
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 667
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS541700": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4983
+        },
+        {
+          "revision_date": "2019-01-03",
+          "source_id": 3184
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 130
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:39:00",
+        "api_version": "2022",
+        "code": "KDS 54 17 00",
+        "name": "댐 내진설계",
+        "source_id": 4983
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-01-03",
+          "source_id": 3184
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 130
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS542010": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4984
+        },
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3188
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 131
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:45:00",
+        "api_version": "2022",
+        "code": "KDS 54 20 10",
+        "name": "댐 유수전환",
+        "source_id": 4984
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3188
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 131
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS542015": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4985
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2630
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 668
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:46:00",
+        "api_version": "2022",
+        "code": "KDS 54 20 15",
+        "name": "댐 여수로",
+        "source_id": 4985
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2630
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 668
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS543000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4986
+        },
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3189
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2631
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 669
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:47:00",
+        "api_version": "2022",
+        "code": "KDS 54 30 00",
+        "name": "필댐",
+        "source_id": 4986
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3189
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2631
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 669
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS544000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4987
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2632
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 670
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:47:00",
+        "api_version": "2022",
+        "code": "KDS 54 40 00",
+        "name": "콘크리트 표면차수벽형 석괴댐",
+        "source_id": 4987
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2632
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 670
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS545000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4988
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2633
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 671
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:48:00",
+        "api_version": "2022",
+        "code": "KDS 54 50 00",
+        "name": "콘크리트중력댐",
+        "source_id": 4988
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2633
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 671
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS546000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4989
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2634
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 672
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:49:00",
+        "api_version": "2022",
+        "code": "KDS 54 60 00",
+        "name": "롤러다짐콘크리트댐",
+        "source_id": 4989
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2634
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 672
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS546500": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4990
+        },
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3190
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:50:00",
+        "api_version": "2022",
+        "code": "KDS 54 65 00",
+        "name": "하드필댐",
+        "source_id": 4990
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-01-11",
+          "source_id": 3190
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS547000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4991
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2635
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 673
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:50:00",
+        "api_version": "2022",
+        "code": "KDS 54 70 00",
+        "name": "아치댐",
+        "source_id": 4991
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2635
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 673
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS548010": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4992
+        },
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2636
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 674
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:51:00",
+        "api_version": "2022",
+        "code": "KDS 54 80 10",
+        "name": "댐 부속 수리구조물",
+        "source_id": 4992
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-08-30",
+          "source_id": 2636
+        },
+        {
+          "revision_date": "2016-06-30",
+          "source_id": 674
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS549000": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4993
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:52:00",
+        "api_version": "2022",
+        "code": "KDS 54 90 00",
+        "name": "소규모댐",
+        "source_id": 4993
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS549900": {
+      "history": [
+        {
+          "revision_date": "2022-08-01",
+          "source_id": 4994
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2022-08-08T14:52:00",
+        "api_version": "2022",
+        "code": "KDS 54 99 00",
+        "name": "댐 유지관리",
+        "source_id": 4994
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS570000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2020-04-09T13:16:00",
+        "api_version": "2019",
+        "code": "KDS 57 00 00",
+        "name": "상수도설계기준",
+        "source_id": 3299
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS571000": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1001
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 10 00",
+        "name": "상수도설계 일반사항",
+        "source_id": 1001
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS571700": {
+      "history": [
+        {
+          "revision_date": "2019-04-10",
+          "source_id": 3300
+        },
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1002
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2020-04-09T13:18:00",
+        "api_version": "2019",
+        "code": "KDS 57 17 00",
+        "name": "상수도 내진설계",
+        "source_id": 3300
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1002
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS573100": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1003
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 31 00",
+        "name": "기계전기계측 제어설비 설계기준",
+        "source_id": 1003
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS574000": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1004
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 40 00",
+        "name": "수원과 저수시설 설계기준",
+        "source_id": 1004
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS574500": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1005
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 45 00",
+        "name": "취수시설 설계기준",
+        "source_id": 1005
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS575000": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1006
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 50 00",
+        "name": "도수시설 설계기준",
+        "source_id": 1006
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS575500": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1007
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 55 00",
+        "name": "정수시설 설계기준",
+        "source_id": 1007
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS576000": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1008
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 60 00",
+        "name": "송수시설 설계기준",
+        "source_id": 1008
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS576500": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1009
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 65 00",
+        "name": "배수시설 설계기준",
+        "source_id": 1009
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS577000": {
+      "history": [
+        {
+          "revision_date": "2017-11-17",
+          "source_id": 1010
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2017",
+        "code": "KDS 57 70 00",
+        "name": "급수시설  설계기준",
+        "source_id": 1010
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS610000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2020-04-09T13:25:00",
+        "api_version": "2019",
+        "code": "KDS 61 00 00",
+        "name": "하수도설계기준",
+        "source_id": 3403
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS611000": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6001
+        },
+        {
+          "revision_date": "2025-01-21",
+          "source_id": 5714
+        },
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4944
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3404
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3181
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 952
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:25:27.485271",
+        "api_version": "2025",
+        "code": "KDS 61 10 00",
+        "name": "하수도설계 일반사항",
+        "source_id": 6001
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2025-01-21",
+          "source_id": 5714
+        },
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4944
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3404
+        },
+        {
+          "revision_date": "2018-12-31",
+          "source_id": 3181
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 952
+        }
+      ],
+      "reason": "API sort 163: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS611500": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6002
+        },
+        {
+          "revision_date": "2019-04-10",
+          "source_id": 3301
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 953
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:28:53.875919",
+        "api_version": "2025",
+        "code": "KDS 61 15 00",
+        "name": "하수도 내진설계",
+        "source_id": 6002
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-04-10",
+          "source_id": 3301
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 953
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS613105": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6003
+        },
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4947
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3411
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 954
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:38:04.928988",
+        "api_version": "2025",
+        "code": "KDS 61 31 05",
+        "name": "전기·계측제어설비 설계기준",
+        "source_id": 6003
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4947
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3411
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 954
+        }
+      ],
+      "reason": "API sort 60: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS614000": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6004
+        },
+        {
+          "revision_date": "2025-01-21",
+          "source_id": 5715
+        },
+        {
+          "revision_date": "2022-12-28",
+          "source_id": 5068
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3405
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 955
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:41:18.037865",
+        "api_version": "2025",
+        "code": "KDS 61 40 00",
+        "name": "관로시설 설계기준",
+        "source_id": 6004
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2025-01-21",
+          "source_id": 5715
+        },
+        {
+          "revision_date": "2022-12-28",
+          "source_id": 5068
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3405
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 955
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS614500": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6005
+        },
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4945
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3409
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 956
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:43:07.516863",
+        "api_version": "2025",
+        "code": "KDS 61 45 00",
+        "name": "펌프장시설 설계기준",
+        "source_id": 6005
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4945
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3409
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 956
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS615000": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6006
+        },
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4946
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3410
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 957
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:45:51.109857",
+        "api_version": "2025",
+        "code": "KDS 61 50 00",
+        "name": "수처리시설 설계기준",
+        "source_id": 6006
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2022-01-20",
+          "source_id": 4946
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3410
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 957
+        }
+      ],
+      "reason": "API sort 252: printed heading conflicts with title/label metadata",
+      "status": "compiler_review"
+    },
+    "KDS615500": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6007
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3408
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 958
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:48:39.558599",
+        "api_version": "2025",
+        "code": "KDS 61 55 00",
+        "name": "찌꺼기(슬러지)처리시설 설계기준",
+        "source_id": 6007
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3408
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 958
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS616000": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6008
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3406
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 959
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:50:45.268504",
+        "api_version": "2025",
+        "code": "KDS 61 60 00",
+        "name": "분뇨처리시설 설계기준",
+        "source_id": 6008
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3406
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 959
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS619005": {
+      "history": [
+        {
+          "revision_date": "2025-10-01",
+          "source_id": 6009
+        },
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3407
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 960
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2026-08-03T14:52:52.623734",
+        "api_version": "2025",
+        "code": "KDS 61 90 05",
+        "name": "일반관리시설 및 설계시 고려사항",
+        "source_id": 6009
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-11-19",
+          "source_id": 3407
+        },
+        {
+          "revision_date": "2017-10-27",
+          "source_id": 960
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS670000": {
+      "attempts": 1,
+      "listing": {
+        "api_updated_at": "2026-03-30T08:52:30.752042",
+        "api_version": "2026",
+        "code": "KDS 67 00 00",
+        "name": "농업생산기반시설설계기준",
+        "source_id": 5990
+      },
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
+    },
+    "KDS671005": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5268
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1028
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:34:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 05",
+        "name": "농업용 댐 일반",
+        "source_id": 5268
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1028
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671010": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5269
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1027
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:35:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 10",
+        "name": "농업용 댐 계획",
+        "source_id": 5269
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1027
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671015": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5270
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1026
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:45:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 15",
+        "name": "농업용 댐 조사",
+        "source_id": 5270
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1026
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671020": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5271
+        },
+        {
+          "revision_date": "2019-07-11",
+          "source_id": 3316
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1025
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:46:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 20",
+        "name": "농업용 필댐 설계",
+        "source_id": 5271
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2019-07-11",
+          "source_id": 3316
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1025
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671025": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5272
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1024
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:47:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 25",
+        "name": "농업용 콘크리트 표면차수벽형 석괴댐 설계",
+        "source_id": 5272
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1024
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671030": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5273
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1023
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:48:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 30",
+        "name": "농업용 콘크리트  중력댐 설계",
+        "source_id": 5273
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1023
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671035": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5274
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1022
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:48:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 35",
+        "name": "농업용 콘크리트  아치댐 설계",
+        "source_id": 5274
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1022
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671040": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5275
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1021
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:49:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 40",
+        "name": "농업용 댐 가배수공 설계",
+        "source_id": 5275
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1021
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671045": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5276
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1020
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:49:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 45",
+        "name": "농업용 댐 물넘이 및 부속구조물 설계",
+        "source_id": 5276
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1020
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671090": {
+      "history": [
+        {
+          "revision_date": "2023-12-28",
+          "source_id": 5277
+        },
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1019
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2024-01-15T13:50:00",
+        "api_version": "2023",
+        "code": "KDS 67 10 90",
+        "name": "농업용 댐 유지관리",
+        "source_id": 5277
+      },
+      "past_bodies_not_collected": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1019
+        }
+      ],
+      "status": "archived"
+    },
+    "KDS671505": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1040
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 05",
+        "name": "취입보 일반사항",
+        "source_id": 1040
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671515": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1039
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 15",
+        "name": "취입보 조사",
+        "source_id": 1039
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671520": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1038
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 20",
+        "name": "취입보 기본설계",
+        "source_id": 1038
+      },
+      "past_bodies_not_collected": [],
+      "reason": "1 unreviewed source structure warning(s)",
+      "status": "compiler_review"
+    },
+    "KDS671525": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1037
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 25",
+        "name": "취입보 취수구 설계",
+        "source_id": 1037
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671530": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1036
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 30",
+        "name": "취입보 고정보 설계",
+        "source_id": 1036
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671535": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1035
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 35",
+        "name": "취입보 가동보 설계",
+        "source_id": 1035
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671540": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1034
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 40",
+        "name": "취입보 배사구 설계",
+        "source_id": 1034
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671545": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1033
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 45",
+        "name": "취입보 기초공 및 지수벽 설계",
+        "source_id": 1033
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671550": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1032
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 50",
+        "name": "취입보 바닥보호공 설계",
+        "source_id": 1032
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671555": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1031
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 55",
+        "name": "취입보 부대시설 설계",
+        "source_id": 1031
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
+    },
+    "KDS671560": {
+      "history": [
+        {
+          "revision_date": "2018-04-24",
+          "source_id": 1030
+        }
+      ],
+      "listing": {
+        "api_updated_at": "2018-09-03T16:41:00",
+        "api_version": "2018",
+        "code": "KDS 67 15 60",
+        "name": "취입보 계류취수공 설계",
+        "source_id": 1030
+      },
+      "past_bodies_not_collected": [],
+      "status": "archived"
     }
   },
   "schema": 1

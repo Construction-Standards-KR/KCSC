@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 55",
+  "latest_key": "2018-04-24-1031",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b908b1814193a043011dff2d6c6f067fc5433ba53f8e4fb8b053582a72f8f21a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 55",
+      "derived_sha256": {
+        "catalogue": "c682d4cdd293e59528ff80e9e258a4886fec7971bb39c596d639b47e4feda874",
+        "keywords": "835befab5747c594035b1c4564d7d18bdb7511d50371e13295c17c3e0c4e3ec9",
+        "references": "81bed8492103ee35e758ede296cf0e54f287d267105e6c7fa22b75ea968ace4a"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1031",
+      "latest_markdown_sha256": "5c245fa7771e01461340bc695083993f2cf9cc17d26c80cf44b97b82d1bb33ac",
+      "markdown_sha256": "5c245fa7771e01461340bc695083993f2cf9cc17d26c80cf44b97b82d1bb33ac",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 부대시설 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 24,
+      "source_id": 1031,
+      "source_sha256": "d5c2c3c401af4fb45633560d09865b21ba9fdc81f4cb3d530b25bd8aed3f3c22",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2055:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

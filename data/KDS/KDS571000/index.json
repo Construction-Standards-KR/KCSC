@@ -1,0 +1,31 @@
+{
+  "code": "KDS 57 10 00",
+  "latest_key": "2017-11-17-1001",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79fccfe93b463dfd4181a94db1711be278b22587b8ed574627ecbd8524723b3a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 10 00",
+      "derived_sha256": {
+        "catalogue": "79cbaa1c41c2cd8b6d11f8b785e34a122d5590329fb61dc828d07fd62230b4ca",
+        "keywords": "31ddef61a6057f40267fab149a19acb224061ae94132f9ccac4ed7173ba170ae",
+        "references": "e2bbfc68c626787bb923e708990d91230787b758babbde30305a174347cbc292"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1001",
+      "latest_markdown_sha256": "8a79ddb5e95c609c9ff87348276fdb8e5020eea34167f3059a9c9ad113b15fa1",
+      "markdown_sha256": "8a79ddb5e95c609c9ff87348276fdb8e5020eea34167f3059a9c9ad113b15fa1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도설계 일반사항",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 116,
+      "source_id": 1001,
+      "source_sha256": "0d3c38ae7b111d3b6f2f46da39f7af0ddf25b3f2c225398d05efe8b657bc6dc0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2010%2000:2017-11-17",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

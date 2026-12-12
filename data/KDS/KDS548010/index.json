@@ -1,0 +1,40 @@
+{
+  "code": "KDS 54 80 10",
+  "latest_key": "2022-08-01-4992",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b643dc43c44b33f9a0e48781e1279a6cb25da0a776a49155ae91ae72d83d38d0",
+      "api_updated_at": "2022-08-08T14:51:00",
+      "code": "KDS 54 80 10",
+      "derived_sha256": {
+        "catalogue": "a9fc174c23f2cb28a7ae76a972c5e3392e8febe6e70f543de8a45a19da8ca2f5",
+        "keywords": "46b5fde8ad76266945a02780a03d0dd2bbd0577582201c7b8b7b011921c85799",
+        "references": "6babb0acbb929d6929ded56d5403d9caefc23115b53a7f4b0061a34dfeeaf6a2"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4992",
+      "latest_markdown_sha256": "d4a0504bdd36b0aecc25b361bf4da40e9c25a374054c9bf440a9184652284666",
+      "markdown_sha256": "9b90f6448a0f7563ea67779729d5ed6ce1b1117fb173638a78a9c36a33201163",
+      "media": [
+        "0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif",
+        "2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif",
+        "3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif",
+        "cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif",
+        "da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif",
+        "e417f668a819376c59f67fe847016ba331234f54152f696538616ba475bca2fb.gif",
+        "f40995c11159240b8ae8e23c0f89aff25ad25f730cc87fe7cfe0acc93f658376.gif",
+        "f7db063ed43a3d6314b24aa2aa272087c90ae838746ca0dc756f152808a8bb4a.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "댐 부속 수리구조물",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 115,
+      "source_id": 4992,
+      "source_sha256": "3a4b5447c7528c13048af2fbf6967927da0a625cdd5d7427535dc1e7c55e5301",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2080%2010:2022-08-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

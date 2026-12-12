@@ -1,0 +1,31 @@
+{
+  "code": "KDS 57 45 00",
+  "latest_key": "2017-11-17-1005",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ad90d1c3dbc25ec4144d739e16aa309e9232bf1cac9fa7bfa5a8179e039ac32d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 45 00",
+      "derived_sha256": {
+        "catalogue": "1bfc2bb82958d431694f6fc6cf12610dc80684550bfae6fa935d35c51084c15c",
+        "keywords": "0021bb9e7d59fc3dcc84e9f3d03dfe1c9dd03f41ce4766b168691cdcf7a63545",
+        "references": "b4eaf797f51ee99da08803b948a5eb50d84aa0322b711f698a694b7e339b215c"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1005",
+      "latest_markdown_sha256": "360880011ba4f12a15f3629164c0585f371f01dde4d6f6571d6834aa1bf1aba9",
+      "markdown_sha256": "360880011ba4f12a15f3629164c0585f371f01dde4d6f6571d6834aa1bf1aba9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취수시설 설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 201,
+      "source_id": 1005,
+      "source_sha256": "241b679c95051f7bfffc4452fd7c26547718b866c7b43b223014190566ff78e1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2045%2000:2017-11-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

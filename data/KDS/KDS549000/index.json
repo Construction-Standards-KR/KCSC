@@ -1,0 +1,61 @@
+{
+  "code": "KDS 54 90 00",
+  "latest_key": "2022-08-01-4993",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "11d9a5379fb288829608d3b4c0036e9cb24a36cb434ca96989935f43d7a3186e",
+      "api_updated_at": "2022-08-08T14:52:00",
+      "code": "KDS 54 90 00",
+      "derived_sha256": {
+        "catalogue": "192ee2907533fb7f2c406fa25ae6537da8c85b81b22ee986f73323d6f3d91f90",
+        "keywords": "b8a638302dc83172ef81e7f9f387544dc5d6466f80badd313431cb3ff2a676e0",
+        "references": "18ddfdd1cfc203a3f6b77ed34d08cb2e10bd4f20a32ac207be16717aba021a61"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4993",
+      "latest_markdown_sha256": "5bb4951317df1443e854bd1fafd8d067cd1e26100ea24fd875b6183a98b2813d",
+      "markdown_sha256": "57f21ea788c5fefa50170bc4dda1fb2fc9aa0d41ce8afafd048c4884b9c5fc96",
+      "media": [
+        "074fc813a81c5c4204079b50159aed7c3ff2d65033462655a7c4b747df2f2040.gif",
+        "0a69339a3c16f70c1b211fba0a96924161ef0f31d0b752e2d1591dfbdec365d3.gif",
+        "1596d786b1f9d49c68e85f5452254586278dbd023c3af0dda1024a7912416671.gif",
+        "17d253a816ccb9c1737c3d64ed24e7279f0eb9068db8addf270ec91542f91c7c.gif",
+        "21275f267e18f099d3979525459fe8d7d3cf3077077be95d1675f63b0a594b43.gif",
+        "22841711af08e7f35a3d03e7132594e38c45b49766ca5ea572523e5babf9453f.gif",
+        "277d1f608503af9376792c61998bc25423d1b3845dafb1c4869a0e76679ab93f.gif",
+        "34b2f05f18b5f6d36ed62f66801dff76990a1e065ea74345da8442e4877db0c8.gif",
+        "455f1c88511d1546241e62222e4fa55e3dbf66e7076fc9c991782e181ae5ac93.gif",
+        "4aa4da0af86083605f5ff281a0fac379d8df9e951be7c859441c9c4d0fc0dfd1.gif",
+        "516dc1e9a07f35553208ff64f0ac5910fce627a7bd21169c9faa4bf5217a405c.gif",
+        "565f7140d95aabba1b71d620b7e680bfed3ed78f241fb34953ac8b546f39fc2e.gif",
+        "5eafa61dd8f34fda024f10aca94999fa2f2099a46a4b8b96c4ea0ddeafc07aa4.gif",
+        "60be40161d0c643be370201dc6f71742c4890db9267b91b25aded58b3ef83eb4.gif",
+        "6929e61708dbd92b1c2a158d4485707a399090e9b9359787e00d5bd25bcd182e.png",
+        "69dcd8164aebdf3f1921f5bddaad2d45a2c9b70386550f7b4f0a21521c7f8a3d.gif",
+        "6c54ae17a7546c51bbeb6960b9fa0cadb2672fba020de99aed09d12bd63e87db.gif",
+        "8a0aa64ec9ba0135b05399de3565aae1b3ddd46d11920d45fb28bfac7ae76a57.gif",
+        "8dd729387dce1270b78ecaa7caf3e866140b440698c2b4efe978c5eedb00dd51.gif",
+        "9055f86acb4f7142e6e7e60626a5dfe3cbae980fbc825af777f2f5d888e14cc0.gif",
+        "9bfbc02619d2bf2d2aebe29d8a9623a6a45a5aa0535b2201876e8948ffb47de1.gif",
+        "9c7fef7f051e9a13a3989690ee4e895c93f42069e0ff656bb6b21f069569d767.gif",
+        "9eb137d420d763553dad41a79b9bb07940cbacd08f29bb4988c0b1639ce7f12a.gif",
+        "bd633c485ee320e454090364957aa36b19c7a3ac512a46c8f771956c3f81c5f9.gif",
+        "bfe54c2a3d0bb5da478d99fd514ac54243b1f86ae4b680d16859d5493630d55c.gif",
+        "c18c0a81a2700cf9100792c827dd2d7fec9b9e4671544fbd67653a14d26d9dff.gif",
+        "d17b6ec47362dc4a460cbcc440be597d82246af47dacfdc3826fcee6d9162aa8.gif",
+        "e0651a505bacb885c4213327fbf291f2901cab211a4ac6c2140f9f8f5542fccf.gif",
+        "fbcf730bdec7b924e0286c66548ffb60d87c400e0965f9b105e28cd0b6a02310.gif"
+      ],
+      "media_occurrences": 32,
+      "name": "소규모댐",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 321,
+      "source_id": 4993,
+      "source_sha256": "f04a812f41ac819cba177ffde4a389b5489770c41cb2e7fbc39f2753080ef853",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2090%2000:2022-08-01",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

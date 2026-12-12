@@ -1,0 +1,48 @@
+{
+  "code": "KDS 61 55 00",
+  "latest_key": "2025-10-01-6007",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e36d511995190c0c7a6f833f86fd2026422e1dbd567685876629d3a4a9f11f47",
+      "api_updated_at": "2026-08-03T14:48:39.558599",
+      "code": "KDS 61 55 00",
+      "derived_sha256": {
+        "catalogue": "2ddb9cfb9f1b24ef5af34dec7cd4a51fd8478c55de4e1de43f0226c4617e404c",
+        "keywords": "e29cad4991f8f496266869b337cf8d3ed2c97212664ca712a9a968685f5c9097",
+        "references": "f6041b8c5795dbcd338b197af2991a9b8e9e6e37f7dff51205543fb5c38fa5d8"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6007",
+      "latest_markdown_sha256": "9cf8cc9f09d85a3b6970d18365bd9a4e885473298f279fa738d0ddd2049508f4",
+      "markdown_sha256": "2998b00c47047b361eb4642793d58498f90b8d7334974fee41e01425a74ce6a0",
+      "media": [
+        "14e553678aa24719a6612e783af83964ff58aa7f023ec9e784e087c3969989d9.gif",
+        "17083363a8662199ea0b39335a85869d7aa0ac419f1bd0f60890811f49bae343.gif",
+        "1fb9beb2060186be62e4ce605ac6450b653f120c566efc3e1f71b1173746ca95.gif",
+        "2ac0986a85a3dbdcdef39891839fce1a6acd448ccb081b65f53bf19eb10344c8.gif",
+        "3c0a66f8a4bad1f5646eef74883a647071801084af5eda0afb4a17985e447f0e.gif",
+        "4424a90c1dee14a60decd6d9560494ec28ffc3e2963baca4984119d29ae2c722.gif",
+        "481e62d25e00796559bd51523fe7ea59bdfcd5e45ce2f9b1fed777f1b366cd4c.gif",
+        "7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif",
+        "74ca3d39a65019ad820c37447cb1c9aae290f0ee2a8d6ef41dd4cda68d75f949.gif",
+        "7fb198ffbeb771330d56d16d024091f4008d1ef8990621632d0fc442936c1bca.gif",
+        "8daf80ebb4a614deccd10649838fee633ba6442a5f8ed7a589eab42df54029ac.gif",
+        "aefa90c44357723c4491f4bbb0433a70cce4b7f9fbd81d537a91c49c156a0e8e.gif",
+        "b413d400cca7ca5a18f7121704b377f7cddfa1f5f788f62af6deeeb47acf263e.gif",
+        "b7cc51d7d9dc377c085d3b4534f0f9eaf611c15f39f631e948a200c9d3f7aa65.gif",
+        "e85358e5ef4f424b48e9e2bdedb4ac2e537a294bffe4346814651d7f10fab095.gif",
+        "fe15b0fbe447b4921f6deb6b020f798c8a39848a820c412abbebf096152dd8e7.gif"
+      ],
+      "media_occurrences": 21,
+      "name": "찌꺼기(슬러지)처리시설 설계기준",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 544,
+      "source_id": 6007,
+      "source_sha256": "217f465f7ae4dc1504b8f9b505a8b9d2272c9a1fd836a9e60e1f772b6b44a92f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2055%2000:2025-10-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

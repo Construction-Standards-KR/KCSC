@@ -1,0 +1,40 @@
+{
+  "code": "KDS 67 15 15",
+  "latest_key": "2018-04-24-1039",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8903e6bd6e5d9e48a76cb87e8292163d8b6c4dcb4c8f1ddf21f3d9605b59502d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 15",
+      "derived_sha256": {
+        "catalogue": "c99be484f228d68f4d2fc85a5d44c8e9ebb1dd9b1ded699f397edd750c44c9c5",
+        "keywords": "9f1efd024149756546ae71559865077e975ef478ae57c68d69b628525eef86a1",
+        "references": "d1f63614614f4f3b20a8dc1723fdc941d982f25afb8146f438ed3e82c6898d65"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1039",
+      "latest_markdown_sha256": "f91fbd073c8a5824856c5f3ce134316e68d9682fa0d5cfa1b5dd6c67a6e63538",
+      "markdown_sha256": "8c7fd500a3779e54fc5ff448226d359df26de2a1c2ed5dd577a572ddcfb84546",
+      "media": [
+        "0f895548f5381bc3d94c00fcb501504cbcd5fd44ee92340b118cb9d4792f36e7.png",
+        "3091911de2e74063fce5c2217bb27fcb29ebebe8e1c83a7322874a5ab14d1e21.png",
+        "36ba7403881a22d31161dbe874fc0878cafaa912501e26eb0ea8d12f89602840.png",
+        "54f13f665c5466e0a9183d74c56b8cc39819c94797363b1f71d6b46a055ed1bc.png",
+        "843ac23ef6bbc30e728bca391ed1d740fd9f7658fa0db1faf673b032c8f5f8ab.png",
+        "88a4068b9b35ff12117c9a89d0f243da213f5f13f85f17253ec089fd61029894.png",
+        "a575a43a2430df71e857b420f8d79bb8e01f2d8c225a04f4b8d222e75325b07c.png",
+        "bf263dc493dbf46ca94c2b287d1edacc800194bf9a5832cda1e635d282c932c8.png"
+      ],
+      "media_occurrences": 8,
+      "name": "취입보 조사",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 130,
+      "source_id": 1039,
+      "source_sha256": "97607666a803a1ddeb980ce1ca344000a95e0c26ecd0a15c81e0eab53b0b361b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2015:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

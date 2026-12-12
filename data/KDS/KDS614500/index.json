@@ -1,0 +1,39 @@
+{
+  "code": "KDS 61 45 00",
+  "latest_key": "2025-10-01-6005",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4201dfc62857bd9a1727f916ded7260cb9e818049b255ae0ca1ac991a31f3f10",
+      "api_updated_at": "2026-08-03T14:43:07.516863",
+      "code": "KDS 61 45 00",
+      "derived_sha256": {
+        "catalogue": "cab4e0c27bbb55f6a02671bea4f4d884533b5b54a8391010323971b8dcf8069a",
+        "keywords": "e9e82ee0f865867d780cd5711696e6618fde891da789d1db608f0bcdab2c9e8e",
+        "references": "f069bfcb6ee83762112ff48d06852f7120091eca67e52425a141258f737d296a"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6005",
+      "latest_markdown_sha256": "59e690523675e4067d74096be5137ffddcdf8a4959eca51e6481a1b3d0a380fe",
+      "markdown_sha256": "17ac91fa7aff84968ea424227bbe15a1e7660b6002b2bec75c035535487203a1",
+      "media": [
+        "0a06ac9302499f3308b193d795fbd8e2dd818b2ece151c494dd687304080776d.gif",
+        "336bad4a88e7159d41b27a917f31ffd9c365fe6a7b1e7f4768e1178949454c68.gif",
+        "59e1238066fec391fcb2f163b12a5db7064e012066b6642f03ec780905288061.gif",
+        "9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif",
+        "b7cc4228015b4ba3bb696bd8998c7429fb013931e8d09e947936cb4fe1691ebc.gif",
+        "b909fab5079be03adf011474562b7e8484e08e795541cb8db5d89493b9447c7f.gif",
+        "e146103f64e4386bb04da769799ec165921609b60f19f27834bdd54dd64e96eb.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "펌프장시설 설계기준",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 184,
+      "source_id": 6005,
+      "source_sha256": "b81f6e90cc46b5261b76f13616fece173ff48a69e9608210b25cf0e727e91f2f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2045%2000:2025-10-01",
+      "table_count": 6
+    }
+  ],
+  "schema": 1
+}

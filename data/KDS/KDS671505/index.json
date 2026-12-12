@@ -1,0 +1,36 @@
+{
+  "code": "KDS 67 15 05",
+  "latest_key": "2018-04-24-1040",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e387f49600213ba60cf348a587a6a919af7e03589efc6aeba4fd5fba80dabe20",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 05",
+      "derived_sha256": {
+        "catalogue": "93bfc3d63d9128b14984184edd82162a4582a2cb87b423b1bff2653ec95f4b59",
+        "keywords": "38bdd6cc04873528b39cec8d3205a1e87aafbd6ddb1d94d85ec23ee7590fc910",
+        "references": "7daf23d65cb0c2ecd2171e301c41fedb4ad8dce9a9c923165c61b34f301ce944"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1040",
+      "latest_markdown_sha256": "b79c492eca819fecf576caa55774c118cc42788f2305021cdeeea80d3fcb3884",
+      "markdown_sha256": "be55b82b68c73d59479dffb2302a9410c46800f1acdb6d4ef9bfe67cd3ae8144",
+      "media": [
+        "2474b5a7cbac7ab14071bcd55d1e6946202277d01ccec1350de31101bbc7dad2.png",
+        "4da4b9acb9830b71624bf92ec9e65f6440b5cea786eede1985740a868e7c29c1.png",
+        "673395637d59cef7caecd2990811e9dedba0940997ed05ff68a3c020b68f8f16.png",
+        "b361bf4344c7ca20ee81a8bc7b85de63ecfc10b085a16c4015efb7b2905f1088.png"
+      ],
+      "media_occurrences": 4,
+      "name": "취입보 일반사항",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 23,
+      "source_id": 1040,
+      "source_sha256": "387b82623b9b3ea098ae76b75ddcf51502318825e42dd1a971b3168bd7e40ade",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2005:2018-04-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

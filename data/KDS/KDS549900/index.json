@@ -1,0 +1,31 @@
+{
+  "code": "KDS 54 99 00",
+  "latest_key": "2022-08-01-4994",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fa473291ec02a0bb900624bf2548330448fd350570f4466584f0ac38d9b0a936",
+      "api_updated_at": "2022-08-08T14:52:00",
+      "code": "KDS 54 99 00",
+      "derived_sha256": {
+        "catalogue": "e96f5c1524b093cfa3157198ca43058cdc00fa3994e7906dbb8188a859c618aa",
+        "keywords": "36ffcf8e208cc7145a884729408b7af8a41deabc58677b5c48a30ea29f716779",
+        "references": "6590c44b32d9904ae9348e93c0365d23e569ead13b7211e3f8b4e8db3a7981f0"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4994",
+      "latest_markdown_sha256": "121c46e5e56f0f43f0476180c402fbc9c643cc7ba0a5dece90082cc6ec068cec",
+      "markdown_sha256": "121c46e5e56f0f43f0476180c402fbc9c643cc7ba0a5dece90082cc6ec068cec",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 유지관리",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 205,
+      "source_id": 4994,
+      "source_sha256": "7e3914b58d4ab702cf87330f7d0178bd8ee58f32b274046353aa09b72b53db00",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2099%2000:2022-08-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

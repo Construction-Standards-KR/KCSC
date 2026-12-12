@@ -1,0 +1,181 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.2(2)"
+      ],
+      "source_code": "KDS671045_0108_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS671045",
+        "code": "KDS671045_0102_02",
+        "id": "KDS671045_0102_02",
+        "kind": "section",
+        "revision": "2023-12-28-5276"
+      }
+    },
+    {
+      "evidence": [
+        "4.2.8"
+      ],
+      "source_code": "KDS671045_04021101_04_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS671045",
+        "code": "KDS671045_040208",
+        "id": "KDS671045_040208",
+        "kind": "section",
+        "revision": "2023-12-28-5276"
+      }
+    },
+    {
+      "evidence": [
+        "4.2.7"
+      ],
+      "source_code": "KDS671045_04021102_02_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS671045",
+        "code": "KDS671045_040207",
+        "id": "KDS671045_040207",
+        "kind": "section",
+        "revision": "2023-12-28-5276"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.2(2)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS671045_0108_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS671045",
+          "code": "KDS671045_0102_02",
+          "id": "KDS671045_0102_02",
+          "kind": "section",
+          "revision": "2023-12-28-5276"
+        }
+      ]
+    },
+    {
+      "expression": "4.2.8",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS671045_04021101_04_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS671045",
+          "code": "KDS671045_040208",
+          "id": "KDS671045_040208",
+          "kind": "section",
+          "revision": "2023-12-28-5276"
+        }
+      ]
+    },
+    {
+      "expression": "4.2.7",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS671045_04021102_02_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS671045",
+          "code": "KDS671045_040207",
+          "id": "KDS671045_040207",
+          "kind": "section",
+          "revision": "2023-12-28-5276"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS671045",
+    "key": "2023-12-28-5276",
+    "revision_date": "2023-12-28",
+    "source_id": 5276
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "02"
+        ],
+        "tagged": false
+      },
+      "expression": "1.8에서 2.2까지",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS671045_04010901_05_01_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "08"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식 (4.2-2)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS671045_040209_02Z",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.2-2",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "9.8",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS671045_040210_02_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "09",
+          "08"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

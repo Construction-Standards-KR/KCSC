@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 10 30",
+  "latest_key": "2023-12-28-5273",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "433ba4ac94d5a2b4ccefd1ac36c29f344902b644cdb285fc9c95918bc56ebf1e",
+      "api_updated_at": "2024-01-15T13:48:00",
+      "code": "KDS 67 10 30",
+      "derived_sha256": {
+        "catalogue": "89d09b2f66149dec323214ce5f8127bd055dcd0dce5e1a4fbd4bf80680473eb5",
+        "keywords": "e68594ec3a3bb14361d203fa901d7307334d755690b6f5d6deec76b3b38c83d5",
+        "references": "004d23c7ada8162861cd86085809f867a7ffc6555dd0e18d25851ec0304c492f"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5273",
+      "latest_markdown_sha256": "f403a8b378ffcbd0287354f8f285928afbedb332dde1c4eb9a440f845ec156a8",
+      "markdown_sha256": "f403a8b378ffcbd0287354f8f285928afbedb332dde1c4eb9a440f845ec156a8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 콘크리트  중력댐 설계",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 25,
+      "source_id": 5273,
+      "source_sha256": "3f610b3b5cfa43550707b79413dc12b915b5b12523b630bc54a1433fcd295fd3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2010%2030:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

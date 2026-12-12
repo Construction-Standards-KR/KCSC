@@ -1,0 +1,38 @@
+{
+  "code": "KDS 54 65 00",
+  "latest_key": "2022-08-01-4990",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f921ccd3d9ae3c385811d18aadd9b90721159380a57831540bbfc25f4c2a3548",
+      "api_updated_at": "2022-08-08T14:50:00",
+      "code": "KDS 54 65 00",
+      "derived_sha256": {
+        "catalogue": "e3e2a6bde379c4f0db2e6e66920ae4d7e4c1f17ab3ee7e11a43f0f8e72fd0648",
+        "keywords": "571b4004c6e05438a624ab826e62559a14b93d107e67f3c87c21be5d21dbbc21",
+        "references": "7ea0d5bbffe3354538b486be74982a38e64489000c5c5d2222ae57a1b268f6e8"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4990",
+      "latest_markdown_sha256": "0dafef1815b1d8c5702627490d51b52c0d80c62a0e0b30637d55d4ab46b363c6",
+      "markdown_sha256": "97b31d24be3f993f8989179df49df97ac409ca62ee8318736b56ba5b14880acb",
+      "media": [
+        "09505ccdc8f0873ba47c0d62836ea370b0a2810d772f87f2c21643972fd34b51.png",
+        "0e5f97432957af7410ddf44b6e7894fc732acc02f50e54484d12756fc7c6eed3.png",
+        "4d0494e2f500774a98b1a9a1f19db600b34a0542392ef4aa8dbe9332b8c29d92.png",
+        "5ad9dbfd5cdea9645be0561f3d857eebd604ccea792ab7745b7d66bf46b89fea.png",
+        "a8132326461f24a055effad03dfe44a8ff2b3dc1d35d64bb22a9aed6f6ac7862.png",
+        "bc6bf57ffdce89e3053a6da9552c63629e37cc497bb01aec5148b0f762ab403f.png"
+      ],
+      "media_occurrences": 6,
+      "name": "하드필댐",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 146,
+      "source_id": 4990,
+      "source_sha256": "add56166f45c88dfcbb98c2a740c99baaa9e47c010c2b43ed0e546b237bce34c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2065%2000:2022-08-01",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

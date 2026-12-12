@@ -1,0 +1,31 @@
+{
+  "code": "KDS 54 10 05",
+  "latest_key": "2022-08-01-4980",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "030cd97d5b26e67ca3614cecb87b5a6d1951068da3ec7b61f16ca0f97d97da04",
+      "api_updated_at": "2022-08-08T14:35:00",
+      "code": "KDS 54 10 05",
+      "derived_sha256": {
+        "catalogue": "6d7205df25a912e2b776ecfbe65eba4c93c5da70b979bbd9563be69bea24ffe9",
+        "keywords": "feb1208a9a4c013b25a9797a333ee7fcaf58f377aecc2ce65d89fe5eac47c4b0",
+        "references": "078642418e4da62c88606432edda33181538d8d4cba8035826ffc981537aac53"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4980",
+      "latest_markdown_sha256": "1eda7b1e7a2f1adab5a57ae31c90dd37cfaa23f1c0dfe60058d60281eb2b89bc",
+      "markdown_sha256": "1eda7b1e7a2f1adab5a57ae31c90dd37cfaa23f1c0dfe60058d60281eb2b89bc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 설계 일반사항",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 15,
+      "source_id": 4980,
+      "source_sha256": "64088815c8c458ba1cec3b59383d045a7b156e6957fbecd91e924d3965c60afd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2010%2005:2022-08-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

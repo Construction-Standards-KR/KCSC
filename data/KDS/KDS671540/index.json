@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 40",
+  "latest_key": "2018-04-24-1034",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a966b51b2d906e6a291a0be830788c27dc9150f3d07676a873e0349823918209",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 40",
+      "derived_sha256": {
+        "catalogue": "30eac07348a59f382ac4ed0b2b3d23bd664a660ae73efe47ec6e12d51dc447d0",
+        "keywords": "d24b916c47712c373b8142b37e78f222c0db191779f030d59434a5b011ac96e8",
+        "references": "cdab91af24789e2f2ebe38d083dce6b74e0cdea6adf1068f1b5f3856e936d072"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1034",
+      "latest_markdown_sha256": "c1369ad55098d3240e96f76e390846d19245c4a9ae0ee2908268e732db2c6dd0",
+      "markdown_sha256": "c1369ad55098d3240e96f76e390846d19245c4a9ae0ee2908268e732db2c6dd0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 배사구 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 39,
+      "source_id": 1034,
+      "source_sha256": "f4075cdd8a7c0a90d9d06ccfb48ad469d1e75b32e6b6cf7190594cd4864661d9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2040:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

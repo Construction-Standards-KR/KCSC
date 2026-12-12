@@ -1,0 +1,33 @@
+{
+  "code": "KDS 54 17 00",
+  "latest_key": "2022-08-01-4983",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "958754e9aea940cbc77b71716c869181bf4df64866a7f33d931a10bf5c1a8b90",
+      "api_updated_at": "2022-08-08T14:39:00",
+      "code": "KDS 54 17 00",
+      "derived_sha256": {
+        "catalogue": "eddadec162abed4d1d5c65c766aa7c0e14ce3eebae76c6d78ee952cf47c84bd2",
+        "keywords": "10cb2098a95d55df774165088d86e55ba75c01bad5a83ec86be705c849f40401",
+        "references": "b357ae6cd300e211fa7bb39a9f40d97153f0bdd895fdba6ffca92efd72532345"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4983",
+      "latest_markdown_sha256": "9a4d7555c0bcfd1cf3177ddf3cfc06002d4e1e875708c32a2e0e1cd52feb68b1",
+      "markdown_sha256": "8531fb87acedd65750fe982eec0f7d9d9e2846901cf0b8073c250a035a310c92",
+      "media": [
+        "83c3fc289daf7f5993e0ddfb20b803e356e6d883cb317609519ca79cc66cbdc5.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "댐 내진설계",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 190,
+      "source_id": 4983,
+      "source_sha256": "8e2816ad7ea82e74a5865820bf6e490c25d07a89106bb02d74552232fb321895",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2017%2000:2022-08-01",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 10 35",
+  "latest_key": "2023-12-28-5274",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "381a13144000061f036029f208243eb00c6cf914ea1045646c7bd52085b83384",
+      "api_updated_at": "2024-01-15T13:48:00",
+      "code": "KDS 67 10 35",
+      "derived_sha256": {
+        "catalogue": "791287c7fb14e3fb4022a9aaf08374bc59927fe9ecf287ba426a30124ad471f2",
+        "keywords": "3d00097b8714dc84ac370a49edbe5e94b47d5f65b3c3434b389efc7c6b01cc16",
+        "references": "d5b2c7cc637009e4889b27f783f4f19707f9874384c0390afce4a0a149d1c7f7"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5274",
+      "latest_markdown_sha256": "b2b7bed28133e221cfb127f0f521e8628fa83c617e4d8f6aff32298741eaf2df",
+      "markdown_sha256": "b2b7bed28133e221cfb127f0f521e8628fa83c617e4d8f6aff32298741eaf2df",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 콘크리트  아치댐 설계",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 27,
+      "source_id": 5274,
+      "source_sha256": "3b3709db12fd743cf4c0ff4a97a1fb1ead1cef08130b1fb0d30b60877b54f30d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2010%2035:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

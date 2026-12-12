@@ -1,0 +1,31 @@
+{
+  "code": "KDS 54 20 10",
+  "latest_key": "2022-08-01-4984",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "69e79a0c8e03b297a26effac2d3bc02071568fe72ba0b795f403d3eab5a86dd0",
+      "api_updated_at": "2022-08-08T14:45:00",
+      "code": "KDS 54 20 10",
+      "derived_sha256": {
+        "catalogue": "d929c4a0ed5ff363349a968bd75dd98f535b103d8f9e5599f23d40ee9e3cbb80",
+        "keywords": "15bf5bc7e0481ba8aa7b4a8967eaba8ce036558dbf69a79ea205e70e5d3c2a6f",
+        "references": "2c8bf0b247dcb782a01659f0f23654038b6379bc04c4b95a5ce3230a8097d564"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4984",
+      "latest_markdown_sha256": "3248bdbde8bc559298f24f2684e7ecd442de53333eae5bcafa26de5b705d0740",
+      "markdown_sha256": "3248bdbde8bc559298f24f2684e7ecd442de53333eae5bcafa26de5b705d0740",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐 유수전환",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 97,
+      "source_id": 4984,
+      "source_sha256": "6793431290cc4a823a4f2eb0d4b822f8b37cb5ad162b6f57cf42b97251df36da",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2020%2010:2022-08-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

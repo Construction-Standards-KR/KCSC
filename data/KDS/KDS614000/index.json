@@ -1,0 +1,45 @@
+{
+  "code": "KDS 61 40 00",
+  "latest_key": "2025-10-01-6004",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "92c8923bf832349b8e092a2b99c746b8eddebe7f65a0d97b73761c72a1a4dc33",
+      "api_updated_at": "2026-08-03T14:41:18.037865",
+      "code": "KDS 61 40 00",
+      "derived_sha256": {
+        "catalogue": "911f0e744d10e134540540019e8595659bbacb15e1a2604c99c58cf066752633",
+        "keywords": "a5da73475922ade32f8115efb5f7935e4369777a215a0f94e2fb87bdaf95f995",
+        "references": "108e4e2ec4e0d4d54a001a9c73f6b5cb282d5ea0cb879835947978869d066e0b"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6004",
+      "latest_markdown_sha256": "dacb41bd8043c503773aede1204079f91110f5ca5669add225287fa40bf62abc",
+      "markdown_sha256": "12bdc0db055313a151f3f6918e6c388e09c597ed9ee4c876623488cb133c7c77",
+      "media": [
+        "0f9f80d153424f5e37fea3116016ffcad0135bb7104460d663e3903e8bb74962.gif",
+        "22c321afd51ec86297f949d73f9cba1494abb4044744295b718dd549f7c419ea.gif",
+        "30a8e46c2407f0cebfb9f7af2cc527a2f081dcf066019d7cf7d08fee71642444.gif",
+        "33ec3462badcbc8eb5ebffafd507f426921b0a6dfc1f69edea3428d475d95518.gif",
+        "401624a50b03b8653cac8e3c34250ef827d472c8e656c563162a11c5284f536e.gif",
+        "58b827f9eb0ff0e5fbf3ff5c1cd322a73e096f776d2a4ccb7e2c2ee96e52f834.png",
+        "6a97f473102183a0cb44e17055e592fd906c805c3db1670d006b647cebe56e28.gif",
+        "6b4b0ce1d92de06f56fbc247a4d4eb748f91197318e3aee9c30031a189fd741f.png",
+        "7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif",
+        "b6ae60074de9950abd40edf223ab29483504a4658d37820c64dd73163609db87.png",
+        "e2d25a8a0a1705a351d02632a46934730412241e7fef3264dd4b1c2291542973.png",
+        "f3ec6ac3ab01cc063185231d15573058619ceb2f1f6f49f25c7f132567e1922d.gif",
+        "f638b9d71fd123d1bcce960db69b9014fa2ec678f5cd9554c6472029657bf659.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "관로시설 설계기준",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 403,
+      "source_id": 6004,
+      "source_sha256": "03cff6406643f9f00a6fb9e48a59f668abfd803cdc37783eb5fdb7832a559f6f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2040%2000:2025-10-01",
+      "table_count": 11
+    }
+  ],
+  "schema": 1
+}

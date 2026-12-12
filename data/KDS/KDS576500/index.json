@@ -1,0 +1,35 @@
+{
+  "code": "KDS 57 65 00",
+  "latest_key": "2017-11-17-1009",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5403f143d6cb94f9590855a3c11956d3a67648f586fbc2525576e6151d364fea",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 65 00",
+      "derived_sha256": {
+        "catalogue": "a67835b3f4e089721df47db509a6a8e12dca09909e9698ee10ba8dc05db98c80",
+        "keywords": "8536a56e685e86d9771b23a26406fde9f8d0e276651f9251cda86e522e2f912b",
+        "references": "274afa240d5660df99d9490cff588a6bdfdb8a01578170f7811c3c15c0b3cb88"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1009",
+      "latest_markdown_sha256": "69b3635890a145791275edc28ea8fd779e58656df2052747e41ee31490afbe38",
+      "markdown_sha256": "20f56f18241760496de865edff03adcfa7c4e6bd5f6023a1a4b5a385cd2fae7f",
+      "media": [
+        "505c46eeafdcd14bc71adc0da270e4315dc16b204948fe612593c6bc306b29a4.gif",
+        "90c1cad4a61f1ed03ed5d287af9414c342a8a104cb13a7ef4861d3577df38580.png",
+        "ced6cc601c1bed424a0f18915f350aad114eae246704edc3d2f6c91ed2b49282.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "배수시설 설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 167,
+      "source_id": 1009,
+      "source_sha256": "0e202bdc0d53fd5a7e8d19aa85e6845cbf57231cd2d1a498eff6793f9315b67a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2065%2000:2017-11-17",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

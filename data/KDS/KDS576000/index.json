@@ -1,0 +1,31 @@
+{
+  "code": "KDS 57 60 00",
+  "latest_key": "2017-11-17-1008",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "17dcdc005095c1d2005335d84cd57ca5b4e51593a6caa72babc70e118609b5dc",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 60 00",
+      "derived_sha256": {
+        "catalogue": "91163de702298809de187c76a739ebb44eac01f0edc871080e1a781592bfeef0",
+        "keywords": "7bc8b88fbd5fca8a64595c651e7835f22a14de72dfe039ddf1def1a53d45f832",
+        "references": "db41b65fc91888ee60f4aa5ad97d2377185e3b3a10a9b527f9176b816b46141a"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1008",
+      "latest_markdown_sha256": "c74d2f4bb1008420664f21c1ca4f919e7f6d15f4ea3654ea7af646cea34d5140",
+      "markdown_sha256": "c74d2f4bb1008420664f21c1ca4f919e7f6d15f4ea3654ea7af646cea34d5140",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "송수시설 설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 30,
+      "source_id": 1008,
+      "source_sha256": "1023b4cfa730618bac0916a186fb3cc3915ae8309362c7fe87028aba3c3205ae",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2060%2000:2017-11-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

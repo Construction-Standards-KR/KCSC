@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 30",
+  "latest_key": "2018-04-24-1036",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "173d534112497c6524fa3caea3f632dfc8c2a43978db0e26531a6a5c9fa6e020",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 30",
+      "derived_sha256": {
+        "catalogue": "31e441c0e9fc25a5e2db19fa010899b2d9a9f374ff657e7279f65f91196a7744",
+        "keywords": "8fd4b9c5be5697a1e8fb9998a79876ece194011e6cd658908f5d5695755aeb34",
+        "references": "fc401c384305fb45a0c38f8fec3c18d505f0019e2ac9a8c6290f9a80d8f559cf"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1036",
+      "latest_markdown_sha256": "70240cf141fb4fa36afc9cecf428dffb3e3853be299fdd7370f30ec464b33437",
+      "markdown_sha256": "70240cf141fb4fa36afc9cecf428dffb3e3853be299fdd7370f30ec464b33437",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 고정보 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 33,
+      "source_id": 1036,
+      "source_sha256": "6f4641124949810191036a457b31e2bbc43ace4157d95e0dc8fd2a4707586d74",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2030:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

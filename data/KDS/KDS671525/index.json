@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 25",
+  "latest_key": "2018-04-24-1037",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "106483f304f8365a5edcdb5ad3f6eb2eaf750f7d49704a6ea513bcf38f58de1a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 25",
+      "derived_sha256": {
+        "catalogue": "02f9fbd8a83845eb60c14d02b4e0bb67a45240d01b56c66944fd57bcb98ce8ce",
+        "keywords": "9d1b239169a263f1ba581582afa1242aba8317c964d1096b00a6b05d8aa9dca2",
+        "references": "51c2fb5e5430c433f9919816fa598a5257cb8244d172fa199d229f3a27991c75"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1037",
+      "latest_markdown_sha256": "77fa05daaaa5a640effe0b4c27920d8ccb5740815b4cd1d230e390f111daf3fd",
+      "markdown_sha256": "77fa05daaaa5a640effe0b4c27920d8ccb5740815b4cd1d230e390f111daf3fd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 취수구 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 54,
+      "source_id": 1037,
+      "source_sha256": "951db631678f6cf691b9e8c7a6ebef1edd542b46fc1bebe1b1c1af39d7b49a1e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2025:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

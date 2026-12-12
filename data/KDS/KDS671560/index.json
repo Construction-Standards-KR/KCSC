@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 60",
+  "latest_key": "2018-04-24-1030",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cf99d36250bd831079669415a26af1ae30e11b6fc8a9c315918b79681035a7b1",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 60",
+      "derived_sha256": {
+        "catalogue": "9d2f5529a2a14c55d1aa79cddc9251a2fec84a5d9104503f4d38cbf432b13e84",
+        "keywords": "35ca184fcae059fd5bad64209be461f8c086a1dddf2f45e3e28c9ff685d2f382",
+        "references": "3942b3c6644cb1bca5c504b08bb1c5d7d2f680192d1ceeb38f752130b386fb9f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1030",
+      "latest_markdown_sha256": "91746bc3a001bacf8feef6ff2fdcd091889524eff4c46b01a7914e0f97b544d2",
+      "markdown_sha256": "91746bc3a001bacf8feef6ff2fdcd091889524eff4c46b01a7914e0f97b544d2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 계류취수공 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 29,
+      "source_id": 1030,
+      "source_sha256": "7432203c092f63700a16bf08596ad70fbe06a673fbf23a245efaeea8a65a3c74",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2060:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

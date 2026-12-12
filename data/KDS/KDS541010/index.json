@@ -1,0 +1,48 @@
+{
+  "code": "KDS 54 10 10",
+  "latest_key": "2022-08-01-4981",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "461aa668bafe387742e85f20bd2e9b4cfb643a3891723058500f84cda8c16e9e",
+      "api_updated_at": "2022-08-08T14:36:00",
+      "code": "KDS 54 10 10",
+      "derived_sha256": {
+        "catalogue": "69268bb5e77848fda38b5e2e9e4575b1eb3c3168226a1b6b8f32b6abad45bc6b",
+        "keywords": "f6ffdf05fae87731b75b11d69835abd39ad6bbf84969302d723f9754ec5c4157",
+        "references": "d79666e9444280f0b7b408d271d29df3b5bf06540a9c070c54825bd689d79bb1"
+      },
+      "effective_date": "2022-08-01",
+      "key": "2022-08-01-4981",
+      "latest_markdown_sha256": "23d3a6fd2694580b2719a99960aa95f9ec226f1070640cbcfa2114b0dc886c90",
+      "markdown_sha256": "025de78a291e82a9bd99c136a6630543eac7db06aaa80e226989988fc1546779",
+      "media": [
+        "0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif",
+        "1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif",
+        "2ed97d6602bb7e4022a654f24116328cffc1f18f7bb5f262fa77dc2831a4164c.gif",
+        "690c07994378a94bb151f0ede73a23bf3f96e18d15a84887e3dd55041249e6d6.gif",
+        "8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif",
+        "a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif",
+        "a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif",
+        "a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif",
+        "b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif",
+        "b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif",
+        "c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif",
+        "c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif",
+        "cf110cc7c89af854593c99b29caeae8d299f7a90f844bd6f96cb0378604bb39d.gif",
+        "d8f3eaf00127db3d5458e421cc1be3318257cf6a43c88468e583a279e2407312.gif",
+        "dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif",
+        "df3fa9045d762ea2308bdc00d5b6bb934377e3cee3e4cb9670450acffbb3f80d.gif"
+      ],
+      "media_occurrences": 22,
+      "name": "댐 설계 조사",
+      "revision_date": "2022-08-01",
+      "ruleunit_count": 289,
+      "source_id": 4981,
+      "source_sha256": "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406aa1d418816",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2054%2010%2010:2022-08-01",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

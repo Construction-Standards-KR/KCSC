@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 10 40",
+  "latest_key": "2023-12-28-5275",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0cf436f8d79b11f9337d93b4651aa0ea676f84057dcf3d199904c5cb1b3e7cdc",
+      "api_updated_at": "2024-01-15T13:49:00",
+      "code": "KDS 67 10 40",
+      "derived_sha256": {
+        "catalogue": "a9e548f09ebebfcadd88e27fd8b1e384428f9267a97bedc9a4d76e307f67eb99",
+        "keywords": "55b560654713b3c6ec02e02f8f7f67c66c098fbfdecb042ca14b384c8fe2b5f9",
+        "references": "3802b2240417844985f37cc24b13ba99ddc11c1ceae929afc1da35ec08f5208d"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5275",
+      "latest_markdown_sha256": "cbe403bea5a56117d6cacd9f4561ea287fbf02b5e9d844b55ba924ec13b37036",
+      "markdown_sha256": "cbe403bea5a56117d6cacd9f4561ea287fbf02b5e9d844b55ba924ec13b37036",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 댐 가배수공 설계",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 213,
+      "source_id": 5275,
+      "source_sha256": "4f1a7f52760210fd1cc4c7d91226524b7972b9ea8018986ac4cbeee3974170a8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2010%2040:2023-12-28",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

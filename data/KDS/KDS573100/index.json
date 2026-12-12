@@ -1,0 +1,36 @@
+{
+  "code": "KDS 57 31 00",
+  "latest_key": "2017-11-17-1003",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "47a5eecbf76ca6fdf5dfa0d5db3287bfd228f2129adc966fae7d4ff4249f7960",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 31 00",
+      "derived_sha256": {
+        "catalogue": "3854cfb5134466c18ce388b28b2e80e13b52a5ecaf3297aa803a756a1f4745ca",
+        "keywords": "848ba6e08e1baae15f858bbf8c6d514960823fc8fe68911c1499d57009e71d5b",
+        "references": "b48f5c28b03a0901e085f0471ee5bcdcf2b3fbcabdef06b845a0454031c7b12c"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1003",
+      "latest_markdown_sha256": "9e1794c839855d79c461835d582788a53f4a05975ee6a97860608f7dd65e67ce",
+      "markdown_sha256": "989432234173d3cea90d566f2a3fdc2af87f3772fc56797bb901fb45717ac1a9",
+      "media": [
+        "2d3d21c0ae978e3762e8592d7a4adf0236bcccfb695ad927277d6f1e35dcafa5.gif",
+        "30004ded6065df2cf839d47e1c94b5617495de67314f9f2377bf11bd9cb38208.gif",
+        "d1d3d32e0dd5348a9f1538357be3b673a044986eec52f34854012ce82fce118b.gif",
+        "fa4f9b6099a69f9c2af5ccd6d6f696f21b6222d0f47e7254bb4114790924c7e4.png"
+      ],
+      "media_occurrences": 4,
+      "name": "기계전기계측 제어설비 설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 339,
+      "source_id": 1003,
+      "source_sha256": "fce2395eaa8171a1b4f63faf8faa3c2e9438eff133cfa00489e6a995da395e05",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2031%2000:2017-11-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

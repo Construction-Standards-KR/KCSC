@@ -1,0 +1,51 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS671550",
+    "key": "2018-04-24-1032",
+    "revision_date": "2018-04-24",
+    "source_id": 1032
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "그림 1.8-3",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS671550_040303_03_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "1.8-3",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "그림 1.8-4",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KDS671550_040303_03_05",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "1.8-4",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "code": "KDS 57 70 00",
+  "latest_key": "2017-11-17-1010",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9e08f23e2a600be932fd7d6ff6c6bf6e0f1b92a67b64064cb1ce0464cd334a38",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 70 00",
+      "derived_sha256": {
+        "catalogue": "f140530f704182a6689e52323ec61494bb033cfcd8a01268250597dee527299b",
+        "keywords": "540074aa84a3fa0d8cfc8412260fd9325ed29e6bf1005a403024317b2d16812e",
+        "references": "7f4a3d8101f9d8aa243c811a7f20009726d31cd353e924d76dbc0876197b79e0"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1010",
+      "latest_markdown_sha256": "bd53d5c4fcbc39e80ee3b649838847444a56447bfe16990c8ae18770b4f0e5dc",
+      "markdown_sha256": "bd53d5c4fcbc39e80ee3b649838847444a56447bfe16990c8ae18770b4f0e5dc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "급수시설  설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 90,
+      "source_id": 1010,
+      "source_sha256": "bcba97fc05a973685345d78fa735ce53a299970fbf643a424042d7dad3d6bdd0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2070%2000:2017-11-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,36 @@
+{
+  "code": "KDS 57 50 00",
+  "latest_key": "2017-11-17-1006",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "86ea91de746e6fad26b5383c976861c647a652e53eb40608a61f01756a098f15",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 57 50 00",
+      "derived_sha256": {
+        "catalogue": "806ea1fea1adf75ee79d6f9c314f539ffbc8ae0e852c10f914244bc3ecc37a62",
+        "keywords": "c51f78e1b27f2a5a0af9bbf1b3ab054e3fd024135ba5fa143b3499eff9976206",
+        "references": "dbf30c1724cc31cd244977a21caefc1f727ac0ce42386922b98af988d989b731"
+      },
+      "effective_date": "2017-11-17",
+      "key": "2017-11-17-1006",
+      "latest_markdown_sha256": "7b9b364d2bbd5d0c2cf861819dea32c597fcd6f2a28423ecfbb6714249bfa8af",
+      "markdown_sha256": "abef69c48b08558b3248809f4d5a9e35fe150c5dd37428642ab18c3600ccff23",
+      "media": [
+        "0f301af00fc76e74391d74dc963f3795c683595ff7f13a9908c2ee7447d65cfe.gif",
+        "2fd326d37a4641dcdbe00cc5708fb8937dd9b5f0c36977251d1d1d93c05b572b.gif",
+        "4b8f52dbc13cd8d61338f67f8195ec28bb9316df58413859d18b3667ef0b3eb7.gif",
+        "8ef319fcdeea102dafc0a848b22b1754d95514cfd895fb82e00f71e691709c03.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "도수시설 설계기준",
+      "revision_date": "2017-11-17",
+      "ruleunit_count": 152,
+      "source_id": 1006,
+      "source_sha256": "ba61012c181da2bba83ea051ad1e01666fac4fece681d7a069819305fa46b053",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2057%2050%2000:2017-11-17",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

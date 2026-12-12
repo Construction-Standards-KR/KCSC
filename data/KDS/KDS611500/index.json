@@ -1,0 +1,56 @@
+{
+  "code": "KDS 61 15 00",
+  "latest_key": "2025-10-01-6002",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "79f02abfa924f1f0788dba6a64ac5eb1af725dc7b45dd053168c92a057bd24ad",
+      "api_updated_at": "2026-08-03T14:28:53.875919",
+      "code": "KDS 61 15 00",
+      "derived_sha256": {
+        "catalogue": "5c2444cd018e4ceb2de2cd7486ceff55b3bb062b36ce7d955b208abeecf7caac",
+        "keywords": "69d29a3c66b822248f2f1e89654eb18664f630c947a52bf8f7b423b631cea53e",
+        "references": "1d8ef9f29b17f29d37f0eac1c77dc50ed70479866583d2844966e0fb655dc8ce"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6002",
+      "latest_markdown_sha256": "18ea09ccd822eac077c283947524955d8f86c5c8cee88d4f0d7707f6ae9838f4",
+      "markdown_sha256": "4a7e0b5dede2b1aa3fc1da62181d62168f907d42a67a87dcd5e6db093f947182",
+      "media": [
+        "000cc6a928f56c6559dd0d4cf8a0a2f0ea2b5ba8be8752d084fe6e50ca3da79f.png",
+        "0e424b11678f9b656d22b24a44d88572b78fc78eaafe09076046854836c9dbf6.gif",
+        "1e47e7a155fda162188ef62772b87ac879cf6e2a695fdb302f10eb9e28a9768d.gif",
+        "34e7d3298bc04bd8ea3ca2596021aa4679bf07600d082e7ad751c3588abfb3e7.gif",
+        "3aa5928417f95e5b4b125086103482b6f35ad6e5af7c4b662e1022bec21ec6d1.gif",
+        "447d6d478f03385e28ca527c1b386697d00c3ef4474e3e8c43698dee56ef3a68.png",
+        "490f586f9d351d07f2e598937909e9eac9cb159c542ac3c17fbb3d2ac46bdc85.gif",
+        "4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif",
+        "4df6fd7ca3a4872fa1d39d6c4a096f50a3f84409fb83df47cae23157982ff39a.png",
+        "6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif",
+        "6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif",
+        "688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif",
+        "8a9abdce2a848958c32acfc1287a47b8df9f8d0d2b0cbb100e4427c890f92806.gif",
+        "8ceba7cad9181b47733d7dd56a9fd678ec62f0c626b0d98e489b5e16eb2dd56d.gif",
+        "8e471f432302e0b0e1d334980ca19aa1621a899c8e268ae37cd99553e83337d9.gif",
+        "92ff89206c065fb9ecd719b4628c0459061be0a684adc4992443ce696e47e21e.gif",
+        "a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif",
+        "a6afd36b0fe356ff1768a2974ec1bb07d33291f442952d440dc7dc112b567333.gif",
+        "ab9b2fd1a805d39a25987d4152cdc870af02f735fef5935e5a9416a482b9051f.gif",
+        "b2412b0a776dd0e2c682db3b226c13ec5c50175ab59319a3e5e44414c9484798.gif",
+        "c5905e29e50d3e43be1abbdc367bd6e14c44b753da67b4a83f08c96c28d241b6.png",
+        "c8327cb8c0642aa345f212e041f704c67fffea847135cb05e30e9d9b95eb7bf8.gif",
+        "ce26096aa8b43c48afcd6772a88a529b6e540b51cc794a65a4a1e1e0e3997106.gif",
+        "dc6507b1045a3fc6b3f94ded1d718640892da5cb3ffe8d62d7e7715d1cab8ff9.gif"
+      ],
+      "media_occurrences": 46,
+      "name": "하수도 내진설계",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 69,
+      "source_id": 6002,
+      "source_sha256": "0dee8eeeebb921c212b91c7d218308f0958723d9993dfbd7675692afbbba50ea",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2015%2000:2025-10-01",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

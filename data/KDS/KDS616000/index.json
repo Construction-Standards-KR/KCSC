@@ -1,0 +1,31 @@
+{
+  "code": "KDS 61 60 00",
+  "latest_key": "2025-10-01-6008",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "24054531952166efc4ab0c69375114f57b0606c7b2c6c920473a428524468e06",
+      "api_updated_at": "2026-08-03T14:50:45.268504",
+      "code": "KDS 61 60 00",
+      "derived_sha256": {
+        "catalogue": "820299a96dd47670ad5b7475dc25da5b1f6c8fbad0d4181aa57f40dc1eeb2758",
+        "keywords": "ee46842fdab2869101669a2af5e73bca2741f5a16ecb06ed2d6f9d0ada4e99ac",
+        "references": "977214fd442ad04318888b70742b939061da70533a233e599312087f834dfbe6"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6008",
+      "latest_markdown_sha256": "9783eeea71d363d7be063e6e495dd71c7bd8e59575067c85a9bff4432922dcc9",
+      "markdown_sha256": "9783eeea71d363d7be063e6e495dd71c7bd8e59575067c85a9bff4432922dcc9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "분뇨처리시설 설계기준",
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 49,
+      "source_id": 6008,
+      "source_sha256": "f764f061998d239419683849f3daaf52c7a935e0a12c707ae577510ad6d6d1b3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2060%2000:2025-10-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

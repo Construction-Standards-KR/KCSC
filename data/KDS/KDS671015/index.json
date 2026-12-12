@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 10 15",
+  "latest_key": "2023-12-28-5270",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "86f44d7083b1fadb9af36627215d1e36b3e7d327ee1bb138d1e754ab90802574",
+      "api_updated_at": "2024-01-15T13:45:00",
+      "code": "KDS 67 10 15",
+      "derived_sha256": {
+        "catalogue": "fef3c7a6936b5d6b8be1c8fcf5f0a6a5da02abbce30d91d28daea1d6af1d90f4",
+        "keywords": "e2407ef963809100a1d29664272608058538cbcfd37d7fb2fb11db1120a453b2",
+        "references": "145f3ea308d1af46c672b456eddb05456c59c38b510b6ceda53637945b721565"
+      },
+      "effective_date": "2023-12-28",
+      "key": "2023-12-28-5270",
+      "latest_markdown_sha256": "5fea7492c3a8e8d55d4f43acc9ed739af5f45aae49d1d241c05f6036ae3675c9",
+      "markdown_sha256": "5fea7492c3a8e8d55d4f43acc9ed739af5f45aae49d1d241c05f6036ae3675c9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업용 댐 조사",
+      "revision_date": "2023-12-28",
+      "ruleunit_count": 144,
+      "source_id": 5270,
+      "source_sha256": "7466b33b564d4fd8da9030723b0a736b006faa9bd6de0d7394844e20489c99f1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2010%2015:2023-12-28",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

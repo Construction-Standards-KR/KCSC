@@ -1,0 +1,31 @@
+{
+  "code": "KDS 67 15 35",
+  "latest_key": "2018-04-24-1035",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d4f3ca73c4feb0ae7cea0e26a1395b7617e37984bd6556c1ced4157fd175ddc1",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 35",
+      "derived_sha256": {
+        "catalogue": "ede39d67146c658d0d3ea321ae52b3e5c56de18d03584782df2a3889d66adc6e",
+        "keywords": "b4c67e12c531e43cc5a0c9495c7f0ab14950191633c4340d0a44e0142957823f",
+        "references": "0e10de7cd2936c537e9ecc0c12a2ba08535dcb631388786f7f379c61f88af0ac"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1035",
+      "latest_markdown_sha256": "b51efbe5f5092be0efbda11d5a25d0f4e46144923d78560b9169e76262f51d7c",
+      "markdown_sha256": "b51efbe5f5092be0efbda11d5a25d0f4e46144923d78560b9169e76262f51d7c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 가동보 설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 37,
+      "source_id": 1035,
+      "source_sha256": "c74c3b44a524b430ff8cfa800776c966b2cd5e68128feebdac5f74cd16e72a30",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2035:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
