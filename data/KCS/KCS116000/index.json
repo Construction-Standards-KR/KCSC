@@ -9,11 +9,12 @@
       "code": "KCS 11 60 00",
       "derived_sha256": {
         "catalogue": "f5d0d6c9b2f89c483d9823ff011a41551ffd28d79e477eca9c43be2d53a903c1",
-        "keywords": "3145841ef5d48e74f9f18a551514c00bcf170c7c51ff795c06902b30ab9638b5",
+        "keywords": "8092de41bac5ea96536570573d6eac2a3c4163b2a5d8e4cbb11273b04ba8808f",
         "references": "dd6b69caf725c48b08f9cfeb23c459b77c23bf2c4c8673cda53b80c00514453c"
       },
       "effective_date": "2025-12-24",
       "key": "2025-12-24-5793",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
       "latest_markdown_sha256": "df490f2189da802d0f4987cbd98a518adf32f899313660a7b17b60d09618d049",
       "markdown_sha256": "df490f2189da802d0f4987cbd98a518adf32f899313660a7b17b60d09618d049",
       "media": [],
