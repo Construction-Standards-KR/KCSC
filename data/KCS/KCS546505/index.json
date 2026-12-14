@@ -1,0 +1,42 @@
+{
+  "code": "KCS 54 65 05",
+  "latest_key": "2019-01-11-3187",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "34ad2595d09f2c8146a05108b47fa5db74f320181d33affbe88f9f91db7d1d52",
+      "api_updated_at": "2019-01-30T09:36:00",
+      "code": "KCS 54 65 05",
+      "derived_sha256": {
+        "catalogue": "85917253e43460193dc848f536b7da13e245c81bb69c0f75016dcc5800580307",
+        "keywords": "3bc7837f59bd00c7f68ab2df5dea4bb642c8aaf2445c915ffa7988ad05db4f05",
+        "references": "b9d52207f6674c437fed4717b2ab46b0390fdbcb102bc27b5c20dbad3256f9fa"
+      },
+      "effective_date": "2019-01-11",
+      "key": "2019-01-11-3187",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e60a5cd3f06ae4c66e1b334bda752c7e801dab9febbf67f05c686045b127282c",
+      "markdown_sha256": "0ac8f97dd2aa8eea3d09ffdf37757ce812fb12984ebc87275d8cecaf82137f7a",
+      "media": [
+        "3f8a12611cf0a150483af72dee589fcd1a8ef510bcf8bc176835e5433b4f9cb0.png",
+        "60e69d9baa0d35b6d7a73ce9a85cc4b74f673de158c78bec866fc51e6e043833.png",
+        "bbf29547944313df24b0fe567b72c04a91743c0e197307c7b036a0a1f2f73a8a.png",
+        "f5746380fc6b66b0460b5cdc26412c1a2d2bbf58098bc829f01646721c3ef855.png",
+        "f97f71fa0b965c1774b60588949477bb29ed92eb96064c3abd78dc496d86c473.png"
+      ],
+      "media_occurrences": 5,
+      "name": "하드필댐 축조공",
+      "normalization": {
+        "API label and title": 1,
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2019-01-11",
+      "ruleunit_count": 214,
+      "source_id": 3187,
+      "source_sha256": "3d756b66d61cc555421ced0089d7ea644bfc979a4394f095f4205ff4de477d93",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2065%2005:2019-01-11",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

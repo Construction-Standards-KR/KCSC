@@ -1,0 +1,35 @@
+{
+  "code": "KCS 47 20 10",
+  "latest_key": "2019-04-08-3286",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5375f668025ea4641e880bf8a8d602a64c538410d24e225dc23255dbfd0210da",
+      "api_updated_at": "2019-06-25T09:44:00",
+      "code": "KCS 47 20 10",
+      "derived_sha256": {
+        "catalogue": "fdc99946442e605327c22ee812f93f62346bbecaac13ce6e19cab28479cbb085",
+        "keywords": "7661ab36f3c4567423af1b5a5d0f472e57747a68b07f6092cd29b55f425ca09e",
+        "references": "710bec689c373925d29882f92b5a9ad3fc5f015c942ac860a948dad8e7633c3d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3286",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "79d418189c78b91dfb183658beb38a1512980b060ed353f0b3d9349b50ddd4da",
+      "markdown_sha256": "79d418189c78b91dfb183658beb38a1512980b060ed353f0b3d9349b50ddd4da",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도공사 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 1055,
+      "source_id": 3286,
+      "source_sha256": "7ef46aa6f426d2e80a809da8f66610990bfb92892657bbae0511b44464753e66",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2020%2010:2019-04-08",
+      "table_count": 39
+    }
+  ],
+  "schema": 1
+}

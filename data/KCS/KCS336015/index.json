@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 60 15",
+  "latest_key": "2026-02-23-5888",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7a42d5d3e6d59fd2438fc6f26d6822090a3e8d1f63d5223099bb59b87e848069",
+      "api_updated_at": "2026-02-24T10:52:23.405378",
+      "code": "KCS 33 60 15",
+      "derived_sha256": {
+        "catalogue": "36552198ceb1e2a3c7e54870d34903ccafe8957555efc365172a63ba76210e13",
+        "keywords": "f2df5eaa911dd0acbe95d29f0edc31a41a9e4041d195acbdc338aae06af19566",
+        "references": "8906fe21e385f1c0f0fa215bda45d78ebb7e93ba380b0471c955a4ea1c9662c6"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5888",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3bf85583e9e61610f41d625f97f3fa2b4a177fee7725067b4c3c1aad0c8882ca",
+      "markdown_sha256": "3bf85583e9e61610f41d625f97f3fa2b4a177fee7725067b4c3c1aad0c8882ca",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "주처리설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 64,
+      "source_id": 5888,
+      "source_sha256": "a572f2164aecd1a06dfd1d1f82d2471c64c45f7df6ae2201f99ae407eec1b182",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2060%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

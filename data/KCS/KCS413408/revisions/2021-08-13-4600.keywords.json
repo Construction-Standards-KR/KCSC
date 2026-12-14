@@ -1,0 +1,641 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS413408",
+    "key": "2021-08-13-4600",
+    "revision_date": "2021-08-13",
+    "source_id": 4600
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0101_01",
+      "keywords": [
+        "적용범위",
+        "거푸집",
+        "블록",
+        "철근콘크리트",
+        "부재",
+        "블록공사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0101_02",
+      "keywords": [
+        "적용범위",
+        "거푸집",
+        "블록공사",
+        "철근",
+        "모르타르",
+        "콘크리트"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0102",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_010201",
+      "keywords": [
+        "법규"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_010202",
+      "keywords": [
+        "콘크리트공사",
+        "블록공사",
+        "단순조적",
+        "보강"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0103",
+      "keywords": [
+        "용어",
+        "정의"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0105",
+      "keywords": [
+        "품질보증"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0106",
+      "keywords": [
+        "환경유의사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0201",
+      "keywords": [
+        "거푸집",
+        "블록"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0201_01",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "형상",
+        "치수",
+        "도면",
+        "공사시방서",
+        "최소",
+        "살두께"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0201_02",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "형상",
+        "치수",
+        "강도",
+        "공사시방서",
+        "견본품",
+        "담당원",
+        "승인"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0201_03",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "흠집",
+        "시험",
+        "공사시방서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0201_04",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "조립철물",
+        "조적",
+        "고정철물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0202",
+      "keywords": [
+        "시멘트",
+        "소석회",
+        "모래",
+        "자갈",
+        "철근",
+        "결속선",
+        "사용재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0301",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030101",
+      "keywords": [
+        "시공",
+        "작성",
+        "수급인",
+        "필요",
+        "설계도서",
+        "시공도",
+        "담당원",
+        "승인"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102",
+      "keywords": [
+        "시공",
+        "시공도",
+        "담당원",
+        "승인"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_01",
+      "keywords": [
+        "시공",
+        "철근",
+        "종류",
+        "배근",
+        "매입",
+        "위치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_02",
+      "keywords": [
+        "시공",
+        "철근",
+        "가공",
+        "이음매",
+        "정착",
+        "위치",
+        "설치방법",
+        "용접"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_03",
+      "keywords": [
+        "시공",
+        "블록벽",
+        "단부",
+        "접합부",
+        "청소구",
+        "점검구",
+        "형틀",
+        "블록",
+        "슬레이트판",
+        "조립방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_04",
+      "keywords": [
+        "시공",
+        "벽보",
+        "배근",
+        "형틀",
+        "조립",
+        "지보공",
+        "공법",
+        "블록",
+        "슬래브",
+        "접합방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_05",
+      "keywords": [
+        "시공",
+        "블록벽",
+        "철근콘크리트조",
+        "접합방법",
+        "철근",
+        "결합방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_06",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030102_07",
+      "keywords": [
+        "시공",
+        "이외",
+        "항목",
+        "담당원",
+        "지시"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030103",
+      "keywords": [
+        "모르타르",
+        "그라우트",
+        "조합",
+        "제조",
+        "줄눈",
+        "충전",
+        "배합"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0302",
+      "keywords": [
+        "세로",
+        "규준틀"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0303",
+      "keywords": [
+        "세로근",
+        "가로근"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0303_01",
+      "keywords": [
+        "세로근",
+        "가로근"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0303_02",
+      "keywords": [
+        "세로근",
+        "가로근",
+        "개구부",
+        "주위",
+        "콘크리트",
+        "단면"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0303_03",
+      "keywords": [
+        "세로근",
+        "가로근",
+        "모서리",
+        "철근",
+        "수평방향",
+        "바깥쪽",
+        "기둥",
+        "대근",
+        "안쪽",
+        "정착길이"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0303_04",
+      "keywords": [
+        "세로근",
+        "가로근",
+        "내력벽",
+        "중공부",
+        "대근",
+        "직경"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0303_05",
+      "keywords": [
+        "세로근",
+        "가로근"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0304",
+      "keywords": [
+        "블록쌓기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030401",
+      "keywords": [
+        "준비",
+        "블록쌓기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_030402",
+      "keywords": []
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_01",
+      "keywords": [
+        "규준틀",
+        "모서리",
+        "중간",
+        "요소",
+        "규준",
+        "블록",
+        "수직",
+        "수평",
+        "높이",
+        "수평실",
+        "모서리부",
+        "단부",
+        "차례"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_02",
+      "keywords": [
+        "블록",
+        "세로",
+        "가로",
+        "접촉면",
+        "모르타르"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_03",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "모르타르",
+        "그라우트",
+        "이동",
+        "변형",
+        "우려",
+        "철선"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_04",
+      "keywords": [
+        "거푸집",
+        "블록",
+        "콘크리트면",
+        "연결철물",
+        "모르타르"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_05",
+      "keywords": [
+        "줄눈",
+        "모르타르",
+        "흙손",
+        "줄눈파기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_030402_06",
+      "keywords": [
+        "치장줄눈",
+        "줄눈흙손",
+        "빈틈",
+        "줄눈",
+        "블록면"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0305",
+      "keywords": [
+        "모르타르",
+        "그라우트",
+        "사춤"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0305_01",
+      "keywords": [
+        "모르타르",
+        "그라우트",
+        "사춤",
+        "거푸집",
+        "내부",
+        "블록",
+        "부분",
+        "물축"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0305_02",
+      "keywords": [
+        "모르타르",
+        "그라우트",
+        "사춤",
+        "철근",
+        "피복두께",
+        "막대",
+        "빈틈",
+        "누출",
+        "별도",
+        "보강조치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0305_03",
+      "keywords": [
+        "모르타르",
+        "그라우트",
+        "사춤",
+        "벽체",
+        "부분",
+        "정도",
+        "가로철근",
+        "위치"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413408_0306",
+      "keywords": [
+        "창문틀"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0306_01",
+      "keywords": [
+        "창문틀"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0306_02",
+      "keywords": [
+        "창문틀",
+        "문틀",
+        "안팎",
+        "거푸집",
+        "블록",
+        "그라우트",
+        "모르타르",
+        "연결철물",
+        "벽체"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0306_03",
+      "keywords": [
+        "창문틀",
+        "나중",
+        "개구부",
+        "블록",
+        "사이",
+        "거푸집",
+        "연결고정용",
+        "나무벽돌",
+        "볼트",
+        "철물",
+        "모르타르",
+        "그라우트"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0306_04",
+      "keywords": [
+        "창문틀",
+        "하부",
+        "뒤사춤",
+        "바깥편",
+        "거푸집",
+        "모르타르"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0307",
+      "keywords": [
+        "나무벽돌",
+        "볼트",
+        "철물",
+        "설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0308",
+      "keywords": [
+        "배관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0309",
+      "keywords": [
+        "인방블록",
+        "인방보",
+        "테두리보"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413408_0310",
+      "keywords": [
+        "방수",
+        "방습처리",
+        "벽면"
+      ]
+    }
+  ]
+}

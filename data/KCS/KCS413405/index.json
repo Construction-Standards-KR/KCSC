@@ -1,0 +1,41 @@
+{
+  "code": "KCS 41 34 05",
+  "latest_key": "2021-08-13-4597",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "217e4dd94e73c687d5b12133bedd8eee6a750a12a7d1b4994b39bdee2efd7bde",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 05",
+      "derived_sha256": {
+        "catalogue": "e994b305aed232b7223f8beb8d13b13d559e659c1ff8dd7ce7992c857f02d621",
+        "keywords": "ba611f731bad46bcb3e1e4fda2a53bd8be7e05316c558528e4fdf6c8d8b7f17c",
+        "references": "6d266da55725b9a5ce54ba12035cfbccae4c81ee2c20867de2abd8027f7a4c15"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4597",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6df140dd1850290ac0fa9782ced11b841022894192d0714f962e136985bd9335",
+      "markdown_sha256": "2f11cdffbb1dfff6bba75134bbbb59a6225b38a9db8f1e04d2f2da9d79ad70dc",
+      "media": [
+        "08fc7b3848c09137ca5f03723d30db40a51378363c92f910af1fd970bb85f27c.gif",
+        "2ca8fedaee83d804423aa96f31552578d522d3924618b430c420b5f071555cb6.gif",
+        "91563b22d9f1c27f3a9d83a691438ff7affae79c26c24e4064f5dd4ce990d315.gif",
+        "d6d1724db30d6070aa7051911cfb5f9d5409e5a9219ed16c0afb20b981057498.gif",
+        "e25d336587a78eb063af7851d32873b86d5b048b71e9d2ef609f48497c66e794.gif"
+      ],
+      "media_occurrences": 7,
+      "name": "블록공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 60,
+      "source_id": 4597,
+      "source_sha256": "054d77e08c5fb6c512ec981a4f04d355233babd5eacabe44ef4133be0f3b1caf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2005:2021-08-13",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

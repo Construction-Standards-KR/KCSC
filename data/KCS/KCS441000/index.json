@@ -1,0 +1,36 @@
+{
+  "code": "KCS 44 10 00",
+  "latest_key": "2023-01-06-5081",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9608886159387c2646dbd44afd8c44792a443e0ac49844de030157ad10e0a9aa",
+      "api_updated_at": "2023-01-13T16:22:00",
+      "code": "KCS 44 10 00",
+      "derived_sha256": {
+        "catalogue": "cda1e37625cac3d0d961f9ca6f493748bd216c55788653047bd0881e6d9e3cbd",
+        "keywords": "1e5296dfb2be41bc0f285ceafe7cfc4fa1039a8d6f6547288ead748cfb4dee45",
+        "references": "d29ba8264e07b80c4ceea84619201c08e6c79f3546b986657257f89aac51335a"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5081",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "9d1b441ca445263964814f4936350799c491bd7b57d79c37739ef3e0d2251189",
+      "markdown_sha256": "9d1b441ca445263964814f4936350799c491bd7b57d79c37739ef3e0d2251189",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도로공사 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1,
+        "section number inside an explicitly identified appendix or form": 46
+      },
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 925,
+      "source_id": 5081,
+      "source_sha256": "9110c2aa7e5f42642ccd515a9563641f07da7dad48b021b3fcddcf1a80d06e62",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2010%2000:2023-01-06",
+      "table_count": 75
+    }
+  ],
+  "schema": 1
+}

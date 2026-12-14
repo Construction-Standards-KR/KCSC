@@ -1,0 +1,35 @@
+{
+  "code": "KCS 41 34 08",
+  "latest_key": "2021-08-13-4600",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f869a6f0c4a54ebb388f6ea287aff6100d0ebfb8aca51513181700da39b00db4",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 34 08",
+      "derived_sha256": {
+        "catalogue": "e5366514c75546fea6cacf353a29101a4a4d7331d0452b5dd94aeb6d2b6e0ff6",
+        "keywords": "fc441fc4100858eb158c64ac253838380fd81112b3c83e53b339471fe311c300",
+        "references": "d23133a579042e45d8b9df29e07e2f65abac1a55b7701eadd6e4dc79d6cb173c"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4600",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "ffb1a1ba6ef289a252815a2b90315ebab4912643d53ca5906cda734b20de1377",
+      "markdown_sha256": "ffb1a1ba6ef289a252815a2b90315ebab4912643d53ca5906cda734b20de1377",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "거푸집 블록",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 47,
+      "source_id": 4600,
+      "source_sha256": "d041a1ed66dcaf2ddeba174cb09d6877dc897522a6d1a97f2c93cbc7afd8a2d2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2034%2008:2021-08-13",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,889 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS336015",
+    "key": "2026-02-23-5888",
+    "revision_date": "2026-02-23",
+    "source_id": 5888
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101",
+      "keywords": [
+        "적용범위",
+        "중수처리시설공사",
+        "주처리설비",
+        "설비",
+        "침전지",
+        "수처리",
+        "폭기용",
+        "송풍기",
+        "산기장치",
+        "막여과처리시설",
+        "제작",
+        "시험",
+        "검사",
+        "납품",
+        "품질관리",
+        "설치",
+        "시운전",
+        "주요",
+        "아래"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101_01",
+      "keywords": [
+        "적용범위",
+        "침전지",
+        "수처리",
+        "설비",
+        "제작",
+        "공급"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101_02",
+      "keywords": [
+        "적용범위",
+        "침전지",
+        "수처리",
+        "설비",
+        "인수",
+        "보관",
+        "설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101_03",
+      "keywords": [
+        "적용범위",
+        "침전지",
+        "수처리",
+        "설비",
+        "설치",
+        "시운전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101_04",
+      "keywords": [
+        "적용범위",
+        "품질관리",
+        "검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0101_05",
+      "keywords": [
+        "적용범위",
+        "공사",
+        "연계"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0102",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0102_01",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0102_02",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0103",
+      "keywords": [
+        "시스템",
+        "설명"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0103_01",
+      "keywords": [
+        "시스템",
+        "설명",
+        "침전지",
+        "설비",
+        "바닥",
+        "미세",
+        "고형물",
+        "슬러지",
+        "수처리",
+        "수질",
+        "기능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0103_02",
+      "keywords": [
+        "시스템",
+        "설명",
+        "수처리",
+        "설비",
+        "수질기준",
+        "기법",
+        "설계자",
+        "기본적",
+        "폭기조",
+        "교반기",
+        "산기장치",
+        "생물막",
+        "처리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0103_03",
+      "keywords": [
+        "시스템",
+        "설명",
+        "기본적",
+        "침전지",
+        "설비",
+        "수처리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0103_04",
+      "keywords": [
+        "시스템",
+        "설명",
+        "기기별",
+        "세부사항",
+        "기기",
+        "공급자",
+        "도서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0201",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020101",
+      "keywords": []
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020102",
+      "keywords": [
+        "기기",
+        "제작업체",
+        "규격서",
+        "관련규격"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020103",
+      "keywords": [
+        "침전지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020103_01",
+      "keywords": [
+        "침전지",
+        "설비",
+        "수중대차견인형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020103_02",
+      "keywords": [
+        "침전지",
+        "설비",
+        "체인플라이트",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020103_03",
+      "keywords": [
+        "침전지",
+        "설비",
+        "트러스거더",
+        "주행형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020103_04",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "지주형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020103_05",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "현수",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020104",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020104_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "산기장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020104_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "폭기용",
+        "송풍기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020104_02_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심형",
+        "블로어"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020104_02_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심식",
+        "터보팬"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020104_03",
+      "keywords": [
+        "수처리",
+        "설비",
+        "막여과",
+        "처리시설"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020105",
+      "keywords": []
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0202",
+      "keywords": [
+        "구성품"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020201",
+      "keywords": [
+        "침전지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020201_01",
+      "keywords": [
+        "침전지",
+        "설비",
+        "수중대차견인형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020201_02",
+      "keywords": [
+        "침전지",
+        "설비",
+        "체인플라이트",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020201_03",
+      "keywords": [
+        "침전지",
+        "설비",
+        "트러스거더",
+        "주행형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020201_04",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "지주형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020201_05",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "현수",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020202",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020202_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "산기장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020202_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "폭기용",
+        "송풍기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020202_02_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심형",
+        "블로어"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_020202_02_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심식",
+        "터보팬"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_020203",
+      "keywords": []
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0301",
+      "keywords": [
+        "시공조건"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_01",
+      "keywords": [
+        "시공조건"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_02",
+      "keywords": [
+        "시공조건",
+        "기기",
+        "공급자",
+        "시공관련",
+        "절차",
+        "도면"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_03",
+      "keywords": [
+        "시공조건",
+        "기기",
+        "설치",
+        "장애",
+        "사전",
+        "도중",
+        "가능성",
+        "주변기기",
+        "보호조치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_04",
+      "keywords": [
+        "시공조건",
+        "도면",
+        "기기",
+        "기초"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_05",
+      "keywords": [
+        "시공조건",
+        "기자재",
+        "설치",
+        "중장비",
+        "설치장소",
+        "접근로",
+        "우려",
+        "주변기기",
+        "보호조치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_06",
+      "keywords": [
+        "시공조건",
+        "중량물",
+        "기초부분"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_07",
+      "keywords": [
+        "시공조건",
+        "장치별",
+        "연결부위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0301_08",
+      "keywords": [
+        "시공조건",
+        "위치"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0302",
+      "keywords": [
+        "시공기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_030201",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030201_01",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030201_02",
+      "keywords": [
+        "공통사항",
+        "설계",
+        "제작표준",
+        "규격",
+        "한국산업표준",
+        "제작자",
+        "표준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_030202",
+      "keywords": [
+        "침전지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_01",
+      "keywords": [
+        "침전지",
+        "설비",
+        "유입",
+        "게이트",
+        "최초",
+        "유입부",
+        "유입수로",
+        "하수",
+        "조절"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_02",
+      "keywords": [
+        "침전지",
+        "설비",
+        "스컴",
+        "스크린",
+        "하수",
+        "본체"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_03",
+      "keywords": [
+        "침전지",
+        "설비",
+        "슬러지",
+        "수집기",
+        "길이방향",
+        "침전",
+        "유입부",
+        "호퍼",
+        "구조"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_03_01",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "지주형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_03_02",
+      "keywords": [
+        "침전지",
+        "설비",
+        "중심구동",
+        "현수형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030202_03_03",
+      "keywords": [
+        "침전지",
+        "설비",
+        "주변",
+        "구동형",
+        "슬러지",
+        "수집기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_030203",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_01",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "산기장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_02_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "산기관",
+        "화학약품",
+        "산화",
+        "물질",
+        "수처리반응조",
+        "환경",
+        "변형"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_02_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "토출",
+        "멤브레인",
+        "공기",
+        "공급",
+        "탄성력",
+        "원래",
+        "상태",
+        "기공들",
+        "일시",
+        "역류"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_02_03",
+      "keywords": [
+        "수처리",
+        "설비",
+        "산기장치",
+        "공기",
+        "압력",
+        "수축",
+        "팽창",
+        "탄성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_02_04",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_03",
+      "keywords": [
+        "수처리",
+        "설비",
+        "폭기용",
+        "송풍기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_03_01",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심형",
+        "블로어"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_03_02",
+      "keywords": [
+        "수처리",
+        "설비",
+        "원심식",
+        "터보팬"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_04",
+      "keywords": [
+        "수처리",
+        "설비",
+        "막여과",
+        "처리시설"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_030203_05",
+      "keywords": [
+        "수처리",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336015_0303",
+      "keywords": [
+        "시운전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_01",
+      "keywords": [
+        "시운전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_02",
+      "keywords": [
+        "시운전",
+        "윤활",
+        "개소",
+        "제품",
+        "그리스",
+        "오일"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_03",
+      "keywords": [
+        "시운전",
+        "운전",
+        "검사",
+        "정격하중",
+        "조건하",
+        "기능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_04",
+      "keywords": [
+        "시운전",
+        "결함",
+        "운전",
+        "상태",
+        "시험",
+        "항목"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_05",
+      "keywords": [
+        "시운전",
+        "막여과",
+        "처리시설"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336015_0303_06",
+      "keywords": [
+        "시운전"
+      ]
+    }
+  ]
+}

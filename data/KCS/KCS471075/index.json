@@ -1,0 +1,38 @@
+{
+  "code": "KCS 47 10 75",
+  "latest_key": "2019-04-08-3283",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9c6af0940d00ce3416b51a0ce0aec70c4774c8f56e833fa5ab5fdda8ed492dcd",
+      "api_updated_at": "2019-06-24T17:45:00",
+      "code": "KCS 47 10 75",
+      "derived_sha256": {
+        "catalogue": "34c3ff1511e3823f55894c134cd1ca2ace7a3694b6a62690b397c0fc39561f4c",
+        "keywords": "dfde53ef0a88ac7ca6fabf0cb92f003639512e6b28ce3019edfd88386627bfbd",
+        "references": "758579d5a6925065a9dd0d8a05caa26b2df45533a57b893cd3d9307bfa88f7e3"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3283",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "30165ddd89d9f72d5c18192f28b4ecf77c70fe59ac69f89c983c55af230ca47a",
+      "markdown_sha256": "2f75ce0bc8ac87ddadb26c4504d12c35161a49c32579bfc5a78997fc0f102e29",
+      "media": [
+        "182da8566a466fea9e24ba4d7b19c258e25ebe76ccbfb9f2d47f42455b11239c.gif",
+        "ec22a2d9cc697e16a774acac4fbf481e5e218f214fd671624db61ce6ca3230d4.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "정거장 공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 74,
+      "source_id": 3283,
+      "source_sha256": "30dbb6d8744595de93b6f0fdd1c402eae11462ea9dd453ab5668fe8d73111857",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2047%2010%2075:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

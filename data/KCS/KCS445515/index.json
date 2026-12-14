@@ -1,0 +1,35 @@
+{
+  "code": "KCS 44 55 15",
+  "latest_key": "2023-01-06-5093",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d97b0ed91a80a77ecadb8de765743d2fb03d650f131ebf113dfdd5660f080a68",
+      "api_updated_at": "2023-01-13T16:33:00",
+      "code": "KCS 44 55 15",
+      "derived_sha256": {
+        "catalogue": "a9d85dcec91a6789e9608759464fce135a863edd551429ed49056065c0445d0f",
+        "keywords": "b0815a59be332a446a03e6c0894c5b740776873a9331292b3e88549639d51c41",
+        "references": "a517a8d7991628a3074938589bfb785022891fb85c5bf7b6483599ece964adc8"
+      },
+      "effective_date": "2023-01-06",
+      "key": "2023-01-06-5093",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "d365b7389903e28ff80d1804f01922694f59441992906d2c684f3c77ebda3476",
+      "markdown_sha256": "d365b7389903e28ff80d1804f01922694f59441992906d2c684f3c77ebda3476",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "골재",
+      "normalization": {
+        "resolved shared sort by heading and direct child": 1
+      },
+      "revision_date": "2023-01-06",
+      "ruleunit_count": 153,
+      "source_id": 5093,
+      "source_sha256": "99b9aaed9291c47a46b3f9becd2ac5fe6525e3c3e1416388efa928e34040c54f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2044%2055%2015:2023-01-06",
+      "table_count": 27
+    }
+  ],
+  "schema": 1
+}

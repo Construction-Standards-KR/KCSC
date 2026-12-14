@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 20 40",
+  "latest_key": "2026-02-23-5851",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c92ae14a5d78be3671d4658ac039125c2ce1b75f5adf1c27fef0db9437840a69",
+      "api_updated_at": "2026-02-24T09:21:24.279802",
+      "code": "KCS 33 20 40",
+      "derived_sha256": {
+        "catalogue": "3823af0b3488a5c1ec7f29dbd2f139e669d23d18f90a53fe20ae6ab023543c68",
+        "keywords": "a4758fbd4e7f9aa32a6cef058d8c447de7c04fc53824a7b8a543a6790925ffff",
+        "references": "0e7d77162da0fcf78b7fb2501a8b3145cb19057e6caaa3b7d6c4c0846e1c4d2e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5851",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "5ae90934a7af8284cdbf15293873671ef7fc44a33a188ef73ce22b96848bc536",
+      "markdown_sha256": "5ae90934a7af8284cdbf15293873671ef7fc44a33a188ef73ce22b96848bc536",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "여열이용설비 (터빈설치)공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 199,
+      "source_id": 5851,
+      "source_sha256": "21ae1cd0c3696b2fc766896042414ba2dee22e43c89d36fc1eac27051db8a1aa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2040:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

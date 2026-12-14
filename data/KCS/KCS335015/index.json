@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 50 15",
+  "latest_key": "2026-02-23-5880",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d54a9fcb473abf9b7b478d9ba93b63a5ced8ecf2f33811192bf851a0b6bd6a0f",
+      "api_updated_at": "2026-02-24T10:39:03.821472",
+      "code": "KCS 33 50 15",
+      "derived_sha256": {
+        "catalogue": "6120c7f94181e455e32fa81309c52acd58d0584af3501e502b2e5f2d264c63ce",
+        "keywords": "30acf4b804e288bad2e2ee94df227105b4ad904a4b49b50cd78febe4616c1bbb",
+        "references": "e1742429e9a8a55b3c7865ab0546b8c11ffb2df7f7156c64078c06fba2138940"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5880",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "cf3b88e142ce4a06cd927bd1b8baedc92681e51eb0774d5c307110fe19c10460",
+      "markdown_sha256": "cf3b88e142ce4a06cd927bd1b8baedc92681e51eb0774d5c307110fe19c10460",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "갑문 및 부속설비",
+      "normalization": {
+        "matching printed section number and visible title": 6
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 252,
+      "source_id": 5880,
+      "source_sha256": "8ce4adf779074c9ef775eb6911082e69831a20560e1d17ca155f4f13ef214096",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2050%2015:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

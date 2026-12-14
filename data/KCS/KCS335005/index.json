@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 50 05",
+  "latest_key": "2026-02-23-5878",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "53103017570d3f153e36e91e26c099b9bf2d3716c2712abd61669bd6b1e7c5c3",
+      "api_updated_at": "2026-02-24T10:37:19.940872",
+      "code": "KCS 33 50 05",
+      "derived_sha256": {
+        "catalogue": "0278469a8ce78f0cc5127e4d909ee5ce9213a961dac4510263a1d37da24fb948",
+        "keywords": "31ebf54f6b08963d330df0b90079699aebe8d7bf8410ccabd17c61f85d0d28e6",
+        "references": "dae425b8c0260923b00e7421381c5e63c800da101d2233335eb265abbeffd6f4"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5878",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6967cd08d67ff6190a0973b07a79e63b355fa86888b81550c2ec817605585295",
+      "markdown_sha256": "6967cd08d67ff6190a0973b07a79e63b355fa86888b81550c2ec817605585295",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수문 및 갑문설비공사 일반",
+      "normalization": {
+        "matching printed section number and visible title": 10
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 313,
+      "source_id": 5878,
+      "source_sha256": "f9d152d496d593061f95cf175b7bb36d4aff3268700b09d0276eaf5c4fdc8d3b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2050%2005:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

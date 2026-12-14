@@ -1,0 +1,32 @@
+{
+  "code": "KCS 33 40 15",
+  "latest_key": "2026-02-23-5874",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2b2244eaa5288bd5e093b67dc2995688e93200eab360d5b5e7b83f37c6d8ee75",
+      "api_updated_at": "2026-02-24T10:32:12.865095",
+      "code": "KCS 33 40 15",
+      "derived_sha256": {
+        "catalogue": "a7fc08266517059b32dbc53e8bf8ff9ac3a6386285ff9272fa5afddb9643daf6",
+        "keywords": "f4d819a9762a34a3c6756d436ab7e6d4ea9c3a810bb6efe099706c02b15a67c1",
+        "references": "5b5dfc71daed69c731db1fbe179d2872359c0aed04dfaca8cbd9fa9c361a2d15"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5874",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "050203e2c46b67c8f0c17bbe38803a4b2cd2c79fab1b27fd7bdc0d05447c4bd0",
+      "markdown_sha256": "050203e2c46b67c8f0c17bbe38803a4b2cd2c79fab1b27fd7bdc0d05447c4bd0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지하유류 비축설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 525,
+      "source_id": 5874,
+      "source_sha256": "2606b324d8b80a1b02add0773417c37bce579a00050fea7f0cdcf6de08174283",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2040%2015:2026-02-23",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}

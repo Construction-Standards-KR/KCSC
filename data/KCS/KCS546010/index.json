@@ -1,0 +1,36 @@
+{
+  "code": "KCS 54 60 10",
+  "latest_key": "2018-08-30-3092",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1bd2d76ebf2849b9b9fcb93c0c9410cfd49a14d88974733741b5825821a56b35",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 60 10",
+      "derived_sha256": {
+        "catalogue": "ab54398dd71bb86052cf563519be0d1524ceb9654a771a825837eacdc33fea97",
+        "keywords": "0f3197339eee350bf6ce4609cddd6d43f5a1379a26160ed1f67281b2939cb439",
+        "references": "67944a0f81121e398e7596a36e75fb1e8ad2c53da30a0a9f1faeb41b7f984384"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3092",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "5bb6c68dffe5717b1a17cea48970fa249d130f23a954c88df93c604576fffdf8",
+      "markdown_sha256": "5bb6c68dffe5717b1a17cea48970fa249d130f23a954c88df93c604576fffdf8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "롤러다짐콘크리트댐 콘크리트 타설 및 축조공",
+      "normalization": {
+        "API label and title": 1,
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 136,
+      "source_id": 3092,
+      "source_sha256": "74e38f7d3054d7b84ec925b5b3decb8cdb1a9ce304242c96904332ffc9cd2d4d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2060%2010:2018-08-30",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

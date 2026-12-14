@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 65 05",
+  "latest_key": "2026-02-23-5891",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "09780cf42e1ae15618d657139c428060a4b7d514ba0bbb68cd2c81f3295a3ee0",
+      "api_updated_at": "2026-02-24T10:54:20.016084",
+      "code": "KCS 33 65 05",
+      "derived_sha256": {
+        "catalogue": "ab4f49dfba98b57ee8df741696210b0ec1041a71e760038f38509c131710f469",
+        "keywords": "b8ea8f616b5577010bf60f4593bc206739e78c5798022b57f7f59e44b2b58b25",
+        "references": "4a501dc6670449524d77172b21f6c2c3bc65e793c7bbdae7b88c381e71cff57b"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5891",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "11625c3e524c3d3cb2abbe4d9ddc27663cf8d65e57cf366d97e3daf6736065d9",
+      "markdown_sha256": "11625c3e524c3d3cb2abbe4d9ddc27663cf8d65e57cf366d97e3daf6736065d9",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "산업환경 자동제어 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 723,
+      "source_id": 5891,
+      "source_sha256": "39f6f2a194e535bfe48e61bb7b623e78d2c5247ac2c570fdc070b7e6d37b6daa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2065%2005:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,457 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS413005",
+    "key": "2021-08-13-4586",
+    "revision_date": "2021-08-13",
+    "source_id": 4586
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0101",
+      "keywords": [
+        "범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0101_01",
+      "keywords": [
+        "범위",
+        "간이",
+        "콘크리트",
+        "공사",
+        "자재",
+        "시공",
+        "일반적",
+        "기본적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0101_02",
+      "keywords": [
+        "범위",
+        "대상",
+        "간이",
+        "콘크리트",
+        "공사",
+        "규모",
+        "담장",
+        "거주",
+        "용도",
+        "구조물",
+        "기계받침",
+        "구체적",
+        "장소",
+        "공사시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0102",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_010201",
+      "keywords": [
+        "관련법규"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_010202",
+      "keywords": [
+        "관련기준",
+        "철근공사",
+        "거푸집",
+        "동바리",
+        "레디믹스트",
+        "콘크리트"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0103",
+      "keywords": [
+        "용어",
+        "정의"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0105",
+      "keywords": [
+        "품질보증"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0106",
+      "keywords": [
+        "환경유의사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0201",
+      "keywords": [
+        "구성재료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0201_01",
+      "keywords": [
+        "구성재료",
+        "콘크리트",
+        "레디믹스트"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0201_02",
+      "keywords": [
+        "구성재료",
+        "설계기준강도",
+        "공사시방서",
+        "레디믹스트",
+        "콘크리트"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0201_03",
+      "keywords": [
+        "구성재료",
+        "슬럼프",
+        "레디믹스트",
+        "콘크리트",
+        "설계기준강도",
+        "예상",
+        "평균기온",
+        "미만"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0301",
+      "keywords": [
+        "운반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0301_01",
+      "keywords": [
+        "운반",
+        "타설",
+        "기계기구",
+        "운반방법",
+        "순서",
+        "발주자",
+        "대리인",
+        "승인"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0301_02",
+      "keywords": [
+        "운반",
+        "재료",
+        "분리",
+        "누출",
+        "품질",
+        "변화",
+        "거푸집",
+        "배근",
+        "콘크리트",
+        "영향"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0302",
+      "keywords": [
+        "타설"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0302_01",
+      "keywords": [
+        "타설",
+        "거푸집널",
+        "이어붓기면"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0302_02",
+      "keywords": [
+        "타설",
+        "재료",
+        "분리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0302_03",
+      "keywords": [
+        "타설",
+        "운반",
+        "워커빌리티",
+        "콘크리트"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0303",
+      "keywords": [
+        "양생"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0303_01",
+      "keywords": [
+        "양생",
+        "콘크리트",
+        "습윤상태",
+        "건조"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0303_02",
+      "keywords": [
+        "양생",
+        "콘크리트",
+        "초기동해",
+        "우려",
+        "보온양생"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0303_03",
+      "keywords": [
+        "양생",
+        "콘크리트",
+        "원칙적",
+        "충격"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0304",
+      "keywords": [
+        "거푸집"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0304_01",
+      "keywords": [
+        "거푸집",
+        "콘크리트",
+        "시공",
+        "하중",
+        "측압",
+        "타설",
+        "진동",
+        "충격",
+        "누수",
+        "손상"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0304_02",
+      "keywords": [
+        "거푸집",
+        "거푸집널",
+        "설계도",
+        "구조물",
+        "형상",
+        "치수",
+        "가공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0304_03",
+      "keywords": [
+        "거푸집",
+        "배근",
+        "배관",
+        "매설물",
+        "소정",
+        "위치",
+        "콘크리트",
+        "타설"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0304_04",
+      "keywords": [
+        "거푸집",
+        "콘크리트",
+        "충격",
+        "거푸집널",
+        "동바리",
+        "존치기간"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0304_05",
+      "keywords": [
+        "거푸집",
+        "콘크리트",
+        "곰보현상",
+        "불량부분"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS413005_0305",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0305_01",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립",
+        "설계도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0305_02",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립",
+        "끝부분",
+        "갈고리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0305_03",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립",
+        "부착물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0305_04",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립",
+        "설계도",
+        "콘크리트",
+        "타설",
+        "거푸집널",
+        "사이",
+        "간격재",
+        "철근고임재",
+        "철물",
+        "간격"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0305_05",
+      "keywords": [
+        "철근",
+        "가공",
+        "조립",
+        "이음",
+        "위치",
+        "설계도",
+        "정착",
+        "이음길이"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0306",
+      "keywords": [
+        "피복두께",
+        "최소",
+        "단위",
+        "부분",
+        "기둥",
+        "바닥",
+        "기초",
+        "줄기초",
+        "기초벽",
+        "제외"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS413005_0307",
+      "keywords": [
+        "마무리",
+        "콘크리트면",
+        "공사시방서",
+        "발주자",
+        "대리인",
+        "지시"
+      ]
+    }
+  ]
+}

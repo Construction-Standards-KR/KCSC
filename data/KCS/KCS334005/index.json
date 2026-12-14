@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 40 05",
+  "latest_key": "2026-02-23-5872",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9457034526bac88952b4d01de84b359428bde365daa45c2879d98dd3ab00557b",
+      "api_updated_at": "2026-02-24T10:30:06.15981",
+      "code": "KCS 33 40 05",
+      "derived_sha256": {
+        "catalogue": "f10bf3195150f4f22e1f5969441b12eba992ef9272397f91e131a4fb3548a989",
+        "keywords": "327a49963409342efdb7c12d5a92fb12e0de243757ba59557ca4e6a0f27ae2c8",
+        "references": "379a806a60a67fdd785da497243391cb327331cee20c36d30ff12f0090c9e5dd"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5872",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "0c83ccdafb2ccd59c032b94c85ce3237b31c71b2a8c684c0383ebfdae054e709",
+      "markdown_sha256": "0c83ccdafb2ccd59c032b94c85ce3237b31c71b2a8c684c0383ebfdae054e709",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "석유비축 및 송유관 시설공사 일반",
+      "normalization": {
+        "matching printed section number and visible title": 5
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 246,
+      "source_id": 5872,
+      "source_sha256": "de90b3b6199ba430739b7a91641d325c67dea3f6932d3e92f0782c2d662789b9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2040%2005:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

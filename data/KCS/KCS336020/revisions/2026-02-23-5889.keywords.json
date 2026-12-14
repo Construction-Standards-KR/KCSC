@@ -1,0 +1,735 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS336020",
+    "key": "2026-02-23-5889",
+    "revision_date": "2026-02-23",
+    "source_id": 5889
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101",
+      "keywords": [
+        "적용범위",
+        "중수처리시설",
+        "후처리설비",
+        "설비",
+        "응집설비",
+        "여과지",
+        "살균설비",
+        "제작",
+        "공급",
+        "인수",
+        "저장",
+        "설치",
+        "품질관리",
+        "시험",
+        "시운전",
+        "수급인",
+        "일체",
+        "업무",
+        "주요",
+        "아래"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101_01",
+      "keywords": [
+        "적용범위",
+        "후처리",
+        "설비",
+        "제작",
+        "공급"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101_02",
+      "keywords": [
+        "적용범위",
+        "후처리",
+        "설비",
+        "인수",
+        "보관",
+        "설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101_03",
+      "keywords": [
+        "적용범위",
+        "후처리",
+        "설비",
+        "설치",
+        "시운전"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101_04",
+      "keywords": [
+        "적용범위",
+        "품질관리",
+        "검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0101_05",
+      "keywords": [
+        "적용범위",
+        "공사",
+        "연계"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0102",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0102_01",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0102_02",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0103",
+      "keywords": [
+        "시스템",
+        "설명"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0103_01",
+      "keywords": [
+        "시스템",
+        "설명",
+        "응집",
+        "여과조",
+        "설비",
+        "일반적",
+        "후처리",
+        "공정",
+        "입자",
+        "고형물",
+        "제거"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0103_02",
+      "keywords": [
+        "시스템",
+        "설명",
+        "살균",
+        "소독설비",
+        "처리수",
+        "각종",
+        "세균",
+        "설비",
+        "중수도",
+        "수질기준",
+        "시행규칙",
+        "기법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0103_03",
+      "keywords": [
+        "시스템",
+        "설명",
+        "기기별",
+        "세부사항",
+        "기기",
+        "공급자",
+        "도서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0104",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_01",
+      "keywords": [
+        "제출물"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_02",
+      "keywords": [
+        "제출물",
+        "기기",
+        "공급자",
+        "설치지침서",
+        "관련도면",
+        "설치계획서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03",
+      "keywords": [
+        "제출물",
+        "목록"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_01",
+      "keywords": [
+        "제출물",
+        "기기",
+        "시방서",
+        "주요",
+        "목록",
+        "사양"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_02",
+      "keywords": [
+        "제출물",
+        "부하자료"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_03",
+      "keywords": [
+        "제출물",
+        "설계개요"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_04",
+      "keywords": [
+        "제출물",
+        "검사항목",
+        "해당표준규격"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_05",
+      "keywords": [
+        "제출물",
+        "검사방법"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0104_03_06",
+      "keywords": [
+        "제출물",
+        "허용오차"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0105",
+      "keywords": [
+        "유지관리",
+        "장비",
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0105_01",
+      "keywords": [
+        "유지관리",
+        "장비",
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0105_02",
+      "keywords": [
+        "유지관리",
+        "장비",
+        "자재",
+        "체결용",
+        "볼트",
+        "너트",
+        "각각",
+        "크기별",
+        "토크렌치",
+        "래칫렌치",
+        "체결",
+        "관리용",
+        "공구"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0105_03",
+      "keywords": [
+        "유지관리",
+        "장비",
+        "자재",
+        "스크류",
+        "나사",
+        "드라이버"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_0105_04",
+      "keywords": [
+        "유지관리",
+        "장비",
+        "자재",
+        "공구함",
+        "공급업체",
+        "공구류"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0201",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020101",
+      "keywords": []
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020102",
+      "keywords": [
+        "기기",
+        "제작업체",
+        "시방서",
+        "관련규격"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020103",
+      "keywords": [
+        "응집설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020103_01",
+      "keywords": [
+        "응집설비",
+        "수직축",
+        "하이드로포일",
+        "교반기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020103_02",
+      "keywords": [
+        "응집설비",
+        "수직",
+        "패들",
+        "교반기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020104",
+      "keywords": [
+        "여과지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020104_01",
+      "keywords": [
+        "여과지",
+        "설비",
+        "모래"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020104_02",
+      "keywords": [
+        "여과지",
+        "설비",
+        "활성탄"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020105",
+      "keywords": [
+        "살균설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020105_01",
+      "keywords": [
+        "살균설비",
+        "자외선",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020105_02",
+      "keywords": [
+        "살균설비",
+        "오존",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020105_03",
+      "keywords": [
+        "살균설비",
+        "약품",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020105_04",
+      "keywords": [
+        "살균설비",
+        "공기",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0202",
+      "keywords": [
+        "구성품"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020201",
+      "keywords": [
+        "응집설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020201_01",
+      "keywords": [
+        "응집설비",
+        "수직축",
+        "하이드로포일",
+        "교반기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020201_02",
+      "keywords": [
+        "응집설비",
+        "수직",
+        "패들",
+        "교반기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020202",
+      "keywords": [
+        "여과지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020202_01",
+      "keywords": [
+        "여과지",
+        "설비",
+        "드레인"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020202_02",
+      "keywords": [
+        "여과지",
+        "설비",
+        "여과재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020202_03",
+      "keywords": [
+        "여과지",
+        "설비",
+        "역세척",
+        "기기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020202_04",
+      "keywords": [
+        "여과지",
+        "설비",
+        "전력공급장치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020202_05",
+      "keywords": [
+        "여과지",
+        "설비",
+        "현장제어반"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020203",
+      "keywords": [
+        "살균설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020203_01",
+      "keywords": [
+        "살균설비",
+        "자외선",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020203_02",
+      "keywords": [
+        "살균설비",
+        "오존",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020203_03",
+      "keywords": [
+        "살균설비",
+        "약품",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_020203_04",
+      "keywords": [
+        "살균설비",
+        "공기",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_020204",
+      "keywords": [
+        "제작업체",
+        "제품",
+        "시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_0301",
+      "keywords": [
+        "시공기준"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_030101",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030101_01",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030101_02",
+      "keywords": [
+        "공통사항",
+        "부유",
+        "고형물",
+        "농도",
+        "유출수",
+        "연속적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030101_03",
+      "keywords": [
+        "공통사항",
+        "배관",
+        "접속",
+        "플랜지",
+        "규격"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS336020_030102",
+      "keywords": [
+        "주요내용별",
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_01",
+      "keywords": [
+        "주요내용별",
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_02",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "여과층",
+        "별도",
+        "요소",
+        "구조",
+        "각각",
+        "구성요소",
+        "방류구",
+        "역세구"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_03",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "현장",
+        "설치",
+        "수위계",
+        "위치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_04",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "응집설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_05",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "여과지",
+        "설비"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_06",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "살균설비",
+        "SMCS"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_07",
+      "keywords": [
+        "주요내용별",
+        "시공",
+        "제작업체",
+        "제품",
+        "시방서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS336020_030102_08",
+      "keywords": [
+        "주요내용별",
+        "시공"
+      ]
+    }
+  ]
+}

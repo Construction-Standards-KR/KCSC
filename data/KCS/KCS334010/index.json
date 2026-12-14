@@ -1,0 +1,37 @@
+{
+  "code": "KCS 33 40 10",
+  "latest_key": "2026-02-23-5873",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8a976db707951df4121f8ac4a548f992d096a34d30d28df2bf25c60604b49689",
+      "api_updated_at": "2026-02-24T10:31:10.920934",
+      "code": "KCS 33 40 10",
+      "derived_sha256": {
+        "catalogue": "67344b3bc614e9833e8bbd1d8e88a75e3a8d52fe1f6c45f00d19aef408c39e55",
+        "keywords": "5996fa6ff939569b642fe700f4e303603f3464474901ccf527bfefc5e8846eeb",
+        "references": "7e6cf1087d1c7180d554c3460a552c8da092670495acc52a92a2a99f545ac5fc"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5873",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "02f2010d4e5ebd1dd1ec7a195e1c1c1751313bd17b95ebac0f1dd7490daf1ff1",
+      "markdown_sha256": "44e4f710e123f2b43d067a50c46bbfaf1256578d1937e4ea8740c9ceb469c86a",
+      "media": [
+        "685670f2ca2bdbf15434fe25a2cf34e35a6ffe6251023bbe843a9429915cb084.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "강재저장 탱크공사",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 276,
+      "source_id": 5873,
+      "source_sha256": "aa411ece7b77d01b2fb26218d1321e0966b0b0d423b91d8da8f19ff362faf93c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2040%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

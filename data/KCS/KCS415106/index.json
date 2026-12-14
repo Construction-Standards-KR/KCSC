@@ -1,0 +1,32 @@
+{
+  "code": "KCS 41 51 06",
+  "latest_key": "2021-08-13-4669",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "18f7568ddc35fa6f164bc53a65610445fe808ff01f084803ee42d2524426f6da",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 51 06",
+      "derived_sha256": {
+        "catalogue": "0dd262cc89d953ca1a489e627928f0427ef7c4da3d0f88c2145ab6510c7004b8",
+        "keywords": "027f4ba17257fc4a7eb06aba3940da3a61bcae9ea3b9b0789fd394ae8429a2b6",
+        "references": "f47a9ff0f08a6dcfb9ba773cd387b34ca5e234cff44ca481e75a75488fa8ed9c"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4669",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "344af1ddbd99d5d4f24643f411203fc0a576f2a1b4a8e44176fb7c3f379bacd1",
+      "markdown_sha256": "344af1ddbd99d5d4f24643f411203fc0a576f2a1b4a8e44176fb7c3f379bacd1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "커튼 및 블라인드공사",
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 47,
+      "source_id": 4669,
+      "source_sha256": "b880e639af8c54cbd880dcc8cdd647118cce385d2fc93b0c257a0f4a6a24dd59",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2051%2006:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

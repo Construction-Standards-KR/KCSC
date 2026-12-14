@@ -1,0 +1,35 @@
+{
+  "code": "KCS 41 35 06",
+  "latest_key": "2023-12-19-5249",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65c1d90eb575586e4ed6aa2485041474b67e9e0eb92fc9e8c533fc07e23e6713",
+      "api_updated_at": "2023-12-19T11:41:00",
+      "code": "KCS 41 35 06",
+      "derived_sha256": {
+        "catalogue": "eae60f964327a9c292d40c56ac4199b3db9de430dbfca92b1663509163262c09",
+        "keywords": "17a058d9c84079782a2782ef5f2ccfa5ac3fb580037baa07a88688e613ca96e8",
+        "references": "919b7d6232e73cb6d72860bbb1edd70d27964ac4d72f5e883e687b09df10a6d7"
+      },
+      "effective_date": "2023-12-19",
+      "key": "2023-12-19-5249",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b43ca3d2658ecdd286db4c1bfebb06c3d8f8824cfb9835d9aa591319278cb6dd",
+      "markdown_sha256": "b43ca3d2658ecdd286db4c1bfebb06c3d8f8824cfb9835d9aa591319278cb6dd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건식 석재공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2023-12-19",
+      "ruleunit_count": 39,
+      "source_id": 5249,
+      "source_sha256": "e143e71d76906863dacc0e80589e193800ad8d0d352f49721547680c038500fa",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2035%2006:2023-12-19",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

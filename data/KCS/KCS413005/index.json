@@ -1,0 +1,35 @@
+{
+  "code": "KCS 41 30 05",
+  "latest_key": "2021-08-13-4586",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "18ec9d9867fb5c2c3b93172604b2cfbcfbdcafc3a41db0773b904c7630d02b0f",
+      "api_updated_at": "2021-09-03T10:00:00",
+      "code": "KCS 41 30 05",
+      "derived_sha256": {
+        "catalogue": "c164f547c3408e42846c71b74560a44a838a80e7590e9679c426839b074c1f8e",
+        "keywords": "e0f8272d3d0a6a5681e638aca64cedd4c1d5cd620928ae19ced4244b3cce7cce",
+        "references": "105bec6d7039373d9550cda397a655512e51ce95ee686f347c9293798aa2acf5"
+      },
+      "effective_date": "2021-08-13",
+      "key": "2021-08-13-4586",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "0c63a040ffde096669be21bf2bacc77031622374c9d793d6015ab476bd5448a5",
+      "markdown_sha256": "0c63a040ffde096669be21bf2bacc77031622374c9d793d6015ab476bd5448a5",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "간이콘크리트공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2021-08-13",
+      "ruleunit_count": 31,
+      "source_id": 4586,
+      "source_sha256": "bd728778cf1461c1d364b7107299bd42df6bd2026a1d990e033da82a4b8d484d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2041%2030%2005:2021-08-13",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 50 20",
+  "latest_key": "2026-02-23-5881",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "78689d34f67a91cd22249a3c4d78e7f4370d234e2ceb6c5153e551e8ff2864bf",
+      "api_updated_at": "2026-02-24T10:40:42.670352",
+      "code": "KCS 33 50 20",
+      "derived_sha256": {
+        "catalogue": "d40efc3d3e4ed66c936ac567b8aef8bfe6323b95fa16870a0c9c3b74ca8dfa2b",
+        "keywords": "75e25adb335203d7d4832352f4a64e178465bcd5fba701d66bd31e6920d0d2bb",
+        "references": "098860042bf302697da51d52642b545c6fbd857203b4029740010c39267fbad5"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5881",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "9c0d9c94b14ac164b3842b5c3c083b0c720ca8025f8f4d34cf58545f76e0b01f",
+      "markdown_sha256": "9c0d9c94b14ac164b3842b5c3c083b0c720ca8025f8f4d34cf58545f76e0b01f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "부식방지 및 도장",
+      "normalization": {
+        "matching printed section number and visible title": 9
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 120,
+      "source_id": 5881,
+      "source_sha256": "be2631a81e0931413af8b17bded73c2ac8457d7944e498eaf52645d9411e5869",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2050%2020:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

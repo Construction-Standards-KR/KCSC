@@ -1,0 +1,35 @@
+{
+  "code": "KCS 54 10 00",
+  "latest_key": "2016-06-30-190",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "41b6959381aa37a0652ed06fa1687d3c9d56859a3cd858689bb65fdea7c67855",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 10 00",
+      "derived_sha256": {
+        "catalogue": "f1e5b257770eaa0b0fbdcb1c035ee1028d5c2d4a95241050ce8d4353005df13c",
+        "keywords": "1a0d200cc69e44ba47db557f5176c22a5552d7f224c3ff9130511ee268fee84d",
+        "references": "d2c798467a30595acfcde40f2516a9025d04590d230032187525901959252ff5"
+      },
+      "effective_date": "2016-06-30",
+      "key": "2016-06-30-190",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7906003ec65ca79e205b78c3c6dc9e119b5a87b80c494430faa624b2d48b56f1",
+      "markdown_sha256": "7906003ec65ca79e205b78c3c6dc9e119b5a87b80c494430faa624b2d48b56f1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "댐공사 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2016-06-30",
+      "ruleunit_count": 163,
+      "source_id": 190,
+      "source_sha256": "b8bb668732bfed0fc26a042b36f3db57f574088e5591dadec560e52b4ac14320",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2010%2000:2016-06-30",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

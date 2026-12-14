@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 60 20",
+  "latest_key": "2026-02-23-5889",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "17e6567a4d628e82f5e83120f4a4a671f231ddd034a835bb6b70eba0b7211b2d",
+      "api_updated_at": "2026-02-24T10:52:58.446198",
+      "code": "KCS 33 60 20",
+      "derived_sha256": {
+        "catalogue": "f90187db0562ab187fb91e090607eb75798c25174fcc1fc7942faa16ee30785c",
+        "keywords": "3190bbce58d79515f1c3f2e557545f3cb94a4ed446a6f565c212599552e99180",
+        "references": "b438d5c1d44205c5135dd1bb953ba7a6b6f99c7189194f73223189146a7dae1f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5889",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "818f81ed4c8a5e01cb03855b22b0168982314d5044b8b298d587ab9ed12ddb1f",
+      "markdown_sha256": "818f81ed4c8a5e01cb03855b22b0168982314d5044b8b298d587ab9ed12ddb1f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "후처리설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 54,
+      "source_id": 5889,
+      "source_sha256": "0c06c4b39c0c364cd42f018614a690bbe8a91a6912cdbf55d6d8f3cadc378a6b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2060%2020:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
