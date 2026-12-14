@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 70 15",
+  "latest_key": "2017-08-23-915",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a82e9efd200cfe76b9bcae1fbf3350642049b67d5f7266a43782d9adeb74f987",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 15",
+      "derived_sha256": {
+        "catalogue": "125420f5bc02ff785a701e346023fd4be4fe4535417836878c2a3b2ae8aa1d1e",
+        "keywords": "9c19dbaa1e0f7c85439315ea649d3affdfe26b0514596428fc7a7ab56f89863f",
+        "references": "eeb09971c4bfc582378b84fd4d4b4c938c6c485ed11fdcd126203d8597405ba4"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-915",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "ff5c019464da92c53ef5ce87f78b7727cc8c37cec44b456589a531279bb71ca7",
+      "markdown_sha256": "ff5c019464da92c53ef5ce87f78b7727cc8c37cec44b456589a531279bb71ca7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 전기방식설비공사",
+      "normalization": {
+        "resolved shared sort by heading and direct child": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 84,
+      "source_id": 915,
+      "source_sha256": "a8b56da5b83f6ed79243e919e53d3a887a4a621690bb7183d1eea4fd4041b9ee",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2015:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 10 45",
+  "latest_key": "2017-10-27-967",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "96e9dd8667f274dcd813c348c8e2f4d57e747ed8cda629b8c89db97201ea3710",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 45",
+      "derived_sha256": {
+        "catalogue": "92703e6dc2bda0dc2a372117db979e5f5a02bdf4e3cd58d7231719be8e428e28",
+        "keywords": "8bf6acaf6340b804cf0d54d28dd6c3277d0d82b26a823baf80ccf6a9cd69c1a4",
+        "references": "71816b88816a33571315ecc7c6af4bd4ca13c77a842a9b29fa56e521be063274"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-967",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "d82c6b5f30fc3d08dcf3ea739347893b158b69bfaa96c9fa76f038e39ffcb6ed",
+      "markdown_sha256": "d82c6b5f30fc3d08dcf3ea739347893b158b69bfaa96c9fa76f038e39ffcb6ed",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "포장공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 72,
+      "source_id": 967,
+      "source_sha256": "97d7ac7522fca7efc06554fdf462e90330cf3353fdb9b4b6d7f13db239b31cac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2045:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

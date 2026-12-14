@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 30",
+  "latest_key": "2017-08-23-926",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a7f4e9577dc385e8b273166c673e4a48a046ff0d69b34121f8fe775f815bc332",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 30",
+      "derived_sha256": {
+        "catalogue": "ae5c1964a87cc73990ea97095f9ac528d21a64cbf5594bdc61c9ddabffa9901c",
+        "keywords": "83cbf9c50fbc2580ba499d6012fef7503595f06c65fa3e51baa63db914a9b4e2",
+        "references": "96b8db03ca57d5bb46a2741283f7dbf84bbdabaf7581012e3908e84f93d59ace"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-926",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8df149541a45da9931d562bb30e19ccddf541c1d28e9b087f11169430605be64",
+      "markdown_sha256": "8df149541a45da9931d562bb30e19ccddf541c1d28e9b087f11169430605be64",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 약품투입설비",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 165,
+      "source_id": 926,
+      "source_sha256": "ec443c3872433576be059fcedf4f8e59ecb0701b730484c35e1f13a9a2bb1a80",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2030:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

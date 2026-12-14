@@ -1,0 +1,835 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS579555",
+    "key": "2017-08-23-944",
+    "revision_date": "2017-08-23",
+    "source_id": 944
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_0101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0101_01",
+      "keywords": [
+        "적용범위",
+        "시방서",
+        "상수도",
+        "시설",
+        "수질측정장치",
+        "설계",
+        "제작",
+        "시험",
+        "운반",
+        "설치",
+        "검사"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0101_02",
+      "keywords": [
+        "적용범위",
+        "시방",
+        "상수도",
+        "계측제어공사",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0102",
+      "keywords": [
+        "참고기준",
+        "ISA",
+        "국제단위계",
+        "SI",
+        "사용법",
+        "온도",
+        "측정",
+        "통칙",
+        "교정방식",
+        "측정용",
+        "유리전극",
+        "ISO",
+        "품질경영시스템",
+        "요구사항",
+        "한국수도협회",
+        "규격",
+        "KWWA"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0103",
+      "keywords": [
+        "용어",
+        "정의",
+        "시방",
+        "상수도",
+        "계측제어공사",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0104",
+      "keywords": [
+        "요구조건",
+        "수질측정장치",
+        "구성품들",
+        "형태",
+        "시스템",
+        "단위",
+        "기본센서",
+        "변환기",
+        "부속품들"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0105",
+      "keywords": [
+        "제출물",
+        "시방",
+        "상수도",
+        "전기공사",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0106",
+      "keywords": [
+        "품질보증",
+        "시방",
+        "상수도",
+        "전기공사",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0107",
+      "keywords": [
+        "공정",
+        "협력",
+        "작업",
+        "시방",
+        "상수도",
+        "전기공사",
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_02",
+      "keywords": [
+        "자재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0201",
+      "keywords": [
+        "일반사항",
+        "시방",
+        "상수도",
+        "계측제어공사",
+        "요구사항",
+        "필요",
+        "제작자",
+        "표준",
+        "기기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0202",
+      "keywords": [
+        "규격",
+        "수량",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020201",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_01",
+      "keywords": [
+        "일반사항",
+        "측정",
+        "센서",
+        "유무"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_02",
+      "keywords": [
+        "일반사항",
+        "일반적",
+        "보수",
+        "조작",
+        "외부",
+        "교정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_03",
+      "keywords": [
+        "일반사항",
+        "진단기능",
+        "자동",
+        "세척",
+        "기능"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_04",
+      "keywords": [
+        "일반사항",
+        "측정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_05",
+      "keywords": [
+        "일반사항",
+        "환경"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_05_01",
+      "keywords": [
+        "일반사항",
+        "주위온도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_05_02",
+      "keywords": [
+        "일반사항",
+        "보존온도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020201_05_03",
+      "keywords": [
+        "일반사항",
+        "주위습도",
+        "RH"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020202",
+      "keywords": []
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_01",
+      "keywords": [
+        "측정방식",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_02",
+      "keywords": [
+        "측정범위",
+        "온도",
+        "측정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_03",
+      "keywords": [
+        "표시범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_04",
+      "keywords": []
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_05",
+      "keywords": []
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_06",
+      "keywords": [
+        "응답속도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_07",
+      "keywords": [
+        "온도보상",
+        "시료수",
+        "온도",
+        "범위",
+        "자동보상"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_08",
+      "keywords": [
+        "측정범위",
+        "표준액",
+        "교정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_09",
+      "keywords": [
+        "변환기출력",
+        "DC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_10",
+      "keywords": [
+        "AC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020202_11",
+      "keywords": [
+        "부속설비",
+        "설치",
+        "자재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020203",
+      "keywords": [
+        "탁도계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020203_01",
+      "keywords": [
+        "탁도계",
+        "측정방식",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020203_02",
+      "keywords": [
+        "탁도계",
+        "측정범위",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020203_03",
+      "keywords": [
+        "탁도계",
+        "출력신호"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020203_04",
+      "keywords": [
+        "탁도계",
+        "반응속도"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020203_05",
+      "keywords": [
+        "탁도계",
+        "설치",
+        "부속설비",
+        "일체"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020204",
+      "keywords": [
+        "알카리도계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_01",
+      "keywords": [
+        "알카리도계",
+        "측정방식",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_02",
+      "keywords": [
+        "알카리도계",
+        "측정범위",
+        "절환선택"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_03",
+      "keywords": [
+        "알카리도계",
+        "출력신호"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_04",
+      "keywords": [
+        "알카리도계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_05",
+      "keywords": [
+        "알카리도계",
+        "AC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_06",
+      "keywords": [
+        "알카리도계",
+        "표준",
+        "교정",
+        "자동교정"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020204_07",
+      "keywords": [
+        "알카리도계",
+        "설치",
+        "부속설비",
+        "일체"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020205",
+      "keywords": [
+        "잔류염소",
+        "측정기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_01",
+      "keywords": [
+        "잔류염소",
+        "측정기",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_02",
+      "keywords": [
+        "잔류염소",
+        "측정기",
+        "측정범위",
+        "PPM",
+        "절환선택"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_03",
+      "keywords": [
+        "잔류염소",
+        "측정기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_04",
+      "keywords": [
+        "잔류염소",
+        "측정기",
+        "DC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_05",
+      "keywords": [
+        "잔류염소",
+        "측정기",
+        "AC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020205_06",
+      "keywords": [
+        "잔류염소",
+        "측정기",
+        "설치",
+        "부속설비",
+        "일체"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020206",
+      "keywords": [
+        "온도",
+        "측정기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_01",
+      "keywords": [
+        "온도",
+        "측정기",
+        "측온저항체",
+        "PT"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_02",
+      "keywords": [
+        "온도",
+        "측정기",
+        "측정범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_03",
+      "keywords": [
+        "온도",
+        "측정기"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_04",
+      "keywords": [
+        "온도",
+        "측정기",
+        "DC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_05",
+      "keywords": [
+        "온도",
+        "측정기",
+        "AC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020206_06",
+      "keywords": [
+        "온도",
+        "측정기",
+        "설치",
+        "부속설비",
+        "일체"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_020207",
+      "keywords": [
+        "전기전도도계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_01",
+      "keywords": [
+        "전기전도도계",
+        "별도",
+        "전문시방서",
+        "공정",
+        "주변",
+        "조건",
+        "형식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_02",
+      "keywords": [
+        "전기전도도계",
+        "측정범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_03",
+      "keywords": [
+        "전기전도도계"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_04",
+      "keywords": [
+        "전기전도도계",
+        "DC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_05",
+      "keywords": [
+        "전기전도도계",
+        "AC"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_020207_06",
+      "keywords": [
+        "전기전도도계",
+        "설치",
+        "부속설비",
+        "일체"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_03",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0301",
+      "keywords": [
+        "일반사항",
+        "시방",
+        "상수도",
+        "계측제어공사"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS579555_0302",
+      "keywords": [
+        "설치"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_01",
+      "keywords": [
+        "설치",
+        "수질실험실",
+        "현장제어실",
+        "수질가대",
+        "수질계측기반",
+        "계측",
+        "감시",
+        "기기",
+        "성능",
+        "문제"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_02",
+      "keywords": [
+        "설치",
+        "배선",
+        "결선"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_02_01",
+      "keywords": [
+        "설치",
+        "접지",
+        "동력용"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_02_02",
+      "keywords": [
+        "설치",
+        "출력",
+        "케이블",
+        "잡음원"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_02_03",
+      "keywords": [
+        "설치",
+        "전원선",
+        "전압강하"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_03",
+      "keywords": [
+        "설치",
+        "기기",
+        "접속구",
+        "가까이",
+        "유니온",
+        "카플링",
+        "신축관",
+        "배관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_03_01",
+      "keywords": [
+        "설치",
+        "시료수",
+        "배관",
+        "수도용",
+        "폴리에틸렌",
+        "분체라이닝",
+        "강관",
+        "PFP",
+        "도중",
+        "유니온",
+        "카프링",
+        "신축관",
+        "후렌지",
+        "청소"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_03_02",
+      "keywords": [
+        "설치",
+        "시료수",
+        "오염",
+        "오염물질",
+        "부착",
+        "퇴적",
+        "유량",
+        "탱크"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_03_04",
+      "keywords": [
+        "설치",
+        "배수",
+        "배관",
+        "토출구",
+        "대기개방",
+        "하강배관"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS579555_0302_03_05",
+      "keywords": [
+        "설치",
+        "배수",
+        "배관",
+        "시료",
+        "만곡부",
+        "오염물질",
+        "청소"
+      ]
+    }
+  ]
+}

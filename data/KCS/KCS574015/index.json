@@ -1,0 +1,64 @@
+{
+  "code": "KCS 57 40 15",
+  "latest_key": "2017-08-23-904",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8e0852753d76853e4cee0c4578234fe05cec0a218be25e762beceebf84d7d969",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 40 15",
+      "derived_sha256": {
+        "catalogue": "1ab137868394b29513d93f83167ad128a9425db80ab6473db3d13d082fc1d94a",
+        "keywords": "db0093be356a8f1fc9ce505c34d16bcdcbb2e7a1d33d9a3ac3d64b747caebf11",
+        "references": "3253cdcb7c86ece59dab5bb7aadefde68b7644d283cb71d1e41618644f5858a2"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-904",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "223ed78037124e3be4616f3edd27d62959c4a7cc4a08f2e6b113c80c14f9bb3e",
+      "markdown_sha256": "b584fe0fda614ec2409a2055f7632e995d1025a0a87867ff275bca49cfe06f54",
+      "media": [
+        "0428f7f1daef48f8de7eaf0657c5998fa278633d2bd9d9663144c9457181e8ef.gif",
+        "0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif",
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "1ead76c789fd7b29e6d73d71e6199ea776246058c7aaea0ab4f5e19a08f667b0.gif",
+        "216511abe821a4fc55062a09f580a22eca62a016233ae738542e405ef60f61ff.gif",
+        "2b1b8f3ad009ff775978131bfe62143ff6a1da7f7b028a9aa7ce6d24e301f8e7.gif",
+        "3309aae2ee3537bb5e59b1d06a981113fcb36df2c50d87e964bb530a4904e73e.gif",
+        "390c88a627d6e4cb57231d5c7d123be77d5cf9ffc8c885c2883a9ac317459182.gif",
+        "3fe5a845447ead375d1f63a2c7601ce52df2723ddbe099d76a45281336a0892f.gif",
+        "430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif",
+        "456853ca5e5df81883a73b48c078e3811ad9dac2b6d8bb948e877cd24e45e01f.gif",
+        "5259a35341f639b1c85368cae2194ade10413786426c62514311da3b09b354fa.gif",
+        "5281f34b4b15b41248229953b4ab5a63cdf414196a9cc0d422591836f9ee701f.gif",
+        "605caf974c0ff8308f440ffe3508f46d26d85cb20ba538991558d1b3b651da09.gif",
+        "6133b035056bf35d9a52277a26618d08428a17f16ef6faad393a9809a3cda6ef.gif",
+        "6fd8f067a8145a087d1a7614b8cdb2bec431f73db15f5e89738842840f5bb332.png",
+        "7808e3cf838fb4e4533706e9ad8541d35dd9ef1f9bcba22a0453cbcffcd15d20.gif",
+        "7b17b34c10ccb54ca76461f460f1baf58b790cf8d3664604348b8b5236d655aa.gif",
+        "83356ef39a34f84f46fcb707972c5232b84bc9864b779004b8fa6bcf4366b1fc.gif",
+        "a255d41f60b40423eb4d43d048ab267cf250f89e1e9305465a0dc1665ca1a04d.gif",
+        "cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif",
+        "df7f23d13d39ce86fb9f16b99dd4ea4e82576fb6ff3d75a08e45002bfaeedc71.gif",
+        "e0abd1a9e50fdef7459590c6d3347d87d8b8832b3c6c59ad64b75f53db8c67e4.gif",
+        "e56185502f7a27c80d97eece039d77f0dd8369b0b2748e0a625c24a2f4d56955.gif",
+        "edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif",
+        "f2dbc693bde291c0b3e633a870e588d16ef6129155152ea82d44e7f4a29a635a.gif",
+        "f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif",
+        "fb07be6986e94528ab368baa62b639169669c8a2eb3451879957e74c04c2e0b6.gif"
+      ],
+      "media_occurrences": 31,
+      "name": "정수처리시설 방수공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 535,
+      "source_id": 904,
+      "source_sha256": "60acca9a7a734ea3d766eab86bc781e548e3697e88798bdb6cc60c0195da11e6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2040%2015:2017-08-23",
+      "table_count": 22
+    }
+  ],
+  "schema": 1
+}

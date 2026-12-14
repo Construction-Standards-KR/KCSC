@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 10 50",
+  "latest_key": "2017-10-27-970",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3d35012186db2220e3f53cf3ddb3c7efa086913da33a98340970c5030ac81c45",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 50",
+      "derived_sha256": {
+        "catalogue": "154429f0b9f101337b2f972e8eb8717fe7132eae2916f54c56b811911e128a8e",
+        "keywords": "98f075bf517dfae064fdd86883fc1ad052b3d3b32f198cc079d32aa6d18d6e78",
+        "references": "1ccaaace0248634d14e6af5792dae5558d91bc76a55d6f117d024727f9cd812f"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-970",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "4e354d1be96c2d224ebf68796ed07e28fd6c7191e3d63c8fe5dfcc6ddc963679",
+      "markdown_sha256": "4e354d1be96c2d224ebf68796ed07e28fd6c7191e3d63c8fe5dfcc6ddc963679",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "부대공사",
+      "normalization": {
+        "numbered root confirmed by the following direct child": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 11,
+      "source_id": 970,
+      "source_sha256": "f2665d50f6984f1149b12a53629cbc57aec4cff9e36951267411a0fb00c44f51",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2050:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

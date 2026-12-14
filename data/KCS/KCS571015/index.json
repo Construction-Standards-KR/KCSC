@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 10 15",
+  "latest_key": "2017-08-23-885",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "82c645a28b6a0314e46b3ef3cb51bd5e5d45ac50d20711c0bea6d720629a8437",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 10 15",
+      "derived_sha256": {
+        "catalogue": "16bd2c47eb0d6b205ab515b93d2022b33a8079bb3b6bbe6a7f04d82b3618aec8",
+        "keywords": "24ae42215b2d2777b1673b72656975cfcc0a6f4a8f3776ab21c3ca969acafc0f",
+        "references": "0dd37ba4c1acd20f76ca9724855083873422a134667d36d716f202626ad2faee"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-885",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f0699a5e2b2560c2dd2736cb26fb9337f1d8caf91ef99cbef60c4113fd65a2af",
+      "markdown_sha256": "f0699a5e2b2560c2dd2736cb26fb9337f1d8caf91ef99cbef60c4113fd65a2af",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도 기타공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 306,
+      "source_id": 885,
+      "source_sha256": "743f26ed5cfa832e1b93d66f7afa46b91c3fa33972cc176914485f78a259a73f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2010%2015:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

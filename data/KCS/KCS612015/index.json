@@ -1,0 +1,47 @@
+{
+  "code": "KCS 61 20 15",
+  "latest_key": "2017-10-27-973",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f0f3c1690809200babba001af7aff7de99b0507efd6b24d0d34de9d0c25d728a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 15",
+      "derived_sha256": {
+        "catalogue": "71f316778299700e825e5c9ca59ca6035428b341389a48256e637e77107e96d4",
+        "keywords": "64b99c306a7609176a8a20c81c2b0ddc209b4060e45c107f1fa82755de59996d",
+        "references": "909b178781109fcdc4edaaad22ce610d13998fcb04a87191dfcf056760c4f268"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-973",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "dc743c78c8a0a4a65ad9264fa283e18a41f548615c5a659b3f58718c46d7d236",
+      "markdown_sha256": "83c7188a06bbabdede7d3ce77c78c6387ae0c9d59468e3aad057b7124a0ca6df",
+      "media": [
+        "129243b7922e7cf84854a45fbd94d9e741345bd9cbdf551d9f79c9cc6b3eab17.png",
+        "12a427b776cb482db5a8c4d1e45e2365115e72c131dccfebaaa9b24afac5b480.png",
+        "1b9da30ee5cbe360e3f6e0a96723f079be2fbb080a83a554cb55c42fb4502fad.png",
+        "1d0ec827fbeab609721c2cfd8b2f222f80febf30eeb90d00d582161fda43669e.png",
+        "3a2c48b0e61f582cba66b44f101b1268fc38d88a0087ff5c6d619fca3ba94345.png",
+        "5284cecf308401c5e5d7592030172f85ad269a7ae84eb94bcb1a5c71a7a132c4.png",
+        "7fa6b9c348b68495727dbb94f974e852e99535f25f068696746c8e8045f165ac.png",
+        "ba2a70bf361b455693376e50f7b94e06a33382c61a3512c8d7e948410a788840.png",
+        "e796555abf0439f0b7f6811af76954c9b2a0582103199e2a37beb2fca8bfd463.png",
+        "fa6e42233d2500a22e1d6c0c6bd07d2526687922f190e279d340f80fb6cf4e71.png"
+      ],
+      "media_occurrences": 10,
+      "name": "굴착 및 되메우기",
+      "normalization": {
+        "matching printed section number and visible title": 4,
+        "short section title confirmed by direct body block": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 315,
+      "source_id": 973,
+      "source_sha256": "3a305731b1193e7f098b1d98acd46949d0734a9856b07efaec16cebd33af068b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2015:2017-10-27",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

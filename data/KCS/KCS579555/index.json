@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 95 55",
+  "latest_key": "2017-08-23-944",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "30d7cad07d8dfbee24128712b48564d31a92dabcd1d4fe13d7ef163982c0535e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 95 55",
+      "derived_sha256": {
+        "catalogue": "02a078b1852893b6a7b681c70c09e9c4c96f779bfb695b16fc2a639f81401c45",
+        "keywords": "a7792291a58e743072740c8ed898eb3065c3917f4aa7fca2fa6294135bb403d8",
+        "references": "5b653d96306d4e4e8bb2a0d178d436e348fab1a9a402e7d5dba552bdec5a1777"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-944",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "c27ca383e4b21d0f38feda1b7ea57068f5f2d9d8c5f52c29600975944f31b4cc",
+      "markdown_sha256": "c27ca383e4b21d0f38feda1b7ea57068f5f2d9d8c5f52c29600975944f31b4cc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 수질측정장치",
+      "normalization": {
+        "resolved shared sort by heading and direct child": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 70,
+      "source_id": 944,
+      "source_sha256": "0bd7109aeb6337cf9f76862769e80e8d049020f97eee93459330f0a8b50ec4ed",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2095%2055:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 20",
+  "latest_key": "2017-08-23-924",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c5ad616d1992b08fde62dc05d7ad830d1e45f9dd4a68b8534a257b066750fe7f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 20",
+      "derived_sha256": {
+        "catalogue": "55114fc2a7ab25586068d8dac6b4f20f1337fb0d1e6b44e535acb885f748f0af",
+        "keywords": "20cfda94c3b64bafb18c04ebe935659f7ddda71493eb9b2a6f0a4628b429b329",
+        "references": "d9289206d84d40ac744e4b17d99898d3eb2f9f3fa3c5d791059ca0bb77ed6727"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-924",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "005059dbd908e8a3929b1ba37833ad9d25a13156e03434b6fc0159ce651e0db1",
+      "markdown_sha256": "005059dbd908e8a3929b1ba37833ad9d25a13156e03434b6fc0159ce651e0db1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 공기기계설비",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 174,
+      "source_id": 924,
+      "source_sha256": "deb7aa7d21770bc45812e7754184681fb76e7a6aee300393af8166dae86884b5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2020:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

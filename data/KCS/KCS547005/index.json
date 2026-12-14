@@ -1,0 +1,36 @@
+{
+  "code": "KCS 54 70 05",
+  "latest_key": "2018-08-30-3093",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b84b6540f3d09291af18ead4e1a22198d14e3591233f3de58a596658bfcf0753",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 54 70 05",
+      "derived_sha256": {
+        "catalogue": "bbcffb8e9a7e3d0c347a4df82f5717a8021905492aa802c26b0fbb15a7abf670",
+        "keywords": "c90a5e42860feb63671a79e7c5a552e831b7bfaf4f2eac8d19de034bb51e0031",
+        "references": "1628fc78e7078330e2cc49e66ab04be5cc6111321f72e72bc089eadc8543804f"
+      },
+      "effective_date": "2018-08-30",
+      "key": "2018-08-30-3093",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "5678d379affe1c635b47040f6cd933d70b2b5acb509569969d4e10d8581119ad",
+      "markdown_sha256": "5678d379affe1c635b47040f6cd933d70b2b5acb509569969d4e10d8581119ad",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "아치댐 콘크리트배합공",
+      "normalization": {
+        "API label and title": 1,
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-08-30",
+      "ruleunit_count": 52,
+      "source_id": 3093,
+      "source_sha256": "028f88668c6a39717c5be947d61b6251e90234cc976227ed763d24168a0859c9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2054%2070%2005:2018-08-30",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,45 @@
+{
+  "code": "KCS 57 70 40",
+  "latest_key": "2017-08-23-920",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "69179af3555db33194d13dbaec2eba399cca5d734ead6215fe238cdea86f8055",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 70 40",
+      "derived_sha256": {
+        "catalogue": "aa768db5178f1b1c159843b5fa0e703aaec6940813d38cadb49a59fbdc21041a",
+        "keywords": "6c3ec36e5ea242d770ae797b8499ac37b676c938e2bd6b832180262d0abe47d9",
+        "references": "c1c90192429a81707ce44883ed264c786133a32c1a55d4fcafa927bd194543f3"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-920",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f6e7a875be94c9ec9c7c80c5313c762d2073602edb46d8cd6e58aebab4f0c405",
+      "markdown_sha256": "5e6fa68fc56f83215d33cacf554f308ed442337a44bb2326c9db39493aa5bd5b",
+      "media": [
+        "06f1594d647ffa8284146f72d4a1ba24344510b2a5e8ba58f0e9cb4e4837b833.gif",
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "3873272d9a30e4ac544e2943a248441d452546693c8273425731d5289d593b59.gif",
+        "3a981b830ccadb2d386b11bc0a53098955a66396bcef0929f80d3ae0f57cdc1c.gif",
+        "3cf992026622a09fbc5b9a29c6adc6c93990ed41f0d31603df72ceb09461111d.gif",
+        "428bb03199b62d9673dcc749bbd817ac66fb67f2be3d9a3724c96480ccf69210.gif",
+        "799a819cc65ad3db9b96a00ecadfaca13be1ce55e25ce68c0180085586637c4d.gif",
+        "be2c99075ee817df77a6a17b757e178fdd1910bbd4e964f8905db81ad0d84ac0.gif",
+        "ee1d02ab740ea9572bb209a7ea76207aa9ad85dfc9a95651b296f407fb82184d.gif"
+      ],
+      "media_occurrences": 10,
+      "name": "상수도 쉴드TBM공사",
+      "normalization": {
+        "matching printed section number and visible title": 6
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 359,
+      "source_id": 920,
+      "source_sha256": "2b2aa3f55c69d179af9994603fd28ea1ffffcfb7f3981b16cb7baac262cb5a77",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2070%2040:2017-08-23",
+      "table_count": 9
+    }
+  ],
+  "schema": 1
+}

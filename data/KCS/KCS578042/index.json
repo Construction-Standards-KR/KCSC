@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 42",
+  "latest_key": "2017-08-23-929",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8bba6f9392daef3c1dafbdfa36398a8e5da10d4f82fb240d6e8382ed0614217e",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 42",
+      "derived_sha256": {
+        "catalogue": "59da273bc5e50fad683f7e712093fb52653940d2815c7af075fb84ce181550cf",
+        "keywords": "a65b07afe512be46dc44a141c1a73153c9f1040b167269c5e13903122aeb3264",
+        "references": "0c6510a7c969f4fd8f7871fe32bf019c5286d2ea8b099213864f94e003559112"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-929",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "25e14865dedf6375966b8b6678d41e573f7911bd61077a5805737c642a830eec",
+      "markdown_sha256": "25e14865dedf6375966b8b6678d41e573f7911bd61077a5805737c642a830eec",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 응집설비",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 92,
+      "source_id": 929,
+      "source_sha256": "4bbf8b6d075fd99196dfe39f9b1e758d4f6a58a0e5991f827c038c04c6608555",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2042:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

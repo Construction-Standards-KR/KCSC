@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 45",
+  "latest_key": "2017-08-23-930",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "06d1e9dca494c4d9ab676c8dafc2e6f9eca5088fb6e46705314b7e6fee24a64b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 45",
+      "derived_sha256": {
+        "catalogue": "be885307ac9542bca8e382fe2661187e96f7b206ef5068d71b0cd1d0fdd8fe85",
+        "keywords": "49835a8f94b38261b3d1b095804765129564bc71c03bb4d0164b4b64c4ebf966",
+        "references": "1e82b41e255b5784bb9117b435d798db479edbcc65254bf547dee244ace921e2"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-930",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "79ed0a65120202168e9774f3f358e72ee2a1ef16c8519c96378088d2051e14e0",
+      "markdown_sha256": "79ed0a65120202168e9774f3f358e72ee2a1ef16c8519c96378088d2051e14e0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 슬러지수집설비",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 176,
+      "source_id": 930,
+      "source_sha256": "0103cc08c233b4edfe6c4b75f64d4ea09267e8f10f5c279be6a92577f3eaa191",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2045:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

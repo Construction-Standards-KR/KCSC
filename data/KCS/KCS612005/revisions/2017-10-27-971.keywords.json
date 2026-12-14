@@ -1,0 +1,89 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS612005",
+    "key": "2017-10-27-971",
+    "revision_date": "2017-10-27",
+    "source_id": 971
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS612005_01",
+      "keywords": [
+        "공통사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS612005_0101",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS612005_010101",
+      "keywords": [
+        "적용범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS612005_010101_01",
+      "keywords": [
+        "적용범위",
+        "시방서",
+        "관로",
+        "맨홀",
+        "우수토실",
+        "토구",
+        "물받이",
+        "우수",
+        "오수",
+        "집수받이",
+        "연결관",
+        "하수관로",
+        "공사",
+        "시공",
+        "현장",
+        "세부사항",
+        "전문시방서",
+        "공사시방서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS612005_010102",
+      "keywords": [
+        "적용기준",
+        "시방서",
+        "단체표준",
+        "동등이상",
+        "규격"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS612005_0102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS612005_0103",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    }
+  ]
+}

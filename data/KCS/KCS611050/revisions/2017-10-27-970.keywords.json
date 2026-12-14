@@ -1,0 +1,169 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS611050",
+    "key": "2017-10-27-970",
+    "revision_date": "2017-10-27",
+    "source_id": 970
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_01",
+      "keywords": [
+        "옹벽"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_0101",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_010101",
+      "keywords": [
+        "적용범위",
+        "시방서",
+        "부지",
+        "옹벽구조물",
+        "시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_010102",
+      "keywords": [
+        "시방절",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_0102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_0103",
+      "keywords": [
+        "시공",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_02",
+      "keywords": [
+        "돌쌓기"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_0201",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_020101",
+      "keywords": [
+        "적용범위",
+        "시방서",
+        "비탈면",
+        "자연석",
+        "석축",
+        "시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_020102",
+      "keywords": [
+        "시방절",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_0202",
+      "keywords": [
+        "재료",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_0203",
+      "keywords": [
+        "시공",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS611050_0301",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_030101",
+      "keywords": [
+        "적용범위",
+        "시방서",
+        "설계도면",
+        "철근",
+        "부대품",
+        "콘크리트",
+        "블록쌓기",
+        "시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_030102",
+      "keywords": [
+        "시방절",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_0302",
+      "keywords": [
+        "재료",
+        "토목공사",
+        "표준일반시방"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS611050_0303",
+      "keywords": [
+        "시공",
+        "토목공사",
+        "표준일반시방"
+      ]
+    }
+  ]
+}

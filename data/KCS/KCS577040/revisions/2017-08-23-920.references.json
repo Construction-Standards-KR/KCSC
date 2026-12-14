@@ -1,0 +1,64 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "3.3.8"
+      ],
+      "source_code": "KCS577040_030208",
+      "target": {
+        "appendix": "",
+        "book": "KCS577040",
+        "code": "KCS577040_030308",
+        "id": "KCS577040_030308",
+        "kind": "section",
+        "revision": "2017-08-23-920"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "3.3.8",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS577040_030208",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS577040",
+          "code": "KCS577040_030308",
+          "id": "KCS577040_030308",
+          "kind": "section",
+          "revision": "2017-08-23-920"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS577040",
+    "key": "2017-08-23-920",
+    "revision_date": "2017-08-23",
+    "source_id": 920
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "그림 3.4-1",
+      "is_range": false,
+      "kind": "figure",
+      "reason": "target_not_found",
+      "source_code": "KCS577040_030401_03_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "figure",
+        "marker_family": "",
+        "number": "3.4-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

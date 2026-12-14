@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 25",
+  "latest_key": "2017-08-23-925",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d0d9412737da9557caea40ed50a747279146ae070dadfcf8fa12ded937583567",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 25",
+      "derived_sha256": {
+        "catalogue": "c0f1f233009427a54a05eb71374d6686adf248f814ab05afe0017af9603916fa",
+        "keywords": "f4247a03c47403f3275906d63af2441478ef348aaf751d68c01fd7db9581b0a6",
+        "references": "8f048e4218d38446100b03e1811058f09d995a05f353e638b9ded46836fd3eec"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-925",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "ac78499f916b6417bb2659c7105f82a475baf1bd12b49495b311b331ca41693a",
+      "markdown_sha256": "ac78499f916b6417bb2659c7105f82a475baf1bd12b49495b311b331ca41693a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 운반하역기계설비",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 136,
+      "source_id": 925,
+      "source_sha256": "7cbadc72d2124e1ebf85b0490c334ab7669bbb975500bd0bbd86ba8baaa49c23",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2025:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

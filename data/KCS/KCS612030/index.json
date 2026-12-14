@@ -1,0 +1,38 @@
+{
+  "code": "KCS 61 20 30",
+  "latest_key": "2017-10-27-976",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c5d377f8bfb6a9206e5a32f5cd8887d681d135b0e44da4cd83c4294c2f60da5f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 30",
+      "derived_sha256": {
+        "catalogue": "d1e682269da3877c3d5551c3e369e880b8097b62350d72de2f4507e72518f7aa",
+        "keywords": "42340023a510f16dd62c5375b7a4761efe7aa5190a262fd12793db79c9b2262b",
+        "references": "8becc31531e74166cae28bdd1c4d5e51f631c222e39faa26e0a155a2dabc2304"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-976",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "34c4029f76c07dad9f8218aa02af748678693545df72dc5173860574204af29d",
+      "markdown_sha256": "de37f6dd6aa8cf155c8fc7b7bb68dfbf9eeeb519fdd0c8803aa4563d2e37a0c6",
+      "media": [
+        "64383031d3bc1fad321e8fd3b5399dea04a1b33edb5b30c6ff093de6ceb56ccb.png"
+      ],
+      "media_occurrences": 1,
+      "name": "하수도관 부설공",
+      "normalization": {
+        "matching printed section number and visible title": 3,
+        "short section title confirmed by direct body block": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 71,
+      "source_id": 976,
+      "source_sha256": "1db536167d2d1e9747a99ee24551826dc2b1f919662925c4c8071d7fe1ba57e7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2030:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

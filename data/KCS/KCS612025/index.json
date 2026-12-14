@@ -1,0 +1,39 @@
+{
+  "code": "KCS 61 20 25",
+  "latest_key": "2017-10-27-975",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ba42b0a84338b44211f2b7fd217b258be1c784a7fbf6eca7d38483aa0089c459",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 25",
+      "derived_sha256": {
+        "catalogue": "b405b3cb2bd897b8c3b3ed7366440ddc25babf411f84df84e3703cbe0c43e9ae",
+        "keywords": "4a0521e3c5477753b704ee90b59c9c9bfc793e5d2d0b093a9378812d0861c5ca",
+        "references": "e5cecca81a77a19bb34f8fb89c5579a3adae17582c88b480f72053504f8f7ae4"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-975",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6c03b4ed91294c24ba8e1055cfd6117af080406867935fedefa2e09e10920429",
+      "markdown_sha256": "344155fd1f1dc369a58579f43e4c09f8fb24db7a693d1c03d5ed3232a1518597",
+      "media": [
+        "7b89512f7073e39a5b70d8c73a327a95268d99d29a67405017dc36ad66a9ea94.png",
+        "922a0faa98aee35be9b608d21297b0623a6006dee5dceab3cfcc5998617a6fe3.png",
+        "9f5ec99bb9bfe3501aaab832a2e5feaba37b18b2f29e38a53dbd9dc289a6c974.png"
+      ],
+      "media_occurrences": 3,
+      "name": "기초공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 39,
+      "source_id": 975,
+      "source_sha256": "624936c549609f82fe2315422a6f94db4e2af1c93eb052fd957b24c002590b22",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2025:2017-10-27",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

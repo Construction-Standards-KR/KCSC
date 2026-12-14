@@ -1,0 +1,180 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KCS 54 50 05(1.4)"
+      ],
+      "source_code": "KCS547005_0103",
+      "target": {
+        "appendix": "",
+        "book": "KCS545005",
+        "code": "KCS545005_0104",
+        "id": "KCS545005_0104",
+        "kind": "section",
+        "revision": "2018-08-30-3090"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 54 50 05(1.5)"
+      ],
+      "source_code": "KCS547005_0104",
+      "target": {
+        "appendix": "",
+        "book": "KCS545005",
+        "code": "KCS545005_0105",
+        "id": "KCS545005_0105",
+        "kind": "section",
+        "revision": "2018-08-30-3090"
+      }
+    },
+    {
+      "evidence": [
+        "3.1과 2.8"
+      ],
+      "source_code": "KCS547005_020301_02_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS547005",
+        "code": "KCS547005_0208",
+        "id": "KCS547005_0208",
+        "kind": "section",
+        "revision": "2018-08-30-3093"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 54 50 05(2.7)"
+      ],
+      "source_code": "KCS547005_0206",
+      "target": {
+        "appendix": "",
+        "book": "KCS545005",
+        "code": "KCS545005_0207",
+        "id": "KCS545005_0207",
+        "kind": "section",
+        "revision": "2018-08-30-3090"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KCS 54 50 05(1.4)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS547005_0103",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS545005",
+          "code": "KCS545005_0104",
+          "id": "KCS545005_0104",
+          "kind": "section",
+          "revision": "2018-08-30-3090"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 54 50 05(1.5)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS547005_0104",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS545005",
+          "code": "KCS545005_0105",
+          "id": "KCS545005_0105",
+          "kind": "section",
+          "revision": "2018-08-30-3090"
+        }
+      ]
+    },
+    {
+      "expression": "3.1과 2.8",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS547005_020301_02_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS547005",
+          "code": "KCS547005_0208",
+          "id": "KCS547005_0208",
+          "kind": "section",
+          "revision": "2018-08-30-3093"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 54 50 05(2.7)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS547005_0206",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS545005",
+          "code": "KCS545005_0207",
+          "id": "KCS545005_0207",
+          "kind": "section",
+          "revision": "2018-08-30-3090"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS547005",
+    "key": "2018-08-30-3093",
+    "revision_date": "2018-08-30",
+    "source_id": 3093
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "3.1과 2.8",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS547005_020301_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "03",
+          "01"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "KCS 14 20 10(2.1.5)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_revision_not_available",
+      "source_code": "KCS547005_0204",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KCS142010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 10 20",
+  "latest_key": "2017-10-27-964",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f71eebfa516cf1d926878abc515341a4e559ae2dc39f8c442fe5f86def4350b6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 10 20",
+      "derived_sha256": {
+        "catalogue": "f9a33182fa46d1f1c246603c49a60c327818d34540b5580e274c5a12b3accd8c",
+        "keywords": "567e95319e56bf88499cdf7ed2850b60cdfcfb1a14b8612a1999bba95e931cae",
+        "references": "9af3c18369935534f75e0866a9e8270bb3e7a7a570d30cfadd751b5ab429a659"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-964",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "de01e9013edf8601af69ebb1bb50911ca908646a938051bc3c5aa3537ae01788",
+      "markdown_sha256": "de01e9013edf8601af69ebb1bb50911ca908646a938051bc3c5aa3537ae01788",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "품질관리",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 94,
+      "source_id": 964,
+      "source_sha256": "737fb818ef64b2c36e667aa2b19bfaa4b408725bee985b222f8332f912d3a527",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2010%2020:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

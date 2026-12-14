@@ -1,0 +1,45 @@
+{
+  "code": "KCS 61 20 20",
+  "latest_key": "2017-10-27-974",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "480cbacba162d6a32973ad9be0a2263d701dfd9c9628836ffe78df778a050ff3",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 20",
+      "derived_sha256": {
+        "catalogue": "1c742ccf73cc5ae84808a7e825358fb50b40aecb2043a29887e8db302c67c90a",
+        "keywords": "deb9b3dcf2d5893ef0e5f9dc306159e4e152e56f915e818aa3fba082ac9740a6",
+        "references": "058f09362179516dc6d80788cdec37a96803fc78d50a9d16c3ec682a30805305"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-974",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3043e8846c4056aeda540e8c7388fbf47b4fb209922db7d9c86835271b53561f",
+      "markdown_sha256": "30645fc119c0e2dadfae6140a516cf03c7354b1ca3b536613b2a6a507b61c067",
+      "media": [
+        "0b701aac105d366c1e3e30e1f18f8a3563a67ee9f6bf79d440dc49f13ac406b3.png",
+        "12ad41f5336924df6e1c278a005c12b2bed83a4c0035d855158ee9e2a22c8dbf.png",
+        "1e87eff8ed6b270d741d2ae213a674f2b45b34aeaf715a66b2a19bac2396d9ad.png",
+        "4b7da8f4625ad5b7fd977e66d46b4391be40ac24558347715c15495f4d5bafa4.png",
+        "7b50190ee4aa937a0bf039aa4288b48517b3883743f4eb602d964ccf5aa74930.png",
+        "94bc44047cd527266539c534549b133cdb1c2b7dcff58ea1f7e5a317c2ecded8.png",
+        "e92769f861af08fcc95efe17a24809db09dbff7d3165d44d42fb2db3ad59ffa8.png",
+        "ec610d82261be282b805f764c5a4da3753a1e24140db71c80b5a250022a210c3.png",
+        "eea4102725875ab655a700e039dcfd5f772605f303888a62f4c07ce000f7239b.png"
+      ],
+      "media_occurrences": 9,
+      "name": "터파기 지보공",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 264,
+      "source_id": 974,
+      "source_sha256": "1a516f06f66dfc017b13c43755ac636adcce8df691294227f3260bba2b5ccb01",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2020:2017-10-27",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

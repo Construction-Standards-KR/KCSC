@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 20 10",
+  "latest_key": "2017-10-27-972",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f8a138802577ee2ef864b29f52cfdef177845f111fcb42534e4ff0d87d527e93",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 10",
+      "derived_sha256": {
+        "catalogue": "7a67bdcafa8bc79847953cae573d91be228f3a2c474eafef39c25b0f29fa14f4",
+        "keywords": "7d2261668f44d30582fed45cf89e4aa14501c5b8c4e2aee26a9189cd598257f1",
+        "references": "b6ee0ba6c2588eeb73cce73e6462a785bfb08c823c5f8d729cb8428da9274891"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-972",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7ea97f96746d547dd9cc6bbaaef6404b4a292c66248770c271ea2b794412e9e0",
+      "markdown_sha256": "7ea97f96746d547dd9cc6bbaaef6404b4a292c66248770c271ea2b794412e9e0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "관의 취급, 운반 및 보관",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 69,
+      "source_id": 972,
+      "source_sha256": "5f8f7867b186ea36970040d6e4a27bae536ac9908ba2f1fc231b56a23c28afb9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2010:2017-10-27",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

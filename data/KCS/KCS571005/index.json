@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 10 05",
+  "latest_key": "2017-08-23-883",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "473008869a5b78855b903e3ca0c5f6146703798d99bb21d16c4071d994388b2c",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 10 05",
+      "derived_sha256": {
+        "catalogue": "459c1f805065c9671e61221f50993ebbaa711d2500f487e3355032ca816a6b40",
+        "keywords": "752d67326bb6e74b72ca5b56a476a23a985dbdbd323aa419ae755f64fa95dd71",
+        "references": "88f77e51d4a4028bdb56302fd1ab1e4bb3fafd64d0e738587052118c978d2338"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-883",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7df60381d0bd4deb0353a023f30a59b97a58c83e6b8006cda2ffccaeb0bd31e4",
+      "markdown_sha256": "7df60381d0bd4deb0353a023f30a59b97a58c83e6b8006cda2ffccaeb0bd31e4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 공통사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 50,
+      "source_id": 883,
+      "source_sha256": "1c634d10ccc88ee7275b26d30d32d9ededc0e4fa0e984c50a6a2d0e0bd3fddf2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2010%2005:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

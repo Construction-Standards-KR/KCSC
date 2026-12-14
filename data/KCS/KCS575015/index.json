@@ -1,0 +1,53 @@
+{
+  "code": "KCS 57 50 15",
+  "latest_key": "2017-08-23-908",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "11325a5782bc38c9850a11eb1464fa907b276ecfb7f10144d2aa0e183216394f",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 50 15",
+      "derived_sha256": {
+        "catalogue": "7e949f6295a32b81e9958a567ef2d0f8ab1684747a71c7972a5cfac0b273e5ce",
+        "keywords": "9b841424530a4d89b78c303ba29772e386ddc7df4da8da025497370dc85aaeb0",
+        "references": "ef24cff0fe7b9d5a3070de8edb39791a216069bd5f075db7c70aef9d36c27ca8"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-908",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "2a552978d9b3f4151ea83cc3788981984cab79246f35f8e59897495faf17497b",
+      "markdown_sha256": "72875a5936a007238deb6e13762bc3ec6301c975304a4b076042c254aff2f9b2",
+      "media": [
+        "01050764b4383877c5c44f34b044046f6422fd2ea727baab5b600fe2791f4d01.png",
+        "24389131b9a5101cea28dc1eacde2052804ebe6ce58980007458a070656a974e.png",
+        "2856500ada639a4dca353d49dd2dae06cb0708ae8952d9d99d784279a4de4283.png",
+        "4d9f603c2ca1e4d7e2490d39c4b719a4cb1f74f4a6ad2065fc7999ecb75a9eab.png",
+        "4dc6b7bc38a89338ce57f0667bb244e07d22f1b4020eaf6b592d8c8951f4d3eb.png",
+        "58a549ad3143ccb3d85f3c74c9d7dc056bd51040f7c42855ece58e3f9e526bb3.png",
+        "792301a9519e713ff23568dcbdb5365ec63a25584d4b20720d28cd9be14f0ad5.png",
+        "79b89d2b75cc5945c588d066ea90525d2f754d7aacc80aa6a9c8a90e938f637a.png",
+        "7bd1158d52fd9c0a1e17d8b0bf62b0ee3a67b5aefaacbd14afd291fc0cf76986.png",
+        "834f4d1e0ca32116c58a96c592be34e320b1d9b846e9935a4333b27d8d7c1585.png",
+        "851c00acf6c19dae5548ef84efa596dde6214d2f67e6407ec44c7d74bfb12964.png",
+        "a08a51fa65f5873928a16c14a89a575f1824b17addfc483617c11f9e4aed11ad.png",
+        "a6762817f61e3bbb0838d1c6a5625a0117888058016a539e13c704241470918a.png",
+        "bfd90806749a5b9b3b90e44eaff9f37fb077920d25f55ec68da9c61b1345750a.png",
+        "d954be666afe3df271ab8ff439206c382685c688b37941daeb4982eb177b6797.png",
+        "d9d808a108756b427d7f35cb42f5a87859372a18a8dca5a88e83e2a575c77c09.png",
+        "e37de26df60176d6e66e2d3ab55d74fb34f96f0cff4a9c5af12665280eb35891.png"
+      ],
+      "media_occurrences": 17,
+      "name": "상수도 불용관 정비 및 누수복구공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 81,
+      "source_id": 908,
+      "source_sha256": "63bfa2745d904d1e3f943f086fa4c99d4277f140ff852853139a0b7cf0053160",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2050%2015:2017-08-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

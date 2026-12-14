@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 50",
+  "latest_key": "2017-08-23-931",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "74aae364ed5d99e9a04f3b3d83756be04716fcee20cebe75243fd22fd3206250",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 50",
+      "derived_sha256": {
+        "catalogue": "ed53b9a1a11d26add524e42a0489597549bf7a2fb560593ed0a1fc4da1414b7b",
+        "keywords": "74b7ea25d255698fb8bff9db195a49bd616c32c7604e4d09d513d3fb1775da1c",
+        "references": "fd98fe6b59b745b62fd41a917bb47d25d55ca1859a0e4cdfcdf90d323e621815"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-931",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "4860f8f541e0a2c9e3878bc9065594486d7bf3643b2fb0785ee3ca029d5e18ce",
+      "markdown_sha256": "4860f8f541e0a2c9e3878bc9065594486d7bf3643b2fb0785ee3ca029d5e18ce",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 탈수설비",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 122,
+      "source_id": 931,
+      "source_sha256": "0cad684cb130d443812768bf83ae10d40e69b1c55866526fee036b0bd5413a12",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2050:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

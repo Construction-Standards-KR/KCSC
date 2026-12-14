@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 20 05",
+  "latest_key": "2017-10-27-971",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eacd4e9078afc9b9a686243491e1ed6e6f29cb3f9db1ddb279a5b697c1ffba5b",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 05",
+      "derived_sha256": {
+        "catalogue": "16ce2cfb73ce6fda7ff36a3e7bf0d941ee7fde4890d9b7ab43ae2026cdaeae68",
+        "keywords": "9567cb027815d7208db18bc074fa96d804b9d911332ec09c0290bb9a88a2f2db",
+        "references": "fa1e72ad8f8a8e5fa84542d56c7f1155b4eb13cb281f5e1322a8fa2b1e30f1e4"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-971",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "13e4511536bb7b055d5d314c2984218696265d655e5c9f107e9c4ca5db0aefde",
+      "markdown_sha256": "13e4511536bb7b055d5d314c2984218696265d655e5c9f107e9c4ca5db0aefde",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 2,
+      "source_id": 971,
+      "source_sha256": "7dcf308b7c0c6d9fbbf357e46d328d052172b0d69a6b43195d3edd1e93f2743c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2005:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

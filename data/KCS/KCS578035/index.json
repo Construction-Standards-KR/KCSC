@@ -1,0 +1,35 @@
+{
+  "code": "KCS 57 80 35",
+  "latest_key": "2017-08-23-927",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f4c3ce7eb36fb3c15be56307c1ef74f6d078c55f102cccbe8dc15f1e2a34c58d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 57 80 35",
+      "derived_sha256": {
+        "catalogue": "754115b50da8b4f8962cd4c60d08760d1263738c000432ca2449815e8f95293f",
+        "keywords": "c9feb4db698bb437c474c3035817ddda0a5d3b397d0c1f3d5ae24b4c3dd1d0e9",
+        "references": "74248bd21927f8f74ac453ef6ae78a5bda7522e5a947840968748621ab7cc1c9"
+      },
+      "effective_date": "2017-08-23",
+      "key": "2017-08-23-927",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7313bf3c95c82280f72b0a3573056160a1f79c6fb24064630ec3935e25a207fe",
+      "markdown_sha256": "7313bf3c95c82280f72b0a3573056160a1f79c6fb24064630ec3935e25a207fe",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "상수도공사 염소주입설비",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-08-23",
+      "ruleunit_count": 196,
+      "source_id": 927,
+      "source_sha256": "dae640123b0bf54ffb311fa4667412696064a7a3d87ef8ecb57559a364a592f4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2057%2080%2035:2017-08-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
