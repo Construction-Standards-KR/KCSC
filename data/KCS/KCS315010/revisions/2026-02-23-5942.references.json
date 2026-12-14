@@ -1,0 +1,32 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS315010",
+    "key": "2026-02-23-5942",
+    "revision_date": "2026-02-23",
+    "source_id": 5942
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 3.6-3",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KCS315010_030602_01_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "3.6-3",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

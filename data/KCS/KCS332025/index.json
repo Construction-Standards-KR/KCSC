@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 20 25",
+  "latest_key": "2026-02-23-5848",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9215e39191eb319f10127a76cf69828b8c40cb5068df32636105a1455d09b104",
+      "api_updated_at": "2026-02-24T09:11:44.209745",
+      "code": "KCS 33 20 25",
+      "derived_sha256": {
+        "catalogue": "9e7e757bd9329af06f48af07e4f00f75979863a01c0844ea22e7d8b1bb29732b",
+        "keywords": "6e192d0399f83c5d96566fb9e02e8737f414b58c524a7a8c676eebbafcb61820",
+        "references": "339647bf692342fb5d0b5bcf00bfbc17fb3ec7f24d1c7a8047e3f8a7fcc421cc"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5848",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "83cacca4c7d91f27223a7d3f9541c1ec327c6d9cf41b29a4bb673d62185602f8",
+      "markdown_sha256": "83cacca4c7d91f27223a7d3f9541c1ec327c6d9cf41b29a4bb673d62185602f8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공기공급 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 127,
+      "source_id": 5848,
+      "source_sha256": "5e3e54729381cf0223e3485e89d8f2d3938c4087fea774346853e2879fc9efa6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

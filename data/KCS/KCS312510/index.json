@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 25 10",
+  "latest_key": "2026-02-23-5927",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ee3f3d8821ff29612849a0444cbf18baa879b91cc2873021a71412db185cce53",
+      "api_updated_at": "2026-02-24T16:18:11.378628",
+      "code": "KCS 31 25 10",
+      "derived_sha256": {
+        "catalogue": "8a9d3362aadbfdcd4e1fc53eac1f2db90f6a51ab02d4593c7644dc2fba72a51c",
+        "keywords": "65e8481263eedc815c6a8d71eb9f3726b5c1c9f0be74bf2d6e4f9a93eea43b4e",
+        "references": "f9063d8ae93cb5ee9b481cb91f9e5b3201cf8e81c333cfba484f7de1a90a3408"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5927",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3610394896dd029551f060c8591cc039e5ba3083dc6ef6b42e8f64ca32c51682",
+      "markdown_sha256": "3610394896dd029551f060c8591cc039e5ba3083dc6ef6b42e8f64ca32c51682",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "열원기기 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 438,
+      "source_id": 5927,
+      "source_sha256": "b9c1ecb07c21bb27e8de171b14e806772c98690d8fec6f700f759d41f37b33d8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2025%2010:2026-02-23",
+      "table_count": 30
+    }
+  ],
+  "schema": 1
+}

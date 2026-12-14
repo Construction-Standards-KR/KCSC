@@ -1,0 +1,35 @@
+{
+  "code": "KCS 11 20 20",
+  "latest_key": "2025-12-24-5769",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "68464c2a5b2a9c2d2536f4ea7fd47c1623549efb32ba5c02260bf6c3a5f0a212",
+      "api_updated_at": "2025-12-30T10:59:39.949846",
+      "code": "KCS 11 20 20",
+      "derived_sha256": {
+        "catalogue": "e5d2685a389541b1faaff2eaf0e7f1c283b342b8185011bd4542a3eb9e93021b",
+        "keywords": "f1cfb6dee0572e6958727c8483fa0cca73238d8cc2f4db427584b8657aa7bf5d",
+        "references": "ba4b0bb316ab0f168cfe1f649306dfd209010739071cbea815fe65e80b3fde23"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5769",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6df914fa88c376433addee88bfcecb1517be04e074eba91d38b11acc9685770d",
+      "markdown_sha256": "6df914fa88c376433addee88bfcecb1517be04e074eba91d38b11acc9685770d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "쌓기",
+      "normalization": {
+        "discarded split nonbreaking-space artifact immediately after a table": 1
+      },
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 256,
+      "source_id": 5769,
+      "source_sha256": "f77edd13caa26f5c3d49bb75883c095a3b4f4d673107d0740a84d95a2b55a73f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2020%2020:2025-12-24",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

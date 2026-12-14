@@ -439,8 +439,7 @@
           "source_id": 209
         }
       ],
-      "reason": "API sort 10: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS107005": {
       "history": [
@@ -848,8 +847,7 @@
           "source_id": 216
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS112025": {
       "history": [
@@ -1185,8 +1183,7 @@
           "source_id": 224
         }
       ],
-      "reason": "API sort 196: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS113035": {
       "history": [
@@ -5201,8 +5198,7 @@
           "source_id": 256
         }
       ],
-      "reason": "1 unreviewed source structure warning(s)",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS243105": {
       "history": [
@@ -6332,8 +6328,7 @@
         "source_id": 4209
       },
       "past_bodies_not_collected": [],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS292100": {
       "history": [
@@ -6497,7 +6492,7 @@
           "source_id": 383
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
+      "reason": "API sort 41: fragmented text after a table lacks a safe reconstruction",
       "status": "compiler_review"
     },
     "KCS312015": {
@@ -6548,8 +6543,7 @@
           "source_id": 384
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS312020": {
       "history": [
@@ -6591,8 +6585,7 @@
           "source_id": 385
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS312025": {
       "history": [
@@ -6676,8 +6669,7 @@
           "source_id": 387
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS312515": {
       "history": [
@@ -6795,8 +6787,7 @@
           "source_id": 158
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS313010": {
       "history": [
@@ -6838,8 +6829,7 @@
           "source_id": 390
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS313015": {
       "history": [
@@ -6881,8 +6871,7 @@
           "source_id": 391
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS313020": {
       "history": [
@@ -6966,8 +6955,7 @@
           "source_id": 393
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS313030": {
       "history": [
@@ -7001,8 +6989,7 @@
           "source_id": 159
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS313510": {
       "history": [
@@ -7196,8 +7183,7 @@
           "source_id": 397
         }
       ],
-      "reason": "API sort 213: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS314000": {
       "attempts": 3,
@@ -7259,8 +7245,7 @@
           "source_id": 419
         }
       ],
-      "reason": "API body contains text outside supported paragraph/table blocks",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS315015": {
       "history": [
@@ -7360,8 +7345,7 @@
           "source_id": 424
         }
       ],
-      "reason": "API sort 116: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS316015": {
       "history": [
@@ -7611,8 +7595,7 @@
           "source_id": 422
         }
       ],
-      "reason": "API sort 12: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS317020": {
       "history": [
@@ -7712,8 +7695,7 @@
           "source_id": 401
         }
       ],
-      "reason": "API sort 144: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS317515": {
       "history": [
@@ -8039,8 +8021,7 @@
           "source_id": 162
         }
       ],
-      "reason": "API sort 2: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS318030": {
       "history": [
@@ -9966,8 +9947,7 @@
           "source_id": 445
         }
       ],
-      "reason": "API sort 2: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS332015": {
       "history": [
@@ -10117,8 +10097,7 @@
           "source_id": 448
         }
       ],
-      "reason": "API sort 2: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS332030": {
       "history": [
@@ -10168,8 +10147,7 @@
           "source_id": 449
         }
       ],
-      "reason": "API sort 2: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS332035": {
       "history": [
@@ -10211,8 +10189,7 @@
           "source_id": 176
         }
       ],
-      "reason": "API sort 75: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KCS332040": {
       "history": [

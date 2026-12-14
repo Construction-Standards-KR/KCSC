@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 20 30",
+  "latest_key": "2026-02-23-5849",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c395d01980c0a0a65a1f16b7722f17d2c23e709cb510ccbc8d810ff304879c3d",
+      "api_updated_at": "2026-02-24T09:15:01.575768",
+      "code": "KCS 33 20 30",
+      "derived_sha256": {
+        "catalogue": "b712a315546996db0e517b74cbf74ab340b7f6e5f9095ff9c9e021653f3565e4",
+        "keywords": "5a76f6538c5f02ce90c037bd0a1900bd7dfb2ab52cc8f244cced6adb4126b6bc",
+        "references": "91459dc900aff05ccba3143574c127a9eaba52efaaec2b7ea65da3fffe361f5e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5849",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "96f340e61c67e84511232d27f16d55854dd7a14e82fdad7a256f1773610366ab",
+      "markdown_sha256": "96f340e61c67e84511232d27f16d55854dd7a14e82fdad7a256f1773610366ab",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배출가스처리  설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 273,
+      "source_id": 5849,
+      "source_sha256": "73687482d1d7f58f41785cbd2c9b395f8a7e855316c80d22e930a86a9096038f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2030:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

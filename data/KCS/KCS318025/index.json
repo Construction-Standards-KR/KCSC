@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 80 25",
+  "latest_key": "2026-02-23-5958",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "17fe6c272c9d29c7f15035f3a95b29f5f509398176ba078960efa217733adbf6",
+      "api_updated_at": "2026-02-24T17:45:17.945051",
+      "code": "KCS 31 80 25",
+      "derived_sha256": {
+        "catalogue": "e64fc0349a0770008b87ba722e361339a95cb0742d8147c9590a14780b76a5f0",
+        "keywords": "1e467aa3c82abe5cafa8011ab3ea846a3e4b386c887e51cf93ed87cff898f58a",
+        "references": "16705a034eb4d53411f67818f251d7c79753e380c3fb8bf7d218b0eac7f5605f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5958",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7c22cd5d3a1b2a3c609b9ed1e8a71b25019a4e0848acd96a3fdf19f866169dab",
+      "markdown_sha256": "7c22cd5d3a1b2a3c609b9ed1e8a71b25019a4e0848acd96a3fdf19f866169dab",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "물분무 소화설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 12,
+      "source_id": 5958,
+      "source_sha256": "b140b59ef716f1c6e2d7172135fc4c2a53eaa7841b43c91ccd77153be5ac9db8",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2080%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 20 35",
+  "latest_key": "2026-02-23-5850",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae2f4eebcb732786cb8b6996e5f0e8df18104bc5afcce5d2a554ef31935307ab",
+      "api_updated_at": "2026-02-24T09:19:17.577363",
+      "code": "KCS 33 20 35",
+      "derived_sha256": {
+        "catalogue": "67e84840d963f943cd422c1e467a8d1ef1cdcb731025ae95bef2bad807341a32",
+        "keywords": "97c8b0d59d4a3f4bc76a0bf7c374d33cdbee15b993e167c98e5ca069ffd0d11a",
+        "references": "d2b0b925351f8cb766bcb3a2ac201ec83860330cf1e5c91899eadc87d3e1143f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5850",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "cb9d81fe295d9d218c3541e202d602a9448e1e12ff8cc995402609263878bb49",
+      "markdown_sha256": "cb9d81fe295d9d218c3541e202d602a9448e1e12ff8cc995402609263878bb49",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "폐수처리 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 173,
+      "source_id": 5850,
+      "source_sha256": "2bf727671dd307505b3df09d0f4ad840bcdd4e33da25128bf2aaf62f8303ef5f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2035:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

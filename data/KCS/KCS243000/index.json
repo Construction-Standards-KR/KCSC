@@ -1,0 +1,45 @@
+{
+  "code": "KCS 24 30 00",
+  "latest_key": "2023-09-12-5187",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "fcfb3a5143299fc9250639affddb4c9e74dd594f0153eed1b5aa8e67a147dfce",
+      "api_updated_at": "2023-09-12T17:30:00",
+      "code": "KCS 24 30 00",
+      "derived_sha256": {
+        "catalogue": "b15f03ac417692c671960c3e8a2f2ba52b9a45891fa5b5f070628ea8f6789750",
+        "keywords": "2f45871ebbbb1e7ba68136ff73a0e22ffe299bd8ebd2709f619d7bee67e12454",
+        "references": "e15ab59f1d9a621747f16967a352474876f35bf2156777f7d5dfc541794c8f18"
+      },
+      "effective_date": "2023-09-12",
+      "key": "2023-09-12-5187",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "039343b4ee9c99029619df5e2cd5433b8cfacc36cc6dde6306cf33dfa3e2e791",
+      "markdown_sha256": "cf196193d1eea2110582248b33f7d67c0ceb3e400c4e3e593685b238815f1788",
+      "media": [
+        "119bd9d83466f888664bebc63dae43d91fb2e0ffb7f0d465d0f9a79ea6481eb2.gif",
+        "1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif",
+        "437903d3e01c24595305eea3a0e413cc6f336ffb2d0410a75772e29688e3876b.gif",
+        "6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif",
+        "7a8a3f8e7403566c1324f47f4167ae6dc2ec443b2bbcae2e50e774517535ba8b.gif",
+        "a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif",
+        "afa5c8d248d8047ba95605b9be395f3564f6f60a733a64e9d3dcbdc77ec83f0e.gif",
+        "e496405178479d781f389dadc34a16352dcc16e18fb7c3144d7db0b7203f1dc0.png",
+        "ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif"
+      ],
+      "media_occurrences": 25,
+      "name": "강교량공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2023-09-12",
+      "ruleunit_count": 400,
+      "source_id": 5187,
+      "source_sha256": "770d484ce96d2ddc92fde4814f7ec0cb2536c20d8fc2e390e7ca3277bea17183",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2030%2000:2023-09-12",
+      "table_count": 20
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 75 10",
+  "latest_key": "2026-02-23-5951",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eb7217deef1329db8845abf0c12bd1bad16f002ab6bf66c38903891268402ba2",
+      "api_updated_at": "2026-02-24T17:40:06.328123",
+      "code": "KCS 31 75 10",
+      "derived_sha256": {
+        "catalogue": "777e0023f334d6d47cd8aee98180471bb1f0558c2a9bd1359683c108ba72742f",
+        "keywords": "1a984337398d3fb115d21017ddcee60faba808455ce6d93ee689ea6228619d1a",
+        "references": "93f94be5b2e16dfb5e56eebd42e58b391d488d6f4632a78d74c12af4b758a6d0"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5951",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "52f7dd4e20a7dc27a3c15626f4bef170e061c3627757be6c9b6cc768146db288",
+      "markdown_sha256": "52f7dd4e20a7dc27a3c15626f4bef170e061c3627757be6c9b6cc768146db288",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "엘리베이터 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 190,
+      "source_id": 5951,
+      "source_sha256": "664ff2dd36801a2f6d9ce4d10aa13179b9eb8ddb05e7d921cb2bf362ff9b59ad",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2075%2010:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

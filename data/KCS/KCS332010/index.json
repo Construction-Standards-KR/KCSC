@@ -1,0 +1,35 @@
+{
+  "code": "KCS 33 20 10",
+  "latest_key": "2026-02-23-5845",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6ff58ce3818f05f7ba05c3486bf9215e29d1f7fc04c59f9769ec98645e356c65",
+      "api_updated_at": "2026-02-24T09:01:30.79866",
+      "code": "KCS 33 20 10",
+      "derived_sha256": {
+        "catalogue": "e0281dfacf747a75de48431781c7ff60768d66da4af3f8018412ca2c1cd25e14",
+        "keywords": "229d5f5af54d84dd14cff90a1935e3fe8b27d7569d66d2aac5b8132ef6300b41",
+        "references": "6127c86a1b1d08a055ae62c9d72ab60b51831bbc770fdc48318e789847585cf4"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5845",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "53fe67271f0df6102f3dd84004ae2889a0b9a1e2af9a002fe61c8fe26ff15d88",
+      "markdown_sha256": "53fe67271f0df6102f3dd84004ae2889a0b9a1e2af9a002fe61c8fe26ff15d88",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "반입 및 공급 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 122,
+      "source_id": 5845,
+      "source_sha256": "57b821e6f93a961e1e3dfc3ba69f0e6c14612a0ef39b7f2ddd52a06a3da93e2f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2033%2020%2010:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

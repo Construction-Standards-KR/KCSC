@@ -1,0 +1,32 @@
+{
+  "code": "KCS 31 30 30",
+  "latest_key": "2026-02-23-5935",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "955415caa655ed1c69fec3bc971b14bb057fd9e152944ce564e075ff84134f09",
+      "api_updated_at": "2026-02-24T16:24:28.511939",
+      "code": "KCS 31 30 30",
+      "derived_sha256": {
+        "catalogue": "828a15198b51bf52e764b3b64be205981d908a99662bbdd9ca44dc0caadf2081",
+        "keywords": "72412a0cf388c8a2c71594400c1182e1a0ad79e95265b07a85755dc4d8f28429",
+        "references": "b5c2b5b6fa0ab4a253a11e4581cb4f1ffcddc6e914b6e6d723fb7f47cb813135"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5935",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "15343e780c5b22b9af8a394a44cf16eeabe246a6196f16e659e82213415d0ddd",
+      "markdown_sha256": "15343e780c5b22b9af8a394a44cf16eeabe246a6196f16e659e82213415d0ddd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "오수정화및물재이용설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 187,
+      "source_id": 5935,
+      "source_sha256": "4c5a191dcbe1bd9fd9166aaa3f3350764db963d3e4f653bba3c772a49ea4f1f2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2030%2030:2026-02-23",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

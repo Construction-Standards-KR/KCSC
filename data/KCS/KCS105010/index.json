@@ -1,0 +1,35 @@
+{
+  "code": "KCS 10 50 10",
+  "latest_key": "2025-12-24-5745",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "709eb8c768b818306e99573b58e97f9032e29dd7f1ee9e05ece02effc6f504b2",
+      "api_updated_at": "2025-12-26T08:37:12.804562",
+      "code": "KCS 10 50 10",
+      "derived_sha256": {
+        "catalogue": "14e9b7065be2b4f1b986a93c5a4d9fa86c59f59202922c89f47af29d540442c2",
+        "keywords": "afd5e37cfa3023677a4e9de95bec298578ec7c0c00d7196fa6c23507d1c1ef67",
+        "references": "184de08019f8aabe2d4532201de1c550d296d1c4d0ceff32df22e622afcd7132"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5745",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bed2feaca315db15c712a449c12aa6eb3172573d6381dc049c2f1d3b6631d240",
+      "markdown_sha256": "bed2feaca315db15c712a449c12aa6eb3172573d6381dc049c2f1d3b6631d240",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건설 계측공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 81,
+      "source_id": 5745,
+      "source_sha256": "843f66adb3c1804db54667807bd28f46d19c1f79ffd023688aed96889d3e66cc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2050%2010:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

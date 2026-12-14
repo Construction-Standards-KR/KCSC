@@ -1,0 +1,32 @@
+{
+  "code": "KCS 31 30 10",
+  "latest_key": "2026-02-23-5931",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a1fe0af1dd33c79b5ef89efccd642432f556478974e9f7bd561b4b055512674b",
+      "api_updated_at": "2026-02-24T16:21:58.65856",
+      "code": "KCS 31 30 10",
+      "derived_sha256": {
+        "catalogue": "1831f3a5e1ac4a3453be3de06540e204d2c6970b26dc9010832cf049080d6e75",
+        "keywords": "fd7baaee4a3f588bc0fd06b3da5fedf2dc02138b81b7edfe948d02a83f509e79",
+        "references": "6c47b5cc5877127e0703daa7f2ce48ba9144517bfadb299b10dfc0461a80b07f"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5931",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "a6d15194f95c0658c1022f3760bad00beeabfd9e823488abce094fd2a9ba69c2",
+      "markdown_sha256": "a6d15194f95c0658c1022f3760bad00beeabfd9e823488abce094fd2a9ba69c2",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "위생기구 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 314,
+      "source_id": 5931,
+      "source_sha256": "0764b49dea4c027edcdc5408d26dad086e576cc08a6f891f26f22a6cdf018e3c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2030%2010:2026-02-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

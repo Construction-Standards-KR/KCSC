@@ -1,0 +1,32 @@
+{
+  "code": "KCS 29 14 00",
+  "latest_key": "2021-05-12-4209",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a587133f8994ac17d38da53305e4c00d9d157e92562ad0a7131f270b42b00b6a",
+      "api_updated_at": "2021-05-13T13:27:00",
+      "code": "KCS 29 14 00",
+      "derived_sha256": {
+        "catalogue": "1c45a0e5ab9880e329d196f8a3b6267439ff5be01f706163aff35e8c326ae8ce",
+        "keywords": "885fecea7646adca44bed0123f6bf2e363ac6f3660a7e5038f82d865822bedad",
+        "references": "bd316fd40a4ede517b8be569fdea95c61bef18bdff87220b28a1614fd56f0294"
+      },
+      "effective_date": "2021-05-12",
+      "key": "2021-05-12-4209",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "90a4954386a05e79b46117a6291db8ef665b34bae82ca0e31883cf513b35832e",
+      "markdown_sha256": "90a4954386a05e79b46117a6291db8ef665b34bae82ca0e31883cf513b35832e",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동구 구조물 공사",
+      "revision_date": "2021-05-12",
+      "ruleunit_count": 229,
+      "source_id": 4209,
+      "source_sha256": "c3cc8e5a3e400794a8d3c03bb719fda970a68f4bf62615f7d7db9b782821b987",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2029%2014%2000:2021-05-12",
+      "table_count": 10
+    }
+  ],
+  "schema": 1
+}

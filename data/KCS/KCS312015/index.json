@@ -1,0 +1,46 @@
+{
+  "code": "KCS 31 20 15",
+  "latest_key": "2026-02-23-5923",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ae897fa7cf80644b5f9717311f59a67e8e4aa2607b8e87ebf53be77e605c8100",
+      "api_updated_at": "2026-02-24T15:08:41.130625",
+      "code": "KCS 31 20 15",
+      "derived_sha256": {
+        "catalogue": "4c36ba6d7ff3ee19f8e59344cbae39c9c559944b15a9e810d5beededce882799",
+        "keywords": "3358507f3f7df9f45b7746f49574efbcacb9bce1a58d09d2a2a22c91c582d7df",
+        "references": "1f63b504f7d3f4c7e4706f8659a372db38b9281af76628524c8794f3f238a304"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5923",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b523d9eb6c65f56ad8e6e2c337ca5cec070af90780afddd75c11217d5ba1f254",
+      "markdown_sha256": "352a86fed76109ff6db998b86b3b15eeeaab3b2317e466f5d4972d86e9ae4a72",
+      "media": [
+        "08b043b4d455981b3ec6ec78335130b6e75dfbe094cdac77d98d4f98a9c78428.gif",
+        "202483a907c0ff37233e3316089fb317d970f8f1f103d4831f8507d0452774aa.gif",
+        "273036219cbcb915cec64dbc91e70d26f8a95903a389d017aa597d494695ac48.gif",
+        "30981aa075faceed67a52fdc298ddc8e4417fe8890ce950dc243383b54e9fd0a.gif",
+        "4d2a9840d1216f2cd28eee1d549f03ce0dc1c46b659d69b67526bf0b7a78a418.gif",
+        "6a8de9374754a540c770b9bb0bc5123d45059c30399002b2341c43e52bb181f0.gif",
+        "8c7fd74ee815fe80783e58a5c5a27f6c8b83b3c4fcf0848494414fe95861e434.gif",
+        "bfe7f8589b1bbc5b56ac45a06cbc1720a0f949a0bc19fc6378e1e053cc47684a.gif",
+        "c30c4044a57ee4032a6edd3d85abd7a080619c2c444ac685202be1fee6af0b35.gif",
+        "c7ca5363f13553ca5ced4b20b0dfedf9e82fdf9d5deb4606ae8942467e292b52.gif",
+        "df59482b217b1ea99454660a9938da4a51d717ef230c5ba01e6fb6ed325d5695.gif",
+        "f0f23e4b892a235d8e3ff0565a2739dbc461c3687c4b0c4e102207c59ef6ddd2.gif",
+        "f75c9e634aa8d3f2884095842d436f577ed29dc4f18f40639588685cf84236b6.gif"
+      ],
+      "media_occurrences": 13,
+      "name": "배관설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 328,
+      "source_id": 5923,
+      "source_sha256": "47f507ad951ab422e685d98a05de6b9b2a7a16143812cad7aa68790a2b3348c2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2020%2015:2026-02-23",
+      "table_count": 17
+    }
+  ],
+  "schema": 1
+}

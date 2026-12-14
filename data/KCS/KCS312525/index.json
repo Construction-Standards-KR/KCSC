@@ -1,0 +1,32 @@
+{
+  "code": "KCS 31 25 25",
+  "latest_key": "2026-02-23-5930",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "52842ba80c6bbc7ab472ad6d0786a9b5c28ed849a82d4c8ee31a41d7b2540456",
+      "api_updated_at": "2026-02-24T16:19:58.058888",
+      "code": "KCS 31 25 25",
+      "derived_sha256": {
+        "catalogue": "a7244dccc72499d18ccad8aa22b4ff18242ef8a51e64a21b497af4c7897d7ba6",
+        "keywords": "ad5536e5302f1de472bc6b21236b25a97177aba6c6f3bb07cd3d439ef108b27d",
+        "references": "8ef22844a1bdbca405b50b96e9c4c40d612257357f0c31eea1ecf62a75329f92"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5930",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "41740489c621b680601dde1866d27b549d8ac1135e0043d5fa53ceb735204699",
+      "markdown_sha256": "41740489c621b680601dde1866d27b549d8ac1135e0043d5fa53ceb735204699",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시험조정및평가",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 61,
+      "source_id": 5930,
+      "source_sha256": "02617fd8476fabf7ae1daef88bf9a459ae95fe070dae22e4d4ec758c7688e6cf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2025%2025:2026-02-23",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

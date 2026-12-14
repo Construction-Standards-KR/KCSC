@@ -1,0 +1,35 @@
+{
+  "code": "KCS 11 30 30",
+  "latest_key": "2025-12-24-5778",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f3f5dc7cc1aea8b59d4b2b771c4327e99c8dfe0c56b878c0e414a86b5e59f8ac",
+      "api_updated_at": "2025-12-30T16:03:17.277791",
+      "code": "KCS 11 30 30",
+      "derived_sha256": {
+        "catalogue": "0a5242dfabbd1f6ec9c8620c8de8bf6196135f6a1aea093de10a6e4d423c1a1b",
+        "keywords": "938117047643f581f54503a9fcb5a6e63f488216cad8b9b100bc5626e837c863",
+        "references": "c17c55f50f4303addfaae88ac5696b412dc4f7828e1a78fab1852df79f94800d"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5778",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "c1fea04a74991d8847b24353c7c80913c44fcdd4740f97b72a868e4be854045a",
+      "markdown_sha256": "c1fea04a74991d8847b24353c7c80913c44fcdd4740f97b72a868e4be854045a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연약지반 고결공",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 182,
+      "source_id": 5778,
+      "source_sha256": "3e0d36eacaeb09182c58c5903b74a6c78f004e50712c223553d61362ab7c8186",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2011%2030%2030:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

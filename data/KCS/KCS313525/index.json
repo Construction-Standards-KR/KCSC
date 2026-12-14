@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 35 25",
+  "latest_key": "2026-02-23-5940",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "acb768bcc8cb8d1e2996b42083c62ece876c2c268e3f3a7db3ae0b4bd01b7a55",
+      "api_updated_at": "2026-02-24T17:28:08.392207",
+      "code": "KCS 31 35 25",
+      "derived_sha256": {
+        "catalogue": "688763a9fa250a04714ba8172de8fe48e6cbc7a7e86276298c50f903840fc417",
+        "keywords": "da48846e4fa3c6f1d0b88451fc475406b27add6ba1fc822a39aadfb07aaacbe8",
+        "references": "eaa3ce7f525ec5dbd936f0d2bf35412660c5af06b3fb9972a382d72355228d33"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5940",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "2b2abc296951685de40319a25afe36360a3f2d96fa3cde4c90ab0bead21fc4ed",
+      "markdown_sha256": "2b2abc296951685de40319a25afe36360a3f2d96fa3cde4c90ab0bead21fc4ed",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "공동주택자동제어설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 311,
+      "source_id": 5940,
+      "source_sha256": "f096097bf948e8020fae039eb8626821f3f754e2a9ab6de0c4f72d0512211e19",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2035%2025:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

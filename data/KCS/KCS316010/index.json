@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 60 10",
+  "latest_key": "2026-02-23-5944",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "08654662a6f0ed6a6ff1056f44a8a98bbd870127c9a3a4cc6503502522c04aad",
+      "api_updated_at": "2026-02-24T17:32:18.301142",
+      "code": "KCS 31 60 10",
+      "derived_sha256": {
+        "catalogue": "3fff0bad9f0f809518eb3dc7421ca2e22826089d40002d9e37a93a2c69ffec28",
+        "keywords": "47165abafc9e7385bc90b6528b4e397f0cd91e218818aec45566d55d142ba0c8",
+        "references": "3f33e84ac1b8ad7eb40ea10a833e0263c216a0a6a67238639de647c2465dd7d0"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5944",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3d4c246cce2b7235719f1bc1f764b5ba7c678f6bd2d3d8e5ff2730fb61113f12",
+      "markdown_sha256": "3d4c246cce2b7235719f1bc1f764b5ba7c678f6bd2d3d8e5ff2730fb61113f12",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지열원열펌프 설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 88,
+      "source_id": 5944,
+      "source_sha256": "281a8823062b7557e2387c8de0c9a9d0944c5731ed40565a64a9a407787f2252",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2060%2010:2026-02-23",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

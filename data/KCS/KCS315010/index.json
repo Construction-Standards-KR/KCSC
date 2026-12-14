@@ -1,0 +1,32 @@
+{
+  "code": "KCS 31 50 10",
+  "latest_key": "2026-02-23-5942",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "612d1ac442146a0f9deada0046943ea33b0a8f31ab12546750c405f644139f0c",
+      "api_updated_at": "2026-02-24T17:30:34.140733",
+      "code": "KCS 31 50 10",
+      "derived_sha256": {
+        "catalogue": "cad1c9bfbfd8aafd93f6b12609dc74b5d38cd74a45d820b9ff9e63fec66e0cbb",
+        "keywords": "77e75ffe73b1eb8847acead06e72e80d69179148844a53fa3463b3f27c6dc1a4",
+        "references": "94c8fd8b4070d048251dd88c32670d17ab4fd16810ecf68210d532d9d908dad3"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5942",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e9bcccbc135c939b3ee0c3755bd789d6ef69aeeef121caf68350be6f8388ba21",
+      "markdown_sha256": "e9bcccbc135c939b3ee0c3755bd789d6ef69aeeef121caf68350be6f8388ba21",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "도시가스 설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 162,
+      "source_id": 5942,
+      "source_sha256": "1efdb56ea6c35cfa03a94cb0bd2918e16abc3c5a103a5b214563db8f145cb891",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2050%2010:2026-02-23",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

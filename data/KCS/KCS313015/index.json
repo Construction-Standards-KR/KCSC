@@ -1,0 +1,32 @@
+{
+  "code": "KCS 31 30 15",
+  "latest_key": "2026-02-23-5932",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "7b307c0f0355d204a165b406a8d62921685022e550bee824868ea990bf7d829e",
+      "api_updated_at": "2026-02-24T16:22:35.163516",
+      "code": "KCS 31 30 15",
+      "derived_sha256": {
+        "catalogue": "b93015b9c9ad4b5bdc595ed7af37d1d2288ff01dd3da614680140c9d94efe75e",
+        "keywords": "d037e657b929b510e255930da3d2d7a6f3eb7dc32877b9885d9eb1eee9e165d8",
+        "references": "46705b079d487a2ec34df5c2f7b512586776daa7b3a7107040ff903aea5efe5a"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5932",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "a5683be1980657147eec5e0a26385988ddc7dd14d66c9d62b981aa459ad38655",
+      "markdown_sha256": "a5683be1980657147eec5e0a26385988ddc7dd14d66c9d62b981aa459ad38655",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "급수설비공사",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 190,
+      "source_id": 5932,
+      "source_sha256": "30f11cddf82a1ca182fd6ef9d2fc3731788e9afbd91204288a3816a45e35cf6c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2030%2015:2026-02-23",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

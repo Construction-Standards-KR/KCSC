@@ -1,0 +1,35 @@
+{
+  "code": "KCS 31 70 15",
+  "latest_key": "2026-02-23-5949",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "740f8eae0beaa9c7d5c05219b36827058b8fbd5643c871371129418ce50bdb0c",
+      "api_updated_at": "2026-02-24T17:37:04.920294",
+      "code": "KCS 31 70 15",
+      "derived_sha256": {
+        "catalogue": "86241aba2c8709f11f1afeb38d5c1a1c71bb30de30054a17c4ed97fa7895c318",
+        "keywords": "f43cfa8d52ed63af8c50fd6a35a5bac7a508bb98f6147d9df983cae6771f05f8",
+        "references": "eaf896266532daa5f0f91762da209693065353825010ed4c407efc42765a484c"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5949",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "de890b064e517275fea7a16dc2c5028d31328915b7ede3bb2e5bc73cab4c87d7",
+      "markdown_sha256": "de890b064e517275fea7a16dc2c5028d31328915b7ede3bb2e5bc73cab4c87d7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "방진설비공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 116,
+      "source_id": 5949,
+      "source_sha256": "66f869bdaa295a527b95a845545f7f1058754eba0c7136cb00fb3ca12954236d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2070%2015:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

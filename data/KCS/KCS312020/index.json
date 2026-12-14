@@ -1,0 +1,46 @@
+{
+  "code": "KCS 31 20 20",
+  "latest_key": "2026-02-23-5924",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "962b632bb95d27d48539e3ae710ad95e53c3914740428c29176b6026991bf2f8",
+      "api_updated_at": "2026-02-24T15:09:18.644187",
+      "code": "KCS 31 20 20",
+      "derived_sha256": {
+        "catalogue": "ff35be1154621cf72d443d9f70639219036029489e41170c65088b274752a75b",
+        "keywords": "36936eddbd42b4b09638a7d5e23425cb3b4b3584d92a38baacc29ddb107b8f07",
+        "references": "dee7822cf462d1b91fe82aa7f47e7914b326d05bc5286aea82f553c6aaaf8fb4"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5924",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "47ede17a681ce0ac17e34386e2b6ee837e37b99374158c11828e1023cd119a4a",
+      "markdown_sha256": "5764420a2b94baf59a547211bc9660681e03b33f6aac6191f8598479c8793ba2",
+      "media": [
+        "14ad01219493b70e7901aed92287b869fdadecb1ff1fec5d7ecd6fe1cc60e63d.gif",
+        "19f07afc77fe38f71894bbb18fc733f3df2743c359985d8d09a40e22793c3cdc.gif",
+        "3a50279d39474c5b7ec7ff779130f43e48770591405c81303ff0065fdc9c05b7.gif",
+        "458751ecf4141fc45d0ab9d22ff608b213fc1351c9bb7735d559378d89cfd309.gif",
+        "4dee308137a679426174b892824f8122bedfdef8f970926e38b264b75547f9d6.gif",
+        "6e0d16c80cd145c1502620028ca45e7c78d0a63ea2bf65e701d435e1dacf0b77.gif",
+        "7264d159805c24f183844705f2e98a779fc8a368ea6e7517bcfb3d77eeb1e5a4.gif",
+        "aef66f7dfc60f0b4845569430349224d223cd19a9f2469ad9534b52d5535e063.gif",
+        "b4b8b8b10c62eb38bdb4b26bbb4889499010c5edbc103a8b019b08e8abbcde8f.gif",
+        "cf535b2b84ef6866f92520e166498dbfbd8b532deeaba09dc0a48a9d5355a2e9.gif"
+      ],
+      "media_occurrences": 10,
+      "name": "덕트설비공사",
+      "normalization": {
+        "discarded split nonbreaking-space artifact immediately after a table": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 210,
+      "source_id": 5924,
+      "source_sha256": "7cdbf2d4fd4ed8372ffc4ad3100a73399e94606ac75098ef56375f399723830e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2031%2020%2020:2026-02-23",
+      "table_count": 46
+    }
+  ],
+  "schema": 1
+}
