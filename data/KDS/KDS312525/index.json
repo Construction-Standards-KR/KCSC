@@ -1,0 +1,35 @@
+{
+  "code": "KDS 31 25 25",
+  "latest_key": "2026-02-23-5898",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "08bb14b13a2d14c4d3643fc210a0e577cb3965112a94e8c697e10a264cadd8e3",
+      "api_updated_at": "2026-02-24T11:05:40.349755",
+      "code": "KDS 31 25 25",
+      "derived_sha256": {
+        "catalogue": "db83693f7593658c5856e37a4d71c87f0d309938a974cc8505702879a0783cec",
+        "keywords": "f0774b300e46c12aac378b471764a5691be6c278107b923e924811481c36d7b6",
+        "references": "a975b2a039f7f6b3ac2be6a30b9ca3a23614171ed80b7ff1a4a915c3add6c377"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5898",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "9138f46d97282f57d0cc11f4cac9c39ea59dbd5c9566f7a8b9e4afef062a1bd8",
+      "markdown_sha256": "9138f46d97282f57d0cc11f4cac9c39ea59dbd5c9566f7a8b9e4afef062a1bd8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배관설비",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 120,
+      "source_id": 5898,
+      "source_sha256": "df12adddaa4313e896e975b9b8de128ff078b3864dbc26852a9f1da61b226245",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2025:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

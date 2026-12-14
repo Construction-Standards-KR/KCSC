@@ -1,0 +1,104 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.3.2"
+      ],
+      "source_code": "KDS333005_01030201_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS333005",
+        "code": "KDS333005_010302",
+        "id": "KDS333005_010302",
+        "kind": "section",
+        "revision": "2026-02-23-5838"
+      }
+    },
+    {
+      "evidence": [
+        "1.3.2"
+      ],
+      "source_code": "KDS333005_01030202_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS333005",
+        "code": "KDS333005_010302",
+        "id": "KDS333005_010302",
+        "kind": "section",
+        "revision": "2026-02-23-5838"
+      }
+    },
+    {
+      "evidence": [
+        "1.5"
+      ],
+      "source_code": "KDS333005_0105_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS333005",
+        "code": "KDS333005_0105",
+        "id": "KDS333005_0105",
+        "kind": "section",
+        "revision": "2026-02-23-5838"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS333005_01030201_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS333005",
+          "code": "KDS333005_010302",
+          "id": "KDS333005_010302",
+          "kind": "section",
+          "revision": "2026-02-23-5838"
+        }
+      ]
+    },
+    {
+      "expression": "1.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS333005_01030202_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS333005",
+          "code": "KDS333005_010302",
+          "id": "KDS333005_010302",
+          "kind": "section",
+          "revision": "2026-02-23-5838"
+        }
+      ]
+    },
+    {
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS333005_0105_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS333005",
+          "code": "KDS333005_0105",
+          "id": "KDS333005_0105",
+          "kind": "section",
+          "revision": "2026-02-23-5838"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS333005",
+    "key": "2026-02-23-5838",
+    "revision_date": "2026-02-23",
+    "source_id": 5838
+  },
+  "schema": 1,
+  "unresolved": []
+}

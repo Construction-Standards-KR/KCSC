@@ -1,0 +1,38 @@
+{
+  "code": "KDS 31 25 10",
+  "latest_key": "2026-02-23-5895",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "09d57ef4a59aefd822832d0e7a43d40f3083c32108b3c3e01437468a365297e7",
+      "api_updated_at": "2026-02-24T11:02:38.319071",
+      "code": "KDS 31 25 10",
+      "derived_sha256": {
+        "catalogue": "1936e9d636a380ec2f1e901620a16afdc7ed9a5923947871da97d37677eedc86",
+        "keywords": "b0d26fb99e87a41616da7dbe503f949c7aa95272341b7fb16c113dfb14d5521f",
+        "references": "76253e181edc61d08079afe2f8e79e2f6e12ee58b4c65d92cf5cb810874396a6"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5895",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "55a9672dc693e7580973414b8ad8c17187d051c90339646956172841024f7361",
+      "markdown_sha256": "7082405d106198404dfb073256a2210a00b39033c9459730fb318c3561242b72",
+      "media": [
+        "12ba83c8955ef1f28e86ef81f2064dcc9a54a792e9d46f0d754fceeed3922a7d.gif",
+        "9ddeb5aa3433d74c0f68e672ba06319131a3762cfbb85ed4940743af0088bab6.gif"
+      ],
+      "media_occurrences": 4,
+      "name": "열원기기",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 252,
+      "source_id": 5895,
+      "source_sha256": "f363759dc751bf91349fd0231cc496446ba92d3e819f45c06cae81edda43d8bf",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2010:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

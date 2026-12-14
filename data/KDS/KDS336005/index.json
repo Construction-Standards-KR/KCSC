@@ -1,0 +1,39 @@
+{
+  "code": "KDS 33 60 05",
+  "latest_key": "2026-02-23-5841",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3d9cc2872953f6b45c4cbcc9e5aa4bb6ef8d84fd992e87bfa9bfb17b92650b37",
+      "api_updated_at": "2026-02-23T17:51:24.190733",
+      "code": "KDS 33 60 05",
+      "derived_sha256": {
+        "catalogue": "080d2a2916b8a0b3e54e18f0c3f87d861542437f1a4c362530243892dbc85388",
+        "keywords": "e58a39f03ad903766a3ec3a4b1fb4b198c0156a0c66d2cd29dd1cc082c5149a0",
+        "references": "b20ab3937241f51dd4e0606d7a9561284904ad24f51773f9da8f047bdee09dd3"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5841",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bef94d0a6ee56d7ec23534b64565b0d755fe759d7f4913903dbb600e879c7efa",
+      "markdown_sha256": "6df79a9665930042ddea33bff5dd98a23d3f8fd1a87232be11a14ff36597e607",
+      "media": [
+        "1729707feccd6a2a7287bb27ed1c21fe4b3437d10ef3db9fff6813190d0c5b0b.gif",
+        "9cfe36e40d193512be5fad96fcd03c23a372fd08b4004dfc855a01e31bf62498.gif",
+        "f36c16b6d5b17bcbe10f219aaf927602832817c250d0a186955502be7d270d9b.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "중수처리시설 기계설비 설계 일반",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 391,
+      "source_id": 5841,
+      "source_sha256": "246870c72a4794964546802b0683b115183971e56062fed4a925dac73d4449bb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2060%2005:2026-02-23",
+      "table_count": 11
+    }
+  ],
+  "schema": 1
+}

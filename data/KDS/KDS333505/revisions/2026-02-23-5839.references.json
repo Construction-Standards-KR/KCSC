@@ -1,0 +1,121 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.3.2"
+      ],
+      "source_code": "KDS333505_01030201_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS333505",
+        "code": "KDS333505_010302",
+        "id": "KDS333505_010302",
+        "kind": "section",
+        "revision": "2026-02-23-5839"
+      }
+    },
+    {
+      "evidence": [
+        "1.3.2"
+      ],
+      "source_code": "KDS333505_01030202_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS333505",
+        "code": "KDS333505_010302",
+        "id": "KDS333505_010302",
+        "kind": "section",
+        "revision": "2026-02-23-5839"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS333505_01030201_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS333505",
+          "code": "KDS333505_010302",
+          "id": "KDS333505_010302",
+          "kind": "section",
+          "revision": "2026-02-23-5839"
+        }
+      ]
+    },
+    {
+      "expression": "1.3.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS333505_01030202_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS333505",
+          "code": "KDS333505_010302",
+          "id": "KDS333505_010302",
+          "kind": "section",
+          "revision": "2026-02-23-5839"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS333505",
+    "key": "2026-02-23-5839",
+    "revision_date": "2026-02-23",
+    "source_id": 5839
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "KDS 33 10 10의 1.3.2.3",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS333505_01030203",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": "KDS331010",
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "03",
+          "02",
+          "03"
+        ],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "16.34",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS333505_040204_02_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "16",
+          "34"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

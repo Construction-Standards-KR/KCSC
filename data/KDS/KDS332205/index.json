@@ -1,0 +1,35 @@
+{
+  "code": "KDS 33 22 05",
+  "latest_key": "2026-02-23-5835",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8764a5453fbf19b2ff8a67ba04019fe3fdedc9eeff808bc87eb3cdb285471557",
+      "api_updated_at": "2026-02-23T17:43:17.043132",
+      "code": "KDS 33 22 05",
+      "derived_sha256": {
+        "catalogue": "71737dfc48a8c4c3d2419f83b20702ac8f50d3caa01738bcbd850fa051f65b02",
+        "keywords": "d4973159fe42086151b7cabee1296235ab57f08a4616b0f1a260beef01d20d42",
+        "references": "c7efbfc557d44fddda91b9121699385a58e1837014d8ac398ba142662745d5a6"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5835",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "316df111beb7b49b8b7e823d73860235ada160e6de39311624e8b26572f7dd9b",
+      "markdown_sha256": "316df111beb7b49b8b7e823d73860235ada160e6de39311624e8b26572f7dd9b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "생활폐기물 자원순환설비 설계 일반",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 407,
+      "source_id": 5835,
+      "source_sha256": "0094d256253624bbc0d99688c3adea528a7e3fe6d83dffed456dbf59a3a1c536",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2022%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

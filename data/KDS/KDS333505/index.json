@@ -1,0 +1,37 @@
+{
+  "code": "KDS 33 35 05",
+  "latest_key": "2026-02-23-5839",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f92bd3e9772bcad2d72624d9875cb8a8fd0811f9169b07839cff272d94d96b07",
+      "api_updated_at": "2026-02-23T17:48:29.006414",
+      "code": "KDS 33 35 05",
+      "derived_sha256": {
+        "catalogue": "505a744b15ded7e772f0bcd0d4223d574b0bc963900af68c49b3f86d1a8d9b2f",
+        "keywords": "9168c2c91fbb97e47527c665bd19f73b6b77e688a88bfc15ec8fbf9526df2b91",
+        "references": "404aea5d12e7eace63d0c4a23080d4204381c3e69e3226cd0594a607a08e9a5e"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5839",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "442ef0c2c45ea8f7edf783b47f768fca779c2f9441316bbad56c9b9348dd8034",
+      "markdown_sha256": "c3190486281a623180d3bce6c88d483e5f127a0c12b115fecdac16d659ae764e",
+      "media": [
+        "e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "지역난방시설 설계 일반",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 666,
+      "source_id": 5839,
+      "source_sha256": "cb8949b55e38eedaeb6dd9ab3b4b8286af5fefb201a86c227767f6bccd2f0dd3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2035%2005:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

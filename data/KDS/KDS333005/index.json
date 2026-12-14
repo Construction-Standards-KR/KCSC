@@ -1,0 +1,37 @@
+{
+  "code": "KDS 33 30 05",
+  "latest_key": "2026-02-23-5838",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a6dd971e46e21ba3d7a754574afd393391c107bfc15510a2acaa259865f83cef",
+      "api_updated_at": "2026-02-23T17:47:10.02967",
+      "code": "KDS 33 30 05",
+      "derived_sha256": {
+        "catalogue": "ca7a54bc4b22cae5ac468b515fc11f0cfc3202cd208c9fba5fb589bc5bc678b5",
+        "keywords": "4f7ee607073f4926bc0fd685830e37b85f85a6f944887780238e3a6124293407",
+        "references": "5e67c247b23dbf18520f765bd6f9ae016edf7ae44444fac574e3f7d276a47935"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5838",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b4452ce28b2f3cf94c9f9ff64290ad4ca2aa52fb0edab56df81fc0aa0abe4be9",
+      "markdown_sha256": "cf355d9ce8f7ec5804624d76b5886ba2db142c4b25fba2837e28d6d6ce23beaf",
+      "media": [
+        "e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "열병합발전설비  설계 일반",
+      "normalization": {
+        "matching printed section number and visible title": 4
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 490,
+      "source_id": 5838,
+      "source_sha256": "cecdb07ef61613841c2f74d39c116d84c5e21428d5ee5e6d312ffa2a029debcc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2030%2005:2026-02-23",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

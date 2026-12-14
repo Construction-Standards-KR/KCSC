@@ -1,0 +1,45 @@
+{
+  "code": "KDS 32 25 10",
+  "latest_key": "2024-08-22-5377",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c2b97b9264621c5f1f02fe92c67ede8a50d2c88587fe72fb53823ddd49a33c90",
+      "api_updated_at": "2024-08-28T13:57:00",
+      "code": "KDS 32 25 10",
+      "derived_sha256": {
+        "catalogue": "0af8f3baa287dff3fa3dc3bf14dcc544b3bfbaf187a52b801d0c162e94033cc2",
+        "keywords": "da6329d5758dab91536172abd0d6ca29aab4612e418b7971cb2b714697908ee0",
+        "references": "da6e283cd03491aacbf9190c8a7fe606e317a64cab421595d4d7a2f30cb6f27f"
+      },
+      "effective_date": "2024-08-22",
+      "key": "2024-08-22-5377",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f314e3b59a1a617a166e9090e5381679f81ca02cee0c56c087e0154ecebbd9f6",
+      "markdown_sha256": "516fa1083bc16a9f573311f2a0387c5fdba543f4bda820b2e8cb336fbfe7090a",
+      "media": [
+        "1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif",
+        "231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif",
+        "295c3ba4a80189003571da32acd3293118d25e74dd45130c43f4f6890c42ad18.gif",
+        "9d98e0ee585baa064e9e4fe337bd4363b4c47f1a70f8d862d99355b5bf96b56a.gif",
+        "bdd39f787e3253c8c9a2b872f95975e3fa5b5c1c59f4aac4f1fbf79cc0ef8772.gif",
+        "bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif",
+        "d0e88c77ed1d2eb6107fc02a72898876abfb240e453eccb9bb7e20defde85c0c.png",
+        "e997cbb058f82f8051901a629ba6c2c89990cca0bc44b1813261a86407bf0022.gif",
+        "e9e8fda27adf506ebee52dcc68e1d80332c02258b8f9ed3b489d9ccf8380ce93.gif"
+      ],
+      "media_occurrences": 28,
+      "name": "간선 및 배선설비",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2024-08-22",
+      "ruleunit_count": 73,
+      "source_id": 5377,
+      "source_sha256": "f1ee21c8dea7390db1addb9143e5c948d3dea1df3df8526effaf001d216e9cac",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2032%2025%2010:2024-08-22",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

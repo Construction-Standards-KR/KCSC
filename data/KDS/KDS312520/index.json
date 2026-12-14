@@ -1,0 +1,40 @@
+{
+  "code": "KDS 31 25 20",
+  "latest_key": "2026-02-23-5897",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "bc074c8560df6e6bfc8466413c2d947963bf8ec206c533358f9ce4f3beac9359",
+      "api_updated_at": "2026-02-24T11:04:37.472519",
+      "code": "KDS 31 25 20",
+      "derived_sha256": {
+        "catalogue": "c398accdbd30ae56746ace3a4caa9f9a7385dfbf8c28e26cf420cd4778bb7ae1",
+        "keywords": "4626e42bd52a5f416fdef2a49412516ca69ac87d6fd986b713c8e9ef8d312e46",
+        "references": "84dfe9549bf1e6028dde6a18f67b07b1e7d03fc589b4692681d6e3edd3e881ab"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5897",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7b85ad8302b94d6987f976c58eb35af58d715122d84c380d1ae2688f5dc7797b",
+      "markdown_sha256": "1d55e2d045daa4f3ad47a4f5007b9519f6e08dbd9d90e3d49d25542ede068d4f",
+      "media": [
+        "3d675a1c9b8a45c0858c6cb5d8b1778682822b55830361ed472ec0aea2e5e7cd.gif",
+        "503e2af7d74fde7492d826eafc97f5dd200ce90ace284abd81d785be0a52f294.gif",
+        "700471d090528ee3208290c8d4e8bdc1bf74b09ef69e5e134d8c6a3b0d38506a.png",
+        "7f021def6de2d230ade71639eff4815fd291b065c5287b17a38e2c04544f9778.png",
+        "87466a9e3e165a92317c97f3beff034fd06379964e86d1a89d0a49248d642351.png",
+        "ac17bfbe4b52b1673b82eee2b2b0f7fe138a83a3aa72551b15a6c9b6d274368a.png",
+        "e06d75241849c28cc28c87cd95158aec1cb3ead0bab9f6f481b547f5e3d7b040.png"
+      ],
+      "media_occurrences": 8,
+      "name": "환기설비 설계기준",
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 284,
+      "source_id": 5897,
+      "source_sha256": "8572b7e7fc9cf8820a2c7601cd64785ce68705ccafb672f5fb9489e3407e452c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2025%2020:2026-02-23",
+      "table_count": 16
+    }
+  ],
+  "schema": 1
+}

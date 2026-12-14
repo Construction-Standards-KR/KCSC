@@ -1,0 +1,38 @@
+{
+  "code": "KDS 33 20 05",
+  "latest_key": "2026-02-23-5834",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b481d1178ef458e99e6ee1a5a1d4779a5bc51850372f04314aef4370a659554f",
+      "api_updated_at": "2026-02-23T17:37:21.21039",
+      "code": "KDS 33 20 05",
+      "derived_sha256": {
+        "catalogue": "a57bbf7275601b030418aca2cc4faabef11def8df9d139ddce316b7765631c82",
+        "keywords": "b042799d89754f03138f7681c1a247213b1313a41067068457fcd78a8996046e",
+        "references": "168502cbf67fd5a4b67b62e0b85020293ed88b8f5015dc5961efbc3c8826a527"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5834",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6b96863c03ac5f740b0f8dfa297dc20e85234722d554411c0b5285d40958829a",
+      "markdown_sha256": "e8846740b5f122f68ba583f3a03dafa68dd669273f96ce1ebfd646ecab105651",
+      "media": [
+        "6f63abe361fa94d0cd69aae7b32fcfec4d1da4f2645204342ee1261e429078f9.gif",
+        "e121aba34cd1ca29858b78fec857194d69030171f8cb84ac2a3f7d3e5af177b3.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "생활폐기물 소각시설 설계 일반",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 1286,
+      "source_id": 5834,
+      "source_sha256": "cbfc713e813ccc900f8a66be9ce532bbb295fb919d2dc24b91e46b98821e7c6c",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2033%2020%2005:2026-02-23",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

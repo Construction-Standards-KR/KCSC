@@ -1,0 +1,35 @@
+{
+  "code": "KDS 31 30 25",
+  "latest_key": "2026-02-23-5904",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "75d89edd71de9718701d570951369f4f8d85fe8b9dee714f04b77dd6aa7ff144",
+      "api_updated_at": "2026-02-24T14:04:10.200853",
+      "code": "KDS 31 30 25",
+      "derived_sha256": {
+        "catalogue": "400dffbd365575f2d284e8f91c0f8e94204cc87786479f3bc2bd97da71d2cb2f",
+        "keywords": "da735b6385136fd7afa66395884fc7f04e3d45b4accb6e9fb7687f7596c16d49",
+        "references": "8e442854b1467c2cd9b8c7d835c9c004839393fe67c9a3966bbe49ff29f7f091"
+      },
+      "effective_date": "2026-02-23",
+      "key": "2026-02-23-5904",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "420f1dd5cabd2193777e1755462e1ad001bf021a95c65aa167d6a38aaa868b0b",
+      "markdown_sha256": "420f1dd5cabd2193777e1755462e1ad001bf021a95c65aa167d6a38aaa868b0b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "배수통기설비",
+      "normalization": {
+        "discarded split nonbreaking-space artifact immediately after a table": 2
+      },
+      "revision_date": "2026-02-23",
+      "ruleunit_count": 175,
+      "source_id": 5904,
+      "source_sha256": "8251a428deb3cdb92c18d945c06b137b617bf495ea87d980cd1bb44423015dc4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2031%2030%2025:2026-02-23",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}
