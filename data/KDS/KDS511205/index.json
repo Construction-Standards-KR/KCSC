@@ -1,0 +1,36 @@
+{
+  "code": "KDS 51 12 05",
+  "latest_key": "2018-12-31-3135",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "542b3235f85b158a0fb79d6b9459896f33d3b2019d9c0ebb8f8faf45be87897d",
+      "api_updated_at": "2019-01-10T11:12:00",
+      "code": "KDS 51 12 05",
+      "derived_sha256": {
+        "catalogue": "070c0df5c0097b79c35445c84cd78cbf81af84a87cd6b5d5b56479525360cfa6",
+        "keywords": "310249f02097f37bf565fa366f207cc05c1e40d83c02e9a6ea244cec3a214d27",
+        "references": "95bbdb6d43934699c13fab550b2ad836a88f773e4490f94387275bcf8c080589"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3135",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "14fa486ffd6ca96ef1675a2ba72eb60df9c8478632eba809e7e89350c6892c28",
+      "markdown_sha256": "14fa486ffd6ca96ef1675a2ba72eb60df9c8478632eba809e7e89350c6892c28",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "유역특성 조사",
+      "normalization": {
+        "matching printed section number and visible title": 3,
+        "resolved shared sort by heading and direct child": 1
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 92,
+      "source_id": 3135,
+      "source_sha256": "a00f6f698523ca7fc8e68e56235f68206a51816c565b5c88b8c01d2d1811a9a3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

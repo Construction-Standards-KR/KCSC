@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 20 65",
+  "latest_key": "2019-04-08-3232",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "89defc86faee9625e40be6280d67131f27d65bb9c9277ef7e0abb50970511367",
+      "api_updated_at": "2019-05-21T13:40:00",
+      "code": "KDS 47 20 65",
+      "derived_sha256": {
+        "catalogue": "b4fc0409ac4d6d1ce0401e47acde9bccbb9774ca97b175d1f8e1667a7272e307",
+        "keywords": "952ad21b82f342827dbf4444d7634b30d1a322498e1cd753f6fd9fc50f70d62b",
+        "references": "f67c9fb8898d831509f5d7cdd6d12ad1989bf155a568ef0eb59c485215436a54"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3232",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "7a42b67547e1010c305b3a1d132eb1e964fe3b795c1dab5234ebbd20d60b7b85",
+      "markdown_sha256": "7a42b67547e1010c305b3a1d132eb1e964fe3b795c1dab5234ebbd20d60b7b85",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "궤도분야 소음.진동 저감방안",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 9,
+      "source_id": 3232,
+      "source_sha256": "720e78eebdf490fe7b998f5de51b41d4c55fdcf49bc5a40712413bcc7ed67044",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2020%2065:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

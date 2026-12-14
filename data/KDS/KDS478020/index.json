@@ -1,0 +1,58 @@
+{
+  "code": "KDS 47 80 20",
+  "latest_key": "2019-04-08-3271",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "9d163db7a30a4b3599946e0746606ff263426f46de78120fbbfed964da5534ad",
+      "api_updated_at": "2019-06-13T16:37:00",
+      "code": "KDS 47 80 20",
+      "derived_sha256": {
+        "catalogue": "c8d5ae5a5051ede945124e9aa56a86ef871154fb4b62e2f432ff37e0bcda2651",
+        "keywords": "c30c30a3a48926897a09b9db36edd0440ca464e29ba1dac50c119ace70180de8",
+        "references": "c7d8e471b79ab0c7d294b41282b02624e0ebdb08b845a76b942c3470748f3554"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3271",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "c71d6942ae2f41fe832685d1701fda522f0ca369d2184121d366e87f5b08d833",
+      "markdown_sha256": "b37dce4074e8ad64a7fb42febc7e7d419a3794b25be638ea98439a87ab2ea6db",
+      "media": [
+        "04c9570fa62c3ae1800d40c9e1c77c42dc55e403bea9b8ce59ccb6383b2dfa4a.gif",
+        "06ce0cc5f7578784fd5e7ee73799b3c32ef8e4556d1d6c0c4848756323ac162a.gif",
+        "0973d80a494b15d899f47746e51dbee9ee1b1119193ee5c76f0d427037df1565.gif",
+        "0a57cf67361af2836d9df6368bee75c3693c2a4473c7bd304b10ba1c540b0d14.gif",
+        "2c32b559ac836e25d0bcb639327266187c487a01e5c7711818b5d6bd6ac4ed99.gif",
+        "557032f2b6430aa61f2ed1d3ea0ccc7f440c6b856ed7e58ecf0a41146ff313c9.gif",
+        "6080e188262b7e605e09e966b4448d97ee790da5ada24859c097b69a259bcc5f.gif",
+        "6e99163a5ea8a2e1f8c19c4af8cc8fb57adc96e512c66c6c61ef3d50c239cd80.gif",
+        "74afa3684a25028e624ba9087a86adf9cfa8b0db7f0cff05ab9ae8b74c121158.gif",
+        "7a9f0d487cc4357c50cd70ae89b763c5575b3b802a5c065b4c1c4e9cfc2a9500.gif",
+        "8209202e1dda17cd5cf1f174f1bff96934a90c7845178aabe6b31090effc4fac.gif",
+        "844e04ddecb530d194fb59d4f88061457fd1868241e143959cbafb5b8bc7a08e.gif",
+        "a5bf3d066beaecc4b6fc6e40bf65ef28817795be3b30d2b879a23604f0d48460.gif",
+        "a7841151d8f80c5f7b611bf7fe7c47a4b65b8ab70f3f5d84c84af268638c42ed.gif",
+        "b745bb26dd903823a9742ffdd4faf83483653b93a973de391503b9e7a7af7cc1.gif",
+        "ba45a951010f8a66288ac04838d17c4d835c243ba537a2337d6320895296b37e.gif",
+        "c2c7548c8ff4b03146dee5f80137a67c1394a4c589785b4582e5181bed3f881d.gif",
+        "e666917e2601180f8d7f06f2e907c009510878128c0258571e4115e6551063b0.gif",
+        "e79485552ce99d478b42f9062e102de06edfea631d1343dd763c117ef3f79a67.gif",
+        "e94a094be1d96e343d29f933235e063cb6b150be653c14b48b4b755ce2e46961.gif",
+        "ef54ccd6569ddcebd051bec4fc9a1ebf17908dec3378e43c3b68f02a3767d4c1.gif",
+        "efc3268ec1b928c4fa3b6158861333c3d3ecbe05d49b24e872ae5e841be1c31d.gif"
+      ],
+      "media_occurrences": 22,
+      "name": "고속ㆍ일반 철도역",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 114,
+      "source_id": 3271,
+      "source_sha256": "7449693d99713a2ecfcd490db99ff9648abb0188d23babe750813bf2ba98abd9",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2080%2020:2019-04-08",
+      "table_count": 14
+    }
+  ],
+  "schema": 1
+}

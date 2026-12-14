@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 50",
+  "latest_key": "2018-12-31-3144",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0933f6a6ff129976e4a97f2a8b90ad6c62b852c136491c47ecdc6d25f001c0cf",
+      "api_updated_at": "2019-01-10T16:13:00",
+      "code": "KDS 51 12 50",
+      "derived_sha256": {
+        "catalogue": "a82575cb6bb3c18d5aa7c29b91395be395891e8eb63afe90a52bfb85066632f1",
+        "keywords": "62984fdaad4e1ff3b44a5a3466b194e959e6e42f061aab2a0d63d3e6843e2c31",
+        "references": "3ffd2ddf4aa482d6a2d78298fabbd089363db904805dcc4321c33d888e8e59fa"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3144",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "573461e952fa592b0d943e6f083c5281e3b976cb75d6990cfa82cc97a2beec0d",
+      "markdown_sha256": "573461e952fa592b0d943e6f083c5281e3b976cb75d6990cfa82cc97a2beec0d",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천이수 조사",
+      "normalization": {
+        "matching printed section number and visible title": 4
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 40,
+      "source_id": 3144,
+      "source_sha256": "40bf6b7f421dbbba9943096a3ff9740649f85a4f73ce3a0886709b46802fe0be",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2050:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

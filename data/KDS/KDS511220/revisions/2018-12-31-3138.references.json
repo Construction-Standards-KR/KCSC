@@ -1,0 +1,64 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "2.2.8"
+      ],
+      "source_code": "KDS511220_020204_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS511220",
+        "code": "KDS511220_020208",
+        "id": "KDS511220_020208",
+        "kind": "section",
+        "revision": "2018-12-31-3138"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "2.2.8",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS511220_020204_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS511220",
+          "code": "KDS511220_020208",
+          "id": "KDS511220_020208",
+          "kind": "section",
+          "revision": "2018-12-31-3138"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS511220",
+    "key": "2018-12-31-3138",
+    "revision_date": "2018-12-31",
+    "source_id": 3138
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "식 (2.7-1)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS511220_020702_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "2.7-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

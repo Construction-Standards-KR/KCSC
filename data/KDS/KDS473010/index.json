@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 30 10",
+  "latest_key": "2019-04-08-3234",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f47a9bf4d2657260f1d59779f0f87660ce625497d8d840f222bf9e4aa96f1d3d",
+      "api_updated_at": "2019-05-22T11:37:00",
+      "code": "KDS 47 30 10",
+      "derived_sha256": {
+        "catalogue": "580201bd1535a99ecfecbb6bb0b82fa91a63ff6365df2884d581264b708033b3",
+        "keywords": "ad6d8c63e7b4c873900c377e93a283a2624a05cab8d9fc620602bf8539d78f80",
+        "references": "09f7b3ee60dc8bc66a4fc869b5abaddf86a24cbff0973638430db14f3abca14e"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3234",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b7aa1782013ca200a6d5786f1940698036e56d1c901a2b33fada8dc8984d871a",
+      "markdown_sha256": "b7aa1782013ca200a6d5786f1940698036e56d1c901a2b33fada8dc8984d871a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전철전력설계 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 38,
+      "source_id": 3234,
+      "source_sha256": "9e4574a3980fb99783537caffba07896be9977b241f82f8a3428cfd17cf26b5b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2030%2010:2019-04-08",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

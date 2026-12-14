@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 40",
+  "latest_key": "2018-12-31-3142",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "616ef87c6575ed4c5b0e93ddba58c279cef7448c127464a95bf9f64b917ff585",
+      "api_updated_at": "2019-01-10T13:35:00",
+      "code": "KDS 51 12 40",
+      "derived_sha256": {
+        "catalogue": "5107011eb7c8008a15e77edee60fd62dfc69fd019318c395942e715f1db1c8e4",
+        "keywords": "602bdcf95952a5ee1e2d3f97275899651c12fae64240bc3308b4201acdf955f6",
+        "references": "0c3ff7273f94973aae0be0f5945a075f9d36013f3bd37b5d3b7f8c41e0b63247"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3142",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "9fa7b9c13459a95736586d930d4fd98f646a59cd0ef6d4b48ff2484ca8f9aea3",
+      "markdown_sha256": "9fa7b9c13459a95736586d930d4fd98f646a59cd0ef6d4b48ff2484ca8f9aea3",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "내수 및 우수유출 조사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 41,
+      "source_id": 3142,
+      "source_sha256": "92c68cfee503432498e6a9600cbaf35cb5a246f7c3a75914ac4098c03fec28dd",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2040:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

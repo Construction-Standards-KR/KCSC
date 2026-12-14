@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 80 10",
+  "latest_key": "2019-04-08-3270",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5a21219c04caf4d5f0523a2cc06dfec7cefe8ee7438cf5015b6a9b8e2cd1e7fc",
+      "api_updated_at": "2019-06-13T16:34:00",
+      "code": "KDS 47 80 10",
+      "derived_sha256": {
+        "catalogue": "8183082a6822d204c78c11ec10a3748a5f0f97568c28c6cd75c42fdca02ba7d5",
+        "keywords": "0573a77320c816c0b76768e2bae36f0f3d0da1f7950c7fa39cd31b05669c4451",
+        "references": "3e68a7d911b670862f40dcfd0c69ae626636c6253b616b96774ace17ec06c332"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3270",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "85882a4ed5e7f838b99d99db846902be2e7210ec9aed4c9972f7404955093406",
+      "markdown_sha256": "85882a4ed5e7f838b99d99db846902be2e7210ec9aed4c9972f7404955093406",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "연계교통시설설계 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 6,
+      "source_id": 3270,
+      "source_sha256": "cc159991ce52d7daaf2b80f8f6f889bbd77bd52fe27bec9d5cbeb8136463e511",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2080%2010:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

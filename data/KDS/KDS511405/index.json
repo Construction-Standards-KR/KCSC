@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 14 05",
+  "latest_key": "2018-12-31-3148",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "68d3d8c221c82ae20ff7adbd0b8d60aa09f470d2065039c7dda442e6b0b81707",
+      "api_updated_at": "2019-01-10T16:54:00",
+      "code": "KDS 51 14 05",
+      "derived_sha256": {
+        "catalogue": "b58bebaceedb7e5ef4d5b34251fb3f5ef7b03c005edcf0988791e006d7d34a2d",
+        "keywords": "3b2e5e35b7eed7a0cf41aebf33e93f7e995ac234025e2f9175942537717b9cca",
+        "references": "6c2636e68f6c04580901ec40c7429d99a2a503a77829ae85825928a7bcd6f5a9"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3148",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e1b29f8178a546a10c00f9ce4aeb0bf7e091da65f69aa1e66766869c9a02d437",
+      "markdown_sha256": "e1b29f8178a546a10c00f9ce4aeb0bf7e091da65f69aa1e66766869c9a02d437",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천유역종합 계획",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 31,
+      "source_id": 3148,
+      "source_sha256": "fa55031867483820e79f4c3651ee6d7c17c85c3521c87708cbd69ca48b511b08",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

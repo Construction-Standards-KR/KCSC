@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 65",
+  "latest_key": "2018-12-31-3147",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "123e50464c628c8627b80c972d70b00067143a13c46b92a8d8fe71071dffc8e2",
+      "api_updated_at": "2019-01-10T16:16:00",
+      "code": "KDS 51 12 65",
+      "derived_sha256": {
+        "catalogue": "bd8389a51c3dc01649c2436350e8e97faed37107b758c55bc1ea245779c81f68",
+        "keywords": "6877305f6c926dbca57dd26796e94a5ae3738ee9521163fd7de0963cbc292afd",
+        "references": "d46d19fcb91c3034d2d970198bf127e2889932d73638761b245db55804e661ee"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3147",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "279e627b5b5824a8545361fbeea05c6f2e58887c5262b3d6e9543871fcfc152c",
+      "markdown_sha256": "279e627b5b5824a8545361fbeea05c6f2e58887c5262b3d6e9543871fcfc152c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천측량",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 60,
+      "source_id": 3147,
+      "source_sha256": "739a01a1799db4857d4332398c1aeab15b1716bb48699efbfb14e8256a791cc1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2065:2018-12-31",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,38 @@
+{
+  "code": "KDS 47 30 30",
+  "latest_key": "2019-04-08-3236",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6ebdbc44b74f368a6e06fa570fecaa1f14549f08d16d9c3b4cbb7251da2979a5",
+      "api_updated_at": "2019-05-22T13:59:00",
+      "code": "KDS 47 30 30",
+      "derived_sha256": {
+        "catalogue": "8c0f75ed7b84c7d864f36548c284572774712448e07d4040898d7537da92eac9",
+        "keywords": "bb61550d0c02157d9559d751e9390b37184053180498debc05080b0eb6c1d25e",
+        "references": "57c2d4ea658853258297b701e156687c0c491051544e2dbc22605e08186c56ee"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3236",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b7cdcc90f91540ec10924e3c1b4932c44962ed645e533f6455d7cc76b26aa433",
+      "markdown_sha256": "004ca023c4839ff53302c345a7410ccdd89923c1dd220938203b90be9a0eaf1d",
+      "media": [
+        "961b4aa42ab196fb637d81b356e72ed8e3f88e5e553f345f6cdb9b10d51418c9.gif",
+        "c1d6261c00d7b0fff070c6799de64885582cf798f547e9ac1b1ed0b96eb9f444.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "전차선로",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 186,
+      "source_id": 3236,
+      "source_sha256": "b3a0eed5fc935bf5923b292ffaed1bc96180804e2b431a496075490103546c6e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2030%2030:2019-04-08",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

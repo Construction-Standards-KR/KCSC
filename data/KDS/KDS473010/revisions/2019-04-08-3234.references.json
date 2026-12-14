@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS473010",
+    "key": "2019-04-08-3234",
+    "revision_date": "2019-04-08",
+    "source_id": 3234
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "6.6",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS473010_040404_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "06",
+          "06"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

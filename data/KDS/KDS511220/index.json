@@ -1,0 +1,41 @@
+{
+  "code": "KDS 51 12 20",
+  "latest_key": "2018-12-31-3138",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d528329d0f71c23e67803373b95e309c5a3f5f48694834acaa758732b09276ca",
+      "api_updated_at": "2019-01-10T13:33:00",
+      "code": "KDS 51 12 20",
+      "derived_sha256": {
+        "catalogue": "18cec563ce176d13c936de7dca8824e75dfe4a9b3a7c56ecdc93c5ec70ccf16a",
+        "keywords": "9df20c43bd8c3366fd8f8da56d1e26f10c2aaa730ade8b9efca6a7ee55193188",
+        "references": "2858b2abf394f8b81e3f922842248c3c7cc0b94275882d7a79a9f65ec3a499c8"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3138",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3c8d164d3c8cd5adf33a98aa5efe01b855a5241086cbce7dc340d39abaff0a44",
+      "markdown_sha256": "a9c38e9c9cf969c13e356f009414128c22f25a282f0d4df9566cb431e4e99da4",
+      "media": [
+        "15f6c507d1645f8444e801c09c5852ae3a4ca17d0c7e4d60e6179c941d411684.gif",
+        "37fc014b40b40a0df7aa6792d41a9e8ebfe1af0c7bb018b731571a290c0262fc.gif",
+        "49c22da8d03a80635f4229892d84b71d0addf52bcb5d11116ac1045cc21e002e.gif",
+        "4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif",
+        "9867478a1a53b4179c2e1d629659333cc0792fe3130df9d354d96d98f289d136.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "유량 조사",
+      "normalization": {
+        "matching printed section number and visible title": 6
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 110,
+      "source_id": 3138,
+      "source_sha256": "5fe709f3be16bb3f4393ff8a7842b3f1b4675108ff3ba314f152ef5143cc8d69",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2020:2018-12-31",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

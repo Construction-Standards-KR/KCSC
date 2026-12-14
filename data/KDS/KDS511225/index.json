@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 25",
+  "latest_key": "2018-12-31-3139",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eec2361fe27bbbbfa73e0243a806bbe46540b97086f8361a38769079c5019217",
+      "api_updated_at": "2019-01-10T13:33:00",
+      "code": "KDS 51 12 25",
+      "derived_sha256": {
+        "catalogue": "256acb8caec5dfe14760b042d1f62bf532aa2b5c6bb925556e61af2986f0b5e6",
+        "keywords": "2175a1ee4fbfc01f561a4ffe705c536826695e3d7efd070f93c8303173277bae",
+        "references": "9637e6e8c8c296595893d153d62eb03b2d1b293b61ec41491737f4f62c43d472"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3139",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "c4a114931fbdb27a0a0a194334ef551ee4e90f5a776ea8c59318377ed0b41699",
+      "markdown_sha256": "c4a114931fbdb27a0a0a194334ef551ee4e90f5a776ea8c59318377ed0b41699",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "지하수 조사",
+      "normalization": {
+        "matching printed section number and visible title": 5
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 53,
+      "source_id": 3139,
+      "source_sha256": "7d6cf9d7da9200e2944f4b12e8a1c3ab81e6a9aa7add3bafc349dac5a53d1f81",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2025:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

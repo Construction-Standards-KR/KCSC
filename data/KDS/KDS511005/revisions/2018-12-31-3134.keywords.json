@@ -1,0 +1,194 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KDS511005",
+    "key": "2018-12-31-3134",
+    "revision_date": "2018-12-31",
+    "source_id": 3134
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS511005_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0101",
+      "keywords": [
+        "목적",
+        "건설기술진흥법",
+        "하천",
+        "사업",
+        "일반적",
+        "설계기준",
+        "기술",
+        "보급",
+        "향상"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS511005_0102",
+      "keywords": [
+        "범위"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0102_01",
+      "keywords": [
+        "범위",
+        "하천",
+        "하천부속시설",
+        "시설물",
+        "조사",
+        "계획",
+        "설계",
+        "일반적",
+        "기본적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0102_02",
+      "keywords": [
+        "범위",
+        "하천",
+        "사업",
+        "조사",
+        "계획",
+        "설계",
+        "기술",
+        "시공",
+        "하천공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0102_03",
+      "keywords": [
+        "범위",
+        "하천",
+        "하천부속시설",
+        "시설물",
+        "조사",
+        "계획",
+        "설계",
+        "원칙적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0102_04",
+      "keywords": [
+        "범위",
+        "공법",
+        "개발",
+        "자재",
+        "장비",
+        "기술수준",
+        "향상",
+        "기술적",
+        "수준"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0103",
+      "keywords": [
+        "관련근거",
+        "법규",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0104",
+      "keywords": [
+        "참고",
+        "제반",
+        "법령",
+        "별도",
+        "법규"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_010401",
+      "keywords": [
+        "하천공사",
+        "표준시방서",
+        "설계기준",
+        "농업생산기반",
+        "항만",
+        "어항"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_010402",
+      "keywords": [
+        "법규",
+        "수자원",
+        "조사",
+        "계획",
+        "관리",
+        "법률",
+        "환경부",
+        "하천정비법",
+        "행정안전부",
+        "자연재해대책법",
+        "하천법",
+        "국토교통부"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0105",
+      "keywords": [
+        "기호",
+        "정의"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS511005_0106",
+      "keywords": [
+        "시설물",
+        "구성"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS511005_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS511005_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS511005_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

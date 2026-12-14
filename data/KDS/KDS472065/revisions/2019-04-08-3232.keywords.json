@@ -1,0 +1,219 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KDS472065",
+    "key": "2019-04-08-3232",
+    "revision_date": "2019-04-08",
+    "source_id": 3232
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_01",
+      "keywords": [
+        "일반사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_0101",
+      "keywords": [
+        "목적"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_0101_01",
+      "keywords": [
+        "목적",
+        "철도",
+        "궤도분야",
+        "소음",
+        "진동저감방안",
+        "조사",
+        "계획",
+        "설계",
+        "시공",
+        "유지관리",
+        "기술적"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_0102",
+      "keywords": [
+        "범위"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_010201",
+      "keywords": [
+        "궤도분야",
+        "소음",
+        "진동저감방안"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_010201_01",
+      "keywords": [
+        "궤도분야",
+        "소음",
+        "진동저감방안",
+        "궤도",
+        "소음원",
+        "진동원",
+        "방음",
+        "방진",
+        "설계",
+        "진동",
+        "저감",
+        "대책"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_010201_02",
+      "keywords": [
+        "궤도분야",
+        "소음",
+        "진동저감방안",
+        "철도",
+        "운행",
+        "진동",
+        "국내",
+        "규제법",
+        "시설"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_0103",
+      "keywords": [
+        "참고"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_0104",
+      "keywords": [
+        "용어",
+        "정의"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_0105",
+      "keywords": [
+        "기호",
+        "정의"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_0106",
+      "keywords": [
+        "해석",
+        "설계원칙"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KDS472065_010601",
+      "keywords": [
+        "소음",
+        "진동"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_010601_01",
+      "keywords": [
+        "소음",
+        "진동",
+        "궤도설계",
+        "평가",
+        "환경영향평가",
+        "보고서",
+        "기본",
+        "실시설계보고서",
+        "노반공사",
+        "환경성",
+        "민원"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_010601_02",
+      "keywords": [
+        "소음",
+        "진동",
+        "평가대상",
+        "차륜",
+        "레일",
+        "마찰",
+        "전동",
+        "대상",
+        "소음원",
+        "진동원",
+        "측면",
+        "평가"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KDS472065_010601_03",
+      "keywords": [
+        "소음",
+        "진동",
+        "궤도분야",
+        "저감",
+        "대책",
+        "레일",
+        "장대화",
+        "두부상면",
+        "요철",
+        "평활화",
+        "주기적",
+        "레일연마",
+        "침목",
+        "궤도구조",
+        "중량화",
+        "체결장치",
+        "방진재",
+        "스프링화",
+        "궤도단면",
+        "흡음"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS472065_02",
+      "keywords": [
+        "조사",
+        "계획"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS472065_03",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "no_content",
+      "code": "KDS472065_04",
+      "keywords": [
+        "설계"
+      ]
+    }
+  ]
+}

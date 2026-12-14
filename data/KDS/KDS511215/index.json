@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 15",
+  "latest_key": "2018-12-31-3137",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "98292d976293a89d078e023b49cb6e4d7b7608764267feb35b146d1b68d46223",
+      "api_updated_at": "2019-01-10T11:17:00",
+      "code": "KDS 51 12 15",
+      "derived_sha256": {
+        "catalogue": "9b413ce2d67a9d4d053c5a8e5cbb796508dabe82f2a50808288c97cb17122577",
+        "keywords": "6e6eb6a853c43c8e320d3d255ec11e4496ddca5298f4043dfdf59987a1225ff5",
+        "references": "3298705c61e9b95abd5b5fdd48359959dcc36e6a9e469dfdb414e05502a13401"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3137",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "111e6f527ad67d6aa2183e8eaedd01a71df8c8015c27c8dff4941253cdd01d12",
+      "markdown_sha256": "111e6f527ad67d6aa2183e8eaedd01a71df8c8015c27c8dff4941253cdd01d12",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "수위 조사",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 70,
+      "source_id": 3137,
+      "source_sha256": "01baa647359e04973a336a917b54f68881ad8e9d08e51e450dd0ca1fcfb286a7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2015:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

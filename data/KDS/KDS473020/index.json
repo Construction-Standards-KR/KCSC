@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 30 20",
+  "latest_key": "2019-04-08-3235",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "2a4ff1c44a43e2247bb3445273d5abef24fb9340b1f2bb0a4054df5fc56b14c3",
+      "api_updated_at": "2019-05-22T13:50:00",
+      "code": "KDS 47 30 20",
+      "derived_sha256": {
+        "catalogue": "de32fc3cbc00bf243f92df055f95b5356708684c62523d213076724060764596",
+        "keywords": "7f2393d385cb366a3b45f83778c73c159591605a6de46952f571eecf273ff1c8",
+        "references": "53ec97c155b7f0730d66bb14b6fb9d65b08b3c5b8fdf624280511a9a1009b8c7"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3235",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "0de622f3ac0a192626c7129176510045be2a13776c95d64ce29293bfd8456caf",
+      "markdown_sha256": "0de622f3ac0a192626c7129176510045be2a13776c95d64ce29293bfd8456caf",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전철전원 설비",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 132,
+      "source_id": 3235,
+      "source_sha256": "895d2c194061a822f48c6aeb41df6badef42ecdbff6885a3a4d3706be3801bd1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2030%2020:2019-04-08",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

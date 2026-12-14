@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 10 05",
+  "latest_key": "2018-12-31-3134",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8548e79853daa712a1f2cf4eb9e4795953779369b52f5e711fa868b83f62e602",
+      "api_updated_at": "2019-01-10T11:09:00",
+      "code": "KDS 51 10 05",
+      "derived_sha256": {
+        "catalogue": "9d81a42fa2508617c9ec0d92ac3a566270a6d15e1ef8bf442b42ac6a0de7cab7",
+        "keywords": "d1401349f6a66f07d62af238d004d7a2834575e28cff68d714d711a42eef7775",
+        "references": "16f97253edb9b250e66a48a872b4ccf19f12bb1781c1ff1743ee35a405721638"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3134",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "92809d551cbc8a43a8d6d9d66cda896669c2855ad9819137fb34b6bc053ce6a0",
+      "markdown_sha256": "92809d551cbc8a43a8d6d9d66cda896669c2855ad9819137fb34b6bc053ce6a0",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 11,
+      "source_id": 3134,
+      "source_sha256": "d5f621252e8ee1dd5e5ea2ada34c7ff9c70f5376f941c31aa99cf90612db01e5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2010%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

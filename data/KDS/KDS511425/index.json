@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 14 25",
+  "latest_key": "2018-12-31-3152",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "51a66ac47d4eef2ceb2f05b223aa6b34cfd0cc65db1b51ba249522e297801fab",
+      "api_updated_at": "2019-01-10T16:56:00",
+      "code": "KDS 51 14 25",
+      "derived_sha256": {
+        "catalogue": "f4d7af1e87a2cd69d212651e10a65b6a934d4a2b725bbfa4c1126d09be03f84f",
+        "keywords": "08684ddecb6def5d5bd5bd3fb17cee5bfe04844dfc69c7cb4c8304fb94fe8fd6",
+        "references": "94ad45c2472189d632283c23388410f760b7c7c08276b2da0b5146b1231e2fa0"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3152",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6c4bc08ef5d2d05eb2ad76ad301ecf035a3548f41deebe347b6c650d35d612c8",
+      "markdown_sha256": "6c4bc08ef5d2d05eb2ad76ad301ecf035a3548f41deebe347b6c650d35d612c8",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "유사조절 계획",
+      "normalization": {
+        "matching printed section number and visible title": 9
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 29,
+      "source_id": 3152,
+      "source_sha256": "9441426e194460d0cadd3a5f7cfe0d93b97789a5b84cbb712e07220845af5b48",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2025:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

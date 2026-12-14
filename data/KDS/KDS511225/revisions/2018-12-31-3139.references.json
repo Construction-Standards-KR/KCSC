@@ -1,0 +1,46 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "표 2.1-1"
+      ],
+      "source_code": "KDS511225_020101_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS511225",
+        "code": "KDS511225_020102_02_15",
+        "id": "KDS511225_020102_02_15:table:2.1-1",
+        "kind": "table",
+        "number": "2.1-1",
+        "revision": "2018-12-31-3139"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "표 2.1-1",
+      "is_range": false,
+      "kind": "table",
+      "source_code": "KDS511225_020101_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS511225",
+          "code": "KDS511225_020102_02_15",
+          "id": "KDS511225_020102_02_15:table:2.1-1",
+          "kind": "table",
+          "number": "2.1-1",
+          "revision": "2018-12-31-3139"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS511225",
+    "key": "2018-12-31-3139",
+    "revision_date": "2018-12-31",
+    "source_id": 3139
+  },
+  "schema": 1,
+  "unresolved": []
+}

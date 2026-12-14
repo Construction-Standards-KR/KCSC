@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 35",
+  "latest_key": "2018-12-31-3141",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ef4d470c3601ed2f56a8119d9d8cc503cbfd43fd737ca7de01102a7424e17118",
+      "api_updated_at": "2019-01-10T13:34:00",
+      "code": "KDS 51 12 35",
+      "derived_sha256": {
+        "catalogue": "f26fcf8cea860e45da4cc73c552755b3d208a955f0129adc194a2e5a49514e9d",
+        "keywords": "9f3aa029ec4238f3227899d2ed554c07e7248df5ce6af84e79cb7fa6e3cf0f68",
+        "references": "bdf7aedd292b49fcb08886132b0fb733eb409522a060054ae2695c9955f96272"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3141",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e61d33a8d3333cfd7313d8c501ed0c49ee29170915f56f92d03ca62a821e4d32",
+      "markdown_sha256": "e61d33a8d3333cfd7313d8c501ed0c49ee29170915f56f92d03ca62a821e4d32",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하도 조사",
+      "normalization": {
+        "matching printed section number and visible title": 4
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 67,
+      "source_id": 3141,
+      "source_sha256": "66344a200ee43959e2a9689e7a465daaa5bd05a576627dc8e9e15800077cdd70",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2035:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

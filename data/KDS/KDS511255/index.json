@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 55",
+  "latest_key": "2018-12-31-3145",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e191457cd5458b0507c0afe88a6b03f9e93da8ee8879de2bea85337682988a2a",
+      "api_updated_at": "2019-01-10T16:13:00",
+      "code": "KDS 51 12 55",
+      "derived_sha256": {
+        "catalogue": "5c4bd2e029f2b045ea3ae25e38bb5e228d4604067b59d247a36239bf83c2ee15",
+        "keywords": "926dbb37b9e06dab8479c867e2b3a0cd9add2969e1d78235445671274f46d3ce",
+        "references": "25877bc8097d9da5677ced75df943345eb61bc469aefa2b3a2381d6c3a01398d"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3145",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8918c107bcbcdcea51a56ecaeecc22b90cfc89e17797c82e6f79cad9f036c565",
+      "markdown_sha256": "8918c107bcbcdcea51a56ecaeecc22b90cfc89e17797c82e6f79cad9f036c565",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천친수 조사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 12,
+      "source_id": 3145,
+      "source_sha256": "79496ded24b64baffce8de91aee8b748186dac814f80299c6fdf2547bc28ae62",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2055:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

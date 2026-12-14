@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 12 30",
+  "latest_key": "2018-12-31-3140",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "a8db48b181070a8dd77faf56bd0d3dc95b5907385c14af8d3950e39c7db54d36",
+      "api_updated_at": "2019-01-10T13:33:00",
+      "code": "KDS 51 12 30",
+      "derived_sha256": {
+        "catalogue": "d2f6015eb33ed27e410ebcc68e72a8a2520934ddc64a26c5ec070d69b48e65de",
+        "keywords": "0a8d273ea872a7defbacf5ee6f3c29d44db2fda7db017bfb18ceb7ff4079d2ef",
+        "references": "244e82676f5ff8f66ad5413343ea0630bf7ae3a094bd153070d256d9ac5fa9b7"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3140",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "97e250bc037df7f276151460626716af99da06a6130d711bb0a82b3775b3c04a",
+      "markdown_sha256": "97e250bc037df7f276151460626716af99da06a6130d711bb0a82b3775b3c04a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "유사 및 하상변동 조사",
+      "normalization": {
+        "matching printed section number and visible title": 16
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 66,
+      "source_id": 3140,
+      "source_sha256": "80deed63eda4a884f9035c9830fd6404e80bc5c4f22a3c46eb54441f2c469d05",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2012%2030:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

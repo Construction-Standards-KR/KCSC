@@ -1,0 +1,35 @@
+{
+  "code": "KDS 47 50 50",
+  "latest_key": "2019-04-08-3258",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c6feb959194d3dc32ee6f9efa7b9b0a2288401cf2abf3414341e51e5cedaa4a0",
+      "api_updated_at": "2019-05-29T15:26:00",
+      "code": "KDS 47 50 50",
+      "derived_sha256": {
+        "catalogue": "5eb3fe4e375f8591edc4e545a7ca5a1a571edb9c515bf6de077091f7d317e7f1",
+        "keywords": "c956e63152630317c128e19cfd067f313b58260b4a4ebf302f630acf83a758c2",
+        "references": "af4c76a0ffc58cbdd1d5bd300fb99a16df65d373224071e698974f40e8ca055d"
+      },
+      "effective_date": "2019-04-08",
+      "key": "2019-04-08-3258",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "eb2c382e0fadace2157823b9a7c95302dff4b2af4d5cbf1b8c58112a8c450726",
+      "markdown_sha256": "eb2c382e0fadace2157823b9a7c95302dff4b2af4d5cbf1b8c58112a8c450726",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "역무용 통신설비",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2019-04-08",
+      "ruleunit_count": 58,
+      "source_id": 3258,
+      "source_sha256": "baccdeb187170f87243f2a747f5d191958e50e5fdbbbf4fe55df70a8376f7b7a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2050%2050:2019-04-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
