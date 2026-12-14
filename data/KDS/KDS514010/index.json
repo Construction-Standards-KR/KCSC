@@ -1,0 +1,41 @@
+{
+  "code": "KDS 51 40 10",
+  "latest_key": "2018-12-31-3160",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "ccd80b3748a787688115d6c6fa52bd43212af4de90cafa7934ca29e746a9f2af",
+      "api_updated_at": "2019-01-10T17:02:00",
+      "code": "KDS 51 40 10",
+      "derived_sha256": {
+        "catalogue": "d9fa5bee168ac87c4b44b34ec41e69f92a6fedb61b7cdb9ff53eef9ff4324d86",
+        "keywords": "817909957d12dc2a46ed503380f7b42b76f72dee05c64591570d781fd39c9e1f",
+        "references": "5d8e135353505903466499202c49695d012d30f489a8c01e1db0d2b5c3febc11"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3160",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8ecf1914ca45e8394c3b6c94a2c16d7c345478dc879a71156338da276f4ee5a5",
+      "markdown_sha256": "69ad9b3978284e9c508cceab079a0149bcacf84376e9152ed6471a1d9dfeb68a",
+      "media": [
+        "18842a3e45550f2cf9c4e778a5fd1e4f454e3a198ab6b4e1891f5003463d991d.gif",
+        "634a5649cf79ecb24327b7b4f4b2a980ca7c33d7d8076e1cf6401e8cb48e13d9.gif",
+        "bd0fc7f0db069c5de51605f48d734ca0cd2d0901b1e8821c841825433eb39bcf.gif",
+        "d2c7457f1920652e1009e17034ead2e230ec3a0f00066684e558f92d51791965.gif",
+        "ec2b6d24cda661efc8bea5c0d4cb27a50d54432471fae93278eb41702309f5d5.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "하천어도",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 37,
+      "source_id": 3160,
+      "source_sha256": "d449a8599b428837e5dda296a32600e62c08f60d50e3c03a86a971683576db90",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2040%2010:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

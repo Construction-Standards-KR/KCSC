@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 40 15",
+  "latest_key": "2018-12-31-3161",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "728da7a4939f9ae311d5bb5bfea1a94b2b4b1d2e5e1bca124e78f4907bbc3b02",
+      "api_updated_at": "2019-01-10T17:03:00",
+      "code": "KDS 51 40 15",
+      "derived_sha256": {
+        "catalogue": "6cf71b8f2d3905136496be11b9aea45817e5d1d0ac6205868fb79d39c4eaf0e3",
+        "keywords": "93821b4aaa3b9b44f3d6acdc555e32454f58075e82a1ef1ead0d571283d02942",
+        "references": "987c0081f28ab48437a8a26d10a64713cb7f13fe0d64f390f874a8c75c23c411"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3161",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bff495e5ba42d65cf50320fe8470ae22ac8c666559561f6da0353aee4cb0cd50",
+      "markdown_sha256": "bff495e5ba42d65cf50320fe8470ae22ac8c666559561f6da0353aee4cb0cd50",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천취수시설",
+      "normalization": {
+        "matching printed section number and visible title": 4
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 84,
+      "source_id": 3161,
+      "source_sha256": "3cb7e77f6c6e31334a25ce5ce2f0f19e5cd71edc0a583e47379f3a4889b239ce",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2040%2015:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

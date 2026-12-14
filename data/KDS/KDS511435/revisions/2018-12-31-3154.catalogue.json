@@ -1,0 +1,967 @@
+{
+  "revision": {
+    "book": "KDS511435",
+    "key": "2018-12-31-3154",
+    "revision_date": "2018-12-31",
+    "source_id": 3154
+  },
+  "schema": 1,
+  "targets": [
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_01",
+      "id": "KDS511435_01",
+      "items": [],
+      "kind": "section",
+      "order": 0,
+      "sections": [
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0101",
+      "id": "KDS511435_0101",
+      "items": [],
+      "kind": "section",
+      "order": 1,
+      "sections": [
+        "01",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0102",
+      "id": "KDS511435_0102",
+      "items": [],
+      "kind": "section",
+      "order": 2,
+      "sections": [
+        "01",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0103",
+      "id": "KDS511435_0103",
+      "items": [],
+      "kind": "section",
+      "order": 3,
+      "sections": [
+        "01",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_010301",
+      "id": "KDS511435_010301",
+      "items": [],
+      "kind": "section",
+      "order": 4,
+      "sections": [
+        "01",
+        "03",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_010302",
+      "id": "KDS511435_010302",
+      "items": [],
+      "kind": "section",
+      "order": 5,
+      "sections": [
+        "01",
+        "03",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0104",
+      "id": "KDS511435_0104",
+      "items": [],
+      "kind": "section",
+      "order": 6,
+      "sections": [
+        "01",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0105",
+      "id": "KDS511435_0105",
+      "items": [],
+      "kind": "section",
+      "order": 7,
+      "sections": [
+        "01",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0106",
+      "id": "KDS511435_0106",
+      "items": [],
+      "kind": "section",
+      "order": 8,
+      "sections": [
+        "01",
+        "06"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_02",
+      "id": "KDS511435_02",
+      "items": [],
+      "kind": "section",
+      "order": 9,
+      "sections": [
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0201",
+      "id": "KDS511435_0201",
+      "items": [],
+      "kind": "section",
+      "order": 10,
+      "sections": [
+        "02",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0201_01",
+      "id": "KDS511435_0201_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 11,
+      "sections": [
+        "02",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0201_02",
+      "id": "KDS511435_0201_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 12,
+      "sections": [
+        "02",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0201_03",
+      "id": "KDS511435_0201_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 13,
+      "sections": [
+        "02",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0202",
+      "id": "KDS511435_0202",
+      "items": [],
+      "kind": "section",
+      "order": 14,
+      "sections": [
+        "02",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0202_01",
+      "id": "KDS511435_0202_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 15,
+      "sections": [
+        "02",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0202_02",
+      "id": "KDS511435_0202_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 16,
+      "sections": [
+        "02",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0202_03",
+      "id": "KDS511435_0202_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 17,
+      "sections": [
+        "02",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0203",
+      "id": "KDS511435_0203",
+      "items": [],
+      "kind": "section",
+      "order": 18,
+      "sections": [
+        "02",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0203_01",
+      "id": "KDS511435_0203_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 19,
+      "sections": [
+        "02",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0203_02",
+      "id": "KDS511435_0203_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 20,
+      "sections": [
+        "02",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0204",
+      "id": "KDS511435_0204",
+      "items": [],
+      "kind": "section",
+      "order": 21,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_01",
+      "id": "KDS511435_0204_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 22,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_02",
+      "id": "KDS511435_0204_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 23,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03",
+      "id": "KDS511435_0204_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 24,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_01",
+      "id": "KDS511435_0204_03_01",
+      "items": [
+        "03",
+        "01"
+      ],
+      "kind": "section",
+      "order": 25,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_01_01",
+      "id": "KDS511435_0204_03_01_01",
+      "items": [
+        "03",
+        "01",
+        "01"
+      ],
+      "kind": "section",
+      "order": 26,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_01_02",
+      "id": "KDS511435_0204_03_01_02",
+      "items": [
+        "03",
+        "01",
+        "02"
+      ],
+      "kind": "section",
+      "order": 27,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_02",
+      "id": "KDS511435_0204_03_02",
+      "items": [
+        "03",
+        "02"
+      ],
+      "kind": "section",
+      "order": 28,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_03",
+      "id": "KDS511435_0204_03_03",
+      "items": [
+        "03",
+        "03"
+      ],
+      "kind": "section",
+      "order": 29,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0204_03_04",
+      "id": "KDS511435_0204_03_04",
+      "items": [
+        "03",
+        "04"
+      ],
+      "kind": "section",
+      "order": 30,
+      "sections": [
+        "02",
+        "04"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0205",
+      "id": "KDS511435_0205",
+      "items": [],
+      "kind": "section",
+      "order": 31,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_01",
+      "id": "KDS511435_0205_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 32,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_02",
+      "id": "KDS511435_0205_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 33,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_03",
+      "id": "KDS511435_0205_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 34,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_04",
+      "id": "KDS511435_0205_04",
+      "items": [
+        "04"
+      ],
+      "kind": "section",
+      "order": 35,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_05",
+      "id": "KDS511435_0205_05",
+      "items": [
+        "05"
+      ],
+      "kind": "section",
+      "order": 36,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_0205_06",
+      "id": "KDS511435_0205_06",
+      "items": [
+        "06"
+      ],
+      "kind": "section",
+      "order": 37,
+      "sections": [
+        "02",
+        "05"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0206",
+      "id": "KDS511435_0206",
+      "items": [],
+      "kind": "section",
+      "order": 38,
+      "sections": [
+        "02",
+        "06"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020601",
+      "id": "KDS511435_020601",
+      "items": [],
+      "kind": "section",
+      "order": 39,
+      "sections": [
+        "02",
+        "06",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_020602",
+      "id": "KDS511435_020602",
+      "items": [],
+      "kind": "section",
+      "order": 40,
+      "sections": [
+        "02",
+        "06",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020602_01",
+      "id": "KDS511435_020602_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 41,
+      "sections": [
+        "02",
+        "06",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020602_02",
+      "id": "KDS511435_020602_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 42,
+      "sections": [
+        "02",
+        "06",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_020603",
+      "id": "KDS511435_020603",
+      "items": [],
+      "kind": "section",
+      "order": 43,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_01",
+      "id": "KDS511435_020603_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 44,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_02",
+      "id": "KDS511435_020603_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 45,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_03",
+      "id": "KDS511435_020603_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 46,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_04",
+      "id": "KDS511435_020603_04",
+      "items": [
+        "04"
+      ],
+      "kind": "section",
+      "order": 47,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_05",
+      "id": "KDS511435_020603_05",
+      "items": [
+        "05"
+      ],
+      "kind": "section",
+      "order": 48,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020603_06",
+      "id": "KDS511435_020603_06",
+      "items": [
+        "06"
+      ],
+      "kind": "section",
+      "order": 49,
+      "sections": [
+        "02",
+        "06",
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_0207",
+      "id": "KDS511435_0207",
+      "items": [],
+      "kind": "section",
+      "order": 50,
+      "sections": [
+        "02",
+        "07"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_020701",
+      "id": "KDS511435_020701",
+      "items": [],
+      "kind": "section",
+      "order": 51,
+      "sections": [
+        "02",
+        "07",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020701_01",
+      "id": "KDS511435_020701_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 52,
+      "sections": [
+        "02",
+        "07",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020701_02",
+      "id": "KDS511435_020701_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 53,
+      "sections": [
+        "02",
+        "07",
+        "01"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "heading_only",
+      "code": "KDS511435_020702",
+      "id": "KDS511435_020702",
+      "items": [],
+      "kind": "section",
+      "order": 54,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_01",
+      "id": "KDS511435_020702_01",
+      "items": [
+        "01"
+      ],
+      "kind": "section",
+      "order": 55,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_02",
+      "id": "KDS511435_020702_02",
+      "items": [
+        "02"
+      ],
+      "kind": "section",
+      "order": 56,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_03",
+      "id": "KDS511435_020702_03",
+      "items": [
+        "03"
+      ],
+      "kind": "section",
+      "order": 57,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_04",
+      "id": "KDS511435_020702_04",
+      "items": [
+        "04"
+      ],
+      "kind": "section",
+      "order": 58,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_05",
+      "id": "KDS511435_020702_05",
+      "items": [
+        "05"
+      ],
+      "kind": "section",
+      "order": 59,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_06",
+      "id": "KDS511435_020702_06",
+      "items": [
+        "06"
+      ],
+      "kind": "section",
+      "order": 60,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_07",
+      "id": "KDS511435_020702_07",
+      "items": [
+        "07"
+      ],
+      "kind": "section",
+      "order": 61,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "body",
+      "code": "KDS511435_020702_08",
+      "id": "KDS511435_020702_08",
+      "items": [
+        "08"
+      ],
+      "kind": "section",
+      "order": 62,
+      "sections": [
+        "02",
+        "07",
+        "02"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "no_content",
+      "code": "KDS511435_03",
+      "id": "KDS511435_03",
+      "items": [],
+      "kind": "section",
+      "order": 63,
+      "sections": [
+        "03"
+      ]
+    },
+    {
+      "appendix": "",
+      "body_state": "no_content",
+      "code": "KDS511435_04",
+      "id": "KDS511435_04",
+      "items": [],
+      "kind": "section",
+      "order": 64,
+      "sections": [
+        "04"
+      ]
+    }
+  ]
+}

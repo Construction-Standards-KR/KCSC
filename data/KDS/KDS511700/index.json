@@ -1,0 +1,38 @@
+{
+  "code": "KDS 51 17 00",
+  "latest_key": "2018-12-31-3158",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "f04e9665c81113ff4a5755531c06e5ad020a6a0c57058eb65178fb4b2d7dd727",
+      "api_updated_at": "2019-01-10T16:59:00",
+      "code": "KDS 51 17 00",
+      "derived_sha256": {
+        "catalogue": "7a5dd973f2c5ea9ab7be6a677a7e5284b5f2066701af39a48fb267048bd6fef6",
+        "keywords": "009f07e7c121d5183940376a231c3826d0582bd72aeeca3bffc233d85fbdee21",
+        "references": "81bacfe9b1e0960bc6c54c5c09db0d8cdaebde0d7a0d0f118fd35e70d75d057d"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3158",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "6ed36aa62a9571831d9dfc6f94fd272a84fcf50a1b46bc57706dc296e9edce6f",
+      "markdown_sha256": "3844c7e15eaf8c311a65035bace6facaa7c88fc382991d07935547ef2025b8dd",
+      "media": [
+        "242dd1d870226cb5704fc4d367f9e75a784060c647dc14a4c0e9c6f4ce2668fe.gif",
+        "bcba60129250c69618ed58c794595bfdfaed788491e6f58a70dc64cceac63711.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "하천 내진 설계",
+      "normalization": {
+        "matching printed section number and visible title": 10
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 63,
+      "source_id": 3158,
+      "source_sha256": "9ebad666d74552ed294a562948e61e334161748114abb1719c1d4fd6a62cc3c6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2017%2000:2018-12-31",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

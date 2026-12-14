@@ -1,0 +1,35 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS518005",
+    "key": "2018-12-31-3174",
+    "revision_date": "2018-12-31",
+    "source_id": 3174
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "2.10",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS518005_0402_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "10"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

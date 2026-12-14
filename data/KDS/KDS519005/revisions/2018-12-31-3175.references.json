@@ -1,0 +1,70 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KDS519005",
+    "key": "2018-12-31-3175",
+    "revision_date": "2018-12-31",
+    "source_id": 3175
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 2.2-1",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS519005_020205_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "2.2-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식(4.1-1)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS519005_040103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-1",
+        "sections": [],
+        "tagged": false
+      }
+    },
+    {
+      "end": null,
+      "expression": "식(4.1-2)",
+      "is_range": false,
+      "kind": "equation",
+      "reason": "target_not_found",
+      "source_code": "KDS519005_040103_01",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "equation",
+        "marker_family": "",
+        "number": "4.1-2",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

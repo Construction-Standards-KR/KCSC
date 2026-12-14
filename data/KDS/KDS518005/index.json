@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 80 05",
+  "latest_key": "2018-12-31-3174",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4b60dafe63b0552fc1ea7d520a0e1a597a932e5083d939dbaa357ddbccb20f57",
+      "api_updated_at": "2019-01-10T17:27:00",
+      "code": "KDS 51 80 05",
+      "derived_sha256": {
+        "catalogue": "9166827c22e38e2cc7153a7eaaaa23b98bb5c98680324a197bc3682e8088bba6",
+        "keywords": "1e93d94fc65cd676513f69a5f920e064526a6a7e0b49c9aab89655d8b270d865",
+        "references": "692de46988bfd49164462fa8490f02babbe790e06f342e9aa624155e27afe489"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3174",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f8cf8295f304f531296f50413496257e70bf1954df8e73c12814f889f9e18d22",
+      "markdown_sha256": "f8cf8295f304f531296f50413496257e70bf1954df8e73c12814f889f9e18d22",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천친수시설",
+      "normalization": {
+        "matching printed section number and visible title": 10
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 60,
+      "source_id": 3174,
+      "source_sha256": "73112a8818e937a46bd31da138d25105a2919d319a1e83be3b7cf1e9afe8ad7a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2080%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

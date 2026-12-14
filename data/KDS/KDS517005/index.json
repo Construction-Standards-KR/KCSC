@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 70 05",
+  "latest_key": "2018-12-31-3173",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "6fe54d6d7ce45910a607ecd920b1d856e7fdd7a4a1eb8a9b8cac98f8c7aa259c",
+      "api_updated_at": "2019-01-10T17:24:00",
+      "code": "KDS 51 70 05",
+      "derived_sha256": {
+        "catalogue": "c217b56aa2317618045b524411543365aacbca22f2b887a7ebf3dabe158527b2",
+        "keywords": "fbc04d75310963eedd848f1e85c88a4aac66479f82cebbddf45319915142ccd1",
+        "references": "06ebd50e034f2d39cb55563cf1a0e25d7b8458c5884a0921d3075a8f8c5568ea"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3173",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "360bb6c1c8d0d11657483109a01baaa20f1dd8c01d2f7ce1892a048f4ca80967",
+      "markdown_sha256": "360bb6c1c8d0d11657483109a01baaa20f1dd8c01d2f7ce1892a048f4ca80967",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "여울과 소",
+      "normalization": {
+        "matching printed section number and visible title": 6
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 33,
+      "source_id": 3173,
+      "source_sha256": "f7e2d9c9a65df9b245da8781ecf475246e49cde0890074d32316df38f8c07468",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2070%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

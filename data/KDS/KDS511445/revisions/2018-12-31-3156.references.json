@@ -1,0 +1,44 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 51 12 45(하천환경 조사)의 2.2.4"
+      ],
+      "source_code": "KDS511445_020203_01",
+      "target": {
+        "appendix": "",
+        "book": "KDS511245",
+        "code": "KDS511245_020204",
+        "id": "KDS511245_020204",
+        "kind": "section",
+        "revision": "2018-12-31-3143"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 51 12 45(하천환경 조사)의 2.2.4",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS511445_020203_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS511245",
+          "code": "KDS511245_020204",
+          "id": "KDS511245_020204",
+          "kind": "section",
+          "revision": "2018-12-31-3143"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS511445",
+    "key": "2018-12-31-3156",
+    "revision_date": "2018-12-31",
+    "source_id": 3156
+  },
+  "schema": 1,
+  "unresolved": []
+}

@@ -1,0 +1,37 @@
+{
+  "code": "KDS 51 50 30",
+  "latest_key": "2018-12-31-3168",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e4624f3045874e75d437a0921b5b7449c8fbc4397c9207545db8e8254973b46b",
+      "api_updated_at": "2019-01-10T17:07:00",
+      "code": "KDS 51 50 30",
+      "derived_sha256": {
+        "catalogue": "a7a4b92474e49641e7804fed009ab35cdbd34d3da932023093cfbc17be184d54",
+        "keywords": "f3348cc4c1bfe6efba5cd6e9a07ad171d0726d6662a221440911ffed7aec94ae",
+        "references": "efeb1e8bdf22bb74520ec1fc2a36ebf4021a41e12da2745530134a15ec9f100d"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3168",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "59930fa6c850ba5ad2d112958c22bb54577ce8a81623f98703a37783a47a2d83",
+      "markdown_sha256": "b5ab5a81a11c062bae6a434e9fc6c7ce0b536f9125d6892230a20c352239fab5",
+      "media": [
+        "0ee09e7dc231156bb9e6ace6376067116d01a0061e4c8ea87554004264e6378c.png"
+      ],
+      "media_occurrences": 1,
+      "name": "하천통문",
+      "normalization": {
+        "matching printed section number and visible title": 10
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 61,
+      "source_id": 3168,
+      "source_sha256": "e18223ddd14989e292a08522c66bd546c306c0b0034ccd6d597fa503136234a1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2030:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

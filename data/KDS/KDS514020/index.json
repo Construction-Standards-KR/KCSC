@@ -1,0 +1,38 @@
+{
+  "code": "KDS 51 40 20",
+  "latest_key": "2018-12-31-3162",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "44fe5fb234616dfbba11022ef1bcd5af6763f645b697a206b70da7b0720adba4",
+      "api_updated_at": "2019-01-10T17:03:00",
+      "code": "KDS 51 40 20",
+      "derived_sha256": {
+        "catalogue": "ca0872d007e3f954cf3589eac8d4f74b26ddbb95542c6191a4af6ecb5ab7f08d",
+        "keywords": "bfcdf6822f50b23b719f7601f2505dd33a76f9ebafc0aa2aaf83661a3276dfcd",
+        "references": "ca35702c81d86861642ad2118ea06be2613c61fdc64bdde85b8e7400146ed7f7"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3162",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e11478e3645c733f08fcd68e0e78ed04903bdbac34915456921a01a1ccda193a",
+      "markdown_sha256": "0eb356f389fabf065618c9e5a10f26b4aa01fe551ee001ba2e3baee0c7886786",
+      "media": [
+        "9fc03a9fed47c89f2a0dde573ac2496beefff0195d6a424b74bb4ed47f0bd14e.gif",
+        "f2d8ed87e147198c118d16751fa5aa5384e7e3872096682c5bb5d0c850967cb3.png"
+      ],
+      "media_occurrences": 2,
+      "name": "내륙주운시설",
+      "normalization": {
+        "matching printed section number and visible title": 7
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 82,
+      "source_id": 3162,
+      "source_sha256": "d80f842188ea428f952883d2a62d1706b8af4d652e1ff9a373b181a3f3d13780",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2040%2020:2018-12-31",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

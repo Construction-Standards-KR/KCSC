@@ -1,0 +1,41 @@
+{
+  "code": "KDS 51 90 10",
+  "latest_key": "2018-12-31-3176",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "97e08b53deb2a5db30b92ad9c15087b06ba650a35f5cb4878330d1529a3f262d",
+      "api_updated_at": "2019-01-10T17:28:00",
+      "code": "KDS 51 90 10",
+      "derived_sha256": {
+        "catalogue": "438071803c0b8442bc382961362586ecad5a0cbbebe381ea55108adb600b071c",
+        "keywords": "cee84d739216b7a92b1a903ff4881135315883ff0dfa14b5443fd58adffa3a45",
+        "references": "f6c9ad19d95e7d72b29f1e4c2f3845ae42182db63420b4a90ed83f61c6955107"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3176",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e545d40107fb3182cf17fe74dd78d9beba08f90f9ee63ede01743b9be0f9f06c",
+      "markdown_sha256": "9374d85245f8f243aa8eb6481ac660364952207769d332b83f107ebc7f0fa2c4",
+      "media": [
+        "60e89b4ac795ed38ac0f6c64162f408a7b77caa85b6e02e29727a1be58e37663.png",
+        "cbfbb9a839fe20271d79ded94fce1bb2ca7264c27a97ffc7f069a49fa0c03c9a.gif",
+        "e835201150961329b0f840bb4875dce0e54f48578065722c7ffc6203b98bee58.png",
+        "eeecc9c9540750c4a788118b39eace9e8a8b992ef32e1aff63c91f053924e893.gif",
+        "fe8ca03f7f0030f83483c58ddc9b169bd65b92992d3770623d0d5401b02dba23.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "하천교량",
+      "normalization": {
+        "matching printed section number and visible title": 9
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 50,
+      "source_id": 3176,
+      "source_sha256": "2f1e081b62409afc30cb77c0ceb3e0f2320b7fef9c7adfa3cc855b4f8ce19842",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2090%2010:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 50 35",
+  "latest_key": "2018-12-31-3169",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3fe8d4fba7739d0e6a59d1be7b4cb6d58a87bf0f2723a7d3a2a4e0bdd1a231ba",
+      "api_updated_at": "2019-01-10T17:07:00",
+      "code": "KDS 51 50 35",
+      "derived_sha256": {
+        "catalogue": "97f2cd1066501307838380670a161d67db542a042f491f0ecb77da76661e6577",
+        "keywords": "437eedfdbe539e0e9245e27713776970f5fd182b5151004ec9fcb6e236c8a4cc",
+        "references": "03fa1d0c7cd07d54e56e051e44287337e2dc02f5d5451aaa5168047d92759762"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3169",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "4583be3549bafa5f551b2536e0b89e12da71f77d18054c381c8e377c7d2e7ecd",
+      "markdown_sha256": "4583be3549bafa5f551b2536e0b89e12da71f77d18054c381c8e377c7d2e7ecd",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천내수배제 및 우수유출저감시설",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 77,
+      "source_id": 3169,
+      "source_sha256": "bbe91873bd9632e9e91ceb779cab11166f47377ce19001084cedbab36f35310b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2050%2035:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

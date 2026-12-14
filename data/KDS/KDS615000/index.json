@@ -1,0 +1,65 @@
+{
+  "code": "KDS 61 50 00",
+  "latest_key": "2025-10-01-6006",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e37edaca04a9cbf303578db9cfa1391ab09d8085bb4ea1a20e2331097218e158",
+      "api_updated_at": "2026-08-03T14:45:51.109857",
+      "code": "KDS 61 50 00",
+      "derived_sha256": {
+        "catalogue": "efe00928755938f679592d0280e4f4e03d48fc703db8898185c5fbedbaf00994",
+        "keywords": "dd2ffe71d5f33747856be2ba2b5db5174ce17471c0c41ceb631bfe734c11e88a",
+        "references": "3cc354ad81ad676f4704a7e7503869f43d8fdb0411b19b962faa39abed5df8af"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6006",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "15e93d1a960ca66ba9fe6e1be4df9880577e4564f9f5780a446d882a29c81731",
+      "markdown_sha256": "9d3135cfba093c996eb4132500cca37517b9e26653e1c5f83268851e704d6886",
+      "media": [
+        "01b46cd2ec3dc651b6e29484e46e5828eee7fe8270d4ac84ea10b7191f334fd7.gif",
+        "01e9da43adab667992eb1561ed00f5dd3f9cd3db6ea2396b073dd9858b3a2859.png",
+        "04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif",
+        "071eaaefddee55aa9d7981f85ced94bf9d262b753dcea297af1ae85400a14ca1.png",
+        "205c4a95e0684f9f9fb3d8e606137c409fa08c040f63a7dca6f26dfed8c9b17d.gif",
+        "250e0447d9406f70c574b768bd361d0553483ea776cb0d176d15cd4a77060bdb.gif",
+        "253ddaccadeeb0413ed08ef5a8f60e5495017a72fa6b359eaae632033e7df960.gif",
+        "2756051501e60e158bcea3f34dc195dd542b53ffef9b29660844deef100a6770.png",
+        "4493a931ffd5901c637e7e36cec2d965f1bfd7f99c4d73306aa2b169eed379c5.gif",
+        "5097f961c00d439021b4ddf0ca2d1b1a693171cdb4b989ff4f04e9a2898a6b92.png",
+        "54a9ab441619631fd9f081e81cf467917c09a095cda73e3cc07aeedf58d4c6d7.gif",
+        "586ee6b4635043e6a254183b09a929b22246a621c950e7dc191d7e67566cc8ce.png",
+        "6d8fd904f9f09226a39f75f27585d7fd0ce4688132f21d2e50088f2e18e5c107.gif",
+        "7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif",
+        "8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif",
+        "8ec23eb782a891b1f7e4c9707c64457a616926373c690f0abb4648dcf165bbe9.gif",
+        "a457ca4918cba6cd5f3640b8e58540459e625f8f2ef69a5fed4d672b581f1672.gif",
+        "a8c16e40948c4024086f78516916cfaeedf632c59204657c792d71b4fd2d09a5.png",
+        "ab2bdf799bcad71467ac2c9e99a08dc11937670dc13a43a415e7a4037a2c97c3.gif",
+        "cdcd31ed1bebda976dfabd1978bf14f2ccbd63ddf859bfcf32a77889eb887313.gif",
+        "d1b3844f5a7019e5d0af5eff9297b591f82faab25f5e7fb8e43ff9e6315a7719.gif",
+        "d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif",
+        "d5d8887f49b44ce934f17b4ed3f6ff23dd9d893ea7690e0f3678d32c84359a79.gif",
+        "d5fa0cccda336c51bf7f386e37c5c075593a969b496933d3fe57aee2447aed7d.gif",
+        "dfb3fe5074aba9e59abf9a25b24bc4c4b33bbed648a1e7a9a5a74ca4fd68baea.png",
+        "eb5eabbcea1dbcf57543c1c13a6262f74cc25f5ba73aaa28903a23910c7fb84d.png",
+        "f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif",
+        "f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif",
+        "fed83d211fd16a7f44b01ddf1a1b945fc4a6a10bb89a7aadf0cfc5314826b0c0.gif"
+      ],
+      "media_occurrences": 48,
+      "name": "수처리시설 설계기준",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 641,
+      "source_id": 6006,
+      "source_sha256": "1f61429dae168db485c6dca9397d88d5c94d05aabffcad0ffa7b5031a93fc48b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2050%2000:2025-10-01",
+      "table_count": 12
+    }
+  ],
+  "schema": 1
+}

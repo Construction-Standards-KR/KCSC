@@ -1,0 +1,37 @@
+{
+  "code": "KDS 67 35 05",
+  "latest_key": "2018-04-24-1066",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "df13edca1f40c1808b67e171d0e32ac3e9dc8d53c6a44e140fe97b788c41ded6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 35 05",
+      "derived_sha256": {
+        "catalogue": "edf112ba758d7f7c4b08af30a7540e0834d142ae0a7c3d83309a7cd653b8993c",
+        "keywords": "831597e7c1000e5155dc8e933c99636ea7390c0393b2d8ad607142e8aca364b2",
+        "references": "b47c315741c6230b76ca76ae66518b18fc9055c3e4358cadb21aff94c97229c4"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1066",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "65577230bbf94d1323eca6a9e749f08df7e04717805a132ffe12cca6b0ba0cec",
+      "markdown_sha256": "d91f27b0e2109b252270b75e2ba4f5972f726eb4e8742e2702374714881f6b65",
+      "media": [
+        "54df9fdb8c0d44c5624eb39795af39b9f4b28f12946778df9d9ad7def94cdc72.png"
+      ],
+      "media_occurrences": 1,
+      "name": "농도 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 24
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 29,
+      "source_id": 1066,
+      "source_sha256": "f0860b13cde33da83f5c962db2f3b21bff695ffa41047172ec029d3b7c20829b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2035%2005:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

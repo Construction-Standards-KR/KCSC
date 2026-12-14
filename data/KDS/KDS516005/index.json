@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 60 05",
+  "latest_key": "2018-12-31-3172",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "b2e54dee78ba9671d8446c0ef30c4f2fa29d3d54013fd31fa884477ed422b15b",
+      "api_updated_at": "2019-01-10T17:24:00",
+      "code": "KDS 51 60 05",
+      "derived_sha256": {
+        "catalogue": "74ab3a6bc4d9f930cfe4ee826f7f2a9ebc207465c753bfc50e980781ec5044f3",
+        "keywords": "a311a369f7bbf0812f40adc926b8929b1c7b1050c12e32bd03db97938eb17ceb",
+        "references": "57ff1a29c115c1ceda8b6067e6f435207dee8a56d462c268123335edfce2ac1d"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3172",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "08dc17e18c9d48f4dc14710c866c00f1a99550508f0c9858795dab8be9667054",
+      "markdown_sha256": "08dc17e18c9d48f4dc14710c866c00f1a99550508f0c9858795dab8be9667054",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천정화시설",
+      "normalization": {
+        "matching printed section number and visible title": 9
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 46,
+      "source_id": 3172,
+      "source_sha256": "3f081aa23e196a1702512777c8a12e0e9cdd6a455a1b53da67b930a5ff8011ba",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2060%2005:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

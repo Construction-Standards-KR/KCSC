@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 14 45",
+  "latest_key": "2018-12-31-3156",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "eb53d803bfc71e290b1738af3e9d1c43fd324833b222b68f48a361eb988639a8",
+      "api_updated_at": "2019-01-10T16:57:00",
+      "code": "KDS 51 14 45",
+      "derived_sha256": {
+        "catalogue": "09dd0d07525f97da3a5271491c60c0b8cfe70197b9130e3f602835eeda361798",
+        "keywords": "3bc03fb05734e76d5a19d6416e1bfe8eb069e6475491f0a50c633cc37530bf0c",
+        "references": "c59a9931907d5394bdfcec1afe61a5336a8a18d09a5c3d61fbb6c8c5ff4f3239"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3156",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "3cc9f4b5f82622133ba2c977f7badc03651f906e8a01bbe58f76138214e6b823",
+      "markdown_sha256": "3cc9f4b5f82622133ba2c977f7badc03651f906e8a01bbe58f76138214e6b823",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하천환경 계획",
+      "normalization": {
+        "matching printed section number and visible title": 6
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 28,
+      "source_id": 3156,
+      "source_sha256": "6ea2e18d5004c682d112b4b2fa2ccc97a66affcbd4f9ad19a5ee37393bc5e1f3",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2045:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

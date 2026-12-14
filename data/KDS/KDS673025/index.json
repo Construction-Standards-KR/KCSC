@@ -1,0 +1,41 @@
+{
+  "code": "KDS 67 30 25",
+  "latest_key": "2025-01-08-5735",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "036405983b935cd775b46f08e794ebb8a16db36850ea834225db83209105db74",
+      "api_updated_at": "2025-07-04T17:08:12.734191",
+      "code": "KDS 67 30 25",
+      "derived_sha256": {
+        "catalogue": "e20a398334c3d9d41d036939e4da140f8c2f8056139447567dbf9e9278267b9d",
+        "keywords": "0e84de5b7d22fc2376d1a1540403835ee71c011d68f0a0484938de0cce5f749b",
+        "references": "40f8f5dfdf7f551491c0416a746bb9fc89b25774a7dbbe410efe84d47b5002ee"
+      },
+      "effective_date": "2025-01-08",
+      "key": "2025-01-08-5735",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "73141b7734ace44b587ef4520ee5b0220be130d75931747d2217f4288cf7ce6a",
+      "markdown_sha256": "9ea1bd0fdad264c32c10d4df1f0a653f0c930fb89f259cb533682d82d16eb209",
+      "media": [
+        "03ddd191e8f4d7db3480ce41eee31b01525567f24e6e54639c2c33be45c681bb.gif",
+        "27b831d868b6c06a4ec0347287f3dd957eaa20a0072429a19304866eb5118ea1.gif",
+        "2e3902201243125db54d8c5de37908e291929cd4460a0ea751b7a105ae81f30b.gif",
+        "3b7e86440cfeefc0a2d760e7935f30fbb6fab044522018f2e0765b94dda049f6.png",
+        "422a67aaa886f4504f7b9c782774313fafdf8894d074968266663c9b54a5c169.gif",
+        "67aa2404bdecd5cb107109586f35ef06cdfa15a469ec89cbeab546dc8d62c70c.png",
+        "9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif",
+        "c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif"
+      ],
+      "media_occurrences": 16,
+      "name": "양배수장 구조 설계",
+      "revision_date": "2025-01-08",
+      "ruleunit_count": 284,
+      "source_id": 5735,
+      "source_sha256": "317c1b7e16ea99e789bdf362d9cd71313665aac9c0ed05d463b934c272d14e43",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2030%2025:2025-01-08",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

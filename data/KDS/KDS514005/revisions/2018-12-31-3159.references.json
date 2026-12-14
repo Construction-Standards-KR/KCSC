@@ -1,0 +1,64 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "KDS 57 45 00 (상수도 취수시설 설계기준) 3.7"
+      ],
+      "source_code": "KDS514005_040602_07",
+      "target": {
+        "appendix": "",
+        "book": "KDS574500",
+        "code": "KDS574500_0307",
+        "id": "KDS574500_0307",
+        "kind": "section",
+        "revision": "2017-11-17-1005"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "KDS 57 45 00 (상수도 취수시설 설계기준) 3.7",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KDS514005_040602_07",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS574500",
+          "code": "KDS574500_0307",
+          "id": "KDS574500_0307",
+          "kind": "section",
+          "revision": "2017-11-17-1005"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS514005",
+    "key": "2018-12-31-3159",
+    "revision_date": "2018-12-31",
+    "source_id": 3159
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "표 4.1-1)",
+      "is_range": false,
+      "kind": "table",
+      "reason": "target_not_found",
+      "source_code": "KDS514005_040302_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "table",
+        "marker_family": "",
+        "number": "4.1-1",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

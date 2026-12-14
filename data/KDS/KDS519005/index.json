@@ -1,0 +1,52 @@
+{
+  "code": "KDS 51 90 05",
+  "latest_key": "2018-12-31-3175",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "258c5fea993a3c08ca8724b39332d30ab836eaa4871e686253b020cbe99325f6",
+      "api_updated_at": "2019-01-10T17:28:00",
+      "code": "KDS 51 90 05",
+      "derived_sha256": {
+        "catalogue": "ef15bb1e8bcd214e60e1a77128299c61500e945fd5a324d3bf18809efc079f5b",
+        "keywords": "ae905c7300423659e6eb756b2a5bfcd4b79bfd48502e15637458cc8c9e526fcb",
+        "references": "d4530236061298d69fff30ed88a4fd8362d9e539e2f80d9ccf735edc1a48e0a2"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3175",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "77485cf8830c1320f470fb67f911fcc9dddf2708438e1717e6250c79c04c677c",
+      "markdown_sha256": "0c48305705dada989ad63ea65f1ce0682ea95d1639178d2cf4bf61856fb8ce6f",
+      "media": [
+        "005958c300b4d9758eb8c73944263bae2bfed29fea56fd6ac76641ac6521588d.gif",
+        "0afb28bfb9003a7e45904379069921c4bbabac3aeebd8059f20cbb0fdfb186e7.gif",
+        "28cd69b6849b54ecccdeb117be82b69c3f7dd237a9e534437112dbe508482043.gif",
+        "30d17cb58cbc8075b26b731f80e46a08856ae4a8effedbb173bd9ffacec0147f.gif",
+        "43dfcce7571719df452341462be24960ee6409ecdf51817dad0015febef48496.gif",
+        "5ff5b97d0b1e2a7ad96fe5e4a34e7410d66a19cbda2d143f7bccac39f33bb40c.gif",
+        "69423fd797965bee196370c28635d5195b1893a4867ff5947f44138c18317074.gif",
+        "74b7b8d32e4ddb05cce420a628bbf95282eec94e669f836258b4f868fac5ecee.gif",
+        "7e1865c2e379e8c86ff37b3ffc096a004a9c3a669c71f3bed6f99d7334a99620.gif",
+        "85344681c63698d3a13d018d6681e02b4d7ae3bab3535fc9d9fa3d4bcc9644c6.gif",
+        "8dfb1e53bf51069669fbdca94779b642434e446b24917119818f3168a7905da3.gif",
+        "ba216f00d055421bd1c79702e35bb4c8ef8dd82185985b652ae5d5fe11701914.gif",
+        "ca1cbbe9b6816351917d069ef84ce373ba6861ccc1095edd3f44abbb2d8a2d2b.gif",
+        "d12542d44e5627d7380db6913caff908873a712838aabec09c7a5c3403d64ebe.gif",
+        "d2da21453c00a1171ace9e8946e274c713122bd4071ae147dcda595bc626f9c6.gif",
+        "fe3ec1066a6e54fe45f71c70cbb6cb3e86cf33759bc988ed4821b0ccfec273e6.gif"
+      ],
+      "media_occurrences": 16,
+      "name": "하천수로터널",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 59,
+      "source_id": 3175,
+      "source_sha256": "f68c76890bb6ca939c429214414fc6c87f9c26b91878e97c44a718a0f8aad321",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2090%2005:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,39 @@
+{
+  "code": "KDS 51 40 05",
+  "latest_key": "2018-12-31-3159",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dbe7c9edc1c59b0aa071eeb2fe484515dfabf4cc46d2e33ff15a1314d4e58b8f",
+      "api_updated_at": "2019-01-10T17:02:00",
+      "code": "KDS 51 40 05",
+      "derived_sha256": {
+        "catalogue": "13e984e62183c384b97dee0a2388addadc395c9e9ff54ac6c97c1eec538e4116",
+        "keywords": "a0a5af8ff698997341268de6e902025ae8f01828ec23dcf8ff7c06e9683ff7f9",
+        "references": "fb81d1c472d5b8876a7dbd3f1c7f369acc400638428351cf978dde87563f7f39"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3159",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "956c1e56614dd574b9aa8d40ebf7b772908b18b81ddcf428385572c38f83fd31",
+      "markdown_sha256": "8e5f77a3bb40677c049065ff5ff9c1e2cc05089db5d8bc0c049e92cabaf0b3df",
+      "media": [
+        "081840faebb8d47019a55f949ad2fdee974773b2d30043d5138507204e1acf34.gif",
+        "ab0004ef572bf0860d90e68d219542a3536099ccf5a3b44620c495ee3d396475.gif",
+        "d1d3956bc3908d2d39dfbe7fe3246f7c529a8e68b3fdb619adeffd38e126207a.gif"
+      ],
+      "media_occurrences": 3,
+      "name": "하천보",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 82,
+      "source_id": 3159,
+      "source_sha256": "e286abf7401e6285492ee9314064f55d5993e9918638885afb9ed37d4cd49dda",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2040%2005:2018-12-31",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

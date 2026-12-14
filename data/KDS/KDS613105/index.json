@@ -1,0 +1,35 @@
+{
+  "code": "KDS 61 31 05",
+  "latest_key": "2025-10-01-6003",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d3d8cc787b1be8d0c71d825fd97ecdac35396462c3b2597b188b9f35e6cf5cfc",
+      "api_updated_at": "2026-08-03T14:38:04.928988",
+      "code": "KDS 61 31 05",
+      "derived_sha256": {
+        "catalogue": "fa04c6d8530fe68de088e1745c05fe92fdf751d60002357a07f3497282c45bf2",
+        "keywords": "2bf31b7330fc9a98d299d53bb5b0cfcb8506e997664699b8d231cb9f6659ff65",
+        "references": "bf88e6ce1f5faead013d2f6478c34e20b5cf6d0b3b44c7c1df5f0aad68636072"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6003",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "4d0ee633e59e6cccfa7c0522926ed13979b6de821cb0dfa12b6162422464bdec",
+      "markdown_sha256": "4d0ee633e59e6cccfa7c0522926ed13979b6de821cb0dfa12b6162422464bdec",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기·계측제어설비 설계기준",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 266,
+      "source_id": 6003,
+      "source_sha256": "399f03a9f7bf718c663699a6ccf67f65a61e66c65645ec6fdff464e3fc750ca1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2031%2005:2025-10-01",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

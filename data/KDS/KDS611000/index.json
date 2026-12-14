@@ -1,0 +1,35 @@
+{
+  "code": "KDS 61 10 00",
+  "latest_key": "2025-10-01-6001",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "c7b6ba226f9d6d7d51c5be5a3817c186191025305cac8933d3ccdb65da75d97e",
+      "api_updated_at": "2026-08-03T14:25:27.485271",
+      "code": "KDS 61 10 00",
+      "derived_sha256": {
+        "catalogue": "dc3a6ad18e96c239914fdf676413e5377488044fe4a6fbb8d7084631e8c380c7",
+        "keywords": "7e4310f421f6eed70fe19213efb11aa7f83b400644eb0c62ebf7a85df2578c7a",
+        "references": "4f820bb8c3568723e7be4ae154743226fc9e7c275edf49ab27a746ad8e3d02ef"
+      },
+      "effective_date": "2025-10-01",
+      "key": "2025-10-01-6001",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "1a1f33c647dbac9bcf2d27c21186ecba7ca09643c15d320424b589a31e671a8f",
+      "markdown_sha256": "1a1f33c647dbac9bcf2d27c21186ecba7ca09643c15d320424b589a31e671a8f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하수도설계 일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2025-10-01",
+      "ruleunit_count": 287,
+      "source_id": 6001,
+      "source_sha256": "0e776cfd9efc88776c9287dbdb1f263ddb9e4cd37b83746edb4f869ff544e069",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2061%2010%2000:2025-10-01",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

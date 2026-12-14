@@ -1,0 +1,101 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "그림 4.6-1)"
+      ],
+      "source_code": "KDS515030_0406_02",
+      "target": {
+        "appendix": "",
+        "book": "KDS515030",
+        "code": "KDS515030_0406_04",
+        "id": "KDS515030_0406_04:figure:4.6-1",
+        "kind": "figure",
+        "number": "4.6-1",
+        "revision": "2018-12-31-3168"
+      }
+    },
+    {
+      "evidence": [
+        "그림 4.6-2)"
+      ],
+      "source_code": "KDS515030_0406_03",
+      "target": {
+        "appendix": "",
+        "book": "KDS515030",
+        "code": "KDS515030_0406_04",
+        "id": "KDS515030_0406_04:figure:4.6-2",
+        "kind": "figure",
+        "number": "4.6-2",
+        "revision": "2018-12-31-3168"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "그림 4.6-1)",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS515030_0406_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS515030",
+          "code": "KDS515030_0406_04",
+          "id": "KDS515030_0406_04:figure:4.6-1",
+          "kind": "figure",
+          "number": "4.6-1",
+          "revision": "2018-12-31-3168"
+        }
+      ]
+    },
+    {
+      "expression": "그림 4.6-2)",
+      "is_range": false,
+      "kind": "figure",
+      "source_code": "KDS515030_0406_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KDS515030",
+          "code": "KDS515030_0406_04",
+          "id": "KDS515030_0406_04:figure:4.6-2",
+          "kind": "figure",
+          "number": "4.6-2",
+          "revision": "2018-12-31-3168"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KDS515030",
+    "key": "2018-12-31-3168",
+    "revision_date": "2018-12-31",
+    "source_id": 3168
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "2.25",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KDS515030_040801_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "02",
+          "25"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

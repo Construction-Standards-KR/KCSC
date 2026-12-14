@@ -1,0 +1,35 @@
+{
+  "code": "KDS 51 14 35",
+  "latest_key": "2018-12-31-3154",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "866ee7d275a1a884d710c309db71424809cf1612aa2c90aad9d23e571edc6b17",
+      "api_updated_at": "2019-01-10T16:57:00",
+      "code": "KDS 51 14 35",
+      "derived_sha256": {
+        "catalogue": "593bb572e3430ba67bcfb3ab25f94ed14a191798964225dd25919d37ea0333c0",
+        "keywords": "6e3f47b8c36109d81df1ce1422e9a7b4f8a6ab0d5413d7f913bd2e6702a00848",
+        "references": "76915de474f313833162fc5a695c1f2a734917ccad1aa555672c4047fa6ab75e"
+      },
+      "effective_date": "2018-12-31",
+      "key": "2018-12-31-3154",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8c62206bfdac187edd129683dc34677cbf4153b34f9192677adccfaa9de1844b",
+      "markdown_sha256": "8c62206bfdac187edd129683dc34677cbf4153b34f9192677adccfaa9de1844b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "이수 계획",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2018-12-31",
+      "ruleunit_count": 51,
+      "source_id": 3154,
+      "source_sha256": "48c59d11d756b2ac6633c70e9da6d7d68c350c98cac4d64d7e73514dd7b228f5",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2051%2014%2035:2018-12-31",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

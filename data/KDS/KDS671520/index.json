@@ -1,0 +1,32 @@
+{
+  "code": "KDS 67 15 20",
+  "latest_key": "2018-04-24-1038",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "cab560c4f76bc83391761b85c8dcbe5944ff16d6caafef77b7820c70a4e9155c",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KDS 67 15 20",
+      "derived_sha256": {
+        "catalogue": "6a77b2026b2748d757b0b8513f177e471d0e42d7fe299ac27e24b9953bc3c7d9",
+        "keywords": "35190aa5100a7fe1f3801921f21ae85d196d0c95e2e5cae60f64a06e08ba7d2b",
+        "references": "fc0dd352cb9c8987d27c22625c58b011d3b1b9159a522afc5277194e54b314b7"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1038",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "72797d5c58b148dd62d7e04cd99aabda7ba545dfbe24cf0caedce8cb54057bb1",
+      "markdown_sha256": "72797d5c58b148dd62d7e04cd99aabda7ba545dfbe24cf0caedce8cb54057bb1",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "취입보 기본설계",
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 52,
+      "source_id": 1038,
+      "source_sha256": "b3d15c5972df7567b25f60a1765db89238fa155f127e27baa669edddc6298254",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2015%2020:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}
