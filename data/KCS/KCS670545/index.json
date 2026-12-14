@@ -1,0 +1,35 @@
+{
+  "code": "KCS 67 05 45",
+  "latest_key": "2018-04-24-1117",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "5fb2418cace3ca2b6274833e903fce1112d95b73782f3a791e0e14eef53f566d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 45",
+      "derived_sha256": {
+        "catalogue": "813bc3a1e525b5ae53c5ee90495157efaf56898f2d51c4906cf8e4534f45a012",
+        "keywords": "a34806dad2d0ac7b2c21a09b0a917765b5d268a69f1be3d22684c349205afa7c",
+        "references": "79595906eaa9073b4b67647a3d1bd17938c9494560b0a6027820eb2169028fcf"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1117",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bbe9212f3668378327d3c2dd714b378758ee0e7edd28fe7891646704b24c7d74",
+      "markdown_sha256": "bbe9212f3668378327d3c2dd714b378758ee0e7edd28fe7891646704b24c7d74",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 공통 공사",
+      "normalization": {
+        "matching section inside display wrapper": 1
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 331,
+      "source_id": 1117,
+      "source_sha256": "f7e4a1dc24e5881fbb8a26f6937ae4eda2a85dbf5f3a2c041decb133b3ba4c0f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2045:2018-04-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

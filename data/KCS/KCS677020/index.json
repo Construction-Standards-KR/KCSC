@@ -1,0 +1,41 @@
+{
+  "code": "KCS 67 70 20",
+  "latest_key": "2018-04-24-1156",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "63c9ff9a4d2edf244bbce1b8254315336715dc09bc5ee92f9723f3eabb79c8f4",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 70 20",
+      "derived_sha256": {
+        "catalogue": "5c83e20e610e8d244152ce2c3c97e4b9c70e7ebad1194e78d95716c49b7c8f67",
+        "keywords": "1b4479c208187533dd3e047084d172bb2a45308e3d27769a482235fb730b9fa2",
+        "references": "3def3c0374711a97ad529d1e3b33520653b44f8cf140d16c574e68506126921f"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1156",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8dd0aac097243f3cef20e0912ac30a06b7ea6e1c0af95d564f167df86e9b7e92",
+      "markdown_sha256": "5ea530a07bbe9f6c6608fdaa5ac20d43298bfdc216cd7eca863a06b59237b646",
+      "media": [
+        "3e479553f4b606cba9934bf4d731db972040cfb1d3a0b2fb06bca8e590f60ba7.gif",
+        "b019adc6350b157675d140b3e9655b3fe9c3a7fda59e5a219b1a431a04781c26.gif",
+        "c76b1a064e81234750baedf4a32bd8809f2dcc99d7c63d77d64d90066ca8910a.gif",
+        "f79bf3d8f1a247a67c2e7f3d9cff7f182b4a6c7ee83a7eb95926fa36a6face54.gif",
+        "fefaad61fab2a01aecb9bca71174c074275d64acd367f71a6a85d24d60098a81.gif"
+      ],
+      "media_occurrences": 5,
+      "name": "농지보전 공법 공사",
+      "normalization": {
+        "matching printed section number and visible title": 48
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 315,
+      "source_id": 1156,
+      "source_sha256": "49a3bd2d9cb83e37f8b2c3346a7deeb9b55dd36a67b42b3dd74353de9eb008c2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2070%2020:2018-04-24",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

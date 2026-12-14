@@ -1,0 +1,36 @@
+{
+  "code": "KCS 61 50 05",
+  "latest_key": "2017-10-27-986",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "38a8062f2d181de03fecb94843293da6a0bc28ba8240b1cbfcc0c11f142812a0",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 50 05",
+      "derived_sha256": {
+        "catalogue": "279e17664e0367bc145fef46e602b925de557e3e86bc945da7ef4e7677386cac",
+        "keywords": "a7d0e5f27e6c59d6ce5827eb8b3d667e41b2ebd970ed336187998a425e5f6728",
+        "references": "63913cca5e5454eb1526d766d3036478d36032f0740c565acb1d50041cefe64c"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-986",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bf2e197b856365886119125db9c573361c43a5046fd8d3df631e5861d40e960a",
+      "markdown_sha256": "bf2e197b856365886119125db9c573361c43a5046fd8d3df631e5861d40e960a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "건축공사",
+      "normalization": {
+        "matching printed section number and visible title": 5,
+        "short section title confirmed by direct body block": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 463,
+      "source_id": 986,
+      "source_sha256": "19a9ba9fb8375946c68af46912f2d5aa7b56712958a49d8904db2803c6f6a5d6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2050%2005:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

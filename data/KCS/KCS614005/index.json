@@ -1,0 +1,37 @@
+{
+  "code": "KCS 61 40 05",
+  "latest_key": "2017-10-27-983",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e849eae670b141465726a8b53797b059ee0614a2480d77002825e74ccd8058d7",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 40 05",
+      "derived_sha256": {
+        "catalogue": "8eefa07263f965f6c126f39c7f76cb43a4f6da19351990277176d8bbcc0262c2",
+        "keywords": "5e2372a376959db4901d12ccd31ab276fa38a9f46eb9fd18911d62e28c3c156a",
+        "references": "aa6c70558c85cfc3dc14c812071b2c2a09dce0c79498a675370e089d02f5088e"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-983",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "b8e1123417f17221fc8beb5c55932c1171a9d48876c7327b09df22c005278f21",
+      "markdown_sha256": "aa3e77befcc82caec28870793afe3854d4191bf6b357c2f8c2b45c544797fcdd",
+      "media": [
+        "27cc984bb4eda250834996d642a9d30a5ece19aa01c35223543376bc9c159172.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "일반사항",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 366,
+      "source_id": 983,
+      "source_sha256": "3fc773df05e5d18543f542799124c672ebd67692af5cf638d52234befbf7f5dc",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2040%2005:2017-10-27",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

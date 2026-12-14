@@ -1,0 +1,72 @@
+{
+  "code": "KDS 21 60 00",
+  "latest_key": "2025-12-24-5812",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e618bd1847a84b6c4032c6b0d6c4d459b962d7fd438cdad1703d8a4fedb1743e",
+      "api_updated_at": "2026-01-05T09:25:23.341683",
+      "code": "KDS 21 60 00",
+      "derived_sha256": {
+        "catalogue": "25b6b43bd389e306f69fc0de1c8b0e721fc8eeeb83578481b143ee206c422fac",
+        "keywords": "a295dd294f67658353420d9d9aefa755b0c2fda7b0ea07ff2e74efb7715f8868",
+        "references": "a2e5dca8382c69aae2eb0d56cfa97364095d904d3089f1a8deb00f03a214b096"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5812",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "754e190fd421a34ed17c893f0aea3e83b65273f65c2c0d3a0bafe3d983430531",
+      "markdown_sha256": "3b1d555db52ea7ae6ddb1418fe8d39499db6239ce1a7f084a892d1fbc8c6125b",
+      "media": [
+        "00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif",
+        "0188b9904ec6e42672ffe96eb39ee03dc7092726c7be7bb4f95fea71970dafca.gif",
+        "0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif",
+        "11d3927970eeccc23c40c45aa79908fdddb464351cf168e267f365611786a9bb.gif",
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "1ca5a06665577ae7bb8ecbbac7c2b90f074b6c80e1f4995fcf458e732b1424c1.gif",
+        "264cfdf7118e8d2548aa185508a330d63e66490a4f13c1e370761fcda47ff267.gif",
+        "2ac0986a85a3dbdcdef39891839fce1a6acd448ccb081b65f53bf19eb10344c8.gif",
+        "32e919affe35e54157adacea60fc3d4cd04e08748328d0bb3135325bdd9100de.gif",
+        "34ab8c594c29fc5ccfda165d9ed8f724b0ec9ed55b95db49613d4180d35101af.gif",
+        "35a5bc9cb95f2cd028cf9a80f7f83c232fb5f8c3244b91a155c08169f5227a30.gif",
+        "3a848e89f63e38bb94c6a49d269a85e037c221e2231fbe61cd210c2556387d4e.gif",
+        "44ab0e5070499c5c914b075d5d7496d5101d5c2eef5f1f066dfcfd67a1254c35.gif",
+        "4880954531c657369c78b26ff96f423e0e193f9597dcc8787f6472d98af84b5a.gif",
+        "4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif",
+        "4bcca6c763bb9c6d141b28bea1bf94bbbc1420e0044e332256b20b2442c39801.gif",
+        "7810c36858ef5baf2ef0a7351a29a8cf15d8ca6de099c6bfd6642da4dcc9110e.gif",
+        "87ff9c68653518adf4a07ab53e6fad680299e1746dab9d67a52b160cf9b454ad.gif",
+        "92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif",
+        "93bdeedd93c9a55964ff4fddbe2685535922a2b63e58ab4a7e5629a90882c73e.gif",
+        "94430ccbcbdd495b2210091903846c20b3c158ff8eb76098e0d8b463915ef4e2.gif",
+        "94be46d5f11136a2b28fbe0ea3d99a8daf56bf0443c8ee989750a9f129da70fc.gif",
+        "995c6eceb976238dcc61fa71e717461e7d4a0d901b55cde3cf5cf4d20144a69a.gif",
+        "9f28756ac63cd44bccbdedd000ac65c75cfea05a3ddccde7d29e5a13bf85cd38.gif",
+        "a33ef943193eaa191d024447f4e99899042dbf535c436b2873516a839730e961.gif",
+        "b21231f24fcbe29d968cdf2bf2a00650d895ffd4aa8a0a741636bd54ee643e40.gif",
+        "bb2f837a15e2fe1909f16a94f177e045b898893bc69677a41b2be89fc835c740.gif",
+        "c149b960e57464e28fec91e4d564a409c033bde09a6da4671920fc6ea9a0d1e8.gif",
+        "c2be8a060d237b93cc4946012cc31a680bc8061dcd473e80ec3e1d197e4cc387.gif",
+        "c519d14805487f816aa266447c58074adeb70afb644bb16ba5a50f49e64740d2.gif",
+        "ca1119aff7878a7be40ba1700d87b4001de0754a0de5e3cc82d3161bd5dcaa9f.gif",
+        "f32a9be60be6240b150db238dd81444fe31aa74a3cb26b1f797eeabdbed378cb.gif",
+        "f50ebaf51702ac4e4ce02487692a3e099b3e55b73202bbeeaa39be845f3cca91.gif",
+        "f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif",
+        "f836816717f38315b723db2a4c29addb8268f890879794383fccfd2e6c2d9d86.gif",
+        "fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif"
+      ],
+      "media_occurrences": 46,
+      "name": "비계 및 안전시설물 설계기준",
+      "normalization": {
+        "discarded split nonbreaking-space artifact immediately after a table": 2
+      },
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 123,
+      "source_id": 5812,
+      "source_sha256": "8b089d3d45890361e3c0c948eac2e96d1a10c47c9c2c769c4228b0e24499b0b7",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2021%2060%2000:2025-12-24",
+      "table_count": 7
+    }
+  ],
+  "schema": 1
+}

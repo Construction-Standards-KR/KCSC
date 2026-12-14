@@ -1,0 +1,38 @@
+{
+  "code": "KCS 67 50 10",
+  "latest_key": "2018-04-24-1149",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d1c3ae15aae0005ff6d97d67bcf334fd35b6cdd2ad641f6a8ecf0073bc3fcd38",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 50 10",
+      "derived_sha256": {
+        "catalogue": "fa6b00e4af683b0c9e2afe7325e0b7adc8686d2a95b4cc0e77b702a16db8c2de",
+        "keywords": "a8e5b2664a7f88101135478077e2016bc9fc2284725db6c23b0af4796992980e",
+        "references": "22820d46f71ce679340a77efaca45a25480787482fad6633c7f37688a27552ee"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1149",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "a72432b85170e91b6bd174a9c774b2df06a0a57ea0ec5475ef31228093b14edc",
+      "markdown_sha256": "91f28806f2431708cc224cd1ee33a85cb731a0941d68012c61acc5893a1412dd",
+      "media": [
+        "1c880c203df358e1c5654ebd7590a17798c8012241be578cbb6f25a7536c8cb5.gif",
+        "d2d411265bdf0350bafae74951d85e700e1f256eb4b3870decb407cca908e499.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "경지정리 공사일반",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 92,
+      "source_id": 1149,
+      "source_sha256": "4ffdded16d1877e18d1c28d888d8d8cacabc1f2d7d0fb40050de8812952bfb8e",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2050%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

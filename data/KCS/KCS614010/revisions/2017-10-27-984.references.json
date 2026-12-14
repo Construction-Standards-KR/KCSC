@@ -1,0 +1,254 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "제1절"
+      ],
+      "source_code": "KCS614010_020302_02",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_01",
+        "id": "KCS614010_01",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10(1.1)"
+      ],
+      "source_code": "KCS614010_030301_02_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_0101",
+        "id": "KCS614010_0101",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10(1.1)"
+      ],
+      "source_code": "KCS614010_030302_02_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_0101",
+        "id": "KCS614010_0101",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10 (3.3.1)"
+      ],
+      "source_code": "KCS614010_030302_02_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_030301",
+        "id": "KCS614010_030301",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10 (3.3.1)"
+      ],
+      "source_code": "KCS614010_030303_01_03",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_030301",
+        "id": "KCS614010_030301",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10 (3.3.1)"
+      ],
+      "source_code": "KCS614010_030303_02_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_030301",
+        "id": "KCS614010_030301",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "KCS 61 40 10 (3.3.1)"
+      ],
+      "source_code": "KCS614010_030303_02_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_030301",
+        "id": "KCS614010_030301",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    },
+    {
+      "evidence": [
+        "1.1.3"
+      ],
+      "source_code": "KCS614010_040102_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS614010",
+        "code": "KCS614010_010103",
+        "id": "KCS614010_010103",
+        "kind": "section",
+        "revision": "2017-10-27-984"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "제1절",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_020302_02",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_01",
+          "id": "KCS614010_01",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10(1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030301_02_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_0101",
+          "id": "KCS614010_0101",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10(1.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030302_02_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_0101",
+          "id": "KCS614010_0101",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10 (3.3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030302_02_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_030301",
+          "id": "KCS614010_030301",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10 (3.3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030303_01_03",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_030301",
+          "id": "KCS614010_030301",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10 (3.3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030303_02_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_030301",
+          "id": "KCS614010_030301",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "KCS 61 40 10 (3.3.1)",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_030303_02_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_030301",
+          "id": "KCS614010_030301",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    },
+    {
+      "expression": "1.1.3",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS614010_040102_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS614010",
+          "code": "KCS614010_010103",
+          "id": "KCS614010_010103",
+          "kind": "section",
+          "revision": "2017-10-27-984"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS614010",
+    "key": "2017-10-27-984",
+    "revision_date": "2017-10-27",
+    "source_id": 984
+  },
+  "schema": 1,
+  "unresolved": []
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 50 15",
+  "latest_key": "2017-10-27-988",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e611f979b61f8290bb79b86705d28360bf101b699615bd1d1f5bab25079cd06d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 50 15",
+      "derived_sha256": {
+        "catalogue": "a2348b3db7e885f8dca3138f9ac59a3be98cb3312751bf938b0d5a135f90bd1f",
+        "keywords": "d752db053789fda7aa69eda60df5a0395fb848b01d86869f85bd1d016157afb0",
+        "references": "edf7617e9669b89ae41477d81cbf6edd3a0f07e3493230383d0a8e31dec8951b"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-988",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "5c5a7cadcc4bec0b422115857131512ebe2c2a5d4d3a680412e7c1642222436b",
+      "markdown_sha256": "5c5a7cadcc4bec0b422115857131512ebe2c2a5d4d3a680412e7c1642222436b",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "전기 및 계측제어공사",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 467,
+      "source_id": 988,
+      "source_sha256": "8b2e5f8b13d566f40e37616a372debb0695244b0ae2b4b40279238cf47de0388",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2050%2015:2017-10-27",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

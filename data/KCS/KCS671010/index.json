@@ -1,0 +1,52 @@
+{
+  "code": "KCS 67 10 10",
+  "latest_key": "2018-04-24-1127",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "760fefda5f5d26b1df631e99f10da02d4438b67a2fdd0ec72495e3e19521649a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 10 10",
+      "derived_sha256": {
+        "catalogue": "7307234dba32e668ad806572deea51c08dc32eb4ab999dfb96790064b32e317d",
+        "keywords": "92322585bae3c7811401082fc57ca24482287f590e1a3cf4ca9045065a9608cf",
+        "references": "f36abd70916fba9285f2b0867fd783dccf66ed7aef373e5f31874459d919187e"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1127",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "8c2dfa6a19e081ea886bf4f97083504226b2e9d826a5e3c56504e5f9cd6a96eb",
+      "markdown_sha256": "ce46ac1833aac8b248107799edef410d5fa159c310940b20d22ab973589791d5",
+      "media": [
+        "10f39950ade900297e36cb04244b33d53ffefaf1617ff7b458057c7076eec1ab.gif",
+        "17c7884644f9c02a7b107611ea0ee5e74e3e01108a06812730f908c81c3f290b.gif",
+        "1d92a5d15917cfb7fa66a783d87818ebd85d3078cfc6a8a49e4ccc78d59e381c.gif",
+        "310287eca40ff4856a6e303433d99c2bdf4cc3b284e1048213ca29d22d6006ea.gif",
+        "4ee31cc07cde81fef427f0a79371a426c368708a0fda2083e20147914507012c.gif",
+        "67d9287d9223ebdd7a2ac3991b86dbff67684046247cf6b62f3be8252c88d010.gif",
+        "8f80bf58883490d3b8216925d54ec049bda923e27b40e14359992d4993aa47fe.gif",
+        "91ff1802b0f78f128fe83b5d87c4da4a4df615cf896e1d03bd3c991db28a8cfa.gif",
+        "930b51ef5b9970f06ef4470217875377a013e78f510d1a1dec5e33c33e9e8c4f.gif",
+        "a8e2206e04c6b70d2e9791a58f4a0b80db955d3e38db0d326445da077af82b9d.gif",
+        "caecc0274aaa863d0c594c4923116b1050624faeda54f475ff21e7380010b83d.gif",
+        "d6d200518a8a48f22a2de98e5bebf293b4a5c76126a63d562e07d48c3d1f853e.gif",
+        "d6f0a447bcf3c45474dd0512d65991e4880c2b1d044fbff5597cf70e736dc745.gif",
+        "ef36ecdafe8ad8865ed1888663ad6e4a741cad8ca09459c0d0a352b34dc83666.gif",
+        "fdf854c6e755b7c7213777f14f6ee583f72c75d80f481977e8083563ee401800.gif",
+        "ff80c80de2b0af253d3592b2a4575e09386c7b34f29953a949b765079835ffb1.gif"
+      ],
+      "media_occurrences": 16,
+      "name": "농업용 필댐 공사",
+      "normalization": {
+        "matching printed section number and visible title": 77
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 722,
+      "source_id": 1127,
+      "source_sha256": "961b38266a34915860f556f219a3fb2b2078e6f42bc05d2ac25ef6ed9a717187",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2010%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

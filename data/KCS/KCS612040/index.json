@@ -1,0 +1,53 @@
+{
+  "code": "KCS 61 20 40",
+  "latest_key": "2017-10-27-978",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "0fa5db09bb95df50bca38a1a351d9203248f33c1af9017ce72f9ae12cad7108a",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 40",
+      "derived_sha256": {
+        "catalogue": "70391ac1fe6c4efe213ce5fe20569aaa37fa7dc4215f5c3ecd15617abc8e1617",
+        "keywords": "0138878a8c3cda607de12105fe798e69cf0792d0f031beb52cb96580b33c8127",
+        "references": "b62f22bb2d31e691594ccfb8eac65d5cc352baa1baec7b2babc2de7873e65afa"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-978",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e8dfd01b365a0baeabb54ba3dd0c29ad8aa9c8f0f198ca3b03b8b277c04348d0",
+      "markdown_sha256": "27d74b1838f6978c5c3aad4cd7af1aaec0f5102a261fbe95b899a634f9803edb",
+      "media": [
+        "0f030bf2bc28174d57654ffeef0975c0b7cf810b9a77ff1339a9546ce85f50ea.png",
+        "18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif",
+        "1e87cb43125650bfcfc06055900b5a42db230e361323b3b324a60f4650b70fc5.png",
+        "2ebef3511aebb9e4345d6d3a74491c1328a97faeb6c445396473ab32d4dc700d.png",
+        "3d437d3900f741e85f9a5fbfd20b06c945d6cba3d5d3d3d92a7c25f6efa345b5.png",
+        "493d7770c300240125f36d991ed73a98ca32777cac152e2218113e734e0d67b3.png",
+        "4c44181c485780795929c4d27d239e8293d0ef44410c2f1bbf9aa091f59086d1.png",
+        "58df57d841e03782ad133bee715f1dd2a0bf0c9a8c620ef858d1e1d6d797b882.png",
+        "69eb3ffbc2bbfe70c4d767aa43811a02b273e84106148b4dde0b8efb4dc2f4e7.png",
+        "7022982a95e35e256e26deb96fbcb06e92186be0c3499f3168b5ac94d51c7a65.png",
+        "71cbf5db782087c5daf119364ecd49824452a0f41457d156c436294e67911224.png",
+        "7337782397c540501aaf4ddbe7f2cf95307ed1ceaeccad8b05cc80d46139fb7b.png",
+        "8de0e179556823edac1f2ded83e82aec0727cfef57a7481fb8dc2407bc50a039.png",
+        "c2cf8cc7003fe8efda6783365bcf7321854e51e5a7ecd766a6baec8bf521e0a0.png",
+        "c9a5bcb2cdd02660aa8dc00affcba2182419a52e971015c970a2bc2d19f863ff.png",
+        "ec57f441366b3a2fee9064cda6ed6296c0e08a8ea956b116a023f572e7243b03.png",
+        "fd5d3fdc3fbc984b281ff1d6f0593618efb4dfc586a31820ebd4ac6869347454.png"
+      ],
+      "media_occurrences": 24,
+      "name": "관로 검사 및 시험",
+      "normalization": {
+        "matching printed section number and visible title": 5
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 171,
+      "source_id": 978,
+      "source_sha256": "8de5935c444e73d89a005513cc331536fd6b3ed177fc5f9f4d6780e6e6d41e27",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2040:2017-10-27",
+      "table_count": 13
+    }
+  ],
+  "schema": 1
+}

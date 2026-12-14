@@ -1,0 +1,37 @@
+{
+  "code": "KCS 61 50 10",
+  "latest_key": "2017-10-27-987",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "182373159a7a65f62ed6ca45a9f121ce009e6d42b439bd4d0e3f90bbc1b0c155",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 50 10",
+      "derived_sha256": {
+        "catalogue": "e237ec0efbc5b438f727be6ec397e76f450287ba91b12a593618fd754eafb752",
+        "keywords": "02f402780644bd186789cfca3ebca4c473534d3f1c93cf285490a07f245fd25b",
+        "references": "f83d214996fb7642c6e2df967b0a9ec43594da1132c2c96c977800a2bc8389ac"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-987",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "39710b7aa8dbef8085bdefbc2b6e3d3f34b04871bdbc09c3e36c66174ab490b7",
+      "markdown_sha256": "e0e3130d1e545ff1e213f97e2a64930f6db2ce9f6022971439254e9c67d43275",
+      "media": [
+        "debb9313d291dcf5a408021044a5cb92367137ff9bd3e17647715f667273ff84.png"
+      ],
+      "media_occurrences": 1,
+      "name": "기계공사",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 303,
+      "source_id": 987,
+      "source_sha256": "bad6abc2965444697299a4ba1d9ec74edb851dd023e48acc9192994ef17042c0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2050%2010:2017-10-27",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

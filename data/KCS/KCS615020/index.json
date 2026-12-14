@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 50 20",
+  "latest_key": "2017-10-27-989",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e9e2c81fbca448e75c599574310bb3fdccd4746e0812a619e71e1df75e3b64ee",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 50 20",
+      "derived_sha256": {
+        "catalogue": "84455bd9feda9712a59bd1c54a301c3b651e468defa6add2488ed3470ad73997",
+        "keywords": "601bad21472d485760c5e47caf26e1551d66013f968e22cd04510258cc6c6501",
+        "references": "c75a6318710fdb799bb3546a7cba578ac1d4fcc3f56a1d14855a7bace2d750da"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-989",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "5d476db0bc600b95cf38241d1f2ce4309b90c4b6bab25edd10d74a8b5df55093",
+      "markdown_sha256": "5d476db0bc600b95cf38241d1f2ce4309b90c4b6bab25edd10d74a8b5df55093",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "조경공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 13,
+      "source_id": 989,
+      "source_sha256": "40c76a28599a4e9d4e27140bb38e1a3000a67f98dea415582edfd6a3c18463f1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2050%2020:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

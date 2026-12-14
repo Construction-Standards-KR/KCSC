@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 40 10",
+  "latest_key": "2017-10-27-984",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "027c2075fe44e2fade9bee8b9d5ea5639b5381964fb3de79e7b3ec5b4948bc2d",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 40 10",
+      "derived_sha256": {
+        "catalogue": "732f9fcca8e237bd45b21d3148ae5a14a6fcf3713e6f421c0ed4dcc68aac5e2f",
+        "keywords": "fe65378fba98205635e6f02aaa27b8f5897fa708a37921b2bf9f8ee034b3d395",
+        "references": "ad7d0b8f7c21049303fe06b7b3699e165cd169e3fac82c51ec22d2bb0b63fc08"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-984",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "80030e2f58e2735eb7aee5b0d2620fea2dc1baf89ad8cda3df6194d40741acb4",
+      "markdown_sha256": "80030e2f58e2735eb7aee5b0d2620fea2dc1baf89ad8cda3df6194d40741acb4",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하수도 맨홀 측구 및 표면배수시설",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 222,
+      "source_id": 984,
+      "source_sha256": "608f13c57b8b1e387278cc4762a00251dc86560f1841bd8fd23fb555642952f2",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2040%2010:2017-10-27",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

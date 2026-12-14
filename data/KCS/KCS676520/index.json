@@ -1,0 +1,35 @@
+{
+  "code": "KCS 67 65 20",
+  "latest_key": "2018-04-24-1154",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "75a55cb16ec241c94c6b7937b8faba06dac6997597d80e98b77e2edf20e18eed",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 65 20",
+      "derived_sha256": {
+        "catalogue": "b6189d52897df1125ac1dcff58f7201590b6751d863297c7d4dd649d99a1a913",
+        "keywords": "905985d6a3b842a4465b3ec144573999869f4083574b65bb9b634dfe98ad398f",
+        "references": "7b9002fcbb4061bff3227aa7efa1ac655a7971be4e7111f1ac3ad784bc573bc4"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1154",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "66ddd46431d6563b9b86ce36588963b228e6854ac7b280c98664f43d665d208c",
+      "markdown_sha256": "66ddd46431d6563b9b86ce36588963b228e6854ac7b280c98664f43d665d208c",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 배수갑문 공사",
+      "normalization": {
+        "matching printed section number and visible title": 27
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 119,
+      "source_id": 1154,
+      "source_sha256": "ec0c9671a0dd3f854ebbfe8b3cac025fb0fcc35a08a9bfca75ea2882beb49b9b",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2065%2020:2018-04-24",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

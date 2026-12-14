@@ -1,0 +1,35 @@
+{
+  "code": "KDS 11 50 15",
+  "latest_key": "2025-12-24-5751",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3cccdb3cb55e0aba55ae11efe88cc9983cb06307d297c51d60a70db15360f3bd",
+      "api_updated_at": "2025-12-29T14:55:04.33673",
+      "code": "KDS 11 50 15",
+      "derived_sha256": {
+        "catalogue": "05e741a6debf827bbbb1c19fb3583454c5e7d4847a62f52dce18153c214a2a9b",
+        "keywords": "7101afa8c3dbfabd1675cd317e1d449945f82d0c5a3936b5f797b08aa323333a",
+        "references": "b88bb088549db9a6f80aca482017ee7c6993071a6935b0fce9c974366b35faf1"
+      },
+      "effective_date": "2025-12-24",
+      "key": "2025-12-24-5751",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "0f67f5df65f1514125acaed3638ccf6c16be110147c7575cf643046a136ad239",
+      "markdown_sha256": "0f67f5df65f1514125acaed3638ccf6c16be110147c7575cf643046a136ad239",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "깊은기초 설계기준(일반설계법)",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2025-12-24",
+      "ruleunit_count": 152,
+      "source_id": 5751,
+      "source_sha256": "9d1cc48d5ac1bf72e75c9dcff2f750e45d87306c6cf974a6f41cf51fbe7c61cb",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2011%2050%2015:2025-12-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 67 05 40",
+  "latest_key": "2018-04-24-1118",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "606a5ac29572f8f38a678e1c0a039b0ee19eeee173cda3994281b2ea097e1597",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 05 40",
+      "derived_sha256": {
+        "catalogue": "f016aea42b5110a594703a44cb6b103aa3ac03a67e370c6aced1afa5a18af89d",
+        "keywords": "b066c265c6c06b82126c17bdbf01a356a8da2f692d901bcbf150a205d7e324d6",
+        "references": "64816ff5935d8d730d07c0696eedcd0a3a0e2cfb72e13af3263f435c791b39be"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1118",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "4423903569fbd9248e17a3c8557acbe6ec710f842c578865afe623fb523a0aa7",
+      "markdown_sha256": "4423903569fbd9248e17a3c8557acbe6ec710f842c578865afe623fb523a0aa7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "농업생산기반시설 재료",
+      "normalization": {
+        "matching section inside display wrapper": 4
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 92,
+      "source_id": 1118,
+      "source_sha256": "0fde8f3fbe550c57fe753df98ef41fea175630fe1a68e5cd229674ab584bdc16",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2005%2040:2018-04-24",
+      "table_count": 3
+    }
+  ],
+  "schema": 1
+}

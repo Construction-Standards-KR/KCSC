@@ -1,0 +1,651 @@
+{
+  "analyzer": {
+    "dictionary": "kcsc-index",
+    "name": "bareun-baropy",
+    "version": "3.5.0"
+  },
+  "extractor": "bareun-baropy-nouns-v1",
+  "revision": {
+    "book": "KCS615020",
+    "key": "2017-10-27-989",
+    "revision_date": "2017-10-27",
+    "source_id": 989
+  },
+  "schema": 1,
+  "sections": [
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_01",
+      "keywords": [
+        "정지"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0101",
+      "keywords": [
+        "정지일반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_010101",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "조경공사",
+        "시행",
+        "토공사",
+        "일반적",
+        "시방",
+        "표토",
+        "보관",
+        "땅깍기",
+        "터파기",
+        "잔토처리",
+        "식재기반조성",
+        "식재",
+        "불량지",
+        "식재기반처리",
+        "인공식재지",
+        "기반조성"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_010102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_010103",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0102",
+      "keywords": [
+        "식재",
+        "지반",
+        "조성"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_010201",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프시설",
+        "조경용",
+        "수목식재",
+        "기반조성공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_010202",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_010203",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_02",
+      "keywords": [
+        "식재"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0201",
+      "keywords": [
+        "식재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020101",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프시설",
+        "녹지",
+        "외부공간",
+        "구조물",
+        "육상",
+        "조경공간",
+        "수목",
+        "식재공사",
+        "식물",
+        "재료",
+        "굴취",
+        "운반",
+        "식재",
+        "잔디류",
+        "지피류",
+        "초화류",
+        "이식",
+        "관리",
+        "공정",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020103",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0202",
+      "keywords": [
+        "수목",
+        "운반"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020201",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "수목",
+        "포장",
+        "굴취장",
+        "공사",
+        "현장",
+        "원거리",
+        "운반",
+        "가식장",
+        "하치장",
+        "식재위치",
+        "근거리",
+        "제반",
+        "작업",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020202",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020203",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0203",
+      "keywords": [
+        "수목",
+        "가식"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020301",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "수목",
+        "반입",
+        "이식",
+        "당일",
+        "식재",
+        "하절기",
+        "공사감독자",
+        "건설사업관리자",
+        "지시",
+        "증산",
+        "억제제",
+        "살포",
+        "진정",
+        "조치",
+        "동절기",
+        "동해",
+        "방지",
+        "거적",
+        "보온",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020302",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020303",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0204",
+      "keywords": [
+        "수목",
+        "식재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020401",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "수목",
+        "식재공사",
+        "시방",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020402",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020403",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0205",
+      "keywords": [
+        "지피류",
+        "초화류",
+        "식재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020501",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "잔디",
+        "비탈면",
+        "녹화",
+        "지피류",
+        "초화류",
+        "식재공사",
+        "화단조성",
+        "공사",
+        "재료",
+        "생육",
+        "재배조건",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020502",
+      "keywords": [
+        "재료"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020503",
+      "keywords": [
+        "시공"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0206",
+      "keywords": [
+        "벽면",
+        "녹화"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020601",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "건물",
+        "외벽",
+        "담장",
+        "방음벽",
+        "옹벽",
+        "석축",
+        "각종",
+        "수직면",
+        "구조벽면",
+        "경관",
+        "향상",
+        "건물벽면",
+        "온도",
+        "완화",
+        "표면",
+        "반산",
+        "조절",
+        "차음",
+        "효과",
+        "녹화방법",
+        "식재공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020602",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020603",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0207",
+      "keywords": [
+        "식재",
+        "관리"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_020701",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "식재",
+        "준공",
+        "수목",
+        "지피",
+        "초화류",
+        "관리",
+        "관수",
+        "진정",
+        "수간보호",
+        "월동보호",
+        "병충해",
+        "구제",
+        "시비",
+        "농약처리",
+        "고사목",
+        "처리",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020702",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_020703",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_03",
+      "keywords": []
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0301",
+      "keywords": [
+        "잔디"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_030101",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프장",
+        "시설",
+        "정원",
+        "녹지",
+        "잔디",
+        "광장",
+        "부지",
+        "정지",
+        "비탈면",
+        "평지",
+        "잔디조성",
+        "잔디식재",
+        "파종",
+        "종자",
+        "조성공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_030102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_030103",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0302",
+      "keywords": [
+        "잔디식재"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_030201",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프시설",
+        "종류",
+        "식재",
+        "잔디조성공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_030202",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_030203",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_04",
+      "keywords": [
+        "생태",
+        "복원"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0401",
+      "keywords": [
+        "인공습지"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_040101",
+      "keywords": [
+        "일반사항",
+        "인공습지",
+        "발생적",
+        "목적",
+        "습지",
+        "생태적",
+        "기능",
+        "수질정화",
+        "인공적",
+        "시설물",
+        "시방서",
+        "펌프시설",
+        "유수지",
+        "대상",
+        "공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_040102",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_040103",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_0402",
+      "keywords": [
+        "생태연못"
+      ]
+    },
+    {
+      "body_state": "body",
+      "code": "KCS615020_040201",
+      "keywords": [
+        "일반사항",
+        "시방서",
+        "펌프시설",
+        "유수지",
+        "인공적",
+        "생태",
+        "연못",
+        "습지형",
+        "생물",
+        "서식처",
+        "공사",
+        "조경공사",
+        "표준시방서"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_040202",
+      "keywords": [
+        "재료",
+        "해당사항"
+      ]
+    },
+    {
+      "body_state": "heading_only",
+      "code": "KCS615020_040203",
+      "keywords": [
+        "시공",
+        "해당사항"
+      ]
+    }
+  ]
+}

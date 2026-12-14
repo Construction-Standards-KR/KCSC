@@ -1,0 +1,37 @@
+{
+  "code": "KCS 67 80 10",
+  "latest_key": "2018-04-24-1160",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4abcefddf702c2584eea0ba9a89aa0e61e414d2577568c665664398da435b5f0",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 80 10",
+      "derived_sha256": {
+        "catalogue": "0d1241a8217bf9e036e21070ba5212adc59d600c521c4bd36e3fb039e7a610a7",
+        "keywords": "34435a0342b001e1ffbca238e698b9f783eaa52561f94a16e5ed902bacfba53c",
+        "references": "6ec9327408c54e69447774e155eaf88d62be1461027b68ba8cddbb5a3c138c5a"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1160",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e449e12ffb99ff9692e95109cbaf80e8c33f0cfd7a4a5e2643100da41c427cb5",
+      "markdown_sha256": "64056231926aa4fe403da1763f1364f89c039b457bbb995c978b13c01732d285",
+      "media": [
+        "93456149fbb53e55bff79cb64ed48e9920452b78e36ce05e9eb499ff71010923.gif"
+      ],
+      "media_occurrences": 1,
+      "name": "농업 수질 및 환경 저수지 공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 35,
+      "source_id": 1160,
+      "source_sha256": "104b01b6a3a9b409b9e27b864227d13c0b70b2107d9fa73edc43285c74dd642f",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2080%2010:2018-04-24",
+      "table_count": 1
+    }
+  ],
+  "schema": 1
+}

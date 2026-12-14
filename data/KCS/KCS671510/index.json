@@ -1,0 +1,37 @@
+{
+  "code": "KCS 67 15 10",
+  "latest_key": "2018-04-24-1132",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "65e934be13ba4fc297a58b46d906a80b5e3b5d754a44649d33f96e2da17ff193",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 15 10",
+      "derived_sha256": {
+        "catalogue": "6e4c0a00cbbd57c9b30e05d85b3d9b4652a294801e521a4f4662a0a3f789b822",
+        "keywords": "63ecdc4835db735bda0d6eced7b347b34b9281c6e5b944d561dc8966fd07e07d",
+        "references": "4863af560daf681c33bee7fec822f5f56c7686dced244e8128a46657eabf5d37"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1132",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "e11eb2a1387d7c7eb504b342d2e3099754857a57ab88ba70caf4f5ab5993ca05",
+      "markdown_sha256": "4f41da5af43f7f624223ac0fb69f289f829c6633fb5b66fef5d94ac2523eac50",
+      "media": [
+        "6454f9d3dc5fc279d1fa834cc1e86927a516fee619a3df5f123e4f62b0cacfd2.png"
+      ],
+      "media_occurrences": 1,
+      "name": "취입보 공통사항",
+      "normalization": {
+        "matching section inside display wrapper": 1
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 153,
+      "source_id": 1132,
+      "source_sha256": "fcfaa6eabf3868b8272dfa330931140f41c18212fa084c2e05f7bab0e5f486c6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2015%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

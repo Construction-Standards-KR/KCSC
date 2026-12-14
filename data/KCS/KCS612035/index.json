@@ -1,0 +1,40 @@
+{
+  "code": "KCS 61 20 35",
+  "latest_key": "2017-10-27-977",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dd34cce0378f6cbd3efc280f34873162b1eb2f9f3b144180f17ff50f73ecc6c6",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 20 35",
+      "derived_sha256": {
+        "catalogue": "b2ce36dc2bc98d0061933ee33fd9bb00e1c2006181d2ba34f04347b310828b5c",
+        "keywords": "3dad58c3156ca5b48b0c2e7ec7c6bdb09bd8f78c4ad29626902223eb63037786",
+        "references": "8b9acc00046be9869dcbf26b2a8440bbb523cf844c306448f5f79b7b9b9db74f"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-977",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "72f7d3b003a0f5497b58a2f32882b579ae27cdbbb2614b54ea09c9ec41d82e97",
+      "markdown_sha256": "39dc16c9e4ca5ac29cd74e55d417a26aef272af7b2e0b3e7a944a85b4184acd5",
+      "media": [
+        "1238b70c91d919c507e3f59f6f58922cad6c80de730b875a03a836aa9e57d803.png",
+        "84d282eab733687ce8ab353ce9ccfa8a0612548047243b404034a297fe6ebc73.png",
+        "8a6e794bdef3e76b8aa0f4cabb0f600939a0a8e1f70f51bb8ee8993f33b7d371.png",
+        "e11b1a99ee3224c2c46a9617eb8c99ab9ed03d091aa89aab99b2531dad0ee786.png"
+      ],
+      "media_occurrences": 4,
+      "name": "하수도관 연결",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 97,
+      "source_id": 977,
+      "source_sha256": "720ad0e6dd28a5ef3fffd19217ba38b903e3165c6794cb2d077e7db6e1d4c2a1",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2020%2035:2017-10-27",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}

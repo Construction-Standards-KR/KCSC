@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 40 15",
+  "latest_key": "2017-10-27-985",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "d5ca2f2a2eeda4cd9b6887de7a27a6b7df55c813bff285efb53d537b9f37e643",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 40 15",
+      "derived_sha256": {
+        "catalogue": "a447ae21b99a8a5b2d46327fe298054a0bd2846bdd0a3905d85314080fbffb9a",
+        "keywords": "5835440aab48ad1d7d3732570a57449108b457288ef74e66f8fb8e1c8b62bb96",
+        "references": "c7e732b0c42f286b900879a8bcd910f4b50362af1e636c9372ae6c34fb93dec7"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-985",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "57b97f5234a2008b09420cbdbcdfddce946bd21f77c0471b34c10fa8cc165cd7",
+      "markdown_sha256": "57b97f5234a2008b09420cbdbcdfddce946bd21f77c0471b34c10fa8cc165cd7",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "유지관리 모니터링 시스템",
+      "normalization": {
+        "matching printed section number and visible title": 3
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 195,
+      "source_id": 985,
+      "source_sha256": "1a7cbf2b59be7edef1aae8cc11d2dd54b2a9ac5ae81d2d658141889ae6df4e94",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2040%2015:2017-10-27",
+      "table_count": 5
+    }
+  ],
+  "schema": 1
+}

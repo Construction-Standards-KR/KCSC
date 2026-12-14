@@ -1,0 +1,35 @@
+{
+  "code": "KCS 67 65 10",
+  "latest_key": "2018-04-24-1155",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "4cddea22d76fad38e06118b6df7da5901aef07adf571f0a6e6b920120cbf1299",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 67 65 10",
+      "derived_sha256": {
+        "catalogue": "58b854a35e0ebe64abd257711cb132b49dc3f8a739a8214c009a412f57c34686",
+        "keywords": "edefd82aac7220b77d760bfb886cf3832b7d012d7656cb3d2a4b32f909622315",
+        "references": "0c515c6094731ab358b012fef08794955724a130a6b131c0545ba8c899bc76b2"
+      },
+      "effective_date": "2018-04-24",
+      "key": "2018-04-24-1155",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "a0ce6e1c760236522b68a4f7c1098315775dfa8ab5f26c9556aa97c3f39f8003",
+      "markdown_sha256": "a0ce6e1c760236522b68a4f7c1098315775dfa8ab5f26c9556aa97c3f39f8003",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해면간척 방조제 공사",
+      "normalization": {
+        "matching printed section number and visible title": 1
+      },
+      "revision_date": "2018-04-24",
+      "ruleunit_count": 116,
+      "source_id": 1155,
+      "source_sha256": "b67536ae342de4afe7b2407d6711d15c20cc93aa9e23cb4ba0b1887a8b945440",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2065%2010:2018-04-24",
+      "table_count": 0
+    }
+  ],
+  "schema": 1
+}

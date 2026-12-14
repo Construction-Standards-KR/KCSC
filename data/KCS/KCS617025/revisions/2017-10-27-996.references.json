@@ -1,0 +1,67 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "3.1"
+      ],
+      "source_code": "KCS617025_050302_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS617025",
+        "code": "KCS617025_0301",
+        "id": "KCS617025_0301",
+        "kind": "section",
+        "revision": "2017-10-27-996"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "3.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS617025_050302_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS617025",
+          "code": "KCS617025_0301",
+          "id": "KCS617025_0301",
+          "kind": "section",
+          "revision": "2017-10-27-996"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS617025",
+    "key": "2017-10-27-996",
+    "revision_date": "2017-10-27",
+    "source_id": 996
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "1.5",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS617025_020201_02",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [],
+        "kind": "section",
+        "marker_family": "",
+        "number": "",
+        "sections": [
+          "01",
+          "05"
+        ],
+        "tagged": false
+      }
+    }
+  ]
+}

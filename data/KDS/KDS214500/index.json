@@ -1,0 +1,38 @@
+{
+  "code": "KDS 21 45 00",
+  "latest_key": "2024-09-27-5457",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "529b9d9b0f097f0058b3891c58b5d61f8c8ba22a0782a1ef8202d78d1a4d918f",
+      "api_updated_at": "2024-09-30T08:31:00",
+      "code": "KDS 21 45 00",
+      "derived_sha256": {
+        "catalogue": "527746a3619550481ae51f39e7b0d2c489efee19ee4e6a83428b921743173fc3",
+        "keywords": "ce95556fa6f7193379bb92edecd510e5fe0da70d2d7415907d087e3a5ec7217b",
+        "references": "477259ac71843f2765e4d12db6358d083484648cb3bcaac3edc318b522e982cf"
+      },
+      "effective_date": "2024-09-27",
+      "key": "2024-09-27-5457",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "48392e2b2327766b5445e300dfbde49ba2dd609788e23c303aa421aaede521c1",
+      "markdown_sha256": "e840bc5e94b99e00e9c152dff45af590935dc9d389c492360f2ad34f3e09bd43",
+      "media": [
+        "29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif",
+        "b00cf0e877847ba6ca2e4687684a992c227a5ffda591c6d4ca5d77b6aa146172.gif"
+      ],
+      "media_occurrences": 2,
+      "name": "가설교량 및 노면 복공 설계기준",
+      "normalization": {
+        "matching printed section number and visible title": 2
+      },
+      "revision_date": "2024-09-27",
+      "ruleunit_count": 55,
+      "source_id": 5457,
+      "source_sha256": "25450120f64e601b487b493ed2bd73aa76a76371b2d186c958820e9348653521",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2021%2045%2000:2024-09-27",
+      "table_count": 4
+    }
+  ],
+  "schema": 1
+}

@@ -1,0 +1,35 @@
+{
+  "code": "KCS 61 70 25",
+  "latest_key": "2017-10-27-996",
+  "revisions": [
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "045e5f11a4558f730ab9153dc7b6ab8f06d4a9fcda01a26b44c27bcc8980d3ae",
+      "api_updated_at": "2018-09-03T16:41:00",
+      "code": "KCS 61 70 25",
+      "derived_sha256": {
+        "catalogue": "b32323b2c0e2dcd6bfc047609db37969897ce8b4b851f9ba0bf8f47f72f89d2c",
+        "keywords": "98cc98d0a1aa1e36003130d1c920bea69e7bea82c18503f7faf18ad68e8b9b28",
+        "references": "2e94a61720d07ba9f141c34f45cdb63972e2224aa01e062775715b89162f113d"
+      },
+      "effective_date": "2017-10-27",
+      "key": "2017-10-27-996",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f0cbf4f4b0b78de76ca4456aa8fb620d45c5229d13c269fb9325a73b4a59549f",
+      "markdown_sha256": "f0cbf4f4b0b78de76ca4456aa8fb620d45c5229d13c269fb9325a73b4a59549f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "하수도 터널공사",
+      "normalization": {
+        "matching printed section number and visible title": 5
+      },
+      "revision_date": "2017-10-27",
+      "ruleunit_count": 301,
+      "source_id": 996,
+      "source_sha256": "fe7a75dd2823c1aa3a8b1ace4456e8d22b69a0346b22321689b038b2e89de744",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2061%2070%2025:2017-10-27",
+      "table_count": 2
+    }
+  ],
+  "schema": 1
+}
