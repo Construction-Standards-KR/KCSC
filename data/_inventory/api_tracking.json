@@ -6492,7 +6492,7 @@
           "source_id": 383
         }
       ],
-      "reason": "API sort 41: fragmented text after a table lacks a safe reconstruction",
+      "reason": "API sort 41-46 (3.1.1 철재면): fragmented text after a table; intact source required",
       "status": "compiler_review"
     },
     "KCS312015": {
@@ -31851,8 +31851,7 @@
         "source_id": 5013
       },
       "past_bodies_not_collected": [],
-      "reason": "API sort 1412: printed heading conflicts with title/label metadata",
-      "status": "compiler_review"
+      "status": "archived"
     },
     "KDS413040": {
       "history": [
