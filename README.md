@@ -9,7 +9,9 @@
 | KDS 설계기준 | [책자 목록](data/KDS) · [KDS 41 30 30 예시](data/KDS/KDS413030/latest.md) |
 | KCS 표준시방서 | [책자 목록](data/KCS) · [KCS 11 20 15 예시](data/KCS/KCS112015/latest.md) |
 | 책자별 수집 상태 | [API 목록](data/_inventory/books.json) · [보관·보류 상태](data/_inventory/api_tracking.json) |
-| CLI·MCP 조회 | [KCSC-tools 설치 및 사용법](https://github.com/Construction-Standards-KR/KCSC-tools) |
+| CLI·MCP 조회 | [PyPI 패키지](https://pypi.org/project/kcsc-tools/) · [설치 및 사용법](https://github.com/Construction-Standards-KR/KCSC-tools) |
+
+터미널에서 조회하려면 `python -m pip install kcsc-tools`로 설치합니다.
 
 ## 파일 구조
 
