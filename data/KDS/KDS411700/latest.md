@@ -532,7 +532,9 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ④ <img src="../../assets/67ea5be68879176d31eb0de7c804f13a77655b46137963bd8040c1d744f5fa21.gif" alt="KCSC image">일 때, 스펙트럼가속도 <img src="../../assets/245f345968f7af46214a7cf03c384d268ba186464e3acaab90cbced45c1dd500.gif" alt="KCSC image">는 식 (4.2-3)에 의한다.
 
-<img src="../../assets/1f161ca29a5c54466f69c587c5a4d0e590a9892f035ecf9798a12e562e7b716a.gif" alt="KCSC image"> (4.2-1)
+$$
+S_a = 0.6 \frac{S_{DS}}{T_0} T + 0.4 S_{DS} \tag{4.2-1}
+$$
 
 <img src="../../assets/0857261b9132f2197a528a4957d045531e93b6f9256a41bc254f73ebf7d065b2.gif" alt="KCSC image">      (4.2-2)
 
@@ -768,7 +770,9 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 (1) 지진응답계수 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">는 식 (7.2-2)에 따라 구한다.
 
-<img src="../../assets/14336d689d8705c94f1811d79e151848ab036c2cd9bc9523e1feea1aff810b88.gif" alt="KCSC image">                        (7.2-2)
+$$
+C_s = \frac{S_{DS}}{\left[ \frac{R}{I_E} \right]} \tag{7.2-2}
+$$
 
 식 (7.2-2)에 따라 산정한 지진응답계수 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">는 다음 값을 초과하지 않아도 된다.
 
@@ -782,7 +786,9 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 그러나 지진응답계수 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">는 다음 값 이상이어야 한다.
 
-<img src="../../assets/cb67935588b5a0c4b55650d34121aad58dce369ec67598e9b1b0494744ae1e3d.gif" alt="KCSC image">                  (7.2-5)
+$$
+C_s = 0.044 S_{DS} I_E \ge 0.01 \tag{7.2-5}
+$$
 
 여기서, <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image"> ：표 2.2-1에 따라 결정된 건축물의 중요도계수
 
@@ -822,7 +828,9 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 (3) 철근콘크리트와 철골 모멘트저항골조에서 12층을 넘지 않고 층의 최소높이가 3m 이상일 때 근사고유주기 <img src="../../assets/8e6b586daa4e1da44aa225e9cacf32054e31a16793fb7c81ef97c710912b8863.gif" alt="KCSC image">는 아래 식에 의하여 구할 수 있다.
 
-<img src="../../assets/8089dcc85e930862a3919d209ee81d91022bb51e2ee618fec439dbae07f0a5ee.gif" alt="KCSC image">                         (7.2-7)
+$$
+T_a = 0.1 N \tag{7.2-7}
+$$
 
 여기서, <img src="../../assets/1f35a01aa08653858bf983bae4779ea3bb010049220825be8d0145df3d1a6653.gif" alt="KCSC image">：층수
 

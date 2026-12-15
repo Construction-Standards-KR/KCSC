@@ -367,7 +367,9 @@ captured_blocks_sha256: "b15d3f406c4dd9a996d5416d0c20f05c22dc7589b8058f578e37f15
 
 (1) 합리식은 강우유출과 직접 연관을 가지며, 유역면적이 4.0㎢ 미만일 때 사용되고, 다음 식으로 표시된다.
 
-<img src="../../assets/a86a767f0eaba1d9f9daa8b6528fa5c14950eae0a2ffcc8cdee99d9ce422da79.gif" alt="KCSC image">   (2.6-1)
+$$
+Q_{d}=\frac{1}{3.6}C\cdot I\cdot A \tag{2.6-1}
+$$
 
 여기서, Qd     : 설계홍수량(㎥/s)
 
@@ -431,7 +433,9 @@ A      : 유역면적(㎢)
 
 (1) 개수로의 평균 유속은 만닝(Manning) 공식을 사용하여 산정하여야 한다.
 
-<img src="../../assets/7b788f7d13827c4760b876c9ce44b8b58f2c6f99ff72f90eee53dbf01112531d.gif" alt="KCSC image">      (2.7-1)
+$$
+V=\frac{1}{n}R^{\frac{2}{3}}S^{\frac{1}{2}} \tag{2.7-1}
+$$
 
 여기서, V      : 평균유속(m/s)
 

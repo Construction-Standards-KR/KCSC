@@ -70,7 +70,9 @@ captured_blocks_sha256: "428e87e5d5ca14d0b36d21020b6fa37df9398af499a12e5ae9a33e1
 
 ① 정렬배치인 경우
 
-<img src="../../assets/c830bd0975233344a2408c9cb919993a05cca4d897f7f525b849d1a76161a372.gif" alt="KCSC image">                       (4.1-1)
+$$
+A_n = A_g - n d t \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 인장력에 의한 파단선상에 있는 구멍의 수
 
@@ -80,7 +82,9 @@ captured_blocks_sha256: "428e87e5d5ca14d0b36d21020b6fa37df9398af499a12e5ae9a33e1
 
 ② 불규칙배치(엇모배치)인 경우
 
-<img src="../../assets/5d070c4eb6ec425d95398fc775ebfb72783382a555094f7153c59071e273716f.gif" alt="KCSC image">                   (4.1-2)
+$$
+A_n = A_g - ndt + \Sigma \frac{s^2}{4g}t \tag{4.1-2}
+$$
 
 여기서, <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> : 인접한 2개 구멍의 응력 방향 중심간격(mm)
 
@@ -104,7 +108,9 @@ s와 g의 정의
 
 (1) 인장부재의 유효순단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
-<img src="../../assets/32867c804b2a14846f8d76ae980fd44260dbcc4e2c0e8bcbf22ebc9825167e71.gif" alt="KCSC image">                         (4.1-3)
+$$
+A_e = U A_n \tag{4.1-3}
+$$
 
 여기서, <img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image"> : 전단뒤짐계수(표 4.1-1 참조)
 
@@ -122,7 +128,9 @@ s와 g의 정의
 
 (1) 총단면의 항복에 대한 설계인장강도는 다음 식과 같다.
 
-<img src="../../assets/bc7e1e7d775df5a28b593dc3a69a1b33dc7e2e75004d529d904ac026a95e3097.gif" alt="KCSC image">                         (4.1-4)
+$$
+P_n = F_y A_g \tag{4.1-4}
+$$
 
 <img src="../../assets/4a988bbe9352493b04b794dca89eef80c2d1a9c4629c8be208cb832d7ad7b34c.gif" alt="KCSC image">
 
@@ -366,11 +374,15 @@ s와 g의 정의
 
 ① <img src="../../assets/ccb9ef45befba1a23e17b4c3023a6e0ac6c48d05cb23996d9a34b61d4a6812ee.gif" alt="KCSC image"> 또는 <img src="../../assets/c09925656fbde377d7fe057e257940594f6ec0c1ade8df8a248dbaab5bc7ff8e.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/fda634c1281baba76483da4e3fd711b848ba6c83ed303b51ae22769bbdbf184b.gif" alt="KCSC image">                      (4.2-2)
+$$
+F_{cr} = \left[ 0.658^{\frac{F_y}{F_e}} \right] F_y \tag{4.2-2}
+$$
 
 ②  <img src="../../assets/13e25c85255cfb62d317ff0aa64c3fbdfac0dc8a25a289fb24dfdde9d948b12b.gif" alt="KCSC image"> 또는 <img src="../../assets/c3e9f2975e9913b05137f0b14d222cae14da7c0863afa15f56b654e4c4109dea.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/a08eac61de0d9bee777fe23e6bca52266657dd16c65a11375c6070e9e5161f2d.gif" alt="KCSC image">                        (4.2-3)
+$$
+F_{cr} = 0.877 F_e \tag{4.2-3}
+$$
 
 여기서,       <img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image"> : 탄성좌굴해석을 통하여 구하는 탄성좌굴응력
 
@@ -400,7 +412,9 @@ s와 g의 정의
 
 ① 전단중심을 중심으로 비틀리는 2축대칭 부재의 경우
 
-<img src="../../assets/91f5856cd855c22ef4cdf09674110fc6550eeb2ffa5237f3852114c7e6305d5c.gif" alt="KCSC image">                 (4.2-8)
+$$
+F_e = \left[ \frac{\pi^2 E C_w}{L_{cz}^2} + G J \right] \frac{1}{I_x + I_y} \tag{4.2-8}
+$$
 
 ② 전단중심을 중심으로 비틀리는 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대칭인 1축대칭 부재의 경우
 
