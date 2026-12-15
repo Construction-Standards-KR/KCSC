@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{n}=\\frac{1}{2\\pi}\\sqrt{\\kappa/m}=\\frac{15.8}{\\sqrt{\\delta_{(mm)}}}\\cong 4.98\\sqrt{1/\\delta_{(cm)}}\\cong 947.5\\sqrt{1/\\delta_{(mm)}}(Hz)"
+}

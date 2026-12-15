@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L_{w}=K_{w}+10\\log_{10}(\\frac{Q}{Q_{1}})+20\\log_{10}(\\frac{P}{P_{1}})+C+BFI"
+}
