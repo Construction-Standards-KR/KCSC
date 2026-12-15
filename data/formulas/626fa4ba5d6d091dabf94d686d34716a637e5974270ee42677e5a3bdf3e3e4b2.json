@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q_0 = C_w \\cdot (t_w - 0) + q_l + C_i \\cdot (0 - t_b)"
+}
