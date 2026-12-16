@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\varphi(t, t') = \\beta_c(t-t') \\varphi_o + 0.0004(T-20)^2"
+}

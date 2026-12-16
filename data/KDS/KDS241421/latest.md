@@ -1346,9 +1346,13 @@ $$
 \beta(t') = \frac{1}{0.1 + (t')^{0\cdot 2}} \tag{3.1-20}
 $$
 
-<img src="../../assets/179d710caf00f3f97de329ee2cc258c7ae5876d3fc4cdf9b457105c66a35075c.gif" alt="KCSC image">              (3.1-21)
+$$
+\beta_c (t-t') = \left[ \frac{(t-t')}{\beta_H + (t-t')} \right]^{0.5} \tag{3.1-21}
+$$
 
-<img src="../../assets/46f1bf4e44e578d8a4a61ad3aa53fa6793eac08b58cf355135d37c1cadb45cc6.gif" alt="KCSC image">      (3.1-22)
+$$
+\beta_H = 1.5 \left[ 1 + (0.012 RH)^{1.5} \right] h + 250 \le 1,500 (\text{일}) \tag{3.1-22}
+$$
 
 <img src="../../assets/ebc84c157e93a4b71c0f60812754fc9967da399f6bcc56bc07fbe2b5c2819306.gif" alt="KCSC image">개념부재치수(mm)<img src="../../assets/ec4f59534f69db15476ff526334d85cb4d33a4ac44a5db35a933b7823c3faffc.gif" alt="KCSC image">
 
@@ -1364,9 +1368,13 @@ $$
 
 양생기간 동안 온도의 변화가 있거나 20 ℃가 아닌 대기에 노출되어 있는 경우에 하중이 재하될 때의 콘크리트 재령 <img src="../../assets/9fb9f316a3ad19e23d885e602af95de99628a42d277a6cdf7bf47e3a9aa25f3b.gif" alt="KCSC image">는 온도와 시멘트 종류를 고려하여 다음과 같이 보정하여야 한다.
 
-<img src="../../assets/0f50c5c2322efb468501b2d5813e9618c6b3aa9aad23a339dae37172f7e030e2.gif" alt="KCSC image">            (3.1-23)
+$$
+t' = t'_T \left[ \frac{9}{2 + (t'_T)^{1.2}} + 1 \right]^\alpha \ge 0.5 (\text{일}) \tag{3.1-23}
+$$
 
-<img src="../../assets/57b4a13eee045a93d0d56068d32f741b42e27f7b3399f4dde3a6ef9dcd1ac838.gif" alt="KCSC image">        (3.1-24)
+$$
+t'_T = \sum_{i=1}^n \Delta t_i \exp \left( - \frac{4,000}{273 + T(\Delta t_i)} + 13.65 \right) \tag{3.1-24}
+$$
 
 <img src="../../assets/4af1ec1ca6aef89c26c4ce306a7199c61970ec8bdd1feb8c8a97f528d45779e9.gif" alt="KCSC image">
 
@@ -1376,7 +1384,9 @@ $$
 
 작용 응력 <img src="../../assets/edf54042ff815e57e13846bce26cb699e1c0357559b8537a051e7dd6e0702c47.gif" alt="KCSC image">가 <img src="../../assets/f70a36ca0afa83a472f48cf7d084e1a6cf313952d388f93b39aad1c3d2324005.gif" alt="KCSC image">인 경우 식 (3.1-17)의 <img src="../../assets/6ef3ab728980724c521f40930b4134607c0ee651fbf2abf3f6cddc1ca4301943.gif" alt="KCSC image">를 크리프의 비선형성을 고려하여 식 (3.1-25)과 같이 보정한다.
 
-<img src="../../assets/6f34cda8601a83aae04e1ae16b7146f35a092f9a4c67bc0ce6625b5ced17dce8.gif" alt="KCSC image">           (3.1-25)
+$$
+\varphi_{o,k} = \varphi_o \exp \left[ 1.5 \left( \frac{| f_c(t') |}{f_{cm}(t')} - 0.4 \right) \right] \tag{3.1-25}
+$$
 
 여기서, <img src="../../assets/91bfcfb889789513165a884e4144ac0b62630b8b265564bdfdd3141670947b8c.gif" alt="KCSC image">는 식 (3.1-2)와 식 (3.1-23)에 의해 구할 수 있다.
 
@@ -1384,37 +1394,57 @@ $$
 
 지속하중이 작용하는 동안 온도가 5 ℃에서 80 ℃까지 변화할 때 크리프계수는 식 (3.1-18)의 <img src="../../assets/b60b5dc31cddce426551ba056447ad9e502f2c13c7794453930d3811a7243ad1.gif" alt="KCSC image">를 식 (3.1-27)로, 그리고 식 (3.1-22)의 <img src="../../assets/21bd89ef89b1f2b2647dc0672440334bdec995bc9593b9cfa1587df2f2ce3835.gif" alt="KCSC image">를 식 (3.1-29)로 보정하여 식 (3.1-26)에 의해 구하여야 한다.
 
-<img src="../../assets/86adfdabde88f85527b06f356fded7866755970ec2f379e514b737d4205b0e24.gif" alt="KCSC image">          (3.1-26)
+$$
+\varphi(t, t') = \beta_c(t-t') \varphi_o + 0.0004(T-20)^2 \tag{3.1-26}
+$$
 
-<img src="../../assets/94c92c713076149456fa29cf46e4cb3c5ecd4fdf51135fb5ffdc564ea7a3d1c8.gif" alt="KCSC image">                (3.1-27)
+$$
+\varphi_{RH,T} = \varphi_T + (\varphi_{RH} - 1.0) \varphi_T^{1.2} \tag{3.1-27}
+$$
 
 여기서,            <img src="../../assets/b329ae024d716198b62414b385ad0ebec1471e98f90079efd7c9aa2a587b1ec4.gif" alt="KCSC image">                 (3.1-28)
 
-<img src="../../assets/2048328f22021757a854e47e3d26ae2a06047a93f450f1aea0860111b090938c.gif" alt="KCSC image">              (3.1-29)
+$$
+\beta_{H,T} = \exp \left[ \frac{1,500}{273 + T} - 5.12 \right] \beta_H \tag{3.1-29}
+$$
 
 ##### 3.1.2.4 건조수축
 
 (1) 콘크리트의 건조수축 변형률은 대기의 평균상대습도, 부재의 크기 등을 고려하여 다음 식 (3.1-30)에 따라 구할 수 있다.
 
-<img src="../../assets/671fed4af639a77e86920bdc62150ad19f0abf3d428841b7b75a1970e92abec8.gif" alt="KCSC image">                 (3.1-30)
+$$
+\varepsilon_{sh}(t, t_s) = \varepsilon_{sho} \beta_s(t-t_s) \tag{3.1-30}
+$$
 
 여기서, <img src="../../assets/e89e12e52ce7901259f84b7ba1b2d81ccc4232204fa9389397c7fe20a2e563b1.gif" alt="KCSC image">와 <img src="../../assets/4eb680e72828af531e83ffb44b534cb4d6a1309ca7e9b8fba62f866e336362c7.gif" alt="KCSC image">는 다음 식 (3.1-31)에서 식 (3.1-34)까지를 이용하여 계산하여야하며, <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 콘크리트가 대기 중에 노출되었을 때의 재령(일)이다.
 
-<img src="../../assets/18a9d3ba933895c670aba88b08166e288d455377a8e34c5e71fc87fc7dc5fbae.gif" alt="KCSC image">                    (3.1-31)
+$$
+\varepsilon_{sho} = \varepsilon_s(f_{cm}) \beta_{RH} \tag{3.1-31}
+$$
 
-<img src="../../assets/0464277dd54374fa002c7c771fffb89ad3fffe16e740f47d550a0ecf52179dbe.gif" alt="KCSC image">         (3.1-32)
+$$
+\varepsilon_s(f_{cm}) = [160 + 10 \beta_{sc}(9 - f_{cm}/10)] \times 10^{-6} \tag{3.1-32}
+$$
 
-<img src="../../assets/04ec826315276da07834b0a4501201d69bdeb2e6a75b0d8042f26f8d3ecdb3d9.gif" alt="KCSC image">    (3.1-33)
+$$
+\beta_{RH} = \begin{cases} -1.55 [1 - (RH/100)^3] (40\% \le RH < 99\%) \\ 0.25 (RH \ge 99\%) \end{cases} \tag{3.1-33}
+$$
 
-<img src="../../assets/07e951fb4529e736bdcf6bd4e330c009836f9d5c1b018d13339d8b74c34ebd52.gif" alt="KCSC image">             (3.1-34)
+$$
+\beta_s(t-t_s) = \sqrt{\frac{(t-t_s)}{0\cdot 035 h^2 + (t-t_s)}} \tag{3.1-34}
+$$
 
 <img src="../../assets/c094f0831a75c3631f9c0aaaedd6541bf08a47273abe3ee87832896313bf4763.gif" alt="KCSC image">
 
 (2) 외기의 온도가 20 ℃가 아닌 경우 <img src="../../assets/5dbd81c2f1d10af79c040d56cd3c9307e4577bd6f20eeb4ffa29e9e1b23fd499.gif" alt="KCSC image"> 및 <img src="../../assets/3f5d8a301c02471f444a879d5f3220b7504cb9a35ccc643f0ccf5f56be84c53b.gif" alt="KCSC image">는 다음 식 (3.1-35)와 식 (3.1-36)에 의해 보정하여야 한다.
 
-<img src="../../assets/6e0ef1375ca572e3a97a6d35e4bd46b47047f6ae472c2d674488c896ea84229f.gif" alt="KCSC image">          (3.1-35)
+$$
+\beta_{RH,T} = \left[ 1 + \left( \frac{8}{103 - RH} \right) \left( \frac{T - 20}{40} \right) \right] \beta_{RH} \tag{3.1-35}
+$$
 
-<img src="../../assets/42c952c323a9036701d50b90711c0e5c03d58a06dec772ef47443a94bf04a4d3.gif" alt="KCSC image">    (3.1-36)
+$$
+\beta_s(t-t_s) = \sqrt{\frac{(t-t_s)}{0\cdot 035 h^2 \exp[-0\cdot 06(T-20)] + (t-t_s)}} \tag{3.1-36}
+$$
 
 ##### 3.1.2.5 응력-변형률 관계
 
@@ -1422,7 +1452,9 @@ $$
 
 ① 비선형 구조해석을 위해 단기 1축 압축력을 받는 콘크리트의 응력-변형률 곡선은 다음 식으로 표현할 수 있다.(그림 3.1-1)
 
-<img src="../../assets/89c9debc64ff062e0a87bab6ed0fcdb55def652c1903bb91a9a44e0280170818.gif" alt="KCSC image">              (3.1-37)
+$$
+f_c = f_{cm} \left[ \frac{k(\varepsilon_c / \varepsilon_{co,r}) - (\varepsilon_c / \varepsilon_{co,r})^2}{1 + (k-2)(\varepsilon_c / \varepsilon_{co,r})} \right] \tag{3.1-37}
+$$
 
 여기서, <img src="../../assets/ce9dabfe091bb1b1c19f533ecce3f9d8a9c66f3a9636ff82a58af14c5f477235.gif" alt="KCSC image">이고,
 
@@ -1534,11 +1566,17 @@ $$
 
 콘크리트 강도가 40 MPa 이하인 경우, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">, <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 강도가 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">의 값을 0.0001씩 증가시키고 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">의 값을 0.0001씩 감소시키며, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 식 (3.1-40)에 따라 결정한다.(표 3.1-3)
 
-<img src="../../assets/44561912835d2f866936bcc93990f22692286214bc5099f7491771ea70c8b973.gif" alt="KCSC image">              (3.1-40)
+$$
+n = 1\cdot 2 + 1\cdot 5 \left( \frac{100 - f_{ck}}{60} \right)^4 \le 2\cdot 0 \tag{3.1-40}
+$$
 
-<img src="../../assets/0e5781811c863ed0f7beaf167dbc42f17aeca0afd7ce882fbe3dde00afa2d9e4.gif" alt="KCSC image">              (3.1-41)
+$$
+\varepsilon_{co} = 0\cdot 002 + \left( \frac{f_{ck} - 40}{100,000} \right) \ge 0\cdot 002 \tag{3.1-41}
+$$
 
-<img src="../../assets/7a8546a652e7d57303333a8b5773ef731fc7bb8d9a37fb6af1bec633f2bacd5b.gif" alt="KCSC image">            (3.1-42)
+$$
+\varepsilon_{cu} = 0\cdot 0033 - \left( \frac{f_{ck} - 40}{100,000} \right) \le 0\cdot 0033 \tag{3.1-42}
+$$
 
 <img src="../../assets/17c8ec794843cc0d1e801818a9af9d29970fed6df2c34430dcef82d224df5bea.gif" alt="KCSC image">
 
@@ -1634,17 +1672,27 @@ $$
 
 ② 별도로 조사된 상세한 자료가 없는 경우, 다음 식으로 콘크리트의 압축강도와 변형률이 증가된 포물선-직선 형상의 응력-변형률 관계를 사용할 수 있다. (그림 3.1-3)
 
-<img src="../../assets/ee955633cf46ba080c787c24999375ecdd4d1ca0ce4c0c47d6e05e29a3032fa7.gif" alt="KCSC image">                    (3.1-43)
+$$
+f_{ck,c} = f_{ck} + 3\cdot 7 f_2 \tag{3.1-43}
+$$
 
-<img src="../../assets/5233383a0ccbc4251e5600332096114a822e5d9b0530b0fa717325b033e2a332.gif" alt="KCSC image">                   (3.1-44)
+$$
+\varepsilon_{co,c} = \varepsilon_{co} (f_{ck,c} / f_{ck})^2 \tag{3.1-44}
+$$
 
-<img src="../../assets/3cb2a334fd018dc8ca03b2ffe0d2907ded85206349fd7ad3ea41e0e8690da297.gif" alt="KCSC image">                   (3.1-45)
+$$
+\varepsilon_{cu,c} = \varepsilon_{cu} + 0\cdot 2 f_2 / f_{ck} \tag{3.1-45}
+$$
 
 여기서, <img src="../../assets/d1b4bcbc2400908f26a0c28615643c464a495fe8cb21ec227b9cba18e3efbb3f.gif" alt="KCSC image">는 극한한계상태에서 구속에 의해서 발생하는 횡방향 유효 압축응력으로 원형후프나 나선철근으로 횡구속된 경우에는 식 (3.1-46a)으로, 사각형띠철근으로 횡구속된 경우에는 식 (3.1-46b)로 구한다.
 
-<img src="../../assets/ec2b0e72bc894aadfb8e1af6393056bcf5cf5b54766ea76a54bc6bc41b749f7c.gif" alt="KCSC image">         (3.1-46a)
+$$
+f_2 = \frac{1}{2} \rho_s f_{yh} \left( 1 - \frac{s}{d_s} \right) = \frac{2 A_{sp} f_{yh}}{s d_c} \left( 1 - \frac{s}{d_c} \right) \tag{3.1-46a}
+$$
 
-<img src="../../assets/cf98772d337b56d12c66b6edeb247a19e1c228b1cc5e69b1621c8e6fbca01d19.gif" alt="KCSC image">        (3.1-46b)
+$$
+f_2 = \rho_{rmin} f_{yh} \left( 1 - \frac{s}{b_{cl}} \right) \left( 1 - \frac{s}{b_{cs}} \right) \left( 1 - \frac{\Sigma b_i^2 / 6}{b_{cl} b_{cs}} \right) \tag{3.1-46b}
+$$
 
 여기서, <img src="../../assets/8a5974a8c64f339a9d8ef2bc272145cbb6d4f27d608aeea36072e88e16ff56d0.gif" alt="KCSC image">은 콘크리트 심부체적에 대한 횡구속 철근의 체적비 : <img src="../../assets/77352d0f72b9f90c38934d4bc0ad18c1509ff50ac3539decff595fb1656bba99.gif" alt="KCSC image">,
 
@@ -1678,7 +1726,9 @@ $$
 
 콘크리트의 설계압축강도는 다음 식과 같이 기준압축강도에 재료계수와 유효계수를 곱하여 구한다.
 
-<img src="../../assets/9443271f283b1884f0e84f1af90a3664bfea2dae40b0a14c09d759feb57428b3.gif" alt="KCSC image">                      (3.1-47)
+$$
+f_{cd} = \phi_c \alpha_{cc} f_{ck} \tag{3.1-47}
+$$
 
 여기서, <img src="../../assets/9f6555dc0fb32c46f21bb42882abe8005e4b5d7aabcc4bc539e54d2ac01b2834.gif" alt="KCSC image">는 설계압축강도이고, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 표 1.4-1에 주어진 콘크리트의 재료계수이며. <img src="../../assets/0ae6f346ad0af1c500e39a96d8ed4f899fc139fc0c74f7ac25f7b52a3c545033.gif" alt="KCSC image"> 는 유효계수로 0.85다.
 
@@ -1686,7 +1736,9 @@ $$
 
 콘크리트의 휨인장강도를 포함한 설계인장강도는 다음 식과 같이 기준인장강도에 재료계수를 곱하여 구한다.
 
-<img src="../../assets/703ee195241d9dc659c57ff4158bea64d8eea3ff71ffc24416d9ed08d004863e.gif" alt="KCSC image">                     (3.1-48)
+$$
+f_{ctd} = \phi_c \alpha_{ct} f_{ctk} \tag{3.1-48}
+$$
 
 여기서, <img src="../../assets/37d4bd75d051b94d805a9b024bfccd9462d28190187218aa2d0515efc4fd77d1.gif" alt="KCSC image">는 설계인장강도이고, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 표 1.4-1에 주어진 콘크리트의 재료계수이며, <img src="../../assets/01eb406f31493f2464d8a78dd729be5fc41404283e9222118ff34b8b7763bb4e.gif" alt="KCSC image">는 인장강도 유효계수로 콘크리트 압축대의 쪼갬인장강도를 산정할 때 유효계수 값은 0.85를 취하고, 그 외의 경우 유효계수는 모두 1.0을 적용한다.
 
@@ -1696,7 +1748,9 @@ $$
 
 ① 콘크리트 혹은 콘크리트 부재를 증기 양생하는 경우 28일 이전 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일의 콘크리트 압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 식 (3.1-2)에 온도에 따라 조정한 콘크리트 재령 <img src="../../assets/d3ca63d8eb3a5d7c29ec2a5dc04dde072ad4bcc895b5886e5bda5adeaf778ee0.gif" alt="KCSC image">를 대입하여 구할 수 있다.(식 (3.1-24) 참조) 이때 계수 <img src="../../assets/a33b95a7714806319432c61e7c78c776657f35cfd0f3ca2a7ad5b000f8371d5e.gif" alt="KCSC image">는 1.0 이하이다. 또한, 증기양생의 효과는 식 (3.1-49)를 사용할 수 있다.
 
-<img src="../../assets/69d18860ad099552a2965563360e0ca1381085c381031d47e560b4f47473b33c.gif" alt="KCSC image">     (3.1-49)
+$$
+f_{cm}(t) = f_{cmp} + \frac{f_{cm} - f_{cmp}}{\log(28 - t_p + 1)} \log(t - t_p + 1) \tag{3.1-49}
+$$
 
 여기서, <img src="../../assets/a83d9f518a4537256bd3ca6fce1b9193d79e050a99fed386d68850dddf2d30f1.gif" alt="KCSC image">는 증기양생 후 평균압축강도로 부재와 동일한 증기양생을 수행한 시험체에 대하여 시간 <img src="../../assets/5c640d618102e68ac4f3bc8374989eb738483dae6c3d632b6c0ab41b2d41a1e7.gif" alt="KCSC image"> <img src="../../assets/52d6acf37a11d0c1a6b2372b9dc2a6c1e09ade5a3888da93c48332bf14a0c1ad.gif" alt="KCSC image">에서 시험에 의하여 측정한 값이다.
 
@@ -1748,7 +1802,9 @@ $$
 
 (1) 설계는 철근의 공칭단면적과 3.2.2에 주어진 기준강도로부터 도출된 설계항복강도에 기초하여 수행되어야 한다. 철근의 설계항복강도는 다음과 같이 계산할 수 있다.
 
-<img src="../../assets/e4b0535d0a4c7e1cf2b8e0a235ed7a044f22189288be89ea39a5239c8c8c5e0e.gif" alt="KCSC image">                         (3.2-1)
+$$
+f_{yd} = \phi_s f_y \tag{3.2-1}
+$$
 
 (2) 부재의 극한한계상태에서 변형을 검토할 필요가 없을 경우 철근의 항복 이후 응력-변형률 관계는 그림 3.2-2에 보인 수평 직선으로 가정하여 설계에 사용할 수 있다. 그러나 극한한계상태에서 변형률을 검토할 필요가 있는 경우에는 그림 3.2-2에 보인 항복점 이 후 변형률 한계 <img src="../../assets/21849c0c0b89ba681d3f79dfe4fe6e6f924bc73002b665064e66ef0bec07cbd8.gif" alt="KCSC image">까지 기울기를 갖는 응력-변형률 곡선을 사용해야 한다.
 
@@ -1924,7 +1980,9 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 ② 식 (4.1-1)에 의해 산정된 최소철근량을 배치하는 방법이다.
 
-<img src="../../assets/15a982a4be63aec105f06e1743d70939b273e40b4a1f66ae5e8a10b194e22511.gif" alt="KCSC image">                       (4.1-1)
+$$
+A_{s,\min} = \frac{M_{cr}}{z_s f_y} \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/64cc3c555fd6eb527914ff1b5c9c3f89e02f76c18af52df922a92a0faeef5e1a.gif" alt="KCSC image">= 프리스트레스 영향을 무시한 거더의 균열휨모멘트
 
@@ -1968,7 +2026,9 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (3) 휨과 압축력이 작용하는 부재에 대하여 4.1.1.2에 따라 단면해석을 수행하여 2축 휨강도를 검증하는 대신에 다음 식으로 검증할 수 있다.
 
-<img src="../../assets/8957d406d2d39dcc8b39af9e6a5881aa71d636ea07b3de46fabbeb3c7256f6c0.gif" alt="KCSC image">                  (4.1-4)
+$$
+\left( \frac{M_{uy}}{M_{dy}} \right)^\alpha + \left( \frac{M_{uz}}{M_{dz}} \right)^\alpha \le 1.0 \tag{4.1-4}
+$$
 
 여기서, <img src="../../assets/460c9cdb4295e75c6fbe78ce2c715840a4915f49d8ec117d99a58f9a202b56d8.gif" alt="KCSC image">, <img src="../../assets/f343b9a979fbde726c95454f9cd7e425a8a694e08ad8482e253fb8c60e0451fa.gif" alt="KCSC image"> : 2차 모멘트를 포함하는 y와 z의 두 주축에 대한 계수휨모멘트
 <img src="../../assets/bd4702bac5b01cdc24f31a1bdc9785f8e1132f87e50a9ee7722af536d7ce28e0.gif" alt="KCSC image">, <img src="../../assets/bd847f7266e241510e8f063e433609ac90948dc0ddf2958bad06ec72adaab4d8.gif" alt="KCSC image"> : y와 z의 두 주축에 대한 설계휨강도
@@ -1991,23 +2051,29 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (1) 4.1.5에 규정한 스트럿-타이 모델에 따라 설계된 부재를 제외하고는 전단력이 작용하는 부재의 단면은 식 (4.1-5)를 만족하는지를 검증하여야 한다.
 
-<img src="../../assets/8e2e84241ba2a24a3cd51f6c0d02623fee2641144f5f512585db6dca2278c235.gif" alt="KCSC image">                         (4.1-5)
+$$
+V_u \le V_d \tag{4.1-5}
+$$
 
 여기서, <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">는 계수하중에 의한 단면 전단력이며, <img src="../../assets/3e62125fb4fe69cca5e70e82ca3d5e72769db6b5d4d16e86fe57a982f60b57d1.gif" alt="KCSC image">는 검증단면의 설계전단강도이다.
 
 (2) 전단보강철근이 없는 부재의 설계전단강도 <img src="../../assets/3e62125fb4fe69cca5e70e82ca3d5e72769db6b5d4d16e86fe57a982f60b57d1.gif" alt="KCSC image">는 4.1.2.2에 규정된 전단보강철근이 없는 부재의 콘크리트 설계전단강도 <img src="../../assets/02abac11862e7552106c8c4775f7f61e017c9866717e2acfb61517f1f608e961.gif" alt="KCSC image"> 값으로 하여야 한다.
 
-<img src="../../assets/b447a1e9398ee189527804e0284b9c6549d875570c71822a9e8fa7541837d37f.gif" alt="KCSC image">                        (4.1-6a)
+$$
+V_d = V_{cd} \tag{4.1-6a}
+$$
 
 (3) 전단보강철근이 배치된 부재의 설계전단강도 <img src="../../assets/3e62125fb4fe69cca5e70e82ca3d5e72769db6b5d4d16e86fe57a982f60b57d1.gif" alt="KCSC image">는 4.1.2.3에 규정된 전단보강철근의 항복을 기준으로 정한 설계전단강도 <img src="../../assets/dc2447a7fdeb990db16e0a313db121e9f9943dc43e00cbb772b7b481b7ac0120.gif" alt="KCSC image"> 값으로 하여야 한다. 이때 <img src="../../assets/dc2447a7fdeb990db16e0a313db121e9f9943dc43e00cbb772b7b481b7ac0120.gif" alt="KCSC image">의 값은 콘크리트 스트럿의 압축 파괴를 기준으로 정한 최대설계전단강도 <img src="../../assets/75d4df8864a88fb9798f2553fed8021899dbb79a47a3fd26c88753a06366f8b9.gif" alt="KCSC image">를 초과하지 않아야 한다. 즉,
 
-<img src="../../assets/902c17c13c35ddb0ee45df8ad26fc58cc46e75d0363f5d3226d9e82a4890433b.gif" alt="KCSC image">                    (4.1-6b)
+$$
+V_d = V_{sd} \le V_{d,\max} \tag{4.1-6b}
+$$
 
 (4) 깊이가 변하는 부재의 경사진 상현재와 하현재에 작용하는 힘의 수직 성분과 프리스트레스트 부재의 경사진 긴장력의 수직 성분을 설계전단강도에 추가할 수 있다.
 
 (5) 작용 계수하중에 의한 단면의 전단력 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 콘크리트 설계전단강도 <img src="../../assets/02abac11862e7552106c8c4775f7f61e017c9866717e2acfb61517f1f608e961.gif" alt="KCSC image">보다 작은 구간에는 전단철근량 계산이 불필요하다. 이러한 경우에는 4.6.2에 따른 최소전단철근량을 배치하여야 한다.
 
-(6) 작용 계수하중에 의한 단면의 전단력 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 콘크리트 설계전단강도 <img src="../../assets/02abac11862e7552106c8c4775f7f61e017c9866717e2acfb61517f1f608e961.gif" alt="KCSC image">보다 큰 구간에는 4.1.2.3의 규정에 따라 충분한 전단철근을 배치하여 <img src="../../assets/8e2e84241ba2a24a3cd51f6c0d02623fee2641144f5f512585db6dca2278c235.gif" alt="KCSC image">가 되도록 하여야 한다.
+(6) 작용 계수하중에 의한 단면의 전단력 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 콘크리트 설계전단강도 <img src="../../assets/02abac11862e7552106c8c4775f7f61e017c9866717e2acfb61517f1f608e961.gif" alt="KCSC image">보다 큰 구간에는 4.1.2.3의 규정에 따라 충분한 전단철근을 배치하여 $`V_u \le V_d`$가 되도록 하여야 한다.
 
 (7) 부재의 어느 구간에서도 작용 전단력 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">는 설계최대전단강도 <img src="../../assets/75d4df8864a88fb9798f2553fed8021899dbb79a47a3fd26c88753a06366f8b9.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
@@ -2019,9 +2085,13 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (1) 전단철근이 없는 부재의 설계전단강도 <img src="../../assets/02abac11862e7552106c8c4775f7f61e017c9866717e2acfb61517f1f608e961.gif" alt="KCSC image">는 식 (4.1-7)로 산정하여야 하며, 이 값은 식 (4.1-8)로 계산한 최소설계전단강도 <img src="../../assets/35f709054f997d07897490004f0a81517c9fe2482970f786385ea62965120a33.gif" alt="KCSC image"> 보다 작게 취할 필요는 없다.
 
-<img src="../../assets/e463a0ee0f811e6459cd22ae5db0d6f55e4eb5111de87fd4c2263e8e6572c657.gif" alt="KCSC image">             (4.1-7)
+$$
+V_{cd} = [0.85 \phi_c \kappa (\rho f_{ck})^{1/3} + 0.15 f_n] b_w d \tag{4.1-7}
+$$
 
-<img src="../../assets/274898ac893388bc682dd5ca683a538f2094eab32a480a906390750ee1aad0c3.gif" alt="KCSC image">               (4.1-8)
+$$
+V_{cd,\min} = (0.4 \phi_c f_{ctk} + 0.15 f_n) b_w d \tag{4.1-8}
+$$
 
 여기서, <img src="../../assets/7e237ca36b16391d29431e9dc3cd4e6adc480b79a4592de29a87f9905707db01.gif" alt="KCSC image">= 콘크리트 재료계수로 표 1.4-1에 정해진 값
 
@@ -2047,7 +2117,9 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (2) 전단철근이 없는 프리스트레스트 부재에서 휨균열이 발생한 구간의 설계전단강도는 식 (4.1-7)을 이용하여 구한다. 그러나 전단설계를 위한 하중배치에서 계수하중에 의한 휨모멘트가 균열모멘트보다 작아서 휨균열이 발생하지 않는 구간의 전단강도는 식 (4.1-9)로 산정하여야 한다.
 
-<img src="../../assets/10440da3f8c6187a4b46888e69d7fb5849e0e4e4f4003b2b87792dcec8692f5a.gif" alt="KCSC image">             (4.1-9)
+$$
+V_{cd} = \frac{I \cdot b_w}{Q} \sqrt{(\phi_c f_{ctk})^2 + \alpha_l f_n \phi_c f_{ctk}} \tag{4.1-9}
+$$
 
 여기서, <img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">  = 단면2차모멘트
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{RH} = \\begin{cases} -1.55 [1 - (RH/100)^3] (40\\% \\le RH < 99\\%) \\\\ 0.25 (RH \\ge 99\\%) \\end{cases}"
+}

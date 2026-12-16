@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{H,T} = \\exp \\left[ \\frac{1,500}{273 + T} - 5.12 \\right] \\beta_H"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_{cd} = \\frac{I \\cdot b_w}{Q} \\sqrt{(\\phi_c f_{ctk})^2 + \\alpha_l f_n \\phi_c f_{ctk}}"
+}

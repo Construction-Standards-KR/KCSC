@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_c = f_{cm} \\left[ \\frac{k(\\varepsilon_c / \\varepsilon_{co,r}) - (\\varepsilon_c / \\varepsilon_{co,r})^2}{1 + (k-2)(\\varepsilon_c / \\varepsilon_{co,r})} \\right]"
+}
