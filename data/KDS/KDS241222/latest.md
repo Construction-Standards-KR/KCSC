@@ -78,7 +78,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/f67dfe18d66647632119b6e335aca56f0986a92b6fe5dabac5035058eb032a12.gif" alt="KCSC image">           =항로이탈의 기본율 (4.17.3.5)
 
-·<img src="../../assets/4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif" alt="KCSC image">           =항력계수(원형파일인 경우 : 1.0) (4.9.4)
+·$`C_D`$           =항력계수(원형파일인 경우 : 1.0) (4.9.4)
 
 ·<img src="../../assets/eb1a05ae5bc7cc8cbf78033bc4a97979de3f755cc7891c52fcf49b8cf101f592.gif" alt="KCSC image">           =관성계수(원형파일인 경우 : 2.0) (4.9.4)
 
@@ -552,7 +552,7 @@ $$
 
 <img src="../../assets/925ff9129c9a8831d72a0a7241de57f56a55e656b379acaf9fe2158eb113f211.gif" alt="KCSC image">      =물의 밀도
 
-<img src="../../assets/4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif" alt="KCSC image">     =항력계수 (원형파일인 경우 : 1.0)
+$`C_D`$     =항력계수 (원형파일인 경우 : 1.0)
 
 <img src="../../assets/eb1a05ae5bc7cc8cbf78033bc4a97979de3f755cc7891c52fcf49b8cf101f592.gif" alt="KCSC image">     =관성계수 (원형파일인 경우 : 2.0)
 

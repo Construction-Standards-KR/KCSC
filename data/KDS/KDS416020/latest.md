@@ -126,7 +126,7 @@ $$
 
 <img src="../../assets/941f869f9de0ba1fbb5d7d514048e98e1563e91c63c93116741cf7cfc2b86096.gif" alt="KCSC image"> ：앵커볼트의 인장항복응력(MPa)
 
-(2) 면적 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">는 식 (4.1-9)이나 식 (4.1-10) 중 작은 값이 되며, 인접한 앵커볼트의 투영면적이 겹쳐질 때, 각 앵커볼트 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">의 겹침면적은 절반으로 감소시켜야 한다.
+(2) 면적 $`A_p`$는 식 (4.1-9)이나 식 (4.1-10) 중 작은 값이 되며, 인접한 앵커볼트의 투영면적이 겹쳐질 때, 각 앵커볼트 $`A_p`$의 겹침면적은 절반으로 감소시켜야 한다.
 
 $$
 A_p = \pi l_b^2 \tag{4.1-9}
@@ -372,7 +372,7 @@ $$
 
 #### 4.3.8 휨부재의 허용전단응력
 
-(1) 전단보강근이 없을 때, 휨부재의 허용전단응력 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">는 다음 식과 같다.
+(1) 전단보강근이 없을 때, 휨부재의 허용전단응력 $`F_v`$는 다음 식과 같다.
 
 <img src="../../assets/e30568dbadd5718237eb7e3bb0dba893301980a9948d4a8a08cd9a31b77d623d.gif" alt="KCSC image">  (최대：0.345 MPa)             (4.3-9)
 
@@ -382,7 +382,7 @@ $$
 
 #### 4.3.9 전단벽의 허용전단응력
 
-(1) 면내 휨모멘트에 대한 철근배근된 조적전단벽이 조적재만으로 발휘하는 전단벽의 허용전단응력 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">는 다음 식과 같다.
+(1) 면내 휨모멘트에 대한 철근배근된 조적전단벽이 조적재만으로 발휘하는 전단벽의 허용전단응력 $`F_v`$는 다음 식과 같다.
 
 <img src="../../assets/0bc9627e4a7a7e19ef1afd7ab0f3718d226d0ba61256416b4c54e7cdfd75fdc0.gif" alt="KCSC image">일 때,
 
@@ -402,7 +402,7 @@ $$
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image"> ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
-(2) 모든 전단력을 전단보강근이 저항하도록 설계된 경우 전단벽의 허용전단응력 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">는
+(2) 모든 전단력을 전단보강근이 저항하도록 설계된 경우 전단벽의 허용전단응력 $`F_v`$는
 
 <img src="../../assets/0bc9627e4a7a7e19ef1afd7ab0f3718d226d0ba61256416b4c54e7cdfd75fdc0.gif" alt="KCSC image">일 때,
 
@@ -550,7 +550,7 @@ $$
 f_v = \frac{V}{b j d} \tag{4.3-29}
 $$
 
-(2) T형 또는 I형 단면을 가진 부재에서 <img src="../../assets/8e4e81cb5dc146478960d39c26aac998d5ce22e7377e6e6a46026422e26c88ae.gif" alt="KCSC image">을 <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">대신 쓴다. 식 (4.3-28)에 의해 산정한 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image">가 조적조의 허용전단응력 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">를 초과하는 경우 전단보강근을 배근해야 한다. 길이방향철근에 수직으로 놓여지는 전단철근의 소요단면적은 다음과 같이 산정된다.
+(2) T형 또는 I형 단면을 가진 부재에서 <img src="../../assets/8e4e81cb5dc146478960d39c26aac998d5ce22e7377e6e6a46026422e26c88ae.gif" alt="KCSC image">을 <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">대신 쓴다. 식 (4.3-28)에 의해 산정한 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image">가 조적조의 허용전단응력 $`F_v`$를 초과하는 경우 전단보강근을 배근해야 한다. 길이방향철근에 수직으로 놓여지는 전단철근의 소요단면적은 다음과 같이 산정된다.
 
 $$
 A_v = \frac{s V}{F_s d} \tag{4.3-30}
@@ -604,7 +604,7 @@ $$
 
 #### 4.4.6 휨부재의 허용전단응력
 
-(1) 휨부재의 허용전단응력 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">은 다음 식과 같다.
+(1) 휨부재의 허용전단응력 $`F_v`$은 다음 식과 같다.
 
 <img src="../../assets/d17413e9e97ebbb87be7669657970ac5f6928bd4144d2a44febe32ad85af1829.gif" alt="KCSC image">  (최대：0.345 MPa)             (4.4-5)
 

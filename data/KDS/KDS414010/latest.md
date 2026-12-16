@@ -124,9 +124,9 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ### 1.5 기호의 정의
 
-<img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">  ：합성단면의 콘크리트 단면적, mm2
+$`A_c`$  ：합성단면의 콘크리트 단면적, mm2
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">  ：합성단면의 강재 단면적, mm2
+$`A_s`$  ：합성단면의 강재 단면적, mm2
 
 <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image"> ：합성단면의 철근 단면적, mm2
 
@@ -474,7 +474,7 @@ $$
 P_{d,\max} = 0.8 \left[ \phi_s F_y A_s + \phi_r f_{yr} A_{sr} + \phi_c 0.85 f_{ck} A_c \right] \tag{4.3-9}
 $$
 
-여기서, <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">, <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image"> 및 <img src="../../assets/5ef36ff14586c0acb3d45a6d7cae82756864ce2fdef9cf995fa9878e108b4c88.gif" alt="KCSC image">는 각각 합성단면에 사용된 강재, 철근 및 콘크리트의 단면적이다.
+여기서, $`A_s`$, <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image"> 및 <img src="../../assets/5ef36ff14586c0acb3d45a6d7cae82756864ce2fdef9cf995fa9878e108b4c88.gif" alt="KCSC image">는 각각 합성단면에 사용된 강재, 철근 및 콘크리트의 단면적이다.
 
 (4) (2)와 (3)에 의하여 결정된 합성단면의 설계압축강도(<img src="../../assets/522462284e8248e9444e661c88885b2d6365285e4a297d5ecd432f86befd68a6.gif" alt="KCSC image">)와 설계휨강도(<img src="../../assets/ed99243ff9de82b308ba9b48c13bf9e511d081b15b64fade631905bff7c14353.gif" alt="KCSC image">)에는 강도감소계수를 고려하지 않는다.
 

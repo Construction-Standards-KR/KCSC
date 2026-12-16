@@ -234,7 +234,7 @@ $$
 
 <img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">      =지역 연 평균 기온(℃)
 
-<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif" alt="KCSC image">     =기준온도, 확산계수 측정실험 시 온도로 한다(일반적으로 <img src="../../assets/4760cb95f2f2a7cb802cd1853aae95fe562eb44e8dd078e934edb217a78e7abf.gif" alt="KCSC image">).
+$`T_0`$     =기준온도, 확산계수 측정실험 시 온도로 한다(일반적으로 <img src="../../assets/4760cb95f2f2a7cb802cd1853aae95fe562eb44e8dd078e934edb217a78e7abf.gif" alt="KCSC image">).
 
 <img src="../../assets/a7e77eaebd2fb39d3176f6f3c93266f1a8563b04e6d927faa23077a6d081a5da.gif" alt="KCSC image">     =비례상수, 실험값이 없는 경우 아래와 같이 가정할 수 있다.
 

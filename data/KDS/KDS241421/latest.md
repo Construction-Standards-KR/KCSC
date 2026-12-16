@@ -66,35 +66,35 @@ captured_blocks_sha256: "92f3a2c8089e65adaf1cf237997bc6d78f27feb0d9a95ea32cdbb1f
 
 (1) 이 기준에서 사용된 기호들은 ISO 3898:1987에 주어진 일반적인 기호들과 이들로부터 유도된 것에 근거한다.
 
-<img src="../../assets/1a2dda525829059582e958ea2da9ab0f1635f91f7b5ba06acd7def0eef48c4c9.gif" alt="KCSC image"> = 플랜지에 배치되는 횡방향 휨인장 철근량(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{bf}`$ = 플랜지에 배치되는 횡방향 휨인장 철근량($`\text{mm}^2`$)
 
-<img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">  = 콘크리트 단면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_c`$  = 콘크리트 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/d9672a128f11f6957c835fbe073581511ad5bbe9b865d7830435f3322bf63569.gif" alt="KCSC image"> = 콘크리트 단면에서 외부 둘레로 둘러싸인 면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{cp}`$ = 콘크리트 단면에서 외부 둘레로 둘러싸인 면적($`\text{mm}^2`$)
 
-<img src="../../assets/a115f46aea84916a1fd975198d0f8446d5d6d437baa91769bfe719cfef6d1988.gif" alt="KCSC image"> = 인장 영역의 콘크리트 인장 단면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{ct}`$ = 인장 영역의 콘크리트 인장 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/a51e3dcc47e6d50f0a30ba3181e44263906a67d3de8c215ad90506c4e3bb9f18.gif" alt="KCSC image"> = 인장 영역의 콘크리트 유효 인장 단면적(그림 4.2-1 참조)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{cte}`$ = 인장 영역의 콘크리트 유효 인장 단면적(그림 4.2-1 참조)($`\text{mm}^2`$)
 
-<img src="../../assets/ba984ef9ff529a879001458221868fca2ff5edec300a7e600bea5302cf59d8c4.gif" alt="KCSC image"> = 지압력이 작용하는 재하 면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{c0}`$ = 지압력이 작용하는 재하 면적($`\text{mm}^2`$)
 
-<img src="../../assets/a972121c22bd0ed6c9c1ccb8a3bc0eadc87754dd3048c47cef96a0d17ce36143.gif" alt="KCSC image"> = 지압강도를 계산하는데 사용하는 면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{c1}`$ = 지압강도를 계산하는데 사용하는 면적($`\text{mm}^2`$)
 
-<img src="../../assets/ec53d4048642f2024c616254842292b1f3bddcba4902db1a306447f1bab43543.gif" alt="KCSC image">  = 전단류의 중심선으로 구획된 면적(그림 4.1-8 참조)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_0`$  = 전단류의 중심선으로 구획된 면적(그림 4.1-8 참조)($`\text{mm}^2`$)
 
-<img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">  = 프리스트레스 강재의 면적(량)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_p`$  = 프리스트레스 강재의 면적(량)($`\text{mm}^2`$)
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">  = 인장 철근 단면적(량)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_s`$  = 인장 철근 단면적(량)($`\text{mm}^2`$)
 
-<img src="../../assets/ea7ca51ea4c2fa3a073870b18d319477c2eb1daa7b8de4bfda91f1eff5986798.gif" alt="KCSC image"> = 부재의 종방향의 배치한 철근량(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{s1}`$ = 부재의 종방향의 배치한 철근량($`\text{mm}^2`$)
 
-<img src="../../assets/ba770211a1a11f831ebce04d5048ba9fb5f4992d63095c6c9bb3338416ef6054.gif" alt="KCSC image">= 최소 인장철근량(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{s,\min}`$= 최소 인장철근량($`\text{mm}^2`$)
 
-<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">  = 전단철근 면적(량)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_v`$  = 전단철근 면적(량)($`\text{mm}^2`$)
 
-<img src="../../assets/3c4423dcd11b6306483d0e8f15e8b57b16c6e286059aa6b08194031aa33a28eb.gif" alt="KCSC image"> = 플랜지에 배치되는 종방향 전단철근 면적(량)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{vf}`$ = 플랜지에 배치되는 종방향 전단철근 면적(량)($`\text{mm}^2`$)
 
-<img src="../../assets/6f9cb553b84a15281781f57b38760095a30ec3df7f90ae558eb71926321394df.gif" alt="KCSC image">= 최대 전단철근면적(량)(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_{v,\max}`$= 최대 전단철근면적(량)($`\text{mm}^2`$)
 
 <img src="../../assets/37e38b8a12a93ab1c357d30ba06cd04635a46937dd4658b4f2ebe56c3970dbd8.gif" alt="KCSC image"> = 장기 거동을 반영한 콘크리트의 유효탄성계수
 
@@ -220,9 +220,9 @@ $`a`$   = 전단경간, 즉 받침부 내면과 집중하중점 사이 거리
 
 $`n`$   = 콘크리트 탄성계수비
 
-<img src="../../assets/0b38170ce92513f44498f79d7143bf3f1141d4d689ec161807cfa68054b6a0cd.gif" alt="KCSC image">  = 면적 <img src="../../assets/d9672a128f11f6957c835fbe073581511ad5bbe9b865d7830435f3322bf63569.gif" alt="KCSC image">를 가지는 콘크리트 단면의 둘레 길이(mm)
+<img src="../../assets/0b38170ce92513f44498f79d7143bf3f1141d4d689ec161807cfa68054b6a0cd.gif" alt="KCSC image">  = 면적 $`A_{cp}`$를 가지는 콘크리트 단면의 둘레 길이(mm)
 
-<img src="../../assets/f7b8e102338ed8141edfb7fab9ae714661dcfbeb6b27e72d069711732336cb93.gif" alt="KCSC image">  = 면적 <img src="../../assets/ec53d4048642f2024c616254842292b1f3bddcba4902db1a306447f1bab43543.gif" alt="KCSC image">를 가지는 콘크리트 단면적의 둘레 길이(mm)
+<img src="../../assets/f7b8e102338ed8141edfb7fab9ae714661dcfbeb6b27e72d069711732336cb93.gif" alt="KCSC image">  = 면적 $`A_0`$를 가지는 콘크리트 단면적의 둘레 길이(mm)
 
 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">   = 단면의 회전 반경 또는 부재의 기하적 곡률 반경
 
@@ -1356,7 +1356,7 @@ $$
 
 <img src="../../assets/ebc84c157e93a4b71c0f60812754fc9967da399f6bcc56bc07fbe2b5c2819306.gif" alt="KCSC image">개념부재치수(mm)<img src="../../assets/ec4f59534f69db15476ff526334d85cb4d33a4ac44a5db35a933b7823c3faffc.gif" alt="KCSC image">
 
-<img src="../../assets/d063ce64fa4ea27e402575af86653ca4e84fb6cc1d0cd04848819447954e39fd.gif" alt="KCSC image">단면적 <img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">의 둘레 중에서 수분이 외기로 확산되는 둘레길이(mm)
+<img src="../../assets/d063ce64fa4ea27e402575af86653ca4e84fb6cc1d0cd04848819447954e39fd.gif" alt="KCSC image">단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이(mm)
 
 <img src="../../assets/7cadc607c43f47b6452dc2d59331c2f37ed62175c051213084ce5233aa931efd.gif" alt="KCSC image">은 식 (3.1-1)을 따른다.
 
@@ -2459,7 +2459,7 @@ $$
 
 여기서, <img src="../../assets/8656c364b9e56a60b4fad3d0eba9e729b04498ec13b4e133b8b7e6b7367e0fe9.gif" alt="KCSC image"> = 작용 계수하중에 의한 비틀림모멘트
 
-<img src="../../assets/ec53d4048642f2024c616254842292b1f3bddcba4902db1a306447f1bab43543.gif" alt="KCSC image"> = 속빈 공간을 포함하는, 벽체의 중심선으로 둘러싸인 면적
+$`A_0`$ = 속빈 공간을 포함하는, 벽체의 중심선으로 둘러싸인 면적
 
 <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> = 벽을 따라 흐르는 전단류
 
@@ -2826,21 +2826,21 @@ $$
 
 (1) 부분 영역에 큰 압축력이 작용하는 지압부에서는 콘크리트의 국부적 압축 파괴와 횡방향 파열 인장 한계를 검증하여야 한다.
 
-(2) 등분포 하중이 면적 <img src="../../assets/ba984ef9ff529a879001458221868fca2ff5edec300a7e600bea5302cf59d8c4.gif" alt="KCSC image">에 작용할 경우의 설계지압강도 <img src="../../assets/5f9260f8ce5d007d771d3a6030309e6605e6bd9050e5687dcbb07910d1ae2101.gif" alt="KCSC image">는 식 (4.1-58)로 산정할 수 있다.
+(2) 등분포 하중이 면적 $`A_{c0}`$에 작용할 경우의 설계지압강도 <img src="../../assets/5f9260f8ce5d007d771d3a6030309e6605e6bd9050e5687dcbb07910d1ae2101.gif" alt="KCSC image">는 식 (4.1-58)로 산정할 수 있다.
 
 $$
 F_d = \phi_c(0.85f_{ck})A_{c0}\sqrt{\frac{A_{c1}}{A_{c0}}} \le 3.0\phi_c(0.85f_{ck})A_{c0} \tag{4.1-58}
 $$
 
-여기서, <img src="../../assets/ba984ef9ff529a879001458221868fca2ff5edec300a7e600bea5302cf59d8c4.gif" alt="KCSC image"> = 지압력 재하 면적(그림 4.1-14 참조)
+여기서, $`A_{c0}`$ = 지압력 재하 면적(그림 4.1-14 참조)
 
-<img src="../../assets/a972121c22bd0ed6c9c1ccb8a3bc0eadc87754dd3048c47cef96a0d17ce36143.gif" alt="KCSC image">은 <img src="../../assets/ba984ef9ff529a879001458221868fca2ff5edec300a7e600bea5302cf59d8c4.gif" alt="KCSC image">와 같은 형상을 가지는 최대 설계 분포 면적으로 다음 조건을 만족하여야 한다.
+$`A_{c1}`$은 $`A_{c0}`$와 같은 형상을 가지는 최대 설계 분포 면적으로 다음 조건을 만족하여야 한다.
 
 ① 하중 작용 방향의 분포 높이는 그림 4.1-14에 보인 조건을 만족하여야 한다.
 
-② 분포 면적 <img src="../../assets/a972121c22bd0ed6c9c1ccb8a3bc0eadc87754dd3048c47cef96a0d17ce36143.gif" alt="KCSC image">의 중심은 재하 면적 <img src="../../assets/ba984ef9ff529a879001458221868fca2ff5edec300a7e600bea5302cf59d8c4.gif" alt="KCSC image">의 중심을 지나는 작용선상에 있어야 한다.
+② 분포 면적 $`A_{c1}`$의 중심은 재하 면적 $`A_{c0}`$의 중심을 지나는 작용선상에 있어야 한다.
 
-③ 콘크리트 표면에 두개 이상의 압축력이 작용할 때 분포 면적 <img src="../../assets/a972121c22bd0ed6c9c1ccb8a3bc0eadc87754dd3048c47cef96a0d17ce36143.gif" alt="KCSC image">은 겹칠 수 없다.
+③ 콘크리트 표면에 두개 이상의 압축력이 작용할 때 분포 면적 $`A_{c1}`$은 겹칠 수 없다.
 
 (3) 설계지압강도 <img src="../../assets/5f9260f8ce5d007d771d3a6030309e6605e6bd9050e5687dcbb07910d1ae2101.gif" alt="KCSC image"> 값은 하중이 재하면에 균등하게 재하되지 않거나, 높은 전단력이 작용하는 경우 감소시켜야 한다.
 
@@ -3152,7 +3152,7 @@ E</td>
 
 (1) 인장응력이 유발되는 영역으로 균열제어가 필요한 부재에는 최소철근량을 배치하여야 한다. 이때 소요 최소철근량은 균열 직전의 콘크리트 인장력과 균열 직후의 철근 인장력이 같다는 평형조건으로 산정할 수 있는데, 철근 인장응력은 항복응력이나 필요 시 항복응력 보다 낮은 응력을 허용할 수 있다.
 
-(2) 상세 계산에 의해 보다 작은 최소 철근량이 요구되지 않을 경우, 콘크리트 인장 영역 내의 소요 최소 철근량 <img src="../../assets/ba770211a1a11f831ebce04d5048ba9fb5f4992d63095c6c9bb3338416ef6054.gif" alt="KCSC image">은 식 (4.2-1)로 산정하여야 한다.
+(2) 상세 계산에 의해 보다 작은 최소 철근량이 요구되지 않을 경우, 콘크리트 인장 영역 내의 소요 최소 철근량 $`A_{s,\min}`$은 식 (4.2-1)로 산정하여야 한다.
 
 $$
 A_{s,\min} = k_{c} k A_{ct} \frac{f_{ct}}{f_{s}} \tag{4.2-1}
@@ -3195,7 +3195,7 @@ $$
 
 중간값은 위 두 값 사이를 보간하여 사용할 수 있다.
 
-(3) 부착된 프리스트레스 긴강재 중심으로부터 거리 150mm 이내의 사각형 단면 내에 필요한 최소 철근량은 <img src="../../assets/64b45d1406a5e8d1fb2cdc935ae0c43e3a25ae3a2c3ec1211e5fc442752b85c3.gif" alt="KCSC image">만큼 감소시킬 수 있다. 여기서 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">는 프리스트레스 긴강재의 단면적이고, <img src="../../assets/b0489eae02d382d29e2fb34175d132d1a8ef2b1d09a3d5ca451c85070a5d4380.gif" alt="KCSC image">은 철근과 긴장재의 부착특성 및 지름의 차이에 따른 영향을 반영하기 위한 계수로 다음과 같이 계산한다.
+(3) 부착된 프리스트레스 긴강재 중심으로부터 거리 150mm 이내의 사각형 단면 내에 필요한 최소 철근량은 <img src="../../assets/64b45d1406a5e8d1fb2cdc935ae0c43e3a25ae3a2c3ec1211e5fc442752b85c3.gif" alt="KCSC image">만큼 감소시킬 수 있다. 여기서 $`A_p`$는 프리스트레스 긴강재의 단면적이고, <img src="../../assets/b0489eae02d382d29e2fb34175d132d1a8ef2b1d09a3d5ca451c85070a5d4380.gif" alt="KCSC image">은 철근과 긴장재의 부착특성 및 지름의 차이에 따른 영향을 반영하기 위한 계수로 다음과 같이 계산한다.
 
 $$
 \xi_{1} = \sqrt{\xi d_{b} / d_{p,eq}} \tag{4.2-2}
@@ -3434,9 +3434,9 @@ $$
 \rho_e = \frac{A_s + \xi_1^2 A_p}{A_{cte}} \tag{4.2-6}
 $$
 
-여기서, <img src="../../assets/a51e3dcc47e6d50f0a30ba3181e44263906a67d3de8c215ad90506c4e3bb9f18.gif" alt="KCSC image"> = 그림 4.2-1에 나타낸 콘크리트의 유효 인장면적으로 <img src="../../assets/799115367794a9ca4d9ce77c153b5a88c225f8c780770dfe6c9c76f68601d1dd.gif" alt="KCSC image">의 크기로 결정
+여기서, $`A_{cte}`$ = 그림 4.2-1에 나타낸 콘크리트의 유효 인장면적으로 <img src="../../assets/799115367794a9ca4d9ce77c153b5a88c225f8c780770dfe6c9c76f68601d1dd.gif" alt="KCSC image">의 크기로 결정
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image"> 및 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image"> = 콘크리트 유효 인장면적 내에 있는 철근 및 프리스트레싱 강재의 단면적
+$`A_s`$ 및 $`A_p`$ = 콘크리트 유효 인장면적 내에 있는 철근 및 프리스트레싱 강재의 단면적
 
 <img src="../../assets/799115367794a9ca4d9ce77c153b5a88c225f8c780770dfe6c9c76f68601d1dd.gif" alt="KCSC image">= 콘크리트 유효 인장깊이로 <img src="../../assets/684de13032842f307aeccc16ccd83946b60be257be4968691489b5ed9d2bf0fc.gif" alt="KCSC image">, <img src="../../assets/0c1c70595359a5214e1eb7d625cbca698d97e9403cc19f77e9bd09dd7b2e81d2.gif" alt="KCSC image">, <img src="../../assets/fdd1c5f96680a64d95cdebd1b51fed8d9e9fec7436a6fe90614c599e004a235a.gif" alt="KCSC image"> 중 가장 작은 값
 
@@ -3515,7 +3515,7 @@ $$
 
 <img src="../../assets/edf3d4e598681b3d3b76091855f96704593c9266b8f194630178e9e99e01cac0.gif" alt="KCSC image"> = 극한한계상태에서 중앙단면에 필요한 철근량
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image"> = 지간 중앙단면(캔틸레버의 경우 지지단)에 배치된 철근량
+$`A_s`$ = 지간 중앙단면(캔틸레버의 경우 지지단)에 배치된 철근량
 
 (3) 플랜지를 갖는 단면에서 플랜지 폭이 복부폭을 3배 이상 초과한다면, 위 식으로 구한 <img src="../../assets/3c63be07804d299ed3932a71f381123768f4bc0e755190f3190a1541d55efb91.gif" alt="KCSC image">값에 0.8을 곱해야 한다.
 
@@ -4889,7 +4889,7 @@ $$
 F_{btd} = l_{td} d_{b,t} \sigma_{td} \le F_{wd} \tag{4.5-6}
 $$
 
-여기서, <img src="../../assets/a023103ea488a3e3888d8f55c5961c0b405d95048497c7c61a2c1aa2fbbd4da1.gif" alt="KCSC image"> = 용접의 설계전단강도(항복력 <img src="../../assets/e71999a85cc357c9684bc6c6b79bbe36c43ca933674c7ba77dc54235acd0b995.gif" alt="KCSC image">에 계수를 곱하여 정한다. 예를 들어 <img src="../../assets/2662470c3d713c8f07d02df8e5388f5e268b34b963e54785537dd3755c56c8d3.gif" alt="KCSC image">, <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">는 정착철근의 단면적, <img src="../../assets/6bde0394f2538ff300bd36d27786929267df4f7d6f72de721b19f915ebc65507.gif" alt="KCSC image">는 설계 항복강도)
+여기서, <img src="../../assets/a023103ea488a3e3888d8f55c5961c0b405d95048497c7c61a2c1aa2fbbd4da1.gif" alt="KCSC image"> = 용접의 설계전단강도(항복력 <img src="../../assets/e71999a85cc357c9684bc6c6b79bbe36c43ca933674c7ba77dc54235acd0b995.gif" alt="KCSC image">에 계수를 곱하여 정한다. 예를 들어 <img src="../../assets/2662470c3d713c8f07d02df8e5388f5e268b34b963e54785537dd3755c56c8d3.gif" alt="KCSC image">, $`A_s`$는 정착철근의 단면적, <img src="../../assets/6bde0394f2538ff300bd36d27786929267df4f7d6f72de721b19f915ebc65507.gif" alt="KCSC image">는 설계 항복강도)
 
 <img src="../../assets/b56585c0fce12da5524155fc3ecf862643b20122b732dcd601a299dc233f2c18.gif" alt="KCSC image"> = 횡방향 철근의 설계길이
 
@@ -4989,7 +4989,7 @@ $$
 l_{0,min} > \max(0.3 \alpha_6 l_b ; 15 d_b ; 200 \text{ mm}) \tag{4.5-9}
 $$
 
-<img src="../../assets/c6b7cf128c49e402fbf72809d4c93a8bf33a1e8fb6dbbc1c262f794a892d4e9b.gif" alt="KCSC image">의 값들은 표 4.5-4와 같다. 그러나, <img src="../../assets/d2afcac7b002e63d07c1f9cbe508d2c5ce095e4432b7d6e08f44f4973940ed3a.gif" alt="KCSC image">의 계산에 있어서 <img src="../../assets/f6e347ac0019f6509ed5ba5b46b594a572bdfb51f1210d1e95a3ff4c15e65ddd.gif" alt="KCSC image">는 <img src="../../assets/1bf270786927e43df0a4e4523b33b277dfeb3b1e9e9219abe7504aeaf8c2fbfa.gif" alt="KCSC image">로 하여야 한다. <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">는 겹침이음철근 1개의 면적이다. <img src="../../assets/ca7afee27b7a4935a0a2ba1b88fbbf3674b99048f4a84d77deddf159ec2de192.gif" alt="KCSC image">는 필요 철근 단면적이며, <img src="../../assets/94b05aa27d468cd030f410a902a0038907255a97f3105dbf535f8ae4d8436c33.gif" alt="KCSC image">는 사용한 철근의 단면적이다.
+<img src="../../assets/c6b7cf128c49e402fbf72809d4c93a8bf33a1e8fb6dbbc1c262f794a892d4e9b.gif" alt="KCSC image">의 값들은 표 4.5-4와 같다. 그러나, <img src="../../assets/d2afcac7b002e63d07c1f9cbe508d2c5ce095e4432b7d6e08f44f4973940ed3a.gif" alt="KCSC image">의 계산에 있어서 <img src="../../assets/f6e347ac0019f6509ed5ba5b46b594a572bdfb51f1210d1e95a3ff4c15e65ddd.gif" alt="KCSC image">는 <img src="../../assets/1bf270786927e43df0a4e4523b33b277dfeb3b1e9e9219abe7504aeaf8c2fbfa.gif" alt="KCSC image">로 하여야 한다. $`A_s`$는 겹침이음철근 1개의 면적이다. <img src="../../assets/ca7afee27b7a4935a0a2ba1b88fbbf3674b99048f4a84d77deddf159ec2de192.gif" alt="KCSC image">는 필요 철근 단면적이며, <img src="../../assets/94b05aa27d468cd030f410a902a0038907255a97f3105dbf535f8ae4d8436c33.gif" alt="KCSC image">는 사용한 철근의 단면적이다.
 
 <img src="../../assets/cd550ffe62a64b27bb76b0d11ee4721a3c8adc101f88651753187f857ade4aa6.gif" alt="KCSC image">이지만 1.5를 넘어서는 안된다. 여기서, <img src="../../assets/cd7375825ad5a6d2bd4cbd1d182cccec70c83a4f5c811d8005a0e736f366fda5.gif" alt="KCSC image">은 고려하는 겹침길이의 중앙으로부터 0.65 <img src="../../assets/9856c010ae8b16c8d8124441ffa356022e66ff47b42cae51c64fee03610ce6d2.gif" alt="KCSC image">내에 겹침이음된 철근의 비이다.(그림 4.5-11참조) <img src="../../assets/4849b6494f5095ee2e8a43bd6b72571908cc0ba058632fc25be9c5e136d995df.gif" alt="KCSC image">의 값은 표 4.5-5에 주어져 있다.
 
@@ -5044,7 +5044,7 @@ $$
 
 ② 겹침이음 철근의 지름이 20mm 보다 작은 경우 또는 겹침이음철근의 비율이 어느 한 부분에서 25%보다 작은 경우에는, 전단철근이나 띠철근으로 배치된 횡방향 철근이 횡방향 인장력에 대해 충분하다고 가정할 수 있다.
 
-③겹침이음 철근의 지름이 20mm 이상인 경우, 횡방향 철근의 전체면적<img src="../../assets/bc1ba5954affa07dcebb58696901cc1b4f03fc50de60400fc36534106c7aee03.gif" alt="KCSC image">(겹침이음된 철근에 평행한 모든 횡방향 철근 단면적의 합)은 겹침이음된 철근 하나의 면적(<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">)보다 작아서는 안된다(<img src="../../assets/1e632bd0a38415ff5339aa104fa49ca6395ff78d8d229eee2d1d18b3596bc32d.gif" alt="KCSC image">).
+③겹침이음 철근의 지름이 20mm 이상인 경우, 횡방향 철근의 전체면적<img src="../../assets/bc1ba5954affa07dcebb58696901cc1b4f03fc50de60400fc36534106c7aee03.gif" alt="KCSC image">(겹침이음된 철근에 평행한 모든 횡방향 철근 단면적의 합)은 겹침이음된 철근 하나의 면적($`A_s`$)보다 작아서는 안된다(<img src="../../assets/1e632bd0a38415ff5339aa104fa49ca6395ff78d8d229eee2d1d18b3596bc32d.gif" alt="KCSC image">).
 
   횡방향 철근은 겹침이음 철근과 콘크리트 표면 사이에 겹침이음 철근의 방향에 수직으로 배치하여야 한다. 만약에 50% 이상의 철근이 한 지점에서 겹침이음되고 또한, 단면 내에서 이웃하는 겹침이음 사이의 거리(a)가 10<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이하라면(그림 4.5-10 참조) 횡방향 철근은 띠철근 또는 단면 내에 정착되는 U형 철근형태로 배치하여야 한다.
 
@@ -5312,7 +5312,7 @@ $$
 
 예외 경우
 
-① 플랜지가 인장상태인 정정 구조물에 대하여 철근의 단면적 <img src="../../assets/ba770211a1a11f831ebce04d5048ba9fb5f4992d63095c6c9bb3338416ef6054.gif" alt="KCSC image">은 위의 식 (4.6-1)과 식 (4.6-2)에서 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">와 <img src="../../assets/9e9a5e1d7d05da7ea38011a160d4881ce1621ab26e7d60305c333c6a84221f6f.gif" alt="KCSC image"> 중 작은 값을 대입하여 계산되는 단면적 이상으로 하여야 한다.
+① 플랜지가 인장상태인 정정 구조물에 대하여 철근의 단면적 $`A_{s,\min}`$은 위의 식 (4.6-1)과 식 (4.6-2)에서 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">와 <img src="../../assets/9e9a5e1d7d05da7ea38011a160d4881ce1621ab26e7d60305c333c6a84221f6f.gif" alt="KCSC image"> 중 작은 값을 대입하여 계산되는 단면적 이상으로 하여야 한다.
 
 ② 부재의 모든 단면에서 해석에 의해 필요한 철근량보다 1/3 이상 인장철근이 더 배치되는 경우는 위의 식을 따를 필요가 없다.
 
@@ -5928,7 +5928,7 @@ $$
 \frac{A_s f_y}{A_g f_{ck}} + \frac{A_{ps} f_{pu}}{A_g f_{ck}} \ge 0.135 \tag{4.6-20}
 $$
 
-여기서, <img src="../../assets/c53301a38832abb3ed606b614f43593c63dfbad0a27d55b1fbfef3b1754387ce.gif" alt="KCSC image"> = 겹침이음 위치가 아닌 일반 단면에서의 축방향 철근 단면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+여기서, <img src="../../assets/c53301a38832abb3ed606b614f43593c63dfbad0a27d55b1fbfef3b1754387ce.gif" alt="KCSC image"> = 겹침이음 위치가 아닌 일반 단면에서의 축방향 철근 단면적($`\text{mm}^2`$)
 
 (3) 다각형 단면 기둥의 경우 각 모서리에 최소한 1개의 축방향 철근이 배치되어야 하며, 원형 단면은 4개 이상의 축방향 철근을 배치하여야 한다.
 
@@ -6036,7 +6036,7 @@ $$
 
 ##### 4.6.8.2 수직 철근
 
-(1) 콘크리트의 비균열이 보장되거나, 극한한계상태에서 완전한 강도를 발휘하는 것이 증명되지 않는다면, 겹침이음 위치가 아닌 부분의 수직 철근량은 0.002<img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">∼0.04<img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">이어야 한다.
+(1) 콘크리트의 비균열이 보장되거나, 극한한계상태에서 완전한 강도를 발휘하는 것이 증명되지 않는다면, 겹침이음 위치가 아닌 부분의 수직 철근량은 0.002$`A_c`$∼0.04$`A_c`$이어야 한다.
 
 (2) 설계에서 최소철근량이 지배적인 경우, 최소철근량의 1/2을 벽체 각 표면에 배치하여야 한다.
 
@@ -6326,7 +6326,7 @@ $$
 
 여기서, <img src="../../assets/e64170d6d36a8789e81b1bdaa1e64f2cc8d25f6a91f7d886e8d2b69c17148069.gif" alt="KCSC image"> = 철근의 설계 항복강도, 140MPa 이하(MPa)
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image"> = 보의 단부에서 h/4 이내에 배치되는 횡방향 철근의 총면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+$`A_s`$ = 보의 단부에서 h/4 이내에 배치되는 횡방향 철근의 총면적($`\text{mm}^2`$)
 
 h = 프리캐스트 보의 높이(mm)
 
@@ -6439,13 +6439,13 @@ $$
 
 (1) 건조수축 및 온도변화에 대한 보강은 철근, 용접철선망 또는 프리스트레싱 긴장재를 사용할 수 있다.
 
-철근이나 용접철선망의 각 방향별 단면적 <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">는 다음 값을 만족하여야 한다.
+철근이나 용접철선망의 각 방향별 단면적 $`A_s`$는 다음 값을 만족하여야 한다.
 
 $$
 A_s \ge 0\cdot 75 A_g / f_y \tag{4.6-29}
 $$
 
-여기서, <img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image"> = 부재의 총 단면적(<img src="../../assets/8d1b083e958472560adbb24801f4d8f6bdf2c779a6b895f2aabea2f8b198e7df.gif" alt="KCSC image">)
+여기서, <img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image"> = 부재의 총 단면적($`\text{mm}^2`$)
 
 <img src="../../assets/e64170d6d36a8789e81b1bdaa1e64f2cc8d25f6a91f7d886e8d2b69c17148069.gif" alt="KCSC image"> = 철근의 설계기준항복강도(MPa)
 

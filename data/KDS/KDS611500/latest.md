@@ -188,11 +188,11 @@ captured_blocks_sha256: "0dee8eeeebb921c212b91c7d218308f0958723d9993dfbd7675692a
 H (m)</td>
 <td>
 토층 평균 전단파속도,
-<img src="../../assets/8e471f432302e0b0e1d334980ca19aa1621a899c8e268ae37cd99553e83337d9.gif" alt="KCSC image"> (m/s)</td>
+<code>V_{s,soil}</code> (m/s)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/8a9abdce2a848958c32acfc1287a47b8df9f8d0d2b0cbb100e4427c890f92806.gif" alt="KCSC image"></td>
+<code>S_1</code></td>
 <td>
 암반 지반</td>
 <td>
@@ -202,7 +202,7 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/490f586f9d351d07f2e598937909e9eac9cb159c542ac3c17fbb3d2ac46bdc85.gif" alt="KCSC image"></td>
+<code>S_2</code></td>
 <td>
 얕고 단단한 지반</td>
 <td rowspan="2">
@@ -212,7 +212,7 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/1e47e7a155fda162188ef62772b87ac879cf6e2a695fdb302f10eb9e28a9768d.gif" alt="KCSC image"></td>
+<code>S_3</code></td>
 <td>
 얕고 연약한 지반</td>
 <td>
@@ -220,7 +220,7 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/c8327cb8c0642aa345f212e041f704c67fffea847135cb05e30e9d9b95eb7bf8.gif" alt="KCSC image"></td>
+<code>S_4</code></td>
 <td>
 깊고 단단한 지반</td>
 <td rowspan="2">
@@ -230,7 +230,7 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/a6afd36b0fe356ff1768a2974ec1bb07d33291f442952d440dc7dc112b567333.gif" alt="KCSC image"></td>
+<code>S_5</code></td>
 <td>
 깊고 연약한 지반</td>
 <td>
@@ -238,14 +238,14 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/0e424b11678f9b656d22b24a44d88572b78fc78eaafe09076046854836c9dbf6.gif" alt="KCSC image"></td>
+<code>S_6</code></td>
 <td colspan="3">
 부지 고유의 특성 평가 및 지반응답해석이 요구되는 지반</td>
 </tr>
 </tbody>
 </table>
 
-※ 기반암 깊이와 무관하게 토층 평균 전단파속도가 120 m/s 이하인 지반은  <img src="../../assets/a6afd36b0fe356ff1768a2974ec1bb07d33291f442952d440dc7dc112b567333.gif" alt="KCSC image">지반으로 분류
+※ 기반암 깊이와 무관하게 토층 평균 전단파속도가 120 m/s 이하인 지반은  $`S_5`$지반으로 분류
 
 주 1) 전단파속도 760 m/s 이상을 나타내는 지층
 
@@ -253,9 +253,9 @@ H (m)</td>
 
 ① 설계지반운동의 특성은 &lt;그림 4.3-1&gt;, &lt;그림4.3-2&gt;, &lt;그림 4.3-3&gt;과 같이 표준설계응답스펙트럼으로 표현하며, 지상구조물은 가속도응답스펙트럼(&lt;그림 4.3-1&gt;과 &lt;그림 4.3-3&gt;)을, 지중구조물은 속도응답스펙트럼(&lt;그림 4.3-2&gt;)을 적용한다.
 
-② 암반지반(<img src="../../assets/8a9abdce2a848958c32acfc1287a47b8df9f8d0d2b0cbb100e4427c890f92806.gif" alt="KCSC image">지반) 설계지반운동의 표준설계응답스펙트럼
+② 암반지반($`S_1`$지반) 설계지반운동의 표준설계응답스펙트럼
 
-가. 암반지반인 <img src="../../assets/8a9abdce2a848958c32acfc1287a47b8df9f8d0d2b0cbb100e4427c890f92806.gif" alt="KCSC image">의 5% 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼과 속도 표준설계응답스펙트럼은 각각 &lt;그림 4.3-1&gt; 및 &lt;표 4.3-2&gt;과 &lt;그림 4.3-2&gt; 및 &lt;표 4.3-2&gt;으로 정의한다.
+가. 암반지반인 $`S_1`$의 5% 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼과 속도 표준설계응답스펙트럼은 각각 &lt;그림 4.3-1&gt; 및 &lt;표 4.3-2&gt;과 &lt;그림 4.3-2&gt; 및 &lt;표 4.3-2&gt;으로 정의한다.
 
 <img src="../../assets/000cc6a928f56c6559dd0d4cf8a0a2f0ea2b5ba8be8752d084fe6e50ca3da79f.png" alt="KCSC image">
 
@@ -274,18 +274,18 @@ H (m)</td>
 <td rowspan="2">
 구분</td>
 <td rowspan="2">
-<img src="../../assets/34e7d3298bc04bd8ea3ca2596021aa4679bf07600d082e7ad751c3588abfb3e7.gif" alt="KCSC image">
+<code>\alpha_A</code>
 (단주기스펙트럼증폭계수)</td>
 <td colspan="3">
 전이주기(sec)</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif" alt="KCSC image"></td>
+<code>T_0</code></td>
 <td>
-<img src="../../assets/b2412b0a776dd0e2c682db3b226c13ec5c50175ab59319a3e5e44414c9484798.gif" alt="KCSC image"></td>
+<code>T_S</code></td>
 <td>
-<img src="../../assets/3aa5928417f95e5b4b125086103482b6f35ad6e5af7c4b662e1022bec21ec6d1.gif" alt="KCSC image"></td>
+<code>T_L</code></td>
 </tr>
 <tr>
 <td>
@@ -304,11 +304,11 @@ H (m)</td>
 
 나. 5% 감쇠비에 수직설계지반운동의 가속도 표준설계응답스펙트럼은 가.에 있는 수평설계지반운동의 가속도 표준설계스펙트럼과 동일한 형상을 가지며, 최대 유효 수평지반가속도에 대한 최대 유효 수직지반가속도의 비는 0.77이다.
 
-다. 수평 및 수직 설계지반운동의 가속도 표준설계응답스펙트럼과 수평 속도 표준설계응답스펙트럼의 감쇠비(ζ, %단위)에 따른 스펙트럼 형상은 &lt;표 4.3-3&gt;에 제시한 감쇠보정계수 <img src="../../assets/dc6507b1045a3fc6b3f94ded1d718640892da5cb3ffe8d62d7e7715d1cab8ff9.gif" alt="KCSC image">를 표준설계응답스펙트럼에 곱해서 구할 수 있다. 단, 감쇠비가 0.5%보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다.
+다. 수평 및 수직 설계지반운동의 가속도 표준설계응답스펙트럼과 수평 속도 표준설계응답스펙트럼의 감쇠비(ζ, %단위)에 따른 스펙트럼 형상은 &lt;표 4.3-3&gt;에 제시한 감쇠보정계수 $`C_D`$를 표준설계응답스펙트럼에 곱해서 구할 수 있다. 단, 감쇠비가 0.5%보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다.
 
 <table>
 <caption>
-표 4.3-3  감쇠보정계수(<img src="../../assets/dc6507b1045a3fc6b3f94ded1d718640892da5cb3ffe8d62d7e7715d1cab8ff9.gif" alt="KCSC image">)
+표 4.3-3  감쇠보정계수(<code>C_D</code>)
 </caption>
 <tbody>
 <tr>
@@ -318,30 +318,30 @@ H (m)</td>
 <td>
 T=0</td>
 <td>
-0≤T≤<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif" alt="KCSC image"></td>
+0≤T≤<code>T_0</code></td>
 <td>
-<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif" alt="KCSC image">≤T</td>
+<code>T_0</code>≤T</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif" alt="KCSC image"></td>
+<code>C_D</code></td>
 <td>
 모든 감쇠비에
 대해서
 1.0</td>
 <td>
 T=0일 때, 1.0
-T=<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc99090224cec1a221.gif" alt="KCSC image">일 때, <img src="../../assets/92ff89206c065fb9ecd719b4628c0459061be0a684adc4992443ce696e47e21e.gif" alt="KCSC image">
+T=<code>T_0</code>일 때, <code>C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}</code>
 그 사이는 직선보간</td>
 <td>
-<img src="../../assets/92ff89206c065fb9ecd719b4628c0459061be0a684adc4992443ce696e47e21e.gif" alt="KCSC image"></td>
+<code>C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}</code></td>
 </tr>
 </tbody>
 </table>
 
-③ 토사지반(<img src="../../assets/ab9b2fd1a805d39a25987d4152cdc870af02f735fef5935e5a9416a482b9051f.gif" alt="KCSC image">~<img src="../../assets/a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif" alt="KCSC image">지반) 설계지반운동의 가속도 표준설계응답스펙트럼
+③ 토사지반($`S_2`$~$`S_5`$지반) 설계지반운동의 가속도 표준설계응답스펙트럼
 
-가. 토사지반인 <img src="../../assets/ab9b2fd1a805d39a25987d4152cdc870af02f735fef5935e5a9416a482b9051f.gif" alt="KCSC image">, <img src="../../assets/ce26096aa8b43c48afcd6772a88a529b6e540b51cc794a65a4a1e1e0e3997106.gif" alt="KCSC image">, <img src="../../assets/8ceba7cad9181b47733d7dd56a9fd678ec62f0c626b0d98e489b5e16eb2dd56d.gif" alt="KCSC image">, <img src="../../assets/a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif" alt="KCSC image"> 지반의 5% 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼은 기반암의 스펙트럼 가속도와 지표면의 스펙트럼 가속도의 증폭비율을 의미하는 ‘지반증폭계수($`F_a`$, <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">)'로부터 &lt;그림 4.3-3&gt;과 같이 구할 수 있다.
+가. 토사지반인 $`S_2`$, $`S_3`$, $`S_4`$, $`S_5`$ 지반의 5% 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼은 기반암의 스펙트럼 가속도와 지표면의 스펙트럼 가속도의 증폭비율을 의미하는 ‘지반증폭계수($`F_a`$, $`F_v`$)'로부터 &lt;그림 4.3-3&gt;과 같이 구할 수 있다.
 
 <img src="../../assets/447d6d478f03385e28ca527c1b386697d00c3ef4474e3e8c43698dee56ef3a68.png" alt="KCSC image">
 
@@ -360,13 +360,13 @@ T=<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc9909022
 
 표준설계응답스펙트럼(5% 감쇠비)
 
-나. 유효수평지반가속도(S)에 따라 단주기 지반증폭계수($`F_a`$)와 장주기 지반증폭계수(<img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">)는 &lt;표 4.3-4&gt;을 이용하여 결정한다. 유효수평지반가속도(S)의 값이 중간 값에 해당할 경우 직선보간하여 결정한다.
+나. 유효수평지반가속도(S)에 따라 단주기 지반증폭계수($`F_a`$)와 장주기 지반증폭계수($`F_v`$)는 &lt;표 4.3-4&gt;을 이용하여 결정한다. 유효수평지반가속도(S)의 값이 중간 값에 해당할 경우 직선보간하여 결정한다.
 
 다. 감쇠비에 따른 스펙트럼 형상은 해당 토사지반에 적합한 가속도 시간이력을 이용하여 공학적으로 적절한 분석과정을 통해 결정할 수 있다.
 
 <table>
 <caption>
-표 4.3-4 지반증폭계수( <code>F_a</code> 및 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image"> )
+표 4.3-4 지반증폭계수( <code>F_a</code> 및 <code>F_v</code> )
 </caption>
 <tbody>
 <tr>
@@ -375,7 +375,7 @@ T=<img src="../../assets/6445097f502bd3b29d191c5a484b2e70e12ece3c5e5792dc9909022
 <td colspan="2">
 단주기 지반증폭계수, <code>F_a</code></td>
 <td colspan="2">
-장주기 지반증폭계수, <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image"></td>
+장주기 지반증폭계수, <code>F_v</code></td>
 </tr>
 <tr>
 <td>
@@ -389,7 +389,7 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/ab9b2fd1a805d39a25987d4152cdc870af02f735fef5935e5a9416a482b9051f.gif" alt="KCSC image"></td>
+<code>S_2</code></td>
 <td>
 1.4</td>
 <td>
@@ -401,7 +401,7 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/ce26096aa8b43c48afcd6772a88a529b6e540b51cc794a65a4a1e1e0e3997106.gif" alt="KCSC image"></td>
+<code>S_3</code></td>
 <td>
 1.7</td>
 <td>
@@ -413,7 +413,7 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/8ceba7cad9181b47733d7dd56a9fd678ec62f0c626b0d98e489b5e16eb2dd56d.gif" alt="KCSC image"></td>
+<code>S_4</code></td>
 <td>
 1.6</td>
 <td>
@@ -425,7 +425,7 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif" alt="KCSC image"></td>
+<code>S_5</code></td>
 <td>
 1.8</td>
 <td>
@@ -438,7 +438,7 @@ S=0.2</td>
 </tbody>
 </table>
 
-라.  5% 감쇠비에 대한 <img src="../../assets/ab9b2fd1a805d39a25987d4152cdc870af02f735fef5935e5a9416a482b9051f.gif" alt="KCSC image">~<img src="../../assets/a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif" alt="KCSC image"> 지반의 수직설계지반운가속도 표준설계응답스펙트럼은 가.에 있는 수평설계지반운동의 가속도 표준설계응답스펙트럼과 동일한 형상을 가지며, 최대 유효 수평지반가속도에 대한 최대 유효 수직지반가속도의 비는 공학적 판단으로 결정할 수 있다.
+라.  5% 감쇠비에 대한 $`S_2`$~$`S_5`$ 지반의 수직설계지반운가속도 표준설계응답스펙트럼은 가.에 있는 수평설계지반운동의 가속도 표준설계응답스펙트럼과 동일한 형상을 가지며, 최대 유효 수평지반가속도에 대한 최대 유효 수직지반가속도의 비는 공학적 판단으로 결정할 수 있다.
 
 ④ 설계지반운동 이력
 

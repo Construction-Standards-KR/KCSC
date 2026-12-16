@@ -82,11 +82,11 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·<img src="../../assets/91bb6d51207656d1fd179c727bbf0258c8d38bb54a08d699b6f72fee1b3852d7.gif" alt="KCSC image"> : 확대머리 이형철근의 순지압면적으로 확대머리 전체 면적에서 철근 단면적을 제외한 면적, mm2
 
-·<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image"> : 인장철근의 단면적, mm2
+·$`A_s`$ : 인장철근의 단면적, mm2
 
 ·<img src="../../assets/b88855f45477d632c635dc18fd8f3c1abe6e6ed3b68fa7e5272720e53e459900.gif" alt="KCSC image"> : 정착된 철근을 따라 쪼개질 가능성이 있는 면을 가로질러 배치된 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 이내에 있는 횡방향 철근의 전체 단면적, mm2
 
-·<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image"> : 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 이내에 있는 전단철근의 단면적, mm2
+·$`A_v`$ : 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 이내에 있는 전단철근의 단면적, mm2
 
 ·<img src="../../assets/4782bd0c7afd17d6ada1855094caafb9af785d68d19799747ec148f8e53d9763.gif" alt="KCSC image"> : 정착되거나 이어지는 철선 1개의 단면적, mm2
 
@@ -398,7 +398,7 @@ $$
 
 ① 절단점에서 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 <img src="../../assets/a247f29ef2c7ec7b9cfcca363b4dd45d659a2e5917d4c51a3428aebaa7dbff7b.gif" alt="KCSC image">을 초과하지 않는 경우
 
-② 절단점에서 <img src="../../assets/fa7d02497d5b949a4415c679bf88844b398c619abebb5c9288bce55b17410333.gif" alt="KCSC image"> 이상의 구간까지 절단된 철근 또는 철선을 따라 전단과 비틀림에 대해 필요한 양을 초과하는 스터럽이 배치되어 있는 경우. 이때 초과되는 스터럽의 단면적 <img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">는 <img src="../../assets/84f7ed94c7a2e5c1df802b3d6beba09a86fd9a285f5e210d4a80c47e4b6738e2.gif" alt="KCSC image"> 이상이어야 하고 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 <img src="../../assets/d46533aee77ec438a2a5e38068c25b4184e07ae8d924dcefca0d5cf4f046fbf3.gif" alt="KCSC image"> 이내이어야 한다.
+② 절단점에서 <img src="../../assets/fa7d02497d5b949a4415c679bf88844b398c619abebb5c9288bce55b17410333.gif" alt="KCSC image"> 이상의 구간까지 절단된 철근 또는 철선을 따라 전단과 비틀림에 대해 필요한 양을 초과하는 스터럽이 배치되어 있는 경우. 이때 초과되는 스터럽의 단면적 $`A_v`$는 <img src="../../assets/84f7ed94c7a2e5c1df802b3d6beba09a86fd9a285f5e210d4a80c47e4b6738e2.gif" alt="KCSC image"> 이상이어야 하고 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 <img src="../../assets/d46533aee77ec438a2a5e38068c25b4184e07ae8d924dcefca0d5cf4f046fbf3.gif" alt="KCSC image"> 이내이어야 한다.
 
 ③ D35 이하의 철근이며, 연속철근이 절단점에서 휨모멘트에 필요한 철근량의 2배 이상 배치되어 있고, <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 <img src="../../assets/20c5c1ff4264e86d74a09486c87fb32f6074d8ea2c327ad60b01b2e73b774e35.gif" alt="KCSC image">을 초과하지 않는 경우
 

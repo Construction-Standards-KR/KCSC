@@ -54,7 +54,7 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">  : 웨브 또는 봉의 순단면적,  파이프 또는 강관의 순단면적
 
-<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">  : 전단면적
+$`A_v`$  : 전단면적
 
 <img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image"> : 용접의 영향을 받은 구간의 단면적, 웨브 또는 봉 면적 중 용접의 영향을 받은 면적,
 
@@ -730,7 +730,7 @@ $$
 
 <img src="../../assets/f71a007891ff9d166ad20a3f4f33efffdfc0c4bf558ca3343303e1f88ea251ca.gif" alt="KCSC image">   : 전체 단면이 용접의 영향을 받은 경우의 전단응력. 용접의 영향을 받은 구간에 해당하는 좌굴계수(표 1.6-2)와 <img src="../../assets/7914c2d64edc66a7c301b608ebf387cf36cf2f2e0a7c4084c66c419c37751a29.gif" alt="KCSC image">를 사용한다.
 
-<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">    : 전단면적
+$`A_v`$    : 전단면적
 
 <img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 전단면적에서 용접의 영향을 받은 부분
 

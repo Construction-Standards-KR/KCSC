@@ -682,13 +682,13 @@ $`D`$ = 교량 총높이(m) (그림 4.10-1 참조)
 
 ##### 4.10.2.2 태풍이나 돌풍에 취약한 지역에 위치한 중대지간 교량의 설계풍압
 
-구조물의 정적설계를 위한 단위면적당 작용하는 풍압 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">(Pa)는 설계기준풍속 <img src="../../assets/f16637763313aed13265808d9be86ffa96101977ca185af5149654bf41eaeb91.gif" alt="KCSC image">(m/s), 공기밀도 <img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">(=1.25kg/m3), 항력계수 <img src="../../assets/dc6507b1045a3fc6b3f94ded1d718640892da5cb3ffe8d62d7e7715d1cab8ff9.gif" alt="KCSC image"> 및 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">를 사용하여 식 (4.10-3)에 의하여 구한다.
+구조물의 정적설계를 위한 단위면적당 작용하는 풍압 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">(Pa)는 설계기준풍속 <img src="../../assets/f16637763313aed13265808d9be86ffa96101977ca185af5149654bf41eaeb91.gif" alt="KCSC image">(m/s), 공기밀도 <img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">(=1.25kg/m3), 항력계수 $`C_D`$ 및 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">를 사용하여 식 (4.10-3)에 의하여 구한다.
 
 <img src="../../assets/e093b4343aa797aab6572b548fa7958162b577bb991835fbeff9704fdd992f22.gif" alt="KCSC image"> <img src="../../assets/d937da2634a8a7a89bd59f6eaaedaaca271d94f2c2c61beec11936a797c78c6e.gif" alt="KCSC image">                (4.10-3)
 
 <img src="../../assets/c9eb0c9485800d726855ed6695ec34cb9a4b26714891d172755fd01a88ca4455.gif" alt="KCSC image"> <img src="../../assets/a3deb5da8bd21944ed348a39c6509fb238f071e698d7b23e0a96cb02e8e358e2.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">은 구조물의 바람방향 1차 모드 고유진동수이고, 항력계수 <img src="../../assets/dc6507b1045a3fc6b3f94ded1d718640892da5cb3ffe8d62d7e7715d1cab8ff9.gif" alt="KCSC image">는 기존 문헌, 실험, 해석 등의 합리적인 방법으로 산정한다. 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">는 풍속의 순간적인 변동의 영향을 보정하기 위한 계수이며, 강체 및 유연 구조물에 따라 구분하며 4.10.3의 방법에 따라 구한다.
+여기서, <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">은 구조물의 바람방향 1차 모드 고유진동수이고, 항력계수 $`C_D`$는 기존 문헌, 실험, 해석 등의 합리적인 방법으로 산정한다. 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">는 풍속의 순간적인 변동의 영향을 보정하기 위한 계수이며, 강체 및 유연 구조물에 따라 구분하며 4.10.3의 방법에 따라 구한다.
 
 <img src="../../assets/489d2fcd8e9433bc6fac48859e28cb07c38e67e6b6ede859d8d39ea1e184a178.gif" alt="KCSC image">
 

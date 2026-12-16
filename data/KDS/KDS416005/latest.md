@@ -92,13 +92,13 @@ $`a`$   ：등가응력블록의 깊이(mm)
 
 <img src="../../assets/cc46676ef5e82c45b9ee11df45008bce31d568cb4494e3167affaebc536e4dae.gif" alt="KCSC image">  ：조적조에 삽입되어 묻힌 앵커볼트에 의한 콘크리트 깔때기형태의 원면적(mm2)
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">  ：기둥이나 휨부재의 철근의 유효단면적(mm2)
+$`A_s`$  ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
 <img src="../../assets/5104ca5aada6ce2eb28aa5336d87bc0473f4b2108b209e22a8dd994340a3aee6.gif" alt="KCSC image"> ：철근의 유효단면적(mm2)
 
 <img src="../../assets/4ac5c3307eed807b6dda4649aca2c068f5c40b0684b4300c2b7ed1985d9b876e.gif" alt="KCSC image"> ：중심공간을구속하는직사각형이음철근의전체단면적(mm2)
 
-<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">  ：길이방향철근에 직교하는 전단보강근의 면적(mm2)
+$`A_v`$  ：길이방향철근에 직교하는 전단보강근의 면적(mm2)
 
 <img src="../../assets/820c6b11b267c80d5d5068c08ed847a5eda4347e8c4954c4c2dd9f9e0a3cf15c.gif" alt="KCSC image"> ：휨부재의 압축철근의 유효단면적(mm2)
 
@@ -298,7 +298,7 @@ $`W`$   ：풍하중 또는 이와 관련된 내부모멘트나 힘
 
 <img src="../../assets/5fcd6b4446a49154a37ca73af72332118b1cb7ce899122001c2c04a5488ef3b5.gif" alt="KCSC image">  ：계수하중에 대한 변위(mm)
 
-<img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">    ：면적 <img src="../../assets/2ab471f4b5dce5589f5c7845b17c588b6e7d63d2526cd60831696387d674808a.gif" alt="KCSC image">에 대한 휨인장철근면적 <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">의 비율
+<img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">    ：면적 <img src="../../assets/2ab471f4b5dce5589f5c7845b17c588b6e7d63d2526cd60831696387d674808a.gif" alt="KCSC image">에 대한 휨인장철근면적 $`A_s`$의 비율
 
 <img src="../../assets/2899b87184c1e5b7ec4b24e5b60fd4ee9a6a6c529f59406761897003aef9e6c2.gif" alt="KCSC image">   ：균형철근비
 

@@ -74,7 +74,7 @@ captured_blocks_sha256: "ec5f00d7012f453fee67f850b0c061c6d2fb202303d4ff6eaddfc82
 
 ·<img src="../../assets/e432aeddfd61c9c728226375b76d61d4cec37a1c664bf07502c30ab35b0380ea.gif" alt="KCSC image">: 콘크리트 단면에서 횡보강근 바깥쪽 가장자리로 둘러싸인 영역의 단면적, mm2
 
-·<img src="../../assets/d9672a128f11f6957c835fbe073581511ad5bbe9b865d7830435f3322bf63569.gif" alt="KCSC image">: 콘크리트 단면에서 외부 둘레로 둘러싸인 영역의 단면적, mm2
+·$`A_{cp}`$: 콘크리트 단면에서 외부 둘레로 둘러싸인 영역의 단면적, mm2
 
 ·<img src="../../assets/2a54a7d828f955754f69f03768d9ee7f7bf00e98a8f0ab5e5300849c21b30f4d.gif" alt="KCSC image">: 휨부재의 인장 GFRP 보강근량, mm2
 
@@ -94,7 +94,7 @@ captured_blocks_sha256: "ec5f00d7012f453fee67f850b0c061c6d2fb202303d4ff6eaddfc82
 
 ·<img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image">: 부재의 단면적, mm2
 
-·<img src="../../assets/ec53d4048642f2024c616254842292b1f3bddcba4902db1a306447f1bab43543.gif" alt="KCSC image">: 전단흐름에 의해 닫혀진 단면적, mm2
+·$`A_0`$: 전단흐름에 의해 닫혀진 단면적, mm2
 
 ·<img src="../../assets/f07507acbf29c06470097431740e72c9238b491c92df4accfe321161050f275f.gif" alt="KCSC image">: 가장 바깥의 비틀림 보강근의 중심으로 닫혀진 단면적, mm2
 

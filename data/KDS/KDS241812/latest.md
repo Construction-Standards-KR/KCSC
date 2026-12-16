@@ -48,7 +48,7 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 ·<img src="../../assets/92241f78372865e76c435b222aa766dc54ca30e620fb0f8870ab1e9086bcdcab.gif" alt="KCSC image">           = 대표길이(m) (4.3.1)
 
-·<img src="../../assets/4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif" alt="KCSC image">           = 항력계수 (4.3.1)
+·$`C_D`$           = 항력계수 (4.3.1)
 
 ·<img src="../../assets/b2ccab36d2cd1024374b2e449ccf18ff7fea13b2b680c2eaa8f9ee26ae56ec19.gif" alt="KCSC image">          = 안전계수 (4.2.4)
 
@@ -260,7 +260,7 @@ $$
 
 <img src="../../assets/dcc5248fb32ed133bebb9aa4bc6ca51c3fa12cf2c16bdcabbec7281618cb6051.gif" alt="KCSC image">            = 설계기준풍속
 
-<img src="../../assets/4d1ae1a02a3e467e5e9c8343d1f995e63af511f4e74f32381038d9e7d4185d44.gif" alt="KCSC image">             = 항력계수
+$`C_D`$             = 항력계수
 
 <img src="../../assets/a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif" alt="KCSC image">              = 거스트계수
 

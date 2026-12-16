@@ -828,7 +828,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 <img src="../../assets/9763a4c3af782a81ca750964a9ded4ff861f17e2152b1ba21c5ec7a3c2f12734.gif" alt="KCSC image">  :       하부플랜지의 단면적 (㎟)
 
-<img src="../../assets/783e30a9602214510572cdd6970697e4bf69e06bd4219a928d2e252f047a1ef5.gif" alt="KCSC image">   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 내의 콘크리트 단면적; 수직경계요소의 단면적(㎟); 시공장비 축하중(kN)
+$`A_c`$   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 내의 콘크리트 단면적; 수직경계요소의 단면적(㎟); 시공장비 축하중(kN)
 
 <img src="../../assets/866e8990041d41a8675050462c3849751d08ccd19cab423ef9f4a1281fc068ed.gif" alt="KCSC image">           : 종방향 리브를 포함한 바닥판의 유효단면적(㎟)
 
@@ -872,9 +872,9 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 <img src="../../assets/70c1a831d66b1ba9edcd3606f3a760bddbbb7d325a93826d3704d145ed96356e.gif" alt="KCSC image">  :       전단저항 총단면적(㎟)
 
-<img src="../../assets/ec53d4048642f2024c616254842292b1f3bddcba4902db1a306447f1bab43543.gif" alt="KCSC image">   :       박스형단면의 내부단면적(㎟)
+$`A_0`$   :       박스형단면의 내부단면적(㎟)
 
-<img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">   :       핀의 단면적; 연결부의 윗 판과 아랫 판의 접합단면적의 합이나 연결판의 면적 중 적은 면적(㎟)
+$`A_p`$   :       핀의 단면적; 연결부의 윗 판과 아랫 판의 접합단면적의 합이나 연결판의 면적 중 적은 면적(㎟)
 
 <img src="../../assets/b702bdc9473eca86d61768865266f27a558d8146d2d495ef3b35235430793227.gif" alt="KCSC image">  :       투영된 지압면적(㎟)
 
@@ -882,7 +882,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 <img src="../../assets/c96363b3e605cd69894e3898bd9cbc8ad60ca855c0fdc6a8b8b978a5aeb0665d.gif" alt="KCSC image">   :       콘크리트 슬래브의 유효폭 내에 있는 적절하게 정착된 길이방향 철근의 단면적; 주철근의 단면적; 플랜지 유효폭 내의 철근 단면적(㎟)
 
-<img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">   :       강재의 단면적; 슬래브의 단면적; 보강재의 전단면적(㎟); 내부지점부에서 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (㎟)
+$`A_s`$   :       강재의 단면적; 슬래브의 단면적; 보강재의 전단면적(㎟); 내부지점부에서 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (㎟)
 
 <img src="../../assets/da722c0bcedb37e24815b1d7745503bb79f3df52b16c2ce8332ebfeb06166c6c.gif" alt="KCSC image">  :       강재스터드 전단연결재의 단면적(㎟)
 
@@ -906,7 +906,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 <img src="../../assets/899188cdf4fa9c58731008a9ce84b99ec2af2d772df3518dc732025cdf972ea9.gif" alt="KCSC image">   :       수직가속도계수
 
-<img src="../../assets/8a91d252ceb098c405a21c84e90924ee3337a1205f27083190e2d999f8e6a996.gif" alt="KCSC image">   :       사인장을 지지하는 수직철근의 단면적(㎟)
+$`A_v`$   :       사인장을 지지하는 수직철근의 단면적(㎟)
 
 <img src="../../assets/63e029c4171059ba634caec48a39bb0500acf448574b77e09aa561c6e0464a0b.gif" alt="KCSC image">  :       블록전단상태에서 전단파단 총단면적(㎟)
 

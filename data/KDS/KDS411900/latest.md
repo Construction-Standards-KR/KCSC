@@ -156,7 +156,7 @@ $`h_c`$ : 후프철근의 중심간격으로 산정한 말뚝중심부의 단면
 
 <img src="../../assets/fc3855bf9c804745ee95a9e3c053608ca81be9925baefd396e12c78e57d7ae5d.gif" alt="KCSC image"> : 근입깊이의 1/3깊이를 기준하여 4.2에 명시된 허용횡방향 지지력(kPa)
 
-<img src="../../assets/ce26096aa8b43c48afcd6772a88a529b6e540b51cc794a65a4a1e1e0e3997106.gif" alt="KCSC image"> : 근입깊이에 해당하는 깊이를 기준하여 4.2에 명시된 허용횡방향지지력(kPa)
+$`S_3`$ : 근입깊이에 해당하는 깊이를 기준하여 4.2에 명시된 허용횡방향지지력(kPa)
 
 <img src="../../assets/4c7a2b3f0dbb22d38674dd4d931cc92655b14cd31388dec500bdadb201269eea.gif" alt="KCSC image"> : 기초저면 위에 있는 원지반의 유효 단위중량
 
@@ -836,7 +836,7 @@ $$
 
 #### 4.4.13 기초 내진결속
 
-(1) 내진설계범주 ‘D’에 속하는 구조물일 경우 KDS 17 10 00의 지반분류에서 <img src="../../assets/a3f742dee66a415b2aeabb8fe96eb0ec0487e5cfd3765260dd0bf71677156c5f.gif" alt="KCSC image">, <img src="../../assets/59ac5a948c1c6a1eb1e87b820ba60c0c179f6d0b9972b52cb2474ce75c68ed75.gif" alt="KCSC image">로 정의된 지반위에 설치되는 각각의 확대기초들은 타이로 서로 결속하여야만 한다.
+(1) 내진설계범주 ‘D’에 속하는 구조물일 경우 KDS 17 10 00의 지반분류에서 $`S_5`$, <img src="../../assets/59ac5a948c1c6a1eb1e87b820ba60c0c179f6d0b9972b52cb2474ce75c68ed75.gif" alt="KCSC image">로 정의된 지반위에 설치되는 각각의 확대기초들은 타이로 서로 결속하여야만 한다.
 
 (2)  지면슬래브 또는 철근콘크리트 지면슬래브 내의 철근콘크리트보에 의해 동등한 구속력이 있다는 것을 입증하지 못한다면, 타이는 큰 기초의 설계중력하중에 지진계수(<img src="../../assets/909d2db96913444f850b8e918bc4fab98480b80dc2214c9f08f362ee5e12dc93.gif" alt="KCSC image">)를 곱한 값을 10으로 나눈 값과 작은 기초의 설계중력하중의 25% 중 작은 값에 상응하는 인장력 또는 압축력을 전달할 수 있어야 한다.
 
