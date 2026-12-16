@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "1.05-0.25\\times\\tan\\theta\\le 1.0\\\\\\text{만약}\\theta > 60^\\circ\\text{이면}\\\\\\theta=60^\\circ\\text{를 사용}"
+}

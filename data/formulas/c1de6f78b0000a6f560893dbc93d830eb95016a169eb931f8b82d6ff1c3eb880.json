@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "e = 1 + \\left( \\frac{d_e + b - 610}{12200} \\right)^{0.5} \\\\ \\ge 1.0"
+}

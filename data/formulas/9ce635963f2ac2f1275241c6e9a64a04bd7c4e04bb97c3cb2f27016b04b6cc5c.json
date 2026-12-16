@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "1-c_1(\\tan\\theta)^{1.5}\\\\c_1=0.25\\left(\\frac{K_g}{Lt_s^3}\\right)^{0.25}\\left(\\frac{S}{L}\\right)^{0.5}\\\\\\text{만약}\\theta < 30^\\circ\\text{이면 }c_1=0.0\\\\\\text{만약}\\theta > 60^\\circ\\text{이면 }\\theta=60^\\circ"
+}
