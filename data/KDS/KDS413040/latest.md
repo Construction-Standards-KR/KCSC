@@ -614,11 +614,11 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ④ <img src="../../assets/bcc0e772dfa2b1e2697a1ed89b982184cbbb53c62c504298f5a90164db97a920.gif" alt="KCSC image">
 
-⑤ <img src="../../assets/8fc6e921fd9466751282e5fe7fffa91d764240990ce6bd1899dd38fc24d3bd3d.gif" alt="KCSC image">
+⑤ $`1.2D + 1.0E + 1.0L + 0.2S`$
 
 ⑥ <img src="../../assets/b4f1d239f636f59d47453b9efaefffae0e5b71f4c452a2961755d8e99521aa5f.gif" alt="KCSC image">
 
-⑦ <img src="../../assets/4d76878d742431f7df1ce25a450fc8742095378232ee3a14fc4d7d91588a40be.gif" alt="KCSC image">
+⑦ $`0.9D + 1.0E`$
 
 여기서,
 

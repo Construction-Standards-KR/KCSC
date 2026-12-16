@@ -262,19 +262,33 @@ captured_blocks_sha256: "1876896358f932455315ba51c81342fbd30bc7bac343202146be7a4
 
 (1) 유리구조는 기본적으로 KDS 41 12 00의 하중조합에 따라 요구강도를 만족하여야 한다.
 
-<img src="../../assets/6fff852f8dea1a260c972b11cdb7ac167c38784d74ea82d7987fa588b54a6b49.gif" alt="KCSC image">                         (4.1-1)
+$$
+1.4(D+F) \tag{4.1-1}
+$$
 
-<img src="../../assets/7eb43dc81a6385fb02085748ec51972c622cde9ae24987264f0578986d6bb863.gif" alt="KCSC image">         (4.1-2)
+$$
+1.2(D+F+T)+1.6L+0.5(L_r \text{ 또는 } S \text{ 또는 } R) \tag{4.1-2}
+$$
 
-<img src="../../assets/5abf6126ae63443f3599158ddfe96d430e6222423dae0d5f64201207ae7028a2.gif" alt="KCSC image">       (4.1-3)
+$$
+1.2D+1.6(L_r \text{ 또는 } S \text{ 또는 } R)+(1.0L \text{ 또는 } 0.5W) \tag{4.1-3}
+$$
 
-<img src="../../assets/0b457fe3d7d605ade89318b2d1cf9fbb9394eb743b8615bedafcac0a1978fdd3.gif" alt="KCSC image">          (4.1-4)
+$$
+1.2D + 1.0W + 1.0L + 0.5(L_r \text{ 또는 } S \text{ 또는 } R) \tag{4.1-4}
+$$
 
-<img src="../../assets/8fc6e921fd9466751282e5fe7fffa91d764240990ce6bd1899dd38fc24d3bd3d.gif" alt="KCSC image">                  (4.1-5)
+$$
+1.2D + 1.0E + 1.0L + 0.2S \tag{4.1-5}
+$$
 
-<img src="../../assets/80637afbdf99266b4c21c8c2674d74caff1975dd6859d6549baa57605f7bf6f1.gif" alt="KCSC image">                         (4.1-6)
+$$
+0.9D + 1.0W \tag{4.1-6}
+$$
 
-<img src="../../assets/4d76878d742431f7df1ce25a450fc8742095378232ee3a14fc4d7d91588a40be.gif" alt="KCSC image">                         (4.1-7)
+$$
+0.9D + 1.0E \tag{4.1-7}
+$$
 
 #### 4.1.2 사용성
 
