@@ -202,27 +202,27 @@ $`f_{cu}(t)`$ ＝ 재령$`t`$일에서 콘크리트의 평균압축강도(MPa)
 
 $`f_{tj}`$     ＝ 콘크리트 타설 후 j일에서의 콘크리트의 인장강도(MPa)
 
-$`\hbar`$       ＝ 개념 부재치수(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
+$`\hbar`$       ＝ 개념 부재치수(mm)
 
 ＝ $`2A_c/u`$
 
-$`RH`$     ＝ 외기의 상대습도, <img src="../../assets/4ee6b8e8a9244e157502980e1089cd819827d780fe4fee92456ff9cdf74a2b76.gif" alt="KCSC image">
+$`RH`$     ＝ 외기의 상대습도, %
 
 $`s`$       ＝ 표준편차(MPa)
 
-$`t`$      ＝ 콘크리트의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t`$      ＝ 콘크리트의 재령, 일(day)
 
-<img src="../../assets/da28523abed74ca56cdc8a5973d2f51e90713b07f5826b1f086f6795994de14c.gif" alt="KCSC image">       ＝ 하중이 가해질 때의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t'`$       ＝ 하중이 가해질 때의 재령, 일(day)
 
-$`t_s`$      ＝ 콘크리트가 외기 중에 노출되었을 때의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t_s`$      ＝ 콘크리트가 외기 중에 노출되었을 때의 재령, 일(day)
 
-<img src="../../assets/2a2cb7f23e4b1fb65633cd09224afc64f984b0b67d3f547b32d87652e2c7b74b.gif" alt="KCSC image">      ＝ 온도가 20<img src="../../assets/97d957e09f024f0c96aa6875711fe159c960ac96affb0a6d18b4e3259cd589c4.gif" alt="KCSC image">가 아닌 T<img src="../../assets/97d957e09f024f0c96aa6875711fe159c960ac96affb0a6d18b4e3259cd589c4.gif" alt="KCSC image">에서 양생할 경우 등가재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t'_r`$      ＝ 온도가 20$`/^{\circ}\mathrm{C}`$가 아닌 T$`/^{\circ}\mathrm{C}`$에서 양생할 경우 등가재령, 일(day)
 
-$`T`$       ＝ 외기 또는 양생온도, <img src="../../assets/70d833079ec75442bd3d44bd4d9a56f8f148de1c36a503c089cd9aaa8530004f.gif" alt="KCSC image">
+$`T`$       ＝ 외기 또는 양생온도, $`^{\circ}\mathrm{C}`$
 
-$`u`$       ＝ 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
+$`u`$       ＝ 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이(mm)
 
-<img src="../../assets/1b07330957dacd7837cc8da6815c86c66a639d4f3249ca187d5b1c4efc40eeae.gif" alt="KCSC image">  ＝ 콘크리트 강도가 크리프에 미치는 영향함수
+$`\beta(f_{cu})`$  ＝ 콘크리트 강도가 크리프에 미치는 영향함수
 
 $`\beta(t')`$   ＝ 지속하중이 가해지는 시간 $`t'`$가 크리프에 미치는 영향함수
 
@@ -238,11 +238,11 @@ $`\beta_s(t-t_s)`$＝ 건조기간에 따른 건조수축 변형률 함수
 
 $`\beta_{sc}`$      ＝ 시멘트 종류에 따른 건조수축에 미치는 영향계수
 
-<img src="../../assets/4a001570612fedefac3b17a3073fb231477ab28f584eaea62fe25a885d1212d4.gif" alt="KCSC image"> ＝ 재령 $`t'`$일에서$`f_c(t')`$의 응력이 가해졌을 때 시간 $`t`$일에서의 탄성변형률과 크리프를 포함한 전체 변형률
+$`\epsilon_{cf}(t, t')`$ ＝ 재령 $`t'`$일에서$`f_c(t')`$의 응력이 가해졌을 때 시간 $`t`$일에서의 탄성변형률과 크리프를 포함한 전체 변형률
 
-<img src="../../assets/985d04e693e0081b6f2bb560d59939f04fa7bde2c7b862a7fcebd5711a48206c.gif" alt="KCSC image">＝ 재령 $`t_s`$에서 외기에 노출된 콘크리트의 재령 $`t`$에서의 전체 건조수축 변형률
+$`\varepsilon_{sk}(t, t_s)`$＝ 재령 $`t_s`$에서 외기에 노출된 콘크리트의 재령 $`t`$에서의 전체 건조수축 변형률
 
-<img src="../../assets/48965a47158fd393b9fdd2aaa01821f9c5c9c56659bfd4927f16670cd9b4ec8d.gif" alt="KCSC image">    ＝ 개념 건조수축계수
+$`\epsilon_{sho}`$    ＝ 개념 건조수축계수
 
 $`\phi(t, t')`$  ＝ 콘크리트의 크리프계수
 
@@ -250,7 +250,7 @@ $`\phi_0`$      ＝ 콘크리트의 개념 크리프계수
 
 $`\phi_{RH}`$     ＝외기의 상대습도와 부재 두께가 크리프에 미치는 영향계수
 
-<img src="../../assets/896d32e20de0e18145f2dc7c2422f3b0c0c696be5cb261062f2a4769f18adc53.gif" alt="KCSC image">       ＝ 콘크리트의 포아송비
+$`v`$       ＝ 콘크리트의 포아송비
 
 ## 2. 조사 및 계획
 
@@ -306,7 +306,7 @@ $$
 
 <img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="KCSC image">：콘크리트의 탄성계수(MPa)
 
-<img src="../../assets/896d32e20de0e18145f2dc7c2422f3b0c0c696be5cb261062f2a4769f18adc53.gif" alt="KCSC image">：포아송비
+$`v`$：포아송비
 
 (5) 온도팽창계수
 
@@ -346,7 +346,7 @@ $$
 
 바. 종방향 탄성계수
 
-②PS강재의 온도팽창계수는 <img src="../../assets/7ba04fabcf7a88a2f335fe481345cff3dfad2a1a608f324360b54d0001e0fed0.gif" alt="KCSC image">/<img src="../../assets/70d833079ec75442bd3d44bd4d9a56f8f148de1c36a503c089cd9aaa8530004f.gif" alt="KCSC image">의 값을 사용한다.
+②PS강재의 온도팽창계수는 <img src="../../assets/7ba04fabcf7a88a2f335fe481345cff3dfad2a1a608f324360b54d0001e0fed0.gif" alt="KCSC image">/$`^{\circ}\mathrm{C}`$의 값을 사용한다.
 
 ③PS강재의 종방향탄성계수(<img src="../../assets/d7ee772022c69011a4cbf3d04e60b85391be6e93d0c22fa2d23f465f25ec8823.gif" alt="KCSC image">)는 PS강선인 경우나 PS강연선 모두 200,000 MPa의 값을 사용한다.
 
@@ -358,9 +358,9 @@ $$
 
 ⑦ PS강봉의 기계적 성질과 종류는 표 3.2-2와 표 3.2-3과 같다.
 
-<table><caption>표 3.2-2 PS강봉의 기계적 성질</caption><tbody><tr> <td colspan="2" rowspan="2"> 종류  </td> <td rowspan="2"> 기호  </td> <td colspan="3"> 인장시험 </td> <td rowspan="2"> 릴랙세이션값 (%) </td></tr><tr> <td> 항복점 (<img src="../../assets/6073925aa19867b24037ceb1eed28f07c0a75b55034444bd0b45571559a886f2.gif" alt="KCSC image">) </td> <td> 인장강도 (<img src="../../assets/6073925aa19867b24037ceb1eed28f07c0a75b55034444bd0b45571559a886f2.gif" alt="KCSC image">) </td> <td> 연신율 (%) </td></tr><tr> <td> 원형봉강 A종 </td> <td> 2호 </td> <td> SBPR 785/1030 </td> <td> 800이상 </td> <td> 1,050이상 </td> <td> 5이상 </td> <td> 1.5이하 </td></tr><tr> <td rowspan="2"> 원형봉강 B종 </td> <td> 1호 </td> <td> SBPR 930/1080 </td> <td> 950이상 </td> <td> 1,100이상 </td> <td> 5이상 </td> <td> 1.5이하 </td></tr><tr> <td> 2호 </td> <td> SBPR 930/1180 </td> <td> 950이상 </td> <td> 1,200이상 </td> <td> 5이상  </td> <td> 1.5이하 </td></tr></tbody></table>
+<table><caption>표 3.2-2 PS강봉의 기계적 성질</caption><tbody><tr> <td colspan="2" rowspan="2"> 종류  </td> <td rowspan="2"> 기호  </td> <td colspan="3"> 인장시험 </td> <td rowspan="2"> 릴랙세이션값 (%) </td></tr><tr> <td> 항복점 (MPa) </td> <td> 인장강도 (MPa) </td> <td> 연신율 (%) </td></tr><tr> <td> 원형봉강 A종 </td> <td> 2호 </td> <td> SBPR 785/1030 </td> <td> 800이상 </td> <td> 1,050이상 </td> <td> 5이상 </td> <td> 1.5이하 </td></tr><tr> <td rowspan="2"> 원형봉강 B종 </td> <td> 1호 </td> <td> SBPR 930/1080 </td> <td> 950이상 </td> <td> 1,100이상 </td> <td> 5이상 </td> <td> 1.5이하 </td></tr><tr> <td> 2호 </td> <td> SBPR 930/1180 </td> <td> 950이상 </td> <td> 1,200이상 </td> <td> 5이상  </td> <td> 1.5이하 </td></tr></tbody></table>
 
-<table><caption>표 3.2-3 PS강봉의 종류</caption><tbody><tr> <td> 호칭명 </td> <td> 기본지름 (<img src="../../assets/93cbf5dd8b398e30ab16d5f848f68075ad2a59bbb1344bddbf4b36bd08df0a87.gif" alt="KCSC image">) </td> <td> 나사의 호칭 </td> <td> 핏치 (<img src="../../assets/93cbf5dd8b398e30ab16d5f848f68075ad2a59bbb1344bddbf4b36bd08df0a87.gif" alt="KCSC image">) </td> <td> 공칭단면적 (<img src="../../assets/8df316ff69741e6eced3161b6d9c676ba2b01b38bb7c73e89af7f61a6ffdf8c9.gif" alt="KCSC image">) </td> <td> 단위중량 (<img src="../../assets/636af4ee91763cc30125aa119a4b6f7bbd43c850eac1433ba1696a84c8070924.gif" alt="KCSC image">) </td></tr><tr> <td> 9.2<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 11<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 13<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 17<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 23<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 26<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> 32<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image"> </td> <td> 9.2 11.0 13.0 110.0 23.0 26.0 32.0 </td> <td> M10 M12 M14 M18 M24 M27 M33 </td> <td> 1.25 1.5 1.5 1.5 2 2 2 </td> <td> 66.48 95.03 132.7 2210.9 415.5 530.9 804.2 </td> <td> 5.2 7.5 10.4 110.8 32.6 41.7 63.1 </td></tr></tbody></table>
+<table><caption>표 3.2-3 PS강봉의 종류</caption><tbody><tr> <td> 호칭명 </td> <td> 기본지름 (mm) </td> <td> 나사의 호칭 </td> <td> 핏치 (mm) </td> <td> 공칭단면적 (<code>\mathrm{mm}^2</code>) </td> <td> 단위중량 (N/m) </td></tr><tr> <td> 9.2mm 11mm 13mm 17mm 23mm 26mm 32mm </td> <td> 9.2 11.0 13.0 110.0 23.0 26.0 32.0 </td> <td> M10 M12 M14 M18 M24 M27 M33 </td> <td> 1.25 1.5 1.5 1.5 2 2 2 </td> <td> 66.48 95.03 132.7 2210.9 415.5 530.9 804.2 </td> <td> 5.2 7.5 10.4 110.8 32.6 41.7 63.1 </td></tr></tbody></table>
 
 (4) 정착장치 및 접속구
 
@@ -562,7 +562,7 @@ $$
 
 <img src="../../assets/9f5c8b93047ca56cd545c8a44f57564f13af679aeebcffc7dcdeed4e8edb762d.gif" alt="KCSC image">   = 단면의 폭
 
-<img src="../../assets/c7d59fdbdc2274340474677272ca90f854499ae868241cc11f9193a748615e0d.gif" alt="KCSC image">  = 수평전단을 고려할 때의 접촉면의 단면폭(<img src="../../assets/e0fff5368503919ad967c8a12aec3db5e5fb1d4cd32606882f6b668b3ff83016.gif" alt="KCSC image">)
+<img src="../../assets/c7d59fdbdc2274340474677272ca90f854499ae868241cc11f9193a748615e0d.gif" alt="KCSC image">  = 수평전단을 고려할 때의 접촉면의 단면폭(mm)
 
 <img src="../../assets/7f7897ed43a76360fe1dcacb94927da36ace20f7d398ab553d4bdc2ee1e3221e.gif" alt="KCSC image">  = 복부의 폭
 
@@ -1254,13 +1254,13 @@ $$
 
 <img src="../../assets/ae09d3833e55ab66d85a6fcf18e15dbcd64590ce8170550a4d0a1b72837f7109.gif" alt="KCSC image">：정착단으로부터 임의의 점 <img src="../../assets/ab36508102d58d5bf42ca0c0e2d48de1997df21f7a79eeb6164620f86b4648d3.gif" alt="KCSC image">까지의 긴장재의 길이
 
-<img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">：곡률마찰계수
+$`\mu`$：곡률마찰계수
 
 <img src="../../assets/5a388e1a89098f2fecb2983cd118e1eeadebbeb16ca5c31f041e44f3f3f82ab9.gif" alt="KCSC image">：정착단에서 임의의 점 <img src="../../assets/ab36508102d58d5bf42ca0c0e2d48de1997df21f7a79eeb6164620f86b4648d3.gif" alt="KCSC image">까지의 프리스트레스 긴장재의 각의 총변화(rad)
 
-사용재료에 대한 상수 <img src="../../assets/1203a01d340f9e04be3c2203ae8deeef4a5ae6da737879838bd6ab31791acbd0.gif" alt="KCSC image">와 <img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">의 실험자료가 없을 때에는 표 4.5-1의 값을 사용할 수 있다. 다만, 표 4.5-1은 일반적으로 예측할 수 있는 값의 범위를 제시한 것으로서 특수한 긴장재와 쉬스를 사용하는 경우에는 이들 계수의 값을 제작자로부터 얻어야 한다. 정착을 하기 전에 일어나는 마찰손실은 설계시에 평가하여 프리스트레스를 도입하는 동안에 고려되어야 한다. 강성 덕트는 콘크리트를 치는 동안에 확연하게 나타나는 울퉁불퉁함이 없이 덕트의 정확한 위치를 유지할 수 있도록 충분한 강도를 가져야한다. 강성 덕트는 서로 용접되거나 연결되어 만들어져야 한다. 용접연결에 대해서는 아연도금이 요구되지 않는다.
+사용재료에 대한 상수 <img src="../../assets/1203a01d340f9e04be3c2203ae8deeef4a5ae6da737879838bd6ab31791acbd0.gif" alt="KCSC image">와 $`\mu`$의 실험자료가 없을 때에는 표 4.5-1의 값을 사용할 수 있다. 다만, 표 4.5-1은 일반적으로 예측할 수 있는 값의 범위를 제시한 것으로서 특수한 긴장재와 쉬스를 사용하는 경우에는 이들 계수의 값을 제작자로부터 얻어야 한다. 정착을 하기 전에 일어나는 마찰손실은 설계시에 평가하여 프리스트레스를 도입하는 동안에 고려되어야 한다. 강성 덕트는 콘크리트를 치는 동안에 확연하게 나타나는 울퉁불퉁함이 없이 덕트의 정확한 위치를 유지할 수 있도록 충분한 강도를 가져야한다. 강성 덕트는 서로 용접되거나 연결되어 만들어져야 한다. 용접연결에 대해서는 아연도금이 요구되지 않는다.
 
-<table><caption>표 4.5-1 파상마찰계수(<code>\bar{k}</code>)와 곡률마찰계수(<img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">)</caption><tbody><tr> <td> 긴장재의 형태 </td> <td> 덕트의 형태 </td> <td> 파상마찰계수 <img src="../../assets/92451447aecc6708f97d889e79e07f0810865bd72af1013329605beaf81bcf4f.gif" alt="KCSC image"> </td> <td> 곡률마찰계수 <img src="../../assets/498f351fa6a9179c2cc774532e1083fb058eec7cfe1642afd5aea9cff12bbc80.gif" alt="KCSC image"> </td></tr><tr> <td> PS강선 또는 도금되지 않은 PS강연선 </td> <td> 금속쉬스 아연도금 금속쉬스 아스팔트 또는 그리스로 코팅되고 피복된 것 아연도금된 강성덕트 </td> <td> 0.0066 0.0050 0.0066   0.0007 </td> <td> 0.30 0.25 0.30   0.25 </td></tr><tr> <td> 고강도 강봉 </td> <td> 금속쉬스 아연도금된 금속쉬스 </td> <td> 0.0010 0.0007 </td> <td> 0.20 0.15 </td></tr></tbody></table>
+<table><caption>표 4.5-1 파상마찰계수(<code>\bar{k}</code>)와 곡률마찰계수(<code>\mu</code>)</caption><tbody><tr> <td> 긴장재의 형태 </td> <td> 덕트의 형태 </td> <td> 파상마찰계수 <code>k(/m)</code> </td> <td> 곡률마찰계수 <code>\mu(/rad)</code> </td></tr><tr> <td> PS강선 또는 도금되지 않은 PS강연선 </td> <td> 금속쉬스 아연도금 금속쉬스 아스팔트 또는 그리스로 코팅되고 피복된 것 아연도금된 강성덕트 </td> <td> 0.0066 0.0050 0.0066   0.0007 </td> <td> 0.30 0.25 0.30   0.25 </td></tr><tr> <td> 고강도 강봉 </td> <td> 금속쉬스 아연도금된 금속쉬스 </td> <td> 0.0010 0.0007 </td> <td> 0.20 0.15 </td></tr></tbody></table>
 
 나. 정착장치에서의 활동에 의한 손실량
 
@@ -1388,13 +1388,13 @@ $$
 
 앞에 소개된 방법에 의한 총 손실 대신에 프리스트레스트 부재 또는 구조물의 설계에 있어 총 손실량은 표 4.5-2와 같이 간이 계산된 값을 사용할 수 있다. 이 손실 값은 보통 콘크리트, 보통프리스트레스 수준 그리고 평균 노출상태에 있는 프리스트레스트 구조물에 적용한다. 특별히 지간이 길거나 특별한 설계에 대해서는 앞서 소개된 방법에 의하거나 또는 더 정확한 방법에 의해 프리스트레스의 손실량을 계산해야 한다. 따라서 이 간이계산법은 단순하고 작은 교량 이외에는 사용하지 않아야 한다.
 
-<table><caption>표 4.5-2 프리스트레스 손실량(MPa)</caption><tbody><tr> <td rowspan="2"> 긴장재의 형태 </td> <td colspan="2"> 총손실량 </td></tr><tr> <td> 콘크리트압축강도 <img src="../../assets/220ad61edbbefc3bde259fc9b88c68bdd4d99040e729f40e863039b059e61640.gif" alt="KCSC image">MPa </td> <td> 콘크리트압축강도 <img src="../../assets/ac7d00685b27a3f722d001c4e8d0679e54cd07f1a00052e69f1f6ee083b05291.gif" alt="KCSC image">MPa </td></tr><tr> <td> 프리텐션 강연선 응력제거 강연선 저 릴랙세이션 강연선 </td> <td> - </td> <td> - 315 245 </td></tr><tr> <td> 포스트텐션 강선 또는 강연선 응력제거 강연선 저 릴랙세이션 강연선 </td> <td> - 225 168 </td> <td> - 231 175 </td></tr><tr> <td> 포스트텐션 강봉 </td> <td> 155 </td> <td> 160 </td></tr><tr> <td colspan="3"> *)표 4.5-2는 프리스트레스 감소량의 대략의 값으로 포스트텐션 방식에 대해서는 표의 값에는 마찰에 의한 감소는 포함되지 않았으며, 이 값은 ①에 따라 별도로 계산해야 한다. 표 4.5-2는 콘크리트의 설계기준강도 28 MPa과 35 MPa에 대한 감소량을 주고 있지만 이 강도보다 3.5 MPa정도 상하의 설계기준강도를 갖는 교량에 대해 사용해도 좋다. 즉, 24.5 MPa∼38.5 MPa 범위의 설계기준강도에 대하여 적용할 수 있다. </td></tr></tbody></table>
+<table><caption>표 4.5-2 프리스트레스 손실량(MPa)</caption><tbody><tr> <td rowspan="2"> 긴장재의 형태 </td> <td colspan="2"> 총손실량 </td></tr><tr> <td> 콘크리트압축강도 <code>f_{\dot{\alpha}}=28</code>MPa </td> <td> 콘크리트압축강도 <code>f_{\dot{\alpha}}=35</code>MPa </td></tr><tr> <td> 프리텐션 강연선 응력제거 강연선 저 릴랙세이션 강연선 </td> <td> - </td> <td> - 315 245 </td></tr><tr> <td> 포스트텐션 강선 또는 강연선 응력제거 강연선 저 릴랙세이션 강연선 </td> <td> - 225 168 </td> <td> - 231 175 </td></tr><tr> <td> 포스트텐션 강봉 </td> <td> 155 </td> <td> 160 </td></tr><tr> <td colspan="3"> *)표 4.5-2는 프리스트레스 감소량의 대략의 값으로 포스트텐션 방식에 대해서는 표의 값에는 마찰에 의한 감소는 포함되지 않았으며, 이 값은 ①에 따라 별도로 계산해야 한다. 표 4.5-2는 콘크리트의 설계기준강도 28 MPa과 35 MPa에 대한 감소량을 주고 있지만 이 강도보다 3.5 MPa정도 상하의 설계기준강도를 갖는 교량에 대해 사용해도 좋다. 즉, 24.5 MPa∼38.5 MPa 범위의 설계기준강도에 대하여 적용할 수 있다. </td></tr></tbody></table>
 
 ⑤ 실험 결과가 없는 경우 각 손실계수로서 다음 값을 사용할 수 있다.
 
 가. 정착장치의 슬립량(draw-in coefficient)：$`d`$ = 10.0mm                   (4.5-15)
 
-나. 곡률마찰계수(friction curvature coefficient)：<img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image"> = 0.3 /rad                (4.5-16)
+나. 곡률마찰계수(friction curvature coefficient)：$`\mu`$ = 0.3 /rad                (4.5-16)
 
 다. 파상마찰계수(friction wobble coefficient)：<img src="../../assets/9d2b9a215dba25a74078478a8f737b96a0423d6dc0137ac48df1738b3b0aa1bf.gif" alt="KCSC image"> = 0.004 /m                (4.5-17)
 
@@ -2122,7 +2122,7 @@ $$
 
 라. 위의 규정들은 모두 거더의 단부 단면에 대한 것으로서 중간부 단면에 대해서는 위에서 산정한 각각 철근 단면적에 각각의 계수를 곱함으로써 구할 수 있다. 이들 계수는 구조물의 단계별 시공 계획에 따라 표 4.5-3과 같이 정할 수 있다.
 
-<table><caption>표 4.5-3 도입철근의 감소계수</caption><tbody><tr> <td>   </td> <td> 감소계수 </td> <td> 경우 1 </td> <td> 경우 2 </td></tr><tr> <td> PS강재 측 </td> <td> <img src="../../assets/262ddfdaf36db0736cdf2ccfa1051e6e5ee5a9f38ffdd67f48df90a71a074154.gif" alt="KCSC image"> <img src="../../assets/806b31401cfd945704b57ca13dbfc0f047add438f34d7ecb93a0d1eb5055dbb9.gif" alt="KCSC image"> <img src="../../assets/6fec9b9269496e65df216cc1bcbea424ec9b500c163bc61503ceda98716e3175.gif" alt="KCSC image"> </td> <td> 1.0 1.0 0.6 </td> <td> 1.0 1.0 1.0 </td></tr><tr> <td> PS강재 반대측 </td> <td> <img src="../../assets/67363cd024c9290c2c9282840572e5a245b96fc61aac3f593cc290195156c9db.gif" alt="KCSC image"> <img src="../../assets/806b31401cfd945704b57ca13dbfc0f047add438f34d7ecb93a0d1eb5055dbb9.gif" alt="KCSC image"> <img src="../../assets/6fec9b9269496e65df216cc1bcbea424ec9b500c163bc61503ceda98716e3175.gif" alt="KCSC image"> </td> <td> 0.6 0.6 0.6 </td> <td> 0.3 0.3 0.3 </td></tr><tr> <td colspan="4"> 주  1) 경우 1은 시공 중 한 번도 단부 단면이 되지 않는 중간부 단면       2) 경우 2는 시공 중 일시적으로 단부 단면이 되는 중간부 단면 </td></tr></tbody></table>
+<table><caption>표 4.5-3 도입철근의 감소계수</caption><tbody><tr> <td>   </td> <td> 감소계수 </td> <td> 경우 1 </td> <td> 경우 2 </td></tr><tr> <td> PS강재 측 </td> <td> <code>\lambda_s</code> <code>\lambda_{\dot{b}}</code> <code>\lambda_t</code> </td> <td> 1.0 1.0 0.6 </td> <td> 1.0 1.0 1.0 </td></tr><tr> <td> PS강재 반대측 </td> <td> <code>\lambda_s</code> <code>\lambda_{\dot{b}}</code> <code>\lambda_t</code> </td> <td> 0.6 0.6 0.6 </td> <td> 0.3 0.3 0.3 </td></tr><tr> <td colspan="4"> 주  1) 경우 1은 시공 중 한 번도 단부 단면이 되지 않는 중간부 단면       2) 경우 2는 시공 중 일시적으로 단부 단면이 되는 중간부 단면 </td></tr></tbody></table>
 
 (4) 단부 스트럿(end strut)
 
@@ -2472,7 +2472,7 @@ $`w`$   : 등분포 고정하중(kN/m<img src="../../assets/667d93b534433864e9c0
 
 ② 표 4.8-1에 규정되어 있는 철근콘크리트 바닥판의 궤도부분에 대한 최소두께는 일반적인 조건하에서 궤도 바닥판의 최소두께에 대한 기준을 보인 것이다. 따라서 바닥판에 손상이 생기면 보수작업이 곤란한 철도교량, 바닥판을 지지하는 거더의 강성이 현저하게 차이가 나서 휨모멘트가 부가되는 철도교량 등 특수한 조건하에 있는 철도교량에 대하여는 그 영향을 고려하여 바닥판의 두께를 결정하는 것이 바닥판의 내구성을 확보한다는 관점에서 보면 합리적이다. 따라서, 궤도부분 바닥판의 최소두께는 200 mm 또는 표 4.8-1에 있는 값 중에서 큰 값으로 해야 한다. 그러나, 특수한 조건하에 있는 철도교량의 바닥판의 최소두께는 표 4.8-1에 있는 값보다 크게 해야 한다. 표 4.8-1에서 캔틸레버판의 최소두께는 지지보 복부 전면에서의 두께를 말한다.
 
-<table><caption>표 4.8-1 궤도부분 바닥판의 최소두께 (mm)</caption><tbody><tr> <td colspan="2">               바닥판 지간의 방향(주) 바닥판의 구분 </td> <td> 궤도 진행 방향에 직각 </td> <td> 궤도 진행 방향에 평행 </td></tr><tr> <td colspan="2"> 단순판 </td> <td> <img src="../../assets/15e16fe9315d76ebbf9024a6eba53994439207b34da81d99485c64c41e3d9fce.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8b04f82e65a16f348a3c7fbdf79ebf2fce8ca0167b3b70c2eb231148186635b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 연속판 </td> <td> <img src="../../assets/3c1a78ad82097e269ae896f8983d104525b2c9d5a45e2c6249bc7b8f890c618d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cac88b6670fe844a15dede0d5c02617548ab61c20dacdc6291815c89a019c68a.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 캔틸레버판 </td> <td> <img src="../../assets/f4c6807e069627f4e3cb53037221d1f6616de050a1e5c3e48e7b4a932b0e1f6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d8ff1876a2ce75cc6f3954b945fd13b9719b2827b33151a46c8a3461ac9c28da.gif" alt="KCSC image"> </td> <td rowspan="2"> <img src="../../assets/2a711fcf64c536c888e5d541940d90fdec5422506de613494b69cd0568508bb4.gif" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/aea112b0731ddaf69755c84fb2bfbe19875785c213478c756fa2fc4728958fff.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4bef4298d7af7092f5d35db932b1b620ceb57d53d1912bfac6b00bb2318c19b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="4"> 주) 바닥판 지간의 방향은 그림 4.8-3에 따라야 한다.  <code>i</code>(m)은 4.8.3에서 규정한 바닥판의 지간 </td></tr></tbody></table>
+<table><caption>표 4.8-1 궤도부분 바닥판의 최소두께 (mm)</caption><tbody><tr> <td colspan="2">               바닥판 지간의 방향(주) 바닥판의 구분 </td> <td> 궤도 진행 방향에 직각 </td> <td> 궤도 진행 방향에 평행 </td></tr><tr> <td colspan="2"> 단순판 </td> <td> <code>40l \div 110</code> </td> <td> <code>65l \div 130</code> </td></tr><tr> <td colspan="2"> 연속판 </td> <td> <code>30l \div 110</code> </td> <td> <code>50l \div 130</code> </td></tr><tr> <td rowspan="2"> 캔틸레버판 </td> <td> <code>l \le 0.25</code> </td> <td> <code>280l \div 160</code> </td> <td rowspan="2"> <code>240l \div 130</code> </td></tr><tr> <td> <code>l &gt; 0.25</code> </td> <td> <code>80l \div 210</code> </td></tr><tr> <td colspan="4"> 주) 바닥판 지간의 방향은 그림 4.8-3에 따라야 한다.  <code>i</code>(m)은 4.8.3에서 규정한 바닥판의 지간 </td></tr></tbody></table>
 
 <img src="../../assets/348bbf13a78c543e15fd254753d3c968bdf3344957fa96db5055095d54e0c6a0.gif" alt="묶음 개체입니다.">
 
@@ -2536,7 +2536,7 @@ $$
 
 ④ 등분포고정하중에 의한 연속판의 휨모멘트는 단지간과 중앙지간에서 다르지만 설계를 간략화하기 위해서 등분포 고정하중에 의한 바닥판의 단위폭(m)당의 설계휨모멘트는 표 4.8-3에 의해 계산해야 한다.
 
-<table><caption>표 4.8-3 등분포 고정하중에 의한 바닥판의 단위폭(m)당 설계휨모멘트(kN.m/m)</caption><tbody><tr> <td> 판의 구분 </td> <td> 휨모멘트의 종류 </td> <td> 바닥판 지간방향의 휨모멘트 </td></tr><tr> <td> 단순판 </td> <td> 지간 휨모멘트 </td> <td> <img src="../../assets/211d80d54f9cceda007af89d0c3bdbf3ffaffc286e6f90be67eafbe43e872b6b.gif" alt="KCSC image"> </td></tr><tr> <td> 캔틸레버판 </td> <td> 지점 휨모멘트 </td> <td> <img src="../../assets/a37ae460efc31b9919ec571eadbd95d1a010510960e48027bc721821f9be5913.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 연속판 </td> <td> 지간 휨모멘트 </td> <td> <img src="../../assets/2f114f466da17a9c1532d8adbdf809ff2cf58bee6a6a33e04ce598fb13865e5a.gif" alt="KCSC image"> </td></tr><tr> <td> 지점 휨모멘트 </td> <td> <img src="../../assets/c6d3e65c85aa537b81a3c241fc7fa53a836b8fcd0e789c1783385a925ba24d5a.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.8-3 등분포 고정하중에 의한 바닥판의 단위폭(m)당 설계휨모멘트(kN.m/m)</caption><tbody><tr> <td> 판의 구분 </td> <td> 휨모멘트의 종류 </td> <td> 바닥판 지간방향의 휨모멘트 </td></tr><tr> <td> 단순판 </td> <td> 지간 휨모멘트 </td> <td> <code>+wl_d^2/8</code> </td></tr><tr> <td> 캔틸레버판 </td> <td> 지점 휨모멘트 </td> <td> <img src="../../assets/a37ae460efc31b9919ec571eadbd95d1a010510960e48027bc721821f9be5913.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 연속판 </td> <td> 지간 휨모멘트 </td> <td> <img src="../../assets/2f114f466da17a9c1532d8adbdf809ff2cf58bee6a6a33e04ce598fb13865e5a.gif" alt="KCSC image"> </td></tr><tr> <td> 지점 휨모멘트 </td> <td> <img src="../../assets/c6d3e65c85aa537b81a3c241fc7fa53a836b8fcd0e789c1783385a925ba24d5a.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 ⑤ 설계휨모멘트의 방향과 강재의 배치방향이 다를 때에는 설계휨모멘트방향에 대한 강재의 유효단면적을 사용하거나 또는 프리스트레스 힘의 분력을 이용하여 설계를 수행해야 한다.
 
