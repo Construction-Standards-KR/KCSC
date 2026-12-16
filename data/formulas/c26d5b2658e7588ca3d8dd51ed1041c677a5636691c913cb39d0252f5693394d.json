@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q_u = [q_2 + (\\frac{1}{K})c'_1 \\cot\\phi'_1] e^{2[1 + (\\frac{B}{L})] K \\tan\\phi'_1 (\\frac{H}{B})} - (\\frac{1}{K})c'_1 \\cot\\phi'_1"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "1.5 \\le \\frac{S_u}{p_a} \\le 2.5 \\text{ 일 때, } \\alpha = 0.55 - 0.1\\left(\\frac{S_u}{p_a} - 1.5\\right)"
+}

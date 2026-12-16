@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "N_{corr} = \\left[ 0.77 \\log_{10} \\left( \\frac{1.92}{\\sigma_v'} \\right) \\right] N"
+}
