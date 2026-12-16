@@ -962,7 +962,7 @@ $`W`$       ：횡지지점 양쪽 0.5a 거리 내에 작용하는 가장 불리
 
 <img src="../../assets/0891ddde627d889298f0bc3faa1308edd973000ee697a1b9788582238507c232.gif" alt="KCSC image">      ：단일 경간에 있는 i번째 중도리에 의하여 지지되는 소요 연직하중
 
-<img src="../../assets/2c399428264138a415789f7065606e3c292d201d9198f200c780f712b595b2af.gif" alt="KCSC image"> , <img src="../../assets/281a29e906cc687115f9c8a063266d8eb3203ff5c57a7be34745e9473df5d958.gif" alt="KCSC image"> ：계수하중 $`W`$의 분력성분
+$`W_y`$ , <img src="../../assets/281a29e906cc687115f9c8a063266d8eb3203ff5c57a7be34745e9473df5d958.gif" alt="KCSC image"> ：계수하중 $`W`$의 분력성분
 
 <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image">       ：중력하중
 
