@@ -772,7 +772,7 @@ $`D`$     : 봉의 지름
 
 (3) 전단응력은 다음과 같이 산정한다.
 
-① 양단지지의 평판 웨브 부재의 경우, <img src="../../assets/a6900be7593ff70350e67e5a9eeccf50231b4a2c477df12bfb366dde2d6bf9ea.gif" alt="KCSC image">는 표 4.3-1을 통해 결정한다.
+① 양단지지의 평판 웨브 부재의 경우, $`F_s`$는 표 4.3-1을 통해 결정한다.
 
 <table><caption>표 4.4-1 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <img src="../../assets/1cd63b63b028e6136742c3d757b9f252f0915ab65778860fc07123921eebd10e.gif" alt="KCSC image"> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/36e7ab6662820b341ce57cdebaf49d8963e2662a2e73156ad8d17a86f2a1a56e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/59e44748002a6fbbb3feddba08a1e6ebeff0bc85e1397902a9304c27f250a558.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/587d5d0b3b54df1e07dcc4e08de6e9091da2e79fe791a5fef86b458f04f47437.gif" alt="KCSC image"> </td> <td> <img src="../../assets/500396c601db0452f2ce261967b8b423b05cf40fd4e774c1f070398e7b296cc3.gif" alt="KCSC image"> </td></tr><tr> <td> 탄성좌굴 </td> <td> <img src="../../assets/2865236e162ff0a2a8fe5126dae1832d9e31d695ac1048556b47ebfcd0680ea2.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0e1d270761c5dd0f1d326fa2f0de06c07278124effdfef7bade0e694f3005934.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -798,7 +798,7 @@ $$
 
 <img src="../../assets/a5c88d2408bce1d946de20d6c1a318512ddf191fbba2b2be9a801ad439d8267f.gif" alt="KCSC image">     : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 값
 
-② 일단지지의 평판 웨브 부재의 경우, <img src="../../assets/a6900be7593ff70350e67e5a9eeccf50231b4a2c477df12bfb366dde2d6bf9ea.gif" alt="KCSC image">는 표 4.4-2를 통해 결정한다.
+② 일단지지의 평판 웨브 부재의 경우, $`F_s`$는 표 4.4-2를 통해 결정한다.
 
 <table><caption>표 4.4-2 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <img src="../../assets/1cd63b63b028e6136742c3d757b9f252f0915ab65778860fc07123921eebd10e.gif" alt="KCSC image"> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/36e7ab6662820b341ce57cdebaf49d8963e2662a2e73156ad8d17a86f2a1a56e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/59e44748002a6fbbb3feddba08a1e6ebeff0bc85e1397902a9304c27f250a558.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/587d5d0b3b54df1e07dcc4e08de6e9091da2e79fe791a5fef86b458f04f47437.gif" alt="KCSC image"> </td> <td> <img src="../../assets/500396c601db0452f2ce261967b8b423b05cf40fd4e774c1f070398e7b296cc3.gif" alt="KCSC image"> </td></tr><tr> <td> 탄성좌굴 </td> <td> <img src="../../assets/7875558c7623ce4287e6e4ca89218c6bb859561e6e60e15087332144291eb5ae.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0e1d270761c5dd0f1d326fa2f0de06c07278124effdfef7bade0e694f3005934.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -814,7 +814,7 @@ $$
 
 $`b`$      : 지지되지 않은 단부에서 지지요소의 두께 중간까지의 거리
 
-③ 파이프, 원형 또는 타원형 강관 부재의 경우, <img src="../../assets/a6900be7593ff70350e67e5a9eeccf50231b4a2c477df12bfb366dde2d6bf9ea.gif" alt="KCSC image">는 표 4.4-3을 통해 결정한다.
+③ 파이프, 원형 또는 타원형 강관 부재의 경우, $`F_s`$는 표 4.4-3을 통해 결정한다.
 
 <table><caption>표 4.4-3 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <img src="../../assets/1cd63b63b028e6136742c3d757b9f252f0915ab65778860fc07123921eebd10e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image"> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/36e7ab6662820b341ce57cdebaf49d8963e2662a2e73156ad8d17a86f2a1a56e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e397347221ec943c8faa1c9deef3ca5a0fd99903361ae1bfab37c982609325ca.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/850a65c18768f26c231baa54faa753ff130e202392ab621cc5e51d039325e9a3.gif" alt="KCSC image"> </td> <td> <img src="../../assets/05a6a41ea14d6669f6cfeee4b62630f6d8f35f168fb3e5a9ebea0be02d735e82.gif" alt="KCSC image"> </td></tr><tr> <td> 탄성좌굴 </td> <td> <img src="../../assets/f8ee8ae23eb53f2ce3f422fe2c64a5b0cd29e234d7a0a206d40d656fcf9a1718.gif" alt="KCSC image"> </td> <td> <img src="../../assets/6e06d0240f6b577fc32b5fc0817072b655873cfff95c523180238decbda15b22.gif" alt="KCSC image"> </td></tr></tbody></table>
 

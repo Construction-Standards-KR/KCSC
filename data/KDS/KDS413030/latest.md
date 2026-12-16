@@ -330,7 +330,7 @@ $`A_b`$       ：볼트의 전체 단면적
 
 $`A_c`$       ：내부지점 또는 집중하중 점의 지압스티프너에 대해서는 <img src="../../assets/9ebd3d3c7a0ac8711419e7414715b7f8bd7b2c1289f489bb10a057b4821296de.gif" alt="KCSC image">, 단부지점의 지압스티프너에 대해서는 <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">
 
-$`A_e`$       ：응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서의 유효단면적
+$`A_e`$       ：응력 $`F_n`$에서의 유효단면적
 
 $`A_e`$       ：지압스티프너의 유효단면적
 
@@ -470,19 +470,19 @@ $`F_{c\tau}`$      ：<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa
 
 <img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">      ：탄성단면형상변형좌굴응력
 
-<img src="../../assets/adad6dae9672bb63bead4c4a985bcff07888e1fe552f4919c1e884780dfe7a8e.gif" alt="KCSC image">      ：제작계수의 평균값
+$`F_m`$      ：제작계수의 평균값
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">       ：공칭압축응력
+$`F_n`$       ：공칭압축응력
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">       ：공칭휨응력
+$`F_n`$       ：공칭휨응력
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">       ：볼트의 공칭강도
+$`F_n`$       ：볼트의 공칭강도
 
-<img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image">      ：볼트의 공칭인장강도
+$`F_{ni}`$      ：볼트의 공칭인장강도
 
 <img src="../../assets/8c824d8530a42df99e9feca0531371d97aeadc8e35020f829f376215a7e87306.gif" alt="KCSC image">      ：인장과 전단의 조합력을 받는 볼트의 공칭인장강도
 
-<img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">      ：볼트의 공칭전단강도
+$`F_{nv}`$      ：볼트의 공칭전단강도
 
 <img src="../../assets/cb9ef99b3a1bcfdb7224734821e05762b46bd8bf85103846b70052699ebd3b17.gif" alt="KCSC image">      ：설계응력범위
 
@@ -512,7 +512,7 @@ $`F_u`$       ：볼트의 인장강도
 
 <img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image">      ：타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
 
-<img src="../../assets/3e0693e352a292b8411e4919e203c04f4a7dc7d821569a054cc50bdaa78977a0.gif" alt="KCSC image">      ：지압스티프너의 <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image">와 보 웨브의 $`F_x`$ 중에서 작은 값
+<img src="../../assets/3e0693e352a292b8411e4919e203c04f4a7dc7d821569a054cc50bdaa78977a0.gif" alt="KCSC image">      ：지압스티프너의 $`F_{\mu s}`$와 보 웨브의 $`F_x`$ 중에서 작은 값
 
 <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image">      ：용접재의 인장강도
 
@@ -520,11 +520,11 @@ $`F_x`$       ：강재의 항복강도
 
 <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image">      ：단면의 평균항복강도
 
-<img src="../../assets/bd3d00ba4551a8338f7726aa3f70032c85dde7e8f62222ae8eeb6ecb32aaafa3.gif" alt="KCSC image">      ：모서리(곡면부)의 인장항복강도
+$`F_{\mu c}`$      ：모서리(곡면부)의 인장항복강도
 
-<img src="../../assets/71a48fb20e727b0180b3c2403f6d906e6d518156878217c84c97d3d6dbbda946.gif" alt="KCSC image">      ：평판부의 가중평균 인장강도
+$`F_{\mu i}`$      ：평판부의 가중평균 인장강도
 
-<img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image">      ：스티프너 강재의 항복강도
+$`F_{\mu s}`$      ：스티프너 강재의 항복강도
 
 <img src="../../assets/ab0c4e8bb8a3a52885a48660e615bc0940e329a918762cae3f3276aa71f760f8.gif" alt="KCSC image">      ：3장에 명시되거나 4.9.2.3(3)에 따라 정의된 원강재의 인장항복강도
 
@@ -910,7 +910,7 @@ $`S`$        ：1.28<img src="../../assets/370b904583bd7271fcf7b375edbeb890666d7
 
 $`S_e`$       ：압축연단 또는 인장연단의 응력이 $`F_x`$일 때 산정한 유효단면계수
 
-$`S_e`$       ：압축연단의 응력이 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">일 때 산정한 유효단면계수
+$`S_e`$       ：압축연단의 응력이 $`F_n`$일 때 산정한 유효단면계수
 
 <img src="../../assets/f79cc812bceed03f378caca2017779dd67ffa1c8700e0d641b76680c17099be6.gif" alt="KCSC image">       ：인장연단의 응력이 $`F_x`$일 때 산정한 유효단면계수
 
@@ -2288,7 +2288,7 @@ $$
 
 여기서, $`A_a`$: 부재의 총단면적
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">: 공칭압축응력으로 다음과 같이 산정한다.
+$`F_n`$: 공칭압축응력으로 다음과 같이 산정한다.
 
 (1) <img src="../../assets/cf4ca5b08b5e9329c847e2f0ef65da4e2b8d26e74deb2ee74b39c26baa32445b.gif" alt="KCSC image">인 경우
 
@@ -2432,9 +2432,9 @@ $$
 P_{nl} = F_n A_e \le P_{ne} \tag{4.3-14}
 $$
 
-여기서, <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">: 4.3.2에 정의된 공칭좌굴응력
+여기서, $`F_n`$: 4.3.2에 정의된 공칭좌굴응력
 
-$`A_e`$: 4.3.3.1(1)과 4.3.3.1(2)에 의해 결정된 응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서의 유효단면적
+$`A_e`$: 4.3.3.1(1)과 4.3.3.1(2)에 의해 결정된 응력 $`F_n`$에서의 유효단면적
 
 <img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image">: 4.3.2에 의해 결정되는 항복과 전체좌굴을 고려한 공칭축강도
 
@@ -2442,7 +2442,7 @@ $`A_e`$: 4.3.3.1(1)과 4.3.3.1(2)에 의해 결정된 응력 <img src="../../ass
 
 ① 구멍이 없는 부재
 
-닫힌 원형부재를 제외한 구멍이 있는 부재의 경우, $`A_e`$는 두께와 단면을 구성하는 각 요소의 유효폭을 곱한 값의 합으로 결정하며, 이 때 모든 요소의 유효폭은 응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서 4.12에 따라 결정한다.
+닫힌 원형부재를 제외한 구멍이 있는 부재의 경우, $`A_e`$는 두께와 단면을 구성하는 각 요소의 유효폭을 곱한 값의 합으로 결정하며, 이 때 모든 요소의 유효폭은 응력 $`F_n`$에서 4.12에 따라 결정한다.
 
 가. 닫힌 원통형단면
 
@@ -2626,7 +2626,7 @@ $$
 
 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복응력
 
-① <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">은 다음과 같이 정의한다.
+① $`F_n`$은 다음과 같이 정의한다.
 
 가. <img src="../../assets/38eb2850bb46e700b4cf4efbb64bb60a2d8754b0fb9c2413b207b5fc91011505.gif" alt="KCSC image"> 일 경우
 
@@ -2800,7 +2800,7 @@ $$
 
 <img src="../../assets/493a1ba5e358508fcc31d91547b19c14787ae3972b72b66081765fe03880b039.gif" alt="KCSC image"> : 압축연단에 대한 감소하지 않은 원단면의 탄성단면계수
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">은 다음과 같이 산정한다.
+$`F_n`$은 다음과 같이 산정한다.
 
 ① <img src="../../assets/aa6d30917ce800233dd1c67a260e8472297275f43dc2da42573612c0887032f5.gif" alt="KCSC image"> 인 경우
 
@@ -2968,7 +2968,7 @@ $$
 
 ① 구멍이 없는 부재
 
-구멍이 없는 부재의 경우, 단면을 구성하는 각 요소의 유효폭으로부터 $`S_e`$를 산정한다. 모든 요소의 유효폭은 최대압축응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서 4.12에 따라 산정한다.
+구멍이 없는 부재의 경우, 단면을 구성하는 각 요소의 유효폭으로부터 $`S_e`$를 산정한다. 모든 요소의 유효폭은 최대압축응력 $`F_n`$에서 4.12에 따라 산정한다.
 
 외경두께비 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image"> 이하인 닫힌 원통형 부재의 경우 국부좌굴을 확인할 필요가 없다.
 
@@ -3206,7 +3206,7 @@ $$
 
 여기서, <img src="../../assets/2c0d92ca958d1f4c958896e6862c329c63122beaca2d0bcfdaf503e12265a881.gif" alt="KCSC image">: 지압스티프너의 길이
 
-지압스티프너의 구속판 및 비구속판 요소에 대한 <img src="../../assets/c6d952ada1a49990503b78824fff6686ee0c83f95c3ad2066215105a51b406ec.gif" alt="KCSC image"> 비는 각각 <img src="../../assets/6749237bf7cee864e088f4f770d2a39bf407c51d035b4c07a40922309ba53a37.gif" alt="KCSC image"> 와 <img src="../../assets/0ae5cc95c547a19072802b50912b893728a65efbc7bd739666f00a5c07ed3499.gif" alt="KCSC image">를 초과할 수 없다. <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image">는 스티프너의 항복강도, <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 스티프너의 두께이다.
+지압스티프너의 구속판 및 비구속판 요소에 대한 <img src="../../assets/c6d952ada1a49990503b78824fff6686ee0c83f95c3ad2066215105a51b406ec.gif" alt="KCSC image"> 비는 각각 <img src="../../assets/6749237bf7cee864e088f4f770d2a39bf407c51d035b4c07a40922309ba53a37.gif" alt="KCSC image"> 와 <img src="../../assets/0ae5cc95c547a19072802b50912b893728a65efbc7bd739666f00a5c07ed3499.gif" alt="KCSC image">를 초과할 수 없다. $`F_{\mu s}`$는 스티프너의 항복강도, <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 스티프너의 두께이다.
 
 ##### 4.4.5.2 C형 단면 휨부재의 지압스티프너
 
@@ -3692,7 +3692,7 @@ $`V_u`$ : 소요전단강도
 
 ② 4.4.4의 <img src="../../assets/326acaeb7b71fbc6b7eaef41c6a2c951b898c9ce9899c9c8f925d593a65e97c6.gif" alt="KCSC image">
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image"> : 4.4.2에 정의된 공칭휨좌굴응력
+$`F_n`$ : 4.4.2에 정의된 공칭휨좌굴응력
 
 $`F_x`$ : 강재의 항복강도
 
@@ -3774,7 +3774,7 @@ $`M_u`$ : 집중하중 또는 반력 $`P_u`$의 작용점 또는 그 부근에�
 
 $`P_n`$ : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한, 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image"> : 4.4.2에 정의된 공칭 전체휨좌굴응력
+$`F_n`$ : 4.4.2에 정의된 공칭 전체휨좌굴응력
 
 <img src="../../assets/47a907cb4bf6675e1afce56c7560854bca8b1a6671a8e2a70335456d1e5c049b.gif" alt="KCSC image"> : 4.4.2에 따라 산정한 항복과 전체좌굴을 고려한 공칭휨강도
 
@@ -3794,7 +3794,7 @@ $`P_n`$ : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한, �
 
 <img src="../../assets/9101ecac6b8d3aef48016732e728bc2b2bbae20a2c8573ab0de92333a4ff6113.gif" alt="KCSC image"> : 휨과 비틀림의 조합응력이 최대인 단면 위치의 비틀림 워핑 응력
 
-<img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image"> : 4.4.2에 정의된 전체 휨좌굴응력
+$`F_n`$ : 4.4.2에 정의된 전체 휨좌굴응력
 
 $`F_x`$ : 강재의 항복강도
 
@@ -5622,7 +5622,7 @@ $$
 
 다. 최소 3회의 실험을 수행하여야 한다. 어떠한 실험결과도 합리적인 근거가 제시되지 않는 한 제외해서는 안 된다.
 
-모든 실험체에 대해 치수 및 재료물성을 측정하여야 한다. 측정한 치수와 재료물성은 아래 항목 ③에 따라 저항계수의 산정에 사용한 것과 마찬가지로 공칭강도의 산정에 사용하여야 한다. 규정된 치수와 재료물성은 설계를 위한 공칭강도의 산정에 사용하여야 한다. 측정된 치수 및 재료물성과  공칭 치수 및 재료물성 사이의 편중 및 분산은 표 4.9-1의 선택된 재료 (<img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image">, <img src="../../assets/73e1e087d5affdd689a18758a0607001b4a7ecd545cb6f63ebaa7f4b42898592.gif" alt="KCSC image">) 및 제작 (<img src="../../assets/adad6dae9672bb63bead4c4a985bcff07888e1fe552f4919c1e884780dfe7a8e.gif" alt="KCSC image">, <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image">) 계수에 반영하여야 한다. 그렇지 않은 경우 선택된 <img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image"> 및 <img src="../../assets/adad6dae9672bb63bead4c4a985bcff07888e1fe552f4919c1e884780dfe7a8e.gif" alt="KCSC image"> 의 값은 표 4.9-1에 주어진 값보다 크지 않아야 하며, <img src="../../assets/73e1e087d5affdd689a18758a0607001b4a7ecd545cb6f63ebaa7f4b42898592.gif" alt="KCSC image"> 및 <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image"> 의 값은 표 4.9-1에 주어진 값보다 작지 않아야 한다.
+모든 실험체에 대해 치수 및 재료물성을 측정하여야 한다. 측정한 치수와 재료물성은 아래 항목 ③에 따라 저항계수의 산정에 사용한 것과 마찬가지로 공칭강도의 산정에 사용하여야 한다. 규정된 치수와 재료물성은 설계를 위한 공칭강도의 산정에 사용하여야 한다. 측정된 치수 및 재료물성과  공칭 치수 및 재료물성 사이의 편중 및 분산은 표 4.9-1의 선택된 재료 (<img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image">, <img src="../../assets/73e1e087d5affdd689a18758a0607001b4a7ecd545cb6f63ebaa7f4b42898592.gif" alt="KCSC image">) 및 제작 ($`F_m`$, <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image">) 계수에 반영하여야 한다. 그렇지 않은 경우 선택된 <img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image"> 및 $`F_m`$ 의 값은 표 4.9-1에 주어진 값보다 크지 않아야 하며, <img src="../../assets/73e1e087d5affdd689a18758a0607001b4a7ecd545cb6f63ebaa7f4b42898592.gif" alt="KCSC image"> 및 <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image"> 의 값은 표 4.9-1에 주어진 값보다 작지 않아야 한다.
 
 ③ 실험 평가된 요소, 조립체, 접합부 혹은 부재의 강도는 다음 식 (4.9-1)을 만족하여야 한다.
 
@@ -5752,13 +5752,13 @@ $`C_c`$ : 상관계수
 
 성형단면의 평판요소에 대한 기계적 특성 및 3.4.2에서 사용되는 원강재의 대표적인 기계적 특성을 결정하기 위한 시험은 이 장에 따라야 한다:
 
-①  평판항복강도 <img src="../../assets/71a48fb20e727b0180b3c2403f6d906e6d518156878217c84c97d3d6dbbda946.gif" alt="KCSC image">는 대표적인 냉간성형 부재의 평평한 부분에서 길이방향으로 채취된 표 준인장쿠폰의 항복응력에 대한 가중평균에 의해 결정하여야 한다.
+①  평판항복강도 $`F_{\mu i}`$는 대표적인 냉간성형 부재의 평평한 부분에서 길이방향으로 채취된 표 준인장쿠폰의 항복응력에 대한 가중평균에 의해 결정하여야 한다.
 
 ② 가중평균은 각각의 평평한 영역에 대한 평균 항복응력과 그 단면적의 곱의 합을 단면 내 평판의 총단면적으로 나눈 값이 되어야 한다.
 
 ③ 이러한 쿠폰의 정확한 수는 부재의 형상, 즉 단면 내 평판의 개수에 의해 결정되어야 하지만, 각각의 평판 중앙부에서 최소 하나의 인장쿠폰은 절취하여야 한다.
 
-④ 만약, 실제 원강재의 항복강도가 공칭항복강도를 초과할 경우, 평판항복강도 <img src="../../assets/71a48fb20e727b0180b3c2403f6d906e6d518156878217c84c97d3d6dbbda946.gif" alt="KCSC image">는 시험값을 실제 원강재의 항복강도에 대한 공칭항복강도의 비로 곱하여 보정해야 한다.
+④ 만약, 실제 원강재의 항복강도가 공칭항복강도를 초과할 경우, 평판항복강도 $`F_{\mu i}`$는 시험값을 실제 원강재의 항복강도에 대한 공칭항복강도의 비로 곱하여 보정해야 한다.
 
 (3) 원강재
 

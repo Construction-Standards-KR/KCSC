@@ -148,7 +148,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`E_s`$   : 철근 탄성계수, MPa
 
-·<img src="../../assets/30da79ed2f42edb875e9a8a0b4a4df56aa8f9d9f539c1ec7c2131e174f7adcfb.gif" alt="KCSC image">   : 콘크리트에 매립된 GFRP 스터럽 시험체의 파괴 시 최대하중, N
+·$`F_{ub}`$   : 콘크리트에 매립된 GFRP 스터럽 시험체의 파괴 시 최대하중, N
 
 ·$`f_{ck}`$   : 콘크리트 설계기준 압축강도, MPa
 
@@ -346,7 +346,7 @@ $$
 X = \frac{f_{ub}}{f_u} \tag{3.2-3}
 $$
 
-여기서, <img src="../../assets/30da79ed2f42edb875e9a8a0b4a4df56aa8f9d9f539c1ec7c2131e174f7adcfb.gif" alt="KCSC image">는 콘크리트에 묻힌 GFRP 스터럽 시험체의 파괴시 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2), <img src="../../assets/304a8a4d6993a5aec357e61c203b33a2161dac79a3eec01fa75808db40285273.gif" alt="KCSC image">는 3.3절에 따른 인장 특성 시험을 통한 극한인장강도(MPa), 그리고 <img src="../../assets/166e03b1bcad990cf0a3ce6f22b14e425f127b304401f1c15e26ac616178bfd3.gif" alt="KCSC image">는 굽힘에 의한 강도감소비이다.
+여기서, $`F_{ub}`$는 콘크리트에 묻힌 GFRP 스터럽 시험체의 파괴시 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2), <img src="../../assets/304a8a4d6993a5aec357e61c203b33a2161dac79a3eec01fa75808db40285273.gif" alt="KCSC image">는 3.3절에 따른 인장 특성 시험을 통한 극한인장강도(MPa), 그리고 <img src="../../assets/166e03b1bcad990cf0a3ce6f22b14e425f127b304401f1c15e26ac616178bfd3.gif" alt="KCSC image">는 굽힘에 의한 강도감소비이다.
 
 ##### 3.2.2.3 부착강도
 
