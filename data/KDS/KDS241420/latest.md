@@ -78,7 +78,7 @@ captured_blocks_sha256: "d907f5c2de7feabe6cc81a2ec4e9d8e13242c20e347f67d9bbd1213
 
 ● 사인장철근: 철근 콘크리트 보에 하중 작용으로 인해 사인장 균열이 발생하며 균열은 휨균열과 달리 주로 전단응력에 지배되어 갑작스러운 파괴를 유발하므로 이를 방지하기 위하여 전단(보강)철근을 배근해야 한다. 이때 보에 배치하는 전단철근을 복부철근 또는 사인장철근이라 함.
 
-● 설계강도: 공칭강도에 강도감소계수 <img src="../../assets/a7ecd9572f90b829ea2e3bb35f50218c76d504d2843665516a2e7a7469c9404f.gif" alt="KCSC image">를 곱한 강도
+● 설계강도: 공칭강도에 강도감소계수 $`\Phi`$를 곱한 강도
 
 ● 설계단면력: 하중작용에 의해 부재단면에 생기는 휨모멘트, 전단력, 축방향력 및 비틀림모멘트. 강도설계법에서는 계수하중작용에 의해 생기는 부재의 단면력이므로 소요강도라고도 함.
 
@@ -156,7 +156,7 @@ captured_blocks_sha256: "d907f5c2de7feabe6cc81a2ec4e9d8e13242c20e347f67d9bbd1213
 
 ● 프리스트레스 힘: 프리스트레싱에 의하여 부재의 단면에 작용하고 있는 힘
 
-● 프리스트레스 힘의 전달(prestressing transfer): 정착단면으로부터 일반단면으로 프리스트레스 힘이 전달되면서 단면 내에서의 응력분포곡선은 비연속 분포로부터 점차적으로 선형 연속 분포로 바뀌게 되는데 이 과정에서 단면 내에 수직응력(<img src="../../assets/487808fe486472299f42b6d82e90e012a29ab778786ccba24f2a597f341f4165.gif" alt="KCSC image">)과 전단응력()이 발생하는 3차원적인 현상
+● 프리스트레스 힘의 전달(prestressing transfer): 정착단면으로부터 일반단면으로 프리스트레스 힘이 전달되면서 단면 내에서의 응력분포곡선은 비연속 분포로부터 점차적으로 선형 연속 분포로 바뀌게 되는데 이 과정에서 단면 내에 수직응력($`f`$)과 전단응력()이 발생하는 3차원적인 현상
 
 ● 프리스트레싱: 프리스트레스를 주는 일
 
@@ -174,33 +174,33 @@ captured_blocks_sha256: "d907f5c2de7feabe6cc81a2ec4e9d8e13242c20e347f67d9bbd1213
 
 ### 1.3 기호정의
 
-$`A_c`$     ＝ 부재의 단면적(<img src="../../assets/56da085b095a2002dc88bc2f30b307780a8b7b5aa60255a68da0018c03a45dc2.gif" alt="KCSC image">)
+$`A_c`$     ＝ 부재의 단면적($`\mathrm{mm}^2`$)
 
-$`\Xi_c`$     ＝ 콘크리트의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_c`$     ＝ 콘크리트의 탄성계수(MPa)
 
-$`\Xi_{ci}`$    ＝ 재령 28일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_{ci}`$    ＝ 재령 28일에서 콘크리트의 초기 접선탄성계수(MPa)
 
-<img src="../../assets/0c6da9f01385ac37a80123657c9ff1a0961b81d8e05e88ab81cd5bab55562da2.gif" alt="KCSC image"> ＝ 재령 $`t'`$일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`E_{ci}(t')`$ ＝ 재령 $`t'`$일에서 콘크리트의 초기 접선탄성계수(MPa)
 
-<img src="../../assets/432d93725d68ff1f3d2ee996f0fc30d7fe662892f96448e289fece0112f47c23.gif" alt="KCSC image">    ＝ 장기변형을 고려할 경우의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`E_{dj}`$    ＝ 장기변형을 고려할 경우의 탄성계수(MPa)
 
-<img src="../../assets/752852fe880ab292ad610cf5e21d1b6e605b865bc673ccc59ce469d36cffc7ec.gif" alt="KCSC image">     ＝ 콘크리트의 순간탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`E_{ij}`$     ＝ 콘크리트의 순간탄성계수(MPa)
 
-$`\Xi_s`$     ＝ 철근의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_s`$     ＝ 철근의 탄성계수(MPa)
 
-$`f_c(t')`$  ＝ 재령 $`t'`$일에서 콘크리트의 압축응력(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_c(t')`$  ＝ 재령 $`t'`$일에서 콘크리트의 압축응력(MPa)
 
-$`f_{ck}`$     ＝ 콘크리트의 설계기준압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{ck}`$     ＝ 콘크리트의 설계기준압축강도(MPa)
 
-<img src="../../assets/aca1a04dbdb2199565c4b8b2e01181d616ddbbfd7dfff18b58c9f897b1298dfa.gif" alt="KCSC image">     ＝ 콘크리트 타설 후<img src="../../assets/11a303a1ab1e27e90a0c861d763c219560820b2aa65381a2b8d332b770aee214.gif" alt="KCSC image">일의 압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{cj}`$     ＝ 콘크리트 타설 후$`j`$일의 압축강도(MPa)
 
-$`f_{cr}`$     ＝ 콘크리트의 배합강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{cr}`$     ＝ 콘크리트의 배합강도(MPa)
 
-<img src="../../assets/1c18305a3c1e35d69886b63e2f9cac588e1e2da077bd7c44ece3c4e612c6f2b3.gif" alt="KCSC image">    ＝ 재령 28일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{cu}`$    ＝ 재령 28일에서 콘크리트의 평균압축강도(MPa)
 
-<img src="../../assets/e7b3d355decc7a265e3521b20265278520bd8bf215f65bbeb2496cf2a52a366d.gif" alt="KCSC image"> ＝ 재령$`t`$일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{cu}(t)`$ ＝ 재령$`t`$일에서 콘크리트의 평균압축강도(MPa)
 
-<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">     ＝ 콘크리트 타설 후 j일에서의 콘크리트의 인장강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{tj}`$     ＝ 콘크리트 타설 후 j일에서의 콘크리트의 인장강도(MPa)
 
 $`\hbar`$       ＝ 개념 부재치수(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
 
@@ -208,7 +208,7 @@ $`\hbar`$       ＝ 개념 부재치수(<img src="../../assets/681fda61550f210ed
 
 $`RH`$     ＝ 외기의 상대습도, <img src="../../assets/4ee6b8e8a9244e157502980e1089cd819827d780fe4fee92456ff9cdf74a2b76.gif" alt="KCSC image">
 
-$`s`$       ＝ 표준편차(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`s`$       ＝ 표준편차(MPa)
 
 $`t`$      ＝ 콘크리트의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
 
@@ -286,9 +286,9 @@ $`\phi_{RH}`$     ＝외기의 상대습도와 부재 두께가 크리프에 미
 
 ① 콘크리트의 설계기준 압축강도 <img src="../../assets/38c60595b85dce853e1d7e0d05f09b587d129f7f8666140ad000349e52fc244c.gif" alt="KCSC image">는 표 3.2-1에 규정된 값 이상이라야 한다.
 
-<table><caption>표 3.2-1 콘크리트의 최저 설계기준압축강도</caption><tbody><tr> <td colspan="2"> 부재의 종류 </td> <td> 최저 설계기준압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">) </td></tr><tr> <td colspan="2"> 무근 콘크리트 부재 </td> <td> 18 </td></tr><tr> <td colspan="2"> 철근 콘크리트 부재 </td> <td> 21 </td></tr><tr> <td rowspan="2"> 프리스트레스트 콘크리트 부재 </td> <td> 프리텐션  방식 </td> <td> 35 </td></tr><tr> <td> 포스트텐션 방식 </td> <td> 30 </td></tr><tr> <td colspan="3"> 주) PSM(Precast Span Method)공법 및 FCM(Free Cantilevered Method)공법의 경우 콘크리트 최저 설계기준압축강도 40 <img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">로 해야 한다. </td></tr></tbody></table>
+<table><caption>표 3.2-1 콘크리트의 최저 설계기준압축강도</caption><tbody><tr> <td colspan="2"> 부재의 종류 </td> <td> 최저 설계기준압축강도(MPa) </td></tr><tr> <td colspan="2"> 무근 콘크리트 부재 </td> <td> 18 </td></tr><tr> <td colspan="2"> 철근 콘크리트 부재 </td> <td> 21 </td></tr><tr> <td rowspan="2"> 프리스트레스트 콘크리트 부재 </td> <td> 프리텐션  방식 </td> <td> 35 </td></tr><tr> <td> 포스트텐션 방식 </td> <td> 30 </td></tr><tr> <td colspan="3"> 주) PSM(Precast Span Method)공법 및 FCM(Free Cantilevered Method)공법의 경우 콘크리트 최저 설계기준압축강도 40 MPa로 해야 한다. </td></tr></tbody></table>
 
-② 콘크리트 타설 후<img src="../../assets/11a303a1ab1e27e90a0c861d763c219560820b2aa65381a2b8d332b770aee214.gif" alt="KCSC image">일의 압축강도는 <img src="../../assets/87c6b993a604954681256005d4a266d9175047afbd79b59d01d3b7369885df44.gif" alt="KCSC image">로 표시한다.
+② 콘크리트 타설 후$`j`$일의 압축강도는 <img src="../../assets/87c6b993a604954681256005d4a266d9175047afbd79b59d01d3b7369885df44.gif" alt="KCSC image">로 표시한다.
 
 (2) 콘크리트의 탄성계수
 
@@ -302,9 +302,9 @@ $$
 G_c = \frac{E_c}{2(1 + \nu)} \tag{3.2-1}
 $$
 
-여기서, <img src="../../assets/9818d68d7fcc3e92368c68b77f64151f0b1d28d224f148a9373bc615116ce77d.gif" alt="KCSC image">：콘크리트의 전단탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+여기서, <img src="../../assets/9818d68d7fcc3e92368c68b77f64151f0b1d28d224f148a9373bc615116ce77d.gif" alt="KCSC image">：콘크리트의 전단탄성계수(MPa)
 
-<img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="KCSC image">：콘크리트의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="KCSC image">：콘크리트의 탄성계수(MPa)
 
 <img src="../../assets/896d32e20de0e18145f2dc7c2422f3b0c0c696be5cb261062f2a4769f18adc53.gif" alt="KCSC image">：포아송비
 
@@ -576,19 +576,19 @@ $`d'`$  = 압축연단에서 압축철근의 중심까지의 거리
 
 <img src="../../assets/3c1b882ef46e54d92aa10d570fb7ad7ded28c89c49f1118aa7f6b00e9b9a0505.gif" alt="KCSC image">  = 총단면의 중심에서부터 압축철근의 중심까지의 거리
 
-<img src="../../assets/a9ca4a0d5eceae72caf2643c1566b96ee302cb733963ee9104a2824d0e197579.gif" alt="KCSC image">  = 철근의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/a9ca4a0d5eceae72caf2643c1566b96ee302cb733963ee9104a2824d0e197579.gif" alt="KCSC image">  = 철근의 탄성계수(MPa)
 
-<img src="../../assets/510b1e9da9e94850d7d2de00f769121cc6e5866dc5c3c68dada16938e8f8283b.gif" alt="KCSC image">  = 콘크리트의 설계기준압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/510b1e9da9e94850d7d2de00f769121cc6e5866dc5c3c68dada16938e8f8283b.gif" alt="KCSC image">  = 콘크리트의 설계기준압축강도(MPa)
 
-<img src="../../assets/f03fdc3adc7d8ebcb4ff7a04352e81812ce545449154d2265d716bf762a9c650.gif" alt="KCSC image">  = 경량 콘크리트의 평균쪼갬인장강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/f03fdc3adc7d8ebcb4ff7a04352e81812ce545449154d2265d716bf762a9c650.gif" alt="KCSC image">  = 경량 콘크리트의 평균쪼갬인장강도(MPa)
 
-<img src="../../assets/eedd9817839224951be5609f809d8b6c67aacc7cb84873c5e83ada34f75a0427.gif" alt="KCSC image"> = 평형변형률 상태의 압축철근의 응력(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/eedd9817839224951be5609f809d8b6c67aacc7cb84873c5e83ada34f75a0427.gif" alt="KCSC image"> = 평형변형률 상태의 압축철근의 응력(MPa)
 
-<img src="../../assets/9ed95aeab07b268225aea35dbae75a26b044db0c125458d97ddf4e93fd00fc29.gif" alt="KCSC image">  = 철근의 항복강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/9ed95aeab07b268225aea35dbae75a26b044db0c125458d97ddf4e93fd00fc29.gif" alt="KCSC image">  = 철근의 항복강도(MPa)
 
-<img src="../../assets/bc6c19deac546697c45081c658fea2602115052ceb7c3f5ce7afd72db8c5c512.gif" alt="KCSC image">  = 종방향 비틀림 철근의 항복강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/bc6c19deac546697c45081c658fea2602115052ceb7c3f5ce7afd72db8c5c512.gif" alt="KCSC image">  = 종방향 비틀림 철근의 항복강도(MPa)
 
-<img src="../../assets/c09cbf199d4e5e9c227816b02b6dfc80ed8380df64ced3e2417ee79a3e776937.gif" alt="KCSC image"> = 폐합된 횡비틀림 철근의 항복강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/c09cbf199d4e5e9c227816b02b6dfc80ed8380df64ced3e2417ee79a3e776937.gif" alt="KCSC image"> = 폐합된 횡비틀림 철근의 항복강도(MPa)
 
 <img src="../../assets/226f35990703b1d267a23f299895c424fa00bbb282b0f637ce5faffc5c3e480c.gif" alt="KCSC image">   = 단면의 도심에 대한 콘크리트 총단면의 단면 2차모멘트
 
@@ -1250,7 +1250,7 @@ $$
 \Delta f_{pf} = f_{po} (kl_x + \mu\alpha) \tag{4.5-2}
 $$
 
-여기서,  <img src="../../assets/f70ee09e25e2dd998e2aae579f91570690e9ae5902c1749ebe64997642105bad.gif" alt="KCSC image">：긴장재의 단위 길이당 파상마찰 계수
+여기서,  $`\bar{k}`$：긴장재의 단위 길이당 파상마찰 계수
 
 <img src="../../assets/ae09d3833e55ab66d85a6fcf18e15dbcd64590ce8170550a4d0a1b72837f7109.gif" alt="KCSC image">：정착단으로부터 임의의 점 <img src="../../assets/ab36508102d58d5bf42ca0c0e2d48de1997df21f7a79eeb6164620f86b4648d3.gif" alt="KCSC image">까지의 긴장재의 길이
 
@@ -1260,7 +1260,7 @@ $$
 
 사용재료에 대한 상수 <img src="../../assets/1203a01d340f9e04be3c2203ae8deeef4a5ae6da737879838bd6ab31791acbd0.gif" alt="KCSC image">와 <img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">의 실험자료가 없을 때에는 표 4.5-1의 값을 사용할 수 있다. 다만, 표 4.5-1은 일반적으로 예측할 수 있는 값의 범위를 제시한 것으로서 특수한 긴장재와 쉬스를 사용하는 경우에는 이들 계수의 값을 제작자로부터 얻어야 한다. 정착을 하기 전에 일어나는 마찰손실은 설계시에 평가하여 프리스트레스를 도입하는 동안에 고려되어야 한다. 강성 덕트는 콘크리트를 치는 동안에 확연하게 나타나는 울퉁불퉁함이 없이 덕트의 정확한 위치를 유지할 수 있도록 충분한 강도를 가져야한다. 강성 덕트는 서로 용접되거나 연결되어 만들어져야 한다. 용접연결에 대해서는 아연도금이 요구되지 않는다.
 
-<table><caption>표 4.5-1 파상마찰계수(<img src="../../assets/f70ee09e25e2dd998e2aae579f91570690e9ae5902c1749ebe64997642105bad.gif" alt="KCSC image">)와 곡률마찰계수(<img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">)</caption><tbody><tr> <td> 긴장재의 형태 </td> <td> 덕트의 형태 </td> <td> 파상마찰계수 <img src="../../assets/92451447aecc6708f97d889e79e07f0810865bd72af1013329605beaf81bcf4f.gif" alt="KCSC image"> </td> <td> 곡률마찰계수 <img src="../../assets/498f351fa6a9179c2cc774532e1083fb058eec7cfe1642afd5aea9cff12bbc80.gif" alt="KCSC image"> </td></tr><tr> <td> PS강선 또는 도금되지 않은 PS강연선 </td> <td> 금속쉬스 아연도금 금속쉬스 아스팔트 또는 그리스로 코팅되고 피복된 것 아연도금된 강성덕트 </td> <td> 0.0066 0.0050 0.0066   0.0007 </td> <td> 0.30 0.25 0.30   0.25 </td></tr><tr> <td> 고강도 강봉 </td> <td> 금속쉬스 아연도금된 금속쉬스 </td> <td> 0.0010 0.0007 </td> <td> 0.20 0.15 </td></tr></tbody></table>
+<table><caption>표 4.5-1 파상마찰계수(<code>\bar{k}</code>)와 곡률마찰계수(<img src="../../assets/9431fe243cd2ea7057a6a46eeb44ec865a6f9124413fe5fb1a4db35a4ad6467f.gif" alt="KCSC image">)</caption><tbody><tr> <td> 긴장재의 형태 </td> <td> 덕트의 형태 </td> <td> 파상마찰계수 <img src="../../assets/92451447aecc6708f97d889e79e07f0810865bd72af1013329605beaf81bcf4f.gif" alt="KCSC image"> </td> <td> 곡률마찰계수 <img src="../../assets/498f351fa6a9179c2cc774532e1083fb058eec7cfe1642afd5aea9cff12bbc80.gif" alt="KCSC image"> </td></tr><tr> <td> PS강선 또는 도금되지 않은 PS강연선 </td> <td> 금속쉬스 아연도금 금속쉬스 아스팔트 또는 그리스로 코팅되고 피복된 것 아연도금된 강성덕트 </td> <td> 0.0066 0.0050 0.0066   0.0007 </td> <td> 0.30 0.25 0.30   0.25 </td></tr><tr> <td> 고강도 강봉 </td> <td> 금속쉬스 아연도금된 금속쉬스 </td> <td> 0.0010 0.0007 </td> <td> 0.20 0.15 </td></tr></tbody></table>
 
 나. 정착장치에서의 활동에 의한 손실량
 
@@ -1496,11 +1496,11 @@ $$
 
 가. 1.2에 정의되어 있는 검토 등급을 적용해야 한다.
 
-(가) 등급 Ⅰ: 사용하중에서는 전체단면적에 대하여 인장응력이 발생하여서는 안 된다. 시공 중의 인장응력은 0.7<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">를 넘지 않아야 한다.
+(가) 등급 Ⅰ: 사용하중에서는 전체단면적에 대하여 인장응력이 발생하여서는 안 된다. 시공 중의 인장응력은 0.7$`f_{tj}`$를 넘지 않아야 한다.
 
-(나) 등급 Ⅱ: 사용하중하에서, 콘크리트 피복두께 단면에서의 상시 사용하중 조합에서는 인장응력이 발생하여서는 안 되며, 흔치않은 사용하중 조합에서 콘크리트 피복두께 단면에서의 인장응력은 <img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">를 넘지 않아야 하며 그 밖의 단면에서는 1.5<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image"> 를 넘지 않아야 한다. 시공 중에 콘크리트 피복두께 단면에서의 인장응력은 0.7<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image"> 를 넘지 않아야 하며 그 밖의 단면에서는 1.5<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image"> 를 넘지 않아야 한다.
+(나) 등급 Ⅱ: 사용하중하에서, 콘크리트 피복두께 단면에서의 상시 사용하중 조합에서는 인장응력이 발생하여서는 안 되며, 흔치않은 사용하중 조합에서 콘크리트 피복두께 단면에서의 인장응력은 $`f_{tj}`$를 넘지 않아야 하며 그 밖의 단면에서는 1.5$`f_{tj}`$ 를 넘지 않아야 한다. 시공 중에 콘크리트 피복두께 단면에서의 인장응력은 0.7$`f_{tj}`$ 를 넘지 않아야 하며 그 밖의 단면에서는 1.5$`f_{tj}`$ 를 넘지 않아야 한다.
 
-여기서, <img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">는 0.6+0.06<img src="../../assets/aca1a04dbdb2199565c4b8b2e01181d616ddbbfd7dfff18b58c9f897b1298dfa.gif" alt="KCSC image"> (MPa) 이며, <img src="../../assets/aca1a04dbdb2199565c4b8b2e01181d616ddbbfd7dfff18b58c9f897b1298dfa.gif" alt="KCSC image">는  j일에서의 콘크리트 압축강도(MPa)이다.
+여기서, $`f_{tj}`$는 0.6+0.06$`f_{cj}`$ (MPa) 이며, $`f_{cj}`$는  j일에서의 콘크리트 압축강도(MPa)이다.
 
 (다) 등급 Ⅲ: 축응력은 균열단면만으로 산출한다.
 
@@ -1992,7 +1992,7 @@ $$
 
 가. 각 PS강재에 대해, 파열 효과에 대한 검토를 다음 방법에 따라 수행해야 한다.
 
-나. 식 (4.5-43)으로부터 구한 콘크리트의 횡방향 인장응력(<img src="../../assets/738490ffb54d15d957a20f4540e3ea22378a63d628654f87a270540d5a0212d3.gif" alt="KCSC image">)은 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1.25배보다 크지 않아야 한다.
+나. 식 (4.5-43)으로부터 구한 콘크리트의 횡방향 인장응력(<img src="../../assets/738490ffb54d15d957a20f4540e3ea22378a63d628654f87a270540d5a0212d3.gif" alt="KCSC image">)은 콘크리트의 인장강도($`f_{tj}`$)의 1.25배보다 크지 않아야 한다.
 
 $$
 f_{tej} = 0\cdot 5 \left(1 - \frac{a_j}{d_j}\right) \frac{F_{j0}}{e' d_j} < 1\cdot 25 f_{tj} \tag{4.5-43}
@@ -2094,7 +2094,7 @@ $$
 
 <img src="../../assets/3b9ed4396517ea899359d6964f5022a5d141b08ecb69d31bfdded15ab84df800.gif" alt="KCSC image">는 프리즘 ABCD에 작용하는 수평력.
 
-나. 횡방향 좌표 t의 단면의 최대 전단응력은 전달전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)과 가장 불리한 하중조합에 의하여 결정된 최대 전단응력(<img src="../../assets/b58c85b1f55019516c3e920e76d3be1b3aace08ff371ef6c6b9cc44d6470b8d0.gif" alt="KCSC image">)과의 합이며 단면에 발생하는 최대 전단응력은 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1.5배보다 크지 않아야 한다.
+나. 횡방향 좌표 t의 단면의 최대 전단응력은 전달전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)과 가장 불리한 하중조합에 의하여 결정된 최대 전단응력(<img src="../../assets/b58c85b1f55019516c3e920e76d3be1b3aace08ff371ef6c6b9cc44d6470b8d0.gif" alt="KCSC image">)과의 합이며 단면에 발생하는 최대 전단응력은 콘크리트의 인장강도($`f_{tj}`$)의 1.5배보다 크지 않아야 한다.
 
 $$
 \tau_{q,\max} = \max(\tau_d + \tau) < 1\cdot 5 f_{tj} \tag{4.5-51}
@@ -2114,7 +2114,7 @@ $$
 V_{xe} = V_x \left[ 1 - \left( \frac{f_{tj}}{3 \tau_d} \right)^2 \right] \tag{4.5-53}
 $$
 
-식 (4.5-53)에서 도입전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)가 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1/3보다 작아지면, 콘크리트가 전단력을 부담한다고 가정해야 한다.
+식 (4.5-53)에서 도입전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)가 콘크리트의 인장강도($`f_{tj}`$)의 1/3보다 작아지면, 콘크리트가 전단력을 부담한다고 가정해야 한다.
 
 나. 위에서 계산된 철근의 단면적 $`A_i`$이 (<img src="../../assets/c6165fcda29802db70625e0892fc571aafb822b80095fbf6ea68eb701563e807.gif" alt="KCSC image">)보다 작은 경우에는, 프리스트레스 힘의 도입으로 인한 추가 철근은 필요하지 않다.
 
@@ -3222,7 +3222,7 @@ $$
 
 (3) 기호
 
-<img src="../../assets/487808fe486472299f42b6d82e90e012a29ab778786ccba24f2a597f341f4165.gif" alt="KCSC image"> : 아치의 높이
+$`f`$ : 아치의 높이
 
 $`a`$ : 스프링잉(springing)에서 단위길이당 고정하중(kN/m)
 
