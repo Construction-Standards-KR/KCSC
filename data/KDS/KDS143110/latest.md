@@ -400,7 +400,7 @@ $$
 
 $`F_y`$ : 강재의 항복강도(MPa)
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">  : 강재의 탄성계수(MPa)
+$`E`$  : 강재의 탄성계수(MPa)
 
 $`K'`$  : 유효길이계수
 
@@ -786,7 +786,7 @@ $$
 F_{cr} = \frac{C_b \pi^2 E}{\left( \frac{L_b}{r_{ts}} \right)^2} \sqrt{1 + 0.078 \frac{Jc}{S_x h_o} \left( \frac{L_b}{r_{ts}} \right)^2} \tag{4.3-5}
 $$
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수(MPa)
+$`E`$ : 강재의 탄성계수(MPa)
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image"> : 단면비틀림상수(mm4)
 
@@ -1188,7 +1188,7 @@ $$
 
 <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : 플랜지의 두께(mm)
 
-<img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 탄성단면계수(mm3)
+$`S`$ : 탄성단면계수(mm3)
 
 ③  세장판 단면플랜지를 갖는 단면의 경우
 
@@ -1248,7 +1248,7 @@ $$
 
 여기서, <img src="../../assets/a527d98c8511bfce09fc6503f60606e0e6a58edc75737a5b40d9485a9d4edef3.gif" alt="KCSC image">      (4.3-49)
 
-<img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 탄성단면계수(mm3)
+$`S`$ : 탄성단면계수(mm3)
 
 $`D`$ : 원형강관의 외경(mm)
 
@@ -3990,7 +3990,7 @@ $$
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 6.3.1.1.10(1)에 규정된 하이브리드 단면의 응력감소계수
 
-<img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image"> : 계수하중에 의한 내부 비틀림모멘트 (N·mm)
+$`T`$ : 계수하중에 의한 내부 비틀림모멘트 (N·mm)
 
 (3) 종방향보강재로 보강된 압축플랜지
 
@@ -4108,7 +4108,7 @@ $$
 I_l \ge \psi w t_{fc}^3 \tag{4.3-285}
 $$
 
-여기서, <img src="../../assets/03b15865aa1f551124173ee9e0cb455e8152a00bde353d7dda72862c4922b199.gif" alt="KCSC image"> $`\equiv`$ 0.125<img src="../../assets/6b1cbdae24617a9cb3fe3f6bb4b02664596aa77a28cdd3674b1c6060b12b3ae6.gif" alt="KCSC image"> ($`n`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">1인 경우)
+여기서, $`\psi`$ $`\equiv`$ 0.125<img src="../../assets/6b1cbdae24617a9cb3fe3f6bb4b02664596aa77a28cdd3674b1c6060b12b3ae6.gif" alt="KCSC image"> ($`n`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">1인 경우)
 
 $`\equiv`$ 1.120<img src="../../assets/6b1cbdae24617a9cb3fe3f6bb4b02664596aa77a28cdd3674b1c6060b12b3ae6.gif" alt="KCSC image"> ($`n`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">2인 경우)
 
@@ -4200,7 +4200,7 @@ $$
 M_n = F_y S \left[ 1 - \frac{0.064 F_y S l}{A E} \left( \frac{\sum \left( \frac{b}{t} \right)}{I_y} \right)^{0.5} \right] \tag{4.3-289}
 $$
 
-여기서, <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 휨축에 관한 단면계수(mm3)
+여기서, $`S`$ : 휨축에 관한 단면계수(mm3)
 
 $`A`$ : 박스를 형성하는 판의 중심선으로 둘러싸인 면적(mm2)
 
@@ -4818,7 +4818,7 @@ $`L`$ : 부재 경간길이 (mm)
 
 $`\eta`$ : 경간 내에서 가새 지점의 수
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수 (N/mm2)
+$`E`$ : 강재의 탄성계수 (N/mm2)
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : 약축에 대한 단면2차모멘트 (mm4)
 
@@ -5100,7 +5100,7 @@ $`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
 <img src="../../assets/e4e56148ffd1800b832181955878a0b89e3983454b69989a15bacd0d749c1790.gif" alt="KCSC image"> : 구조물 단면의 정점부에서 스프링라인까지 연직거리의 2배 (m)
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 파형강판의 탄성계수 (MPa)
+$`E`$ : 파형강판의 탄성계수 (MPa)
 
 $`A`$ : 파형강판의 단면적 (mm2/mm)
 
@@ -5210,11 +5210,11 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 대골형을 제외한 병렬구조물 : <img src="../../assets/bc3e4dfdcf1538e1de0cfac2fdddfac9724b764992c342c0f23821af9d475694.gif" alt="KCSC image">
 
-<img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 병렬구조물의 인접 구조물 간 최소거리 (<img src="../../assets/8f534c8f51bc08f4487f83f949951b5640fc6ec95bdda13134862620937fa994.gif" alt="KCSC image">)
+$`S`$ : 병렬구조물의 인접 구조물 간 최소거리 (<img src="../../assets/8f534c8f51bc08f4487f83f949951b5640fc6ec95bdda13134862620937fa994.gif" alt="KCSC image">)
 
 <img src="../../assets/127526a77318137c1452943013935e9f711ecedb6f4dcbfa544dce52554ed518.gif" alt="KCSC image"> : 등가곡률반경 (mm) <img src="../../assets/a819a7ab21929fb44ea8a2cf763ad361347e28192f4d85e761ad11a0be93fc54.gif" alt="KCSC image">
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 파형강판의 탄성계수 (MPa)
+$`E`$ : 파형강판의 탄성계수 (MPa)
 
 $`\gamma`$ : 파형강판의 회전반경 (mm)
 
@@ -5306,7 +5306,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 $`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 파형강판의 탄성계수 (MPa)
+$`E`$ : 파형강판의 탄성계수 (MPa)
 
 <img src="../../assets/223670ce68b637f172bc43f788a855b26a4c1412fff961b8f0ef3d438ff91f1f.gif" alt="KCSC image"> : 파형강판의 단면2차모멘트 (mm4/mm)
 

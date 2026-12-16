@@ -2686,7 +2686,7 @@ $$
 \sigma_{ey} = \frac{\pi^2 E}{(K_y L_y / r_y)^2} \tag{4.4-9}
 $$
 
-여기서, <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+여기서, $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : y축에 대한 유효좌굴길이계수
 
@@ -2860,7 +2860,7 @@ $`F_y`$ : 강재의 항복강도
 
 <img src="../../assets/b255fe62a5e3fad05dd42baf8e9a1d20d0b7fe1520e2629ecb60c4296e67988a.gif" alt="KCSC image"> , 항복변형률            (4.4-24)
 
-여기서, <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성 계수
+여기서, $`E`$ : 강재의 탄성 계수
 
 <img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image"> : 다음과 같이 산정된 압축 변형률 계수
 
@@ -3878,7 +3878,7 @@ $`a`$ : 중간 파스너 또는 점용접 간격
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 덧판의 두께
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> :  하중조합에 따른 덧판의 압축응력
 
@@ -4070,7 +4070,7 @@ $`d`$ : C형 또는 Z형 단면 깊이
 
 $`A`$ : C형 또는 Z형 단면의 감소하지 않은 원단면적
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <table><tbody><tr> <td> <img src="../../assets/d28a6640e805f021833846aa4f820c973bce499cba4ef9808168157fc0d8dab1.png" alt="KCSC image"> </td> <td> Z형 단면의 경우, <img src="../../assets/707a035b4bd892c8ef2e0d928453e2f0985daa3728a00909c32594e9d3fae454.gif" alt="KCSC image">  C형 단면의 경우, <img src="../../assets/43c4733077f6dddb4ce6586b21993593cc19f475c56080950f497b1d7928864d.gif" alt="KCSC image">  </td></tr></tbody></table>
 
@@ -4230,7 +4230,7 @@ $`\theta`$ : 중도리 웨브 면과 수직면 사이 각도
 
 <img src="../../assets/e21d29501db583f3890c1e8a283bd9a0408d039675bdb3fd54f7bf65bb04ecb9.gif" alt="KCSC image"> : 지붕패널의 단위폭 총단면적
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/a108cac47cad0b30f9428267197e9df19169acf56efd400a28e99a7c90bbfbad.gif" alt="KCSC image">: <img src="../../assets/fc30a95397d45933eca8f8585a4b00e4c00d33c609630bfb46a8c08070c89632.gif" alt="KCSC image">를 저항하는 모든 요소들의 유효횡강성
 
@@ -5802,7 +5802,7 @@ $$
 
 $`d`$ : 보의 춤
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재 탄성계수
+$`E`$ : 강재 탄성계수
 
 <img src="../../assets/3e2da73decfe4ab8a374b7e7c3cce4f95809ef8f559bbd0141d3feb0d1709d65.gif" alt="KCSC image"> : 감소하지 않은 전체 플랜지 폭으로 산정한 평균응력 (부재가 유효설계폭 과정에의해 설계된 경우 평균응력은 실제폭에 대한 유효설계폭의 비를 곱한 최대응력과 동일하다.)
 
@@ -6206,7 +6206,7 @@ $$
 
 <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> : 압축응력선상에 있는 연결재의 중심 간 간격
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 압축측 덧판의 두께
 
@@ -6442,7 +6442,7 @@ $$
 
 여기서, <img src="../../assets/27d6ded23ac95d5883f23e525a4e5248c293eeed6d3b755f8af53a7ed9478b01.gif" alt="KCSC image">                                      (4.12-46)
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 $`f`$ : 압축플랜지의 응력
 
@@ -6776,7 +6776,7 @@ $$
 
 $`G`$ : 강재의 전단탄성계수
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 $`C_w`$ : 단면의 비틀림 와핑 상수
 
@@ -6810,7 +6810,7 @@ $$
 
 여기서, $`k`$ = 4.12에서 다양한 요소별 및 지점조건에 따라 제시되는 판좌굴계수
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 요소의 두께
 
@@ -6872,7 +6872,7 @@ $$
 
 (연속적으로 구속된 부재에서는 <img src="../../assets/757ffbe06eefffb3c6676b9e86b10541a2ba0458c907f838b835f3db4dc1f848.gif" alt="KCSC image">)
 
-변수 <img src="../../assets/3b4c678cbe289577680973c99d4c054195640b28a35c08f714244c982d9565bc.gif" alt="KCSC image">, <img src="../../assets/7ca9d8602e20639f3099a38ed267931ef7d0c5ca5b20182d5f85b469c0090648.gif" alt="KCSC image">, <img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image">, <img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image">, <img src="../../assets/2c761a948525234eda3f1d9528b952d7fb945bb3cf416909771377653b97bd1f.gif" alt="KCSC image">, <img src="../../assets/154ea20d728c9649f860b74d966f3d0a77a4cd370aa28b3cf445a1c561f5a42d.gif" alt="KCSC image">, <img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image">, <img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image">, <img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> 는 표 2.3.1.3-1에서 정의되며 변수 <img src="../../assets/c75ad68daa6c5a4982e890716301788588ce2095fc868cd97a50c81d6a979658.gif" alt="KCSC image">, <img src="../../assets/7931d61c9f86a384a49dd74e8f010bcce70c8240b57c7ba9cb47263ec5ef9adc.gif" alt="KCSC image">, <img src="../../assets/47bc0736d30370c74dcc03e8a88425f756a83316c2cb0b74d89717dc6be94b14.gif" alt="KCSC image">, <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">, $`G`$, <img src="../../assets/2ae27cc77929e8f90435174f7928fab999640bcc0e4390bf3d6aa488f770cece.gif" alt="KCSC image">, <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image">는 4.13.3.1과 4.13.3.1(2)에서 정의된다.
+변수 <img src="../../assets/3b4c678cbe289577680973c99d4c054195640b28a35c08f714244c982d9565bc.gif" alt="KCSC image">, <img src="../../assets/7ca9d8602e20639f3099a38ed267931ef7d0c5ca5b20182d5f85b469c0090648.gif" alt="KCSC image">, <img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image">, <img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image">, <img src="../../assets/2c761a948525234eda3f1d9528b952d7fb945bb3cf416909771377653b97bd1f.gif" alt="KCSC image">, <img src="../../assets/154ea20d728c9649f860b74d966f3d0a77a4cd370aa28b3cf445a1c561f5a42d.gif" alt="KCSC image">, <img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image">, <img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image">, <img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> 는 표 2.3.1.3-1에서 정의되며 변수 <img src="../../assets/c75ad68daa6c5a4982e890716301788588ce2095fc868cd97a50c81d6a979658.gif" alt="KCSC image">, <img src="../../assets/7931d61c9f86a384a49dd74e8f010bcce70c8240b57c7ba9cb47263ec5ef9adc.gif" alt="KCSC image">, <img src="../../assets/47bc0736d30370c74dcc03e8a88425f756a83316c2cb0b74d89717dc6be94b14.gif" alt="KCSC image">, $`E`$, $`G`$, <img src="../../assets/2ae27cc77929e8f90435174f7928fab999640bcc0e4390bf3d6aa488f770cece.gif" alt="KCSC image">, <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image">는 4.13.3.1과 4.13.3.1(2)에서 정의된다.
 
 <table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/1a1f16d2f03fc4f438a7b283fe5bd5c0f805257852ee204812c3df278094ebfb.gif" alt="KCSC image"> <img src="../../assets/b57c92a06a47a6d4f7f741f6c161395c3a35d87f569765c78dd25110ad174d4d.gif" alt="KCSC image"> <img src="../../assets/878e37435917566fc16f102da7ac0fdb1e6fcea273ccc65c8f91bbd586c667d3.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/b3fd74bf181d5c6fdbc73edd290c395e750fa115107421a6653ad31ef0c95502.gif" alt="KCSC image"> <img src="../../assets/01f874e1eb61010e4d3b086ec33eca004ed4274bf2f0081e58b7131ca9f493ec.gif" alt="KCSC image"> <img src="../../assets/e8afdbdc91d8644b78c8e998a0328a3d5c60e8ee3668a300e96c6f097edfff2d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/bb184a493ca735be5e813c8a1673c0d55fbddc4e0beeed4e166962fb201f22b6.gif" alt="KCSC image"> <img src="../../assets/ffc3685ef61dcb695418fbb152a6bdd527aa05b668a2f54e7d3e4aff40e79426.gif" alt="KCSC image"> <img src="../../assets/34098095ea4191e5ec4536e7575d60407831ca62158f944b57be0aa329d894ec.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/25a2a56e20bb9a3cb55afcc2c9d8bf00a623aeb6149ce463a775910554e497d2.gif" alt="KCSC image"> <img src="../../assets/cd413a10861551b0a7ef8f5dd41df9d2bd98aafa190ae0034ce1b5fc13f66fe5.gif" alt="KCSC image"> <img src="../../assets/c2caf10934cd3f21b013e8b1cf7ad51031c1e0620f1478c9b21a882a72842cb3.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -7054,7 +7054,7 @@ $$
 
 여기서, $`k`$ : 4.12에 제시된 다양한 종류의 요소와 지지조건에 대한 판좌굴계수
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 요소의 두께
 
@@ -7194,7 +7194,7 @@ $$
 
 여기서, <img src="../../assets/a5e17b48e126b0dc629c7a0af81a0a6a58d74fbe6bd2096873fe927030a06ee5.gif" alt="KCSC image"> : 웨브의 탄성 전단좌굴강도
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
+$`E`$ : 강재의 탄성계수
 
 <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브의 단면적
 

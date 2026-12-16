@@ -2083,7 +2083,7 @@ $$
 
 = 0.0：경사 지반 위 또는 근처에 경사 지반이 있을 때
 
-<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">  = 기초의 폭(mm)
+$`B`$  = 기초의 폭(mm)
 
 $`L`$ = 기초 길이(mm)
 
@@ -2206,7 +2206,7 @@ $`B`$  = 기초 폭(mm)
 </tr>
 <tr>
 <td>
- 1.5<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image"> + <img src="../../assets/717d81131885b0890c62694cdea88384a8fd7335610ec62f6ff52521a47fe31d.gif" alt="KCSC image"></td>
+ 1.5<code>B</code> + <img src="../../assets/717d81131885b0890c62694cdea88384a8fd7335610ec62f6ff52521a47fe31d.gif" alt="KCSC image"></td>
 <td>
 1.0</td>
 <td>
@@ -3449,7 +3449,7 @@ $$
 
 여기서, <img src="../../assets/f4776f2d1097e79d8d6f9eb81d210246bf151cbf06f63a6a0c708771316591b5.gif" alt="KCSC image"> = 기초저면과 그 아래 1.5$`B`$ 깊이사이의 보정된 SPT 타격수의 평균 값(타/300mm)
 
-<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image"> = 기초 폭(mm)
+$`B`$ = 기초 폭(mm)
 
 <img src="../../assets/f1bb51c4a207b7f28836788883cfd5b276422a99cdf3e0cabf97f664a553deef.gif" alt="KCSC image">, <img src="../../assets/0127d95abe183bb9ed3d288809e6fd56c3b839ee2b3861396eaee4d968907cc3.gif" alt="KCSC image"> = 표 3.2-5에 나타낸 지하수 영향 보정계수
 
@@ -3877,7 +3877,7 @@ CPT 결과를 근거로 한 사질토와 자갈지반 위에 설치된 기초의
 
 여기서, <img src="../../assets/101b54ed14cc76051a3131044a78ede58c25bce04bddcb01ae96f6cb324cd410.gif" alt="KCSC image"> = 기초저면에서 깊이 $`B`$까지의 평균 콘관입저항력(MPa)
 
-<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image"> = 기초 폭(mm)
+$`B`$ = 기초 폭(mm)
 
 <img src="../../assets/717d81131885b0890c62694cdea88384a8fd7335610ec62f6ff52521a47fe31d.gif" alt="KCSC image"> = 기초의 근입깊이(mm)
 
@@ -4018,7 +4018,7 @@ $$
 L' = L - 2 e_L \tag{3.2-39}
 $$
 
-여기서, <img src="../../assets/217f3c628d8f577a7b9cbcd593e24c07ee716b4bad5c800751dec1adbe2778d1.gif" alt="KCSC image"> = <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image"> 방향의 편심거리(mm)
+여기서, <img src="../../assets/217f3c628d8f577a7b9cbcd593e24c07ee716b4bad5c800751dec1adbe2778d1.gif" alt="KCSC image"> = $`B`$ 방향의 편심거리(mm)
 
 <img src="../../assets/9e51824d5d2be0c1599ed1632fbd0405e9f5dc579dd3e6a844cc3a2a73c08234.gif" alt="KCSC image">= $`L`$ 방향의 편심거리(mm)
 

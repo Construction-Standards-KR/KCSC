@@ -182,7 +182,7 @@ $`C_c`$:화학첨가물 계수, 표 1.6-2
 
 $`R`$:콘크리트 타설 속도(m/h)
 
-<img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">:타설되는 콘크리트의 온도(℃)
+$`T`$:타설되는 콘크리트의 온도(℃)
 
 <table><caption>표 1.6-1 단위 중량 계수(<code>C_w</code>)</caption><tbody><tr> <td> 콘크리트 단위 중량 (kN/m3) </td> <td> <code>C_w</code> </td></tr><tr> <td> 22.5이하인 경우 </td> <td> <code>C_w = 0.5(1 + \frac{W}{23})</code> 다만, 0.8 이상이어야 한다. </td></tr><tr> <td> 22.5~24인 경우 </td> <td> 1.0 </td></tr><tr> <td> 24이상인 경우 </td> <td> <code>C_w = \frac{W}{23}</code> </td></tr></tbody></table>
 

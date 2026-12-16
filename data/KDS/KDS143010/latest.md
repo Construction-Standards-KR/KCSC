@@ -3004,7 +3004,7 @@ $$
 
 여기서, $`c`$ : 위험 탄성좌굴계수
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">  : 탄성계수
+$`E`$  : 탄성계수
 
 나. 비탄성 국부좌굴응력, <img src="../../assets/9514f437717750e3002332a9ad81b83ace88b31e00630abbabb8b05687c5a2d7.gif" alt="KCSC image">
 
@@ -3166,7 +3166,7 @@ $`D`$ : 주관의 외경
 
 $`d`$ : 지관의 외경
 
-<img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image"> : 주관의  관 두께
+$`T`$ : 주관의  관 두께
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 지관의  관 두께
 

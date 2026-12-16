@@ -666,7 +666,7 @@ $`D`$ = 교량 총높이(m) (그림 4.10-1 참조)
 
 <img src="../../assets/8d8db7c880ce65b7f710436a24106ccfde9802ad98be11f4d3956756a91e0e9d.gif" alt="KCSC image">
 
-그림 4.10.1 교량 총폭 <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">와 총높이 $`D`$
+그림 4.10.1 교량 총폭 $`B`$와 총높이 $`D`$
 
 (2) 풍상측 트러스에는 활하중 비재하시 유효연직투영면적당 <img src="../../assets/3c85f37f3739926ffbc91ba63d9fb4beb147f366becdfc81da8f0a872e05b4a6.gif" alt="KCSC image">의 풍압이 작용하고, 풍하측 트러스에는 그 절반이 작용한다. 이때 $`\hat{\phi}`$는 트러스의 충실률로 트러스 외곽 면적에 대한 트러스 투영면적의 비율이다.
 
@@ -790,13 +790,13 @@ A = 실제 두께보다 100mm 작은 값
 
 A = 300mm, t = 콘크리트 바닥판의 두께
 
-(2) 상부의 온도가 높을 때의 $`T_1`$과 <img src="../../assets/c33f309a485e881803ee28deea3ef9e3fb6873df5bc0348067ead19ce1086c29.gif" alt="KCSC image">의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을, 아스팔트포장에는 -0.2를 곱하여 구한다.
+(2) 상부의 온도가 높을 때의 $`T_1`$과 $`T_2`$의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을, 아스팔트포장에는 -0.2를 곱하여 구한다.
 
 (3) 현장조사에 의하여 <img src="../../assets/4f4ffbe866a757016380c8c8776bcab62f051c7eaf4c1411007ee5a244cc1165.gif" alt="KCSC image">의 값을 정하지 않는 경우, <img src="../../assets/4f4ffbe866a757016380c8c8776bcab62f051c7eaf4c1411007ee5a244cc1165.gif" alt="KCSC image">의 값은 영(0oC)으로 하여야 한다. 그러나 3oC를 넘어서는 안 된다.
 
 (3) 온도경사를 고려할 때 양 또는 음의 온도변화에 의한 내부응력과 구조변형은 KDS 24 10 11(4.6.13) 에 의하여 결정하여야 한다.
 
-<table><caption>표 4.11-2 온도경사 기본값</caption><tbody><tr> <td> <img src="../../assets/a16b3ea9edb5bd1f73a86663bb60714c4d802b8b77c21278d37b25489d527e12.gif" alt="KCSC image">(oC) </td> <td> <img src="../../assets/4173726256d7fb7e821069a58e4e1d0b0dbb721b1c179db3e1529e5ecfa9255d.gif" alt="KCSC image">(oC) </td></tr><tr> <td> 23 </td> <td> 6 </td></tr></tbody></table>
+<table><caption>표 4.11-2 온도경사 기본값</caption><tbody><tr> <td> <code>T_1</code>(oC) </td> <td> <code>T_2</code>(oC) </td></tr><tr> <td> 23 </td> <td> 6 </td></tr></tbody></table>
 
 <img src="../../assets/59acf0f0e5f6dc42ce6fd2289086abb71c50f09cf5e414c47520fd2347fc96e6.gif" alt="KCSC image">
 

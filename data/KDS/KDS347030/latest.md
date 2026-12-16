@@ -222,13 +222,13 @@ $$
 
 $`A`$: 발생기대본수(본/m²)
 
-<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">: 사용종자의 발아율
+$`B`$: 사용종자의 발아율
 
 $`c`$: 사용종자의 순도
 
 $`D`$: 사용종자의 1g당 단위립수(립수/g)
 
-<img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">: 식생기반재 뿜어붙이기 두께에 따른 공법별 보정계수
+$`E`$: 식생기반재 뿜어붙이기 두께에 따른 공법별 보정계수
 
 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">: 비탈입지조건에 따른 공법별 보정계수
 

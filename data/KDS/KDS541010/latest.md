@@ -604,7 +604,7 @@ $`G`$: 침투수가 통하는 지반의 비중
 
 $`e`$: 침투수가 통하는 지반의 간극비
 
-<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">: 댐 단면의 저폭(m)
+$`B`$: 댐 단면의 저폭(m)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">: 차수벽 깊이(m)
 

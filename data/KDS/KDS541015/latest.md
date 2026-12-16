@@ -446,7 +446,7 @@ $$
 
 <img src="../../assets/3b6a86669d1e1eaf4a75df8f5bfb3a31c6d5476116c723d1453b32711142213a.gif" alt="KCSC image">, <img src="../../assets/fde3caccc46ad2ee707ddb07a0398021c3478cbc8ffe629a2a0130b454d2abeb.gif" alt="KCSC image">: <img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">, <img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">에서의 유출량(m3/s)
 
-<img src="../../assets/1f8642d3978b2bfa3b94154d8eda0bea6b763e8f1e51d8790846addded857d18.gif" alt="KCSC image">, <img src="../../assets/599a8e6553e523aafdf1290e48265aa989f5a7f0c37644c7081273f46a52275d.gif" alt="KCSC image">: <img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">, <img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">에서의 저류량(m3)
+$`S_1`$, $`S_2`$: <img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">, <img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">에서의 저류량(m3)
 
 (3) 저수지 홍수추적 시 고려사항
 

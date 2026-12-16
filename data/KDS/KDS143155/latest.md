@@ -112,7 +112,7 @@ $$
 
 <img src="../../assets/6e6b74500ff4ce2578c669bc36057740c5108262e8605fbca15bfcafbbf7bfa1.gif" alt="KCSC image"> : 큰보의 수직방향 기둥간격(보조 부재길이) (m)
 
-<img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 보조부재간격 (m)
+$`S`$ : 보조부재간격 (m)
 
 <img src="../../assets/749f110ba215c15634831f8e04203ac70aaf00e7b1e7d68e69166cd15a336775.gif" alt="KCSC image"> : 주부재의 단면2차모멘트 (mm4)
 

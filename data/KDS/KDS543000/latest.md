@@ -94,7 +94,7 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 · $`R`$ : 물결의 처오름 높이를 포함한 파랑고(m)
 
-· <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 총 침하량(m)
+· $`S`$ : 총 침하량(m)
 
 · $`U`$ : 10분간 지속되는 최대풍속(m/s)
 
@@ -570,7 +570,7 @@ $$
 S = 0.001 H^{3/2} \tag{4.2-7}
 $$
 
-식에서,            <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 총 침하량(m)
+식에서,            $`S`$ : 총 침하량(m)
 
 $`H`$ : 댐 높이(m)
 
