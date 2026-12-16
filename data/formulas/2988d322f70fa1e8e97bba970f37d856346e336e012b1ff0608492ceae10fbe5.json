@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sqrt{\\left(\\frac{f_x}{f_a}\\right)^2 - \\left(\\frac{f_x}{f_a}\\right)\\left(\\frac{f_y}{f_a}\\right) + \\left(\\frac{f_y}{f_a}\\right)^2 + \\left(\\frac{v}{v_a}\\right)^2} \\le 1.1"
+}

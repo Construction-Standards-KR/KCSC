@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "N_c = N_s = \\frac{\\epsilon_s E}{\\frac{n_{\\phi}}{A_c} + \\frac{1}{A_s} + \\frac{n_{\\phi}d^2}{I_c + n_{\\phi}I_s}}"
+}
