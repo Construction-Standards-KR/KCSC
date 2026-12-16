@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(B_c - D_c \\lambda) \\left( 0.85 + 0.15 \\frac{C_c - \\lambda}{C_c - \\lambda_1} \\right)"
+}

@@ -1416,7 +1416,7 @@ $$
 M_e = \frac{4\cdot 9 E I_z C_b}{L_b^2} \left[ \sqrt{\beta_w^2 + 0\cdot 052 \left( \frac{L_b t}{r_z} \right)^2} + \beta_w \right] \tag{4.3-67}
 $$
 
-여기서, <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 식 (4.3-1)에 따라 산정한 횡비틀림좌굴 보정계수로 1.5를 초과해서는 안 된다.
+여기서, $`C_b`$ : 식 (4.3-1)에 따라 산정한 횡비틀림좌굴 보정계수로 1.5를 초과해서는 안 된다.
 
 <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 횡비지지길이(mm3)
 
@@ -1494,7 +1494,7 @@ $`d`$ : 각형강봉의 두께(mm)
 
 <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 횡비지지길이(mm)
 
-<img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 횡비틀림좌굴 보정계수
+$`C_b`$ : 횡비틀림좌굴 보정계수
 
 ③  약축에 대해 휨을 받는 원형강봉 또는 각형강봉의 경우에는 횡비틀림좌굴강도를 산정하지 않는다.
 
@@ -1978,7 +1978,7 @@ $$
 L_b \le 1.2 L_p \sqrt{\frac{C_b R_b}{M_u / M_{yc}}} \tag{4.3-110}
 $$
 
-여기서, <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 4.3.3.1.8.2(3) 또는 부록 A.3.3에 규정된 모멘트구배 보정계수
+여기서, $`C_b`$ : 4.3.3.1.8.2(3) 또는 부록 A.3.3에 규정된 모멘트구배 보정계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 고려 중인 플랜지에서 횡방향 휨을 고려하지 않고 전체 비지지길이 내에 발생하는  압축응력 중 가장 큰 값 (MPa)
 
@@ -2740,7 +2740,7 @@ $$
 = \pi r_t \sqrt{\frac{E}{F_{yr}}} \tag{4.3-171}
 $$
 
-<img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 모멘트 보정계수
+$`C_b`$ : 모멘트 보정계수
 
 (가)  브레이싱이 없는 캔틸레버나 <img src="../../assets/ee00f18c1ed2960e677ea4f13e25273d59ff729fdcd1859ba85eefae04e234a7.gif" alt="KCSC image">&gt;1 또는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">=0인 부재
 
@@ -4508,7 +4508,7 @@ $$
 
 여기서, <img src="../../assets/3ab16e4bb0d3c0595d5348425055f21dd16aeb75390fff397b5f1629dd894107.gif" alt="KCSC image"> : 면외 휨을 고려한 설계압축강도 (N)
 
-<img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 4.3.2.1.1.1에 정의된 횡비틀림좌굴 보정계수
+$`C_b`$ : 4.3.2.1.1.1에 정의된 횡비틀림좌굴 보정계수
 
 <img src="../../assets/c728773bfe49a51fbe29101b83b40d66cf64d5d2b8fd92f570e7477359d52268.gif" alt="KCSC image">: 4.3.2.1.1.1에 따라 <img src="../../assets/32a782284a1173002e39872d921d24c6af53d4055276634a455d18d186cfcf07.gif" alt="KCSC image">을 이용하여 산정된 강축 휨에 대한 설계횡비틀림좌굴강도(N·mm)
 
@@ -4822,7 +4822,7 @@ $`E`$ : 강재의 탄성계수 (N/mm2)
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : 약축에 대한 단면2차모멘트 (mm4)
 
-<img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 4.3의 모멘트 분포에 따른 보정계수
+$`C_b`$ : 4.3의 모멘트 분포에 따른 보정계수
 
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 보 웨브의 두께 (mm)
 
@@ -5222,7 +5222,7 @@ $`\gamma`$ : 파형강판의 회전반경 (mm)
 
 <img src="../../assets/68ed997842188a67803a41da0466f09cada63451a2e8f0224af2db44a97da71d.gif" alt="KCSC image"> : 인접한 흙에 대한 구조물의 상대강성계수 <img src="../../assets/f42fcf5064cc371b1d6d5cc4ade1820dabe2752a0662dba905327fad190def1a.gif" alt="KCSC image">
 
-<img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image"> : 구조물 높이와 <img src="../../assets/2662dcf454dadd9c601d863f9f25bf2bcce1a8499f0e5afb47d89513d53a9c7e.gif" alt="KCSC image">의 비가 0.4 이하인 단일곡률 부분아치의 경우를 제외한 상부는            <img src="../../assets/024adf862bb9f621b53b7c7d37e5d38a233e45435389eb9151907649a0f0588e.gif" alt="KCSC image">  이고, 그 외는 <img src="../../assets/2699e983d7b19b67b00bc833f3dba84e3f8fa3ad686647fcde64826afbab6fc2.gif" alt="KCSC image"> 적용
+$`\lambda`$ : 구조물 높이와 <img src="../../assets/2662dcf454dadd9c601d863f9f25bf2bcce1a8499f0e5afb47d89513d53a9c7e.gif" alt="KCSC image">의 비가 0.4 이하인 단일곡률 부분아치의 경우를 제외한 상부는            <img src="../../assets/024adf862bb9f621b53b7c7d37e5d38a233e45435389eb9151907649a0f0588e.gif" alt="KCSC image">  이고, 그 외는 <img src="../../assets/2699e983d7b19b67b00bc833f3dba84e3f8fa3ad686647fcde64826afbab6fc2.gif" alt="KCSC image"> 적용
 
 <img src="../../assets/e01f86591a6e86eec672e2b8a90fab88145b76621056574a7eec5d64ad8e4f68.gif" alt="KCSC image">: 뒤채움 흙의 탄성계수 (MPa)
 
@@ -5860,7 +5860,7 @@ $$
 =1.95r_t\frac{E}{F_{yr}}\sqrt{\frac{J}{S_{xc}h}}\sqrt{1+\sqrt{1+6.76\left(\frac{F_{yr}}{E}\frac{S_{xc}h}{J}\right)^2}} \tag{A.3.3-5}
 $$
 
-<img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> $`\equiv`$ 휨모멘트 수정계수. 별도의 해석을 하지 않는 경우 다음으로부터 구할 수 있다.
+$`C_b`$ $`\equiv`$ 휨모멘트 수정계수. 별도의 해석을 하지 않는 경우 다음으로부터 구할 수 있다.
 
 ● 브레이싱이 없는 캔틸레버나 <img src="../../assets/f2457060078e18d4b45230206e8a5beeb134f4d1d75a5115697a41162de26b82.gif" alt="KCSC image"> 또는 <img src="../../assets/b7dc68014e59e3e090292a81cf7b070694d5c33d9144acd0a068a9f999f93f0c.gif" alt="KCSC image">인 지점의 부재
 
@@ -5902,7 +5902,7 @@ $`\hbar`$ : 상·하부 플랜지 중심선 사이의 높이 (mm)
 
 <img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> : <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">에 대응하는 반대편 브레이싱 지점의 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. 이 모멘트는 계수하중에 의한 것으로 플랜지가 압축을 받는 경우가 양의 값이며 인장을 받는 경우는 음의 값이다.(N·mm)
 
-<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">에 대응하는 반대편 브레이싱 지점의 휨모멘트로, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">와 <img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> 또는 <img src="../../assets/6932f66755adc805cce4ad99c9ed2e9ce5002da034254d9a6fb7d29d4a518f79.gif" alt="KCSC image">를 선형 보간하여 구한 모멘트 중 <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> 값을 작게 발생시키는 것으로 다음과 같이 구한다.(N·mm)
+<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">에 대응하는 반대편 브레이싱 지점의 휨모멘트로, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">와 <img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> 또는 <img src="../../assets/6932f66755adc805cce4ad99c9ed2e9ce5002da034254d9a6fb7d29d4a518f79.gif" alt="KCSC image">를 선형 보간하여 구한 모멘트 중 $`C_b`$ 값을 작게 발생시키는 것으로 다음과 같이 구한다.(N·mm)
 
 ● 브레이싱점 간의 전 구간에서 모멘트의 변화가 오목한 형태라면
 

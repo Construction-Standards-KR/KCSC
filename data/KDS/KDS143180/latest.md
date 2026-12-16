@@ -272,7 +272,7 @@ $$
 P_{no} = P_p - (P_p - P_y) \frac{(\lambda - \lambda_p)^2}{(\lambda_r - \lambda_p)^2} \tag{4.4-11}
 $$
 
-여기서, <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image">, $`\lambda_p`$와 $`\lambda_r`$은 표 4.3-2의 폭(직경)두께비 제한값이며,
+여기서, $`\lambda`$, $`\lambda_p`$와 $`\lambda_r`$은 표 4.3-2의 폭(직경)두께비 제한값이며,
 
 <img src="../../assets/917accd4c86f71b20de179a39039395a1d8e78b415db1114fb3989cbc5d9be3f.gif" alt="KCSC image">는 식 (4.4-10)에 의해 결정된다.
 
