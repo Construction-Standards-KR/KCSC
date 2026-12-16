@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{nv} = 0\\cdot 280 \\left[ 1 + 5\\cdot 59 \\frac{\\sqrt{E / F_u}}{d_a / t} \\right] t d_a F_u"
+}

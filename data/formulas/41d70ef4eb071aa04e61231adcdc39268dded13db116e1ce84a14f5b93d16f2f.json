@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_c = 1.01 - 0.325 d_h/h + 0.083 x/h \\le 1.0"
+}

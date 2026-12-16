@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_n = C t^2 F_y \\sin\\theta \\left( 1 - C_R \\sqrt{\\frac{R}{t}} \\right) \\left( 1 + C_N \\sqrt{\\frac{N}{t}} \\right) \\left( 1 - C_h \\sqrt{\\frac{h}{t}} \\right)"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "K_{req} = \\frac{1}{\\phi} \\frac{20 \\left| \\sum_{i=1}^{N_a} P_i \\right|}{d}"
+}

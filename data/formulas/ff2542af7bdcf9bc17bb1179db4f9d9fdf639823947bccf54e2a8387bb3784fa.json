@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{L,r} = \\sum_{i=1}^{N_a} \\left( P_i \\frac{K_{eff_{i,t}}}{K_{total}} \\right)"
+}
