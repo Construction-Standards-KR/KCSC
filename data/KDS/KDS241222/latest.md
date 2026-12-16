@@ -72,49 +72,49 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`ADTT_{SL}`$      =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값 (4.3.3.1)
 
-·$`B`$            =선박의 폭(<img src="../../assets/8f9f5b9a48bc4799578a14307f898eb71846764a978f9763393c8bd19d506fd2.gif" alt="KCSC image">) (4.17.3.5)
+·$`B`$            =선박의 폭($`= B_M`$) (4.17.3.5)
 
-·<img src="../../assets/d1b148def8000f1df71a754ee8d96ae45a3e62b49c242408e5b151d8623f3428.gif" alt="KCSC image">           =충돌부 유효폭 (4.17.3.5)
+·$`B_P`$           =충돌부 유효폭 (4.17.3.5)
 
-·<img src="../../assets/f67dfe18d66647632119b6e335aca56f0986a92b6fe5dabac5035058eb032a12.gif" alt="KCSC image">           =항로이탈의 기본율 (4.17.3.5)
+·$`BR`$           =항로이탈의 기본율 (4.17.3.5)
 
 ·$`C_D`$           =항력계수(원형파일인 경우 : 1.0) (4.9.4)
 
-·<img src="../../assets/eb1a05ae5bc7cc8cbf78033bc4a97979de3f755cc7891c52fcf49b8cf101f592.gif" alt="KCSC image">           =관성계수(원형파일인 경우 : 2.0) (4.9.4)
+·$`C_1`$           =관성계수(원형파일인 경우 : 2.0) (4.9.4)
 
 ·$`D_E`$           =이물의 깊이 (4.17.5.1)
 
-·<img src="../../assets/1c2b906678302acf5e0c0af76b3ed245989b744e8ed18af06078feb9eb12b466.gif" alt="KCSC image">         =해당등급 선박의 적재중량톤수 (4.17.3.4)
+·$`DWT`$         =해당등급 선박의 적재중량톤수 (4.17.3.4)
 
-·<img src="../../assets/98e18653bcb1d69d86074f6cda7bb3ad6baec1cb8c5084abbb3a11c45049f8e1.gif" alt="KCSC image">           =파일기초에 작용하는 단위길이 당 항력 (4.9.4)
+·$`f_D`$           =파일기초에 작용하는 단위길이 당 항력 (4.9.4)
 
-·<img src="../../assets/2286dacef76ba1ac65be431478ef677793924bbcc9836eee07465d65f6db3210.gif" alt="KCSC image">           =파일기초에 작용하는 전체 항력 (4.9.4)
+·$`F_D`$           =파일기초에 작용하는 전체 항력 (4.9.4)
 
-·<img src="../../assets/526a0488b0e9d34afdf2d99f37502a1bd701e8f95560e8f2878429d4dffbd24a.gif" alt="KCSC image">            =파일기초에 작용하는 단위길이 당 관성력 (4.9.4)
+·$`f_i`$            =파일기초에 작용하는 단위길이 당 관성력 (4.9.4)
 
-·<img src="../../assets/bbf9aab60b159bc5f9eab5be6ea6e0368d4cae434d22b2eb2fd28e248afbe390.gif" alt="KCSC image">            =파일기초에 작용하는 전체 관성력 (4.9.4)
+·$`F_i`$            =파일기초에 작용하는 전체 관성력 (4.9.4)
 
-·<img src="../../assets/e9cf49b2684160f2fb9cfc8685177cafe81a6b7e3908f0a2a64d632af6d51262.gif" alt="KCSC image">           =파일기초에 작용하는 단위길이 당 파력(<img src="../../assets/bc26e26db4e6f6355a467217d541e9f40108fec2438a22475ae284d76191e29e.gif" alt="KCSC image">) (4.9.4)
+·$`f_p`$           =파일기초에 작용하는 단위길이 당 파력($`f_D + f_1`$) (4.9.4)
 
-·<img src="../../assets/645e3551b4001e31679df7d466de7579cfaa8ad3b957f4946152f542664ffb79.gif" alt="KCSC image">          =선박충돌하중의 조건부 확률밀도함수 (4.17.3.4)
+·$`f_{Q \setminus E}`$          =선박충돌하중의 조건부 확률밀도함수 (4.17.3.4)
 
-·<img src="../../assets/02e516a148d0efa47318ea078c68c4e7a20992c174409e007e2580fdf1792996.gif" alt="KCSC image">         =연간 선박충돌하중의 상보누적분포함수, <img src="../../assets/1c7cd8549cc65991f74bb3f74fa0242e2e4015c741cc9d3a1d0cdf0e18ecbbc8.gif" alt="KCSC image"> (4.17.3.2)
+·$`G_Q(\underline{q})`$         =연간 선박충돌하중의 상보누적분포함수, $`G_Q(\underline{q}) = 1 - F_Q(\underline{q})`$ (4.17.3.2)
 
 ·$`H`$            =파고 (4.9.4)
 
 ·$`h`$            =구조물의 전면수심 (4.9)
 
-·<img src="../../assets/1783f31ca3cb7c8e9f482b8ce2e22f6c9cfe5a9ea43e48f6a5883a839fed632a.gif" alt="KCSC image">           =바지선 선수부 깊이 (4.17.5.1)
+·$`H_L`$           =바지선 선수부 깊이 (4.17.5.1)
 
-·<img src="../../assets/3139651507e41c9e3d0986859fd13d435637f3cbd0c02fddca798931a0523e9a.gif" alt="KCSC image">         =<img src="../../assets/9f2434d4316c7fc0ab2138101082c4e58311f3d004df028d2e5ae990391447ba.gif" alt="KCSC image"> 개별파의 상위 1/250을 평균한 값인 최대파고 (4.9.2)
+·$`H_{\mathrm{max}}`$         =$`H_{1/250}`$ 개별파의 상위 1/250을 평균한 값인 최대파고 (4.9.2)
 
 ·$`H_p`$           =주탑 높이(m) (4.14)
 
-·<img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">           =유의파고 (4.9.2)
+·$`H_s`$           =유의파고 (4.9.2)
 
 ·<img src="../../assets/95b954981e828f48667b2facd018b411fad105881ba9e5e658d69bcbe78f2f57.gif" alt="KCSC image">           =주탑 저면으로부터 케이블 최상단 정착점까지의 높이 (4.19.1)
 
-·<img src="../../assets/b4450342c9ddd93da702fda0f4458c92012802b75fb89d0fe03f0e3c16ed1ca2.gif" alt="KCSC image">           =구조물의 위치에서 유의파고 <img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">와 천수계수 $`K_s`$로 표현되는 환산심해파고<img src="../../assets/17a6b393cc869b14a3327a80d5f1d61d8fb385e895ea907b5d72b0306561ad31.gif" alt="KCSC image"> (4.9.2)
+·<img src="../../assets/b4450342c9ddd93da702fda0f4458c92012802b75fb89d0fe03f0e3c16ed1ca2.gif" alt="KCSC image">           =구조물의 위치에서 유의파고 $`H_s`$와 천수계수 $`K_s`$로 표현되는 환산심해파고<img src="../../assets/17a6b393cc869b14a3327a80d5f1d61d8fb385e895ea907b5d72b0306561ad31.gif" alt="KCSC image"> (4.9.2)
 
 ·$`K_s`$           =천수계수 (4.9.2)
 
@@ -472,7 +472,7 @@ $`ADTT_{SL}`$ =한 방향 한 차로의 일일트럭교통량의 설계수명기
 
 $`h`$      = 구조물의 전면수심
 
-<img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">     = 유의파고
+$`H_s`$     = 유의파고
 
 중복파와 쇄파 조건에서 설계파고인 최대파고는 다음과 같이 산정한다.
 
@@ -542,7 +542,7 @@ $`\beta`$ = 파향이 구조물의 법선과 이루는 각(angle)
 
 ##### 4.9.4.1 Morison 파력산정
 
-(1)Morison의 파력산정식은 단위 길이 당 항력(drag force, <img src="../../assets/98e18653bcb1d69d86074f6cda7bb3ad6baec1cb8c5084abbb3a11c45049f8e1.gif" alt="KCSC image">)과 관성력(inertia force, <img src="../../assets/526a0488b0e9d34afdf2d99f37502a1bd701e8f95560e8f2878429d4dffbd24a.gif" alt="KCSC image">)의 합으로 다음과 같이 표현된다.
+(1)Morison의 파력산정식은 단위 길이 당 항력(drag force, $`f_D`$)과 관성력(inertia force, $`f_i`$)의 합으로 다음과 같이 표현된다.
 
 $$
 f_P = f_D + f_I = \frac{1}{2} \rho C_D A |u| u + \rho C_I V \frac{du}{dt} \tag{4.9-10}
@@ -554,7 +554,7 @@ $`\rho`$      =물의 밀도
 
 $`C_D`$     =항력계수 (원형파일인 경우 : 1.0)
 
-<img src="../../assets/eb1a05ae5bc7cc8cbf78033bc4a97979de3f755cc7891c52fcf49b8cf101f592.gif" alt="KCSC image">     =관성계수 (원형파일인 경우 : 2.0)
+$`C_1`$     =관성계수 (원형파일인 경우 : 2.0)
 
 $`A`$      =흐름방향으로 구조물이 투영된 단위 길이 당 면적(원형파일인 경우 : 파일직경$`D`$)
 
@@ -802,7 +802,7 @@ $$
 
 여기서,
 
-<img src="../../assets/1c2b906678302acf5e0c0af76b3ed245989b744e8ed18af06078feb9eb12b466.gif" alt="KCSC image">  = 해당등급 선박의 적재중량톤수
+$`DWT`$  = 해당등급 선박의 적재중량톤수
 
 $`V`$      = 이 기준 4.17.4에 정의된 설계충돌속도(m/s)
 
@@ -852,7 +852,7 @@ $$
 
 <img src="../../assets/061c162de6fc5eff2b7d46da2d114e9fffb93696bb0ad0f1b847be1e7d65de50.gif" alt="KCSC image">    = 항로이탈확률
 
-<img src="../../assets/f67dfe18d66647632119b6e335aca56f0986a92b6fe5dabac5035058eb032a12.gif" alt="KCSC image">    = 항로이탈의 기본율
+$`BR`$    = 항로이탈의 기본율
 
 <img src="../../assets/c84d3af2aeba84ce1f6132e3f36ea072f95e16227e6d41c43f23c209e9e7d40a.gif" alt="KCSC image">     = 교량의 위치에 따른 보정계수
 
@@ -862,7 +862,7 @@ $$
 
 <img src="../../assets/3a2bf6c91619ebe14da0a6eb72df7226316363806c8519a9a153434b70ad7803.gif" alt="KCSC image">     = 통행선박의 밀도에 대한 보정계수
 
-항로이탈의 기본율(<img src="../../assets/f67dfe18d66647632119b6e335aca56f0986a92b6fe5dabac5035058eb032a12.gif" alt="KCSC image">)은 다음과 같다.
+항로이탈의 기본율($`BR`$)은 다음과 같다.
 
 ① 선박의 경우
 
@@ -946,7 +946,7 @@ $$
 
 교량부근에서 항로를 이탈한 선박의 항로를 모형화하는데 정규분포를 이용할 수 있다. 기하학적확률(<img src="../../assets/ef7ffe2d32cd13afa8819b98f38e684732c99fd39002b96e9c2ee143eb041a09.gif" alt="KCSC image">)은 그림 4.17-3에 나타낸 바와 같이 교각의 양 측면에 놓인 두 선박의 중심선 사이의 범위에서 정규분포곡선을 적분한 면적이다. 이 정규분포의 표준편차(<img src="../../assets/a064b03edb2474d34760bc54a092e8a7707214e5228a7acc19d4713eebf49076.gif" alt="KCSC image">)는 이 기준의 4.17.3.3에 따라서 선택된 선박분류등급에 따른 선박의 전체길이(<img src="../../assets/14d01b30a2499727c06da1267e1f740a7638c97682fb17f77d5ffd07ba9cb8c7.gif" alt="KCSC image">)와 같다고 가정한다.
 
-이 정규분포의 평균위치는 선박통과경로의 중심선으로 잡아야 한다. <img src="../../assets/ef7ffe2d32cd13afa8819b98f38e684732c99fd39002b96e9c2ee143eb041a09.gif" alt="KCSC image">는 각 선박분류등급에 대한 선박의 폭(<img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">)과 충돌부 유효폭(<img src="../../assets/d1b148def8000f1df71a754ee8d96ae45a3e62b49c242408e5b151d8623f3428.gif" alt="KCSC image">)에 근거하여 결정될 수 있다.
+이 정규분포의 평균위치는 선박통과경로의 중심선으로 잡아야 한다. <img src="../../assets/ef7ffe2d32cd13afa8819b98f38e684732c99fd39002b96e9c2ee143eb041a09.gif" alt="KCSC image">는 각 선박분류등급에 대한 선박의 폭(<img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">)과 충돌부 유효폭($`B_P`$)에 근거하여 결정될 수 있다.
 
 <img src="../../assets/84aa2096684a79bf88bac25f1ccd84f8c829e9ae143b207f1cb7c3ca7a7bcef7.png" alt="KCSC image">
 
@@ -956,7 +956,7 @@ $$
 
 <img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">    = 선박의 폭
 
-<img src="../../assets/d1b148def8000f1df71a754ee8d96ae45a3e62b49c242408e5b151d8623f3428.gif" alt="KCSC image">     = 충돌부 유효폭
+$`B_P`$     = 충돌부 유효폭
 
 $`\phi`$      = 교축직각방향과 항로가 이루는 각
 
@@ -1020,7 +1020,7 @@ $`D_E`$     = 이물의 깊이
 
 <img src="../../assets/fd8eda0612e30abaf34326b839391f9f9d04ecb7136213daf94f43138994f821.gif" alt="KCSC image">     = 기초와 교각의 오프셋거리
 
-<img src="../../assets/1783f31ca3cb7c8e9f482b8ce2e22f6c9cfe5a9ea43e48f6a5883a839fed632a.gif" alt="KCSC image">     = 바지선 선수부 깊이
+$`H_L`$     = 바지선 선수부 깊이
 
 <img src="../../assets/d4fed7a5c688e4479068f8838c44ee4edc3718f7f4f7aafa37e7fbb11ab0e17c.gif" alt="KCSC image">
 
