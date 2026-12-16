@@ -58,7 +58,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ① 정열 배치인 경우
 
-<img src="../../assets/9c7acde392e82fd2878f406b3659223e176ff824e0bf460227965cf48e862565.gif" alt="KCSC image">                        (4.1-1)
+$$
+A_n = A_g - ndt \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image"> : 인장력에 의한 파단선상에 있는 구멍의 수
 
@@ -68,7 +70,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ② 엇모배치인 경우
 
-<img src="../../assets/7f26dbac48b17c6454a0dbf04aa0d5a41f778ab12c6b8b77515256cba14fa896.gif" alt="KCSC image">                 (4.1-2)
+$$
+A_n = A_g - ndt + \sum \frac{s^2}{4g} t \tag{4.1-2}
+$$
 
 여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 2개의 연속된 구멍의 종방향 중심간격 (피치) (mm)
 
@@ -80,7 +84,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 (2) 파스너접합인 경우
 
-<img src="../../assets/57df37cbbe3096e57026992e6bfc9726a21d47175360b0ed1896d5d83da9c97d.gif" alt="KCSC image">                         (4.1-3)
+$$
+A_e = U A_n \tag{4.1-3}
+$$
 
 여기서, <img src="../../assets/35fd1633cf0a507323d21fe1ad3cf784692a629d4d3c13e06166ce52ff275576.gif" alt="KCSC image"> : 부재의 순단면적 (mm2)
 
@@ -102,7 +108,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 (3) 용접접합인 경우
 
-<img src="../../assets/99f5f3f1b57e7a8dd88fa67d82c06eb380679af4b5af20533188d00ae64a1d0a.gif" alt="KCSC image">                         (4.1-4)
+$$
+A_e = U A_g \tag{4.1-4}
+$$
 
 여기서 <img src="../../assets/1435da75f54115b003a103e7292d5f2e3d036791fa9988c182b771119d7e5781.gif" alt="KCSC image"> : 부재의 총단면적 (mm2)
 
@@ -190,7 +198,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ①  다음 식 (4.1-5)를 만족할 경우 공장이나 현장에서 뚫은 각 플랜지의 볼트 구멍 단면적은 공제하지 않는다.
 
-<img src="../../assets/d8cbc89742c99882acbf22af6b4aa91e15a73905007a4f326b4496b2e16cca80.gif" alt="KCSC image">                   (4.1-5)
+$$
+0.5 F_u A_{fn} \ge 0.6 F_y A_{fg} \tag{4.1-5}
+$$
 
 여기서, <img src="../../assets/e3a2c66e8af92daece0c4e3f452a98ef75f9c1afa4c26a9174041410ad828f18.gif" alt="KCSC image"> :인장 플랜지의 순단면적 (mm2)
 
@@ -198,7 +208,9 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ②  만일 <img src="../../assets/eefb3faa268b5d91d62a2c3432e06b52e7dfa75ba52833eee257dcbd39097822.gif" alt="KCSC image"> 이면 부재의 단면특성은 인장플랜지 유효단면적 <img src="../../assets/a4a95a4742c714dc161d8bd87136be2ce96c43281422e11b910a3439c4364bf6.gif" alt="KCSC image">에 근거하여 산정한다.
 
-<img src="../../assets/dee9fff7bdf8496c08bcfac909f1f8a86709bf73d8545c7a3f8d5c59abf1cb2c.gif" alt="KCSC image">                      (4.1-6)
+$$
+A_{fe} = \frac{5}{6} \frac{F_u}{F_y} A_{fn} \tag{4.1-6}
+$$
 
 가. 하이브리드보가 총단면적에 0.15<img src="../../assets/9d6fdb264217140cfd4032a23ccd6a9bb60313efd4d134c2cc467b74c1b296d6.gif" alt="KCSC image">를 곱한 값보다 큰 축력에 대해 저항할 필요가 없을 경우, 하이브리드보는 총단면에 대한 단면2차모멘트에 의해 설계할 수 있으며 4.5의 해당 규정을 적용할 수 있다. 여기서 <img src="../../assets/9d6fdb264217140cfd4032a23ccd6a9bb60313efd4d134c2cc467b74c1b296d6.gif" alt="KCSC image">는 플랜지의 항복강도이다. 하이브리드보가 되기 위해서는 플랜지는 어느 단면에서나 같은 단면적을 가져야 하며, 같은 등급의 강재이어야 한다.
 
@@ -350,11 +362,15 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ① <img src="../../assets/da7078f1810484aa672d7611490f3da2cfd6106b3fad0c6a7fe4d5d8205c5c5c.gif" alt="KCSC image"> 일 때
 
-<img src="../../assets/aa50d9bffa878240587bd0d4658b90873f708cb7e2e2ad7440ff30d730639d36.gif" alt="KCSC image">               (4.4-1)
+$$
+F_c = \frac{[1 - \frac{(KL/r)^2}{2 C_c^2}] F_y}{\frac{5}{3} + \frac{3(KL/r)}{8 C_c} - \frac{(KL/r)^3}{8 C_c^3}} \tag{4.4-1}
+$$
 
 ② <img src="../../assets/f23f908f90eb04ab7acb667875901bb9916539ac820a35f4a25275a46df35d62.gif" alt="KCSC image"> 일 때
 
-<img src="../../assets/058462079fff9e93b82e64f91ab0b5b9da8ffaf56726c1e84b688f36f246f708.gif" alt="KCSC image">                      (4.4-2)
+$$
+F_c = \frac{12 \pi^2 E_s}{23 (KL/r)^2} \tag{4.4-2}
+$$
 
 여기서, <img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 허용압축응력 (MPa)
 
@@ -448,13 +464,19 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 ①  조밀단면인 경우에는 식 (4.5-1)을 적용한다. 단, 하이브리드보는 제외한다.
 
-<img src="../../assets/083eff525bdc80c7fbeaa862cbaff1fddf510767e1f647f47f1916b43351b152.gif" alt="KCSC image">                         (4.5-1)
+$$
+F_b = 0.66 F_y \tag{4.5-1}
+$$
 
 ② 단, 휨부재 압축플랜지의 횡방향 비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 휨부재의 한계비지지길이 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">보다 작아야 한다. 여기서, <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">는 식 (4.5-2)와 식 (4.5-3) 중에서 작은 값으로 한다.
 
-<img src="../../assets/6b0e4784af8b6560b29e7fd8341a8e7529b631a13127e9889e9140e21874c85f.gif" alt="KCSC image">                        (4.5-2)
+$$
+L_c = \frac{200 b_f}{\sqrt{F_y}} \tag{4.5-2}
+$$
 
-<img src="../../assets/b8361b56f28e861f73242b898da9bf25025b4b5193987bcc628ca1bd207f22ae.gif" alt="KCSC image">                       (4.5-3)
+$$
+L_c = \frac{138,000}{(d/A_f) F_y} \tag{4.5-3}
+$$
 
 (2) 비조밀 단면
 
@@ -550,7 +572,9 @@ H형강인 경우 비지지길이 <img src="../../assets/55107d58ec26414d32953fc
 
 (1) 조밀단면으로서 다음의 조건을 만족하는 경우 식 (4.5-14)를 적용한다.
 
-<img src="../../assets/083eff525bdc80c7fbeaa862cbaff1fddf510767e1f647f47f1916b43351b152.gif" alt="KCSC image">                       (4.5-14)
+$$
+F_b = 0.66 F_y \tag{4.5-14}
+$$
 
 ① 단면의 높이 폭비 <img src="../../assets/52e95fce50ea5c3bc00156f0cfd15ffb98d36ebe0e7d55f2d00e1423950941a9.gif" alt="KCSC image">는 6 이하이어야 한다.
 

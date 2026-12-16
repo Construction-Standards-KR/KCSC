@@ -64,7 +64,9 @@ captured_blocks_sha256: "7a0afcb7cdb67d4bd0f481ae7076e03cebae0239b6e0ac6e5aea076
 
 (1) 구조물 또는 부재의 처짐 검토는 다음 식에 의한다.
 
-<img src="../../assets/e3692f7781c5a28df5bf208db08840b8b2e6cc07e98a53c30f842e0ded7b9f01.gif" alt="KCSC image">                           (4.4-1)
+$$
+\delta \leqq \delta_a \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/1bbd98f3639e083dfa03fa20cb51b1a2b5892771072a84963e7b57c2adb2a909.gif" alt="KCSC image"> : 구조물 또는 부재의 처짐으로서 보통 구조체 자중을 제외한 하중작용에 대해서 부  재의 총단면적을 적용하여 산출한다.
 

@@ -1934,7 +1934,9 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 (1) 각 부재와 연결부(접합부)는 시공성, 경제성, 미관 및 유지관리를 고려한 안전성 및 사용성을 확보하기 위하여 규정된 한계상태에 대하여 설계한다. 해석의 종류에 상관없이 한계상태에 따라 조합된 하중의 효과는 식 (1.6-1)을 만족해야 한다.
 
-<img src="../../assets/1ba84efdb16a2c117fadb2b7e3ec3e742408c916b369ec0845a2b3dcb59b7c23.gif" alt="KCSC image">                          (1.6-1)
+$$
+\sum \eta_i \gamma_i q_i \le \phi R_n \tag{1.6-1}
+$$
 
 여기서, <img src="../../assets/de1ded7d96256d429e1f39d65eda509ecd81d2d3ac921c6b7a73da2d73cfac59.gif" alt="KCSC image"> : 하중수정계수
 
@@ -2054,7 +2056,9 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 (1) 부재와 연결부 설계 시에 하중계수를 고려한 총 설계하중 또는 소요강도는 식 (1.5-1)과 같다.
 
-<img src="../../assets/ba05bb010684d480f952ce6aac84821ed3fd972f99148e03cc7aff0fe98cef2e.gif" alt="KCSC image">                                        (1.5-1)
+$$
+Q = \sum \eta_i \gamma_i q_i \tag{1.5-1}
+$$
 
 여기서, <img src="../../assets/bc8067db9bb04ac6192645bd13ee349b25721d9e020fd84e4f0ab0c12273a36b.gif" alt="KCSC image"> :  하중 또는 하중효과
 

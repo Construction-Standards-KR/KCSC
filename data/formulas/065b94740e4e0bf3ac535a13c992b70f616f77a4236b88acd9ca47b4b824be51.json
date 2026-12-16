@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "D_{cp} = \\frac{D}{2A_w F_{yw}}[F_{yt}A_t + F_{yw}A_w + F_{yrs}A_{rs} - F_{yc}A_c]"
+}

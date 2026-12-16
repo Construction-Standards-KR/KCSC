@@ -784,7 +784,9 @@ captured_blocks_sha256: "87e4a743d152af55537142657919618b4c51c00835864a39a893e4e
 
 #### 3.20.1 이론도포율 산출방법
 
-<img src="../../assets/0f8a9464f5a05b31cc144a90da2a06bfd31d11511254589a2a562811e5c79a8f.gif" alt="KCSC image">                                                (3.20-1)
+$$
+\text{이론도포율}(\text{m}^2/l) = \frac{\text{고형분용적비}(\%) \times 10}{\text{요구하는 } \text{D} \cdot \text{F} \cdot \text{T}(\mu)} \tag{3.20-1}
+$$
 
 #### 3.20.2 실제도포율 산출방법
 

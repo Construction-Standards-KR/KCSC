@@ -516,7 +516,9 @@ captured_blocks_sha256: "74680d3f2f802c620add86d407758a23c0d16b8a0b17e5db671071b
 
 ① 강재의 밀시트에서 다음 식 (3.4-1)에 따라서 계산한 탄소당량, <img src="../../assets/337d14abb9d87f1d0e876523b30996ef9502b931f0ab917b918c8217f62aedbd.gif" alt="KCSC image">가 0.44%를 초과 할 때
 
-<img src="../../assets/4c48da8433c35ebf2d1a2da96ede0f45393248d103a0d01b63e05f82d9a5f543.gif" alt="KCSC image">    (3.4-1)
+$$
+C_{eq} = C + \frac{Mn}{6} + \left( \frac{Cr + Mo + V}{5} \right) + \left( \frac{Ni + Cu}{15} \right) \tag{3.4-1}
+$$
 
 ② 경도시험에 있어서 예열하지 않고 최고 경도(<img src="../../assets/9f07e2c3baf0855c14a3430fbd013f59d273dd53125cece9f67bc8b53e3ffbf5.gif" alt="KCSC image">)가 370을 초과 할 때
 

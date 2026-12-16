@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "D_c = \\left(\\frac{-f_c}{|f_c| + f_t}\\right)d - t_{fc} \\ge 0"
+}
