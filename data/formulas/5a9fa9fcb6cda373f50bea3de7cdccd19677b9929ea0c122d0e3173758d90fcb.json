@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_D = \\frac{1}{32k} \\rho C_D D (H\\sigma)^2 \\left[ \\frac{\\sinh 2k(h-h_1) + 2k(h-h_1)}{\\sinh^2 kh} \\right] |\\cos\\sigma t| \\cos\\sigma t"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "G_{Q|E} = 1 - \\int_{-\\infty}^{q} f_{Q|E} dq"
+}

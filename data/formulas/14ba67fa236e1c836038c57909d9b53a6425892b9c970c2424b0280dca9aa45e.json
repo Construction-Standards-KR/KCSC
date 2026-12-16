@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_D = \\frac{\\rho C_D D}{64k^2} (\\sigma H)^2 Q_1 |\\cos\\sigma t| \\cos\\sigma t"
+}

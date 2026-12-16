@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_T = \\exp \\left[ A_T \\left( \\frac{1}{273 + T_0} - \\frac{1}{273 + T} \\right) \\right]"
+}

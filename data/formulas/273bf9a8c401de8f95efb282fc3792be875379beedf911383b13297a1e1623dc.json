@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_P = \\int_{-h}^\\eta f_D dz + \\int_{-h}^\\eta f_I dz = F_D + F_I"
+}

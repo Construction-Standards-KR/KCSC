@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "p_2 = p_3 + \\frac{h - h_1}{h}(p_1 - p_3)"
+}

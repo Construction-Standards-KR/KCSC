@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_I = \\rho C_I \\frac{\\pi D^2}{4} \\frac{H}{2} \\sigma^2 \\frac{\\infty sh k(h+z)}{\\sinh kh} sin(-\\sigma t)"
+}

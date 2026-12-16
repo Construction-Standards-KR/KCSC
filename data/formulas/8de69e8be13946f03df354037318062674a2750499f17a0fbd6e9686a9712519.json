@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q_1 = \\frac{2k(h-h_1)\\sinh 2k(h-h_1) - \\cosh 2k(h-h_1) + 2k(h-h_1) + 1}{\\sinh^2 kh}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{Q|E} = \\begin{bmatrix} \\frac{4}{P_S^2}(Q-0.5P_S) & 0.5P_S \\le Q \\le P_S \\\\ -\\frac{4}{P_S^2}(Q-1.5P_S) & P_S \\le Q \\le 1.5P_S \\\\ 0 & \\text{기타} \\end{bmatrix}"
+}

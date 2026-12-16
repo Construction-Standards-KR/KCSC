@@ -310,7 +310,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 (2)재하차로의 폭 <img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">는 식 (4.3-2)에 따른다.
 
-<img src="../../assets/563be18a72895b3019760d0299c15ce8d1e9a091d74cfd9ac65553c6a00c97fc.gif" alt="KCSC image">                    (4.3-2)
+$$
+W = \frac{W_c}{N} \le 3.6 \text{ m} \tag{4.3-2}
+$$
 
 (3)교량 바닥판상의 차도가 중앙분리대 등에 의해 물리적으로 두 부분으로 나누어져 있는 경우에는 다음을 따른다.
 
@@ -408,7 +410,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 단일차로의 일평균트럭교통량에 대한 확실한 정보가 없을 때는 아래의 차로 당 통행비율을 적용하여 산정할 수 있다.
 
-<img src="../../assets/e8ca76b11a777d18a69325a002219196068378f01b357e94fca707e9f0946d34.gif" alt="KCSC image">                   (4.3-3)
+$$
+ADTT_{SL} = p \times ADTT \tag{4.3-3}
+$$
 
 여기서,
 
@@ -504,15 +508,25 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 (1)파압의 작용높이 <img src="../../assets/e087066ce5cfe748ac9439db9f9a5870d708721a7933b36092eae893cd32bd90.gif" alt="KCSC image">와 기초 및 상부교각에 작용하는 파압 <img src="../../assets/dc613441a274aa56f4b81345e2c30983f6dc4cda812ca887d6e2095fe4c1284c.gif" alt="KCSC image">, <img src="../../assets/7072b66bfc85fbe043ad0a531fe79c973c3bdfe1c09e0fd0bc56e1290325e22e.gif" alt="KCSC image">, <img src="../../assets/befa4facb8901fc60d6db0c433b796c69bfd22a0d654c5964b74523a5282d787.gif" alt="KCSC image"> 그리고 <img src="../../assets/72ba3f5b2d827a25ec35760fe96796b38c1b2780567c50c8ff69def68b5cc7ed.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
-<img src="../../assets/3fc490829af46820fc2406f80f5468ceaadb8e0e306bee5fd5dc07d9d75fd577.gif" alt="KCSC image">                  (4.9-5)
+$$
+\eta^* = 0.75(1 + \cos \beta) H_{\max} \tag{4.9-5}
+$$
 
-<img src="../../assets/913b9e49b906d38e9b276d327039f9f5a0175748f60aa2080521381320dd0d1f.gif" alt="KCSC image">                 (4.9-6)
+$$
+p_1 = \frac{1}{2}(1 + \cos \beta)\alpha_1 p g H_{\max} \tag{4.9-6}
+$$
 
-<img src="../../assets/c4e82842d6b0c4520150b652f314362591c09bcde1947d64341e8c39a969610a.gif" alt="KCSC image">                  (4.9-7)
+$$
+p_2 = p_3 + \frac{h - h_1}{h}(p_1 - p_3) \tag{4.9-7}
+$$
 
-<img src="../../assets/ee54508129f094c93e7445086db4eeef39ce57f92283b279ba11f1b3b0b4a8b4.gif" alt="KCSC image">                    (4.9-8)
+$$
+p_3 = \frac{p_1}{\infty sh(2\pi h/L)} \tag{4.9-8}
+$$
 
-<img src="../../assets/dd6585a9293f63178424f7a83b79667c86b96c4b3ae86e5b2728b52ffda66d5e.gif" alt="KCSC image">                 (4.9-9)
+$$
+p_4 = \begin{cases} \frac{\eta^* - h_2}{\eta^*} p_1 : \eta^* > h_2 \\ 0 : \eta^* \le h_2 \end{cases} \tag{4.9-9}
+$$
 
 여기서,
 
@@ -530,7 +544,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 (1)Morison의 파력산정식은 단위 길이 당 항력(drag force, <img src="../../assets/98e18653bcb1d69d86074f6cda7bb3ad6baec1cb8c5084abbb3a11c45049f8e1.gif" alt="KCSC image">)과 관성력(inertia force, <img src="../../assets/526a0488b0e9d34afdf2d99f37502a1bd701e8f95560e8f2878429d4dffbd24a.gif" alt="KCSC image">)의 합으로 다음과 같이 표현된다.
 
-<img src="../../assets/be7f8db6f813461f678ad60bc640dca76c25c0ad549142925c08f38deb33f0a2.gif" alt="KCSC image">         (4.9-10)
+$$
+f_P = f_D + f_I = \frac{1}{2} \rho C_D A |u| u + \rho C_I V \frac{du}{dt} \tag{4.9-10}
+$$
 
 여기서,
 
@@ -552,7 +568,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 파랑이 파일기초의 지지파일에 작용할 때 수면 높이에 따른 파력분포는 다음의 그림 4.9-2와 같다. 식 (4.9-10)을 바닥부터 파랑 자유수면 <img src="../../assets/110d633114d6b6346171326b6002a9fd880e70ca3dd6f7bdae4660bba890d60d.gif" alt="KCSC image">까지 적분하면 식 (4.9-11)과 같이 파일 전체에 작용하는 파력이 산정된다.
 
-<img src="../../assets/273bf9a8c401de8f95efb282fc3792be875379beedf911383b13297a1e1623dc.gif" alt="KCSC image">           (4.9-11)
+$$
+F_P = \int_{-h}^\eta f_D dz + \int_{-h}^\eta f_I dz = F_D + F_I \tag{4.9-11}
+$$
 
 <img src="../../assets/072ee776e8640a8c391bee8403ac6654a2b92694db9beb4306207b1055820a5c.png" alt="KCSC image">
 
@@ -564,7 +582,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 단위 길이 당 항력은 다음 식과 같다.
 
-<img src="../../assets/b10a80f0d1a5b4ac38027e94ca7f11f0963f24c85ed105c649f56b8fe2554dd4.gif" alt="KCSC image">     (4.9-12)
+$$
+f_D = \frac{1}{2} \rho C_D D \left( \frac{H\sigma}{2} \right)^2 \frac{\cosh^2 k(h+z)}{\sinh^2 kh} |\cos\sigma t| \cos\sigma t \tag{4.9-12}
+$$
 
 여기서,
 
@@ -572,17 +592,23 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 위 식을 바닥(<img src="../../assets/d1dd2d119530e17629b33e4da9556ea4253bbd12f240e06f4e11f4ae4a6e90f6.gif" alt="KCSC image">)에서 <img src="../../assets/a7130f4a934d0afbac106aa912c376f891b49fb4fd6ed08d276b0a4c05c01673.gif" alt="KCSC image">까지 적분하면 구조물 전체에 작용하는 항력은 다음과 같다.
 
-<img src="../../assets/5a9fa9fcb6cda373f50bea3de7cdccd19677b9929ea0c122d0e3173758d90fcb.gif" alt="KCSC image"> (4.9-13)
+$$
+F_D = \frac{1}{32k} \rho C_D D (H\sigma)^2 \left[ \frac{\sinh 2k(h-h_1) + 2k(h-h_1)}{\sinh^2 kh} \right] |\cos\sigma t| \cos\sigma t \tag{4.9-13}
+$$
 
 (2)관성력(Inertia force)
 
 단위 길이 당 관성력은 다음 식과 같다.
 
-<img src="../../assets/92e9d1e87ee1a0628b30400f4e9c1844520b517726de71e719381b25738da940.gif" alt="KCSC image">        (4.9-14)
+$$
+f_I = \rho C_I \frac{\pi D^2}{4} \frac{H}{2} \sigma^2 \frac{\infty sh k(h+z)}{\sinh kh} sin(-\sigma t) \tag{4.9-14}
+$$
 
 위 식을 바닥(<img src="../../assets/d1dd2d119530e17629b33e4da9556ea4253bbd12f240e06f4e11f4ae4a6e90f6.gif" alt="KCSC image">)에서 <img src="../../assets/a7130f4a934d0afbac106aa912c376f891b49fb4fd6ed08d276b0a4c05c01673.gif" alt="KCSC image">까지 적분하면 구조물 전체에 작용하는 관성력은 다음 식과 같다.
 
-<img src="../../assets/d10fad16ac7fc42945970c4afafe2c391b3b91d0b3943362466c9a206319044a.gif" alt="KCSC image">         (4.9-15)
+$$
+F_I = -\frac{\rho C_I}{2k} \frac{\pi D^2}{4} \sigma^2 H \frac{\sinh k(h-h_1)}{\sinh kh} \sin\sigma t \tag{4.9-15}
+$$
 
 (3)전체파력
 
@@ -592,19 +618,29 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 (1)항력과 관성력의 합력에 대한 모멘트는 다음과 같이 산정한다.
 
-<img src="../../assets/e383402e3a1446ba021cc2f093a67d77f27295e5953bec84a04a19bb1c110a33.gif" alt="KCSC image">          (4.9-16)
+$$
+M = M_D + M_I = \int_h^{h_1} (h+z)(f_D + f_I) dz \tag{4.9-16}
+$$
 
 항력과 관성력에 의한 각각의 모멘트는 다음과 같다.
 
-<img src="../../assets/14ba67fa236e1c836038c57909d9b53a6425892b9c970c2424b0280dca9aa45e.gif" alt="KCSC image">            (4.9-17)
+$$
+M_D = \frac{\rho C_D D}{64k^2} (\sigma H)^2 Q_1 |\cos\sigma t| \cos\sigma t \tag{4.9-17}
+$$
 
-<img src="../../assets/1d1c19e7512ee5aee5130dc37a19771a231f8dfecf8708604a5efdb66a5cfc94.gif" alt="KCSC image">               (4.9-18)
+$$
+M_I = \frac{\rho C_I}{2k^2} \frac{\pi D^2}{4} \sigma^2 H Q_2 \sin\sigma t \tag{4.9-18}
+$$
 
 여기서,
 
-<img src="../../assets/8de69e8be13946f03df354037318062674a2750499f17a0fbd6e9686a9712519.gif" alt="KCSC image"> (4.9-19)
+$$
+Q_1 = \frac{2k(h-h_1)\sinh 2k(h-h_1) - \cosh 2k(h-h_1) + 2k(h-h_1) + 1}{\sinh^2 kh} \tag{4.9-19}
+$$
 
-<img src="../../assets/45e7711c099e83d032b541cbbfc2afa321960f6ee7155d3c7ef03ea1106d06ee.gif" alt="KCSC image">               (4.9-20)
+$$
+Q_2 = \frac{k(h-h_1)\sinh k(h-h_1) - \cosh k(h-h_1) + 1}{\sinh k(h-h_1)} \tag{4.9-20}
+$$
 
 ### 4.10 풍하중 : WS, WL
 
@@ -726,7 +762,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 (1)설계충돌하중을 결정하기 위한 교량구성부재의 충돌하중 확률분포는 다음과 같이 상보누적분포함수로 구한다.
 
-<img src="../../assets/323756be7c4336ea3627da0056ebffeddec8dce795153a59d24775fe076f5ef6.gif" alt="KCSC image">                  (4.17-1)
+$$
+G_Q = (N)(G_{Q|E})(PY) \tag{4.17-1}
+$$
 
 여기서,
 
@@ -754,7 +792,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 이 기준 식 (4.17-1)의 해당 선박등급에 대한 선박충돌하중의 조건부 상보누적분포함수 <img src="../../assets/93fc69033285fffddcbcb5712fe263c2bdf8476b38b2015567190c586afa8033.gif" alt="KCSC image">는 조건부 확률밀도함수 <img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">로부터 다음 식 (4.17-2)와 같이 구할 수 있다.
 
-<img src="../../assets/af08b49f55552f2c2b4590023c5f45e1435794144bc6cc152e80afcb64d37e3e.gif" alt="KCSC image">                (4.17-2)
+$$
+G_{Q|E} = 1 - \int_{-\infty}^{q} f_{Q|E} dq \tag{4.17-2}
+$$
 
 <img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">는 다음 식 (4.17-3)으로 주어지는 <img src="../../assets/637c33e56b6abbce48894e41c777f9d3339da05d38054d5b7c188bb231313ef0.gif" alt="KCSC image">를 평균충돌하중으로 하고, 이 값의 50%를 상한과 하한으로 하는 대칭삼각형분포를 사용할 수 있다.
 
@@ -770,7 +810,9 @@ MN    = 1×106N
 
 식 (4.17-3)의 평균충돌하중을 사용한 선박충돌하중의 조건부 확률밀도함수 <img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">는 다음 식 (4.17-4)와 같다.
 
-<img src="../../assets/a31083e6765864b74fa69398f147f00c0d16b6f43e7475221f39b16b22eefc92.gif" alt="KCSC image">       (4.17-4)
+$$
+f_{Q|E} = \begin{bmatrix} \frac{4}{P_S^2}(Q-0.5P_S) & 0.5P_S \le Q \le P_S \\ -\frac{4}{P_S^2}(Q-1.5P_S) & P_S \le Q \le 1.5P_S \\ 0 & \text{기타} \end{bmatrix} \tag{4.17-4}
+$$
 
 <img src="../../assets/9a9a2f10ddfb85f39bfe8e20d8d2c18f0545c7dd54f6caac03365f3e6edf2d91.png" alt="KCSC image">
 
@@ -786,7 +828,9 @@ MN    = 1×106N
 
 이 기준 식 (4.17-1)의 연간 선박충돌사건 발생확률 <img src="../../assets/5a54650fd3c0fb0f265dcff7a08ba25786c2d3fba6cb74964e462e9a899bbf02.gif" alt="KCSC image">는 다음과 같이 구할 수 있다.
 
-<img src="../../assets/5d5de31bc2f7a26197e86c620f7a5b87e47bfbedfdfd584fa5f6a985d6ee80c5.gif" alt="KCSC image">                  (4.17-5)
+$$
+PY = (PA)(PG)(PF) \tag{4.17-5}
+$$
 
 여기서,
 
@@ -800,7 +844,9 @@ MN    = 1×106N
 
 항로이탈확률은 다음과 같이 구할 수 있다.
 
-<img src="../../assets/03a88220d7e1705a1fb680948dbafd85a87fe8154e88cc9f9f7620701b109099.gif" alt="KCSC image">             (4.17-6)
+$$
+PA = (BR)(R_B)(R_C)(R_{XC})(R_D) \tag{4.17-6}
+$$
 
 여기서,
 
@@ -820,25 +866,35 @@ MN    = 1×106N
 
 ① 선박의 경우
 
-<img src="../../assets/5b90d24a22135a14cd219ff324bb2215d11e9f7b01c5102e64be92a9acecb51d.gif" alt="KCSC image">                    (4.17-7)
+$$
+BR = 0.6 \times 10^{-4} \tag{4.17-7}
+$$
 
 ② 바지선의 경우
 
-<img src="../../assets/e090d52dcb914aa2873b14de1f0f4f3c11e550c2a7f4d74449d388996e8d78b3.gif" alt="KCSC image">                    (4.17-8)
+$$
+BR = 1.2 \times 10^{-4} \tag{4.17-8}
+$$
 
 그림 4.17-2에 나타낸 세 가지 항로영역에 대한 교량의 상대적인 위치에 관련된 교량 위치에 따른 보정계수(<img src="../../assets/c84d3af2aeba84ce1f6132e3f36ea072f95e16227e6d41c43f23c209e9e7d40a.gif" alt="KCSC image">)는 다음과 같다.
 
 ① 직선영역
 
-<img src="../../assets/5e989787233b97c220fff77ccee6a2d56f51c803f00392f6246a063ee892163f.gif" alt="KCSC image">                        (4.17-9)
+$$
+R_B = 1.0 \tag{4.17-9}
+$$
 
 ② 전이영역
 
-<img src="../../assets/27a59ce618db16c447fbf52a81c6b8da9ec907ba69683f079153d7e44de26352.gif" alt="KCSC image">                    (4.17-10)
+$$
+R_B = 1 + \frac{\theta}{90^\circ} \tag{4.17-10}
+$$
 
 ③ 꺾임/곡선영역
 
-<img src="../../assets/f967e750b818f27667f909949601403346c3b092c9ed5bba87eb2ff26ecbfc0f.gif" alt="KCSC image">                    (4.17-11)
+$$
+R_B = 1 + \frac{\theta}{45^\circ} \tag{4.17-11}
+$$
 
 여기서,
 
@@ -846,7 +902,9 @@ MN    = 1×106N
 
 선박의 통과경로에 평행한 유속에 대한 보정계수(<img src="../../assets/919b7d2fd851992cb9b64e9e0e8a17c2d73afb8184a96a8e2ad216ba65f834d6.gif" alt="KCSC image">)는 다음과 같다.
 
-<img src="../../assets/aa6bac5f35a285d107c74c548680307ea6048f843dac8b9ab44c037726e97dec.gif" alt="KCSC image">                     (4.17-12)
+$$
+R_C = 1 + \frac{V_C}{19} \tag{4.17-12}
+$$
 
 여기서,
 

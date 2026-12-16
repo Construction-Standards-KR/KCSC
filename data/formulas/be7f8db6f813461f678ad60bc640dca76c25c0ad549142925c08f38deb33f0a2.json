@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_P = f_D + f_I = \\frac{1}{2} \\rho C_D A |u| u + \\rho C_I V \\frac{du}{dt}"
+}

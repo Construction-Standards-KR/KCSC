@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "p_4 = \\begin{cases} \\frac{\\eta^* - h_2}{\\eta^*} p_1 : \\eta^* > h_2 \\\\ 0 : \\eta^* \\le h_2 \\end{cases}"
+}

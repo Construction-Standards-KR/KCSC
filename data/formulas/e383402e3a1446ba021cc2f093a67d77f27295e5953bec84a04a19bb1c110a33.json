@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M = M_D + M_I = \\int_h^{h_1} (h+z)(f_D + f_I) dz"
+}
