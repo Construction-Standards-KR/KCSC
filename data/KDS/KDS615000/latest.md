@@ -531,7 +531,7 @@ SRT를 관리하기 위해서는 HRT, 활성슬러지 미생물량, 유기물량
 
 $`Q`$  : 유입유량, ㎥/d
 
-<img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image">  : 종속영양미생물 증식계수, ㎎/㎎
+$`Y'`$  : 종속영양미생물 증식계수, ㎎/㎎
 
 <img src="../../assets/4493a931ffd5901c637e7e36cec2d965f1bfd7f99c4d73306aa2b169eed379c5.gif" alt="KCSC image">  : 유입 용해성 기질 농도, ㎎/L
 
@@ -547,7 +547,7 @@ $`S`$  : 유출 용해성 기질 농도, ㎎/L
 
 <img src="../../assets/ab2bdf799bcad71467ac2c9e99a08dc11937670dc13a43a415e7a4037a2c97c3.gif" alt="KCSC image">  : 독립영양미생물 사멸계수, <img src="../../assets/6d8fd904f9f09226a39f75f27585d7fd0ce4688132f21d2e50088f2e18e5c107.gif" alt="KCSC image">
 
-<img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">  : 활성미생물중 비생분해성분율,
+$`f_d`$  : 활성미생물중 비생분해성분율,
 
 <img src="../../assets/cdcd31ed1bebda976dfabd1978bf14f2ccbd63ddf859bfcf32a77889eb887313.gif" alt="KCSC image"> : 유입수내 비생분해성 VSS, ㎎/L
 

@@ -2742,7 +2742,7 @@ $$
 
 $`C_b`$ : 모멘트 보정계수
 
-(가)  브레이싱이 없는 캔틸레버나 <img src="../../assets/ee00f18c1ed2960e677ea4f13e25273d59ff729fdcd1859ba85eefae04e234a7.gif" alt="KCSC image">&gt;1 또는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">=0인 부재
+(가)  브레이싱이 없는 캔틸레버나 <img src="../../assets/ee00f18c1ed2960e677ea4f13e25273d59ff729fdcd1859ba85eefae04e234a7.gif" alt="KCSC image">&gt;1 또는 $`f_2`$=0인 부재
 
 $$
 C_b = 1.0 \tag{4.3-172}
@@ -2774,9 +2774,9 @@ $`D_c`$ : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면�
 
 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image"> : 고려 중인 플랜지의 비지지길이 구간 중앙점에서의 횡방향 휨을 고려하지 않은 휨응력으로 최대 압축응력을 발생시키거나 압축이 전혀 작용하지 않는 경우에는 최소 인장응력을 발생시키는 설계모멘트로 산정한다. 이 응력은 계수하중에 의한 응력이며 압축일 경우가 양의 값이며 인장인 경우는 음의 값이다(MPa).
 
-<img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> : <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">에 대응하는 반대지점의 횡방향 휨을 고려하지 않은 휨응력으로 최대 압축응력을  발생시키거나 압축이 전혀 작용하지 않는 경우에는 최소 인장응력을 발생시키는 설계모멘트로 산정한다. 이 응력은 계수하중에 의한 응력이며 압축일 경우가 양의 값이며 인장인 경우는 음의 값이다(MPa).
+<img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> : $`f_2`$에 대응하는 반대지점의 횡방향 휨을 고려하지 않은 휨응력으로 최대 압축응력을  발생시키거나 압축이 전혀 작용하지 않는 경우에는 최소 인장응력을 발생시키는 설계모멘트로 산정한다. 이 응력은 계수하중에 의한 응력이며 압축일 경우가 양의 값이며 인장인 경우는 음의 값이다(MPa).
 
-<img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image"> : <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">에 대응하는 반대쪽 브레이싱 지점의 횡방향 휨을 고려하지 않은 휨응력으로, $`C_b`$ 값을 가장 작게 발생시키는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">와 <img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> (또는 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image">) 간 선형보간하여 구한 응력으로 다음과 같이 구한다(MPa).
+$`f_1`$ : $`f_2`$에 대응하는 반대쪽 브레이싱 지점의 횡방향 휨을 고려하지 않은 휨응력으로, $`C_b`$ 값을 가장 작게 발생시키는 $`f_2`$와 <img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> (또는 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image">) 간 선형보간하여 구한 응력으로 다음과 같이 구한다(MPa).
 
 ㉮  브레이싱 양단 지점 간의 거리에 따라 모멘트의 변화가 오목한 형태인 경우
 
@@ -2790,7 +2790,7 @@ $$
 f_1 = 2 f_{mid} - f_2 \ge f_0 \tag{4.3-177}
 $$
 
-<img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">  : 브레이싱 양단 지점에서 발생하는 압축응력 중 큰 값 (MPa). 가장 불리한 계수하중을 적용하며 항상 양의 값을 갖는다. 브레이싱 양 지점에서 플랜지의 응력이 0이거나 인장으로 작용하는 경우에는 0으로 한다.
+$`f_2`$  : 브레이싱 양단 지점에서 발생하는 압축응력 중 큰 값 (MPa). 가장 불리한 계수하중을 적용하며 항상 양의 값을 갖는다. 브레이싱 양 지점에서 플랜지의 응력이 0이거나 인장으로 작용하는 경우에는 0으로 한다.
 
 $`R_b`$ : 4.3.3.1.1.10(2)에 규정된 웨브의 국부좌굴을 고려한 플랜지 응력감소계수
 
@@ -4498,7 +4498,7 @@ $`\phi_{st}`$ : 인장에 대한 저항계수(4.1.3참조)
 
 (2) <img src="../../assets/9aca394cb2122772787e0a5a18bbe0d5948775a2432c36fc2417e8314ed27790.gif" alt="KCSC image">인 부재는 4.4.1.1의 규정을 따라야 한다.
 
-①  면내 불안정 한계상태에 대해서는 식 (4.4-1)을 사용한다. $`P_r`$, <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image">, <img src="../../assets/5b8233054b49db1f15a096ff96fdca6891ae62b6bf4b185180f7b0708dc4d508.gif" alt="KCSC image">의 값은 휨이 발생한 면내에서 산정한다.
+①  면내 불안정 한계상태에 대해서는 식 (4.4-1)을 사용한다. $`P_r`$, $`M_{ux}`$, <img src="../../assets/5b8233054b49db1f15a096ff96fdca6891ae62b6bf4b185180f7b0708dc4d508.gif" alt="KCSC image">의 값은 휨이 발생한 면내에서 산정한다.
 
 ②  면외좌굴과 횡비틀림좌굴의 한계상태에 대해서는 다음의 식을 사용한다.
 
