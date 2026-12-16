@@ -82,7 +82,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/eb1a05ae5bc7cc8cbf78033bc4a97979de3f755cc7891c52fcf49b8cf101f592.gif" alt="KCSC image">           =관성계수(원형파일인 경우 : 2.0) (4.9.4)
 
-·<img src="../../assets/28ef4a3be11d8b12654906dc50502ecddb1a70b6532788044c54c9b2713a38aa.gif" alt="KCSC image">           =이물의 깊이 (4.17.5.1)
+·$`D_E`$           =이물의 깊이 (4.17.5.1)
 
 ·<img src="../../assets/1c2b906678302acf5e0c0af76b3ed245989b744e8ed18af06078feb9eb12b466.gif" alt="KCSC image">         =해당등급 선박의 적재중량톤수 (4.17.3.4)
 
@@ -114,9 +114,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/95b954981e828f48667b2facd018b411fad105881ba9e5e658d69bcbe78f2f57.gif" alt="KCSC image">           =주탑 저면으로부터 케이블 최상단 정착점까지의 높이 (4.19.1)
 
-·<img src="../../assets/b4450342c9ddd93da702fda0f4458c92012802b75fb89d0fe03f0e3c16ed1ca2.gif" alt="KCSC image">           =구조물의 위치에서 유의파고 <img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">와 천수계수 <img src="../../assets/3aa6834e99ed2ab70eeece075641f9f2125b161169de50de56fe9f904d5621d2.gif" alt="KCSC image">로 표현되는 환산심해파고<img src="../../assets/17a6b393cc869b14a3327a80d5f1d61d8fb385e895ea907b5d72b0306561ad31.gif" alt="KCSC image"> (4.9.2)
+·<img src="../../assets/b4450342c9ddd93da702fda0f4458c92012802b75fb89d0fe03f0e3c16ed1ca2.gif" alt="KCSC image">           =구조물의 위치에서 유의파고 <img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">와 천수계수 $`K_s`$로 표현되는 환산심해파고<img src="../../assets/17a6b393cc869b14a3327a80d5f1d61d8fb385e895ea907b5d72b0306561ad31.gif" alt="KCSC image"> (4.9.2)
 
-·<img src="../../assets/3aa6834e99ed2ab70eeece075641f9f2125b161169de50de56fe9f904d5621d2.gif" alt="KCSC image">           =천수계수 (4.9.2)
+·$`K_s`$           =천수계수 (4.9.2)
 
 ·<img src="../../assets/1b4218b01cd5f01fb373d582db01c984df140e8e0056c670530ff068ec9b31c2.gif" alt="KCSC image">           =규칙파에 의한 선형천수계수 (4.9.2)
 
@@ -176,7 +176,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/5aeb9cced8a6be83d9ba58f4dc212b97fca9543ea529bcad44b5a91c868a030c.gif" alt="KCSC image">            =물 입자의 속도 (4.9.4.1)
 
-·<img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">            =직각방향으로 구조물의 단위 길이 당 체적 (원형파일인 경우 : <img src="../../assets/2b24acc2e7af37fd04c73ed76888e5cbbe90c2c3356a939b5f221c32bd0e44c7.gif" alt="KCSC image">) (4.9.4.1), 설계충돌속도 (4.17.3.4, 4.17.4)
+·$`V`$            =직각방향으로 구조물의 단위 길이 당 체적 (원형파일인 경우 : <img src="../../assets/2b24acc2e7af37fd04c73ed76888e5cbbe90c2c3356a939b5f221c32bd0e44c7.gif" alt="KCSC image">) (4.9.4.1), 설계충돌속도 (4.17.3.4, 4.17.4)
 
 ·$`V_c`$           =선박의 통과경로에 평행한 유속성분 (4.17.3.5)
 
@@ -188,7 +188,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">           =재하차로의 폭 (4.3.1.1)
 
-·<img src="../../assets/70c6c39278e0d29d6559e5a0712987054d0095b3aaca387333b255ad43b7829d.gif" alt="KCSC image">           =연석, 방호울타리(중앙분리대 포함)간의 교폭(m) (4.3.1.1)
+·$`W_c`$           =연석, 방호울타리(중앙분리대 포함)간의 교폭(m) (4.3.1.1)
 
 ·<img src="../../assets/85e3507bf31fa2ff172a8233719a3038199adfac02bf8cf6c39a0a4772586ea0.gif" alt="KCSC image">          =발주자에 의해 정해진 계획차로의 폭(m) (4.3.1.1)
 
@@ -302,11 +302,11 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 여기서,
 
-<img src="../../assets/70c6c39278e0d29d6559e5a0712987054d0095b3aaca387333b255ad43b7829d.gif" alt="KCSC image"> = 연석, 방호울타리(중앙분리대 포함)간의 교폭(m)
+$`W_c`$ = 연석, 방호울타리(중앙분리대 포함)간의 교폭(m)
 
 <img src="../../assets/85e3507bf31fa2ff172a8233719a3038199adfac02bf8cf6c39a0a4772586ea0.gif" alt="KCSC image"> = 발주자에 의해 정해진 계획차로의 폭(m)
 
-다만, 식 (4.3-1)에 의한 $`N`$이 1이며 <img src="../../assets/70c6c39278e0d29d6559e5a0712987054d0095b3aaca387333b255ad43b7829d.gif" alt="KCSC image">가 6.0m 이상인 경우에는 재하차로의 수($`N`$)를 2로 한다.
+다만, 식 (4.3-1)에 의한 $`N`$이 1이며 $`W_c`$가 6.0m 이상인 경우에는 재하차로의 수($`N`$)를 2로 한다.
 
 (2)재하차로의 폭 <img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">는 식 (4.3-2)에 따른다.
 
@@ -558,7 +558,7 @@ $`C_D`$     =항력계수 (원형파일인 경우 : 1.0)
 
 $`A`$      =흐름방향으로 구조물이 투영된 단위 길이 당 면적(원형파일인 경우 : 파일직경$`D`$)
 
-<img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">      =직각방향으로 구조물의 단위 길이 당 체적
+$`V`$      =직각방향으로 구조물의 단위 길이 당 체적
 
 (원형파일인 경우 : <img src="../../assets/e5412f5d62dd292b2b0b5ca28e601f5a0473b164dfcdae3196db58b79560121b.gif" alt="KCSC image">)
 
@@ -804,7 +804,7 @@ $$
 
 <img src="../../assets/1c2b906678302acf5e0c0af76b3ed245989b744e8ed18af06078feb9eb12b466.gif" alt="KCSC image">  = 해당등급 선박의 적재중량톤수
 
-<img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">      = 이 기준 4.17.4에 정의된 설계충돌속도(m/s)
+$`V`$      = 이 기준 4.17.4에 정의된 설계충돌속도(m/s)
 
 MN    = 1×106N
 
@@ -978,7 +978,7 @@ $$
 
 여기서,
 
-<img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">      = 설계충돌속도(m/s)
+$`V`$      = 설계충돌속도(m/s)
 
 <img src="../../assets/070e84881bab8862f522e0c7da6d180df27da1b13ef9dd96079ff44cd68202c5.gif" alt="KCSC image">     = 정상기상조건에서 항로를 지나는 선박의 보통속도(m/s)로서 반드시 <img src="../../assets/0f22aa3e381c6214c61eb01c99fb0f4f4759a9b8169cb8238b8c52eff120420d.gif" alt="KCSC image">보다 커야 한다.
 
@@ -1014,7 +1014,7 @@ $$
 
 <img src="../../assets/d1331cd9794cc4212074519138b9de59accd1e9824374a50e3229ca7c6df48ea.gif" alt="KCSC image">     = 선박충돌하중에 대한 등가정적하중
 
-<img src="../../assets/28ef4a3be11d8b12654906dc50502ecddb1a70b6532788044c54c9b2713a38aa.gif" alt="KCSC image">     = 이물의 깊이
+$`D_E`$     = 이물의 깊이
 
 <img src="../../assets/05bab1da5f7934df0b9225324cef5ef1e0cb3d5070acc605252589bda014416b.gif" alt="KCSC image">     = 경사선수길이
 
