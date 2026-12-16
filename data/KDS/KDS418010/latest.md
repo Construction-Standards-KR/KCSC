@@ -656,7 +656,7 @@ $$
 
 (1) 전단력을 받는 부재의 설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">은 전단좌굴, 전단항복, 전단파단 한계상태 중 작은 값을 사용한다.
 
-<img src="../../assets/5456451268774dac9542542fc5a07cdc17a44ddbc7e2981c0ed0870e6e3a0d48.gif" alt="KCSC image">= 0.75(전단파단)
+$`\phi_v`$= 0.75(전단파단)
 
 = 0.90(전단좌굴 또는 전단항복)
 
