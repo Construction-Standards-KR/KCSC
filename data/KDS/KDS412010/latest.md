@@ -212,31 +212,31 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·$`S_{Ds}`$: 단주기의 설계스펙트럼가속도
 
-·<img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">: 중력하중과 지진하중에 대한 비탄성 횡변형의 지배 메커니즘을 기본으로 한 설계 항복 지점의 예상 강도에 상응하는 프리캐스트 부재 접합부의 모멘트, 전단력 또는 축력. 즉, 길이방향(최소) 철근의 인장강도를 <img src="../../assets/e87159ba025e79b266b636acb2a39d57d9a80d63decf0cf0d71601da3dfb0225.gif" alt="KCSC image">로 강도감소계수 <img src="../../assets/604effbd560e2e222d2603a3f209c769247044bf884470a65a73b4a99d4b1168.gif" alt="KCSC image">를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 접합부의 하중
+·$`S_e`$: 중력하중과 지진하중에 대한 비탄성 횡변형의 지배 메커니즘을 기본으로 한 설계 항복 지점의 예상 강도에 상응하는 프리캐스트 부재 접합부의 모멘트, 전단력 또는 축력. 즉, 길이방향(최소) 철근의 인장강도를 $`1.25f_y`$로 강도감소계수 $`\phi`$를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 접합부의 하중
 
-·<img src="../../assets/bbb4322c0ce5bad75912af557b43e317f2c88340044e3c3d5ff462ad0ddb5193.gif" alt="KCSC image">: 프리캐스트 부재 접합부의 공칭 강도
+·$`S_n`$: 프리캐스트 부재 접합부의 공칭 강도
 
-·<img src="../../assets/6349e72010a835a33b0d684fa669be2a5f3a2ec65f746b4b9dc99c892d84e3ea.gif" alt="KCSC image">: 접합부에서 연결되는 철근의 항복강도 $`f_{\bar{x}}`$로 계산된 강도, N
+·$`S_u`$: 접합부에서 연결되는 철근의 항복강도 $`f_{\bar{x}}`$로 계산된 강도, N
 
-·<img src="../../assets/11a965e519f79d4261665628087a0321d4bd27e6d582f8c2575f87afd080c98c.gif" alt="KCSC image">와 <img src="../../assets/41a2f390ed4f42b6aacbca769114ac6ee6be964a09ea10bae1ddcc701b64fc2b.gif" alt="KCSC image">: 각각 전단키의 경계면과 내부의 폭, mm
+·$`t_{a1}`$와 $`t_{a2}`$: 각각 전단키의 경계면과 내부의 폭, mm
 
-·<img src="../../assets/7aca49c05f2e254b8710b632398737e55c1793d701a9c24ba57d37cef6018065.gif" alt="KCSC image">: 그라우트의 폭, mm
+·$`t_{ah}`$: 그라우트의 폭, mm
 
-·<img src="../../assets/c1785f6d398defdfb9c8466220157e7b0d130d9f390c031a5d1ef1fcb6e533de.gif" alt="KCSC image">: 재현기간, 년
+·$`T_w`$: 재현기간, 년
 
-·<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">: 벽두께, mm
+·$`t_w`$: 벽두께, mm
 
-·<img src="../../assets/6422c7877aea719be509edd68487f57403f5149ead256aa262eec4d7a8ba1c41.gif" alt="KCSC image">: 접합부 그라우트의 전단강도, N
+·$`V_{cj}`$: 접합부 그라우트의 전단강도, N
 
-·<img src="../../assets/fee3b1d0b05e8941d86530c8eedc033c6567b2039d218b148088ee8222589deb.gif" alt="KCSC image">: 접합부 전단키의 전단강도, N
+·$`V_{ck}`$: 접합부 전단키의 전단강도, N
 
-·<img src="../../assets/e2057ec3c51a520fedfec5b72dc665fd3835280c487d3a9ac7ac20ed43eba021.gif" alt="KCSC image">: 설계전단력. 부재 각 단부의 접합부 면에서 발생 가능한 최대 전단력으로 결정되며, 이러한 접합면의 힘은 부재의 계수축력을 고려한 예상 최대 휨강도 $`M_{pr}`$를 사용하여 결정하며, 길이방향(최소) 철근의 인장강도를 $`1.25f_y`$, 강도감소계수 $`\hat{\phi}`$를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 전단력
+·$`V_e`$: 설계전단력. 부재 각 단부의 접합부 면에서 발생 가능한 최대 전단력으로 결정되며, 이러한 접합면의 힘은 부재의 계수축력을 고려한 예상 최대 휨강도 $`M_{pr}`$를 사용하여 결정하며, 길이방향(최소) 철근의 인장강도를 $`1.25f_y`$, 강도감소계수 $`\hat{\phi}`$를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 전단력
 
-·<img src="../../assets/2d73e5e146c415ae19be26bc3dabbdc41b7e327c1eace5a090c0360875640acf.gif" alt="KCSC image">: 각 층 격막의 중량
+·$`w_{px}`$: 각 층 격막의 중량
 
-·$`\theta`$: 상대에너지소산률, <img src="../../assets/e88a804d4f1e3f9653b7e536244bf77aac25927820696bacf7186332396fe30a.gif" alt="KCSC image">
+·$`\theta`$: 상대에너지소산률, $`\beta = \mathcal{A}_h / [(\mathcal{M}_1 + \mathcal{M}_2)(\theta_1 + \theta_2)]`$
 
-·<img src="../../assets/101df2a5d3dc43d10782bdab6db6c3a416b29a5c0d145f71dc5df4eb25ca2d7b.gif" alt="KCSC image">, <img src="../../assets/29f76700b20b6c3ba60a472fa256440b45686f67a4a0896e45acd6cb263fda52.gif" alt="KCSC image">: 한계변위비의 정방향(+)과 부방향(-) 변위비
+·$`\theta_1`$, $`\theta_2`$: 한계변위비의 정방향(+)과 부방향(-) 변위비
 
 ·$`\hat{\phi}`$: 강도감소계수
 
@@ -908,7 +908,7 @@ $$
 
 (3) 시공 풍하중의 설계풍속은 KDS 41 12 00의 기본풍속에 다음 표 4.5-1의 항목에 따라 중요도계수(<img src="../../assets/32e919affe35e54157adacea60fc3d4cd04e08748328d0bb3135325bdd9100de.gif" alt="KCSC image">)를 적용한다. 다만, 중요도계수(<img src="../../assets/32e919affe35e54157adacea60fc3d4cd04e08748328d0bb3135325bdd9100de.gif" alt="KCSC image">)의 최솟값은 0.52로 한다.
 
-<table><caption>표 4.5-1 시공기간에 따른 설계풍속 중요도계수</caption><tbody><tr> <td> 시공기간 (<img src="../../assets/7263c1ff882d7de34bd3ec98a4f1be0ad5fff8741bf9192e3f5195d94140cb29.gif" alt="KCSC image">)1) </td> <td> 계수(<img src="../../assets/eba6c70e7411c3c8cbca92654f0dbad8b025c36ea944e974fe7c2500b9ac82b3.gif" alt="KCSC image">) </td></tr><tr> <td> 1년 이하 </td> <td> 0.52 </td></tr><tr> <td> 1년 초과 </td> <td> <img src="../../assets/4ea84431ce34e07a8188cdd1dbee88a1f631efb633445a20e380df42c1a56477.gif" alt="KCSC image"> <img src="../../assets/ef81ca8ce8de755c2231ffe90332ccad07b5cc61c9bcaa370e83eda4626f7dd8.gif" alt="KCSC image">   여기서, <img src="../../assets/773aedc836abb7e82505c00c7a298b5aefb71e56dd2806a5a34158ffd391a8b4.gif" alt="KCSC image"> : 재현기간에 따른 중요도계수<img src="../../assets/04f4304efb1729c3480ced282b12c5f3bc311c9aa5faf914f3de0eea69fdc81b.gif" alt="KCSC image"> : 재현기간(년)<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 가시설물의 존치기간(년)<img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> : 비초과 확률(60%) </td></tr><tr> <td colspan="2"> 1) 시공기간은 외장재 설치를 포함한 각 독립적인 구조체의 최초의 구축부터 구조적인 완공까지의 시간 간격으로 고려해야 함.  </td></tr></tbody></table>
+<table><caption>표 4.5-1 시공기간에 따른 설계풍속 중요도계수</caption><tbody><tr> <td> 시공기간 (<code>\lambda</code>)1) </td> <td> 계수(<code>I_u</code>) </td></tr><tr> <td> 1년 이하 </td> <td> 0.52 </td></tr><tr> <td> 1년 초과 </td> <td> <code>I_{\omega} = 0.48 + 0.09 \ln(T_{\omega})</code> <code>T_{\omega} = \frac{1}{1 - P^{\frac{1}{N}}}</code>   여기서, <code>I_{\omega}</code> : 재현기간에 따른 중요도계수<code>T_{\omega}</code> : 재현기간(년)<code>N</code> : 가시설물의 존치기간(년)<code>F</code> : 비초과 확률(60%) </td></tr><tr> <td colspan="2"> 1) 시공기간은 외장재 설치를 포함한 각 독립적인 구조체의 최초의 구축부터 구조적인 완공까지의 시간 간격으로 고려해야 함.  </td></tr></tbody></table>
 
 (4) 외장재가 설치되지 않은 구조물에 적용하는 풍하중은 다음의 사항을 검토하여야 한다.
 
@@ -1106,7 +1106,7 @@ $$
 
 ② 연성 접합부의 휨철근의 기계적이음은 KDS 14 20 80 (4.1.6)의 유형 2의 이음을 해야 한다. 또한 이음장치 근처에서 철근의 짧은 부위에 변형률 집중 증가현상이 발생하지 않아야 한다.
 
-③ 접합부의 전단마찰강도 $`V_n`$은 KDS 14 20 22 (4.6)에 따라 계산하며, $`V_n`$은 접합부의 전단력 <img src="../../assets/e2057ec3c51a520fedfec5b72dc665fd3835280c487d3a9ac7ac20ed43eba021.gif" alt="KCSC image">의 2배 이상이어야 한다.
+③ 접합부의 전단마찰강도 $`V_n`$은 KDS 14 20 22 (4.6)에 따라 계산하며, $`V_n`$은 접합부의 전단력 $`V_e`$의 2배 이상이어야 한다.
 
 ④ 보 부재 철근의 기계적이음은 보기둥 접합면으로부터 <img src="../../assets/fdd1c5f96680a64d95cdebd1b51fed8d9e9fec7436a6fe90614c599e004a235a.gif" alt="KCSC image"> 이상 떨어져 위치해야 하며, KDS 14 20 80 (4.1.6)의 요구 성능을 만족해야 한다.
 
@@ -1116,11 +1116,11 @@ $$
 
 ② 분리된 프리캐스트 콘크리트 보의 형상은 KDS 14 20 80 (4.4.1(2)②, ③, ④, ⑤)를 만족하여야 한다.
 
-③ 강도 접합부의 설계강도, <img src="../../assets/24314105bc18fe61e5de0f16f3d305675551247dc84ea37f41606b12c6055f7f.gif" alt="KCSC image">은 접합부의 하중, <img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image"> 이상이어야 한다.
+③ 강도 접합부의 설계강도, <img src="../../assets/24314105bc18fe61e5de0f16f3d305675551247dc84ea37f41606b12c6055f7f.gif" alt="KCSC image">은 접합부의 하중, $`S_e`$ 이상이어야 한다.
 
 ④ 주철근은 접합부에서 연속적으로 배근되어야 하며, 강도 접합부와 소성힌지 바깥쪽에 정착되어야 한다.
 
-⑤ 기둥과 기둥을 연결하는 강도 접합부의 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">은 $`M_E`$의 1.4배 이상이어야 한다. 또한 강도 접합부의 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">은 기둥에서 발생할 수 있는 예상 휨모멘트 $`M_{pr}`$의 0.4배 이상이어야 한다. 기둥과 기둥을 연결하는 강도 접합부의 <img src="../../assets/d685c3a3cbdae98870e54d826f4ba288d02a72b3d2d422b166bb3606ef4ca12b.gif" alt="KCSC image">은 KDS 14 20 80 (4.4.4(1))에서 규정하는 지진하중을 받는 전단력 <img src="../../assets/e2057ec3c51a520fedfec5b72dc665fd3835280c487d3a9ac7ac20ed43eba021.gif" alt="KCSC image"> 이상이어야 한다.
+⑤ 기둥과 기둥을 연결하는 강도 접합부의 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">은 $`M_E`$의 1.4배 이상이어야 한다. 또한 강도 접합부의 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">은 기둥에서 발생할 수 있는 예상 휨모멘트 $`M_{pr}`$의 0.4배 이상이어야 한다. 기둥과 기둥을 연결하는 강도 접합부의 <img src="../../assets/d685c3a3cbdae98870e54d826f4ba288d02a72b3d2d422b166bb3606ef4ca12b.gif" alt="KCSC image">은 KDS 14 20 80 (4.4.4(1))에서 규정하는 지진하중을 받는 전단력 $`V_e`$ 이상이어야 한다.
 
 #### 4.6.8 프리캐스트 콘크리트 중간구조벽체
 

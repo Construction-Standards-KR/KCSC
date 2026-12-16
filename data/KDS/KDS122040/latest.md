@@ -188,7 +188,7 @@ captured_blocks_sha256: "b5c210338d12a6403f8bc0f02f8ae4dc64e85f7e9ec8c5d9623ae10
 
 (1) 설계기준점 평면위치측량에서 GNSS 관측데이터 점검계산은 단위 삼각망의 환폐합차 및 중복 관측된 기선벡터의 교차를 구하며, 다음 표 4.3-1의 허용범위를 초과할 경우 재측량을 하여야 한다.
 
-<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td> 25mm<img src="../../assets/7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif" alt="KCSC image"> </td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
+<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td> 25mm<code>\sqrt{N}</code> </td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
 
 (2) 지형현황 세부측량을 위한 지상기준점의 배치는 작업 대상 지역의 형상, 측량기기, 현지 지형의 시통상태 등을 고려하여 정하여야 한다.
 

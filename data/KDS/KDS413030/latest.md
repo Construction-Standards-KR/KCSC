@@ -908,9 +908,9 @@ $`S`$        ：1.28<img src="../../assets/370b904583bd7271fcf7b375edbeb890666d7
 
 <img src="../../assets/e1fbb1dfff58e8fe83b293e04bd35b4e53986c3415c2ac9b1f06fa866dfffda3.gif" alt="KCSC image">    ：주기 T에서 정의된 5%감쇠 응답스펙트럼가속도
 
-<img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">       ：압축연단 또는 인장연단의 응력이 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">일 때 산정한 유효단면계수
+$`S_e`$       ：압축연단 또는 인장연단의 응력이 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">일 때 산정한 유효단면계수
 
-<img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">       ：압축연단의 응력이 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">일 때 산정한 유효단면계수
+$`S_e`$       ：압축연단의 응력이 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">일 때 산정한 유효단면계수
 
 <img src="../../assets/f79cc812bceed03f378caca2017779dd67ffa1c8700e0d641b76680c17099be6.gif" alt="KCSC image">       ：인장연단의 응력이 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">일 때 산정한 유효단면계수
 
@@ -1292,9 +1292,9 @@ $`t_c`$        ：관통(관입) 깊이와 <img src="../../assets/dfcc48516fa5c3
 
 <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">        ：스티프너 강재의 두께
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">       ：용접의 유효목두께
+$`t_w`$       ：용접의 유효목두께
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">       ：강재 와셔 두께
+$`t_w`$       ：강재 와셔 두께
 
 <img src="../../assets/817134612d32e3ea43d2c2cc8c076e988527344125173ed02ef5b863a9d00210.gif" alt="KCSC image">       ：표 4.8-1에 따라 산정된, 표면과 평평하게 채운 그루브 용접의 유효목두께
 
@@ -1596,7 +1596,7 @@ $`\hat{\phi}`$：4.1, 4.9, 4.11에서 규정한 강도저항계수
 
 ② 4.9를 이용하여 실험데이터를 분석할 때 4.9.2의 예상강도저항계수(<img src="../../assets/85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif" alt="KCSC image">)가 4.3 ~ 4.6에서 사용된 것보다 같거나 클 경우, 4.3 ~ 4.6의 기존 저항계수(<img src="../../assets/85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif" alt="KCSC image">)를 사용한다.
 
-(2) 4.9.2에서 전문성계수(<img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">)는 실험강도에 대한 예측강도의 비이며, 여기서 예측강도는 직접강도법에 의한 예측치이다. <img src="../../assets/def5e159380fc6812d0572340bb9cfb29c7dcf7ab2f15a782235762ef8b25785.gif" alt="KCSC image">은 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 평균값이며, <img src="../../assets/5b75aa1f9b056b4b42f16e6b13e3ba3a49067b5d64b1b544a8c74ca3cab9e06a.gif" alt="KCSC image">는 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 변동계수이다. 만약 <img src="../../assets/5b75aa1f9b056b4b42f16e6b13e3ba3a49067b5d64b1b544a8c74ca3cab9e06a.gif" alt="KCSC image">가 15%이하이면 <img src="../../assets/8186666b3eccb92281039b7e3a574745cf31b7b78359b112138005785bc8e435.gif" alt="KCSC image">는 1.0로 한다. 최소 3회의 실험을 수행하여야 한다.
+(2) 4.9.2에서 전문성계수($`F`$)는 실험강도에 대한 예측강도의 비이며, 여기서 예측강도는 직접강도법에 의한 예측치이다. <img src="../../assets/def5e159380fc6812d0572340bb9cfb29c7dcf7ab2f15a782235762ef8b25785.gif" alt="KCSC image">은 $`F`$의 평균값이며, <img src="../../assets/5b75aa1f9b056b4b42f16e6b13e3ba3a49067b5d64b1b544a8c74ca3cab9e06a.gif" alt="KCSC image">는 $`F`$의 변동계수이다. 만약 <img src="../../assets/5b75aa1f9b056b4b42f16e6b13e3ba3a49067b5d64b1b544a8c74ca3cab9e06a.gif" alt="KCSC image">가 15%이하이면 <img src="../../assets/8186666b3eccb92281039b7e3a574745cf31b7b78359b112138005785bc8e435.gif" alt="KCSC image">는 1.0로 한다. 최소 3회의 실험을 수행하여야 한다.
 
 ##### 1.6.4.4 전단지연계수 - 집중하중을 받는 단경간보
 
@@ -2178,15 +2178,15 @@ $$
 P_{L1} = P_{L2} = K' P \tag{4.1-22}
 $$
 
-여기서, <img src="../../assets/bc0870a4ba8031f516df073bae3362c9c82972a09b3708b0b947ce426d1fd12e.gif" alt="KCSC image"> ,<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 집중하중 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 x방향 및 y방향 성분으로 양의 x와 y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
+여기서, <img src="../../assets/bc0870a4ba8031f516df073bae3362c9c82972a09b3708b0b947ce426d1fd12e.gif" alt="KCSC image"> ,<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 집중하중 $`F`$의 x방향 및 y방향 성분으로 양의 x와 y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
 
 <img src="../../assets/a5101658f8ef3a29c67d210d8c4c3e495d06da2879cc1b5792003ad36c0643d8.gif" alt="KCSC image">               (C형 단면의 경우)
 
 <img src="../../assets/afdec0e0bf8606b128ce760e00703b415375b3e759c81fddcc207a3ca3f49ebf.gif" alt="KCSC image">      (Z형 단면의 경우)
 
-<img src="../../assets/1ec00fd5337733088fd602e8db8538fc0242ee9be358550dd55c27297b201aac.gif" alt="KCSC image">, 전단중심에 대한 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 비틀림 모멘트
+<img src="../../assets/1ec00fd5337733088fd602e8db8538fc0242ee9be358550dd55c27297b201aac.gif" alt="KCSC image">, 전단중심에 대한 $`F`$의 비틀림 모멘트
 
-<img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">   : 횡지지재로부터 양측에서 각각 0.3a이내에 작용하는 집중하중
+$`F`$   : 횡지지재로부터 양측에서 각각 0.3a이내에 작용하는 집중하중
 
 <img src="../../assets/1f7e7c06f7f2743a906c62817fcfdf75081babdf7afc1b6c775e5d7ea31fa99f.gif" alt="KCSC image"> : 횡지지재로부터 양측에서 각각  0.3a 이상 1.0a 이내에 작용하는 집중하중, 이 위치에 있는  각  집중하중 <img src="../../assets/1f7e7c06f7f2743a906c62817fcfdf75081babdf7afc1b6c775e5d7ea31fa99f.gif" alt="KCSC image">에 <img src="../../assets/5cdcbb590439acc32c953bd7c0e9434f074ced0968711659db2d2276c2f5a50a.gif" alt="KCSC image">를 곱한 값을 횡지지력에 추가한다.
 
@@ -2968,13 +2968,13 @@ $$
 
 ① 구멍이 없는 부재
 
-구멍이 없는 부재의 경우, 단면을 구성하는 각 요소의 유효폭으로부터 <img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">를 산정한다. 모든 요소의 유효폭은 최대압축응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서 4.12에 따라 산정한다.
+구멍이 없는 부재의 경우, 단면을 구성하는 각 요소의 유효폭으로부터 $`S_e`$를 산정한다. 모든 요소의 유효폭은 최대압축응력 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">에서 4.12에 따라 산정한다.
 
 외경두께비 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image"> 이하인 닫힌 원통형 부재의 경우 국부좌굴을 확인할 필요가 없다.
 
 ② 구멍이 있는 부재
 
-구멍이 있는 부재의 경우 구멍에 인접한 요소는 비구속판 요소로 취급해야 한다. <img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">는 4.12에 따른 유효폭을 고려하여 산정한다.
+구멍이 있는 부재의 경우 구멍에 인접한 요소는 비구속판 요소로 취급해야 한다. $`S_e`$는 4.12에 따른 유효폭을 고려하여 산정한다.
 
 ③ 비탄성 여유강도를 고려한 부재
 
@@ -4754,9 +4754,9 @@ $`L`$ : 모살용접 길이
 
 <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접봉의 인장강도
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 유효 목두께
+$`t_w`$ : 유효 목두께
 
-: <img src="../../assets/687aaa82d60d67d14fc7e4d6a9c81cb7cc785d9c520132b1360b9dd1c027b38d.gif" alt="KCSC image"> 또는 <img src="../../assets/d2651b360651a6a67ec008f1b1964d60f8bb2ed3ea440c3debc8244d8613f6a8.gif" alt="KCSC image"> 중 작은 값. 단 사용하는 용접절차를 통해 지속적으로 더 큰 값의 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">가 측정되는 경우에는 더 큰 유효 목두께를 사용할 수 있다.
+: <img src="../../assets/687aaa82d60d67d14fc7e4d6a9c81cb7cc785d9c520132b1360b9dd1c027b38d.gif" alt="KCSC image"> 또는 <img src="../../assets/d2651b360651a6a67ec008f1b1964d60f8bb2ed3ea440c3debc8244d8613f6a8.gif" alt="KCSC image"> 중 작은 값. 단 사용하는 용접절차를 통해 지속적으로 더 큰 값의 $`t_w`$가 측정되는 경우에는 더 큰 유효 목두께를 사용할 수 있다.
 
 여기서, <img src="../../assets/4580350ed81d0f83523b5d1008cffcacbe084f08407c10b266f6b4b6d2738bf0.gif" alt="KCSC image">, <img src="../../assets/6f1d5212da1f2df602432c4599c6dfef568b587c02cd5efbf8b531a82af1bb82.gif" alt="KCSC image"> : 용접 다리길이 (그림 4.8-12과 그림 4.8-13 참조), 겹침접합에서는  <img src="../../assets/0744bc7819a794ee0675a85139a00b255e0b49da7f9bda6551ac48da60884830.gif" alt="KCSC image"> 이어야한다.
 
@@ -4772,7 +4772,7 @@ $`L`$ : 모살용접 길이
 
 (1) 이 기준에서 다루는 플레어그루브용접은 모든 용접자세에 대하여, 박판과 박판 사이의 플레어V형그루브용접, 박판과 박판 사이의 플레어베벨그루브용접, 또는 박판과 더 두꺼운 강재 사이의 플레어베벨그루브용접에 적용한다.
 
-(2) 플레어그루브용접의 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 이 절의 규정에 따라 산정한다. 제작자가 품질검사에 의하여 식 (4.8-32) 또는 식 (4.8-34)에 따라 계산된 유효목두께 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">보다 더 큰 유효 목두께를 지속적으로 산출할 수 있다는 것을 증명한다면, 더 큰 유효목두께를 사용할 수 있다.
+(2) 플레어그루브용접의 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 이 절의 규정에 따라 산정한다. 제작자가 품질검사에 의하여 식 (4.8-32) 또는 식 (4.8-34)에 따라 계산된 유효목두께 $`t_w`$보다 더 큰 유효 목두께를 지속적으로 산출할 수 있다는 것을 증명한다면, 더 큰 유효목두께를 사용할 수 있다.
 
 (3) 품질검사는 용접 길이 중간과 용접부 양단에서 용접 축에 수직으로 단면을 절단하여 수행하여야 한다. 그러한 단면절단은 제작에 사용된 범위를 대표하는 재료의 크기에 대한 다수의 조합으로 구성하여야 한다.
 
@@ -4832,7 +4832,7 @@ $`L`$ : 용접 길이
 
 $`h`$ : 끝단스티프너 높이
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 식 (4.8-32) 또는 (4.8-34)에 의해 산정된 플레어 그루브 용접의 유효 목두께
+$`t_w`$ : 식 (4.8-32) 또는 (4.8-34)에 의해 산정된 플레어 그루브 용접의 유효 목두께
 
 가. 플레어 베벨 그루브용접인 경우
 
@@ -4860,7 +4860,7 @@ $`\eta`$ : \[1 - cos(등가의 각도)\] (표 4.8-1에 의해 결정)
 
 나. 플레어V형그루브용접인 경우
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> = <img src="../../assets/04c541bf0142cbf5725f324a72da4ca8c5964b0502d6391aa417ec50768a2911.gif" alt="KCSC image">과 <img src="../../assets/4258532912f4ee47b267b23a59b597029745719da1d4cbf8636be7f00a588b77.gif" alt="KCSC image">중 작은 값             (4.8-34)
+$`t_w`$ = <img src="../../assets/04c541bf0142cbf5725f324a72da4ca8c5964b0502d6391aa417ec50768a2911.gif" alt="KCSC image">과 <img src="../../assets/4258532912f4ee47b267b23a59b597029745719da1d4cbf8636be7f00a588b77.gif" alt="KCSC image">중 작은 값             (4.8-34)
 
 여기서, <img src="../../assets/24ee0b95ac7e6a24c1ea0497bcdadf1cc6bdfab0e642fdcbafaf156eb40d2a11.gif" alt="KCSC image">, <img src="../../assets/50e9c22f81cd487c5f0c50c85d34fbad336d3d890d027e4f6981249626d5c954.gif" alt="KCSC image"> : 표면에 평평한 면과 용접면의 차이 (그림 4.8-18 참조)
 
@@ -5108,13 +5108,13 @@ $$
 d'_w = d_h + 2 t_w + t_1 \le d_w \tag{4.8-46}
 $$
 
-여기서, <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 강재 와셔 두께
+여기서, $`t_w`$ : 강재 와셔 두께
 
 ② 나사머리 하부에 별도의 와셔가 없는 둥근머리, 육각머리, 또는 육각와셔머리 나사의 경우,
 
 <img src="../../assets/8afc9947de85602b819daf5266105906ec980cc8afdb9871211e77cf2f1b1eba.gif" alt="KCSC image">
 
-③ 나사머리 하부에 견고하지 않은 분리형 또는 일체형 돔형와셔가 있는 경우(그림 4.8-19(4)), 식 (4.8-46)에서 산정한 <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image">를 사용할 수 있다. 이때, <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">는 돔형 와셔의 두께이며, <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image">는 19mm를 초과할 수 없다.
+③ 나사머리 하부에 견고하지 않은 분리형 또는 일체형 돔형와셔가 있는 경우(그림 4.8-19(4)), 식 (4.8-46)에서 산정한 <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image">를 사용할 수 있다. 이때, $`t_w`$는 돔형 와셔의 두께이며, <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image">는 19mm를 초과할 수 없다.
 
 <table><tbody><tr> <td> <img src="../../assets/9defa199bbf8c68d3d76001f5c24892db08899fa1c603f10086d09ab6ccf1644.png" alt="KCSC image"> </td> <td> <img src="../../assets/66a7356a597b1eaaa9a4c14796ed3a4a5bef8db87a7caf5f71af761dd3f17248.png" alt="KCSC image"> </td></tr><tr> <td> (1) 육각머리 나사 하부 평와셔가 있는 경우 </td> <td> (2) 십자-원형나사 와셔 머리 </td></tr><tr> <td> <img src="../../assets/4368b89e94bcba643c8bc00015413c5727a5b8aab058006823bef5a4e569cf1f.png" alt="KCSC image"> </td> <td> <img src="../../assets/5ce0eb670afcc0a0e5b1f90af930f68d36c86335601302de3897ae6651cfefc1.png" alt="KCSC image"> </td></tr><tr> <td> (3) 육각와셔머리 하부 평와셔가 있는 경우 (육각와셔머리는 견고한 일체형 와셔) </td> <td> (4) 나사머리 하부 돔형(비-충실)와셔의 경우 </td></tr><tr> <td colspan="2">   그림 4.8-19 와셔가 있는 접합판의 빠짐 </td></tr></tbody></table>
 
@@ -5282,7 +5282,7 @@ $`P_{n,i}`$ : 타정공구직결파스너 하나당 공칭인장강도
 
 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> : 타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 두께
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 강재 와셔의 두께
+$`t_w`$ : 강재 와셔의 두께
 
 (3) 4.8.5에서 사용되는 다양한 형태의 파스너 치수는 그림 4.8-20과 같다.
 
@@ -5298,7 +5298,7 @@ $`P_{n,i}`$ : 타정공구직결파스너 하나당 공칭인장강도
 
 (1) 타정공구직결파스너 하나당 설계인장강도는 4.8.5.2(2)①~③에 따라 산정한 설계강도 중에서 최솟값으로 결정한다.
 
-(2) 와셔의 두께 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> 는 4.8.4의 제한사항을 적용해야 한다. 단, 지름이 변하는 머리를 가진 파스너에서는 와셔의 두께 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">가 1.0mm 이상이어야 한다. 미리 장착한 찌그러지는 탑헷와셔의 두께는 0.5mm을 초과해서는 안 된다.
+(2) 와셔의 두께 $`t_w`$ 는 4.8.4의 제한사항을 적용해야 한다. 단, 지름이 변하는 머리를 가진 파스너에서는 와셔의 두께 $`t_w`$가 1.0mm 이상이어야 한다. 미리 장착한 찌그러지는 탑헷와셔의 두께는 0.5mm을 초과해서는 안 된다.
 
 ①  타정공구로 직결한 파스너의 인장강도
 
@@ -5646,7 +5646,7 @@ $$
 
 <img src="../../assets/2df2c10745515f97341a84ecd42e7d664945ab6c24c9d2348877fce788de0c39.gif" alt="KCSC image"> : 통계학적 분석에 의해 결정되거나, 혹은 적용가능할 경우 관련 요소 형태에 대해 표 4.9-1에 의해 제한된 제작계수 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">의 평균값
 
-<img src="../../assets/def5e159380fc6812d0572340bb9cfb29c7dcf7ab2f15a782235762ef8b25785.gif" alt="KCSC image"> : 실험 평가된 요소에 대한 직업계수 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 평균값
+<img src="../../assets/def5e159380fc6812d0572340bb9cfb29c7dcf7ab2f15a782235762ef8b25785.gif" alt="KCSC image"> : 실험 평가된 요소에 대한 직업계수 $`F`$의 평균값
 
 = 1.0 (설계강도가 4.9.2.1(1)①에 따라 결정될 경우)  또는,
 
@@ -6404,7 +6404,7 @@ $$
 
 응력<img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">이 그림 4.12-7(b), 4.12-8(a)와 4.12-9(a)처럼 비지지 단부에서 일어날 때, 설계응력<img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 유효단면의 최연단에서 발생하는 응력이며. <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">은 유효단면을 기준으로 전체단면의 단부에서 계산된 응력이다. 그림 4.12-9(a)처럼 일부 유효요소만이 등변응력을 받는 비구속판요소라면, 응력<img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">과 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">는 전체단면을 기준으로 산정할 수 있으며, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">과 같으며 반복 계산할 필요가 없다.
 
-4.4.3.1의 유효단면계수<img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image">를 계산할 때에, 그림 4.12-7(b), 4.12-8(a)와 그림 4.12-9(a)의 압축연단부는 비지지 단부에 가까운 유효단면의 단부로 취하고, 그림 4.12-8(b)와 그림 4.12-9(b)의 인장연단부는 비지지 단부에 가까운 유효단면의 단부로 취한다.
+4.4.3.1의 유효단면계수$`S_e`$를 계산할 때에, 그림 4.12-7(b), 4.12-8(a)와 그림 4.12-9(a)의 압축연단부는 비지지 단부에 가까운 유효단면의 단부로 취하고, 그림 4.12-8(b)와 그림 4.12-9(b)의 인장연단부는 비지지 단부에 가까운 유효단면의 단부로 취한다.
 
 (3) 사용성 판정
 

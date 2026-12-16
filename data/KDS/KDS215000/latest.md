@@ -166,7 +166,7 @@ $$
 P = C_{\omega} \cdot C_c \left[ 7.2 + \frac{1160 + 240 R}{T + 18} \right] \tag{1.6-4}
 $$
 
-<table><caption>표 1.6-1 단위중량 계수(<img src="../../assets/78301dcaef40cf3b7abfe80547be4b66ed1d6ddeb5be7d89f9fc4a86d5245ee9.gif" alt="KCSC image">)</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td> <img src="../../assets/ada20e6d1242a080da6e4bced901ea387f1994df71c9ebdeca86e8eb2a9f5786.gif" alt="KCSC image"> </td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td> <code>C_w</code>＝0.5[1＋(<img src="../../assets/5fbf1a48fecece9f841a80253516e2dcbb3bd66fcbabf54453dae52874734ffe.gif" alt="KCSC image">/23kN/m3)] 다만, 0.8 이상이어야 한다.  </td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td> <code>C_w</code> = 1.0 </td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td> <code>C_w</code>＝<img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image">/23kN/m3 </td></tr></tbody></table>
+<table><caption>표 1.6-1 단위중량 계수(<code>C_{\omega}</code>)</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td> <code>C_u</code> </td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td> <code>C_w</code>＝0.5[1＋(<code>W</code>/23kN/m3)] 다만, 0.8 이상이어야 한다.  </td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td> <code>C_w</code> = 1.0 </td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td> <code>C_w</code>＝<img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image">/23kN/m3 </td></tr></tbody></table>
 
 <table><caption>표 1.6-2 첨가물 계수(<img src="../../assets/9abcca43fc6e3934ed7c4bc38091f59c1efdf89708064cb4eaeac92a72ca0457.gif" alt="KCSC image">)</caption><tbody><tr> <td> 시멘트 타입 및 첨가물 </td> <td> <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image"> </td></tr><tr> <td> 지연제를 사용하지 않은 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.0 </td></tr><tr> <td> 지연제를 사용한 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제 없이 40％ 이하의 플라이 애쉬 또는  70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제를 사용한 40％ 이하의 플라이 애쉬  또는 70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td> 70％ 이상의 슬래그 또는 40％ 이상의 플라이 애쉬가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td colspan="2"> 주) 여기서, 지연제란 콘크리트의 경화를 지연시키는 모든 첨가물로서, 감수제, 중간단계의 감수제, 고성능 감수제(유동화제)를 포함한다. </td></tr></tbody></table>
 
@@ -206,13 +206,13 @@ $$
 T_{w} = \frac{1}{1 - (P)^{\frac{1}{N}}} \tag{1.6-8}
 $$
 
-여기서, <img src="../../assets/773aedc836abb7e82505c00c7a298b5aefb71e56dd2806a5a34158ffd391a8b4.gif" alt="KCSC image"> : 재현기간에 따른 중요도계수
+여기서, $`I_{\omega}`$ : 재현기간에 따른 중요도계수
 
-<img src="../../assets/04f4304efb1729c3480ced282b12c5f3bc311c9aa5faf914f3de0eea69fdc81b.gif" alt="KCSC image"> : 재현기간(년)
+$`T_{\omega}`$ : 재현기간(년)
 
-<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 가시설물의 존치기간(년)
+$`N`$ : 가시설물의 존치기간(년)
 
-<img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> : 비초과 확률(60%)
+$`F`$ : 비초과 확률(60%)
 
 #### 1.6.5 수평하중
 
@@ -716,7 +716,7 @@ $$
 P = 0.1 W v \tag{3.2-1}
 $$
 
-여기서 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> : 충돌력(kN)
+여기서 $`F`$ : 충돌력(kN)
 
 <img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image"> : 유송물의 중량(kN)
 

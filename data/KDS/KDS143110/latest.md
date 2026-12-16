@@ -1428,7 +1428,7 @@ $$
 
 <img src="../../assets/47a7e5e5a7a06ca2d36e2a38d1265d56e5233c36099eb5834a289aee13636513.gif" alt="KCSC image"><img src="../../assets/c0c19f3dbdb67a4b1fd2b87db7dd0fb043b009751c3c8094372651f4033df5ab.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/a0b613a2f0cc41788f44c46fcec7c38680ff794a516c6d8d8bece7b5b46c5b99.gif" alt="KCSC image">는 단면중심에서 $`\hat{z}`$축의 전단중심까지의 거리이고 <img src="../../assets/773aedc836abb7e82505c00c7a298b5aefb71e56dd2806a5a34158ffd391a8b4.gif" alt="KCSC image">는 주축에 대한 단면2차모멘트이다. 압축을 받는 다리길이가 짧은 경우 (+)의 값을, 압축을 받는 다리길이가 긴 경우 (<img src="../../assets/15c84519ca39039db2ece394778ff5c53bb5e3889a6f3d45acc6d576b6a11247.gif" alt="KCSC image">)의 값을 갖는다.
+여기서,  <img src="../../assets/a0b613a2f0cc41788f44c46fcec7c38680ff794a516c6d8d8bece7b5b46c5b99.gif" alt="KCSC image">는 단면중심에서 $`\hat{z}`$축의 전단중심까지의 거리이고 $`I_{\omega}`$는 주축에 대한 단면2차모멘트이다. 압축을 받는 다리길이가 짧은 경우 (+)의 값을, 압축을 받는 다리길이가 긴 경우 (<img src="../../assets/15c84519ca39039db2ece394778ff5c53bb5e3889a6f3d45acc6d576b6a11247.gif" alt="KCSC image">)의 값을 갖는다.
 
 (3) ㄱ형강 다리의 국부좌굴강도
 
@@ -3082,7 +3082,7 @@ $$
 
 여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 스터드의 직경 (mm)
 
-<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : KDS 14 31 20(4.1.2.5)에 규정된 하중반복회수
+$`N`$ : KDS 14 31 20(4.1.2.5)에 규정된 하중반복회수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 플랜지에 직각방향으로 측정된 ㄷ형강 전단연결재의 길이 (mm)
 
@@ -3126,7 +3126,7 @@ $$
 n = \frac{P}{Q_r} \tag{4.3-205}
 $$
 
-여기서, <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> : 4.3.3.1.10.4(2)에 규정된 총 공칭전단력 (N)
+여기서, $`F`$ : 4.3.3.1.10.4(2)에 규정된 총 공칭전단력 (N)
 
 <img src="../../assets/4627c0134b39a5553bb6fee84a648531982d352bcd2b738362e5b0d9ffb3f435.gif" alt="KCSC image"> : 식 (4.3-204)로부터 구하는 전단연결재의 1개에 대한 설계전단강도 (N)
 
@@ -6236,7 +6236,7 @@ $$
 
 $`k`$ : 집중하중 또는 지압 반력에 저항하는 플랜지의 외측 면으로부터 웨브의 필릿용접 끝단까지의 거리 (mm)
 
-<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 베어링의 길이 (mm). 단부 베어링에서는 $`k`$ 이상이어야 한다.
+$`N`$ : 베어링의 길이 (mm). 단부 베어링에서는 $`k`$ 이상이어야 한다.
 
 <img src="../../assets/da4a06b5674d3b91fb771c2645e664b7b526e4b5fef028503c26684017227acb.gif" alt="KCSC image"> : 계수집중하중 또는 베어링 반력 (N)
 

@@ -1476,7 +1476,7 @@ $`S`$    :       탄성단면계수(mm3); 유효경간길이(mm); 병렬구조�
 
 <img src="../../assets/ff18cdfc7434f017d4b41e741713ab08cda3f1435764f994dc07fdf904a4184a.gif" alt="KCSC image">         : 인장과 압축플랜지에 대한 단면계수(mm3); 인장플랜지의 강축에 대한 탄성단면계수 (mm3)
 
-<img src="../../assets/6349e72010a835a33b0d684fa669be2a5f3a2ec65f746b4b9dc99c892d84e3ea.gif" alt="KCSC image">    :       ㄷ형강의 경우 최소단면계수(mm3)
+$`S_u`$    :       ㄷ형강의 경우 최소단면계수(mm3)
 
 $`T`$    :       설계하중으로 인한 내적토크(N·mm)
 
@@ -1772,7 +1772,7 @@ $`t_p`$    :       플랜지의 두께; ㄷ형강 전단연결재 플랜지의 �
 
 <img src="../../assets/1957943a72fbfc3b7cb0d423d2654c9842337bfb71a89d0ca9691efaf5dc8045.gif" alt="KCSC image">    :       강재의 인장플랜지의 두께(mm)
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">   :       웨브 또는 강관의 두께; ㄷ형강 전단연결재의 웨브두께(mm)
+$`t_w`$   :       웨브 또는 강관의 두께; ㄷ형강 전단연결재의 웨브두께(mm)
 
 <img src="../../assets/7a5ce9d5fce9a7d923db8d89578bf5f1f0e50cc546c76c69b8c92bdd59f7a189.gif" alt="KCSC image">   :       활하중에 의한 전단력; 순수단면 웨브에 작용하는 전단력(N)
 

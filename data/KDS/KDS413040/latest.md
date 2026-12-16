@@ -396,7 +396,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`S`$ : 적설하중, N
 
-● <img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image"> : 유효단면의 탄성단면계수, mm3
+● $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 ● $`T_n`$ : 공칭인장강도, N
 
@@ -500,7 +500,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image"> : 다중지지판 요소의 등가두께, mm
 
-● <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 용접 유효목두께, mm
+● $`t_w`$ : 용접 유효목두께, mm
 
 ● <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 곡률을 제외한 요소의 폭, mm
 
@@ -1756,7 +1756,7 @@ $`L`$ : 필릿용접의 길이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피용접재(모재)의 두께, mm
 
-<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 유효목두께\[= <img src="../../assets/e544bb571c4e106cfd11d955f9a4081fb225cda7af5e4357a6e2c8307cc06111.gif" alt="KCSC image"> 또는 <img src="../../assets/4a5f70ef4cad4dc1d4d68e4f3b1a4606ee2454dd3ea9ff61003304b7bc56b7a3.gif" alt="KCSC image"> 중 작은 값\], mm
+$`t_w`$ : 유효목두께\[= <img src="../../assets/e544bb571c4e106cfd11d955f9a4081fb225cda7af5e4357a6e2c8307cc06111.gif" alt="KCSC image"> 또는 <img src="../../assets/4a5f70ef4cad4dc1d4d68e4f3b1a4606ee2454dd3ea9ff61003304b7bc56b7a3.gif" alt="KCSC image"> 중 작은 값\], mm
 
 <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접봉의 인장강도(표 4.2-3 참조), MPa
 
@@ -1974,7 +1974,7 @@ $$
 
 여기서, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 재료의 항복강도, MPa
 
-<img src="../../assets/2b1ec367ab99573b90b3af52e4c99583034171cd3dbf4e75e7d00e87c164cc55.gif" alt="KCSC image"> : 유효단면의 탄성단면계수, mm3
+$`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 ② 비탄성 보유강도를 기초로 하는 법. 다음 조건을 만족할 때 휨재의 비탄성 보유강도를 적용한다.
 

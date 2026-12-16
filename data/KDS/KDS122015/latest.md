@@ -282,11 +282,11 @@ captured_blocks_sha256: "6217d551df37d23652413514c9d7113178d74b18a3757d1c643807f
 
 (1) 설계기준점 평면위치측량에서 GNSS 관측 데이터 점검계산은 단위 삼각망의 환폐합차 및 중복관측 된 기선벡터의 교차를 구하며, 다음 표 4.3-1의 허용범위를 초과할 경우 재측량하여야 한다.
 
-<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td> 25mm<img src="../../assets/7f20cdffca5fdc0549019673ec64c2fd601c6546b48d8543d158bae11495059c.gif" alt="KCSC image"> </td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
+<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td> 25mm<code>\sqrt{N}</code> </td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
 
 (2) 설계수준점 표고측량에서 수준측량계산부로부터 노선왕복차, 환폐합차 또는 기지점에서 다른 기지점까지 폐합차를 구하고 다음 표 4.3-2의 허용범위를 초과할 경우 재측량하여야 한다.
 
-<table><caption>표 4.3-2 설계수준점 표고측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 5mm<img src="../../assets/c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif" alt="KCSC image"> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<img src="../../assets/c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif" alt="KCSC image"> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 5mm<img src="../../assets/c65e8a570782d3cf74f703252ae3dc9f10e80901256849c1de0336e54bed7e23.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.3-2 설계수준점 표고측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 5mm<code>\sqrt{S}</code> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<code>\sqrt{S}</code> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 5mm<code>\sqrt{S}</code> </td></tr></tbody></table>
 
 (3) 설계수준점측량의 경우 높이 정확도 0.03m는 3급수준점측량, 높이 정확도 0.05m는 4급 수준점측량에 적용한다. 단, 기선거리가 4 km 이상인 경우에 한한다.
 

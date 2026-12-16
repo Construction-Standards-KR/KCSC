@@ -132,7 +132,7 @@ $$
 = \left(\frac{N_{TH}}{N}\right)^{\frac{1}{5}} (\Delta F)_{TH} , \quad N_{TH} \le N \le N_{CL} \tag{4.1-4}
 $$
 
-여기서, <img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 대상 구조상세가 설계수명 동안 받을 것으로 예상되는 활하중에 의한 응력범위 반        복횟수
+여기서, $`N`$ : 대상 구조상세가 설계수명 동안 받을 것으로 예상되는 활하중에 의한 응력범위 반        복횟수
 
 <img src="../../assets/e3e2f499f41e2d20580c88a3939a2a968a1623afc57cf44a991688f05f1493cf.gif" alt="KCSC image">  :  표 4.1-2에 주어진 일정진폭 피로한계값 (MPa)
 

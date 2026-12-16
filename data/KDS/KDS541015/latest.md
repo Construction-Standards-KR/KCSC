@@ -604,7 +604,7 @@ $$
 P = \rho' \cdot g' \cdot Q \cdot H \cdot \eta \doteq 9.806 Q \cdot H \cdot \eta \tag{2.6-2}
 $$
 
-식에서, <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">: 출력(kW)
+식에서, $`F`$: 출력(kW)
 
 <img src="../../assets/aabae195dd286d3500f816f260d37b0b5acdf20dc7828cdf4eb262d7b2b10d9e.gif" alt="KCSC image">: 물의 밀도(kg/m3)
 
@@ -758,7 +758,7 @@ $$
 
 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">: 평균 가구원수(인)
 
-<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image">: 급수인구(인)
+$`N`$: 급수인구(인)
 
 <img src="../../assets/638ef869944728237fff94fb92b5707c12ff2808cf06afd65f0d9d337e60aee0.gif" alt="KCSC image">: 1인당 월평균 생활용수 수요량(m3/월/인)
 

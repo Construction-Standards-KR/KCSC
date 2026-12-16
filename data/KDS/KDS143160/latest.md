@@ -974,7 +974,7 @@ $$
 
 (1) 링크와 가새가 접합하는 부분에는 웨브 전체높이의 웨브 보강재를 링크웨브의 양면에 설치해야 한다.
 
-(2) 양측 링크보강재를 합친 폭은 <img src="../../assets/03fa2bf8c5430c360cf1177b4609afdc67bc3a3d07decf6e188bca6ba4f289d0.gif" alt="KCSC image"> 이상 그리고 두께는 <img src="../../assets/82b562af5a44ddea58a52e649d0c595d492afe6a8fdf81d7aacd243ecdcdd9bc.gif" alt="KCSC image"> 또는 10 mm 이상이어야 한다(여기서, <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">는 링크플랜지의 폭 그리고 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">는 링크웨브의 두께이다).
+(2) 양측 링크보강재를 합친 폭은 <img src="../../assets/03fa2bf8c5430c360cf1177b4609afdc67bc3a3d07decf6e188bca6ba4f289d0.gif" alt="KCSC image"> 이상 그리고 두께는 <img src="../../assets/82b562af5a44ddea58a52e649d0c595d492afe6a8fdf81d7aacd243ecdcdd9bc.gif" alt="KCSC image"> 또는 10 mm 이상이어야 한다(여기서, <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">는 링크플랜지의 폭 그리고 $`t_w`$는 링크웨브의 두께이다).
 
 (3) 링크에는 다음과 같은 제한을 갖는 중간웨브보강재를 설치해야 한다.
 
@@ -992,7 +992,7 @@ $$
 
 ④  링크길이 <img src="../../assets/120c8234652ceab9f716a37e7b69f8b098be689074982691ccfaea66b0fc8776.gif" alt="KCSC image">인 경우에는 중간웨브보강재를 설치하지 않아도 된다.
 
-⑤  중간웨브보강재는 웨브 전체높이와 같아야 한다. 높이가 635 mm 미만인 링크에는 중간웨브보강재를 링크웨브의 한 면에만 설치할 수 있다. 한 면에만 설치한 중간웨브보강재의 두께는 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> 또는 10 mm 이상이어야 하고 폭은 <img src="../../assets/23929775650c16252122ee97cd1a93cf3bd06a252e64a3b51df1f52384fec7db.gif" alt="KCSC image"> 이상이어야 한다. 높이가 635 mm 이상인 링크에는 유사한 중간웨브보강재를 링크웨브의 양면에 설치해야 한다.
+⑤  중간웨브보강재는 웨브 전체높이와 같아야 한다. 높이가 635 mm 미만인 링크에는 중간웨브보강재를 링크웨브의 한 면에만 설치할 수 있다. 한 면에만 설치한 중간웨브보강재의 두께는 $`t_w`$ 또는 10 mm 이상이어야 하고 폭은 <img src="../../assets/23929775650c16252122ee97cd1a93cf3bd06a252e64a3b51df1f52384fec7db.gif" alt="KCSC image"> 이상이어야 한다. 높이가 635 mm 이상인 링크에는 유사한 중간웨브보강재를 링크웨브의 양면에 설치해야 한다.
 
 (4) 링크보강재와 링크웨브를 접합하는 용접부의 소요강도는 <img src="../../assets/19aa8f93982502c2ffdc830f75c49f528f864388edc7724434f75fa93462c154.gif" alt="KCSC image">로 산정한다(<img src="../../assets/bc1ba5954affa07dcebb58696901cc1b4f03fc50de60400fc36534106c7aee03.gif" alt="KCSC image">는 보강재의 단면적). 링크보강재와 링크플랜지를 접합하는 용접부의 소요강도는 <img src="../../assets/81cf87a31003dd29ac1ecd0ac07c1cc8df42e7b6438af854d085cf0d4f58d117.gif" alt="KCSC image">로 산정한다.
 

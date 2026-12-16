@@ -554,7 +554,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`t_p`$         :       플랜지 두께(mm)
 
-● <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">         :       웨브 또는 강관의 두께 (mm)
+● $`t_w`$         :       웨브 또는 강관의 두께 (mm)
 
 ● <img src="../../assets/c80f4462ea6dcc383fd79f5490ecca475f2b7172fb5202caf54198c9d90079d3.gif" alt="KCSC image">         :       기둥 복부판 두께 (mm)
 

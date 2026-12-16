@@ -186,7 +186,7 @@ $$
 
 여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
 
-<img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> ：설계용축하중(N)
+$`F`$ ：설계용축하중(N)
 
 <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
 
