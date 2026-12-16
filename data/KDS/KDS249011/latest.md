@@ -200,7 +200,7 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ● $`\mathcal{A}_1`$  = 탄성받침 유효 단면적(4.2.3.7)
 
-● <img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">  = 원형 받침의 전체 직경(4.2.3.4)
+● $`D`$  = 원형 받침의 전체 직경(4.2.3.4)
 
 = 포트 내부 직경(4.2.4.3)(4.2.4.9)
 
@@ -1222,7 +1222,7 @@ $$
 V_{Rd} = \frac{f_y \times D \times w}{1.95} \tag{4.2-28}
 $$
 
-여기서,        <img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">      = 포트의 내부 직경(mm)
+여기서,        $`D`$      = 포트의 내부 직경(mm)
 
 $`f_{\bar{u}}`$     = 재료의 항복 강도(MPa)
 
@@ -1238,7 +1238,7 @@ $`f_{\bar{u}}`$     = 재료의 항복 강도(MPa)
 
 <img src="../../assets/c893b6a4b0954cb5100bf0c4c8d332168a5f281d7669c2c4c356e63dd7b843d4.gif" alt="E  _{d}">     = 포트의 탄성계수(MPa)
 
-<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">      = 그림 4.2.5 참고(mm)
+$`D`$      = 그림 4.2.5 참고(mm)
 
 <img src="../../assets/47a03b3474b8173449c4a3fa8cddc3214b1c2edc281235aab09f1639878744d8.gif" alt="묶음 개체입니다.">
 
