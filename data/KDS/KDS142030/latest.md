@@ -332,41 +332,41 @@ $$
 
 ·$`i_s`$ : 평균 균열간격, mm
 
-·<img src="../../assets/ef4f92c5d8f119c875af7003e10c3d15f60dfbab9d894eac74cba0ba3b8e54a2.gif" alt="m_1"> : 철근의 지름이 <img src="../../assets/0882bb7ade8b6b9cfe5e59a1cfaacd8d2d3a674cca51937d6fe9f45a2a6437b5.gif" alt="d  _{b1}">인 철근의 개수
+·$`m_1`$ : 철근의 지름이 $`d_{b1}`$인 철근의 개수
 
-·<img src="../../assets/53a081647b61b23d2d505a5a9ddb810d0adcb145aea7fea8b87d206551b6de62.gif" alt="m_2"> : 철근의 지름이 <img src="../../assets/64e45e5bcaf756928edc769aacd670c376f94e3a86d75c8c38dcdc9245bd54be.gif" alt="d  _{b2}">인 철근의 개수
+·$`m_2`$ : 철근의 지름이 $`d_{b2}`$인 철근의 개수
 
-·<img src="../../assets/08e9896e4048e9914544d9aa8b4b5aa5dd26549b6df2092d35d96908f466a06f.gif" alt="N"> : 철근에 작용하는 인장력
+·$`N`$ : 철근에 작용하는 인장력
 
-·$`n`$ : 콘크리트의 탄성계수에 대한 철근의 탄성계수비, <img src="../../assets/c06dabc12070a0a1042f5d25fd9253f3bdfd56ec55a9ed97d45a736df1e3d59b.gif" alt="E_s / E_c">
+·$`n`$ : 콘크리트의 탄성계수에 대한 철근의 탄성계수비, $`E_s/E_c`$
 
 ·$`t`$ : 시간
 
-·<img src="../../assets/e19ae2d0ee7ab1a6aff366efac6dd7e7da690cc1e35191c9259014c22dad2d61.gif" alt="w_a"> : 내구성, 사용성(누수)에 관련하여 허용되는 균열폭, mm
+·$`w_a`$ : 내구성, 사용성(누수)에 관련하여 허용되는 균열폭, mm
 
 ·$`w_d`$ : 설계 균열폭, mm
 
-·<img src="../../assets/360da146deea6cd6a83dae758be2e0ec3e7d9bb2366027e8dab44fc137d9475b.gif" alt="w_m"> : 평균 균열폭, mm
+·$`w_m`$ : 평균 균열폭, mm
 
 ·$`\bar{x}`$ : 균열단면에서 콘크리트 압축연단부터 중립축까지 거리, mm
 
 ·$`\varepsilon_c`$ : 콘크리트의 변형률
 
-·<img src="../../assets/1dd1215f56dbd0e84378498c81c12046663f457825a1a103b3f7dd3afecc4e39.gif" alt="varepsilon_cm"> : 균열간격 내의 평균 콘크리트변형률
+·$`\varepsilon_{cm}`$ : 균열간격 내의 평균 콘크리트변형률
 
-·<img src="../../assets/c3356bfc32de0af2a13ee618a4c3fc8e9ae9077a1034db11f3c69ce04fa6dc70.gif" alt="varepsilon_s"> : 철근의 변형률
+·$`\varepsilon_s`$ : 철근의 변형률
 
-·<img src="../../assets/ea6178a259a47e3baaae8dcf332a76256f622dd417df8d31a9add23ea277536f.gif" alt="varepsilon_sm"> : 균열간격 내의 평균 철근변형률
+·$`\varepsilon_{sm}`$ : 균열간격 내의 평균 철근변형률
 
-·<img src="../../assets/d04c5d0b5bd4c830780509c3cbf2eeee6260d21cc3a2f1e171ccf89f73b111f2.gif" alt="varepsilon _{1}"> : 편심을 가진 직접인장력을 받는 부재의 단면 표면 인장변형률 중 큰 값
+·$`\varepsilon_1`$ : 편심을 가진 직접인장력을 받는 부재의 단면 표면 인장변형률 중 큰 값
 
-·<img src="../../assets/451d994c39e3ca2e24ca6cc689737232b617a8bfdddb2612eed4f72e61311108.gif" alt="varepsilon _{2}"> : 편심을 가진 직접인장력을 받는 부재의 단면 표면 인장변형률 중 작은 값
+·$`\mathcal{E}_2`$ : 편심을 가진 직접인장력을 받는 부재의 단면 표면 인장변형률 중 작은 값
 
-·<img src="../../assets/28b8ab2e1ab703a85150a73991e776d21ff3b336bb96408c2fcbb8b5e1afa180.gif" alt="kappa _{st}"> : 균열폭 변동성을 고려한 균열폭 평가계수
+·$`\kappa_{st}`$ : 균열폭 변동성을 고려한 균열폭 평가계수
 
 ·$`\theta`$ : $`\bar{x}`$축 방향의 철근과 주인장 응력 방향 사이의 각도, °
 
-·<img src="../../assets/f994f2d009e1a8ae0e397bbe263edf293e681a03044ba720eedf0e42e4f103a7.gif" alt="rho_e"> : 유효철근비
+·$`\rho_e`$ : 유효철근비
 
 ### 2. 조사 및 계획
 
@@ -402,11 +402,11 @@ $$
 
 (1)철근콘크리트 구조물의 내구성 확보를 위한 허용균열폭은 부록 표 4.1-1에 따라야 한다.
 
-<table><caption>부록 표 4.1-1 철근콘크리트 구조물의 허용균열폭 <img src="../../assets/783fac1a861ff48916eb0d44cb0d8dba01c4ef9da9953db538d6acaff746ebeb.gif" alt="bold w  _{a}">(mm)</caption><tbody><tr> <td rowspan="2"> 강재의 종류 </td> <td colspan="4"> 강재의 부식에 대한 환경조건 </td></tr><tr> <td> 건조 환경 </td> <td> 습윤 환경 </td> <td> 부식성 환경 </td> <td> 고부식성 환경 </td></tr><tr> <td> 철근 </td> <td> 0.4mm와 0.006<img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td> <td> 0.3mm와 0.005 <img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td> <td> 0.3mm와 0.004 <img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td> <td> 0.3mm와 0.0035 <img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td></tr><tr> <td> 긴장재 </td> <td> 0.2mm와 0.005<img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td> <td> 0.2mm와 0.004 <img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}"> 중 큰 값 </td> <td> － </td> <td> － </td></tr><tr> <td colspan="5"> 여기서, <img src="../../assets/8d621715cbda33aec4b61787ba7a3195514696f932445a36340042ed1470637e.gif" alt="c  _{c}">는 최외단 주철근의 표면과 콘크리트 표면 사이의 콘크리트 최소 피복 두께 (mm) </td></tr></tbody></table>
+<table><caption>부록 표 4.1-1 철근콘크리트 구조물의 허용균열폭 <code>w_a</code>(mm)</caption><tbody><tr> <td rowspan="2"> 강재의 종류 </td> <td colspan="4"> 강재의 부식에 대한 환경조건 </td></tr><tr> <td> 건조 환경 </td> <td> 습윤 환경 </td> <td> 부식성 환경 </td> <td> 고부식성 환경 </td></tr><tr> <td> 철근 </td> <td> 0.4mm와 0.006<code>c_a</code> 중 큰 값 </td> <td> 0.3mm와 0.005 <code>c_a</code> 중 큰 값 </td> <td> 0.3mm와 0.004 <code>c_a</code> 중 큰 값 </td> <td> 0.3mm와 0.0035 <code>c_a</code> 중 큰 값 </td></tr><tr> <td> 긴장재 </td> <td> 0.2mm와 0.005<code>c_a</code> 중 큰 값 </td> <td> 0.2mm와 0.004 <code>c_a</code> 중 큰 값 </td> <td> － </td> <td> － </td></tr><tr> <td colspan="5"> 여기서, <code>c_a</code>는 최외단 주철근의 표면과 콘크리트 표면 사이의 콘크리트 최소 피복 두께 (mm) </td></tr></tbody></table>
 
 (2)수처리 구조물의 내구성과 누수방지를 위한 허용균열폭은 부록 표 4.1-2에 따라야 한다.
 
-<table><caption>부록 표 4.1-2 수처리 구조물의 허용균열폭 <img src="../../assets/783fac1a861ff48916eb0d44cb0d8dba01c4ef9da9953db538d6acaff746ebeb.gif" alt="bold w  _{a}">(mm)</caption><tbody><tr> <td>   </td> <td> 휨인장균열 </td> <td> 전 단면 인장균열 </td></tr><tr> <td> 오염되지 않은 물 1) </td> <td> 0.25 </td> <td> 0.20 </td></tr><tr> <td> 오염된 액체 2) </td> <td> 0.20 </td> <td> 0.15 </td></tr><tr> <td colspan="3"> 주 1) 음용수(상수도) 시설물    2) 오염이 매우 심한 경우 발주자와 협의하여 결정 </td></tr></tbody></table>
+<table><caption>부록 표 4.1-2 수처리 구조물의 허용균열폭 <code>w_a</code>(mm)</caption><tbody><tr> <td>   </td> <td> 휨인장균열 </td> <td> 전 단면 인장균열 </td></tr><tr> <td> 오염되지 않은 물 1) </td> <td> 0.25 </td> <td> 0.20 </td></tr><tr> <td> 오염된 액체 2) </td> <td> 0.20 </td> <td> 0.15 </td></tr><tr> <td colspan="3"> 주 1) 음용수(상수도) 시설물    2) 오염이 매우 심한 경우 발주자와 협의하여 결정 </td></tr></tbody></table>
 
 ##### 4.1.3 균열폭의 계산
 
@@ -416,7 +416,7 @@ $$
 w_d = \kappa_{st} w_m = \kappa_{st} l_s (\varepsilon_{sm} - \varepsilon_{cm}) \tag{4.1-2}
 $$
 
-여기서, $`w_d`$는 설계 균열폭이고, <img src="../../assets/360da146deea6cd6a83dae758be2e0ec3e7d9bb2366027e8dab44fc137d9475b.gif" alt="w_{ m } ">은 평균 균열폭이며, $`i_s`$는 평균 균열간격으로 부록 식 (4.1-3) 또는 부록 식 (4.1-4)에 따라 계산한다. <img src="../../assets/28b8ab2e1ab703a85150a73991e776d21ff3b336bb96408c2fcbb8b5e1afa180.gif" alt="kappa_st">는 균열폭 평가계수로서 다음 (4)에 따른다. <img src="../../assets/ea6178a259a47e3baaae8dcf332a76256f622dd417df8d31a9add23ea277536f.gif" alt="varepsilon _{ sm } ">는 균열간격 내의 평균 철근변형률이며, <img src="../../assets/1dd1215f56dbd0e84378498c81c12046663f457825a1a103b3f7dd3afecc4e39.gif" alt="varepsilon_{ cm } ">는 균열간격 내의 평균 콘크리트변형률이다.
+여기서, $`w_d`$는 설계 균열폭이고, $`w_m`$은 평균 균열폭이며, $`i_s`$는 평균 균열간격으로 부록 식 (4.1-3) 또는 부록 식 (4.1-4)에 따라 계산한다. $`\kappa_{st}`$는 균열폭 평가계수로서 다음 (4)에 따른다. $`\varepsilon_{sm}`$는 균열간격 내의 평균 철근변형률이며, $`\varepsilon_{cm}`$는 균열간격 내의 평균 콘크리트변형률이다.
 
 (2)평균 균열간격 $`i_s`$는 부착된 철근의 중심 간격이 <img src="../../assets/31a9895b52c595a728cad491ced30da14b8ff3ae2bb7c2e477e501beda22f9c5.gif" alt="5`(c  _{c} +d_b /2)"> 이하인 경우는 부록 식 (4.1-3)으로 계산하고, 부착된 철근의 중심 간격이 <img src="../../assets/31a9895b52c595a728cad491ced30da14b8ff3ae2bb7c2e477e501beda22f9c5.gif" alt="5`(c  _{c} +d_b /2)">를 초과하는 경우는 부록 식 (4.1-4)로 계산한다.
 
@@ -428,7 +428,7 @@ $$
 l_s = 0\cdot 75 (h - x) \tag{4.1-4}
 $$
 
-여기서, $`c_c`$는 최외단 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 피복 두께이고, $`k_1`$은 부착강도에 따른 계수로 이형철근은 0.8, 원형철근이나 긴장재는 1.6을 사용한다. $`k_2`$는 부재의 하중작용에 따른 계수로 휨모멘트를 받는 부재는 0.5, 직접인장력을 받는 부재는 1.0을 사용한다. 편심을 가진 직접인장력을 받는 부재나 부재의 국부적인 부분의 균열을 검증할 때에는 <img src="../../assets/6e87e9f1f8607000a15bc57645505f2b9ff9f2ba317c82c7a7929e2a2f0352df.gif" alt="k  _{2}= ( varepsilon _{1} + varepsilon_{2})`/ (2``varepsilon_{1})">로 한다. 여기서 <img src="../../assets/d04c5d0b5bd4c830780509c3cbf2eeee6260d21cc3a2f1e171ccf89f73b111f2.gif" alt="varepsilon _{1}">과 <img src="../../assets/451d994c39e3ca2e24ca6cc689737232b617a8bfdddb2612eed4f72e61311108.gif" alt="varepsilon _{2}">는 단면 표면의 인장변형률로서 둘 중의 큰 값을 <img src="../../assets/d04c5d0b5bd4c830780509c3cbf2eeee6260d21cc3a2f1e171ccf89f73b111f2.gif" alt="varepsilon _{1}">으로 한다. $`d_b`$는 철근의 지름이나 다발철근의 등가지름으로, 크기가 각기 다른 철근이 조합된 경우에는 <img src="../../assets/e6b313aa1c5d55c849dd9fa87043c78b801dce9358255f13974150ab73a6a69a.gif" alt="d  _{beq} = left({m  _{1} d  _{b1} ^{2} +m  _{2} d  _{b2} ^{2}} right) / left( {m  _{1} d  _{b1} +m  _{2} d  _{b2}} right)">로 계산되는 평균 철근지름 $`d_{beq}`$를 사용한다. 여기서 <img src="../../assets/ef4f92c5d8f119c875af7003e10c3d15f60dfbab9d894eac74cba0ba3b8e54a2.gif" alt="m  _{1}">은 철근의 지름이 <img src="../../assets/0882bb7ade8b6b9cfe5e59a1cfaacd8d2d3a674cca51937d6fe9f45a2a6437b5.gif" alt="d  _{b1}">인 철근의 개수이고, <img src="../../assets/53a081647b61b23d2d505a5a9ddb810d0adcb145aea7fea8b87d206551b6de62.gif" alt="m  _{2}">는 철근의 지름이 <img src="../../assets/64e45e5bcaf756928edc769aacd670c376f94e3a86d75c8c38dcdc9245bd54be.gif" alt="d  _{b2}">인 철근의 개수이다. <img src="../../assets/f994f2d009e1a8ae0e397bbe263edf293e681a03044ba720eedf0e42e4f103a7.gif" alt="rho_e">는 콘크리트의 유효인장면적을 기준으로 한 철근비로 부록 식 (4.1-5)에 의해 계산한다. 콘크리트의 유효인장면적 $`A_{cte}`$는 부록 식 (4.1-6)에 의해 계산한다. 여기서, $`d_{cte}`$는 콘크리트 유효인장깊이로서 휨모멘트를 받는 부재는 <img src="../../assets/badc16ed289bd8815d27f94e85c2e48dcdeb848751e959c95f9b15dc3bb79ef6.gif" alt="2.5 `(h-d)">와 <img src="../../assets/60d638dd285cac453340fced4dfc3dfeacb083c6c28766cd81f512bc8ff946b0.gif" alt="(h-x)/3"> 중 작은 값으로 하고, 직접인장력을 받는 부재는 <img src="../../assets/badc16ed289bd8815d27f94e85c2e48dcdeb848751e959c95f9b15dc3bb79ef6.gif" alt="2.5 `(h-d)">와 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 중 작은 값으로 한다.
+여기서, $`c_c`$는 최외단 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 피복 두께이고, $`k_1`$은 부착강도에 따른 계수로 이형철근은 0.8, 원형철근이나 긴장재는 1.6을 사용한다. $`k_2`$는 부재의 하중작용에 따른 계수로 휨모멘트를 받는 부재는 0.5, 직접인장력을 받는 부재는 1.0을 사용한다. 편심을 가진 직접인장력을 받는 부재나 부재의 국부적인 부분의 균열을 검증할 때에는 <img src="../../assets/6e87e9f1f8607000a15bc57645505f2b9ff9f2ba317c82c7a7929e2a2f0352df.gif" alt="k  _{2}= ( varepsilon _{1} + varepsilon_{2})`/ (2``varepsilon_{1})">로 한다. 여기서 $`\varepsilon_1`$과 $`\mathcal{E}_2`$는 단면 표면의 인장변형률로서 둘 중의 큰 값을 $`\varepsilon_1`$으로 한다. $`d_b`$는 철근의 지름이나 다발철근의 등가지름으로, 크기가 각기 다른 철근이 조합된 경우에는 <img src="../../assets/e6b313aa1c5d55c849dd9fa87043c78b801dce9358255f13974150ab73a6a69a.gif" alt="d  _{beq} = left({m  _{1} d  _{b1} ^{2} +m  _{2} d  _{b2} ^{2}} right) / left( {m  _{1} d  _{b1} +m  _{2} d  _{b2}} right)">로 계산되는 평균 철근지름 $`d_{beq}`$를 사용한다. 여기서 $`m_1`$은 철근의 지름이 $`d_{b1}`$인 철근의 개수이고, $`m_2`$는 철근의 지름이 $`d_{b2}`$인 철근의 개수이다. $`\rho_e`$는 콘크리트의 유효인장면적을 기준으로 한 철근비로 부록 식 (4.1-5)에 의해 계산한다. 콘크리트의 유효인장면적 $`A_{cte}`$는 부록 식 (4.1-6)에 의해 계산한다. 여기서, $`d_{cte}`$는 콘크리트 유효인장깊이로서 휨모멘트를 받는 부재는 <img src="../../assets/badc16ed289bd8815d27f94e85c2e48dcdeb848751e959c95f9b15dc3bb79ef6.gif" alt="2.5 `(h-d)">와 <img src="../../assets/60d638dd285cac453340fced4dfc3dfeacb083c6c28766cd81f512bc8ff946b0.gif" alt="(h-x)/3"> 중 작은 값으로 하고, 직접인장력을 받는 부재는 <img src="../../assets/badc16ed289bd8815d27f94e85c2e48dcdeb848751e959c95f9b15dc3bb79ef6.gif" alt="2.5 `(h-d)">와 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 중 작은 값으로 한다.
 
 $$
 \rho_e = \frac{A_s}{A_{cte}} \tag{4.1-5}
@@ -448,7 +448,7 @@ $$
 f_{ctm} = 0.30 (f_{cm})^{\frac{2}{3}} \tag{4.1-8}
 $$
 
-(4)균열폭 평가계수 <img src="../../assets/28b8ab2e1ab703a85150a73991e776d21ff3b336bb96408c2fcbb8b5e1afa180.gif" alt="kappa_st">의 값은 구조물의 특성을 고려하여 발주자 또는 건축주가 결정할 수 있다. <img src="../../assets/28b8ab2e1ab703a85150a73991e776d21ff3b336bb96408c2fcbb8b5e1afa180.gif" alt="kappa_st">의 값은 평균 균열폭을 계산할 때에는 1.0을 적용하며, 최대 균열폭을 계산할 때에는 1.7을 적용한다.
+(4)균열폭 평가계수 $`\kappa_{st}`$의 값은 구조물의 특성을 고려하여 발주자 또는 건축주가 결정할 수 있다. $`\kappa_{st}`$의 값은 평균 균열폭을 계산할 때에는 1.0을 적용하며, 최대 균열폭을 계산할 때에는 1.7을 적용한다.
 
 (5)철근이 직교 2방향으로 보강된 부재에서 주응력 축과 철근방향 사이의 각이 15°보다 클 때는 부록 식 (4.1-9)에 의해 최대 균열간격 $`i_s`$를 산정할 수 있다.
 
@@ -456,7 +456,7 @@ $$
 l_s = \left( \frac{\sin\theta}{l_{sx}} + \frac{\cos\theta}{l_{sy}} \right)^{-1} \tag{4.1-9}
 $$
 
-여기서, $`\theta`$는 $`\bar{x}`$방향 철근과 압축 주응력 방향 사이각이고, <img src="../../assets/1fc285824251011c2be23dacd1f1716109cd29dd8d4bacad7d69d3e191e2a21d.gif" alt="l  _{sx}">와 <img src="../../assets/290151687e6873e2cdda9733f78e8bdc212c312680b78ade4aee10490a2298db.gif" alt="l  _{sy}">는 $`\bar{x}`$와 $`u`$방향으로 각각 계산한 균열 간격이다. 주응력 방향으로의 철근비 <img src="../../assets/f994f2d009e1a8ae0e397bbe263edf293e681a03044ba720eedf0e42e4f103a7.gif" alt="rho _{e}">는 부록 식 (4.1-10)에 의해 계산하며, 여기서 <img src="../../assets/ef144412c49bae2c76d9fc60abe8eca2fd713f21a46b85ba288e40bf6f2d06e5.gif" alt="rho _{x}">과 <img src="../../assets/dfd4ca410df0405f781b7e5f5e3a1df51db80e2aeb3ebd076c568c771b1e9a13.gif" alt="rho _{y}">는 $`\bar{x}`$방향과 $`u`$방향에서 콘크리트 유효인장면적을 기준으로 각각 계산한 철근비이다.
+여기서, $`\theta`$는 $`\bar{x}`$방향 철근과 압축 주응력 방향 사이각이고, <img src="../../assets/1fc285824251011c2be23dacd1f1716109cd29dd8d4bacad7d69d3e191e2a21d.gif" alt="l  _{sx}">와 <img src="../../assets/290151687e6873e2cdda9733f78e8bdc212c312680b78ade4aee10490a2298db.gif" alt="l  _{sy}">는 $`\bar{x}`$와 $`u`$방향으로 각각 계산한 균열 간격이다. 주응력 방향으로의 철근비 $`\rho_e`$는 부록 식 (4.1-10)에 의해 계산하며, 여기서 <img src="../../assets/ef144412c49bae2c76d9fc60abe8eca2fd713f21a46b85ba288e40bf6f2d06e5.gif" alt="rho _{x}">과 <img src="../../assets/dfd4ca410df0405f781b7e5f5e3a1df51db80e2aeb3ebd076c568c771b1e9a13.gif" alt="rho _{y}">는 $`\bar{x}`$방향과 $`u`$방향에서 콘크리트 유효인장면적을 기준으로 각각 계산한 철근비이다.
 
 $$
 \rho_e = \rho_x \sin^4\theta + \rho_y \cos^4\theta \tag{4.1-10}
