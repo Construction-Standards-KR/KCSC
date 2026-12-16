@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_{hf} = \\alpha_D M_{hD} + \\max\\{\\alpha_L M_{hL} (1 + i), \\alpha_E M_{hE}\\}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_b = \\phi_t F_m \\left[ F_y - \\frac{F_y^2}{12 E \\rho} \\left( \\frac{K R}{r} \\right)^2 \\right]"
+}

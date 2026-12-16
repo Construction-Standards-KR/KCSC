@@ -700,11 +700,11 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 <img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：전반적으로 횡지지된 부재에 대하여 4.6.2의 수식설명 (2)의 ①과 ②에 따라 산정한 공칭휨강도
 
-<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：전반적으로 횡지지된 부재에 대하여 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">로 하여 4.4.3에 따라            산정한 설계휨강도
+<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：전반적으로 횡지지된 부재에 대하여 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">로 하여 4.4.3에 따라            산정한 설계휨강도
 
 <img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：전반적으로 횡지지된 부재에 대하여 4.6.2에 따라 산정한 설계휨강도
 
-<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：축력이 없을 때 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">로 하여 4.4.3에 따라 도심축 x에 대하여 산정한 설계휨강도
+<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：축력이 없을 때 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">로 하여 4.4.3에 따라 도심축 x에 대하여 산정한 설계휨강도
 
 <img src="../../assets/01be44c3f403d3b6393cfb3397fd7ab3d7dc0081768ebee9178e613bb64d0e36.gif" alt="KCSC image">      ：횡변위가 구속된(가새) 구조물에 대해 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
 
@@ -2528,7 +2528,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 가. <img src="../../assets/38eb2850bb46e700b4cf4efbb64bb60a2d8754b0fb9c2413b207b5fc91011505.gif" alt="KCSC image"> 일 경우
 
-<img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image">                          (4.4-3)
+$$
+F_n = F_y \tag{4.4-3}
+$$
 
 나. <img src="../../assets/f195f14c4e3050607515015aca7725801a4ae05e2900881804bb9e98a526f217.gif" alt="KCSC image"> 일 경우
 
@@ -2640,7 +2642,7 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 ⑤ 닫힌 상자형 단면
 
-단힌 상자형 단면 부재의 경우, 횡방향 비지지 길이가 식 (4.4-18)로 산정된 <img src="../../assets/8a43cbf70f8893302dbd222c519918bd3b62d6fcc6e81500a19c60fe43676250.gif" alt="KCSC image">보다 작거나 같으면 전체 좌굴을 고려할 필요가 없으며, 공칭강도 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image">가 된다.
+단힌 상자형 단면 부재의 경우, 횡방향 비지지 길이가 식 (4.4-18)로 산정된 <img src="../../assets/8a43cbf70f8893302dbd222c519918bd3b62d6fcc6e81500a19c60fe43676250.gif" alt="KCSC image">보다 작거나 같으면 전체 좌굴을 고려할 필요가 없으며, 공칭강도 $`F_n = F_y`$가 된다.
 
 <img src="../../assets/414f5555ea0b8e7e95c7a79d3bc6b5b39dd842db4773199e90edb2eab64736ba.gif" alt="KCSC image">                     (4.4-18)<img src="../../assets/ab2121fd2c8827a5c3fc4ad185dfcb416ca35fe8f1ff49e7f41588e7a9bbfcaf.gif" alt="KCSC image">
 
@@ -3458,11 +3460,11 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 전체적으로 횡지지된 부재에 대하여 다음에 따라 산정한 설계휨강도:
 
-(1) 횡방향 웨브 스티프너가 없는 부재인 경우, <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image">은 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3에 따라 산정한다.
+(1) 횡방향 웨브 스티프너가 없는 부재인 경우, <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image">은 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3에 따라 산정한다.
 
 (2) 횡방향 웨브 스티프너가 있는 부재인 경우, <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image">은 다음 값 중에서 작은 값이다.
 
-① 4.4에서 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 얻어진 <img src="../../assets/ddec08310c42aebef64235385d6373e25d236ca85b823409ee29505758b1ef7e.gif" alt="KCSC image">
+① 4.4에서 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 얻어진 <img src="../../assets/ddec08310c42aebef64235385d6373e25d236ca85b823409ee29505758b1ef7e.gif" alt="KCSC image">
 
 ② 4.4.4의 <img src="../../assets/326acaeb7b71fbc6b7eaef41c6a2c951b898c9ce9899c9c8f925d593a65e97c6.gif" alt="KCSC image">
 
@@ -3536,9 +3538,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 <img src="../../assets/a1ca4c5ccfc4dfd8fe663f738a867943588a334775111194d92dcacef2bde349.gif" alt="KCSC image"> : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 설계웨브크리플링강도
 
-<img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 축력이 없을 때 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image"> 로 하여 4.4.3절에 따라 도심축 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">에 대하여 산정한 설계휨강도
+<img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 축력이 없을 때 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image"> 로 하여 4.4.3절에 따라 도심축 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">에 대하여 산정한 설계휨강도
 
-<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image"> : 축력이 없을 때 <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image"> 로 하여 4.4.3에 따라 도심축 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">에 대하여 산정     한 공칭휨강도
+<img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image"> : 축력이 없을 때 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image"> 로 하여 4.4.3에 따라 도심축 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">에 대하여 산정     한 공칭휨강도
 
 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한, 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
 
@@ -3550,7 +3552,7 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 #### 4.6.4 휨과 비틀림을 받는 부재
 
-(1) 휨과 비틀림을 받는, 비틀림이 구속되지 않은 휨재에 대해서는, <img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image"> 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3절에 따라 산정한 설계휨강도에 감소계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 곱하여야 한다.
+(1) 휨과 비틀림을 받는, 비틀림이 구속되지 않은 휨재에 대해서는, $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3절에 따라 산정한 설계휨강도에 감소계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 곱하여야 한다.
 
 식(4.6-10)에 규정된 바와 같이, 감소계수 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">은  최대 휨응력을, 휨과 비틀림 워핑의 조합응력이 최대인 단면 위치의 조합응력으로 나눈 값이다. 식 (4.6-10)은 하나의 대칭축에 대한 휨만을 받는 1축 또는 2축 대칭 단면에 한정하여 적용한다. 그 밖의 단면에 대한 비틀림효과는 합리적인 공학적 해석을 통하여 고려하여야 한다.
 

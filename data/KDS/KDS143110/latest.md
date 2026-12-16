@@ -4586,11 +4586,15 @@ $$
 
 나. <img src="../../assets/c072f607c92b61558a3d2f43945902d07d2023f610413aee95ae5bb069d3bd10.gif" alt="KCSC image">
 
-<img src="../../assets/7d981dcd39abfa05faf25a4a1374f1f0e3d07483035db9bc7a665a034c1be6f6.gif" alt="KCSC image">                  (4.4-9)
+$$
+F_{cr} = \frac{0.6 F_y (2.45 \sqrt{E/F_y})}{\left(\frac{h}{t}\right)} \tag{4.4-9}
+$$
 
 다. <img src="../../assets/ba976f1d59779c39a0ed1831dcc7e9b4be721ddf071b146ecd725019e2549693.gif" alt="KCSC image">
 
-<img src="../../assets/140aa57402d63a487fa3379cc9cb8837b1861543820b00e329d882aaa9aff119.gif" alt="KCSC image">                      (4.4-10)
+$$
+F_{cr} = \frac{0.458 \pi^2 E}{\left(\frac{h}{t}\right)^2} \tag{4.4-10}
+$$
 
 여기서, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 4.2.1.1.2에 정의된 내측 모서리 반경을 감한 플랜지 사이의 순간격 (mm)
 
@@ -4606,7 +4610,9 @@ $$
 
 (1) 소요비틀림강도 <img src="../../assets/ec91abb16c77d62e2c0c74aa310c126984520bed262499bd0fa7a0179550cb3f.gif" alt="KCSC image">가 설계비틀림강도 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20% 이하이면 강관에 대한 비틀림, 전단, 휨 또는/과 축력의 상관관계는 4.4.1의 규정에 따라 산정하고 비틀림 효과는 무시한다. <img src="../../assets/ec91abb16c77d62e2c0c74aa310c126984520bed262499bd0fa7a0179550cb3f.gif" alt="KCSC image">가 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20%를 초과하면 비틀림, 전단, 휨 또는/과 축력의 상관관계는 다음의 식에 따라 제한한다.
 
-<img src="../../assets/5a5b4052060891a3cda3ef7e83e08cbb3ab402cc7301016573264c152740334c.gif" alt="KCSC image">              (4.4-11)
+$$
+\left(\frac{P_u}{P_r} + \frac{M_u}{M_r}\right) + \left(\frac{V_u}{V_r} + \frac{T_u}{T_r}\right)^2 \le 1.0 \tag{4.4-11}
+$$
 
 여기서, <img src="../../assets/a2d959468f317bff169cb4ab7bffbdf7722655d9f4dcf35b7bdcac32aea46675.gif" alt="KCSC image"> : 하중조합으로 구한 소요축강도 (N)
 
@@ -4632,15 +4638,21 @@ $$
 
 ①  수직응력항복 한계상태
 
-<img src="../../assets/8d707494ba329fe7f940dc5569861b79f615348aff86e69cfae656f688bf1df2.gif" alt="KCSC image">                         (4.4-12)
+$$
+F_n = F_y \tag{4.4-12}
+$$
 
 ②  전단응력항복 한계상태
 
-<img src="../../assets/cc58c1dfddbd1889c53cd56243a4aafe3f50484e35fa8cb3186303da1d8eb77e.gif" alt="KCSC image">                        (4.4-13)
+$$
+F_n = 0.6 F_y \tag{4.4-13}
+$$
 
 ③  좌굴 한계상태
 
-<img src="../../assets/63c05cd50e036b1bf6a27b3f982fdf376373b6ca795c9cedbd0cc0b23b365702.gif" alt="KCSC image">                         (4.4-14)
+$$
+F_n = F_{cr} \tag{4.4-14}
+$$
 
 여기서, <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image">: 해석에 의해 결정된 단면의 좌굴응력 (MPa)
 
@@ -4650,7 +4662,9 @@ $$
 
 (1) 축력과 주축휨이 조합된 하중상태 하에서 인장을 받는 플랜지의 볼트 구멍 위치에서 플랜지의 인장파단강도는 식 (4.4-15)에 의해 제한된다. 축력과 휨에 의해 인장을 받는 각각의 플랜지는 개별적으로 검토되어야 한다.
 
-<img src="../../assets/9fc1edb7c2156e57579ed0498b7ac472b2570404ac67b4a5082e6eec51dc910f.gif" alt="KCSC image">                    (4.4-15)
+$$
+\frac{P_u}{P_r} + \frac{M_{ux}}{M_{rx}} \le 1.0 \tag{4.4-15}
+$$
 
 여기서, <img src="../../assets/a2d959468f317bff169cb4ab7bffbdf7722655d9f4dcf35b7bdcac32aea46675.gif" alt="KCSC image"> : 하중조합으로 구해진 소요인장강도 (N)
 
@@ -4684,11 +4698,15 @@ $$
 
 ###### 4.5.1.2.1.1 소요강도
 
-<img src="../../assets/9ece5fbe82c59316fd11e37fec0c2671aa1ed42b3734c627447cd827f3fe5786.gif" alt="KCSC image">                      (4.5-1)
+$$
+P_{bu} = 0.004 P_u \tag{4.5-1}
+$$
 
 ###### 4.5.1.2.1.2 소요강성
 
-<img src="../../assets/c887a3f07bb150b50af3b6441b88d0b617dad363b458e6a8bbe3a1a838385cba.gif" alt="KCSC image">                       (4.5-2)
+$$
+\beta_{bu} = \frac{1}{\phi} \left(\frac{2 P_u}{L_b}\right) \tag{4.5-2}
+$$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
@@ -4700,11 +4718,15 @@ $$
 
 ###### 4.5.1.2.2.1 소요강도
 
-<img src="../../assets/63fb3a81aab323aefeaf8642a1aefc2316c9b3f6446f31e413a258df5b180bdc.gif" alt="KCSC image">                       (4.5-3)
+$$
+P_{bu} = 0.01 P_u \tag{4.5-3}
+$$
 
 ###### 4.5.1.2.2.2 소요강성
 
-<img src="../../assets/4232026c7d9fb754c3355bfceaff5da25f0b8612e75e96e8c4eb2cb34fb52cb8.gif" alt="KCSC image">                      (4.5-4)
+$$
+\beta_{bu} = \frac{1}{\phi} \left(\frac{8 P_u}{L_b}\right) \tag{4.5-4}
+$$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
@@ -4724,11 +4746,15 @@ $$
 
 (1) 소요강도
 
-<img src="../../assets/65b329b6a9633157d9d75e130197b9c5e145d8e589c6b844c23d648539e90f1a.gif" alt="KCSC image">                   (4.5-5)
+$$
+P_{bu} = 0.008 M_u C_d / h_0 \tag{4.5-5}
+$$
 
 (2) 소요강성
 
-<img src="../../assets/870d23e5e63e6776f6fc6dbea97ee05e8c0e2cdb641cedb660da8d0192c7cb3d.gif" alt="KCSC image">                     (4.5-6)
+$$
+\beta_{bu} = \frac{1}{\phi} \left( \frac{4 M_u C_d}{L_b h_0} \right) \tag{4.5-6}
+$$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
@@ -4744,11 +4770,15 @@ $$
 
 (1) 소요강도
 
-<img src="../../assets/181a4b0fc774d52d657600efaef53b1c66b7c78fb12e44a05f48650933e8a6f8.gif" alt="KCSC image">                   (4.5-7)
+$$
+P_{bu} = 0\cdot 02 M_u C_d / h_0 \tag{4.5-7}
+$$
 
 (2) 소요강성
 
-<img src="../../assets/0e17bb4b0dba50a95eacad57941a797cb1657fc4768e91f513678557b39559d7.gif" alt="KCSC image">                     (4.5-8)
+$$
+\beta_{bu} = \frac{1}{\phi} \left( \frac{10 M_u C_d}{L_b h_0} \right) \tag{4.5-8}
+$$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
@@ -4764,15 +4794,23 @@ $$
 
 (1) 소요모멘트
 
-<img src="../../assets/df10ecaafc3514ae0c31fe4e94d6dcf2c2bc457d4c8601e9ffc28ac69224341d.gif" alt="KCSC image">                     (4.5-9)
+$$
+M_{bu} = \frac{0\cdot 024 M_u L}{n C_b L_b} \tag{4.5-9}
+$$
 
 (2) 크로스프레임 또는 다이아프램가새의 소요강성도
 
-<img src="../../assets/4d98c2fd5281b0e09b98875dfa8c93a88122a11a01592a5934cd15b432de5ad5.gif" alt="KCSC image">                    (4.5-10)
+$$
+\beta_{Tb} = \frac{\beta_T}{\left( 1 - \frac{\beta_T}{\beta_{sec}} \right)} \tag{4.5-10}
+$$
 
-<img src="../../assets/f5deb3a56642020ad08b4e3b17c2ddaebb2e65faa73fefc0af4a735b1c3e00f0.gif" alt="KCSC image">                   (4.5-11)
+$$
+\beta_T = \frac{1}{\phi} \left( \frac{2\cdot 4 L M_u^2}{n E I_y C_b^2} \right) \tag{4.5-11}
+$$
 
-<img src="../../assets/8b296f1de940aa28ee0575729872d0469af49a6501b247f5c235d88eb97a4f9a.gif" alt="KCSC image">             (4.5-12)
+$$
+\beta_{sec} = \frac{3\cdot 3 E}{h_0} \left( \frac{1\cdot 5 h_0 t_w^3}{12} + \frac{t_s b_s^3}{12} \right) \tag{4.5-12}
+$$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
@@ -4806,7 +4844,9 @@ $$
 
 (1) 연속 비틀림좌굴 가새의 경우, 식 (4.5-9), 식 (4.5-10) 및 식 (4.5-11)의 사용에 있어서 <img src="../../assets/ff89c3b60fbae16b96c3471a7b723a6f94d9171003613dd956b85143eca599ad.gif" alt="KCSC image">의 값은 1, <img src="../../assets/743192c6acb9a49a61d6eb8d912f97cc6229a7b3e32f08c619f2ae7cc923c777.gif" alt="KCSC image">는 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">로서 적용하며, 가새의 모멘트와 강성은 단위길이 당의 값으로 주어지게 된다. 비보강 웨브의 뒤틀림강성도는 다음과 같다.
 
-<img src="../../assets/f232ff5158212a0d901fab5aad3061c680fe6c8507a2da50e05cd1b860de2ead.gif" alt="KCSC image">                      (4.5-13)
+$$
+\beta_{sec} = \frac{3\cdot 3 E t_w^3}{12 h_0} \tag{4.5-13}
+$$
 
 #### 4.5.2 핀
 
@@ -4820,7 +4860,9 @@ $$
 
 (1) 휨과 전단을 동시에 받을 경우에는 다음 식을 만족해야 한다.
 
-<img src="../../assets/19252011bb5d795f3ea516f6048e1248c4547dd3042b3ce625e8dcf2a288044f.gif" alt="KCSC image">              (4.5-14)
+$$
+\frac{6\cdot 0 M_u}{\phi_f D^3 F_y} + \left( \frac{2\cdot 2 V_u}{\phi_v D^2 F_y} \right)^3 \le 0\cdot 95 \tag{4.5-14}
+$$
 
 여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 핀의 직경 (mm)
 
@@ -4840,9 +4882,13 @@ $$
 
 (1) 핀의 지압강도는 다음과 같다.
 
-<img src="../../assets/a8524c2a2fdfc5a2c1f3fe3e05d9f9a3ac6f90d46273936294c31da61d91495c.gif" alt="KCSC image">                    (4.5-15)
+$$
+(R_{pB})_r = \phi_b (R_{pB})_n \tag{4.5-15}
+$$
 
-<img src="../../assets/7419bbe5d50f30e63197210aed859c33d8825e7d5934bc126f60f293480ddf94.gif" alt="KCSC image">                    (4.5-16)
+$$
+(R_{pB})_n = 1\cdot 5 t D F_y \tag{4.5-16}
+$$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판의 두께 (mm)
 
@@ -4854,7 +4900,9 @@ $$
 
 (1) 핀의 직경 <img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image">는 다음의 값보다 커야 한다.
 
-<img src="../../assets/27fb4a2749f5b50e374224be033ec9b2b24e362333e08fbbc5890fd84c64c6c3.gif" alt="KCSC image">                    (4.5-17)
+$$
+D \ge \left( \frac{3}{4} + \frac{F_y}{2760} \right) b \tag{4.5-17}
+$$
 
 여기서,  <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 핀의 최소항복강도 (MPa)
 
@@ -5022,7 +5070,9 @@ $$
 
 (1) 아치형 파형강판 구조물의 설계압축력 <img src="../../assets/f9f6aed3eeb1c1aacef8644f03f7e0c20eb04ed6005493bd0dd9ecbc771a20c4.gif" alt="KCSC image">(kN/m)는 다음과 같이 산정한다.
 
-<img src="../../assets/5a4a5f483392c4655ec49fbbba90144f6a01db4d569820619ba1436a07e1348a.gif" alt="KCSC image">        (4.5-21)
+$$
+T_f = \alpha_D T_D + \max\{\alpha_L T_L (1 + i), \alpha_E T_E\} \tag{4.5-21}
+$$
 
 여기서, <img src="../../assets/8cab6eda6b2c689d091baf590868abe313e0a6b31695b7f7304162c4830a2fa1.gif" alt="KCSC image"> : 고정하중에 의한 압축력 (kN/m)
 
@@ -5070,7 +5120,9 @@ $$
 
 (1) 활하중에 의한 압축력은 차량진행 직각방향 하중분포, 차량진행방향 하중분포, 그리고 윤하중의 작용거리에 따른 영향을 엄밀히 고려하여 식 (4.5-23)으로 산정한다. 지간에 비해 토피가 낮은 구조물에서는 차량진행방향 하중분포 폭을 구조물의 전 지간으로 가정할 경우, 압축력을 과대평가할 수 있으므로 설계지간 <img src="../../assets/e0d8dbab8d97d1f9ca1dbae14d23505880106dda5cb8c76b9a83ccbcecf6ea4d.gif" alt="KCSC image">와 차량진행방향 하중분포 폭 <img src="../../assets/9b5e24978a56014706454e98a4f8a80b2f97558350e3cbd122ebf479b364b1a2.gif" alt="KCSC image"> 중 작은 값을 적용한다.
 
-<img src="../../assets/3b22c2d835e6a379f652cd140cddb8e741ba2e26d9b57f6b81fe839b239a9646.gif" alt="KCSC image">                     (4.5-23)
+$$
+T_L = 0.5 D_h f_L m_f \tag{4.5-23}
+$$
 
 <img src="../../assets/0ad3e17bc9e5cd9ad8fb71345d390d14cb759ef0bf5191fc1be457c6e055e766.gif" alt="KCSC image">
 
@@ -5110,7 +5162,9 @@ $$
 
 (1) 도로의 지중구조물인 경우에는 활하중에 따른 충격계수를 적용하며, 충격계수 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">는 토피고 <img src="../../assets/7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif" alt="KCSC image">에 따라 다음과 같이 산정한다. 최소 충격계수 <img src="../../assets/38e7e15ce963e92a0b519ddc9060a4d87134950328a33a8d4b04821552d90026.gif" alt="KCSC image">는 0.1을 적용한다.
 
-<img src="../../assets/e781a039dd02af3d6d5bada156cc7a60dbf8696bfd13e430e9a4a1dede14ce15.gif" alt="KCSC image">              (4.5-25)
+$$
+i = 0.4 (1 - 0.5 \times H) \ge 0.1 \tag{4.5-25}
+$$
 
 여기서, <img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : 설계토피고 (m)
 
@@ -5118,7 +5172,9 @@ $$
 
 (1) 파형강판 구조물의 압축좌굴 안정성 검토는 다음 식을 따른다.
 
-<img src="../../assets/6e37920a2e3cf6bbf3671ad00439724e6e4eee3921727087cbbc28833379d25e.gif" alt="KCSC image">                     (4.5-26)
+$$
+f_c = \frac{T_f}{A} \le f_b \tag{4.5-26}
+$$
 
 여기서, <img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> : 설계압축응력 (MPa)
 
@@ -5134,11 +5190,15 @@ $$
 
 ①  <img src="../../assets/25793ce87f60578d0cf32a6180b5ec59516504347b484180293c25bd4a629983.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/960c52ca94372b2712bad23c3243c63ce3e9ed0fd17379789c5daa897cb9b2b9.gif" alt="KCSC image">            (4.5-27)
+$$
+f_b = \phi_t F_m \left[ F_y - \frac{F_y^2}{12 E \rho} \left( \frac{K R}{r} \right)^2 \right] \tag{4.5-27}
+$$
 
 ②  <img src="../../assets/e59e1ab16cb681555c199d78ad2ff81318e2ff7d42d9f6a0e308342ff96da80f.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/12c4c7c72aac0a93c840c1ba328e010a4176d7d7801985618800b120ba665fc8.gif" alt="KCSC image">                     (4.5-28)
+$$
+f_b = \frac{3 \phi_t \rho F_m E}{(K R / r)^2} \tag{4.5-28}
+$$
 
 여기서, <img src="../../assets/c624e343c18241b285b98bb51b9814b4e28bca671926573ea019957826444c31.gif" alt="KCSC image"> : 좌굴저항계수
 
@@ -5192,7 +5252,9 @@ $$
 
 (1) 시공 중 휨모멘트와 압축력에 의한 소성힌지 검토는 다음 식을 따른다.
 
-<img src="../../assets/e7e5fb25e3504aa25a1c800d4e74777f97c69f96b03af439084417eac602831c.gif" alt="KCSC image">                   (4.5-29)
+$$
+\left( \frac{P}{P_{pf}} \right)^2 + \left| \frac{M}{M_{pf}} \right| \le 1 \tag{4.5-29}
+$$
 
 여기서, <img src="../../assets/bab0c4d47eaab99c939e8c65bdae807379992d145f63bf84d411dc7281dd6162.gif" alt="KCSC image"> : 시공 중 작용하는 압축력 (kN/m) <img src="../../assets/f773c56c1386fc2101b54e97b9c8232119f6eb5ff475ac348f34388c1921d5ac.gif" alt="KCSC image">
 
@@ -5278,7 +5340,9 @@ $$
 
 (1) 대골형 파형강판을 적용한 파형강판 지중구조물은 완공 후 작용하는 압축력과 휨모멘트에 대하여 안전성을 확보해야 하며 다음 식을 만족해야 한다.
 
-<img src="../../assets/72efd0870fc713e31c7c3493c1e2cfd92e467ec485792785192f36fea79317b3.gif" alt="KCSC image">                   (4.5-30)
+$$
+\left( \frac{T_f}{P_{pf}} \right)^2 + \left| \frac{M_f}{M_{pf}} \right| \le 1 \tag{4.5-30}
+$$
 
 여기서,  <img src="../../assets/7c12e811e8f9a9d158e577d8c9bb8004042be41c6ecb2f03968f248815374635.gif" alt="KCSC image"> : 설계압축력 <img src="../../assets/7c12e811e8f9a9d158e577d8c9bb8004042be41c6ecb2f03968f248815374635.gif" alt="KCSC image">는 4.5.4.2.3 식 (4.5-21)을 적용하여 구한다.
 
@@ -5328,7 +5392,9 @@ $$
 
 (1) 주어진 하중조건에서 파형강판 구조물의 길이방향(구조물 축방향)의 볼트 이음부는 충분한 강도를 보유하여 파괴되지 않아야 한다. 이음부 공칭강도(<img src="../../assets/f363ad7761aae6e55944921c77d58d803140bd5e9f7ac5692d78626ccf8196f7.gif" alt="KCSC image">)는 국내·외 기준에 등재된 값의 사용을 원칙으로 한다.
 
-<img src="../../assets/91a76cc57e5d8f7e9ddada4095acefb0ab72185d1a683e6aa5d1c69441543c44.gif" alt="KCSC image">                        (4.5-31)
+$$
+T_f < \phi_j \cdot S_s \tag{4.5-31}
+$$
 
 여기서, <img src="../../assets/82b79badd1e1a14be8a8446989d063a9a4a666eaa1cf866768fd15308ee91866.gif" alt="KCSC image"> : 설계압축력 (kN/m)
 
@@ -5364,9 +5430,13 @@ $$
 
 (1) 박스형 파형강판 구조물의 정점부 설계휨모멘트 <img src="../../assets/d89a883786be16448b5f526284da179886c2add333ab39496635cbfa21d7a917.gif" alt="KCSC image"> 및 어깨부 설계휨모멘트 <img src="../../assets/5c33a7aa69a8e86863a6b47434719edc6c37ccea817cf1c0ef860ced0a1d1332.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
-<img src="../../assets/915e3f23cb0464580089da4752303f2f662722154f0827c401383a030ca19633.gif" alt="KCSC image">      (4.5-32)
+$$
+M_{cf} = \alpha_D M_{cD} + \max\{\alpha_L M_{cL} (1 + i), \alpha_E M_{cE}\} \tag{4.5-32}
+$$
 
-<img src="../../assets/842c9c24e6ce3bbbd2a8ac3394a0c8d841ef332bba6bc1e44fb538931ead13b8.gif" alt="KCSC image">     (4.5-33)
+$$
+M_{hf} = \alpha_D M_{hD} + \max\{\alpha_L M_{hL} (1 + i), \alpha_E M_{hE}\} \tag{4.5-33}
+$$
 
 여기서, <img src="../../assets/b0d4bf6949a9d482fb4a81891af79e3b35e9c4a324aaa7dd3605fc27113e07c8.gif" alt="KCSC image"> : 정점부 설계휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
@@ -5396,7 +5466,9 @@ $$
 
 (1) 고정하중에 의한 정점부 및 어깨부 휨모멘트는 다음 식을 따른다.
 
-<img src="../../assets/dca9e61d6744374001819265a299bf5c34a7ad90074ee100fc28c92f0ef1beae.gif" alt="KCSC image">                       (4.5-34)
+$$
+M_{cD} = \kappa M_D \tag{4.5-34}
+$$
 
 <img src="../../assets/c848a94c9f89a36960975148e1285763e3d3eaceb77073919d11e48c7f2d5e13.gif" alt="KCSC image">                     (4.5-35)
 

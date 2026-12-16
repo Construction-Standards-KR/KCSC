@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{Tb} = \\frac{\\beta_T}{\\left( 1 - \\frac{\\beta_T}{\\beta_{sec}} \\right)}"
+}
