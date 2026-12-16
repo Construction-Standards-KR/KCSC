@@ -964,7 +964,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (4)기초의 활동저항력은 식 (4.7-1)에 의해 구한다.
 
-<img src="../../assets/32579cd21bd0c105dcaa3b1320842529a1e149720f9835e2ba441eaad7d4b69b.gif" alt="KCSC image">                     (4.7-1)
+$$
+H_u = c A' + V \tan \Phi \tag{4.7-1}
+$$
 
 여기서, <img src="../../assets/a6663236be97252741eddd4e90926fab9ba79147d78588c6c79877c50b6c2b6c.gif" alt="KCSC image">는 기초의 활동저항력(kN), <img src="../../assets/34269d21fa7732fe20252791a2d624e0972f9d14f625a5ba9e4d4ff6da98873a.gif" alt="KCSC image">는 기초지반의 점착력(kN/m2), <img src="../../assets/07e93815e3940c97ea080c5a7013daa81bc9f4231e0c1968aa1e16010aa73227.gif" alt="KCSC image">는 기초지반의 내부마찰각(deg), <img src="../../assets/8da5ab2d868718ca5ec4d69cd2680d9b2fbeab8a6df4619d7599f969c6a0c5fd.gif" alt="KCSC image">은 작용하중상태에 의한 접지면적(m2), <img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">는 기초저면에 작용하는 축력(kN)을 의미한다.
 
@@ -982,7 +984,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (2)현수교의 상부구조의 설계에서 고려해야 할 스프레이포인트의 설계기준 변위는 식 (4.7-2)에 의해 설정하는 것을 원칙으로 한다. 그러나 상부구조 설계 시 추정되는 중력식 앵커리지의 최종 변위가 이를 초과할 것으로 예상되면 식 (4.7-3)에 의해 스프레이포인트의 변위를 상세히 확인하여 상부구조 설계 시 고려하도록 한다. 변위는 하중에 대한 탄성스프링을 이용하여 산정하며, 지진하중이 작용하는 경우에는 지진규모 및 등급 등을 고려하여 산정한다. 스프레이새들 설치 후 작용하는 하중에 의한 크리프변위에는 시공 중 발생한 크리프변위 잔류량도 포함하고 있으므로 주의하여야 한다.
 
-<img src="../../assets/6856f8949f384a9cee44c93190cf71ac5beef8d24dd1e7064ed2bda87a53f2d8.gif" alt="KCSC image">                        (4.7-2)
+$$
+\delta_H = 0.0171 l \tag{4.7-2}
+$$
 
 여기서,
 
@@ -990,7 +994,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 <img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">      = 중앙지간의 길이(m)
 
-<img src="../../assets/77f99c9650b88c49d747bbc4d727b96cfbc577d9ea14faa8193df689871648c4.gif" alt="KCSC image">                      (4.7-3)
+$$
+\delta = \delta_S + \delta_E + \delta_C \tag{4.7-3}
+$$
 
 여기서,
 
@@ -1040,7 +1046,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (5) 터널식 앵커리지부의 활동저항력은 식 (4.7-4)에 의해 산정한다.
 
-<img src="../../assets/8b71f884ce9a6f4b4421a1d65902622e5627aedb7fce0f1603de0cc22edef0b5.gif" alt="KCSC image">                (4.7-4)
+$$
+H_t = W \sin\theta + \mu W \cos\theta + cA \tag{4.7-4}
+$$
 
 여기서,
 
@@ -1062,7 +1070,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 다만, 점착저항력을 제외할 경우 식 (4.7-5)에 의해 산정한다.
 
-<img src="../../assets/03b4b6ed3090e6d3e604198d2962e3abf5a84a9bd7f74e348ec172c0e62203b4.gif" alt="KCSC image">                   (4.7-5)
+$$
+H_t = W \sin\theta + \mu W \cos\theta \tag{4.7-5}
+$$
 
 #### 4.7.4 기타 특수한 형식의 앵커리지 설계
 
@@ -1124,7 +1134,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (3)강관널말뚝의 극한 축방향 압축저항력(<img src="../../assets/e9050f02af4c69b20fe8b80c6bffe09600176fa349569a59409f9b29a3f6e0a4.gif" alt="KCSC image">)은 대표적인 지반조건에 설치된 실물크기의 말뚝이나 축소말뚝에 대한 축방향 재하시험을 실시하여 결정하는 것이 가장 바람직하다. 그러나, 정역학적 저항력 산정공식이 말뚝재하시험에 준하는 정밀도를 갖는 경우나 시험말뚝에 의한 재하시험이 극히 곤란한 경우 다음과 같은 정역학적 저항력 산정식을 사용하여 극한 축방향 압축저항력을 추정할 수 있다. 이 때 사용된 지반의 역학적 특성치는 비교란 시료에 대한 원위치 시험(CPT, PMT, DMT, SPT 등)과 실내 토질시험 결과를 종합적으로 판단하여 산정하여야 한다. 상기의 시험들 중 SPT의 N치를 이용하는 경우 반드시 에너지 효율을 고려하여야 하며, 흙의 상태, 연결봉의 길이, 상재압 등의 영향을 고려한 수정된 N치를 이용하여야 한다.
 
-<img src="../../assets/ae331e4d0c0d43e62eb78a5b8febf629aad37d08ef793b8473fb8e076eb039ec.gif" alt="KCSC image">                  (4.8-1)
+$$
+Q_u = q_B A_l + 1/n_l U_v \sum l_i f_i \tag{4.8-1}
+$$
 
 여기서,
 
@@ -1152,7 +1164,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (3)지반조건에 따른 강관널말뚝의 극한 축방향 인발저항력은 인발재하시험으로부터 결정하는 것이 가장 신뢰성 있는 방법이다. 인발재하시험이 곤란한 경우 지반조사 결과를 근거로 다음과 같은 식을 사용하여 강관널말뚝의 극한 축방향 인발저항력을 추정할 수 있다.
 
-<img src="../../assets/9201008edb3eccc9fff9b5f834a969f2a429703a4cc66b2d70bfa1cb78861017.gif" alt="KCSC image">                     (4.8-2)
+$$
+p_u = 1/n_l U_v \sum l_i f_i \tag{4.8-2}
+$$
 
 여기서,
 

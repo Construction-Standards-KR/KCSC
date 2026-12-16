@@ -160,7 +160,9 @@ captured_blocks_sha256: "4400901c1be616f3f698ae4b21f8d8da0123457bced6b2741cb7cc9
 
 (2)케이블의 공칭피로강도는 다음과 같이 구한다.
 
-<img src="../../assets/73878b6d7ed2e2813f9a8fe4844df8aeea103ffd5dbc69c2d30da2bab3d2e8bd.gif" alt="KCSC image">                      (4.1-1)
+$$
+\gamma(\Delta f) \le (\Delta F)_n \tag{4.1-1}
+$$
 
 여기서,
 

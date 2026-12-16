@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_2 = C_t \\cdot V_1 \\cdot \\left(\\frac{z_2}{z_{G2}}\\right)^{\\alpha_2} , z_2 \\ge z_b \\\\ = C_t \\cdot V_1 \\cdot \\left(\\frac{z_b}{z_{G2}}\\right)^{\\alpha_2} , z_2 < z_b"
+}

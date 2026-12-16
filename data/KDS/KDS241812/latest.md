@@ -160,7 +160,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (1)케이블 교량의 기본풍속 <img src="../../assets/be8236f33e939310d5f21cb51d8338626c189b723ab93501a813c7a1bbdca9ef.gif" alt="KCSC image">는 지표조도구분 Ⅱ인 개활지에서 지상 10m 높이에서의 재현주기 <img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">년에 해당하는 10분 평균 풍속으로 정의한다. 재현주기 <img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">년은 대상 교량의 사용기간 <img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">년을 고려하여 비초과확률 <img src="../../assets/07ad425d19fcc7d2a0e1d8a06b7520d080bffa351f5d6da31ab7465d791ac13d.gif" alt="KCSC image">가 37%에 해당하도록 식 (4.2-1)에 의해 결정할 수 있다.
 
-<img src="../../assets/3538e349be0df21547b02cfde3caed41d5f7b32dbd1bec3d765b5bef13494bee.gif" alt="KCSC image">                     (4.2-1)
+$$
+T = \frac{1}{1 - (P_{NE})^{1/N}} \tag{4.2-1}
+$$
 
 (2)기본 풍속은 대상 교량 가설 지역에서 가까운 지역의 기상관측소에서의 장기 관측 풍속 기록의 연최대풍속 시계열을 극치분석한 결과와 그 인근 지역을 통과한 태풍 기록을 이용한 합리적인 태풍시뮬레이션 기법을 통해 예측한 결과를 비교하여 안전측의 풍속으로 결정한다.
 
@@ -168,11 +170,15 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (4)관측 풍속계 설치 높이의 보정은 식 (4.2-2)에 의해 풍속계 설치 고도 <img src="../../assets/a16218b33b3a158fe44f41b8bde04ac8f987ae5a7c4b3d1b150a001db98f70a5.gif" alt="KCSC image">에서의 관측 풍속 <img src="../../assets/d56f399650917e402653c274350c6183afe2ba62e14dcdeff8787a7229143367.gif" alt="KCSC image">을 지표조도구분 Ⅱ, 지상고도 10m에서의 풍속 <img src="../../assets/0717631a0f712bc79f752840e42246b3582833958079ed8174f4d8fe627b2bc2.gif" alt="KCSC image">로의 변환으로 정의한다.
 
-<img src="../../assets/739dbb4ed12e6a5346e004868bd202dd67e9a7d0d8af409806cdd5542c2a89aa.gif" alt="KCSC image">                (4.2-2)
+$$
+V_2 = C_t \cdot V_1 \cdot \left(\frac{z_2}{z_{G2}}\right)^{\alpha_2} , z_2 \ge z_b \\ = C_t \cdot V_1 \cdot \left(\frac{z_b}{z_{G2}}\right)^{\alpha_2} , z_2 < z_b \tag{4.2-2}
+$$
 
 (5)지표조도계수 <img src="../../assets/bc0adec5a2ac894c13096a7e57bbdfdb9a76d810e83004a8ec4d11e5f6ee5cba.gif" alt="KCSC image">, 경도풍 고도 <img src="../../assets/dac81425e9d0fa49e1466779d0bb4e904085a95be9acc9edeb05afb6ec04c328.gif" alt="KCSC image">, 대기 경계층 최소높이 <img src="../../assets/7e5bca77e025342256a9926e62bb2d9bff79386bc2cb12bb14c45730ea22e935.gif" alt="KCSC image"> 그리고 지표조도길이 <img src="../../assets/1e1a533c223460e261fb2af8c556c1540ea2984b20bcbd3be254419bd4871193.gif" alt="KCSC image">는 관측소 지역에 해당되는 지표조도구분에 대하여 표 4.2-1을 이용하여 결정한다. 또한 식 (4.2-2)에서 <img src="../../assets/09c07dab96efc658f644950534c17673c61d5c7a2674253c25d9b307515bb1ea.gif" alt="KCSC image">는 고도 및 조도 보정계수로 식 (4.2-3)에 의해 계산하며, <img src="../../assets/81ae398e65a353561cd8bb8f867e100e161a773279034147ea56af2a47428015.gif" alt="KCSC image">, <img src="../../assets/26d27be3b0916b1d10f0fec6ffb791d50d53e458eddb101f01865df500c80180.gif" alt="KCSC image">, <img src="../../assets/fff9003e651b60e58cf17af9c5ddc1c0b13db38ad191c86846ae773bddf1462e.gif" alt="KCSC image">는 지표조도구분 Ⅱ, 지상고도 10m 에 해당하는 값을 이용한다.
 
-<img src="../../assets/cfe617e3fd63249291dd7dc41b96dc1f03b384e346dcf5ae7bc55f0e661674da.gif" alt="KCSC image">                       (4.2-3)
+$$
+C_t = \left(\frac{z_{G1}}{z_1}\right)^{\alpha_1} \tag{4.2-3}
+$$
 
 <table><caption>표 4.2-1  지표조도구분에 따른 풍속 프로파일 매개변수 </caption><tbody><tr> <td colspan="2"> 지표조도구분 </td> <td> <img src="../../assets/a95e1a253d6797b2352f5aba016eeba56e5451acc5d1b4776594c88355ec806d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/75d4d2cfc1f12bc2c39c94a83274972bcadbd7a82c76856498d3fd8b433f659a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/28d71c26d9b27fc56654eaf3449c55c6b8b5cc0290cf4075343df34c0084abac.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c63c05065bbf1d41321eb558be42b2ddf95babb03094eb43228360a5fb508d46.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅰ </td> <td> 해상, 해안 </td> <td> 0.12 </td> <td> 500 </td> <td> 5 </td> <td> 0.01 </td></tr><tr> <td> Ⅱ </td> <td> 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 600 </td> <td> 10 </td> <td> 0.05 </td></tr><tr> <td> Ⅲ </td> <td> 수목과 저층건축물이 밀집하여 있는 지역, 중, 고층 건물이 산재하여 있는 지역,  완만한 구릉지 </td> <td> 0.22 </td> <td> 700 </td> <td> 15 </td> <td> 0.3 </td></tr><tr> <td> Ⅳ </td> <td> 중, 고층 건물이 밀집하여 있는 지역, 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 700 </td> <td> 30 </td> <td> 1.0 </td></tr></tbody></table>
 
@@ -202,7 +208,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (1) 한계풍속은 발산진동(플러터, 갤로핑 등)의 검토를 위한 풍속으로 다음과 같다.
 
-<img src="../../assets/d062ffe8518b02defbe9315650679fab82f85035455924a3db9c89736dae99af.gif" alt="KCSC image">                      (4.2-4)
+$$
+V_{cr} > C_{SF} \cdot V_R \tag{4.2-4}
+$$
 
 여기서,
 
@@ -218,7 +226,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (2)다만, 실측이 여의치 않으면 아래의 값을 사용할 수 있다. 즉, 고도 <img src="../../assets/3580f3f87dbd621d6c847480fdec0cf5ed8008836080eb1ff4208fa66ffd72d5.gif" alt="KCSC image">에서 난류의 기류방향(u), 수평방향(v), 수직방향(w) 성분의 난류강도(<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">)는 각 변동성분의 표준편차(<img src="../../assets/a064b03edb2474d34760bc54a092e8a7707214e5228a7acc19d4713eebf49076.gif" alt="KCSC image">)와 평균풍속(<img src="../../assets/ca089a7c5aa909f9e547a3442d740d47bac05cc14ca94a6cea2af66a1f42a268.gif" alt="KCSC image">)의 비율로 다음과 같이 정의된다.
 
-<img src="../../assets/fcc4d1d375de83fcfc97491c6d44d8f0e08886caaf903da72179b1b16978d573.gif" alt="KCSC image">                          (4.2-5)
+$$
+I_i = \frac{\sigma_i}{\bar{V}} \tag{4.2-5}
+$$
 
 (3)고도에 따른 기류방향 난류강도 <img src="../../assets/f2717b760e3d4856a952fa628f9111729691e4e6310057f3607c5e8f8b87a2c9.gif" alt="KCSC image">는 식 (4.2-6)을 사용하여 산정 할 수 있다. 이 때 지표조도계수 <img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">, 최소높이 <img src="../../assets/2a6ca4c73ca1037dd47272429909dd81fa5323d8b59cf49091438cc7acf50a5c.gif" alt="KCSC image"> 그리고 조도길이 <img src="../../assets/d58f7d7965c74b09c103972a879d804f20b08c14b4712d6505c096cd343ada38.gif" alt="KCSC image">는 이 기준 표 4.2-1의 값을 사용한다.
 
@@ -228,7 +238,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 <img src="../../assets/dbaa3c4bbd93fc9a301bdf58a07d3eb728e575d7ec05670a662e33c332b3bf89.gif" alt="KCSC image">
 
-<img src="../../assets/8ed9bfd627c1e715b8a359b39156f8ca16572f337ebfd8c3f9ec57f14a2549c0.gif" alt="KCSC image">                        (4.2-7)
+$$
+I_w = 0.50 \cdot I_u \tag{4.2-7}
+$$
 
 (5)이 때 이 기준 4.2.1에서 언급한 바와 같이 지표조도에 따른 난류 특성을 고려하기 위해 교축 방향의 양쪽 풍향 및 교축 직각 방향의 양쪽 풍향을 각각 고려하여야 한다.
 
@@ -238,7 +250,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (1)케이블 교량에 작용하는 기류방향 단위길이당 정적 풍하중은 식 (4.3-1)에 의하여 구한다.
 
-<img src="../../assets/bcfeea3e9823fd3f6661fe159dab1f91ed0ad7b60bde7205f31bac2735473540.gif" alt="KCSC image">                  (4.3-1)
+$$
+P = \frac{1}{2} \cdot \rho \cdot V_D^2 \cdot C_D \cdot G \cdot B_R \tag{4.3-1}
+$$
 
 여기서,
 
@@ -254,7 +268,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (2)거스트계수는 풍속의 평균성분과 더불어 짧은 시간 동안에 난류 성분에 의한 순간적인 변동에 따른 풍압의 변화를 고려하기 위한 계수이다. 고도 <img src="../../assets/3580f3f87dbd621d6c847480fdec0cf5ed8008836080eb1ff4208fa66ffd72d5.gif" alt="KCSC image">에서의 기류방향 거스트계수는 이 기준 식 (4.2-6)의 난류강도를 사용하여 식 (4.3-2)로부터 구할 수 있다.
 
-<img src="../../assets/d85f05eb75dd8983ecf1aa7c6befeff5b61a4cdd6701d38c5170b36403d2791b.gif" alt="KCSC image">                      (4.3-2)
+$$
+G = 1 + 7 \cdot I_u(z) \tag{4.3-2}
+$$
 
 (3)보강거더에 작용하는 교축방향 풍하중은 일반적으로 재하하지 않지만, 트러스와 같이 구조계의 특성상 영향이 클 것으로 판단되면 교축직각방향 풍하중의 25%를 재하할 수 있다.
 
@@ -350,7 +366,9 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 (1)와류진동은 행어나 경사 케이블에서 발생할 수 있으며, 케이블의 최대변위와 피로문제 등을 검토하여야 한다. 와류 생성 진동수는 아래 식을 사용하여 계산할 수 있다.
 
-<img src="../../assets/3684cbad119767af3f6a16a4feb239a449047f6bdaddbc5fb630dac5fdb3b730.gif" alt="KCSC image">                         (4.8-1)
+$$
+n = S_t \frac{U}{D} \tag{4.8-1}
+$$
 
 여기서,
 

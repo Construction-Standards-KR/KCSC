@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left( \\left[ K_{E_t}^{conv} \\right] + \\bar{K} \\left[ \\bar{K}_G \\right] \\right) \\{ \\bar{\\theta} \\} = \\{ 0 \\}"
+}

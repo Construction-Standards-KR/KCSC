@@ -550,7 +550,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 하중유발피로를 고려하는 경우, 각 구조상세는 다음 조건을 만족시켜야 한다.
 
-<img src="../../assets/73878b6d7ed2e2813f9a8fe4844df8aeea103ffd5dbc69c2d30da2bab3d2e8bd.gif" alt="KCSC image">                      (4.2-1)
+$$
+\gamma(\Delta f) \le (\Delta F)_n \tag{4.2-1}
+$$
 
 여기서,
 
@@ -582,13 +584,19 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ①일정진폭 응력범위에 대한 각 상세별 공칭피로강도는 다음과 같다.
 
-<img src="../../assets/6e8472e543e48d19fbca6da5843e94eb577cd15e5e083e217072ed6e10d03dd0.gif" alt="KCSC image">           (4.2-2)
+$$
+(\Delta F)_n = \left( \frac{N_{TH}}{N} \right)^{\frac{1}{3}} (\Delta F)_{TH} , N \le N_{TH} \tag{4.2-2}
+$$
 
 ②변동진폭 응력범위에 대한 각 상세별 공칭피로강도는 다음과 같다.
 
-<img src="../../assets/6e8472e543e48d19fbca6da5843e94eb577cd15e5e083e217072ed6e10d03dd0.gif" alt="KCSC image">           (4.2-3)
+$$
+(\Delta F)_n = \left( \frac{N_{TH}}{N} \right)^{\frac{1}{3}} (\Delta F)_{TH} , N \le N_{TH} \tag{4.2-3}
+$$
 
-<img src="../../assets/6d4c5a8fe1a32fbd7eebd3dd69ba22cca2b692594be8301285a10df5f0aa7021.gif" alt="KCSC image">           (4.2-4)
+$$
+= \left( \frac{N_{TH}}{N} \right)^{\frac{1}{5}} (\Delta F)_{TH} , N_{TH} \le N \le N_{CL} \tag{4.2-4}
+$$
 
 여기서,
 
@@ -620,7 +628,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ④불연속된 판에 의해 하중을 받고 응력 방향과 수직한 방향으로 필릿용접 또는 부분용입그루브용접 연결된 상세부 모재 및 용접금속에 대한 공칭피로강도는 다음과 같다.
 
-<img src="../../assets/86a520324dd96d3f7723e010d45c1517850c9a0f429ff94ea29ff22e73395ba2.gif" alt="KCSC image">      (4.2-5)
+$$
+(\Delta F)_n = (\Delta F)_n^c \left[ \frac{1.12 - \left( \frac{2a}{t_p} \right) + 1.24 \left( \frac{w}{t_p} \right)}{t_p^{0.167}} \right] \le (\Delta F)_n^c \tag{4.2-5}
+$$
 
 여기서,
 
@@ -710,7 +720,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 개별 부재의 유효좌굴길이는 식 (4.5-2)을 적용하여 산정한다.
 
-<img src="../../assets/6ee787993981a2da59f2a4158e9ee86f460fade908c1e068bc26b55bbe85f01c.gif" alt="KCSC image">                       (4.5-2)
+$$
+L_e = \sqrt{\frac{\pi^2 E I}{K P}} \tag{4.5-2}
+$$
 
 여기서,
 
@@ -740,7 +752,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 개별 부재의 유효좌굴길이는 식 (4.5-4)을 적용하여 산정한다.
 
-<img src="../../assets/c99f8e633a07f1516ea67d33b3c55595d6eceeb4d577e586824cba4c62ebf99d.gif" alt="KCSC image">                      (4.5-4)
+$$
+L_e = \sqrt{\frac{\pi^2 E_t I}{K P}} \tag{4.5-4}
+$$
 
 여기서,
 
@@ -752,7 +766,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 접선탄성계수는 식 (4.5-5)을 이용하여 산정한다.
 
-<img src="../../assets/3f457f3f7365fa26b18a784a2b130c3b4701e81443f88a83158bcdf3e75872b2.gif" alt="KCSC image">                       (4.5-5)
+$$
+E_t = \frac{P_{cr}}{P_{cr,e}} E \tag{4.5-5}
+$$
 
 여기서,
 
@@ -782,7 +798,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 개별 부재의 유효좌굴길이는 식 (4.5-7)을 적용하여 산정한다.
 
-<img src="../../assets/6f3fdec94ad6d6e0a05dbdb2d7e46c7ef8509e553111ccecddcc15931883e830.gif" alt="KCSC image">                   (4.5-7)
+$$
+L_e = \pi \sqrt{\frac{EI}{\bar{K}(P + \Delta P)}} \tag{4.5-7}
+$$
 
 여기서,
 
@@ -790,7 +808,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ②가상축력을 적용한 비탄성좌굴 해석법
 
-<img src="../../assets/fd50dcbfd01529d1a8c824da8da7e47a4340f68d3d734c7fd2f6d8b10576822d.gif" alt="KCSC image">               (4.5-8)
+$$
+\left( \left[ K_{E_t}^{conv} \right] + \bar{K} \left[ \bar{K}_G \right] \right) \{ \bar{\theta} \} = \{ 0 \} \tag{4.5-8}
+$$
 
 여기서,
 
@@ -804,7 +824,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 개별 부재의 유효좌굴길이는 식 (4.5-9)을 적용하여 산정한다.
 
-<img src="../../assets/bcd4b358b953fad159e5e42b1aebce14f9b68ec98cc23f65911d4d17c29d2cac.gif" alt="KCSC image">                   (4.5-9)
+$$
+L_e = \pi \sqrt{\frac{E_t I}{\bar{K} (P + \Delta P)}} \tag{4.5-9}
+$$
 
 ### 4.6 휨을 받는 I형 단면
 
@@ -1160,7 +1182,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ④ 웨브는 식 (4.7-1)의 한계세장비 조건을 만족한다.
 
-<img src="../../assets/6c38dc71de9fbc4cdb9c59a7bbe87094e72b1329a9abf4fe4b6edb8b6aebf761.gif" alt="KCSC image">                    (4.7-1)
+$$
+\frac{2 D_{cp}}{t_w} \le 3.76 \sqrt{\frac{E}{F_{yc}}} \tag{4.7-1}
+$$
 
 여기서,
 
@@ -1194,7 +1218,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 다실(multi-cell)이 아닌 U형박스 및 폐단면박스의 경우 압축플랜지는 극한한계상태에서 다음을 만족해야 한다.
 
-<img src="../../assets/0ebdb9e93ac0be092b84767929af7dafde036d8d2b4fb79f1db7e4eeaa6db89f.gif" alt="KCSC image">                        (4.7-2)
+$$
+f_{bu} \le \phi_f F_{nc} \tag{4.7-2}
+$$
 
 여기서,
 
@@ -1206,7 +1232,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 종방향 리브로 보강된 다실 폐단면거더(multiple-cell closed box)의 압축플랜지는 강도한계상태에서 다음을 만족해야 한다.
 
-<img src="../../assets/5a3b763e6548afd31b9534e67f1deb93c517884df58c6c810164d919a7757631.gif" alt="KCSC image">                        (4.7-3)
+$$
+f_{cu} \le \phi_f F_{nc} \tag{4.7-3}
+$$
 
 여기서,
 
@@ -1216,7 +1244,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 인장플랜지는 다음을 만족해야 한다.
 
-<img src="../../assets/db578dd53bf3e50b72beeb695757a764341b4c7986b442e364bcc2cc4ef54dda.gif" alt="KCSC image">                        (4.7-4)
+$$
+f_{bu} \le \phi_f F_{nt} \tag{4.7-4}
+$$
 
 여기서,
 
@@ -1230,7 +1260,9 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 U형박스의 압축플랜지 공칭 휨저항강도는 다음과 같이 구한다.
 
-<img src="../../assets/7e1f0a3804573f0ac76ee76fac103ae5d0cb9f09c6022beb185aaab9ef817e7a.gif" alt="KCSC image">                       (4.7-5)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{4.7-5}
+$$
 
 여기서,
 
@@ -1242,15 +1274,21 @@ U형박스의 압축플랜지 공칭 휨저항강도는 다음과 같이 구한�
 
 다실(multi-cell)이 아닌 폐단면박스의 압축플랜지 공칭 휨저항강도는 다음과 같이 한다.
 
-<img src="../../assets/1c42ff791f533e9bb649708f0d11f430fde297eb577b5f46371d3322dfa19b88.gif" alt="KCSC image">                      (4.7-6)
+$$
+F_{nc} = R_b R_h F_{yc} \Delta \tag{4.7-6}
+$$
 
 여기서,
 
-<img src="../../assets/1c4a282425d090b4ea83236937e79821a0fd28cb49a46775e5dbb64df9060ba4.gif" alt="KCSC image">                    (4.7-7)
+$$
+\Delta = \sqrt{1 - 3 \left( \frac{f_v}{F_{yc}} \right)^2} \tag{4.7-7}
+$$
 
 <img src="../../assets/0ed41dcf678acaa131e12e38de1b994dc63871f4ee0a5591136239b75458e02f.gif" alt="KCSC image">= 설계하중에 의한 플랜지의 순수비틂 전단응력(MPa)
 
-<img src="../../assets/05ef88184ec6faae4ad613d5db7d82227e478c7ec3fafb3c1ac8000bae23ef8a.gif" alt="KCSC image">                         (4.7-8)
+$$
+= \frac{T}{2 A_0 t_f} \tag{4.7-8}
+$$
 
 여기서,
 
@@ -1274,7 +1312,9 @@ U형박스의 압축플랜지 공칭 휨저항강도는 다음과 같이 구한�
 
 <img src="../../assets/0ed41dcf678acaa131e12e38de1b994dc63871f4ee0a5591136239b75458e02f.gif" alt="KCSC image"> = 설계하중에 의한 플랜지의 St. Venant 전단응력(MPa)
 
-<img src="../../assets/05ef88184ec6faae4ad613d5db7d82227e478c7ec3fafb3c1ac8000bae23ef8a.gif" alt="KCSC image">                        (4.7-11)
+$$
+= \frac{T}{2 A_0 t_f} \tag{4.7-11}
+$$
 
 #### 4.7.8 휨저항강도 - 부모멘트부
 
@@ -1366,11 +1406,15 @@ U형박스의 압축플랜지 공칭 휨저항강도는 다음과 같이 구한�
 
 <img src="../../assets/6fe296eae8414599f25e0a8712c76a60b3d5df690f7b6ba33ecd63bf6397b408.gif" alt="KCSC image">                   (4.7-18c)
 
-<img src="../../assets/1c4a282425d090b4ea83236937e79821a0fd28cb49a46775e5dbb64df9060ba4.gif" alt="KCSC image">                   (4.7-19)
+$$
+\Delta = \sqrt{1 - 3 \left( \frac{f_v}{F_{yc}} \right)^2} \tag{4.7-19}
+$$
 
 <img src="../../assets/0ed41dcf678acaa131e12e38de1b994dc63871f4ee0a5591136239b75458e02f.gif" alt="KCSC image">= 설계하중에 의한 플랜지의 순수비틂 전단응력(MPa)
 
-<img src="../../assets/05ef88184ec6faae4ad613d5db7d82227e478c7ec3fafb3c1ac8000bae23ef8a.gif" alt="KCSC image">                        (4.7-20)
+$$
+= \frac{T}{2 A_0 t_f} \tag{4.7-20}
+$$
 
 <img src="../../assets/83a978f0591a87efd67a1627a4800b8e845ca1e415f102b2b9ccff57d7368960.gif" alt="KCSC image">= 잔류응력을 고려한 상태에서, 플랜지에 공칭항복응력이 발생하는 순간의 플랜지 압축응력 또는 웨브의 최소항복강도 중 작은 값(MPa)
 

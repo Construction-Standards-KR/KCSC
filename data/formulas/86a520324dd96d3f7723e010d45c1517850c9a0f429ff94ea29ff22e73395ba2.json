@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(\\Delta F)_n = (\\Delta F)_n^c \\left[ \\frac{1.12 - \\left( \\frac{2a}{t_p} \\right) + 1.24 \\left( \\frac{w}{t_p} \\right)}{t_p^{0.167}} \\right] \\le (\\Delta F)_n^c"
+}
