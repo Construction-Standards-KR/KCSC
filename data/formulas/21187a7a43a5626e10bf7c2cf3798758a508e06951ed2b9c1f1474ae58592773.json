@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_t \\ge I_{t1} + (I_{t2} - I_{t1}) \\left( \\frac{V_u - \\phi_v V_{cr}}{\\phi_v V_n - \\phi_v V_{cr}} \\right)"
+}

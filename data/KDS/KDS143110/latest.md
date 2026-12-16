@@ -3178,19 +3178,27 @@ $$
 
 <img src="../../assets/890ad6e84487aff8fa319b1d73ca86aa2b1a96c98387bd31e15ccc386a2e3f62.gif" alt="KCSC image"> : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 콘크리트 바닥판의  총 종방향 전단력으로 다음과 같이 구한다. (N)
 
-<img src="../../assets/22185e0b9272bba386837253b707c0d10efae4dbff6a971f8bc89e13051ce383.gif" alt="KCSC image">                     (4.3-211)
+$$
+P_T = P_p + P_n \tag{4.3-211}
+$$
 
 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 내측 지점부의 콘크리트 바닥판의 총 종방향 전단력으로 다음 중 작은 값을 취한다(N).
 
-<img src="../../assets/6004627776ca684a6553a27b16f7fc913d24f803627f0d1732bd87909b2f88c9.gif" alt="KCSC image">           (4.3-212)
+$$
+P_{1n} = F_{yw} D t_w + F_{yt} b_{ft} t_{ft} + F_{yc} b_{fc} t_{fc} \tag{4.3-212}
+$$
 
 또는
 
-<img src="../../assets/fa902e6773b82de39500959b5fb30bdb6c052db98b9beabc5614fc16708ff1a7.gif" alt="KCSC image">                    (4.3-213)
+$$
+P_{2n} = 0.45 f_c' b_s t_s \tag{4.3-213}
+$$
 
 <img src="../../assets/6b330b2490349189e37116be7310d0e41ac35d100d8d54cef02574033ca0859f.gif" alt="KCSC image"> : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이에 위치한 콘크리트 바닥판의 총 반경방향 전단력으로 다음과 같이 구한다.  (N)
 
-<img src="../../assets/161147fbe5f3cebfea1d29da9f7b70e46f09d0155f76f535cb76f274be282e07.gif" alt="KCSC image">                      (4.3-214)
+$$
+F_T = P_T \frac{L_n}{R} \tag{4.3-214}
+$$
 
 여기서, <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이 (mm)
 
@@ -3202,7 +3210,9 @@ $$
 
 ①  콘크리트 바닥판 내에 매입된 스터드 전단연결재 1개의 공칭전단강도는 다음과 같다. 단, 아래 강도식은 스터드의 직경이 25 mm 이하이고 최소인장강도가 500 MPa 이하인 경우에 적용한다.
 
-<img src="../../assets/ef8a8197d7911c6c2264add5c0696747128abca577bb8be8bc228a9f2fdea17d.gif" alt="KCSC image">              (4.3-215)
+$$
+Q_n = 0.27 d^2 \sqrt{f_c' E_c} \le 0.8 A_{sc} F_u \tag{4.3-215}
+$$
 
 여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 스터드의 직경 (mm)
 
@@ -3214,7 +3224,9 @@ $$
 
 ②  콘크리트에 매립된 ㄷ형강 전단연결재의 공칭전단강도는 다음과 같다.
 
-<img src="../../assets/f3ed97fcd96f7a5e2a77a1a8eb99b81443ccd34a362fb4f92102a8c72273bb48.gif" alt="KCSC image">              (4.3-216)
+$$
+Q_n = 0.3 (t_f + 0.5 t_w) L_c \sqrt{f_c' E_c} \tag{4.3-216}
+$$
 
 여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지두께 (mm)
 
@@ -3238,11 +3250,15 @@ $$
 
 돌출폭 <img src="../../assets/bff7a59968f873321dab91b905aecff06ccd05e75ee91435f7884a06770156bf.gif" alt="KCSC image">는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/e2dd6d5c2844d038e09ff4dfdd6911c54e49ab844629acc90ecc28a702c3e63d.gif" alt="KCSC image">                      (4.3-217)
+$$
+b_t \ge 50 + \frac{D}{30} \tag{4.3-217}
+$$
 
 그리고
 
-<img src="../../assets/923d7e34f3504e2c98f4f9b03d9400a5bc09fbf54d2ea83003654e542ce48d2c.gif" alt="KCSC image">                    (4.3-218)
+$$
+16 t_p \ge b_t \ge b_f / 4 \tag{4.3-218}
+$$
 
 여기서, <img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> : I-단면의 경우, 가장 넓은 압축플랜지의 전폭; U-형단면의 경우, 가장 넓은 압축플랜지의 전폭; 폐단면 박스거더의 경우 <img src="../../assets/edc731e19c7af9a3de98e9cd8f018c5b9fa44af4929346678cea404822f5af78.gif" alt="KCSC image"> 제한치는 적용되지 않는다. (mm)
 
@@ -3252,23 +3268,37 @@ $$
 
 ①  수직보강재 양쪽 웨브에서 전단력 <img src="../../assets/83e9c744a793c90a459710e3c21971f2538a13bdca2d7847bbb77eeea84c3438.gif" alt="KCSC image">가 설계전단좌굴강도 <img src="../../assets/5404884622dcd0d0b56e81c124f30e0e162f444ab724dce557ac8e139386d61d.gif" alt="KCSC image">보다 크지 않은 경우, 수직보강재의 단면2차모멘트 <img src="../../assets/f0f9e3ccf210aef475d12f9d24b7a386351095d9ea6619334d4d38aa19e29f5d.gif" alt="KCSC image">는 다음 값 중 작은 값을 만족해야 한다.
 
-<img src="../../assets/f42633db323e199cde2f4760dce3120e20467aeb4e1e0d0eee566b057a418ec0.gif" alt="KCSC image">                        (4.3-219)
+$$
+I_t \ge I_{t1} \tag{4.3-219}
+$$
 
 그리고
 
-<img src="../../assets/1b7a529a4c1799965175e06f3ddab6109263abc4219219b202bf1bffdeab5c7f.gif" alt="KCSC image">                        (4.3-220)
+$$
+I_t \ge I_{t2} \tag{4.3-220}
+$$
 
 여기서,
 
-<img src="../../assets/6a4b2377bb19c9835d151b74f77a52cbbadfdfe702b079fc14eef679f5c01f79.gif" alt="KCSC image">        (4.3-221)
+$$
+I_{t1} = b t_w^3 J \tag{4.3-221}
+$$
 
-<img src="../../assets/c92272de02163df090f60a4519611296a3e274d49b8e1706fa15c92604a0bd9e.gif" alt="KCSC image">     (4.3-222)
+$$
+I_{t2} = \frac{D^4 \rho_t^{1.3}}{40} \left( \frac{F_{yw}}{E} \right)^{1.5} \tag{4.3-222}
+$$
 
-<img src="../../assets/f51c78cad52e8e919d98db8a1d2f825aadb009bbf49666ccf3aa901a189744e2.gif" alt="KCSC image">   (4.3-223)
+$$
+J = \frac{2\cdot 5}{(d_0 / D)^2} - 2\cdot 0 \ge 0\cdot 5 \tag{4.3-223}
+$$
 
-<img src="../../assets/cc969eb7236637297fd7e6592fa569ce8c1eb5c1c5e8b7b50156ecf4e2b9f19f.gif" alt="KCSC image">       (4.3-224)
+$$
+F_{crs} = \frac{0\cdot 31 E}{\left(\frac{b_t}{t_p}\right)^2} \le F_{ys} \tag{4.3-224}
+$$
 
-<img src="../../assets/a15c5697c27b85acc8e2e98278dd1552c9a8639373984b001544310b0940694d.gif" alt="KCSC image">      (4.3-225)
+$$
+V_{cr} = C V_p \tag{4.3-225}
+$$
 
 $$
 V_p = 0.58 F_{yw} D t_w \tag{4.3-226}
@@ -3304,17 +3334,23 @@ $$
 
 가. <img src="../../assets/d4c29b68309b26b3d43612c0f30dadcef120190c4c6d5e3c9eb154d260f4c65b.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/21187a7a43a5626e10bf7c2cf3798758a508e06951ed2b9c1f1474ae58592773.gif" alt="KCSC image">            (4.3-227)
+$$
+I_t \ge I_{t1} + (I_{t2} - I_{t1}) \left( \frac{V_u - \phi_v V_{cr}}{\phi_v V_n - \phi_v V_{cr}} \right) \tag{4.3-227}
+$$
 
 나. 그 밖의 경우
 
-<img src="../../assets/1b7a529a4c1799965175e06f3ddab6109263abc4219219b202bf1bffdeab5c7f.gif" alt="KCSC image">                        (4.3-228)
+$$
+I_t \ge I_{t2} \tag{4.3-228}
+$$
 
 여기서, <img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> : 4.3.3.1.9.3에 규정된 전단좌굴강도와 사인장강도의 조합공칭강도로 산정한 인접 웨브 패널의 공칭전단강도 중 작은 값 (N)
 
 다. 수평보강재가 있는 경우, 수직보강재는 또한 다음 조건을 만족해야 한다.
 
-<img src="../../assets/9d50fbc6fb24dc1027b6f8bb0cd20b4e281a27030bd76137e663eb057a8c2f91.gif" alt="KCSC image">                   (4.3-229)
+$$
+I_t \ge \left( \frac{b_t}{b_l} \right) \left( \frac{D}{3\cdot 0 d_0} \right) I_l \tag{4.3-229}
+$$
 
 여기서, <img src="../../assets/f1888e84a53c5aed0d8d927afb759ab6ce3d07046dd645ac9b6d969db603073e.gif" alt="KCSC image"> : 수직보강재의 돌출폭 (mm)
 
@@ -3336,7 +3372,9 @@ $$
 
 지압보강재의 돌출폭 <img src="../../assets/bff7a59968f873321dab91b905aecff06ccd05e75ee91435f7884a06770156bf.gif" alt="KCSC image">는 다음의 조건을 만족해야 한다.
 
-<img src="../../assets/9b94c25c70a5777b6f9a0f5a23eb7961479c904f73872a4046047146e65e57e1.gif" alt="KCSC image">                    (4.3-230)
+$$
+b_t \le 0\cdot 48 t_p \sqrt{\frac{E}{F_{ys}}} \tag{4.3-230}
+$$
 
 여기서, <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 지압보강재의 최소항복강도 (MPa)
 
@@ -3346,13 +3384,17 @@ $$
 
 설계지압강도는 다음과 같이 구한다.
 
-<img src="../../assets/c4701150d99c66c321e83a803a73f05e4fea7b85a0e1785f2e8108ad2734ae37.gif" alt="KCSC image">                    (4.3-231)
+$$
+(R_{sb})_r = \phi_b (R_{sb})_n \tag{4.3-231}
+$$
 
 여기서, <img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"> : 지압에 대한 강도저항계수
 
 <img src="../../assets/9fe932e132ada5fe6b2890305a4e9eb3433e9494ae12ed77a0f29a980c6424cd.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 지압보강재의 공칭지압강도 (N)
 
-<img src="../../assets/1691cd0eb37e3c37d66175de12151a55de60058d56946b7aabb0b57198ed8e41.gif" alt="KCSC image">  (4.3-232)
+$$
+= 1\cdot 4 A_{pn} F_{ys} \tag{4.3-232}
+$$
 
 <img src="../../assets/95598a9561ff6f6708fb9a1c2f6c21adbe3d513a24250e1f014feb505f2d5074.gif" alt="KCSC image"> : 웨브 용접면으로부터 돌출된 지압보강재의 단면적으로서 플랜지 연단 위의 돌출부는 포함하지 않는다. (mm2)
 
@@ -3382,7 +3424,9 @@ $$
 
 ②  강도한계상태에서의 설계하중과 시공성을 검토할 때 수평보강재의 휨응력 <img src="../../assets/93c0777edcb49b4ee8b3669f43ea3d569ac7821941a5c79279f64396bf8d3074.gif" alt="KCSC image">는 다음 식을 만족해야 한다.
 
-<img src="../../assets/3150ff40694b33a8a6f00a5a88ce5a9709376ca4f0077926aa831a58b483bf97.gif" alt="KCSC image">                      (4.3-233)
+$$
+f_s \le \phi_f R_h F_{ys} \tag{4.3-233}
+$$
 
 여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -3394,7 +3438,9 @@ $$
 
 수평보강재의 돌출폭 <img src="../../assets/ec7ba70e9e9fe00f9bd41105f27a2d58d06369f65ed5a5f7b74088a0500e6492.gif" alt="KCSC image">은 다음 조건을 만족해야 한다.
 
-<img src="../../assets/5b6a54bc737470d608b54313f145528deff943a6b80122fec4796f5b0370d26c.gif" alt="KCSC image">                    (4.3-234)
+$$
+b_l \le 0\cdot 48 t_s \sqrt{\frac{E}{F_{ys}}} \tag{4.3-234}
+$$
 
 여기서, <img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 보강재의 두께 (mm)
 
@@ -3402,25 +3448,35 @@ $$
 
 수평보강재는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/a81b6412da6ea8e722db34cd11fd365da343cb60068c7d0f7c9789c9cce5b9e1.gif" alt="KCSC image">               (4.3-235)
+$$
+I_l = D t_w^3 \left[ 2\cdot 4 \left( \frac{d_0}{D} \right)^2 - 0\cdot 13 \right] \beta \tag{4.3-235}
+$$
 
 그리고
 
-<img src="../../assets/a5363b279b70f6ac8dfb6742da1486d24e59cfeab0e7d9d4bac1455e307adad5.gif" alt="KCSC image">                  (4.3-236)
+$$
+r \ge \frac{0\cdot 16 d_0 \sqrt{\frac{F_{ys}}{E}}}{\sqrt{1 - 0\cdot 6 \frac{F_{yc}}{R_h F_{ys}}}} \tag{4.3-236}
+$$
 
 여기서 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> : 다음과 같이 계산된 수평보강재 휨강성을 위한 곡률보정계수
 
 ①  수평보강재가 곡률중심의 반대편 웨브면에 설치된 경우
 
-<img src="../../assets/17f9fb81ca0791d78f96a28f26e0352a18bc4ca30b66dc5e352a5635d8379f79.gif" alt="KCSC image">                       (4.3-237)
+$$
+\beta = \frac{Z}{6} + 1 \tag{4.3-237}
+$$
 
 ②  수평보강재가 곡률중심 쪽 웨브면에 설치된 경우
 
-<img src="../../assets/87bc49dff0a1ac35e92deaf482edfcaa3cf4246258bebfe213b82ca1a57017d7.gif" alt="KCSC image">                       (4.3-238)
+$$
+\beta = \frac{Z}{12} + 1 \tag{4.3-238}
+$$
 
 <img src="../../assets/7b4b2a9e7e57b7751d5308c87cc1d0c06b5a59ed90aa9113c1cad06239bd715b.gif" alt="KCSC image"><img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image">곡률인자
 
-<img src="../../assets/c9aa88e5d135d9b8dc2329bf4bc47a8e47bead1ebcef22a1778046a0224ea9f4.gif" alt="KCSC image">                  (4.3-239)
+$$
+= \frac{0.95 d_0^2}{R t_w} \le 12 \tag{4.3-239}
+$$
 
 여기서, <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 수직보강재 간격 (mm)
 
@@ -3436,7 +3492,9 @@ $$
 
 (1) 부재에 덧붙여지는 각 덮개판의 길이 <img src="../../assets/40cc5a9d05ed16c96a043aa59f68d7b6dfd78dad96b39ba3f3e88838156c2cdb.gif" alt="KCSC image">(mm)는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/14b8f6979d5d8c985a108681c005dbe8d2a50953fb382671e9a66c2b3e0f9eb5.gif" alt="KCSC image">                     (4.3-240)
+$$
+L_{cp} \ge 2 d + 900 \tag{4.3-240}
+$$
 
 여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 강재 단면의 전체높이 (mm)
 
@@ -3492,7 +3550,9 @@ $$
 
 (2) 단일 박스단면, 곡선교의 다중 박스단면과 박스플랜지 전체가 유효하지 않는 단면인 경우, 휨전단과 순수비틀림에 의한 전단의 영향을 고려해야 한다. 강도한계상태에서 계수하중에 의한 박스플랜지의 순수비틀림 전단응력은 플랜지의 계수비틀림 전단강도 <img src="../../assets/8eabe9717ae67f84a68752cca65a0ae11fbdd2ebdc2a8acc17351c5d9a48980c.gif" alt="KCSC image">을 초과할 수 없다. <img src="../../assets/8eabe9717ae67f84a68752cca65a0ae11fbdd2ebdc2a8acc17351c5d9a48980c.gif" alt="KCSC image">은 다음과 같이 산정한다.
 
-<img src="../../assets/2ee6626929a460628e7a6214633d6be7890c03940180114d05b0944363304b5d.gif" alt="KCSC image">                    (4.3-241)
+$$
+F_{vr} = 0.75 \phi_v \frac{F_{yf}}{\sqrt{3}} \tag{4.3-241}
+$$
 
 여기서,  <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항
 
@@ -3600,15 +3660,21 @@ $$
 
 (4) 주요 시공단계 검토에서 비합성 박스거더 인장플랜지 및 연속적으로 횡지지된 인장 또는 압축플랜지는 다음을 만족해야 한다.
 
-<img src="../../assets/b585bbccea895f7bc5d3685d1e0bd6ffab0879248668c1a30b12c766b71266e6.gif" alt="KCSC image">                    (4.3-249)
+$$
+f_{bu} \le \phi_f R_h F_{yf} \Delta \tag{4.3-249}
+$$
 
 여기서,
 
-<img src="../../assets/daed98e3c265f2cd7b1e1e413b3b35dbe34880c1c4a204e78dbfe8b9a21e0d4c.gif" alt="KCSC image">                   (4.3-250)
+$$
+\Delta = \sqrt{1 - 3 \left(\frac{f_v}{F_{yf}}\right)^2} \tag{4.3-250}
+$$
 
 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> : 고려 중인 단면에서 계수하중에 의한 플랜지의 순수비틀림에 의한 전단응력 (MPa)
 
-<img src="../../assets/e8a39e32120659659e1dac3a7468984b7e18846cebc27114c342e276ad953641.gif" alt="KCSC image">    (4.3-251)
+$$
+= \frac{T}{2 A_0 t_f} \tag{4.3-251}
+$$
 
 여기서, <img src="../../assets/0f75be58948579953364633f3a72acd341246fc448f0dfc3417751359155f278.gif" alt="KCSC image"> : 박스거더 단면의 폐합단면적 (mm2)
 
@@ -3710,7 +3776,9 @@ $$
 
 강도한계상태에서 단면은 다음을 만족해야 한다.
 
-<img src="../../assets/24badd7f4fea320429d679906f6adb166feb8c8bfe43db32fcecc2529f1c310a.gif" alt="KCSC image">                      (4.3-253)
+$$
+M_u \le \phi_f M_n \tag{4.3-253}
+$$
 
 여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image">: 휨에 대한 강도저항계수
 
@@ -3740,7 +3808,9 @@ $$
 
 ② 인장플랜지는 다음을 만족해야 한다.
 
-<img src="../../assets/c52b128e826b00015fcc7545d702f0565db9ff92219d0ebf98bd34f31bd0903f.gif" alt="KCSC image">                      (4.3-255)
+$$
+f_{bu} \le \phi_f F_{nt} \tag{4.3-255}
+$$
 
 여기서,  <img src="../../assets/13d6a68f690d499537ee33cfddf42c2f6217d243e97ad3fe1055a8c4ff8a16bd.gif" alt="KCSC image"> : 4.3.3.2.7.2(2)에 규정된 인장플랜지의 공칭휨강도 (MPa)
 
@@ -3760,11 +3830,15 @@ $$
 
 ② 폐단면 박스의 압축플랜지 공칭휨강도는 다음과 같이 구한다.
 
-<img src="../../assets/f10c68c62220715afe4e7fb422f80a8645e1a5f4516e581c1ab25aaa65d748aa.gif" alt="KCSC image">                    (4.3-257)
+$$
+F_{nc} = R_b R_h F_{yc} \Delta \tag{4.3-257}
+$$
 
 여기서,
 
-<img src="../../assets/a9bcef2fa6557fc09d1acdbf34c422df11dfa6d17d5b967b174e8f67d7b2be9a.gif" alt="KCSC image">        (4.3-258)
+$$
+\Delta = \sqrt{1 - 3 \left(\frac{f_v}{F_{yc}}\right)^2} \tag{4.3-258}
+$$
 
 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 계수하중에 의한 플랜지의 순수비틀림 전단응력 (MPa)
 
@@ -3808,7 +3882,9 @@ $$
 
 강도한계상태에서 다음의 규정을 만족해야 한다.
 
-<img src="../../assets/c52b128e826b00015fcc7545d702f0565db9ff92219d0ebf98bd34f31bd0903f.gif" alt="KCSC image">                      (4.3-264)
+$$
+f_{bu} \le \phi_f F_{nt} \tag{4.3-264}
+$$
 
 여기서,  <img src="../../assets/13d6a68f690d499537ee33cfddf42c2f6217d243e97ad3fe1055a8c4ff8a16bd.gif" alt="KCSC image"> : 4.3.3.2.8.3에 규정된 인장플랜지의 공칭휨강도 (MPa)
 
@@ -3860,7 +3936,9 @@ $$
 
 <img src="../../assets/996151060bd6c969d31703cae28b900257c2eb377114ada6807ac0d66f936570.gif" alt="KCSC image">                                                         (4.3-274)
 
-<img src="../../assets/a9bcef2fa6557fc09d1acdbf34c422df11dfa6d17d5b967b174e8f67d7b2be9a.gif" alt="KCSC image">                                               (4.3-275)
+$$
+\Delta = \sqrt{1 - 3 \left(\frac{f_v}{F_{yc}}\right)^2} \tag{4.3-275}
+$$
 
 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 계수하중에 의한 플랜지의 순수비틀림 전단응력 (MPa)
 
