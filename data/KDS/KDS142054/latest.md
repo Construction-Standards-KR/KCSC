@@ -160,77 +160,77 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ∙$`N_p`$ : 균열 콘크리트에서 인장을 받는 단일 앵커의 뽑힘강도, N
 
-∙<img src="../../assets/4f54e2c2d759660570787fa1fbf602a40481484fc7c4c4167cc9bde10c9cb741.gif" alt="KCSC image"> : 인장을 받는 단일 앵커의 공칭뽑힘강도, N
+∙$`N_{pn}`$ : 인장을 받는 단일 앵커의 공칭뽑힘강도, N
 
-∙<img src="../../assets/7a797a0d5c2460b56a3c94dc84a9193ccf986904a9e40d6a4b3830a7b20c3e93.gif" alt="KCSC image"> : 인장을 받는 단일 앵커 또는 앵커 그룹에서 개별 앵커의 공칭강재강도, N
+∙$`N_{sa}`$ : 인장을 받는 단일 앵커 또는 앵커 그룹에서 개별 앵커의 공칭강재강도, N
 
-∙<img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image"> : 단일 앵커의 공칭측면파열강도, N
+∙$`N_{sb}`$ : 단일 앵커의 공칭측면파열강도, N
 
-∙<img src="../../assets/ee46c5503138f0ce9bba7b8ba51fff3c855bebc6fb45c0c0f09e599e976441e9.gif" alt="KCSC image"> : 앵커 그룹의 공칭측면파열강도, N
+∙$`N_{sbg}`$ : 앵커 그룹의 공칭측면파열강도, N
 
-∙<img src="../../assets/bca7da77530b87782e9213f1cdb02704833a38df7343b3d29e2b11beac40b623.gif" alt="KCSC image"> : 단일 앵커 또는 앵커 그룹에서 개별 앵커의 계수 인장하중, N
+∙$`N_{ua}`$ : 단일 앵커 또는 앵커 그룹에서 개별 앵커의 계수 인장하중, N
 
-∙<img src="../../assets/54b7287e19a6bba9f42cd6a71899fe69ed0f4992eddc6ad62ad0e678cadba91c.gif" alt="KCSC image"> : 앵커 그룹의 계수 인장하중, N
+∙$`N_{ua,g}`$ : 앵커 그룹의 계수 인장하중, N
 
-∙<img src="../../assets/1f951ded378e6465c0e0e739faa105459829bae83c0551cd7717d15e12fb24b6.gif" alt="KCSC image"> : 앵커 그룹에서 가장 큰 응력이 작용되는 앵커의 계수 인장하중, N
+∙$`N_{ua,i}`$ : 앵커 그룹에서 가장 큰 응력이 작용되는 앵커의 계수 인장하중, N
 
-∙<img src="../../assets/2aac6ad87d1ca46be19257f742c85d8d7feb285d85759762acfcff4ac52efa25.gif" alt="KCSC image"> : 계수 지속 인장하중, N
+∙$`N_{ua,s}`$ : 계수 지속 인장하중, N
 
 ∙$`s`$ : 앵커 중심 간격, mm
 
 ∙$`V_b`$ : 균열 콘크리트에서 전단을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도, N
 
-∙<img src="../../assets/e763974143b44d2ae2f3c373ae6d8d8f74501578506fa4363494aa7d6979fdb2.gif" alt="KCSC image"> : 전단을 받는 단일 앵커의 공칭콘크리트 브레이크아웃강도, N
+∙$`V_{cb}`$ : 전단을 받는 단일 앵커의 공칭콘크리트 브레이크아웃강도, N
 
-∙<img src="../../assets/270f4079f739c8a289f518d0f9e4ed54df37aefc8437312f6c689a6bed851629.gif" alt="KCSC image"> : 전단을 받는 앵커 그룹의 공칭콘크리트 브레이크아웃강도, N
+∙$`V_{cbg}`$ : 전단을 받는 앵커 그룹의 공칭콘크리트 브레이크아웃강도, N
 
-∙<img src="../../assets/92a4df010f950847d133cc8616a2ffa74ce8cb7e4b040dd42bb136846b8d62be.gif" alt="KCSC image"> : 단일 앵커의 공칭콘크리트 프라이아웃강도, N
+∙$`V_{cp}`$ : 단일 앵커의 공칭콘크리트 프라이아웃강도, N
 
-∙<img src="../../assets/db83aa79e19021d5afb498cfdde0ae4318183ec76bf385945c3982311982e34a.gif" alt="KCSC image"> : 앵커 그룹의 공칭콘크리트 프라이아웃강도, N
+∙$`V_{cpg}`$ : 앵커 그룹의 공칭콘크리트 프라이아웃강도, N
 
 ∙$`V_n`$ : 공칭전단강도, N
 
 ∙$`V_{sa}`$ : 전단을 받는 단일 앵커 또는 앵커 그룹의 개별 앵커에서 강재강도가 지배하는 경우의 공칭전단강도, N
 
-∙<img src="../../assets/8cb9afda4072762e5985d854c367bff3c892a5c8ce891f1f84d1961511f9ede7.gif" alt="KCSC image"> : 단일 앵커 또는 앵커 그룹에 작용하는 계수전단하중, N
+∙$`V_{ua}`$ : 단일 앵커 또는 앵커 그룹에 작용하는 계수전단하중, N
 
-∙<img src="../../assets/041d9a8a1b1aadacdf8ec90e41242cc4953769cf09cc9f9d012254fceeb7b1e5.gif" alt="KCSC image"> : 앵커 그룹의 계수 전단하중, N
+∙$`V_{ua,\mathfrak{A}}`$ : 앵커 그룹의 계수 전단하중, N
 
-∙<img src="../../assets/00aca6ddf0ef0c86c9d6765334481713a224590aba685182a886e50faf15b8e4.gif" alt="KCSC image"> : 앵커 그룹에서 가장 큰 응력이 작용되는 앵커의 계수 전단하중, N
+∙$`V_{ua,i}`$ : 앵커 그룹에서 가장 큰 응력이 작용되는 앵커의 계수 전단하중, N
 
 ∙$`\lambda`$ : 보통중량콘크리트와 같은 압축강도를 갖는 경량콘크리트의 저감된 물성을 고려한 수정계수
 
-∙<img src="../../assets/6a93f65c8d9aba7cbf33b1cdfab11547068078c8081caf890ef0f976b9b3f655.gif" alt="KCSC image"> : 앵커 강도 설계에서 경량콘크리트의 저감된 물성을 고려한 수정계수
+∙$`\lambda_a`$ : 앵커 강도 설계에서 경량콘크리트의 저감된 물성을 고려한 수정계수
 
-∙<img src="../../assets/4b90234a2d184c4e37ea4b3b1006faf9643ddf665be944e967b02159fd747d88.gif" alt="KCSC image"> : 균열콘크리트에 사용된 부착식 앵커의 특성부착강도, MPa
+∙$`\bar{\tau}_{cs}`$ : 균열콘크리트에 사용된 부착식 앵커의 특성부착강도, MPa
 
-∙<img src="../../assets/365723d01e74b28a63524c2174c04cc732e987388fe5bc944d46d1e168028e46.gif" alt="KCSC image"> : 비균열콘크리트에 사용된 부착식 앵커의 특성부착강도, MPa
+∙$`\bar{\tau}_{uncs}`$ : 비균열콘크리트에 사용된 부착식 앵커의 특성부착강도, MPa
 
 ∙$`\hat{\phi}`$ : 강도감소계수
 
-∙<img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image"> : 균열 유무에 따른 인장강도에 대한 수정계수
+∙$`\psi_{c,N}`$ : 균열 유무에 따른 인장강도에 대한 수정계수
 
-∙<img src="../../assets/957888561ece31166875d26c28c12c539415af1339517eeb23a9f5481107fc99.gif" alt="KCSC image"> : 균열 유무에 따른 앵커뽑힘강도에 대한 수정계수
+∙$`\psi_{c,P}`$ : 균열 유무에 따른 앵커뽑힘강도에 대한 수정계수
 
-∙<img src="../../assets/b142e7d6e5990f2bf46a3b98d0ffe4b50afeb082de797446c39742befe06c534.gif" alt="KCSC image"> : 콘크리트 균열 및 보조철근의 유무에 따른 전단강도에 대한 수정계수
+∙$`\psi_{c,V}`$ : 콘크리트 균열 및 보조철근의 유무에 따른 전단강도에 대한 수정계수
 
-∙<img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image"> : 설치 시 쪼갬인장응력을 고려하여, 후설치앵커를 보조철근 없이 비균열 콘크리트에 사용하기 위한 인장강도에 대한 수정계수
+∙$`\psi_{cp,N}`$ : 설치 시 쪼갬인장응력을 고려하여, 후설치앵커를 보조철근 없이 비균열 콘크리트에 사용하기 위한 인장강도에 대한 수정계수
 
-∙<img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image"> : 설치 시 쪼갬인장응력을 고려하여, 부착식 앵커를 보조철근 없이 비균열 콘크리트에 사용하기 위한 인장강도에 대한 수정계수
+∙$`\psi_{cp,Na}`$ : 설치 시 쪼갬인장응력을 고려하여, 부착식 앵커를 보조철근 없이 비균열 콘크리트에 사용하기 위한 인장강도에 대한 수정계수
 
-∙<img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image"> : 앵커가 편심하중을 받는 경우의 인장강도에 대한 수정계수
+∙$`\psi_{ec,N}`$ : 앵커가 편심하중을 받는 경우의 인장강도에 대한 수정계수
 
-∙<img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image"> : 부착식 앵커가 편심하중을 받는 경우의 인장강도에 대한 수정계수
+∙$`\psi_{ec,Na}`$ : 부착식 앵커가 편심하중을 받는 경우의 인장강도에 대한 수정계수
 
-∙<img src="../../assets/479ccf108778805d9ecedfbb59a2d6539d2094b871e9fb5faa828e8bdc768ae2.gif" alt="KCSC image"> : 부착식 앵커에서 연단거리 영향에 따른 인장강도에 대한 수정계수
+∙$`\psi_{ed,Na}`$ : 부착식 앵커에서 연단거리 영향에 따른 인장강도에 대한 수정계수
 
-∙<img src="../../assets/1030dda23a642fdc154e4c6734c4aa0febff00c998c6814b4a8acd55f22f67a5.gif" alt="KCSC image"> : 앵커 그룹이 편심하중을 받는 경우의 전단강도에 대한 수정계수
+∙$`\psi_{ec,V}`$ : 앵커 그룹이 편심하중을 받는 경우의 전단강도에 대한 수정계수
 
-∙<img src="../../assets/2f4f6e21138c7cf33e98b7bccdaae65da21082a8f4c40fca97c3147cbe1d32fb.gif" alt="KCSC image"> : 연단거리 영향에 따른 인장강도에 대한 수정계수
+∙$`\psi_{ed,N}`$ : 연단거리 영향에 따른 인장강도에 대한 수정계수
 
-∙<img src="../../assets/579dabb941a51bef4cc2ffed1893869472fbbfe40357518b0166747da8461e26.gif" alt="KCSC image"> : 연단거리 영향에 따른 전단강도에 대한 수정계수
+∙$`\psi_{ed,V}`$ : 연단거리 영향에 따른 전단강도에 대한 수정계수
 
-∙<img src="../../assets/0b22657a96368df85e6d27975ea9637bc5771674bbea527c4bbd00187f768c9b.gif" alt="KCSC image"> : <img src="../../assets/5ced63622257cd57db7a1d4570ff56b6eb8be1f6b20f90c692e7b56b018f9e03.gif" alt="KCSC image">인 콘크리트 부재에 설치된 앵커의 전단강도에 대한 수정계수
+∙$`\psi_{h,V}`$ : $`h_a < 1.5 c_{a1}`$인 콘크리트 부재에 설치된 앵커의 전단강도에 대한 수정계수
 
 ∙$`\Omega_0`$ : 시설물별 기준에 따른 지진하중에 대한 시스템초과강도계수
 
@@ -262,19 +262,19 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장에 의한 콘크리트 브레이크아웃파괴</td>
 <td>
-3<img src="../../assets/db593da069afc49bdea3a50cd442f386b9c5d0908e5ecdfc50e64a5e058c2540.gif" alt="KCSC image"></td>
+3<code>h_{ef}</code></td>
 </tr>
 <tr>
 <td>
 인장에 의한 부착 파괴</td>
 <td>
-2<img src="../../assets/54c0f2fcb48094840bb9259af4b1813c10cf01e54fcc5931de46795dd07f293e.gif" alt="KCSC image"></td>
+2<code>c_{Na}</code></td>
 </tr>
 <tr>
 <td>
 전단에 의한 콘크리트 브레이크아웃파괴</td>
 <td>
-3<img src="../../assets/2b8ca983278f5d02300f9b183faaee1da3ae97221ed4b6a9d5bef8e33add4612.gif" alt="KCSC image"></td>
+3<code>c_{a1}</code></td>
 </tr>
 <tr>
 <td colspan="2">
@@ -291,7 +291,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ② 이 기준의 규정은 지진력에 대한 콘크리트 구조물의 소성힌지영역의 앵커설계에는 적용하지 않는다.
 
-③ 후설치앵커를 지진하중에 대해 사용하기 위해서는 해당 시험방법에 따라 검증하여야 한다. 확장 및 언더컷앵커의 뽑힘강도 $`N_p`$와 강재의 전단강도 $`V_{sa}`$는 해당 시험방법의 모의 지진 실험 결과에 근거하여야 한다. 부착식 앵커의 경우에는 강재의 전단강도 $`V_{sa}`$ 와 특성부착강도 <img src="../../assets/365723d01e74b28a63524c2174c04cc732e987388fe5bc944d46d1e168028e46.gif" alt="KCSC image"> 와 <img src="../../assets/4b90234a2d184c4e37ea4b3b1006faf9643ddf665be944e967b02159fd747d88.gif" alt="KCSC image">은 해당 시험방법 모의 지진 실험 결과에 근거하여야 한다.
+③ 후설치앵커를 지진하중에 대해 사용하기 위해서는 해당 시험방법에 따라 검증하여야 한다. 확장 및 언더컷앵커의 뽑힘강도 $`N_p`$와 강재의 전단강도 $`V_{sa}`$는 해당 시험방법의 모의 지진 실험 결과에 근거하여야 한다. 부착식 앵커의 경우에는 강재의 전단강도 $`V_{sa}`$ 와 특성부착강도 $`\bar{\tau}_{uncs}`$ 와 $`\bar{\tau}_{cs}`$은 해당 시험방법 모의 지진 실험 결과에 근거하여야 한다.
 
 ④ 인장력에 대한 요구 사항
 
@@ -361,7 +361,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (5) 지속 인장하중을 받는 부착식 앵커는 4.2(3)을 만족하여야 한다. 부착식 앵커 그룹 중에서 가장 큰 지속 인장하중을 받는 앵커는 식 (4.2-1)을 만족하여야 한다. 지속 인장하중을 받는 수평 또는 상향으로 경사진 부착식 앵커에 대한 작업자 자격 및 검사 요건은 4.7(2)②에서 4.7(2)③에 따른다.
 
-(6) 경량콘크리트에 대한 수정계수 <img src="../../assets/6a93f65c8d9aba7cbf33b1cdfab11547068078c8081caf890ef0f976b9b3f655.gif" alt="KCSC image">
+(6) 경량콘크리트에 대한 수정계수 $`\lambda_a`$
 
 ① 선설치앵커와 언더컷앵커에서 콘크리트 브레이크아웃파괴:             <img src="../../assets/8f25ad788268538aeaa6957d2931e4eabc77a9975c1d8f90b44fe00f6ac14a4d.gif" alt="KCSC image">
 
@@ -369,7 +369,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ③ 부착식 앵커에서 부착파괴(식 (4.3-22):                                  <img src="../../assets/dfd87f7c88ef814a4c4fc7f6ac8f9f694805bc1f69d8305d22c2cef2de274526.gif" alt="KCSC image">
 
-여기서, $`\lambda`$는 KDS 14 20 10(4.4)에서 규정한 경량콘크리트계수이다. 해당 시험방법에 따른 평가시험으로 산정된 <img src="../../assets/6a93f65c8d9aba7cbf33b1cdfab11547068078c8081caf890ef0f976b9b3f655.gif" alt="KCSC image">를 사용할 수 있다.
+여기서, $`\lambda`$는 KDS 14 20 10(4.4)에서 규정한 경량콘크리트계수이다. 해당 시험방법에 따른 평가시험으로 산정된 $`\lambda_a`$를 사용할 수 있다.
 
 (7) 이 기준에서 계산 용도로 사용하는 콘크리트 설계기준압축강도 $`f_{ck}`$는 선설치앵커의 경우 70MPa, 후설치앵커의 경우 55MPa을 초과할 수 없다. 후설치앵커를 사용할 때 콘크리트 설계기준압축강도가 55MPa을 초과하는 경우 시험으로 검증하여야 한다.
 
@@ -420,9 +420,9 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장을 받는 앵커의 강재강도 (4.3.1)</td>
 <td>
-<img src="../../assets/68a7320b7f6e41c25a7b60b1b790acf95c44e97760f0513c7fe410d1b17f8bf4.gif" alt="KCSC image"></td>
+<code>\phi N_{sa} \ge N_{ua}</code></td>
 <td>
-<img src="../../assets/471e34b5909f77f991b8c94f66491008a086e1d42412a7ddacc9eebf8e33f683.gif" alt="KCSC image"></td>
+<code>\phi N_{sa} \ge N_{ua,i}</code></td>
 <td>
  </td>
 </tr>
@@ -511,7 +511,7 @@ $$
 
 여기서, $`N_{ba}`$는 4.3.5(2)에 따라 결정한다.
 
-(4)<img src="../../assets/bca7da77530b87782e9213f1cdb02704833a38df7343b3d29e2b11beac40b623.gif" alt="KCSC image">와 <img src="../../assets/8cb9afda4072762e5985d854c367bff3c892a5c8ce891f1f84d1961511f9ede7.gif" alt="KCSC image">가 동시에 작용하는 경우  충분한 실험을 근거로 개발된 상관관계식을 사용하여야 하며, 그렇지 않은 경우 4.5항을 따른다.
+(4)$`N_{ua}`$와 $`V_{ua}`$가 동시에 작용하는 경우  충분한 실험을 근거로 개발된 상관관계식을 사용하여야 하며, 그렇지 않은 경우 4.5항을 따른다.
 
 (5)단일 앵커 또는 앵커 그룹의 공칭강도는 종합적인 실험 결과를 실질적으로 예측할 수 있는 설계 모델에 의하여야 하며, 실험에서 사용되는 재료는 구조물의 재료와 일치하여야 한다. 공칭강도는 개별 기본 앵커 강도의 제5백분위수에 의한다. 이때 콘크리트와 관련한 공칭강도는 크기 효과 보정, 앵커의 수, 인접 앵커의 영향, 연단거리, 콘크리트 부재의 깊이, 앵커 그룹의 편심 하중 그리고 균열의 존재 여부 등이 고려되어야 하며, 설계 모델의 연단거리 및 앵커 간격의 제한 사항은 모델을 입증하는 실험과 일치하여야 한다.
 
@@ -563,9 +563,9 @@ $$
 
 #### 4.3.1 인장력을 받는 앵커의 강재강도
 
-(1)강재의 파괴에 의해 결정되는 앵커의 공칭인장강도 <img src="../../assets/7a797a0d5c2460b56a3c94dc84a9193ccf986904a9e40d6a4b3830a7b20c3e93.gif" alt="KCSC image">는 앵커의 재질과 앵커의 치수를 근거로 계산하여야 한다.
+(1)강재의 파괴에 의해 결정되는 앵커의 공칭인장강도 $`N_{sa}`$는 앵커의 재질과 앵커의 치수를 근거로 계산하여야 한다.
 
-(2)인장을 받는 앵커의 공칭강도 <img src="../../assets/7a797a0d5c2460b56a3c94dc84a9193ccf986904a9e40d6a4b3830a7b20c3e93.gif" alt="KCSC image">는 식 (4.3-1) 값 이하이어야 한다.
+(2)인장을 받는 앵커의 공칭강도 $`N_{sa}`$는 식 (4.3-1) 값 이하이어야 한다.
 
 $$
 N_{sa} = A_{se,N} f_{uta} \tag{4.3-1}
@@ -589,7 +589,7 @@ $$
 N_{cbg} = \frac{A_{Nc}}{A_{Nco}} \psi_{ec,N} \psi_{ed,N} \psi_{c,N} \psi_{cp,N} N_b \tag{4.3-3}
 $$
 
-여기서, 계수 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">, <img src="../../assets/2f4f6e21138c7cf33e98b7bccdaae65da21082a8f4c40fca97c3147cbe1d32fb.gif" alt="KCSC image">, <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image"> 및 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 (4), (5), (6), (7)에 각각 정의되어 있다. 앵커의 중심(앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 <img src="../../assets/a0127720abb09fe79b28d0b29f1ba26120bc181960d0a0fe16d220a8f9fc58de.gif" alt="KCSC image"> 밖으로 투영하여 만들어진 브레이크아웃파괴 단면인 사각형상을 기초로 하여 계산된 단일 앵커 또는 앵커 그룹 브레이크아웃 파괴면의 투영면적을 $`\mathcal{A}_{Nc}`$라고 하며, $`\mathcal{A}_{Nc}`$는 <img src="../../assets/ed4debd0c53da6c1a6f9b079d587831801a176bd30ef7a0df03b3d1aceabcbf0.gif" alt="KCSC image"> 이하이어야 한다. 그리고 $`n`$은 그룹에서 인장을 받는 앵커의 수이며, $`\mathcal{A}_{Nco}`$는 연단거리가 <img src="../../assets/141e065ae758fefa0d65aa2cb262070908a675ce1f339b4e5a255628f86f842b.gif" alt="KCSC image"> 이상인 단일 앵커에 대한 콘크리트 브레이크아웃 파괴면의 투영면적으로서 식 (4.3-4)와 같다.
+여기서, 계수 $`\psi_{ec,N}`$, $`\psi_{ed,N}`$, $`\psi_{c,N}`$ 및 $`\psi_{cp,N}`$은 (4), (5), (6), (7)에 각각 정의되어 있다. 앵커의 중심(앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 <img src="../../assets/a0127720abb09fe79b28d0b29f1ba26120bc181960d0a0fe16d220a8f9fc58de.gif" alt="KCSC image"> 밖으로 투영하여 만들어진 브레이크아웃파괴 단면인 사각형상을 기초로 하여 계산된 단일 앵커 또는 앵커 그룹 브레이크아웃 파괴면의 투영면적을 $`\mathcal{A}_{Nc}`$라고 하며, $`\mathcal{A}_{Nc}`$는 <img src="../../assets/ed4debd0c53da6c1a6f9b079d587831801a176bd30ef7a0df03b3d1aceabcbf0.gif" alt="KCSC image"> 이하이어야 한다. 그리고 $`n`$은 그룹에서 인장을 받는 앵커의 수이며, $`\mathcal{A}_{Nco}`$는 연단거리가 <img src="../../assets/141e065ae758fefa0d65aa2cb262070908a675ce1f339b4e5a255628f86f842b.gif" alt="KCSC image"> 이상인 단일 앵커에 대한 콘크리트 브레이크아웃 파괴면의 투영면적으로서 식 (4.3-4)와 같다.
 
 $$
 A_{Nco} = 9h_{ef}^2 \tag{4.3-4}
@@ -615,7 +615,7 @@ $$
 \psi_{ec,N} = \frac{1}{\left(1 + \frac{2e'_N}{3h_{ef}}\right)} \tag{4.3-7}
 $$
 
-여기서, <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">은 1보다 클 수 없다. 앵커 그룹에서 일부의 앵커에만 인장력이 가해질 경우 식 (4.3-7)에 사용되는 $`e'_n`$의 결정과 식 (4.3-3)에서 $`N_{cb\bar{a}}`$의 계산은 인장을 받는 앵커에 대해서만 고려하며, 두 축에 대하여 편심 하중이 존재하는 경우 수정계수 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">은 각 축에 대하여 독립적으로 계산하고, 이 계수의 곱을 식 (4.3-3)에서 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">으로 사용하여야 한다.
+여기서, $`\psi_{ec,N}`$은 1보다 클 수 없다. 앵커 그룹에서 일부의 앵커에만 인장력이 가해질 경우 식 (4.3-7)에 사용되는 $`e'_n`$의 결정과 식 (4.3-3)에서 $`N_{cb\bar{a}}`$의 계산은 인장을 받는 앵커에 대해서만 고려하며, 두 축에 대하여 편심 하중이 존재하는 경우 수정계수 $`\psi_{ec,N}`$은 각 축에 대하여 독립적으로 계산하고, 이 계수의 곱을 식 (4.3-3)에서 $`\psi_{ec,N}`$으로 사용하여야 한다.
 
 (5)인장력을 받는 단일 앵커 또는 앵커 그룹의 가장자리 영향에 관한 수정계수는 식 (4.3-8)과 식 (4.3-9)에 의해 구하여야 한다.
 
@@ -641,7 +641,7 @@ $$
 
 <img src="../../assets/3fdc74bc958f1184d6b363d89771de7134d1dbd8126d791284498d900f59af55.gif" alt="KCSC image">
 
-여기서, 식 (4.3-5)에 사용되는 후설치앵커의 $`k_C`$ 값은 비균열 콘크리트와 균열 콘크리트에 대하여 별도의 제품 평가 보고서에 의해 산정할 수 있으며, 이때 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">는 1.0을 적용하여야 한다. 사용하중을 받을 때 균열이 발생하는 경우에는 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">은 선설치앵커와 후설치앵커 모두 1.0을 적용하여야 하고, 후설치앵커를 균열 콘크리트에 사용하려면 사전에 그 성능이 입증되어야 한다. 콘크리트에서 균열은 KDS 14 20 20(4.2.3)에 따라 배치된 휨보강철근 또는 구속철근에 의해 제어되어야 한다.
+여기서, 식 (4.3-5)에 사용되는 후설치앵커의 $`k_C`$ 값은 비균열 콘크리트와 균열 콘크리트에 대하여 별도의 제품 평가 보고서에 의해 산정할 수 있으며, 이때 $`\psi_{c,N}`$는 1.0을 적용하여야 한다. 사용하중을 받을 때 균열이 발생하는 경우에는 $`\psi_{c,N}`$은 선설치앵커와 후설치앵커 모두 1.0을 적용하여야 하고, 후설치앵커를 균열 콘크리트에 사용하려면 사전에 그 성능이 입증되어야 한다. 콘크리트에서 균열은 KDS 14 20 20(4.2.3)에 따라 배치된 휨보강철근 또는 구속철근에 의해 제어되어야 한다.
 
 (7)위 (6)의 규정에 따라서 쪼개짐을 제어하기 위한 보조철근을 사용하지 않는 비균열 콘크리트에 사용되는 후설치앵커의 수정계수는 다음과 같다.
 
@@ -657,7 +657,7 @@ $$
 \psi_{cp,N} = \frac{c_{a,\min}}{c_{ac}} \tag{4.3-11}
 $$
 
-여기서, 식 (4.3-11)로 산정된 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 <img src="../../assets/4c4983d633893c912b07dbdbfd64cbe4e65d510f02e5c16430ddf312afda739c.gif" alt="KCSC image"> 이상이어야 하며, 위험 연단거리 $`C_{ac}`$는 4.6(7)에 정의되어 있다. 선설치앵커를 포함한 다른 모든 경우에 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 1.0을 적용하여야 한다.
+여기서, 식 (4.3-11)로 산정된 $`\psi_{cp,N}`$은 <img src="../../assets/4c4983d633893c912b07dbdbfd64cbe4e65d510f02e5c16430ddf312afda739c.gif" alt="KCSC image"> 이상이어야 하며, 위험 연단거리 $`C_{ac}`$는 4.6(7)에 정의되어 있다. 선설치앵커를 포함한 다른 모든 경우에 $`\psi_{cp,N}`$은 1.0을 적용하여야 한다.
 
 (8)플레이트나 와셔가 앵커의 헤드에 부착되어 있는 경우 브레이크아웃 파괴면의 투영면적은 그 플레이트나 와셔의 유효경계부터 <img src="../../assets/141e065ae758fefa0d65aa2cb262070908a675ce1f339b4e5a255628f86f842b.gif" alt="KCSC image"> 밖으로 투영된 브레이크아웃 파괴면에 대해 계산할 수 있다. 이때 유효경계는 그 앵커 헤드의 바깥쪽 가장자리부터 와셔나 플레이트의 두께를 더한 값을 초과할 수 없다.
 
@@ -665,13 +665,13 @@ $$
 
 #### 4.3.3 인장력을 받는 선설치앵커, 후설치 확장앵커 및 언더컷앵커의 뽑힘강도
 
-(1)인장력을 받는 단일 선설치앵커, 후설치 확장앵커 및 언더컷앵커의 공칭뽑힘강도 <img src="../../assets/4f54e2c2d759660570787fa1fbf602a40481484fc7c4c4167cc9bde10c9cb741.gif" alt="KCSC image">은 식 (4.3-12)의 값 이하이어야 한다.
+(1)인장력을 받는 단일 선설치앵커, 후설치 확장앵커 및 언더컷앵커의 공칭뽑힘강도 $`N_{pn}`$은 식 (4.3-12)의 값 이하이어야 한다.
 
 $$
 N_{pn} = \psi_{c,P} N_p \tag{4.3-12}
 $$
 
-여기서, <img src="../../assets/957888561ece31166875d26c28c12c539415af1339517eeb23a9f5481107fc99.gif" alt="KCSC image">는 다음 (6)에서 정의된다.
+여기서, $`\psi_{c,P}`$는 다음 (6)에서 정의된다.
 
 (2)후설치 확장앵커, 언더컷앵커의 경우 $`N_p`$의 값은 별도의 실험과 평가를 통해 하위 5%를 기초로 하여야 한다. 이러한 앵커들의 인장에 대한 뽑힘강도는 계산값이 허용되지 않는다.
 
@@ -697,25 +697,25 @@ $$
 \psi_{c,P} = 1.4 \tag{4.3-15}
 $$
 
-여기서, 해석결과 사용하중을 받을 때 균열이 발생될 경우 <img src="../../assets/957888561ece31166875d26c28c12c539415af1339517eeb23a9f5481107fc99.gif" alt="KCSC image">는 1.0이다.
+여기서, 해석결과 사용하중을 받을 때 균열이 발생될 경우 $`\psi_{c,P}`$는 1.0이다.
 
 #### 4.3.4 인장력을 받는 앵커의 콘크리트측면파열강도
 
-(1)묻힘깊이가 깊고 가장자리에 인접해 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 설치된 단일 헤드앵커에 대한 공칭측면파열강도 <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">는 식 (4.3-16)의 값 이하이어야 한다.
+(1)묻힘깊이가 깊고 가장자리에 인접해 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 설치된 단일 헤드앵커에 대한 공칭측면파열강도 $`N_{sb}`$는 식 (4.3-16)의 값 이하이어야 한다.
 
 $$
 N_{sb} = (13 c_{a1} \sqrt{A_{brg}}) \lambda_a \sqrt{f_{ck}} \tag{4.3-16}
 $$
 
-여기서, 만약 해당 단일 앵커의 $`C_{a2}`$가 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">보다 작은 경우 <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">에 <img src="../../assets/b81488381a07744366133308f3c0877f3ff2490aa2624a5a3217dd1d37e41661.gif" alt="KCSC image">의 값을 곱하여야 한다. 그리고 <img src="../../assets/c5b8ea6349c89b6a5a55c61db6ffbb5676c3ca4b6beea2274cc9d35d33c7c9db.gif" alt="KCSC image">이다.
+여기서, 만약 해당 단일 앵커의 $`C_{a2}`$가 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">보다 작은 경우 $`N_{sb}`$에 <img src="../../assets/b81488381a07744366133308f3c0877f3ff2490aa2624a5a3217dd1d37e41661.gif" alt="KCSC image">의 값을 곱하여야 한다. 그리고 <img src="../../assets/c5b8ea6349c89b6a5a55c61db6ffbb5676c3ca4b6beea2274cc9d35d33c7c9db.gif" alt="KCSC image">이다.
 
-(2)묻힘깊이가 크고 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 가장자리에 인접해 있으면서 앵커 간격이 <img src="../../assets/a73958ed7e4a80740e1a233c64a91508e353d8274cbf0116fc5b66def7c96bc8.gif" alt="KCSC image"> 보다 작은 값을 가지는 앵커 그룹의 공칭측면파열강도 <img src="../../assets/ee46c5503138f0ce9bba7b8ba51fff3c855bebc6fb45c0c0f09e599e976441e9.gif" alt="KCSC image">는 식 (4.3-17)의 값 이하이어야 한다.
+(2)묻힘깊이가 크고 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 가장자리에 인접해 있으면서 앵커 간격이 <img src="../../assets/a73958ed7e4a80740e1a233c64a91508e353d8274cbf0116fc5b66def7c96bc8.gif" alt="KCSC image"> 보다 작은 값을 가지는 앵커 그룹의 공칭측면파열강도 $`N_{sbg}`$는 식 (4.3-17)의 값 이하이어야 한다.
 
 $$
 N_{sbg} = \left(1 + \frac{s}{6 c_{a1}}\right) N_{sb} \tag{4.3-17}
 $$
 
-여기서, $`s`$는 앵커 그룹에서 가장자리를 따라 외곽에 설치된 양 끝에 있는 앵커들 사이의 간격이고, <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">는 식 (4.3-16)에 의해 구하며, 직각방향의 연단거리에 대한 수정계수는 적용하지 않는다.
+여기서, $`s`$는 앵커 그룹에서 가장자리를 따라 외곽에 설치된 양 끝에 있는 앵커들 사이의 간격이고, $`N_{sb}`$는 식 (4.3-16)에 의해 구하며, 직각방향의 연단거리에 대한 수정계수는 적용하지 않는다.
 
 #### 4.3.5 인장력을 받는 부착식 앵커의 부착강도
 
@@ -733,7 +733,7 @@ $$
 N_{ag} = \frac{A_{Na}}{A_{Na0}} \psi_{ec,Na} \psi_{ed,Na} \psi_{cp,Na} N_{ba} \tag{4.3-19}
 $$
 
-계수 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">, <img src="../../assets/479ccf108778805d9ecedfbb59a2d6539d2094b871e9fb5faa828e8bdc768ae2.gif" alt="KCSC image"> 및 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 (3), (4) 및 (5)에 각각 정의되어 있다. 부착식 앵커의 중심(부착식 앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 $`C_{Na}`$ 밖으로 투영하여 만들어진 사각면적을 기초로 하여 계산된 단일 부착식 앵커 또는 부착식 앵커 그룹의 투영영향면적을 $`\mathcal{A}_{Na}`$라고 하며, $`\mathcal{A}_{Na}`$는 <img src="../../assets/ed348e73571a12cc25b64645752d911ed7134a9732d3b3fd3832bf8ed9b63f58.gif" alt="KCSC image"> 이하이어야 한다. 여기서 $`n`$은 앵커 그룹에서 인장력을 받는 부착식 앵커의 수이며, $`\mathcal{A}_{N\infty}`$는 연단거리가 $`C_{Na}`$ 이상인 단일 부착식 앵커에 대한 투영영향면적이다.
+계수 $`\psi_{ec,Na}`$, $`\psi_{ed,Na}`$ 및 $`\psi_{cp,Na}`$는 (3), (4) 및 (5)에 각각 정의되어 있다. 부착식 앵커의 중심(부착식 앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 $`C_{Na}`$ 밖으로 투영하여 만들어진 사각면적을 기초로 하여 계산된 단일 부착식 앵커 또는 부착식 앵커 그룹의 투영영향면적을 $`\mathcal{A}_{Na}`$라고 하며, $`\mathcal{A}_{Na}`$는 <img src="../../assets/ed348e73571a12cc25b64645752d911ed7134a9732d3b3fd3832bf8ed9b63f58.gif" alt="KCSC image"> 이하이어야 한다. 여기서 $`n`$은 앵커 그룹에서 인장력을 받는 부착식 앵커의 수이며, $`\mathcal{A}_{N\infty}`$는 연단거리가 $`C_{Na}`$ 이상인 단일 부착식 앵커에 대한 투영영향면적이다.
 
 $$
 A_{Na0} = (2 c_{Na})^2 \tag{4.3-20}
@@ -751,11 +751,11 @@ $$
 N_{ba} = \lambda_a \tau_{cr} \pi d_a h_{ef} \tag{4.3-22}
 $$
 
-특성부착강도 <img src="../../assets/4b90234a2d184c4e37ea4b3b1006faf9643ddf665be944e967b02159fd747d88.gif" alt="KCSC image">은 해당 시험방법에 따른 시험과 평가를 통해 제5백분위수로 산정하여야 한다.
+특성부착강도 $`\bar{\tau}_{cs}`$은 해당 시험방법에 따른 시험과 평가를 통해 제5백분위수로 산정하여야 한다.
 
 사용하중을 받을 때 균열이 발생할 경우 부착식 앵커를 사용하기 위해서는 해당 시험방법에 따라 그 성능을 입증하여야 한다.
 
-부재가 사용하중을 받을 때 균열이 없는 것으로 해석된 위치에 설치된 부착식 앵커에 대해 <img src="../../assets/365723d01e74b28a63524c2174c04cc732e987388fe5bc944d46d1e168028e46.gif" alt="KCSC image">은 식 (4.3-22)의 <img src="../../assets/4b90234a2d184c4e37ea4b3b1006faf9643ddf665be944e967b02159fd747d88.gif" alt="KCSC image">을 대체하여 사용할 수 있고 해당 시험방법에 따른 시험과 평가를 통해 제5백분위수로 산정하여야 한다.
+부재가 사용하중을 받을 때 균열이 없는 것으로 해석된 위치에 설치된 부착식 앵커에 대해 $`\bar{\tau}_{uncs}`$은 식 (4.3-22)의 $`\bar{\tau}_{cs}`$을 대체하여 사용할 수 있고 해당 시험방법에 따른 시험과 평가를 통해 제5백분위수로 산정하여야 한다.
 
 다음의 ①부터 ⑤까지의 조건을 만족할 경우 표 4.3-1의 최소 특성부착강도 값을 사용할 수 있다.
 
@@ -819,17 +819,17 @@ $$
 </tbody>
 </table>
 
-(3) 인장력의 편심이 작용하는 부착식 앵커 그룹에 대한 수정계수 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">는 다음과 같이 구하여야 한다.
+(3) 인장력의 편심이 작용하는 부착식 앵커 그룹에 대한 수정계수 $`\psi_{ec,Na}`$는 다음과 같이 구하여야 한다.
 
 $$
 \psi_{ec,Na} = \frac{1}{\left(1 + \frac{e'_N}{c_{Na}}\right)} \tag{4.3-23}
 $$
 
-단, <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">는 1.0보다 클 수 없다.
+단, $`\psi_{ec,Na}`$는 1.0보다 클 수 없다.
 
-부착식 앵커 그룹에서 일부의 부착식 앵커에만 인장력이 가해질 경우 식 (4.3-23)에 사용되는 $`e'_n`$의 결정과 식 (4.3-19)에서 $`N_{a\bar{a}}`$의 계산은 인장력을 받는 부착식 앵커에 대해서만 고려하며, 두 축에 대하여 편심하중이 존재하는 경우 수정계수 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">는 각 축에 대하여 독립적으로 계산하고, 이 계수의 곱을 식 (4.3-19)에서 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">로 사용하여야 한다.
+부착식 앵커 그룹에서 일부의 부착식 앵커에만 인장력이 가해질 경우 식 (4.3-23)에 사용되는 $`e'_n`$의 결정과 식 (4.3-19)에서 $`N_{a\bar{a}}`$의 계산은 인장력을 받는 부착식 앵커에 대해서만 고려하며, 두 축에 대하여 편심하중이 존재하는 경우 수정계수 $`\psi_{ec,Na}`$는 각 축에 대하여 독립적으로 계산하고, 이 계수의 곱을 식 (4.3-19)에서 $`\psi_{ec,Na}`$로 사용하여야 한다.
 
-(4) 인장력을 받는 단일 부착식 앵커 또는 부착식 앵커 그룹의 가장자리 영향에 관한 수정계수 <img src="../../assets/479ccf108778805d9ecedfbb59a2d6539d2094b871e9fb5faa828e8bdc768ae2.gif" alt="KCSC image">는 다음과 같이 구하여야 한다.
+(4) 인장력을 받는 단일 부착식 앵커 또는 부착식 앵커 그룹의 가장자리 영향에 관한 수정계수 $`\psi_{ed,Na}`$는 다음과 같이 구하여야 한다.
 
 <img src="../../assets/0446532f5ab37bbe44f77c415c008321980140b3f52ccc7b96783f38904b07af.gif" alt="KCSC image">인 경우
 
@@ -843,7 +843,7 @@ $$
 \psi_{ed,Na} = 0.7 + 0.3 \frac{c_{a,min}}{c_{Na}} \tag{4.3-25}
 $$
 
-(5) 쪼개짐을 제어하기 위한 보조철근을 사용하지 않는 비균열 콘크리트에 사용되는 부착식 앵커의 수정계수 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 다음과 같이 구하여야 한다.
+(5) 쪼개짐을 제어하기 위한 보조철근을 사용하지 않는 비균열 콘크리트에 사용되는 부착식 앵커의 수정계수 $`\psi_{cp,Na}`$는 다음과 같이 구하여야 한다.
 
 <img src="../../assets/1a649bf1eb8da084fd2d07a016c9b351c8fe2a69ee6d1260762b986e75b2eb3a.gif" alt="KCSC image">인 경우
 
@@ -857,7 +857,7 @@ $$
 \psi_{cp,Na} = \frac{c_{a,min}}{c_{ac}} \tag{4.3-27}
 $$
 
-여기서, 식 (4.3-27)에서 산정된 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 $`C_{Na}`$/$`C_{ac}`$보다 작아서는 안 되며, 임계 연단거리 $`C_{ac}`$는 4.6(7)에 정의되어 있다. 이외의 다른 모든 경우에 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 1.0을 적용하여야 한다.
+여기서, 식 (4.3-27)에서 산정된 $`\psi_{cp,Na}`$는 $`C_{Na}`$/$`C_{ac}`$보다 작아서는 안 되며, 임계 연단거리 $`C_{ac}`$는 4.6(7)에 정의되어 있다. 이외의 다른 모든 경우에 $`\psi_{cp,Na}`$는 1.0을 적용하여야 한다.
 
 ### 4.4 전단하중에 대한 설계 조건
 
@@ -889,7 +889,7 @@ $$
 
 #### 4.4.2 전단력을 받는 앵커의 콘크리트 브레이크아웃강도
 
-(1)단일 앵커 또는 앵커 그룹의 전단력에 대한 공칭콘크리트 브레이크아웃강도 <img src="../../assets/e763974143b44d2ae2f3c373ae6d8d8f74501578506fa4363494aa7d6979fdb2.gif" alt="KCSC image"> 또는 <img src="../../assets/270f4079f739c8a289f518d0f9e4ed54df37aefc8437312f6c689a6bed851629.gif" alt="KCSC image">는 다음 값 이하이어야 한다.
+(1)단일 앵커 또는 앵커 그룹의 전단력에 대한 공칭콘크리트 브레이크아웃강도 $`V_{cb}`$ 또는 $`V_{cbg}`$는 다음 값 이하이어야 한다.
 
 ① 단일 앵커에서 가장자리에 직각방향으로 작용하는 전단력
 
@@ -903,11 +903,11 @@ $$
 V_{cbg} = \frac{A_{Vc}}{A_{Vco}} \psi_{ec,v} \psi_{ed,v} \psi_{c,v} \psi_{h,v} V_b \tag{4.4-4}
 $$
 
-③ 가장자리에 평행한 방향으로 작용하는 전단력에 대한 <img src="../../assets/e763974143b44d2ae2f3c373ae6d8d8f74501578506fa4363494aa7d6979fdb2.gif" alt="KCSC image"> 또는 <img src="../../assets/270f4079f739c8a289f518d0f9e4ed54df37aefc8437312f6c689a6bed851629.gif" alt="KCSC image">는 각각 식 (4.4-3)과 식 (4.4-4)로부터 정해지는 값의 2배로 할 수 있다. 이때 전단력은 가장자리에 직각 방향으로 작용한다고 가정하고 <img src="../../assets/579dabb941a51bef4cc2ffed1893869472fbbfe40357518b0166747da8461e26.gif" alt="KCSC image">는 1.0을 적용한다.
+③ 가장자리에 평행한 방향으로 작용하는 전단력에 대한 $`V_{cb}`$ 또는 $`V_{cbg}`$는 각각 식 (4.4-3)과 식 (4.4-4)로부터 정해지는 값의 2배로 할 수 있다. 이때 전단력은 가장자리에 직각 방향으로 작용한다고 가정하고 $`\psi_{ed,V}`$는 1.0을 적용한다.
 
 ④ 모서리에 위치한 앵커에 대한 공칭콘크리트 브레이크아웃강도는 각 가장자리에 대해 구해지는 값 중 최솟값을 사용하도록 제한되어야 한다.
 
-수정계수 <img src="../../assets/1030dda23a642fdc154e4c6734c4aa0febff00c998c6814b4a8acd55f22f67a5.gif" alt="KCSC image">, <img src="../../assets/579dabb941a51bef4cc2ffed1893869472fbbfe40357518b0166747da8461e26.gif" alt="KCSC image">, <img src="../../assets/b142e7d6e5990f2bf46a3b98d0ffe4b50afeb082de797446c39742befe06c534.gif" alt="KCSC image"> 및 <img src="../../assets/0b22657a96368df85e6d27975ea9637bc5771674bbea527c4bbd00187f768c9b.gif" alt="KCSC image">는 (5), (6), (7), (8)에서 각각 정의되며, $`V_b`$는 단일 앵커에 대한 기본 콘크리트 브레이크아웃강도이다. $`A_{vc}`$는 단일 앵커나 앵커 그룹에 대해 콘크리트 가장자리의 측면에 생기는 브레이크아웃 파괴면의 투영면적으로서, 이 면적은 콘크리트 부재의 측면에 투영되는 꼭대기가 잘린 상태에서 반으로 절단된 피라미드의 밑면으로 평가할 수 있다. 이때 가장 위험한 앵커 열의 축이 반으로 절단된 피라미드의 윗면이 된다. $`C_{a1}`$은 이 축에서 가장자리까지 거리이며, $`A_{vc}`$는 <img src="../../assets/39008f7c079699fc2a06db26220033f794e743399bde41b36027218ba7a8ba9f.gif" alt="KCSC image">를 초과할 수 없고, $`n`$은 앵커 그룹에서 앵커의 수가 된다. $`A_{vco}`$는 부재가 두꺼우며 전단력에 대한 직각방향 연단거리가 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">보다 큰 단일 앵커에 대한 투영면적이다. $`A_{vco}`$는 가장자리와 평행한 측면의 길이를 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">, 깊이를 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">으로 하는, 반으로 절단된 피라미드의 밑면 면적과 같으며, 다음 식 (4.4-5)로 계산한다.
+수정계수 $`\psi_{ec,V}`$, $`\psi_{ed,V}`$, $`\psi_{c,V}`$ 및 $`\psi_{h,V}`$는 (5), (6), (7), (8)에서 각각 정의되며, $`V_b`$는 단일 앵커에 대한 기본 콘크리트 브레이크아웃강도이다. $`A_{vc}`$는 단일 앵커나 앵커 그룹에 대해 콘크리트 가장자리의 측면에 생기는 브레이크아웃 파괴면의 투영면적으로서, 이 면적은 콘크리트 부재의 측면에 투영되는 꼭대기가 잘린 상태에서 반으로 절단된 피라미드의 밑면으로 평가할 수 있다. 이때 가장 위험한 앵커 열의 축이 반으로 절단된 피라미드의 윗면이 된다. $`C_{a1}`$은 이 축에서 가장자리까지 거리이며, $`A_{vc}`$는 <img src="../../assets/39008f7c079699fc2a06db26220033f794e743399bde41b36027218ba7a8ba9f.gif" alt="KCSC image">를 초과할 수 없고, $`n`$은 앵커 그룹에서 앵커의 수가 된다. $`A_{vco}`$는 부재가 두꺼우며 전단력에 대한 직각방향 연단거리가 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">보다 큰 단일 앵커에 대한 투영면적이다. $`A_{vco}`$는 가장자리와 평행한 측면의 길이를 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">, 깊이를 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">으로 하는, 반으로 절단된 피라미드의 밑면 면적과 같으며, 다음 식 (4.4-5)로 계산한다.
 
 $$
 A_{Vco} = 4.5 (c_{a1})^2 \tag{4.4-5}
@@ -957,7 +957,7 @@ $$
 \psi_{ec,V} = \frac{1}{(1 + \frac{2 e'_V}{3 c_{a1}})} \tag{4.4-9}
 $$
 
-다만, <img src="../../assets/1030dda23a642fdc154e4c6734c4aa0febff00c998c6814b4a8acd55f22f67a5.gif" alt="KCSC image">은 1 이하이어야 하고, 앵커 그룹에서 일부 앵커만이 같은 방향으로 전단력을 받는 경우, 식 (4.4-9)의 $`e'_v`$와 식 (4.4-4)의 <img src="../../assets/270f4079f739c8a289f518d0f9e4ed54df37aefc8437312f6c689a6bed851629.gif" alt="KCSC image">를 계산할 때는 같은 방향으로 전단력을 받는 앵커만을 고려하여야 한다.
+다만, $`\psi_{ec,V}`$은 1 이하이어야 하고, 앵커 그룹에서 일부 앵커만이 같은 방향으로 전단력을 받는 경우, 식 (4.4-9)의 $`e'_v`$와 식 (4.4-4)의 $`V_{cbg}`$를 계산할 때는 같은 방향으로 전단력을 받는 앵커만을 고려하여야 한다.
 
 (6)전단을 받는 단일 앵커 또는 앵커 그룹의 가장자리 효과에 대한 수정계수는 다음과 같다.
 
@@ -981,19 +981,19 @@ $$
 
 ③ <img src="../../assets/9c2b47750c573138c5b48f856224135ae0bcee67c182317fc7014b88c7d50466.gif" alt="KCSC image">:앵커와 가장자리 사이에 D13 이상의 보조철근이 있고, 이 보조철근이 100mm 이하 간격의 스터럽으로 둘러싸인 균열 콘크리트에 설치된 앵커
 
-(8)<img src="../../assets/5ced63622257cd57db7a1d4570ff56b6eb8be1f6b20f90c692e7b56b018f9e03.gif" alt="KCSC image">인 부재에 사용되는 앵커에는 다음의 수정계수를 사용하여야 한다.
+(8)$`h_a < 1.5 c_{a1}`$인 부재에 사용되는 앵커에는 다음의 수정계수를 사용하여야 한다.
 
 $$
 \psi_{h,V} = \sqrt{\frac{1.5 c_{a1}}{h_a}} \tag{4.4-12}
 $$
 
-다만, <img src="../../assets/0b22657a96368df85e6d27975ea9637bc5771674bbea527c4bbd00187f768c9b.gif" alt="KCSC image">는 1 이상이어야 한다.
+다만, $`\psi_{h,V}`$는 1 이상이어야 한다.
 
 (9)앵커철근이 콘크리트 브레이크아웃 파괴면을 기준으로 양쪽으로 KDS 14 20 52에 따라 정착되어 있거나 혹은 앵커를 감싸고 브레이크아웃 파괴면을 지나서 KDS 14 20 52에 따라 정착되어 있으면, 앵커철근의 설계강도는 콘크리트 브레이크아웃강도를 대신하여 <img src="../../assets/d685c3a3cbdae98870e54d826f4ba288d02a72b3d2d422b166bb3606ef4ca12b.gif" alt="KCSC image"> 계산에 사용될 수 있다. 앵커철근 설계에 강도감소계수는 0.75를 사용하여야 한다.
 
 #### 4.4.3 전단력을 받는 앵커의 콘크리트프라이아웃강도
 
-(1)공칭콘크리트프라이아웃강도 <img src="../../assets/92a4df010f950847d133cc8616a2ffa74ce8cb7e4b040dd42bb136846b8d62be.gif" alt="KCSC image">와 <img src="../../assets/db83aa79e19021d5afb498cfdde0ae4318183ec76bf385945c3982311982e34a.gif" alt="KCSC image">는 식 (4.4-12)와 식 (4.4-13)의 값 이하이어야 한다.
+(1)공칭콘크리트프라이아웃강도 $`V_{cp}`$와 $`V_{cpg}`$는 식 (4.4-12)와 식 (4.4-13)의 값 이하이어야 한다.
 
 ① 단일 앵커
 
