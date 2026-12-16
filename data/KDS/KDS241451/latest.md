@@ -226,7 +226,7 @@ KS F 2592 콘관입시험
 <td rowspan="6">
 지지력</td>
 <td rowspan="6">
-<img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"></td>
+<code>\phi_r</code></td>
 <td>
 이론적방법(Munfakh 등, 2001), 점성토</td>
 <td>
@@ -266,7 +266,7 @@ KS F 2592 콘관입시험
 <td rowspan="5">
 활동</td>
 <td rowspan="4">
-<img src="../../assets/018b9db3109188bcf4649971fb6e32f4aa3f890f5f37f2cea1bd1aab3e6ded12.gif" alt="KCSC image"></td>
+<code>\phi_{\bar{r}}</code></td>
 <td>
 사질토 위에 설치된 프리캐스트 콘크리트</td>
 <td>
@@ -292,7 +292,7 @@ KS F 2592 콘관입시험
 </tr>
 <tr>
 <td>
-<img src="../../assets/91363fcf083bb1fb85e9319aa18a33dda3780be7ba7d32077fc3f252b29692ea.gif" alt="KCSC image"></td>
+<code>\phi_{ep}</code></td>
 <td>
 활동에 저항하는 수동토압</td>
 <td>
@@ -314,7 +314,7 @@ KS F 2592 콘관입시험
 </tr>
 <tr>
 <td rowspan="5">
-외말뚝의 연직압축저항-동역학적 해석법과 정재하시험, <img src="../../assets/55ab88a9ee685f5eb148d0dc2471472cd0f8fcc8b36585a51fbbd6cc5f161171.gif" alt="KCSC image"></td>
+외말뚝의 연직압축저항-동역학적 해석법과 정재하시험, <code>\phi_{dyn}</code></td>
 <td>
 정재하시험에 의해 항타관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로서 항타관리를 수행함  </td>
 <td>
@@ -358,7 +358,7 @@ Engineering News Record 공식 </td>
 현장 정재하시험
 수행횟수</td>
 <td colspan="3">
-저항계수, <img src="../../assets/846099bcc00efb48809282795991a37b2559a15cdbe8f8e02c220c26542d5df7.gif" alt="KCSC image"></td>
+저항계수, <code>\phi_0</code></td>
 </tr>
 <tr>
 <td colspan="3">
@@ -526,7 +526,7 @@ Engineering News Record 공식 </td>
 </tr>
 <tr>
 <td rowspan="3">
-외말뚝의 연직압축저항력-정역학적 해석법과 정재하시험, <img src="../../assets/aefc831f004b38cb6423c903c5421644bfdf4336ce86d99233bf8b909608cc5c.gif" alt="KCSC image"></td>
+외말뚝의 연직압축저항력-정역학적 해석법과 정재하시험, <code>\phi_{stat}</code></td>
 <td>
 주면마찰력과 선단지지: 점성토와 혼합토
   <code>\alpha</code> 방법 (Tomlinson, 1987; Skempton, 1951)
@@ -568,7 +568,7 @@ CPT 방법 (Schmertmann)
 </tr>
 <tr>
 <td>
-블록파괴, <img src="../../assets/22ea4cada1dacaf9b4bb7c7da1dd29b76d78a9eabb12c56c728059b6ee25e766.gif" alt="KCSC image"></td>
+블록파괴, <code>\phi_{tx}</code></td>
 <td>
 점성토</td>
 <td>
@@ -576,7 +576,7 @@ CPT 방법 (Schmertmann)
 </tr>
 <tr>
 <td>
-외말뚝의 인발저항력, <img src="../../assets/856d2fb8fd5c8cdb7b381ab1906c2631233ecd89b9117d497846c560021e7050.gif" alt="KCSC image"><code>\phi_{up}</code></td>
+외말뚝의 인발저항력, <code>\phi_u</code><code>\phi_{up}</code></td>
 <td>
 Nordlund 방법
 <code>\alpha</code> 방법
@@ -596,7 +596,7 @@ CPT 방법
 </tr>
 <tr>
 <td>
-무리말뚝의 인발저항력, <img src="../../assets/bd75dbcc2c5167f74a2078e861d381b211b455a1736b4e9754fa36353ff976c3.gif" alt="KCSC image"></td>
+무리말뚝의 인발저항력, <code>\phi_{ug}</code></td>
 <td>
 사질토와 점성토</td>
 <td>
@@ -621,7 +621,7 @@ CPT 방법
 <tr>
 <td>
 말뚝의 항타
-관입성 분석, <img src="../../assets/850a294b4d98d558e52cdb658bf1591b333af36d8a145af5018b913365493bd4.gif" alt="KCSC image"></td>
+관입성 분석, <code>\phi_{da}</code></td>
 <td colspan="2">
 강관말뚝 (6.5.4.2KDS 24 14 31:2016(4.1.4.2)  참조)
 콘크리트 말뚝 (5.2.3.2KDS 24 14 31:2016(4.1.4.2)  참조)</td>
@@ -642,7 +642,7 @@ CPT 방법
 </tr>
 <tr>
 <td rowspan="10">
-외말뚝의 연직압축 저항, <img src="../../assets/aefc831f004b38cb6423c903c5421644bfdf4336ce86d99233bf8b909608cc5c.gif" alt="KCSC image"></td>
+외말뚝의 연직압축 저항, <code>\phi_{stat}</code></td>
 <td>
 점성토의 주면마찰력</td>
 <td>
@@ -729,7 +729,7 @@ AASHTO(1996)</td>
 </tr>
 <tr>
 <td rowspan="3">
-외말뚝의 인발저항력, <img src="../../assets/80405081bf681f1e75ee9ce85db84821e88c78b4a3c9a70eb1f447748548278e.gif" alt="KCSC image"><code>\phi_{up}</code></td>
+외말뚝의 인발저항력, <code>\phi_u</code><code>\phi_{up}</code></td>
 <td>
 점성토</td>
 <td>
@@ -764,7 +764,7 @@ Carter와 Kulhawy (1988)</td>
 </tr>
 <tr>
 <td>
-블록파괴, <img src="../../assets/22ea4cada1dacaf9b4bb7c7da1dd29b76d78a9eabb12c56c728059b6ee25e766.gif" alt="KCSC image"></td>
+블록파괴, <code>\phi_{tx}</code></td>
 <td colspan="2">
 점성토</td>
 <td>
@@ -780,7 +780,7 @@ Carter와 Kulhawy (1988)</td>
 </tr>
 <tr>
 <td>
-정재하시험(압축), <img src="../../assets/38828bde04572e4ddf2d69b070760b839898267a91ac435c089b7fd26068e7be.gif" alt="KCSC image"></td>
+정재하시험(압축), <code>\phi_{road}</code></td>
 <td colspan="2">
 모든 재료</td>
 <td>
@@ -4062,11 +4062,11 @@ $$
 Q_R = \phi Q_n = \phi_\tau Q_\tau + \phi_{ep} Q_{ep} \tag{3.2-40}
 $$
 
-여기서, <img src="../../assets/018b9db3109188bcf4649971fb6e32f4aa3f890f5f37f2cea1bd1aab3e6ded12.gif" alt="KCSC image"> = 표 3.1-1에 제시된 흙과 기초 사이의 전단저항에 대한 저항계수
+여기서, $`\phi_{\bar{r}}`$ = 표 3.1-1에 제시된 흙과 기초 사이의 전단저항에 대한 저항계수
 
 <img src="../../assets/d9a28bc38da6925813b75bf409c9adcda93a6dc2cff14526b57071a272be4138.gif" alt="KCSC image"> = 흙과 기초 사이의 공칭 전단저항력(N)
 
-<img src="../../assets/91363fcf083bb1fb85e9319aa18a33dda3780be7ba7d32077fc3f252b29692ea.gif" alt="KCSC image"> = 표 3.1-1에 제시된 수동저항에 대한 저항계수
+$`\phi_{ep}`$ = 표 3.1-1에 제시된 수동저항에 대한 저항계수
 
 <img src="../../assets/39f0c1601f647f3b1f096654a6ea5351c4224fef276d42580bbe26001f6a3d3b.gif" alt="KCSC image"> = 구조물의 총 설계 수명에 대한 흙의 공칭수동저항력
 
@@ -4726,7 +4726,7 @@ $$
 
 여기서, <img src="../../assets/7c998cee0719355c3a3658b94b8e313a6d06ab7d52feb4a70b8ef0065c785b9d.gif" alt="KCSC image"> = 주면저항에 의한 공칭 인발저항력(N)
 
-<img src="../../assets/80405081bf681f1e75ee9ce85db84821e88c78b4a3c9a70eb1f447748548278e.gif" alt="KCSC image"> = 표 3.1-2에 규정된 인발저항력에 대한 저항계수
+$`\phi_u`$ = 표 3.1-2에 규정된 인발저항력에 대한 저항계수
 
 (3) 무리말뚝의 인발저항력
 

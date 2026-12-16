@@ -3388,7 +3388,7 @@ $$
 (R_{sb})_r = \phi_b (R_{sb})_n \tag{4.3-231}
 $$
 
-여기서, <img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"> : 지압에 대한 강도저항계수
+여기서, $`\phi_r`$ : 지압에 대한 강도저항계수
 
 <img src="../../assets/9fe932e132ada5fe6b2890305a4e9eb3433e9494ae12ed77a0f29a980c6424cd.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 지압보강재의 공칭지압강도 (N)
 
@@ -6230,7 +6230,7 @@ $$
 R_n = (2.5k + N)F_{yw}t_w \tag{B.5.2-3}
 $$
 
-여기서,  <img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"> : 지압에 대한 강도저항계수
+여기서,  $`\phi_r`$ : 지압에 대한 강도저항계수
 
 $`d`$ : 강재 단면의 높이 (mm)
 

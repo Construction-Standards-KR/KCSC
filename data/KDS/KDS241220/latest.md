@@ -330,7 +330,7 @@ $$
 p = 1\cdot 5 w H_0 \tag{4.1-14}
 $$
 
-여기서, <img src="../../assets/0eee3cd38e1666ffc006a8b03077998c602ef5de0c52bb36afeb47ad26c1a162.gif" alt="p"> : 쇄파(碎波)의 압력(kN/m2)
+여기서, $`\wp`$ : 쇄파(碎波)의 압력(kN/m2)
 
 <img src="../../assets/600c78be0ed68592d2f0c2ff367ca6b9b9fe29bbb278c82d98b7a23f97a6f3c5.gif" alt="w"> : 해수의 단위중량(kN/m3)
 
