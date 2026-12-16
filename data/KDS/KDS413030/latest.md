@@ -6806,7 +6806,9 @@ $$
 
 <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image"> : 단면의 모든 요소 중에서 가장 작은 국부좌굴응력
 
-<img src="../../assets/3907bd417cdaaf6f8abdd7a6d5e5d58ec8eb7dbe07d51d240676c0445ac28bd1.gif" alt="KCSC image">                              (4.13-9)
+$$
+= k\frac{\pi^2 E}{12(1-\mu^2)}\left(\frac{t}{w}\right)^2 \tag{4.13-9}
+$$
 
 여기서, $`k`$ = 4.12에서 다양한 요소별 및 지점조건에 따라 제시되는 판좌굴계수
 
@@ -7050,7 +7052,9 @@ $$
 
 <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image"> : 최외측 압축단에서의 국부 좌굴응력
 
-<img src="../../assets/3907bd417cdaaf6f8abdd7a6d5e5d58ec8eb7dbe07d51d240676c0445ac28bd1.gif" alt="KCSC image">                            (4.13-30)
+$$
+= k\frac{\pi^2 E}{12(1-\mu^2)}\left(\frac{t}{w}\right)^2 \tag{4.13-30}
+$$
 
 여기서, $`k`$ : 4.12에 제시된 다양한 종류의 요소와 지지조건에 대한 판좌굴계수
 

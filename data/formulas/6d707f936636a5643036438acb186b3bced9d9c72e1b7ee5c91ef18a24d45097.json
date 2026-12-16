@@ -1,8 +1,9 @@
 {
+  "correction_source": "archived-image",
   "kind": "latex",
   "model": "gemini-3.6-flash",
   "reviewed": false,
   "schema": 1,
   "source": "gemini",
-  "value": "P_n \nsin\theta = F_y t^2 [3.1 + 15.6 \beta^2] \ngamma^{0.2} Q_f"
+  "value": "P_n \\sin\\theta = F_y t^2 \\left[3.1 + 15.6\\beta^2\\right]\\gamma^{0.2}Q_f"
 }

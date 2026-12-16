@@ -1,8 +1,8 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_script": "P  _{px} ＝P  _{pj} e  ^{－(Kl  _{px} ＋ mu   _{p}  alpha   _{px} )}",
+  "value": "P_{px} = P_{pj} e^{-(K l_{px} + \\mu_p \\alpha_{px})}"
 }

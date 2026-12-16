@@ -1,8 +1,8 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_script": "I  _{m} `=` {1.44} over {` sqrt {L  _{c}} `-`0.2``} -0.18",
+  "value": "I_m = \\frac{1.44}{\\sqrt{L_c} - 0.2} - 0.18"
 }
