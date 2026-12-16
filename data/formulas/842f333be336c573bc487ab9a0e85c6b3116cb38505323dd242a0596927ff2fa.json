@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_2 = \\rho_{r\\min} f_{yh} \\left( 1 - \\frac{s}{b_{cl}} \\right) \\left( 1 - \\frac{s}{b_{cs}} \\right) \\left( 1 - \\frac{\\Sigma b_i^2 / 6}{b_{cl} b_{cs}} \\right)"
+}

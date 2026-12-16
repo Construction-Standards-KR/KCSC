@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "c_{max} = \\frac{\\varepsilon_{cu}}{\\varepsilon_{cu} + \\phi_s \\varepsilon_y} d"
+}

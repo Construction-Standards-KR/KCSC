@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{do} = \\phi_c 0.85 f_{ck} (A_g - A_{st}) + \\phi_s \\varepsilon_{co} E_s A_{st}"
+}
