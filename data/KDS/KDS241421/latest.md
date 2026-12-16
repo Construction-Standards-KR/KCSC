@@ -2125,7 +2125,7 @@ $$
 
 $`Q`$ = 도심축 위쪽 단면의 도심축에 대한 단면1차모멘트
 
-<img src="../../assets/529753914c477e3ac57b3b0dbed30454495967dbd4e83a46e960adac6d77a741.gif" alt="KCSC image"> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"> 1.0 : 프리텐션 부재
+<img src="../../assets/529753914c477e3ac57b3b0dbed30454495967dbd4e83a46e960adac6d77a741.gif" alt="KCSC image"> $`\le`$ 1.0 : 프리텐션 부재
 
 = 1.0 : 기타 프리스트레스트 부재
 

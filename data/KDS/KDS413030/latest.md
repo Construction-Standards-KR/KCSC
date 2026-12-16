@@ -1668,7 +1668,7 @@ $`F_y`$ : 공칭항복강도
 
 (3) 적용 가능한 강재는 50mm 표점거리에 대한 최소 연신율 요구조건에 따라 유형을 구분한다.
 
-#### 3.2.1 최소 연신율이 10% 이상인 강재 (연신율 <img src="../../assets/851582a04793014c83e8d7c4a6726826b80dc07780e8072a49dee82882d71438.gif" alt="KCSC image"> 10%)
+#### 3.2.1 최소 연신율이 10% 이상인 강재 (연신율 $`\ge`$ 10%)
 
 (1) 다음 조건을 모두 만족시키는 강재들은 별도의 제한 없이 사용할 수 있다.
 
@@ -1678,7 +1678,7 @@ $`F_y`$ : 공칭항복강도
 
 (2) 표3.1-1의 강재들은 위 (1)항의 조건을 만족한다.
 
-#### 3.2.2 최소 연신율이 3% 이상 10% 미만인 강재 (3% <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"> 연신율 <img src="../../assets/94af52b8d70701c942f9e1b0c2472864fb0cdfecd437c34029ca3fb1c43687cc.gif" alt="KCSC image"> 10%)
+#### 3.2.2 최소 연신율이 3% 이상 10% 미만인 강재 (3% $`\le`$ 연신율 <img src="../../assets/94af52b8d70701c942f9e1b0c2472864fb0cdfecd437c34029ca3fb1c43687cc.gif" alt="KCSC image"> 10%)
 
 (1) 표점거리 50 mm 기준 최소 연신율이 3% 인 강재의 경우, 구조 부재 및 접합부의 강도가 이 기준의 1.5 ~ 4.11(4.8의 용접 기준 제외), 4.12 및 4.13의 사항에 따라 계산할 경우 사용할 수 있다. 이 경우, 강도 계산 시 강재의 설계기준항복강도는 <img src="../../assets/c1d9cb8a4986b428438133a408d344a4a532ad5a3efe6396e5143d633544c126.gif" alt="KCSC image"> 대신 <img src="../../assets/e4e9ed7ddced3cfabea4daa8a02e3b3d6a02fe0e3d045c9b096e53e77697d66f.gif" alt="KCSC image">를 사용하며, 설계기준인장강도는 $`F_u`$ 대신 <img src="../../assets/ed0d8678c44e17e5952a6065964f40e7fca387698ebbac2f72a9ee3995b01b27.gif" alt="KCSC image">를 사용한다.
 
@@ -1718,7 +1718,7 @@ $`F_y`$ : 공칭항복강도
 
 <img src="../../assets/cf3c8c608b278c220af5575eea9990780728f1417f77fffc6981e89b7d9dcf94.gif" alt="KCSC image">: 탄성계수
 
-<img src="../../assets/e1bc3d403ce03b7f6b72b7b2c8b96aa9c8cb38de5170e4d0c4bb5495eab3be1d.gif" alt="KCSC image">: 3.2.3에서 정의된 최소 항복강도, <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">550MPa
+<img src="../../assets/e1bc3d403ce03b7f6b72b7b2c8b96aa9c8cb38de5170e4d0c4bb5495eab3be1d.gif" alt="KCSC image">: 3.2.3에서 정의된 최소 항복강도, $`\le`$550MPa
 
 (2) 4.12와 4.1 ~ 4.8(4.4.2.4 제외)의 공칭강도 계산을 위한 항복강도 $`F_x`$는 최소 항복강도의 75% 또는 414MPa 중 작은 값을 적용한다.
 
@@ -3556,7 +3556,7 @@ $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한
 
 ③ 구멍의 중심은 웨브의 중간 깊이에 위치
 
-④ 구멍 간 순간격<img src="../../assets/851582a04793014c83e8d7c4a6726826b80dc07780e8072a49dee82882d71438.gif" alt="KCSC image">450 mm
+④ 구멍 간 순간격$`\ge`$450 mm
 
 ⑤ 부재 끝단과 구멍 가장자리 사이의 거리<img src="../../assets/f2a4ad14b49e332d78872bfdfad93b0a1ffa1de3ede3c26b17e668f515d53ef9.gif" alt="KCSC image">
 
@@ -3564,7 +3564,7 @@ $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한
 
 ⑦ 원형 구멍이 아닌 경우, <img src="../../assets/06002e2b74c94c36ad8d3c6a9b06ff43384fa9572d043f1cdf05c4afa49e75da.gif" alt="KCSC image">63.5 mm이고 <img src="../../assets/6fb66336c487067d8313a16a37bf4c967b74cbb272a9b710c3adf27653ed9b06.gif" alt="KCSC image">114 mm
 
-⑧ 원형 구멍의 경우, 지름<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">150 mm
+⑧ 원형 구멍의 경우, 지름$`\le`$150 mm
 
 ⑨ <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> &gt; 14 mm
 
@@ -3980,7 +3980,7 @@ $`\phi_b`$  = 0.90
 
 <img src="../../assets/aad62975a4892180bca408f40809bb3d0cda9f9817e369d9f739d6d019f78c7e.gif" alt="KCSC image"> : <img src="../../assets/b50760e28119abb301917b06bce18272f1b69b501650136ec42570d4f4540127.gif" alt="KCSC image"> 또는 <img src="../../assets/19fa34b53df8ff336ba3e7a7e322dfca29d00cb5808eab4caaff75db946aa257.gif" alt="KCSC image">로 하여 4.4.3에 따라 산정한, 국부좌굴만을 고려한 공칭휨강도
 
-<table><caption>표 4.7-1 C형 또는 Z형 단면의 <code>R</code>값</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td> <code>R</code> </td></tr><tr> <td>  <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">165  165 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">215  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305 </td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2"> <code>R</code> </td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
+<table><caption>표 4.7-1 C형 또는 Z형 단면의 <code>R</code>값</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td> <code>R</code> </td></tr><tr> <td>  <code>d</code> <code>\le</code>165  165 &lt; <code>d</code> <code>\le</code>215  215 &lt; <code>d</code> <code>\le</code>305  215 &lt; <code>d</code> <code>\le</code>305 </td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2"> <code>R</code> </td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
 
 저감계수 $`R`$은 다음 조건들을 만족시키는 지붕 및 벽체 시스템에 한하여 적용한다.
 
