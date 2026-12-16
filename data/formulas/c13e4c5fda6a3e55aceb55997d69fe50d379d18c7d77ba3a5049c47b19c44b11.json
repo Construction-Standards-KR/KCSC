@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "r_t = \\frac{b_{fc}}{\\sqrt{12\\left(\\frac{h_0}{d} + \\frac{1}{6}a_w \\frac{h^2}{h_0 d}\\right)}}"
+}

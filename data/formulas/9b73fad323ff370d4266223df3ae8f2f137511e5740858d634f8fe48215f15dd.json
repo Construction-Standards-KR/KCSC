@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{cr} = C_b \\left[ F_y - (0.3F_y) \\left( \\frac{L_b - L_p}{L_r - L_p} \\right) \\right] \\le F_y"
+}

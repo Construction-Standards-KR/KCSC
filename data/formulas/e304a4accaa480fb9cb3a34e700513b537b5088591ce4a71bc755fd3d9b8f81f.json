@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{cr} = \\frac{C_b \\pi^2 E}{\\left( \\frac{L_b}{r_{ts}} \\right)^2} \\sqrt{1 + 0.078 \\frac{Jc}{S_x h_o} \\left( \\frac{L_b}{r_{ts}} \\right)^2}"
+}

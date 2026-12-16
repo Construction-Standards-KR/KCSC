@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_{pg} = 1 - \\frac{a_w}{1200 + 300a_w} \\left( \\frac{h_c}{t_w} - 5.7 \\sqrt{\\frac{E}{F_y}} \\right) \\le 1.0"
+}

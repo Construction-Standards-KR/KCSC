@@ -684,7 +684,9 @@ $$
 
 나.  <img src="../../assets/fcbafe72637f1fc33bb3974d86c1e689d2c03cee03f5e63a4e87e75060d0648e.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/c33691fa45debd71c1cd0de0326aac3303c1c4e596a395eae274fc1091cf728e.gif" alt="KCSC image">                   (4.2-24)
+$$
+A_e = \left[ \frac{0.038 E}{F_y (D/t)} + \frac{2}{3} \right] A_g \tag{4.2-24}
+$$
 
 여기서, <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 원형강관의 외경(mm)
 
@@ -716,7 +718,9 @@ $$
 
 모멘트분포가 일정하지 않은 휨부재의 횡비틀림좌굴강도 산정 시 보정계수 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">는 다음과 같다.
 
-<img src="../../assets/11c8c1239a9f02bb49937a14cbb88fca71bb268f5819fcb532cbb4d431b242b9.gif" alt="KCSC image">             (4.3-1)
+$$
+C_b = \frac{12.5 M_{max}}{2.5 M_{max} + 3 M_A + 4 M_B + 3 M_C} \tag{4.3-1}
+$$
 
 단,
 
@@ -752,7 +756,9 @@ $$
 
 (1) 소성모멘트
 
-<img src="../../assets/c49a1324a1243cee95c89f8f47d0fc46e6cfd2b70b725888faef4feaf63ec650.gif" alt="KCSC image">                      (4.3-2)
+$$
+M_n = M_p = F_y Z_x \tag{4.3-2}
+$$
 
 여기서, <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복강도(MPa)
 
@@ -764,15 +770,21 @@ $$
 
 ②  <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/673e5ca65e14ed4416aa35b15e997f8a6e556342e47d91a5011ef8502a5b5155.gif" alt="KCSC image">       (4.3-3)
+$$
+M_n = C_b \left[ M_p - (M_p - 0.7 F_y S_x) \left( \frac{L_b - L_p}{L_r - L_p} \right) \right] \le M_p \tag{4.3-3}
+$$
 
 ③  <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/855a2889f0b107cef7098e86de2945171626d18e70a2604bc4e89d55d5769e69.gif" alt="KCSC image">                     (4.3-4)
+$$
+M_n = F_{cr} S_x \le M_p \tag{4.3-4}
+$$
 
 여기서, <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 보의 비지지길이(mm)
 
-<img src="../../assets/e304a4accaa480fb9cb3a34e700513b537b5088591ce4a71bc755fd3d9b8f81f.gif" alt="KCSC image">     (4.3-5)
+$$
+F_{cr} = \frac{C_b \pi^2 E}{\left( \frac{L_b}{r_{ts}} \right)^2} \sqrt{1 + 0.078 \frac{Jc}{S_x h_o} \left( \frac{L_b}{r_{ts}} \right)^2} \tag{4.3-5}
+$$
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수(MPa)
 
@@ -784,9 +796,13 @@ $$
 
 소성한계 비지지길이 <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image"> 및 비탄성한계 비지지길이 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">은 다음과 같이 산정한다.
 
-<img src="../../assets/c062ba4c8792786abeb90b06dd35e2ad6961cc9a50a494191497e003cd30f633.gif" alt="KCSC image">                     (4.3-6)
+$$
+L_p = 1.76 r_y \sqrt{\frac{E}{F_y}} \tag{4.3-6}
+$$
 
-<img src="../../assets/370464b19c995c3be5a9a5b9f4fd461555d3d07aaa8a945bf8f4a55e209a68bf.gif" alt="KCSC image">   (4.3-7)
+$$
+L_r = 1.95 r_{ts} \frac{E}{0.7 F_y} \sqrt{\frac{Jc}{S_x h_o}} \sqrt{1 + \sqrt{1 + 6.76 \left( \frac{0.7 F_y}{E} \frac{S_x h_o}{Jc} \right)^2}} \tag{4.3-7}
+$$
 
 여기서, <img src="../../assets/083927dc179be1203daf815bf96dc2cd7c28052468e5b1ab1fcc2b38ea6818fa.gif" alt="KCSC image">      (4.3-8)
 
@@ -808,11 +824,15 @@ $$
 
 ①  비조밀단면 플랜지를 갖는 단면
 
-<img src="../../assets/4bc9d4d259171c7024ac1024ec2f1b643c39bcfa6ff6b3fa0fd98de4315de7b5.gif" alt="KCSC image">           (4.3-9)
+$$
+M_n = \left[ M_p - (M_p - 0.7 F_y S_x) \left( \frac{\lambda - \lambda_{pf}}{\lambda_{rf} - \lambda_{pf}} \right) \right] \tag{4.3-9}
+$$
 
 ②  세장판 단면 플랜지를 갖는 단면
 
-<img src="../../assets/fb614155f14d7d05cad7c46bba80681cd96c429e7429e23d79c2ff85224707e1.gif" alt="KCSC image">                     (4.3-10)
+$$
+M_n = \frac{0.9 E k_c S_x}{\lambda^2} \tag{4.3-10}
+$$
 
 여기서, <img src="../../assets/3d826048c9e16dc249c0754d70d536b7429f51562c36b36dff09015220f8dd7c.gif" alt="KCSC image">
 
@@ -830,7 +850,9 @@ $$
 
 (1) 압축플랜지 항복강도
 
-<img src="../../assets/fb17edd510666bad1aa06f14788e536cbf31dddb54a7ef57b4ac98f7dede78a0.gif" alt="KCSC image">                 (4.3-11)
+$$
+M_n = R_{pc} M_{yc} = R_{pc} F_y S_{xc} \tag{4.3-11}
+$$
 
 여기서,  <img src="../../assets/06ca68cefc7c6cbc6097e3a3c7ff66428873139baeb4a0d56708d2266384803b.gif" alt="KCSC image">는 압축플랜지의 항복모멘트(N·mm)이다.
 
@@ -840,33 +862,47 @@ $$
 
 ②  <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/aa3e5934a7e38fef1093a025346b3d7cc5fbb90dd5635b1c981239df593f3503.gif" alt="KCSC image">  (4.3-12)
+$$
+M_n = C_b \left[ R_{pc} M_{yc} - (R_{pc} M_{yc} - F_L S_{xc}) \left( \frac{L_b - L_p}{L_r - L_p} \right) \right] \le R_{pc} M_{yc} \tag{4.3-12}
+$$
 
 ③  <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/e6e97faa77078a6c3c94570c77ea98700201a5a3e77b200887ef6ff07f7ad92d.gif" alt="KCSC image">                  (4.3-13)
+$$
+M_n = F_{cr}S_{xc} \le R_{pc}M_{yc} \tag{4.3-13}
+$$
 
 여기서, <img src="../../assets/65bdc2c4b67308264f41bf317cb73f6284bb9a1d5065e8be410d37395f80a754.gif" alt="KCSC image">      (4.3-14)
 
-<img src="../../assets/e877c9595c75e3d35192c84da22fc057d5d26666c1c1142be632fb8107ce18f5.gif" alt="KCSC image">   (4.3-15)
+$$
+F_{cr} = \frac{C_b \pi^2 E}{\left(\frac{L_b}{r_t}\right)^2} \sqrt{1 + 0.078 \frac{J}{S_{xc}h_0}\left(\frac{L_b}{r_t}\right)^2} \tag{4.3-15}
+$$
 
 가. <img src="../../assets/72a6fdb016d384640fb00408d57af95a0001e6700a8a95db329d6b4f7f6387b0.gif" alt="KCSC image">의 경우, <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">의 값은 0으로 한다. <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image">는 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대한 압축플랜지의 단면2차모멘트이다. 응력 <img src="../../assets/f0dcd15ca3e150c035517c21232aabd59295fa5d8837bd216a411f3a1825df0d.gif" alt="KCSC image">은 다음과 같이 산정한다.
 
 (가) <img src="../../assets/f9bc8b40f032e5402cfbc65a7fff3f93263c342b3f250ca3525f39019f0727fd.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/19f15117e421b2d8e4a9037cad99e10b0d090ec0c999f1c919cb5e8cdfdaf0d0.gif" alt="KCSC image">                      (4.3-16a)
+$$
+F_L = 0.7 F_y \tag{4.3-16a}
+$$
 
 (나) <img src="../../assets/52f67bb94ba67e66538aa89182ba3d4adc153b4930ae652c36c3b9f60c164fcc.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/ee2e87785db27d386b393284853ee40071c8e245ce0c25f539f874ecfead393f.gif" alt="KCSC image">                  (4.3-16b)
+$$
+F_L = F_y \frac{S_{xt}}{S_{xc}} \ge 0.5 F_y \tag{4.3-16b}
+$$
 
 항복한계상태에서의 한계 비지지길이 <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image">는
 
-<img src="../../assets/8ee5acdbfe8d70e0cd97e296f95f283225e21d9c9f0f58a625e52e5e288e0775.gif" alt="KCSC image">                     (4.3-17)
+$$
+L_p = 1.1r_t \sqrt{\frac{E}{F_y}} \tag{4.3-17}
+$$
 
 비탄성 비틀림좌굴 한계상태에서의 한계 비지지길이 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">은
 
-<img src="../../assets/73d8ad6292456cc69fb062a913811261fb43fc55635b53e51ba99ba31546edcd.gif" alt="KCSC image">    (4.3-18)
+$$
+L_r = 1.95r_t \frac{E}{F_L} \sqrt{\frac{J}{S_{xc}h_0}} \sqrt{1 + \sqrt{1 + 6.76\left(\frac{F_L}{E} \frac{S_{xc}h_0}{J}\right)^2}} \tag{4.3-18}
+$$
 
 나. 웨브 소성화계수 <img src="../../assets/dfdd6c6b7521022876f581c02715ce60e58abf466dceb75da77d6fef82c7062c.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
@@ -874,15 +910,21 @@ $$
 
 ㉮   <img src="../../assets/2db0e13e82b5863d47039d5aff34570fb0aa7c2577b42baae9f0c06b5ca4d919.gif" alt="KCSC image">일 때;
 
-<img src="../../assets/209211d49e5959a045a42b2a88b5173371015ddab58772f427afe133d2ec567c.gif" alt="KCSC image">                      (4.3-19a)
+$$
+R_{pc} = \frac{M_p}{M_{yc}} \tag{4.3-19a}
+$$
 
 ㉯  <img src="../../assets/0b593af0ce617343cfa6bb4284f4c8de289482f35813f78d7b246ce895d20f24.gif" alt="KCSC image">일 때;
 
-<img src="../../assets/92c9586af218b19fcf3345cbf7baf51fab4a036b45c91268ece6681627723627.gif" alt="KCSC image">      (4.3-19b)
+$$
+R_{pc} = \left[\frac{M_p}{M_{yc}} - \left(\frac{M_p}{M_{yc}} - 1\right)\left(\frac{\lambda - \lambda_{pw}}{\lambda_{rw} - \lambda_{pw}}\right)\right] \le \frac{M_p}{M_{yc}} \tag{4.3-19b}
+$$
 
 (나) <img src="../../assets/74db557d3193121ca746c0c73da30a4ff5c7b6e696f973695666f41000122eca.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/4ea852bf249c76e033d39602c109cdcf9962984e5073aa191ca2c251deadb605.gif" alt="KCSC image">                       (4.3-19c)
+$$
+R_{pc} = 1.0 \tag{4.3-19c}
+$$
 
 여기서, <img src="../../assets/9db1a556d0b8d626897b42f578c61774bbb4737110660f47e7824dcbf31077ae.gif" alt="KCSC image">
 
@@ -902,7 +944,9 @@ $$
 
 (가) 사각형 압축플랜지를 갖는 H형강 부재의 경우
 
-<img src="../../assets/c13e4c5fda6a3e55aceb55997d69fe50d379d18c7d77ba3a5049c47b19c44b11.gif" alt="KCSC image">                (4.3-20)
+$$
+r_t = \frac{b_{fc}}{\sqrt{12\left(\frac{h_0}{d} + \frac{1}{6}a_w \frac{h^2}{h_0 d}\right)}} \tag{4.3-20}
+$$
 
 여기서, <img src="../../assets/2ecc8e4c96e3b386cf71acc1adf0ba9e7c56de9dd2a99a375179fa00a324113e.gif" alt="KCSC image">       (4.3-21)
 
@@ -912,7 +956,9 @@ $$
 
 (나) 압축플랜지에 ㄷ형강으로 캡을 씌우거나 커버플레이트가 부착된 H형강 부재의 경우 사각형 압축플랜지를 갖는 H형강 부재의 경우, 다음의 근사식을 대신 사용할 수 있다.
 
-<img src="../../assets/12dee2c4a8f67c28feac7e5eacdf5f4e89ef8898ca2a98f3f63af78132a034ee.gif" alt="KCSC image">                   (4.3-22)
+$$
+r_t = \frac{b_{fc}}{\sqrt{12\left(1 + \frac{1}{6}a_w\right)}} \tag{4.3-22}
+$$
 
 여기서, <img src="../../assets/8bc0f233bd155de8e519cc3f25bca20a7a5846053a85464b32e5ffcc9d253e7c.gif" alt="KCSC image"> : 압축플랜지와 압축 측 웨브의 1/3에 해당하는 면적을 합한 단면의 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축에 대한 단면2차반경(mm)
 
@@ -922,11 +968,15 @@ $$
 
 ②  비조밀단면 플랜지의 경우
 
-<img src="../../assets/e152d069097aaab49bcf790b763f55ae405fd9a9304cd3fdf7e8c4f23dbd8fc7.gif" alt="KCSC image">       (4.3-23)
+$$
+M_n = \left[R_{pc}M_{yc} - (R_{pc}M_{yc} - F_LS_{xc})\left(\frac{\lambda - \lambda_{pf}}{\lambda_{rf} - \lambda_{pf}}\right)\right] \tag{4.3-23}
+$$
 
 ③ 세장판 단면플랜지의 경우
 
-<img src="../../assets/3ed7011552bb2892f40c1f024da925ba75ec3ec217d2c1fdf39375ed459ad5b3.gif" alt="KCSC image">                    (4.3-24)
+$$
+M_n = \frac{0.9Ek_cS_{xc}}{\lambda^2} \tag{4.3-24}
+$$
 
 여기서, <img src="../../assets/4bec94b6c9daabdc2b23143eb64c349558cf1d42d9bb6ad4b2a7d862bc4714df.gif" alt="KCSC image"> : 식 (4.3-16a) 또는 식 (4.3-16b)에 따라 산정한다.
 
@@ -946,7 +996,9 @@ $$
 
 ②  <img src="../../assets/75661a4ed04bfbe9461d47cc3c060450aedf66466a49c8f8572f493c70c81be6.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/a8ef85c16aab1a0d650a98fa844f2e5beeb58a8b7145b231b05a6898457e4b18.gif" alt="KCSC image">                       (4.3-25)
+$$
+M_n = R_{pt}M_{yt} \tag{4.3-25}
+$$
 
 여기서, <img src="../../assets/f546ad88191cb6aefbb68626a3ce291a471af3629ee0c6a3be5de88d1ef68869.gif" alt="KCSC image">
 
@@ -956,15 +1008,21 @@ $$
 
 (가)  <img src="../../assets/d0cdfbb9f8031d0cef68e33685cc54934f006cf998a78ce7a2fe2dabc6720e91.gif" alt="KCSC image">일 때
 
-<img src="../../assets/9da6e42570af2c3a1cb1bbe5c56f73996e3fde3380d5df0a6dfcb1cada466c91.gif" alt="KCSC image">                      (4.3-26a)
+$$
+R_{pt} = \frac{M_p}{M_{yt}} \tag{4.3-26a}
+$$
 
 (나)  <img src="../../assets/4f2c4c88fca572faa5872e128a3e2504386d7eac0e34b2a605231733c68d16ec.gif" alt="KCSC image">일 때
 
-<img src="../../assets/0eca525669e8b1340aeeea84c82cd688aa55324beb755c4dd1e83d538a615a35.gif" alt="KCSC image">       (4.3-26b)
+$$
+R_{pt} = \left[ \frac{M_p}{M_{yt}} - \left( \frac{M_p}{M_{yt}} - 1 \right) \left( \frac{\lambda - \lambda_{pw}}{\lambda_{rw} - \lambda_{pw}} \right) \right] \le \frac{M_p}{M_{yt}} \tag{4.3-26b}
+$$
 
 나. <img src="../../assets/74db557d3193121ca746c0c73da30a4ff5c7b6e696f973695666f41000122eca.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/0c4e0cf6194b3feb392cd58fa6ecdece10501fde2aab76bab3ba6c99647b6d69.gif" alt="KCSC image">                       (4.3-26c)
+$$
+R_{pt} = 1.0 \tag{4.3-26c}
+$$
 
 여기서, <img src="../../assets/d539715e7331162406163adc46d1c4bb433deb754e212e9cbca2f551c09af2c6.gif" alt="KCSC image">
 
@@ -980,35 +1038,49 @@ $$
 
 (1) 압축플랜지 항복강도
 
-<img src="../../assets/e6e8522afe6690d276be1a92f87b23926724655e9c30d9820f6366a04c76d9d4.gif" alt="KCSC image">                      (4.3-27)
+$$
+M_n = R_{pg}F_yS_{xc} \tag{4.3-27}
+$$
 
 (2) 횡비틀림좌굴강도
 
-<img src="../../assets/b6413f05fdbfa83c95e42bbeb17d0dc0b0e2069ccb90a3619669030c27eef065.gif" alt="KCSC image">                      (4.3-28)
+$$
+M_n = R_{pg}F_{cr}S_{xc} \tag{4.3-28}
+$$
 
 ①  <img src="../../assets/f8389e78515420b2057e8acabc83dadbdba38384a85cd41b2198fad4e5569ed9.gif" alt="KCSC image">의 경우에는 횡비틀림좌굴강도를 산정하지 않는다.
 
 ②  <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/9b73fad323ff370d4266223df3ae8f2f137511e5740858d634f8fe48215f15dd.gif" alt="KCSC image">           (4.3-29)
+$$
+F_{cr} = C_b \left[ F_y - (0.3F_y) \left( \frac{L_b - L_p}{L_r - L_p} \right) \right] \le F_y \tag{4.3-29}
+$$
 
 ③  <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/fff5ac82f37fb4c4c8c670302f3cfe6ac7688d5dbd314d2d426371d3f8ac8440.gif" alt="KCSC image">                    (4.3-30)
+$$
+F_{cr} = \frac{C_b \pi^2 E}{\left( \frac{L_b}{r_t} \right)^2} \le F_y \tag{4.3-30}
+$$
 
 여기서,  <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image"> : 식 (4.3-17)에 따라 산정한다.
 
-<img src="../../assets/95569f6d671ab3f762d44f331431b269546582a7ae9947d6384917aaf65f9a2c.gif" alt="KCSC image">                     (4.3-31)
+$$
+L_r = \pi r_t \sqrt{\frac{E}{0.7F_y}} \tag{4.3-31}
+$$
 
 <img src="../../assets/174297a57426f57f705415f9a1272cc4eb1468d7ae5af034283d77c8f60a9433.gif" alt="KCSC image"> : 휨강도 감소계수
 
-<img src="../../assets/59e4abca3f6b5fda9599db65f510810347c1508a8b08c5a5756448ff8f254697.gif" alt="KCSC image">       (4.3-32)
+$$
+R_{pg} = 1 - \frac{a_w}{1200 + 300a_w} \left( \frac{h_c}{t_w} - 5.7 \sqrt{\frac{E}{F_y}} \right) \le 1.0 \tag{4.3-32}
+$$
 
 여기서,<img src="../../assets/33c0bd945d29f0bfcd893c9b84fc2321a2b7bd926b4e0e4c43eced6c5f7a5044.gif" alt="KCSC image">는 식 (4.3-21)에 따라 산정하며 10을 초과할 수 없다. <img src="../../assets/2c5edd371e10d02a0a33c2c0ccde5980a213ed2b565a8fd06085e5a944021af3.gif" alt="KCSC image">는 4.3.2.1.1.4에 제시된 횡좌굴에 대한 유효단면2차반경이다.
 
 (3) 압축플랜지 국부좌굴강도
 
-<img src="../../assets/8f1f0026c6396efe9971b55da32cc23089a20c36a87b7459f448bd1927974c58.gif" alt="KCSC image">                     (4.3-33)
+$$
+M_n = R_{pg}F_{cr}S_{xc} \tag{4.3-33}
+$$
 
 ①  조밀단면 플랜지를 갖는 단면의 경우에는 압축플랜지 국부좌굴강도를 산정하지 않는다.
 
