@@ -174,7 +174,7 @@ $$
 
 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image"> : KDS 14 31 80(4.4) 에 따라 계산된 합성기둥의 공칭압축강도 (N)
 
-<img src="../../assets/51a4f96fa1879defdf2f62444c37dceebb5498484c308f217b89668eacfe9a3b.gif" alt="KCSC image"> : 콘크리트의 설계기준 압축강도 (MPa)
+$`f_{ck}`$ : 콘크리트의 설계기준 압축강도 (MPa)
 
 <img src="../../assets/5721a758dc0d1aaba7e387093c21bf613e354ce5ef213615fcd45b3696872bc9.gif" alt="KCSC image">: 띠철근의 항복강도 (MPa)
 

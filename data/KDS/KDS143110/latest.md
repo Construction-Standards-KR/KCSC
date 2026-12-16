@@ -2162,7 +2162,7 @@ $$
 
 <img src="../../assets/86cc575f2d2b1886974530c45c707c44fbaaf2d3a8cb68e0ef9340bcfe8068fe.gif" alt="KCSC image"> : 콘크리트 바닥판이 경화되기 전이나 합성되기 전에 작용하는 설계영구하중에 대한 압축플랜지 응력(MPa)이며, 이 때 플랜지 횡방향 휨에 의한 응력은 포함하지 않는다.
 
-<img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 4.3.3.1.1.9(2)에 규정된 수평보강재가 설치된 웨브의 휨좌굴계수
+$`k`$ : 4.3.3.1.1.9(2)에 규정된 수평보강재가 설치된 웨브의 휨좌굴계수
 
 <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 6.3.1.1.1(1)②에 규정된 탄성계수비
 
@@ -2912,7 +2912,7 @@ $$
 C = \frac{1\cdot 57}{(D/t_w)^2} \left( \frac{E k}{F_{yw}} \right) \tag{4.3-187}
 $$
 
-여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 전단좌굴계수
+여기서, $`k`$ <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 전단좌굴계수
 
 $$
 = 5 + \frac{5}{(d_0/D)^2} \tag{4.3-188}
@@ -4074,7 +4074,7 @@ $$
 \frac{s_f}{t_f} \sqrt{\frac{F_{yf}}{k E}} \le R_1 \tag{4.3-283}
 $$
 
-여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 4.3.3.2.8.2에 규정된 균일분포 수직응력에 대한 판의 좌굴계수
+여기서, $`k`$ : 4.3.3.2.8.2에 규정된 균일분포 수직응력에 대한 판의 좌굴계수
 
 <img src="../../assets/38c070fa996b0c480c543d0c0458389cb1829b2570b0fc23218caef2aee1add3.gif" alt="KCSC image"> : 식 (4.3-272)로 산정된 박스플랜지의 한계세장비
 
@@ -4112,9 +4112,9 @@ $$
 
 <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 1.120<img src="../../assets/6b1cbdae24617a9cb3fe3f6bb4b02664596aa77a28cdd3674b1c6060b12b3ae6.gif" alt="KCSC image"> ($`n`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">2인 경우)
 
-<img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 등분포 수직응력에 대한 판의 좌굴계수
+$`k`$ <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 등분포 수직응력에 대한 판의 좌굴계수
 
-<img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 1.0≤<img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image">≤4.0
+<img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 1.0≤$`k`$≤4.0
 
 <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 등간격인 플랜지 종방향보강재의 수
 
@@ -4280,7 +4280,7 @@ $$
 
 <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브단면적(mm2)
 
-<img src="../../assets/51a4f96fa1879defdf2f62444c37dceebb5498484c308f217b89668eacfe9a3b.gif" alt="KCSC image"> : 콘크리트의 최소 28일 압축강도(MPa)
+$`f_{ck}`$ : 콘크리트의 최소 28일 압축강도(MPa)
 
 <img src="../../assets/e0192a5c41d5db5ead3b02ac2d482dfeed94ed1b6fa19eed3d81413a311343fe.gif" alt="KCSC image"> : 주철근의 단면적(mm2)
 
@@ -6234,9 +6234,9 @@ $$
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 강재 단면의 높이 (mm)
 
-<img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 집중하중 또는 지압 반력에 저항하는 플랜지의 외측 면으로부터 웨브의 필릿용접 끝단까지의 거리 (mm)
+$`k`$ : 집중하중 또는 지압 반력에 저항하는 플랜지의 외측 면으로부터 웨브의 필릿용접 끝단까지의 거리 (mm)
 
-<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 베어링의 길이 (mm). 단부 베어링에서는 <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> 이상이어야 한다.
+<img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 베어링의 길이 (mm). 단부 베어링에서는 $`k`$ 이상이어야 한다.
 
 <img src="../../assets/da4a06b5674d3b91fb771c2645e664b7b526e4b5fef028503c26684017227acb.gif" alt="KCSC image"> : 계수집중하중 또는 베어링 반력 (N)
 

@@ -5572,7 +5572,7 @@ $$
 
 ① <img src="../../assets/8e35c1edf8e7db68a4f7623ef05f178c7e4f5f9696b9a4f303984684b9c59691.gif" alt="KCSC image"> ≥  3.00 mm,
 
-② 설계기준압축강도 <img src="../../assets/51a4f96fa1879defdf2f62444c37dceebb5498484c308f217b89668eacfe9a3b.gif" alt="KCSC image"> = 17.2 MPa 이상인 보통중량콘크리트
+② 설계기준압축강도 $`f_{ck}`$ = 17.2 MPa 이상인 보통중량콘크리트
 
 ③ <img src="../../assets/ac12ba5b9383db58499bdf8b2183a6bdd14ef36cb4a4310e83faeaf2e3493e07.gif" alt="KCSC image"> ≥  3<img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image">,
 
@@ -6808,7 +6808,7 @@ $$
 
 <img src="../../assets/3907bd417cdaaf6f8abdd7a6d5e5d58ec8eb7dbe07d51d240676c0445ac28bd1.gif" alt="KCSC image">                              (4.13-9)
 
-여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> = 4.12에서 다양한 요소별 및 지점조건에 따라 제시되는 판좌굴계수
+여기서, $`k`$ = 4.12에서 다양한 요소별 및 지점조건에 따라 제시되는 판좌굴계수
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
 
@@ -7052,7 +7052,7 @@ $$
 
 <img src="../../assets/3907bd417cdaaf6f8abdd7a6d5e5d58ec8eb7dbe07d51d240676c0445ac28bd1.gif" alt="KCSC image">                            (4.13-30)
 
-여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 4.12에 제시된 다양한 종류의 요소와 지지조건에 대한 판좌굴계수
+여기서, $`k`$ : 4.12에 제시된 다양한 종류의 요소와 지지조건에 대한 판좌굴계수
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
 

@@ -284,9 +284,9 @@ $$
 
 여기서,
 
-<img src="../../assets/09792db838493d88368251b47fb48b6e9363be0ce92e89e2b822c38d9db2b425.gif" alt="KCSC image">=시멘트 중량 대비 플라이애쉬 혼입율(%)<img src="../../assets/cc3cb97260df9b430f4fab1af1958a50c96ba0319c6536d601eb55a2a5739e4a.gif" alt="KCSC image">50%
+<img src="../../assets/09792db838493d88368251b47fb48b6e9363be0ce92e89e2b822c38d9db2b425.gif" alt="KCSC image">=시멘트 중량 대비 플라이애쉬 혼입율(%)$`\le`$50%
 
-<img src="../../assets/e6ae5c40bdba4458b6c90987afa2284e602760cd10103d7360fb800c664cefe2.gif" alt="KCSC image">=시멘트 중량 대비 고로슬래그 혼입율(%)<img src="../../assets/cc3cb97260df9b430f4fab1af1958a50c96ba0319c6536d601eb55a2a5739e4a.gif" alt="KCSC image">70%
+<img src="../../assets/e6ae5c40bdba4458b6c90987afa2284e602760cd10103d7360fb800c664cefe2.gif" alt="KCSC image">=시멘트 중량 대비 고로슬래그 혼입율(%)$`\le`$70%
 
 (7)기준재령 확산계수와 재령계수는 신뢰할 만한 자료가 있는 경우 그 값을 사용할 수 있다.
 

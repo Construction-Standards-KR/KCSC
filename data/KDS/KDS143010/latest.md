@@ -1004,7 +1004,7 @@ $$
 
 <img src="../../assets/a996d35409fdfea58ad96eb023cd46c6a07e47f5b5ffd36ac5291a06247b5d1c.gif" alt="KCSC image"> : 플랜지 표면에서 복부판 필렛 선단까지의 거리 (mm)
 
-<img src="../../assets/1d02effc8152e8346fa54681efd468643da8bb8992712200460af614030a1611.gif" alt="KCSC image"> : 집중력이 작용하는 폭 (단부 반력인 경우 <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image">이상의 값) (mm)
+<img src="../../assets/1d02effc8152e8346fa54681efd468643da8bb8992712200460af614030a1611.gif" alt="KCSC image"> : 집중력이 작용하는 폭 (단부 반력인 경우 $`k`$이상의 값) (mm)
 
 <img src="../../assets/a5084d7e6bfacf906975c9b6c0e9a204f5fbb4c0449ffc116aa5373c504d9079.gif" alt="KCSC image"> : 복부판의 두께 (mm)
 
@@ -1108,7 +1108,7 @@ $$
 
 여기서, <img src="../../assets/44be33ea040629a5424bc78d48cc06f4f66e1e6771a1ae1c152ccd55ddf59601.gif" alt="KCSC image"> :   보강재 항복강도 (MPa)
 
-<img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image">   :   기둥플랜지 표면에서 복부판 필렛 선단까지의 거리 (mm)
+$`k`$   :   기둥플랜지 표면에서 복부판 필렛 선단까지의 거리 (mm)
 
 <img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image">   :   집중력을 전달하는 플랜지 또는 접합판의 두께 (mm)
 

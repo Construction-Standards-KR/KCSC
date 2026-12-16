@@ -1744,7 +1744,7 @@ $$
 
 <table><caption>그림 4.7-1  종방향보강재의 경계조건</caption><tbody><tr> <td> <img src="../../assets/e76affce409bd11222edc725f64794115f6ec32c43a76ea4fffbd8783930cf54.png" alt="KCSC image"> </td> <td> <img src="../../assets/d82c93c344cbfa0f95b01f6c2cec50c5eba477a4364dfd80ab3426b7a960dd5e.png" alt="KCSC image"> </td></tr><tr> <td> (a) 폐단면 보강재 </td> <td> (b) 개단면 보강재  </td></tr></tbody></table>
 
-<table><caption>표 4.7-1  경계조건에 따른 판요소의 좌굴계수 <img src="../../assets/29e4216ef585bf14973d9e84cbfb6d134690775ffe07fea51eaec790a6d3d1c4.gif" alt="KCSC image"></caption><tbody><tr> <td> 경계조건 </td> <td> <img src="../../assets/10c80b6bccea8e6e2e3a7a6d5fb2505f8c383ffdb674381dee5d8bffe87572bd.gif" alt="KCSC image"> </td></tr><tr> <td> FD-FD </td> <td> 6.97 </td></tr><tr> <td> FD-SS </td> <td> 5.40 </td></tr><tr> <td> SS-SS </td> <td> 4.00 </td></tr><tr> <td> FD-FF </td> <td> 1.28 </td></tr><tr> <td> SS-FF </td> <td> 0.43 </td></tr></tbody></table>
+<table><caption>표 4.7-1  경계조건에 따른 판요소의 좌굴계수 <code>k</code></caption><tbody><tr> <td> 경계조건 </td> <td> <code>k</code> </td></tr><tr> <td> FD-FD </td> <td> 6.97 </td></tr><tr> <td> FD-SS </td> <td> 5.40 </td></tr><tr> <td> SS-SS </td> <td> 4.00 </td></tr><tr> <td> FD-FF </td> <td> 1.28 </td></tr><tr> <td> SS-FF </td> <td> 0.43 </td></tr></tbody></table>
 
 만일, <img src="../../assets/175ff8e15d108e11632ef7a3ce3847d049efa6ae0a21140f294e3b5e21c6efa7.gif" alt="KCSC image">인 경우, 극한강도 <img src="../../assets/1dba2c3c3034c13fac85d6a70affbd58113dea3ec4a2e661598ac57931e9b4e7.gif" alt="KCSC image">는 비탄성좌굴(inelastic buckling)을 고려한 다음 식으로 구한다.
 
