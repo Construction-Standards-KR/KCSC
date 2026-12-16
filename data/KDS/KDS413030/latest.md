@@ -324,11 +324,11 @@ $`A`$       ：부재의 원단면적
 
 <img src="../../assets/05ad3a2325aec6076e138f923ce1f26d80df4fee1a934d67e9b316be0425bd73.gif" alt="KCSC image">     ：가중 평균단면적
 
-$`A_b`$       ：내부지점 또는 집중하중 점의 지압스티프너에 대해서는 <img src="../../assets/47277f3060fb41209c8a136c9d67605943ab559dacc8b490c7f63592b7e041a1.gif" alt="KCSC image">, 단부지점의 지압스티프너에 대해서는 <img src="../../assets/b67a67f832ffb1ac0639b98d0f779735d6f58ba08e727e105cba6b310b421b03.gif" alt="KCSC image">
+$`A_b`$       ：내부지점 또는 집중하중 점의 지압스티프너에 대해서는 $`b_1 t + A_s`$, 단부지점의 지압스티프너에 대해서는 $`b_2 t + A_s`$
 
 $`A_b`$       ：볼트의 전체 단면적
 
-$`A_c`$       ：내부지점 또는 집중하중 점의 지압스티프너에 대해서는 <img src="../../assets/9ebd3d3c7a0ac8711419e7414715b7f8bd7b2c1289f489bb10a057b4821296de.gif" alt="KCSC image">, 단부지점의 지압스티프너에 대해서는 <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">
+$`A_c`$       ：내부지점 또는 집중하중 점의 지압스티프너에 대해서는 $`18t^2 + A_s`$, 단부지점의 지압스티프너에 대해서는 $`10t^2 + A_s`$
 
 $`A_e`$       ：응력 $`F_n`$에서의 유효단면적
 
@@ -410,7 +410,7 @@ $`C_\omega`$       ：단면의 비틀림 와핑상수
 
 <img src="../../assets/823eea05d2e37ef337be8a66c541e19c4ee544954373ed3c641cc684d3733f1b.gif" alt="KCSC image">      ：플랜지의 비틀림 와핑 상수
 
-<img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image">       ：압축 변형률 계수
+$`C_{\mu}`$       ：압축 변형률 계수
 
 <img src="../../assets/f12a20a75dc49a4ba6cec26843feb074f63e05f6269380b1a5d26be678a742a3.gif" alt="KCSC image">      ：압축 변형률 계수
 
@@ -514,7 +514,7 @@ $`F_u`$       ：볼트의 인장강도
 
 <img src="../../assets/3e0693e352a292b8411e4919e203c04f4a7dc7d821569a054cc50bdaa78977a0.gif" alt="KCSC image">      ：지압스티프너의 $`F_{\mu s}`$와 보 웨브의 $`F_x`$ 중에서 작은 값
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image">      ：용접재의 인장강도
+$`F_{rr}`$      ：용접재의 인장강도
 
 $`F_x`$       ：강재의 항복강도
 
@@ -536,7 +536,7 @@ $`H`$       ：층고
 
 <img src="../../assets/c18cae47558a21059ef882ba58a6eef023c9eba634051770f1416ab7fc82e2c3.gif" alt="KCSC image">    ：타정공구직결파스너 강재의 로크웰 C 경도
 
-<img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">        ：각 구성요소가 구속판요소로 거동하기에 충분한 적정크기 스티프너의 단면2차모멘트
+$`I_a`$        ：각 구성요소가 구속판요소로 거동하기에 충분한 적정크기 스티프너의 단면2차모멘트
 
 <img src="../../assets/d865b9c32791dd18d05d9508a459139419a93b8d7677eb11fa475a0b8d3f7ed8.gif" alt="KCSC image">      ：좌굴축에 대한 가중 평균 단면2차모멘트
 
@@ -564,7 +564,7 @@ $`I_s`$        ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브
 
 <img src="../../assets/607d1c77c5af97ccd19c44821c5d64d49147e24b6900609ed2355cefd4714491.gif" alt="KCSC image">       ：플랜지의 x축 단면2차모멘트
 
-<img src="../../assets/ddc8a5517b93e2d3c3d1673df526fca7f3d49faaeaa1a8cc18f73533efe27338.gif" alt="KCSC image">       ：중도리 웨브에 평행한 도심축과 수직인 도심축에 대한 원단면의 단면상승모멘트
+$`I_{y\mu}`$       ：중도리 웨브에 평행한 도심축과 수직인 도심축에 대한 원단면의 단면상승모멘트
 
 <img src="../../assets/2f2bd1eb11eb4c1633518b149af6eb6a1422cf56a04e0230cb5ae0150d911e28.gif" alt="KCSC image">      ：강축과 약축에 대한 플랜지의 단면상승모멘트
 
@@ -884,7 +884,7 @@ $`R_b`$       ：감소계수
 
 $`R_c`$       ：감소계수
 
-<img src="../../assets/281bac4a53d0ff97c52115fbaa01af2118bcfbe2fac8ee7de344b39086dd6353.gif" alt="KCSC image">       ：$`I_s`$/<img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">
+<img src="../../assets/281bac4a53d0ff97c52115fbaa01af2118bcfbe2fac8ee7de344b39086dd6353.gif" alt="KCSC image">       ：$`I_s`$/$`I_a`$
 
 $`R_n`$       ：공칭강도
 
@@ -2098,7 +2098,7 @@ $$
 
 <img src="../../assets/afdec0e0bf8606b128ce760e00703b415375b3e759c81fddcc207a3ca3f49ebf.gif" alt="KCSC image">    (Z형 단면의 경우)           (4.1-15)
 
-여기서, <img src="../../assets/ddc8a5517b93e2d3c3d1673df526fca7f3d49faaeaa1a8cc18f73533efe27338.gif" alt="KCSC image">  :  중도리 웨브에 평행한 도심축이나 수직인 도심축에 대한 원단면의 단면 상승모멘트
+여기서, $`I_{y\mu}`$  :  중도리 웨브에 평행한 도심축이나 수직인 도심축에 대한 원단면의 단면 상승모멘트
 
 $`I_y`$  :  x축에 대한 원단면의 단면2차모멘트
 
@@ -2862,11 +2862,11 @@ $`F_y`$ : 강재의 항복강도
 
 여기서, $`E`$ : 강재의 탄성 계수
 
-<img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image"> : 다음과 같이 산정된 압축 변형률 계수
+$`C_{\mu}`$ : 다음과 같이 산정된 압축 변형률 계수
 
 (가) 중간 구속재가 없는 구속 압축 요소
 
-중간 구속재가 없는 압축 요소의 경우 <img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image">는 다음과 같이 계산한다.
+중간 구속재가 없는 압축 요소의 경우 $`C_{\mu}`$는 다음과 같이 계산한다.
 
 <img src="../../assets/324946f72914a4df2dbc4f52239abe29e6ef1f2812ab52395e7ca7951bc6d769.gif" alt="KCSC image">인 경우                   <img src="../../assets/ada12b6e32e572630b364110b35a4004f51e89e669e5a43b239266fa51b5e017.gif" alt="KCSC image">
 
@@ -2882,7 +2882,7 @@ $$
 
 (나) 비구속판 압축요소
 
-비구속 압축요소의 경우 <img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image">는 다음과 같이 계산한다.
+비구속 압축요소의 경우 $`C_{\mu}`$는 다음과 같이 계산한다.
 
 ㉮ 길이방향 한쪽 끝은 압축을 받고 다른 쪽은 인장을 받아 생기는 응력 구배를 가지는 비구속 압축요소
 
@@ -4340,7 +4340,7 @@ $`t_e`$  : 그루브용접의 유효목두께
 
 $`F_x`$  : 모재의 항복강도 중 최솟값
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접재의 인장강도
+$`F_{rr}`$ : 용접재의 인장강도
 
 ##### 4.8.2.2 아크점용접
 
@@ -4416,7 +4416,7 @@ $$
 
 $`t_{\ddagger}`$ : 최대 전단력 전달 면에서 전단력 전달에 기여하는 모재들의 전체 두께(도금 두께 제외)
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접재의 인장강도
+$`F_{rr}`$ : 용접재의 인장강도
 
 <img src="../../assets/28bcbe629bbb9dcf410684d2c750167e7e3e6dc4a47a86b0be86efa64d14b284.png" alt="KCSC image">
 
@@ -4464,7 +4464,7 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 다. 0.70 mm ≤ $`t_{\ddagger}`$ ≤ 1.60 mm
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image">의 정의는 4.8.2.2(2)① 절 참조한다.
+$`F_{rr}`$의 정의는 4.8.2.2(2)① 절 참조한다.
 
 <img src="../../assets/1d48255b0d98d2d5443b6a80848fd6fa480fc3dbea7819fd0fe90eb36310556b.png" alt="KCSC image">
 
@@ -4494,11 +4494,11 @@ $$
 
 가. <img src="../../assets/ac4296cd99283cd5df06e07af01237263d48355fbc08e14f44070c47fe9542f2.gif" alt="KCSC image"> ≤ 13.3 kN,
 
-나. <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> ≥  410 MPa,
+나. $`F_{rr}`$ ≥  410 MPa,
 
 다. $`F_u`$ ≤  560 MPa (접합하는 박판)
 
-라. <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> &gt; $`F_u`$
+라. $`F_{rr}`$ &gt; $`F_u`$
 
 변수 정의는 ②가.를 참조한다.
 
@@ -4530,7 +4530,7 @@ $`V_u`$ : 하중조합에 따른 연결 파스너 별 소요전단강도
 
 가. $`F_u`$ ≤  720 MPa,
 
-나. <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> ≥  410 MPa,
+나. $`F_{rr}`$ ≥  410 MPa,
 
 다. <img src="../../assets/ac4296cd99283cd5df06e07af01237263d48355fbc08e14f44070c47fe9542f2.gif" alt="KCSC image"> ≤ 13.3 kN,
 
@@ -4592,7 +4592,7 @@ $`L`$ : 반원형 단부를 제외한 봉합용접의 길이
 
 = <img src="../../assets/3fe41b66f26e88fc919ab2baf011c82efc554d32af76abbeca3c4da43b2009b6.gif" alt="KCSC image"> 단일 또는 이중 박판인 경우             (4.8-17)
 
-$`F_u`$, <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image">, $`t_{\ddagger}`$ 의 정의는 4.8.2.2(2)①절을 참조
+$`F_u`$, $`F_{rr}`$, $`t_{\ddagger}`$ 의 정의는 4.8.2.2(2)①절을 참조
 
 ② 박판과 박판 사이의 용접전단강도
 
@@ -4636,7 +4636,7 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 ① <img src="../../assets/3e54fc57d8a76c18fe2a4ecd02f07dccffd8f84afb0722449224f96984a13e86.gif" alt="KCSC image"> ≤32 mm
 
-② <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> ≥ 410 MPa
+② $`F_{rr}`$ ≥ 410 MPa
 
 ③ 0.70 mm ≤$`t_{\ddagger}`$ ≤ 1.60 mm
 
@@ -4644,7 +4644,7 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 여기서, <img src="../../assets/3e54fc57d8a76c18fe2a4ecd02f07dccffd8f84afb0722449224f96984a13e86.gif" alt="KCSC image"> : 공칭 봉합 높이(그림 4.8-11 참조)
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접재의 인장강도
+$`F_{rr}`$ : 용접재의 인장강도
 
 $`L_u`$ : 상부 측면겹침 아크봉합용접의 길이
 
@@ -4752,7 +4752,7 @@ $$
 
 $`L`$ : 모살용접 길이
 
-<img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접봉의 인장강도
+$`F_{rr}`$ : 용접봉의 인장강도
 
 $`t_w`$ : 유효 목두께
 
@@ -4828,7 +4828,7 @@ $`t_{\ddagger}`$ : 그림 4.8-14에서 4.8-16 까지에 나타낸 접합판 두�
 
 $`L`$ : 용접 길이
 
-$`F_u`$, <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 4.8.2.2(3)②가.절에서 정의되는 값
+$`F_u`$, $`F_{rr}`$ : 4.8.2.2(3)②가.절에서 정의되는 값
 
 $`h`$ : 끝단스티프너 높이
 
@@ -6254,7 +6254,7 @@ $`e`$ : 연결재의 첫 번째 선과 끝단스티프너 사이의 평판 폭(�
 
 $`D`$ : 4.12.3에 정의된 스티프너의 전체 길이
 
-단부 스티프너에서, $`d_s`$와 <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">는 $`w`$와 $`f`$를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 <img src="../../assets/0cba330a83b609038b70720bdde54472f52392f9709d2184f01b71fda0fea111.gif" alt="KCSC image">을 이용하여 산정한다.
+단부 스티프너에서, $`d_s`$와 $`I_a`$는 $`w`$와 $`f`$를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 <img src="../../assets/0cba330a83b609038b70720bdde54472f52392f9709d2184f01b71fda0fea111.gif" alt="KCSC image">을 이용하여 산정한다.
 
 $$
 w' = 2 e + \min(0.75 s, w_1) \tag{4.12-27}
