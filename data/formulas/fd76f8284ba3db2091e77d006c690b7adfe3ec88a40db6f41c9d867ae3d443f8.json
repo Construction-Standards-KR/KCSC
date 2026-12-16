@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_x = \\int_0^x \\frac{1}{2} K_o \\times \\gamma_t \\times h x^2 \\times (X - x) d x \\\\ = \\frac{1}{2} K_o \\times \\gamma_t \\int_0^x (\\frac{x}{n} + h o)^2 (X - x) d x \\\\ = \\frac{1}{2} K_o \\times \\gamma_t \\left[ \\frac{h o^2 \\times X^2}{2} + \\frac{h o \\times X^3}{3n} + \\frac{X^4}{12n^2} \\right]"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = P_v + P_{v \\ell} + \\frac{W_D}{B_O} + W_{\\ell} (\\mathrm{kN/m^2})"
+}

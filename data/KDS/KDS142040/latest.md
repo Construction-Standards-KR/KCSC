@@ -388,7 +388,9 @@ $$
 
 (1)콘크리트 구조물의 탄산화에 대한 내구성 평가는 목표내구수명에 도달하였을 때의 철근부식이 발생하는 탄산화 한계깊이와 구조물의 성능저하에 따른 예측 탄산화 깊이에 각각 내구성 감소계수와 환경계수를 곱하여 비교함으로써, 즉 다음 평가 기본식 부록 식 (3.3-1)에 따라 계산할 수 있다.
 
-<img src="../../assets/543135cc20f93dddd74dc71270bf1ee6b8883d18887691816b53b345b8103ba8.gif" alt="gamma_P`~`{y_p}≤phi_K`~`{y_lim}  ">                    (3.3-1)
+$$
+\gamma_P y_p \le \phi_K y_{\text{lim}} \tag{3.3-1}
+$$
 
 여기서, <img src="../../assets/241f987605882a18b1bb0a5fd77ff40435e484e51fc884454bc41127270a8ae8.gif" alt="gamma_P"> : 탄산화에 대한 환경계수로서 일반적으로 1.1
 
@@ -406,7 +408,9 @@ $$
 
 (2)예측 탄산화 깊이는 부록 식 (3.3-2)에 따라 계산할 수 있다.
 
-<img src="../../assets/a45967cccebde1ff89a8474a4b9e621ead9d3f5145895e7a7eabed19b4a3be01.gif" alt="y_{ p } = gamma _{ cb }  ~  alpha _{ d } `` sqrt  { t }   ">                      (3.3-2)
+$$
+y_p = \gamma_{cb} \alpha_d \sqrt{t} \tag{3.3-2}
+$$
 
 여기서, <img src="../../assets/ebbcfd50f22c39cab9a98afb0a2f4ee3b478259a8958b537d7feb769caa02d24.gif" alt=" gamma _{ cb }   "> : 탄산화 깊이 예측식의 변동성을 고려한 안전계수로서 일반적으로 1.15, 그러나, 고유동화 콘크리트의 경우는 1.1
 
@@ -432,7 +436,9 @@ $$
 
 (1)동결융해 저항성 시험을 통하여 얻어지는 상대동탄성계수와 콘크리트의 질량감소율을 지표로 동해에 관한 내구성을 평가한다. 이 때 동해에 대한 콘크리트 구조물의 내구성 평가는 부록 식 (3.4-1)에 의해 수행할 수 있다.
 
-<img src="../../assets/f40e6fa69603bb5c5826d11acb59447fa1e73272c1460dbf7001d637ce07c87a.gif" alt="gamma _P `~`F_d  `&lt;=`   phi_K `~`F_lim">                     (3.4-1)
+$$
+\gamma_P F_d \leqq \phi_K F_{\text{lim}} \tag{3.4-1}
+$$
 
 여기서, <img src="../../assets/9acaa6b5e4316089bae61f598799f96f716c42666789d15df1cb4a357b5bb84a.gif" alt=" gamma _P"> : 동해에 대한 환경계수로서 일반적으로 1.0
 
@@ -478,7 +484,9 @@ $$
 
 (1)화학적 침식에 의한 콘크리트 구조물의 내구성은 부록 식 (3.5-1)에 의해 평가할 수 있다.
 
-<img src="../../assets/bd06fb0934db722bc81f1e1ab73160227aee35361f3fd3ce53af78c2eb2cec75.gif" alt="gamma_P`~`{Z_p}≤phi_K`~`{Z_lim}  ">                    (3.5-1)
+$$
+\gamma_p Z_p \le \phi_K Z_{\text{lim}} \tag{3.5-1}
+$$
 
 여기서, <img src="../../assets/241f987605882a18b1bb0a5fd77ff40435e484e51fc884454bc41127270a8ae8.gif" alt="gamma_P"> : 화학적 침식에 대한 환경계수로서 일반적으로 1.1
 
@@ -510,7 +518,9 @@ $$
 
 (1)알칼리 골재반응에 대한 콘크리트 구조물의 내구성은 부록 식 (3.6-1)에 의해 평가할 수 있다.
 
-<img src="../../assets/f01e3098f396331a0d1d97ee53e071ca322c3c3395d8365918910579e6bee2e4.gif" alt="gamma_P`~`{R_p}≤phi_K`~`{R_lim}  ">                   (3.6-1)
+$$
+\gamma_p R_p \le \phi_K R_{\text{lim}} \tag{3.6-1}
+$$
 
 여기서, <img src="../../assets/241f987605882a18b1bb0a5fd77ff40435e484e51fc884454bc41127270a8ae8.gif" alt="gamma   _{P}"> : 알칼리 골재반응에 대한 환경계수로서 일반적으로 1.1
 
@@ -540,7 +550,9 @@ $$
 
 (1)콘크리트의 염해에 대한 내구성을 평가하기 위해 부록 식 (4.2-1)과 같이 염소이온의 확산계수를 평가한다.
 
-<img src="../../assets/04e671166360a6b9f8ca436b1be138f680d6db745e209426892f2256b7c16bca.gif" alt="gamma_p`~`D_p`&lt;=`phi_k`~`D_k">                      (4.2-1)
+$$
+\gamma_p D_p \leqq \phi_k D_k \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif" alt="gamma   _{p}"> : 염해에 대한 환경계수로서 일반적으로 1.11
 
@@ -558,11 +570,15 @@ $$
 
 ① <img src="../../assets/4e2858d24a7b58b59bb7ca401f8753def07e22b3f25ad047097d2c61612b7c53.gif" alt="t&lt;t_c">=30년에 대하여,
 
-<img src="../../assets/1c3ee63c4934bad57acbf071b6df94f5dc8ff3ff2802ef3b95a7a61c9d3c9468.gif" alt="D  _{p} ``=`` {D  _{R}} over {1-m} LEFT ( {t  _{R}} over {t} RIGHT )  ^{m} `">                    (4.2-2)
+$$
+D_p = \frac{D_R}{1-m} \left( \frac{t_R}{t} \right)^m \tag{4.2-2}
+$$
 
 ② <img src="../../assets/f9652be95da4b2b79eaa8989992a7f32200995f6e2a17d31f20363824edd8662.gif" alt="t GEQ t_c">=30년에 대하여,
 
-<img src="../../assets/bc07e43d9dfeaad80c7067f05e8d8d2a6fe5d72fc90972d7afa2a63d11890ae3.gif" alt="D  _{p} ```= {D  _{R}} over {1-m} `` LEFT [ (1-m)+m {t  _{c}} over {t} RIGHT ] LEFT ( {t  _{R}} over {t  _{c}} RIGHT )  ^{m}">            (4.2-3)
+$$
+D_p = \frac{D_R}{1-m} \left[ (1-m) + m \frac{t_c}{t} \right] \left( \frac{t_R}{t_c} \right)^m \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/0c620000e6c72ef32f5420d396d5d20a1deea7c98ebb57de16e73e018458048a.gif" alt="D  _{R} ``"> : 기준 시간(<img src="../../assets/7d044e69719d3ec036ff6d012c8f9894a7502ddb5c356d0b103fa73a55dea095.gif" alt="t_R">)에서 염소이온 확산계수
 
@@ -576,7 +592,9 @@ $$
 
 (3)기준 조건에서 측정된 확산계수 <img src="../../assets/0c620000e6c72ef32f5420d396d5d20a1deea7c98ebb57de16e73e018458048a.gif" alt="D  _{R} ``">은 구조물에 사용될 콘크리트에 대해 실제 실험이나 실측된 자료를 통해 구할 수 있으며, 실험을 통해 확산계수를 도출하는 경우에는 물-결합재비에 따른 확산계수 예측값을 다음의 부록 식 (4.2-4)로 나타낼 수 있다.
 
-<img src="../../assets/29988a64dbdf5bf53a4a4d7c7d1609da344f9e709dacd2a20ed53838ba2e4802.gif" alt="log`D  _{R} =a+b(W/B)">                   (4.2-4)
+$$
+\log D_R = a + b (W/B) \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/12659fbb901c169ce92861f20b507998e6efcda599001f8cca30e1ca0c533fda.gif" alt="a">, <img src="../../assets/ef652baf646286322a5bb6f18cb9442d213496700e82feefab5f794b4838fd4c.gif" alt="b`"> : 실험으로부터 정해지는 상수
 
@@ -588,7 +606,9 @@ $$
 
 (1)콘크리트의 탄산화에 대한 내구성을 평가하기 위해 부록 식 (4.3-1)과 같이 탄산화 속도계수를 평가한다.
 
-<img src="../../assets/681933668996471316f0cac1ad1d59659c31a10aecb34ac1717c9cd1edcbe862.gif" alt="gamma_p`~`{ alpha _p}≤phi_k`~`alpha_k  ">                      (4.3-1)
+$$
+\gamma_p \alpha_p \leqq \phi_k \alpha_k \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/31eea7e32849b2fb0db5cbe72fcca7d6da6f5d6efcf5d4ce154ec8ea194ce4b3.gif" alt="gamma   _{p} `"> : 탄산화를 고려한 환경계수로서 일반적으로 1.1
 
@@ -602,7 +622,9 @@ $$
 
 (1)탄산화 속도계수의 예측값 <img src="../../assets/a4a072fa2bc13f84f7c9e13289634f726151e84746b8a5e5713ee08a6c2d034e.gif" alt="alpha   _{p}">는 평가대상 콘크리트에 대해 실제 실험이나 실측자료를 통해 구하며, 실험을 통해 탄산화 속도계수를 도출하는 경우에는 유효 PS 강재비에 따른 탄산화 속도계수는 다음 부록 식 (4.3-2)로 구할 수 있다.
 
-<img src="../../assets/7c4db9ac330f13f2a66d6ef9b8b8b2d9acffa879486097cbaee5c147b60cfe2c.gif" alt="alpha_p =a+b ~ (W`/B)  ">                     (4.3-2)
+$$
+\alpha_p = a + b (W/B) \tag{4.3-2}
+$$
 
 여기서, <img src="../../assets/fd7d808f4a80604a46af23fc4c29f4042685153bf929a3731dd2f2cb999b4d02.gif" alt="W/B"> : 유효 물-결합재비
 
@@ -616,7 +638,9 @@ $$
 
 (1)콘크리트의 동해에 대한 내구성을 평가하기 위해 부록 식 (4.4-1)과 같이 콘크리트의 상대동탄성계수를 평가한다.
 
-<img src="../../assets/9c25ad3988394f3b0ba119ede664e41fd1638d7cb7fbc1392d5b86af022652ab.gif" alt=" gamma _p `~` F_d &lt;=  phi_k `~`F_lim">                     (4.4-1)
+$$
+\gamma_p F_d \leqq \phi_k F_{\text{lim}} \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif" alt="gamma _p"> : 동해에 대한 환경계수로서 일반적으로 1.0
 
@@ -650,7 +674,9 @@ $$
 
 (1)콘크리트의 화학적 침식에 대한 내구성을 평가하기 위해 부록 식 (4.5-1)과 같이 침식속도계수를 평가할 수 있다.
 
-<img src="../../assets/8a95bd2c1c490a23d2e30817e96f3d3d8531343b83e8d44da00c690b6992bfc6.gif" alt="gamma   _{p} `~`S  _{p}  LEQ  phi   _{k} `~`S  _{k}">                      (4.5-1)
+$$
+\gamma_p S_p \leqq \phi_k S_k \tag{4.5-1}
+$$
 
 여기서, <img src="../../assets/31eea7e32849b2fb0db5cbe72fcca7d6da6f5d6efcf5d4ce154ec8ea194ce4b3.gif" alt="gamma   _{p} `"> : 화학적 침식을 고려한 환경계수로서 일반적으로 1.1
 
@@ -670,7 +696,9 @@ $$
 
 (1)알칼리 골재반응성에 관한 평가는 부록 식 (4.6-1)과 같이 알칼리 골재반응에 따른 콘크리트의 팽창량으로 평가한다.
 
-<img src="../../assets/3d10b268b2238d11e9ee171c55c8ac47e99e3fa1724e6243c3d053ad91d8b4bf.gif" alt=" gamma _p`~` L_p  `&lt;=`phi _k`~` L_max">                     (4.6-1)
+$$
+\gamma_p L_p \leqq \phi_k L_{\max} \tag{4.6-1}
+$$
 
 여기서, <img src="../../assets/046e638bbaee166a8a6b231d0ca642bb1b56a54b904bca9d096a45d385a9e95e.gif" alt="gamma   _{p} ``"> : 알칼리 골재반응에 대한 환경계수로서 일반적으로 1.1
 

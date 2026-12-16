@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\delta_b = \\frac{C_m}{1 - \\frac{P_u}{\\phi_k P_e}} \\ge 1.0"
+}

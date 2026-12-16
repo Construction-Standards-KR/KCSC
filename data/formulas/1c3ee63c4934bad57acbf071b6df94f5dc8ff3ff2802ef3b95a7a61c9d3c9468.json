@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "D_p = \\frac{D_R}{1-m} \\left( \\frac{t_R}{t} \\right)^m"
+}
