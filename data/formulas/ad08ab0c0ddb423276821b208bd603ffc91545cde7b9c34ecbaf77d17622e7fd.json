@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{cr} = \\frac{E_s}{E_c}\\left(A_s + \\frac{P_u}{f_y}\\frac{h}{2d}\\right)(d-c)^2 + \\frac{l_w c^3}{3}"
+}

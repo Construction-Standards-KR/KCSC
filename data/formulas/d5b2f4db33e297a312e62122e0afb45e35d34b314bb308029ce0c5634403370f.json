@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C = \\sum [(1 - 0.63\\frac{x}{y})\\frac{x^3 y}{3}]"
+}

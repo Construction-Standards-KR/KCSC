@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M = 0.07[(w_d + 0.5w_l)l_2 l_n^2 - w_d' l_2' (l_n')^2]"
+}

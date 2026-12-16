@@ -164,57 +164,81 @@ captured_blocks_sha256: "c9bc05f7a7fd7211a04cfaca6c0df8d3d64d18c62234ec42f73327e
 
 (1)휨모멘트를 받는 단면의 설계는 식 (4.2-1)의 조건에 만족하도록 하여야 한다.
 
-<img src="../../assets/d050ae5692685f51a96b9f6420ae963b3340bc7a18dfb6c54606b2ff0a14b613.gif" alt="phi M  _{n}  GEQ M  _{u}">                        (4.2-1)
+$$
+\phi M_n \ge M_u \tag{4.2-1}
+$$
 
 여기서, 인장이 지배적일 경우에 <img src="../../assets/f9125b53def6eb6a184b21f5647a6c7e6c825e5e1e662365bd4e9c7e138844fd.gif" alt="M_n">은 식 (4.2-2)에 의하여 계산되며, 압축이 지배적일 경우에는 식 (4.2-3)에 의해 계산한다.
 
-<img src="../../assets/0a566c68af061834dc928e3ee905b275f8203b732af1c59c8e0e8b6e3bde15dc.gif" alt="M  _{n} =0.42 lambda  sqrt {f  _{ck}} S  _{m}">                    (4.2-2)
+$$
+M_n = 0.42\lambda \sqrt{f_{ck}} S_m \tag{4.2-2}
+$$
 
-<img src="../../assets/a99ac7283443c55bc21601b917b74e83b86f2bb5f3df8607b3f8c87eae2c0feb.gif" alt="M  _{n} =0.85`f  _{ck`} S  _{m}">                      (4.2-3)
+$$
+M_n = 0.85 f_{ck} S_m \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/fd58bec227b4eb731ddc16a029eaae389b88bdc217be1d7e7ac4ed4ab3a56142.gif" alt="S_m">은 단면계수이다.
 
 (2)압축력을 받는 단면의 설계는 식 (4.2-4)의 조건에 만족하도록 하여야 한다.
 
-<img src="../../assets/35b3f4a631276cfb2636a88c42d8fb0fa4640414d1b16efe34e49d23bc4dbff8.gif" alt="phi P  _{n}  GEQ P  _{u}">                        (4.2-4)
+$$
+\phi P_n \geqq P_u \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/523c6adf7aee557fd7c6df32d83d19db65946e9170eeeb9c64a1475155117c80.gif" alt="P_n">은 식 (4.2-5)에 의하여 계산되는 공칭축강도이다.
 
-<img src="../../assets/611a9b61665909d731dae9f10651bee2f79bce26ea239ddf4a7b21af8ae95bb3.gif" alt="P  _{n} =0.60f  _{ck} LEFT [ 1- LEFT ( {l  _{c}} over {32h} RIGHT )  ^{2} RIGHT ] A  _{1}">                (4.2-5)
+$$
+P_n = 0.60 f_{ck} \left[ 1 - \left( \frac{l_c}{32h} \right)^2 \right] A_1 \tag{4.2-5}
+$$
 
 여기서, <img src="../../assets/ee2bc20af241b383fb8adda5c5c42172b65adc71fe787a3cf916307fd97f0e25.gif" alt="A_1">은 재하면적이다.
 
 (3)휨모멘트와 축력을 동시에 받고 있는 부재는 압축면에서 식 (4.2-6)을 만족하도록 설계하여야 한다.
 
-<img src="../../assets/d353c4f1d6019032ad1db3f7960cdf176126c2d7ca3e184fabe9ab2a3cacc7a2.gif" alt="P_u /phiP_n + M_u /phi M_n &lt;= 1">                  (4.2-6)
+$$
+P_u / \phi P_n + M_u / \phi M_n \leqq 1 \tag{4.2-6}
+$$
 
 그리고 인장면에서 식 (4.2-7)을 만족하여야 한다.
 
-<img src="../../assets/b41428b85f6eeb207c5f7f2665f404d9b0b40596e7b3779709fd6b5387780a60.gif" alt="M  _{u} /S  _{m} -P  _{u} /A  _{g}  &lt;= 0.42 phi  lambda  sqrt {f  _{ck}}">               (4.2-7)
+$$
+M_u / S_m - P_u / A_g \leqq 0.42 \phi \lambda \sqrt{f_{ck}} \tag{4.2-7}
+$$
 
 (4)전단력에 대한 직사각형 단면의 설계는 식 (4.2-8)의 조건에 만족하도록 하여야 한다.
 
-<img src="../../assets/f8fe09434e1b22d62a5d70afd788dd8af820e61fc266d2dfdc3b9b683a6a20ca.gif" alt="phi V  _{n}  &gt;= `V  _{u}">                        (4.2-8)
+$$
+\phi V_n \geqq V_u \tag{4.2-8}
+$$
 
 여기서, <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 식 (4.2-9), 식 (4.2-10)에 따라 계산하여야 한다.
 
 ① 보작용에 대해서 :
 
-<img src="../../assets/9a4832b94881f39999a3b7adf19a6b7ce10ef52f876b4f90bf8e5853db0ef7d1.gif" alt="V  _{n} =0.11 lambda  sqrt {f  _{ck}} bh">                    (4.2-9)
+$$
+V_n = 0.11 \lambda \sqrt{f_{ck}} bh \tag{4.2-9}
+$$
 
 ② 2방향 작용에 대해서 :
 
-<img src="../../assets/334e4809a570435008c740bb10922b12c6bd76fdecd1e1dc94fda035c24ff641.gif" alt="V  _{n} =0.11 LEFT ( 1+ {2} over {beta   _{c}} RIGHT )  lambda  sqrt {f  _{ck}} b  _{0} h &lt;= 0.22 lambda  sqrt {f  _{ck}} b  _{o} h">       (4.2-10)
+$$
+V_n = 0\cdot 11 \left( 1 + \frac{2}{\beta_c} \right) \lambda \sqrt{f_{ck}} b_0 h \leqq 0\cdot 22 \lambda \sqrt{f_{ck}} b_0 h \tag{4.2-10}
+$$
 
 여기서, <img src="../../assets/5e40b663f330e8f70c2002439a3fd8bd895141fc9077d295d7b327f96e97b041.gif" alt="beta   _{c}">는 집중하중 또는 반력부의 단변 길이에 대한 장변 길이의 비이다.
 
 (5)압축력을 받는 지압부의 설계는 식 (4.2-11)의 조건에 만족하도록 하여야 한다.
 
-<img src="../../assets/a85540d0305789aa69208bb1e17ee30a0074ef2880851f0e9cb861e44b6424a6.gif" alt="phi B_n &gt;= P_u ">                       (4.2-11)
+$$
+\phi B_n \geqq P_u \tag{4.2-11}
+$$
 
 여기서, <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P_u">는 계수지압력이고, <img src="../../assets/0ff2ebb9d4d1d0b58c4cea238c7bd548292c5a0f013c079a333b3adfac0a537c.gif" alt="B_n">은 식 (4.2-12)에 따라 계산되는 재하면적 <img src="../../assets/ee2bc20af241b383fb8adda5c5c42172b65adc71fe787a3cf916307fd97f0e25.gif" alt="A_1">의 공칭지압강도이다.
 
-<img src="../../assets/8cded16394f1d7e15dc4628a66a0bb084d8b1e1e83b01a3414f6221328ec7c28.gif" alt="B_n = 0.85f_ck A_1">                     (4.2-12)
+$$
+B_n = 0.85 f_{ck} A_1 \tag{4.2-12}
+$$
 
 모든 면에서 받침부의 면적이 재하면적보다 넓은 경우를 제외하고, 재하면적의 공칭지압강도 <img src="../../assets/0ff2ebb9d4d1d0b58c4cea238c7bd548292c5a0f013c079a333b3adfac0a537c.gif" alt="B_n">에 2를 초과하지 않는 범위 내에서 <img src="../../assets/490f3ef91a49f95d121fe629b40f92a0db3b018697319884ec1d522835012ca0.gif" alt="sqrt { A_2 / A_1}">를 곱하여 구할 수 있다.
 
@@ -238,11 +262,15 @@ captured_blocks_sha256: "c9bc05f7a7fd7211a04cfaca6c0df8d3d64d18c62234ec42f73327e
 
 (2)축력이 작용하는 벽체의 설계는 식 (4.3-1)에 따라야 한다.
 
-<img src="../../assets/7a40565b8c8e0a6c50b4ccd16c57008c18dd6b94caac7d0fb3ea1039c2d25ef5.gif" alt="phi P  _{nw}  GEQ P  _{u}">                        (4.3-1)
+$$
+\phi P_{nw} \geqq P_u \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P_u">는 계수축력이고, <img src="../../assets/371cd194c4770f2be86582ab9d9b32e7c8b03bd2194d2a0bdfdcdf9600598308.gif" alt="P_nw">는 식 (4.3-2)에 의하여 계산되는 공칭축강도이다.
 
-<img src="../../assets/a3a0d87da38d0f5f34a4e922226c4427678e8179549b5b46dd73f7992646c9b0.gif" alt="P  _{nw} =0.45f  _{ck} A  _{g} LEFT [ 1- LEFT ( {l  _{c}} over {32h} RIGHT )  ^{2} RIGHT ]">                (4.3-2)
+$$
+P_{nw} = 0\cdot 45 f_{ck} A_g \left[ 1 - \left( \frac{l_c}{32h} \right)^2 \right] \tag{4.3-2}
+$$
 
 #### 4.3.3 제한 사항
 

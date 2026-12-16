@@ -200,7 +200,9 @@ captured_blocks_sha256: "a6d8f7dc3ea2944d77c57395aff48fab105869370bc824a1a27bb51
 
 (6)식 (4.2-1)에 표시된 아치 리브의 세장비가 35를 초과하는 경우에는 유한변형이론 등에 의해 아치 축선 이동의 영향을 고려하여 단면력을 계산하여야 한다.
 
-<img src="../../assets/65b07b3e4133c053d680754566c1478707defb8a91f1436ed9eaba55247b53c0.gif" alt="lambda =l_tr sqrt {{A  _{l/4} cos theta   _{l/4}} over {I  _{m}}}">                    (4.2-1)
+$$
+\lambda = l_{tr} \sqrt{\frac{A_{l/4} \cos\theta_{l/4}}{I_m}} \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/5ad871a3c147c4bfe9a0676d06ddbe84f8ce51aa2e782703d994dd24fe9e6835.gif" alt="lambda "> : 세장비
 
