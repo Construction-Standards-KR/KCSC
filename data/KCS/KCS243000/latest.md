@@ -476,7 +476,7 @@ captured_blocks_sha256: "770d484ce96d2ddc92fde4814f7ec0cb2536c20d8fc2e390e7ca327
 
 (2) 강도는 표 2.2-4에 따른다.
 
-<table><caption>표 2.2-3 스터드의 형상, 치수 및 허용오차(단위 : mm)</caption><tbody><tr> <td rowspan="2"> 호칭 </td> <td colspan="2"> 직경(d) </td> <td colspan="2"> 머리직경 </td> <td rowspan="2"> 최소머리두께(T) </td> <td rowspan="2"> 헌치부 반지름(r) </td> <td rowspan="2"> 표준형상 및 치수 표시기호 </td></tr><tr> <td> 기준치수 </td> <td> 허용오차 </td> <td> 기준치수 </td> <td> 허용오차 </td></tr><tr> <td> 13 </td> <td> 13.0 </td> <td rowspan="2"> ±0.3 </td> <td> 22.0 </td> <td rowspan="6"> ±0.4 </td> <td rowspan="5"> 10 </td> <td rowspan="6"> 2 이상 </td> <td rowspan="4"> <img src="../../assets/119bd9d83466f888664bebc63dae43d91fb2e0ffb7f0d465d0f9a79ea6481eb2.gif" alt="KCSC image"> </td></tr><tr> <td> 16 </td> <td> 16.0 </td> <td> 29.0 </td></tr><tr> <td> 19 </td> <td> 19.0 </td> <td rowspan="4"> ±0.4 </td> <td> 32.0 </td></tr><tr> <td rowspan="2"> 22 </td> <td rowspan="2"> 22.0 </td> <td rowspan="2"> 35.0 </td></tr><tr> <td rowspan="2">   </td></tr><tr> <td> 25 </td> <td> 25.0 </td> <td> 41.0 </td> <td> 12 </td></tr><tr> <td colspan="8"> 주 1) 길이(<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">)는 용접 후 스터드 베이스의 모양과 크기를 고려하여 정하여야 하며, 허용오차는 ±2mm를 기준으로 함. </td></tr></tbody></table>
+<table><caption>표 2.2-3 스터드의 형상, 치수 및 허용오차(단위 : mm)</caption><tbody><tr> <td rowspan="2"> 호칭 </td> <td colspan="2"> 직경(d) </td> <td colspan="2"> 머리직경 </td> <td rowspan="2"> 최소머리두께(T) </td> <td rowspan="2"> 헌치부 반지름(r) </td> <td rowspan="2"> 표준형상 및 치수 표시기호 </td></tr><tr> <td> 기준치수 </td> <td> 허용오차 </td> <td> 기준치수 </td> <td> 허용오차 </td></tr><tr> <td> 13 </td> <td> 13.0 </td> <td rowspan="2"> ±0.3 </td> <td> 22.0 </td> <td rowspan="6"> ±0.4 </td> <td rowspan="5"> 10 </td> <td rowspan="6"> 2 이상 </td> <td rowspan="4"> <img src="../../assets/119bd9d83466f888664bebc63dae43d91fb2e0ffb7f0d465d0f9a79ea6481eb2.gif" alt="KCSC image"> </td></tr><tr> <td> 16 </td> <td> 16.0 </td> <td> 29.0 </td></tr><tr> <td> 19 </td> <td> 19.0 </td> <td rowspan="4"> ±0.4 </td> <td> 32.0 </td></tr><tr> <td rowspan="2"> 22 </td> <td rowspan="2"> 22.0 </td> <td rowspan="2"> 35.0 </td></tr><tr> <td rowspan="2">   </td></tr><tr> <td> 25 </td> <td> 25.0 </td> <td> 41.0 </td> <td> 12 </td></tr><tr> <td colspan="8"> 주 1) 길이(<code>L</code>)는 용접 후 스터드 베이스의 모양과 크기를 고려하여 정하여야 하며, 허용오차는 ±2mm를 기준으로 함. </td></tr></tbody></table>
 
 <table><caption>표 2.2-4 스터드의 기계적 성질</caption><tbody><tr> <td> 종류 </td> <td> 항복점 또는 0.2% 내력(MPa) </td> <td> 인장강도(MPa) </td> <td> 연신율(%) </td></tr><tr> <td> HS1 </td> <td> 235 이상 </td> <td> 400∼550 </td> <td> 20 이상 </td></tr><tr> <td> HS2 </td> <td> 350 이상 </td> <td> 500∼650 </td> <td> 17 이상 </td></tr></tbody></table>
 
@@ -752,7 +752,7 @@ captured_blocks_sha256: "770d484ce96d2ddc92fde4814f7ec0cb2536c20d8fc2e390e7ca327
 
 <img src="../../assets/afa5c8d248d8047ba95605b9be395f3564f6f60a733a64e9d3dcbdc77ec83f0e.gif" alt="KCSC image">                     (식 3.3-2)
 
-여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 보강재 또는 리브의 길이, 가로보 또는 횡 리브의 간격(mm)
+여기서, $`L`$: 보강재 또는 리브의 길이, 가로보 또는 횡 리브의 간격(mm)
 
 다. 웨브 횡방향 보강재와 압축력을 받지 않는 기타 보강재
 
@@ -760,7 +760,7 @@ captured_blocks_sha256: "770d484ce96d2ddc92fde4814f7ec0cb2536c20d8fc2e390e7ca327
 
 <img src="../../assets/7a8a3f8e7403566c1324f47f4167ae6dc2ec443b2bbcae2e50e774517535ba8b.gif" alt="KCSC image">                   (식 3.3-3)
 
-여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 보강재의 길이, 보강재의 횡방향 지지점 사이의 길이(mm)
+여기서, $`L`$: 보강재의 길이, 보강재의 횡방향 지지점 사이의 길이(mm)
 
 ③ 강바닥판 검사
 

@@ -288,7 +288,7 @@ $$
 
 여기서, <img src="../../assets/27ff3262b38eb0b34cefed8029cc2e53ce9c081b32ac53a5e7ee215905b0c455.gif" alt="KCSC image"> : 지주길이(지주의 구속점 사이의 길이 가운데 최대의 길이) (mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 지주의 최소단면 2차반지름(mm)
+$`\gamma`$ : 지주의 최소단면 2차반지름(mm)
 
 <img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> : 허용 압축응력(MPa)
 

@@ -240,13 +240,13 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`\alpha_1`$    : 등가 직사각형 응력 블록의 평균 응력비
 
-·$`\theta`$    : 중립축에서부터 최대 인장 연단까지 거리<img src="../../assets/5f3d47ee833c77c18351016110df5e9c3336377cb0fd0b461ab145a172377233.gif" alt="KCSC image">와 중립축에서부터 인장 보강근 중심<img src="../../assets/3896cfbe0705fc022ca5546c0142f6c31854c3d1e0a6c7b582fb068434429c07.gif" alt="KCSC image">까지 거리의 비
+·$`\theta`$    : 중립축에서부터 최대 인장 연단까지 거리$`(h-kd)`$와 중립축에서부터 인장 보강근 중심$`(d-kd)`$까지 거리의 비
 
 ·$`\beta_1`$    : 등가직사각형 응력블록과 관계된 계수(28 MPa의 콘크리트 압축강도까지는 0.85 사용. 28 MPa을 초과하는 강도의 경우 7 MPa당 0.05를 차감함. 어떠한 경우도 0.65보다 작을 수 없음)
 
-·<img src="../../assets/458c582dcdef682ee8fa3783d03d9a662ea20217b12bc69636d03649db21ed6f.gif" alt="KCSC image">: 지속하중 하에서 크리프와 건조수축에 의한 장기 처짐, mm
+·$`\Delta_{(cp+sh)}`$: 지속하중 하에서 크리프와 건조수축에 의한 장기 처짐, mm
 
-·<img src="../../assets/90e6df84a8a4570dc9b08cebc396160d265f582768eacd20f0bca9a814e248b0.gif" alt="KCSC image">: 지속하중에 의한 즉시 처짐, mm
+·$`(\Delta_i)_{sus}`$: 지속하중에 의한 즉시 처짐, mm
 
 ·$`\varepsilon_{cu}`$   : 콘크리트의 극한 변형률
 
@@ -264,11 +264,11 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 · $`\theta`$    : 수정압축장 이론에서 콘크리트 스트럿의 경사각, °
 
-·<img src="../../assets/e56fa40ee4283be699fcbbcc7a5882c9c9fb8123ee920d5c9a89df2d04e9e6a9.gif" alt="KCSC image">    : 경사스터럽 또는 나선형 보강근의 경사각, °
+·$`\theta_s`$    : 경사스터럽 또는 나선형 보강근의 경사각, °
 
 ·$`\rho_i`$    : GFRP 보강근의 보강비
 
-·<img src="../../assets/fca130f998ceceb7aa5f196195a892a136df8ab9bc33268e400a7c3f1d63a191.gif" alt="KCSC image">  : 온도 및 수축 GFRP 보강근의 보강비
+·$`\rho_{f,ts}`$  : 온도 및 수축 GFRP 보강근의 보강비
 
 ·$`\rho_{ib}`$   : 균형단면 GFRP 보강근의 보강비
 
@@ -276,7 +276,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`w`$     : 콘크리트 부재의 최대 허용균열폭, mm
 
-·<img src="../../assets/958325f9eea69607080e6e1b7d0e09da67cdc8dc551f24cb7aee1717f7b42a7d.gif" alt="KCSC image">    : 굽힘에 의한 스터럽의 강도감소비
+·$`\bar{X}`$    : 굽힘에 의한 스터럽의 강도감소비
 
 ## 2. 조사 및 계획
 
@@ -380,7 +380,7 @@ $$
 
 (4) 환경감소계수 $`C_B`$는 콘크리트 구조물의 노출 환경에 따라 표 3.2-1의 값을 표준으로 한다.
 
-<table><caption>표 3.2-1 환경감소계수(<code>C_B</code>)</caption><tbody><tr> <td> 노출 조건 </td> <td> 환경감소계수 <img src="../../assets/9719fe4a49d7d2af9e25c8ed0228dc8de5c61bdaf9626a90784f0a77cb3fd093.gif" alt="KCSC image"> </td></tr><tr> <td> 옥내 또는 흙에 접하지 않는 콘크리트 </td> <td> 0.8 </td></tr><tr> <td> 옥외 또는 흙에 접하는 콘크리트 </td> <td> 0.7 </td></tr></tbody></table>
+<table><caption>표 3.2-1 환경감소계수(<code>C_B</code>)</caption><tbody><tr> <td> 노출 조건 </td> <td> 환경감소계수 <code>C_E</code> </td></tr><tr> <td> 옥내 또는 흙에 접하지 않는 콘크리트 </td> <td> 0.8 </td></tr><tr> <td> 옥외 또는 흙에 접하는 콘크리트 </td> <td> 0.7 </td></tr></tbody></table>
 
 (5) GFRP 보강근을 굽힘 가공하는 경우 직선형에 비하여 설계인장강도는 감소하며, 식 (3.2-6)으로 산정한다.
 
@@ -572,7 +572,7 @@ $$
 
 (1) 일방향 슬래브와 보에 대한 최소두께는 표 5.5-1과 같다. 이 기준은 초기 설계단계에서만 고려하며, 개별 구조물별로 처짐 제한은 별도로 검토하여야 한다.
 
-<table><caption>표 5.5-1 GFRP 보강근을 사용한 프리스트레스되지 않은 보와 일방향 슬래브에 권장되는 최소두께</caption><tbody><tr> <td> 구  분 </td> <td> 단순지지 </td> <td> 1단 연속 </td> <td> 2단 연속 </td> <td> 캔틸레버 </td></tr><tr> <td> 일방향 슬래브 </td> <td> <img src="../../assets/f93aa05dce760dc62da3cd0b516141dec473675131d560c84e60b44887d7e960.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e178bef0a97691532dfd699dba11bd29f540b61125dc51c735b7a3226efc1b24.gif" alt="KCSC image"> </td> <td> <img src="../../assets/a18d5d5037fb7f8e6dae4071bb7c171486b62f07b0341922ab5da9cbcf7a80cb.gif" alt="KCSC image"> </td> <td> <img src="../../assets/9bc5504593489c077917a2a9750c3c99eb3499d55727b72e6d3639965f4dbde0.gif" alt="KCSC image"> </td></tr><tr> <td> 보 </td> <td> <img src="../../assets/51093ff01754a182ac4fb6096c7b8ef533dd9a1d58314c6826354d2369cddbda.gif" alt="KCSC image"> </td> <td> <img src="../../assets/6ae4a2579b15fc5b34a009fd1b2f2eb384058a24e1b8614e4e12e0deb287d0f6.gif" alt="KCSC image"> </td> <td> <img src="../../assets/7f08744430615cc6f8e4027ca95cb17d099bf0f8591106c0b49bb841389ff22f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0dbfae97a7e21e54bb5f146f5496bcc7be66ff29a49d904b3eeafb5c790d58e9.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 5.5-1 GFRP 보강근을 사용한 프리스트레스되지 않은 보와 일방향 슬래브에 권장되는 최소두께</caption><tbody><tr> <td> 구  분 </td> <td> 단순지지 </td> <td> 1단 연속 </td> <td> 2단 연속 </td> <td> 캔틸레버 </td></tr><tr> <td> 일방향 슬래브 </td> <td> <code>l/13</code> </td> <td> <code>l/17</code> </td> <td> <code>l/22</code> </td> <td> <code>l/5.5</code> </td></tr><tr> <td> 보 </td> <td> <code>l/10</code> </td> <td> <code>l/12</code> </td> <td> <code>l/16</code> </td> <td> <code>l/4</code> </td></tr></tbody></table>
 
 ##### 5.5.3.3 단기 처짐
 
@@ -600,7 +600,7 @@ $$
 \Delta_{(cp+sh)} = 0.6 \xi (\Delta_i)_{sus} \tag{5.5-6}
 $$
 
-여기서,<img src="../../assets/90e6df84a8a4570dc9b08cebc396160d265f582768eacd20f0bca9a814e248b0.gif" alt="KCSC image">는 해당 지속하중에 의한 단기처짐, $`\xi`$는 지속하중에 대한 시간경과계수로서 5년 이상 경과 시 2.0, 12개월 경과 시 1.4, 6개월 경과 시 1.2, 3개월 경과 시 1.0을 적용한다.
+여기서,$`(\Delta_i)_{sus}`$는 해당 지속하중에 의한 단기처짐, $`\xi`$는 지속하중에 대한 시간경과계수로서 5년 이상 경과 시 2.0, 12개월 경과 시 1.4, 6개월 경과 시 1.2, 3개월 경과 시 1.0을 적용한다.
 
 (2) 식 (5.5-3)의 $`I_{\bar{e}}`$값과 식 (5.5-6)의 장기 처짐효과를 고려하여 계산한 처짐량은 KDS 14 20 30 (4.2 (7)) 및 표 (4.2-2)에 제시된 최대 허용처짐 이하이어야 한다. 단, 발주자가 특별히 지정하는 경우 허용처짐을 변경 할 수 있다.
 
@@ -666,7 +666,7 @@ $$
 V_f = \frac{A_{fv} f_{fv} d}{s} (\sin\theta_s + \cos\theta_s) \tag{6.2-6}
 $$
 
-여기서, <img src="../../assets/e56fa40ee4283be699fcbbcc7a5882c9c9fb8123ee920d5c9a89df2d04e9e6a9.gif" alt="KCSC image">는 경사스터럽과 부재축의 사이각이며, $`s`$는 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격이다.
+여기서, $`\theta_s`$는 경사스터럽과 부재축의 사이각이며, $`s`$는 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격이다.
 
 (8) 연속 나선 형태의 GFRP 스터럽이 사용되는 경우 공칭 전단 저항은 식 (6.2-7)을 사용하여 계산한다.
 

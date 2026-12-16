@@ -74,7 +74,7 @@ $$
 A_n = A_g - n d t \tag{4.1-1}
 $$
 
-여기서, <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 인장력에 의한 파단선상에 있는 구멍의 수
+여기서, $`\eta`$ : 인장력에 의한 파단선상에 있는 구멍의 수
 
 $`d`$ : 연결재의 구멍 공칭치수(mm)
 
@@ -354,9 +354,9 @@ $`d`$ : 핀직경(mm)
 
 ②  가새     : <img src="../../assets/055e2142e1ca95ce2e540f4e26ae137d6962a87dea06c8efd1725b1ef9ca31ef.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 휨좌굴에 대한 비지지길이(mm)
+여기서, $`L`$ : 휨좌굴에 대한 비지지길이(mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 단면2차반경(mm)
+$`\gamma`$ : 단면2차반경(mm)
 
 $`K'`$ : 표 4.2-3에서 결정되는 유효길이계수
 
@@ -404,9 +404,9 @@ $`F_y`$ : 강재의 항복강도(MPa)
 
 $`K'`$  : 유효길이계수
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">  : 부재의 횡좌굴에 대한 비지지길이(mm)
+$`L`$  : 부재의 횡좌굴에 대한 비지지길이(mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 좌굴축에 대한 단면2차반경(mm)
+$`\gamma`$ : 좌굴축에 대한 단면2차반경(mm)
 
 #### 4.2.4 비세장판 단면을 가진 부재의 비틀림좌굴 및 휨비틀림좌굴에 대한 압축강도
 
@@ -514,7 +514,7 @@ $$
 
 (2) 다리길이의 비가 1.7 이하이고  짧은 다리가 접합된 부등변ㄱ형강에서, 식 (4.2-13)과 식 (4.2-14)로부터 계산된 <img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">는 <img src="../../assets/5b6701358c050aca03669962b4626e7e0d45d0987707a9498d13c6ffdc9df143.gif" alt="KCSC image">을 더하여 증가시킨다. 다만, <img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">는 <img src="../../assets/9797b56c8b0ec696295861875b399c67e8d2f00573ea2a4286b46ea8c7c7ed43.gif" alt="KCSC image"> 이상이어야 한다.
 
-여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 트러스 현 중심선에서 작업점 사이의 부재 길이(mm)
+여기서, $`L`$ : 트러스 현 중심선에서 작업점 사이의 부재 길이(mm)
 
 <img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : 단축에 대해 좌굴에 대한 부재의 유효길이(mm)
 
@@ -2164,7 +2164,7 @@ $$
 
 $`k`$ : 4.3.3.1.1.9(2)에 규정된 수평보강재가 설치된 웨브의 휨좌굴계수
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 6.3.1.1.1(1)②에 규정된 탄성계수비
+$`\eta`$ : 6.3.1.1.1(1)②에 규정된 탄성계수비
 
 <img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 콘크리트 바닥판의 두께 (mm)
 
@@ -2852,7 +2852,7 @@ $$
 V_p = 0.58 F_{yw} D t_w \tag{4.3-181}
 $$
 
-여기서, <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한 전단좌굴응력의 비로서, 전단좌굴계수 $`\bar{k}`$는 5.0으로 한다.
+여기서, $`c`$ : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한 전단좌굴응력의 비로서, 전단좌굴계수 $`\bar{k}`$는 5.0으로 한다.
 
 <img src="../../assets/a5e17b48e126b0dc629c7a0af81a0a6a58d74fbe6bd2096873fe927030a06ee5.gif" alt="KCSC image"> : 전단좌굴강도 (N)
 
@@ -2890,7 +2890,7 @@ $$
 
 <img src="../../assets/01d9655eb9edd3b2384d5dc5eab9d6b9a14470a5cebce8dcee9e281d550786bd.gif" alt="KCSC image"> : 소성전단력 (N)
 
-<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 전단항복강도에 대한 전단좌굴응력비
+$`c`$ : 전단항복강도에 대한 전단좌굴응력비
 
 ②  전단좌굴응력비 <img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">는 아래와 같이 계산한다.
 
@@ -3014,7 +3014,7 @@ $$
 
 <img src="../../assets/da16e0445a493752c5ea68cdb7e9c14032f1ae960c6c38e42adf705b244b3535.gif" alt="KCSC image"> : 브레이싱점 사이의 거리 (mm)
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 한 단면 내에 배치된 전단연결재의 개수
+$`\eta`$ : 한 단면 내에 배치된 전단연결재의 개수
 
 $`\breve{y}`$ : 전단연결재의 거더 축방향피치 (mm)
 
@@ -3326,7 +3326,7 @@ $`b`$ : <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e47
 
 <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 보강재의 최소 항복강도 (MPa)
 
-<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한      전단좌굴강도의 비. 비보강 웨브의 경우 $`\bar{k}`$$`\equiv`$5.0을 적용한다.
+$`c`$ : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한      전단좌굴강도의 비. 비보강 웨브의 경우 $`\bar{k}`$$`\equiv`$5.0을 적용한다.
 
 <img src="../../assets/cac8734cbb8db57f84989e0af0571bfec5f2cbda1961c7c9fdbcdf34b1c7e28d.gif" alt="KCSC image"> : 소성전단력 (N)
 
@@ -3484,7 +3484,7 @@ $$
 
 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 해당 패널의 최소 거더반경 (mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 회전반경 (mm)
+$`\gamma`$ : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 회전반경 (mm)
 
 ###### 4.3.3.1.12 덮개판
 
@@ -4022,7 +4022,7 @@ $$
 
 여기서,  <img src="../../assets/7c5d354047ca76c9a1985c3149ce76b4d059d47e16c6fe035347dfcacb48ff20.gif" alt="KCSC image"> : 플랜지와 평행한 축에 대한 보강재 하단에서의 종방향보강재 1개의 단면2차모멘트 (mm4)
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 등간격인 종방향보강재의 수
+$`\eta`$ : 등간격인 종방향보강재의 수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 압축플랜지의 종방향보강재 사이 폭 또는 웨브로부터 가장 가까운 종방향보강재까지의 거리 중 큰 값 (mm)
 
@@ -4116,7 +4116,7 @@ $`k`$ $`\equiv`$ 등분포 수직응력에 대한 판의 좌굴계수
 
 $`\equiv`$ 1.0≤$`k`$≤4.0
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 등간격인 플랜지 종방향보강재의 수
+$`\eta`$ : 등간격인 플랜지 종방향보강재의 수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 종방향보강재 사이의 플랜지폭과 웨브에서 가장 가까운 종방향보강재까지의 거리 중 큰 값 (mm)
 
@@ -4572,7 +4572,7 @@ $$
 F_{cr} = \frac{0\cdot 60 E}{\left(\frac{D}{t}\right)^{\frac{3}{2}}} \tag{4.4-7}
 $$
 
-여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 부재의 길이 (mm)
+여기서, $`L`$ : 부재의 길이 (mm)
 
 $`D`$ : 외경 (mm)
 
@@ -4814,9 +4814,9 @@ $$
 
 여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 부재 경간길이 (mm)
+$`L`$ : 부재 경간길이 (mm)
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 경간 내에서 가새 지점의 수
+$`\eta`$ : 경간 내에서 가새 지점의 수
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수 (N/mm2)
 
@@ -5128,7 +5128,7 @@ $$
 
 여기서,  <img src="../../assets/e29554b6f6faf27eef6b07f9101e0bfd5cb962d7c7986c1d9d281fbd1bc56cae.gif" alt="KCSC image"> : 등가활하중 (kN/m2) <img src="../../assets/808e3c042588b7b9a395137b828b4d08214cca1f5ed2dd77e7bdc27b4d255ae6.gif" alt="KCSC image">
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 차선수
+$`\eta`$ : 차선수
 
 <img src="../../assets/2662dcf454dadd9c601d863f9f25bf2bcce1a8499f0e5afb47d89513d53a9c7e.gif" alt="KCSC image"> : 설계지간 (m)
 
@@ -5216,7 +5216,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 파형강판의 탄성계수 (MPa)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 파형강판의 회전반경 (mm)
+$`\gamma`$ : 파형강판의 회전반경 (mm)
 
 <img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image"> : 토피고를 고려한 감소계수 <img src="../../assets/6d99771a08ce371316c2b4f0b12cbde90401df2d303a0bf36e5d1c26aa7c2997.gif" alt="KCSC image">
 
@@ -5370,7 +5370,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/7a2e7506dcc9fff116a2162f16ac18e8e4ae48f25110817522fef10530e61e90.gif" alt="KCSC image">
 
-<img src="../../assets/ad5e8bfe65aa2b9ceb458e187bfee3e23c8238491a8d6107414f95102ae5cd81.gif" alt="KCSC image"> : 토피고 <img src="../../assets/a67bbe801c5770e6e50d4ce0a3c85e2ae2be62a239e691a2bd40e197133358f5.gif" alt="KCSC image">와 <img src="../../assets/fe607c532731d48a10740a3dfad5fc3c74ddfa281e6bd0e87a8134e3193b04f4.gif" alt="KCSC image"> 중 작은 값 (m)
+$`H_e`$ : 토피고 <img src="../../assets/a67bbe801c5770e6e50d4ce0a3c85e2ae2be62a239e691a2bd40e197133358f5.gif" alt="KCSC image">와 <img src="../../assets/fe607c532731d48a10740a3dfad5fc3c74ddfa281e6bd0e87a8134e3193b04f4.gif" alt="KCSC image"> 중 작은 값 (m)
 
 <img src="../../assets/3c868b9a81258fcb9ca3aa514bbb7d7b2ae43c517bf5e999d3d90c133d98c04b.gif" alt="KCSC image">, <img src="../../assets/674e4c57dedee9048103910bee43ad4ef9fda63385e30901ef2b0380fcca4e60.gif" alt="KCSC image">, <img src="../../assets/b228247b8386dcc265dd2d5bc0f13187c5fcdbf0ac85cdc71dd9e5a9ced71a87.gif" alt="KCSC image"> 및 <img src="../../assets/fe41143bb6cffe8b1cdfa643ba8b7e7e2acad17b84e26d79edf885e83600217e.gif" alt="KCSC image"> : 8.4.2.5.2절의 시공 중 검토식 참조
 

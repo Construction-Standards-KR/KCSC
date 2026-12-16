@@ -204,7 +204,7 @@ $`F_y`$ : 강재의 설계기준 항복강도(MPa)
 
 $`K'`$ : 부재의 유효좌굴길이계수
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 부재의 횡지지길이(mm)
+$`L`$ : 부재의 횡지지길이(mm)
 
 <img src="../../assets/a249a94120cfc984a972c819704a4b37eddabf65d1847b7eac096c2247ad66ae.gif" alt="KCSC image"> : 길이효과를 고려하지 않은 공칭압축강도 (N); 매입형 합성부재는 식 (4.4-4),  충전형 합성부재는 식 (4.4-9)에 의해 구한다.
 

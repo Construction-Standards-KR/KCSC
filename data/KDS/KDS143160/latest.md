@@ -1220,7 +1220,7 @@ $$
 
 <img src="../../assets/04f3916929f0c545cae9ff886d71b9dede881ac0142a84b0a4bf0761539ed29b.gif" alt="KCSC image"> : 웨브 판에 수직인 축에 대한 수직경계요소의 단면2차모멘트 (mm4)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 수직경계요소의 중심간 거리 (mm)
+$`L`$ : 수직경계요소의 중심간 거리 (mm)
 
 ##### 4.10.1.2 패널 변장비
 

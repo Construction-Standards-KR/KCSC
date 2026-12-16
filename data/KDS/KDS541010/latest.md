@@ -86,7 +86,7 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 · $`h`$ : 댐 하류 수위와 저수지 수위와의 수두차(m)
 
-· <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 침투로 길이(creep length, m)
+· $`L`$: 침투로 길이(creep length, m)
 
 · <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image"> : 차수벽 깊이(m)
 
@@ -598,7 +598,7 @@ $$
 
 식에서, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">: 댐 하류 수위와 저수지 수위와의 수두차(m)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 침투로 길이(creep length, m)
+$`L`$: 침투로 길이(creep length, m)
 
 <img src="../../assets/dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif" alt="KCSC image">: 침투수가 통하는 지반의 비중
 

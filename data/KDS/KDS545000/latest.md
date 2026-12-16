@@ -114,7 +114,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/d8f304bf73faa266c8bb5691c28720e2994b14dfc3354c9730fc1832dce44877.gif" alt="KCSC image">: 콘크리트 치환길이(m, 통상 댐 하류 기초단부 폭)
 
-·<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image">: 공극율(0.3~0.45)
+·$`\eta`$: 공극율(0.3~0.45)
 
 ·<img src="../../assets/a2ecea1da4e45262fe3dda3a4ce78e59db70a47a38a6cfac2315bb55a541a453.gif" alt="KCSC image">: 전단마찰 안전율
 
@@ -132,7 +132,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image">: 10분간 지속되는 최대풍속(m/s)
 
-·<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image">: 풍속(m/s)
+·$`v`$: 풍속(m/s)
 
 ·<img src="../../assets/d71ae54ca579b02ae4915fd430826aed4b00ba1389f4b5d06df17e83c634dc84.gif" alt="KCSC image">: 전단면에 작용하는 전 연직력(MPa)
 
@@ -238,7 +238,7 @@ $$
 
 식에서, <img src="../../assets/178d8c055378b86b4881cda965dc2dc0bb8b7273f34b116f089b165a0bca705c.gif" alt="KCSC image"> : 전파고(m)
 
-<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> : 풍속(m/s)
+$`v`$ : 풍속(m/s)
 
 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(㎞)
 
@@ -290,7 +290,7 @@ $$
 
 <img src="../../assets/9b8da925bdfe0e53ce859744107c313255f95817410492c1e0d86abcaf808b75.gif" alt="KCSC image"> :  물의 단위중량(kN/㎥)
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> :  공극율(0.3~0.45)
+$`\eta`$ :  공극율(0.3~0.45)
 
 <img src="../../assets/c557bdb7cfb07de6e6983342794bb9a3ec3a7c441039c583a770baea9ffab335.gif" alt="KCSC image"> :  퇴사의 깊이(m)
 

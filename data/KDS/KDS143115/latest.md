@@ -400,7 +400,7 @@ $$
 
 <img src="../../assets/223670ce68b637f172bc43f788a855b26a4c1412fff961b8f0ef3d438ff91f1f.gif" alt="KCSC image">  : 휨평면에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 층고(mm)
+$`L`$ : 층고(mm)
 
 <img src="../../assets/6e963dc977add25de7ea58fd542a75243159eb86ff8c2e1300366a4419346fee.gif" alt="KCSC image"> : 횡방향으로 구속된 골조에 대해 계산한 휨평면에 대한 유효길이계수
 
@@ -426,7 +426,7 @@ $$
 
 여기서, <img src="../../assets/56c53b6107ecbd2d691f28c1f31995a215718b4409ff4b5a203b11dfdf064a66.gif" alt="KCSC image">
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 층고 (mm)
+$`L`$ : 층고 (mm)
 
 <img src="../../assets/56e8475460c4ebe8a2e3786e5fe78f4299929015848a08a84ab4e1f4236b9b9c.gif" alt="KCSC image"> : 고려되는 변위의 방향으로의 모멘트골조가 있는 층에서 기둥에 작용하는 전체 수직하중(단, 가새골조시스템에 대해서는 영(0)이다.) (N)
 

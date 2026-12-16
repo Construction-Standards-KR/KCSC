@@ -762,7 +762,7 @@ $`N`$: 급수인구(인)
 
 <img src="../../assets/638ef869944728237fff94fb92b5707c12ff2808cf06afd65f0d9d337e60aee0.gif" alt="KCSC image">: 1인당 월평균 생활용수 수요량(m3/월/인)
 
-<img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">: 1인 1일 급수량(lpcd)×유수율
+$`a`$: 1인 1일 급수량(lpcd)×유수율
 
 ③ 수요함수 접근법의 적용이 여의치 않을 경우, 대체시설비용법으로 산정할 수 있다. 즉, 계획 댐이 아닌 다른 대안(지하수, 생공용수댐, 담수화시설, 재이용시설 등)을 단독 또는 조합하는 방법으로 같은 양의 용수를 공급하려고 할 때 소요되는 비용을 편익으로 본다.
 
@@ -844,7 +844,7 @@ $$
 
 <img src="../../assets/229a2afbfce5453a6683e9b431d59f640e25986676e55469c49c81afa752c6dd.gif" alt="KCSC image">: 초기연도 연간편익(원)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 내용연수(년)
+$`L`$: 내용연수(년)
 
 (6) 수력발전 편익
 

@@ -2085,11 +2085,11 @@ $$
 
 <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">  = 기초의 폭(mm)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> = 기초 길이(mm)
+$`L`$ = 기초 길이(mm)
 
 $`H`$ = 실제 수평하중(N)
 
-<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> = 실제 연직하중(N)
+$`v`$ = 실제 연직하중(N)
 
 다. 그림 3.2-6에서 안정계수, $`N_s`$는 다음과 같다.
 
@@ -3459,7 +3459,7 @@ $$
 
 $`H`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수평하중
 
-<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image">  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수직하중
+$`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수직하중
 
 <table>
 <caption>
@@ -4020,7 +4020,7 @@ $$
 
 여기서, <img src="../../assets/217f3c628d8f577a7b9cbcd593e24c07ee716b4bad5c800751dec1adbe2778d1.gif" alt="KCSC image"> = <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image"> 방향의 편심거리(mm)
 
-<img src="../../assets/9e51824d5d2be0c1599ed1632fbd0405e9f5dc579dd3e6a844cc3a2a73c08234.gif" alt="KCSC image">= <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> 방향의 편심거리(mm)
+<img src="../../assets/9e51824d5d2be0c1599ed1632fbd0405e9f5dc579dd3e6a844cc3a2a73c08234.gif" alt="KCSC image">= $`L`$ 방향의 편심거리(mm)
 
 ② 편심하중을 받는 기초는 다음 사항을 확인하여 설계해야 한다.
 
@@ -4080,7 +4080,7 @@ $$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image">  = 흙의 내부마찰각(°)
 
-<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image">  = 총연직력(N)
+$`v`$  = 총연직력(N)
 
 (3) 점성토에 설치된 기초의 활동저항은 다음과 같은 사항 중에서 작은 값을 택해야 한다.
 
@@ -4310,7 +4310,7 @@ $$
 N_{corr} = [0.77 \log_{10} (\frac{1.92}{\sigma_v'})] N \tag{3.3-4}
 $$
 
-여기서, <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">  = 그림 3.3-1에서 보는 것처럼 2$`D_b`$/3 지점에 작용하는 순 기초 압력.
+여기서, $`a`$  = 그림 3.3-1에서 보는 것처럼 2$`D_b`$/3 지점에 작용하는 순 기초 압력.
 
   이 압력은 무리 말뚝의 상부에 가해진 하중을 등가 확대기초의 면적으로 나눈 것으로, 말뚝의 무게나 말뚝 사이의 흙 무게는 포함하지 않는다(MPa).
 
@@ -6052,7 +6052,7 @@ $$
 L_e \ge \frac{T_{\text{max}}}{\phi F^* \sigma_v CR_c} \tag{3.9-3}
 $$
 
-여기서, <img src="../../assets/e7bbdf0f1a026adc643a0636ccde4cf07bdcc82cf8059ac20f51230486f70db7.gif" alt="KCSC image"> = 저항영역 보강재 길이(mm)
+여기서, $`L_e`$ = 저항영역 보강재 길이(mm)
 
 <img src="../../assets/ce299d5a58199223f0757cf3bf47f8e46158fd41d2eaf4178d9c8473a1c3ba41.gif" alt="KCSC image"> = 식 (3.9-2)의 보강재에 작용하는 하중계수를 고려한 하중(N/mm)
 
@@ -6064,7 +6064,7 @@ $`\phi`$ = 표 3.1-4의 보강재 인발에 대한 저항계수
 
 <img src="../../assets/7cd53952b07a527c2e475a0672ae0fcb20eceaa6ce59f29e9241b1e1745b1cc0.gif" alt="KCSC image"> = 저항영역의 보강재 높이에서 하중계수를 고려하지 않은 수직응력(MPa)
 
-<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> = 보강재의 총 주변길이에 기반을 둔 전체 보강 표면영역의 형상계수. 띠, 격자, 판 형태의 보강재 즉, 양면 보강재의 경우 2를 적용한다.
+$`c`$ = 보강재의 총 주변길이에 기반을 둔 전체 보강 표면영역의 형상계수. 띠, 격자, 판 형태의 보강재 즉, 양면 보강재의 경우 2를 적용한다.
 
 <img src="../../assets/42cc08b47e535fc13bacd84e2058522296f6e44d39573ffb716d9d8d63bc5f67.gif" alt="KCSC image"> = 3.9.6.4(1)의 보강재 점유율
 

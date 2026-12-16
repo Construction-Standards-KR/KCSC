@@ -120,43 +120,43 @@ captured_blocks_sha256: "ebbaa33872683490eb2001eabe959e286424f989e3a0a752cd2c164
 
 ### 1.5 기호 정의
 
-·<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 물넘이 웨어 유량계수
+·$`c`$ : 물넘이 웨어 유량계수
 
 ·$`d`$ : 수심(m)
 
-·<img src="../../assets/a076c37fc192e3150f47df9ea36060f0b465eeca31b42173cc995f771a7aa541.gif" alt="KCSC image"> : 급경사수로 측벽 여유고(m)
+·$`F_c`$ : 급경사수로 측벽 여유고(m)
 
-·<img src="../../assets/7dd041a944d1207c0efa4b165af12db4c591c2abfc6b9b40fad1b2e51de37a36.gif" alt="KCSC image"> : 푸루드수
+·$`F_r`$ : 푸루드수
 
-·<img src="../../assets/525639e0c0ff4ed838e4cabcf4508b3ce32991eb5c48a0427122634bf77b9274.gif" alt="KCSC image"> : 접근속도수두를 포함한 수문 상단 총수두(m)
+·$`H_1`$ : 접근속도수두를 포함한 수문 상단 총수두(m)
 
-·<img src="../../assets/99a72b4cec3e0cfe000c6528a3cbb89df47432ce6b5765d4886e581ea7e0c0dc.gif" alt="KCSC image"> : 수문 하단 총수두(m)
+·$`H_2`$ : 수문 하단 총수두(m)
 
-·<img src="../../assets/89411c23fe84c8740b101027822a32ea34ed247d11ce4384778777c369358402.gif" alt="KCSC image"> : 설계수두(접근속도수두 포함, 월류웨어의 형상에 관한 수두, m)
+·$`H_d`$ : 설계수두(접근속도수두 포함, 월류웨어의 형상에 관한 수두, m)
 
-·<img src="../../assets/ad5e8bfe65aa2b9ceb458e187bfee3e23c8238491a8d6107414f95102ae5cd81.gif" alt="KCSC image"> : 접근속도수두를 포함한 총수두(m)
+·$`H_e`$ : 접근속도수두를 포함한 총수두(m)
 
-·<img src="../../assets/05acc9f8bab302199c61ec69575d94263c5f3db3fcec15da7a2ac9aed3ff07ae.gif" alt="KCSC image"> : 속도수두(m)
+·$`h_y`$ : 속도수두(m)
 
 ·$`K'`$ : 상규면 경사와 접근유속에 따른 상수 또는 가속도가 방사류 운동에 작용하는 비율
 
 ·$`\bar{k}`$ : 사출궤도 계수
 
-·<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 수문의 폭(m)
+·$`L`$ : 수문의 폭(m)
 
-·<img src="../../assets/e7bbdf0f1a026adc643a0636ccde4cf07bdcc82cf8059ac20f51230486f70db7.gif" alt="KCSC image"> : 웨어마루 유효길이(m)
+·$`L_e`$ : 웨어마루 유효길이(m)
 
-·<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 상류면 경사와 접근유속에 따른 상수
+·$`\eta`$ : 상류면 경사와 접근유속에 따른 상수
 
 ·$`F`$ : 접근 깊이(m)
 
 ·$`\breve{y}`$ : 동수압(kPa)
 
-·<img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image"> : 단위폭당 유량(㎥/s/m)
+·$`a`$ : 단위폭당 유량(㎥/s/m)
 
-·<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 최소 곡률반지름(m)
+·$`\gamma`$ : 최소 곡률반지름(m)
 
-·<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> : 유속(m/s)
+·$`v`$ : 유속(m/s)
 
 ·<img src="../../assets/3e4dde6db228195e511fdf3d1ac08c86b69967ad4c7b7fd91c4c53bd8d3af70f.gif" alt="KCSC image"> : 접근유속(m/s)
 

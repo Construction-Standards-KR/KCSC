@@ -324,7 +324,7 @@ $`d_b`$ ：철근직경(mm)
 
 <img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：벽이나 기둥의 유효높이(mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image">  ：단면2차반경(mm)
+$`\gamma`$  ：단면2차반경(mm)
 
 (2) 보강조적조기둥의 경우 허용압축력 $`P_a`$는 다음과 같이 결정된다.
 
@@ -350,7 +350,7 @@ $$
 
 <img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：기둥의 유효높이(mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image">  ：단면2차반경(mm)
+$`\gamma`$  ：단면2차반경(mm)
 
 #### 4.3.6 허용휨압축응력
 
@@ -530,7 +530,7 @@ $$
 
 여기서, $`k`$ ：휨재에서 춤 <img src="../../assets/00aced94b53f64615a758d51e68c14b4c09bd012b6a72dd7ec3ac0c42c0da07c.gif" alt="KCSC image">에 대한 압축응력블록의 깊이 비
 
-<img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> ：탄성계수비<img src="../../assets/b1266a5d6bc1e4b8822aeb0bbad45192ce93cd345be9c46b60148d713a31036a.gif" alt="KCSC image">
+$`\eta`$ ：탄성계수비<img src="../../assets/b1266a5d6bc1e4b8822aeb0bbad45192ce93cd345be9c46b60148d713a31036a.gif" alt="KCSC image">
 
 <img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image">  ：면적 <img src="../../assets/18403e633d95d4479d9fef2104ce2d719c6645c91b0b28ed505b907d7a3411a2.gif" alt="KCSC image">에 대한 휨인장철근면적 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">의 비율
 
@@ -578,7 +578,7 @@ $$
 
 <img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：벽이나 기둥의 유효높이(mm)
 
-<img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image">  ：단면2차반경(mm)
+$`\gamma`$  ：단면2차반경(mm)
 
 #### 4.4.3 허용휨압축응력
 

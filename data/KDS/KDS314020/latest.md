@@ -146,7 +146,7 @@ T = C \frac{b^2}{(-t_b)} \tag{4.2-2}
 $$
 
 여기서 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image"> : 원료수 결빙시간 \[<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">\]
-<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image">: 결빙계수 \[<img src="../../assets/70a8a22b52f4e54d5143803635b38c82ca8a6e7720ca87033eae143b37f8bf06.gif" alt="KCSC image">\]
+$`c`$: 결빙계수 \[<img src="../../assets/70a8a22b52f4e54d5143803635b38c82ca8a6e7720ca87033eae143b37f8bf06.gif" alt="KCSC image">\]
 $`b`$ : 얼음 두께 \[<img src="../../assets/d93a6c0ea0b50e62de34d1959b0fcb385600ac7014e93da7da0079abc56825b3.gif" alt="KCSC image">\]
 <img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image">: 브라인 온도 \[K\]
 

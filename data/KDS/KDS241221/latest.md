@@ -204,7 +204,7 @@ $$
 
 (2) 횡방향으로는 3,000mm의 폭으로 균등하게 분포되어있다. 표준차로하중의 영향에는 충격하중을 적용하지 않는다.
 
-<table><caption>표 4.3-2 표준차로하중</caption><tbody><tr> <td> <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> ≤ 60m </td> <td> <img src="../../assets/edd7018a94350028b2aa9a5e30d3ddb979722e9742ebc8f4052108aeb521b1a0.gif" alt="KCSC image">  (kN/m) </td></tr><tr> <td> <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> &gt; 60m </td> <td> <img src="../../assets/ec8d9037af6da661e5e90bef84cc83e21721bbdd87ea19edadac2b02bdbe47ad.gif" alt="KCSC image"> (kN/m) </td></tr><tr> <td colspan="2"> <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 표준차로하중이 재하되는 부분의 지간 </td></tr></tbody></table>
+<table><caption>표 4.3-2 표준차로하중</caption><tbody><tr> <td> <code>L</code> ≤ 60m </td> <td> <img src="../../assets/edd7018a94350028b2aa9a5e30d3ddb979722e9742ebc8f4052108aeb521b1a0.gif" alt="KCSC image">  (kN/m) </td></tr><tr> <td> <code>L</code> &gt; 60m </td> <td> <img src="../../assets/ec8d9037af6da661e5e90bef84cc83e21721bbdd87ea19edadac2b02bdbe47ad.gif" alt="KCSC image"> (kN/m) </td></tr><tr> <td colspan="2"> <code>L</code> : 표준차로하중이 재하되는 부분의 지간 </td></tr></tbody></table>
 
 ##### 4.3.1.4 바닥판과 바닥틀을 설계하는 경우의 설계차량활하중
 
@@ -326,7 +326,7 @@ c : 복선 선로중심간격 (m)
 
 d : 침목하면의 도상두께 (m)
 
-<img src="../../assets/ad5e8bfe65aa2b9ceb458e187bfee3e23c8238491a8d6107414f95102ae5cd81.gif" alt="KCSC image"> : 그림 4.3(철)-3 참조 (m)
+$`H_e`$ : 그림 4.3(철)-3 참조 (m)
 
 <img src="../../assets/4d1636f2847b9d1bdf4898705551ec44bc3c9b076002d25a171402ea3212915a.png" alt="KCSC image">
 
@@ -372,7 +372,7 @@ d : 침목하면의 도상두께 (m)
 
 ③ 보도나 보행자 또는 자전거용 교량에서 유지관리용 또는 이에 부수되는 차량통행이 예상되는 경우 이 하중은 설계에 고려되어야한다. 이 차량에 대해 충격하중은 고려하지 않는다.
 
-<table><caption>표 4.3-4 보도 등에 재하하는 등분포하중</caption><tbody><tr> <td> 지간장 <img src="../../assets/6839434cc15dc524f7fe5e3d1648d045268c2792f0f1d266a8d66206ec5ce89a.gif" alt="KCSC image">(m) </td> <td> <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> ≤ 80 </td> <td> 80〈 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> ≤ 130 </td> <td> <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> 〉130 </td></tr><tr> <td> 등분포하중의 크기(kN/m2) </td> <td> 3.5 </td> <td> (4.3-0.01<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">) </td> <td> 3.0 </td></tr></tbody></table>
+<table><caption>표 4.3-4 보도 등에 재하하는 등분포하중</caption><tbody><tr> <td> 지간장 <img src="../../assets/6839434cc15dc524f7fe5e3d1648d045268c2792f0f1d266a8d66206ec5ce89a.gif" alt="KCSC image">(m) </td> <td> <code>L</code> ≤ 80 </td> <td> 80〈 <code>L</code> ≤ 130 </td> <td> <code>L</code> 〉130 </td></tr><tr> <td> 등분포하중의 크기(kN/m2) </td> <td> 3.5 </td> <td> (4.3-0.01<code>L</code>) </td> <td> 3.0 </td></tr></tbody></table>
 
 (2) 철도교에 대한 군중하중, 승강장에 재하되는 하중
 
@@ -858,13 +858,13 @@ $`R`$ = 통행차선의 회전반경(m)이다.
 
 <img src="../../assets/dd88658491d98e94f77de0ccf415298669d00a343b03744b89e261ad0f9cea51.gif" alt="KCSC image">  (4.15(철)-1)
 
-여기서, <img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> : 설계속도
+여기서, $`v`$ : 설계속도
 
-<img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 곡선 궤도에서의 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">과 $`V`$에 따라 고려되는 감소계수(식 (4.15(철)-2))
+<img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 곡선 궤도에서의 $`L`$과 $`V`$에 따라 고려되는 감소계수(식 (4.15(철)-2))
 
 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 곡선반경 (m)
 
-<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 지간 (m)
+$`L`$ : 지간 (m)
 
 ③ 표 4.15(철)-1은 감소계수(<img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> )를 계산한 결과를 표로 나타낸 값이다.
 
@@ -1244,7 +1244,7 @@ $$
 
 <img src="../../assets/389145f976542a96a7313386f85d5290b8a74fb761bd49c32cbc8687b9132867.gif" alt="KCSC image">= 선박의 적재중량톤수(단위:미터톤)
 
-<img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> = 선박의 충돌속도(단위:m/s)
+$`v`$ = 선박의 충돌속도(단위:m/s)
 
 #### 4.18.9 선박의 이물손상길이
 
