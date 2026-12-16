@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_e = \\begin{cases} \\frac{I_{cr}}{1 - \\gamma \\left( \\frac{0\\cdot 8 M_{cr}}{M_a} \\right)^2 \\left[ 1 - \\frac{I_{cr}}{I_g} \\right]} & for M_a > 0\\cdot 8 M_{cr} \\\\ I_g & for M_a \\le 0\\cdot 8 M_{cr} \\end{cases}"
+}

@@ -766,21 +766,29 @@ $$
 
 (1) 부재축에 직각인 GFRP 전단보강근을 사용하는 경우에 다음 식 (4.3-7)에 따라 전단강도 <img src="../../assets/c63280716ca641c2ff70e21a4dda3d4f47c41d0df4b5454e5c19ac9b9540efa2.gif" alt="KCSC image">를 계산하여야 한다.
 
-<img src="../../assets/f23c72cb1a58270e0294f2479120052d3050a6122f5d34d894049f3405a748ba.gif" alt="KCSC image">                          (4.3-7)
+$$
+V_f = \frac{A_{fv} f_{ft} d}{s} \tag{4.3-7}
+$$
 
 여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 전단보강근의 종방향 간격 또는 나선형 피치이며, <img src="../../assets/2677c37063048791704bb8ba87c7ca741a54d796d1440e02a3d7163602630107.gif" alt="KCSC image">는 거리 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">내의 전단보강근의 전체 단면적이며, <img src="../../assets/85d0bffcb0b2f2bd2c5f510824d711ef680b91bf0c41ca85e0eec49b54b9c9ac.gif" alt="KCSC image">는 전단설계를 위한 GFRP 보강근의 설계기준인장강도이다. 원형단면 부재의 <img src="../../assets/c63280716ca641c2ff70e21a4dda3d4f47c41d0df4b5454e5c19ac9b9540efa2.gif" alt="KCSC image">를 계산하기 위한 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 부재 단면 지름의 0.8배로 할 수 있다.
 
 (2) 극한상태에서 GFRP 전단보강근의 응력제한은 식 (4.3-8)로부터 산정하며, 이 값은 굽힘부의 설계기준인장강도 <img src="../../assets/f82c4c176f5417193332619ff623173535c85f9d11c9da39c09ef64c22de468b.gif" alt="KCSC image"> 이내이어야 한다.
 
-<img src="../../assets/50ee7fb5693f4b3d891bd7799ddc107af62c30a533a52e27076f82bcab6a6930.gif" alt="KCSC image">                     (4.3-8)
+$$
+f_{ft} = 0.005 E_f \le f_{fb} \tag{4.3-8}
+$$
 
 (3) 부재축에 직각인 GFRP 전단보강근을 사용하는 경우에 전단보강에 필요한 간격 및 면적은 식 (4.3-9)에 따라 계산하여야 한다.
 
-<img src="../../assets/112d41bd99e3552f6c9787c0f1648760f669c69b3f15291dea1f67a868e5a6e9.gif" alt="KCSC image">                      (4.3-9)
+$$
+\frac{A_{fv}}{s} = \frac{(V_u - \phi V_c)}{\phi f_{ft} d} \tag{4.3-9}
+$$
 
 (4) 전단강도 <img src="../../assets/c63280716ca641c2ff70e21a4dda3d4f47c41d0df4b5454e5c19ac9b9540efa2.gif" alt="KCSC image">는  <img src="../../assets/db7040aa0cf3a5763194b6ecaccd8f76fcb082a06995b76e11b6fd450e1fb2b5.gif" alt="KCSC image"> 이하로 하여야 한다. 여기서 <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">는 상하부 주보강근의 중심간 거리이며 <img src="../../assets/7480bcea3ec1bea12e1320262f1023d046b866f96118a737b2a5e9cedcfc3d2e.gif" alt="KCSC image">로 계산할 수 있다. <img src="../../assets/eebd72f81064b4ffa9a08fe134853173a579cd68018d4a642342dcdb92bc9c18.gif" alt="KCSC image">는 콘크리트 유효압축강도계수이며 식 (4.3-10)에 따라 계산한다.
 
-<img src="../../assets/b11035bebb1f1dbf105b5363bb48c003dd7a42220b95699c245cdd20413f35f7.gif" alt="KCSC image">                   (4.3-10)
+$$
+\xi_v = 0\cdot 6(1 - f_{ck} / 250) \tag{4.3-10}
+$$
 
 #### 4.3.4 비틀림 설계
 
@@ -794,15 +802,21 @@ $$
 
 (1) 비틀림모멘트가 작용하는 부재에 있어서 단면의 치수는 식 (4.3-11)을 만족하여야 한다.
 
-<img src="../../assets/6058d4c0686859fdfe6f776285626b06f0a19326b11bf946099b2eab2fd79065.gif" alt="KCSC image">                 (4.3-11)
+$$
+\sqrt{\left(\frac{V_u}{b_w d}\right)^2 + \left(\frac{T_u p_h}{1\cdot 7 A_{oh}^2}\right)^2} \le \phi(0\cdot 2 f_{ck}) \tag{4.3-11}
+$$
 
 ##### 4.3.5.2 비틀림보강근량 산정
 
 (1) 콘크리트 단면의 공칭비틀림강도 <img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">은 식 (4.3-12)와 식 (4.3-13) 중 작은 값으로 결정한다.
 
-<img src="../../assets/a0f457582d072e490a042bcc9e4e2abd78fa163f353c5d8caac315b7b8487bd2.gif" alt="KCSC image">                            (4.3-12)
+$$
+T_n = \frac{2 A_0 A_{ft} f_{ft}}{s} \tag{4.3-12}
+$$
 
-<img src="../../assets/e76cc27ae9eb8704a672d0e1ddf6b4b2f9017d7a24245398259c8b1de8df5111.gif" alt="KCSC image">                            (4.3-13)
+$$
+T_n = \frac{2 A_o A_{fl} f_{fu}}{p_h} \tag{4.3-13}
+$$
 
 여기서, <img src="../../assets/5ce8457ff624609b34f49a7d2ed9039a3b270bd8e685fb33407cbbb113eb90ce.gif" alt="KCSC image">는 해석에 의해서 결정되고(<img src="../../assets/f52a885c865a4642dc8960b1f67d5b9533dd0c6033fdae1b276f03096e0a34f3.gif" alt="KCSC image">로 취할 수 있다), <img src="../../assets/8bb1afb6c6081ebf5bd45a2495a5d5d86904b9f0e8e274616a34701090805e1c.gif" alt="KCSC image">는 비틀림에 저항하는 폐쇄스터럽 한 가닥의 단면적, <img src="../../assets/600f1a2f04332a15ce3b26a357b2a07535aeb0013824ded229643e0f51f6caa6.gif" alt="KCSC image">은 비틀림에 저항하는 종방향 보강근의 전체 단면적, <img src="../../assets/06a080f51e963fbc35f3049d8e5b3a41c61d4caac14b4263f5fee5b705d39d52.gif" alt="KCSC image">는 가장 바깥의 횡방향 폐쇄스터럽 중심선의 둘레를 의미한다.
 
@@ -816,9 +830,13 @@ $$
 
 (1) 보 구조에서 <img src="../../assets/db6c2459e98e59af3623bfbad2c548a8394efc93ecbe42a2492dc9c328df3e55.gif" alt="KCSC image">인 경우 최소 비틀림보강근량 이상의 횡방향 보강근을 배치하여야 한다. 만약 비틀림 보강근이 필요한 경우에는 <img src="../../assets/36ea111a5b3cc1754fb050856f1d1a899d341727d343f0a352b86c9687fe271e.gif" alt="KCSC image">는 식 (4.3-4)와 식 (4.3-5)의 계산 결과 중 큰 값을 선택하여 최소 GFRP 스터럽을 배치하여야 하며, 식 (4.3-14)와 식 (4.3-15)의 계산 결과 중 작은 값 이상을 선택하여 최소 종방향 보강근을 배치하여야 한다.
 
-<img src="../../assets/14b77cb5fca1013b38df81ab823f4b85908282070a8f9fe133b498443c7bacb0.gif" alt="KCSC image">                    (4.3-14)
+$$
+A_{fl,min} = \frac{0.42 \sqrt{f_{ck}}}{f_{fu}} A_{cp} - \left( \frac{A_{fv}}{s} \right) p_h \frac{f_{ft}}{f_{fu}} \tag{4.3-14}
+$$
 
-<img src="../../assets/2e1fa06edcb586ea8216c3f776905ed83bce3395faaa0d79c30005e5ec55f3eb.gif" alt="KCSC image">                 (4.3-15)
+$$
+A_{fl,min} = \frac{0.42 \sqrt{f_{ck}}}{f_{fu}} A_{cp} - \left( \frac{0.175 b_w}{f_{fv}} \right) p_h \frac{f_{ft}}{f_{fu}} \tag{4.3-15}
+$$
 
 (2) 비틀림보강근의 간격은 KDS 14 20 22의 4.5.4(4)에서 (6)까지의 규정을 따라야 한다. 단, 종방향 보강근의 지름은 스터럽 간격의 1/12 이상으로 하여야 한다.
 
@@ -848,9 +866,13 @@ $$
 
 (2) 콘크리트에 의한 2방향 전단강도는 KDS 14 20 22와 KDS 14 20 70을 따르며, 다만, 2방향 거동에 대한 콘크리트 부재의 전단강도 <img src="../../assets/16d7ec70b6b04628e572c04f7186e2909db47d7626c3aacae4d9e25eafe9f1ca.gif" alt="KCSC image"> 는 식 (4.3-16)에 따라 계산한다.
 
-<img src="../../assets/c3318024f2804092fa85174a771c26de51709049af1428bbfd6a7349768f06a3.gif" alt="KCSC image">                              (4.3-16)
+$$
+V_c = v_c b_o d \tag{4.3-16}
+$$
 
-<img src="../../assets/04ad6853c3e68b0fbcce834dd2cd6b6bc04321e2dcddcc3d94b2a13e2f4ee79a.gif" alt="KCSC image">                 (4.3-17)
+$$
+v_c = \min \left( \frac{1}{3}, \frac{1}{6} + \frac{1}{3\beta_c}, \frac{1}{6} + \frac{\alpha_c d}{12 b_o} \right) k_s \beta_v \sqrt{f_{ck}} \tag{4.3-17}
+$$
 
 여기서 <img src="../../assets/6f036efd10e2f6797f51676b4c883ee760bbb6d9220a74f47cf221267d36d2d8.gif" alt="KCSC image">는 집중하중이나 반력을 받는 면적의 짧은 변에 대한 긴 변의 비이며, <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image">는 KDS 14 20 22(4.11.1(3))에서 정의되는 위험단면의 둘레길이, <img src="../../assets/57de2f02c8af1a1a9107f0bead9162d0fd6c1ec0de0337fffe6e1acd881cc9e8.gif" alt="KCSC image">는 내부기둥에 대해서 40, 외부기둥(모서리기둥 제외)에 대해서 30, 모서리기둥에 대해서 20이다.
 
@@ -864,13 +886,17 @@ $$
 
 (1) GFRP 보강근 콘크리트 1방향 슬래브와 보의 인장영역에서 휨균열을 제어하기 위해 인장연단에 가장 가까운 GFRP 보강근의 간격은 식 (4.4-1)에서 규정한 한계값을 초과해서는 안된다.
 
-<img src="../../assets/e7a30c10ec74e936df12bea1b3542ab35057532631ea80661a053fe49bca3198.gif" alt="KCSC image">           (4.4-1)
+$$
+s_{max} = 1.15 \frac{E_f w_a}{f_{fs} k_b} - 2.5 c_c \le 0.94 \frac{E_f w_a}{f_{fs} k_b} \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/beb88646816affd936ac9137258d5cfcd4508623e00f445765e562668a75ce89.gif" alt="KCSC image">는 사용하중 모멘트 <img src="../../assets/1312c158eb808915041890508898bdd2a4d2a2a20f0fb1ffca9b71a29e6bedb8.gif" alt="KCSC image">를 사용하여 탄성 균열 단면 해석에 기초하여 산정하여야 한다. 허용 균열폭 <img src="../../assets/d2107c90dc6eb82dca969d4cbd6b6c02ae377a6fd3c155f8c55b84eeb4b9b210.gif" alt="KCSC image">는 해당 시설물의 규정에 따르되, 별도로 규정하지 않는 경우 0.7 mm로 한다.
 
 (2) 보강근 응력 <img src="../../assets/beb88646816affd936ac9137258d5cfcd4508623e00f445765e562668a75ce89.gif" alt="KCSC image">는 식 (4.4-2)를 만족하여야 한다.
 
-<img src="../../assets/c1ada488f313af5aeb4bbfed377463bff99e4ff22b0a2c1dd05d869203faab6c.gif" alt="KCSC image">                          (4.4-2)
+$$
+f_{fs} \le \frac{0\cdot 36 E_f}{d_c \beta_{cr} k_b} \tag{4.4-2}
+$$
 
 (3) 식 (4.4-1)과 식 (4.4-2)의 GFRP 보강근과 콘크리트와의 부착계수 <img src="../../assets/c8cd881372410f155f533fabffaee35ea0aa188994aed61d1144ae530bc48e64.gif" alt="KCSC image">는 1.2를 적용한다.
 
@@ -918,27 +944,39 @@ $$
 
 (4) 부재의 강성도를 엄밀한 해석 방법으로 구하지 않는 한, 부재의 순간처짐은 콘크리트 탄성계수 <img src="../../assets/0e133108a79a446355698d37abee0d332f779a5a1b9131933381e8eab9f90a5b.gif" alt="KCSC image">와 식 (4.4-3)의 유효단면2차모멘트 <img src="../../assets/5aaa07fcb026f27149a7c2fad13944563f50b0a9dbae5ccd524c3fa7944e5d8b.gif" alt="KCSC image">를 이용하여 구하여야 한다.
 
-<img src="../../assets/1e28e1573604cc1c817ba49d62ce7f7d41cf19c2599826bf265a949d7d1ac5ad.gif" alt="KCSC image">         (4.4-3)
+$$
+I_e = \begin{cases} \frac{I_{cr}}{1 - \gamma \left( \frac{0\cdot 8 M_{cr}}{M_a} \right)^2 \left[ 1 - \frac{I_{cr}}{I_g} \right]} & for M_a > 0\cdot 8 M_{cr} \\ I_g & for M_a \le 0\cdot 8 M_{cr} \end{cases} \tag{4.4-3}
+$$
 
-<img src="../../assets/a0a62fff2a0e15f26b4ba2079d1d70d1914320b27370aed8ca6d9a28adc2ba60.gif" alt="KCSC image">                          (4.4-4)
+$$
+\gamma = 1\cdot 72 - 0\cdot 72 \left( \frac{0\cdot 8 M_{cr}}{M_a} \right) \tag{4.4-4}
+$$
 
 여기서, 균열모멘트 <img src="../../assets/77c391bff2906c4ff2a824a3ce0cc7210b1502862ad145ed86342c073e1594c3.gif" alt="KCSC image">은 식 (4.4-5)로 산정한다.
 
-<img src="../../assets/edde6c9f5ad44475d0a5d4cc625bc48a737ab14025fe81c2b955f1b4e96dca25.gif" alt="KCSC image">                             (4.4-5)
+$$
+M_{cr} = \frac{f_r I_g}{y_t} \tag{4.4-5}
+$$
 
 여기서, 콘크리트 파괴계수 <img src="../../assets/76ed863550157806c95bd76e2193c5518fa249c241e0843d700af019ffb4d5ed.gif" alt="KCSC image">은 식 (4.4-6)으로 산정한다.
 
-<img src="../../assets/3ae0cb14e0f32063ce63c362876b042db7adb7686ff2cb7bd7ec4aff7db5e4b0.gif" alt="KCSC image">                          (4.4-6)
+$$
+f_r = 0.63 \sqrt{f_{ck}} \tag{4.4-6}
+$$
 
 (5) 양쪽 끝이 연속된 슬래브와 보의 경우, <img src="../../assets/5aaa07fcb026f27149a7c2fad13944563f50b0a9dbae5ccd524c3fa7944e5d8b.gif" alt="KCSC image">는 식 (4.4-7)에 따라 정모멘트 및 부모멘트 위험단면에 대한 유효단면2차모멘트의 가중 평균을 취하여 산정할 수 있다.
 
-<img src="../../assets/af65dff4fd646c000ec4131c31ccbf2652df2a2f6bfdd13117205364c6e4c11d.gif" alt="KCSC image">          (4.4-7)
+$$
+I_e = 0\cdot 70 I_{e+} + 0\cdot 15 (I_{e1-} + I_{e2-}) \tag{4.4-7}
+$$
 
 ##### 4.4.2.3 장기처짐의 계산
 
 (1) 엄밀한 해석에 의하지 않는 한, GFRP 보강근 콘크리트 부재의 크리프와 건조수축에 의한 추가 장기처짐은 해당 지속하중에 의해 생긴 순간처짐에 다음 식 (4.4-8)의 계수를 곱하여 구할 수 있다.
 
-<img src="../../assets/7b1bf5c9d6f59d00c3d8eb1ce9e6312657ffdddf6cf8865db954085f40d97048.gif" alt="KCSC image">                              (4.4-8)
+$$
+\lambda_{\Delta} = 0\cdot 6 \xi \tag{4.4-8}
+$$
 
 여기서, 지속하중에 대한 시간경과계수 <img src="../../assets/ac5026613a1e671e8e42a2cd874ba47639253cda9318b6f6a7587fe55488c6e7.gif" alt="KCSC image">은 KDS 14 20 30(4.2.1(5))에 규정된 값을 적용한다.
 
@@ -954,7 +992,9 @@ $$
 
 (1) 지속하중에 의한 GFRP 보강근의 응력 <img src="../../assets/8b6702baed25c90f9162ae5db965313f95d32fa444764012c0c809d4b560f2f7.gif" alt="KCSC image">는 <img src="../../assets/740f175c99125722e3d17b1427751e3e8fc47a69dc130af5544ec27e6d10db57.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서 인장연단에 가장 가까운 GFRP 보강근의 지속하중 하에서의 응력 <img src="../../assets/8b6702baed25c90f9162ae5db965313f95d32fa444764012c0c809d4b560f2f7.gif" alt="KCSC image">는 사용하중 모멘트의 지속하중 성분을 적용한 탄성 균열 단면 해석을 기초로 계산하여야 한다. 휨부재의 경우는 식 (4.4-9)로 산정할 수 있다.
 
-<img src="../../assets/fdd4cf4afabc7751af8cfc0eb0fbcda1723bca640ad0dde51d9e815666a66e7c.gif" alt="KCSC image">              (4.4-9)
+$$
+f_{fs,sus} = M_{s,sus} \frac{n_f d(1 - k_{cr})}{I_{cr}} \tag{4.4-9}
+$$
 
 ### 4.5 내구성
 
@@ -1086,7 +1126,9 @@ $$
 
 (1) GFRP 보강근의 인장 정착길이는 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 식 (4.7-1), 20<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">, 300 mm 중에서 큰 값 이상이어야 한다.
 
-<img src="../../assets/7a64e4b70ec401120dcd1c95d9b50ca67feec6a32fdb0d48172ff49480420293.gif" alt="KCSC image">                  (4.7-1)
+$$
+l_d = \frac{d_b \left( \frac{f_{fr}}{0\cdot 083 \sqrt{f_{ck}}} - 340 \right) \psi_t}{13\cdot 6 + \frac{c_b}{d_b}} \tag{4.7-1}
+$$
 
 여기서, <img src="../../assets/debfc3722befa0e91f73001dfb46b9135f9ef259b3a089565f3226bc094d88dc.gif" alt="KCSC image">은 요구되는 GFRP 보강근의 응력이며, <img src="../../assets/d16b81ac3d32d70270b638532214fe0663f19cb5605e3b9bee731b89711e7811.gif" alt="KCSC image">는 3.5이하이어야 한다. <img src="../../assets/a2608bd90c259716c10cc16a85566f2e1fc8bcf01141b9d8e83bf42c9391f78a.gif" alt="KCSC image">는 보강근 위치수정계수이고 기본값은 1.0이며, 단 수평 GFRP 보강근 아래에 300 mm를 초과하여 콘크리트를 타설하는 경우에는 1.5를 사용한다. <img src="../../assets/7ca7a1a2032e500d3212cca8c94c654e0f51c43247c909ca4e5814f327eb0265.gif" alt="KCSC image">는 보강근 중심으로부터 가장 가까운 콘크리트 외측까지의 거리와 보강근 중심 간격의 1/2 중 작은 값이다.
 
@@ -1104,7 +1146,9 @@ $$
 
 (1) 단부에 표준갈고리가 있는 인장 GFRP 보강근의 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image">는 식 (4.7-2)와 12<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">, 230 mm 중에서 큰 값 이상이어야 한다.
 
-<img src="../../assets/83a9722e007d77383aea6301bc488febbb3052c392eff031a4ebf39ff4252a0e.gif" alt="KCSC image">           (4.7-2)
+$$
+l_{dh} = \begin{cases} 165 \frac{d_b}{\sqrt{f_{ck}}} & f_{fu} \le 520 \mathrm{MPa} \\ \frac{f_{fu}}{3\cdot 1} \frac{d_b}{\sqrt{f_{ck}}} & 520 < f_{fu} < 1,040 \mathrm{MPa} \\ 330 \frac{d_b}{\sqrt{f_{ck}}} & f_{fu} \ge 1,040 \mathrm{MPa} \end{cases} \tag{4.7-2}
+$$
 
 여기서, 구부린 GFRP 보강근 평면에 직각방향인 피복두께가 65 mm를 초과하며, 갈고리를 넘어선 부분의 피복두께가 50 mm 이상인 경우, 식 (4.7-2)에 0.7을 곱하는 것이 허용된다.
 
@@ -1406,7 +1450,9 @@ $$
 
 (2) 위의 4.9.4.2(1)의 규정에 부합될 때 벽체의 설계축강도 <img src="../../assets/09d01a9ea9ea2fa0df3e2a4afda465e307e8b3d430f5144c096757e5f6b7ee8a.gif" alt="KCSC image">는 식 (4.9-1)에 의하여 산정하여야 한다. 다만, 4.9.4.1의 규정에 의할 때에는 이를 적용하지 않는다.
 
-<img src="../../assets/a55752fad1d8ffdef6c1c63442ceb0057b696d49664d063e20751b816dc65910.gif" alt="KCSC image">                   (4.9-1)
+$$
+\phi P_n = \phi 0\cdot 45 f_{ck} A_g \left[ 1 - \left( \frac{k l_c}{32 h} \right)^2 \right] \tag{4.9-1}
+$$
 
 여기서, <img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">이고 유효좌굴길이계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 다음과 같다.
 
@@ -1488,9 +1534,13 @@ $$
 
 (2) 보-기둥 및 슬래브­기둥 접합부의 각 주방향에서 GFRP 횡보강근의 총면적은 식 (4.10-1)과 식 (4.10-2) 중 큰 값 이상이어야 한다.
 
-<img src="../../assets/50a291cec574ebef3dee94919e96540b41784405ee17e9956c4c042f54119afa.gif" alt="KCSC image">                         (4.10-1)
+$$
+0\cdot 0625 \sqrt{f_{ck}} \frac{b_w s}{f_{ft}} \tag{4.10-1}
+$$
 
-<img src="../../assets/b63d6dbc53da7958141500dd812c5f50a2899cf443786e7738a593ef95601785.gif" alt="KCSC image">                                 (4.10-2)
+$$
+0.35 \frac{b_w s}{f_{yt}} \tag{4.10-2}
+$$
 
 여기서, <img src="../../assets/685d6355a4027e6b0a65e7e60496a86ea8a7bafd35606cd2dbd7bd2d5637df58.gif" alt="KCSC image">는 기둥 부재의 복부 폭이다.
 
@@ -1572,7 +1622,9 @@ $$
 
 ① 수평 전단력에 대한 설계강도는 합성콘크리트 휨부재의 접촉면을 따라 모든 위치에서 식 (4.11-1)을 만족하여야 한다.
 
-<img src="../../assets/04a1cf53256d37fa39a8a5d189d3f35dbae29e436e37a7b880c1870c7eeb6ed9.gif" alt="KCSC image">                     (4.11-1)
+$$
+\phi V_{nh} \ge V_u \tag{4.11-1}
+$$
 
 여기서, 공칭 수평전단강도 <img src="../../assets/e85e0a0c294f848090b19dacc7be211c9a2c5a45e1f8cd0521121680eab4cba3.gif" alt="KCSC image">는 4.11.4(4)에 따라 산정한다.
 

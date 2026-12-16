@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "s_{max} = 1.15 \\frac{E_f w_a}{f_{fs} k_b} - 2.5 c_c \\le 0.94 \\frac{E_f w_a}{f_{fs} k_b}"
+}
