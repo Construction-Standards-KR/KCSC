@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\rho = \\frac{M}{\\sum y_i^2} y_i \\leqq \\frac{y_i}{y_n} \\rho_a"
+}

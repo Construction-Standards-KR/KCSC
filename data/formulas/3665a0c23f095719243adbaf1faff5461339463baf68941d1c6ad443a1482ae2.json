@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left( \\frac{D}{100t} \\right)^4 \\left\\{ \\left( \\frac{f}{1750} \\right)^2 + \\left[ \\frac{v}{85 + 72 \\left( \\frac{D}{d} \\right)^2} \\right]^2 \\right\\} \\leqq 1"
+}

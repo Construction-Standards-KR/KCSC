@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\gamma = \\frac{1}{k_{req} - k_o} \\left\\{ k_{req} \\frac{(b/t)_s^2}{(b/t)_o^2} - k_o \\right\\} m \\gamma^*"
+}

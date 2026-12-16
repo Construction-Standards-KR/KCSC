@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sqrt{\\left( \\frac{f}{f_a} \\right)^2 + \\left( \\frac{v}{v_a} \\right)^2} \\leqq 1.1"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "-\\frac{P}{A_g} + \\frac{M_x}{I_x} y_t \\frac{A_{fg}}{A_{fn}} + \\frac{M_y}{I_y} y_t' \\frac{A_{fg}'}{A_{fn}'} \\le f_{ta}"
+}

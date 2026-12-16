@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{(b/t)_s}{(b/t)_o} \\le 1 : \\gamma = \\frac{1}{n} \\left\\{ \\left[ 2n^2 \\left\\{ \\frac{(b/t)_s}{(b/t)_o} \\right\\}^2 (1 + n\\delta) - 1 \\right]^2 - 1 \\right\\}"
+}
