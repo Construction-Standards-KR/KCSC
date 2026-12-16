@@ -2104,7 +2104,7 @@ $$
 
 <img src="../../assets/521533d705d9f953835d16ab073a3b18ab213a6a169272ca732983acf0b6169b.gif" alt="KCSC image">：최대변위, m
 
-$`b`$  ：구조물의 가장 짧은 평면치수. <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">에 대하여 직 각으로 측정된 값, m
+$`b`$  ：구조물의 가장 짧은 평면치수. $`d`$에 대하여 직 각으로 측정된 값, m
 
 $`d`$ ：구조물의 가장 긴 평면치수, m
 

@@ -66,7 +66,7 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ·<img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 유량계수(<img src="../../assets/d74f2da2188331f8164f5b804eb0b8f604dadd72ade8067a4275ea681b9d3b5a.gif" alt="KCSC image">)
 
-·<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 수심(m)
+·$`d`$ : 수심(m)
 
 ·<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 급경사수로 측벽 여유고(m)
 
@@ -96,7 +96,7 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ·$`F`$ : 접근 깊이(m)
 
-·<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 동수압(kPa)
+·$`\breve{y}`$ : 동수압(kPa)
 
 ·<img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 유량(㎥/s)
 
@@ -312,7 +312,7 @@ $$
 
 <img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> : 유속(m/s)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 수심(m)
+$`d`$ : 수심(m)
 
 <img src="../../assets/580daa214e2d8e51e123fa8032323122c27849ad09d2d33838701d9e8ad9b100.gif" alt="KCSC image"> : 중력가속도(m/s2)
 
@@ -346,11 +346,11 @@ $$
 
 식에서, <img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 최소 곡률반경(m)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 수심(m)
+$`d`$ : 수심(m)
 
 <img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> : 유속(m/s)
 
-<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 동수압(kPa, 일반적으로 47.88kPa)
+$`\breve{y}`$ : 동수압(kPa, 일반적으로 47.88kPa)
 
 #### 4.3.2 급경사수로 측벽
 
@@ -366,7 +366,7 @@ $$
 
 $`V`$ : 유속(m/s)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 수심(m)
+$`d`$ : 수심(m)
 
 #### 4.3.3 급경사수로의 라이닝
 

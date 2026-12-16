@@ -258,7 +258,7 @@ $$
 
 <img src="../../assets/a6af9254b527e03385308f8906ad0980237e409385d281f0aa6c05eab8eeb6b6.gif" alt="KCSC image"> : 네일 1개당 전면벽체에 작용하는 주동토압의 크기(kN)
 
-<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 전면벽체의 단위면적당 작용하는 토압(kN/m2)
+$`\breve{y}`$ : 전면벽체의 단위면적당 작용하는 토압(kN/m2)
 
 <img src="../../assets/95a69eb1c7e218d42a2732e6e60b49a9155afea4a696eeff78f3d49d95961e7f.gif" alt="KCSC image"> : 네일의 수직, 수평간격(m)
 

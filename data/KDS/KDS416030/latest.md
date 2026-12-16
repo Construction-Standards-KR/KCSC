@@ -118,7 +118,7 @@ $$
 
 여기서, <img src="../../assets/a080bb91caf3feda1130e86bbdc6ade98f2bc734a24ed621c8af8ce96403d190.gif" alt="KCSC image"> ：평형상태에서 공칭설계용축하중(N)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> ：철근의 탄성계수(MPa)
+$`E_s`$ ：철근의 탄성계수(MPa)
 
 $$
 a_{b} = 0.85 d \left\{ \frac{e_{mu}}{e_{mu} + \frac{f_{y}}{E_{s}}} \right\} \tag{4.1-11}
@@ -126,7 +126,7 @@ $$
 
 $`b`$  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
+$`d`$ ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
 
 <img src="../../assets/587c6ea1507a3ce36b7cb6ae7641a25a95f593f19bb5a5bd4b04583d59f0ec95.gif" alt="KCSC image"> ：압축최대변형률
 

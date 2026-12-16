@@ -940,7 +940,7 @@ $$
 
 ⑤굽혀진 시험체의 내측직경을 형성하는 포머의 직경(d)은 표 4.2-8과 같다.
 
-<table><caption>표 4.2-8  굽힘시험 포머의 직경</caption><tbody><tr> <td> 최소 규정  모재항복강도 </td> <td> 345MPa 이하 </td> <td> 345MPa 초과  620MPa 이하 </td> <td> 620MPa 초과 </td></tr><tr> <td> 포머 직경(<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">) </td> <td> 38.1mm </td> <td> 50.8mm </td> <td> 63.5mm </td></tr><tr> <td colspan="4"> 주:1) 포머와 형틀 내측 면은 매끄럽게 기계가공 한다.    2) 포머의 직경은 가공된 시험편 용접면의 폭 이상이어야 한다. 이 조건이 충족되지 않는 경우에는 시험편의 두께를 조정한다. </td></tr></tbody></table>
+<table><caption>표 4.2-8  굽힘시험 포머의 직경</caption><tbody><tr> <td> 최소 규정  모재항복강도 </td> <td> 345MPa 이하 </td> <td> 345MPa 초과  620MPa 이하 </td> <td> 620MPa 초과 </td></tr><tr> <td> 포머 직경(<code>d</code>) </td> <td> 38.1mm </td> <td> 50.8mm </td> <td> 63.5mm </td></tr><tr> <td colspan="4"> 주:1) 포머와 형틀 내측 면은 매끄럽게 기계가공 한다.    2) 포머의 직경은 가공된 시험편 용접면의 폭 이상이어야 한다. 이 조건이 충족되지 않는 경우에는 시험편의 두께를 조정한다. </td></tr></tbody></table>
 
 (8) Y형 용접균열 시험은 KS B ISO 17642-2에 따른다.
 

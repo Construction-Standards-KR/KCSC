@@ -76,7 +76,7 @@ $$
 
 여기서, <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 인장력에 의한 파단선상에 있는 구멍의 수
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 연결재의 구멍 공칭치수(mm)
+$`d`$ : 연결재의 구멍 공칭치수(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 부재의 두께(mm)
 
@@ -214,7 +214,7 @@ $$
 
 <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 핀구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리(mm)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 핀직경(mm)
+$`d`$ : 핀직경(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판재의 두께(mm)
 
@@ -746,7 +746,7 @@ $$
 
 <table><caption>표 4.3-1 휨부재 단면의 분류</caption><tbody><tr> <td> 해당 절 </td> <td> 단면의 형태 </td> <td> 플랜지  </td> <td> 웨브  </td> <td> 한계상태 </td></tr><tr> <td> 4.3.2.1.1.2  </td> <td> <img src="../../assets/f712f3d1d732c1d6ae844bb3befb8925aeca6eceee7133fbb053d46d7823e695.png" alt="KCSC image"> </td> <td> 조밀단면 </td> <td> 조밀단면 </td> <td> 항복 횡비틀림좌굴 </td></tr><tr> <td> 4.3.2.1.1.3 </td> <td> <img src="../../assets/58c9047701584815858b098d8ee44b5e03858510975b8c51e0d8e920024e73d5.png" alt="KCSC image"> </td> <td> 비조밀단면 세장판 단면 </td> <td> 조밀단면 </td> <td> 횡비틀림좌굴 플랜지 국부좌굴  </td></tr><tr> <td> 4.3.2.1.1.4 </td> <td> <img src="../../assets/8a3be383a2bf5b3ffaf18d4cdb21448ee5a890846ccbce8aa212b544eebe63a2.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 조밀단면 비조밀단면 </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 인장플랜지 항복 </td></tr><tr> <td> 4.3.2.1.1.5 </td> <td> <img src="../../assets/c5b40fced2455779e0753f092a49b342e8aa8c0882aceec3f34f7d21b6f2cdde.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 세장판 단면 </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 인장플랜지 항복 </td></tr><tr> <td> 4.3.2.1.1.6 </td> <td> <img src="../../assets/6289493ea921125192cf828f758eda32b0a12db06c1d1d06b91c93fa9c409eb6.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> - </td> <td> 항복 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.7 </td> <td> <img src="../../assets/c40c5def17ee442b3b75683238380e473ab6fb9aaccb51a4087be60f864bf563.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 조밀단면 비조밀단면 </td> <td> 항복 플랜지 국부좌굴 웨브 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.8 </td> <td> <img src="../../assets/4fce990175e5a9870eccae6b7e4171f91fa870e85313bc87f9fb1e471de80a38.png" alt="KCSC image"> </td> <td>   - </td> <td> - </td> <td> 항복 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.9 </td> <td> <img src="../../assets/b1c9859058b2998237f5504e8b0d8beb7ee55da8510fb4ea1a99e6317797ff98.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> - </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.10 </td> <td> <img src="../../assets/f62b862c16715a84a8781c0ff1fee60a5e6375ff7040e0fc5978218fead393af.png" alt="KCSC image"> </td> <td> - </td> <td> - </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.11 </td> <td> <img src="../../assets/5e2abcd50d0ab0509ccfb841ee8781da195f7b7eba2a6ae7d50ab5dbbcede74f.png" alt="KCSC image"> </td> <td> - </td> <td> - </td> <td> 항복 횡비틀림좌굴 </td></tr><tr> <td> 4.3.2.1.1.12 </td> <td>  ㄱ형강을 제외한비대칭 단면 </td> <td> - </td> <td> - </td> <td> 모든 한계상태 포함 </td></tr></tbody></table>
 
-<table><caption>표 4.3-2 휨부재 단면의 폭두께비 제한</caption><tbody><tr> <td rowspan="2">   </td> <td colspan="2" rowspan="2"> 판요소에 대한 설명 </td> <td rowspan="2"> 폭 두께비 </td> <td colspan="2"> 폭두께비 제한 값 </td> <td rowspan="2"> 예 </td></tr><tr> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td></tr><tr> <td rowspan="5"> 자유돌출판 </td> <td> ①   </td> <td> 압연 H형강, ㄷ형강 및 T형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.0 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/bbc9e92a27f5a2455953eb4fabf547189f7f1cfa6afc50bd32a30b1c3a245cf8.gif" alt="KCSC image"> </td></tr><tr> <td> ②   </td> <td> 2축 또는 1축 대칭인 용접 H형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>0.95 \sqrt{\frac{k_c E}{F_L}}</code>1),2) </td> <td> <img src="../../assets/19e54fb2ef22afc1201d026f6f1c9da4ede0bf3163c5162c7316e1de9459f577.gif" alt="KCSC image"> </td></tr><tr> <td> ③ </td> <td> 단일 ㄱ형강의 다리 </td> <td> <code>b/t</code> </td> <td> <code>0.54 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>0.91\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/0cb7746d009702dcc886dc8bd940189832d9aacd42508b1b2ce83e273117c73a.gif" alt="KCSC image"> </td></tr><tr> <td> ④   </td> <td> 약축 휨을 받는 압연 H형강, ㄷ형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.0 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/71538266e658e56d7d70018134fa1a3ec22f96733015bca40b833b06332069d0.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> T형강의 플랜지 </td> <td> <code>d/t</code> </td> <td> <code>0.84\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.52\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/f2c372268de8dcced47567234398582383fe6498a837961dbda4f0aacaaba4a3.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 양연지지판 </td> <td> ①   </td> <td> -2축 대칭 H형강의 웨브 -ㄷ형강의 웨브 </td> <td> <code>h/t_w</code> </td> <td> <code>3.76\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/b8de645dd61dfcddb1c557cc684e2c4ef41425090d492432a443c323d10de7d6.gif" alt="KCSC image"> </td></tr><tr> <td> ② </td> <td> 1축 대칭 H형강의 웨브 </td> <td> <code>h_c/t_w</code> </td> <td> <code>\frac{\frac{h_c}{h_p}\sqrt{\frac{E}{F_y}}}{\left(0.54\frac{M_p}{M_y}-0.09\right)^2}\le\lambda_r</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/503b8387e913a849d9acc64d8e9bce06bd7d119529ab81bee4e930233a189167.gif" alt="KCSC image"> </td></tr><tr> <td> ③   </td> <td> 균일한 두께를 갖는 각형강관과 박스의 플랜지   </td> <td> <code>b/t</code> </td> <td> <img src="../../assets/945ee0fcf33c82cda11dc771e636e28aa6f2c11f379eb8229006839de4d3ed96.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fca2db87a029791e6f6a230a94cca68cf19e9f3805da68a70a737da146b6d710.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4cbd59ed0d253be100941f2464e957c445cbfc00028b528d34b6993e70cba37c.gif" alt="KCSC image"> </td></tr><tr> <td> ④     </td> <td> -플랜지 커버플레이트 -연결재 또는 용접선 사이의 다이아프램 플레이트 </td> <td> <code>b/t</code> </td> <td> <img src="../../assets/945ee0fcf33c82cda11dc771e636e28aa6f2c11f379eb8229006839de4d3ed96.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fca2db87a029791e6f6a230a94cca68cf19e9f3805da68a70a737da146b6d710.gif" alt="KCSC image"> </td> <td> <img src="../../assets/12c86160746c1d6eff7bf67d2d7f725945b719b448d173e9488ea87549a98b80.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> 각형강관과 박스의 웨브 </td> <td> <img src="../../assets/b3b30cf9f6ebf716a91509a99aef26a98aec6d41931a07e80aa9e53745b63791.gif" alt="KCSC image"> </td> <td> <img src="../../assets/800f2beddc6381b6a94cb4f838ffa7a82106303151f41d768a818d39e26ec183.gif" alt="KCSC image"> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/48076053fa9b7540a4df238bcee50939c11f6fd01c68f2bd07a8917a91ba88a8.gif" alt="KCSC image"> </td></tr><tr> <td> ⑥ </td> <td> 원형강관 </td> <td> <code>D/t</code> </td> <td> <img src="../../assets/9dfc0407e4faa30e7947e8dd64ca49fab953d2de6cf1987f5df6c35da176eb56.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f28c4cbb0bf26c275d93a14e584e2d64f571acd6eb9827eafe0ec0507c074ef7.gif" alt="KCSC image"> </td> <td> <img src="../../assets/dd5f06a395aa19c42dd3e88b647e9ea4c8d94911606f00119f3312f2812e8f26.gif" alt="KCSC image"> </td></tr><tr> <td colspan="7"> 주 1) <code>k_c = \frac{4}{\sqrt{h/t_w}}</code>, 여기서 <img src="../../assets/c116b06b54dd684471aca3e79bf7d3cb3465dc93c3943ec2280e2cf08ba96b55.gif" alt="KCSC image">     2) <img src="../../assets/45db61d74a01bde08e0685fb435478c1998c73a47f966722e3c7fe4fe18ffa18.gif" alt="KCSC image"> : 약축 휨을 받는 경우, 웨브가 세장판 단면인 용접 H형강이 강축 휨을 받는 경우, 그리고 조밀단면 웨브 또는 비조밀단면 웨브이고 <img src="../../assets/a9ce37b1acc79e5d0aa4d48ce4c153e71cf5a37ffe50a2a81e5929cd1f799d48.gif" alt="KCSC image">인 용접 H형강이 강축 휨을 받는 경우  <img src="../../assets/a6be9cea9699a0aedbd6ca72d11ee1d4476435801f0211ffd0f7e1bd4a23d6e0.gif" alt="KCSC image">: 조밀단면 웨브 또는 비조밀단면 웨브이고 <img src="../../assets/f1831a5b94946ba3f1866537ddf7d54122489ff66895651f41674deb9c3d600b.gif" alt="KCSC image">인 용접 H형강이 강축 휨을 받는 경우 </td></tr></tbody></table>
+<table><caption>표 4.3-2 휨부재 단면의 폭두께비 제한</caption><tbody><tr> <td rowspan="2">   </td> <td colspan="2" rowspan="2"> 판요소에 대한 설명 </td> <td rowspan="2"> 폭 두께비 </td> <td colspan="2"> 폭두께비 제한 값 </td> <td rowspan="2"> 예 </td></tr><tr> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td></tr><tr> <td rowspan="5"> 자유돌출판 </td> <td> ①   </td> <td> 압연 H형강, ㄷ형강 및 T형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.0 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/bbc9e92a27f5a2455953eb4fabf547189f7f1cfa6afc50bd32a30b1c3a245cf8.gif" alt="KCSC image"> </td></tr><tr> <td> ②   </td> <td> 2축 또는 1축 대칭인 용접 H형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>0.95 \sqrt{\frac{k_c E}{F_L}}</code>1),2) </td> <td> <img src="../../assets/19e54fb2ef22afc1201d026f6f1c9da4ede0bf3163c5162c7316e1de9459f577.gif" alt="KCSC image"> </td></tr><tr> <td> ③ </td> <td> 단일 ㄱ형강의 다리 </td> <td> <code>b/t</code> </td> <td> <code>0.54 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>0.91\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/0cb7746d009702dcc886dc8bd940189832d9aacd42508b1b2ce83e273117c73a.gif" alt="KCSC image"> </td></tr><tr> <td> ④   </td> <td> 약축 휨을 받는 압연 H형강, ㄷ형강의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>0.38 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.0 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/71538266e658e56d7d70018134fa1a3ec22f96733015bca40b833b06332069d0.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> T형강의 플랜지 </td> <td> <code>d/t</code> </td> <td> <code>0.84\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.52\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/f2c372268de8dcced47567234398582383fe6498a837961dbda4f0aacaaba4a3.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 양연지지판 </td> <td> ①   </td> <td> -2축 대칭 H형강의 웨브 -ㄷ형강의 웨브 </td> <td> <code>h/t_w</code> </td> <td> <code>3.76\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/b8de645dd61dfcddb1c557cc684e2c4ef41425090d492432a443c323d10de7d6.gif" alt="KCSC image"> </td></tr><tr> <td> ② </td> <td> 1축 대칭 H형강의 웨브 </td> <td> <code>h_c/t_w</code> </td> <td> <code>\frac{\frac{h_c}{h_p}\sqrt{\frac{E}{F_y}}}{\left(0.54\frac{M_p}{M_y}-0.09\right)^2}\le\lambda_r</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/503b8387e913a849d9acc64d8e9bce06bd7d119529ab81bee4e930233a189167.gif" alt="KCSC image"> </td></tr><tr> <td> ③   </td> <td> 균일한 두께를 갖는 각형강관과 박스의 플랜지   </td> <td> <code>b/t</code> </td> <td> <code>1.12 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.40 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/4cbd59ed0d253be100941f2464e957c445cbfc00028b528d34b6993e70cba37c.gif" alt="KCSC image"> </td></tr><tr> <td> ④     </td> <td> -플랜지 커버플레이트 -연결재 또는 용접선 사이의 다이아프램 플레이트 </td> <td> <code>b/t</code> </td> <td> <code>1.12 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>1.40 \sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/12c86160746c1d6eff7bf67d2d7f725945b719b448d173e9488ea87549a98b80.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> 각형강관과 박스의 웨브 </td> <td> <code>h/t</code> </td> <td> <code>2.42 \sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <img src="../../assets/48076053fa9b7540a4df238bcee50939c11f6fd01c68f2bd07a8917a91ba88a8.gif" alt="KCSC image"> </td></tr><tr> <td> ⑥ </td> <td> 원형강관 </td> <td> <code>D/t</code> </td> <td> <code>0.07 \frac{E}{F_y}</code> </td> <td> <code>0.31 \frac{E}{F_y}</code> </td> <td> <img src="../../assets/dd5f06a395aa19c42dd3e88b647e9ea4c8d94911606f00119f3312f2812e8f26.gif" alt="KCSC image"> </td></tr><tr> <td colspan="7"> 주 1) <code>k_c = \frac{4}{\sqrt{h/t_w}}</code>, 여기서 <code>0.35 \le k_c \le 0.76</code>     2) <code>F_{\Sigma} = 0.7 F_a</code> : 약축 휨을 받는 경우, 웨브가 세장판 단면인 용접 H형강이 강축 휨을 받는 경우, 그리고 조밀단면 웨브 또는 비조밀단면 웨브이고 <code>S_{at} / S_{ac} \ge 0.7</code>인 용접 H형강이 강축 휨을 받는 경우  <code>F_{\Sigma} = F_a S_{at} / S_{ac} \ge 0.5 F_a</code>: 조밀단면 웨브 또는 비조밀단면 웨브이고 <code>S_{at} / S_{ac} &lt; 0.7</code>인 용접 H형강이 강축 휨을 받는 경우 </td></tr></tbody></table>
 
 <table><caption>표 4.3-3 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td> <td> <code>\lambda_{\max}</code> (최대허용) </td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td> <code>i</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 각형강관1)의 웨브 </td> <td> <code>h</code>/<code>t</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>L</code>/<code>t</code> </td> <td> <code>\frac{0.09E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
@@ -1490,7 +1490,7 @@ $$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 휨축과 평행한 방향의 강봉단면의 폭(mm)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 각형강봉의 두께(mm)
+$`d`$ : 각형강봉의 두께(mm)
 
 <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 횡비지지길이(mm)
 
@@ -1666,7 +1666,7 @@ $$
 C_v = \frac{1.51 E k_v}{(h / t_w)^2 F_y} \tag{4.3-88}
 $$
 
-여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 부재 전체춤(깊이) <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">와 웨브의 두께 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">의 곱(mm2)
+여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 부재 전체춤(깊이) $`d`$와 웨브의 두께 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">의 곱(mm2)
 
 <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 압연형강의 경우, 플랜지 간 순거리에서 필릿 또는 코너반경을 뺸거리 (mm),
 
@@ -3016,7 +3016,7 @@ $$
 
 <img src="../../assets/d159a1b383a0324760a837a47334398b20ac9d11e40753b95273c9b1a521d051.gif" alt="KCSC image"> : 한 단면 내에 배치된 전단연결재의 개수
 
-<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 전단연결재의 거더 축방향피치 (mm)
+$`\breve{y}`$ : 전단연결재의 거더 축방향피치 (mm)
 
 <img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 단기 합성단면의 중립축에 대한 바닥판 환산단면적의 단면1차모멘트 (mm3)
 
@@ -3080,7 +3080,7 @@ $$
 
 여기서, <img src="../../assets/0363e96cbea4c6db9b0904d789eef6f22fab9dcd9a706da095719636caf0a551.gif" alt="KCSC image">      (4.3-202)
 
-여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 스터드의 직경 (mm)
+여기서, $`d`$ : 스터드의 직경 (mm)
 
 $`N`$ : KDS 14 31 20(4.1.2.5)에 규정된 하중반복회수
 
@@ -3214,7 +3214,7 @@ $$
 Q_n = 0.27 d^2 \sqrt{f_c' E_c} \le 0.8 A_{sc} F_u \tag{4.3-215}
 $$
 
-여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 스터드의 직경 (mm)
+여기서, $`d`$ : 스터드의 직경 (mm)
 
 <img src="../../assets/693467584aec8abd80ef4631334a7461516990320daa1af6120ea272a858eeb8.gif" alt="KCSC image"> : 스터드 전단연결재의 단면적 (mm2)
 
@@ -3496,7 +3496,7 @@ $$
 L_{cp} \ge 2 d + 900 \tag{4.3-240}
 $$
 
-여기서, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 강재 단면의 전체높이 (mm)
+여기서, $`d`$ : 강재 단면의 전체높이 (mm)
 
 (2) 플랜지에 인장응력과 압축-인장 교번응력을 일으키는 반복하중을 받는 단재하경로 구조물에서 두께 20 mm 이상되는 플랜지에는 부분용접을 한 덮개판을 사용해서는 안 된다. 각 덮개판의 최대두께는 덮개판이 붙여지는 플랜지두께의 2배를 초과해서는 안 된다. 덮개판을 여러 겹으로 용접해 붙이는 것은 허용되지 않는다. 덮개판의 폭은 덮개판이 붙여지는 플랜지폭보다 좁거나 넓게 할 수 있다.
 
@@ -4286,7 +4286,7 @@ $`f_{ck}`$ : 콘크리트의 최소 28일 압축강도(MPa)
 
 <img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image"> : 주철근 중심을 기준으로 한 피복두께(mm)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 휨평면에서의 부재높이(mm)
+$`d`$ : 휨평면에서의 부재높이(mm)
 
 $`b`$ : 휨평면에 수직인 부재의 폭(mm)
 
@@ -4330,7 +4330,7 @@ $`D`$ : 강재의 웨브높이(mm)
 
 <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image">  : 전단철근의 간격(mm)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">  : 전단평면 내의 부재높이(mm)
+$`d`$  : 전단평면 내의 부재높이(mm)
 
 <img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image">  : 주철근 중심을 기준으로 한 피복두께(mm)
 
@@ -4486,7 +4486,7 @@ $$
 
 <img src="../../assets/82893c0e9d4e0e1543dffde44ef708ff5123372c4847b782ef131322ea383e30.gif" alt="KCSC image"> : 4.3에 따라 정한 설계휨강도(<img src="../../assets/5223438248e929b78bc7338242d09c29e89d494eb4f26b0b1396a208f8bad735.gif" alt="KCSC image">) (N·mm)
 
-<img src="../../assets/fd641aa5ec6aae2a47b60465b9487b4d83e9dc379f80ed23a27d1b499741b295.gif" alt="KCSC image"> : 인장에 대한 저항계수(4.1.3참조)
+$`\phi_{st}`$ : 인장에 대한 저항계수(4.1.3참조)
 
 <img src="../../assets/3667a7c9ac441ab245e606b55c2ea21764ada8d27d809b34db723bfcc2148639.gif" alt="KCSC image"> : 휨에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.90)
 
@@ -4536,7 +4536,7 @@ $$
 
 <img src="../../assets/1926cfa0d96adc1ca46dfe660bbde27a4a633c3bbbcb70e39fc57fecca93e81c.gif" alt="KCSC image"> : 압축에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.90)
 
-<img src="../../assets/fd641aa5ec6aae2a47b60465b9487b4d83e9dc379f80ed23a27d1b499741b295.gif" alt="KCSC image"> : 인장에 대한 저항계수(4.1.3 참조)
+$`\phi_{st}`$ : 인장에 대한 저항계수(4.1.3 참조)
 
 <img src="../../assets/3667a7c9ac441ab245e606b55c2ea21764ada8d27d809b34db723bfcc2148639.gif" alt="KCSC image"> : 휨에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.90)
 
@@ -4674,7 +4674,7 @@ $$
 
 <img src="../../assets/21edae2e8f275eb31fc0f7cba7874f46149441a997c667f2abcfa1381b127849.gif" alt="KCSC image"> : 4.3.2.1.1.13에 따라 정하는 설계휨강도(<img src="../../assets/5223438248e929b78bc7338242d09c29e89d494eb4f26b0b1396a208f8bad735.gif" alt="KCSC image">) 또는 고려되어지지 않은 볼트 구멍으로 산정된 소성모멘트 <img src="../../assets/912ff22479c6990146e8ec08b0b7bb73b825d380635e19ba9fb832fb661c2a80.gif" alt="KCSC image"> (N·mm)
 
-<img src="../../assets/fd641aa5ec6aae2a47b60465b9487b4d83e9dc379f80ed23a27d1b499741b295.gif" alt="KCSC image"> : 4.1.3.2에서 규정된 인장파단에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.75)
+$`\phi_{st}`$ : 4.1.3.2에서 규정된 인장파단에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.75)
 
 <img src="../../assets/3667a7c9ac441ab245e606b55c2ea21764ada8d27d809b34db723bfcc2148639.gif" alt="KCSC image"> : 휨에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.90)
 
@@ -4950,13 +4950,13 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 <img src="../../assets/749f110ba215c15634831f8e04203ac70aaf00e7b1e7d68e69166cd15a336775.gif" alt="KCSC image"> : 말뚝의 단면2차모멘트 (mm4)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> : 점성토의 변형계수, 67<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> (MPa)
+$`E_s`$ : 점성토의 변형계수, 67<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> (MPa)
 
 <img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> : 점성토의 비배수전단강도 (MPa)
 
 <img src="../../assets/1de8f51d64a843ad7e6dc6b7e7c34db3d8ac0a16a906814f59a8df77737f30db.gif" alt="KCSC image"> : 깊이에 따른 사질토의 변형계수 증가율 (MPa/mm)
 
-<table><caption>표 4.5-1 깊이에 따른 사질토의 변형계수 증가율 (<img src="../../assets/f2f8e8ca0838ee3eb660bb59da37644496a3bfb4da706900608a437f48746a5d.gif" alt="KCSC image">)</caption><tbody><tr> <td> 연경도(밀도) </td> <td> 건조 또는 습윤 </td> <td> 포화 </td></tr><tr> <td> 느슨 </td> <td> 9.4×<img src="../../assets/c81056d27f5634e6eaac6c60d935ff3437172ab9468310b2cbf8ff39e5f77328.gif" alt="KCSC image"> </td> <td> 4.7×<img src="../../assets/c81056d27f5634e6eaac6c60d935ff3437172ab9468310b2cbf8ff39e5f77328.gif" alt="KCSC image"> </td></tr><tr> <td> 중간 </td> <td> 0.025 </td> <td> 0.013 </td></tr><tr> <td> 조밀 </td> <td> 0.063 </td> <td> 0.031 </td></tr></tbody></table>
+<table><caption>표 4.5-1 깊이에 따른 사질토의 변형계수 증가율 (<code>n_k</code>)</caption><tbody><tr> <td> 연경도(밀도) </td> <td> 건조 또는 습윤 </td> <td> 포화 </td></tr><tr> <td> 느슨 </td> <td> 9.4×<code>10^{-3}</code> </td> <td> 4.7×<code>10^{-3}</code> </td></tr><tr> <td> 중간 </td> <td> 0.025 </td> <td> 0.013 </td></tr><tr> <td> 조밀 </td> <td> 0.063 </td> <td> 0.031 </td></tr></tbody></table>
 
 ##### 4.5.3.4 최대 허용항타응력
 
@@ -4978,7 +4978,7 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 (1) 일반형 및 대골형 파형강판의 규격은 표 4.5-2에 따르며, 재료는 KS D 3503 및 KS D 3506을 따른다.
 
-<table><caption>표 4.5-2 파형강판의 규격</caption><tbody><tr> <td> 종류 </td> <td> 골의 피치 (<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image">) </td> <td> 골의 깊이 (<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">) </td> <td> 최소항복강도 </td></tr><tr> <td> 일반형 </td> <td> 150~200mm </td> <td> 50~55mm </td> <td> 225 MPa </td></tr><tr> <td> 대골형 </td> <td> 380~500mm </td> <td> 140~250mm </td> <td> 275 MPa </td></tr><tr> <td colspan="4"> <img src="../../assets/db2d4e22f62af057cb4cc49921b372852812eaaac772e104d8d6b50e5effcbc5.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.5-2 파형강판의 규격</caption><tbody><tr> <td> 종류 </td> <td> 골의 피치 (<code>\breve{y}</code>) </td> <td> 골의 깊이 (<code>d</code>) </td> <td> 최소항복강도 </td></tr><tr> <td> 일반형 </td> <td> 150~200mm </td> <td> 50~55mm </td> <td> 225 MPa </td></tr><tr> <td> 대골형 </td> <td> 380~500mm </td> <td> 140~250mm </td> <td> 275 MPa </td></tr><tr> <td colspan="4"> <img src="../../assets/db2d4e22f62af057cb4cc49921b372852812eaaac772e104d8d6b50e5effcbc5.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 ###### 4.5.4.1.2 연결재
 
@@ -4992,7 +4992,7 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 (2) 상대다짐도에 따른 흙의 할선탄성계수는 표 4.5-4에 따라 적용할 수 있으며 상대다짐도가 표에 제시된 값의 사이값일 경우 흙의 할선탄성계수는 선형 보간하여 적용한다. 다짐밀도는 KS F 2312 ‘C’, ‘D’ 또는 ‘E’ 방법으로 구한 최대건조밀도를 기준으로 한다.
 
-<table><caption>표 4.5-4 상대다짐도에 따른 흙의 할선탄성계수</caption><tbody><tr> <td rowspan="2"> 상대다짐도 </td> <td colspan="2"> <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> (MPa) </td></tr><tr> <td> 구조적 뒤채움 재료 Ⅰ </td> <td> 구조적 뒤채움 재료 Ⅱ </td></tr><tr> <td> 85% </td> <td> 6 </td> <td> 3 </td></tr><tr> <td> 90% </td> <td> 12 </td> <td> 6 </td></tr><tr> <td> 95% </td> <td> 24 </td> <td> 12 </td></tr><tr> <td> 100% </td> <td> 30 </td> <td> 15 </td></tr></tbody></table>
+<table><caption>표 4.5-4 상대다짐도에 따른 흙의 할선탄성계수</caption><tbody><tr> <td rowspan="2"> 상대다짐도 </td> <td colspan="2"> <code>E_s</code> (MPa) </td></tr><tr> <td> 구조적 뒤채움 재료 Ⅰ </td> <td> 구조적 뒤채움 재료 Ⅱ </td></tr><tr> <td> 85% </td> <td> 6 </td> <td> 3 </td></tr><tr> <td> 90% </td> <td> 12 </td> <td> 6 </td></tr><tr> <td> 95% </td> <td> 24 </td> <td> 12 </td></tr><tr> <td> 100% </td> <td> 30 </td> <td> 15 </td></tr></tbody></table>
 
 ###### 4.5.4.1.4 한계상태
 
@@ -5002,13 +5002,13 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 (1) 아치형과 박스형 파형강판 구조물에 대한 저항계수는 표 4.5-5에 따른다.
 
-<table><caption>표 4.5-5 저항계수</caption><tbody><tr> <td> 구조물의 종류 </td> <td colspan="3"> 저항계수 </td></tr><tr> <td rowspan="4"> 아치형 </td> <td colspan="2"> 압축강도 </td> <td> <img src="../../assets/fd641aa5ec6aae2a47b60465b9487b4d83e9dc379f80ed23a27d1b499741b295.gif" alt="KCSC image"> = 0.80 </td></tr><tr> <td rowspan="2"> 휨모멘트와 압축력에 의한 소성힌지 </td> <td> 시공 중 </td> <td> <img src="../../assets/fda0d260be4c2b3322ecf65b9e74f692e978e3a426806b112667fbe66db7dff6.gif" alt="KCSC image"> = 0.90 </td></tr><tr> <td> 완공 후 </td> <td> <img src="../../assets/da9be622324d862c733fbe78f7bc1e4a863b8134c0932f87fcddd7f71f458f1b.gif" alt="KCSC image"> = 0.85 </td></tr><tr> <td colspan="2"> 이음부강도 </td> <td> <img src="../../assets/f487a4694d5bc4f2e72c1ce4ed39f166e6a11cd185a1d5b9211419566ee3e1e2.gif" alt="KCSC image"> = 0.70 </td></tr><tr> <td rowspan="4"> 박스형 </td> <td colspan="2"> 압축강도  </td> <td> <img src="../../assets/fd641aa5ec6aae2a47b60465b9487b4d83e9dc379f80ed23a27d1b499741b295.gif" alt="KCSC image"> = 0.90 </td></tr><tr> <td colspan="2">  휨모멘트와 압축력에 의한 소성힌지 </td> <td> <img src="../../assets/da9be622324d862c733fbe78f7bc1e4a863b8134c0932f87fcddd7f71f458f1b.gif" alt="KCSC image"> = 0.90 </td></tr><tr> <td colspan="2"> 휨모멘트  </td> <td> <img src="../../assets/da9be622324d862c733fbe78f7bc1e4a863b8134c0932f87fcddd7f71f458f1b.gif" alt="KCSC image"> = 0.90 </td></tr><tr> <td colspan="2"> 이음부강도 </td> <td> <img src="../../assets/f487a4694d5bc4f2e72c1ce4ed39f166e6a11cd185a1d5b9211419566ee3e1e2.gif" alt="KCSC image"> = 0.70 </td></tr></tbody></table>
+<table><caption>표 4.5-5 저항계수</caption><tbody><tr> <td> 구조물의 종류 </td> <td colspan="3"> 저항계수 </td></tr><tr> <td rowspan="4"> 아치형 </td> <td colspan="2"> 압축강도 </td> <td> <code>\phi_{st}</code> = 0.80 </td></tr><tr> <td rowspan="2"> 휨모멘트와 압축력에 의한 소성힌지 </td> <td> 시공 중 </td> <td> <code>\phi_{hc}</code> = 0.90 </td></tr><tr> <td> 완공 후 </td> <td> <code>\phi_h</code> = 0.85 </td></tr><tr> <td colspan="2"> 이음부강도 </td> <td> <code>\phi_f</code> = 0.70 </td></tr><tr> <td rowspan="4"> 박스형 </td> <td colspan="2"> 압축강도  </td> <td> <code>\phi_{st}</code> = 0.90 </td></tr><tr> <td colspan="2">  휨모멘트와 압축력에 의한 소성힌지 </td> <td> <code>\phi_h</code> = 0.90 </td></tr><tr> <td colspan="2"> 휨모멘트  </td> <td> <code>\phi_h</code> = 0.90 </td></tr><tr> <td colspan="2"> 이음부강도 </td> <td> <code>\phi_f</code> = 0.70 </td></tr></tbody></table>
 
 ###### 4.5.4.1.6 하중
 
 (1) 고정하중, 활하중, 지진의 영향을 고려한다. 파형강판 구조물에 대한 하중조합 및 하중계수는 최대하중조합효과가 계산되도록 선정하며 하중조합 및 하중계수는 표 4.5-6에 따른다.
 
-<table><caption>표 4.5-6 하중조합 및 하중계수(<code>\alpha</code>)</caption><tbody><tr> <td> 하중조합 </td> <td> 고정하중(<img src="../../assets/7aab129b6bdd134d949605b52b7ebfd50cdbc4d6af202c05aa42320fcc475cb1.gif" alt="KCSC image">) </td> <td> 활하중(<img src="../../assets/fef0db718e2d2667cbb5d4a4a084d57b1119f0f2ef2892ceb635ab6d217390da.gif" alt="KCSC image">) </td> <td> 지진하중(<img src="../../assets/844935b52da9678e7b4d56d3cd0bc3441898ce5f0b139e85ac1f223b67d42d98.gif" alt="KCSC image">) </td></tr><tr> <td> 조합Ⅰ </td> <td> 1.25 </td> <td> 1.70 </td> <td> - </td></tr><tr> <td> 조합Ⅱ </td> <td> 1.25 </td> <td> - </td> <td> 1.00 </td></tr><tr> <td> 조합Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td></tr><tr> <td> 조합Ⅳ </td> <td> 1.35 </td> <td> - </td> <td> - </td></tr></tbody></table>
+<table><caption>표 4.5-6 하중조합 및 하중계수(<code>\alpha</code>)</caption><tbody><tr> <td> 하중조합 </td> <td> 고정하중(<code>\alpha_D</code>) </td> <td> 활하중(<code>\alpha_L</code>) </td> <td> 지진하중(<code>\alpha_E</code>) </td></tr><tr> <td> 조합Ⅰ </td> <td> 1.25 </td> <td> 1.70 </td> <td> - </td></tr><tr> <td> 조합Ⅱ </td> <td> 1.25 </td> <td> - </td> <td> 1.00 </td></tr><tr> <td> 조합Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td></tr><tr> <td> 조합Ⅳ </td> <td> 1.35 </td> <td> - </td> <td> - </td></tr></tbody></table>
 
 (2) 조합Ⅰ은 파형강판 구조물설계 시 일반 하중조합 조건이며, 조합Ⅱ는 지진하중 고려 시 적용한다. 조합Ⅲ은 파형강판 구조물의 시공성 검토 시 적용하며, 조합Ⅳ는 고정하중만 작용하는 경우 적용한다.
 
@@ -5080,9 +5080,9 @@ $$
 
 <img src="../../assets/3fa6f5e2dd9970ef8f7eb41918bd27335524e4ad7befaa6854dedbf49d2b519e.gif" alt="KCSC image"> : 지진하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/7aab129b6bdd134d949605b52b7ebfd50cdbc4d6af202c05aa42320fcc475cb1.gif" alt="KCSC image"> : 고정하중 하중계수
+$`\alpha_D`$ : 고정하중 하중계수
 
-<img src="../../assets/fef0db718e2d2667cbb5d4a4a084d57b1119f0f2ef2892ceb635ab6d217390da.gif" alt="KCSC image"> : 활하중 하중계수
+$`\alpha_L`$ : 활하중 하중계수
 
 <img src="../../assets/6b277b2b5f7756d9546c204625ec15cf7b95073865d3334d5a1b9c86a66d7bb3.gif" alt="KCSC image"> : 지진하중 하중계수
 
@@ -5096,7 +5096,7 @@ $$
 
 여기서, <img src="../../assets/d6177315a6f2c6f75d098cbdad8cbf86249eb41a651ca7700747e30aa50cbe27.gif" alt="KCSC image"> : 뒤채움 흙과 구조물의 상대 축강성 매개변수 <img src="../../assets/5c90d89438122e7b7bc4ff5ab8119a3177d3237ed580de722ff7e7c3f5dc7570.gif" alt="KCSC image">
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> : 뒤채움 흙의 할선탄성계수 (MPa)
+$`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
 <img src="../../assets/e4e56148ffd1800b832181955878a0b89e3983454b69989a15bacd0d749c1790.gif" alt="KCSC image"> : 구조물 단면의 정점부에서 스프링라인까지 연직거리의 2배 (m)
 
@@ -5230,7 +5230,7 @@ $$
 
 측면 및 하부 강판에서는 <img src="../../assets/38e2997fbe8682f218c23d24a05dd170c20b794d2d1eff34e3b418a9c9328b84.gif" alt="KCSC image">
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> : 측면 및 하부 강판 뒤채움 흙의 할선탄성계수 (MPa)
+$`E_s`$ : 측면 및 하부 강판 뒤채움 흙의 할선탄성계수 (MPa)
 
 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 파형강판 지중구조물 상부 또는 측면 곡률반경 (mm)
 
@@ -5304,7 +5304,7 @@ $$
 
 <img src="../../assets/54f6fd327650e7f8b1ddc54cfbb4e0ae449810e0953e5f9ccf4e74473c98cd6d.gif" alt="KCSC image"> : 구조물과 흙의 휨강성비 <img src="../../assets/0a6ef396fa8e182d245ee4044e892c94dea7568df4042a5d038360e887436cec.gif" alt="KCSC image">
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> : 뒤채움 흙의 할선탄성계수 (MPa)
+$`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 파형강판의 탄성계수 (MPa)
 
@@ -5334,7 +5334,7 @@ $$
 
 <img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 파형강판의 소성단면계수 (mm3/mm)
 
-<table><caption>표 4.5-7 등가선하중 산정을 위한 <img src="../../assets/633e96339ee1325577d7712e1ebd6023dee7bd2e0005353aa976b1cdfb7ef331.gif" alt="KCSC image">값</caption><tbody><tr> <td rowspan="2"> 토피고 (m) </td> <td colspan="3"> <img src="../../assets/a5a29fca3b49c59f4ed9cd75bf06ef2f2bce3d10f32b8011683a73e487dc52c5.gif" alt="KCSC image"> (m) </td></tr><tr> <td> 차축 당 2륜 </td> <td> 차축 당 4륜 </td> <td> 차축 당 8륜 </td></tr><tr> <td> 0.3 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 2.6 </td></tr><tr> <td> 0.6 </td> <td> 1.6 </td> <td> 2.0 </td> <td> 2.8 </td></tr><tr> <td> 0.9 </td> <td> 2.1 </td> <td> 2.7 </td> <td> 3.2 </td></tr><tr> <td> 1.5 </td> <td> 3.7 </td> <td> 3.8 </td> <td> 4.1 </td></tr><tr> <td> 2.1 </td> <td> 4.4 </td> <td> 4.4 </td> <td> 4.5 </td></tr><tr> <td> 3.0 </td> <td> 4.9 </td> <td> 4.9 </td> <td> 4.9 </td></tr><tr> <td> 4.6 </td> <td> 6.7 </td> <td> 6.7 </td> <td> 6.7 </td></tr><tr> <td> 6.1 </td> <td> 8.5 </td> <td> 8.5 </td> <td> 8.5 </td></tr><tr> <td> 9.1 </td> <td> 12.2 </td> <td> 12.2 </td> <td> 12.2 </td></tr></tbody></table>
+<table><caption>표 4.5-7 등가선하중 산정을 위한 <code>k_L</code>값</caption><tbody><tr> <td rowspan="2"> 토피고 (m) </td> <td colspan="3"> <code>k_R</code> (m) </td></tr><tr> <td> 차축 당 2륜 </td> <td> 차축 당 4륜 </td> <td> 차축 당 8륜 </td></tr><tr> <td> 0.3 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 2.6 </td></tr><tr> <td> 0.6 </td> <td> 1.6 </td> <td> 2.0 </td> <td> 2.8 </td></tr><tr> <td> 0.9 </td> <td> 2.1 </td> <td> 2.7 </td> <td> 3.2 </td></tr><tr> <td> 1.5 </td> <td> 3.7 </td> <td> 3.8 </td> <td> 4.1 </td></tr><tr> <td> 2.1 </td> <td> 4.4 </td> <td> 4.4 </td> <td> 4.5 </td></tr><tr> <td> 3.0 </td> <td> 4.9 </td> <td> 4.9 </td> <td> 4.9 </td></tr><tr> <td> 4.6 </td> <td> 6.7 </td> <td> 6.7 </td> <td> 6.7 </td></tr><tr> <td> 6.1 </td> <td> 8.5 </td> <td> 8.5 </td> <td> 8.5 </td></tr><tr> <td> 9.1 </td> <td> 12.2 </td> <td> 12.2 </td> <td> 12.2 </td></tr></tbody></table>
 
 ###### 4.5.4.2.5.3 완공 후 검토
 
@@ -5398,7 +5398,7 @@ $$
 
 여기서, <img src="../../assets/82b79badd1e1a14be8a8446989d063a9a4a666eaa1cf866768fd15308ee91866.gif" alt="KCSC image"> : 설계압축력 (kN/m)
 
-<img src="../../assets/f487a4694d5bc4f2e72c1ce4ed39f166e6a11cd185a1d5b9211419566ee3e1e2.gif" alt="KCSC image"> : 이음부 저항계수
+$`\phi_f`$ : 이음부 저항계수
 
 <img src="../../assets/5565b36b5e23ce03e9cc613ada908922ef8280596e130e6e9d34b4666a3c870e.gif" alt="KCSC image"> : 이음부 공칭강도 (kN/m)
 
@@ -5408,7 +5408,7 @@ $$
 
 (1) 구조적 뒤채움 범위는 연직방향으로 최소토피고까지이고, 횡방향으로 표 4.5-8에 따른다.
 
-<table><caption>표 4.5-8 횡방향 구조적 뒤채움 범위</caption><tbody><tr> <td colspan="2"> 뒤채움 조건 </td> <td> 구조물 스프링라인 외측으로 최소 횡방향거리 </td></tr><tr> <td rowspan="2"> 절토조건 </td> <td> 원지반이 구조적 뒤채움 보다 양호한 절토조건 </td> <td> 2.0 m 와 <img src="../../assets/6447371a109ff45788bfaf71e5cd5b09d1b59dcf527576feb4d339378d36f9d8.gif" alt="KCSC image"> 중 작은 값 </td></tr><tr> <td> 원지반이 구조적 뒤채움 보다취약한 절토조건 </td> <td> 5.0 m 와 <img src="../../assets/6447371a109ff45788bfaf71e5cd5b09d1b59dcf527576feb4d339378d36f9d8.gif" alt="KCSC image"> 중 작은 값, 그러나 구조물 높이와 <img src="../../assets/a3e7a2f3987258600e6f3e55b71563c2a11e50b138f652127a3e6953582eef99.gif" alt="KCSC image"> 중  작은 값 보다는 큰 값 </td></tr><tr> <td colspan="2"> 성토조건 </td> <td> 5.0 m 와 <img src="../../assets/6447371a109ff45788bfaf71e5cd5b09d1b59dcf527576feb4d339378d36f9d8.gif" alt="KCSC image"> 중 작은 값, 그러나 구조물 높이와 <img src="../../assets/a3e7a2f3987258600e6f3e55b71563c2a11e50b138f652127a3e6953582eef99.gif" alt="KCSC image"> 중  작은 값 보다는 큰 값 </td></tr></tbody></table>
+<table><caption>표 4.5-8 횡방향 구조적 뒤채움 범위</caption><tbody><tr> <td colspan="2"> 뒤채움 조건 </td> <td> 구조물 스프링라인 외측으로 최소 횡방향거리 </td></tr><tr> <td rowspan="2"> 절토조건 </td> <td> 원지반이 구조적 뒤채움 보다 양호한 절토조건 </td> <td> 2.0 m 와 <code>D_n/2</code> 중 작은 값 </td></tr><tr> <td> 원지반이 구조적 뒤채움 보다취약한 절토조건 </td> <td> 5.0 m 와 <code>D_n/2</code> 중 작은 값, 그러나 구조물 높이와 <code>D_v/2</code> 중  작은 값 보다는 큰 값 </td></tr><tr> <td colspan="2"> 성토조건 </td> <td> 5.0 m 와 <code>D_n/2</code> 중 작은 값, 그러나 구조물 높이와 <code>D_v/2</code> 중  작은 값 보다는 큰 값 </td></tr></tbody></table>
 
 ##### 4.5.4.3 박스형 파형강판 구조물
 
@@ -5454,9 +5454,9 @@ $$
 
 <img src="../../assets/61be49ed2cb91ad7b585f99bb13d9ba0edc88cb175b5fc59a1d0d553c885190e.gif" alt="KCSC image"> : 지진하중에 의한 어깨부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
-<img src="../../assets/7aab129b6bdd134d949605b52b7ebfd50cdbc4d6af202c05aa42320fcc475cb1.gif" alt="KCSC image"> : 고정하중 하중계수
+$`\alpha_D`$ : 고정하중 하중계수
 
-<img src="../../assets/fef0db718e2d2667cbb5d4a4a084d57b1119f0f2ef2892ceb635ab6d217390da.gif" alt="KCSC image">  : 활하중 하중계수
+$`\alpha_L`$  : 활하중 하중계수
 
 <img src="../../assets/6b277b2b5f7756d9546c204625ec15cf7b95073865d3334d5a1b9c86a66d7bb3.gif" alt="KCSC image">  : 지진하중 하중계수
 
@@ -5488,7 +5488,7 @@ $`k_2`$ : 고정하중 시공단계별 지간에 따른 계수 (<img src="../../
 
 <img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : 토피고(m)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 파형강판의 골 깊이(mm)
+$`d`$ : 파형강판의 골 깊이(mm)
 
 ###### 4.5.4.3.3.2 활하중에 의한 휨모멘트
 
@@ -5970,11 +5970,11 @@ $$
 
 <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">계산식에서 $`d`$는 요소단면력과 소성중립축 간의 거리이다. 요소단면력은 (a)플랜지와 콘크리트 바닥판의 중심점, (b)웨브의 중앙점, (c)철근의 중심에 작용한다. 모든 요소단면력, 치수 및 거리는 양의 값을 취해야 한다. 소성중립축의 위치와 소성모멘트는 표 B.1-1 및 표 B.1-2에 주어진 순서에 따라 검토해야 한다.
 
-<table><caption>표 B.1-1 정모멘트단면에 대한 <img src="../../assets/3dc73fc84b19401be45733ae7df25def01a89005a17c32c4a0cc9dbe7a8794e5.gif" alt="KCSC image">와 <img src="../../assets/4912d4d3038c2822f659ae5e97b743d242a03e35514679e80a6d74f8a0a1030f.gif" alt="KCSC image"></caption><tbody><tr> <td> 경우 </td> <td> 소성중립축 </td> <td> 조건 </td> <td> <img src="../../assets/503f20e88e5d50563aad6827ae60cc276806cf36e2a54d71e7711d68ca239431.gif" alt="KCSC image">와 <img src="../../assets/c94832b3cbe156f2afa717905c8955f035eadf64b7e85ddffb81a69b7f03948c.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅰ </td> <td> 웨브 </td> <td> <img src="../../assets/fbb6445b7ebf25d639f236d26ba84e3db2426ba998cbc86d8a61eecad038476d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e63054daae64a19f6d184adbe184c2da7d72b17705cf4bebf2a336ade5c185b0.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅱ </td> <td> 상부플랜지 </td> <td> <img src="../../assets/66bd5e2790baad6c95d3d3276ca5b9551a8f5ec4eb224819594143d08db45199.gif" alt="KCSC image"> </td> <td> <img src="../../assets/91a7eb75d1d33fc8b2948874a77af315e4427f3beaf6da4e991e9f537fa60724.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅲ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/6eab96fe64f7efbdbf7b6451e068fd9fe393ded8c5e02285d51002e243e88a65.gif" alt="KCSC image"> </td> <td> <img src="../../assets/aaf7134d9997aea0b57fd732dff27f6d6fb71b6ac8c4c3ebdf7303084646bd78.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅳ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/4d6c1f85ceeb4579a3a9b7e00a81cfd04b30de75a7dd802ac7aaf8fa591c1b6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/64564c71fd2deca552d27a9eaa555819a3f74937d5a5b102b4db7d146499e5b8.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅴ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 위, <img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/cb58df8fbb4a3479a317a6743fbf4705377342c28e38a8243e862930fecbb968.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e9a34bd2c9383c1fb6d492bb044eb118f65525100157516a5f410c805f00aeb6.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅵ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/cc3b7ffd7b89a17f231e5d1c0f66a66ae10d9707ba1b2d714d1601bf74b3552b.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f2e33c38390951c45b7ce4261e8dcd324cf88654a763f9b75951cc0e0295a494.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅶ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 윗부분) </td> <td> <img src="../../assets/5753cdd17311dfe2f41d629800f95cdb98246b15038dd961f9b959624c6ebad9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8afb0215afb264dfb292ce6a4cb9500577bcc44bd4ff75945439e015938a4d81.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 B.1-1 정모멘트단면에 대한 <code>\overline{Y}</code>와 <code>M_p</code></caption><tbody><tr> <td> 경우 </td> <td> 소성중립축 </td> <td> 조건 </td> <td> <code>\overline{Y'}</code>와 <img src="../../assets/c94832b3cbe156f2afa717905c8955f035eadf64b7e85ddffb81a69b7f03948c.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅰ </td> <td> 웨브 </td> <td> <img src="../../assets/fbb6445b7ebf25d639f236d26ba84e3db2426ba998cbc86d8a61eecad038476d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e63054daae64a19f6d184adbe184c2da7d72b17705cf4bebf2a336ade5c185b0.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅱ </td> <td> 상부플랜지 </td> <td> <img src="../../assets/66bd5e2790baad6c95d3d3276ca5b9551a8f5ec4eb224819594143d08db45199.gif" alt="KCSC image"> </td> <td> <img src="../../assets/91a7eb75d1d33fc8b2948874a77af315e4427f3beaf6da4e991e9f537fa60724.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅲ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/6eab96fe64f7efbdbf7b6451e068fd9fe393ded8c5e02285d51002e243e88a65.gif" alt="KCSC image"> </td> <td> <img src="../../assets/aaf7134d9997aea0b57fd732dff27f6d6fb71b6ac8c4c3ebdf7303084646bd78.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅳ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/4d6c1f85ceeb4579a3a9b7e00a81cfd04b30de75a7dd802ac7aaf8fa591c1b6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/64564c71fd2deca552d27a9eaa555819a3f74937d5a5b102b4db7d146499e5b8.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅴ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 위, <img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/cb58df8fbb4a3479a317a6743fbf4705377342c28e38a8243e862930fecbb968.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e9a34bd2c9383c1fb6d492bb044eb118f65525100157516a5f410c805f00aeb6.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅵ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/cc3b7ffd7b89a17f231e5d1c0f66a66ae10d9707ba1b2d714d1601bf74b3552b.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f2e33c38390951c45b7ce4261e8dcd324cf88654a763f9b75951cc0e0295a494.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅶ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 윗부분) </td> <td> <img src="../../assets/5753cdd17311dfe2f41d629800f95cdb98246b15038dd961f9b959624c6ebad9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8afb0215afb264dfb292ce6a4cb9500577bcc44bd4ff75945439e015938a4d81.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 <img src="../../assets/6360c528a396f81818c7951c87012a6dd882740857866d976be2d503e696a446.gif" alt="KCSC image">
 
-<table><caption>표 B.1-2 부모멘트 단면에 대한 <img src="../../assets/6a29018753aec724a98d4110e413a5882af0d5f71da1cd7a8745cedfb54c1d30.gif" alt="KCSC image">와 <img src="../../assets/4912d4d3038c2822f659ae5e97b743d242a03e35514679e80a6d74f8a0a1030f.gif" alt="KCSC image"></caption><tbody><tr> <td> 경우 </td> <td> 소성중립축 </td> <td> 조건 </td> <td> <img src="../../assets/6a29018753aec724a98d4110e413a5882af0d5f71da1cd7a8745cedfb54c1d30.gif" alt="KCSC image">와 <img src="../../assets/4912d4d3038c2822f659ae5e97b743d242a03e35514679e80a6d74f8a0a1030f.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅰ </td> <td> 웨브 </td> <td> <img src="../../assets/c98c8659d470ad5b73c6f065e8cb3f538dfda6b4da7d0e1ad65d5f049877afa1.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ae254c12ef9676a09e118df241122d7a5f806b2a927d441c79fb4713a0b32187.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅱ </td> <td> 상부플랜지 </td> <td> <img src="../../assets/a9ad8049a301d0df9dc77d5247c9097ad53c9e62be2ac1f8cd18b09acf102c27.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cf8136b4a891dd05059c784972ef9fdf2a40ae1b606bdbbdc262e5c00d13b457.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 B.1-2 부모멘트 단면에 대한 <img src="../../assets/6a29018753aec724a98d4110e413a5882af0d5f71da1cd7a8745cedfb54c1d30.gif" alt="KCSC image">와 <code>M_p</code></caption><tbody><tr> <td> 경우 </td> <td> 소성중립축 </td> <td> 조건 </td> <td> <img src="../../assets/6a29018753aec724a98d4110e413a5882af0d5f71da1cd7a8745cedfb54c1d30.gif" alt="KCSC image">와 <code>M_p</code> </td></tr><tr> <td> Ⅰ </td> <td> 웨브 </td> <td> <img src="../../assets/c98c8659d470ad5b73c6f065e8cb3f538dfda6b4da7d0e1ad65d5f049877afa1.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ae254c12ef9676a09e118df241122d7a5f806b2a927d441c79fb4713a0b32187.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅱ </td> <td> 상부플랜지 </td> <td> <img src="../../assets/a9ad8049a301d0df9dc77d5247c9097ad53c9e62be2ac1f8cd18b09acf102c27.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cf8136b4a891dd05059c784972ef9fdf2a40ae1b606bdbbdc262e5c00d13b457.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 <img src="../../assets/d2f2a41c2b6e9310eb0a2a1e940bb8622c297c8c26650f575418269166cd7ed7.gif" alt="KCSC image">
 
@@ -6232,7 +6232,7 @@ $$
 
 여기서,  <img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"> : 지압에 대한 강도저항계수
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 강재 단면의 높이 (mm)
+$`d`$ : 강재 단면의 높이 (mm)
 
 $`k`$ : 집중하중 또는 지압 반력에 저항하는 플랜지의 외측 면으로부터 웨브의 필릿용접 끝단까지의 거리 (mm)
 

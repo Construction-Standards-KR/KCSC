@@ -1063,7 +1063,7 @@ $$
 
 <img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> = 기초면적(mm2)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> = 실내시험결과 대신 표 3.2-1에 제시된 탄성계수(MPa)
+$`E_s`$ = 실내시험결과 대신 표 3.2-1에 제시된 탄성계수(MPa)
 
 <img src="../../assets/c693a6036b69467bbf8840dee52e0818e5ddff4d51977a194545769de6709fd9.gif" alt="KCSC image"> = 표 3.2.2에 제시된 형상계수
 
@@ -1093,15 +1093,15 @@ $`q_c`$ = 콘 관입저항력(MPa)
 포아송 비
 <img src="../../assets/1eeb3464b5aef2b74a954b3692ccd5721bb9b4af33e3f41a4a62dd7b58d3808a.gif" alt="KCSC image"></td>
 <td colspan="2">
-N값을 이용한 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image">의 산정</td>
+N값을 이용한 <code>E_s</code>의 산정</td>
 </tr>
 <tr>
 <td>
-탄성계수, <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image">(MPa)</td>
+탄성계수, <code>E_s</code>(MPa)</td>
 <td>
 흙의 종류</td>
 <td>
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image">(MPa)</td>
+<code>E_s</code>(MPa)</td>
 </tr>
 <tr>
 <td>
@@ -1177,7 +1177,7 @@ N값을 이용한 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110
 
 0.25</td>
 <td colspan="2">
-<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image">을 이용한 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image">의 산정</td>
+<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image">을 이용한 <code>E_s</code>의 산정</td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -1224,7 +1224,7 @@ N값을 이용한 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110
 
 0.3~0.4</td>
 <td colspan="2">
-<img src="../../assets/101b54ed14cc76051a3131044a78ede58c25bce04bddcb01ae96f6cb324cd410.gif" alt="KCSC image">을 이용한 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image">의 산정</td>
+<img src="../../assets/101b54ed14cc76051a3131044a78ede58c25bce04bddcb01ae96f6cb324cd410.gif" alt="KCSC image">을 이용한 <code>E_s</code>의 산정</td>
 </tr>
 <tr>
 <td>
@@ -4868,7 +4868,7 @@ $$
 
 <img src="../../assets/749f110ba215c15634831f8e04203ac70aaf00e7b1e7d68e69166cd15a336775.gif" alt="KCSC image"> = 말뚝의 관성모멘트(mm4)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> = 점성토의 탄성계수 = 67<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image">(MPa)
+$`E_s`$ = 점성토의 탄성계수 = 67<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image">(MPa)
 
 <img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> = 점성토의 비배수 전단강도(MPa)
 
@@ -4876,7 +4876,7 @@ $$
 
 <table>
 <caption>
-표 3.3-1 사질토의 깊이에 따른 탄성계수의 증가 비 <img src="../../assets/f2f8e8ca0838ee3eb660bb59da37644496a3bfb4da706900608a437f48746a5d.gif" alt="KCSC image">(MPa/mm)
+표 3.3-1 사질토의 깊이에 따른 탄성계수의 증가 비 <code>n_k</code>(MPa/mm)
 </caption>
 <tbody>
 <tr>
@@ -5788,7 +5788,7 @@ $$
 
 <img src="../../assets/f9ecea7c2b6e59c04142758715c3d954c815a1a1ba8e35e8c4987e359307bb74.gif" alt="KCSC image"> = 앵커의 공칭인발저항력($`N`$)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> = 앵커 천공의 직경(mm)
+$`d`$ = 앵커 천공의 직경(mm)
 
 <img src="../../assets/97823ba879b780fa49a544750e2ee18979ec1e8efda12df0d3e37d726176d238.gif" alt="KCSC image"> = 앵커의 공칭 부착응력(MPa)
 
@@ -6172,7 +6172,7 @@ $$
 
 <img src="../../assets/8daa3f75d1ec904477bb895cdd30c5686e21f8b944aa9aac589e77fcb23d06f4.gif" alt="KCSC image"> = 시공 시 강재 보강재의 공칭 두께(mm)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> = 구조물의 사용수명 동안 부식에 의해 손실될 것으로 예상되는 금속의 손실 두께(mm)
+$`E_s`$ = 구조물의 사용수명 동안 부식에 의해 손실될 것으로 예상되는 금속의 손실 두께(mm)
 
 나. 구조물 설계에서 손실 두께는 사용되는 뒤채움 흙이 비활성이라는 가정 하에 다음의 규정을 따라서 각각의 노출표면에 대해 계산한다.
 

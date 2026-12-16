@@ -186,7 +186,7 @@ $$
 
 <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image"> : 콘크리트의 탄성계수(MPa)
 
-<img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> : 강재의 탄성계수(MPa)
+$`E_s`$ : 강재의 탄성계수(MPa)
 
 <img src="../../assets/216801a36e7cf24c5ca1be1d7912c677f386bd62ca0b8c804ae406753b7234b3.gif" alt="KCSC image"> : 철근의 탄성계수(MPa)
 

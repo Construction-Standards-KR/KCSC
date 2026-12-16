@@ -1548,7 +1548,7 @@ $`\hat{\phi}`$：4.1, 4.9, 4.11에서 규정한 강도저항계수
 
 (1) 유효폭법 또는 직접강도법에 따라 설계되고, 4.3 ~ 4.6의 강도저항계수(<img src="../../assets/85af723c8379565b5ba8554b0a7daddc038fb5322c63123cd36660b6defac5dc.gif" alt="KCSC image">)를 적용하는 부재는 표 1.6-1의 치수제한 조건을 만족해야 한다.
 
-<table><caption>표 1.6-1 유효폭법 또는 직접강도법에 의할 경우 4.3 ~ 4.6의 부재설계에 대한 적용 한계</caption><tbody><tr> <td> 조건 </td> <td> 제한 변수1) </td> <td> 유효폭법 </td> <td> 직접강도법 </td></tr><tr> <td> 압축을 받는 구속판요소 </td> <td> <img src="../../assets/55085ec892f88cc47751e36cf8a0821ddaed67d8e831c70873950f610e3b1565.gif" alt="KCSC image">2) </td> <td> ≤ 500 </td> <td> ≤ 500 </td></tr><tr> <td> 압축을 받는 단부 구속판 요소 </td> <td> <code>b/t</code> </td> <td>  <img src="../../assets/b379d38bbda311d922ddbac0eed516e7883a0e1568f3c4aea40de854d37e560a.gif" alt="KCSC image"> ≥ <img src="../../assets/a87832336fd2a4e5dba4c07894665834fc391d0e8bf3defad18d9dcf84daafb4.gif" alt="KCSC image">인 경우, ≤ 90  <img src="../../assets/b379d38bbda311d922ddbac0eed516e7883a0e1568f3c4aea40de854d37e560a.gif" alt="KCSC image"> &lt; <img src="../../assets/a87832336fd2a4e5dba4c07894665834fc391d0e8bf3defad18d9dcf84daafb4.gif" alt="KCSC image">인 경우, ≤ 60  </td> <td> ≤ 160 </td></tr><tr> <td> 압축을 받는 비구속판 요소 </td> <td> <code>d/t</code>2) </td> <td> ≤ 60 </td> <td> ≤ 60 </td></tr><tr> <td> 휨을 받는 구속판요소 (웨브 등) </td> <td>   <img src="../../assets/b3b30cf9f6ebf716a91509a99aef26a98aec6d41931a07e80aa9e53745b63791.gif" alt="KCSC image"> </td> <td> 비보강 웨브  &lt; 200 지압스티프너3)  ≤ 260 지압 및 중간 스티프너3) ≤ 300 </td> <td>   ≤ 300 </td></tr><tr> <td> 안쪽 구부림 반지름 </td> <td> <img src="../../assets/5e09d1091524c033c052cd8268a74d473fa6706ec70c36b07d14212ef6f5cb73.gif" alt="KCSC image"> </td> <td> ≤ 104)  </td> <td> ≤ 20 </td></tr><tr> <td> 단순 끝단스티프너 길이/폭 비 </td> <td> <img src="../../assets/425635ddc6dfadedb7826eebfb292dfe306a85f0f91a363fe41ec50096a4b6db.gif" alt="KCSC image"> </td> <td> ≤ 0.7 </td> <td> ≤ 0.7 </td></tr><tr> <td> 끝단스티프너 유형 </td> <td>   </td> <td> 단순 </td> <td> 단순 및 복합 </td></tr><tr> <td> <code>u</code>에서 중간스티프너의 최대 개수 </td> <td> <img src="../../assets/a2ecea1da4e45262fe3dda3a4ce78e59db70a47a38a6cfac2315bb55a541a453.gif" alt="KCSC image"> </td> <td> 4 </td> <td> 4 </td></tr><tr> <td> <img src="../../assets/5f3c5b39fca207fe6055b2233a346c6a6d168f8b49dbf2de9e55834eea6522c7.gif" alt="KCSC image">에서 중간스티프너의 최대 개수 </td> <td> <img src="../../assets/ffa643c7e28f832d3d221113a1503c18277a41ab70594ea4c2685250a61c5aa5.gif" alt="KCSC image"> </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> <img src="../../assets/4e6f85d6133f62c67ce1e917df38e8e96738156cfa7ede4fc7b9242609b6eec9.gif" alt="KCSC image">에서 중간스티프너의 개수 </td> <td> <img src="../../assets/e2806c9e67c97974bd2e32f83e4d04f9357de0b29fda848c628f6faebba3d577.gif" alt="KCSC image"> </td> <td> 0 </td> <td> 4 </td></tr><tr> <td> 공칭항복강도 </td> <td> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> &lt; 552 MPa5)  </td> <td> &lt; 655 MPa5)  </td></tr></tbody></table>
+<table><caption>표 1.6-1 유효폭법 또는 직접강도법에 의할 경우 4.3 ~ 4.6의 부재설계에 대한 적용 한계</caption><tbody><tr> <td> 조건 </td> <td> 제한 변수1) </td> <td> 유효폭법 </td> <td> 직접강도법 </td></tr><tr> <td> 압축을 받는 구속판요소 </td> <td> <img src="../../assets/55085ec892f88cc47751e36cf8a0821ddaed67d8e831c70873950f610e3b1565.gif" alt="KCSC image">2) </td> <td> ≤ 500 </td> <td> ≤ 500 </td></tr><tr> <td> 압축을 받는 단부 구속판 요소 </td> <td> <code>b/t</code> </td> <td>  <img src="../../assets/b379d38bbda311d922ddbac0eed516e7883a0e1568f3c4aea40de854d37e560a.gif" alt="KCSC image"> ≥ <img src="../../assets/a87832336fd2a4e5dba4c07894665834fc391d0e8bf3defad18d9dcf84daafb4.gif" alt="KCSC image">인 경우, ≤ 90  <img src="../../assets/b379d38bbda311d922ddbac0eed516e7883a0e1568f3c4aea40de854d37e560a.gif" alt="KCSC image"> &lt; <img src="../../assets/a87832336fd2a4e5dba4c07894665834fc391d0e8bf3defad18d9dcf84daafb4.gif" alt="KCSC image">인 경우, ≤ 60  </td> <td> ≤ 160 </td></tr><tr> <td> 압축을 받는 비구속판 요소 </td> <td> <code>d/t</code>2) </td> <td> ≤ 60 </td> <td> ≤ 60 </td></tr><tr> <td> 휨을 받는 구속판요소 (웨브 등) </td> <td>   <code>h/t</code> </td> <td> 비보강 웨브  &lt; 200 지압스티프너3)  ≤ 260 지압 및 중간 스티프너3) ≤ 300 </td> <td>   ≤ 300 </td></tr><tr> <td> 안쪽 구부림 반지름 </td> <td> <img src="../../assets/5e09d1091524c033c052cd8268a74d473fa6706ec70c36b07d14212ef6f5cb73.gif" alt="KCSC image"> </td> <td> ≤ 104)  </td> <td> ≤ 20 </td></tr><tr> <td> 단순 끝단스티프너 길이/폭 비 </td> <td> <img src="../../assets/425635ddc6dfadedb7826eebfb292dfe306a85f0f91a363fe41ec50096a4b6db.gif" alt="KCSC image"> </td> <td> ≤ 0.7 </td> <td> ≤ 0.7 </td></tr><tr> <td> 끝단스티프너 유형 </td> <td>   </td> <td> 단순 </td> <td> 단순 및 복합 </td></tr><tr> <td> <code>u</code>에서 중간스티프너의 최대 개수 </td> <td> <img src="../../assets/a2ecea1da4e45262fe3dda3a4ce78e59db70a47a38a6cfac2315bb55a541a453.gif" alt="KCSC image"> </td> <td> 4 </td> <td> 4 </td></tr><tr> <td> <img src="../../assets/5f3c5b39fca207fe6055b2233a346c6a6d168f8b49dbf2de9e55834eea6522c7.gif" alt="KCSC image">에서 중간스티프너의 최대 개수 </td> <td> <img src="../../assets/ffa643c7e28f832d3d221113a1503c18277a41ab70594ea4c2685250a61c5aa5.gif" alt="KCSC image"> </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> <img src="../../assets/4e6f85d6133f62c67ce1e917df38e8e96738156cfa7ede4fc7b9242609b6eec9.gif" alt="KCSC image">에서 중간스티프너의 개수 </td> <td> <img src="../../assets/e2806c9e67c97974bd2e32f83e4d04f9357de0b29fda848c628f6faebba3d577.gif" alt="KCSC image"> </td> <td> 0 </td> <td> 4 </td></tr><tr> <td> 공칭항복강도 </td> <td> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> &lt; 552 MPa5)  </td> <td> &lt; 655 MPa5)  </td></tr></tbody></table>
 
 주 1) 변수 정의
 
@@ -1560,7 +1560,7 @@ $`b`$ : 끝단스티프너 요소의 평판 폭 (중간스티프너 무시)
 
 <img src="../../assets/0cc2cc41d21e4f32557aa5b94a760b7ac1d8f62fdf45f75c48bf32d693093b9b.gif" alt="KCSC image"> : 끝단스티프너 요소의 외측기준 폭 (중간스티프너 무시)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 비구속판 요소의 평판 폭 (중간스티프너 무시)
+$`d`$ : 비구속판 요소의 평판 폭 (중간스티프너 무시)
 
 <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 비구속판 요소의 외측기준 폭 (중간스티프너 무시)
 
@@ -2106,7 +2106,7 @@ $$
 
 여기서, <img src="../../assets/d03e52201a8081487d96a10799a3e4292f013a3f04fb94e52cada3197a19cf9e.gif" alt="KCSC image"> :  x방향 및 y방향 하중성분의 전단중심에 대한 편심거리
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">  : 단면의 춤
+$`d`$  : 단면의 춤
 
 등분포하중 $`W`$가 웨브 평면을 통해 작용하는 경우(즉 <img src="../../assets/e2d855597e50ed2e5c874fc89cb52663d091a635cc9dfba4cc12bf70125bf20d.gif" alt="KCSC image">, <img src="../../assets/df5678c7379d5582f62bb13f3a4da837f8c92b701618ab4e478a921ec8fe6f9c.gif" alt="KCSC image">인 경우) :
 
@@ -2138,7 +2138,7 @@ $$
 
 여기서,  <img src="../../assets/2e12320c488e28f5ddff57a5b28de6b66b362d3744a62a9bc2b7d083eeaa8e53.gif" alt="KCSC image">, 웨브의 내부면으로부터 플랜지의 돌출길이
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">  : 단면의 춤
+$`d`$  : 단면의 춤
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 웨브의 두께
 
@@ -3234,7 +3234,7 @@ $$
 
 ③ 스티프너는 3개 이상의 고정 장치(나사 또는 볼트)로 휨부재 웨브에 부착한다.
 
-④ 휨부재의 플랜지에서 첫 번째 파스너까지의 거리는 <img src="../../assets/b8a359cc6fd18b49647c41d4daa56d6f58e77e0ebec78e040f91a19df5d40a98.gif" alt="KCSC image"> 이상 확보한다. 여기서 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">는 힘 부재의 전체 춤이다.
+④ 휨부재의 플랜지에서 첫 번째 파스너까지의 거리는 <img src="../../assets/b8a359cc6fd18b49647c41d4daa56d6f58e77e0ebec78e040f91a19df5d40a98.gif" alt="KCSC image"> 이상 확보한다. 여기서 $`d`$는 힘 부재의 전체 춤이다.
 
 ⑤ 스티프너의 길이는 휨 부재의 춤에서 10 mm를 뺀 값 이상이어야 한다.
 
@@ -3996,7 +3996,7 @@ $$
 
 ⑥ 16 ≤ 플랜지의 평판 폭/두께 ≤ 43
 
-⑦ 연속경간 시스템의 경우, 각 내부 지점에서 각 방향의 겹침 길이(지점 중심에서 겹칩부  끝까지의 거리)가 1.5<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> 이상인 경우
+⑦ 연속경간 시스템의 경우, 각 내부 지점에서 각 방향의 겹침 길이(지점 중심에서 겹칩부  끝까지의 거리)가 1.5$`d`$ 이상인 경우
 
 ⑧ 부재 경간 길이가 10 m보다 크지 않은 경우
 
@@ -4066,7 +4066,7 @@ $$
 
 $`b`$ : C형 또는 Z형 단면 플랜지 폭
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : C형 또는 Z형 단면 깊이
+$`d`$ : C형 또는 Z형 단면 깊이
 
 <img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : C형 또는 Z형 단면의 감소하지 않은 원단면적
 
@@ -4210,7 +4210,7 @@ $`b`$ : 중도리의 상부 플랜지 폭
 
 <img src="../../assets/591865d7b1d61e4c567e502a7535c2c92f5caa03ad31e3e42d83fc671f3fa1e3.gif" alt="KCSC image"> : 중도리 웨브에 수직인 도심축에 대한 감소하지 않은 원단면의 단면2차모멘트
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 중도리의 춤
+$`d`$ : 중도리의 춤
 
 <img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> = +1, 상부 플랜지가 지붕 경사 상부로 향한 경우
 
@@ -4908,7 +4908,7 @@ t : 가장 얇은 외측 박판의 두께(mm)
 
 (5) 볼트 구멍의 크기는 표 4.8-3에서 규정된 크기를 초과해서는 안 된다. 단, 볼트가 콘크리트 벽체에 접합된 구조 시스템 또는 주각부 상세에 사용된 경우에는 예외로 한다.
 
-<table><caption>표 4.8-3 최대 볼트구멍 크기 (mm)</caption><tbody><tr> <td> 공칭 볼트 지름, <code>d</code> </td> <td> 표준 구멍 지름, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> </td> <td> 대형 구멍 지름, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> </td> <td> 단슬롯구멍 크기 </td> <td> 장슬롯구멍 크기 </td> <td> 대안 단슬롯 구멍1 크기 </td></tr><tr> <td> <code>d</code>&lt;12 </td> <td> <code>d</code>+1 </td> <td> <code>d</code>+2 </td> <td> (<code>d</code>+1)×(<code>d</code>+6) </td> <td> (<code>d</code>+1)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> 12≤<code>d</code>&lt;20 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+4 </td> <td> (<code>d</code>+2)×(<code>d</code>+6) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td> 15×23 </td></tr><tr> <td> 20≤<code>d</code>&lt;24 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+6 </td> <td> (<code>d</code>+2)×(<code>d</code>+8) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> <code>d</code>=24 </td> <td> 27 </td> <td> 30 </td> <td> 27×32 </td> <td> 27×60 </td> <td>   </td></tr><tr> <td> <code>d</code>≥24 </td> <td> <code>d</code>+3 </td> <td> <code>d</code>+8 </td> <td> (<code>d</code>+3)×(<code>d</code>+10) </td> <td> (<code>d</code>+3)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td colspan="6"> 주 1) 대안 단슬롯 구멍은 공칭 볼트 지름, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">=12mm인 경우에만 허용된다. </td></tr></tbody></table>
+<table><caption>표 4.8-3 최대 볼트구멍 크기 (mm)</caption><tbody><tr> <td> 공칭 볼트 지름, <code>d</code> </td> <td> 표준 구멍 지름, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> </td> <td> 대형 구멍 지름, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> </td> <td> 단슬롯구멍 크기 </td> <td> 장슬롯구멍 크기 </td> <td> 대안 단슬롯 구멍1 크기 </td></tr><tr> <td> <code>d</code>&lt;12 </td> <td> <code>d</code>+1 </td> <td> <code>d</code>+2 </td> <td> (<code>d</code>+1)×(<code>d</code>+6) </td> <td> (<code>d</code>+1)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> 12≤<code>d</code>&lt;20 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+4 </td> <td> (<code>d</code>+2)×(<code>d</code>+6) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td> 15×23 </td></tr><tr> <td> 20≤<code>d</code>&lt;24 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+6 </td> <td> (<code>d</code>+2)×(<code>d</code>+8) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> <code>d</code>=24 </td> <td> 27 </td> <td> 30 </td> <td> 27×32 </td> <td> 27×60 </td> <td>   </td></tr><tr> <td> <code>d</code>≥24 </td> <td> <code>d</code>+3 </td> <td> <code>d</code>+8 </td> <td> (<code>d</code>+3)×(<code>d</code>+10) </td> <td> (<code>d</code>+3)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td colspan="6"> 주 1) 대안 단슬롯 구멍은 공칭 볼트 지름, <code>d</code>=12mm인 경우에만 허용된다. </td></tr></tbody></table>
 
 ① 구멍의 변형을 고려하는 경우
 
@@ -5522,7 +5522,7 @@ $$
 
 <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image">  : 3.2 또는 3.3에 명시한 접합부의 인장 강도
 
-<table><caption>표 4.8-8 인장부재의 접합부 전단지연계수</caption><tbody><tr> <td colspan="2"> 요소 설명 </td> <td> 전단지연계수, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> (1)엇모배치 구멍이 아닌 평판접합 </td> <td> <img src="../../assets/9cab69729ec7368c4a4a091c8d34c74989f4f7d0c2bde880e124130497eb5a86.gif" alt="KCSC image">          (4.8-68) </td></tr><tr> <td colspan="2"> (2)엇모배치 구멍인 평판 접합 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 </td></tr><tr> <td rowspan="4"> (3)평판 접합이 아닌 경우 </td> <td> ① 횡방향 용접으로만 하중이 전달되는 경우 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 그리고 <img src="../../assets/68cb85e7fe506bbeb7b8484841ab3b71a21f26be33b5f63988e2824584e86b17.gif" alt="KCSC image"> = 직접 연결된 요소의 단면적 </td></tr><tr> <td> ② 요소의 모든 단면으로 하중이 직접 전달되는 경우 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 </td></tr><tr> <td> ③ ①이나 ②를 충족하지 못하는 L형 단면 부재의 접합 </td> <td> 용접접합 ㄱ형강:  <img src="../../assets/733be7d4ccda35c1d269847ac985e3bff79757bf24cb0cca176cb2cdce014abc.gif" alt="KCSC image">    (4.8-69)  단, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image">은 0.4 이상   볼트접합 ㄱ형강  <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = <img src="../../assets/3f1e874e92239142ed02d6ca88a7fbf1691e647c3c2fc5f3dbe7b043b903b8bd.gif" alt="KCSC image">   (4.8-70) </td></tr><tr> <td> ④ ①나 ②를 충족하지 못하는 C형 단면 부재의 접합 </td> <td> 용접접합 ㄷ형강:  <img src="../../assets/cd1a8b04c96466866c9a5c4ebce58183863f7d8f1445f116c42027bb82c8fe6c.gif" alt="KCSC image">    (4.8-71)  단, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image">은 0.5 이상   볼트접합 ㄷ형강:  <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = <img src="../../assets/b0aea7e9a37296a809a68e25b79b220fb01e8722d618922a1279addac45eee5b.gif" alt="KCSC image">   (4.8-72) </td></tr><tr> <td colspan="3"> 주1) 표 4.8-8의 변수는 다음과 같이 정의한다. <img src="../../assets/545560f215a99d5c33673b0c3135bafd5db5996980a8e675195e6f7f434d1901.gif" alt="KCSC image"> =  전단 평면에서 단면의 도심까지의 거리 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> = 종방향 용접길이 또는 접합부 길이 <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> =  검토하는 단면 내의 볼트구멍의 개수로 나눈  박판의 폭  <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> = 공칭 볼트지름 <img src="../../assets/98c2ba6455e51a7eea36f0373cf45b5b42d4ff8a5df586bc56b849f75f52f99d.gif" alt="KCSC image"> =  접합되지 않은 L형강 다리의 외측 기준 폭 <img src="../../assets/6556ec7969b53bc1c15d12c0605326a431da92047d8c7a3ff77d2a113ef51b45.gif" alt="KCSC image"> =  접합된 L형강 다리의 외측 기준 폭 <img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> = 접합되지 않은 플랜지의  외측 기준 폭 <img src="../../assets/2b65f156eeeebe747e923a3ef68c62d2d1eb2152aa64ec15ec796b0fbaecc1a4.gif" alt="KCSC image"> = 접합된 웨브의  외측 기준 폭 </td></tr></tbody></table>
+<table><caption>표 4.8-8 인장부재의 접합부 전단지연계수</caption><tbody><tr> <td colspan="2"> 요소 설명 </td> <td> 전단지연계수, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> (1)엇모배치 구멍이 아닌 평판접합 </td> <td> <img src="../../assets/9cab69729ec7368c4a4a091c8d34c74989f4f7d0c2bde880e124130497eb5a86.gif" alt="KCSC image">          (4.8-68) </td></tr><tr> <td colspan="2"> (2)엇모배치 구멍인 평판 접합 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 </td></tr><tr> <td rowspan="4"> (3)평판 접합이 아닌 경우 </td> <td> ① 횡방향 용접으로만 하중이 전달되는 경우 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 그리고 <img src="../../assets/68cb85e7fe506bbeb7b8484841ab3b71a21f26be33b5f63988e2824584e86b17.gif" alt="KCSC image"> = 직접 연결된 요소의 단면적 </td></tr><tr> <td> ② 요소의 모든 단면으로 하중이 직접 전달되는 경우 </td> <td> <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = 1.0 </td></tr><tr> <td> ③ ①이나 ②를 충족하지 못하는 L형 단면 부재의 접합 </td> <td> 용접접합 ㄱ형강:  <img src="../../assets/733be7d4ccda35c1d269847ac985e3bff79757bf24cb0cca176cb2cdce014abc.gif" alt="KCSC image">    (4.8-69)  단, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image">은 0.4 이상   볼트접합 ㄱ형강  <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = <img src="../../assets/3f1e874e92239142ed02d6ca88a7fbf1691e647c3c2fc5f3dbe7b043b903b8bd.gif" alt="KCSC image">   (4.8-70) </td></tr><tr> <td> ④ ①나 ②를 충족하지 못하는 C형 단면 부재의 접합 </td> <td> 용접접합 ㄷ형강:  <img src="../../assets/cd1a8b04c96466866c9a5c4ebce58183863f7d8f1445f116c42027bb82c8fe6c.gif" alt="KCSC image">    (4.8-71)  단, <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image">은 0.5 이상   볼트접합 ㄷ형강:  <img src="../../assets/1c4987275118a2ac14b2ace86fcf5449cb34938b5de5fe83dd20231b60ad4330.gif" alt="KCSC image"> = <img src="../../assets/b0aea7e9a37296a809a68e25b79b220fb01e8722d618922a1279addac45eee5b.gif" alt="KCSC image">   (4.8-72) </td></tr><tr> <td colspan="3"> 주1) 표 4.8-8의 변수는 다음과 같이 정의한다. <img src="../../assets/545560f215a99d5c33673b0c3135bafd5db5996980a8e675195e6f7f434d1901.gif" alt="KCSC image"> =  전단 평면에서 단면의 도심까지의 거리 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> = 종방향 용접길이 또는 접합부 길이 <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> =  검토하는 단면 내의 볼트구멍의 개수로 나눈  박판의 폭  <code>d</code> = 공칭 볼트지름 <img src="../../assets/98c2ba6455e51a7eea36f0373cf45b5b42d4ff8a5df586bc56b849f75f52f99d.gif" alt="KCSC image"> =  접합되지 않은 L형강 다리의 외측 기준 폭 <img src="../../assets/6556ec7969b53bc1c15d12c0605326a431da92047d8c7a3ff77d2a113ef51b45.gif" alt="KCSC image"> =  접합된 L형강 다리의 외측 기준 폭 <img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> = 접합되지 않은 플랜지의  외측 기준 폭 <img src="../../assets/2b65f156eeeebe747e923a3ef68c62d2d1eb2152aa64ec15ec796b0fbaecc1a4.gif" alt="KCSC image"> = 접합된 웨브의  외측 기준 폭 </td></tr></tbody></table>
 
 #### 4.8.7 다른 재료에 대한 접합
 
@@ -5800,7 +5800,7 @@ $$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 플랜지 두께
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 보의 춤
+$`d`$ : 보의 춤
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재 탄성계수
 
@@ -6218,7 +6218,7 @@ $$
 
 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 단속접합으로 구속된 압축판요소의 설계항복강도
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 조립재의 전체 높이
+$`d`$ : 조립재의 전체 높이
 
 <img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 지배적인 최연단 응력이 항복강도 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에 이를 때 단속접합으로 구속된 압축판요소의  응력
 
@@ -6876,7 +6876,7 @@ $$
 
 <table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/1a1f16d2f03fc4f438a7b283fe5bd5c0f805257852ee204812c3df278094ebfb.gif" alt="KCSC image"> <img src="../../assets/b57c92a06a47a6d4f7f741f6c161395c3a35d87f569765c78dd25110ad174d4d.gif" alt="KCSC image"> <img src="../../assets/878e37435917566fc16f102da7ac0fdb1e6fcea273ccc65c8f91bbd586c667d3.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/b3fd74bf181d5c6fdbc73edd290c395e750fa115107421a6653ad31ef0c95502.gif" alt="KCSC image"> <img src="../../assets/01f874e1eb61010e4d3b086ec33eca004ed4274bf2f0081e58b7131ca9f493ec.gif" alt="KCSC image"> <img src="../../assets/e8afdbdc91d8644b78c8e998a0328a3d5c60e8ee3668a300e96c6f097edfff2d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/bb184a493ca735be5e813c8a1673c0d55fbddc4e0beeed4e166962fb201f22b6.gif" alt="KCSC image"> <img src="../../assets/ffc3685ef61dcb695418fbb152a6bdd527aa05b668a2f54e7d3e4aff40e79426.gif" alt="KCSC image"> <img src="../../assets/34098095ea4191e5ec4536e7575d60407831ca62158f944b57be0aa329d894ec.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/25a2a56e20bb9a3cb55afcc2c9d8bf00a623aeb6149ce463a775910554e497d2.gif" alt="KCSC image"> <img src="../../assets/cd413a10861551b0a7ef8f5dd41df9d2bd98aafa190ae0034ce1b5fc13f66fe5.gif" alt="KCSC image"> <img src="../../assets/c2caf10934cd3f21b013e8b1cf7ad51031c1e0620f1478c9b21a882a72842cb3.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-주1) $`b`$, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">는 단면의 중간선 치수이다.
+주1) $`b`$, $`d`$, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">는 단면의 중간선 치수이다.
 
 2\) <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">-<img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축시스템은 플랜지의 중심에 위치하며 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">는 중심에서 오른쪽으로, <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">는 중심에서 아래로, 향하는 것을 양(+)으로 한다.
 

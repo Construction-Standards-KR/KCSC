@@ -430,7 +430,7 @@ $$
 
 <img src="../../assets/8ed6b6dec0aed5486ad726a71116f1c97026d73dbca7db84cfe0ee585e5d5851.gif" alt="KCSC image"><img src="../../assets/b5b3a73e8c411aaa752cb4947e7fb62751253e8277544654ac2ae02d1229dd79.gif" alt="KCSC image">
 
-<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 설계압력 (kPa)
+$`\breve{y}`$ : 설계압력 (kPa)
 
 <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 단변길이 (mm)
 
@@ -564,7 +564,7 @@ $$
 
 <img src="../../assets/6e6b74500ff4ce2578c669bc36057740c5108262e8605fbca15bfcafbbf7bfa1.gif" alt="KCSC image"> : 각형 유리창의 단변길이 (mm)
 
-<img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image"> : 유리창에 작용하는 허용풍압 (kPa)
+$`\breve{y}`$ : 유리창에 작용하는 허용풍압 (kPa)
 
 <img src="../../assets/be1a0ff4bc57222fa2db730e7c1ec45afbc4a20e7bcf8e53d2abcafe4c6d2c74.gif" alt="KCSC image"> : 허용부착강도 (kPa)
 

@@ -276,7 +276,7 @@ $$
 
 <img src="../../assets/3809c126c18c1014801de6ce56fd223332153f43d5bf8a61b7016bb3ff3adc57.gif" alt="KCSC image"> : 리벳 또는 볼트의 허용전단응력 (MPa) (표 4.4-1참조)
 
-<img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 리벳 또는 볼트의 축지름 (mm)
+$`d`$ : 리벳 또는 볼트의 축지름 (mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 접합부의 두께 (mm)
 
