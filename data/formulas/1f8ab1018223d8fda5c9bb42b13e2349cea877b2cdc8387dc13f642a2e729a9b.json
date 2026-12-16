@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "G = \\frac{\\sum (E_c I_c / L_c)}{\\sum (E_g I_g / L_g)}"
+}

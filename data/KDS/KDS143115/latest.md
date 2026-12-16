@@ -108,7 +108,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① 가상하중은 모든 층에 횡하중처럼 작용한다. 아래 ④의 경우를 제외하고 가상하중은 다른 횡하중에 추가되어야 하고 모든 하중조합에 적용되어야 한다. 가상하중의 크기는 다음과 같다.
 
-<img src="../../assets/282b2382202d8c2842bec9cca017b703ded9d4a05f4e6860c34f5d066eec512c.gif" alt="KCSC image">                         (4.2-1)
+$$
+N_i = 0.002 Y_i \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/3e6bb4eeee92fde0750ad0fc1dde1855b29d4daabcf6850533d5bb4b8d352fd2.gif" alt="KCSC image"> : <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층에 적용되는 가상하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
@@ -130,11 +132,15 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① <img src="../../assets/b6f45016b483914047154c672f28655de02940cd31a0b8aa7e069cdfb6d67cfa.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/1475aa2773c0aad09cca319c93bb925745cef6fc92042a8993dde40f645ed85a.gif" alt="KCSC image">                          (4.2-2)
+$$
+\tau_b = 1.0 \tag{4.2-2}
+$$
 
 ② <img src="../../assets/1d23c07396bdb11fcdcff2df8885d83de8b414940b9370834f6264f5f77dd7bf.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/884e682a5d0907ce2c19bb5a1594e6ca15d2b0c2336bdde19408328a07f2a172.gif" alt="KCSC image">                  (4.2-3)
+$$
+\tau_b = 4 (P_u / P_y) [1 - (P_u / P_y)] \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합으로 구해진 소요축압축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
@@ -192,15 +198,21 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① 가새가 설치된 뼈대구조
 
-<img src="../../assets/456d94cef5766a44eaf81097552f764a150ade686ffd6b85ac5386bb142877e9.gif" alt="KCSC image">  (4.3-1)
+$$
+\frac{G_a G_b}{4} \left( \frac{\pi}{K} \right)^2 + \frac{G_a + G_b}{2} \left( 1 - \frac{\pi / K}{\tan(\pi / K)} \right) + \frac{2 \tan(0.5 \pi / K)}{\pi / K} = 1 \tag{4.3-1}
+$$
 
 ② 가새가 없는 뼈대구조
 
-<img src="../../assets/91a6eba17b4670706b0284615687dcfb94772366aafdac11ed2f31cd24d16844.gif" alt="KCSC image">                   (4.3-2)
+$$
+\frac{G_a G_b \left( \frac{\pi}{K} \right)^2 - 36}{6(G_a + G_b)} = \frac{\frac{\pi}{K}}{\tan(\pi / K)} \tag{4.3-2}
+$$
 
 여기서, 아래첨자 <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
 
-<img src="../../assets/1f8ab1018223d8fda5c9bb42b13e2349cea877b2cdc8387dc13f642a2e729a9b.gif" alt="KCSC image">                    (4.3-3)
+$$
+G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.3-3}
+$$
 
 여기서, <img src="../../assets/4b1e1d0088d68200afc6765c17ecd9729d9cdda7209d8efa8b1100734ebf5de6.gif" alt="KCSC image"> : 휨이 발생하는 면내의 기둥 한쪽단에 강하게 결속된 부재의 물성치 합
 
@@ -262,7 +274,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 다. 개별부재의 유효길이계수를 다음 식으로 계산한다.
 
-<img src="../../assets/ec8721dd978ce0ad20595f1c52b6471ff2aab697e03fbbd7fa35098628ed5004.gif" alt="KCSC image">                      (4.3-4)
+$$
+KL = \pi \sqrt{\frac{EI}{P \lambda_{cr}}} \tag{4.3-4}
+$$
 
 여기서,  <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">  : 개별부재의 축방향력
 
@@ -282,7 +296,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 (3) 휨강성이 구조물의 횡적안정에 기여하는 것으로 평가되는 모든 부재의 소요압축강도는 다음과 같은 제한조건은 만족하여야 한다.
 
-<img src="../../assets/195230d2f8167c6b22088cbddcd3a0ad510702e5f0edcb5569cd764389f0a607.gif" alt="KCSC image">                         (4.4-1)
+$$
+P_r \le 0.5 P_y \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image"> : 하중조합으로 구해진 소요축강도 (N)
 
@@ -294,7 +310,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① 모든 하중조합은 각 층에서 다른 하중들과 함께 조합되는 추가적인 횡하중 <img src="../../assets/af8bed42c6af3eabea16f768f666bbe58c8b109f1efeb4000df6697986e04356.gif" alt="KCSC image">를 포함하여야 한다.
 
-<img src="../../assets/3b604484c9b97f779ca14dd0d004f1f3b21b48ab10623f0a29a8e598f8ef3399.gif" alt="KCSC image">                (4.4-2)
+$$
+N_i = 2.1 (\Delta / L) Y_i \ge 0.0042 Y_i \tag{4.4-2}
+$$
 
 여기서, <img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image"> : 하중조합에 의해 <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">층에 적용되는 중력하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
@@ -326,9 +344,13 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 (1) 모든 부재의 소요 2차휨강도 <img src="../../assets/6816f4ea098feb04611a3beadee4a773e554cf1d3bfb477c6f9ce94c6f8dbed7.gif" alt="KCSC image">와 소요 2차축강도 <img src="../../assets/95bcc2ce3093d281b9e1a82b9532698d0f8229c69c495a55bbbaf92c60d4c84a.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
-<img src="../../assets/3b642425013870b74ba320f0d5395cd0621908e8b92b84f9fd534f9c8d25a9e3.gif" alt="KCSC image">                     (4.5-1)
+$$
+M_u = B_1 M_{nt} + B_2 M_{lt} \tag{4.5-1}
+$$
 
-<img src="../../assets/5481d0f495cfba7f166c133d5937ce3b1a07d751ddf605970171a679a1338624.gif" alt="KCSC image">                      (4.5-2)
+$$
+P_u = P_{nt} + B_2 P_{lt} \tag{4.5-2}
+$$
 
 여기서, <img src="../../assets/b1d25f34bafa16e111d95b0902b19cb5a1bfbb89d14e457f6b74de008c7049f6.gif" alt="KCSC image"> : 압축과 휨을 받는 부재와 각 부재의 휨방향에 대한 <img src="../../assets/076500380d1aa4053aeb1f283477e862f5b0db2c0bf31a62a2763710cf9c57ca.gif" alt="KCSC image"> 효과를 설명하기 위한 증폭계수(단, 압축을 받지 않는 부재에 대한 <img src="../../assets/b1d25f34bafa16e111d95b0902b19cb5a1bfbb89d14e457f6b74de008c7049f6.gif" alt="KCSC image">은 1이다)
 
@@ -350,7 +372,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 (1) 압축을 받는 부재와 각 부재의 휨방향에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">은 다음과 같이 계산한다.
 
-<img src="../../assets/8bf5c4da76187e5748d84021539c8ebb309f6248ba9d9da46efc5b94484cba67.gif" alt="KCSC image">                    (4.5-3)
+$$
+B_1 = \frac{C_m}{1 - P_u / P_{e1}} \ge 1 \tag{4.5-3}
+$$
 
 여기서,
 
@@ -358,7 +382,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① 휨 평면상의 지지점 사이에 횡하중이 작용하지 않는 보-기둥
 
-<img src="../../assets/ce903be353e8f738a4aab0f6d765c5d8302a66e3e8759a436342aa0831a8923e.gif" alt="KCSC image">                   (4.5-4)
+$$
+C_m = 0.6 - 0.4 (M_1 / M_2) \tag{4.5-4}
+$$
 
 위 식에서 1차해석에서 계산된 <img src="../../assets/91a1ced159c5d26035c3c568ca1ea0ed7b3b6e8a57c56942e2e7039cadbe14f6.gif" alt="KCSC image">과 <img src="../../assets/5c612d55e2e40802b4f17699af951f87726aea6f8131f70e70d979273731f611.gif" alt="KCSC image">는 1차해석에서 계산되며, 휨평면 상에서 비지지된 부분의 양끝에서 발생하는 모멘트로서 각각 절댓값이 작은 것과 큰 것이다. <img src="../../assets/2277e676aaefc03157b9abf0eb484123026b1b15455ca02dca61399646a15997.gif" alt="KCSC image">는 부재의 휨이 복곡률이면 양(<img src="../../assets/ed3a5bb543a0b64739b685b95991e2fd3b3f8c9bda80e272be5aa63eb9521eb0.gif" alt="KCSC image">)의 값이며, 부재의 휨이 단곡률이면 음(<img src="../../assets/e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif" alt="KCSC image">)의 값을 갖는다.
 
@@ -366,7 +392,9 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 <img src="../../assets/c76f9c9ab0bbe36ac33d9d3d2bf18be86673ee29523b96d56371f5a1c5567f06.gif" alt="KCSC image"> : 휨평면 상에서 횡방향으로 단부가 구속된 부재의 탄성좌굴강도
 
-<img src="../../assets/0c1bf9bcb1815e51a6b99be70e282ab100cd7a1d59185a399dfe671aa3cb501f.gif" alt="KCSC image">                        (4.5-5)
+$$
+P_{e1} = \frac{\pi^2 EI^*}{(K_1 L)^2} \tag{4.5-5}
+$$
 
 여기서, <img src="../../assets/009447cacacdeff65400f56e4dea687753af41e61e7ec292257f689f1c5456cc.gif" alt="KCSC image">: 해석에서 사용되는 휨강성(직접해석법 : <img src="../../assets/8707a3983f8f062357e1b78fbd9712ba49e61218f4fa599d1a70b7652161d4c1.gif" alt="KCSC image">, 유효길이법과 1차해석법 : <img src="../../assets/fe5fbbf14f86d783d3a8c3667f6f4359b9b8511ba00ab5cbd0f879b689e323ed.gif" alt="KCSC image">)
 
@@ -384,13 +412,17 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 (1) 각 층에 대한 증폭계수 <img src="../../assets/0e6533caa636cc9af9ad249a8f8898aa3c80b4632ab629a507582d67a34a2119.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
-<img src="../../assets/f256dce9d364ccd6ec0f8021446acdb5a689fea6ac41c4580142647e1a22a629.gif" alt="KCSC image">                    (4.5-6)
+$$
+B_2 = \frac{1}{1 - \frac{P_{story}}{P_{estory}}} \ge 1 \tag{4.5-6}
+$$
 
 여기서, <img src="../../assets/1ce3b0f7d7f926f1e1ced48c5e56e098fc5600de1553f46fc62ceb14b9df7fcf.gif" alt="KCSC image"> : 층에 의해 지지되는 전체 수직하중(단, 이 하중은 횡하중 저항시스템이 아닌 기둥에 작용하는 하중도 포함한 하중조합이다) (N)
 
 <img src="../../assets/0715dbd01c8788010df25305a7fa24ed7e0ebae0f4294f11f731e2f53aa1acdb.gif" alt="KCSC image"> : 고려하는 변위의 방향으로의 층에 대한 탄성좌굴강도(단, 횡변위 좌굴해석에 의해 계산하거나 다음과 같이 계산한다) (N)
 
-<img src="../../assets/4b706e1900ca280eca79cfd9a6e98317b92ea972f72a177a4a35a4fe49283df6.gif" alt="KCSC image">                   (4.5-7)
+$$
+P_{estory} = R_M \frac{HL}{\Delta_H} \tag{4.5-7}
+$$
 
 여기서, <img src="../../assets/56c53b6107ecbd2d691f28c1f31995a215718b4409ff4b5a203b11dfdf064a66.gif" alt="KCSC image">
 

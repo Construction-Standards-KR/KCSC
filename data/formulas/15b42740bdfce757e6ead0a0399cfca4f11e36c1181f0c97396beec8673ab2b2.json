@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_e = \\left( \\frac{F_{ey} + F_{ez}}{2H} \\right) \\left[ 1 - \\sqrt{1 - \\frac{4F_{ey}F_{ez}H}{(F_{ey} + F_{ez})^2}} \\right]"
+}

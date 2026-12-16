@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{G_a G_b}{4} \\left( \\frac{\\pi}{K} \\right)^2 + \\frac{G_a + G_b}{2} \\left( 1 - \\frac{\\pi / K}{\\tan(\\pi / K)} \\right) + \\frac{2 \\tan(0.5 \\pi / K)}{\\pi / K} = 1"
+}

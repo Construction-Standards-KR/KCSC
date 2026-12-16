@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(F_e - F_{ex})(F_e - F_{ey})(F_e - F_{ez}) - F_e^2(F_e - F_{ey})\\left(\\frac{x_0}{r_0}\\right)^2 - F_e^2(F_e - F_{ex})\\left(\\frac{y_0}{r_0}\\right)^2 = 0"
+}
