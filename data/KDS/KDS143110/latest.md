@@ -2178,25 +2178,37 @@ $$
 
 웨브는 다음을 만족해야 한다.
 
-<img src="../../assets/b9a0bc4035249acd9dccf96246c770198213b6497cf1c722ed6924c8ef3e15f1.gif" alt="KCSC image">                       (4.3-126)
+$$
+\frac{D}{t_w} \le 150 \tag{4.3-126}
+$$
 
 (2) 수평보강재가 있는 웨브
 
 웨브는 다음을 만족해야 한다.
 
-<img src="../../assets/bc7614301a78a232d80889029d4f12dbafa875a2925252cbcfd45d18fa191b03.gif" alt="KCSC image">                       (4.3-127)
+$$
+\frac{D}{t_w} \le 300 \tag{4.3-127}
+$$
 
 ###### 4.3.3.1.2.2 플랜지 단면비
 
 (1) 압축플랜지와 인장플랜지는 다음을 만족해야 한다.
 
-<img src="../../assets/f3d9cb1e05b87be057ed46e569fe77f2da4317ce3da7c3abfb1c39309202ad84.gif" alt="KCSC image">                      (4.3-128)
+$$
+\frac{b_f}{2t_f} \le 12.0 \tag{4.3-128}
+$$
 
-<img src="../../assets/bcf0f76fc5b4e71e7cb526178c19a18c0252339954eb52b69ddb9a1087816e5a.gif" alt="KCSC image">                       (4.3-129)
+$$
+b_f \ge D/6 \tag{4.3-129}
+$$
 
-<img src="../../assets/b8be2cd84ef8b16a419b04a30d77c9525ab35bcc724dc5ccde54f92dc62bb038.gif" alt="KCSC image">                       (4.3-130)
+$$
+t_f \ge 1.1t_w \tag{4.3-130}
+$$
 
-<img src="../../assets/e44116bafd6d392c99378386994d211f87cd01a52e3a6cf5a296f1b6bc88b4a9.gif" alt="KCSC image">                     (4.3-131)
+$$
+0.1 \le \frac{I_{yc}}{I_{yt}} \le 10 \tag{4.3-131}
+$$
 
 여기서, <img src="../../assets/d4c481ee5694c5f8dfed4034562b176069ae703a1bb48548f94e14909c83a14e.gif" alt="KCSC image"> : 웨브 중심선의 수직축에 관한 압축플랜지의 단면2차모멘트 (mm4)
 
@@ -2222,13 +2234,19 @@ $$
 
 주요 시공단계에 대해서 아래의 식을 모두 만족해야 한다. 세장한 웨브를 가진 단면의 경우 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">이 0인 경우에는 식 (4.3-132)을 검토하지 않아도 된다. 조밀 또는 비조밀 웨브를 가진 단면의 경우 식 (4.3-134)는 검토하지 않아도 된다.
 
-<img src="../../assets/a5a34facb01f82d34df96c94cc06762da921a3b9eef41de31a79b87e468e9548.gif" alt="KCSC image">                   (4.3-132)
+$$
+f_{bu} + f_l \le \phi_f R_h F_{yc} \tag{4.3-132}
+$$
 
-<img src="../../assets/274568ade967b89b0b210dfa2aa46264ecf8a920339affa60bf06eb10ee8d829.gif" alt="KCSC image">                   (4.3-133)
+$$
+f_{bu} + \frac{1}{3}f_l \le \phi_f F_{nc} \tag{4.3-133}
+$$
 
 그리고
 
-<img src="../../assets/c957bea12e026e8fb25d200b941d857512053e17535493ce714b46613a85828e.gif" alt="KCSC image">                      (4.3-134)
+$$
+f_{bu} \le \phi_f F_{crw} \tag{4.3-134}
+$$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -2250,13 +2268,17 @@ $$
 
 주요 시공단계에 대해서 아래 식을 만족해야 한다.
 
-<img src="../../assets/854d25a6ac43e467e813b98b874e2341b04be853ba01f06d7798c92725da8929.gif" alt="KCSC image">                   (4.3-135)
+$$
+f_{bu} + f_l \le \phi_f R_h F_{yt} \tag{4.3-135}
+$$
 
 (3) 연속적으로 횡지지된 압축 또는 인장플랜지
 
 주요 시공단계에 대해서 아래 식을 만족해야 한다.
 
-<img src="../../assets/84812c5e5d376b42e935039446082d278093f1e4868519c7981d68ab7e75fb08.gif" alt="KCSC image">                     (4.3-136)
+$$
+f_{bu} \le \phi_f R_h F_{yf} \tag{4.3-136}
+$$
 
 세장한 웨브와 압축을 받는 플랜지를 갖는 비합성단면은 식 (4.3-134)도 만족해야 한다.
 
@@ -2268,7 +2290,9 @@ $$
 
 (1) 웨브는 주요 시공단계에서 아래 식을 만족해야 한다.
 
-<img src="../../assets/32a669ad2df1215b6af834be3321c6e3b2c3c908cb2ce0d4dbd4325fec48290f.gif" alt="KCSC image">                      (4.3-137)
+$$
+V_u \le \phi_v V_{cr} \tag{4.3-137}
+$$
 
 여기서, <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도감소계수
 
@@ -2314,15 +2338,21 @@ $$
 
 가. 합성단면 상부플랜지의 경우
 
-<img src="../../assets/d59b3da4ba9ff811e1f3bd02a4fd658f5282069c067f007ed2e9de726f029c7d.gif" alt="KCSC image">                    (4.3-138)
+$$
+f_f \le 0.95 R_h F_{yf} \tag{4.3-138}
+$$
 
 나. 합성단면 하부 플랜지의 경우
 
-<img src="../../assets/721695ae69d61adbb3aa574d0f68412306f0e49be00df8fb20874989a2b29a95.gif" alt="KCSC image">                  (4.3-139)
+$$
+f_f + \frac{f_l}{2} \le 0.95 R_h F_{yf} \tag{4.3-139}
+$$
 
 다. 비합성단면 상하부 플랜지의 경우
 
-<img src="../../assets/aceb736842e337cbb38727b8c0f4ac99725af26a21d9c82debc4d31a3c66e316.gif" alt="KCSC image">                  (4.3-140)
+$$
+f_f + \frac{f_l}{2} \le 0.80 R_h F_{yf} \tag{4.3-140}
+$$
 
 여기서, <img src="../../assets/4d747feabf8debc4c04d501df2ffa31d07974d208a813255107eb486cda6cc2a.gif" alt="KCSC image"> : 플랜지 횡방향 휨을 고려하지 않은 사용한계상태조합에 의한 플랜지 응력 (MPa)
 
@@ -2334,7 +2364,9 @@ $$
 
 ③  4.3.3.1.2.1(1)의 규정을 만족하는 웨브를 가진 정모멘트부 합성단면을 제외하고 모든 단면은 다음의 규정을 만족해야 한다.
 
-<img src="../../assets/1d84940c953a1dd34173828ac14baa6db454c90039cc5c73737472c85ab87d3c.gif" alt="KCSC image">                       (4.3-141)
+$$
+f_c \le F_{crw} \tag{4.3-141}
+$$
 
 여기서, <img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> : 플랜지 횡방향 휨을 고려하지 않고 계산된 사용한계상태조합에 의한 단면의 압축플랜지 응력 (MPa)
 
@@ -2358,7 +2390,9 @@ $$
 
 (1) 이 조항을 적용하는 경우에 한하여 설계피로하중은 피로하중조합으로 계산한 값의 2배를 적용한다. 수직보강재가 설치된 웨브 내측 패널은 수평보강재 유무에 관계없이 아래 규정을 만족해야 한다.
 
-<img src="../../assets/d0f0809bcdb9e93df5e68a2d73de454f6d417f251652ce85b203951535540e2c.gif" alt="KCSC image">                       (4.3-142)
+$$
+V_u \le V_{cr} \tag{4.3-142}
+$$
 
 여기서, <img src="../../assets/c1d2d658fe4741d21c953aae6a468a896e8d79774473be3eea5a797fb3f38080.gif" alt="KCSC image"> : 하중계수를 곱하지 않은 영구하중과 설계피로하중으로 발생하는 웨브 전단력 (N)
 
@@ -2388,7 +2422,9 @@ $$
 
 다. 웨브세장비 한계를 만족하는 단면
 
-<img src="../../assets/2dc5e79aca5d486ae40729aee49aa5824499c1d6f2a8a82c97f437df6dde17a5.gif" alt="KCSC image">                   (4.3-143)
+$$
+\frac{2 D_{cp}}{t_w} \le 3.76 \sqrt{\frac{E}{F_{yc}}} \tag{4.3-143}
+$$
 
 여기서, <img src="../../assets/d353349900c4d2028af58b5999f51e9afaedff755512796e21df0cbd1ad1fca7.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 부록 B.3.2에 규정된 소성모멘트 적용 시 압축 측 웨브의 높이 (mm)
 
@@ -2416,7 +2452,9 @@ $$
 
 다. 플랜지가 아래의 비율을 만족하는 단면
 
-<img src="../../assets/8202b33c5c4241798fb67a5bcae6ffe5e3eb79a14846df1f06f1ad61a0759861.gif" alt="KCSC image">                       (4.3-145)
+$$
+\frac{I_{yc}}{I_{yt}} \ge 0.3 \tag{4.3-145}
+$$
 
 여기서, <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image"> : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image">는 부록 B.3.1을 적용하여 구할 수 있다.
 
@@ -2442,7 +2480,9 @@ $$
 
 강도한계상태에서 단면은 아래 식을 만족해야 한다.
 
-<img src="../../assets/271f9e371091233ec1d9985232afa070203eee9c6c1db4f2b946d40d26efb1d4.gif" alt="KCSC image">                  (4.3-146)
+$$
+M_u + \frac{1}{3} f_l S_{xt} \le \phi_f M_n \tag{4.3-146}
+$$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -2468,7 +2508,9 @@ $$
 
 나. 그 밖의 경우
 
-<img src="../../assets/ed41cdedd2de75925f05f720aa40109d1f17508b1e04b71b15f3ad6045be8ca2.gif" alt="KCSC image">                (4.3-148)
+$$
+M_n = M_p \left( 1.07 - 0.7 \frac{D_p}{D_t} \right) \tag{4.3-148}
+$$
 
 여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image"> : 콘크리트 바닥판의 상단에서 소성모멘트의 중립축까지의 거리 (mm)
 
@@ -2486,11 +2528,15 @@ $$
 
 나. <img src="../../assets/2f1ea098a62ebf136325391535651426c5c7ce89be69de5a3ec91a6bf38e98ad.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/9152ba86ada7d3fe80698f9bb01f931d3a2da8b1a2e7ae7a868c3f9064471634.gif" alt="KCSC image">                (4.3-150)
+$$
+M_n = M_p \left( 1.19 - 1.9 \frac{D_p}{D_t} \right) \tag{4.3-150}
+$$
 
 다. <img src="../../assets/d45d113e9f07a8b7467152f7aaae2e04b72c0d11d3ccf230e9e73303b6641d63.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/7ebb92c43a3d119b701bf4a0e3b4016af3af5f41e4993e8ee5923ed92414a6f0.gif" alt="KCSC image">                (4.3-151)
+$$
+M_n = M_p \left( 1.0 - 0.95 \frac{D_p}{D_t} \right) \tag{4.3-151}
+$$
 
 여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">  : 콘크리트 바닥판의 상단에서 소성모멘트 중립축까지의 거리 (mm)
 
@@ -2500,7 +2546,9 @@ $$
 
 ③ 연속교의 경우 단면의 공칭휨강도는 다음 식을 만족해야 한다.
 
-<img src="../../assets/e2e611c3d8870e2731e26ece0558eb82022ce69a178c338a24ee8c23b3e327e1.gif" alt="KCSC image">                    (4.3-152)
+$$
+M_n \le 1.3 R_h M_y \tag{4.3-152}
+$$
 
 여기서,  <img src="../../assets/614461606bed8478b43a5fed961e712a1f7ec97135d1929af8148e7776e56e4a.gif" alt="KCSC image"> : 부록 B.2에 규정된 항복모멘트 (N·mm)
 
@@ -2512,7 +2560,9 @@ $$
 
 ① 강도한계상태에서 압축플랜지는 다음 식을 만족해야 한다.
 
-<img src="../../assets/843ad2fae6d2fb348ab5a246f3db533df6692a1675a9706418d8c9be75a25df2.gif" alt="KCSC image">                      (4.3-153)
+$$
+f_{bu} \le \phi_f F_{nc} \tag{4.3-153}
+$$
 
 여기서,  <img src="../../assets/32a276cab461ce9f0aeda86864b64977977508267da383840cd0da7936e81112.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -2522,7 +2572,9 @@ $$
 
 ② 인장플랜지는 다음의 식을 만족해야 한다.
 
-<img src="../../assets/48d6f4c8fe8711ab3fa4e07c64a19f5b21123e7c579adcc5f12844c4094c8322.gif" alt="KCSC image">                   (4.3-154)
+$$
+f_{bu} + \frac{1}{3} f_l \le \phi_f F_{nt} \tag{4.3-154}
+$$
 
 여기서,  <img src="../../assets/1bc74ec5518e43b70f5be2135493d459e8f8c695baa41d62b92152c1d3b5280c.gif" alt="KCSC image"> : 4.3.3.1.1.6에 규정된 플랜지 횡방향 휨응력 (MPa)
 
@@ -2534,7 +2586,9 @@ $$
 
 ①  압축플랜지의 공칭휨강도는 다음과 같이 산정한다.
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                     (4.3-155)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{4.3-155}
+$$
 
 여기서,  <img src="../../assets/90746fd51a305f0e0c8edde7d61234f9e7941d70477868527dd9e249ea16ef0e.gif" alt="KCSC image"> : 4.3.3.1.1.10(2)에 규정된 웨브의 국부좌굴에 의한 플랜지 응력감소계수
 
@@ -2542,7 +2596,9 @@ $$
 
 ②  인장플랜지의 공칭휨강도는 다음과 같이 산정한다.
 
-<img src="../../assets/51e355456b7dd538ea248cc4364ea46a90751f64c53734d6d8e1b0de353d7ebc.gif" alt="KCSC image">                      (4.3-156)
+$$
+F_{nt} = R_h F_{yt} \tag{4.3-156}
+$$
 
 ###### 4.3.3.1.7.3 연성 요구조건
 
@@ -2550,11 +2606,15 @@ $$
 
 (1) 공칭항복강도가 690MPa인 강재로 설계된 균질 합성단면 또는 상부 및 하부플랜지의 공칭항복강도가 690MPa이며 4.3.3.1.1.3을 만족하는 하이브리드 합성단면인 경우
 
-<img src="../../assets/5c092f29920a31a5fe9fa771d85829c7831b781e4a260848a0773d7d65f10d37.gif" alt="KCSC image">                      (4.3-157)
+$$
+D_p \le 0.3 D_t \tag{4.3-157}
+$$
 
 (2) 그 밖의 단면인 경우
 
-<img src="../../assets/2641f724b5970d712c80a97e0778dbf6504666f40ede1289e56b9b990c9fbf81.gif" alt="KCSC image">                      (4.3-158)
+$$
+D_p \le 0.42 D_t \tag{4.3-158}
+$$
 
 여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image"> : 소성모멘트 상태에서 콘크리트 바닥판의 상단에서 중립축까지의 거리 (mm)
 
@@ -2568,7 +2628,9 @@ $$
 
 강도한계상태에서는 다음의 요구조건을 만족해야 한다.
 
-<img src="../../assets/274568ade967b89b0b210dfa2aa46264ecf8a920339affa60bf06eb10ee8d829.gif" alt="KCSC image">                   (4.3-159)
+$$
+f_{bu} + \frac{1}{3}f_l \le \phi_f F_{nc} \tag{4.3-159}
+$$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -2582,7 +2644,9 @@ $$
 
 강도한계상태에서 다음의 요구조건을 만족해야 한다.
 
-<img src="../../assets/48d6f4c8fe8711ab3fa4e07c64a19f5b21123e7c579adcc5f12844c4094c8322.gif" alt="KCSC image">                   (4.3-160)
+$$
+f_{bu} + \frac{1}{3} f_l \le \phi_f F_{nt} \tag{4.3-160}
+$$
 
 여기서,  <img src="../../assets/13d6a68f690d499537ee33cfddf42c2f6217d243e97ad3fe1055a8c4ff8a16bd.gif" alt="KCSC image"> : 4.3.3.1.8.3에 규정된 플랜지의 공칭휨강도 (MPa)
 
@@ -2590,7 +2654,9 @@ $$
 
 강도한계상태에서 다음의 요구조건을 만족해야 한다.
 
-<img src="../../assets/84812c5e5d376b42e935039446082d278093f1e4868519c7981d68ab7e75fb08.gif" alt="KCSC image">                     (4.3-161)
+$$
+f_{bu} \le \phi_f R_h F_{yf} \tag{4.3-161}
+$$
 
 ###### 4.3.3.1.8.2 압축플랜지 휨저항강도
 
@@ -2604,23 +2670,33 @@ $$
 
 ①  <img src="../../assets/8cef1f18c450792fac5db47caa1a515c6e5cda78dc5a8300461fbd7ed232267b.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                     (4.3-162)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{4.3-162}
+$$
 
 ②  그 밖의 경우
 
-<img src="../../assets/0c4a05242f423899e6e657980d2b0ea6b873c99f94410d04f27e87b83d33df4e.gif" alt="KCSC image">        (4.3-163)
+$$
+F_{nc} = \left[ 1 - \left( 1 - \frac{F_{yr}}{R_h F_{yc}} \right) \left( \frac{\lambda_f - \lambda_{pf}}{\lambda_{rf} - \lambda_{pf}} \right) \right] R_b R_h F_{yc} \tag{4.3-163}
+$$
 
 여기서, <img src="../../assets/00af68afda59ce38555041b0232a9076fa6205665ef3939026ade1771a89155c.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 압축플랜지의 세장비
 
-<img src="../../assets/2c7c1bedca13f446966ceca119b4cb22432eb024302b1a6f6ae2f3a5ec2c0f2e.gif" alt="KCSC image">  (4.3-164)
+$$
+= \frac{b_f}{2 t_f} \tag{4.3-164}
+$$
 
 <img src="../../assets/48440a4c59e9a1058060a3d3c957bb553ff6c066b17d2824898e877fa0df3a2f.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 조밀단면 플랜지의 세장비 한계
 
-<img src="../../assets/66da99245d1687bf2dd3fc568c55c49276cbdb4edf69ebe79dd8d5a664ee3e6f.gif" alt="KCSC image">   (4.3-165)
+$$
+= 0.38 \sqrt{\frac{E}{F_{yc}}} \tag{4.3-165}
+$$
 
 <img src="../../assets/fabd472fbe0db1cee9cdfbbb7854dc8658f632909d768b4eae2c290d3fedc9db.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 비조밀단면 플랜지의 세장비 한계
 
-<img src="../../assets/0fbeca6e163ccc7dbcbb6fc6ccc93bd7df44752c551aa4d7785b34f77d0aaac0.gif" alt="KCSC image">   (4.3-166)
+$$
+= 0.56 \sqrt{\frac{E}{F_{yr}}} \tag{4.3-166}
+$$
 
 여기서, <img src="../../assets/9d49ef2da655ab97be95c2445a01168a4f7bbc8984899a6fe17b8cf12a80e1f3.gif" alt="KCSC image"> : 잔류응력의 영향을 포함한 공칭항복강도에 도달할 때 압축플랜지 응력. 압축플랜지 횡방향 휨은 고려치 않으며 0.7<img src="../../assets/15d31da51b3e857e59e7dbec4a2cb57e85302c0672c0b3b1c701f84a0c49eaf9.gif" alt="KCSC image">와 <img src="../../assets/f3682673c38932e1805837f99e3391d8ad1d3f9c911e6c4e9e4513c0aec02354.gif" alt="KCSC image"> 가운데 작은 값이지만 0.5<img src="../../assets/15d31da51b3e857e59e7dbec4a2cb57e85302c0672c0b3b1c701f84a0c49eaf9.gif" alt="KCSC image"> 이상이어야 한다.
 
@@ -2634,15 +2710,21 @@ $$
 
 가. <img src="../../assets/f8389e78515420b2057e8acabc83dadbdba38384a85cd41b2198fad4e5569ed9.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                     (4.3-167)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{4.3-167}
+$$
 
 나. <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/a40b3842e774275642fc2abd915ed9a93559f4fff94d788d842c1231f21118ba.gif" alt="KCSC image">  (4.3-168)
+$$
+F_{nc} = C_b \left[ 1 - \left( 1 - \frac{F_{yr}}{R_h F_{yc}} \right) \left( \frac{L_b - L_p}{L_r - L_p} \right) \right] R_b R_h F_{yc} \le R_b R_h F_{yc} \tag{4.3-168}
+$$
 
 다. <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/9b7bd9192429406a60c0fa9c3b5d25a3459a0a6ad4c4ee0d50995d22efd4d0ea.gif" alt="KCSC image">                  (4.3-169)
+$$
+F_{nc} = F_{cr} \le R_b R_h F_{yc} \tag{4.3-169}
+$$
 
 여기서, <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 비지지길이 (mm)
 
@@ -2708,7 +2790,9 @@ $$
 
 (1) 인장플랜지의 공칭휨강도는 다음과 같이 구한다.
 
-<img src="../../assets/51e355456b7dd538ea248cc4364ea46a90751f64c53734d6d8e1b0de353d7ebc.gif" alt="KCSC image">                      (4.3-178)
+$$
+F_{nt} = R_h F_{yt} \tag{4.3-178}
+$$
 
 여기서,  <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
@@ -3362,23 +3446,33 @@ $$
 
 웨브는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/b9a0bc4035249acd9dccf96246c770198213b6497cf1c722ed6924c8ef3e15f1.gif" alt="KCSC image">                        (4.3-242)
+$$
+\frac{D}{t_w} \le 150 \tag{4.3-242}
+$$
 
 (3) 수평보강재가 있는 웨브
 
 웨브는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/bc7614301a78a232d80889029d4f12dbafa875a2925252cbcfd45d18fa191b03.gif" alt="KCSC image">                        (4.3-243)
+$$
+\frac{D}{t_w} \le 300 \tag{4.3-243}
+$$
 
 ###### 4.3.3.2.2.2 플랜지 단면비
 
 압축 또는 인장을 받는 U형단면의 상부플랜지는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/f3d9cb1e05b87be057ed46e569fe77f2da4317ce3da7c3abfb1c39309202ad84.gif" alt="KCSC image">                       (4.3-244)
+$$
+\frac{b_f}{2t_f} \le 12.0 \tag{4.3-244}
+$$
 
-<img src="../../assets/bcf0f76fc5b4e71e7cb526178c19a18c0252339954eb52b69ddb9a1087816e5a.gif" alt="KCSC image">                       (4.3-245)
+$$
+b_f \ge D/6 \tag{4.3-245}
+$$
 
-<img src="../../assets/b8be2cd84ef8b16a419b04a30d77c9525ab35bcc724dc5ccde54f92dc62bb038.gif" alt="KCSC image">                        (4.3-246)
+$$
+t_f \ge 1.1t_w \tag{4.3-246}
+$$
 
 ###### 4.3.3.2.2.3 다중 박스단면의 활하중 분배계수 적용 특별제한
 
@@ -3408,11 +3502,15 @@ $$
 
 (2) 주요 시공단계에서 압축을 받는 비합성박스의 압축플랜지는 다음을 만족해야 한다.
 
-<img src="../../assets/843ad2fae6d2fb348ab5a246f3db533df6692a1675a9706418d8c9be75a25df2.gif" alt="KCSC image">                      (4.3-247)
+$$
+f_{bu} \le \phi_f F_{nc} \tag{4.3-247}
+$$
 
 그리고
 
-<img src="../../assets/c957bea12e026e8fb25d200b941d857512053e17535493ce714b46613a85828e.gif" alt="KCSC image">                      (4.3-248)
+$$
+f_{bu} \le \phi_f F_{crw} \tag{4.3-248}
+$$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -3506,7 +3604,9 @@ $$
 
 마. 웨브가 다음 세장비 한계를 만족하는 경우
 
-<img src="../../assets/2dc5e79aca5d486ae40729aee49aa5824499c1d6f2a8a82c97f437df6dde17a5.gif" alt="KCSC image">                   (4.3-252)
+$$
+\frac{2 D_{cp}}{t_w} \le 3.76 \sqrt{\frac{E}{F_{yc}}} \tag{4.3-252}
+$$
 
 여기서, <img src="../../assets/d353349900c4d2028af58b5999f51e9afaedff755512796e21df0cbd1ad1fca7.gif" alt="KCSC image"> : 부록 B.3.2에 규정된 소성모멘트 적용 시 압축을 받는 웨브의 높이 (mm)
 
@@ -3552,7 +3652,9 @@ $$
 
 ① 압축플랜지는 강도한계상태에서 다음을 만족해야 한다.
 
-<img src="../../assets/843ad2fae6d2fb348ab5a246f3db533df6692a1675a9706418d8c9be75a25df2.gif" alt="KCSC image">                      (4.3-254)
+$$
+f_{bu} \le \phi_f F_{nc} \tag{4.3-254}
+$$
 
 여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -3572,7 +3674,9 @@ $$
 
 ① U형단면 박스의 압축플랜지 공칭휨강도는 다음과 같이 구한다.
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                     (4.3-256)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{4.3-256}
+$$
 
 여기서,  <img src="../../assets/90746fd51a305f0e0c8edde7d61234f9e7941d70477868527dd9e249ea16ef0e.gif" alt="KCSC image"> : 4.3.3.1.1.10(2)에 규정된 웨브응력감소계수
 
@@ -3614,7 +3718,9 @@ $$
 
 압축플랜지는 강도한계상태에서 다음을 만족해야 한다.
 
-<img src="../../assets/843ad2fae6d2fb348ab5a246f3db533df6692a1675a9706418d8c9be75a25df2.gif" alt="KCSC image">                      (4.3-263)
+$$
+f_{bu} \le \phi_f F_{nc} \tag{4.3-263}
+$$
 
 여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
 
@@ -3738,7 +3844,9 @@ $$
 
 (1) U형단면 박스의 인장플랜지 공칭휨강도는 다음과 같이 구해야 한다.
 
-<img src="../../assets/51e355456b7dd538ea248cc4364ea46a90751f64c53734d6d8e1b0de353d7ebc.gif" alt="KCSC image">                      (4.3-281)
+$$
+F_{nt} = R_h F_{yt} \tag{4.3-281}
+$$
 
 여기서, <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 응력감소계수
 
@@ -5166,7 +5274,9 @@ $$
 
 ● 플랜지는 다음의 단면2차모멘트비를 만족해야 한다.
 
-<img src="../../assets/8202b33c5c4241798fb67a5bcae6ffe5e3eb79a14846df1f06f1ad61a0759861.gif" alt="KCSC image">                         (A.1-2)
+$$
+\frac{I_{yc}}{I_{yt}} \ge 0.3 \tag{A.1-2}
+$$
 
 여기서, <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image">: 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image">는 B.3.1의 규정으로 구한다.
 
@@ -5322,7 +5432,9 @@ A.3.2로 구한 국부좌굴강도와 A.3.3으로 구한 횡비틀림좌굴강�
 
 <img src="../../assets/48440a4c59e9a1058060a3d3c957bb553ff6c066b17d2824898e877fa0df3a2f.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 조밀 플랜지에 대한 세장비 한계
 
-<img src="../../assets/66da99245d1687bf2dd3fc568c55c49276cbdb4edf69ebe79dd8d5a664ee3e6f.gif" alt="KCSC image">    (A.3.2-4)
+$$
+= 0.38 \sqrt{\frac{E}{F_{yc}}} \tag{A.3.2-4}
+$$
 
 <img src="../../assets/fabd472fbe0db1cee9cdfbbb7854dc8658f632909d768b4eae2c290d3fedc9db.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 비조밀 플랜지에 대한 세장비 한계
 
@@ -5618,27 +5730,37 @@ A.3.2로 구한 국부좌굴강도와 A.3.3으로 구한 횡비틀림좌굴강�
 
 ● <img src="../../assets/f8389e78515420b2057e8acabc83dadbdba38384a85cd41b2198fad4e5569ed9.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                      (B.4.1-1)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{B.4.1-1}
+$$
 
 ● <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image">인 경우
 
 \- <img src="../../assets/351ac0bce00efc45e3b2169ddb86a1328fa910af596caeff5475a210545b17ed.gif" alt="KCSC image">이면
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                      (B.4.1-2)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{B.4.1-2}
+$$
 
 \- 그 밖의 경우
 
-<img src="../../assets/a40b3842e774275642fc2abd915ed9a93559f4fff94d788d842c1231f21118ba.gif" alt="KCSC image">   (B.4.1-3)
+$$
+F_{nc} = C_b \left[ 1 - \left( 1 - \frac{F_{yr}}{R_h F_{yc}} \right) \left( \frac{L_b - L_p}{L_r - L_p} \right) \right] R_b R_h F_{yc} \le R_b R_h F_{yc} \tag{B.4.1-3}
+$$
 
 ● <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image"> 인 경우
 
 \- <img src="../../assets/a319808d5c6499a2838a526c4dfa79e1369de46537dba15dd1b9e4028954fe51.gif" alt="KCSC image"> 이면
 
-<img src="../../assets/f83989bc8d00253ddcec2b0418ec67ff9e3d848cf499e82d5c578b47dec87c9a.gif" alt="KCSC image">                      (B.4.1-4)
+$$
+F_{nc} = R_b R_h F_{yc} \tag{B.4.1-4}
+$$
 
 \- 그 밖의 경우
 
-<img src="../../assets/9b7bd9192429406a60c0fa9c3b5d25a3459a0a6ad4c4ee0d50995d22efd4d0ea.gif" alt="KCSC image">                   (B.4.1-5)
+$$
+F_{nc} = F_{cr} \le R_b R_h F_{yc} \tag{B.4.1-5}
+$$
 
 위의 식의 모든 기호는 4.3.3.1.8.2,(3) 규정의 정의를 따른다.
 

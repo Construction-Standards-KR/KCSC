@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{nc} = \\left[ 1 - \\left( 1 - \\frac{F_{yr}}{R_h F_{yc}} \\right) \\left( \\frac{\\lambda_f - \\lambda_{pf}}{\\lambda_{rf} - \\lambda_{pf}} \\right) \\right] R_b R_h F_{yc}"
+}

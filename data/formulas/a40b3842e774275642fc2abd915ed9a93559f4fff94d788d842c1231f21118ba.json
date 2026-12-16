@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{nc} = C_b \\left[ 1 - \\left( 1 - \\frac{F_{yr}}{R_h F_{yc}} \\right) \\left( \\frac{L_b - L_p}{L_r - L_p} \\right) \\right] R_b R_h F_{yc} \\le R_b R_h F_{yc}"
+}
