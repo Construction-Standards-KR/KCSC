@@ -424,11 +424,11 @@ $`C`$        ：지압계수
 
 <img src="../../assets/152524ff3ffeae874e1bd55a2a387a12e1ebd951baa7a4e7c632294c9b095d16.gif" alt="KCSC image">       ：보정계수
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">       ：원통형 단면의 외경
+$`D`$       ：원통형 단면의 외경
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">       ：단순끝단스티프너의 전체 길이
+$`D`$       ：단순끝단스티프너의 전체 길이
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">       ：횡방향웨브스티프너 계수
+$`D`$       ：횡방향웨브스티프너 계수
 
 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">        ：강재의 탄성계수
 
@@ -2454,7 +2454,7 @@ $$
 
 여기서, <img src="../../assets/e0d5cdd8c5bc638e3bf2eda85dc0a3776bd5d7be99a16468b6ab82c225b6a7d5.gif" alt="KCSC image">    (4.3-16)
 
-여기서, <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">: 원통형단면의 외경
+여기서, $`D`$: 원통형단면의 외경
 
 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">: 항복강도
 
@@ -3446,7 +3446,7 @@ $`k_v = 4.00 + \frac{5.34}{(a/h)^2}`$(<img src="../../assets/5e9e9c950e6454e0726
 
 <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image"> = 스티프너 강재에 대한 웨브 강재의 항복강도의 비
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> = 1.0 (한쌍으로 설치된 스티프너인 경우)
+$`D`$ = 1.0 (한쌍으로 설치된 스티프너인 경우)
 
 = 1.8 (단일 L형 단면 스티프너인 경우)
 
@@ -6252,7 +6252,7 @@ $$
 
 <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image"> : 연결재의 첫 번째 선과 끝단스티프너 사이의 평판 폭(그림 4.12-5 참조)
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 4.12.3에 정의된 스티프너의 전체 길이
+$`D`$ : 4.12.3에 정의된 스티프너의 전체 길이
 
 단부 스티프너에서, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">와 <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">는 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">와 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 <img src="../../assets/0cba330a83b609038b70720bdde54472f52392f9709d2184f01b71fda0fea111.gif" alt="KCSC image">을 이용하여 산정한다.
 

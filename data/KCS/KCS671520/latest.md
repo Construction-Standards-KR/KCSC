@@ -118,7 +118,7 @@ captured_blocks_sha256: "bc1b61b359de166d139875a0698997a543424064714f3827b40f77c
 
 $`T`$ : 하루의 시간 (24시간)
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 한달의 일수 (30일)
+$`D`$ : 한달의 일수 (30일)
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> : 계약전력 (kW)
 

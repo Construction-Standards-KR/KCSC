@@ -96,7 +96,7 @@ captured_blocks_sha256: "e5b9990864af96ebad725f71fcafa32439f1878cc1ae456e13dc9d9
 
 (1) 막구조의 구조설계에 적용되는 설계하중은 다음과 같다.
 
-① 고정하중(<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">)
+① 고정하중($`D`$)
 
 ② 활하중($`L`$)
 

@@ -224,13 +224,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> : 그림 4.1-4 및 4.1-5에서 정의한 계수
 
-● <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 원형강관의 외경, mm
+● $`D`$ : 원형강관의 외경, mm
 
-● <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 고정하중, N
+● $`D`$ : 고정하중, N
 
-● <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 립(lip)의 전체 춤, mm
+● $`D`$ : 립(lip)의 전체 춤, mm
 
-● <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 전단스티프너계수
+● $`D`$ : 전단스티프너계수
 
 ● <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> : 지진하중, N
 
@@ -622,7 +622,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 여기서,
 
-<table><tbody><tr> <td> <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> </td> <td> = 지붕활하중 </td></tr><tr> <td> <code>S</code> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> </td> <td> = 지진하중 </td></tr><tr> <td> <code>T</code> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <code>R</code> </td> <td> = 강우하중 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>D</code> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> </td> <td> = 지붕활하중 </td></tr><tr> <td> <code>S</code> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> </td> <td> = 지진하중 </td></tr><tr> <td> <code>T</code> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <code>R</code> </td> <td> = 강우하중 </td></tr></tbody></table>
 
 (4) 주차장과 공공집회 장소를 제외하고 기본등분포활하중이 5 <img src="../../assets/f59862a2da3f5a3fd739221a38d68f2905a2e0cf394d8b005ed26db8543873e8.gif" alt="KCSC image"> 이하인 용도에 대해서는 (3)항의 하중조합 ③, ④ 및 ⑤에서 활하중에 대한 하중계수를 0.5로 조정할 수 있다.
 
@@ -986,7 +986,7 @@ $$
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 평판 두께, mm
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 립의 전체 깊이(그림 4.1-5 참조), mm
+$`D`$ : 립의 전체 깊이(그림 4.1-5 참조), mm
 
 <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image"> : 각 압축요소가 구속판요소 요소로 거동할 때 스티프너의 단면2차모멘트, mm4
 
@@ -1222,7 +1222,7 @@ $$
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image">, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image">, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
 
 <table><tbody><tr> <td> <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image"> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image"> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image"> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image"> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
@@ -1500,7 +1500,7 @@ $$
 
 <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image"> : 웨브의 항복강도와 수평스티프너의 항복강도 비
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 1.0, 쌍으로 설치된 스티프너의 경우
+$`D`$ : 1.0, 쌍으로 설치된 스티프너의 경우
 
 1.8, 단일 ㄱ형강 스티프너의 경우
 
@@ -2534,7 +2534,7 @@ $`B`$ : 플랜지 폭, mm
 
 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> : ㄷ형강 보 깊이, mm
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 보강 립의 깊이, mm
+$`D`$ : 보강 립의 깊이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : ㄷ형강 단면의 두께, mm
 

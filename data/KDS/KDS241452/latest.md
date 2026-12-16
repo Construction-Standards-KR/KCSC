@@ -490,7 +490,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (2)점성토의 압밀정수(압축지수(<img src="../../assets/923f9a21fe88d05be607db8ae86b290fa745c5861b27754c8e8f3b1acd048bd7.gif" alt="KCSC image">), 재압축지수(<img src="../../assets/f15d7624af4b2dc3a7504e0f27778dd2c7a6c4ed79a4fff63df83906548574aa.gif" alt="KCSC image">), 2차압축지수(<img src="../../assets/8ac4060b39f9e85d21ba6907a1712a65182397ea8e99335f8e677930236cbf13.gif" alt="KCSC image">), 압밀계수(<img src="../../assets/e48486a2e9f0963450e2f013366d17517c153e20b28df8c742ccecc3c1cc8e5a.gif" alt="KCSC image">) 및 선행압밀응력(<img src="../../assets/39494f1b911e71ee4901c3b353ff5fb8ae294c3252aae03941a1545948afba95.gif" alt="KCSC image">))
 
-(3) 내진설계를 위한 지반의 압축파속도(<img src="../../assets/7d2c61c741dc2ab438ea02e25eb8feb3e8ec26ea30f8775bd0f4d44109eab3ca.gif" alt="KCSC image">), 전단파 속도(<img src="../../assets/77ee7b270a146d01777457f755eb1a1b841825b9745402cc98f0e58316907f73.gif" alt="KCSC image">)
+(3) 내진설계를 위한 지반의 압축파속도(<img src="../../assets/7d2c61c741dc2ab438ea02e25eb8feb3e8ec26ea30f8775bd0f4d44109eab3ca.gif" alt="KCSC image">), 전단파 속도($`V_s`$)
 
 ##### 4.2.6.4 암반의 강도
 

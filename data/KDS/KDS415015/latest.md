@@ -70,13 +70,13 @@ captured_blocks_sha256: "b7890af1444e41b67a86988fd79301beb5905e0336b05743d8bc87d
 
 (2)KDS 41 10 15에서 정한 규정에도 불구하고, 목구조 설계에서는 다음의 네 가지 하중조합을 고려하여 위험하중조합을 결정한다.
 
-① <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">
+① $`D`$
 
-② <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$
+② $`D`$＋$`L`$
 
-③ <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
+③ $`D`$＋$`L`$＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
 
-④<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$＋($`W`$ or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
+④$`D`$＋$`L`$＋($`W`$ or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
 
 (3)필요에 따라 구조물을 시공할 때의 하중이나 그 외의 특수한 하중도 고려한다.
 

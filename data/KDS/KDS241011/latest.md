@@ -896,7 +896,7 @@ $`C`$   = 강성도 변수 (4.6.3.1)
 
 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image"> = 모멘트 구배 계수 (4.5.3.3 (3))
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">  = 차로 당의 분포 폭(mm); 복부의 깊이(m)(4.6.3.1)
+$`D`$  = 차로 당의 분포 폭(mm); 복부의 깊이(m)(4.6.3.1)
 
 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">   = 세로보 및 보의 높이(mm); 부재의 높이(mm) (4.6.3.1)
 
@@ -1572,7 +1572,7 @@ $`C`$  = 강성도 변수
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> = 외측거더의 중심선과 차량 방호벽 또는 연석의 내측단부까지의 거리(mm)
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">  = 차로 당 분배 폭(mm)
+$`D`$  = 차로 당 분배 폭(mm)
 
 <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image">  = 분배수정계수
 

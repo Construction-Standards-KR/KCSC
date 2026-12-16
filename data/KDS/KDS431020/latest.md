@@ -70,7 +70,7 @@ captured_blocks_sha256: "2d5cb49e74b33149ccd78ece70dc4aa081a02636d1c04975dd42eaa
 
 (1)  케이블구조의 구조설계에 적용되는 설계하중은 다음과 같다.
 
-① 고정하중(<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">)
+① 고정하중($`D`$)
 
 ② 활하중($`L`$)
 

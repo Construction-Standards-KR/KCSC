@@ -662,7 +662,7 @@ $$
 
 여기서, $`B`$ = 교량 총폭(m) (그림 4.10-1 참조)
 
-<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> = 교량 총높이(m) (그림 4.10-1 참조)
+$`D`$ = 교량 총높이(m) (그림 4.10-1 참조)
 
 <img src="../../assets/8d8db7c880ce65b7f710436a24106ccfde9802ad98be11f4d3956756a91e0e9d.gif" alt="KCSC image">
 

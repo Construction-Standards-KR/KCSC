@@ -970,7 +970,7 @@ $`D`$   :       원형 강관의 외경; 주강관의 외경; 부재의 외경; 
 
 <img src="../../assets/16964660f0a693cbb6aef270ad327757722485f3b81e62f41006e8223a6fe557.gif" alt="KCSC image">   :       구조물단면 정점부에서 스프링라인까지 연직거리의 2배 (m)
 
-<img src="../../assets/c9f4e0d15ff260e76cecaec06734fa7dc89c400c026155f1712c4411d9fb6bf2.gif" alt="KCSC image"> :       구조물의 모든 층에 대한 최대 $`L`$에 대한 <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">의 비
+<img src="../../assets/c9f4e0d15ff260e76cecaec06734fa7dc89c400c026155f1712c4411d9fb6bf2.gif" alt="KCSC image"> :       구조물의 모든 층에 대한 최대 $`L`$에 대한 $`D`$의 비
 
 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">    :       강재의 탄성계수(MPa); 지진하중
 
