@@ -942,13 +942,13 @@ $`L`$   =바닥판 지간장(m); 종방향 단부보 지간(m); 보의 지간장
 
 <img src="../../assets/20fbde222a6a3e906d9deffc3674772b297ca8285767622a74f10dbd1b278831.gif" alt="KCSC image">  = 가로보의 변곡점 사이의 길이(mm) (4.6.7.4)
 
-<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">   = 고정하중에 대한 바닥판의 지간(m) (4.6.2.7)
+$`l_d`$   = 고정하중에 대한 바닥판의 지간(m) (4.6.2.7)
 
 <img src="../../assets/c55976ec2455dcf1be1dc0d92168faa1ec1f8aa49a36c2e8847c9b563f9a8753.gif" alt="KCSC image">   = 지간장(mm) (4.6.7.2)
 
-<img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image">   = 압축부재의 지점 간 길이(mm); 아치 리브 길이의 1/2(mm) (4.5.3.3 (2)) (4.5.3.3 (3))
+$`l_u`$   = 압축부재의 지점 간 길이(mm); 아치 리브 길이의 1/2(mm) (4.5.3.3 (2)) (4.5.3.3 (3))
 
-<img src="../../assets/559b6dec59b5d391037c915f24d1e3c7c3709aa33eaf15ac3b95237520e95d1f.gif" alt="KCSC image">  = 2차 효과를 고려하여 수정된 설계모멘트(N․mm) (4.5.3.3 (2))
+$`M_c`$  = 2차 효과를 고려하여 수정된 설계모멘트(N․mm) (4.5.3.3 (2))
 
 <img src="../../assets/2c32121b9f77446be5d5fbd28c160871626890e2efe410d822afabbfdf6295fc.gif" alt="KCSC image">  = 주철근이 차량방향에 직각인 경우 바닥판의 폭 1m에 대한 교축직각방향 활하중 모멘트(kN․m) (4.6.2.4(1))
 
@@ -974,7 +974,7 @@ $`n`$   = 보와 바닥판 사이의 탄성계수비 (4.6.3.1)
 
 <img src="../../assets/437acc350e3da154571d4c08569f7705ad0f8e0d11840346955ebade776254bf.gif" alt="KCSC image">  = 오일러(Euler) 좌굴하중 (N) (4.5.3.3.(2))
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">  = 계수축하중(N) (4.5.3.3.(2))
+$`P_u`$  = 계수축하중(N) (4.5.3.3.(2))
 
 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">   = 짧은 지간 방향으로 전달되는 하중의 비율 (4.6.2.6)
 
@@ -1136,7 +1136,7 @@ $$
 P_e = \frac{\pi^2 E I}{(K l_u)^2} \tag{4.5-5}
 $$
 
-여기서, <img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image"> = 압축 부재의 지점 간 길이(mm)
+여기서, $`l_u`$ = 압축 부재의 지점 간 길이(mm)
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> = 4.6.6항에 규정된 유효길이 계수
 
@@ -1172,7 +1172,7 @@ $$
 
 미소변위해석에서 활하중과 충격모멘트에 대한 면내 모멘트 확대계수 <img src="../../assets/4fd98f14367ccedbcf8b6d6a3a519398e635b6bf0ca8b3467f9d2cfaf2e2511c.gif" alt="KCSC image">를 계산하기 위하여 아래 정의 및 4.5.3.3(2)의 규정을 적용한다.
 
-<img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image">    = 아치 리브 길이의 1/2(mm)
+$`l_u`$    = 아치 리브 길이의 1/2(mm)
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">    = 표 4.5.1 에서 규정된 유효길이계수
 

@@ -662,7 +662,7 @@ $$
 
 <img src="../../assets/bb119476e2994bbbc8270c6beb7b04a2dec725f8d02880c1daac75e1b576abfa.gif" alt="KCSC image"> ：KDS 14 31 10 표 4.3-2에 규정된 값, mm
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image"> ：소요압축강도, N
+$`P_u`$ ：소요압축강도, N
 
 <img src="../../assets/782fd3fdf0085217cc4c58c433b1e0dd459d4c4d3a97ec615a741f873db1a18e.gif" alt="KCSC image"> ：부재의 항복강도, N
 
@@ -742,7 +742,7 @@ $$
 L_{pd} = \left[ 0.12 + 0.076 \left( \frac{M_1}{M_2} \right) \right] \left( \frac{E}{F_y} \right) r_y \tag{4.15-6}
 $$
 
-여기서,  <img src="../../assets/0b53f4958e867c86914d51f07592bca98f6ca615a53685e0c1e6713baf8c8aa1.gif" alt="KCSC image">：보의 횡지지점모멘트 중 작은 값, N·mm
+여기서,  $`M_1`$：보의 횡지지점모멘트 중 작은 값, N·mm
 
 <img src="../../assets/8c587c4abdfdf6692109c8c77d2f397544d813294a7b6f4c994f77ddac234544.gif" alt="KCSC image">：보의 횡지지점모멘트 중 큰 값, N·mm
 

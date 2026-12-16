@@ -482,11 +482,11 @@ $$
 
 ① <img src="../../assets/52b969c4449fe06f7375c1b69812c384766ec3151f353abb9caeb742f4b0e12b.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 합성단면의 항복한계상태에 대해 소성응력분포로부터 산정한다(소성모멘트).
+$`M_n`$은 합성단면의 항복한계상태에 대해 소성응력분포로부터 산정한다(소성모멘트).
 
 ② <img src="../../assets/b0e48a8a030a4ec60c919fb6ba9c46de8da545635d6e582741c1f40327be5f49.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 동바리의 영향을 고려하여 항복한계상태에 대해 탄성응력을 중첩하여 구한다(항복모멘트).
+$`M_n`$은 동바리의 영향을 고려하여 항복한계상태에 대해 탄성응력을 중첩하여 구한다(항복모멘트).
 
 여기서, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> :  웨브의 높이(mm)
 

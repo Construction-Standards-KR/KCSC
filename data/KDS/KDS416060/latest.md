@@ -100,11 +100,11 @@ $`I_{cr}`$   ：균열단면2차모멘트(mm4)
 
 <img src="../../assets/58007c9fbea62c628409237d8d2dfa68a10c9a544da6897d24bdd9aa5826cf2f.gif" alt="KCSC image"> ：ALC 벽체의 폭(mm)
 
-<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">   ：철근정착길이(mm)
+$`l_d`$   ：철근정착길이(mm)
 
 $`l_e`$   ：표준후크의 등가 정착길이(mm)
 
-<img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image">   ：ALC 벽체의 길이(mm)
+$`l_w`$   ：ALC 벽체의 길이(mm)
 
 $`M_{cr}`$  ：벽체의 균열 모멘트(N·m)
 
@@ -286,7 +286,7 @@ $$
 
 #### 4.2.3 압축강도
 
-(1) 압축강도 (<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">)는 식(4.2-1) 또는 식(4.2-2)을 사용한다.
+(1) 압축강도 ($`P_n`$)는 식(4.2-1) 또는 식(4.2-2)을 사용한다.
 
 ① <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99 이하인 부재의 경우 :
 
@@ -414,7 +414,7 @@ $$
 
 ###### 4.3.4.1.1 압축강도와 휨 강도
 
-(1) 압축강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> 및 휨 강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 4.3.2의 설계 가정 및 4.3.4.1의 규정에 따라 결정한다. 일부 휨 강도의 값에 대하여, 압축강도는 식(4.3-3) 또는 식(4.3-4)에 따라 좌굴에 대한 영향을 고려하여 수정한다. 부재의 임의 단면에서의 휨강도는 임계 단면에서의 최대 휨강도의 1/4 이상이어야 한다. 압축 강도는 식(4.3-3) 또는 식(4.3-4)의 값을 초과하지 않아야 한다.
+(1) 압축강도 $`P_n`$ 및 휨 강도 $`M_n`$은 4.3.2의 설계 가정 및 4.3.4.1의 규정에 따라 결정한다. 일부 휨 강도의 값에 대하여, 압축강도는 식(4.3-3) 또는 식(4.3-4)에 따라 좌굴에 대한 영향을 고려하여 수정한다. 부재의 임의 단면에서의 휨강도는 임계 단면에서의 최대 휨강도의 1/4 이상이어야 한다. 압축 강도는 식(4.3-3) 또는 식(4.3-4)의 값을 초과하지 않아야 한다.
 
 ① <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99 이하인 부재의 경우 :
 
@@ -438,7 +438,7 @@ $$
 
 ###### 4.3.4.1.2 전단강도
 
-(1) 전단강도<img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 주어진 조건에 따라  식(4.3-5)부터 식(4.3-8)까지 계산한 최솟값으로 산정한다.
+(1) 전단강도$`V_n`$은 주어진 조건에 따라  식(4.3-5)부터 식(4.3-8)까지 계산한 최솟값으로 산정한다.
 
 $$
 V_n = V_{nALC} + V_{ns} \tag{4.3-5}
@@ -448,7 +448,7 @@ $$
 
 <img src="../../assets/66d20fd49ec668bdd2b67ded1a7368f3fd7c8a7395e2bd5db0e7c75a0ac1564d.gif" alt="KCSC image">  ：보강철망으로 발휘하는 전단강도(kN)
 
-<img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 다음을 초과하지 않아야한다.
+$`V_n`$은 다음을 초과하지 않아야한다.
 
 ①  ALC 개체와 박판 모르타르 또는 후판 모르타르 접합면에서 미끄럼 전단 강도는 3.1.5의 마찰계수를 사용하여 식(4.3-6)으로 구한다.
 
@@ -472,7 +472,7 @@ $$
 V_n \le 0.33 A_{nv} \sqrt{f_{ALC}'} \tag{4.3-8}
 $$
 
-④  <img src="../../assets/f67a0bb80a8c655a109ccd5d6937a2631de9f502a1de75d63554026c6e6340cd.gif" alt="KCSC image">에 대한 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">의 최대값은 0.25와 1.0 사이에서  선형보간한다.
+④  <img src="../../assets/f67a0bb80a8c655a109ccd5d6937a2631de9f502a1de75d63554026c6e6340cd.gif" alt="KCSC image">에 대한 $`V_n`$의 최대값은 0.25와 1.0 사이에서  선형보간한다.
 
 (2) 전단강도는 이하의 ①  및 ②에 근거하여 계산된 값 중 최솟값을 취한다.
 
@@ -486,7 +486,7 @@ $$
 V_{nALC} = 0.055 l_w t \sqrt{f'_{ALC}} \sqrt{1 + \frac{P_u}{0.2 \sqrt{f'_{ALC}} l_w t}} \tag{4.3-10}
 $$
 
-여기서, <img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image"> ：벽체의 길이(mm)
+여기서, $`l_w`$ ：벽체의 길이(mm)
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  ：벽체의 두께(mm)
 
@@ -592,7 +592,7 @@ $$
 
 ##### 4.3.5.3 축방향 강도 및 휨 강도
 
-(1) 단면의 축강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> 및 휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 4.3.2 설계가정에 따라 산정한다. 압축강도는 식(4.3-3)또는 식(4.3-4)으로 산정하는 압축강도를 초과해서는 안 된다.
+(1) 단면의 축강도 $`P_n`$ 및 휨강도 $`M_n`$은 4.3.2 설계가정에 따라 산정한다. 압축강도는 식(4.3-3)또는 식(4.3-4)으로 산정하는 압축강도를 초과해서는 안 된다.
 
 ##### 4.3.5.4 전단강도
 
@@ -600,7 +600,7 @@ $$
 
 ##### 4.3.5.5 <img src="../../assets/df4dc296d208c05baae7ca330ed14d9ef1253ef7bb9bc127ae8d7267f4d8ed78.gif" alt="KCSC image"> 효과
 
-(1) 부재는 계수 축하중 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">와 부재 곡률영향을 고려한 확대 모멘트 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">에 대하여 설계되어야 한다. 확대 모멘트는 4.3.5.5 (2) 또는 4.3.5.5 (3)로 산정한다.
+(1) 부재는 계수 축하중 $`P_n`$와 부재 곡률영향을 고려한 확대 모멘트 $`M_n`$에 대하여 설계되어야 한다. 확대 모멘트는 4.3.5.5 (2) 또는 4.3.5.5 (3)로 산정한다.
 
 (2) 모멘트 및 처짐계산은 단순지지조건으로 가정하여 산정한다. 지지부재, 고정단조건, 모멘트 및 처짐은 적절한 가정을 토대로 역학적인 원리에 따라 계산한다.
 
@@ -612,7 +612,7 @@ $$
 
 유효 높이와 공칭 두께의 비(<img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">)가 30을 초과할 때, 계수 축응력은 <img src="../../assets/6b556f90bcbc387e101cd0058d9f57090bf27e6a49c206b3e9819db5cf8a57a6.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
-계수모멘트와 축력은 벽체 단면의 도심에서 산정한 값으로 벽체의 중앙부에서의 계수모멘트 $`M_u`$는 식(4.3-16)을 계수 축력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 식(4.3-17)을 사용한다.
+계수모멘트와 축력은 벽체 단면의 도심에서 산정한 값으로 벽체의 중앙부에서의 계수모멘트 $`M_u`$는 식(4.3-16)을 계수 축력 $`P_u`$는 식(4.3-17)을 사용한다.
 
 $$
 M_u = \frac{w_u h^2}{8} + P_{uf} \frac{e_u}{2} + P_u \delta_u \tag{4.3-16}
@@ -792,9 +792,9 @@ $$
 
 <img src="../../assets/f5d0f8d8fd9cafecf5d1b675f3a0387159ea96bc13103d15cc583e510080adbf.gif" alt="KCSC image">  ：건물의 유효 높이에서 지진하중에 대한 횡변위(mm)
 
-KDS 41 12 00 건축물 설계하중의 식(4.5-5) 하중조합(<img src="../../assets/eeceb586f5056049030fbdcd0321024e39205486b1b28298983b7bb64c47e828.gif" alt="KCSC image">)에 따라 벽체하부 임계단면에서 해당 공칭강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">에 대해 주어진 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">에 대해 계산한다. KDS 41 12 00 식(4.5-5) 하중조합의 $`L`$에 대한 하중 계수는  0.5로 저감할 수 있다.
+KDS 41 12 00 건축물 설계하중의 식(4.5-5) 하중조합(<img src="../../assets/eeceb586f5056049030fbdcd0321024e39205486b1b28298983b7bb64c47e828.gif" alt="KCSC image">)에 따라 벽체하부 임계단면에서 해당 공칭강도 $`M_n`$에 대해 주어진 $`P_u`$에 대해 계산한다. KDS 41 12 00 식(4.5-5) 하중조합의 $`L`$에 대한 하중 계수는  0.5로 저감할 수 있다.
 
-나. 가.항에 의해 특수 경계요소가 요구되는 경우, 특수 경계요소 보강은 임계 단면으로부터 <img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image"> 또는 <img src="../../assets/9a2a8d48d7062f66a37d1abcc9dade4ae2472dfed3187c8a0e7808abdf4dadb6.gif" alt="KCSC image">의 값보다 더 길게 수직으로 연장되어야 한다.
+나. 가.항에 의해 특수 경계요소가 요구되는 경우, 특수 경계요소 보강은 임계 단면으로부터 $`l_w`$ 또는 <img src="../../assets/9a2a8d48d7062f66a37d1abcc9dade4ae2472dfed3187c8a0e7808abdf4dadb6.gif" alt="KCSC image">의 값보다 더 길게 수직으로 연장되어야 한다.
 
 ③ ②의 조건으로 설계되지 않은 전단벽은 경계부와 전단벽의 개구부 모서리에서 특수경계요소가 설치되어 계수하중에 대응하는 지진효과를 고려한 최대연단요소의 압축응력은  <img src="../../assets/49a2f3efd899829f44863093c6ea4c3a894be286f20e0b8f65d21fefcf1ac115.gif" alt="KCSC image">를 초과해야 한다. 특수경계요소는 계산된 압축응력이  <img src="../../assets/73f1721788e2cf9bdcaf3aa27b177426acad75a574c43625cec05ab5c15e7b27.gif" alt="KCSC image">보다 작은 곳에서는 불연속을 허용할 수 있다. 응력은 선형탄성모델 및 전체단면특성을 사용하여 계수가 적용된 응력에 대해 계산한다. 플랜지가 있는 벽의 경우는 다음과 같은 유효플랜지 폭에서 작은 값을 사용한다.
 

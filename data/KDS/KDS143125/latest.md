@@ -262,7 +262,7 @@ $$
 
 (1) 토목구조물의 용접부의 설계강도는 다음과 같이 산정한다.
 
-①  용접의 단위길이당 설계강도, <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">은 식 (4.1-2)와 같이 구하며, 식 (4.1-3)에 따른 용접 단위길이당 소요강도, <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image"> 이상이어야 한다.
+①  용접의 단위길이당 설계강도, <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">은 식 (4.1-2)와 같이 구하며, 식 (4.1-3)에 따른 용접 단위길이당 소요강도, $`P_u`$ 이상이어야 한다.
 
 $$
 \phi R_n = \phi F_{nw} A_w \tag{4.1-2}
@@ -270,7 +270,7 @@ $$
 
 단, <img src="../../assets/4487666a03592774e2f976e26f6a97e0ff11b4a3aac914f120724e590054a38c.gif" alt="KCSC image">와 <img src="../../assets/77555a922742b696c0db8cde108602dc8ca65abce9abe510d7cd2aa63a8b8f6a.gif" alt="KCSC image">의 값은 표 4.1-7에 따른다.
 
-②  필릿용접의 단위길이 당 소요강도, <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 용접의 단위길이 당 작용하는 모든 방향의 힘들의 합력의 크기이다. 여기서 합력의 크기는 임의의 방향으로 작용하는 힘들의 벡터 합으로 구할 수 있으며, 작용하는 힘을 용접의 유효면에서 서로 직각인 3방향으로 구분한 경우에는 다음 식과 같이 계산할 수 있다.
+②  필릿용접의 단위길이 당 소요강도, $`P_u`$는 용접의 단위길이 당 작용하는 모든 방향의 힘들의 합력의 크기이다. 여기서 합력의 크기는 임의의 방향으로 작용하는 힘들의 벡터 합으로 구할 수 있으며, 작용하는 힘을 용접의 유효면에서 서로 직각인 3방향으로 구분한 경우에는 다음 식과 같이 계산할 수 있다.
 
 $$
 P_u = \sqrt{P_{\perp}^2 + V_{\perp}^2 + V_{\parallel}^2} \tag{4.1-3}
@@ -1364,7 +1364,7 @@ $$
 
 <img src="../../assets/5449a942985c0563f73f918892da34a10577860321da84d86383295cb652aa7a.gif" alt="KCSC image"> : 겹친 지강관의 두께 (mm)
 
-(2) 겹쳐진 지강관의 강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은 식 (4.2-36), 식 (4.2-37) 및 식 (4.2-38)에 의한 겹치는 지강관의 강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">에 계수 <img src="../../assets/91cef5e872479d348486fd18cd8b3264dbe5dcc9cf2e1b298dfabc76deea1f1a.gif" alt="KCSC image">를 곱한 값을 초과하지 않아야 한다.
+(2) 겹쳐진 지강관의 강도 $`P_n`$은 식 (4.2-36), 식 (4.2-37) 및 식 (4.2-38)에 의한 겹치는 지강관의 강도 $`P_n`$에 계수 <img src="../../assets/91cef5e872479d348486fd18cd8b3264dbe5dcc9cf2e1b298dfabc76deea1f1a.gif" alt="KCSC image">를 곱한 값을 초과하지 않아야 한다.
 
 여기서, <img src="../../assets/d85f41d639e86d6aed3f2023ae77c4d5cdc2efefa0d606bc95473bb434ef3fb2.gif" alt="KCSC image"> : 겹치는 지강관의 단면적 (mm2)
 

@@ -636,11 +636,11 @@ $$
 
 여기서, α = 표 4.10-2의 지표조도지수
 
-<img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image"> = 지상 또는 수면으로부터 구조물의 대표 높이(m)로 교량 주거더와 같은 수평 구조물의 경우에는 평균 높이를, 교각과 같은 수직 구조물의 경우에는 총 높이의 65%를 사용한다.
+$`\hat{z}`$ = 지상 또는 수면으로부터 구조물의 대표 높이(m)로 교량 주거더와 같은 수평 구조물의 경우에는 평균 높이를, 교각과 같은 수직 구조물의 경우에는 총 높이의 65%를 사용한다.
 
-<img src="../../assets/0e870fdb377119140c8c1b5a7c1e0144b36864a306a39e408f1a4d5358763141.gif" alt="KCSC image"> = 설계고도 <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">에서의 10분 평균 설계기준풍속(m/s)
+<img src="../../assets/0e870fdb377119140c8c1b5a7c1e0144b36864a306a39e408f1a4d5358763141.gif" alt="KCSC image"> = 설계고도 $`\hat{z}`$에서의 10분 평균 설계기준풍속(m/s)
 
-<img src="../../assets/5de726e725ef689415275ea751db470422c5b985336551bde4993c6d2ceb7c32.gif" alt="KCSC image"> = <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">와 표 4.10-2의 <img src="../../assets/0fcc6193c356e865ccac024f1a33e270c45ce0953637aa96ad31bb88c5f65d92.gif" alt="KCSC image"> 중에서 큰 값
+<img src="../../assets/5de726e725ef689415275ea751db470422c5b985336551bde4993c6d2ceb7c32.gif" alt="KCSC image"> = $`\hat{z}`$와 표 4.10-2의 <img src="../../assets/0fcc6193c356e865ccac024f1a33e270c45ce0953637aa96ad31bb88c5f65d92.gif" alt="KCSC image"> 중에서 큰 값
 
 <table><caption>표 4.10-2 지표조도구분에 의한 각종 계수들</caption><tbody><tr> <td> 지표조도 구분 </td> <td> 지표 상황 </td> <td> a </td> <td> a2 </td> <td> <img src="../../assets/8598c22a845781fabfc2da4e4fe83483d8dcc8d7b7f207a2e227531140d2a3d9.gif" alt="KCSC image"> </td> <td> c </td> <td> ε </td> <td> <img src="../../assets/797f3501ae5c2361d02f72a5e736c6e78f180cf1882f2ac29775a070b7cd525a.gif" alt="KCSC image">(m) </td> <td> <img src="../../assets/ab71efc732c2aa70ab1fd43b1e2b0222ee12cf2a87c63fbea5894267c6fd3142.gif" alt="KCSC image">(m) </td> <td> <img src="../../assets/7299ca293fb5b05dde1e2f2c2285f1620d47cd60a98dc7c6d6b06e0b22b08cc8.gif" alt="KCSC image">(m) </td></tr><tr> <td> I </td> <td> · 해상, 해안 </td> <td> 0.12 </td> <td> 0.174 </td> <td> 1.25 </td> <td> 0.15 </td> <td> 0.125 </td> <td> 200 </td> <td> 2 </td> <td> 200 </td></tr><tr> <td> II </td> <td> · 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 0.210 </td> <td> 1.54 </td> <td> 0.20 </td> <td> 0.200 </td> <td> 150 </td> <td> 5 </td> <td> 300 </td></tr><tr> <td> III </td> <td> · 수목과 저층건축물이 밀집하여 있는 지역 · 중, 고층 건물이 산재하여 있는 지역 · 완만한 구릉지 </td> <td> 0.22 </td> <td> 0.286 </td> <td> 2.22 </td> <td> 0.30 </td> <td> 0.333 </td> <td> 100 </td> <td> 10 </td> <td> 400 </td></tr><tr> <td> IV </td> <td> · 중, 고층 건물이 밀집하여 있는 지역 · 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 0.400 </td> <td> 3.33 </td> <td> 0.45 </td> <td> 0.500 </td> <td> 50 </td> <td> 20 </td> <td> 500 </td></tr></tbody></table>
 
@@ -1112,7 +1112,7 @@ $$
 R_C = 1 + \frac{V_c}{19} \tag{4.18-8}
 $$
 
-여기서, <img src="../../assets/d0699d7f40c401a0eb4137dd33c3030c5cfa6865bb64089c6799ce66b652cabb.gif" alt="KCSC image"> = 선박의 통과경로에 평행한 유속성분(단위: km/h)
+여기서, $`V_c`$ = 선박의 통과경로에 평행한 유속성분(단위: km/h)
 
 (6) 수로에서 선박의 통과경로에 직각방향 유속에 대한 보정계수(<img src="../../assets/865a048ae487983059f5f546fc596eb8c0a37eee63abb5a3a9cdb1fee416a7bb.gif" alt="KCSC image">)는 식 (4.18-9)와 같다.
 

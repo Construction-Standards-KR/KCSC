@@ -650,7 +650,7 @@ $$
 
 (1) 부분강접 접합부는 4.5.1.1에서 규정된 소요강도에 대하여 설계해야 한다.
 
-(2) 접합부의 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 연결되는 보의  <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">의 50% 이상이어야 한다. 단, 1층 구조물의 경우, 접합부의 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 연결되는 기둥의 <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">의 50% 이상이어야 한다.
+(2) 접합부의 공칭휨강도 $`M_n`$은 연결되는 보의  <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">의 50% 이상이어야 한다. 단, 1층 구조물의 경우, 접합부의 공칭휨강도 $`M_n`$은 연결되는 기둥의 <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">의 50% 이상이어야 한다.
 
 (3) 부분강접 모멘트접합부의 강성과 강도는 전체 골조의 안정성에 미치는 영향을 포함하여 설계에 반영하도록 한다.
 
@@ -778,7 +778,7 @@ $$
 
 ##### 4.6.2.3 소요압축강도
 
-(1) 가새접합부는 가새부재의 좌굴한계상태를 기초로 <img src="../../assets/af53cffbc0cc1b09dd958fbe6dbbc2425817c1f699c4428d30cf335e7004eb80.gif" alt="KCSC image">의 식으로 산정된 값 이상의 소요압축강도를 보유하도록 설계한다. 여기서, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은 가새부재의 공칭압축강도이다.
+(1) 가새접합부는 가새부재의 좌굴한계상태를 기초로 <img src="../../assets/af53cffbc0cc1b09dd958fbe6dbbc2425817c1f699c4428d30cf335e7004eb80.gif" alt="KCSC image">의 식으로 산정된 값 이상의 소요압축강도를 보유하도록 설계한다. 여기서, $`P_n`$은 가새부재의 공칭압축강도이다.
 
 #### 4.6.3 가새배치에 따른 특별요구사항
 
@@ -912,7 +912,7 @@ V 및 역V형 보통중심 가새골조의 보와 K형 보통중심 가새골조
 
 ##### 4.8.1.2 전단강도
 
-(1) 링크의 설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">는 전단항복 한계상태를 기초로 산정한다. <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 공칭전단강도로 <img src="../../assets/c2042f56871ac09cfa940f77eeca57c0b42c018d678d43524301299c092ee6c7.gif" alt="KCSC image"> 또는 <img src="../../assets/98a44e0d1c2f35de4d128dc22c20d6d2639ead15d796b93f728b3b15089388ae.gif" alt="KCSC image"> 중 작은 값을 사용하며 <img src="../../assets/72a1e83604e1ecdb01a11952e17f87a65c72f568ee3dd9a9090f8197161e3757.gif" alt="KCSC image">이다.
+(1) 링크의 설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">는 전단항복 한계상태를 기초로 산정한다. $`V_n`$은 공칭전단강도로 <img src="../../assets/c2042f56871ac09cfa940f77eeca57c0b42c018d678d43524301299c092ee6c7.gif" alt="KCSC image"> 또는 <img src="../../assets/98a44e0d1c2f35de4d128dc22c20d6d2639ead15d796b93f728b3b15089388ae.gif" alt="KCSC image"> 중 작은 값을 사용하며 <img src="../../assets/72a1e83604e1ecdb01a11952e17f87a65c72f568ee3dd9a9090f8197161e3757.gif" alt="KCSC image">이다.
 
 여기서, <img src="../../assets/e360b8c32142af060d0b8337504b4dad79a0ba9db2b03df07cc1a2c8b7ad58b8.gif" alt="KCSC image"> (N·mm)
 
@@ -1028,7 +1028,7 @@ $$
 
 (1) 가새의 휨과 압축의 조합력에 대한 소요강도는 시설물 기준의 하중조합에 의해 산정한다.
 
-(2) 지진효과를 포함한 하중조합에서, <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">를 <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">으로 대체한다. <img src="../../assets/76a6d842c046243198e6366e6bb21e99ac8f21ef6e4d1ca4ad897cd998ebe47d.gif" alt="KCSC image">은 링크의 예상공칭전단강도 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">를 최소 1.25배하여 산정된 압축력과 모멘트를 의미한다(여기서, <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 4.8.1.2에 따른 공칭전단강도).
+(2) 지진효과를 포함한 하중조합에서, <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">를 <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">으로 대체한다. <img src="../../assets/76a6d842c046243198e6366e6bb21e99ac8f21ef6e4d1ca4ad897cd998ebe47d.gif" alt="KCSC image">은 링크의 예상공칭전단강도 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">를 최소 1.25배하여 산정된 압축력과 모멘트를 의미한다(여기서, $`V_n`$은 4.8.1.2에 따른 공칭전단강도).
 
 (3) 가새의 설계강도는 KDS 14 31 10 (4.4)에 따라 산정한다.
 
@@ -1038,7 +1038,7 @@ $$
 
 (1) 링크외부보의 휨과 압축의 조합력에 대한 소요강도는 시설물 기준의 하중조합에 의해 산정한다.
 
-(2) 지진효과를 포함한 하중조합에서, <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">를 <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">으로 대체한다. <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">은 링크의 예상공칭전단강도 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">을 최소 1.1배하여 산정된 압축력과 모멘트를 의미한다(여기서, <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 4.8.1.2의 규정에 따른 공칭전단강도이다).
+(2) 지진효과를 포함한 하중조합에서, <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">를 <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">으로 대체한다. <img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image">은 링크의 예상공칭전단강도 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">을 최소 1.1배하여 산정된 압축력과 모멘트를 의미한다(여기서, $`V_n`$은 4.8.1.2의 규정에 따른 공칭전단강도이다).
 
 (3) 링크외부보의 설계강도는 KDS 14 31 10(4.4)에 따르며 <img src="../../assets/8b355f33f9935aa02c9043591c5e3f0aab81f1156cef3543f8143c6271841f1e.gif" alt="KCSC image">를 곱하여 산정한다.
 
@@ -1060,7 +1060,7 @@ $$
 
 편심가새골조의 기둥의 소요강도는 4.1.3의 요구사항뿐만 아니라 아래의 조건을 만족해야 한다.
 
-(1) 편심가새골조의 기둥의 소요강도는 시설물 기준의 하중조합에 의해 산정한다. 단 이 경우, 지진하중 <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">는 고려 대상층 상부에 있는 모든 링크의 예상공칭전단강도를 1.1배한 조건에서 발현되는 응력으로 대체하여 산정한다. 여기서, 링크의 예상공칭전단강도는 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">으로 산정하고 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 4.8.1.2에 따라 산정한다.
+(1) 편심가새골조의 기둥의 소요강도는 시설물 기준의 하중조합에 의해 산정한다. 단 이 경우, 지진하중 <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image">는 고려 대상층 상부에 있는 모든 링크의 예상공칭전단강도를 1.1배한 조건에서 발현되는 응력으로 대체하여 산정한다. 여기서, 링크의 예상공칭전단강도는 <img src="../../assets/9fadce451b1ccf2d4dd0e24159404d303cf6da0933620dff0eb98cbf58c9ca56.gif" alt="KCSC image">으로 산정하고 $`V_n`$은 4.8.1.2에 따라 산정한다.
 
 (2) 편심가새골조의 기둥부재는 4.1.2.2의 요구사항을 만족해야 한다.
 

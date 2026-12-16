@@ -521,7 +521,7 @@ $$
 l_{eff} = l_n + a_1 + a_2 \tag{1.5-1}
 $$
 
-여기서, <img src="../../assets/cb8d7451eec1e3ac331c9fa6ff69c8124444d0e7fa149e68c77107bf31141d99.gif" alt="KCSC image"> = 받침점 면 사이의 순경간
+여기서, $`l_n`$ = 받침점 면 사이의 순경간
 
 <img src="../../assets/79535c88d308d90a4fd7f42c12f84023520bd685bd2407ec61abed64f9ba1bd6.gif" alt="KCSC image"> 및 <img src="../../assets/a5c88d2408bce1d946de20d6c1a318512ddf191fbba2b2be9a801ad439d8267f.gif" alt="KCSC image"> = 지지조건에 따라 정해지는 값(그림 1.5-1 참조)
 
@@ -684,7 +684,7 @@ $$
 
 (1) 축력과 휨모멘트가 동시에 작용하는 부재(휨압축부재) 중 횡방향 상대변위가 구속되어 있지 않은 비횡구속 골조의 휨압축부재에서 세장비 <img src="../../assets/0d266907b209de3a5ab90b54a226cb5d75e36b31d03a2bfd52dd2ac1bdc49d84.gif" alt="KCSC image">의 값이 22 이하인 경우에는 장주 효과를 무시할 수 있다.
 
-(2) 횡방향 상대변위가 구속되어 있는 횡구속 골조의 휨압축부재에서 세장비 <img src="../../assets/0d266907b209de3a5ab90b54a226cb5d75e36b31d03a2bfd52dd2ac1bdc49d84.gif" alt="KCSC image">의 값이 <img src="../../assets/145c43dd95eb52a3a9867deaee5184c540464f42c998633fd704d4279f5a31d7.gif" alt="KCSC image"> 이하인 경우에는 장주 효과를 무시할 수 있다. 이때 휨압축부재 양단 모멘트 중 절댓값이 작은 모멘트를 <img src="../../assets/0b53f4958e867c86914d51f07592bca98f6ca615a53685e0c1e6713baf8c8aa1.gif" alt="KCSC image">으로 하고 큰 모멘트를 <img src="../../assets/7b19eeb4cb526045a9b7313fa4dde7ccb072298de58b818c5b0624c22d3f0d65.gif" alt="KCSC image">로 하며, <img src="../../assets/145c43dd95eb52a3a9867deaee5184c540464f42c998633fd704d4279f5a31d7.gif" alt="KCSC image"> 는 40을 초과할 수 없다. <img src="../../assets/47b0dc4ac0d677d7b2d2ec6f5740401fd604bd268ef160404bbd9d2e570fe972.gif" alt="KCSC image">의 값은 기둥이 단일 곡률일 때 양(＋)으로, 이중 곡률일 때 음(－)으로 취하여야 한다.
+(2) 횡방향 상대변위가 구속되어 있는 횡구속 골조의 휨압축부재에서 세장비 <img src="../../assets/0d266907b209de3a5ab90b54a226cb5d75e36b31d03a2bfd52dd2ac1bdc49d84.gif" alt="KCSC image">의 값이 <img src="../../assets/145c43dd95eb52a3a9867deaee5184c540464f42c998633fd704d4279f5a31d7.gif" alt="KCSC image"> 이하인 경우에는 장주 효과를 무시할 수 있다. 이때 휨압축부재 양단 모멘트 중 절댓값이 작은 모멘트를 $`M_1`$으로 하고 큰 모멘트를 $`M_2`$로 하며, <img src="../../assets/145c43dd95eb52a3a9867deaee5184c540464f42c998633fd704d4279f5a31d7.gif" alt="KCSC image"> 는 40을 초과할 수 없다. <img src="../../assets/47b0dc4ac0d677d7b2d2ec6f5740401fd604bd268ef160404bbd9d2e570fe972.gif" alt="KCSC image">의 값은 기둥이 단일 곡률일 때 양(＋)으로, 이중 곡률일 때 음(－)으로 취하여야 한다.
 
 (3) 장주 효과는  KSD 24 10 11(4.5.3.2)의 대변위 이론에 따라 2차해석(<img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image"> 해석)을 적용하여 하중효과에 대한 횡방향 처짐의 영향을 고려하여야 하지만, 근사해석법으로 강성을 기반으로 하는 근사해석법이나 곡률을 기반으로 하는 근사해석법을 적용할 수 있다.
 
@@ -698,9 +698,9 @@ $$
 
 ##### 1.5.6.2 모멘트 확대계수법의 적용
 
-(1)모멘트 확대계수법을 적용하여 철근콘크리트 휨압축부재를 설계할 때에는 탄성해석으로 결정되는 계수축력 $`N_u`$와  KSD 24 10 11(4.5.3.3(2))에 명시된 확대계수모멘트 <img src="../../assets/559b6dec59b5d391037c915f24d1e3c7c3709aa33eaf15ac3b95237520e95d1f.gif" alt="KCSC image">에 근거하여 설계하여야 한다.
+(1)모멘트 확대계수법을 적용하여 철근콘크리트 휨압축부재를 설계할 때에는 탄성해석으로 결정되는 계수축력 $`N_u`$와  KSD 24 10 11(4.5.3.3(2))에 명시된 확대계수모멘트 $`M_c`$에 근거하여 설계하여야 한다.
 
-(2) 계수축력 $`N_u`$와 기둥 양단의 계수휨모멘트 <img src="../../assets/0b53f4958e867c86914d51f07592bca98f6ca615a53685e0c1e6713baf8c8aa1.gif" alt="KCSC image">과 <img src="../../assets/7b19eeb4cb526045a9b7313fa4dde7ccb072298de58b818c5b0624c22d3f0d65.gif" alt="KCSC image">,는 탄성골조해석에 따라 계산하여야 한다. 이때 탄성골조해석에서 단면 특성으로 다음 값을 사용할 수 있다. 다만 횡방향 지속하중이 작용할 경우와 안정성을 검토할 경우에는 단면2차모멘트를 <img src="../../assets/7d5648d3a2ab8aa8e8f7cb3de0bd2c233ac585674076da738e7ceb70aeaa7fc6.gif" alt="KCSC image">로 나누어야 한다.
+(2) 계수축력 $`N_u`$와 기둥 양단의 계수휨모멘트 $`M_1`$과 $`M_2`$,는 탄성골조해석에 따라 계산하여야 한다. 이때 탄성골조해석에서 단면 특성으로 다음 값을 사용할 수 있다. 다만 횡방향 지속하중이 작용할 경우와 안정성을 검토할 경우에는 단면2차모멘트를 <img src="../../assets/7d5648d3a2ab8aa8e8f7cb3de0bd2c233ac585674076da738e7ceb70aeaa7fc6.gif" alt="KCSC image">로 나누어야 한다.
 
 ① 탄성계수 : 3.1.2.2에 규정된 콘크리트의 탄성계수 $`E_c`$
 
@@ -718,7 +718,7 @@ $$
 
 (3) 횡구속 골조에서 <img src="../../assets/bdacfe5dbc0b9d709beba442f2faf97eb497965c5af3370de629711b56704c47.gif" alt="KCSC image">는 각각의 하중조합에서 최대 계수축력에 대한 최대 계수지속 축력의 비이며, 비횡구속 골조에서 <img src="../../assets/bdacfe5dbc0b9d709beba442f2faf97eb497965c5af3370de629711b56704c47.gif" alt="KCSC image">는 1개 층 전체에서의 최대 계수전단력에 대한 최대 계수지속전단력의 비이다. 비횡구속 골조에서 안정성을 검토 하는 경우, <img src="../../assets/bdacfe5dbc0b9d709beba442f2faf97eb497965c5af3370de629711b56704c47.gif" alt="KCSC image">는 1개 층 전체에서의 최대 계수축력에 대한 최대 계수지속축력의 비이다.
 
-(4)압축부재의 비지지길이 <img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image">는 압축부재를 횡방향으로 지지할 수 있는 부재의 순간격으로 취한다. 헌치가 있는 경우에는 헌치 끝에서 비지지길이를 취한다.
+(4)압축부재의 비지지길이 $`l_u`$는 압축부재를 횡방향으로 지지할 수 있는 부재의 순간격으로 취한다. 헌치가 있는 경우에는 헌치 끝에서 비지지길이를 취한다.
 
 (5) 회전반경 $`r`$은 전체 콘크리트 단면에 대하여 계산하여야 한다.
 
@@ -726,7 +726,7 @@ $$
 
 (7)비횡구속 골조구조물의 휨압축부재의 유효길이계수 $`\bar{k}`$는 1.5.6.2(2)에 따라 상대강성을 고려하여 결정하여야 하며 1.0 이상이어야 한다.
 
-(8)모멘트 확대계수를 계산할 때, 더욱 정밀한 해석에 의하지 않는다면, 좌굴하중 <img src="../../assets/e707e126854a9d315b616ed0fb692afe8199341840832f6ee02b273fc0bb505a.gif" alt="KCSC image">를 결정하는데 사용되는 <img src="../../assets/2701a3e697c643463ca91dec9a1d10fb5e79ee1344333229e8b6ba250a6702d2.gif" alt="KCSC image">는 다음 중 큰 값을 적용한다.
+(8)모멘트 확대계수를 계산할 때, 더욱 정밀한 해석에 의하지 않는다면, 좌굴하중 $`P_c`$를 결정하는데 사용되는 <img src="../../assets/2701a3e697c643463ca91dec9a1d10fb5e79ee1344333229e8b6ba250a6702d2.gif" alt="KCSC image">는 다음 중 큰 값을 적용한다.
 
 $$
 EI = \frac{(0.2 E_c I_g + E_s I_s)}{1 + \beta_d} \tag{1.5-5}
@@ -2004,11 +2004,11 @@ $$
 
 <img src="../../assets/c9cb0751ed2dfb280b8c937fd9499d94306fa7092019a0b07538274c740b856e.gif" alt="KCSC image"> = 단면의 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 세장비, <img src="../../assets/ea92062ff98abe9b26f807969b2a85cf10c1d9ee71763bd285191a7eae53d3fe.gif" alt="KCSC image">
 
-<img src="../../assets/baa6eab4c2c21dfc5e758fd1f150ff2b1067dd6d251a511647e495d8b87ec6b7.gif" alt="KCSC image"> = 단면의 <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">축 세장비, <img src="../../assets/a4685c289a404d73d47900198cc0f90ddf51cebadcc06eac39147db7601e2443.gif" alt="KCSC image">
+<img src="../../assets/baa6eab4c2c21dfc5e758fd1f150ff2b1067dd6d251a511647e495d8b87ec6b7.gif" alt="KCSC image"> = 단면의 $`\hat{z}`$축 세장비, <img src="../../assets/a4685c289a404d73d47900198cc0f90ddf51cebadcc06eac39147db7601e2443.gif" alt="KCSC image">
 
 <img src="../../assets/1282c72a01513f853c2c73b5ac070b5275f199907d71638fc19da28693cb0504.gif" alt="KCSC image"> = 단면의 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 회전반지름
 
-<img src="../../assets/e021b53692ef304357a486ef4fd0d846ffe12f1f82508d4f02f2f19abd00b5fb.gif" alt="KCSC image"> = 단면의 <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">축 회전반지름
+<img src="../../assets/e021b53692ef304357a486ef4fd0d846ffe12f1f82508d4f02f2f19abd00b5fb.gif" alt="KCSC image"> = 단면의 $`\hat{z}`$축 회전반지름
 
 <img src="../../assets/524cd917543201e2c446dd13e96d4d5df5117ee23b08b42f288a132bb8ef6b12.gif" alt="KCSC image"> = <img src="../../assets/ee17940396af6ba3c8fa6022f0cf4d7fd2560cfa73c1e7a28a56f590422f5549.gif" alt="KCSC image">
 
@@ -2016,7 +2016,7 @@ $$
 
 <img src="../../assets/460c9cdb4295e75c6fbe78ce2c715840a4915f49d8ec117d99a58f9a202b56d8.gif" alt="KCSC image">= 2차 모멘트를 포함하는 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대한 계수휨모멘트
 
-<img src="../../assets/f343b9a979fbde726c95454f9cd7e425a8a694e08ad8482e253fb8c60e0451fa.gif" alt="KCSC image">= 2차 모멘트를 포함하는 <img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image">축에 대한 계수휨모멘트
+<img src="../../assets/f343b9a979fbde726c95454f9cd7e425a8a694e08ad8482e253fb8c60e0451fa.gif" alt="KCSC image">= 2차 모멘트를 포함하는 $`\hat{z}`$축에 대한 계수휨모멘트
 
 <img src="../../assets/5ee803ca2aed2928cb6d591094f4c70a937ac51625f2309b7a318fff3702d400.gif" alt="KCSC image"> = 각 하중조합에서의 계수축력
 
@@ -2355,7 +2355,7 @@ $$
 
 <img src="../../assets/c1d2d658fe4741d21c953aae6a468a896e8d79774473be3eea5a797fb3f38080.gif" alt="KCSC image">= 계수전단력
 
-<img src="../../assets/3833388965bdc29d9724e3ddd55ed6a69df7f51406feb01c06d276296fcc2d7b.gif" alt="KCSC image"> = 단면의 내부 모멘트 팔길이
+$`\hat{z}`$ = 단면의 내부 모멘트 팔길이
 
 $`b`$ = 계면의 폭
 
@@ -6713,7 +6713,7 @@ $$
 
 <img src="../../assets/2d083de060452ad1fd00649c4813295b745679a721a09b3b833eea7391f4b17a.gif" alt="KCSC image"> = 지지되는 부재의 길이에 대한 오차 허용값
 
-<img src="../../assets/943df93f7245ad5aea04aabc03750962e27730b63e05edf6aafab07bf4c6a82d.gif" alt="KCSC image"> = <img src="../../assets/e31bb38637d1ddbbdeb55d4b34bf7ed16c05ade9b986e51c4bd095810cb02c9e.gif" alt="KCSC image"> 여기서 <img src="../../assets/cb8d7451eec1e3ac331c9fa6ff69c8124444d0e7fa149e68c77107bf31141d99.gif" alt="KCSC image">은 부재 길이
+<img src="../../assets/943df93f7245ad5aea04aabc03750962e27730b63e05edf6aafab07bf4c6a82d.gif" alt="KCSC image"> = <img src="../../assets/e31bb38637d1ddbbdeb55d4b34bf7ed16c05ade9b986e51c4bd095810cb02c9e.gif" alt="KCSC image"> 여기서 $`l_n`$은 부재 길이
 
 특별히 정한 다른 규정이 없다면 다음 값들을 지압강도로 쓴다.
 

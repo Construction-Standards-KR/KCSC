@@ -680,7 +680,7 @@ $`M_{cr}`$      ：휨 축에 대한 탄성좌굴모멘트로서, 전체(횡비�
 
 <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">     ：국부좌굴모멘트
 
-$`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">, 단 모든 식에서 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를  <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image">으로 대체한다.
+$`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 $`M_n`$, 단 모든 식에서 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를  <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image">으로 대체한다.
 
 <img src="../../assets/536c38af586dca1b43213508fc5f2d4ca48389a8416b06dce353539f25688741.gif" alt="KCSC image">      ：<img src="../../assets/ed60082030e0a959083ad53e4d1b0d8a0424b16e8078ab745981d4bd9161c279.gif" alt="KCSC image">에서의 단면형상변형좌굴에 대한 공칭휨강도
 
@@ -690,7 +690,7 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img 
 
 <img src="../../assets/07b27fdbdb8c613c228e9726e40276f7da14f3180d730e134d3c406474ad05e3.gif" alt="KCSC image">：<img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">값을 결정하는 비지지구간의 모멘트의 절대값
 
-<img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">      ：공칭휨강도
+$`M_n`$      ：공칭휨강도
 
 <img src="../../assets/326acaeb7b71fbc6b7eaef41c6a2c951b898c9ce9899c9c8f925d593a65e97c6.gif" alt="KCSC image">     ：단면형상변형좌굴에 대한 공칭휨강도
 
@@ -728,7 +728,7 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img 
 
 <img src="../../assets/e6725ec284e7945b61b2df695774eb4f28b9a43fb6ffc192efd916d49d9cb667.gif" alt="KCSC image">      ：전단중심에 대한 비틀림모멘트
 
-<img src="../../assets/0b53f4958e867c86914d51f07592bca98f6ca615a53685e0c1e6713baf8c8aa1.gif" alt="KCSC image">, <img src="../../assets/7b19eeb4cb526045a9b7313fa4dde7ccb072298de58b818c5b0624c22d3f0d65.gif" alt="KCSC image">  ：비지지구간에서의 최대, 최소 휨모멘트
+$`M_1`$, $`M_2`$  ：비지지구간에서의 최대, 최소 휨모멘트
 
 <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">       ：가상하중
 
@@ -744,13 +744,13 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img 
 
 <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">        ：전문성계수
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">       ：소요축압축강도
+$`P_u`$       ：소요축압축강도
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">       ：4.4.1에 따라 산정한 소요축압축강도
+$`P_u`$       ：4.4.1에 따라 산정한 소요축압축강도
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">       ：중도리의 경간 중간의 횡지지 소요강도를 산정하기 위한 가장 불리한 집중하중
+$`P_u`$       ：중도리의 경간 중간의 횡지지 소요강도를 산정하기 위한 가장 불리한 집중하중
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">       ：휨모멘트가 작용할 때의 집중하중 또는 반력에 대한 소요강도
+$`P_u`$       ：휨모멘트가 작용할 때의 집중하중 또는 반력에 대한 소요강도
 
 <img src="../../assets/21a50e70f72fe108c898c799555db4cbf5c6c1ee83c99005e1dee33a0a6f9677.gif" alt="KCSC image">      ：압축에 대한 탄성좌굴강도로서, 전체(휨, 비틀림, 휨비틀림)좌굴강도 <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">, 국부좌
 
@@ -786,21 +786,21 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img 
 
 <img src="../../assets/2387257be74dea3e477c7d384ac5fb2393ef7e434931f3b6919dd12aad6523c4.gif" alt="KCSC image">     ：해당 층에서 횡변위를 고려하는 방향의 모멘트골조를 구성하는 기둥의 총 수직하중
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：공칭웨브크리플링강도
+$`P_n`$       ：공칭웨브크리플링강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：4.5.5 또는 4.5.6절에 따라 산정한 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
+$`P_n`$       ：4.5.5 또는 4.5.6절에 따라 산정한 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：부재 공칭압축강도
+$`P_n`$       ：부재 공칭압축강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：지압스티프너의 공칭압축강도
+$`P_n`$       ：지압스티프너의 공칭압축강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：그루브용접공칭강도
+$`P_n`$       ：그루브용접공칭강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：모살용접공칭강도
+$`P_n`$       ：모살용접공칭강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：플레어용접공칭강도
+$`P_n`$       ：플레어용접공칭강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">       ：공칭 볼트강도
+$`P_n`$       ：공칭 볼트강도
 
 <img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">      ：공칭지압강도
 
@@ -826,9 +826,9 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 <img 
 
 <img src="../../assets/41eb16cbae45f2fc622f4a49716c2d43accace0e45f2729fccc6a72c7a4b0b6e.gif" alt="KCSC image">      ：공칭 블록전단파단강도
 
-<img src="../../assets/70d226e4119c823fc8795bae480b48fc3537a67f0e8e916fd76164743220ee17.gif" alt="KCSC image">      ：용접부의 공칭인장강도
+$`P_{n,i}`$      ：용접부의 공칭인장강도
 
-<img src="../../assets/70d226e4119c823fc8795bae480b48fc3537a67f0e8e916fd76164743220ee17.gif" alt="KCSC image">      ：횡변위가 구속된 구조물에 대해 계수하중을 적용하여 1차탄성해석으로 구한 축력
+$`P_{n,i}`$      ：횡변위가 구속된 구조물에 대해 계수하중을 적용하여 1차탄성해석으로 구한 축력
 
 <img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image">     ：타정공구직결파스너의 공칭인장강도
 
@@ -944,7 +944,7 @@ $`T_u`$       ：연결 파스너별 소요인장강도
 
 <img src="../../assets/73e1e087d5affdd689a18758a0607001b4a7ecd545cb6f63ebaa7f4b42898592.gif" alt="KCSC image">      ：재료계수의 변동계수
 
-<img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">       ：공칭전단강도
+$`V_n`$       ：공칭전단강도
 
 <img src="../../assets/762a49a1ab0e1fa9e91a7dcdc59b8f3e4cfaf08460ed47dd0b074823b50a6a49.gif" alt="KCSC image">      ：예측강도 대 실험강도 비의 변동계수
 
@@ -1222,7 +1222,7 @@ $`n`$        ：총 실험수
 
 <img src="../../assets/5a01814e01b8c481f16053a7d336318fc14418a6ef65786597ecc58801292c48.gif" alt="KCSC image">       ：파단선 상에 있는 파스너 수
 
-<img src="../../assets/5fb1cd06cfd72f3cc58f49b010ea965133e404a82120317b27d6d51ed756efd4.gif" alt="KCSC image">       ：압축을 받는 구속판요소의 중간스티프너 개수
+$`n_i`$       ：압축을 받는 구속판요소의 중간스티프너 개수
 
 <img src="../../assets/b942859715920c6d3477ed14ad8a8a596e9e688286dbb90997d79aa63324f01b.gif" alt="KCSC image">      ：스티프너를 가진 요소의 중간스티프너 개수
 
@@ -1932,7 +1932,7 @@ $$
 
 가. 해석
 
-모든 부재에 대한 소요휨강도 $`M_u`$,와 소요축강도 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 다음식에 따라 산정한다.
+모든 부재에 대한 소요휨강도 $`M_u`$,와 소요축강도 $`P_u`$는 다음식에 따라 산정한다.
 
 $$
 M_u = B_1 M_{nt} + B_2 M_{lt} \tag{4.1-5}
@@ -2916,7 +2916,7 @@ $$
 
 <img src="../../assets/473b45b29c86f5577d125c04b6e3b9c7e398627a0f2911ab2e20e3c2ae0b505d.gif" alt="KCSC image">
 
-<img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 인장일 경우나 압축일 경우 동일하게 이상적인 탄소성 응력-변형률 곡선을 취하고 평면유지의 가정하에 응력의 평형 조건이 만족되도록 산정한다. 휨과 웨브 크리플링의 조합에 대해서는 4.6.3에 따라 검토한다.
+$`M_n`$은 인장일 경우나 압축일 경우 동일하게 이상적인 탄소성 응력-변형률 곡선을 취하고 평면유지의 가정하에 응력의 평형 조건이 만족되도록 산정한다. 휨과 웨브 크리플링의 조합에 대해서는 4.6.3에 따라 검토한다.
 
 ② 직접강도법
 
@@ -3176,7 +3176,7 @@ $$
 
 ##### 4.4.5.1 지압스티프너
 
-(1) 집중하중 또는 반력 지점의 보 웨브에 부착된 지압스티프너는 압축부재로 설계하여야 한다. 집중하중 또는 반력은 스티프너에 직접 가력하며, 각 스티프너는 지압하중이 직접 스티프너에 작용될 수 있도록 플랜지의 평평한 부분에 정확하게 밀착한다. 스티프너와 웨브 사이 전단력의 전달은 4.8에 따른다. 집중하중 또는 반력의 경우, 공칭강도, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> 은 아래의 ①과 ②에 의해 산정된 값 중 작은 값으로 한다. 강도저항계수는 아래의 값을 사용한다.
+(1) 집중하중 또는 반력 지점의 보 웨브에 부착된 지압스티프너는 압축부재로 설계하여야 한다. 집중하중 또는 반력은 스티프너에 직접 가력하며, 각 스티프너는 지압하중이 직접 스티프너에 작용될 수 있도록 플랜지의 평평한 부분에 정확하게 밀착한다. 스티프너와 웨브 사이 전단력의 전달은 4.8에 따른다. 집중하중 또는 반력의 경우, 공칭강도, $`P_n`$ 은 아래의 ①과 ②에 의해 산정된 값 중 작은 값으로 한다. 강도저항계수는 아래의 값을 사용한다.
 
 <img src="../../assets/9113723302935a4ac42d82bb0f8da129db7288e4d04532f9ad2b797e71c2366f.gif" alt="KCSC image">
 
@@ -3210,7 +3210,7 @@ $$
 
 ##### 4.4.5.2 C형 단면 휨부재의 지압스티프너
 
-(1) 4.4.5.1의 요구조건을 만족하지 못하는 지압스티프너를 사용하는 양쪽 플랜지에 하중을 받는 C형단면 휨부재의 경우, 공칭강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은 식(4.4-66)에 따라 산정한다.
+(1) 4.4.5.1의 요구조건을 만족하지 못하는 지압스티프너를 사용하는 양쪽 플랜지에 하중을 받는 C형단면 휨부재의 경우, 공칭강도 $`P_n`$은 식(4.4-66)에 따라 산정한다.
 
 $$
 P_n = 0.7(P_{wc} + A_e F_{ys}) \ge P_{wc} \tag{4.4-66}
@@ -3228,7 +3228,7 @@ $$
 
 (3) 식 (4.5-24)은 다음의 제한조건 아래에서 적용가능하다.
 
-① 스티프너의 전체에 대한 지압이 요구된다. 만약 스티프너 플랜지 중 하나가 지지되지 않을 정도로 지압폭이 좁으면, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">을 50% 감소시킨다.
+① 스티프너의 전체에 대한 지압이 요구된다. 만약 스티프너 플랜지 중 하나가 지지되지 않을 정도로 지압폭이 좁으면, $`P_n`$을 50% 감소시킨다.
 
 ② 스티프너는 최소 웨브 깊이가 89 mm이고 최소 강재 두께가 0.8 mm인 C형단면 스터드 또는 트랙 부재이다.
 
@@ -3254,7 +3254,7 @@ $$
 
 #### 4.5.2 구멍이 없는 웨브의 전단강도
 
-(1) 웨브에 구멍이 없는 휨재의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은, 적용 가능한 경우, 이 절에 따라 산정한다. 1.5.4의 기하학적 적용 한계와 재료적 적용 한계를 충족하는 휨재의 경우, <img src="../../assets/5456451268774dac9542542fc5a07cdc17a44ddbc7e2981c0ed0870e6e3a0d48.gif" alt="KCSC image">은 다음과 같아야 한다.
+(1) 웨브에 구멍이 없는 휨재의 공칭전단강도 $`V_n`$은, 적용 가능한 경우, 이 절에 따라 산정한다. 1.5.4의 기하학적 적용 한계와 재료적 적용 한계를 충족하는 휨재의 경우, <img src="../../assets/5456451268774dac9542542fc5a07cdc17a44ddbc7e2981c0ed0870e6e3a0d48.gif" alt="KCSC image">은 다음과 같아야 한다.
 
 <img src="../../assets/8154ee5c40e57cda7aa10c981a72f9125753ae77b5b952ebd8c965bfb7005b63.gif" alt="KCSC image">
 
@@ -3262,7 +3262,7 @@ $$
 
 ##### 4.5.2.1 횡방향 웨브 스티프너가 없는 휨재
 
-(1) 횡방향 웨브 스티프너가 없는 휨재의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 다음과 같이 산정한다.
+(1) 횡방향 웨브 스티프너가 없는 휨재의 공칭전단강도 $`V_n`$은 다음과 같이 산정한다.
 
 ① <img src="../../assets/e2dc6aec38e2f6654b1525b5065ce4e50e7ec6da0e5661a56574f2fa6a2ae272.gif" alt="KCSC image">일 경우,
 
@@ -3310,7 +3310,7 @@ $$
 
 ##### 4.5.2.2 횡방향 웨브 스티프너가 있는 휨재
 
-(1) 횡방향 웨브 스티프너가 4.5.4의 규정을 충족하고 그 간격이 웨브 춤의 2배를 초과하지 않는 웨브의 경우, 4.5.2.1 대신에 이 절에 따라 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">을 산정할 수 있다.
+(1) 횡방향 웨브 스티프너가 4.5.4의 규정을 충족하고 그 간격이 웨브 춤의 2배를 초과하지 않는 웨브의 경우, 4.5.2.1 대신에 이 절에 따라 공칭전단강도 $`V_n`$을 산정할 수 있다.
 
 ①<img src="../../assets/55eef21b893a518199cf65e8980d12c555bfd4c0d0617ef6859ac6da9da2502f.gif" alt="KCSC image">일 경우
 
@@ -3418,7 +3418,7 @@ $$
 
 ##### 4.5.4.1 규정에 따른 횡방향 웨브 스티프너
 
-(1) 전단에 대한 횡방향 웨브 스티프너가 필요한 경우, 그 간격은 4.5.2.2절에 따라 산정하는 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">에 맞추어야 하며, <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">는 <img src="../../assets/7b5c7307185c84349dd87f5d3b0096d81f5d9efe98b4c9ae44ac0427ad086775.gif" alt="KCSC image"> 와 3.0을 초과하지 않아야 한다.
+(1) 전단에 대한 횡방향 웨브 스티프너가 필요한 경우, 그 간격은 4.5.2.2절에 따라 산정하는 공칭전단강도 $`V_n`$에 맞추어야 하며, <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">는 <img src="../../assets/7b5c7307185c84349dd87f5d3b0096d81f5d9efe98b4c9ae44ac0427ad086775.gif" alt="KCSC image"> 와 3.0을 초과하지 않아야 한다.
 
 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 웨브 면내의 한 축에 대한 실제 단면2차모멘트 <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">의 최솟값은 다음과 같이 식(4.5-18)에 따라 산정한다.
 
@@ -3460,13 +3460,13 @@ $`D`$ = 1.0 (한쌍으로 설치된 스티프너인 경우)
 
 #### 4.5.5 구멍이 없는 웨브의 웨브크리플링강도
 
-(1) 공칭웨브크리플링강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은, 식 (4.5-24) 또는 식 (4.5-25) 중에서 적용 가능한 식에 따라 산정한다. 설계강도는 표 4.5.5-1에서 4.5.5-5까지의 강도저항계수를 사용하여 산정한다.
+(1) 공칭웨브크리플링강도 $`P_n`$은, 식 (4.5-24) 또는 식 (4.5-25) 중에서 적용 가능한 식에 따라 산정한다. 설계강도는 표 4.5.5-1에서 4.5.5-5까지의 강도저항계수를 사용하여 산정한다.
 
 $$
 P_n = C t^2 F_y \sin\theta \left( 1 - C_R \sqrt{\frac{R}{t}} \right) \left( 1 + C_N \sqrt{\frac{N}{t}} \right) \left( 1 - C_h \sqrt{\frac{h}{t}} \right) \tag{4.5-24}
 $$
 
-여기서, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">: 공칭웨브크리플링강도
+여기서, $`P_n`$: 공칭웨브크리플링강도
 
 $`C`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 계수
 
@@ -3526,13 +3526,13 @@ $$
 
 <img src="../../assets/034edd48ffb137c0bc25ddbf7ef2df3f1e35e0291c72949f8c1d74cd14119798.gif" alt="KCSC image"> : 지압면 가장자리에서 부재 단부까지의 돌출 길이
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한쪽 플랜지 하중조건의 공칭    웨브크리플링 강도
+$`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한쪽 플랜지 하중조건의 공칭    웨브크리플링 강도
 
 ① 식(4.5-25)는 <img src="../../assets/8272bd0b1fe64f128e54e8a0584c4322fb35fb751c89c6df9a76a605535b3661.gif" alt="KCSC image">이고 <img src="../../assets/3ee90e69e481788b0c2fbd8032e02c1c1e287e01b7a6ab30314b43b1a08b5247.gif" alt="KCSC image">인 경우로 제한된다. 이러한 제한범위를 벗어난 <img src="../../assets/547f224ab602161cb557ba43887ba77853608f99fd7258f42fc47db70d233f0e.gif" alt="KCSC image"> 또는 <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">의 경우, <img src="../../assets/79cef422dd2ab7469eb3ea3dd8f4ecfe39ffe74343b1570061dc4c377f763ac8.gif" alt="KCSC image">이다.
 
 ② <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">의 값이 200보다 큰 휨재의 웨브에 대해서는 집중하중 또는 반력을 웨브에 직접적으로 전달하도록 적절한 조치를 한다.
 
-③ <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 상부플랜지와 하부플랜지를 연결하고 있는 하나의 견고한 웨브에 대하여, 집중하중 또는 반력에 대한 공칭강도를 나타낸다. 모자형 단면, 다중웨브 단면, C형 단면 또는 Z형 단면의 경우, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 하나의 웨브에 대한 공칭강도이므로, 총공칭강도는 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">에, 고려하는 단면의 웨브 개수를 곱하여 산정한다.
+③ $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 상부플랜지와 하부플랜지를 연결하고 있는 하나의 견고한 웨브에 대하여, 집중하중 또는 반력에 대한 공칭강도를 나타낸다. 모자형 단면, 다중웨브 단면, C형 단면 또는 Z형 단면의 경우, $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 하나의 웨브에 대한 공칭강도이므로, 총공칭강도는 $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">에, 고려하는 단면의 웨브 개수를 곱하여 산정한다.
 
 가. 한쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5$`h`$ 이상인 조건으로 정의한다.
 
@@ -3638,15 +3638,15 @@ $$
 
 ##### 4.6.1.2 압축력과 휨을 받는 부재
 
-(1) 소요강도 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">, <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image">, <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">는 4.1.1에 따라 산정한다. 식 (4.6-4)의 각 항의 비는 1.0을 초과하지 않아야 한다.
+(1) 소요강도 $`P_u`$, <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image">, <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">는 4.1.1에 따라 산정한다. 식 (4.6-4)의 각 항의 비는 1.0을 초과하지 않아야 한다.
 
-유효단면적이 감소되지 않는 1축대칭 비구속 L형 단면 또는 <img src="../../assets/d463801c19943f4d09095cce6335fbe70dd44ced7d9ef139bd28629b8386fd79.gif" alt="KCSC image">인 단면의 경우에는 <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">를 소요휨강도만으로 취할 수 있다. 그 밖의 L형 단면이나 항복응력 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에서의 유효단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">가 원단면적 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> 미만인 1축 대칭 비구속 L형 단면 또는 <img src="../../assets/c0d435c69c28bde1c25286ab5655d0d19379479e8027655d7c909bf18fd9986b.gif" alt="KCSC image">인 단면의 경우에는 <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">를 소요휨강도 또는 소요휨강도에 <img src="../../assets/ae999a4f7ee0c4756eb1b489073cff6183726ef6aed39218d942ac082d027058.gif" alt="KCSC image">을 더한 값 중에서 허용되는  <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">의 값이 더 작아지는 쪽으로 한다.
+유효단면적이 감소되지 않는 1축대칭 비구속 L형 단면 또는 <img src="../../assets/d463801c19943f4d09095cce6335fbe70dd44ced7d9ef139bd28629b8386fd79.gif" alt="KCSC image">인 단면의 경우에는 <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">를 소요휨강도만으로 취할 수 있다. 그 밖의 L형 단면이나 항복응력 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에서의 유효단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">가 원단면적 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> 미만인 1축 대칭 비구속 L형 단면 또는 <img src="../../assets/c0d435c69c28bde1c25286ab5655d0d19379479e8027655d7c909bf18fd9986b.gif" alt="KCSC image">인 단면의 경우에는 <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image">를 소요휨강도 또는 소요휨강도에 <img src="../../assets/ae999a4f7ee0c4756eb1b489073cff6183726ef6aed39218d942ac082d027058.gif" alt="KCSC image">을 더한 값 중에서 허용되는  $`P_u`$의 값이 더 작아지는 쪽으로 한다.
 
 $$
 \frac{P_u}{\phi_c P_n} + \frac{M_{ux}}{\phi_b M_{nx}} + \frac{M_{uy}}{\phi_b M_{ny}} \le 1.0 \tag{4.6-4}
 $$
 
-여기서, <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image"> : 4.1.1에 따라 산정한 소요축압축강도
+여기서, $`P_u`$ : 4.1.1에 따라 산정한 소요축압축강도
 
 <img src="../../assets/1019e741cc4edee917b6d8f76db40d9618e61d674228c709f4ca00ec07cdecbc.gif" alt="KCSC image">: 4.3장에 따라 산정한 설계축압축강도
 
@@ -3702,7 +3702,7 @@ $`V_u`$ : 소요전단강도
 
 #### 4.6.3 휨과 웨브크리플링이 조합된 부재
 
-(1) 휨과 집중하중 또는 반력을 받는 횡방향 스티프너가 없는 웨브는 소요휨강도 $`M_u`$와 집중하중 또는 반력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">가 <img src="../../assets/de20a44ae242c7d5b322a4ec641f8956c8110a8f24c7aa60812d0229ee4d415f.gif" alt="KCSC image">와 <img src="../../assets/f310663dafdb174658c6c5aae423c655b47d9fe8d1c4f0a7a8f501004747f6b5.gif" alt="KCSC image">를 충족하도록 설계하여야 한다. 추가로 다음의 ①, ②, ③의 요구사항도 만족하여야 한다.
+(1) 휨과 집중하중 또는 반력을 받는 횡방향 스티프너가 없는 웨브는 소요휨강도 $`M_u`$와 집중하중 또는 반력 $`P_u`$가 <img src="../../assets/de20a44ae242c7d5b322a4ec641f8956c8110a8f24c7aa60812d0229ee4d415f.gif" alt="KCSC image">와 <img src="../../assets/f310663dafdb174658c6c5aae423c655b47d9fe8d1c4f0a7a8f501004747f6b5.gif" alt="KCSC image">를 충족하도록 설계하여야 한다. 추가로 다음의 ①, ②, ③의 요구사항도 만족하여야 한다.
 
 ① 횡방향 스티프너가 없는 단일  웨브 단면에 대해서는, 다음과 같이 식(4.6-7)을 만족하여야 한다.
 
@@ -3762,9 +3762,9 @@ $`R`$  : 안쪽 구부림 반지름
 
 이 절에서는 다음 기호를 적용한다.
 
-<img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image"> : 휨모멘트가 작용할 때의 집중하중 또는 반력에 대한 소요강도
+$`P_u`$ : 휨모멘트가 작용할 때의 집중하중 또는 반력에 대한 소요강도
 
-$`M_u`$ : 집중하중 또는 반력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">의 작용점 또는 그 부근에서의 소요휨강도
+$`M_u`$ : 집중하중 또는 반력 $`P_u`$의 작용점 또는 그 부근에서의 소요휨강도
 
 <img src="../../assets/a1ca4c5ccfc4dfd8fe663f738a867943588a334775111194d92dcacef2bde349.gif" alt="KCSC image"> : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 설계웨브크리플링강도
 
@@ -3772,7 +3772,7 @@ $`M_u`$ : 집중하중 또는 반력 <img src="../../assets/d0790dac4563d1ffdc5d
 
 <img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image"> : 축력이 없을 때 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image"> 로 하여 4.4.3에 따라 도심축 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">에 대하여 산정     한 공칭휨강도
 
-<img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한, 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
+$`P_n`$ : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한, 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 공칭웨브크리플링강도
 
 <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image"> : 4.4.2에 정의된 공칭 전체휨좌굴응력
 
@@ -3958,7 +3958,7 @@ $$
 
 (3) 휨과 비틀림의 조합에 대한 부재 설계
 
-휨과 비틀림을 동시에 받는 부재들에 대한 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 식 (4.6-10)에 따라 계산된 저감계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 적용하여 저감한다.
+휨과 비틀림을 동시에 받는 부재들에 대한 공칭휨강도 $`M_n`$은 식 (4.6-10)에 따라 계산된 저감계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 적용하여 저감한다.
 
 ##### 4.7.6.2 부재의 강도: 특정 단면과 시스템의 연계성
 
@@ -4308,9 +4308,9 @@ $$
 
 ##### 4.8.2.1 맞댐 접합부의 그루브용접
 
-(1) 한쪽 또는 양쪽에서 용접하는 맞댐 접합부의 그루브용접의 공칭강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 강도저항계수는 해당하는 항 ① 또는 ②에 따라 결정한다.
+(1) 한쪽 또는 양쪽에서 용접하는 맞댐 접합부의 그루브용접의 공칭강도 $`P_n`$과 강도저항계수는 해당하는 항 ① 또는 ②에 따라 결정한다.
 
-① 유효면적에 수직으로 작용하는 인장 또는 압축에 대한 공칭강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은 식 (4.8-1)에 따라 산정한다.
+① 유효면적에 수직으로 작용하는 인장 또는 압축에 대한 공칭강도 $`P_n`$은 식 (4.8-1)에 따라 산정한다.
 
 $$
 P_n = L t_e F_y \tag{4.8-1}
@@ -4332,7 +4332,7 @@ $$
 
 <img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 그루브용접의 공칭강도
+여기서, $`P_n`$ : 그루브용접의 공칭강도
 
 $`L`$  : 용접길이
 
@@ -4472,7 +4472,7 @@ $$
 
 ③ 인장
 
-가. 각각의 집중하중을 받는 박판과 지지부재를 접합하는 아크점용접부에서 들어 올리는 공칭인장강도 <img src="../../assets/70d226e4119c823fc8795bae480b48fc3537a67f0e8e916fd76164743220ee17.gif" alt="KCSC image">는 식 (4.8-11)와 식 (4.8-22)중에서 작은 값으로 산정한다.
+가. 각각의 집중하중을 받는 박판과 지지부재를 접합하는 아크점용접부에서 들어 올리는 공칭인장강도 $`P_{n,i}`$는 식 (4.8-11)와 식 (4.8-22)중에서 작은 값으로 산정한다.
 
 $$
 P_{nt} = \frac{\pi d_e^2}{4} F_{xx} \tag{4.8-11}
@@ -4740,7 +4740,7 @@ $$
 
 <img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">, <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> : <img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image">과 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image">에 해당하는 각 접합의 공칭전단강도
 
-③ 추가적으로 t &gt; 2.54mm인 경우, ①과 ②에 따라 결정된 공칭 강도는 다음의 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> 값을 초과하지 않아야 한다.
+③ 추가적으로 t &gt; 2.54mm인 경우, ①과 ②에 따라 결정된 공칭 강도는 다음의 $`P_n`$ 값을 초과하지 않아야 한다.
 
 $$
 P_n = 0.75 t_w L F_{xx} \tag{4.8-27}
@@ -4748,7 +4748,7 @@ $$
 
 <img src="../../assets/b87d0410595eebfaf140e3a85ce9fdb85fc825f526033f9840111a7097f9223a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 모살용접공칭강도
+여기서, $`P_n`$ : 모살용접공칭강도
 
 $`L`$ : 모살용접 길이
 
@@ -4822,7 +4822,7 @@ $$
 
 <img src="../../assets/b87d0410595eebfaf140e3a85ce9fdb85fc825f526033f9840111a7097f9223a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 플레어 그루브용접 공칭강도
+여기서, $`P_n`$ : 플레어 그루브용접 공칭강도
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 그림 4.8-14에서 4.8-16 까지에 나타낸 접합판 두께
 
@@ -5270,7 +5270,7 @@ $`d`$ : 박히는 쪽 표면에서 측정한 파스너의 지름, 파스너의 �
 
 <img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 공칭빠짐강도
 
-<img src="../../assets/70d226e4119c823fc8795bae480b48fc3537a67f0e8e916fd76164743220ee17.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 공칭인장강도
+$`P_{n,i}`$ : 타정공구직결파스너 하나당 공칭인장강도
 
 <img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image"> : 타정공구직결파스너의 공칭인장강도
 
@@ -5784,7 +5784,7 @@ $$
 I_{eff} = I_a (M_d / M) \le I_a \tag{4.10-1}
 $$
 
-여기서, $`M_d`$ : 4.4장의 직접강도법에서 정의된 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">, 단 모든 수식에서 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를 <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image">으로 치환한다.
+여기서, $`M_d`$ : 4.4장의 직접강도법에서 정의된 공칭휨강도 $`M_n`$, 단 모든 수식에서 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를 <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image">으로 치환한다.
 
 <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image"> : 고려하는 부재의 사용하중에 의한 모멘트 <img src="../../assets/104a35165d4ea3b4596bea65285f7fc22195c8af825f877d68cce634751ee5ae.gif" alt="KCSC image">
 
