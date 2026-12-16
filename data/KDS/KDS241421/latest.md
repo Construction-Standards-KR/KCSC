@@ -7000,7 +7000,7 @@ $`F_u`$ = 받침점 반력
 
 ① 기둥에서 기초로 힘과 모멘트의 전달은 그림 4.7-7(b)에서와 같이 채움 콘크리트와 이에 따른 마찰력을 통한 압축력 <img src="../../assets/8934838603c7030861c95f8c3dcda2c9541c6ba0ad1e29ad4b01b2167d220f20.gif" alt="KCSC image">, <img src="../../assets/b749b1183942b1b1ea26693ab5c79951f7137fedf15edbfb099b360b39a35795.gif" alt="KCSC image">, <img src="../../assets/f7693be596bbde6107bab1edee66ec18cdd34d2fa222cd4c525e8f1625413a66.gif" alt="KCSC image">로 이루어진다고 가정해도 좋다. 이 모델에서 <img src="../../assets/8fe6b6dd2642a4b5aad72eabf5e6b297d89eb56dd9ce3922e20c30c469c98f04.gif" alt="KCSC image">이어야 한다.
 
-② 마찰계수 <img src="../../assets/216511abe821a4fc55062a09f580a22eca62a016233ae738542e405ef60f61ff.gif" alt="KCSC image">는 0.3보다 크게 취해서는 안 된다.
+② 마찰계수 $`\mu`$는 0.3보다 크게 취해서는 안 된다.
 
 ③ 다음에 대해 특별히 고려하여야 한다.
 

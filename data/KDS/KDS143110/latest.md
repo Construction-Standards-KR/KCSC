@@ -308,9 +308,9 @@ $`d`$ : 핀직경(mm)
 
 (1) 압축력을 받는 판요소의 단면은 비세장판 단면 및 세장판 단면으로 구분된다.
 
-①  비세장판 단면 : 압축 판요소의 폭두께비 $`\lambda`$가 표 4.2-2의 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하지 않는 비세장판요소의 단면 ($`\lambda`$<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">)
+①  비세장판 단면 : 압축 판요소의 폭두께비 $`\lambda`$가 표 4.2-2의 $`\lambda_r`$를 초과하지 않는 비세장판요소의 단면 ($`\lambda`$<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">$`\lambda_r`$)
 
-②  세장판 단면  : 단면을 구성하는 요소 중 하나 이상의 압축 판요소의 폭두께비 $`\lambda`$가 표 4.2-2의 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하는 세장판요소인 단면 ($`\lambda`$<img src="../../assets/2607d888b8460b84b1d9a8baea15e78a1a721540d5495670bb997ef1ddf1944d.gif" alt="KCSC image"><img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">)
+②  세장판 단면  : 단면을 구성하는 요소 중 하나 이상의 압축 판요소의 폭두께비 $`\lambda`$가 표 4.2-2의 $`\lambda_r`$를 초과하는 세장판요소인 단면 ($`\lambda`$<img src="../../assets/2607d888b8460b84b1d9a8baea15e78a1a721540d5495670bb997ef1ddf1944d.gif" alt="KCSC image">$`\lambda_r`$)
 
 ###### 4.2.1.1.1 자유돌출판(비구속판요소)
 
@@ -662,7 +662,7 @@ $$
 
 $`\lambda`$ : 4.2.1에서 정의된 부재의 폭두께비
 
-<img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image"> : 표 4.2-2에서 정의된 부재의 한계 폭두께비
+$`\lambda_r`$ : 표 4.2-2에서 정의된 부재의 한계 폭두께비
 
 $$
 F_{el} = \left(c_2 \frac{\lambda_r}{\lambda}\right)^2 F_y \tag{4.2-22}
@@ -2128,7 +2128,7 @@ $$
 
 여기서,
 
-<img src="../../assets/4886b1a8a93740eb45db8821da1e6990a2ba39322f81fc69f8c714d05f9c13c1.gif" alt="KCSC image">는 <img src="../../assets/e0538aa6c5ac7be945462fbadb3df9986cb034c7e3b667d612927664ebe02358.gif" alt="KCSC image">에 의해 표현되는 비조밀 웨브에 대한 세장비에 관한 한계치를 의미하며, 다음과 같이 산정된다.
+$`\lambda_{rw}`$는 <img src="../../assets/e0538aa6c5ac7be945462fbadb3df9986cb034c7e3b667d612927664ebe02358.gif" alt="KCSC image">에 의해 표현되는 비조밀 웨브에 대한 세장비에 관한 한계치를 의미하며, 다음과 같이 산정된다.
 
 수평보강재가 있는 단면의 경우,
 
@@ -3568,7 +3568,7 @@ $$
 
 ###### 4.3.3.2.1.4 접근 및 배수
 
-(1) 박스단면의 접근구멍은 응력이 작은 곳의 하부플랜지에 위치시켜야 한다. 접근구멍이 플랜지 응력에 미치는 영향을 모든 한계상태에 대해 조사하여 필요 시 구멍을 보강해야 한다. 압축을 받는 박스플랜지에 있는 접근구멍의 경우, 강도한계상태에서 구멍이 있는 면의 남아 있는 플랜지의 공칭휨강도는 4.3.3.1.8.2(2)의 규정에 따라 결정해야 한다. 이 때 <img src="../../assets/add2df6a86514ab93d5ffca010e888d39bf1b1eefd0d7f27775e5546ea805e7c.gif" alt="KCSC image">는 구멍이 있는 면의 플랜지 투영폭을 보강을 포함한 플랜지 두께로 나눈 값으로 적용한다. 박스단면의 내측에 통풍과 배수를 위한 규정을 두어야 한다.
+(1) 박스단면의 접근구멍은 응력이 작은 곳의 하부플랜지에 위치시켜야 한다. 접근구멍이 플랜지 응력에 미치는 영향을 모든 한계상태에 대해 조사하여 필요 시 구멍을 보강해야 한다. 압축을 받는 박스플랜지에 있는 접근구멍의 경우, 강도한계상태에서 구멍이 있는 면의 남아 있는 플랜지의 공칭휨강도는 4.3.3.1.8.2(2)의 규정에 따라 결정해야 한다. 이 때 $`\lambda_i`$는 구멍이 있는 면의 플랜지 투영폭을 보강을 포함한 플랜지 두께로 나눈 값으로 적용한다. 박스단면의 내측에 통풍과 배수를 위한 규정을 두어야 한다.
 
 ###### 4.3.3.2.2 단면비 요구조건
 
@@ -3952,7 +3952,7 @@ $$
 
 여기서,
 
-<img src="../../assets/add2df6a86514ab93d5ffca010e888d39bf1b1eefd0d7f27775e5546ea805e7c.gif" alt="KCSC image"><img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">압축플랜지의 세장비<img src="../../assets/39f49c2cf12445171ca6b422ecc661174fd662759654847497f870ee0c36d30f.gif" alt="KCSC image">                          (4.3-272)
+$`\lambda_i`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">압축플랜지의 세장비<img src="../../assets/39f49c2cf12445171ca6b422ecc661174fd662759654847497f870ee0c36d30f.gif" alt="KCSC image">                          (4.3-272)
 
 $$
 \lambda_{p}=0.57\sqrt{\frac{Ek}{F_{yc}\Delta}} \tag{4.3-273}

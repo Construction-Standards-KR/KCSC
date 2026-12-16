@@ -304,7 +304,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/ad4ab924d942dfa575e11ccb81e329ead5350307e3864e5ecfd41d14d048549d.gif" alt="KCSC image">   : 식 (16.5-7)로 구한 설계변위시 면진시스템 유효감쇠
 
-·  <img src="../../assets/7898fd80f604afa7321e05e7e68de8a29216a3046f2c516f24c5866b271ac341.gif" alt="KCSC image">  : 식 (16.5-2)로 구한 개개 면진장치의 유효감쇠
+·  $`\beta_{eff}`$  : 식 (16.5-2)로 구한 개개 면진장치의 유효감쇠
 
 ·  <img src="../../assets/4b093a08b4f54f0b4591db0be60252b44f4df84cff85c1db03d59510eade0213.gif" alt="KCSC image">   : 식 (16.5-8)로 구한 최대변위 시 면진시스템 유효감쇠
 
@@ -2178,7 +2178,7 @@ $$
 
 ③ 하중－변위특성의 결정
 
-개개 면진장치의 유효강성 <img src="../../assets/49fab8bf7ab4d11b68f4bde7d5812c6009a77fa847ee532c3b360cecd155b324.gif" alt="KCSC image">와 유효감쇠 <img src="../../assets/7898fd80f604afa7321e05e7e68de8a29216a3046f2c516f24c5866b271ac341.gif" alt="KCSC image">는 장치원형 시험 결과에 기초하여 다음의 각 가력 사이클에 대하여 산정한다.
+개개 면진장치의 유효강성 <img src="../../assets/49fab8bf7ab4d11b68f4bde7d5812c6009a77fa847ee532c3b360cecd155b324.gif" alt="KCSC image">와 유효감쇠 $`\beta_{eff}`$는 장치원형 시험 결과에 기초하여 다음의 각 가력 사이클에 대하여 산정한다.
 
 $$
 k_{eff} = \frac{\left| F^+ \right| + \left| F^- \right|}{\left| \Delta^+ \right| + \left| \Delta^- \right|} \tag{16.5-1}

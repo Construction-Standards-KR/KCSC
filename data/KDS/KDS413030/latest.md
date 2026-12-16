@@ -1418,7 +1418,7 @@ $`\lambda`$,<img src="../../assets/3e6323b3d4669e547770b0446c09626dca73e566499bb
 
 <img src="../../assets/69d7df623ad2c16658d8193ea4ad645acce478d9968721d83083dbe19c2a6586.gif" alt="KCSC image">:압축변형률계수를 산정하기 위한 계수(세장비)
 
-<img src="../../assets/216511abe821a4fc55062a09f580a22eca62a016233ae738542e405ef60f61ff.gif" alt="KCSC image">        ：강재의 프와송비 = 0.3
+$`\mu`$        ：강재의 프와송비 = 0.3
 
 <img src="../../assets/da7cc97fca5f871f0730344d02b628b696bc5fd82cbcae772365b1fb63cf58e1.gif" alt="KCSC image">      ：웨브의 응력구배
 
@@ -5968,7 +5968,7 @@ $`E`$ : 강재의 탄성계수
 
 $`t_{\ddagger}`$ : 균일압축을 받는 구속판요소의 두께
 
-<img src="../../assets/216511abe821a4fc55062a09f580a22eca62a016233ae738542e405ef60f61ff.gif" alt="KCSC image"> : 강재의 푸아송비
+$`\mu`$ : 강재의 푸아송비
 
 (2) 사용성 검토
 
@@ -6532,7 +6532,7 @@ $`i`$ :  스티프너 "i"에 대한 표시
 
 $`\lambda`$ : 세장비
 
-<img src="../../assets/216511abe821a4fc55062a09f580a22eca62a016233ae738542e405ef60f61ff.gif" alt="KCSC image"> : 강재의 푸아송비
+$`\mu`$ : 강재의 푸아송비
 
 $`\rho`$ : 감소계수
 

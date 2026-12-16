@@ -570,9 +570,9 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`\lambda`$          :       판요소의 폭두께비
 
-● <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">        :       조밀판요소에 대한 폭두께비 한계값
+● $`\lambda_p`$        :       조밀판요소에 대한 폭두께비 한계값
 
-● <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">        :       비조밀판요소에 대한 폭두께비 한계값
+● $`\lambda_r`$        :       비조밀판요소에 대한 폭두께비 한계값
 
 ● $`\nu`$          :       포아송비
 
