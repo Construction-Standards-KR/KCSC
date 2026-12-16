@@ -84,7 +84,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·<img src="../../assets/a71107019986eb46e2257772314bf77769f6bb3ee8db8d93e094c111270aac7d.gif" alt="KCSC image">   :파괴확률 (1.2, 4.1.6)
 
-·<img src="../../assets/f5ca7ea3e8a2d5c45565ed7d9fc459ece50ce50bb1c1314eb467b14f4dae7aea.gif" alt="KCSC image">    :하중계수를 고려한 총 설계하중효과 (4.1.5)
+·$`Q`$    :하중계수를 고려한 총 설계하중효과 (4.1.5)
 
 ·<img src="../../assets/9ab2c4bc3b95f6c58fa7eae440454407fcab20c5bdf12770c19ae0f225f0a630.gif" alt="KCSC image">    :각 하중의 하중효과 (4.1.5)
 
@@ -154,7 +154,7 @@ $$
 
 여기서,
 
-<img src="../../assets/f5ca7ea3e8a2d5c45565ed7d9fc459ece50ce50bb1c1314eb467b14f4dae7aea.gif" alt="KCSC image">     = 하중계수를 고려한 총 설계하중효과
+$`Q`$     = 하중계수를 고려한 총 설계하중효과
 
 <img src="../../assets/dc8ad10af69074aa1c4c5090d1b7554b23777cd40c87f25e6c1dca6f45f3619c.gif" alt="KCSC image">      = 하중계수 : 하중효과에 곱하는 통계기반 계수
 

@@ -360,7 +360,7 @@ captured_blocks_sha256: "ebbaa33872683490eb2001eabe959e286424f989e3a0a752cd2c164
 
 <img src="../../assets/0322611b631e24e8448cd1e2619774deb852ded333cd4d657a6099b55bd75374.gif" alt="KCSC image">……………………………………………………………… (4.1.-1)
 
-여기서, <img src="../../assets/f5ca7ea3e8a2d5c45565ed7d9fc459ece50ce50bb1c1314eb467b14f4dae7aea.gif" alt="KCSC image"> : 유량 (㎥/s),  $`c`$ : 유량계수, $`L`$ : 물넘이 웨어의 유효길이 (m)
+여기서, $`Q`$ : 유량 (㎥/s),  $`c`$ : 유량계수, $`L`$ : 물넘이 웨어의 유효길이 (m)
 
 <img src="../../assets/80fc448e4c9ea27d9b6ef3aadfa686d8045781f9a1ef6bcf602af33fb7f26194.gif" alt="KCSC image"> : 접근속도수두를 포함한 물넘이 마루부에서의 총수두(m)
 

@@ -1054,7 +1054,7 @@ $$
 
 $`H_i`$     =터널앵커부의 활동저항력(kN)
 
-<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">     =<img src="../../assets/2638d56b87d77968c1095b2dac713a41ae21ad237c87208693987321fa136be5.gif" alt="KCSC image">
+$`\bar{u}`$     =<img src="../../assets/2638d56b87d77968c1095b2dac713a41ae21ad237c87208693987321fa136be5.gif" alt="KCSC image">
 
 $`W_c`$     =구체 중량(kN)
 

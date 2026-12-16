@@ -454,7 +454,7 @@ $$
 
 여기서,  <img src="../../assets/55a301f9e7df56537cfb0573d45c4097b477c2d4afe5443d8d58a67205f25204.gif" alt="KCSC image"> : 저판밑면으로부터 외수위까지의 높이(m)
 
-<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image"> : 수로 1m당 중량 (kN/m)
+$`\bar{u}`$ : 수로 1m당 중량 (kN/m)
 
 <img src="../../assets/8c6269b23153495c4b2d39465f005ea425983add72af122971dc4946c1f79688.gif" alt="KCSC image"> : 수로외측폭 (m)
 
