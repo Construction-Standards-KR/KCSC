@@ -42,7 +42,7 @@ captured_blocks_sha256: "ba640cbc78d86878b3a61da443345389163524aab7c7c9b92812f90
 
 · $`f_{ck}`$: 콘크리트 설계기준강도(MPa)
 
-· <img src="../../assets/1b22f2c09a7560bbdefd9ef39c85dbcf50a702fb4a756713607696e040cb220e.gif" alt="KCSC image"> : 콘크리트의 평균 압축강도(<img src="../../assets/da54257d8a4cf16b97eaa41c30cedbfefed522e8d02870ffd9974aebe5c62563.gif" alt="KCSC image">, MPa)
+· $`f_{cu}`$ : 콘크리트의 평균 압축강도($`=f_{ck}+S`$, MPa)
 
 · H : 댐 높이(m)
 
@@ -216,7 +216,7 @@ captured_blocks_sha256: "ba640cbc78d86878b3a61da443345389163524aab7c7c9b92812f90
 
 · 탄성계수   =  <img src="../../assets/53c5e50562c07beb52a1894db0dbec27a0dac7b5073371ff2dfa52c055731493.gif" alt="KCSC image">(MPa)
 
-식에서, <img src="../../assets/126995c6259089ff7e41929e86061075b88c93ed909a597cadc4763362d93a7c.gif" alt="KCSC image"> : 콘크리트의 평균 압축강도(<img src="../../assets/da54257d8a4cf16b97eaa41c30cedbfefed522e8d02870ffd9974aebe5c62563.gif" alt="KCSC image">, MPa)
+식에서, <img src="../../assets/126995c6259089ff7e41929e86061075b88c93ed909a597cadc4763362d93a7c.gif" alt="KCSC image"> : 콘크리트의 평균 압축강도($`=f_{ck}+S`$, MPa)
 
 $`f_{ck}`$: 콘크리트 설계기준강도(MPa)
 

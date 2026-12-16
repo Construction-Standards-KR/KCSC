@@ -402,7 +402,7 @@ $$
 
 $`L`$ : 층고(mm)
 
-<img src="../../assets/6e963dc977add25de7ea58fd542a75243159eb86ff8c2e1300366a4419346fee.gif" alt="KCSC image"> : 횡방향으로 구속된 골조에 대해 계산한 휨평면에 대한 유효길이계수
+$`K_1`$ : 횡방향으로 구속된 골조에 대해 계산한 휨평면에 대한 유효길이계수
 
 식 (4.5-5)의 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">은 1차해석에 의한 <img src="../../assets/b13e60c2ce9041695e68409ade1998b62bccde1c752f8b2e3b43f261ee6c897b.gif" alt="KCSC image">으로 적용될 수 있다.
 

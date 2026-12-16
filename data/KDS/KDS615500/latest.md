@@ -843,7 +843,7 @@ t  : 일 운전시간(h/d)
 
 Q : 유입찌꺼기(슬러지)량(m3/hr)
 
-d : 유입찌꺼기(슬러지) 농도(mg/<img src="../../assets/2ac0986a85a3dbdcdef39891839fce1a6acd448ccb081b65f53bf19eb10344c8.gif" alt="KCSC image">)
+d : 유입찌꺼기(슬러지) 농도(mg/$`i`$)
 
 q : 스크류 1본당 처리량(kg･DS/hr･본)
 

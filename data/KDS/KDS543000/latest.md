@@ -72,9 +72,9 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 · $`H`$ : 댐 높이(m)
 
-· <img src="../../assets/5c2ea6765c0e32305a17707fc4ab2872d521cee414aac7d8497e4356d7d5cbae.gif" alt="KCSC image"> : 여수로 형식에 의한 안전고(m)
+· $`h_a`$ : 여수로 형식에 의한 안전고(m)
 
-· <img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+· $`h_e`$ : 지진에 의한 파랑고(m)
 
 · $`H_f`$ : 여유고(m)
 
@@ -494,9 +494,9 @@ $$
 
 $`R`$ : 물결의 처오름 높이를 포함한 파랑고(m)
 
-<img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+$`h_e`$ : 지진에 의한 파랑고(m)
 
-<img src="../../assets/5c2ea6765c0e32305a17707fc4ab2872d521cee414aac7d8497e4356d7d5cbae.gif" alt="KCSC image"> : 여수로 형식에 의한 안전고(m)
+$`h_a`$ : 여수로 형식에 의한 안전고(m)
 
 (수문이 있을 경우 0.5m, 수문이 없을 경우 0m)
 
@@ -532,7 +532,7 @@ $$
 h_e = \frac{K_h \cdot \tau}{2\pi} \sqrt{g H_0} \tag{4.2-6}
 $$
 
-식에서,       <img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+식에서,       $`h_e`$ : 지진에 의한 파랑고(m)
 
 $`K_h`$ : 설계진도(상시만수위시의 수평지진계수)
 

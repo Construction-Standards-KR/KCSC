@@ -786,7 +786,7 @@ $$
 
 여기서, $`C_d`$  ：지진하중에 대한 변위산정계수
 
-<img src="../../assets/178d8c055378b86b4881cda965dc2dc0bb8b7273f34b116f089b165a0bca705c.gif" alt="KCSC image"> ：ALC 전단벽체의 높이 (mm)
+$`h_w`$ ：ALC 전단벽체의 높이 (mm)
 
 <img src="../../assets/8369735b20e3b69e7e3521aa5087842ec3e6babb0b217f9d6430f0afec00595c.gif" alt="KCSC image"> ：ALC 전단벽체의 길이(mm)
 
