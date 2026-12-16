@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_d = G \\cdot \\frac{\\alpha \\cdot \\pi \\cdot D'^6}{512 \\cdot n \\cdot t_i^3}"
+}

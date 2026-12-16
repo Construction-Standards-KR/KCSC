@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "v_{z,d} = \\sum \\frac{F_{z,d} \\cdot t_i}{A_1} (\\frac{1}{5 \\cdot G \\cdot S_1^2} + \\frac{1}{E_b})"
+}

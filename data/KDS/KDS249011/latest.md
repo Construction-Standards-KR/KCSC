@@ -612,7 +612,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (2) 중간보, 지지보, 단부보, 용접 이음 등 모든 부재의 피로설계에 대하여 활하중 응력범위는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/d94354d753fcd957d41e23bd94c077b58f811286ec27fa260c6c77dcfed72243.gif" alt="DELTA f LEQ  { 1} over {2 } DELTA F_TH">  (4.1-1)
+$$
+\Delta f\le \frac{1}{2}\Delta F_{TH} \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/a771a0e82069a153c074f76c92f4e9fd84248fef169ffbabb0e3fb3777d33ce4.gif" alt="DELTA f ">는 수직하중과 수평하중이 동시에 작용한 상태에서 계산된 활하중 응력범위이고, <img src="../../assets/7075b0874f3d834517d88d62be69427014f51ba8b434aa9367739eac6a8e4599.gif" alt="DELTA F_TH">는  KDS 14 31 20(표 4.1-3)에서 피로 상세범주에 해당하는 일정 피로 진폭 한계값이다.
 
@@ -674,7 +676,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 받침이 부분적 또는 전체적으로 마찰로 지지되는 경우에는 극한한계상태에서 다음의 관계식에 따라 미끄럼에 대한 안전이 확인되어야 한다.
 
-<img src="../../assets/a2339a3032ffb0a454c2e2495bee55252e137c32aa61203a3013a5b7e9bdde0b.gif" alt="V  _{Sd}  LEQ V  _{Rd}">     (4.2-1)
+$$
+V_{Sd}\le V_{Rd} \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/9a606e5d8484b29dfab0f487c7047085ecc0a3183aa724d582a93654fe45164a.gif" alt="V  _{Sd}">     = 전단하중효과(N)
 
@@ -702,7 +706,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 이동량은 일반적으로 다음 식을 따른다.
 
-<img src="../../assets/80cb37448c6fec455c95716b4747cd5eaac6f8ed6b538a9305567e6802e3ec9e.gif" alt="TRIANGLE l= TRIANGLE l  _{t} + TRIANGLE l  _{r} + TRIANGLE l  _{s} + TRIANGLE l  _{c}">      (4.2-2)
+$$
+\Delta l=\Delta l_t+\Delta l_r+\Delta l_s+\Delta l_c \tag{4.2-2}
+$$
 
 여기서,  <img src="../../assets/f2287e2ef47883700b3ffcf590a356f04dfb9583a594be220245dfe3e7af18e0.gif" alt="TRIANGLE l  _{t}">    = 온도변화에 의한 이동량(<img src="../../assets/e12cab29565994c56ea4f406bea59016f9b34531de590750db671a4cc5bfdbd1.gif" alt=" TRIANGLE T`·` alpha `·`l">)(mm)
 
@@ -758,9 +764,13 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (3) 다수의 받침이 배치되었을 때 일부 받침에 발생될 수 있는 역반력은 다른 받침들의 반력으로 상쇄된다. 이 때 마찰계수 산정 시 정밀한 조사 결과가 있는 경우에는 이를 따르고, 일반적인 경우에는 아래 식을 따른다.
 
-<img src="../../assets/419f04d9d9567851b7e88bb13c963295416ff4dbe64f1ef98fbde4fe8453e078.gif" alt="mu   _{a} =0.5 mu   _{max} (1+ alpha )">     (4.2-3)
+$$
+\mu_a=0.5\mu_{max}(1+\alpha) \tag{4.2-3}
+$$
 
-<img src="../../assets/2c48c19509317b033839f1ec675e2521e4d0e30ed8f9f42866858167f3cb774d.gif" alt="mu   _{r} =0.5 mu   _{max} (1- alpha )">     (4.2-4)
+$$
+\mu_r=0.5\mu_{max}(1-\alpha) \tag{4.2-4}
+$$
 
 여기서,  <img src="../../assets/581aa854137de469ec48f8ed12fbd46199935ad92685c706815fceaaae1f869d.gif" alt="mu   _{a}">      = 역마찰계수(adverse coefficient of friction)
 
@@ -798,11 +808,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (1) 탄성받침의 수직 압축강성은 다음과 같이 표현된다.
 
-<img src="../../assets/100f7ca8adec972188fbb2e8d530619c368e4a680d19e8bc10c187bdf0445893.gif" alt="K  _{V} = {E  _{c} `·`A} over {T  _{r}}">    (4.2-5)
+$$
+K_V=\frac{E_c\cdot A}{T_r} \tag{4.2-5}
+$$
 
 (2) 탄성받침의 수평 전단강성은 다음과 같이 표현된다.
 
-<img src="../../assets/aec32e55b4bb81a5e0debfd589062473d3bdafdfd7ae8d4736000807ea91553d.gif" alt="K  _{h} =G {A} over {T  _{r}}">     (4.2-6)
+$$
+K_h=G\frac{A}{T_r} \tag{4.2-6}
+$$
 
 여기서, <img src="../../assets/8f8181c08b5d843031554ce44d12afef358b42b49875476d36d5b84315160e3f.gif" alt="A">      = 탄성받침의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
@@ -870,7 +884,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 받침의 어느 지점에서든, 설계하중에 의한 변형률의 합은 다음 식으로 계산할 수 있다.
 
-<img src="../../assets/962d61df760d8c233f6e0d990e308d2696942c402dad5d0fc3d17d6fa87fd5e2.gif" alt="epsilon   _{t,d} =K  _{L} ( epsilon   _{c,d} + epsilon   _{q,d} + epsilon   _{alpha ,d} )"> (4.2-7)
+$$
+\epsilon_{t,d} = K_L (\epsilon_{c,d} + \epsilon_{q,d} + \epsilon_{\alpha,d}) \tag{4.2-7}
+$$
 
 여기서,      <img src="../../assets/6a677e24950a98027b7c991d6f404b407ea54b25707d97a7a98340c2d1737854.gif" alt=" epsilon   _{c,d}">    = 압축설계하중에 의한 설계변형률(4.2.3.8절 참고)
 
@@ -896,7 +912,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 형상계수는 구멍을 포함한 탄성체의 자유표면적과 탄성체의 유효면적에 대한 비로 정의할 수 있다. 적층받침에서 개별 탄성중합체 층의 형상계수 S는 다음의 식으로 계산할 수 있다.
 
-<img src="../../assets/dced0e0b6b72d6b60917d2fff1d1404165325bdf453ab2bf58fafa2bbf5a0654.gif" alt="S= {A  _{1}} over {l  _{p} `·`t  _{e}}">       (4.2-8)
+$$
+S = \frac{A_1}{l_p \cdot t_e} \tag{4.2-8}
+$$
 
 여기서,      <img src="../../assets/7be1ee366bf6adbee82e0adfe04ab357916de873df4b4ab55fdd91cf4e1bb072.gif" alt="A  _{1}">     = 내부강판과 접촉하는 받침의 유효 면적. 단, 채워지지 않은 구멍의 면적은 제외한다.(mm2)
 
@@ -910,11 +928,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 압축하중에 의한 설계변형률 <img src="../../assets/6a677e24950a98027b7c991d6f404b407ea54b25707d97a7a98340c2d1737854.gif" alt=" epsilon   _{c,d}">는 다음 식과 같으며, 이때의 <img src="../../assets/9038249f7f59f7c93d88e52de0befc5ec02ae85b6c030e9e3111b01ffa8cdd30.gif" alt="G"> 값은 표 4.2-4의 값 중 하나를 사용할 수 있다.
 
-<img src="../../assets/03e9c731e8d88d4b2f298fed20c3881901dd82997c339116d79a47c9114f7881.gif" alt="epsilon   _{c,d} = {1.5F  _{z,d}} over {G`·`A  _{r} `·`S}">  (4.2-9)
+$$
+\epsilon_{c,d} = \frac{1.5 F_{z,d}}{G \cdot A_r \cdot S} \tag{4.2-9}
+$$
 
 이동효과로 감소된 유효평면적(<img src="../../assets/604bf5b8e78d974cea7d93e9172afe8384e7acc283bbb64536b091499a9e866f.gif" alt="A  _{r}">)은 다음과 같다.
 
-<img src="../../assets/22d728ece49c0b32c233bead964e79782034a89d689697de313d2079d29fbed6.gif" alt="A  _{r} =A  _{1} LEFT ( 1- {v  _{x,d}} over {a prime } - {v  _{y,d}} over {b prime } RIGHT )">  (4.2-10)
+$$
+A_r = A_1 \left(1 - \frac{v_{x,d}}{a'} - \frac{v_{y,d}}{b'}\right) \tag{4.2-10}
+$$
 
 여기서,      <img src="../../assets/31c77ba931c07daaa866610139ca8bcd05f758c5640c8123f7a867a4fb78aff2.gif" alt="F  _{z,d}">    = 수직설계하중(kN)
 
@@ -932,7 +954,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 이동 변위로 인한 탄성중합체의 전단변형률 <img src="../../assets/3843b0b328cbbcc86a152271db9b28d27257c6e966d9ad1a2dd65705b3172eb0.gif" alt="epsilon   _{q,d}">는 다음과 같이 구할 수 있으며, 사용한계상태에서 0.7을 초과할 수 없고, 극한한계상태에서 1.0을 초과할 수 없다.
 
-<img src="../../assets/db394ce060d87afa3e24d8c1f28236423d35fedacabac9a42247c3409b971204.gif" alt="epsilon   _{q,d} = {v  _{xy,d}} over {T  _{q}}">     (4.2-11)
+$$
+\epsilon_{q,d} = \frac{v_{xy,d}}{T_e} \tag{4.2-11}
+$$
 
 여기서,  <img src="../../assets/87aacf2de49d56088b196e143261865a857e78cdccbc0c8e8adac130655cc5b0.gif" alt="v  _{xy,d}">   = <img src="../../assets/b08a04f2f2702a6055ac477288e7be7a08a9af9a8ce33bb6a5ad303e28dd51de.gif" alt="v  _{x,d}">와 <img src="../../assets/4fc9254d583a252c9c6f2701dcef16ccda37c1cff28b9096b4004bef2b31e0ba.gif" alt="v  _{y,d}">의 벡터합으로 계산되는 받침의 수평상대변위(mm)
 
@@ -942,7 +966,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 각회전으로 인한 설계변형률 <img src="../../assets/102fd0bf93392e036996788f6ea1bee638bb3a4bcb2fde9b4400647cf6996c06.gif" alt="epsilon   _{alpha ,d}">은 다음의 식으로 계산된다.
 
-<img src="../../assets/b5f4c7099171f7d5af165157e02fbe9ebd5754f799329bb848c486bceebe4f4b.gif" alt="epsilon   _{alpha ,d} = {(a prime   ^{2} `·` alpha   _{a,d} +b prime   ^{2} `·` alpha   _{b,d} )t  _{i} ^{&#x27;}} over {2 sum _{} ^{} (t  _{i} ^{3} )}">      (4.2-12)
+$$
+\epsilon_{\alpha,d} = \frac{(a'^2 \cdot \alpha_{a,d} + b'^2 \cdot \alpha_{b,d}) t_i'}{2 \sum (t_i^3)} \tag{4.2-12}
+$$
 
 여기서,      <img src="../../assets/c7ae0d8882ae77d505e0d9e5bb4ed7d47e8fa7424fbb52b8e94c9d1775e61089.gif" alt="alpha   _{a,d}">    = 탄성받침의 나비 a를 가로지르는 회전각(rad)
 
@@ -956,7 +982,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 적층탄성받침의 보강판 최소두께는 다음을 따른다.
 
-<img src="../../assets/48eef8b433765861381caea9771c8d531e92fc7b5cbefc0f5ab70a222e4d259a.gif" alt="t  _{s} = {1.3`F  _{z,d} `·`(t  _{1} +t  _{2} )`·`K  _{h}} over {A  _{r} `·`f  _{y}} ```그리고```t  _{s}  GEQ 2 rm`mm">       (4.2-13)
+$$
+t_s = \frac{1.3 F_{z,d} \cdot (t_1 + t_2) \cdot K_h}{A_r \cdot f_y} \text{ 그리고 } t_s \ge 2\text{mm} \tag{4.2-13}
+$$
 
 여기서,      <img src="../../assets/31c77ba931c07daaa866610139ca8bcd05f758c5640c8123f7a867a4fb78aff2.gif" alt="F  _{z,d}">    = 수직설계하중(kN)
 
@@ -980,11 +1008,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ① 직사각형 받침
 
-<img src="../../assets/fd32811af54d8e4faae1436e84061788103fa2b9912101a1e59a9288ff5a8d59.gif" alt="sum _{} ^{} v  _{z,d} - {(a prime `·` alpha   _{a,d} +b prime `·` alpha   _{b,d} )} over {3}  GEQ 0">   (4.2-14)
+$$
+\sum v_{z,d} - \frac{(a' \cdot \alpha_{a,d} + b' \cdot \alpha_{b,d})}{3} \ge 0 \tag{4.2-14}
+$$
 
 ② 원형 받침
 
-<img src="../../assets/201b5608f6bb036980683f95603cd420fc10dd2209cac6f44009fa09e8b35f20.gif" alt="sum _{} ^{} v  _{z,d} - {D&#x27;`·` alpha   _{d}} over {3}  GEQ 0">      (4.2-15)
+$$
+\sum v_{z,d} - \frac{D' \cdot \alpha_d}{3} \ge 0 \tag{4.2-15}
+$$
 
 여기서, <img src="../../assets/653b24ff9f9abbf4d3d25879d63becf1c67b15e7cfda033a9f7773b661e683e6.gif" alt="D&#x27;">   = 받침의 유효직경(mm)
 
@@ -994,13 +1026,17 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 직사각형 받침의 버클링 안정성 검토를 위하여 압축응력(<img src="../../assets/f90b88116e15dc00331ea7b47141d32520591b37e7879bb89f9bf1e8429cba1b.gif" alt="{F  _{z,d}} over {A  _{r}}">)이 식 (4.2-16)을 만족시켜야 한다. 이때 <img src="../../assets/bcba60129250c69618ed58c794595bfdfaed788491e6f58a70dc64cceac63711.gif" alt="S  _{1}">는 최소 두께의 탄성중합체 내부 층에 대한 형상계수이다. 원형 받침에 대해서는 식 (4.2-16)에서 <img src="../../assets/3ca21e619d6418fcbc727f61d848b2503b547504f647bdbc784e9e53e75330db.gif" alt="a&#x27;">를 직경(<img src="../../assets/338cec470db1f2257d99217db4cc71abe0d390c5f3735cbfcc8ed420586c18e8.gif" alt="D&#x27;">)으로 보고 검토할 수 있다.
 
-<img src="../../assets/25e0439a043f53c376124a357ac7988b4d1d43c43b04184d2786892b559b711c.gif" alt="{F  _{z,d}} over {A  _{r}} &lt; {2`·`a prime `·`G`·`S  _{1}} over {3T  _{e}}">       (4.2-16)
+$$
+\frac{F_{z,d}}{A_r} < \frac{2 \cdot a' \cdot G \cdot S_1}{3 T_e} \tag{4.2-16}
+$$
 
 (3) 미끄럼 안정성
 
 고정되지 않은 받침은 다음의 조건을 만족시켜야 한다.
 
-<img src="../../assets/93c542e13a4ed13fc5648b4d61e6b6b996dec73b090a94162d0dde68345fb470.gif" alt="F  _{xy,d}  LEQ  mu   _{e} `·`F  _{z,d`min}">       (4.2-17)
+$$
+F_{xy,d} \le \mu_e \cdot F_{z,d\min} \tag{4.2-17}
+$$
 
 또한 고정하중에 해당하는 최소수직하중에 의한 압축응력이 3 MPa보다 커야 한다.
 
@@ -1028,7 +1064,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 이동변위에 의해 구조물에 가해지는 힘(<img src="../../assets/f7de2068729d7d75c229a52c8b36f4f0781b1f2a836ff968b175da959d90e56b.gif" alt="R  _{xy,d}">)은 다음 식을 따른다.
 
-<img src="../../assets/ddf469f23bc3cfdbdd01981635aa9967fc3b83edf6c8b0e43560bbd5143e8239.gif" alt="R  _{xy,d} = {A`·`G`·` upsilon   _{xy,d}} over {T  _{e}}">      (4.2-20)
+$$
+R_{xy,d} = \frac{A \cdot G \cdot v_{xy,d}}{T_e} \tag{4.2-20}
+$$
 
 여기서, <img src="../../assets/f7de2068729d7d75c229a52c8b36f4f0781b1f2a836ff968b175da959d90e56b.gif" alt="R  _{xy,d}">   = 이동변위에 저항하는 힘의 합력(<img src="../../assets/08e9896e4048e9914544d9aa8b4b5aa5dd26549b6df2092d35d96908f466a06f.gif" alt="N">)
 
@@ -1044,11 +1082,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ① 직사각형 받침
 
-<img src="../../assets/dfcc451350c0be0baed45e88895f2ddc8aa5045abd843ed7a05e539fc1ee61be.gif" alt="M  _{d} =G`·` {alpha `·`a prime   ^{5} `·`b prime } over {n`·`t  _{i} ^{3} `·`K  _{s}}">        (4.2-21)
+$$
+M_d = G \cdot \frac{\alpha \cdot a'^5 \cdot b'}{n \cdot t_i^3 \cdot K_s} \tag{4.2-21}
+$$
 
 ② 원형 받침
 
-<img src="../../assets/74e5683c4c7610ca3cf4a1e6d02cd7c66d80f3d3a1e4b57448c8fe8f538e12eb.gif" alt="M  _{d} =G`·` {alpha `·` pi `·`D prime   ^{6}} over {512`·`n`·`t  _{i} ^{3}}">      (4.2-22)
+$$
+M_d = G \cdot \frac{\alpha \cdot \pi \cdot D'^6}{512 \cdot n \cdot t_i^3} \tag{4.2-22}
+$$
 
 <img src="../../assets/4341ed1a8db34456c6990ffbf5c9a99c259b7611841886e379b43bd1c63635ac.gif" alt="K  _{s}">인자의 결정은 다음 표 4.2-9를 따른다.
 
@@ -1058,7 +1100,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 적층받침에서 총 수직처짐(<img src="../../assets/467edc14a6db8f0210a7dbf84e1d9ca8a8273f0bf06984f5152826237c27e421.gif" alt="v  _{z,d}">)은 식 (4.2-23)과 같이 각각의 층에서의 수직처짐의 합으로 계산된다. 다만, 정밀한 값이 요구되는 경우에는 받침의 샘플을 조사하여 확인하도록 한다.
 
-<img src="../../assets/ef28197a8b9e30ae4627dd72311784f7a95bea3d2db688565a6f5130584f81b1.gif" alt="v  _{z,d} = sum _{} ^{} {F  _{z,d} `·`t  _{i}} over {A  _{1}} ( {1} over {5`·`G`·`S  _{1} ^{2}} + {1} over {E  _{b}} )">  (4.2-23)
+$$
+v_{z,d} = \sum \frac{F_{z,d} \cdot t_i}{A_1} (\frac{1}{5 \cdot G \cdot S_1^2} + \frac{1}{E_b}) \tag{4.2-23}
+$$
 
 여기서, <img src="../../assets/c83b0fcedd92ddc0752eaf24e349edf79fd9527ff579df18c4dbed31d95c9a73.gif" alt="E  _{b}">는 탄성중합체의 체적탄성계수로 일반적으로 2,000MPa를 사용한다.
 
@@ -1130,7 +1174,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (1) 탄성패드의 최소두께는 다음의 식으로 구하며, <img src="../../assets/4ed23ff18664483ad3461e87c85bdbd9a903772cdafac85fedc982738ed2f348.gif" alt="{d} over {15}">보다 작지 않아야 한다.
 
-<img src="../../assets/88fd1a37ce186874d7624b4a9479dd24a7112949ff558c0b8b109dcbc02c8cb2.gif" alt="t  _{min} =3.33 TIMES  alpha   _{dmax}  TIMES d">   (4.2-24)
+$$
+t_{\min} = 3.33 \times \alpha_{dmax} \times d \tag{4.2-24}
+$$
 
 여기서, <img src="../../assets/489e0d49c4341263709a9063e05a6f4e856b182652d856fd13eec03c87276f94.gif" alt="alpha   _{dmax}">  = 설계최대 회전각(rad)
 
@@ -1138,11 +1184,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (2) 탄성패드는 극한한계상태에서 다음 조건을 만족해야 한다.
 
-<img src="../../assets/7b6aef29cce3c6d3fe45d712f16634c0350a88ab0df28dffb3e92dd74cf4d6da.gif" alt="N  _{Sd}  LEQ N  _{Rd}">     (4.2-25)
+$$
+N_{Sd} \le N_{Rd} \tag{4.2-25}
+$$
 
 <img src="../../assets/88b0f4549d6a1ad94fdecbb161630bcde4153c904457a2c73e4fce7acfd3cd97.gif" alt="N  _{Rd}">는 탄성패드의 설계강도로 다음과 같다.
 
-<img src="../../assets/ac77f561895f05272b047d193134d55b00d9fddabbb29b59b3ae4c6b4d56f2f4.gif" alt="N  _{Rd} = {1} over {1.3}  TIMES  {pi } over {4}  TIMES d  ^{2}  TIMES f  _{e,k}"> (4.2-26)
+$$
+N_{Rd} = \frac{1}{1.3} \times \frac{\pi}{4} \times d^2 \times f_{e,k} \tag{4.2-26}
+$$
 
 여기서, <img src="../../assets/750dabb5351c9518c497fa4129fe2286df8c17b369704dda02dd310d81938f17.gif" alt="f  _{e,k}">    = 탄성중합체의 허용압축응력(60MPa)
 
@@ -1162,11 +1212,15 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (2) 접촉면은 극한한계상태에서 아래 조건을 만족하도록 설계한다.<img src="../../assets/87c250a05cd009823a47c225b24c67b8bec6bb0d5d22827ecd52f84172f8abb5.gif" alt="V  _{Sd}">는 수평력(N), <img src="../../assets/bdceed954d3ba75190ab58bfe66e22925ad125d7f73904a1cf256297ced80451.gif" alt="V  _{Rd}">는 포트의 설계강도(N)로 접촉면에 따라 구분된다.
 
-<img src="../../assets/a2339a3032ffb0a454c2e2495bee55252e137c32aa61203a3013a5b7e9bdde0b.gif" alt="V  _{Sd}  LEQ V  _{Rd}">     (4.2-27)
+$$
+V_{Sd}\le V_{Rd} \tag{4.2-27}
+$$
 
 ① 평면 접촉면
 
-<img src="../../assets/1ad0aa3352cbe2b9e05dbb0e68fb2aa08d6269e0818dc96036dd0292631e8c32.gif" alt="V  _{Rd} = {f  _{y}  TIMES D TIMES w} over {1.95}">       (4.2-28)
+$$
+V_{Rd} = \frac{f_y \times D \times w}{1.95} \tag{4.2-28}
+$$
 
 여기서,        <img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">      = 포트의 내부 직경(mm)
 
@@ -1226,7 +1280,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (3) 극한한계상태에서 슬라이딩면은 식 (4.2-30)을 만족시키며, 편심(<img src="../../assets/7409124268fbbffb3c5bd5534da5b1339a5d1abc46bbd172fbf4381597b87d0d.gif" alt="e  _{t}">)은 투영 면적 내에 위치하여야 한다.
 
-<img src="../../assets/ad0d9da514b1055e22f64af1f672713df33c931169ac55378b5a607dede586aa.gif" alt="N  _{Sd}  LEQ  {f  _{k}} over {1.4}  TIMES A  _{r}"> (4.2-30)
+$$
+N_{Sd} \le \frac{f_k}{1.4} \times A_r \tag{4.2-30}
+$$
 
 여기서,  <img src="../../assets/afbde8487cdbbce0f65829b11678cd694f8c84d77d936cc1d7190a6ab0f13d8f.gif" alt="N  _{Sd}">   = 극한한계상태에서의 설계축력(N)
 
@@ -1334,9 +1390,13 @@ PTFE는 그림과 같이 지지판의 움푹 파인 곳에 위치시킨다.
 
 PTFE의 두께 <img src="../../assets/48b9d2ad96787827073cfc409c8b37fa0f6bd8e878a44ea03f1e7ce2fdda4e51.gif" alt="t  _{p}">와 돌출높이 <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">는 하중을 가하지 않은 상태에서 다음을 만족시켜야 한다.
 
-<img src="../../assets/741e71555471002051c31d986c2d84275ba2571a7251d4cde19ad7e0407975d0.gif" alt="h=1.75+ {L} over {1,200}  GEQ 2.2 rm mm">       (4.2-32)
+$$
+h = 1.75 + \frac{L}{1,200} \ge 2.2\text{mm} \tag{4.2-32}
+$$
 
-<img src="../../assets/01aba0fd6ca541bbfe3a6eb2dd93be0717e00e4a2054e0462277af4fcddcca78.gif" alt="2.2h LEQ t  _{p}  LEQ 8.0rm mm">     (4.2-33)
+$$
+2.2h \le t_p \le 8.0\text{mm} \tag{4.2-33}
+$$
 
 여기서,  <img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">     = PTFE의 직경(mm)
 
@@ -1344,7 +1404,9 @@ PTFE의 두께 <img src="../../assets/48b9d2ad96787827073cfc409c8b37fa0f6bd8e878
 
 유도궤도는 활하중과 고정하중에 의한 수평력 <img src="../../assets/dd560a336677d824126ce0b68ccecebde3cfe2a7a2478880da516c3517f309ff.gif" alt="V  _{d}">에 저항하여야 한다. 미끄럼 요소는 키(key)와 키 홈(key way)에 고정되어야 하며, 미끄럼요소간의 틈 <img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c">는 다음의 조건을 만족시켜야 한다.
 
-<img src="../../assets/9bffab15881516775fe5cc98541d7e3ad84dd05401ede35205405d39cda91912.gif" alt="c LEQ 1.0 rm mm it + {L} over {1,000} rm mm it">  (4.2-34)
+$$
+c \le 1.0\text{mm} + \frac{L}{1,000}\text{mm} \tag{4.2-34}
+$$
 
 (4) 형상 규정
 
@@ -1388,7 +1450,9 @@ PTFE를 분할된 단면으로 구성하는 경우에는 가장 짧은 변의 �
 
 지지판의 전체 변형(<img src="../../assets/fd82adc658f74ad2a824a7aadb4c52dd72e8231ccf62329175171a0bf1c5a5a5.gif" alt="TRIANGLE w  _{1} + TRIANGLE w  _{2}">)은 식(4.2.35)을 만족시켜야 하며, 이 때 발생하는 응력은 탄성한계를 넘지 않아야 한다.
 
-<img src="../../assets/671cb62df81df440eddd15fec6646cb971a2d8aad90cac5aea721063a03f63f3.gif" alt="TRIANGLE w  _{1} + TRIANGLE w  _{2}  LEQ h(0.45-2 sqrt {h/L} )">              (4.2-35)
+$$
+\Delta w_1 + \Delta w_2 \le h(0.45 - 2\sqrt{h/L}) \tag{4.2-35}
+$$
 
 <img src="../../assets/507e0bffb2b92216eb20949d00978fc85cacbca608f34b22609a6092c29af5c6.gif" alt="묶음 개체입니다.">
 
@@ -1606,13 +1670,17 @@ max(<img src="../../assets/5a9a52b4a39ecb324208966716807d91e1be337be0d02df4baaf3
 
 (3) 적층고무 지진격리받침의 수직 압축강성은 다음과 같이 표현된다.
 
-<img src="../../assets/100f7ca8adec972188fbb2e8d530619c368e4a680d19e8bc10c187bdf0445893.gif" alt="K  _{V} = {E  _{c} `·`A} over {T  _{r}}">    (4.3-3)
+$$
+K_V=\frac{E_c\cdot A}{T_r} \tag{4.3-3}
+$$
 
 여기서 <img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}">를 결정하는 데에는 이미 몇 가지의 이론식 혹은 실험식이 알려져 있다.
 
 (4) 적층고무 지진격리받침의 수평 전단강성은 다음과 같이 표현된다.
 
-<img src="../../assets/aec32e55b4bb81a5e0debfd589062473d3bdafdfd7ae8d4736000807ea91553d.gif" alt="K  _{h} =G {A} over {T  _{r}}">     (4.3-4)
+$$
+K_h=G\frac{A}{T_r} \tag{4.3-4}
+$$
 
 (5) 만약 전단변형률 <img src="../../assets/617bf4e0c1b2a670948bbefe5615ccb0553d5101e7fb0f8ea724e2b0aee8f4ca.gif" alt="gamma">와 전단탄성계수 <img src="../../assets/9038249f7f59f7c93d88e52de0befc5ec02ae85b6c030e9e3111b01ffa8cdd30.gif" alt="G">의 관계가 선형적으로 표현할 수 없다면 수평 전단강성은 다음과 같이 표현된다.
 

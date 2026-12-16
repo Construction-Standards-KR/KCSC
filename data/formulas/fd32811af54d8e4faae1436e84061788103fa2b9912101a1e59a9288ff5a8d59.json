@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sum v_{z,d} - \\frac{(a' \\cdot \\alpha_{a,d} + b' \\cdot \\alpha_{b,d})}{3} \\ge 0"
+}

@@ -106,7 +106,9 @@ captured_blocks_sha256: "d4960467e9a56e95b9e1ea7d4f92025c9145f0820efe10386ec1b44
 
 (2) 최대동결깊이는 식 (4.1-1)에 의해 추정할 수 있으나 필요한 경우에는 조사공을 설치하여 실측자료로 설계하거나 해당 지역의 최신 기상청 자료를 인용하여 적용한다.
 
-<img src="../../assets/e351128876db94c277f12a23b7c13eba64e6350f1bacef7b047fa90f319fb75d.gif" alt="rm Z=C CDOT  sqrt {F}">                        (4.1-1)
+$$
+Z=C\cdot \sqrt{F} \tag{4.1-1}
+$$
 
 여기에서,Z : 최대동결깊이(mm)
 

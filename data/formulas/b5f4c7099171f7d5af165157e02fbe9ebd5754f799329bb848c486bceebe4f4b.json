@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\epsilon_{\\alpha,d} = \\frac{(a'^2 \\cdot \\alpha_{a,d} + b'^2 \\cdot \\alpha_{b,d}) t_i'}{2 \\sum (t_i^3)}"
+}

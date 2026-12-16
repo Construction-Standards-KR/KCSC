@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\epsilon_{t,d} = K_L (\\epsilon_{c,d} + \\epsilon_{q,d} + \\epsilon_{\\alpha,d})"
+}

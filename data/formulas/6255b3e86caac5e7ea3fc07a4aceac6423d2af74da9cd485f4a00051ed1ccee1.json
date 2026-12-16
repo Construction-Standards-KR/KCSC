@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R=\\frac{N_L}{N_b}+\\frac{X_{ext}\\sum^{N_b}e}{\\sum^{N_b}x^2}"
+}
