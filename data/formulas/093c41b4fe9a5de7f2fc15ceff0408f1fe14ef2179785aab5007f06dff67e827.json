@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_{st} = \\left\\{ \\frac{(1 - C_v)}{2} \\right\\} \\times \\left\\{ \\frac{a}{h} - \\frac{(a/h)^2}{(a/h) + \\sqrt{1 + (a/h)^2}} \\right\\} \\times YDht"
+}

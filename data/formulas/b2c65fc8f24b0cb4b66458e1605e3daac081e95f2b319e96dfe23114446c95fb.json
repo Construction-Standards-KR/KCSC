@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{b_e}{t} = \\frac{b}{t} - 0.10 \\left( \\frac{w}{t} - 60 \\right)"
+}
