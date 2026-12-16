@@ -840,7 +840,7 @@ $`A_c`$   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 �
 
 <img src="../../assets/1737f870e4117472ed081620226419e092b48287928062d0c9f2a321fff05607.gif" alt="KCSC image"> :       감소된 유효폭(<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">)을 고려하여 산정한 유효단면적의 합(㎟)
 
-<img src="../../assets/2a54a7d828f955754f69f03768d9ee7f7bf00e98a8f0ab5e5300849c21b30f4d.gif" alt="KCSC image">   :       집중하중을 전달하는 플랜지의 면적; 기둥의 플랜지면적(㎟); 단면형상과 토피고에 따른 무차원 아칭계수
+$`A_f`$   :       집중하중을 전달하는 플랜지의 면적; 기둥의 플랜지면적(㎟); 단면형상과 토피고에 따른 무차원 아칭계수
 
 <img src="../../assets/0bee928064acaac358cd0b6020571c44390c701fd5b10c53eae2d8da65d5bcb3.gif" alt="KCSC image">  :       하부플랜지의 단면적(㎟)
 
@@ -1324,7 +1324,7 @@ $`M_u`$  :       설계하중에 의한 휨모멘트 ; 설계하중에 의한 �
 
 <img src="../../assets/c76f9c9ab0bbe36ac33d9d3d2bf18be86673ee29523b96d56371f5a1c5567f06.gif" alt="KCSC image">  :       휨평면 상에서 횡방향으로 단부가  구속된 부재의 탄성좌굴강도(N)
 
-<img src="../../assets/422a67aaa886f4504f7b9c782774313fafdf8894d074968266663c9b54a5c169.gif" alt="KCSC image">   :       설계하중에 의해 최대모멘트가 발생될 때의 가새점에서의 압축플랜지의 하중(N)
+$`P_h`$   :       설계하중에 의해 최대모멘트가 발생될 때의 가새점에서의 압축플랜지의 하중(N)
 
 <img src="../../assets/bbe7aa9cbf1128c40a6d4e9b3028c48f4470772b08acef7b20d7b653b02d7fc8.gif" alt="KCSC image">   :       골조의 횡변위가 발생할 때의 1차축강도(N)
 
@@ -1492,7 +1492,7 @@ $`T`$    :       설계하중으로 인한 내적토크(N·mm)
 
 <img src="../../assets/15f51de50dcda0abf62c5260bc93475642818a0e613bd168489b3731d9f1f1de.gif" alt="KCSC image">   :       활하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">   :       공칭비틀림강도(N·mm); 볼트의 공칭인장강도(N)
+$`T_n`$   :       공칭비틀림강도(N·mm); 볼트의 공칭인장강도(N)
 
 <img src="../../assets/f25a011fa7726df49be0894cfd7cc6cec0777f626285beeebb7870388bf0a72a.gif" alt="KCSC image">   :       설계볼트장력(N)
 

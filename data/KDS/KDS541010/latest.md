@@ -84,7 +84,7 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 · <img src="../../assets/a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif" alt="KCSC image">: 침투수가 통하는 지반의 비중
 
-· <img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image"> : 댐 하류 수위와 저수지 수위와의 수두차(m)
+· $`h`$ : 댐 하류 수위와 저수지 수위와의 수두차(m)
 
 · <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">: 침투로 길이(creep length, m)
 

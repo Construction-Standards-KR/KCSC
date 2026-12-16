@@ -7180,27 +7180,27 @@ $$
 <td>
 <code>CL</code></td>
 <td>
-<img src="../../assets/e17baa969db0342df4ca4e2c941528abf16eeb20b2125b2008a54730b749b4b2.gif" alt="KCSC image"></td>
+<code>IE</code></td>
 <td>
-<img src="../../assets/0dfacd757d69a25ab4e81f72eec88297bf708c58661bf8c32008b37b7c8b0530.gif" alt="KCSC image"></td>
+<code>CLE</code></td>
 <td>
-<img src="../../assets/308ffd13b3db44692cf8f6ac48429d718be3e8340aa3eb5ee308040f98ba06e3.gif" alt="KCSC image"></td>
+<code>WB</code></td>
 <td>
-<img src="../../assets/3f1a9f942a6a7f68cae005f0c75ec839a8dcdfbb0f720c5294fc35ee19fa7ccc.gif" alt="KCSC image"></td>
+<code>WUP</code></td>
 <td>
-<img src="../../assets/03b7b15c0b368cebb6fa0c01f2a87d6a34c3e671d8ea7b2466cd421194607b92.gif" alt="KCSC image"></td>
+<code>WE</code></td>
 <td>
-<img src="../../assets/7e02d73bb6e331a7fe4e590d3f01570e0994e0d66f3e4819e84077d5c7830e64.gif" alt="KCSC image"></td>
+<code>CR</code></td>
 <td>
-<img src="../../assets/27c25b82bfcd068355ece2f55a4ecedc0a9bf5e02dff77ae42f0cf797b377e22.gif" alt="KCSC image"></td>
+<code>BH</code></td>
 <td>
-<img src="../../assets/8d542844764157b08b7277fa0b9d6d2bb3f989452d128719dc60a605696ecedf.gif" alt="KCSC image"></td>
+<code>TU</code></td>
 <td>
-<img src="../../assets/0f3fe04a40dbcfda53e8d92fdafab8da83d5769d3e2a23579a23ff445a077870.gif" alt="KCSC image"></td>
+<code>TG</code></td>
 <td>
-<img src="../../assets/8d829b114e0460faf6e25cb50e81b86511a8fc533aaa0f8809ad36d0fcfae81a.gif" alt="KCSC image"></td>
+<code>WA</code></td>
 <td>
-<img src="../../assets/f171bafd1813b6f8eefb4cca1ae997344c22e83f8c3ef95c10519dcdfc489b8d.gif" alt="KCSC image"></td>
+<code>\begin{array}{c} EH \\ EV \\ EB \end{array}</code></td>
 <td>
 기타하중
 제외</td>
@@ -7242,19 +7242,19 @@ a</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
  </td>
 </tr>
@@ -7286,19 +7286,19 @@ b</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
  </td>
 </tr>
@@ -7330,19 +7330,19 @@ c</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
  </td>
 </tr>
@@ -7374,19 +7374,19 @@ d</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
 1</td>
 </tr>
@@ -7418,19 +7418,19 @@ e</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
 2</td>
 </tr>
@@ -7462,19 +7462,19 @@ f</td>
 <td>
 1.0</td>
 <td>
-<img src="../../assets/1ece02ab27879f0d2c565090fae7ae0adb31294e26c1b474b85d59b91a4f310b.gif" alt="KCSC image"></td>
+<code>\gamma_{TG}</code></td>
 <td>
 1.0</td>
 <td>
 1.0</td>
 <td>
-0.50<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.50<code>\sqrt{f_{st}}</code></td>
 <td>
-0.58<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.58<code>\sqrt{f_{st}}</code></td>
 <td>
-0.30<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.30<code>\sqrt{f_{st}}</code></td>
 <td>
-0.33<img src="../../assets/3b32022e7a7335ed20008644b0f0301342a055cf3e09041f6beed7d8e21de7a2.gif" alt="KCSC image"></td>
+0.33<code>\sqrt{f_{st}}</code></td>
 <td>
 3</td>
 </tr>

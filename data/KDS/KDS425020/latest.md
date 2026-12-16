@@ -80,7 +80,7 @@ captured_blocks_sha256: "645f310b190effd10ee0f8435a5edc24f4aee0c616cbe3692981c35
 
 ·d : 못의 호칭치수로써 과거에는 페니무게(penny weight)를 의미하였으나, 현재는 단순히 못의 치수를 지칭하는 용어이다.
 
-·<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image"> : 건물높이
+·$`h`$ : 건물높이
 
 ·<img src="../../assets/9b800729066d9a50a4fcc622d93f65296f9085d18cb8ab89942f01bc6adf0cf7.gif" alt="KCSC image"> : 벽체표준높이
 

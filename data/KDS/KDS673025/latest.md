@@ -112,11 +112,11 @@ captured_blocks_sha256: "317c1b7e16ea99e789bdf362d9cd71313665aac9c0ed05d463b934c
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/422a67aaa886f4504f7b9c782774313fafdf8894d074968266663c9b54a5c169.gif" alt="KCSC image">: 수면에서 깊이 h인 곳의 정수압(Pa 또는 N/㎡)
+·$`P_h`$: 수면에서 깊이 h인 곳의 정수압(Pa 또는 N/㎡)
 
-·<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">: 수면으로부터의 깊이(m)
+·$`h`$: 수면으로부터의 깊이(m)
 
-·<img src="../../assets/9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif" alt="KCSC image">: 물의 비중량 (N/㎡)
+·$`\eta`$: 물의 비중량 (N/㎡)
 
 ## 2. 조사 및 계획
 
@@ -206,11 +206,11 @@ captured_blocks_sha256: "317c1b7e16ea99e789bdf362d9cd71313665aac9c0ed05d463b934c
 
                                                          <img src="../../assets/2e3902201243125db54d8c5de37908e291929cd4460a0ea751b7a105ae81f30b.gif" alt="KCSC image">   ‥‥‥‥‥‥‥‥‥‥  (식 4.2-1)
 
-여기서, <img src="../../assets/422a67aaa886f4504f7b9c782774313fafdf8894d074968266663c9b54a5c169.gif" alt="KCSC image">: 수면에서 깊이 h인 곳의 정수압 (Pa 또는  N/㎡)
+여기서, $`P_h`$: 수면에서 깊이 h인 곳의 정수압 (Pa 또는  N/㎡)
 
-<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">: 수면으로부터의 깊이 (m)
+$`h`$: 수면으로부터의 깊이 (m)
 
-<img src="../../assets/9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif" alt="KCSC image">: 물의 비중량  (N/m3)
+$`\eta`$: 물의 비중량  (N/m3)
 
 ##### 4.2.2.4 부력 또는 양압력
 

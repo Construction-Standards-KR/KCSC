@@ -314,7 +314,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/fc243030531a698ad7548e409e95957020fe9aabcf4e6bb5a03bd3ecf21a4c2a.gif" alt="KCSC image">       :       베이스 플레이트의 면적 (mm2)
 
-● <img src="../../assets/2a54a7d828f955754f69f03768d9ee7f7bf00e98a8f0ab5e5300849c21b30f4d.gif" alt="KCSC image">         :       압축 플랜지의 면적 (mm2)
+● $`A_f`$         :       압축 플랜지의 면적 (mm2)
 
 ● <img src="../../assets/a4a95a4742c714dc161d8bd87136be2ce96c43281422e11b910a3439c4364bf6.gif" alt="KCSC image">       :       인장 플랜지의 유효단면적(mm2)
 

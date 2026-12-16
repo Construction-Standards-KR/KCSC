@@ -184,7 +184,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 ·경량골재(lightweight aggregate) : 콘크리트의 질량을 경감시킬 목적으로 사용하는 보통의 암석보다 밀도가 낮은 골재
 
-·경량골재콘크리트(light weight concrete) : 콘크리트의 질량 경감의 목적으로 만들어진 기건밀도 0.002 <img src="../../assets/61c95a52cbad28935e00ab661b5f587cfd5c1b9fd45e74e36128c3043d94284c.gif" alt="KCSC image"> 이하인 콘크리트의 총칭
+·경량골재콘크리트(light weight concrete) : 콘크리트의 질량 경감의 목적으로 만들어진 기건밀도 0.002 $`g/mm^3`$ 이하인 콘크리트의 총칭
 
 ·계획배합 : 소요 품질의 콘크리트를 얻을 수 있도록 계획된 배합
 
@@ -296,7 +296,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 ·무근콘크리트(plain concrete) : 철근 등 구조적 용도의 보강재로 보강하지 않은 콘크리트
 
-·물-결합재비(water-binder ratio, water cementitious material ratio) : 혼화재로 고로 슬래그 미분말, 플라이 애시, 실리카 퓸 등 결합재를 사용한 모르타르나 콘크리트에서 골재가 표면 건조 포화상태에 있을 때에 반죽 직후 물과 결합재의 질량비(기호:<img src="../../assets/aa6a1d15ffd78dc6e19b98097de18cd67db1d5aafdcd3bd53bf0cf7fbb3de903.gif" alt="KCSC image">)
+·물-결합재비(water-binder ratio, water cementitious material ratio) : 혼화재로 고로 슬래그 미분말, 플라이 애시, 실리카 퓸 등 결합재를 사용한 모르타르나 콘크리트에서 골재가 표면 건조 포화상태에 있을 때에 반죽 직후 물과 결합재의 질량비(기호:$`W/B`$)
 
 ·물-시멘트비(water cement ratio) : 모르타르나 콘크리트에서 골재가 표면 건조 포화 상태에 있을 때에 반죽 직후 물과 시멘트의 질량비
 
@@ -436,7 +436,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 ·잔골재(fine aggregate) : 10mm 체를 전부 통과하고 5mm 체를 거의 다 통과하며 0.08mm 체에 모두 남는 골재
 
-·잔골재율(fine aggregate ratio) : 콘크리트 내의 전 골재량에 대한 잔골재량의 절대 용적비를 백분율로 나타낸 값(기호:<img src="../../assets/c1678092c77eff6e5b976cbac7bc459c1ad3a36a884495251b980f01be074d4f.gif" alt="KCSC image">)
+·잔골재율(fine aggregate ratio) : 콘크리트 내의 전 골재량에 대한 잔골재량의 절대 용적비를 백분율로 나타낸 값(기호:$`S/a`$)
 
 ·전단키(shear key) : 부재간의 일체성을 유지하기 위하여 바닥판 혹은 벽판 등의 가장자리에 형성된 틈새의 단면
 
@@ -542,7 +542,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 ·현장치기 콘크리트(cast-in-place concrete) : 공사현장에서 배합하여 만들어내는 콘크리트;프리캐스트 구조에서는 부재 접합용 또는 덧침용으로 사용됨
 
-·호칭강도(nominal strength) : 레디믹스트 콘크리트 주문시 KS F 4009의 규정에 따라 사용되는 콘크리트 강도로서, 구조물 설계에서 사용되는 설계기준압축강도나 배합 설계 시 사용되는 배합강도와는 구분되며, 기온, 습도, 양생 등 시공적인 영향에 따른 보정값을 고려하여 주문한 강도 (<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image">)
+·호칭강도(nominal strength) : 레디믹스트 콘크리트 주문시 KS F 4009의 규정에 따라 사용되는 콘크리트 강도로서, 구조물 설계에서 사용되는 설계기준압축강도나 배합 설계 시 사용되는 배합강도와는 구분되며, 기온, 습도, 양생 등 시공적인 영향에 따른 보정값을 고려하여 주문한 강도 ($`f_{cn}`$)
 
 ·혼화 재료(admixture) : 콘크리트 등에 특별한 성질을 주기 위해 반죽 혼합 전 또는 반죽 혼합 중에 가해지는 시멘트, 물, 골재 이 외의 재료로서 혼화재와 혼화제로 분류
 
@@ -764,7 +764,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 (1) 콘크리트 배합은 표 1.9-1 구조물의 노출범주 및 등급에 따라 표 1.9-3 내구성 확보를 위한 요구조건에서 규정된 내구성기준압축강도, 물-결합재비, 결합재량, 결합재 종류, 연행공기량, 염화물함유량 등에 대한 요구조건을 만족하여야 한다. 다만, 별도의 내구성 설계를 통해 입증된 경우나 성능이 확인된 별도의 보호 조치를 취하는 경우에는 표 1.9-3에서 규정하는 값보다 낮은 강도를 적용할 수 있다.
 
-<table><caption>표 1.9-3 내구성 확보를 위한 요구조건</caption><tbody><tr> <td colspan="2" rowspan="3"> 항목 </td> <td colspan="16"> 노출범주 및 등급 </td></tr><tr> <td> 일반 </td> <td colspan="4"> EC (탄산화) </td> <td colspan="4"> ES (해양환경, 제설염 등 염화물) </td> <td colspan="4"> EF (동결융해) </td> <td colspan="3"> EA (황산염) </td></tr><tr> <td> E0 </td> <td> EC1 </td> <td> EC2 </td> <td> EC3 </td> <td> EC4 </td> <td> ES1 </td> <td> ES2 </td> <td> ES3 </td> <td> ES4 </td> <td> EF1 </td> <td> EF2 </td> <td> EF3 </td> <td> EF4 </td> <td> EA1 </td> <td> EA2 </td> <td> EA3 </td></tr><tr> <td colspan="2"> 내구성 기준압축강도 <img src="../../assets/21ae939f645fcb5a8fd1117284fe516730c51b74addc4a5a8ffae1bb02e38c69.gif" alt="KCSC image"> (MPa) </td> <td> 21 </td> <td> 21 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 30 </td> <td> 35 </td> <td> 35 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td></tr><tr> <td colspan="2"> 최대 물-결합재비1) </td> <td> - </td> <td> 0.60 </td> <td> 0.55 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.40 </td> <td> 0.40 </td> <td> 0.55 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 최소 단위 결합재량 (kg/m³) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="4"> KCS 14 20 44 (2.2) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td colspan="2"> 최소 공기량(%) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="4"> - </td> <td colspan="4"> (표 2.2-6) </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td rowspan="3"> 수용성 염소이온량 (결합재 중량비 %)2) </td> <td> 무근 콘크리트 </td> <td> - </td> <td colspan="4"> - </td> <td colspan="4"> - </td> <td colspan="4"> - </td> <td colspan="3"> - </td></tr><tr> <td> 철근 콘크리트 </td> <td> 1.00 </td> <td colspan="4"> 0.30 </td> <td colspan="4"> 0.15 </td> <td colspan="4"> 0.30 </td> <td colspan="3"> 0.30 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="3"> 0.06 </td></tr><tr> <td colspan="2"> 추가 요구조건 </td> <td> - </td> <td colspan="8"> KDS 14 20 50 (4.3)의 피복두께 규정을 만족할 것. </td> <td colspan="4">  결합재 종류 및 결합재 중 혼화재 사용비율 제한 (표 2.2-7) </td> <td colspan="3"> 결합재 종류 및 염화칼슘 혼화제 사용 제한 (표 1.9-4) </td></tr><tr> <td colspan="18"> 주 1) 경량골재 콘크리트에는 적용하지 않음. 실적, 연구성과 등에 의하여 확증이 있을 때는 5％ 더한 값으로 할 수 있음.    2) KS F 2715 적용, 재령 28일∼42일 사이 </td></tr></tbody></table>
+<table><caption>표 1.9-3 내구성 확보를 위한 요구조건</caption><tbody><tr> <td colspan="2" rowspan="3"> 항목 </td> <td colspan="16"> 노출범주 및 등급 </td></tr><tr> <td> 일반 </td> <td colspan="4"> EC (탄산화) </td> <td colspan="4"> ES (해양환경, 제설염 등 염화물) </td> <td colspan="4"> EF (동결융해) </td> <td colspan="3"> EA (황산염) </td></tr><tr> <td> E0 </td> <td> EC1 </td> <td> EC2 </td> <td> EC3 </td> <td> EC4 </td> <td> ES1 </td> <td> ES2 </td> <td> ES3 </td> <td> ES4 </td> <td> EF1 </td> <td> EF2 </td> <td> EF3 </td> <td> EF4 </td> <td> EA1 </td> <td> EA2 </td> <td> EA3 </td></tr><tr> <td colspan="2"> 내구성 기준압축강도 <code>f_{cd}</code> (MPa) </td> <td> 21 </td> <td> 21 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 30 </td> <td> 35 </td> <td> 35 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td></tr><tr> <td colspan="2"> 최대 물-결합재비1) </td> <td> - </td> <td> 0.60 </td> <td> 0.55 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.40 </td> <td> 0.40 </td> <td> 0.55 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td> <td> 0.50 </td> <td> 0.45 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 최소 단위 결합재량 (kg/m³) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="4"> KCS 14 20 44 (2.2) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td colspan="2"> 최소 공기량(%) </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="4"> - </td> <td colspan="4"> (표 2.2-6) </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td rowspan="3"> 수용성 염소이온량 (결합재 중량비 %)2) </td> <td> 무근 콘크리트 </td> <td> - </td> <td colspan="4"> - </td> <td colspan="4"> - </td> <td colspan="4"> - </td> <td colspan="3"> - </td></tr><tr> <td> 철근 콘크리트 </td> <td> 1.00 </td> <td colspan="4"> 0.30 </td> <td colspan="4"> 0.15 </td> <td colspan="4"> 0.30 </td> <td colspan="3"> 0.30 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="4"> 0.06 </td> <td colspan="3"> 0.06 </td></tr><tr> <td colspan="2"> 추가 요구조건 </td> <td> - </td> <td colspan="8"> KDS 14 20 50 (4.3)의 피복두께 규정을 만족할 것. </td> <td colspan="4">  결합재 종류 및 결합재 중 혼화재 사용비율 제한 (표 2.2-7) </td> <td colspan="3"> 결합재 종류 및 염화칼슘 혼화제 사용 제한 (표 1.9-4) </td></tr><tr> <td colspan="18"> 주 1) 경량골재 콘크리트에는 적용하지 않음. 실적, 연구성과 등에 의하여 확증이 있을 때는 5％ 더한 값으로 할 수 있음.    2) KS F 2715 적용, 재령 28일∼42일 사이 </td></tr></tbody></table>
 
 <table><caption>표 1.9-4 노출범주 EA에 따른 결합재 종류</caption><tbody><tr> <td> 노출등급 </td> <td> 결합재의   종류1) </td> <td> 염화칼슘 혼화제 사용유무 </td></tr><tr> <td> EA1 </td> <td> 보통 포틀랜드 시멘트(1종)(KS L 5201) + 포졸란 혹은 슬래그 중용열 포틀랜드 시멘트(2종)(KS L 5201)2)3) 고로 슬래그 시멘트(KS L 5210) 플라이 애시 시멘트(KS L 5211) </td> <td> 제한 없음 </td></tr><tr> <td> EA2 </td> <td> 내황산염 포틀랜드 시멘트(5종)(KS L 5201)3) 고로 슬래그 시멘트(KS L 5210) + 플라이 애시 </td> <td> 허용하지 않음 </td></tr><tr> <td> EA3 </td> <td> 내황산염 포틀랜드 시멘트(5종)(KS L 5201) + 포졸란 또는 슬래그4) </td> <td> 허용하지 않음 </td></tr><tr> <td colspan="3"> 주 1) ASTM C 1012에 따라 황산염 저항성 시험을 시행하여 최대 팽창율 기준을 만족하는 경우에는 결합재 조합과 다른 조합을 사용할 수 있다.    2) 해수에 노출되는 경우에 물-결합재비가 0.4이하 이면 C3A 함량이 10%까지인 1종 또는 3종 등 다른 종류의 시멘트를 사용할 수 있다.    3) EA1, EA2에 대해사는 1종이나 3종을 허용할 수 있다. 단, EA1은 C3A 함량이 8%미만인 경우에 한해 허용한다.    4) 5종 시멘트와 함께 사용하여 황산염에 대한 저항을 개선시킨 실적이 있거나 실험에 의해 증명된 포졸란 또는 슬래그 </td></tr></tbody></table>
 
@@ -938,21 +938,21 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 <img src="../../assets/a75c19a2295aa8826342e1558841bec29319a97e302266450d928c067d120621.gif" alt="KCSC image"> (MPa)                 (2.2-1)
 
-(3) 레디믹스트 콘크리트 사용자는 식 (2.2-2)에 따라 기온보정강도(<img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">)를 더하여 생산자에게 호칭강도(<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image">)로 주문하여야 한다.
+(3) 레디믹스트 콘크리트 사용자는 식 (2.2-2)에 따라 기온보정강도($`T_n`$)를 더하여 생산자에게 호칭강도($`f_{cn}`$)로 주문하여야 한다.
 
 <img src="../../assets/cba39410fc6dc30b131bbf17d954f3681f9bf96af18e138d6a9a820cf884932f.gif" alt="KCSC image">(MPa)                   (2.2-2)
 
-여기서,  <img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">;기온보정강도 (MPa)로서 표 2.2-1에 따른다.
+여기서,  $`T_n`$;기온보정강도 (MPa)로서 표 2.2-1에 따른다.
 
-(4) 배합강도(<img src="../../assets/3eb478fd92ae954a942f6ddc58cc6a2ac0d1a1073165650a42820418428f230d.gif" alt="KCSC image">)는 호칭강도(<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image">) 범위를 35MPa 기준으로 분류한 식 (2.2-3) 및 (2.2-4) 중 각 두 식 (①② 및 ①′②′)에 의한 값 중 큰 값으로 정하여야 한다.
+(4) 배합강도(<img src="../../assets/3eb478fd92ae954a942f6ddc58cc6a2ac0d1a1073165650a42820418428f230d.gif" alt="KCSC image">)는 호칭강도($`f_{cn}`$) 범위를 35MPa 기준으로 분류한 식 (2.2-3) 및 (2.2-4) 중 각 두 식 (①② 및 ①′②′)에 의한 값 중 큰 값으로 정하여야 한다.
 
-<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image"> ≤ 35MPa인 경우                                            (2.2-3)
+$`f_{cn}`$ ≤ 35MPa인 경우                                            (2.2-3)
 
 ①<img src="../../assets/85b91084811423cb202d93998aab4de5829b9213191962e59428219fc15846a0.gif" alt="KCSC image">(MPa)
 
 ②<img src="../../assets/de8625bb3db0ee8ee9a6014382c203ce3bd3f1247724a622ebd17e00384e2bc3.gif" alt="KCSC image">(MPa)
 
-<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image">＞ 35MPa인 경우                                             (2.2-4)
+$`f_{cn}`$＞ 35MPa인 경우                                             (2.2-4)
 
 ①′<img src="../../assets/85b91084811423cb202d93998aab4de5829b9213191962e59428219fc15846a0.gif" alt="KCSC image">(MPa)
 
@@ -960,9 +960,9 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 여기서,  <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image">;압축강도의 표준편차(MPa)
 
-(5) 현장 배치플랜트인 경우는 (4)항에서 호칭강도(<img src="../../assets/76f858384c16f89d289de2f621d6f76c855ba77af6fcb8fae62ee2cfe87a7346.gif" alt="KCSC image">) 대신에 기온보정강도(<img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">)을 고려한 품질기준강도(<img src="../../assets/13f2ebf3088b5f4034978a6f9d39d405e8258d2b8cd28eaeba19e2f48a543692.gif" alt="KCSC image">)를 사용할 수 있다.
+(5) 현장 배치플랜트인 경우는 (4)항에서 호칭강도($`f_{cn}`$) 대신에 기온보정강도($`T_n`$)을 고려한 품질기준강도(<img src="../../assets/13f2ebf3088b5f4034978a6f9d39d405e8258d2b8cd28eaeba19e2f48a543692.gif" alt="KCSC image">)를 사용할 수 있다.
 
-<table><caption>표 2.2-1 콘크리트 강도의 기온에 따른 보정값(<img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">)</caption><tbody><tr> <td> 결합재 종류 </td> <td> 재령 (일) </td> <td colspan="3"> 콘크리트 타설일로부터 재령까지의 예상평균기온의 범위(°C) </td></tr><tr> <td rowspan="3"> 보통포틀랜드 시멘트 플라이 애시 시멘트 1종 고로 슬래그 시멘트 1종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 8 이상∼18 미만 </td> <td> 4 이상∼8 미만 </td></tr><tr> <td> 42 </td> <td> 12 이상 </td> <td> 4 이상∼12 미만 </td> <td> - </td></tr><tr> <td> 56 </td> <td> 7 이상 </td> <td> 4 이상∼7 미만 </td> <td> - </td></tr><tr> <td rowspan="3"> 플라이 애시 시멘트 2종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 10이상∼18미만 </td> <td> 4 이상∼10 미만 </td></tr><tr> <td> 42 </td> <td> 13 이상 </td> <td> 5 이상∼13 미만 </td> <td> 4 이상∼5 미만 </td></tr><tr> <td> 56 </td> <td> 8 이상 </td> <td> 4 이상∼8 미만 </td> <td> - </td></tr><tr> <td rowspan="3"> 고로 슬래그 시멘트 2종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 13이상∼18 미만 </td> <td> 4 이상∼13 미만 </td></tr><tr> <td> 42 </td> <td> 14 이상 </td> <td> 10이상∼14 미만 </td> <td> 4 이상∼10 미만 </td></tr><tr> <td> 56 </td> <td> 10 이상 </td> <td> 5 이상∼10 미만 </td> <td> 4 이상∼5 미만 </td></tr><tr> <td colspan="2"> 콘크리트 강도의 기온에 따른 보정값 <img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image"> (MPa) </td> <td> 0 </td> <td> 3 </td> <td> 6 </td></tr></tbody></table>
+<table><caption>표 2.2-1 콘크리트 강도의 기온에 따른 보정값(<code>T_n</code>)</caption><tbody><tr> <td> 결합재 종류 </td> <td> 재령 (일) </td> <td colspan="3"> 콘크리트 타설일로부터 재령까지의 예상평균기온의 범위(°C) </td></tr><tr> <td rowspan="3"> 보통포틀랜드 시멘트 플라이 애시 시멘트 1종 고로 슬래그 시멘트 1종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 8 이상∼18 미만 </td> <td> 4 이상∼8 미만 </td></tr><tr> <td> 42 </td> <td> 12 이상 </td> <td> 4 이상∼12 미만 </td> <td> - </td></tr><tr> <td> 56 </td> <td> 7 이상 </td> <td> 4 이상∼7 미만 </td> <td> - </td></tr><tr> <td rowspan="3"> 플라이 애시 시멘트 2종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 10이상∼18미만 </td> <td> 4 이상∼10 미만 </td></tr><tr> <td> 42 </td> <td> 13 이상 </td> <td> 5 이상∼13 미만 </td> <td> 4 이상∼5 미만 </td></tr><tr> <td> 56 </td> <td> 8 이상 </td> <td> 4 이상∼8 미만 </td> <td> - </td></tr><tr> <td rowspan="3"> 고로 슬래그 시멘트 2종 </td> <td> 28 </td> <td> 18 이상 </td> <td> 13이상∼18 미만 </td> <td> 4 이상∼13 미만 </td></tr><tr> <td> 42 </td> <td> 14 이상 </td> <td> 10이상∼14 미만 </td> <td> 4 이상∼10 미만 </td></tr><tr> <td> 56 </td> <td> 10 이상 </td> <td> 5 이상∼10 미만 </td> <td> 4 이상∼5 미만 </td></tr><tr> <td colspan="2"> 콘크리트 강도의 기온에 따른 보정값 <code>T_n</code> (MPa) </td> <td> 0 </td> <td> 3 </td> <td> 6 </td></tr></tbody></table>
 
 (6) 콘크리트 압축강도의 표준편차는 실제 사용한 콘크리트의 30회 이상의 시험실적으로부터 결정하는 것을 원칙으로 한다. 그러나 압축강도의 시험 횟수가 29회 이하이고 15회 이상인 경우는 그것으로 계산한 표준편차에 표 2.2-2의 보정계수를 곱한 값을 표준편차로 사용할 수 있다.
 
@@ -970,7 +970,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 (7) 콘크리트 압축강도의 표준편차를 알지 못할 때, 또는 압축강도의 시험 횟수가 14회 이하인 경우 콘크리트의 배합강도는 표 2.2-3과 같이 정할 수 있다.
 
-<table><caption>표 2.2-3 압축강도의 시험 횟수가 14회 이하이거나 기록이 없는 경우의 배합강도</caption><tbody><tr> <td> 호칭강도(MPa) </td> <td> 배합강도(MPa) </td></tr><tr> <td> 21 미만 21 이상  35 이하 35 초과 </td> <td> <img src="../../assets/aad6a681bef04d1101fca03c856069fc700906c66c806149831c204c41363d4c.gif" alt="KCSC image">+7 <img src="../../assets/aad6a681bef04d1101fca03c856069fc700906c66c806149831c204c41363d4c.gif" alt="KCSC image">+8.5 1.1<img src="../../assets/aad6a681bef04d1101fca03c856069fc700906c66c806149831c204c41363d4c.gif" alt="KCSC image">+5 </td></tr><tr> <td colspan="2">   </td></tr></tbody></table>
+<table><caption>표 2.2-3 압축강도의 시험 횟수가 14회 이하이거나 기록이 없는 경우의 배합강도</caption><tbody><tr> <td> 호칭강도(MPa) </td> <td> 배합강도(MPa) </td></tr><tr> <td> 21 미만 21 이상  35 이하 35 초과 </td> <td> <code>f_{cm}</code>+7 <code>f_{cm}</code>+8.5 1.1<code>f_{cm}</code>+5 </td></tr><tr> <td colspan="2">   </td></tr></tbody></table>
 
 #### 2.2.3 물-결합재비
 
@@ -1396,7 +1396,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 (1) 압축강도에 의한 콘크리트의 품질 검사를 하는 경우에는 표 3.5-3에 의한다.
 
-<table><caption>표 3.5-3 압축강도에 의한 콘크리트의 품질 검사</caption><tbody><tr> <td rowspan="2"> 종류 </td> <td rowspan="2"> 항목 </td> <td rowspan="2"> 시험·검사 방법 </td> <td rowspan="2"> 시기 및 횟수1) </td> <td colspan="2"> 판정기준 </td></tr><tr> <td> <img src="../../assets/05367c11395707ce32d90814ac1cb5c63bf7f1f1fb47d5a2702c63e69d0d2ede.gif" alt="KCSC image"> ≤ 35 MPa </td> <td> <img src="../../assets/05367c11395707ce32d90814ac1cb5c63bf7f1f1fb47d5a2702c63e69d0d2ede.gif" alt="KCSC image"> ＞ 35 MPa </td></tr><tr> <td> 호칭강도로부터 배합을 정한 경우 </td> <td rowspan="2"> 압축강도 (재령 28일의 표준양생 공시체) </td> <td rowspan="2"> KS F 2405의 방법1) </td> <td rowspan="2"> 1회/일, 구조물의 중요도와 공사의 규모에 따라 120㎥ 마다  1회, 또는배합이 변경될 때마다 </td> <td> ①연속 3회 시험값의 평균이 호칭강도이상  ②1회 시험값이 (호칭강도-3.5MPa) 이상  </td> <td> ①연속 3회 시험값의 평균이 호칭강도 이상  ②1회 시험값이 호칭강도의 90 % 이상 </td></tr><tr> <td> 그 밖의 경우 </td> <td colspan="2"> 압축강도의 평균값이 품질기준강도2) 이상일 것 </td></tr><tr> <td colspan="6"> 주 1) 1회의 시험값은 공시체 3개의 압축강도 시험값의 평균값임    2) 현장 배치플랜트를 구비하여 생산·시공하는 경우에는 설계기준압축강도와 내구성 설계에 따른 내구성기준압축강도 중에서 큰 값으로 결정된 품질기준강도를 기준으로 검사 </td></tr></tbody></table>
+<table><caption>표 3.5-3 압축강도에 의한 콘크리트의 품질 검사</caption><tbody><tr> <td rowspan="2"> 종류 </td> <td rowspan="2"> 항목 </td> <td rowspan="2"> 시험·검사 방법 </td> <td rowspan="2"> 시기 및 횟수1) </td> <td colspan="2"> 판정기준 </td></tr><tr> <td> <code>f_{cr}</code> ≤ 35 MPa </td> <td> <code>f_{cr}</code> ＞ 35 MPa </td></tr><tr> <td> 호칭강도로부터 배합을 정한 경우 </td> <td rowspan="2"> 압축강도 (재령 28일의 표준양생 공시체) </td> <td rowspan="2"> KS F 2405의 방법1) </td> <td rowspan="2"> 1회/일, 구조물의 중요도와 공사의 규모에 따라 120㎥ 마다  1회, 또는배합이 변경될 때마다 </td> <td> ①연속 3회 시험값의 평균이 호칭강도이상  ②1회 시험값이 (호칭강도-3.5MPa) 이상  </td> <td> ①연속 3회 시험값의 평균이 호칭강도 이상  ②1회 시험값이 호칭강도의 90 % 이상 </td></tr><tr> <td> 그 밖의 경우 </td> <td colspan="2"> 압축강도의 평균값이 품질기준강도2) 이상일 것 </td></tr><tr> <td colspan="6"> 주 1) 1회의 시험값은 공시체 3개의 압축강도 시험값의 평균값임    2) 현장 배치플랜트를 구비하여 생산·시공하는 경우에는 설계기준압축강도와 내구성 설계에 따른 내구성기준압축강도 중에서 큰 값으로 결정된 품질기준강도를 기준으로 검사 </td></tr></tbody></table>
 
 (2) 압축강도에 의한 콘크리트의 품질관리는 일반적인 경우 조기재령에 있어서의 압축강도에 의해 실시한다. 이 경우, 시험체는 구조물에 사용되는 콘크리트를 대표할 수 있도록 채취하여야 한다.
 
@@ -1458,7 +1458,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 (4) 현장양생공시체의 품질검사는 표 3.5-7에 따른다.
 
-<table><caption>표 3.5-7 현장양생공시체에 의한 콘크리트의 품질검사</caption><tbody><tr> <td rowspan="2"> 종류 </td> <td rowspan="2"> 항목 </td> <td rowspan="2"> 시험·검사 방법 </td> <td rowspan="2"> 시기 및 횟수 </td> <td colspan="2"> 판정기준 </td></tr><tr> <td> <img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">3) ≤ 35 MPa </td> <td> <img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">3) ＞ 35 MPa </td></tr><tr> <td> 현장양생공시체의 품질검사 </td> <td> 압축강도 (재령28일의 현장양생공시체) </td> <td> KS F 2405의 방법1) </td> <td> 1회/일, 1회/층2), 1회/타설구획4), 배합이 변경될 때마다 또는 현장양생조건이 상이한 경우마다 1회 </td> <td> ① 연속 3회 시험값의 평균이 품질기준강도(<img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">) 이상  ② 1회 시험값이 품질기준강도(<img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">)-3.5MPa 이상  </td> <td> ① 연속 3회 시험값의 평균이 품질기준강도(<img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">) 이상  ② 1회 시험값이 품질기준강도(<img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">)의 90 % 이상 </td></tr><tr> <td colspan="6"> 주 1) 1회의 시험값은 공시체 3개의 압축강도 시험값의 평균값    2) 층은 타설층 기준    3) 품질기준강도(<img src="../../assets/2da384f363af76e56a3bd263edbbc7240298df85f531cde4b729fdb3f598e0cf.gif" alt="KCSC image">)는 콘크리트의 설계기준압축강도(<code>f_{ck}</code>)와 내구성기준압축강도(<img src="../../assets/21ae939f645fcb5a8fd1117284fe516730c51b74addc4a5a8ffae1bb02e38c69.gif" alt="KCSC image">) 중 큰 값으로 정함    4) 타설구획 별로 타설량의 2/3 시점에서 실시하며, 레미콘 혼용타설 시 레미콘 공급업체별 1회 시험  </td></tr></tbody></table>
+<table><caption>표 3.5-7 현장양생공시체에 의한 콘크리트의 품질검사</caption><tbody><tr> <td rowspan="2"> 종류 </td> <td rowspan="2"> 항목 </td> <td rowspan="2"> 시험·검사 방법 </td> <td rowspan="2"> 시기 및 횟수 </td> <td colspan="2"> 판정기준 </td></tr><tr> <td> <code>f_{cq}</code>3) ≤ 35 MPa </td> <td> <code>f_{cq}</code>3) ＞ 35 MPa </td></tr><tr> <td> 현장양생공시체의 품질검사 </td> <td> 압축강도 (재령28일의 현장양생공시체) </td> <td> KS F 2405의 방법1) </td> <td> 1회/일, 1회/층2), 1회/타설구획4), 배합이 변경될 때마다 또는 현장양생조건이 상이한 경우마다 1회 </td> <td> ① 연속 3회 시험값의 평균이 품질기준강도(<code>f_{cq}</code>) 이상  ② 1회 시험값이 품질기준강도(<code>f_{cq}</code>)-3.5MPa 이상  </td> <td> ① 연속 3회 시험값의 평균이 품질기준강도(<code>f_{cq}</code>) 이상  ② 1회 시험값이 품질기준강도(<code>f_{cq}</code>)의 90 % 이상 </td></tr><tr> <td colspan="6"> 주 1) 1회의 시험값은 공시체 3개의 압축강도 시험값의 평균값    2) 층은 타설층 기준    3) 품질기준강도(<code>f_{cq}</code>)는 콘크리트의 설계기준압축강도(<code>f_{ck}</code>)와 내구성기준압축강도(<code>f_{cd}</code>) 중 큰 값으로 정함    4) 타설구획 별로 타설량의 2/3 시점에서 실시하며, 레미콘 혼용타설 시 레미콘 공급업체별 1회 시험  </td></tr></tbody></table>
 
 ##### 3.5.5.7 시험 결과 콘크리트의 강도가 작게 나오는 경우
 

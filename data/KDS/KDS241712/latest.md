@@ -108,7 +108,7 @@ captured_blocks_sha256: "2b6df628c640e336c93c8e6f845481aee60df664e18e25e1d66eddc
 
 $`f_{\bar{x}}`$        = <img src="../../assets/4f199f64b641ef4d73c3e5f26708539a1fe5090911b2b3859c98db6d5beb6d5c.gif" alt="KCSC image"> 산정 시 전단철근의 항복강도 (4.6.4.2)
 
-<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 산정 시 고려하는 방향으로의 단면 치수 (4.6.4.2)
+$`h`$         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 산정 시 고려하는 방향으로의 단면 치수 (4.6.4.2)
 
 <img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">          = 위험도계수 (4.1.1.2, 4.4.2.1)
 
@@ -162,7 +162,7 @@ $`\bar{R}`$         = 원형단면 기초의 가상의 부가질량 산정하는
 
 <img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image">         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 에서 축방향철근비를 고려하는 계수 (4.6.4.2)
 
-<img src="../../assets/9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif" alt="KCSC image">         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 에서 소요변위연성도에 따른 전단강도 감소를 고려하는 계수 (4.6.4.2)
+$`\eta`$         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 에서 소요변위연성도에 따른 전단강도 감소를 고려하는 계수 (4.6.4.2)
 
 <img src="../../assets/b069c25e3e2f1e0da16070cec012e8e4b19ab2fd49bc7d76f5a1edce86a96eee.gif" alt="KCSC image">       = 콘크리트 크리프에 의한 거더의 이동량(mm) (4.2.6)
 
@@ -738,7 +738,7 @@ $$
 
 <img src="../../assets/b549379e26a390853dec542f73964ef5ac6f378fdf8a4457c7b2c261ca7093f6.gif" alt="KCSC image">      = <img src="../../assets/38c5fe020bec502e4e9e8b1aba5661ab24887ec3238be2f2f0bdcb728f9b2607.gif" alt="KCSC image"> : 검토단면에서 최대응답(단면력) 시의 모멘트(<img src="../../assets/dc6faec7d0dc5f4f9f33f9689ca9bd962433c3cca863d33244936a79abeca49d.gif" alt="KCSC image">)와 전단력(<img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image">)의 비이며, 단일곡률을 갖는 캔틸레버 교각에서는 교각의 높이로 할 수 있으며 다주가구의 경우에는 모멘트 변곡점까지의 높이로 할 수 있다.
 
-<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">      = 고려하는 방향으로의 단면의 치수
+$`h`$      = 고려하는 방향으로의 단면의 치수
 
 <img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image">      = <img src="../../assets/a2ba5deec2e5cba4cfce2825d3f574ac03a8480e085b24c01d0cda129c661bfe.gif" alt="KCSC image">  다만, <img src="../../assets/8b120136d6260d2bac846044d9804e53b56e3e4eaecdfb728f20c219b0f3542c.gif" alt="KCSC image">
 

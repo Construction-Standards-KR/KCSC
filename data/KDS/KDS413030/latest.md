@@ -336,7 +336,7 @@ $`A_c`$       ：내부지점 또는 집중하중 점의 지압스티프너에 �
 
 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">       ：인장력을 받는 부재의 유효순단면적
 
-<img src="../../assets/2a54a7d828f955754f69f03768d9ee7f7bf00e98a8f0ab5e5300849c21b30f4d.gif" alt="KCSC image">       ：플랜지와 끝단스티프너의 단면적
+$`A_f`$       ：플랜지와 끝단스티프너의 단면적
 
 <img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image">       ：부재의 총단면적
 
@@ -924,7 +924,7 @@ $`S`$        ：1.28<img src="../../assets/370b904583bd7271fcf7b375edbeb890666d7
 
 <img src="../../assets/7e130bb17f6ba10b2ac1744b387f3266b8ef08b2c123b8f6c221a994367fb871.gif" alt="KCSC image">       ：4.2에 따라서 산정된 설계인장강도
 
-<img src="../../assets/c448b498e4347d4dfdae145e979638d5e4c208b8df1b553f5f09fd4cb452c9fa.gif" alt="KCSC image">       ：공칭인장강도
+$`T_n`$       ：공칭인장강도
 
 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">       ：인장력 받는 접합부의 소요강도
 
@@ -2700,7 +2700,7 @@ $$
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image">  : 비틀림 상수
 
-<img src="../../assets/5a4049fadf1fb71c85121c3504e823d6defc0ef23c5faa6de3b096e32345a355.gif" alt="KCSC image"> : 단면의 비틀림 와핑 상수
+$`C_w`$ : 단면의 비틀림 와핑 상수
 
 <img src="../../assets/cee6120c294f3d4c7c67a5943665cb97406f6137b8e802c90178eb1279254042.gif" alt="KCSC image"> : 비틀림에 대한 유효길이계수
 
@@ -6778,7 +6778,7 @@ $$
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
 
-<img src="../../assets/5a4049fadf1fb71c85121c3504e823d6defc0ef23c5faa6de3b096e32345a355.gif" alt="KCSC image"> : 단면의 비틀림 와핑 상수
+$`C_w`$ : 단면의 비틀림 와핑 상수
 
 <img src="../../assets/f817c81b2af9d22bc9664656bb0da14a3a37d6aa945ceb5eb3dc3c840ebf6eb4.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향 도심부터 전단중심까지의 거리
 

@@ -60,7 +60,7 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 ·<img src="../../assets/af385d2390d751797200eb484f970389118358eb93886c71c9f802a50274c891.gif" alt="KCSC image">            = 주탑 높이 (4.2.1)
 
-·<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">            = 교량 상부구조 높이 (4.2.1)
+·$`h`$            = 교량 상부구조 높이 (4.2.1)
 
 ·<img src="../../assets/8720a020f60bd72a2feb075f208e9743e5ecbd73138405b72e45d56828b49328.gif" alt="KCSC image">            = 난류강도 (4.2.5)
 

@@ -86,7 +86,7 @@ captured_blocks_sha256: "4400901c1be616f3f698ae4b21f8d8da0123457bced6b2741cb7cc9
 
 ·<img src="../../assets/4ff45ce5382e8cce084c4f4d656075caa912c60a4c6949e882133b21d5ddf2a3.gif" alt="KCSC image">        = 케이블의 일정진폭 피로한계값(표 4.1-1) (4.1.3)
 
-·<img src="../../assets/9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif" alt="KCSC image">              = 피로한계상태에서의 하중계수 (4.1.3)
+·$`\eta`$              = 피로한계상태에서의 하중계수 (4.1.3)
 
 ·<img src="../../assets/af6fdc53203fa8f8e290a4aceada801166eb35f5694ca19dc9845d91b8c8961f.gif" alt="KCSC image">             = 행어의 2차응력을 검토할 때의 행어 꺾임각 (4.2.1.5)
 
@@ -166,7 +166,7 @@ $$
 
 여기서,
 
-<img src="../../assets/9aa58069a0c55192f4037ce543dbcc48a94c2ad58fa859c5544eeb1f15bebfb4.gif" alt="KCSC image">              = 0.75 = 하중계수
+$`\eta`$              = 0.75 = 하중계수
 
 <img src="../../assets/9410997c407a9d22aed4f7506b668143e6ac32debd20dfaeea35690028a1c023.gif" alt="KCSC image">          = 공칭피로강도
 

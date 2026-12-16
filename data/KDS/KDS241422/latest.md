@@ -258,7 +258,7 @@ $$
 
 여기서,
 
-<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image"> = 피복 콘크리트 내부의 평균 상대습도
+$`h`$ = 피복 콘크리트 내부의 평균 상대습도
 
 <img src="../../assets/b55945df4b262b069db8e1d4e00ba5051d8fa79bcce374e97c976cfa51c03dce.gif" alt="KCSC image"> = 전이 상대습도(transition humidity), <img src="../../assets/e861edacea4a67e64eed00d7a7f68c8a91e0a644c44073ea35c8fa4353316214.gif" alt="KCSC image">
 

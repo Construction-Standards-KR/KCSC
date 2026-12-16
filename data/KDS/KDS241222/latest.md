@@ -102,7 +102,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/af385d2390d751797200eb484f970389118358eb93886c71c9f802a50274c891.gif" alt="KCSC image">            =파고 (4.9.4)
 
-·<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">            =구조물의 전면수심 (4.9)
+·$`h`$            =구조물의 전면수심 (4.9)
 
 ·<img src="../../assets/1783f31ca3cb7c8e9f482b8ce2e22f6c9cfe5a9ea43e48f6a5883a839fed632a.gif" alt="KCSC image">           =바지선 선수부 깊이 (4.17.5.1)
 
@@ -470,7 +470,7 @@ $$
 
 여기서,
 
-<img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">      = 구조물의 전면수심
+$`h`$      = 구조물의 전면수심
 
 <img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">     = 유의파고
 
