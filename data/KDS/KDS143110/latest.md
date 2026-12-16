@@ -2730,29 +2730,41 @@ $$
 
 <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 소성거동을 보장하는 비지지길이의 한계 (mm)
 
-<img src="../../assets/dffddf4eb3a0748eebc5eb03b0328015108a3626f6a06606cfa18f7290c9a290.gif" alt="KCSC image">   (4.3-170)
+$$
+= 1.0 r_t \sqrt{\frac{E}{F_{yc}}} \tag{4.3-170}
+$$
 
 <img src="../../assets/01688286dabf86c2fba5060029ce1ac68171396e070ce503b1fba97c8df7af37.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 비탄성 횡비틀림좌굴을 보장하는 비지지길이의 한계 (mm)
 
-<img src="../../assets/7f42537d22db16b07cd78d89fc2aa1ed562f87361943eee006121b008a9d1904.gif" alt="KCSC image">    (4.3-171)
+$$
+= \pi r_t \sqrt{\frac{E}{F_{yr}}} \tag{4.3-171}
+$$
 
 <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 모멘트 보정계수
 
 (가)  브레이싱이 없는 캔틸레버나 <img src="../../assets/ee00f18c1ed2960e677ea4f13e25273d59ff729fdcd1859ba85eefae04e234a7.gif" alt="KCSC image">&gt;1 또는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">=0인 부재
 
-<img src="../../assets/6747175e32fbc2b88d0b083ab722783bfbd500084c02d5cf5c6c4cb6df812e53.gif" alt="KCSC image">                        (4.3-172)
+$$
+C_b = 1.0 \tag{4.3-172}
+$$
 
 (나)  그 밖의 모든 경우
 
-<img src="../../assets/204438e1b0544f9c8e78a9f1a3f92218a779a874369c09e78210f543183f4fec.gif" alt="KCSC image">              (4.3-173)
+$$
+C_b = 1.75 - 1.05 \left(\frac{f_1}{f_2}\right) + 0.3 \left(\frac{f_1}{f_2}\right)^2 \le 2.3 \tag{4.3-173}
+$$
 
 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 탄성 횡비틀림좌굴응력 (MPa)
 
-<img src="../../assets/99f312d0f35ed5e72a9bc8b3393507407613892a30a9c6627a3028282e9c0de7.gif" alt="KCSC image">                                   (4.3-174)
+$$
+= \frac{C_b R_b \pi^2 E}{(L_b / r_t)^2} \tag{4.3-174}
+$$
 
 <img src="../../assets/2c5edd371e10d02a0a33c2c0ccde5980a213ed2b565a8fd06085e5a944021af3.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 압축플랜지와 압축을 받는 웨브 높이의 1/3을 합한 면적의 연직축에 대한 유효회전반경 (mm)
 
-<img src="../../assets/722c77b35d9c948ea7c97c992eacf63b860e74daf7126c34fe746bca59a9bc81.gif" alt="KCSC image">                            (4.3-175)
+$$
+= \frac{b_{fc}}{\sqrt{12 \left(1 + \frac{1}{3} \frac{D_c t_w}{b_{fc} t_{fc}}\right)}} \tag{4.3-175}
+$$
 
 여기서,
 
@@ -2768,11 +2780,15 @@ $$
 
 ㉮  브레이싱 양단 지점 간의 거리에 따라 모멘트의 변화가 오목한 형태인 경우
 
-<img src="../../assets/82f5eef82b005acd8c8a0b1e30793b535d6f17daad1513e55f6286a5da1186a1.gif" alt="KCSC image">                        (4.3-176)
+$$
+f_1 = f_0 \tag{4.3-176}
+$$
 
 ㉯  그 밖의 경우
 
-<img src="../../assets/7514ffda4d2307b84cd317cb747784c80ad4d6b9aea018d78df05864ac5c1382.gif" alt="KCSC image">                  (4.3-177)
+$$
+f_1 = 2 f_{mid} - f_2 \ge f_0 \tag{4.3-177}
+$$
 
 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">  : 브레이싱 양단 지점에서 발생하는 압축응력 중 큰 값 (MPa). 가장 불리한 계수하중을 적용하며 항상 양의 값을 갖는다. 브레이싱 양 지점에서 플랜지의 응력이 0이거나 인장으로 작용하는 경우에는 0으로 한다.
 
@@ -2802,7 +2818,9 @@ $$
 
 (1) 강도한계상태에서 직선 및 곡선 웨브 패널은 다음을 만족해야 한다.
 
-<img src="../../assets/fb6b1057a7c5c1ce2f3215750d37e2bc0e139c7b7477ab41905c6f5e6350dc6a.gif" alt="KCSC image">                      (4.3-179)
+$$
+V_u \le \phi_v V_n \tag{4.3-179}
+$$
 
 여기서, <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항계수
 
@@ -2826,9 +2844,13 @@ $$
 
 (1) 비보강 웨브의 공칭전단강도는 다음과 같이 구한다.
 
-<img src="../../assets/8e01267b7a182ab13cf040a00ce6979addedc6d74775f072ae17c1ce59c5df04.gif" alt="KCSC image">                    (4.3-180)
+$$
+V_n = V_{cr} = C V_p \tag{4.3-180}
+$$
 
-<img src="../../assets/fc159516dc9bfd9ae4f2e6b559711399dc90ac9bfe4f72eab0d88df7805fcef6.gif" alt="KCSC image">                  (4.3-181)
+$$
+V_p = 0.58 F_{yw} D t_w \tag{4.3-181}
+$$
 
 여기서, <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한 전단좌굴응력의 비로서, 전단좌굴계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 5.0으로 한다.
 
@@ -2850,11 +2872,15 @@ $$
 
 내측 웨브 패널이 4.3.3.1.9.1에 따라 설계되고 전체 패널 단면이 다음 단면비를 만족하는 경우에는,
 
-<img src="../../assets/203477bcc2f03812b73e5f245dfb15c799bbb6992da26941db1cc85e98822a45.gif" alt="KCSC image">                  (4.3-182)
+$$
+\frac{2 D t_w}{(b_{fc} t_{fc} + b_{ft} t_{ft})} \le 2.5 \tag{4.3-182}
+$$
 
 ① 공칭전단강도는 다음 식으로 구한다.
 
-<img src="../../assets/e193a48c5fc7ac042794e390f143baa7fa447e459051b7090ec87e2e92aad957.gif" alt="KCSC image">              (4.3-183)
+$$
+V_n = V_p \left[ C + \frac{0\cdot 87(1-C)}{\sqrt{1+\left(\frac{d_0}{D}\right)^2}} \right] \tag{4.3-183}
+$$
 
 여기서, <img src="../../assets/b96992e821a530aae985d78554c0ded8a628aab888d5bfbbe9760397dfc7c42c.gif" alt="KCSC image"> (4.3-184)
 
@@ -2870,33 +2896,47 @@ $$
 
 가.  <img src="../../assets/82a26e4a69b12e3c4a5bca04078623c84d9338b16c91a7056b08acff22ee91ba.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/75fef47c6b0f4cbce77e7e70321e3246b0abdaceec2fd43565b1455a6743da5a.gif" alt="KCSC image">                        (4.3-185)
+$$
+C = 1.0 \tag{4.3-185}
+$$
 
 나.  <img src="../../assets/f44a4b66925a4932853b4d8c94b7c39a5c2d4544b8f8fbdbfbf941b59219f2d6.gif" alt="KCSC image">  인 경우
 
-<img src="../../assets/b8ad5aedde3ba0ec74e84dbceaaa3134214ec7c1cb61e614d5ef73f626bea68d.gif" alt="KCSC image">                  (4.3-186)
+$$
+C = \frac{1\cdot 12}{(D/t_w)} \sqrt{\frac{E k}{F_{yw}}} \tag{4.3-186}
+$$
 
 다.  <img src="../../assets/b690bafad0329ea3687671fe4cbf21a047dd21cbce5e327228e97f0ceca410f9.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/5ce861fd724ada0640617e727007722b9f9012b197a4b0fac182694568b05c6e.gif" alt="KCSC image">                  (4.3-187)
+$$
+C = \frac{1\cdot 57}{(D/t_w)^2} \left( \frac{E k}{F_{yw}} \right) \tag{4.3-187}
+$$
 
 여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 전단좌굴계수
 
-<img src="../../assets/266c89783c1f4f5a36528260cec5c0d505657300d80ede2e52e18a3570fde3db.gif" alt="KCSC image">   (4.3-188)
+$$
+= 5 + \frac{5}{(d_0/D)^2} \tag{4.3-188}
+$$
 
 ③  그 밖의 경우 공칭전단강도는 다음과 같이 구한다.
 
-<img src="../../assets/afdc1835413a596171d91c07aef55c7c01e1fc385852be4a45a9fa9a5d69ff37.gif" alt="KCSC image">           (4.3-189)
+$$
+V_n = V_p \left[ C + \frac{0\cdot 87(1-C)}{\left( \sqrt{1+\left(\frac{d_0}{D}\right)^2} + \frac{d_0}{D} \right)} \right] \tag{4.3-189}
+$$
 
 (3) 단부 패널
 
 ① 단부 패널의 공칭전단강도는 다음과 같이 구한다.
 
-<img src="../../assets/8e01267b7a182ab13cf040a00ce6979addedc6d74775f072ae17c1ce59c5df04.gif" alt="KCSC image">                    (4.3-190)
+$$
+V_n = V_{cr} = C V_p \tag{4.3-190}
+$$
 
 여기서, <img src="../../assets/01d9655eb9edd3b2384d5dc5eab9d6b9a14470a5cebce8dcee9e281d550786bd.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 소성전단력 (N)
 
-<img src="../../assets/4b1d92d0ad8af7ce4c520963064fc05c154e42d33cf1803fcc5b530a0cd96931.gif" alt="KCSC image"> (4.3-191)
+$$
+= 0.5 S F_{yw} D t_w \tag{4.3-191}
+$$
 
 <img src="../../assets/b0502b88c7293b1dfec1b46ef96e69b50d2369dfba2e632a183d8745e3368cfa.gif" alt="KCSC image"> : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된
 
@@ -2932,27 +2972,37 @@ $$
 
 ②  전단연결재의 피치 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/c87d49ebd4ec34e089ebcbc4bd68d5e25950a01c7d051759e31ae8387a255f08.gif" alt="KCSC image">                       (4.3-192)
+$$
+p \le \frac{n Z_r}{V_{sr}} \tag{4.3-192}
+$$
 
 여기서,
 
 <img src="../../assets/ccf32b1947095e736017b9b3a73d689aa18c5f0b4462fa5e0fe7d998afbc97a8.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 단위길이 당 수평방향 피로전단력 발생범위 (N/mm)
 
-<img src="../../assets/f94ff2eedbba03ad1d1ff117b81cf59ec874bc436a5180fd16203eaa559a1749.gif" alt="KCSC image">                             (4.3-193)
+$$
+= \sqrt{(V_{fat})^2 + (F_{fat})^2} \tag{4.3-193}
+$$
 
 <img src="../../assets/c6b0d0822dfe4a33f468565af5a70e5ddbb04ae53d21cce35f1dec72dd509f30.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 단위길이 당 종방향 피로전단력 발생범위 (N/mm)
 
-<img src="../../assets/795df4e4f5baeea15854f407f719dc93a07ac17177976342bc40897b0323c932.gif" alt="KCSC image">                                        (4.3-194)
+$$
+= \frac{V_j Q}{I} \tag{4.3-194}
+$$
 
 <img src="../../assets/38dafea37418309815b93b1aa26f06283e37e83ba113243c6092a63856e7c200.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 단위길이 당 반경방향 피로전단력 발생범위 (N/mm)
 
 다음 중 큰 값을 적용한다.
 
-<img src="../../assets/e9fbfbfe5d45a97b8e421e5aa89290df47de535950ffbdbab7e841c860334638.gif" alt="KCSC image">                    (4.3-195)
+$$
+F_{fat1} = \frac{A_{bot} \sigma_{flg} l}{w R} \tag{4.3-195}
+$$
 
 또는
 
-<img src="../../assets/0ba4881a254013a72e208c774e2752e0196a623a91f68231476c8205b12e9534.gif" alt="KCSC image">                      (4.3-196)
+$$
+F_{fat2} = \frac{F_{sc}}{w} \tag{4.3-196}
+$$
 
 <img src="../../assets/46929d0a2ca07c66e797b8b8a0b28a963d947ce10428b495c2c37d1a7b5aad25.gif" alt="KCSC image"> : 플랜지 횡방향 휨을 고려하지 않은 하부플랜지의 종방향 피로응력 발생범위 (MPa)
 
@@ -3002,11 +3052,15 @@ $$
 
 가. 무한수명 전단피로강도는 다음과 같다.
 
-<img src="../../assets/d63dfdf89254e00d6c0d35ff252366a6c1df40d6821844c81d5e3c558b20e645.gif" alt="KCSC image">                      (4.3-197)
+$$
+Z_r = 18.9 d^2 \tag{4.3-197}
+$$
 
 나. 그렇지 않은 경우, 전단피로강도는 다음과 같다.
 
-<img src="../../assets/ffee80d447a31af83ecab5c200a695a16af2edc50d7ed594e236ba280e1a44d6.gif" alt="KCSC image">                        (4.3-198)
+$$
+Z_r = \alpha d^2 \tag{4.3-198}
+$$
 
 여기서,  <img src="../../assets/ec136fa56a17aa467fb0602cfc551367aceede2cb63650bc4a4bdcd93b19cae9.gif" alt="KCSC image">   (4.3-199)
 
@@ -3014,11 +3068,15 @@ $$
 
 가. 무한수명 전단피로강도는 다음과 같다.
 
-<img src="../../assets/99d544a63a5ae0678fdbcb91ca8035b40d7e717e36decbfc9e790ee47f509ae2.gif" alt="KCSC image">                      (4.3-200)
+$$
+Z_r = 183.9 w \tag{4.3-200}
+$$
 
 나. 그렇지 않은 경우, 전단피로강도는 다음과 같다.
 
-<img src="../../assets/b16e781ea95948f3bbf7a2cc25951a22d04cdc1c1298ec0d6545666e57664bfc.gif" alt="KCSC image">                       (4.3-201)
+$$
+Z_r = B w \tag{4.3-201}
+$$
 
 여기서, <img src="../../assets/0363e96cbea4c6db9b0904d789eef6f22fab9dcd9a706da095719636caf0a551.gif" alt="KCSC image">      (4.3-202)
 
@@ -3036,7 +3094,9 @@ $$
 
 (2) 추가적인 전단연결재의 개수 <img src="../../assets/b3f84e6f4b630b324acc58717ca6ea28630f6e7805e500fe6c989eaf8f94f1b0.gif" alt="KCSC image">는 다음과 같다.
 
-<img src="../../assets/c834efdfeb0a470bc1e64890375c18ed24c5e77e47efbcb31ff63f66727bb4d9.gif" alt="KCSC image">                      (4.3-203)
+$$
+n_{oc} = \frac{A_s f_{sr}}{Z_r} \tag{4.3-203}
+$$
 
 여기서, <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> : 내부지점부에서 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (mm2)
 
@@ -3052,7 +3112,9 @@ $$
 
 강도한계상태에서 전단연결재의 설계전단강도 <img src="../../assets/9dfbe9c1bbd3133e57ba823d9bd1d78da7e72add579d989e6d9ea6f795b9f6c2.gif" alt="KCSC image">은 다음과 같이 구한다.
 
-<img src="../../assets/ba471de685520e030339c5a8a622073615f398d27836bae2eab153b242cb2632.gif" alt="KCSC image">                       (4.3-204)
+$$
+Q_r = \phi_{sc} Q_n \tag{4.3-204}
+$$
 
 여기서, <img src="../../assets/f9ecea7c2b6e59c04142758715c3d954c815a1a1ba8e35e8c4987e359307bb74.gif" alt="KCSC image"> : 4.3.3.1.10.4(3)에 규정된 전단연결재의 공칭전단강도 (N)
 
@@ -3060,7 +3122,9 @@ $$
 
 강도한계상태에서 전단연결재의 최소개수는 다음과 같이 구한다.
 
-<img src="../../assets/c02a2ab30b13e4ed6be275eda271ca74a27b5ea6e9ae455e27826546c10a23ea.gif" alt="KCSC image">                        (4.3-205)
+$$
+n = \frac{P}{Q_r} \tag{4.3-205}
+$$
 
 여기서, <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image"> : 4.3.3.1.10.4(2)에 규정된 총 공칭전단력 (N)
 
@@ -3070,21 +3134,29 @@ $$
 
 ①  단순교 및 최종조건이 부모멘트부의 비합성단면 연속교인 경우, 최대정모멘트(활하중+충격하중) 지점과 양측으로 인접한 모멘트가 0인 구간에서의 총 공칭전단력 <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image">는 다음과 같이 구한다.
 
-<img src="../../assets/dd3f30771b41db856e66aba51d3a08d3de717f3300f6d3bd94b6a7c21c43dad1.gif" alt="KCSC image">                     (4.3-206)
+$$
+P = \sqrt{P_p^2 + F_p^2} \tag{4.3-206}
+$$
 
 여기서,
 
 <img src="../../assets/6218fd1fe049da5980c50552c6cfac4cb2d2173dd51679e5eea865447fe2ca41.gif" alt="KCSC image"> : 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 종방향 전단력으로  다음 중 작은 값을 취한다 (N).
 
-<img src="../../assets/6444c3ccc769349973a77e35a1d6dbc9ca05a47a093ace76de5e9e1e82da1bf5.gif" alt="KCSC image">                    (4.3-207)
+$$
+P_{1p} = 0.85 f_c' b_s t_s \tag{4.3-207}
+$$
 
 또는
 
-<img src="../../assets/14f263bc9db148194e0ed70d79950e8b8f8b20828a572ee6764eac5da476e4d9.gif" alt="KCSC image">           (4.3-208)
+$$
+P_{2p} = F_{yw} D t_w + F_{yt} b_{ft} t_{ft} + F_{yc} b_{fc} t_{fc} \tag{4.3-208}
+$$
 
 <img src="../../assets/af526d8502faecd3eef24d197b31a0092459dae54a3027ae36299e87cfd0dca2.gif" alt="KCSC image"> : 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 반경방향 전단력(N) 으로서 다음과 같다.
 
-<img src="../../assets/804c577fc94fc4581822e59e1ac04709d5f82c77e527ffb8aabd4d7735cfb91f.gif" alt="KCSC image">                       (4.3-209)
+$$
+F_p = P_p \frac{L_p}{R} \tag{4.3-209}
+$$
 
 여기서, <img src="../../assets/107f44ff0d6c6723a3de4d0d519555f92b31c287e7c899cca3b8269cb4d056be.gif" alt="KCSC image"> : 콘크리트 바닥판의 유효폭 (mm)
 
@@ -3098,7 +3170,9 @@ $$
 
 ③ 최종조건이 부모멘트부의 합성 연속교인 경우, 최대 정모멘트(활하중+충격하중)지점과 이에 인접한 부재 단부 사이의 총 공칭전단력 <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image">는 식 (4.3-206)으로 구한다. 최대 정모멘트(활하중+충격하중) 지점과 이에 인접한 내측 지점의 중심선 사이의 총 공칭전단력 <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">는 다음과 같이 구한다.
 
-<img src="../../assets/d25c7821c1a3ef24ea09f673145a2eb6ca3257814ee0cc59cde8fb96f198668c.gif" alt="KCSC image">                     (4.3-210)
+$$
+P = \sqrt{P_T^2 + F_T^2} \tag{4.3-210}
+$$
 
 여기서,
 
@@ -3196,7 +3270,9 @@ $$
 
 <img src="../../assets/a15c5697c27b85acc8e2e98278dd1552c9a8639373984b001544310b0940694d.gif" alt="KCSC image">      (4.3-225)
 
-<img src="../../assets/fc159516dc9bfd9ae4f2e6b559711399dc90ac9bfe4f72eab0d88df7805fcef6.gif" alt="KCSC image">       (4.3-226)
+$$
+V_p = 0.58 F_{yw} D t_w \tag{4.3-226}
+$$
 
 여기서, <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항계수
 
@@ -5486,7 +5562,9 @@ $$
 
 <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 균등휨상태에서 공칭휨강도 <img src="../../assets/8628c073dd66ba11d4914e8940f59a855009b9d633a6ec85f0a8e401e9875551.gif" alt="KCSC image">를 보장하는 비지지길이의 한계 (mm)
 
-<img src="../../assets/dffddf4eb3a0748eebc5eb03b0328015108a3626f6a06606cfa18f7290c9a290.gif" alt="KCSC image">    (A.3.3-4)
+$$
+= 1.0 r_t \sqrt{\frac{E}{F_{yc}}} \tag{A.3.3-4}
+$$
 
 <img src="../../assets/01688286dabf86c2fba5060029ce1ac68171396e070ce503b1fba97c8df7af37.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 균등휨상태에서 압축플랜지의 잔류응력영향을 포함하여 어느 쪽의 플랜지든 먼저 항복이 시작되는 비지지길이의 한계 (mm)
 
@@ -5496,7 +5574,9 @@ $$
 
 ● 브레이싱이 없는 캔틸레버나 <img src="../../assets/f2457060078e18d4b45230206e8a5beeb134f4d1d75a5115697a41162de26b82.gif" alt="KCSC image"> 또는 <img src="../../assets/b7dc68014e59e3e090292a81cf7b070694d5c33d9144acd0a068a9f999f93f0c.gif" alt="KCSC image">인 지점의 부재
 
-<img src="../../assets/6747175e32fbc2b88d0b083ab722783bfbd500084c02d5cf5c6c4cb6df812e53.gif" alt="KCSC image">                        (A.3.3-6)
+$$
+C_b = 1.0 \tag{A.3.3-6}
+$$
 
 ● 그 밖의 경우
 
@@ -5512,7 +5592,9 @@ $$
 
 <img src="../../assets/8bc0f233bd155de8e519cc3f25bca20a7a5846053a85464b32e5ffcc9d253e7c.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 횡비틀림좌굴에 대한 유효회전반경 (mm)
 
-<img src="../../assets/722c77b35d9c948ea7c97c992eacf63b860e74daf7126c34fe746bca59a9bc81.gif" alt="KCSC image">                         (A.3.3-10)
+$$
+= \frac{b_{fc}}{\sqrt{12 \left(1 + \frac{1}{3} \frac{D_c t_w}{b_{fc} t_{fc}}\right)}} \tag{A.3.3-10}
+$$
 
 여기서, <img src="../../assets/9d49ef2da655ab97be95c2445a01168a4f7bbc8984899a6fe17b8cf12a80e1f3.gif" alt="KCSC image">:잔류응력은 고려하되 횡방향 휨응력은 고려하지 않은 단면 내 공칭항복 시작점에서의 압축플랜지 응력으로 <img src="../../assets/83bda38bd7bcd33f52facfa84ff79e23e50207d882cfd292a7d8f6303796aca0.gif" alt="KCSC image">, <img src="../../assets/5ee3b26eeb29fcc21cb2229bc103e8bf81f73e4bd315b0ecbdc8775d5ce89010.gif" alt="KCSC image"> 및 <img src="../../assets/f3682673c38932e1805837f99e3391d8ad1d3f9c911e6c4e9e4513c0aec02354.gif" alt="KCSC image"> 가운데 가장 작은 값으로 취하되 <img src="../../assets/bf8c900b63e4380a57dc642d8a6fe51caed2543a5021a7d7340c91c4983695eb.gif" alt="KCSC image">보다 작아서는 안 된다.
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_n = V_p \\left[ C + \\frac{0\\cdot 87(1-C)}{\\sqrt{1+\\left(\\frac{d_0}{D}\\right)^2}} \\right]"
+}

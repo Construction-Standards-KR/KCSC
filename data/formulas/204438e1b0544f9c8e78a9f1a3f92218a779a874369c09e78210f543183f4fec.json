@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_b = 1.75 - 1.05 \\left(\\frac{f_1}{f_2}\\right) + 0.3 \\left(\\frac{f_1}{f_2}\\right)^2 \\le 2.3"
+}
