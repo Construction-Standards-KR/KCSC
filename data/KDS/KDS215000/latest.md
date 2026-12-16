@@ -166,9 +166,9 @@ $$
 P = C_{\omega} \cdot C_c \left[ 7.2 + \frac{1160 + 240 R}{T + 18} \right] \tag{1.6-4}
 $$
 
-<table><caption>표 1.6-1 단위중량 계수(<code>C_{\omega}</code>)</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td> <code>C_u</code> </td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td> <code>C_w</code>＝0.5[1＋(<code>W</code>/23kN/m3)] 다만, 0.8 이상이어야 한다.  </td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td> <code>C_w</code> = 1.0 </td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td> <code>C_w</code>＝<img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image">/23kN/m3 </td></tr></tbody></table>
+<table><caption>표 1.6-1 단위중량 계수(<code>C_{\omega}</code>)</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td> <code>C_u</code> </td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td> <code>C_w</code>＝0.5[1＋(<code>W</code>/23kN/m3)] 다만, 0.8 이상이어야 한다.  </td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td> <code>C_w</code> = 1.0 </td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td> <code>C_w</code>＝<code>W'</code>/23kN/m3 </td></tr></tbody></table>
 
-<table><caption>표 1.6-2 첨가물 계수(<img src="../../assets/9abcca43fc6e3934ed7c4bc38091f59c1efdf89708064cb4eaeac92a72ca0457.gif" alt="KCSC image">)</caption><tbody><tr> <td> 시멘트 타입 및 첨가물 </td> <td> <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image"> </td></tr><tr> <td> 지연제를 사용하지 않은 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.0 </td></tr><tr> <td> 지연제를 사용한 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제 없이 40％ 이하의 플라이 애쉬 또는  70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제를 사용한 40％ 이하의 플라이 애쉬  또는 70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td> 70％ 이상의 슬래그 또는 40％ 이상의 플라이 애쉬가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td colspan="2"> 주) 여기서, 지연제란 콘크리트의 경화를 지연시키는 모든 첨가물로서, 감수제, 중간단계의 감수제, 고성능 감수제(유동화제)를 포함한다. </td></tr></tbody></table>
+<table><caption>표 1.6-2 첨가물 계수(<code>C_c</code>)</caption><tbody><tr> <td> 시멘트 타입 및 첨가물 </td> <td> <code>C_c</code> </td></tr><tr> <td> 지연제를 사용하지 않은 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.0 </td></tr><tr> <td> 지연제를 사용한 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제 없이 40％ 이하의 플라이 애쉬 또는  70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제를 사용한 40％ 이하의 플라이 애쉬  또는 70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td> 70％ 이상의 슬래그 또는 40％ 이상의 플라이 애쉬가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td colspan="2"> 주) 여기서, 지연제란 콘크리트의 경화를 지연시키는 모든 첨가물로서, 감수제, 중간단계의 감수제, 고성능 감수제(유동화제)를 포함한다. </td></tr></tbody></table>
 
 (5) 재진동을 하거나 거푸집 진동기를 사용할 경우, 묽은 반죽의 콘크리트를 타설하는 경우 또는 응결이 지연되는 콘크리트를 사용할 경우에는 전문가의 권장 값에 따라 측압을 증가시켜야 한다.
 
@@ -268,7 +268,7 @@ $`F`$ : 비초과 확률(60%)
 
 (1) 거푸집 널의 변형기준은 공사시방서에 따르며, 달리 명시가 없는 경우는 표면의 평탄하기 등급에 따라 순 간격(<img src="../../assets/2e3de709665472e883894cbbbd485c084cf1f8309ec41853f328c44ba43db858.gif" alt="KCSC image">) 1.5m 이내의 변형이 표 1.9-1의 상대변형과 절대변형 중 작은 값 이하가 되어야 한다.
 
-<table><caption>표 1.9-1 거푸집 널의 변형기준</caption><tbody><tr> <td> 표면의 등급 </td> <td> 상대변형 </td> <td> 절대변형 </td></tr><tr> <td> A급 </td> <td> <img src="../../assets/6a08e5381fe67ca7d91c9734b0c10c605e3e807bba474c4c74b4aa17e9451fc6.gif" alt="KCSC image">/360 </td> <td>  3mm </td></tr><tr> <td> B급 </td> <td> <img src="../../assets/6a08e5381fe67ca7d91c9734b0c10c605e3e807bba474c4c74b4aa17e9451fc6.gif" alt="KCSC image">/270 </td> <td>  6mm </td></tr><tr> <td> C급 </td> <td> <img src="../../assets/6a08e5381fe67ca7d91c9734b0c10c605e3e807bba474c4c74b4aa17e9451fc6.gif" alt="KCSC image">/180 </td> <td> 13mm </td></tr><tr> <td colspan="3">  주 1) A급 - 미관상 중요한 노출콘크리트 면,  B급 - 마감이 있는 콘크리트 면, C급 - 미관상 중요하지 않은 노출콘크리트 면 2) 순간격(<img src="../../assets/6a08e5381fe67ca7d91c9734b0c10c605e3e807bba474c4c74b4aa17e9451fc6.gif" alt="KCSC image">)은 거푸집을 지지하는 동바리 또는 거푸집 긴결재의 지간거리를 의미한다. </td></tr></tbody></table>
+<table><caption>표 1.9-1 거푸집 널의 변형기준</caption><tbody><tr> <td> 표면의 등급 </td> <td> 상대변형 </td> <td> 절대변형 </td></tr><tr> <td> A급 </td> <td> <code>l_k</code>/360 </td> <td>  3mm </td></tr><tr> <td> B급 </td> <td> <code>l_k</code>/270 </td> <td>  6mm </td></tr><tr> <td> C급 </td> <td> <code>l_k</code>/180 </td> <td> 13mm </td></tr><tr> <td colspan="3">  주 1) A급 - 미관상 중요한 노출콘크리트 면,  B급 - 마감이 있는 콘크리트 면, C급 - 미관상 중요하지 않은 노출콘크리트 면 2) 순간격(<code>l_k</code>)은 거푸집을 지지하는 동바리 또는 거푸집 긴결재의 지간거리를 의미한다. </td></tr></tbody></table>
 
 ### 1.10 구조설계
 
@@ -718,7 +718,7 @@ $$
 
 여기서 $`F`$ : 충돌력(kN)
 
-<img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image"> : 유송물의 중량(kN)
+$`W'`$ : 유송물의 중량(kN)
 
 <img src="../../assets/2cc435c38208d6d48e0394295417dfb87ab947caaa20c7407faa215d10deb518.gif" alt="KCSC image"> : 표면유속(m/s)
 

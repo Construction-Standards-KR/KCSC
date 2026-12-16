@@ -5108,7 +5108,7 @@ $$
 
 <img src="../../assets/6663cbd8458a467c7acbe5dae6781458c60847ec45909c0901f43da3380c7242.gif" alt="KCSC image">값이 0.2보다 작은 경우는 외삽하여 사용할 수 있다.
 
-<img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image"> : 상부아치 위 뒤채움 흙과 포장의 자중 (kN/m)
+$`W'`$ : 상부아치 위 뒤채움 흙과 포장의 자중 (kN/m)
 
 <img src="../../assets/dbfe298a41a3960929ff301196f039f366d8ffbab63efeac5bbc55a2fd5c3fe4.gif" alt="KCSC image">
 

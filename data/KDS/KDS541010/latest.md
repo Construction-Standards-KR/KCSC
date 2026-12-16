@@ -586,7 +586,7 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 (4) 파이핑 검토
 
-① 파이핑에 대한 댐의 안정성은 식 (2.6-1)에 의한 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)나 식 (2.6-2)에 의한 크리프비(creep ratio, <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">)를 산정하여 검토한다.
+① 파이핑에 대한 댐의 안정성은 식 (2.6-1)에 의한 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)나 식 (2.6-2)에 의한 크리프비(creep ratio, $`C_c`$)를 산정하여 검토한다.
 
 $$
 i_c = \frac{h}{L} = \frac{G - 1}{1 + e} \tag{2.6-1}
@@ -608,7 +608,7 @@ $`e`$: 침투수가 통하는 지반의 간극비
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">: 차수벽 깊이(m)
 
-② 침투류 해석에 의하여 산출한 동수경사가 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)의 1/2 이하가 되도록 한다. 주된 토질의 <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">의 안전 값은 표 2.6-1과 같으며, 계산된 <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">가 각 흙에 대해서 제시된 표의 값보다 크면 파이핑에 대해 안전한 것으로 판단할 수 있다.
+② 침투류 해석에 의하여 산출한 동수경사가 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)의 1/2 이하가 되도록 한다. 주된 토질의 $`C_c`$의 안전 값은 표 2.6-1과 같으며, 계산된 $`C_c`$가 각 흙에 대해서 제시된 표의 값보다 크면 파이핑에 대해 안전한 것으로 판단할 수 있다.
 
 <table><caption>표 2.6-1 크리프비(<img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">)의 안전 값</caption><tbody><tr> <td> 구분 </td> <td> <img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">의 값 </td> <td> 구분 </td> <td> <img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">의 값 </td></tr><tr> <td> 아주 가는 모래(0.05mm~0.1mm)  또는 진흙 </td> <td> 8.5 </td> <td> 가는 자갈(2mm~4mm) </td> <td> 3.5 </td></tr><tr> <td> 가는 모래(0.1mm~0.25mm) </td> <td> 7.0 </td> <td> 돌을 포함한 굵은 자갈 (4mm~300mm) </td> <td> 3.0 </td></tr><tr> <td> 중간 모래(0.25mm~0.5mm) </td> <td> 6.0 </td> <td rowspan="2"> 돌과 자갈을 적게 포함한  호박돌(300mm이상) </td> <td rowspan="2"> 2.5 </td></tr><tr> <td> 굵은 모래(0.5mm~1.0mm) </td> <td> 5.0 </td></tr></tbody></table>
 

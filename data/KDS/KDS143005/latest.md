@@ -342,7 +342,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`C`$         :       빙압계수 (0.3~0.7)
 
-● <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">        :       한계세장비
+● $`C_c`$        :       한계세장비
 
 ● <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">         :       항력계수 (원형 부재일 경우 0.6~1.0)
 

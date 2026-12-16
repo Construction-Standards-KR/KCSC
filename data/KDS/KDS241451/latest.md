@@ -1349,7 +1349,7 @@ $$
 
 <img src="../../assets/efed211cfd7995bb3e87e25434ff14dea78cd5b68a5fbb9ebc0aae0dec52d37e.gif" alt="KCSC image">= 그림 3.2-2에서 정의된 재압축지수
 
-<img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image"> = 그림 3.2-2에서 정의된 압축지수
+$`C_c`$ = 그림 3.2-2에서 정의된 압축지수
 
 <img src="../../assets/c25e791226547872b11abde79ec004b09cc4c69f9c67f903be6bcdc39b1ed29b.gif" alt="KCSC image"> = 그림 3.2-3에서 정의된 압축지수
 
