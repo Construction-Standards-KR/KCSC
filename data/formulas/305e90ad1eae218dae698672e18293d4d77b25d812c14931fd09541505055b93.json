@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "B = 1.0 + 0.37 \\left(1.0 - \\frac{M_1}{M_2}\\right) + 0.5\\gamma \\left(1.0 - \\frac{M_1}{M_2}\\right) \\ge 1.0"
+}

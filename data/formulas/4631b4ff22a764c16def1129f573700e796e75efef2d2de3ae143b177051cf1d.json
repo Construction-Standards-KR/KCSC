@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left( \\frac{f_{co}}{F_{cy}} \\right) + \\frac{C_m'}{\\left( 1 - \\frac{f_{ao}}{F_{e\\gamma}'} \\right)} \\left( \\frac{f_{bl}}{F_{by}} \\right) \\le 1.0"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_b = F_y \\left[ 1.075 - 0.0019 \\left( \\frac{b_f}{2t_f} \\right) \\sqrt{F_y} \\right] \\le 0.75 F_y"
+}
