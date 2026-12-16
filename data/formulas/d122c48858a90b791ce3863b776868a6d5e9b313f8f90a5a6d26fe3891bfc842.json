@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "=1.95r_t\\frac{E}{F_{yr}}\\sqrt{\\frac{J}{S_{xc}h}}\\sqrt{1+\\sqrt{1+6.76\\left(\\frac{F_{yr}}{E}\\frac{S_{xc}h}{J}\\right)^2}}"
+}

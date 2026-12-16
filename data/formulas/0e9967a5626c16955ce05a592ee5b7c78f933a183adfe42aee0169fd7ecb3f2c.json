@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "=\\frac{Dt_w^3}{3}+\\frac{b_{fc}t_{fc}^3}{3}\\left(1-0.63\\frac{t_{fc}}{b_{fc}}\\right)+\\frac{b_{ft}t_{ft}^3}{3}\\left(1-0.63\\frac{t_{ft}}{b_{ft}}\\right)"
+}

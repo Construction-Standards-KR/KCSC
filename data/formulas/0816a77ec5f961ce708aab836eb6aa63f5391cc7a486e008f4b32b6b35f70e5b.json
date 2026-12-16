@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_{pt} = \\left[ 1 - \\left( 1 - \\frac{R_h M_{yt}}{M_p} \\right) \\left( \\frac{\\lambda_w - \\lambda_{pw(D_o)}}{\\lambda_{rw} - \\lambda_{pw(D_o)}} \\right) \\right] \\frac{M_p}{M_{yt}} \\le \\frac{M_p}{M_{yt}}"
+}

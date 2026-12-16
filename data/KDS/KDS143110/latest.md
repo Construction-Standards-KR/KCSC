@@ -5470,7 +5470,9 @@ $$
 M_{cD} = \kappa M_D \tag{4.5-34}
 $$
 
-<img src="../../assets/c848a94c9f89a36960975148e1285763e3d3eaceb77073919d11e48c7f2d5e13.gif" alt="KCSC image">                     (4.5-35)
+$$
+M_{h_D} = (1 - \kappa) M_D \tag{4.5-35}
+$$
 
 여기서,  <img src="../../assets/2d7eb0f9e6d68d6fae1911e3053298c67f17a309d436f4b62f64b2911caf7975.gif" alt="KCSC image"> : 정점부 휨모멘트 분배계수 (<img src="../../assets/71cc03cbb58013981b60dc48959432da69c571a6fc2e580035c3a3f0b8c05bc2.gif" alt="KCSC image"> )
 
@@ -5492,9 +5494,13 @@ $$
 
 (1) 활하중에 의한 정점부 및 어깨부 휨모멘트는 다음 식을 따른다.
 
-<img src="../../assets/d126de638b1671c3b8b02bb0791d75f9e3d2e1f83018885d1dba34046b107c21.gif" alt="KCSC image">                        (4.5-36)
+$$
+M_{c_L} = \kappa M_L \tag{4.5-36}
+$$
 
-<img src="../../assets/be02677f1cf4ffa092c66e250dd4d4b9aabde6b38e5c27740f04b9b5efdcb818.gif" alt="KCSC image">                    (4.5-37)
+$$
+M_{h_L} = (1 - \kappa) k_R M_L \tag{4.5-37}
+$$
 
 여기서, <img src="../../assets/2d7eb0f9e6d68d6fae1911e3053298c67f17a309d436f4b62f64b2911caf7975.gif" alt="KCSC image"> : 정점부 휨모멘트 분배계수 (<img src="../../assets/71cc03cbb58013981b60dc48959432da69c571a6fc2e580035c3a3f0b8c05bc2.gif" alt="KCSC image"> )
 
@@ -5526,9 +5532,13 @@ $$
 
 (1) 지진하중에 의한 정점부 및 어깨부 휨모멘트는 다음 식을 따른다.
 
-<img src="../../assets/c3d7977423e5e9258cb5a9cc6eae2ed4784f90088e88e6612e78612b76d78ab5.gif" alt="KCSC image">                       (4.5-38)
+$$
+M_{c_E} = \kappa M_E \tag{4.5-38}
+$$
 
-<img src="../../assets/ab07ee384ca83427e2ce47ed78794a004f71b2f5d51c8fd4db01052853def846.gif" alt="KCSC image">                     (4.5-39)
+$$
+M_{h_E} = (1 - \kappa) M_E \tag{4.5-39}
+$$
 
 여기서, <img src="../../assets/bfa3081a424d3bc1b2506634969ca60ab06a77d591f065494f35d99da8dcbba0.gif" alt="KCSC image"> : 지진하중에 의한 휨모멘트(<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> ) (<img src="../../assets/d93df798bfbf8c33512287d70d1c8490ad49be5efeb678992d0c2f0043d6db8a.gif" alt="KCSC image">)
 
@@ -5540,7 +5550,9 @@ $$
 
 (1) 한계상태에서 정점부 설계휨모멘트 <img src="../../assets/5eb2d77ea0059e7ddd48da099991ef39c6bf14b7e5dc30ab18fff144f5dfa187.gif" alt="KCSC image"> 및 어깨부 설계휨모멘트 <img src="../../assets/9cc1916977d59e9b826cdac75347b0064c511f2fbcc06973dc39b6176a1eeac7.gif" alt="KCSC image">는 소성설계모멘트 <img src="../../assets/6996c3a89b592397c0c11aa96c7b6eda97e992650dd92b89bbb0675d98bbf3fb.gif" alt="KCSC image">를 초과하지 못한다.
 
-<img src="../../assets/0506b037ad92df5050820c82ecde8d45159239e859de0bb6eb3c3b391c6857d0.gif" alt="KCSC image">                       (4.5-40)
+$$
+M_{pf} = \phi_h Z F_y \tag{4.5-40}
+$$
 
 여기서, <img src="../../assets/8c4702a52bbd8c338e18b67dbf2aa9c920193d26fdf75e7ed6e0e7bb32085568.gif" alt="KCSC image">: 소성힌지 저항계수
 
@@ -5574,7 +5586,9 @@ $$
 
 ● 웨브는 다음의 비조밀 세장비 한계를 만족해야 한다.
 
-<img src="../../assets/f5694032d12930ef9949d5f30165b772173646aa627d306170f91994ba33a29b.gif" alt="KCSC image">                      (A.1-1)
+$$
+\frac{2 D_c}{t_w} < 5.7 \sqrt{\frac{E}{F_{yc}}} \tag{A.1-1}
+$$
 
 ● 플랜지는 다음의 단면2차모멘트비를 만족해야 한다.
 
@@ -5596,7 +5610,9 @@ $$
 
 강도한계상태에서 다음의 조건을 만족해야 한다.
 
-<img src="../../assets/f404bf23242e41a2678d00f82088bdf5e824b7af3cb1fbd4c36428b87a9e61a3.gif" alt="KCSC image">                   (A.1.1-1)
+$$
+M_u + \frac{1}{3} f_l S_{xc} \le \phi_f M_{nc} \tag{A.1.1-1}
+$$
 
 여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image">: 휨에 관한 강도저항계수
 
@@ -5614,7 +5630,9 @@ $$
 
 강도한계상태에서 다음 조건을 만족해야 한다.
 
-<img src="../../assets/df971fa40578d255e4df1464cb93227bc8ae454e066d4c60618069582629632d.gif" alt="KCSC image">                  (A.1.2-1)
+$$
+M_u + \frac{1}{3} f_l S_{xt} \le \phi_f M_{nt} \tag{A.1.2-1}
+$$
 
 여기서, <img src="../../assets/22afad9da4e9e3073fb90a64ab28edd15707fea62fc28d4fda771ca4f78ec057.gif" alt="KCSC image"> : A.4의 규정으로 구한 인장플랜지 항복기준 공칭휨저항강도 (N·mm)
 
@@ -5626,7 +5644,9 @@ $$
 
 강도한계상태에서 다음을 만족해야 한다.
 
-<img src="../../assets/59fa2c56769e0ff2d4a07fcc39530cd88f60ab7061d5cdd68b8cfdd162225c0c.gif" alt="KCSC image">                     (A.1.3-1)
+$$
+M_u \le \phi_f R_{pc} M_{yc} \tag{A.1.3-1}
+$$
 
 여기서, <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> : B.2의 규정으로 구한 압축플랜지 항복기준 항복모멘트 (N·mm)
 
@@ -5636,7 +5656,9 @@ $$
 
 강도한계상태에서 다음 조건을 만족해야 한다.
 
-<img src="../../assets/2902a29413cd0b6fc8fe096a1b602d23a6d27993a77ace1eedde93f09bfecd85.gif" alt="KCSC image">                     (A.1.4-1)
+$$
+M_u \le \phi_f R_{pt} M_{yt} \tag{A.1.4-1}
+$$
 
 여기서, <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : B.2의 규정으로 구한 인장플랜지 항복기준 항복모멘트 (N·mm)
 
@@ -5648,15 +5670,21 @@ $$
 
 다음 조건을 만족하는 단면은 조밀 웨브 단면으로 간주한다.
 
-<img src="../../assets/16f37b8699eb4d72e382a0290c6800bf12b1839ca8a451a9b5e5a60c9135cdc5.gif" alt="KCSC image">                     (A.2.1-1)
+$$
+\frac{2 D_{cp}}{t_w} \le \lambda_{pw(D_{cp})} \tag{A.2.1-1}
+$$
 
 여기서, <img src="../../assets/747c239ba34c031796236309828dbc04f4b51f1a1bd2533ac8d4370cafacf478.gif" alt="KCSC image"> <img src="../../assets/022baa28720175c9d34afece026042ad006e2dbfd99d77c05c2c8878f51f4d9e.gif" alt="KCSC image">에 상응하는 조밀 웨브의 세장비 한계
 
-<img src="../../assets/6432b2d80b4da365aee3ff5b34356a9900697c8d1a5dcb454a1240c9d4622781.gif" alt="KCSC image">       (A.2.1-2)
+$$
+= \frac{\sqrt{E/F_{yc}}}{\left( 0.54 \frac{M_p}{R_h M_y} - 0.09 \right)^2} \le \lambda_{rw} \left( \frac{D_{cp}}{D_c} \right) \tag{A.2.1-2}
+$$
 
 <img src="../../assets/46a9b099da00c59b595078e2c11757ac238c08ad2ebdf924bb397d2fa7460c4e.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 비조밀 웨브의 세장비 한계
 
-<img src="../../assets/0293dd9e426a799f164e2c02bbd0dd1dd952c6ab01f1ab2ae2b295433210b9eb.gif" alt="KCSC image">  (A.2.1-3)
+$$
+= 5.7 \sqrt{\frac{E}{F_{yc}}} \tag{A.2.1-3}
+$$
 
 여기서, <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image"> : 탄성범위 내에서 웨브의 압축 측 높이 (mm)
 
@@ -5670,9 +5698,13 @@ $$
 
 웨브 소성화계수는 다음과 같이 구한다.
 
-<img src="../../assets/3ed104ac4be68c8a0efafc31ce0cd61674a88823a8065bad6f2b649b837216b9.gif" alt="KCSC image">                       (A.2.1-4)
+$$
+R_{pc} = \frac{M_p}{M_{yc}} \tag{A.2.1-4}
+$$
 
-<img src="../../assets/6ff10fd230ec772b2f74c5d004d485e3d4f8e6db062a3a1075f38818d439d678.gif" alt="KCSC image">                       (A.2.1-5)
+$$
+R_{pt} = \frac{M_p}{M_{yt}} \tag{A.2.1-5}
+$$
 
 여기서, <img src="../../assets/ab91d61456e35a5373b5ce0d9215ec664d710859bf49fe7a05dbe616b423f2de.gif" alt="KCSC image"> : B.1에 규정된 소성모멘트 (N·mm)
 
@@ -5688,15 +5720,21 @@ $$
 
 식 (A.2.1-1)의 조건을 만족하지는 않지만 웨브 세장비가 아래의 조건을 만족하면 비조밀 웨브 단면으로 간주한다.
 
-<img src="../../assets/48cdd26a5b5bf6ae712089687f9730df383950419ce4af1597687d6800ced381.gif" alt="KCSC image">                        (A.2.2-1)
+$$
+\lambda_w < \lambda_{rw} \tag{A.2.2-1}
+$$
 
 여기서,  <img src="../../assets/402b732b4d841bb9e36dc97de95cc431f0e9ee3e01f653e656ed6ebf04e18ebf.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 탄성모멘트를 기준으로 한 웨브 세장비
 
-<img src="../../assets/53ab354cd24afbf31a57d6c0e142328e4c01cf319ee02edba799c5b7d5c235e7.gif" alt="KCSC image">  (A.2.2-2)
+$$
+= \frac{2 D_c}{t_w} \tag{A.2.2-2}
+$$
 
 <img src="../../assets/46a9b099da00c59b595078e2c11757ac238c08ad2ebdf924bb397d2fa7460c4e.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 비조밀 웨브의 세장비 한계
 
-<img src="../../assets/0293dd9e426a799f164e2c02bbd0dd1dd952c6ab01f1ab2ae2b295433210b9eb.gif" alt="KCSC image">    (A.2.2-3)
+$$
+= 5.7 \sqrt{\frac{E}{F_{yc}}} \tag{A.2.2-3}
+$$
 
 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image"> : 탄성범위 내에서 압축을 받는 웨브의 높이 (mm).
 
@@ -5704,13 +5742,19 @@ $$
 
 웨브 소성화계수는 다음과 같이 구한다.
 
-<img src="../../assets/e5a8c7b0fe070f03509a14ab9338dfa517eec95067d8ab23cf05ac8e594bf741.gif" alt="KCSC image">    (A.2.2-4)
+$$
+R_{pc} = \left[ 1 - \left( 1 - \frac{R_h M_{yc}}{M_p} \right) \left( \frac{\lambda_w - \lambda_{pw(D_o)}}{\lambda_{rw} - \lambda_{pw(D_o)}} \right) \right] \frac{M_p}{M_{yc}} \le \frac{M_p}{M_{yc}} \tag{A.2.2-4}
+$$
 
-<img src="../../assets/0816a77ec5f961ce708aab836eb6aa63f5391cc7a486e008f4b32b6b35f70e5b.gif" alt="KCSC image">    (A.2.2-5)
+$$
+R_{pt} = \left[ 1 - \left( 1 - \frac{R_h M_{yt}}{M_p} \right) \left( \frac{\lambda_w - \lambda_{pw(D_o)}}{\lambda_{rw} - \lambda_{pw(D_o)}} \right) \right] \frac{M_p}{M_{yt}} \le \frac{M_p}{M_{yt}} \tag{A.2.2-5}
+$$
 
 여기서,  <img src="../../assets/5a253ebe0392f993064784accb9f9647e24f7282a48ec40cae644a5379f96db8.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> <img src="../../assets/6f3fee8465ff0c72f40697fe876a41a323406d739dafc184e4f82a35178b9513.gif" alt="KCSC image">에 상응하는 조밀 웨브의 세장비 한계
 
-<img src="../../assets/56a7a8896a5023b6891f60abf7ab7704726a9c40fe37468e75afe876a73796d1.gif" alt="KCSC image">  (A.2.2-6)
+$$
+= \lambda_{pw(D_{co})} \left( \frac{D_c}{D_{cp}} \right) \le \lambda_{rw} \tag{A.2.2-6}
+$$
 
 #### A.3 압축플랜지 항복기준 휨저항강도
 
@@ -5724,15 +5768,21 @@ A.3.2로 구한 국부좌굴강도와 A.3.3으로 구한 횡비틀림좌굴강�
 
 ● <img src="../../assets/1c8c493d909f3c5e20391bb8e70123277374ed8a884d9694e7a5884330dd819a.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/5005963f369bdfc3b850fe189dea1e7a7ef995aeaabfd8f0bee389678da86c8b.gif" alt="KCSC image">                      (A.3.2-1)
+$$
+M_{nc} = R_{pc} M_{yc} \tag{A.3.2-1}
+$$
 
 ● 그 밖의 경우
 
-<img src="../../assets/eb888873839ec8068d0319fe49d6b5ad1329aebda09d895a64eff72888ee7e19.gif" alt="KCSC image">        (A.3.2-2)
+$$
+M_{nc} = \left[ 1 - \left( 1 - \frac{F_{yr} S_{xc}}{R_{pc} M_{yc}} \right) \left( \frac{\lambda_f - \lambda_{pf}}{\lambda_{rf} - \lambda_{pf}} \right) \right] R_{pc} M_{yc} \tag{A.3.2-2}
+$$
 
 여기서, <img src="../../assets/00af68afda59ce38555041b0232a9076fa6205665ef3939026ade1771a89155c.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 압축플랜지의 세장비
 
-<img src="../../assets/9ec195f8c15c25721342e9ab2d6593ea24f36ac52f57bb6a4cfe53c51c92036d.gif" alt="KCSC image">  (A.3.2-3)
+$$
+= \frac{b_{fc}}{2 t_{fc}} \tag{A.3.2-3}
+$$
 
 <img src="../../assets/48440a4c59e9a1058060a3d3c957bb553ff6c066b17d2824898e877fa0df3a2f.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 조밀 플랜지에 대한 세장비 한계
 
@@ -5742,13 +5792,17 @@ $$
 
 <img src="../../assets/fabd472fbe0db1cee9cdfbbb7854dc8658f632909d768b4eae2c290d3fedc9db.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 비조밀 플랜지에 대한 세장비 한계
 
-<img src="../../assets/a1d529fe0440ec2445da7a706547fe5686d172dcb19aea1a123366b46669dd8c.gif" alt="KCSC image">   (A.3.2-5)
+$$
+=0.95\sqrt{\frac{Ek_c}{F_{yr}}} \tag{A.3.2-5}
+$$
 
 <img src="../../assets/a79fb4905f06682cabfb8f9f967501e5f8f64d5ef2afabb12ad11ade51978b35.gif" alt="KCSC image"> : 플랜지 국부좌굴계수
 
 ● 조립단면인 경우
 
-<img src="../../assets/18dd9e708be8c375967a8ea6ee98723ff33344f3fd759b0e8cb50a2e11a23a84.gif" alt="KCSC image">                        (A.3.2-6)
+$$
+=\frac{4}{\sqrt{\frac{D}{t_w}}} \tag{A.3.2-6}
+$$
 
 여기서, <img src="../../assets/5d0487547f17296458382ff8f06d121221eab36c8d932f95a55075a71ae38f3b.gif" alt="KCSC image">
 
@@ -5776,15 +5830,21 @@ $$
 
 ● <img src="../../assets/f8389e78515420b2057e8acabc83dadbdba38384a85cd41b2198fad4e5569ed9.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/5005963f369bdfc3b850fe189dea1e7a7ef995aeaabfd8f0bee389678da86c8b.gif" alt="KCSC image">                      (A.3.3-1)
+$$
+M_{nc} = R_{pc} M_{yc} \tag{A.3.3-1}
+$$
 
 ● <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/85e697becd8fef0ecefb86a5cc5a46539502fb46bb9f16362aecdecffb10e6d8.gif" alt="KCSC image">   (A.3.3-2)
+$$
+M_{nc}=C_b\left[1-\left(1-\frac{F_{yr}S_{xc}}{R_{pc}M_{yc}}\right)\left(\frac{L_b-L_p}{L_r-L_p}\right)\right]R_{pc}M_{yc}\le R_{pc}M_{yc} \tag{A.3.3-2}
+$$
 
 ● <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/60136bb30ca288689831414d8a073ee795a762f4a21ece05be3168adf8f3264e.gif" alt="KCSC image">                 (A.3.3-3)
+$$
+M_{nc}=F_{cr}S_{xc}\le R_{pc}M_{yc} \tag{A.3.3-3}
+$$
 
 여기서,  <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 비지지길이 (mm)
 
@@ -5796,7 +5856,9 @@ $$
 
 <img src="../../assets/01688286dabf86c2fba5060029ce1ac68171396e070ce503b1fba97c8df7af37.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 균등휨상태에서 압축플랜지의 잔류응력영향을 포함하여 어느 쪽의 플랜지든 먼저 항복이 시작되는 비지지길이의 한계 (mm)
 
-<img src="../../assets/d122c48858a90b791ce3863b776868a6d5e9b313f8f90a5a6d26fe3891bfc842.gif" alt="KCSC image">       (A.3.3-5)
+$$
+=1.95r_t\frac{E}{F_{yr}}\sqrt{\frac{J}{S_{xc}h}}\sqrt{1+\sqrt{1+6.76\left(\frac{F_{yr}}{E}\frac{S_{xc}h}{J}\right)^2}} \tag{A.3.3-5}
+$$
 
 <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 휨모멘트 수정계수. 별도의 해석을 하지 않는 경우 다음으로부터 구할 수 있다.
 
@@ -5808,15 +5870,21 @@ $$
 
 ● 그 밖의 경우
 
-<img src="../../assets/fd5b71c31baa1d849be1b6ebb82c5605bef8e4472f4c8b29e3b5b5e11ab66e4b.gif" alt="KCSC image">         (A.3.3-7)
+$$
+C_b=1.75-1.05\left(\frac{M_1}{M_2}\right)+0.3\left(\frac{M_1}{M_2}\right)^2\le 2.3 \tag{A.3.3-7}
+$$
 
 <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 탄성횡비틀림좌굴응력 (MPa)
 
-<img src="../../assets/f70f9bcf1855efe0a8b349980326b761f217f9a85339b4f5950a0a6e42e96a96.gif" alt="KCSC image">        (A.3.3-8)
+$$
+=\frac{C_b\pi^2 E}{(L_b/r_t)^2}\sqrt{1+0.078\frac{J}{S_{xc}h}(L_b/r_t)^2} \tag{A.3.3-8}
+$$
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 순수비틀림상수 (mm4)
 
-<img src="../../assets/0e9967a5626c16955ce05a592ee5b7c78f933a183adfe42aee0169fd7ecb3f2c.gif" alt="KCSC image"> (A.3.3-9)
+$$
+=\frac{Dt_w^3}{3}+\frac{b_{fc}t_{fc}^3}{3}\left(1-0.63\frac{t_{fc}}{b_{fc}}\right)+\frac{b_{ft}t_{ft}^3}{3}\left(1-0.63\frac{t_{ft}}{b_{ft}}\right) \tag{A.3.3-9}
+$$
 
 <img src="../../assets/8bc0f233bd155de8e519cc3f25bca20a7a5846053a85464b32e5ffcc9d253e7c.gif" alt="KCSC image"> <img src="../../assets/80f4a49d510ae8cfbee27403ab6b75442c2daecf0540b7d1c304aed6c1fefc3a.gif" alt="KCSC image"> 횡비틀림좌굴에 대한 유효회전반경 (mm)
 
@@ -5838,11 +5906,15 @@ $$
 
 ● 브레이싱점 간의 전 구간에서 모멘트의 변화가 오목한 형태라면
 
-<img src="../../assets/6722e5cd6bdc2bb6677bb866c96b97e413a5087db65d7e2f7b4c7a6dfdc7d7a8.gif" alt="KCSC image">                       (A.3.3-11)
+$$
+M_1=M_0 \tag{A.3.3-11}
+$$
 
 ● 그 밖의 경우
 
-<img src="../../assets/1f2e8a1698e1e6a9c88d271711ed957129e33ea44a3cc7df7d3c7a6f6f782ef7.gif" alt="KCSC image">                (A.3.3-12)
+$$
+M_1=2M_{mid}-M_2\ge M_0 \tag{A.3.3-12}
+$$
 
 <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image"> : 브레이싱 양단지점에서 플랜지에 압축응력을 발생시키는 강축에 대한 휨모멘트의 최댓값. 계수하중에 의한 모멘트 포락선으로부터 결정하며 양의 값을 갖는다. 브레이싱 양 지점에서 모멘트가 0이거나 플랜지에 인장응력을 발생시키는 경우에는 0으로 한다.(N·mm)
 
@@ -5868,7 +5940,9 @@ $$
 
 인장플랜지의 항복에 관한 휨저항강도는 다음과 같이 구한다.
 
-<img src="../../assets/3c5f146b4cdb2c3de08f44c50ac01022d9293353cf167eae00671bb7f772803a.gif" alt="KCSC image">                       (A.4-1)
+$$
+M_{nt}=R_{pt}M_{yt} \tag{A.4-1}
+$$
 
 여기서, <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : B.2의 규정으로 구한 인장플랜지 항복기준 항복모멘트 (N·mm)
 
@@ -5940,7 +6014,9 @@ $$
 
 1\) 다음 식에서 <img src="../../assets/087fac9204876af6350968e64d6ba3d51818de536a95d7d119c5fa827cfdcd66.gif" alt="KCSC image">를 구한다.
 
-<img src="../../assets/6344719fb19b3da80fba71e710201f394e2af531302005b4fe6539539b8e4632.gif" alt="KCSC image">                (B.2.2-1)
+$$
+F_{wf}=\frac{M_{D1}}{S_{NC}}+\frac{M_{D2}}{S_{LT}}+\frac{M_{AD}}{S_{ST}} \tag{B.2.2-1}
+$$
 
 2\) 다음을 계산한다.
 
@@ -6080,27 +6156,37 @@ $$
 
 ● <img src="../../assets/f8389e78515420b2057e8acabc83dadbdba38384a85cd41b2198fad4e5569ed9.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/5005963f369bdfc3b850fe189dea1e7a7ef995aeaabfd8f0bee389678da86c8b.gif" alt="KCSC image">                      (B.4.2-1)
+$$
+M_{nc} = R_{pc} M_{yc} \tag{B.4.2-1}
+$$
 
 ● <img src="../../assets/2adc2742bc14a211fd18faa64c2ba329c9f79d8cb02020722559370b06c1f127.gif" alt="KCSC image"> 인 경우
 
 \- <img src="../../assets/65e3f658ad366a2d99a7b0df12d783aeb33596bebcf54b11a1383aa2c2d18471.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/5005963f369bdfc3b850fe189dea1e7a7ef995aeaabfd8f0bee389678da86c8b.gif" alt="KCSC image">                     (B.4.2-2)
+$$
+M_{nc} = R_{pc} M_{yc} \tag{B.4.2-2}
+$$
 
 \- 그 밖의 경우
 
-<img src="../../assets/85e697becd8fef0ecefb86a5cc5a46539502fb46bb9f16362aecdecffb10e6d8.gif" alt="KCSC image">   (B.4.2-3)
+$$
+M_{nc}=C_b\left[1-\left(1-\frac{F_{yr}S_{xc}}{R_{pc}M_{yc}}\right)\left(\frac{L_b-L_p}{L_r-L_p}\right)\right]R_{pc}M_{yc}\le R_{pc}M_{yc} \tag{B.4.2-3}
+$$
 
 ● <img src="../../assets/7b0cdb6e1ab3e9738aa0ff1b4de64b502404aafa5389237bff641bf31332a66f.gif" alt="KCSC image"> 인 경우
 
 \- <img src="../../assets/78ce3db2397899f4f9cad43862d6a2eb5b4ca5f83595c3850c16971a89193c98.gif" alt="KCSC image">이면
 
-<img src="../../assets/5005963f369bdfc3b850fe189dea1e7a7ef995aeaabfd8f0bee389678da86c8b.gif" alt="KCSC image">                      (B.4.2-4)
+$$
+M_{nc} = R_{pc} M_{yc} \tag{B.4.2-4}
+$$
 
 \- 그 밖의 경우
 
-<img src="../../assets/60136bb30ca288689831414d8a073ee795a762f4a21ece05be3168adf8f3264e.gif" alt="KCSC image">                  (B.4.2-5)
+$$
+M_{nc}=F_{cr}S_{xc}\le R_{pc}M_{yc} \tag{B.4.2-5}
+$$
 
 위의 식의 모든 기호는 A.3.3 규정의 정의를 따른다.
 
