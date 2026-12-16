@@ -730,7 +730,7 @@ $`i`$      = 신축거더 길이(mm)
 
 <img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="E  _{c}">     = 콘크리트 탄성계수(MPa)
 
-<img src="../../assets/27cafdbc2e2facdf71cf3ff3f75174ba41687eae25615280f509e015d6138ce6.gif" alt="phi ">     = 콘크리트의 크리프계수
+$`\phi`$     = 콘크리트의 크리프계수
 
 <img src="../../assets/0c1beb13317740b5d2c204d3081ac6c635bb8d8e49339083943e10ad0728bbe8.gif" alt="TRIANGLE T">   = 건조수축에 해당하는 온도변화(℃)
 

@@ -206,11 +206,11 @@ $$
 
 <img src="../../assets/29d17e945cfd252a9fb39bb62b7e19e7b80098e747156b412201456a5f600067.gif" alt="q"> : 지표면 상재하중 (kN/m2)
 
-<img src="../../assets/27cafdbc2e2facdf71cf3ff3f75174ba41687eae25615280f509e015d6138ce6.gif" alt="phi "> : 흙의 전단저항각(? )
+$`\phi`$ : 흙의 전단저항각(? )
 
 <img src="../../assets/5a388e1a89098f2fecb2983cd118e1eeadebbeb16ca5c31f041e44f3f3f82ab9.gif" alt="alpha "> : 지표면과 수평면이 이루는 각(? )
 
-<img src="../../assets/646dc1d16b06657c93263dcc3ee97f9b1a6dcd3a07b7c9505732ce9c30d2193c.gif" alt="theta "> : 벽배면과 연직면이 이루는 각(? )
+$`\theta`$ : 벽배면과 연직면이 이루는 각(? )
 
 <img src="../../assets/2f4e95de57b5c599cf2ee4feb2650b4d1971aaea00ce2c637bd6606d678a364a.gif" alt="delta "> : 벽배면과 흙 사이의 벽면마찰각(? )
 
