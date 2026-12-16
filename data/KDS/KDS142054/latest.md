@@ -505,7 +505,9 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (3) 지속 인장하중을 받는 부착식 앵커는 (2)에 추가하여 식 (4.2-1)을 만족해야한다.
 
-<img src="../../assets/1c121fe47e033965baa6c64c7f3f6d871659de8d6e907675cd6b4f0f0917c53c.gif" alt="KCSC image">                     (4.2-1)
+$$
+0.55\phi N_{ba} \ge N_{ua,s} \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/ddf85fcf31fd20f2097149a6d34e79ed564f507a5e030e7ce2f8268345e5cc61.gif" alt="KCSC image">는 4.3.5(2)에 따라 결정한다.
 
@@ -565,7 +567,9 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (2)인장을 받는 앵커의 공칭강도 <img src="../../assets/7a797a0d5c2460b56a3c94dc84a9193ccf986904a9e40d6a4b3830a7b20c3e93.gif" alt="KCSC image">는 식 (4.3-1) 값 이하이어야 한다.
 
-<img src="../../assets/9820704cd3df2f62c62b40bd039a500ff4700498b46f85f7ae0b805c86d14abf.gif" alt="KCSC image">                      (4.3-1)
+$$
+N_{sa} = A_{se,N} f_{uta} \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/463f2b37bf582eb70c062f98640e74c340d0c113a20102666860eb185f9cb3d6.gif" alt="KCSC image">는 인장에 대한 단일 앵커의 유효단면적이며, <img src="../../assets/9be4b9f7e2f0ded5a55289ba9513899a39ed4b384fbd78d67fc0a0fb937dceb7.gif" alt="KCSC image">는 <img src="../../assets/09e373a2452118bad9ffbbb505f65ecd91d1ca41b42e840d1a7a7795a4f84d22.gif" alt="KCSC image"> 또는 860MPa 중 작은 값 이하이어야 한다.
 
@@ -575,29 +579,41 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① 단일 앵커
 
-<img src="../../assets/a1cd1d6d78b1c0a6702471ab392596268aad674614ef5b860e0d743ea85cea3e.gif" alt="KCSC image">               (4.3-2)
+$$
+N_{cb} = \frac{A_{Nc}}{A_{Nco}} \psi_{ed,N} \psi_{c,N} \psi_{cp,N} N_b \tag{4.3-2}
+$$
 
 ② 앵커 그룹
 
-<img src="../../assets/7bef36de703aebdae1ce62707102018b6d5a27b80187018250976ff5a26b62f9.gif" alt="KCSC image">             (4.3-3)
+$$
+N_{cbg} = \frac{A_{Nc}}{A_{Nco}} \psi_{ec,N} \psi_{ed,N} \psi_{c,N} \psi_{cp,N} N_b \tag{4.3-3}
+$$
 
 여기서, 계수 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">, <img src="../../assets/2f4f6e21138c7cf33e98b7bccdaae65da21082a8f4c40fca97c3147cbe1d32fb.gif" alt="KCSC image">, <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image"> 및 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 (4), (5), (6), (7)에 각각 정의되어 있다. 앵커의 중심(앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 <img src="../../assets/a0127720abb09fe79b28d0b29f1ba26120bc181960d0a0fe16d220a8f9fc58de.gif" alt="KCSC image"> 밖으로 투영하여 만들어진 브레이크아웃파괴 단면인 사각형상을 기초로 하여 계산된 단일 앵커 또는 앵커 그룹 브레이크아웃 파괴면의 투영면적을 <img src="../../assets/7dac32a98418f359d9370a5bda4d688689c8d072970212c63f0b701d5a2eb7b0.gif" alt="KCSC image">라고 하며, <img src="../../assets/7dac32a98418f359d9370a5bda4d688689c8d072970212c63f0b701d5a2eb7b0.gif" alt="KCSC image">는 <img src="../../assets/ed4debd0c53da6c1a6f9b079d587831801a176bd30ef7a0df03b3d1aceabcbf0.gif" alt="KCSC image"> 이하이어야 한다. 그리고 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 그룹에서 인장을 받는 앵커의 수이며, <img src="../../assets/b8ce6a8685997d4be0db56d958dd64c3005d904fb75144dd9a1e9fbfa1cbc1d0.gif" alt="KCSC image">는 연단거리가 <img src="../../assets/141e065ae758fefa0d65aa2cb262070908a675ce1f339b4e5a255628f86f842b.gif" alt="KCSC image"> 이상인 단일 앵커에 대한 콘크리트 브레이크아웃 파괴면의 투영면적으로서 식 (4.3-4)와 같다.
 
-<img src="../../assets/a46e7eb2d66dbf5e8d2d25ace3999afb475ebd6a0005393bce1ca9446eff2280.gif" alt="KCSC image">                        (4.3-4)
+$$
+A_{Nco} = 9h_{ef}^2 \tag{4.3-4}
+$$
 
 (2)균열 콘크리트에서 인장력을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도 <img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">는 식 (4.3-5) 값을 초과할 수 없다.
 
-<img src="../../assets/aa3cac4bd5c943afba0a4d86dc8d7032ef590c7d2c5169afa82fc8046fc4ee52.gif" alt="KCSC image">                     (4.3-5)
+$$
+N_b = k_c \lambda_a \sqrt{f_{ck}} h_{ef}^{1.5} \tag{4.3-5}
+$$
 
 여기서, 선설치앵커에 대해서 <img src="../../assets/ad4a7acbacf9687de03ae1ca2c29adf887e65c9d32a948ac73a5b6e4a20da3e8.gif" alt="KCSC image">이며, 후설치앵커에 대한 <img src="../../assets/b1a7c626a77597702a21011a50b7c8bdf7dba7b9078bc7e2ed3363b7ae56c572.gif" alt="KCSC image">이다. 후설치앵커의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> 값은 별도의 제품 시험에 근거하여 7 이상의 값을 사용할 수 있으나, 10을 초과할 수 없다. 또한 묻힘깊이가 280mm<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"><img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">635mm인 선설치 헤드스터드와 헤드볼트에서 <img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">는 식 (4.3-6) 값 이하이어야 한다.
 
-<img src="../../assets/75e152843ab21f860be201ae1a9cc76c8170348264f587e49e2451c53298b6c7.gif" alt="KCSC image">                    (4.3-6)
+$$
+N_b = 3.9 \lambda_a \sqrt{f_{ck}} h_{ef}^{5/3} \tag{4.3-6}
+$$
 
 (3)앵커가 세 개 또는 네 개의 가장자리부터 <img src="../../assets/a0127720abb09fe79b28d0b29f1ba26120bc181960d0a0fe16d220a8f9fc58de.gif" alt="KCSC image">보다 짧은 거리에 위치한 경우, <img src="../../assets/7dac32a98418f359d9370a5bda4d688689c8d072970212c63f0b701d5a2eb7b0.gif" alt="KCSC image"> 산정시의 <img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image">와 식 (4.3-2)부터 식 (4.3-9)까지의 <img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image">는 <img src="../../assets/2f6a291222cd3a64e94cfc6a202d79d44b35a172c5c3d59fb644e575f1d0d6db.gif" alt="KCSC image">와 앵커 그룹의 경우 최대 앵커 간격의 1/3 중 큰 값으로 하여야 한다.
 
 (4)인장력의 편심이 작용하는 앵커 그룹에 대한 수정계수는 식 (4.3-7)과 같이 구하여야 한다.
 
-<img src="../../assets/f1ddbd1940bd7bd6932be5c7a51dcef19c3f6546f8526e8f47d3459a8fafd92f.gif" alt="KCSC image">                    (4.3-7)
+$$
+\psi_{ec,N} = \frac{1}{\left(1 + \frac{2e'_N}{3h_{ef}}\right)} \tag{4.3-7}
+$$
 
 여기서, <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">은 1보다 클 수 없다. 앵커 그룹에서 일부의 앵커에만 인장력이 가해질 경우 식 (4.3-7)에 사용되는 <img src="../../assets/6b6656a1b0c17f0d89430116a8f9a499c9f5d528f20f397842813161d0258731.gif" alt="KCSC image">의 결정과 식 (4.3-3)에서 <img src="../../assets/c31ead4d52b5cb1a61343bff69fb01bd67649d808862402cfb89cdae5e937660.gif" alt="KCSC image">의 계산은 인장을 받는 앵커에 대해서만 고려하며, 두 축에 대하여 편심 하중이 존재하는 경우 수정계수 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">은 각 축에 대하여 독립적으로 계산하고, 이 계수의 곱을 식 (4.3-3)에서 <img src="../../assets/46d99cd3cea24f3f50d96b970744f5804c408659744bbc8e0df9731431fa4a14.gif" alt="KCSC image">으로 사용하여야 한다.
 
@@ -605,11 +621,15 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① <img src="../../assets/5ef8359f8e1fb4e91f22ad8ff088a58d901a2066de5852ba28f6e7ebdabd0a18.gif" alt="KCSC image">인 경우,
 
-<img src="../../assets/e79c838d17651986d6b3f008ddbf5ab62c87befd901f79848566314da82cde4e.gif" alt="KCSC image">                         (4.3-8)
+$$
+\psi_{ed,N} = 1 \tag{4.3-8}
+$$
 
 ② <img src="../../assets/0b8cc10c0691b868e33313194b0e3c3a24e1bcdee44202e182ed58fe0b2dbc9d.gif" alt="KCSC image">인 경우,
 
-<img src="../../assets/3ad7263f88427dd3603da7dcf13424804135e5260a51d0b94a869a939f990b12.gif" alt="KCSC image">                  (4.3-9)
+$$
+\psi_{ed,N} = 0.7 + 0.3\left(\frac{c_{a,\min}}{1.5h_{ef}}\right) \tag{4.3-9}
+$$
 
 (6)부재가 사용하중을 받을 때 콘크리트에 균열이 발생하지 않는다고 해석된 위치에 설치된 앵커는 다음 수정계수를 사용할 수 있다.
 
@@ -627,11 +647,15 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① <img src="../../assets/1a649bf1eb8da084fd2d07a016c9b351c8fe2a69ee6d1260762b986e75b2eb3a.gif" alt="KCSC image">인 경우,
 
-<img src="../../assets/60ae3bbd1ba5d2d35b1e2c8a5b6803c83676ec861aa9b1d6c3a76cb64c807889.gif" alt="KCSC image">                       (4.3-10)
+$$
+\psi_{cp,N} = 1.0 \tag{4.3-10}
+$$
 
 ② <img src="../../assets/b7e759bb0cbe6e54f374bacebd5ffbc776b3dad84dbf1a1e6acfebfac9b36ae1.gif" alt="KCSC image">인 경우,
 
-<img src="../../assets/0b260791c8f52b447cf80a0f25875b320aeeb2173d028c0e68123297f55186ec.gif" alt="KCSC image">                      (4.3-11)
+$$
+\psi_{cp,N} = \frac{c_{a,\min}}{c_{ac}} \tag{4.3-11}
+$$
 
 여기서, 식 (4.3-11)로 산정된 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 <img src="../../assets/4c4983d633893c912b07dbdbfd64cbe4e65d510f02e5c16430ddf312afda739c.gif" alt="KCSC image"> 이상이어야 하며, 위험 연단거리 <img src="../../assets/85f3ddeac458067889066dc6935eff0d709b7ca76b5205bca7635a121245d817.gif" alt="KCSC image">는 4.6(7)에 정의되어 있다. 선설치앵커를 포함한 다른 모든 경우에 <img src="../../assets/8468d42d439992c7f26948d8c025e696309ebe7f01c3ba7b221cb33157371599.gif" alt="KCSC image">은 1.0을 적용하여야 한다.
 
@@ -643,7 +667,9 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (1)인장력을 받는 단일 선설치앵커, 후설치 확장앵커 및 언더컷앵커의 공칭뽑힘강도 <img src="../../assets/4f54e2c2d759660570787fa1fbf602a40481484fc7c4c4167cc9bde10c9cb741.gif" alt="KCSC image">은 식 (4.3-12)의 값 이하이어야 한다.
 
-<img src="../../assets/ffa0d8fba73468c7bd5fb33b9fd38809b0126235117cf8b5fdd9c941f74d12af.gif" alt="KCSC image">                      (4.3-12)
+$$
+N_{pn} = \psi_{c,P} N_p \tag{4.3-12}
+$$
 
 여기서, <img src="../../assets/957888561ece31166875d26c28c12c539415af1339517eeb23a9f5481107fc99.gif" alt="KCSC image">는 다음 (6)에서 정의된다.
 
@@ -653,17 +679,23 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (4)식 (4.3-12)에서 인장을 받는 단일 헤드스터드 또는 헤드볼트의 뽑힘강도 <img src="../../assets/df5da9f1dd4b2b50dcb5839f0f7733635b5caf559c96f88128dfb3147b3ab601.gif" alt="KCSC image">는 식 (4.3-13)의 값 이하이어야 한다.
 
-<img src="../../assets/8c635ccaf44491dbe634b4b9317d800a01ca3150b1b112edd0550d9fa9fa6628.gif" alt="KCSC image">                      (4.3-13)
+$$
+N_p = 8 A_{brg} f_{ck} \tag{4.3-13}
+$$
 
 (5)식 (4.3-12)에서 단일 갈고리볼트가 인장력을 받는 경우 뽑힘강도 <img src="../../assets/df5da9f1dd4b2b50dcb5839f0f7733635b5caf559c96f88128dfb3147b3ab601.gif" alt="KCSC image">는 식 (4.3-14)의 값 이하이어야 한다.
 
-<img src="../../assets/2c1c534c0f41d5a721d510338769488d02ef7f8bb54871a693a8d31dbb81e914.gif" alt="KCSC image">                     (4.3-14)
+$$
+N_p = 0.9 f_{ck} e_h d_a \tag{4.3-14}
+$$
 
 여기서, <img src="../../assets/a3ecbe636c3bf593998c58c4746d7c22c43d819d13bf9f9766a001e69ed46a76.gif" alt="KCSC image">
 
 (6)부재가 사용하중을 받을 때 균열이 없는 것으로 해석된 위치의 단일 앵커에 대하여 식 (4.3-15)의 수정계수를 사용할 수 있다.
 
-<img src="../../assets/e881076cc5941e8efcf3f35fae36cabee0d3be2b523cc5174b23fcc25ee1fd75.gif" alt="KCSC image">                       (4.3-15)
+$$
+\psi_{c,P} = 1.4 \tag{4.3-15}
+$$
 
 여기서, 해석결과 사용하중을 받을 때 균열이 발생될 경우 <img src="../../assets/957888561ece31166875d26c28c12c539415af1339517eeb23a9f5481107fc99.gif" alt="KCSC image">는 1.0이다.
 
@@ -671,13 +703,17 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (1)묻힘깊이가 깊고 가장자리에 인접해 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 설치된 단일 헤드앵커에 대한 공칭측면파열강도 <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">는 식 (4.3-16)의 값 이하이어야 한다.
 
-<img src="../../assets/d6741fd35034497594a86c1b55bd05a9bd86cdb8be3db938ba6d1b152c2f5253.gif" alt="KCSC image">               (4.3-16)
+$$
+N_{sb} = (13 c_{a1} \sqrt{A_{brg}}) \lambda_a \sqrt{f_{ck}} \tag{4.3-16}
+$$
 
 여기서, 만약 해당 단일 앵커의 <img src="../../assets/dd4d1ec898d519fe8d712411112933f02a44e1adba92bca32ae99a8f93bdd44e.gif" alt="KCSC image">가 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">보다 작은 경우 <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">에 <img src="../../assets/b81488381a07744366133308f3c0877f3ff2490aa2624a5a3217dd1d37e41661.gif" alt="KCSC image">의 값을 곱하여야 한다. 그리고 <img src="../../assets/c5b8ea6349c89b6a5a55c61db6ffbb5676c3ca4b6beea2274cc9d35d33c7c9db.gif" alt="KCSC image">이다.
 
 (2)묻힘깊이가 크고 <img src="../../assets/9efe58891c825e99a83cf85508105c39dbc8b54b3f242e400af50f9d67d1ff4b.gif" alt="KCSC image">로 가장자리에 인접해 있으면서 앵커 간격이 <img src="../../assets/a73958ed7e4a80740e1a233c64a91508e353d8274cbf0116fc5b66def7c96bc8.gif" alt="KCSC image"> 보다 작은 값을 가지는 앵커 그룹의 공칭측면파열강도 <img src="../../assets/ee46c5503138f0ce9bba7b8ba51fff3c855bebc6fb45c0c0f09e599e976441e9.gif" alt="KCSC image">는 식 (4.3-17)의 값 이하이어야 한다.
 
-<img src="../../assets/a28e22313d11f8853c2def62d1c1357db3f9992e9495a93cfa16543a40b243a4.gif" alt="KCSC image">                   (4.3-17)
+$$
+N_{sbg} = \left(1 + \frac{s}{6 c_{a1}}\right) N_{sb} \tag{4.3-17}
+$$
 
 여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 앵커 그룹에서 가장자리를 따라 외곽에 설치된 양 끝에 있는 앵커들 사이의 간격이고, <img src="../../assets/2e9ccf5ea494538e2eec55fc69ea1f653a730f318f299a18f0b682b9c73859a3.gif" alt="KCSC image">는 식 (4.3-16)에 의해 구하며, 직각방향의 연단거리에 대한 수정계수는 적용하지 않는다.
 
@@ -687,23 +723,33 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① 단일 부착식 앵커
 
-<img src="../../assets/15e54a496d0796a4ba9c17e07f02d87f72b5a42ca4b55c04a967169adc75b523.gif" alt="KCSC image">                (4.3-18)
+$$
+N_a = \frac{A_{Na}}{A_{Na0}} \psi_{ed,Na} \psi_{cp,Na} N_{ba} \tag{4.3-18}
+$$
 
 ② 부착식 앵커 그룹
 
-<img src="../../assets/ace98d4775551e90757d5a9059af0815e8188c80d27706a80eb3d34c0001910d.gif" alt="KCSC image">             (4.3-19)
+$$
+N_{ag} = \frac{A_{Na}}{A_{Na0}} \psi_{ec,Na} \psi_{ed,Na} \psi_{cp,Na} N_{ba} \tag{4.3-19}
+$$
 
 계수 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">, <img src="../../assets/479ccf108778805d9ecedfbb59a2d6539d2094b871e9fb5faa828e8bdc768ae2.gif" alt="KCSC image"> 및 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 (3), (4) 및 (5)에 각각 정의되어 있다. 부착식 앵커의 중심(부착식 앵커 그룹에서는 최외곽 앵커 열의 중심선)으로부터 <img src="../../assets/8667df7a6a2b51f535c75cd38453d865121b9da61105063676b5bc78b609d5ba.gif" alt="KCSC image"> 밖으로 투영하여 만들어진 사각면적을 기초로 하여 계산된 단일 부착식 앵커 또는 부착식 앵커 그룹의 투영영향면적을 <img src="../../assets/14769a793224e17a0157726ae97c40d9442c12fbe7f1ccda2209eb4f35897c84.gif" alt="KCSC image">라고 하며, <img src="../../assets/14769a793224e17a0157726ae97c40d9442c12fbe7f1ccda2209eb4f35897c84.gif" alt="KCSC image">는 <img src="../../assets/ed348e73571a12cc25b64645752d911ed7134a9732d3b3fd3832bf8ed9b63f58.gif" alt="KCSC image"> 이하이어야 한다. 여기서 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 앵커 그룹에서 인장력을 받는 부착식 앵커의 수이며, <img src="../../assets/4c93bea439b3435c3b3cdf1a781d40d20364ecd524888c222046e0f3730ff56d.gif" alt="KCSC image">는 연단거리가 <img src="../../assets/8667df7a6a2b51f535c75cd38453d865121b9da61105063676b5bc78b609d5ba.gif" alt="KCSC image"> 이상인 단일 부착식 앵커에 대한 투영영향면적이다.
 
-<img src="../../assets/cb3f9b8c6452cc6f5b037589154fbdb7a80abedb5b66bfa2b60f39d346845c30.gif" alt="KCSC image">                     (4.3-20)
+$$
+A_{Na0} = (2 c_{Na})^2 \tag{4.3-20}
+$$
 
-<img src="../../assets/65e26eba033e652c3c89cc6686d4a5453d14fa2e63c5a45f1004e413b87d0693.gif" alt="KCSC image">                   (4.3-21)
+$$
+c_{Na} = 10 d_a \sqrt{\frac{\tau_{uncr}}{7.6}} \tag{4.3-21}
+$$
 
 여기서, 상수 7.6은 MPa 단위에 대해 적용한다.
 
 (2) 균열 콘크리트에서 인장력을 받는 단일 부착식 앵커의 기본 부착강도 <img src="../../assets/ddf85fcf31fd20f2097149a6d34e79ed564f507a5e030e7ce2f8268345e5cc61.gif" alt="KCSC image">는 다음 값을 초과할 수 없다.
 
-<img src="../../assets/5561382f6d7b16d95a646bafa4c552e4e0f8874b6de7b122c3f68b71c163fbd3.gif" alt="KCSC image"> (4.3-22)
+$$
+N_{ba} = \lambda_a \tau_{cr} \pi d_a h_{ef} \tag{4.3-22}
+$$
 
 특성부착강도 <img src="../../assets/4b90234a2d184c4e37ea4b3b1006faf9643ddf665be944e967b02159fd747d88.gif" alt="KCSC image">은 해당 시험방법에 따른 시험과 평가를 통해 제5백분위수로 산정하여야 한다.
 
@@ -775,7 +821,9 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (3) 인장력의 편심이 작용하는 부착식 앵커 그룹에 대한 수정계수 <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">는 다음과 같이 구하여야 한다.
 
-<img src="../../assets/511dc30245bafce6c6a3e73dbe44bd3f17fd82a44d9f9f70aae6c5f7af445e89.gif" alt="KCSC image">                   (4.3-23)
+$$
+\psi_{ec,Na} = \frac{1}{\left(1 + \frac{e'_N}{c_{Na}}\right)} \tag{4.3-23}
+$$
 
 단, <img src="../../assets/e8f31d872769921edfd975f286ae8fae93bf85309c2f1458c8fdb15c72a435d4.gif" alt="KCSC image">는 1.0보다 클 수 없다.
 
@@ -785,21 +833,29 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 <img src="../../assets/0446532f5ab37bbe44f77c415c008321980140b3f52ccc7b96783f38904b07af.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/44bb0408b5bc31fec218880af935a24b6ed1c7c0d19250da222758993b5b26d4.gif" alt="KCSC image">                      (4.3-24)
+$$
+\psi_{ed,Na} = 1.0 \tag{4.3-24}
+$$
 
 <img src="../../assets/b9e4948399c9dc2156ffb31452f9c8e33e053c0c999b096e96dd665fe5329a56.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/04a15a42b1ce69b714675249e7ad00353bbd14ea6272ac0c5e6c0b905ab76ab5.gif" alt="KCSC image">                 (4.3-25)
+$$
+\psi_{ed,Na} = 0.7 + 0.3 \frac{c_{a,min}}{c_{Na}} \tag{4.3-25}
+$$
 
 (5) 쪼개짐을 제어하기 위한 보조철근을 사용하지 않는 비균열 콘크리트에 사용되는 부착식 앵커의 수정계수 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 다음과 같이 구하여야 한다.
 
 <img src="../../assets/1a649bf1eb8da084fd2d07a016c9b351c8fe2a69ee6d1260762b986e75b2eb3a.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/dc8aa3b7db8cdbc4c55249fd77717a56e84d4903ac06dfebb2ac8ffa77efe5b3.gif" alt="KCSC image">                       (4.3-26)
+$$
+\psi_{cp,Na} = 1.0 \tag{4.3-26}
+$$
 
 <img src="../../assets/b7e759bb0cbe6e54f374bacebd5ffbc776b3dad84dbf1a1e6acfebfac9b36ae1.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/5ed5c05f1cff13ac7bdd44bfabed0e6f7bc655ad8d8372ea5d92a178e27a42c7.gif" alt="KCSC image">                     (4.3-27)
+$$
+\psi_{cp,Na} = \frac{c_{a,min}}{c_{ac}} \tag{4.3-27}
+$$
 
 여기서, 식 (4.3-27)에서 산정된 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 <img src="../../assets/8667df7a6a2b51f535c75cd38453d865121b9da61105063676b5bc78b609d5ba.gif" alt="KCSC image">/<img src="../../assets/85f3ddeac458067889066dc6935eff0d709b7ca76b5205bca7635a121245d817.gif" alt="KCSC image">보다 작아서는 안 되며, 임계 연단거리 <img src="../../assets/85f3ddeac458067889066dc6935eff0d709b7ca76b5205bca7635a121245d817.gif" alt="KCSC image">는 4.6(7)에 정의되어 있다. 이외의 다른 모든 경우에 <img src="../../assets/f39865cb9f17456704318144ced398ad32c9075f778c204caa5ac1bb93537aec.gif" alt="KCSC image">는 1.0을 적용하여야 한다.
 
@@ -813,13 +869,17 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① 선설치 헤드스터드
 
-<img src="../../assets/065e385960aed2aff84723c95bbe37a1126234fc02a1514caef3b484184f804d.gif" alt="KCSC image">                     (4.4-1)
+$$
+V_{sa} = A_{se,v} f_{uta} \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/f68273720d6e8b4e3c577af83827117f3b14d3eb419c6d2b0e0d81eea43f273e.gif" alt="KCSC image">는 전단에 대한 단일 앵커의 유효단면적이며, <img src="../../assets/9be4b9f7e2f0ded5a55289ba9513899a39ed4b384fbd78d67fc0a0fb937dceb7.gif" alt="KCSC image">는 1.9<img src="../../assets/1e5ade2b9f71a505517a7d9ebeb1b60f82528671f058ef953d1f423b7efa3075.gif" alt="KCSC image">와 860MPa 중 작은 값 이하이어야 한다.
 
 ② 선설치 헤드볼트와 갈고리볼트 그리고 슬리브가 전단 파괴면까지 연장되어 있지 않은 후설치앵커
 
-<img src="../../assets/edd260205ee0011396ae5aac7046c9fde524b7889d8f8cbcbe2f3ccdb7b44054.gif" alt="KCSC image">                    (4.4-2)
+$$
+V_{sa} = 0.6 A_{se,v} f_{uta} \tag{4.4-2}
+$$
 
 여기서, <img src="../../assets/9be4b9f7e2f0ded5a55289ba9513899a39ed4b384fbd78d67fc0a0fb937dceb7.gif" alt="KCSC image">는 1.9<img src="../../assets/1e5ade2b9f71a505517a7d9ebeb1b60f82528671f058ef953d1f423b7efa3075.gif" alt="KCSC image">와 860MPa 중 작은 값 이하이어야 한다.
 
@@ -833,11 +893,15 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ① 단일 앵커에서 가장자리에 직각방향으로 작용하는 전단력
 
-<img src="../../assets/ff65f1b69f2b7a04d0de8971d04e67c2535ae280ba1565f2a9e2b280225c0141.gif" alt="KCSC image">               (4.4-3)
+$$
+V_{cb} = \frac{A_{Vc}}{A_{Vco}} \psi_{ed,v} \psi_{c,v} \psi_{h,v} V_b \tag{4.4-3}
+$$
 
 ② 앵커 그룹에서 가장자리에 직각방향으로 작용하는 전단력
 
-<img src="../../assets/a4521381ac99030fe95822db68b6ffdaef8c1f8d8ccb4d16cc0befcc7d2eb757.gif" alt="KCSC image">            (4.4-4)
+$$
+V_{cbg} = \frac{A_{Vc}}{A_{Vco}} \psi_{ec,v} \psi_{ed,v} \psi_{c,v} \psi_{h,v} V_b \tag{4.4-4}
+$$
 
 ③ 가장자리에 평행한 방향으로 작용하는 전단력에 대한 <img src="../../assets/e763974143b44d2ae2f3c373ae6d8d8f74501578506fa4363494aa7d6979fdb2.gif" alt="KCSC image"> 또는 <img src="../../assets/270f4079f739c8a289f518d0f9e4ed54df37aefc8437312f6c689a6bed851629.gif" alt="KCSC image">는 각각 식 (4.4-3)과 식 (4.4-4)로부터 정해지는 값의 2배로 할 수 있다. 이때 전단력은 가장자리에 직각 방향으로 작용한다고 가정하고 <img src="../../assets/579dabb941a51bef4cc2ffed1893869472fbbfe40357518b0166747da8461e26.gif" alt="KCSC image">는 1.0을 적용한다.
 
@@ -845,21 +909,29 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 수정계수 <img src="../../assets/1030dda23a642fdc154e4c6734c4aa0febff00c998c6814b4a8acd55f22f67a5.gif" alt="KCSC image">, <img src="../../assets/579dabb941a51bef4cc2ffed1893869472fbbfe40357518b0166747da8461e26.gif" alt="KCSC image">, <img src="../../assets/b142e7d6e5990f2bf46a3b98d0ffe4b50afeb082de797446c39742befe06c534.gif" alt="KCSC image"> 및 <img src="../../assets/0b22657a96368df85e6d27975ea9637bc5771674bbea527c4bbd00187f768c9b.gif" alt="KCSC image">는 (5), (6), (7), (8)에서 각각 정의되며, <img src="../../assets/eb2acaee617d821e0d02a2dc227b18944a1f24bdd4d3152acd664b259e3d970d.gif" alt="KCSC image">는 단일 앵커에 대한 기본 콘크리트 브레이크아웃강도이다. <img src="../../assets/c81588576962c3184f29deaa32b99be36d15d3527a5a79d0d452205b36fd8d1f.gif" alt="KCSC image">는 단일 앵커나 앵커 그룹에 대해 콘크리트 가장자리의 측면에 생기는 브레이크아웃 파괴면의 투영면적으로서, 이 면적은 콘크리트 부재의 측면에 투영되는 꼭대기가 잘린 상태에서 반으로 절단된 피라미드의 밑면으로 평가할 수 있다. 이때 가장 위험한 앵커 열의 축이 반으로 절단된 피라미드의 윗면이 된다. <img src="../../assets/d5b16407a909bf63a3e2475734d70efb0b9454fe1c8e297795553132779643d4.gif" alt="KCSC image">은 이 축에서 가장자리까지 거리이며, <img src="../../assets/c81588576962c3184f29deaa32b99be36d15d3527a5a79d0d452205b36fd8d1f.gif" alt="KCSC image">는 <img src="../../assets/39008f7c079699fc2a06db26220033f794e743399bde41b36027218ba7a8ba9f.gif" alt="KCSC image">를 초과할 수 없고, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 앵커 그룹에서 앵커의 수가 된다. <img src="../../assets/6d8b2fa2a3349a5f33682f2d74c39e7c391a501751ee628f0cfa6fb6ce09eb88.gif" alt="KCSC image">는 부재가 두꺼우며 전단력에 대한 직각방향 연단거리가 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">보다 큰 단일 앵커에 대한 투영면적이다. <img src="../../assets/6d8b2fa2a3349a5f33682f2d74c39e7c391a501751ee628f0cfa6fb6ce09eb88.gif" alt="KCSC image">는 가장자리와 평행한 측면의 길이를 <img src="../../assets/865835becd1dfb35fecfbc36b5564acae685c975626610b2a73559217a8f51b6.gif" alt="KCSC image">, 깊이를 <img src="../../assets/be9744467df60741da3b42e98fa632cf3e0dc172e4bc32abcb6ab0dc3fcb4750.gif" alt="KCSC image">으로 하는, 반으로 절단된 피라미드의 밑면 면적과 같으며, 다음 식 (4.4-5)로 계산한다.
 
-<img src="../../assets/81746b4f599805d0efe121088048c69dab0401d10a27bd524639f679517c67f2.gif" alt="KCSC image">                     (4.4-5)
+$$
+A_{Vco} = 4.5 (c_{a1})^2 \tag{4.4-5}
+$$
 
 앵커들이 가장자리부터 다양한 거리에 위치하고 앵커가 부속물에 용접되어 모든 앵커에 힘을 분산시킬 수 있을 때, 가장자리부터 가장 멀리 있는 앵커 열까지의 거리에 근거해서 강도를 계산할 수 있다. 이 경우 가장 위험한 부위는 가장자리에서 가장 멀리 떨어진 앵커 열이고 <img src="../../assets/d5b16407a909bf63a3e2475734d70efb0b9454fe1c8e297795553132779643d4.gif" alt="KCSC image">값은 이 거리가 되며, 모든 전단력은 이 앵커 열을 따라 전달된다고 볼 수 있다.
 
 (2)균열 콘크리트에 있는 단일 앵커가 전단력을 받을 때의 기본 콘크리트 브레이크아웃강도 <img src="../../assets/eb2acaee617d821e0d02a2dc227b18944a1f24bdd4d3152acd664b259e3d970d.gif" alt="KCSC image">는 식 (4.4-6)과 (4.4-7) 중 작은값 이하이어야 한다.
 
-<img src="../../assets/76273d2506a250c83136c87ea8767fc7aca474aeb70f98f92652357fcbdf1171.gif" alt="KCSC image">           (4.4-6)
+$$
+V_b = \left(0.6 \left(\frac{l_e}{d_a}\right)^{0.2} \sqrt{d_a}\right) \lambda_a \sqrt{f_{ck}} (c_{a1})^{1.5} \tag{4.4-6}
+$$
 
 여기서, <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">는 전단력에 대해 앵커가 지압을 받는 길이이고, 묻힌 단면의 전체 길이에 걸쳐 일정한 강성을 갖는 앵커로서 헤드스터드 및 전체 묻힘깊이에 걸쳐 단일 관을 가지는 후설치앵커인 경우는 <img src="../../assets/a1ec78ae15b93b7a937f864815a3281fe62c7348684ac4e1be3fd6e5199b98c2.gif" alt="KCSC image">이고, 간격슬리브가 확장슬리브와 분리된 비틀림제어 확장앵커인 경우는 <img src="../../assets/29c25253e6d5368aaa2d591c31c460b39caf79236bda07ca0a8ba260640ebe71.gif" alt="KCSC image">이며, 어떠한 경우도 <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">가 <img src="../../assets/81a3ff0322f50393e11e308a280e9b0a3731885ecf93d68a614a7c5aaecf42d1.gif" alt="KCSC image"> 이하이어야 한다.
 
-<img src="../../assets/2a28a27f2ea750047e37a420b4c72657fd74c555bd20354ef5c1aa82f77d85af.gif" alt="KCSC image">                  (4.4-7)
+$$
+V_b = 3.7 \lambda_a \sqrt{f_{ck}} (c_{a1})^{1.5} \tag{4.4-7}
+$$
 
 (3)10mm 이상 그리고 앵커 지름의 1/2에 해당하는 최소 두께를 갖는 강재 부속물에 연속 용접된 선설치 헤드스터드, 헤드볼트 또는 갈고리볼트에서, 균열 콘크리트에 있는 단일 앵커의 전단력에 대한 기본 콘크리트 브레이크아웃강도 <img src="../../assets/eb2acaee617d821e0d02a2dc227b18944a1f24bdd4d3152acd664b259e3d970d.gif" alt="KCSC image">는 식 (4.4-7)과 (4.4-8) 중 작은 값 이하이어야 한다.
 
-<img src="../../assets/5935d8793e1aba79a6a1e99705fa0505521dbb6b47c1ba897e5e52cf7535b10f.gif" alt="KCSC image">           (4.4-8)
+$$
+V_b = \left(0.66 \left(\frac{l_e}{d_a}\right)^{0.2} \sqrt{d_a}\right) \lambda_a \sqrt{f_{ck}} (c_{a1})^{1.5} \tag{4.4-8}
+$$
 
 여기서, <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">는 (2)에 정의되어 있다.
 
