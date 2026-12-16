@@ -228,7 +228,7 @@ $$
 d = d_{\min} + (d_{\max} - d_{\min}) (1/3 \tag{4.3-6}
 $$
 
-$`f_c`$나 <img src="../../assets/6e9d0cc062c576ac112ce841d237ec87c98fddaea06db7d702a2fe79ae5d93eb.gif" alt="KCSC image">의 산정은 적용치수 <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">를 기초로 한다. 더욱이 변단면기둥의 임의 단면에서의 $`f_c`$는 섬유방향 기준허용압축응력에 기둥안정계수를 제외한 모든 적용 가능한 보정계수를 곱한 값을 초과하지 않도록 한다. 즉
+$`f_c`$나 <img src="../../assets/6e9d0cc062c576ac112ce841d237ec87c98fddaea06db7d702a2fe79ae5d93eb.gif" alt="KCSC image">의 산정은 적용치수 $`d`$를 기초로 한다. 더욱이 변단면기둥의 임의 단면에서의 $`f_c`$는 섬유방향 기준허용압축응력에 기둥안정계수를 제외한 모든 적용 가능한 보정계수를 곱한 값을 초과하지 않도록 한다. 즉
 
 $$
 f_c \le (F_c)(C_D)(C_M)(C_t)(C_i) \tag{4.3-7}

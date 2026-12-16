@@ -1810,11 +1810,11 @@ $$
 
 여기서, $`i`$: 부재의 길이 또는 유효좌굴길이(m)
 
-<img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">: 강관의 바깥지름(m)
+$`d`$: 강관의 바깥지름(m)
 
 <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">: 강관의 판두께(mm)
 
-(2) (1)의 규정에 따라 설계된 강관부재의 단부를 용접이음하는 경우에는 반드시 온둘레용접을 해야 하고, 그 방법은 일반적으로 필렛용접으로 한다. <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">가 <img src="../../assets/8d59bf4dfde2aaa64e7020e7b45868a97ef24b576dcf4066d6c1ffad2fc27913.gif" alt="KCSC image"> 이하의 경우에 대해서는 V형 용접으로 해야 한다.
+(2) (1)의 규정에 따라 설계된 강관부재의 단부를 용접이음하는 경우에는 반드시 온둘레용접을 해야 하고, 그 방법은 일반적으로 필렛용접으로 한다. $`d`$가 <img src="../../assets/8d59bf4dfde2aaa64e7020e7b45868a97ef24b576dcf4066d6c1ffad2fc27913.gif" alt="KCSC image"> 이하의 경우에 대해서는 V형 용접으로 해야 한다.
 
 (3) 부득이하게 연결판이나 리브를 붙일 경우에 그 앞부분은 피로강도가 저하되기 쉬우므로 용접부를 매끈하게 다듬질해야 한다.
 
@@ -1844,7 +1844,7 @@ $$
 
 <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">: 링보강재의 판두께 (mm)
 
-<img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">: 강관의 바깥지름 (mm)
+$`d`$: 강관의 바깥지름 (mm)
 
 ##### 4.8.1.6 격점부
 

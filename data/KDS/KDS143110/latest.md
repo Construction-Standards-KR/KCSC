@@ -2098,7 +2098,7 @@ $$
 
 <img src="../../assets/333afaacaccb8119bc6608627f4b14451bb2229e790d9f0e7feb053637315a78.gif" alt="KCSC image"> : <img src="../../assets/0c5c7995f1e47237135b9bfe0df78310e39d411fdc824796be388377e92f646d.gif" alt="KCSC image">방향에 위치한 플랜지, 덮개판 또는 종방향 철근에서 처음으로 항복이 발생하는  단면의 경우에는 <img src="../../assets/a5feb4a55341ca8b16c423efcec18c9eea624b4384a33c58f14987b83ca10f68.gif" alt="KCSC image">산정 시 포함된 각 요소의 최소항복강도 (MPa). 그 밖의 경우에는  <img src="../../assets/0c5c7995f1e47237135b9bfe0df78310e39d411fdc824796be388377e92f646d.gif" alt="KCSC image">과 반대방향에서 최초 항복 발생 시 <img src="../../assets/0c5c7995f1e47237135b9bfe0df78310e39d411fdc824796be388377e92f646d.gif" alt="KCSC image">방향에 위치한 플랜지, 덮개판 또는 종방향 철근의 탄성응력 중 가장 큰 값
 
-(2) 웨브의 국부좌굴에 따른 플랜지 응력감소계수, <img src="../../assets/8771151fd372354a45bdac6325bfc175d749f8fc7ade7eb3f63e3444bfdc0d92.gif" alt="KCSC image">
+(2) 웨브의 국부좌굴에 따른 플랜지 응력감소계수, $`R_b`$
 
 4.3.3.1.3.2에 따라 시공성을 검토할 때 또는
 
@@ -2110,7 +2110,7 @@ $$
 \frac{2 D_c}{t_w} \le \lambda_{rw} \tag{4.3-120}
 $$
 
-<img src="../../assets/8771151fd372354a45bdac6325bfc175d749f8fc7ade7eb3f63e3444bfdc0d92.gif" alt="KCSC image">는 1.0을 사용한다.
+$`R_b`$는 1.0을 사용한다.
 
 그 밖의 경우,
 
@@ -2792,7 +2792,7 @@ $$
 
 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">  : 브레이싱 양단 지점에서 발생하는 압축응력 중 큰 값 (MPa). 가장 불리한 계수하중을 적용하며 항상 양의 값을 갖는다. 브레이싱 양 지점에서 플랜지의 응력이 0이거나 인장으로 작용하는 경우에는 0으로 한다.
 
-<img src="../../assets/8771151fd372354a45bdac6325bfc175d749f8fc7ade7eb3f63e3444bfdc0d92.gif" alt="KCSC image"> : 4.3.3.1.1.10(2)에 규정된 웨브의 국부좌굴을 고려한 플랜지 응력감소계수
+$`R_b`$ : 4.3.3.1.1.10(2)에 규정된 웨브의 국부좌굴을 고려한 플랜지 응력감소계수
 
 <img src="../../assets/e6d213c38851fe0a45261d60ec1ab3e75caf4ccb3a1dc8bee2391981b8f9d2a1.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
