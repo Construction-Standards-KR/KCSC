@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "N_{\\alpha}' = \\frac{P_{\\alpha}' Q_{\\alpha}'}{P_{\\alpha}' \\sin^2\\varphi + Q_{\\alpha}' \\cos^2\\varphi}"
+}

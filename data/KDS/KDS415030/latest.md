@@ -220,7 +220,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 관입깊이계수 <img src="../../assets/45cdbec92be9ec9621bb2fa9ffeeb7da7ab8ee97c91fa6822c634df38b648ef6.gif" alt="KCSC image">：못에 대한 기준허용전단내력은 주부재에 못이 그 지름의 12배(즉 <img src="../../assets/0485c0439e70646ec23735745d6dc6819195ddaddb5944d098cbb54ddb391ef2.gif" alt="KCSC image">12<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">) 이상의 깊이로 박히는 경우를 기준한 것이다. 못의 관입깊이는 최소한 그 지름의 6배 이상이어야 한다. 관입깊이가 지름의 6배에서 12배 사이인 경우 기준허용전단내력에 식(4.4-6)에 따라 산정되는 관입깊이계수를 곱한다.
 
-<img src="../../assets/7c8da3f2f6f57aa513c1eb30a96482f60af7303c9fa6b0c9f5df5126559e009c.gif" alt="KCSC image">                     (4.4-6)
+$$
+C_d = \frac{p}{12D} \leqq 1.0 \tag{4.4-6}
+$$
 
 여기서, <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image"> : 못의 관입깊이
 
@@ -240,7 +242,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 못을 목재섬유에 수직하게 설치하고 하중은 목재표면에 경사지게 작용되는 경우, 접합부가 전단 및 못뽑기 하중의 조합을 받는 경우에 설계허용내력은 식(4.4-7)에 의한다.
 
-<img src="../../assets/28c5b18e07fedee74da0c698c6c5b90395bc7140d8e2020d0d69731cb3bcd75e.gif" alt="KCSC image">                (4.4-7)
+$$
+Z_{\alpha}' = \frac{(W'p) Z'}{(W'p) \cos\alpha + Z' \sin\alpha} \tag{4.4-7}
+$$
 
 여기서, <img src="../../assets/638302f6cb047eb950e2fe434bf4a445e6c117de6cd5cd48669e92f8df63ab93.gif" alt="KCSC image"> : 파스너에 대한 설계 못뽑기허용내력
 
@@ -324,7 +328,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (2) 목재가 섬유에 경사각 <img src="../../assets/bf19c23f049a8014a1f583b717c0f8fc07f5963dc50898ca995d744b9a87c554.gif" alt="KCSC image">의 하중을 받는 경우에 그 부재에 대한 장부촉지압내력 <img src="../../assets/3c05e5fe4f4fc52d6907d427db9b2266e18861364a19ecdb0efa28eecdc6780d.gif" alt="KCSC image">는 식(4.5-7)에 의한다.
 
-<img src="../../assets/c028377f4cc60124422a4d101aee2f6f9df4edcc265200c1369a97d11741ef52.gif" alt="KCSC image">               (4.5-7)
+$$
+F_{e\theta} = \frac{F_{e\parallel} F_{e\perp}}{F_{e\parallel} \sin^2\theta + F_{e\perp} \cos^2\theta} \tag{4.5-7}
+$$
 
 (3) 볼트접합부에 대한 설계허용내력(<img src="../../assets/9586e49d77b90f7f6ce18cf1aa3727973354a0e8d148ff98f5c134b1754691bc.gif" alt="KCSC image">)을 구하기 위해서는 위에서 결정된 기준허용전단내력에 표 4.9-1의 적용 가능한 모든 보정계수를 곱한다.
 
@@ -432,11 +438,15 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (2) 최소연단거리를 결정하기 위하여 사용되는 <img src="../../assets/6afac7807560b4517930b727576947dde845fd6dab4c1e3888a99cb92604a314.gif" alt="KCSC image">는 식(4. 5-12)와 식(4.5-13) 중에서 작은 값으로 한다.
 
-<img src="../../assets/08e8090bd922ba24d5e242ddc3fc9d3980bc3daba9610390011a5113b1da1a45.gif" alt="KCSC image">                           (4.5-12)
+$$
+\frac{l_m}{D} \tag{4.5-12}
+$$
 
 여기서, <img src="../../assets/20532af30899eb3cf85eeb5681773750a5176a583d268a3b1379dd36269ae598.gif" alt="KCSC image">: 목재 주부재 내의 볼트 길이
 
-<img src="../../assets/f7ed891f75abb32f4f2d72841f83045ef5768d03fb0f7cdcab5b5f7435dcdfce.gif" alt="KCSC image">                           (4.5-13)
+$$
+\frac{l_g}{D} \tag{4.5-13}
+$$
 
 여기서, <img src="../../assets/a26687e25f00c688770adc0f70d04c473b092cfdd8b24da00a13ab161123a18d.gif" alt="KCSC image">:목재 측면부재 내의 볼트 길이의 합
 
@@ -534,7 +544,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 하중이 목재의 섬유방향과 0° 또는 90° 이외의 경사각으로 작용하는 경우에 스프리트링 또는 전단플레이트에 대한 설계허용내력(<img src="../../assets/88aa1bcc57e0392a7f9f91ca1dc978cd02a9c135b8a6c89049716a87a8993b8d.gif" alt="KCSC image">)은 식(4.6-1)에 의한다.
 
-<img src="../../assets/b8ac3cfa3946e97084889b21f82f680a7297de4ca417d59043ff9ede9182a909.gif" alt="KCSC image">                 (4.6-1)
+$$
+N' = \frac{P' Q'}{P' \sin^2\theta + Q' \cos^2\theta} \tag{4.6-1}
+$$
 
 여기서, <img src="../../assets/04323d3db3aeba82e7bb301d09e2fb76bdad09e508086e3cbc888d2902ec9fb9.gif" alt="KCSC image">:하중방향과 섬유방향 사이의 각도
 
@@ -550,19 +562,27 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 ①직각절단 끝면에 설치하여 임의의 방향으로 하중을 받는(<img src="../../assets/801d6168ff35f6f9723ed2a411f6239e4af6f305a75256ccd36878848b7d848b.gif" alt="KCSC image">) 하나의 스프리트링 또는 전단플레이트의 설계허용내력은 식(4.6-2)에 의한다.
 
-<img src="../../assets/97382e33c0c2cc91958896aacf046efcd926684773cc4cda927646411f3f521a.gif" alt="KCSC image">                       (4.6-2)
+$$
+Q_{90}' = 0.60 Q' \tag{4.6-2}
+$$
 
 ②경사면에 설치하여 절삭축에 평행한 방향으로 하중을 받는(0°＜<img src="../../assets/29a2063d68f828c9808bbb09fb38e7404b29d58efe467c0b77192a596aa4af2a.gif" alt="KCSC image">＜90°, <img src="../../assets/8c3ca51692530d1bfc0baeb26916937eb985c2d1d65a6370eaead092a99be5e6.gif" alt="KCSC image">＝0°) 하나의 스프리트링 또는 전단플레이트의 설계허용내력은 식(4.6-3)에 의한다.
 
-<img src="../../assets/a057c801d273939f8c36843704e95b3bbe26131200688482e33b7d9ba9ec451f.gif" alt="KCSC image">               (4.6-3)
+$$
+P_{\alpha}' = \frac{P' Q_{90}'}{P' \sin^2\alpha + Q_{90}' \cos^2\alpha} \tag{4.6-3}
+$$
 
 ③경사면에 설치하여 절삭축에 직각방향으로 하중을 받는(0°＜<img src="../../assets/29a2063d68f828c9808bbb09fb38e7404b29d58efe467c0b77192a596aa4af2a.gif" alt="KCSC image">＜90°, <img src="../../assets/8c3ca51692530d1bfc0baeb26916937eb985c2d1d65a6370eaead092a99be5e6.gif" alt="KCSC image">＝0°) 하나의 스프리트링 또는 전단플레이트의 설계허용내력은 식(4.6-4)에 의한다.
 
-<img src="../../assets/6c1df3763ec73cb80e793cf6e819dbec46701193944177a7ae340444c1a2eea8.gif" alt="KCSC image">               (4.6-4)
+$$
+Q_{\alpha}' = \frac{Q' Q_{90}'}{Q' \sin^2\alpha + Q_{90}' \cos^2\alpha} \tag{4.6-4}
+$$
 
 ④경사면에 설치하여 절삭축에 경사진 방향으로 하중을 받는(0°＜<img src="../../assets/29a2063d68f828c9808bbb09fb38e7404b29d58efe467c0b77192a596aa4af2a.gif" alt="KCSC image">＜90°, <img src="../../assets/8c3ca51692530d1bfc0baeb26916937eb985c2d1d65a6370eaead092a99be5e6.gif" alt="KCSC image">＝0°) 하나의 스프리트링 또는 전단플레이트의 설계허용내력은 식(4.6-5)에 의한다.
 
-<img src="../../assets/14be65c175e582f92ed781b6a51ed9a86783294cc9ce862119fdd38532eb5fcf.gif" alt="KCSC image">               (4.6-5)
+$$
+N_{\alpha}' = \frac{P_{\alpha}' Q_{\alpha}'}{P_{\alpha}' \sin^2\varphi + Q_{\alpha}' \cos^2\varphi} \tag{4.6-5}
+$$
 
 ##### 4.6.2.4 보정계수
 
@@ -644,7 +664,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 목재의 측면에 섬유에 수직하게 설치된 래그나사못에 대한 못뽑기기준허용내력<img src="../../assets/a217bfc5ee69ec5f7e67bfc8b185e92c6347ac58a8a81adabce0f020a0765b6e.gif" alt="KCSC image">은 식(4.7-1)에 의하거나 표 4.7-3에 따른다. 설계허용내력<img src="../../assets/413a91bdecfeecb77bb5969388f1c94ff88aba0e576ef6956ffff118a1833eb6.gif" alt="KCSC image">을 구하기 위해서는 못뽑기기준허용내력에 표 4.9-1의 모든 적용 가능한 보정계수를 곱하여야 한다. 래그나사못접합부에 작용하는 못뽑기하중은 설계허용내력에 래그나사못의 나삿니부분 관입깊이를 곱한 값을 초과할 수 없다.
 
-<img src="../../assets/54f79a0788fb0b1f5eb4ce3e12b346a8a307cd83a6dca81173bc31b7db5b12a7.gif" alt="KCSC image">                    (4.7-1)
+$$
+W = 28.4 G^{1.5} D^{0.75} \tag{4.7-1}
+$$
 
 여기서,<img src="../../assets/54011140014f383099c79a08adbc27078e6385d6aa218462ecf6a44b56e5b79c.gif" alt="KCSC image">: 목재의 옆면에 박힌 래그나사못나삿니 부분의 길이 1mm에 대한 못뽑기기준허용내력
 
@@ -700,7 +722,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (2) 목재가 섬유에 경사각 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">의 하중을 받는 경우에 그 부재에 대한 장부촉지압내력 <img src="../../assets/efc29a9af2e63ebc17132a0b7f01ae34aec2ab2bea019708a68798d3a55c2efb.gif" alt="KCSC image">는 식(4.7-5)에 의한다.
 
-<img src="../../assets/73a5ebaf991f8cfe6afa09fa7bc48870f4d2b1780643d411d6e6334a0f461bad.gif" alt="KCSC image">               (4.7-5)
+$$
+F_{e\theta} = \frac{F_{e\parallel} F_{e\perp}}{F_{e\parallel} \sin^2 \theta + F_{e\perp} \cos^2 \theta} \tag{4.7-5}
+$$
 
 (3)래그나사못접합부에 대한 설계허용전단내력(<img src="../../assets/ca86542a914b2b330df69fb27cd217d8e77efcd2a22607816033b493c957a609.gif" alt="KCSC image">)을 구하기 위해서는 위에서 결정된 기준허용전단내력에 표 4.9-1의 모든 적용 가능한 보정계수를 곱한다.
 
@@ -724,7 +748,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 래그나사못에 대한 기준허용전단내력은 주부재에 래그나사못이 그 직경의 8배(즉 <img src="../../assets/0485c0439e70646ec23735745d6dc6819195ddaddb5944d098cbb54ddb391ef2.gif" alt="KCSC image">8<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">) 깊이 이상으로 박히는 경우에 근거한 것이다. 래그나사못의 관입깊이는 최소한 그 직경의 4배 이상이어야 하며, 관입깊이가 직경의 4배에서 7배 사이인 경우 기준허용전단내력에 식(4.7-6)에 따라 산정되는 관입깊이계수를 곱한다.
 
-<img src="../../assets/eac9d542cf1cd277e6c6e24bad533b5364914784f5f6b491d394c5cbe427152d.gif" alt="KCSC image">                      (4.7-6)
+$$
+C_d = \frac{p}{8D} \leqq 1.0 \tag{4.7-6}
+$$
 
 여기서, <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image"> : 주부재에 대한 나삿니 부분의 관입깊이
 
@@ -738,7 +764,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 래그나사못을 목재섬유방향에 수직하게 설치하고 하중은 목재표면에 경사지게 작용하는 경우와 같이 래그나사못접합부가 측방 및 못뽑기 하중의 조합을 받는 경우에 설계허용내력은 식(4.7-7)에 의한다.
 
-<img src="../../assets/ca2c4517466dd48aa8bbaa154bd6ae58cc25aa5fd9fe738bdd7129c23eb01abd.gif" alt="KCSC image">               (4.7-7)
+$$
+Z'_\alpha = \frac{(W'p) Z'}{(W'p) \cos^2 \alpha + Z' \sin^2 \alpha} \tag{4.7-7}
+$$
 
 여기서, <img src="../../assets/30b130799123a1cc6dcdddd655eecbb892fafa46a96ccd9c0efde529985361b6.gif" alt="KCSC image">:래그나사못의 설계 허용전단내력
 
@@ -802,9 +830,13 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 마.수평하중에 대한 트러스플레이트접합부의 설계는 식(4.8-1) 또는 식(4.8-2)에 의한다.
 
-<img src="../../assets/83a85ed97400a546433d267c35d1d608a1e428476376f6f08896440c90e5a6d8.gif" alt="KCSC image">                        (4.8-1)
+$$
+A_p = \frac{P}{Z'_T} \tag{4.8-1}
+$$
 
-<img src="../../assets/50f3bd36f7e0c9c6d2bf05b94568fa09ee53423f061e4d76f43039ee2e2b0c9f.gif" alt="KCSC image">                        (4.8-2)
+$$
+n_t = \frac{P}{Z'_T} \tag{4.8-2}
+$$
 
 여기서, <img src="../../assets/2db4afcfc3ff01b1f7f7bf30dc5534a11f290328f01e1fdbc1addd528b3c4afa.gif" alt="KCSC image">:각 부재에 대하여 요구되는 트러스플레이트의 접촉면적
 
@@ -816,9 +848,13 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 바. 하중이 섬유방향에 평행과 직각 사이의 경사각 <img src="../../assets/04323d3db3aeba82e7bb301d09e2fb76bdad09e508086e3cbc888d2902ec9fb9.gif" alt="KCSC image">로 작용하는 경우에 수평하중저항기준허용내력은 식(4.8-3) 또는 식(4.8-4)에 의한다.
 
-<img src="../../assets/072ba84414dbeedc49cca679557073b068fdf29cf412eaf900e998fa1cc9e677.gif" alt="KCSC image">             (4.8-3)
+$$
+Z_{TP\theta} = \frac{Z_{TP} Z_{TP\perp}}{Z_{TP} \sin_\theta^2 + Z_{TP\perp} \cos_\theta^2} \tag{4.8-3}
+$$
 
-<img src="../../assets/a37007e338741cf6a2b9c299d1e6da2132dc75a9832ed745bf7f1942ad3a439e.gif" alt="KCSC image">             (4.8-4)
+$$
+Z_{TV\theta} = \frac{Z_{TV} Z_{TV\perp}}{Z_{TV} \sin_\theta^2 + Z_{TV\perp} \cos_\theta^2} \tag{4.8-4}
+$$
 
 여기서, <img src="../../assets/ccd2dcd4e5657b4ff42cb4fd0b80c96b6e9acf80f3123f0c014a28161cf908b4.gif" alt="KCSC image">:트러스플레이트의 축(핀의 너비방향)이 하중방향에 평행하고, 하중이 경사각 <img src="../../assets/bf19c23f049a8014a1f583b717c0f8fc07f5963dc50898ca995d744b9a87c554.gif" alt="KCSC image">로 작용하는 접합부의 수평하중저항 기준허용내력
 
@@ -864,7 +900,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (3) 45° 이하의 경사각 <img src="../../assets/bf19c23f049a8014a1f583b717c0f8fc07f5963dc50898ca995d744b9a87c554.gif" alt="KCSC image">인 접합부에 작용하는 모멘트의 영향을 고려해 주기 위하여 접합부의 기준허용내력에는 식(4.8-8)에 따라 결정되는 예각감소계수 <img src="../../assets/50f44b69f802de81c088e6621a936982b54227fe70f4163c27f76f380fce02cb.gif" alt="KCSC image">을 곱하여 줌으로써 트러스플레이트가 트러스의 상현재 및 하현재의 축하중을 견딜 수 있도록 설계한다.
 
-<img src="../../assets/bdd2637b7ec4f5d3cb48f99ee68e6858513012f82186103dfe5faa9b274392ce.gif" alt="KCSC image">               (4.8-8)
+$$
+H_R = 0.85 - 0.05(12\tan\theta - 2.0) \tag{4.8-8}
+$$
 
 여기서, 0.65≤<img src="../../assets/50f44b69f802de81c088e6621a936982b54227fe70f4163c27f76f380fce02cb.gif" alt="KCSC image">≤0.85
 
@@ -914,7 +952,9 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 (1) 여러 개를 사용하는 스프리트링, 전단플레이트, 지름 25mm 이하의 볼트 또는 래그나사못에 대하여는 식(4.9-1)의 무리작용계수 <img src="../../assets/9309e3f4b2b1d1b80ee1ef5e65e966fe75c5be17fbba12a4dd9f9739ef3a7b9c.gif" alt="KCSC image">를 곱한다.
 
-<img src="../../assets/95d77a6245c9f6668edd4e1285073bea78fad46b54abb5ac819faf5c88b7d2bd.gif" alt="KCSC image">   (4.9-1)
+$$
+C_g = \left[ \frac{m(1 - m^{2n})}{n\{(1 + R_{EA} m^n)(1 + m) - 1 + m^{2n}\}} \right] \left[ \frac{1 + R_{EA}}{1 - m} \right] \tag{4.9-1}
+$$
 
 여기서, <img src="../../assets/110c0adec1cedc51d2b53ed93fc76e8de90f28e001933ab944ced49c952a34f4.gif" alt="KCSC image">＝1열에 사용된 파스너의 수
 

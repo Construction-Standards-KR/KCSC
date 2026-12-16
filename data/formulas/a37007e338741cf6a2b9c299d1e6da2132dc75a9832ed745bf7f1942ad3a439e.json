@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Z_{TV\\theta} = \\frac{Z_{TV} Z_{TV\\perp}}{Z_{TV} \\sin_\\theta^2 + Z_{TV\\perp} \\cos_\\theta^2}"
+}

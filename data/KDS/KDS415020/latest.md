@@ -82,7 +82,9 @@ captured_blocks_sha256: "f2fc56d1508fbf5a79d9da8b3c4c822e9c92e173a418f86864442c8
 
 (1) 섬유방향의 실제인장응력은 4.1.1의 순단면적에 근거하고, 섬유방향 설계허용인장응력을 초과하지 않도록 설계한다.
 
-<img src="../../assets/ec523d67f0c01b111bcc20f553979c2d3c2d930c7071702fb8b7a73eeec708b0.gif" alt="KCSC image">                       (4.2-1)
+$$
+f_t = \frac{P}{A} \leqq F'_t \tag{4.2-1}
+$$
 
 여기서,  <img src="../../assets/81fc952ee6070ac4f27123b769a51eb1cda00a394430c45e19fd26a859550384.gif" alt="KCSC image"> : 섬유방향의 인장응력
 
@@ -114,7 +116,9 @@ captured_blocks_sha256: "f2fc56d1508fbf5a79d9da8b3c4c822e9c92e173a418f86864442c8
 
 (1) 섬유방향 실제압축응력이 섬유방향 설계허용압축응력을 초과하지 않도록 설계한다. 즉
 
-<img src="../../assets/ae0630e648e2ed7f3835ec9e763492dd4887ce92163c6fda0bb67d05cc064efb.gif" alt="KCSC image">                       (4.3-1)
+$$
+f_c = \frac{P}{A} \leqq F'_c \tag{4.3-1}
+$$
 
 여기서,  <img src="../../assets/57a429b2a040cb69cdc36ab5321a82a1cab945c5c4bad5a35ba9fa57cbe99218.gif" alt="KCSC image"> : 섬유방향의 압축응력
 

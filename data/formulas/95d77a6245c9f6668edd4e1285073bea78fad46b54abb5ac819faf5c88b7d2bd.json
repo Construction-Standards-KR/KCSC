@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_g = \\left[ \\frac{m(1 - m^{2n})}{n\\{(1 + R_{EA} m^n)(1 + m) - 1 + m^{2n}\\}} \\right] \\left[ \\frac{1 + R_{EA}}{1 - m} \\right]"
+}

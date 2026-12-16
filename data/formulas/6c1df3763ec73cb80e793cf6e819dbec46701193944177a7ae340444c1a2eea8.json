@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q_{\\alpha}' = \\frac{Q' Q_{90}'}{Q' \\sin^2\\alpha + Q_{90}' \\cos^2\\alpha}"
+}

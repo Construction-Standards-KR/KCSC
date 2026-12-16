@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{e\\theta} = \\frac{F_{e\\parallel} F_{e\\perp}}{F_{e\\parallel} \\sin^2\\theta + F_{e\\perp} \\cos^2\\theta}"
+}
