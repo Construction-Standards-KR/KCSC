@@ -838,7 +838,7 @@ $$
 
 <img src="../../assets/4d7cb33b41c4cfba4b51c3dd95b3fa9be4e5e4d26ba4a650816078cda7f75b3e.gif" alt="KCSC image">     : 기둥 플랜지의 폭 (mm)
 
-<img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image">     : 보 깊이 (mm)
+$`d_b`$     : 보 깊이 (mm)
 
 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">     : 기둥 웨브의 명시된 최소 항복강도 (MPa)
 

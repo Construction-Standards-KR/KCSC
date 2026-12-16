@@ -304,7 +304,7 @@ $$
 
 여기서, <img src="../../assets/5d06babd2736cc5733182a553ceca078e62e82e1be0b8950970b32e993a1fb9f.gif" alt="KCSC image">: 강재보의 상단에서 콘크리트의 상단까지의 거리 (mm)
 
-<img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image"> : 강재보의 높이 (mm)
+$`d_b`$ : 강재보의 높이 (mm)
 
 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재보의 항복강도 (MPa)
 

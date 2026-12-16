@@ -784,7 +784,7 @@ $$
 c \ge \frac{l_w}{600(C_d \delta_e / h_w)} \tag{4.3-31}
 $$
 
-여기서, <img src="../../assets/2fb9ef245660c84ebd04bab9e319c263abceea85a575ed7a6627d6308a0d76cb.gif" alt="KCSC image">  ：지진하중에 대한 변위산정계수
+여기서, $`C_d`$  ：지진하중에 대한 변위산정계수
 
 <img src="../../assets/178d8c055378b86b4881cda965dc2dc0bb8b7273f34b116f089b165a0bca705c.gif" alt="KCSC image"> ：ALC 전단벽체의 높이 (mm)
 
