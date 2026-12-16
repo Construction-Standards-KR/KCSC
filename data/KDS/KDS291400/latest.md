@@ -886,7 +886,7 @@ $$
 
 <img src="../../assets/b90f972c19f8fea3dbb4ef0bdb611cd0b6c184e3babdd695c4ab8a2147514595.gif" alt="rm K  _{u}"> : 정지토압 계수 K0와 수동토압계수 Kp 사이의 값으로 적용할 수 있으나 안전을 고려하여 정지토압계수를 적용
 
-<img src="../../assets/617bf4e0c1b2a670948bbefe5615ccb0553d5101e7fb0f8ea724e2b0aee8f4ca.gif" alt="rm  gamma "> : 지하수위를 고려한 습윤상태의 단위중량 (kN/㎥)
+$`\gamma`$ : 지하수위를 고려한 습윤상태의 단위중량 (kN/㎥)
 
 <img src="../../assets/aff850326247235f0242e74940558bd81865d65ca24cbd4063bad6c51bd4eedb.gif" alt="rm tan` delta "> : 지반 파괴면이 구조물에 인접하여 있으므로 안전측으로 고려하여 구조물과 지반의 상대 마찰각 적용(<img src="../../assets/92abb0e0959012629055960a9210438cf32c38e3829b2520f52e2c04a23b0122.gif" alt="rm  delta ``=`(2/3)` phi ">)
 

@@ -622,7 +622,7 @@ $$
 
 여기서, <img src="../../assets/43fdd210562caa06bd60cadd148cd731ab634fbd604977f976d4a60dfb858fdb.gif" alt="V"> : 설계속도
 
-<img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="f"> : 곡선 궤도에서의 <img src="../../assets/89ef4ec774fa5aeeb9084a5fd6d2f5e51071f7728a31b70335799051f77e81a4.gif" alt="L">과 <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="V">에 따라 고려되는 감소계수(식 (4.1-20))
+<img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="f"> : 곡선 궤도에서의 <img src="../../assets/89ef4ec774fa5aeeb9084a5fd6d2f5e51071f7728a31b70335799051f77e81a4.gif" alt="L">과 $`V`$에 따라 고려되는 감소계수(식 (4.1-20))
 
 $`\mathcal{R}`$ : 곡률반경 (m)
 
