@@ -1050,7 +1050,7 @@ $$
 
 <img src="../../assets/177b5e1fa7baddbaa6091704204b81df28649818d5debe667fb71f3188b37bee.gif" alt="KCSC image"> : 표 4.4-1의 ③에서 정하는 최대폭-두께비
 
-<img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image">  : 그림 4.4-1에 보인 판의 길이(<img src="../../assets/afbdcbb959e88171070eee521debdb48068ae546d179b0d371a1a9269303b21e.gif" alt="KCSC image">)와 판의 폭(<img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image">)과의 비(<img src="../../assets/e191bcd21281b0a37304fd6357b0d9bb78749059c362727d62c0e72a0f3885ad.gif" alt="KCSC image">)
+$`\alpha`$  : 그림 4.4-1에 보인 판의 길이(<img src="../../assets/afbdcbb959e88171070eee521debdb48068ae546d179b0d371a1a9269303b21e.gif" alt="KCSC image">)와 판의 폭(<img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image">)과의 비(<img src="../../assets/e191bcd21281b0a37304fd6357b0d9bb78749059c362727d62c0e72a0f3885ad.gif" alt="KCSC image">)
 
 <img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image">  : 보강재 총단면의 단면2차모멘트(mm4)로, 그림 4.4-2의 <img src="../../assets/0776f085502d749fefad5da46894d913d8158b2615ecf53bbb29298122912751.gif" alt="KCSC image">축에 관한 것
 
@@ -1460,7 +1460,7 @@ $`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
 
 (가) 등분포하중을 받는 경우, 슬래브 폭 1 m당의 인장철근 단면적의 1/6 이상으로 해야 한다.
 
-(나) 부분분포하중을 받는 경우는 (가)의 배력철근에 부분분포하중에 대해 필요한 슬래브 폭 1 m당의 인장철근 단면적의 <img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image">배를 더한 것으로 해야 한다. 이 <img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image">는 다음 값을 적용한다.
+(나) 부분분포하중을 받는 경우는 (가)의 배력철근에 부분분포하중에 대해 필요한 슬래브 폭 1 m당의 인장철근 단면적의 $`\alpha`$배를 더한 것으로 해야 한다. 이 $`\alpha`$는 다음 값을 적용한다.
 
 ㉮ 슬래브 중앙부근 재하의 경우
 
@@ -1468,7 +1468,7 @@ $$
 \text{아래쪽 배력철근 } \alpha = \left( 1 - 0.25 \frac{L}{b} \right) \left( 1 - 0.8 \frac{v}{b} \right) \tag{4.5-1}
 $$
 
-다만, <img src="../../assets/eaa0abc2cc391e46c3616a1f39bd003a3ffda44e3d6233f6e28b671f936e7f21.gif" alt="KCSC image">의 경우에는 <img src="../../assets/87b6669fbaa4fed1a55703647fab8b0a89ec12ab14d0dba0063070430c66e2fd.gif" alt="KCSC image">일 때 <img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image">값을 사용한다.
+다만, <img src="../../assets/eaa0abc2cc391e46c3616a1f39bd003a3ffda44e3d6233f6e28b671f936e7f21.gif" alt="KCSC image">의 경우에는 <img src="../../assets/87b6669fbaa4fed1a55703647fab8b0a89ec12ab14d0dba0063070430c66e2fd.gif" alt="KCSC image">일 때 $`\alpha`$값을 사용한다.
 
 ㉯ 슬래브 연단부근 재하의 경우
 
@@ -1898,7 +1898,7 @@ $$
 
 여기서, <img src="../../assets/df317583187b314899ca57e5e316c4cce297e0e12139e0a21c38b10d80e0419c.gif" alt="KCSC image"> : 응력방향으로 잰 최소연단거리(mm)
 
-<img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image"> : 볼트와 모재와의 허용전단응력의 비
+$`\alpha`$ : 볼트와 모재와의 허용전단응력의 비
 
 <img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image"> : 나사부 바깥지름을 기준으로 계산한 볼트의 공칭단면적(mm2)
 
@@ -2500,7 +2500,7 @@ $$
 
 여기서, <img src="../../assets/29e372588e1b458fcb354351786455cc1eae2b2c8f51c691e2f1671a4c9fa9b4.gif" alt="KCSC image"> : 바닥판과 강거더의 온도차에 의해 바닥판 단면의 중심 및 강거더 단면의 중심에 발생하는 축력과 휨모멘트
 
-<img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image">: 계산에 사용하는 선팽창계수
+$`\alpha`$: 계산에 사용하는 선팽창계수
 
 $`t`$ : 온도차, <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393575a049ba3b009ae5441b5c98b.gif" alt="KCSC image">앞의 부호는 바닥판이 강거더보다 낮은 경우(+), 높은 경우는(-)로 취해야 한다.
 
@@ -2904,7 +2904,7 @@ $$
 
 <img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image"> : 아치축선의 간격(mm)
 
-<img src="../../assets/cf24449f997b2d5adfabec85db9e2969e39e4bf971c894c5b836c944d057787d.gif" alt="KCSC image"> : 표 4.11-2에 표시한 값, 여기서 <img src="../../assets/d3f6e3918bb815438e46862989f745b4a197d684b8618b451187a5332ffa95d3.gif" alt="KCSC image">의 중간값에 대해서는 선형보간해야 한다.
+$`g`$ : 표 4.11-2에 표시한 값, 여기서 <img src="../../assets/d3f6e3918bb815438e46862989f745b4a197d684b8618b451187a5332ffa95d3.gif" alt="KCSC image">의 중간값에 대해서는 선형보간해야 한다.
 
 <img src="../../assets/8dd73d5622a195fcc1dc97cf79320117e3298f658301f1c79cd39e8748c7f2d9.gif" alt="KCSC image"> : 식  (4.11-8)에 규정하는 값
 
@@ -3042,7 +3042,7 @@ $$
 
 (나) 전단지연에 의한 수직응력
 
-<table><tbody><tr> <td> <code>f_{sl} = \frac{b}{d} \cdot \frac{F}{A_w} \cdot S_r</code> <code>S = \frac{A_w}{A_f}</code> <img src="../../assets/0eeb8f38ca070962ed634a50dfd9b6a6f8f921c0281bfa2fa4bad12209dbc403.gif" alt="KCSC image"> </td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>f_{sl} = \frac{b}{d} \cdot \frac{F}{A_w} \cdot S_r</code> <code>S = \frac{A_w}{A_f}</code> <code>\mathcal{S}_I = 7.805 \times \frac{\mathcal{S}}{(\mathcal{S}+3)^2} \sqrt{\frac{10\mathcal{S}+30}{10\mathcal{S}+3}}</code> </td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
 
 (다) 플랜지의 최대수직응력
 
@@ -3072,7 +3072,7 @@ $$
 
 <img src="../../assets/26421641b698e06c165f8df7e2be1a694133efcedd21d5d95096f539ecf9dd74.gif" alt="KCSC image"> : 플랜지의 집중력. 그림 4.12-2로 거더의 전단지연응력은 기둥의 것을, 기둥의 전단지연응력은 거더의 것을 사용해야 한다.
 
-<table><tbody><tr> <td> <img src="../../assets/48f6f110c0ea2ed33cdd06ee3696503bd0770f025a30be3d432574e1ab315722.gif" alt="KCSC image"> </td> <td> } </td> <td>          (4.12-4) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>F_{o1} = \frac{M_1}{d_1} - \frac{N_1}{2} , F_{i1} = \frac{M_1}{d_1} + \frac{N_1}{2} \\ F_{o2} = \frac{M_2}{d_2} - \frac{N_2}{2} , F_{i2} = \frac{M_2}{d_2} + \frac{N_2}{2}</code> </td> <td> } </td> <td>          (4.12-4) </td></tr></tbody></table>
 
 <img src="../../assets/f3964a9289143c6bccb56b509dbc7d4ecd42e08e16d133a64528911645d41432.gif" alt="KCSC image">
 
@@ -3090,7 +3090,7 @@ $$
 
 마. 복부판의 판두께는 전단응력에 의해 결정한다. 다만, L. S. Beedle의 방법으로 전단응력으로 검토시 허용전단응력 <img src="../../assets/0902a17b04155ff9f01a238c5da2de1bf78c7a8b1f29527ca27cd22b957b86dd.gif" alt="KCSC image">을 <img src="../../assets/dbc5d276dc35b7efe3b445f7a1c4ed1c387dfa6d05eafc5947488124dc3f0760.gif" alt="KCSC image"> 이하로 할 수 있다. 복부판의 최대전단응력을 상세해석에 의해 산출한 경우는 허용전단응력 4.2.1에 규정된 <img src="../../assets/0902a17b04155ff9f01a238c5da2de1bf78c7a8b1f29527ca27cd22b957b86dd.gif" alt="KCSC image"> 이하가 되도록 한다. 복부판의 전단응력은 식 (4.12-5)에 따라 구한다.(그림 4.12-2 참조)
 
-<table><tbody><tr> <td> <img src="../../assets/f94caea43665056c5efdd5ff2d1de57108a547c884e93c0c59ff5f93df44f536.gif" alt="KCSC image"> </td> <td> (4.12-5) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>v_{o1} = \frac{F_{o1}}{2d_2t} \\ v_{i1} = \frac{F_{i1} - V_2}{2d_2t} = v_{o1} \\ v_{o2} = \frac{F_{o2}}{2d_1t} \\ v_{i2} = \frac{F_{i2} - V_1}{2d_1t} = v_{o2}</code> </td> <td> (4.12-5) </td></tr></tbody></table>
 
 여기서, <img src="../../assets/e237751c10a1f14e00217acadfcf1b860517d50280df08031b2171d0c08d8d77.gif" alt="KCSC image"> : 기둥에 작용하는 보의 플랜지로부터의 집중력(N)
 
@@ -3192,11 +3192,11 @@ $$
 q = k \alpha p a_r \tag{4.12-10}
 $$
 
-여기서,   <img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image"> ：계수 표 4.12-2
+여기서,   $`\alpha`$ ：계수 표 4.12-2
 
-<table><caption>표 4.12-1 휨에 대한 계수<img src="../../assets/03ef411a5a0245f6d856a60ac967e77f7d0f87b28c801aa1759795749fa16194.gif" alt="KCSC image"></caption><tbody><tr> <td> <img src="../../assets/77409fc996667e74e14fac2f459ec5f1bfa58c339d3de89cf9a9516fbbf82cd5.gif" alt="KCSC image"> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <img src="../../assets/cf24449f997b2d5adfabec85db9e2969e39e4bf971c894c5b836c944d057787d.gif" alt="KCSC image"> </td> <td> 0.0728 </td> <td> 0.0764 </td> <td> 0.0793 </td> <td> 0.0817 </td> <td> 0.0834 </td> <td> 0.0847 </td> <td> 0.0823 </td></tr></tbody></table>
+<table><caption>표 4.12-1 휨에 대한 계수<code>(\beta)</code></caption><tbody><tr> <td> <code>b/a</code> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <code>g</code> </td> <td> 0.0728 </td> <td> 0.0764 </td> <td> 0.0793 </td> <td> 0.0817 </td> <td> 0.0834 </td> <td> 0.0847 </td> <td> 0.0823 </td></tr></tbody></table>
 
-<table><caption>표 4.12-2 전단력에 대한 계수<img src="../../assets/b67ce12c633757a386f3836dfe3d072ea5f559d7e3e9b2e9186a7270df044b46.gif" alt="KCSC image"></caption><tbody><tr> <td> <img src="../../assets/77409fc996667e74e14fac2f459ec5f1bfa58c339d3de89cf9a9516fbbf82cd5.gif" alt="KCSC image"> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <img src="../../assets/746b8c8cbf69159c808fb9cd5eced60119beef76b28865324defb18c45c8a1e8.gif" alt="KCSC image"> </td> <td> 0.750 </td> <td> 0.717 </td> <td> 0.685 </td> <td> 0.656 </td> <td> 0.628 </td> <td> 0.570 </td> <td> 0.527 </td></tr></tbody></table>
+<table><caption>표 4.12-2 전단력에 대한 계수<code>(\alpha)</code></caption><tbody><tr> <td> <code>b/a</code> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <code>\alpha</code> </td> <td> 0.750 </td> <td> 0.717 </td> <td> 0.685 </td> <td> 0.656 </td> <td> 0.628 </td> <td> 0.570 </td> <td> 0.527 </td></tr></tbody></table>
 
 라. 상하 베이스 플레이트 사이에는 리브를 설치하며, 리브의 판두께는 앵커볼트로 부터의 압축력, 전단력, 그리고 편심에 의한 휨모멘트를 검토하여 결정한다.
 

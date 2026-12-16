@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\mathcal{S}_I = 7.805 \\times \\frac{\\mathcal{S}}{(\\mathcal{S}+3)^2} \\sqrt{\\frac{10\\mathcal{S}+30}{10\\mathcal{S}+3}}"
+}
