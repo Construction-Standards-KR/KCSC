@@ -414,7 +414,9 @@ captured_blocks_sha256: "77c0b74d1ad1580f2c9886a0d788be5e56a922ecb0429f26cfaa735
 
 레일신장억제구간 Z값의 계산
 
-<img src="../../assets/5b88fdb5ead790c1f1eaf990e95141d3c5c04fea7b80378b58b1ac29c80d08f2.gif" alt="KCSC image">                    (3.2-1)
+$$
+Z(m) = \frac{E A \beta \Delta t}{Y} \tag{3.2-1}
+$$
 
 여기서, E : 2100000 kg/㎠ (레일강의 탄성계수)
 
@@ -428,7 +430,9 @@ A : 레일 단면적(60 kg : 77.5 ㎠)
 
 아. 레일 신장량(a) 계산 및 신장억제구간 단부의 이론 길이(b) 계산
 
-<img src="../../assets/ee7d33a0796c73ea0d37119a30e740f404cf37a6f6f427511ffedb14fc86b453.gif" alt="KCSC image">       (3.2-2)
+$$
+a(mm) = 0 \cdot 0114 \times L \times (t - t_o) + (\mathcal{S} - 1) + b \tag{3.2-2}
+$$
 
 여기서, 0.0114 : 레일강의 선팽창계수(1/℃)
 
@@ -444,7 +448,9 @@ b : 신장억제구간 단부의 이론적 이동 길이(mm)
 
 여기서, b의 값은 장대레일 단부의 이론 신축량으로 구하여진다.
 
-<img src="../../assets/25fb8ab16d52f36346c5dce5a6fe80dcb76962f27e6044d6afe2981f51c32b1e.gif" alt="KCSC image">                 (3.2-3)
+$$
+b = \frac{E \cdot A \cdot \beta^2 (t - t_o)^2}{2 \gamma} \times 2\text{개소} \tag{3.2-3}
+$$
 
 ③ 작업순서 및 방법은 아래와 같다.
 
@@ -504,7 +510,9 @@ b : 신장억제구간 단부의 이론적 이동 길이(mm)
 
 레일 절단량(l) = 레일 신장량(a) - 유간(줄은량)
 
-<img src="../../assets/d65824986f0d8e26bd26f041b8f8b2a4ad83acba460a6c7dc8b5b7285f26a139.gif" alt="KCSC image">                   (3.2-4)
+$$
+a(mm) = 0 \cdot 0114 \times L \times (t - t_o) + (\mathcal{S} - 1) + b \tag{3.2-4}
+$$
 
 (자) 레일 인장기를 이용하여 레일을 인장한다.
 

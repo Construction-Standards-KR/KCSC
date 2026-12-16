@@ -260,7 +260,9 @@ H : 다음 각 경우에 대한 평균 높이(m)
 
 ① 단일모드스펙트럼해석 시 설계하중의 결정에 쓰이는 탄성지진응답계수 Cs는 식 (2.3-1)과 같은 응답스펙트럼으로부터 구한다.
 
-<img src="../../assets/a8cff51a657432f3ef524fcbfea49fbc6e01354c9372fa25874d9291d51ce5a6.gif" alt="KCSC image">                       (2.3-1)
+$$
+C_s = \frac{1 \cdot 2 A S}{T^{2/3}} \tag{2.3-1}
+$$
 
 여기서, A : 가속도계수
 
@@ -272,7 +274,9 @@ T : 교량의 주기
 
 ② 다중모드스펙트럼해석 시 m번째 진동모드에 대한 탄성지진응답계수 <img src="../../assets/7fa99a51670d99092d64b04563d442ca034ec059c3e2312ea16a4a19f2b14775.gif" alt="KCSC image">은 식 (2.3-2)와 같은 응답스펙트럼으로부터 구한다.
 
-<img src="../../assets/25ab6515c6286bc35f52e3b147243715259f05536ef8e04af8cc6781a567fe7f.gif" alt="KCSC image">                      (2.3-2)
+$$
+C_{sm} = \frac{1 \cdot 2 A S}{T_m^{2/3}} \tag{2.3-2}
+$$
 
 여기서, <img src="../../assets/d7e842065cd640bf78c4473add64f79694e0acfa9ea033007bd5617d8a5f7b26.gif" alt="KCSC image"> : m번째 진동모드의 주기
 
@@ -280,13 +284,17 @@ T : 교량의 주기
 
 ③ <img src="../../assets/a3693898a5f3e931e86ad72c6773f73d76c4e7434b8af5b61fc668572d53fdf9.gif" alt="KCSC image">값이 4.0초를 넘는 구조물에 대해서 m번째 진동모드에 대한 <img src="../../assets/7fa99a51670d99092d64b04563d442ca034ec059c3e2312ea16a4a19f2b14775.gif" alt="KCSC image"> 값은 식 (2.3-3)에 따라 결정할 수 있다.
 
-<img src="../../assets/84aa9ec6df2b5e4aac5603e79e83eb801034c82b51880216f90c02a10aca7674.gif" alt="KCSC image">                       (2.3-3)
+$$
+C_{sm} = \frac{3 A S}{T_m^{4/3}} \tag{2.3-3}
+$$
 
 (3) 단일모드스펙트럼해석법
 
 종방향 및 횡방향 지진에 의한 부재의 단면력과 처짐을 계산하는 등가정적 지진하중 <img src="../../assets/573f5d82f5b2c8413b1607a4984d759ca9187185601ec3afb4fadc0192147c68.gif" alt="KCSC image">는 식 (2.3-4)로 산정할 수 있다.
 
-<img src="../../assets/195cb72e30e9642f718c0c5f6572f7398243b2f7cc474280150f12bc0428f240.gif" alt="KCSC image">                  (2.3-4)
+$$
+p_e(x) = \frac{\beta C_s}{r} w(x) v_s(x) \tag{2.3-4}
+$$
 
 여기서, <img src="../../assets/4d083daa6be5af64a68b0083e17fabf360ba61d5746d9726f88f75dd888a3ec2.gif" alt="KCSC image">: 등가정적 지진하중이며 진동의 기본모드를 대표하기 위해 가하는 단위길이당 하중강도(그림 2.3-1)
 
@@ -298,7 +306,9 @@ Cs : 식 (2.3-1)로 주어지는 탄성지진 응답계수
 
 여기서, 교량의 주기 T는 식 (2.3-5)와 같다.
 
-<img src="../../assets/3680ee5678a36301fbf0c42a3af22ad2112871117f8d7959d77cc02405a585c9.gif" alt="KCSC image">                     (2.3-5)
+$$
+T = 2 \pi \sqrt{\frac{r}{p_0 g \alpha}} \tag{2.3-5}
+$$
 
 g  : 중력가속도, 9.81m/s2
 
@@ -306,7 +316,9 @@ w(x)  :  교량상부구조와 이의 동적거동에 영향을 주는 하부구
 
 vs(x) : 균일한 등분포하중 po에 의한 정적처짐 (그림 2.3-2)
 
-<img src="../../assets/1386d906e07fe4fba9c3fb83df692bc751f7b842472ceebcf52e84d3f0aa0b64.gif" alt="KCSC image">                    (2.3-6)
+$$
+\alpha = \int v_s(x) dx \tag{2.3-6}
+$$
 
 <img src="../../assets/ba7f71f7ebbff2408397353065041e856548a8844dabda2054dcf14a6307b56c.gif" alt="묶음 개체입니다.">
 
@@ -314,7 +326,9 @@ vs(x) : 균일한 등분포하중 po에 의한 정적처짐 (그림 2.3-2)
 
 <img src="../../assets/9d50e3c3e50d4607da0d005bd8c7b9dff2db08d9d180d8c13aaacd030cbfd82b.gif" alt="KCSC image">                   (2.3-7)
 
-<img src="../../assets/bde13876d500dcf7e43da932feb64d911a091aae29d0358f3ea80149f139996e.gif" alt="KCSC image">                   (2.3-8)
+$$
+r = \int w(x) v_s(x)^2 dx \tag{2.3-8}
+$$
 
 (4) 다중모드스펙트럼해석법
 
@@ -458,7 +472,9 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 가. 지진하중에 대한 구조해석으로 탄성해석을 수행할 때, 교각의 축방향철근이 항복할 것으로 예상되는 경우에는 식 (2.6-1)로 결정되는 항복강성을 적용하여 단면력과 변위를 구해야 한다. 단 지진하중에 의한 단면력을 구하기 위한 구조해석에서는, 식 (2.6-1)의 항복강성 대신 철근을 무시한 콘크리트교각 전체 단면의 중심축에 대한 단면2차모멘트와 콘크리트의 탄성계수로 표현되는 휨강성을 적용할 수 있다.
 
-<img src="../../assets/25cdb5c5beacbf8e41d796c717fbd5c1518da66ad9b5e77bf202838d3eec602c.gif" alt="KCSC image">                        (2.6-1)
+$$
+EI_y = \frac{M_y}{\varphi_y} \tag{2.6-1}
+$$
 
 여기서, <img src="../../assets/f95581594a21f033d3176050d554b22283dc06134c3cc1475ae6178e25338e16.gif" alt="KCSC image"> : 축방향력을 고려한 교각의 항복강성(최 외단 축방향철근의 항복)
 
@@ -468,7 +484,9 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 나. 식 (2.6-1)로 정의되는 교각의 항복강성을 구하기 위하여 교각단면에 대한 비선형해석을 수행하지 않는 경우에는, 콘크리트의 탄성계수와 식 (2.6-2)로 계산되는 항복유효 단면2차모멘트를 사용할 수 있다.
 
-<img src="../../assets/a6cc98d3f5b9c21622aa5112bc5a4c662778f28f8298b1b9c70b4b9ea7982f8d.gif" alt="KCSC image">           (2.6-2)
+$$
+I_{y,eff} = \left( 0.16 + 12 \rho_l + 0.3 \sqrt{\frac{P_u}{f_{ck} A_g}} \right) I_g \tag{2.6-2}
+$$
 
 여기서, <img src="../../assets/09c17d09110f2ebe5aa0fc2dfe02679202a09d36877e0479fe7e2de1a52f89ea.gif" alt="KCSC image"> : 교각의 총단면적
 
@@ -518,7 +536,9 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 (나) 콘크리트 설계기준압축강도가 60 MPa 이하이고, 계수 축하중이 0.3 <img src="../../assets/007c338526f04ba52308ceebbefc351475ec96f94bda656bb59e347979bdca71.gif" alt="KCSC image"> 이하이며, 축방향철근비가 0.03 이하인 교각의 경우에는, 모멘트-곡률 해석을 수행하는 대신, 콘크리트의 등가직사각형 응력분포를 이용한 축력-휨강도 해석으로 구한 공칭휨강도에 식 (2.6-3)으로 계산되는 휨 초과강도계수 <img src="../../assets/02689c5ec51683135390ad2ac11aa5f57d624b98a50c895498a3ff8b9e3f6662.gif" alt="KCSC image">를 곱하여 휨 초과강도를 결정할 수 있다. 여기서 R은 설계에 사용한 응답수정계수이다.
 
-<img src="../../assets/87290e47f790af0978081e3f1a0d4822405db907e568daf93909bdc1d29398c5.gif" alt="KCSC image">                     (2.6-3)
+$$
+\lambda_o = 1.25 + 0.05 R \tag{2.6-3}
+$$
 
 ⑥ 교각의 설계전단강도
 
@@ -526,17 +546,27 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 나. 휨 설계에서 표 2.1-1의 응답수정계수가 적용된 교각에 대하여는, 소성힌지구역의 전단강도를 검토할 때 콘크리트에 의한 공칭전단강도를 다음 식으로 결정해야 한다. 여기서 최소 계수축력 <img src="../../assets/95aa543fcb03a4ce3db4f7893e6208e980dfd8991876528001101150400ef705.gif" alt="KCSC image">가 <img src="../../assets/b3192f97ee0c0f817d19e5981c79d60af4cf05841edf22519a68c77d89b25941.gif" alt="KCSC image"> 이하인 경우에는 식 (2.6-4)를, <img src="../../assets/b3192f97ee0c0f817d19e5981c79d60af4cf05841edf22519a68c77d89b25941.gif" alt="KCSC image">를 초과하는 경우에는 식 (2.6-4)를 적용한다. 여기서 <img src="../../assets/6729a363beacecefcf59c15aff5bee6faf173d899f4f48a63e4a70b07847bcfb.gif" alt="KCSC image">는 전단 유효단면적으로 사각형단면은 <img src="../../assets/e1beb5022cd4700e74952ff3c00f46573a4c9b049bc8352b391eb1910f1a39d7.gif" alt="KCSC image">, 원형단면은 0.8<img src="../../assets/09c17d09110f2ebe5aa0fc2dfe02679202a09d36877e0479fe7e2de1a52f89ea.gif" alt="KCSC image">를 사용한다.
 
-<img src="../../assets/e4c57305a91c77779a4672dfc646fa2ad8e4b81dc5605c9c16870f6a790e12ec.gif" alt="KCSC image">            (2.6-4)
+$$
+V_c = \frac{1}{6} \left( \frac{10 P_u}{f_{ck} A_g} \right) \left( 1 + \frac{P_u}{14 A_g} \right) \sqrt{f_{ck}} A_e \tag{2.6-4}
+$$
 
-<img src="../../assets/aedc3c1a8b192efc16245e85e924dcc3f5d0f22e69cba2784000c16e97d82b82.gif" alt="KCSC image">                (2.6-5)
+$$
+V_c = \frac{1}{6} \left( 1 + \frac{P_u}{14 A_g} \right) \sqrt{f_{ck}} A_e \tag{2.6-5}
+$$
 
 다. 전단철근에 의한 공칭전단강도를 결정할 때 사각형 띠철근단면에 대해서는 식 (2.6-6), 원형단면의 나선철근 또는 원형 후프띠철근에 대해서는 식 (2.6-7)을 적용한다. 원형 후프띠철근에 보강띠철근이 추가된 경우에는 식 (2.6-8)로 계산되는 보강띠철근에 의한 공칭전단강도를 추가할 수 있다.
 
-<img src="../../assets/0ccd6e67f0f764dd9a9c06b18749ace9faf583c091cbb4ffaf63ca23cf593066.gif" alt="KCSC image">                       (2.6-6)
+$$
+V_s = \frac{A_v f_{yh} d}{s} \tag{2.6-6}
+$$
 
-<img src="../../assets/234ac4959fd20f7a7958096363ef91a92cf5a2d65f0ceaa9f8f73bfda3121c06.gif" alt="KCSC image">                    (2.6-7)
+$$
+V_s = \frac{\pi}{2} \frac{A_{sp} f_{yh} D_c}{s} \tag{2.6-7}
+$$
 
-<img src="../../assets/7f2153c526ce2ca5d32e103fd77227652235d4f7a4fd44dc3933107af8eba2fe.gif" alt="KCSC image">                     (2.6-8)
+$$
+V_s = \frac{\Sigma A_{ct} f_{yh} l_{ct}}{s} \tag{2.6-8}
+$$
 
 여기서, <img src="../../assets/005476265fba5a6d0fed05f9e97a246ee1da977e281a78253d33db5b7cb29fae.gif" alt="KCSC image"> : 전단철근으로 작용하는 띠철근의 단면적(mm2)
 
@@ -602,7 +632,9 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 나. 원형기둥의 나선철근비 <img src="../../assets/518ace3d5edfb5e00a1c689e74e72f12266de54de15115e740a328769d6522bd.gif" alt="KCSC image">는 식 (2.6-9)로 정의되는 체적비로서, 식 (2.6-10)과 식 (2.6-11)의 값 중 큰 값을 취한다.
 
-<img src="../../assets/d436fb877bb0a82ac23bd85b7218d9818af2697a4565047366c17f60d69f00d2.gif" alt="KCSC image">                        (2.6-9)
+$$
+\rho_s = \frac{4 A_{sp}}{d_s s} \tag{2.6-9}
+$$
 
 여기서, <img src="../../assets/518ace3d5edfb5e00a1c689e74e72f12266de54de15115e740a328769d6522bd.gif" alt="KCSC image"> : <img src="../../assets/871aaa9957203804298448a3a75e5fcd118ec54fd3ce6d18f4b424476467b950.gif" alt="KCSC image">를 기준으로 결정된 콘크리트 심부 부피에 대한 나선철근 체적비
 
@@ -612,11 +644,15 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 <img src="../../assets/8f0440e1881750aa6f33624412df9797f561bd44029b80643f7310ad6caaa8b6.gif" alt="KCSC image"> : 나선철근의 수직간격(mm)
 
-<img src="../../assets/85f76ba6a6250be5cc86d9b122f6d6c4afbb2e632339373144ae5772b836aabb.gif" alt="KCSC image">                  (2.6-10)
+$$
+\rho_s = 0.45 \left( \frac{A_g}{A_c} - 1 \right) \frac{f_{ck}}{f_{yh}} \tag{2.6-10}
+$$
 
 또는
 
-<img src="../../assets/b92d5bc2a7c00f4f4af7ce7c3d9b681015e2f70eaa5fc3488f1dc050f9c4b0f2.gif" alt="KCSC image">                      (2.6-11)
+$$
+\rho_s = 0.12 \frac{f_{ck}}{f_{yh}} \tag{2.6-11}
+$$
 
 여기서, <img src="../../assets/f5f3fa78ed38682a61a247450b218b4fc41590bfd3f12073ca7ae6368dc8088f.gif" alt="KCSC image"> : 나선철근 외측표면을 기준으로 한 기둥 심부의 면적(mm2)
 
@@ -630,7 +666,9 @@ P-Δ 효과(지진변위로부터 발생하는 편심과 기둥 축력에 의한
 
 라. 사각형기둥에서 심부구속 횡방향철근의 총 단면적 <img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">는 식 (2.6-12)와 식 (2.6-13)의 값들 중 큰 값을 취한다.
 
-<img src="../../assets/9514800b88959d016d1d3117c2868d093b440bf939c576bc9f0149409cebba02.gif" alt="KCSC image">                (2.6-12)
+$$
+A_{sh} = 0.30 a h_c \frac{f_{ck}}{f_{yh}} \left( \frac{A_g}{A_c} - 1 \right) \tag{2.6-12}
+$$
 
 또는
 
@@ -1056,7 +1094,9 @@ W : 상부구조물의 총중량이다.
 
 (2) 원형기둥의 나선철근비 <img src="../../assets/518ace3d5edfb5e00a1c689e74e72f12266de54de15115e740a328769d6522bd.gif" alt="KCSC image">는 식 (3-1)로 정의되는 체적비로서, 소요 나선철근비는 식 (3-2)에서 식 (3-5)까지를 적용하여 결정한다.
 
-<img src="../../assets/d436fb877bb0a82ac23bd85b7218d9818af2697a4565047366c17f60d69f00d2.gif" alt="KCSC image">                         (3-1)
+$$
+\rho_s = \frac{4 A_{sp}}{d_s s} \tag{3-1}
+$$
 
 여기서,    <img src="../../assets/56bc2f33ed7cc31ea73fc9123f4d23e8cc86ba0d5d0f73883c59cf385e053d28.gif" alt="KCSC image"> : <img src="../../assets/871aaa9957203804298448a3a75e5fcd118ec54fd3ce6d18f4b424476467b950.gif" alt="KCSC image">를 기준으로 결정된 콘크리트 심부 부피에 대한 나선철근 체적비
 
@@ -1126,9 +1166,13 @@ W : 상부구조물의 총중량이다.
 
 <img src="../../assets/b66ef44e7cf6fb6cf66e211831e24304373bd176889503254147b71e17a6d670.gif" alt="KCSC image">                        (4-4)
 
-<img src="../../assets/234ac4959fd20f7a7958096363ef91a92cf5a2d65f0ceaa9f8f73bfda3121c06.gif" alt="KCSC image">                      (4-5)
+$$
+V_s = \frac{\pi}{2} \frac{A_{sp} f_{yh} D_c}{s} \tag{4-5}
+$$
 
-<img src="../../assets/7f2153c526ce2ca5d32e103fd77227652235d4f7a4fd44dc3933107af8eba2fe.gif" alt="KCSC image">                       (4-6)
+$$
+V_s = \frac{\Sigma A_{ct} f_{yh} l_{ct}}{s} \tag{4-6}
+$$
 
 여기서, <img src="../../assets/005476265fba5a6d0fed05f9e97a246ee1da977e281a78253d33db5b7cb29fae.gif" alt="KCSC image"> : 전단철근으로 작용하는 띠철근의 단면적(mm2)
 

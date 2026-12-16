@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_c = \\frac{1}{6} \\left( \\frac{10 P_u}{f_{ck} A_g} \\right) \\left( 1 + \\frac{P_u}{14 A_g} \\right) \\sqrt{f_{ck}} A_e"
+}

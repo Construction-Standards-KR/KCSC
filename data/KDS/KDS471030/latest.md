@@ -130,7 +130,9 @@ KDS 14 20 00, KDS 24 00 00을 따른다.
 
 저류효과를 기대할 수 없는 소유역의 경우 합리식을 적용하여 유출량(계획홍수량)을 산정할 수 있다.
 
-<img src="../../assets/e835e2591c81b13ff6b69fb440427285017d235fd1a43e3148835090ed9eb647.gif" alt="KCSC image">                   (4.2-1)
+$$
+Q_d = 0.278 \cdot C \cdot I \cdot A \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/0e53ac85a61c7f044c0e9fe56ab0ddc619fba45b1c4cc09b4af4de0710b95503.gif" alt="KCSC image"> : 유출량(합리식), (<img src="../../assets/a580b92a70954664590b94266441df4fb79fa5d2249d29a0df490cf07cae78cd.gif" alt="KCSC image">)
 
@@ -330,7 +332,9 @@ KDS 14 20 00, KDS 24 00 00을 따른다.
 
 통수유량은 평균유속과 통수단면적의 곱으로 식 (4.3-1)과 같다.
 
-<img src="../../assets/3037bf1d15c07ebd95341a37ef146d2696efb438a214076e145116f505a34544.gif" alt="KCSC image">                        (4.3-1)
+$$
+Q = V \cdot A \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> 는 통수유량(m3/sec)
 
