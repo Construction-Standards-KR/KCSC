@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{cc}(t) = \\exp \\left[ \\beta_{sc} \\left( 1 - \\sqrt{\\frac{28}{t}} \\right) \\right]"
+}

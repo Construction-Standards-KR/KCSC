@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\phi_{RH, T} = \\phi_T + (\\phi_{RH} - 1.0) \\phi_T^{1.2}"
+}

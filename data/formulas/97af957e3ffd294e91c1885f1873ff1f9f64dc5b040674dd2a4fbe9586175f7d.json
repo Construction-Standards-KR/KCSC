@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\phi(t, t') = \\beta_c(t - t') \\phi_o + 0.0004(T - 20)^2"
+}

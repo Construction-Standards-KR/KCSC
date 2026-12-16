@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_d-C_i=(C_S-C_i)\\left(1-erf\\left(\\frac{x}{2\\sqrt{D_d t}}\\right)\\right)"
+}

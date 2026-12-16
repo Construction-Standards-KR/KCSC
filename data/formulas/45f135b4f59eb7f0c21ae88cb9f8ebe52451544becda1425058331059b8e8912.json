@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "t'_T = \\sum_{i=1}^n \\Delta t_i \\exp \\left( -\\frac{4,000}{273 + T(\\Delta t_i)} + 13.65 \\right)"
+}
