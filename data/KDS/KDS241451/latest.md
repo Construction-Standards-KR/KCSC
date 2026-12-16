@@ -2805,16 +2805,16 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-11 기초 폭 방향으로 하중이 경사졌을 때의 경사하중계수 <img src="../../assets/2a16978c561998f9eb3c8c8b77582d6a406444d6fddc4fa28f1cb12f96bce9d1.gif" alt="KCSC image">, <img src="../../assets/c3c06a38124db2ccab1d00d85940211808931b32d1d5bee7b8878f8f9b5e3ad6.gif" alt="KCSC image">(Barker 등, 1991)
+표 3.2-11 기초 폭 방향으로 하중이 경사졌을 때의 경사하중계수 <code>i_\gamma</code>, <code>i_c</code>(Barker 등, 1991)
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<img src="../../assets/13942627d1466b5315131d278f00f115d02c301d10f53763826ab837b00ee2c6.gif" alt="KCSC image"></td>
+<code>E/V</code></td>
 <td colspan="3">
-<img src="../../assets/85ac188392916534664fed84b96078eb7dd98fa3b6f0c7ef6753eddeeed7840f.gif" alt="KCSC image"></td>
+<code>i_\gamma</code></td>
 <td colspan="3">
-<img src="../../assets/59db1f75e25c90f8c5b573943fffb9aa45df2a1858edcd6da391c3c274c97183.gif" alt="KCSC image"></td>
+<code>i_c</code></td>
 </tr>
 <tr>
 <td>
@@ -3059,16 +3059,16 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-12 기초 길이 방향으로 하중이 경사졌을 때의 경사하중계수 <img src="../../assets/2a16978c561998f9eb3c8c8b77582d6a406444d6fddc4fa28f1cb12f96bce9d1.gif" alt="KCSC image">, <img src="../../assets/c3c06a38124db2ccab1d00d85940211808931b32d1d5bee7b8878f8f9b5e3ad6.gif" alt="KCSC image">(Barker 등, 1991)
+표 3.2-12 기초 길이 방향으로 하중이 경사졌을 때의 경사하중계수 <code>i_\gamma</code>, <code>i_c</code>(Barker 등, 1991)
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<img src="../../assets/13942627d1466b5315131d278f00f115d02c301d10f53763826ab837b00ee2c6.gif" alt="KCSC image"></td>
+<code>E/V</code></td>
 <td colspan="3">
-<img src="../../assets/85ac188392916534664fed84b96078eb7dd98fa3b6f0c7ef6753eddeeed7840f.gif" alt="KCSC image"></td>
+<code>i_\gamma</code></td>
 <td colspan="3">
-<img src="../../assets/59db1f75e25c90f8c5b573943fffb9aa45df2a1858edcd6da391c3c274c97183.gif" alt="KCSC image"></td>
+<code>i_c</code></td>
 </tr>
 <tr>
 <td>
@@ -3313,16 +3313,16 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-13 사질토의 깊이계수 <img src="../../assets/af3dd80df811316983115eb1794adaa973271e889e4db3f4c2e6339dc1b192aa.gif" alt="KCSC image">(Barker 등, 1991)
+표 3.2-13 사질토의 깊이계수 <code>d_c</code>(Barker 등, 1991)
 </caption>
 <tbody>
 <tr>
 <td>
 마찰각, <code>\phi_f</code>(°)</td>
 <td>
-<img src="../../assets/4912337217ca532055ea1520d7d52fc793057ebea00e966a85c1b3e947d3a294.gif" alt="KCSC image"></td>
+<code>D_f/B</code></td>
 <td>
-<img src="../../assets/9b10dffcff8043b930f1db49167d28a76d5fa7de8787bf13ab4459abd1abb21e.gif" alt="KCSC image"></td>
+<code>d_c</code></td>
 </tr>
 <tr>
 <td rowspan="4">
@@ -3463,22 +3463,22 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 
 <table>
 <caption>
-표 3.2-14 정사각형 기초에 대한 하중경사계수, <img src="../../assets/13a4a01b100f95f3b33f0e1225674e72d8a4aa299f09bba5868b24911e000c37.gif" alt="KCSC image">
+표 3.2-14 정사각형 기초에 대한 하중경사계수, <code>R_i</code>
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<img src="../../assets/13942627d1466b5315131d278f00f115d02c301d10f53763826ab837b00ee2c6.gif" alt="KCSC image"></td>
+<code>E/V</code></td>
 <td colspan="3">
-하중경사계수, <img src="../../assets/efacc9bdaebf63ace021f54f3fee720165e967e21047ed62de966f9087402ff2.gif" alt="KCSC image"></td>
+하중경사계수, <code>R_i</code></td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/198157a8c033e22fdb86205c216b8884959ebfd77a221f69a8cf9304e8df90df.gif" alt="KCSC image"></td>
+<code>D_f/B=0</code></td>
 <td>
-<img src="../../assets/d99ad79b42854813b1ef2b22a493ae9d98b232cbc8ac17473a60c4613399a5a5.gif" alt="KCSC image"></td>
+<code>D_f/B=1</code></td>
 <td>
-<img src="../../assets/c88c3a84d75c3ff9ed3ed36d69b6924604bda96b2b02f9e1b7d6ac5127f1f868.gif" alt="KCSC image"></td>
+<code>D_f/B=5</code></td>
 </tr>
 <tr>
 <td>
@@ -3605,14 +3605,14 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 
 <table>
 <caption>
-표 3.2-15 직사각형 기초에 대한 하중경사계수, <img src="../../assets/13a4a01b100f95f3b33f0e1225674e72d8a4aa299f09bba5868b24911e000c37.gif" alt="KCSC image">
+표 3.2-15 직사각형 기초에 대한 하중경사계수, <code>R_i</code>
 </caption>
 <tbody>
 <tr>
 <td rowspan="3">
-<img src="../../assets/13942627d1466b5315131d278f00f115d02c301d10f53763826ab837b00ee2c6.gif" alt="KCSC image"></td>
+<code>E/V</code></td>
 <td colspan="3">
-하중경사계수, <img src="../../assets/efacc9bdaebf63ace021f54f3fee720165e967e21047ed62de966f9087402ff2.gif" alt="KCSC image"></td>
+하중경사계수, <code>R_i</code></td>
 </tr>
 <tr>
 <td colspan="3">
@@ -3620,11 +3620,11 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 </tr>
 <tr>
 <td>
-<img src="../../assets/198157a8c033e22fdb86205c216b8884959ebfd77a221f69a8cf9304e8df90df.gif" alt="KCSC image"></td>
+<code>D_f/B=0</code></td>
 <td>
-<img src="../../assets/d99ad79b42854813b1ef2b22a493ae9d98b232cbc8ac17473a60c4613399a5a5.gif" alt="KCSC image"></td>
+<code>D_f/B=1</code></td>
 <td>
-<img src="../../assets/c88c3a84d75c3ff9ed3ed36d69b6924604bda96b2b02f9e1b7d6ac5127f1f868.gif" alt="KCSC image"></td>
+<code>D_f/B=5</code></td>
 </tr>
 <tr>
 <td>
@@ -3913,7 +3913,7 @@ $`\bar{k}`$ = 그림 3.2-10에 제시한 경험적 지지력계수
 <td>
 연경도 또는 밀도</td>
 <td>
-(<img src="../../assets/6d672bc793a73383eee0813bf7067501a93a8cd79468242207ea06dc244ed2ff.gif" alt="KCSC image">-<img src="../../assets/29a76eaf6db1240e60546c6a85134ee41b0561a1c6f32a9354756ffb79ac14e4.gif" alt="KCSC image">) (MPa)</td>
+(<code>p_L</code>-<code>p_0</code>) (MPa)</td>
 <td>
 등급(class)</td>
 </tr>
@@ -4444,15 +4444,15 @@ $$
 <tbody>
 <tr>
 <td rowspan="2">
-<img src="../../assets/0e5929f483d2ea2b25e62ffda60a7517cf4b73068801ce3962f42630f53d16c3.gif" alt="KCSC image"></td>
+<code>OCR</code></td>
 <td colspan="2">
 <img src="../../assets/ce01589eb566e8b88e273f2aadfabc432de98b2c651c2de8337c24056119da8f.gif" alt="KCSC image"></td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/5fd72fe6c5ff37ae9191aa455dbc9c863cfe4b79cc0cae2fdec7e412d32df287.gif" alt="KCSC image"></td>
+<code>PI = 30</code></td>
 <td>
-<img src="../../assets/3b3acf947e276a1ea27777f475c9a9aba4f04d497ec19ee97979d67b7865bca2.gif" alt="KCSC image"></td>
+<code>PI = 50</code></td>
 </tr>
 <tr>
 <td>
@@ -4891,9 +4891,9 @@ $`S_u`$ = 점성토의 비배수 전단강도(MPa)
 <td>
 느슨</td>
 <td>
-<img src="../../assets/a0d44fb8d5c0680615466feb0bbdac8cb89128582a61c161e44aaeb5ac90140f.gif" alt="KCSC image"></td>
+<code>9.4\times 10^{-3}</code></td>
 <td>
-<img src="../../assets/04de9f409fc61c0b9c2d2a1e70548bad6678c66364038886122e83e070e513ed.gif" alt="KCSC image"></td>
+<code>4.7\times 10^{-3}</code></td>
 </tr>
 <tr>
 <td>
@@ -5155,14 +5155,14 @@ $$
 
 <table>
 <caption>
-표 3.4-1 감소계수 <img src="../../assets/e565017fc99a6a3080d89be78b54a979a847d7beef0cb81f4c810ad033cab072.gif" alt="KCSC image">(O'Neill과 Reese(1999))
+표 3.4-1 감소계수 <code>\alpha_B</code>(O'Neill과 Reese(1999))
 </caption>
 <tbody>
 <tr>
 <td>
-<img src="../../assets/8deeeebd3b5b4396958009e3f4564bc159e53b35ca750734621b834bb31c3cbf.gif" alt="KCSC image"></td>
+<code>E_m/E_i;</code></td>
 <td>
-<img src="../../assets/e565017fc99a6a3080d89be78b54a979a847d7beef0cb81f4c810ad033cab072.gif" alt="KCSC image"></td>
+<code>\alpha_B</code></td>
 </tr>
 <tr>
 <td>
@@ -6079,7 +6079,7 @@ $`c`$ = 보강재의 총 주변길이에 기반을 둔 전체 보강 표면영�
 <td>
 보강재 형태</td>
 <td>
-<img src="../../assets/c872e4b33a9a0ed5a32865832edb164d1f4c65318b6fd1538f31a45df0d0f8d4.gif" alt="KCSC image">의 기본값</td>
+<code>\alpha</code>의 기본값</td>
 </tr>
 <tr>
 <td>
@@ -6309,7 +6309,7 @@ GRI 테스트 방법 GG7</td>
 단위면적당 무게
 (ASTM D5261)</td>
 <td>
-최소 270<img src="../../assets/a9b691fdad215f3bc2055a78756a7729e000530f5ba9f91487bfc40159b674d3.gif" alt="KCSC image"></td>
+최소 270<code>g/m^2</code></td>
 </tr>
 <tr>
 <td>
@@ -6367,11 +6367,11 @@ $$
 
 나. <img src="../../assets/6ae1f2c0ef28e0092f2bd6a21c6562a4f545031f4e9e1812ee62367a6a576f26.gif" alt="KCSC image">, <img src="../../assets/d5e9eada259ab7130a519cde3f22b1214c1c32af0ab935e969375461d25e37e3.gif" alt="KCSC image">, <img src="../../assets/d613851ab114c42d1a0c225b192c822e3c75f8ee08f927e4d990821aa841e0d3.gif" alt="KCSC image">에 대한 값은 3.9.6.4(2)②에서 제시한 제품시방 실험결과로부터 결정한다. 제품 시험결과가 있더라도,<img src="../../assets/6ae1f2c0ef28e0092f2bd6a21c6562a4f545031f4e9e1812ee62367a6a576f26.gif" alt="KCSC image">와 <img src="../../assets/d613851ab114c42d1a0c225b192c822e3c75f8ee08f927e4d990821aa841e0d3.gif" alt="KCSC image">는 둘 다 1.1보다 작지 않다.
 
-다. 사용성이 떨어지거나 파괴가 발생하더라도 그 결과가 심각하지 않고, 비활성적인 흙의 조건을 가지며, 토목섬유가 표 3.9-3에 제시된 최소의 요구조건을 만족하는 경우라면 보강재의 장기적인 인장 강도는 제품 시험 결과가 없더라도 표. 3.9-3에 제시된 <img src="../../assets/7559e5b88977769153681e057545068f9b7e244f7752d26279c8d0c2b88e2d92.gif" alt="KCSC image">에 대한 기본 감소 계수를 사용하여 결정할 수 있다.
+다. 사용성이 떨어지거나 파괴가 발생하더라도 그 결과가 심각하지 않고, 비활성적인 흙의 조건을 가지며, 토목섬유가 표 3.9-3에 제시된 최소의 요구조건을 만족하는 경우라면 보강재의 장기적인 인장 강도는 제품 시험 결과가 없더라도 표. 3.9-3에 제시된 $`RF`$에 대한 기본 감소 계수를 사용하여 결정할 수 있다.
 
 <table>
 <caption>
-표 3.9-3 토목섬유 극한 한계 상태 강도 감소 계수, <img src="../../assets/7559e5b88977769153681e057545068f9b7e244f7752d26279c8d0c2b88e2d92.gif" alt="KCSC image">에 대한 기본과 최솟값
+표 3.9-3 토목섬유 극한 한계 상태 강도 감소 계수, <code>RF</code>에 대한 기본과 최솟값
 </caption>
 <tbody>
 <tr>
@@ -6384,7 +6384,7 @@ $$
 <td>
 모든 적용 사례, 그러나 Elias 등(2001) Elias(2000)에 따라 시험 시방 자료가 있는 경우</td>
 <td>
-모든 감소계수는 물품시방자료에 기초를 둔다. <img src="../../assets/4d23e0236eb88d7135c78a9a3ed664000748f6c8fe3b7ead17a7fa895db7f0e9.gif" alt="KCSC image">와 <img src="../../assets/0526bcfc13957eb41f382cae0a6b3023ba6ed739cdc9249b8f8185a5621aa4d4.gif" alt="KCSC image"> 둘 다 1.1보다 작지 않다.</td>
+모든 감소계수는 물품시방자료에 기초를 둔다. <code>RF_{ID}</code>와 <code>RF_D</code> 둘 다 1.1보다 작지 않다.</td>
 </tr>
 <tr>
 <td>
@@ -6481,9 +6481,9 @@ $$
 
 <img src="../../assets/424fb3ce4f600633dde5df54144aaa5ce510779fb8ba654afed09e6edfb8f7bc.gif" alt="KCSC image">    = 설치손상, 크리프, 화학적 노화에 따른 장기간의 성능저하를 고려한 강도감소계수
 
-<img src="../../assets/4d23e0236eb88d7135c78a9a3ed664000748f6c8fe3b7ead17a7fa895db7f0e9.gif" alt="KCSC image">  = 규정 3.9.6.4(3)②에 제시된 보강재의 설치 파손을 고려한 강도감소계수
+$`RF_{ID}`$  = 규정 3.9.6.4(3)②에 제시된 보강재의 설치 파손을 고려한 강도감소계수
 
-<img src="../../assets/0526bcfc13957eb41f382cae0a6b3023ba6ed739cdc9249b8f8185a5621aa4d4.gif" alt="KCSC image">   = 규정 3.9.6.4(3)②에 제시된 화학적 및 생물학적인 성능저하로 인한 보강재의 파손을 고려한 강도감소계수
+$`RF_D`$   = 규정 3.9.6.4(3)②에 제시된 화학적 및 생물학적인 성능저하로 인한 보강재의 파손을 고려한 강도감소계수
 
 (4) 보강재의 안정성에 필요한 전체 극한강도 값은 정적인 하중성분에 대한 강도에 일시적인 동적 하중성분에 필요한 강도를 추가하여 결정된다. 난간과 교통장벽은 3.9.9.4에 기술된 것처럼 충돌실험 요구조건을 만족해야 한다. 앵커슬래브는 표준난간의 극한강도를 견디도록 충분히 견고해야 한다.
 
