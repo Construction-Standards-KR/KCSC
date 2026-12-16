@@ -1808,7 +1808,7 @@ $$
 d \ge \frac{l}{30} \sqrt{\frac{\delta}{t}} \text{ 단, } d \ge \frac{l}{40} \tag{4.8-1}
 $$
 
-여기서, <img src="../../assets/b50ed9e655e9b6d261986f9abbc0a9a02daf165f305010c74bd532ad72dfb08c.gif" alt="KCSC image">: 부재의 길이 또는 유효좌굴길이(m)
+여기서, $`i`$: 부재의 길이 또는 유효좌굴길이(m)
 
 <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">: 강관의 바깥지름(m)
 
