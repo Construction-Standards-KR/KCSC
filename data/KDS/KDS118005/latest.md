@@ -176,7 +176,9 @@ q3 : 열차 활하중에 의한 상재하중(kN/m2) (B&lt; 2.0m)
 
 (4) 도로의 경우 옹벽 배면지반에 작용하는 상재하중은 KDS 24 12 21 (4.3.1)에 따르며, 상재하중에 의한 수평토압의 증가량은 다음과 같이 산정하여 적용할 수 있다.
 
-<img src="../../assets/8df59b0ea118a18c77aea8c803c8017942cc50d0c5060c4c7619aaba3b8875b1.gif" alt="KCSC image">                                                          (1.7-8)
+$$
+\Delta p = K \cdot \gamma h_{eq} \tag{1.7-8}
+$$
 
 여기서, <img src="../../assets/7a4478d4b22d401f955299a2cf25d0dc6f4345472e4e8457a7b4aece23100104.gif" alt="KCSC image">= 상재하중에 의해 발생된 수평방향의 토압 증가량(kN/m2)
 
@@ -472,7 +474,9 @@ q3 : 열차 활하중에 의한 상재하중(kN/m2) (B&lt; 2.0m)
 
 (2) 활동에 대한 검토는 활동을 유발하는 횡방향 하중과 활동에 저항하는 저항력의 비율이 기준안전율 이상이어야 한다.
 
-<img src="../../assets/1138929f4f492d91388ef2f1e6a0661cda02c2874a875870bbde8dc606af4b4a.gif" alt="KCSC image">                   (4.4-1)
+$$
+FS_{slide} = \frac{S_R}{S_D} \geqq FS \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/1a69f42f65bc1d7e57b41b2bae86c822c9616a4edc2a8de7ef7ce75a65738d6d.gif" alt="KCSC image">：활동에 대한 안전율
 
@@ -522,7 +526,9 @@ q3 : 열차 활하중에 의한 상재하중(kN/m2) (B&lt; 2.0m)
 
 (2) 전도의 검토는 콘크리트옹벽에 작용하는 하중의 조합에 의해 작용모멘트와 저항모멘트의 비율이 기준안전율 이상이어야 한다.
 
-<img src="../../assets/7278588c78a24070ae12fed1a6756506d09b900ee549ac2adb757c91e4d416fa.gif" alt="KCSC image">                    (4.4-3)
+$$
+FS_{over} = \frac{M_R}{M_D} \geqq FS \tag{4.4-3}
+$$
 
 여기서, <img src="../../assets/5adbb7bbb454541e6c07f8284c3af024e088b413dd370ae8ec26c18e349ee529.gif" alt="KCSC image">：전도에 대한 안전율
 
@@ -542,7 +548,9 @@ q3 : 열차 활하중에 의한 상재하중(kN/m2) (B&lt; 2.0m)
 
 (1) 지지력 검토는 다음과 같이 콘크리트옹벽 하부에 발생하는 지반반력(<img src="../../assets/29ef59020f22a98137dec82bbb5ece9bcd1ecee6fa2012ee6f04202cec05f413.gif" alt="KCSC image">)과 지반의 극한지지력(<img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image">)의 비율이 기준안전율 이상이어야 한다.
 
-<img src="../../assets/6ddf08dc17ec8d2e90c92f54e02597515e1ae1ef175975b25236c1d689c9ab4e.gif" alt="KCSC image">                    (4.4-4)
+$$
+FS_{bear} = \frac{q_u}{q_{max}} \geqq FS \tag{4.4-4}
+$$
 
 여기서, <img src="../../assets/59388dc9083b0bc5f68553ca655af033eaabd263fbb8868262a991f4951a7c8b.gif" alt="KCSC image">：지지력에 대한 안전율
 

@@ -58,7 +58,9 @@ captured_blocks_sha256: "94ddeb11bc9afa7519b7efe77b6564854ebf98c0ab7f9584cb3e662
 
  벽면에서의 침입열은 외기에 면한 벽면의 면적에 비례하며, 구조체에서 총괄열전달계수와 면적, 외기와의 온도차의 곱으로써 식(4.1-1)로 계산한다.
 
-<img src="../../assets/b49d7d36e8fcf0b0337b432225a9c3a28fa27b3796d2a3e8e9fe2ada079e4802.gif" alt="KCSC image">                       (4.1-1)
+$$
+Q_1 = K A \Delta T \tag{4.1-1}
+$$
 
 여기서 <img src="../../assets/62ea9553f0410fca38deda91951fde477175fdac284eaa66d0541077079d1809.gif" alt="KCSC image"> : 구조체 총괄열전달계수 kW/(㎡․K)
 <img src="../../assets/a80502dc241922dca1d0006c1c7cfc092c4868a4519d57e6b9469b9d6ad140cf.gif" alt="KCSC image"> : 외기와 접한 벽체 면적 ㎡
@@ -78,7 +80,9 @@ captured_blocks_sha256: "94ddeb11bc9afa7519b7efe77b6564854ebf98c0ab7f9584cb3e662
 
  냉장품 보관 온도까지 냉각하기 위한 냉각 열량은 아래의 식(4.2-1)로 계산할 수 있다.
 
-<img src="../../assets/f6d677b19a45ea2a977882136a5203d1b3b0ba2ff65c8feee8e239647953af89.gif" alt="KCSC image">                                           (4.2-1)
+$$
+Q_2 = G C_P (T_3 - T_4) / 24 \tag{4.2-1}
+$$
 
 여기서,  <img src="../../assets/49b6c223cb3cb9be878a23d46833feba3813ac57e2634d6e4c778ac2721c61dd.gif" alt="KCSC image"> : 1일중 입고되는 냉장품의 중량 kg
 <img src="../../assets/1508649ef75e05435b818b935fcf24ebd7f09d366c710d8d9022dc2143bc48a7.gif" alt="KCSC image"> : 냉장품의 비열 J/(kg․K)
@@ -107,7 +111,9 @@ captured_blocks_sha256: "94ddeb11bc9afa7519b7efe77b6564854ebf98c0ab7f9584cb3e662
 
  전동 송풍기의 총 동력은 아래 식 (4.3-1)로 계산한다. 전동 송풍기의 자동운전에 의한 사용 시간을 1일 16시간으로 하고 정지시간은 1일 8시간으로 적용한다.
 
-<img src="../../assets/5f06460cb0a14302251f395acf6bc0ee9f8a4825304aa99a0c48db36643c4a66.gif" alt="KCSC image">                  (4.3-1)
+$$
+Q_{3.0} = W N n / 24 \tag{4.3-1}
+$$
 
 여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 전동 송풍기 총 동력 kW
 <img src="../../assets/7263c1ff882d7de34bd3ec98a4f1be0ad5fff8741bf9192e3f5195d94140cb29.gif" alt="KCSC image"> : 전동 송풍기 수량
@@ -117,7 +123,9 @@ captured_blocks_sha256: "94ddeb11bc9afa7519b7efe77b6564854ebf98c0ab7f9584cb3e662
 
  하역기계 사용에 의한 발생열은 식(4.3-2)와 같이 계산하며, 하역기계의 주행동력(MP)과 승강동력(EP) 합의 1/2에 단위 발생열을 곱하여 구한다. 또한 저장고 내의 하역기계의 사용은 일반적으로 공칭수용능력 1000톤당 1대를 기준으로 하며, 저장고내의 사용 시간은 1일당 3시간을 기준으로 한다. 표 4.3-1은 하역기계의 적재하중별 동력을 나타낸 것이다.
 
-<img src="../../assets/b98a98ab4fef06b6b7c2cad2feaffa228e081109b63e6cafb302b7f1e2d95122.gif" alt="KCSC image">                  (4.3-2)
+$$
+Q_{3.1} = W N n/24 \tag{4.3-2}
+$$
 
 여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 하역기기 총 동력 kW
 <img src="../../assets/7263c1ff882d7de34bd3ec98a4f1be0ad5fff8741bf9192e3f5195d94140cb29.gif" alt="KCSC image"> : 하역기기의 대수
@@ -188,7 +196,9 @@ MP</td>
 
 제품의 입․출고시 하역작업 및 하역기계의 작동을 위한 작업원에 의한 발생열로서, 작업시간에 따른 작업인원의 수, 인체의 단위 발생열량 등으로 계산한다. 일반적으로는 1일당 3시간을 작업 기준으로 하며 작업시간이 명확한 경우에는 실제 시간을 적용한다. 공칭냉동톤 500톤당 1인을 표준으로 하고 아래의 식(4.3-3)과 같이 계산한다. 표 4.3-2는 저온저장고의 온도에 따른 작업원의 단위발열량을 나타낸 것이다.
 
-<img src="../../assets/288cbedc54190ac70361123a38e209cf1e83b5ec60064a8a407d12a04bed5f44.gif" alt="KCSC image">                  (4.3-3)
+$$
+Q_{3.2} = W N n/24 \tag{4.3-3}
+$$
 
 여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 인체에서 발생하는 열량 kW
 <img src="../../assets/7263c1ff882d7de34bd3ec98a4f1be0ad5fff8741bf9192e3f5195d94140cb29.gif" alt="KCSC image"> : 냉장실에서 작업하는 인원수
@@ -251,7 +261,9 @@ MP</td>
 
  제품의 입․출고시 작업을 용이하게 하기 위한 저장고내에 조명기구로써 각 기구의 용량 및 수량, 단위 발생열 및 냉각시간으로 계산하며 식(4.3-4)와 같이 구한다.
 
-<img src="../../assets/362180e8a938e44eee20d24ad239e856d3d4b7dd82e77d362d15c58940e80cfa.gif" alt="KCSC image">                  (4.3-4)
+$$
+Q_{3.3} = W N n/24 \tag{4.3-4}
+$$
 
 여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 전등 총 동력 kW
 <img src="../../assets/7263c1ff882d7de34bd3ec98a4f1be0ad5fff8741bf9192e3f5195d94140cb29.gif" alt="KCSC image"> : 전등 대수
@@ -259,13 +271,17 @@ MP</td>
 
 이상에서 저장고 내의 총 발생열 <img src="../../assets/35613aa714b14250b0e6b34dec3f374a9098e23a8bb4ae3c3939fbcb65ff4bbb.gif" alt="KCSC image">는 아래의 식(4.3-5)로 나타낼 수 있다.
 
-<img src="../../assets/bab2861c311fe23e4fc687828a4298ff4273fec0ea55b216ac3095e096833ba3.gif" alt="KCSC image">                       (4.3-5)
+$$
+Q_3 = \sum_{i=1}^3 Q_{3,i} \tag{4.3-5}
+$$
 
 ### 4.4 환기열
 
 (1) 환기열은 입․출고를 위한 문의 개방과 주야 및 계절에 의한 차이를 고려하여 검토한다. 또한 환기열은 기타의 열손실과 함께 침입열, 발생열, 냉각열에 의한 열부하의 35%로 약산할 수 있으나 좀 더 정확하고 근거 있는 계산을 위해서 식(4.4-1)과 같은 방법으로 계산한다. 환기량이 없는 야간과 환기가 이루어지는 주간의 발생열량 부하의 대비는 약 1 : 2 정도로 고려할 수 있다.
 
-<img src="../../assets/c9341c7eb1f9f1d92862b38f89fb9eb45b855b5e7291f5ae151cfc29e545373b.gif" alt="KCSC image">               (4.4-1)
+$$
+Q_4 = V(h_a - h_r)n/24 \tag{4.4-1}
+$$
 
 여기서 <img src="../../assets/d503b38b3a3a20e37c7df3229aacfdd401c114544b639b5e9714100d76493d51.gif" alt="KCSC image"> : 냉장실의 유효 내용적 ㎥/h
 <img src="../../assets/fe49b307e5864e83c2606aa624f93ad0ae6617a8fa4ff7fa3e3bacde57aef2e3.gif" alt="KCSC image"> : 외부 공기의 엔탈피 KJ/kg
@@ -274,7 +290,9 @@ MP</td>
 
 (2) 유효 내용적은 외형 용적에 90%에 해당하는 용적으로 아래의 식(4.4-2)로 구한다.
 
-<img src="../../assets/079d6fc8e18576f92346bb0ffa76a28edf73cdb88c6c3947b81dfddf97a686c0.gif" alt="KCSC image">                  (4.4-2)
+$$
+V = L W H \times 0.9 \tag{4.4-2}
+$$
 
 여기서 <img src="../../assets/d503b38b3a3a20e37c7df3229aacfdd401c114544b639b5e9714100d76493d51.gif" alt="KCSC image"> : 유효 내용적 ㎥
 <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> : 건물의 길이(벽 중심선으로 부터) m
@@ -566,7 +584,9 @@ MP</td>
 
 청과류는 수확 후에도 호흡작용으로 인해 내부에너지를 소모하여 이산화탄소, 수증기 및 열을 방출하며 그 열량은 식 (4.5-1)과 같이 계산할 수 있다. 온도조건, 환경가스 조건 등을 고려하지 않고, 또한 적당한 환기를 하지 않으면 기능장애를 일으키게 되어 일종의 냉장병을 발생시킬 수 있다. 또 입고할 때는 소정의 온도까지 빨리 도달할 수 있도록 예냉조작이 필요하다.
 
-<img src="../../assets/7ad4c3c270aa67f95307d403ef4a0458e623ba7fcf57667a6cc1a7e3691b60ae.gif" alt="KCSC image">                    (4.5-1)
+$$
+Q_5 = G R n/24 \tag{4.5-1}
+$$
 
 여기서 <img src="../../assets/49b6c223cb3cb9be878a23d46833feba3813ac57e2634d6e4c778ac2721c61dd.gif" alt="KCSC image"> : 1회 입고량 kg
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 입고 횟수

@@ -174,11 +174,15 @@ captured_blocks_sha256: "275b49e1a275fea8dab05c29eee649b61040100b91639fff3dba33d
 
 가. 여과재료가 노상토에 의해 막히지 않기 위한 조건:
 
-<img src="../../assets/6274ca52b57fc840e901068f7ed76372246546208537871e3c6d61eb63d8da50.gif" alt="KCSC image">                            (2.1-1)
+$$
+\frac{D_{15}(\text{여과재료})}{D_{85}(\text{노상토})} < 5 \tag{2.1-1}
+$$
 
 나. 여과재료가 노상토에 비해 충분한 투수성을 갖기 위한 조건
 
-<img src="../../assets/ca2572a539dfe2ba404d71148504dffc1da683c226d3924f3a0241e7952e7f53.gif" alt="KCSC image">                            (2.1-2)
+$$
+\frac{D_{15}(\text{여과재료})}{D_{15}(\text{노상토})} > 5 \tag{2.1-2}
+$$
 
 다. D85, D15는 입경가적곡선에서 통과백분율이 15%, 85%에 해당되는 입경을 말한다.
 
@@ -186,7 +190,9 @@ captured_blocks_sha256: "275b49e1a275fea8dab05c29eee649b61040100b91639fff3dba33d
 
  관부설 맹암거의 유공관 주변 여과재료 조건:
 
-<img src="../../assets/cac4f7fe2ff5ecd5bd7ad077d551adfa3889d39b2e9651a62e1967fa1e4634f8.gif" alt="KCSC image">                           (2.1-3)
+$$
+\frac{D_{85}(\text{여과재료})}{d} > 2 \tag{2.1-3}
+$$
 
 여기서, d는 유공관 배수구멍의 지름(mm) 또는 이음 간격(mm)
 

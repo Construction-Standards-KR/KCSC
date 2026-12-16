@@ -143,7 +143,9 @@ captured_blocks_sha256: "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3
 
 (1) 활동에 대한 안정성은 기대기옹벽을 강체로 간주하여 배면의 파괴쐐기에서 가해지는 수평하중을 기초의 수평저항력이 지지할 수 있어야 한다.
 
-<img src="../../assets/1138929f4f492d91388ef2f1e6a0661cda02c2874a875870bbde8dc606af4b4a.gif" alt="KCSC image">                   (4.3-1)
+$$
+FS_{slide} = \frac{S_R}{S_D} \geqq FS \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/1a69f42f65bc1d7e57b41b2bae86c822c9616a4edc2a8de7ef7ce75a65738d6d.gif" alt="KCSC image">：활동에 대한 안전율
 
@@ -157,7 +159,9 @@ captured_blocks_sha256: "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3
 
 (1) 전도에 대한 안정성은 기대기옹벽을 강체로 간주하여 옹벽의 앞굽에서 모멘트를 취했을 때 활동모멘트보다 저항모멘트가 더 커야 한다.
 
-<img src="../../assets/7278588c78a24070ae12fed1a6756506d09b900ee549ac2adb757c91e4d416fa.gif" alt="KCSC image">                    (4.3-2)
+$$
+FS_{over} = \frac{M_R}{M_D} \geqq FS \tag{4.3-2}
+$$
 
 여기서, <img src="../../assets/5adbb7bbb454541e6c07f8284c3af024e088b413dd370ae8ec26c18e349ee529.gif" alt="KCSC image">：전도에 대한 안전율
 
@@ -171,7 +175,9 @@ captured_blocks_sha256: "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3
 
 (1) 지지력에 대한 안정성 검토는 옹벽자체의 하중과 파괴쐐기로부터 가해지는 하중에 대하여 안정해야 한다.
 
-<img src="../../assets/6ddf08dc17ec8d2e90c92f54e02597515e1ae1ef175975b25236c1d689c9ab4e.gif" alt="KCSC image">                    (4.3-3)
+$$
+FS_{bear} = \frac{q_u}{q_{max}} \geqq FS \tag{4.3-3}
+$$
 
 여기서, <img src="../../assets/59388dc9083b0bc5f68553ca655af033eaabd263fbb8868262a991f4951a7c8b.gif" alt="KCSC image">：지지력에 대한 안전율
 
@@ -185,7 +191,9 @@ captured_blocks_sha256: "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3
 
 (1) 전단파괴에 대한 안정해석은 파괴쐐기의 수평하중성분에 대하여 벽체의 공칭전단저항력이 충분한지에 대하여 검토한다. 계단식 옹벽의 경우는 파괴쐐기에 가까운 구간에 대하여 계단사이의 수평저항력이 충분한지 검토한다.
 
-<img src="../../assets/55a0628388bfe47e1f805a85493b3c9c3a8cc7cdfa2691773d477ee802dfcfb4.gif" alt="KCSC image">                    (4.4-1)
+$$
+FS_{shear} = \frac{V_n}{S_D} \geqq FS \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/f8d0396f997021dc87754c5a1d281ab09a227ee5e8796885f3ca8d1f7126018d.gif" alt="KCSC image">：전단파괴에 대한 안전율
 
@@ -197,7 +205,9 @@ captured_blocks_sha256: "13c234e6aee20e5ee5ffc498522f929e7da99d785a933a16b04ccc3
 
 (2) 모멘트에 대한 안정해석은 벽체에 작용하는 하중에 의해 벽체내부에 발생하는 최대모멘트가 벽체의 저항모멘트보다 작은지 검토한다.
 
-<img src="../../assets/bafcace09bfb75dbacd064f38f1f057ea4a101ff5d92537621669ed3ccee3351.gif" alt="KCSC image">                  (4.4-2)
+$$
+FS_{moment} = \frac{M_n}{M_D} \geqq FS \tag{4.4-2}
+$$
 
 여기서, <img src="../../assets/a12fa84ad1dc08d486f723bfb309c1169b8900dd9a1421729c52751ea5cfe031.gif" alt="KCSC image">：모멘트에 대한 안전율
 

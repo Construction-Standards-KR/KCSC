@@ -70,7 +70,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (1) 응축기의 방열면적
 
-<img src="../../assets/7a78de97d8b821b57e15f8245e448a9d99c02adf6961612a9ee028b66fc178cb.gif" alt="KCSC image">                      (4.2-1)
+$$
+A_c = \frac{Q_c}{k \times \Delta T} \tag{4.2-1}
+$$
 
 여기서,  <img src="../../assets/083777833c667d6ccda970007ae6e6177479e287dff200d64874778490f8cbe8.gif" alt="KCSC image">
 
@@ -80,7 +82,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (2) 응축열량
 
-<img src="../../assets/4b6961757822bcf1603eabbba015a89b187da10e42357283124eb18f951e5ab0.gif" alt="KCSC image">                      (4.2-2)
+$$
+Q_c = q + Aw \tag{4.2-2}
+$$
 
 여기서,  <img src="../../assets/3fdf744797c0c79ede1fcfb7458b7f68cc232c6066615ae19c81d21990061729.gif" alt="KCSC image">
 
@@ -94,7 +98,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (1) 증발기의 증발면적 :
 
-<img src="../../assets/54873486382788f723feff103865b5038722a9acb809601a0b9acdc7995ae14c.gif" alt="KCSC image">                      (4.3-1)
+$$
+A_e = \frac{Q_e}{k \times \Delta T} \tag{4.3-1}
+$$
 
 여기서,  <img src="../../assets/79a8e346f9baede46c2974ab5052c909c1faa6f5877422e5256bde74d5d34c5b.gif" alt="KCSC image">
 
@@ -180,7 +186,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (2) 냉각수 펌프용량 산정에 필요한 응축열량은 다음 식에 의하여 설계한다.
 
-<img src="../../assets/4b6961757822bcf1603eabbba015a89b187da10e42357283124eb18f951e5ab0.gif" alt="KCSC image">                      (4.7-1)
+$$
+Q_c = q + Aw \tag{4.7-1}
+$$
 
 여기서 <img src="../../assets/06d466b7348a010cf401e25cda49f212bd29442f6f3b27aebd66e849bc7ce76e.gif" alt="KCSC image">
 <img src="../../assets/9115871e14bc97fe8809a7291d5afb7086ba7d944f3b1a9321905f2bf61f585c.gif" alt="KCSC image">
@@ -190,7 +198,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
  브라인 펌프용량 산정에 필요한 증발열량은 다음식에 의하며, 브라인의 종류와 열물성치에 따라서 설계 및 선정한다.
 
-<img src="../../assets/c89505e606f55f8ff2c0ab6f78c62a0e564cf5c35a104dd8f97322d558b0d147.gif" alt="KCSC image">                      (4.7-2)
+$$
+q = Q_c - Aw \tag{4.7-2}
+$$
 
 여기서 <img src="../../assets/9115871e14bc97fe8809a7291d5afb7086ba7d944f3b1a9321905f2bf61f585c.gif" alt="KCSC image">
 <img src="../../assets/06d466b7348a010cf401e25cda49f212bd29442f6f3b27aebd66e849bc7ce76e.gif" alt="KCSC image">
@@ -204,7 +214,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 송풍기의 풍량 설계는 다음 계산식으로 선정한다.
 
-<img src="../../assets/dee86d9e09ecf43e0093e25e148dd2d188ae674f4e3e4a683b17e8b9b24aaf2e.gif" alt="KCSC image">                    (4.8-1)
+$$
+V_f = \frac{q}{c_a \cdot \frac{1}{v_a} \cdot \Delta T} \tag{4.8-1}
+$$
 
 여기서,  <img src="../../assets/7218f5b3f2bac39ee9fd01dd01f773a5ea4581f8e275ddd5b2e88d69111afcd2.gif" alt="KCSC image">
 <img src="../../assets/3cf87db234500f9250b51e359b8658891601969a0d6d124f8c6961716e40b880.gif" alt="KCSC image">
@@ -226,7 +238,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 3\) 송풍기의 전동기 선정
 
-<img src="../../assets/b980343ee48cfbbb0fd7209a4cc88f79f57fc527fabbd4bfdcf3a737316117da.gif" alt="KCSC image">                               (4.8-2)
+$$
+M_f = \frac{V_f \cdot P_f}{\eta_f} \times \Phi_f \tag{4.8-2}
+$$
 
 여기서,  <img src="../../assets/9342203a11f80b536801a37804db5ed9f82a5912ad29aa791776b9d66c5f1656.gif" alt="KCSC image">
 
@@ -250,7 +264,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (2) 필요 단면적은 아래 산식으로 산출한다.
 
-<img src="../../assets/ab691a6cf2b73becfe330b69d38babbd7ad4237dcdb09f9c3bb44139b9d52dc0.gif" alt="KCSC image">                                    (4.9-1)
+$$
+A_s = V_s / u \tag{4.9-1}
+$$
 
 여기서,  <img src="../../assets/26c6876f52223fbb72edb4c3a96ef1cc266ac491c7c18a7bbd7a7a27a1867f39.gif" alt="KCSC image">
 
@@ -262,7 +278,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 (2) 데미스터(Demister)식의 셀 내 가스속도는 다음 산식에 의한다.
 
-<img src="../../assets/2d36907ccbbb51538fafc8ce25d4fa5053535e07625e0315dc545404cfa71c5f.gif" alt="KCSC image">                         (4.9-2)
+$$
+U_{max} = F_d \sqrt{\frac{\rho_0 - \rho_f}{\rho_f}} \tag{4.9-2}
+$$
 
 여기서,  <img src="../../assets/02eb5269868eea9799719dbcf8d21af21b68d2df23a79b1183702a7fefde9ab2.gif" alt="KCSC image">
 
@@ -280,7 +298,9 @@ captured_blocks_sha256: "9020ba25be3e15887eb09d2a02d696b85e5127371b21077bda975ec
 
 ② 소요단면적은 다음 산식에 의한다.
 
-<img src="../../assets/11eb7ce3e880c28a8ea7443f7027215102b80ad2aec654d56c65e89f177de5f3.gif" alt="KCSC image">                                 (4.10-1)
+$$
+A_a = V_a / u \tag{4.10-1}
+$$
 
 여기서 <img src="../../assets/2ec2072e934621efde09c823350cd56e9f9272793b93fbacd1e58bdc60b51ad3.gif" alt="KCSC image">
 

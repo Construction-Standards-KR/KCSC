@@ -192,7 +192,9 @@ captured_blocks_sha256: "7a37a73fdd3a9f0e8556dfdf6a51ed498324f5246b4c1aebfa0eb0d
 
 (3) 보강재의 장기설계인장강도(<img src="../../assets/fa5d0528735d42090237638825c637366b7b082c0633df175237604e6318ef46.gif" alt="KCSC image">)는 장기인장강도(<img src="../../assets/9ebbfdecbc7dcf8d15b43955f49c9e8e2f71dbd9e80e0ae216b1c9a13ebfa5d7.gif" alt="KCSC image">)에 안전율을 적용하여 계산하며, 보강재 종류에 따른 안전율은 표 3.1-1과 같다.
 
-<img src="../../assets/2f8c8e48602c7565568e3d4af172bd274bd13b76441af2b338cbb0aa76e7ef02.gif" alt="KCSC image">                                 (3.1-1)
+$$
+T_a = \frac{T_l}{F_s} \cdot R_c \tag{3.1-1}
+$$
 
 여기서, <img src="../../assets/a22b82a7cbc40ac29cc6fe605b264380d417b6a5af11b686fb815a0eecf83691.gif" alt="KCSC image">     : 보강재의 장기설계인장강도(kN/m)
 
@@ -252,7 +254,9 @@ captured_blocks_sha256: "7a37a73fdd3a9f0e8556dfdf6a51ed498324f5246b4c1aebfa0eb0d
 
 (6) 금속 보강재의 장기인장강도는 내구연한에 따른 부식두께를 제외한 나머지 두께에 대해서 아래 식을 이용하여 평가한다.
 
-<img src="../../assets/10c445ed83bf2ebdadaa2a48239a44497f579e397a705479d41dd79ae3d7ebae.gif" alt="KCSC image">                                   (3.1-2)
+$$
+T_l = \frac{f_y A_c}{b} \tag{3.1-2}
+$$
 
 여기서, <img src="../../assets/8954ca5228d7a1d671325dd1d52f521900076438794a8a6960b2bcc679ca0c99.gif" alt="KCSC image">      : 보강재의 장기인장강도(kN/m)
 
@@ -266,7 +270,9 @@ captured_blocks_sha256: "7a37a73fdd3a9f0e8556dfdf6a51ed498324f5246b4c1aebfa0eb0d
 
 (7) 지오신세틱스 보강재의 장기인장강도는 극한인장강도에 장기적인 내구성을 고려한 감소계수를 고려하여 산정한다. 다만, 지오신세틱스 보강재의 장기인장강도는 인장강도시험 결과 인장변형률 5%에 해당하는 인장강도보다 크지 않아야 한다.
 
-<img src="../../assets/c2c650137bd7278b01df6c3d7869a114b66330ad3af7ae4f6425b20cc112c51c.gif" alt="KCSC image">                                   (3.1-3)
+$$
+T_l = \frac{T_{ult}}{RF} \tag{3.1-3}
+$$
 
 여기서, <img src="../../assets/8954ca5228d7a1d671325dd1d52f521900076438794a8a6960b2bcc679ca0c99.gif" alt="KCSC image">     : 보강재의 장기인장강도(kN/m)
 
