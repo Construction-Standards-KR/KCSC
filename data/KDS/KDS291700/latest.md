@@ -128,9 +128,9 @@ captured_blocks_sha256: "d1163d433618f1f64b1a818f00e16408f84fe3b54794b6efc711318
 
 ① 설계지반운동의 세기 및 진동수성분은 기본적으로 응답스펙트럼으로 표현한다.
 
-② 암반지반(<img src="../../assets/bcba60129250c69618ed58c794595bfdfaed788491e6f58a70dc64cceac63711.gif" alt="S_1">지반) 설계지반운동의 가속도 표준설계응답스펙트럼은 KDS 17 10 00(4.2.1.4(2)) 을 따른다. 이때 유효수평지반가속도(<img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S">)는 KDS 17 10 00(4.2.1.4(4), (5)) 에 따라 결정한다.
+② 암반지반($`S_1`$지반) 설계지반운동의 가속도 표준설계응답스펙트럼은 KDS 17 10 00(4.2.1.4(2)) 을 따른다. 이때 유효수평지반가속도($`\mathcal{S}`$)는 KDS 17 10 00(4.2.1.4(4), (5)) 에 따라 결정한다.
 
-③ 설계지반운동 시간이력은 KDS 17 10 00(4.2.1.4(8), (9), (10)) 에 따라 결정한다. 단, 설계지반운동 시간이력은 암반지반(<img src="../../assets/bcba60129250c69618ed58c794595bfdfaed788491e6f58a70dc64cceac63711.gif" alt="S_1">지반)에 대해 작성된 시간이력을 사용한다.
+③ 설계지반운동 시간이력은 KDS 17 10 00(4.2.1.4(8), (9), (10)) 에 따라 결정한다. 단, 설계지반운동 시간이력은 암반지반($`S_1`$지반)에 대해 작성된 시간이력을 사용한다.
 
 ④ 지반운동의 공간적 변화 특성 고려방법은 KDS 17 10 00(4.2.1.4(11)) 을 따른다.
 
@@ -158,7 +158,7 @@ $$
 
 <img src="../../assets/513cfe5859dc632327ddaccdf70586527b6ec71c3361b86e58840d74b486575e.gif" alt="T``"> : 고유주기 (s)
 
-⑤ 유효수평지반가속도(<img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S">)를 행정구역에 따라 결정하는 경우 ③ 및 ④ 에 따라 구한 기반면에서의 설계속도응답스펙트럼을 도시하면 그림 4.2-1과 같다.
+⑤ 유효수평지반가속도($`\mathcal{S}`$)를 행정구역에 따라 결정하는 경우 ③ 및 ④ 에 따라 구한 기반면에서의 설계속도응답스펙트럼을 도시하면 그림 4.2-1과 같다.
 
 <table><caption>그림 4.2-1 기반면에서의 설계속도응답스펙트럼</caption><tbody><tr> <td> <img src="../../assets/41920b26468921dfbcf3b71c79d1e96fb851cac8141c6f2fc5b7ad1c2ac3bf2b.png" alt="그림입니다.원본 그림의 이름: CLP00006434000c.bmp원본 그림의 크기: 가로 810pixel, 세로 468pixel"> </td></tr><tr> <td> (a) 지진구역 Ⅰ </td></tr><tr> <td> <img src="../../assets/dbf6e96c765dc09d6fe0da61187149abff85b2f369c1a09756739da6001bd3e9.png" alt="그림입니다.원본 그림의 이름: CLP00006434000b.bmp원본 그림의 크기: 가로 811pixel, 세로 468pixel"> </td></tr><tr> <td> (b) 지진구역 Ⅱ </td></tr></tbody></table>
 
@@ -288,7 +288,7 @@ $$
 
 <img src="../../assets/81ca4be3c2c3146323f8c1755b4ebdb709593abb9c746a5c82ac24bcfe844585.gif" alt="a_{i}">  : 해당깊이에 대해 보정한 수평방향가속도 (m/s2)  (기반면에서 <img src="../../assets/ba84038bb0bf505965ddf89e6bf3ff6c6f4e2ec2a29c9205569a6f1ed5b7db8b.gif" alt="S">, 지표면에서 <img src="../../assets/6b9bca3571634949918a6219eed1eddf35f72f5561969648b1e91923277530a3.gif" alt="F _{a}  CDOT S">를 적용하여 깊이에 따라 직선보간한 값)
 
-<img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S">  : 유효수평지반가속도 (g)
+$`\mathcal{S}`$  : 유효수평지반가속도 (g)
 
 <img src="../../assets/a08618292ae400f5df4b9925202618e4bad9a4405928e8660e85bb044e9b0136.gif" alt="F _{a}"> : 단주기 지반증폭계수 (KDS 17 10 00(표 4.2-8)로부터 구한 값)
 
@@ -302,7 +302,7 @@ $$
 
 <img src="../../assets/79643149398db970a0b20a8ec28e21d7a5fd331264c5f805bb1d6dbdad01a067.gif" alt="V  _{si}"> : 제 <img src="../../assets/8a69b808f366b84e43147f879fb41df8351c859da4fe366b5e386dc2ac3df102.gif" alt="i"> 번째 토층의 전단파속도 (m/s)
 
-<img src="../../assets/15f6c507d1645f8444e801c09c5852ae3a4ca17d0c7e4d60e6179c941d411684.gif" alt="H">  : 기반면의 깊이 (m)
+$`H`$  : 기반면의 깊이 (m)
 
 (다) 지반응답해석에 의한 방법
 

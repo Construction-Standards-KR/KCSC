@@ -74,7 +74,7 @@ captured_blocks_sha256: "9ebad666d74552ed294a562948e61e334161748114abb1719c1d4fd
 
 ·지반증폭계수(site coefficient): 기반암의 스펙트럼 가속도에 대한 지표면의 스펙트럼 가속도의 증폭비율
 
-·지진구역계수(seismic zone factor): 지진구역 I과 II의 암반지반(<img src="../../assets/bcba60129250c69618ed58c794595bfdfaed788491e6f58a70dc64cceac63711.gif" alt="KCSC image">) 상에서 평균재현주기 500년 지진의 유효지반가속도를 중력가속도 단위로 표현한 값
+·지진구역계수(seismic zone factor): 지진구역 I과 II의 암반지반($`S_1`$) 상에서 평균재현주기 500년 지진의 유효지반가속도를 중력가속도 단위로 표현한 값
 
 ·표준설계응답스펙트럼(standard design spectrum): 설계지진에 대한 5 % 감쇠비 단자유도 시스템의 설계응답스펙트럼
 
