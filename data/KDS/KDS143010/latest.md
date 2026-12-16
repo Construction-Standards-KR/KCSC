@@ -468,7 +468,7 @@ $$
 F_b = 0.66 F_y \tag{4.5-1}
 $$
 
-② 단, 휨부재 압축플랜지의 횡방향 비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 휨부재의 한계비지지길이 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">보다 작아야 한다. 여기서, <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">는 식 (4.5-2)와 식 (4.5-3) 중에서 작은 값으로 한다.
+② 단, 휨부재 압축플랜지의 횡방향 비지지길이 $`L_b`$는 휨부재의 한계비지지길이 $`L_c`$보다 작아야 한다. 여기서, $`L_c`$는 식 (4.5-2)와 식 (4.5-3) 중에서 작은 값으로 한다.
 
 $$
 L_c = \frac{200 b_f}{\sqrt{F_y}} \tag{4.5-2}
@@ -480,13 +480,13 @@ $$
 
 (2) 비조밀 단면
 
-① 플랜지는 비조밀요소이고 복부는 조밀요소인 압연형강의 경우에는 식 (4.5-4)를 적용한다. 단, 휨부재 압축플랜지의 횡방향 비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 (1)항에서 규정한 휨부재의 한계비지지길이 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">보다 작아야 한다.
+① 플랜지는 비조밀요소이고 복부는 조밀요소인 압연형강의 경우에는 식 (4.5-4)를 적용한다. 단, 휨부재 압축플랜지의 횡방향 비지지길이 $`L_b`$는 (1)항에서 규정한 휨부재의 한계비지지길이 $`L_c`$보다 작아야 한다.
 
 $$
 F_b = F_y \left[ 0.79 - 0.00076 \left( \frac{b_f}{2t_f} \right) \sqrt{F_y} \right] \tag{4.5-4}
 $$
 
-② 플랜지가 비조밀요소인 조립단면인 경우에는 식 (4.5-5)를 적용한다. 단, 휨부재 압축플랜지의 횡방향 비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 (1)항에서 규정한 휨부재의 한계비지지길이 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">보다 작아야 한다.
+② 플랜지가 비조밀요소인 조립단면인 경우에는 식 (4.5-5)를 적용한다. 단, 휨부재 압축플랜지의 횡방향 비지지길이 $`L_b`$는 (1)항에서 규정한 휨부재의 한계비지지길이 $`L_c`$보다 작아야 한다.
 
 $$
 F_b = F_y \left[ 0.79 - 0.00076 \left( \frac{b_f}{2t_f} \right) \sqrt{\frac{F_y}{k_c}} \right] \tag{4.5-5}
@@ -496,7 +496,7 @@ $$
 
 <img src="../../assets/1fe3c5f824785448f1576be261652d1260e076533d2df2b7529f6391a1df5137.gif" alt="KCSC image"> 인 경우, <img src="../../assets/3fd02dd7731d8a8a522333c35b97446dc9075a4ac1cb5f30975c581e3f43293c.gif" alt="KCSC image">
 
-③ ①항과 ②항의 적용범위를 벗어난 비조밀단면의 휨부재로서 횡비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">가 식 (4.5-2)의 한계비지지길이 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">보다 작은 경우에는 식 (4.5-6)을 적용한다.
+③ ①항과 ②항의 적용범위를 벗어난 비조밀단면의 휨부재로서 횡비지지길이 $`L_b`$가 식 (4.5-2)의 한계비지지길이 $`L_c`$보다 작은 경우에는 식 (4.5-6)을 적용한다.
 
 $$
 F_b = 0.6 F_y \tag{4.5-6}
@@ -560,7 +560,7 @@ $$
 
 (1) H형강
 
-H형강인 경우 비지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">에 대한 제한은 없다.
+H형강인 경우 비지지길이 $`L_b`$에 대한 제한은 없다.
 
 ① 조밀단면인 경우
 
@@ -600,7 +600,7 @@ $$
 
 ② 플랜지의 두께 $`t_p`$는 복부의 두께$`t_w`$의 2배 이하이어야 한다.
 
-③ 횡지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 식 (4.5-15)와 식 (4.5-16)의 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image"> 중 큰 값 이하이어야 한다.
+③ 횡지지길이 $`L_b`$는 식 (4.5-15)와 식 (4.5-16)의 $`L_c`$ 중 큰 값 이하이어야 한다.
 
 $$
 L_c = \left( 13,400 + 8,300 \frac{M_1}{M_2} \right) \frac{b}{F_y} \tag{4.5-15}

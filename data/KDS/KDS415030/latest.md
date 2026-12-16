@@ -146,7 +146,7 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 $`D`$ : 못의 지름
 
-<img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image"> : 목재의 비중
+$`G`$ : 목재의 비중
 
 (3)경사못접합부를 사용하는 경우 표 4.4-2의 기준허용내력에 <img src="../../assets/0f73b5d7a7d68772d8283a67178ab6109e935f175fac027a2c26e0ed34bf5647.gif" alt="KCSC image">＝0.67의 경사못계수를 곱하며 이 경우에는 습윤계수 <img src="../../assets/79b3890993b915ec71f7bd24affcae87bc883daf7488f6ed90a94c92176779da.gif" alt="KCSC image">을 적용할 수 없다.
 

@@ -814,7 +814,7 @@ $$
 L_{pd} = \left[ 0.17 + 0.10 \left( \frac{M_1}{M_2} \right) \right] \left( \frac{E}{F_y} \right) r_y \ge 0.10 \left( \frac{E}{F_y} \right) r_y \tag{4.6.3.1-2}
 $$
 
-원형 혹은 정방형 단면의 부재 및 약축에 대해 휨을 받는 보의 경우 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">에 대한 제한이 없다.
+원형 혹은 정방형 단면의 부재 및 약축에 대해 휨을 받는 보의 경우 $`L_b`$에 대한 제한이 없다.
 
 (3) 보의 횡지지재는  KDS 14 31 10(식 (4.5-7)과 식 (4.5-8))을 만족해야 한다. 여기서, <img src="../../assets/7363c34a50d8d04c9bc4f2629da90d4cbcdd4fe48e383db99ff734bdd0be63a0.gif" alt="KCSC image"> 이고, <img src="../../assets/41e7021bcadd69d53bb383a09cd76959eca1262a83c0a46258c90fde222e1e03.gif" alt="KCSC image">이다.
 
@@ -1020,7 +1020,7 @@ $$
 
 (2) 링크 단부 횡지지재의 소요강도는 <img src="../../assets/5c9784885a6b9c18f8c35face75807d7e59fe7fe00756a0e9de2568000e806b3.gif" alt="KCSC image">로 산정한다. 여기서, <img src="../../assets/0f1edb243dd4dd1df21e953e7352118708b3005e37396463a36dcc1ba21640b5.gif" alt="KCSC image">는 플랜지중심 사이의 거리, <img src="../../assets/7363c34a50d8d04c9bc4f2629da90d4cbcdd4fe48e383db99ff734bdd0be63a0.gif" alt="KCSC image"> 이다.
 
-(3) 횡지지재의 소요강성은 KDS 14 31 10(식 (4.5-8))을 만족해야 한다. 여기서, <img src="../../assets/7363c34a50d8d04c9bc4f2629da90d4cbcdd4fe48e383db99ff734bdd0be63a0.gif" alt="KCSC image">,<img src="../../assets/41e7021bcadd69d53bb383a09cd76959eca1262a83c0a46258c90fde222e1e03.gif" alt="KCSC image">이고 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 링크길이이다.
+(3) 횡지지재의 소요강성은 KDS 14 31 10(식 (4.5-8))을 만족해야 한다. 여기서, <img src="../../assets/7363c34a50d8d04c9bc4f2629da90d4cbcdd4fe48e383db99ff734bdd0be63a0.gif" alt="KCSC image">,<img src="../../assets/41e7021bcadd69d53bb383a09cd76959eca1262a83c0a46258c90fde222e1e03.gif" alt="KCSC image">이고 $`L_b`$는 링크길이이다.
 
 #### 4.8.5 가새 및 링크외부보
 
@@ -1272,7 +1272,7 @@ $$
 
 ##### 4.10.3.7 수직 경계부재의 강성
 
-(1) 웨브의 면에 직각인 축에 대한 수직경계요소의 단면2차모멘트 <img src="../../assets/8c15781563624fa0a9db7a0c06b426bb35471d2d3d1a329fa35a9629adff3375.gif" alt="KCSC image">는 <img src="../../assets/09e7bfd292e0a243e70551c8f9ad7166b6f2c963ae904dc9163e669af78d44df.gif" alt="KCSC image"> 이상되어야 한다.
+(1) 웨브의 면에 직각인 축에 대한 수직경계요소의 단면2차모멘트 $`\bar{I}_c`$는 <img src="../../assets/09e7bfd292e0a243e70551c8f9ad7166b6f2c963ae904dc9163e669af78d44df.gif" alt="KCSC image"> 이상되어야 한다.
 
 ## 부록
 

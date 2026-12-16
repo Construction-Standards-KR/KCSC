@@ -288,7 +288,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/f996dcd5774b47f51b098119dfccce4b250ef13420fdfda0ee56faac76ad9c5e.gif" alt="KCSC image"> : 전단항복강도, MPa
 
-● <img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브의 항복강도, $`F_x`$와 스티프너의 항복강도, $`F_{\mu s}`$ 중 작은 값, MPa
+● $`F_{\mu\omega}`$ : 보 웨브의 항복강도, $`F_x`$와 스티프너의 항복강도, $`F_{\mu s}`$ 중 작은 값, MPa
 
 ● <img src="../../assets/1b75b92c866d2374e4c312e72df96ca506110bb4387ed11f7fc0283576cc25a5.gif" alt="KCSC image"> : 초기전단탄성계수, MPa
 
@@ -304,13 +304,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/53e24edc80d58a8b1622aaf19f4c114d0d87d73a33190710282d2dcd78a91b2f.gif" alt="KCSC image"> : 지지될 요소와 평행한 중립축에 대한 중간 스티프너를 포함한 다중지지판 요소의 단면2차모멘트, mm4
 
-● <img src="../../assets/8bc1938574f26cede22b41bc25f5e6223bd2e4610ccb31ae14a7fd54c8b94b7c.gif" alt="KCSC image">, <img src="../../assets/9424bb1c56e48d85c3c5a643a1f0c846356b9efe0e09c53365e506b6e39c3c83.gif" alt="KCSC image"> : 주축에 대한 전체 단면의 단면2차모멘트, mm4
+● $`I_y`$, $`I_z`$ : 주축에 대한 전체 단면의 단면2차모멘트, mm4
 
 ● <img src="../../assets/ddc8a5517b93e2d3c3d1673df526fca7f3d49faaeaa1a8cc18f73533efe27338.gif" alt="KCSC image"> : 강축과 약축에 대한 전체 단면의 단면상승모멘트, mm4
 
-● <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image"> : 단면 압축요소의 y축에 대한 단면2차모멘트, mm4
+● $`I_{yc}`$ : 단면 압축요소의 y축에 대한 단면2차모멘트, mm4
 
-● <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image"> : 생브낭 비틀림상수, mm4
+● $`J`$ : 생브낭 비틀림상수, mm4
 
 ● $`K'`$ : 유효길이계수
 
@@ -322,9 +322,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/8fcefeaa96d3dd960ac09ad851e3064c7a8192a490c2556684295b77d51f8da1.gif" alt="KCSC image"> : 비틀림에 대한 유효길이계수
 
-● <img src="../../assets/9c3d1872c96e640bc6d4202dd9b8e47759b0226b18e3b4499727fa96369d30c7.gif" alt="KCSC image"> : $`x`$축 휨에 대한 유효길이계수
+● $`K_r`$ : $`x`$축 휨에 대한 유효길이계수
 
-● <img src="../../assets/e3bb80d0d303af6c3f5c8803ef4840ca80114dffa140a52d4c2bd84458c35ee3.gif" alt="KCSC image"> : $`y`$축 휨에 대한 유효길이계수
+● $`K_x`$ : $`y`$축 휨에 대한 유효길이계수
 
 ● $`L`$ : 단순보의 경우 전체경간, 연속보의 경우 변곡점 사이의 거리, 캔틸레버보의 경우 길이의 2배, mm
 
@@ -332,7 +332,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`L`$ : 활하중, N
 
-● <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image"> : 휨면에 대한 실제 비지지길이, mm
+● $`L_b`$ : 휨면에 대한 실제 비지지길이, mm
 
 ● $`L_r`$ : 지붕활하중, N
 
@@ -1456,7 +1456,7 @@ $$
 
 = <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">(단부 지점 수직스티프너의 경우), mm2
 
-<img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브 항복강도, $`F_x`$ 또는 수직스티프너 항복강도, $`F_{\mu s}`$ 중 작은 값, MPa
+$`F_{\mu\omega}`$ : 보 웨브 항복강도, $`F_x`$ 또는 수직스티프너 항복강도, $`F_{\mu s}`$ 중 작은 값, MPa
 
 $`A_b`$ : <img src="../../assets/e0a72017778afadb1d10eae13d02016c76cfff53360ff746c0386c1a041e9dea.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
 
@@ -2156,7 +2156,7 @@ $$
 
 $`L`$ : 부재의 비지지길이, mm
 
-<img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image"> : 전체단면을 적용하여 웨브에 평행한 전체단면의 무게중심축에 대한 단면의 압축부분의 단면 2차모멘트(단면 압축요소의 y축에 대한 단면2차모멘트), mm4
+$`I_{yc}`$ : 전체단면을 적용하여 웨브에 평행한 전체단면의 무게중심축에 대한 단면의 압축부분의 단면 2차모멘트(단면 압축요소의 y축에 대한 단면2차모멘트), mm4
 
 $`C_s`$ : 1.0(도심의 전단중심 측에 압축을 발생시키는 모멘트에 대해)
 
@@ -2206,7 +2206,7 @@ $`d`$ : 단면의 춤, mm
 
 <img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심에서 주 x-축을 따라 도심까지의 거리(음수), mm
 
-<img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image"> : 단면의 생브낭 비틀림 상수, mm6
+$`J`$ : 단면의 생브낭 비틀림 상수, mm6
 
 $`C_\omega`$ : 단면의 뒤틀림 상수, mm6
 
@@ -2456,7 +2456,7 @@ $`P_n`$ : 4.4.2에 따라 산정된 공칭축강도, N
 
 <img src="../../assets/196210f3b1689f595a914b9a34054bbadd334ab8e38984c68457e71c6ae38d28.gif" alt="KCSC image"> : 휨축에 대한 비저감 전단면의 관성모멘트, mm4
 
-<img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image"> : 휨 평면내의 실제 비지지길이, mm
+$`L_b`$ : 휨 평면내의 실제 비지지길이, mm
 
 <img src="../../assets/d2fc031558c79b3eb6bac9a58e05c4da4c99fa37e03a789bfec0ec0c5c48b330.gif" alt="KCSC image"> : 휨 평면내의 유효 길이 계수
 
@@ -2544,7 +2544,7 @@ $`\alpha`$ : 계수
 
 영(0) (보강 립이 없는 단면의 경우)
 
-<img src="../../assets/8bc1938574f26cede22b41bc25f5e6223bd2e4610ccb31ae14a7fd54c8b94b7c.gif" alt="KCSC image"> : 웨브에 수직인 중심축에 대한 ㄷ형강 단면 2차모멘트, mm4
+$`I_y`$ : 웨브에 수직인 중심축에 대한 ㄷ형강 단면 2차모멘트, mm4
 
 계수하중의 세기, <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 계수집중하중 또는 반력의 크기를 지압길이로 나누어 산정한다. 등분포하중을 받는 보의 경우, <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 등분포계수하중 세기의 3배 크기로 한다. 집중하중 또는 반력의 지압길이가 용접간격 s보다 작을 경우, 하중 또는 반력에 가장 가까운 용접 또는 접합부 소요강도, $`P_u`$는 다음 식에 의하여 산정한다.
 
@@ -2628,7 +2628,7 @@ $`d`$ : 채널 춤, mm
 
 <img src="../../assets/ddc8a5517b93e2d3c3d1673df526fca7f3d49faaeaa1a8cc18f73533efe27338.gif" alt="KCSC image"> : 웨브에 평행한 중심축과 수직인 중심축대한 전체 단면의 단면상승이차모멘트, mm4
 
-<img src="../../assets/8bc1938574f26cede22b41bc25f5e6223bd2e4610ccb31ae14a7fd54c8b94b7c.gif" alt="KCSC image"> : 웨브에 수직인 중심축에 대한 전체 단면의 단면2차모멘트, mm4
+$`I_y`$ : 웨브에 수직인 중심축에 대한 전체 단면의 단면2차모멘트, mm4
 
 (4) 가새는 구조부재와의 부착점에서 국부 클리플링을 방지하도록 설계하여야 한다. 중간가새 지점과 단부에서 양쪽 플랜지의 횡변위에 대하여 단면을 효과적으로 구속시키는 방법으로 가새를 설치 및 부착하여야 한다.
 

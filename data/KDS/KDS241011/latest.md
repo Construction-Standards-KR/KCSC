@@ -918,13 +918,13 @@ $`E`$   = 탄성계수(MPa); 등가폭(mm); 1차륜이 분포하는 바닥판의
 
 $`I`$   = 단면 2차 모멘트(mm4) (4.5.3.3.(2)) (4.6.3.1)
 
-<img src="../../assets/8c15781563624fa0a9db7a0c06b426bb35471d2d3d1a329fa35a9629adff3375.gif" alt="KCSC image">   = 기둥의 단면 2차 모멘트(mm4) (4.6.6)
+$`\bar{I}_c`$   = 기둥의 단면 2차 모멘트(mm4) (4.6.6)
 
 $`I_a`$   = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4) (4.6.6)
 
 $`I_p`$   = 극관성모멘트(mm4) (4.6.3.1)
 
-<img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">   = 생 베낭(St. Venant) 비틀림상수(mm4) (4.6.3.1)
+$`J`$   = 생 베낭(St. Venant) 비틀림상수(mm4) (4.6.3.1)
 
 $`K'`$  = 기둥의 유효 길이계수; 아치 리브의 유효길이 계수; 시공방법에 따른 상수;(4.5.3.3 (2)) (4.6.6) (4.5.3.3 (3)) (4.6.3.1)
 
@@ -934,7 +934,7 @@ $`L`$   =바닥판 지간장(m); 종방향 단부보 지간(m); 보의 지간장
 
 <img src="../../assets/d2dda4945c56f0f38f6245ef7e34f50a18624522af50fb8e63b13835e3638123.gif" alt="KCSC image"> = 원호지간(mm) (4.6.1.2 (4))
 
-<img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image">  = 기둥의 브레이싱이 되지 않은 길이(mm) (4.6.6)
+$`L_c`$  = 기둥의 브레이싱이 되지 않은 길이(mm) (4.6.6)
 
 <img src="../../assets/aa0d6269e560e62284aeb384f5f3132c60686d3ede3ca5a8e7834b067745ad9a.gif" alt="KCSC image">  = 들보 혹은 다른 구속 부재의 지지점간의 거리(mm) (4.6.6)
 
@@ -1580,7 +1580,7 @@ $`D`$  = 차로 당 분배 폭(mm)
 
 $`I_p`$  = 극관성 모멘트(mm4)
 
-<img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">  = 생 베낭 비틀림상수(mm4)
+$`J`$  = 생 베낭 비틀림상수(mm4)
 
 $`K'`$  = 시공방법에 따른 상수
 
@@ -1700,7 +1700,7 @@ $`e`$ = 각 거더의 무게중심으로부터 설계트럭과 설계차선하�
 
 ② 기본설계에서는 <img src="../../assets/587bb5c1f049dda4681ee7ac4b282e602b3e32b0dcaeacb56eb2a306d5a67f3f.gif" alt="KCSC image"> 항을 1.0으로 취할 수 있다.
 
-③ 다중보 바닥판에 사용되는 콘크리트 박스거더에 대해서 $`I`$값이나 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">값이 표 4.6-8의 적용범위를 벗어날 경우, 전단력에 대한 분배계수를 모멘트에 대한 경우와 동일하게 취급할 수 있다.
+③ 다중보 바닥판에 사용되는 콘크리트 박스거더에 대해서 $`I`$값이나 $`J`$값이 표 4.6-8의 적용범위를 벗어날 경우, 전단력에 대한 분배계수를 모멘트에 대한 경우와 동일하게 취급할 수 있다.
 
 <table><caption>표 4.6-8 내측거더에서 전단력 계산을 위한 차로당 활하중 분배</caption><tbody><tr> <td> 상부구조의 형태 </td> <td> 표 4.6.3의 적용단면 </td> <td> 한개 재하차로 </td> <td> 두개 이상 재하차로 </td> <td> 적용 범위 </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판을 지지하는 강재거더 또는 T형 및 더블 T형 단면 콘크리트 거더 </td> <td rowspan="2"> a, e, k 그리고 일체로 거동하게 서로 경우 i, j 적용 </td> <td>  <img src="../../assets/10b047eb1ced5600636929b2fbd8d66d32e018a00ee99b0cfd2757378d72de67.gif" alt="KCSC image"> </td> <td> <img src="../../assets/995b2f62806e50cc7be07f25d0f2d4767dedc81f73e1767512a85d375ad750fb.gif" alt="KCSC image"> <img src="../../assets/4806b2f0cfb660ae73fb2f3e438ae00098cb80e5f4def9ab848b693b22162937.gif" alt="KCSC image"> </td> <td> 1100 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 4900 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 73000 110 ≤ <img src="../../assets/61cc205b68422ae6d189b23ccfb54e7c8b6c9fa19e875e317591480aff3f3c32.gif" alt="KCSC image"> ≤ 300   <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≥ 4 </td></tr><tr> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> = 3 </td></tr><tr> <td> 콘크리트 다중 박스거더,  박스 단면 </td> <td> d </td> <td>  <img src="../../assets/d5a05761dde1d604910f1a309e590a5615c7ec62ba2c898dc59268b23cfb5fd2.gif" alt="KCSC image"> </td> <td>  <img src="../../assets/475086f73db034a067d2e6507363e8f30a960414d980f7b5eed95a7be0a71914.gif" alt="KCSC image">  </td> <td> 1800 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 4000 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 73000 890 ≤ <img src="../../assets/e880235822942fa2cccfd48b9366a667464437bcf413b80af3783f3a71d5d7b5.gif" alt="KCSC image"> ≤2800 <img src="../../assets/cecb5d7b3cd024cfa00ba9a39087802efd3074d69f9caa81065cdc574b150638.gif" alt="KCSC image"> ≥ 3  </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판을 지지하는 일련의 콘크리트 단일 박스거더 </td> <td rowspan="2"> b, c </td> <td> <img src="../../assets/963fbc04b3a4975771e99710c215d2c9f676db2819627c216a67275fbc9855cd.gif" alt="KCSC image"> </td> <td> <img src="../../assets/34158693608d6686cbebf4a68921da7bdb6be0d3a85fb3875e8d869f9a824c20.gif" alt="KCSC image"> </td> <td> 1800 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 5500 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 43000 450 ≤ <img src="../../assets/e880235822942fa2cccfd48b9366a667464437bcf413b80af3783f3a71d5d7b5.gif" alt="KCSC image"> ≤ 1700 <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≥ 3  </td></tr><tr> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> S &gt; 5500 </td></tr><tr> <td> 다중보 바닥판을 지지하는 콘크리트 박스거더 </td> <td> f, g </td> <td> <img src="../../assets/16198abe6b6ee521aaa8a31d17daaf57c38949116a2daae0911efc7bdc9e22d7.gif" alt="KCSC image">  </td> <td> <img src="../../assets/357014ce2de476d1c83cd117fa98ad5c98893ca310a5fa450ced29353e998db3.gif" alt="KCSC image"> <img src="../../assets/7411b2dda03746c58fdd773dce770977b911bc2bf08a44b403023b20d16e1a42.gif" alt="KCSC image"> </td> <td> 900 ≤ <code>i</code> ≤ 1500 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 37000 5 ≤ <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≤ 20 <img src="../../assets/7941a5f89d7bef120690d57649905fc4a482f8c91f11d8f7ac5abf4106997850.gif" alt="KCSC image">  </td></tr><tr> <td> 다중보 바닥판에 사용된 박스거더 외의 콘크리트 거더 </td> <td> h 그리고 접합면에서 상대수직변위가 일어나지 않을 정도로 연결된 경우 i, j 적용 </td> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> N/A </td></tr><tr> <td> 강 격자 바닥판을 지지하는 강재 거더 </td> <td> a </td> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> N/A </td></tr><tr> <td> 콘크리트 바닥판을 지지하는 강재 다중 박스거더  </td> <td> b, c </td> <td colspan="3"> 표 4.6.4의 규정 적용 </td></tr></tbody></table>
 
@@ -1822,15 +1822,15 @@ $`K'`$ = 기둥의 유효길이계수
 
 (5) 다음 사항들을 그림 4.6-5, 그림 4.6-6과 함께 고려할 수 있다.
 
-① 기둥 지점이 기초나 지반에 의해 지지되고 있으나 완전히 강결되어 있지 않을 때, <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">값은 이론적으로 무한히 큰 값을 가진다. 그러나 실제적으로 마찰없는 활절로 설계된 경우를 제외하고는 실제 설계에서는 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">값을 10 으로 취할 수 있다. 만약 기둥의 끝이 적절히 설계된 기초에 완전히 강결되었다면 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">값을 1로 취할 수 있으며, 해석에 의해 검증된다면 이보다 더 작은 값을 사용할 수 있다.
+① 기둥 지점이 기초나 지반에 의해 지지되고 있으나 완전히 강결되어 있지 않을 때, $`G`$값은 이론적으로 무한히 큰 값을 가진다. 그러나 실제적으로 마찰없는 활절로 설계된 경우를 제외하고는 실제 설계에서는 $`G`$값을 10 으로 취할 수 있다. 만약 기둥의 끝이 적절히 설계된 기초에 완전히 강결되었다면 $`G`$값을 1로 취할 수 있으며, 해석에 의해 검증된다면 이보다 더 작은 값을 사용할 수 있다.
 
-② 그림 4.6-5, 그림 4.6-6을 이용하여 K를 구할 경우, 모든 절점들은 강결되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.6-13과 같이 수정할 필요가 있다. 즉 상대 강성비인 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">값 산정 시, 실제 거더길이 <img src="../../assets/aa0d6269e560e62284aeb384f5f3132c60686d3ede3ca5a8e7834b067745ad9a.gif" alt="KCSC image">대신에 수정 거더길이 <img src="../../assets/1aae9d5e62a61eb8f3ac520e146909b5b13c396e217992331753bce0c1ed48aa.gif" alt="KCSC image">을 적용한다.
+② 그림 4.6-5, 그림 4.6-6을 이용하여 K를 구할 경우, 모든 절점들은 강결되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.6-13과 같이 수정할 필요가 있다. 즉 상대 강성비인 $`G`$값 산정 시, 실제 거더길이 <img src="../../assets/aa0d6269e560e62284aeb384f5f3132c60686d3ede3ca5a8e7834b067745ad9a.gif" alt="KCSC image">대신에 수정 거더길이 <img src="../../assets/1aae9d5e62a61eb8f3ac520e146909b5b13c396e217992331753bce0c1ed48aa.gif" alt="KCSC image">을 적용한다.
 
 <table><caption>표 4.6-13 거더의 수정길이 <code>L_e'</code></caption><tbody><tr> <td> 원단의 경계조건 </td> <td> 브레이싱이 설치된 뼈대구조 </td> <td> 브레이싱이 없는 뼈대구조 </td></tr><tr> <td> 고정단 </td> <td> <code>0.5 L_e</code> </td> <td> 1.5<code>L_2</code> </td></tr><tr> <td> 힌지단 </td> <td> <code>L_2/1.5</code> </td> <td> 2.0<code>L_2</code> </td></tr></tbody></table>
 
 ③ 기초와 일체로 시공된 기둥의 유효길이계수 계산 시에는 기초의 고정성(fixity)을 적절히 평가하여야 한다. 일반적으로 다음과 같은 값을 사용할 수 있다.
 
-조건                                   <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">
+조건                                   $`G`$
 
 암반에 정착된 기초                             1.5
 
