@@ -46,43 +46,43 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 $`A_e`$  : 유효순단면적
 
-<img src="../../assets/f217cb9b9e82993b955926dcf6a607ff3b3c56ef051c7594a3e17d19b51b1d4a.gif" alt="KCSC image"> : 용접의 영향을 받는 구간의 유효순단면적
+$`A_{e\omega:}`$ : 용접의 영향을 받는 구간의 유효순단면적
 
 $`A_a`$  : 요소의 전단면적
 
-<img src="../../assets/efd837ff8bcc6311f6a66189818538d42c4ffd9ca6b2cf95e460c07d82820283.gif" alt="KCSC image">  : 요소의 전단면적 중 압축을 받는 면적
+$`A_{ac}`$  : 요소의 전단면적 중 압축을 받는 면적
 
 $`A_n`$  : 웨브 또는 봉의 순단면적,  파이프 또는 강관의 순단면적
 
 $`A_v`$  : 전단면적
 
-<img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image"> : 용접의 영향을 받은 구간의 단면적, 웨브 또는 봉 면적 중 용접의 영향을 받은 면적,
+$`A_{\omega:}`$ : 용접의 영향을 받은 구간의 단면적, 웨브 또는 봉 면적 중 용접의 영향을 받은 면적,
 
 전단면적에서 용접의 영향을 받은 부분,
 
 파이프 또는 강관의 면적 중 용접의 영향을 받은 면적
 
-<img src="../../assets/ae61e09159bb7762e4300e8debaf6e4a61dc0ead8b1eba2f69077bff7536a428.gif" alt="KCSC image"> : 용접의 영향을 받은 구간 중 압축을 받는 면적
+$`A_{\omega:c}`$ : 용접의 영향을 받은 구간 중 압축을 받는 면적
 
 $`D`$   : 봉의 지름
 
-<img src="../../assets/5cd488b0e1247c48b77f357870d2ff5675aa794bb35346afacb1c438439ae834.gif" alt="KCSC image">  : 파이프 혹은 강관의 외경
+$`D_0`$  : 파이프 혹은 강관의 외경
 
 $`D_i`$  : 파이프 혹은 강관의 내경
 
-<img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">  :  휨압축하중을 받는 요소의 응력
+$`F_b`$  :  휨압축하중을 받는 요소의 응력
 
-<img src="../../assets/b1fca89ed1daf67a19cdc033cc117ebf7c24e5aeb72bda378fcc2ffe3fd2771a.gif" alt="KCSC image">  : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않은 부재에 대하여 계산된 휨압축응력
+$`F_{b0}`$  : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않은 부재에 대하여 계산된 휨압축응력
 
-<img src="../../assets/c02238da25d645f651cb1f9b80563a8dc1e798d9f29ee81c4f5078a248acb833.gif" alt="KCSC image"> : 요소의 단면 전체가 용접의 영향을 받은 부재에 대하여 계산된 휨압축응력
+$`F_{b\omega}`$ : 요소의 단면 전체가 용접의 영향을 받은 부재에 대하여 계산된 휨압축응력
 
 $`F_c`$  : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않는 부재에 균일 압축 하중이 작용할 경우 계산된 응력, 균일압축하중을 받는 요소의 응력
 
-<img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image"> : 요소의 단면 전체가 용접의 영향을 받은 부재에 균일 압축하중이 작용할 경우 계산된 응력
+$`F_{c\omega}`$ : 요소의 단면 전체가 용접의 영향을 받은 부재에 균일 압축하중이 작용할 경우 계산된 응력
 
-<img src="../../assets/d9a6a95f43e86ab034d48e7215c2426f6da67cd049797cf6c6f11f5ba9be08cc.gif" alt="KCSC image"> : 단면의 어느 부분도 용접의 영향을 받지 않은 경우의 전단응력
+$`F_{so}`$ : 단면의 어느 부분도 용접의 영향을 받지 않은 경우의 전단응력
 
-<img src="../../assets/f71a007891ff9d166ad20a3f4f33efffdfc0c4bf558ca3343303e1f88ea251ca.gif" alt="KCSC image"> : 전체 단면이 용접의 영향을 받은 경우의 전단응력
+$`F_{sw}`$ : 전체 단면이 용접의 영향을 받은 경우의 전단응력
 
 $`I_{\bar{j}}`$   : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트
 
@@ -102,9 +102,9 @@ $`S_{\underline{v}}`$  : $`x`$축의 단면계수
 
 $`\bar{Z}`$   : 소성단면계수
 
-<img src="../../assets/79535c88d308d90a4fd7f42c12f84023520bd685bd2407ec61abed64f9ba1bd6.gif" alt="KCSC image">  : 웨브의 순 높이와 스티프너들 사이의 간격 중 작은 값
+$`a_1`$  : 웨브의 순 높이와 스티프너들 사이의 간격 중 작은 값
 
-<img src="../../assets/a5c88d2408bce1d946de20d6c1a318512ddf191fbba2b2be9a801ad439d8267f.gif" alt="KCSC image">  : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 값
+$`a_2`$  : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 값
 
 $`b`$   : 지지되지 않은 단부에서 지지요소의 두께 중간까지의 거리
 
@@ -112,13 +112,13 @@ $`c`$   : 중심축에서 압축연단까지의 거리
 
 $`C_c`$   : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
 
-<img src="../../assets/b9b205dc4acb6eaac2e116d2f981c48b3b42ed9a0731bf78e84fd4f3776d0953.gif" alt="KCSC image">  : 균일압축하중을 받는 요소의 중심선에서 단면중심축까지의 거리
+$`c_{ci}`$  : 균일압축하중을 받는 요소의 중심선에서 단면중심축까지의 거리
 
-<img src="../../assets/cf30675a347d1796606785e316eeb4dc8ff61ed2ed62c1ed25e811a40b4c36af.gif" alt="KCSC image">  : 단면중심축에서부터 균일압축을 받는 요소의 최단부까지의 거리
+$`c_{cs}`$  : 단면중심축에서부터 균일압축을 받는 요소의 최단부까지의 거리
 
-<img src="../../assets/9844710302562ae536999ee41430a25acd5602a1cfd90c1d216b4db172e60eef.gif" alt="KCSC image">  : 휨압축 하중을 받는 요소의 압축연단에서 단면중심축까지의 거리
+$`c_{cw}`$  : 휨압축 하중을 받는 요소의 압축연단에서 단면중심축까지의 거리
 
-<img src="../../assets/491d10b17120f573fb5eea9637794d2e0f60729417f16736d91128349fa59e9b.gif" alt="KCSC image">   : 중심축에서 반대편 연단까지의 거리
+$`c_0`$   : 중심축에서 반대편 연단까지의 거리
 
 $`d`$   : 보의 춤, 휨 거동시 단면의 강봉 치수
 
@@ -140,9 +140,9 @@ $`\lambda`$    : 기둥 세장비
 
 (1) 소요강도와 강도설계는 KDS 41 12 00에 따른다. 단 구조 부재와 접합부의 소요강도는 탄성해석으로 산정한다.
 
-(2) 부재설계시 설계기준 전단 및 압축 재료강도는 인장항복강도 <img src="../../assets/428e33cd6f4c833408f160f94b3d52fb6123198c4c5246ccb3077e1c563218f3.gif" alt="KCSC image">로부터 표 1.6-1에 따라 결정한다.
+(2) 부재설계시 설계기준 전단 및 압축 재료강도는 인장항복강도 $`F_{iy}`$로부터 표 1.6-1에 따라 결정한다.
 
-<table><caption>표 1.6-1 설계기준 전단 및 압축 재료강도</caption><tbody><tr> <td colspan="2"> 설계기준 재료강도 </td> <td> 값 </td></tr><tr> <td colspan="2"> 전단항복강도 <img src="../../assets/c1d9cb8a4986b428438133a408d344a4a532ad5a3efe6396e5143d633544c126.gif" alt="KCSC image"> </td> <td> 0.6<img src="../../assets/428e33cd6f4c833408f160f94b3d52fb6123198c4c5246ccb3077e1c563218f3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 전단극한강도 <img src="../../assets/079d3aa5a6568f64638178d8c7aaa3e26e77a7786acd92ca794ccf1a2a2479d4.gif" alt="KCSC image"> </td> <td> 0.6<img src="../../assets/0fdb5ea24dcfd8f72d7aefecf6d677680cd85e0025f8332ca20f698459fe0a95.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 압축항복강도 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image"> </td> <td> 비용접-H 템퍼재료 </td> <td> 0.9<img src="../../assets/428e33cd6f4c833408f160f94b3d52fb6123198c4c5246ccb3077e1c563218f3.gif" alt="KCSC image"> </td></tr><tr> <td> 나머지 모든 재료 </td> <td> <img src="../../assets/428e33cd6f4c833408f160f94b3d52fb6123198c4c5246ccb3077e1c563218f3.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 1.6-1 설계기준 전단 및 압축 재료강도</caption><tbody><tr> <td colspan="2"> 설계기준 재료강도 </td> <td> 값 </td></tr><tr> <td colspan="2"> 전단항복강도 <code>F_{sy}</code> </td> <td> 0.6<code>F_{iy}</code> </td></tr><tr> <td colspan="2"> 전단극한강도 <code>F_{su}</code> </td> <td> 0.6<code>F_{iu}</code> </td></tr><tr> <td rowspan="2"> 압축항복강도 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image"> </td> <td> 비용접-H 템퍼재료 </td> <td> 0.9<code>F_{iy}</code> </td></tr><tr> <td> 나머지 모든 재료 </td> <td> <code>F_{iy}</code> </td></tr></tbody></table>
 
 (3) 안정성 설계는 4.6에 따른다.
 
@@ -176,9 +176,9 @@ $$
 
 $`F_c`$    : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않는 부재에 균일 압축 하중이 작용할 경우 1.6.5(1)①이나 ② 에 따라 계산된 응력으로, 용접되지 않은 재료의 좌굴계수(표 1.6-2와 표 1.6-3)와 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 사용해야 함.
 
-<img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image">   : 요소의 단면 전체가 용접의 영향을 받은 부재에 균일 압축하중이 작용할 경우 1.6.5(1)①이나 ② 에 따라 계산된 응력으로 용접의 영향을 받은 구간에 해당하는 좌굴계수(표 1.6-3)와 <img src="../../assets/1609d3ce4c9103c53b3d082775717295d9e3090c7b2126acb765702a7b9be39d.gif" alt="KCSC image">를 사용해야 하며, 요소의 단면을 따라 용접이 된 경우(transversely welded)에 <img src="../../assets/b42051fe6e3ef9ac49f49bf76afca5360742cf5544a64a1c0b2787f7b09e62ce.gif" alt="KCSC image">일때는 <img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image"> 대신 <img src="../../assets/9258770d4b634924fc180736f9f5e74a68502fcb7b8a0d2a9d81f20fa5a2ff68.gif" alt="KCSC image">를 사용함.
+$`F_{c\omega}`$   : 요소의 단면 전체가 용접의 영향을 받은 부재에 균일 압축하중이 작용할 경우 1.6.5(1)①이나 ② 에 따라 계산된 응력으로 용접의 영향을 받은 구간에 해당하는 좌굴계수(표 1.6-3)와 <img src="../../assets/1609d3ce4c9103c53b3d082775717295d9e3090c7b2126acb765702a7b9be39d.gif" alt="KCSC image">를 사용해야 하며, 요소의 단면을 따라 용접이 된 경우(transversely welded)에 <img src="../../assets/b42051fe6e3ef9ac49f49bf76afca5360742cf5544a64a1c0b2787f7b09e62ce.gif" alt="KCSC image">일때는 $`F_{c\omega}`$ 대신 <img src="../../assets/9258770d4b634924fc180736f9f5e74a68502fcb7b8a0d2a9d81f20fa5a2ff68.gif" alt="KCSC image">를 사용함.
 
-<img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 용접의 영향을 받은 구간의 단면적
+$`A_{\omega:}`$   : 용접의 영향을 받은 구간의 단면적
 
 $`A_a`$    : 요소의 전단면적
 
@@ -232,17 +232,17 @@ $$
 
 여기서,
 
-<img src="../../assets/b1fca89ed1daf67a19cdc033cc117ebf7c24e5aeb72bda378fcc2ffe3fd2771a.gif" alt="KCSC image">    : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않은 부재에 대하여 1.6.5(2)①이나 ②에 따라 계산된 휨압축응력으로, 용접되지 않은 재료의 좌굴계수(표 1.6-2와 표 1.6-3)와 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 사용해야 함.
+$`F_{b0}`$    : 요소의 단면 중 어느 부분도 용접의 영향을 받지 않은 부재에 대하여 1.6.5(2)①이나 ②에 따라 계산된 휨압축응력으로, 용접되지 않은 재료의 좌굴계수(표 1.6-2와 표 1.6-3)와 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 사용해야 함.
 
-<img src="../../assets/c02238da25d645f651cb1f9b80563a8dc1e798d9f29ee81c4f5078a248acb833.gif" alt="KCSC image">   : 요소의 단면 전체가 용접의 영향을 받은 부재에 대하여 1.6.5(2)①이나② 에 따라 계산된 휨압축응력으로, 용접의 영향을 받은 구간에 해당하는 좌굴계수표 1.6-2와 <img src="../../assets/1609d3ce4c9103c53b3d082775717295d9e3090c7b2126acb765702a7b9be39d.gif" alt="KCSC image">를 사용해야 함.
+$`F_{b\omega}`$   : 요소의 단면 전체가 용접의 영향을 받은 부재에 대하여 1.6.5(2)①이나② 에 따라 계산된 휨압축응력으로, 용접의 영향을 받은 구간에 해당하는 좌굴계수표 1.6-2와 <img src="../../assets/1609d3ce4c9103c53b3d082775717295d9e3090c7b2126acb765702a7b9be39d.gif" alt="KCSC image">를 사용해야 함.
 
-<img src="../../assets/ae61e09159bb7762e4300e8debaf6e4a61dc0ead8b1eba2f69077bff7536a428.gif" alt="KCSC image">  : 용접의 영향을 받은 구간 중 압축을 받는 면적
+$`A_{\omega:c}`$  : 용접의 영향을 받은 구간 중 압축을 받는 면적
 
-<img src="../../assets/efd837ff8bcc6311f6a66189818538d42c4ffd9ca6b2cf95e460c07d82820283.gif" alt="KCSC image">    : 요소의 전단면적 중 압축을 받는 면적
+$`A_{ac}`$    : 요소의 전단면적 중 압축을 받는 면적
 
 ① 양단구속 또는 압축단구속-인장단자유 평판요소
 
-양단구속 또는 압축단구속-인장단자유 평판요소의 휨압축강도 <img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">는 표 1.6-7에 의해 결정한다.
+양단구속 또는 압축단구속-인장단자유 평판요소의 휨압축강도 $`F_b`$는 표 1.6-7에 의해 결정한다.
 
 <table><caption>    표 1.6-7 양단구속 또는 압축단구속-인장단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/1b58f8b9bd11bda633a1ab69da0e4eaa45eda242eaca8849a51cb318fe139b98.gif" alt="KCSC image"> </td> <td> <img src="../../assets/59e44748002a6fbbb3feddba08a1e6ebeff0bc85e1397902a9304c27f250a558.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/9f9bc408f2bd23e426f0d71aeeb1e6af00e85be525b0469fcc338451e3c3415c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/790ea8df4e76a05a7acfff998c6ecd25fc64207224f20d50ff8d9c5229a92a9d.gif" alt="KCSC image"> </td></tr><tr> <td> 좌굴후 </td> <td> <img src="../../assets/3ddbb4eb768bf40c20f21af7bb2bbc741783297709da95581440e8f4ccd265eb.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4edffa49f52d96f5c8e50fcfe4b50af1067e325bd64c9ced17bdf66326aa8ddb.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -262,13 +262,13 @@ $$
 
 $`C_c`$ : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
 
-<img src="../../assets/491d10b17120f573fb5eea9637794d2e0f60729417f16736d91128349fa59e9b.gif" alt="KCSC image"> : 중심축에서 반대편 연단까지의 거리
+$`c_0`$ : 중심축에서 반대편 연단까지의 거리
 
 압축연단까지의 거리는 음수로 표현하며, 인장연단까지의 거리는 양수로 표현한다.
 
 ② 인장단구속-압축단자유 평판요소
 
-인장단구속-압축단자유인 평판 요소의 휨압축강도 <img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">는 표 1.6-8에 의해 결정한다.
+인장단구속-압축단자유인 평판 요소의 휨압축강도 $`F_b`$는 표 1.6-8에 의해 결정한다.
 
 <table><caption>    표 1.6-8 인장단구속-압축단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/1b58f8b9bd11bda633a1ab69da0e4eaa45eda242eaca8849a51cb318fe139b98.gif" alt="KCSC image"> </td> <td> <img src="../../assets/59e44748002a6fbbb3feddba08a1e6ebeff0bc85e1397902a9304c27f250a558.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/a33c033a70fb9b2c9b623f72db3e62dae1c16547178919a2a6e3427c06547d6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/790ea8df4e76a05a7acfff998c6ecd25fc64207224f20d50ff8d9c5229a92a9d.gif" alt="KCSC image"> </td></tr><tr> <td> 좌굴후  </td> <td> <img src="../../assets/4d8dbfdea0007bdfe2960bf2906e88105fe3666f55c789bade57f5e27a1256af.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4edffa49f52d96f5c8e50fcfe4b50af1067e325bd64c9ced17bdf66326aa8ddb.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -304,7 +304,7 @@ $$
 
 (1) 알루미늄 볼트의 공칭재료강도는 표 3.2-1에 따른다.
 
-<table><caption>   표 3.2-1 알루미늄 볼트의 공칭강도</caption><tbody><tr> <td> 합금 및 열처리 </td> <td> 전단극한강도 <img src="../../assets/079d3aa5a6568f64638178d8c7aaa3e26e77a7786acd92ca794ccf1a2a2479d4.gif" alt="KCSC image"> (MPa) </td> <td> 인장극한강도 <img src="../../assets/0fdb5ea24dcfd8f72d7aefecf6d677680cd85e0025f8332ca20f698459fe0a95.gif" alt="KCSC image"> (MPa) </td></tr><tr> <td> 2024-T4 </td> <td> 255 </td> <td> 425 </td></tr><tr> <td> 6061-T6   </td> <td> 170 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td> <td> 470 </td></tr></tbody></table>
+<table><caption>   표 3.2-1 알루미늄 볼트의 공칭강도</caption><tbody><tr> <td> 합금 및 열처리 </td> <td> 전단극한강도 <code>F_{su}</code> (MPa) </td> <td> 인장극한강도 <code>F_{iu}</code> (MPa) </td></tr><tr> <td> 2024-T4 </td> <td> 255 </td> <td> 425 </td></tr><tr> <td> 6061-T6   </td> <td> 170 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td> <td> 470 </td></tr></tbody></table>
 
 (2) 용접봉의 공칭강도는 표 3.2-2에 따른다.
 
@@ -312,7 +312,7 @@ $$
 
 (3) 알루미늄 리벳의 공칭강도는 표 3.2-3에 따른다.
 
-<table><caption>표 3.2-3 알루미늄 리벳의 공칭강도</caption><tbody><tr> <td> 규격 </td> <td> 전단극한강도 <img src="../../assets/079d3aa5a6568f64638178d8c7aaa3e26e77a7786acd92ca794ccf1a2a2479d4.gif" alt="KCSC image"> (MPa) </td></tr><tr> <td> 2017-T4 </td> <td> 225 </td></tr><tr> <td> 2024-T42 </td> <td> 255 </td></tr><tr> <td> 2117-T4 </td> <td> 180 </td></tr><tr> <td> 2219-T6 </td> <td> 205 </td></tr><tr> <td> 6053-T61 </td> <td> 135 </td></tr><tr> <td> 6061-T6 </td> <td> 170 </td></tr><tr> <td> 7050-T7 </td> <td> 270 </td></tr><tr> <td> 7075-T6 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td></tr><tr> <td> 7178-T6 </td> <td> 315 </td></tr></tbody></table>
+<table><caption>표 3.2-3 알루미늄 리벳의 공칭강도</caption><tbody><tr> <td> 규격 </td> <td> 전단극한강도 <code>F_{su}</code> (MPa) </td></tr><tr> <td> 2017-T4 </td> <td> 225 </td></tr><tr> <td> 2024-T42 </td> <td> 255 </td></tr><tr> <td> 2117-T4 </td> <td> 180 </td></tr><tr> <td> 2219-T6 </td> <td> 205 </td></tr><tr> <td> 6053-T61 </td> <td> 135 </td></tr><tr> <td> 6061-T6 </td> <td> 170 </td></tr><tr> <td> 7050-T7 </td> <td> 270 </td></tr><tr> <td> 7075-T6 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td></tr><tr> <td> 7178-T6 </td> <td> 315 </td></tr></tbody></table>
 
 ## 4. 설계
 
@@ -358,7 +358,7 @@ $$
 
 $`A_e`$  : 유효순단면적
 
-<img src="../../assets/f217cb9b9e82993b955926dcf6a607ff3b3c56ef051c7594a3e17d19b51b1d4a.gif" alt="KCSC image">: 용접의 영향을 받는 구간의 유효순단면적
+$`A_{e\omega:}`$: 용접의 영향을 받는 구간의 유효순단면적
 
 $`k_i`$ : 인장재 설계를 위한 계수로 표 4.1-1에 의해 결정함
 
@@ -406,7 +406,7 @@ $`\lambda`$ : 식(4.2-1)과 식(4.2-2)를 통해 산정한 기둥 세장비 중 
 
 (2) 용접되지 않은 부재의 경우 부재의 공칭좌굴강도 $`P_n = P_{no}`$는 $`B_c`$와 $`D_c`$를 통해 산정하고, 용접된 부재의 경우 부재의 공칭좌굴강도는 $`C_c`$, 표 1.6-2, 표 1.6-3과 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 통해 산정한다.
 
-(3) 전체가 용접의 영향을 받는 부재의 경우 부재의 공칭좌굴 강도 <img src="../../assets/8b92ccbfcd8f9fe522d3d6eab2886acf4faa89845005ea43ab1b1ffa60b2d4b2.gif" alt="KCSC image">는 $`B_c`$와 $`D_c`$를 통해 산정되고, 용접된 부재의 경우 부재의 공칭좌굴강도는 표 1.6-2와 <img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image">를 통해 산정된다.
+(3) 전체가 용접의 영향을 받는 부재의 경우 부재의 공칭좌굴 강도 <img src="../../assets/8b92ccbfcd8f9fe522d3d6eab2886acf4faa89845005ea43ab1b1ffa60b2d4b2.gif" alt="KCSC image">는 $`B_c`$와 $`D_c`$를 통해 산정되고, 용접된 부재의 경우 부재의 공칭좌굴강도는 표 1.6-2와 $`F_{c\omega}`$를 통해 산정된다.
 
 (4) 부재의 단면이 용접된 경우:
 
@@ -500,11 +500,11 @@ $$
 
 $`F_c`$    : 1.6.5(2)①이나 ②를 통해 산정한 균일압축하중을 받는 요소의 응력
 
-<img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">    : 1.6.5(2)①이나 ②를 통해 산정한 휨압축하중을 받는 요소의 응력
+$`F_b`$    : 1.6.5(2)①이나 ②를 통해 산정한 휨압축하중을 받는 요소의 응력
 
-<img src="../../assets/b9b205dc4acb6eaac2e116d2f981c48b3b42ed9a0731bf78e84fd4f3776d0953.gif" alt="KCSC image">    : 균일압축하중을 받는 요소의 중심선에서 단면중심축까지의 거리
+$`c_{ci}`$    : 균일압축하중을 받는 요소의 중심선에서 단면중심축까지의 거리
 
-<img src="../../assets/9844710302562ae536999ee41430a25acd5602a1cfd90c1d216b4db172e60eef.gif" alt="KCSC image">    : 휨압축 하중을 받는 요소의 압축연단에서 단면중심축까지의 거리
+$`c_{cw}`$    : 휨압축 하중을 받는 요소의 압축연단에서 단면중심축까지의 거리
 
 $`I_{\bar{j}}`$     : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트. 균일압축을 받는 요소, 균일인장을 받는 요소를 포함한다.
 
@@ -518,7 +518,7 @@ $$
 
 여기서
 
-<img src="../../assets/cf30675a347d1796606785e316eeb4dc8ff61ed2ed62c1ed25e811a40b4c36af.gif" alt="KCSC image"> : 단면중심축에서부터 균일압축을 받는 요소의 최단부까지의 거리
+$`c_{cs}`$ : 단면중심축에서부터 균일압축을 받는 요소의 최단부까지의 거리
 
 #### 4.3.4 횡비틀림좌굴강도
 
@@ -526,7 +526,7 @@ $$
 
 <table><caption>표 4.3-1 한계상태에 따른 횡비틀림좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td> <img src="../../assets/cae7637a9c9b6f11ce90fd45f4643d12f1d418d7e93276df4569fea0f70df931.gif" alt="KCSC image"> </td> <td> 세장비 제한 </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/0fb9e8db3c6280efd871add27f2cc39fbdac8eb0f3d6abe8da5933517056125e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e005b8ed0ed5de172d8d88878265a2e6cc0a8454738a69257a9d764edc3293ad.gif" alt="KCSC image"> </td></tr><tr> <td> 탄성좌굴 </td> <td> <img src="../../assets/be3db32ff45b7ac81a3119e65cd62c4d908ec86c8c3fe3293884c94872167bd6.gif" alt="KCSC image"> </td> <td> <img src="../../assets/feb21e153e42df80fa13fb87e75762b5bc3b59a331032bc935f1005d92a4f189.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-(2) 용접되지 않은 부재의 경우 횡비틀림좌굴강도 <img src="../../assets/59cfc23988470b6e7f2180d6de099d76f2dfea0654ae5ac3834d72d2c6465efe.gif" alt="KCSC image">는 $`C_c`$를 사용하여 산정하며, 용접되지 않은 재료는 표 1.6-2와 표 1.6-3의 <img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image">를 통해 산정된다.
+(2) 용접되지 않은 부재의 경우 횡비틀림좌굴강도 <img src="../../assets/59cfc23988470b6e7f2180d6de099d76f2dfea0654ae5ac3834d72d2c6465efe.gif" alt="KCSC image">는 $`C_c`$를 사용하여 산정하며, 용접되지 않은 재료는 표 1.6-2와 표 1.6-3의 $`F_{c\omega}`$를 통해 산정된다.
 
 (3) 전체가 용접의 영향을 받는 부재의 경우 부재의 공칭 횡비틀림 좌굴강도 <img src="../../assets/59cfc23988470b6e7f2180d6de099d76f2dfea0654ae5ac3834d72d2c6465efe.gif" alt="KCSC image">는 $`C_c`$를 통해 산정되고, 용접된 재료는 표 1.6-2의 <img src="../../assets/1609d3ce4c9103c53b3d082775717295d9e3090c7b2126acb765702a7b9be39d.gif" alt="KCSC image">를 통해 산정된다.
 
@@ -644,7 +644,7 @@ $`M_E`$    : 탄성 좌굴 모멘트
 
 ①  플랜지가 평판 요소로 균일 압축 하중을 받으며 한쪽 단부가 지지된 경우
 
-②  플랜지의 탄성좌굴응력 $`F_{\varepsilon}`$가 1.6을 통해 산정된 보의 횡비틀림좌굴하중 <img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image"> 보다 작은 경우
+②  플랜지의 탄성좌굴응력 $`F_{\varepsilon}`$가 1.6을 통해 산정된 보의 횡비틀림좌굴하중 $`F_b`$ 보다 작은 경우
 
 (2) 횡비틀림좌굴강도는 다음 값 이상이어서는 안 된다.
 
@@ -682,7 +682,7 @@ $$
 
 $`A_n`$    : 웨브 또는 봉의 순단면적
 
-<img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 웨브 또는 봉 면적 중 용접의 영향을 받은 면적
+$`A_{\omega:}`$   : 웨브 또는 봉 면적 중 용접의 영향을 받은 면적
 
 $`k_i`$    : 인장재 설계를 위한 계수로 표 4.1-1에 의해 결정함
 
@@ -704,7 +704,7 @@ $$
 
 $`A_n`$    : 파이프 또는 강관의 순단면적
 
-<img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 파이프 또는 강관의 면적 중 용접의 영향을 받은 면적
+$`A_{\omega:}`$   : 파이프 또는 강관의 면적 중 용접의 영향을 받은 면적
 
 $`k_i`$    : 인장재 설계를 위한 계수로 표 4.1-1에 의해 결정함
 
@@ -726,13 +726,13 @@ $$
 
 여기서,
 
-<img src="../../assets/d9a6a95f43e86ab034d48e7215c2426f6da67cd049797cf6c6f11f5ba9be08cc.gif" alt="KCSC image">    : 단면의 어느 부분도 용접의 영향을 받지 않은 경우의 전단응력. 용접되지 않은 재료의 좌굴계수(표 1.6-2와 표 1.6-3)와 <img src="../../assets/c1d9cb8a4986b428438133a408d344a4a532ad5a3efe6396e5143d633544c126.gif" alt="KCSC image">를 사용한다.
+$`F_{so}`$    : 단면의 어느 부분도 용접의 영향을 받지 않은 경우의 전단응력. 용접되지 않은 재료의 좌굴계수(표 1.6-2와 표 1.6-3)와 $`F_{sy}`$를 사용한다.
 
-<img src="../../assets/f71a007891ff9d166ad20a3f4f33efffdfc0c4bf558ca3343303e1f88ea251ca.gif" alt="KCSC image">   : 전체 단면이 용접의 영향을 받은 경우의 전단응력. 용접의 영향을 받은 구간에 해당하는 좌굴계수(표 1.6-2)와 <img src="../../assets/7914c2d64edc66a7c301b608ebf387cf36cf2f2e0a7c4084c66c419c37751a29.gif" alt="KCSC image">를 사용한다.
+$`F_{sw}`$   : 전체 단면이 용접의 영향을 받은 경우의 전단응력. 용접의 영향을 받은 구간에 해당하는 좌굴계수(표 1.6-2)와 <img src="../../assets/7914c2d64edc66a7c301b608ebf387cf36cf2f2e0a7c4084c66c419c37751a29.gif" alt="KCSC image">를 사용한다.
 
 $`A_v`$    : 전단면적
 
-<img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 전단면적에서 용접의 영향을 받은 부분
+$`A_{\omega:}`$   : 전단면적에서 용접의 영향을 받은 부분
 
 (2)전단면적은 다음과 같이 산정한다.
 
@@ -756,7 +756,7 @@ $$
 
 여기서,
 
-<img src="../../assets/5cd488b0e1247c48b77f357870d2ff5675aa794bb35346afacb1c438439ae834.gif" alt="KCSC image">    : 파이프 혹은 강관의 외경
+$`D_0`$    : 파이프 혹은 강관의 외경
 
 $`D_i`$    : 파이프 혹은 강관의 내경
 
@@ -794,9 +794,9 @@ $$
 
 웨브의 단면방향으로 스티프너가 설치된 경우
 
-<img src="../../assets/79535c88d308d90a4fd7f42c12f84023520bd685bd2407ec61abed64f9ba1bd6.gif" alt="KCSC image">     : 웨브의 순 높이와 스티프너들 사이의 간격 중 작은 값
+$`a_1`$     : 웨브의 순 높이와 스티프너들 사이의 간격 중 작은 값
 
-<img src="../../assets/a5c88d2408bce1d946de20d6c1a318512ddf191fbba2b2be9a801ad439d8267f.gif" alt="KCSC image">     : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 값
+$`a_2`$     : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 값
 
 ② 일단지지의 평판 웨브 부재의 경우, $`F_s`$는 표 4.4-2를 통해 결정한다.
 

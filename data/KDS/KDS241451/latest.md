@@ -1403,9 +1403,9 @@ $$
 S_s = C_{\alpha e} H_c \log \left( \frac{t_2}{t_1} \right) \tag{3.2-11}
 $$
 
-여기서, <img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image"> = 이차압축침하가 시작되는 시간, 보통 평균압밀도 90%에 도달한 시간(yr.)
+여기서, $`t_1`$ = 이차압축침하가 시작되는 시간, 보통 평균압밀도 90%에 도달한 시간(yr.)
 
-<img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> = 구조물의 사용 수명을 대표하는 임의의 시간(yr.)
+$`t_2`$ = 구조물의 사용 수명을 대표하는 임의의 시간(yr.)
 
 <img src="../../assets/748451037ee3d06fd7313f45becf80bc31175124ebd2a43e3354b20938b42d33.gif" alt="KCSC image"> = 불교란시료의 실내압밀시험의 결과로 구한 이차압축 침하계수
 

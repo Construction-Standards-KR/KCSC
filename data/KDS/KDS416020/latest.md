@@ -354,7 +354,7 @@ $`\gamma`$  ：단면2차반경(mm)
 
 #### 4.3.6 허용휨압축응력
 
-(1) 허용휨압축응력 <img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">는 다음 값으로 한다.
+(1) 허용휨압축응력 $`F_b`$는 다음 값으로 한다.
 
 <img src="../../assets/e207efa2f78f5011518f7ca9e05e7e0196dcce14500186d2fa785cd4dc456818.gif" alt="KCSC image">, (최대：13.8 MPa)                (4.3-7)
 
@@ -582,7 +582,7 @@ $`\gamma`$  ：단면2차반경(mm)
 
 #### 4.4.3 허용휨압축응력
 
-(1) 허용휨압축응력 <img src="../../assets/85703a4b50627f81c92a4424daa3d2d6e0d2dfb03d64c94cedc7df2726120e1b.gif" alt="KCSC image">은 다음 식과 같다.
+(1) 허용휨압축응력 $`F_b`$은 다음 식과 같다.
 
 <img src="../../assets/d2f12c7e36cb8cf1f1ade633c9f88dcc4e4eef23ac3389529779ecce5101a8c0.gif" alt="KCSC image"> (최대：13.8 MPa)                (4.4-3)
 

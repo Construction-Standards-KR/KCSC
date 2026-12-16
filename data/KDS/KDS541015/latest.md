@@ -442,7 +442,7 @@ $$
 
 <img src="../../assets/0e735aa6690d355d532f7a145c552ad29780d1dc4cfa49553d4038d0e5da0347.gif" alt="KCSC image">: 미소시간 구간(=<img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">-<img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">)
 
-<img src="../../assets/8f2687d1c960e3e8b03bbc4587493ee600403488fb6714460a7cbfb00015a4a5.gif" alt="KCSC image">, <img src="../../assets/ff0efe12e36d0fd5dee694a04e65963938214c055b5732300a131427939be80c.gif" alt="KCSC image">: <img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image">, <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image">에서의 유입량(m3/s)
+<img src="../../assets/8f2687d1c960e3e8b03bbc4587493ee600403488fb6714460a7cbfb00015a4a5.gif" alt="KCSC image">, <img src="../../assets/ff0efe12e36d0fd5dee694a04e65963938214c055b5732300a131427939be80c.gif" alt="KCSC image">: $`t_1`$, $`t_2`$에서의 유입량(m3/s)
 
 <img src="../../assets/3b6a86669d1e1eaf4a75df8f5bfb3a31c6d5476116c723d1453b32711142213a.gif" alt="KCSC image">, <img src="../../assets/fde3caccc46ad2ee707ddb07a0398021c3478cbc8ffe629a2a0130b454d2abeb.gif" alt="KCSC image">: <img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">, <img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">에서의 유출량(m3/s)
 
