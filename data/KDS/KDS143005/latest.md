@@ -402,7 +402,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/cc8e327ecd444541ba76585180115535933cbc38960dd561ef268a03ea7f9d1f.gif" alt="KCSC image">         :       합성보의 환산단면2차모멘트(mm4)
 
-● <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">         :       극관성모멘트
+● $`I_p`$         :       극관성모멘트
 
 ● <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">         :       유효좌굴길이계수
 

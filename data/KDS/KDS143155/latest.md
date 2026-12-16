@@ -32,7 +32,7 @@ captured_blocks_sha256: "2354f26eaf028b0e0278982855f6db070e1064494e656fc90aab571
 
 ● $`D`$ ：공칭고정하중
 
-● <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image"> ：주부재의 단면2차모멘트 (mm4)
+● $`I_p`$ ：주부재의 단면2차모멘트 (mm4)
 
 ● <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image"> ：보조부재의 단면2차모멘트 (mm4)
 

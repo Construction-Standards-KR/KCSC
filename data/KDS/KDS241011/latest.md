@@ -922,7 +922,7 @@ $`I`$   = 단면 2차 모멘트(mm4) (4.5.3.3.(2)) (4.6.3.1)
 
 $`I_a`$   = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4) (4.6.6)
 
-<img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">   = 극관성모멘트(mm4) (4.6.3.1)
+$`I_p`$   = 극관성모멘트(mm4) (4.6.3.1)
 
 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">   = 생 베낭(St. Venant) 비틀림상수(mm4) (4.6.3.1)
 
@@ -1578,7 +1578,7 @@ $`D`$  = 차로 당 분배 폭(mm)
 
 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">  = 분배계수
 
-<img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">  = 극관성 모멘트(mm4)
+$`I_p`$  = 극관성 모멘트(mm4)
 
 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">  = 생 베낭 비틀림상수(mm4)
 
