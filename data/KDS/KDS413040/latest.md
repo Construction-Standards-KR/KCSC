@@ -886,7 +886,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ③ 듀플렉스계(오스테나이트계・페라이트계): 195,000 MPa
 
-##### 3.5.2.2 푸아송비, <img src="../../assets/9774fa495c157c0a7544841814d5eae67674717b11cf50613c1bad9b368fb1f0.gif" alt="KCSC image">
+##### 3.5.2.2 푸아송비, $`\nu`$
 
 (1) 스테인리스강의 푸아송비 <img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">는 0.3으로 한다.
 
