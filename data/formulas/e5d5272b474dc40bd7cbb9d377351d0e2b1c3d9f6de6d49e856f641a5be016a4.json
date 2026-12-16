@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\varepsilon_{c\\sigma}(t, t') = f_c(t') \\left[ \\frac{1}{E_{ci}(t')} + \\frac{\\varphi(t, t')}{E_{ci}} \\right]"
+}

@@ -517,7 +517,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (2) 보와 슬래브의 유효 경간 <img src="../../assets/d1cfbbc872905df1e3e395ef4b2d8f36d1b2f53f8ea4fe1a52f24a9ab9725062.gif" alt="KCSC image">은 다음 식과 같이 산정하여야 한다.
 
-<img src="../../assets/3e2d199c3359950d14d5197abe352d3f2f2292b6d3744cba13451d14deb42cfe.gif" alt="KCSC image">                      (1.5-1)
+$$
+l_{eff} = l_n + a_1 + a_2 \tag{1.5-1}
+$$
 
 여기서, <img src="../../assets/cb8d7451eec1e3ac331c9fa6ff69c8124444d0e7fa149e68c77107bf31141d99.gif" alt="KCSC image"> = 받침점 면 사이의 순경간
 
@@ -572,7 +574,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (5) 벽체 상단 등과 같이 회전 구속이 없다고 간주되는 받침점을 갖는 연속보 또는 슬래브에서 경간을 지점의 중심간 거리로 간주하여 계산된 받침점의 계수 휨모멘트는 해석 방법에 관계없이 다음의 <img src="../../assets/9ef072f07a78f1d7bb864015cc1c52160bd1d55e0e0a9cb9ecc77dd90b085529.gif" alt="KCSC image"> 양 만큼 감소시킬 수 있다.
 
-<img src="../../assets/f3a5b89a75b9750636c6bd80f5a76c8596d2c89ab60a0700d16b965f7b4f04e2.gif" alt="KCSC image">                      (1.5-2)
+$$
+\Delta M_u = f_{u,sup} t / 8 \tag{1.5-2}
+$$
 
 여기서, <img src="../../assets/2ddae4ac03752a4e99ae6a980431ba2174688f2b7503f895c1308546b549bd9f.gif" alt="KCSC image">는 받침점의 계수 반력이고, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 받침점 폭( 그림 1.5-1(b) 참조)이다.
 
@@ -640,7 +644,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (2) 허용 소성회전각(<img src="../../assets/eb33a8dabfec0903dd98230e345a31774792b33f862ae67ab086a71736eda813.gif" alt="KCSC image">)은 다음 식에 의해 계산할 수 있다.
 
-<img src="../../assets/d5132117161968e8b5584ec4165f90729c402e287d9a75afd2a4b2a5e205729f.gif" alt="KCSC image">                        (1.5-4)
+$$
+\theta_{pl,d} = k_\lambda \theta_{pl} \tag{1.5-4}
+$$
 
 여기서, <img src="../../assets/d818ffa67d8cef6921db0c370ce09ab45e3ee46c117c609586e28e551c9576ea.gif" alt="KCSC image">= 전단지간비에 따른 보정계수(<img src="../../assets/45540a2639bc455750446a94203b81aa2314ce45ee3efa25c62ad0c03643197a.gif" alt="KCSC image">)
 
@@ -722,9 +728,13 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (8)모멘트 확대계수를 계산할 때, 더욱 정밀한 해석에 의하지 않는다면, 좌굴하중 <img src="../../assets/e707e126854a9d315b616ed0fb692afe8199341840832f6ee02b273fc0bb505a.gif" alt="KCSC image">를 결정하는데 사용되는 <img src="../../assets/2701a3e697c643463ca91dec9a1d10fb5e79ee1344333229e8b6ba250a6702d2.gif" alt="KCSC image">는 다음 중 큰 값을 적용한다.
 
-<img src="../../assets/e31f2d16d4cd5042da4996802979a8122a1e425ed7979323b0f71784ae31acbf.gif" alt="KCSC image">                   (1.5-5)
+$$
+EI = \frac{(0.2 E_c I_g + E_s I_s)}{1 + \beta_d} \tag{1.5-5}
+$$
 
-<img src="../../assets/e9b7c21189194d27bf51b7dededa0bd751a0335cb19393d779723d89d46d7a45.gif" alt="KCSC image">                       (1.5-6)
+$$
+EI = \frac{0.4 E_c I_g}{1 + \beta_d} \tag{1.5-6}
+$$
 
 여기서, <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image">= 콘크리트의 탄성계수(MPa)
 
@@ -794,7 +804,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 ① 프리스트레싱 강재에 가하는 최대 힘, <img src="../../assets/f7b93638a5f58af501829204265dba2619db513c335207b0ab7c5f44f41a5114.gif" alt="KCSC image">(즉, 긴장작업 시 긴장단에서의 힘)는 다음 값을 초과해서는 안 된다.
 
-<img src="../../assets/f16d9feb17cecd8458105690fb0c9e76ab350aee119508431343307943b01615.gif" alt="KCSC image">                      (1.5-7)
+$$
+P_0 = A_p f_{o,\max} \tag{1.5-7}
+$$
 
 여기서, <img src="../../assets/cc46676ef5e82c45b9ee11df45008bce31d568cb4494e3167affaebc536e4dae.gif" alt="KCSC image">는 프리스트레싱 강재의 단면적이며, <img src="../../assets/0b0b00d7a64ea4b9af219cb41e83ffffe8c1edb2e249d52f36abbb4322d2c2a9.gif" alt="KCSC image">는 프리스트레싱 강재의 최대 응력으로 <img src="../../assets/8c4dd23d45bf10f7374cc9b79e49e42cd0c71f06abfcca1a83f67ffd43578f0f.gif" alt="KCSC image"> 또는 <img src="../../assets/6d1fb55d885b7874a0dc6b14ccf64dd95804d1f3b9f19ea9685a7c45479f4b91.gif" alt="KCSC image"> 중에서 작은 값이다. 3.3.1(6)에 따라 항복점이 뚜렷하지 않은 경우에는 <img src="../../assets/24f0429292dab80c57508808fc550941cf7112d248f714318fb711f817cc7a6f.gif" alt="KCSC image">의 값으로 <img src="../../assets/0b55ca5b0865b542442a77273cb5264a183acd2cf779548c597d0dbd0aa6d47f.gif" alt="KCSC image">의 값을 쓸 수 있다.
 
@@ -808,7 +820,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 ③ 긴장 또는 프리스트레스를 전달할 때 작용되는 프리스트레스 힘과 기타 하중에 의한 구조물 내의 콘크리트 압축응력은 다음과 같이 제한하여야 한다.
 
-<img src="../../assets/63e6e089f5124e8fb2e5b018c341b5c313e6be0d048a326de2f13c50b4638150.gif" alt="KCSC image">                       (1.5-8)
+$$
+f_c \le 0.6 f_{ck}(t) \tag{1.5-8}
+$$
 
 여기서, <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 프리스트레스 힘을 받게 되는 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때의 콘크리트의 설계기준압축강도이다. <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 (1.4.2.3)에 따라 정할 수 있다. 프리텐션 부재의 경우, 실험이나 경험에 의해 입증될 수 있다면 프리스트레스 전달시의 응력은 <img src="../../assets/83697ccb33dede86960c7f8ad6b48e26707c34af39a3b1549da6cc1f29634af9.gif" alt="KCSC image">로 증가될 수 있다. 만일 압축응력이 영구히 <img src="../../assets/8ae43a63b4f5c6a1acc7bd9fb23ee438e5b261dbc2eafee2166fbbb7206fa6ac.gif" alt="KCSC image">를 초과할 때에는 크리프의 비선형성을 고려하여야 한다.
 
@@ -820,7 +834,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (1) 긴장 및 정착 직후(포스트텐션) 또는 프리스트레스 도입 직후(프리텐션), 시간 <img src="../../assets/44d82b57181d74220cd60f8a520319c11a0266ceccdf701ab1ec4c20f6b994d5.gif" alt="KCSC image">에서 콘크리트에 전달되는 프리스트레스 힘 <img src="../../assets/8457163933b66bf7685ba18a445d95a733b0649b724821ccd01fac853aeb8567.gif" alt="KCSC image">는 다음 값을 초과해서는 안된다.
 
-<img src="../../assets/f4bbf0f5698d4b65027f3c2d5f1e983b03606ff39edc68767f3a773d32f3e30a.gif" alt="KCSC image">                       (1.5-9)
+$$
+P_{m0} = A_p f_{pm0} \tag{1.5-9}
+$$
 
 여기서, <img src="../../assets/73fe4fa6ff4710dd39aba6f2a6e5bb1f214490bd472c139be4471c96b12abcfc.gif" alt="KCSC image">는 긴장 도입 직후의 프리스트레싱 강재의 응력으로 <img src="../../assets/6f1bc5656b77ea3ef9059fda5d3b3eb97575d423721cef828925a9fe55226402.gif" alt="KCSC image"> 또는 <img src="../../assets/842dbae4ab2031817103dbeda2f3b1db829596e81d47972ae9e0185d9716a3b3.gif" alt="KCSC image"> 중 작은 값이며, <img src="../../assets/44d82b57181d74220cd60f8a520319c11a0266ceccdf701ab1ec4c20f6b994d5.gif" alt="KCSC image">는 긴장력이 도입되는 시간이다.
 
@@ -858,7 +874,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 나. 탄성변형에 의한 손실 <img src="../../assets/1417bf53595eb22250ab2f9dba26403b5621d357187bb96b2c89fa85a88a0db6.gif" alt="KCSC image">는 다음과 같이 개개의 프리스트레싱 강재의 평균적인 손실로 가정할 수 있다.
 
-<img src="../../assets/d84f02466bf7e9f62271bc694d0d0d99b897944261e66d9a84659e6f5b29a0e6.gif" alt="KCSC image">                (1.5-10)
+$$
+\Delta P_c = A_p E_p \sum \left[ \frac{j \Delta f_c(t)}{E_{cm}(t)} \right] \tag{1.5-10}
+$$
 
 여기서, <img src="../../assets/60c3be1cb15931a017d2c9721180b50b1c2f29dfd1c942a758ec6a90ce270ba2.gif" alt="KCSC image"> = 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때 도입되는 프리스트레싱 강재의 도심위치에서의 응력 변화량
 
@@ -872,7 +890,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 가. 포스트텐션 방식에서 프리스트레싱 강재의 마찰에 의한 손실, <img src="../../assets/2e28a34302b497aca1589ffa34fbc12e7904bf775cdcd6569dfcc3d6a47b0d6c.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
-<img src="../../assets/11471509aa32dd706dfc947e05cddf2630c0d57d4474216a7b7bcdfdcb9b7289.gif" alt="KCSC image">               (1.5-11)
+$$
+\Delta P_\mu(x) = P_o (1 - e^{-(\mu \theta + kx)}) \tag{1.5-11}
+$$
 
 여기서, <img src="../../assets/022654a002b39c6976e69c741715f0e16128c7a5735ea8a954791fc46ecb5dcc.gif" alt="KCSC image"> : 거리 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">에 걸쳐 누적된 각 변화량 (방향 또는 부호에 무관)
 
@@ -992,7 +1012,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 ② 지속하중하에서 <img src="../../assets/ec6faf42f1d5c859675a6422d78df6a83370d8c563b897afeb5374607edfef8b.gif" alt="KCSC image">위치에서의 장기 손실은 간편식인 식 (1.5-12)를 사용하여 산정할 수 있다.
 
-<img src="../../assets/97fa582abd4e902a1fb8d736180d782d884f7fbca0fabd7aa988c0c43cd9d3d6.gif" alt="KCSC image">   (1.5-12)
+$$
+\Delta f_{p,c+s+r} = \frac{\varepsilon_s(t,t_o) E_p + 0.8 \Delta f_{pr} + \alpha \phi(t,t_o) (f_{c(g+q)} + f_{cpo})}{1 + \alpha \frac{A_p}{A_c} \left(1 + \frac{A_c}{I_c} z_{cp}^2\right) [1 + 0.8 \phi(t,t_o)]} \tag{1.5-12}
+$$
 
 여기서, <img src="../../assets/c2a779c42e57e9d63a0aaed65d926546704db36df975dcd6b6245e972a864221.gif" alt="KCSC image"> = 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때 크리프, 건조수축, 그리고 릴랙세이션에 의한 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">위치에서             의 강재의 응력변화량
 
@@ -1054,9 +1076,13 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (1) 사용성 검토에는 프리스트레스의 변화 가능성을 감안하여야 한다. 사용한계상태에서 프리스트레스 힘의 두 가지 기준값은 다음 식으로 계산한다.
 
-<img src="../../assets/bdc612453c9217a40297ebc16f3cdece9d215ad2153afccb9c2af9db13c3e418.gif" alt="KCSC image">                     (1.5-13)
+$$
+P_{k,u} = \gamma_{ps,u} P_{m,t} \tag{1.5-13}
+$$
 
-<img src="../../assets/5b27cdc59da50f6ce6cedba78bdce005e444b728ac79c2e9bda8aac7dcd04317.gif" alt="KCSC image">                     (1.5-14)
+$$
+P_{k,l} = \gamma_{ps,l} P_{m,t} \tag{1.5-14}
+$$
 
 여기서, <img src="../../assets/b0944b96fe2f40bfa217f912a28e027c36930f373bb0926da9eef19440d404f7.gif" alt="KCSC image">는 상한 계수긴장력이며 <img src="../../assets/38dee8f31ee0bc1d6371c90461709cdba93c7d9410430c4c88cca094fcbd3b60.gif" alt="KCSC image">는 하한 계수긴장력이고, <img src="../../assets/bb597141a4af42e4e2c0a542c31223abcc1374d5721a874220e87ddcd1d6f6be.gif" alt="KCSC image">와 <img src="../../assets/a095357574b1412b4b565fd910bd385406f1dac38c6cf2fbd8e6da8a6759c6cb.gif" alt="KCSC image">은 해당 하중계수이다.
 
@@ -1098,17 +1124,23 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (2) 설계에 대한 검증과 콘크리트의 다른 성질을 평가하기 위해서 실제 콘크리트의 평균압축강도가 필요할 경우가 있다. 충분한 통계 자료가 없다면 평균압축강도 <img src="../../assets/3fb0b8476f5065ab968011b770901ce36475ed7eae82e132fc4d803a69125a63.gif" alt="KCSC image">은 다음과 같이 평가 할 수 있다.
 
-<img src="../../assets/b447dbfbfc146cd915c1569254b3c43f41aeb6203d384cea410b788e5a31f830.gif" alt="KCSC image">                      (3.1-1)
+$$
+f_{cm} = f_{ck} + \Delta f \tag{3.1-1}
+$$
 
 여기서, <img src="../../assets/0e10047d3e1c7c0f095360b7068c6e13cc45e86413c8fd4efb967385d837932c.gif" alt="KCSC image">는 평균압축강도와 기준압축강도의 차이로 기준압축강도 40MPa 이하의 콘크리트에 대해서는 4MPa, 기준압축강도 60MPa 이상의 콘크리트에 대해서는 6MPa이며, 기준압축강도 40MPa과 60MPa 사이의 콘크리트에 대해서는 두 값에 대한 직선보간으로 결정한다.
 
 (3) 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서 콘크리트의 압축강도는 시멘트 종류, 온도 및 양생조건에 따라 다르다. 표준 양생된 콘크리트의 각 재령에서 평균압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 아래 식을 이용하여 평가할 수 있다.
 
-<img src="../../assets/a6914bc307f36f08839b36fb1d190436ca71a49de923832ffa545da680b5c3b6.gif" alt="KCSC image">                     (3.1-2)
+$$
+f_{cm}(t) = \beta_{cc}(t) f_{cm} \tag{3.1-2}
+$$
 
 여기서 콘크리트 재령에 따라 발현되는 강도 보정 계수는
 
-<img src="../../assets/90025432e31f4f8fdc5b44fb180ea6509e842ce8444e4272ee9a987113791da3.gif" alt="KCSC image">               (3.1-3)
+$$
+\beta_{cc}(t) = \exp \left\{ \beta_{sc} \left[ 1 - \left( \frac{28}{t} \right)^{1/2} \right] \right\} \tag{3.1-3}
+$$
 
 <img src="../../assets/4c4c001de1a9a452244b352d0945415d5ce106fc70a27cb42b0926e3392c5df4.gif" alt="KCSC image">  : 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서 콘크리트 평균압축강도
 
@@ -1132,25 +1164,35 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 ① 쪼갬 인장강도의 평균값 <img src="../../assets/e4b6e8c48c403ff647550493c15b90fda4726330852b6caeba5569135fe63b49.gif" alt="KCSC image">으로 인장강도를 결정할 경우, 평균인장강도 <img src="../../assets/ceac140dfd448f358002191d8a49723b2f790875a45bc5e9cbd7b0b003a366fb.gif" alt="KCSC image">은 아래 식에 의해 근사적으로 결정할 수 있다.
 
-<img src="../../assets/602d3afa1d36e258ccc7d501ba673e1ada215842037f15164f4b5cab343c46c7.gif" alt="KCSC image">                       (3.1-4)
+$$
+f_{ctm} = 0.9 f_{spm} \tag{3.1-4}
+$$
 
 ② 휨인장강도의 평균값 <img src="../../assets/fc46eb7b41a32ac5a5a8ea2f9266cbd383507510adcbb19be3d7e105372bb4a0.gif" alt="KCSC image">으로 인장강도를 결정할 경우, 평균인장강도 <img src="../../assets/ceac140dfd448f358002191d8a49723b2f790875a45bc5e9cbd7b0b003a366fb.gif" alt="KCSC image">은 아래 식에 의해 근사적으로 결정할 수 있다.
 
-<img src="../../assets/8d3298cc28520cc9d01fc32f5908729bdda9d88c8e74fc2e240da5fcf83a128a.gif" alt="KCSC image">                       (3.1-5)
+$$
+f_{ctm} = 0.5 f_{rm} \tag{3.1-5}
+$$
 
 휨 인장강도는 단면의 높이에 따라 달라지므로, 단면의 높이를 고려하는 것이 필요한 경우에는 보다 정밀한 식을 사용하여야 한다.
 
 ③ 콘크리트의 인장시험 결과가 없는 경우, 콘크리트의 평균인장강도는 콘크리트의 평균압축강도로부터 다음 관계식을 이용하여 평가할 수 있다.
 
-<img src="../../assets/b81ef9c3bc4a79fc909ea0911e9fc54f5684390345ecf424a63c1f4de13f57e0.gif" alt="KCSC image">                     (3.1-6)
+$$
+f_{ctm} = 0.30 (f_{cm})^{\frac{2}{3}} \tag{3.1-6}
+$$
 
 ④ 콘크리트의 기준인장강도는 평균인장강도로부터 다음과 같이 구할 수 있다.
 
-<img src="../../assets/1daab6c24e2aa80a1f5f24f45d87171fb1390e01ce438b683f7072ed07569abf.gif" alt="KCSC image">                       (3.1-7)
+$$
+f_{ctk} = 0.70 f_{ctm} \tag{3.1-7}
+$$
 
 ⑤ 각 재령에서의 콘크리트 인장강도는 시험에 의해서 구하는 것을 원칙으로 하나, 적절한 시험을 행하기 어려운 경우 다음의 근사식을 사용할 수 있다.
 
-<img src="../../assets/c716c51c3065e0a63a33a1bb3410f4cbef57b1d2b127b40c93a745b01e06ab6f.gif" alt="KCSC image">                  (3.1-8)
+$$
+f_{ctm}(t) = [\beta_{cc}(t)]^{\alpha} \cdot f_{ctm} \tag{3.1-8}
+$$
 
 여기서, <img src="../../assets/45c70dcb3fd628ca7ae89e8f363f7421988bb98c8a34c11700045ab76fe2f9de.gif" alt="KCSC image"> : 식 (3.1-3)의 값
 
@@ -1166,7 +1208,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (7) 경량콘크리트의 인장강도는 보통콘크리트의 평균인장강도 <img src="../../assets/ceac140dfd448f358002191d8a49723b2f790875a45bc5e9cbd7b0b003a366fb.gif" alt="KCSC image">에 다음 계수를 곱하여 얻을 수 있다.
 
-<img src="../../assets/0757ace8c2df24a61cad3267a486659ece6720121a61fb561b492ba61d5ecc5b.gif" alt="KCSC image">                  (3.1-9)
+$$
+\eta_l = 0.40 + 0.60 \gamma_g / 2,200 \tag{3.1-9}
+$$
 
 여기서, <img src="../../assets/3558f5d3a8e0e781346759e5c61401900811f55e7886a55942cc59813b84bb78.gif" alt="KCSC image">는 절대건조 밀도의 상한값이다.
 
@@ -1232,13 +1276,17 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (1) 보통 콘크리트의 탄성계수 <img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">(<img src="../../assets/f7bfe2778d47d2d92b3e928b7d5daa4347c1f4ed9c86dc0b92e7cec24b7e017e.gif" alt="KCSC image"> 점에서 구한 할선 탄성계수)의 근삿값은 다음 식으로 평가할 수 있다.
 
-<img src="../../assets/393b99daefd4a8fafaa57a18dc04056827d8c7a757217bf3161edaf93ff72797.gif" alt="KCSC image">                (3.1-10)
+$$
+E_c = 0\cdot 077 m_c^{1\cdot 5} \sqrt[3]{f_{cm}} (MPa) \tag{3.1-10}
+$$
 
 여기서, <img src="../../assets/dec554de69c097917761965004212a3a12fff4d7e256c1037d42d3aada9fa2c3.gif" alt="KCSC image">는 콘크리트의 단위 질량 <img src="../../assets/02a00209b8a05db5f661123bf6d9e4d557d2f7c7541c33c48a68a5d208afdcd6.gif" alt="KCSC image">이다.
 
 (2) 경량콘크리트의 탄성계수는 보통 콘크리트에 대한 식 (3.1-10)의 <img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">에 다음 계수를 곱하여 구할 수 있다.
 
-<img src="../../assets/3fb897c616d790e91fe964cbda68770b20ae51eeb10d92e6a1dffcbe88828b73.gif" alt="KCSC image">                     (3.1-11)
+$$
+\eta_E = (\gamma_g / 2,200)^2 \tag{3.1-11}
+$$
 
 여기서, <img src="../../assets/3558f5d3a8e0e781346759e5c61401900811f55e7886a55942cc59813b84bb78.gif" alt="KCSC image">는 절대건조 밀도의 상한값이다.
 
@@ -1250,7 +1298,9 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (6) 시간에 따른 탄성계수의 변화는 다음 식으로 구할 수 있다.
 
-<img src="../../assets/8adc5c4846ecfcb7ab6427a924b3a9993a471f988ada67fc31b90f4b0512cbd0.gif" alt="KCSC image">                   (3.1-12)
+$$
+E_c(t) = \sqrt{\beta_{cc}(t)} E_c \tag{3.1-12}
+$$
 
 여기서, <img src="../../assets/f99f0ede13dbedefeb40623e7888acab03ae3b31d2d06ed2905b4f96b83b88ad.gif" alt="KCSC image">는 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서의 값이고, <img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">는 재령 28일에서 결정되는 값이다. <img src="../../assets/03e93e591c582c0e1f3a92f69503d1f7956c33fcee0eeb92b54bf8e0b41a7ea5.gif" alt="KCSC image">는 식 (3.1-3)을 따른다.
 
@@ -1260,27 +1310,41 @@ z    = 단면의 내부 모멘트 팔길이(mm)
 
 (1) 시간 <img src="../../assets/9fb9f316a3ad19e23d885e602af95de99628a42d277a6cdf7bf47e3a9aa25f3b.gif" alt="KCSC image">에서 작용응력 <img src="../../assets/edf54042ff815e57e13846bce26cb699e1c0357559b8537a051e7dd6e0702c47.gif" alt="KCSC image">에 의한 콘크리트의 순간 변형 및 크리프 변형을 함께 고려한 전체 변형률 <img src="../../assets/b20e95cfff83805d42595dbb8763f4dbfd7f961250249e560a7f75b50dc0e92a.gif" alt="KCSC image">는 콘크리트의 압축강도 또는 설계기준압축강도, 부재의 크기, 평균 상대습도, 재하할 때의 재령, 재하기간, 시멘트 종류, 양생온도, 온도변화, 작용응력의 크기 등에 따라 식 (3.1-13)을 사용하여 구할 수 있다.
 
-<img src="../../assets/e5d5272b474dc40bd7cbb9d377351d0e2b1c3d9f6de6d49e856f641a5be016a4.gif" alt="KCSC image">           (3.1-13)
+$$
+\varepsilon_{c\sigma}(t, t') = f_c(t') \left[ \frac{1}{E_{ci}(t')} + \frac{\varphi(t, t')}{E_{ci}} \right] \tag{3.1-13}
+$$
 
 여기서, <img src="../../assets/8337453ec9c603c686d7fe1f228590f62311124e41ed4d226725c8eb5bc8308d.gif" alt="KCSC image">는 초기접선 탄성계수로 식 (3.1-10)에 의하여 구한 할선탄성계수를 이용하여 식 (3.1-14)의 관계식에 의하여 구한다. <img src="../../assets/9fb9f316a3ad19e23d885e602af95de99628a42d277a6cdf7bf47e3a9aa25f3b.gif" alt="KCSC image">시간에서 초기접선 탄성계수 <img src="../../assets/5f143b0259f4645575739183b7b0f1a52f28f8b593a21f7dcb85430ca605c9ed.gif" alt="KCSC image">는 <img src="../../assets/8337453ec9c603c686d7fe1f228590f62311124e41ed4d226725c8eb5bc8308d.gif" alt="KCSC image">와 <img src="../../assets/be01072a5dafb204f8a21964c9ac08d34bc10e2cfad338ce8f3b8461a2d816c6.gif" alt="KCSC image"> 사이에 식 (3.1-15)와 같은 관계가 성립하는 것으로 하여 구하여야 한다.
 
-<img src="../../assets/edbfebee3691c003062586655c18759bd5ea435c3e789850c1f7f0f5b7e1fb2c.gif" alt="KCSC image">                       (3.1-14)
+$$
+E_{ci} = 1\cdot 18 E_c \tag{3.1-14}
+$$
 
-<img src="../../assets/051bd0bcdefd53259c98326871801371067d6ae6f41485e06ee8eed5fd3ed8ae.gif" alt="KCSC image">                   (3.1-15)
+$$
+E_{ci}(t') = \sqrt{\beta_{cc}(t)} E_{ci} \tag{3.1-15}
+$$
 
 여기서, <img src="../../assets/75c3e368cd9333ca61071873bf8f4647c2a6e2b52838ce255fdabda81251012a.gif" alt="KCSC image">는 재령 <img src="../../assets/9fb9f316a3ad19e23d885e602af95de99628a42d277a6cdf7bf47e3a9aa25f3b.gif" alt="KCSC image">일에서의 초기접선 탄성계수이고, <img src="../../assets/8337453ec9c603c686d7fe1f228590f62311124e41ed4d226725c8eb5bc8308d.gif" alt="KCSC image">는 재령 28일에서 초기접선 탄성계수 값이다. <img src="../../assets/1831798b8a2ed7759af8ac2abdae5256d3ddc0c18cc9f48af692c27556429a15.gif" alt="KCSC image">는 식 (3.1-3)을 따른다.
 
 (2) 식 (3.1-13)에서 크리프계수 <img src="../../assets/e79b3d0db4c8742d238f0e2a5c28e01bc7fc492a6716a07cbd1f071203b1ef97.gif" alt="KCSC image">는 양생온도가 20 ℃이고, 하중이 작용하는 동안의 대기온도 20 ℃인 경우를 기준으로 한 것으로서 다음과 같이 구할 수 있다.
 
-<img src="../../assets/e95acc837cdcc2bbb712b7c234c30ee380b40b1545b1956ee865f73bda39c727.gif" alt="KCSC image">                   (3.1-16)
+$$
+\varphi(t, t') = \varphi_0 \beta_c(t - t') \tag{3.1-16}
+$$
 
 여기서,               <img src="../../assets/8a4799f13277978461e2f08a7cf9bb969d27efd719076ecdbe5b9c202f07f872.gif" alt="KCSC image">                   (3.1-17)
 
-<img src="../../assets/881ecd72a3a3077e9db7eccaab21941d584aa87c7dfdc343297803067200e642.gif" alt="KCSC image">                  (3.1-18)
+$$
+\varphi_{RH} = 1 + \frac{1 - 0.01 RH}{0.10 \sqrt[3]{h}} \tag{3.1-18}
+$$
 
-<img src="../../assets/68742f3f3f5087e47668d95b56be7aaa4e8128a49f67febf8368e5c2e3f857b4.gif" alt="KCSC image">                     (3.1-19)
+$$
+\beta(f_{cm}) = \frac{16\cdot 8}{\sqrt{f_{cm}}} \tag{3.1-19}
+$$
 
-<img src="../../assets/8ed5d073d484cbda3d03223393d5773280a785bee25008eb4e7fd8be685a4212.gif" alt="KCSC image">                   (3.1-20)
+$$
+\beta(t') = \frac{1}{0.1 + (t')^{0\cdot 2}} \tag{3.1-20}
+$$
 
 <img src="../../assets/179d710caf00f3f97de329ee2cc258c7ae5876d3fc4cdf9b457105c66a35075c.gif" alt="KCSC image">              (3.1-21)
 

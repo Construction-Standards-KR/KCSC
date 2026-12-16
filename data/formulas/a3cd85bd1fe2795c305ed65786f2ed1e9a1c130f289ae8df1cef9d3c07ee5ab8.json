@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "T_0 = \\max \\begin{cases} P = \\mu P_D \\\\ P = P_a \\end{cases}"
+}

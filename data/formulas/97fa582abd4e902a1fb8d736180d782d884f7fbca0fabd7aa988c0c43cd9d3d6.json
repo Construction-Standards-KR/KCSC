@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta f_{p,c+s+r} = \\frac{\\varepsilon_s(t,t_o) E_p + 0.8 \\Delta f_{pr} + \\alpha \\phi(t,t_o) (f_{c(g+q)} + f_{cpo})}{1 + \\alpha \\frac{A_p}{A_c} \\left(1 + \\frac{A_c}{I_c} z_{cp}^2\\right) [1 + 0.8 \\phi(t,t_o)]}"
+}
