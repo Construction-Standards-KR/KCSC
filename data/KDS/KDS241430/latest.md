@@ -712,7 +712,9 @@ KDS 24 10 10(3.1(4))의 규정을 따른다.
 
 (1) 휨모멘트에 의한 응력
 
-<img src="../../assets/10f57591ba9aa0cc2b29b15b5eae73cb0567e98e1568fe9c1c99851578443456.gif" alt="KCSC image">                          (4.3-1)
+$$
+f = \frac{M}{I} y \tag{4.3-1}
+$$
 
 여기서,  <img src="../../assets/9ab6c941e6a538d6a530180f81e19d186ae0ca95fed90411e9dd46fdb511dbf7.gif" alt="KCSC image">  : 휨응력(MPa)
 
@@ -748,11 +750,15 @@ KDS 24 10 10(3.1(4))의 규정을 따른다.
 
 가. 인장응력 검토
 
-<img src="../../assets/78b50e7b61666a09089ae98391745fc140a8a90c436ac91d3aae46c7c1b5d3b4.gif" alt="KCSC image">          (4.3-3)
+$$
+\frac{P}{A_n} + \frac{M_x}{I_x} y_t \frac{A_{fg}}{A_{fn}} + \frac{M_y}{I_y} y_t' \frac{A_{fg}'}{A_{fn}'} \le f_{ta} \tag{4.3-3}
+$$
 
 나. 압축응력 검토
 
-<img src="../../assets/a39b8c5e8b840ec5a7553efe006439ad82c8e4bdc422e55ede99e4427d987166.gif" alt="KCSC image">             (4.3-4)
+$$
+- \frac{P}{A_g} + \frac{M_x}{I_x} y_c + \frac{M_y}{I_y} y_c' \le f_{cao} \tag{4.3-4}
+$$
 
 ② 축방향력이 압축인 경우
 

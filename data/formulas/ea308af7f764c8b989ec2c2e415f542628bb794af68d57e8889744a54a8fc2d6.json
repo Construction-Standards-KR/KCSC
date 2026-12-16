@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_s = \\left( \\frac{\\sin\\theta}{l_{sx}} + \\frac{\\cos\\theta}{l_{sy}} \\right)^{-1}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "h = \\frac{l_n \\left( 800 + \\frac{f_y}{1.4} \\right)}{36,000 + 9,000 \\beta}"
+}

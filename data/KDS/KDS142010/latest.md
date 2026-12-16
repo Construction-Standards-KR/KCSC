@@ -194,7 +194,9 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 (1) 철근콘크리트 구조물을 설계할 때는 아래에 제시된 하중계수와 하중조합을 모두 고려하여 해당 구조물에 작용하는 최대 소요강도에 대하여 만족하도록 설계하여야 한다.
 
-<img src="../../assets/b9ad4db0dae0592005b203ca3e1ce99ab7d948bdbc9286a5408560ed3c0cc368.gif" alt="U=1.4(D+F)">                      (4.2-1)
+$$
+U = 1.4(D + F) \tag{4.2-1}
+$$
 
 <img src="../../assets/d11dfc6374082961f0c5bebbe8eff4fcaf98c250f978844e137c5b5bd639a3ff.gif" alt="U=1.2(D+F+T)+1.6(L+ alpha   _{H} H  _{v} +H  _{h} )"><img src="../../assets/d3e0d2c97faf63b4272eaf1cb7852a4eeaf5b878977dd47798815f537081767f.gif" alt="`+0.5(L  _{r} ````또는````S````또는````R)">     (4.2-2)
 
@@ -336,13 +338,17 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 여기서, <img src="../../assets/c553ef1edf979cdac79ff0499cde369161b458191f53772dca5449fdbd2a14bc.gif" alt="f _{cm}">에 대한 충분한 시험자료가 없는 경우에는 다음 식으로 구할 수 있다.
 
-<img src="../../assets/89d094eadcbe2f23099727f28fcf955fedbdb6163d7ea39f37e054ad073b0bb9.gif" alt="f _{cm} =``f _{ck} +` DELTA f``">                      (4.3-3)
+$$
+f_{cm} = f_{ck} + \Delta f \tag{4.3-3}
+$$
 
 여기서, <img src="../../assets/a771a0e82069a153c074f76c92f4e9fd84248fef169ffbabb0e3fb3777d33ce4.gif" alt="DELTA f">는 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f_ck">가 40MPa이하면 4MPa, 60MPa 이상이면 6MPa이며, 그 사이는 직선보간으로 구한다.
 
 크리프 계산에 사용되는 콘크리트의 초기접선탄성계수와 할선탄성계수와의 관계는 식 (4.3-4)와 같다.
 
-<img src="../../assets/5ef2e55d3e557648cfd4084cd78cf97b57c3d9a39f88ce16e027e7ee5ddd18d8.gif" alt="E  _{ci} =1.18E  _{c}">                       (4.3-4)
+$$
+E_{ci} = 1.18 E_c \tag{4.3-4}
+$$
 
 (2)철근의 탄성계수는 다음 식 (4.3-5)의 값을 표준으로 하여야 한다.
 
