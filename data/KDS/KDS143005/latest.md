@@ -346,7 +346,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">         :       항력계수 (원형 부재일 경우 0.6~1.0)
 
-● <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">       :       관성력계수 (원형 부재일 경우 1.5~2.0)
+● $`C_m`$       :       관성력계수 (원형 부재일 경우 1.5~2.0)
 
 ● <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">        :       형상계수
 

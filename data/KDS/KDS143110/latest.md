@@ -714,9 +714,9 @@ $$
 
 저항계수는  <img src="../../assets/65c11a195522796db188c04bffd133345877ab33348ca4c0caadac013172995b.gif" alt="KCSC image">를 적용한다.
 
-(2) 횡비틀림좌굴 보정계수 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">
+(2) 횡비틀림좌굴 보정계수 $`C_b`$
 
-모멘트분포가 일정하지 않은 휨부재의 횡비틀림좌굴강도 산정 시 보정계수 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">는 다음과 같다.
+모멘트분포가 일정하지 않은 휨부재의 횡비틀림좌굴강도 산정 시 보정계수 $`C_b`$는 다음과 같다.
 
 $$
 C_b = \frac{12.5 M_{max}}{2.5 M_{max} + 3 M_A + 4 M_B + 3 M_C} \tag{4.3-1}
@@ -742,7 +742,7 @@ $$
 
 <img src="../../assets/77177e1c3caaa4f83a6adac5c313ad70ecb5b1571f1dd72291d702fbe28e962a.gif" alt="KCSC image"> : 비지지구간에서 3/4지점의 모멘트 절댓값(N·mm)
 
-복곡률이 발생하는 1축 대칭부재의 경우에는 상하플랜지 모두에 대하여 횡비틀림좌굴강도를 검토한다. <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">의 값은 모든 경우에 있어서 안전측으로 1.0을 사용할 수 있다.
+복곡률이 발생하는 1축 대칭부재의 경우에는 상하플랜지 모두에 대하여 횡비틀림좌굴강도를 검토한다. $`C_b`$의 값은 모든 경우에 있어서 안전측으로 1.0을 사용할 수 있다.
 
 <table><caption>표 4.3-1 휨부재 단면의 분류</caption><tbody><tr> <td> 해당 절 </td> <td> 단면의 형태 </td> <td> 플랜지  </td> <td> 웨브  </td> <td> 한계상태 </td></tr><tr> <td> 4.3.2.1.1.2  </td> <td> <img src="../../assets/f712f3d1d732c1d6ae844bb3befb8925aeca6eceee7133fbb053d46d7823e695.png" alt="KCSC image"> </td> <td> 조밀단면 </td> <td> 조밀단면 </td> <td> 항복 횡비틀림좌굴 </td></tr><tr> <td> 4.3.2.1.1.3 </td> <td> <img src="../../assets/58c9047701584815858b098d8ee44b5e03858510975b8c51e0d8e920024e73d5.png" alt="KCSC image"> </td> <td> 비조밀단면 세장판 단면 </td> <td> 조밀단면 </td> <td> 횡비틀림좌굴 플랜지 국부좌굴  </td></tr><tr> <td> 4.3.2.1.1.4 </td> <td> <img src="../../assets/8a3be383a2bf5b3ffaf18d4cdb21448ee5a890846ccbce8aa212b544eebe63a2.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 조밀단면 비조밀단면 </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 인장플랜지 항복 </td></tr><tr> <td> 4.3.2.1.1.5 </td> <td> <img src="../../assets/c5b40fced2455779e0753f092a49b342e8aa8c0882aceec3f34f7d21b6f2cdde.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 세장판 단면 </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 인장플랜지 항복 </td></tr><tr> <td> 4.3.2.1.1.6 </td> <td> <img src="../../assets/6289493ea921125192cf828f758eda32b0a12db06c1d1d06b91c93fa9c409eb6.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> - </td> <td> 항복 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.7 </td> <td> <img src="../../assets/c40c5def17ee442b3b75683238380e473ab6fb9aaccb51a4087be60f864bf563.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> 조밀단면 비조밀단면 </td> <td> 항복 플랜지 국부좌굴 웨브 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.8 </td> <td> <img src="../../assets/4fce990175e5a9870eccae6b7e4171f91fa870e85313bc87f9fb1e471de80a38.png" alt="KCSC image"> </td> <td>   - </td> <td> - </td> <td> 항복 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.9 </td> <td> <img src="../../assets/b1c9859058b2998237f5504e8b0d8beb7ee55da8510fb4ea1a99e6317797ff98.png" alt="KCSC image"> </td> <td> 조밀단면 비조밀단면 세장판 단면 </td> <td> - </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.10 </td> <td> <img src="../../assets/f62b862c16715a84a8781c0ff1fee60a5e6375ff7040e0fc5978218fead393af.png" alt="KCSC image"> </td> <td> - </td> <td> - </td> <td> 항복 횡비틀림좌굴 플랜지 국부좌굴 </td></tr><tr> <td> 4.3.2.1.1.11 </td> <td> <img src="../../assets/5e2abcd50d0ab0509ccfb841ee8781da195f7b7eba2a6ae7d50ab5dbbcede74f.png" alt="KCSC image"> </td> <td> - </td> <td> - </td> <td> 항복 횡비틀림좌굴 </td></tr><tr> <td> 4.3.2.1.1.12 </td> <td>  ㄱ형강을 제외한비대칭 단면 </td> <td> - </td> <td> - </td> <td> 모든 한계상태 포함 </td></tr></tbody></table>
 
@@ -2776,7 +2776,7 @@ $$
 
 <img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> : <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">에 대응하는 반대지점의 횡방향 휨을 고려하지 않은 휨응력으로 최대 압축응력을  발생시키거나 압축이 전혀 작용하지 않는 경우에는 최소 인장응력을 발생시키는 설계모멘트로 산정한다. 이 응력은 계수하중에 의한 응력이며 압축일 경우가 양의 값이며 인장인 경우는 음의 값이다(MPa).
 
-<img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image"> : <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">에 대응하는 반대쪽 브레이싱 지점의 횡방향 휨을 고려하지 않은 휨응력으로, <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image"> 값을 가장 작게 발생시키는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">와 <img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> (또는 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image">) 간 선형보간하여 구한 응력으로 다음과 같이 구한다(MPa).
+<img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image"> : <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">에 대응하는 반대쪽 브레이싱 지점의 횡방향 휨을 고려하지 않은 휨응력으로, $`C_b`$ 값을 가장 작게 발생시키는 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">와 <img src="../../assets/d799f99db7c20a19a132044451e8db1d2653929ea2752f5a07c00ff30eab5b60.gif" alt="KCSC image"> (또는 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image">) 간 선형보간하여 구한 응력으로 다음과 같이 구한다(MPa).
 
 ㉮  브레이싱 양단 지점 간의 거리에 따라 모멘트의 변화가 오목한 형태인 경우
 
@@ -4378,7 +4378,7 @@ $$
 
 (1) 압연거더에 설치되는 다이아프램이나 수직가새의 높이는 거더 높이의 1/2 이상으로 하고, 플레이트거더에 설치되는 경우에는 가능한 한 높게 한다.
 
-(2) 단부에 설치되는 다이아프램이나 수직가새는 모든 횡방향하중을 받침부로 전달할 수 있도록 설계한다. 다이아프램이나 수직가새가 교축방향과 수직이 아닌 경우에는 전달되는 힘의 교축방향성분을 고려한다. 사각이 20<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image"> 이상인 사교의 중간에 설치되는 수직가새는 교축방향과 직각으로 한다. 사교의 경우 지점부의 수직가새는 받침의 가로방향 연결선과 일치하지 않아도 좋다.
+(2) 단부에 설치되는 다이아프램이나 수직가새는 모든 횡방향하중을 받침부로 전달할 수 있도록 설계한다. 다이아프램이나 수직가새가 교축방향과 수직이 아닌 경우에는 전달되는 힘의 교축방향성분을 고려한다. 사각이 20$`0`$ 이상인 사교의 중간에 설치되는 수직가새는 교축방향과 직각으로 한다. 사교의 경우 지점부의 수직가새는 받침의 가로방향 연결선과 일치하지 않아도 좋다.
 
 (3) 단부에 설치되는 다이아프램은 바닥틀이나 바닥틀 연결부에서 전달되는 힘과 뒴에 저항할 수 있도록 설계한다. 교축방향부재와 다이아프램의 연결부설계 시 다이아프램의 단부휨모멘트를 고려해야 한다.
 
@@ -4490,7 +4490,7 @@ $`\phi_{st}`$ : 인장에 대한 저항계수(4.1.3참조)
 
 <img src="../../assets/3667a7c9ac441ab245e606b55c2ea21764ada8d27d809b34db723bfcc2148639.gif" alt="KCSC image"> : 휨에 대한 저항계수(<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">0.90)
 
-(2) 2축대칭 단면을 가진 부재에서 축방향의 인장력과 휨이 동시에 작용할 때, 4.3의 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">값은  <img src="../../assets/e57c4f8651800530bb08d06c908903afa51d345759f484fb39710c686bc49d78.gif" alt="KCSC image">를 곱하여 증가시킬 수 있다. 여기서 <img src="../../assets/9e7b70d237adb0dfd9a816936bc215a72548ae35b8ae3f6fc0da257a361e30b5.gif" alt="KCSC image">이다. 식 (4.4-1) 및 식 (4.4-2)를 대신해서 인장과 휨과의 상관관계에 대한 좀 더 정밀한 해석결과를 사용할 수 있다.
+(2) 2축대칭 단면을 가진 부재에서 축방향의 인장력과 휨이 동시에 작용할 때, 4.3의 $`C_b`$값은  <img src="../../assets/e57c4f8651800530bb08d06c908903afa51d345759f484fb39710c686bc49d78.gif" alt="KCSC image">를 곱하여 증가시킬 수 있다. 여기서 <img src="../../assets/9e7b70d237adb0dfd9a816936bc215a72548ae35b8ae3f6fc0da257a361e30b5.gif" alt="KCSC image">이다. 식 (4.4-1) 및 식 (4.4-2)를 대신해서 인장과 휨과의 상관관계에 대한 좀 더 정밀한 해석결과를 사용할 수 있다.
 
 ##### 4.4.1.3 1축 휨과 압축력을 받는 2축 압연형강 조밀단면 부재
 
@@ -4936,7 +4936,7 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 ###### 4.5.3.3.3 좌굴
 
-수중 또는 대기 중으로 연장된 말뚝의 안정문제는 4.2에 규정된 바와 같이 검토해야 한다. 수중 또는 대기 중으로 연장한 말뚝은 지표면으로부터 적당한 높이에서 고정된 것으로 간주한다. 안정문제는 4.2에 따라 횡방향 비지지길이와 고정점까지의 매입깊이를 합한 말뚝의 등가길이를 적용하여 검토한다. 고정점까지의 깊이는 수직말뚝에 대하여는 <img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image">해석을 적용하여 구하고, 경사말뚝에 대하여는 아래와 같이 구한다.
+수중 또는 대기 중으로 연장된 말뚝의 안정문제는 4.2에 규정된 바와 같이 검토해야 한다. 수중 또는 대기 중으로 연장한 말뚝은 지표면으로부터 적당한 높이에서 고정된 것으로 간주한다. 안정문제는 4.2에 따라 횡방향 비지지길이와 고정점까지의 매입깊이를 합한 말뚝의 등가길이를 적용하여 검토한다. 고정점까지의 깊이는 수직말뚝에 대하여는 $`P - \Delta`$해석을 적용하여 구하고, 경사말뚝에 대하여는 아래와 같이 구한다.
 
 (1) 점성토
 
@@ -5932,7 +5932,7 @@ $$
 
 부재 비지지길이에 걸쳐 비합성 일축대칭단면이 역곡률 휨을 받는 경우, 상부플랜지가 연속적으로 횡지지되지 않았으면 양측 플랜지 모두에 대해 횡비틀림좌굴강도를 검토해야 한다.
 
-부재 비지지길이에 걸쳐 단면이 불균일한 경우, 비지지길이 내에서 균일부재로 간주하고 식 (A.3.3-1), 식 (A.3.3-2), 또는 식 (A.3.3-3)으로부터 구한 비지지길이 내의 횡비틀림좌굴강도 중 가장 작은 값으로 한다. 비지지길이 내의 각 단면의 휨저항강도 <img src="../../assets/42846dc68abee5b2f042a721fe3787dc0429164c14fe7ddef53082bb2fad338b.gif" alt="KCSC image">는 해당 단면의 <img src="../../assets/9ae44d93faab204444520b87676148b27f987c77dfdbb474d24829d0458e1924.gif" alt="KCSC image">와 횡비틀림좌굴강도 지배 단면의 <img src="../../assets/9ae44d93faab204444520b87676148b27f987c77dfdbb474d24829d0458e1924.gif" alt="KCSC image">의 비를 곱하여 결정한다. 모멘트 수정계수 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">는 이 경우에는 1.0이며, <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 유효길이계수로 수정하지 않아야 한다.
+부재 비지지길이에 걸쳐 단면이 불균일한 경우, 비지지길이 내에서 균일부재로 간주하고 식 (A.3.3-1), 식 (A.3.3-2), 또는 식 (A.3.3-3)으로부터 구한 비지지길이 내의 횡비틀림좌굴강도 중 가장 작은 값으로 한다. 비지지길이 내의 각 단면의 휨저항강도 <img src="../../assets/42846dc68abee5b2f042a721fe3787dc0429164c14fe7ddef53082bb2fad338b.gif" alt="KCSC image">는 해당 단면의 <img src="../../assets/9ae44d93faab204444520b87676148b27f987c77dfdbb474d24829d0458e1924.gif" alt="KCSC image">와 횡비틀림좌굴강도 지배 단면의 <img src="../../assets/9ae44d93faab204444520b87676148b27f987c77dfdbb474d24829d0458e1924.gif" alt="KCSC image">의 비를 곱하여 결정한다. 모멘트 수정계수 $`C_b`$는 이 경우에는 1.0이며, <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 유효길이계수로 수정하지 않아야 한다.
 
 휨모멘트 크기가 작은 브레이싱점으로부터 비지지길이의 20% 이내 위치에서 작은 단면으로 변하는 경우, 작은 단면의 압축플랜지 또는 양측 플랜지의 횡방향 단면2차모멘트가 큰 단면의 해당 값의 1/2 이상이면 작은 단면으로의 단면변화를 무시하고 횡비틀림좌굴에 의한 휨저항강도를 구한다.
 

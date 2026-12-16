@@ -58,7 +58,7 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 ① 휨, 전단 및 축부재의 변형과 전체구조물의 변위에 영향을 미치는 모든 다른 변형
 
-②  2차효과 (<img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image">와 <img src="../../assets/bdd90864e8eea87acda5e7e2ba4fe19e53ab92eb993c60d31067348a6b5245c2.gif" alt="KCSC image">효과)
+②  2차효과 ($`P - \Delta`$와 <img src="../../assets/bdd90864e8eea87acda5e7e2ba4fe19e53ab92eb993c60d31067348a6b5245c2.gif" alt="KCSC image">효과)
 
 ③ 기하학적 불완전성
 
@@ -388,7 +388,7 @@ $$
 
 위 식에서 1차해석에서 계산된 <img src="../../assets/91a1ced159c5d26035c3c568ca1ea0ed7b3b6e8a57c56942e2e7039cadbe14f6.gif" alt="KCSC image">과 <img src="../../assets/5c612d55e2e40802b4f17699af951f87726aea6f8131f70e70d979273731f611.gif" alt="KCSC image">는 1차해석에서 계산되며, 휨평면 상에서 비지지된 부분의 양끝에서 발생하는 모멘트로서 각각 절댓값이 작은 것과 큰 것이다. <img src="../../assets/2277e676aaefc03157b9abf0eb484123026b1b15455ca02dca61399646a15997.gif" alt="KCSC image">는 부재의 휨이 복곡률이면 양(<img src="../../assets/ed3a5bb543a0b64739b685b95991e2fd3b3f8c9bda80e272be5aa63eb9521eb0.gif" alt="KCSC image">)의 값이며, 부재의 휨이 단곡률이면 음(<img src="../../assets/e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif" alt="KCSC image">)의 값을 갖는다.
 
-② 지지점 사이에 횡하중이 작용하는 보-기둥부재의 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">은 해석에 의해 계산하거나 모든 경우에 있어 보수적으로 1.0으로 할 수 있다.
+② 지지점 사이에 횡하중이 작용하는 보-기둥부재의 $`C_m`$은 해석에 의해 계산하거나 모든 경우에 있어 보수적으로 1.0으로 할 수 있다.
 
 <img src="../../assets/c76f9c9ab0bbe36ac33d9d3d2bf18be86673ee29523b96d56371f5a1c5567f06.gif" alt="KCSC image"> : 휨평면 상에서 횡방향으로 단부가 구속된 부재의 탄성좌굴강도
 
@@ -410,7 +410,7 @@ $$
 
 ##### 4.5.2.2 <img src="../../assets/5fe6546fa625c8af50529e98bf81bad554ff70be43c5369d87bf6451d5431c90.gif" alt="KCSC image">에 대한 증폭계수 <img src="../../assets/b0e0eca7566a7d0abc64dd0ce668759082958d298e22818027b0b8203631a732.gif" alt="KCSC image">
 
-(1) 각 층에 대한 증폭계수 <img src="../../assets/0e6533caa636cc9af9ad249a8f8898aa3c80b4632ab629a507582d67a34a2119.gif" alt="KCSC image">는 다음과 같이 계산한다.
+(1) 각 층에 대한 증폭계수 $`B_2`$는 다음과 같이 계산한다.
 
 $$
 B_2 = \frac{1}{1 - \frac{P_{story}}{P_{estory}}} \ge 1 \tag{4.5-6}

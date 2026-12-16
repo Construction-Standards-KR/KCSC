@@ -372,9 +372,9 @@ $`A_v`$      ：웨브의 단면적
 
 <img src="../../assets/4033f7093559100249ca99aeea032caaaca5bca3258ea30f5f08f32f33d8a7f1.gif" alt="KCSC image">       ：모서리(곡면부)의 항복응력 결정을 위한 계수
 
-<img src="../../assets/51715690dc3de543411c7b29d2d13d1b0f3dd05e0064181b7bb4089340ce70a0.gif" alt="KCSC image">       ：P-δ 효과를 고려하기 위한 계수
+$`B_1`$       ：P-δ 효과를 고려하기 위한 계수
 
-<img src="../../assets/0e6533caa636cc9af9ad249a8f8898aa3c80b4632ab629a507582d67a34a2119.gif" alt="KCSC image">       ：P-∆ 효과를 고려하기 위한 계수
+$`B_2`$       ：P-∆ 효과를 고려하기 위한 계수
 
 $`C`$        ：압축 부재에서는 전체 원단면적에 대한 모서리(곡면부) 전체 단면적의 비; 휨 부재에서는 설계에 영향을 미치는 플랜지에서 전체 원단면적에 대한 모서리(곡면부) 전체 단면적의 비
 
@@ -382,7 +382,7 @@ $`C`$        ：계수
 
 $`C`$        ：지압계수
 
-<img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">       ：모멘트 변화를 고려한 휨강도 보정계수
+$`C_b`$       ：모멘트 변화를 고려한 휨강도 보정계수
 
 $`C_c`$       ：상관계수
 
@@ -390,7 +390,7 @@ $`C_c`$       ：상관계수
 
 <img src="../../assets/1ea6bbe61a2bffbab9e86213193bcd9db1ed216d3d20ad76ae010d0db4e40c07.gif" alt="KCSC image">       ：웨브의 세장계수
 
-<img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">      ：골조의 횡방향 변형이 발생하지 않을 때의 계수
+$`C_m`$      ：골조의 횡방향 변형이 발생하지 않을 때의 계수
 
 $`C_n`$      ：지압길이계수
 
@@ -688,7 +688,7 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 $`M_n
 
 <img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image">      ：재료계수의 평균값
 
-<img src="../../assets/07b27fdbdb8c613c228e9726e40276f7da14f3180d730e134d3c406474ad05e3.gif" alt="KCSC image">：<img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">값을 결정하는 비지지구간의 모멘트의 절대값
+<img src="../../assets/07b27fdbdb8c613c228e9726e40276f7da14f3180d730e134d3c406474ad05e3.gif" alt="KCSC image">：$`C_b`$값을 결정하는 비지지구간의 모멘트의 절대값
 
 $`M_n`$      ：공칭휨강도
 
@@ -1842,7 +1842,7 @@ $$
 
 가. 해석
 
-각각의 부재력에 대한 시스템 및 부재 변형의 영향을 반영하여 P-Δ 및 P-δ 효과를 고려하여 탄성해석을 적용한다. 대안으로 부재력에  대한 시스템 변형의 영향을 반영하는  P-∆ 효과만 고려된 탄성 해석을 수행하되, 계수하중에 대한 소요휨강도 $`M_u`$는 4.1.1.2(1)①가.에 따라 <img src="../../assets/51715690dc3de543411c7b29d2d13d1b0f3dd05e0064181b7bb4089340ce70a0.gif" alt="KCSC image">계수를 곱하여 산정한다.
+각각의 부재력에 대한 시스템 및 부재 변형의 영향을 반영하여 P-Δ 및 P-δ 효과를 고려하여 탄성해석을 적용한다. 대안으로 부재력에  대한 시스템 변형의 영향을 반영하는  P-∆ 효과만 고려된 탄성 해석을 수행하되, 계수하중에 대한 소요휨강도 $`M_u`$는 4.1.1.2(1)①가.에 따라 $`B_1`$계수를 곱하여 산정한다.
 
 나. 초기변형의 고려
 
@@ -1958,7 +1958,7 @@ $$
 
 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">: 2차효과가 포함된 소요축강도
 
-P-δ 효과에 의한 증폭계수 <img src="../../assets/51715690dc3de543411c7b29d2d13d1b0f3dd05e0064181b7bb4089340ce70a0.gif" alt="KCSC image">은 식 4.1-7에 의해 산정한다. 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">는 반복해석에 의해 산정하거나, <img src="../../assets/57c56044ff88c1e8fecdcbddee8adff614570f30294d6fb88c8f563927faf6c8.gif" alt="KCSC image">로 할 수 있다.
+P-δ 효과에 의한 증폭계수 $`B_1`$은 식 4.1-7에 의해 산정한다. 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">는 반복해석에 의해 산정하거나, <img src="../../assets/57c56044ff88c1e8fecdcbddee8adff614570f30294d6fb88c8f563927faf6c8.gif" alt="KCSC image">로 할 수 있다.
 
 $$
 B_1 = C_m / (1 - P_u / P_{e1}) \ge 1.0 \tag{4.1-7}
@@ -1976,7 +1976,7 @@ $$
 
 <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image">의 부호 : 부재의 변형이 복곡률이면 양수, 단곡률이면 음수이다.
 
-나. 지지점 사이에 횡하중이 작용하는 보-기둥에 대한 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">은 해석에 의해 결정하거나 보수적으로 모든 경우에 대해 1.0을 적용한다.
+나. 지지점 사이에 횡하중이 작용하는 보-기둥에 대한 $`C_m`$은 해석에 의해 결정하거나 보수적으로 모든 경우에 대해 1.0을 적용한다.
 
 다. <img src="../../assets/169e5c34ed6d09ead7ea14b5325d5032098a193507d4ea94017c140fc96b32d4.gif" alt="KCSC image">는 휨평면에서 부재의 탄성임계좌굴강도이며, 부재의 양단부에서 횡변형이 없다는 조건하에 산정한다.
 
@@ -1992,7 +1992,7 @@ $$
 
 = 1.0, 해석에 의해 더 작은 값을 확정할 수 없는 경우
 
-각층과 각횡변형의 방향에 대한 P-∆ 효과 증폭계수 <img src="../../assets/0e6533caa636cc9af9ad249a8f8898aa3c80b4632ab629a507582d67a34a2119.gif" alt="KCSC image">는 다음과 같이 산정한다.
+각층과 각횡변형의 방향에 대한 P-∆ 효과 증폭계수 $`B_2`$는 다음과 같이 산정한다.
 
 $$
 B_2 = 1 / [1 - (P_{story} / P_{e,story})] \ge 1.0 \tag{4.1-10}
@@ -2672,7 +2672,7 @@ $$
 
 <img src="../../assets/77177e1c3caaa4f83a6adac5c313ad70ecb5b1571f1dd72291d702fbe28e962a.gif" alt="KCSC image"> : 비지지구간의 3/4 지점 모멘트의 절댓값
 
-모든 경우에 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">값을 보수적으로 1을 적용하는 것이 허용된다. 자유단이 횡지지되지 않은 캔틸레버와 내민부분의 경우 <img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">를 1로 할 수 있다.
+모든 경우에 $`C_b`$값을 보수적으로 1을 적용하는 것이 허용된다. 자유단이 횡지지되지 않은 캔틸레버와 내민부분의 경우 $`C_b`$를 1로 할 수 있다.
 
 <img src="../../assets/2f7cb2ce9919786190cc1383fc304fea0ca2b6ee0c2e2e72b19941a7eb039651.gif" alt="KCSC image"> : 전단중심에 대한 단면극관성반경
 

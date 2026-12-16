@@ -962,7 +962,7 @@ $$
 
 (3) 변위해석만을 목적으로 할 경우에는 건축물의 고유주기 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image">의 산정에 7.2-3에 제시된 주기의 상한값을 적용할 필요는 없다.
 
-또한, 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 <img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image">효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
+또한, 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 $`P - \Delta`$효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
 
 ##### 7.2.8.2 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
 
@@ -1150,7 +1150,7 @@ $$
 
 (1) 밑면전단력 <img src="../../assets/513badb0858080f1cec9fb5e7fc71ec271625d632403103e21c2f01f07c6dccb.gif" alt="KCSC image">, 층전단력, 층간변위, 층변위, 부재력 등의 설계값은 각 모드의 영향을 제곱합제곱근법(Square Root of Sum of Square：SRSS) 또는 완전2차조합법(Complete Quadratic Combination：CQC)으로 조합하여 구한다.단, 일련된 각 모드의 주기 차이가 25퍼센트 이내일 때에는 CQC를 사용하여야 한다.
 
-(2) 응답스펙트럼해석에 의한 밑면전단력 <img src="../../assets/d5599cf63ecce01e08877e1b4f9eb599322090c58b51924b35529d1e51c0f12f.gif" alt="KCSC image">가 7.2.3에 따라 구한 고유주기를 사용하여 등가정적해석법으로 산정한 밑면전단력 <img src="../../assets/f52e471990f8adcd7e0f1a349b4f9f74eb624e6748e7726c3798934503daf5c5.gif" alt="KCSC image">의 85%보다 작은 경우에는 7.3.3.5(1)에서 구한 설계값에 다음의 보정계수 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">을 곱하여 사용한다. 단, 층간변위에는 보정계수 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">을 곱하지 않는다.
+(2) 응답스펙트럼해석에 의한 밑면전단력 <img src="../../assets/d5599cf63ecce01e08877e1b4f9eb599322090c58b51924b35529d1e51c0f12f.gif" alt="KCSC image">가 7.2.3에 따라 구한 고유주기를 사용하여 등가정적해석법으로 산정한 밑면전단력 <img src="../../assets/f52e471990f8adcd7e0f1a349b4f9f74eb624e6748e7726c3798934503daf5c5.gif" alt="KCSC image">의 85%보다 작은 경우에는 7.3.3.5(1)에서 구한 설계값에 다음의 보정계수 $`C_m`$을 곱하여 사용한다. 단, 층간변위에는 보정계수 $`C_m`$을 곱하지 않는다.
 
 $$
 C_m = 0.85 \frac{V}{V_t} \ge 1.0 \tag{7.3-9}

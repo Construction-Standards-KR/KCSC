@@ -1244,7 +1244,7 @@ $$
 
 식 (4.2-26)에서 유효외부뚫림변수 <img src="../../assets/54a67c65abb6a1645d71abea58f82b32478a54169ea557004d5247f5360715dd.gif" alt="KCSC image">는 $`\theta`$를 초과하지 못한다. 이 한계상태는 <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image">일 때와 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">, <img src="../../assets/dc038c0dfabc9088de1d38e896ad783b22b4fc1f621cd0ad973be31bc4a9ffce.gif" alt="KCSC image">일 때 검토할 필요가 없다.
 
-(3) 측벽강도의 한계상태에 관하여 인장 지강관의 설계강도는 측벽 국부항복의 설계강도로 취급한다. 측벽강도의 한계상태에 관하여 압축 지강관의 설계강도는 측벽 국부항복응력과 측벽 국부크리플링강도 중에서 작은 값으로 한다. 90<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">보다 작은 지강관을 갖는 X형 접합에 대하여는, 주강관 측벽의 전단파괴에 관하여  KDS 14 31 10(4.3.2.1.2.5)에 추가적으로 검토해야 한다.
+(3) 측벽강도의 한계상태에 관하여 인장 지강관의 설계강도는 측벽 국부항복의 설계강도로 취급한다. 측벽강도의 한계상태에 관하여 압축 지강관의 설계강도는 측벽 국부항복응력과 측벽 국부크리플링강도 중에서 작은 값으로 한다. 90$`0`$보다 작은 지강관을 갖는 X형 접합에 대하여는, 주강관 측벽의 전단파괴에 관하여  KDS 14 31 10(4.3.2.1.2.5)에 추가적으로 검토해야 한다.
 
 주강관과 지강관이 같은 폭(<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image">)이 아니라면 이 한계상태는 검토할 필요가 없다.
 
@@ -1292,7 +1292,7 @@ $$
 
 (4) 간격: <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">, 지강관 벽두께의 총합 이상
 
-(5) (더 작은 <img src="../../assets/f11d69aeac51f6caa289e608ebcf10238b4d93b94dd7cedcc05b32a710354615.gif" alt="KCSC image">) &gt; (더 큰 <img src="../../assets/f11d69aeac51f6caa289e608ebcf10238b4d93b94dd7cedcc05b32a710354615.gif" alt="KCSC image">)의 0.63배 값
+(5) (더 작은 $`B_b`$) &gt; (더 큰 $`B_b`$)의 0.63배 값
 
 ①  주강관벽 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image"> )
 
@@ -1388,7 +1388,7 @@ $$
 L_e = \frac{2(H_b - 1.2t_b)}{\sin\theta} \tag{4.2-42}
 $$
 
-50<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">와 60<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">사이의 $`\theta`$값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
+50$`0`$와 60$`0`$사이의 $`\theta`$값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
 
 (2) 각 지강관 주위의 간격 K형 접합에서
 
@@ -1404,7 +1404,7 @@ $$
 L_e = \frac{2 (H_b - 1.2 t_b)}{\sin \theta} + (B_b - 1.2 t_b) \tag{4.2-44}
 $$
 
-③  50<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">와 60<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image"> 사이의 $`\theta`$값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
+③  50$`0`$와 60$`0`$ 사이의 $`\theta`$값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
 
 식 (4.2-41)∼식 (4.2-44)까지의 위의 규정 대신에 다른 합리적인 방법도 허용한다.
 
