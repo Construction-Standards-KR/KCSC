@@ -2447,7 +2447,7 @@ $$
 
 ##### 4.1.3.2 설계
 
-(1) 단면을 구성하고 있는 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">번 벽체에 비틀림모멘트에 의해 유발되는 전단력 <img src="../../assets/13eab4571023ea1465779395e25055122d9e194415356a914a4eae2669022e72.gif" alt="KCSC image">는 식(4.1-36)으로 산정하여야 한다(그림 4.1-8 참조).
+(1) 단면을 구성하고 있는 $`i`$번 벽체에 비틀림모멘트에 의해 유발되는 전단력 <img src="../../assets/13eab4571023ea1465779395e25055122d9e194415356a914a4eae2669022e72.gif" alt="KCSC image">는 식(4.1-36)으로 산정하여야 한다(그림 4.1-8 참조).
 
 $$
 V_{u,i} = q y_i \tag{4.1-36}
@@ -2463,9 +2463,9 @@ $`A_0`$ = 속빈 공간을 포함하는, 벽체의 중심선으로 둘러싸인 
 
 <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> = 벽을 따라 흐르는 전단류
 
-<img src="../../assets/52ac1f3a223b7b4b141d58bb32909813b1e0306670bda959edf22d90ecf89d3d.gif" alt="KCSC image"> = <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">번 벽체의 전단응력
+<img src="../../assets/52ac1f3a223b7b4b141d58bb32909813b1e0306670bda959edf22d90ecf89d3d.gif" alt="KCSC image"> = $`i`$번 벽체의 전단응력
 
-<img src="../../assets/a80fdc4d8f7c2a83ff68c97134126dd16aba76decf83e1377c12dac5fc0ceebc.gif" alt="KCSC image"> = 인접 벽체와의 교차점 사이의 거리로 정의된 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">번 벽의 측면 길이
+<img src="../../assets/a80fdc4d8f7c2a83ff68c97134126dd16aba76decf83e1377c12dac5fc0ceebc.gif" alt="KCSC image"> = 인접 벽체와의 교차점 사이의 거리로 정의된 $`i`$번 벽의 측면 길이
 
 <img src="../../assets/df0cb139f0ae7fb93b90555158e2c2ebf8746750f1d18faff5f966e3a8bcfa49.gif" alt="KCSC image"> = <img src="../../assets/18cb8c81ce0657392af62b3eb8196d60273bc7a865deaa0f55fa9c459ba4a5c5.gif" alt="KCSC image">로 결정하는 유효 벽두께로,
     속찬 단면 : <img src="../../assets/932c3dfccd35d4e8ebc16db57d18718f0f9c5df5e510d9f379f1477f9d77c0da.gif" alt="KCSC image"> 범위

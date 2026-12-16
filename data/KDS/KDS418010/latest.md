@@ -440,9 +440,9 @@ $$
 
 여기서,
 
-<img src="../../assets/2318eb1aa3b3bfb80396078f1aee21d6125b10a1174ed9facbfeb6b5c7babc7d.gif" alt="KCSC image"> : 1.6.5(1)①이나 ②를 통해 산정한 부재 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">의 국부좌굴응력
+<img src="../../assets/2318eb1aa3b3bfb80396078f1aee21d6125b10a1174ed9facbfeb6b5c7babc7d.gif" alt="KCSC image"> : 1.6.5(1)①이나 ②를 통해 산정한 부재 $`i`$의 국부좌굴응력
 
-<img src="../../assets/93fdfd7d517d894173e35fc39611afb7a302608a994c40b6c027be11241172c4.gif" alt="KCSC image"> : 부재 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">의 단면적
+<img src="../../assets/93fdfd7d517d894173e35fc39611afb7a302608a994c40b6c027be11241172c4.gif" alt="KCSC image"> : 부재 $`i`$의 단면적
 
 #### 1.6.4 부재좌굴과 국부좌굴의 상호작용
 

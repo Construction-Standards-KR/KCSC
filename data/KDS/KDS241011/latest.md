@@ -962,7 +962,7 @@ $`M_i`$  = 주철근이 차량방향에 평행인 경우 단순 바닥판의 폭
 
 <img src="../../assets/dc0b36be90797b4950dff35837ab3de13f2443d71a03b2985b65730a9b7cd8d9.gif" alt="KCSC image"> = <img src="../../assets/124147d7ec012bd356e1c930942b401ca6c88d6c583db605662465284c17e981.gif" alt="KCSC image"> 보다 큰 가로 흔들이를 발생시키는 계수하중을 재하시켜 선형 뼈대 해석으로 구한 압축부재 모멘트. 양의 값을 가진다.(N․mm) (4.5.3.3 (2))
 
-<img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">  = 보, 세로보, 거더의 개수 (4.6.3.1) (4.6.3.2)
+$`N_b`$  = 보, 세로보, 거더의 개수 (4.6.3.1) (4.6.3.2)
 
 <img src="../../assets/3225c5493b9cf4c48b2a82f975ed4fea448f38f627bdb392501b24ceb0696d89.gif" alt="KCSC image">  = 콘크리트 박스 거더의 격실 개수 (4.6.3.1)
 
@@ -1588,7 +1588,7 @@ $`K'`$  = 시공방법에 따른 상수
 
 $`L`$  = 보의 지간(mm)
 
-<img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image"> = 보, 세로보, 및 거더의 개수
+$`N_b`$ = 보, 세로보, 및 거더의 개수
 
 <img src="../../assets/3225c5493b9cf4c48b2a82f975ed4fea448f38f627bdb392501b24ceb0696d89.gif" alt="KCSC image"> = 콘크리트 박스 거더에서 격실의 개수
 

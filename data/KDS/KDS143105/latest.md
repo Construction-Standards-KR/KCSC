@@ -1260,35 +1260,35 @@ $`M_s`$   :       설계휨강도(N·mm); 하중조합으로 구해진 소요 2�
 
 $`M_{sb}`$  :       가로보의 설계휨강도(N·mm)
 
-<img src="../../assets/0170082ade725fe81b174fcc8e50bce4d6c84082dec9dbe73625f68308afe4cf.gif" alt="KCSC image">  :       종방향 리브의 설계휨강도(N·mm)
+$`M_{ss}`$  :       종방향 리브의 설계휨강도(N·mm)
 
-<img src="../../assets/2e26555bb62f22a75a8f0c359a78b87bc33d41e8cd41236a77910afa2b472c10.gif" alt="KCSC image">  :       인접 리브로부터 전달되는 축중하중에 의한 바닥판의 설계휨강도(N·mm)
+$`M_{st}`$  :       인접 리브로부터 전달되는 축중하중에 의한 바닥판의 설계휨강도(N·mm)
 
-<img src="../../assets/adaf40dd7ec8cd262a7ee4b51b4be4a0400d9230e7f715495605f06128a2155e.gif" alt="KCSC image">         : $`x`$-방향, $`y`$-방향의 설계하중에 의한 휨모멘트(N·mm)
+$`M_{sx}, M_{sy}`$         : $`x`$-방향, $`y`$-방향의 설계하중에 의한 휨모멘트(N·mm)
 
-<img src="../../assets/54114cd61365161c9e33c79b87a88f39b402e4c15a5d3fc5a353a8a12f38b799.gif" alt="KCSC image">              : 하중조합을 사용하는 지강관의 소요 면내휨강도(N·mm)
+$`M_{s-ip}`$              : 하중조합을 사용하는 지강관의 소요 면내휨강도(N·mm)
 
-<img src="../../assets/95bac0590acafde9bee6d79a053169cf016000e9ae70c1489d1b5261cd3c3014.gif" alt="KCSC image">             : 하중조합을 사용하는 지강관의 소요 면외휨강도(N·mm)
+$`M_{s-op}`$             : 하중조합을 사용하는 지강관의 소요 면외휨강도(N·mm)
 
 $`M_u`$  :       설계하중에 의한 휨모멘트 ; 설계하중에 의한 최대 패널모멘트; 하중조합을 사용하는 주강관의 소요휨강도(N·mm)
 
-<img src="../../assets/6f74e3641996bd209d7a207d4804427f515404eb1475e1e75bf60bedbf248dbb.gif" alt="KCSC image">  :       강바닥판 리브의 국부 설계휨모멘트(N·mm)
+$`M_{us}`$  :       강바닥판 리브의 국부 설계휨모멘트(N·mm)
 
-<img src="../../assets/3912f74affd00e7bda611e63c8e53d1ab29d868675a7ef242324ecf6cc55c6e3.gif" alt="KCSC image">  :       소성힌지 위치에서 기둥 중심선까지의 전단증폭에 의한 누가모멘트(N·mm)
+$`M_{uv}`$  :       소성힌지 위치에서 기둥 중심선까지의 전단증폭에 의한 누가모멘트(N·mm)
 
-<img src="../../assets/294374449e2ac0febdbf3964f494813bcc3431dc79725104ec2755c9824d78c5.gif" alt="KCSC image"> :       이음점에서 웨브 높이 중앙에서의 설계모멘트(N·mm)
+$`M_{uw}`$ :       이음점에서 웨브 높이 중앙에서의 설계모멘트(N·mm)
 
-<img src="../../assets/2504ee9707187d6148677b28b913e5057666b0c4b9820ddb5f151aa57c5c44ff.gif" alt="KCSC image">       : $`x`$-방향, $`y`$-방향에서의 설계하중에 의한 휨모멘트(N·mm)
+$`M_{ux}, M_{uy}`$       : $`x`$-방향, $`y`$-방향에서의 설계하중에 의한 휨모멘트(N·mm)
 
-<img src="../../assets/c082526bf8afd68c1ef9058664e3599cd19c0627be0a94234a51f01f74111ab1.gif" alt="KCSC image">  :       설계풍하중에 의한 바닥플랜지의 최대 횡방향모멘트(N·mm)
+$`M_u`$  :       설계풍하중에 의한 바닥플랜지의 최대 횡방향모멘트(N·mm)
 
-<img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">   :       항복휨강도 ; 웨브항복을 고려하지 않을 경우의 항복휨모멘트(N·mm)
+$`M_{\mu}`$   :       항복휨강도 ; 웨브항복을 고려하지 않을 경우의 항복휨모멘트(N·mm)
 
-<img src="../../assets/6df66596747774ff57e0704e364f11b68dd1cc947459c983eb2e9f95bc6df7bc.gif" alt="KCSC image">  :       콘크리트로 채워진 부재에서 합성단면의 항복휨강도(N·mm); 압축플랜지 항복기준  항복모멘트 (N·mm)
+$`M_{\mu c}`$  :       콘크리트로 채워진 부재에서 합성단면의 항복휨강도(N·mm); 압축플랜지 항복기준  항복모멘트 (N·mm)
 
-<img src="../../assets/65bc9dbe8e3ffe1c5347e3fbcbb014f5ff53e5063e4ad95861595cd9a1f7e0a6.gif" alt="KCSC image">  :       웨브의 항복을 고려할 경우 항복모멘트강도(N·mm)
+$`M_{ys}`$  :       웨브의 항복을 고려할 경우 항복모멘트강도(N·mm)
 
-<img src="../../assets/bc9b85e11ba6ad8a7e6eae0a59849f4e10f9c05fb077c7f96adf1b2d7d2ba6c9.gif" alt="KCSC image">  :       인장플랜지 항복기준 항복모멘트 (N·mm)
+$`M_{yz}`$  :       인장플랜지 항복기준 항복모멘트 (N·mm)
 
 $`M_1`$   :       상부아치 정점부까지 고정하중에 의한 휨모멘트(kN·m/m); $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, $`M_2`$와  $`M_o`$또는 $`M_{m id}`$를 선형 보간하여 구한 모멘트 중 $`C_b`$값을 작게 발생시키는 것으로 한다. (N·mm)
 
@@ -1296,59 +1296,59 @@ $`M_2`$   :       브레이싱 양단지점에서 플랜지에 압축응력을 �
 
 $`N`$    :       응력범위의 반복횟수; 강관축과 나란한 하중지지 길이; 집중하중이 작용하는 폭(다만, $`\bar{k}`$ 보다 작지 않아야 함)(mm); 베어링의 길이 (mm)
 
-<img src="../../assets/51c437924fbca2e437ea0a4072f032945b5de6f07e733288ae15499ee2a39cc9.gif" alt="KCSC image"> :       파괴검사
+$`NDT`$ :       파괴검사
 
-<img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">   :       인장력을 받는 볼트의 수
+$`N_b`$   :       인장력을 받는 볼트의 수
 
-<img src="../../assets/69ba00b6c76750bd9eb6bef7943073da310c247df6bd37fbbfcef7b53b3a64ae.gif" alt="KCSC image">   :       구조물과 흙의 휨강성비
+$`N_F`$   :       구조물과 흙의 휨강성비
 
-<img src="../../assets/3e6bb4eeee92fde0750ad0fc1dde1855b29d4daabcf6850533d5bb4b8d352fd2.gif" alt="KCSC image">   :       <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층에 적용되는 가상하중; 추가적인 횡하중 (N)
+$`N_i`$   :       $`i`$층에 적용되는 가상하중; 추가적인 횡하중 (N)
 
-<img src="../../assets/16d3a2d2cec0e4f0e7b743a48b77829c3273bb209081caaa7bdbe1eef0c9ab93.gif" alt="KCSC image">   :       전단단면수; 볼트 당 전단단면수
+$`N_s`$   :       전단단면수; 볼트 당 전단단면수
 
-<img src="../../assets/0d718591103464c92170e8537692641e39a567a6378e23f1e77797e763b79620.gif" alt="KCSC image">   :       오버랩 접합계수
+$`O_u`$   :       오버랩 접합계수
 
 $`P`$    :       강도한계상태에서 전단연결재의 설계를 위한 콘크리트 바닥판의 총 공칭전단력 (N)
 
-<img src="../../assets/56a0ceb28a63328ea85069ac100d0353cc68b65459e973ab31cc0258b3b052ed.gif" alt="KCSC image">   :       비지지구간의 1/4지점에서 압축플랜지 하중의 절댓값(N)
+$`P_A`$   :       비지지구간의 1/4지점에서 압축플랜지 하중의 절댓값(N)
 
-<img src="../../assets/84336232158e1c1bd5db9e59aa04216f6ae39926e23522eef0924c5d291059ea.gif" alt="KCSC image">   :       비지지구간의 중앙지점에서 압축플랜지 하중의 절댓값(N)
+$`P_B`$   :       비지지구간의 중앙지점에서 압축플랜지 하중의 절댓값(N)
 
-<img src="../../assets/49a05aa77f3322daa13d583dcaa48778e142be8f58f9a576866efa7998e3dea0.gif" alt="KCSC image">   :       압축강도; 설계 축방향 압축 또는 인장강도; 비지지구간의 3/4지점에서 압축플랜지 하중의 절댓값(N)
+$`P_c`$   :       압축강도; 설계 축방향 압축 또는 인장강도; 비지지구간의 3/4지점에서 압축플랜지 하중의 절댓값(N)
 
-<img src="../../assets/065ee990d2911f7443d512dcace40c854348cb139a191918f9bc8cd5d7ecc9d9.gif" alt="KCSC image">  :       면외휨을 고려한 압축강도(N)
+$`P_{co}`$  :       면외휨을 고려한 압축강도(N)
 
-<img src="../../assets/7a73783f73bde24fc7d9bd64c4718087b9b6579a246900a5f9f03176f75c5a20.gif" alt="KCSC image">  :       축당 설계하중(kN)
+$`P_{DB}`$  :       축당 설계하중(kN)
 
-<img src="../../assets/8e6d5a4caf3d122ec89fa644337a2e1bbc072bbcc8ebcf9c623c08b635d89e7a.gif" alt="KCSC image">           : 고려하는 변위의 방향으로의 층에 대한 탄성좌굴강도 (N)
+$`P_{estory}`$           : 고려하는 변위의 방향으로의 층에 대한 탄성좌굴강도 (N)
 
-<img src="../../assets/c76f9c9ab0bbe36ac33d9d3d2bf18be86673ee29523b96d56371f5a1c5567f06.gif" alt="KCSC image">  :       휨평면 상에서 횡방향으로 단부가  구속된 부재의 탄성좌굴강도(N)
+$`P_{e1}`$  :       휨평면 상에서 횡방향으로 단부가  구속된 부재의 탄성좌굴강도(N)
 
 $`P_h`$   :       설계하중에 의해 최대모멘트가 발생될 때의 가새점에서의 압축플랜지의 하중(N)
 
-<img src="../../assets/bbe7aa9cbf1128c40a6d4e9b3028c48f4470772b08acef7b20d7b653b02d7fc8.gif" alt="KCSC image">   :       골조의 횡변위가 발생할 때의 1차축강도(N)
+$`P_{k}`$   :       골조의 횡변위가 발생할 때의 1차축강도(N)
 
-<img src="../../assets/8f208a0fe3fda62882af71ff136a1d17455751b8079465bcb7087fcb340cd4a1.gif" alt="KCSC image">   :       설계하중에 의해 최소모멘트가 발생될 때의 가새점에서의 압축플랜지의 하중(N)
+$`P_{i}`$   :       설계하중에 의해 최소모멘트가 발생될 때의 가새점에서의 압축플랜지의 하중(N)
 
-<img src="../../assets/a48a93ef1056ed0684a24420b9af8be94521db0b396cb05f52068cdae1198398.gif" alt="KCSC image">   :       골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차축강도(N)
+$`P_{ii}`$   :       골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차축강도(N)
 
-<img src="../../assets/6c9dea82d250708782a710aa9d6755aa73c493f95baafe74da96848ad9ac99f3.gif" alt="KCSC image"> :       비지지구간에서 최대 압축플랜지 하중의 절댓값(N)
+$`P_{max}`$ :       비지지구간에서 최대 압축플랜지 하중의 절댓값(N)
 
-<img src="../../assets/2387257be74dea3e477c7d384ac5fb2393ef7e434931f3b6919dd12aad6523c4.gif" alt="KCSC image">  :       고려되는 변위의 방향으로의 모멘트골조가 있는 층에서 기둥에 작용하는 전체 수직하중(가새골조 시스템에 대해서는 0이다.)
+$`P_{mf}`$  :       고려되는 변위의 방향으로의 모멘트골조가 있는 층에서 기둥에 작용하는 전체 수직하중(가새골조 시스템에 대해서는 0이다.)
 
-$`P_n`$   :       공칭강도; 공칭지압강도; 공칭압축강도(N); 축방향 공칭설계강도 (N); 강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 콘크리트 바닥판의 총 종방향 전단력으로 <img src="../../assets/13708ab013878caa2c151de853aad1209431b4a1dd0402e3c282431b7cf89853.gif" alt="KCSC image">과  <img src="../../assets/a04c8177b4f6ac5e71cdb5f20ca783e058063a1b91fa13bde72eba026204cc4d.gif" alt="KCSC image"> 중 작은 값 (N)
+$`P_n`$   :       공칭강도; 공칭지압강도; 공칭압축강도(N); 축방향 공칭설계강도 (N); 강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 콘크리트 바닥판의 총 종방향 전단력으로 $`P_{1n}`$과  $`P_{2n}`$ 중 작은 값 (N)
 
-<img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image">  :       세장효과를 고려하지 않은 합성부재의 공칭압축강도 (N)
+$`P_{n0}`$  :       세장효과를 고려하지 않은 합성부재의 공칭압축강도 (N)
 
-<img src="../../assets/13708ab013878caa2c151de853aad1209431b4a1dd0402e3c282431b7cf89853.gif" alt="KCSC image">  :       강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 거더의 종방향 힘 (N)
+$`P_{1n}`$  :       강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 거더의 종방향 힘 (N)
 
-<img src="../../assets/a04c8177b4f6ac5e71cdb5f20ca783e058063a1b91fa13bde72eba026204cc4d.gif" alt="KCSC image">  :       강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 콘크리트 바닥판의 종방향 힘 (N)
+$`P_{2n}`$  :       강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 콘크리트 바닥판의 종방향 힘 (N)
 
 <img src="../../assets/d63eef5762f37890e74ad7429102176914e7dc7c42ccee429d6dec58c90b4c81.gif" alt="KCSC image">  :       골조의 횡변위가 발생하지 않을 때의 하중조합으로 구해진 1차축강도(N)
 
 <img src="../../assets/a9ae8c7f4eeb17e9303a2566c19897e7c1acab48f181bce0acda9be734506eca.gif" alt="KCSC image">  :       전단면의 항복에 대한 공칭인장강도(N)
 
-<img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image">  :       길이효과를 고려하지 않은 공칭인장강도(N)
+$`P_{n0}`$  :       길이효과를 고려하지 않은 공칭인장강도(N)
 
 <img src="../../assets/54d140748ee265ae8c6dad419631f4542173668874b0b1487324b192835d718c.gif" alt="KCSC image">   :       편심이 없는 합성기둥의 공칭축강도(N)
 
@@ -1538,7 +1538,7 @@ $`W`$   :       상부아치 위 뒤채움 흙과 포장의 자중(kN/m)
 
 <img src="../../assets/b7538fb7b19019f497f282e213d6b39ac0587fb24cf51b9828e4a96e727c3218.gif" alt="KCSC image"> :       강재보의 상부에서 콘크리트 슬래브 또는 외피재(케이싱)의 상부까지의 거리(mm)
 
-<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image">   :       하중조합에 의해 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층에 적용되는 중력하중 (N)
+<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image">   :       하중조합에 의해 $`i`$층에 적용되는 중력하중 (N)
 
 <img src="../../assets/beecb5817660203a7abef7319e94b92a259d3d446b9ccf0a0c7d6b040388a264.gif" alt="KCSC image"> :       콘크리트의 최대 압축섬유에서 소성중립축까지의 최대거리(mm)
 
@@ -1634,7 +1634,7 @@ $`f_{\text{д}}`$   :       바닥판의 전체 축방향 응력(MPa)
 
 <img src="../../assets/a22c97e0132938a720b8fb8561f58dcb0300e30c5721466014c5c7eac0f3759b.gif" alt="KCSC image">  :       설계하중으로 인한 비제어 플랜지 중앙점의 휨응력(MPa)
 
-$`f_r`$   :       <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> 상태의 철근응력; 리브 웨브에서 면외 휨응력(MPa)
+$`f_r`$   :       $`M_{\mu}`$ 상태의 철근응력; 리브 웨브에서 면외 휨응력(MPa)
 
 $`f_s`$   :       사용하중조합I에 의한 이음점에서 검토대상 플랜지 두께 중앙에서의 최대 휨응력(MPa)
 
@@ -1672,7 +1672,7 @@ $`h_c`$    :       압연형강의 경우 중립축으로부터 압축플랜지�
 
 $`h_{\omega}`$   :       항복된 웨브 높이(mm)
 
-<img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">     :       충격계수
+$`i`$     :       충격계수
 
 <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image">     :       수직보강재의 최소 단면2차모멘트를 산정할 때 사용되는 계수
 

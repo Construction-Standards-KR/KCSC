@@ -146,7 +146,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ∙<img src="../../assets/ddf85fcf31fd20f2097149a6d34e79ed564f507a5e030e7ce2f8268345e5cc61.gif" alt="KCSC image"> : 인장을 받는 단일 부착식 앵커의 기본 부착강도, N
 
-∙<img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image"> : 균열 콘크리트에서 인장을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도, N
+∙$`N_b`$ : 균열 콘크리트에서 인장을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도, N
 
 ∙<img src="../../assets/7640fcd6aa19a9857b163035b756b9c663bdfa2c761962f68671e92399710154.gif" alt="KCSC image"> : 인장을 받는 단일 앵커의 공칭콘크리트 브레이크아웃강도, N
 
@@ -595,13 +595,13 @@ $$
 A_{Nco} = 9h_{ef}^2 \tag{4.3-4}
 $$
 
-(2)균열 콘크리트에서 인장력을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도 <img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">는 식 (4.3-5) 값을 초과할 수 없다.
+(2)균열 콘크리트에서 인장력을 받는 단일 앵커의 기본 콘크리트 브레이크아웃강도 $`N_b`$는 식 (4.3-5) 값을 초과할 수 없다.
 
 $$
 N_b = k_c \lambda_a \sqrt{f_{ck}} h_{ef}^{1.5} \tag{4.3-5}
 $$
 
-여기서, 선설치앵커에 대해서 <img src="../../assets/ad4a7acbacf9687de03ae1ca2c29adf887e65c9d32a948ac73a5b6e4a20da3e8.gif" alt="KCSC image">이며, 후설치앵커에 대한 <img src="../../assets/b1a7c626a77597702a21011a50b7c8bdf7dba7b9078bc7e2ed3363b7ae56c572.gif" alt="KCSC image">이다. 후설치앵커의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> 값은 별도의 제품 시험에 근거하여 7 이상의 값을 사용할 수 있으나, 10을 초과할 수 없다. 또한 묻힘깊이가 280mm<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"><img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">635mm인 선설치 헤드스터드와 헤드볼트에서 <img src="../../assets/bf5795e7107dc7a29573a904b9641f5105c99255dd535af674362b41f58e85f1.gif" alt="KCSC image">는 식 (4.3-6) 값 이하이어야 한다.
+여기서, 선설치앵커에 대해서 <img src="../../assets/ad4a7acbacf9687de03ae1ca2c29adf887e65c9d32a948ac73a5b6e4a20da3e8.gif" alt="KCSC image">이며, 후설치앵커에 대한 <img src="../../assets/b1a7c626a77597702a21011a50b7c8bdf7dba7b9078bc7e2ed3363b7ae56c572.gif" alt="KCSC image">이다. 후설치앵커의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> 값은 별도의 제품 시험에 근거하여 7 이상의 값을 사용할 수 있으나, 10을 초과할 수 없다. 또한 묻힘깊이가 280mm<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"><img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">635mm인 선설치 헤드스터드와 헤드볼트에서 $`N_b`$는 식 (4.3-6) 값 이하이어야 한다.
 
 $$
 N_b = 3.9 \lambda_a \sqrt{f_{ck}} h_{ef}^{5/3} \tag{4.3-6}

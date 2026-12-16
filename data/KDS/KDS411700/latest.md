@@ -202,7 +202,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/210a1f6562a5d857287e1f2d7c41538ba47d7529319fe4a5b5091265d614e520.gif" alt="KCSC image">  : 최대변위에서의 사이클당 소산에너지, kN·m
 
-·  <img src="../../assets/b258fdbcbb0f5ec7cb9d79de9a2e6ed1c62befc92c5ff9e7a8494ae2e865aa64.gif" alt="KCSC image">   : <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층의 층지진하중
+·  <img src="../../assets/b258fdbcbb0f5ec7cb9d79de9a2e6ed1c62befc92c5ff9e7a8494ae2e865aa64.gif" alt="KCSC image">   : $`i`$층의 층지진하중
 
 ·  <img src="../../assets/af526d8502faecd3eef24d197b31a0092459dae54a3027ae36299e87cfd0dca2.gif" alt="KCSC image">   : 비구조요소의 수평지진하중
 
@@ -292,7 +292,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/d4e9f623adc5bb5f9b91a2f66805dbd55c692c9a645f23440d45474d4d5ebf00.gif" alt="KCSC image">   : 건물외 구조물에서 충격하중을 유발하는 중량으로 내용물, 지붕ㆍ장비, 탱크 외벽ㆍ바 닥, 내부요소 등의 충격효과를 포함.
 
-·  <img src="../../assets/d4e9f623adc5bb5f9b91a2f66805dbd55c692c9a645f23440d45474d4d5ebf00.gif" alt="KCSC image">,<img src="../../assets/2c399428264138a415789f7065606e3c292d201d9198f200c780f712b595b2af.gif" alt="KCSC image">: <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">, $`x`$층의 건축물 중량
+·  <img src="../../assets/d4e9f623adc5bb5f9b91a2f66805dbd55c692c9a645f23440d45474d4d5ebf00.gif" alt="KCSC image">,<img src="../../assets/2c399428264138a415789f7065606e3c292d201d9198f200c780f712b595b2af.gif" alt="KCSC image">: $`i`$, $`x`$층의 건축물 중량
 
 ·  <img src="../../assets/f89817e9657eead40488cfc382c125357b176205e0b68b1ec5ecf1c0150b0df6.gif" alt="KCSC image">   : 비구조요소의 작동상태를 고려한 중량
 
@@ -872,11 +872,11 @@ $`\bar{k}`$：건축물 주기에 따른 분포계수
 
 단, 0.5초와 2.5초 사이의 주기를 가진 건축물의 경우 <img src="../../assets/0b7d46a410e4ec0c243d012ccbf8207b95ea3df5fc46287268271e3bbfaac143.gif" alt="KCSC image">는 1과 2 사이의 값을 직선보간하여 구한다.
 
-<img src="../../assets/61a71d8b6c1fd6fe590b6b4e8c395393411aa520df446797fc639031a929f8c8.gif" alt="KCSC image">：밑면으로부터 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image"> 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층까지의 높이
+<img src="../../assets/61a71d8b6c1fd6fe590b6b4e8c395393411aa520df446797fc639031a929f8c8.gif" alt="KCSC image">：밑면으로부터 $`i`$ 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층까지의 높이
 
 $`V`$：밑면전단력
 
-<img src="../../assets/7243c1ada24e86bc5bd66db68cc2a6eb615dca63ab1426bcd6144a9a3f4ca224.gif" alt="KCSC image">：<img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image"> 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층 바닥에서의 중량
+<img src="../../assets/7243c1ada24e86bc5bd66db68cc2a6eb615dca63ab1426bcd6144a9a3f4ca224.gif" alt="KCSC image">：$`i`$ 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층 바닥에서의 중량
 
 $`n`$：층수
 
@@ -890,7 +890,7 @@ $$
 V_x = \sum_{i=x}^n F_i \tag{7.2-10}
 $$
 
-여기서, <img src="../../assets/b258fdbcbb0f5ec7cb9d79de9a2e6ed1c62befc92c5ff9e7a8494ae2e865aa64.gif" alt="KCSC image">：<img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층 바닥에 작용하는 지진력
+여기서, <img src="../../assets/b258fdbcbb0f5ec7cb9d79de9a2e6ed1c62befc92c5ff9e7a8494ae2e865aa64.gif" alt="KCSC image">：$`i`$층 바닥에 작용하는 지진력
 
 ##### 7.2.6.2 강한격막
 
@@ -930,7 +930,7 @@ $$
 
 여기서, <img src="../../assets/b258fdbcbb0f5ec7cb9d79de9a2e6ed1c62befc92c5ff9e7a8494ae2e865aa64.gif" alt="KCSC image">：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층바닥에 작용하는 지진력
 
-<img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image"> 및 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">：밑면으로부터 층바닥 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image"> 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">까지의 높이(m)
+<img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image"> 및 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">：밑면으로부터 층바닥 $`i`$ 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">까지의 높이(m)
 
 $`\tau`$：다음에 의해 결정되는 전도모멘트감소계수
 
@@ -1052,9 +1052,9 @@ $$
 
 <img src="../../assets/4e31b192d1c596c2c1519b2cbe57c79e6e6523c43b74d1de37fa05721e27423b.gif" alt="KCSC image">： <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드 유효중량
 
-<img src="../../assets/e6b98140db355ee83c0a04b482b52b63e02d14488ec2815ca1b2579c7db1a22b.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층 성분
+<img src="../../assets/e6b98140db355ee83c0a04b482b52b63e02d14488ec2815ca1b2579c7db1a22b.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`i`$층 성분
 
-<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">：유효건물중량 $`W`$중 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층의 유효중량으로 <img src="../../assets/b17c2b61daae6ad739404829911bac3192496d849d46eb8503b06937e1104ec9.gif" alt="KCSC image">는 모든 고정하중 및 다음의 하중을 포함한다.
+<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">：유효건물중량 $`W`$중 $`i`$층의 유효중량으로 <img src="../../assets/b17c2b61daae6ad739404829911bac3192496d849d46eb8503b06937e1104ec9.gif" alt="KCSC image">는 모든 고정하중 및 다음의 하중을 포함한다.
 
 ① 창고로 쓰이는 공간에서는 활하중의 최소 25%(공용 차고와 개방된 주차장 건물의 경우에는 활하중은 포함시킬 필요가 없음)
 
@@ -1110,7 +1110,7 @@ $$
 
 <img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">,<img src="../../assets/0cd899a220dac33c720d6df86187677c60988acf4ee10f6d4b3b1ed2af21ad0a.gif" alt="KCSC image">：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층과 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층의 유효중량
 
-<img src="../../assets/d223e4649538cfb598e356716ec05a95d4f1b7832ca9d378f3cc5005ac32428e.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">층 성분
+<img src="../../assets/d223e4649538cfb598e356716ec05a95d4f1b7832ca9d378f3cc5005ac32428e.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`i`$층 성분
 
 <img src="../../assets/c3f84abe9ca12a4f14231e226437955b1446cc9282295ec6dffd990d348f56bc.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`x`$층 성분
 

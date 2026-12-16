@@ -358,7 +358,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image"> : $`y`$축에 대한 소요휨강도, N·mm
 
-● <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> : 최대변형율, <img src="../../assets/3c20c57fcd048ec148fb5c6e05e0dfc1c6dd84898d5b2b291bd144f72d256136.gif" alt="KCSC image">를 유발하는 모멘트, N·mm
+● $`M_{\mu}`$ : 최대변형율, <img src="../../assets/3c20c57fcd048ec148fb5c6e05e0dfc1c6dd84898d5b2b291bd144f72d256136.gif" alt="KCSC image">를 유발하는 모멘트, N·mm
 
 ● $`M_1`$ : 단부모멘트 중 작은 값, N·mm
 
@@ -378,7 +378,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`P_n`$ : 접합부의 공칭강도, N
 
-● <img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image"> : 5.1의 $`F_n = F_y`$인 경우에 따라 산정한 부재의 공칭축하중, N
+● $`P_{n0}`$ : 5.1의 $`F_n = F_y`$인 경우에 따라 산정한 부재의 공칭축하중, N
 
 ● $`P_u`$ : 소요축강도, N
 
@@ -1094,7 +1094,7 @@ $`\bar{k}`$   : 평판 좌굴계수(웨브에 의해 지지된 구속판요소 �
 
 (가) 4.6.1.1(1)의 절차를 적용하는 경우,
 
-요소의 초기 압축항복이 고려되는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image"> = $`F_{\mu c}`$이고 요소의 초기압축항복이 고려되지 않는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 초기항복모멘트, <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">에 대하여 유효단면을 고려하여 결정하여야 한다.
+요소의 초기 압축항복이 고려되는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image"> = $`F_{\mu c}`$이고 요소의 초기압축항복이 고려되지 않는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 초기항복모멘트, $`M_{\mu}`$에 대하여 유효단면을 고려하여 결정하여야 한다.
 
 (나) 4.6.1.1(2)의 절차를 적용하는 경우,
 
@@ -2118,7 +2118,7 @@ $$
 
 <img src="../../assets/4fee658e7187385f9b27b3b52769bcd7192207cfb90062cbed43b0756eb9c371.gif" alt="KCSC image"> : 압축 최연단에서 응력 <img src="../../assets/ede63fb982373079efbc2ba73f274a03427442bec73114ec3287e7a7bddf59a0.gif" alt="KCSC image">로 계산되는 유효단면의 탄성단면계수, mm3
 
-$`M_c`$ : <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">의 최댓값을 갖는 다음 조건항 ①, ② 또는 ③에 따라 산정한 임계모멘트, N·mm
+$`M_c`$ : $`M_{\mu}`$의 최댓값을 갖는 다음 조건항 ①, ② 또는 ③에 따라 산정한 임계모멘트, N·mm
 
 ① 웨브에 수직한 도심축 (x-축)에 대해 휨이 발생하는 2축대칭 H 단면 또는 I 단면
 
@@ -2134,7 +2134,7 @@ $$
 M_c = 0.5 \pi^2 E_0 C_b \left(\frac{E_t}{E_0}\right) \left(\frac{d I_{yc}}{L^2}\right) \tag{4.5-17}
 $$
 
-또는 $`M_c`$는 최댓값으로 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를 갖는 식(4.5-18)의 휨모멘트의 1/2로 산정할 수 있다.
+또는 $`M_c`$는 최댓값으로 $`M_{\mu}`$를 갖는 식(4.5-18)의 휨모멘트의 1/2로 산정할 수 있다.
 
 ③ 1축 대칭단면에 대해 ($`x`$-축을 대칭축으로 가정한다)
 
@@ -2152,7 +2152,7 @@ $$
 M_c = C_s C_b A \sigma_{ex} \times \left(j + C_s \sqrt{j^2 + r_o^2 \frac{\sigma_t}{\sigma_{ex}}}\right) \tag{4.5-19}
 $$
 
-여기서, <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> : 전체단면의 압축 최연단에서 초기항복을 발생시키는 휨모멘트(= <img src="../../assets/1c47d2b96b2e0911b530d0604bd9b8c77bbe6e81289afca27b6eb1a399f41d46.gif" alt="KCSC image">), N·mm
+여기서, $`M_{\mu}`$ : 전체단면의 압축 최연단에서 초기항복을 발생시키는 휨모멘트(= <img src="../../assets/1c47d2b96b2e0911b530d0604bd9b8c77bbe6e81289afca27b6eb1a399f41d46.gif" alt="KCSC image">), N·mm
 
 $`L`$ : 부재의 비지지길이, mm
 
@@ -2434,7 +2434,7 @@ $$
 
 $`P_n`$ : 4.4.2에 따라 산정된 공칭축강도, N
 
-<img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image"> : $`F_n`$과 $`F_x`$가 동일하다는 조건하에 4.4.2에 따라 산정된 공칭축강도, N
+$`P_{n0}`$ : $`F_n`$과 $`F_x`$가 동일하다는 조건하에 4.4.2에 따라 산정된 공칭축강도, N
 
 <img src="../../assets/cb929e2c8477896c1613fe745ff904745c1f8b7d93cb15a3bfe1a2d4103a96a3.gif" alt="KCSC image">, <img src="../../assets/8603407aa4c77949949dee51ef196c7bf6dcfb062f9fb03eb376c0bfffe5fce0.gif" alt="KCSC image"> : 4.5에 따라 산정된 도심축에 대한 공칭휨강도 , N·mm
 
