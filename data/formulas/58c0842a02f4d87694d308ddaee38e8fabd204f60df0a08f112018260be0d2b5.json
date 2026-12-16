@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{aligned} &\\frac{K_A \\cdot \\gamma}{6 \\gamma_b \\cdot b \\cdot \\csc \\Theta_0} \\cdot h_a^2 + \\frac{K_A \\cdot q \\frac{\\sin \\Theta}{\\sin(\\Theta + i)} - \\gamma_b \\cdot b \\cdot \\csc \\Theta_0 \\cdot \\cot \\Theta_0}{2 \\gamma_b \\cdot b \\cdot \\csc \\Theta_0} h_a \\\\ &- \\frac{b \\cdot \\csc \\Theta_0}{6} = 0 \\end{aligned}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_S \\le \\frac{\\{(T_1 + T_2)H + T_3(2T_2 + B) + T_4^2\\}\\gamma_c + P_v}{H_1 \\cdot \\gamma_w(2T_2 + B)}"
+}

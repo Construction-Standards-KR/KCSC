@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left. \\begin{array}{l} \\frac{R_H}{\\sum H} \\ge F_s \\\\ R_H = \\sum V \\cdot f = b \\cdot \\gamma_b \\cdot h \\cdot \\csc \\Theta_0 \\cdot f \\\\ \\sum H = \\left\\{ \\frac{1}{2} \\cdot \\gamma \\cdot h^2 \\cdot K_A + q \\frac{\\sin \\Theta}{\\sin(\\Theta + i)} h \\cdot K_A \\right\\} \\sin \\Theta \\end{array} \\right]"
+}

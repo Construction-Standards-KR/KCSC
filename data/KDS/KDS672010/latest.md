@@ -1068,7 +1068,9 @@ d2/D2=0.90~0.93                     (4.1-6)
 
 ① 흐름이 사류인 직사각형단면 급경사수로의 여유고는 일반적으로 아래식에 의하여 계산한다.
 
-<img src="../../assets/63373a873a69a1ddebb4082f71151cae9aedf96daf8e6bd8bb49b1610a3b94c8.gif" alt="KCSC image">                  (4.1-7)
+$$
+F_b = 0\cdot 6 + 0\cdot 037 V \cdot h^{1/3} \tag{4.1-7}
+$$
 
 여기서,  Fb: 여유고 (m) V: 유속 (m/s) h: 수심 (m)
 

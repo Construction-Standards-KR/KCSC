@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "H_1 = \\frac{\\pi D_c}{4} \\cdot \\frac{F_s \\cdot r_w - [1 - (\\frac{D}{D_c})^2] \\cdot r_c}{r_s - r_w}"
+}

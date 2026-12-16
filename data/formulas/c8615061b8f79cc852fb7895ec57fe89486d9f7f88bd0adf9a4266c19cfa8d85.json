@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q_{\\max} \\le q_a \\\\ q_{\\max} = \\frac{b \\cdot h \\cdot \\gamma_b \\cdot \\csc \\Theta_0 + \\text{기초하중}}{B}"
+}

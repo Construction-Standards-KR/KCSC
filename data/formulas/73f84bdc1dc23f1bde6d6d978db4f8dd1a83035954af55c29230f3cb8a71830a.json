@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "b = \\frac{Q}{2.98 H_c^{3/2}} = \\frac{Q}{2.98(\\frac{2}{3} H_e)^{3/2}} = \\frac{Q}{1.62(h_1 + \\frac{V^2}{2g})^{3/2}}"
+}

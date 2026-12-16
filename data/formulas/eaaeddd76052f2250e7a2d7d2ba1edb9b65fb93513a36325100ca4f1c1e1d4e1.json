@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "X_h = \\frac{K_A \\cdot \\gamma}{6 \\gamma_b \\cdot b \\csc \\theta_0} \\cdot h^2 + \\left\\{ \\frac{K_A \\cdot q \\frac{\\sin \\theta}{\\sin(\\theta + i)}}{2 \\gamma_b \\cdot b \\csc \\theta_0} + \\frac{\\cot \\theta_0}{2} \\right\\} \\cdot h"
+}

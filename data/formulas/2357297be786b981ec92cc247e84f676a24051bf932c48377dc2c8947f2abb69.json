@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q_{\\max} \\le q_a \\\\ q_{\\max} = \\frac{\\{(T_1 + T_2)H + T_3(2T_2 + B) + T_4^2\\}\\gamma_c + B \\cdot H \\cdot \\gamma_w + 2P_v}{B + 2T_2}"
+}

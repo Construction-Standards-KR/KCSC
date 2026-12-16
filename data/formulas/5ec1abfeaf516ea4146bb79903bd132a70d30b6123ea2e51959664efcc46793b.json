@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "T_B > \\frac{F_s \\cdot \\gamma_w \\cdot H_1(B + 2T_2) - \\{(T_1 + T_2)H + T_3(2T_2 + B) + T_4^2\\}\\gamma_c - P_v}{2\\{T_3(\\gamma_c - F_s \\cdot \\gamma_w) + \\gamma(H + T_3 - H_1) + \\gamma'(H_1 - T_3)\\}}"
+}

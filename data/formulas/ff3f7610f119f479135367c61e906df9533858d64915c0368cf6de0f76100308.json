@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta WS_2 = (1 - K_2) \\Delta h_{V2} - h_{f2} = (1 - f_{ge}) \\frac{V_2^2 - V_3^2}{2g} - h_{f2}"
+}
