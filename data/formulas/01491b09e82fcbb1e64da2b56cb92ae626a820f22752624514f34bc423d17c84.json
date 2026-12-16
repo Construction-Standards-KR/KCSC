@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta_s = \\frac{5 M_{cr} h^2}{48 E_m I_g} + \\frac{5 (M_{ser} - M_{cr}) h^2}{48 E_m I_g} (M_{cr} < M_{ser} < M_n)"
+}

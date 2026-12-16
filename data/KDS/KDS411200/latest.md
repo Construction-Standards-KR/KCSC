@@ -3010,19 +3010,31 @@ $$
 
 (1) 홍수지역에 위치한 구조물 설계에 대해서는 홍수위험지역의 분류에 적합한 하중조합을 설정해서 설계 또는 검토한다. 다만 기본 하중조합과 지하수압·토압(<img src="../../assets/7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif" alt="KCSC image">)을 고려한 하중조합에 추가한다.  환경부 홍수위험지도의 홍수심도 2.0 m 이상 지역과 해안침수예상도에서 정한 지역에서는 식(1.7-12)와 식(1.7-13), 그리고 식(1.7-14)를 대신하여 식(12.2-3a,b,c)를 사용한다.
 
-<img src="../../assets/ee2949176bb8e93d59d5247d20ba03ee76853e4593fadfc4fa3ee2c2383ec424.gif" alt="KCSC image">                 (12.2-3a)
+$$
+D + F + 1.5 F_a + 0.65 W \tag{12.2-3a}
+$$
 
-<img src="../../assets/ea1cee74bdb4ac6a92c1d8bb836b0beb2c4658c75a5b029258cc205493a10ec6.gif" alt="KCSC image">   (12.2-3b)
+$$
+D + F + 1.5 F_a + 0.75(L + T) + 0.75(L_r \text{ 또는 } S \text{ 또는 } R) \tag{12.2-3b}
+$$
 
-<img src="../../assets/5188fb162794c4b8dc8025cb0634dda75694c40b854fd31d52bc5fb98db22b1c.gif" alt="KCSC image">                  (12.2-3c)
+$$
+0.6 D + 1.5 F_a + 0.65 W \tag{12.2-3c}
+$$
 
 홍수위험도지도의 2.0 m 이하 지역에서는 식(1.7-12)와 식(1.7-13), 그리고  식(1.7-14)를 대신하여  식(12.2-4a,b,c)을 사용한다.
 
-<img src="../../assets/ee2949176bb8e93d59d5247d20ba03ee76853e4593fadfc4fa3ee2c2383ec424.gif" alt="KCSC image">                 (12.2-4a)
+$$
+D + F + 1.5 F_a + 0.65 W \tag{12.2-4a}
+$$
 
-<img src="../../assets/4de92de42e1295fd8790630bbc3fbc6ccdf15db8d41af7ae1f65529dafc3cf38.gif" alt="KCSC image">  (12.2-4b)
+$$
+D + F + 0.75 F_a + 0.75(L + T) + 0.75(L_r \text{ 또는 } S \text{ 또는 } R) \tag{12.2-4b}
+$$
 
-<img src="../../assets/5188fb162794c4b8dc8025cb0634dda75694c40b854fd31d52bc5fb98db22b1c.gif" alt="KCSC image">                  (12.2-4c)
+$$
+0.6 D + 1.5 F_a + 0.65 W \tag{12.2-4c}
+$$
 
 ### 12.3 설계 요구조건
 

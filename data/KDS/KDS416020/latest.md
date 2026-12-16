@@ -58,19 +58,31 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 허용응력설계법에 의한 조적식구조의 설계는 KDS 41 60 30과 이 기준에 따른다. 사용하중 하에서 점토재료나 콘크리트재료 조적조의 응력은 이 기준에서 주어진 값을 초과하지 않아야 한다. 홍수지역에 위치한 구조물 설계에 대해서는 홍수위험지역의 분류에 적합한 하중조합을 설정해서 설계 또는 검토한다. 다만 기본 하중조합과 지하수압·토압(<img src="../../assets/7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif" alt="KCSC image">)을 고려한 하중조합에 추가한다.  환경부 홍수위험지도의 홍수심도 2.0 m 이상 지역과 해안침수예상도에서 정한 지역에서는 식(4.1-1, 2, 3)을 사용한다.
 
-<img src="../../assets/ee2949176bb8e93d59d5247d20ba03ee76853e4593fadfc4fa3ee2c2383ec424.gif" alt="KCSC image">                   (4.1-1)
+$$
+D + F + 1.5 F_a + 0.65 W \tag{4.1-1}
+$$
 
-<img src="../../assets/ea1cee74bdb4ac6a92c1d8bb836b0beb2c4658c75a5b029258cc205493a10ec6.gif" alt="KCSC image">     (4.1-2)
+$$
+D + F + 1.5 F_a + 0.75(L + T) + 0.75(L_r \text{ 또는 } S \text{ 또는 } R) \tag{4.1-2}
+$$
 
-<img src="../../assets/5188fb162794c4b8dc8025cb0634dda75694c40b854fd31d52bc5fb98db22b1c.gif" alt="KCSC image">                    (4.1-3)
+$$
+0.6 D + 1.5 F_a + 0.65 W \tag{4.1-3}
+$$
 
 홍수위험도지도의 2.0 m 이하 지역에서는 식(4.1-4, 5, 6)을 사용한다.
 
-<img src="../../assets/ee2949176bb8e93d59d5247d20ba03ee76853e4593fadfc4fa3ee2c2383ec424.gif" alt="KCSC image">                   (4.1-4)
+$$
+D + F + 1.5 F_a + 0.65 W \tag{4.1-4}
+$$
 
-<img src="../../assets/4de92de42e1295fd8790630bbc3fbc6ccdf15db8d41af7ae1f65529dafc3cf38.gif" alt="KCSC image">     (4.1-5)
+$$
+D + F + 0.75 F_a + 0.75(L + T) + 0.75(L_r \text{ 또는 } S \text{ 또는 } R) \tag{4.1-5}
+$$
 
-<img src="../../assets/5188fb162794c4b8dc8025cb0634dda75694c40b854fd31d52bc5fb98db22b1c.gif" alt="KCSC image">                    (4.1-6)
+$$
+0.6 D + 1.5 F_a + 0.65 W \tag{4.1-6}
+$$
 
 #### 4.1.2 허용응력
 
@@ -96,9 +108,13 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 인장에 대한 허용하중은 식 (4.1-7)이나 식 (4.1-8) 중 작은 값으로 결정한다.
 
-<img src="../../assets/444de2faba478adb50ff4b34662993b38cbcd077b3921ca23a197a6612f8c7ea.gif" alt="KCSC image">                     (4.1-7)
+$$
+B_t = 0.042 A_p \sqrt{f_m'} \tag{4.1-7}
+$$
 
-<img src="../../assets/b29de0172c031eab32107da48394c96b84c59bace49d8a4ea77dbf6d813078b3.gif" alt="KCSC image">                          (4.1-8)
+$$
+B_t = 0.2 A_b f_y \tag{4.1-8}
+$$
 
 여기서, <img src="../../assets/a937222c6a09714897cfed36cfa293f3304eb0d71fbba9311dad1516397fbca8.gif" alt="KCSC image"> ：앵커볼트의 허용인장력(N)
 
@@ -112,9 +128,13 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (2) 면적 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">는 식 (4.1-9)이나 식 (4.1-10) 중 작은 값이 되며, 인접한 앵커볼트의 투영면적이 겹쳐질 때, 각 앵커볼트 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">의 겹침면적은 절반으로 감소시켜야 한다.
 
-<img src="../../assets/147c6bb468cc2f63e2528fede5a25674560c95de268e8d29d75114f8e9e0d906.gif" alt="KCSC image">                          (4.1-9)
+$$
+A_p = \pi l_b^2 \tag{4.1-9}
+$$
 
-<img src="../../assets/3e1f690a9f18aaccf7ff548631f8cc91edd196ec185fd3232e0eb102f27b34e1.gif" alt="KCSC image">                        (4.1-10)
+$$
+A_p = \pi l_{b_e}^2 \tag{4.1-10}
+$$
 
 여기서, <img src="../../assets/5197946f6e46ec5377efbef33906a643b129705512bcf5324cee1295fba6da0e.gif" alt="KCSC image"> ：앵커볼트의 정착길이(mm)
 
@@ -124,9 +144,13 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 전단력에 대한 허용응력은 식 (4.1-11)이나 식 (4.1-12) 중 작은 값으로 결정한다.
 
-<img src="../../assets/b3480549619d531a8c74ff7a642915564ff17c389717538a8bd2da3a321e1027.gif" alt="KCSC image">                    (4.1-11)
+$$
+B_v = 1070^\ddagger \sqrt{f_m' A_b} \tag{4.1-11}
+$$
 
-<img src="../../assets/a8d27ecd5a0bcf8805f9bfc349fdf2baaa2577896f24ea6c22a2c4efffb7df8b.gif" alt="KCSC image">                      (4.1-12)
+$$
+B_v = 0.12 A_b f_y \tag{4.1-12}
+$$
 
 여기서, <img src="../../assets/25435333b784808028b411ec655f3bb68e05cb820fdbcf80018f1eb97ddcdc7e.gif" alt="KCSC image"> ：앵커볼트의 허용전단력(N)
 
@@ -142,7 +166,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 전단력과 인장력을 받는 앵커볼트는 식 (4.1-13)에 따라 설계한다.
 
-<img src="../../assets/133ee5218b3d98677774878100adea5a9432754dcabd9ae2665280b7e6ee0aa7.gif" alt="KCSC image">                      (4.1-13)
+$$
+\frac{b_t}{B_t} + \frac{b_v}{B_v} \leqq 1.0 \tag{4.1-13}
+$$
 
 여기서, <img src="../../assets/f1888e84a53c5aed0d8d927afb759ab6ce3d07046dd645ac9b6d969db603073e.gif" alt="KCSC image"> ：앵커볼트에 작용하는 계산된 인장력(N)
 
@@ -154,7 +180,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 벽의 중심에 작용하는 압축력에 의한 응력은 유효면적에 균등하게 분포한다고 가정하여 식 (4.1-14)에 의해 산정한다.
 
-<img src="../../assets/0189a12c71698ff9583be6fe5e430e6391c37bc5fa3f95c53ee9ebd64673c0d0.gif" alt="KCSC image">                        (4.1-14)
+$$
+f_a = P / A_e \tag{4.1-14}
+$$
 
 여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
 
@@ -302,11 +330,15 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 ① <img src="../../assets/b6a8714cc83a129c75aa1d8c168c65594006de4238bcd9d3f2acf3c2c8d28a49.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/225f34142949f21eef0599fcf293aa562be71e96a733754237ef9237f1bc1407.gif" alt="KCSC image">         (4.3-5)
+$$
+P_a = [0.25 f_m' A_e + 0.65 A_s F_{sc}] \left[ 1 - \left( \frac{h'}{140r} \right)^2 \right] \tag{4.3-5}
+$$
 
 ② <img src="../../assets/ed49606ccecfa4f8c5fab9075ac4537d02bf541248c1f3e9868ce9b5e4a4a89f.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/2368937591dc3b78cd12480038612f09e499a193cc833f705e58797abd3dd702.gif" alt="KCSC image">            (4.3-6)
+$$
+P_a = [0.25 f_m' A_e + 0.65 A_s F_{sc}] \left( \frac{70r}{h'} \right)^2 \tag{4.3-6}
+$$
 
 여기서, <img src="../../assets/a6af9254b527e03385308f8906ad0980237e409385d281f0aa6c05eab8eeb6b6.gif" alt="KCSC image"> ：보강조적조기둥에서 허용중심축하중(N)
 
@@ -330,7 +362,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 축응력과 휨응력을 받는 부재는 역학적으로 수용되는 이론이나 식 (4.3-8)에 따라 설계할 수 있다.
 
-<img src="../../assets/f22e1b0bb458714f9da253449916a5e3db51ddd8811e549bdf04f5aef2467d23.gif" alt="KCSC image">                       (4.3-8)
+$$
+\frac{f_a}{F_a} + \frac{f_b}{F_b} \leqq 1 \tag{4.3-8}
+$$
 
 여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
 
@@ -382,11 +416,15 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 (1) 부재가 조적개체의 전면적으로 저항할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
 
-<img src="../../assets/6204dd2169eb295fffe23a6f7a22fd61f4531a8ae357b65299ae2de77593b684.gif" alt="KCSC image">                      (4.3-15)
+$$
+f_b = 0.26 f_m' \tag{4.3-15}
+$$
 
 (2) 부재가 조적개체의 1/3 이하의 면적으로 지지할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
 
-<img src="../../assets/9542b5e624027c1078b1ae7d593b4a27b6f8c626066ac1a1fd9024554644faca.gif" alt="KCSC image">                      (4.3-16)
+$$
+f_b = 0.38 f_m' \tag{4.3-16}
+$$
 
 (3) 식 (4.3-16)는 응력이 작용하는 부분과 응력이 없는 부분의 가장자리 간격이 적어도 응력이 작용하는 부분에서 평행 방향 치수의 1/4 이상일 때 적용된다. 지압면적이 1/3보다 크고 전단면적보다 작을 때는 식 (4.3-15)과 식 (4.3-16)을 직선보간해서 사용한다.
 
@@ -448,7 +486,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 ① 조적조의 압축응력
 
-<img src="../../assets/2f49d404d2d1b5e2197987e9c2a8b087ae0cd1c0cc8e2a1d0a1bb002887937af.gif" alt="KCSC image">                     (4.3-23)
+$$
+f_b = \frac{M}{b d^2} \left( \frac{1}{j k} \right) f_b \tag{4.3-23}
+$$
 
 여기서, <img src="../../assets/046219595c7a4936a49eb5a2f3a69ee3e80251ad2e98304fe43e8f2b422f19e4.gif" alt="KCSC image"> ：설계모멘트(N·mm)
 
@@ -464,7 +504,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 ② 길이방향 철근의 인장응력
 
-<img src="../../assets/26a17c82561257b345a1543f7753a7c4c7795b2d774f73a8934ca2cb545420e8.gif" alt="KCSC image">                       (4.3-24)
+$$
+f_s = \frac{M}{A_s j d} \tag{4.3-24}
+$$
 
 여기서, <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
@@ -472,7 +514,9 @@ captured_blocks_sha256: "208399ce8509b571c1383dabfb9ba55a223e52d272c558ed1b7f787
 
 ③ 설계계수
 
-<img src="../../assets/ae25b07d99304528117fb5e909b4f953070c0e9a3c3b86d0f0caacf8e4064aee.gif" alt="KCSC image">                  (4.3-25)
+$$
+k = \sqrt{(n \rho)^2 + 2 n \rho} - n \rho \tag{4.3-25}
+$$
 
 또는
 
