@@ -2248,7 +2248,7 @@ $$
 f_{bu} \le \phi_f F_{crw} \tag{4.3-134}
 $$
 
-여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서, $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 4.3.3.1.1.6에 명시된 플랜지 횡뱡항 휨이 고려되지 않고 계산된 플랜지응력 (MPa)
 
@@ -2484,7 +2484,7 @@ $$
 M_u + \frac{1}{3} f_l S_{xt} \le \phi_f M_n \tag{4.3-146}
 $$
 
-여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서, $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/1bc74ec5518e43b70f5be2135493d459e8f8c695baa41d62b92152c1d3b5280c.gif" alt="KCSC image"> : 4.3.3.1.1.6에 규정된 플랜지 횡방향 휨응력 (MPa)
 
@@ -2632,7 +2632,7 @@ $$
 f_{bu} + \frac{1}{3}f_l \le \phi_f F_{nc} \tag{4.3-159}
 $$
 
-여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서, $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 4.3.3.1.1.6에 명시된 플랜지 횡방향 휨이 고려되지 않고 계산된 플랜지 응력 (MPa)
 
@@ -3428,7 +3428,7 @@ $$
 f_s \le \phi_f R_h F_{ys} \tag{4.3-233}
 $$
 
-여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서,  $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 보강재의 최소항복강도 (MPa)
 
@@ -3648,7 +3648,7 @@ $$
 f_{bu} \le \phi_f F_{crw} \tag{4.3-248}
 $$
 
-여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서, $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 종방향 뒴을 고려하지 않고 계산된 고려 중인 단면의 계수하중에 의한 종방향 플랜지응력 (MPa)
 
@@ -3780,7 +3780,7 @@ $$
 M_u \le \phi_f M_n \tag{4.3-253}
 $$
 
-여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image">: 휨에 대한 강도저항계수
+여기서,  $`\phi_f`$: 휨에 대한 강도저항계수
 
 <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 4.3.3.2.7.1(2)에 규정된 단면의 공칭휨강도 (N·mm)
 
@@ -3800,7 +3800,7 @@ $$
 f_{bu} \le \phi_f F_{nc} \tag{4.3-254}
 $$
 
-여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서,  $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력 (MPa)
 
@@ -3880,7 +3880,7 @@ $$
 f_{bu} \le \phi_f F_{nc} \tag{4.3-263}
 $$
 
-여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서,  $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 플랜지의 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력 (MPa)
 
@@ -3978,7 +3978,7 @@ $$
 
 <img src="../../assets/8925ff08b9928a9dbdb5d8f7ec84a835834cb2eca65520f6a8e0991702bf18d4.gif" alt="KCSC image"> <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 전단응력에 대한 판의 좌굴계수<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 5.34
 
-여기서,  <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 휨에 대한 강도저항계수
+여기서,  $`\phi_f`$ : 휨에 대한 강도저항계수
 
 <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항계수
 
@@ -4152,7 +4152,7 @@ $$
 
 여기서, <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 4.3.3.3.2.2 및 4.3.3.3.2.3에 규정된 비합성 및 합성부재에 대한 공칭휨강도(N·mm)
 
-<img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image"> : 강도한계상태에서 휨에 대한 강도저항계수
+$`\phi_f`$ : 강도한계상태에서 휨에 대한 강도저항계수
 
 (2) 축방향력과 휨모멘트의 조합
 
@@ -4950,9 +4950,9 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 <img src="../../assets/749f110ba215c15634831f8e04203ac70aaf00e7b1e7d68e69166cd15a336775.gif" alt="KCSC image"> : 말뚝의 단면2차모멘트 (mm4)
 
-$`E_s`$ : 점성토의 변형계수, 67<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> (MPa)
+$`E_s`$ : 점성토의 변형계수, 67$`S_u`$ (MPa)
 
-<img src="../../assets/42ebb933a59e81caa94a433f02fcca3f46a4d3bbdc3a5a04e214cd5ed782b039.gif" alt="KCSC image"> : 점성토의 비배수전단강도 (MPa)
+$`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
 <img src="../../assets/1de8f51d64a843ad7e6dc6b7e7c34db3d8ac0a16a906814f59a8df77737f30db.gif" alt="KCSC image"> : 깊이에 따른 사질토의 변형계수 증가율 (MPa/mm)
 
@@ -5614,7 +5614,7 @@ $$
 M_u + \frac{1}{3} f_l S_{xc} \le \phi_f M_{nc} \tag{A.1.1-1}
 $$
 
-여기서, <img src="../../assets/25452f0fdc7950116d25cbea32b6b1a5dba7bcde839d12918958f617a477e338.gif" alt="KCSC image">: 휨에 관한 강도저항계수
+여기서, $`\phi_f`$: 휨에 관한 강도저항계수
 
 <img src="../../assets/1bc74ec5518e43b70f5be2135493d459e8f8c695baa41d62b92152c1d3b5280c.gif" alt="KCSC image">: 4.3.3.1.1.6의 규정에 따라 결정된 플랜지의 횡방향 휨응력 (MPa)
 
