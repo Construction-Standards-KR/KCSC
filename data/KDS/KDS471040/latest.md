@@ -130,15 +130,15 @@ KDS 14 20 01 (3.), KDS 24 14 20, KDS 24 14 30을 따른다.
 
 고정하중 산출에 사용되는 재료의 중량은 표 4.2-1의 단위체적중량을 사용하고 실중량이 명확한 것은 그 값을 사용한다.
 
-<table><caption>         표 4.2-1 재료의 단위중량</caption><tbody><tr> <td> 재료 </td> <td> 단위중량 (<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">) </td> <td> 재료 </td> <td> 단위중량 (<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">) </td></tr><tr> <td> 강재, 주강, 단강 </td> <td> 77.0 </td> <td> 도상자갈, 쇄석 </td> <td> 19.0 </td></tr><tr> <td> 주철 </td> <td> 71.0 </td> <td> 목재 </td> <td>  8.0 </td></tr><tr> <td> 알루미늄 </td> <td> 27.5 </td> <td> 역청재 (방수용) </td> <td> 11.0 </td></tr><tr> <td> 철근콘크리트 </td> <td> 24.5 </td> <td> 역청포장 </td> <td> 23.0 </td></tr><tr> <td> 무근 콘크리트 </td> <td> 23.0 </td> <td> 석괴포장 </td> <td> 26.0 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 24.5 </td> <td> 벽돌포장 </td> <td> 24.0 </td></tr><tr> <td> 시멘트 모르타르 </td> <td> 21.0 </td> <td> 벽돌 쌓음 </td> <td> 20.0 </td></tr><tr> <td> 석재 </td> <td> 26.0 </td> <td>   </td> <td>   </td></tr></tbody></table>
+<table><caption>         표 4.2-1 재료의 단위중량</caption><tbody><tr> <td> 재료 </td> <td> 단위중량 (<code>\text{kN/m}^a</code>) </td> <td> 재료 </td> <td> 단위중량 (<code>\text{kN/m}^a</code>) </td></tr><tr> <td> 강재, 주강, 단강 </td> <td> 77.0 </td> <td> 도상자갈, 쇄석 </td> <td> 19.0 </td></tr><tr> <td> 주철 </td> <td> 71.0 </td> <td> 목재 </td> <td>  8.0 </td></tr><tr> <td> 알루미늄 </td> <td> 27.5 </td> <td> 역청재 (방수용) </td> <td> 11.0 </td></tr><tr> <td> 철근콘크리트 </td> <td> 24.5 </td> <td> 역청포장 </td> <td> 23.0 </td></tr><tr> <td> 무근 콘크리트 </td> <td> 23.0 </td> <td> 석괴포장 </td> <td> 26.0 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 24.5 </td> <td> 벽돌포장 </td> <td> 24.0 </td></tr><tr> <td> 시멘트 모르타르 </td> <td> 21.0 </td> <td> 벽돌 쌓음 </td> <td> 20.0 </td></tr><tr> <td> 석재 </td> <td> 26.0 </td> <td>   </td> <td>   </td></tr></tbody></table>
 
 (나) 기계실 하중
 
-구조물내 상판하중 가운데 펌프실, 신호실, 전기실, 환기기계실 등의 기계하중은 &lt;표 4.2-2&gt;의 값으로 하되 기능실 배치의 변동 등을 고려하여 변전소 및 물탱크 이외의 기계실 하중은 모두 25.0<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">을 적용할 수 있다. 특수기계에 대하여는 실중량에 의하고 진동하중 및 교번하중이 생기는 기계에 대하여는 이를 특별히 고려해야 한다. 실하중이 확인되는 것은 그 값을 사용할 수 있다.
+구조물내 상판하중 가운데 펌프실, 신호실, 전기실, 환기기계실 등의 기계하중은 &lt;표 4.2-2&gt;의 값으로 하되 기능실 배치의 변동 등을 고려하여 변전소 및 물탱크 이외의 기계실 하중은 모두 25.0$`\text{kN/m}^2`$을 적용할 수 있다. 특수기계에 대하여는 실중량에 의하고 진동하중 및 교번하중이 생기는 기계에 대하여는 이를 특별히 고려해야 한다. 실하중이 확인되는 것은 그 값을 사용할 수 있다.
 
-<table><caption>       표 4.2-2 각 실의 상판하중</caption><tbody><tr> <td> 실명 </td> <td> 상판하중 (<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">) </td> <td> 실명 </td> <td> 상판하중 (<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">) </td></tr><tr> <td> 변전소 </td> <td> 실하중 </td> <td> 방송실 </td> <td> 10.0 </td></tr><tr> <td> 전기실 </td> <td> 25.0 </td> <td> 통신기기실 </td> <td> 10.0 </td></tr><tr> <td> 개폐실 </td> <td> 10.0 </td> <td> 교환기실 </td> <td> 15.0 </td></tr><tr> <td> 전력지령실 </td> <td> 15.0 </td> <td> 축전지실 </td> <td> 25.0 </td></tr><tr> <td> 신호취급소 </td> <td> 20.0 </td> <td> 환기기계실 </td> <td> 25.0 </td></tr><tr> <td> 신호기지실 </td> <td> 20.0 </td> <td> 소화펌프실 </td> <td> 20.0～25.0 </td></tr><tr> <td> 콤프레샤실 </td> <td> 20.0 </td> <td> 오수펌프실 </td> <td> 20.0～25.0 </td></tr><tr> <td> 운전지령실 </td> <td> 20.0 </td> <td> 배수펌프실 </td> <td> 20.0～25.0 </td></tr></tbody></table>
+<table><caption>       표 4.2-2 각 실의 상판하중</caption><tbody><tr> <td> 실명 </td> <td> 상판하중 (<code>\text{kN/m}^2</code>) </td> <td> 실명 </td> <td> 상판하중 (<code>\text{kN/m}^2</code>) </td></tr><tr> <td> 변전소 </td> <td> 실하중 </td> <td> 방송실 </td> <td> 10.0 </td></tr><tr> <td> 전기실 </td> <td> 25.0 </td> <td> 통신기기실 </td> <td> 10.0 </td></tr><tr> <td> 개폐실 </td> <td> 10.0 </td> <td> 교환기실 </td> <td> 15.0 </td></tr><tr> <td> 전력지령실 </td> <td> 15.0 </td> <td> 축전지실 </td> <td> 25.0 </td></tr><tr> <td> 신호취급소 </td> <td> 20.0 </td> <td> 환기기계실 </td> <td> 25.0 </td></tr><tr> <td> 신호기지실 </td> <td> 20.0 </td> <td> 소화펌프실 </td> <td> 20.0～25.0 </td></tr><tr> <td> 콤프레샤실 </td> <td> 20.0 </td> <td> 오수펌프실 </td> <td> 20.0～25.0 </td></tr><tr> <td> 운전지령실 </td> <td> 20.0 </td> <td> 배수펌프실 </td> <td> 20.0～25.0 </td></tr></tbody></table>
 
-주: 1) 건축마감중량(천장, 환기덕트, 배관설비 등) 5.0 <img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">을 고려한 하중이다.
+주: 1) 건축마감중량(천장, 환기덕트, 배관설비 등) 5.0 $`\text{kN/m}^2`$을 고려한 하중이다.
 
 2\) 물탱크실 설계하중은 위치 및 물탱크의 높이를 고려하여 설계해야 한다.
 
@@ -154,13 +154,13 @@ KDS 14 20 01 (3.), KDS 24 14 20, KDS 24 14 30을 따른다.
 
 표 4.2-3 도로면 활하중의 등가 등분포하중(<img src="../../assets/fb9b15b2fba81f4957fa9c203dd177ff381a96fb5bcc0a6a97b7472ddea0dcad.gif" alt="KCSC image">-24 기준)
 
-<table><caption>• <img src="../../assets/10e0ff1722ece47fc0222ffe980f6d5f76aa15a5141e54bf18214826e1b5c67e.gif" alt="KCSC image"> ≧ 0.5</caption><tbody><tr> <td> 토피고 (<img src="../../assets/d7f3bfd1a3538ba7e75e98c4f6515d6b6c53ed7e80feb5dc7caaf2f813f1b66c.gif" alt="KCSC image">, <img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image">) </td> <td> 노면활하중 (<img src="../../assets/545cbfa473977d7dc832e089220307960bdea3cd4e38708f84d14bce148e06cf.gif" alt="KCSC image">, <img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">) </td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39 </td> <td rowspan="6"> • 토피의 중간 값은 노면 활하중 상위의 값을 적용 </td></tr><tr> <td> 1.5 </td> <td> 25 </td></tr><tr> <td> 2.0 </td> <td> 18 </td></tr><tr> <td> 2.5 </td> <td> 14 </td></tr><tr> <td> 3.0 </td> <td> 11 </td></tr><tr> <td> 3.5 이상 </td> <td> 10 </td></tr></tbody></table>
+<table><caption>• <code>D/B_c</code> ≧ 0.5</caption><tbody><tr> <td> 토피고 (<code>D</code>, m) </td> <td> 노면활하중 (<code>P_{vi}</code>, <code>\text{kN/m}^2</code>) </td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39 </td> <td rowspan="6"> • 토피의 중간 값은 노면 활하중 상위의 값을 적용 </td></tr><tr> <td> 1.5 </td> <td> 25 </td></tr><tr> <td> 2.0 </td> <td> 18 </td></tr><tr> <td> 2.5 </td> <td> 14 </td></tr><tr> <td> 3.0 </td> <td> 11 </td></tr><tr> <td> 3.5 이상 </td> <td> 10 </td></tr></tbody></table>
 
-<table><caption>• <img src="../../assets/10e0ff1722ece47fc0222ffe980f6d5f76aa15a5141e54bf18214826e1b5c67e.gif" alt="KCSC image"> ˂ 0.5</caption><tbody><tr> <td> <img src="../../assets/10e0ff1722ece47fc0222ffe980f6d5f76aa15a5141e54bf18214826e1b5c67e.gif" alt="KCSC image"> </td> <td> (<img src="../../assets/a42538d278723c7f7a962b5c2eafd97dd3157c1dac1aa84ebc50ca9526aab9be.gif" alt="KCSC image">, <img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">) </td> <td> 비고 </td></tr><tr> <td> 0.1 </td> <td> 17 </td> <td rowspan="4"> •<img src="../../assets/10e0ff1722ece47fc0222ffe980f6d5f76aa15a5141e54bf18214826e1b5c67e.gif" alt="KCSC image">의 중간 값은 <img src="../../assets/a42538d278723c7f7a962b5c2eafd97dd3157c1dac1aa84ebc50ca9526aab9be.gif" alt="KCSC image">의 상위 값을 적용 •<img src="../../assets/10e0ff1722ece47fc0222ffe980f6d5f76aa15a5141e54bf18214826e1b5c67e.gif" alt="KCSC image"> 노면 활하중(<img src="../../assets/545cbfa473977d7dc832e089220307960bdea3cd4e38708f84d14bce148e06cf.gif" alt="KCSC image">)은 표의 값을 <img src="../../assets/d7f3bfd1a3538ba7e75e98c4f6515d6b6c53ed7e80feb5dc7caaf2f813f1b66c.gif" alt="KCSC image">로 나누어 구한다. </td></tr><tr> <td> 0.2 </td> <td> 27 </td></tr><tr> <td> 0.3 </td> <td> 33 </td></tr><tr> <td> 0.4 이상 </td> <td> 36 </td></tr></tbody></table>
+<table><caption>• <code>D/B_c</code> ˂ 0.5</caption><tbody><tr> <td> <code>D/B_c</code> </td> <td> (<code>P_{vi} \times D</code>, <code>\text{kN/m}^2</code>) </td> <td> 비고 </td></tr><tr> <td> 0.1 </td> <td> 17 </td> <td rowspan="4"> •<code>D/B_c</code>의 중간 값은 <code>P_{vi} \times D</code>의 상위 값을 적용 •<code>D/B_c</code> 노면 활하중(<code>P_{vi}</code>)은 표의 값을 <code>D</code>로 나누어 구한다. </td></tr><tr> <td> 0.2 </td> <td> 27 </td></tr><tr> <td> 0.3 </td> <td> 33 </td></tr><tr> <td> 0.4 이상 </td> <td> 36 </td></tr></tbody></table>
 
-※ <img src="../../assets/d7f3bfd1a3538ba7e75e98c4f6515d6b6c53ed7e80feb5dc7caaf2f813f1b66c.gif" alt="KCSC image"> : 토피고(<img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image">)
+※ $`D`$ : 토피고(m)
 
-<img src="../../assets/13f00ca510aa1d481c4106eb88f92704cbd0ec8f5477cf24a8aa2d37ba4df528.gif" alt="KCSC image"> : 암거폭(다련 박스인 경우 외측 1박스의 폭, 벽체두께포함) (<img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image">)
+<img src="../../assets/13f00ca510aa1d481c4106eb88f92704cbd0ec8f5477cf24a8aa2d37ba4df528.gif" alt="KCSC image"> : 암거폭(다련 박스인 경우 외측 1박스의 폭, 벽체두께포함) (m)
 
 (나) 열차하중
 
@@ -172,7 +172,7 @@ KDS 14 20 01 (3.), KDS 24 14 20, KDS 24 14 30을 따른다.
 
 (라) 군집하중
 
-군집하중은 5.0<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">의 등분포하중을 재하하며 충격은 고려하지 않는다.
+군집하중은 5.0$`\text{kN/m}^2`$의 등분포하중을 재하하며 충격은 고려하지 않는다.
 
 \[자갈도상인 경우\]
 
@@ -200,21 +200,21 @@ $$
 H = K_o (L + \gamma_t \cdot h_1 + \gamma_{sub} \cdot h_2) \tag{4.2-1}
 $$
 
-여기서,   H  : 토압(<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">)
+여기서,   H  : 토압($`\text{kN/m}^2`$)
 
 <img src="../../assets/8c27f81f1d1b136f0fe73cd93b14378f50e96a41c09b5a1cb8f9436ef578bd2e.gif" alt="KCSC image"> : 정지토압계수(<img src="../../assets/6a5b53655a5bc2b6f9b428ce975d58883b51c347165ac81f0dfeeda9a6176b5b.gif" alt="KCSC image">)
 
-<img src="../../assets/6c06c1665c605372ad467f88c06e43bc68e57f400faab28be295a042b088006f.gif" alt="KCSC image"> : 상재하중(<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">)
+<img src="../../assets/6c06c1665c605372ad467f88c06e43bc68e57f400faab28be295a042b088006f.gif" alt="KCSC image"> : 상재하중($`\text{kN/m}^2`$)
 
-<img src="../../assets/d1a598f685a6198bd4d202ca6405f1297ea1b8646ca1379ba91dc1c3ed0967fb.gif" alt="KCSC image"> : 지하수면 이상의 흙의 단위체적중량(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)
+<img src="../../assets/d1a598f685a6198bd4d202ca6405f1297ea1b8646ca1379ba91dc1c3ed0967fb.gif" alt="KCSC image"> : 지하수면 이상의 흙의 단위체적중량($`\text{kN/m}^a`$)
 
-<img src="../../assets/361e14f2a218a950198ba80394f746d01218af24d9b11caad9c413fec2a48d15.gif" alt="KCSC image"> : 지하수면 이하의 흙의 단위체적중량(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)
+<img src="../../assets/361e14f2a218a950198ba80394f746d01218af24d9b11caad9c413fec2a48d15.gif" alt="KCSC image"> : 지하수면 이하의 흙의 단위체적중량($`\text{kN/m}^a`$)
 
 <img src="../../assets/a0e12d7541b48d006e3a9c297fd9b76195c956235fb72fea8272483187f8bf2a.gif" alt="KCSC image"> : 지표에서 지하수면까지의 깊이(<img src="../../assets/d8bf2acf47a7705e4a5566b2413af0ecf94ac07d1f1b2e200d828cd163cc28eb.gif" alt="KCSC image">)
 
 <img src="../../assets/2faaa0a914bf8c9914fccfab31b84b58707ae9d1750e93b121ae60809e199d92.gif" alt="KCSC image"> : 지하수면에서 측압을 구하려는 위치까지의 깊이(<img src="../../assets/d8bf2acf47a7705e4a5566b2413af0ecf94ac07d1f1b2e200d828cd163cc28eb.gif" alt="KCSC image">)
 
-<img src="../../assets/e40b9bbbb3e25fa733219a8945d3cb0fd47af1927ccffa67aa6f70604bc48389.gif" alt="KCSC image">  : 흙의 내부 마찰각(<img src="../../assets/37293d60de1abcbbbeab7cfa446d8d15848b0e1c8e170bd691a59667167c6187.gif" alt="KCSC image">)
+<img src="../../assets/e40b9bbbb3e25fa733219a8945d3cb0fd47af1927ccffa67aa6f70604bc48389.gif" alt="KCSC image">  : 흙의 내부 마찰각(rad)
 
 ㉱ 연암층 이상의 암반층에 굴착 시공된 박스 구조물에 작용하는 측압에 대해서는 시추조사 및 지질구조 조사 결과에 나타난 절리 및 단층 등의 불연속면의 방향성 및 경사각을 고려한 암반사면 안전성 분석을 시행하여 암반의 자립여부를 판단, 토압의 증감여부를 고려할 수 있다.
 
@@ -234,7 +234,7 @@ $$
 
 흙의 단위체적중량과 내부마찰각은 시추자료, 토질시험 값 등과 같이 지반조사 자료의 분석과 경험을 종합적으로 고려한 값을 사용한다. 다만, 사질토로서 시험에 의하지 않았을 경우에는 토질공학적 근거에 입각한 관계식이나 표 4.2-4의 일반적인 시험값을 참고적으로 사용할 수 있다.
 
-<table><caption>표 4.2-4  토압계산에 사용되는 일반적인 흙의 단위체적중량과 내부마찰각(참고사항)</caption><tbody><tr> <td> 흙의 종류 </td> <td> 상대밀도 </td> <td> 단위체적중량 (<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">) </td> <td> 내부마찰각 (<img src="../../assets/37293d60de1abcbbbeab7cfa446d8d15848b0e1c8e170bd691a59667167c6187.gif" alt="KCSC image">) </td></tr><tr> <td rowspan="3"> 모래, 자갈 </td> <td> 조밀 </td> <td> 20.0 </td> <td> 0.576 </td></tr><tr> <td> 보통 </td> <td> 19.0 </td> <td> 0.524 </td></tr><tr> <td> 느슨 </td> <td> 18.0 </td> <td> 0.489 </td></tr></tbody></table>
+<table><caption>표 4.2-4  토압계산에 사용되는 일반적인 흙의 단위체적중량과 내부마찰각(참고사항)</caption><tbody><tr> <td> 흙의 종류 </td> <td> 상대밀도 </td> <td> 단위체적중량 (<code>\text{kN/m}^a</code>) </td> <td> 내부마찰각 (rad) </td></tr><tr> <td rowspan="3"> 모래, 자갈 </td> <td> 조밀 </td> <td> 20.0 </td> <td> 0.576 </td></tr><tr> <td> 보통 </td> <td> 19.0 </td> <td> 0.524 </td></tr><tr> <td> 느슨 </td> <td> 18.0 </td> <td> 0.489 </td></tr></tbody></table>
 
 (라) 상재하중
 
@@ -256,9 +256,9 @@ $$
 P = \gamma_w \cdot h \tag{4.2-4}
 $$
 
-여기서,  <img src="../../assets/26421641b698e06c165f8df7e2be1a694133efcedd21d5d95096f539ecf9dd74.gif" alt="KCSC image">  : 정수압(<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">)
+여기서,  <img src="../../assets/26421641b698e06c165f8df7e2be1a694133efcedd21d5d95096f539ecf9dd74.gif" alt="KCSC image">  : 정수압($`\text{kN/m}^2`$)
 
-<img src="../../assets/9df64270711b8aabd839e436d09771d5c5fe6acf94ca4bffb2fd4411038e74b4.gif" alt="KCSC image"> : 물의 단위체적중량(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)
+<img src="../../assets/9df64270711b8aabd839e436d09771d5c5fe6acf94ca4bffb2fd4411038e74b4.gif" alt="KCSC image"> : 물의 단위체적중량($`\text{kN/m}^a`$)
 
 <img src="../../assets/06e27fcf1e80a7e565eac02b0c02e72c74fb484407d5972f8d11f3ae46e362f1.gif" alt="KCSC image"> : 지하수의 깊이(<img src="../../assets/d8bf2acf47a7705e4a5566b2413af0ecf94ac07d1f1b2e200d828cd163cc28eb.gif" alt="KCSC image">)
 
@@ -296,13 +296,13 @@ $$
 
 <img src="../../assets/9175479d1622de18325070ddf07f0a88ed58be51c006265dfdad956264c952ae.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/3e54889134486b5a06d5314ceeafe2d0a0c66e77e44a3f442a7b7233e5f583a2.gif" alt="KCSC image"> : 점착력(<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">)
+여기서, <img src="../../assets/3e54889134486b5a06d5314ceeafe2d0a0c66e77e44a3f442a7b7233e5f583a2.gif" alt="KCSC image"> : 점착력($`\text{kN/m}^2`$)
 
-<img src="../../assets/d7f3bfd1a3538ba7e75e98c4f6515d6b6c53ed7e80feb5dc7caaf2f813f1b66c.gif" alt="KCSC image">  : 적용점의 심도(m)
+$`D`$  : 적용점의 심도(m)
 
 <img src="../../assets/0f70a874184d13bb70886d59f530e4dc4e73139c19c774715ac8e8d9c108f1d7.gif" alt="KCSC image"> : 토압계수로서 흙의 변형상태로부터 발생하는 정지토압계수 <img src="../../assets/58a6d402a0805ce4a1a4291aa2cc7b1654055fc0e7fdb35eeda38c592f0ba7fc.gif" alt="KCSC image">에서 수동토압계수 <img src="../../assets/9c6f013f819f3267e72103e9c367e18ce2d6530ba13ca211599ca2925922ed12.gif" alt="KCSC image"> 사이에 있는 값이나 안전을 고려하여 정지토압계수(<img src="../../assets/07d036fed55cba934bdefb8674d14e097717f85bbef42a80c96aa3a7698da391.gif" alt="KCSC image">) 적용
 
-<img src="../../assets/c9beb89aaab2337c4c55764ac45272ac447bf6f71158f0aa400d5bf574cfe041.gif" alt="KCSC image"> : 양압력을 고려하는 습윤상태의 단위체적중량(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)
+<img src="../../assets/c9beb89aaab2337c4c55764ac45272ac447bf6f71158f0aa400d5bf574cfe041.gif" alt="KCSC image"> : 양압력을 고려하는 습윤상태의 단위체적중량($`\text{kN/m}^a`$)
 
 <img src="../../assets/6dcfac9dbfe54e6b89afe4c55d525d45c44ad54f7d4a302ff6d2d7e74a891029.gif" alt="KCSC image"> : 파괴면이 비교적 구조물 벽면에 인접하여 있으므로 구조물과 지반의 상대마찰각이며 <img src="../../assets/86460f38847c3b0a8056a2ca2fa346bc8eac7e7b4bea15a0ac38beb6cee85412.gif" alt="KCSC image">로 적용(<img src="../../assets/65949e77ed70e4fea5d4eacf4335665cda80eb996a7947f49dc22c7c61cee88d.gif" alt="KCSC image">) 단, 구조물 벽체와 주변 뒷채움 흙과의 측면마찰력은 재질간의 불확실성을 고려하여 무시한다.
 
@@ -318,7 +318,7 @@ $$
 
 \- 공사중 적용시 : <img src="../../assets/eebfe78c2584f85ba9bec1fc58b0aac065db6963c0220b2a66f6473722fec647.gif" alt="KCSC image"> ≥ 1.1
 
-\- 지하수위 GL-1.0<img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image"> 적용시(극한상황) : <img src="../../assets/eebfe78c2584f85ba9bec1fc58b0aac065db6963c0220b2a66f6473722fec647.gif" alt="KCSC image">≥1.05
+\- 지하수위 GL-1.0m 적용시(극한상황) : <img src="../../assets/eebfe78c2584f85ba9bec1fc58b0aac065db6963c0220b2a66f6473722fec647.gif" alt="KCSC image">≥1.05
 
 \- 부력에 대한 안전율 부족시에는 별도의 필요한 조치를 해야 한다.
 
@@ -326,7 +326,7 @@ $$
 
 아. 온도변화
 
-온도변화는 공사중과 완공후로 분리하여 검토해야 한다. 복토 후 토피가 1.0<img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image"> 이상일 경우에는 온도변화를 고려치 않으며, 토피가 1.0<img src="../../assets/7d1a965669903ec1b841cf91969931949151688c75e5717382dbb29cea0e8bf9.gif" alt="KCSC image"> 이하일 경우에는 식 (4.2-8)에 따른다.
+온도변화는 공사중과 완공후로 분리하여 검토해야 한다. 복토 후 토피가 1.0m 이상일 경우에는 온도변화를 고려치 않으며, 토피가 1.0m 이하일 경우에는 식 (4.2-8)에 따른다.
 
 <img src="../../assets/5c1c3f0d458b1f6b1720ecf965cab04e7ffa6ea4633c0d7b5c6411ddace2a7d5.gif" alt="KCSC image">                                                (4.2.-8)
 
@@ -420,19 +420,19 @@ $$
 K_v = K_{v0} (B_v / 0.3)^{-3/4} \tag{4.2-9}
 $$
 
-여기서, <img src="../../assets/e1f0ed8a996610922d0d5ab10e153d9ced67a45bbdc083bd1cd531f809bda7f9.gif" alt="KCSC image"> : 연직방향 지반반력계수(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)
+여기서, <img src="../../assets/e1f0ed8a996610922d0d5ab10e153d9ced67a45bbdc083bd1cd531f809bda7f9.gif" alt="KCSC image"> : 연직방향 지반반력계수($`\text{kN/m}^a`$)
 
-<img src="../../assets/4f760d81c45ce391ce26930adf55f31b63c487394ec07351578a748d93da7f64.gif" alt="KCSC image"> : 지름 300<img src="../../assets/455266ae2e4c3c60b795057c6bc8972036e1309a4d4d9801fd6a7c2dd71d6dba.gif" alt="KCSC image">의 강체원판에 의한 평판재하시험의 값에 상당하는 연직방향 지반반력계수(<img src="../../assets/d230df5c134cc99efaa331b00234e6617eb3b1471432cc448716021518138ba6.gif" alt="KCSC image">)로서 각종 토질시험·조사에 의해 구한 변형계수로부터 추정하는 경우는 다음 식에 의한다.
+<img src="../../assets/4f760d81c45ce391ce26930adf55f31b63c487394ec07351578a748d93da7f64.gif" alt="KCSC image"> : 지름 300mm의 강체원판에 의한 평판재하시험의 값에 상당하는 연직방향 지반반력계수($`\text{kN/m}^a`$)로서 각종 토질시험·조사에 의해 구한 변형계수로부터 추정하는 경우는 다음 식에 의한다.
 
 <img src="../../assets/b8af57d859a66473efcd952e3254c46f3fa7e497ce358970b9afc3cf654f3dd8.gif" alt="KCSC image">
 
 <img src="../../assets/2f641a955e2d947cc8883c1ced2f409ad49c16a38dd9fe9e595810b7ee62915f.gif" alt="KCSC image"> : 기초의 환산재하폭(<img src="../../assets/d8bf2acf47a7705e4a5566b2413af0ecf94ac07d1f1b2e200d828cd163cc28eb.gif" alt="KCSC image">)으로 구조물 저판의 지간을 적용
 
-<img src="../../assets/35ec0999929b78cf4c91ce85fd03508daa333c8da9b792d15996646c871b6af2.gif" alt="KCSC image"> : &lt;표 4.2-56&gt;에 표시한 방법으로 측정 또는 추정한 설계의 대상이 되는 위치에서의 지반의 변형계수(<img src="../../assets/0d75d9d5948865d5e4950abb4526d0216fba7e35547ac580c0a6cfeaf80c9132.gif" alt="KCSC image">)
+$`\Xi_c`$ : &lt;표 4.2-56&gt;에 표시한 방법으로 측정 또는 추정한 설계의 대상이 되는 위치에서의 지반의 변형계수($`\text{kN/m}^2`$)
 
-<img src="../../assets/6230a80f7bedca4fdf2448a296ae4729efd5956de00e40ca51a7872ba4fb8a47.gif" alt="KCSC image"> : 지반반력계수의 추정에 쓰이는 계수(&lt;표 4.2-5&gt; 참조)
+$`a'`$ : 지반반력계수의 추정에 쓰이는 계수(&lt;표 4.2-5&gt; 참조)
 
-<table><caption>표 4.2-5  <img src="../../assets/35ec0999929b78cf4c91ce85fd03508daa333c8da9b792d15996646c871b6af2.gif" alt="KCSC image">와 <img src="../../assets/6230a80f7bedca4fdf2448a296ae4729efd5956de00e40ca51a7872ba4fb8a47.gif" alt="KCSC image">값  </caption><tbody><tr> <td rowspan="2"> 변형계수 <img src="../../assets/35ec0999929b78cf4c91ce85fd03508daa333c8da9b792d15996646c871b6af2.gif" alt="KCSC image">(<img src="../../assets/1c02de7a3a674a0295f2f8e2e6a928acff078104baded808e8afb7635630b7c9.gif" alt="KCSC image">) </td> <td colspan="2"> <img src="../../assets/6230a80f7bedca4fdf2448a296ae4729efd5956de00e40ca51a7872ba4fb8a47.gif" alt="KCSC image"> </td></tr><tr> <td> 평상시 </td> <td> 지진시 </td></tr><tr> <td> 지름 300<img src="../../assets/455266ae2e4c3c60b795057c6bc8972036e1309a4d4d9801fd6a7c2dd71d6dba.gif" alt="KCSC image">의 강체원판에 의한 평판재하시험을 반복시킨 곡선에서 구한 변형계수의 1/2 </td> <td> 1 </td> <td> 2 </td></tr><tr> <td> 시추공 내에서 측정한 변형계수 </td> <td> 4 </td> <td> 8 </td></tr><tr> <td> 공시체의 1축 또는 3축 압축시험에서 구한 변형계수 </td> <td> 4 </td> <td> 8 </td></tr><tr> <td> 표준관입시험의 <img src="../../assets/7b5a4bd762a63c09a8de19c104e2e2fd1f3fd1652b6f6834e0e60ef0c5b3dcc8.gif" alt="KCSC image">값에서 <img src="../../assets/8edf6eeaf9f9a5b8007d49b40c37310b92618d249476da3df2df84235d0a2d05.gif" alt="KCSC image">으로 추정한 변형계수 </td> <td> 1 </td> <td> 2 </td></tr></tbody></table>
+<table><caption>표 4.2-5  <code>\Xi_c</code>와 <code>a'</code>값  </caption><tbody><tr> <td rowspan="2"> 변형계수 <code>\Xi_c</code>(kN) </td> <td colspan="2"> <code>a'</code> </td></tr><tr> <td> 평상시 </td> <td> 지진시 </td></tr><tr> <td> 지름 300mm의 강체원판에 의한 평판재하시험을 반복시킨 곡선에서 구한 변형계수의 1/2 </td> <td> 1 </td> <td> 2 </td></tr><tr> <td> 시추공 내에서 측정한 변형계수 </td> <td> 4 </td> <td> 8 </td></tr><tr> <td> 공시체의 1축 또는 3축 압축시험에서 구한 변형계수 </td> <td> 4 </td> <td> 8 </td></tr><tr> <td> 표준관입시험의 N값에서 <code>E_o = 2,800\text{N}</code>으로 추정한 변형계수 </td> <td> 1 </td> <td> 2 </td></tr></tbody></table>
 
 나. 암반지반
 

@@ -142,7 +142,7 @@ captured_blocks_sha256: "fb6bc7a54dff2c524ab92cb4cd276d07256a265796742baa88967da
 
 ④ 수준측량계산부로부터 노선왕복차, 환폐합차 또는 기지점에서 다른 기지점까지의 폐합차를 구하고, 표 2.1-2의 허용범위를 초과할 경우 재측해야 한다.
 
-<table><caption>표 2.1-2 철도기준점 표고측량의 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 5mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 5mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 2.1-2 철도기준점 표고측량의 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 5mm<code>\sqrt{S}</code> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<code>\sqrt{S}</code> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 5mm<code>\sqrt{S}</code> </td></tr></tbody></table>
 
 ⑤ 철도기준점의 표고는 1등·2등 수준점을 고정한 수준망조정에 의하여 결정한다. 이때 관측값(표고차)의 경중률은 노선거리의 역수로 한다.
 
@@ -222,7 +222,7 @@ captured_blocks_sha256: "fb6bc7a54dff2c524ab92cb4cd276d07256a265796742baa88967da
 
 나. 왕복차, 기지점간 결합오차, 환폐합차의 허용범위는 표 2.1-3와 같으며, 허용범위를 초과하는 경우 재측해야 한다.
 
-<table><caption>표 2.1-3 수준측량의 허용범위 </caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 10mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 10mm<img src="../../assets/1c0aa63dcdf9679115aebaee42f53e15f34581e04d15c5055bd0613bc3724326.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 2.1-3 수준측량의 허용범위 </caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 10mm<code>\sqrt{S}</code> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<code>\sqrt{S}</code> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 10mm<code>\sqrt{S}</code> </td></tr></tbody></table>
 
 ⑤ 측량장비는 철도기준점 측량에 사용하는 측량장비에 준한다.
 
