@@ -214,7 +214,7 @@ $`B`$ ：건축물의 대표 폭, 벽체·간판의 수평길이, 건축물의 �
 
 $`b`$ ：5에서는 래티스형탑상구조물의 폭, 각종 단일부재의 폭, m
 
-<img src="../../assets/26b6b702b7ed5980e1286a359a0159fc15c490a8e0d65f518f9903e0daa551bb.gif" alt="KCSC image"> ：기둥 플랜지 폭
+$`b_c`$ ：기둥 플랜지 폭
 
 <img src="../../assets/4774fa5eae9c87cf644f32a707f65c483f89d912867dabeaaaa099a25dc21714.gif" alt="KCSC image"> ：래티스형탑상구조물 밑면에서의 타워폭, m
 
@@ -3174,7 +3174,7 @@ $`a`$ ：항력계수 또는 형상계수 (표 12.4-1)
 
 <img src="../../assets/92812c557fb6b63fbda8656fb22bee23b1efcc330134746d10f6b375e4c7a927.gif" alt="KCSC image"> ：물의 단위 중량 (담수는 9.8 kN/m3, 해수는 10.05 kN/m3)
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ：설계정지수위, 식 (12.4-1)
+$`d_s`$ ：설계정지수위, 식 (12.4-1)
 
 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> ： 유속 직각방향 건물 또는 파일의 폭
 
@@ -3190,7 +3190,7 @@ $$
 
 여기서,  $`H_b`$ ：파랑 높이 (m)
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ：설계정지수위 (m), 식 (12.4-1)
+$`d_s`$ ：설계정지수위 (m), 식 (12.4-1)
 
 ① 수직 파일과 기둥에 대한 파랑하중
 
@@ -3210,7 +3210,7 @@ $`H_b`$ ：파랑 높이 (m)
 
 ② 수직 벽체에 작용하는 파랑하중
 
-수직벽체에 작용하는 파도 마루높이는 설계정지수위에서 1.2<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">로 간주하며 파랑하중은 전체 수위 2.2<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">의 벽체에 정수압과 동수압 효과의 합으로 나타난다. 파랑하중의 최대 압력의 크기는 식(12.4-6)으로 수직 벽체 설계정수위에 작용하며 벽체의 단위 폭당 작용하는 파랑하중효과는 식(12.4-7)로 산정한다.
+수직벽체에 작용하는 파도 마루높이는 설계정지수위에서 1.2$`d_s`$로 간주하며 파랑하중은 전체 수위 2.2$`d_s`$의 벽체에 정수압과 동수압 효과의 합으로 나타난다. 파랑하중의 최대 압력의 크기는 식(12.4-6)으로 수직 벽체 설계정수위에 작용하며 벽체의 단위 폭당 작용하는 파랑하중효과는 식(12.4-7)로 산정한다.
 
 $$
 P_{max} = C_P \gamma_\omega d_s + 1\cdot 2 \gamma_\omega d_s \tag{12.4-6}
@@ -3228,7 +3228,7 @@ $$
 
 <img src="../../assets/92812c557fb6b63fbda8656fb22bee23b1efcc330134746d10f6b375e4c7a927.gif" alt="KCSC image"> ：물의 단위중량 (담수는 9.8 kN/m3, 해수는 10.05 kN/m3)
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ：설계정지수위(m), 식 (12.4-1)
+$`d_s`$ ：설계정지수위(m), 식 (12.4-1)
 
 <table><caption>표 12.4-2 동적압력계수</caption><tbody><tr> <td> <img src="../../assets/24388a1701509c3b28448dbec833e1f2adfc649749e2db5969399c0597f503b6.gif" alt="KCSC image"> </td> <td> 건물형태 </td> <td> 초과확률 </td></tr><tr> <td> 1.68 </td> <td> 부속건물 및 비주거건물 </td> <td> 0.5 </td></tr><tr> <td> 2.8 </td> <td> 해변주거건물 </td> <td> 0.01 </td></tr><tr> <td> 3.2 </td> <td> 다중시설 </td> <td> 0.001 </td></tr></tbody></table>
 
@@ -3246,7 +3246,7 @@ $$
 
 <img src="../../assets/92812c557fb6b63fbda8656fb22bee23b1efcc330134746d10f6b375e4c7a927.gif" alt="KCSC image"> ：물의 단위 중량 (담수는 9.8 kN/m3, 해수는 10.05 kN/m3)
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ：설계정지수위 (m), 식 (12.4-1)
+$`d_s`$ ：설계정지수위 (m), 식 (12.4-1)
 
 <table><tbody><tr> <td> <img src="../../assets/c4ddd238c21ea721f99c24a01c50e1e011af530acfdd0b1fd0b3a1a4957ba316.png" alt="KCSC image"> </td></tr><tr> <td> 그림 12.4-2 개방형 수직벽체 파랑하중 분포 </td></tr></tbody></table>
 

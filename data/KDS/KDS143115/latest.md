@@ -114,7 +114,7 @@ $$
 
 여기서, $`N_i`$ : $`i`$층에 적용되는 가상하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
-<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image"> : 하중조합에 의해 $`i`$층에 적용되는 중력하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
+$`Y_i`$ : 하중조합에 의해 $`i`$층에 적용되는 중력하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
 ② 임의의 층에서 가상하중 $`N_i`$는 중력하중과 같은 방식으로 분포되어야 한다. 가상하중은 가장 큰 불안정화 효과를 주는 방향으로 적용하여야 한다.
 
@@ -148,7 +148,7 @@ $$
 
 강구조 부재 구조해석에서 <img src="../../assets/17965555c3fec15c836b87519c8ee676a6197f3d95fb01113538c1c1f02b7edc.gif" alt="KCSC image">에 <img src="../../assets/cd58bb530756b71d8498b6223af6544e4af99f3ba06bc6ff40b2de01da8df7db.gif" alt="KCSC image">배, <img src="../../assets/cafe9f00cfd143b9773661bab064556e23bda2c7a17936d19ecce81362e33ee3.gif" alt="KCSC image">에 0.8배를 하여 계산한다.
 
-(3) 4.2.1.2(2)가 적용되는 구조물에서 가상하중 <img src="../../assets/a1591e1f28ae2ae825d3bf5c914ccd4689088b112f7e43cb9bdd2fc92230c1f9.gif" alt="KCSC image">(<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image">는 4.2.1.2(2)①에 정의됨)가 모든 하중조합에서 모든 층에 작용되면, <img src="../../assets/1d23c07396bdb11fcdcff2df8885d83de8b414940b9370834f6264f5f77dd7bf.gif" alt="KCSC image"> 인 경우에 <img src="../../assets/4e3d32b3dd377a852cfaa611917dc856e66d2f040b0d0d5793ab47a0b9729b7a.gif" alt="KCSC image">을 사용하는 대신 <img src="../../assets/43326f93fbba0344d2d54ee9b6f091802c46af73be69d1ec5907a4d5e52ed2af.gif" alt="KCSC image">을 사용할 수 있다. 이러한 가상하중은 4.2.1.2(2)④와 상관없이 불완전성을 고려하는 가상하중에 더해진다.
+(3) 4.2.1.2(2)가 적용되는 구조물에서 가상하중 <img src="../../assets/a1591e1f28ae2ae825d3bf5c914ccd4689088b112f7e43cb9bdd2fc92230c1f9.gif" alt="KCSC image">($`Y_i`$는 4.2.1.2(2)①에 정의됨)가 모든 하중조합에서 모든 층에 작용되면, <img src="../../assets/1d23c07396bdb11fcdcff2df8885d83de8b414940b9370834f6264f5f77dd7bf.gif" alt="KCSC image"> 인 경우에 <img src="../../assets/4e3d32b3dd377a852cfaa611917dc856e66d2f040b0d0d5793ab47a0b9729b7a.gif" alt="KCSC image">을 사용하는 대신 <img src="../../assets/43326f93fbba0344d2d54ee9b6f091802c46af73be69d1ec5907a4d5e52ed2af.gif" alt="KCSC image">을 사용할 수 있다. 이러한 가상하중은 4.2.1.2(2)④와 상관없이 불완전성을 고려하는 가상하중에 더해진다.
 
 (4) 구조용강을 제외한 재료로 구성된 부재들이 구조물의 안정성에 기여한다고 고려되고, 그리고 다른 재료에 대한 규준과 설계기준들이 강성에 더 큰 감소를 요구한다면, 큰 강성감소를 이러한 부재들에 적용하여야 한다.
 
@@ -314,7 +314,7 @@ $$
 N_i = 2.1 (\Delta / L) Y_i \ge 0.0042 Y_i \tag{4.4-2}
 $$
 
-여기서, <img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image"> : 하중조합에 의해 <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">층에 적용되는 중력하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
+여기서, $`Y_i`$ : 하중조합에 의해 <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">층에 적용되는 중력하중 (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
 <img src="../../assets/4027f24eadd0ed0008f40a6ac1013fb249601202263bc764ac01fca4e2596fc7.gif" alt="KCSC image"> : 구조물의 모든 층에 대한 최대 $`L`$에 대한 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">의 비
 

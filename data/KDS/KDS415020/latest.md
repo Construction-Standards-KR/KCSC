@@ -772,7 +772,7 @@ $$
 
 여기서,<img src="../../assets/c075ec074132aadb7c4e960bb9035cb1b74028c3ec84b7a9463cf2449eaae366.gif" alt="KCSC image"> : 경계부재(전단벽 경계의 수직부재)의 단면적
 
-<img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image"> :전단벽의 너비
+$`b`$ :전단벽의 너비
 
 <img src="../../assets/7a27b4fc0e31333de32db259e865cbef161636dd775f3bc0d48f5060206afd39.gif" alt="KCSC image"> : 설계전단하중(<img src="../../assets/a7fb0c846b39c6f10c8effd3fc9e220a0d599d4cfce564cdb30ee18826cf5634.gif" alt="KCSC image">)하에서 홀드다운의 수직변위(파스너의 미끄러짐, 접합철물의 인장변형, 고정볼트의 인장변형 등을 포함)
 

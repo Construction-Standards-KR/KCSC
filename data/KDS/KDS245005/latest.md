@@ -230,7 +230,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`V_n`$   : 단면의 공칭 전단 저항, N
 
-·<img src="../../assets/e7255a461a2004ad3412aca0259e458977eaa431c1f32db6aa8ed915f14b030d.gif" alt="KCSC image">   : 단면의 계수 전단 저항, N
+·$`V_s`$   : 단면의 계수 전단 저항, N
 
 ·$`V_u`$    : 계수 전단력, N
 
@@ -612,7 +612,7 @@ $$
 
 (2) 구속 부재는 크리프, 건조수축, 및 열 효과에 의한 축방향 인장의 영향을 고려하여야 한다.
 
-(3) 계수 전단 저항 <img src="../../assets/e7255a461a2004ad3412aca0259e458977eaa431c1f32db6aa8ed915f14b030d.gif" alt="KCSC image">은 공칭 전단 저항 <img src="../../assets/b5ba516e12588f86d6cc9855ceffa3aa0fc8d1ac7297f720936a70c6c52f7219.gif" alt="KCSC image">에 4.5 (3)의 저항계수를 곱하여 식 (6.1-1)과 같이 계산한다.
+(3) 계수 전단 저항 $`V_s`$은 공칭 전단 저항 <img src="../../assets/b5ba516e12588f86d6cc9855ceffa3aa0fc8d1ac7297f720936a70c6c52f7219.gif" alt="KCSC image">에 4.5 (3)의 저항계수를 곱하여 식 (6.1-1)과 같이 계산한다.
 
 $$
 V_r = \phi V_n \tag{6.1-1}

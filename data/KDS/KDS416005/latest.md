@@ -110,7 +110,7 @@ $`b`$   ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
 <img src="../../assets/0005078a50ae6aa4762a3886678c93eef2bbdc098f2f6fd6d4a6bb12c55fb649.gif" alt="KCSC image">  ：앵커볼트의 허용인장력(N)
 
-<img src="../../assets/bff7a59968f873321dab91b905aecff06ccd05e75ee91435f7884a06770156bf.gif" alt="KCSC image">   ：앵커볼트에 작용하는 계산된 인장력(N)
+$`b_{\bar{i}}`$   ：앵커볼트에 작용하는 계산된 인장력(N)
 
 <img src="../../assets/a0ffc4bc0601dcb688229d8224642d0dbc3c735c0f364b8487cfc31ec8e0b16e.gif" alt="KCSC image"> ：앵커볼트의 공칭인장력(N)
 

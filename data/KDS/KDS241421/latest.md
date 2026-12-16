@@ -2572,7 +2572,7 @@ $$
 
 여기서, <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image"> = 슬래브의 평균 유효깊이로써 <img src="../../assets/fdb7b01f40eb3643d33952609a01297d83281dba29a2cf7018e076b66d283223.gif" alt="KCSC image"> 값
 
-<img src="../../assets/60d1c964ccac59acdb0ff648c2beadf922e1a3f4eadde184345174421fd68f15.gif" alt="KCSC image">와 <img src="../../assets/82bbc785fe930910b54df61cda2a781e923a30db6052e7f4bd28cafa0ae95b99.gif" alt="KCSC image"> = 각각위험단면에서 <img src="../../assets/fa440d7d10dd17bd40422081e28fdcfe9888e6b31ebfe5621c064e38d4434d64.gif" alt="KCSC image">방향 및 <img src="../../assets/e797b4d7541377deda3cc7325812618d7956c714d95270ef2c2b00ac37d9761b.gif" alt="KCSC image">방향 유효깊이
+<img src="../../assets/60d1c964ccac59acdb0ff648c2beadf922e1a3f4eadde184345174421fd68f15.gif" alt="KCSC image">와 $`d_{\tau}`$ = 각각위험단면에서 <img src="../../assets/fa440d7d10dd17bd40422081e28fdcfe9888e6b31ebfe5621c064e38d4434d64.gif" alt="KCSC image">방향 및 <img src="../../assets/e797b4d7541377deda3cc7325812618d7956c714d95270ef2c2b00ac37d9761b.gif" alt="KCSC image">방향 유효깊이
 
 <img src="../../assets/aa02c98b587f5a0f7a8c3ee977201aee7a7e45cd889d0f0a27714eb03de6df9e.gif" alt="KCSC image"> = 검토하는 위험단면의 둘레길이
 
@@ -2644,7 +2644,7 @@ $`D`$ = 원형 단면 기둥의 지름
 
 (6) 기초판의 계수뚫림전단력 $`V_u`$는 토압이 유리하게 작용할 때 감소시킬 수 있다.
 
-(7) 위험단면과 교차하는 경사진 프리스트레싱 긴장력의 뚫림 하중 방향 성분 <img src="../../assets/c2042f56871ac09cfa940f77eeca57c0b42c018d678d43524301299c092ee6c7.gif" alt="KCSC image">는 유리한 작용으로 취급하여 계산에 고려할 수 있다.
+(7) 위험단면과 교차하는 경사진 프리스트레싱 긴장력의 뚫림 하중 방향 성분 $`V_p`$는 유리한 작용으로 취급하여 계산에 고려할 수 있다.
 
 ##### 4.1.4.3 전단철근이 없는 슬래브 또는 기둥 기초판의 뚫림전단강도
 
@@ -5532,7 +5532,7 @@ $$
 
 나. 최대 방향변환력은 예비의 긴장재를 포함한 모든 긴장재가 인장을 받고 있다는 기본가정하에서 결정되어야 한다.
 
-다. 방향변환력에 의한 박리(pull-out)에 저항하는 콘크리트 피복의 전단강도 <img src="../../assets/e7255a461a2004ad3412aca0259e458977eaa431c1f32db6aa8ed915f14b030d.gif" alt="KCSC image">은 다음과 같다.
+다. 방향변환력에 의한 박리(pull-out)에 저항하는 콘크리트 피복의 전단강도 $`V_s`$은 다음과 같다.
 
 $$
 V_r = V_d \tag{4.6-12}

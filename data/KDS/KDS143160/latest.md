@@ -912,7 +912,7 @@ V 및 역V형 보통중심 가새골조의 보와 K형 보통중심 가새골조
 
 ##### 4.8.1.2 전단강도
 
-(1) 링크의 설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">는 전단항복 한계상태를 기초로 산정한다. $`V_n`$은 공칭전단강도로 <img src="../../assets/c2042f56871ac09cfa940f77eeca57c0b42c018d678d43524301299c092ee6c7.gif" alt="KCSC image"> 또는 <img src="../../assets/98a44e0d1c2f35de4d128dc22c20d6d2639ead15d796b93f728b3b15089388ae.gif" alt="KCSC image"> 중 작은 값을 사용하며 <img src="../../assets/72a1e83604e1ecdb01a11952e17f87a65c72f568ee3dd9a9090f8197161e3757.gif" alt="KCSC image">이다.
+(1) 링크의 설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">는 전단항복 한계상태를 기초로 산정한다. $`V_n`$은 공칭전단강도로 $`V_p`$ 또는 <img src="../../assets/98a44e0d1c2f35de4d128dc22c20d6d2639ead15d796b93f728b3b15089388ae.gif" alt="KCSC image"> 중 작은 값을 사용하며 <img src="../../assets/72a1e83604e1ecdb01a11952e17f87a65c72f568ee3dd9a9090f8197161e3757.gif" alt="KCSC image">이다.
 
 여기서, <img src="../../assets/e360b8c32142af060d0b8337504b4dad79a0ba9db2b03df07cc1a2c8b7ad58b8.gif" alt="KCSC image"> (N·mm)
 
@@ -974,7 +974,7 @@ $$
 
 (1) 링크와 가새가 접합하는 부분에는 웨브 전체높이의 웨브 보강재를 링크웨브의 양면에 설치해야 한다.
 
-(2) 양측 링크보강재를 합친 폭은 <img src="../../assets/03fa2bf8c5430c360cf1177b4609afdc67bc3a3d07decf6e188bca6ba4f289d0.gif" alt="KCSC image"> 이상 그리고 두께는 <img src="../../assets/82b562af5a44ddea58a52e649d0c595d492afe6a8fdf81d7aacd243ecdcdd9bc.gif" alt="KCSC image"> 또는 10 mm 이상이어야 한다(여기서, <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">는 링크플랜지의 폭 그리고 $`t_w`$는 링크웨브의 두께이다).
+(2) 양측 링크보강재를 합친 폭은 <img src="../../assets/03fa2bf8c5430c360cf1177b4609afdc67bc3a3d07decf6e188bca6ba4f289d0.gif" alt="KCSC image"> 이상 그리고 두께는 <img src="../../assets/82b562af5a44ddea58a52e649d0c595d492afe6a8fdf81d7aacd243ecdcdd9bc.gif" alt="KCSC image"> 또는 10 mm 이상이어야 한다(여기서, $`b_i`$는 링크플랜지의 폭 그리고 $`t_w`$는 링크웨브의 두께이다).
 
 (3) 링크에는 다음과 같은 제한을 갖는 중간웨브보강재를 설치해야 한다.
 

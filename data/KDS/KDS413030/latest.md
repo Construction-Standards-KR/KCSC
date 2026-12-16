@@ -968,7 +968,7 @@ $`W`$       ：횡지지점 양쪽 0.5a 거리 내에 작용하는 가장 불리
 
 <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image">       ：스티프너 강재에 대한 웨브 강재의 항복강도의 비
 
-<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image">       ：i층에 작용하는 하중조합에 의한 중력하중
+$`Y_i`$       ：i층에 작용하는 하중조합에 의한 중력하중
 
 <img src="../../assets/41709eb111210694d105be3b34b7ccce0850ca0b7055a9b747806000e97607a7.gif" alt="KCSC image">       ：소성단면계수
 
@@ -996,7 +996,7 @@ $`b_e`$       ：스티프너를 포함한 판요소의 도심에서 산정한 �
 
 $`b_e`$       ：4.12.1에서 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">을 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">로 대체하고, 4.12.1.2에 따라 $`\bar{k}`$를 구하여 산정한 유효폭 b
 
-<img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">       ：접합되지 않은 플랜지의 외측기준 폭
+$`b_i`$       ：접합되지 않은 플랜지의 외측기준 폭
 
 <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image">       ：끝단스티프너를 가진 요소의 외측기준 폭(중간스티프너 무시)
 
@@ -1048,13 +1048,13 @@ $`d`$        ：아크봉합용접의 표면 폭
 
 $`d`$        ：공칭볼트지름
 
-$`d`$        ：타정공구로 직결한 파스너에서, 박히는 쪽 표면에서 측정한 파스너의 지름 또는 파스너의 첨단부 전체가  반대 쪽 뒤에 위치하는 경우는 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">
+$`d`$        ：타정공구로 직결한 파스너에서, 박히는 쪽 표면에서 측정한 파스너의 지름 또는 파스너의 첨단부 전체가  반대 쪽 뒤에 위치하는 경우는 $`d_s`$
 
 <img src="../../assets/7a27b4fc0e31333de32db259e865cbef161636dd775f3bc0d48f5060206afd39.gif" alt="KCSC image">       ：아크점용접의 평균 지름
 
 <img src="../../assets/7a27b4fc0e31333de32db259e865cbef161636dd775f3bc0d48f5060206afd39.gif" alt="KCSC image">       ：아크봉합용접의 평균 폭
 
-<img src="../../assets/3768738ecefc26528a107406cd045291d38c7bb4314442574a7cf38473a19866.gif" alt="KCSC image">       ：타정공구로 직결한 파스너에서, 박히는 쪽 표면과 반대 쪽 표면에서 측정한 파스너 지름의 평균 또는 파스너의 첨단부 전체가  반대 쪽 뒤에 위치하는 경우는 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">
+<img src="../../assets/3768738ecefc26528a107406cd045291d38c7bb4314442574a7cf38473a19866.gif" alt="KCSC image">       ：타정공구로 직결한 파스너에서, 박히는 쪽 표면과 반대 쪽 표면에서 측정한 파스너 지름의 평균 또는 파스너의 첨단부 전체가  반대 쪽 뒤에 위치하는 경우는 $`d_s`$
 
 $`d_b`$       ：공칭지름(몸체 지름)
 
@@ -1070,13 +1070,13 @@ $`d_c`$       ：지지 콘크리트의 두께
 
 <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image">       ：나사못의 머리 지름 또는 와셔붙이 육각머리 직결나사의 와셔 지름
 
-<img src="../../assets/05cb98630108f9d81c530c5b407006b45b1425eb6a324ac544d840213bd537dd.gif" alt="KCSC image">       ：비구속판요소의 외측기준 폭(중간스티프너 무시)
+$`d_o`$       ：비구속판요소의 외측기준 폭(중간스티프너 무시)
 
 <img src="../../assets/8ad323db2973a86d217ddacfdf20d9bfa35bfc26ef6fee06609d5a1c9951da57.gif" alt="KCSC image">      ：$`i`$번째 중도리 선과 <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image">번째 고정장치 사이의 지붕 경사에 따른 거리
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">       ：스티프너의 감소된 유효폭
+$`d_s`$       ：스티프너의 감소된 유효폭
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">       ：파스너 몸체의 공칭지름
+$`d_s`$       ：파스너 몸체의 공칭지름
 
 <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image">       ：4.12.2.1 또는 4.12.2에 따라 계산된 스티프너의 유효폭.
 
@@ -5236,11 +5236,11 @@ $`\hat{\phi}`$ : 4.8.4절에 따른 강도저항계수, ($`\hat{\phi}`$=0.50)
 
 $`a`$ : 지름이 변하는 파스너 머리에서 가장 큰 머리지름
 
-$`d`$ : 박히는 쪽 표면에서 측정한 파스너의 지름, 파스너의 첨단부 전체가 반대 쪽 표면 뒤에 위치하는 경우에는 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">
+$`d`$ : 박히는 쪽 표면에서 측정한 파스너의 지름, 파스너의 첨단부 전체가 반대 쪽 표면 뒤에 위치하는 경우에는 $`d_s`$
 
-<img src="../../assets/3768738ecefc26528a107406cd045291d38c7bb4314442574a7cf38473a19866.gif" alt="KCSC image"> : 박히는 쪽 표면과 반대 쪽 표면에서 측정한 파스너 지름의 평균 또는 파스너의 첨단부 전체가 반대 쪽 표면 뒤에 위치하는 경우는 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">
+<img src="../../assets/3768738ecefc26528a107406cd045291d38c7bb4314442574a7cf38473a19866.gif" alt="KCSC image"> : 박히는 쪽 표면과 반대 쪽 표면에서 측정한 파스너 지름의 평균 또는 파스너의 첨단부 전체가 반대 쪽 표면 뒤에 위치하는 경우는 $`d_s`$
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> : 파스너 몸체의 공칭지름
+$`d_s`$ : 파스너 몸체의 공칭지름
 
 <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image"> : 접합되는 판에 접촉된 와셔 또는 파스너 머리의 실제 지름 (강도 산정 시에는 최대 15mm)
 
@@ -5292,7 +5292,7 @@ $`t_w`$ : 강재 와셔의 두께
 
 (1) 타정공구직결파스너의 중심간 최소 간격, 파스너의 중심에서 접합부 연단까지의 최소 거리는 힘의 방향에 관계없이 표 4.8-6에 따라 결정된다.
 
-<table><caption>표 4.8-6 강재 내의 최소 간격 및 최소 연단거리 (mm)</caption><tbody><tr> <td> 파스너 몸체의 지름, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">  </td> <td> 파스너의 최소 간격 </td> <td> 최소 연단 거리 </td></tr><tr> <td> 2.69 ≤ <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> &lt; 5.08 </td> <td> 25.4 </td> <td> 12.7 </td></tr><tr> <td> 5.08 ≤ <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> &lt; 5.23 </td> <td> 40.6 </td> <td> 25.4 </td></tr></tbody></table>
+<table><caption>표 4.8-6 강재 내의 최소 간격 및 최소 연단거리 (mm)</caption><tbody><tr> <td> 파스너 몸체의 지름, <code>d_s</code>  </td> <td> 파스너의 최소 간격 </td> <td> 최소 연단 거리 </td></tr><tr> <td> 2.69 ≤ <code>d_s</code> &lt; 5.08 </td> <td> 25.4 </td> <td> 12.7 </td></tr><tr> <td> 5.08 ≤ <code>d_s</code> &lt; 5.23 </td> <td> 40.6 </td> <td> 25.4 </td></tr></tbody></table>
 
 ##### 4.8.5.2 인장을 받는 타정공구로 직결한 파스너
 
@@ -5380,7 +5380,7 @@ $`\hat{\phi}`$ = 0.80
 
 나. <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> &gt; 3.18mm
 
-다. 3.71mm ≤ <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ≤ 4.50mm
+다. 3.71mm ≤ $`d_s`$ ≤ 4.50mm
 
 ③  전단에 의한 파스너 뽑힘강도
 
@@ -5396,7 +5396,7 @@ $`\hat{\phi}`$ = 0.60
 
 가. 2.87mm ≤ <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> ≤ 19.1mm
 
-나. 2.69mm ≤ <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> ≤ 5.23mm
+나. 2.69mm ≤ $`d_s`$ ≤ 5.23mm
 
 ④  순단면의 파단강도
 
@@ -5404,7 +5404,7 @@ $`\hat{\phi}`$ = 0.60
 
 ⑤  연단거리에 의한 전단강도 제한
 
-연단거리에 의해 제한을 받는 설계전단강도는 표 4.8-7에 규정한 강도저항계수를 적용하여 4.8.6.1에 따라 산정한다. 연단거리는 공칭몸체지름 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">에 근거하여 고려하여야 한다.
+연단거리에 의해 제한을 받는 설계전단강도는 표 4.8-7에 규정한 강도저항계수를 적용하여 4.8.6.1에 따라 산정한다. 연단거리는 공칭몸체지름 $`d_s`$에 근거하여 고려하여야 한다.
 
 ##### 4.8.5.4 전단과 인장의 조합
 
@@ -6254,7 +6254,7 @@ $`d`$ : 조립재의 전체 높이
 
 $`D`$ : 4.12.3에 정의된 스티프너의 전체 길이
 
-단부 스티프너에서, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">와 <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">는 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">와 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 <img src="../../assets/0cba330a83b609038b70720bdde54472f52392f9709d2184f01b71fda0fea111.gif" alt="KCSC image">을 이용하여 산정한다.
+단부 스티프너에서, $`d_s`$와 <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">는 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">와 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 <img src="../../assets/0cba330a83b609038b70720bdde54472f52392f9709d2184f01b71fda0fea111.gif" alt="KCSC image">을 이용하여 산정한다.
 
 $$
 w' = 2 e + \min(0.75 s, w_1) \tag{4.12-27}

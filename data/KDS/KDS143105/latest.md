@@ -1514,81 +1514,81 @@ $`V_{cr}`$   :       인접 웨브패널의 공칭전단좌굴강도 중 작은 
 
 $`V_i`$   :       피로하중조합 하의 연직전단력 발생범위 (N)
 
-<img src="../../assets/c6b0d0822dfe4a33f468565af5a70e5ddbb04ae53d21cce35f1dec72dd509f30.gif" alt="KCSC image">  :       단위길이 당 종방향 피로전단력 발생범위 (N/mm)
+$`V_{fat}`$  :       단위길이 당 종방향 피로전단력 발생범위 (N/mm)
 
-<img src="../../assets/9e2061ddcd6e96b7a273f12d705c3cb08b8209500abbc663a74f76df78216354.gif" alt="KCSC image">   :       전단연결재가 받는 수평전단력의 합(N)
+$`V_h`$   :       전단연결재가 받는 수평전단력의 합(N)
 
 $`V_n`$   :       공칭전단강도(N)
 
-<img src="../../assets/e5446f2bca70d08d838576907e99126fbd2635fc6ac00af5d541de9bbb36e1de.gif" alt="KCSC image">  :       합성전단벽 내 강판의 공칭전단강도(N)
+$`V_{ns}`$  :       합성전단벽 내 강판의 공칭전단강도(N)
 
-<img src="../../assets/c2042f56871ac09cfa940f77eeca57c0b42c018d678d43524301299c092ee6c7.gif" alt="KCSC image">   :       소성전단강도(N)
+$`V_p`$   :       소성전단강도(N)
 
-<img src="../../assets/e7255a461a2004ad3412aca0259e458977eaa431c1f32db6aa8ed915f14b030d.gif" alt="KCSC image">   :       설계전단강도; 보강재 설치지점의 소요전단강도(N)
+$`V_s`$   :       설계전단강도; 보강재 설치지점의 소요전단강도(N)
 
-<img src="../../assets/ccf32b1947095e736017b9b3a73d689aa18c5f0b4462fa5e0fe7d998afbc97a8.gif" alt="KCSC image">  :       단위길이 당 수평방향 피로전단력의 범위(N)
+$`V_{ss}`$  :       단위길이 당 수평방향 피로전단력의 범위(N)
 
 $`V_u`$   :       소요전단강도; 설계하중에 의한 전단력(N)
 
-<img src="../../assets/26f36eb5d73112ea961ceced50521e9bf46d2f85151e30a16c3dca2eece12151.gif" alt="KCSC image">  :       경사진 웨브의 설계하중에 의한 전단력(N)
+$`V_{ui}`$  :       경사진 웨브의 설계하중에 의한 전단력(N)
 
-<img src="../../assets/fac356f1026ac24e5160bde631918355be7e55b7050bf15ffb8f0dd0a7abac76.gif" alt="KCSC image">  :       이음점 웨브의 설계전단력(N)
+$`V_{uw}`$  :       이음점 웨브의 설계전단력(N)
 
 $`W`$   :       상부아치 위 뒤채움 흙과 포장의 자중(kN/m)
 
-<img src="../../assets/b7538fb7b19019f497f282e213d6b39ac0587fb24cf51b9828e4a96e727c3218.gif" alt="KCSC image"> :       강재보의 상부에서 콘크리트 슬래브 또는 외피재(케이싱)의 상부까지의 거리(mm)
+$`Y_{con}`$ :       강재보의 상부에서 콘크리트 슬래브 또는 외피재(케이싱)의 상부까지의 거리(mm)
 
-<img src="../../assets/b3d7fca1e7c7cd23112cc64f032ebdf84571c736ad3f90e5d9cea1b5a2588350.gif" alt="KCSC image">   :       하중조합에 의해 $`i`$층에 적용되는 중력하중 (N)
+$`Y_i`$   :       하중조합에 의해 $`i`$층에 적용되는 중력하중 (N)
 
-<img src="../../assets/beecb5817660203a7abef7319e94b92a259d3d446b9ccf0a0c7d6b040388a264.gif" alt="KCSC image"> :       콘크리트의 최대 압축섬유에서 소성중립축까지의 최대거리(mm)
+$`Y_{PNA}`$ :       콘크리트의 최대 압축섬유에서 소성중립축까지의 최대거리(mm)
 
 $`\bar{Z}`$    :       소성단면계수(mm3); 수평보강재의 필요 휨강성 산정을 위한 곡률인자
 
 :       휨축에 관한 지강관의 소성단면계수mm3)
 
-<img src="../../assets/5623f7563cda649c405a528eb2fcba7b8c3b69f1fd677d2544bf44488feb3773.gif" alt="KCSC image">   :       전단연결재의 1개의 전단피로강도(N)
+$`Z_s`$   :       전단연결재의 1개의 전단피로강도(N)
 
-<img src="../../assets/ba3c3626636126333d619b6a6630c8eecd446578e9c07b98e16ebe89f28b6871.gif" alt="KCSC image"> :       보 단면 감소부의 최소 소성단면계수(mm3)
+$`Z_{RB3}`$ :       보 단면 감소부의 최소 소성단면계수(mm3)
 
-<img src="../../assets/03c946999a33eadcbaf51fa0e226634bcd3a1c31bc813223483f3c293e8a91a7.gif" alt="KCSC image">   :       $`x`$축에 대한 소성단면계수(mm3)
+$`Z_y`$   :       $`x`$축에 대한 소성단면계수(mm3)
 
 $`a`$    :       응력 중심에서 중립축까지의 거리; 볼트 중심에서 연단까지의 거리; 핀 구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리; 다중 박스단면에서 인접 박스 간의 플랜지 중심간 거리; 보강재의 간격; 접합재 사이의 거리(mm)
 
-<img src="../../assets/a45df2e1d5ff68e07cb0d5933199daaf9d526cce8ec0af8df956bd98d091b1eb.gif" alt="KCSC image"> :       각 개재의 최대 기둥세장비
+$`a/r_i`$ :       각 개재의 최대 기둥세장비
 
-<img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">    :       압축 판요소의 폭; 자유돌출판의 폭; 아이바 몸체의 폭; 압축을 받는 다리부분의 외측; 전단력을 저항하는 ㄱ형강다리의 폭; 연결재 게이지선 사이의 간격(mm)
+$`b`$    :       압축 판요소의 폭; 자유돌출판의 폭; 아이바 몸체의 폭; 압축을 받는 다리부분의 외측; 전단력을 저항하는 ㄱ형강다리의 폭; 연결재 게이지선 사이의 간격(mm)
 
-<img src="../../assets/26b6b702b7ed5980e1286a359a0159fc15c490a8e0d65f518f9903e0daa551bb.gif" alt="KCSC image">    :       압축플랜지의 폭(mm)
+$`b_c`$    :       압축플랜지의 폭(mm)
 
-<img src="../../assets/98692054d84aee87110edcd6d65e7b0de0549283789c54c3ed725aa4331698c3.gif" alt="KCSC image">   :       기둥 플랜지의 폭(mm)
+$`b_{ci}`$   :       기둥 플랜지의 폭(mm)
 
 $`b_e`$    :       감소된 유효폭
 
-<img src="../../assets/4f51a2939af13cc41f4f38832bfb9536d55783f5d785d0d06e16d21853a76611.gif" alt="KCSC image">  :       유효연단거리
+$`b_{eff}`$  :       유효연단거리
 
-<img src="../../assets/9fe0ca72e132bd6c8edad742e7b12c506deda0b41467208f571246604c29f671.gif" alt="KCSC image">  :       주강관에 용접된 지강관 면의 유효폭(mm)
+$`b_{eoi}`$  :       주강관에 용접된 지강관 면의 유효폭(mm)
 
-<img src="../../assets/d6ea91199d607a92ee666e9523294606b541983838a52648ffda5e9f02702590.gif" alt="KCSC image">  :       겹친 브레이스에 용접된 지강관 면의 유효폭(mm)
+$`b_{eou}`$  :       겹친 브레이스에 용접된 지강관 면의 유효폭(mm)
 
-<img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">    :       플랜지의 폭(mm)
+$`b_i`$    :       플랜지의 폭(mm)
 
-<img src="../../assets/9dfb9d0200211d1eb893dbc022bc15ec1b9792b09b453bda2e90b9c2ba98b65a.gif" alt="KCSC image">   :       하부플랜지의 폭(mm)
+$`b_{ib}`$   :       하부플랜지의 폭(mm)
 
-<img src="../../assets/8a9c22e320a5bd4f8999acc1b9cf9a8c74973bc68a022f0a34f08bbc1b20c168.gif" alt="KCSC image">   :       압축플랜지의 폭(mm)
+$`b_{ic}`$   :       압축플랜지의 폭(mm)
 
-<img src="../../assets/193974bdba970f54cf9c1044cdf45681d2bed33d06907a911824b954124ffbaa.gif" alt="KCSC image">   :       인장플랜지의 폭(mm)
+$`b_{j\bar{i}}`$   :       인장플랜지의 폭(mm)
 
-<img src="../../assets/ec7ba70e9e9fe00f9bd41105f27a2d58d06369f65ed5a5f7b74088a0500e6492.gif" alt="KCSC image">    :       종방향보강재의 폭; ㄱ형강의 긴 쪽 다리의 길이(mm)
+$`b_i`$    :       종방향보강재의 폭; ㄱ형강의 긴 쪽 다리의 길이(mm)
 
-<img src="../../assets/3b1ec45e8b2a7eeaf26bcb0703962268e228562bc420e5ca8ecbcf35095ba7ac.gif" alt="KCSC image">    :       ㄱ형강의 짧은 쪽 다리의 길이(mm); 콘크리트 바닥판의 유효폭(mm)
+$`b_s`$    :       ㄱ형강의 짧은 쪽 다리의 길이(mm); 콘크리트 바닥판의 유효폭(mm)
 
-<img src="../../assets/bff7a59968f873321dab91b905aecff06ccd05e75ee91435f7884a06770156bf.gif" alt="KCSC image">    :       인장플랜지의 폭; 수직보강재의 폭(mm)
+$`b_{\bar{i}}`$    :       인장플랜지의 폭; 수직보강재의 폭(mm)
 
 $`b_w`$   :       풍하중을 받는 바닥플랜지의 폭; 전단력방향과 직각으로 측정된, 콘크리트 단면 폭과 형강 폭의 차이(mm)
 
 $`c`$    :       주철근 중심을 기준으로 한 피복두께(mm); 휨강도 결정계수
 
-<img src="../../assets/07c56c5010967138d4a7cc7d0c3f79ef0dcc5cf4d08e2882519ead339bf9dea9.gif" alt="KCSC image">    :       플랜지면에 대한 콘크리트의 유효폭두께(mm)
+$`C_e`$    :       플랜지면에 대한 콘크리트의 유효폭두께(mm)
 
 $`d`$    :       강재 단면의 높이; T형강의 공칭높이; 볼트 직경; 스터드 직경; 휨면에서의 부재높이; 전단면에서의 부재 높이; 유효길이; 외측 압축연단과 인장철근 중심 사이의 거리(mm); 파형강판의 골 깊이 (mm); 트러스접합의 편심 (mm)
 
@@ -1596,23 +1596,23 @@ $`d_b`$    :       보의 높이(mm)
 
 $`d_c`$    :       기둥의 높이(mm)
 
-<img src="../../assets/58444ff27874818de1e823e88872d27a9973ae1ec76ea99b0fcf0a311b40e725.gif" alt="KCSC image">   :       합성단면의 하부플랜지 하단에서 중립축까지의 거리(mm)
+$`d_{\pi}`$   :       합성단면의 하부플랜지 하단에서 중립축까지의 거리(mm)
 
-<img src="../../assets/05cb98630108f9d81c530c5b407006b45b1425eb6a324ac544d840213bd537dd.gif" alt="KCSC image">   :       수직보강재의 간격(mm)
+$`d_o`$   :       수직보강재의 간격(mm)
 
-<img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">   :       강재의 높이(mm)
+$`d_s`$   :       강재의 높이(mm)
 
-<img src="../../assets/82bbc785fe930910b54df61cda2a781e923a30db6052e7f4bd28cafa0ae95b99.gif" alt="KCSC image">   :       연속판 사이의 패널존의 높이(mm)
+$`d_{\tau}`$   :       연속판 사이의 패널존의 높이(mm)
 
 :       트러스접합의 편심; 링크길이(mm)
 
-<img src="../../assets/cbf92144236c5d63a2b446ef697037ed96731bf03556301291ea2cdf738bd805.gif" alt="KCSC image">           : 스터드 몸체의 바깥면으로부터 데크플레이트 웨브(데크골의 중간높이)까지의 거리이며 스터드의 하중저항방향, 즉 단순보에서 최대모멘트의 방향으로의 거리(mm)
+$`e_{mid-ht}`$           : 스터드 몸체의 바깥면으로부터 데크플레이트 웨브(데크골의 중간높이)까지의 거리이며 스터드의 하중저항방향, 즉 단순보에서 최대모멘트의 방향으로의 거리(mm)
 
-<img src="../../assets/64b576327474a59f8d87ee2a36db8f4a7dc1d3612d471bed376890a03c139c62.gif" alt="KCSC image">   :       소요축방향응력(MPa)
+$`f_a`$   :       소요축방향응력(MPa)
 
 $`f_b`$   :       모멘트확대계수를 고려한 설계하중에 의한 최대응력(MPa); 설계좌굴강도 (MPa)
 
-<img src="../../assets/201a5a7905024c87c932e54346d521ed8913517e0f034e40de6c8418bdd6fcb1.gif" alt="KCSC image"> :       대주축, 소주축에 대한 소요휨응력(MPa)
+$`f_{b(w,z)}`$ :       대주축, 소주축에 대한 소요휨응력(MPa)
 
 <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">   :       종방향 뒴을 고려하지 않고 계산된 고려 중인 단면의 계수하중에 의한 종방향 플랜지 응력 (MPa)
 
