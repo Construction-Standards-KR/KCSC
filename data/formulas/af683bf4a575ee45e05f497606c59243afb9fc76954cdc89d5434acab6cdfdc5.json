@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_n = 0.80 [0.85 f_{ALC}' (A_n - A_{st}) + f_y A_{st}] \\left[ 1 - \\left( \\frac{h}{140r} \\right)^2 \\right]"
+}

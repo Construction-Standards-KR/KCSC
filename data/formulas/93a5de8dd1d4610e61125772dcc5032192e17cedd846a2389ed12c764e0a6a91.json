@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_{nALC} = 0.079 l_w t \\sqrt{f'_{ALC}} \\sqrt{1 + \\frac{P_u}{0.2 \\sqrt{f'_{ALC}} l_w t}}"
+}

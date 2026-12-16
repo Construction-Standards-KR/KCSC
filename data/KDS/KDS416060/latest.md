@@ -162,7 +162,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) 쪼갬인장강도 <img src="../../assets/1a39a306ba45b5c8983cf42d49b84bc604e4951cf8d5bb2632b81263c3682e5c.gif" alt="KCSC image">는 식(3.1-1)으로 결정한다.
 
-<img src="../../assets/e7449fa7c6f676951d297fb248246777e0d5217264bc449982fa6b362341dc68.gif" alt="KCSC image">                    (3.1-1)
+$$
+f_{t ALC} = 0\cdot 2 \sqrt{f_{ALC}'} \tag{3.1-1}
+$$
 
 #### 3.1.3 조적조 파괴계수
 
@@ -172,7 +174,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) ALC 계면을 통한 직접전단 강도 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> 는 식(3.1-2)로 계산하고, 그라우트와 ALC 계면을 통한 전단강도는 345 kPa로 한다.
 
-<img src="../../assets/b617c0eda0987e28f0c6e05acee2d7d23395bbfb1f75575c205d5846cf2deab0.gif" alt="KCSC image">                       (3.1-2)
+$$
+f_v = 0\cdot 15 f_{ALC}' \tag{3.1-2}
+$$
 
 #### 3.1.5 마찰 계수
 
@@ -224,9 +228,13 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) 지압강도는 <img src="../../assets/91350b871243ee59bc4c3b3b8e277218f847887955678fa3b37349fdd2096897.gif" alt="KCSC image">에 다음과 같이 정의된 <img src="../../assets/6493ba225262a4c3556ba649decc1f0752c7569f55ba1d17942f0926d564c1b6.gif" alt="KCSC image">중 작은 값에 곱한 값으로 산정한다.
 
-<img src="../../assets/c830c2e292b1f0859ad8b1dd26f216642ba8e58f1c0d55717fa97ece3de69128.gif" alt="KCSC image">              (4.1-1)
+$$
+A_{br} = A_1 \sqrt{A_2 / A_1} \tag{4.1-1}
+$$
 
-<img src="../../assets/98ecb4c652b32e114769f941f9db46531ef70ca8e50567292b8498ef01c3dac0.gif" alt="KCSC image">                      (4.1-2)
+$$
+A_{br} = 2A_1 \tag{4.1-2}
+$$
 
 여기서, <img src="../../assets/8c1fbf114e707ec8c1176471cef2c9e35a0428c5c91aa88f42087f179e70f2ac.gif" alt="KCSC image">는 피라미드 형태로 지압이 퍼져가는 형상의 아래쪽 면적을 나타내며 <img src="../../assets/f3565908674ba9ff9f97ae78832f1e37bb5fa67e1bb77a63a6634ca3bfe26c52.gif" alt="KCSC image">는 윗부분 면적에 해당한다.
 
@@ -282,11 +290,15 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ① <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99 이하인 부재의 경우 :
 
-<img src="../../assets/82d967ac92baf8b849305e8bfac0c28394349cdf64b2502e4b1cbc738cfc1833.gif" alt="KCSC image">            (4.2-1)
+$$
+P_n = 0.80 \left\{ 0.85 A_n f_{ALC}' \left[ 1 - \left( \frac{h}{140r} \right)^2 \right] \right\} \tag{4.2-1}
+$$
 
 ② <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99를 초과하는 부재의 경우 :
 
-<img src="../../assets/6dc24429a96aa3af45852f4f5e89a477279be5a42454187658baec9625317e89.gif" alt="KCSC image">               (4.2-2)
+$$
+P_n = 0.80 \left\{ 0.85 A_n f_{ALC}' \left( \frac{70r}{h} \right)^2 \right\} \tag{4.2-2}
+$$
 
 여기서, <img src="../../assets/335356e499bcdde90eff0090d65f92d052c689ae9dfd96b689925acb78d20f47.gif" alt="KCSC image"> ：조적벽체 순단면적(mm2)
 
@@ -338,7 +350,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) 인장구역에서 사용되는 표준후크의 등가정착길이 <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">는 식(4.3-1)으로 산정할 수 있다.
 
-<img src="../../assets/7fa7f5d13bd48971c850d2fcdeaeb8888dc0de1ca259636c31a57db90fe56902.gif" alt="KCSC image">                          (4.3-1)
+$$
+l_e = 13 d_b \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">  ：보강철근의 단면 지름(mm)
 
@@ -346,7 +360,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) 인장 및 압축 철근의 정착 - 필요한 인장 또는 압축 철근은 다음 조항에 따라 정착을 확보해야한다. 보강재의 정착 길이는 식(4.3-2)으로 결정하지만, 300 mm 보다 작아서는 안 된다.
 
-<img src="../../assets/6b373255e8eaaee68840b4b657b67d4387102120c8d05836799a2803d6f9f370.gif" alt="KCSC image">                       (4.3-2)
+$$
+l_e = \frac{0.34 d_b^2 f_y \gamma}{K_{ALC} \sqrt{f'_g}} \tag{4.3-2}
+$$
 
 여기서, <img src="../../assets/de31605f3a50bccbd56160cb9437fb8652255b214d7d7fd37e089dcd386f8c53.gif" alt="KCSC image">는 줄눈의 최소 피복두께이고, 인접 보강재와의 순간격 및 <img src="../../assets/7287c242b83c83e84bd0dbe8b0c375f8a836d9ff72e00b201bc3ae813987f9c9.gif" alt="KCSC image"> 중 가장 작은 것을 초과해서는 안 된다.
 
@@ -402,11 +418,15 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ① <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99 이하인 부재의 경우 :
 
-<img src="../../assets/af683bf4a575ee45e05f497606c59243afb9fc76954cdc89d5434acab6cdfdc5.gif" alt="KCSC image">     (4.3-3)
+$$
+P_n = 0.80 [0.85 f_{ALC}' (A_n - A_{st}) + f_y A_{st}] \left[ 1 - \left( \frac{h}{140r} \right)^2 \right] \tag{4.3-3}
+$$
 
 ② <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image"> 비가 99를 초과하는 부재의 경우 :
 
-<img src="../../assets/2d206a2317a1159c77f2a7067b8c35168067275054622389c0cf09155c889d2a.gif" alt="KCSC image">       (4.3-4)
+$$
+P_n = 0.80 [0.85 f_{ALC}' (A_n - A_{st}) + f_y A_{st}] \left[ \left( \frac{70r}{h} \right)^2 \right] \tag{4.3-4}
+$$
 
 여기서, <img src="../../assets/335356e499bcdde90eff0090d65f92d052c689ae9dfd96b689925acb78d20f47.gif" alt="KCSC image"> ：조적벽체 순단면적(mm2)
 
@@ -420,7 +440,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (1) 전단강도<img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 주어진 조건에 따라  식(4.3-5)부터 식(4.3-8)까지 계산한 최솟값으로 산정한다.
 
-<img src="../../assets/b9fc0e11b924eaf32427bff02109106567dac0a5f9cf51c3202b17e9caae925e.gif" alt="KCSC image">                     (4.3-5)
+$$
+V_n = V_{nALC} + V_{ns} \tag{4.3-5}
+$$
 
 여기서, <img src="../../assets/0f7f6a5733542e8c3bd0612f760de43071934b72e6cfa110602a4f903f26a83b.gif" alt="KCSC image"> ：벽체의 전단강도(kN)
 
@@ -430,19 +452,25 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ①  ALC 개체와 박판 모르타르 또는 후판 모르타르 접합면에서 미끄럼 전단 강도는 3.1.5의 마찰계수를 사용하여 식(4.3-6)으로 구한다.
 
-<img src="../../assets/acdad88c1fe77e437c7297a05f93e06e679006737a63ff7c1775778e28db581a.gif" alt="KCSC image">                        (4.3-6)
+$$
+V_n = \mu_{ALC} P_u \tag{4.3-6}
+$$
 
 여기서, <img src="../../assets/8425264e57c5bc1f61c854b39e9d578928c6396d2c6e45ab0eed087d451ae5ec.gif" alt="KCSC image"> ：접합면 마찰계수
 
 ② <img src="../../assets/674319bae1c6c5409eb421814a0edf27853db716f334b0a0b2d22a22b7216475.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/3e4307c646784a9bbf9541a07048817a6ec3acbe33a485b283e28b7ef62d9caf.gif" alt="KCSC image">                    (4.3-7)
+$$
+V_n \le 0.5 A_{nv} \sqrt{f_{ALC}'} \tag{4.3-7}
+$$
 
 여기서, <img src="../../assets/a89664e23dc1c9c9d79451e464ae54165791427dda3b3ab2e068f2d2bd31a550.gif" alt="KCSC image"> ：전단벽체에 전단응력이 작용하는 순단면적(mm2)
 
 ③  <img src="../../assets/e832996ac8b73508e21487b9da7e75892a767145f570309dac3adcf6fe255834.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/867e9aec840767f941c9ad2d04410fcc152f83a4df1040f65d3fb652d32dc160.gif" alt="KCSC image">                   (4.3-8)
+$$
+V_n \le 0.33 A_{nv} \sqrt{f_{ALC}'} \tag{4.3-8}
+$$
 
 ④  <img src="../../assets/f67a0bb80a8c655a109ccd5d6937a2631de9f502a1de75d63554026c6e6340cd.gif" alt="KCSC image">에 대한 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">의 최대값은 0.25와 1.0 사이에서  선형보간한다.
 
@@ -450,9 +478,13 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ① 웨브 전단 균열에 의한 전단강도 - 웨브 전단 균열에 의해 지배되는 전단강도 <img src="../../assets/5d5da0a79df81911c4ccfcc6bb7f6f8c32f6dc6d8e0fda8148d21f018af25f8d.gif" alt="KCSC image">는 모르타르를 바른 마구리 조인트가 있는 ALC 조적조인 경우에는 식(4.3-9)을 사용하여 계산한다. 모르타르가 없는 마구리 조인트를 가진 경우는 식(4.3-10)을 사용하여 계산한다.
 
-<img src="../../assets/93a5de8dd1d4610e61125772dcc5032192e17cedd846a2389ed12c764e0a6a91.gif" alt="KCSC image">        (4.3-9)
+$$
+V_{nALC} = 0.079 l_w t \sqrt{f'_{ALC}} \sqrt{1 + \frac{P_u}{0.2 \sqrt{f'_{ALC}} l_w t}} \tag{4.3-9}
+$$
 
-<img src="../../assets/f87829069f1a6c64158808c15d156d188c77845ff15f721e23d041a041692beb.gif" alt="KCSC image">       (4.3-10)
+$$
+V_{nALC} = 0.055 l_w t \sqrt{f'_{ALC}} \sqrt{1 + \frac{P_u}{0.2 \sqrt{f'_{ALC}} l_w t}} \tag{4.3-10}
+$$
 
 여기서, <img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image"> ：벽체의 길이(mm)
 
@@ -460,17 +492,23 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 통줄눈 쌓기 ALC 조적조의 웨브 전단 균열이 지배하는 전단강도<img src="../../assets/5d5da0a79df81911c4ccfcc6bb7f6f8c32f6dc6d8e0fda8148d21f018af25f8d.gif" alt="KCSC image">는 식(4.3-11)로 계산한다.
 
-<img src="../../assets/b31ba9ef78419d7a97d5a8c5a72d6c8cf3ae0736ee008477cd155a7789cbf44e.gif" alt="KCSC image">                           (4.3-11)
+$$
+V_{nALC} = 0.075 \sqrt{f'_{ALC}} A_{nv} + 0.5 P_u \tag{4.3-11}
+$$
 
 ② 대각 압축 스트럿의 파괴가 지배하는 전단강도  - <img src="../../assets/dbd6cec55c31fc81f70614fed077c2e0d7aebc001be2584d94d2cbb581231bae.gif" alt="KCSC image">인 벽체의 경우, 대각 스트럿 파괴로 결정되는 전단강도 <img src="../../assets/5d5da0a79df81911c4ccfcc6bb7f6f8c32f6dc6d8e0fda8148d21f018af25f8d.gif" alt="KCSC image">는 식(4.3-12)로 계산한다.
 
-<img src="../../assets/7d74506c56d3fdd48704d42336d916d6d5d5a9b5bcca87dbb92b877127bb42da.gif" alt="KCSC image">              (4.3-12)
+$$
+V_{nALC} = 0.17 f'_{ALC} t \frac{h \times l_w^2}{h^2 + \left(\frac{3}{4} l_w\right)^2} \tag{4.3-12}
+$$
 
 <img src="../../assets/f67a0bb80a8c655a109ccd5d6937a2631de9f502a1de75d63554026c6e6340cd.gif" alt="KCSC image">가 1.5 이상인 벽체의 경우 대각 압축 스트럿의 파괴로 결정되는 전단강도를 계산하지 않는다.
 
 (3) 전단보강 부재의 전단강도  <img src="../../assets/e5446f2bca70d08d838576907e99126fbd2635fc6ac00af5d541de9bbb36e1de.gif" alt="KCSC image">는 식(4.3-13)으로 계산한다.
 
-<img src="../../assets/bff9c058a022d07366ad72688dd75e96d83a444dde823cfb0e5b04a929abd282.gif" alt="KCSC image">                    (4.3-13)
+$$
+V_{ns} = 0.5 \left( \frac{A_v}{s} \right) f_y d_v \tag{4.3-13}
+$$
 
 여기서, <img src="../../assets/7e10bf5f95af8b016676e8da5f372f3cc858009214611b37477b2f172af55d85.gif" alt="KCSC image">  ：전단뱡향으로의 벽체의 두께(mm)
 
@@ -480,7 +518,9 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (4) 면외 하중에 의한 전단강도는 식(4.3-14)으로 계산한다.
 
-<img src="../../assets/1bff04f80399e26071426447fa0beb0d753ed80e46e11c0b345ce94f8269ca10.gif" alt="KCSC image">                (4.3-14)
+$$
+V_{nALC} = 0.0664 \sqrt{f'_{ALC}} b d \tag{4.3-14}
+$$
 
 여기서, <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：부재의 폭(mm)
 
@@ -566,15 +606,21 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 최대모멘트 위치에서 계수축하중은 식(4.3-15)의 요구사항을 만족할 때 사용한다.
 
-<img src="../../assets/db9fe3f521b07b88a5dbc2c071fbdfd1e5f4a33c4ca62072d32ad1bdf5636262.gif" alt="KCSC image">                    (4.3-15)
+$$
+\left( \frac{P_u}{A_g} \right) \le 0.20 f_{ALC}' \tag{4.3-15}
+$$
 
 유효 높이와 공칭 두께의 비(<img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">)가 30을 초과할 때, 계수 축응력은 <img src="../../assets/6b556f90bcbc387e101cd0058d9f57090bf27e6a49c206b3e9819db5cf8a57a6.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
 계수모멘트와 축력은 벽체 단면의 도심에서 산정한 값으로 벽체의 중앙부에서의 계수모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 식(4.3-16)을 계수 축력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 식(4.3-17)을 사용한다.
 
-<img src="../../assets/64530c9cb962218374e69e56a03683e90dd0f5ec90db4dad1d1a75d3ab39d942.gif" alt="KCSC image">                (4.3-16)
+$$
+M_u = \frac{w_u h^2}{8} + P_{uf} \frac{e_u}{2} + P_u \delta_u \tag{4.3-16}
+$$
 
-<img src="../../assets/9ba4d24eaf6c08f7d8289fb2b022a7e33990d7b0f0890aeaee9f16cb3645394e.gif" alt="KCSC image">                     (4.3-17)
+$$
+P_u = P_{uw} + P_{uf} \tag{4.3-17}
+$$
 
 여기서, <img src="../../assets/5cc4fb05e774ef9b67e0ad6dbdf2802ae48d2ad7ea2fd333732b279b1a319a02.gif" alt="KCSC image"> ：벽체상부에 작용하는 바닥 또는 지붕하중 계수 축하중(N)
 
@@ -592,11 +638,15 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ① <img src="../../assets/592489a224a801caf3b9faea4aa0859ce535b815549bbb980ac3094df9a0bbb4.gif" alt="KCSC image"> 일 때
 
-<img src="../../assets/7170f34614b8de6a8d295d30391fab20ed87b76e5a0714662f9329b19e39eb32.gif" alt="KCSC image">                     (4.3-18)
+$$
+\delta_u = \frac{5 M_u h^2}{48 E_{ALC} I_n} \tag{4.3-18}
+$$
 
 ② <img src="../../assets/71f1fba50e8efa5052c2bd94ab6735dbaebaaaabbb49a16a86e25c0d490cac8f.gif" alt="KCSC image"> 일 때
 
-<img src="../../assets/cac166a8847d1d12409fad51388eb06a72fe2be76bdfa34b7dbeafa7b41b2303.gif" alt="KCSC image">             (4.3-19)
+$$
+\delta_u = \frac{5 M_{cr} h^2}{48 E_{ALC} I_n} + \frac{5 (M_u - M_{cr}) h^2}{48 E_{ALC} I_{cr}} \tag{4.3-19}
+$$
 
 여기서, <img src="../../assets/d0426b478acd1c7fa7b844587b08aab0c0688d8605ca77218e328c7ca55a2106.gif" alt="KCSC image"> ：ALC 탄성계수 (MPa)
 
@@ -608,11 +658,15 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 (3) 계수모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 2차 해석 또는 1차 해석과 식(4.3-20)에서 식(4.3-22)으로 산정한다.
 
-<img src="../../assets/e252274c9096487976e1b9444932bff782ae6532a3fdba90a3827fb798ef64fa.gif" alt="KCSC image">                       (4.3-20)
+$$
+M_u = \psi M_{u,0} \tag{4.3-20}
+$$
 
 여기서, <img src="../../assets/5994aa40326183424f4f461a0b1ef7bf875f0bbb297be83a79bba529d7d3b017.gif" alt="KCSC image">은 1차 해석에서 계수모멘트를 의미한다.
 
-<img src="../../assets/fb83196e54e6c97356aafd78dc174685f42720106459e7c673d5db3731e135ee.gif" alt="KCSC image">                       (4.3-21)
+$$
+\psi = \frac{1}{1 - \frac{P_u}{P_e}} \tag{4.3-21}
+$$
 
 <img src="../../assets/5df11cc481b6b896f6d04877d454c874b1d65325f2a1d620623abe577454769c.gif" alt="KCSC image">                     (4.3-22)
 
