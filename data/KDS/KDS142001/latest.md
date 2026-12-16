@@ -176,7 +176,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·갈고리(hook): 철근의 정착을 위해 철근 끝을 구부린 부분을 말하며, 철근의 끝부분을 180°, 135°, 90° 등의 각도로 구부려 만듦.
 
-·갈고리볼트(hooked bolt): 앵커 하단에 위치하고 <img src="../../assets/367527c5270daa662072fbea84d0c9d1a2f00f5369ea883e7db956de01fc5e6a.gif" alt="e _{h}">가 최소한 3<img src="../../assets/c1c1542735dc27c1ef3f3e9f302c35861ee88bd396931da3abc5be8a36c655c8.gif" alt="d _{a}">인 90°갈고리(L볼트) 또는 180°갈고리(J볼트)의 지압에 의하여 정착되는 선설치앵커. <img src="../../assets/367527c5270daa662072fbea84d0c9d1a2f00f5369ea883e7db956de01fc5e6a.gif" alt="e _{h}">와 <img src="../../assets/c1c1542735dc27c1ef3f3e9f302c35861ee88bd396931da3abc5be8a36c655c8.gif" alt="d _{a}"> 정의는 KDS 14 20 54 참조.
+·갈고리볼트(hooked bolt): 앵커 하단에 위치하고 $`e_h`$가 최소한 3$`d_a`$인 90°갈고리(L볼트) 또는 180°갈고리(J볼트)의 지압에 의하여 정착되는 선설치앵커. $`e_h`$와 $`d_a`$ 정의는 KDS 14 20 54 참조.
 
 ·강도감소계수(strength reduction factor): 재료의 설계기준강도와 실제강도의 차이; 부재를 제작 또는 시공할 때 설계도와 완성된 부재의 차이; 부재 강도의 추정 및 해석에 관련된 불확실성 등을 고려하기 위한 안전계수
 
@@ -322,7 +322,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·복부보강근(web reinforcement): 전단력을 받는 부재의 복부에 배치되어 사인장 응력에 저항하는 철근 : 사인장철근이라고도 함.
 
-·부분균열등급(transitional cracked section: class <img src="../../assets/da8e0384a1ec18ec42d2cbc73289beacbf50add63c32e9af24c236abf73cec2e.gif" alt="T">): 프리스트레스된 휨부재의 균열 발생 가능성을 나타내는 등급의 하나로서 사용하중에 의한 인장측 연단응력 $`f_{\pm}`$가 <img src="../../assets/94e10901be30cd3ad872eb40c24da36c42f53149bff6f66d9cd8d6858116018f.gif" alt="0.63 sqrt {f  _{ck}}">보다 크고 <img src="../../assets/07b273a1e2039dbc26c0d16c7105a3a493a303f1ae76860aa60ecc9fc5ff355f.gif" alt="1.0 sqrt {f  _{ck}}"> 이하로서 비균열단면과 균열단면의 중간수준으로 거동하는 단면에 해당하는 등급
+·부분균열등급(transitional cracked section: class $`T`$): 프리스트레스된 휨부재의 균열 발생 가능성을 나타내는 등급의 하나로서 사용하중에 의한 인장측 연단응력 $`f_{\pm}`$가 $`0.63\sqrt{f_{ck}}`$보다 크고 $`1.0\sqrt{f_{ck}}`$ 이하로서 비균열단면과 균열단면의 중간수준으로 거동하는 단면에 해당하는 등급
 
 ·부속물(attachment): 콘크리트 면의 외부에서 앵커에 하중을 전달하거나 또는 앵커에서 하중을 전달받는 구조 부재
 
@@ -332,7 +332,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·브래킷과 내민받침(bracket and corbel): 유효깊이에 대한 전단경간의 비가 1보다 크지 않은 내민보 또는 내민받침 부재
 
-·비균열등급(uncracked section: class <img src="../../assets/700b7c915f45e0c1dcaca91118450700e8977560a464781e5d6171d971e5ba6f.gif" alt="U">): 프리스트레스된 휨부재에서 사용하중에 의한 인장측 연단응력 <img src="../../assets/938b7d6009b0cc9a3d9b98775b17381c54ac84f9f379c013f6750adccfba744f.gif" alt="f  _{t}">가 <img src="../../assets/94e10901be30cd3ad872eb40c24da36c42f53149bff6f66d9cd8d6858116018f.gif" alt="0.63 sqrt {f  _{ck}}"> 이하로서 균열이 발생하지 않는 단면
+·비균열등급(uncracked section: class $`U`$): 프리스트레스된 휨부재에서 사용하중에 의한 인장측 연단응력 $`f_t`$가 $`0.63\sqrt{f_{ck}}`$ 이하로서 균열이 발생하지 않는 단면
 
 ·비내력벽(nonbearing wall): 자중 이외의 다른 하중을 받지 않는 벽체
 
@@ -468,7 +468,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·옵셋굽힘철근(offset bent bar): 상하 기둥 연결부에서 단면치수가 변하는 경우에 구부린 주철근
 
-·완전균열등급(cracked section: class <img src="../../assets/4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif" alt="C">): 프리스트레스된 휨부재의 균열 발생 가능성을 나타내는 등급의 하나로서 사용하중에 의한 인장측 연단응력 <img src="../../assets/e27ee648b0fa011ec8a40e7bf72bc3fa5ecfd733353e2f7f9c9c77ac14896cfd.gif" alt="f  _{t}">가 <img src="../../assets/ff1d5cce6d31f74885347de3f7365bbc562fa673967d2bd82019d09a47d90f15.gif" alt="1.0 sqrt {f  _{ck}}">를 초과하여 균열이 발생하는 단면에 해당하는 등급
+·완전균열등급(cracked section: class $`C`$): 프리스트레스된 휨부재의 균열 발생 가능성을 나타내는 등급의 하나로서 사용하중에 의한 인장측 연단응력 $`f_s`$가 $`1.0\sqrt{f_{ck}}`$를 초과하여 균열이 발생하는 단면에 해당하는 등급
 
 ·요구성능(required performance): 콘크리트 구조물의 안전성능, 사용성능, 내구성능, 환경성능에 대한 발주자 또는 국가기준의 요구 조건
 
@@ -552,7 +552,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·주기하중(periodic or cyclic load): 지진하중과 같이 일정한 주기를 갖고 반복하여 발생하는 하중
 
-·주열대(column strip): 2방향 슬래브에서 기둥과 기둥을 잇는 슬래브의 중심선에서 양측으로 각각 0.25<img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}">과 0.25<img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}"> 중에서 작은 값과 같은 폭을 갖는 설계대 : 보가 있는 경우 주열대는 그 보를 포함함.
+·주열대(column strip): 2방향 슬래브에서 기둥과 기둥을 잇는 슬래브의 중심선에서 양측으로 각각 0.25$`l_1`$과 0.25$`l_2`$ 중에서 작은 값과 같은 폭을 갖는 설계대 : 보가 있는 경우 주열대는 그 보를 포함함.
 
 ·주철근(main reinforcement): 주된 단면력이 작용하는 방향으로 휨모멘트와 축력에 저항하기 위하여 배치하는 철근
 
@@ -602,7 +602,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·탄산화(carbonation): 이산화탄소에 의하여 시멘트 경화체 내의 수산화칼슘이 탄산칼슘으로 변화되어 콘크리트의 알칼리성이 저하되는 현상
 
-·탄산화 속도계수(carbonation rate coefficient): 이산화탄소에 의하여 콘크리트의 알칼리성이 저하되는 속도 보통 mm/<img src="../../assets/846da2b80a4cfc25a1042b89698a9f11509fbb6a6fa9c70e40368a5aefacb156.gif" alt="sqrt y">으로 표시함(여기서 <img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y">: 재령(년))
+·탄산화 속도계수(carbonation rate coefficient): 이산화탄소에 의하여 콘크리트의 알칼리성이 저하되는 속도 보통 mm/$`\sqrt{y}`$으로 표시함(여기서 <img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y">: 재령(년))
 
 ·탄산화 한계깊이(limit depth): 콘크리트 구조물이 탄산화로 내구성능 저하를 일으키기 시작하는 콘크리트 표면으로부터 성능저하침투깊이
 
@@ -760,9 +760,9 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·<img src="../../assets/9f7c5a192aba3efd29b04097f62145fe1f4bedc805c7d344cde2d67b43b12307.gif" alt="t  _{s~}"> : 콘크리트가 외기 중에 노출되었을 때의 재령, 일(day)
 
-·<img src="../../assets/8d07563d654b02ab9629165bfec60cae671a8f4e921a5a18fbe5da80319853ec.gif" alt="t prime   _{T}"> : 온도가 20 ℃가 아닌 <img src="../../assets/da8e0384a1ec18ec42d2cbc73289beacbf50add63c32e9af24c236abf73cec2e.gif" alt="T"> ℃에서 양생할 경우 등가재령, 일(day)
+·<img src="../../assets/8d07563d654b02ab9629165bfec60cae671a8f4e921a5a18fbe5da80319853ec.gif" alt="t prime   _{T}"> : 온도가 20 ℃가 아닌 $`T`$ ℃에서 양생할 경우 등가재령, 일(day)
 
-·<img src="../../assets/da8e0384a1ec18ec42d2cbc73289beacbf50add63c32e9af24c236abf73cec2e.gif" alt="T  ">  : 외기 또는 양생온도, ℃
+·$`T`$  : 외기 또는 양생온도, ℃
 
 ·<img src="../../assets/0dedd32b7751a4d2f46ac5e10a5cbaf39cbf424f706c42c772e9c526743bb47c.gif" alt="u"> : 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이, mm
 

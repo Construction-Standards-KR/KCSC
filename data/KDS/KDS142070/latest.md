@@ -84,11 +84,11 @@ captured_blocks_sha256: "0523c43bf726021bc7e24a4c3d90fa8485c1921609d6fe05ec53a24
 
 ·$`c_2`$ : 휨모멘트를 산정하는 경간방향과 수직한 방향으로 측정한 직사각형 또는 등가직사각형의 기둥, 기둥머리 또는 브래킷의 폭, mm
 
-·<img src="../../assets/4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif" alt="C"> : 비틀림 특성을 정의하는 단면상수
+·$`C`$ : 비틀림 특성을 정의하는 단면상수
 
 ＝<img src="../../assets/8535bbf785875d869d197e6f146a6b8587d65773a8c2cb51af336ee64d220dce.gif" alt="smallsum LEFT ( 1-0.63{x}over{y}RIGHT ) {x^3 y} over {3}">
 
-T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분의 <img src="../../assets/4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif" alt="C">값을 더하여 산정한다.
+T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분의 $`C`$값을 더하여 산정한다.
 
 ·$`d'`$ : 슬래브나 지판, 기초판 유효깊이, mm
 
@@ -112,9 +112,9 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 ·$`z_n`$ : 휨모멘트를 산정하는 방향의 받침부 사이의 순경간
 
-·<img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}"> : 휨모멘트를 산정하는 방향의 받침부 중심 사이의 경간
+·$`l_1`$ : 휨모멘트를 산정하는 방향의 받침부 중심 사이의 경간
 
-·<img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}"> : <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}">에 수직한 방향의 받침부 중심 사이의 경간. 4.1.3.2(3)과 4.1.3.2(4) 참조
+·$`l_2`$ : $`l_1`$에 수직한 방향의 받침부 중심 사이의 경간. 4.1.3.2(3)과 4.1.3.2(4) 참조
 
 ·<img src="../../assets/616bfe91a19dcd26c8d98ed654a39eb2a6281b0a6721e6b92a2acb8fa5f5766d.gif" alt="M"> : 상하 기둥이 저항하여야 할 계수휨모멘트, 4.1.3.9(2) 참조
 
@@ -140,9 +140,9 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 ·$`a`$ : 의 양측 또는 한 측에 인접하여 있는 슬래브 판의 중심선에 의해 구획된 폭으로 이루어진 슬래브의 휨강성에 대한 보의 휨강성의 비 ＝<img src="../../assets/0f47dcf2154e61e7fbe5b21ac5450a9d736dbd3b71aaf8f3d85bb496a0655f38.gif" alt="E_cb `I_b`/E_cs` I_s">
 
-·<img src="../../assets/000174df8cccfa309f06b68ce551e744c2bb722e410343ecf8657858d587ee5f.gif" alt="alpha_1"> : <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}"> 방향의 $`\alpha`$
+·<img src="../../assets/000174df8cccfa309f06b68ce551e744c2bb722e410343ecf8657858d587ee5f.gif" alt="alpha_1"> : $`l_1`$ 방향의 $`\alpha`$
 
-·<img src="../../assets/7bb94e9569268fb0d6506d24b64f591aa63925f5a55fa0389e6db3078c9b8cbb.gif" alt="alpha_2"> : <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}"> 방향의 $`\alpha`$
+·<img src="../../assets/7bb94e9569268fb0d6506d24b64f591aa63925f5a55fa0389e6db3078c9b8cbb.gif" alt="alpha_2"> : $`l_2`$ 방향의 $`\alpha`$
 
 ·$`\beta`$ : 기초판의 짧은 변에 대한 긴 변의 비
 
@@ -204,7 +204,7 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 (1)기둥 또는 벽체가 지지하는 슬래브의 $`c_1`$과 $`c_2`$ 그리고 순경간 $`z_n`$은 슬래브 하부의 접촉면에 의해 정의된 유효지지단면에 근거하여야 한다. 유효지지단면은 슬래브의 바닥 표면 또는 지판이 있는 경우는 이의 바닥 표면이 기둥축을 중심으로 45° 내로 펼쳐진 기둥과 기둥머리 또는 브래킷 내에 위치한 가장 큰 정원추, 정사면추 또는 쐐기 형태의 표면과 이루는 절단면으로 정의된다.
 
-(2)주열대는 기둥 중심선 양쪽으로 0.25<img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}">와 0.25<img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}"> 중 작은 값을 한쪽의 폭으로 하는 슬래브의 영역을 가리킨다. 받침부 사이의 보는 주열대에 포함한다.
+(2)주열대는 기둥 중심선 양쪽으로 0.25$`l_2`$와 0.25$`l_1`$ 중 작은 값을 한쪽의 폭으로 하는 슬래브의 영역을 가리킨다. 받침부 사이의 보는 주열대에 포함한다.
 
 (3)중간대는 두 주열대 사이의 슬래브 영역을 가리킨다.
 
@@ -278,9 +278,9 @@ $$
 M_0 = \frac{w_u l_2 l_n^2}{8} \tag{4.1-2}
 $$
 
-(3)받침부 중심선 양측 슬래브 판의 직각방향 경간이 다른 경우, 식 (4.1-2)의 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l   _{2}">는 이들 횡방향 두 경간의 평균값으로 하여야 한다.
+(3)받침부 중심선 양측 슬래브 판의 직각방향 경간이 다른 경우, 식 (4.1-2)의 $`l_2`$는 이들 횡방향 두 경간의 평균값으로 하여야 한다.
 
-(4)가장자리에 인접하고 그에 평행한 경간은 식 (4.1-2)의 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}">는 가장자리부터 슬래브 판 중심선까지 거리로 하여야 한다.
+(4)가장자리에 인접하고 그에 평행한 경간은 식 (4.1-2)의 $`l_2`$는 가장자리부터 슬래브 판 중심선까지 거리로 하여야 한다.
 
 (5)순경간 $`z_n`$은 기둥, 기둥머리, 브래킷 또는 벽체의 내면 사이의 거리이다. 다만, 식 (4.1-2)의 $`z_n`$값은 <img src="../../assets/fffa0fbb5f65ee1c79228be00890affca2e5a712065a3277de293373a56eff6d.gif" alt="0.65``l  _{1}">이상으로 하여야 한다. 원형이나 정다각형 받침부는 같은 단면적의 정사각형 받침부로 취급하여야 한다.
 
@@ -314,7 +314,7 @@ $$
 
 <table><caption>표 4.1-3 주열대 외부 받침부의 분배배분율(%)</caption><tbody><tr> <td colspan="2"> <img src="../../assets/3c33d4e946df6e9c746847654a0434b1bc9599ecc40f1be13a6110df98c69993.gif" alt="bold {l  _{2} /l  _{1}}"> </td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td rowspan="2"> (<img src="../../assets/458e3c1c59243d84a2cb3c50156360981544cede27f667faac6d0e7411d60342.gif" alt="bold {alpha   _{1} l  _{2} /l  _{1}">)＝0 </td> <td> <img src="../../assets/53172b350d7858f2ad2be5fc1309c2f5e2a3c61f2970fa7a338803d2b0d8ca70.gif" alt="bold {beta   _{t}">＝0 </td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td> <img src="../../assets/47c2d5a0a2d4f7fa7249011d2ba8f68b07d2bbb14daef4d62e8989571b72b161.gif" alt="bold {beta   _{t}">≥2.5 </td> <td> 75 </td> <td> 75 </td> <td> 75 </td></tr><tr> <td rowspan="2"> (<img src="../../assets/458e3c1c59243d84a2cb3c50156360981544cede27f667faac6d0e7411d60342.gif" alt="bold {alpha   _{1} l  _{2} /l  _{1}">)≥1.0 </td> <td> <img src="../../assets/47c2d5a0a2d4f7fa7249011d2ba8f68b07d2bbb14daef4d62e8989571b72b161.gif" alt="bold {beta   _{t}">＝0 </td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td> <img src="../../assets/47c2d5a0a2d4f7fa7249011d2ba8f68b07d2bbb14daef4d62e8989571b72b161.gif" alt="bold {beta   _{t}">≥2.5 </td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="5"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
 
-(3)<img src="../../assets/e6d6ce9c150b2f8945d64c5ce116bbc59629cdea148d00470198c79c8e74d474.gif" alt="M_o"> 계산에 사용한 경간 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2">의 3/4 이상이 기둥이나 벽체로 지지되는 경우, 부모멘트는 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2">를 따라 균등하게 분포한다고 간주할 수 있다.
+(3)<img src="../../assets/e6d6ce9c150b2f8945d64c5ce116bbc59629cdea148d00470198c79c8e74d474.gif" alt="M_o"> 계산에 사용한 경간 $`l_2`$의 3/4 이상이 기둥이나 벽체로 지지되는 경우, 부모멘트는 $`l_2`$를 따라 균등하게 분포한다고 간주할 수 있다.
 
 (4)주열대는 정계수휨모멘트를 표 4.1-4의 비율로 분배한 휨모멘트에 견디도록 설계하여야 한다.
 
@@ -396,7 +396,7 @@ $$
 
 (2)골조를 해석할 때 슬래브-보의 축을 따라 변하는 단면2차모멘트 변화를 고려하여야 한다.
 
-(3)기둥 중심에서 기둥, 브래킷 및 기둥머리 면까지의 슬래브-보의 단면2차모멘트는 기둥, 브래킷 및 기둥머리 면의 단면2차모멘트를 <img src="../../assets/e70a52762eb72e0b09b5103b453f3fa54470bb493282ab2989a977bea7b8056e.gif" alt="(1-c  _{2} /l  _{2} )  ^{2}">으로 나눈 값과 같다고 가정하여야 한다. 여기서, $`c_2`$와 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}">는 휨모멘트를 산정하는 경간에서 직교방향으로 측정한 값들이다.
+(3)기둥 중심에서 기둥, 브래킷 및 기둥머리 면까지의 슬래브-보의 단면2차모멘트는 기둥, 브래킷 및 기둥머리 면의 단면2차모멘트를 <img src="../../assets/e70a52762eb72e0b09b5103b453f3fa54470bb493282ab2989a977bea7b8056e.gif" alt="(1-c  _{2} /l  _{2} )  ^{2}">으로 나눈 값과 같다고 가정하여야 한다. 여기서, $`c_2`$와 $`l_2`$는 휨모멘트를 산정하는 경간에서 직교방향으로 측정한 값들이다.
 
 ##### 4.1.4.4 기둥
 
@@ -422,7 +422,7 @@ $$
 K_t = \sum \frac{9E_{cs}C}{l_2(1 - c_2/l_2)^3} \tag{4.1-4}
 $$
 
-(3)<img src="../../assets/4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif" alt="C">는 비틀림 상수로서, 유효플랜지폭을 갖는 보에서는 단면을 여러 개의 직사각형으로 나누어 식 (4.1-5)에 따라 구하여야 한다.
+(3)$`C`$는 비틀림 상수로서, 유효플랜지폭을 갖는 보에서는 단면을 여러 개의 직사각형으로 나누어 식 (4.1-5)에 따라 구하여야 한다.
 
 $$
 C = \sum [(1 - 0.63\frac{x}{y})\frac{x^3 y}{3}] \tag{4.1-5}
@@ -666,21 +666,21 @@ $$
 
 #### 1.5 기호의 정의
 
-·<img src="../../assets/4a08c99277e9d7f061709d2cf9329f026467824c0e34352f21fd9e22c4beb788.gif" alt="C"> : 부록 표 4-1, 표 4-2 및 표 4-3에 주어진 2방향 슬래브에 대한 휨모멘트계수, 이 계수는 <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">neg, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">neg, <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">DL, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">DL, <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">LL, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">LL과 같은 지표가 있다.
+·$`C`$ : 부록 표 4-1, 표 4-2 및 표 4-3에 주어진 2방향 슬래브에 대한 휨모멘트계수, 이 계수는 <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">neg, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">neg, <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">DL, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">DL, <img src="../../assets/5b08763ff490d63133b6a9c0430a8ccbe596f83c37917793dcbab2527807e8b2.gif" alt="C_A">LL, <img src="../../assets/04f37daaae9527cbc2966aa58ea08e9ad07579d4742dfdf4ddfcbff9f688f48c.gif" alt="C_B">LL과 같은 지표가 있다.
 
-·<img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l_1"> : 단변방향으로 순경간
+·$`l_1`$ : 단변방향으로 순경간
 
-·<img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2"> : 장변방향으로 순경간
+·$`l_2`$ : 장변방향으로 순경간
 
-·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l_1">방향 경간의 휨모멘트
+·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : $`l_1`$방향 경간의 휨모멘트
 
-·<img src="../../assets/a5e6df46e3e1376bb10dedd5ef746845602b086c65cd0c775af828dc1bcac408.gif" alt="M_b"> : <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2">방향 경간의 휨모멘트
+·<img src="../../assets/a5e6df46e3e1376bb10dedd5ef746845602b086c65cd0c775af828dc1bcac408.gif" alt="M_b"> : $`l_2`$방향 경간의 휨모멘트
 
 ·<img src="../../assets/1276f534a5ee0d1ffdbb767170d236ad7f07c0bfd71d48541e18a992d285ad30.gif" alt="m"> : <img src="../../assets/4f814f0fef7b834760565eff345d688e639ccacedb496135728deb1db12e2050.gif" alt="l_1 /l_2"> : 2방향 슬래브에서 장변경간에 대한 단변경간의 비
 
 ·<img src="../../assets/5a7d995f96670e89a36da11af147537e19dfc44e1f93848efe0cb48c0a8e3406.gif" alt="w_u"> : 단위면적당 등분포하중:부모멘트와 전단력 계산을 위해서 부록 표 4-1의 <img src="../../assets/5a7d995f96670e89a36da11af147537e19dfc44e1f93848efe0cb48c0a8e3406.gif" alt="w_u">는 고정하중 또는 활하중에 하중계수를 곱한 것을 사용하여야 함. 정모멘트에 대하여 부록 표 4-2, 부록 표 4-3에서 사용하기 위한 <img src="../../assets/5a7d995f96670e89a36da11af147537e19dfc44e1f93848efe0cb48c0a8e3406.gif" alt="w_u">는 고정하중과 활하중으로 분리하여야 함.
 
-·<img src="../../assets/9af222b381e363841d8c2c93ae72e514b7144b16df23ed7768601bc8f5fad655.gif" alt="W_A,~ W_B"> : 부록 표 4-4에 의한 <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l_1">과 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2">방향에 대한 하중의 분포비 :이 값들은 전단력의 계산과 받침점의 반력 계산에 사용하여야 함.
+·<img src="../../assets/9af222b381e363841d8c2c93ae72e514b7144b16df23ed7768601bc8f5fad655.gif" alt="W_A,~ W_B"> : 부록 표 4-4에 의한 $`l_1`$과 $`l_2`$방향에 대한 하중의 분포비 :이 값들은 전단력의 계산과 받침점의 반력 계산에 사용하여야 함.
 
 ### 2. 조사 및 계획
 
@@ -728,7 +728,7 @@ $$
 
 #### 4.4 지지보
 
-(1)2방향 슬래브의 지지보에 작용하는 하중은 <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l_1">과 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l_2">방향에서 하중의 백분율에 대한 부록 표 4-4를 사용하여 계산하여야 한다.
+(1)2방향 슬래브의 지지보에 작용하는 하중은 $`l_1`$과 $`l_2`$방향에서 하중의 백분율에 대한 부록 표 4-4를 사용하여 계산하여야 한다.
 
 (2)어떤 경우에도 단면 단부에 연한 보에 작용하는 하중이 모서리에서 그은 45°선의 교차점으로 둘러싸인 면적 내의 하중 이상이어야 한다.
 
