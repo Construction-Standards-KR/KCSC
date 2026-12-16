@@ -116,7 +116,7 @@ $`h`$         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd
 
 <img src="../../assets/da2dc236ee0c2da971c1a7f2bbd7baf76792f986bc17b7df45496201a5848d18.gif" alt="KCSC image">      = 구성요소 i의 강성매트릭스 (4.3.3.3)
 
-<img src="../../assets/92744b7e384adb7f1f42e5a2211b93c9b437e1c2789da3f4e7dfba64b2cf6e6e.gif" alt="KCSC image">         = 직사각형 단면 기초의 가상의 부가질량을 산정하는데 있어 단면형상에 대한 보정계수 (4.3.3.2)
+$`k`$         = 직사각형 단면 기초의 가상의 부가질량을 산정하는데 있어 단면형상에 대한 보정계수 (4.3.3.2)
 
 <img src="../../assets/922039dca0180b8c71f978fb515d08ce96c6dc39cd0a2158d81b180c2c3f791e.gif" alt="KCSC image">        = 축력을 고려한 교각의 항복모멘트(최 외단 축방향철근의 항복) (4.5.2.2)
 
@@ -156,7 +156,7 @@ $`\bar{R}`$         = 원형단면 기초의 가상의 부가질량 산정하는
 
 <img src="../../assets/4f199f64b641ef4d73c3e5f26708539a1fe5090911b2b3859c98db6d5beb6d5c.gif" alt="KCSC image">        = 전단성능검증에 사용하는 전단철근의 전단강도 (4.6.4.2)
 
-<img src="../../assets/1e0fca6421eb83296c77e5c068766ca76b33279267b2624d5e72fcef06cbad02.gif" alt="KCSC image">           =  지진구역계수(4.1.1.2)
+$`Z`$           =  지진구역계수(4.1.1.2)
 
 <img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 에서 전단경간비를 고려하는 계수 (4.6.4.2)
 
@@ -246,7 +246,7 @@ $`\eta`$         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17b
 
 (3) 평균재현주기가 500년인  지진의  유효수평지반가속도를 기준으로 하여, 평균재현주기가 다른 지진의 유효수평지반가속도(S)의 상대적 비율을 의미하는 위험도계수(<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">)는 KDS 17 10 00 (4.2.1.1(3)) 에 따른다.
 
-(4) 교량이 위치할 부지에 대한 지진지반운동의 유효수평지반가속도(<img src="../../assets/92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif" alt="KCSC image">)를 행정구역에 의해 결정하는 경우,  식(4.1-1)과 같이 (3)의 지진구역계수(<img src="../../assets/1e0fca6421eb83296c77e5c068766ca76b33279267b2624d5e72fcef06cbad02.gif" alt="KCSC image">)에 각 평균재현주기의 위험도계수(<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">)를 곱하여 결정한다.
+(4) 교량이 위치할 부지에 대한 지진지반운동의 유효수평지반가속도(<img src="../../assets/92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif" alt="KCSC image">)를 행정구역에 의해 결정하는 경우,  식(4.1-1)과 같이 (3)의 지진구역계수($`Z`$)에 각 평균재현주기의 위험도계수(<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">)를 곱하여 결정한다.
 
 $$
 S = Z \times l \tag{4.1-1}

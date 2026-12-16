@@ -120,7 +120,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/1b4218b01cd5f01fb373d582db01c984df140e8e0056c670530ff068ec9b31c2.gif" alt="KCSC image">           =규칙파에 의한 선형천수계수 (4.9.2)
 
-·<img src="../../assets/92744b7e384adb7f1f42e5a2211b93c9b437e1c2789da3f4e7dfba64b2cf6e6e.gif" alt="KCSC image">            =파수(<img src="../../assets/e468f3399769aa417aac98b35848958160ad211deb0f15215ac10602f81a3aa4.gif" alt="KCSC image">) (4.9.2, 4.9.4)
+·$`k`$            =파수(<img src="../../assets/e468f3399769aa417aac98b35848958160ad211deb0f15215ac10602f81a3aa4.gif" alt="KCSC image">) (4.9.2, 4.9.4)
 
 ·<img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">            =지간의 길이(m) (4.3.1), 거더 등의 지간(m) (4.3.2), 중앙 지간장(m) (4.14), 검토대상 경간길이(m) (4.19.2)
 

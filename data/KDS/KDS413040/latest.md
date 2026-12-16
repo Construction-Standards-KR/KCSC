@@ -2402,7 +2402,7 @@ $`P_n`$ : 4.5.4에서 산정된 휨모멘트가 작용하지 않을 때 집중�
 
 <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">  : 웨브 또는 플랜지의 두께, mm
 
-<img src="../../assets/272d421bcab59150cc7d15968da1abd818a895d81ec352a0cd61408836f96d2d.gif" alt="KCSC image"> : 4.2.2.1의 세장계수
+$`\lambda`$ : 4.2.2.1의 세장계수
 
 ### 4.6 조합력을 받는 부재
 

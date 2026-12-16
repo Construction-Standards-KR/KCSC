@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= \\frac{\\text{인버터 또는 }VVVF\\text{용량}(kW)}{\\text{효율} \\times \\text{역률}} \\times \\lambda"
+}

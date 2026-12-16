@@ -144,55 +144,55 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ·$`C_D`$ : 감쇠보정계수
 
-·<img src="../../assets/1e54110646315b7e7849f747d8b4ced9d616bf66a969c35a18e4abe5ee95944b.gif" alt="KCSC image"> : 관입저항측정값($`N`$과 <img src="../../assets/61de572f29ddd6922103ee586406fd715d7094b2ff2e3988e9b0269b957575ad.gif" alt="KCSC image">)의 상재압 보정계수
+·$`C_n`$ : 관입저항측정값($`N`$과 $`q_c`$)의 상재압 보정계수
 
-·<img src="../../assets/d78817e982a788113a049045f12258a1450b33bdf3354c588d47874565ce79c3.gif" alt="KCSC image"> : <img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image"> 식의 상수
+·$`C_{\sigma}`$ : $`K_{\sigma}`$ 식의 상수
 
-·<img src="../../assets/4ca4ef8ea21dd94ddc8acde42872c94baf5e0580c95b92744e40a26415e04c7f.gif" alt="KCSC image"> : 전단파속도($`V_s`$)의 상재압 보정계수
+·$`C_v`$ : 전단파속도($`V_s`$)의 상재압 보정계수
 
-·<img src="../../assets/3fc261e9b60eff0ee81c07007f6742d53a37696441f94a8af298c31b802b8e25.gif" alt="KCSC image"> : 고소성 점토
+·$`CH`$ : 고소성 점토
 
-·<img src="../../assets/c8e442e99d3a52aaa98ca40b30b807c92ba96e94306727f98c1df5de2e65347a.gif" alt="KCSC image"> : 저소성 점토
+·$`CL`$ : 저소성 점토
 
-·<img src="../../assets/b3e05d0f4f79958bc06d764a4031a9b668dbc1a7ccf12ce03e3d0d58ec7bd7a5.gif" alt="KCSC image"> : 지진규모 7.5에서의 반복저항응력비
+·$`CRR_{7.5}`$ : 지진규모 7.5에서의 반복저항응력비
 
-·<img src="../../assets/bab6075b4d22eb4e4963afaa320654fff8c4a7323e255230bab04260b9c3061b.gif" alt="KCSC image"> : 반복전단응력비
+·$`CSR`$ : 반복전단응력비
 
 ·$`F_a`$ : 토사지반 표준설계응답스펙트럼에서의 단주기지반증폭계수
 
 ·$`F_v`$ : 토사지반 표준설계응답스펙트럼에서의 장주기지반증폭계수
 
-·<img src="../../assets/0b599958f92807bc45609dd0dfbbddca830c4d75674d404c90c64aef4b8ebf1a.gif" alt="KCSC image"> : 세립분 함량, %
+·$`FC`$ : 세립분 함량, %
 
 ·$`H`$ : 기반암 깊이, m
 
 ·$`I`$ : 위험도계수
 
-·<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image"> : <img src="../../assets/b3e05d0f4f79958bc06d764a4031a9b668dbc1a7ccf12ce03e3d0d58ec7bd7a5.gif" alt="KCSC image">에 대한 상재압 보정계수
+·$`K_{\sigma}`$ : $`CRR_{7.5}`$에 대한 상재압 보정계수
 
-·<img src="../../assets/143be6a203b8e1f804eb0c42142cb9cc0422677b9fecb231a6931bb5271e80bd.gif" alt="KCSC image"> : 액성한계
+·$`LL`$ : 액성한계
 
-·<img src="../../assets/ee149afe039f92294b13ffea0eb532a22defa25f964b355e8f21c31a2508e33e.gif" alt="KCSC image"> : 고소성 실트
+·$`MH`$ : 고소성 실트
 
-·<img src="../../assets/3744e90f99b067653ee89919cc18536a4e9d1d380334e74091bec6df37d490fa.gif" alt="KCSC image"> : 저소성 실트
+·$`ML`$ : 저소성 실트
 
-·<img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image"> : 규모보정계수
+·$`MSF`$ : 규모보정계수
 
-·<img src="../../assets/818e4b799329165166196921a5f7824f56a04ee5ac2a5b7f05976e767d004a91.gif" alt="KCSC image"> : 규모보정계수 최댓값
+·$`MSF_{\text{max}}`$ : 규모보정계수 최댓값
 
 ·$`N`$ : 표준 관입 시험방법(KS F 2307)에서 정의하는 표준관입시험의 N값
 
-·<img src="../../assets/6d4e02c5daf895d65e6e83d43aeca1e2e9625fbec9ea6cca9827f53643ddb23c.gif" alt="KCSC image"> : 1기압(atm)의 유효상재압 및 에너지효율 60%로 보정한 표준관입시험의 N값
+·$`(N_1)_{60}`$ : 1기압(atm)의 유효상재압 및 에너지효율 60%로 보정한 표준관입시험의 N값
 
-·<img src="../../assets/681c9efd8e2e673b6b0f39baf4406a966f6175d972b0db8bb209da62b7467950.gif" alt="KCSC image"> : 1기압(atm)의 유효상재압, 에너지효율 60%, 세립분 함량을 보정한 표준관입시험의 N값
+·$`(N_1)_{60,cs}`$ : 1기압(atm)의 유효상재압, 에너지효율 60%, 세립분 함량을 보정한 표준관입시험의 N값
 
-·<img src="../../assets/7336292d10cca50ef33c9d5d37038e7d304227c1eea33a6a4dc3a8add9cab640.gif" alt="KCSC image"> : 표준관입시험의 세립분 함량 보정 상수
+·$`\Delta (N_1)_{60}`$ : 표준관입시험의 세립분 함량 보정 상수
 
 ·<img src="../../assets/3b3a025ec97675b776bfa574a96b80de00b543769751d9dad070860551340422.gif" alt="KCSC image"> : 대기압 (1 atm = 101.3 kPa)
 
 ·<img src="../../assets/eafe20d27aba07683222fe22b17c6b77b78056da4f49b204de5c86b1ef75248b.gif" alt="KCSC image"> : 소성지수
 
-·<img src="../../assets/61de572f29ddd6922103ee586406fd715d7094b2ff2e3988e9b0269b957575ad.gif" alt="KCSC image"> : 콘관입저항력, kPa
+·$`q_c`$ : 콘관입저항력, kPa
 
 ·<img src="../../assets/99da415f2c6c26bed79d5d7152f57f3f4b188171442fd10fc55c06c53a6644fb.gif" alt="KCSC image"> : 1기압(atm)으로 보정한 콘관입저항력, kPa
 
@@ -774,7 +774,7 @@ $$
 
 ② 반복저항응력비(CRR)는 다음의 현장시험 결과값을 현장여건을 고려하고 선택하여 결정한다. 단, 현장상황에 따라 비배수 반복삼축강도시험 또는 비배수 반복직접단순전단시험 등의 실내시험을 이용하여 결정할 수도 있다. 이때 2개 이상의 현장시험을 사용한 경우에는 최소 안전율을 사용한다.
 
-가. 표준관입시험(SPT)방법의 <img src="../../assets/35aa565536f1fa42fa44dec3133d69e21442956a685340f40adf7af678242517.gif" alt="KCSC image"> 및 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image"> 계산
+가. 표준관입시험(SPT)방법의 <img src="../../assets/35aa565536f1fa42fa44dec3133d69e21442956a685340f40adf7af678242517.gif" alt="KCSC image"> 및 $`MSF`$ 계산
 
 $$
 CRR_{7.5} = \exp \left( \frac{(N_1)_{60cs}}{14.1} + \left( \frac{(N_1)_{60cs}}{126} \right)^2 - \left( \frac{(N_1)_{60cs}}{23.6} \right)^3 + \left( \frac{(N_1)_{60cs}}{25.4} \right)^4 - 2.8 \right) \tag{4.7-3}
@@ -800,11 +800,11 @@ $$
 MSF = 1 + 0.376 \times (MSF_{\text{max}} - 1) \tag{4.7-8}
 $$
 
-여기서, <img src="../../assets/25ed91bfda7315244a88659585b254c09e58bee28a9ca41cac939ce713d4592c.gif" alt="KCSC image">, <img src="../../assets/95c2a9d61e263b83825e101b13d040ae1d1a58ac130016231e435a19848aacf5.gif" alt="KCSC image">이다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수(<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며,
+여기서, <img src="../../assets/25ed91bfda7315244a88659585b254c09e58bee28a9ca41cac939ce713d4592c.gif" alt="KCSC image">, <img src="../../assets/95c2a9d61e263b83825e101b13d040ae1d1a58ac130016231e435a19848aacf5.gif" alt="KCSC image">이다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×$`K_{\sigma}`$×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며,
 
 <img src="../../assets/168a5d2ca221d60035ae7170ba8b840a8fc6c9291fcfa81aaac0015897afb3e7.gif" alt="KCSC image">, <img src="../../assets/34a81decbf54ebf7958acd4dff0a1cf09dcdd8ef21841978c5a6c77fa4ec8cf5.gif" alt="KCSC image">이다.
 
-나. 콘관입시험(CPT)방법의 CRR 및 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image"> 계산
+나. 콘관입시험(CPT)방법의 CRR 및 $`MSF`$ 계산
 
 $$
 CRR_{7.5} = \exp \left( \frac{q_{c1Ncs}}{113} + \left( \frac{q_{c1Ncs}}{1000} \right)^2 - \left( \frac{q_{c1Ncs}}{140} \right)^3 + \left( \frac{q_{c1Ncs}}{137} \right)^4 - 2.8 \right) \tag{4.7-9}
@@ -822,7 +822,7 @@ $$
 \Delta q_{c1N} = \left( 11.9 + \frac{q_{c1N}}{14.6} \right) \times \exp \left( 1.63 - \frac{9.7}{FC + 2} - \left( \frac{15.7}{FC + 2} \right)^2 \right) \tag{4.7-12}
 $$
 
-여기서, <img src="../../assets/1e54110646315b7e7849f747d8b4ced9d616bf66a969c35a18e4abe5ee95944b.gif" alt="KCSC image">과 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image">는 식(4.7-7)과 식(4.7-8)을 이용하고, <img src="../../assets/43fe4044cab9ae9a49e26fec1a31498bd6d76fbdfb46a9f76e1aa3e040443625.gif" alt="KCSC image">과 <img src="../../assets/04c753538ca6fb0d76b82c5bc832fe8c947eeac1361acb6d83434efd5889da15.gif" alt="KCSC image">을 적용한다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수(<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며, <img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">는 SPT 방법에 제시된 것과 같고 <img src="../../assets/f467be2b58d9048cdfb58d61c022401743759d747e337f08c38e5c0156ffcecb.gif" alt="KCSC image">이다.
+여기서, $`C_n`$과 $`MSF`$는 식(4.7-7)과 식(4.7-8)을 이용하고, <img src="../../assets/43fe4044cab9ae9a49e26fec1a31498bd6d76fbdfb46a9f76e1aa3e040443625.gif" alt="KCSC image">과 <img src="../../assets/04c753538ca6fb0d76b82c5bc832fe8c947eeac1361acb6d83434efd5889da15.gif" alt="KCSC image">을 적용한다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×$`K_{\sigma}`$×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며, $`K_{\sigma}`$는 SPT 방법에 제시된 것과 같고 <img src="../../assets/f467be2b58d9048cdfb58d61c022401743759d747e337f08c38e5c0156ffcecb.gif" alt="KCSC image">이다.
 
 다.전단파속도(VS)를 바탕으로 CRR 및 MSF를 계산하는 경우에는 다음의 방법 1)과 방법2)로 계산된 CRR 중 작은 값을 안전율 계산에 적용한다.
 
