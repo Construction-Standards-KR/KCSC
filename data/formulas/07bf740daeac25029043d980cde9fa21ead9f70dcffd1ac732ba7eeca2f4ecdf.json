@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "n = 0.82 \\sqrt{\\frac{B}{B - a}} \\\\ \\text{단, } n \\leqq 1.16"
+}
