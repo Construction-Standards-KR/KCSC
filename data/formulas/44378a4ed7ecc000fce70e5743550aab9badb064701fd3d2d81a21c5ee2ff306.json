@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_n = \\sum_{i = 1}^{n} F_{ci} A_i + F_{cy}\\left( A_g - \\sum_{i = 1}^{n} A_i \\right)"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "m = \\begin{cases} 1.15 + c_o(2c_c) & -1 < c_o/c_c < 1 \\\\ 1.3/(1 - c_o/c_c) & c_o/c_c \\le -1 \\\\ 0.65 & c_o = -c_c \\end{cases}"
+}

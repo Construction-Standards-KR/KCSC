@@ -226,7 +226,9 @@ $$
 
 \- 용접된 요소
 
-<img src="../../assets/addeabf212b3296cc043dd67950c0c07386f68badbf7b84b5d1bfda5a1ba78a1.gif" alt="KCSC image">             (1.6-9)
+$$
+F_b = F_{bo}(1 - A_{wzc}/A_{gc}) + F_{bw}A_{wzc}/A_{gc} \tag{1.6-9}
+$$
 
 여기서,
 
@@ -246,11 +248,17 @@ $$
 
 여기서,
 
-<img src="../../assets/1d189cb96b764dcb64b732c302dc0afb80460518c45c201987882b8adb69d572.gif" alt="KCSC image">                     (1.6-10)
+$$
+\lambda_1 = \frac{B_{br} - 1.5F_{cy}}{mD_{br}} \tag{1.6-10}
+$$
 
-<img src="../../assets/5c0363e4fec8e2aca235438e8724f669964be593fa4af162aefc43e1eaaf0427.gif" alt="KCSC image">                          (1.6-11)
+$$
+\lambda_2 = \frac{k_1 B_{br}}{mD_{br}} \tag{1.6-11}
+$$
 
-<img src="../../assets/06eb8be4f4b12ce14c3e951473263822b0fa7a8746722416b13c29d68af83bfd.gif" alt="KCSC image">            (1.6-12)
+$$
+m = \begin{cases} 1.15 + c_o(2c_c) & -1 < c_o/c_c < 1 \\ 1.3/(1 - c_o/c_c) & c_o/c_c \le -1 \\ 0.65 & c_o = -c_c \end{cases} \tag{1.6-12}
+$$
 
 <img src="../../assets/da761a4f87ab19f7493474c3429b9913362eb5a50fee308ef5b16455444af4d8.gif" alt="KCSC image"> : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
 
@@ -266,9 +274,13 @@ $$
 
 여기서,
 
-<img src="../../assets/bd1c84c31024af1551185b8c6bf8042a8f876e28eba677230b5392b455c6f9d1.gif" alt="KCSC image">                     (1.6-13)
+$$
+\lambda_1 = \frac{B_{br} - 1.5F_{cy}}{3.5D_{br}} \tag{1.6-13}
+$$
 
-<img src="../../assets/502c191d079dc95bdc3b5d6c1b691d49122e8eaecdbda84350ec4d1deed11f34.gif" alt="KCSC image">                             (1.6-14)
+$$
+\lambda_2 = \frac{C_{br}}{3.5} \tag{1.6-14}
+$$
 
 ## 2. 조사 및 계획
 
@@ -318,21 +330,29 @@ $$
 
 가. 단면을 따라 용접되지 않은 부재
 
-<img src="../../assets/c030ba9af26194a65251256c4d75c211170734e6f8d74eeaf83143fa6f98f3c5.gif" alt="KCSC image">                         (4.1-1)
+$$
+P_n = F_{ty}A_g \tag{4.1-1}
+$$
 
 나. 부재 길이방향으로 용접된 부재
 
-<img src="../../assets/77144c4703a967abc47179109a908271813cc3539fa658f9d8e3f4458695f2df.gif" alt="KCSC image">                (4.1-2)
+$$
+P_n = F_{ty}(A_g - A_{wz}) + F_{tyw}A_{wz} \tag{4.1-2}
+$$
 
 ② 유효순단면의 파단한계상태
 
 가. 용접되지 않은 부재
 
-<img src="../../assets/63aedb6a8244f1e5a338eb3ed6ea64f53aad04833c1e4cfbd51f50b69f2c7ad2.gif" alt="KCSC image">                       (4.1-3)
+$$
+P_n = F_{tu}A_e/k_t \tag{4.1-3}
+$$
 
 나. 용접된 부재
 
-<img src="../../assets/fabb091e0337762d1dca841a0eb2148afe3265b8a7c6accbdad6da232b1179f2.gif" alt="KCSC image">              (4.1-4)
+$$
+P_n = F_{tu}(A_e - A_{ewz})/k_t + F_{tuw}A_{ewz} \tag{4.1-4}
+$$
 
 여기서,
 
@@ -366,19 +386,25 @@ $$
 
 (1) 부재의 공칭좌굴강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">는 다음과 같이 구한다.
 
-<img src="../../assets/6178e4a94c8b0bed511daa42f8134e5584f11e7ef46b00ade223e691a5505f9d.gif" alt="KCSC image">                          (4.2-1)
+$$
+P_n = F_c A_g \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/fc255bc01f602326927654bf85c2f66abfa2d4a7c49c8e1cdece6af24cebc793.gif" alt="KCSC image">는 한계상태에 따라 표 4.2-1에 의해 산정한다.
 
 <table><caption>    표 4.2-1 한계상태에 따른 좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td> <img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> </td> <td> <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image"> </td></tr><tr> <td> 항복 </td> <td> <img src="../../assets/59fbdcc7c59b34e66c06f75b79783bb81953b4fbf25feddfbb2e396c60bf1c9c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e397347221ec943c8faa1c9deef3ca5a0fd99903361ae1bfab37c982609325ca.gif" alt="KCSC image"> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <img src="../../assets/0a03999b3a66eca92def221bb1eb77847717b21f68b6a3abbfe884d5e44066bb.gif" alt="KCSC image"> </td> <td> <img src="../../assets/3f86a89c27afaf1ced56872fb8c185ed29f1984b142cab83b82b7ed31a0c92db.gif" alt="KCSC image"> </td></tr><tr> <td> 탄성좌굴 </td> <td> <img src="../../assets/9420feec6a1130f10563aaadaf1a20ec476f2418f06032f6ea646c224ad9b3b8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0605fb28a7dc6491b5748af73201d48f7774e0fee75ecf90b0361ff9ad08044c.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-<img src="../../assets/85ae7390bca6d1c2cf2670de495dea46509e45db9e4ec8e4d23e52e0aee05240.gif" alt="KCSC image">                       (4.2-1)
+$$
+\lambda_1 = \frac{B_p - F_{cy}}{D_p} \tag{4.2-1}
+$$
 
-<img src="../../assets/eb9df4e3a7e0fcbcfba4f59c6d18d1f111fb6b4a2a32c45b9b9590c79e0e32bd.gif" alt="KCSC image">                           (4.2-2)
+$$
+\lambda_2 = C_c \tag{4.2-2}
+$$
 
 <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image"> : 식(4.2-1)과 식(4.2-2)를 통해 산정한 기둥 세장비 중 최댓값
 
-(2) 용접되지 않은 부재의 경우 부재의 공칭좌굴강도 <img src="../../assets/e02a51c7372b56bd55462e19898e891ecce286e0d6c0697d0372690c06845cfd.gif" alt="KCSC image">는 <img src="../../assets/4033f7093559100249ca99aeea032caaaca5bca3258ea30f5f08f32f33d8a7f1.gif" alt="KCSC image">와 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">를 통해 산정하고, 용접된 부재의 경우 부재의 공칭좌굴강도는 <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">, 표 1.6-2, 표 1.6-3과 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 통해 산정한다.
+(2) 용접되지 않은 부재의 경우 부재의 공칭좌굴강도 $`P_n = P_{no}`$는 <img src="../../assets/4033f7093559100249ca99aeea032caaaca5bca3258ea30f5f08f32f33d8a7f1.gif" alt="KCSC image">와 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">를 통해 산정하고, 용접된 부재의 경우 부재의 공칭좌굴강도는 <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">, 표 1.6-2, 표 1.6-3과 <img src="../../assets/2666b940d2980bbf866f99aad03efce83e64576889e0f2a7b2d092ac17847091.gif" alt="KCSC image">를 통해 산정한다.
 
 (3) 전체가 용접의 영향을 받는 부재의 경우 부재의 공칭좌굴 강도 <img src="../../assets/8b92ccbfcd8f9fe522d3d6eab2886acf4faa89845005ea43ab1b1ffa60b2d4b2.gif" alt="KCSC image">는 <img src="../../assets/4033f7093559100249ca99aeea032caaaca5bca3258ea30f5f08f32f33d8a7f1.gif" alt="KCSC image">와 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">를 통해 산정되고, 용접된 부재의 경우 부재의 공칭좌굴강도는 표 1.6-2와 <img src="../../assets/29e177222c69a30b1835482982141305d6bd127d687c5f5085132993a5beff22.gif" alt="KCSC image">를 통해 산정된다.
 
@@ -386,23 +412,31 @@ $$
 
 ① 양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 길이로 용접되지 않은 경우
 
-<img src="../../assets/e02a51c7372b56bd55462e19898e891ecce286e0d6c0697d0372690c06845cfd.gif" alt="KCSC image">                          (4.2-3)
+$$
+P_n = P_{no} \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">=부재 길이
 
 ② 양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 길이로 용접되었거나 한쪽 단부만 부재의 단면에 용접이 되어 지지되어 있는 경우
 
-<img src="../../assets/9885ab62e8bc0f00c81b1e166f45f7326177c469815afa5df549b4bb6dbe5d36.gif" alt="KCSC image">                          (4.2-4)
+$$
+P_n = P_{nw} \tag{4.2-4}
+$$
 
 ③ 부재의 길이방향으로 용접된 경우
 
-<img src="../../assets/bd53565b7f1a826668e0636b2d18cda63caf18e180b35ee64facf4f08cd2ec46.gif" alt="KCSC image">             (4.2-5)
+$$
+P_n = P_{no}(1 - A_{ws}/A_g) + P_{nw}(A_{ws}/A_g) \tag{4.2-5}
+$$
 
 #### 4.2.3 국부좌굴
 
 (1) 부재의 국부좌굴강도는 가중평균방법을 통해서 산정한다.
 
-<img src="../../assets/44378a4ed7ecc000fce70e5743550aab9badb064701fd3d2d81a21c5ee2ff306.gif" alt="KCSC image">                (4.2-6)
+$$
+P_n = \sum_{i = 1}^{n} F_{ci} A_i + F_{cy}\left( A_g - \sum_{i = 1}^{n} A_i \right) \tag{4.2-6}
+$$
 
 여기서,
 
@@ -414,7 +448,9 @@ $$
 
 (1) 탄성좌굴응력 <img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image">값이 부재의 좌굴응력 <img src="../../assets/fc255bc01f602326927654bf85c2f66abfa2d4a7c49c8e1cdece6af24cebc793.gif" alt="KCSC image">보다 작을 경우 부재의 공칭 압축강도는 다음 값 이상이어서는 안 된다.
 
-<img src="../../assets/249d0186a3ba9354657ae0afafb48306b891113fb9cf311476c99a3209959401.gif" alt="KCSC image">                   (4.2-7)
+$$
+P_n = \left[ \frac{0.85 \pi^2 E}{\lambda^2} \right]^{1/3} F_e^{2/3} A_g \tag{4.2-7}
+$$
 
 ### 4.3 휨부재
 
@@ -438,7 +474,9 @@ $$
 
 (3) 파단한계상태에 대해 공칭휨강도는 다음과 같다.
 
-<img src="../../assets/6121566f769ee29e9f2c6301d6e5ac449346198ede1a87e9a130dd76362ce80f.gif" alt="KCSC image">                        (4.3-1)
+$$
+M_n = Z F_{tu} / k_t \tag{4.3-1}
+$$
 
 여기서,
 
@@ -454,7 +492,9 @@ $$
 
 (1) 평판요소와 곡면요소의 조합으로 이루어진 형태의 국부좌굴에 의한 공칭휨강도 <img src="../../assets/b11c7c169660ac430af1fab57e95258ea1cb8a51ceb53992f10a6c5597350b04.gif" alt="KCSC image">는 가중평균법으로 산정할 수 있다. 단, 국부좌굴한계상태는 와이어, 로드, 강봉에 적용할 수 없다.
 
-<img src="../../assets/4fddfb7ec0be87ed723d9cf87152a055915bf3ae09213074fc66ebe2d03bf7af.gif" alt="KCSC image">                   (4.3-2)
+$$
+M_{nlb} = F_c I_f / c_{cf} + F_b I_w / c_{cw} \tag{4.3-2}
+$$
 
 여기서,
 
@@ -472,7 +512,9 @@ $$
 
 단면중심축에서 압축 플랜지보다 더 먼 위치에 스티프너가 설치되어 있다면, 휨압축강도는 다음 값 이상이어서는 안된다.
 
-<img src="../../assets/d4d2fc8e40ee85a58485049cee2a1026cbb40a03a3d3a611ebec882ac763e5ff.gif" alt="KCSC image">                     (4.3-3)
+$$
+F_{cy} I_f / c_{cs} + F_b I_w / c_{cw} \tag{4.3-3}
+$$
 
 여기서
 
@@ -496,7 +538,9 @@ $$
 
 ③  부재의 길이방향으로 용접된 경우, 부재의 공칭 좌굴 강도는 다음과 같다.
 
-<img src="../../assets/0810a9ec78abda7246c75a5d83235d506b2e6fe681fe1707c3b342515ca45148.gif" alt="KCSC image">        (4.3-4)
+$$
+M_{nmb} = M_{nmbo}(1 - A_{ws}/A_f) + M_{nmbw}(A_{ws}/A_f) \tag{4.3-4}
+$$
 
 여기서
 
@@ -524,17 +568,23 @@ $$
 
 휨축에 대칭인 단면 형상의 세장비는 다음과 같다.
 
-<img src="../../assets/06e868f582f295321a4dda108cdda0e890140a6ceef46c4f14fb50b673c1463e.gif" alt="KCSC image">                        (4.3-5)
+$$
+\lambda = \frac{L_b}{r_{ye} \sqrt{C_b}} \tag{4.3-5}
+$$
 
 여기서 <img src="../../assets/c9595a5359167fd69c859017d5b1f73b21367e8dfe94901422ad3e0e2c1e7b4d.gif" alt="KCSC image">는 다음과 같이 구한다.
 
 ① 횡지지점 사이의 보 단부에만 모멘트가 발생하는 경우 또는 보의 중심축이나 횡지지점에 횡방향하중이 작용하는 경우
 
-<img src="../../assets/e757f33f5640678ca43926b866fd7bffe496c5f9e84d31c6232ace7ff456e05b.gif" alt="KCSC image">                (4.3-6)
+$$
+r_{ye} = \sqrt{\frac{\sqrt{I_y}}{S_x} \sqrt{C_w + 0.038 J L_b^2}} \tag{4.3-6}
+$$
 
 ② 횡지지점 사이의 보 상부 또는 하부 연단에 횡방향하중이 작용하는 경우(즉, 보가 좌굴할 경우 하중은 보와 함께 횡방향으로 이동할 수 있는 경우), <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축이 휨의 주축인 경우에 대하여 :
 
-<img src="../../assets/03e083f75b7a09a1cce644bbbf731158f24ab66f4bb822b82492dc530b373601.gif" alt="KCSC image">          (4.3-7)
+$$
+r_{ye} = \sqrt{\frac{I_y}{S_x} \left[ \pm \frac{d}{4} + \sqrt{\frac{d^2}{16} + \frac{C_w}{I_y} + \frac{0.038 J L_b}{I_y}} \right]} \tag{4.3-7}
+$$
 
 여기서,
 
@@ -558,13 +608,17 @@ $$
 
 폐쇄형 형상의 세장비는 다음과 같다.
 
-<img src="../../assets/2a574b2dc66ca9cb623b9d33470b59981f55c2d92b620c23a30873ea6a1dce40.gif" alt="KCSC image">                     (4.3-8)
+$$
+\lambda = 2.3 \sqrt{\frac{L_b S_{xc}}{C_b \sqrt{I_y J}}} \tag{4.3-8}
+$$
 
 (4) 각형강봉 형상
 
 각형강봉 형상의 세장비는 다음과 같다.
 
-<img src="../../assets/585a58be0e5cb1b5d2eeddc0633693cc257a80e3deac5a6dfabad92afcf8225f.gif" alt="KCSC image">                       (4.3-9)
+$$
+\lambda = \frac{2.3}{t} \sqrt{\frac{d L_b}{C_b}} \tag{4.3-9}
+$$
 
 여기서,
 
@@ -576,7 +630,9 @@ $$
 
 그 외 다른 형상이나 휨주축에 대해 비대칭인 형상의 세장비는 다음과 같다.
 
-<img src="../../assets/c1d2e11943e445a1b9ae45022ac60093993d6562d0a8c87a5da3d818e2c73e56.gif" alt="KCSC image">                       (4.3-10)
+$$
+\lambda = \pi \sqrt{\frac{E S_x}{M_e}} \tag{4.3-10}
+$$
 
 여기서,
 
@@ -592,7 +648,9 @@ $$
 
 (2) 횡비틀림좌굴강도는 다음 값 이상이어서는 안 된다.
 
-<img src="../../assets/6ca923e71774d62c700654e30c46da95110b6848f61e7e87e9d7d55ce2d22bba.gif" alt="KCSC image">              (4.3-11)
+$$
+M_{nmb} = \left[ \frac{\pi^2 E}{\left( \frac{L_b}{r_{ye} \sqrt{C_b}} \right)^2} \right]^{1/3} F_e^{2/3} S_{xc} \tag{4.3-11}
+$$
 
 ### 4.4 전단력을 받는 부재
 
@@ -610,11 +668,15 @@ $$
 
 가. 용접되지 않은 부재
 
-<img src="../../assets/dc079f55a20836d42cda54f21fcf27bb5379b342be92bd4ce98a850c29d12220.gif" alt="KCSC image">                       (4.4-1)
+$$
+V_n = F_{su} A_n / k_t \tag{4.4-1}
+$$
 
 나. 용접된 부재
 
-<img src="../../assets/a6c4651b0acceb69f2f562e479f5ee2a49f07b974103f486d2d2dff7ee05fa7c.gif" alt="KCSC image">              (4.4-2)
+$$
+V_n = F_{su} (A_n - A_{ws}) / k_t + F_{suw} A_{ws} \tag{4.4-2}
+$$
 
 여기서,
 
@@ -628,11 +690,15 @@ $$
 
 가. 용접되지 않은 부재
 
-<img src="../../assets/d245814c4c7a95cba138ddf28102918149ed12ffa2ad29ae64c197a9baf96033.gif" alt="KCSC image">                     (4.4-3)
+$$
+V_n = F_{su} A_n / (2 k_t) \tag{4.4-3}
+$$
 
 나. 용접된 부재
 
-<img src="../../assets/36332b9222d03bc3f887fa305dea2d86d1038e7339609e6f82bedd95eedb59b6.gif" alt="KCSC image">            (4.4-4)
+$$
+V_n = F_{su} (A_n - A_{ws}) / (2 k_t) + F_{suw} A_{ws} / 2 \tag{4.4-4}
+$$
 
 여기서,
 
@@ -648,11 +714,15 @@ $$
 
 ①  용접되지 않은 구조부재
 
-<img src="../../assets/1d8da5fd4963f3340a38cd3fa876b12d0b48ee20ea47e4cb94848562e8c46489.gif" alt="KCSC image">                         (4.4-5)
+$$
+V_n = F_{so} A_v \tag{4.4-5}
+$$
 
 ② 용접된 부재
 
-<img src="../../assets/23e93c3f41e7b2c8cbdbb3ed6173211bfd07425987da024b8b82cd81eed7e399.gif" alt="KCSC image">                (4.4-6)
+$$
+V_n = F_{so} (A_v - A_{ws}) + F_{suw} A_{ws} \tag{4.4-6}
+$$
 
 여기서,
 
@@ -668,7 +738,9 @@ $$
 
 ① 양단지지 또는 일단지지의 평판 웨브 부재의 경우
 
-<img src="../../assets/ececbe86dd4e5509417d8036e07eb42e91bcaa495fb2a1494a76cd9e64a25681.gif" alt="KCSC image">                          (4.4-7)
+$$
+A_v = d t \tag{4.4-7}
+$$
 
 여기서,
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "r_{ye} = \\sqrt{\\frac{I_y}{S_x} \\left[ \\pm \\frac{d}{4} + \\sqrt{\\frac{d^2}{16} + \\frac{C_w}{I_y} + \\frac{0.038 J L_b}{I_y}} \\right]}"
+}

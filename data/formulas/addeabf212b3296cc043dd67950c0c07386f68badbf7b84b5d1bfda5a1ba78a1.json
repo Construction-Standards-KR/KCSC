@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_b = F_{bo}(1 - A_{wzc}/A_{gc}) + F_{bw}A_{wzc}/A_{gc}"
+}
