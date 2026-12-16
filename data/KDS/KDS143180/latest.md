@@ -192,7 +192,7 @@ $`E_s`$ : 강재의 탄성계수(MPa)
 
 $`f_{ck}`$ : 콘크리트의 설계기준 압축강도(MPa)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 설계기준 항복강도(MPa)
+$`F_y`$ : 강재의 설계기준 항복강도(MPa)
 
 <img src="../../assets/4afcbd230aaab54c207625c09882282a59755c1dc595a7efa55015af25024b96.gif" alt="KCSC image"> : 철근의 설계기준 항복강도(MPa)
 
@@ -684,7 +684,7 @@ $$
 
 <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image"> : 콘크리트의 탄성계수(MPa)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 스터드 전단연결재의 인장강도(MPa)
+$`F_{u}`$ : 스터드 전단연결재의 인장강도(MPa)
 
 <img src="../../assets/9a76a1c3d6489e72b38bdf3af7f8223d9b2ffef44c0dc4eb07688903a07c746f.gif" alt="KCSC image"> : (a) 데크플레이트의 골방향이 강재보에 직각이며 골 내에 용접되는 스터드 전단연결재의 개수가 1개인 경우
 
@@ -778,7 +778,7 @@ $$
 
 <img src="../../assets/8a9bca56617fbf71ac0832a1033b44e616e2aa8d49d4e4fa5e46513224fdada5.gif" alt="KCSC image"> : 스터드 전단연결재의 단면적 (mm2)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 스터드 전단연결재의 설계기준인장강도  (MPa)
+$`F_{u}`$ : 스터드 전단연결재의 설계기준인장강도  (MPa)
 
 (2) 한계상태가 콘크리트 전단파괴강도인 경우, 스터드 전단연결재 1개에 대한 설계전단강도는 다음 중 한 가지 방법으로 구한다.
 
@@ -800,7 +800,7 @@ $$
 
 <img src="../../assets/8a9bca56617fbf71ac0832a1033b44e616e2aa8d49d4e4fa5e46513224fdada5.gif" alt="KCSC image"> : 강재 스터드 전단연결재의 단면적 (mm2)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 강재 스터드 전단연결재의 설계기준 인장강도 (MPa)
+$`F_{u}`$ : 강재 스터드 전단연결재의 설계기준 인장강도 (MPa)
 
 (2) 전단연결재의 중심에서 스터드 전단연결재의 높이에 직교한 콘크리트 단부까지의 거리가 스터드 전단연결재 상단까지 높이의 1.5배 미만이고, 스터드 전단연결재의 중심 간 간격이 스터드 전단연결재 상단까지 높이의 3배 미만인 경우, 스터드 전단연결재의 1개에 대한 공칭인장강도는 다음 중 한 가지 방법으로 구한다.
 

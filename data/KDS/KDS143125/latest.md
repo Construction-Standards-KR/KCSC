@@ -412,7 +412,7 @@ $$
 
 여기서, $`d`$ : 볼트 공칭직경 (mm)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 피접합재의 공칭인장강도 (MPa)
+$`F_{u}`$ : 피접합재의 공칭인장강도 (MPa)
 
 <img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : 하중방향 순간격, 구멍의 끝과 피접합재의 끝 또는 인접구멍의 끝까지의 거리 (mm)
 
@@ -592,7 +592,7 @@ $$
 R_n = 1.8 F_y A_{pb} \tag{4.1-22}
 $$
 
-여기서, <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">  : 항복강도 (MPa)
+여기서, $`F_y`$  : 항복강도 (MPa)
 
 <img src="../../assets/ed15acedfa89aff602c3e0a91f938337a86c57d522fb2659ca313e5afbd830de.gif" alt="KCSC image"> : 투영된 지압면적 (mm2)
 
@@ -840,7 +840,7 @@ $$
 
 $`d_b`$     : 보 깊이 (mm)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">     : 기둥 웨브의 명시된 최소 항복강도 (MPa)
+$`F_y`$     : 기둥 웨브의 명시된 최소 항복강도 (MPa)
 
 <img src="../../assets/4217fbeeb76c556ed49dbdab5dfc657d54e993ab16d1347360b91dd0a8500dbd.gif" alt="KCSC image">     : <img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> (N)
 
@@ -1628,7 +1628,7 @@ $$
 M_n = 0\cdot 5 F_y^* t (H_b + 5t)^2 \tag{4.2-61}
 $$
 
-여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image">: T형 접합에 대하여 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">
+여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image">: T형 접합에 대하여 $`F_y`$
 
 <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image">: X형 접합에 대하여 <img src="../../assets/08918e79c5f125715fe9e02b852d5ef14d4f466026e7689071775a87102acf21.gif" alt="KCSC image">
 
@@ -1664,7 +1664,7 @@ $$
 M_n = F_y^* t(B-t)(H_b+5t) \tag{4.2-65}
 $$
 
-여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image"> : T형 접합에 대하여 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">
+여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image"> : T형 접합에 대하여 $`F_y`$
 
 <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image"> : X형 접합에 대하여 <img src="../../assets/08918e79c5f125715fe9e02b852d5ef14d4f466026e7689071775a87102acf21.gif" alt="KCSC image">
 

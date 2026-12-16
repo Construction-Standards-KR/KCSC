@@ -354,7 +354,7 @@ $$
 E = 2[1.1 R_y M_p] / L_h \tag{4.3.1.1-1}
 $$
 
-여기서, $`R_y`$ : 항복강도(<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">)에 대한 예상항복응력의 비
+여기서, $`R_y`$ : 항복강도($`F_y`$)에 대한 예상항복응력의 비
 
 <img src="../../assets/ab91d61456e35a5373b5ce0d9215ec664d710859bf49fe7a05dbe616b423f2de.gif" alt="KCSC image"> : 소성모멘트
 

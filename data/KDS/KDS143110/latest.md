@@ -136,7 +136,7 @@ $$
 
 여기서, <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 부재의 총단면적(mm2)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 항복강도(MPa)
+$`F_y`$ : 항복강도(MPa)
 
 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image"> : 공칭인장강도(N)
 
@@ -152,7 +152,7 @@ $$
 
 여기서, <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> : 유효 순단면적(mm2)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 인장강도(MPa)
+$`F_{u}`$ : 인장강도(MPa)
 
 (2) 구멍이 없는 부재가 용접에 의해 접합되는 경우 식 (4.1-5)에서 사용된 유효순단면적은 4.1.2.3에 따른다. 구멍 또는 슬롯에 플러그, 슬롯 또는 필릿용접이 사용된 접합부에서,  구멍을 지나는 유효순단면적은 식 (4.1-5)을 적용하여 산정한다.
 
@@ -198,7 +198,7 @@ $$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판재의 두께(mm)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 인장강도(MPa)
+$`F_{u}`$ : 인장강도(MPa)
 
 ###### 4.1.5.1.2 유효단면적에 대한 전단파단
 
@@ -398,7 +398,7 @@ $$
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 부재의 총단면적(mm2)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복강도(MPa)
+$`F_y`$ : 강재의 항복강도(MPa)
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">  : 강재의 탄성계수(MPa)
 
@@ -760,7 +760,7 @@ $$
 M_n = M_p = F_y Z_x \tag{4.3-2}
 $$
 
-여기서, <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복강도(MPa)
+여기서, $`F_y`$ : 강재의 항복강도(MPa)
 
 <img src="../../assets/52d55fd736fc7d7f257918e9ad3b32639d92ba711bb730774cd0334ff7ce97ba.gif" alt="KCSC image"> : $`x`$축에 대한 소성단면계수(mm3)
 
@@ -1552,7 +1552,7 @@ $$
 
 <img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image"> 1.1 (그 이외의 경우)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 인장강도(MPa)
+$`F_{u}`$ : 인장강도(MPa)
 
 <img src="../../assets/918ef900107ea925b752dc23f6341d4fcf1703c6ebdc4a70d64eea3c43b69c40.gif" alt="KCSC image"> : 강축에 대한 탄성단면계수(mm3)
 
@@ -2034,7 +2034,7 @@ $$
 
 <img src="../../assets/432bde7f8f1d05534846bade3f0ca5b5c76380e2b2d39cd3135c48bf7b09a8be.gif" alt="KCSC image"> : 플랜지의 횡방향 휨을 고려하지 않고 계산된 계수하중에 의한 인장플랜지의 전단면에 발생하는 응력 (MPa)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 인장플랜지의 최소인장강도 (MPa)
+$`F_{u}`$ : 인장플랜지의 최소인장강도 (MPa)
 
 ###### 4.3.3.1.1.9 웨브 휨좌굴강도
 
@@ -3220,7 +3220,7 @@ $$
 
 <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image"> : 콘크리트의 탄성계수 (MPa)
 
-<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> : 스터드 전단연결재의 최소인장강도 (MPa)
+$`F_{u}`$ : 스터드 전단연결재의 최소인장강도 (MPa)
 
 ②  콘크리트에 매립된 ㄷ형강 전단연결재의 공칭전단강도는 다음과 같다.
 
@@ -4870,7 +4870,7 @@ $$
 
 <img src="../../assets/c1d2d658fe4741d21c953aae6a468a896e8d79774473be3eea5a797fb3f38080.gif" alt="KCSC image"> : 설계하중에 의한 전단력 (N)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 핀의 항복강도 (MPa)
+$`F_y`$ : 핀의 항복강도 (MPa)
 
 <img src="../../assets/f9a8b5c5fe56d4c7215cf98df2ef9f325671a4396050a5bd3a2fdc2e38de567c.gif" alt="KCSC image"> : 휨에 대한 저항계수로서 <img src="../../assets/f9a8b5c5fe56d4c7215cf98df2ef9f325671a4396050a5bd3a2fdc2e38de567c.gif" alt="KCSC image"><img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">1.0
 
@@ -4904,7 +4904,7 @@ $$
 D \ge \left( \frac{3}{4} + \frac{F_y}{2760} \right) b \tag{4.5-17}
 $$
 
-여기서,  <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 핀의 최소항복강도 (MPa)
+여기서,  $`F_y`$ : 핀의 최소항복강도 (MPa)
 
 $`b`$  : 아이바 몸체의 폭 (mm)
 
@@ -5202,7 +5202,7 @@ $$
 
 여기서, <img src="../../assets/c624e343c18241b285b98bb51b9814b4e28bca671926573ea019957826444c31.gif" alt="KCSC image"> : 좌굴저항계수
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 파형강판의 항복강도 (MPa)
+$`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/2df2c10745515f97341a84ecd42e7d664945ab6c24c9d2348877fce788de0c39.gif" alt="KCSC image">: 병렬구조물에 따른 감소계수
 
@@ -5268,7 +5268,7 @@ $$
 
 <img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : 파형강판의 단면적 (mm2/mm)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 파형강판의 항복강도 (MPa)
+$`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/ed22a31319fbe8c7b0d344da875974dcc95eab08b689ae3956699458eb0f5d38.gif" alt="KCSC image"> : 시공 중 작용하는 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/c15b6d3e8d7bf878a297971fd4c47f4aa2c7b624c8595edc1f479534dadd97b8.gif" alt="KCSC image">
 
@@ -5330,7 +5330,7 @@ $`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
 <img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/3240dbc5b14616b62b2e7c4a38cfa13060cee511c1e8d1284995a165c7375c3e.gif" alt="KCSC image">
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 파형강판의 항복강도 (MPa)
+$`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 파형강판의 소성단면계수 (mm3/mm)
 
@@ -5352,7 +5352,7 @@ $$
 
 <img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : 파형강판의 단면적 (mm2/mm)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 파형강판의 항복강도 (MPa)
+$`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/a69f7847835d61a38d2783882c28a886cfbce5c88483d41bf8c907e53aa635d9.gif" alt="KCSC image"> : 완공 후 작용하는 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
@@ -5558,7 +5558,7 @@ $$
 
 <img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 파형강판의 소성단면계수 (mm3/mm)
 
-<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">: 파형강판의 항복강도 (MPa)
+$`F_y`$: 파형강판의 항복강도 (MPa)
 
 ###### 4.5.4.3.5 이음부 강도
 

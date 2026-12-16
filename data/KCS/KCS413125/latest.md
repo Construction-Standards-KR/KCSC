@@ -134,7 +134,7 @@ captured_blocks_sha256: "159abafceb87e9550c62437dfd2c0e08e18effced21a4b8e299dd6c
 
 ⑤ 강구조 건축물 고장력볼트의 본조임은 프리세트형 토크렌치, 전동 임펙트렌치 등을 사용하여  목표 표준볼트장력에 도달할 수 있는 토크로 조인다.
 
-<table><caption>표 3.1-2 1차조임 토크(단위 : <img src="../../assets/322956ba6377f98da21edcd1102095b91d5ed849595d79bea3230c8329d8ee8c.gif" alt="KCSC image">)</caption><tbody><tr> <td> 고장력볼트의 호칭 </td> <td> 1차조임 토크 </td></tr><tr> <td> M16 M20, M22 M24 M27 M30 </td> <td> 약 100 약 150 약 200 약 300 약 400 </td></tr></tbody></table>
+<table><caption>표 3.1-2 1차조임 토크(단위 : <code>N\cdot m</code>)</caption><tbody><tr> <td> 고장력볼트의 호칭 </td> <td> 1차조임 토크 </td></tr><tr> <td> M16 M20, M22 M24 M27 M30 </td> <td> 약 100 약 150 약 200 약 300 약 400 </td></tr></tbody></table>
 
 <img src="../../assets/61482d48d86e1e7bfd4076dabd9739255dcef1b697e45d0aba477ba39426cb7f.png" alt="KCSC image">
 
