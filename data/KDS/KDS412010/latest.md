@@ -692,7 +692,9 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ① 접합부 그라우트의 전단강도는 식 (4.4-1)에 따라야 한다.
 
-<img src="../../assets/906a071051efd1fa5c19c94e6cd29df4e528b3e36da8c8caff13c5f0af7f69fb.gif" alt="KCSC image">              (4.4-1)
+$$
+\phi V_{cj} = \phi v_c t_{g1} L_v \tag{4.4-1}
+$$
 
 <img src="../../assets/7bd05eaab73a0f4f6bf818e0bb2a90cc8a8895785085cb28e7c1e787006d36ee.gif" alt="KCSC image">
 
@@ -700,9 +702,13 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ② 전단키의 전단강도는 식 (4.4-2)와 식 (4.4-3)에 의해 계산된 값 중에서 작은 값으로 한다.
 
-<img src="../../assets/8b91609204b3d4f533e4887b8a0cf3575702e81731edaf9466e7f72b2775f954.gif" alt="KCSC image">    (4.4-2)
+$$
+\phi V_{ck} = \phi (0.2) f_g A_{vg} n \le \phi 5.5 A_{vg} n \tag{4.4-2}
+$$
 
-<img src="../../assets/f7e280cc060017d6b0a3227878815ba37a74685c46fde3ae24e356fd1d813e1f.gif" alt="KCSC image">   (4.4-3)
+$$
+\phi V_{ck} = \phi (0.2) f_{cw} A_{vw} n \le \phi 5.5 A_{vw} n \tag{4.4-3}
+$$
 
 <img src="../../assets/a046536632e46c1cb125f4b8dc45bfc0acdc65169969bb6fc44eea5b99a0bb6b.gif" alt="KCSC image">, <img src="../../assets/b5e3691ecac9a54dfeb1c752b47e43f5f7e19b87fa5022e52e52eb52247a5c3c.gif" alt="KCSC image">
 
@@ -710,7 +716,9 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ③ 전단키 지압강도는 식 (4.4-4)에 따른다.
 
-<img src="../../assets/e9123b7258249dc5148c1062c66acbc83edec6bd2afa31342de929ab96f81c45.gif" alt="KCSC image">                (4.4-4)
+$$
+\phi P_{cj} = \phi (0.85) f_u A_c n \tag{4.4-4}
+$$
 
 <img src="../../assets/6a5bd16537ae81d6263b39bee2f2091100f167a53146249ee34ffdbfc5306fcb.gif" alt="KCSC image">
 
@@ -730,21 +738,29 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ① 중실 바닥판 또는 중공 부분이 그라우트된 바닥판으로 구성된 수평접합부의 지지력은 접합형태에 따라 다음 식으로 산정한다.
 
-<img src="../../assets/b52be429dc6a13c42413253dbaafb25c22dc914264a560c586e822a791fa3378.gif" alt="KCSC image">                   (4.4-5)
+$$
+P_u \le \phi P_{nh} \tag{4.4-5}
+$$
 
 가. 내벽의 접합 (바닥판이 양쪽에 있을 때)
 
-<img src="../../assets/9f232dd027aba7aaa84790107df9e2bc93160029d1c7d8c293737a7fa6ea9714.gif" alt="KCSC image">          (4.4-6)
+$$
+\phi P_{nh} = \phi \frac{t_{gh} L_h}{K} f_u C R_e \tag{4.4-6}
+$$
 
 <img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
 
 나. 외벽의 접합 (바닥판이 한쪽에만 있을 때)
 
-<img src="../../assets/2a0f94fffe93fad4af6ae7c9bf195885cea4d915dc057cdbcf265ac1b9633b0f.gif" alt="KCSC image">           (4.4-7)
+$$
+\phi P_{nh} = \phi t_g L_h f_u C R_e \tag{4.4-7}
+$$
 
 ② 중공 부분이 그라우트 되지 않은 바닥판으로 구성된 수평접합부의 지지력은 다음 식으로 산정한다.
 
-<img src="../../assets/fb0fb832970055c2ed9c00b92760b72071afbe4703d5abba7e925bf4f30aad4c.gif" alt="KCSC image">         (4.4-8)
+$$
+\phi P_{nh} = \phi (0.85) A_e f_{cs} R_e \tag{4.4-8}
+$$
 
 <img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
 
@@ -752,7 +768,9 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ① 중실 바닥판 및 속빈 바닥판의 코어에 벽판의 벽면보다 그라우트가 25mm 이상 채워져 있을 때,
 
-<img src="../../assets/274391c88f83dfddff12bb09bb3720d6e394ed2a815f470d48c8fdd90b24bc11.gif" alt="KCSC image">            (4.4-9)
+$$
+C = \kappa \sqrt{\frac{17.5}{f_a}} \ge 1.0 \tag{4.4-9}
+$$
 
 여기서, <img src="../../assets/b83e2ee38fd037b8fe013c5fe0e32514678b1fc1286a7f8badfcc7e1de9dc252.gif" alt="KCSC image">는 1.4 (양쪽에 바닥판이 있을 때), 1.2 (한쪽에 바닥판이 있을 때)
 
@@ -760,9 +778,13 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 그라우트 설계기준 강도 <img src="../../assets/335342106083534b047abadd19139ba090373598071b9507dd61bcd60b76ab10.gif" alt="KCSC image">는 그라우트의 압축강도 <img src="../../assets/5bec006960d8de197d0d649199777648f4d079417864aa3745ad0c42217d433d.gif" alt="KCSC image"> 또는 벽체 콘크리트의 압축강도 <img src="../../assets/befb90d4dab6558f4904ecfdc3ee7e7e30df133e5764ac1d66ebfa6181497fc8.gif" alt="KCSC image">중 작은 값으로 한다. 다만 벽판 상하단에 쪼갬 보강철근이 없거나 또는 중공 바닥판 일 때에는 <img src="../../assets/7bd1e1c59de15bdefb2d46cc5fb7c557cffe71159170648ad0d8ecbfc5e5cb13.gif" alt="KCSC image">이하로 한다. 어떤 경우든 <img src="../../assets/3eb60f87485e8075c0712913bd1d3ee6ce7855f05ecdbe8ea5a49ff67dc5d494.gif" alt="KCSC image">을 초과할 수 없다.
 
-<img src="../../assets/862c552fd17705c9c66ff50fd961cb3612d4118229bae80cd0472119223df40e.gif" alt="KCSC image">          (4.4-10)
+$$
+K = 0.85 + \left( \frac{f_a - 17.5}{350} \right) \tag{4.4-10}
+$$
 
-<img src="../../assets/37f4f48a051066c3eef7ecc52792c9a5c47c4213bc2ae98c53d8e6e0c7a31021.gif" alt="KCSC image">                  (4.4-11)
+$$
+R_e = 1 - \frac{2e}{t_w} \tag{4.4-11}
+$$
 
 실험, 기타 연구 등에 의하여 그 성능이 확인된 경우에는 별도의 확인된 식을 사용할 수 있다.
 
@@ -944,17 +966,23 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 <img src="../../assets/b9c9013277dc333c3e9a3ccb3e98132c7ed6e8e770537b95fc88c38e9b73bca7.gif" alt="KCSC image">인 벽체
 
-<img src="../../assets/eac111b11c8c03b116685a4598b2bcd1732a0db5a25a46ffa89ae4771bb1ab3c.gif" alt="KCSC image">     (4.6-1)
+$$
+0.9\% \le 0.8 \left( \frac{h_w}{l_w} \right) + 0.5 \le 1.3\% \tag{4.6-1}
+$$
 
 <img src="../../assets/753d5a71d07cb17bad455c4197f772d3681402490196c7f7494e4bb00ac18c05.gif" alt="KCSC image">인 벽체
 
-<img src="../../assets/736d58dfdec62c26fceae70f65b8e1c90eea70a0501f517a301bb399c774232a.gif" alt="KCSC image">     (4.6-2)
+$$
+1.3\% < 0.1 \left( \frac{h_w}{l_w} \right) + 1.2 \le 1.5\% \tag{4.6-2}
+$$
 
 라. 특수구조벽체:
 
 <img src="../../assets/24c22c6f3f8fd0d854934cf2a1074e316a93cc2229036ccedb510888a103114d.gif" alt="KCSC image">인 벽체
 
-<img src="../../assets/666c3d7bbac6f2ba5f5d7ecc2173b2d47e29ceaefd3ca6365a7f7c249d6770fd.gif" alt="KCSC image">    (4.6-3)
+$$
+0.9\% \le 0.8 \left( \frac{h_w}{l_w} \right) + 0.5 \le 3.0\% \tag{4.6-3}
+$$
 
 (3) 중간모멘트골조와 특수모멘트골조는 다음 성능조건을 만족하여야 한다.
 
@@ -1128,7 +1156,9 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 (3) 각 층 격막의 설계지진력은 KDS 41 17 00에 따라 산정하여야 한다. 단, 각 층 격막의 설계지진력은 식 (4.7-1)보다 클 필요는 없다.
 
-<img src="../../assets/669abf645726602e398d07b446141eee454420ee9d5661f0293abfdaad356645.gif" alt="KCSC image">     (4.7-1)
+$$
+F_{px} = 0.4 S_{DS} I_E w_{px} \tag{4.7-1}
+$$
 
 (4) 현장치기 복합-덧침 슬래브 격막이 지진력을 전달하는 경우 두께가 50mm 이상이어야 한다. 복합 작용을 하지 않는 덧침 콘크리트가 구조 격막으로서 지진력을 전달하는 경우 덧침 콘크리트 두께가 65mm 이상이어야 한다.
 

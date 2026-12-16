@@ -128,7 +128,9 @@ KDS 34 70 25, KDS 34 70 30을 따른다.
 
 ② 잔디의 파종량은 다음의 계산식으로 구한다.
 
-<img src="../../assets/6924b45c0fb6c077918a2cf8c89ad416931e28898cc50eccca5df1c86f86a3a4.gif" alt="KCSC image">                     (4.2-1)
+$$
+W = \frac{G}{S \cdot P \cdot B} \tag{4.2-1}
+$$
 
 식에서, <img src="../../assets/7a6062f24496a2849512d24eb539f69b4385cfd282e9bec38c6f990d822243fa.gif" alt="KCSC image"> : 파종량(g/m²)
 
