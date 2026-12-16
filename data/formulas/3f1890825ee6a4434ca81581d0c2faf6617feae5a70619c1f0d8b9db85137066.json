@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_l = \\left( \\frac{0.85}{1 - \\frac{f_{bu}}{F_{cr}}} \\right) f_{l1} \\ge f_{l1}"
+}

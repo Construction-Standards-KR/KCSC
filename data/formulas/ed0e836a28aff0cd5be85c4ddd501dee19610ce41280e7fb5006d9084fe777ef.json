@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_b = 1 - \\left( \\frac{a_{wc}}{1200 + 300 a_{wc}} \\right) \\left( \\frac{2 D_c}{t_w} - \\lambda_{rw} \\right) \\le 1.0"
+}

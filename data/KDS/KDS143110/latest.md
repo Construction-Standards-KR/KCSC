@@ -1484,7 +1484,9 @@ $$
 
 여기서,
 
-<img src="../../assets/8433c916bac4520a5d5b3dcddd150ffe57c6018e77e19b7f076fe649be96bbcf.gif" alt="KCSC image">  (4.3-74)
+$$
+F_{cr} = \frac{1.9 E C_b}{\frac{L_b d}{t^2}} \tag{4.3-74}
+$$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 휨축과 평행한 방향의 강봉단면의 폭(mm)
 
@@ -1500,23 +1502,31 @@ $$
 
 이 조항은 단일ㄱ형강을 제외한 모든 비대칭 단면에 적용한다. 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 항복강도(소성모멘트), 횡비틀림좌굴강도 및 국부좌굴강도의 한계상태 중 최솟값으로 한다.
 
-<img src="../../assets/60e69970cda44a81ecd0bfa6c2aa4b0d7f7a7315b15f320054fac347b3c7ded9.gif" alt="KCSC image">                        (4.3-75)
+$$
+M_n = F_n S \tag{4.3-75}
+$$
 
 여기서, <img src="../../assets/b5faddd99683924f613f9939d3c812c68a3895b1603f59db9b72ba6ce4342e4e.gif" alt="KCSC image"> : 휨축에 대한 탄성단면계수 중 최솟값(mm3)
 
 (1) 항복강도
 
-<img src="../../assets/f0d492d6e656c99a233e9ac259baba67ba24e2b155e4f792d6963c89fa85edc0.gif" alt="KCSC image">                         (4.3-76)
+$$
+F_n = F_y \tag{4.3-76}
+$$
 
 (2) 횡비틀림좌굴강도
 
-<img src="../../assets/65c7a91ce7397448dc5bbbc7fc6b6159fd6b2a6caae0e759490716553d943c63.gif" alt="KCSC image">                      (4.3-77)
+$$
+F_n = F_{cr} \le F_y \tag{4.3-77}
+$$
 
 여기서, <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : 해석으로부터 산정된 좌굴응력(MPa)
 
 (3) 국부좌굴강도
 
-<img src="../../assets/65c7a91ce7397448dc5bbbc7fc6b6159fd6b2a6caae0e759490716553d943c63.gif" alt="KCSC image">                      (4.3-78)
+$$
+F_n = F_{cr} \le F_y \tag{4.3-78}
+$$
 
 여기서, <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : 해석으로부터 산정된 좌굴응력(MPa)
 
@@ -1530,7 +1540,9 @@ $$
 
 ②  <img src="../../assets/af9b6032c8525f3efd8737c0b6ec180ac9e0a6620d5bdc40f0c025dcbb440d10.gif" alt="KCSC image">의 경우, 인장플랜지에 구멍이 있는 위치에서의 공칭휨강도는 다음의 값을 초과할 수 없다.
 
-<img src="../../assets/7a8f4fedfbb5fcc05666102ecd79bd28a76725cf5c5bd1de11f4c97fb8237b7f.gif" alt="KCSC image">                     (4.3-79)
+$$
+M_n = \frac{F_u A_{fn}}{A_{fg}} S_x \tag{4.3-79}
+$$
 
 여기서, <img src="../../assets/8d0a024a9fe97ceb65091609eae9173a36249f7994b0fdc2661e5b64a698a312.gif" alt="KCSC image"> : 4.1.2.1에 따라 산정된 인장플랜지의 총단면적(mm2)
 
@@ -1548,7 +1560,9 @@ $$
 
 1축대칭 H형강 부재는 다음 사항을 만족해야 한다.
 
-<img src="../../assets/1492144181156277692f5648695579214153bf15fa37e291d76771574cb70995.gif" alt="KCSC image">                     (4.3-80)
+$$
+0.1 \le \frac{I_{yc}}{I_y} \le 0.9 \tag{4.3-80}
+$$
 
 여기서,  <img src="../../assets/66a5c9e58e7c70f6d0086869e2e37732b714f44aeff8e9232a74199748a5fc73.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축에 대한 압축플랜지의 단면2차모멘트 또는 복곡률의 경우 압축플랜지 중
 
@@ -1560,11 +1574,15 @@ $$
 
 ① <img src="../../assets/59954c8305e21ba448019b70540b5bfee770167a7ba88b29163c03a7556d4da0.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/6713e189f6068d8154ec25309f5e4126e3b506c15680a8d717834b82226418c9.gif" alt="KCSC image">                   (4.3-81)
+$$
+\left(\frac{h}{t_w}\right)_{max} = 12 \sqrt{\frac{E}{F_y}} \tag{4.3-81}
+$$
 
 ② <img src="../../assets/5503953dff141567e499711b491f0d0c58562dc6f18cccc69d6c6c0316f61ac7.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/3d4540319c61d3e4bea55e0d691fa37d8f57631ad8a571dd36a7ac673b758a53.gif" alt="KCSC image">                     (4.3-82)
+$$
+\left(\frac{h}{t_w}\right)_{max} = \frac{0.4 E}{F_y} \tag{4.3-82}
+$$
 
 여기서, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 수직보강재의 순간격(mm)
 
@@ -1620,7 +1638,9 @@ $$
 
 ②   웨브의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 전단항복과 전단좌굴의 한계상태에 따라 다음과 같이 산정한다.
 
-<img src="../../assets/c32bf5a335b4018baef6df63ae521117d694d4d971a1712b431345a64da6a65e.gif" alt="KCSC image">                     (4.3-85)
+$$
+V_n = 0.6 F_y A_w C_v \tag{4.3-85}
+$$
 
 여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브의 단면적(mm2)
 
@@ -1630,15 +1650,21 @@ $$
 
 (가) <img src="../../assets/9f8f1e0812ee446c944b6ddbf39b24d4ebdc7b3811f87390d8bf66e3ffa39f02.gif" alt="KCSC image">  일 때
 
-<img src="../../assets/92f52dcbc22066505edfcc17d077a92cc013e663195fcee2f5b1f68d201de9bd.gif" alt="KCSC image">                         (4.3-86)
+$$
+C_v = 1.0 \tag{4.3-86}
+$$
 
 (나) <img src="../../assets/e54485520b7e446af1fc195e1c8f703cb5ee8c4761cfc8e7d0f89b7e9c81563c.gif" alt="KCSC image">   일 때
 
-<img src="../../assets/3dd1f7599ac160cad8b42c7b2acb1eee2029c50c8be09b7a95a3897a7e380d44.gif" alt="KCSC image">                   (4.3-87)
+$$
+C_v = \frac{1.10 \sqrt{k_v E / F_y}}{h / t_w} \tag{4.3-87}
+$$
 
 (다) <img src="../../assets/332d5fbf742be3f1222d64e09961f840da76ad510beeadd5aed0fc0bbaf99381.gif" alt="KCSC image">  일 때
 
-<img src="../../assets/673d7601b675e8cbb5648a10338cd4741ceb11645bfc5ec07aef00f6256aed58.gif" alt="KCSC image">                      (4.3-88)
+$$
+C_v = \frac{1.51 E k_v}{(h / t_w)^2 F_y} \tag{4.3-88}
+$$
 
 여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 부재 전체춤(깊이) <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">와 웨브의 두께 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">의 곱(mm2)
 
@@ -1654,25 +1680,33 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 (가)  <img src="../../assets/b2b2baff98396369e5ef5568c199063bdcd196a42a11f5e6f3e937b279e6084c.gif" alt="KCSC image">인 수직보강재가 없는 웨브
 
-<img src="../../assets/2361586519377db95378c538e60bac9070e726e517271ba22f0a4f4e4af2a5a8.gif" alt="KCSC image">                          (4.3-89)
+$$
+k_v = 5 \tag{4.3-89}
+$$
 
 다만,  T형강 스템의 경우
 
-<img src="../../assets/823038ef5ab776aed70ef2f246c432251e4780c4daa3b41e91bb0cbf9b8fe20f.gif" alt="KCSC image">                         (4.3-90)
+$$
+k_v = 1.2 \tag{4.3-90}
+$$
 
 (나) 수직보강된 웨브
 
-<img src="../../assets/609a51f7b8a254fe2607c94c80ddd2539647468f5aa925dafcabfa99aa99945e.gif" alt="KCSC image">                     (4.3-91)
+$$
+k_v = 5 + \frac{5}{(a/h)^2} \tag{4.3-91}
+$$
 
 다만, <img src="../../assets/1c2d1eb5a83b48c259a285175a83fe2e8a298356f2e769ac3191b3a493da95b9.gif" alt="KCSC image"> 또는 <img src="../../assets/11dc61ced304632a71e33070113582446fb68d6262ff226612fc5e3d732c29ae.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/2361586519377db95378c538e60bac9070e726e517271ba22f0a4f4e4af2a5a8.gif" alt="KCSC image">                          (4.3-92)
+$$
+k_v = 5 \tag{4.3-92}
+$$
 
 여기서, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 수직보강재의 순간격(mm)
 
 (2) 수직보강재
 
-①<img src="../../assets/62c0d974eb8579dffeeb7b09e85277b72d07f631db2d8aeacd034579521a8237.gif" alt="KCSC image">이거나 계수하중에 의한 구조해석으로 결정된 소요전단강도가 4.3.2.1.2.2(1)의 <img src="../../assets/2361586519377db95378c538e60bac9070e726e517271ba22f0a4f4e4af2a5a8.gif" alt="KCSC image">를 적용하여 산정한 전단강도 이하일 때 수직보강재는 필요하지 않다.
+①<img src="../../assets/62c0d974eb8579dffeeb7b09e85277b72d07f631db2d8aeacd034579521a8237.gif" alt="KCSC image">이거나 계수하중에 의한 구조해석으로 결정된 소요전단강도가 4.3.2.1.2.2(1)의 $`k_v = 5`$를 적용하여 산정한 전단강도 이하일 때 수직보강재는 필요하지 않다.
 
 ②  양면 보강재의 경우 웨브 중심축에 대한 단면2차모멘트와 단일 보강재의 경우 웨브판과 보강재의 접합면에 대한 단면2차모멘트는 <img src="../../assets/d4ecc1667b20e4c935e959c71b886ea41ae2f974da984b110c9f4330635f63c4.gif" alt="KCSC image"> 이상이어야 한다.
 
@@ -1718,11 +1752,15 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 ① <img src="../../assets/3a88296da96bb1ad1a3dd68682470ac7538c3693dde03bff53beacad403fb3e1.gif" alt="KCSC image"> 인 경우
 
-<img src="../../assets/148da6c992c61908631148bf4a84c86e2c3dd64c2022cdb819b88ae53510c2a9.gif" alt="KCSC image">                     (4.3-94)
+$$
+V_n = 0.6 F_{yw} A_w \tag{4.3-94}
+$$
 
 ② <img src="../../assets/3d427463be6d4d8c9b8dd74fba096c6da925a221b58b8509f9e8d9adc68a32ee.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/c7749da582d2f29538cebbc614f992645aa2e4bc6655eed8541157728533adf6.gif" alt="KCSC image">          (4.3-95)
+$$
+V_n = 0.6 F_{yw} A_w \left( C_v + \frac{1 - C_v}{1.15 \sqrt{1 + (a/h)^2}} \right) \tag{4.3-95}
+$$
 
 여기서, <img src="../../assets/2a66a476d6ee38378d071b0003cc1d941716a8a9c9989e0ccab8c4ac004e5eca.gif" alt="KCSC image"> : 웨브 전단항복응력에 대한 선형좌굴이론에 따른 웨브 임계응력의 비율을 나타내는  정수로써 4.3.2.1.2.2(1)에 따라 산정한 값
 
@@ -1762,7 +1800,7 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 ###### 4.3.2.1.2.4 단일ㄱ형강
 
-(1) 단일ㄱ형강 다리의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 식 (4.3-85)로 산정한다. 이 식에서 <img src="../../assets/92f52dcbc22066505edfcc17d077a92cc013e663195fcee2f5b1f68d201de9bd.gif" alt="KCSC image">, <img src="../../assets/da39578c260f09ce9632d373800785ad73bc1d6ada73c3d8402a27f0478b58e1.gif" alt="KCSC image"> (mm2), <img src="../../assets/d748adc1eec48a6d5ee3b6057f1d026e3eabf9cefec0cd55e20b5a6cd5aeaca0.gif" alt="KCSC image">를 적용한다. 여기서, <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">는 전단력을 저항하는 ㄱ형강 다리의 폭 (mm)이고 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 다리의 두께 (mm)이다.
+(1) 단일ㄱ형강 다리의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 식 (4.3-85)로 산정한다. 이 식에서 $`C_v = 1.0`$, <img src="../../assets/da39578c260f09ce9632d373800785ad73bc1d6ada73c3d8402a27f0478b58e1.gif" alt="KCSC image"> (mm2), <img src="../../assets/d748adc1eec48a6d5ee3b6057f1d026e3eabf9cefec0cd55e20b5a6cd5aeaca0.gif" alt="KCSC image">를 적용한다. 여기서, <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">는 전단력을 저항하는 ㄱ형강 다리의 폭 (mm)이고 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 다리의 두께 (mm)이다.
 
 ###### 4.3.2.1.2.5 각형강관 및 상자형단면
 
@@ -1774,13 +1812,19 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 (1) 원형강관의 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 전단항복 및 전단좌굴의 한계상태에 따라 다음과 같이 산정한다.
 
-<img src="../../assets/1df75111d125b338118930dfd3f59b585ee031a2d012acf415fba75083c7e989.gif" alt="KCSC image">                      (4.3-98)
+$$
+V_n = F_{cr} A_g / 2 \tag{4.3-98}
+$$
 
 (2) 여기서,<img src="../../assets/2af409a0c10633a561f735e242f85231fb64de90f4f490276c1a752249426d50.gif" alt="KCSC image">은 다음 중 큰 값을 사용하되 <img src="../../assets/87c9114be66e20e8f45b4b87145fc0ab880d0652f42bd6368f806060ebab107b.gif" alt="KCSC image">를 초과해서는 안 된다.
 
-<img src="../../assets/3d3b8b0ddc539f0a276307519b8c33476f24fbe0ab5c7a469ddd9eb3944a48d5.gif" alt="KCSC image">                    (4.3-99)
+$$
+F_{cr} = \frac{1.60E}{\sqrt{\frac{L_v}{D}}\left(\frac{D}{t}\right)^{\frac{5}{4}}} \tag{4.3-99}
+$$
 
-<img src="../../assets/7ea5cc2d2422bb4ce777a9885138321556806f8df40389ecd69cde7c331df393.gif" alt="KCSC image">                     (4.3-100)
+$$
+F_{cr} = \frac{0.78E}{\left(\frac{D}{t}\right)^{\frac{3}{2}}} \tag{4.3-100}
+$$
 
 여기서, <img src="../../assets/9e97fd33a2f8f7b1a3f01350be02615ecc90c3622c46e6d8f91f5c698a40cd73.gif" alt="KCSC image"> : 강관의 전단면적(mm2)
 
@@ -1792,7 +1836,7 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 ###### 4.3.2.1.2.7 약축에 대해 전단이 작용하는 1축 또는 2축대칭 단면
 
-(1) 약축에 하중이 작용하는 1축 또는 2축대칭 단면의 각 저항요소에 대한 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 식 (4.3-85)와 4.3.2.1.2.2(1)②나.에 따라 산정한다. 단, <img src="../../assets/d9098ee8303df732fb5818cffd8a815b8c6a655a699b7255df0f39468e07c2d8.gif" alt="KCSC image">(mm2) 및 <img src="../../assets/823038ef5ab776aed70ef2f246c432251e4780c4daa3b41e91bb0cbf9b8fe20f.gif" alt="KCSC image">이다.
+(1) 약축에 하중이 작용하는 1축 또는 2축대칭 단면의 각 저항요소에 대한 공칭전단강도 <img src="../../assets/2dc389f40b404d50825952ec2898aa93bba635f1171530dd8a41610e65eb992b.gif" alt="KCSC image">은 식 (4.3-85)와 4.3.2.1.2.2(1)②나.에 따라 산정한다. 단, <img src="../../assets/d9098ee8303df732fb5818cffd8a815b8c6a655a699b7255df0f39468e07c2d8.gif" alt="KCSC image">(mm2) 및 $`k_v = 1.2`$이다.
 
 ###### 4.3.2.1.2.8 웨브에 구멍이 있는 보
 
@@ -1846,7 +1890,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 탄성계수비는 다음과 같이 계산한다.
 
-<img src="../../assets/a3858e136931ca00d39eee867757eb47bb54c8827b875339f5f28ec81c2a9954.gif" alt="KCSC image">                        (4.3-107)
+$$
+n = \frac{E}{E_c} \tag{4.3-107}
+$$
 
 여기서,  <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image"> : 콘크리트의 탄성계수 (MPa)
 
@@ -1916,15 +1962,21 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 연속적으로 횡지지된 플랜지의 횡방향 휨응력은 0으로 한다. 불연속적으로 횡지지된 플랜지의 횡방향 휨응력은 구조해석으로 구해야 하고 다음을 만족해야 한다.
 
-<img src="../../assets/fb39984c3f5a95482b10465be99de1407e4ed0c00150fc72f8161d665f4ecc50.gif" alt="KCSC image">                      (4.3-108)
+$$
+f_1 \le 0.6 F_{yf} \tag{4.3-108}
+$$
 
 다음을 만족할 경우 불연속적으로 횡지지된 압축플랜지의 횡방향 휨응력 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">은 1차탄성해석으로부터 직접 구할 수 있다.
 
-<img src="../../assets/dcaeb98cb9d5e825df01fdd3940a097144c330709f98377c714e5b7beafd5541.gif" alt="KCSC image">                 (4.3-109)
+$$
+L_b \le 1.2 L_p \sqrt{\frac{C_b R_b}{f_{bu} / F_{yc}}} \tag{4.3-109}
+$$
 
 또는
 
-<img src="../../assets/7209caa0fd75c60cc93a1fdad4c79409887ba569dfdb16fe5dc2c501b8a6c3f1.gif" alt="KCSC image">                 (4.3-110)
+$$
+L_b \le 1.2 L_p \sqrt{\frac{C_b R_b}{M_u / M_{yc}}} \tag{4.3-110}
+$$
 
 여기서, <img src="../../assets/e1d27536b4af26f09971d8d376d27a038798972d4676befb301518db1b6d3d20.gif" alt="KCSC image"> : 4.3.3.1.8.2(3) 또는 부록 A.3.3에 규정된 모멘트구배 보정계수
 
@@ -1942,11 +1994,15 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 식 (4.3-109) 또는 식 (4.3-110)을 만족하지 않는 경우에는 2차 탄성해석으로 압축플랜지 횡방향 휨응력을 구해야 한다. 엄밀 2차탄성해석을 하지 않고 근사적으로 1차 탄성해석값을 다음과 같이 확대시켜 2차 횡방향 응력을 구할 수 있다.
 
-<img src="../../assets/3f1890825ee6a4434ca81581d0c2faf6617feae5a70619c1f0d8b9db85137066.gif" alt="KCSC image">                (4.3-111)
+$$
+f_l = \left( \frac{0.85}{1 - \frac{f_{bu}}{F_{cr}}} \right) f_{l1} \ge f_{l1} \tag{4.3-111}
+$$
 
 또는
 
-<img src="../../assets/b1e149739f3a8a4cc467a41c23a664fc08fa8376ed472bfbeaadc9983a5f5c39.gif" alt="KCSC image">               (4.3-112)
+$$
+f_l = \left( \frac{0.85}{1 - \frac{M_u}{F_{cr} S_{xc}}} \right) f_{l1} \ge f_{l1} \tag{4.3-112}
+$$
 
 여기서, <img src="../../assets/4e9754c3b1af2d39b9609dddd08e3da8f98476d2211e7c9551e4c1fd348eb374.gif" alt="KCSC image"> : 고려 대상 플랜지의 횡방향 휨을 고려하지 않고 전체 비지지길이 내에서 발생하는 압축응력 중 가장 큰 값 (MPa)
 
@@ -1968,7 +2024,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 (1) 강도한계상태 또는 시공성에 대하여 휨부재를 검토할 때 인장플랜지에 구멍이 있는 모든 단면은 다음의 추가적인 요구조건을 만족해야 한다.
 
-<img src="../../assets/be3d8a01558fd6563750a137dea34d7e0c59b101e09d17017fda49f33867edea.gif" alt="KCSC image">                 (4.3-113)
+$$
+f_t \le 0.84 \left( \frac{A_n}{A_g} \right) F_u \le F_{yt} \tag{4.3-113}
+$$
 
 여기서, <img src="../../assets/335356e499bcdde90eff0090d65f92d052c689ae9dfd96b689925acb78d20f47.gif" alt="KCSC image"> : 인장플랜지의 순단면적 (mm2)
 
@@ -1984,11 +2042,15 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 공칭휨좌굴강도는 다음과 같이 구한다.
 
-<img src="../../assets/8df4e36c9bd119983abf1c8c36564c1b1188b504ee50592ca2a8d044fba7f083.gif" alt="KCSC image">                    (4.3-114)
+$$
+F_{crw} = \frac{0.9 E k}{(D / t_w)^2} \tag{4.3-114}
+$$
 
 그러나 <img src="../../assets/a1e4d11acef418dd9135fe92fda7e2adc71dee76508d7cc3cd66b419e441998a.gif" alt="KCSC image">와 <img src="../../assets/baf1985b57d6b16edcc49f2359a705c3346e491074f9ba164cb6133089ef9123.gif" alt="KCSC image"> 중 작은 값을 초과해서는 안 된다. 여기서 휨좌굴계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 다음 식으로 구한다.
 
-<img src="../../assets/2ef7f472922601cb4af1e2996c94d27a479a67fd4314556f583de7f3d5c24092.gif" alt="KCSC image">                     (4.3-115)
+$$
+k = \frac{9}{(D_c / D)^2} \tag{4.3-115}
+$$
 
 여기서, <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image"> : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image">는 부록 B.3.1을 적용하여 구할 수 있다.
 
@@ -2002,11 +2064,15 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 ① <img src="../../assets/51c564235c9ac818831e3d5117aecedec3b2ce1ffb4248ef394eded47df17dd6.gif" alt="KCSC image"> 인 경우 :
 
-<img src="../../assets/eddd69b16906404db9d638e1e0a795ca09b4346b55274e99fbbc7c87a127df6f.gif" alt="KCSC image">                 (4.3-116)
+$$
+k = \frac{5.17}{(d_s / D)^2} \ge \frac{9}{(D_c / D)^2} \tag{4.3-116}
+$$
 
 ② <img src="../../assets/1d8b180a82c856869c2fb66d3b38d83d240b8f6f60467416d1c83741de49a140.gif" alt="KCSC image"> 인 경우 :
 
-<img src="../../assets/e2fd5e9ac7800ea810da072db2ffb61418e32709261537ab0a9093e9aa602078.gif" alt="KCSC image">                    (4.3-117)
+$$
+k = \frac{11.64}{\left( \frac{D_c - d_s}{D} \right)^2} \tag{4.3-117}
+$$
 
 여기서,  <img src="../../assets/8e35c1edf8e7db68a4f7623ef05f178c7e4f5f9696b9a4f303984684b9c59691.gif" alt="KCSC image"> : 종방향 수평보강재 중심선과 압축플랜지 안쪽 면 사이의 거리 (mm)
 
@@ -2018,7 +2084,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 압연, 균질 조립단면과 웨브강도가 양측 플랜지강도보다 큰 경우 Rh는 1.0을 사용한다. 그렇지 않으면 다른 합리적인 해석 대신 하이브리드 단면의 플랜지 응력감소계수는 다음 식으로 구한다.
 
-<img src="../../assets/3846e41650e1832cfdebd9bc4ed70864cc6e9ed5d9037ca395aa4fe3b9b516c2.gif" alt="KCSC image">                  (4.3-118)
+$$
+R_h = \frac{12 + \beta (3\rho - \rho^3)}{12 + 2\beta} \tag{4.3-118}
+$$
 
 여기서,  <img src="../../assets/e770c0d3f1f285b429761a7becc1d52ece0e057c2ee32f40aa51eb824a3f4815.gif" alt="KCSC image">        (4.3-119)
 
@@ -2038,7 +2106,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 ② 웨브가 다음 식을 만족하는 경우,
 
-<img src="../../assets/8cab0361451354d7ca7d133ecd7e9f4dce02443882878cdf9cda8c6e1503f68c.gif" alt="KCSC image">                      (4.3-120)
+$$
+\frac{2 D_c}{t_w} \le \lambda_{rw} \tag{4.3-120}
+$$
 
 <img src="../../assets/8771151fd372354a45bdac6325bfc175d749f8fc7ade7eb3f63e3444bfdc0d92.gif" alt="KCSC image">는 1.0을 사용한다.
 
@@ -2046,11 +2116,15 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 웨브 유효폭을 고려한 변형률 적합 엄밀해석을 대신하여, 1개 또는 그 이상의 종방향 수평보강재가 설치되고 <img src="../../assets/651e4aae406a7270eb96c1df7d4445febaea135ee2ee2948d0992e1f508e50f2.gif" alt="KCSC image">를 만족하는 경우,
 
-<img src="../../assets/52a232704dff7e381938ee6aefec9cc597fa67d3e9861d14f4e76c1ea3c7d85b.gif" alt="KCSC image">        (4.3-121)
+$$
+R_b = 1.07 - 0.12 \frac{D_c}{D} - \frac{a_{wc}}{1200 + 300 a_{wc}} [ \frac{D}{t_w} - \lambda_{rwD} ] \le 1.0 \tag{4.3-121}
+$$
 
 그 외의 모든 경우
 
-<img src="../../assets/ed0e836a28aff0cd5be85c4ddd501dee19610ce41280e7fb5006d9084fe777ef.gif" alt="KCSC image">        (4.3-122)
+$$
+R_b = 1 - \left( \frac{a_{wc}}{1200 + 300 a_{wc}} \right) \left( \frac{2 D_c}{t_w} - \lambda_{rw} \right) \le 1.0 \tag{4.3-122}
+$$
 
 여기서,
 
@@ -2062,7 +2136,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 그 밖의 모든 경우,
 
-<img src="../../assets/30f8a1353d2559db0af00deae0679c87a7d9462a50c79b131b23e8ca959a9fd7.gif" alt="KCSC image">      (4.3-123b)
+$$
+4.6 \sqrt{\frac{E}{F_{yc}}} \le \lambda_{rw} = ( 3.1 + \frac{5.0}{a_{wc}} ) \sqrt{\frac{E}{F_{yc}}} \le 5.7 \sqrt{\frac{E}{F_{yc}}} \tag{4.3-123b}
+$$
 
 <img src="../../assets/d7aa7600964db612ae81825b777e1e24de7cc018ed2ab29fcbe409609708fe6e.gif" alt="KCSC image">는 <img src="../../assets/e35ada364649720e865fb22fa26c98149b86d321fb2ac3628771ddf3f76c0667.gif" alt="KCSC image">에 의해 표현되는 비조밀 웨브세장비에 관한 한계치를 의미하며, 다음과 같이 산정된다.
 
@@ -2332,7 +2408,9 @@ T형강의 경우, 전체 춤(깊이)(mm)
 
 나. 웨브가 비조밀단면 세장비 한계를 만족하며,
 
-<img src="../../assets/8cab0361451354d7ca7d133ecd7e9f4dce02443882878cdf9cda8c6e1503f68c.gif" alt="KCSC image">                      (4.3-144)
+$$
+\frac{2 D_c}{t_w} \le \lambda_{rw} \tag{4.3-144}
+$$
 
 그리고
 
