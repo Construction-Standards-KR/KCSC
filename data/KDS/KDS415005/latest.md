@@ -356,76 +356,76 @@ $`l_m`$   ：목재 주부재 내의 볼트길이, mm
 
 $`l_n`$   ：따냄의 길이, mm
 
-<img src="../../assets/2a32b8ca63554129244950ae5f1caa2f93578f59c6acc21704e3e7162653f8a0.gif" alt="KCSC image">   ：트러스플레이트의 길이, mm
+$`\tilde{l}_p`$   ：트러스플레이트의 길이, mm
 
-<img src="../../assets/a26687e25f00c688770adc0f70d04c473b092cfdd8b24da00a13ab161123a18d.gif" alt="KCSC image">   ：목재측면부재 내의 볼트길이의 합, mm
+$`\tilde{l}_s`$   ：목재측면부재 내의 볼트길이의 합, mm
 
-<img src="../../assets/81a2973e3177dd7a8afa4c91575bf0a20220dcac6261c4c959d910276ea96f80.gif" alt="KCSC image">   ：휨부재에서 횡방향지지가 없는 경간, mm
+$`\tilde{l}_u`$   ：휨부재에서 횡방향지지가 없는 경간, mm
 
-<img src="../../assets/cc5316297ff990d68c6726b310619d9d597ce34e9ede48581188313cacd6a994.gif" alt="KCSC image">：직사각형압축부재의 각 면(1면 및 2면)에 대한 횡방향지지거리, mm
+$`l_1, l_2`$：직사각형압축부재의 각 면(1면 및 2면)에 대한 횡방향지지거리, mm
 
-<img src="../../assets/695c12c5ec5923a64bf6a5808f0674a38631367746683ffde6004e9ed5dd78bd.gif" alt="KCSC image">：목질판재에 대한 기준 및 설계 허용응력, MPa
+$`_{L}F, _{L}F'`$：목질판재에 대한 기준 및 설계 허용응력, MPa
 
-<img src="../../assets/618cbad9883134c6ea477881e7bdd5b7be79a1dd9762f7ac0856497039c70486.gif" alt="KCSC image">：목질판재에 대한 기준 및 설계 허용층전단응력, MPa
+$`_{L}F_r, _{L}F_r'`$：목질판재에 대한 기준 및 설계 허용층전단응력, MPa
 
-<img src="../../assets/7954d80075e3370e9c9e3f610131411b1681a48681418cf5e01953a653b4ddd8.gif" alt="KCSC image">：목질판재에 대한 기준 및 설계 허용휨응력, MPa
+$`_{L}F_b, _{L}F_b'`$：목질판재에 대한 기준 및 설계 허용휨응력, MPa
 
-<img src="../../assets/84c3fa83ecdca234fc84a589ba2779480b8b3c2aefc79e78413c3c32ac334402.gif" alt="KCSC image">：목질판재에 대한 기준 및 설계 허용압축응력, MPa
+$`_{L}F_c, _{L}F_c'`$：목질판재에 대한 기준 및 설계 허용압축응력, MPa
 
-<img src="../../assets/4ff95b3bc7f110ce78fb1127059f71e2206f4d81f002de7df732ff499698c3b0.gif" alt="KCSC image">：목질판재에 대한 기준 및 설계 허용인장응력, MPa
+$`_{L}F_{\ddagger}, _{L}F_{\ddagger}'`$：목질판재에 대한 기준 및 설계 허용인장응력, MPa
 
-<img src="../../assets/ae4aa2b0f6edc85032eb42620a2125e42c44b1f65c992c1e40f82453e9f1c15c.gif" alt="KCSC image">   ：최대휨모멘트, N·mm
+$`M`$   ：최대휨모멘트, N·mm
 
-<img src="../../assets/bdfd4f0cf672f76437b064bbf503ff6e1dfc1b157bfb4fc54b9363499f78a891.gif" alt="KCSC image"> ：목재의 함수율, %
+$`m-c.`$ ：목재의 함수율, %
 
-<img src="../../assets/110c0adec1cedc51d2b53ed93fc76e8de90f28e001933ab944ced49c952a34f4.gif" alt="KCSC image">   ：1열로 사용된 파스너의 수
+$`n`$   ：1열로 사용된 파스너의 수
 
-<img src="../../assets/a5af3ac7f36a5da3644824af866ada20b85dacc8df1f261c2e46a69f70a9ddb2.gif" alt="KCSC image">：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유경사방향의 기준 또는 설계 허용전단내력, N
+$`N, N'`$：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유경사방향의 기준 또는 설계 허용전단내력, N
 
-<img src="../../assets/4d9c543c42f786e2cbc70f203f08561da85868fc93bf72b12d5423d33f600990.gif" alt="KCSC image">   ：총집중하중 또는 총 축하중, N
+$`P`$   ：총집중하중 또는 총 축하중, N
 
-<img src="../../assets/cb32ef43e7f0e9759d709c2fd707af02606eafb3aaac3bc3f48607fa718d9914.gif" alt="KCSC image">   ：파스너의 목재에 대한 침입깊이, mm
+$`\mathfrak{p}`$   ：파스너의 목재에 대한 침입깊이, mm
 
-<img src="../../assets/f8c85539c6c7a41338298e387d2ce56942b7bb320c43242a83398363a97cab3a.gif" alt="KCSC image">：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유방향의 기준 또는 설계 허용전단내력, N
+$`P, P'`$：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유방향의 기준 또는 설계 허용전단내력, N
 
-<img src="../../assets/fd868c9d2cb5773a45b58eaad107b2f9439343bd52f345c2c7e6e3c1577a24ad.gif" alt="KCSC image">  ：현재의 응력에 저항하는 부재의 인장 및 압축 저항, N
+$`\mathfrak{P}_r`$  ：현재의 응력에 저항하는 부재의 인장 및 압축 저항, N
 
-<img src="../../assets/ec7c8262e41ffc250749db524f7f1eafaf0464565688eee2464071ac6d66a962.gif" alt="KCSC image">   ：중립축에 대한 단면1차모멘트, mm3
+$`Q`$   ：중립축에 대한 단면1차모멘트, mm3
 
-<img src="../../assets/524d2cf62374e860dfe8243cbedaf6f84c49903dd55ffa206397996dd75d6ed2.gif" alt="KCSC image">：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유직각방향의 기준 또는 설계 허용전단내력, N
+$`Q, Q'`$：단일 스프리트링 또는 전단플레이트 파스너에 대한 섬유직각방향의 기준 또는 설계 허용전단내력, N
 
-<img src="../../assets/c5236078d7db6a3028f50b27ad098e61fc5b638cb3e8bb7b5257f5ab5bf57caf.gif" alt="KCSC image">   ：곡률반경, mm
+$`\mathfrak{R}`$   ：곡률반경, mm
 
-<img src="../../assets/94c53a24d180d738f5297e445f7ba5d80965b7ee0569044b64b9cd12e042713b.gif" alt="KCSC image">    ：단면2차반경, mm
+$`\mathfrak{r}`$    ：단면2차반경, mm
 
-<img src="../../assets/dac1a1f7fd9e73ffa82645a8fdc918928fef4a6639f149561ad98be1eae31a2d.gif" alt="KCSC image">  ：휨부재의 세장비
+$`\mathfrak{R}_B`$  ：휨부재의 세장비
 
-<img src="../../assets/89812e3da7059a1f1cecd89150b6ceb831c8bdeb5e92ddd752f7a7cc137f32bc.gif" alt="KCSC image">   ：단면계수, mm3
+$`\mathfrak{S}`$   ：단면계수, mm3
 
-<img src="../../assets/94083a690e6d826c4cb00a7c49785a1dd352f233c4c95dbb85be8762ed815c49.gif" alt="KCSC image">   ：1열로 사용된 파스너의 중심간격, mm
+$`\mathfrak{s}`$   ：1열로 사용된 파스너의 중심간격, mm
 
-<img src="../../assets/65994b41813654d2814dc1c83c40753ba8d3b0c8304ade221765435b689721fa.gif" alt="KCSC image">   ：온도, ℃
+$`T`$   ：온도, ℃
 
-<img src="../../assets/be26717ae37edcae00b8d8d582f24a751d2286e6e3132ce960647303cb2a71ba.gif" alt="KCSC image">   ：두께, mm
+$`t`$   ：두께, mm
 
 $`\bar{v}`$   ：전단력, N
 
-<img src="../../assets/4c7a42800068f2975f1525f1229b78c4bec36920ac689891eb7e5f94d06a30ef.gif" alt="KCSC image">   ：전단벽의 윗면에 작용하는 설계하중에 의한 최대단위전단력, N/mm
+$`v`$   ：전단벽의 윗면에 작용하는 설계하중에 의한 최대단위전단력, N/mm
 
-<img src="../../assets/fbd910d75e32026a7eb73ae5bc2686c4aa0e4f82c54568d9e05ff1e50fe876f3.gif" alt="KCSC image">  ：총균등분포하중, N
+$`w`$  ：총균등분포하중, N
 
-<img src="../../assets/d79dadd657c2b62a45ddc673219a13ca0b4049ce0362964768deeb022933ccf5.gif" alt="KCSC image">：파스너에 대한 기준 또는 설계 못뽑기허용내력, N/mm
+$`w, w'`$：파스너에 대한 기준 또는 설계 못뽑기허용내력, N/mm
 
-<img src="../../assets/4bef0008e39b6c881d010bfc4878cb0f0a2e4b188495cd75c0cf9c8a5c75c0d0.gif" alt="KCSC image">：단일철물접합부에 대한 기준 및 설계 허용전단내력, N
+$`Z, Z'`$：단일철물접합부에 대한 기준 및 설계 허용전단내력, N
 
-<img src="../../assets/c8e40320e9b0805bc39096aa4a7a7b921420b88d3f0299d8fbda766a351a5957.gif" alt="KCSC image">：주부재는 섬유직각방향하중을 받고 측면부재는 섬유방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
+$`Z_{m_\perp}`$：주부재는 섬유직각방향하중을 받고 측면부재는 섬유방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
 
-<img src="../../assets/f6ebb542b48d366604ccc8f4318b6476dbff5560817a1623ecd163aa5373f28e.gif" alt="KCSC image"> ：주부재는 섬유방향하중을 받고 측면부재는 섬유직각방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
+$`Z_{s_\perp}`$ ：주부재는 섬유방향하중을 받고 측면부재는 섬유직각방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
 
-<img src="../../assets/c167ea05192e94766f37873094dc3fc3fa274eae2a1966f693c5edce1b9415f7.gif" alt="KCSC image">  ：모든 목재부재가 섬유방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
+$`Z_\parallel`$  ：모든 목재부재가 섬유방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
 
-<img src="../../assets/3d6003a109466484c152a038ddee4257a1b676c10f0781fa034a043211143788.gif" alt="KCSC image">  ：모든 목재부재가 섬유직각방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
+$`Z_\perp`$  ：모든 목재부재가 섬유직각방향하중을 받는 단일 볼트 또는 래그나사못 접합부에 대한 기준허용전단내력, N
 
-<img src="../../assets/29a2063d68f828c9808bbb09fb38e7404b29d58efe467c0b77192a596aa4af2a.gif" alt="KCSC image">   ：경사면의 절삭축과 목재의 섬유방향 사이의 각도
+$`\alpha`$   ：경사면의 절삭축과 목재의 섬유방향 사이의 각도
 
 $`\phi`$   ：경사면의 절삭축과 작용하중의 방향 사이의 각도
