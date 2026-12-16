@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{입열량 (kJ/mm)} = \\frac{\\text{전류 (A)} \\times \\text{전압 (V)} \\times 0.06}{\\text{용접속도 (mm/분)}}"
+}

@@ -514,13 +514,13 @@ captured_blocks_sha256: "f7279467a94c0ead4bf6e46c9dd24d8fc3993edf7415a4fdc5a41d3
 
 (2) 압축력을 받는 종방향보강재의 직선도는 보강재 직각방향으로의 제작오차가 다음 값을 초과하여서는 안 된다.
 
-<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤<img src="../../assets/6184ea722bacafc0aee7f0cf227fd37082ebaefa2c7c26da5a6f208e087e0053.gif" alt="KCSC image">(mm)                     (3.11-2)
+<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤$`\frac{L}{480}`$(mm)                     (3.11-2)
 
 여기서, <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">:종방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
 
 (3) 웨브의 횡방향보강재와 압축력을 받지 않는 기타 보강재의 직선도는 보강재 직각방향으로의 제작오차가 다음 값을 초과하여서는 안 된다.
 
-<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤<img src="../../assets/87ae5d242f417cf2a489a571aa30734e902404fa8635c2448722114bb2e6fa6d.gif" alt="KCSC image">(mm)                     (3.11-3)
+<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤$`\frac{L}{240}`$(mm)                     (3.11-3)
 
 여기서, <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">:횡방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
 

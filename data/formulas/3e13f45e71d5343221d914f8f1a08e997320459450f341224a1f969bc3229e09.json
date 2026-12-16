@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_{bdf} = \\begin{cases} 165 \\frac{d_b}{\\sqrt{f_{ck}}} & f_{fu} \\le 520 \\text{MPa} \\\\ \\frac{f_{fu}}{3.1} \\frac{d_b}{\\sqrt{f_{ck}}} & 520 < f_{fu} < 1,030 \\text{MPa} \\\\ 330 \\frac{d_b}{\\sqrt{f_{ck}}} & f_{fu} \\ge 1,030 \\text{MPa} \\end{cases}"
+}

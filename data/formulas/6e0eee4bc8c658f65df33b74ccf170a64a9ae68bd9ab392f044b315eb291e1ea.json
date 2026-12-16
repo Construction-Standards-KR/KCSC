@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_d = \\frac{\\alpha \\frac{f_{fe}}{0.083 \\sqrt{f_{ck}}} - 340}{13.6 + \\frac{C}{d_b}} d_b"
+}

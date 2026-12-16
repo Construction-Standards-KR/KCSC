@@ -148,7 +148,9 @@ captured_blocks_sha256: "1ffafc7dff48f881046af63d57d9bffd4022ef9399c2584d2ead7e2
 
 다. 단열 성능값 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">는 표준적인 시험에 의해 산정하나, 공사시방서에 정한 바가 없을 때에는 아래의 식 (1.3-1)에 의해 산정할 수 있다.
 
-<img src="../../assets/d39699431116c6160f6a6d0d3b7e4f424851d80d15426f474603227b286d19db.gif" alt="KCSC image">               (1.3-1)
+$$
+R = R_o + R_i + \left\{ R_a + \sum \left( \frac{d}{\lambda} \right)_i \right\} \tag{1.3-1}
+$$
 
 <img src="../../assets/e8d7a3f51cf9e200e341bd03a26ffbbf48053187ace2aaf699bbeed0a78dcc8c.gif" alt="KCSC image">: 외기측 열전달 저항(m²·K/W)
 
