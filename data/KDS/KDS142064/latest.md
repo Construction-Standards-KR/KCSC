@@ -78,7 +78,7 @@ captured_blocks_sha256: "c9bc05f7a7fd7211a04cfaca6c0df8d3d64d18c62234ec42f73327e
 
 ·$`b`$ : 부재폭, mm
 
-·<img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="b_0"> : 기초판에서 전단에 대한 위험단면의 둘레길이, mm
+·$`\delta_0`$ : 기초판에서 전단에 대한 위험단면의 둘레길이, mm
 
 ·<img src="../../assets/0ff2ebb9d4d1d0b58c4cea238c7bd548292c5a0f013c079a333b3adfac0a537c.gif" alt="B_n"> : 재하면적 $`\mathcal{A}_1`$의 공칭지압강도
 

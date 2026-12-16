@@ -72,7 +72,7 @@ captured_blocks_sha256: "bf474e4a75a07c811e8370def8802cba969d844196b25ddc56253ae
 
 ·$`A_s`$ : 인장철근 단면적, mm2
 
-·<img src="../../assets/c85684f0f35c08629be4b61e55aa2da1fe4aa38c40312d7f173b69493cc52762.gif" alt="A  _{s,w}"> : 벽체의 축방향 철근의 유효단면적, mm2
+·$`A_{s,w}`$ : 벽체의 축방향 철근의 유효단면적, mm2
 
 ·$`c`$ : 압축측 연단에서 중립축까지 거리, mm
 
@@ -106,19 +106,19 @@ captured_blocks_sha256: "bf474e4a75a07c811e8370def8802cba969d844196b25ddc56253ae
 
 ·$`\mathcal{M}_{u}`$ : 단면의 계수휨모멘트
 
-·<img src="../../assets/411f0d9af904358e5938ef4b6adf0df93c327b33e2448f201be48edb57ee7f71.gif" alt="M  _{ua}"> : <img src="../../assets/7fba5b4c8b61097d54e60834a9d322d2a81e7e2dbf25cb9523c795eb3cacae2c.gif" alt="P- DELTA">효과를 포함하지 않고 계수 횡하중 및 편심하중에 의해 벽체의 중간높이에서 유발되는 휨모멘트
+·$`M_{ua}`$ : $`P-\Delta`$효과를 포함하지 않고 계수 횡하중 및 편심하중에 의해 벽체의 중간높이에서 유발되는 휨모멘트
 
 ·$`P_n`$ : 주어진 편심에서 공칭축강도
 
 ·$`P_u`$ : 주어진 편심에서 계수축력
 
-·<img src="../../assets/143c066acbac0c5b25d93f8e31fd9d447dc0e3b8c67d2e8ed28847136ad9dc9c.gif" alt="DELTA   _{cr}"> : 균열휨모멘트가 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
+·$`\Delta_{cr}`$ : 균열휨모멘트가 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
 
-·<img src="../../assets/40f9e3fb9643862860cd344cc630a1cd264158722a54f65f805e0c57455c2d85.gif" alt="DELTA   _{n}"> : 공칭모멘트가 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
+·$`\Delta_n`$ : 공칭모멘트가 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
 
-·<img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}"> : 사용하중이 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
+·$`\Delta_s`$ : 사용하중이 작용할 때 벽체중간부에서 계산된 면외방향 처짐량, mm
 
-·<img src="../../assets/e34e71bee0707a82bca313f87cf3d3d3351a40df20550a469326506a324ea03b.gif" alt="DELTA   _{u}"> : 계수하중이 작용할 때 벽체중간부에서 계산된 처짐량, mm
+·$`\Delta_u`$ : 계수하중이 작용할 때 벽체중간부에서 계산된 처짐량, mm
 
 ·$`\phi`$ : 강도감소계수
 
@@ -256,7 +256,7 @@ $$
 M_u = M_{ua} + P_u \Delta_u \tag{4.3-4}
 $$
 
-여기서, <img src="../../assets/411f0d9af904358e5938ef4b6adf0df93c327b33e2448f201be48edb57ee7f71.gif" alt="M  _{ua}">는 계수횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 계수휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려하지 않은 값이며 <img src="../../assets/e34e71bee0707a82bca313f87cf3d3d3351a40df20550a469326506a324ea03b.gif" alt="DELTA   _{u}">는 식 (4.3-5)에 의해 계산한 값이다.
+여기서, $`M_{ua}`$는 계수횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 계수휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려하지 않은 값이며 $`\Delta_u`$는 식 (4.3-5)에 의해 계산한 값이다.
 
 $$
 \Delta_u = \frac{5M_u l_c^2}{(0.75)48E_c I_{cr}} \tag{4.3-5}
@@ -276,19 +276,19 @@ $$
 
 식 (4.3-7)에서 <img src="../../assets/dc8ed66bf79eb49752080de45a77ec395033fc842f232c64cbf08280002d5d08.gif" alt="E_s / E_c">는 6 이상이어야 한다.
 
-(4)<img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 사용하중에 의한 최대 면외 처짐 <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 <img src="../../assets/30807b7a501898f45cf5a59345b73e7a3b824f76f62c3a467da3a87ad300ea5c.gif" alt="l  _{c} /150">을 초과하지 않아야 하고, 사용 횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M  _{cr}">을 초과한다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 식 (4.3-8)에 의해 계산하여야 한다.
+(4)<img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 사용하중에 의한 최대 면외 처짐 $`\Delta_s`$는 <img src="../../assets/30807b7a501898f45cf5a59345b73e7a3b824f76f62c3a467da3a87ad300ea5c.gif" alt="l  _{c} /150">을 초과하지 않아야 하고, 사용 횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M  _{cr}">을 초과한다면, $`\Delta_s`$는 식 (4.3-8)에 의해 계산하여야 한다.
 
 $$
 \Delta_s = (2/3)\Delta_{cr} + \frac{(M_a - (2/3)M_{cr})}{(M_n - (2/3)M_{cr})}(\Delta_n - (2/3)\Delta_{cr}) \tag{4.3-8}
 $$
 
-여기서, $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M_cr">을 초과하지 않는다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA_s">는 식 (4.3-9)에 의해 계산하여야 한다.
+여기서, $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M_cr">을 초과하지 않는다면, $`\Delta_s`$는 식 (4.3-9)에 의해 계산하여야 한다.
 
 $$
 \Delta_s = \left(\frac{M_a}{M_{cr}}\right)\Delta_{cr} \tag{4.3-9}
 $$
 
-그리고 위 식 (4.3-8)과 식 (4.3-9)의 <img src="../../assets/143c066acbac0c5b25d93f8e31fd9d447dc0e3b8c67d2e8ed28847136ad9dc9c.gif" alt="DELTA_cr ">과 <img src="../../assets/40f9e3fb9643862860cd344cc630a1cd264158722a54f65f805e0c57455c2d85.gif" alt="DELTA _n">은 각각 다음 식 (4.3-10)과 식 (4.3-11)과 같다.
+그리고 위 식 (4.3-8)과 식 (4.3-9)의 $`\Delta_{cr}`$과 $`\Delta_n`$은 각각 다음 식 (4.3-10)과 식 (4.3-11)과 같다.
 
 $$
 \Delta_{cr} = \frac{5M_{cr} l_c^2}{48E_c I_g} \tag{4.3-10}

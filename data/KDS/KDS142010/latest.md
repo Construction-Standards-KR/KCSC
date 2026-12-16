@@ -140,7 +140,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`V_c`$ : 콘크리트에 의한 부재 단면의 공칭전단강도
 
-·<img src="../../assets/5a7d995f96670e89a36da11af147537e19dfc44e1f93848efe0cb48c0a8e3406.gif" alt="w  _{u}"> : 계수분포하중
+·$`w_u`$ : 계수분포하중
 
 ·$`W`$ : 풍하중 또는 이에 의해서 생기는 단면력
 
