@@ -110,7 +110,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`\mathfrak{H}_h`$ : 흙, 지하수 또는 기타 재료의 횡압력에 의한 수평방향 하중 또는 이에 의해서 생기는 단면력
 
-·<img src="../../assets/a58000cc2783b2c39c18e11264daf7a91863374c952c3f511ba61fc0631846fa.gif" alt="H  _{v}"> : 흙, 지하수 또는 기타 재료의 자중에 의한 연직방향 하중 또는 이에 의해서 생기는 단면력
+·$`H_v`$ : 흙, 지하수 또는 기타 재료의 자중에 의한 연직방향 하중 또는 이에 의해서 생기는 단면력
 
 ·$`\hbar`$ : 부재의 전체 두께, mm
 
@@ -120,7 +120,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`L`$ : 활하중 또는 이에 의해서 생기는 단면력
 
-·<img src="../../assets/d1d54774c092f3ab5de3cc8aa43cee55b3964c0ca40e1bb6ab185aae1f52117b.gif" alt="L  _{r}"> : 지붕활하중 또는 이에 의해서 생기는 단면력
+·$`L_\tau`$ : 지붕활하중 또는 이에 의해서 생기는 단면력
 
 ·$`m_c`$ : 콘크리트의 단위용적질량, kg/m3
 
@@ -134,7 +134,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`T`$ : 온도, 크리프, 건조수축 및 부등침하의 영향 등에 의해서 생기는 단면력
 
-·<img src="../../assets/06c0d69b8ee42c9e5835e0505fd220160bb7823931c6b6fbe55a38a98d343842.gif" alt="t  _{f}"> : 플랜지의 두께
+·$`\dot{t}_j`$ : 플랜지의 두께
 
 ·$`U`$ : 계수하중 또는 이에 의해서 생기는 단면에서 저항하여야 할 소요강도
 
@@ -146,13 +146,13 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`\lambda`$ : 경량콘크리트 계수
 
-·<img src="../../assets/38eda8fbd3a42390293634f769f36835c0981cd1f028bee27851bb48c8d774d6.gif" alt="alpha_H"> : 토피 두께의 연직방향 하중 <img src="../../assets/a58000cc2783b2c39c18e11264daf7a91863374c952c3f511ba61fc0631846fa.gif" alt="H_v">에 대한 보정계수
+·$`\alpha_H`$ : 토피 두께의 연직방향 하중 $`H_v`$에 대한 보정계수
 
 ·$`\beta_1`$ : 콘크리트 강도에 따른 중립축 위치에 관련된 계수. KDS 14 20 20(4.1.1(7)③) 참조
 
 ·$`\varepsilon_t`$ : 공칭축강도에서 최외단 인장철근의 순인장변형률:유효프리스트레스 힘, 크리프, 건조수축 및 온도에 의한 변형률은 제외함
 
-·<img src="../../assets/dc3d0e4c10e14a59f69fd5d40bbb27ab3e16c5575f8291689a45f969855c0bc6.gif" alt="varepsilon _y ` "> : 철근의 설계기준 항복변형률
+·$`\mathcal{E}_\mu`$ : 철근의 설계기준 항복변형률
 
 ·$`\phi`$ : 강도감소계수
 
@@ -212,7 +212,7 @@ $$
 
 <img src="../../assets/98be82810bdfc375675ba88e1edbe6b54e2f0399fddcd31ad2022539877a2253.gif" alt="U=0.9(D+H  _{v} )+1.0E"><img src="../../assets/a5f9fd4e500be0e4e14c0b766370f28b3b5faf2477333ffa259fe3556747ffc8.gif" alt="+(1.0H  _{h} `````또는`````0.5H  _{h} )">                         (4.2-8)
 
-다만, <img src="../../assets/38eda8fbd3a42390293634f769f36835c0981cd1f028bee27851bb48c8d774d6.gif" alt="alpha_H">는 연직방향 하중 <img src="../../assets/a58000cc2783b2c39c18e11264daf7a91863374c952c3f511ba61fc0631846fa.gif" alt="H_v">에 대한 보정계수로서, <img src="../../assets/da811c04651c794a4d705d57e7bd085787492806659e125a48520e32cec099d9.gif" alt="h leq `2 rm ``m">에 대해서 <img src="../../assets/ea697c3b01ffae5750fcf611c183b7abbcb289704eef0a2b8d8b2cdb585074ae.gif" alt=" alpha _{ H } ``= ``1.0">이며, <img src="../../assets/5e6df9ea4af44f0155d8d02f400ae67d9bde076963a424767e29941547ce493d.gif" alt="h&gt;2 rm ``m">에 대해서 <img src="../../assets/c2abbfb07e14b50b3776d2505d091a906a6e319607ec2cf4e65215d56f6f63ce.gif" alt=" alpha _{ H } `` ="><img src="../../assets/cac147acd37508b5d385817f42bcec167a3eb2f4e5ad41b122b4cc8f432cf9bf.gif" alt="1.05-0.025h GEQ 0.875">이다.
+다만, $`\alpha_H`$는 연직방향 하중 $`H_v`$에 대한 보정계수로서, <img src="../../assets/da811c04651c794a4d705d57e7bd085787492806659e125a48520e32cec099d9.gif" alt="h leq `2 rm ``m">에 대해서 <img src="../../assets/ea697c3b01ffae5750fcf611c183b7abbcb289704eef0a2b8d8b2cdb585074ae.gif" alt=" alpha _{ H } ``= ``1.0">이며, <img src="../../assets/5e6df9ea4af44f0155d8d02f400ae67d9bde076963a424767e29941547ce493d.gif" alt="h&gt;2 rm ``m">에 대해서 <img src="../../assets/c2abbfb07e14b50b3776d2505d091a906a6e319607ec2cf4e65215d56f6f63ce.gif" alt=" alpha _{ H } `` ="><img src="../../assets/cac147acd37508b5d385817f42bcec167a3eb2f4e5ad41b122b4cc8f432cf9bf.gif" alt="1.05-0.025h GEQ 0.875">이다.
 
 (2) 차고, 공공집회 장소 및 $`L`$이 5.0kN/m2 이상인 모든 장소 이외에는 식 (4.2-3), (4.2-4) 및 (4.2-5)에서 $`L`$에 대한 하중계수를 0.5로 감소시킬 수 있다.
 

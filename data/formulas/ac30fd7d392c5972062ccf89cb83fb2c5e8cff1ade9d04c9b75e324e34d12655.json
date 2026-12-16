@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F = \\frac{1.05(\\beta - \\beta_0)}{1 - \\beta_0} \\sqrt{3a + 1} \\sqrt{b/l}"
+}
