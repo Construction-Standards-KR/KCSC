@@ -882,7 +882,7 @@ $$
 \frac{f}{L} \le \frac{1}{600} \tag{4.2-2}
 $$
 
-여기서,  <img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="KCSC image"> : 교량 상판의 최대 처짐, <img src="../../assets/89ef4ec774fa5aeeb9084a5fd6d2f5e51071f7728a31b70335799051f77e81a4.gif" alt="KCSC image"> : 지간
+여기서,  <img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="KCSC image"> : 교량 상판의 최대 처짐, $`L`$ : 지간
 
 상판의 최대 처짐검토를 위한 재하궤도수는 표 4.2-4를 따른다.
 

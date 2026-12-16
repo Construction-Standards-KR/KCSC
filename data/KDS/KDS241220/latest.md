@@ -622,11 +622,11 @@ $$
 
 여기서, <img src="../../assets/43fdd210562caa06bd60cadd148cd731ab634fbd604977f976d4a60dfb858fdb.gif" alt="V"> : 설계속도
 
-<img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="f"> : 곡선 궤도에서의 <img src="../../assets/89ef4ec774fa5aeeb9084a5fd6d2f5e51071f7728a31b70335799051f77e81a4.gif" alt="L">과 $`V`$에 따라 고려되는 감소계수(식 (4.1-20))
+<img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="f"> : 곡선 궤도에서의 $`L`$과 $`V`$에 따라 고려되는 감소계수(식 (4.1-20))
 
 $`\mathcal{R}`$ : 곡률반경 (m)
 
-<img src="../../assets/89ef4ec774fa5aeeb9084a5fd6d2f5e51071f7728a31b70335799051f77e81a4.gif" alt="L"> : 지간 (m)
+$`L`$ : 지간 (m)
 
 ③ 표 4.1-7은 감소계수(<img src="../../assets/d30a78cabdf02c968f5076792684a7fe6ef47359d555165138c3260e85f991a6.gif" alt="f"> )를 계산한 결과를 표로 나타낸 값이다.
 
