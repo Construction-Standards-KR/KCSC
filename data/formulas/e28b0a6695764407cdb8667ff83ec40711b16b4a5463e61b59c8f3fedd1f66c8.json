@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_c = C_s C_b A \\sigma_{ex} \\times \\left(j + C_s \\sqrt{j^2 + r_o^2 \\frac{\\sigma_t}{\\sigma_{ex}}}\\right)"
+}
