@@ -1564,7 +1564,7 @@ $`d`$ : 비구속판 요소의 평판 폭 (중간스티프너 무시)
 
 <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 비구속판 요소의 외측기준 폭 (중간스티프너 무시)
 
-<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤 (중간스티프너 무시)
+$`\hbar`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤 (중간스티프너 무시)
 
 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 안쪽 구부림 반지름
 
@@ -2656,7 +2656,7 @@ $$
 F_{cre} = \frac{C_b r_o A}{S_f} \sqrt{\sigma_{ey} \sigma_t} \tag{4.4-6}
 $$
 
-여기서, <img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : 원단면적
+여기서, $`A`$ : 원단면적
 
 <img src="../../assets/493a1ba5e358508fcc31d91547b19c14787ae3972b72b66081765fe03880b039.gif" alt="KCSC image"> : 압축연단에 대한 감소하지 않은 원단면의 탄성단면계수
 
@@ -3820,7 +3820,7 @@ $`M_{\mu}`$ : 4.4.2.1에 따른 항복모멘트
 
 여기서, $`L`$ : 보의 경간 길이
 
-<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image">  : 상부 및 하부 플랜지에 가장 가까운 두 개의 접합 열 사이 수직 거리
+$`a`$  : 상부 및 하부 플랜지에 가장 가까운 두 개의 접합 열 사이 수직 거리
 
 <img src="../../assets/a5034f91a543dff70e5395dd4df7a42ce5351f8843bab1a832e734f839e48927.gif" alt="KCSC image"> : 인장을 받는 접합부의 설계강도 (4.8)
 
@@ -4058,7 +4058,7 @@ $$
 C3 = 0.0985b - 0.0642d + 22.8 \tag{4.7-10}
 $$
 
-여기서, <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image"> : 그림 4.7-1과 같이, Z형 단면은  웨브의 외측 면에서 파스너까지의 거리를 플랜지 폭으로 나눈 값
+여기서, $`\mathcal{X}`$ : 그림 4.7-1과 같이, Z형 단면은  웨브의 외측 면에서 파스너까지의 거리를 플랜지 폭으로 나눈 값
 
 : 그림 4.7-1과 같이, C형 단면은 플랜지 폭에서, 웨브의 외측 면에서 파스너까지의 거리를 뺀 값을 플랜지 폭으로 나눈 값
 
@@ -4068,7 +4068,7 @@ $`b`$ : C형 또는 Z형 단면 플랜지 폭
 
 $`d`$ : C형 또는 Z형 단면 깊이
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : C형 또는 Z형 단면의 감소하지 않은 원단면적
+$`A`$ : C형 또는 Z형 단면의 감소하지 않은 원단면적
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 강재의 탄성계수
 
@@ -4126,7 +4126,7 @@ $`\phi`$ = 0.85
 
 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 관련 기준에 따라 수행한 들어 올리는 하중 시험으로 산정한 감소계수
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> :  Z형 단면의 감소하지 않은 원단면적
+$`A`$ :  Z형 단면의 감소하지 않은 원단면적
 
 $`d`$ :  Z형 단면 깊이
 
@@ -4216,7 +4216,7 @@ $`d`$ : 중도리의 춤
 
 = -1, 상부 플랜지가 지붕 경사 하부로 향한 경우
 
-<img src="../../assets/6547c607a20d0972db78ebcf3e73e92164542b806c8f52621560d2b5206b0288.gif" alt="KCSC image"> : 중도리 웨브 면과 수직면 사이 각도
+$`\theta`$ : 중도리 웨브 면과 수직면 사이 각도
 
 <img src="../../assets/cc3c13e827276415437c0c8bcd6e7057fbfda36df56491042c5a06d94e025d13.gif" alt="KCSC image"> : <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">번째 중도리에 대한 <img src="../../assets/cd78e4911c4809654d1b64cc6bbf5cc508ee40beac794fbf4b2b3f3750f6e9a0.gif" alt="KCSC image">번째 고정장치의 유효횡강성
 
@@ -5484,7 +5484,7 @@ $$
 
 <img src="../../assets/0138275a56e619b028c7658b6fb3ecc3189b4aa0b9532d6603eb0101c63f1dad.gif" alt="KCSC image">   :  2개의 연속적인 구멍 사이의 길이방향 중심 간격
 
-<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image">   :   파스너 게이지 라인 사이의 가로방향 중심 간격
+$`a`$   :   파스너 게이지 라인 사이의 가로방향 중심 간격
 
 <img src="../../assets/5f67bed792b72a36b1cfe564e2a696041be200884f7f30ac012a199854a15b11.gif" alt="KCSC image">  : 파단선상에 있는 볼트의 수
 
@@ -6742,7 +6742,7 @@ $$
 (F_{cre}-\sigma_{ex})(F_{cre}-\sigma_{ey})(F_{cre}-\sigma_{t})-F_{cre}^{2}(F_{cre}-\sigma_{ey})\left(\frac{x_{o}}{r_{o}}\right)^{2}-F_{cre}^{2}(F_{cre}-\sigma_{ex})\left(\frac{y_{o}}{r_{o}}\right)^{2}=0 \tag{4.13-5}
 $$
 
-여기서, <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image"> 와 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image"> 는 단면의 주축, 그리고
+여기서, $`\mathcal{X}`$ 와 $`\mu`$ 는 단면의 주축, 그리고
 
 $$
 \sigma_{ex} = \frac{\pi^{2}E}{(K_{x}L_{x}/r_{x})^{2}} \tag{4.13-5}
@@ -6756,9 +6756,9 @@ $$
 \sigma_{t} = \frac{1}{A_{g}r_{o}^{2}}\left[GJ+\frac{\pi^{2}EC_{w}}{(K_{t}L_{t})^{2}}\right] \tag{4.13-7}
 $$
 
-여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image"> : 4.1에 따른 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축에 대한 휨을 받는 유효길이계수
+여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image"> : 4.1에 따른 $`\mathcal{X}`$축에 대한 휨을 받는 유효길이계수
 
-<img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : 4.1에 따른 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축에 대한 휨을 받는 유효길이계수
+<img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : 4.1에 따른 $`\mu`$축에 대한 휨을 받는 유효길이계수
 
 <img src="../../assets/cee6120c294f3d4c7c67a5943665cb97406f6137b8e802c90178eb1279254042.gif" alt="KCSC image"> : 4.1에 따른 비틀림을 받는 유효길이계수
 
@@ -6768,9 +6768,9 @@ $$
 
 <img src="../../assets/47bc0736d30370c74dcc03e8a88425f756a83316c2cb0b74d89717dc6be94b14.gif" alt="KCSC image"> : 비틀림에 대한 부재의 비지지길이
 
-<img src="../../assets/0343012562fe873e0bdcacc6aaed0290959ca14b2177daf271b44729cbe37d8c.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축에 대한 단면2차반경
+<img src="../../assets/0343012562fe873e0bdcacc6aaed0290959ca14b2177daf271b44729cbe37d8c.gif" alt="KCSC image"> : $`\mathcal{X}`$축에 대한 단면2차반경
 
-<img src="../../assets/1282c72a01513f853c2c73b5ac070b5275f199907d71638fc19da28693cb0504.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축에 대한 단면2차반경
+<img src="../../assets/1282c72a01513f853c2c73b5ac070b5275f199907d71638fc19da28693cb0504.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차반경
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image"> : 단면의 비틀림 상수
 
@@ -6780,9 +6780,9 @@ $$
 
 $`C_w`$ : 단면의 비틀림 와핑 상수
 
-<img src="../../assets/f817c81b2af9d22bc9664656bb0da14a3a37d6aa945ceb5eb3dc3c840ebf6eb4.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향 도심부터 전단중심까지의 거리
+<img src="../../assets/f817c81b2af9d22bc9664656bb0da14a3a37d6aa945ceb5eb3dc3c840ebf6eb4.gif" alt="KCSC image"> : $`\mathcal{X}`$축 방향 도심부터 전단중심까지의 거리
 
-<img src="../../assets/80b9083763183aa939a0471d23594db84aebb4a02be554ab2b099c9bb86a3b89.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 방향 도심부터 전단중심까지의 거리
+<img src="../../assets/80b9083763183aa939a0471d23594db84aebb4a02be554ab2b099c9bb86a3b89.gif" alt="KCSC image"> : $`\mu`$축 방향 도심부터 전단중심까지의 거리
 
 <img src="../../assets/2f7cb2ce9919786190cc1383fc304fea0ca2b6ee0c2e2e72b19941a7eb039651.gif" alt="KCSC image"> : 전단중심에 대한 극관성반경
 
@@ -6790,9 +6790,9 @@ $$
 = \sqrt{x_{o}^{2}+y_{o}^{2}+\frac{I_{x}+I_{y}}{A_{g}}} \tag{4.13-8}
 $$
 
-여기서, <img src="../../assets/591865d7b1d61e4c567e502a7535c2c92f5caa03ad31e3e42d83fc671f3fa1e3.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축에 대한 단면2차모멘트
+여기서, <img src="../../assets/591865d7b1d61e4c567e502a7535c2c92f5caa03ad31e3e42d83fc671f3fa1e3.gif" alt="KCSC image"> : $`\mathcal{X}`$축에 대한 단면2차모멘트
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축에 대한 단면2차모멘트
+<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트
 
 ② 국부좌굴 (<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
 
@@ -6876,9 +6876,9 @@ $$
 
 <table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/1a1f16d2f03fc4f438a7b283fe5bd5c0f805257852ee204812c3df278094ebfb.gif" alt="KCSC image"> <img src="../../assets/b57c92a06a47a6d4f7f741f6c161395c3a35d87f569765c78dd25110ad174d4d.gif" alt="KCSC image"> <img src="../../assets/878e37435917566fc16f102da7ac0fdb1e6fcea273ccc65c8f91bbd586c667d3.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/b3fd74bf181d5c6fdbc73edd290c395e750fa115107421a6653ad31ef0c95502.gif" alt="KCSC image"> <img src="../../assets/01f874e1eb61010e4d3b086ec33eca004ed4274bf2f0081e58b7131ca9f493ec.gif" alt="KCSC image"> <img src="../../assets/e8afdbdc91d8644b78c8e998a0328a3d5c60e8ee3668a300e96c6f097edfff2d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/bb184a493ca735be5e813c8a1673c0d55fbddc4e0beeed4e166962fb201f22b6.gif" alt="KCSC image"> <img src="../../assets/ffc3685ef61dcb695418fbb152a6bdd527aa05b668a2f54e7d3e4aff40e79426.gif" alt="KCSC image"> <img src="../../assets/34098095ea4191e5ec4536e7575d60407831ca62158f944b57be0aa329d894ec.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/25a2a56e20bb9a3cb55afcc2c9d8bf00a623aeb6149ce463a775910554e497d2.gif" alt="KCSC image"> <img src="../../assets/cd413a10861551b0a7ef8f5dd41df9d2bd98aafa190ae0034ce1b5fc13f66fe5.gif" alt="KCSC image"> <img src="../../assets/c2caf10934cd3f21b013e8b1cf7ad51031c1e0620f1478c9b21a882a72842cb3.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-주1) $`b`$, $`d`$, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">는 단면의 중간선 치수이다.
+주1) $`b`$, $`d`$, $`\hbar`$는 단면의 중간선 치수이다.
 
-2\) <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">-<img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축시스템은 플랜지의 중심에 위치하며 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">는 중심에서 오른쪽으로, <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">는 중심에서 아래로, 향하는 것을 양(+)으로 한다.
+2\) $`\mathcal{X}`$-$`\mu`$축시스템은 플랜지의 중심에 위치하며 $`\mathcal{X}`$는 중심에서 오른쪽으로, $`\mu`$는 중심에서 아래로, 향하는 것을 양(+)으로 한다.
 
 표 4.13-1은 모서리 반지름의 영향을 포함하지 않는다. 더욱 상세한 값도 허용된다.
 
@@ -6890,21 +6890,21 @@ $$
 
 <img src="../../assets/7ca9d8602e20639f3099a38ed267931ef7d0c5ca5b20182d5f85b469c0090648.gif" alt="KCSC image"> : 플랜지의 비틀림 상수(끝단스티프너 포함)
 
-<img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image"> : 플랜지의 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 단면2차모멘트
+<img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image"> : 플랜지의 $`\mathcal{X}`$축 단면2차모멘트
 
-<img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image"> : 플랜지의 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 단면2차모멘트
+<img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image"> : 플랜지의 $`\mu`$축 단면2차모멘트
 
 <img src="../../assets/2c761a948525234eda3f1d9528b952d7fb945bb3cf416909771377653b97bd1f.gif" alt="KCSC image"> : 플랜지의 단면상승모멘트
 
 <img src="../../assets/154ea20d728c9649f860b74d966f3d0a77a4cd370aa28b3cf445a1c561f5a42d.gif" alt="KCSC image"> : 플랜지의 비틀림 와핑 상수
 
-<img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향 플랜지 도심에서 플랜지 전단중심까지의 거리
+<img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image"> : $`\mathcal{X}`$축 방향 플랜지 도심에서 플랜지 전단중심까지의 거리
 
-<img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 방향 플랜지 중심에서 플랜지 전단중심까지의 거리
+<img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image"> : $`\mu`$축 방향 플랜지 중심에서 플랜지 전단중심까지의 거리
 
-<img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 거리
+<img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mathcal{X}`$축 거리
 
-<img src="../../assets/b1f43d8bcdaad7be82b4fe6a15714fd6e09f33db79f8942e8841d88902507e1f.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 거리
+<img src="../../assets/b1f43d8bcdaad7be82b4fe6a15714fd6e09f33db79f8942e8841d88902507e1f.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mu`$축 거리
 
 ##### 4.13.3.2 구멍이 있는 압축 부재
 
@@ -6938,7 +6938,7 @@ $`L`$ : 좌굴 축에 대한 비지지길이
 
 <img src="../../assets/18ba142c32a767df017cf82fb4694ce39646742bad2e1409614109a2973e7e9a.gif" alt="KCSC image"> : 4.13-2에 정의된 좌굴 축에 대한 가중 평균 단면2차모멘트
 
-<table><caption>표 4.13-2 부재 길이의 중간정도 위치에 구멍이 대칭으로 분포한 경우 가중된 평균 단면 물성치</caption><tbody><tr> <td> 평균 특성 </td> <td> 공식 </td></tr><tr> <td> 단면적 </td> <td> <img src="../../assets/881542240e8c518730832492e19640c5a1468b3a6c9ab6ac58ac698126be2d97.gif" alt="KCSC image"> </td></tr><tr> <td> 좌굴 축에 대한 단면2차모멘트 </td> <td> <img src="../../assets/0ef6a6283409d34dbe75f1e938cc439b07154f9711905fea8d46eed133045723.gif" alt="KCSC image"> </td></tr><tr> <td> 비틀림상수 </td> <td> <img src="../../assets/44a5b7052369aacb7a7d96133c665a6f2bfc09e23d010c6ef78fb97db7a8ad76.gif" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향에서 도심으로부터 전단 중심까지의 거리 </td> <td> <img src="../../assets/567c5f5e31955f3fa9f8b2fbb5980046f820b671fbe9b09855b5e552116a6c4e.gif" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 방향에서 중심으로부터 전단 중심까지의 거리 </td> <td> <img src="../../assets/0ab7dd0445a63e79b54b6a3b195d11490be5e43c81716eb7e8efbbe858bde9c3.gif" alt="KCSC image"> </td></tr><tr> <td> 전단 중심에 대한 극관성반경 </td> <td> <img src="../../assets/232ad6cd37c7bfd0b0042fd206e8e88540e914dcf103666fb56d7f1d70dcc393.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2">  주 1) 변수 정의 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image">, <img src="../../assets/545c54f38734bf4f2b02c2182d5281f777d11885da44d250fc5d53f9da8a3072.gif" alt="KCSC image"> : 총단면적, 순단면적 <code>L_2</code> : 구멍이 없는 부분의 길이 <img src="../../assets/0094386b504630024cbcd3531e7b432d398070076788c56378f8705d81af5b01.gif" alt="KCSC image"> : 구멍의 길이, 또는 순 단면 길이 <code>L</code> : 좌굴 축에 대한 비지지길이     = <img src="../../assets/906d86c90704c8aabfee5c4a02cd962067eebc7f4b26b303e37a10e5cc33f769.gif" alt="KCSC image"> <img src="../../assets/e12c136a8248bb4d43b4550c8ee1d0487c0e97dcb93946da42eece97eb9118f3.gif" alt="KCSC image">, <img src="../../assets/e342f66fdf0cba926f250c46946c846e22cc42a9c50e06c38ea43545379bd3d2.gif" alt="KCSC image"> : 좌굴 축에 대한 총단면의 단면2차모멘트, 좌굴 축에 대한 순단면의 단면2차모멘트 <img src="../../assets/1991164b66452f367aedbd04b2bb641d9b7f2e80940c5b54585eb609dc94576b.gif" alt="KCSC image">, <img src="../../assets/05f288246f9a96784d326387de1ea36f3bfcba0aaca3d37071bc0cf29bfe89fe.gif" alt="KCSC image"> : 총단면의 비틀림상수, 순단면의 비틀림상수 <img src="../../assets/cb58cd86e72940882867aa0d5905375bd819cbdf9ba37cc4ab36942946328ead.gif" alt="KCSC image">, <img src="../../assets/2fcd889c9d177943c98f70dde0dc52d3362dc01cd42263aa9f1002657e572ec7.gif" alt="KCSC image"> : <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <img src="../../assets/dc890084a8eb58444867b6fc35f98e418fb9127fa599671e0a89120830e8ecc4.gif" alt="KCSC image">, <img src="../../assets/dde9c6c2a4bea5168de57b76816225eb4c48d9f0c7b2dceb2e2fab64a887edcf.gif" alt="KCSC image"> : <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <img src="../../assets/d09e896eae61d8d32407027a8903dd24deb2ac7279f7bb4084b276b51468d5fd.gif" alt="KCSC image">, <img src="../../assets/b54484f4c032ced31820e911d79ef7d9506514792908ba7bccda649147e693bb.gif" alt="KCSC image"> : 총단면의 전단중심에 대한 극관성반경, 순단면의 전단중심에 대한 극관성반경 </td></tr></tbody></table>
+<table><caption>표 4.13-2 부재 길이의 중간정도 위치에 구멍이 대칭으로 분포한 경우 가중된 평균 단면 물성치</caption><tbody><tr> <td> 평균 특성 </td> <td> 공식 </td></tr><tr> <td> 단면적 </td> <td> <img src="../../assets/881542240e8c518730832492e19640c5a1468b3a6c9ab6ac58ac698126be2d97.gif" alt="KCSC image"> </td></tr><tr> <td> 좌굴 축에 대한 단면2차모멘트 </td> <td> <img src="../../assets/0ef6a6283409d34dbe75f1e938cc439b07154f9711905fea8d46eed133045723.gif" alt="KCSC image"> </td></tr><tr> <td> 비틀림상수 </td> <td> <img src="../../assets/44a5b7052369aacb7a7d96133c665a6f2bfc09e23d010c6ef78fb97db7a8ad76.gif" alt="KCSC image"> </td></tr><tr> <td> <code>\mathcal{X}</code>축 방향에서 도심으로부터 전단 중심까지의 거리 </td> <td> <img src="../../assets/567c5f5e31955f3fa9f8b2fbb5980046f820b671fbe9b09855b5e552116a6c4e.gif" alt="KCSC image"> </td></tr><tr> <td> <code>\mu</code>축 방향에서 중심으로부터 전단 중심까지의 거리 </td> <td> <img src="../../assets/0ab7dd0445a63e79b54b6a3b195d11490be5e43c81716eb7e8efbbe858bde9c3.gif" alt="KCSC image"> </td></tr><tr> <td> 전단 중심에 대한 극관성반경 </td> <td> <img src="../../assets/232ad6cd37c7bfd0b0042fd206e8e88540e914dcf103666fb56d7f1d70dcc393.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2">  주 1) 변수 정의 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image">, <img src="../../assets/545c54f38734bf4f2b02c2182d5281f777d11885da44d250fc5d53f9da8a3072.gif" alt="KCSC image"> : 총단면적, 순단면적 <code>L_2</code> : 구멍이 없는 부분의 길이 <img src="../../assets/0094386b504630024cbcd3531e7b432d398070076788c56378f8705d81af5b01.gif" alt="KCSC image"> : 구멍의 길이, 또는 순 단면 길이 <code>L</code> : 좌굴 축에 대한 비지지길이     = <img src="../../assets/906d86c90704c8aabfee5c4a02cd962067eebc7f4b26b303e37a10e5cc33f769.gif" alt="KCSC image"> <img src="../../assets/e12c136a8248bb4d43b4550c8ee1d0487c0e97dcb93946da42eece97eb9118f3.gif" alt="KCSC image">, <img src="../../assets/e342f66fdf0cba926f250c46946c846e22cc42a9c50e06c38ea43545379bd3d2.gif" alt="KCSC image"> : 좌굴 축에 대한 총단면의 단면2차모멘트, 좌굴 축에 대한 순단면의 단면2차모멘트 <img src="../../assets/1991164b66452f367aedbd04b2bb641d9b7f2e80940c5b54585eb609dc94576b.gif" alt="KCSC image">, <img src="../../assets/05f288246f9a96784d326387de1ea36f3bfcba0aaca3d37071bc0cf29bfe89fe.gif" alt="KCSC image"> : 총단면의 비틀림상수, 순단면의 비틀림상수 <img src="../../assets/cb58cd86e72940882867aa0d5905375bd819cbdf9ba37cc4ab36942946328ead.gif" alt="KCSC image">, <img src="../../assets/2fcd889c9d177943c98f70dde0dc52d3362dc01cd42263aa9f1002657e572ec7.gif" alt="KCSC image"> : <code>\mathcal{X}</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mathcal{X}</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <img src="../../assets/dc890084a8eb58444867b6fc35f98e418fb9127fa599671e0a89120830e8ecc4.gif" alt="KCSC image">, <img src="../../assets/dde9c6c2a4bea5168de57b76816225eb4c48d9f0c7b2dceb2e2fab64a887edcf.gif" alt="KCSC image"> : <code>\mu</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mu</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <img src="../../assets/d09e896eae61d8d32407027a8903dd24deb2ac7279f7bb4084b276b51468d5fd.gif" alt="KCSC image">, <img src="../../assets/b54484f4c032ced31820e911d79ef7d9506514792908ba7bccda649147e693bb.gif" alt="KCSC image"> : 총단면의 전단중심에 대한 극관성반경, 순단면의 전단중심에 대한 극관성반경 </td></tr></tbody></table>
 
 ② 비틀림 또는 휨비틀림 좌굴을 받는 (구멍이 있는) 이중 또는 단일 대칭 단면
 
@@ -6988,7 +6988,7 @@ $$
 \sigma_t = \frac{1}{A_g r_{o,avg}^2} \left[ G J_{avg} + \frac{\pi^2 E C_{w,net}}{(K_t L_t)^2} \right] \tag{4.13-26}
 $$
 
-여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image">, <img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : C장에 따라 정해진 각 주축 (<img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축, <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축)에 대한 유효길이계수
+여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image">, <img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : C장에 따라 정해진 각 주축 ($`\mathcal{X}`$축, $`\mu`$축)에 대한 유효길이계수
 
 <img src="../../assets/cee6120c294f3d4c7c67a5943665cb97406f6137b8e802c90178eb1279254042.gif" alt="KCSC image"> : 4.1에 따라 정해진 비틀림에 대한 유효길이계수
 
@@ -7136,7 +7136,7 @@ $$
 
 ② 구멍이 있는 점 대칭단면
 
-길이방향으로 대칭으로 간격을 둔 구멍을 가지며 단면에서 웨브에 수직이고 도심을 지나는 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">축 휨에 대한 점 대칭 Z-단면에 대한 전체(횡비틀림) 좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산해야 한다.
+길이방향으로 대칭으로 간격을 둔 구멍을 가지며 단면에서 웨브에 수직이고 도심을 지나는 $`\mathcal{X}`$축 휨에 대한 점 대칭 Z-단면에 대한 전체(횡비틀림) 좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산해야 한다.
 
 $$
 F_{cre} = C_b \frac{r_{o,avg} A_g}{2 S_f} \sqrt{\sigma_{ey} \sigma_t} \tag{4.13-38}
@@ -7200,7 +7200,7 @@ $$
 
 <img src="../../assets/2ae27cc77929e8f90435174f7928fab999640bcc0e4390bf3d6aa488f770cece.gif" alt="KCSC image"> : 강재의 푸아송비
 
-<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 웨브의 면을 따라 측정되는 웨브의 면 부분의 깊이
+$`\hbar`$ : 웨브의 면을 따라 측정되는 웨브의 면 부분의 깊이
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 웨브의 두께
 

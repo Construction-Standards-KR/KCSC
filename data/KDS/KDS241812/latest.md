@@ -82,7 +82,7 @@ captured_blocks_sha256: "ee1753dde63e834fe824db3b28e08e02941b5621e0e0f1cf46be6ef
 
 ·<img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">            = 재현주기(년) (4.2.1, 4.2.3)
 
-·<img src="../../assets/6693fcaa4a6566ac3a1e81ac4fb53f1b84b652025a1919e0093d11fcd76dc797.gif" alt="KCSC image">            = 풍속(m/s) (4.8.2.1)
+·$`\bar{U}`$            = 풍속(m/s) (4.8.2.1)
 
 ·u             = 난류의 기류방향 (4.2.5)
 
@@ -372,7 +372,7 @@ $$
 
 여기서,
 
-<img src="../../assets/6693fcaa4a6566ac3a1e81ac4fb53f1b84b652025a1919e0093d11fcd76dc797.gif" alt="KCSC image">      = 풍속(m/s)
+$`\bar{U}`$      = 풍속(m/s)
 
 <img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">      = 와류생성진동수(Hz)
 

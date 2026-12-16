@@ -2794,7 +2794,7 @@ $$
 
 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">: 아래 (1)과 (2)의 규정에 의해 산정되는 상대변위
 
-① 동일한 구조물 또는 구조시스템상의 수직 위치가 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">와 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
+① 동일한 구조물 또는 구조시스템상의 수직 위치가 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
 $$
 D_p = \delta_{x.A} - \delta_{y.A} \tag{18.2-7}
@@ -2808,7 +2808,7 @@ $$
 D_p = (X - Y) \frac{\Delta_{a.A}}{h_{sx}} \tag{18.2-8}
 $$
 
-② 독립된 2개의 구조물 또는 구조시스템상의 수직 위치가 각각 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">와 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
+② 독립된 2개의 구조물 또는 구조시스템상의 수직 위치가 각각 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
 $$
 D_p = |\delta_{xA}| + |\delta_{yB}| \tag{18.2-9}
@@ -2824,7 +2824,7 @@ $$
 
 <img src="../../assets/df6bc04d1712a8bb4d23f2e2a691ae18ce203a0c6ef6bbd79be57b1623323e0c.gif" alt="KCSC image">：허용층간변위를 정의하기 위하여 사용된 층고
 
-<img src="../../assets/7ac80f0875662837257e4f7931eac9afde309adbe6adf0a4c005a7731632c683.gif" alt="KCSC image">,<img src="../../assets/c82f0fa2ec9a9ba34b3fa08a079780dfd2a394c1a6910fa1d5d3c2097ac24c0d.gif" alt="KCSC image">,<img src="../../assets/4246f1033c1e9c847d626004272eb592b539d40e865dd85db9d2cbe45569e4bc.gif" alt="KCSC image">：식 (7.2-13)에 의해 산정된 구조물 A 또는 B상의 수직위치 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image"> 또는 <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">에서의 변위
+<img src="../../assets/7ac80f0875662837257e4f7931eac9afde309adbe6adf0a4c005a7731632c683.gif" alt="KCSC image">,<img src="../../assets/c82f0fa2ec9a9ba34b3fa08a079780dfd2a394c1a6910fa1d5d3c2097ac24c0d.gif" alt="KCSC image">,<img src="../../assets/4246f1033c1e9c847d626004272eb592b539d40e865dd85db9d2cbe45569e4bc.gif" alt="KCSC image">：식 (7.2-13)에 의해 산정된 구조물 A 또는 B상의 수직위치 $`\mathcal{X}`$ 또는 $`\mu`$에서의 변위
 
 <img src="../../assets/19dded797c10fe8f52dd1c5a86e2c6d9f09c0c46cb581dadb2b29f633e8af6c6.gif" alt="KCSC image">：구조물 밑면으로부터 상부부착지점 <img src="../../assets/f927738035eb9237dddd1f9bff446a146b74389fd19ab3c848b6fa34057f30b8.gif" alt="KCSC image">까지의 높이
 
@@ -2844,7 +2844,7 @@ $$
 
 <img src="../../assets/d0a03fa8dc955ae741e26bc22292a13a71050b741753dc3e6dfdec60ee56b49b.gif" alt="KCSC image">：비구조요소의 운전하중
 
-<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image">：중력가속도
+$`a`$：중력가속도
 
 <img src="../../assets/9d9cf210c4242fde1dbb4d8cf9741cdc9334701f764498f547fb8bfc9f5cd4bd.gif" alt="KCSC image">：지지점과 연결장치의 강성이 고려된 비구조요소의 무게중심에서 강성.
 

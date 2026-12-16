@@ -64,15 +64,15 @@ captured_blocks_sha256: "3a4b5447c7528c13048af2fbf6967927da0a625cdd5d7427535dc1e
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : 오리피스 단면적(㎡)
+·$`A`$ : 오리피스 단면적(㎡)
 
 ·$`c`$ : 유량계수
 
-·<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image"> : 중력가속도(<img src="../../assets/e417f668a819376c59f67fe847016ba331234f54152f696538616ba475bca2fb.gif" alt="KCSC image">)
+·$`a`$ : 중력가속도($`m/s^2`$)
 
-·<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 작용수두(수면에서 오리피스 중심까지의 수두, m)
+·$`\hbar`$ : 작용수두(수면에서 오리피스 중심까지의 수두, m)
 
-·<img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 유량(㎥/s)
+·$`Q`$ : 유량(㎥/s)
 
 ## 2. 조사 및 계획
 
@@ -114,15 +114,15 @@ $$
 Q = CA\sqrt{2gh} \tag{4.1-1}
 $$
 
-식에서, <img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 유량(㎥/s)
+식에서, $`Q`$ : 유량(㎥/s)
 
 $`c`$ : 유량계수
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> : 오리피스 단면적(㎡)
+$`A`$ : 오리피스 단면적(㎡)
 
-<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image"> : 중력가속도(9.8m/<img src="../../assets/f7db063ed43a3d6314b24aa2aa272087c90ae838746ca0dc756f152808a8bb4a.gif" alt="KCSC image">)
+$`a`$ : 중력가속도(9.8m/<img src="../../assets/f7db063ed43a3d6314b24aa2aa272087c90ae838746ca0dc756f152808a8bb4a.gif" alt="KCSC image">)
 
-<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 작용수두(수면에서 오리피스 중심까지의 수두, m)
+$`\hbar`$ : 작용수두(수면에서 오리피스 중심까지의 수두, m)
 
 (3) 유입구 형상은 대칭형의 Bell Mouth 형상으로 하는 것이 바람직하며, 유입구는 다음과 같은 조건을 고려하여 설계한다.
 

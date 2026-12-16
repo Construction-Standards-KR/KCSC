@@ -1061,7 +1061,7 @@ $$
 
 여기서, <img src="../../assets/620985a3449dfb67cec421b45914879dc03d696794c49f765af90540abbc60f8.gif" alt="KCSC image"> = 하중강도(MPa)
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image"> = 기초면적(mm2)
+$`A`$ = 기초면적(mm2)
 
 $`E_s`$ = 실내시험결과 대신 표 3.2-1에 제시된 탄성계수(MPa)
 
@@ -6619,7 +6619,7 @@ $$
 
 여기서, <img src="../../assets/a080bb91caf3feda1130e86bbdc6ade98f2bc734a24ed621c8af8ce96403d190.gif" alt="KCSC image"> = 모듈 내부의 설계압력(MPa)
 
-<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image"> = 중력가속도(m/s2)
+$`a`$ = 중력가속도(m/s2)
 
 <img src="../../assets/2f211731d175908aaa9fb9c7a9fe58ec013e442c66121f5ef636a2e61d42db6b.gif" alt="KCSC image"> = 흙의 밀도(kg/m3)
 

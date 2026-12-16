@@ -98,7 +98,7 @@ Q=0.2778×106×I×(C1ㆍA1+C2ㆍA2) (4.2-1)
 
 I      : 강우강도(mm/h)
 
-<img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image">      : 허용 통수량(m3/sec)
+$`Q`$      : 허용 통수량(m3/sec)
 
 A1, A2 : 유역면적(m2) (A1:포장부, A2:절개부)
 
@@ -108,7 +108,7 @@ A1, A2 : 유역면적(m2) (A1:포장부, A2:절개부)
 
 <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> = <img src="../../assets/a0a5d8354c80d027634afcf649470949f45b3c948ee890dbd003454ca47a4240.gif" alt="KCSC image"> (4.2-2)
 
-여기서,  <img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 허용 통수량(m3/sec)
+여기서,  $`Q`$ : 허용 통수량(m3/sec)
 
 <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 집수정 간격(m)
 

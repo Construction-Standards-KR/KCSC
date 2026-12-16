@@ -774,7 +774,7 @@ $$
 
 하중작용 지점에서 <img src="../../assets/a77acb94d9c3d379cbe2eae582cbce4451b8a3df7d36e5e31ca9e825c0d1c95b.gif" alt="KCSC image"> 일 때, <img src="../../assets/c068ae340c8edc30f329c1aef673f0fb8b9c1c48379aba0545b5638b5e0e4ce3.gif" alt="KCSC image"> (MPa)
 
-<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">     : 플랜지 사이의 순거리 (mm)
+$`\hbar`$     : 플랜지 사이의 순거리 (mm)
 
 (압연형강은 모살을 제외한 거리, 용접형강은 플랜지 안쪽 사이의 거리로 함.)
 
@@ -834,7 +834,7 @@ $$
 
 식 (4.1-36), 식 (4.1-37), 식 (4.1-38) 및 식 (4.1-39)는 다음의 정의를 따른다.
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image">     : 기둥 횡단면적 (mm2)
+$`A`$     : 기둥 횡단면적 (mm2)
 
 <img src="../../assets/4d7cb33b41c4cfba4b51c3dd95b3fa9be4e5e4d26ba4a650816078cda7f75b3e.gif" alt="KCSC image">     : 기둥 플랜지의 폭 (mm)
 

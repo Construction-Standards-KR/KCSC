@@ -120,7 +120,7 @@ captured_blocks_sha256: "1180ed7a77090dbd4ecb38acf85d7f9d9473156bb71a997f2093630
 
 · <img src="../../assets/f91162147a2a37d943077f9f08e84658e931bfe560da6842db52ddafbbc8bf5c.gif" alt="KCSC image">  : 저수지 수면증발량(mm)
 
-· <img src="../../assets/792b678c42e00c014db18c1b4e885bc5e7bf2232766827e8d13d279df12572bf.gif" alt="KCSC image">   : 평균 가구원수(인)
+· $`F`$   : 평균 가구원수(인)
 
 · <img src="../../assets/4d300f42aca86bc9f34409022109624221f2001119810f1537c258ca7525dfe1.gif" alt="KCSC image">   : 중력가속도(m/s2)
 
@@ -610,7 +610,7 @@ $$
 
 <img src="../../assets/0345c655837c30f48033f641e95fdf49f6f12b141248f8d9ab471e51fc67add7.gif" alt="KCSC image">: 중력가속도(m/s2)
 
-<img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image">: 발전사용수량(m3/s)
+$`Q`$: 발전사용수량(m3/s)
 
 $`H`$: 유효낙차(m)
 

@@ -220,7 +220,7 @@ $$
 
 식에서, $`W'`$ : 사용식물별 종자파종량(g/m²)
 
-<img src="../../assets/3680a8b971c63b0940aa115fde1a5301863ce9c8b93f79c9279920cc10192c20.gif" alt="KCSC image">: 발생기대본수(본/m²)
+$`A`$: 발생기대본수(본/m²)
 
 <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">: 사용종자의 발아율
 

@@ -98,55 +98,55 @@ captured_blocks_sha256: "de98c08b2236d65e8c1d58bb9c60286feaa1299b55652fbaaf20f1b
 
 ### 1.5 기호 정의
 
-·<img src="../../assets/c4e4c95cdbbed829c02a791fa5dfc25b50b06acf72c0a20529f1a26ecf20b271.gif" alt="KCSC image"> : 앵커바 인장력(MPa)
+·$`A_y`$ : 앵커바 인장력(MPa)
 
 ·D15F, D50F : 필터존의 15%, 50% 입경크기(mm)
 
 ·D15B, D50B, D85B : 차수벽 지지존의 15%, 50%, 85% 입경크기(mm)
 
-·<img src="../../assets/792b678c42e00c014db18c1b4e885bc5e7bf2232766827e8d13d279df12572bf.gif" alt="KCSC image">  : 대안거리(m)
+·$`F`$  : 대안거리(m)
 
-·<img src="../../assets/64383fb06fec14a5c6abb09e2c9bfad0df21017c44b199d0eb727b8e9a6d389f.gif" alt="KCSC image"> : 지진시 정역학적 안전율
+·$`F.S`$ : 지진시 정역학적 안전율
 
-·<img src="../../assets/64383fb06fec14a5c6abb09e2c9bfad0df21017c44b199d0eb727b8e9a6d389f.gif" alt="KCSC image"> : 정적 안정계수
+·$`F.S`$ : 정적 안정계수
 
-·<img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image"> : 여유고(m)
+·$`H_f`$ : 여유고(m)
 
-·<img src="../../assets/84ef3d623a4ab0110be51088cf841e9839eb506554fa1516e7ead97d863c2bcd.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+·$`h_c`$ : 지진에 의한 파랑고(m)
 
-·<img src="../../assets/3eeab82d4f10f3e1688932ecccd19879db9a08350871ccebe2642a9e1911072d.gif" alt="KCSC image"> : 여수로 형식에 의한 안전고(m)
+·$`h_a`$ : 여수로 형식에 의한 안전고(m)
 
-·<img src="../../assets/4da3ef5482ed37618360b899346f7131e725a383e371821064f6117081b7c113.gif" alt="KCSC image"> : 댐형식에 의한 안전고(보통 1.0m)
+·$`h_i`$ : 댐형식에 의한 안전고(보통 1.0m)
 
-·<img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image"> : 파라페트월의 상단표고(EL.m)
+·$`H_p`$ : 파라페트월의 상단표고(EL.m)
 
-·<img src="../../assets/d55ccc017bb55ed1a1bf6140ddce8d450116e842b550516b1c2a81963aac8e79.gif" alt="KCSC image"> : 유의파고 = 0.00086U1.1× F0.45
+·$`h_w`$ : 유의파고 = 0.00086U1.1× F0.45
 
 ·K : 투수계수(㎝/s), H : 수두(m)
 
-·<img src="../../assets/cbe60fb7e44bb76b15351d4b688e4c78d3a8edf1032268c4ea9b5a9bda8e28c9.gif" alt="KCSC image"> : 설계지진계수
+·$`K`$ : 설계지진계수
 
-·<img src="../../assets/11d0e052715e63f93d5cc8678ddf29c1856e71f49349cee0c63bf4f3c20e089a.gif" alt="KCSC image"> : 수평지진계수
+·$`k`$ : 수평지진계수
 
-·<img src="../../assets/f1b5d635a5ad00ea4ca2453f8cceda07ba76f01c1d4f9454543fbd9229fb607d.gif" alt="KCSC image"> : 댐의 사면경사
+·$`m`$ : 댐의 사면경사
 
-·<img src="../../assets/d6f0f311be32c128e54c2b821784de9b907115f35738eab5e479ef8095f900fe.gif" alt="KCSC image"> : 항복지진계수
+·$`N`$ : 항복지진계수
 
-·<img src="../../assets/7237780788c8ef2d2cbcad6a4315a6d235d72ef505bfbfe346813b6ac637be00.gif" alt="KCSC image"> : 그라우트 압력에 저항하는 힘(MPa)
+·$`p`$ : 그라우트 압력에 저항하는 힘(MPa)
 
 ·$`\bar{R}`$ : 물결이 처오름 높이를 포함한 파랑고(m)
 
-·<img src="../../assets/3ae6b1ac0b1ecdd09373c820dd1f18ddfa68c68484b6a0d6e79434353f8f5601.gif" alt="KCSC image"> : 간극수압계수
+·$`R_w`$ : 간극수압계수
 
-·<img src="../../assets/6fa201c393fae2346f0471763ddb895b330fa7649489088639bee0f8cd35cd67.gif" alt="KCSC image"> : 축조재료의 포화밀도/수중밀도
+·$`x^{-1}`$ : 축조재료의 포화밀도/수중밀도
 
-·<img src="../../assets/6f036a9eae3f7d7b0f72619bae7805449a31cb750003070c2b51920dc243bf01.gif" alt="KCSC image"> : 프린스 자중(MPa)
+·$`S_{fl}`$ : 프린스 자중(MPa)
 
-·<img src="../../assets/6693fcaa4a6566ac3a1e81ac4fb53f1b84b652025a1919e0093d11fcd76dc797.gif" alt="KCSC image"> : 10분간 지속되는 최대풍속(m/s)
+·$`\bar{U}`$ : 10분간 지속되는 최대풍속(m/s)
 
-·<img src="../../assets/2b447f3ba0254d43b6324059811a5c386263df73b88e49de17a1be26a05db934.gif" alt="KCSC image"> : 축조재료의 내부마찰각
+·$`\varnothing`$ : 축조재료의 내부마찰각
 
-·<img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image"> : 댐체의 사면경사
+·$`\beta`$ : 댐체의 사면경사
 
 ### 1.6 해석과 설계원칙
 
@@ -336,11 +336,11 @@ captured_blocks_sha256: "de98c08b2236d65e8c1d58bb9c60286feaa1299b55652fbaaf20f1b
 
 <img src="../../assets/7b19bc67457fb507a29981fb04079f78b0914a232024702cfbe5b6d6420163fc.gif" alt="KCSC image">                               (식 4.1.-1)
 
-여기서,  <img src="../../assets/7237780788c8ef2d2cbcad6a4315a6d235d72ef505bfbfe346813b6ac637be00.gif" alt="KCSC image"> : 그라우트 압력에 저항하는 힘(MPa)
+여기서,  $`p`$ : 그라우트 압력에 저항하는 힘(MPa)
 
-<img src="../../assets/6f036a9eae3f7d7b0f72619bae7805449a31cb750003070c2b51920dc243bf01.gif" alt="KCSC image">  : 프린스 자중(MPa)
+$`S_{fl}`$  : 프린스 자중(MPa)
 
-<img src="../../assets/c4e4c95cdbbed829c02a791fa5dfc25b50b06acf72c0a20529f1a26ecf20b271.gif" alt="KCSC image"> : 앵커바 인장력(MPa)
+$`A_y`$ : 앵커바 인장력(MPa)
 
 (4) 주변이음에 연하여 설치되는 프린스의 하류면 경사방향 높이(downstream face height)는 수하중에 의한 차수벽의 거동이 탄성적으로 지지될 수 있도록 하여야 하므로 댐높이가 40m 이상일 경우 차수벽 하단으로부터 직각방향으로 최소한 500㎜이상 확보되어야 한다.
 
@@ -416,27 +416,27 @@ captured_blocks_sha256: "de98c08b2236d65e8c1d58bb9c60286feaa1299b55652fbaaf20f1b
 
 (4) 수위를 기준으로 댐마루 표고를 결정하는 방법은 아래와 같이 2가지 수위를 기준으로 산정한 값중 높은 값을 채택한다.
 
-① 설계홍수위 기준 : 설계홍수위 (FWL) + <img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image">
+① 설계홍수위 기준 : 설계홍수위 (FWL) + $`H_f`$
 
 여기서, <img src="../../assets/a7ec438c143242490e1795d028e07d5d3094e34e5622c3002b45dfc37db4526c.gif" alt="KCSC image">
 
-② 최고수위 기준 : 최고수위(MWL) + <img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image">
+② 최고수위 기준 : 최고수위(MWL) + $`H_f`$
 
 여기서, <img src="../../assets/f74378032c5226ea3869e7712852ece30d52b9b1f63fe290c15f9a802e411596.gif" alt="KCSC image">
 
 여기서,
 
-<img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image"> : 여유고(m)
+$`H_f`$ : 여유고(m)
 
 $`\bar{R}`$ : 물결이 처오름 높이를 포함한 파랑고(m)
 
-<img src="../../assets/84ef3d623a4ab0110be51088cf841e9839eb506554fa1516e7ead97d863c2bcd.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+$`h_c`$ : 지진에 의한 파랑고(m)
 
-<img src="../../assets/3eeab82d4f10f3e1688932ecccd19879db9a08350871ccebe2642a9e1911072d.gif" alt="KCSC image"> : 여수로 형식에 의한 안전고(m)
+$`h_a`$ : 여수로 형식에 의한 안전고(m)
 
 (수문이 있을 경우 0.5m, 수문이 없을 경우 0m)
 
-<img src="../../assets/4da3ef5482ed37618360b899346f7131e725a383e371821064f6117081b7c113.gif" alt="KCSC image"> : 댐형식에 의한 안전고(보통 1.0m)
+$`h_i`$ : 댐형식에 의한 안전고(보통 1.0m)
 
 MWL : PMF유입시 저수지 최고 상승 수위(EL.m)
 
@@ -444,29 +444,29 @@ FWL : 설계홍수량 유입시 저수지 최고 상승수위(EL.m)
 
 (5) 파라페트 월을 기준으로 댐마루 표고를 결정하는 방법은 설계홍수위(FWL)와 최고수위(MWL)의 2가지를 기준으로 하고, 여기에 유의파고, 지진에 의한 파랑고, 여수로 및 댐형식에 의한 안전고 등을 더하여 산정한 값 중에서 높은 값을 파라페트월의 정부표고로 결정한다. 댐마루고 결정은 저수지 최고수위와 같게 하거나 파라페트월 정부표고에서 1.0~1.5m정도 뺀 것을 채택하는 방법이다. 이때, 계산된 파라페트월의 정부표고는 시공후의 예상침하량이 고려되지 않은 것이므로 덧쌓기 하는 방법을 고려하여 적용하여야 한다.
 
-① 설계홍수위 기준 : <img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image">=설계홍수위(FWL)+<img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image">
+① 설계홍수위 기준 : $`H_p`$=설계홍수위(FWL)+$`H_f`$
 
 여기서, <img src="../../assets/a7ec438c143242490e1795d028e07d5d3094e34e5622c3002b45dfc37db4526c.gif" alt="KCSC image">
 
-② 최고수위 기준 : <img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image">=최고수위(MWL)+<img src="../../assets/e5889f6b28bd8519c263906a96ab1a61fad9a7c6d361c9403a9fe7cd4dc931bc.gif" alt="KCSC image">
+② 최고수위 기준 : $`H_p`$=최고수위(MWL)+$`H_f`$
 
 여기서, <img src="../../assets/6bc18ea406c80c9e9835617f3cfac44abdf97286573da8ae55a937277fdbe6dc.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image"> : 파라페트월의 상단표고(EL.m)
+여기서, $`H_p`$ : 파라페트월의 상단표고(EL.m)
 
-<img src="../../assets/d55ccc017bb55ed1a1bf6140ddce8d450116e842b550516b1c2a81963aac8e79.gif" alt="KCSC image"> : 유의파고 = 0.00086U1.1× F0.45
+$`h_w`$ : 유의파고 = 0.00086U1.1× F0.45
 
-<img src="../../assets/6693fcaa4a6566ac3a1e81ac4fb53f1b84b652025a1919e0093d11fcd76dc797.gif" alt="KCSC image"> : 10분간 지속되는 최대풍속(m/s)
+$`\bar{U}`$ : 10분간 지속되는 최대풍속(m/s)
 
-<img src="../../assets/792b678c42e00c014db18c1b4e885bc5e7bf2232766827e8d13d279df12572bf.gif" alt="KCSC image">  : 대안거리(m)
+$`F`$  : 대안거리(m)
 
-<img src="../../assets/84ef3d623a4ab0110be51088cf841e9839eb506554fa1516e7ead97d863c2bcd.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
+$`h_c`$ : 지진에 의한 파랑고(m)
 
-<img src="../../assets/3eeab82d4f10f3e1688932ecccd19879db9a08350871ccebe2642a9e1911072d.gif" alt="KCSC image"> : 여수로 형식에 의한 안전고
+$`h_a`$ : 여수로 형식에 의한 안전고
 
 (수문이 있을 경우 0.5m, 수문이 없을 경우 0m)
 
-<img src="../../assets/4da3ef5482ed37618360b899346f7131e725a383e371821064f6117081b7c113.gif" alt="KCSC image">  : 댐형식에 의한 안전고(보통 1.0m)
+$`h_i`$  : 댐형식에 의한 안전고(보통 1.0m)
 
 (6) 일반적으로 수위를 기준으로 하는 방법이 파라페트월을 기준으로 하는 경우보다 댐마루 표고가 다소 높게 나타난다. 농업용 콘크리트 표면 차수벽형 석괴댐에서는 제체재료의 특성상 파라페트월을 기준으로 하는 방법을 채택할 경우 댐단면을 줄이고 이를 파라페트월로 대체할 수 있다.
 
@@ -548,7 +548,7 @@ FWL : 설계홍수량 유입시 저수지 최고 상승수위(EL.m)
 
 ① 누수시 차수벽 지지존의 세굴을 방지하기 위해 다음과 같은 입도조건을 고려하여야 한다.
 
-<table><tbody><tr> <td> <img src="../../assets/042031a27c1f3a89f4b0b7596284110442957ce734e6725d1e3cb7ef39cc9a87.gif" alt="KCSC image">, </td> <td> <img src="../../assets/aea3a5fbe8571075b5d4a3cde61ea7afe029bb2fbcf58f1d0b340c7be0f589e5.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>\frac{D_{15F}}{D_{85B}} &lt; 5, \frac{D_{50F}}{D_{50B}} &lt; 25</code>, </td> <td> <code>5 &lt; \frac{D_{15F}}{D_{15B}} &lt; 20</code> </td></tr></tbody></table>
 
 여기서,
 

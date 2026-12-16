@@ -2494,7 +2494,7 @@ $$
 
 <img src="../../assets/b482efff1b74672208839b01da64eedb01221a6bd8a4c44bac92be8bceb010e6.gif" alt="KCSC image">= 종방향 철근의 항복응력
 
-<img src="../../assets/6547c607a20d0972db78ebcf3e73e92164542b806c8f52621560d2b5206b0288.gif" alt="KCSC image"> = 압축 스트럿의 경사각으로 <img src="../../assets/f4f9dfe33e213833f1b025376fef38db62af44f5d21b5e3ab8a18e9326cfa890.gif" alt="KCSC image">에서 선정
+$`\theta`$ = 압축 스트럿의 경사각으로 <img src="../../assets/f4f9dfe33e213833f1b025376fef38db62af44f5d21b5e3ab8a18e9326cfa890.gif" alt="KCSC image">에서 선정
 
 압축현재의 종방향 비틀림 철근량은 작용 휨압축력의 크기에 비례하여 감소시킬 수 있다. 인장현재의 종방향 비틀림 철근량은 휨철근량에 추가하여야 한다. 일반적으로 종방향 철근은 단면 둘레를 따라 분산 배치해야 한다. 비교적 작은 단면에서는 모서리에 집중 배치하여야 한다.
 
@@ -4897,9 +4897,9 @@ $$
 
 <img src="../../assets/2bb128173b9fea02d79447d92a07d9e94cf87b9b797b8f51be1e7ea94ef268a5.gif" alt="KCSC image"> = 횡방향 철근의 지름
 
-<img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">  = 함수 (<img src="../../assets/f913fae936695052d5868a36fe5ee21756d38c7f2cf233a11bcc7b3b646a05e2.gif" alt="KCSC image">)
+$`\mu`$  = 함수 (<img src="../../assets/f913fae936695052d5868a36fe5ee21756d38c7f2cf233a11bcc7b3b646a05e2.gif" alt="KCSC image">)
 
-<img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">  = 형상과 관련 있는 함수(<img src="../../assets/882d1df70b86c228df0b8464b310823a57f3b7c2feb177f90d53447a126ce85d.gif" alt="KCSC image">)
+$`\mathcal{X}`$  = 형상과 관련 있는 함수(<img src="../../assets/882d1df70b86c228df0b8464b310823a57f3b7c2feb177f90d53447a126ce85d.gif" alt="KCSC image">)
 
 <img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image">  = 양쪽철근에 수직한 콘크리트 피복두께
 

@@ -702,7 +702,7 @@ $$
 
 여기서,  <img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image"> : 소요환기량 (㎥/min)
 
-<img src="../../assets/7237780788c8ef2d2cbcad6a4315a6d235d72ef505bfbfe346813b6ac637be00.gif" alt="KCSC image"> : 표준 발생치 (㎥/㎏)
+$`p`$ : 표준 발생치 (㎥/㎏)
 
 W : 1회 발파당 폭약사용량 (㎏)
 
@@ -710,7 +710,7 @@ W : 1회 발파당 폭약사용량 (㎏)
 
 <img src="../../assets/664599555cdd1d7ad4ef86ef9898e69b72c0a40ebc54917255add74e92c523db.gif" alt="KCSC image"> : 소요환기시간 (=발파대피시간) <img src="../../assets/f573d64b5ea2f81c6b8ba503cd5717dd5e2510aef9899ddc8661abe8a7b1cb46.gif" alt="KCSC image">
 
-<img src="../../assets/11d0e052715e63f93d5cc8678ddf29c1856e71f49349cee0c63bf4f3c20e089a.gif" alt="KCSC image"> : 환기계수 <img src="../../assets/8842c43bc3cea82b8eb865a6d54da08633482bef7dc083bc2fc94b722f750586.gif" alt="KCSC image">
+$`k`$ : 환기계수 <img src="../../assets/8842c43bc3cea82b8eb865a6d54da08633482bef7dc083bc2fc94b722f750586.gif" alt="KCSC image">
 
 <img src="../../assets/e4cc7442226f53bb5181f2a745c234045c7a3ce4525fefc5f9a78dd6aae23b3a.gif" alt="KCSC image"> : 송기식은 1, 송배기 병용식은 0.7
 
@@ -752,7 +752,7 @@ $$
 
 <img src="../../assets/936c957177461f30e3581b3a79c25190adef6f397f34c97a767ab0bff44fe532.gif" alt="KCSC image"> : 소요 환기량 (㎥/min)
 
-<img src="../../assets/f1b5d635a5ad00ea4ca2453f8cceda07ba76f01c1d4f9454543fbd9229fb607d.gif" alt="KCSC image"> : 송풍관 전체의 새는 바람의 율
+$`m`$ : 송풍관 전체의 새는 바람의 율
 
 <img src="../../assets/39d541af5ed7bd0f65ad385ff1661f4b7b953129c4a901a4bf3ff2227e412479.gif" alt="KCSC image"> : 송풍관의 100m당 새는 바람의 율
 

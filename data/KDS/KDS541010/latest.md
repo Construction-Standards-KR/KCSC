@@ -596,7 +596,7 @@ $$
 C_c = \frac{\left( \frac{1}{3} B + \sum t \right)}{h} \tag{2.6-2}
 $$
 
-식에서, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">: 댐 하류 수위와 저수지 수위와의 수두차(m)
+식에서, $`\hbar`$: 댐 하류 수위와 저수지 수위와의 수두차(m)
 
 $`L`$: 침투로 길이(creep length, m)
 

@@ -108,7 +108,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/3139651507e41c9e3d0986859fd13d435637f3cbd0c02fddca798931a0523e9a.gif" alt="KCSC image">         =<img src="../../assets/9f2434d4316c7fc0ab2138101082c4e58311f3d004df028d2e5ae990391447ba.gif" alt="KCSC image"> 개별파의 상위 1/250을 평균한 값인 최대파고 (4.9.2)
 
-·<img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image">           =주탑 높이(m) (4.14)
+·$`H_p`$           =주탑 높이(m) (4.14)
 
 ·<img src="../../assets/1f5fabd065b9d3ab9aa6d371d13602c69e5dccfc9c421e78b38a163f7d0eaa90.gif" alt="KCSC image">           =유의파고 (4.9.2)
 
@@ -202,7 +202,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`\phi`$            =교축직각방향과 항로가 이루는 각 (4.17.3.5)
 
-·<img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image">            =파향이 구조물의 법선과 이루는 각(angle) (4.9.3.1)
+·$`\beta`$            =파향이 구조물의 법선과 이루는 각(angle) (4.9.3.1)
 
 ·<img src="../../assets/51f1ebfcd2f1beb492620a456c136919a6da8a9bd57d5426a4dc7f706a9810ac.gif" alt="KCSC image">            =케이블의 새그 (4.19.2)
 
@@ -530,7 +530,7 @@ $$
 
 여기서,
 
-<img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image"> = 파향이 구조물의 법선과 이루는 각(angle)
+$`\beta`$ = 파향이 구조물의 법선과 이루는 각(angle)
 
 <img src="../../assets/c1cbe8af828af00be7dea5d19395ec5b89d566d9ac6ccfb80afce49fac8a9b44.gif" alt="KCSC image">
 
@@ -718,7 +718,7 @@ $$
 
 <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">      = 중앙 지간장(m)
 
-<img src="../../assets/bd03a6c73e033734bf470590cbd3db86f43e748af0509245e70db837d9f6ad35.gif" alt="KCSC image">     = 주탑 높이(m)
+$`H_p`$     = 주탑 높이(m)
 
 여기서 정의되지 않은 항목과 관련된 사항은 KDS 24 12 21(4.14) 를 따른다.
 

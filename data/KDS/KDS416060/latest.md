@@ -628,7 +628,7 @@ $$
 
 <img src="../../assets/a85aefe27a34094c997210fff3ce94511a2759504fb0a14d7efc985618c601e2.gif" alt="KCSC image">  ：바닥 또는 지붕하중 계수축하중의 편심(mm)
 
-<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">  ：유효높이(mm)
+$`\hbar`$  ：유효높이(mm)
 
 <img src="../../assets/051a66a73ec494d7f48b7f9514b4ba724ead3ab9b4fec3490741ad86dde6ad35.gif" alt="KCSC image">  ：계수하중에 대한 처짐(mm)
 
