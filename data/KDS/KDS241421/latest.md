@@ -4819,7 +4819,7 @@ $$
 
 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">     : 최대지름을 가진 정착철근 한 개의 단면적
 
-<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image">     : 그림 4.5-4에 나타난 크기
+$`K'`$     : 그림 4.5-4에 나타난 크기
 
 <img src="../../assets/05d21b3708abd1bc1f9eada4fba57fd48344153a16a3f24a8e8679398fbf00f1.gif" alt="KCSC image">      : <img src="../../assets/b92a6d111730b1cde18a00adcb0e32a9b35e05e78e06d0bf11577e9eb7c28f84.gif" alt="KCSC image"> 내의 극한상태에서의 횡방향 압력(MPa)
 

@@ -312,7 +312,7 @@ $`I_s`$ ：강재단면의 단면2차모멘트, mm4
 
 <img src="../../assets/aad71ad9db250bbf3a510ace4b9ec15ac79b923dd31e18f24ab122e2b093ee40.gif" alt="KCSC image"> ：철근단면의 단면2차모멘트, mm4
 
-<img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> ：부재의 유효좌굴길이계수
+$`K'`$ ：부재의 유효좌굴길이계수
 
 $`L`$ ：부재의 횡지지길이, mm
 

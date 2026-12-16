@@ -1216,7 +1216,7 @@ $`T_1`$ : 외측조의 유기물 온도 (℃)
 
 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 열교환기의 방열면적(m2)
 
-<img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> : 열교환기의 총열전달계수 (kcal/(m2·℃·hr))
+$`K'`$ : 열교환기의 총열전달계수 (kcal/(m2·℃·hr))
 
 <img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image"> : 보일러 출구와 입구에서의 온수온도의 평균치, 보일러 출구와 조 입구에서의 증기온도의 평균치 온도 (℃)
 

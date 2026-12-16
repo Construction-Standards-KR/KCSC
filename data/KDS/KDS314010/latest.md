@@ -62,7 +62,7 @@ $$
 Q_1 = K A \Delta T \tag{4.1-1}
 $$
 
-여기서 <img src="../../assets/62ea9553f0410fca38deda91951fde477175fdac284eaa66d0541077079d1809.gif" alt="KCSC image"> : 구조체 총괄열전달계수 kW/(㎡․K)
+여기서 $`K`$ : 구조체 총괄열전달계수 kW/(㎡․K)
 <img src="../../assets/a80502dc241922dca1d0006c1c7cfc092c4868a4519d57e6b9469b9d6ad140cf.gif" alt="KCSC image"> : 외기와 접한 벽체 면적 ㎡
 <img src="../../assets/ba1215e90fdd82d5e0be31f477ade9e8ad27665ef5b9b9e480ab1cfcf7351eb0.gif" alt="KCSC image"> : 외기(<img src="../../assets/3c69a8e3d744efd12050b3dce0f559db8772c84d4a27d9c0e7a2b04f590eaded.gif" alt="KCSC image">)와 냉동고(<img src="../../assets/2080a6a6e549e48c2fa09ebedee62d93bd64e47c4bb144fb75c82c2118287d56.gif" alt="KCSC image">)와의 온도차 K
 

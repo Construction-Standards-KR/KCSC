@@ -346,7 +346,7 @@ $$
 
 #### 4.2.2 유효길이와 세장비 제한
 
-(1) 강구조 건축물과 일반 강구조의 경우, 유효길이계수 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">와 기둥의 유효세장비(<img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">)의 산정은 표 4.2-3에 따른다. 압축력에 기초하여 설계되는 부재의 유효세장비(<img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">)는 가급적 200을 넘지 않도록 한다.
+(1) 강구조 건축물과 일반 강구조의 경우, 유효길이계수 $`K'`$와 기둥의 유효세장비(<img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">)의 산정은 표 4.2-3에 따른다. 압축력에 기초하여 설계되는 부재의 유효세장비(<img src="../../assets/6a16d8ce27959dd6f5dfbeb974794be60bc39ac8758ba2e54993342babd15b66.gif" alt="KCSC image">)는 가급적 200을 넘지 않도록 한다.
 
 (2) 교량 강구조의 경우, 압축부재의 세장비는 다음을 만족해야 한다.
 
@@ -358,7 +358,7 @@ $$
 
 <img src="../../assets/68a90efe15bbcadf0fa619f5fb3a9404f0a2b41e4f1eb06fc0bc6f175b517561.gif" alt="KCSC image"> : 단면2차반경(mm)
 
-<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image"> : 표 4.2-3에서 결정되는 유효길이계수
+$`K'`$ : 표 4.2-3에서 결정되는 유효길이계수
 
 <img src="../../assets/f5d522860395e86ead2df37244400112187f13d007606e6aa526affb124bd4f8.gif" alt="KCSC image"> : 부재의 유효길이 (mm)
 
@@ -402,7 +402,7 @@ $$
 
 <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image">  : 강재의 탄성계수(MPa)
 
-<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image">  : 유효길이계수
+$`K'`$  : 유효길이계수
 
 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image">  : 부재의 횡좌굴에 대한 비지지길이(mm)
 
@@ -4732,7 +4732,7 @@ $$
 
 <img src="../../assets/ec520ab80f1ac7027d055d94538a4db51026712d2e11fbc36be8b45d961c1c07.gif" alt="KCSC image"> : 소요압축강도 (N)
 
-(1) <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">의 값이 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">(여기서, <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">는 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">값이 1인 기둥의 소요강도에 요구되는 최대 비지지길이) 보다 작은 경우에는 식 (4.5-4)의 <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">대신에 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">를 적용해도 된다.
+(1) <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">의 값이 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">(여기서, <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">는 $`K'`$값이 1인 기둥의 소요강도에 요구되는 최대 비지지길이) 보다 작은 경우에는 식 (4.5-4)의 <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">대신에 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">를 적용해도 된다.
 
 ##### 4.5.1.3 보 안정용 가새
 
@@ -5510,7 +5510,7 @@ $$
 
 <img src="../../assets/d63ef3d3c54d118316dd12a2947269cef5dc3925d4a25593d09e47db2e62265d.gif" alt="KCSC image"> : 차량 축 개수와 지간에 따른 감소계수
 
-<img src="../../assets/e37e04629aa8cdcf5b26b1f10d2d3f81b92f21f22e1a41c2be461eef79431e2b.gif" alt="KCSC image"> ; 차량축이 하나일 경우
+$`1.0`$ ; 차량축이 하나일 경우
 
 <img src="../../assets/a4259f59cb2055d00adff8bb7fc548f032c244a2462e961ed36c7311aa8762a2.gif" alt="KCSC image">  ; 차량축이 하나 이상일 경우
 

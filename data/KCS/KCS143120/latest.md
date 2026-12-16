@@ -552,7 +552,7 @@ $$
 
 (예: 저수소계 용접봉의 경우 <img src="../../assets/da7d3cfa576495de93330f8d6744b0aa2d4c8b6485ea35299a8f0b3884a8a334.gif" alt="KCSC image">=2)
 
-<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image"> : 용접계수의 구속도, <img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image">=200<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">
+$`K'`$ : 용접계수의 구속도, $`K'`$=200<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">
 
 여기서 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 판두께(단위 mm),
 

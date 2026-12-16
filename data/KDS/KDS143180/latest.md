@@ -202,7 +202,7 @@ $`f_{ck}`$ : 콘크리트의 설계기준 압축강도(MPa)
 
 <img src="../../assets/4be5d32089186f51c5c5c118acce8ea9f62cbc6614d74ce657ff05cedaaabf86.gif" alt="KCSC image"> : 철근단면의 단면2차모멘트(mm4)
 
-<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image"> : 부재의 유효좌굴길이계수
+$`K'`$ : 부재의 유효좌굴길이계수
 
 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 부재의 횡지지길이(mm)
 
@@ -706,7 +706,7 @@ $$
 
 (d)거더의 채움재로 (큰보의 강재보와 데크플레이트 사이의 길쭉한 틈에) 사용되는 강재 데크 또는 평판을 통하여 용접된 스터드 전단연결재, 데크플레이트의 골방향이 강재보와 평행한 합성슬래브에 매입되는 스터드 전단연결재의 경우
 
-<img src="../../assets/13af1ec0842ab9b80c14f9a0d1d3d45fafa35eaa1f5f87ab08255b79ae19f588.gif" alt="KCSC image"> : 데크플레이트의 골방향이 강재보에 직각이며 <img src="../../assets/d43b2ef8dc1b31dabc902d9041762936c845b08d603ff771ff139b5b66750733.gif" alt="KCSC image"><img src="../../assets/871fb977d25f72fee93a17c99e46635f74c1d210efbbba2838206204c31efabc.gif" alt="KCSC image">50 mm인 합성슬래브에 용접되는 스터드의 경우
+<img src="../../assets/13af1ec0842ab9b80c14f9a0d1d3d45fafa35eaa1f5f87ab08255b79ae19f588.gif" alt="KCSC image"> : 데크플레이트의 골방향이 강재보에 직각이며 <img src="../../assets/d43b2ef8dc1b31dabc902d9041762936c845b08d603ff771ff139b5b66750733.gif" alt="KCSC image">$`<`$50 mm인 합성슬래브에 용접되는 스터드의 경우
 
 <img src="../../assets/d43b2ef8dc1b31dabc902d9041762936c845b08d603ff771ff139b5b66750733.gif" alt="KCSC image"> : 스터드 몸체의 바깥면으로부터 데크플레이트 웨브(데크골의 중간높이)까지의 거리이며 스터드의 하중저항방향, 즉 단순보에서 최대모멘트의 방향으로의 거리
 
