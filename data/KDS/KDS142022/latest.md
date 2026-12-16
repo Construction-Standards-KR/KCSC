@@ -610,7 +610,7 @@ $$
 T_u \le \phi T_n \tag{4.5-3}
 $$
 
-여기서, $`\mathcal{T}_n`$을 계산할 때는 모든 비틀림모멘트가 스터럽 및 종방향 철근에 의하여 저항하고 <img src="../../assets/36d3b9bc8a349eb3be459576f3fca86a09d68e0f8189201b6b86c1fa97fb6c49.gif" alt="T_c"><img src="../../assets/7f62f8db4544519607db0cea820df9832376d90b59721010d993dfe769c15ab0.gif" alt="="><img src="../../assets/ecc0520e17aaa8b168e070566b22cdb9948ec20b97298adc3d0eee59f0aef51c.gif" alt="0">이라고 가정한다. 동시에 콘크리트에 의한 전단강도 $`V_c`$는 비틀림에 의하여 변하지 않는다고 가정한다.
+여기서, $`\mathcal{T}_n`$을 계산할 때는 모든 비틀림모멘트가 스터럽 및 종방향 철근에 의하여 저항하고 <img src="../../assets/36d3b9bc8a349eb3be459576f3fca86a09d68e0f8189201b6b86c1fa97fb6c49.gif" alt="T_c">$`=`$<img src="../../assets/ecc0520e17aaa8b168e070566b22cdb9948ec20b97298adc3d0eee59f0aef51c.gif" alt="0">이라고 가정한다. 동시에 콘크리트에 의한 전단강도 $`V_c`$는 비틀림에 의하여 변하지 않는다고 가정한다.
 
 (2)비틀림모멘트에 저항하기 위한 수직철근은 다음 식 (4.5-4)를 사용하여 산정하여야 한다.
 

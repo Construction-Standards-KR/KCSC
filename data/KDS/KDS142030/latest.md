@@ -314,7 +314,7 @@ $$
 
 ·$`\Xi_c`$ : 콘크리트의 탄성계수, MPa
 
-·<img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E_ci"> : 재령 28일에서 콘크리트의 초기접선탄성계수(<img src="../../assets/37137d2e691d8c193a14ec83354976e4cb333254365585f222f9c465359305f3.gif" alt="E_c = 0.85E_ci">), MPa
+·$`\Xi_{cs}`$ : 재령 28일에서 콘크리트의 초기접선탄성계수(<img src="../../assets/37137d2e691d8c193a14ec83354976e4cb333254365585f222f9c465359305f3.gif" alt="E_c = 0.85E_ci">), MPa
 
 ·$`\Xi_s`$ : 철근의 탄성계수, MPa
 
@@ -442,7 +442,7 @@ $$
 
 <img src="../../assets/ba497e6356ccf358f1c7d40ed20387d082eded47966a6ac2c6e0e51dee304e3b.gif" alt="varepsilon   _{sm} - varepsilon   _{cm} = {f  _{so}} over {E  _{s}}` -0.4 {f  _{cte}} over {E  _{s}  rho   _{e}} (1+n rho   _{e} )"><img src="../../assets/87842be7243efa19409941b5088a46da29bc928b645446c0826b945899528094.gif" alt=" GEQ `0.6` {f  _{so}} over {E  _{s}}">           (4.1-7)
 
-여기서, <img src="../../assets/89370d2b383f1398c693cfbb97e5cf5b25815b27b5a26cb5b4f5862758852693.gif" alt="f  _{so}">는 균열단면의 철근응력이다. $`n`$은 콘크리트의 탄성계수에 대한 철근의 탄성계수비이다. <img src="../../assets/e428c65a1f096ac6e166397a492e0121e2537b6f0febb8ef3d320f1f12ea3b45.gif" alt="f  _{cte}">은 콘크리트의 유효인장강도로 일반적인 경우에는 평균인장강도 <img src="../../assets/36e20f1ef725066bc41061a745cadca2db0abe8a60bcdd57556a4bab51530d83.gif" alt="f_ctm">을 적용하고, 재령 28일 이전의 균열을 검토할 때는 그 재령에서의 인장강도를 적용한다. 콘크리트의 평균인장강도는 부록 식 (4.1-8)에 의해 계산하며, <img src="../../assets/c553ef1edf979cdac79ff0499cde369161b458191f53772dca5449fdbd2a14bc.gif" alt="f_cm">은 KDS 14 20 10(4.3.3) 에 따라 결정한다.
+여기서, <img src="../../assets/89370d2b383f1398c693cfbb97e5cf5b25815b27b5a26cb5b4f5862758852693.gif" alt="f  _{so}">는 균열단면의 철근응력이다. $`n`$은 콘크리트의 탄성계수에 대한 철근의 탄성계수비이다. <img src="../../assets/e428c65a1f096ac6e166397a492e0121e2537b6f0febb8ef3d320f1f12ea3b45.gif" alt="f  _{cte}">은 콘크리트의 유효인장강도로 일반적인 경우에는 평균인장강도 <img src="../../assets/36e20f1ef725066bc41061a745cadca2db0abe8a60bcdd57556a4bab51530d83.gif" alt="f_ctm">을 적용하고, 재령 28일 이전의 균열을 검토할 때는 그 재령에서의 인장강도를 적용한다. 콘크리트의 평균인장강도는 부록 식 (4.1-8)에 의해 계산하며, $`f_{cm}`$은 KDS 14 20 10(4.3.3) 에 따라 결정한다.
 
 $$
 f_{ctm} = 0.30 (f_{cm})^{\frac{2}{3}} \tag{4.1-8}
@@ -456,7 +456,7 @@ $$
 l_s = \left( \frac{\sin\theta}{l_{sx}} + \frac{\cos\theta}{l_{sy}} \right)^{-1} \tag{4.1-9}
 $$
 
-여기서, $`\theta`$는 $`\bar{x}`$방향 철근과 압축 주응력 방향 사이각이고, <img src="../../assets/1fc285824251011c2be23dacd1f1716109cd29dd8d4bacad7d69d3e191e2a21d.gif" alt="l  _{sx}">와 <img src="../../assets/290151687e6873e2cdda9733f78e8bdc212c312680b78ade4aee10490a2298db.gif" alt="l  _{sy}">는 $`\bar{x}`$와 <img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y">방향으로 각각 계산한 균열 간격이다. 주응력 방향으로의 철근비 <img src="../../assets/f994f2d009e1a8ae0e397bbe263edf293e681a03044ba720eedf0e42e4f103a7.gif" alt="rho _{e}">는 부록 식 (4.1-10)에 의해 계산하며, 여기서 <img src="../../assets/ef144412c49bae2c76d9fc60abe8eca2fd713f21a46b85ba288e40bf6f2d06e5.gif" alt="rho _{x}">과 <img src="../../assets/dfd4ca410df0405f781b7e5f5e3a1df51db80e2aeb3ebd076c568c771b1e9a13.gif" alt="rho _{y}">는 $`\bar{x}`$방향과 <img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y">방향에서 콘크리트 유효인장면적을 기준으로 각각 계산한 철근비이다.
+여기서, $`\theta`$는 $`\bar{x}`$방향 철근과 압축 주응력 방향 사이각이고, <img src="../../assets/1fc285824251011c2be23dacd1f1716109cd29dd8d4bacad7d69d3e191e2a21d.gif" alt="l  _{sx}">와 <img src="../../assets/290151687e6873e2cdda9733f78e8bdc212c312680b78ade4aee10490a2298db.gif" alt="l  _{sy}">는 $`\bar{x}`$와 $`u`$방향으로 각각 계산한 균열 간격이다. 주응력 방향으로의 철근비 <img src="../../assets/f994f2d009e1a8ae0e397bbe263edf293e681a03044ba720eedf0e42e4f103a7.gif" alt="rho _{e}">는 부록 식 (4.1-10)에 의해 계산하며, 여기서 <img src="../../assets/ef144412c49bae2c76d9fc60abe8eca2fd713f21a46b85ba288e40bf6f2d06e5.gif" alt="rho _{x}">과 <img src="../../assets/dfd4ca410df0405f781b7e5f5e3a1df51db80e2aeb3ebd076c568c771b1e9a13.gif" alt="rho _{y}">는 $`\bar{x}`$방향과 $`u`$방향에서 콘크리트 유효인장면적을 기준으로 각각 계산한 철근비이다.
 
 $$
 \rho_e = \rho_x \sin^4\theta + \rho_y \cos^4\theta \tag{4.1-10}

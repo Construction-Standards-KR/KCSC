@@ -178,9 +178,9 @@ $`A_c`$     ＝ 부재의 단면적(<img src="../../assets/56da085b095a2002dc88b
 
 $`\Xi_c`$     ＝ 콘크리트의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/f250a132aeac817c0305a6989e716d604095929d67712b89e269efc7b5c41a34.gif" alt="KCSC image">    ＝ 재령 28일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_{ci}`$    ＝ 재령 28일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/0c6da9f01385ac37a80123657c9ff1a0961b81d8e05e88ab81cd5bab55562da2.gif" alt="KCSC image"> ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/0c6da9f01385ac37a80123657c9ff1a0961b81d8e05e88ab81cd5bab55562da2.gif" alt="KCSC image"> ＝ 재령 $`t'`$일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/432d93725d68ff1f3d2ee996f0fc30d7fe662892f96448e289fece0112f47c23.gif" alt="KCSC image">    ＝ 장기변형을 고려할 경우의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
@@ -188,13 +188,13 @@ $`\Xi_c`$     ＝ 콘크리트의 탄성계수(<img src="../../assets/3896d924fa
 
 $`\Xi_s`$     ＝ 철근의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="KCSC image">  ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서 콘크리트의 압축응력(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_c(t')`$  ＝ 재령 $`t'`$일에서 콘크리트의 압축응력(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 $`f_{ck}`$     ＝ 콘크리트의 설계기준압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/aca1a04dbdb2199565c4b8b2e01181d616ddbbfd7dfff18b58c9f897b1298dfa.gif" alt="KCSC image">     ＝ 콘크리트 타설 후<img src="../../assets/11a303a1ab1e27e90a0c861d763c219560820b2aa65381a2b8d332b770aee214.gif" alt="KCSC image">일의 압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/22b0cb1a525cde09f56f4152ee2e5ed50f15289413722b474b79430209ae82c1.gif" alt="KCSC image">     ＝ 콘크리트의 배합강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`f_{cr}`$     ＝ 콘크리트의 배합강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/1c18305a3c1e35d69886b63e2f9cac588e1e2da077bd7c44ece3c4e612c6f2b3.gif" alt="KCSC image">    ＝ 재령 28일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
@@ -204,49 +204,49 @@ $`f_{ck}`$     ＝ 콘크리트의 설계기준압축강도(<img src="../../asse
 
 $`\hbar`$       ＝ 개념 부재치수(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
 
-＝ <img src="../../assets/60484535a7a05d072538f401bead8aec106503cca2ea76d57a89130859b2c9d2.gif" alt="KCSC image">
+＝ $`2A_c/u`$
 
-<img src="../../assets/aec2e94a89717063d9feebadbe4e7d478b32aee1017845e072edddc006a98ae3.gif" alt="KCSC image">     ＝ 외기의 상대습도, <img src="../../assets/4ee6b8e8a9244e157502980e1089cd819827d780fe4fee92456ff9cdf74a2b76.gif" alt="KCSC image">
+$`RH`$     ＝ 외기의 상대습도, <img src="../../assets/4ee6b8e8a9244e157502980e1089cd819827d780fe4fee92456ff9cdf74a2b76.gif" alt="KCSC image">
 
 $`s`$       ＝ 표준편차(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/1eeb5ad06a9b1685adeadd2b8823d85535f8ce6e16d517ff1e78519efddffaf4.gif" alt="KCSC image">      ＝ 콘크리트의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t`$      ＝ 콘크리트의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
 
 <img src="../../assets/da28523abed74ca56cdc8a5973d2f51e90713b07f5826b1f086f6795994de14c.gif" alt="KCSC image">       ＝ 하중이 가해질 때의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
 
-<img src="../../assets/9f7c5a192aba3efd29b04097f62145fe1f4bedc805c7d344cde2d67b43b12307.gif" alt="KCSC image">      ＝ 콘크리트가 외기 중에 노출되었을 때의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
+$`t_s`$      ＝ 콘크리트가 외기 중에 노출되었을 때의 재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
 
 <img src="../../assets/2a2cb7f23e4b1fb65633cd09224afc64f984b0b67d3f547b32d87652e2c7b74b.gif" alt="KCSC image">      ＝ 온도가 20<img src="../../assets/97d957e09f024f0c96aa6875711fe159c960ac96affb0a6d18b4e3259cd589c4.gif" alt="KCSC image">가 아닌 T<img src="../../assets/97d957e09f024f0c96aa6875711fe159c960ac96affb0a6d18b4e3259cd589c4.gif" alt="KCSC image">에서 양생할 경우 등가재령, 일(<img src="../../assets/51a2bc7e5e568720d32b7f0e88f4360f4c8bae8b4a08ec3ba0bcadeb730abf6c.gif" alt="KCSC image">)
 
 $`T`$       ＝ 외기 또는 양생온도, <img src="../../assets/70d833079ec75442bd3d44bd4d9a56f8f148de1c36a503c089cd9aaa8530004f.gif" alt="KCSC image">
 
-<img src="../../assets/0dedd32b7751a4d2f46ac5e10a5cbaf39cbf424f706c42c772e9c526743bb47c.gif" alt="KCSC image">       ＝ 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
+$`u`$       ＝ 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이(<img src="../../assets/681fda61550f210edc741ec2450a938e3f7a237dffb2610659ac12da7cd311b6.gif" alt="KCSC image">)
 
 <img src="../../assets/1b07330957dacd7837cc8da6815c86c66a639d4f3249ca187d5b1c4efc40eeae.gif" alt="KCSC image">  ＝ 콘크리트 강도가 크리프에 미치는 영향함수
 
-<img src="../../assets/966ae951bc7c63204302bd3f5a29fc5f53b6d4d3d184d77705ec6455377467d2.gif" alt="KCSC image">   ＝ 지속하중이 가해지는 시간 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">가 크리프에 미치는 영향함수
+$`\beta(t')`$   ＝ 지속하중이 가해지는 시간 $`t'`$가 크리프에 미치는 영향함수
 
-<img src="../../assets/b2cba2329286dab363ffefe56211b2f0963173cb524a80a4c8123605fd5e781f.gif" alt="KCSC image">＝ 재하기간에 따라 크리프에 미치는 영향함수
+$`\beta_c(t-t')`$＝ 재하기간에 따라 크리프에 미치는 영향함수
 
-<img src="../../assets/034c2c3b8d15d4603896f0aa452c6cad10cb824e5e2922bcccf9116e86088abf.gif" alt="KCSC image">   ＝ 콘크리트 강도 발현에 대한 재령에 따른 보정계수
+$`\beta_{cc}(t)`$   ＝ 콘크리트 강도 발현에 대한 재령에 따른 보정계수
 
-<img src="../../assets/2b88d2d86d366f8efc5f0e8152886b935c722b3fc3e8a7b3ca5f45aa0e4030e3.gif" alt="KCSC image">      ＝ 외기의 상대습도와 부재의 두께에 따른 계수
+$`\beta_H`$      ＝ 외기의 상대습도와 부재의 두께에 따른 계수
 
-<img src="../../assets/13a0e94cd5aa23657c85b4195f915eb67793271c806d88369c2340f2ce09f48a.gif" alt="KCSC image">     ＝ 외기습도에 따른 크리프와 건조수축에 미치는 영향계수
+$`\beta_{RH}`$     ＝ 외기습도에 따른 크리프와 건조수축에 미치는 영향계수
 
-<img src="../../assets/c70e27d8ff52454e9b2a5de601ae0a1f9d4294924eeebffbd773cb432327c84e.gif" alt="KCSC image">＝ 건조기간에 따른 건조수축 변형률 함수
+$`\beta_s(t-t_s)`$＝ 건조기간에 따른 건조수축 변형률 함수
 
-<img src="../../assets/38307923e2a7badd867b095c08fb62f9b5c57d65679245216ae7f7f8d48c62bc.gif" alt="KCSC image">      ＝ 시멘트 종류에 따른 건조수축에 미치는 영향계수
+$`\beta_{sc}`$      ＝ 시멘트 종류에 따른 건조수축에 미치는 영향계수
 
-<img src="../../assets/4a001570612fedefac3b17a3073fb231477ab28f584eaea62fe25a885d1212d4.gif" alt="KCSC image"> ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서<img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="KCSC image">의 응력이 가해졌을 때 시간 $`t`$일에서의 탄성변형률과 크리프를 포함한 전체 변형률
+<img src="../../assets/4a001570612fedefac3b17a3073fb231477ab28f584eaea62fe25a885d1212d4.gif" alt="KCSC image"> ＝ 재령 $`t'`$일에서$`f_c(t')`$의 응력이 가해졌을 때 시간 $`t`$일에서의 탄성변형률과 크리프를 포함한 전체 변형률
 
-<img src="../../assets/985d04e693e0081b6f2bb560d59939f04fa7bde2c7b862a7fcebd5711a48206c.gif" alt="KCSC image">＝ 재령 <img src="../../assets/97dab1b2b9ca7c2a8df758df164a1206fe24d65f3779e7950490b94ca2482ce5.gif" alt="KCSC image">에서 외기에 노출된 콘크리트의 재령 $`t`$에서의 전체 건조수축 변형률
+<img src="../../assets/985d04e693e0081b6f2bb560d59939f04fa7bde2c7b862a7fcebd5711a48206c.gif" alt="KCSC image">＝ 재령 $`t_s`$에서 외기에 노출된 콘크리트의 재령 $`t`$에서의 전체 건조수축 변형률
 
 <img src="../../assets/48965a47158fd393b9fdd2aaa01821f9c5c9c56659bfd4927f16670cd9b4ec8d.gif" alt="KCSC image">    ＝ 개념 건조수축계수
 
-<img src="../../assets/80822702fa75e84ab08231ce21b1cf9ed08a93898467660349bbe945ebece491.gif" alt="KCSC image">  ＝ 콘크리트의 크리프계수
+$`\phi(t, t')`$  ＝ 콘크리트의 크리프계수
 
-<img src="../../assets/2d72caed60c98c44ecbabe440a29301fee9be6b8530813a005e9fe6c79fc8df8.gif" alt="KCSC image">      ＝ 콘크리트의 개념 크리프계수
+$`\phi_0`$      ＝ 콘크리트의 개념 크리프계수
 
 <img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="KCSC image">     ＝외기의 상대습도와 부재 두께가 크리프에 미치는 영향계수
 

@@ -602,11 +602,11 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·탄산화(carbonation): 이산화탄소에 의하여 시멘트 경화체 내의 수산화칼슘이 탄산칼슘으로 변화되어 콘크리트의 알칼리성이 저하되는 현상
 
-·탄산화 속도계수(carbonation rate coefficient): 이산화탄소에 의하여 콘크리트의 알칼리성이 저하되는 속도 보통 mm/$`\sqrt{y}`$으로 표시함(여기서 <img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y">: 재령(년))
+·탄산화 속도계수(carbonation rate coefficient): 이산화탄소에 의하여 콘크리트의 알칼리성이 저하되는 속도 보통 mm/$`\sqrt{y}`$으로 표시함(여기서 $`u`$: 재령(년))
 
 ·탄산화 한계깊이(limit depth): 콘크리트 구조물이 탄산화로 내구성능 저하를 일으키기 시작하는 콘크리트 표면으로부터 성능저하침투깊이
 
-·탄성계수(modulus of elasticity): 재료의 비례한도 이하의 변형률에 대응하는 인장 또는 압축응력의 비 ;콘크리트의 탄성계수는 크게 할선탄성계수 $`\Xi_c`$(KDS 14 20 10(식  4.3-1))와 초기접선탄성계수 <img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E  _{ci}">(KDS 14 20 10(식 4.3-4))로 구분되며, 할선탄성계수를 간단히 탄성계수라고도 함. 강재의 경우 철근의 탄성계수 $`\Xi_s`$(KDS 14 20 10(식 4.3-5))와 프리스트레싱 강재 <img src="../../assets/0e63b9ae38a4366bc3e42cae664e8b904cfd4a4b99db202a37ea37579c26c41b.gif" alt="E  _{ps}">(KDS 14 20 10(식 4.3-6)) 및 형강 <img src="../../assets/9320a4eb188062b10e7bb4e04d61d0b938537ce7b3749192511d43007ac0c51e.gif" alt="E  _{ss}">(KDS 14 20 10(식 4.3-7))로 구분함.
+·탄성계수(modulus of elasticity): 재료의 비례한도 이하의 변형률에 대응하는 인장 또는 압축응력의 비 ;콘크리트의 탄성계수는 크게 할선탄성계수 $`\Xi_c`$(KDS 14 20 10(식  4.3-1))와 초기접선탄성계수 $`\Xi_{cs}`$(KDS 14 20 10(식 4.3-4))로 구분되며, 할선탄성계수를 간단히 탄성계수라고도 함. 강재의 경우 철근의 탄성계수 $`\Xi_s`$(KDS 14 20 10(식 4.3-5))와 프리스트레싱 강재 $`\Xi_{ps}`$(KDS 14 20 10(식 4.3-6)) 및 형강 $`\Xi_{ss}`$(KDS 14 20 10(식 4.3-7))로 구분함.
 
 ·투영면적(projected area): 사각뿔로 가정한 파괴면의 밑면을 대표하기 위해 사용되는 콘크리트 부재면 상의 면적
 
@@ -732,69 +732,69 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·$`\Xi_c`$ : 콘크리트의 탄성계수, MPa
 
-·<img src="../../assets/f250a132aeac817c0305a6989e716d604095929d67712b89e269efc7b5c41a34.gif" alt="E  _{c`i}"> : 재령 28일에서 콘크리트의 초기접선탄성계수, MPa
+·$`\Xi_{ci}`$ : 재령 28일에서 콘크리트의 초기접선탄성계수, MPa
 
-·<img src="../../assets/21fef186cb83e2ac88a90f781a69b9a0002e282d487286e5cdd9d3d3f82d3441.gif" alt="E  _{c`i} (t prime )"> : 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">일에서 콘크리트의 초기접선탄성계수, MPa
+·$`E_{ct}(t')`$ : 재령 $`t'`$일에서 콘크리트의 초기접선탄성계수, MPa
 
 ·$`\Xi_s`$ : 철근의 탄성계수, MPa
 
-·<img src="../../assets/5d3ac07aece4361855ec33ee911a5511a3e767201297d2ecf34f9fe33a576946.gif" alt="f  _{c`}(t prime )"> : 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">일에서 콘크리트의 압축응력, MPa
+·$`f_c(t')`$ : 재령 $`t'`$일에서 콘크리트의 압축응력, MPa
 
 ·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
-·<img src="../../assets/22b0cb1a525cde09f56f4152ee2e5ed50f15289413722b474b79430209ae82c1.gif" alt="f  _{cr}"> : 콘크리트의 배합강도, MPa
+·$`f_{cr}`$ : 콘크리트의 배합강도, MPa
 
-·<img src="../../assets/c553ef1edf979cdac79ff0499cde369161b458191f53772dca5449fdbd2a14bc.gif" alt="f _{cm}"> : 콘크리트의 평균 압축강도, MPa
+·$`f_{cm}`$ : 콘크리트의 평균 압축강도, MPa
 
-·<img src="../../assets/d779f5dbcf5ba63ec19d264f10796d1a648487b11194abcc42395f1eefb74563.gif" alt="f _{cm} (t)"> : 재령 $`t`$일에서 콘크리트의 평균 압축강도, MPa
+·$`f_{cm}(t)`$ : 재령 $`t`$일에서 콘크리트의 평균 압축강도, MPa
 
-·$`\hbar`$ : 개념부재 치수, mm <img src="../../assets/7f62f8db4544519607db0cea820df9832376d90b59721010d993dfe769c15ab0.gif" alt="="><img src="../../assets/60484535a7a05d072538f401bead8aec106503cca2ea76d57a89130859b2c9d2.gif" alt="2A  _{c} ``/``u">
+·$`\hbar`$ : 개념부재 치수, mm $`=`$$`2A_c/u`$
 
-·<img src="../../assets/aec2e94a89717063d9feebadbe4e7d478b32aee1017845e072edddc006a98ae3.gif" alt="RH"> : 외기의 상대습도, %
+·$`RH`$ : 외기의 상대습도, %
 
 ·$`s`$ : 표준편차, MPa
 
-·<img src="../../assets/1eeb5ad06a9b1685adeadd2b8823d85535f8ce6e16d517ff1e78519efddffaf4.gif" alt="t~"> : 콘크리트의 재령, 일(day)
+·$`t`$ : 콘크리트의 재령, 일(day)
 
-·<img src="../../assets/6a43c5c4a484d3cf740f8e47c6218219738030662cde6a63796b69075f20c765.gif" alt="t prime ~"> : 하중이 가해질 때의 재령, 일(day)
+·$`t'`$ : 하중이 가해질 때의 재령, 일(day)
 
-·<img src="../../assets/9f7c5a192aba3efd29b04097f62145fe1f4bedc805c7d344cde2d67b43b12307.gif" alt="t  _{s~}"> : 콘크리트가 외기 중에 노출되었을 때의 재령, 일(day)
+·$`t_s`$ : 콘크리트가 외기 중에 노출되었을 때의 재령, 일(day)
 
-·<img src="../../assets/8d07563d654b02ab9629165bfec60cae671a8f4e921a5a18fbe5da80319853ec.gif" alt="t prime   _{T}"> : 온도가 20 ℃가 아닌 $`T`$ ℃에서 양생할 경우 등가재령, 일(day)
+·$`t'_T`$ : 온도가 20 ℃가 아닌 $`T`$ ℃에서 양생할 경우 등가재령, 일(day)
 
 ·$`T`$  : 외기 또는 양생온도, ℃
 
-·<img src="../../assets/0dedd32b7751a4d2f46ac5e10a5cbaf39cbf424f706c42c772e9c526743bb47c.gif" alt="u"> : 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이, mm
+·$`u`$ : 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이, mm
 
-·<img src="../../assets/877bf2cbab4a841bab80afa02efc870d4eb686eddae9abdbf8320a563cbc8c5a.gif" alt="beta (f _{cm} )"> : 콘크리트 강도가 크리프에 미치는 영향함수, 식 (3.1-5) 참조
+·$`\beta(f_{cm})`$ : 콘크리트 강도가 크리프에 미치는 영향함수, 식 (3.1-5) 참조
 
-·<img src="../../assets/966ae951bc7c63204302bd3f5a29fc5f53b6d4d3d184d77705ec6455377467d2.gif" alt=" beta( t&#x27;)    "> : 지속하중이 가해지는 시간 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">가 크리프에 미치는 영향함수, 식 (3.1-6) 참조
+·$`\beta(t')`$ : 지속하중이 가해지는 시간 $`t'`$가 크리프에 미치는 영향함수, 식 (3.1-6) 참조
 
-·<img src="../../assets/b2cba2329286dab363ffefe56211b2f0963173cb524a80a4c8123605fd5e781f.gif" alt=" beta _c (t－ t&#x27;)    "> : 재하기간에 따라 크리프에 미치는 영향함수, 식 (3.1-7) 참조
+·$`\beta_c(t-t')`$ : 재하기간에 따라 크리프에 미치는 영향함수, 식 (3.1-7) 참조
 
-·<img src="../../assets/034c2c3b8d15d4603896f0aa452c6cad10cb824e5e2922bcccf9116e86088abf.gif" alt=" beta _cc`` (t)  "> : 콘크리트 강도 발현에 대한 재령에 따른 보정계수
+·$`\beta_{cc}(t)`$ : 콘크리트 강도 발현에 대한 재령에 따른 보정계수
 
-·<img src="../../assets/2b88d2d86d366f8efc5f0e8152886b935c722b3fc3e8a7b3ca5f45aa0e4030e3.gif" alt=" beta_ H  "> : 외기의 상대습도와 부재의 두께에 따른 계수, 식 (3.1-7)과 식 (3.1-8) 참조
+·$`\beta_H`$ : 외기의 상대습도와 부재의 두께에 따른 계수, 식 (3.1-7)과 식 (3.1-8) 참조
 
-·<img src="../../assets/9bfda0e6117348e1b8b26d23ed54c08269ebfaf9cc1465fcedd2aed6dd1ec6a2.gif" alt="beta_H,T"> : 온도변화에 따라 보정된 <img src="../../assets/2b88d2d86d366f8efc5f0e8152886b935c722b3fc3e8a7b3ca5f45aa0e4030e3.gif" alt="beta_H">, 식 (3.1-14) 참조
+·$`\beta_{H,T}`$ : 온도변화에 따라 보정된 $`\beta_H`$, 식 (3.1-14) 참조
 
-·<img src="../../assets/13a0e94cd5aa23657c85b4195f915eb67793271c806d88369c2340f2ce09f48a.gif" alt=" beta _RH   "> : 외기습도에 따른 크리프와 수축에 미치는 영향계수, 식 (3.1-21) 참조
+·$`\beta_{RH}`$ : 외기습도에 따른 크리프와 수축에 미치는 영향계수, 식 (3.1-21) 참조
 
-·<img src="../../assets/c70e27d8ff52454e9b2a5de601ae0a1f9d4294924eeebffbd773cb432327c84e.gif" alt=" beta _s (t－ t_s )    "> : 건조기간에 따른 수축 변형률 함수, 식 (3.1-22) 참조
+·$`\beta_s(t-t_s)`$ : 건조기간에 따른 수축 변형률 함수, 식 (3.1-22) 참조
 
-·<img src="../../assets/38307923e2a7badd867b095c08fb62f9b5c57d65679245216ae7f7f8d48c62bc.gif" alt=" beta _sc    "> : 시멘트 종류에 따른 수축에 미치는 영향계수
+·$`\beta_{sc}`$ : 시멘트 종류에 따른 수축에 미치는 영향계수
 
-·<img src="../../assets/f3659631949feb17e8b418afd60895e203f6a83b90a94c1cf8b4d862a1dfbc4f.gif" alt="varepsilon _{c sigma}`(t,`` t&#x27;)    "> : 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">일에서 <img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="f_c (t&#x27;)  ">의 응력이 가해졌을 때 시간 $`t`$일에서 탄성변형률과 크리프를 포함한 전체 변형률
+·$`\varepsilon_{c\sigma}(t, t')`$ : 재령 $`t'`$일에서 $`f_c(t')`$의 응력이 가해졌을 때 시간 $`t`$일에서 탄성변형률과 크리프를 포함한 전체 변형률
 
-·<img src="../../assets/f5abdf33f94a1763c8384739a9c66bac727cf071125510fccfa5bf6d3af9e180.gif" alt="varepsilon _{s h}(t,`` t_s )    "> : 재령 <img src="../../assets/97dab1b2b9ca7c2a8df758df164a1206fe24d65f3779e7950490b94ca2482ce5.gif" alt="t_s">에서 외기에 노출된 콘크리트의 재령 $`t`$에서 전체 수축변형률
+·$`\varepsilon_{sh}(t, t_s)`$ : 재령 $`t_s`$에서 외기에 노출된 콘크리트의 재령 $`t`$에서 전체 수축변형률
 
-·<img src="../../assets/0d71be36088181a35235826a8ff98d41e1605e071787a71f47c342c53fb602a9.gif" alt="varepsilon   _{sho} "> : 개념 수축계수, 식 (3.1-19) 참조
+·$`\varepsilon_{sh0}`$ : 개념 수축계수, 식 (3.1-19) 참조
 
-·<img src="../../assets/80822702fa75e84ab08231ce21b1cf9ed08a93898467660349bbe945ebece491.gif" alt="phi(t, ``t&#x27;)  "> : 콘크리트의 크리프계수
+·$`\phi(t, t')`$ : 콘크리트의 크리프계수
 
-·<img src="../../assets/2d72caed60c98c44ecbabe440a29301fee9be6b8530813a005e9fe6c79fc8df8.gif" alt="phi_o  "> : 콘크리트의 개념 크리프계수, 식 (3.1-3) 참조
+·$`\phi_0`$ : 콘크리트의 개념 크리프계수, 식 (3.1-3) 참조
 
-·<img src="../../assets/f97d8ee657d93549fd79594e59748510fde36aa7da5a3240354a512af9143805.gif" alt="phi   _{o,k}"> : 작용 응력의 크기에 따라 보정된 <img src="../../assets/2d72caed60c98c44ecbabe440a29301fee9be6b8530813a005e9fe6c79fc8df8.gif" alt="phi_o">, 식 (3.1-11) 참조
+·$`\phi_{0,k}`$ : 작용 응력의 크기에 따라 보정된 $`\phi_0`$, 식 (3.1-11) 참조
 
 ·<img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi _RH  "> : 외기의 상대습도와 부재 두께가 크리프에 미치는 영향계수, 식 (3.1-4) 참조
 
@@ -928,13 +928,13 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 (5)콘크리트의 크리프는 다음의 규정에 따라 예측할 수 있다.
 
-① 시간 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">에서 작용 응력 <img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="f_c (t&#x27;)">에 의한 콘크리트의 순간 변형 및 크리프 변형을 함께 고려한 전체 변형률 <img src="../../assets/be36ed84893ed00838280ca6f2e40bbb617b9fd97552dca598fb1b99b2a32fa5.gif" alt="varepsilon_{{c}{sigma}}(t,~t&#x27;)">는 콘크리트의 압축강도 또는 설계기준압축강도, 부재의 크기, 평균 상대습도, 재하할 때의 재령, 재하기간, 시멘트 종류, 양생온도, 온도변화, 작용 응력의 크기 등에 따라 식 (3.1-1)을 사용하여 구할 수 있다.
+① 시간 $`t'`$에서 작용 응력 $`f_c(t')`$에 의한 콘크리트의 순간 변형 및 크리프 변형을 함께 고려한 전체 변형률 <img src="../../assets/be36ed84893ed00838280ca6f2e40bbb617b9fd97552dca598fb1b99b2a32fa5.gif" alt="varepsilon_{{c}{sigma}}(t,~t&#x27;)">는 콘크리트의 압축강도 또는 설계기준압축강도, 부재의 크기, 평균 상대습도, 재하할 때의 재령, 재하기간, 시멘트 종류, 양생온도, 온도변화, 작용 응력의 크기 등에 따라 식 (3.1-1)을 사용하여 구할 수 있다.
 
 $$
 \varepsilon_{c\sigma}(t, t') = f_c(t') \left[ \frac{1}{E_{ci}(t')} + \frac{\phi(t, t')}{E_{ci}} \right] \tag{3.1-1}
 $$
 
-여기서, <img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E_ci">는 KDS 14 20 10(식 (4.3-4))에 의해 구하고, <img src="../../assets/e29cea7bfebea978c2d8b49db70e442a6595e7b7a197b65ee96a75a2ff4351fa.gif" alt="E_ci (t&#x27;)">는 식 (3.1-17)에 의해서 구하여야 한다.
+여기서, $`\Xi_{cs}`$는 KDS 14 20 10(식 (4.3-4))에 의해 구하고, <img src="../../assets/e29cea7bfebea978c2d8b49db70e442a6595e7b7a197b65ee96a75a2ff4351fa.gif" alt="E_ci (t&#x27;)">는 식 (3.1-17)에 의해서 구하여야 한다.
 
 ② 식 (3.1-1)에서 크리프계수 <img src="../../assets/dde640479adb3dae25ecae3ddb67a5eeb7867ce9d5c40988ba133472fdec4a10.gif" alt="phi (t, t&#x27;)">는 양생온도가 20 ℃이고, 하중이 작용하는 동안의 대기온도 20 ℃인 경우를 기준으로 한 것으로서 다음과 같이 구할 수 있다.
 
@@ -968,13 +968,13 @@ $$
 \beta_H = 1.5 \left[ 1 + (0.012 RH)^{18} \right] h + 250 \le 1,500 (일) \tag{3.1-8}
 $$
 
-그리고 여기서 <img src="../../assets/c553ef1edf979cdac79ff0499cde369161b458191f53772dca5449fdbd2a14bc.gif" alt="f _{cm}">은 KDS 14 20 10(식 (4.3-3))을 따른다.
+그리고 여기서 $`f_{cm}`$은 KDS 14 20 10(식 (4.3-3))을 따른다.
 
 ③ 작용 응력의 크기, 온도 및 시멘트의 종류에 따라 식 (3.1-2)의 크리프계수는 다음과 같이 보정하여야 한다.
 
 가. 양생온도 및 시멘트 종류에 따른 보정계수
 
-양생 동안 온도의 변화가 있거나 20 ℃가 아닌 대기에 노출되어 있는 경우, 재하할 때의 콘크리트 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">는 온도와 시멘트 종류를 고려하여 다음과 같이 보정하여야 한다.
+양생 동안 온도의 변화가 있거나 20 ℃가 아닌 대기에 노출되어 있는 경우, 재하할 때의 콘크리트 재령 $`t'`$는 온도와 시멘트 종류를 고려하여 다음과 같이 보정하여야 한다.
 
 $$
 t' = t'_T \left[ \frac{9}{2 + (t'_T)^{1.2}} + 1 \right]^\alpha \ge 0.5 (일) \tag{3.1-9}
@@ -990,7 +990,7 @@ $$
 
 나. 작용 응력의 크기에 따른 보정계수
 
-작용 응력 <img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="f  _{c} (t prime )">가 <img src="../../assets/7b982b990309408f05f81e03a41c3c5ae7af3e64e97f4f8ef6c7c844f269cfb3.gif" alt="0.4``f _{cm} (t prime )&lt;|f _{c} (t prime )|"><img src="../../assets/151a060463e6f244a17ad1ffa883c939cbfb4290c48bf38d8200d866c7e48b54.gif" alt="&lt;``0.6``f _{cm} (t prime )">인 경우 식 (3.1-3)의 <img src="../../assets/2d72caed60c98c44ecbabe440a29301fee9be6b8530813a005e9fe6c79fc8df8.gif" alt="phi   _{o}">를 식 (3.1-11)과 같이 보정하여 크리프의 비선형성을 고려하여야 한다.
+작용 응력 $`f_c(t')`$가 <img src="../../assets/7b982b990309408f05f81e03a41c3c5ae7af3e64e97f4f8ef6c7c844f269cfb3.gif" alt="0.4``f _{cm} (t prime )&lt;|f _{c} (t prime )|"><img src="../../assets/151a060463e6f244a17ad1ffa883c939cbfb4290c48bf38d8200d866c7e48b54.gif" alt="&lt;``0.6``f _{cm} (t prime )">인 경우 식 (3.1-3)의 $`\phi_0`$를 식 (3.1-11)과 같이 보정하여 크리프의 비선형성을 고려하여야 한다.
 
 $$
 \phi_{o,k} = \phi_o \exp \left[ 1.5 \left( \frac{|f_c(t')|}{f_{cm}(t')} - 0.4 \right) \right] \tag{3.1-11}
@@ -1000,7 +1000,7 @@ $$
 
 다. 온도변화에 따른 보정계수
 
-지속하중이 작용하는 동안 온도가 5 ℃에서 80 ℃까지 변화할 때 크리프계수는 식 (3.1-4)의 <img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi_RH">를 식 (3.1-13)으로, 그리고 식 (3.1-8)의 <img src="../../assets/2b88d2d86d366f8efc5f0e8152886b935c722b3fc3e8a7b3ca5f45aa0e4030e3.gif" alt="beta_H">를 식 (3.1-14)로 보정하여 식 (3.1-12)에 의해 구하여야 한다.
+지속하중이 작용하는 동안 온도가 5 ℃에서 80 ℃까지 변화할 때 크리프계수는 식 (3.1-4)의 <img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi_RH">를 식 (3.1-13)으로, 그리고 식 (3.1-8)의 $`\beta_H`$를 식 (3.1-14)로 보정하여 식 (3.1-12)에 의해 구하여야 한다.
 
 $$
 \phi(t, t') = \beta_c(t - t') \phi_o + 0.0004(T - 20)^2 \tag{3.1-12}
@@ -1016,7 +1016,7 @@ $$
 \beta_{H,T} = \exp \left[ \frac{1,500}{273 + T} - 5.12 \right] \beta_H \tag{3.1-14}
 $$
 
-④ 28일 평균 압축강도 <img src="../../assets/c553ef1edf979cdac79ff0499cde369161b458191f53772dca5449fdbd2a14bc.gif" alt="f _{cm}">은  KDS 14 20 10(식 (4.3-3))으로 구하며, 시간에 따른 콘크리트의 강도발현 <img src="../../assets/d779f5dbcf5ba63ec19d264f10796d1a648487b11194abcc42395f1eefb74563.gif" alt="f _{cm} (t)">는 식 (3.1-15)와 같이 구할 수 있다.
+④ 28일 평균 압축강도 $`f_{cm}`$은  KDS 14 20 10(식 (4.3-3))으로 구하며, 시간에 따른 콘크리트의 강도발현 $`f_{cm}(t)`$는 식 (3.1-15)와 같이 구할 수 있다.
 
 $$
 f_{cm}(t) = \beta_{cc}(t) f_{cm} \tag{3.1-15}
@@ -1028,7 +1028,7 @@ $$
 
 <img src="../../assets/64a9b69b6f099f00a28610a59a5f9ead2397e9010df7ca06f18eaa4e38147a9d.gif" alt="beta   _{sc} = {cases{0.35``:`1종``시멘트``습윤``양생#0.15``:`1종``시멘트``증기``양생 pile{#}#0.25``:`3종``시멘트``습윤``양생``#0.12``:`3종``시멘트``증기``양생 pile{#}#0.40``:`2종``시멘트}}">
 
-여기서, <img src="../../assets/5cecc7b2c32b71d0fa38869a5ea613bbd41fd03c5b7357f0e763b831c863ead5.gif" alt="beta   _{cc} (t)">는 시간에 따른 강도발현속도이고, <img src="../../assets/38307923e2a7badd867b095c08fb62f9b5c57d65679245216ae7f7f8d48c62bc.gif" alt="beta   _{sc}">는 시멘트 종류에 따른 상수이다.
+여기서, <img src="../../assets/5cecc7b2c32b71d0fa38869a5ea613bbd41fd03c5b7357f0e763b831c863ead5.gif" alt="beta   _{cc} (t)">는 시간에 따른 강도발현속도이고, $`\beta_{sc}`$는 시멘트 종류에 따른 상수이다.
 
 ⑤ 크리프 변형을 계산할 때 콘크리트의 초기접선탄성계수는 KDS 14 20 10(식 (4.3-4))로 구하여야 한다. 한편, 초기접선탄성계수 <img src="../../assets/9c937b66415bfc7825297d8195645c1d488a49180d2bfbf9ca9c423d0b08476f.gif" alt="E  _{ci} (t)">의 시간에 따른 변화는 다음 식 (3.1-17)과 같이 구하여야 하며 <img src="../../assets/5cecc7b2c32b71d0fa38869a5ea613bbd41fd03c5b7357f0e763b831c863ead5.gif" alt="beta   _{cc} (t)">는 식 (3.1-16)과 같다.
 
@@ -1044,7 +1044,7 @@ $$
 \varepsilon_{sh}(t, t_s) = \varepsilon_{sho} \beta_s(t - t_s) \tag{3.1-18}
 $$
 
-여기서, <img src="../../assets/0d71be36088181a35235826a8ff98d41e1605e071787a71f47c342c53fb602a9.gif" alt="varepsilon   _{sho}">와 <img src="../../assets/4cb30904f16555b3ef9ebcc250d179e29a2ca6a8894f521fbf7f8f357741a311.gif" alt="beta   _{s} (t`－`t  _{s} )">는 다음 식 (3.1-19)에서 식 (3.1-22)까지에 의해 계산하여야 한다.
+여기서, $`\varepsilon_{sh0}`$와 <img src="../../assets/4cb30904f16555b3ef9ebcc250d179e29a2ca6a8894f521fbf7f8f357741a311.gif" alt="beta   _{s} (t`－`t  _{s} )">는 다음 식 (3.1-19)에서 식 (3.1-22)까지에 의해 계산하여야 한다.
 
 $$
 \varepsilon_{sho} = \varepsilon_s(f_{cm}) \beta_{RH} \tag{3.1-19}
@@ -1064,7 +1064,7 @@ $$
 
 <img src="../../assets/9384307d2c4c627a0f87331cdfd67c62f3f44a77486fbbc85f6f729a5d73393d.gif" alt="beta   _{sc} ＝ cases{4~:`2종~시멘트#5~:`1종,`5종~시멘트#8~:`3종~시멘트}">
 
-외기의 온도가 20 ℃가 아닌 경우 <img src="../../assets/13a0e94cd5aa23657c85b4195f915eb67793271c806d88369c2340f2ce09f48a.gif" alt="beta   _{RH}"> 및 <img src="../../assets/c70e27d8ff52454e9b2a5de601ae0a1f9d4294924eeebffbd773cb432327c84e.gif" alt="beta   _{s} (t－t  _{s} )">는 다음 식 (3.1-23)과 식 (3.1-24)에 의해 보정하여야 한다.
+외기의 온도가 20 ℃가 아닌 경우 $`\beta_{RH}`$ 및 $`\beta_s(t-t_s)`$는 다음 식 (3.1-23)과 식 (3.1-24)에 의해 보정하여야 한다.
 
 $$
 \beta_{RH,T} = \left[ 1 + \left( \frac{8}{103 - RH} \right) \left( \frac{T - 20}{40} \right) \right] \beta_{RH} \tag{3.1-23}
@@ -1104,7 +1104,7 @@ $$
 
 (2)배합강도는 다음에 따라 결정하여야 한다.
 
-① 콘크리트 배합을 선정할 때 기초하는 배합강도 <img src="../../assets/22b0cb1a525cde09f56f4152ee2e5ed50f15289413722b474b79430209ae82c1.gif" alt="f_cr">은 3.1.4(1)의 규정에 따라 계산된 표준편차를 이용하여 계산한다. 이때 배합강도는 설계기준압축강도가 35MPa 이하인 경우 식 (3.1-25)와 식 (3.1-26)으로 계산된 두 값 중 큰 값으로 정하며, 또한 설계기준압축강도가 35MPa을 초과하는 경우는 식 (3.1-25)와 식 (3.1-27)로 계산된 두 값 중 큰 값으로 정한다.
+① 콘크리트 배합을 선정할 때 기초하는 배합강도 $`f_{cr}`$은 3.1.4(1)의 규정에 따라 계산된 표준편차를 이용하여 계산한다. 이때 배합강도는 설계기준압축강도가 35MPa 이하인 경우 식 (3.1-25)와 식 (3.1-26)으로 계산된 두 값 중 큰 값으로 정하며, 또한 설계기준압축강도가 35MPa을 초과하는 경우는 식 (3.1-25)와 식 (3.1-27)로 계산된 두 값 중 큰 값으로 정한다.
 
 <img src="../../assets/824a1a4b7bedd84a3deaae56d8ca72d04916ec00e80246a49d4b12deeba6e3ce.gif" alt="f  _{ck``} ` LEQ `35`">MPa인 경우,
 
@@ -1126,11 +1126,11 @@ $$
 f_{cr}=0.9f_{ck}+2.33s \tag{3.1-27}
 $$
 
-② 배합강도 <img src="../../assets/22b0cb1a525cde09f56f4152ee2e5ed50f15289413722b474b79430209ae82c1.gif" alt="f  _{cr}">은 상기 (1)의 요건에 맞는 표준편차의 계산을 위한 현장강도 기록자료가 없을 경우 또는 압축강도의 시험횟수가 14회 이하인 경우 다음 표 3.1-2에 따라 결정하여야 한다.
+② 배합강도 $`f_{cr}`$은 상기 (1)의 요건에 맞는 표준편차의 계산을 위한 현장강도 기록자료가 없을 경우 또는 압축강도의 시험횟수가 14회 이하인 경우 다음 표 3.1-2에 따라 결정하여야 한다.
 
 <table><caption>표 3.1-2 시험횟수가 14회 이하이거나 기록이 없는 경우의 배합강도</caption><tbody><tr> <td> 설계기준압축강도, <img src="../../assets/e91501febe89b360575f487dded3d96d5975ec57f3488001683d298748c2f86c.gif" alt="bold f  _{ck}">(MPa) </td> <td> 배합강도, <img src="../../assets/a72d0ac8eeb9e016718f468c11fc976a0757dc45acaea9e8ecf909e5d8def398.gif" alt="bold f  _{cr}">(MPa) </td></tr><tr> <td> 21 미만 21 이상 35 이하 35 초과 </td> <td> <img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 7 <img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 8.5 1.1<img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 5.0 </td></tr></tbody></table>
 
-(3)배합강도는 시공 중 자료 취득이 가능하면, $`f_{ck}`$보다 커야 하는 <img src="../../assets/22b0cb1a525cde09f56f4152ee2e5ed50f15289413722b474b79430209ae82c1.gif" alt="f  _{cr}">의 초과 값은 다음의 ①과 ③을 동시에 만족하거나 또는 ②와 ③을 동시에 만족하는 경우 감소시킬 수 있다.
+(3)배합강도는 시공 중 자료 취득이 가능하면, $`f_{ck}`$보다 커야 하는 $`f_{cr}`$의 초과 값은 다음의 ①과 ③을 동시에 만족하거나 또는 ②와 ③을 동시에 만족하는 경우 감소시킬 수 있다.
 
 ① 30회 또는 그 이상의 시험결과를 이용하여 구한 시험결과의 평균이 3.1.4.(1)①에 따라 계산한 표준편차를 사용하여 계산한 상기 (2)①의 조건값을 초과한 경우
 
