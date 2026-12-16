@@ -112,11 +112,11 @@ captured_blocks_sha256: "bc1b61b359de166d139875a0698997a543424064714f3827b40f77c
 
 <img src="../../assets/9594e23b2a1bc9d9af6d43addd99a8ca2afb184e7fb772f573970e4958e04468.gif" alt="KCSC image">∼<img src="../../assets/943961e571b2a6379c5a28748dc4d57b9700fd2a5379808ad685752de97360b0.gif" alt="KCSC image">                   (3.3-1)
 
-여기서, <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image"> : 한달평균사용 전력량 (kWh)
+여기서, $`C`$ : 한달평균사용 전력량 (kWh)
 
 0.25∼0.3 : 부하율 (현장조건에 따라 다르나 보통은 이 범위의 수치를 사용할 수 있다.
 
-<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image"> : 하루의 시간 (24시간)
+$`T`$ : 하루의 시간 (24시간)
 
 <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 한달의 일수 (30일)
 

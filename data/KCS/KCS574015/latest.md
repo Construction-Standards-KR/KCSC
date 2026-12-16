@@ -1244,7 +1244,7 @@ KS F 2451에 준하는 모르터 시험체를 사용하고, 형성 후 48시간 
 
 <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image"> : 전압(volts, V)
 
-<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> : 저항(ohms, Ω)
+$`R`$ : 저항(ohms, Ω)
 
 측정은 30분 간격으로 6시간 동안 저항 양단에 걸리는 전압을 측정하고 이를 전류로 환산한 후 다음 식을 이용하여 회로를 통과한 총전하량을 산정한다.
 

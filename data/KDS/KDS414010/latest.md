@@ -380,7 +380,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image"> ：압축 판요소의 두께
 
-<img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image"> ：원형강관의 외측 직경
+$`D`$ ：원형강관의 외측 직경
 
 (2) 매입형, 충전형 및 노출형 합성부재에서 압축강재요소의 최대응력과 응력-변형률 관계는 다음과 같다.
 

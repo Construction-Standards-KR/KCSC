@@ -384,7 +384,7 @@ $$
 
 (1) 단부보강 구간에 대한 허용균열폭은 일반적으로 다음과 같이 산정한다.
 
-허용균열폭(mm) : <img src="../../assets/0d0fc2192776640f1077b37778faba0c7373aa6970d607f01ab92a67966e9202.gif" alt="KCSC image"> = 0.004 × <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">                (4.5-1)
+허용균열폭(mm) : <img src="../../assets/0d0fc2192776640f1077b37778faba0c7373aa6970d607f01ab92a67966e9202.gif" alt="KCSC image"> = 0.004 × $`C`$                (4.5-1)
 
 식에서, <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> : 철근콘크리트의 최소 피복두께(㎝)
 

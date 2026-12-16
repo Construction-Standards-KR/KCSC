@@ -130,7 +130,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·<img src="../../assets/da761a4f87ab19f7493474c3429b9913362eb5a50fee308ef5b16455444af4d8.gif" alt="KCSC image">    : 피복 두께, mm
 
-·<img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">    : 인장보강근의 중심간 간격의 1/2 또는 보강근 중심에서 가장 가까운 콘크리트 외측까지의 거리, mm
+·$`C`$    : 인장보강근의 중심간 간격의 1/2 또는 보강근 중심에서 가장 가까운 콘크리트 외측까지의 거리, mm
 
 ·<img src="../../assets/14855666cae33f30b696defc2dfe941783460c2af2e1e817ea4a28607dfdc56f.gif" alt="KCSC image">    : 부착 감소계수
 

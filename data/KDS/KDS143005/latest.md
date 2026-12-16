@@ -340,7 +340,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/4782bd0c7afd17d6ada1855094caafb9af785d68d19799747ec148f8e53d9763.gif" alt="KCSC image">       :       복부의 단면적 (mm2)
 
-● <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">         :       빙압계수 (0.3~0.7)
+● $`C`$         :       빙압계수 (0.3~0.7)
 
 ● <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">        :       한계세장비
 
@@ -356,7 +356,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">        :       강재의 탄성계수(MPa)
 
-● <img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">         :       널말뚝의 허용휨응력 (MPa)
+● $`F_a`$         :       널말뚝의 허용휨응력 (MPa)
 
 ● <img src="../../assets/0fec1dc3f037432a6336f92e84cc6d20ac5939c4a3160fda146c3a27b02b8b39.gif" alt="KCSC image">       :       압축력이 없는 경우 허용휨응력 (MPa)
 
@@ -436,7 +436,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/4657feba71c184b2bddfba40f6a862ba97095d7f0fb926a43caef626c2c71416.gif" alt="KCSC image">       :       플랜지 또는 모멘트 접합판에 의하여 전달되는 힘 (N)
 
-● <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">         :       집중력 또는 반력 (N)
+● $`R`$         :       집중력 또는 반력 (N)
 
 ● <img src="../../assets/5ba78a76ade3e99e9c547a8a040d6a9a3ea54c2cddc371cb2bc6aabf5d11ee78.gif" alt="KCSC image">       :       아치의 곡률반경(mm)
 
@@ -444,7 +444,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/3dbc4ee1259cb7b99feb6938e9fb338171c92df1f2e0540624fb814ca67bfd5d.gif" alt="KCSC image">         :       고장력볼트의 허용전단응력 (MPa)
 
-● <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">         :       유효세장비
+● $`S`$         :       유효세장비
 
 ● <img src="../../assets/2ab697c67e1c33525a62b332d87fff4cb1ea3a2d7d7f0c491c9978890a198692.gif" alt="KCSC image">       :       합성보의 압축측에 대한 환산단면계수 (mm3)
 
@@ -454,7 +454,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/3fdc569a4939945db0d6625f6a421c8b8af90239ce4897ed48f12e4ece8df60a.gif" alt="KCSC image">       :       합성보의 인장측에 대한 환산단면계수  (mm3)
 
-● <img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">         :       타이로드의 장력 (N)
+● $`T`$         :       타이로드의 장력 (N)
 
 ● <img src="../../assets/55567fe264f3a92424429f8bf37185a17471e00bd9cf6115cd3e6bed7eb6970d.gif" alt="KCSC image">         :       설계 볼트 장력(N)
 

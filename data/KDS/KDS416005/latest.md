@@ -148,7 +148,7 @@ captured_blocks_sha256: "28037970d0a36d32ab2c9f101196a508a1a8de3eda5145bd4a21690
 
 $`F`$   ：액체의 압력이나 무게 때문에 발생하는 하중이나 관계된 모멘트와 힘
 
-<img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">  ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
+$`F_a`$  ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
 
 <img src="../../assets/adc335743fa039ce2b0104fa7d8155217539281df4fbe5566776068cd9ef8c1b.gif" alt="KCSC image">   ：설계축하중에 의한 축압축응력(MPa)
 
@@ -264,11 +264,11 @@ $`L`$   ：활하중 또는 활하중으로 발생하는 부재응력
 
 <img src="../../assets/ea4c88a22de857caaa85bc6b5a4362b64d4959c5c99242a520294b42be754f3e.gif" alt="KCSC image">   ：단면에서 총철근단면적에 대한 절단철근면적의 비율
 
-<img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">    ：단면계수(mm3)
+$`S`$    ：단면계수(mm3)
 
 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">    ：주철근간격에 평행한 방향에서 스터럽 또는 굽힘철근의 간격(mm)
 
-<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">   ：온도, 크리프, 수축, 정착의 효과
+$`T`$   ：온도, 크리프, 수축, 정착의 효과
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">    ：겹, 벽 또는 기둥의 유효두께(mm)
 

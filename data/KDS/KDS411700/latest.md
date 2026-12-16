@@ -76,7 +76,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 · 설계변위：면진시스템의 강성 중심에서 구한 설계지진 시 횡변위.
 
-· 설계스펙트럼가속도：설계지진에 대한 단주기와 주기 1초에서의 응답스펙트럼가속도(<img src="../../assets/1fe94f9635f73e00ce2da2a88f7c8ef5511e90d6b84a72cdc2814cc51638628d.gif" alt="KCSC image">, <img src="../../assets/723a9f28db2921c179aba099fb17723d77aa0b6ec4c5160bfc80bcac74ee0cca.gif" alt="KCSC image">).
+· 설계스펙트럼가속도：설계지진에 대한 단주기와 주기 1초에서의 응답스펙트럼가속도($`S_{D3}`$, $`S_{D1}`$).
 
 · 설계지진：건축물 혹은 비구조요소의 중요도 및 성능목표별 지진의 재현주기에 따라 2장에서 정의한 기본설계지진에 중요도계수 및 위험도계수를 곱한 지진
 
@@ -232,11 +232,11 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/57157534a575fbb8c18e51aadd99bc26ea5fc6f6f85249dadc80f89aee59b94d.gif" alt="KCSC image">    : i층에서 x모드의 모드참여계수,
 
-·  <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">    : 반응수정계수
+·  $`R`$    : 반응수정계수
 
 ·  <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">   : 비구조요소의 반응수정계수
 
-·  <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">    : 재현주기 2400년을 기준으로 정의되는 최대고려지진의 유효지반가속도
+·  $`S`$    : 재현주기 2400년을 기준으로 정의되는 최대고려지진의 유효지반가속도
 
 ·  <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">    : 슬로싱 성분의 스펙트럼가속도
 
@@ -248,7 +248,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/909d2db96913444f850b8e918bc4fab98480b80dc2214c9f08f362ee5e12dc93.gif" alt="KCSC image">  : 단주기의 설계스펙트럼가속도
 
-·  <img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">    : 건축물 또는 건물외구조물의 기본진동주기(초)
+·  $`T`$    : 건축물 또는 건물외구조물의 기본진동주기(초)
 
 ·  <img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image">    : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
 
@@ -544,7 +544,7 @@ $$
 S_a = \frac{S_{D1} T_L}{T^2} \tag{4.2-3}
 $$
 
-여기서,<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">：구조물의 고유주기(초)
+여기서,$`T`$：구조물의 고유주기(초)
 
 <img src="../../assets/970ec49477950ce88a55edc396e8acf70fb648d6a197606335cc1849929b4f38.gif" alt="KCSC image">
 
@@ -568,11 +568,11 @@ $$
 S_{D1} = S \times F_v \times 2/3 \tag{4.2-5}
 $$
 
-여기서, <img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 규정된 지반증폭계수이다.
+여기서, $`F_a`$와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 규정된 지반증폭계수이다.
 
 (2) 기반암의 깊이가 20 m를 초과하고 지반의 평균 전단파속도가 360 m/s 이상인 경우, 표 4.2-2에 규정된 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">의 80%를 적용한다.
 
-(3) 지반분류가 <img src="../../assets/e57e8f779e680d1727f421b5ca3704093db10445da0617ab4ad3b64557da2d7d.gif" alt="KCSC image"> 이고 기반암의 깊이가 불분명한 경우, 표 4.2-1과 표 4.2-2에 규정된 <img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">의 110%를 적용한다.
+(3) 지반분류가 <img src="../../assets/e57e8f779e680d1727f421b5ca3704093db10445da0617ab4ad3b64557da2d7d.gif" alt="KCSC image"> 이고 기반암의 깊이가 불분명한 경우, 표 4.2-1과 표 4.2-2에 규정된 $`F_a`$와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">의 110%를 적용한다.
 
 #### 4.2.3 지반증폭계수
 
@@ -586,7 +586,7 @@ $$
 
 ② 건물이 급격한 경사지에 건설되는 경우 대표지반증폭계수는 각 지반조사위치에서 결정된 값 중에서 설계상에 가장 불리한 값으로 정한다.
 
-③ <img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">와 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">값을 부지고유의 지진응답해석을 수행하여 결정할 수 있다. 이 경우 부지고유응답해석으로 산정한 설계스펙트럼가속도  <img src="../../assets/909d2db96913444f850b8e918bc4fab98480b80dc2214c9f08f362ee5e12dc93.gif" alt="KCSC image">와 <img src="../../assets/bc3469ffbf3ed919c3dbb0d5e87b926f917e4c991b0a761c67497fe277c40b69.gif" alt="KCSC image">는 지진구역계수(Z)와  2400년 재현주기에 해당하는 위험도계수(I) 2.0을 곱한 값에  표 4.2-1, 표 4.2-2, 4.2.2의 (2)항에 제시된 해당지반의 증폭계수를 적용하여 구한 값의 80% 이상이어야 한다.
+③ $`F_a`$와 <img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">값을 부지고유의 지진응답해석을 수행하여 결정할 수 있다. 이 경우 부지고유응답해석으로 산정한 설계스펙트럼가속도  <img src="../../assets/909d2db96913444f850b8e918bc4fab98480b80dc2214c9f08f362ee5e12dc93.gif" alt="KCSC image">와 <img src="../../assets/bc3469ffbf3ed919c3dbb0d5e87b926f917e4c991b0a761c67497fe277c40b69.gif" alt="KCSC image">는 지진구역계수(Z)와  2400년 재현주기에 해당하는 위험도계수(I) 2.0을 곱한 값에  표 4.2-1, 표 4.2-2, 4.2.2의 (2)항에 제시된 해당지반의 증폭계수를 적용하여 구한 값의 80% 이상이어야 한다.
 
 #### 4.2.4 지하구조의 영향을 고려한 지반증폭계수의 보정
 
@@ -600,7 +600,7 @@ $$
 
 ### 5.2 내진설계범주의 결정
 
-(1) 모든 구조물은 2.2에 따라 결정된 내진등급과 4.2.2에 따라 결정된 설계스펙트럼가속도 <img src="../../assets/b71cd3b372a03b126d5d877295a935846100f4cbc69bf7a07380f0cc9983fac7.gif" alt="KCSC image"> 및 <img src="../../assets/723a9f28db2921c179aba099fb17723d77aa0b6ec4c5160bfc80bcac74ee0cca.gif" alt="KCSC image">을 사용하여, 표5.2-1과 표 5.2-2로부터 내진설계범주를 결정한다. 표 5.2-1과 표 5.2-2에 따라 결정한 내진설계범주가 다를 경우에는 높은 내진설계범주로 분류한다.
+(1) 모든 구조물은 2.2에 따라 결정된 내진등급과 4.2.2에 따라 결정된 설계스펙트럼가속도 <img src="../../assets/b71cd3b372a03b126d5d877295a935846100f4cbc69bf7a07380f0cc9983fac7.gif" alt="KCSC image"> 및 $`S_{D1}`$을 사용하여, 표5.2-1과 표 5.2-2로부터 내진설계범주를 결정한다. 표 5.2-1과 표 5.2-2에 따라 결정한 내진설계범주가 다를 경우에는 높은 내진설계범주로 분류한다.
 
 <table><caption>표 5.2-1 단주기설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2"> <img src="../../assets/9987c041fc17af429cd101aa78ac2a092d103b7c613041d445ca8d96a1968069.gif" alt="KCSC image">의 값 </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 0.50≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image"> </td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td> 0.33≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.50 </td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td> 0.17≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.33 </td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td> <img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.17 </td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
 
@@ -630,7 +630,7 @@ $$
 
 ### 6.1 지진력저항시스템의 설계계수
 
-(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">, 시스템초과강도계수 <img src="../../assets/892eaabbd22934eb22c775fe081ada171b00127738d5325f1f67338499418ab5.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용할 수 있다.
+(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">, 시스템초과강도계수 <img src="../../assets/892eaabbd22934eb22c775fe081ada171b00127738d5325f1f67338499418ab5.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용할 수 있다.
 
 ### 6.2 지진력저항시스템의 정의
 
@@ -670,7 +670,7 @@ $$
 
 ### 6.3 서로 다른 축에서 시스템의 조합
 
-(1) 구조물의 직교하는 2축을 따라 서로 다른 지진력저항시스템을 사용할 경우에는 표 6.2-1에서 각 시스템에 해당하는 반응수정계수 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용하여야 한다.
+(1) 구조물의 직교하는 2축을 따라 서로 다른 지진력저항시스템을 사용할 경우에는 표 6.2-1에서 각 시스템에 해당하는 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용하여야 한다.
 
 ### 6.4 동일축에서 시스템의 조합
 
@@ -680,9 +680,9 @@ $$
 
 (1) 동일방향의 지진하중에 대하여 지진력저항시스템이 수직으로 조합되어 사용된 구조물의 경우, 다음 요구사항을 따른다. 단, 지하구조물은 이 절의 적용대상에서 제외한다.
 
-① 하부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">이 상부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">보다 더 작은 경우, 상부 시스템의 설계에는 상부 시스템의 설계계수(<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 사용할 수 있다. 하부 시스템의 설계에는 하부 시스템의 설계계수(<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 적용하여야 하고, 또한 상부 시스템으로부터 하부 시스템으로 전달되는 힘은 상부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">을 하부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">로 나눈 값을 곱하여 증가시켜야 한다.
+① 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 더 작은 경우, 상부 시스템의 설계에는 상부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 사용할 수 있다. 하부 시스템의 설계에는 하부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 적용하여야 하고, 또한 상부 시스템으로부터 하부 시스템으로 전달되는 힘은 상부 시스템의 $`R`$을 하부 시스템의 $`R`$로 나눈 값을 곱하여 증가시켜야 한다.
 
-② 하부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">이 상부 시스템의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">보다 큰 경우, 상부 시스템의 설계계수(<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 상부 및 하부 시스템 모두에 적용하여야 한다.
+② 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 큰 경우, 상부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 상부 및 하부 시스템 모두에 적용하여야 한다.
 
 (2) 다만, 다음의 경우는 예외로 한다.
 
@@ -700,17 +700,17 @@ $$
 
 ② 전체 구조물의 주기가 상부 부분을 밑면이 고정된 별도의 구조물이라고 가정 하였을 때 얻어진 기본 주기의 1.1배를 초과하지 않을 경우
 
-③ 유연한 상부 부분은 적절한 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값을 사용하여 별도의 구조물로서 설계한다.
+③ 유연한 상부 부분은 적절한 $`R`$값을 사용하여 별도의 구조물로서 설계한다.
 
-④ 강한 하부 부분은 적절한 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값을 사용하여 별도의 구조물로 설계한다. 상부 부분으로부터의 반력은 상부 부분의 해석으로부터 얻은 반력값에 하부 부분의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값에 대한 상부 부분의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값의 비를 곱하여 구한다. 이 비는 1.0 이상이어야 한다.
+④ 강한 하부 부분은 적절한 $`R`$값을 사용하여 별도의 구조물로 설계한다. 상부 부분으로부터의 반력은 상부 부분의 해석으로부터 얻은 반력값에 하부 부분의 $`R`$값에 대한 상부 부분의 $`R`$값의 비를 곱하여 구한다. 이 비는 1.0 이상이어야 한다.
 
 #### 6.4.3 수평 조합에 대한 계수
 
-(1) 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값 중 최솟값을 사용하여야 한다. 변위증폭계수 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image"> 및 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">는 그 방향의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">에 상응하는 값을 사용하여야 한다.
+(1) 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 $`R`$값 중 최솟값을 사용하여야 한다. 변위증폭계수 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image"> 및 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">는 그 방향의 $`R`$에 상응하는 값을 사용하여야 한다.
 
 #### 6.4.4 조합골조의 설계
 
-(1) 반응수정계수가 서로 다른 시스템들에 의하여 공유되는 구조부재의 경우에는 그중 큰 반응수정계수 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">에 상응하는 상세를 갖도록 설계하여야 한다.
+(1) 반응수정계수가 서로 다른 시스템들에 의하여 공유되는 구조부재의 경우에는 그중 큰 반응수정계수 $`R`$에 상응하는 상세를 갖도록 설계하여야 한다.
 
 ### 6.5 시스템 제한과 높이제한
 
@@ -810,7 +810,7 @@ $$
 
 <img src="../../assets/e8b9972e4fff44a1595e4c1bbe79cc0e2660f8f86c761ed9a9d938614f6f2b5d.gif" alt="KCSC image">：4.2에 따른 단주기 설계스펙트럼가속도
 
-<img src="../../assets/723a9f28db2921c179aba099fb17723d77aa0b6ec4c5160bfc80bcac74ee0cca.gif" alt="KCSC image"> ：4.2에 따라 결정한 주기 1초에서의 설계스펙트럼가속도
+$`S_{D1}`$ ：4.2에 따라 결정한 주기 1초에서의 설계스펙트럼가속도
 
 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image"> ：7.2.3에 따라 산정한 건축물의 고유주기(초)
 
@@ -1086,7 +1086,7 @@ $$
 
 여기서, <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image">：표 2.2-1에 따라 결정되는 중요도계수
 
-<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> ：표 6.2-1에 의한 반응수정계수
+$`R`$ ：표 6.2-1에 의한 반응수정계수
 
 <img src="../../assets/909d2db96913444f850b8e918bc4fab98480b80dc2214c9f08f362ee5e12dc93.gif" alt="KCSC image">：4.2에 의한 단주기 설계스펙트럼가속도
 
@@ -1214,7 +1214,7 @@ $$
 E_m = \Omega_0 E \pm 0.2 S_{DS} D \tag{8.1-1}
 $$
 
-여기서, <img src="../../assets/eb6892bcbe71b4a8f0cbf4e782f17b88558e78f3267244f2cabb2b12ca549302.gif" alt="KCSC image">는 표 6.2-1에서 정한 시스템초과강도계수, <img src="../../assets/2dd06b1a1b090f9bd557a450e29074250c6497c77c560238b901dc80fe3dca58.gif" alt="KCSC image">는 4.2에서 정의한 단주기설계스펙트럼가속도, <img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image">는 고정하중이다.
+여기서, <img src="../../assets/eb6892bcbe71b4a8f0cbf4e782f17b88558e78f3267244f2cabb2b12ca549302.gif" alt="KCSC image">는 표 6.2-1에서 정한 시스템초과강도계수, <img src="../../assets/2dd06b1a1b090f9bd557a450e29074250c6497c77c560238b901dc80fe3dca58.gif" alt="KCSC image">는 4.2에서 정의한 단주기설계스펙트럼가속도, $`D`$는 고정하중이다.
 
 단,<img src="../../assets/34c5f224f4203915a0a9012e1932e7955daebac414ab3aadb594dd229993353a.gif" alt="KCSC image">는 지진력저항 시스템에서 다른 부재의 내력에 의해 전달될 수 있는 최대하중을 초과할 필요는 없다.
 
@@ -1884,9 +1884,9 @@ $`H`$：지표면에서 지하외벽의 저면까지의 깊이
 
 <img src="../../assets/4a17ee937aed58f0c327cfa997411c04f5ee1dcdd3af39a0905f94c849243406.gif" alt="KCSC image"> ：해당지반 지표면에서의 최대유효지반가속도
 
-<img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">：3장에서 정하는 유효지반가속도
+$`S`$：3장에서 정하는 유효지반가속도
 
-<img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">：표 4.2-1의 단주기 지반증폭계수
+$`F_a`$：표 4.2-1의 단주기 지반증폭계수
 
 (3) 지하구조가 계수정적토압과 수압에 대하여 안전하게 설계되어 있고, 평지 또는 건축물에 접한 지표면의 최대 높이 차이가 1.5m 이내인 대지에 건설되며, 지표면으로부터 지하구조의 최하층 바닥의 상면까지의 깊이가 5.0m 이내인 경우에는 지진토압의 영향을 설계에 고려할 필요가 없다.
 
@@ -3286,7 +3286,7 @@ d = 강봉의 직경 (mm)
 
 (1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25% 이상인 경우, 건물외구조물의 설계지진력은 건물외구조물과 지지구조물로 구성된 전체 시스템의 해석결과로부터 다음과 같이 결정한다.
 
-① 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값은 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">의 값은 표 19.3-2에 명시된 건물외구조물의 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">값을 사용하며, <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">값은 1.0을 사용한다.
+① 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값은 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">의 값은 표 19.3-2에 명시된 건물외구조물의 $`R`$값을 사용하며, <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">값은 1.0을 사용한다.
 
 ② 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 이상인 경우에는 건물외구조물과 지지구조물은 적절한 강성과 유효중량 분포를 갖는 조합 모델로 함께 모델링해야 한다. 조합구조물은 건물외구조물 또는 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값 중 더 작은 값을 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값으로 정하여 19.4에 따라 설계하여야 한다. 건물외구조물과 부속물은 함께 해석한 후 건물외구조물에 가해진 힘에 대하여 설계하여야 한다.
 
@@ -3854,7 +3854,7 @@ $$
 
 ##### 19.6.7.3 철근콘크리트 및 프리스트레스콘크리트
 
-(1) 철근콘크리트 및 프리스트레스콘크리트 탱크는 공인된 전문기술표준의 요구사항을 만족하도록 내진설계를 수행할 수 있다. 다만, 중요도계수 <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image">는 표 19.3-3에 따르고, 반응수정계수 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">은 표 19.3-2를 따른다. 설계지반운동은 3.2에 따라 결정한다.
+(1) 철근콘크리트 및 프리스트레스콘크리트 탱크는 공인된 전문기술표준의 요구사항을 만족하도록 내진설계를 수행할 수 있다. 다만, 중요도계수 <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image">는 표 19.3-3에 따르고, 반응수정계수 $`R`$은 표 19.3-2를 따른다. 설계지반운동은 3.2에 따라 결정한다.
 
 #### 19.6.8 액체 저장 석유화학ㆍ산업용 탱크 및 저장용기
 
@@ -3924,7 +3924,7 @@ $$
 
 (1) 타워 또는 지지대, 정착부, 기초의 전도에 대한 설계는 저장물을 무게중심에 작용하는 강체질량으로 가정하여 수행한다. 유체-구조물 상호작용의 영향은 다음의 경우에 한하여 하중, 유효주기, 시스템 질량중심 등을 결정할 때 고려할 수 있다.
 
-① 슬로싱주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 저장된 액체를 강체질량으로 볼 경우의 탱크의 고유주기 <img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">의 3배보다 클 경우
+① 슬로싱주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 저장된 액체를 강체질량으로 볼 경우의 탱크의 고유주기 $`T`$의 3배보다 클 경우
 
 ② 용기의 형상을 고려하여 저장물의 슬로싱 효과(슬로싱에 참여하는 질량비율, 중심 등)가 정밀한 유체-구조물 상호작용 해석 또는 실험에 의하여 결정된 경우
 
@@ -3958,7 +3958,7 @@ $$
 
 (1) 큰 하중을 지지하는 셸구조는 지진하중으로 인한 받침부의 국부 또는 전체좌굴로 인하여 파괴될 수 있다. 이러한 구조에는 단일 받침 수조타워, 스커트구조로 지지된 저장용기, 이와 유사한 단일부재 타워가 포함된다. 구조평가결과 지지구조의 좌굴이 지배적인 파괴모드인 경우, 내진특등급인 구조물은 다음의 지진하중을 저항하도록 설계해야 한다.
 
-① 지진하중에 대한 설계계수는 6.1을 따르되 <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image">/<img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> = 1.0을 사용한다. 지반-구조물 및 유체-구조물 상호 작용은 구조물의 응답 산정 시 고려할 수 있다. 지진하중의 수직조합 또는 직교조합을 고려할 필요는 없다.
+① 지진하중에 대한 설계계수는 6.1을 따르되 <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image">/$`R`$ = 1.0을 사용한다. 지반-구조물 및 유체-구조물 상호 작용은 구조물의 응답 산정 시 고려할 수 있다. 지진하중의 수직조합 또는 직교조합을 고려할 필요는 없다.
 
 ② 구조물의 저항력은 지지구조요소의 임계좌굴강도로 한다. 즉, 안전계수로 1.0을 사용한다.
 
@@ -3986,7 +3986,7 @@ $$
 
 ##### 19.6.11.4 유효질량
 
-(1) 슬로싱이 일어날 수 있는 액체 표면이 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
+(1) 슬로싱이 일어날 수 있는 액체 표면이 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
 
 ##### 19.6.11.5 보일러 및 압력용기의 지지대와 부속물
 
@@ -4014,7 +4014,7 @@ $$
 
 ##### 19.6.12.3 유효 질량
 
-(1) 슬로싱이 일어날 수 있는 액체가 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
+(1) 슬로싱이 일어날 수 있는 액체가 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
 
 ##### 19.6.12.4 기둥과 가새로 지지된 구형 저장용기
 

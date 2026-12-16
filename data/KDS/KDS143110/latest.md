@@ -3404,7 +3404,7 @@ $$
 
 ① 일반사항
 
-설계축방향강도 <img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image">은 지압보강재의 최소항복강도 <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image">를 사용하여 4.2에 따라 결정한다. 회전반경은 웨브 중심축에 대해 계산하며 유효길이는 <img src="../../assets/db55e9159d0b8e6520cf146c5ec32d4785a5eceef38b9011c0eb5ed3957083fb.gif" alt="KCSC image">로 한다. 여기서, <img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image">는 웨브 높이이다.
+설계축방향강도 <img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image">은 지압보강재의 최소항복강도 <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image">를 사용하여 4.2에 따라 결정한다. 회전반경은 웨브 중심축에 대해 계산하며 유효길이는 <img src="../../assets/db55e9159d0b8e6520cf146c5ec32d4785a5eceef38b9011c0eb5ed3957083fb.gif" alt="KCSC image">로 한다. 여기서, $`D`$는 웨브 높이이다.
 
 ② 유효단면
 
@@ -4042,7 +4042,7 @@ $$
 
 ###### 4.3.3.2.9 전단강도
 
-(1) 한 쪽 웨브의 설계전단강도를 결정할 때 여기에 명시된 사항 이외에는 4.3.3.1.9의 규정을 적용해야 한다. 경사진 웨브의 경우에는 4.3.3.1.9의 웨브 높이 <img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image">는 경사를 따라 측정한 높이를 사용해야 한다. 경사진 웨브의 경우 각 웨브는 계수하중에 의한 전단력 <img src="../../assets/26f36eb5d73112ea961ceced50521e9bf46d2f85151e30a16c3dca2eece12151.gif" alt="KCSC image">에 대하여 설계되어야 한다.
+(1) 한 쪽 웨브의 설계전단강도를 결정할 때 여기에 명시된 사항 이외에는 4.3.3.1.9의 규정을 적용해야 한다. 경사진 웨브의 경우에는 4.3.3.1.9의 웨브 높이 $`D`$는 경사를 따라 측정한 높이를 사용해야 한다. 경사진 웨브의 경우 각 웨브는 계수하중에 의한 전단력 <img src="../../assets/26f36eb5d73112ea961ceced50521e9bf46d2f85151e30a16c3dca2eece12151.gif" alt="KCSC image">에 대하여 설계되어야 한다.
 
 $$
 V_{ui} = \frac{V_u}{\cos \theta} \tag{4.3-282}
@@ -4898,7 +4898,7 @@ $$
 
 ##### 4.5.2.3 아이바 핀의 최소치수
 
-(1) 핀의 직경 <img src="../../assets/463a1220a5e0d0702d50474cb22cd6e681ce17fc129398ec1c7fb56d0e3c81f3.gif" alt="KCSC image">는 다음의 값보다 커야 한다.
+(1) 핀의 직경 $`D`$는 다음의 값보다 커야 한다.
 
 $$
 D \ge \left( \frac{3}{4} + \frac{F_y}{2760} \right) b \tag{4.5-17}

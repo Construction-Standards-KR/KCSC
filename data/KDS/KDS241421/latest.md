@@ -118,7 +118,7 @@ captured_blocks_sha256: "92f3a2c8089e65adaf1cf237997bc6d78f27feb0d9a95ea32cdbb1f
 
 <img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image">  = 계수하중에 의한 축력(인장 혹은 압축) 값
 
-<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">   = 인장력
+$`T`$   = 인장력
 
 <img src="../../assets/f44ebf7d571c5f31ae4a3eda3f7cccf232d1ba8b31af1e43dbe2f73769c3133f.gif" alt="KCSC image">  = 부재의 설계비틀림강도
 
@@ -1960,7 +1960,7 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (1) 휨과 축력이 동시에 작용하는 부재에서 중립축이 단면 내에 있을 경우에는 콘크리트 압축 연단의 변형률은  3.1.2.5의 콘크리트 강도에 따라 규정된 한계변형률 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image"> 이하로 제한하여야 하며, 철근과 프리스트레스 강재의 극한한계변형률은 3.2와 3.3에서 규정된 설계한계변형률 <img src="../../assets/db3ae3d9797a3b2322d3e5f5a9667df4d7b8237f42e5ad4a422e007f5fdfb4d0.gif" alt="KCSC image"> 이하로 제한하여야 한다.
 
-(2) 휨과 축력이 동시에 작용하는 부재의 가능한 변형률 분포 범위는 아래 그림 4.1-1과 같다. 휨과 축력이 동시에 작용하는 부재에서 압축력이 지배적이어서 중립축이 단면 밖에 놓일 경우에는 압축연단의 한계변형률은 그림 4.1-1에 보인 것과 같이 <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">점을 기준으로 회전하여 구한 <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">에서 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image"> 사이 값 이하로 제한하여야 한다.
+(2) 휨과 축력이 동시에 작용하는 부재의 가능한 변형률 분포 범위는 아래 그림 4.1-1과 같다. 휨과 축력이 동시에 작용하는 부재에서 압축력이 지배적이어서 중립축이 단면 밖에 놓일 경우에는 압축연단의 한계변형률은 그림 4.1-1에 보인 것과 같이 $`C`$점을 기준으로 회전하여 구한 <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">에서 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image"> 사이 값 이하로 제한하여야 한다.
 
 <img src="../../assets/99a1bea15767646cc83516d0482ebf4d93bd9e7b2ee99e0dea93ce82cef7302f.gif" alt="KCSC image">
 
@@ -6104,9 +6104,9 @@ $$
 T_s = R \cdot z_e / z_i \tag{4.6-21}
 $$
 
-여기서, <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> = <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">거리 이내 지반반력의 합력
+여기서, $`R`$ = <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">거리 이내 지반반력의 합력
 
-<img src="../../assets/0fec7fddf93b02b656b3a4f3a4b281d836583fd31eabe0d843130f7b0e955ad4.gif" alt="KCSC image"> = 외적 팔길이, 즉 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image">과 수직력 <img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image"> 사이의 거리
+<img src="../../assets/0fec7fddf93b02b656b3a4f3a4b281d836583fd31eabe0d843130f7b0e955ad4.gif" alt="KCSC image"> = 외적 팔길이, 즉 $`R`$과 수직력 <img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image"> 사이의 거리
 
 <img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image">= A 단면과 B 단면 사이의 총 지반압력에 해당하는 수직력
 
@@ -7116,7 +7116,7 @@ $$
 
 <img src="../../assets/db7f4ccaf8a889e55b653ff5d54edb7e99db4421a7e2c8d999a50d9d2fd677b2.gif" alt="KCSC image">   : 건조수축 영향
 
-<img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image">     : 온도 영향 : 균일한 온도변화(<img src="../../assets/449f4b269082610b7acaf7a2a3759126bfd3aa4eff62ee56a8b5e50cda8d6f54.gif" alt="KCSC image">)와 상하면의 온도경사(<img src="../../assets/2b05b2e7e8201ec0e621da362b354d60d921d3541eb0c478278ccf9122e25d37.gif" alt="KCSC image">)에 의한 영향의 합
+$`T`$     : 온도 영향 : 균일한 온도변화(<img src="../../assets/449f4b269082610b7acaf7a2a3759126bfd3aa4eff62ee56a8b5e50cda8d6f54.gif" alt="KCSC image">)와 상하면의 온도경사(<img src="../../assets/2b05b2e7e8201ec0e621da362b354d60d921d3541eb0c478278ccf9122e25d37.gif" alt="KCSC image">)에 의한 영향의 합
 
 (3) 휨인장응력과 주인장응력은 표 4.7-5에 주어진 사용하중조합 상태에서 계산하여야 한다. 각각의 허용응력은 원칙적으로 4.2.2의 규정에 따라야 한다. 각각의 가설하중의 분포와 작용은 시공 단계에 부합하면서 가장 불리한 영향을 주는 경우를 선택하여야한다. 시공하중에 의한 콘크리트의 압축응력은 0.5<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">를 초과할 수 없다. 여기서 <img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">는 하중 재하시의 압축강도이다. 시공하중에 의한 콘크리트의 인장응력은 표 4.7-5에 명시된 값을 초과해서는 안 된다.
 
