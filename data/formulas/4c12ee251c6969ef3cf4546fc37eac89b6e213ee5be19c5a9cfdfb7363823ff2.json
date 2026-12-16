@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l \\ge 1.3D \\dots U = 1.0 \\\\ D \\le l < 1.3D \\dots U = 1 - \\bar{x}/l \\\\ \\text{여기서}, \\bar{x} = D/\\pi"
+}

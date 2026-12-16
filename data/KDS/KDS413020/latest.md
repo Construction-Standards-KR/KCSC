@@ -1067,7 +1067,7 @@ $`t_w`$：ㄷ형강앵커의 웨브두께, mm
 <tr>
 <td colspan="3">
 주 1) 경량콘크리트에 묻힌 앵커에 대한 조합력의 작용효과는 관련 콘크리트 기준을 따른다.
-     2) <img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">＝스터드앵커의 몸체직경(<img src="../../assets/ad4b309e023b353f97ac8afd43ebd2b061435d0ec88ff8ee077518330c8a61fb.gif" alt="KCSC image">)에 대한 전체길이(<img src="../../assets/4e6f85d6133f62c67ce1e917df38e8e96738156cfa7ede4fc7b9242609b6eec9.gif" alt="KCSC image">) 비</td>
+     2) <img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">＝스터드앵커의 몸체직경(<code>d</code>)에 대한 전체길이(<img src="../../assets/4e6f85d6133f62c67ce1e917df38e8e96738156cfa7ede4fc7b9242609b6eec9.gif" alt="KCSC image">) 비</td>
 </tr>
 </tbody>
 </table>
