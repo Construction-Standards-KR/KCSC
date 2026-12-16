@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_P = \\frac{1 + (F_{cE} / F_c^*)}{2c} - \\sqrt{\\left[ \\frac{1 + (F_{cE} / F_c^*)}{2c} \\right]^2 - \\frac{F_{cE} / F_c^*}{c}}"
+}

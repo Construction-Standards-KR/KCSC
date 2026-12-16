@@ -162,9 +162,13 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (2) 트러스의 압축현재가 위의 네 가지 조건을 모두 만족하지 못하는 경우에 <img src="../../assets/ef66e99a4c0607024b2b0a84dd84992083d1958d0d802fd4ed7ce2bf8fe314b4.gif" alt="KCSC image">는 1.0이 되며, 위의 네 가지 조건을 모두 만족하는 경우 식(3.1-1) 또는 식(3.1-2)에 따라 계산된 <img src="../../assets/ef66e99a4c0607024b2b0a84dd84992083d1958d0d802fd4ed7ce2bf8fe314b4.gif" alt="KCSC image">를 적용한다. 트러스의 상현재에 구조용 판재를 접합할 때에 목재의 함수율이 19% 이하로 건조된 상태인 경우 좌굴강성계수 <img src="../../assets/ef66e99a4c0607024b2b0a84dd84992083d1958d0d802fd4ed7ce2bf8fe314b4.gif" alt="KCSC image">를 식(3.1-1)에 따라 계산하고, 목재가 건조되지 않았거나 부분적으로만 건조된 경우 식(3.1-2)에 따라 <img src="../../assets/ef66e99a4c0607024b2b0a84dd84992083d1958d0d802fd4ed7ce2bf8fe314b4.gif" alt="KCSC image">를 계산한다.
 
-<img src="../../assets/77d50826c9ee3b92fb16ba4ceb5758f409de332b47fd292f5454999a16d31640.gif" alt="KCSC image">                     (3.1-1)
+$$
+C_T = 1 + \frac{0\cdot 624 L'}{k E} \tag{3.1-1}
+$$
 
-<img src="../../assets/ed914f4fb400d531fc7c301d020bfad3cdc685c93eb42899a35b32d83201b24c.gif" alt="KCSC image">                     (3.1-2)
+$$
+C_T = 1 + \frac{0\cdot 326 L'}{k E} \tag{3.1-2}
+$$
 
 여기서, <img src="../../assets/0bc4838fcb4429f2c5c25612eb0696e9b232d5ac63d8b95ef43a7487f81712a5.gif" alt="KCSC image"> : 최대값이 2,440mm인 유효좌굴길이
 
@@ -180,7 +184,9 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (1) 섬유직각방향 기준허용압축응력 <img src="../../assets/c553a6a3c1d23d2d2ea76ca6ac718478e4eac7c638195489c446e5ce2b8716c8.gif" alt="KCSC image">은 부재단부에서 임의의 길이로 지압되거나 단부 이외의 부분에서 지압길이가 150mm 이상인 지점에 적용한다. 부재 끝면에서 75mm 이상 떨어진 길이 150mm 이하인 지압의 경우, <img src="../../assets/c553a6a3c1d23d2d2ea76ca6ac718478e4eac7c638195489c446e5ce2b8716c8.gif" alt="KCSC image">에 식(3.1-3)의 지압면적계수 <img src="../../assets/c6b63ba99d9335e5c4204a6f51417d9b86d397b0a3ae416e4d4493a4c0310635.gif" alt="KCSC image">를 적용한다.
 
-<img src="../../assets/a76db919b76698ba04dc5bb7780863c47b87e4a82f61de20577e2cb3ec291af7.gif" alt="KCSC image">                       (3.1-3)
+$$
+C_b = \frac{l_b + 10}{l_b} \tag{3.1-3}
+$$
 
 여기서, <img src="../../assets/d800a2e4990a0b95451c1cfd8c5ae610888c9e3ae4a47082fbecee0a83d3305e.gif" alt="KCSC image"> : 섬유방향의 지압길이
 

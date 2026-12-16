@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_L = \\frac{1 + (F_{bE} / F_b^*)}{1.9} - \\sqrt{\\left[ \\frac{1 + (F_{bE} / F_b^*)}{1.9} \\right]^2 - \\frac{F_{bE} / F_b^*}{0.95}}"
+}
