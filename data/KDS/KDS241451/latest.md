@@ -1073,7 +1073,7 @@ $`E_s`$가 깊이에 따라 크게 변하지 않는 한, $`E_s`$는 기초 아�
 
 $`N`$ = 표준관입시험(SPT) 값
 
-<img src="../../assets/3d019807e5569ec7e433890e614c3659697bde7f199283d1a80846990a5e18cf.gif" alt="KCSC image"> = 깊이에 따른 SPT 수정값
+$`N_1`$ = 깊이에 따른 SPT 수정값
 
 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image"> = 비배수 전단강도(MPa)
 

@@ -172,7 +172,7 @@ $`w`$ : 플레이트 폭 (용접선 사이의 거리) (mm)
 
 (1) 세장압축요소를 갖는 휨이나 압축단면은 국부좌굴을 고려하여 설계한다.
 
-<table><caption>표 4.1-1 압축요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 요소에 대한 설명 </td> <td rowspan="2"> 폭두 께비 </td> <td colspan="2"> 한계 폭두께비 </td></tr><tr> <td> <code>\lambda_p</code> </td> <td> <code>\lambda_r</code> </td></tr><tr> <td> - 압연 H형강과 ⊏형강 휨부재1)의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 용접 H형강 휨부재의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{(F_y)/k_c}</code>3) </td></tr><tr> <td> - 서로 접한 쌍ㄱ형강의 내민 다리 - 압연형강의 보 또는 기둥에서 돌출된 ㄱ형강 및 플레이트 - 플레이트거더의 보강재 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 큰보, 조립기둥 또는 기타 압축부재에서 돌출된 ㄱ형강 또는 플레이트 - 플레이트거더의 압축 플랜지 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y/k_c}</code> </td></tr><tr> <td> - T 형강의 스템 </td> <td> <code>d/t</code> </td> <td> - </td> <td> <code>330/\sqrt{F_y}</code> </td></tr><tr> <td> - 단일 ㄱ형강의 다리, 서로 접하지 않는 쌍 ㄱ형강의 다리 또는 십자단면의 부재와 같이 한쪽 면으로만 단순지지된 비구속 요소 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>200/\sqrt{F_y}</code> </td></tr><tr> <td> - 휨 또는 압축을 받고 단면의 두께가 일정한 각형강관의 플랜지 - 파스너열 또는 용접선 사이에 있는 플랜지 덧판과 다이아프램 플레이트 </td> <td> <code>b/t</code> </td> <td> <code>500/\sqrt{F_y}</code> </td> <td> <code>630/\sqrt{F_y}</code> </td></tr><tr> <td> - 연속적인 개구부가 있는 유공 덧판의 비지지폭2) </td> <td> <code>b/t</code> </td> <td>  - </td> <td> <code>830/\sqrt{F_y}</code> </td></tr><tr> <td> - 등분포 압축을 받는 다른 모든 구속 요소 </td> <td> <code>b/t</code> <code>h/t_w</code> </td> <td>  - </td> <td> <code>660/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="2"> - 휨압축부재에서의 복부1) </td> <td> <code>d/t</code> </td> <td>  <code>1,650/\sqrt{F_y}</code> </td> <td> - </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="3"> - 휨과 축압축을 함께 받는 부재의 복부 </td> <td rowspan="2"> <code>d/t_w</code> </td> <td>  <code>f_a/F_a \le 0.15</code> 인 경우 <code>\frac{1,650}{\sqrt{F_y}}\left[1-3.74\frac{f_a}{F_y}\right]</code> </td> <td rowspan="2"> - </td></tr><tr> <td>  <code>f_a/F_a &gt; 0.15</code> 인 경우 <code>675/\sqrt{F_y}</code> </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td> - 원형강관     ·압축부재   ·휨부재 </td> <td> <code>D/t</code> </td> <td>   <code>23,000/F_y</code> <code>23,000/F_y</code> </td> <td>   - - </td></tr><tr> <td colspan="4"> 주 1) 하이브리드보의 경우, <code>F_y</code> 대신 플랜지의 항복강도<code>F_a</code>를 사용한다.   2) 가장 폭이 큰 구멍이 있는 위치에서 플레이트의 순단면적을 가정한다.   3) <code>h/t &gt; 70</code> 인 경우 <img src="../../assets/a2c9d30531129829decd64b5e6e29075ed426d7b83c1be90c6b1f298068f781e.gif" alt="KCSC image"> , <img src="../../assets/d5183926a168d9dd8151b8d3a7a53334aabc46fad3817fb75a498125ddbcacf4.gif" alt="KCSC image"> 인 경우 <img src="../../assets/483d8a603fdf2413ca7990b80092e1c15b8f61004d74d7ca088ffa0687887e7b.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.1-1 압축요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 요소에 대한 설명 </td> <td rowspan="2"> 폭두 께비 </td> <td colspan="2"> 한계 폭두께비 </td></tr><tr> <td> <code>\lambda_p</code> </td> <td> <code>\lambda_r</code> </td></tr><tr> <td> - 압연 H형강과 ⊏형강 휨부재1)의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 용접 H형강 휨부재의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{(F_y)/k_c}</code>3) </td></tr><tr> <td> - 서로 접한 쌍ㄱ형강의 내민 다리 - 압연형강의 보 또는 기둥에서 돌출된 ㄱ형강 및 플레이트 - 플레이트거더의 보강재 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 큰보, 조립기둥 또는 기타 압축부재에서 돌출된 ㄱ형강 또는 플레이트 - 플레이트거더의 압축 플랜지 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y/k_c}</code> </td></tr><tr> <td> - T 형강의 스템 </td> <td> <code>d/t</code> </td> <td> - </td> <td> <code>330/\sqrt{F_y}</code> </td></tr><tr> <td> - 단일 ㄱ형강의 다리, 서로 접하지 않는 쌍 ㄱ형강의 다리 또는 십자단면의 부재와 같이 한쪽 면으로만 단순지지된 비구속 요소 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>200/\sqrt{F_y}</code> </td></tr><tr> <td> - 휨 또는 압축을 받고 단면의 두께가 일정한 각형강관의 플랜지 - 파스너열 또는 용접선 사이에 있는 플랜지 덧판과 다이아프램 플레이트 </td> <td> <code>b/t</code> </td> <td> <code>500/\sqrt{F_y}</code> </td> <td> <code>630/\sqrt{F_y}</code> </td></tr><tr> <td> - 연속적인 개구부가 있는 유공 덧판의 비지지폭2) </td> <td> <code>b/t</code> </td> <td>  - </td> <td> <code>830/\sqrt{F_y}</code> </td></tr><tr> <td> - 등분포 압축을 받는 다른 모든 구속 요소 </td> <td> <code>b/t</code> <code>h/t_w</code> </td> <td>  - </td> <td> <code>660/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="2"> - 휨압축부재에서의 복부1) </td> <td> <code>d/t</code> </td> <td>  <code>1,650/\sqrt{F_y}</code> </td> <td> - </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="3"> - 휨과 축압축을 함께 받는 부재의 복부 </td> <td rowspan="2"> <code>d/t_w</code> </td> <td>  <code>f_a/F_a \le 0.15</code> 인 경우 <code>\frac{1,650}{\sqrt{F_y}}\left[1-3.74\frac{f_a}{F_y}\right]</code> </td> <td rowspan="2"> - </td></tr><tr> <td>  <code>f_a/F_a &gt; 0.15</code> 인 경우 <code>675/\sqrt{F_y}</code> </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td> - 원형강관     ·압축부재   ·휨부재 </td> <td> <code>D/t</code> </td> <td>   <code>23,000/F_y</code> <code>23,000/F_y</code> </td> <td>   - - </td></tr><tr> <td colspan="4"> 주 1) 하이브리드보의 경우, <code>F_y</code> 대신 플랜지의 항복강도<code>F_a</code>를 사용한다.   2) 가장 폭이 큰 구멍이 있는 위치에서 플레이트의 순단면적을 가정한다.   3) <code>h/t &gt; 70</code> 인 경우 <code>k_c = \frac{4.05}{(h/t)^{0.46}}</code> , <code>h/t \le 70</code> 인 경우 <code>k_c = 1.0</code> </td></tr></tbody></table>
 
 #### 4.1.7 지지점의 비틀림 구속
 
@@ -206,7 +206,7 @@ $$
 
 <img src="../../assets/8d0a024a9fe97ceb65091609eae9173a36249f7994b0fdc2661e5b64a698a312.gif" alt="KCSC image"> :플랜지의 총단면적 (mm2)
 
-②  만일 <img src="../../assets/eefb3faa268b5d91d62a2c3432e06b52e7dfa75ba52833eee257dcbd39097822.gif" alt="KCSC image"> 이면 부재의 단면특성은 인장플랜지 유효단면적 <img src="../../assets/a4a95a4742c714dc161d8bd87136be2ce96c43281422e11b910a3439c4364bf6.gif" alt="KCSC image">에 근거하여 산정한다.
+②  만일 <img src="../../assets/eefb3faa268b5d91d62a2c3432e06b52e7dfa75ba52833eee257dcbd39097822.gif" alt="KCSC image"> 이면 부재의 단면특성은 인장플랜지 유효단면적 $`A_{fe}`$에 근거하여 산정한다.
 
 $$
 A_{fe} = \frac{5}{6} \frac{F_u}{F_y} A_{fn} \tag{4.1-6}
@@ -266,7 +266,7 @@ $$
 
 #### 4.3.2 허용인장응력
 
-(1) 허용인장응력 <img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image">는 총단면적에 대해서는 <img src="../../assets/ea156359030454e5a29c0e8cda8ca1ab5cdd1391074c9a790d26d3477ac9a3ce.gif" alt="KCSC image">를, 유효순단면적에 대해서는 <img src="../../assets/89ab405546fe8c90d835a87363d6ccb4972a69fd89c13e38fec038d70e0cecf5.gif" alt="KCSC image">로 한다.
+(1) 허용인장응력 $`F_{\bar{t}}`$는 총단면적에 대해서는 <img src="../../assets/ea156359030454e5a29c0e8cda8ca1ab5cdd1391074c9a790d26d3477ac9a3ce.gif" alt="KCSC image">를, 유효순단면적에 대해서는 <img src="../../assets/89ab405546fe8c90d835a87363d6ccb4972a69fd89c13e38fec038d70e0cecf5.gif" alt="KCSC image">로 한다.
 
 <img src="../../assets/f974e426bd3e19f9317e6114d2ac50f56bb87ce823b2b539a5e4a07dbcc55b24.gif" alt="KCSC image">
 
@@ -704,7 +704,7 @@ $$
 
 ##### 4.5.5.3 허용압축응력
 
-(1) 변단면 압축부재의 허용압축응력 <img src="../../assets/05f9132cc4419b1b5def852f98d61288b7b00964e19008a1457b78fc8a5d54c4.gif" alt="KCSC image">는 유효세장비 $`S`$에 따라 다음과 같이 산정한다.
+(1) 변단면 압축부재의 허용압축응력 $`F_{cy}`$는 유효세장비 $`S`$에 따라 다음과 같이 산정한다.
 
 ① <img src="../../assets/8f33f52918ccf770407e04a16fd0de1c70ca26669d212ac2d0b44fc13d4cf3e0.gif" alt="KCSC image"> 인 경우
 
@@ -732,7 +732,7 @@ $$
 
 ##### 4.5.5.4 허용휨응력
 
-(1) 변단면부재의 허용휨응력 <img src="../../assets/0fec1dc3f037432a6336f92e84cc6d20ac5939c4a3160fda146c3a27b02b8b39.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1) 변단면부재의 허용휨응력 $`F_{by}`$는 다음과 같이 산정한다.
 
 ① <img src="../../assets/3d7931196bee5b554f651e9bc49f66f84386686392f2ed62a827d932dbb313e3.gif" alt="KCSC image"> 인 경우
 
@@ -912,7 +912,7 @@ $$
 
 (3) 복부판와 보강재를 접합하는 볼트의 중심간격은 300 mm 이하이어야 하고, 단속 필렛용접을 할 경우에 용접부의 순거리는 복부판 두께의 16배 이하이고 250 mm 이하로 한다.
 
-(4) 복부판 중심축에 대한 양면 보강재 또는 단일 보강재의 단면2차모멘트 <img src="../../assets/dcf16cc1bb868eb7e8aae42a3ff1e7de1b846a4317fb643931abdeeeca079dd6.gif" alt="KCSC image">는 다음의 식 (4.5-43)을 만족하여야 한다.
+(4) 복부판 중심축에 대한 양면 보강재 또는 단일 보강재의 단면2차모멘트 $`I_{s\bar{t}}`$는 다음의 식 (4.5-43)을 만족하여야 한다.
 
 $$
 I_{st} \ge \left( \frac{h}{50} \right)^4 \tag{4.5-43}
@@ -1264,7 +1264,7 @@ $$
 A_m = A_s \tag{4.7-2}
 $$
 
-(2) 합성항복강도 <img src="../../assets/eb886e735a072e87caa15f4bc1e5b2a0b77e236b71f9f3c4f5bd5e96471233a1.gif" alt="KCSC image">
+(2) 합성항복강도 $`F_{ym}`$
 
 ① 매입형 합성기둥
 
@@ -2934,7 +2934,7 @@ $$
 
 (3) 조류에 의한 하중
 
-조류에 의해 해양구조물에 작용하는 하중은 식 (4.8-17)에서<img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image"> 대신 수정된 항력계수 <img src="../../assets/faf56b2f4b0479cfdf373bcba0445365084e3e6215cea6ab0d225c0acc3ca645.gif" alt="KCSC image">를 사용하고, 파도에 의한 물입자의 속도가 0(<img src="../../assets/9e759e9ffbf778f2501e30570fa24b06c1a5ca0ace2cc300c4e1e1ba9b13a2a3.gif" alt="KCSC image">=0)이라 간주하여 구한다.
+조류에 의해 해양구조물에 작용하는 하중은 식 (4.8-17)에서$`C_d`$ 대신 수정된 항력계수 <img src="../../assets/faf56b2f4b0479cfdf373bcba0445365084e3e6215cea6ab0d225c0acc3ca645.gif" alt="KCSC image">를 사용하고, 파도에 의한 물입자의 속도가 0(<img src="../../assets/9e759e9ffbf778f2501e30570fa24b06c1a5ca0ace2cc300c4e1e1ba9b13a2a3.gif" alt="KCSC image">=0)이라 간주하여 구한다.
 
 (4) 빙하중
 
@@ -2984,7 +2984,7 @@ $`D`$ : 부재의 바깥지름
 
 ① 축방향력이 인장인 경우
 
-축방향력이 인장인 경우, 허용인장응력 <img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image"> 는 다음 식으로부터 구한다.
+축방향력이 인장인 경우, 허용인장응력 $`F_{\bar{t}}`$ 는 다음 식으로부터 구한다.
 
 $$
 F_t = 0.6 F_y \tag{4.8-20}
@@ -3072,7 +3072,7 @@ $$
 
 (4) 정수압을 받는 강관부재
 
-정수압을 받는 모든 강관부재의 후프응력 <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">는 안전율을 고려한 임계 후프좌굴응력<img src="../../assets/1775d03617c7d23415be059ee2b81f8207b78101170b7a571990d438e44e8e00.gif" alt="KCSC image">를 넘지 않도록 해야 한다.
+정수압을 받는 모든 강관부재의 후프응력 <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">는 안전율을 고려한 임계 후프좌굴응력$`F_{hc}`$를 넘지 않도록 해야 한다.
 
 $$
 f_h \le F_{hc}/(SF)_h \tag{4.8-30}

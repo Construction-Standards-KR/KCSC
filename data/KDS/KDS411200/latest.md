@@ -3222,7 +3222,7 @@ $$
 
 여기서,  $`P_{max}`$ ：설계정지수위에서 나타나는 파랑하중 동적 및 정적 하중 최대치 (kN/m2)
 
-<img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image"> ：단위 폭당 작용하는 파랑하중 (kN/m)
+$`F_{\bar{t}}`$ ：단위 폭당 작용하는 파랑하중 (kN/m)
 
 <img src="../../assets/bac2b001990e1a774ed026ca56fec69bd2eaa5c43e90e4cb9dd3c9808d57c6c8.gif" alt="KCSC image"> ：동적 압력계수 (표 12.4-2)
 
@@ -3240,7 +3240,7 @@ $$
 F_t = 1\cdot 1 C_P \gamma_\omega d_s^2 + 1\cdot 9 \gamma_\omega d_s^2 \tag{12.4-8}
 $$
 
-여기서,  <img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image"> ：구조물의 단위 폭당 작용하는 파랑하중효과 (kN/m)
+여기서,  $`F_{\bar{t}}`$ ：구조물의 단위 폭당 작용하는 파랑하중효과 (kN/m)
 
 <img src="../../assets/bac2b001990e1a774ed026ca56fec69bd2eaa5c43e90e4cb9dd3c9808d57c6c8.gif" alt="KCSC image"> ：동적 압력계수 (표 12.4-2)
 
@@ -3260,7 +3260,7 @@ $$
 
 여기서,  $`F_{nv}`$ ：파랑하중의 수평분력 (kN/m)
 
-<img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image"> ：수직면에 작용하는 순수 파력 (1.6<img src="../../assets/bac2b001990e1a774ed026ca56fec69bd2eaa5c43e90e4cb9dd3c9808d57c6c8.gif" alt="KCSC image">3.5)
+$`F_{\bar{t}}`$ ：수직면에 작용하는 순수 파력 (1.6<img src="../../assets/bac2b001990e1a774ed026ca56fec69bd2eaa5c43e90e4cb9dd3c9808d57c6c8.gif" alt="KCSC image">3.5)
 
 $`\alpha`$ ：비수직 면과 수평면이 이루는 각도
 
