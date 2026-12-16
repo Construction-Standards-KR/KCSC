@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_{ci} = 0.05 \\lambda \\sqrt{f_{ck}} b_w d_p + V_d + \\frac{V_i M_{cre}}{M_{\\max}}"
+}

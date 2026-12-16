@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_{v,min} = \\frac{A_{ps}}{80} \\frac{f_{pu}}{f_{yt}} \\frac{s}{d} \\sqrt{\\frac{d}{b_w}}"
+}

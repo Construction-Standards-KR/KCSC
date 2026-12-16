@@ -1166,7 +1166,9 @@ $$
 
 (3) 단부구역의 공칭전단강도는 식 (4.6-20)에 따라야 하며, 단부구역을 제외한 구역의 공칭전단강도는 4.6.2.6의 규정에 따른다.
 
-<img src="../../assets/1edf81f9f92f186019e52159991eb257ac19ba14aa96896795a05dd8d6c034b6.gif" alt="V  _{n} ``=``V  _{c} ``+``V  _{s} ``+``V  _{p} `">                  (4.6-20)
+$$
+V_n = V_c + V_s + V_p \tag{4.6-20}
+$$
 
 여기서,  <img src="../../assets/0f8152474ebaeef650ccb3fa2e4454fb97d0301e7a33b2e99afeace349e00c14.gif" alt="V  _{c}"> = 콘크리트에 의한 공칭전단강도
 
@@ -1176,17 +1178,27 @@ $$
 
 (4) 콘크리트에 의한 공칭전단강도는 전단강도를 검토하는 기둥의 주축에 대한 소요 변위연성도   <img src="../../assets/47ea11b645890cad5cb6e3e62112efa06094b89d03ba1393005cfbe59b04f4c1.gif" alt="mu   _{DELTA } `">를 고려하여 식 (4.6-21)에 따라 계산하여야 한다. 소요 변위연성도가 2.0 이하인 경우에는 계수 <img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="k">로 0.3을 적용하며, 소요 변위연성도가 2.0을 초과하는 경우에는 식 (4.6-22)에 따른 값을 적용하여야 한다. 전단 유효단면적 <img src="../../assets/04d4940d7d6994cec533cd412e3a653721206abcdc27c6ebdec4bb2466ef0226.gif" alt="A  _{e}">는 원형단면과 사각형단면에 대하여 기둥 총단면적 <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">의 0.8 배를 적용하며, I형 단면이나 사각형 중공단면과 같이 복부가 구분되는 단면은 복부폭과 유효깊         이의 곱(<img src="../../assets/3c545659044fe83de1d5debbf3728d70f7a52ac72de52d3b97c7db8c82bf026a.gif" alt="b  _{w} `d">)을 적용한다.
 
-<img src="../../assets/31a9214d0b7f9159a60be55f5ec02f1eb321aef1c93a0a8fdf1e50986cd6f82e.gif" alt="V  _{c} ``=``k`` sqrt {f  _{ck} `} ``A  _{e} `">                     (4.6-21)
+$$
+V_c = k \sqrt{f_{ck}} A_e \tag{4.6-21}
+$$
 
-<img src="../../assets/19ca078ba70d194117e04c957b211b915139cfbd50ed74ea44d17ab98d256f14.gif" alt="k``=``0.3`-`0.1``( mu   _{DELTA } `-`2`)`">                  (4.6-22)
+$$
+k = 0.3 - 0.1 (\mu_{\Delta} - 2) \tag{4.6-22}
+$$
 
 (5) 전단철근에 의한 공칭전단강도를 결정할 때 사각형 띠철근단면에 대해서는 식 (4.6-23), 원형단면의 나선철근 또는 원형 후프띠철근에 대해서는 식 (4.6-24)를 적용한다. 원형 후프띠철근에 보강띠철근이 추가된 경우에는 식 (4.6-25)로 계산되는 보강띠철근에 의한 공칭전단강도를 추가 할 수 있다.
 
-<img src="../../assets/ca19177069c6d91ac1b7af5119cf47a39e3c2b994309bdcd5dfaab044cdb4fb2.gif" alt="V  _{s} ``=`` {A  _{v} ``f  _{yh} ``D  _{c} `} over {s} `">                    (4.6-23)
+$$
+V_s = \frac{A_v f_{yh} D_c}{s} \tag{4.6-23}
+$$
 
-<img src="../../assets/ba5e1f0e90d1e64af3f35c83fb4391ee8634ac24fac75fbb030d89a1ce8ff784.gif" alt="V  _{s} ``=`` {pi } over {2} ` {A  _{sp} ``f  _{yh} ``D  _{c} `} over {s} `">                   (4.6-24)
+$$
+V_s = \frac{\pi}{2} \frac{A_{sp} f_{yh} D_c}{s} \tag{4.6-24}
+$$
 
-<img src="../../assets/53bb70d3f7af0bc94f7ba6f104ecf01763720a6d6725dcb39e78feb4ee6f383c.gif" alt="V  _{s} ``=`` {SIGMA ``A  _{ct} ``f  _{yh} ``l  _{ct} `} over {s} `">                   (4.6-25)
+$$
+V_s = \frac{\Sigma A_{ct} f_{yh} l_{ct}}{s} \tag{4.6-25}
+$$
 
 여기서, <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A  _{v}"> = 전단철근으로 작용하는 띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
@@ -1204,7 +1216,9 @@ $$
 
 (6) 축력 작용에 의한 공칭전단강도는 식 (4.6-26)을 적용한다.
 
-<img src="../../assets/40ef7b030509711e2dec569b77b18b61fbd29db537929c78cd2ee594d93c2572.gif" alt="V  _{p} ``=``0.15`` {P  _{u} ```h`} over {L  _{s}} `">                    (4.6-26)
+$$
+V_p = 0.15 \frac{P_u h}{L_s} \tag{4.6-26}
+$$
 
 여기서,  <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P  _{u}">= 교각의 최소 계수축력(<img src="../../assets/d7900b6cbe56e6d57bc9049e29af6bb924b7459220c05a40af85d91c2c405387.gif" alt="rm N">)
 
@@ -1328,7 +1342,9 @@ $$
 
 (2) 등가지진력을 결정하기 위해서 사용되는 탄성지진응답계수 <img src="../../assets/acc9dc240fb69db5154795d1e8eb9bc0909229f26f47c2182668db403e71eb23.gif" alt="C_s"> 는 다음의 무차원식으로 구할  수 있다. 다만, 값은 보다 크게 취할 필요는 없다.
 
-<img src="../../assets/80ade57a859a7ac7ecc8584936dc3df415fa083d443203a65679a30d7910cac1.gif" alt="C  _{s} = {K  _{eff}  TIMES d} over {W} = {S cdot S  _{i}} over {T  _{eff} B}">                   (4.7-4)
+$$
+C_s = \frac{K_{eff} \times d}{W} = \frac{S \cdot S_i}{T_{eff} B} \tag{4.7-4}
+$$
 
 (3) 지반에 대한 상부구조의 총변위 <img src="../../assets/801048a7b061d0858229bfeb5d019915b260333ba2f85b03652a8671e428a3bb.gif" alt="d">는 아래의 식으로 구한다.
 
@@ -1338,7 +1354,9 @@ $$
 
 (4) 유효주기 는 아래의 식으로 구한다.
 
-<img src="../../assets/600a666b130f79bd74a3a8680792beef2e60c064bfe6c04c79649a1e0031711d.gif" alt="T_eff = 2pi sqrt{W over {K_eff ```g}}">                     (4.7-6)
+$$
+T_{eff} = 2\pi \sqrt{\frac{W}{K_{eff} g}} \tag{4.7-6}
+$$
 
 여기서, <img src="../../assets/633a0f3fe5f26f586d8f39143f5bd22dd9346c705bf2a947bfd6cdc88a037b20.gif" alt="K_eff">는 지진격리교량의 유효강성이다.
 
@@ -1348,7 +1366,9 @@ $$
 
 (1) 종방향 및 횡방향 지진에 의한 부재의 단면력과 처짐을 계산하는 등가정적 지진하중 <img src="../../assets/48b1507b25271dfd4c8a0af4b0ed57f2b18d7157e3a4b30395a0f8b579074d4a.gif" alt="p_{ e } (x)">는 지진격리받침의 변위에 의하여 4.7.7.2에 따라 결정된 등가지진력을 사용하여 4.3.3에 기술된 대로 수평2축 방향을 따라 구하고, 그 값을 4.2.4에 기술된 대로 조합하여 사용한다.
 
-<img src="../../assets/2be3a4340c88b5494a6a17f74e18e811a26acd6fbf02c171b038d9693169264f.gif" alt="p_{ e } (x)=w(x)C_{ s }">                      (4.7-7)
+$$
+p_e(x) = w(x) C_s \tag{4.7-7}
+$$
 
 여기서, <img src="../../assets/2be3cb2ca3702d3e0ba7cd98816c9d2d17cad69e075305cf0ed10fa1cc36c25b.gif" alt="p_{ e } (x)">: 등가정적 지진하중의 단위길이 당 하중강도
 

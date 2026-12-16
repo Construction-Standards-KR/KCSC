@@ -1638,7 +1638,9 @@ PS강선, PS강봉, PS강연선은 한국산업표준 KS D 7002, KS D 3505에 �
 
 (가) 지간과 높이의 비가 35이하인 경우
 
-<img src="../../assets/afd333ae309067efeea50f550fa8ca997b079898efef2fe29f44d0bf82c2914b.gif" alt="KCSC image">                  (4.5-23)
+$$
+f_{ps} = f_{pe} + 70 + \frac{f_{ck}}{100 \rho_p} \tag{4.5-23}
+$$
 
 여기서, <img src="../../assets/5a1258e45c31ee42614467de57ab0ad8aa064d1ff5eef386f86c23d4c00cc195.gif" alt="KCSC image">는 <img src="../../assets/60043d3595f4df2cdf71dd3ff53b77b56843cf8c3ea3eb6fcf88f80fd1195a55.gif" alt="KCSC image"> 또는 <img src="../../assets/7c9d30167f26e3590f10aa4e85ac54c560520ec3c89ba932df5e1c1706c626d8.gif" alt="KCSC image">(MPa)이하라야 한다.
 
