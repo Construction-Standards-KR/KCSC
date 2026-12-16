@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{nd} = P_{ynet} - \\left( \\frac{P_{ynet} - P_{d2}}{\\lambda_{d2} - \\lambda_{d1}} \\right) (\\lambda_d - \\lambda_{d1})"
+}

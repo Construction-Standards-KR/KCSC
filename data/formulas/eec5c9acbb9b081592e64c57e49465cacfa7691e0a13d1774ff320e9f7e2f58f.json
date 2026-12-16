@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{nd} = \\left[ 1 - 0.25 \\left( \\frac{P_{crd}}{P_y} \\right)^{0.6} \\right] \\left( \\frac{P_{crd}}{P_y} \\right)^{0.6} P_y"
+}
