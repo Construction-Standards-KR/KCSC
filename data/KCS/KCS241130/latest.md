@@ -578,9 +578,9 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 
 (1)거더 단면 부재치수, 긴장재 배치, 전단연결재 치수에 대한 시공 허용오차는 표 3.15-1을 따른다.
 
-(2)거더 횡만곡에 대한 시공 허용오차는 ±<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">/1,000 값을 표준으로 한다.
+(2)거더 횡만곡에 대한 시공 허용오차는 ±$`L`$/1,000 값을 표준으로 한다.
 
-(3) 거더 솟음에 대한 시공 허용오차는 ±<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">/1,000 값을 표준으로 한다. 솟음 시공 허용오차는 긴장력 도입에 따른 탄성 변형값을 기준으로 한다. 이때 긴장력 도입 후 솟음 측정 시까지 시간이 많이 경과한 경우에는 장기거동에 의한 솟음을 고려할 수 있다.
+(3) 거더 솟음에 대한 시공 허용오차는 ±$`L`$/1,000 값을 표준으로 한다. 솟음 시공 허용오차는 긴장력 도입에 따른 탄성 변형값을 기준으로 한다. 이때 긴장력 도입 후 솟음 측정 시까지 시간이 많이 경과한 경우에는 장기거동에 의한 솟음을 고려할 수 있다.
 
 (4) 거더 가설 전 시공 허용오차 검측 결과에 대하여 책임기술자와 협의 후 공정 진행 여부를 결정하여야 한다.
 
@@ -630,13 +630,13 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 </tbody>
 </table>
 
-여기서,  <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">   : PSC 거더 길이 (mm)         <img src="../../assets/d29ccea82e83c8ff8a0f6f34a9a3770aea53904452b03a69b7db34f7de943b9e.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)
+여기서,  $`L`$   : PSC 거더 길이 (mm)         <img src="../../assets/d29ccea82e83c8ff8a0f6f34a9a3770aea53904452b03a69b7db34f7de943b9e.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)
 
-<img src="../../assets/23c0aebcef23ed96a8bdda9975074666d45dbfedcc399667fcc570aa52e899b6.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)         <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">   : PSC 거더 높이 (mm)
+<img src="../../assets/23c0aebcef23ed96a8bdda9975074666d45dbfedcc399667fcc570aa52e899b6.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)         $`H`$   : PSC 거더 높이 (mm)
 
 <img src="../../assets/d8528a975148424e59b37e1edc7c47f9e768aaff691bcce8d637569fb8270b65.gif" alt="KCSC image"> : 상부헌치 높이 (mm)         <img src="../../assets/4cb0f691a4ec734320d71d3f39ea79bcec674502cbe3d532448221607956ab61.gif" alt="KCSC image"> : 하부헌치 높이 (mm)
 
-<img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image">  : 웹 두께 (mm)                <img src="../../assets/6b330b2490349189e37116be7310d0e41ac35d100d8d54cef02574033ca0859f.gif" alt="KCSC image">  : 상부플랜지 두께 (mm)
+$`W`$  : 웹 두께 (mm)                <img src="../../assets/6b330b2490349189e37116be7310d0e41ac35d100d8d54cef02574033ca0859f.gif" alt="KCSC image">  : 상부플랜지 두께 (mm)
 
 <img src="../../assets/3a9b9b4ff26b28a8f0d2d0d7cc9368075a1d3837aa9b33c044592600871a73e6.gif" alt="KCSC image">  : 하부플랜지 두께 (mm)       <img src="../../assets/0ad0ae194f9a2ee08cd1b9e3370b81268e827f496591465e83366a1e825bf667.gif" alt="KCSC image">  : 횡만곡 (mm)
 
@@ -658,7 +658,7 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 <tr>
 <td colspan="3">
 PSC 거더 단면 부재치수
-(<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">, <img src="../../assets/cacb53e7c7f727c7e514f088afa53e82a2fd7470032aaaaea8264e1064de80f2.gif" alt="KCSC image">, <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">, <img src="../../assets/92573a3cfd1039a5bcfb3f82a8ddef9b81b35120012e17944deb0556780ac9f8.gif" alt="KCSC image">, <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image">, <img src="../../assets/240445bb41c206ab3bb03584ccadfd4acf83f3c1c00b99143302cb057e0a2baa.gif" alt="KCSC image">)</td>
+(<code>L</code>, <code>B</code>, <code>H</code>, <code>h_c</code>, <code>W</code>, <code>F</code>)</td>
 <td>
 설계치수의 ±2% 또는 ±20mm 중에서 작은 값</td>
 </tr>
@@ -680,13 +680,13 @@ PSC 거더 단면 부재치수
 <td colspan="3">
 횡만곡(<img src="../../assets/0ad0ae194f9a2ee08cd1b9e3370b81268e827f496591465e83366a1e825bf667.gif" alt="KCSC image">)</td>
 <td>
-±<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">/1,000 (mm)</td>
+±<code>L</code>/1,000 (mm)</td>
 </tr>
 <tr>
 <td colspan="3">
 솟음(<img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">)</td>
 <td>
-±<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">/1,000 (mm)</td>
+±<code>L</code>/1,000 (mm)</td>
 </tr>
 <tr>
 <td rowspan="6">

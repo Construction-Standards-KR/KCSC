@@ -792,7 +792,7 @@ $$
 
 <img src="../../assets/f5d0f8d8fd9cafecf5d1b675f3a0387159ea96bc13103d15cc583e510080adbf.gif" alt="KCSC image">  ：건물의 유효 높이에서 지진하중에 대한 횡변위(mm)
 
-KDS 41 12 00 건축물 설계하중의 식(4.5-5) 하중조합(<img src="../../assets/eeceb586f5056049030fbdcd0321024e39205486b1b28298983b7bb64c47e828.gif" alt="KCSC image">)에 따라 벽체하부 임계단면에서 해당 공칭강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">에 대해 주어진 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">에 대해 계산한다. KDS 41 12 00 식(4.5-5) 하중조합의 <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">에 대한 하중 계수는  0.5로 저감할 수 있다.
+KDS 41 12 00 건축물 설계하중의 식(4.5-5) 하중조합(<img src="../../assets/eeceb586f5056049030fbdcd0321024e39205486b1b28298983b7bb64c47e828.gif" alt="KCSC image">)에 따라 벽체하부 임계단면에서 해당 공칭강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">에 대해 주어진 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">에 대해 계산한다. KDS 41 12 00 식(4.5-5) 하중조합의 $`L`$에 대한 하중 계수는  0.5로 저감할 수 있다.
 
 나. 가.항에 의해 특수 경계요소가 요구되는 경우, 특수 경계요소 보강은 임계 단면으로부터 <img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image"> 또는 <img src="../../assets/9a2a8d48d7062f66a37d1abcc9dade4ae2472dfed3187c8a0e7808abdf4dadb6.gif" alt="KCSC image">의 값보다 더 길게 수직으로 연장되어야 한다.
 

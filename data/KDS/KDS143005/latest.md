@@ -408,7 +408,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/6ab433b79aa0e1dc7148c4c702f394d3701f1f11eadc4a8c89dc93d054dd45a7.gif" alt="KCSC image">         :       이론적 해석에 의해 결정된 변단면 부재의 유효길이계수
 
-● <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">         :       적재하중, 부재길이, 또는 변단면 부재의 비지지길이 (mm)
+● $`L`$         :       적재하중, 부재길이, 또는 변단면 부재의 비지지길이 (mm)
 
 ● <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">         :       횡방향 비지지길이 또는 보의 비지지길이 (mm)
 
@@ -470,7 +470,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/68ac57fee8f77e9fd918db111285801754bcc07a2a07a57881a9ebc944836a25.gif" alt="KCSC image">       :       스터드 연결재의 허용내력 (kN)
 
-● <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image">         :       풍하중
+● $`W`$         :       풍하중
 
 ● <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image">         :       보강재의 항복강도에 대한 복부판의 항복강도의 비
 
@@ -514,7 +514,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">          :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리; 장변 방향의 기둥 폭 (mm)
 
-● <img src="../../assets/92573a3cfd1039a5bcfb3f82a8ddef9b81b35120012e17944deb0556780ac9f8.gif" alt="KCSC image">          :       압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 필릿 또는 코너 반경을 제외한 거리의 2배 값 (mm), 조립단면의 경우 중립축으로부터 연결재선 사이의 거리 (mm), 또는 용접단면의 경우 플랜지 내측면 거리의 2배(mm)
+● $`h_c`$          :       압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 필릿 또는 코너 반경을 제외한 거리의 2배 값 (mm), 조립단면의 경우 중립축으로부터 연결재선 사이의 거리 (mm), 또는 용접단면의 경우 플랜지 내측면 거리의 2배(mm)
 
 ● <img src="../../assets/bfab2134e6eb109df3fa4e124b98e6982903d9acd201f4561b5bff3641101402.gif" alt="KCSC image">         :       데크플레이트 골의 높이 (mm)
 

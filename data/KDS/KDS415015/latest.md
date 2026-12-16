@@ -72,11 +72,11 @@ captured_blocks_sha256: "b7890af1444e41b67a86988fd79301beb5905e0336b05743d8bc87d
 
 ① <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">
 
-② <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">
+② <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$
 
-③ <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)
+③ <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)
 
-④<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">＋(<img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image"> or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)
+④<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋$`L`$＋($`W`$ or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)
 
 (3)필요에 따라 구조물을 시공할 때의 하중이나 그 외의 특수한 하중도 고려한다.
 

@@ -504,7 +504,7 @@ $$
 
 ③ 물결의 처오름 높이를 포함한 파랑고(<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">)
 
-가. 저수지의 파고는 심해파로 생각할 수 있으므로 대안거리, 풍속의 요소로서 SMB(Sverdrup-Munk-Bretschneider)법에 의하여 유의파고(<img src="../../assets/7f41a7da2af6fa232500ddc9175d372cb3dc7970403d4e30e3f6468fc04b3f29.gif" alt="KCSC image">)와 파장(<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">)을 구한다.
+가. 저수지의 파고는 심해파로 생각할 수 있으므로 대안거리, 풍속의 요소로서 SMB(Sverdrup-Munk-Bretschneider)법에 의하여 유의파고(<img src="../../assets/7f41a7da2af6fa232500ddc9175d372cb3dc7970403d4e30e3f6468fc04b3f29.gif" alt="KCSC image">)와 파장($`L`$)을 구한다.
 
 $$
 h_w = 0.00086 U^{1.1} F^{0.45} \tag{4.2-4}

@@ -142,7 +142,7 @@ captured_blocks_sha256: "ad19ebcac5a3e5fcce3f96a330a40fdd7405bdaa6e02e230a58a3a9
 
 <img src="../../assets/fbd910d75e32026a7eb73ae5bc2686c4aa0e4f82c54568d9e05ff1e50fe876f3.gif" alt="KCSC image">(N/mm)＝9.7<img src="../../assets/e5febcea686a622720a142cb0fd640869f532ac443a8320b4a8459eac16310bd.gif" alt="KCSC image">                   (4.4-1)
 
-여기서, <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image"> : 못뽑기기준허용내력
+여기서, $`W`$ : 못뽑기기준허용내력
 
 <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> : 못의 지름
 

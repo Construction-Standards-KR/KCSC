@@ -314,7 +314,7 @@ $$
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> ：부재의 유효좌굴길이계수
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> ：부재의 횡지지길이, mm
+$`L`$ ：부재의 횡지지길이, mm
 
 <img src="../../assets/a7c93e2143b6a416391d555c38b6c819a9bd278c82a19692e55f7fda719d4549.gif" alt="KCSC image"> ：콘크리트의 단위체적당 무게(1,500≤<img src="../../assets/a7c93e2143b6a416391d555c38b6c819a9bd278c82a19692e55f7fda719d4549.gif" alt="KCSC image">≤2,500kg/m3)
 
@@ -1270,7 +1270,7 @@ $$
 
 여기서,  <img src="../../assets/2025d8c7c13d5d704e1f8f1c99238c27c23f6eb618bb116fdd89caf930e59266.gif" alt="KCSC image">＝등분포활하중, kN/m
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">＝합성트러스의 설계길이, mm
+$`L`$＝합성트러스의 설계길이, mm
 
 <img src="../../assets/0ab05ec2e8cb06f4f6e4d6437a809fc37d65e7f95a55f203a9325cded3917d9e.gif" alt="KCSC image">＝인장웨브재 부재의 최소계수압축설계전단력, kN
 
@@ -1440,15 +1440,15 @@ $$
 
 <img src="../../assets/bac64e5eaf39d59106b1015c19f7ab46d4e7a613de874b2f0fd86b4a783cd9fc.gif" alt="KCSC image">：띠철근의 설계기준항복강도, MPa
 
-매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 하중효과보다 큰 경우 식 (4.2-1)은 만족하지 않아도 된다.
+매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5$`L`$ 하중효과보다 큰 경우 식 (4.2-1)은 만족하지 않아도 된다.
 
 나. 기둥의 길이를 따라 설치된 횡방향 철근의 최대간격은 길이방향 하중저항 철근직경의 6배 또는 150 mm 중 작은 값으로 한다.
 
 다. 4.2.6.4(3)④, 4.2.6.4(3)⑤ 또는 4.2.6.4(3)⑥에서 명시된 횡방향 철근의 최대간격은 부재단면 최소치수의 1/4 또는 10 0 mm 중 작은 값으로 한다. 이러한 횡방형 철근에 대해 연결철근, 겹친 후프의 다리, 그리고 다른 구속철근의 간격은 횡방향으로 350 mm보다 크게 할 수 없다.
 
-④ <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">의 0.2배보다 큰 압축력을 받는 가새골조의 매입형 합성기둥에는 전체 부재길이에 걸쳐 4.2.6.4(3)③다에 명시된 바와 같은 횡방향 철근을 배근하여야 한다. 매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">의 하중효과보다 큰 경우 이러한 요구사항을 만족하지 않아도 된다.
+④ <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">의 0.2배보다 큰 압축력을 받는 가새골조의 매입형 합성기둥에는 전체 부재길이에 걸쳐 4.2.6.4(3)③다에 명시된 바와 같은 횡방향 철근을 배근하여야 한다. 매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5$`L`$의 하중효과보다 큰 경우 이러한 요구사항을 만족하지 않아도 된다.
 
-⑤ 벽체나 가새골조 같은 불연속적인 강성부재로부터의 반력을 지지하는 합성기둥에는 축방향 압축력이 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">의 0.1배를 초과하면 불연속이 발생하는 위치 하부의 전체길이에 걸쳐서 4.2.6.4(3)③다에 명시된 바와 같은 횡방향 철근을 배근하여야 한다. 횡방향 철근은 매입형강과 길이방향 철근이 항복강도를 충분히 발휘할 수 있도록 불연속부재 안으로 충분한 길이만큼 연장되어야 한다. 매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">의 하중효과보다 큰 경우 이러한 요구사항을 만족하지 않아도 된다.
+⑤ 벽체나 가새골조 같은 불연속적인 강성부재로부터의 반력을 지지하는 합성기둥에는 축방향 압축력이 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">의 0.1배를 초과하면 불연속이 발생하는 위치 하부의 전체길이에 걸쳐서 4.2.6.4(3)③다에 명시된 바와 같은 횡방향 철근을 배근하여야 한다. 횡방향 철근은 매입형강과 길이방향 철근이 항복강도를 충분히 발휘할 수 있도록 불연속부재 안으로 충분한 길이만큼 연장되어야 한다. 매입형 합성기둥의 강재단면만의 공칭강도가 하중조합 1.0<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋0.5$`L`$의 하중효과보다 큰 경우 이러한 요구사항을 만족하지 않아도 된다.
 
 ⑥ 합성특수모멘트골조에 사용된 매입형 합성기둥은 다음의 요구사항을 만족하여야 한다.
 

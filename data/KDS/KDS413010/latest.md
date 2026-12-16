@@ -598,7 +598,7 @@ captured_blocks_sha256: "0d0961cd410de716e64f96af2674c024218f4bab34533ac6d747ec2
 
 (1) 기존의 바닥이나 지붕구조물의 내하력을 실험에 의해 결정할 경우, 시험하중은 책임구조기술자의 계획에 따라 점진적으로 증가시켜야 한다. 각 하중단계마다 구조물의 손상 정도와 붕괴가능성에 대하여 정밀하게 외관조사를 수행하도록 한다. 이와 유사하거나 또는 비상상황이 발생하면 적절한 조치가 취해져야 한다.
 
-(2) 구조물의 실험강도는 최고재하하중에 현장에서 확인된 고정하중을 더한 값으로 한다. 바닥구조물의 활하중에 대한 내하력은 실험강도를 1.2<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋1.6<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">에 등치시켜서 산정한다(여기서 <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">는 그 구조물의 공칭고정하중, <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">은 공칭활하중을 의미한다). 바닥구조의 공칭활하중은 적용 가능한 하중기준을 기초로 계산된 값을 초과해서는 안 된다. 지붕구조에 대해서는 <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 대신에 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">, <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image"> 또는 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> 등으로 대치해서 평가한다. 건축법에서 요구할 경우 좀 더 불리한 하중조합을 사용할 수 있다.
+(2) 구조물의 실험강도는 최고재하하중에 현장에서 확인된 고정하중을 더한 값으로 한다. 바닥구조물의 활하중에 대한 내하력은 실험강도를 1.2<img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">＋1.6$`L`$에 등치시켜서 산정한다(여기서 <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">는 그 구조물의 공칭고정하중, $`L`$은 공칭활하중을 의미한다). 바닥구조의 공칭활하중은 적용 가능한 하중기준을 기초로 계산된 값을 초과해서는 안 된다. 지붕구조에 대해서는 $`L`$ 대신에 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">, <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image"> 또는 <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> 등으로 대치해서 평가한다. 건축법에서 요구할 경우 좀 더 불리한 하중조합을 사용할 수 있다.
 
 (3) 사용하중 수준을 초과하는 구조물의 비탄성거동이 확인되면 영구변형과 비탄성변형의 크기를 기록하기 위해 주기적으로 제하하도록 한다. 시험의 전체과정을 통하여 구조물의 변위는 재하 이전의 초기구조물의 위치를 기준으로 위험위치에서 모니터링한다. 최대시험하중이 1시간 유지되는 동안, 변형은 가력의 초기값보다 10% 이상 증가되지 않음이 입증되어야 한다. 기존구조물의 내하력이 적합함을 입증하기 위해 필요하다면 위의 과정을 반복할 수 있다.
 
@@ -716,7 +716,7 @@ $$
 
 만약 기둥의 세장비 <img src="../../assets/8e8d1544f666f5e07104237cc0437e7474061ae460953272d87e9cdec4c51f64.gif" alt="KCSC image">이 <img src="../../assets/2eb368df25880a569ec89811727d4df30f125b745ee1fa02a7c3b8ee7776cbef.gif" alt="KCSC image">을 초과하지 않는다면 비탄성해석으로 설계할 수 있다.
 
-여기서,  <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">：부재의 횡방향비지지거리, mm
+여기서,  $`L`$：부재의 횡방향비지지거리, mm
 
 <img src="../../assets/127efd21e43e106e68a64619b6580021e055c0e87eb5be2907a35cb5d202a414.gif" alt="KCSC image">：좌굴면에 대한 단면2차반경, mm
 

@@ -148,7 +148,7 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 #### 1.6.4 좌굴계수
 
-(1) 좌굴계수 <img src="../../assets/cacb53e7c7f727c7e514f088afa53e82a2fd7470032aaaaea8264e1064de80f2.gif" alt="KCSC image">, <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">과 <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">는 표 1.6-2과 표 1.6-3에 따른다. 후좌굴계수 <img src="../../assets/2f8e0ac2070a5642337949c0e5b2b28518eaa189739212ec89a70509d4c1ed4e.gif" alt="KCSC image">과 <img src="../../assets/f937fdf56fb902f46b37988ebc978a3f17eccb42ba7bbf8b55f46a7a078390be.gif" alt="KCSC image">는 표 1.6-4에 따른다.
+(1) 좌굴계수 $`B`$, <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image">과 <img src="../../assets/cdadfdebfcd4393f1bdb96b3f1bf377038654012bbce4818ac7a34c35d72817e.gif" alt="KCSC image">는 표 1.6-2과 표 1.6-3에 따른다. 후좌굴계수 <img src="../../assets/2f8e0ac2070a5642337949c0e5b2b28518eaa189739212ec89a70509d4c1ed4e.gif" alt="KCSC image">과 <img src="../../assets/f937fdf56fb902f46b37988ebc978a3f17eccb42ba7bbf8b55f46a7a078390be.gif" alt="KCSC image">는 표 1.6-4에 따른다.
 
 <table><caption>표 1.6-2 열처리 명칭이 O, H, T1, T2, T2, T4로 시작하는 제품의 좌굴계수 공식</caption><tbody><tr> <td> 부재와 응력 종류 </td> <td> Y절편 (MPa) </td> <td> 기울기 </td> <td> 교차점 </td></tr><tr> <td> 기둥과 보 플랜지 압축 </td> <td> <img src="../../assets/7d0938bf8c400728512603d9a9e9a8ce657a027b2ffc4710ca3c062133c42183.gif" alt="KCSC image"> </td> <td> <img src="../../assets/2e2658c568db089ba3364cd340ef022e4b95d51f7a7f0698327db2c08e30d7fb.gif" alt="KCSC image"> </td> <td> <img src="../../assets/6b4a68587d80f5626f77bf1be256bbda2ad7c3f61309cf1892758a92e526924d.gif" alt="KCSC image"> </td></tr><tr> <td> 평판 요소의  축방향 압축 </td> <td> <img src="../../assets/f56e3e36ef4c2a252d3cccf13f5981439776f569367815ae57869b45c4c52f5a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/beb92c6c497e27fff2635571065b0d956f9e4e2a606245a982e53e53fc2b6e48.gif" alt="KCSC image"> </td> <td> <img src="../../assets/937b06f4967bf3ed369a66013aea759f72aa75ce970142209d8fb70a26a01841.gif" alt="KCSC image"> </td></tr><tr> <td> 곡면 요소의  축방향 압축 </td> <td> <img src="../../assets/8e519848f6609a7239e852c0f0f2782b66b9983995f7985e851be4b2831c033f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/003199df133451ec31f848a3a1260b4943af6d61ae110bb390c601981fc2e808.gif" alt="KCSC image"> </td> <td> <img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">1) </td></tr><tr> <td> 평판 요소의  휨압축 </td> <td> <img src="../../assets/1ad33617d168565b414765652843434763346307bf48a5edd77736e00435a321.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f967efc730bdde36c63b4bc5265120bc90391faa718df33ce1934074d14a725c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/2830f8a52ddeb9e5eef0fd0f14878b1b9cd1c2685d1701dd26028685e4ae8878.gif" alt="KCSC image"> </td></tr><tr> <td> 곡면 요소의  휨압축 </td> <td> <img src="../../assets/a3491ab110905f2f5e5a0e1d16ea674111ea7079c581a8a3691713827ccc11c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d628eb3da55560106ab155e4d47cd2047bb550a46d0351ae93c886a8982d791f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/9a08841b269cb3fef3ad4dd542980f1cda47b3d500224d58d157526f04e2e9eb.gif" alt="KCSC image"> </td></tr><tr> <td> 평판 요소의  전단 </td> <td> <img src="../../assets/1f80259935a58ae0dde7c7888cfae6e379d7086295f22cb8a11028f091118d25.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ca484ce0fa7f6ee553b86a4933e4a6760ee1d25885a7e5fe633ea3c01304e4d1.gif" alt="KCSC image"> </td> <td> <img src="../../assets/49cfe84e0ddc85aafdaff7b1ccbee5f8a2b9dee75af16210da91990fa3c3b6e0.gif" alt="KCSC image"> </td></tr><tr> <td colspan="4"> 주 1) <img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">는 탄성과 비탄성좌굴에 기반한 한계상태응력 곡선이나 시행착오방법을 통해서 결정한다.  </td></tr></tbody></table>
 
@@ -410,15 +410,15 @@ $$
 
 (4) 부재의 단면이 용접된 경우:
 
-① 양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 길이로 용접되지 않은 경우
+① 양단부가 지지되었으며 부재의 단부로부터 0.05$`L`$ 이상 길이로 용접되지 않은 경우
 
 $$
 P_n = P_{no} \tag{4.2-3}
 $$
 
-여기서, <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">=부재 길이
+여기서, $`L`$=부재 길이
 
-② 양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 길이로 용접되었거나 한쪽 단부만 부재의 단면에 용접이 되어 지지되어 있는 경우
+② 양단부가 지지되었으며 부재의 단부로부터 0.05$`L`$ 이상 길이로 용접되었거나 한쪽 단부만 부재의 단면에 용접이 되어 지지되어 있는 경우
 
 $$
 P_n = P_{nw} \tag{4.2-4}
@@ -532,9 +532,9 @@ $$
 
 (4) 부재의 단면이 용접된 경우:
 
-①  양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 용접되지 않은 경우 <img src="../../assets/59cfc23988470b6e7f2180d6de099d76f2dfea0654ae5ac3834d72d2c6465efe.gif" alt="KCSC image">
+①  양단부가 지지되었으며 부재의 단부로부터 0.05$`L`$ 이상 용접되지 않은 경우 <img src="../../assets/59cfc23988470b6e7f2180d6de099d76f2dfea0654ae5ac3834d72d2c6465efe.gif" alt="KCSC image">
 
-②  양단부가 지지되었으며 부재의 단부로부터 0.05<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> 이상 용접되었거나 한쪽 단부만 부재의 단면에 용접이 되어 지지되어 있는 경우 <img src="../../assets/783d5d0c0eb9c7de76369d9abcb345668fce3d2cf792acdabb586a88aaaf0d8d.gif" alt="KCSC image">
+②  양단부가 지지되었으며 부재의 단부로부터 0.05$`L`$ 이상 용접되었거나 한쪽 단부만 부재의 단면에 용접이 되어 지지되어 있는 경우 <img src="../../assets/783d5d0c0eb9c7de76369d9abcb345668fce3d2cf792acdabb586a88aaaf0d8d.gif" alt="KCSC image">
 
 ③  부재의 길이방향으로 용접된 경우, 부재의 공칭 좌굴 강도는 다음과 같다.
 

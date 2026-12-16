@@ -768,7 +768,7 @@ $$
 
 <img src="../../assets/c5fdbba3b0d24c9e8931df1f1e5bd1c413d2714775eb5a353bb86f7178340d4f.gif" alt="KCSC image">:압축플랜지의 단면적 (mm2)
 
-③ 또한 <img src="../../assets/cacb53e7c7f727c7e514f088afa53e82a2fd7470032aaaaea8264e1064de80f2.gif" alt="KCSC image">는 다음과 같이 결정된다.
+③ 또한 $`B`$는 다음과 같이 결정된다.
 
 가. 연속 3구간으로 이루어진 부재에서 각 구간의 비지지길이가 거의 동일하고, 최대휨모멘트 <img src="../../assets/7b19eeb4cb526045a9b7313fa4dde7ccb072298de58b818c5b0624c22d3f0d65.gif" alt="KCSC image">가 가운데 구간에 존재하며 <img src="../../assets/0b53f4958e867c86914d51f07592bca98f6ca615a53685e0c1e6713baf8c8aa1.gif" alt="KCSC image">은 3구간 단부의 모멘트중 큰 모멘트일 때
 
@@ -1058,7 +1058,7 @@ $$
 
 ##### 4.5.7.5 복부판의 압축좌굴강도
 
-(1) 필렛 반경을 감한 복부판의 순높이 <img src="../../assets/92573a3cfd1039a5bcfb3f82a8ddef9b81b35120012e17944deb0556780ac9f8.gif" alt="KCSC image">가 식 (4.5-54)보다 큰 경우, 양쪽 플랜지에 집중력을 받는 비보강 복부판에 대하여 1개 또는 1쌍의 보강재를 압축플랜지 반대편에 배치한다.
+(1) 필렛 반경을 감한 복부판의 순높이 $`h_c`$가 식 (4.5-54)보다 큰 경우, 양쪽 플랜지에 집중력을 받는 비보강 복부판에 대하여 1개 또는 1쌍의 보강재를 압축플랜지 반대편에 배치한다.
 
 $$
 \frac{10,800t_{wc}^3\sqrt{F_{yc}}}{P_{bf}} \tag{4.5-54}

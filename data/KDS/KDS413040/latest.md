@@ -326,11 +326,11 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/e3bb80d0d303af6c3f5c8803ef4840ca80114dffa140a52d4c2bd84458c35ee3.gif" alt="KCSC image"> : <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 휨에 대한 유효길이계수
 
-● <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 단순보의 경우 전체경간, 연속보의 경우 변곡점 사이의 거리, 캔틸레버보의 경우 길이의 2배, mm
+● $`L`$ : 단순보의 경우 전체경간, 연속보의 경우 변곡점 사이의 거리, 캔틸레버보의 경우 길이의 2배, mm
 
-● <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 필릿용접 길이, mm
+● $`L`$ : 필릿용접 길이, mm
 
-● <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 활하중, N
+● $`L`$ : 활하중, N
 
 ● <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image"> : 휨면에 대한 실제 비지지길이, mm
 
@@ -408,7 +408,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image"> : 소요전단강도, N
 
-● <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image"> : 풍하중, N
+● $`W`$ : 풍하중, N
 
 ● <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image"> : 웨브 강재의 항복강도를 스티프너 강재의 항복강도로 나눈 값
 
@@ -622,17 +622,17 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 여기서,
 
-<table><tbody><tr> <td> <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> </td> <td> = 고정하중 </td></tr><tr> <td> <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> </td> <td> = 활하중 </td></tr><tr> <td> <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> </td> <td> = 지붕활하중 </td></tr><tr> <td> <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image"> </td> <td> = 적설하중 </td></tr><tr> <td> <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image"> </td> <td> = 풍하중 </td></tr><tr> <td> <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> </td> <td> = 지진하중 </td></tr><tr> <td> <img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image"> </td> <td> = 온도하중 </td></tr><tr> <td> <img src="../../assets/240445bb41c206ab3bb03584ccadfd4acf83f3c1c00b99143302cb057e0a2baa.gif" alt="KCSC image"> </td> <td> = 유체압 </td></tr><tr> <td> <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> </td> <td> = 강우하중 </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/9c3be389c386ac9e7c9fc6b09d7bfa4e64782035e9081e0c9a51e8cd474f45a1.gif" alt="KCSC image"> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> </td> <td> = 지붕활하중 </td></tr><tr> <td> <img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image"> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> </td> <td> = 지진하중 </td></tr><tr> <td> <img src="../../assets/0c500927afbff319eff491fd3652019318d7b50d4d805c6e2b453a6540a9177a.gif" alt="KCSC image"> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <img src="../../assets/430433248d8cb997e9f2d3252fa2bfe58efd661148b276bbaf301ffcd00ecf49.gif" alt="KCSC image"> </td> <td> = 강우하중 </td></tr></tbody></table>
 
 (4) 주차장과 공공집회 장소를 제외하고 기본등분포활하중이 5 <img src="../../assets/f59862a2da3f5a3fd739221a38d68f2905a2e0cf394d8b005ed26db8543873e8.gif" alt="KCSC image"> 이하인 용도에 대해서는 (3)항의 하중조합 ③, ④ 및 ⑤에서 활하중에 대한 하중계수를 0.5로 조정할 수 있다.
 
-(5) 지하수압, 토압 또는 분말 및 입자형 재료의 횡압력에 의한 하중(<img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">)가 존재할 때는 다음의 하중계수를 적용하여 조합하여야 한다.
+(5) 지하수압, 토압 또는 분말 및 입자형 재료의 횡압력에 의한 하중($`H`$)가 존재할 때는 다음의 하중계수를 적용하여 조합하여야 한다.
 
-① <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">가 단독으로 작용하거나 <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">의 하중효과가 다른 하중효과를 증대하는 경우에는 하중계수를 1.6으로 하여야 한다.
+① $`H`$가 단독으로 작용하거나 $`H`$의 하중효과가 다른 하중효과를 증대하는 경우에는 하중계수를 1.6으로 하여야 한다.
 
-② <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">의 하중효과가 영구적이면서 다른 하중효과를 상쇄하는 경우에는 하중계수를 0.9로 하여야 한다.
+② $`H`$의 하중효과가 영구적이면서 다른 하중효과를 상쇄하는 경우에는 하중계수를 0.9로 하여야 한다.
 
-③ <img src="../../assets/86432a17bdb5870d024eaccd60ac96a05859947abf60a3946c2936f2b75ac048.gif" alt="KCSC image">의 하중효과가 영구적이지 않으면서 다른 하중효과를 상쇄하는 경우에는 하중계수를 영(0)으로 하여야 한다.
+③ $`H`$의 하중효과가 영구적이지 않으면서 다른 하중효과를 상쇄하는 경우에는 하중계수를 영(0)으로 하여야 한다.
 
 #### 1.3.3 설계기본원칙
 
@@ -1018,7 +1018,7 @@ $$
 
 보의 경간길이가 30<img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">보다 짧고 단일 집중하중을 받는 경우 또는 2<img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">보다 큰 간격의 다중 하중을 받는 경우, 인장 또는 압축플랜지의 유효설계폭은 다음 표 4.1-1과 같이 유효설계폭비 이하이어야 한다.
 
-<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">    * <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배  ** <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 *** H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">는 웨브 위에 플랜지 투영길이와 립춤의 합이다. </td></tr></tbody></table>
+<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">    * <code>L</code> : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배  ** <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 *** H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">는 웨브 위에 플랜지 투영길이와 립춤의 합이다. </td></tr></tbody></table>
 
 ##### 4.1.1.2 웨브 최대 폭두께비
 
@@ -1636,7 +1636,7 @@ $$
 
 여기서, <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> : 볼트의 총단면적, mm2
 
-<img src="../../assets/240445bb41c206ab3bb03584ccadfd4acf83f3c1c00b99143302cb057e0a2baa.gif" alt="KCSC image"> : = 표 4.2-2에서 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image"> 또는 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image">, MPa
+$`F`$ : = 표 4.2-2에서 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image"> 또는 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image">, MPa
 
 <table><caption>  표 4.2-2 스테인리스강 볼트의 공칭전단강도 및 공칭인장강도</caption><tbody><tr> <td rowspan="2"> 스테인리스 강종 </td> <td rowspan="2"> 볼트 직경 d (mm) </td> <td colspan="2"> 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">; <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 0.65 </td> <td rowspan="2"> 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image"> <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">=0.75 (MPa) </td> <td rowspan="2"> 소재인장강도a (MPa) </td></tr><tr> <td> 나사부가 전단면에 포함되지 않은 경우 (MPa) </td> <td> 나사부가 전단면에 포함된 경우 (MPa) </td></tr><tr> <td rowspan="3"> 오스테나이트계  (A1, A2, A3, A4, A5) </td> <td> ≤ 39 </td> <td> 250 </td> <td> 187 </td> <td> 375 </td> <td> 500 </td></tr><tr> <td> ≤ 24 </td> <td> 350 </td> <td> 262 </td> <td> 525 </td> <td> 700 </td></tr><tr> <td> ≤ 24 </td> <td> 400 </td> <td> 300 </td> <td> 600 </td> <td> 800 </td></tr><tr> <td rowspan="2"> 페라이트계 (F1) </td> <td rowspan="2"> ≤ 24 </td> <td> 225 </td> <td> 168 </td> <td> 337 </td> <td> 450 </td></tr><tr> <td> 300 </td> <td> 225 </td> <td> 450 </td> <td> 600 </td></tr><tr> <td colspan="6"> a. KS B 0241에 의한다. </td></tr></tbody></table>
 
@@ -1690,7 +1690,7 @@ $$
 
 <img src="../../assets/6401d94710ea9340d717b460b0af55ac0ed0ca3d2f867c9946d10b81851a981c.gif" alt="KCSC image">: 모재 인장강도, MPa
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 용접길이, mm
+$`L`$ : 용접길이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피용접재(모재)의 두께, mm
 
@@ -1752,7 +1752,7 @@ $$
 
 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image"> : 필릿용접의 공칭강도, N
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 필릿용접의 길이, mm
+$`L`$ : 필릿용접의 길이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피용접재(모재)의 두께, mm
 
@@ -1910,7 +1910,7 @@ $$
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image"> : 유효길이계수
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 부재의 비지지 길이, mm
+$`L`$ : 부재의 비지지 길이, mm
 
 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> : 전체 단면의 단면2차반경, mm
 
@@ -2154,7 +2154,7 @@ $$
 
 여기서, <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> : 전체단면의 압축 최연단에서 초기항복을 발생시키는 휨모멘트(= <img src="../../assets/1c47d2b96b2e0911b530d0604bd9b8c77bbe6e81289afca27b6eb1a399f41d46.gif" alt="KCSC image">), N·mm
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 부재의 비지지길이, mm
+$`L`$ : 부재의 비지지길이, mm
 
 <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image"> : 전체단면을 적용하여 웨브에 평행한 전체단면의 무게중심축에 대한 단면의 압축부분의 단면 2차모멘트(단면 압축요소의 y축에 대한 단면2차모멘트), mm4
 
@@ -2498,7 +2498,7 @@ $$
 
 여기서, <img src="../../assets/6d41099a6930bba7a827c3b6a05dc9e834ab34b6686867df2caa9b37769fb9e6.gif" alt="KCSC image">: 접합부의 길이방향 간격, mm
 
-<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 압축부재의 비지지길이, mm
+$`L`$ : 압축부재의 비지지길이, mm
 
 <img src="../../assets/2d5878d39dc6a205efe73b547e4973f31f2e50b24f3f827c351dde04d77e6254.gif" alt="KCSC image"> : 단부지지와 중간지지 조건에 대하여, 좌굴발생방향과 수직인 축에 대한 H형 단면의 단면2차반경, mm
 
@@ -2512,7 +2512,7 @@ $$
 
 단, <img src="../../assets/6d41099a6930bba7a827c3b6a05dc9e834ab34b6686867df2caa9b37769fb9e6.gif" alt="KCSC image">는  <img src="../../assets/be5f3545c586b7858298efd86256bc029a142d09692cc22ed5370693770fdd3b.gif" alt="KCSC image"> 이하이어야 한다.
 
-여기서, <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> : 보의 경간길이, mm
+여기서, $`L`$ : 보의 경간길이, mm
 
 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image"> : 접합부의 설계인장강도(4.2)
 
@@ -2530,7 +2530,7 @@ $$
 
 <img src="../../assets/1df858b8973df10ad750c8fdddaaae59a0ee4c123b644dfc5d801d7140877975.gif" alt="KCSC image"> : <img src="../../assets/fa101920a23f030506159dc631086143f6ad2eddbf496fff29401a63b63def79.gif" alt="KCSC image">
 
-<img src="../../assets/cacb53e7c7f727c7e514f088afa53e82a2fd7470032aaaaea8264e1064de80f2.gif" alt="KCSC image"> : 플랜지 폭, mm
+$`B`$ : 플랜지 폭, mm
 
 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> : ㄷ형강 보 깊이, mm
 
