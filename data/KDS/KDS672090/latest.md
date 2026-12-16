@@ -178,7 +178,9 @@ captured_blocks_sha256: "1c37df225646668e5b3e0b2b8510f03c98f722b64727981aa1b53e5
 
 (1) 수로에서의 침투손실량은 표토와 하층토의 성질 및 지하수위의 고저와 관계가 있을 뿐만 아니라 동수반경에 비례하고, 수심과도 관계가 있다. 보통 침투 손실량은 식 (7.3-1)과 같이 수심의 제곱근에 비례하는 것으로 취급한다.
 
-<img src="../../assets/46b38fc2b77571ec7a684c3f151e2773be1c9adc9534dcc462ce3cb4173f2d54.gif" alt="KCSC image">                       (7.3-1)
+$$
+S_y = C \sqrt{H_y} \tag{7.3-1}
+$$
 
 식에서,  <img src="../../assets/57f47d1181b6036d2d215c931aff017f7d804fbf57724962ba04b10b0c011933.gif" alt="KCSC image">: 어떤 지점의 침투손실량
 
@@ -188,13 +190,17 @@ C: 토질과 지하수위의 고저에 따른 계수
 
 수로의 옆비탈에서의 평균침투강도(S)는 밑바닥의 경우의 2/3와 같다.  즉, 식 (7.3-2)로 나타낼 수 있다.
 
-<img src="../../assets/3061b8ae0fd04cf0d9e171c98ff112213294da6a0786ece80212cc8d504ab482.gif" alt="KCSC image">     (7.3-2)
+$$
+S = 2 \times \frac{2}{3} C \sqrt{H} \frac{H}{\sin\theta} + C \sqrt{H} b = C \sqrt{H} (b + \frac{4H}{3\sin\theta}) \tag{7.3-2}
+$$
 
 또한, b/H = <img src="../../assets/bf22fdf1300a241b4b5f4f2e3b0cf5ee23ec820c4370145779d90d52ffa691b3.gif" alt="KCSC image"> 라고 하면 A =〔(2b + Hcotθ× 2)/2〕× H = bH +<img src="../../assets/e86a3e8b256a803c9f86745704d71d6e39fb2061d8c30bcaea1ce49e13c3599e.gif" alt="KCSC image">cotθ, b =   <img src="../../assets/b504bf4bd98132145ecc4b6f64d9ed6c3a6a90ee827cb153f2b48d826d198ae6.gif" alt="KCSC image"> 이므로 <img src="../../assets/d13094737b0598b8f6590e4127d84fc60016115cfc7558fbf7fd0c8ee8b310db.gif" alt="KCSC image">이다.
 
 ∴ <img src="../../assets/494ab372ee18c960386d13eae8d8ae3a85fc7dbd5b8ab0a341318a1803e696da.gif" alt="KCSC image">                    (7.3-3)
 
-<img src="../../assets/79e8a8d39b76139b76e70e039adc5b1c2e28eb5025b2abed8827c46072952591.gif" alt="KCSC image">               (7.3-4)
+$$
+S = C (\frac{A}{\alpha + \cot\theta})^{1/4} (b + \frac{4H}{3\sin\theta}) \tag{7.3-4}
+$$
 
 따라서 침투량 S가 최소로 되는 <img src="../../assets/bf22fdf1300a241b4b5f4f2e3b0cf5ee23ec820c4370145779d90d52ffa691b3.gif" alt="KCSC image">를 계산하면 되는데, 이것은 위식을 <img src="../../assets/bf22fdf1300a241b4b5f4f2e3b0cf5ee23ec820c4370145779d90d52ffa691b3.gif" alt="KCSC image">에 관해서   미분하고 이것을 0으로 놓으면 된다. 즉, <img src="../../assets/bf22fdf1300a241b4b5f4f2e3b0cf5ee23ec820c4370145779d90d52ffa691b3.gif" alt="KCSC image"> = 4 tan(θ/2)가 된다.
 

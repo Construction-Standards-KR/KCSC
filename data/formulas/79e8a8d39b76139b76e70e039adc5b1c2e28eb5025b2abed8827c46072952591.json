@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S = C (\\frac{A}{\\alpha + \\cot\\theta})^{1/4} (b + \\frac{4H}{3\\sin\\theta})"
+}

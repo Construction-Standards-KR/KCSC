@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S = 2 \\times \\frac{2}{3} C \\sqrt{H} \\frac{H}{\\sin\\theta} + C \\sqrt{H} b = C \\sqrt{H} (b + \\frac{4H}{3\\sin\\theta})"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = A \\cdot V_c = B \\cdot H_c \\sqrt{2g(E_1 - H_c - H_z)}"
+}
