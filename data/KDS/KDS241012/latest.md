@@ -100,7 +100,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·$`\phi`$    :저항계수 (4.1.5)
 
-·<img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">    :재료계수 - 콘크리트 재료계수는 <img src="../../assets/400dbd9b2bf6a0671f1b1495958b535b7c48fb4c34a00410716f27420893a66a.gif" alt="KCSC image">, 철근과 강재의 재료계수는 <img src="../../assets/32859e9d8d1e8376dca972ab15f48e784630ab9cad4846ca3bbbcbc125273c92.gif" alt="KCSC image">(4.1.5)
+·<img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">    :재료계수 - 콘크리트 재료계수는 $`\phi_c`$, 철근과 강재의 재료계수는 $`\phi_s`$(4.1.5)
 
 ·<img src="../../assets/659daddd08b469218080d3572344dd681890d8ad563a4ab46c28210bf28fc203.gif" alt="KCSC image">  :저항수정계수 - 목표신뢰도지수에 부합하여 설계할 수 있도록 이 기준 4.1.7에 규정된 계수 (4.1.5, 4.1.7)
 

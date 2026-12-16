@@ -258,49 +258,49 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 리브를 따라 휨모멘트의 분포를 나타내는 계수 (4.6.1.2), (4.7.8.2)
 
-·<img src="../../assets/232042b21a47a6d31fb4ce88cbf30d8dcbd612a9fb55bf52a7a3879f7805d392.gif" alt="KCSC image">            =전단응력 판 좌굴계수 (4.7.8.2)
+·$`\dot{k}_s`$            =전단응력 판 좌굴계수 (4.7.8.2)
 
-·<img src="../../assets/0e324f4a30168787342d37e855e362cf7d2eb6b2b50830bbccfcaf08a019d425.gif" alt="KCSC image">            =비지지길이; 고정점간 거리; 부재단부에서 첫 브레이싱점까지의 거리(mm) (4.6.1.2)
+·$`L_b`$            =비지지길이; 고정점간 거리; 부재단부에서 첫 브레이싱점까지의 거리(mm) (4.6.1.2)
 
-·<img src="../../assets/556cf3bec98378a07172d2a532a4909cdbb8e8b23f7bb07b117e5842afb58279.gif" alt="KCSC image">             =비지지길이(mm) (4.6.1.2)
+·$`l`$             =비지지길이(mm) (4.6.1.2)
 
-·<img src="../../assets/613a5c1e3e382d40cb645054870121cc0b5485d539b93c812eec0a1109e32a6e.gif" alt="KCSC image">      =x-방향, y-방향의 저항계수가 고려된 설계휨강도(N·mm) (4.6.1.2)
+·$`M_{rx}, M_{ry}`$      =x-방향, y-방향의 저항계수가 고려된 설계휨강도(N·mm) (4.6.1.2)
 
-·<img src="../../assets/228dd12d1bbd51b52ce5ffadfebf64ff8b33944294b9d2d74ff66599e61a061b.gif" alt="KCSC image">      =x-방향, y-방향에서의 설계하중에 의한 휨모멘트(N·mm) (4.6.1.2)
+·$`M_{ux}, M_{uy}`$      =x-방향, y-방향에서의 설계하중에 의한 휨모멘트(N·mm) (4.6.1.2)
 
 ·$`N`$            =응력범위의 반복횟수 (4.2.1.2)
 
 ·$`N_{TH}`$          =일정진폭 피로한계값$`(\Delta F)_{TH}`$에 해당하는 응력반복횟수 (4.2.1.2)
 
-·<img src="../../assets/4b7dc6a94971267358a0dfb4ed6740418086336df1a8cdf0eb074c3586482c78.gif" alt="KCSC image">          =무한수명 응력범위(cut-off Limit)에 해당하는 응력범위 반복횟수 (4.2.1.2)
+·$`N_{CL}`$          =무한수명 응력범위(cut-off Limit)에 해당하는 응력범위 반복횟수 (4.2.1.2)
 
 ·$`n`$            =트럭당 응력범위의 반복횟수; 강재에 대한 콘크리트의 탄성계수비; 전단연결재의 수; 볼트의 수 (4.2.1.2)
 
-·<img src="../../assets/7e4dfd6822f93bb8f55e3a80eed35720a17e1a5f935a0dcd89da814ed0cc9282.gif" alt="KCSC image">           =공칭강도; 공칭지압강도; 공칭압축강도 (4.6.1.2)
+·$`P_n`$           =공칭강도; 공칭지압강도; 공칭압축강도 (4.6.1.2)
 
-·<img src="../../assets/4bff4d5492b7e000be33deab41ffda4ac1520eac5beafef412c70f8b5ce48376.gif" alt="KCSC image">            =웨브 국부좌굴에 의한 플랜지 하중저감계수 (4.6.7.2)
+·$`R_b`$            =웨브 국부좌굴에 의한 플랜지 하중저감계수 (4.6.7.2)
 
-·<img src="../../assets/7f5a40a48d6d98a93ca945e7a4d9d15632cbdd56ab9c1cb0089fa6ff44589c90.gif" alt="KCSC image">           =하이브리드 단면의 플랜지 응력감소계수 (4.6.7.2)
+·$`R_h`$           =하이브리드 단면의 플랜지 응력감소계수 (4.6.7.2)
 
-·<img src="../../assets/4ac7f87a5a66c777dc49c157d25c2b52f14827644fe90b7fdce6e06f4f9d027c.gif" alt="KCSC image">            =좌굴이 발생하는 축에 대한 단면회전반경(mm) (4.6.1.2)
+·$`r_s`$            =좌굴이 발생하는 축에 대한 단면회전반경(mm) (4.6.1.2)
 
-·<img src="../../assets/b967c766e4883934b58fd63006244df3500a4d95737b3b13d387fcc565d4e890.gif" alt="KCSC image">         =고정점 사이에서 웨브 평면의 수직축에 대한 단면회전반경(mm) (4.6.1.2)
+·$`r_x, r_y`$         =고정점 사이에서 웨브 평면의 수직축에 대한 단면회전반경(mm) (4.6.1.2)
 
-·<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">             =판두께(mm); 집중하중을 받는 플랜지의 두께(mm); 슬래브 또는 판의 두께(mm) (4.9.5.3)
+·$`\dot{t}`$             =판두께(mm); 집중하중을 받는 플랜지의 두께(mm); 슬래브 또는 판의 두께(mm) (4.9.5.3)
 
-·<img src="../../assets/07288a13ec380b1ec4c2532196553d8293f1d36a435396506342039dc81952b2.gif" alt="KCSC image">            =플랜지의 두께(mm); ㄷ형 전단연결재 플랜지의 두께(mm) (4.6.7.2)
+·$`\dot{t}_f`$            =플랜지의 두께(mm); ㄷ형 전단연결재 플랜지의 두께(mm) (4.6.7.2)
 
-·<img src="../../assets/5c640d618102e68ac4f3bc8374989eb738483dae6c3d632b6c0ab41b2d41a1e7.gif" alt="KCSC image">            =횡방향 하중을 받는 판의 두께(mm); 보강재의 두께(mm) (4.2.1.2)
+·$`\dot{t}_p`$            =횡방향 하중을 받는 판의 두께(mm); 보강재의 두께(mm) (4.2.1.2)
 
-·<img src="../../assets/6588fb53a5afc2ff91e283539c2b95568b74586607bc7e665f08299680d91140.gif" alt="KCSC image">            =콘크리트 바닥판의 두께(mm); 보강재의 두께(mm) (4.7.11.2)
+·$`\dot{t}_s`$            =콘크리트 바닥판의 두께(mm); 보강재의 두께(mm) (4.7.11.2)
 
 ·$`V_n`$           =공칭전단강도(N) (4.8)
 
-·<img src="../../assets/babfefe9cfe1b4c61707813565fbf825921981023f84196c00199396a7106339.gif" alt="KCSC image">           =설계하중에 의한 전단력(N) (4.8)
+·$`V_u`$           =설계하중에 의한 전단력(N) (4.8)
 
-·<img src="../../assets/4afc5be0e2b59fe547d25f7881e399531b1015cb01eecd759e2c717d01eafba5.gif" alt="KCSC image">          =이음점 웨브의 설계전단력(N) (4.8)
+·$`V_{uw}`$          =이음점 웨브의 설계전단력(N) (4.8)
 
-·<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">            =플랜지에 있는 수평보강재의 간격과 웨브에 가장 가까운 플랜지 수평보강재와 웨브간의 거리중 큰 값(mm); 박스거더 단면에서 플랜지의 중심간격(mm) (4.2.1.2)
+·$`w`$            =플랜지에 있는 수평보강재의 간격과 웨브에 가장 가까운 플랜지 수평보강재와 웨브간의 거리중 큰 값(mm); 박스거더 단면에서 플랜지의 중심간격(mm) (4.2.1.2)
 
 ·$`a`$            =플랜지 이음판 설계 시 적용되는 계수 (4.8)
 
@@ -310,41 +310,41 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·$`(\Delta f)`$         =활하중의 응력범위(MPa) (4.2.1.2)
 
-·<img src="../../assets/be9186f2e2e1f54c5cbe56bece869f2c2a76da65171a0ca9c210a3bd872b97c6.gif" alt="KCSC image">       =무한수명 공칭피로강도(MPa) (4.2.1.2)
+·$`(\Delta F)_\alpha`$       =무한수명 공칭피로강도(MPa) (4.2.1.2)
 
-·<img src="../../assets/e6e22bb445e1d06fc4d69b8e3f4bedaf6b88b3ee4065b0ec85a17c62c3f83e69.gif" alt="KCSC image">       =상세범주 $`c`$에 대한 공칭피로강도(MPa) (4.2.1.2)
+·$`(\Delta F)_n^c`$       =상세범주 $`c`$에 대한 공칭피로강도(MPa) (4.2.1.2)
 
-·<img src="../../assets/ccf14998998f3c2fe288ced2b5dc5ee70ec9acfb3581e8e9b67b2d5ede902c3a.gif" alt="KCSC image">       =공칭피로강도(MPa) (4.2.1.2)
+·$`(\Delta F)_n`$       =공칭피로강도(MPa) (4.2.1.2)
 
-·<img src="../../assets/0cc84ed76f6875ccfff251dcce366c33affc77c7b8856db1f2807ed43a1c1685.gif" alt="KCSC image">      =일정진폭 피로한계값(MPa) (4.2.1.2)
+·$`(\Delta F)_{TH}`$      =일정진폭 피로한계값(MPa) (4.2.1.2)
 
-·<img src="../../assets/9a680ec69a1c07c204d1b5cf5fc5f9ec323b933df275535896dc477dddb59925.gif" alt="KCSC image">           =보강된 플랜지에서 보강재와 판의 일부로 구성된 스트럿기둥의 세장비 (4.7.8.2)
+·$`\lambda_{col}`$           =보강된 플랜지에서 보강재와 판의 일부로 구성된 스트럿기둥의 세장비 (4.7.8.2)
 
-·<img src="../../assets/7bea8aba1d08ea295c0b157abb2bee46415a13e761d74cc7b1f318168ca6a75a.gif" alt="KCSC image">           =보강된 플랜지에서 보강재 사이 판에 대한 세장비 (4.7.8.2)
+·$`\lambda_{pl}`$           =보강된 플랜지에서 보강재 사이 판에 대한 세장비 (4.7.8.2)
 
-·<img src="../../assets/db72bddaf0f08c34d6329f64cb2097aed31c966fb5af236a1d1a0c55545ed60f.gif" alt="KCSC image">            =지압에 대한 저항계수 (4.1.4.2)
+·$`\phi_b`$            =지압에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/3f2b554e64844b75d13428533f0a58f1a2863fc3eb92d2c52d5ac7b5c3a71a7c.gif" alt="KCSC image">           =지압볼트의 저항계수 (4.1.4.2)
+·$`\phi_{bb}`$           =지압볼트의 저항계수 (4.1.4.2)
 
-·<img src="../../assets/36c5a1a41677ca43da6eeb1bf822b505828892292b7656e8f214bdf76bfdf191.gif" alt="KCSC image">           =블록전단에 대한 저항계수 (4.1.4.2)
+·$`\phi_{bc}`$           =블록전단에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/400dbd9b2bf6a0671f1b1495958b535b7c48fb4c34a00410716f27420893a66a.gif" alt="KCSC image">            =압축에 대한 저항계수 (4.1.4.2)
+·$`\phi_c`$            =압축에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/4ccfab0e54ce2e59e5984cd42633c5bca88ba35933992dc1c8966c18ad5b7c87.gif" alt="KCSC image">           =완전 그루브용접에 사용되는 용접재료의 전단 또는 인장에 대한 저항계수 (4.1.4.2)
+·$`\phi_{e1}`$           =완전 그루브용접에 사용되는 용접재료의 전단 또는 인장에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/027e613e1356a87878ab4701cd2dc24ef4bebb0777fe3953fd9fa24c4196f1c0.gif" alt="KCSC image">           =부분 그루브용접에 사용되는 용접재료의 저항계수 (4.1.4.2)
+·$`\phi_{e2}`$           =부분 그루브용접에 사용되는 용접재료의 저항계수 (4.1.4.2)
 
-·<img src="../../assets/1d369b95c70effad5211987c4a6f09525df5b9a587441383ccd17ea28e0f4834.gif" alt="KCSC image">            =휨에 대한 저항계수 (4.1.4.2)
+·$`\phi_f`$            =휨에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/32859e9d8d1e8376dca972ab15f48e784630ab9cad4846ca3bbbcbc125273c92.gif" alt="KCSC image">            =볼트의 전단에 대한 저항계수 (4.1.4.2)
+·$`\phi_s`$            =볼트의 전단에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/1bfcd486c925126edd6f732f321ea0caebce9915727c4aa59473c54da3f7514f.gif" alt="KCSC image">           =전단연결재의 저항계수 (4.1.4.2)
+·$`\phi_{sc}`$           =전단연결재의 저항계수 (4.1.4.2)
 
-·<img src="../../assets/f126c9c12d55dbc8cbfe0ae2dfafcebca261548dffdcf9537f750be292ca8378.gif" alt="KCSC image">            =고장력볼트의 인장에 대한 저항계수 (4.1.4.2)
+·$`\phi_t`$            =고장력볼트의 인장에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/35eed4c3b0a54ad6ad3b956a8e45991c3294040e42d4097b8a58dc046fe66687.gif" alt="KCSC image">            =인장부재의 파단에 대한 저항계수 (4.1.4.2)
+·$`\phi_u`$            =인장부재의 파단에 대한 저항계수 (4.1.4.2)
 
-·<img src="../../assets/725787c58f46e39993f393eb26049b3c463641446daf3e5c65487c0fb4ca6c99.gif" alt="KCSC image">            =전단에 대한 저항계수 (4.1.4.2)
+·$`\phi_v`$            =전단에 대한 저항계수 (4.1.4.2)
 
 ·<img src="../../assets/e4f2d14ca76e06f5d981c3d6e85e7744f0e8f66c2d901192d50a9f8d4b18be13.gif" alt="KCSC image">           =필릿용접의 전단에 대한 저항계수 (4.1.4.2)
 
@@ -496,7 +496,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 \- 용접선에 평행한 방향의 인장 또는 압축력         $`\phi`$      = 모재 $`\phi`$
 
-\- 용접금속의 목에 작용하는 전단력                 <img src="../../assets/027e613e1356a87878ab4701cd2dc24ef4bebb0777fe3953fd9fa24c4196f1c0.gif" alt="KCSC image">     = 0.80
+\- 용접금속의 목에 작용하는 전단력                 $`\phi_{e2}`$     = 0.80
 
 ·관입상태가 불량한 지반으로 인한 영향을 받고 압축력을 받는 말뚝의 축방향력에 대해 :
 
@@ -610,13 +610,13 @@ $`ADTT_{SL}`$       =한 방향 한 차로의 일일트럭교통량의 설계수
 
 $`(\Delta F)_{TH}`$         =표 4.2-4에 주어진 일정진폭 피로 한계값(MPa)
 
-<img src="../../assets/be9186f2e2e1f54c5cbe56bece869f2c2a76da65171a0ca9c210a3bd872b97c6.gif" alt="KCSC image">         =표 4.2-5에 주어진 무한수명 공칭피로강도(MPa)
+$`(\Delta F)_\alpha`$         =표 4.2-5에 주어진 무한수명 공칭피로강도(MPa)
 
 $`N_{TH}`$           =일정진폭 피로한계값($`(\Delta F)_{TH}`$)에 해당하는 응력범위
 
 반복횟수(표 4.2-4)
 
-<img src="../../assets/4b7dc6a94971267358a0dfb4ed6740418086336df1a8cdf0eb074c3586482c78.gif" alt="KCSC image">            =무한수명공칭피로강도(<img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">)에 해당하는 응력범위
+$`N_{CL}`$            =무한수명공칭피로강도(<img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">)에 해당하는 응력범위
 
 반복횟수(표 4.2-5)
 
@@ -640,9 +640,9 @@ $$
 
 (필릿용접의 경우 (<img src="../../assets/c9dc6f35ddf2551453f9b95d7dfb0cffa0711da151549e85624b8c7603e1dcbb.gif" alt="KCSC image">)는 1.0 임.)
 
-<img src="../../assets/5c640d618102e68ac4f3bc8374989eb738483dae6c3d632b6c0ab41b2d41a1e7.gif" alt="KCSC image">      = 하중을 받는 판의 두께(mm)
+$`\dot{t}_p`$      = 하중을 받는 판의 두께(mm)
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 하중전달판 두께 방향의 필릿용접의 각장(mm)
+$`w`$      = 하중전달판 두께 방향의 필릿용접의 각장(mm)
 
 <table><caption>표 4.2-3  트럭 한대 통과 시 반복회수, <img src="../../assets/0920c905f88953dc4e0e10eb1303fe061a092cdfd12068494bff3682c214a5f8.gif" alt="KCSC image"></caption><tbody><tr> <td rowspan="2"> 종방향 부재 </td> <td colspan="2"> 경간 길이 </td></tr><tr> <td> &gt;12,000mm </td> <td> ≤12,000mm  </td></tr><tr> <td> 단순경간 거더 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td> 연 속  거 더 </td> <td colspan="2">   </td></tr><tr> <td> 1) 내측 지점 부근 </td> <td> 1.5 </td> <td> 2.0 </td></tr><tr> <td> 2) 기타 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td> 캔틸레버 거더 </td> <td colspan="2"> 5.0 </td></tr><tr> <td> 윤하중을 받는 직교이방성 강바닥판 연결부 </td> <td colspan="2"> 5.0 </td></tr><tr> <td> 트  러  스 </td> <td colspan="2"> 1.0 </td></tr><tr> <td rowspan="3"> 횡방향 부재 </td> <td colspan="2"> 간격 </td></tr><tr> <td> &gt;6,000mm </td> <td> ≤6,000mm  </td></tr><tr> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td colspan="3"> 여기서, 종방향 부재는 가로보 사이의 세로보(stringer) 또는 세로리브이다. </td></tr></tbody></table>
 
@@ -1224,7 +1224,7 @@ $$
 
 여기서,
 
-<img src="../../assets/1d369b95c70effad5211987c4a6f09525df5b9a587441383ccd17ea28e0f4834.gif" alt="KCSC image">     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
+$`\phi_f`$     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
 
 <img src="../../assets/1cdf28f4b0c9b58021d54ab08adb966fc737c376b7c9fe1d6af678c2692cb6ea.gif" alt="KCSC image">     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
 
@@ -1266,9 +1266,9 @@ $$
 
 여기서,
 
-<img src="../../assets/4bff4d5492b7e000be33deab41ffda4ac1520eac5beafef412c70f8b5ce48376.gif" alt="KCSC image">     = 이 기준 4.6.1.10에 규정된 웨브 하중저감계수
+$`R_b`$     = 이 기준 4.6.1.10에 규정된 웨브 하중저감계수
 
-<img src="../../assets/7f5a40a48d6d98a93ca945e7a4d9d15632cbdd56ab9c1cb0089fa6ff44589c90.gif" alt="KCSC image">     = 이 기준 4.6.1.10에 규정된 하이브리드 단면의 응력감소계수
+$`R_h`$     = 이 기준 4.6.1.10에 규정된 하이브리드 단면의 응력감소계수
 
 $`F_{yc}`$     = 압축플랜지의 공칭 항복강도(MPa)
 
@@ -1296,7 +1296,7 @@ $$
 
 $`T`$      = 설계하중에 의한 내부 토크(N·mm)
 
-<img src="../../assets/07288a13ec380b1ec4c2532196553d8293f1d36a435396506342039dc81952b2.gif" alt="KCSC image">      = 플랜지 두께(mm)
+$`\dot{t}_f`$      = 플랜지 두께(mm)
 
 3개 이상 종방향 보강재로 보강된 다실 페단면박스(multiple-cell closed box) 압축플랜지의 공칭 휨저항강도는 이 기준 4.7.8.2(4)의 규정을 적용한다.
 
@@ -1334,7 +1334,7 @@ $$
 
 여기서,
 
-<img src="../../assets/1d369b95c70effad5211987c4a6f09525df5b9a587441383ccd17ea28e0f4834.gif" alt="KCSC image">     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
+$`\phi_f`$     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
 
 <img src="../../assets/1cdf28f4b0c9b58021d54ab08adb966fc737c376b7c9fe1d6af678c2692cb6ea.gif" alt="KCSC image">     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
 
@@ -1348,7 +1348,7 @@ $$
 
 여기서,
 
-<img src="../../assets/1d369b95c70effad5211987c4a6f09525df5b9a587441383ccd17ea28e0f4834.gif" alt="KCSC image">     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
+$`\phi_f`$     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
 
 <img src="../../assets/1b22f2c09a7560bbdefd9ef39c85dbcf50a702fb4a756713607696e040cb220e.gif" alt="KCSC image">     = 계수하중에 의한 압축력 및 휨에 의한 압축응력(MPa)
 
@@ -1456,23 +1456,23 @@ $`k`$      =균일분포 압축응력에 대한 판의 좌굴계수
 
 = 4.0
 
-<img src="../../assets/232042b21a47a6d31fb4ce88cbf30d8dcbd612a9fb55bf52a7a3879f7805d392.gif" alt="KCSC image">     =전단응력에 대한 판의 좌굴계수
+$`\dot{k}_s`$     =전단응력에 대한 판의 좌굴계수
 
 = 5.34
 
 여기서,
 
-<img src="../../assets/1d369b95c70effad5211987c4a6f09525df5b9a587441383ccd17ea28e0f4834.gif" alt="KCSC image">     = 휨에 대한 강도저항계수
+$`\phi_f`$     = 휨에 대한 강도저항계수
 
-<img src="../../assets/725787c58f46e39993f393eb26049b3c463641446daf3e5c65487c0fb4ca6c99.gif" alt="KCSC image">     = 전단에 대한 강도저항계수
+$`\phi_v`$     = 전단에 대한 강도저항계수
 
 <img src="../../assets/51d71bb395a466735763ba6ab653bfb6a203f1b0c3cb5b5be93f23f07cd23bbf.gif" alt="KCSC image">     = 웨브 사이의 압축플랜지 폭(m)
 
 <img src="../../assets/0de1c08032dcf6598445e8893c1e94e7a5d3d355206aa8e352ad7f6d6fb90076.gif" alt="KCSC image">     = 박스거더단면의 폐합단면적(mm2)
 
-<img src="../../assets/4bff4d5492b7e000be33deab41ffda4ac1520eac5beafef412c70f8b5ce48376.gif" alt="KCSC image">     = 4.6.1.10에 규정된 웨브 하중저감계수
+$`R_b`$     = 4.6.1.10에 규정된 웨브 하중저감계수
 
-<img src="../../assets/7f5a40a48d6d98a93ca945e7a4d9d15632cbdd56ab9c1cb0089fa6ff44589c90.gif" alt="KCSC image">     = 4.6.1.10에 규정된 하이브리드 단면의 응력감소계수
+$`R_h`$     = 4.6.1.10에 규정된 하이브리드 단면의 응력감소계수
 
 $`T`$      = 설계하중에 의한 내부토크(N·mm)
 
@@ -1480,7 +1480,7 @@ $`T`$      = 설계하중에 의한 내부토크(N·mm)
 
 압축플랜지의 공칭휨저항강도는 이 기준 4.7.8.2(2)에 규정된 종방향보강재가 없는 압축플랜지의 공칭 휨저항강도 산정식으로 구하며 식을 적용할 때, 다음으로 대체해야 한다.
 
-① <img src="../../assets/51d71bb395a466735763ba6ab653bfb6a203f1b0c3cb5b5be93f23f07cd23bbf.gif" alt="KCSC image">를 <img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">로 대체한다.
+① <img src="../../assets/51d71bb395a466735763ba6ab653bfb6a203f1b0c3cb5b5be93f23f07cd23bbf.gif" alt="KCSC image">를 $`w`$로 대체한다.
 
 ② 등분포 수직응력의 판 좌굴계수는 $`k`$는 아래와 같이 산정한다.
 
@@ -1500,7 +1500,7 @@ $$
 
 그리고,
 
-⑤ 전단응력의 판 좌굴계수 <img src="../../assets/232042b21a47a6d31fb4ce88cbf30d8dcbd612a9fb55bf52a7a3879f7805d392.gif" alt="KCSC image"> 는 다음과 같이 구한다.
+⑤ 전단응력의 판 좌굴계수 $`\dot{k}_s`$ 는 다음과 같이 구한다.
 
 $$
 k_s = \frac{5.34 + 2.84 \left( \frac{I_s}{w t_{fc}^3} \right)^{\frac{1}{3}}}{(n+1)^2} \le 5.34 \tag{4.7-23}
@@ -1512,7 +1512,7 @@ $`I_s`$      = 보강되는 판의 보강재쪽 표면을 기준으로 한 종�
 
 $`n`$      = 등간격인 종방향보강재의 수
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 압축플랜지의 종방향보강재 사이 폭 또는 웨브로부터 가장 가까운 종방향보강재 까지의 거리 중 큰 값(mm)
+$`w`$      = 압축플랜지의 종방향보강재 사이 폭 또는 웨브로부터 가장 가까운 종방향보강재 까지의 거리 중 큰 값(mm)
 
 종방향보강재가 있는 압축플랜지는 이 기준 4.7.11.2(1)의 요구조건을 만족해야 한다.
 
@@ -1542,7 +1542,7 @@ $$
 
 <img src="../../assets/bc3ceac9d99213a7070707fa24553e6965924abfc901a4975074534fb6908db7.gif" alt="KCSC image"> (<img src="../../assets/70b5901c7a4dd4af064b9d8ff8e3cf44f6c62828d126377b08f877bc65729b79.gif" alt="KCSC image"> 인 경우)     (4.7-26b)
 
-식 (4.7-26a) 및 식 (4.7-26b)에서 <img src="../../assets/7bea8aba1d08ea295c0b157abb2bee46415a13e761d74cc7b1f318168ca6a75a.gif" alt="KCSC image">와 <img src="../../assets/9a680ec69a1c07c204d1b5cf5fc5f9ec323b933df275535896dc477dddb59925.gif" alt="KCSC image">은 플랜지의 보강재사이 판에 대한 세장비와 스트럿 기둥의 세장비를 각각 나타내고 식 (4.7-27) 및 식 (4.7-28)으로 산정한다.
+식 (4.7-26a) 및 식 (4.7-26b)에서 $`\lambda_{pl}`$와 $`\lambda_{col}`$은 플랜지의 보강재사이 판에 대한 세장비와 스트럿 기둥의 세장비를 각각 나타내고 식 (4.7-27) 및 식 (4.7-28)으로 산정한다.
 
 $$
 \lambda_{pl} = \frac{w/t}{1.9} \sqrt{\frac{F_y}{E}} \tag{4.7-27}
@@ -1558,9 +1558,9 @@ $`F_y`$      = 강바닥판 항복강도(MPa)
 
 $`E`$       = 강바닥판 강재의 탄성계수(MPa)
 
-<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">         = 강바닥판 두께(mm)
+$`\dot{t}`$         = 강바닥판 두께(mm)
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">       = 보강재 사이의 바닥판 폭 또는 보강재 중심간 간격(mm)
+$`w`$       = 보강재 사이의 바닥판 폭 또는 보강재 중심간 간격(mm)
 
 $`L`$       = 횡방향보강재로 지지된 종방향 보강재의 비지지길이(mm)
 
@@ -1630,7 +1630,7 @@ $$
 
 여기서,
 
-<img src="../../assets/6588fb53a5afc2ff91e283539c2b95568b74586607bc7e665f08299680d91140.gif" alt="KCSC image"> = 보강재의 두께(mm)
+$`\dot{t}_s`$ = 보강재의 두께(mm)
 
 플랜지와 평행한 축에 관한 각 보강재 단면2차모멘트 $`I_i`$은 다음을 만족해야 한다.
 
@@ -1650,7 +1650,7 @@ $`k`$      = 등분포 수직 응력의 판의 좌굴계수
 
 $`n`$      = 등간격인 종방향 보강재의 수
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 압축플랜지의 종방향 보강재 사이 폭과 웨브에서 가장 가까운 종방향 보강재까지의 거리 중 큰 값(mm)
+$`w`$      = 압축플랜지의 종방향 보강재 사이 폭과 웨브에서 가장 가까운 종방향 보강재까지의 거리 중 큰 값(mm)
 
 (2)3개 이상 종방향 보강재로 보강된 압축플랜지
 
@@ -1682,9 +1682,9 @@ $`t_r`$      = 보강재 두께(mm)
 
 <img src="../../assets/330a532e4b14dc7fbed52c785a3ba940b73cfa37c5f5db3358158834587da71c.gif" alt="KCSC image">      = 저판에 수직을 이루는 축에 대한 저판을 제외한 보강재 단면의 단면2차반경(mm)
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 보강재 사이에 위치한 저판의 폭(mm)
+$`w`$      = 보강재 사이에 위치한 저판의 폭(mm)
 
-<img src="../../assets/07288a13ec380b1ec4c2532196553d8293f1d36a435396506342039dc81952b2.gif" alt="KCSC image">      = 저판 두께(mm)
+$`\dot{t}_f`$      = 저판 두께(mm)
 
 보강재 자유돌출판 요소의 폭-두께비는 다음을 만족해야 한다.
 
@@ -1736,7 +1736,7 @@ $$
 
 여기서,
 
-<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">       = 보강재 판요소 또는 저판의 두께(mm)
+$`\dot{t}`$       = 보강재 판요소 또는 저판의 두께(mm)
 
 $`d`$      = 보강재 판요소 또는 저판의 폭(mm)
 
@@ -1872,7 +1872,7 @@ $$
 
 ①판의 최소두께
 
-바닥판의 최소두께 <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">는 세로리브내에 설치하는 벌크헤드 플레이트의 유무에 따라 다음 값 이상이어야 한다.
+바닥판의 최소두께 $`\dot{t}`$는 세로리브내에 설치하는 벌크헤드 플레이트의 유무에 따라 다음 값 이상이어야 한다.
 
 가.벌크헤드 플레이트를 설치하지 않고 연성포장을 사용하는 경우
 
@@ -1954,7 +1954,7 @@ $$
 
 나.피로 취약부 - 상세구조해석을 이용하는 경우
 
-가장 불리한 하중을 적용하여 상세구조해석을 수행하고, 그림 4.9-5의 피로 취약부에 대해 검토한다. 피로 취약부는 <img src="../../assets/9fe9346a787ca62fb48657274eaf423182a74e685ffa15ed66b7db9d984e33a5.gif" alt="KCSC image"> 이하의 요소로 모델링 한다. 여기서, <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">는 모델링하는 부재의 두께이다.
+가장 불리한 하중을 적용하여 상세구조해석을 수행하고, 그림 4.9-5의 피로 취약부에 대해 검토한다. 피로 취약부는 <img src="../../assets/9fe9346a787ca62fb48657274eaf423182a74e685ffa15ed66b7db9d984e33a5.gif" alt="KCSC image"> 이하의 요소로 모델링 한다. 여기서, $`\dot{t}`$는 모델링하는 부재의 두께이다.
 
 <img src="../../assets/90f776d04eff087fb04cec4ff6df74b32f51cf16660923189d094149399a5a5f.png" alt="KCSC image">
 

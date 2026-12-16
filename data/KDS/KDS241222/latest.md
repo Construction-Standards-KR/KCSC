@@ -168,7 +168,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/454265f9841f66b824b91d32f7ee7aaf19d7280d1e009ab59df4c008251c6d4f.gif" alt="KCSC image">          =선박의 통과경로의 직각방향 유속에 대한 보정계수 (4.17.3.5)
 
-·<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">             =바닥판의 두께 (4.11.2)
+·$`\dot{t}`$             =바닥판의 두께 (4.11.2)
 
 ·$`T_s`$           =유의주기 (4.9.2)
 

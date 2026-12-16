@@ -2398,9 +2398,9 @@ $`P_n`$ : 4.5.4에서 산정된 휨모멘트가 작용하지 않을 때 집중�
 
 <img src="../../assets/aeffb49c02abcd94951326237afd0b69e5960c42c4b78b034cd34ef6085ea4d9.gif" alt="KCSC image"> : 휨만이 작용하고 있으면 4.5.1.1에 따라 산정한 공칭휨강도, N·mm
 
-<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image"> : 지압판과 접촉하는 보 플랜지의 평판폭, mm
+$`w`$ : 지압판과 접촉하는 보 플랜지의 평판폭, mm
 
-<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">  : 웨브 또는 플랜지의 두께, mm
+$`\dot{t}`$  : 웨브 또는 플랜지의 두께, mm
 
 $`\lambda`$ : 4.2.2.1의 세장계수
 

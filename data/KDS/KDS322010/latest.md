@@ -500,7 +500,7 @@ DS-3800(배전선로 내뢰기준)의 3.1항 (2)호 “선로와 피뢰기간의
 
 $`S`$ : 보호도체 굵기(㎟)
 
-<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image"> : 보호 장치 동작시간(초)
+$`\dot{t}`$ : 보호 장치 동작시간(초)
 
 <img src="../../assets/1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif" alt="KCSC image"> : 지락전류(A)
 
@@ -662,7 +662,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 $`S`$ : 보호도체 굵기\[㎟\]
 
-<img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image"> : 보호장치 동작시간\[sec\]
+$`\dot{t}`$ : 보호장치 동작시간\[sec\]
 
 <img src="../../assets/1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif" alt="KCSC image"> : 지락전류\[A\]
 

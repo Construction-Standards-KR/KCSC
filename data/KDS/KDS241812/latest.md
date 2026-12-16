@@ -234,7 +234,7 @@ $$
 
 <img src="../../assets/e857acbf92fc93d29eb54ea14560d80c4e8ca1874dc413a68e257734db4a31b8.gif" alt="KCSC image"> m          (4.2-6)
 
-(4)수평방향(<img src="../../assets/984011fcb926c3620545a0ec732dd41c011e889eacd62018bfa1f76d3eafa5a7.gif" alt="KCSC image">) 및 수직방향(<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">)의 난류강도는 각각 식 (4.2-7)의 값을 사용할 수 있다.
+(4)수평방향(<img src="../../assets/984011fcb926c3620545a0ec732dd41c011e889eacd62018bfa1f76d3eafa5a7.gif" alt="KCSC image">) 및 수직방향($`w`$)의 난류강도는 각각 식 (4.2-7)의 값을 사용할 수 있다.
 
 <img src="../../assets/dbaa3c4bbd93fc9a301bdf58a07d3eb728e575d7ec05670a662e33c332b3bf89.gif" alt="KCSC image">
 
