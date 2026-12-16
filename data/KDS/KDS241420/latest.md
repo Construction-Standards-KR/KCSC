@@ -2710,7 +2710,7 @@ $$
 
 <img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="KCSC image">       : 슬래브교의 지간(m)
 
-<img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="KCSC image">      : 받침의 중심간격(m)
+$`z_n`$      : 받침의 중심간격(m)
 
 <img src="../../assets/96945e696e02179c0700b537ab173f0f65024772b4c1d99d6b6379c034b71420.gif" alt="KCSC image">      : 사각지간(사각)(m)
 
@@ -2754,7 +2754,7 @@ $$
 
 사각이 30°이상인 경우 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="KCSC image">=1/6로 하는 것이 좋다.
 
-③ 4.9.3 (1)④, ⑤의 규정에 따라 단면력을 계산하는 경우, 슬래브교의 지간은 직슬래브교에 있어서는 받침중심간격인 <img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="KCSC image">으로, 사각 45° 이하의 경사슬래브교에 있어서는 식 (4.9-2)에 따라 각각 결정하도록 한다.
+③ 4.9.3 (1)④, ⑤의 규정에 따라 단면력을 계산하는 경우, 슬래브교의 지간은 직슬래브교에 있어서는 받침중심간격인 $`z_n`$으로, 사각 45° 이하의 경사슬래브교에 있어서는 식 (4.9-2)에 따라 각각 결정하도록 한다.
 
 <img src="../../assets/4e7c07dfdcf5b716d59388d59159a931fa9692acab6ece9a2bad9b7c81d3408a.gif" alt="KCSC image"><img src="../../assets/08930c1a73a6be945c4684b7d92aa57193ed6f69b55d712e5090ed9907a1a162.gif" alt="KCSC image">
 
@@ -2914,7 +2914,7 @@ $$
 
 <img src="../../assets/e01be0ed5393b6ff766315931ba02bda00c42a758cce103fda3b82cfa980facb.gif" alt="KCSC image"> : 거더와 바닥판의 온도차나 건조수축차로 인해 거더와 바닥판의 결합면에 발생하는 축방향력(kN)
 
-<img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="KCSC image">   : 중간지점상의 반력(kN)
+$`\mathcal{R}`$   : 중간지점상의 반력(kN)
 
 <img src="../../assets/5c806aa5a9439943f2292c29bd4bca18102fb2f40f69e053491ae7e473b793da.gif" alt="KCSC image">   : <img src="../../assets/12c95be81d774eeb4685db5ac3331727af82290ba43d70b47f54458235df438d.gif" alt="KCSC image"> (kN/mm)
 

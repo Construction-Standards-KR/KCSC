@@ -70,7 +70,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}"> : 전체 단면적, mm2
+·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
 ·<img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b"> : 부재의 복부폭 <img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b  _{w}">와 내민 플랜지의 유효길이를 합한 길이, mm
 
@@ -116,7 +116,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·<img src="../../assets/3296ba78c816df708e00cf190a611b9b1cd294b4386bc0e396b40858d787f2fb.gif" alt="I"> : 충격 또는 이에 의해서 생기는 단면력
 
-·<img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="l  _{n}"> : 부재의 순경간
+·$`z_n`$ : 부재의 순경간
 
 ·<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L"> : 활하중 또는 이에 의해서 생기는 단면력
 
@@ -128,7 +128,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·<img src="../../assets/523c6adf7aee557fd7c6df32d83d19db65946e9170eeeb9c64a1475155117c80.gif" alt="P  _{n}"> : 주어진 편심에서 공칭축강도
 
-·<img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R"> : 강우하중 또는 이에 의해서 생기는 단면력
+·$`\mathcal{R}`$ : 강우하중 또는 이에 의해서 생기는 단면력
 
 ·<img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S"> : 적설하중 또는 이에 의해서 생기는 단면력
 

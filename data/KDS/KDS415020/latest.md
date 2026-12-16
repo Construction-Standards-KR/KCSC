@@ -912,11 +912,11 @@ $$
 
 <img src="../../assets/08654fe89e9bee0e4aa45cde8d946172a521ca044d6206d5f292c4813f39c71f.gif" alt="KCSC image"> : 개구부가 있는 전단벽에서 개구부가 없는 전단벽 부위 너비의 합
 
-바. 개구부가 있는 전단벽 중간 부분에서의 상향력에 대한 고정：위의 ④의 요건에 추가로 개구부가 있는 전단벽에서 전체 벽높이에 걸쳐서 덮개가 설치된 부위의 밑깔도리는 위의 ⑤에서 결정되는 단위전단력 <img src="../../assets/2cc435c38208d6d48e0394295417dfb87ab947caaa20c7407faa215d10deb518.gif" alt="KCSC image">와 같은 크기의 균일분포상향력 <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">에 대하여 고정한다.
+바. 개구부가 있는 전단벽 중간 부분에서의 상향력에 대한 고정：위의 ④의 요건에 추가로 개구부가 있는 전단벽에서 전체 벽높이에 걸쳐서 덮개가 설치된 부위의 밑깔도리는 위의 ⑤에서 결정되는 단위전단력 <img src="../../assets/2cc435c38208d6d48e0394295417dfb87ab947caaa20c7407faa215d10deb518.gif" alt="KCSC image">와 같은 크기의 균일분포상향력 $`\hat{t}`$에 대하여 고정한다.
 
 사. 압축현재：각각의 개구부가 있는 전단벽의 양끝 부분은 위의 ④에서 결정하는 인장현재 상향력 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image">와 같은 크기의 압축현재하중 <img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">에 대하여 설계한다.
 
-아. 하중전달경로：각각의 상향력 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image"> 및 <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">, 각각의 전단력 <img src="../../assets/f52e471990f8adcd7e0f1a349b4f9f74eb624e6748e7726c3798934503daf5c5.gif" alt="KCSC image"> 및 <img src="../../assets/a7fb0c846b39c6f10c8effd3fc9e220a0d599d4cfce564cdb30ee18826cf5634.gif" alt="KCSC image">, 그리고 각각의 압축현재하중 <img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">에 대하여 기초구조까지의 하중전달경로를 제공하여야 한다. 여러 층으로부터의 전단벽하중을 지지하는 요소들은 유발되는 하중들의 합에 대하여 설계한다.
+아. 하중전달경로：각각의 상향력 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image"> 및 $`\hat{t}`$, 각각의 전단력 <img src="../../assets/f52e471990f8adcd7e0f1a349b4f9f74eb624e6748e7726c3798934503daf5c5.gif" alt="KCSC image"> 및 <img src="../../assets/a7fb0c846b39c6f10c8effd3fc9e220a0d599d4cfce564cdb30ee18826cf5634.gif" alt="KCSC image">, 그리고 각각의 압축현재하중 <img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">에 대하여 기초구조까지의 하중전달경로를 제공하여야 한다. 여러 층으로부터의 전단벽하중을 지지하는 요소들은 유발되는 하중들의 합에 대하여 설계한다.
 
 자. 개구부가 있는 전단벽의 처짐：전체적으로 균일하게 고정하고 보막이를 설치한 개구부가 있는 전단벽의 처짐은 4.7.3.2에 따라 산정하는 구멍 없는 전단벽 부위의 최대처짐을 표 4.7-9의 전단저항보정계수로 나눈 값이다.
 

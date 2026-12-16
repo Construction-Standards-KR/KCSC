@@ -78,7 +78,7 @@ captured_blocks_sha256: "5f126b7baa71d9e9360718c052aa7518e46cd0b6ecdffe84f7535d1
 
 ·<img src="../../assets/44c37cb9c19da414173bf9162185b17e7d47afa2fc2e7ad91c9b16676ef7960a.gif" alt="A_f"> : 브래킷 또는 내민받침에서 계수휨모멘트\[<img src="../../assets/bd9d32d32b14660de2818ac5a79841ac109b64df01d8b0c8d79a7bf005e841cc.gif" alt="V_u a_v + N_uc (h-d)">\]에 저항하는 철근의 단면적, mm2
 
-·<img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A_g"> : 전체 단면적, mm2
+·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
 ·<img src="../../assets/04eb93931589d82315952ce376984b1ea4dec5f974827619459a974c9216ef31.gif" alt="A_h"> : 휨인장철근에 평행한 전단철근의 단면적, mm2
 
@@ -164,7 +164,7 @@ captured_blocks_sha256: "5f126b7baa71d9e9360718c052aa7518e46cd0b6ecdffe84f7535d1
 
 ·<img src="../../assets/9797c71dff687002bfe22142f91b96d0875d7f7cc06c40c2e3bd3b68eee72778.gif" alt="k  _{bo}"> : 슬래브-기둥 접합부 위험단면 둘레길이의 영향계수
 
-·<img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="l_n"> : 받침부 내면 사이의 순경간, mm
+·$`z_n`$ : 받침부 내면 사이의 순경간, mm
 
 ·<img src="../../assets/71996d9be3418dbc5ac02e9ce0b87e9b28836c2a81e32897fa60b4b3ab62e8eb.gif" alt="l_v"> : 집중하중이나 반력의 중심에서 전단머리의 팔길이, mm
 
@@ -548,7 +548,7 @@ $$
 T_u < \phi(\lambda \sqrt{f_{ck}}/12)\frac{A_{cp}^2}{p_{cp}}\sqrt{1+\frac{N_u}{A_g\lambda \sqrt{f_{ck}}/3}} \tag{4.4-3}
 $$
 
-속이 빈 단면에서 <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A_g">는 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp">대신에 사용할 수 있으며, 단면의 외부경계선은 규정에 따라야 한다.
+속이 빈 단면에서 $`\mathcal{A}_q`$는 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp">대신에 사용할 수 있으며, 단면의 외부경계선은 규정에 따라야 한다.
 
 (2)플랜지를 갖는 독립부재 및 슬래브와 일체로 친 부재에서 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> 및 <img src="../../assets/2aafaa9f72d16403afa0cdc5445be125315605164c98dbb71ee5014ab4f71f06.gif" alt="p_cp">를 산정할 때 사용한 돌출 플랜지 폭은 KDS 14 20 70(4.1.2.1(4))의 규정을 따라야 한다. 다만, 플랜지를 포함하여 산정한 <img src="../../assets/473b291a8e0c5324139def8641db5980d7d11606a44fb0cf996523803c5c923f.gif" alt="A_cp ^2 /p_cp"> 값이 플랜지를 포함하지 않은 경우의 값보다 작은 경우는 KDS 14 20 70(4.1.2.1(4))의 규정을 따르지 않아도 된다.
 
@@ -570,7 +570,7 @@ $$
 
 <img src="../../assets/38ff83854da467b2a63c1d38e666f1d45d647bfaa1882153ad086313f7202b1f.gif" alt="phi ( lambda  sqrt {f  _{ck}} /3) {A  _{cp} ^{2}} over {p  _{cp}} sqrt {1+ {N  _{u}} over {A  _{g}  lambda  sqrt {f  _{ck}} /3}}">
 
-①，② 및 ③에서 동일하게 재분배된 휨모멘트 및 전단력은 인접부재의 설계에 고려하여야 한다. 속이 빈 단면의 경우 상기 (2)에서는 <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A_g">가 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> 대신에 사용될 수 없다.
+①，② 및 ③에서 동일하게 재분배된 휨모멘트 및 전단력은 인접부재의 설계에 고려하여야 한다. 속이 빈 단면의 경우 상기 (2)에서는 $`\mathcal{A}_q`$가 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> 대신에 사용될 수 없다.
 
 (3)정밀한 해석을 수행하지 않은 경우, 슬래브에 의해 전달되는 비틀림 하중은 전체 부재에 걸쳐 균등하게 분포하는 것으로 가정할 수 있다.
 
@@ -754,7 +754,7 @@ $$
 
 #### 4.7.1 설계 일반
 
-(1)4.7의 규정은 <img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="l_n">이 부재 깊이의 4배 이하이거나 하중이 받침부로부터 부재 깊이의 2배 거리 이내에 작용하고 하중의 작용점과 받침부가 서로 반대면에 있어서 하중 작용점과 받침부 사이에 압축대가 형성될 수 있는 부재에 적용하여야 하며, 또한 KDS 14 20 52(4.4.1(5)) 도 참고하여야 한다.
+(1)4.7의 규정은 $`z_n`$이 부재 깊이의 4배 이하이거나 하중이 받침부로부터 부재 깊이의 2배 거리 이내에 작용하고 하중의 작용점과 받침부가 서로 반대면에 있어서 하중 작용점과 받침부 사이에 압축대가 형성될 수 있는 부재에 적용하여야 하며, 또한 KDS 14 20 52(4.4.1(5)) 도 참고하여야 한다.
 
 (2)깊은보는 KDS 14 20 20(4.2.4) 에서 허용된 비선형해석 또는 KDS 14 20 24에 따라 설계하여야 한다.
 

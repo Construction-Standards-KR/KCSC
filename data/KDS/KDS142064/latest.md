@@ -70,7 +70,7 @@ captured_blocks_sha256: "c9bc05f7a7fd7211a04cfaca6c0df8d3d64d18c62234ec42f73327e
 
 ### 1.5 기호정의
 
-·<img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A_g"> : 단면의 전체 면적, mm2
+·$`\mathcal{A}_q`$ : 단면의 전체 면적, mm2
 
 ·<img src="../../assets/ee2bc20af241b383fb8adda5c5c42172b65adc71fe787a3cf916307fd97f0e25.gif" alt="A_1"> : 재하면적, mm2
 

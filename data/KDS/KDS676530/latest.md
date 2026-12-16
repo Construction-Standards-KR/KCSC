@@ -498,7 +498,7 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 여기서,  <img src="../../assets/d9d60c2ea806efc615adb23be2bf0fc965d30dde232ce198ef9383af0bf1b4bd.gif" alt="KCSC image"> : 마찰손실계수, <img src="../../assets/f62bd72400e79673be0740545d4bc18bb0a417922ce06cea93e30f4efee339f8.gif" alt="KCSC image"> : 중력가속도(9.8m/<img src="../../assets/7ae1c207b0df37949f3492fbba1bf836be64b6e2c4d354eb3b124b297b85943b.png" alt="KCSC image">), <img src="../../assets/08e9896e4048e9914544d9aa8b4b5aa5dd26549b6df2092d35d96908f466a06f.gif" alt="KCSC image"> : 조도계수
 
-<img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="KCSC image"> : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0479927bbfd3f9b000431742980e2c273706c.gif" alt="KCSC image"> : 유속(m/sec), <img src="../../assets/1b02da5cbfa1a3aedb20675312e61f5789f3605caa7d592f55ffcf1f6f4cd938.gif" alt="KCSC image"> : 제염암거의 연장(m), <img src="../../assets/5aeabd2647ee56bc0e1ff9f7f1175ff304e9aee674693df0841d8a133f28ba11.gif" alt="KCSC image"> : 제염암거단면적(㎥)
+$`\mathcal{R}`$ : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0479927bbfd3f9b000431742980e2c273706c.gif" alt="KCSC image"> : 유속(m/sec), <img src="../../assets/1b02da5cbfa1a3aedb20675312e61f5789f3605caa7d592f55ffcf1f6f4cd938.gif" alt="KCSC image"> : 제염암거의 연장(m), <img src="../../assets/5aeabd2647ee56bc0e1ff9f7f1175ff304e9aee674693df0841d8a133f28ba11.gif" alt="KCSC image"> : 제염암거단면적(㎥)
 
 다. 제염펌프의 배수량
 
@@ -544,7 +544,7 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 여기서,  <img src="../../assets/d7ffa339681f44f6640257b4f9beb613242dd1d4fbe1e999f15aa37fc91a5be8.gif" alt="KCSC image"> : 호안장(m) 즉 만수위와 홍수위중간에 있어서의 호조변장
 
-<img src="../../assets/ede5d5808c0d0dbf6f577c1e30dce4b976ef4f047c9034a3327ebef8f3dbc492.gif" alt="KCSC image"> : 호주변 간척지의 투수계수, <img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="KCSC image"> : 호에서 간척지까지의 영향반경
+<img src="../../assets/ede5d5808c0d0dbf6f577c1e30dce4b976ef4f047c9034a3327ebef8f3dbc492.gif" alt="KCSC image"> : 호주변 간척지의 투수계수, $`\mathcal{R}`$ : 호에서 간척지까지의 영향반경
 
 <img src="../../assets/e2429a8c1d3645f4f43368c1625798ed61b44794b24d5b8b73735bb1c9d8e916.gif" alt="KCSC image"> : 호수면에서 불투수층까지의 깊이
 

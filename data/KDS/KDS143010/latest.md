@@ -1812,7 +1812,7 @@ $$
 
 $`d`$: 강관의 바깥지름(m)
 
-<img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">: 강관의 판두께(mm)
+$`\hat{t}`$: 강관의 판두께(mm)
 
 (2) (1)의 규정에 따라 설계된 강관부재의 단부를 용접이음하는 경우에는 반드시 온둘레용접을 해야 하고, 그 방법은 일반적으로 필렛용접으로 한다. $`d`$가 <img src="../../assets/8d59bf4dfde2aaa64e7020e7b45868a97ef24b576dcf4066d6c1ffad2fc27913.gif" alt="KCSC image"> 이하의 경우에 대해서는 V형 용접으로 해야 한다.
 
@@ -1842,7 +1842,7 @@ $$
 
 여기서, $`b`$: 링보강재의 폭 (mm)
 
-<img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image">: 링보강재의 판두께 (mm)
+$`\hat{t}`$: 링보강재의 판두께 (mm)
 
 $`d`$: 강관의 바깥지름 (mm)
 
@@ -1894,7 +1894,7 @@ $$
 
 $`R`$ : 강관의 반지름 (mm)
 
-<img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image"> : 강관의 판두께 (mm)
+$`\hat{t}`$ : 강관의 판두께 (mm)
 
 <img src="../../assets/9dde80bcc5fbbe6acb40aa77b4478def2936b577b8c7161820362bbe34b8509a.gif" alt="KCSC image">
 

@@ -344,7 +344,7 @@ $$
 
 (4) 벽식교각의 약축방향은 4.6의 기둥규정을 적용하여 설계할 수 있다. 이때 응답수정계수 R은 단일 기둥의 값을 적용할 수 있다.
 
-<table><caption>표 4.1-4 응답수정계수,<img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R"></caption><tbody><tr> <td> 하부구조 </td> <td> <img src="../../assets/4cfb1d12987532183de1949dcf28fe6c1d1063df69a2b39ee7ff6cf4bba965f6.gif" alt="R"> </td> <td> 연결부분(1)  </td> <td> <img src="../../assets/4cfb1d12987532183de1949dcf28fe6c1d1063df69a2b39ee7ff6cf4bba965f6.gif" alt="R"> </td></tr><tr> <td> 벽식 교각 </td> <td> 2 </td> <td rowspan="2"> 상부구조와 교대 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 철근콘크리트 말뚝 가구 (Bent) 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   3 2 </td></tr><tr> <td rowspan="2"> 상부구조의 한 지간내의 신축이음부 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 단일 기둥  </td> <td rowspan="2"> 3 </td></tr><tr> <td rowspan="2"> 기둥, 교각 또는 말뚝 가구와 캡빔 또는 상부구조 </td> <td rowspan="2"> 1.0 </td></tr><tr> <td rowspan="2"> 강재 또는 합성강재와 콘크리트말뚝가구 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   5 3 </td></tr><tr> <td rowspan="2"> 기둥 또는 교각과 기초  </td> <td rowspan="2"> 1.0 </td></tr><tr> <td> 다주 가구 </td> <td> 5 </td></tr><tr> <td colspan="4"> 주 1) 연결부분은 부재간에 전단력과 압축력을 전달하는 기구를 의미하며, 교량받침과 전단키 등이 이에 포함된다. 이때, 응답수정계수는 구속된 방향으로 작용하는 탄성지진력에 대해서만 적용된다. </td></tr></tbody></table>
+<table><caption>표 4.1-4 응답수정계수,<code>\mathcal{R}</code></caption><tbody><tr> <td> 하부구조 </td> <td> <code>\mathcal{R}</code> </td> <td> 연결부분(1)  </td> <td> <code>\mathcal{R}</code> </td></tr><tr> <td> 벽식 교각 </td> <td> 2 </td> <td rowspan="2"> 상부구조와 교대 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 철근콘크리트 말뚝 가구 (Bent) 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   3 2 </td></tr><tr> <td rowspan="2"> 상부구조의 한 지간내의 신축이음부 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 단일 기둥  </td> <td rowspan="2"> 3 </td></tr><tr> <td rowspan="2"> 기둥, 교각 또는 말뚝 가구와 캡빔 또는 상부구조 </td> <td rowspan="2"> 1.0 </td></tr><tr> <td rowspan="2"> 강재 또는 합성강재와 콘크리트말뚝가구 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   5 3 </td></tr><tr> <td rowspan="2"> 기둥 또는 교각과 기초  </td> <td rowspan="2"> 1.0 </td></tr><tr> <td> 다주 가구 </td> <td> 5 </td></tr><tr> <td colspan="4"> 주 1) 연결부분은 부재간에 전단력과 압축력을 전달하는 기구를 의미하며, 교량받침과 전단키 등이 이에 포함된다. 이때, 응답수정계수는 구속된 방향으로 작용하는 탄성지진력에 대해서만 적용된다. </td></tr></tbody></table>
 
 ### 4.2 해석 및 설계
 
@@ -404,7 +404,7 @@ $$
 
 ③ 상부구조와 교대의 연결요소
 
-(2) (1)의 설계지진력은 4.2.4의 하중경우 1과 하중경우 2 및 하중 경우 3으로부터 구한 탄성지진력을 4.1.5에 규정한 응답수정계수 <img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R">로 나눈 값으로 한다. 철근콘크리트 기둥형식의 교각(단일기둥, 다주가구, 말뚝가구)을 4.6.6에 따라 설계하는 경우에는 이 항에 따라 기둥의 설계지진력을 결정할 필요가 없다.
+(2) (1)의 설계지진력은 4.2.4의 하중경우 1과 하중경우 2 및 하중 경우 3으로부터 구한 탄성지진력을 4.1.5에 규정한 응답수정계수 $`\mathcal{R}`$로 나눈 값으로 한다. 철근콘크리트 기둥형식의 교각(단일기둥, 다주가구, 말뚝가구)을 4.6.6에 따라 설계하는 경우에는 이 항에 따라 기둥의 설계지진력을 결정할 필요가 없다.
 
 (3) (2)의 각 설계지진력을 다른 설계력과 함께 KDS 24 12 11 (4.1)에 따라 최대하중을 구한다. 이때  설계지진력의 부호는 양 또는 음 중 불리한 경우를 취한다.
 
@@ -716,7 +716,7 @@ $$
 I_{y,eff} = \left( 0.16 + 12 \rho_l + 0.3 \sqrt{\frac{P_u}{f_{ck} A_g}} \right) I_g \tag{4.6-2}
 $$
 
-여기서, <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">     = 교각의 총단면적
+여기서, $`\mathcal{A}_q`$     = 교각의 총단면적
 
 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f  _{ck}">    = 콘크리트의 설계기준압축강도
 
@@ -848,7 +848,7 @@ $$
 
 여기서, <img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A  _{c}"> = 나선철근 외측표면을 기준으로 한 기둥 심부의 면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
-<img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">= 기둥의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+$`\mathcal{A}_q`$= 기둥의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f  _{ck}">= 콘크리트의 설계기준 압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="rm MPa">)
 
@@ -1136,7 +1136,7 @@ $$
 
 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">    = 축방향철근의 설계기준 항복강도(MPa)
 
-<img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">    = 기둥의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+$`\mathcal{A}_q`$    = 기둥의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P  _{u}">    = 기둥의 계수축력(N)
 
@@ -1176,7 +1176,7 @@ $$
 
 <img src="../../assets/f32acd0ca30e4935c1d9fc00da41cb7b18c02a7897d72067d7f51a561986f63a.gif" alt="V  _{p}"> = 축력 작용에 의한 공칭전단강도
 
-(4) 콘크리트에 의한 공칭전단강도는 전단강도를 검토하는 기둥의 주축에 대한 소요 변위연성도   <img src="../../assets/47ea11b645890cad5cb6e3e62112efa06094b89d03ba1393005cfbe59b04f4c1.gif" alt="mu   _{DELTA } `">를 고려하여 식 (4.6-21)에 따라 계산하여야 한다. 소요 변위연성도가 2.0 이하인 경우에는 계수 <img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="k">로 0.3을 적용하며, 소요 변위연성도가 2.0을 초과하는 경우에는 식 (4.6-22)에 따른 값을 적용하여야 한다. 전단 유효단면적 <img src="../../assets/04d4940d7d6994cec533cd412e3a653721206abcdc27c6ebdec4bb2466ef0226.gif" alt="A  _{e}">는 원형단면과 사각형단면에 대하여 기둥 총단면적 <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">의 0.8 배를 적용하며, I형 단면이나 사각형 중공단면과 같이 복부가 구분되는 단면은 복부폭과 유효깊         이의 곱(<img src="../../assets/3c545659044fe83de1d5debbf3728d70f7a52ac72de52d3b97c7db8c82bf026a.gif" alt="b  _{w} `d">)을 적용한다.
+(4) 콘크리트에 의한 공칭전단강도는 전단강도를 검토하는 기둥의 주축에 대한 소요 변위연성도   <img src="../../assets/47ea11b645890cad5cb6e3e62112efa06094b89d03ba1393005cfbe59b04f4c1.gif" alt="mu   _{DELTA } `">를 고려하여 식 (4.6-21)에 따라 계산하여야 한다. 소요 변위연성도가 2.0 이하인 경우에는 계수 <img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="k">로 0.3을 적용하며, 소요 변위연성도가 2.0을 초과하는 경우에는 식 (4.6-22)에 따른 값을 적용하여야 한다. 전단 유효단면적 <img src="../../assets/04d4940d7d6994cec533cd412e3a653721206abcdc27c6ebdec4bb2466ef0226.gif" alt="A  _{e}">는 원형단면과 사각형단면에 대하여 기둥 총단면적 $`\mathcal{A}_q`$의 0.8 배를 적용하며, I형 단면이나 사각형 중공단면과 같이 복부가 구분되는 단면은 복부폭과 유효깊         이의 곱(<img src="../../assets/3c545659044fe83de1d5debbf3728d70f7a52ac72de52d3b97c7db8c82bf026a.gif" alt="b  _{w} `d">)을 적용한다.
 
 $$
 V_c = k \sqrt{f_{ck}} A_e \tag{4.6-21}
@@ -1276,7 +1276,7 @@ $$
 
 (1)지진격리교량의 지진하중을 결정하는데 사용되는 지진격리교량의 지반계수는 표 4.7-1과 같으며, 지반종류는 표 4.7-2와 같다.
 
-<table><caption>표 4.7-1 지진격리교량의 지반계수 <img src="../../assets/3b804b78bac3c3173aec845580663bff95987a53d7bf0c9f4977b6fadaed919c.gif" alt="bold S_i"></caption><tbody><tr> <td rowspan="2"> 지진격리교량의 지반계수 </td> <td colspan="4"> 지반종류 </td></tr><tr> <td> I </td> <td> II </td> <td> III </td> <td> IV </td></tr><tr> <td> <img src="../../assets/89893844b2224c0f4401204f2114eb60a596b68217d9ad9c8adbb53cc76497bf.gif" alt="bold S_i"> </td> <td> 1.0 </td> <td> 1.5 </td> <td> 2.0 </td> <td> 2.7 </td></tr></tbody></table>
+<table><caption>표 4.7-1 지진격리교량의 지반계수 <code>S_i</code></caption><tbody><tr> <td rowspan="2"> 지진격리교량의 지반계수 </td> <td colspan="4"> 지반종류 </td></tr><tr> <td> I </td> <td> II </td> <td> III </td> <td> IV </td></tr><tr> <td> <code>S_j</code> </td> <td> 1.0 </td> <td> 1.5 </td> <td> 2.0 </td> <td> 2.7 </td></tr></tbody></table>
 
 <table><caption>표 4.7-2 지반의 분류</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td rowspan="2"> 지반종류의 호칭 </td> <td colspan="3"> 지표면 아래 30m 토층에 대한 평균값 </td></tr><tr> <td> 전단파속도(m/s) </td> <td> 표준관입시험(N치)1) </td> <td> 비배수전단강도(kPa) </td></tr><tr> <td> Ⅰ </td> <td> 경암지반 보통암지반 </td> <td> 760 이상 </td> <td> - </td> <td> - </td></tr><tr> <td> Ⅱ </td> <td> 매우 조밀한 토사지반 또는 연암지반 </td> <td> 360에서 760 </td> <td> &gt; 50 </td> <td> &gt; 100 </td></tr><tr> <td> Ⅲ </td> <td> 단단한 토사지반 </td> <td> 180에서 360 </td> <td> 15에서 50 </td> <td> 50에서 100 </td></tr><tr> <td> Ⅳ </td> <td> 연약한 토사지반 </td> <td> 180미만 </td> <td> &lt; 15 </td> <td> &lt; 50 </td></tr><tr> <td> Ⅴ </td> <td colspan="4"> 부지 고유의 특성평가가 요구되는 지반2) </td></tr><tr> <td colspan="5">  주 1) 비점착성 토층만을 고려한 평균 N치  주 2) 지반종류Ⅴ는 부지의 특성 조사가 요구되는 다음 경우에 속하는 지반으로서, 전문가가 작성한 부지종속         설계응답스펙트럼을 사용하여야 한다. ① 액상화가 일어날 수 있는 흙, 퀵클레이와 매우 민감한 점토, 붕괴될 정도로 결합력이 약한 붕괴성 흙과 같이 지진하중 작용 시 잠재적인 파괴나 붕괴에 취약한 지반 ② 이탄 또는 유기성이 매우 높은 점토지반 ③ 매우 높은 소성을 갖은 점토지반 ④ 층이 매우 두꺼우며 연약하거나 중간 정도로 단단한 점토 </td></tr></tbody></table>
 

@@ -80,7 +80,7 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 · $`B`$: 댐 단면의 저폭(m)
 
-· <img src="../../assets/d8f3eaf00127db3d5458e421cc1be3318257cf6a43c88468e583a279e2407312.gif" alt="KCSC image"> : 침투수가 통하는 지반의 간극비
+· $`e`$ : 침투수가 통하는 지반의 간극비
 
 · $`G`$: 침투수가 통하는 지반의 비중
 
@@ -88,7 +88,7 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 · $`L`$: 침투로 길이(creep length, m)
 
-· <img src="../../assets/b7ffb7b64e91d67633b76c63970204de59154c6f9f9ce6c5eef38b35f76ea309.gif" alt="KCSC image"> : 차수벽 깊이(m)
+· $`\hat{t}`$ : 차수벽 깊이(m)
 
 ## 2. 조사 및 계획
 
@@ -610,7 +610,7 @@ $`B`$: 댐 단면의 저폭(m)
 
 ② 침투류 해석에 의하여 산출한 동수경사가 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)의 1/2 이하가 되도록 한다. 주된 토질의 $`C_c`$의 안전 값은 표 2.6-1과 같으며, 계산된 $`C_c`$가 각 흙에 대해서 제시된 표의 값보다 크면 파이핑에 대해 안전한 것으로 판단할 수 있다.
 
-<table><caption>표 2.6-1 크리프비(<img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">)의 안전 값</caption><tbody><tr> <td> 구분 </td> <td> <img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">의 값 </td> <td> 구분 </td> <td> <img src="../../assets/b774ae086c01252c1b412811a2c55289a482f1c252a9ec8b4739d62e56a6d297.gif" alt="KCSC image">의 값 </td></tr><tr> <td> 아주 가는 모래(0.05mm~0.1mm)  또는 진흙 </td> <td> 8.5 </td> <td> 가는 자갈(2mm~4mm) </td> <td> 3.5 </td></tr><tr> <td> 가는 모래(0.1mm~0.25mm) </td> <td> 7.0 </td> <td> 돌을 포함한 굵은 자갈 (4mm~300mm) </td> <td> 3.0 </td></tr><tr> <td> 중간 모래(0.25mm~0.5mm) </td> <td> 6.0 </td> <td rowspan="2"> 돌과 자갈을 적게 포함한  호박돌(300mm이상) </td> <td rowspan="2"> 2.5 </td></tr><tr> <td> 굵은 모래(0.5mm~1.0mm) </td> <td> 5.0 </td></tr></tbody></table>
+<table><caption>표 2.6-1 크리프비(<code>C_c</code>)의 안전 값</caption><tbody><tr> <td> 구분 </td> <td> <code>C_c</code>의 값 </td> <td> 구분 </td> <td> <code>C_c</code>의 값 </td></tr><tr> <td> 아주 가는 모래(0.05mm~0.1mm)  또는 진흙 </td> <td> 8.5 </td> <td> 가는 자갈(2mm~4mm) </td> <td> 3.5 </td></tr><tr> <td> 가는 모래(0.1mm~0.25mm) </td> <td> 7.0 </td> <td> 돌을 포함한 굵은 자갈 (4mm~300mm) </td> <td> 3.0 </td></tr><tr> <td> 중간 모래(0.25mm~0.5mm) </td> <td> 6.0 </td> <td rowspan="2"> 돌과 자갈을 적게 포함한  호박돌(300mm이상) </td> <td rowspan="2"> 2.5 </td></tr><tr> <td> 굵은 모래(0.5mm~1.0mm) </td> <td> 5.0 </td></tr></tbody></table>
 
 ### 2.7 댐 입지조건 조사
 

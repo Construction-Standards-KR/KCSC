@@ -428,9 +428,9 @@ $$
 
 (2)KDS 14 20 90(4.4(5))에 해당되는 건물의 휨부재에 대한 재하시험에서 재하할 시험하중은 해당 구조 부분에 작용하고 있는 고정하중을 포함하여 설계하중의 95% 이상, 즉 다음 중 가장 큰 값 이상이어야 한다.
 
-① 0.95(1.2<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">+1.6<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">+0.5(<img src="../../assets/4031679a4d1dc1dfbfb93f50c5242acbfcf558e499831065746dedfed3f7bcc2.gif" alt="Lr"> 또는 <img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S"> 또는 <img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R">))
+① 0.95(1.2<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">+1.6<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">+0.5(<img src="../../assets/4031679a4d1dc1dfbfb93f50c5242acbfcf558e499831065746dedfed3f7bcc2.gif" alt="Lr"> 또는 <img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S"> 또는 $`\mathcal{R}`$))
 
-② 0.95(1.2<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">+1.0<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">+1.6(<img src="../../assets/4031679a4d1dc1dfbfb93f50c5242acbfcf558e499831065746dedfed3f7bcc2.gif" alt="Lr"> 또는 <img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S"> 또는 <img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R">))
+② 0.95(1.2<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">+1.0<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">+1.6(<img src="../../assets/4031679a4d1dc1dfbfb93f50c5242acbfcf558e499831065746dedfed3f7bcc2.gif" alt="Lr"> 또는 <img src="../../assets/c670425c61d4132a805795922baf90c6b3d52ad74c2e35bd9ba1ec5ea29dedfc.gif" alt="S"> 또는 $`\mathcal{R}`$))
 
 ③ 0.95(1.4<img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">)
 

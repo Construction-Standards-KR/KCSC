@@ -70,7 +70,7 @@ captured_blocks_sha256: "359c61ee461b08c192791221e1c6283fd12fa782155704336499376
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/ffcbfb04f3b1d7eaf452cbabdf97c9cd0baef0f084ef03e2ec61e8643e8d39e6.gif" alt="A_cf"> : 2방향 슬래브의 기둥 위치에서 2개의 직교하는 등가골조 슬래브-보 설계대의 단면적 중 큰 값, mm2
+·$`\mathcal{A}_{cj}`$ : 2방향 슬래브의 기둥 위치에서 2개의 직교하는 등가골조 슬래브-보 설계대의 단면적 중 큰 값, mm2
 
 ·<img src="../../assets/55fbb49a8dcf76c1c3ddb06840c8fe0a42c47f38f7f4787f51be22b884d9ec6e.gif" alt="A  _{ct}"> : 콘크리트 전체 단면의 도심축과 인장연단 사이의 단면적, mm2
 

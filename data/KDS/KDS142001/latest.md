@@ -238,7 +238,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·긴장재의 릴랙세이션(relaxation of prestressing tendon): 긴장재에 인장력을 주어 변형률을 일정하게 하였을 때 시간의 경과와 함께 일어나는 응력의 감소
 
-·깊은보(deep beam): 순경간 <img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="l  _{n}">이 부재 깊이의 4배 이하이거나 하중이 받침부부터 부재 깊이의 2배 거리 이내에 작용하는 보, KDS 14 20 20(4.2.4) , KDS 14 20 22(4.7.1)  참조
+·깊은보(deep beam): 순경간 $`z_n`$이 부재 깊이의 4배 이하이거나 하중이 받침부부터 부재 깊이의 2배 거리 이내에 작용하는 보, KDS 14 20 20(4.2.4) , KDS 14 20 22(4.7.1)  참조
 
 ·나선철근(spiral reinforcement): 기둥에서 종방향 철근을 나선형으로 둘러싼 철근 또는 철선
 

@@ -90,7 +90,7 @@ captured_blocks_sha256: "84045959086503033291f165a1c09e6e12562a8945d74675e728d16
 
 ·<img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="l"> : 부재의 길이, mm
 
-·<img src="../../assets/41cf6929794f38dbd89a05b90c37e62412d6acff59d8bedfe9c316264cee281c.gif" alt="l_n"> : 보 부재의 순경간, 2방향 슬래브의 긴 변의 순경간
+·$`z_n`$ : 보 부재의 순경간, 2방향 슬래브의 긴 변의 순경간
 
 ·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : 처짐을 계산할 때 부재의 최대 휨모멘트
 
