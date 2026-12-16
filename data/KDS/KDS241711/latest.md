@@ -870,9 +870,9 @@ $$
 
 여기서, $`a`$ = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
-<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 $`a`$이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축   모두에 대하여 별도로 계산하여야 한다.
+$`\mathcal{A}_{sh}`$= 수직간격이 $`a`$이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축   모두에 대하여 별도로 계산하여야 한다.
 
-<img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
+$`h_c`$= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
 ##### 4.6.3.5 심부구속 횡방향철근상세
 
@@ -1146,7 +1146,7 @@ $`P_u`$    = 기둥의 계수축력(N)
 
 (3) 원형기둥에서 심부구속철근으로 원형띠철근을 사용하는 경우, 원형후프띠철근을 용접 또는 기계적 연결장치 등으로 연결하거나, 보강띠철근을 추가하여 정착단에서 슬립이 발생하지 않게 함으로써 나선철근과 동등한 심부구속효과를 발휘할 수 있다면, 완전원형후프로 인정하여 나선철근식을 사용할 수 있다.
 
-(4) 사각형기둥에서 심부구속 횡방향철근의 총 소요 단면적 <img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">는 식 (4.6-19)으로 결정하여야 한다.
+(4) 사각형기둥에서 심부구속 횡방향철근의 총 소요 단면적 $`\mathcal{A}_{sh}`$는 식 (4.6-19)으로 결정하여야 한다.
 
 $$
 A_{sh} = 0.9 a h_c \left( 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \right) \tag{4.6-19}
@@ -1154,9 +1154,9 @@ $$
 
 여기서,      $`a`$ = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
 
-<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 $`a`$이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산하여야 한다.
+$`\mathcal{A}_{sh}`$= 수직간격이 $`a`$이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산하여야 한다.
 
-<img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
+$`h_c`$= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
 
 ##### 4.6.6.4 전단 설계
 
@@ -1384,9 +1384,9 @@ $$
 
 <img src="../../assets/b1d7db26127dea668171500b881b69f7e7ee0ce954ba28c370bb5c45e7a6599d.gif" alt="C_si = SS_i over {T_i B}">  (<img src="../../assets/29e95eb39455beafa6b5e46e96923332368b87a89bf86c0ec065056f9bd7126e.gif" alt="T_i"> &gt; 0.8<img src="../../assets/2945dbf4d75d528deb9cfeb71a94015edeaf610d4b46a19fdc95f24b66bd28f8.gif" alt="T_eff"> )                 (4.7-9)
 
-여기서, <img src="../../assets/b428b9da89621bec7055dd241b71e692fde39968e61c9cd21f282ba5c6432a24.gif" alt="C_si"> : <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 모드의 탄성지진응답계수
+여기서, <img src="../../assets/b428b9da89621bec7055dd241b71e692fde39968e61c9cd21f282ba5c6432a24.gif" alt="C_si"> : $`\dot{i}`$번째 모드의 탄성지진응답계수
 
-<img src="../../assets/29e95eb39455beafa6b5e46e96923332368b87a89bf86c0ec065056f9bd7126e.gif" alt="T_i">  : <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 모드의 주기이다.
+<img src="../../assets/29e95eb39455beafa6b5e46e96923332368b87a89bf86c0ec065056f9bd7126e.gif" alt="T_i">  : $`\dot{i}`$번째 모드의 주기이다.
 
 (2) <img src="../../assets/b428b9da89621bec7055dd241b71e692fde39968e61c9cd21f282ba5c6432a24.gif" alt="C_si">값은 <img src="../../assets/a2769ed7b9ec1faeb920f6fc84e6f75ce1891acba70d668edd9f534d88cda2b6.gif" alt="2.5S">보다 크게 취할 필요는 없다.
 

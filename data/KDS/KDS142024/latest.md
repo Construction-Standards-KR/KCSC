@@ -76,7 +76,7 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·$`A_{ps}`$ : 긴장재 타이의 단면적, mm2
 
-·<img src="../../assets/d7edf72db191fcfb37a51554be44903f3e39879026606930da0f9338943602d9.gif" alt="A  _{si}"> : 스트럿과 교차하는 <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 수직방향 또는 수평방향 철근의 단면적, mm2
+·<img src="../../assets/d7edf72db191fcfb37a51554be44903f3e39879026606930da0f9338943602d9.gif" alt="A  _{si}"> : 스트럿과 교차하는 $`\dot{i}`$번째 수직방향 또는 수평방향 철근의 단면적, mm2
 
 ·$`A_{st}`$ : 철근타이의 단면적, mm2
 
@@ -108,7 +108,7 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·$`z_n`$ : 순경간, mm
 
-·<img src="../../assets/a5b0c79637647a5c4159f9622db878551317f1c5e786ad4c076d648bed5d3414.gif" alt="s  _{i}"> : 부재의 표면에 인접한 <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i"> 번째 수직방향 또는 수평방향 철근의 간격, mm
+·<img src="../../assets/a5b0c79637647a5c4159f9622db878551317f1c5e786ad4c076d648bed5d3414.gif" alt="s  _{i}"> : 부재의 표면에 인접한 $`\dot{i}`$ 번째 수직방향 또는 수평방향 철근의 간격, mm
 
 ·<img src="../../assets/b2cc42489e77bfaa4dc68e9cb56b4ca6b20da42b205d82cf692dd322bf026fe0.gif" alt="w  _{s}"> : 스트럿의 유효폭, mm
 
@@ -120,7 +120,7 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·<img src="../../assets/5ce7d4e08b1c761643c5223aeba4d2bdf8c3cc23cc9a5e11b6089e341cfd574c.gif" alt="beta   _{n}"> : 절점영역 압축강도를 계산할 때 타이의 정착 영향을 고려하기 위한 계수
 
-·<img src="../../assets/fb337dab6cf9ae0b3879a7253ebc34e5bfef7b28a5efc022ce1a029d188aba9d.gif" alt="gamma   _{i}"> : 스트럿과 교차하는 <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 수직방향 또는 수평방향의 철근이 스트럿과 이루는 각도
+·$`\gamma_5`$ : 스트럿과 교차하는 $`\dot{i}`$번째 수직방향 또는 수평방향의 철근이 스트럿과 이루는 각도
 
 ·<img src="../../assets/890dff487c9d12299c5a70df809d103284e6048312e80981dc1c12eff120d14b.gif" alt="DELTA f  _{p}"> : 계수축력에 의한 긴장재의 응력 증가분, MPa
 

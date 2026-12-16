@@ -918,7 +918,7 @@ $`\alpha`$    ＝ 정착단에서 임의점 $`\bar{x}`$까지 프리스트레스
 
 $`\beta_1`$   ＝ 등가직사각형 응력분포의 깊이와 중립축 거리와의 비
 
-<img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="KCSC image">    ＝ 인장철근비( <img src="../../assets/9109469a22135084ed701378d5971f7ead0a6466bd4d6f9c5fac4acde413a10f.gif" alt="KCSC image"> )
+$`\rho`$    ＝ 인장철근비( <img src="../../assets/9109469a22135084ed701378d5971f7ead0a6466bd4d6f9c5fac4acde413a10f.gif" alt="KCSC image"> )
 
 $`\rho_p`$   ＝ 긴장재비( <img src="../../assets/13807a1cd4807d809eeb68481c7d263cbcd28b9d476a67a40f1cc2f9a11062ad.gif" alt="KCSC image"> )
 

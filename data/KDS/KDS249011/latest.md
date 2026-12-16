@@ -1536,7 +1536,7 @@ $$
 \rho=\frac{P}{n}\le\rho_a \tag{4.2-38}
 $$
 
-여기서,         <img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="rho ">     = 볼트 1개에 작용하는 힘(kN)
+여기서,         $`\rho`$     = 볼트 1개에 작용하는 힘(kN)
 
 <img src="../../assets/09e6d52c07bd7553fbaac0fa66214874adad011b27ad7d23cf5efecb8cf575bb.gif" alt="rho   _{a}">    = 볼트 1개의 허용력(kN)
 
@@ -1550,7 +1550,7 @@ $$
 \rho=\frac{M}{\sum y_i^2}y_i\le\frac{y_i}{y_n}\rho_a \tag{4.2-39}
 $$
 
-여기서,  <img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="rho ">     = 볼트 1개에 작용하는 힘(kN)
+여기서,  $`\rho`$     = 볼트 1개에 작용하는 힘(kN)
 
 <img src="../../assets/09e6d52c07bd7553fbaac0fa66214874adad011b27ad7d23cf5efecb8cf575bb.gif" alt="rho   _{a}">    = 볼트 1개의 허용력(kN)
 

@@ -148,7 +148,7 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 ·<img src="../../assets/6ad3978ef40c1c0c5780fe7d12586dd1b71de8fec23d002963e39cc9f493c1b5.gif" alt="beta_t"> : 슬래브의 휨강성에 대한 테두리보의 비틀림강성 비, 이때 슬래브의 폭은 테두리보의 받침부 중심간 경간과 동일함. ＝<img src="../../assets/e99cf9a540518b8cc658242913f121dff38c5130b2ad4fe084147e07b004e4d4.gif" alt="E_cb C / 2E_cs I_s">
 
-·<img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="rho"> : 인장철근비
+·$`\rho`$ : 인장철근비
 
 ·<img src="../../assets/adf9c0c9ed9471998529508eacefac0ae6d595b107825dc5dd6d8a6235137050.gif" alt="rho_b"> : 균형철근비
 

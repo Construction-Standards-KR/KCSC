@@ -214,39 +214,39 @@ captured_blocks_sha256: "2434e0dadcbf8e61ba594d250d62ea57821e3824ec8c23d7f27e761
 
 3\) 캔틸레버의 경간은 받침부로부터 캔틸레버 단부까지 거리의 2배, mm
 
-·<img src="../../assets/d4d31ecd53620919babf1f9fd746962c7f6949417060f41cfca22d3622089310.gif" alt="barO"> : 조사 및 시험 결과의 평균값
+·$`\overline{O}`$ : 조사 및 시험 결과의 평균값
 
-·<img src="../../assets/32780733ac87f5c2cd750aa062371452ca6402f85cb342905e5740073ff6fcd0.gif" alt="O_i"> : <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 조사 및 시험 결과 또는 공칭하중에 의한 단면력
+·$`O_3`$ : $`\dot{i}`$번째 조사 및 시험 결과 또는 공칭하중에 의한 단면력
 
-·<img src="../../assets/9604b33744aa204dbcc71508e580c042869d8af11dc851e348e84c6814244361.gif" alt="O_lower"> : 조사 및 시험 결과의 하한값
+·$`O_{lower}`$ : 조사 및 시험 결과의 하한값
 
-·<img src="../../assets/03f9737814b408a4d7d68867136422724cc4c53c100fb84cba6040b33be7ba36.gif" alt="O_upper"> : 조사 및 시험 결과의 상한값
+·$`O_{upper}`$ : 조사 및 시험 결과의 상한값
 
-·<img src="../../assets/ae0f2474ac696b9038a2d90cd60372bc5d3ac2d1f3d5cd8f7a6b68243d48a978.gif" alt="R_A"> : 평가내하력
+·$`R_A`$ : 평가내하력
 
-·<img src="../../assets/606f3e60a9deadb4c0043a4b60385db3bc71afde4b5828aebc673bf17a1f5f16.gif" alt="R  _{n}"> : 공칭내하력
+·$`R_n`$ : 공칭내하력
 
-·<img src="../../assets/c14039507e8a8fdfb7d98f8ac3d63c0c2a588718d01dde560190f87029644e62.gif" alt="s  _{a}"> : 코어강도에 의해 콘크리트 압축강도를 산정하는 과정에서 발생되는 콘크리트 압축강도의 변동량
+·$`\mathcal{E}_a`$ : 코어강도에 의해 콘크리트 압축강도를 산정하는 과정에서 발생되는 콘크리트 압축강도의 변동량
 
-·<img src="../../assets/19b73e59886c9380dab77204c0f900a80efdcccc11df1f49be51a713e88e0ee2.gif" alt="s  _{c}"> : 조사 및 시험 결과의 표준편차
+·$`s_c`$ : 조사 및 시험 결과의 표준편차
 
-·<img src="../../assets/fc36e47e4c95fb6af3630e5cfb62c517ddc01a79b6845bf3580bdfd99cb473c7.gif" alt="U_A"> : 평가소요강도
+·$`U_A`$ : 평가소요강도
 
-·<img src="../../assets/5dd05cf3d06342f73e3e524b94bdda1df8b80d9c9a4a4b45ebe094a9df757abf.gif" alt="Z"> : 신뢰수준에 따라 통계적으로 주어지는 계수
+·$`\overline{Z}`$ : 신뢰수준에 따라 통계적으로 주어지는 계수
 
-·<img src="../../assets/def9ac7d531f5b9473327389efb2558d661c4157064815f0423aa92879a77c2b.gif" alt="gamma   _{A}"> : 하중평가계수
+·$`\gamma_A`$ : 하중평가계수
 
-·<img src="../../assets/fb337dab6cf9ae0b3879a7253ebc34e5bfef7b28a5efc022ce1a029d188aba9d.gif" alt="gamma   _{i}"> : 이 구조기준에 따른 설계하중계수
+·$`\gamma_5`$ : 이 구조기준에 따른 설계하중계수
 
 ·$`\phi`$ : 강도감소계수
 
-·<img src="../../assets/0fe03dcbc6fac76d1618d5cf88b8727708fb304a25d033de4606fe001746e1c5.gif" alt="phi   _{A}"> : 구조상태계수
+·$`\phi_A`$ : 구조상태계수
 
-·<img src="../../assets/d2a7b4934d60827ff72428f2fa0de354196755288ec58f8a060b84b8ada07426.gif" alt="DELTA_max`"> : 측정된 최대 처짐, mm, 부록 식 (4.2-1) 참조
+·$`\Delta_{\max}`$ : 측정된 최대 처짐, mm, 부록 식 (4.2-1) 참조
 
-·<img src="../../assets/ef9e61627afd204b651b7269aa47fb8f0a62e4a6ba08f4dd819ffbbeabbc2419.gif" alt="DELTA   _{r`max` it}"> : 측정된 잔류 처짐, mm, 부록 식 (4.2-2)와 부록 식 (4.2-3) 참조
+·$`\Delta_{r\max}`$ : 측정된 잔류 처짐, mm, 부록 식 (4.2-2)와 부록 식 (4.2-3) 참조
 
-·<img src="../../assets/7108894e88018f63677e69be80f46539504e6d4a8cca248905289398f17eb9fc.gif" alt="Delta_f`_{max it}"> : 2차 시험을 시작할 때의 구조물의 위치를 초기값으로 하고, 두 번째 시험에 의해 측정된 최대 처짐, mm, 부록 식 (4.2-3) 참조
+·$`\Delta_{f\max}`$ : 2차 시험을 시작할 때의 구조물의 위치를 초기값으로 하고, 두 번째 시험에 의해 측정된 최대 처짐, mm, 부록 식 (4.2-3) 참조
 
 ### 2. 조사 및 계획
 
@@ -312,9 +312,9 @@ $$
 \bar{O} = \frac{1}{n} \sum_{i=1}^{n} O_i \tag{2.3-1}
 $$
 
-여기서, <img src="../../assets/d4d31ecd53620919babf1f9fd746962c7f6949417060f41cfca22d3622089310.gif" alt="barO">는 조사 및 시험 결과의 평균값 $`n`$은 조사 및 시험횟수, <img src="../../assets/32780733ac87f5c2cd750aa062371452ca6402f85cb342905e5740073ff6fcd0.gif" alt="O_i">는 <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 조사 및 시험 결과이다.
+여기서, $`\overline{O}`$는 조사 및 시험 결과의 평균값 $`n`$은 조사 및 시험횟수, $`O_3`$는 $`\dot{i}`$번째 조사 및 시험 결과이다.
 
-(2)조사 및 시험 결과의 분산은 표준편차 <img src="../../assets/19b73e59886c9380dab77204c0f900a80efdcccc11df1f49be51a713e88e0ee2.gif" alt="s  _{c}">로 고려하며 이는 다음 부록 식 (2.3-2)와 같이 계산하여야 한다.
+(2)조사 및 시험 결과의 분산은 표준편차 $`s_c`$로 고려하며 이는 다음 부록 식 (2.3-2)와 같이 계산하여야 한다.
 
 $$
 s_c = \sqrt{\sum_{i=1}^{n} \frac{(O_i - \bar{O})^2}{(n-1)}} \tag{2.3-2}
@@ -330,7 +330,7 @@ $$
 O_{lower} = \bar{O} - \sqrt{(K s_c)^2 + (Z s_a)^2} \tag{2.3-3b}
 $$
 
-여기서, <img src="../../assets/03f9737814b408a4d7d68867136422724cc4c53c100fb84cba6040b33be7ba36.gif" alt="O_upper">는 조사 및 시험 결과의 상한값, <img src="../../assets/9604b33744aa204dbcc71508e580c042869d8af11dc851e348e84c6814244361.gif" alt="O_lower">는 조사 및 시험 결과의 하한값이며, $`K`$와 <img src="../../assets/c2fa5fc33cd9aaac47d7623ea0898825aadd7f3fa5631d2fe550b814b63c79d7.gif" alt="Z`">는 조사 및 시험횟수와 신뢰수준에 따라 통계적으로 주어지는 계수이며, <img src="../../assets/19b73e59886c9380dab77204c0f900a80efdcccc11df1f49be51a713e88e0ee2.gif" alt="s  _{c}">는 시험결과의 표준편차, <img src="../../assets/63db333b2a4a9d0e68306cf99c3e16248eb5a5a0f20707fc562a6bfed98c310e.gif" alt="s  _{a}">는 구조물 내부의 값과 시편의 시험값 사이의 차이를 고려한 표준편차이다.
+여기서, $`O_{upper}`$는 조사 및 시험 결과의 상한값, $`O_{lower}`$는 조사 및 시험 결과의 하한값이며, $`K`$와 <img src="../../assets/c2fa5fc33cd9aaac47d7623ea0898825aadd7f3fa5631d2fe550b814b63c79d7.gif" alt="Z`">는 조사 및 시험횟수와 신뢰수준에 따라 통계적으로 주어지는 계수이며, $`s_c`$는 시험결과의 표준편차, <img src="../../assets/63db333b2a4a9d0e68306cf99c3e16248eb5a5a0f20707fc562a6bfed98c310e.gif" alt="s  _{a}">는 구조물 내부의 값과 시편의 시험값 사이의 차이를 고려한 표준편차이다.
 
 ##### 2.3.3 재료 및 구조 특성의 평가입력값
 
@@ -376,27 +376,27 @@ $$
 
 (1)기존 구조물의 안전성 평가를 위한 해석은 설계를 위한 해석 방법과 동일하게 수행하여야 한다.
 
-(2)다음 부록 식 (4.1-1)과 같이 구조해석에 의하여 계산되는 구조물의 평가내하력 <img src="../../assets/ae0f2474ac696b9038a2d90cd60372bc5d3ac2d1f3d5cd8f7a6b68243d48a978.gif" alt="R_A">가 평가소요강도 <img src="../../assets/fc36e47e4c95fb6af3630e5cfb62c517ddc01a79b6845bf3580bdfd99cb473c7.gif" alt="U_A"> 이상이면 안전한 것으로 평가할 수 있다.
+(2)다음 부록 식 (4.1-1)과 같이 구조해석에 의하여 계산되는 구조물의 평가내하력 $`R_A`$가 평가소요강도 $`U_A`$ 이상이면 안전한 것으로 평가할 수 있다.
 
 $$
 R_A \ge U_A \tag{4.1-1}
 $$
 
-(3)평가소요강도 <img src="../../assets/fc36e47e4c95fb6af3630e5cfb62c517ddc01a79b6845bf3580bdfd99cb473c7.gif" alt="U_A">는 다음  부록 식 (4.1-2)에 따라 계산하여야 한다.
+(3)평가소요강도 $`U_A`$는 다음  부록 식 (4.1-2)에 따라 계산하여야 한다.
 
 $$
 U_A = \sum \gamma_A (\gamma_i Q_i) \tag{4.1-2}
 $$
 
-여기서, <img src="../../assets/def9ac7d531f5b9473327389efb2558d661c4157064815f0423aa92879a77c2b.gif" alt="gamma   _{A}">는 구조물 평가에서 사용되는 하중평가계수, <img src="../../assets/fb337dab6cf9ae0b3879a7253ebc34e5bfef7b28a5efc022ce1a029d188aba9d.gif" alt="gamma   _{i}">는 이 구조기준에 따른 설계하중계수, 그리고 <img src="../../assets/7600f517ad042c689565e84f9fe5a32a0e83f591c2d44d200c6ba876a9d86229.gif" alt="Q  _{i}">는 사용하중에 의한 단면력이다.
+여기서, $`\gamma_A`$는 구조물 평가에서 사용되는 하중평가계수, $`\gamma_5`$는 이 구조기준에 따른 설계하중계수, 그리고 <img src="../../assets/7600f517ad042c689565e84f9fe5a32a0e83f591c2d44d200c6ba876a9d86229.gif" alt="Q  _{i}">는 사용하중에 의한 단면력이다.
 
-(4)평가내하력 <img src="../../assets/ae0f2474ac696b9038a2d90cd60372bc5d3ac2d1f3d5cd8f7a6b68243d48a978.gif" alt="R_A">은 다음 부록 식 (4.1-3)에 따라 계산하여야 한다.
+(4)평가내하력 $`R_A`$은 다음 부록 식 (4.1-3)에 따라 계산하여야 한다.
 
 $$
 R_A = \phi_A (\phi R_n) \tag{4.1-3}
 $$
 
-여기서, $`\phi`$와 <img src="../../assets/606f3e60a9deadb4c0043a4b60385db3bc71afde4b5828aebc673bf17a1f5f16.gif" alt="R  _{n}">은 각각 이 구조기준에 따른 강도감소계수와 공칭강도이며, <img src="../../assets/0fe03dcbc6fac76d1618d5cf88b8727708fb304a25d033de4606fe001746e1c5.gif" alt="phi   _{A}">는 구조상태계수이다.
+여기서, $`\phi`$와 $`R_n`$은 각각 이 구조기준에 따른 강도감소계수와 공칭강도이며, $`\phi_A`$는 구조상태계수이다.
 
 (5)교량 상부구조 부재의 공용내하력은 다음  부록 식 (4.1-4) 및 부록 식 (4.1-5)에 따라 계산하여야 한다.
 
