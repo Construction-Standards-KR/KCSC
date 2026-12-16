@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "D_t = \\frac{B_t}{4.5} \\left( \\frac{B_t}{E} \\right)^{1/3}"
+}

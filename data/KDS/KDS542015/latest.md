@@ -68,7 +68,7 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ·$`d`$ : 수심(m)
 
-·<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 급경사수로 측벽 여유고(m)
+·$`F_c`$ : 급경사수로 측벽 여유고(m)
 
 ·$`F_r`$ : 푸루드수
 
@@ -362,7 +362,7 @@ $$
 F_c = 0.6 + 0.0375 V \sqrt[3]{d} \tag{4.3-4}
 $$
 
-식에서, <img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 급경사수로 측벽 여유고(m)
+식에서, $`F_c`$ : 급경사수로 측벽 여유고(m)
 
 $`V`$ : 유속(m/s)
 

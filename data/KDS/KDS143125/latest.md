@@ -1072,7 +1072,7 @@ $$
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 주강관의 총단면적 (mm2)
 
-<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 설계응력 (MPa)
+$`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
@@ -1186,7 +1186,7 @@ $$
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 주강관의 총단면적 (mm2)
 
-<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 설계응력 (MPa)
+$`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
@@ -1480,7 +1480,7 @@ $$
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 주강관의 총단면적 (mm2)
 
-<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 설계응력 (MPa)
+$`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
@@ -1582,7 +1582,7 @@ $$
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> : 주강관의 총단면적 (mm2)
 
-<img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 설계응력 (MPa)
+$`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
