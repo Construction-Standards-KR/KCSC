@@ -58,7 +58,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·신뢰도: 구조물이나 구조부재가 설계 요구조건을 만족시키는 능력의 정도
 
-·신뢰도지수: 파괴확률 <img src="../../assets/a71107019986eb46e2257772314bf77769f6bb3ee8db8d93e094c111270aac7d.gif" alt="KCSC image">를 대신하여 신뢰도를 나타내기 위하여 사용하는 지수로 $`\beta`$로 표현한다. <img src="../../assets/003a1de96b9f53216f7d3389ffad6451491683fc021e313f2b237ccceefecd91.gif" alt="KCSC image">로 정의하며, 여기서 <img src="../../assets/31c1dfbcf095e31f28aa5621195316b58ef08ff25493bb027e171f5d89e111d0.gif" alt="KCSC image">은 표준정규분포 누적분포함수의 역함수
+·신뢰도지수: 파괴확률 $`P_f`$를 대신하여 신뢰도를 나타내기 위하여 사용하는 지수로 $`\beta`$로 표현한다. $`\beta = -\phi^{-1}(P_f)`$로 정의하며, 여기서 $`\phi^{-1}`$은 표준정규분포 누적분포함수의 역함수
 
 ·영구부재: 케이블교량의 부재를 사용기간에 따라 구분하는 경우에, 통상적인 유지관리를 통하여 교량의 설계수명과 동일한 100년 또는 200년의 사용수명을 갖는 부재를 일컬으며, 현수교 주 케이블, 주탑, 주탑기초, 주탑새들, 스프레이새들 등을 포함
 
@@ -82,17 +82,17 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/a71107019986eb46e2257772314bf77769f6bb3ee8db8d93e094c111270aac7d.gif" alt="KCSC image">   :파괴확률 (1.2, 4.1.6)
+·$`P_f`$   :파괴확률 (1.2, 4.1.6)
 
 ·$`Q`$    :하중계수를 고려한 총 설계하중효과 (4.1.5)
 
 ·$`Q_i`$    :각 하중의 하중효과 (4.1.5)
 
-·<img src="../../assets/be93f02a40bcc5ddadb14ed0db75fd364d071741dc6f3c2cf838eaa3d6329291.gif" alt="KCSC image">   :계수저항 - 콘크리트부재에 대하여는 <img src="../../assets/1731c58eeb0dd3d60abf5a6077d072a4afd62437e7374fc4a9f5890356f447e3.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/66d9d6016cf8cbde16f5b1c2b80b7cedc7d45a703966e66ac3b4b3371a703f2f.gif" alt="KCSC image">적용 (4.1.5)
+·$`R_r`$   :계수저항 - 콘크리트부재에 대하여는 $`R_r = R\{\phi_i X_i\}`$, 그 이외에는 $`R_r = \phi R_n`$적용 (4.1.5)
 
-·<img src="../../assets/cc4767f75c7aee5b7413b082c16a50291387cada0b144e7f806ed30a2952a8fe.gif" alt="KCSC image">   :단면의 공칭저항강도 (4.1.5)
+·$`R_n`$   :단면의 공칭저항강도 (4.1.5)
 
-·<img src="../../assets/41e2ae4327d9b87dd99ad78c744e382b6cb0cf5da6a06df91dba4a42ea893496.gif" alt="KCSC image">    :재료의 기준강도 (4.1.5)
+·$`X_j`$    :재료의 기준강도 (4.1.5)
 
 ·$`\beta`$    :신뢰도지수 (1.2, 4.1.7.3)
 
@@ -100,9 +100,9 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·$`\phi`$    :저항계수 (4.1.5)
 
-·<img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">    :재료계수 - 콘크리트 재료계수는 $`\phi_c`$, 철근과 강재의 재료계수는 $`\phi_s`$(4.1.5)
+·$`\phi_j`$    :재료계수 - 콘크리트 재료계수는 $`\phi_c`$, 철근과 강재의 재료계수는 $`\phi_s`$(4.1.5)
 
-·<img src="../../assets/659daddd08b469218080d3572344dd681890d8ad563a4ab46c28210bf28fc203.gif" alt="KCSC image">  :저항수정계수 - 목표신뢰도지수에 부합하여 설계할 수 있도록 이 기준 4.1.7에 규정된 계수 (4.1.5, 4.1.7)
+·$`\phi_{rm}`$  :저항수정계수 - 목표신뢰도지수에 부합하여 설계할 수 있도록 이 기준 4.1.7에 규정된 계수 (4.1.5, 4.1.7)
 
 ## 2. 조사 및 계획
 
@@ -160,11 +160,11 @@ $`\gamma_i`$      = 하중계수 : 하중효과에 곱하는 통계기반 계수
 
 $`Q_i`$     = 하중효과
 
-<img src="../../assets/659daddd08b469218080d3572344dd681890d8ad563a4ab46c28210bf28fc203.gif" alt="KCSC image">    = 저항수정계수 : 교량의 설계수명과 중요도, 부재의 사용수명을 고려하여 설정된 목표신뢰도에 부합하여 설계할 수 있도록  이 기준 4.1.7에 규정된 계수
+$`\phi_{rm}`$    = 저항수정계수 : 교량의 설계수명과 중요도, 부재의 사용수명을 고려하여 설정된 목표신뢰도에 부합하여 설계할 수 있도록  이 기준 4.1.7에 규정된 계수
 
-<img src="../../assets/be93f02a40bcc5ddadb14ed0db75fd364d071741dc6f3c2cf838eaa3d6329291.gif" alt="KCSC image">     = 계수저항 : 콘크리트 부재에 대하여는 <img src="../../assets/02823d7422a9037e463fd27f970c914df3da81964b874956f15148be7eb74651.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/88ca927a4bd3fcf24e3c1d049d7924aae12434017ffeeee4b0490b4c02a9c92e.gif" alt="KCSC image">을 적용
+$`R_r`$     = 계수저항 : 콘크리트 부재에 대하여는 <img src="../../assets/02823d7422a9037e463fd27f970c914df3da81964b874956f15148be7eb74651.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/88ca927a4bd3fcf24e3c1d049d7924aae12434017ffeeee4b0490b4c02a9c92e.gif" alt="KCSC image">을 적용
 
-(여기서, <img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">와 <img src="../../assets/41e2ae4327d9b87dd99ad78c744e382b6cb0cf5da6a06df91dba4a42ea893496.gif" alt="KCSC image">는 각각 KDS 24 14 22에 규정된 재료계수와 재료의 기준강도이며, $`\phi`$는 KDS 24 14 32와 KDS 24 14 42, KDS 24 14 22에 규정된 저항계수, <img src="../../assets/cc4767f75c7aee5b7413b082c16a50291387cada0b144e7f806ed30a2952a8fe.gif" alt="KCSC image">은 단면의 공칭저항을 의미함).
+(여기서, $`\phi_j`$와 $`X_j`$는 각각 KDS 24 14 22에 규정된 재료계수와 재료의 기준강도이며, $`\phi`$는 KDS 24 14 32와 KDS 24 14 42, KDS 24 14 22에 규정된 저항계수, $`R_n`$은 단면의 공칭저항을 의미함).
 
 극한한계상태에 대해서는 KDS 24 14 22(4.2) 에 따라 재료계수를, KDS 24 14 32(4.1.4)와 KDS 24 14 42(4.1.4)에 따라 저항계수를 적용하며, 사용한계상태와 피로한계상태, 극단상황한계상태에 대해서는 재료계수 및 저항계수를 1.0으로 적용
 
@@ -228,9 +228,9 @@ $`Q_i`$     = 하중효과
 
 (3)케이블교량의 설계수명 기간 중에 보수, 보강 혹은 교체가 가능한 부재에 대해서는 설계단계에서 설계자에 의해 보수, 보강 혹은 교체하도록 계획된 부재에 한하여 4.1.6을 통해 조정된 목표신뢰도지수에 상응하는 저항수정계수를 적용할 수 있다. 케이블부재를 제외한 여러 부재들의 사용수명에 따른 저항수정계수는 1등급 케이블교량과 특등급 케이블교량에 대하여 각각 아래의 표 4.1-5와 표 4.1-6에 정의되어 있다.
 
-<table><caption>표 4.1-5 부재의 사용수명에 따른 저항수정계수 - 1등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<img src="../../assets/ecec1c0b49c52aca49877c6d4419b6a5120fd3f9b950c426633b726e4cd12c6c.gif" alt="KCSC image">) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="2"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="2"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
+<table><caption>표 4.1-5 부재의 사용수명에 따른 저항수정계수 - 1등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<code>\phi_{rm}</code>) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="2"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="2"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
 
-<table><caption>표 4.1-6 부재의 사용수명에 따른 저항수정계수 - 특등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<img src="../../assets/ecec1c0b49c52aca49877c6d4419b6a5120fd3f9b950c426633b726e4cd12c6c.gif" alt="KCSC image">) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="3"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.95 </td> <td> 0.95 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.05 1.03 1.01 </td> <td> 1.05 1.03 1.01 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="3"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.90 </td> <td> 0.90 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.04 1.01 0.96 </td> <td> 1.10 1.07 1.02 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
+<table><caption>표 4.1-6 부재의 사용수명에 따른 저항수정계수 - 특등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<code>\phi_{rm}</code>) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="3"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.95 </td> <td> 0.95 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.05 1.03 1.01 </td> <td> 1.05 1.03 1.01 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="3"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.90 </td> <td> 0.90 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.04 1.01 0.96 </td> <td> 1.10 1.07 1.02 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
 
 (4)케이블부재에 대하여 극한한계상태에 대한 저항수정계수는 아래에 제시된 값을 사용한다.
 
@@ -240,7 +240,7 @@ $`Q_i`$     = 하중효과
 
 이 기준의 4.1.6(4)에서 명시한 바와 같이, 발주자의 동의가 있을 경우 설계자는 현수교 주 케이블에 대하여 6.4~7.0 사이의 값을, 현수교 행어로프와 사장교 케이블에 대하여 5.2~6.0 사이의 값을 선택할 수 있다. 이러한 경우 표 4.1-7에 따라 각각의 목표신뢰도지수에 상응하도록 설정된 저항수정계수를 적용할 수 있다.
 
-<table><caption>표 4.1-7 목표신뢰도지수에 따른 저항수정계수(<img src="../../assets/ecec1c0b49c52aca49877c6d4419b6a5120fd3f9b950c426633b726e4cd12c6c.gif" alt="KCSC image">)</caption><tbody><tr> <td colspan="3"> 현수교 주 케이블 </td> <td colspan="3"> 현수교 행어로프/사장교 케이블 </td></tr><tr> <td> <code>\theta</code>=6.4 </td> <td> <code>\theta</code>=6.7 </td> <td> <code>\theta</code>=7.0 </td> <td> <code>\theta</code>=5.2 </td> <td> <code>\theta</code>=5.6 </td> <td> <code>\theta</code>=6.0 </td></tr><tr> <td> 0.74 </td> <td> 0.71 </td> <td> 0.68 </td> <td> 0.84 </td> <td> 0.79 </td> <td> 0.75 </td></tr></tbody></table>
+<table><caption>표 4.1-7 목표신뢰도지수에 따른 저항수정계수(<code>\phi_{rm}</code>)</caption><tbody><tr> <td colspan="3"> 현수교 주 케이블 </td> <td colspan="3"> 현수교 행어로프/사장교 케이블 </td></tr><tr> <td> <code>\theta</code>=6.4 </td> <td> <code>\theta</code>=6.7 </td> <td> <code>\theta</code>=7.0 </td> <td> <code>\theta</code>=5.2 </td> <td> <code>\theta</code>=5.6 </td> <td> <code>\theta</code>=6.0 </td></tr><tr> <td> 0.74 </td> <td> 0.71 </td> <td> 0.68 </td> <td> 0.84 </td> <td> 0.79 </td> <td> 0.75 </td></tr></tbody></table>
 
 ##### 4.1.7.4 극단상황한계상태
 
