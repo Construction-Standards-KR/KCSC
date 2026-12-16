@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{ps} = f_{pu} \\left[ 1 - \\frac{\\gamma_p}{\\beta_1} \\left\\{ \\rho_p \\frac{f_{pu}}{f_{ck}} + \\frac{d}{d_p} \\left( \\rho \\frac{f_y}{f_{ck}} - \\rho' \\frac{f_y}{f_{ck}} \\right) \\right\\} \\right]"
+}

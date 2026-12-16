@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{A_s f_y}{b_w d f_{ck}} + \\frac{A_{pw} f_{ps}}{b_w d_p f_{ck}} - \\frac{A_s' f_y}{b_w d f_{ck}} \\le 0.36 \\beta_1"
+}

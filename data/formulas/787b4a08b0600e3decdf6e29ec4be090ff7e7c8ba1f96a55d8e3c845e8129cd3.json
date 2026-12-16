@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_{cr} = \\frac{I}{y_t} (0.5 \\sqrt{f_{ck}} + f_{pe} - f_d)"
+}
