@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_n = \\left[ 1 - 0.15 \\left( \\frac{V_{cr}}{V_y} \\right)^{0.4} \\right] \\left( \\frac{V_{cr}}{V_y} \\right)^{0.4} V_y"
+}

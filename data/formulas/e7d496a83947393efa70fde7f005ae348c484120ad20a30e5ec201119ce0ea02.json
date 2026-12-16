@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_{nd} = M_y + (1 - 1 / C_{yd}^2) (M_p - M_y)"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_{nd} = M_{ynet} - \\left[ \\frac{M_{ynet} - M_{d2}}{\\lambda_{d2} - \\lambda_{d1}} \\right] (\\lambda_d - \\lambda_{d1}) \\le \\left[ 1 - 0.22 (\\frac{M_{crd}}{M_y})^{0.5} \\right] \\left( \\frac{M_{crd}}{M_y} \\right)^{0.5} M_y"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_{ne} = M_p - (M_p - M_y)\\frac{\\sqrt{M_y/M_{cre}} - 0.23}{0.37} \\le M_y"
+}
