@@ -1448,7 +1448,7 @@ $`\rho_\pm`$       ：감소계수
 
 $`\hat{\phi}`$        ：강도저항계수
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">       ：휨강도 저항계수
+$`\phi_b`$       ：휨강도 저항계수
 
 $`\phi_c`$       ：압축강도 저항계수
 
@@ -2948,7 +2948,7 @@ $`F_x`$ : 강재의 항복강도
 
 강도저항계수는 아래의 값을 사용한다.
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> = 0.90
+$`\phi_b`$ = 0.90
 
 ##### 4.4.3.1  유효폭법
 
@@ -3630,7 +3630,7 @@ $$
 
 $`F_x`$ : 3.3.1에 따라 산정한 강재의 설계항복강도
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> = 0.90
+$`\phi_b`$ = 0.90
 
 <img src="../../assets/86a41526a80309318ad665f19c312e0982697e05f920052d55df36f7b147bbb7.gif" alt="KCSC image"> : 4.4에 따라 산정한 압축좌굴을 고려한 각 도심축에 대한 설계휨강도
 
@@ -3974,7 +3974,7 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/980e466941e2ceedfdae65be711dea5fcc2749c05c419daa55e451036bda51b2.gif" alt="KCSC image"><img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">                        (4.7-4)
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">  = 0.90
+$`\phi_b`$  = 0.90
 
 여기서, $`R`$ : C형 또는 Z형 단면에 대하여 표 4.7-1에 따른 값
 
@@ -4030,7 +4030,7 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/980e466941e2ceedfdae65be711dea5fcc2749c05c419daa55e451036bda51b2.gif" alt="KCSC image"><img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">                        (4.7-6)
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">  = 0.90
+$`\phi_b`$  = 0.90
 
 여기서, $`R`$ : 관련 기준에 따른 시험으로 산정한 값
 

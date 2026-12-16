@@ -698,7 +698,7 @@ KS D 0210에 따라 제작한다.
 
 <img src="../../assets/a255b31cbc573db8976430a41bb055cda6c06d65ce7eb72597997b780d321043.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/db7bf5b44cd647da4a8f50a9bc4e2317fb1ca6e1809c9f26cae85af21211cf26.gif" alt="KCSC image"> = 시험편의 양단면에 대한 8개의 필릿 사이즈의 평균(mm)
+여기서, $`f^n`$ = 시험편의 양단면에 대한 8개의 필릿 사이즈의 평균(mm)
 
 <img src="../../assets/556cf3bec98378a07172d2a532a4909cdbb8e8b23f7bb07b117e5842afb58279.gif" alt="KCSC image"> = 필릿용접 4개의 용접길이 평균(mm)
 

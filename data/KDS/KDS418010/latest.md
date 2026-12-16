@@ -464,7 +464,7 @@ $$
 
 (1) 휨부재의 설계휨강도 <img src="../../assets/ebed8efac40deac06fb3a37d9dfcf4e8389bc539198d6e0cee12673a53e6a9e7.gif" alt="KCSC image">은 한계상태에서의 항복, 파단, 국부좌굴, 횡비틀림좌굴 중 작은 값을 사용한다.
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> = 0.75(파단), 0.90(기타 휨한계상태)
+$`\phi_b`$ = 0.75(파단), 0.90(기타 휨한계상태)
 
 #### 4.3.2 항복 및 파단
 

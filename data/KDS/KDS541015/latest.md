@@ -174,7 +174,7 @@ captured_blocks_sha256: "1180ed7a77090dbd4ecb38acf85d7f9d9473156bb71a997f2093630
 
 · <img src="../../assets/c3d7cd335550c634d5db8af8eda57336a83b39674cd047596c95335a25eb655e.gif" alt="KCSC image">  : 초기연도 연간편익(원)
 
-· <img src="../../assets/110d633114d6b6346171326b6002a9fd880e70ca3dd6f7bdae4660bba890d60d.gif" alt="KCSC image">    : 합성효율로서 수차효율(<img src="../../assets/2441b4e348af6c4cd93e98cbf2fcc519589f1e8efa8b65b8dcea8f79406cd79f.gif" alt="KCSC image">)과 발전기효율(<img src="../../assets/22be6ceb0c0b0e3454ca6e4fdd37f103429a84577febda76341e1f0f3b296182.gif" alt="KCSC image">)을 곱한 값
+· $`\eta`$    : 합성효율로서 수차효율(<img src="../../assets/2441b4e348af6c4cd93e98cbf2fcc519589f1e8efa8b65b8dcea8f79406cd79f.gif" alt="KCSC image">)과 발전기효율(<img src="../../assets/22be6ceb0c0b0e3454ca6e4fdd37f103429a84577febda76341e1f0f3b296182.gif" alt="KCSC image">)을 곱한 값
 
 · <img src="../../assets/243fbcb48ecfa3d52ee7fa8a1d5bc13a6b7f0b123f62cb185ea305bc6f21eaca.gif" alt="KCSC image">   : 물의 밀도(kg/m3)
 
@@ -832,7 +832,7 @@ $$
 
 바. 연평균 홍수조절 편익은 상기 식에 의해 산정되는 총 피해액을 댐 건설 전·후에 대해 각각 도출한 후, 댐 건설로 인한 빈도별 홍수피해 경감액을 전체 확률구간에 대하여 구함으로써 산정한다. 즉, 빈도별 홍수의 초과확률을 구간으로 나누고 구간별로 댐 건설 전·후의 피해액의 차에 홍수의 구간 발생확률을 곱하여 합산한다.
 
-사. 최종적으로 자산증가와 경제성장률을 고려한 연평균 홍수조절 편익은 식 (2.7-5)와 같은 배율계수($`\bar{R}`$)를 곱하여 산정한다. 배율계수는 소득성장률과 할인율이 같다고 가정하고 초기연도의 연간편익(<img src="../../assets/c3d7cd335550c634d5db8af8eda57336a83b39674cd047596c95335a25eb655e.gif" alt="KCSC image">)이 1인 경우의 연간균등편익(<img src="../../assets/86035045bfe232dd6c59af17a648b57d923e85975f574b05aa7e7c3f433dee44.gif" alt="KCSC image">)으로서 초기 연간편익의 배수이다.
+사. 최종적으로 자산증가와 경제성장률을 고려한 연평균 홍수조절 편익은 식 (2.7-5)와 같은 배율계수($`\bar{R}`$)를 곱하여 산정한다. 배율계수는 소득성장률과 할인율이 같다고 가정하고 초기연도의 연간편익(<img src="../../assets/c3d7cd335550c634d5db8af8eda57336a83b39674cd047596c95335a25eb655e.gif" alt="KCSC image">)이 1인 경우의 연간균등편익($`W_R`$)으로서 초기 연간편익의 배수이다.
 
 $$
 R = CRF \cdot \sum_{n=1}^L W_0 = CRF \cdot L \tag{2.7-5}

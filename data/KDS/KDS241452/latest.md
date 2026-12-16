@@ -194,41 +194,41 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·$`W_c`$    = 구체 중량(kN) (4.7.2.3)
 
-·<img src="../../assets/86035045bfe232dd6c59af17a648b57d923e85975f574b05aa7e7c3f433dee44.gif" alt="KCSC image">   = 연동암괴 중량(kN) (4.7.2.3)
+·$`W_R`$   = 연동암괴 중량(kN) (4.7.2.3)
 
-·<img src="../../assets/d837461797c6dd44ce1d0211f7eddeec6c735238d160766e605b70dca8786599.gif" alt="KCSC image">      = 설계지반면에서 기초의 횡방향 변위량 (4.8.3)
+·$`\mathfrak{y}`$      = 설계지반면에서 기초의 횡방향 변위량 (4.8.3)
 
-·<img src="../../assets/669ed5fad42588edc26d32239f8ce64c2ab1fd3dd61128aa07de19eec7754ac7.gif" alt="KCSC image">     = 기준 변위량 (4.8.3)
+·$`\mathfrak{y}_0`$     = 기준 변위량 (4.8.3)
 
 ·$`z`$      = 지표로부터 깊이(mm) (4.5.3.2)
 
 ·$`\beta`$     = 말뚝의 횡저항 특성치 (4.11.3)
 
-·<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">      = 상부구조의 설계에서 고려하여야 할 하부구조의 변위 (4.7.2.4)
+·$`\delta`$      = 상부구조의 설계에서 고려하여야 할 하부구조의 변위 (4.7.2.4)
 
-·<img src="../../assets/51f1ebfcd2f1beb492620a456c136919a6da8a9bd57d5426a4dc7f706a9810ac.gif" alt="KCSC image">     = 스프레이새들 설치 후 또는 주탑 완성 후에 생긴 크리프변위 (4.7.2.4)
+·$`\delta_c`$     = 스프레이새들 설치 후 또는 주탑 완성 후에 생긴 크리프변위 (4.7.2.4)
 
-·<img src="../../assets/fd329664ff0031f8083707d33221cd7fbb08321be7e8428afe8cbca4e9aad8ec.gif" alt="KCSC image">     = 지진하중에 의한 변위 (4.7.2.4)
+·$`\delta_E`$     = 지진하중에 의한 변위 (4.7.2.4)
 
-·<img src="../../assets/ac85b6ccf983005543590c2d94de2533ba93fbe60a8a8ae57f6b30951a9e3402.gif" alt="KCSC image">     = 앵커리지 스프레이포인트의 기준수평변위(mm) (4.7.2.4)
+·$`\delta_H`$     = 앵커리지 스프레이포인트의 기준수평변위(mm) (4.7.2.4)
 
-·<img src="../../assets/a52c2e4549dbc29b0c24f47b22cf0f718304b12f1556183913386eff3450cbec.gif" alt="KCSC image">     = 스프레이새들 설치 후 상시하중에 의한 탄성변위 (4.7.2.4)
+·$`\delta_s`$     = 스프레이새들 설치 후 상시하중에 의한 탄성변위 (4.7.2.4)
 
-·<img src="../../assets/110d633114d6b6346171326b6002a9fd880e70ca3dd6f7bdae4660bba890d60d.gif" alt="KCSC image">      = 무리말뚝 효율 (4.5.2)
+·$`\eta`$      = 무리말뚝 효율 (4.5.2)
 
 ·$`\mu`$     = 마찰계수 (4.6.2, 4.7.2.3)
 
-·<img src="../../assets/64ad3cb4ecba51d891f6ca25ae1b0dd17abf3e9aaf69edaaf9f870b0baaf072c.gif" alt="KCSC image">     = 지반 포아송비 (4.2.6.3)
+·$`v_s`$     = 지반 포아송비 (4.2.6.3)
 
-·<img src="../../assets/39494f1b911e71ee4901c3b353ff5fb8ae294c3252aae03941a1545948afba95.gif" alt="KCSC image">     = 선행압밀응력 (4.2.6.3)
+·$`\sigma'_p`$     = 선행압밀응력 (4.2.6.3)
 
-·<img src="../../assets/07e93815e3940c97ea080c5a7013daa81bc9f4231e0c1968aa1e16010aa73227.gif" alt="KCSC image">     = 흙의 내부마찰각 (4.2.4.3, 4.2.5, 4.2.6.2, 4.7.2.3)
+·$`\Phi`$     = 흙의 내부마찰각 (4.2.4.3, 4.2.5, 4.2.6.2, 4.7.2.3)
 
 ·$`\phi`$     = 저항계수 (4.3.4)
 
-·<img src="../../assets/5413a8ab341d693edcb4d5d739141309c57ee11e96e1a084c385eb07835a6c50.gif" alt="KCSC image">    = 저항수정계수 (4.3.4)
+·$`\phi_m`$    = 저항수정계수 (4.3.4)
 
-·<img src="../../assets/a69d2b55399a004b78b8e8fa972f1c9363020aa2c574c85ea73a68b575dbc80d.gif" alt="KCSC image">      = 터널 경사각(deg) (4.7.3.1)
+·$`\theta`$      = 터널 경사각(deg) (4.7.3.1)
 
 ## 2. 조사 및 계획
 
@@ -486,9 +486,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 실내시험 및 현장시험 등을 통해서 다음과 같은 값을 결정한다.
 
-(1)흙의 변형계수($`E_s`$), 전단탄성계수($`G_s`$), 포아송비(<img src="../../assets/64ad3cb4ecba51d891f6ca25ae1b0dd17abf3e9aaf69edaaf9f870b0baaf072c.gif" alt="KCSC image">)
+(1)흙의 변형계수($`E_s`$), 전단탄성계수($`G_s`$), 포아송비($`v_s`$)
 
-(2)점성토의 압밀정수(압축지수($`C_c`$), 재압축지수($`C_r`$), 2차압축지수($`C_a`$), 압밀계수($`C_v`$) 및 선행압밀응력(<img src="../../assets/39494f1b911e71ee4901c3b353ff5fb8ae294c3252aae03941a1545948afba95.gif" alt="KCSC image">))
+(2)점성토의 압밀정수(압축지수($`C_c`$), 재압축지수($`C_r`$), 2차압축지수($`C_a`$), 압밀계수($`C_v`$) 및 선행압밀응력($`\sigma'_p`$))
 
 (3) 내진설계를 위한 지반의 압축파속도(<img src="../../assets/7d2c61c741dc2ab438ea02e25eb8feb3e8ec26ea30f8775bd0f4d44109eab3ca.gif" alt="KCSC image">), 전단파 속도($`V_s`$)
 
@@ -574,17 +574,17 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (5)기초에 사용하는 콘크리트부재와 강부재는 각각 KDS 24 14 22에 규정된 재료계수, KDS 24 14 32에 규정된 저항계수를 적용하여 설계강도를 산정한다.
 
-<table><caption>표 4.3-1  얕은기초의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="3"> 방법 / 흙 / 조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="7"> 저항력 </td> <td rowspan="7"> <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> </td> <td> 이론적방법(Munfakh et al., 2001), 점성토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, CPT 사용 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, SPT 사용 </td> <td> 0.45 </td></tr><tr> <td> 반경험적방법(Meyerhof, 1957), 모든 지반 </td> <td> 0.45 </td></tr><tr> <td> 암반위에 설치된 기초 </td> <td> 0.45 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화암 </td> <td> 0.44 </td></tr><tr> <td rowspan="6"> 활동 </td> <td rowspan="4"> <img src="../../assets/606044abd1a73208e499a3916f93d940d41fd491dc13c9fa253327910199c42d.gif" alt="KCSC image"> </td> <td> 평판재하시험 </td> <td> 0.55 </td></tr><tr> <td> 사질토 위에 설치된 프리캐스트 콘크리트 </td> <td> 0.90 </td></tr><tr> <td> 사질토 위에 설치된 현장타설 콘크리트 </td> <td> 0.80 </td></tr><tr> <td> 점성토 위에 설치된 프리캐스트 콘크리트 또는 현장타설 콘크리트 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> <img src="../../assets/a328b3fcaed52accab54e1e405abbab6d3ae688304384b3c3ef6b02a0702cb34.gif" alt="KCSC image"> </td> <td> 흙 위에 흙이 존재하는 경우 </td> <td> 0.90 </td></tr><tr> <td> 활동에 저항하는 수동토압 </td> <td> 0.50 </td></tr></tbody></table>
+<table><caption>표 4.3-1  얕은기초의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="3"> 방법 / 흙 / 조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="7"> 저항력 </td> <td rowspan="7"> <code>\phi_b</code> </td> <td> 이론적방법(Munfakh et al., 2001), 점성토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, CPT 사용 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, SPT 사용 </td> <td> 0.45 </td></tr><tr> <td> 반경험적방법(Meyerhof, 1957), 모든 지반 </td> <td> 0.45 </td></tr><tr> <td> 암반위에 설치된 기초 </td> <td> 0.45 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화암 </td> <td> 0.44 </td></tr><tr> <td rowspan="6"> 활동 </td> <td rowspan="4"> <code>\phi_y</code> </td> <td> 평판재하시험 </td> <td> 0.55 </td></tr><tr> <td> 사질토 위에 설치된 프리캐스트 콘크리트 </td> <td> 0.90 </td></tr><tr> <td> 사질토 위에 설치된 현장타설 콘크리트 </td> <td> 0.80 </td></tr><tr> <td> 점성토 위에 설치된 프리캐스트 콘크리트 또는 현장타설 콘크리트 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> <code>\phi_{cp}</code> </td> <td> 흙 위에 흙이 존재하는 경우 </td> <td> 0.90 </td></tr><tr> <td> 활동에 저항하는 수동토압 </td> <td> 0.50 </td></tr></tbody></table>
 
-<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="2"> 조건 / 저항력 결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="5"> 외말뚝의  축방향  압축저항- 동역학적  해석법과  동재하시험, <img src="../../assets/9db85e01f27ea2d6e8853faec049fe7754b3e9ffb1d4a715a9206aabea9ac372.gif" alt="KCSC image"> </td> <td> 정재하시험에 의해 타입관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로써 항타관리를 수행함. </td> <td> 표 4.3-2a 참조 </td></tr><tr> <td> 교각 당 한개 이상 또는 표 4.3-2b에서 제시된 횟수 이상의 말뚝에 대해서 초기 항타 시 동재하시험의 결과를 신호분석해석을 이용하여 항타관리기준을 설정한 경우. 잔여 말뚝은 상기 설정된 항타관리기준이나 동재하시험으로 항타관리를 수행함. </td> <td> 0.65 </td></tr><tr> <td> 말뚝의 응력파 측정 없이 파동방정식해석 </td> <td> 0.40 </td></tr><tr> <td> FHWA 수정 Gates 공식 </td> <td> 0.40 </td></tr><tr> <td> Engineering New Record 공식 </td> <td> 0.10 </td></tr></tbody></table>
+<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="2"> 조건 / 저항력 결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="5"> 외말뚝의  축방향  압축저항- 동역학적  해석법과  동재하시험, <code>\phi_{dyn}</code> </td> <td> 정재하시험에 의해 타입관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로써 항타관리를 수행함. </td> <td> 표 4.3-2a 참조 </td></tr><tr> <td> 교각 당 한개 이상 또는 표 4.3-2b에서 제시된 횟수 이상의 말뚝에 대해서 초기 항타 시 동재하시험의 결과를 신호분석해석을 이용하여 항타관리기준을 설정한 경우. 잔여 말뚝은 상기 설정된 항타관리기준이나 동재하시험으로 항타관리를 수행함. </td> <td> 0.65 </td></tr><tr> <td> 말뚝의 응력파 측정 없이 파동방정식해석 </td> <td> 0.40 </td></tr><tr> <td> FHWA 수정 Gates 공식 </td> <td> 0.40 </td></tr><tr> <td> Engineering New Record 공식 </td> <td> 0.10 </td></tr></tbody></table>
 
-<table><caption>표 4.3-2a  현장에서 수행하는 정재하시험 횟수와 저항계수의 관계(Paikowsky 등, 2004)</caption><tbody><tr> <td rowspan="3"> 현장 정재하시험 수행 횟수 </td> <td colspan="3"> 저항계수, <img src="../../assets/c82c7cd880e1ca1561d8e8ee3ef81c39f36c3a77bb37f8badf0a9cb3ac153382.gif" alt="KCSC image"> </td></tr><tr> <td colspan="3"> 현장 변동성 </td></tr><tr> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 1 </td> <td> 0.80 </td> <td> 0.70 </td> <td> 0.55 </td></tr><tr> <td> 2 </td> <td> 0.90 </td> <td> 0.75 </td> <td> 0.65 </td></tr><tr> <td> 3 </td> <td> 0.90 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> ≥4 </td> <td> 0.90 </td> <td> 0.90 </td> <td> 0.80 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt; 25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
+<table><caption>표 4.3-2a  현장에서 수행하는 정재하시험 횟수와 저항계수의 관계(Paikowsky 등, 2004)</caption><tbody><tr> <td rowspan="3"> 현장 정재하시험 수행 횟수 </td> <td colspan="3"> 저항계수, <code>\hat{\phi}</code> </td></tr><tr> <td colspan="3"> 현장 변동성 </td></tr><tr> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 1 </td> <td> 0.80 </td> <td> 0.70 </td> <td> 0.55 </td></tr><tr> <td> 2 </td> <td> 0.90 </td> <td> 0.75 </td> <td> 0.65 </td></tr><tr> <td> 3 </td> <td> 0.90 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> ≥4 </td> <td> 0.90 </td> <td> 0.90 </td> <td> 0.80 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt; 25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
 
 <table><caption>표 4.3-2b  현장에서 수행하여야 하는 동재하시험 횟수(Paikowsky 등, 2004)</caption><tbody><tr> <td> 현장 변동성 </td> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 현장내의 말뚝 수 </td> <td colspan="3"> 신호분석해석을 포함한 동재하시험 수행 횟수(초기 항타 시) </td></tr><tr> <td> ≤15 </td> <td> 3 </td> <td> 4 </td> <td> 6 </td></tr><tr> <td> 16∼25 </td> <td> 3 </td> <td> 5 </td> <td> 8 </td></tr><tr> <td> 26∼50 </td> <td> 4 </td> <td> 6 </td> <td> 9 </td></tr><tr> <td> 51∼100 </td> <td> 4 </td> <td> 7 </td> <td> 10 </td></tr><tr> <td> 101∼500 </td> <td> 4 </td> <td> 7 </td> <td> 12 </td></tr><tr> <td> &gt;500 </td> <td> 4 </td> <td> 7 </td> <td> 12 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt;25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
 
-<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수(계속)</caption><tbody><tr> <td colspan="2"> 조건 / 저항력결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="3"> 외말뚝의 축방향 압축저항력 정역학적 해석법과  정재하시험, <img src="../../assets/071a7675f4e74e9b62048837fa6fae602e62f41860593ac028952638d62d126a.gif" alt="KCSC image"> </td> <td> 주면마찰력과 선단지지력 : 점성토와 혼합토 α방법(Tomlinson, 1987; Skempton, 1951) β방법(Esrig &amp; Kirby, 1979; Skempton, 1951) λ방법(Vijayvergiya &amp; Focht, 1972; Skempton, 1951) 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td>   0.35 0.25 0.40   0.37   0.35 </td></tr><tr> <td> 주면마찰력과 선단지지력 : 사질토 Nordlund/Thurman 방법(Hannigan 등, 2005) SPT 방법(Meyerhof) SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td> 0.45 0.30 0.38     0.29   </td></tr><tr> <td> CPT 방법(Schmertmann) 암반에 선단근입된 경우 (캐나다지반공학회, 1985) </td> <td> 0.50 0.45   </td></tr><tr> <td> 블록파괴, <img src="../../assets/964426b05477c00a6fa1cf221d183afa54233642997383fc3afd1586461bae1d.gif" alt="KCSC image"> </td> <td> 점성토 </td> <td> 0.60 </td></tr><tr> <td> 외말뚝의 인발저항력, <img src="../../assets/57e096d07f627e96a9bd7b9723a54af1f40c49660fa728e3f719e6518f33d7b6.gif" alt="KCSC image"> </td> <td> Nordlund 방법 α방법 β방법 λ방법 SPT 방법 CPT 방법 재하시험 </td> <td> 0.35 0.25 0.20 0.30 0.25 0.40 0.60 </td></tr><tr> <td> 무리말뚝의 인발저항력, <img src="../../assets/7eb933c29ca43b1d43c27cfbfc587c011f85d4d4b9f8e4ff1974fecd035585f7.gif" alt="KCSC image"> </td> <td> 사질토와 점성토 </td> <td> 0.50 </td></tr><tr> <td> 외말뚝 또는 무리말뚝의 횡방향 저항 </td> <td> 모든 토질과 암반 </td> <td> 1.0 </td></tr><tr> <td> 구조한계상태 </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr><tr> <td> 말뚝의 항타 관입성 분석, <img src="../../assets/75e65eff3fc41f55a224dcc70306ae46ffa5632789d5b00bed30b78131834241.gif" alt="KCSC image"> </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr></tbody></table>
+<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수(계속)</caption><tbody><tr> <td colspan="2"> 조건 / 저항력결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="3"> 외말뚝의 축방향 압축저항력 정역학적 해석법과  정재하시험, <code>\phi_{stat}</code> </td> <td> 주면마찰력과 선단지지력 : 점성토와 혼합토 α방법(Tomlinson, 1987; Skempton, 1951) β방법(Esrig &amp; Kirby, 1979; Skempton, 1951) λ방법(Vijayvergiya &amp; Focht, 1972; Skempton, 1951) 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td>   0.35 0.25 0.40   0.37   0.35 </td></tr><tr> <td> 주면마찰력과 선단지지력 : 사질토 Nordlund/Thurman 방법(Hannigan 등, 2005) SPT 방법(Meyerhof) SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td> 0.45 0.30 0.38     0.29   </td></tr><tr> <td> CPT 방법(Schmertmann) 암반에 선단근입된 경우 (캐나다지반공학회, 1985) </td> <td> 0.50 0.45   </td></tr><tr> <td> 블록파괴, <code>\phi_w</code> </td> <td> 점성토 </td> <td> 0.60 </td></tr><tr> <td> 외말뚝의 인발저항력, <code>\phi_{up}</code> </td> <td> Nordlund 방법 α방법 β방법 λ방법 SPT 방법 CPT 방법 재하시험 </td> <td> 0.35 0.25 0.20 0.30 0.25 0.40 0.60 </td></tr><tr> <td> 무리말뚝의 인발저항력, <code>\phi_{u_A}</code> </td> <td> 사질토와 점성토 </td> <td> 0.50 </td></tr><tr> <td> 외말뚝 또는 무리말뚝의 횡방향 저항 </td> <td> 모든 토질과 암반 </td> <td> 1.0 </td></tr><tr> <td> 구조한계상태 </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr><tr> <td> 말뚝의 항타 관입성 분석, <code>\phi_{da}</code> </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr></tbody></table>
 
-<table><caption>표 4.3-3  축하중을 받는 현장타설말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="4"> 방법/흙/조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="10"> 외말뚝의 축방향 압축저항, <img src="../../assets/071a7675f4e74e9b62048837fa6fae602e62f41860593ac028952638d62d126a.gif" alt="KCSC image"> </td> <td colspan="2"> 점성토의 주면마찰력 </td> <td> α방법(O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 점성토의 선단지지력 </td> <td> 전응력(O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese, 1999) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 사질토의 주면마찰력 </td> <td> β방법(O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese, 1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 사질토의 선단지지력 </td> <td> O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2"> IGM1)의 주면마찰력 </td> <td> O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese(1999) </td> <td> 0.60 </td></tr><tr> <td colspan="2"> IGM1)의 선단저항력 </td> <td> O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese(1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 암반의 주면마찰력 </td> <td> Horvath and Kenney(1979)  O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese(1999) Carter and Kulhawy(1988) Williams 등(1980) NAVFAC(1982) Horvath(1982) 캐나다지반공학회(1992) </td> <td> 0.55 0.55 0.50 0.70 0.34 0.33 0.33 </td></tr><tr> <td colspan="2"> 암반의 선단저항력 </td> <td> 캐나다지반공학회(1985) 프레셔미터 시험법(캐나다지반공학회, 1985) O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2" rowspan="2"> 암반의 주면마찰력과 선단저항력 </td> <td> Carter and Kulhawy(1988) </td> <td> 0.70 </td></tr><tr> <td> AASHTO(1996) </td> <td> 0.51 </td></tr><tr> <td> 블록파괴, <img src="../../assets/964426b05477c00a6fa1cf221d183afa54233642997383fc3afd1586461bae1d.gif" alt="KCSC image"> </td> <td colspan="3"> 점성토 </td> <td> 0.55 </td></tr><tr> <td rowspan="3"> 외말뚝의 인발저항력, <img src="../../assets/57e096d07f627e96a9bd7b9723a54af1f40c49660fa728e3f719e6518f33d7b6.gif" alt="KCSC image"> </td> <td colspan="2"> 점성토 </td> <td> α방법(O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese, 1999) </td> <td> 0.35 </td></tr><tr> <td colspan="2"> 사질토 </td> <td> β방법(O<img src="../../assets/7a2e19734dc58e3c4cb086ae89f8c0051de4d2d90651d0d0b486faeeee62ba58.gif" alt="KCSC image">Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 암반 </td> <td> Horvath &amp; Kenney(1979) Carter &amp; Kulhawy(1988) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 무리말뚝의 인발저항력, <img src="../../assets/7eb933c29ca43b1d43c27cfbfc587c011f85d4d4b9f8e4ff1974fecd035585f7.gif" alt="KCSC image"> </td> <td colspan="2"> 사질토와 점성토 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 외말뚝 또는 무리 말뚝의 횡방향저항 </td> <td colspan="2"> 모든 재료 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 정재하시험(압축), <img src="../../assets/454f4c99b58ed06b0e4593ccc1717df2ad8a1f15dadbc0c2338d348e5cdbe9bb.gif" alt="KCSC image"> </td> <td colspan="2"> 모든 재료 </td> <td> 표 4.3-2a 참조(다만, 0.7보다 크지 않아야 함) </td></tr><tr> <td colspan="2"> 정재하시험(인발), <img src="../../assets/fb1aadedab74f9e89508f4f2c0bbfb80ca307a90187c0a7257b82c194d7d3e74.gif" alt="KCSC image"> </td> <td colspan="2"> 모든 재료 </td> <td> 0.60 </td></tr><tr> <td colspan="5"> 주 1) IGM(intermediate geomaterials) : 토사와 암반의 중간에 있는 지반으로서, 중간토라 불리우며 국내에서는 자갈지반, 풍화토지반 등이 포함될 수 있다(O’Neill &amp; Reese, 1999). </td></tr></tbody></table>
+<table><caption>표 4.3-3  축하중을 받는 현장타설말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="4"> 방법/흙/조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="10"> 외말뚝의 축방향 압축저항, <code>\phi_{stat}</code> </td> <td colspan="2"> 점성토의 주면마찰력 </td> <td> α방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 점성토의 선단지지력 </td> <td> 전응력(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 사질토의 주면마찰력 </td> <td> β방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 사질토의 선단지지력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2"> IGM1)의 주면마찰력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.60 </td></tr><tr> <td colspan="2"> IGM1)의 선단저항력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 암반의 주면마찰력 </td> <td> Horvath and Kenney(1979)  O<code>,</code>Neill and Reese(1999) Carter and Kulhawy(1988) Williams 등(1980) NAVFAC(1982) Horvath(1982) 캐나다지반공학회(1992) </td> <td> 0.55 0.55 0.50 0.70 0.34 0.33 0.33 </td></tr><tr> <td colspan="2"> 암반의 선단저항력 </td> <td> 캐나다지반공학회(1985) 프레셔미터 시험법(캐나다지반공학회, 1985) O<code>,</code>Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2" rowspan="2"> 암반의 주면마찰력과 선단저항력 </td> <td> Carter and Kulhawy(1988) </td> <td> 0.70 </td></tr><tr> <td> AASHTO(1996) </td> <td> 0.51 </td></tr><tr> <td> 블록파괴, <code>\phi_w</code> </td> <td colspan="3"> 점성토 </td> <td> 0.55 </td></tr><tr> <td rowspan="3"> 외말뚝의 인발저항력, <code>\phi_{up}</code> </td> <td colspan="2"> 점성토 </td> <td> α방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.35 </td></tr><tr> <td colspan="2"> 사질토 </td> <td> β방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 암반 </td> <td> Horvath &amp; Kenney(1979) Carter &amp; Kulhawy(1988) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 무리말뚝의 인발저항력, <code>\phi_{u_A}</code> </td> <td colspan="2"> 사질토와 점성토 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 외말뚝 또는 무리 말뚝의 횡방향저항 </td> <td colspan="2"> 모든 재료 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 정재하시험(압축), <code>\phi_{load}</code> </td> <td colspan="2"> 모든 재료 </td> <td> 표 4.3-2a 참조(다만, 0.7보다 크지 않아야 함) </td></tr><tr> <td colspan="2"> 정재하시험(인발), <code>\phi_{upload}</code> </td> <td colspan="2"> 모든 재료 </td> <td> 0.60 </td></tr><tr> <td colspan="5"> 주 1) IGM(intermediate geomaterials) : 토사와 암반의 중간에 있는 지반으로서, 중간토라 불리우며 국내에서는 자갈지반, 풍화토지반 등이 포함될 수 있다(O’Neill &amp; Reese, 1999). </td></tr></tbody></table>
 
 #### 4.3.5 극단상황한계상태
 
@@ -968,7 +968,7 @@ $$
 H_u = c A' + V \tan \Phi \tag{4.7-1}
 $$
 
-여기서, $`H_u`$는 기초의 활동저항력(kN), $`c`$는 기초지반의 점착력(kN/m2), <img src="../../assets/07e93815e3940c97ea080c5a7013daa81bc9f4231e0c1968aa1e16010aa73227.gif" alt="KCSC image">는 기초지반의 내부마찰각(deg), <img src="../../assets/8da5ab2d868718ca5ec4d69cd2680d9b2fbeab8a6df4619d7599f969c6a0c5fd.gif" alt="KCSC image">은 작용하중상태에 의한 접지면적(m2), $`V`$는 기초저면에 작용하는 축력(kN)을 의미한다.
+여기서, $`H_u`$는 기초의 활동저항력(kN), $`c`$는 기초지반의 점착력(kN/m2), $`\Phi`$는 기초지반의 내부마찰각(deg), <img src="../../assets/8da5ab2d868718ca5ec4d69cd2680d9b2fbeab8a6df4619d7599f969c6a0c5fd.gif" alt="KCSC image">은 작용하중상태에 의한 접지면적(m2), $`V`$는 기초저면에 작용하는 축력(kN)을 의미한다.
 
 (5) 앵커리지에 작용하는 토압은 굴착지반의 토질과 굴착경사, 되메움 흙의 성질과 되메움의 상태 등을 평가하여 산정하며 이때 수동저항을 고려할 수 있다.
 
@@ -990,7 +990,7 @@ $$
 
 여기서,
 
-<img src="../../assets/ac85b6ccf983005543590c2d94de2533ba93fbe60a8a8ae57f6b30951a9e3402.gif" alt="KCSC image">     = 앵커리지 스프레이포인트의 기준수평변위(mm)
+$`\delta_H`$     = 앵커리지 스프레이포인트의 기준수평변위(mm)
 
 $`i`$      = 중앙지간의 길이(m)
 
@@ -1000,11 +1000,11 @@ $$
 
 여기서,
 
-<img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">      = 상부구조의 설계에서 고려하여야 할 스프레이포인트의 변위
+$`\delta`$      = 상부구조의 설계에서 고려하여야 할 스프레이포인트의 변위
 
-<img src="../../assets/a52c2e4549dbc29b0c24f47b22cf0f718304b12f1556183913386eff3450cbec.gif" alt="KCSC image">     = 스프레이새들 설치 후에 작용하는 하중에 의한 탄성변위(표 4.7-1)
+$`\delta_s`$     = 스프레이새들 설치 후에 작용하는 하중에 의한 탄성변위(표 4.7-1)
 
-<img src="../../assets/fd329664ff0031f8083707d33221cd7fbb08321be7e8428afe8cbca4e9aad8ec.gif" alt="KCSC image">     = 지진하중에 의한 변위
+$`\delta_E`$     = 지진하중에 의한 변위
 
 <img src="../../assets/542031157659c36701c96620fa1c49339adf95821646b07527127cbe8ac890d5.gif" alt="KCSC image">     = 스프레이새들 설치 후에 생긴 크리프변위
 
@@ -1058,7 +1058,7 @@ $`H_i`$     =터널앵커부의 활동저항력(kN)
 
 $`W_c`$     =구체 중량(kN)
 
-<img src="../../assets/86035045bfe232dd6c59af17a648b57d923e85975f574b05aa7e7c3f433dee44.gif" alt="KCSC image">    =연동암괴 중량(kN)
+$`W_R`$    =연동암괴 중량(kN)
 
 $`\mu`$      =평균 마찰계수
 
@@ -1066,7 +1066,7 @@ $`c`$      =지반의 점착력(kN/m2)
 
 $`A`$      =앵커리지 주면적(m2)
 
-<img src="../../assets/a69d2b55399a004b78b8e8fa972f1c9363020aa2c574c85ea73a68b575dbc80d.gif" alt="KCSC image">      =터널 경사각(deg)
+$`\theta`$      =터널 경사각(deg)
 
 다만, 점착저항력을 제외할 경우 식 (4.7-5)에 의해 산정한다.
 

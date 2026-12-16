@@ -532,7 +532,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/19538711b7d50e079df658fd137c549c21055c8fba9a5b1bfe6ee0c5a70ee82f.gif" alt="KCSC image"> : <img src="../../assets/92cfeb012cb3e79b1bf36ea5de280cf986ce78e25a358b5fd0f2b5118a5b3a4f.gif" alt="KCSC image">축에 대한 좌굴응력, MPa
 
-● <img src="../../assets/f05f827dee33a0c81a98e420051b95d396233e26987197dff66bc81ea287955d.gif" alt="KCSC image"> : <img src="../../assets/d837461797c6dd44ce1d0211f7eddeec6c735238d160766e605b70dca8786599.gif" alt="KCSC image">축에 대한 좌굴응력, MPa
+● <img src="../../assets/f05f827dee33a0c81a98e420051b95d396233e26987197dff66bc81ea287955d.gif" alt="KCSC image"> : $`\mathfrak{y}`$축에 대한 좌굴응력, MPa
 
 ● <img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image"> : 비틀림좌굴응력, MPa
 
@@ -552,7 +552,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`\hat{\phi}`$ : 저항계수
 
-● <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> : 휨강도 저항계수
+● $`\phi_b`$ : 휨강도 저항계수
 
 ● $`\phi_c`$ : 중심 축하중을 받는 압축재의 저항계수
 
@@ -1964,7 +1964,7 @@ $`r_x`$, $`r_y`$: 도심주축에 대한 단면의 단면2차반경 (단, 1축 �
 
 ##### 4.5.1.1 공칭휨강도
 
-(1) 설계휨강도는 전체 보강 또는 부분 보강 압축플랜지의 경우, <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">= 0.9로 적용한다. 비구속판 압축플랜지 단면은 <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> = 0.85를 적용한다. 공칭휨강도, $`M_n`$은 유효단면에서의 초기항복강도, ① 또는 비탄성보유강도, ②)를 기초로 해서 산정한다.
+(1) 설계휨강도는 전체 보강 또는 부분 보강 압축플랜지의 경우, $`\phi_b`$= 0.9로 적용한다. 비구속판 압축플랜지 단면은 $`\phi_b`$ = 0.85를 적용한다. 공칭휨강도, $`M_n`$은 유효단면에서의 초기항복강도, ① 또는 비탄성보유강도, ②)를 기초로 해서 산정한다.
 
 ① 단면의 초기항복에 따라 단면강도로 기초로 하는 유효항복모멘트, $`M_n`$은 다음 식에 의해 산정한다.
 
@@ -2108,7 +2108,7 @@ $`C`$ : 항복강도 대 유효비례한계강도의 비(= <img src="../../asset
 
 ##### 4.5.1.2 횡좌굴강도
 
-(1) 횡좌굴을 받는 2축 또는 1축 대칭단면의 경우, 횡방향 비지지 부재의 설계휨강도 <img src="../../assets/ebed8efac40deac06fb3a37d9dfcf4e8389bc539198d6e0cee12673a53e6a9e7.gif" alt="KCSC image">은 <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> = 0.85와 다음 식의 $`M_n`$을 적용하여 산정한다. 이 절의 규정은 H 단면, I 단면, Z 단면, ㄷ 단면과 다른 1축 대칭 휨부재 단면에 적용한다. 다른 방식으로 단면의 횡지지가 확보되는 비가새 압축플랜지에는 이 절의 규정을 적용하지 않는다.
+(1) 횡좌굴을 받는 2축 또는 1축 대칭단면의 경우, 횡방향 비지지 부재의 설계휨강도 <img src="../../assets/ebed8efac40deac06fb3a37d9dfcf4e8389bc539198d6e0cee12673a53e6a9e7.gif" alt="KCSC image">은 $`\phi_b`$ = 0.85와 다음 식의 $`M_n`$을 적용하여 산정한다. 이 절의 규정은 H 단면, I 단면, Z 단면, ㄷ 단면과 다른 1축 대칭 휨부재 단면에 적용한다. 다른 방식으로 단면의 횡지지가 확보되는 비가새 압축플랜지에는 이 절의 규정을 적용하지 않는다.
 
 $$
 M_n = S_c (M_c / S_f) \tag{4.5-15}
@@ -2256,7 +2256,7 @@ $$
 0\cdot 6 \frac{M_u}{\phi_b M_n} + \frac{V_u}{\phi_v V_n} \le 1.3 \tag{4.5-28}
 $$
 
-여기서, <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> : 휨저항계수(4.5.1)
+여기서, $`\phi_b`$ : 휨저항계수(4.5.1)
 
 <img src="../../assets/5456451268774dac9542542fc5a07cdc17a44ddbc7e2981c0ed0870e6e3a0d48.gif" alt="KCSC image"> : 전단저항계수(4.5.2)
 
@@ -2386,7 +2386,7 @@ $$
 
 예외) 폭두께비 <img src="../../assets/35b7e8a8623d55fce972ec7909fc5ef56c67beb61a5f4d6f12561775d324764c.gif" alt="KCSC image"> 와 <img src="../../assets/be1013ac60e5cfe39821dec1f19ecaebc2ca69f22d20cc25b829d7122a9c6d97.gif" alt="KCSC image"> 의 경우, 공칭집중하중 또는 반력은 4.5.4에 따라 산정한다.
 
-여기서, <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> : 휨저항계수(4.5.1)
+여기서, $`\phi_b`$ : 휨저항계수(4.5.1)
 
 <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 웨브크리플링에 대한 저항계수(4.5.4)
 
@@ -2442,7 +2442,7 @@ $`P_{n0}`$ : $`F_n`$과 $`F_x`$가 동일하다는 조건하에 4.4.2에 따라 
 
 = <img src="../../assets/3861b5629f534a927d146ce456e402adf6dcb174f339471956b83ef2a5878e50.gif" alt="KCSC image">             (4.6-4)
 
-<img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> : 휨강도저항계수
+$`\phi_b`$ : 휨강도저항계수
 
 0.9(보강 또는 부분보강 압축플랜지를 갖는 보 단면의 경우)
 

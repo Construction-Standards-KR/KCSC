@@ -576,7 +576,7 @@ CPT 방법 (Schmertmann)
 </tr>
 <tr>
 <td>
-외말뚝의 인발저항력, <img src="../../assets/856d2fb8fd5c8cdb7b381ab1906c2631233ecd89b9117d497846c560021e7050.gif" alt="KCSC image"><img src="../../assets/57e096d07f627e96a9bd7b9723a54af1f40c49660fa728e3f719e6518f33d7b6.gif" alt="KCSC image"></td>
+외말뚝의 인발저항력, <img src="../../assets/856d2fb8fd5c8cdb7b381ab1906c2631233ecd89b9117d497846c560021e7050.gif" alt="KCSC image"><code>\phi_{up}</code></td>
 <td>
 Nordlund 방법
 <code>\alpha</code> 방법
@@ -729,7 +729,7 @@ AASHTO(1996)</td>
 </tr>
 <tr>
 <td rowspan="3">
-외말뚝의 인발저항력, <img src="../../assets/80405081bf681f1e75ee9ce85db84821e88c78b4a3c9a70eb1f447748548278e.gif" alt="KCSC image"><img src="../../assets/57e096d07f627e96a9bd7b9723a54af1f40c49660fa728e3f719e6518f33d7b6.gif" alt="KCSC image"></td>
+외말뚝의 인발저항력, <img src="../../assets/80405081bf681f1e75ee9ce85db84821e88c78b4a3c9a70eb1f447748548278e.gif" alt="KCSC image"><code>\phi_{up}</code></td>
 <td>
 점성토</td>
 <td>
@@ -4736,7 +4736,7 @@ $$
 Q_R = \phi Q_n = \phi_{ug} Q_{ug} \tag{3.3-23}
 $$
 
-여기서, <img src="../../assets/7eb933c29ca43b1d43c27cfbfc587c011f85d4d4b9f8e4ff1974fecd035585f7.gif" alt="KCSC image"> = 표 3.1-2에 규정된 저항계수
+여기서, $`\phi_{u_A}`$ = 표 3.1-2에 규정된 저항계수
 
 <img src="../../assets/911b1a8f59e21ff994a8d8c4e8f287ce4aee561998be183ccb2839cd3cb3d2d7.gif" alt="KCSC image"> = 무리말뚝의 공칭 인발저항력 (N)
 

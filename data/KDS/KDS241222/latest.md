@@ -68,9 +68,9 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`A`$            =흐름방향으로 구조물이 투영된 단위 길이 당 면적(원형파일인 경우 : 파일 직경$`D`$) (4.9.4)
 
-·<img src="../../assets/fdb302678d7aba1034a44b4ef9aef63175293b1356c787c7e68fdde060690709.gif" alt="KCSC image">       =한 방향 일일트럭교통량의 설계수명기간 동안 평균값 (4.3.3.1)
+·$`ADTT`$       =한 방향 일일트럭교통량의 설계수명기간 동안 평균값 (4.3.3.1)
 
-·<img src="../../assets/dc711a7683e07abab82c5c82fb726843dafa0447469a0d6c8487d557b413ede6.gif" alt="KCSC image">      =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값 (4.3.3.1)
+·$`ADTT_{SL}`$      =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값 (4.3.3.1)
 
 ·$`B`$            =선박의 폭(<img src="../../assets/8f9f5b9a48bc4799578a14307f898eb71846764a978f9763393c8bd19d506fd2.gif" alt="KCSC image">) (4.17.3.5)
 
@@ -204,13 +204,13 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`\beta`$            =파향이 구조물의 법선과 이루는 각(angle) (4.9.3.1)
 
-·<img src="../../assets/51f1ebfcd2f1beb492620a456c136919a6da8a9bd57d5426a4dc7f706a9810ac.gif" alt="KCSC image">            =케이블의 새그 (4.19.2)
+·$`\delta_c`$            =케이블의 새그 (4.19.2)
 
 ·<img src="../../assets/9f75acfbf2ac7f0a53b8a5f9d7560d9db04a6e76f81c6feda115c8af39f5dc71.gif" alt="KCSC image">            =교축방향의 탑정변위 (4.19.1)
 
 ·<img src="../../assets/e087066ce5cfe748ac9439db9f9a5870d708721a7933b36092eae893cd32bd90.gif" alt="KCSC image">            =파압의 작용높이 (4.9.3.1)
 
-·<img src="../../assets/a69d2b55399a004b78b8e8fa972f1c9363020aa2c574c85ea73a68b575dbc80d.gif" alt="KCSC image">            =주탑 기면의 회전변위 (4.14), 항로의 꺾임 혹은 곡선영역의 회전각(°) (4.17.3.5)
+·$`\theta`$            =주탑 기면의 회전변위 (4.14), 항로의 꺾임 혹은 곡선영역의 회전각(°) (4.17.3.5)
 
 ·$`\rho`$            =물의 밀도 (4.9.3.1, 4.9.4)
 
@@ -416,9 +416,9 @@ $$
 
 여기서,
 
-<img src="../../assets/fdb302678d7aba1034a44b4ef9aef63175293b1356c787c7e68fdde060690709.gif" alt="KCSC image">   =한 방향 일일트럭교통량의 설계수명기간 동안 평균값
+$`ADTT`$   =한 방향 일일트럭교통량의 설계수명기간 동안 평균값
 
-<img src="../../assets/dc711a7683e07abab82c5c82fb726843dafa0447469a0d6c8487d557b413ede6.gif" alt="KCSC image"> =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값
+$`ADTT_{SL}`$ =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값
 
 <img src="../../assets/70ef035fa69cfaab3a41819959ba994194a0818ff6b7864dee6b9d5d9dc7f778.gif" alt="KCSC image">     = 한 차로에서의 트럭교통량 비율(표 4.3-5)
 
@@ -566,7 +566,7 @@ $`V`$      =직각방향으로 구조물의 단위 길이 당 체적
 
 <img src="../../assets/50128ed3d4646c78d131172e37548c412a1e58c74f54577bb91fd51e2e05b265.gif" alt="KCSC image">    =물입자의 가속도
 
-파랑이 파일기초의 지지파일에 작용할 때 수면 높이에 따른 파력분포는 다음의 그림 4.9-2와 같다. 식 (4.9-10)을 바닥부터 파랑 자유수면 <img src="../../assets/110d633114d6b6346171326b6002a9fd880e70ca3dd6f7bdae4660bba890d60d.gif" alt="KCSC image">까지 적분하면 식 (4.9-11)과 같이 파일 전체에 작용하는 파력이 산정된다.
+파랑이 파일기초의 지지파일에 작용할 때 수면 높이에 따른 파력분포는 다음의 그림 4.9-2와 같다. 식 (4.9-10)을 바닥부터 파랑 자유수면 $`\eta`$까지 적분하면 식 (4.9-11)과 같이 파일 전체에 작용하는 파력이 산정된다.
 
 $$
 F_P = \int_{-h}^\eta f_D dz + \int_{-h}^\eta f_I dz = F_D + F_I \tag{4.9-11}
@@ -898,7 +898,7 @@ $$
 
 여기서,
 
-<img src="../../assets/a69d2b55399a004b78b8e8fa972f1c9363020aa2c574c85ea73a68b575dbc80d.gif" alt="KCSC image"> = 그림 4.17-2에 나타낸 꺾임 혹은 곡선영역의 회전각(°)
+$`\theta`$ = 그림 4.17-2에 나타낸 꺾임 혹은 곡선영역의 회전각(°)
 
 선박의 통과경로에 평행한 유속에 대한 보정계수(<img src="../../assets/919b7d2fd851992cb9b64e9e0e8a17c2d73afb8184a96a8e2ad216ba65f834d6.gif" alt="KCSC image">)는 다음과 같다.
 
@@ -1072,7 +1072,7 @@ $`D_E`$     = 이물의 깊이
 
 여기서,
 
-<img src="../../assets/51f1ebfcd2f1beb492620a456c136919a6da8a9bd57d5426a4dc7f706a9810ac.gif" alt="KCSC image"> = 중앙경간에서의 환산 새그오차(m)
+$`\delta_c`$ = 중앙경간에서의 환산 새그오차(m)
 
 $`L`$ = 중앙 경간 길이(m)
 
