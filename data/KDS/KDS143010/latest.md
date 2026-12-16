@@ -848,7 +848,7 @@ $$
 C_m' = 1.0 - 0.9 \left( \frac{f_{co}}{F_{e\gamma}'} \right) + 0.6 \left( \frac{f_{co}}{F_{e\gamma}'} \right)^2 \tag{4.5-38}
 $$
 
-(4) <img src="../../assets/268f1c5e1c189bd8c327af27c5c503daaa262e028de907d444f7091646fc48ea.gif" alt="KCSC image"> 이고 조합응력을 전 구간에 걸쳐 점진적으로 검토할 경우에는 식 (4.5-34)와 식 (4.5-36)에서 <img src="../../assets/7122e0b5c7b9a0b9aee8295f85be9abd6a236bd21658bfb21e55c3300b8c4173.gif" alt="KCSC image">대신에 $`f_{c}`$, <img src="../../assets/bdc99a7c85b2cd828fcac09d1edc8f80c359a5cf4a17d984b904b998c91a9c6d.gif" alt="KCSC image"> 대신에 $`f_b`$를 적용할 수 있다.
+(4) <img src="../../assets/268f1c5e1c189bd8c327af27c5c503daaa262e028de907d444f7091646fc48ea.gif" alt="KCSC image"> 이고 조합응력을 전 구간에 걸쳐 점진적으로 검토할 경우에는 식 (4.5-34)와 식 (4.5-36)에서 $`f_{co}`$대신에 $`f_{c}`$, $`f_{bx}`$ 대신에 $`f_b`$를 적용할 수 있다.
 
 #### 4.5.6 플레이트 거더
 
@@ -1300,7 +1300,7 @@ $$
 r_m = r_s \tag{4.7-6}
 $$
 
-여기서, <img src="../../assets/94dab51d56018d02f3eb1fed58befbdad3c3e615461e212b29d3a12b345c4e05.gif" alt="KCSC image">: 강재만의 단면2차회전반경 (mm).  다만, 매입형 합성기둥에서 <img src="../../assets/94dab51d56018d02f3eb1fed58befbdad3c3e615461e212b29d3a12b345c4e05.gif" alt="KCSC image">가 합성단면 폭의 0.3배 이하인 경우에는 0.3배의 값으로 한다.
+여기서, $`r_s`$: 강재만의 단면2차회전반경 (mm).  다만, 매입형 합성기둥에서 $`r_s`$가 합성단면 폭의 0.3배 이하인 경우에는 0.3배의 값으로 한다.
 
 (4) 합성탄성계수 $`E_m`$
 
@@ -1348,7 +1348,7 @@ $$
 
 (1) 허용압축응력
 
-합성기둥의 허용압축응력 <img src="../../assets/1c1596efd597218d98e9d48842cf9cbc4af5745f1dce2e513ef60f05295eed10.gif" alt="KCSC image"> 산정은 4.4의 강재 허용압축응력 산정방법과 동일하며, 다만 합성부재의 단면성능 <img src="../../assets/7c468fa45d241bd5c6351dd83f81ccc7f138d8d106a277abb30834dcbea45339.gif" alt="KCSC image">,<img src="../../assets/92fc043b1fc4cf2b466f2b3d80cd104ab8406129c78799680aa2cccda2ccbdc4.gif" alt="KCSC image">,<img src="../../assets/74dcbbd4f5a8f109129c3219a20a3272ed92105a42846831f05d00ceabc7793e.gif" alt="KCSC image">,<img src="../../assets/80581ef98e7e08e0cd7a919ae91e8832e834b7f49e82da90fcad5eeb4fb721a1.gif" alt="KCSC image">을 4.4의 압축부재 식의 <img src="../../assets/b2dcf4c16c42bd946ddc9e3280d09f68723373ea8d0caaae1c49c36b5ee30d37.gif" alt="KCSC image">,<img src="../../assets/a498db61dc2c0661202f728478773a5917aa521a4b37d8981f42b3097cd7f080.gif" alt="KCSC image">,<img src="../../assets/a4cf749ab031aea728924f782b538775e6ee04712260053d1ae2bfc6b668825c.gif" alt="KCSC image">,<img src="../../assets/996000d190839138e44f8f5e80b9e4d674260995b157fa4e90f100c52e5aabaf.gif" alt="KCSC image"> 대신에 각각 적용하여 산정한다.
+합성기둥의 허용압축응력 <img src="../../assets/1c1596efd597218d98e9d48842cf9cbc4af5745f1dce2e513ef60f05295eed10.gif" alt="KCSC image"> 산정은 4.4의 강재 허용압축응력 산정방법과 동일하며, 다만 합성부재의 단면성능 <img src="../../assets/7c468fa45d241bd5c6351dd83f81ccc7f138d8d106a277abb30834dcbea45339.gif" alt="KCSC image">,$`r_m`$,<img src="../../assets/74dcbbd4f5a8f109129c3219a20a3272ed92105a42846831f05d00ceabc7793e.gif" alt="KCSC image">,<img src="../../assets/80581ef98e7e08e0cd7a919ae91e8832e834b7f49e82da90fcad5eeb4fb721a1.gif" alt="KCSC image">을 4.4의 압축부재 식의 <img src="../../assets/b2dcf4c16c42bd946ddc9e3280d09f68723373ea8d0caaae1c49c36b5ee30d37.gif" alt="KCSC image">,<img src="../../assets/a498db61dc2c0661202f728478773a5917aa521a4b37d8981f42b3097cd7f080.gif" alt="KCSC image">,<img src="../../assets/a4cf749ab031aea728924f782b538775e6ee04712260053d1ae2bfc6b668825c.gif" alt="KCSC image">,<img src="../../assets/996000d190839138e44f8f5e80b9e4d674260995b157fa4e90f100c52e5aabaf.gif" alt="KCSC image"> 대신에 각각 적용하여 산정한다.
 
 (2) 허용휨응력
 
@@ -3072,7 +3072,7 @@ $$
 
 (4) 정수압을 받는 강관부재
 
-정수압을 받는 모든 강관부재의 후프응력 <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">는 안전율을 고려한 임계 후프좌굴응력$`F_{hc}`$를 넘지 않도록 해야 한다.
+정수압을 받는 모든 강관부재의 후프응력 $`f_h`$는 안전율을 고려한 임계 후프좌굴응력$`F_{hc}`$를 넘지 않도록 해야 한다.
 
 $$
 f_h \le F_{hc}/(SF)_h \tag{4.8-30}

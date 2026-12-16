@@ -476,21 +476,21 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`a`$         :       수직 보강재 사이의 거리
 
-● <img src="../../assets/ac6ac7713cf339789527beef014e75d820daa9aa4b956c9cd4415bbd01772862.gif" alt="KCSC image">         :       $`x`$ 방향의 모멘트 확대계수
+● $`a_Y`$         :       $`x`$ 방향의 모멘트 확대계수
 
-● <img src="../../assets/e7abe3abb3a828029ba7930d867da735d25aa1ac59d08600957001a4af5bc455.gif" alt="KCSC image">         :       $`y`$ 방향의 모멘트 확대계수
+● $`a_{\mu}`$         :       $`y`$ 방향의 모멘트 확대계수
 
-● <img src="../../assets/1e4a393203045e2f7b89d1546d51d96c616ff03b137d7f7596e9df3dad802686.gif" alt="KCSC image">         :       기둥 면과 접한 콘크리트 부분의 폭 (mm)
+● $`b_c`$         :       기둥 면과 접한 콘크리트 부분의 폭 (mm)
 
 ● $`b_i`$         :       플랜지의 폭(mm)
 
-● <img src="../../assets/769086dbf6186db7eeadd72cdb4b2a4e55271b1815a9a1cb00242fe27d873139.gif" alt="KCSC image">          :       압축측 주근 중심으로부터 측정한 압축측 콘크리트 면까지의 거리와 인장측 주근 중심으로부터 측정한 인장측 콘크리트 면까지 거리의 평균값 (mm)
+● $`c_r`$          :       압축측 주근 중심으로부터 측정한 압축측 콘크리트 면까지의 거리와 인장측 주근 중심으로부터 측정한 인장측 콘크리트 면까지 거리의 평균값 (mm)
 
 ● $`d`$         :       파스너 구멍의 직경(mm) 또는 강재 단면의 높이 (mm)
 
 ● $`d_c`$         :       필렛부분을 공제한 복부판의 순 높이(mm)
 
-● <img src="../../assets/c20203695a69a7c9d02e35e8be5f7855e50a416a8b7851a98c9add837b14bac4.gif" alt="KCSC image">         :       변단면 부재에서 큰 단면의 높이 (mm)
+● $`d_i`$         :       변단면 부재에서 큰 단면의 높이 (mm)
 
 ● $`d_o`$         :       변단면 부재에서 작은 단면의 높이 (mm)
 
@@ -498,13 +498,13 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`f_b`$         :       작용하는 휨응력의 절댓값 (MPa)
 
-● <img src="../../assets/bdc99a7c85b2cd828fcac09d1edc8f80c359a5cf4a17d984b904b998c91a9c6d.gif" alt="KCSC image">         :       비지지구간에서 단면 최대 휨응력 (MPa)
+● $`f_{bx}`$         :       비지지구간에서 단면 최대 휨응력 (MPa)
 
-● <img src="../../assets/7122e0b5c7b9a0b9aee8295f85be9abd6a236bd21658bfb21e55c3300b8c4173.gif" alt="KCSC image">       :       비지지구간에서 단면 최소 압축응력 (MPa)
+● $`f_{co}`$       :       비지지구간에서 단면 최소 압축응력 (MPa)
 
 ● $`f_{ck}`$       :       콘크리트의 설계기준 압축강도(MPa)
 
-● <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">         :       정수압에 의한 후프응력 (MPa) 또는 작용하는 후프압축응력의 절댓값 (MPa)
+● $`f_h`$         :       정수압에 의한 후프응력 (MPa) 또는 작용하는 후프압축응력의 절댓값 (MPa)
 
 ● $`f_{t}`$         :       볼트에 작용하는 인장응력(MPa)
 
@@ -516,11 +516,11 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`h_c`$          :       압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 필릿 또는 코너 반경을 제외한 거리의 2배 값 (mm), 조립단면의 경우 중립축으로부터 연결재선 사이의 거리 (mm), 또는 용접단면의 경우 플랜지 내측면 거리의 2배(mm)
 
-● <img src="../../assets/bfab2134e6eb109df3fa4e124b98e6982903d9acd201f4561b5bff3641101402.gif" alt="KCSC image">         :       데크플레이트 골의 높이 (mm)
+● $`h_s`$         :       데크플레이트 골의 높이 (mm)
 
-● <img src="../../assets/62cb8527e69ea4a14cf9f22bbccb39c99bbf1eadb67ec04ec94135100c30b01d.gif" alt="KCSC image">         :       휨면에 대한 기둥 전체 단면의 폭 (mm)
+● $`h_1`$         :       휨면에 대한 기둥 전체 단면의 폭 (mm)
 
-● <img src="../../assets/f31da4df24928eee6272e0f60ba2c6b35041520a67978485460753de1636bcb0.gif" alt="KCSC image">         :       휨면에 대한 기둥 전체 단면의 높이 (mm)
+● $`h_2`$         :       휨면에 대한 기둥 전체 단면의 높이 (mm)
 
 ● $`\bar{k}`$         :       플랜지 하면에서 필릿용접 끝단까지의 거리
 
@@ -528,21 +528,21 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">          :       유효용접길이 (mm) 또는 타이로드 설치 간격 (mm)
 
-● <img src="../../assets/b033473a8fd509c4c899abdc3052d509b99f7948df673b3094332fa303980302.gif" alt="KCSC image">         :       집중하중이 작용하는 폭 (mm)
+● $`i_c`$         :       집중하중이 작용하는 폭 (mm)
 
 ● $`n`$         :       인장력에 의한 파단선상에 있는 구멍의 수
 
 ● $`r`$         :       좌굴축에 대한 단면2차회전반경 (mm)
 
-● <img src="../../assets/6bae58f2f4f5a3fdc2c43c360431cd619d7a37db3290684271531a3c5ad3cefb.gif" alt="KCSC image">         :       <img src="../../assets/a8c3cca13b6e6d09f55386ad5882c26d479a105e8d95f6dbb73493aabb492fa3.gif" alt="KCSC image">에 해당하는 작은 단부에서의 단면2차회전반경 (mm)
+● $`r_{bo}`$         :       $`L_b`$에 해당하는 작은 단부에서의 단면2차회전반경 (mm)
 
-● <img src="../../assets/92fc043b1fc4cf2b466f2b3d80cd104ab8406129c78799680aa2cccda2ccbdc4.gif" alt="KCSC image">       :       합성단면의 단면2차회전반경 (mm)
+● $`r_m`$       :       합성단면의 단면2차회전반경 (mm)
 
-● <img src="../../assets/a0338f71caeee76c0a1a2ed549129198ea511c346e258f832eb0a7c62f86375c.gif" alt="KCSC image">       :       변단면 부재의 작은 단면에서 강축에 대한 단면2차회전반경 (mm)
+● $`r_{ox}`$       :       변단면 부재의 작은 단면에서 강축에 대한 단면2차회전반경 (mm)
 
-● <img src="../../assets/e8cf8813e5b26eb6fbeb9513d1bb765de1bdfc11e60824069e5cb419e736fb04.gif" alt="KCSC image">       :       변단면 부재의 작은 단면에서 약축에 대한 단면2차회전반경 (mm)
+● $`r_{oy}`$       :       변단면 부재의 작은 단면에서 약축에 대한 단면2차회전반경 (mm)
 
-● <img src="../../assets/94dab51d56018d02f3eb1fed58befbdad3c3e615461e212b29d3a12b345c4e05.gif" alt="KCSC image">         :       강재단면의 단면2차회전반경 (mm)
+● $`r_s`$         :       강재단면의 단면2차회전반경 (mm)
 
 ● $`s`$         :       구멍의 핏치 (mm) 또는 띠철근 간격 (mm)
 
@@ -556,7 +556,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`t_w`$         :       웨브 또는 강관의 두께 (mm)
 
-● <img src="../../assets/c80f4462ea6dcc383fd79f5490ecca475f2b7172fb5202caf54198c9d90079d3.gif" alt="KCSC image">         :       기둥 복부판 두께 (mm)
+● $`t_{wc}`$         :       기둥 복부판 두께 (mm)
 
 ● $`w`$         :       플레이트 폭 (mm)
 
@@ -564,7 +564,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`\hat{z}`$         :       변단면 부재에서 작은 단면에서부터의 거리 (mm)
 
-● <img src="../../assets/d50a426d92c426d4f2510442cb937901a708edd8089437f4daa8cd0ad9293111.gif" alt="KCSC image">         :       구조물 또는 부재의 처짐의 한계치
+● $`\delta_u`$         :       구조물 또는 부재의 처짐의 한계치
 
 ● $`\theta`$         :       꺽임각
 
