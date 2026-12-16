@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_n = M_p - (M_p - F_y S) \\left( 3.57 \\frac{b}{t_f} \\sqrt{\\frac{F_y}{E}} - 4.0 \\right) \\le M_p"
+}

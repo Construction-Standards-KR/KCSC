@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_n = M_p - (M_p - 0.7 F_y S_{xc}) \\left( \\frac{\\lambda - \\lambda_{pf}}{\\lambda_{rf} - \\lambda_{pf}} \\right) \\le 1.6 M_y"
+}
