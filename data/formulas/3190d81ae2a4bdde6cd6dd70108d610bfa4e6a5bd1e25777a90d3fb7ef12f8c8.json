@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_c = 1 + 0.02 c_e \\left( 1 - \\frac{40}{c_e} \\right) \\le 2.5"
+}

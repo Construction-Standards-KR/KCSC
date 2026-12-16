@@ -276,29 +276,41 @@ $$
 
 <img src="../../assets/917accd4c86f71b20de179a39039395a1d8e78b415db1114fb3989cbc5d9be3f.gif" alt="KCSC image">는 식 (4.4-10)에 의해 결정된다.
 
-<img src="../../assets/9d2ba6fc83ee424779c169590ecbe5a6152a8cc1e949665ead33f44e1f8d50fb.gif" alt="KCSC image">        (4.4-12)
+$$
+P_v = F_v A_s + 0.7 f_{ck} \left( A_c + A_{sr} \frac{E_{sr}}{E_c} \right) \tag{4.4-12}
+$$
 
 ③ 세장단면
 
-<img src="../../assets/f53c2ff4a32b5365ef2d8802913be9daa0a54e09ca8c7458e1e3582bb929ce3c.gif" alt="KCSC image">             (4.4-13)
+$$
+P_{no} = F_{cr} A_s + 0.7 f_{ck} \left( A_c + A_{sr} \frac{E_{sr}}{E_c} \right) \tag{4.4-13}
+$$
 
 여기서,
 
 가. 사각형 단면인 경우
 
-<img src="../../assets/c0464e110c38083ee9f6a4ec3f46812b0e8a5aa4d296013aede8e23183e7f7b0.gif" alt="KCSC image">                       (4.4-14)
+$$
+F_{cr} = \frac{9 E_s}{(b/t)^2} \tag{4.4-14}
+$$
 
 나. 원형 단면인 경우
 
-<img src="../../assets/8f9bc7c5636407a80c887828071c9b99ad9849ba686bd969f3e39f2d1ee757e7.gif" alt="KCSC image">                  (4.4-15)
+$$
+F_{cr} = \frac{0.72 F_y}{[(D/t)(F_y / E_s)]^{0.2}} \tag{4.4-15}
+$$
 
 (2) 합성단면의 유효강성은 다음 식으로 구한다.
 
-<img src="../../assets/dc7daeb9d8b5649d28cd73f01f4d973bb7c84825ef6dde1fcdc2e3da6a92f621.gif" alt="KCSC image">                 (4.4-16)
+$$
+EI_{eff} = E_s I_s + E_{sr} I_{sr} + C_3 E_c I_c \tag{4.4-16}
+$$
 
 여기서,  <img src="../../assets/fba53f1a70290b41ce571624532978d405eef310d8cfc1fd8514ca7b1867360e.gif" alt="KCSC image">는 충전형 합성압축부재의 유효강성을 구하기 위한 계수
 
-<img src="../../assets/8d2a7a77d9e2807d2e6be2be47f82a209912da3bb6ab5daee3817498171dd615.gif" alt="KCSC image">   (4.4-17)
+$$
+C_3 = 0.6 + 2 \left[ \frac{A_s}{A_c + A_s} \right] \le 0.9 \tag{4.4-17}
+$$
 
 (3) 합성부재의 설계압축강도는 순강재 부재의 설계압축강도 이상으로 한다.
 
@@ -328,7 +340,9 @@ $$
 
 모든 외력이 강재 단면에 직접 가해지는 경우, 콘크리트에 전달되어야 할 힘 <img src="../../assets/e1e6a9ea8318a0d3a1418554c4a584cbaefc03d70d85c36dd5f49452d39ad6f9.gif" alt="KCSC image">은 다음과 같이 구한다.
 
-<img src="../../assets/cae50f42a2ffd05a2a6b921af614acb191dc1beb43c929c605f17cc9745ceeb7.gif" alt="KCSC image">                  (4.4-19)
+$$
+V_r' = P_r (1 - F_y A_s / P_{no}) \tag{4.4-19}
+$$
 
 여기서, <img src="../../assets/a249a94120cfc984a972c819704a4b37eddabf65d1847b7eac096c2247ad66ae.gif" alt="KCSC image"> : 길이효과를 고려하지 않은 공칭압축강도 (N); 매입형 합성부재는 식 (4.4-4),  충전형 합성부재는 식 (4.4-9)에 의해 구한다.
 
@@ -338,13 +352,17 @@ $$
 
 모든 외력이 피복 콘크리트 또는 충전 콘크리트에 직접 가해지는 경우, 강재에 전달되어야 할 힘 <img src="../../assets/e1e6a9ea8318a0d3a1418554c4a584cbaefc03d70d85c36dd5f49452d39ad6f9.gif" alt="KCSC image">은 다음과 같이 구한다.
 
-<img src="../../assets/4fb3e3ddfaa82042fad8bc60a874c6c9eb4efe72bf1d55e9b5255b7018dcf905.gif" alt="KCSC image">                   (4.4-20)
+$$
+V_r' = P_r (F_y A_s / P_{no}) \tag{4.4-20}
+$$
 
 (3) 외력이 강재 단면과 콘크리트에 동시에 가해지는 경우
 
 외력이 강재 단면과 매입 콘크리트 또는 충전 콘크리트에 동시에 가해지는 경우, 콘크리트에서 강재 또는 강재에서 콘크리트로 전달되어야 할 힘 <img src="../../assets/e1e6a9ea8318a0d3a1418554c4a584cbaefc03d70d85c36dd5f49452d39ad6f9.gif" alt="KCSC image">은 강재에 직접 가해지는 외력의 일부 <img src="../../assets/f3aae5deee389c749bb50744c4f463520c14a58636ffa75e03395519fc4a15e2.gif" alt="KCSC image">와 식 (4.4-20)에서 산정한 힘 <img src="../../assets/e1e6a9ea8318a0d3a1418554c4a584cbaefc03d70d85c36dd5f49452d39ad6f9.gif" alt="KCSC image">과의 차이로 한다.
 
-<img src="../../assets/f5e087e347235a35bd56b4ccdfceeaf39d9e0722e7ac072cc18fc1b42287de5e.gif" alt="KCSC image">                 (4.4-21)
+$$
+V_r' = P_{rs} - P_r (F_y A_s / P_{no}) \tag{4.4-21}
+$$
 
 여기서, <img src="../../assets/f3aae5deee389c749bb50744c4f463520c14a58636ffa75e03395519fc4a15e2.gif" alt="KCSC image"> : 강재에 직접 가해지는 외력의 일부 힘 (N)
 
@@ -358,7 +376,9 @@ $$
 
 힘이 내부지압기구에 의한 직접지압에 의해 매입형 또는 충전형 합성부재에 전달되는 경우, 설계지압강도는 다음과 같이 콘크리트압괴의 한계상태로부터 구한다.
 
-<img src="../../assets/72b360621c0c7d4ee4502a1c306f0a5135bc971bb90bf265956eec1b15014d3e.gif" alt="KCSC image">                      (4.4-22)
+$$
+R_n = 1.7 f_{ck} A_1 \tag{4.4-22}
+$$
 
 <img src="../../assets/baf4236b9486d8bd447dd3dc0eed2a03f9fad3914661eff8e4e1ca97f2db6fd8.gif" alt="KCSC image">
 
@@ -368,7 +388,9 @@ $$
 
 힘이 전단접합에 의해 매입형 또는 충전형 합성부재에 전달되는 경우, 스터드 전단연결재 또는 ㄷ형강 전단연결재의 설계전단강도는 다음과 같이 구한다.
 
-<img src="../../assets/8b145e7b3948bb71b31783a1e78f56568ee6f17a0e822b1ae693a207669e30fb.gif" alt="KCSC image">                        (4.4-23)
+$$
+R_c = \sum Q_{cv} \tag{4.4-23}
+$$
 
 여기서, <img src="../../assets/bfabdde16585ba963d4f4ea87cf9d297fadc6c4a770d55718c50a50c818880a5.gif" alt="KCSC image"> : 4.4.3.4에 정의한 하중도입부 길이 안에 배치된 스터드 전단연결재 또는 ㄷ형강 전단 연결재의 설계전단강도 <img src="../../assets/14156a5df33ebc3d705569f9d0a713c965335f22f2544aad3c70645c373e35eb.gif" alt="KCSC image">의 합 (N); 스터드 전단연결재의 <img src="../../assets/14156a5df33ebc3d705569f9d0a713c965335f22f2544aad3c70645c373e35eb.gif" alt="KCSC image">는 4.8.2.1로부터,  ㄷ형강 전단연결재의 <img src="../../assets/14156a5df33ebc3d705569f9d0a713c965335f22f2544aad3c70645c373e35eb.gif" alt="KCSC image">는 4.8.2.2로부터 구한다.
 
@@ -376,7 +398,9 @@ $$
 
 힘이 직접부착작용에 의해 충전형 합성부재 및 매입형 합성부재에 전달되는 경우, 강재와 콘크리트 사이의 설계부착강도는 다음과 같이 구한다.
 
-<img src="../../assets/5ec94fcc556cfd8e4f84ec39df04ced458c1539579528f585e58399a4f9d8cc9.gif" alt="KCSC image">                      (4.4-24)
+$$
+R_n = U_{in} L_{in} F_{in} \tag{4.4-24}
+$$
 
 <img src="../../assets/47da8585a529b39440dfc61160c5440b7049b282580071ab1b0842b7d9de64b8.gif" alt="KCSC image">
 
@@ -394,7 +418,9 @@ $$
 
 표 4.4-1에 주어진 콘크리트에 완전 매입된 H형강  단면의 공칭부착응력 <img src="../../assets/cda6c6e55a96c32df2c107dc98211bc59ddabb8a56599273ba7b30cde98658ca.gif" alt="KCSC image">은 플랜지에 대한 콘크리트의 최소 유효 피복두께가 40 mm이고 4.4.1.4의 (1)과 (2)를 만족하고,  4.4.1.1에 따른 횡방향 철근과 길이방향 철근이 있는 단면에 적용할 수 있다. 플랜지에 대한 유효 피복두께가 더 두껍고, 플랜지의 피복 콘크리트를 충분히 구속시킬 수 있는 횡방향 철근과 길이방향 철근이 있는 경우에는 좀 더 높은 부착응력 값을 사용할 수 있다. 피복두께를 고려한 공칭부착응력은 실험으로 증명되지 않는 한, <img src="../../assets/1ced335180cbe97bf6ae499d36da1955367259c17f200b55b9f4a74a45e32047.gif" alt="KCSC image">값을 사용하여야 하며, <img src="../../assets/ed66046f3350500e4663780f721b3138596c907ccc47e6dc57fd950056213158.gif" alt="KCSC image">는 식 (4.4-25)에 의해 결정한다.
 
-<img src="../../assets/3190d81ae2a4bdde6cd6dd70108d610bfa4e6a5bd1e25777a90d3fb7ef12f8c8.gif" alt="KCSC image">            (4.4-25)
+$$
+\beta_c = 1 + 0.02 c_e \left( 1 - \frac{40}{c_e} \right) \le 2.5 \tag{4.4-25}
+$$
 
 여기서, <img src="../../assets/a18555f82122bbb15d169fcba90504697f7f50cade7700b45afa3b45a650c498.gif" alt="KCSC image"> :  플랜지면에 대한 콘크리트의 유효 피복두께 (mm). 유효 피복두께는 플랜지 면에 대한 콘크리트의 순피복 두께에서 띠철근의 외부 면에 대한 순피복 두께를 제외한 두께로 한다.
 
@@ -510,15 +536,21 @@ $$
 
 가. 콘크리트 압괴
 
-<img src="../../assets/45ea00b9b65a1a19de7090769551d51fe3ae283cde98bf255f75018a70130b13.gif" alt="KCSC image">                      (4.5-1a)
+$$
+V' = 0.85 f_{ck} A_c \tag{4.5-1a}
+$$
 
 나. 강재단면의 인장항복
 
-<img src="../../assets/815228d01473e5ffa8ef7d963ef523b870177f23947da27f5c994169ba993b74.gif" alt="KCSC image">                        (4.5-1b)
+$$
+V' = F_y A_s \tag{4.5-1b}
+$$
 
 다. 강재 전단연결재의 강도
 
-<img src="../../assets/2d8c1b3c5b5e2db5e7fd9c632bf31f595391927203f06e5fdd1719d976c3ac20.gif" alt="KCSC image">                        (4.5-1c)
+$$
+V' = \sum Q_n \tag{4.5-1c}
+$$
 
 여기서, <img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> : 유효폭 내의 콘크리트 단면적(mm2)
 
@@ -532,7 +564,9 @@ $$
 
 가. 슬래브철근의 인장항복
 
-<img src="../../assets/bcc4b0fec01930eec917e577f87b7f98174561c26ed71c943a6e995950862c2e.gif" alt="KCSC image">                       (4.5-2a)
+$$
+V' = F_{yr} A_r \tag{4.5-2a}
+$$
 
 여기서, <img src="../../assets/e0192a5c41d5db5ead3b02ac2d482dfeed94ed1b6fa19eed3d81413a311343fe.gif" alt="KCSC image"> : 콘크리트 슬래브의 유효폭 내에 있는 적절하게 정착된 길이방향 철근의 단면적(mm2)
 
@@ -540,7 +574,9 @@ $$
 
 나. 강재 전단연결재의 강도
 
-<img src="../../assets/2d8c1b3c5b5e2db5e7fd9c632bf31f595391927203f06e5fdd1719d976c3ac20.gif" alt="KCSC image">                        (4.5-2b)
+$$
+V' = \sum Q_n \tag{4.5-2b}
+$$
 
 #### 4.5.3 매입형 합성부재의 휨강도
 
@@ -566,13 +602,17 @@ $$
 
 ① 조밀단면
 
-<img src="../../assets/1efd41fe959f266f7405618ff4e9642feeae8ed2d8b61162ba3b546ffee97f06.gif" alt="KCSC image">                          (4.5-3)
+$$
+M_n = M_p \tag{4.5-3}
+$$
 
 여기서, <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> :합성단면의 소성응력분포로부터 구한 모멘트 (N·mm)
 
 ② 비조밀단면
 
-<img src="../../assets/d7ce69f3b56023b674f9936123640dd0a66410f304a469b0352bcd78954d2545.gif" alt="KCSC image">                 (4.5-4)
+$$
+M_n = M_p - (M_p - M_y) \left( \frac{\lambda - \lambda_p}{\lambda_r - \lambda_p} \right) \tag{4.5-4}
+$$
 
 여기서,  <img src="../../assets/16b5da5d1b298a1563e37f00e742e674ab417313e8d5fa44c44f6069f7c8cd93.gif" alt="KCSC image">와 <img src="../../assets/6a3b9f36d9552db65223d3c365dc9285759d0dfe5bf702629a1aff4f4317fb2c.gif" alt="KCSC image">은 표 4.3-2의 판폭(직경)두께비 제한값
 
@@ -636,7 +676,9 @@ $$
 
 (1) 콘크리트 슬래브 또는 합성슬래브에 매입된 스터드 전단연결재 1개의 공칭강도 <img src="../../assets/f9ecea7c2b6e59c04142758715c3d954c815a1a1ba8e35e8c4987e359307bb74.gif" alt="KCSC image">은 다음과 같이 산정한다.
 
-<img src="../../assets/610f1c46a842c7660ee0550f203f6605e686c7d22a654c4d27aedbd136ed4468.gif" alt="KCSC image">              (4.8-1)
+$$
+Q_n = 0.5 A_{sc} \sqrt{f_{ck} E_c} \le R_g R_p A_{sc} F_u \tag{4.8-1}
+$$
 
 여기서, <img src="../../assets/693467584aec8abd80ef4631334a7461516990320daa1af6120ea272a858eeb8.gif" alt="KCSC image"> : 스터드 전단연결재의 단면적(mm2)
 
@@ -678,7 +720,9 @@ $$
 
 (1) 충실형 콘크리트 슬래브에 매입된 ㄷ형강 전단연결재 1개의 공칭강도는 다음 식으로 구한다.
 
-<img src="../../assets/10494fd537880a772ac45602dd7a013058ea936fc2c7779274e1f508a104bc27.gif" alt="KCSC image">                (4.8-2)
+$$
+Q_n = 0.3 (t_f + 0.5 t_w) L_a \sqrt{f_{ck} E_c} \tag{4.8-2}
+$$
 
 여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지두께(mm)
 
@@ -724,7 +768,9 @@ $$
 
 (1) 한계상태가 콘크리트 전단파괴강도가 아닌 경우, 스터드 전단연결재의 1개에 대한 설계전단강도는 다음과 같이 구한다.
 
-<img src="../../assets/17d149c610780396c7a53a52d0b26fbaa051ecf0c0de8990b5453e7e4b5c5b75.gif" alt="KCSC image">                        (4.8-3)
+$$
+Q_{nv} = F_u A_{sa} \tag{4.8-3}
+$$
 
 <img src="../../assets/6950362a86a3ab8dcec80ec2ada6bde986b5a7ba66a41a89319712e41d1975aa.gif" alt="KCSC image">
 
@@ -744,7 +790,9 @@ $$
 
 (1) 전단연결재의 중심에서 스터드 전단연결재의 높이에 직교한 콘크리트 단부까지의 거리가 스터드 전단연결재 상단까지 높이의 1.5배 이상이고, 스터드 전단연결재의 중심간 간격이 스터드 전단연결재 상단까지 높이의 3배 이상인 경우, 스터드 전단연결재의 1개에 대한 설계인장강도는 다음과 같이 구한다.
 
-<img src="../../assets/50e316e45e106258196c5bae86c71ed4621f1de5f8e7de29ca52ff3f158897a1.gif" alt="KCSC image">                        (4.8-4)
+$$
+Q_{nt} = F_u A_{sa} \tag{4.8-4}
+$$
 
 <img src="../../assets/86ace169e8a52335e2681b7f67ff300c2d8a148ac7fbb1fa3421edb47c0aa9e0.gif" alt="KCSC image">
 
@@ -764,7 +812,9 @@ $$
 
 (1) 한계상태가 콘크리트 전단파괴강도가 아닌 경우, 전단연결재의 중심에서 스터드 전단연결재의 높이에 직교한 콘크리트 단부까지의 거리가 스터드 전단연결재 상단까지 높이의 1.5배 이상이고, 스터드 전단연결재의 중심간 간격이 스터드 전단연결재 상단까지 높이의 3배 이상이면, 스터드 전단연결재의 1개에 대한 전단과 인장의 상호작용에 대한 공칭강도는 다음과 같이 구한다.
 
-<img src="../../assets/090aa08b7989c26965daa8d1f19b23bbf700df27a37a009451502f7d5c519dd2.gif" alt="KCSC image">                 (4.8-5)
+$$
+\left[ \left( \frac{Q_{rt}}{Q_{ct}} \right)^{5/3} + \left( \frac{Q_{rv}}{Q_{cv}} \right)^{5/3} \right] \le 1.0 \tag{4.8-5}
+$$
 
 여기서, <img src="../../assets/d1591ea61d4a8fa2a7690aea2286cb56db113183213fd538fed04c756aa32d96.gif" alt="KCSC image"> :소요인장강도 (N)
 
@@ -790,7 +840,9 @@ $$
 
 (1) ㄷ형강 전단연결재의 설계전단강도는 식 (4.8-6)에 따라 구한 공칭전단강도와 다음의 저항계수에 의해 구한다.
 
-<img src="../../assets/10494fd537880a772ac45602dd7a013058ea936fc2c7779274e1f508a104bc27.gif" alt="KCSC image">                (4.8-6)
+$$
+Q_n = 0.3 (t_f + 0.5 t_w) L_a \sqrt{f_{ck} E_c} \tag{4.8-6}
+$$
 
 <img src="../../assets/5776dcd613a8876b4abfa6cf06a5df37017443483be29aec5ded4992c0574645.gif" alt="KCSC image">
 
@@ -866,19 +918,27 @@ $$
 
 ① 하현재의 인장항복：<img src="../../assets/97b8ee7c71d30e203aeb80de268184db43822e8b82d2e844d47ec0ba717f6cad.gif" alt="KCSC image">
 
-<img src="../../assets/fa7f2bcc1842d0902d2aa9c344746c5c9bf0425978ef248e59061af3b698f31a.gif" alt="KCSC image">                      (4.9-3)
+$$
+\phi M_n = \phi_t F_y A_{gt} d_e \tag{4.9-3}
+$$
 
 ② 하현재의 인장파단：<img src="../../assets/43cfbbb43e17aa6836caeb26ec630bd7ada33ccd98b8eab5c26ab325accd1485.gif" alt="KCSC image">
 
-<img src="../../assets/f315b28ec7b5739ebc748d6b5332c1dc0eb9172c310634b1cd52078ce7f95747.gif" alt="KCSC image">                     (4.9-4)
+$$
+\phi M_n = \phi_{tr} F_u A_{nt} d_e \tag{4.9-4}
+$$
 
 ③ 콘크리트 압괴：<img src="../../assets/18ddae20dbdbee38b3870645246d9c5a01af7b70b29fcab902635be382a9cf71.gif" alt="KCSC image">
 
-<img src="../../assets/cb75336e2f2d406c83b4c5690ff593555ccc62c49ba668e0aab5e87caa565dc9.gif" alt="KCSC image">                    (4.9-5)
+$$
+\phi M_n = \phi_c 0.85 f_{ck} b_e t_c d_e \tag{4.9-5}
+$$
 
 ④  전단연결재의 강도：<img src="../../assets/5699a8f501f2ee87fcdf67271cf0b592823521a7caf94a1cbd2e3689bec180a1.gif" alt="KCSC image">
 
-<img src="../../assets/e687965626882bf7b80230d452b648052433746aa47f8e46f8bea8be7cc2f476.gif" alt="KCSC image">              (4.9-6)
+$$
+\phi M_n = \phi_{stud} N Q_n d_e \ge 0.50 \phi_t F_y A_b d_e \tag{4.9-6}
+$$
 
 여기서,  <img src="../../assets/4edf7aa06bfffe9c92a39fa2be4ca74df490712f095f03120efedfa4b5ad00c1.gif" alt="KCSC image">＝하현재의 인장저항 총단면적, mm2
 
@@ -908,7 +968,9 @@ $$
 
 (4) 앞의 최소전단 요구사항에 의해 설계되는 인장웨브재는 지간의 반에 분포된 활하중에 의해 발생되는 응력반전(압축력)을 검토하여야 한다. 이러한 검토를 위해 등분포하중의 경우에는 다음 식을 사용할 수 있다.
 
-<img src="../../assets/9da3f09c576d6650c408c82d27cbbd8f7614364630ff4b7b5e0ef0d120a15897.gif" alt="KCSC image">       (4.9-7)
+$$
+V_{c\min} = \frac{(1.6w_L)L}{8} \tag{4.9-7}
+$$
 
 여기서,  <img src="../../assets/2025d8c7c13d5d704e1f8f1c99238c27c23f6eb618bb116fdd89caf930e59266.gif" alt="KCSC image">＝등분포활하중, kN/m
 

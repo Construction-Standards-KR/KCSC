@@ -350,7 +350,9 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 ③  접합부의 소요전단강도는 다음의 지진하중효과 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">에 의해 산정한다.
 
-<img src="../../assets/b960007eda154df3e092d337904f2b550c9ee99e83c55e7f59b1d73806dbfd8d.gif" alt="KCSC image">                 (4.3.1.1-1)
+$$
+E = 2[1.1 R_y M_p] / L_h \tag{4.3.1.1-1}
+$$
 
 여기서, <img src="../../assets/c1f714790a05c964812fce7674393b1066abf7cd1c2f694d3209625de3c62b67.gif" alt="KCSC image"> : 항복강도(<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">)에 대한 예상항복응력의 비
 
@@ -394,7 +396,9 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (1) 기둥 웨브와 패널존 보강판 각각은 다음의 기준을 만족해야 한다:
 
-<img src="../../assets/bb0fb297c2c5e7cc88d2f3017c5613f5aa21374fd794e3bbcedf2fad9c337b65.gif" alt="KCSC image">                   (4.3.2.2-1)
+$$
+t > (d_c + w_c) / 90 \tag{4.3.2.2-1}
+$$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 기둥 웨브 또는 패널존 보강판의 두께 (mm)
 
@@ -444,7 +448,9 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (1) 보-기둥 접합부에서는 다음의 관계식을 만족해야 한다.
 
-<img src="../../assets/7c722fb54218c4f0e8903f479c76f461c5925f4efa41e16048668f2d7dd4da92.gif" alt="KCSC image">                      (4.3.5-1)
+$$
+\frac{\Sigma M_{pc}^*}{\Sigma M_{pb}^*} > 1.0 \tag{4.3.5-1}
+$$
 
 여기서, <img src="../../assets/2eba91bd30e053d69dece25a81a4fa8f49c3087ade10b032623710b132d85455.gif" alt="KCSC image">: 보와 기둥의 중심선의 교점에서의 접합부 상하 기둥의 모멘트들의  합. 접합부 상하 기둥의 공칭휨강도를 기둥의 축력을 감안하여 감소시킨 후, 보중심선으로 외사하여 합산하며(헌치가 있을 경우는 이의 존재를 고려함) 다음과 같이 계산할 수 있다: <img src="../../assets/2eba91bd30e053d69dece25a81a4fa8f49c3087ade10b032623710b132d85455.gif" alt="KCSC image"><img src="../../assets/a4b583eca368b43ca28431a2f3849fd1e5ec54e280d4e688be1d100b97d65ec8.gif" alt="KCSC image"><img src="../../assets/bc2ab373f0abf26b1735af54e7722df66969dfa4491fe370d542d0cced7105e8.gif" alt="KCSC image">. 만약 양측 보의 중심선이 일치하지 않을 경우에는 두 중심선의 중간선을 기준으로 사용한다.
 
@@ -632,7 +638,9 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (2) 완전강접 모멘트접합부의 소요전단강도 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">는 다음의 지진하중효과 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">를 이용하여 산정한다.
 
-<img src="../../assets/b960007eda154df3e092d337904f2b550c9ee99e83c55e7f59b1d73806dbfd8d.gif" alt="KCSC image">                 (4.5.1.1-1)
+$$
+E = 2[1.1 R_y M_p] / L_h \tag{4.5.1.1-1}
+$$
 
 (3) 정밀한 해석에 의하여 입증된 경우에는 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">보다 작은 값을 적용할 수 있다. 소요전단강도는 증폭지진하중을 사용한 시설물 기준의 적절한 하중조합을 이용하여 산정된 전단력을 초과할 필요는 없다.
 
@@ -664,11 +672,15 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (1) 완전강접 모멘트접합부에서 보의 플랜지 또는 보-플랜지 연결플레이트를 기둥 플랜지에 직접 용접하는 경우에는 연속판을 설치해야 한다. 또한, 기둥 플랜지의 두께가 다음 조건에 해당하는 경우에도 연속판을 설치해야 한다.
 
-<img src="../../assets/3271fb5540c23faf99ad97852e1855f4affc02e5e877de92baf158c35c957203.gif" alt="KCSC image">                 (4.5.4-1)
+$$
+t_{cf} < 0.54 \sqrt{b_f t_{bf} F_{yb} / F_{yc}} \tag{4.5.4-1}
+$$
 
 또는,
 
-<img src="../../assets/48bd79e28ccd37b585a95a49eea60138a28745cdcde1f8e66eec12d076341301.gif" alt="KCSC image">                        (4.5.4-2)
+$$
+t_{cf} < b_f / 6 \tag{4.5.4-2}
+$$
 
 (2) 연속판이 필요한 경우 두께는 다음에 따라 산정한다.
 
@@ -714,7 +726,9 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (1) 가새부재의 세장비는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/cfdf74297ef98f67924df1c937d73e925ca6c58f1b7dbf3dcb4b5f50f46c0f0e.gif" alt="KCSC image">                   (4.6.1.1-1)
+$$
+Kl/r \le 4 \sqrt{E/F_y} \tag{4.6.1.1-1}
+$$
 
 (2) <img src="../../assets/32dbef2a76725326c57b35800cc5f6ccb6afd593d42fc3f4f3b416651254ecca.gif" alt="KCSC image">인 가새부재는 기둥의 설계강도가 가새부재의 공칭강도에 <img src="../../assets/8b355f33f9935aa02c9043591c5e3f0aab81f1156cef3543f8143c6271841f1e.gif" alt="KCSC image">를 곱하여 산정한 기둥으로 전달되는 최대하중 이상인 경우에만 허용한다. 기둥의 강도는 비선형해석 또는 전달되는 최대요구강도를 초과할 필요는 없다.
 
@@ -782,7 +796,9 @@ V형 및 역V형 가새골조는 다음 조건을 만족해야 한다.
 
 ① 웨브면 내에 재하되며 인장측 플랜지 보다 작지 않은 압축측 플랜지를 갖는 1축대칭, 2축대칭 H형강의 경우
 
-<img src="../../assets/e6ea6af96913dfdadeda7027bf48e271fc0bff90e0fe5730c6e867fcf48b72db.gif" alt="KCSC image">           (4.6.3.1-1)
+$$
+L_{pd} = \left[ 0.12 + 0.076 \left( \frac{M_1}{M_2} \right) \right] \left( \frac{E}{F_y} \right) r_y \tag{4.6.3.1-1}
+$$
 
 여기서,<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : 보의 횡지지점 모멘트 중 작은 값 (N·mm)
 

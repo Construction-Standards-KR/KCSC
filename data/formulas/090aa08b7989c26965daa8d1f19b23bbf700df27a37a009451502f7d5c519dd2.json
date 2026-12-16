@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left[ \\left( \\frac{Q_{rt}}{Q_{ct}} \\right)^{5/3} + \\left( \\frac{Q_{rv}}{Q_{cv}} \\right)^{5/3} \\right] \\le 1.0"
+}
