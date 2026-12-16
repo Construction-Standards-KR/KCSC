@@ -1318,7 +1318,7 @@ $`s`$ : 안쪽 용접선으로부터 구멍까지의 최대폭(mm)
 
 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트
 
-<img src="../../assets/1d3a6269abe301ed772751b478788697a017a5ea8e961e440f299e1c84ac997a.gif" alt="KCSC image"> : 세로리브를 단순거더로 보고 계산한 지점상의 반력
+$`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
 
 #### 4.5.2 바닥틀
 
@@ -1382,7 +1382,7 @@ $`s`$ : 안쪽 용접선으로부터 구멍까지의 최대폭(mm)
 
 다. 모멘트 및 전단력: 지간모멘트, 지점모멘트 및 세로리브와 가로리브와의 연결부에서의 전단력은 표 4.5-2의 값을 표준으로 한다. 이 경우의 허용응력은 인장 및 전단에 관해서는 4.2.2(1)에서 규정한 허용응력, 또 압축에 관해서는 4.2.2(2)에서 규정한 허용좌굴 응력에서 l /r =0 인 경우의 허용응력을 적용한다.
 
-<table><caption>표 4.5-2 리브의 모멘트 및 전단력 산정</caption><tbody><tr> <td> 강종 위치 </td> <td> SM275, SMA275 </td> <td> SM355, SMA355 </td></tr><tr> <td> 단세로리브 및 이에 준하는 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>1.0 \mathcal{M}_c</code> </td> <td> <code>1.2 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>0.8 \mathcal{M}_c</code> </td> <td> <code>1.0 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td> <code>0.75 \mathcal{M}_c</code> </td> <td> <code>0.9 \mathcal{M}_c</code> </td></tr><tr> <td> 세로리브와 가로리브의 연결부에서의 전단력 </td> <td> <img src="../../assets/8d2a1a6ca42572ee2ffbb5f092aaad7d775d06efef7772a4cc08ca3ab949e6a2.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8d2a1a6ca42572ee2ffbb5f092aaad7d775d06efef7772a4cc08ca3ab949e6a2.gif" alt="KCSC image"> </td></tr><tr> <td colspan="3"> 주) <code>\mathcal{M}_c</code> : 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트       <img src="../../assets/1d3a6269abe301ed772751b478788697a017a5ea8e961e440f299e1c84ac997a.gif" alt="KCSC image"> : 세로리브를 단순거더로 보고 계산한 지점상의 반력 </td></tr></tbody></table>
+<table><caption>표 4.5-2 리브의 모멘트 및 전단력 산정</caption><tbody><tr> <td> 강종 위치 </td> <td> SM275, SMA275 </td> <td> SM355, SMA355 </td></tr><tr> <td> 단세로리브 및 이에 준하는 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>1.0 \mathcal{M}_c</code> </td> <td> <code>1.2 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>0.8 \mathcal{M}_c</code> </td> <td> <code>1.0 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td> <code>0.75 \mathcal{M}_c</code> </td> <td> <code>0.9 \mathcal{M}_c</code> </td></tr><tr> <td> 세로리브와 가로리브의 연결부에서의 전단력 </td> <td> <code>1.2 S_c</code> </td> <td> <code>1.2 S_c</code> </td></tr><tr> <td colspan="3"> 주) <code>\mathcal{M}_c</code> : 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트       <code>S_c</code> : 세로리브를 단순거더로 보고 계산한 지점상의 반력 </td></tr></tbody></table>
 
 (3) 강바닥판 가로리브의 설계
 
@@ -1420,7 +1420,7 @@ $`s`$ : 안쪽 용접선으로부터 구멍까지의 최대폭(mm)
 
 ① 궤도부분 바닥판의 최소두께는 표 4.5-3으로부터 얻어지는 값과 200 mm 중에서 큰 값으로 해야 한다. 그러나 바닥판에 손상이 생기면 보수작업이 곤란한 경우나 바닥판을 지지하는 거더의 강성이 현저히 차이가 나서 휨모멘트가 부가되는 경우 등 특수한 조건하에 있는 철도교의 바닥판 최소두께는 표 4.5-3에 있는 두께보다 크게 설계하는 것이 바람직하다.
 
-<table><caption>표 4.5-3 바닥판의 최소두께(mm)</caption><tbody><tr> <td rowspan="2"> 판의 구분 </td> <td colspan="2"> 바닥판 지간의 방향 </td></tr><tr> <td> 차량 진행방향에 직각 </td> <td> 차량 진행방향에 평행 </td></tr><tr> <td> 단 순 판 </td> <td> <img src="../../assets/01b49927ecf0e53f485660e9d24276bb8b4b9a6da518f88ede62e689b4c4445a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cf197ba3b54fe22fcc05d5789163091e9718c140a318221384c3c595e650bee2.gif" alt="KCSC image"> </td></tr><tr> <td> 연 속 판 </td> <td> <img src="../../assets/a17a091dfc0f8bb5ad6ad7661e193a3775e74546cdf54d5cb10e8e563736ab5d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cb5647d206beca60d568837065b1a7028acb0e949aa67c18c2ff97a701800360.gif" alt="KCSC image"> </td></tr><tr> <td> 캔틸레버판 </td> <td> <img src="../../assets/11fd0a0dd52d6547705c3eee767dfdd5cd59a7d20823977127102ce67119cba5.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5fb81db3954968cef0f6499caffb5c00dda21c7a47754983c07cc7653a394a18.gif" alt="KCSC image"> </td></tr><tr> <td colspan="3"> 주) <img src="../../assets/8773d9873a5e4720ebc5b96ee8f5dc7e03ab22b24c3a1a4e7a725651a12e5804.gif" alt="KCSC image"> : 4.5.4(2)에 규정된 하중에 대한 바닥판의 지간 (mm) </td></tr></tbody></table>
+<table><caption>표 4.5-3 바닥판의 최소두께(mm)</caption><tbody><tr> <td rowspan="2"> 판의 구분 </td> <td colspan="2"> 바닥판 지간의 방향 </td></tr><tr> <td> 차량 진행방향에 직각 </td> <td> 차량 진행방향에 평행 </td></tr><tr> <td> 단 순 판 </td> <td> <code>0.040 L + 110</code> </td> <td> <code>0.065 L + 130</code> </td></tr><tr> <td> 연 속 판 </td> <td> <code>0.030 L + 110</code> </td> <td> <code>0.050 L + 130</code> </td></tr><tr> <td> 캔틸레버판 </td> <td> <code>\begin{array}{ll} 0 &lt; L \leqq 250 &amp; 0.280 L + 160 \\ L &gt; 250 &amp; 0.080 L + 210 \end{array}</code> </td> <td> <code>0.240 L + 130</code> </td></tr><tr> <td colspan="3"> 주) <code>\underline{l}</code> : 4.5.4(2)에 규정된 하중에 대한 바닥판의 지간 (mm) </td></tr></tbody></table>
 
 ② 보도부분 바닥판의 최소두께는 140 mm로 한다.
 
@@ -1864,7 +1864,7 @@ $$
 
 ① 이음 및 조립 압축부재에 있어서 볼트의 최대 중심간격은 표 4.6-3에 나타낸 값 중 작은 쪽의 값으로 한다.
 
-<table><caption>표 4.6-3 볼트의 최대 중심간격</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격(mm) </td></tr><tr> <td colspan="2"> p </td> <td> g </td></tr><tr> <td> M30 </td> <td> 210 </td> <td rowspan="5"> 12t, 지그재그배치의 경우는  <img src="../../assets/e84ef8feb1a7b9d7bfe83cc362711c0c0289e670e9037912aefe898a7960fc22.gif" alt="KCSC image">       다만, 12t 이하 </td> <td rowspan="5"> 24t, 다만, 300mm이하 </td></tr><tr> <td> M27 </td> <td> 190 </td></tr><tr> <td> M24 </td> <td> 170 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
+<table><caption>표 4.6-3 볼트의 최대 중심간격</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격(mm) </td></tr><tr> <td colspan="2"> p </td> <td> g </td></tr><tr> <td> M30 </td> <td> 210 </td> <td rowspan="5"> 12t, 지그재그배치의 경우는  <code>15t - \frac{3}{8} a</code>       다만, 12t 이하 </td> <td rowspan="5"> 24t, 다만, 300mm이하 </td></tr><tr> <td> M27 </td> <td> 190 </td></tr><tr> <td> M24 </td> <td> 170 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
 
 여기서, $`t`$ : 외측 판 또는 형강의 두께(mm)
 
@@ -2130,7 +2130,7 @@ $$
 
 <img src="../../assets/5bae6bf75998e989e157cff7fbf4f57c200fe06ef738f84c6e787408608c3316.gif" alt="KCSC image">인 경우 <img src="../../assets/f05508ae1233006e382fc99faea12f06ac6d7929d95383002fa47bf42d5bd1ba.gif" alt="KCSC image">
 
-<table><caption>표 4.8-3 등가 지간장과 적용식</caption><tbody><tr> <td> 등가 지간장 </td> <td> <img src="../../assets/6a596e2a9ee80b69107cd745f79d9f2fe33bbe71d8eb519b91e1d5a4693f88a4.gif" alt="KCSC image"> <img src="../../assets/ca9617241ebe5d7bc4bceb1d52848563f88afe89b5e8d2f2c1d7c0b9165f659d.gif" alt="KCSC image"> <img src="../../assets/13bdcfac285099c96616b34fd5d45a6cbafc2652bedf88cccac291660f87ed39.gif" alt="KCSC image"> </td></tr><tr> <td> 유효폭의   변화 상태 </td> <td> <img src="../../assets/767eb71fd796477bd946bef971ce2a4442de9cbbd288aa8882ccaf9b806b19b7.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.8-3 등가 지간장과 적용식</caption><tbody><tr> <td> 등가 지간장 </td> <td> 지간 중앙부( I ) l = 0.8 L_1 <code>\text{지간 중앙부(II) } l = 0.6 L_2</code> <code>\text{중 간 지 점} \quad l = 0.2(L_1 + L_2)</code> </td></tr><tr> <td> 유효폭의   변화 상태 </td> <td> <img src="../../assets/767eb71fd796477bd946bef971ce2a4442de9cbbd288aa8882ccaf9b806b19b7.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 (다) 중간지점과 지감 중앙부의 사이
 
@@ -2358,7 +2358,7 @@ V-V :강재로 환산한 합성단면의 중립축
 
 (2) 바닥판 콘크리트의 기준허용응력은 표 4.9-1에 표시된 값으로 한다.
 
-<table><caption>표 4.9-1 바닥판 콘크리트의 허용응력</caption><tbody><tr> <td rowspan="2">   </td> <td rowspan="2"> 종별 </td> <td colspan="3"> 허용응력(MPa) </td></tr><tr> <td> <img src="../../assets/342bd771b7f09c3a4d07f1b709efba04dd7f7a5b74f7863d94f364f49c8cf22e.gif" alt="KCSC image"> </td> <td> <img src="../../assets/29c8bf1096fda2f4118de582cecef444ed7cf0d5e06c0de47593abd229d57d47.gif" alt="KCSC image"> </td> <td> <img src="../../assets/a560a371997ccbe0d12ca4fe89065d7af7af1ee74f2c0faab2687c1ce43e9c50.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 휨압축응력 </td> <td> 바닥판 </td> <td colspan="3" rowspan="2"> <img src="../../assets/f872c5879a879c3954865771396c31e3d05e50b42ca8f56a00b0886ec324ecc7.gif" alt="KCSC image"> </td></tr><tr> <td> 합성거더 플랜지 </td></tr><tr> <td rowspan="2"> 전단응력 </td> <td> 사인장철근을 두지 않는 경우 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.1 </td></tr><tr> <td> 사인장철근을 두는 경우 </td> <td> 2.0 </td> <td> 2.2 </td> <td> 2.4 </td></tr></tbody></table>
+<table><caption>표 4.9-1 바닥판 콘크리트의 허용응력</caption><tbody><tr> <td rowspan="2">   </td> <td rowspan="2"> 종별 </td> <td colspan="3"> 허용응력(MPa) </td></tr><tr> <td> <code>f_{ck} &lt; 30</code> </td> <td> <code>30 \leqq f_{ck} &lt; 40</code> </td> <td> <code>40 \leqq f_{ck} \leqq 50</code> </td></tr><tr> <td rowspan="2"> 휨압축응력 </td> <td> 바닥판 </td> <td colspan="3" rowspan="2"> <code>0.40 f_{ci}</code> </td></tr><tr> <td> 합성거더 플랜지 </td></tr><tr> <td rowspan="2"> 전단응력 </td> <td> 사인장철근을 두지 않는 경우 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.1 </td></tr><tr> <td> 사인장철근을 두는 경우 </td> <td> 2.0 </td> <td> 2.2 </td> <td> 2.4 </td></tr></tbody></table>
 
 (3) 바닥판에 사용되는 철근의 허용인장응력은 표 4.9-2에 표시된 값을 적용한다. 다만, 주거더 단면 일부로서의 작용과 바닥판으로서의 작용을 동시에 고려할 경우에는 허용응력의 20%를 증가시킬 수 있다.
 
@@ -2564,7 +2564,7 @@ $`t`$ : 온도차, <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393
 
 ② 사교 바닥판의 둔각부 지점의 상측에는 보강철근을 그림 4.9-8에 표시된 범위로 배치하는 것을 표준으로 해야 한다. 이때 가외철근량은 바닥판 지간 중앙의 정(正)휨모멘트에 표 4.9-4에 표시된 계수를 곱한 값의 부(負)모멘트가 생기는 것으로 하여 구한다.
 
-<table><caption>표 4.9-4 휨모멘트의 계수</caption><tbody><tr> <td> 사각 </td> <td> 휨모멘트의 계수 </td></tr><tr> <td> <img src="../../assets/0d23a71cd6030a1c23c4bd61d84c6ee3ce151142d09737ab5a109a1a6856854d.gif" alt="KCSC image"> ≤ 15° </td> <td> 0.6 </td></tr><tr> <td> 15° &lt; <img src="../../assets/0d23a71cd6030a1c23c4bd61d84c6ee3ce151142d09737ab5a109a1a6856854d.gif" alt="KCSC image"> ≤ 30° </td> <td> 0.8 </td></tr></tbody></table>
+<table><caption>표 4.9-4 휨모멘트의 계수</caption><tbody><tr> <td> 사각 </td> <td> 휨모멘트의 계수 </td></tr><tr> <td> <code>\theta</code> ≤ 15° </td> <td> 0.6 </td></tr><tr> <td> 15° &lt; <code>\theta</code> ≤ 30° </td> <td> 0.8 </td></tr></tbody></table>
 
 <img src="../../assets/21cfa17e3ce4bb1d9b82be8b4458dac310459d37d4e2ae8eeed10678158324e0.gif" alt="KCSC image">
 
@@ -2712,7 +2712,7 @@ $$
 
 또한 그림 4.10-3(b)에 표시된 K트러스의 수직재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">와 같이 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 부호가 반대인 축력이 작용하고 트러스면 외에 부팀부재가 없는 경우, 부재<img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 트러스면 외에 대한 유효좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 식 (4.10-1)에 의해 구할 수 있다.
 
-<table><tbody><tr> <td> <img src="../../assets/dc2ee4e90c7e1faf5b252a81ae65aa7f6cee4d2824346df0a85b90a578fe5c12.gif" alt="KCSC image"> </td> <td> } </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>l = \left(0.75 - 0.25 \frac{P_2}{P_1}\right) L \quad (P_1 \geqq P_2) \\ l = 0.5 L \quad (P_1 &lt; P_2)</code> </td> <td> } </td></tr></tbody></table>
 
 (4.10-2)
 
@@ -2818,7 +2818,7 @@ $$
 
 <img src="../../assets/7fa2b5755706f25736745cd7ef8f9afe69c1be942173ef7132e0be9f3033737a.gif" alt="KCSC image"> : 표 4.11-1에 표시한 보정계수
 
-<table><caption>표 4.11-1 면내좌굴계수(<img src="../../assets/712b75a59b7bd13df5e8adf35ba603777982db2ba493e2729ae33c33df3311dc.gif" alt="KCSC image">) 및 보정계수()</caption><tbody><tr> <td colspan="4" rowspan="2">                   <img src="../../assets/20358fb2e2dc2e2cb9c0426939732b6cbda88668ec16364ca8603cf971cf7886.gif" alt="KCSC image">   구조형식 </td> <td colspan="5"> <img src="../../assets/724848043efc271ccc18c6b5313cc2c07bda14d47068c0ce85922891ab543671.gif" alt="KCSC image"> </td> <td rowspan="2">  </td></tr><tr> <td> 0.00 </td> <td> 0.10 </td> <td> 0.15 </td> <td> 0.20 </td> <td> 0.30 </td></tr><tr> <td rowspan="2"> 무보강 아치 </td> <td colspan="3"> 2힌지 아치 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="2"> 9 </td></tr><tr> <td colspan="3"> 고정 아치 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td rowspan="7"> 보강거더에 축방향력이 생기지 않는 2힌지 보강아치 </td> <td colspan="3"> 측경간이 없는 경우 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="7"> 12 </td></tr><tr> <td rowspan="6"> 측경간이  있는 경우 </td> <td rowspan="6">  </td> <td> 0.00 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td> 0.25 </td> <td> 63.0 </td> <td> 58.5 </td> <td> 52.5 </td> <td> 47.0 </td> <td> 34.5 </td></tr><tr> <td> 0.50 </td> <td> 55.5 </td> <td> 51.5 </td> <td> 46.5 </td> <td> 41.5 </td> <td> 30.5 </td></tr><tr> <td> 0.75 </td> <td> 51.5 </td> <td> 48.0 </td> <td> 43.0 </td> <td> 38.5 </td> <td> 28.5 </td></tr><tr> <td> 1.00 </td> <td> 49.0 </td> <td> 45.5 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 27.0 </td></tr><tr> <td> 2.00 </td> <td> 45.0 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 32.0 </td> <td> 22.5 </td></tr></tbody></table>
+<table><caption>표 4.11-1 면내좌굴계수(<code>Q</code>) 및 보정계수()</caption><tbody><tr> <td colspan="4" rowspan="2">                   <code>f_j</code>   구조형식 </td> <td colspan="5"> <code>,</code> </td> <td rowspan="2">  </td></tr><tr> <td> 0.00 </td> <td> 0.10 </td> <td> 0.15 </td> <td> 0.20 </td> <td> 0.30 </td></tr><tr> <td rowspan="2"> 무보강 아치 </td> <td colspan="3"> 2힌지 아치 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="2"> 9 </td></tr><tr> <td colspan="3"> 고정 아치 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td rowspan="7"> 보강거더에 축방향력이 생기지 않는 2힌지 보강아치 </td> <td colspan="3"> 측경간이 없는 경우 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="7"> 12 </td></tr><tr> <td rowspan="6"> 측경간이  있는 경우 </td> <td rowspan="6">  </td> <td> 0.00 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td> 0.25 </td> <td> 63.0 </td> <td> 58.5 </td> <td> 52.5 </td> <td> 47.0 </td> <td> 34.5 </td></tr><tr> <td> 0.50 </td> <td> 55.5 </td> <td> 51.5 </td> <td> 46.5 </td> <td> 41.5 </td> <td> 30.5 </td></tr><tr> <td> 0.75 </td> <td> 51.5 </td> <td> 48.0 </td> <td> 43.0 </td> <td> 38.5 </td> <td> 28.5 </td></tr><tr> <td> 1.00 </td> <td> 49.0 </td> <td> 45.5 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 27.0 </td></tr><tr> <td> 2.00 </td> <td> 45.0 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 32.0 </td> <td> 22.5 </td></tr></tbody></table>
 
 여기서, ⒜<img src="../../assets/62b2022a0fc74758ed688c3de48d9d6c9fc2c92d0ce17cdf1726a24df0664223.gif" alt="KCSC image">                       (4.11-2)
 
@@ -2856,7 +2856,7 @@ $$
 
 <img src="../../assets/baf168955d8492cedc791739eb133023d41c4ba13f8e0daf97974e121685cc73.gif" alt="KCSC image">                    (4.11-4)
 
-여기서, <img src="../../assets/724848043efc271ccc18c6b5313cc2c07bda14d47068c0ce85922891ab543671.gif" alt="KCSC image">: 표 4.11-2의 면내좌굴계수로서 양단핀의 2힌지 아치의 경우 식  (4.11-5)와 같다.
+여기서, $`,`$: 표 4.11-2의 면내좌굴계수로서 양단핀의 2힌지 아치의 경우 식  (4.11-5)와 같다.
 
 $$
 \alpha = 4 \pi^2 \left\{ 1 - 8 \left( \frac{f}{L} \right)^2 \right\} \tag{4.11-5}
@@ -2868,7 +2868,7 @@ $$
 
 가. 아치의 간격이 지간에 비하여 작은 아치교에서는 면외좌굴에 대한 안전성을 검토해야 한다.
 
-나. 지간과 아치의 간격의 비가 20 이하이고, <img src="../../assets/224cee7ca55ea8c6d758900e0a188237c18fdad907607652d47dd70b0bf970c8.gif" alt="KCSC image">이 1/6 이하이며 충분한 브레이싱이 설치된 아치교에서는 일반적으로 면외좌굴에 대한 검토가 필요치 않다.
+나. 지간과 아치의 간격의 비가 20 이하이고, $`f /`$이 1/6 이하이며 충분한 브레이싱이 설치된 아치교에서는 일반적으로 면외좌굴에 대한 검토가 필요치 않다.
 
 다. 아치교의 면외좌굴은 그림 4.11-1에 표시한 재하상태에 대하여 검토하는 것을 원칙으로 한다.
 
@@ -2896,7 +2896,7 @@ $$
 
 ③ ②의 검토에 있어서 유효좌굴길이(<img src="../../assets/c992207569bf2a6ccba9ab0b79cb5af9ed2467e793cebd4ae07c501b0d2b7f57.gif" alt="KCSC image"> ) 및 단면2차반지름(<img src="../../assets/3f4cec264da46476ec01f6f1a455f417e5abf203121695f87e8c70e101a3dc50.gif" alt="KCSC image"> )은 각각 식 (4.11-7)을 따른다.
 
-<table><tbody><tr> <td> <img src="../../assets/d862a8572a68a3770ac0627b3581a97e556c4f8fb53c44b752fdaac08d8b136e.gif" alt="KCSC image"> </td> <td> } </td> <td> (4.11-7) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>l = \phi \beta L \\ r = \sqrt{\{I_z + A_g (b / 2)^2\} / A_g}</code> </td> <td> } </td> <td> (4.11-7) </td></tr></tbody></table>
 
 여기서, <img src="../../assets/c4dbae22888717c90906523cb582aa48b7965dd5cf69dbdd1a3f037ae6aab4f9.gif" alt="KCSC image"> : 편측 아치부재의 연직축 주위에 대한 단면2차모멘트의 평균치(mm4)
 
@@ -2912,7 +2912,7 @@ $$
 
 <img src="../../assets/31c1d9ccd2b0f24df86804d1372940020dcdd59eb332d67b70061378eea947b6.gif" alt="KCSC image"> : 그림 4.11-1의 재하상태에 있어서 행어 또는 지주가 분담하는 하중을<img src="../../assets/c302fae6ca5bdfc59c6e9b30c2ef8e07162b3e548d6439b65921cb602b16c915.gif" alt="KCSC image">로 보고 구해지는 <img src="../../assets/c8ab705d3f28e36a0a9d1a5d95d1a83b349cae3ce821a700b97126f201dbafde.gif" alt="KCSC image">의 값. 다만, 상로 보강 아치에서 아치와 보강 거더를 아치 크라운부위에서 강결하지 않았을 때는 <img src="../../assets/1d36521e3e039a2e2c3a6ca15038c6249351ac1df1ff0ebcf5e470a36f9030da.gif" alt="KCSC image">로 한다.
 
-<table><caption>표 4.11-2 면외좌굴에 대한<img src="../../assets/c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td rowspan="2">         아치높이의 비                  <img src="../../assets/224cee7ca55ea8c6d758900e0a188237c18fdad907607652d47dd70b0bf970c8.gif" alt="KCSC image">            단면 </td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td> <img src="../../assets/1cdc19ae252aef5f3a5d56f73a67a91be7ad54f61841ee90511fc6e90deb475a.gif" alt="KCSC image">= 일정 </td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td> <img src="../../assets/455990cc26f235d7b3a8abaa65138b32cd5d5ffdc23432e066967e16a06d555c.gif" alt="KCSC image"> </td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
+<table><caption>표 4.11-2 면외좌굴에 대한<img src="../../assets/c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td rowspan="2">         아치높이의 비                  <code>f /</code>            단면 </td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td> <img src="../../assets/1cdc19ae252aef5f3a5d56f73a67a91be7ad54f61841ee90511fc6e90deb475a.gif" alt="KCSC image">= 일정 </td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td> <code>I_{z}(x)=I_{z,c}/\cos\theta(x</code> </td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
 
 #### 4.11.4 부재의 설계
 
@@ -3038,11 +3038,11 @@ $$
 
 (가) 휨모멘트와 축력에 의한 수직응력
 
-<table><tbody><tr> <td> <img src="../../assets/16e8172c2f1360909283b4dd9690a917906dc1a80092fbf0663d2eb7c1edd435.gif" alt="KCSC image"> </td> <td> } </td> <td>      (4.12-1) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>f_{c1} = \frac{M_1}{W_1} - \frac{N_1}{A_1}, f_{t1} = -\frac{M_1}{W_1} - \frac{N_1}{A_1} \\ f_{c2} = \frac{M_2}{W_2} - \frac{N_2}{A_2}, f_{t2} = -\frac{M_2}{W_2} - \frac{N_2}{A_2}</code> </td> <td> } </td> <td>      (4.12-1) </td></tr></tbody></table>
 
 (나) 전단지연에 의한 수직응력
 
-<table><tbody><tr> <td> <img src="../../assets/d8e60ae5765323a5c0baf3cbd911764a660b89a1f796b7fe0f56d2b1e94b490c.gif" alt="KCSC image"> <img src="../../assets/59c64e3675a8cd48cf2247df12392d15ac4ce541ec84fe77532dbeae0841d3c6.gif" alt="KCSC image"> <img src="../../assets/0eeb8f38ca070962ed634a50dfd9b6a6f8f921c0281bfa2fa4bad12209dbc403.gif" alt="KCSC image"> </td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>f_{sl} = \frac{b}{d} \cdot \frac{F}{A_w} \cdot S_r</code> <code>S = \frac{A_w}{A_f}</code> <img src="../../assets/0eeb8f38ca070962ed634a50dfd9b6a6f8f921c0281bfa2fa4bad12209dbc403.gif" alt="KCSC image"> </td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
 
 (다) 플랜지의 최대수직응력
 

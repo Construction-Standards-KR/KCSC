@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{array}{ll} 0 < L \\leqq 250 & 0.280 L + 160 \\\\ L > 250 & 0.080 L + 210 \\end{array}"
+}

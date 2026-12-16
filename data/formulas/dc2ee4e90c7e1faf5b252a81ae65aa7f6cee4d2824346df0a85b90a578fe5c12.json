@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l = \\left(0.75 - 0.25 \\frac{P_2}{P_1}\\right) L \\quad (P_1 \\geqq P_2) \\\\ l = 0.5 L \\quad (P_1 < P_2)"
+}
