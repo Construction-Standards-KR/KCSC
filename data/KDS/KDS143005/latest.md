@@ -506,11 +506,11 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">         :       정수압에 의한 후프응력 (MPa) 또는 작용하는 후프압축응력의 절댓값 (MPa)
 
-● <img src="../../assets/77a95dc244ef20d195c4c0de9ab50f81ad5af4b0c7efac1ad09cd9e5e5165ff7.gif" alt="KCSC image">         :       볼트에 작용하는 인장응력(MPa)
+● $`f_{t}`$         :       볼트에 작용하는 인장응력(MPa)
 
-● <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image">         :       복부판의 평균 전단응력(MPa)
+● $`f_{v}`$         :       복부판의 평균 전단응력(MPa)
 
-● <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">          :       파스너 게이지선 사이의 횡방향 중심 간격 (mm)
+● $`g`$          :       파스너 게이지선 사이의 횡방향 중심 간격 (mm)
 
 ● $`h`$          :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리; 장변 방향의 기둥 폭 (mm)
 
@@ -524,7 +524,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`\bar{k}`$         :       플랜지 하면에서 필릿용접 끝단까지의 거리
 
-● <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image">       :       자유돌출 세장판 요소의 계수 또는 플랜지 국부좌굴계수
+● $`k_C`$       :       자유돌출 세장판 요소의 계수 또는 플랜지 국부좌굴계수
 
 ● <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">          :       유효용접길이 (mm) 또는 타이로드 설치 간격 (mm)
 
@@ -532,7 +532,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`n`$         :       인장력에 의한 파단선상에 있는 구멍의 수
 
-● <img src="../../assets/ce2586e2efcc02ccfe49194b0240067ff71a2daa83d5e9a5e43372d2be7fa8f7.gif" alt="KCSC image">         :       좌굴축에 대한 단면2차회전반경 (mm)
+● $`r`$         :       좌굴축에 대한 단면2차회전반경 (mm)
 
 ● <img src="../../assets/6bae58f2f4f5a3fdc2c43c360431cd619d7a37db3290684271531a3c5ad3cefb.gif" alt="KCSC image">         :       <img src="../../assets/a8c3cca13b6e6d09f55386ad5882c26d479a105e8d95f6dbb73493aabb492fa3.gif" alt="KCSC image">에 해당하는 작은 단부에서의 단면2차회전반경 (mm)
 

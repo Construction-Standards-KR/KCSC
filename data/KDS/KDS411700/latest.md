@@ -208,7 +208,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/e508f46ad1f39848257c78e50eded21c56bf3a2f43ec745c1682eb0a5a4d0442.gif" alt="KCSC image">   : $`x`$층의 층지진하중
 
-·  <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">    : 중력가속도
+·  $`g`$    : 중력가속도
 
 ·  $`h`$      : 구조물의 밑면에서 지붕층까지의 높이
 
@@ -1036,7 +1036,7 @@ $$
 
 ##### 7.3.3.2 모드밑면전단력
 
-(1) <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드에 의한 밑면전단력 <img src="../../assets/86c049818a4deab7d12a358e00d0e01a7188795ef0a62f70e8f073a9c5b6425c.gif" alt="KCSC image">은 다음 식으로 구한다.
+(1) $`m`$차 모드에 의한 밑면전단력 <img src="../../assets/86c049818a4deab7d12a358e00d0e01a7188795ef0a62f70e8f073a9c5b6425c.gif" alt="KCSC image">은 다음 식으로 구한다.
 
 $$
 V_m = C_{sm} \overline{W_m} \tag{7.3-1}
@@ -1048,11 +1048,11 @@ $$
 
 여기서,
 
-<img src="../../assets/671a8d2039df0a92475b63e7bb00943cf078c0facc594bd575cefa50274213b3.gif" alt="KCSC image">：식 (7.3-3)에 의하여 결정되는 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드 지진응답계수
+<img src="../../assets/671a8d2039df0a92475b63e7bb00943cf078c0facc594bd575cefa50274213b3.gif" alt="KCSC image">：식 (7.3-3)에 의하여 결정되는 $`m`$차 모드 지진응답계수
 
-<img src="../../assets/4e31b192d1c596c2c1519b2cbe57c79e6e6523c43b74d1de37fa05721e27423b.gif" alt="KCSC image">： <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드 유효중량
+<img src="../../assets/4e31b192d1c596c2c1519b2cbe57c79e6e6523c43b74d1de37fa05721e27423b.gif" alt="KCSC image">： $`m`$차 모드 유효중량
 
-<img src="../../assets/e6b98140db355ee83c0a04b482b52b63e02d14488ec2815ca1b2579c7db1a22b.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`i`$층 성분
+<img src="../../assets/e6b98140db355ee83c0a04b482b52b63e02d14488ec2815ca1b2579c7db1a22b.gif" alt="KCSC image">：$`m`$차 모드벡터의 $`i`$층 성분
 
 <img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">：유효건물중량 $`W`$중 $`i`$층의 유효중량으로 <img src="../../assets/b17c2b61daae6ad739404829911bac3192496d849d46eb8503b06937e1104ec9.gif" alt="KCSC image">는 모든 고정하중 및 다음의 하중을 포함한다.
 
@@ -1066,7 +1066,7 @@ $$
 
 ⑤ 옥상정원이나 이와 유사한 곳에서 조경과 이에 관련된 재료의 무게
 
-(2) <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드 지진응답계수 <img src="../../assets/671a8d2039df0a92475b63e7bb00943cf078c0facc594bd575cefa50274213b3.gif" alt="KCSC image">은  식 (7.3-3)에 따라 결정한다.
+(2) $`m`$차 모드 지진응답계수 <img src="../../assets/671a8d2039df0a92475b63e7bb00943cf078c0facc594bd575cefa50274213b3.gif" alt="KCSC image">은  식 (7.3-3)에 따라 결정한다.
 
 $$
 C_{sm} = \frac{S_{am}}{\left( \frac{R}{I_E} \right)} \tag{7.3-3}
@@ -1090,7 +1090,7 @@ $`R`$ ：표 6.2-1에 의한 반응수정계수
 
 $`S_{Ds}`$：4.2에 의한 단주기 설계스펙트럼가속도
 
-<img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드의 진동주기
+<img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">：$`m`$차 모드의 진동주기
 
 ##### 7.3.3.3 모드 층지진력, 변위, 층간변위
 
@@ -1104,15 +1104,15 @@ $$
 C_{vxm} = \frac{w_x \phi_{xm}}{\sum_{i=1}^n w_i \phi_{im}} \tag{7.3-6}
 $$
 
-여기서, <img src="../../assets/ce9d069ed776650160e9f61f5bb76e825b8fc789a9492d5b5b2230ca1ca8d646.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드의 수직분포계수
+여기서, <img src="../../assets/ce9d069ed776650160e9f61f5bb76e825b8fc789a9492d5b5b2230ca1ca8d646.gif" alt="KCSC image">：$`m`$차 모드의 수직분포계수
 
-<img src="../../assets/d80e6229f507e7864fc9ea6b58592e79d7cd91a3fedffd3a4194475b5f905e36.gif" alt="KCSC image">：식 (7.3-1)에 의하여 산정된 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드의 밑면전단력
+<img src="../../assets/d80e6229f507e7864fc9ea6b58592e79d7cd91a3fedffd3a4194475b5f905e36.gif" alt="KCSC image">：식 (7.3-1)에 의하여 산정된 $`m`$차 모드의 밑면전단력
 
 <img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">,<img src="../../assets/0cd899a220dac33c720d6df86187677c60988acf4ee10f6d4b3b1ed2af21ad0a.gif" alt="KCSC image">：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층과 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층의 유효중량
 
-<img src="../../assets/d223e4649538cfb598e356716ec05a95d4f1b7832ca9d378f3cc5005ac32428e.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`i`$층 성분
+<img src="../../assets/d223e4649538cfb598e356716ec05a95d4f1b7832ca9d378f3cc5005ac32428e.gif" alt="KCSC image">：$`m`$차 모드벡터의 $`i`$층 성분
 
-<img src="../../assets/c3f84abe9ca12a4f14231e226437955b1446cc9282295ec6dffd990d348f56bc.gif" alt="KCSC image">：<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드벡터의 $`x`$층 성분
+<img src="../../assets/c3f84abe9ca12a4f14231e226437955b1446cc9282295ec6dffd990d348f56bc.gif" alt="KCSC image">：$`m`$차 모드벡터의 $`x`$층 성분
 
 (2) 각 층에서의 모드변위 <img src="../../assets/037bf20a490dd7cc84e797cb497c3d3cd159efa3616e0b6a321d6482e217e93f.gif" alt="KCSC image">은 다음 식으로 구한다.
 
@@ -1124,7 +1124,7 @@ $$
 
 <img src="../../assets/b3bc09cc6230ebc830952bd796bc82315dcfa2fe71700afa9ad69c5e61062818.gif" alt="KCSC image">：표 2.2-1에 따라 결정되는 중요도계수
 
-<img src="../../assets/41c1b32bd269191cb1b931394b1d68978b14e04c3c3cf1caa5fdffc075f0df40.gif" alt="KCSC image">：탄성해석으로 구한 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">차 모드의 $`x`$층 질량중심의 변위
+<img src="../../assets/41c1b32bd269191cb1b931394b1d68978b14e04c3c3cf1caa5fdffc075f0df40.gif" alt="KCSC image">：탄성해석으로 구한 $`m`$차 모드의 $`x`$층 질량중심의 변위
 
 탄성변위 <img src="../../assets/41c1b32bd269191cb1b931394b1d68978b14e04c3c3cf1caa5fdffc075f0df40.gif" alt="KCSC image">은 다음과 같은 식을 이용하여 구할 수도 있다.
 
@@ -1134,7 +1134,7 @@ $$
 
 여기서, <img src="../../assets/2c73f901ae5bee973d89c8537ce4979ed93ec5b63963ab340745ab1a7a240378.gif" alt="KCSC image">：<img src="../../assets/2eb06d82d83b0ffa850456784e7c4c5fbc2c8f32249e829dab600caa100800b6.gif" alt="KCSC image">차 모드의 $`x`$층 지진력
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> ：중력가속도
+$`g`$ ：중력가속도
 
 <img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">：<img src="../../assets/2eb06d82d83b0ffa850456784e7c4c5fbc2c8f32249e829dab600caa100800b6.gif" alt="KCSC image">차 모드의 진동주기
 
@@ -3308,7 +3308,7 @@ $$
 
 여기서, <img src="../../assets/a8d880c9ed1346dbdc448fe31a4e9e7e7d356f1fefb1d412bb5a055fd25192d7.gif" alt="KCSC image">：구조역학의 원리에 따라 가정된 횡력 분포
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">：중력가속도
+$`g`$：중력가속도
 
 <img src="../../assets/93c603f5d12a92553747d6a290d69e7dac78671f073ec8d160a57c4516865593.gif" alt="KCSC image">：<img src="../../assets/acf1bc1f9c5bb38b5450942701a86be59c7e6787cd2dbaa52f7c7c69f79bc309.gif" alt="KCSC image">를 적용하여 구한 탄성 변형
 
@@ -3760,7 +3760,7 @@ $`D`$ : 탱크의 직경(m)
 
 $`H`$ : 탱크 내부의 액체 높이(m)
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> : 중력가속도(<img src="../../assets/8c45134df0c78ca80f5012a07cfc206541af881d7b6e5042564da63a61dcde23.gif" alt="KCSC image">)
+$`g`$ : 중력가속도(<img src="../../assets/8c45134df0c78ca80f5012a07cfc206541af881d7b6e5042564da63a61dcde23.gif" alt="KCSC image">)
 
 ##### 19.6.6.2 유체역학을 고려한 관성력의 분포
 

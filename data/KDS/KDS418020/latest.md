@@ -128,7 +128,7 @@ $`N_{cr}`$ : 좌굴하중
 
 $`n`$   : 접합유리에서 유리판의 총 개수
 
-<img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">   : 설계압력 또는 유리창에 작용하는 허용풍압
+$`p`$   : 설계압력 또는 유리창에 작용하는 허용풍압
 
 <img src="../../assets/5982e999c1e74c511f73e495222a7244912aedf1ccabb72e564aa1ff22c1b147.gif" alt="KCSC image">  : 바깥 유리창에 작용하는 허용풍압
 

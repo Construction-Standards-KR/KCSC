@@ -770,7 +770,7 @@ $`P_{e1}`$      ：부재 양단의 횡변위가 없다고 가정하여 산정�
 
 <img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image">       ：$`i`$번째 중도리에서 구조물에 유입되는 수평력
 
-<img src="../../assets/6cd9cfaa5229bec3eed35b3a3ab5798278c7049d2d7f9e1c6fbfbb11972e08d2.gif" alt="KCSC image">      ：<img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image">번째 고정장치에 의해 지지되는 수평력
+<img src="../../assets/6cd9cfaa5229bec3eed35b3a3ab5798278c7049d2d7f9e1c6fbfbb11972e08d2.gif" alt="KCSC image">      ：$`j`$번째 고정장치에 의해 지지되는 수평력
 
 <img src="../../assets/d256b20d0c0489f21329a28dc893e747a7153db46c6f766da890dd95f097b1de.gif" alt="KCSC image">, <img src="../../assets/62abc65f4157e365814044433b60fad65014c9a8d7bcccb2b0e34c47241ea13f.gif" alt="KCSC image"> ：횡지지 소요축력
 
@@ -1072,7 +1072,7 @@ $`d_c`$       ：지지 콘크리트의 두께
 
 $`d_o`$       ：비구속판요소의 외측기준 폭(중간스티프너 무시)
 
-<img src="../../assets/8ad323db2973a86d217ddacfdf20d9bfa35bfc26ef6fee06609d5a1c9951da57.gif" alt="KCSC image">      ：$`i`$번째 중도리 선과 <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image">번째 고정장치 사이의 지붕 경사에 따른 거리
+<img src="../../assets/8ad323db2973a86d217ddacfdf20d9bfa35bfc26ef6fee06609d5a1c9951da57.gif" alt="KCSC image">      ：$`i`$번째 중도리 선과 $`j`$번째 고정장치 사이의 지붕 경사에 따른 거리
 
 $`d_s`$       ：스티프너의 감소된 유효폭
 
@@ -1112,7 +1112,7 @@ $`d_s`$       ：파스너 몸체의 공칭지름
 
 <img src="../../assets/78be795dbff16991c45223d0fd6667d3a4f1b94f6aa572c5554e2f37317be43a.gif" alt="KCSC image">：중립축에서 <img src="../../assets/e24a0228f274cbc6f39f2c747e37af44ac1b9fa1ccdf5b3bd1cfd5348ac30eff.gif" alt="KCSC image">의 위치와 동일한 쪽의 최외단 휨응력
 
-<img src="../../assets/80b8dac66f12205aa6dbb6ab250a243d77a117cddea8f42345f3b5268db33792.gif" alt="KCSC image">       ：덧판 또는 박판의 압축응력
+$`f_{c}`$       ：덧판 또는 박판의 압축응력
 
 <img src="../../assets/cd5bd06bcae63c16824d761203db025d847b6dfdc85b6d9cecb2b4595f101061.gif" alt="KCSC image">       ：콘크리트의 설계기준압축강도
 
@@ -1126,7 +1126,7 @@ $`d_s`$       ：파스너 몸체의 공칭지름
 
 <img src="../../assets/f025d6b6a6129d29a61e9571db11064ae5af8ff257021262985d2baa31719cc1.gif" alt="KCSC image">   ：단면 내의 휨과 비틀림의 조합응력의 효과가 최대인 위치에서의 비틀림 워핑 응력
 
-<img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image">       ：볼트의 소요전단응력
+$`f_{v}`$       ：볼트의 소요전단응력
 
 <img src="../../assets/9e7cbb0a929147cdacc6d81ac7d35a3b25097de91513b56458662904cf0ca936.gif" alt="KCSC image">    ：그림 4.12-3에서 정의된 웨브 응력
 
@@ -1134,9 +1134,9 @@ $`d_s`$       ：파스너 몸체의 공칭지름
 
 <img src="../../assets/9e7cbb0a929147cdacc6d81ac7d35a3b25097de91513b56458662904cf0ca936.gif" alt="KCSC image">    ：그림 4.12-7 ~ 4.12-9에서 정의된 비구속판요소에서의 응력
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">        ：상하 플랜지에서 가장 가까운 두 접합열 사이의 수직거리
+$`g`$        ：상하 플랜지에서 가장 가까운 두 접합열 사이의 수직거리
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">        ：파스너의 게이지 열 사이의 가로방향 중심 간격
+$`g`$        ：파스너의 게이지 열 사이의 가로방향 중심 간격
 
 $`h`$        ：웨브 평면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
 
@@ -1150,9 +1150,9 @@ $`h`$        ：단순끝단스티프너의 높이
 
 <img src="../../assets/00b9da4bf77bae83851df10b97ae053c9c957b7ab2fb2ab0d5a93ff0f941cfef.gif" alt="KCSC image">      ：타정공구직결파스너의 콘크리트 속 매입 깊이
 
-<img src="../../assets/46fbf304695e1e81dd12e37856e364627a84d831d64500438cfe23f9c5d9c161.gif" alt="KCSC image">       ：웨브의 최외단부 높이
+$`h_0`$       ：웨브의 최외단부 높이
 
-<img src="../../assets/46fbf304695e1e81dd12e37856e364627a84d831d64500438cfe23f9c5d9c161.gif" alt="KCSC image">       ：그림 4.12-9에서 정의된 끝단스티프너가 없는 C형단면의 전체 폭
+$`h_0`$       ：그림 4.12-9에서 정의된 끝단스티프너가 없는 C형단면의 전체 폭
 
 <img src="../../assets/3e54fc57d8a76c18fe2a4ecd02f07dccffd8f84afb0722449224f96984a13e86.gif" alt="KCSC image">       ：공칭 봉합 높이
 
@@ -1168,7 +1168,7 @@ $`i`$        ：각 중도리선에 대한 지수
 
 $`i`$        ：시험지수
 
-<img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image">        ：각 고정장치 지수
+$`j`$        ：각 고정장치 지수
 
 $`\bar{k}`$        ：판좌굴 계수
 
@@ -1180,7 +1180,7 @@ $`\bar{k}`$        ：판좌굴 계수
 
 <img src="../../assets/08af8cf64874b329b42aefefe89d67f98c990fad1b5154e2f61c6b2e32d070ba.gif" alt="KCSC image">      ：부분요소의 좌굴에 대한 판좌굴계수
 
-<img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image">       ：전단좌굴계수
+$`k_u`$       ：전단좌굴계수
 
 <img src="../../assets/eafcad58a3833324ba3c294a7b1100d4f9d40edb44597b81b44029ea943d5ce1.gif" alt="KCSC image">       ：회전강성
 
@@ -1196,13 +1196,13 @@ $`\bar{k}`$        ：판좌굴 계수
 
 <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image">       ：타정공구직결파스너의 첨단부 길이
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">       ：자유도
+$`m`$       ：자유도
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">       ：모서리의 인장 항복점을 결정하기 위한 값
+$`m`$       ：모서리의 인장 항복점을 결정하기 위한 값
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">       ：C형단면의 전단중심으로부터 웨브의 중심면까지의 거리
+$`m`$       ：C형단면의 전단중심으로부터 웨브의 중심면까지의 거리
 
-<img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image">       ：지압접합 유형에 따른 보정계수
+$`m_i`$       ：지압접합 유형에 따른 보정계수
 
 $`n`$        ：계수
 
@@ -1228,9 +1228,9 @@ $`n_i`$       ：압축을 받는 구속판요소의 중간스티프너 개수
 
 <img src="../../assets/415b7eea275c5f5e20e9a042089807f072591f40d87de08ec87f70fe4ccd4790.gif" alt="KCSC image">       ：웨브처럼 등변응력을 받는 구속판요소의 중간스티프너 개수
 
-<img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">        ：나사산의 간격
+$`p`$        ：나사산의 간격
 
-<img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">        ：접합부의 길이방향 간격을 결정하기 위한 보의 설계하중
+$`q`$        ：접합부의 길이방향 간격을 결정하기 위한 보의 설계하중
 
 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">       ：감소계수
 
@@ -1238,7 +1238,7 @@ $`r`$        ：보정계수
 
 $`r`$        ：감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
 
-<img src="../../assets/50b22723f22647ad40a2e280af7f3f0cc2d0044b2188feef9e4c8a80147fe90d.gif" alt="KCSC image">       ：조립재 개별 단면의 감소하지 않은 원단면에 대한 최소 단면2차반경
+$`r_f`$       ：조립재 개별 단면의 감소하지 않은 원단면에 대한 최소 단면2차반경
 
 <img src="../../assets/9c47b6e9c90d71cb0be50c3a83559cf41649ed2237cd6d5c70b5fc04a3093f9b.gif" alt="KCSC image">       ：전단중심에 대한 단면극관성반경
 
@@ -3306,7 +3306,7 @@ $`V_{cr}`$ : 탄성전단좌굴강도, 웨브의 평판 부분에 대하여 4.5.
 
 <img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image"> : 강재의 탄성계수
 
-<img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image"> : 4.5.2.3절에 따라 결정한 전단좌굴계수
+$`k_u`$ : 4.5.2.3절에 따라 결정한 전단좌굴계수
 
 ##### 4.5.2.2 횡방향 웨브 스티프너가 있는 휨재
 
@@ -3346,7 +3346,7 @@ $$
 
 $`E`$  : 강재의 탄성계수
 
-<img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image"> : 다음의 ① 또는 ②에 따라 산정한 전단좌굴계수:
+$`k_u`$ : 다음의 ① 또는 ②에 따라 산정한 전단좌굴계수:
 
 ① 횡방향 스티프너가 없는 웨브, <img src="../../assets/4282054f138526d69802c37be9abefac80f9694b328d9ca3060f9c11685963b6.gif" alt="KCSC image">
 
@@ -3840,7 +3840,7 @@ $$
 
 ② 접합점의 최대간격 $`s_{\max}`$은, 직접적으로 그 접합점의 하중의 크기에 따라 결정된다. 따라서 보의 전 길이에 걸쳐 접합접의 간격을 균일하게 하는 경우에는, 하중의 크기가 국부적으로 최대인  지점에서 그 간격을 산정한다. 이러한 방법을 사용하여 비경제적으로 좁은 간격이 되는 경우에는 다음 방법 중 하나를 채택할 수 있다.
 
-③ 집중하중이 발생하는 지점에 보강 덧판을 플랜지에 용접한다. 이 보강 덧판과 플랜지를 연결하는 접합부의 설계전단강도를 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">로 하고 보의 춤을 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">로 간주한다.
+③ 집중하중이 발생하는 지점에 보강 덧판을 플랜지에 용접한다. 이 보강 덧판과 플랜지를 연결하는 접합부의 설계전단강도를 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">로 하고 보의 춤을 $`g`$로 간주한다.
 
 (2) 보의 길이를 따라서 하중 크기의 변화에 적합하게 접합 간격을 달리 한다.
 
@@ -4962,7 +4962,7 @@ $`\hat{\phi}`$=0.6
 
 여기서, $`C`$ : 표 4.8-4에 따라 산정한 지압계수
 
-<img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image"> : 표 4.8-5의 지압접합 유형에 따른 보정계수
+$`m_i`$ : 표 4.8-5의 지압접합 유형에 따른 보정계수
 
 $`d`$ : 볼트의 공칭지름
 
@@ -4972,7 +4972,7 @@ $`F_u`$ : 3.2, 3.3에 따른 강재(접합판)의 인장강도
 
 <table><caption>표 4.8-4 지압계수, <code>C</code>1</caption><tbody><tr> <td>   </td> <td colspan="2"> 표준 구멍 접합부 </td> <td colspan="2"> 대형구멍 또는 단슬롯구멍 접합부 </td></tr><tr> <td> 접합부재의 두께, t (mm) </td> <td> 부재 두께에 대한 볼트 지름의 비, <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image"> </td> <td> <code>C</code> </td> <td> 부재 두께에 대한 볼트 지름의 비, <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image"> </td> <td> <code>C</code> </td></tr><tr> <td rowspan="3"> 0.61≤<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">＜4.76 </td> <td> <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">&lt;10 </td> <td> 3.0 </td> <td> <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">&lt;7 </td> <td> 3.0 </td></tr><tr> <td> 10≤<img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">≤22 </td> <td> 4-0.1(<img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">) </td> <td> 7≤<img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">≤18 </td> <td> 1+14/(<img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">) </td></tr><tr> <td> <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">&gt;22 </td> <td> 1.8 </td> <td> <img src="../../assets/23d87393ab4b1aa90ad1df5df69d7e2872633a5d312c499770eec421c59825a6.gif" alt="KCSC image">＞18 </td> <td> 1.8 </td></tr><tr> <td colspan="5"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
 
-<table><caption>표 4.8-5 지압접합의 유형1에 따른 보정계수, <img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image"></caption><tbody><tr> <td> 지압접합의 유형 </td> <td> <img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image"> </td></tr><tr> <td> 볼트 머리와 너트 아래에 모두 와셔가 있는 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 1.00 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용된 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.75 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 대형 구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.70 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 하중과 수직한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.55 </td></tr><tr> <td> 와셔의 유무와 상관없이, 표준구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.33 </td></tr><tr> <td> 와셔의 유무와 상관없이, 대형구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.10 </td></tr><tr> <td> 와셔의 유무와 상관없이, 하중과 수직한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 0.90 </td></tr><tr> <td colspan="2"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
+<table><caption>표 4.8-5 지압접합의 유형1에 따른 보정계수, <code>m_i</code></caption><tbody><tr> <td> 지압접합의 유형 </td> <td> <code>m_i</code> </td></tr><tr> <td> 볼트 머리와 너트 아래에 모두 와셔가 있는 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 1.00 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용된 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.75 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 대형 구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.70 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 하중과 수직한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.55 </td></tr><tr> <td> 와셔의 유무와 상관없이, 표준구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.33 </td></tr><tr> <td> 와셔의 유무와 상관없이, 대형구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.10 </td></tr><tr> <td> 와셔의 유무와 상관없이, 하중과 수직한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 0.90 </td></tr><tr> <td colspan="2"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
 
 ② 볼트구멍의 변형이 설계 고려사항인 경우의 지압강도
 
@@ -5904,7 +5904,7 @@ $$
 
 $`d_b`$ : 공칭 직경 (몸체 직경)
 
-<img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image"> : 피치 (나사선 당 mm)
+$`p`$ : 피치 (나사선 당 mm)
 
 #### 4.11.5 제작에 대한 특별 요구사항
 

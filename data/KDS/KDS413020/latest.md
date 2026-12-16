@@ -1426,7 +1426,7 @@ $$
 A_{sh} = 0.09 h_{cc} s \left( 1 - \frac{F_y A_s}{P_n} \right) \left( \frac{f_{ck}}{F_{yh}} \right) \tag{4.2-1}
 $$
 
-여기서,  <img src="../../assets/9bb4559600d9b8974e1b9020995f82afdbcaaf5210dfd9ed151a79c57e85b5df.gif" alt="KCSC image">：띠철근의 중심간 거리로 측정된 구속코어의 단면치수, mm
+여기서,  $`h_{cc}`$：띠철근의 중심간 거리로 측정된 구속코어의 단면치수, mm
 
 $`s`$ ：구조부재의 길이방향으로 측정된 횡방향 철근의 간격, mm
 

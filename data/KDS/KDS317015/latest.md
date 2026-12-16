@@ -116,7 +116,7 @@ $$
 f_{n}=\frac{1}{2\pi}\sqrt{\kappa/m}=\frac{15.8}{\sqrt{\delta_{(mm)}}}\cong 4.98\sqrt{1/\delta_{(cm)}}\cong 947.5\sqrt{1/\delta_{(mm)}}(Hz) \tag{4.5-2}
 $$
 
-여기서 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">：진동절연장치가 지지하고 있는 설비의 질량 (kg)
+여기서 $`m`$：진동절연장치가 지지하고 있는 설비의 질량 (kg)
 <img src="../../assets/1bbd98f3639e083dfa03fa20cb51b1a2b5892771072a84963e7b57c2adb2a909.gif" alt="KCSC image"> : 방진기의 운전변위량 (㎝, mm)
 $`\bar{k}`$：진동절연장치의 강성 (<img src="../../assets/371e7cbf33ff7cb148a70df5d2fe3415154db26d87234e852cde1d36cef02293.gif" alt="KCSC image">)
 

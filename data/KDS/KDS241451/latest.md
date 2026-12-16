@@ -2241,7 +2241,7 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 다. 다음의 해석법을 적용한다.
 
-(가) 표 3.2-9와 표 3.2-10에서 <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 기초 깊이에서 초기의 유효연직응력이다. 즉, 수압이 보정된 굴착 전의 기초 바닥의 연직응력이다.
+(가) 표 3.2-9와 표 3.2-10에서 $`q`$는 기초 깊이에서 초기의 유효연직응력이다. 즉, 수압이 보정된 굴착 전의 기초 바닥의 연직응력이다.
 
 (나) 표 3.2-11과 표 3.2-12에서 $`H`$와 $`V`$는 각각 실제 수평응력, 실제 연직응력이다.
 
@@ -5213,7 +5213,7 @@ $$
 q_p = [ \sqrt{s} + \sqrt{(m \sqrt{s} + s)} ] q_u \tag{3.4-9}
 $$
 
-여기서, $`s`$, <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 파쇄암반 정수(표 3.4-2)
+여기서, $`s`$, $`m`$ : 파쇄암반 정수(표 3.4-2)
 
 <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> = 암의 일축압축강도(MPa)
 
@@ -5253,7 +5253,7 @@ E</td>
 실험실 규격 시료상으로 절리가 없음
 CSIR 등급: RMR=100</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 7.00
@@ -5278,7 +5278,7 @@ Tightly interlocking undisturbed rock with unweathered joints at
 절리가 풍화되지 않고, 단단히 결속된 불교란 상태(900~3000mm 크기에서)
 CSIR 등급: RMR=85</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 2.40
@@ -5303,7 +5303,7 @@ CSIR 등급: RMR=85</td>
 교란된 상태(900~3000mm 크기에서)
 CSIR 등급: RMR=65</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 0.575
@@ -5327,7 +5327,7 @@ CSIR 등급: RMR=65</td>
 보통 정도 풍화된 절리를 다수 가지는 상태 (간격 300~900mm)
 CSIR 등급: RMR=44</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 0.128
@@ -5351,7 +5351,7 @@ CSIR 등급: RMR=44</td>
 50~300mm 간격의 풍화된 절리가 많고 비지(gouge)가 있는 상태; clean compacted waste rock.
 CSIR 등급: RMR=23</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 0.0029
@@ -5375,7 +5375,7 @@ CSIR 등급: RMR=23</td>
 간격 50mm 미만의 절리가 매우 많고 비지가 있음. Waste rock with fines.
 CSIR 등급: RMR=3</td>
 <td>
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
+<code>m</code>
 <code>s</code></td>
 <td>
 0.007

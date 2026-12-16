@@ -132,7 +132,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ∙<img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"> : 앵커의 유효묻힘깊이, mm
 
-∙<img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> : 인장에 의한 기본 콘크리트 브레이크아웃강도 계수
+∙$`k_C`$ : 인장에 의한 기본 콘크리트 브레이크아웃강도 계수
 
 ∙<img src="../../assets/26495e2b8d6efe796f9756c36529e154ddff3af82cdb41b07272c634bea8d93a.gif" alt="KCSC image"> : 프라이아웃강도 계수
 
@@ -601,7 +601,7 @@ $$
 N_b = k_c \lambda_a \sqrt{f_{ck}} h_{ef}^{1.5} \tag{4.3-5}
 $$
 
-여기서, 선설치앵커에 대해서 <img src="../../assets/ad4a7acbacf9687de03ae1ca2c29adf887e65c9d32a948ac73a5b6e4a20da3e8.gif" alt="KCSC image">이며, 후설치앵커에 대한 <img src="../../assets/b1a7c626a77597702a21011a50b7c8bdf7dba7b9078bc7e2ed3363b7ae56c572.gif" alt="KCSC image">이다. 후설치앵커의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> 값은 별도의 제품 시험에 근거하여 7 이상의 값을 사용할 수 있으나, 10을 초과할 수 없다. 또한 묻힘깊이가 280mm<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"><img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">635mm인 선설치 헤드스터드와 헤드볼트에서 $`N_b`$는 식 (4.3-6) 값 이하이어야 한다.
+여기서, 선설치앵커에 대해서 <img src="../../assets/ad4a7acbacf9687de03ae1ca2c29adf887e65c9d32a948ac73a5b6e4a20da3e8.gif" alt="KCSC image">이며, 후설치앵커에 대한 <img src="../../assets/b1a7c626a77597702a21011a50b7c8bdf7dba7b9078bc7e2ed3363b7ae56c572.gif" alt="KCSC image">이다. 후설치앵커의 $`k_C`$ 값은 별도의 제품 시험에 근거하여 7 이상의 값을 사용할 수 있으나, 10을 초과할 수 없다. 또한 묻힘깊이가 280mm<img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"><img src="../../assets/5098416965b52ced695079b6b662539c04716b0f77698158587a396730a2cc1f.gif" alt="KCSC image"><img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">635mm인 선설치 헤드스터드와 헤드볼트에서 $`N_b`$는 식 (4.3-6) 값 이하이어야 한다.
 
 $$
 N_b = 3.9 \lambda_a \sqrt{f_{ck}} h_{ef}^{5/3} \tag{4.3-6}
@@ -637,11 +637,11 @@ $$
 
 <img src="../../assets/011a2ab9a26ce7e65d36a2119a5feef8d2d1b4613ff3324430a06a6ea755338c.gif" alt="KCSC image">
 
-② 식 (4.3-5)의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image">로 7을 사용한 후설치앵커
+② 식 (4.3-5)의 $`k_C`$로 7을 사용한 후설치앵커
 
 <img src="../../assets/3fdc74bc958f1184d6b363d89771de7134d1dbd8126d791284498d900f59af55.gif" alt="KCSC image">
 
-여기서, 식 (4.3-5)에 사용되는 후설치앵커의 <img src="../../assets/7e4d7f87444f2a286974c1b2cc23931007721677834ac56211bc65704f661212.gif" alt="KCSC image"> 값은 비균열 콘크리트와 균열 콘크리트에 대하여 별도의 제품 평가 보고서에 의해 산정할 수 있으며, 이때 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">는 1.0을 적용하여야 한다. 사용하중을 받을 때 균열이 발생하는 경우에는 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">은 선설치앵커와 후설치앵커 모두 1.0을 적용하여야 하고, 후설치앵커를 균열 콘크리트에 사용하려면 사전에 그 성능이 입증되어야 한다. 콘크리트에서 균열은 KDS 14 20 20(4.2.3)에 따라 배치된 휨보강철근 또는 구속철근에 의해 제어되어야 한다.
+여기서, 식 (4.3-5)에 사용되는 후설치앵커의 $`k_C`$ 값은 비균열 콘크리트와 균열 콘크리트에 대하여 별도의 제품 평가 보고서에 의해 산정할 수 있으며, 이때 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">는 1.0을 적용하여야 한다. 사용하중을 받을 때 균열이 발생하는 경우에는 <img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image">은 선설치앵커와 후설치앵커 모두 1.0을 적용하여야 하고, 후설치앵커를 균열 콘크리트에 사용하려면 사전에 그 성능이 입증되어야 한다. 콘크리트에서 균열은 KDS 14 20 20(4.2.3)에 따라 배치된 휨보강철근 또는 구속철근에 의해 제어되어야 한다.
 
 (7)위 (6)의 규정에 따라서 쪼개짐을 제어하기 위한 보조철근을 사용하지 않는 비균열 콘크리트에 사용되는 후설치앵커의 수정계수는 다음과 같다.
 

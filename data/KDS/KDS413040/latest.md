@@ -452,27 +452,27 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/25846d600e6db5c45aeb46cbd5ffa5700218a1fb29d1ede8a454fd2ab6cdb055.gif" alt="KCSC image"> : 그림 4.1-5와 같이 단부 스티프너에서 산정된 응력(<img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image">)으로 변형이 결정하기 위한 하중에 대해서 유효단면으로 산정, MPa
 
-● <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> : 산정된 볼트의 응력, MPa
+● $`f_{v}`$ : 산정된 볼트의 응력, MPa
 
 ● <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">, <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image"> : 그림 4.1-2에 정의된 웨브 응력, MPa
 
 ● <img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image"> : 그림 4.1-5에 정의된 단부 스티프너 응력 , MPa
 
-● <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> : 상·하 플랜지로부터 가장 가까운 접합부 두 열사이의 수직거리, mm
+● $`g`$ : 상·하 플랜지로부터 가장 가까운 접합부 두 열사이의 수직거리, mm
 
 ● $`h`$ : 웨브 면에서 측정한 웨브의 춤, mm
 
-● <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image"> : 휨-비틀림좌굴에 대한 단면성능
+● $`j`$ : 휨-비틀림좌굴에 대한 단면성능
 
 ● $`\bar{k}`$ : 판좌굴계수
 
-● <img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image"> : 전단좌굴계수
+● $`k_u`$ : 전단좌굴계수
 
-● <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : ㄷ형강에서 전단중심과 웨브 중심 사이의 거리, mm
+● $`m`$ : ㄷ형강에서 전단중심과 웨브 중심 사이의 거리, mm
 
 ● $`n`$ : 계수
 
-● <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> : 웨브면에 작용하는 등분포 계수하중, N/mm
+● $`q`$ : 웨브면에 작용하는 등분포 계수하중, N/mm
 
 ● $`r`$ : 감소되지 않은 단면의 단면2차반경, mm
 
@@ -1492,7 +1492,7 @@ $$
 
 = <img src="../../assets/f07a73c783354ece079e08d922cf1ae42cde3b43efb0e896a1c13a3276a975db.gif" alt="KCSC image">(<img src="../../assets/6bdbca607f6e94ff08f8755d73004c59f25eaab8b38937ccf7f1d7fc15d606ee.gif" alt="KCSC image">인 경우)            (4.1-54)
 
-<img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image"> = <img src="../../assets/a5dec98a1bbe74af252c3b18487a000959ff7a097dfbb363a57867cd4fad8924.gif" alt="KCSC image">(<img src="../../assets/5e9e9c950e6454e0726b2982d18d7d05f8746c619a10e5ceef185f34b6a6500b.gif" alt="KCSC image">인 경우)       (4.1-55)
+$`k_u`$ = <img src="../../assets/a5dec98a1bbe74af252c3b18487a000959ff7a097dfbb363a57867cd4fad8924.gif" alt="KCSC image">(<img src="../../assets/5e9e9c950e6454e0726b2982d18d7d05f8746c619a10e5ceef185f34b6a6500b.gif" alt="KCSC image">인 경우)       (4.1-55)
 
 = <img src="../../assets/cb14d5c880f7854f04a0b37bf96a50339e644e771369624dc302951a0b30fff5.gif" alt="KCSC image">(<img src="../../assets/f74c75d99fb7c0adedc6e1aa4572703b7ffb061a1a63f480388765c455fa7c00.gif" alt="KCSC image">인 경우)         (4.1-56)
 
@@ -1656,7 +1656,7 @@ $$
 
 여기서, $`F_{ni}`$ : 표 4.2-2에 주어진 공칭인장응력, MPa
 
-<img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> : 동일한 계수하중으로 산출된 소요전단응력, MPa
+$`f_{v}`$ : 동일한 계수하중으로 산출된 소요전단응력, MPa
 
 (3) 소요전단강도는 설계전단강도, <img src="../../assets/4215f9c2a1b71217ff18146e21e37286a75e3a035f8318501347b245bda92ff0.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서, $`\hat{\phi}`$과 $`F_{nv}`$는 표 4.2-2에 따라 결정하여야 한다.
 
@@ -2210,7 +2210,7 @@ $`J`$ : 단면의 생브낭 비틀림 상수, mm6
 
 $`C_\omega`$ : 단면의 뒤틀림 상수, mm6
 
-<img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image"> : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f0753345417e6c8bf64228.gif" alt="KCSC image">          (4.5-25)
+$`j`$ : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f0753345417e6c8bf64228.gif" alt="KCSC image">          (4.5-25)
 
 <img src="../../assets/69c840a0c8492689d0d496d7b8f507673f807f3455a90cf54d4331fce9e77e67.gif" alt="KCSC image"> 는 구조안전측면에서 모든 경우에 대해서 1.0을 적용할 수 있다. 자유단이 비지지된 캔틸레버나 돌출부에 대해서는 1.0을 적용하여야 한다. 축하중과 휨모멘트의 조합력을 받는 부재의 경우(4.7.1)에는 1.0을 적용하여야 한다.
 
@@ -2240,7 +2240,7 @@ $`h`$ : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
 
 웨브가 두 개 또는 그 이상의 판재로 구성된 경우, 각 판재는 전단력을 분담하여 전달하는 개별요소로 간주한다.
 
-예외) 4.2.6의 요구사항을 만족하는 횡방향 스티프너를 갖는 보 웨브의 경우, 공칭전단강도는,<img src="../../assets/f7c37e64ae7de3105233cf47e2e8630f3d13d9ccde61c58414412ec04dfcdbcc.gif" alt="KCSC image">로 계산하여야 한다. 단, <img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image">는 4.2.6에 따라 결정하여야 한다.
+예외) 4.2.6의 요구사항을 만족하는 횡방향 스티프너를 갖는 보 웨브의 경우, 공칭전단강도는,<img src="../../assets/f7c37e64ae7de3105233cf47e2e8630f3d13d9ccde61c58414412ec04dfcdbcc.gif" alt="KCSC image">로 계산하여야 한다. 단, $`k_u`$는 4.2.6에 따라 결정하여야 한다.
 
 #### 4.5.3 휨과 전단의 조합력이 작용할 때의 강도
 
@@ -2356,7 +2356,7 @@ $`h`$ : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
 
 $`\bar{k}`$ : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9da1e079c099103198b625.gif" alt="KCSC image">                          (4.5-49)
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : <img src="../../assets/6a1e84ab83a7f3fd28285a9e85af07e99399d26e4e00af4c096a6d694213f8b9.gif" alt="KCSC image">                              (4.5-50)
+$`m`$ : <img src="../../assets/6a1e84ab83a7f3fd28285a9e85af07e99399d26e4e00af4c096a6d694213f8b9.gif" alt="KCSC image">                              (4.5-50)
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
 
@@ -2516,11 +2516,11 @@ $$
 
 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image"> : 접합부의 설계인장강도(4.2)
 
-<img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> : 상·하부 플랜지로부터 가장 가까운 접합부 두 열 사이의 수직거리, mm
+$`g`$ : 상·하부 플랜지로부터 가장 가까운 접합부 두 열 사이의 수직거리, mm
 
-<img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> : 보에 작용하는 계수하중의 세기(결정방법은 다음에 의한다)
+$`q`$ : 보에 작용하는 계수하중의 세기(결정방법은 다음에 의한다)
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 한 개의 ㄷ형강의 전단중심과 웨브 중심 사이의 거리, mm
+$`m`$ : 한 개의 ㄷ형강의 전단중심과 웨브 중심 사이의 거리, mm
 
 <img src="../../assets/f0f9ae6becb4952058bcd2e82e32331009fd66638ac223a15f98ab0fecd6e6f0.gif" alt="KCSC image">
 
@@ -2546,7 +2546,7 @@ $`\alpha`$ : 계수
 
 $`I_y`$ : 웨브에 수직인 중심축에 대한 ㄷ형강 단면 2차모멘트, mm4
 
-계수하중의 세기, <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 계수집중하중 또는 반력의 크기를 지압길이로 나누어 산정한다. 등분포하중을 받는 보의 경우, <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 등분포계수하중 세기의 3배 크기로 한다. 집중하중 또는 반력의 지압길이가 용접간격 s보다 작을 경우, 하중 또는 반력에 가장 가까운 용접 또는 접합부 소요강도, $`P_u`$는 다음 식에 의하여 산정한다.
+계수하중의 세기, $`q`$는 계수집중하중 또는 반력의 크기를 지압길이로 나누어 산정한다. 등분포하중을 받는 보의 경우, $`q`$는 등분포계수하중 세기의 3배 크기로 한다. 집중하중 또는 반력의 지압길이가 용접간격 s보다 작을 경우, 하중 또는 반력에 가장 가까운 용접 또는 접합부 소요강도, $`P_u`$는 다음 식에 의하여 산정한다.
 
 $$
 T_s = \frac{P_u m}{2 g} \tag{4.7-3}
@@ -2556,7 +2556,7 @@ $$
 
 가. 하중세기의 변화에 따라 연결부 간격을 다르게 한다.
 
-나. 집중하중이 발생하는 지점의 플랜지에 보강 커버플레이트를 용접한다. 이 경우, 플레이트를 플랜지에 합친 연결부의 설계전단강도로서 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">를 사용하고, <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">는 보춤으로 한다.
+나. 집중하중이 발생하는 지점의 플랜지에 보강 커버플레이트를 용접한다. 이 경우, 플레이트를 플랜지에 합친 연결부의 설계전단강도로서 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">를 사용하고, $`g`$는 보춤으로 한다.
 
 ##### 4.7.1.2 압축요소에서 접합부 간격
 
@@ -2622,7 +2622,7 @@ $`a`$ : 가새 중심선 사이의 거리, mm
 
 <img src="../../assets/c2684de47fe64bb1f6b9fcaa0009277a90234a416e0d3ff7434a0a0984ae7dca.gif" alt="KCSC image"> (Z형강의 경우)                  (4.7-4)
 
-<img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 4.7.11에 규정된 전단중심과 웨브중앙면 사이의 거리, mm
+$`m`$ : 4.7.11에 규정된 전단중심과 웨브중앙면 사이의 거리, mm
 
 $`d`$ : 채널 춤, mm
 
