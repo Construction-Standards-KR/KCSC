@@ -446,7 +446,7 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 여기서,  <img src="../../assets/f703e69eb48320d2b65cee884da606ceb3a170f2274b0cc0aa3f12f56282e895.gif" alt="KCSC image"> : 담수층의 염도(tf/㎥), <img src="../../assets/808748e2fe83ba0b4e6f86be0059fd212401a5e35537611d0d49c7929463c79e.gif" alt="KCSC image"> : 염수층의 염도 또는 초기의 해수의 염도(tf/㎥)
 
-<img src="../../assets/0c84dd26be3d4bddc0862dce490e457996710743f94aa846499de4cd2e76422f.gif" alt="KCSC image"> : 하천유입수의 염도(tf/㎥), <img src="../../assets/37fc014b40b40a0df7aa6792d41a9e8ebfe1af0c7bb018b731571a290c0262fc.gif" alt="KCSC image"> : 하천의 유입량(㎥/s)
+<img src="../../assets/0c84dd26be3d4bddc0862dce490e457996710743f94aa846499de4cd2e76422f.gif" alt="KCSC image"> : 하천유입수의 염도(tf/㎥), $`Q`$ : 하천의 유입량(㎥/s)
 
 <img src="../../assets/76344f64954d7534e41b89c3368ecb4d90fd4f1d5756d88ca5f8d5ebbd1c81b5.gif" alt="KCSC image"> : 내부경계층에서 담수층으로 혼입되는 염분확산속도(m/s)
 

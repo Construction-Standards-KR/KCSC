@@ -176,7 +176,7 @@ captured_blocks_sha256: "d907f5c2de7feabe6cc81a2ec4e9d8e13242c20e347f67d9bbd1213
 
 $`A_c`$     ＝ 부재의 단면적(<img src="../../assets/56da085b095a2002dc88bc2f30b307780a8b7b5aa60255a68da0018c03a45dc2.gif" alt="KCSC image">)
 
-<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="KCSC image">     ＝ 콘크리트의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_c`$     ＝ 콘크리트의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/f250a132aeac817c0305a6989e716d604095929d67712b89e269efc7b5c41a34.gif" alt="KCSC image">    ＝ 재령 28일에서 콘크리트의 초기 접선탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
@@ -186,7 +186,7 @@ $`A_c`$     ＝ 부재의 단면적(<img src="../../assets/56da085b095a2002dc88b
 
 <img src="../../assets/752852fe880ab292ad610cf5e21d1b6e605b865bc673ccc59ce469d36cffc7ec.gif" alt="KCSC image">     ＝ 콘크리트의 순간탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="KCSC image">     ＝ 철근의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+$`\Xi_s`$     ＝ 철근의 탄성계수(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="KCSC image">  ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서 콘크리트의 압축응력(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
@@ -598,7 +598,7 @@ $`d'`$  = 압축연단에서 압축철근의 중심까지의 거리
 
 <img src="../../assets/d1c5a81dd03305beb085dd3595cdc39f4da5fb06cb2493ea2b026c9c1aa7dc0a.gif" alt="KCSC image">   = 지지부 내면 사이의 순지간
 
-<img src="../../assets/4c498a97fadf7f63fe12374539cf9fb07296b787e5d841a99d1bcb8ef9b55302.gif" alt="KCSC image">   = 압축부재의 비지지장
+$`l_u`$   = 압축부재의 비지지장
 
 <img src="../../assets/d078e0182c011cb8c8d75f9facc1afa87a8715c1d6f73986ba213e2905852ba3.gif" alt="KCSC image"> = 단면의 공칭휨강도
 
@@ -868,7 +868,7 @@ $`\hbar`$    ＝ 부재의 총 높이(mm)
 
 $`\mathbf{I}`$     ＝ 단면도심에서의 단면 2차모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
 
-<img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="KCSC image">    ＝ 긴장재의 단위 길이당 파상마찰 계수 (1/m)
+$`\tilde{k}`$    ＝ 긴장재의 단위 길이당 파상마찰 계수 (1/m)
 
 $`\mu`$    ＝ 곡률마찰계수 (1/rad)
 
@@ -876,15 +876,15 @@ $`\mu`$    ＝ 곡률마찰계수 (1/rad)
 
 <img src="../../assets/a387ac6d7d577ad7ac2cfe90d1d797f772f98a16751a337581def37d8f7568e9.gif" alt="KCSC image">    ＝ 정착단으로부터 임의의 점 $`\bar{x}`$까지의 긴장재의 길이(mm)
 
-<img src="../../assets/7b3fada8ba03292178b90a104b8b00b30c62912ed32261a52b3ce0dd40faac06.gif" alt="KCSC image">  ＝ 외부작용하중에 의한 휨균열 모멘트
+$`M_{cr}`$  ＝ 외부작용하중에 의한 휨균열 모멘트
 
 <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image"> ＝ 계수하중에 의해 발생하는 단면의 최대 모멘트
 
-<img src="../../assets/f9125b53def6eb6a184b21f5647a6c7e6c825e5e1e662365bd4e9c7e138844fd.gif" alt="KCSC image">  ＝ 부재의 공칭모멘트
+$`M_n`$  ＝ 부재의 공칭모멘트
 
 $`\mathcal{M}_{u}`$  ＝ 단면의 계수모멘트( &lt; $`\phi M_n`$ )
 
-<img src="../../assets/37fc014b40b40a0df7aa6792d41a9e8ebfe1af0c7bb018b731571a290c0262fc.gif" alt="KCSC image">    ＝ 단면도심에서의 단면 1차 모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
+$`Q`$    ＝ 단면도심에서의 단면 1차 모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
 
 <img src="../../assets/7982b3c8ab42618600dd6672ab02bcc6595ea167112e089d1fd8796e92cfc125.gif" alt="KCSC image">    ＝ 강재지수( <img src="../../assets/f13d7696e68d3c28a046b53badc8a821768696620bac494fdb8a284076ec2069.gif" alt="KCSC image"> )
 
@@ -916,7 +916,7 @@ $`y_{\mp}`$    ＝ 철근을 무시한 총 단면의 도심축으로부터 인�
 
 $`\alpha`$    ＝ 정착단에서 임의점 $`\bar{x}`$까지 프리스트레스 긴장재의 각의 총 변화(rad)
 
-<img src="../../assets/25ec9c6d6123c2f029fd54c4169650dc2cd3de8b09aa0ae0e37457f0bc5fbc34.gif" alt="KCSC image">   ＝ 등가직사각형 응력분포의 깊이와 중립축 거리와의 비
+$`\beta_1`$   ＝ 등가직사각형 응력분포의 깊이와 중립축 거리와의 비
 
 <img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="KCSC image">    ＝ 인장철근비( <img src="../../assets/9109469a22135084ed701378d5971f7ead0a6466bd4d6f9c5fac4acde413a10f.gif" alt="KCSC image"> )
 
@@ -2418,7 +2418,7 @@ $$
 
 $`c`$   : 부분분포하중의 분포폭의 단(端)에서 슬래브의 자유단까지의 거리(m)
 
-<img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="KCSC image">    : 바닥판의 지간(m) 또는 슬래브의 지간(m)
+$`\tilde{i}`$    : 바닥판의 지간(m) 또는 슬래브의 지간(m)
 
 $`i_d`$   : 고정하중에 대한 바닥판의 지간(m)
 
@@ -2636,7 +2636,7 @@ $$
 
 ② 철근의 간격이 너무 좁으면 콘크리트의 타설이 어려워지게 되며, 반대로 철근의 간격이 너무 넓으면 열차하중이 집중되어 작용하는 경우에 바닥판에 나쁜 영향이 생기는 것을 고려하여 철근 중심간격의 최댓값 및 최솟값을 규정해야 한다. 따라서, 철근의 중심간격은 최소 100 mm이상 최소 300 mm 이하로 해야 한다. 다만, 바닥판 지간방향의 인장 주철근의 중심간격은 바닥판의 두께를 넘어서는 안 된다.
 
-③ 철근콘크리트 연속판에서 바닥판 지간방향의 철근을 구부리는 경우에 그림 4.8-8에 있는 것과 같이 복부 앞면에서 <img src="../../assets/4d03ce2d3e1260f141cd3a3962ad442c3d88cda53c021ba5f963eadc03a7ab92.gif" alt="KCSC image">되는 단면에서 구부린다. 다만, 철근을 휘어 올리는 위치에서의 정모멘트는 지간 중앙부에서의 휨모멘트의 80% 정도이고 또 휘어 올리는 위치에서의 부모멘트는 지점위의 휨모멘트의 50% 정도 되기 때문에 바닥판 지간 중앙부 철근량의 80% 이상 및 복부 앞면 철근량의 50% 이상은 각각 구부리지 않고 연속하여 배치해야 한다. 여기서, <img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="KCSC image">은 지지보의 중심간격이다.
+③ 철근콘크리트 연속판에서 바닥판 지간방향의 철근을 구부리는 경우에 그림 4.8-8에 있는 것과 같이 복부 앞면에서 <img src="../../assets/4d03ce2d3e1260f141cd3a3962ad442c3d88cda53c021ba5f963eadc03a7ab92.gif" alt="KCSC image">되는 단면에서 구부린다. 다만, 철근을 휘어 올리는 위치에서의 정모멘트는 지간 중앙부에서의 휨모멘트의 80% 정도이고 또 휘어 올리는 위치에서의 부모멘트는 지점위의 휨모멘트의 50% 정도 되기 때문에 바닥판 지간 중앙부 철근량의 80% 이상 및 복부 앞면 철근량의 50% 이상은 각각 구부리지 않고 연속하여 배치해야 한다. 여기서, $`\tilde{i}`$은 지지보의 중심간격이다.
 
 <img src="../../assets/e2e52db499cf7fdd1a9620b12c47828d8ca5e33cb39c77b601117c1782aea939.gif" alt="묶음 개체입니다.">
 
@@ -2708,7 +2708,7 @@ $`b`$      : 환산복부폭(mm)
 
 <img src="../../assets/74146ef3389daec3467dcbc95e26009ebb20e45e775f2c5d912ce16a4b25b2d1.gif" alt="KCSC image"> : 받침부의 둔각부에 배치하는 경사단위폭(1m)당의 철근량으로, K의 값은 그림 4.9-9에서 구해야 한다(mm<img src="../../assets/cee2c7c28a9c09658e21e2e43cbd06c3b1c0f043435098f7762141e899046637.gif" alt="KCSC image">).
 
-<img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="KCSC image">       : 슬래브교의 지간(m)
+$`\tilde{i}`$       : 슬래브교의 지간(m)
 
 $`z_n`$      : 받침의 중심간격(m)
 
@@ -2752,7 +2752,7 @@ $`z_n`$      : 받침의 중심간격(m)
 
 <img src="../../assets/11c2192db729ad73b18ed2ef8492dce0d0df5e1697b133de2158974589019cec.gif" alt="KCSC image">：<img src="../../assets/4f4fbb27ac5cde9b16e7685272b0aaf533b1f74978f919179b3313003083a959.gif" alt="KCSC image">           (4.9-1)
 
-사각이 30°이상인 경우 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="KCSC image">=1/6로 하는 것이 좋다.
+사각이 30°이상인 경우 $`\beta`$=1/6로 하는 것이 좋다.
 
 ③ 4.9.3 (1)④, ⑤의 규정에 따라 단면력을 계산하는 경우, 슬래브교의 지간은 직슬래브교에 있어서는 받침중심간격인 $`z_n`$으로, 사각 45° 이하의 경사슬래브교에 있어서는 식 (4.9-2)에 따라 각각 결정하도록 한다.
 
@@ -2858,7 +2858,7 @@ $`z_n`$      : 받침의 중심간격(m)
 
 #### 4.10.3 구조해석
 
-(1) 거더의 단면력은 격자 구조이론에 의하여 계산해야 한다. 다만 직교로서 바닥판의 지간이 짧고 판구조로 볼 수 있을 때에는 직교이방성 판이론에 따라 단면력을 계산하여도 된다. 한편, 보도가 양측에 설치된 경우 캔틸레버 슬래브의 내민길이가 주거더 간격의 1/2 이하인 경우, 그리고 4.10.2(1) 및 (2)의 규정에 따라 가로보가 설치된 경우에는 다음의 방법에 따라 주거더의 단면력을 계산하여도 좋다. 고정하중은 전체 고정하중에 의한 단면력을 주거더의 개수로 나눈 값을 주거더의 단면력으로 해야 한다. 열차하중은 바닥판의 폭에 주재하하중을 만재시켜서 구한 단면력을 주거더의 개수로 나눈 값으로 하는데 이형(耳형) 계수 $`\alpha`$, 그 밖의 형태의 거더에는 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="KCSC image">를 곱하여 주거더의 단면력으로 하여도 좋다.(표 4.10-1 참조)
+(1) 거더의 단면력은 격자 구조이론에 의하여 계산해야 한다. 다만 직교로서 바닥판의 지간이 짧고 판구조로 볼 수 있을 때에는 직교이방성 판이론에 따라 단면력을 계산하여도 된다. 한편, 보도가 양측에 설치된 경우 캔틸레버 슬래브의 내민길이가 주거더 간격의 1/2 이하인 경우, 그리고 4.10.2(1) 및 (2)의 규정에 따라 가로보가 설치된 경우에는 다음의 방법에 따라 주거더의 단면력을 계산하여도 좋다. 고정하중은 전체 고정하중에 의한 단면력을 주거더의 개수로 나눈 값을 주거더의 단면력으로 해야 한다. 열차하중은 바닥판의 폭에 주재하하중을 만재시켜서 구한 단면력을 주거더의 개수로 나눈 값으로 하는데 이형(耳형) 계수 $`\alpha`$, 그 밖의 형태의 거더에는 $`\beta`$를 곱하여 주거더의 단면력으로 하여도 좋다.(표 4.10-1 참조)
 
 <table><caption>표 4.10-1 계수 <img src="../../assets/13274364f97f40e6d118024a9b80a71783d6b0182f45ed31eaa20f1b9d432747.gif" alt="KCSC image"> 및 <img src="../../assets/c2fc44bdddc180846533c46da6e9c92a5256740f13a14121c939c54a3868983e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td> 바닥판의 폭(m) </td> <td> <img src="../../assets/13274364f97f40e6d118024a9b80a71783d6b0182f45ed31eaa20f1b9d432747.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c2fc44bdddc180846533c46da6e9c92a5256740f13a14121c939c54a3868983e.gif" alt="KCSC image"> </td></tr><tr> <td> 5.5 m 이상 5.5 m 미만 </td> <td> 1.1 1.0 </td> <td> 0.95 1.0 </td></tr></tbody></table>
 
@@ -2910,7 +2910,7 @@ $`b`$   : 거더의 위 플랜지폭(mm)
 
 <img src="../../assets/616bfe91a19dcd26c8d98ed654a39eb2a6281b0a6721e6b92a2acb8fa5f5766d.gif" alt="KCSC image">  : 중간지점상의 휨모멘트(<img src="../../assets/4f2466e8c4a7a7ee4f77337b8e732251e8d9a612a145f43a3d7e236858db18d0.gif" alt="KCSC image">)
 
-<img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="KCSC image"> : 중간지점상의 설계휨모멘트(<img src="../../assets/4f2466e8c4a7a7ee4f77337b8e732251e8d9a612a145f43a3d7e236858db18d0.gif" alt="KCSC image">) 
+$`M_1`$ : 중간지점상의 설계휨모멘트(<img src="../../assets/4f2466e8c4a7a7ee4f77337b8e732251e8d9a612a145f43a3d7e236858db18d0.gif" alt="KCSC image">) 
 
 <img src="../../assets/e01be0ed5393b6ff766315931ba02bda00c42a758cce103fda3b82cfa980facb.gif" alt="KCSC image"> : 거더와 바닥판의 온도차나 건조수축차로 인해 거더와 바닥판의 결합면에 발생하는 축방향력(kN)
 

@@ -94,11 +94,11 @@ captured_blocks_sha256: "81433a16959e78bbd7c9f0bc6ce97d1ed69388da88e7a37ba300290
 
 ·<img src="../../assets/17cdf81482cf488de43968ed34996d3f2f5a95dd8707e163ccd10d49ba73ba7f.gif" alt="h_s"> : 강관 단면의 지름, mm
 
-·<img src="../../assets/be2c1be3a36b3159df629c0e200d034ab59c80c1afd591de4cd2ca59850e0310.gif" alt="I_g"> : 철근을 무시한 콘크리트 전체 단면의 중심축에 대한 단면2차모멘트
+·$`I_Q`$ : 철근을 무시한 콘크리트 전체 단면의 중심축에 대한 단면2차모멘트
 
 ·<img src="../../assets/9a8ec92424a92af49da9e00114eb4a95dcc73fd0fb3ba7db6c51fde01905b9cb.gif" alt="I_sx"> : 합성부재 단면의 중심축에 대한 구조용 형강 또는 강관의 단면2차모멘트
 
-·<img src="../../assets/aa37a7b688dfe9139130a5179639a6160dc7bc5c881b202ee6096b5bbb5ca02a.gif" alt="r"> : 압축부재의 단면 회전반지름
+·$`r`$ : 압축부재의 단면 회전반지름
 
 ·$`s`$ : 부재 길이방향의 전단연결재 간격
 
@@ -218,7 +218,7 @@ $$
 r = \sqrt{\frac{0.2E_c I_g + E_s I_{sx}}{0.2E_c A_g + E_s A_{sx}}} \tag{4.3-1}
 $$
 
-정밀한 계산 대신에 KDS 14 20 20의 식 (4.4-6), 식 (4.4-14)의 <img src="../../assets/e876ea1fb37f2bfefca2de8512ce37dc076c6b76b5c7dc3db4caf5d36e4dfef2.gif" alt="EI">는 KDS 14 20 20의 식 (4.4-7)이나 다음 식 (4.3-2) 중에서 하나를 사용하여야 한다.
+정밀한 계산 대신에 KDS 14 20 20의 식 (4.4-6), 식 (4.4-14)의 $`EI`$는 KDS 14 20 20의 식 (4.4-7)이나 다음 식 (4.3-2) 중에서 하나를 사용하여야 한다.
 
 $$
 EI = \frac{0.2E_c I_g}{1 + \beta_d} + E_s I_{sx} \tag{4.3-2}

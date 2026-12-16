@@ -84,13 +84,13 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·<img src="../../assets/d9ff55b95ff88f3f07579bdf9c325bc867450c847ce73369c910914402a5a817.gif" alt="E"> : 지진하중 또는 그에 의해서 생기는 단면력
 
-·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}"> : 콘크리트의 할선탄성계수, MPa
+·$`\Xi_c`$ : 콘크리트의 할선탄성계수, MPa
 
 ·<img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E  _{ci}"> : 콘크리트의 초기접선탄성계수, MPa
 
 ·<img src="../../assets/0e63b9ae38a4366bc3e42cae664e8b904cfd4a4b99db202a37ea37579c26c41b.gif" alt="E  _{ps}"> : 긴장재의 탄성계수, MPa
 
-·<img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="E  _{s}"> : 철근의 탄성계수, MPa
+·$`\Xi_s`$ : 철근의 탄성계수, MPa
 
 ·<img src="../../assets/9320a4eb188062b10e7bb4e04d61d0b938537ce7b3749192511d43007ac0c51e.gif" alt="E  _{ss}"> : 형강의 탄성계수, MPa
 
@@ -124,9 +124,9 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·<img src="../../assets/ac40264135f0bcaf4adae3a28fab267e425ba9f1c00afb43d1cfa33874a10fb7.gif" alt="m  _{c}"> : 콘크리트의 단위용적질량, kg/m3
 
-·<img src="../../assets/e779d3518c4587926ac809626ae1942b9d7722f371fd06b800f101d5ba9f73d7.gif" alt="P  _{b}"> : 균형상태에서 공칭축강도
+·$`P_b`$ : 균형상태에서 공칭축강도
 
-·<img src="../../assets/523c6adf7aee557fd7c6df32d83d19db65946e9170eeeb9c64a1475155117c80.gif" alt="P  _{n}"> : 주어진 편심에서 공칭축강도
+·$`P_n`$ : 주어진 편심에서 공칭축강도
 
 ·$`\mathcal{R}`$ : 강우하중 또는 이에 의해서 생기는 단면력
 
@@ -148,7 +148,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·<img src="../../assets/38eda8fbd3a42390293634f769f36835c0981cd1f028bee27851bb48c8d774d6.gif" alt="alpha_H"> : 토피 두께의 연직방향 하중 <img src="../../assets/a58000cc2783b2c39c18e11264daf7a91863374c952c3f511ba61fc0631846fa.gif" alt="H_v">에 대한 보정계수
 
-·<img src="../../assets/25ec9c6d6123c2f029fd54c4169650dc2cd3de8b09aa0ae0e37457f0bc5fbc34.gif" alt="beta_1"> : 콘크리트 강도에 따른 중립축 위치에 관련된 계수. KDS 14 20 20(4.1.1(7)③) 참조
+·$`\beta_1`$ : 콘크리트 강도에 따른 중립축 위치에 관련된 계수. KDS 14 20 20(4.1.1(7)③) 참조
 
 ·<img src="../../assets/e7c658b85d2090c060a7e9fd9ada3df3791b20b6d2e7279871a119967edf0cf4.gif" alt="varepsilon_t"> : 공칭축강도에서 최외단 인장철근의 순인장변형률:유효프리스트레스 힘, 크리프, 건조수축 및 온도에 의한 변형률은 제외함
 

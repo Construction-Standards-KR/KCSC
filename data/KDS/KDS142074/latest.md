@@ -86,7 +86,7 @@ captured_blocks_sha256: "a6d8f7dc3ea2944d77c57395aff48fab105869370bc824a1a27bb51
 
 ·<img src="../../assets/938b7d6009b0cc9a3d9b98775b17381c54ac84f9f379c013f6750adccfba744f.gif" alt="f_t"> : 계수하중에 의한 접합부에 유발된 콘크리트의 인장응력, MPa
 
-·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}"> : 콘크리트의 탄성계수
+·$`\Xi_c`$ : 콘크리트의 탄성계수
 
 ·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 

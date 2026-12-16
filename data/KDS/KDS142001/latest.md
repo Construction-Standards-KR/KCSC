@@ -606,7 +606,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·탄산화 한계깊이(limit depth): 콘크리트 구조물이 탄산화로 내구성능 저하를 일으키기 시작하는 콘크리트 표면으로부터 성능저하침투깊이
 
-·탄성계수(modulus of elasticity): 재료의 비례한도 이하의 변형률에 대응하는 인장 또는 압축응력의 비 ;콘크리트의 탄성계수는 크게 할선탄성계수 <img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}">(KDS 14 20 10(식  4.3-1))와 초기접선탄성계수 <img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E  _{ci}">(KDS 14 20 10(식 4.3-4))로 구분되며, 할선탄성계수를 간단히 탄성계수라고도 함. 강재의 경우 철근의 탄성계수 <img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="E_s">(KDS 14 20 10(식 4.3-5))와 프리스트레싱 강재 <img src="../../assets/0e63b9ae38a4366bc3e42cae664e8b904cfd4a4b99db202a37ea37579c26c41b.gif" alt="E  _{ps}">(KDS 14 20 10(식 4.3-6)) 및 형강 <img src="../../assets/9320a4eb188062b10e7bb4e04d61d0b938537ce7b3749192511d43007ac0c51e.gif" alt="E  _{ss}">(KDS 14 20 10(식 4.3-7))로 구분함.
+·탄성계수(modulus of elasticity): 재료의 비례한도 이하의 변형률에 대응하는 인장 또는 압축응력의 비 ;콘크리트의 탄성계수는 크게 할선탄성계수 $`\Xi_c`$(KDS 14 20 10(식  4.3-1))와 초기접선탄성계수 <img src="../../assets/a9e35bec2de7ea56fdfa87622d97f52675b2e1146632d62096c50e32acc504fd.gif" alt="E  _{ci}">(KDS 14 20 10(식 4.3-4))로 구분되며, 할선탄성계수를 간단히 탄성계수라고도 함. 강재의 경우 철근의 탄성계수 $`\Xi_s`$(KDS 14 20 10(식 4.3-5))와 프리스트레싱 강재 <img src="../../assets/0e63b9ae38a4366bc3e42cae664e8b904cfd4a4b99db202a37ea37579c26c41b.gif" alt="E  _{ps}">(KDS 14 20 10(식 4.3-6)) 및 형강 <img src="../../assets/9320a4eb188062b10e7bb4e04d61d0b938537ce7b3749192511d43007ac0c51e.gif" alt="E  _{ss}">(KDS 14 20 10(식 4.3-7))로 구분함.
 
 ·투영면적(projected area): 사각뿔로 가정한 파괴면의 밑면을 대표하기 위해 사용되는 콘크리트 부재면 상의 면적
 
@@ -730,13 +730,13 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·$`A_c`$ : 부재의 단면적, mm2
 
-·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}"> : 콘크리트의 탄성계수, MPa
+·$`\Xi_c`$ : 콘크리트의 탄성계수, MPa
 
 ·<img src="../../assets/f250a132aeac817c0305a6989e716d604095929d67712b89e269efc7b5c41a34.gif" alt="E  _{c`i}"> : 재령 28일에서 콘크리트의 초기접선탄성계수, MPa
 
 ·<img src="../../assets/21fef186cb83e2ac88a90f781a69b9a0002e282d487286e5cdd9d3d3f82d3441.gif" alt="E  _{c`i} (t prime )"> : 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">일에서 콘크리트의 초기접선탄성계수, MPa
 
-·<img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="E  _{s}"> : 철근의 탄성계수, MPa
+·$`\Xi_s`$ : 철근의 탄성계수, MPa
 
 ·<img src="../../assets/5d3ac07aece4361855ec33ee911a5511a3e767201297d2ecf34f9fe33a576946.gif" alt="f  _{c`}(t prime )"> : 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="t&#x27;">일에서 콘크리트의 압축응력, MPa
 
@@ -986,7 +986,7 @@ $$
 
 <img src="../../assets/482ae3a146eaa18ef82f5b131535b675732b77f70ce7629096a10c9099bccc61.gif" alt="alpha ＝ {cases{－1~:`2종~시멘트#~~0~:`1종,````5종~시멘트#~~1~:`3종~시멘트}}">
 
-여기서, <img src="../../assets/f79d30d5a7b0438c169a3554d0af59ddfb5751b63156b9fa501e994ae4de5e1d.gif" alt="T(DELTAt_i )">는 <img src="../../assets/712ebdafe39e8a71b2c927d3c1cd6bc578eb733db7923e0447017e3a104fa3df.gif" alt="DELTA t_i">일 동안 지속된 온도(℃), <img src="../../assets/712ebdafe39e8a71b2c927d3c1cd6bc578eb733db7923e0447017e3a104fa3df.gif" alt="DELTA t_i">는 일정한 온도가 지속된 기간(일)이고, <img src="../../assets/9b450dbcc2d2309bdc86a851541e06bf5ec318375f80dd82f7e87a4fab9ad420.gif" alt="n">은 일정한 온도를 유지한 단계의 수이다.
+여기서, <img src="../../assets/f79d30d5a7b0438c169a3554d0af59ddfb5751b63156b9fa501e994ae4de5e1d.gif" alt="T(DELTAt_i )">는 <img src="../../assets/712ebdafe39e8a71b2c927d3c1cd6bc578eb733db7923e0447017e3a104fa3df.gif" alt="DELTA t_i">일 동안 지속된 온도(℃), <img src="../../assets/712ebdafe39e8a71b2c927d3c1cd6bc578eb733db7923e0447017e3a104fa3df.gif" alt="DELTA t_i">는 일정한 온도가 지속된 기간(일)이고, $`n`$은 일정한 온도를 유지한 단계의 수이다.
 
 나. 작용 응력의 크기에 따른 보정계수
 
