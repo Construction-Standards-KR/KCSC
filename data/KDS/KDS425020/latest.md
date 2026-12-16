@@ -108,9 +108,9 @@ captured_blocks_sha256: "645f310b190effd10ee0f8435a5edc24f4aee0c616cbe3692981c35
 
 ·$`V_{bw}`$ : 풍하중에 의한 밑면전단력
 
-·<img src="../../assets/02868e84becc9e275f8da2ab95b71df6d0bae61cde3f057bea725f95ee3a3054.gif" alt="KCSC image"> : 기본풍속
+·$`V_o`$ : 기본풍속
 
-·<img src="../../assets/c77d12665bbaae188ba9da1b62cd939d71168567414bd932f827c9d366ddb0bf.gif" alt="KCSC image"> : 풍하중
+·$`W_f`$ : 풍하중
 
 ### 1.6 설계도서
 
