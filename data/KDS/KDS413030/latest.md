@@ -1260,11 +1260,11 @@ $`s`$        ：검토하는 단면 내의 볼트구멍의 개수로 나눈 박�
 
 $`s`$        ：길이방향 접합부 간격
 
-<img src="../../assets/9ef36f8682e3b043d95e26ca22e7991592a890fab38d08a61311e216b508d6a2.gif" alt="KCSC image">       ：2개의 연속적인 구멍 사이의 길이방향 중심간격
+$`s'`$       ：2개의 연속적인 구멍 사이의 길이방향 중심간격
 
-<img src="../../assets/da35c94cd826bfa973d07e787f79a7915ff24faf388ce220286b3f5632fd8801.gif" alt="KCSC image">       ：모든 실험결과에 대하여 $`R_{t,i}`$를 $`R_{n,i}`$으로 나눈 표준편차
+$`s_c`$       ：모든 실험결과에 대하여 $`R_{t,i}`$를 $`R_{n,i}`$으로 나눈 표준편차
 
-<img src="../../assets/2050de7335e8b36f892b3accb87b5043399fdff4bbab591fc390781482762eb8.gif" alt="KCSC image">      ：끝단에서 구멍까지의 순연단거리
+$`s_{end}`$      ：끝단에서 구멍까지의 순연단거리
 
 $`s_{\max}`$     ：두 개의 C형단면으로 I형단면을 조립하기 위한 용접 또는 기타 접합재의 길이방향 최대허용간격
 
@@ -1296,7 +1296,7 @@ $`t_w`$       ：용접의 유효목두께
 
 $`t_w`$       ：강재 와셔 두께
 
-<img src="../../assets/817134612d32e3ea43d2c2cc8c076e988527344125173ed02ef5b863a9d00210.gif" alt="KCSC image">       ：표 4.8-1에 따라 산정된, 표면과 평평하게 채운 그루브 용접의 유효목두께
+$`t_{\omega j}`$       ：표 4.8-1에 따라 산정된, 표면과 평평하게 채운 그루브 용접의 유효목두께
 
 $`t_1`$        ：나사못 머리 또는 와셔와 접촉하는 부재의 두께
 
@@ -1310,7 +1310,7 @@ $`t_1`$, $`t_2`$     ：모살용접으로 접합되는 모재의 두께
 
 $`w`$        ：압축 플랜지의 평판 폭
 
-$`w`$        ：<img src="../../assets/9bf88fbbfc4c9aca4c0fcb68a6a9d297045ea3f2660b48e1c1df90520fb92975.gif" alt="KCSC image">인 비구속판요소의 평판 폭
+$`w`$        ：$`w/t \le 60`$인 비구속판요소의 평판 폭
 
 $`w`$        ：압축 구속판요소의 평판 폭(중간스티프너 무시)
 
@@ -1322,15 +1322,15 @@ $`w`$        ：길이방향 접합선 사이에서 측정한 요소의 평판 �
 
 $`w`$        ：접합부에 기여하는 압축 비구속판요소의 평판 부분 중 최소폭
 
-<img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">       ：끝단스티프너의 유효폭을 산정하기 위한 등가의 평판 폭
+$`w'`$       ：끝단스티프너의 유효폭을 산정하기 위한 등가의 평판 폭
 
 $`w_f`$       ：I형단면 보 또는 이와 유사한 단면에서는 웨브 면에서 돌출한 플랜지의 폭, 상자형 또는 U형 단면에서는 웨브 사이의 거리의 절반
 
 $`w_f`$       ：용접면의 폭
 
-<img src="../../assets/641138c761d5173b32476707effc6776e430603d6ff72bb7e03cd5d24daad851.gif" alt="KCSC image">       ：$`i`$번째 중도리에 의해 지지되는 단위 길이당 소요분포중력하중
+$`w_i`$       ：$`i`$번째 중도리에 의해 지지되는 단위 길이당 소요분포중력하중
 
-<img src="../../assets/bd4c5d11f8f20644d49d2e3d9d718d8eac4b8a126c64e64ba3e267e4bca03aca.gif" alt="KCSC image">       ：최외단부 폭
+$`w_o`$       ：최외단부 폭
 
 $`w_1`$       ：압축요소에서 연결재의 첫 번째 선과 두 번째 선 사이의 횡간격
 
@@ -1342,25 +1342,25 @@ $`x`$        ：웨브 구멍과 지압부 가장자리 사이의 최단거리
 
 $`x_0`$       ：도심에서 전단중심까지의 x축방향 거리
 
-<img src="../../assets/3f2e3b7b5a00587d7344a78284790459c83e1b9bc006cde19d065f3836e9d69c.gif" alt="KCSC image">    ：도심에서 전단중심까지의 x축방향 가중평균거리
+$`x_{o,avg}`$    ：도심에서 전단중심까지의 x축방향 가중평균거리
 
-<img src="../../assets/853ba40022e338ec86f89982fce979a70abca72888697defb39c9c38f458ed92.gif" alt="KCSC image">      ：총단면의 도심에서 총단면의 전단중심까지의 x축방향 거리
+$`x_{o,a}`$      ：총단면의 도심에서 총단면의 전단중심까지의 x축방향 거리
 
-<img src="../../assets/3d43f375c7786c55415f00168c3e4354efeaf536c90c011f3b4312daf4129d56.gif" alt="KCSC image">    ：순단면의 도심에서 순단면의 전단중심까지의 x축방향 거리
+$`x_{o,net}`$    ：순단면의 도심에서 순단면의 전단중심까지의 x축방향 거리
 
-<img src="../../assets/33d8e182de2d6e6485eec653f1669cf13e9ce6ea9512262a8dc8b86a97af8c59.gif" alt="KCSC image">      ：플랜지의 도심에서 플랜지의 전단중심까지의 x축방향 거리
+$`x_{oi}`$      ：플랜지의 도심에서 플랜지의 전단중심까지의 x축방향 거리
 
-<img src="../../assets/031d145094526abf53d5c3eeffbd45b70dd43965cb85be37d5b49f12ecf0c2a0.gif" alt="KCSC image">        ：전단 평면에서 단면의 도심까지의 거리
+$`\bar{\bar{x}}`$        ：전단 평면에서 단면의 도심까지의 거리
 
-<img src="../../assets/8366d976bcedf9b186278857794ad5a214736683c43a9960ec7376287cfc1793.gif" alt="KCSC image">       ：도심에서 전단중심까지의 y축방향 거리
+$`\mathcal{Y}_0`$       ：도심에서 전단중심까지의 y축방향 거리
 
-<img src="../../assets/01a00008d459a37684398c2ccafdbfacedc7c7b56877a5e11ca093c887f9116e.gif" alt="KCSC image">    ：도심에서 전단중심까지의 y축방향 가중평균거리
+$`\mathcal{Y}_{0,avg}`$    ：도심에서 전단중심까지의 y축방향 가중평균거리
 
-<img src="../../assets/5ba4f2f81d2a597154dbcb989abac29acffc6775df06ccc05f9e4226f99105ed.gif" alt="KCSC image">      ：총단면의 도심에서 총단면의 전단중심까지의 y축방향 거리
+$`\mathcal{Y}_{0,A}`$      ：총단면의 도심에서 총단면의 전단중심까지의 y축방향 거리
 
-<img src="../../assets/128251ea783f101ef18b757be2bcb43084b85b1cb892e0702e82f41d0d2538eb.gif" alt="KCSC image">    ：순단면의 도심에서 순단면의 전단중심까지의 y축방향 거리
+$`\mathcal{Y}_{0,net}`$    ：순단면의 도심에서 순단면의 전단중심까지의 y축방향 거리
 
-<img src="../../assets/065cfeca0f9c38a19edd07bf062776f5f02fb1d305736a25ba28baa9d58c711a.gif" alt="KCSC image">       ：플랜지의 도심에서 플랜지의 전단중심까지의 y축방향 거리
+$`\mathcal{Y}_{0,i}`$       ：플랜지의 도심에서 플랜지의 전단중심까지의 y축방향 거리
 
 $`\alpha`$        ：중도리방향계수
 
@@ -1370,27 +1370,27 @@ $`\alpha`$        ：단부의 돌출 길이에 따른 강도증가계수
 
 $`\alpha`$        ：계수
 
-<img src="../../assets/9712c7ee6e5ac0b06fba51a3c80fac0668c1eee1a3241cf99fb0df97e0d777d8.gif" alt="KCSC image">       ：계수
+$`\alpha_b`$       ：계수
 
-<img src="../../assets/772aee51b0245336d56879563470e899333735e3db84cadd8c96466da5e4fb47.gif" alt="KCSC image">       ：타정공구직결파스너의 유형계수
+$`\alpha_\omega`$       ：타정공구직결파스너의 유형계수
 
 $`\theta`$        ：계수
 
 $`\theta`$        ：4.12.4.1(1)에서 사용되는 변수
 
-$`\theta`$        ：<img src="../../assets/4757f7c8812aa0ec050672108b433f3dc3f6aaa942c365b174b7fa807201e409.gif" alt="KCSC image">
+$`\theta`$        ：$`1-(x_{o,avg}/r_{o,avg})^2`$
 
 $`\theta`$        ：모멘트의 변화를 고려하는 값
 
-<img src="../../assets/5551c1f75ce522aa813f69aab13cb02543b64b775fe70cfd4b8ab3e6fd3508fa.gif" alt="KCSC image">       ：목표신뢰성지수
+$`\beta_0`$       ：목표신뢰성지수
 
-<img src="../../assets/e5bda49db96589d655b14bd2edfce5a3fbf1e1b98e8b5ccd738eb97a4b9e0d70.gif" alt="KCSC image">       ：단일 압축부재를 횡지지하기 위한 횡지지재의 최소 소요강성
+$`\beta_{rb}`$       ：단일 압축부재를 횡지지하기 위한 횡지지재의 최소 소요강성
 
 $`\gamma'`$,$`\gamma_1`$      ：계수
 
 $`\gamma_1`$        ：하중계수
 
-$`\delta`$,<img src="../../assets/93c603f5d12a92553747d6a290d69e7dac78671f073ec8d160a57c4516865593.gif" alt="KCSC image">      ：계수
+$`\delta`$,$`\delta_i`$      ：계수
 
 ε       ：계수
 
@@ -1404,37 +1404,37 @@ $`\theta`$        ：요소와 요소끝단스티프너 사이 각도
 
 $`\lambda`$,$`\lambda_c`$     ：세장비
 
-<img src="../../assets/8ef6ad061cddea9ce66333e68295f61ac88d773e5d334bb338eb05f5c4d0d070.gif" alt="KCSC image">       ：기둥이나 보의 국부좌굴 세장비
+$`\lambda_i`$       ：기둥이나 보의 국부좌굴 세장비
 
-<img src="../../assets/a184aa7a2eb76cf5b5f1b76c2f194d01d02cd154535622138065471af1ab81d6.gif" alt="KCSC image">       ：기둥이나 보의 단면형상변형좌굴 세장비
+$`\lambda_d`$       ：기둥이나 보의 단면형상변형좌굴 세장비
 
-<img src="../../assets/ab7a37663df99b9f1e7aa5e8864d6baa349b1b0fc273774def08b2933f5a44cd.gif" alt="KCSC image">      ：타정공구직결파스너의 첨단부 길이
+$`\lambda_{dp}`$      ：타정공구직결파스너의 첨단부 길이
 
-<img src="../../assets/b19c1c684e0a19bc3e157154e1dd0724fc787a3e8957d26c3cae54ef167ef9fe.gif" alt="KCSC image">,$`\lambda_{d2}`$   ：기둥 또는 보의 세장비
+$`\lambda_{d1}`$,$`\lambda_{d2}`$   ：기둥 또는 보의 세장비
 
-<img src="../../assets/e123935b53d1a2825dc00452d4164e07cf2dec7502f06d8ec59b59eb6e07c9d7.gif" alt="KCSC image">       ：세장비
+$`\lambda_{\Phi}`$       ：세장비
 
-<img src="../../assets/4cf1249e8f93dbbd9492c1a4e64cb1017e4ace478a26789bfc049c26717a3e07.gif" alt="KCSC image">       ：세장비
+$`\lambda_v`$       ：세장비
 
-<img src="../../assets/69d7df623ad2c16658d8193ea4ad645acce478d9968721d83083dbe19c2a6586.gif" alt="KCSC image">:압축변형률계수를 산정하기 위한 계수(세장비)
+$`\lambda_1, \lambda_2, \lambda_3, \lambda_4`$:압축변형률계수를 산정하기 위한 계수(세장비)
 
 $`\mu`$        ：강재의 프와송비 = 0.3
 
-<img src="../../assets/da7cc97fca5f871f0730344d02b628b696bc5fd82cbcae772365b1fb63cf58e1.gif" alt="KCSC image">      ：웨브의 응력구배
+$`\xi_{web}`$      ：웨브의 응력구배
 
 $`\rho`$        ：국부감소계수
 
 $`\rho`$        ：감소계수
 
-<img src="../../assets/da64eb2bc54266144d3144191f4f74276fd9bd3b754b9385f1e79b0bd45d27b6.gif" alt="KCSC image">       ：감소계수
+$`\rho_m`$       ：감소계수
 
 $`\rho_\pm`$       ：감소계수
 
-$`\sigma_{ex}`$      ：<img src="../../assets/d15f1b91a78eaa465ceb7d8beb5e1e7a08e2d0d7e061b19e80c868b14b5f2bbd.gif" alt="KCSC image">또는 <img src="../../assets/5e103a048e7b3920f869b0ec58148091a9c2085d0e29c4aae9fa1b83e3568a5e.gif" alt="KCSC image">
+$`\sigma_{ex}`$      ：$`(\pi^2 E)/(K_x L_x/r_x)^2`$또는 $`(\pi^2 E)/(L/r_x)^2`$
 
 $`\sigma_{ex}`$      ：x축에 대한 가중평균 단면이차모멘트에 기반한 탄성휨좌굴응력
 
-$`\sigma_{ey}`$      ：<img src="../../assets/bae68ed3b375cac9c807829e15cdb30231bc404de286a8eb4a549b7954d48669.gif" alt="KCSC image">또는 <img src="../../assets/7eb3fe80c58a8ab9a34d047b46396c6c1db79dc1a31b52919484b536b3a300f0.gif" alt="KCSC image">
+$`\sigma_{ey}`$      ：$`(\pi^2 E)/(K_y L_y/r_y)^2`$또는 <img src="../../assets/7eb3fe80c58a8ab9a34d047b46396c6c1db79dc1a31b52919484b536b3a300f0.gif" alt="KCSC image">
 
 $`\sigma_{ey}`$      ：y축에 대한 가중평균 단면이차모멘트에 기반한 탄성휨좌굴응력
 
@@ -4842,7 +4842,7 @@ $$
 
 여기서, $`w_1`$, $`w_2`$ : 용접 다리길이(그림 4.8-17 참조)
 
-<img src="../../assets/817134612d32e3ea43d2c2cc8c076e988527344125173ed02ef5b863a9d00210.gif" alt="KCSC image"> : 표면과 평평하게 채운 그루브용접(즉, <img src="../../assets/51e440fb2229689c4758b21431e2c8bd567b9effeb6faea51d32c7eec242a886.gif" alt="KCSC image">)의 유효목두께, 표 4.8-1에 따라 산정한다.
+$`t_{\omega j}`$ : 표면과 평평하게 채운 그루브용접(즉, <img src="../../assets/51e440fb2229689c4758b21431e2c8bd567b9effeb6faea51d32c7eec242a886.gif" alt="KCSC image">)의 유효목두께, 표 4.8-1에 따라 산정한다.
 
 $`R`$ : 외측 곡률반경
 
@@ -4864,7 +4864,7 @@ $`t_w`$ = <img src="../../assets/04c541bf0142cbf5725f324a72da4ca8c5964b0502d6391
 
 여기서, <img src="../../assets/24ee0b95ac7e6a24c1ea0497bcdadf1cc6bdfab0e642fdcbafaf156eb40d2a11.gif" alt="KCSC image">, <img src="../../assets/50e9c22f81cd487c5f0c50c85d34fbad336d3d890d027e4f6981249626d5c954.gif" alt="KCSC image"> : 표면에 평평한 면과 용접면의 차이 (그림 4.8-18 참조)
 
-<img src="../../assets/817134612d32e3ea43d2c2cc8c076e988527344125173ed02ef5b863a9d00210.gif" alt="KCSC image"> : 표면과 평평하게 채운 그루브용접(즉, <img src="../../assets/6e1b5a3e690e13d27836565a0f5b292ee4532dc85ee53910b6572abf3daafa18.gif" alt="KCSC image">)의 유효목두께, 표 4.8-2에 따라 산정한다.
+$`t_{\omega j}`$ : 표면과 평평하게 채운 그루브용접(즉, <img src="../../assets/6e1b5a3e690e13d27836565a0f5b292ee4532dc85ee53910b6572abf3daafa18.gif" alt="KCSC image">)의 유효목두께, 표 4.8-2에 따라 산정한다.
 
 $`R_1`$, $`R_2`$ : 그림 4.8-18의 외측 곡률반경
 
@@ -5336,7 +5336,7 @@ $$
 
 $`\hat{\phi}`$ = 0.50
 
-여기서, <img src="../../assets/772aee51b0245336d56879563470e899333735e3db84cadd8c96466da5e4fb47.gif" alt="KCSC image"> = 1.5, 머리 와셔의 유무에 관계없이, 나사못, 볼트, 못처럼 평판 머리를 가진 파스너 또는 단순한 형태의 파스너(그림 4.8-20(a), 4.8-20(b))의 경우
+여기서, $`\alpha_\omega`$ = 1.5, 머리 와셔의 유무에 관계없이, 나사못, 볼트, 못처럼 평판 머리를 가진 파스너 또는 단순한 형태의 파스너(그림 4.8-20(a), 4.8-20(b))의 경우
 
 = 1.5, 나사형 파스너 또는 미리 장착한 와셔의 마찰과 잠김 작용에 의해 빠짐에 저항하는, 지름이 변하는 돌출 머리를 가진 파스너(그림 4.8-20(c))에서 (<img src="../../assets/3482d93f88fa4b36873698b5e7cb72d26df61a31f3eb5f64fe852bd2e0f710b4.gif" alt="KCSC image">≥1.6이고 <img src="../../assets/274d306b311371d57e3e1fe84368b38852ab6a2db87d24afa8e2b4c852e82dfb.gif" alt="KCSC image">≥3.1mm인 경우
 
@@ -5370,7 +5370,7 @@ $$
 
 $`\hat{\phi}`$ = 0.80
 
-여기서, <img src="../../assets/9712c7ee6e5ac0b06fba51a3c80fac0668c1eee1a3241cf99fb0df97e0d777d8.gif" alt="KCSC image"> : 그림 4.8-20(c) 및 (d)의 타정공구직결파스너 형태를 갖는 접합부의 경우, 3.7
+여기서, $`\alpha_b`$ : 그림 4.8-20(c) 및 (d)의 타정공구직결파스너 형태를 갖는 접합부의 경우, 3.7
 
 : 다른 형태의 타정공구직결파스너를 갖는 접합부의 경우, 3.2
 
@@ -5662,7 +5662,7 @@ $`e`$ : 자연로그 밑
 
 = 2.718
 
-<img src="../../assets/5551c1f75ce522aa813f69aab13cb02543b64b775fe70cfd4b8ab3e6fd3508fa.gif" alt="KCSC image"> : 목표신뢰지수
+$`\beta_0`$ : 목표신뢰지수
 
 = 2.5 (구조 부재), 3.5 (접합부)
 
@@ -6040,7 +6040,7 @@ $`\lambda`$ : 4.12.1에서 정의된, 판좌굴계수, <img src="../../assets/0b
 
 가. 구멍중심 간 간격($`s`$)이 610mm 이상인 경우
 
-나. 끝단에서 구멍까지의 순연단거리(<img src="../../assets/2050de7335e8b36f892b3accb87b5043399fdff4bbab591fc390781482762eb8.gif" alt="KCSC image">)가 254mm 이상인 경우
+나. 끝단에서 구멍까지의 순연단거리($`s_{end}`$)가 254mm 이상인 경우
 
 다. 구멍의 깊이($`d_h`$)가 63.5mm 이하인 경우
 
@@ -6254,7 +6254,7 @@ $`e`$ : 연결재의 첫 번째 선과 끝단스티프너 사이의 평판 폭(�
 
 $`D`$ : 4.12.3에 정의된 스티프너의 전체 길이
 
-단부 스티프너에서, $`d_s`$와 $`I_a`$는 $`w`$와 $`f`$를 각각 대체한 <img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image">와 $`f'`$을 이용하여 산정한다.
+단부 스티프너에서, $`d_s`$와 $`I_a`$는 $`w`$와 $`f`$를 각각 대체한 $`w'`$와 $`f'`$을 이용하여 산정한다.
 
 $$
 w' = 2 e + \min(0.75 s, w_1) \tag{4.12-27}
@@ -6268,7 +6268,7 @@ $$
 
 $`F_c`$ : 식 (4.12-24)에 따라 산출된 덧판의 좌굴응력
 
-<img src="../../assets/ff4dda8d06ef721b0e572e0730fc2f8db16d43c02bb678c65e2e120a0ef4f9fa.gif" alt="KCSC image"> : 끝단스티프너의 유효폭을 산정하기 위한 등가의 평판폭
+$`w'`$ : 끝단스티프너의 유효폭을 산정하기 위한 등가의 평판폭
 
 $`w_1`$ : 압축요소에서 연결재의 첫 번째와 두 번째 선 사이의 횡간격 (그림4.12-5 참조)
 
@@ -6318,7 +6318,7 @@ $`\bar{k}`$ : 이 장 또는 4.12.1(1)에서 정의된 판 좌굴계수
 
 $`t_{\ddagger}`$ : 요소의 두께
 
-$`w`$ : 비구속판요소의 평판 폭, <img src="../../assets/9bf88fbbfc4c9aca4c0fcb68a6a9d297045ea3f2660b48e1c1df90520fb92975.gif" alt="KCSC image">
+$`w`$ : 비구속판요소의 평판 폭, $`w/t \le 60`$
 
 $`\psi`$ : $`f_2/f_1`$의 절댓값                                             (4.12-29)
 

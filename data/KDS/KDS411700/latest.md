@@ -3310,9 +3310,9 @@ $$
 
 $`g`$：중력가속도
 
-<img src="../../assets/93c603f5d12a92553747d6a290d69e7dac78671f073ec8d160a57c4516865593.gif" alt="KCSC image">：<img src="../../assets/acf1bc1f9c5bb38b5450942701a86be59c7e6787cd2dbaa52f7c7c69f79bc309.gif" alt="KCSC image">를 적용하여 구한 탄성 변형
+$`\delta_i`$：<img src="../../assets/acf1bc1f9c5bb38b5450942701a86be59c7e6787cd2dbaa52f7c7c69f79bc309.gif" alt="KCSC image">를 적용하여 구한 탄성 변형
 
-<img src="../../assets/641138c761d5173b32476707effc6776e430603d6ff72bb7e03cd5d24daad851.gif" alt="KCSC image">：<img src="../../assets/acf1bc1f9c5bb38b5450942701a86be59c7e6787cd2dbaa52f7c7c69f79bc309.gif" alt="KCSC image">에 대응하는 유효중량
+$`w_i`$：<img src="../../assets/acf1bc1f9c5bb38b5450942701a86be59c7e6787cd2dbaa52f7c7c69f79bc309.gif" alt="KCSC image">에 대응하는 유효중량
 
 #### 19.3.3 설계지진력
 

@@ -2139,7 +2139,7 @@ $$
 
 <img src="../../assets/220d56bda5e913bad8f1c6b4252431741ee7521fae6f6ae6480f0e5d6f792358.gif" alt="KCSC image">= 기초 바닥면에서 두 번째 층 상부까지의 거리(mm)
 
-<img src="../../assets/da35c94cd826bfa973d07e787f79a7915ff24faf388ce220286b3f5632fd8801.gif" alt="KCSC image">= 1.0：연속 기초
+$`s_c`$= 1.0：연속 기초
 
 = <img src="../../assets/7e422a1f97398476f20d40308382efc62265050c416a9612f396ab8577a68822.gif" alt="KCSC image"> : <img src="../../assets/c1ba24a1cdc82bfffe6c86ae451b467cfbbdc9bac505b715e510925f13bfd95a.gif" alt="KCSC image">인 직사각형 기초          (3.2-29)
 
