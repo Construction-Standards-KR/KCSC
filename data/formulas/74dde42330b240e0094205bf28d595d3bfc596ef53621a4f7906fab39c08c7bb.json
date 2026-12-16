@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= \\left( \\frac{\\pi}{L} \\right)^4 \\left[ EI_{xf} (x_{0f} - h_{xf})^2 + EC_{wf} - E \\frac{I_{xyf}^2}{I_{yf}} (x_{0f} - h_{xf})^2 \\right] + \\left( \\frac{\\pi}{L} \\right)^2 GJ_f,"
+}

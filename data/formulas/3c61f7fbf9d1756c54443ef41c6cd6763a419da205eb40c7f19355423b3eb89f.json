@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sigma_t = \\frac{1}{A_g r_{o,avg}^2} \\left[ G J_{avg} + \\frac{\\pi^2 E C_{w,net}}{(K_t L_t)^2} \\right]"
+}

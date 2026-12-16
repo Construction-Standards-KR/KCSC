@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(F_{cre}-\\sigma_{ex})(F_{cre}-\\sigma_{ey})(F_{cre}-\\sigma_{t})-F_{cre}^{2}(F_{cre}-\\sigma_{ey})\\left(\\frac{x_{o}}{r_{o}}\\right)^{2}-F_{cre}^{2}(F_{cre}-\\sigma_{ex})\\left(\\frac{y_{o}}{r_{o}}\\right)^{2}=0"
+}

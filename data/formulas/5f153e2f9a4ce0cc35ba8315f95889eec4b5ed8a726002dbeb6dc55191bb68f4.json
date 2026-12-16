@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= \\sqrt{x_{o}^{2}+y_{o}^{2}+\\frac{I_{x}+I_{y}}{A_{g}}}"
+}
