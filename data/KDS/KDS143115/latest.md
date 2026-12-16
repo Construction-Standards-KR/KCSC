@@ -82,7 +82,7 @@ captured_blocks_sha256: "aba617817b5f0f87f7107be0d47efdb5321534bdd6cac17e5c4dd26
 
 (1) 이 해석은 휨, 전단 및 축부재의 변형과 구조물의 변위에 영향을 유발하는 모든 구성요소 및 접합부의 변형을 고려하여야 한다. 4.2.1.3의 규정에 따라 구조물의 안정성에 영향을 미치는 모든 강성을 저감시킨다.
 
-(2) 이 해석은 <img src="../../assets/5fe6546fa625c8af50529e98bf81bad554ff70be43c5369d87bf6451d5431c90.gif" alt="KCSC image">와 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 모두 고려하는 2차해석이며, 다음 조건을 만족할 시 구조물의 응답에 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 무시할 수 있다. 압축과 휨을 받는 개별부재의 평가 시 모든 경우에 대하여 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 고려하여야 한다.
+(2) 이 해석은 $`P-\Delta`$와 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 모두 고려하는 2차해석이며, 다음 조건을 만족할 시 구조물의 응답에 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 무시할 수 있다. 압축과 휨을 받는 개별부재의 평가 시 모든 경우에 대하여 <img src="../../assets/90dd9285b2914f2a606a1698fe3535d66ed5936782c38a2c15a018bb9f023fd8.gif" alt="KCSC image">효과를 고려하여야 한다.
 
 ①  중력하중들을 주로 수직기둥, 벽 또는 골조를 통해 지지하는 구조물
 
@@ -368,7 +368,7 @@ $`B_2`$ : 구조물의 각 층의 층횡변위의 방향에 대한 <img src="../
 
 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합으로 구해진 소요 2차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
-##### 4.5.2.1 <img src="../../assets/54f540ca34c63d2f6dfac18d710cc20f0b23bc5990e45af211a5b7dc1eb626e6.gif" alt="KCSC image">효과에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">
+##### 4.5.2.1 $`P-\delta`$효과에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">
 
 (1) 압축을 받는 부재와 각 부재의 휨방향에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">은 다음과 같이 계산한다.
 
@@ -408,7 +408,7 @@ $`L`$ : 층고(mm)
 
 <table><caption>표 4.5-1 증폭계수 <img src="../../assets/8540277cf3f3eee5da23fa46f417a1970c518ec7e9fe4f6e97bfab65851e5d7f.gif" alt="KCSC image">와 <code>C_m</code></caption><tbody><tr> <td> 단부조건 및 하중상태 </td> <td> <img src="../../assets/8540277cf3f3eee5da23fa46f417a1970c518ec7e9fe4f6e97bfab65851e5d7f.gif" alt="KCSC image"> </td> <td> <code>C_m</code> </td></tr><tr> <td>  <img src="../../assets/e03c3494fdfe31bb85887ca56b662abe648bda59ce08b6d5c4a9ff12c60c336e.gif" alt="KCSC image"> </td> <td> <code>0</code> </td> <td> <code>1.0</code> </td></tr><tr> <td> <img src="../../assets/26789a8aa7bd192928ff4bd1faae8ec6b988f1116f795b0cfc2bab90e09a448b.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/144f3ba07be92842a288a655a3a18989b32a826732846059db465b6cad6b66e5.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/882bda928318f72c5e11c09e83b827799c4bee55b4c41c49c168e3c016ea04c9.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/ec075e2f2f10fb27756df682cd54479b43788a467826c0e5f19764fe89dafddc.gif" alt="KCSC image"> </td> <td> <code>-0.3</code> </td> <td> <code>1-0.3\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/dbbb6b28e61e28106575cdee567363828231252deb96430f8560d700b33dc15f.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr></tbody></table>
 
-##### 4.5.2.2 <img src="../../assets/5fe6546fa625c8af50529e98bf81bad554ff70be43c5369d87bf6451d5431c90.gif" alt="KCSC image">에 대한 증폭계수 <img src="../../assets/b0e0eca7566a7d0abc64dd0ce668759082958d298e22818027b0b8203631a732.gif" alt="KCSC image">
+##### 4.5.2.2 $`P-\Delta`$에 대한 증폭계수 <img src="../../assets/b0e0eca7566a7d0abc64dd0ce668759082958d298e22818027b0b8203631a732.gif" alt="KCSC image">
 
 (1) 각 층에 대한 증폭계수 $`B_2`$는 다음과 같이 계산한다.
 

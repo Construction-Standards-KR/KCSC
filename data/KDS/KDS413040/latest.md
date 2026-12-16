@@ -482,7 +482,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`r_i`$ : I형 단면의 좌굴발생 방향과 수직인 축에 대한 단면2차반경, mm
 
-● <img src="../../assets/e6e3e07ff423aa01d29a072434d045ccccdb2bfad30f8f9bb05bed48a93db0b2.gif" alt="KCSC image"> : 전단중심축에 대한 단면의 극단면2차반경, mm
+● $`r_0`$ : 전단중심축에 대한 단면의 극단면2차반경, mm
 
 ● $`r_x`$, $`r_y`$ : 주축에 대한 단면2차반경, mm
 
@@ -506,49 +506,49 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`w`$ : 지압판의 폭, mm
 
-● <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 웨브 바깥부분 또는 각형강관형 또는 U형의 경우 웨브 사이 거리의 1/2 바깥부분 플랜지의 폭, mm
+● $`w_f`$ : 웨브 바깥부분 또는 각형강관형 또는 U형의 경우 웨브 사이 거리의 1/2 바깥부분 플랜지의 폭, mm
 
-● <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 웨브로부터의 플랜지 폭, mm
+● $`w_f`$ : 웨브로부터의 플랜지 폭, mm
 
 ● $`x`$ : 집중하중으로부터 가새까지의 거리, mm
 
-● <img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심으로부터 주축인 $`x`$축의 중심까지의 거리, mm
+● $`x_0`$ : 전단중심으로부터 주축인 $`x`$축의 중심까지의 거리, mm
 
 ● $`\alpha`$ : 스티프너의 유효단면적 산정을 위한 감소계수
 
-● $`\alpha`$ : 립(lip)으로 보강한 단면의 경우, <img src="../../assets/54c44484a5e43da7ff9b0843a4b0d17c9efb530a29ac5339f1d5c7ac1be4050a.gif" alt="KCSC image">; 립(lip)으로 보강하지 않은 단면의 경우, <img src="../../assets/31af0c47f37993ea415c151f6df6ad74f6a066581a631db3b01d9c8b06caf8da.gif" alt="KCSC image">
+● $`\alpha`$ : 립(lip)으로 보강한 단면의 경우, $`\alpha = 1.0`$; 립(lip)으로 보강하지 않은 단면의 경우, $`\alpha = 0`$
 
-● <img src="../../assets/4b566dd28f8d88437eea13a5397d53e1d7181a9195d7aecb441fb7ddf6578faa.gif" alt="KCSC image"> : 증폭계수
+● $`1/\alpha_{nx}`$ : 증폭계수
 
-● <img src="../../assets/f5c5cca5471cef6595bd7639c20d452ad883a2e9de286a7298b92333867b52b8.gif" alt="KCSC image"> : 증폭계수
+● $`1/\alpha_{ny}`$ : 증폭계수
 
-● $`\theta`$ : 계수, <img src="../../assets/91d356b1bfb824780914b18519fcc785899d178036a75a5aee5be6c5152615f4.gif" alt="KCSC image">
+● $`\theta`$ : 계수, $`=1-(x_0/r_0)^2`$
 
 ● $`\eta`$ : 소성저감계수
 
-● $`\theta`$ : 웨브와 지압면 사이 각, <img src="../../assets/732e6e2f8a408acebd53acb700d5d59d08d6d35ba255020c41b24309178d17f8.gif" alt="KCSC image">
+● $`\theta`$ : 웨브와 지압면 사이 각, $`45^\circ \le \theta < 90^\circ`$
 
 ● $`\nu`$ : 푸아송비
 
-● <img src="../../assets/19538711b7d50e079df658fd137c549c21055c8fba9a5b1bfe6ee0c5a70ee82f.gif" alt="KCSC image"> : <img src="../../assets/92cfeb012cb3e79b1bf36ea5de280cf986ce78e25a358b5fd0f2b5118a5b3a4f.gif" alt="KCSC image">축에 대한 좌굴응력, MPa
+● $`\sigma_{ex}`$ : $`x`$축에 대한 좌굴응력, MPa
 
-● <img src="../../assets/f05f827dee33a0c81a98e420051b95d396233e26987197dff66bc81ea287955d.gif" alt="KCSC image"> : $`\mathfrak{y}`$축에 대한 좌굴응력, MPa
+● $`\sigma_{ey}`$ : $`\mathfrak{y}`$축에 대한 좌굴응력, MPa
 
-● <img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image"> : 비틀림좌굴응력, MPa
+● $`\sigma_{\ddagger}`$ : 비틀림좌굴응력, MPa
 
-● <img src="../../assets/eba71e94b12e2344ba8f2a1eab0e12b43c24662a05ab9fe277e7b21cb6dfa32d.gif" alt="KCSC image"> : 공칭응력, MPa
+● $`\sigma`$ : 공칭응력, MPa
 
-● <img src="../../assets/01592ca021b74b1ab4367ee9169bf3c0b8414b419c2e6d4e0f44ee8ed2df1e9f.gif" alt="KCSC image"> : 공칭변형률, mm/mm
+● $`\epsilon`$ : 공칭변형률, mm/mm
 
-● $`\epsilon_u`$ : 항복변형률, <img src="../../assets/2056c2e2e5d5a50747319d406adbc9c73aba2f9ca425d1dcf467df08757c1d92.gif" alt="KCSC image">, mm/mm
+● $`\epsilon_u`$ : 항복변형률, $`F_{\mu}/E_0`$, mm/mm
 
 ● $`\rho`$ : 감소계수
 
 ● $`\lambda`$ : 세장계수
 
-● <img src="../../assets/3e6323b3d4669e547770b0446c09626dca73e566499bb4ae05b2ec49e8e87cac.gif" alt="KCSC image"> : 3.048$`C`$
+● $`\lambda_c`$ : 3.048$`C`$
 
-● $`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
+● $`\psi`$ : $`f_2/f_1`$
 
 ● $`\hat{\phi}`$ : 저항계수
 
@@ -558,13 +558,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`\phi_d`$ : 국부비틀림 저항계수
 
-● <img src="../../assets/61052e80a18fb00592f7d278bd527f397e90b2c298966f171f92e9089f721d10.gif" alt="KCSC image"> : 인장재의 저항계수
+● $`\phi_{\ddagger}`$ : 인장재의 저항계수
 
-● <img src="../../assets/f195ee295386e58db236cd944ff0eaf8937823b822dec4c28371e0397c473471.gif" alt="KCSC image"> : 전단강도 저항계수
+● $`\phi_{\nu}`$ : 전단강도 저항계수
 
-● <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 웨브 크리플링강도 저항계수
+● $`\phi_{\omega}`$ : 웨브 크리플링강도 저항계수
 
-● <img src="../../assets/0bedf9476122813edce137633030aba5af9bf6c660a3537605edbc1dc1572c05.gif" alt="KCSC image"> : 안전계수
+● $`oh`$ : 안전계수
 
 ### 1.6 해석과 설계원칙
 
@@ -872,7 +872,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 <table><caption>표 3.5-5 배관용 스테인리스 강관의 재료강도(KS D 3576) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD J3LTP STS329FLD LDTP </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> 페라이트계 </td> <td> STS430 TP </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
 
-<table><caption>표 3.5-6 스테인리스강 볼트, 스크류 및 스터드의 재료강도(KS B 0241)</caption><tbody><tr> <td> 스테인리스강 강재 종별 </td> <td> 등급 </td> <td> 강도구분 </td> <td> 나사지름범위 </td> <td> 인장강도 (MPa) </td> <td> 0.2% 영구변형시 응력 (MPa) </td> <td> 파단후 신장,  (mm) </td></tr><tr> <td rowspan="3"> 오스테나이트계 </td> <td rowspan="3"> A1, A2, A3, A4, A5 </td> <td> 50 </td> <td> <code>\le</code>M39 </td> <td> 500 </td> <td> 210 </td> <td> 0.6<code>d</code> </td></tr><tr> <td> 70 </td> <td> <code>\le</code>M24 </td> <td> 700 </td> <td> 450 </td> <td> 0.4<code>d</code> </td></tr><tr> <td> 80 </td> <td> <code>\le</code>M24 </td> <td> 800 </td> <td> 600 </td> <td> 0.3<code>d</code> </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td rowspan="2"> F1 </td> <td> 45 </td> <td rowspan="2"> <img src="../../assets/48e39cac0917bf5e7a4cb4dfccd40cda315f1637db1aaaf27132d685609a36b5.gif" alt="KCSC image">24mm </td> <td> 450 </td> <td> 250 </td> <td> 0.2<code>d</code> </td></tr><tr> <td> 60 </td> <td> 600 </td> <td> 410 </td> <td> 0.2<code>d</code> </td></tr><tr> <td colspan="7">    * 오스테나이트계 강도구분 70과 80의 호칭 나사 지름이 24 mm를 초과하는 볼트의 기계적 성질은 사용자와 생산자간의 협약에 따르고 이 표에 따라 강도구분을 표시한다.   ** <code>d</code>는 호칭 나사지름  *** 너트는 볼트와 동일등급에 대해 동일 인장강도를 확보하여야 한다. **** 스테인리스강 평와셔는 KS B 1326에 따라 비커스 경도 HV 120 이상을 확보하여야 한다. </td></tr></tbody></table>
+<table><caption>표 3.5-6 스테인리스강 볼트, 스크류 및 스터드의 재료강도(KS B 0241)</caption><tbody><tr> <td> 스테인리스강 강재 종별 </td> <td> 등급 </td> <td> 강도구분 </td> <td> 나사지름범위 </td> <td> 인장강도 (MPa) </td> <td> 0.2% 영구변형시 응력 (MPa) </td> <td> 파단후 신장,  (mm) </td></tr><tr> <td rowspan="3"> 오스테나이트계 </td> <td rowspan="3"> A1, A2, A3, A4, A5 </td> <td> 50 </td> <td> <code>\le</code>M39 </td> <td> 500 </td> <td> 210 </td> <td> 0.6<code>d</code> </td></tr><tr> <td> 70 </td> <td> <code>\le</code>M24 </td> <td> 700 </td> <td> 450 </td> <td> 0.4<code>d</code> </td></tr><tr> <td> 80 </td> <td> <code>\le</code>M24 </td> <td> 800 </td> <td> 600 </td> <td> 0.3<code>d</code> </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td rowspan="2"> F1 </td> <td> 45 </td> <td rowspan="2"> <code>d \le</code>24mm </td> <td> 450 </td> <td> 250 </td> <td> 0.2<code>d</code> </td></tr><tr> <td> 60 </td> <td> 600 </td> <td> 410 </td> <td> 0.2<code>d</code> </td></tr><tr> <td colspan="7">    * 오스테나이트계 강도구분 70과 80의 호칭 나사 지름이 24 mm를 초과하는 볼트의 기계적 성질은 사용자와 생산자간의 협약에 따르고 이 표에 따라 강도구분을 표시한다.   ** <code>d</code>는 호칭 나사지름  *** 너트는 볼트와 동일등급에 대해 동일 인장강도를 확보하여야 한다. **** 스테인리스강 평와셔는 KS B 1326에 따라 비커스 경도 HV 120 이상을 확보하여야 한다. </td></tr></tbody></table>
 
 #### 3.5.2 재료정수
 
@@ -1002,7 +1002,7 @@ $$
 w_f = \sqrt{\frac{0.061tdE_0}{f_{av}}} \times \sqrt[d]{\frac{100c_r}{d}} \tag{4.1-5}
 $$
 
-여기서,  <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 플랜지폭 또는 각형강관형 또는 U형 보 웨브 간 거리의 1/2, mm
+여기서,  $`w_f`$ : 플랜지폭 또는 각형강관형 또는 U형 보 웨브 간 거리의 1/2, mm
 
 $`t_{\ddagger}`$  : 플랜지 두께, mm
 
@@ -1016,9 +1016,9 @@ $`E_0`$ :  3.5.2.1에 제시된 초기탄성계수, MPa
 
 (3) 전단지연 효과
 
-보의 경간길이가 30<img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">보다 짧고 단일 집중하중을 받는 경우 또는 2<img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">보다 큰 간격의 다중 하중을 받는 경우, 인장 또는 압축플랜지의 유효설계폭은 다음 표 4.1-1과 같이 유효설계폭비 이하이어야 한다.
+보의 경간길이가 30$`w_f`$보다 짧고 단일 집중하중을 받는 경우 또는 2$`w_f`$보다 큰 간격의 다중 하중을 받는 경우, 인장 또는 압축플랜지의 유효설계폭은 다음 표 4.1-1과 같이 유효설계폭비 이하이어야 한다.
 
-<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td> <td> <img src="../../assets/64d6335cc2bf1ea07f4a0b5137f0277c63f7f3fb55a2942ae179912a64bbf5d0.gif" alt="KCSC image"> </td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">    * <code>L</code> : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배  ** <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 *** H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image">는 웨브 위에 플랜지 투영길이와 립춤의 합이다. </td></tr></tbody></table>
+<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td> <code>L/w_i</code> </td> <td> 유효설계폭비 </td> <td> <code>L/w_i</code> </td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">    * <code>L</code> : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배  ** <code>w_f</code> : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 *** H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, <code>w_f</code>는 웨브 위에 플랜지 투영길이와 립춤의 합이다. </td></tr></tbody></table>
 
 ##### 4.1.1.2 웨브 최대 폭두께비
 
@@ -1174,7 +1174,7 @@ $$
 k = 4 + 2(1 - \psi)^3 + 2(1 - \psi) \tag{4.1-19}
 $$
 
-$`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
+$`\psi`$ : $`f_2/f_1`$
 
 $`f_1`$, $`f_2`$  : 그림 4.1-2에서 유효단면을 기초로 산정한 응력으로, $`f_1`$은 압축(+)응력이고 $`f_2`$는 인장(-)응력 또는 압축(+)응력이 될 수 있다. $`f_1`$과 $`f_2`$가 모두 압축응력인 경우, $`f_1`$≥$`f_2`$이다., MPa
 
@@ -1222,9 +1222,9 @@ $`f_1`$, $`f_2`$  : 그림 4.1-2에서 유효단면을 기초로 산정한 응�
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <code>1.28 \sqrt{E_0 / f}</code>                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <code>b_0</code> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <code>w</code>, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <code>d_s</code> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <code>d_s</code>는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <code>C_2</code> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>S</code> </td> <td> = <code>1.28 \sqrt{E_0 / f}</code>                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <code>b_0</code> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <code>w</code>, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <code>d_s</code> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <code>d_s</code>는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <code>d'_s</code> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <code>C_2</code> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
 
-<table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <code>I_a</code> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>I_s</code> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image"> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <code>I_a</code> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>I_s</code> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>A'_s</code> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
 그림 4.1-5의 연단스티프너의 경우,
 
@@ -1264,7 +1264,7 @@ $$
 
 $`b = w`$
 
-$`A_s`$= <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image">                         (4.1-24)
+$`A_s`$= $`A'_s`$                         (4.1-24)
 
 ② 경우 2,
 
@@ -1670,7 +1670,7 @@ $`f_{v}`$ : 동일한 계수하중으로 산출된 소요전단응력, MPa
 
 (4) 각 용접의 소요강도는 설계강도, <img src="../../assets/a1ca4c5ccfc4dfd8fe663f738a867943588a334775111194d92dcacef2bde349.gif" alt="KCSC image">을 초과하지 않아야 한다.
 
-여기서, <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 4.2.3.1과 4.2.3.2에 정의된 아크 용접 접합부의 저항계수
+여기서, $`\phi_{\omega}`$ : 4.2.3.1과 4.2.3.2에 정의된 아크 용접 접합부의 저항계수
 
 $`P_n`$ : 4.2.3.1과 4.2.3.2에 따라 결정된 용접 접합부의 공칭강도
 
@@ -1684,7 +1684,7 @@ $$
 P_n = L t F_{ua} \tag{4.2-12}
 $$
 
-여기서, <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 용접접합부 강도저항계수
+여기서, $`\phi_{\omega}`$ : 용접접합부 강도저항계수
 
 $`P_n`$ : 그루브용접의 공칭강도, N
 
@@ -1748,7 +1748,7 @@ $$
 P_n = t_w L F_{xx} \tag{4.2-17}
 $$
 
-여기서, <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 용접접합부 강도저항계수
+여기서, $`\phi_{\omega}`$ : 용접접합부 강도저항계수
 
 $`P_n`$ : 필릿용접의 공칭강도, N
 
@@ -1762,7 +1762,7 @@ $`F_{rr}`$ : 용접봉의 인장강도(표 4.2-3 참조), MPa
 
 <img src="../../assets/32ea9a86b3f3356b4dc274f9b0bbe01a35e431a7088f64b5b69f17266301e918.gif" alt="KCSC image"> : 필릿용접치수, mm
 
-<table><caption>     표 4.2-3 피복아크 용접봉의 기계적 성질(KS D 7014)</caption><tbody><tr> <td> KS  용접봉 종류 </td> <td> 최소인장강도 <code>F_{rr}</code> (MPa) </td> <td> 최소연신율 <img src="../../assets/b3e0653e7cf808d3b43a294714a84f6050fc19ad9b1e517c84a05d43a5f80abd.gif" alt="KCSC image">(%) </td></tr><tr> <td> E308 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E308L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E308N2 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td> E309 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Nb </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309NbL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Mo </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309MoL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E312 </td> <td> 660 </td> <td> 22 </td></tr><tr> <td> E16-8-2 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E316 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E316L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E316J1L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E317 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E317L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E318 </td> <td> 550 </td> <td> 25 </td></tr><tr> <td> E329J1 </td> <td> 590 </td> <td> 18 </td></tr><tr> <td> E347 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E347L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E349 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td colspan="3"> 주) 상기에 언급되지 않은 용접봉의 경우 KS D 7014에 규정된 시험 또는 이와 동등한 공인기관의 용접시험을 통하여 용접봉 및 이를 사용한 용접부의 건전성을 반드시 확인하여야 하며, 관련 결과를 근거로 품질관리 기관의 사용허가를 득한 후 사용하여야 한다. </td></tr></tbody></table>
+<table><caption>     표 4.2-3 피복아크 용접봉의 기계적 성질(KS D 7014)</caption><tbody><tr> <td> KS  용접봉 종류 </td> <td> 최소인장강도 <code>F_{rr}</code> (MPa) </td> <td> 최소연신율 <code>E_{xx}</code>(%) </td></tr><tr> <td> E308 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E308L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E308N2 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td> E309 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Nb </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309NbL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Mo </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309MoL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E312 </td> <td> 660 </td> <td> 22 </td></tr><tr> <td> E16-8-2 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E316 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E316L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E316J1L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E317 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E317L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E318 </td> <td> 550 </td> <td> 25 </td></tr><tr> <td> E329J1 </td> <td> 590 </td> <td> 18 </td></tr><tr> <td> E347 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E347L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E349 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td colspan="3"> 주) 상기에 언급되지 않은 용접봉의 경우 KS D 7014에 규정된 시험 또는 이와 동등한 공인기관의 용접시험을 통하여 용접봉 및 이를 사용한 용접부의 건전성을 반드시 확인하여야 하며, 관련 결과를 근거로 품질관리 기관의 사용허가를 득한 후 사용하여야 한다. </td></tr></tbody></table>
 
 ### 4.3 인장재
 
@@ -1782,7 +1782,7 @@ $$
 
 여기서, $`T_n`$ : 인장력이 작용하는 부재의 공칭강도, N
 
-<img src="../../assets/61052e80a18fb00592f7d278bd527f397e90b2c298966f171f92e9089f721d10.gif" alt="KCSC image"> : 인장에 대한 저항계수
+$`\phi_{\ddagger}`$ : 인장에 대한 저항계수
 
 $`A_n`$ : 인장순단면적, mm2
 
@@ -1832,7 +1832,7 @@ $`E_0`$ : 초기탄성계수, MPa
 
 $`C`$ : 항복강도 대 유효비례한계강도의 비(<img src="../../assets/24fa4629478012e79942d5f4295691b0d6b94098c4cee2041d1cb0cbbbc2863f.gif" alt="KCSC image">) (표 3.5-8)
 
-<img src="../../assets/3e6323b3d4669e547770b0446c09626dca73e566499bb4ae05b2ec49e8e87cac.gif" alt="KCSC image"> : <img src="../../assets/b10fee486ef52d4d60f01bab65666a541f0e7ed89dc1ecabc831aa627386ca73.gif" alt="KCSC image"> (규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
+$`\lambda_c`$ : <img src="../../assets/b10fee486ef52d4d60f01bab65666a541f0e7ed89dc1ecabc831aa627386ca73.gif" alt="KCSC image"> (규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
 
 (2) 사용하중 하에 압축부재의 국부변형이 제한되어야 할 경우, 설계압축강도 <img src="../../assets/f41b77d82f8150c885accc027d826b957dac361310859d3456360dea11f3d14a.gif" alt="KCSC image">는 다음 식으로 산정한다.
 
@@ -1936,15 +1936,15 @@ $$
 F_n = \frac{\sigma_t \sigma_{ex}}{\sigma_t + \sigma_{ex}} \tag{4.4-16}
 $$
 
-여기서,  <img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image"> : 4.6.1.2에 의해 산정한다.
+여기서,  $`\sigma_{\ddagger}`$ : 4.6.1.2에 의해 산정한다.
 
-<img src="../../assets/19538711b7d50e079df658fd137c549c21055c8fba9a5b1bfe6ee0c5a70ee82f.gif" alt="KCSC image"> : <img src="../../assets/4bdb67becbea3a2b6ac2a03aca160fbc59526084c29584b38f21171c2416e182.gif" alt="KCSC image">                 (4.4-17)
+$`\sigma_{ex}`$ : <img src="../../assets/4bdb67becbea3a2b6ac2a03aca160fbc59526084c29584b38f21171c2416e182.gif" alt="KCSC image">                 (4.4-17)
 
 $`\theta`$ : <img src="../../assets/f084a195a4ceb639059ea51d9fdbe79591b81604ee3146ab9d56b21d4b01c4bf.gif" alt="KCSC image">                         (4.4-18)
 
-<img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 주 $`x`$-축을 대한 도심과 전단중심까지의 거리, mm
+$`x_0`$ : 주 $`x`$-축을 대한 도심과 전단중심까지의 거리, mm
 
-<img src="../../assets/e6e3e07ff423aa01d29a072434d045ccccdb2bfad30f8f9bb05bed48a93db0b2.gif" alt="KCSC image"> : 전단중심에 대한 단면의 단면2차반경, mm
+$`r_0`$ : 전단중심에 대한 단면의 단면2차반경, mm
 
 $$
 = \sqrt{r_x^2 + r_y^2 + x_0^2} \tag{4.4-19}
@@ -1990,7 +1990,7 @@ $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 공칭휨강도, $`M_n`$은 ① 또는 <img src="../../assets/6ce08023fd99ac331c6ea3d9ef686caf4353ca42642aaebc89fd3b9ee0bac8f1.gif" alt="KCSC image">의 최대 압축변형도에 도달했을 때를 기준으로 산정한 1.25<img src="../../assets/aab1eb26eb17de6930977141ed4dde5c68a71ac77a6cacaaeb19d471cb0edf7d.gif" alt="KCSC image"> 이하이어야 한다.
 
-여기서, $`\epsilon_u`$ : 항복변형도 (= <img src="../../assets/2056c2e2e5d5a50747319d406adbc9c73aba2f9ca425d1dcf467df08757c1d92.gif" alt="KCSC image">)
+여기서, $`\epsilon_u`$ : 항복변형도 (= $`F_{\mu}/E_0`$)
 
 $`E_0`$ : 초기탄성계수, MPa
 
@@ -2104,7 +2104,7 @@ $`S_i`$ : 전체 단면의 탄성단면계수, mm3
 
 $`C`$ : 항복강도 대 유효비례한계강도의 비(= <img src="../../assets/bdcdcf060a946bb0e98d77e32915a001cb4840ba4b302f51a69ceaad1f90c831.gif" alt="KCSC image">)
 
-<img src="../../assets/3e6323b3d4669e547770b0446c09626dca73e566499bb4ae05b2ec49e8e87cac.gif" alt="KCSC image"> : <img src="../../assets/d4e95dd603168ca9a8b57d2776a02c49ba1b10be6fb30eec588df8f03fdc3690.gif" alt="KCSC image">(규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
+$`\lambda_c`$ : <img src="../../assets/d4e95dd603168ca9a8b57d2776a02c49ba1b10be6fb30eec588df8f03fdc3690.gif" alt="KCSC image">(규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
 
 ##### 4.5.1.2 횡좌굴강도
 
@@ -2162,11 +2162,11 @@ $`C_s`$ : 1.0(도심의 전단중심 측에 압축을 발생시키는 모멘트�
 
 -1.0(도심의 전단중심 측에 인장을 발생시키는 모멘트에 대해)
 
-<img src="../../assets/19538711b7d50e079df658fd137c549c21055c8fba9a5b1bfe6ee0c5a70ee82f.gif" alt="KCSC image"> : <img src="../../assets/647c48dd935b13a69045539157a0216be65edafbac70a7a01e8c1690b7f90e19.gif" alt="KCSC image">                  (4.5-20)
+$`\sigma_{ex}`$ : <img src="../../assets/647c48dd935b13a69045539157a0216be65edafbac70a7a01e8c1690b7f90e19.gif" alt="KCSC image">                  (4.5-20)
 
-<img src="../../assets/f05f827dee33a0c81a98e420051b95d396233e26987197dff66bc81ea287955d.gif" alt="KCSC image"> : <img src="../../assets/981b19142cf93191e092f9bcbfac6ce421ecf02c78c93ba0f80b33f580732875.gif" alt="KCSC image">                  (4.5-21)
+$`\sigma_{ey}`$ : <img src="../../assets/981b19142cf93191e092f9bcbfac6ce421ecf02c78c93ba0f80b33f580732875.gif" alt="KCSC image">                  (4.5-21)
 
-<img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image"> : <img src="../../assets/1769dfdbf05d1dc1dd02d85864f8fd80a3ee945def913f9b691c2269d6db6ea6.gif" alt="KCSC image">          (4.5-22)
+$`\sigma_{\ddagger}`$ : <img src="../../assets/1769dfdbf05d1dc1dd02d85864f8fd80a3ee945def913f9b691c2269d6db6ea6.gif" alt="KCSC image">          (4.5-22)
 
 $`A`$ : 총단면적, mm2
 
@@ -2188,7 +2188,7 @@ $`M_C`$ : 비지지 부분 3/4지점의 휨모멘트의 절댓값, N·mm
 
 $`d`$ : 단면의 춤, mm
 
-<img src="../../assets/e6e3e07ff423aa01d29a072434d045ccccdb2bfad30f8f9bb05bed48a93db0b2.gif" alt="KCSC image"> : 전단중심에 대한 단면2차반경, mm
+$`r_0`$ : 전단중심에 대한 단면2차반경, mm
 
 = <img src="../../assets/36c5244c59cd24836df17fa358bb097be3d9764d8832e026eb50989cdc9d971a.gif" alt="KCSC image">                     (4.5-24)
 
@@ -2204,7 +2204,7 @@ $`K_t`$ : 비틀림에 대한 유효길이계수
 
 $`L_t`$ : 비틀림에 대한 압축부재의 비지지길이, mm
 
-<img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심에서 주 x-축을 따라 도심까지의 거리(음수), mm
+$`x_0`$ : 전단중심에서 주 x-축을 따라 도심까지의 거리(음수), mm
 
 $`J`$ : 단면의 생브낭 비틀림 상수, mm6
 
@@ -2272,7 +2272,7 @@ $`V_n`$ : 전단만이 작용할 때 공칭전단강도(4.5.2), N·mm
 
 (3) 표 4.5-1의 식은 <img src="../../assets/d7ce1ffd00015e6e83cdf36db286410dbcb513695b759b897a11aff5412b2018.gif" alt="KCSC image"> ≤ 210, <img src="../../assets/bc6e9832a01fd8020359e85f85639ac10a11a7461761134ba4aeef2c9be3d14d.gif" alt="KCSC image"> ≤ 3.5일 때, <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 6인 보와 <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 7인 데크에 적용하여야 한다.
 
-<table><caption>   표 4.5-1 웨브 크리플링 공칭강도, <code>P_n</code></caption><tbody><tr> <td colspan="2" rowspan="2"> 하중조건 </td> <td colspan="2"> 단일 웨브를 가지는 형상 </td> <td> H형 단면 또는 유사한 단면a </td></tr><tr> <td> 보강 또는 부분 보강된 플랜지 </td> <td> 비보강 플랜지 </td> <td> 보강, 부분보강, 비보강 플랜지 </td></tr><tr> <td rowspan="2"> 반력 간격 &gt;<img src="../../assets/a75315e27c28e13c295ee77e3ef35c908f22687b3e1001994b28e8b5b14eb1af.gif" alt="KCSC image"> </td> <td> 단부반력 c </td> <td> 식(4.5-29) </td> <td> 식(4.5-30) </td> <td> 식(4.5-31) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-32) </td> <td> 식(4.5-32) </td> <td> 식(4.5-33) </td></tr><tr> <td rowspan="2"> 반력 간격 <img src="../../assets/e78fb3c95c58de0dac54a83a3d0dfa40e66a3f8060431c4099955af856b52397.gif" alt="KCSC image"> </td> <td> 단부반력 c </td> <td> 식(4.5-34) </td> <td> 식(4.5-34) </td> <td> 식(4.5-35) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-36) </td> <td> 식(4.5-36) </td> <td> 식(4.5-37) </td></tr><tr> <td colspan="5"> a 웨브를 맞대어 연결된 두개의 ㄷ 형강으로 만든 H형 단면 또는 웨브의 회전이 구속된 유사 단면 (예를 들어 두 ㄱ형강을 ㄷ형강에 용접하여 만들어진 H형 단면) b 상부플랜지 또는 하부플랜지에 하나의 집중하중 또는 반력이 작용하는 조건에서, 지압부 연단과 인접하는 반대 집중하중 또는 반력 사이의 순거리가 1.5h보다 클 때  c 보의 단부반력 또는 캔틸레버 끝단에 집중하중이 작용하는 조건에서 지압부 연단에서 보의 단부까지의 거리가 1.5h미만일 때 d 지압부 끝단에서 보의 단부까지의 거리가 1.5h이상일 때 반력과 집중하중에 대해 e 상부플랜지 및 하부플랜지에 동시에 반대방향으로 두 개의 집중하중이 작용하거나 집중하중과 반력이 같은 작용선상에 위치하는 경우로써 인접한 지압부 연단 사이거리가 1.5h이하일 때  </td></tr></tbody></table>
+<table><caption>   표 4.5-1 웨브 크리플링 공칭강도, <code>P_n</code></caption><tbody><tr> <td colspan="2" rowspan="2"> 하중조건 </td> <td colspan="2"> 단일 웨브를 가지는 형상 </td> <td> H형 단면 또는 유사한 단면a </td></tr><tr> <td> 보강 또는 부분 보강된 플랜지 </td> <td> 비보강 플랜지 </td> <td> 보강, 부분보강, 비보강 플랜지 </td></tr><tr> <td rowspan="2"> 반력 간격 &gt;<code>1.5h^b</code> </td> <td> 단부반력 c </td> <td> 식(4.5-29) </td> <td> 식(4.5-30) </td> <td> 식(4.5-31) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-32) </td> <td> 식(4.5-32) </td> <td> 식(4.5-33) </td></tr><tr> <td rowspan="2"> 반력 간격 <code>\le 1.5h^e</code> </td> <td> 단부반력 c </td> <td> 식(4.5-34) </td> <td> 식(4.5-34) </td> <td> 식(4.5-35) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-36) </td> <td> 식(4.5-36) </td> <td> 식(4.5-37) </td></tr><tr> <td colspan="5"> a 웨브를 맞대어 연결된 두개의 ㄷ 형강으로 만든 H형 단면 또는 웨브의 회전이 구속된 유사 단면 (예를 들어 두 ㄱ형강을 ㄷ형강에 용접하여 만들어진 H형 단면) b 상부플랜지 또는 하부플랜지에 하나의 집중하중 또는 반력이 작용하는 조건에서, 지압부 연단과 인접하는 반대 집중하중 또는 반력 사이의 순거리가 1.5h보다 클 때  c 보의 단부반력 또는 캔틸레버 끝단에 집중하중이 작용하는 조건에서 지압부 연단에서 보의 단부까지의 거리가 1.5h미만일 때 d 지압부 끝단에서 보의 단부까지의 거리가 1.5h이상일 때 반력과 집중하중에 대해 e 상부플랜지 및 하부플랜지에 동시에 반대방향으로 두 개의 집중하중이 작용하거나 집중하중과 반력이 같은 작용선상에 위치하는 경우로써 인접한 지압부 연단 사이거리가 1.5h이하일 때  </td></tr></tbody></table>
 
 ① $`P_n`$은 상부플랜지와 하부플랜지를 연결하는 하나의 웨브에 집중하중 또는 반력이 작용하는 경우 공칭강도를 나타낸다. 두 개 또는 그 이상의 웨브의 경우, $`P_n`$은 각각의 웨브에 대해 계산하고 그 결과를 합하여 산정한다.
 
@@ -2318,7 +2318,7 @@ $$
 P_n = t^2 F_y C_7 (0.82 + 0.15 m) \times \left( 15 + 3.25 \sqrt{\frac{N}{t}} \right) \tag{4.5-37}
 $$
 
-여기서, <img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 웨브크리플링에 대한 저항계수
+여기서, $`\phi_{\omega}`$ : 웨브크리플링에 대한 저항계수
 
 $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
@@ -2388,7 +2388,7 @@ $$
 
 여기서, $`\phi_b`$ : 휨저항계수(4.5.1)
 
-<img src="../../assets/cb4bd0f211ed2a25adc5f7f2d2a7292bddaa601f939508712208b70e2be5d74a.gif" alt="KCSC image"> : 웨브크리플링에 대한 저항계수(4.5.4)
+$`\phi_{\omega}`$ : 웨브크리플링에 대한 저항계수(4.5.4)
 
 $`P_u`$ : 휨모멘트 작용시 집중하중 또는 반력에 대한 소요강도, N
 
@@ -2438,7 +2438,7 @@ $`P_{n0}`$ : $`F_n`$과 $`F_x`$가 동일하다는 조건하에 4.4.2에 따라 
 
 <img src="../../assets/cb929e2c8477896c1613fe745ff904745c1f8b7d93cb15a3bfe1a2d4103a96a3.gif" alt="KCSC image">, <img src="../../assets/8603407aa4c77949949dee51ef196c7bf6dcfb062f9fb03eb376c0bfffe5fce0.gif" alt="KCSC image"> : 4.5에 따라 산정된 도심축에 대한 공칭휨강도 , N·mm
 
-<img src="../../assets/4b566dd28f8d88437eea13a5397d53e1d7181a9195d7aecb441fb7ddf6578faa.gif" alt="KCSC image">, <img src="../../assets/f5c5cca5471cef6595bd7639c20d452ad883a2e9de286a7298b92333867b52b8.gif" alt="KCSC image"> : 모멘트 증폭계수
+$`1/\alpha_{nx}`$, $`1/\alpha_{ny}`$ : 모멘트 증폭계수
 
 = <img src="../../assets/3861b5629f534a927d146ce456e402adf6dcb174f339471956b83ef2a5878e50.gif" alt="KCSC image">             (4.6-4)
 
