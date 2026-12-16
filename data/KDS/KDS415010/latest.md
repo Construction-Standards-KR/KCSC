@@ -256,7 +256,7 @@ $$
 
 여기서, <img src="../../assets/bb65a6dce0f285abe6c3025fdc522d11af77fd0ef0229240eda62e30c3ee777c.gif" alt="KCSC image"> ：휨부재에서 모멘트가 영인 지점간거리
 
-<img src="../../assets/00aced94b53f64615a758d51e68c14b4c09bd012b6a72dd7ec3ac0c42c0da07c.gif" alt="KCSC image"> ：휨부재의 두께
+$`d'`$ ：휨부재의 두께
 
 <img src="../../assets/4e4956f9c46376b6300e063cf2d21d5b9142202399562da3568630134227d050.gif" alt="KCSC image"> ：휨부재의 너비
 

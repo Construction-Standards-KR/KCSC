@@ -496,9 +496,9 @@ $`b`$  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
 $`d`$ ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
 
-<img src="../../assets/d2bcea27f01e8c623fd0fdad2de9eecc1c3dbcea99e25bf1f0ce824868fe8730.gif" alt="KCSC image">  ：보깊이(<img src="../../assets/f4b48382ff1f2e3cd46c0ee864c37a23bacd1d38d5c33d71bddd63bab20d8014.gif" alt="KCSC image">)에서 휨압축력의 중심과 인장력의 중심간의 거리 또는 비
+<img src="../../assets/d2bcea27f01e8c623fd0fdad2de9eecc1c3dbcea99e25bf1f0ce824868fe8730.gif" alt="KCSC image">  ：보깊이($`d`$)에서 휨압축력의 중심과 인장력의 중심간의 거리 또는 비
 
-$`k`$ ：휨재에서 춤 <img src="../../assets/00aced94b53f64615a758d51e68c14b4c09bd012b6a72dd7ec3ac0c42c0da07c.gif" alt="KCSC image">에 대한 압축응력블록의 깊이 비
+$`k`$ ：휨재에서 춤 $`d'`$에 대한 압축응력블록의 깊이 비
 
 <img src="../../assets/9601557cd24bb1d57ba06a211a5e64d7337f4033e3de35bf037b16f575606cbd.gif" alt="KCSC image"> ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
 
@@ -528,7 +528,7 @@ $$
 j = 1 - \frac{k}{3} \tag{4.3-27}
 $$
 
-여기서, $`k`$ ：휨재에서 춤 <img src="../../assets/00aced94b53f64615a758d51e68c14b4c09bd012b6a72dd7ec3ac0c42c0da07c.gif" alt="KCSC image">에 대한 압축응력블록의 깊이 비
+여기서, $`k`$ ：휨재에서 춤 $`d'`$에 대한 압축응력블록의 깊이 비
 
 $`\eta`$ ：탄성계수비<img src="../../assets/b1266a5d6bc1e4b8822aeb0bbad45192ce93cd345be9c46b60148d713a31036a.gif" alt="KCSC image">
 

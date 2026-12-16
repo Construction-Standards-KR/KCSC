@@ -110,7 +110,7 @@ $$
 
 (1) 단순한 축하중이나 휨을 포함하는 축하중：<img src="../../assets/4487666a03592774e2f976e26f6a97e0ff11b4a3aac914f120724e590054a38c.gif" alt="KCSC image">＝0.65
 
-<img src="../../assets/eaed71878bc90cde349bd56f6dd0f7b2ed9b0af265151e553f9cd72f70fd2957.gif" alt="KCSC image">가 413MPa를 초과하지 않고 대칭 보강되어 있는 벽체에 대해서는 <img src="../../assets/c65de46cc8d3234e64a1edd65d10b7313f45efb8b8f4e2dcb13c13b77336b381.gif" alt="KCSC image">이 <img src="../../assets/bf982f75b3ec6c88bd33dbca457447ca8707b37b2a88dceeabb0eb0e5ae1bce2.gif" alt="KCSC image"> 또는 <img src="../../assets/8c74742d3fb6c1cdb010a38b09d92b77b7a34217b245402856c5684968ab6e45.gif" alt="KCSC image">에서 0까지 변할 때, $`\hat{\phi}`$값이 0.85까지 선형적으로 변한다. 속찬 충전벽에 대해서 <img src="../../assets/f583a2fd2193bec5871ec541a0dd2493eb9a3d7b492d5829f1dd00524e040614.gif" alt="KCSC image">값은 식(4.1-10)에 의해 구할 수 있다.
+$`f_\nu`$가 413MPa를 초과하지 않고 대칭 보강되어 있는 벽체에 대해서는 <img src="../../assets/c65de46cc8d3234e64a1edd65d10b7313f45efb8b8f4e2dcb13c13b77336b381.gif" alt="KCSC image">이 <img src="../../assets/bf982f75b3ec6c88bd33dbca457447ca8707b37b2a88dceeabb0eb0e5ae1bce2.gif" alt="KCSC image"> 또는 <img src="../../assets/8c74742d3fb6c1cdb010a38b09d92b77b7a34217b245402856c5684968ab6e45.gif" alt="KCSC image">에서 0까지 변할 때, $`\hat{\phi}`$값이 0.85까지 선형적으로 변한다. 속찬 충전벽에 대해서 $`P_b`$값은 식(4.1-10)에 의해 구할 수 있다.
 
 $$
 P_{b} = 0.85 f_{m}' b a_{b} \tag{4.1-10}
@@ -510,7 +510,7 @@ $$
 
 여기서, <img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image"> ：시공 중인 단면에 대한 벽의 부담자중(N)
 
-<img src="../../assets/662d20ef923820a9b1974d3b5b25d5fb9b6d6d91b5c9dc9a4bf37d7339dc678d.gif" alt="KCSC image"> ：바닥 또는 지붕의 기여면적에 대한 하중(N)
+$`P_f`$ ：바닥 또는 지붕의 기여면적에 대한 하중(N)
 
 <img src="../../assets/97d4f1cbe9fff72e59a6df116120ffafe8d4fb5036a83c70f89c43fc542a900d.gif" alt="KCSC image"> ：벽의 전체단면적(mm2)
 
@@ -598,7 +598,7 @@ $$
 
 <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> ：공칭모멘트(N·mm)
 
-<img src="../../assets/d5d609e107353dce269c7bbef2d190af53f738f9b390246a6c6ca78db39bbf1d.gif" alt="KCSC image"> ：패널중간높이에서 <img src="../../assets/4a285b83e62a4ebbde475407135ac7ef21072a3005ec6f090e4473e23f013094.gif" alt="KCSC image">-<img src="../../assets/ed97e5e07ac3d030213c8d07788da7fa93b8a103870faef2796a1333ec9c3335.gif" alt="KCSC image"> 효과를 고려한 사용모멘트(N·mm)
+<img src="../../assets/d5d609e107353dce269c7bbef2d190af53f738f9b390246a6c6ca78db39bbf1d.gif" alt="KCSC image"> ：패널중간높이에서 $`\underline{p}`$-<img src="../../assets/ed97e5e07ac3d030213c8d07788da7fa93b8a103870faef2796a1333ec9c3335.gif" alt="KCSC image"> 효과를 고려한 사용모멘트(N·mm)
 
 <img src="../../assets/7c877b77d5a4f6c35aef515e02615224df7b2f7fa467ee36cb32f16304c41eca.gif" alt="KCSC image"> ：지지되는 지점 사이 벽의 높이(mm)
 
@@ -626,7 +626,7 @@ $$
 
 ##### 4.2.5.1 일반사항
 
-(1) 이 조항은 면내하중을 받는 벽체에 관한 것이다. 이때 <img src="../../assets/05fe45ec3d12a118f5a6e27b1b5c6c0a5246404e30ff57f2b08d5a4e0163e9cf.gif" alt="KCSC image">의 값은 10.3 MPa 이상이어야 하며, 27.6 MPa를 넘을 수 없다.
+(1) 이 조항은 면내하중을 받는 벽체에 관한 것이다. 이때 $`f_m'`$의 값은 10.3 MPa 이상이어야 하며, 27.6 MPa를 넘을 수 없다.
 
 ##### 4.2.5.2 철근배근
 
@@ -688,13 +688,13 @@ $$
 
 <img src="../../assets/a8b8ee7c599b393f8768489548743a261f0ae35798a27a4ea87066f4592b098d.gif" alt="KCSC image"> ：<img src="../../assets/91e39c655c65df68d2c00570d0f298b2af6e1f1c0cc0132feb1899c3d212b8b5.gif" alt="KCSC image">면에 수직인 면에 분포된 전단철근 비율
 
-(3) 공칭전단강도가 공칭휨강도에 의해 발생되는 전단강도를 초과하는 전단벽체는 2개의 전단영역이 존재한다. 전단벽의 밑 부분과 밑 부분으로부터 <img src="../../assets/76fc53e7a1c5f1469de2ba28313390e3f2605248a49583bd2a72fe555dd3625e.gif" alt="KCSC image"> 이내의 거리에 있는 모든 단면에 대하여 전단강도는 식 (4.2-28)에 의해 산정한다.
+(3) 공칭전단강도가 공칭휨강도에 의해 발생되는 전단강도를 초과하는 전단벽체는 2개의 전단영역이 존재한다. 전단벽의 밑 부분과 밑 부분으로부터 $`L_u`$ 이내의 거리에 있는 모든 단면에 대하여 전단강도는 식 (4.2-28)에 의해 산정한다.
 
 $$
 V_n = A_{mv} \rho_n f_y \tag{4.2-28}
 $$
 
-이 영역의 소요전단강도는 전단벽의 밑 부분으로부터 <img src="../../assets/76fc53e7a1c5f1469de2ba28313390e3f2605248a49583bd2a72fe555dd3625e.gif" alt="KCSC image">/2의 거리에 있는 단면으로부터 구할 수 있으며, 층고의 1/2을 넘지 않는다. 다른 영역의 공칭전단강도는 식 (4.2-25)으로부터 구한다.
+이 영역의 소요전단강도는 전단벽의 밑 부분으로부터 $`L_u`$/2의 거리에 있는 단면으로부터 구할 수 있으며, 층고의 1/2을 넘지 않는다. 다른 영역의 공칭전단강도는 식 (4.2-25)으로부터 구한다.
 
 <table><caption>표 4.2-1 공칭최대전단강도</caption><tbody><tr> <td> <code>M/V_k</code> </td> <td> <code>V_n</code> 최댓값 </td></tr><tr> <td> ≦0.25 </td> <td> 322<code>\sqrt{f'_m} A_c</code>≦1691<code>A_c</code> </td></tr><tr> <td> ≦1.0 </td> <td> 214<code>\sqrt{f'_m} A_c</code>≦1113<code>A_c</code> </td></tr><tr> <td colspan="2"> 주 1) <code>\mathcal{M}</code>는 고려하고 있는 단면에 작용하는 전단하중 <code>V</code>가 작용하는 시점의 최대 휨모멘트이다.0.25와 1.0 사이의 <code>\mathcal{M} / V_k</code> 값은 직선보간에 의한다.    2)<code>V_n</code>은 N 단위이며, <code>f'_m</code>는 (10-3N/mm2) 단위이다 </td></tr></tbody></table>
 
@@ -862,11 +862,11 @@ $$
 
 여기서, $`h_p`$ ：벽 격자평면에서 기둥깊이(mm)
 
-<img src="../../assets/4c8fc2a811ef50c14547f88be0cf3ee6b26e013b13e0ad230d9e00eff95dc758.gif" alt="KCSC image"> ：보깊이(mm)
+$`h_b`$ ：보깊이(mm)
 
 $`d_{bb}`$ ：접합부를 관통하거나 묻히는 가장 큰 보의 길이방향철근의 직경(mm)
 
-<img src="../../assets/cef018efb3a6352f9b88d5647d18b841464f434dfe327faee288ba293769dd72.gif" alt="KCSC image"> ：28일 양생일 때 채움재의 규정 압축강도(MPa)
+$`f_a'`$ ：28일 양생일 때 채움재의 규정 압축강도(MPa)
 
 그라우트의 강도는 식 (4.2-35), 식 (4.2-36)에 따르면
 

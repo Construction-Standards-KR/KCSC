@@ -144,7 +144,7 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 ② 활하중(L)
 
-가. 설계차량하중(<img src="../../assets/76fc53e7a1c5f1469de2ba28313390e3f2605248a49583bd2a72fe555dd3625e.gif" alt="KCSC image">)
+가. 설계차량하중($`L_u`$)
 
 나. 작업하중(<img src="../../assets/ca1119aff7878a7be40ba1700d87b4001de0754a0de5e3cc82d3161bd5dcaa9f.gif" alt="KCSC image">)
 

@@ -178,7 +178,7 @@ $`G`$ : 목재의 비중
 
 <img src="../../assets/7215bd6eba5621a400f305bff741abbc8daa8f3ea5ea4ff84f95ad75eec736fc.gif" alt="KCSC image">: 못의 휨항복내력(MPa)
 
-<img src="../../assets/c831afc989064c420bf3eaf6f32a094b7dc8f78b099bbf07f74ca059ec640356.gif" alt="KCSC image">: 목재의 비중 ＝0.35(삼나무류),0.40(잣나무류),0.45(소나무류), 0.50(낙엽송류)
+$`G`$: 목재의 비중 ＝0.35(삼나무류),0.40(잣나무류),0.45(소나무류), 0.50(낙엽송류)
 
 <img src="../../assets/8295e36e8ba589944dc41a9f18e638a2e8968ca3a51c2608dbacde471b037c5a.gif" alt="KCSC image">＝<img src="../../assets/dc33262295719feaddb511753f51f5896122e91cc22462597808d290d1ce6c93.gif" alt="KCSC image">
 
@@ -382,7 +382,7 @@ $$
 
 <img src="../../assets/14317000ce5396ed7dcb13ddebe608bfb653922b5b68f8a35a522ddb3a32d7e1.gif" alt="KCSC image">: 측면부재의 장부촉지압내력
 
-<img src="../../assets/cf558ddc721ec523ebf147140e28f4b0ff4b5867dc12dba44d6d213181de119d.gif" alt="KCSC image"> : 목재의 섬유방향 장부촉지압내력 ＝79<img src="../../assets/c831afc989064c420bf3eaf6f32a094b7dc8f78b099bbf07f74ca059ec640356.gif" alt="KCSC image">
+<img src="../../assets/cf558ddc721ec523ebf147140e28f4b0ff4b5867dc12dba44d6d213181de119d.gif" alt="KCSC image"> : 목재의 섬유방향 장부촉지압내력 ＝79$`G`$
 
 <img src="../../assets/00a00a1be2fcfe7eb60ac1c3dbccae89c837a1a5e8094b92ac8772d2c89f0ab6.gif" alt="KCSC image"> : 목재의 섬유직각방향 장부촉지압내력 = <img src="../../assets/f353d00537c99f01bf7ead537d00cc1898ed15cb7ad1cd38a781710f8e34aac3.gif" alt="KCSC image">
 
@@ -708,7 +708,7 @@ $$
 
 <img src="../../assets/7215bd6eba5621a400f305bff741abbc8daa8f3ea5ea4ff84f95ad75eec736fc.gif" alt="KCSC image">: 래그나사못의 휨항복내력
 
-<img src="../../assets/c831afc989064c420bf3eaf6f32a094b7dc8f78b099bbf07f74ca059ec640356.gif" alt="KCSC image">:목재의 비중 =0.35(삼나무류), 0.40(잣나무류), 0.45(소나무류), 0.50(낙엽송류)
+$`G`$:목재의 비중 =0.35(삼나무류), 0.40(잣나무류), 0.45(소나무류), 0.50(낙엽송류)
 
 <img src="../../assets/0b7d46a410e4ec0c243d012ccbf8207b95ea3df5fc46287268271e3bbfaac143.gif" alt="KCSC image">＝<img src="../../assets/2582c573213d8b62d95c5d6ff185847093050352be6e86e16ba66b4994827e37.gif" alt="KCSC image">
 
@@ -890,7 +890,7 @@ $$
 
 ④ 목재부재의 순단면적
 
-모든 트러스플레이트 접합부에서 목재부재에 작용하는 인장응력이나 압축응력이 감소된 순단면(<img src="../../assets/e9081d974ec202cb5c3f0648013f8251e5f2d691de62d5fe65b64beaee6b9bce.gif" alt="KCSC image">)에서 목재의 허용인장응력 <img src="../../assets/783f748f3446094e03fc2332ab5af7b6eaf40f31bd3718d99f8d335018418954.gif" alt="KCSC image"> 또는 축하중의 방향으로 목재-목재받침이 없는 접합부의 허용압축응력 <img src="../../assets/a9b60f32792c7e4ff023c33cb79da246bb4a746f1fbe12f722555412aee17842.gif" alt="KCSC image">를 초과할 수 없다.
+모든 트러스플레이트 접합부에서 목재부재에 작용하는 인장응력이나 압축응력이 감소된 순단면(<img src="../../assets/e9081d974ec202cb5c3f0648013f8251e5f2d691de62d5fe65b64beaee6b9bce.gif" alt="KCSC image">)에서 목재의 허용인장응력 $`\mathfrak{R}_{\frac{1}{2}}`$ 또는 축하중의 방향으로 목재-목재받침이 없는 접합부의 허용압축응력 <img src="../../assets/a9b60f32792c7e4ff023c33cb79da246bb4a746f1fbe12f722555412aee17842.gif" alt="KCSC image">를 초과할 수 없다.
 
 #### 4.8.3 기준허용내력의 감소
 

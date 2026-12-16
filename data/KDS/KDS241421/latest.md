@@ -810,7 +810,7 @@ $$
 
 여기서, $`A_p`$는 프리스트레싱 강재의 단면적이며, <img src="../../assets/0b0b00d7a64ea4b9af219cb41e83ffffe8c1edb2e249d52f36abbb4322d2c2a9.gif" alt="KCSC image">는 프리스트레싱 강재의 최대 응력으로 <img src="../../assets/8c4dd23d45bf10f7374cc9b79e49e42cd0c71f06abfcca1a83f67ffd43578f0f.gif" alt="KCSC image"> 또는 <img src="../../assets/6d1fb55d885b7874a0dc6b14ccf64dd95804d1f3b9f19ea9685a7c45479f4b91.gif" alt="KCSC image"> 중에서 작은 값이다. 3.3.1(6)에 따라 항복점이 뚜렷하지 않은 경우에는 <img src="../../assets/24f0429292dab80c57508808fc550941cf7112d248f714318fb711f817cc7a6f.gif" alt="KCSC image">의 값으로 <img src="../../assets/0b55ca5b0865b542442a77273cb5264a183acd2cf779548c597d0dbd0aa6d47f.gif" alt="KCSC image">의 값을 쓸 수 있다.
 
-② 만일 긴장력을 최종 프리스트레스 힘의 ±5% 정확도로 측정할 수 있다면 초과 긴장을 할 수 있다. 이때 (예를 들어 롱라인 프리텐션 작업에서 예상보다 높은 마찰이 발생할 경우) 최대 프리스트레스 힘 <img src="../../assets/611bdfec8a479d2200a9535f658e6d8b63fbc4d236577b8dd4329559dadc0161.gif" alt="KCSC image">는 <img src="../../assets/7f7dc68de3e8257cff077dde495324b7c7602731a6322011920b3d68d601a81c.gif" alt="KCSC image">까지 증가시킬 수 있다.
+② 만일 긴장력을 최종 프리스트레스 힘의 ±5% 정확도로 측정할 수 있다면 초과 긴장을 할 수 있다. 이때 (예를 들어 롱라인 프리텐션 작업에서 예상보다 높은 마찰이 발생할 경우) 최대 프리스트레스 힘 $`P_o`$는 <img src="../../assets/7f7dc68de3e8257cff077dde495324b7c7602731a6322011920b3d68d601a81c.gif" alt="KCSC image">까지 증가시킬 수 있다.
 
 (2) 콘크리트 응력의 제한
 
