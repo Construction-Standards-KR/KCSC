@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\phi = \\begin{cases} \\varepsilon_{ft} = \\varepsilon_{fu} & : 0.55 \\\\ 0.80 \\varepsilon_{fu} < \\varepsilon_{ft} < \\varepsilon_{fu} & : 1.55 - \\frac{\\varepsilon_{ft}}{\\varepsilon_{fu}} \\\\ \\varepsilon_{ft} \\le 0.80 \\varepsilon_{fu} & : 0.75 \\end{cases}"
+}

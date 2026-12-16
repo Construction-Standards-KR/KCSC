@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F = C_d \\frac{w}{2g} A u |u| + C_m \\frac{w}{g} V \\frac{\\partial u}{\\partial t}"
+}
