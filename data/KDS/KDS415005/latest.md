@@ -156,45 +156,45 @@ captured_blocks_sha256: "d160cba83761810801c8ccdc34ee36775c3132687684497e700234c
 
 (1) 이 기준의 계산식 및 도표에 사용된 기호는 특별히 언급된 경우를 제외하고는 다음과 같은 의미를 갖는다.
 
-<img src="../../assets/12a8825d3aab0450faef627175aa98a7cc1a254671ac0b71fe147fd9389c4868.gif" alt="KCSC image">   ：단면적, mm2
+$`A`$   ：단면적, mm2
 
-<img src="../../assets/cca0b2ab21d5919837ee1bf876c3fbe0e51180364772e2d975170689c8f385d3.gif" alt="KCSC image">  ：순단면적, mm2
+$`\mathcal{A}_d`$  ：순단면적, mm2
 
-<img src="../../assets/d1bcab5da7509ce1e53ece8ee0ab781bd6e48d107294feaec8948d12822ef4d1.gif" alt="KCSC image">  ：목재주부재의 단면적, mm2
+$`\mathcal{A}_m`$  ：목재주부재의 단면적, mm2
 
-<img src="../../assets/b50b75881363445a6c86e31ad99551b9bd98307e28f72311f9561b4bf51bf2fa.gif" alt="KCSC image">   ：섬유방향하중에 대한 최소끝면거리, mm
+$`a_p`$   ：섬유방향하중에 대한 최소끝면거리, mm
 
-<img src="../../assets/f67b11c3bb49695c7de3b4179011bb080c6a0e1c6b05443cec424d92e37909ea.gif" alt="KCSC image">   ：섬유직각방향하중에 대한 최소끝면거리, mm
+$`a_c`$   ：섬유직각방향하중에 대한 최소끝면거리, mm
 
-<img src="../../assets/b6488afb6b781fee7c587ba08059c02dc86bbff95d60cb803ebacd4fcc842dab.gif" alt="KCSC image">  ：측면부재의 단면적의 합, mm2
+$`\mathcal{A}_s`$  ：측면부재의 단면적의 합, mm2
 
-<img src="../../assets/4e4956f9c46376b6300e063cf2d21d5b9142202399562da3568630134227d050.gif" alt="KCSC image">    ：직사각형 휨부재의 너비, mm
+$`b`$    ：직사각형 휨부재의 너비, mm
 
-<img src="../../assets/06b57d3ea571e78caf1b817cff1da46359ae42d4eb59b936d56995a776a8058f.gif" alt="KCSC image">    ：중립축으로부터 연단까지의 거리, mm
+$`c`$    ：중립축으로부터 연단까지의 거리, mm
 
-<img src="../../assets/48d3395399fbfd2bdbcd6bbe0d709219cde8785ad4c3aa7c7cced03fc9bd4e52.gif" alt="KCSC image">  ：하중기간계수
+$`C_D`$  ：하중기간계수
 
-<img src="../../assets/4dcd4ef290610bd6496c62fbe61e37c0b07a10cf982ca20e5ba5710dd3550e21.gif" alt="KCSC image">  ：제재목에 대한 치수계수
+$`C_F`$  ：제재목에 대한 치수계수
 
-<img src="../../assets/84dbda3d4ec50dd597221e4a24d32168e7592de7ab22a28d8d2681eecc26846b.gif" alt="KCSC image">  ：전단응력계수
+$`C_H`$  ：전단응력계수
 
-<img src="../../assets/f92cf3ee48fa799ce36db1befa1a8aef2bd2f390007964330d3b0ecf1b6464df.gif" alt="KCSC image">  ：보안정계수
+$`C_L`$  ：보안정계수
 
-<img src="../../assets/729fa762f250a0cfca494f98bad3919f507239508cbc989de20f1ca7756a5cd6.gif" alt="KCSC image">  ：습윤계수
+$`C_M`$  ：습윤계수
 
-<img src="../../assets/1f203f1bfa88d7c3a65763b30a1b3d1cf6198a4d3e105bcf637b5345c0e316c2.gif" alt="KCSC image">  ：기둥안정계수
+$`C_p`$  ：기둥안정계수
 
-<img src="../../assets/cd67851ba976c30e3f256276168de6f41767e43cd2f185b710a4586275a791d5.gif" alt="KCSC image">  ：규격재에 대한 좌굴강성계수
+$`C_T`$  ：규격재에 대한 좌굴강성계수
 
-<img src="../../assets/7e377954dce5c2c450af3214ca969d8b27403930bdf9f90d1ddb73c1782b930b.gif" alt="KCSC image">  ：구조용 집성재의 부피계수
+$`C_V`$  ：구조용 집성재의 부피계수
 
-<img src="../../assets/c6b63ba99d9335e5c4204a6f51417d9b86d397b0a3ae416e4d4493a4c0310635.gif" alt="KCSC image">  ：지압면적계수
+$`C_a`$  ：지압면적계수
 
-<img src="../../assets/fc4065b3ae84460eecf0ecb0c903c80563446c4a2e0e3c484eea9a06554621e5.gif" alt="KCSC image">  ：구조용 집성재에 대한 곡률계수
+$`C_c`$  ：구조용 집성재에 대한 곡률계수
 
-<img src="../../assets/c686431db8e9d1fcdbc951416802ccde7639cff7cdfa32f5857863b7be906e76.gif" alt="KCSC image">  ：접합부에 대한 관입깊이계수
+$`C_d`$  ：접합부에 대한 관입깊이계수
 
-<img src="../../assets/f5d218d0b9c9ceb995c4bd0553231762305cc833355a76c75e1e8c91a56dca05.gif" alt="KCSC image">  ：못접합부에 대한 격막계수
+$`C_{di}`$  ：못접합부에 대한 격막계수
 
 <img src="../../assets/093fb2a72c49fd548153a4c6bc75a57481317e3d1fcfc4ccff0207270fce706b.gif" alt="KCSC image">  ：접합부에 대한 끝면나뭇결계수
 
