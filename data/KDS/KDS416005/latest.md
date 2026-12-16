@@ -278,9 +278,9 @@ $`\mathcal{U}`$   ：철근의 단위표면적에 대한 부착응력(MPa)
 
 $`\bar{v}`$   ：총 설계전단력(N)
 
-<img src="../../assets/b6ee4699e67ea65c9c2ee9662f34bed74e56363028f1b0bad18708c0e7d081a4.gif" alt="KCSC image"> ：총 수평접합전단력(N)
+$`V_{jh}`$ ：총 수평접합전단력(N)
 
-<img src="../../assets/86c049818a4deab7d12a358e00d0e01a7188795ef0a62f70e8f073a9c5b6425c.gif" alt="KCSC image"> ：조적조의 공칭전단강도(N)
+$`V_m`$ ：조적조의 공칭전단강도(N)
 
 $`V_n`$  ：공칭전단강도(N)
 
@@ -290,25 +290,25 @@ $`V_u`$  ：조적조의 소요전단강도(N)
 
 $`W`$   ：풍하중 또는 이와 관련된 내부모멘트나 힘
 
-<img src="../../assets/2ca750fb00f73c764d908851172ad8dc0f056f9d582056cc43ed9078ad526ad4.gif" alt="KCSC image">  ：계수등분포횡하중
+$`w_u`$  ：계수등분포횡하중
 
 $`\Delta`$   ：재하시험에서 24시간 하중작용시 최대처짐
 
-<img src="../../assets/2bd5c3a09d12af1a85856f3bc8f6b37da491b617268bfd76e572ffaf2106b73e.gif" alt="KCSC image">  ：계수하중하에서 건축물 중간높이에 일어나는 횡변위(mm)
+$`\Delta_s`$  ：계수하중하에서 건축물 중간높이에 일어나는 횡변위(mm)
 
-<img src="../../assets/5fcd6b4446a49154a37ca73af72332118b1cb7ce899122001c2c04a5488ef3b5.gif" alt="KCSC image">  ：계수하중에 대한 변위(mm)
+$`\Delta_u`$  ：계수하중에 대한 변위(mm)
 
-$`\rho`$    ：면적 <img src="../../assets/2ab471f4b5dce5589f5c7845b17c588b6e7d63d2526cd60831696387d674808a.gif" alt="KCSC image">에 대한 휨인장철근면적 $`A_s`$의 비율
+$`\rho`$    ：면적 $`bd`$에 대한 휨인장철근면적 $`A_s`$의 비율
 
-<img src="../../assets/2899b87184c1e5b7ec4b24e5b60fd4ee9a6a6c529f59406761897003aef9e6c2.gif" alt="KCSC image">   ：균형철근비
+$`\rho_b`$   ：균형철근비
 
-<img src="../../assets/e48e01f183b962a35465c1d50ea22144df56b221a1581e1870dab7b220bd42c4.gif" alt="KCSC image">  ：$`A_{mv}`$면에 수직인 면에 분포된 전단철근 비율
+$`\rho_n`$  ：$`A_{mv}`$면에 수직인 면에 분포된 전단철근 비율
 
-<img src="../../assets/d399af9f2102c8c35f02d90519aab7818dcfc44fc6f3fa1c28c05a2e5b8f228c.gif" alt="KCSC image">  ：모든 종방향보강근의 주장의 합(mm)
+$`\Sigma_o`$  ：모든 종방향보강근의 주장의 합(mm)
 
-<img src="../../assets/6e0066d338560a6499ab56aa6f7bb82c16f25b5167bc2cc866a2bf26b4b78a48.gif" alt="KCSC image">：28일 재령의 조적조강도에 대한 제곱근(MPa)
+$`\sqrt{f'_m}`$：28일 재령의 조적조강도에 대한 제곱근(MPa)
 
-<img src="../../assets/8c3ca51692530d1bfc0baeb26916937eb985c2d1d65a6370eaead092a99be5e6.gif" alt="KCSC image">    ：강도저감계수
+$`\phi`$    ：강도저감계수
 
 ### 1.6 구조설계법
 
