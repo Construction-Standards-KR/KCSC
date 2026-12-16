@@ -250,7 +250,9 @@ $$
 
 (1) 집성재가 층재의 넓은재면에 수직한 하중을 받는 경우, 층재의 넓은재면에 수직한 하중에 대한 기준허용휨응력 <img src="../../assets/151bf8617687131c045cb90d7926bc316103d0370729bc68e676b31df9a44e00.gif" alt="KCSC image">에 식(3.2-1)의 부피계수를 곱하여 보정한다.
 
-<img src="../../assets/e65efdb76da1e3a88656a0078b1bee7f7ca8415b4c7666ff00ba4d38f8419d90.gif" alt="KCSC image">        (3.2-1)
+$$
+C_V = K_L \left( \frac{6,400}{L} \right)^{1/10} \left( \frac{305}{d} \right)^{1/10} \left( \frac{130}{b} \right)^{1/10} \le 1.0 \tag{3.2-1}
+$$
 
 여기서, <img src="../../assets/bb65a6dce0f285abe6c3025fdc522d11af77fd0ef0229240eda62e30c3ee777c.gif" alt="KCSC image"> ：휨부재에서 모멘트가 영인 지점간거리
 
@@ -274,7 +276,9 @@ $$
 
 (1) 휨부재의 굽은 부분에서는 기준허용휨응력에 식(3.2-2)의 곡률계수를 곱하여 보정한다.
 
-<img src="../../assets/13dc4508e1bebf81226ed0ef5a65c81a899a303b23b794006eb7cd7a8f4b2bde.gif" alt="KCSC image">                   (3.2-2)
+$$
+C_c = 1 - (2,000) \left( \frac{t}{R} \right)^2 \tag{3.2-2}
+$$
 
 여기서, <img src="../../assets/be26717ae37edcae00b8d8d582f24a751d2286e6e3132ce960647303cb2a71ba.gif" alt="KCSC image">：층재의 두께
 

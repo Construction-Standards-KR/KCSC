@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_V = K_L \\left( \\frac{6,400}{L} \\right)^{1/10} \\left( \\frac{305}{d} \\right)^{1/10} \\left( \\frac{130}{b} \\right)^{1/10} \\le 1.0"
+}

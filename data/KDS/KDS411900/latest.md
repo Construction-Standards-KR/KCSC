@@ -592,7 +592,9 @@ captured_blocks_sha256: "6a72d5cd5e3a8ebf05b5aae1ba8b9f2932a657c33301d3e133ebab2
 
 (1) 얕은기초의 허용 수직지지력은 다음 식(4.2-1)으로 구할 수 있다.
 
-<img src="../../assets/88fd776dad80618eb53822dc537ef99f08f155bf3dedab65a3e88f66ca2c0c1d.gif" alt="KCSC image">                          (4.2-1)
+$$
+q_a = \frac{q_u - q_0}{SF} + q_0 \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/fe28baa31186559be25dabf69662f5c5b8a72d3ca14e589bacd317e56c689244.gif" alt="KCSC image"> = 허용 수직지지력
 
@@ -688,7 +690,9 @@ captured_blocks_sha256: "6a72d5cd5e3a8ebf05b5aae1ba8b9f2932a657c33301d3e133ebab2
 
 횡하중 <img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image">에 저항하기 위해 필요한 근입깊이 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 지표면에서 강체 바닥 또는 단단한 지표 포장면 등에 의한 횡구속이 없는 경우 및 지표면 상부에서 구조적 횡격막에 의한 횡구속이 없는 경우에는 다음 공식을 사용하여 산정할 수 있다.
 
-<img src="../../assets/ea779f4c996619fa129d09b0fa799a2f855ff30347209e84e288b2450bbad337.gif" alt="KCSC image">                      (4.3-1)
+$$
+d = 0.5 A \left( 1 + \sqrt{1 + \frac{4.36 h}{A}} \right) \tag{4.3-1}
+$$
 
 단, 지중 근입깊이 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 횡토압 산정 목적으로는 3.6m를 초과하지 않아야 한다.
 
@@ -696,11 +700,15 @@ captured_blocks_sha256: "6a72d5cd5e3a8ebf05b5aae1ba8b9f2932a657c33301d3e133ebab2
 
 횡하중 <img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image">에 저항하기 위해 필요한 근입깊이 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 지표면에서 강체 바닥 또는 단단한 포장면 등에 의하여 횡구속이 되는 경우에는 다음 식을 사용하여 산정할 수 있다.
 
-<img src="../../assets/e3cd757b0e782782d98ff04cdfce1b8e7c0916fc4b135816673bbbea38abf74f.gif" alt="KCSC image">                         (4.3-2)
+$$
+d = \sqrt{\frac{4.25 F_h h}{S_3 b}} \tag{4.3-2}
+$$
 
 또는
 
-<img src="../../assets/18ad48f215506354ee1c6d6b65be12b9a6e247d14d33ffa3d3d7f0584bfbaf31.gif" alt="KCSC image">                          (4.3-3)
+$$
+d = \sqrt{\frac{4.25 M_a}{S_3 b}} \tag{4.3-3}
+$$
 
 ③ 수직 하중
 
@@ -1060,7 +1068,9 @@ KDS 41 17 00의 내진설계범주 ‘C’ 또는 ‘D’에 해당하는 구조
 
 나선형말뚝의 허용설계축하중, <img src="../../assets/3b3a025ec97675b776bfa574a96b80de00b543769751d9dad070860551340422.gif" alt="KCSC image"> 은 다음과 같이 산정한다.
 
-<img src="../../assets/05c42b8fa0df8d80fa086026cd0d4a9eaf14ec8d7e12f5e1c039b3abd4b15ac5.gif" alt="KCSC image">                             (4.5-1)
+$$
+P_a = 0.5 P_u \tag{4.5-1}
+$$
 
 여기서, <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image"> 는 다음 중 최소값으로 한다.
 
@@ -1210,7 +1220,9 @@ KDS 41 17 00의 내진설계범주 ‘C’ 또는 ‘D’에 해당하는 구조
 
 구조용 강관으로 둘러싸지 않은 현장타설말뚝의 설계균열모멘트(<img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">)는 다음 식(4.5-2)로 산정하여야 한다.
 
-<img src="../../assets/28ec73c2ba9166d1b9e43e78b0d7f30fb957f7ff7966f7172cddcd9b1ce55f05.gif" alt="KCSC image">                           (4.5-2)
+$$
+\phi M_n = 0.25 \sqrt{f_{ck}} S_m \tag{4.5-2}
+$$
 
 (2) 소요철근
 

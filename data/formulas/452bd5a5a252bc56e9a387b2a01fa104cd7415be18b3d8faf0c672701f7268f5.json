@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{no} = F_{cr} A_s + 0.7 f_{ck} \\left( A_c + A_{sr} \\frac{E_{sr}}{E_c} \\right)"
+}
