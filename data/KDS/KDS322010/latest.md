@@ -512,7 +512,7 @@ $`p`$ : 한국전력공사 배전용 변압기 용량
 
 $`V`$ : 정격전압(22.9 kV)
 
-<img src="../../assets/a1c71a231794b4baa85b7aee44404d531d0ba19f29a0fdc1a2aa818ed941ba91.gif" alt="KCSC image"> : 상전압(<img src="../../assets/24ea30afe930be0123f2d8f5f6ab5c257af39929cbf946ffc2ad599efdb75aa3.gif" alt="KCSC image"> kV)
+$`E`$ : 상전압(<img src="../../assets/24ea30afe930be0123f2d8f5f6ab5c257af39929cbf946ffc2ad599efdb75aa3.gif" alt="KCSC image"> kV)
 
 <img src="../../assets/3b5e5131b20a349b2ee4e3b22404a5a518c2f5c2e7a4adc42fbadd92aea3737a.gif" alt="KCSC image"> : 지락사고 점에서 본 전원 측 %임피던스
 
@@ -672,7 +672,7 @@ $`p`$ : 변압기 용량\[kVA\]
 
 $`V`$ : 변압기 선간전압(380 V)
 
-<img src="../../assets/a1c71a231794b4baa85b7aee44404d531d0ba19f29a0fdc1a2aa818ed941ba91.gif" alt="KCSC image"> : 변압기 상전압(220 V)
+$`E`$ : 변압기 상전압(220 V)
 
 %$`Z`$ : %임피던스
 

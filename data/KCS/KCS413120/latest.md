@@ -694,7 +694,7 @@ KS D 0210에 따라 제작한다.
 
 (2) 인장시험
 
-인장시험은 KS B 0802 (금속재료 인장시험방법)에 따라 인장시험하고, 최대하중($`p`$ : N)을 측정한다. 필릿용접의 인장강도($`S`$ : N/mm<img src="../../assets/1fe353f05076b3ee865cadc5d9827d898dbfca8002c6da2c21db07d214e5958f.gif" alt="KCSC image">)는 다음의 식을 이용하여 계산하고, 판정기준은 <img src="../../assets/4dabd468b066eac6b994d08082b69e4d8aeca03321820f28b8bcb72bebd330cd.gif" alt="KCSC image"> (<img src="../../assets/62fcd8f976fca263c41f1e0d8171197c0cefd8e1c53f4b9bcf023818432d67e3.gif" alt="KCSC image">= 모재의 한국표준규격에 의한 인장강도의 하한값) 이상으로 한다.
+인장시험은 KS B 0802 (금속재료 인장시험방법)에 따라 인장시험하고, 최대하중($`p`$ : N)을 측정한다. 필릿용접의 인장강도($`S`$ : N/mm<img src="../../assets/1fe353f05076b3ee865cadc5d9827d898dbfca8002c6da2c21db07d214e5958f.gif" alt="KCSC image">)는 다음의 식을 이용하여 계산하고, 판정기준은 <img src="../../assets/4dabd468b066eac6b994d08082b69e4d8aeca03321820f28b8bcb72bebd330cd.gif" alt="KCSC image"> ($`F_u`$= 모재의 한국표준규격에 의한 인장강도의 하한값) 이상으로 한다.
 
 <img src="../../assets/a255b31cbc573db8976430a41bb055cda6c06d65ce7eb72597997b780d321043.gif" alt="KCSC image">
 
