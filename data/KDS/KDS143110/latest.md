@@ -106,7 +106,7 @@ s와 g의 정의
 
 ##### 4.1.2.3 유효순단면적
 
-(1) 인장부재의 유효순단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1) 인장부재의 유효순단면적 $`A_e`$는 다음과 같이 산정한다.
 
 $$
 A_e = U A_n \tag{4.1-3}
@@ -630,11 +630,11 @@ $$
 P_n = F_{cr} A_e \tag{4.2-18}
 $$
 
-여기서, <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image"> : 감소된 유효폭 <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">, <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> 또는 <img src="../../assets/fc35814dba658cd1d36afa3e03455e8352a9f0fd75339af2e557d142e0237a4f.gif" alt="KCSC image">에 기초하여 계산된 단면의 유효면적 또는 식 (4.2-23) 또       는 식 (4.2-24)로 계산된 단면적의 합
+여기서, $`A_e`$ : 감소된 유효폭 <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">, <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> 또는 <img src="../../assets/fc35814dba658cd1d36afa3e03455e8352a9f0fd75339af2e557d142e0237a4f.gif" alt="KCSC image">에 기초하여 계산된 단면의 유효면적 또는 식 (4.2-23) 또       는 식 (4.2-24)로 계산된 단면적의 합
 
 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> : 4.2.3 또는 4.2.4에 따라 계산된 임계응력. ㄱ형강의 경우 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">은 단지 4.2.3에 의해 계       산한다.
 
-(2) 유효단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">는 전체단면적 $`A_a`$로부터 <img src="../../assets/5d726ccc112e1b02d30feafe9f1091ece85d21076e6a4a632c8a16fd4516eabd.gif" alt="KCSC image">로 계산된  감소된 단면적을 감하여 산정할 수 있다.
+(2) 유효단면적 $`A_e`$는 전체단면적 $`A_a`$로부터 <img src="../../assets/5d726ccc112e1b02d30feafe9f1091ece85d21076e6a4a632c8a16fd4516eabd.gif" alt="KCSC image">로 계산된  감소된 단면적을 감하여 산정할 수 있다.
 
 ① 원형강관을 제외한 세장판 부재
 
@@ -674,7 +674,7 @@ $$
 
 ② 원형강관
 
-유효단면적 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">는 다음과 같이 계산한다.
+유효단면적 $`A_e`$는 다음과 같이 계산한다.
 
 가.  <img src="../../assets/bbc6b85dd85261de14c398c544233cc6c223ec54809e84396e98feeb362809d3.gif" alt="KCSC image"> 인 경우
 
@@ -3168,7 +3168,7 @@ $$
 
 ②  직선 경간이나 경간 일부가 직선인 구간에 대해서는 <img src="../../assets/af526d8502faecd3eef24d197b31a0092459dae54a3027ae36299e87cfd0dca2.gif" alt="KCSC image">를 0으로 할 수 있다.
 
-③ 최종조건이 부모멘트부의 합성 연속교인 경우, 최대 정모멘트(활하중+충격하중)지점과 이에 인접한 부재 단부 사이의 총 공칭전단력 <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image">는 식 (4.3-206)으로 구한다. 최대 정모멘트(활하중+충격하중) 지점과 이에 인접한 내측 지점의 중심선 사이의 총 공칭전단력 <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">는 다음과 같이 구한다.
+③ 최종조건이 부모멘트부의 합성 연속교인 경우, 최대 정모멘트(활하중+충격하중)지점과 이에 인접한 부재 단부 사이의 총 공칭전단력 <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image">는 식 (4.3-206)으로 구한다. 최대 정모멘트(활하중+충격하중) 지점과 이에 인접한 내측 지점의 중심선 사이의 총 공칭전단력 $`P`$는 다음과 같이 구한다.
 
 $$
 P = \sqrt{P_T^2 + F_T^2} \tag{4.3-210}

@@ -44,7 +44,7 @@ captured_blocks_sha256: "82761f6414d8ee600fa3f9678b65c58268b7e442b49cc7de687701e
 
 ### 1.5 기호의 정의
 
-(1) KDS 14 20 00에 따른다. 다만, KDS 14 20 10 (1.5)에서 <img src="../../assets/e5bbef97284b25446cdf9f2060e4794f3f325b2c5017f871fe6fe77b443432a2.gif" alt="KCSC image">와 <img src="../../assets/9f07e2c3baf0855c14a3430fbd013f59d273dd53125cece9f67bc8b53e3ffbf5.gif" alt="KCSC image">는 이 기준에서 제외하고 다음 기호를 추가한다.
+(1) KDS 14 20 00에 따른다. 다만, KDS 14 20 10 (1.5)에서 $`H_h`$와 $`H_v`$는 이 기준에서 제외하고 다음 기호를 추가한다.
 
 ·$`H`$: 흙, 지하수 또는 기타 재료의 횡압력에 의한 수평방향 하중 또는 이에 의해서 생기는 단면력
 

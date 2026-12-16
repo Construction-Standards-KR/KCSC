@@ -212,7 +212,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`n_i`$    : GFRP 보강근 탄성계수와 콘크리트 탄성계수와의 비
 
-·<img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">    : GFRP 보강근 자체 굽힘 인장시험에서 가해지는 파괴시 최대하중, N
+·$`P`$    : GFRP 보강근 자체 굽힘 인장시험에서 가해지는 파괴시 최대하중, N
 
 ·<img src="../../assets/ea4c88a22de857caaa85bc6b5a4362b64d4959c5c99242a520294b42be754f3e.gif" alt="KCSC image">    : GFRP 보강근의 내부 굽힘 반지름, mm
 
@@ -334,7 +334,7 @@ $$
 S_b = \frac{P}{2 A_{fbar}} \tag{3.2-1}
 $$
 
-여기서, <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">는 시편의 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2)이다.
+여기서, $`P`$는 시편의 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2)이다.
 
 (3) 콘크리트에 묻힌 GFRP 스터럽의 굽힘부 내면 반지름 및 굽힘부에서 굽힘 길이를 제외한 나머지 구간은 비부착구간으로 설정하여 굽힘부에 대한 성능만을 평가한다. 식 (3.2-2)를 통해 스터럽의 휨 응력 <img src="../../assets/6f5b3e3dc8998dec31aa586b6928d87ff1ce624dca7858f3e2013b1db9d3d201.gif" alt="KCSC image">을 산출하고, 식 (3.2-3)을 적용하여 극한강도와 비교한 강도감소비로 평가한다.
 

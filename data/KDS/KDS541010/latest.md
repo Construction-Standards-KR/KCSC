@@ -602,7 +602,7 @@ $$
 
 <img src="../../assets/dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif" alt="KCSC image">: 침투수가 통하는 지반의 비중
 
-<img src="../../assets/df3fa9045d762ea2308bdc00d5b6bb934377e3cee3e4cb9670450acffbb3f80d.gif" alt="KCSC image">: 침투수가 통하는 지반의 간극비
+$`e`$: 침투수가 통하는 지반의 간극비
 
 <img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">: 댐 단면의 저폭(m)
 

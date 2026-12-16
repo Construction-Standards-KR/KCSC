@@ -190,7 +190,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 단부 수직스티프너의 경우, <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">, mm2
 
-● <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image"> : <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">응력상태에서의 유효단면적, mm2
+● $`A_e`$ : <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">응력상태에서의 유효단면적, mm2
 
 ● <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image"> : 순단면적, mm2
 
@@ -364,9 +364,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`M_2`$ : 단부모멘트 중 큰 값, N·mm
 
-● <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image"> : 지압실제길이, mm
+● $`N`$ : 지압실제길이, mm
 
-● <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image"> : 집중하중 또는 반력, N
+● $`P`$ : 집중하중 또는 반력, N
 
 ● <img src="../../assets/e107dcde4affc4a24e627daa5df0e2c0d68cadbba3b61e5de03417303b105f5a.gif" alt="KCSC image"> : 오일러 좌굴하중, <img src="../../assets/0ca0ec6293fbe79f78168ef480c2406811b75b07d5bb362adff7f3643c5f4ce9.gif" alt="KCSC image">
 
@@ -1450,9 +1450,9 @@ $$
 
 ① <img src="../../assets/131506dff0568351da200f6c1d9131b2b9dbab5f9de5f058985a2577c8de91b5.gif" alt="KCSC image">                                                (4.1-50)
 
-② <img src="../../assets/b0e74754babf86d54adaa7a822557e4d8b6b9a9596de4e595b0c9672167f6382.gif" alt="KCSC image">4.5.2의 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">를 $`A_b`$로 대체하여 산정한 공칭압축강도
+② <img src="../../assets/b0e74754babf86d54adaa7a822557e4d8b6b9a9596de4e595b0c9672167f6382.gif" alt="KCSC image">4.5.2의 $`A_e`$를 $`A_b`$로 대체하여 산정한 공칭압축강도
 
-여기서, <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image"> : <img src="../../assets/9ebd3d3c7a0ac8711419e7414715b7f8bd7b2c1289f489bb10a057b4821296de.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
+여기서, $`A_e`$ : <img src="../../assets/9ebd3d3c7a0ac8711419e7414715b7f8bd7b2c1289f489bb10a057b4821296de.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
 
 = <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">(단부 지점 수직스티프너의 경우), mm2
 
@@ -1814,7 +1814,7 @@ $`P_n`$=<img src="../../assets/ee43374e3030b56d39bb7702c5d4135e24246602c2047558f
 
 여기서, <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image"> : 4.4.2.1에 의해 산정한 비틀림 좌굴을 받지 않는 부재의 휨좌굴 응력, MPa
 
-<img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image"> : <img src="../../assets/fc338ab2463802bcbd2633dfa929605c34db8c53e70200d2dd9d81dee1f244fa.gif" alt="KCSC image">,mm2 (4.4-3)
+$`A_e`$ : <img src="../../assets/fc338ab2463802bcbd2633dfa929605c34db8c53e70200d2dd9d81dee1f244fa.gif" alt="KCSC image">,mm2 (4.4-3)
 
 $`A_0`$ : <img src="../../assets/7d36c5f2079da5b417a4478adb3292af29c48a994cfadc01a41d114db8738ac2.gif" alt="KCSC image">(단, A 이하이어야 한다)
 
@@ -2360,7 +2360,7 @@ $`\bar{k}`$ : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
 
-<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image"> : 지압의 실제길이. 동일하지 않는 지압길이에 대해 분포되는 두 개의 동일하고 반대인 집중하중에 대해서 더 작은 값을 적용하여야 한다. mm
+$`N`$ : 지압의 실제길이. 동일하지 않는 지압길이에 대해 분포되는 두 개의 동일하고 반대인 집중하중에 대해서 더 작은 값을 적용하여야 한다. mm
 
 $`R`$ : 내부 휨 반경, mm
 

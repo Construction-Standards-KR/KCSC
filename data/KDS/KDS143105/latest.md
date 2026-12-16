@@ -836,7 +836,7 @@ $`A_c`$   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 �
 
 <img src="../../assets/5d39d5497571ce737e628d1f7f369062c9be0fc50e7ac31173f65475f2835c43.gif" alt="KCSC image">        : 일차선 당 일평균 트럭교통량
 
-<img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">   :       유효순단면적(㎟)
+$`A_e`$   :       유효순단면적(㎟)
 
 <img src="../../assets/1737f870e4117472ed081620226419e092b48287928062d0c9f2a321fff05607.gif" alt="KCSC image"> :       감소된 유효폭(<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">)을 고려하여 산정한 유효단면적의 합(㎟)
 
@@ -908,7 +908,7 @@ $`A_s`$   :       강재의 단면적; 슬래브의 단면적; 보강재의 전�
 
 $`A_v`$   :       사인장을 지지하는 수직철근의 단면적(㎟)
 
-<img src="../../assets/63e029c4171059ba634caec48a39bb0500acf448574b77e09aa561c6e0464a0b.gif" alt="KCSC image">  :       블록전단상태에서 전단파단 총단면적(㎟)
+$`A_{v\theta}`$  :       블록전단상태에서 전단파단 총단면적(㎟)
 
 <img src="../../assets/33496a196d006540b5a536cf76933e03669b577af8d86b431f108d26d18dfa1b.gif" alt="KCSC image">  :       블록전단상태에서 전단파단 순단면적(㎟)
 
@@ -1174,7 +1174,7 @@ $`L`$    :       지간길이; 부재길이; 연결부의 길이; 부재의 횡�
 
 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">   :       각형강관에서 맞댐용접과 필릿용접의 총유효길이(mm)
 
-<img src="../../assets/151a84eb0c86eb86098e7e702ee3e56c4b3a8c88ad7d1985824f54ef8b45dc6e.gif" alt="KCSC image">   :       보 소성힌지 사이의 거리(mm)
+$`L_h`$   :       보 소성힌지 사이의 거리(mm)
 
 <img src="../../assets/264d32b1f986296ace75689d459b61848f1936ad317f28189167a7826e6b6459.gif" alt="KCSC image">   :       하중도입부의 길이(mm)
 
@@ -1184,7 +1184,7 @@ $`L`$    :       지간길이; 부재길이; 연결부의 길이; 부재의 횡�
 
 $`L_r`$   :       비탄성 횡방향 비틀림좌굴을 보장하는 비지지길이의 한계(mm)
 
-<img src="../../assets/325ad9a53eca937291342a7720fdcf3ed805f0105554901e59e25bc9bcfb4d1a.gif" alt="KCSC image">    :       최대전단력 작용점과 전단력이 0인 점 사이의 거리(mm)
+$`L_v`$    :       최대전단력 작용점과 전단력이 0인 점 사이의 거리(mm)
 
 <img src="../../assets/793f5c1a5a0eef0ca2a6d94f4e16a61a1fe12104bd9f0cd9d7f8df4924e52319.gif" alt="KCSC image">   :       활하중
 
@@ -1294,7 +1294,7 @@ $`M_1`$   :       상부아치 정점부까지 고정하중에 의한 휨모멘�
 
 $`M_2`$   :       브레이싱 양단지점에서 플랜지에 압축응력을 발생시키는 강축에 대한 휨모멘트의 최댓값 (N·mm)
 
-<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">    :       응력범위의 반복횟수; 강관축과 나란한 하중지지 길이; 집중하중이 작용하는 폭(다만, $`\bar{k}`$ 보다 작지 않아야 함)(mm); 베어링의 길이 (mm)
+$`N`$    :       응력범위의 반복횟수; 강관축과 나란한 하중지지 길이; 집중하중이 작용하는 폭(다만, $`\bar{k}`$ 보다 작지 않아야 함)(mm); 베어링의 길이 (mm)
 
 <img src="../../assets/51c437924fbca2e437ea0a4072f032945b5de6f07e733288ae15499ee2a39cc9.gif" alt="KCSC image"> :       파괴검사
 
@@ -1308,7 +1308,7 @@ $`M_2`$   :       브레이싱 양단지점에서 플랜지에 압축응력을 �
 
 <img src="../../assets/0d718591103464c92170e8537692641e39a567a6378e23f1e77797e763b79620.gif" alt="KCSC image">   :       오버랩 접합계수
 
-<img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">    :       강도한계상태에서 전단연결재의 설계를 위한 콘크리트 바닥판의 총 공칭전단력 (N)
+$`P`$    :       강도한계상태에서 전단연결재의 설계를 위한 콘크리트 바닥판의 총 공칭전단력 (N)
 
 <img src="../../assets/56a0ceb28a63328ea85069ac100d0353cc68b65459e973ab31cc0258b3b052ed.gif" alt="KCSC image">   :       비지지구간의 1/4지점에서 압축플랜지 하중의 절댓값(N)
 
@@ -1630,7 +1630,7 @@ $`f_i`$   :       설계하중에 의한 탄성 플랜지 응력(MPa)
 
 $`f_{ir}`$   :       재분배된 플랜지 응력(MPa)
 
-<img src="../../assets/5bec006960d8de197d0d649199777648f4d079417864aa3745ad0c42217d433d.gif" alt="KCSC image">   :       바닥판의 전체 축방향 응력(MPa)
+$`f_{\text{д}}`$   :       바닥판의 전체 축방향 응력(MPa)
 
 <img src="../../assets/a22c97e0132938a720b8fb8561f58dcb0300e30c5721466014c5c7eac0f3759b.gif" alt="KCSC image">  :       설계하중으로 인한 비제어 플랜지 중앙점의 휨응력(MPa)
 
@@ -1642,7 +1642,7 @@ $`f_{sr}`$   :       교각 주철근의 휨응력 범위(MPa); 피로하중조�
 
 <img src="../../assets/77a95dc244ef20d195c4c0de9ab50f81ad5af4b0c7efac1ad09cd9e5e5165ff7.gif" alt="KCSC image">   :       서로 다른 하중으로 발생하는 인장플랜지 휨응력의 합(MPa)
 
-<img src="../../assets/335342106083534b047abadd19139ba090373598071b9507dd61bcd60b76ab10.gif" alt="KCSC image">   :       설계하중에 의한 패널의 최대 플랜지응력(MPa)
+$`f_{\text{ц}}`$   :       설계하중에 의한 패널의 최대 플랜지응력(MPa)
 
 <img src="../../assets/63bd933eb82862aa581b819d7a37cd22367acac2433a0123f3833fcf0bca05ff.gif" alt="KCSC image">  :       하중조합으로 구해진 소요축방향응력(MPa)
 
@@ -1670,7 +1670,7 @@ $`h_c`$    :       압연형강의 경우 중립축으로부터 압축플랜지�
 
 <img src="../../assets/fd9573f01e8efbd055593f55b0568b7bb6b9ddecf7e3eb809e74f0af3dc47c3b.gif" alt="KCSC image">   :       구멍의 종류에 따른 계수
 
-<img src="../../assets/7f41a7da2af6fa232500ddc9175d372cb3dc7970403d4e30e3f6468fc04b3f29.gif" alt="KCSC image">   :       항복된 웨브 높이(mm)
+$`h_{\omega}`$   :       항복된 웨브 높이(mm)
 
 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">     :       충격계수
 

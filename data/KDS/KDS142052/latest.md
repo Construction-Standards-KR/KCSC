@@ -178,7 +178,7 @@ $$
 l_{db} = \frac{0.6 d_b f_y}{\lambda \sqrt{f_{ck}}} \tag{4.1-1}
 $$
 
-<table><caption>표 4.1-1 보정계수</caption><tbody><tr> <td>                  철근지름 조건 </td> <td> D19 이하의 철근과  이형철선 </td> <td> D22 이상의 철근 </td></tr><tr> <td> 정착되거나 이어지는 철근의 순간격이 <code>d_b</code> 이상이고, 피복 두께도 <code>d_b</code> 이상이면서 <img src="../../assets/982dd578ec1d88c3b8d69c982e57599908b907fe65f58b6d82383d4c200e4e7b.gif" alt="KCSC image"> 전 구간에 이 기준에서 규정된 최소 철근량 이상의 스터럽 또는 띠철근을 배치한 경우 또는 정착되거나 이어지는 철근의 순간격이 2<code>d_b</code> 이상이고 피복 두께가 <code>d_b</code> 이상인 경우 </td> <td> <img src="../../assets/29361758566fc0afa2b2d54860b68c01e304ca2ab9461f672ad73a93822988b9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/35347556dad67be1a94723ca45219fcd91b046b11c791c97170ad1b661b10efb.gif" alt="KCSC image"> </td></tr><tr> <td> 기타 </td> <td> <img src="../../assets/26dea086800e9fb55517e175908518f6b7d597ac19c17e9cb928c38287ac1283.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fe9b8bba43579b192b235d72c25b1c06b5948dad8389edfc1e1d3631adec1f39.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.1-1 보정계수</caption><tbody><tr> <td>                  철근지름 조건 </td> <td> D19 이하의 철근과  이형철선 </td> <td> D22 이상의 철근 </td></tr><tr> <td> 정착되거나 이어지는 철근의 순간격이 <code>d_b</code> 이상이고, 피복 두께도 <code>d_b</code> 이상이면서 <code>i_d</code> 전 구간에 이 기준에서 규정된 최소 철근량 이상의 스터럽 또는 띠철근을 배치한 경우 또는 정착되거나 이어지는 철근의 순간격이 2<code>d_b</code> 이상이고 피복 두께가 <code>d_b</code> 이상인 경우 </td> <td> <code>0.8\alpha\beta</code> </td> <td> <code>\alpha\beta</code> </td></tr><tr> <td> 기타 </td> <td> <code>1.2\alpha\beta</code> </td> <td> <code>1.5\alpha\beta</code> </td></tr></tbody></table>
 
 그리고 표 4.1-1에 수록된 $`\alpha`$, $`\theta`$는 다음과 같이 구할 수 있다.
 

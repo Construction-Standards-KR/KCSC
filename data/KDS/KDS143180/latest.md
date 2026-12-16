@@ -952,7 +952,7 @@ $$
 
 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">＝하현재의 최소항복강도, MPa
 
-<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">＝정모멘트가 최대가 되는 위치와 모멘트가 0이 되는 위치 사이 안에 있는 스터드전단연결재 개수
+$`N`$＝정모멘트가 최대가 되는 위치와 모멘트가 0이 되는 위치 사이 안에 있는 스터드전단연결재 개수
 
 <img src="../../assets/32c8ebeb4d2641585fddd0311cd44c384f3c88ce45eefaa3f2da080417c778eb.gif" alt="KCSC image">＝스터드 전단연결재 1개의 공칭전단강도, N
 

@@ -918,7 +918,7 @@ V 및 역V형 보통중심 가새골조의 보와 K형 보통중심 가새골조
 
 <img src="../../assets/f5e2d387c041fb33282b80952525ea4601a18f2b811e02aa7dda55d598899132.gif" alt="KCSC image"> (N)
 
-<img src="../../assets/df3fa9045d762ea2308bdc00d5b6bb934377e3cee3e4cb9670450acffbb3f80d.gif" alt="KCSC image"> : 링크길이 (mm)
+$`e`$ : 링크길이 (mm)
 
 <img src="../../assets/a51ca4c12db87990c93f4699c930b734f039fb07889cb002516531dbb7dda942.gif" alt="KCSC image"> (mm2)
 

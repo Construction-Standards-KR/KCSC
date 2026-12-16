@@ -324,7 +324,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/bbd4c9e8db3a13ca7389b00c27a430ac7aa463cd648e82147bf45c4ce70622df.gif" alt="KCSC image">        :       부재의 총단면적(mm2)
 
-● <img src="../../assets/ddf6c0d532a552748a0c4cb1f8147d848514b1fe1caa14fd5693fbfa2e422d29.gif" alt="KCSC image">        :       띠철근 총단면적 (mm2)
+● $`A_h`$        :       띠철근 총단면적 (mm2)
 
 ● <img src="../../assets/2f74327ff6024b9c9281811751919eef06fb975ec6fac7814f8bc87bf5a01da2.gif" alt="KCSC image">       :       합성단면적(mm2)
 

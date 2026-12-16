@@ -156,7 +156,7 @@ captured_blocks_sha256: "0fb6b8dfbe8c5359134be2c9e10ffbb45337cba00fef5f60c55cfa1
 
 ##### 4.3.1.1 재하차로의 수
 
-(1) 차량활하중의 재하를 위한 재하차로의 수 <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">은 식 (4.3-1)과 같다.
+(1) 차량활하중의 재하를 위한 재하차로의 수 $`N`$은 식 (4.3-1)과 같다.
 
 <img src="../../assets/45297b736f43d9035881aafc5ca662426648cb3516596eb3eedb26787e5c2ffe.gif" alt="KCSC image"> 의 정수부                     (4.3-1)
 
@@ -164,7 +164,7 @@ captured_blocks_sha256: "0fb6b8dfbe8c5359134be2c9e10ffbb45337cba00fef5f60c55cfa1
 
 <img src="../../assets/fb1ebc21022d45e2cf385e4f16d37b5f74236737a82d9cce88db8817865ec852.gif" alt="KCSC image"> = 발주자에 의해 정해진 계획차로의 폭 (m)
 
-다만, 식 (4.3.1)에 의한 <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">이 1이며 <img src="../../assets/c55434e192403cf3b3bbc819f51bf1911399e518eb3ecabc3869cf12c28de217.gif" alt="KCSC image">가 6.0 m 이상인 경우에는 재하차로의 수(<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">)를 2로 한다.
+다만, 식 (4.3.1)에 의한 $`N`$이 1이며 <img src="../../assets/c55434e192403cf3b3bbc819f51bf1911399e518eb3ecabc3869cf12c28de217.gif" alt="KCSC image">가 6.0 m 이상인 경우에는 재하차로의 수($`N`$)를 2로 한다.
 
 (2) 재하차로의 폭 $`W`$는 식  (4.3-2)와 같다.
 
@@ -210,7 +210,7 @@ $$
 
 (1) 바닥판과 바닥틀을 설계하는 경우에는 차도부분에 표준트럭하중을 재하 한다. 표준트럭하중은 종방향으로는 차로 당 1대를 원칙으로 하고, 횡방향으로는 재하 가능한 대수를 재하하되 동시재하계수를 고려하여 설계부재에 최대응력이 일어나도록 재하한다. 교축직각방향으로 볼 때, 표준트럭하중의 최외측 차륜중심의 재하위치는 차도부분의 단부로부터 300mm로 한다.
 
-(2) 차륜의 접지면은 표준트럭하중의 각 차륜에 대해 면적이 <img src="../../assets/5196a4615750575f08343d860f40a9deaa874fee74c8b615272aca07c952376d.gif" alt="KCSC image">(mm2)인 하나의 직사각형으로 간주하며 이 직사각형의 폭과 길이의 비는 2.5 : 1 로 한다. 여기서, <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">는 차륜의 중량(kN)이다. 접지면이 연속적인 표면인 경우에 접지압은 규정된 접지면에 균일하게 분포하는 것으로 가정한다. 접지면이 단속적인 경우에는 접지압은 바퀴자국이 있는 실제의 접촉면에 균등하게 분포되어 있으며 규정된 접지면과 실제 접지면의 비만큼 압력을 증가시킨다.
+(2) 차륜의 접지면은 표준트럭하중의 각 차륜에 대해 면적이 <img src="../../assets/5196a4615750575f08343d860f40a9deaa874fee74c8b615272aca07c952376d.gif" alt="KCSC image">(mm2)인 하나의 직사각형으로 간주하며 이 직사각형의 폭과 길이의 비는 2.5 : 1 로 한다. 여기서, $`P`$는 차륜의 중량(kN)이다. 접지면이 연속적인 표면인 경우에 접지압은 규정된 접지면에 균일하게 분포하는 것으로 가정한다. 접지면이 단속적인 경우에는 접지압은 바퀴자국이 있는 실제의 접촉면에 균등하게 분포되어 있으며 규정된 접지면과 실제 접지면의 비만큼 압력을 증가시킨다.
 
 ##### 4.3.1.5 주거더를 설계하는 경우의 설계차량활하중
 
@@ -646,7 +646,7 @@ $`\hat{z}`$ = 지상 또는 수면으로부터 구조물의 대표 높이(m)로 
 
 ##### 4.10.1.3 시공기준풍속
 
-시공기준풍속은 태풍에 취약한 지역에 위치한 중장대 지간 교량의 시공중 검토를 위한 풍속으로, 공사기간에 대한 최대풍속의 비초과확률 80 %에 해당하는 10분 평균 풍속이다. 이때 재현기간 $`R`$, 비초과확률 <img src="../../assets/4aebced3e115bf48a853cb1ae9eb18f90e3888ac7c8334694e750d9a883d41a4.gif" alt="KCSC image">, 공사기간 <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">의 관계는 식 (4.10-2)를 사용하여 구할 수 있다.
+시공기준풍속은 태풍에 취약한 지역에 위치한 중장대 지간 교량의 시공중 검토를 위한 풍속으로, 공사기간에 대한 최대풍속의 비초과확률 80 %에 해당하는 10분 평균 풍속이다. 이때 재현기간 $`R`$, 비초과확률 <img src="../../assets/4aebced3e115bf48a853cb1ae9eb18f90e3888ac7c8334694e750d9a883d41a4.gif" alt="KCSC image">, 공사기간 $`N`$의 관계는 식 (4.10-2)를 사용하여 구할 수 있다.
 
 $$
 R = \frac{1}{1 - (P_{NE})^{1/N}} \tag{4.10-2}
@@ -1034,7 +1034,7 @@ $$
 
 ##### 4.18.5.1 선박의 빈도분포
 
-크기, 형태, 하중조건 및 이용가능수심에 근거하여 교량 밑을 통과하는 선박의 수(<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">)를 각각 기둥과 지간부재들에 대하여 구한다. 수로의 상태에 따른 왕래하는 선박의 수와 하중조건 간의 차이를 고려하여야 한다.
+크기, 형태, 하중조건 및 이용가능수심에 근거하여 교량 밑을 통과하는 선박의 수($`N`$)를 각각 기둥과 지간부재들에 대하여 구한다. 수로의 상태에 따른 왕래하는 선박의 수와 하중조건 간의 차이를 고려하여야 한다.
 
 ##### 4.18.5.2 항로이탈확률
 
@@ -1154,7 +1154,7 @@ $$
 
 ##### 4.18.5.4 파괴확률
 
-교량파괴확률(<img src="../../assets/125e783c76ed3066bd89c595a7ce40752ddc07d641ba70ed593b3aadd522c994.gif" alt="KCSC image">)은 선박의 충격하중(<img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">)에 대한 교각의 횡방향 내하력(<img src="../../assets/036b1df653af1d387a3ef47a673856f051f743dfaeb790a6e3781fa70486f7c4.gif" alt="KCSC image">)과 경간의 횡방향 내하력(<img src="../../assets/4e92e3b8239cdb1b0d7b6bdba74eeca0cae81b797bf9f40a4ff92d68a307c42b.gif" alt="KCSC image">)의 비율에 따라 식 (4.18-13)~식 (4.18-15)와 같이 결정된다.
+교량파괴확률(<img src="../../assets/125e783c76ed3066bd89c595a7ce40752ddc07d641ba70ed593b3aadd522c994.gif" alt="KCSC image">)은 선박의 충격하중($`P`$)에 대한 교각의 횡방향 내하력(<img src="../../assets/036b1df653af1d387a3ef47a673856f051f743dfaeb790a6e3781fa70486f7c4.gif" alt="KCSC image">)과 경간의 횡방향 내하력(<img src="../../assets/4e92e3b8239cdb1b0d7b6bdba74eeca0cae81b797bf9f40a4ff92d68a307c42b.gif" alt="KCSC image">)의 비율에 따라 식 (4.18-13)~식 (4.18-15)와 같이 결정된다.
 
 (1) <img src="../../assets/d28289a8f3efca4a5c4d2901d8abb57052b8e6ffe8f11faf314848b93fb78d9a.gif" alt="KCSC image">  이면,
 

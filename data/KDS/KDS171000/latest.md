@@ -144,7 +144,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ·$`C_D`$ : 감쇠보정계수
 
-·<img src="../../assets/1e54110646315b7e7849f747d8b4ced9d616bf66a969c35a18e4abe5ee95944b.gif" alt="KCSC image"> : 관입저항측정값(<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">과 <img src="../../assets/61de572f29ddd6922103ee586406fd715d7094b2ff2e3988e9b0269b957575ad.gif" alt="KCSC image">)의 상재압 보정계수
+·<img src="../../assets/1e54110646315b7e7849f747d8b4ced9d616bf66a969c35a18e4abe5ee95944b.gif" alt="KCSC image"> : 관입저항측정값($`N`$과 <img src="../../assets/61de572f29ddd6922103ee586406fd715d7094b2ff2e3988e9b0269b957575ad.gif" alt="KCSC image">)의 상재압 보정계수
 
 ·<img src="../../assets/d78817e982a788113a049045f12258a1450b33bdf3354c588d47874565ce79c3.gif" alt="KCSC image"> : <img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image"> 식의 상수
 
@@ -180,7 +180,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ·<img src="../../assets/818e4b799329165166196921a5f7824f56a04ee5ac2a5b7f05976e767d004a91.gif" alt="KCSC image"> : 규모보정계수 최댓값
 
-·<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image"> : 표준 관입 시험방법(KS F 2307)에서 정의하는 표준관입시험의 N값
+·$`N`$ : 표준 관입 시험방법(KS F 2307)에서 정의하는 표준관입시험의 N값
 
 ·<img src="../../assets/6d4e02c5daf895d65e6e83d43aeca1e2e9625fbec9ea6cca9827f53643ddb23c.gif" alt="KCSC image"> : 1기압(atm)의 유효상재압 및 에너지효율 60%로 보정한 표준관입시험의 N값
 
@@ -744,7 +744,7 @@ $$
 
 ② 지반의 심도가 20m 보다 깊은 지층
 
-③ 주상도 상의 SPT-<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">값이 25 초과인 지층
+③ 주상도 상의 SPT-$`N`$값이 25 초과인 지층
 
 가. N값은 에너지효율 보정이 시행되지 않은 표준 관입시험의 낙하횟수이다.
 
