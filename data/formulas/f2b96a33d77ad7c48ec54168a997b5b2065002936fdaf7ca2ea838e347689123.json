@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_{Dmax} = \\frac{\\sum \\left| F_D^+ \\right|_{max} + \\sum \\left| F_D^- \\right|_{max}}{2 D_D}"
+}

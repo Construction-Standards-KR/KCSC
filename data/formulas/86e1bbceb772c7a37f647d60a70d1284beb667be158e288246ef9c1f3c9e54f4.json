@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_{Dmin} = \\frac{\\sum \\left| F_D^+ \\right|_{min} + \\sum \\left| F_D^- \\right|_{min}}{2 D_D}"
+}

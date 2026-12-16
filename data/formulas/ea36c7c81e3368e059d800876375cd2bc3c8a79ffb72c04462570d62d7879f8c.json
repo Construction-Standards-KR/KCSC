@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_p = \\frac{0.4 a_p S_{DS} W_p}{\\left( \\frac{R_p}{I_p} \\right)} \\left( 1 + 2 \\frac{z}{h} \\right)"
+}
