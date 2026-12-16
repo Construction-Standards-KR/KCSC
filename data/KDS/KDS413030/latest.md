@@ -596,7 +596,7 @@ $`K'`$       ：유효길이계수
 
 <img src="../../assets/8fcefeaa96d3dd960ac09ad851e3064c7a8192a490c2556684295b77d51f8da1.gif" alt="KCSC image">       ：비틀림에 대한 유효길이계수
 
-<img src="../../assets/6829ddce50580fc3da9d67c7e8d521ebe395d8a530eab111efbde413b6cfa973.gif" alt="KCSC image">    ：<img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image">에 저항하는 모든 요소의 유효횡강성
+<img src="../../assets/6829ddce50580fc3da9d67c7e8d521ebe395d8a530eab111efbde413b6cfa973.gif" alt="KCSC image">    ：$`P_i`$에 저항하는 모든 요소의 유효횡강성
 
 $`K_r`$       ：$`x`$축에 대한 유효길이계수
 
@@ -768,7 +768,7 @@ $`P_{e1}`$      ：부재 양단의 횡변위가 없다고 가정하여 산정�
 
 <img src="../../assets/f874d452bd9c941d8520f4707d2d0c1ea95e11a98880e89e501838813b003c57.gif" alt="KCSC image">   ：횡변위좌굴해석 또는 식 (4.1-11)로 산정한 골조의 횡변위 방향에 대한 해당 층의 탄           성임계좌굴강도
 
-<img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image">       ：$`i`$번째 중도리에서 구조물에 유입되는 수평력
+$`P_i`$       ：$`i`$번째 중도리에서 구조물에 유입되는 수평력
 
 <img src="../../assets/6cd9cfaa5229bec3eed35b3a3ab5798278c7049d2d7f9e1c6fbfbb11972e08d2.gif" alt="KCSC image">      ：$`j`$번째 고정장치에 의해 지지되는 수평력
 
@@ -1566,7 +1566,7 @@ $`d`$ : 비구속판 요소의 평판 폭 (중간스티프너 무시)
 
 $`\hbar`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤 (중간스티프너 무시)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 안쪽 구부림 반지름
+$`R`$ : 안쪽 구부림 반지름
 
 <img src="../../assets/a2ecea1da4e45262fe3dda3a4ce78e59db70a47a38a6cfac2315bb55a541a453.gif" alt="KCSC image"> : 압축을 받는 구속판요소의 중간스티프너의 개수
 
@@ -3190,7 +3190,7 @@ $$
 
 <img src="../../assets/7bf0bdbb98c0427699ed0010dec533ac1ea7aa62e84e2e0d0e2251279ef5b11e.gif" alt="KCSC image">, 단부 지점의 지압스티프너의 경우       (4.4-61)
 
-여기서, <img src="../../assets/6d2606083267495bdcea23accbaa36a2fa273121d7eb77986f84571ae9baa90e.gif" alt="KCSC image"> : 보 웨브의 모재 판두께
+여기서, $`\dagger`$ : 보 웨브의 모재 판두께
 
 <img src="../../assets/c65c8c59efbe6529897af77b15f8a8b5a96c490bf35fa0c2029a1cda4a7c90ec.gif" alt="KCSC image"> : 지압스티프너의 총단면적
 
@@ -3782,7 +3782,7 @@ $`M_{\mu}`$ : 4.4.2.1에 따른 항복모멘트
 
 #### 4.6.4 휨과 비틀림을 받는 부재
 
-(1) 휨과 비틀림을 받는, 비틀림이 구속되지 않은 휨재에 대해서는, $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3절에 따라 산정한 설계휨강도에 감소계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 곱하여야 한다.
+(1) 휨과 비틀림을 받는, 비틀림이 구속되지 않은 휨재에 대해서는, $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">으로 하여 4.4.3절에 따라 산정한 설계휨강도에 감소계수 $`R`$을 곱하여야 한다.
 
 식(4.6-10)에 규정된 바와 같이, 감소계수 $`R`$은  최대 휨응력을, 휨과 비틀림 워핑의 조합응력이 최대인 단면 위치의 조합응력으로 나눈 값이다. 식 (4.6-10)은 하나의 대칭축에 대한 휨만을 받는 1축 또는 2축 대칭 단면에 한정하여 적용한다. 그 밖의 단면에 대한 비틀림효과는 합리적인 공학적 해석을 통하여 고려하여야 한다.
 
@@ -3958,7 +3958,7 @@ $$
 
 (3) 휨과 비틀림의 조합에 대한 부재 설계
 
-휨과 비틀림을 동시에 받는 부재들에 대한 공칭휨강도 $`M_n`$은 식 (4.6-10)에 따라 계산된 저감계수 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">을 적용하여 저감한다.
+휨과 비틀림을 동시에 받는 부재들에 대한 공칭휨강도 $`M_n`$은 식 (4.6-10)에 따라 계산된 저감계수 $`R`$을 적용하여 저감한다.
 
 ##### 4.7.6.2 부재의 강도: 특정 단면과 시스템의 연계성
 
@@ -3976,11 +3976,11 @@ $$
 
 <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">  = 0.90
 
-여기서, <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : C형 또는 Z형 단면에 대하여 표 4.7-1에 따른 값
+여기서, $`R`$ : C형 또는 Z형 단면에 대하여 표 4.7-1에 따른 값
 
 <img src="../../assets/aad62975a4892180bca408f40809bb3d0cda9f9817e369d9f739d6d019f78c7e.gif" alt="KCSC image"> : <img src="../../assets/b50760e28119abb301917b06bce18272f1b69b501650136ec42570d4f4540127.gif" alt="KCSC image"> 또는 <img src="../../assets/19fa34b53df8ff336ba3e7a7e322dfca29d00cb5808eab4caaff75db946aa257.gif" alt="KCSC image">로 하여 4.4.3에 따라 산정한, 국부좌굴만을 고려한 공칭휨강도
 
-<table><caption>표 4.7-1 C형 또는 Z형 단면의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td> <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> </td></tr><tr> <td>  <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">165  165 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">215  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305 </td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2"> <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
+<table><caption>표 4.7-1 C형 또는 Z형 단면의 <code>R</code>값</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td> <code>R</code> </td></tr><tr> <td>  <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">165  165 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">215  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305  215 &lt; <code>d</code> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">305 </td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2"> <code>R</code> </td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
 
 저감계수 $`R`$은 다음 조건들을 만족시키는 지붕 및 벽체 시스템에 한하여 적용한다.
 
@@ -4032,7 +4032,7 @@ $$
 
 <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image">  = 0.90
 
-여기서, <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 관련 기준에 따른 시험으로 산정한 값
+여기서, $`R`$ : 관련 기준에 따른 시험으로 산정한 값
 
 <img src="../../assets/aad62975a4892180bca408f40809bb3d0cda9f9817e369d9f739d6d019f78c7e.gif" alt="KCSC image">: <img src="../../assets/b50760e28119abb301917b06bce18272f1b69b501650136ec42570d4f4540127.gif" alt="KCSC image"> 또는 <img src="../../assets/19fa34b53df8ff336ba3e7a7e322dfca29d00cb5808eab4caaff75db946aa257.gif" alt="KCSC image">로 하여 4.4.3에 따라 산정한, 국부좌굴만을 고려한 공칭휨강도
 
@@ -4124,7 +4124,7 @@ $`\phi`$ = 0.85
 
 <img src="../../assets/ec7cb594cf5af758112ba08e3bf51c5482188ce4ad0b0c2ce102a58efe351c87.gif" alt="KCSC image">, <img src="../../assets/a15dd6580926f8898e9d4b9c18fdc6edbf66f7d785fa1d4f5c816f1d4735e9ac.gif" alt="KCSC image">일 때
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 관련 기준에 따라 수행한 들어 올리는 하중 시험으로 산정한 감소계수
+$`R`$ : 관련 기준에 따라 수행한 들어 올리는 하중 시험으로 산정한 감소계수
 
 $`A`$ :  Z형 단면의 감소하지 않은 원단면적
 
@@ -4246,19 +4246,19 @@ $`\theta`$ : 중도리 웨브 면과 수직면 사이 각도
 
 ② 지점에 고정장치를 가진(지점 횡지지) 다중 경간 시스템에서, 2개의 인접 구간이 서로 다른 단면성능 또는 경간 길이를 가진 경우에는, 다음 절차를 사용하여야 한다.
 
-가. 식 (4.7-13)과 식 (4.7-20)에서 <img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image"> 값은, 식 (4.7-14)로부터  2개 구간에 대하여 개별적으로 평가하여 구한 값의 평균으로 하여야 한다.
+가. 식 (4.7-13)과 식 (4.7-20)에서 $`P_i`$ 값은, 식 (4.7-14)로부터  2개 구간에 대하여 개별적으로 평가하여 구한 값의 평균으로 하여야 한다.
 
 나. 식 (4.7-17)에 사용하는 <img src="../../assets/a41db4aced2535c39b92948a3d60932bddaff9dbd735e688ffb145a4c3d845c6.gif" alt="KCSC image">와 식 (4.7-13) 및 식 (4.7-17)에 사용하는 <img src="../../assets/64efddf9035e0d9ff9fecd987c6e52aef07e075b56b477a647b8fb86e83c33ef.gif" alt="KCSC image">는 $`L`$, $`t_{\ddagger}`$ 및 $`d`$를 2개 구간의 평균값으로 하여 식 (4.7-16)과 식 (4.7-18)을 사용하여 산정한다.
 
 ③ 경간의 1/3 지점 또는 중간 지점에 고정장치를 가진 다중 경간 시스템에서, 인접 구간들이  고려중인 구간과 다른 단면성능 또는 경간 길이를 가진 경우에는, 인접 구간들의 영향을 고려하기 위하여 다음 절차를 사용하여야 한다.
 
-가. 식 (4.7-13)과 식 (4.7-20)에서 <img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image">는, 식 (4.7-14)로부터 3개 구간에 대하여 개별적으로 평가하여 구한 값들의 평균으로 한다.
+가. 식 (4.7-13)과 식 (4.7-20)에서 $`P_i`$는, 식 (4.7-14)로부터 3개 구간에 대하여 개별적으로 평가하여 구한 값들의 평균으로 한다.
 
 나. 식 (4.7-17)에 사용하는 <img src="../../assets/a41db4aced2535c39b92948a3d60932bddaff9dbd735e688ffb145a4c3d845c6.gif" alt="KCSC image">는 $`L`$, $`t_{\ddagger}`$ 및 $`d`$를 3개 구간의 평균값으로 하여 식 (4.7-18)을 사용하여 산정한다.
 
 다. <img src="../../assets/64efddf9035e0d9ff9fecd987c6e52aef07e075b56b477a647b8fb86e83c33ef.gif" alt="KCSC image">는 $`L`$을 고려중인 구간의 경간 길이로 하여 식(4.7-16)을 사용하여 산정한다.
 
-라. 단부 구간에서는, <img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image">에 대한 평균값을 산정하거나 <img src="../../assets/a41db4aced2535c39b92948a3d60932bddaff9dbd735e688ffb145a4c3d845c6.gif" alt="KCSC image">를 산정하기 위한 속성 값을 평균할 때, 이 평균값은 첫 번째 내부 구간 값에 단부 구간 값의 2배를 더한 값을 3으로 나누어서 구하여야 한다.
+라. 단부 구간에서는, $`P_i`$에 대한 평균값을 산정하거나 <img src="../../assets/a41db4aced2535c39b92948a3d60932bddaff9dbd735e688ffb145a4c3d845c6.gif" alt="KCSC image">를 산정하기 위한 속성 값을 평균할 때, 이 평균값은 첫 번째 내부 구간 값에 단부 구간 값의 2배를 더한 값을 3으로 나누어서 구하여야 한다.
 
 ④ 각 중도리의 총 유효강성은 다음 식을 만족해야 한다.
 
@@ -7204,7 +7204,7 @@ $`\hbar`$ : 웨브의 면을 따라 측정되는 웨브의 면 부분의 깊이
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 웨브의 두께
 
-<img src="../../assets/98ee1841dfc64a135854b28838eb81da5c794f1d39c92e48b66774eca25591c8.gif" alt="KCSC image"> : 전단좌굴계수 4.5.2.3에 따라 계산되거나, 단일 웨브 및 일연지지 압축 플랜지가 있는 열린 단면에 대해 스티프너가 단순 또는 복합 끝단스티프너인 웨브의 한쪽으로 연장되는 전단좌굴계수는 다음과 같이 계산할 수 있다.
+$`k_u`$ : 전단좌굴계수 4.5.2.3에 따라 계산되거나, 단일 웨브 및 일연지지 압축 플랜지가 있는 열린 단면에 대해 스티프너가 단순 또는 복합 끝단스티프너인 웨브의 한쪽으로 연장되는 전단좌굴계수는 다음과 같이 계산할 수 있다.
 
 <img src="../../assets/2ec2aca94b22aa989bf1762822fc2d67316f5d0a7c1f297b71487af14a3dbf35.gif" alt="KCSC image">
 

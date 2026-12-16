@@ -838,7 +838,7 @@ $$
 R = CRF \cdot \sum_{n=1}^L W_0 = CRF \cdot L \tag{2.7-5}
 $$
 
-식에서, <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">: 배율계수
+식에서, $`R`$: 배율계수
 
 <img src="../../assets/e59b4f3ce2663dfe3c25ade0032c8558c1117dc8d76e62ed1dbed44b0c821ef1.gif" alt="KCSC image">: 자본환원계수(Capital Recovery Factor)
 

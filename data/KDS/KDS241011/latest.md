@@ -1672,7 +1672,7 @@ $$
 R=\frac{N_L}{N_b}+\frac{X_{ext}\sum^{N_b}e}{\sum^{N_b}x^2} \tag{4.16-14}
 $$
 
-여기서, <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> = 차로수에 따른 외측거더의 휨모멘트에 대한 분배계수
+여기서, $`R`$ = 차로수에 따른 외측거더의 휨모멘트에 대한 분배계수
 
 <img src="../../assets/d600626ab2fdbcd51dee5919df6c2cb8b11eb6088dc45803488b1c34e678b678.gif" alt="KCSC image">= 재하차로 수
 

@@ -862,7 +862,7 @@ $`R`$ = 통행차선의 회전반경(m)이다.
 
 <img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 곡선 궤도에서의 $`L`$과 $`V`$에 따라 고려되는 감소계수(식 (4.15(철)-2))
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 곡선반경 (m)
+$`R`$ : 곡선반경 (m)
 
 $`L`$ : 지간 (m)
 

@@ -112,7 +112,7 @@ $$
 A_e = U A_n \tag{4.1-3}
 $$
 
-여기서, <img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image"> : 전단뒤짐계수(표 4.1-1 참조)
+여기서, $`U`$ : 전단뒤짐계수(표 4.1-1 참조)
 
 (2) H형강, I형강, ㄷ형강, T형강, 단일ㄱ형강 및 쌍ㄱ형강과 같은 개단면의 경우, 전단뒤짐계수 $`U`$ 는 부재 총단면적에 대한 연결된 요소 총단면적의 비 이상이어야 한다. 이 규정은 강관과 같은 폐단면과 판재에는 적용하지 않는다.
 
@@ -3020,7 +3020,7 @@ $`\breve{y}`$ : 전단연결재의 거더 축방향피치 (mm)
 
 $`Q`$ : 단기 합성단면의 중립축에 대한 바닥판 환산단면적의 단면1차모멘트 (mm3)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 패널 내의 최소 거더반경 (mm)
+$`R`$ : 패널 내의 최소 거더반경 (mm)
 
 <img src="../../assets/8f118ee79c770ee2984708af46b60b0687cdca217aa70da4d560431aa1e009d3.gif" alt="KCSC image"> : 피로하중조합 하의 수직전단력 발생범위 (N)
 
@@ -3162,7 +3162,7 @@ $$
 
 <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> : 최대정모멘트(활하중+충격하중)에 인접한 지점과 거더단부 사이의 호의 길이 (mm)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
+$`R`$ : <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
 
 <img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 콘크리트 바닥판의 두께 (mm)
 
@@ -3202,7 +3202,7 @@ $$
 
 여기서, <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이 (mm)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
+$`R`$ : <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
 
 ④  직선 경간이나 경간 일부가 직선인 구간에 대해서는 <img src="../../assets/6b330b2490349189e37116be7310d0e41ac35d100d8d54cef02574033ca0859f.gif" alt="KCSC image">를 0으로 할 수 있다.
 
@@ -3482,7 +3482,7 @@ $$
 
 <img src="../../assets/8daadee4433f134090e75c407fbf3bce34fc784ba52d0c229eee12ee16b20760.gif" alt="KCSC image"> : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 단면2차 모멘트 (mm4). <img src="../../assets/f3682673c38932e1805837f99e3391d8ad1d3f9c911e6c4e9e4513c0aec02354.gif" alt="KCSC image">가 <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image">보다 작을 경우 유효단면에 포함된 웨브의 폭을 <img src="../../assets/3e5abb287443943f2036c1bfa30e7b013ee3eb42c338b70417ca03b0867ac20a.gif" alt="KCSC image">비로 감소시킨다.
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 해당 패널의 최소 거더반경 (mm)
+$`R`$ : 해당 패널의 최소 거더반경 (mm)
 
 $`\gamma`$ : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 회전반경 (mm)
 
@@ -5232,7 +5232,7 @@ $`\gamma`$ : 파형강판의 회전반경 (mm)
 
 $`E_s`$ : 측면 및 하부 강판 뒤채움 흙의 할선탄성계수 (MPa)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 파형강판 지중구조물 상부 또는 측면 곡률반경 (mm)
+$`R`$ : 파형강판 지중구조물 상부 또는 측면 곡률반경 (mm)
 
 <img src="../../assets/42cc08b47e535fc13bacd84e2058522296f6e44d39573ffb716d9d8d63bc5f67.gif" alt="KCSC image"> : 파형강판 구조물 상부의 곡률반경 (mm)
 

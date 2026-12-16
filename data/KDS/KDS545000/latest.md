@@ -92,7 +92,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/f10bc449fe573e0d89bc0ce218d0b0d849feefb1ca4c3163a84e92ec957fc01a.gif" alt="KCSC image">: <img src="../../assets/3a2d0e57fc237a8fc10356f4596a1d44b9cbfeb58e485bcb488b9677000d9fa2.gif" alt="KCSC image">의 구간에 작용하는 수평력(kN)
 
-·<img src="../../assets/5409bcaa75aa182a616954f364bba0dc35526dffc0003a76f719cb0c05cc54db.gif" alt="KCSC image">: 상시만수위시의 저수지 수심(m)
+·$`H_0`$: 상시만수위시의 저수지 수심(m)
 
 ·$`\hbar`$: 상시만수위면에서 임의 점까지의 수심(m)
 
@@ -108,7 +108,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/6e963dc977add25de7ea58fd542a75243159eb86ff8c2e1300366a4419346fee.gif" alt="KCSC image">: 설계 지진계수
 
-·<img src="../../assets/1b37e548b449711c31e99a4940cf93056b49faf748710dbedc60d668526781d1.gif" alt="KCSC image">: 설계진도(상시만수위시의 수평지진계수)
+·$`K_h`$: 설계진도(상시만수위시의 수평지진계수)
 
 ·<img src="../../assets/2ac0986a85a3dbdcdef39891839fce1a6acd448ccb081b65f53bf19eb10344c8.gif" alt="KCSC image">: 전단저항의 길이(m)
 
@@ -130,7 +130,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/a484c8c20b0e59dd39c7d89d1f5e9ce0e6419ea75ac96c7b2a485080ed446c56.gif" alt="KCSC image">: 국소 전단마찰 안전율(2.0 이상)
 
-·<img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image">: 10분간 지속되는 최대풍속(m/s)
+·$`U`$: 10분간 지속되는 최대풍속(m/s)
 
 ·$`v`$: 풍속(m/s)
 
@@ -146,7 +146,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/c6ed180af2f132dd3308cf20089a921ddaed26833323e0db6e71fc755c4e256d.gif" alt="KCSC image">: 안식각(수중에서 35°, 25°, 15°)
 
-·<img src="../../assets/06d91f356039509461a1bfeaf4eb49ad09712b7e07577784aa1e9d30bcba7b3a.gif" alt="KCSC image">: 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
+·$`\bar{\tau}`$: 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
 
 ·<img src="../../assets/67496f27e42fd92e27dc2378a09dbeab5ccd8585e4dc418f632cae33ae8de60f.gif" alt="KCSC image">: 지진파의 주기(1sec)
 
@@ -400,7 +400,7 @@ $$
 
 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(m)
 
-<img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image"> : 10분간 지속되는 최대풍속(m/s)
+$`U`$ : 10분간 지속되는 최대풍속(m/s)
 
 ④ 지진에 의한 파랑의 저수지 수면으로부터 높이는 일반적으로 다음 식 (4.2-4)에 의하여 산정한다.
 
@@ -410,11 +410,11 @@ $$
 
 식에서, <img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
 
-<img src="../../assets/1b37e548b449711c31e99a4940cf93056b49faf748710dbedc60d668526781d1.gif" alt="KCSC image"> : 설계진도(상시만수위시의 수평지진계수)
+$`K_h`$ : 설계진도(상시만수위시의 수평지진계수)
 
 <img src="../../assets/67496f27e42fd92e27dc2378a09dbeab5ccd8585e4dc418f632cae33ae8de60f.gif" alt="KCSC image"> : 지진파의 주기(1sec)
 
-<img src="../../assets/5409bcaa75aa182a616954f364bba0dc35526dffc0003a76f719cb0c05cc54db.gif" alt="KCSC image">  : 상시만수위시의 저수지 수심(m)
+$`H_0`$  : 상시만수위시의 저수지 수심(m)
 
 $`a`$ : 중력가속도(9.8m/<img src="../../assets/f7db063ed43a3d6314b24aa2aa272087c90ae838746ca0dc756f152808a8bb4a.gif" alt="KCSC image">)
 
@@ -448,7 +448,7 @@ $$
 
 <img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 댐 제체의 재료 또는 기초암반의 내부마찰계수
 
-<img src="../../assets/06d91f356039509461a1bfeaf4eb49ad09712b7e07577784aa1e9d30bcba7b3a.gif" alt="KCSC image"> : 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
+$`\bar{\tau}`$ : 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
 
 <img src="../../assets/d71ae54ca579b02ae4915fd430826aed4b00ba1389f4b5d06df17e83c634dc84.gif" alt="KCSC image"> : 전단면에 작용하는 전 연직력(MPa)
 

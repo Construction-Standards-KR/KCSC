@@ -5528,7 +5528,7 @@ $$
 
 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">= KDS 24 12 11(4.1.2)에 의한 계수 긴장력(N)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">= 검토대상 위치의 긴장재의 곡률 반지름(mm)
+$`R`$= 검토대상 위치의 긴장재의 곡률 반지름(mm)
 
 나. 최대 방향변환력은 예비의 긴장재를 포함한 모든 긴장재가 인장을 받고 있다는 기본가정하에서 결정되어야 한다.
 
@@ -5576,7 +5576,7 @@ $$
 
 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">= KDS 24 12 11:2016(4.1.3)에 의한 긴장력(N)
 
-<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> = 검토대상 위치에서 긴장재의 연직면 곡률반지름(mm)
+$`R`$ = 검토대상 위치에서 긴장재의 연직면 곡률반지름(mm)
 
 나. 식 (4.6-13)의 설계전단강도가 충분하지 않은 경우, 총 면외력에 저항하도록 곡선구간을 국부적인 횡구속 철근으로 보강하여야 한다. 이때의 보강은 나선철근을 사용하는 것이 좋다.
 

@@ -1000,7 +1000,7 @@ $$
 \frac{R}{t_w(l_c+2.5k)} \le 0.66F_y \tag{4.5-49}
 $$
 
-여기서, <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 집중력 또는 반력 (N)
+여기서, $`R`$ : 집중력 또는 반력 (N)
 
 <img src="../../assets/a996d35409fdfea58ad96eb023cd46c6a07e47f5b5ffd36ac5291a06247b5d1c.gif" alt="KCSC image"> : 플랜지 표면에서 복부판 필렛 선단까지의 거리 (mm)
 
@@ -1828,9 +1828,9 @@ $$
 \frac{R}{t} \le 30 \tag{4.8-2}
 $$
 
-여기서, <img src="../../assets/3008b19ff37305d406ec308a216e556620e72fd7421bc0e66f33187e48987583.gif" alt="KCSC image"> : 강관의 반지름 (mm)
+여기서, $`R`$ : 강관의 반지름 (mm)
 
-<img src="../../assets/6d2606083267495bdcea23accbaa36a2fa273121d7eb77986f84571ae9baa90e.gif" alt="KCSC image"> : 강관의 판두께 (mm)
+$`\dagger`$ : 강관의 판두께 (mm)
 
 ###### 4.8.1.5.2 링보강재의 강도
 
@@ -2018,7 +2018,7 @@ $$
 t = 2\cdot 0 \frac{P}{b} \tag{4.8-10}
 $$
 
-여기서, <img src="../../assets/6d2606083267495bdcea23accbaa36a2fa273121d7eb77986f84571ae9baa90e.gif" alt="KCSC image"> : 거세트플레이트의 두께 (mm)
+여기서, $`\dagger`$ : 거세트플레이트의 두께 (mm)
 
 <img src="../../assets/bab0c4d47eaab99c939e8c65bdae807379992d145f63bf84d411dc7281dd6162.gif" alt="KCSC image"> : 거세트플레이트로 연결되는 단주 또는 복부판재에 작용하는 최대 부재력 (kN)
 

@@ -112,23 +112,23 @@ captured_blocks_sha256: "46c349bbf657d3807c747278a10de9842f1bd3cd403691508f1fd67
 
 ·$`H_f`$ : 여유고(m)
 
-·<img src="../../assets/5409bcaa75aa182a616954f364bba0dc35526dffc0003a76f719cb0c05cc54db.gif" alt="KCSC image"> : 상시만수위시의 저수지 수심(m)
+·$`H_0`$ : 상시만수위시의 저수지 수심(m)
 
-·<img src="../../assets/6eb36b8caeca21b2a852ee8bee48743ac390f9a592c0d3da7219e42b310de578.gif" alt="KCSC image"> : 수정 투수계수(㎝/s)
+·$`\bar{k}`$ : 수정 투수계수(㎝/s)
 
-·<img src="../../assets/1b37e548b449711c31e99a4940cf93056b49faf748710dbedc60d668526781d1.gif" alt="KCSC image"> : 설계진도(상시만수위시의 수평지진계수)
+·$`K_h`$ : 설계진도(상시만수위시의 수평지진계수)
 
-·<img src="../../assets/320b8566d394db0920941b14ad6f12e6573f0b00c3f8d173571842e0547cf3b1.gif" alt="KCSC image"> : 수평방향 투수계수(㎝/s)
+·$`k_h`$ : 수평방향 투수계수(㎝/s)
 
-·<img src="../../assets/98ee1841dfc64a135854b28838eb81da5c794f1d39c92e48b66774eca25591c8.gif" alt="KCSC image"> : 수직방향 투수계수(㎝/s)
+·$`k_u`$ : 수직방향 투수계수(㎝/s)
 
-·<img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image"> : 통과중량 백분율
+·$`P_i`$ : 통과중량 백분율
 
-·<img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image"> : 물결의 높이를 포함한 파랑고(m)
+·$`R`$ : 물결의 높이를 포함한 파랑고(m)
 
-·<img src="../../assets/d6e0c7272a8fc61c7acba863823b385569ee7f64d64a3d2a1df56a2ea4cdadba.gif" alt="KCSC image"> : 10분간 지속되는 최대풍속(m/s)
+·$`U`$ : 10분간 지속되는 최대풍속(m/s)
 
-·<img src="../../assets/06d91f356039509461a1bfeaf4eb49ad09712b7e07577784aa1e9d30bcba7b3a.gif" alt="KCSC image"> : 지진파의 주기(1sec)
+·$`\bar{\tau}`$ : 지진파의 주기(1sec)
 
 ### 1.6 해석과 설계원칙
 

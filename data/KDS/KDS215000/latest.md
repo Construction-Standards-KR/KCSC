@@ -148,7 +148,7 @@ $$
 
 <img src="../../assets/18850240b3eb2c5eb0ca8546f9599ee21b312142e6896874d830ecccf136c7ea.gif" alt="KCSC image"> : 표 1.6-2의 첨가물 계수
 
-<img src="../../assets/3008b19ff37305d406ec308a216e556620e72fd7421bc0e66f33187e48987583.gif" alt="KCSC image"> : 콘크리트 타설속도(m/h)
+$`R`$ : 콘크리트 타설속도(m/h)
 
 <img src="../../assets/81bf417b54aab3dfc97e6494a1a439436b02d070656aad5ec48761ca927bac86.gif" alt="KCSC image"> : 타설되는 콘크리트의 온도(℃)
 
