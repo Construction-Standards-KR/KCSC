@@ -6667,7 +6667,9 @@ $$
 
 ② 수직으로 굽힌 철근
 
-<img src="../../assets/d66b281908db83af6af879e2d6fbc08d4ad9cdd83c04484f421d39c8cf7bc9fe.gif" alt="KCSC image">                       (4.7-4)
+$$
+d = c + \Delta a_2 + r \tag{4.7-4}
+$$
 
 여기서, <img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">는 콘크리트 피복 두께이며, <img src="../../assets/4bb3185cae21647e25bf27167bca0d34eb5cb7f36028d990741256a8c0598784.gif" alt="KCSC image">는 허용오차로서 정의는 그림 4.7-5 및 그림 4.7-6을 참조한다.
 
@@ -6689,7 +6691,9 @@ $$
 
 (6) 그림 4.7-6에 보는 바와 같은 단순 받침부의 공칭길이는 다음과 같이 계산할 수 있다.
 
-<img src="../../assets/389ba9bc4a619fd1a857f51d280c16226898e37acc3fa12dbe3fa88bcc656bb4.gif" alt="KCSC image">               (4.7-5)
+$$
+a = a_1 + a_2 + a_3 + \sqrt{\Delta a_2^2 + \Delta a_3^2} \tag{4.7-5}
+$$
 
 여기서, <img src="../../assets/79535c88d308d90a4fd7f42c12f84023520bd685bd2407ec61abed64f9ba1bd6.gif" alt="KCSC image"> = 지압응력을 고려한 순 지압판 길이, <img src="../../assets/0a2db5daf52d95c28cf82bf71bbfeab12a9348ec4b88b42134e35d578c06d3d3.gif" alt="KCSC image">,
 
@@ -7120,11 +7124,15 @@ $$
 
 ① 최대 단면력 산정 시
 
-<img src="../../assets/d4b7ce08e3d3f150fc8cd4b4213fe2be5fa09f7c536c06f4f5e0c0bb65a274a9.gif" alt="KCSC image">          (4.7-8)
+$$
+\Sigma \gamma Q = 1.1(DC + DIFF) + 1.3CE + A + AI \tag{4.7-8}
+$$
 
 ② 최소 단면력 산정 시
 
-<img src="../../assets/9c781d116fa7c4695f642718debfebcd01dcbdfec76e74d07df9ebeacd5e8112.gif" alt="KCSC image">                  (4.7-9)
+$$
+\Sigma \gamma Q = DC + CE + A + AI \tag{4.7-9}
+$$
 
 (5) 교량의 시공 중 발생하는 온도 영향을 고려하여야 한다. 교량받침과 신축이음장치에 대한 설치 중 온도 변동 폭에 관한 내용이 공사 계약 도서에 명시되어야 한다.
 
@@ -7625,11 +7633,15 @@ f</td>
 
 ① 철근콘크리트 슬래브
 
-<img src="../../assets/6809e2eadacfcc2b2143f0365151aedf861eaf9875617b29eb04613ba8406ba5.gif" alt="KCSC image">                      (4.7-10)
+$$
+\frac{1750}{\sqrt{L}} \le 50\% \tag{4.7-10}
+$$
 
 ② 프리스트레스트 슬래브
 
-<img src="../../assets/bfa0244656cce3a451526ad018a3d20c1e73370b4e10f8c4385e49c4b0c9ef8b.gif" alt="KCSC image">                    (4.7-11)
+$$
+\frac{1750}{\sqrt{L}} \frac{f_{pe}}{410} \le 50\% \tag{4.7-11}
+$$
 
 여기서, <img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image"> = 경간길이(mm)
 

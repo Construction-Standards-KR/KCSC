@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_{f, \\min} = \\frac{0.41 \\sqrt{f_{ck}}}{f_{fu}} b_w d \\ge \\frac{2.3}{f_{fu}} b_w d"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_p = \\frac{N_u / (14 A_g) \\text{ 압축력 재하시}}{N_u / (3.5 A_g) \\text{ 인장력 재하시}}"
+}

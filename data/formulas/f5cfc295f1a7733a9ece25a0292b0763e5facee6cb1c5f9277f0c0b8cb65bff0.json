@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_f = \\left( \\sqrt{\\frac{(E_f \\varepsilon_{cu})^2}{4} + \\frac{\\eta (0.85 \\beta_1) f_{ck}}{\\rho_f} E_f \\varepsilon_{cu}} - 0.5 E_f \\varepsilon_{cu} \\right) \\le f_{fu}"
+}

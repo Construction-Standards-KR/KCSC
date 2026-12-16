@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "a = a_1 + a_2 + a_3 + \\sqrt{\\Delta a_2^2 + \\Delta a_3^2}"
+}
