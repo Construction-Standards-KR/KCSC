@@ -576,7 +576,7 @@ $$
 
 #### 4.2.3 지반증폭계수
 
-(1) 단주기 지반증폭계수 <img src="../../assets/ebb37ad5e15d9778b38f99a87a183d30e06ffd5611e7930ebedda3488628423f.gif" alt="KCSC image">와 1초 주기 지반증폭계수 <img src="../../assets/3809c126c18c1014801de6ce56fd223332153f43d5bf8a61b7016bb3ff3adc57.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 따른다.
+(1) 단주기 지반증폭계수 $`F_a`$와 1초 주기 지반증폭계수 <img src="../../assets/3809c126c18c1014801de6ce56fd223332153f43d5bf8a61b7016bb3ff3adc57.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 따른다.
 
 <table><caption>표 4.2-1 단주기지반증폭계수, <code>F_a</code></caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td> <code>s</code>≦0.1 </td> <td> <code>s</code>＝0.2 </td> <td> <code>s</code>＝0.3 </td></tr><tr> <td> <code>s_1</code> </td> <td> 1.12 </td> <td> 1.12 </td> <td> 1.12 </td></tr><tr> <td> <code>s_2</code> </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td></tr><tr> <td> <code>S_4</code> </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td></tr><tr> <td> <code>S_5</code> </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td></tr><tr> <td colspan="4"> *<img src="../../assets/7232a9972a85e8ba38256adbb6c87ee3018ca62a848d8f5428c2abd346861b04.gif" alt="KCSC image">는 3.2에서 정의된 유효지반가속도의 값이다. 위 표에서 <img src="../../assets/7232a9972a85e8ba38256adbb6c87ee3018ca62a848d8f5428c2abd346861b04.gif" alt="KCSC image">의 중간값에 대하여는 직선보간한다. </td></tr></tbody></table>
 
@@ -830,13 +830,13 @@ $$
 T_a = C_t h_n^x \tag{7.2-6}
 $$
 
-여기서,  <img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">＝0.0466,  $`x`$=0.9：철근콘크리트모멘트골조
+여기서,  $`C_{\ddagger}`$＝0.0466,  $`x`$=0.9：철근콘크리트모멘트골조
 
-<img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">＝0.0724,  $`x`$=0.8：철골모멘트 골조
+$`C_{\ddagger}`$＝0.0724,  $`x`$=0.8：철골모멘트 골조
 
-<img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">＝0.0731,  $`x`$=0.75：철골 편심가새골조 및  철골 좌굴방지가새골조
+$`C_{\ddagger}`$＝0.0731,  $`x`$=0.75：철골 편심가새골조 및  철골 좌굴방지가새골조
 
-<img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image">＝0.0488,  $`x`$=0.75：철근콘크리트전단벽구조, 기타골조
+$`C_{\ddagger}`$＝0.0488,  $`x`$=0.75：철근콘크리트전단벽구조, 기타골조
 
 <img src="../../assets/d61b0a1c1acbc4db9a9f17768079260626e546c8a7404e87ad836546eb34e3e4.gif" alt="KCSC image">:건축물의 밑면으로부터 최상층까지의 전체높이  (m)
 
@@ -930,7 +930,7 @@ $$
 
 여기서, $`F_i`$：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층바닥에 작용하는 지진력
 
-<img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image"> 및 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">：밑면으로부터 층바닥 $`i`$ 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">까지의 높이(m)
+$`h_i`$ 및 $`h_r`$：밑면으로부터 층바닥 $`i`$ 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">까지의 높이(m)
 
 $`\tau`$：다음에 의해 결정되는 전도모멘트감소계수
 
@@ -3474,13 +3474,13 @@ $`\delta_{ye}`$：설계지진력을 사용하여 산정된 변위
 
 ① 철골조 적재선반의 밑면전단력은 일반건물의 밑면전단력 $`v`$와 동일한 방법으로 산정한다.
 
-② 적재선반을 지지하는 바닥을 구조물의 밑면으로 한다. 식 (7.2-9)에서 <img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image">과 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">는 밑면에서부터 측정한 선반 각 층의 높이로 한다.
+② 적재선반을 지지하는 바닥을 구조물의 밑면으로 한다. 식 (7.2-9)에서 $`h_i`$과 $`h_r`$는 밑면에서부터 측정한 선반 각 층의 높이로 한다.
 
 ③ 계수 $`\bar{k}`$는 1.0으로 할 수 있다.
 
 ##### 19.4.3.4 횡변위
 
-(1) 적재선반은 인접한 요소와의 사이에서 발생하는 상대변위를 수용할 수 있도록 설치되어야 한다. 철골조 적재선반의 총 상대변위는 시험자료 또는 해석에 의해 검증되지 않은 한, 바닥으로부터 구조체의 높이 <img src="../../assets/a6ff8113305f4cadfffec1da6b078b0ede38605ad580c2b8ea8ed0f0fb832c38.gif" alt="KCSC image">의 5% 보다 작을 수 없다.
+(1) 적재선반은 인접한 요소와의 사이에서 발생하는 상대변위를 수용할 수 있도록 설치되어야 한다. 철골조 적재선반의 총 상대변위는 시험자료 또는 해석에 의해 검증되지 않은 한, 바닥으로부터 구조체의 높이 $`h_n`$의 5% 보다 작을 수 없다.
 
 #### 19.4.4 발전시설
 

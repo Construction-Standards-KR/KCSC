@@ -636,7 +636,7 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 
 <img src="../../assets/d8528a975148424e59b37e1edc7c47f9e768aaff691bcce8d637569fb8270b65.gif" alt="KCSC image"> : 상부헌치 높이 (mm)         <img src="../../assets/4cb0f691a4ec734320d71d3f39ea79bcec674502cbe3d532448221607956ab61.gif" alt="KCSC image"> : 하부헌치 높이 (mm)
 
-$`W`$  : 웹 두께 (mm)                <img src="../../assets/6b330b2490349189e37116be7310d0e41ac35d100d8d54cef02574033ca0859f.gif" alt="KCSC image">  : 상부플랜지 두께 (mm)
+$`W`$  : 웹 두께 (mm)                $`F_T`$  : 상부플랜지 두께 (mm)
 
 <img src="../../assets/3a9b9b4ff26b28a8f0d2d0d7cc9368075a1d3837aa9b33c044592600871a73e6.gif" alt="KCSC image">  : 하부플랜지 두께 (mm)       $`S_{\omega}`$  : 횡만곡 (mm)
 

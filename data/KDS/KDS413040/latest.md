@@ -440,7 +440,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`e`$ : 표준구멍과 가장 가까운 인접 구멍의 단부 또는 힘의 방향으로의 접합부분의 끝까지 힘의 중심선 상에서 측정한 거리, mm
 
-● <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image"> : 설계유효폭을 기초로 산정된 압축요소의 응력, MPa
+● $`f`$ : 설계유효폭을 기초로 산정된 압축요소의 응력, MPa
 
 ● <img src="../../assets/3038c1f277cb1fd3b6dd372232e6f7cd0911077dc40dad7c09774029924aec5d.gif" alt="KCSC image"> : 플랜지 폭의 감소를 고려하지 않은 평균응력, MPa
 
@@ -1082,23 +1082,23 @@ $$
 
 여기서,  $`t_{\ddagger}`$  : 균일 압축력을 받는 구속판요소 요소의 두께, mm
 
-<img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">  : 유효설계 폭에 근거한 압축요소의 응력, MPa
+$`f`$  : 유효설계 폭에 근거한 압축요소의 응력, MPa
 
 <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image"> : 초기탄성계수, MPa
 
 $`\bar{k}`$   : 평판 좌굴계수(웨브에 의해 지지된 구속판요소 요소의 경우에 평판좌굴계수는 4.0이며, 연단 스티프너 또는 단일 중간스티프너로 보강된 요소의 경우에 평판좌굴계수는 2.4를 준수하여야 한다)
 
-<img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 다음과 같이 산정한다.
+$`f`$는 다음과 같이 산정한다.
 
 가. 휨부재의 경우,
 
 (가) 4.6.1.1(1)의 절차를 적용하는 경우,
 
-요소의 초기 압축항복이 고려되는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image"> = $`F_{\mu c}`$이고 요소의 초기압축항복이 고려되지 않는 경우, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 초기항복모멘트, $`M_{\mu}`$에 대하여 유효단면을 고려하여 결정하여야 한다.
+요소의 초기 압축항복이 고려되는 경우, $`f`$ = $`F_{\mu c}`$이고 요소의 초기압축항복이 고려되지 않는 경우, $`f`$는 초기항복모멘트, $`M_{\mu}`$에 대하여 유효단면을 고려하여 결정하여야 한다.
 
 (나) 4.6.1.1(2)의 절차를 적용하는 경우,
 
-<img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 유효단면을 근거로 결정된 공칭모멘트, $`M_n`$에서의 요소 응력이다.
+$`f`$는 유효단면을 근거로 결정된 공칭모멘트, $`M_n`$에서의 요소 응력이다.
 
 (다) 4.6.1.2를 적용하는 경우,
 
@@ -1106,7 +1106,7 @@ $`\bar{k}`$   : 평판 좌굴계수(웨브에 의해 지지된 구속판요소 �
 
 나. 압축부재의 경우,
 
-<img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 4.5.2의 공칭좌굴응력, $`F_n`$과 동일하다.
+$`f`$는 4.5.2의 공칭좌굴응력, $`F_n`$과 동일하다.
 
 (2) 처짐산정을 위한 유효폭
 
@@ -1128,7 +1128,7 @@ $$
 
 $`\rho`$ : 식(4.1-11)과 (4.1-12)에 의해 결정되는 감소계수,
 
-단, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다. 여기서, <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">는 고려 대상 요소에서 계산된 압축응력이고, 식(4.1-12)의 초기탄성계수, <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image">는 다음의 감소탄성계수, <img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image">로 대체한다.
+단, $`f`$는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다. 여기서, <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">는 고려 대상 요소에서 계산된 압축응력이고, 식(4.1-12)의 초기탄성계수, <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image">는 다음의 감소탄성계수, <img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image">로 대체한다.
 
 $$
 E_r = \frac{E_{st} + E_{sc}}{2} \tag{4.1-15}
@@ -1168,7 +1168,7 @@ $$
 b_2 = b_e - b_1 \tag{4.1-18}
 $$
 
-여기서, $`b_e`$ : 4.1.2.1에 따라 결정된 유효폭 $`b`$로, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">으로 대체하고 다음 식에 의해 산정된 평판좌굴계수 $`\bar{k}`$를 사용하여야 한다., mm
+여기서, $`b_e`$ : 4.1.2.1에 따라 결정된 유효폭 $`b`$로, $`f`$를 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">으로 대체하고 다음 식에 의해 산정된 평판좌굴계수 $`\bar{k}`$를 사용하여야 한다., mm
 
 $$
 k = 4 + 2(1 - \psi)^3 + 2(1 - \psi) \tag{4.1-19}
@@ -1206,17 +1206,17 @@ $$
 
 (2) 처짐산정을 위한 유효폭
 
-처짐을 산정할 때 적용되는 유효폭은 4.1.2.1(1)을 준수하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
+처짐을 산정할 때 적용되는 유효폭은 4.1.2.1(1)을 준수하여야 한다. 단,  처짐산정을 위해 $`f`$를 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 ##### 4.1.3.2 응력구배를 갖는 비구속판 요소와 연단스티프너
 
 (1) 내력산정을 위한 유효폭
 
-응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 그림 4.1-5와 같이 요소에서 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
+응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 그림 4.1-5와 같이 요소에서 $`f`$는 <img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 (2) 처짐산정을 위한 유효폭
 
-응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(2)에 따라 결정하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/25846d600e6db5c45aeb46cbd5ffa5700218a1fb29d1ede8a454fd2ab6cdb055.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
+응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(2)에 따라 결정하여야 한다. 단,  처짐산정을 위해 $`f`$를 <img src="../../assets/25846d600e6db5c45aeb46cbd5ffa5700218a1fb29d1ede8a454fd2ab6cdb055.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 #### 4.1.4 연단스티프너 또는 단일 중간스티프너를 갖는 요소의 유효폭
 
@@ -1296,7 +1296,7 @@ $`A_s`$= <img src="../../assets/e9d7128357420f8f59825a23ed75eeb69e43eeed23b3b8c7
 
 (2) 처짐산정을 위한 유효폭
 
-유효폭은 4.1.4.1(1)에 따라 결정하여야 한다. 단, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다.
+유효폭은 4.1.4.1(1)에 따라 결정하여야 한다. 단, $`f`$는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다.
 
 ##### 4.1.4.2 연단스티프너를 갖는 균일 압축요소
 
@@ -1376,7 +1376,7 @@ $$
 
 (2) 처짐산정을 위한 유효폭
 
-유효폭은 4.1.4.1(1)을 따라 결정하여야 한다. 단, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다.
+유효폭은 4.1.4.1(1)을 따라 결정하여야 한다. 단, $`f`$는 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체한다.
 
 #### 4.1.5 중간스티프너를 갖는 연단 구속판요소 요소 또는 한개 이상의 중간스티프너를 갖는 구속판요소 요소의 유효폭
 
@@ -2322,7 +2322,7 @@ $$
 
 $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
-<img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image"> : 6.9
+$`C_{\ddagger}`$ : 6.9
 
 $`C_1`$ : <img src="../../assets/aa4849014213f73655edb999034b54359cd02e4e2089fc9f8d5f0ae4a817a895.gif" alt="KCSC image"> (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
 
@@ -2564,7 +2564,7 @@ $$
 
 ① 설계기준의 다른 절에서 규정된 접합부당 설계강도에 기초하여, 피연결재사이의 전단력을 전달하기 위해 필요한 간격
 
-② <img src="../../assets/1f0c54a1b0c5308f69ebc3eeae10a9831ab1b9d3fb7611fdd40522b9c11ccea9.gif" alt="KCSC image">. 단, $`t_{\ddagger}`$는 커버플레이트 또는 판재의 두께, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 사용하중에서 커버플레이트 또는 판재의 응력, <img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">는 압축상태에서 접선계수이다.
+② <img src="../../assets/1f0c54a1b0c5308f69ebc3eeae10a9831ab1b9d3fb7611fdd40522b9c11ccea9.gif" alt="KCSC image">. 단, $`t_{\ddagger}`$는 커버플레이트 또는 판재의 두께, $`f`$는 사용하중에서 커버플레이트 또는 판재의 응력, <img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">는 압축상태에서 접선계수이다.
 
 ③ 접합부내에 가장 폭이 좁은 비보강 압축요소의 평면폭 $`w`$의 3배
 
@@ -2686,7 +2686,7 @@ $`F_m`$ : 제작계수의 평균값(구조부재와 접합부의 경우, 1.0)
 
 <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image"> : 제작계수의 변동계수(구조부재와 볼트 접합부의 경우, 0.05; 용접 접합부의 경우, 0.15)
 
-<img src="../../assets/24388a1701509c3b28448dbec833e1f2adfc649749e2db5969399c0597f503b6.gif" alt="KCSC image"> : 보정계수
+$`C_p`$ : 보정계수
 
 $$
 (n-1)/(n-3) \tag{4.8-3}

@@ -1284,7 +1284,7 @@ Qmax : 보일러의 필요발생열량 (kcal/hr)
 
 <img src="../../assets/22e6cccf8c7d58aeda7dff1e3f2895f955ba0c65e861ab6929b181800a9c4d65.gif" alt="KCSC image"> : 온수보일러 용량 (kcal/hr)
 
-<img src="../../assets/3ae324c7fa6a59d07d3cefe2f04c3a3c9c369d9a40fe90ee3abd9162722b98f7.gif" alt="KCSC image"> : 온수보일러 상용 사용온도에서의 엔탈피(kcal/kg)
+$`I_H`$ : 온수보일러 상용 사용온도에서의 엔탈피(kcal/kg)
 
 다. 보일러는 2대 이상을 권장하나, 바이오가스 발전기를 설치하는 경우는 보일러 1대 설치가 가능하다.
 

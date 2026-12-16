@@ -318,7 +318,7 @@ $`d_b`$ ：철근직경(mm)
 
 <img src="../../assets/a3dbfa7028318a179ccd7ec4a6653a2ab4dccdbb5a0e6e303f723e1f5942bcc3.gif" alt="KCSC image"><img src="../../assets/ed49606ccecfa4f8c5fab9075ac4537d02bf541248c1f3e9868ce9b5e4a4a89f.gif" alt="KCSC image">인 경우            (4.3-4)
 
-여기서, <img src="../../assets/ebb37ad5e15d9778b38f99a87a183d30e06ffd5611e7930ebedda3488628423f.gif" alt="KCSC image"> ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
+여기서, $`F_a`$ ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image"> ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
@@ -572,7 +572,7 @@ $$
 
 <img src="../../assets/38cf532e24ec72acbebc2610fba982ee98612bc3776aaf5d0d84607edf38a4f1.gif" alt="KCSC image"> 단, <img src="../../assets/7d2c60e6b1cabd848f35bfa335b7c3c3ab7a46df9ee58842e1883a1d9b866447.gif" alt="KCSC image">              (4.4-2)
 
-여기서, <img src="../../assets/ebb37ad5e15d9778b38f99a87a183d30e06ffd5611e7930ebedda3488628423f.gif" alt="KCSC image"> ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
+여기서, $`F_a`$ ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image"> ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
