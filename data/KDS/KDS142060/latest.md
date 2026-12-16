@@ -72,63 +72,63 @@ captured_blocks_sha256: "359c61ee461b08c192791221e1c6283fd12fa782155704336499376
 
 ·$`\mathcal{A}_{cj}`$ : 2방향 슬래브의 기둥 위치에서 2개의 직교하는 등가골조 슬래브-보 설계대의 단면적 중 큰 값, mm2
 
-·<img src="../../assets/55fbb49a8dcf76c1c3ddb06840c8fe0a42c47f38f7f4787f51be22b884d9ec6e.gif" alt="A  _{ct}"> : 콘크리트 전체 단면의 도심축과 인장연단 사이의 단면적, mm2
+·$`A_{ct}`$ : 콘크리트 전체 단면의 도심축과 인장연단 사이의 단면적, mm2
 
-·<img src="../../assets/7b8bb7d625286686bdc18dba4b1add78c5e23ca5284ced24c407336dfb854875.gif" alt="A  _{ps}"> : 긴장재의 단면적, mm2
+·$`A_{ps}`$ : 긴장재의 단면적, mm2
 
-·<img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b"> : 부재의 압축면의 폭, mm
+·$`b`$ : 부재의 압축면의 폭, mm
 
-·<img src="../../assets/418e253a64165d6f0ff1f60b93bdb9bbc6d080cc4d664e74756cc806b3cb7100.gif" alt="d`"> : 부재의 유효깊이, mm
+·$`d`$ : 부재의 유효깊이, mm
 
-·<img src="../../assets/7c4be9ad2b37253fe043c8eeed5856c0a0bdbba058ccab5e785ba13b9a626f50.gif" alt="d` prime "> : 압축연단에서 압축철근 도심까지 거리, mm
+·$`d'`$ : 압축연단에서 압축철근 도심까지 거리, mm
 
-·<img src="../../assets/282d82e2fb773a3daa34345d9bc2d6af922e53e63b794c40d923492b9017f509.gif" alt="d  _{p}"> : 압축연단에서 긴장재 도심까지 거리, mm
+·$`d_p`$ : 압축연단에서 긴장재 도심까지 거리, mm
 
-·<img src="../../assets/5c171780f2e562d9632873a51ec04fd50c4a14aac3e498f795477dd412e7a282.gif" alt="f  _{ci}"> : 프리스트레스를 도입할 때 콘크리트 압축강도, MPa
+·$`f_{ci}`$ : 프리스트레스를 도입할 때 콘크리트 압축강도, MPa
 
-·<img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f  _{ck}"> : 콘크리트의 설계기준압축강도, MPa
+·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
-·<img src="../../assets/0fd35c0bcdc55c29ee2484d4c98c2492a6ecf174eb945db435d94999c43b4582.gif" alt="f  _{dc}"> : 긴장재 도심의 위치에서 콘크리트의 응력이 영이 될 때의 긴장재 응력, MPa
+·$`f_{dc}`$ : 긴장재 도심의 위치에서 콘크리트의 응력이 영이 될 때의 긴장재 응력, MPa
 
-·<img src="../../assets/0aa7cfcd08e28893188f8a6d19cc46c6b57a14093ac7e2b596230b991ffdd12d.gif" alt="f  _{pe}"> : 긴장재의 유효프리스트레스, MPa
+·$`f_{pe}`$ : 긴장재의 유효프리스트레스, MPa
 
-·<img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f  _{ps}"> : 공칭강도를 발휘할 때 긴장재의 인장응력, MPa
+·$`f_{ps}`$ : 공칭강도를 발휘할 때 긴장재의 인장응력, MPa
 
-·<img src="../../assets/1a0448c2283423f0d61e580e5459d700a0cda7f407ae34770a252290c774a663.gif" alt="f_pu"> : 긴장재의 설계기준인장강도, MPa
+·$`f_{pu}`$ : 긴장재의 설계기준인장강도, MPa
 
-·<img src="../../assets/9bcac1372eba9aa086b66bbeb63fd1fbe5bfb34e51521fa7d62b44db210454aa.gif" alt="f_py"> : 긴장재의 설계기준항복강도, MPa
+·$`f_{pu}`$ : 긴장재의 설계기준항복강도, MPa
 
-·<img src="../../assets/a12c70474679c90318a0da09ef0935a83286a784d31010217d793c12a6db5323.gif" alt="f_r"> : 콘크리트의 파괴계수, MPa
+·$`f_r`$ : 콘크리트의 파괴계수, MPa
 
-·<img src="../../assets/3c5f3a6052e32a6d69c3b2c41c71989a123b6ab1c29a371a1b61b07982b1850a.gif" alt="f  _{t}"> : 사용하중이 작용할 때, 미리 압축을 가한 단면의 인장연단응력으로 전체 단면적을 기준으로 계산되는 인장응력, MPa
+·$`f_{\pm}`$ : 사용하중이 작용할 때, 미리 압축을 가한 단면의 인장연단응력으로 전체 단면적을 기준으로 계산되는 인장응력, MPa
 
-·<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> : 철근의 설계기준항복강도, MPa
+·$`f_{\bar{u}}`$ : 철근의 설계기준항복강도, MPa
 
-·<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> : 부재의 깊이, mm
+·$`\hbar`$ : 부재의 깊이, mm
 
-·<img src="../../assets/8fce1c6215521c7b2e09e3af04248baf266d94bf6b823c75214c244b32f8ec92.gif" alt="K"> : 긴장재의 단위길이 1m당 파상마찰계수
+·$`K`$ : 긴장재의 단위길이 1m당 파상마찰계수
 
-·<img src="../../assets/affa444e7087e90367198c5729d8aa3f143a5e287d3b7a6cf5354bddf34a0f2c.gif" alt="l_px"> : 정착단부터 임의의 지점 <img src="../../assets/ece9858c75e988a8eb9dcd8ff6ea7563b009d3878f375b58e250098b5b817cca.gif" alt="x">까지 긴장재의 길이, m, 식 (4.3-1)과 식 (4.3-2) 참조
+·$`l_{px}`$ : 정착단부터 임의의 지점 $`\bar{x}`$까지 긴장재의 길이, m, 식 (4.3-1)과 식 (4.3-2) 참조
 
-·<img src="../../assets/999dca2d8fd0cba8113f3638be222c579945ee7fc0b7ea667334d144e68af272.gif" alt="N_c"> : 고정하중과 활하중(<img src="../../assets/e90b4e797c5696b968c4a3c346c1c11322ae7f323fc8ba390dfa50432a7cb241.gif" alt="D`＋L">)에 의한 콘크리트의 인장력, N
+·$`N_c`$ : 고정하중과 활하중($`D + L`$)에 의한 콘크리트의 인장력, N
 
-·<img src="../../assets/7e03d2e80895332a3cf4f900e00ee35313dd702fb530b07b7f25d7f167603a91.gif" alt="P  _{pj}"> : 긴장단에서 긴장재의 긴장력, N
+·$`P_{pj}`$ : 긴장단에서 긴장재의 긴장력, N
 
-·<img src="../../assets/97f06287402a8fbb96a6e84ef3e5d689971577111a4bc2c463698670e96b56c1.gif" alt="P  _{px}"> : 임의점 <img src="../../assets/ece9858c75e988a8eb9dcd8ff6ea7563b009d3878f375b58e250098b5b817cca.gif" alt="x">에서 긴장재의 긴장력, N
+·$`P_{px}`$ : 임의점 $`\bar{x}`$에서 긴장재의 긴장력, N
 
-·<img src="../../assets/eb70b5010f0c25a8fc97b4a232a62eb4bbb3003ee31538983cdbaf3e792cc65e.gif" alt="alpha   _{px}"> : 긴장단부터 임의점 <img src="../../assets/ece9858c75e988a8eb9dcd8ff6ea7563b009d3878f375b58e250098b5b817cca.gif" alt="x">까지 긴장재의 전체 회전각 변화량, 라디안
+·$`\alpha_{px}`$ : 긴장단부터 임의점 $`\bar{x}`$까지 긴장재의 전체 회전각 변화량, 라디안
 
-·<img src="../../assets/19e7f3e26e1bba4e5656106091a0b3df75b7aa3a96562220938ae6157b05ac1f.gif" alt="gamma_p"> : 긴장재의 종류에 따른 계수
+·$`\gamma_p`$ : 긴장재의 종류에 따른 계수
 
-·<img src="../../assets/d7828711cdf5c6962c59bc1dffc7ca4302685c58cdc5e3591f052e2ba5221a35.gif" alt="mu   _{p}"> : 곡선부의 곡률마찰계수
+·$`\mu_p`$ : 곡선부의 곡률마찰계수
 
-·<img src="../../assets/ec2ece532821231d21bde963cf3bf976f798be90923f15e130ae914b6194507e.gif" alt="rho_p"> : 긴장재 비
+·$`\rho_p`$ : 긴장재 비
 
-·<img src="../../assets/8cdecbaa468fb42ff03b25f22810655feb38e2fff5b27fdecea683401f7e5b7c.gif" alt="omega "> : 인장철근의 강재지수
+·$`\omega`$ : 인장철근의 강재지수
 
-·<img src="../../assets/a1af9791352731a0158398392ecf3db2891be16cff27322c526099d00b17552d.gif" alt="omega&#x27;"> : 압축철근의 강재지수
+·$`\omega'`$ : 압축철근의 강재지수
 
-·<img src="../../assets/51421eb8631d81f2635d70517bf48c0a3341c1770b69466ecf824cf45254e71b.gif" alt="omega_p"> : 긴장재의 강재지수
+·$`\varpi_p`$ : 긴장재의 강재지수
 
 ## 2. 조사 및 계획
 
@@ -252,7 +252,7 @@ $$
 P_{px} = P_{pj} / (1 + K l_{px} + \mu_p \alpha_{px}) \tag{4.3-2}
 $$
 
-(2)마찰손실을 계산할 때 파상마찰계수 <img src="../../assets/63cf6cf1b645d4d5b1f8020c34ecf7fec9c9a8050ba100f8232fd77292364167.gif" alt="K">와 곡률마찰계수 <img src="../../assets/d7828711cdf5c6962c59bc1dffc7ca4302685c58cdc5e3591f052e2ba5221a35.gif" alt="mu   _{p}">는 시험에 근거하여 결정하여야 하며, 긴장 작업을 할 때 이를 검증하여야 한다.
+(2)마찰손실을 계산할 때 파상마찰계수 <img src="../../assets/63cf6cf1b645d4d5b1f8020c34ecf7fec9c9a8050ba100f8232fd77292364167.gif" alt="K">와 곡률마찰계수 $`\mu_p`$는 시험에 근거하여 결정하여야 하며, 긴장 작업을 할 때 이를 검증하여야 한다.
 
 (3)설계할 때 사용한 파상마찰계수와 곡률마찰계수의 값은 설계도면에 제시하여야 한다.
 
@@ -262,19 +262,19 @@ $$
 
 #### 4.4.1 휨강도
 
-(1)휨부재의 설계휨강도 계산은 이 기준의 강도설계법에 따라야 한다. 이때 긴장재의 응력은 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> 대신 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">를 사용하여야 한다.
+(1)휨부재의 설계휨강도 계산은 이 기준의 강도설계법에 따라야 한다. 이때 긴장재의 응력은 $`f_{\bar{u}}`$ 대신 $`f_{ps}`$를 사용하여야 한다.
 
-(2)<img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">는 변형률 적합조건을 기초로 하여 계산하여야 한다. 다만, 더 정확하게 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">를 계산하지 않는 경우에 <img src="../../assets/23477f441d09d03dead74bc9db517108f39241b7fc39391c8fde8218b199f494.gif" alt="f_pe">의 값이 <img src="../../assets/f926279656c40338c28b7645b906949ebdd81986051b12997647e203da223e53.gif" alt="0.5f_pu"> 이상이면 아래 (3) 또는 (4)에 따라 근사식으로 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">를 구할 수 있다.
+(2)$`f_{ps}`$는 변형률 적합조건을 기초로 하여 계산하여야 한다. 다만, 더 정확하게 $`f_{ps}`$를 계산하지 않는 경우에 <img src="../../assets/23477f441d09d03dead74bc9db517108f39241b7fc39391c8fde8218b199f494.gif" alt="f_pe">의 값이 <img src="../../assets/f926279656c40338c28b7645b906949ebdd81986051b12997647e203da223e53.gif" alt="0.5f_pu"> 이상이면 아래 (3) 또는 (4)에 따라 근사식으로 $`f_{ps}`$를 구할 수 있다.
 
-(3)부착긴장재를 가진 부재에 대한 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">는 식 (4.4-1)에 의해 구할 수 있다.
+(3)부착긴장재를 가진 부재에 대한 $`f_{ps}`$는 식 (4.4-1)에 의해 구할 수 있다.
 
 $$
 f_{ps} = f_{pu} \left[ 1 - \frac{\gamma_p}{\beta_1} \left\{ \rho_p \frac{f_{pu}}{f_{ck}} + \frac{d}{d_p} (\omega - \omega') \right\} \right] \tag{4.4-1}
 $$
 
-여기서, <img src="../../assets/d237b857943eee32f63e030a12e56f2895e8f8068f13a971f5f20f8ebefe9a39.gif" alt="rho_p = A_ps /bd_p">, <img src="../../assets/eb06b47cbdc9c00f5b0f1604db79ae3abaef2cc5c4b2653e4b9f5d755bdbffda.gif" alt="omega = rhof_y /f_ck">, <img src="../../assets/7584cf1c5c06a53096ecb2b2517acbd794e6c6cb1f6ea545b45cf2f4a44d3b6a.gif" alt="omega&#x27; = rho&#x27; f_y /f_ck">이고, <img src="../../assets/19e7f3e26e1bba4e5656106091a0b3df75b7aa3a96562220938ae6157b05ac1f.gif" alt="gamma_p">는 <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.80일 때 0.55, <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.85일 때 0.40, <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.90일 때 0.28이다. 그리고 식 (4.4-1)의 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps"> 계산에 압축철근을 고려한다면 <img src="../../assets/c22c4ff04b5dc2499ff0ada92b23fdf5dc4fb82ed1ebc9cb930d506042403e5c.gif" alt=" LEFT [ rho   _{p} {f  _{pu}} over {f  _{ck}} ＋ {d} over {d  _{p}} LEFT ( omega － omega  prime  RIGHT ) RIGHT ]">의 값을 0.17 이상으로 하여야 하고, <img src="../../assets/c2fc4bad074ac29fafc6b4acfcbdced1924e36188734c9f3717c6e0ed6d589eb.gif" alt="d&#x27;">은 0.15 <img src="../../assets/282d82e2fb773a3daa34345d9bc2d6af922e53e63b794c40d923492b9017f509.gif" alt="d_p"> 이하로 하여야 한다.
+여기서, <img src="../../assets/d237b857943eee32f63e030a12e56f2895e8f8068f13a971f5f20f8ebefe9a39.gif" alt="rho_p = A_ps /bd_p">, <img src="../../assets/eb06b47cbdc9c00f5b0f1604db79ae3abaef2cc5c4b2653e4b9f5d755bdbffda.gif" alt="omega = rhof_y /f_ck">, <img src="../../assets/7584cf1c5c06a53096ecb2b2517acbd794e6c6cb1f6ea545b45cf2f4a44d3b6a.gif" alt="omega&#x27; = rho&#x27; f_y /f_ck">이고, $`\gamma_p`$는 <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.80일 때 0.55, <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.85일 때 0.40, <img src="../../assets/19acf2856f7d8ada11460111563b65665a9398480f81552cb9ec805689f54223.gif" alt="f_py / f_pu">≥0.90일 때 0.28이다. 그리고 식 (4.4-1)의 $`f_{ps}`$ 계산에 압축철근을 고려한다면 <img src="../../assets/c22c4ff04b5dc2499ff0ada92b23fdf5dc4fb82ed1ebc9cb930d506042403e5c.gif" alt=" LEFT [ rho   _{p} {f  _{pu}} over {f  _{ck}} ＋ {d} over {d  _{p}} LEFT ( omega － omega  prime  RIGHT ) RIGHT ]">의 값을 0.17 이상으로 하여야 하고, <img src="../../assets/c2fc4bad074ac29fafc6b4acfcbdced1924e36188734c9f3717c6e0ed6d589eb.gif" alt="d&#x27;">은 0.15 $`d_p`$ 이하로 하여야 한다.
 
-(4)비부착긴장재를 가진 부재에 대한 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">는 다음 식 (4.4-2), 식 (4.4-3)에 따라 구할 수 있다.
+(4)비부착긴장재를 가진 부재에 대한 $`f_{ps}`$는 다음 식 (4.4-2), 식 (4.4-3)에 따라 구할 수 있다.
 
 ① 깊이에 대한 경간의 비가 35 이하인 경우
 
@@ -282,7 +282,7 @@ $$
 f_{ps} = f_{pe} + 70 + \frac{f_{ck}}{100 \rho_p} \tag{4.4-2}
 $$
 
-여기서, <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f_ps">는 <img src="../../assets/9bcac1372eba9aa086b66bbeb63fd1fbe5bfb34e51521fa7d62b44db210454aa.gif" alt="f_py">와 <img src="../../assets/df4514fb991e2363b367d53a7d35291ddc58310c6f137272daa67bf8538dc5df.gif" alt="(f_pe + 420)">MPa 이하로 하여야 한다.
+여기서, $`f_{ps}`$는 $`f_{pu}`$와 <img src="../../assets/df4514fb991e2363b367d53a7d35291ddc58310c6f137272daa67bf8538dc5df.gif" alt="(f_pe + 420)">MPa 이하로 하여야 한다.
 
 ② 깊이에 대한 경간의 비가 35보다 큰 경우
 
@@ -298,7 +298,7 @@ $$
 
 (1)프리스트레스트콘크리트 단면은 KDS 14 20 20(4.1.2(3), (4) )에 정의된 바와 같이 인장지배단면, 변화구간단면, 압축지배단면으로 분류하여야 한다. 강도감소계수 <img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi ">는 KDS 14 20 10(4.2.3) 에 따라야 한다.
 
-(2)부착긴장재를 가진 부재의 철근과 긴장재 전체량은 KDS 14 20 30(식 (4.2-3))에 규정된 콘크리트의 파괴계수 <img src="../../assets/a12c70474679c90318a0da09ef0935a83286a784d31010217d793c12a6db5323.gif" alt="f_r">을 기초로 하여 계산된 균열하중의 1.2배 이상의 계수하중을 받는 데 충분하여야 한다. 다만, 전단강도와 휨강도가 KDS 14 20 10(4.2.2) 에 제시된 계수하중으로 계산된 값의 2배 이상이 되는 휨부재는 이 조건을 따르지 않을 수 있다.
+(2)부착긴장재를 가진 부재의 철근과 긴장재 전체량은 KDS 14 20 30(식 (4.2-3))에 규정된 콘크리트의 파괴계수 $`f_r`$을 기초로 하여 계산된 균열하중의 1.2배 이상의 계수하중을 받는 데 충분하여야 한다. 다만, 전단강도와 휨강도가 KDS 14 20 10(4.2.2) 에 제시된 계수하중으로 계산된 값의 2배 이상이 되는 휨부재는 이 조건을 따르지 않을 수 있다.
 
 (3)프리스트레스트콘크리트 휨부재에서는 철근이나 긴장재를 포함한 부착보강재의 일부 혹은 전부를 가능하면 인장연단에 가깝게 배치하여야 한다. 비부착긴장재를 갖는 경우에는 4.4.3에 규정되어 있는 최소 부착보강량(철근이나 긴장재)을 만족시켜야 한다.
 
@@ -324,7 +324,7 @@ $$
 A_s = \frac{N_c}{0.5 f_y} \tag{4.4-5}
 $$
 
-여기서, <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y">는 400MPa을 초과하지 않아야 하며, 식 (4.4-5)에서 계산된 최소 부착철근량은 가능한 한 인장연단에 가깝게 미리 압축을 가한 인장구역에 균등하게 배치하여야 한다.
+여기서, $`f_{\bar{u}}`$는 400MPa을 초과하지 않아야 하며, 식 (4.4-5)에서 계산된 최소 부착철근량은 가능한 한 인장연단에 가깝게 미리 압축을 가한 인장구역에 균등하게 배치하여야 한다.
 
 ② 기둥받침부의 부모멘트 구역에는 식 (4.4-6)으로 계산된 최소 부착철근량을 각 방향으로 배치하여야 한다.
 
@@ -332,7 +332,7 @@ $$
 A_s = 0.00075 A_{cf} \tag{4.4-6}
 $$
 
-식 (4.4-6)에서 계산된 최소 부착철근은 기둥받침부 전면에서 각각 1.5<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> 떨어진 슬래브폭 내에 4개 이상의 철근 또는 철선을 각 방향으로 300mm 이하의 간격으로 배치하여야 한다.
+식 (4.4-6)에서 계산된 최소 부착철근은 기둥받침부 전면에서 각각 1.5$`\hbar`$ 떨어진 슬래브폭 내에 4개 이상의 철근 또는 철선을 각 방향으로 300mm 이하의 간격으로 배치하여야 한다.
 
 (4)위의 (2)와 (3)에서 산정된 부착철근의 최소 길이는 다음 규정에 따라야 한다.
 
@@ -440,7 +440,7 @@ $$
 
 (4)재료의 공칭강도는 다음의 규정에 따른다.
 
-① 부착철근의 공칭인장강도는 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> 이하이어야 하며, 부착긴장재의 공칭인장강도는 <img src="../../assets/9bcac1372eba9aa086b66bbeb63fd1fbe5bfb34e51521fa7d62b44db210454aa.gif" alt="f_py"> 이하이어야 한다. 비부착긴장재의 공칭인장강도는 <img src="../../assets/19ea40eab381950f17ecff9858dc780b60a40289085b6ad5a667aaa23d575523.gif" alt="f  _{ps} `=`f  _{pe} +70"> (MPa) 이하이어야 한다.
+① 부착철근의 공칭인장강도는 $`f_{\bar{u}}`$ 이하이어야 하며, 부착긴장재의 공칭인장강도는 $`f_{pu}`$ 이하이어야 한다. 비부착긴장재의 공칭인장강도는 <img src="../../assets/19ea40eab381950f17ecff9858dc780b60a40289085b6ad5a667aaa23d575523.gif" alt="f  _{ps} `=`f  _{pe} +70"> (MPa) 이하이어야 한다.
 
 ② KDS 14 20 20(식 (4.3-1))에 부합하는 나선철근 또는 띠철근으로 구속되는 콘크리트를 제외한 일반구역의 콘크리트 공칭압축강도는 0.7<img src="../../assets/d55bb73337ec4ca0e46f5c4281274b51b786de2ff17f812a998528866ce27e6d.gif" alt="lambda f  _{ci}"> 이하이어야 한다.
 

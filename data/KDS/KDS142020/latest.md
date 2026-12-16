@@ -92,7 +92,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/0f3fc01d3474098b82d6514aac9372ccfe92b09942824d9459e6db0e525d56a8.gif" alt="A_2"> : 상부의 재하면적으로부터 수직 1, 수평 2의 비율로 측면 경사를 취하여, 받침부 내부에 완전히 포함된 가장 큰 피라미드, 원뿔 또는 경사진 쐐기모양의 하부 면적, 4.7(1) 참조
 
-·<img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b"> : 부재의 압축면의 유효폭, mm
+·$`b`$ : 부재의 압축면의 유효폭, mm
 
 ·<img src="../../assets/1bc492ea35855247acc47867bdedac257519ca407b35bcc660df2f514ec38669.gif" alt="b _{c`max}"> : 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 큰 값, mm
 
@@ -112,7 +112,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C_m"> : 실제 휨모멘트도를 등가 균일 분포 휨모멘트도로 치환하는데 관련된 계수
 
-·<img src="../../assets/d1b81b8acfda66a7b12826dc3ca7f7a62dc79045247213e535ae52c1e0a7429c.gif" alt="d"> : 유효깊이, mm
+·$`d'`$ : 유효깊이, mm
 
 ·<img src="../../assets/9cfb615200565bcbb531757da403d18cfbc3c00a59fc9325e3e46d4d8361054f.gif" alt="d _{c}"> : 원형 단면의 횡구속 철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수, mm
 
@@ -126,7 +126,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/adfa9f0a7e0a69756fe7edc61ae58c59fc73ced33b79d309658e58a02c97b3b4.gif" alt="f _{c}"> : 콘크리트의 압축응력, MPa
 
-·<img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f  _{ck}"> : 콘크리트의 설계기준압축강도, MPa
+·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
 ·<img src="../../assets/435d28aba75e5b86cb1e19df4077a39db97ccf65624672b73cda8d74f6926817.gif" alt="f _{ck,c}"> : 횡구속에 의하여 증가된 콘크리트의 압축강도, MPa
 
@@ -134,13 +134,13 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s"> : 철근의 응력, MPa
 
-·<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> : 철근의 설계기준항복강도, MPa
+·$`f_{\bar{u}}`$ : 철근의 설계기준항복강도, MPa
 
 ·<img src="../../assets/e717e8de966b1beeef83267f51384a41946bdb812b368e89af024d612278d362.gif" alt="f_yt"> : 나선철근의 설계기준항복강도, MPa
 
 ·<img src="../../assets/02714cc4fc6b951686f5da774344a2effaa5141add37163b3b6995d14b472319.gif" alt="f _{yh}"> : 횡구속 철근의 설계기준항복강도, MPa
 
-·<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> : 부재의 전체 두께 또는 깊이, mm
+·$`\hbar`$ : 부재의 전체 두께 또는 깊이, mm
 
 ·<img src="../../assets/3296ba78c816df708e00cf190a611b9b1cd294b4386bc0e396b40858d787f2fb.gif" alt="I"> : 부재 단면의 단면2차모멘트
 
@@ -234,7 +234,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa _cr"> : 철근 간격을 통한 균열 검증에서 철근의 노출 조건을 고려한 계수
 
-·<img src="../../assets/19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif" alt="rho_s"> : 나선철근의 바깥선으로 계산한 나선철근 압축부재 심부의 전체 체적에 대한 나선철근 체적의 비
+·$`\rho_s`$ : 나선철근의 바깥선으로 계산한 나선철근 압축부재 심부의 전체 체적에 대한 나선철근 체적의 비
 
 ·<img src="../../assets/2b3039cecadc7f955830fd9c769996a0003db7804207ec5fd782a8a334f52747.gif" alt="rho  _{rl}"> : 긴 변 방향으로 계산한 사각형 횡구속 띠철근의 체적비
 
@@ -264,7 +264,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 (3)휨모멘트 또는 휨모멘트와 축력을 동시에 받는 부재의 콘크리트 압축연단의 극한변형률은 콘크리트의 설계기준압축강도가 40 MPa 이하인 경우에는 0.0033으로 가정하며, 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여 0.0001씩 감소시킨다. 콘크리트의 설계기준압축강도가 90 MPa을 초과하는 경우에는 성능실험을 통한 조사연구에 의하여 콘크리트 압축연단의 극한변형률을 선정하고 근거를 명시하여야 한다.
 
-(4)철근의 응력이 설계기준항복강도 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}"> 이하일 때 철근의 응력은 그 변형률에 <img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="E_s">를 곱한 값으로 하고, 철근의 변형률이 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">에 대응하는 변형률보다 큰 경우 철근의 응력은 변형률에 관계없이 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">로 하여야 한다.
+(4)철근의 응력이 설계기준항복강도 $`f_{\bar{u}}`$ 이하일 때 철근의 응력은 그 변형률에 <img src="../../assets/790109f49bfbb1c6b58e79eb2851e0307f19f76bfb91beb3d53f3a73e6271fc9.gif" alt="E_s">를 곱한 값으로 하고, 철근의 변형률이 $`f_{\bar{u}}`$에 대응하는 변형률보다 큰 경우 철근의 응력은 변형률에 관계없이 $`f_{\bar{u}}`$로 하여야 한다.
 
 (5)콘크리트의 인장강도는 KDS 14 20 60(4.2.1) 의 규정에 해당하는 경우를 제외하고는 철근콘크리트 부재 단면의 축강도와 휨강도 계산에서 무시할 수 있다.
 
@@ -352,7 +352,7 @@ $$
 f_2 = \rho_{r\min} f_{yh} \left( 1 - \frac{s}{b_{cl}} \right) \left( 1 - \frac{s}{b_{cs}} \right) \left( 1 - \frac{\Sigma b_i^2 / 6}{b_{cl} b_{cs}} \right) \tag{4.1-12}
 $$
 
-여기서, <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 부재의 축방향으로 측정한 횡구속 철근의 간격이며, <img src="../../assets/19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif" alt="rho_s">은 식 (4.1-13)으로 구한다.
+여기서, <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 부재의 축방향으로 측정한 횡구속 철근의 간격이며, $`\rho_s`$은 식 (4.1-13)으로 구한다.
 
 $$
 \rho_s = \frac{4 A_{sp}}{s d_c} \tag{4.1-13}
@@ -374,7 +374,7 @@ $$
 
 (1)휨모멘트나 축력 또는 휨모멘트와 축력을 동시에 받는 단면의 설계강도 산정은 4.1.1의 가정에서 사용된 힘의 평형조건과 변형률의 적합조건에 기초하여야 한다.
 
-(2)인장철근이 설계기준항복강도 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y">에 대응하는 변형률에 도달하고 동시에 압축 콘크리트가 가정된 극한변형률에 도달할 때, 그 단면이 균형변형률 상태에 있다고 본다.
+(2)인장철근이 설계기준항복강도 $`f_{\bar{u}}`$에 대응하는 변형률에 도달하고 동시에 압축 콘크리트가 가정된 극한변형률에 도달할 때, 그 단면이 균형변형률 상태에 있다고 본다.
 
 (3)압축연단 콘크리트가 가정된 극한변형률에 도달할 때 최외단 인장철근의 순인장변형률 <img src="../../assets/e7c658b85d2090c060a7e9fd9ada3df3791b20b6d2e7279871a119967edf0cf4.gif" alt="varepsilon_t">가 압축지배변형률 한계 이하인 단면을 압축지배단면이라고 한다. 압축지배변형률 한계는 균형변형률 상태에서 인장철근의 순인장변형률과 같다. 프리스트레스트콘크리트의 경우에는 최외단 긴장재의 순인장변형률을 기준으로 하며 압축지배변형률 한계는 0.002로 한다.
 
@@ -446,11 +446,11 @@ $$
 s = 300 \left( \frac{\kappa_{cr}}{f_s} \right) \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y">의 2/3를 근사적으로 사용할 수 있다.
+여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 $`f_{\bar{u}}`$의 2/3를 근사적으로 사용할 수 있다.
 
 (5)T형보의 플랜지가 인장을 받는 경우에는 휨인장철근을 KDS 14 20 10(4.3.10) 에서 정의된 유효플랜지폭이나 경간의 1/10의 폭 중에서 작은 폭에 걸쳐서 분포시켜야 한다. 만일 유효플랜지폭이 경간의 1/10을 넘는 경우에는 종방향 철근을 플랜지 바깥부분에 추가로 배치하여야 한다.
 
-(6)보나 장선의 깊이 <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 상기 (4)에 따라 결정하며, 여기서 <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
+(6)보나 장선의 깊이 $`\hbar`$가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 상기 (4)에 따라 결정하며, 여기서 <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
 
 #### 4.2.4 깊은보의 설계
 
@@ -484,7 +484,7 @@ $$
 
 (2)압축부재의 축방향 주철근의 최소 개수는 사각형이나 원형 띠철근으로 둘러싸인 경우 4개, 삼각형 띠철근으로 둘러싸인 경우 3개, 다음 (3)에 규정하는 나선철근으로 둘러싸인 철근의 경우 6개로 하여야 한다.
 
-(3)나선철근비 <img src="../../assets/19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif" alt="rho_s">는 다음 값 이상으로 하여야 한다.
+(3)나선철근비 $`\rho_s`$는 다음 값 이상으로 하여야 한다.
 
 $$
 \rho_s = 0.45 \left( \frac{A_g}{A_{ch}} - 1 \right) \frac{f_{ck}}{f_{yt}} \tag{4.3-1}
@@ -628,7 +628,7 @@ $$
 e_{\min} = 15 + 0.03 h \tag{4.4-11}
 $$
 
-여기서, 15와 <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">는 mm단위이다. 그러나 <img src="../../assets/e9679dbd4ad9ed918837f9eb4ac71d16641303c128e6854391d8572a1af5e419.gif" alt="M _{2,`min}">이 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">보다 큰 부재에 대해서 식 (4.4-9)의 <img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C  _{m}">값은 1.0으로 취하거나 계산된 단부 휨모멘트 <img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="M  _{1}">과 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">의 비를 이용하여 구하여야 한다.
+여기서, 15와 $`\hbar`$는 mm단위이다. 그러나 <img src="../../assets/e9679dbd4ad9ed918837f9eb4ac71d16641303c128e6854391d8572a1af5e419.gif" alt="M _{2,`min}">이 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">보다 큰 부재에 대해서 식 (4.4-9)의 <img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C  _{m}">값은 1.0으로 취하거나 계산된 단부 휨모멘트 <img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="M  _{1}">과 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">의 비를 이용하여 구하여야 한다.
 
 #### 4.4.7 비횡구속 골조 압축부재의 확대휨모멘트
 
@@ -706,15 +706,15 @@ $$
 
 ·<img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e_min"> : 최소 편심, mm. 부록 식 (3-5) 참조
 
-·<img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f  _{ck}"> : 콘크리트의 설계기준압축강도, MPa
+·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
-·<img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt="f  _{ps}"> : 극한상태에서의 긴장재의 인장응력, MPa
+·$`f_{ps}`$ : 극한상태에서의 긴장재의 인장응력, MPa
 
-·<img src="../../assets/9bcac1372eba9aa086b66bbeb63fd1fbe5bfb34e51521fa7d62b44db210454aa.gif" alt="f_py"> : 긴장재의 설계기준항복강도, MPa
+·$`f_{pu}`$ : 긴장재의 설계기준항복강도, MPa
 
-·<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> : 철근의 설계기준항복강도, MPa
+·$`f_{\bar{u}}`$ : 철근의 설계기준항복강도, MPa
 
-·<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> : 부재의 전체두께
+·$`\hbar`$ : 부재의 전체두께
 
 ·<img src="../../assets/41189e717512a2c52d435a1836b6474afb84fc2fb9fe13be95e84469bd1f7514.gif" alt="M _{u,min} "> : 최소 계수휨모멘트, 부록 식 (3-4) 참조
 
@@ -744,11 +744,11 @@ $$
 
 (3) 콘크리트와 철근 및 긴장재의 변형률은 중립축부터 거리에 비례하는 것으로 가정할 수 있다. 그러나 KDS 14 20 20(4.2.4) 에 규정된 깊은보는 비선형 변형률 분포를 고려하여야 한다. 깊은보의 설계에서 비선형 변형률 분포를 고려하는 대신 스트럿-타이 모델을 적용할 수도 있다.
 
-(4) 휨모멘트와 축력을 받는 부재의 설계강도 해석에는 KDS 14 20 20(4.1.1(7))에 규정되어 있는 포물선-직선 형상의 콘크리트 압축응력-변형률 분포 또는 KDS 14 20 20(4.1.1(8))에 규정되어 있는 등가 직사각형 응력블록을 적용할 수 있으며, 횡방향철근에 의한 횡구속 효과를 고려할 때에는 KDS 14 20 20(4.1.1(9))에 규정되어 있는 응력-변형률 관계를 적용할 수 있다. 다만, 이들의 압축응력-변형률 관계에서 KDS 14 20 20(식 4.1-1), KDS 14 20 20(식 4.1-2), KDS 14 20 20(식 4.1-6)의 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt=" f  _{ck}">와 등가 직사각형 응력블록의 응력값을 결정할 때 사용하는 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt=" f  _{ck}">은 콘크리트의 재료계수 <img src="../../assets/e98ec2825d2896803e4b4f3949d54c5b34905c59bb4afb8d57f650408bc47b8a.gif" alt="phi_{c}">를 적용한 설계재료강도 <img src="../../assets/8cf3c84755a9429c4fd94423801429c3499da63e07f241ff0c07a263491a77cf.gif" alt=" phi_{c} `f  _{ck}">로 대체하여 적용하여야 한다.
+(4) 휨모멘트와 축력을 받는 부재의 설계강도 해석에는 KDS 14 20 20(4.1.1(7))에 규정되어 있는 포물선-직선 형상의 콘크리트 압축응력-변형률 분포 또는 KDS 14 20 20(4.1.1(8))에 규정되어 있는 등가 직사각형 응력블록을 적용할 수 있으며, 횡방향철근에 의한 횡구속 효과를 고려할 때에는 KDS 14 20 20(4.1.1(9))에 규정되어 있는 응력-변형률 관계를 적용할 수 있다. 다만, 이들의 압축응력-변형률 관계에서 KDS 14 20 20(식 4.1-1), KDS 14 20 20(식 4.1-2), KDS 14 20 20(식 4.1-6)의 $`f_{ck}`$와 등가 직사각형 응력블록의 응력값을 결정할 때 사용하는 $`f_{ck}`$은 콘크리트의 재료계수 <img src="../../assets/e98ec2825d2896803e4b4f3949d54c5b34905c59bb4afb8d57f650408bc47b8a.gif" alt="phi_{c}">를 적용한 설계재료강도 <img src="../../assets/8cf3c84755a9429c4fd94423801429c3499da63e07f241ff0c07a263491a77cf.gif" alt=" phi_{c} `f  _{ck}">로 대체하여 적용하여야 한다.
 
-(5) 휨모멘트와 축력을 받는 부재의 설계강도 해석에는 KDS 14 20 20(4.1.1(4))에 규정되어 있는 선형탄성-완전소성의 철근의 응력-변형률 관계를 적용할 수 있다. 다만, 이 응력-변형률 관계에서 최대응력 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt=" f  _{y}">는 철근의 재료계수 <img src="../../assets/ede821dfc5c9411303e5ec9dae19b81a63f4ef4b0d367fc069f7526a37061612.gif" alt="phi_{s}">를 적용한 설계재료강도 <img src="../../assets/6623bb232a3569e0ef8919e8f37d0cf7958a9722b7d0bd2bb9dfa723ac035ff5.gif" alt=" phi_{s} `f  _{y}">로 대체하여 적용하여야 한다.
+(5) 휨모멘트와 축력을 받는 부재의 설계강도 해석에는 KDS 14 20 20(4.1.1(4))에 규정되어 있는 선형탄성-완전소성의 철근의 응력-변형률 관계를 적용할 수 있다. 다만, 이 응력-변형률 관계에서 최대응력 $`f_{\bar{u}}`$는 철근의 재료계수 <img src="../../assets/ede821dfc5c9411303e5ec9dae19b81a63f4ef4b0d367fc069f7526a37061612.gif" alt="phi_{s}">를 적용한 설계재료강도 <img src="../../assets/6623bb232a3569e0ef8919e8f37d0cf7958a9722b7d0bd2bb9dfa723ac035ff5.gif" alt=" phi_{s} `f  _{y}">로 대체하여 적용하여야 한다.
 
-(6) 휨모멘트와 축력을 받는 프리스트레스트콘크리트 부재의 설계강도 해석에는 KDS 14 20 60(4.4.1)에 규정되어 있는 긴장재의 응력-변형률 관계를 적용할 수 있다. 다만 긴장재의 응력 <img src="../../assets/c5b8245141b33045979f54c60d8e7f219b0f0c6e787eced581c0494f31730080.gif" alt=" f  _{ps}">는 긴장재의 재료계수 <img src="../../assets/ede821dfc5c9411303e5ec9dae19b81a63f4ef4b0d367fc069f7526a37061612.gif" alt="phi_{s}">를 적용한 <img src="../../assets/ebba305a847a0e53c646b6490eac71fdd470d4d893caa0af624b3f6cc5e68e03.gif" alt=" phi_{s} `f  _{ps}">로 대체하여 적용하여야 한다.
+(6) 휨모멘트와 축력을 받는 프리스트레스트콘크리트 부재의 설계강도 해석에는 KDS 14 20 60(4.4.1)에 규정되어 있는 긴장재의 응력-변형률 관계를 적용할 수 있다. 다만 긴장재의 응력 $`f_{ps}`$는 긴장재의 재료계수 <img src="../../assets/ede821dfc5c9411303e5ec9dae19b81a63f4ef4b0d367fc069f7526a37061612.gif" alt="phi_{s}">를 적용한 <img src="../../assets/ebba305a847a0e53c646b6490eac71fdd470d4d893caa0af624b3f6cc5e68e03.gif" alt=" phi_{s} `f  _{ps}">로 대체하여 적용하여야 한다.
 
 (7) 휨모멘트와 축력을 받는 저보강 단면의 프리스트레스트콘크리트 부재의 설계강도 해석에는 긴장재의 응력 <img src="../../assets/28d504a99d445e4423c7e859a4699acc579f957880952519fe3265aaafd083f5.gif" alt=" phi_{s} `f  _{ps}"> 대신 긴장재의 항복응력에 재료계수 <img src="../../assets/ede821dfc5c9411303e5ec9dae19b81a63f4ef4b0d367fc069f7526a37061612.gif" alt="phi_{s}">를 적용한 <img src="../../assets/0bf118bec514e2b9d9bfa748a23b8a3e8d919e6d6f7f838e76549c609fe0be15.gif" alt=" phi_{s} `f  _{py}">를 사용하여 근삿값의 설계휨강도를 구할 수 있다.
 
@@ -802,7 +802,7 @@ $$
 
 ③ 프리스트레스트를 가한 압축부재는 단면의 변형률이 KDS 14 20 20(4.1.1)에 규정된 콘크리트의 변형률 <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}">에 도달하였을 때 강재의 변형률에 해당하는 응력과 콘크리트의 응력으로 설계축강도를 결정하여야 한다. 이때의 강재와 콘크리트의 응력은 부록 2.2(1)에 정의된 재료계수를 적용한 응력을 사용하여야 하며, 강재의 응력은 프리스트레스를 고려하여 결정하여야 한다. 단, 콘크리트의 크리프 영향을 고려하고자 할 때에는  <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}"> 대신 증가된 변형률 한계를 적용하여 설계축강도를 결정할 수 있다.
 
-(2) 편심 없이 축력이 작용하는 압축부재도 단면의 각 주축에 대하여 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">의 최소편심으로 계수축력이 작용하는 것으로 가정하여, 다음 부록 식 (3-4)에 따라 결정된 최소 계수휨모멘트 <img src="../../assets/41189e717512a2c52d435a1836b6474afb84fc2fb9fe13be95e84469bd1f7514.gif" alt="M _{u,min} ">가 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P _{u} ">와 함께 작용하는 휨압축부재로 설계하여야 한다. 최소편심 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">는 단면의 각 주축에 대하여 다음 부록 식 (3-5)에 따라 결정하여야 한다. 여기서 <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">는 단면의 각 주축에 대한 부재의 전체두께로서, <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">, 15, <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">는 모두 mm 단위이다.
+(2) 편심 없이 축력이 작용하는 압축부재도 단면의 각 주축에 대하여 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">의 최소편심으로 계수축력이 작용하는 것으로 가정하여, 다음 부록 식 (3-4)에 따라 결정된 최소 계수휨모멘트 <img src="../../assets/41189e717512a2c52d435a1836b6474afb84fc2fb9fe13be95e84469bd1f7514.gif" alt="M _{u,min} ">가 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P _{u} ">와 함께 작용하는 휨압축부재로 설계하여야 한다. 최소편심 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">는 단면의 각 주축에 대하여 다음 부록 식 (3-5)에 따라 결정하여야 한다. 여기서 $`\hbar`$는 단면의 각 주축에 대한 부재의 전체두께로서, <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">, 15, $`\hbar`$는 모두 mm 단위이다.
 
 $$
 M_{u,\min} = P_u e_{\min} \tag{3-4}

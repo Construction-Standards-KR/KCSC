@@ -850,9 +850,9 @@ $$
 
 <img src="../../assets/5f1a1a464beeadf6f98b24355c95b5174c322b264e6e9e80dd8564d3872d053f.gif" alt="rm gamma_ {"> : 물의 단위중량 (<img src="../../assets/b969c21dfef2311b906515b4f3dc9fd0f51799748f5f73d3970907b4836cc1b6.gif" alt="rm kN/m  ^{3}">)
 
-<img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b"> : 구조물 외부 폭(m)
+$`b`$ : 구조물 외부 폭(m)
 
-<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> : 구조물 외부 높이 (m)
+$`\hbar`$ : 구조물 외부 높이 (m)
 
 <img src="../../assets/b069b4c889433eace57dc58546f7fefe86f6429799a99506998b251b611b3ea7.png" alt="그림입니다.원본 그림의 이름: CLP00002e80be40.bmp원본 그림의 크기: 가로 563pixel, 세로 453pixel">
 
@@ -926,7 +926,7 @@ $$
 
 나. 철근: 철근의 항복점강도는 구조물의 목적에 적합한 강도를 선정하여 통일을 기하며 철근 종류별로는 표 4.1-8과 같다.
 
-<table><caption>표 4.1-8 철근의 항복점 강도</caption><tbody><tr> <td> 철근의 종류 </td> <td> 항복점 강도 <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> (MPa) </td></tr><tr> <td> SD 400 </td> <td> 400 </td></tr><tr> <td> SD 350 </td> <td> 350 </td></tr><tr> <td> SD 300 </td> <td> 300 </td></tr></tbody></table>
+<table><caption>표 4.1-8 철근의 항복점 강도</caption><tbody><tr> <td> 철근의 종류 </td> <td> 항복점 강도 <code>f_{\bar{u}}</code> (MPa) </td></tr><tr> <td> SD 400 </td> <td> 400 </td></tr><tr> <td> SD 350 </td> <td> 350 </td></tr><tr> <td> SD 300 </td> <td> 300 </td></tr></tbody></table>
 
 ③ 강구조물의 허용응력
 

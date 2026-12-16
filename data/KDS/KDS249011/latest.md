@@ -268,17 +268,17 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ● <img src="../../assets/3ca21e619d6418fcbc727f61d848b2503b547504f647bdbc784e9e53e75330db.gif" alt="a prime ">  = 적층탄성받침의 유효나비(보강판의 나비)(4.2.3.4)(4.2.3.8)(4.2.3.12)
 
-● <img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b">   = 받침의 전체 길이(직사각형 받침에서 장변)(4.2.3.4)
+● $`b`$   = 받침의 전체 길이(직사각형 받침에서 장변)(4.2.3.4)
 
 ● <img src="../../assets/e959d35beed97492e544bfb6b1566e265908d2f49c8887e951dcdc2c252267a3.gif" alt="b&#x27;">  = 적층탄성받침의 유효 길이(보강판의 길이)(4.2.3.4)(4.2.3.8)
 
 ● <img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c">   = 미끄럼 요소들 간의 유격(4.2.6.6)
 
-● <img src="../../assets/d1b81b8acfda66a7b12826dc3ca7f7a62dc79045247213e535ae52c1e0a7429c.gif" alt="d">   = 포트받침에서 탄성패드 직경(4.2.4.6)
+● $`d'`$   = 포트받침에서 탄성패드 직경(4.2.4.6)
 
 ● <img src="../../assets/7409124268fbbffb3c5bd5534da5b1339a5d1abc46bbd172fbf4381597b87d0d.gif" alt="e  _{t}">  = 슬라이딩 곡면에서 편심(4.2.5.3)
 
-● <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">   = PTFE의 돌출길이(4.2.6.6)
+● $`\hbar`$   = PTFE의 돌출길이(4.2.6.6)
 
 ● <img src="../../assets/96ffddf4660818223e277963e1f02af34c35c44f0035e5c3fffbec8aafb9b4cc.gif" alt="h  _{i}">  = 거더의 중립축으로부터 받침의 회전중심까지의 거리(4.2.2.3)
 
@@ -286,7 +286,7 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ● <img src="../../assets/c534a5960d0ce5cfcf0a99f0752e3d8aef839aaed200e943b7de17e9ba430b0b.gif" alt="f  _{k}">  = PTFE 설계압축강도(4.2.5.3)(4.2.6.6)
 
-● <img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">  = 재료의 항복 강도(4.2.3.11)(4.2.4.9)
+● $`f_{\bar{u}}`$  = 재료의 항복 강도(4.2.3.11)(4.2.4.9)
 
 ● <img src="../../assets/16e82be6626269266ae1a6298f7ad427e6063fc04820891f696e269ef26f519e.gif" alt="l">   = 신축거더길이(4.2.2.3)
 
@@ -398,7 +398,7 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ● <img src="../../assets/aab06c0d3fb81c943bdcf8196563b45f02c20d4358b5aeb38c7f57081856d32a.gif" alt="a_e">  = 직사각형 지진격리받침에서 덮개고무를 제외한 단변의 길이(4.3.3.4)
 
-● <img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b">   = 직사각형 지진격리받침에서 덮개고무를 제외한 횡방향의 변의 길이(4.3.3.2)
+● $`b`$   = 직사각형 지진격리받침에서 덮개고무를 제외한 횡방향의 변의 길이(4.3.3.2)
 
 ● <img src="../../assets/a58ef1e5fba0f44225b559d27981096d5e4421debdb8e0a4adcc96e1f61c3651.gif" alt="d_0">  = 보강철판의 외부 지름(4.3.3.3)(4.3.3.4)
 
@@ -992,7 +992,7 @@ $$
 
 <img src="../../assets/9fd6e9b3aabcafe16d573e77e25020156aaeb7d4ea41313a6a650e2477a741fc.gif" alt="t  _{1}">,<img src="../../assets/4bd9692dbab63bf936bf851d572d9db7371fe4ae55f542dd622f3095e569d00c.gif" alt="t  _{2}">    = 내부보강판 양면에서의 탄성중합체의 두께(mm)
 
-<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">     = 보강판의 항복 응력(MPa)
+$`f_{\bar{u}}`$     = 보강판의 항복 응력(MPa)
 
 <img src="../../assets/41461cffe23c1c7ae4672d06f16a7e6d577e85e8e1018f1ec93bb848e56fd326.gif" alt="K  _{h}">     = 보강판의 인장응력을 고려하기 위한 계수
 
@@ -1078,7 +1078,7 @@ $$
 
 (3) 회전저항에 의한 복원모멘트
 
-탄성받침의 길이방향(<img src="../../assets/7ca9b117af0756b50eb13cbf4f47b1fb30b48f8a3b260cf8a41daa68bf68ddbd.gif" alt="b">)에 평행한 회전에 의한 복원 모멘트는 다음의 식을 따른다. 이때 <img src="../../assets/4341ed1a8db34456c6990ffbf5c9a99c259b7611841886e379b43bd1c63635ac.gif" alt="K  _{s}">는 표 4.2-9를 따른다.
+탄성받침의 길이방향($`b`$)에 평행한 회전에 의한 복원 모멘트는 다음의 식을 따른다. 이때 <img src="../../assets/4341ed1a8db34456c6990ffbf5c9a99c259b7611841886e379b43bd1c63635ac.gif" alt="K  _{s}">는 표 4.2-9를 따른다.
 
 ① 직사각형 받침
 
@@ -1180,7 +1180,7 @@ $$
 
 여기서, <img src="../../assets/489e0d49c4341263709a9063e05a6f4e856b182652d856fd13eec03c87276f94.gif" alt="alpha   _{dmax}">  = 설계최대 회전각(rad)
 
-<img src="../../assets/d1b81b8acfda66a7b12826dc3ca7f7a62dc79045247213e535ae52c1e0a7429c.gif" alt="d">      = 탄성패드의 직경(mm)
+$`d'`$      = 탄성패드의 직경(mm)
 
 (2) 탄성패드는 극한한계상태에서 다음 조건을 만족해야 한다.
 
@@ -1224,7 +1224,7 @@ $$
 
 여기서,        <img src="../../assets/4314dc0b84991421b04f08389b40b23fefca4849e77ca45d86e8dc3b1d279d80.gif" alt="D">      = 포트의 내부 직경(mm)
 
-<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">     = 재료의 항복 강도(MPa)
+$`f_{\bar{u}}`$     = 재료의 항복 강도(MPa)
 
 <img src="../../assets/5c806aa5a9439943f2292c29bd4bca18102fb2f40f69e053491ae7e473b793da.gif" alt="w">      = 피스톤 면의 폭(mm)
 
@@ -1234,7 +1234,7 @@ $$
 
 여기서,        $`\mathcal{R}`$      = 접촉면의 반경(mm)
 
-<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f  _{y}">     = 재료의 항복 강도(MPa)
+$`f_{\bar{u}}`$     = 재료의 항복 강도(MPa)
 
 <img src="../../assets/c893b6a4b0954cb5100bf0c4c8d332168a5f281d7669c2c4c356e63dd7b843d4.gif" alt="E  _{d}">     = 포트의 탄성계수(MPa)
 
@@ -1388,7 +1388,7 @@ PTFE는 그림과 같이 지지판의 움푹 파인 곳에 위치시킨다.
 
 (2) PTFE 최소두께
 
-PTFE의 두께 <img src="../../assets/48b9d2ad96787827073cfc409c8b37fa0f6bd8e878a44ea03f1e7ce2fdda4e51.gif" alt="t  _{p}">와 돌출높이 <img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h">는 하중을 가하지 않은 상태에서 다음을 만족시켜야 한다.
+PTFE의 두께 <img src="../../assets/48b9d2ad96787827073cfc409c8b37fa0f6bd8e878a44ea03f1e7ce2fdda4e51.gif" alt="t  _{p}">와 돌출높이 $`\hbar`$는 하중을 가하지 않은 상태에서 다음을 만족시켜야 한다.
 
 $$
 h = 1.75 + \frac{L}{1,200} \ge 2.2\text{mm} \tag{4.2-32}
@@ -1568,11 +1568,11 @@ $$
 \sqrt{(\rho_p+\rho_m)^2+\rho_s^2}\le\rho_a \tag{4.2-40}
 $$
 
-여기서,  <img src="../../assets/ec2ece532821231d21bde963cf3bf976f798be90923f15e130ae914b6194507e.gif" alt="rho   _{p}">    = 축방향력에 의한 볼트 1개의 작용력(kN)
+여기서,  $`\rho_p`$    = 축방향력에 의한 볼트 1개의 작용력(kN)
 
 <img src="../../assets/ae546ed2170901dc2dfe94ad7e1b9e4fa5e76192d6c36cd6e250c94389a6a9e9.gif" alt="rho   _{m}">    = 휨모멘트에 의한 볼트 1개의 작용력(kN)
 
-<img src="../../assets/19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif" alt="rho   _{s}">    = 전단력에 의한 볼트 1개의 작용력(kN)
+$`\rho_s`$    = 전단력에 의한 볼트 1개의 작용력(kN)
 
 <img src="../../assets/09e6d52c07bd7553fbaac0fa66214874adad011b27ad7d23cf5efecb8cf575bb.gif" alt="rho   _{a}">    = 볼트 1개의 허용력(kN)
 

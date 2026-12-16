@@ -144,7 +144,7 @@ captured_blocks_sha256: "91e6aa846342582fd549b96470d511d1dad1658e0973d26b8f1164d
 
 ### 2.2 관보호
 
-(1) 관 보호공사에 사용되는 콘크리트는 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="KCSC image">=18MPa(183.6kgf/cm2)급 콘크리트이며 도면에
+(1) 관 보호공사에 사용되는 콘크리트는 $`f_{ck}`$=18MPa(183.6kgf/cm2)급 콘크리트이며 도면에
 
 표시된 대로 시행하여야 한다.
 

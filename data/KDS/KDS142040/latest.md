@@ -70,7 +70,7 @@ captured_blocks_sha256: "12642d84107e8c94073dc8eab2ced15f44297783ba1dfa146e1dae3
 
 ·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E_c"> : 콘크리트의 탄성계수, MPa
 
-·<img src="../../assets/6ff6da54aeb4024a1ef285e1e9da18e114f7ce9b83b34dbfa286b5837e1ef5d8.gif" alt="h"> : 부재의 최소 두께, mm
+·$`\hbar`$ : 부재의 최소 두께, mm
 
 ·<img src="../../assets/530e2308bcc77bb438497e7da6c7292172d99064ad7df21f132402eee901487c.gif" alt="I_cr"> : 균열 단면의 단면2차모멘트
 
@@ -78,11 +78,11 @@ captured_blocks_sha256: "12642d84107e8c94073dc8eab2ced15f44297783ba1dfa146e1dae3
 
 ·<img src="../../assets/be2c1be3a36b3159df629c0e200d034ab59c80c1afd591de4cd2ca59850e0310.gif" alt="I_g"> : 철근을 무시한 콘크리트 전체 단면의 중심축에 대한 단면2차모멘트
 
-·<img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f_ck"> : 콘크리트의 설계기준압축강도, MPa
+·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
-·<img src="../../assets/a12c70474679c90318a0da09ef0935a83286a784d31010217d793c12a6db5323.gif" alt="f_r"> : 콘크리트의 파괴계수, MPa
+·$`f_r`$ : 콘크리트의 파괴계수, MPa
 
-·<img src="../../assets/0884f73913982a69850145d1469d0076e9cf71eb379a6d1f2d43ffa9337facc7.gif" alt="f_y"> : 인장철근의 설계기준항복강도, MPa
+·$`f_{\bar{u}}`$ : 인장철근의 설계기준항복강도, MPa
 
 ·<img src="../../assets/87463f7273c000a98f4197c8ce9f1573e69f2a6e9087c805096453b21ac52864.gif" alt="f_sp"> : 콘크리트의 쪼갬인장강도, MPa
 
@@ -160,7 +160,7 @@ captured_blocks_sha256: "12642d84107e8c94073dc8eab2ced15f44297783ba1dfa146e1dae3
 
 (1)콘크리트 설계기준압축강도는 표 4.1-1의 노출등급에 따라 표 4.1-3에서 규정하는 값 이상이라야 한다. 다만, 별도의 내구성 설계를 통해 입증된 경우나 성능이 확인된 별도의 보호 조치를 취하는 경우에는 표 4.1-3에서 규정하는 값보다 낮은 강도를 적용할 수 있다.
 
-<table><caption>표 4.1-3 노출등급에 따른 최소 설계기준압축강도</caption><tbody><tr> <td rowspan="3"> 항목 </td> <td colspan="16"> 노출등급 </td></tr><tr> <td> - </td> <td colspan="4"> EC </td> <td colspan="4"> ES </td> <td colspan="4"> EF </td> <td colspan="3"> EA </td></tr><tr> <td> E0 </td> <td> EC1 </td> <td> EC2 </td> <td> EC3 </td> <td> EC4 </td> <td> ES1 </td> <td> ES2 </td> <td> ES3 </td> <td> ES4 </td> <td> EF1 </td> <td> EF2 </td> <td> EF3 </td> <td> EF4 </td> <td> EA1 </td> <td> EA2 </td> <td> EA3 </td></tr><tr> <td> 최소 설계기준 압축강도 <img src="../../assets/8b3f89549129b1906f6a01d61e7b06d1e55f4e607fc0ee515952b9f75b5f0a70.gif" alt="f _{ck}"> (MPa) </td> <td> 21 </td> <td> 21 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 30 </td> <td> 35 </td> <td> 35 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td></tr></tbody></table>
+<table><caption>표 4.1-3 노출등급에 따른 최소 설계기준압축강도</caption><tbody><tr> <td rowspan="3"> 항목 </td> <td colspan="16"> 노출등급 </td></tr><tr> <td> - </td> <td colspan="4"> EC </td> <td colspan="4"> ES </td> <td colspan="4"> EF </td> <td colspan="3"> EA </td></tr><tr> <td> E0 </td> <td> EC1 </td> <td> EC2 </td> <td> EC3 </td> <td> EC4 </td> <td> ES1 </td> <td> ES2 </td> <td> ES3 </td> <td> ES4 </td> <td> EF1 </td> <td> EF2 </td> <td> EF3 </td> <td> EF4 </td> <td> EA1 </td> <td> EA2 </td> <td> EA3 </td></tr><tr> <td> 최소 설계기준 압축강도 <code>f_{ck}</code> (MPa) </td> <td> 21 </td> <td> 21 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 30 </td> <td> 35 </td> <td> 35 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td> <td> 27 </td> <td> 30 </td> <td> 30 </td></tr></tbody></table>
 
 (2)노출범주 EC와 ES의 경우 KDS 14 20 50(4.3)에서 규정하는 최소 피복두께 이상의 피복두께를 확보해야 한다.
 
