@@ -268,7 +268,7 @@ $$
 \phi R_n = \phi F_{nw} A_w \tag{4.1-2}
 $$
 
-단, <img src="../../assets/4487666a03592774e2f976e26f6a97e0ff11b4a3aac914f120724e590054a38c.gif" alt="KCSC image">와 <img src="../../assets/77555a922742b696c0db8cde108602dc8ca65abce9abe510d7cd2aa63a8b8f6a.gif" alt="KCSC image">의 값은 표 4.1-7에 따른다.
+단, $`\phi`$와 <img src="../../assets/77555a922742b696c0db8cde108602dc8ca65abce9abe510d7cd2aa63a8b8f6a.gif" alt="KCSC image">의 값은 표 4.1-7에 따른다.
 
 ②  필릿용접의 단위길이 당 소요강도, $`P_u`$는 용접의 단위길이 당 작용하는 모든 방향의 힘들의 합력의 크기이다. 여기서 합력의 크기는 임의의 방향으로 작용하는 힘들의 벡터 합으로 구할 수 있으며, 작용하는 힘을 용접의 유효면에서 서로 직각인 3방향으로 구분한 경우에는 다음 식과 같이 계산할 수 있다.
 
