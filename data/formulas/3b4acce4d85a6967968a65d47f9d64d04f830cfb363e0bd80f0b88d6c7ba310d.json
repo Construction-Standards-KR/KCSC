@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{A_s f_y}{A_g f_{ck}} + \\frac{A_{ps} f_{pu}}{A_g f_{ck}} \\ge 0.135"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_{0,min} > \\max(0.3 \\alpha_6 l_b ; 15 d_b ; 200 \\text{ mm})"
+}
