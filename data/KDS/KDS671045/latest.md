@@ -360,7 +360,7 @@ captured_blocks_sha256: "ebbaa33872683490eb2001eabe959e286424f989e3a0a752cd2c164
 
 <img src="../../assets/0322611b631e24e8448cd1e2619774deb852ded333cd4d657a6099b55bd75374.gif" alt="KCSC image">……………………………………………………………… (4.1.-1)
 
-여기서, <img src="../../assets/f5ca7ea3e8a2d5c45565ed7d9fc459ece50ce50bb1c1314eb467b14f4dae7aea.gif" alt="KCSC image"> : 유량 (㎥/s),  <img src="../../assets/c27bfca4979dc79994e69a95bbe0dd9777355534542ab951ecf85b121005afc9.gif" alt="KCSC image"> : 유량계수, <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image"> : 물넘이 웨어의 유효길이 (m)
+여기서, <img src="../../assets/f5ca7ea3e8a2d5c45565ed7d9fc459ece50ce50bb1c1314eb467b14f4dae7aea.gif" alt="KCSC image"> : 유량 (㎥/s),  <img src="../../assets/c27bfca4979dc79994e69a95bbe0dd9777355534542ab951ecf85b121005afc9.gif" alt="KCSC image"> : 유량계수, $`L`$ : 물넘이 웨어의 유효길이 (m)
 
 <img src="../../assets/80fc448e4c9ea27d9b6ef3aadfa686d8045781f9a1ef6bcf602af33fb7f26194.gif" alt="KCSC image"> : 접근속도수두를 포함한 물넘이 마루부에서의 총수두(m)
 
@@ -392,7 +392,7 @@ captured_blocks_sha256: "ebbaa33872683490eb2001eabe959e286424f989e3a0a752cd2c164
 
 <img src="../../assets/cd4d13228c1572e629ff41f6561ab59859649f37173c17c4167e03569d9951c4.gif" alt="KCSC image">……………………………………………………… (4.1.-3)
 
-여기서,  <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image"> : 유효 웨어길이 (m) ,  <img src="../../assets/b3a1933173495d71cf2e0c308910ac3dac598e96396c58a18cb1de702ecdd44f.gif" alt="KCSC image"> : 웨어의 실제길이,  <img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image"> : 교각의 수,  <img src="../../assets/34d6889f9a9d4012d1bf86162e532a9535885bc2139d1f26fe8dac242943f931.gif" alt="KCSC image"> : 교각의 수축계수, <img src="../../assets/e042447e9b71bfbe3d40277cb5cb75456a7e206543a09591efb42bd635f18874.gif" alt="KCSC image"> : 교대의 수축계수, <img src="../../assets/2db963573cb45637908391cea930b1ce60c02635973340ef2cc8327884a3ea20.gif" alt="KCSC image"> : 웨어마루의 전수두 (m)
+여기서,  $`L`$ : 유효 웨어길이 (m) ,  <img src="../../assets/b3a1933173495d71cf2e0c308910ac3dac598e96396c58a18cb1de702ecdd44f.gif" alt="KCSC image"> : 웨어의 실제길이,  $`N`$ : 교각의 수,  <img src="../../assets/34d6889f9a9d4012d1bf86162e532a9535885bc2139d1f26fe8dac242943f931.gif" alt="KCSC image"> : 교각의 수축계수, <img src="../../assets/e042447e9b71bfbe3d40277cb5cb75456a7e206543a09591efb42bd635f18874.gif" alt="KCSC image"> : 교대의 수축계수, <img src="../../assets/2db963573cb45637908391cea930b1ce60c02635973340ef2cc8327884a3ea20.gif" alt="KCSC image"> : 웨어마루의 전수두 (m)
 
 ③ 필댐의 물넘이는 대부분 설계 월류수두에 대하여 웨어길이가 크며, 설계홍수량의 결정에 있어서 댐의 홍수조절능력을 고려하지 않는 것이 일반적이다. 따라서 비조절형 물넘이의 경우 월류웨어 양안접합부의 형상, 교각 등에 의한 수축은 고려하지 않는다. 반면, 조절형 물넘이로 설계하는 경우 또는 월류웨어의 길이에 대하여 월류수심이 큰 경우에는 이들의 영향을 고려해야 한다.
 

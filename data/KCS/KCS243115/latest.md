@@ -508,7 +508,7 @@ captured_blocks_sha256: "f7279467a94c0ead4bf6e46c9dd24d8fc3993edf7415a4fdc5a41d3
 
 4.8(mm) 또는 <img src="../../assets/c7f889d2e995a6bdee789b9c29b843d185fbbd39b68e13e44653045df5bc2b03.gif" alt="KCSC image">(mm)               (3.11-1)
 
-여기서, <img src="../../assets/77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif" alt="KCSC image">:패널 경계의 최소길이(mm)
+여기서, $`D`$:패널 경계의 최소길이(mm)
 
 $`T`$:패널 강판의 최소두께(mm)
 
@@ -516,13 +516,13 @@ $`T`$:패널 강판의 최소두께(mm)
 
 <img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤$`\frac{L}{480}`$(mm)                     (3.11-2)
 
-여기서, <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">:종방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
+여기서, $`L`$:종방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
 
 (3) 웨브의 횡방향보강재와 압축력을 받지 않는 기타 보강재의 직선도는 보강재 직각방향으로의 제작오차가 다음 값을 초과하여서는 안 된다.
 
 <img src="../../assets/e8bc2fc826ddff5185bc73c66cbc47c133063be5cd37b0087ddf25f05c0ff04b.gif" alt="KCSC image">≤$`\frac{L}{240}`$(mm)                     (3.11-3)
 
-여기서, <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">:횡방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
+여기서, $`L`$:횡방향보강재의 제작오차를 측정하는 기준선의 길이(mm)
 
 #### 3.11.3 공장가조립 검사
 

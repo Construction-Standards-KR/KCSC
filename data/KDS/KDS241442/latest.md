@@ -74,7 +74,7 @@ captured_blocks_sha256: "4400901c1be616f3f698ae4b21f8d8da0123457bced6b2741cb7cc9
 
 ·<img src="../../assets/587c1a8152b0e8a33c8a69fff952e7f10d60a3b526c1b87f1628a5ad6d3a15e3.gif" alt="KCSC image">           = 소선의 0.1% 오프셋(offset) 응력 (4.2.1.5)
 
-·<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">             =케이블 설계수명 동안의 설계피로트럭의 통과로 인한 반복회수 (4.1.3)
+·$`N`$             =케이블 설계수명 동안의 설계피로트럭의 통과로 인한 반복회수 (4.1.3)
 
 = 365일 × <img src="../../assets/f020c064aec129dfb6709c96f17b091e0d03f91574bc027fe7c5a360d5dd5792.gif" alt="KCSC image"> × 1cycle × <img src="../../assets/d6ea0ad5b7a7a227ba0486c343ada47bb444f304bcc3f5a6aa799270d34542e4.gif" alt="KCSC image">
 
@@ -178,7 +178,7 @@ $`\eta`$              = 0.75 = 하중계수
 
 <img src="../../assets/4ff45ce5382e8cce084c4f4d656075caa912c60a4c6949e882133b21d5ddf2a3.gif" alt="KCSC image">         = 일정진폭 피로한계값(표 4.1-1)
 
-<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">              = 케이블 설계수명 동안의 피로설계트럭하중의 통과로 인한 반복횟수
+$`N`$              = 케이블 설계수명 동안의 피로설계트럭하중의 통과로 인한 반복횟수
 
 = <img src="../../assets/c4c6c46f5bb79786116c1e862389e70c43ffa5c3ccbdd3620a28bce1eef105c9.gif" alt="KCSC image">
 

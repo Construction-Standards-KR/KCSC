@@ -174,7 +174,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/a3943b4c5377eb400b98562fd136fd984348b445689cf497614d3b030aee5b08.gif" alt="KCSC image">            =피로상세범주; 부재 전단면적(mm2) (4.6.1.2)
+·$`A`$            =피로상세범주; 부재 전단면적(mm2) (4.6.1.2)
 
 ·<img src="../../assets/fdb302678d7aba1034a44b4ef9aef63175293b1356c787c7e68fdde060690709.gif" alt="KCSC image">       =한 방향 일일트럭교통량의 설계수명기간 동안 평균값 (4.2.1.2)
 
@@ -198,7 +198,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/aa2a07e4970d9595b495bec3ba5c23fb00477c07220974a31a30bd3b92d79378.gif" alt="KCSC image">           =뒴상수 (4.6.1.2)
 
-·<img src="../../assets/77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif" alt="KCSC image">            =원형강관의 외경 (4.6.1.2); 웨브높이 (4.6.1.2)
+·$`D`$            =원형강관의 외경 (4.6.1.2); 웨브높이 (4.6.1.2)
 
 ·<img src="../../assets/4b3c5f4c69cb6cf9abe28ba05e6d1c48e71ff0214e4440c72a1cb0e1aef19aa0.gif" alt="KCSC image">           =소성모멘트 상태에서의 압축력을 받는 웨브높이(mm) (4.6.6.2)
 
@@ -234,7 +234,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 계수하중에 의해 강바닥판에 발생하는 전단응력 (4.7.8.2)
 
-·<img src="../../assets/a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif" alt="KCSC image">            =강재의 전단탄성계수(MPa) (4.6.1.2)
+·$`G`$            =강재의 전단탄성계수(MPa) (4.6.1.2)
 
 ·$`i`$             =단면2차모멘트(mm4) (4.6.1.2)
 
@@ -268,7 +268,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/228dd12d1bbd51b52ce5ffadfebf64ff8b33944294b9d2d74ff66599e61a061b.gif" alt="KCSC image">      =x-방향, y-방향에서의 설계하중에 의한 휨모멘트(N·mm) (4.6.1.2)
 
-·<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">            =응력범위의 반복횟수 (4.2.1.2)
+·$`N`$            =응력범위의 반복횟수 (4.2.1.2)
 
 ·<img src="../../assets/c50bb84df657ccaad5c1bec9bc2f0036e32ec064250970c9356ede3e3146274a.gif" alt="KCSC image">          =일정진폭 피로한계값<img src="../../assets/4ff45ce5382e8cce084c4f4d656075caa912c60a4c6949e882133b21d5ddf2a3.gif" alt="KCSC image">에 해당하는 응력반복횟수 (4.2.1.2)
 
@@ -600,7 +600,7 @@ $$
 
 여기서,
 
-<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">              =<img src="../../assets/651fa4e9adfcdb417d7ba8b069bc144f7a76ec73c28e1df613bb10a321d7fdb6.gif" alt="KCSC image">
+$`N`$              =<img src="../../assets/651fa4e9adfcdb417d7ba8b069bc144f7a76ec73c28e1df613bb10a321d7fdb6.gif" alt="KCSC image">
 
 <img src="../../assets/f020c064aec129dfb6709c96f17b091e0d03f91574bc027fe7c5a360d5dd5792.gif" alt="KCSC image">            =설계수명(Design Life),(년)
 
@@ -1562,7 +1562,7 @@ $$
 
 <img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">       = 보강재 사이의 바닥판 폭 또는 보강재 중심간 간격(mm)
 
-<img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">       = 횡방향보강재로 지지된 종방향 보강재의 비지지길이(mm)
+$`L`$       = 횡방향보강재로 지지된 종방향 보강재의 비지지길이(mm)
 
 $`r`$         = 스트럿 단면의 플랜지 저판에 평행한 축에 대한 단면2차반경(mm)
 

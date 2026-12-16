@@ -294,9 +294,9 @@ captured_blocks_sha256: "259d53c3455d375d48d836ec99223e2b0080690297d05ba9475f532
 
 ① 시험체의 단면 폭(<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">)은 판두께($`T`$)의 1.5배 이상으로 설정한다.
 
-② 그립부 폭(<img src="../../assets/2ed97d6602bb7e4022a654f24116328cffc1f18f7bb5f262fa77dc2831a4164c.gif" alt="KCSC image">)이 단면 폭(<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">)의 1.5배 이상으로 설정한다.
+② 그립부 폭($`B`$)이 단면 폭(<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">)의 1.5배 이상으로 설정한다.
 
-③ 시험체의 단면 평행길이(<img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">)는 판두께($`T`$)의 3배 이상으로 설정한다.
+③ 시험체의 단면 평행길이($`L`$)는 판두께($`T`$)의 3배 이상으로 설정한다.
 
 ④ 변화부 반경은 단면 폭(<img src="../../assets/f4ffd8a6fe865278f70673aa2f5293de9bc1258b334ee53ddc7bd9865a82018c.gif" alt="KCSC image">)의 2.5배 이상 또는 구조해석을 통해 응력집중도(=변화부 응력/시험단면 응력)가 1.1 이하가 되도록 설정한다. 표 1.5-1은 판두께 별 피로시험체의 크기와 형상에 대한 예시이다.
 

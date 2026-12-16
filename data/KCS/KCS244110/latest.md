@@ -248,7 +248,7 @@ $`T_{max}`$ =  최고온도(℃)
 
 <img src="../../assets/89bdf32db07f9ee2be123091e26aa7eaa4be7222dfc31eec93b6cbdd4dd2e9e1.gif" alt="KCSC image"> =  설치 시 온도(℃)
 
-<img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image"> = 신축길이(m)
+$`L`$ = 신축길이(m)
 
 여유량 =  ※ KDS 24 90 10의 설계신축량의 여유량에 따른다.
 

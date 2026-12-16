@@ -92,13 +92,13 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/a3943b4c5377eb400b98562fd136fd984348b445689cf497614d3b030aee5b08.gif" alt="KCSC image">     = 각변위량 (4.5.4.1)
+·$`A`$     = 각변위량 (4.5.4.1)
 
-·<img src="../../assets/533b583e24ae901a426571ca810fee2a53ec05c18b7ee3510203bb4d901f2333.gif" alt="KCSC image">    = 말뚝 선단의 면적 또는 현장타설말뚝의 바닥면 면적(m2)
+·$`A_p`$    = 말뚝 선단의 면적 또는 현장타설말뚝의 바닥면 면적(m2)
 
-·<img src="../../assets/2ed97d6602bb7e4022a654f24116328cffc1f18f7bb5f262fa77dc2831a4164c.gif" alt="KCSC image">     = 얕은기초 폭(m) (4.4.1, 4.7.2.2)
+·$`B`$     = 얕은기초 폭(m) (4.4.1, 4.7.2.2)
 
-·<img src="../../assets/66da24c80f04815a76328b719b4fbce72a0d6ee98cbbaf0cb5ba8ff0c32fcf00.gif" alt="KCSC image">    = 강관널말뚝기초의 폭 (4.8.3)
+·$`B_v`$    = 강관널말뚝기초의 폭 (4.8.3)
 
 ·<img src="../../assets/8ac4060b39f9e85d21ba6907a1712a65182397ea8e99335f8e677930236cbf13.gif" alt="KCSC image">    = 2차압축지수 (4.2.6.3)
 
@@ -112,7 +112,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·<img src="../../assets/34269d21fa7732fe20252791a2d624e0972f9d14f625a5ba9e4d4ff6da98873a.gif" alt="KCSC image">      = 흙의 점착력(MPa) (4.2.4.3, 4.2.5, 4.2.6.2, 4.7.2.3)
 
-·<img src="../../assets/77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif" alt="KCSC image">     = 말뚝 폭 또는 직경(m); 현장타설말뚝의 직경(m) (4.5.3.2, 4.6.4.1, 4.9.5)
+·$`D`$     = 말뚝 폭 또는 직경(m); 현장타설말뚝의 직경(m) (4.5.3.2, 4.6.4.1, 4.9.5)
 
 ·<img src="../../assets/28ef4a3be11d8b12654906dc50502ecddb1a70b6532788044c54c9b2713a38aa.gif" alt="KCSC image">    = 기초의 최대폭 (4.8.4)
 
@@ -154,13 +154,13 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·<img src="../../assets/fb7bb85f31060fddea743711c5e1b79f592b95a075d1f826191fcafc5d94ce2b.gif" alt="KCSC image">    = 축방향 지반반력계수 (4.8.3)
 
-·<img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">     = 말뚝길이(m) (4.5.3)
+·$`L`$     = 말뚝길이(m) (4.5.3)
 
 ·<img src="../../assets/b6627632797214cb031c114d4f2e11412e51e88b0d9c35ea6b4207e77df9fc13.gif" alt="KCSC image">     = 주면 마찰력 측정 시 고려되는 점까지의 깊이(m)
 
 ·<img src="../../assets/8f5afe1aec70564e976a5ab01bd5d563d4d002522ae269f4a98aa3f36067c5d5.gif" alt="KCSC image">      = 주면 마찰력을 고려하는 각 층의 두께 (4.8.2.1)
 
-·<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">     = 표준관입시험 타격횟수(타/300mm) (4.2.4.3, 4.3.4, 4.6.3)
+·$`N`$     = 표준관입시험 타격횟수(타/300mm) (4.2.4.3, 4.3.4, 4.6.3)
 
 ·<img src="../../assets/f6b1490d1781fece757124071351d382e17d6a43da117b9e088f55eed1de5284.gif" alt="KCSC image">   = 해머효율 60%로 보정한 값 (4.6.3)
 
@@ -182,7 +182,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·$`S`$     = 말뚝사이의 중심간격 (4.9.5)
 
-·<img src="../../assets/e7158377b2413c9be9b1e6ff972e704db94f3bc96756dfff79ea95c8104bf7e8.gif" alt="KCSC image">     = 압밀침하량(mm) (4.4.4, 4.6.4.3)
+·$`S_c`$     = 압밀침하량(mm) (4.4.4, 4.6.4.3)
 
 ·<img src="../../assets/5752b0bdc1be0ddce8054aabf3c3a2b7f7fd11b2d720c17d5b02f1b46e2f99fe.gif" alt="KCSC image">     = 탄성침하량(mm) (4.4.4)
 
@@ -200,7 +200,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·<img src="../../assets/669ed5fad42588edc26d32239f8ce64c2ab1fd3dd61128aa07de19eec7754ac7.gif" alt="KCSC image">     = 기준 변위량 (4.8.3)
 
-·<img src="../../assets/3580f3f87dbd621d6c847480fdec0cf5ed8008836080eb1ff4208fa66ffd72d5.gif" alt="KCSC image">      = 지표로부터 깊이(mm) (4.5.3.2)
+·$`z`$      = 지표로부터 깊이(mm) (4.5.3.2)
 
 ·$`\beta`$     = 말뚝의 횡저항 특성치 (4.11.3)
 
@@ -878,7 +878,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ①단일 현장타설말뚝에서 교각의 높이가 높은 경우 침하량 산정은 시공단계를 고려하여 코핑 설치 이후에 발생하는 침하량에 대하여 상부 구조물의 안정성을 검토할 수 있다.
 
-②암반이 경사진 때에는 어느 정도 암반 속에 말뚝을 근입하지 않으면 하중이 가해졌을 때 말뚝이 미끄러질 염려가 있으므로 하향 경사부에서 발생되는 최소 근입깊이가 암반에 1<img src="../../assets/77736d3ee398eed42a78ced2e2983e9b9de1ef0b5641864ea227d589e39d9558.gif" alt="KCSC image"> 이상 되도록 하는 것이 바람직하다
+②암반이 경사진 때에는 어느 정도 암반 속에 말뚝을 근입하지 않으면 하중이 가해졌을 때 말뚝이 미끄러질 염려가 있으므로 하향 경사부에서 발생되는 최소 근입깊이가 암반에 1$`D`$ 이상 되도록 하는 것이 바람직하다
 
 ##### 4.6.4.2 횡방향 하중을 받는 현장타설말뚝의 횡방향 변위
 
@@ -1064,7 +1064,7 @@ $`\mu`$      =평균 마찰계수
 
 <img src="../../assets/34269d21fa7732fe20252791a2d624e0972f9d14f625a5ba9e4d4ff6da98873a.gif" alt="KCSC image">      =지반의 점착력(kN/m2)
 
-<img src="../../assets/a3943b4c5377eb400b98562fd136fd984348b445689cf497614d3b030aee5b08.gif" alt="KCSC image">      =앵커리지 주면적(m2)
+$`A`$      =앵커리지 주면적(m2)
 
 <img src="../../assets/a69d2b55399a004b78b8e8fa972f1c9363020aa2c574c85ea73a68b575dbc80d.gif" alt="KCSC image">      =터널 경사각(deg)
 
