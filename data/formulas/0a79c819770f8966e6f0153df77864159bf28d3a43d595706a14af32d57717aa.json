@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(\\frac{f_c}{F_c})^2 + \\frac{a_x f_{bx}}{F_{bx}} + \\frac{a_y f_{by}}{F_{by}} \\le 1.0"
+}

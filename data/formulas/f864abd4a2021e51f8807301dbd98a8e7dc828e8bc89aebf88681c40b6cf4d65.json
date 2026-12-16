@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "a_x = \\frac{C_{mx}}{1 - \\frac{f_c}{F_{ex}'}} \\ge 1.0"
+}

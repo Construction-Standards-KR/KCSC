@@ -1504,7 +1504,9 @@ $$
 
 ② 인장측 유효단면계수
 
-<img src="../../assets/c98c5eef1f8a068ed4d114a3375d68f2aa2d8e78133a93ac032fe86e8e0c7ff2.gif" alt="KCSC image">              (4.7-20)
+$$
+S_{te} = S_{ts} + \sqrt{\frac{V_h'}{V_h}} (S_{ttr} - S_{ts}) \tag{4.7-20}
+$$
 
 여기서, <img src="../../assets/a08a87f281eaa0031b3cd837122243e286ddf090a686a1c435bd89f20c2c3bf5.gif" alt="KCSC image"> : 강재 보만의 인장측에 대한 환산단면계수 (mm3)
 
@@ -1512,7 +1514,9 @@ $$
 
 ③ 압축측 유효단면계수
 
-<img src="../../assets/a62ff3e971250879b9278dd7676dfc353f7fbe70a74f9268a2dc07c286a13d4c.gif" alt="KCSC image">                   (4.7-21)
+$$
+S_{ce} = \sqrt{\frac{V_h'}{V_h}} S_{ctr} \tag{4.7-21}
+$$
 
 여기서, <img src="../../assets/5667210169e49de92267f12f0ef772118fecfb329b5bfc7e03054a7e763c8ce7.gif" alt="KCSC image">: 합성보의 압축측에 대한 환산단면계수 (mm3)
 
@@ -1526,7 +1530,9 @@ $$
 
 ② 콘크리트 부분
 
-<img src="../../assets/b2920b0bbbabd864e40a4f42dbeeae128b63e508f5231dfe02641280779a7b94.gif" alt="KCSC image">                      (4.7-23)
+$$
+F_{bc} = 0.4 f_{ck} \tag{4.7-23}
+$$
 
 ##### 4.7.3.5 노출형 합성보의 정모멘트에 대한 설계
 
@@ -1580,25 +1586,41 @@ $$
 
 합성기둥의 대칭면 내에서 축방향 압축력과 x방향 및 y방향의 휨모멘트의 조합은 다음 식에 의한다.
 
-<img src="../../assets/0a79c819770f8966e6f0153df77864159bf28d3a43d595706a14af32d57717aa.gif" alt="KCSC image">            (4.7-24)
+$$
+(\frac{f_c}{F_c})^2 + \frac{a_x f_{bx}}{F_{bx}} + \frac{a_y f_{by}}{F_{by}} \le 1.0 \tag{4.7-24}
+$$
 
 여기서,
 
-<img src="../../assets/24513d66408e97b18735597eb01d1f56c881b138a7b244916229b959ee8c3010.gif" alt="KCSC image">      (4.7-25)
+$$
+f_c = \frac{N_c}{A_m} \tag{4.7-25}
+$$
 
-<img src="../../assets/682707afdfcd460ad8fdffadcab49a4af2d1ab74cf2fb16e16738aec64cb6e9e.gif" alt="KCSC image">    (4.7-26)
+$$
+f_{bx} = \frac{M_x}{S_{mx}} \tag{4.7-26}
+$$
 
-<img src="../../assets/c5f13768ba9d4ec726a16a34a650498bda9478c52c2ccb08462f0b994573b90d.gif" alt="KCSC image">     (4.7-27)
+$$
+f_{by} = \frac{M_y}{S_{my}} \tag{4.7-27}
+$$
 
 또한, x방향과 y방향의 모멘트 확대계수<img src="../../assets/0b3889616082dee5a28870815598be892ba0693e127af51f253c064252b023ab.gif" alt="KCSC image">와 <img src="../../assets/c583d92f7a5fae78e6881ce0cfa82120da1436ca756b705cf67a8546230ae57c.gif" alt="KCSC image">는 각각 다음 식에 의한다.
 
-<img src="../../assets/f864abd4a2021e51f8807301dbd98a8e7dc828e8bc89aebf88681c40b6cf4d65.gif" alt="KCSC image">                 (4.7-28)
+$$
+a_x = \frac{C_{mx}}{1 - \frac{f_c}{F_{ex}'}} \ge 1.0 \tag{4.7-28}
+$$
 
-<img src="../../assets/f7bf3fe59b79458ffb424bbafab1bfbc0eca5a46df3ab519724f92ecc8332daf.gif" alt="KCSC image">                 (4.7-29)
+$$
+a_y = \frac{C_{my}}{1 - \frac{f_c}{F_{ey}'}} \ge 1.0 \tag{4.7-29}
+$$
 
-<img src="../../assets/ff567033b39cd409e4ca7c37965cf60d5688e176ff11037a7ad631e63f501b78.gif" alt="KCSC image">                 (4.7-30)
+$$
+F_{ex}' = \frac{12 \pi^2 E_m}{23 (KL_{bx} / r_{mx})^2} \tag{4.7-30}
+$$
 
-<img src="../../assets/0a04769eaac27bd59866620b12146d0d8732963212aec94ed436c4a208810847.gif" alt="KCSC image">                 (4.7-31)
+$$
+F_{ey}' = \frac{12 \pi^2 E_m}{23 (KL_{by} / r_{my})^2} \tag{4.7-31}
+$$
 
 #### 4.7.5 전단연결재
 
@@ -1620,9 +1642,13 @@ $$
 
 ① 최대 정모멘트점과 영(0) 모멘트점 사이의 총 수평전단력 <img src="../../assets/aa16e3edf1117a3819d05574cc034d347ad6183c5f4017e3866a648ca40bace2.gif" alt="KCSC image">는 다음 중 작은 값으로 한다.
 
-<img src="../../assets/55729dde57e82a532105f89c0a83e26420a8704c408d143758a73b1a3bbd7bd4.gif" alt="KCSC image">                      (4.7-32)
+$$
+V_h = \frac{F_y A_s}{2} \tag{4.7-32}
+$$
 
-<img src="../../assets/3b1fa3385c5730ffb0f2c2799ead243f5afbe72492515d2f9dac0f99251e85d0.gif" alt="KCSC image">                    (4.7-33)
+$$
+V_h = \frac{0\cdot 85 f_{ck} A_c}{2} \tag{4.7-33}
+$$
 
 여기서, <img src="../../assets/cbe7c6a1c04fe8ab5f76a85a310f8551361046a251927a4116a2dad66864bca9.gif" alt="KCSC image"> : 강재보의 단면적 (mm2)
 
@@ -1634,7 +1660,9 @@ $$
 
 ② 최대 부모멘트점과 0 모멘트점 사이의 총 수평전단력은 다음 값으로 한다.
 
-<img src="../../assets/fe6428636035298d208b58d1d535197e767b01ffa5ee8b55d9a6adbcac1189f2.gif" alt="KCSC image">                      (4.7-34)
+$$
+V_h = \frac{F_{yr} A_r}{2} \tag{4.7-34}
+$$
 
 여기서, <img src="../../assets/14093161428f76e810cd375ff25ce6ec41e533d4c174d6e8b1ee68745a5cc34e.gif" alt="KCSC image">: 철근의 설계기준항복강도 (MPa)
 
@@ -1642,7 +1670,9 @@ $$
 
 다만, 기둥면에서의 정모멘트를 합성보로 설계할 경우, 다음 값과 비교하여 큰 값으로 한다.
 
-<img src="../../assets/c0d1652c969f8acdb5c810468b8da89cb69d1985a21f7026dedfa1d896c46b0d.gif" alt="KCSC image">                    (4.7-35)
+$$
+V_h = 0\cdot 65 f_{ck} b_c t_c \tag{4.7-35}
+$$
 
 여기서, <img src="../../assets/5ac1a85ffe72bcc3d154e6816f904423dbabda35515c509e5dd7a1820eb39889.gif" alt="KCSC image"> : 기둥면과 접한 콘크리트 부분의 폭 (mm)
 
@@ -1654,7 +1684,9 @@ $$
 
 콘크리트 슬래브에 매입된 스터드연결재 한 개의 허용내력<img src="../../assets/931c8dbad483f1b1d013d47cffc7d0474ed8b131b0ed86954df5f7c057f9281f.gif" alt="KCSC image"> 는 다음과 같이 산정한다.
 
-<img src="../../assets/24e035f005e9521e30c976cdf70e7297536602fd5a76290c6dcdc805b3259400.gif" alt="KCSC image">         (4.7-36)
+$$
+V_{sa} = 0\cdot 25 R_q A_{sc} \sqrt{f_{ck} E_c} \le 0\cdot 5 A_{sc} F_u \tag{4.7-36}
+$$
 
 여기서, <img src="../../assets/9539253e85a22486ca37c5d95ddd1e6c541cf5d914f88d7e9b05cdeeac9d0b82.gif" alt="KCSC image">: 스터드연결재의 단면적 (mm2)
 
@@ -1668,13 +1700,17 @@ $$
 
 ① 일정한 두께의 슬래브에 연결된 경우
 
-<img src="../../assets/0bf3d046e53b92c24384ac86446928ae70ddea002dd22b9a8612a4546b10929f.gif" alt="KCSC image">                         (4.7-37)
+$$
+R_q = 1\cdot 0 \tag{4.7-37}
+$$
 
 즉, 스터드연결재의 허용내력을 100% 사용하므로 감소계수는 1.0으로 한다.
 
 ② 데크플레이트의 골 방향이 강재보에 직각인 경우
 
-<img src="../../assets/e9a22b9deb3da0b13ffd505a250449ee41c34c0a45fea55c6d03bc13ae85f242.gif" alt="KCSC image">            (4.7-38)
+$$
+R_q = \frac{0\cdot 85}{\sqrt{N_r}} \frac{w_r}{h_r} \left( \frac{H_s}{h_r} - 1\cdot 0 \right) \le 1\cdot 0 \tag{4.7-38}
+$$
 
 여기서, <img src="../../assets/4c8bcb64ed2945919845be90822bc74b79935d6306cae1c114a513fe96920d26.gif" alt="KCSC image">: 데크플레이트 골 당 스터드연결재의 개수, 단 <img src="../../assets/9869f4aea0285f1f572a4d8b35200d255654a2aa41e5e501d805b9ed0f5197a5.gif" alt="KCSC image">
 
@@ -1688,7 +1724,9 @@ $$
 
 ③ 데크플레이트의 골 방향이 강재 보와 평행인 경우
 
-<img src="../../assets/b4e90d5c77c5fafbff211c647defd76ea32caa60a5001ab339195e92211bdf8e.gif" alt="KCSC image">              (4.7-39)
+$$
+R_q = 0\cdot 6 \frac{w_r}{h_r} \left( \frac{H_s}{h_r} - 1\cdot 0 \right) \le 1\cdot 0 \tag{4.7-39}
+$$
 
 다만, <img src="../../assets/f39c80e55f8c5668e8d6d9c0a41308c345223f74fa05c70213a4df4663ac7423.gif" alt="KCSC image">인 경우 <img src="../../assets/ebf7ad8412d43be2b1023e400d0c7cf178a41a268ca8b5038d07e903d030cb65.gif" alt="KCSC image">이다.
 
@@ -1700,7 +1738,9 @@ $$
 
 (3) 집중하중을 받는 점과 영(0)모멘트 점 사이에는 다음 식에 따라 산정되는 전단연결재의 소요개수<img src="../../assets/e2bc1a8d1ea0832e269ada77e2ff318f34002350e0e252a69a3332284005e758.gif" alt="KCSC image">를 배열하여야 한다.
 
-<img src="../../assets/1868f290a91af08e30c10d519fa6791ccd5d9569974f5aa61a951d4211f0aca8.gif" alt="KCSC image">                  (4.7-40)
+$$
+N_2 = \frac{N_1 \left( \frac{M\beta}{M_{\max}} - 1 \right)}{\beta - 1} \tag{4.7-40}
+$$
 
 여기서, <img src="../../assets/85eb3a4eb0d48079380c2dbf294067b66379a5af5683574dfe11af21edfd7ee8.gif" alt="KCSC image"> :  집중하중 점의 모멘트, 단 <img src="../../assets/a24321afac5cbd1292fcc8587b0cb4964754db0f8d0ffd96ba8a0d07ecb0b86c.gif" alt="KCSC image">
 
@@ -1764,7 +1804,9 @@ $$
 
 (1) 강관이 세장비가 큰 행거, 지주 또는 트러스부재 등에 사용되는 경우에는 바람에 의한 진동을 제한하기 위해 그 강관의 바깥지름은 식 (4.8-1)을 만족시켜야 한다. 단, 특별히 진동에 대한 대책을 고려한 후 그 효과를 풍동시험 등으로 확인한 경우 또는 직접 바람의 영향을 받지 않는 부재에 대해서는 예외로 한다.
 
-<img src="../../assets/c6222a3f2764f25422f767c8f1befde7713061a55ceafe36bad5d1bf5301bf95.gif" alt="KCSC image">               (4.8-1)
+$$
+d \ge \frac{l}{30} \sqrt{\frac{\delta}{t}} \text{ 단, } d \ge \frac{l}{40} \tag{4.8-1}
+$$
 
 여기서, <img src="../../assets/b50ed9e655e9b6d261986f9abbc0a9a02daf165f305010c74bd532ad72dfb08c.gif" alt="KCSC image">: 부재의 길이 또는 유효좌굴길이(m)
 
@@ -1782,7 +1824,9 @@ $$
 
 (1) 강관부재에는 전단 및 비틀림에 의한 좌굴 또는 국부적인 변형을 방지하기 위한 링보강재 또는 다이아프램을 설치하는 것을 원칙으로 하며, 그 최대간격은 바깥지름의 3배로 한다. 단, 식 (4.8-2)의 조건을 만족하는 경우에는 보강재를 생략할 수 있다.
 
-<img src="../../assets/82c99d7a80d6c723787bfd86f466851fc00dfcb712b94d3d4e6c726f2645fbab.gif" alt="KCSC image">                         (4.8-2)
+$$
+\frac{R}{t} \le 30 \tag{4.8-2}
+$$
 
 여기서, <img src="../../assets/3008b19ff37305d406ec308a216e556620e72fd7421bc0e66f33187e48987583.gif" alt="KCSC image"> : 강관의 반지름 (mm)
 
@@ -1792,7 +1836,9 @@ $$
 
 (1) 링보강재의 폭과 두께는 식 (4.8-3)을 만족해야 한다. 단, 집중하중이 작용하는 점에 대해서는 4.8.1.6의 규정에 따라야 한다.
 
-<img src="../../assets/96b98a91855a443e8354184a6233f8e591ec13a2189108f90da7ec0cbf101d84.gif" alt="KCSC image">                       (4.8-3)
+$$
+b \ge \frac{d}{20} + 70 \\ t \ge \frac{b}{17} \tag{4.8-3}
+$$
 
 여기서, <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image">: 링보강재의 폭 (mm)
 
@@ -1806,7 +1852,9 @@ $$
 
 (2) 격점부의 변형량은 식 (4.8-4)를 만족해야 한다.
 
-<img src="../../assets/a1106d1301026e13d076ca9c312a5eb62ad03ca176aea1e962c3b31b804c2314.gif" alt="KCSC image">                         (4.8-4)
+$$
+\delta \le \frac{R}{500} \tag{4.8-4}
+$$
 
 여기서, <img src="../../assets/5c85be3273f7ba048a40b81c663758cc0dd262b5a3fb0e07fdbc24e19cff64be.gif" alt="KCSC image"> : 격점부 변형량 (mm)
 
@@ -1816,11 +1864,15 @@ $$
 
 ① 지지재를 병용하는 경우(그림 4.8-1(a) 참조)
 
-<img src="../../assets/cd14091a714f068e2ed5bfffa1d236a762c7c52033b520b63ad52282af5ef21e.gif" alt="KCSC image">                   (4.8-5(a))
+$$
+\delta = 0\cdot 007 \frac{P R^3}{E I} \tag{4.8-5(a)}
+$$
 
 ② 링보강재만 사용하는 경우(그림 4.8-1(b) 참조)
 
-<img src="../../assets/14df9c1f496ed5e874a9b28be7af1b6183a90956333e29c0d40998a89e90389a.gif" alt="KCSC image">                   (4.8-5(b))
+$$
+\delta = 0\cdot 045 \frac{P R^3}{E I} \tag{4.8-5(b)}
+$$
 
 여기서, <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image"> : 작용하중 (N)
 
@@ -1834,7 +1886,9 @@ $$
 
 (4) 링보강재의 단면2차모멘트를 산출할 때 강관의 유효폭은 식 (4.8-6)에 따른다.
 
-<img src="../../assets/7ec4217e12396af2bc70e299ea4ac8334b7392ff8f0cd2f85b50e9f2ae682e6f.gif" alt="KCSC image">                     (4.8-6)
+$$
+\lambda = 0\cdot 78 \sqrt{R t} \tag{4.8-6}
+$$
 
 여기서,  <img src="../../assets/7b0943ad03863f0ce06e0163e44d30f30b63908e2123398d479c31fb0f67d461.gif" alt="KCSC image"> : 강관의 유효폭 (mm)
 
@@ -1850,7 +1904,9 @@ $$
 
 (1) 굴곡관을 사용하여 부재를 구성하는 경우에는 굴곡부의 국부응력을 검토하여야 한다. 단, 꺽임각이 식 (4.8-7)을 만족하는 경우에는 직선부재로서 설계해도 좋다.
 
-<img src="../../assets/bc783c93dd24a0454154c13641d6dfd324c27b95c3e8b3ab6be54c2061276afa.gif" alt="KCSC image">                       (4.8-7)
+$$
+\theta \le 0\cdot 04 \frac{D}{L} \tag{4.8-7}
+$$
 
 여기서, <img src="../../assets/6e70d3311b2adb2fe18603043fa12518a276a6c41329b7e320e0dd985011f41f.gif" alt="KCSC image"> : 꺽임각(radian), 원호아치의 경우 <img src="../../assets/db3bbb02a5e557e803917e55fc49ff4756699dfe91f1b3673c32594695b0898d.gif" alt="KCSC image">
 
@@ -1896,11 +1952,15 @@ $$
 
 그림 4.8-3에 표시한 <img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image"> 부재와 같이 <img src="../../assets/e716812edd75a6f5f9babdd1691079209204268808937b0a2a2ac88ab1647a17.gif" alt="KCSC image">, <img src="../../assets/7fa1292b28add24e2ad828e1a1b49df7ebb662611f0e18fdedb2c70c3157eac9.gif" alt="KCSC image">에 크기가 다른 압축력이 작용하고 트러스 면외에 지지재가 없는 경우, 부재 <img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image">의 트러스 면외에 대한 유효좌굴길이 <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">은 식 (4.8-8)에 의해 구할 수 있다.
 
-<img src="../../assets/92bbde3e9f9f3b07a49f1940b17d5ecf345e808c2fb4855c982606c22a6c53a0.gif" alt="KCSC image">                   (4.8-8)
+$$
+l = \left(0\cdot 75 + 0\cdot 25 \frac{P_2}{P_1}\right) L \tag{4.8-8}
+$$
 
 여기서, <img src="../../assets/d3aef4caf655844a991cceb0672b1a282d0f2a527c5b946b15f1f34e89794063.gif" alt="KCSC image">, <img src="../../assets/325da4a5322a5ed62947756eae2dca7a3aace8bd574a9bb96933e85309ce809f.gif" alt="KCSC image">는 부재 <img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image">의 각 격간 <img src="../../assets/e716812edd75a6f5f9babdd1691079209204268808937b0a2a2ac88ab1647a17.gif" alt="KCSC image">, <img src="../../assets/7fa1292b28add24e2ad828e1a1b49df7ebb662611f0e18fdedb2c70c3157eac9.gif" alt="KCSC image">에 작용하는 압축력이며, <img src="../../assets/8c23c0bc1fb8fffafb1cc1eed63d1c8cf7aa214ff5f14ffd2a2d66b3c89420c3.gif" alt="KCSC image">이다. 또한, 그림 4.8-4에 표시한 K트러스의 수직재 <img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image">와 같이 <img src="../../assets/e716812edd75a6f5f9babdd1691079209204268808937b0a2a2ac88ab1647a17.gif" alt="KCSC image">, <img src="../../assets/7fa1292b28add24e2ad828e1a1b49df7ebb662611f0e18fdedb2c70c3157eac9.gif" alt="KCSC image">에서 부호가 다른 축력이 작용하고 트러스 면외에 지지재가 없는 경우, 부재 <img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image">의 트러스 면외에 대한 유효좌굴길이 <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">은 식 (4.8-9)에 의해 구할 수 있다.
 
-<img src="../../assets/457c25b3cd05ce09deffc7963bf93a5226193e639e171a0c96259acf141d30e2.gif" alt="KCSC image">            (4.8-9)
+$$
+\left. \begin{array}{l} l = \left(0\cdot 75 - 0\cdot 25 \frac{P_2}{P_1}\right) L & (P_1 \geqq P_2) \\ l = 0\cdot 5 L & (P_1 < P_2) \end{array} \right\} \tag{4.8-9}
+$$
 
 단, <img src="../../assets/d3aef4caf655844a991cceb0672b1a282d0f2a527c5b946b15f1f34e89794063.gif" alt="KCSC image">은 압축력의 절대치, <img src="../../assets/325da4a5322a5ed62947756eae2dca7a3aace8bd574a9bb96933e85309ce809f.gif" alt="KCSC image">는 인장력의 절대치로 한다.  또한, 이들 식은 부재<img src="../../assets/69435cebe0ae9fb32ecfae27882a5f1b073657d4babeb58df01f2d416a7a9d33.gif" alt="KCSC image">의 단면이 일정한 경우에 적용할 수 있다.
 
@@ -1954,7 +2014,9 @@ $$
 
 ② 트러스 절점에서 현재의 복부판에 거세트플레이트를 겹쳐 붙이는 구조로서 부재 양면에 거세트플레이트를 사용하는 경우, 거세트플레이트의 두께는 강재의 종류에 관계없이 식 (4.8-10)에 의하여 계산한 값을 사용한다.
 
-<img src="../../assets/9dd65d14f2d2440ec3695a2065c4c47a30d922c7da95e178920784f59dc7f0ad.gif" alt="KCSC image">                        (4.8-10)
+$$
+t = 2\cdot 0 \frac{P}{b} \tag{4.8-10}
+$$
 
 여기서, <img src="../../assets/6d2606083267495bdcea23accbaa36a2fa273121d7eb77986f84571ae9baa90e.gif" alt="KCSC image"> : 거세트플레이트의 두께 (mm)
 
@@ -2010,9 +2072,13 @@ $$
 
 (1) 휨부재 또는 휨을 받는 박판구조물의 평판요소는 변형이나 전단지연 효과를 고려하여 유효폭을 산정하여야 한다. 플랜지의 한쪽 유효폭 λ는 휨모멘트 분포가 부재축에 따라 포물선 분포를 하는 경우는 식 (4.8-11)을 사용하고, 직선분포를 하는 경우는 식 (4.8-12)를 사용한다. 식 (4.8-11)과 식 (4.8-12)에서 <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">은 지간에 등분포하중이 재하되는 경우에 휨의 변곡점간 거리를 사용하는 것을 원칙으로 한다.
 
-<img src="../../assets/cbe6bad14ec9d62e08235939a34ca86cc284ac325580bd5f443af7c4ba5d79c4.gif" alt="KCSC image">              (4.8-11)
+$$
+\begin{aligned} \lambda &= b & (b/l \le 0.05) \\ &= (1.1 - 2(b/l))b & (0.05 < b/l < 0.30) \\ &= 0.15l & (0.30 \le b/l) \end{aligned} \tag{4.8-11}
+$$
 
-<img src="../../assets/d49d6367a4d6206a89b90b35c33a7c54ebd8e2bebffb16d98459b2537b3e06b4.gif" alt="KCSC image">   (4.8-12)
+$$
+\begin{aligned} \lambda &= b & (b/l \le 0\cdot 02) \\ &= (1\cdot 06 - 3\cdot 2(b/l) + 4\cdot 5(b/l)^2)b & (0\cdot 02 < b/l < 0\cdot 30) \\ &= 0\cdot 15l & (0\cdot 30 \le b/l) \end{aligned} \tag{4.8-12}
+$$
 
 여기서, λ  : 플랜지 또는 평판의 한쪽 유효폭 (mm)
 
@@ -2608,7 +2674,9 @@ l  : 등가 지간길이 (mm)
 
 모멘트에 의하여 말뚝에 발생하는 휨응력은 식 (4.8-13)을 만족하여야 한다.
 
-<img src="../../assets/c561e624f158ac7ae0b0d0a852a5621952e27d3ebcb0fb9502bb81aa3d45660a.gif" alt="KCSC image">                       (4.8-13)
+$$
+F_a \ge \frac{M_a}{Z} \tag{4.8-13}
+$$
 
 여기서, <img src="../../assets/ebb37ad5e15d9778b38f99a87a183d30e06ffd5611e7930ebedda3488628423f.gif" alt="KCSC image"> : 널말뚝의 허용휨응력 (MPa )
 
@@ -2654,7 +2722,9 @@ l  : 등가 지간길이 (mm)
 
 타이로드에 작용하는 장력은 다음 식에 의해 산정하며, 타이로드 인장강도와의 비율과 안전율을 이용하여 검토하여야 한다.
 
-<img src="../../assets/0ca483632ecf747fdf1a7a0f34736b2638a3c66d76a1583848b25de0a31687c9.gif" alt="KCSC image">                     (4.8-14)
+$$
+T = R_r l \sec \theta \tag{4.8-14}
+$$
 
 여기서, <img src="../../assets/81bf417b54aab3dfc97e6494a1a439436b02d070656aad5ec48761ca927bac86.gif" alt="KCSC image"> : 타이로드의 장력 (N)
 
@@ -2668,7 +2738,9 @@ l  : 등가 지간길이 (mm)
 
 ① 띠장의 최대 휨모멘트는 다음 식과 같다.
 
-<img src="../../assets/af8b2b7bacaa6bc4c800c31da4241ce005ca9c8e131839db97f88bb32ee00242.gif" alt="KCSC image">                       (4.8-15)
+$$
+M = T \frac{l}{10} \tag{4.8-15}
+$$
 
 여기서, <img src="../../assets/ed22a31319fbe8c7b0d344da875974dcc95eab08b689ae3956699458eb0f5d38.gif" alt="KCSC image"> : 띠장의 최대 휨모멘트 (N·mm)
 

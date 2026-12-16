@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{aligned} \\lambda &= b & (b/l \\le 0\\cdot 02) \\\\ &= (1\\cdot 06 - 3\\cdot 2(b/l) + 4\\cdot 5(b/l)^2)b & (0\\cdot 02 < b/l < 0\\cdot 30) \\\\ &= 0\\cdot 15l & (0\\cdot 30 \\le b/l) \\end{aligned}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left. \\begin{array}{l} l = \\left(0\\cdot 75 - 0\\cdot 25 \\frac{P_2}{P_1}\\right) L & (P_1 \\geqq P_2) \\\\ l = 0\\cdot 5 L & (P_1 < P_2) \\end{array} \\right\\}"
+}
