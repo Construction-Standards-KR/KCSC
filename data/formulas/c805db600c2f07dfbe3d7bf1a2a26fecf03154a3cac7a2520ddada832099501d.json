@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_x = \\left[ \\frac{\\delta_{max}}{1.2 \\delta_{avg}} \\right]^2"
+}
