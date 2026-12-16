@@ -66,7 +66,7 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a"> : 전단경간, 즉 구조물에서 하중점과 받침부 사이의 거리, mm
+·$`a`$ : 전단경간, 즉 구조물에서 하중점과 받침부 사이의 거리, mm
 
 ·$`b`$ : 부재의 두께, mm
 
@@ -78,7 +78,7 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·<img src="../../assets/d7edf72db191fcfb37a51554be44903f3e39879026606930da0f9338943602d9.gif" alt="A  _{si}"> : 스트럿과 교차하는 <img src="../../assets/370c7abea06444a573e2af3b63cc861fce983e5d8cfe70a1f8c30c8ec92d3833.gif" alt="i">번째 수직방향 또는 수평방향 철근의 단면적, mm2
 
-·<img src="../../assets/6906b4f0d16326f5486d782ac2e589e631a34fb1dd053081f13c94faf7ab2ee7.gif" alt="A  _{st}"> : 철근타이의 단면적, mm2
+·$`A_{st}`$ : 철근타이의 단면적, mm2
 
 ·<img src="../../assets/5e03f05ade473e2f73a381086b9b77eadace64c2a91354e3321e1a472f1505d1.gif" alt="A &#x27; _{s} "> : 철근스트럿의 단면적, mm2
 
@@ -124,9 +124,9 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·<img src="../../assets/890dff487c9d12299c5a70df809d103284e6048312e80981dc1c12eff120d14b.gif" alt="DELTA f  _{p}"> : 계수축력에 의한 긴장재의 응력 증가분, MPa
 
-·<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda "> : 경량콘크리트계수(KDS 14 20 10(4.4) 참조)
+·$`\lambda`$ : 경량콘크리트계수(KDS 14 20 10(4.4) 참조)
 
-·<img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi   "> : 강도감소계수
+·$`\phi`$ : 강도감소계수
 
 ·<img src="../../assets/e98ec2825d2896803e4b4f3949d54c5b34905c59bb4afb8d57f650408bc47b8a.gif" alt="phi   _{c}"> : 스트럿의 강도감소계수로 0.75
 
@@ -200,7 +200,7 @@ $$
 
 ① 전 길이에 걸쳐 스트럿의 단면적이 일정할 경우         1.0
 
-② 스트럿 길이 중앙부의 단면적이 스트럿 양단의 단면적보다 큰 병모양인 스트럿의 경우 4.2.3의 철근 배치에 관한 규정을 만족할 때 <img src="../../assets/07f1d2c5b870ab8f9f7314fcf43f5955dc5772aed9c159ffe4ced92d698726e9.gif" alt="beta   _{s}">=0.75이며, 그렇지 못할 때 <img src="../../assets/07f1d2c5b870ab8f9f7314fcf43f5955dc5772aed9c159ffe4ced92d698726e9.gif" alt="beta   _{s}">=0.60<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda ">이다. 여기서, <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda ">는 KDS 14 20 10(4.4)에 따른다.
+② 스트럿 길이 중앙부의 단면적이 스트럿 양단의 단면적보다 큰 병모양인 스트럿의 경우 4.2.3의 철근 배치에 관한 규정을 만족할 때 <img src="../../assets/07f1d2c5b870ab8f9f7314fcf43f5955dc5772aed9c159ffe4ced92d698726e9.gif" alt="beta   _{s}">=0.75이며, 그렇지 못할 때 <img src="../../assets/07f1d2c5b870ab8f9f7314fcf43f5955dc5772aed9c159ffe4ced92d698726e9.gif" alt="beta   _{s}">=0.60$`\lambda`$이다. 여기서, $`\lambda`$는 KDS 14 20 10(4.4)에 따른다.
 
 ③ 인장요소 또는 콘크리트 구조 부재의 인장플랜지 콘크리트의
 

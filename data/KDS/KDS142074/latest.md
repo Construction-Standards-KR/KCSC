@@ -82,7 +82,7 @@ captured_blocks_sha256: "a6d8f7dc3ea2944d77c57395aff48fab105869370bc824a1a27bb51
 
 ·<img src="../../assets/fb6539c90823ede79794b51e28b08d4caa1a238414997c6543927c5ed70d5eea.gif" alt="q  _{u}"> : 지반의 극한지지력
 
-·<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda "> : 세장비
+·$`\lambda`$ : 세장비
 
 ·<img src="../../assets/938b7d6009b0cc9a3d9b98775b17381c54ac84f9f379c013f6750adccfba744f.gif" alt="f_t"> : 계수하중에 의한 접합부에 유발된 콘크리트의 인장응력, MPa
 
@@ -96,9 +96,9 @@ captured_blocks_sha256: "a6d8f7dc3ea2944d77c57395aff48fab105869370bc824a1a27bb51
 
 ·<img src="../../assets/f08229e4d752cace852e7267c9c18d7ad83c4633ddd33dd7bf5e224aca58c96f.gif" alt="l  _{d}"> : 정착길이, mm
 
-·<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda"> : 경량콘크리트계수(KDS 14 20 10(4.4) 참조)
+·$`\lambda`$ : 경량콘크리트계수(KDS 14 20 10(4.4) 참조)
 
-·<img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi"> : 강도감소계수
+·$`\phi`$ : 강도감소계수
 
 ## 2. 조사 및 계획
 
@@ -220,7 +220,7 @@ $$
 
 ① 2힌지 또는 3힌지 아치의 경우는 아치 경간
 
-② 고정아치의 경우는 아치 경간<img src="../../assets/9238548ea4bda4190445d2d677bb1473dd3b897234c92f1c52af7603edf39420.gif" alt="+">2<img src="../../assets/8b9b49ae4e5451cb3d90554923bf98eddc33196a6e02860c3d8a7fb935abec9e.gif" alt="TIMES">최하단 아치 리브 깊이<img src="../../assets/8b9b49ae4e5451cb3d90554923bf98eddc33196a6e02860c3d8a7fb935abec9e.gif" alt="TIMES"><img src="../../assets/da3205fd28caddfca759ed0ac8ce9119ce4f71f1ad4503b8fd77c5dff5e0b760.gif" alt="cos theta "> (<img src="../../assets/b0bfc0197cb9945fe72c36b2c790437d296838ff79d73ee5898d484002d9c67b.gif" alt="theta ">는 받침부에서 아치 축선의 경사각)
+② 고정아치의 경우는 아치 경간<img src="../../assets/9238548ea4bda4190445d2d677bb1473dd3b897234c92f1c52af7603edf39420.gif" alt="+">2<img src="../../assets/8b9b49ae4e5451cb3d90554923bf98eddc33196a6e02860c3d8a7fb935abec9e.gif" alt="TIMES">최하단 아치 리브 깊이<img src="../../assets/8b9b49ae4e5451cb3d90554923bf98eddc33196a6e02860c3d8a7fb935abec9e.gif" alt="TIMES"><img src="../../assets/da3205fd28caddfca759ed0ac8ce9119ce4f71f1ad4503b8fd77c5dff5e0b760.gif" alt="cos theta "> ($`\theta`$는 받침부에서 아치 축선의 경사각)
 
 <table><caption>표 4.2-1 계수 <img src="../../assets/17570995aca6443783ac54f412767c14873d75102a97a15621a63d1336773993.gif" alt="bold delta "></caption><tbody><tr> <td> <img src="../../assets/c72b4f6c01d75f9932349dd31c2163fe7bdf82d549ff6ee0f5dc693959cea815.gif" alt="bold {h/l"> </td> <td> 0.1 </td> <td> 0.15 </td> <td> 0.2 </td> <td> 0.25 </td> <td> 0.3 </td> <td> 0.35 </td> <td> 0.4 </td> <td> 0.45 </td> <td> 0.5 </td></tr><tr> <td> 고정 </td> <td> 0.360 </td> <td> 0.375 </td> <td> 0.396 </td> <td> 0.422 </td> <td> 0.453 </td> <td> 0.495 </td> <td> 0.544 </td> <td> 0.596 </td> <td> 0.648 </td></tr><tr> <td> 1힌지 </td> <td> 0.484 </td> <td> 0.498 </td> <td> 0.514 </td> <td> 0.536 </td> <td> 0.562 </td> <td> 0.591 </td> <td> 0.623 </td> <td> 0.662 </td> <td> 0.706 </td></tr><tr> <td> 2힌지 </td> <td> 0.524 </td> <td> 0.553 </td> <td> 0.594 </td> <td> 0.647 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.915 </td> <td> 1.059 </td></tr><tr> <td> 3힌지 </td> <td> 0.591 </td> <td> 0.610 </td> <td> 0.635 </td> <td> 0.670 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.956 </td> <td> 1.059 </td></tr><tr> <td colspan="10">주) <img src="../../assets/e5ebdd41b54e09925519ef1c0adb4745a6103fe12bf6d02ec15299b38ae3439d.gif" alt="h/l">는 아치 경간(<img src="../../assets/8019d0e3faf55b8f684e16ff7e92e322f0d6cb5f00cf5c54df2fb3ed20519cae.gif" alt="l">)에 대한 높이(<img src="../../assets/2ca8fedaee83d804423aa96f31552578d522d3924618b430c420b5f071555cb6.gif" alt="h">)의 비 </td></tr></tbody></table>
 
@@ -228,11 +228,11 @@ $$
 
 (1)아치 리브를 설계할 때는 응력 검토뿐만 아니라 면내 및 면외방향의 좌굴에 대한 안정성을 아래 규정에 따라 확인하여야 한다.
 
-① <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">≤20인 경우 좌굴 검토는 필요하지 않다.
+① $`\lambda`$≤20인 경우 좌굴 검토는 필요하지 않다.
 
-② 20＜<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">≤70인 경우 유한변형에 의한 영향을 편심하중에 의한 휨모멘트로 치환하여 발생하는 휨모멘트에 더하여 단면의 계수휨모멘트에 대한 안정성을 검토하여야 한다.
+② 20＜$`\lambda`$≤70인 경우 유한변형에 의한 영향을 편심하중에 의한 휨모멘트로 치환하여 발생하는 휨모멘트에 더하여 단면의 계수휨모멘트에 대한 안정성을 검토하여야 한다.
 
-③ 70＜<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">≤200인 경우 유한변형에 의한 영향에 더하여 철근콘크리트 부재 재료의 비선형성에 의한 영향을 고려하여 좌굴에 대한 안정성을 검토하여야 한다.
+③ 70＜$`\lambda`$≤200인 경우 유한변형에 의한 영향에 더하여 철근콘크리트 부재 재료의 비선형성에 의한 영향을 고려하여 좌굴에 대한 안정성을 검토하여야 한다.
 
 ④ <img src="../../assets/a2ec98525683a224e7c04b4deea600d172c5df3d2e6867ac60b1fff388839c97.gif" alt="lambda &gt; 200">인 경우 아치구조물로서 적합하지 않다.
 
@@ -356,7 +356,7 @@ $$
 
 (1)쉘 보강철근은 내면의 막력에 의한 인장응력과 휨모멘트 및 비틀림모멘트에 의한 인장응력에 저항하고, 건조수축과 온도에 의한 균열을 억제하기 위하여 쉘의 경계부나 하중 작용 부위 또는 개구부에 대하여 보강하여야 한다.
 
-(2)인장철근은 쉘의 모든 부분에 걸쳐 두 방향 이상으로 배치하여야 하며, 임의의 방향에 대한 저항력은 그 방향의 내력 성분 이상이어야 한다. 대안으로 슬래브에 있어서 막응력에 대한 철근량은 축인장력과 막의 임의의 수직방향으로 전단력을 전달하기 위하여 요구되는 전단-마찰에 의한 인장력을 합한 값에 저항할 수 있는 양이어야 한다. 가정된 마찰계수는 1.0<img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">를 초과하지 않아야 하며, <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">는 KDS 14 20 10(4.3.4)에 따른다.
+(2)인장철근은 쉘의 모든 부분에 걸쳐 두 방향 이상으로 배치하여야 하며, 임의의 방향에 대한 저항력은 그 방향의 내력 성분 이상이어야 한다. 대안으로 슬래브에 있어서 막응력에 대한 철근량은 축인장력과 막의 임의의 수직방향으로 전단력을 전달하기 위하여 요구되는 전단-마찰에 의한 인장력을 합한 값에 저항할 수 있는 양이어야 한다. 가정된 마찰계수는 1.0$`\lambda`$를 초과하지 않아야 하며, $`\lambda`$는 KDS 14 20 10(4.3.4)에 따른다.
 
 (3)2개의 서로 직각인 방향에서 측정된 임의 단면에서 쉘 철근의 단면적은 KDS 14 20 50(4.6)에 규정된 슬래브의 수축·온도철근보다 작지 않아야 한다.
 

@@ -80,7 +80,7 @@ $$
 
 ##### 4.1.4.2 저항계수
 
-극한한계상태에 대한 저항계수 <img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="KCSC image">는 다음 값을 취한다.
+극한한계상태에 대한 저항계수 $`\phi`$는 다음 값을 취한다.
 
 휨에 대해                                           <img src="../../assets/af6cc268107a86279bcf3f9b5819871ba1eb9ae01b29d40fd781816da63ea770.gif" alt="KCSC image">
 

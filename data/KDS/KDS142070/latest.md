@@ -138,7 +138,7 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 ·<img src="../../assets/142fbd51ddb3d1e13312598764aaf12a7da37d006ee39f0107e1391d792ec90e.gif" alt="y"> : 단면의 직사각형 부분 중 장변의 치수
 
-·<img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a"> : 의 양측 또는 한 측에 인접하여 있는 슬래브 판의 중심선에 의해 구획된 폭으로 이루어진 슬래브의 휨강성에 대한 보의 휨강성의 비 ＝<img src="../../assets/0f47dcf2154e61e7fbe5b21ac5450a9d736dbd3b71aaf8f3d85bb496a0655f38.gif" alt="E_cb `I_b`/E_cs` I_s">
+·$`a`$ : 의 양측 또는 한 측에 인접하여 있는 슬래브 판의 중심선에 의해 구획된 폭으로 이루어진 슬래브의 휨강성에 대한 보의 휨강성의 비 ＝<img src="../../assets/0f47dcf2154e61e7fbe5b21ac5450a9d736dbd3b71aaf8f3d85bb496a0655f38.gif" alt="E_cb `I_b`/E_cs` I_s">
 
 ·<img src="../../assets/000174df8cccfa309f06b68ce551e744c2bb722e410343ecf8657858d587ee5f.gif" alt="alpha_1"> : <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l  _{1}"> 방향의 $`\alpha`$
 
@@ -152,7 +152,7 @@ T형 또는 L형 단면은 여러 개의 직사각형으로 나누어 각 부분
 
 ·<img src="../../assets/adf9c0c9ed9471998529508eacefac0ae6d595b107825dc5dd6d8a6235137050.gif" alt="rho_b"> : 균형철근비
 
-·<img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi"> : 강도감소계수
+·$`\phi`$ : 강도감소계수
 
 ## 2. 조사 및 계획
 

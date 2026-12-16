@@ -748,7 +748,7 @@ $$
 
 <img src="../../assets/68ae9c3412b3bf79a36d88586947c39cf9333c7028f324385465e757e2140278.gif" alt="rm h  _{2}"> :  지하수면에서 측압을 구하려는 위치까지의 깊이 (m)
 
-<img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi "> :  흙의 내부마찰각 (°)
+$`\phi`$ :  흙의 내부마찰각 (°)
 
 (라) 연암층 이상의 암반층에 굴착 시공된 박스구조물에 작용하는 측압에 대해서는 지반조사 및 지질구조 조사 결과에 나타난 절리 및 단층 등의 불연속면의 방향성 및 경사각 등을 고려한 암반 비탈면 안전성 분석을 시행하여 암반의 자립여부를 판단, 토압의 증․감 여부를 고려할 수 있다.
 
@@ -798,7 +798,7 @@ $$
 
 여기서, $`t`$  : 박스 구조물의 상부 슬래브에 작용하는 온도변화
 
-<img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a    ">  : 매설깊이(m)에 따른 저감률 <img src="../../assets/cf2e8dee0fe10c44255e5b375c4f70b6aee3cdd733e2714e3f975b2dde3635b3.gif" alt="a~=~1~-~h_0    "> (<img src="../../assets/52897a3632eb75dae6ad4111edffb0cc92926aed36f91f19d3e0da620b2c3e9d.gif" alt="h_0    "> : 매설깊이)
+$`a`$  : 매설깊이(m)에 따른 저감률 <img src="../../assets/cf2e8dee0fe10c44255e5b375c4f70b6aee3cdd733e2714e3f975b2dde3635b3.gif" alt="a~=~1~-~h_0    "> (<img src="../../assets/52897a3632eb75dae6ad4111edffb0cc92926aed36f91f19d3e0da620b2c3e9d.gif" alt="h_0    "> : 매설깊이)
 
 <img src="../../assets/80befc732140c182f10617ad9130b2b79213623509094857844741359d92532a.gif" alt="t_0    "> : 지표면에서의 기본온도 변화
 

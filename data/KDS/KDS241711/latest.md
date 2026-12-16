@@ -446,7 +446,7 @@ $$
 
 지간 내의 힌지 : 인접하는 양측 기둥 또는 교각의 평균높이
 
-<img src="../../assets/b0bfc0197cb9945fe72c36b2c790437d296838ff79d73ee5898d484002d9c67b.gif" alt="theta ">: 받침선과 교축직각방향의 사잇각(˚)
+$`\theta`$: 받침선과 교축직각방향의 사잇각(˚)
 
 (4) 단경간교와 지진구역II에 위치하는 내진II등급교를 제외한 모든 교량의 설계지진변위는 4.2.3에        규정된 값과 4.2.8에 규정된 값 중 큰 값으로 한다.
 
@@ -830,7 +830,7 @@ $$
 
 여기서, <img src="../../assets/8270e5e306932dbab685d95596f09c4ff546911ba581dc95f682f8c024569b3b.gif" alt="rho_{s} `">= <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}">를 기준으로 결정된 콘크리트 심부 부피에 대한 나선철근 체적비
 
-<img src="../../assets/b66a53001d49c2843c21133a15307bed87507dd68b177871ac2bc7cf1f480a58.gif" alt="A  _{sp}">= 나선철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+$`A_{sp}`$= 나선철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}"> = 나선철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
@@ -868,9 +868,9 @@ $$
 A_{sh} = 0.12 a h_c \frac{f_{ck}}{f_{yh}} \tag{4.6-8}
 $$
 
-여기서, <img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a"> = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
+여기서, $`a`$ = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
-<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 <img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a">이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축   모두에 대하여 별도로 계산하여야 한다.
+<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 $`a`$이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축   모두에 대하여 별도로 계산하여야 한다.
 
 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
@@ -1108,7 +1108,7 @@ $$
 
 여기서, $`\rho_s`$ = <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}">를 기준으로 결정된 콘크리트 심부 부피에 대한 나선철근 체적비
 
-<img src="../../assets/b66a53001d49c2843c21133a15307bed87507dd68b177871ac2bc7cf1f480a58.gif" alt="A  _{sp}">= 나선철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+$`A_{sp}`$= 나선철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}"> = 나선철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
@@ -1152,9 +1152,9 @@ $$
 A_{sh} = 0.9 a h_c \left( 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \right) \tag{4.6-19}
 $$
 
-여기서,      <img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a"> = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
+여기서,      $`a`$ = 띠철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
 
-<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 <img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a">이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산하여야 한다.
+<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}">= 수직간격이 $`a`$이고, 심부의 단면치수가 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">). 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산하여야 한다.
 
 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">= 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rmmm">)
 
@@ -1202,7 +1202,7 @@ $$
 
 여기서, $`A_v`$ = 전단철근으로 작용하는 띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
-<img src="../../assets/b66a53001d49c2843c21133a15307bed87507dd68b177871ac2bc7cf1f480a58.gif" alt="A  _{sp}"> = 나선철근 또는 원형 후프띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+$`A_{sp}`$ = 나선철근 또는 원형 후프띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/baf0f3c6c0cee7843461e6567987d617dd7e36168274c60b6399fb2562bfac15.gif" alt="A  _{ct}"> = 원형단면에 배근되는 보강띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 

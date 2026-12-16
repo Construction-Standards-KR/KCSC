@@ -70,53 +70,53 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/0a0410d15692205c5001993ebd90646d62efa3f2c50bf8c6f7e7a84e0ba82a5b.gif" alt="a"> : 4.1.1(8)①에서 정의된 등가직사각형 응력블록의 깊이
+·$`a`$ : 4.1.1(8)①에서 정의된 등가직사각형 응력블록의 깊이
 
-·<img src="../../assets/41960875bf4d352f0c46be766de7060e35513df02a694a9f70d102a2f874e50e.gif" alt="A_ch"> : 나선철근의 바깥선을 지름으로 하여 측정된 나선철근 기둥의 심부 단면적, mm2
+·$`A_{ch}`$ : 나선철근의 바깥선을 지름으로 하여 측정된 나선철근 기둥의 심부 단면적, mm2
 
 ·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
 ·$`A_s`$ : 휨부재의 인장철근량, mm2
 
-·<img src="../../assets/de50cdb0d29df0f91c76753dfe61b5224135f730830683ca104cde8aab602c0e.gif" alt="A_{ s,` min}"> : 최소 휨철근량, mm2, 4.2.2 참조
+·$`A_{s,\min}`$ : 최소 휨철근량, mm2, 4.2.2 참조
 
-·<img src="../../assets/0f7d734b891c19d10843161fa41ab130eccc616f0017443c667a80961d54dc22.gif" alt="A _{shl}"> : 긴 변 방향으로 배치된 사각형 횡구속 띠철근의 총 단면적, mm2
+·$`A_{shi}`$ : 긴 변 방향으로 배치된 사각형 횡구속 띠철근의 총 단면적, mm2
 
-·<img src="../../assets/f454d2e65361350827eaf21a7ec5fc8eccded6c63a31180c464af3e96268b21a.gif" alt="A _{shs}"> : 짧은 변 방향으로 배치된 사각형 횡구속 띠철근의 총 단면적, mm2
+·$`A_{shs}`$ : 짧은 변 방향으로 배치된 사각형 횡구속 띠철근의 총 단면적, mm2
 
-·<img src="../../assets/b66a53001d49c2843c21133a15307bed87507dd68b177871ac2bc7cf1f480a58.gif" alt="A _{sp}"> : 원형단면의 횡구속 철근 한 개의 단면적, mm2
+·$`A_{sp}`$ : 원형단면의 횡구속 철근 한 개의 단면적, mm2
 
-·<img src="../../assets/6906b4f0d16326f5486d782ac2e589e631a34fb1dd053081f13c94faf7ab2ee7.gif" alt="A_st"> : 종방향 철근(철근 또는 구조용 형강)의 전체 단면적, mm2
+·$`A_{st}`$ : 종방향 철근(철근 또는 구조용 형강)의 전체 단면적, mm2
 
-·<img src="../../assets/ee2bc20af241b383fb8adda5c5c42172b65adc71fe787a3cf916307fd97f0e25.gif" alt="A_1"> : 재하면적
+·$`\mathcal{A}_1`$ : 재하면적
 
-·<img src="../../assets/0f3fc01d3474098b82d6514aac9372ccfe92b09942824d9459e6db0e525d56a8.gif" alt="A_2"> : 상부의 재하면적으로부터 수직 1, 수평 2의 비율로 측면 경사를 취하여, 받침부 내부에 완전히 포함된 가장 큰 피라미드, 원뿔 또는 경사진 쐐기모양의 하부 면적, 4.7(1) 참조
+·$`\mathcal{A}_2`$ : 상부의 재하면적으로부터 수직 1, 수평 2의 비율로 측면 경사를 취하여, 받침부 내부에 완전히 포함된 가장 큰 피라미드, 원뿔 또는 경사진 쐐기모양의 하부 면적, 4.7(1) 참조
 
 ·$`b`$ : 부재의 압축면의 유효폭, mm
 
-·<img src="../../assets/1bc492ea35855247acc47867bdedac257519ca407b35bcc660df2f514ec38669.gif" alt="b _{c`max}"> : 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 큰 값, mm
+·$`b_{c\max}`$ : 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 큰 값, mm
 
-·<img src="../../assets/8beec0dae23e966b36a7cb45426267d6092c5253712be9506bf8d96f542a83d8.gif" alt="b _{c`min}"> : 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 작은 값, mm
+·$`b_{c\min}`$ : 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 작은 값, mm
 
-·<img src="../../assets/aec25d002f7460cb54a154f18ea9fe99b300e477bc304026564aba0e21963b09.gif" alt="b _{cl}"> : 사각형 단면의 긴 변 길이, mm
+·$`b_{ci}`$ : 사각형 단면의 긴 변 길이, mm
 
-·<img src="../../assets/a210f4d77fb84ba1f2e31dda1dfe44c919d3f8699c00b9aad36bd01cd1df7e30.gif" alt="b _{cs}"> : 사각형 단면의 짧은 변 길이, mm
+·$`b_{cs}`$ : 사각형 단면의 짧은 변 길이, mm
 
-·<img src="../../assets/bacc55f1b69cf73a569e37b120e123c633bd8ada20d9670ff1820ec868588d4f.gif" alt="b _{i}"> : 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격, mm
+·$`b_j`$ : 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격, mm
 
 ·$`b_w`$ : 부재의 복부 폭, mm
 
-·<img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c"> : 압축연단에서 중립축까지 거리, mm
+·$`c`$ : 압축연단에서 중립축까지 거리, mm
 
-·<img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c_c"> : 피복 두께, mm
+·$`c_c`$ : 피복 두께, mm
 
-·<img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C_m"> : 실제 휨모멘트도를 등가 균일 분포 휨모멘트도로 치환하는데 관련된 계수
+·$`c_m`$ : 실제 휨모멘트도를 등가 균일 분포 휨모멘트도로 치환하는데 관련된 계수
 
 ·$`d'`$ : 유효깊이, mm
 
-·<img src="../../assets/9cfb615200565bcbb531757da403d18cfbc3c00a59fc9325e3e46d4d8361054f.gif" alt="d _{c}"> : 원형 단면의 횡구속 철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수, mm
+·$`d_c`$ : 원형 단면의 횡구속 철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수, mm
 
-·<img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e_min">  : 최소 편심, mm. 식 (4.4-11) 참조
+·$`e_{\min}`$  : 최소 편심, mm. 식 (4.4-11) 참조
 
 ·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E_c"> : 콘크리트의 탄성계수, MPa
 
@@ -230,7 +230,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/e7c658b85d2090c060a7e9fd9ada3df3791b20b6d2e7279871a119967edf0cf4.gif" alt="varepsilon_t"> : 최외단 인장철근 또는 최외단 긴장재의 순인장변형률
 
-·<img src="../../assets/f6694e27bcaf8521047bd0712734c39da67828191c2b6f475027bb45b0a2fda1.gif" alt="eta "> : 콘크리트 등가 직사각형 압축응력블록의 크기를 나타내는 계수
+·$`\eta`$ : 콘크리트 등가 직사각형 압축응력블록의 크기를 나타내는 계수
 
 ·<img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa _cr"> : 철근 간격을 통한 균열 검증에서 철근의 노출 조건을 고려한 계수
 
@@ -242,7 +242,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/d088627c3a1d2cfff0be1f12adabe39f910a77a9140e011eef0ee13e470fe4b9.gif" alt="rho  _{rs}"> : 짧은 변 방향으로 계산한 사각형 횡구속 띠철근의 체적비
 
-·<img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi"> : 강도감소계수
+·$`\phi`$ : 강도감소계수
 
 ## 2. 조사 및 계획
 
@@ -300,7 +300,7 @@ $$
 
 단, 콘크리트의 압축강도가 90MPa을 초과하는 경우에는 성능실험을 통한 조사연구에 의하여 이 값들을 선정하고 근거를 명시하여야 한다.
 
-③ 포물선-직선 형상의 응력-변형률 관계에 의하여 콘크리트에 작용하는 압축응력의 평균값은 <img src="../../assets/911e4e49e51a02f75071eb24c196d926d647b2da425c444c9e0bdfa85d41f95d.gif" alt="alpha (0.85f  _{ck} )">로, 압축연단으로부터 합력의 작용위치는 중립축 깊이 <img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c">와 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="beta ">의 곱으로 나타내며, 응력분포의 각 변수 및 계수는 표 4.1-1의 값을 적용한다.
+③ 포물선-직선 형상의 응력-변형률 관계에 의하여 콘크리트에 작용하는 압축응력의 평균값은 <img src="../../assets/911e4e49e51a02f75071eb24c196d926d647b2da425c444c9e0bdfa85d41f95d.gif" alt="alpha (0.85f  _{ck} )">로, 압축연단으로부터 합력의 작용위치는 중립축 깊이 $`c`$와 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="beta ">의 곱으로 나타내며, 응력분포의 각 변수 및 계수는 표 4.1-1의 값을 적용한다.
 
 <table><caption>표 4.1-1 응력분포의 변수 및 계수 값</caption><tbody><tr> <td> <img src="../../assets/ff5e1534fbf77b4a8f347e5fbda0d097c9c7822ee80bd13c1cfa3a87225a4b8a.gif" alt="f  _{ck}">(MPa) </td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td> <img src="../../assets/bc0d54a564f83d23f992cb1198c96e0dc1a9673b623b9dffb67e6a2f533f68fa.gif" alt="n"> </td> <td> 2.0 </td> <td> 1.92 </td> <td> 1.50 </td> <td> 1.29 </td> <td> 1.22 </td> <td> 1.20 </td></tr><tr> <td> <img src="../../assets/bded2fa138576513eb3b22ca8d46722dd65201e92e7aafcccb97911c0123e978.gif" alt="varepsilon  _{co}"> </td> <td> 0.002 </td> <td> 0.0021 </td> <td> 0.0022 </td> <td> 0.0023 </td> <td> 0.0024 </td> <td> 0.0025 </td></tr><tr> <td> <img src="../../assets/175bc645a409790e47bf6099fed34d8c9d97904900332cc000b237f918f0db10.gif" alt="varepsilon  _{cu} "> </td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td> <img src="../../assets/ac4ce881a74aa2bdc95b38cb288527665ed90fc003eb4a264565cfd159235d4e.gif" alt="alpha "> </td> <td> 0.80 </td> <td> 0.78 </td> <td> 0.72 </td> <td> 0.67 </td> <td> 0.63 </td> <td> 0.59 </td></tr><tr> <td> <img src="../../assets/96074f07a55d68177896167a117bce8fcc9131aa2d05bf5684a678090df14762.gif" alt="beta"> </td> <td> 0.40 </td> <td> 0.40 </td> <td> 0.38 </td> <td> 0.37 </td> <td> 0.36 </td> <td> 0.35 </td></tr></tbody></table>
 
@@ -308,9 +308,9 @@ $$
 
 ① 단면의 가장자리와 최대 압축변형률이 일어나는 연단부터 <img src="../../assets/97f3b593ce4537f52667f1abee03d9b43fb822d0b5a25f4692cf43f222480470.gif" alt="a= beta   _{1} c"> 거리에 있고 중립축과 평행한 직선에 의해 이루어지는 등가 압축영역에 <img src="../../assets/5cf5994dc8598188b8a721db352ea7b2e6be2b840e9b163403057b724fca7360.gif" alt="eta  LEFT ( 0.85f _{ck} RIGHT )">인 콘크리트 응력이 등분포하는 것으로 가정한다.
 
-② 최대 변형률이 발생하는 압축연단에서 중립축까지 거리 <img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c">는 중립축에 대해 직각방향으로 측정한 것으로 한다.
+② 최대 변형률이 발생하는 압축연단에서 중립축까지 거리 $`c`$는 중립축에 대해 직각방향으로 측정한 것으로 한다.
 
-③ 계수 <img src="../../assets/f6694e27bcaf8521047bd0712734c39da67828191c2b6f475027bb45b0a2fda1.gif" alt="eta ">와 <img src="../../assets/25ec9c6d6123c2f029fd54c4169650dc2cd3de8b09aa0ae0e37457f0bc5fbc34.gif" alt="beta_1">은 표 4.1-2의 값을 적용한다.
+③ 계수 $`\eta`$와 <img src="../../assets/25ec9c6d6123c2f029fd54c4169650dc2cd3de8b09aa0ae0e37457f0bc5fbc34.gif" alt="beta_1">은 표 4.1-2의 값을 적용한다.
 
 <table><caption>표 4.1-2 등가직사각형 응력분포 변수 값</caption><tbody><tr> <td> <img src="../../assets/ff5e1534fbf77b4a8f347e5fbda0d097c9c7822ee80bd13c1cfa3a87225a4b8a.gif" alt="f  _{ck}">(MPa) </td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td> <img src="../../assets/175bc645a409790e47bf6099fed34d8c9d97904900332cc000b237f918f0db10.gif" alt="varepsilon  _{cu} "> </td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td> <img src="../../assets/05fa355e25df7864ef42ac1aca892bfe365dced40723c42763263dbb194c2e1b.gif" alt="eta"> </td> <td> 1.00 </td> <td> 0.97 </td> <td> 0.95 </td> <td> 0.91 </td> <td> 0.87 </td> <td> 0.84 </td></tr><tr> <td> <img src="../../assets/8cd83f01153403bd41a4f57f2807c869bcd1ad7548211d850ecf9aefcec21b10.gif" alt="beta_1"> </td> <td> 0.80 </td> <td> 0.80 </td> <td> 0.76 </td> <td> 0.74 </td> <td> 0.72 </td> <td> 0.70 </td></tr></tbody></table>
 
@@ -368,7 +368,7 @@ $$
 \rho_{ss} = \frac{A_{shs}}{s b_{cl}} \tag{4.1-15}
 $$
 
-<img src="../../assets/bacc55f1b69cf73a569e37b120e123c633bd8ada20d9670ff1820ec868588d4f.gif" alt="b  _{i}">는 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격으로, 식 (4.1-12)의 <img src="../../assets/ccbb89a706ac45c61861c43d46873145a5193f64900aa9498592d59fb24a08d4.gif" alt="SIGMA `b  _{i} ^{``2}">에는 단면 둘레의 변을 따라 존재하는 모든 <img src="../../assets/bacc55f1b69cf73a569e37b120e123c633bd8ada20d9670ff1820ec868588d4f.gif" alt="b  _{i}">를 계산에 포함한다.
+$`b_j`$는 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격으로, 식 (4.1-12)의 <img src="../../assets/ccbb89a706ac45c61861c43d46873145a5193f64900aa9498592d59fb24a08d4.gif" alt="SIGMA `b  _{i} ^{``2}">에는 단면 둘레의 변을 따라 존재하는 모든 $`b_j`$를 계산에 포함한다.
 
 #### 4.1.2 일반 원칙
 
@@ -446,11 +446,11 @@ $$
 s = 300 \left( \frac{\kappa_{cr}}{f_s} \right) \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 $`s`$로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 $`f_{\bar{u}}`$의 2/3를 근사적으로 사용할 수 있다.
+여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. $`c_c`$는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 $`s`$로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 $`f_{\bar{u}}`$의 2/3를 근사적으로 사용할 수 있다.
 
 (5)T형보의 플랜지가 인장을 받는 경우에는 휨인장철근을 KDS 14 20 10(4.3.10) 에서 정의된 유효플랜지폭이나 경간의 1/10의 폭 중에서 작은 폭에 걸쳐서 분포시켜야 한다. 만일 유효플랜지폭이 경간의 1/10을 넘는 경우에는 종방향 철근을 플랜지 바깥부분에 추가로 배치하여야 한다.
 
-(6)보나 장선의 깊이 $`\hbar`$가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 $`s`$는 상기 (4)에 따라 결정하며, 여기서 <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
+(6)보나 장선의 깊이 $`\hbar`$가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 $`s`$는 상기 (4)에 따라 결정하며, 여기서 $`c_c`$는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
 
 #### 4.2.4 깊은보의 설계
 
@@ -610,13 +610,13 @@ $$
 
 (5)유효길이계수 <img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="k">는 1.0을 사용할 수 있다.
 
-(6)식 (4.4-5)에서 기둥의 양단 사이에 횡방향 하중이 작용하지 않는 부재에 대한 <img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C  _{m}">은 다음 값을 사용하여야 한다.
+(6)식 (4.4-5)에서 기둥의 양단 사이에 횡방향 하중이 작용하지 않는 부재에 대한 $`c_m`$은 다음 값을 사용하여야 한다.
 
 $$
 C_{m} = 0.6 + 0.4 \frac{M_{1}}{M_{2}} \tag{4.4-9}
 $$
 
-여기서, <img src="../../assets/f86b3fe16c72f22c68854bee119bfc075516c1a4b873016f9bd44441cc97ccbd.gif" alt="M  _{1} `/`M  _{2}">는 기둥이 단일 곡률로 변형될 때는 양(＋)의 값을 취하고, 기둥의 양단 사이에 횡하중이 있는 경우에는 <img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C  _{m}">을 1.0으로 취하여야 한다.
+여기서, <img src="../../assets/f86b3fe16c72f22c68854bee119bfc075516c1a4b873016f9bd44441cc97ccbd.gif" alt="M  _{1} `/`M  _{2}">는 기둥이 단일 곡률로 변형될 때는 양(＋)의 값을 취하고, 기둥의 양단 사이에 횡하중이 있는 경우에는 $`c_m`$을 1.0으로 취하여야 한다.
 
 (7)식 (4.4-4)의 계수휨모멘트 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">는 각 주축에 대하여 다음 값 이상으로 하여야 한다.
 
@@ -628,7 +628,7 @@ $$
 e_{\min} = 15 + 0.03 h \tag{4.4-11}
 $$
 
-여기서, 15와 $`\hbar`$는 mm단위이다. 그러나 <img src="../../assets/e9679dbd4ad9ed918837f9eb4ac71d16641303c128e6854391d8572a1af5e419.gif" alt="M _{2,`min}">이 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">보다 큰 부재에 대해서 식 (4.4-9)의 <img src="../../assets/8fb51587cfaa652501c7ad281f885442113fb38dede2dac1a07fdf4d4c4b43f2.gif" alt="C  _{m}">값은 1.0으로 취하거나 계산된 단부 휨모멘트 <img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="M  _{1}">과 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">의 비를 이용하여 구하여야 한다.
+여기서, 15와 $`\hbar`$는 mm단위이다. 그러나 <img src="../../assets/e9679dbd4ad9ed918837f9eb4ac71d16641303c128e6854391d8572a1af5e419.gif" alt="M _{2,`min}">이 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">보다 큰 부재에 대해서 식 (4.4-9)의 $`c_m`$값은 1.0으로 취하거나 계산된 단부 휨모멘트 <img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="M  _{1}">과 <img src="../../assets/1a1b838bce8bb04ec25b91199b7a5f50420d5f9652f95277df89f31f8ef30a27.gif" alt="M  _{2}">의 비를 이용하여 구하여야 한다.
 
 #### 4.4.7 비횡구속 골조 압축부재의 확대휨모멘트
 
@@ -704,7 +704,7 @@ $$
 
 #### 1.2 기호
 
-·<img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e_min"> : 최소 편심, mm. 부록 식 (3-5) 참조
+·$`e_{\min}`$ : 최소 편심, mm. 부록 식 (3-5) 참조
 
 ·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
@@ -802,7 +802,7 @@ $$
 
 ③ 프리스트레스트를 가한 압축부재는 단면의 변형률이 KDS 14 20 20(4.1.1)에 규정된 콘크리트의 변형률 <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}">에 도달하였을 때 강재의 변형률에 해당하는 응력과 콘크리트의 응력으로 설계축강도를 결정하여야 한다. 이때의 강재와 콘크리트의 응력은 부록 2.2(1)에 정의된 재료계수를 적용한 응력을 사용하여야 하며, 강재의 응력은 프리스트레스를 고려하여 결정하여야 한다. 단, 콘크리트의 크리프 영향을 고려하고자 할 때에는  <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}"> 대신 증가된 변형률 한계를 적용하여 설계축강도를 결정할 수 있다.
 
-(2) 편심 없이 축력이 작용하는 압축부재도 단면의 각 주축에 대하여 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">의 최소편심으로 계수축력이 작용하는 것으로 가정하여, 다음 부록 식 (3-4)에 따라 결정된 최소 계수휨모멘트 <img src="../../assets/41189e717512a2c52d435a1836b6474afb84fc2fb9fe13be95e84469bd1f7514.gif" alt="M _{u,min} ">가 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P _{u} ">와 함께 작용하는 휨압축부재로 설계하여야 한다. 최소편심 <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">는 단면의 각 주축에 대하여 다음 부록 식 (3-5)에 따라 결정하여야 한다. 여기서 $`\hbar`$는 단면의 각 주축에 대한 부재의 전체두께로서, <img src="../../assets/01d6a6536bfc7ccefc25f30e39c03f1268a951a8152c5e8a49d940add28148d0.gif" alt="e _{min}">, 15, $`\hbar`$는 모두 mm 단위이다.
+(2) 편심 없이 축력이 작용하는 압축부재도 단면의 각 주축에 대하여 $`e_{\min}`$의 최소편심으로 계수축력이 작용하는 것으로 가정하여, 다음 부록 식 (3-4)에 따라 결정된 최소 계수휨모멘트 <img src="../../assets/41189e717512a2c52d435a1836b6474afb84fc2fb9fe13be95e84469bd1f7514.gif" alt="M _{u,min} ">가 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P _{u} ">와 함께 작용하는 휨압축부재로 설계하여야 한다. 최소편심 $`e_{\min}`$는 단면의 각 주축에 대하여 다음 부록 식 (3-5)에 따라 결정하여야 한다. 여기서 $`\hbar`$는 단면의 각 주축에 대한 부재의 전체두께로서, $`e_{\min}`$, 15, $`\hbar`$는 모두 mm 단위이다.
 
 $$
 M_{u,\min} = P_u e_{\min} \tag{3-4}
