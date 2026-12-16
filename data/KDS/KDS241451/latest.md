@@ -5048,7 +5048,9 @@ $$
 
 <img src="../../assets/4af6f02d8551db37b1a0ea8009b405dd3da83286859fc8a85ecd31669d9a5bb3.gif" alt="KCSC image">(MPa)                  (3.4-2)
 
-<img src="../../assets/30967fb60642dde78b62109741b17161cef7e0c218d738d85f8e1f39c605c5f5.gif" alt="KCSC image">                 (3.4-3)
+$$
+N_c = 6 \left[ 1 + 0.2 \left( \frac{Z}{D} \right) \right] \le 9 \tag{3.4-3}
+$$
 
 여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> = 말뚝의 지름(mm)
 
@@ -5068,13 +5070,19 @@ $$
 
 ① 사질토에 설치된 현장타설말뚝의 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> 방법에 의한 공칭지지력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구하며, 단위는 MPa이다.
 
-<img src="../../assets/31e029eae226112b65a7de85c668c456ea9bf8f6718fa1975c318dadaee47655.gif" alt="KCSC image">           (3.4-4)
+$$
+0.25 \le \beta \le 1.2 \text{ 일 때, } q_s = \beta \sigma_v' \le 0.19 \tag{3.4-4}
+$$
 
 사질토 지반에서,
 
-<img src="../../assets/73cffccea566b77c1d003352d4196185d3327180c2d71b0a6ce9727f47e428fb.gif" alt="KCSC image">         (3.4-4a)
+$$
+N_{60} \ge 15 \text{ 이면, } \beta = 1.5 - (7.7 \times 10^{-3} \sqrt{z}) \tag{3.4-4a}
+$$
 
-<img src="../../assets/87a9b0b4a5f7795aabbbd9724c6215dd37fabbdc924ea114fcd9acfa09fc320b.gif" alt="KCSC image">      (3.4-4b)
+$$
+N_{60} < 15 \text{ 이면, } \beta = \frac{N_{60}}{15} (1.5 - 7.7 \times 10^{-3} \sqrt{z}) \tag{3.4-4b}
+$$
 
 여기서, <img src="../../assets/63dcc577c6d2e217a4ae7196b84a64aad7d409e5ce59b308bb298c1397ec4c54.gif" alt="KCSC image"> = 대상층 중간에서 연직유효응력(MPa)
        <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image">  = 하중전이계수(무차원)
@@ -5085,7 +5093,9 @@ $$
 
 ③ 자갈질 모래층이나 자갈층에 대해서는 <img src="../../assets/b11295104d37ca0d5bb69c65f7a742e4f554e3516edf9704f63468becae5414d.gif" alt="KCSC image">이 15 이상이라면 다음 식 (3.4-4c)를 적용하며, 그 외의 경우에는 식 (3.4-4b)를 사용한다.
 
-<img src="../../assets/ece268d9ecd58130168ae40eca36f4616c4c0b9940bf874c9caf6f4b73f5c468.gif" alt="KCSC image">                  (3.4-4c)
+$$
+\beta = 2.0 - 0.00082(z)^{0.75} \tag{3.4-4c}
+$$
 
 ④ 영구적인 케이싱을 사용하는 경우에는 케이싱의 종류와 길이, 설치 방법을 고려하여 주면마찰력 값을 적정하게 수정하거나 무시하여야 한다.
 
@@ -5093,7 +5103,9 @@ $$
 
 ① 사질토에 설치한 현장타설말뚝의 공칭 선단지지력 <img src="../../assets/627e72492d258aa35589e8f207987f325b38fca7995e171d9b631854546e91e5.gif" alt="KCSC image">는 O'Neill과 Reese(1999) 방법에 따라 다음과 같이 구하며, 단위는 MPa이다.
 
-<img src="../../assets/e604f9696054a98c9948cce5b7391e23a1af9fb2b720698a354819d3ebd56594.gif" alt="KCSC image">               (3.4-5)
+$$
+0.057 N_{60} \le 50 \text{ 일 때, } q_p = 1.2 N_{60} \tag{3.4-5}
+$$
 
 여기서, N60 = 설계구역 지층의 평균 N값으로서, 해머 효율에 대해서만 보정한 값
 
@@ -5101,7 +5113,9 @@ $$
 
 ③ <img src="../../assets/b11295104d37ca0d5bb69c65f7a742e4f554e3516edf9704f63468becae5414d.gif" alt="KCSC image"> 값이 50보다 큰 지층에 대해서는 중간지반(intermediated geomaterial)으로 간주하여 다음 식으로 선단지지력을 산정한다. 단위는 MPa이다.
 
-<img src="../../assets/3b7c0dbc820cac5ce823145966bbe36b29b5a732dbbc05049e592947995e022d.gif" alt="KCSC image">                 (3.4-6)
+$$
+q_p = 0.59 \left[ N_{60} \left( \frac{p_a}{\sigma_v'} \right) \right]^{0.5} \sigma_v' \tag{3.4-6}
+$$
 
 여기서, <img src="../../assets/21454e63e8110fd6b6d432e904fdb2ede2268645c28c3dad99acc626355543a4.gif" alt="KCSC image"> = 대상층 중간에서 연직유효응력 (MPa)
 
@@ -5127,7 +5141,9 @@ $$
 
 암반에 근입된 현장타설말뚝의 주면마찰력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 Horvath와 Kenney(1979) 방법에 따른 다음 식으로 구하며, 단위는 MPa이다.
 
-<img src="../../assets/ca1e2cce46b2a9cafd45a628a7516f0755a281ee68830b0cdac8d989587bd48f.gif" alt="KCSC image">           (3.4-7)
+$$
+q_s = 0.65 \alpha_E p_a \left( \frac{q_u}{p_a} \right)^{0.5} < 7.8 p_a \left( \frac{f_c'}{p_a} \right)^{0.5} \tag{3.4-7}
+$$
 
 여기서, <img src="../../assets/2a1c786322f21bd3d6e813d90a82d04ef04d32c4bb40841bf3a7279becd12e13.gif" alt="KCSC image"> = 암의 일축압축강도(MPa)
 
@@ -5187,11 +5203,15 @@ $$
 
 ① 말뚝 선단 아래로 말뚝 지름(폭)의 2배 깊이까지 암반이 신선한 상태이거나 압축성 물질 없이 절리가 닫혀있는 경우, 그리고 암반 근입부(소켓)의 길이가 말뚝 지름(폭)의 1.5배 폭 이상일 경우
 
-<img src="../../assets/eac23a049f0b11a6d3134cb9b3185693fdd4c91785dfb1a8f2a1b221b3b339be.gif" alt="KCSC image">                         (3.4-8)
+$$
+q_p = 2.5 q_u \tag{3.4-8}
+$$
 
 ② 말뚝 선단 아래로 말뚝 지름(폭)의 2배 깊이까지 암반이 여러 방향의 절리를 갖는 경우
 
-<img src="../../assets/2831e0e28708b2174c2a7c0ef41c7f0b09b51b1160414f661e88432e8a7cafe7.gif" alt="KCSC image">                 (3.4-9)
+$$
+q_p = [ \sqrt{s} + \sqrt{(m \sqrt{s} + s)} ] q_u \tag{3.4-9}
+$$
 
 여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">, <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 파쇄암반 정수(표 3.4-2)
 
@@ -5392,11 +5412,15 @@ CSIR 등급: RMR=3</td>
 
 ② 점성토에서 확대선단부를 가진 현장타설말뚝에 대해 감가된 인발저항력은 아래와 같이 산정된다.
 
-<img src="../../assets/2b669266e3c1bddb86f7f0c3598c4a708d72cb2249ecae82d1634799a63a2103.gif" alt="KCSC image">                  (3.4-10)
+$$
+Q_R = \phi Q_n = \phi_s Q_{s,bell} \tag{3.4-10}
+$$
 
 여기서,
 
-<img src="../../assets/3f5e138ae43b2620541c4ab021068d588717b3125e12b605b3222e10bc6ee06d.gif" alt="KCSC image">                     (3.4-11)
+$$
+Q_{s,bell} = q_{s,bell} A_u \tag{3.4-11}
+$$
 
 여기서, <img src="../../assets/0e1de252a79aa84bd52b15230237f998c9be0b1f895aa6e45e0793b050df88f9.gif" alt="KCSC image"> = <img src="../../assets/aa5272986a62ec94ffd9487397a67dd0065efb9886cce0a9ff1716a39ca17941.gif" alt="KCSC image">
 
@@ -5580,7 +5604,9 @@ b  : 선로 직각방향에 대한 열차하중의 분포폭(m)
 
 수직응력은 그림 3.5-1에 나타낸 바와 같이 유효 저판 면적에 일정하게 분포하는 압력으로 가정하여 계산한다. 수직응력은 다음 식으로 계산한다.
 
-<img src="../../assets/0b757c88e1d47ea539b3bab82623b40e8d500e096dc530c4d01732dad964178e.gif" alt="KCSC image">                        (3.5-1)
+$$
+\sigma_v = \frac{\Sigma V}{B - 2e} \tag{3.5-1}
+$$
 
 여기서, <img src="../../assets/7a8366bc9b14fb05d17ae31ecc2573e10a2dbc6e535a384c4c3ffeaafe873582.gif" alt="KCSC image"> = 수직력의 합, 다른 변수들은 그림 3.5-1에 정의되어 있다.
 
@@ -5588,15 +5614,23 @@ b  : 선로 직각방향에 대한 열차하중의 분포폭(m)
 
 수직응력은 그림 3.5-2에 나타낸 바와 같이 유효 저판면적에 선형 분포하는 압력으로 가정하여 계산한다. 만일 합력이 저판의 중앙부 1/3 범위에 있을 경우에는,
 
-<img src="../../assets/f7e9974e6398eab0fe11298a0fd23daee7f07e1832e3c72ea18525669da2eafe.gif" alt="KCSC image">                   (3.5-2)
+$$
+\sigma_{v\ \text{max}} = \frac{\Sigma V}{B} \left(1 + 6 \frac{e}{B}\right) \tag{3.5-2}
+$$
 
-<img src="../../assets/67324ca9e8f5de4c5900ac0767e3dc4d7d0f6cca9b89f16f8742b20bf0689697.gif" alt="KCSC image">                   (3.5-3)
+$$
+\sigma_{v\ \text{min}} = \frac{\Sigma V}{B} \left(1 - 6 \frac{e}{B}\right) \tag{3.5-3}
+$$
 
 여기서, 변수들은 그림 3.5-2에 정의되어 있다. 만일 합력이 저판의 중앙부 1/3 범위를 벗어날 경우에는,
 
-<img src="../../assets/3cdb3405a43963b5b600c0224c381d5403210ab48bf2f28b2c99fe03d948d856.gif" alt="KCSC image">                   (3.5-4)
+$$
+\sigma_{v\ \text{max}} = \frac{2 \Sigma V}{3[(B/2) - e]} \tag{3.5-4}
+$$
 
-<img src="../../assets/4b264e39e2c697d636ba93fd0a7b2aad2af17175348bbd52bb203ff8ba341293.gif" alt="KCSC image">                         (3.5-5)
+$$
+\sigma_{v\ \text{min}} = 0 \tag{3.5-5}
+$$
 
 여기서, 변수들은 그림 3.5-2에 정의되어 있다.
 
@@ -5746,7 +5780,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 (1) 프리스트레스트 앵커(prestressed anchor)는 암반 또는 토사 내 정착길이에서 인발력에 견디도록 설계해야 한다. 저항계수를 고려한 토사 또는 암반에 설치된 앵커의 인발저항력, <img src="../../assets/c950da6b75c2752dd24ab67c6176bc9c785cfba0a59bd599196d7a38de579772.gif" alt="KCSC image">은 다음 식으로 계산한다.
 
-<img src="../../assets/0653a253963f40d168f9a874afa9f7786acf0fad930597577be9262b52be90fe.gif" alt="KCSC image">                    (3.8-1)
+$$
+Q_R = \phi Q_n = \phi \pi d \tau_n L_b \tag{3.8-1}
+$$
 
 여기서, <img src="../../assets/9b32cb9618daf1546436b43ce5a9cf7e6ea31c46d98d8b56a05796889dfbe5da.gif" alt="KCSC image"> = 앵커 인발저항력 저항계수
 
@@ -5946,7 +5982,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 ① 최대 보강재 하중은 간편법을 이용하여 계산한다. 즉, 보강재에 작용하는 연직토압에 횡방향 토압계수를 곱하고, 이를 보강재 영향 면적에 적용함으로써 보강재 하중을 얻을 수 있다. 보강재 하중의 계산에 널리 사용되는 다른 설계 방법들도 소유주나 승인기관의 재량으로 사용할 수 있다. 단 설계자가 채택한 방법에 대한 저항계수를 적절하게 개발한 경우에 한한다. 각 보강재에서 하중계수를 고려한 횡방향 압력 <img src="../../assets/c53a7fdeaafdf8429e2c6ad2c5c87c0eb4f1a97722d5d3fcac43064b9111d0b4.gif" alt="KCSC image">는 다음과 같이 결정된다.
 
-<img src="../../assets/5c4472cea347e3cdfc09e88f33b6b62f77b52b755300cb54eed6df7949da8115.gif" alt="KCSC image">                    (3.9-1)
+$$
+\sigma_H = \gamma_P (\sigma_v k_r + \Delta \sigma_H) \tag{3.9-1}
+$$
 
 여기서, <img src="../../assets/477117b138ec06551246cabcab14450bfc4b5eaba43dafbf3db0576f8da15729.gif" alt="KCSC image"> = KDS 24 12 11(표 4.1-2)의 연직 토압 <img src="../../assets/fc8b63145299a6b0e9961235b811637b7f60e58c8a2d004f5b9c748631a490bd.gif" alt="KCSC image">에 대한 하중계수
 
@@ -5968,7 +6006,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 횡토압계수 <img src="../../assets/bcb5d8d7633184f74ce705628a2b05644c6e9d3b6e62ac993e410f8f8f1ecffb.gif" alt="KCSC image">은 벽체와의 마찰이 없다는 가정 하에(<img src="../../assets/e72e1fe2a0c61f8767b52d1ce390bdeccbb23417be795a0c2f7d3830e7cea648.gif" alt="KCSC image">), 주동토압계수 <img src="../../assets/fa98c7377f965a805b86ea801405edfd2673653f09f21865d3486a677d91a1cd.gif" alt="KCSC image">를 사용하여 구한다. <img src="../../assets/c41d84d02124f2ce9ce97911d295d10fdaf8c08e121f96b3e19482cf491e0740.gif" alt="KCSC image">는 그림 3.9-6에 따라 결정된다. 하중계수를 고려한 단위 폭에 작용하는 보강재 최대하중 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">는 다음과 같다.
 
-<img src="../../assets/ec8f3286afdba774dcff1360422b321c433120148e17e17e389e882f180036f1.gif" alt="KCSC image">                        (3.9-2)
+$$
+T_{\text{max}} = \sigma_H S_v \tag{3.9-2}
+$$
 
 여기서, <img src="../../assets/c53a7fdeaafdf8429e2c6ad2c5c87c0eb4f1a97722d5d3fcac43064b9111d0b4.gif" alt="KCSC image"> = 하중계수를 고려한 보강재에 작용하는 횡방향 압력(MPa)
 
@@ -6008,7 +6048,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 ② 유효 인발 길이는 다음 식을 이용하여 결정된다.
 
-<img src="../../assets/067f42e665b7e171d9910eae52a810d4fc84bdbd8607994b65c97868c14e24b0.gif" alt="KCSC image">                      (3.9-3)
+$$
+L_e \ge \frac{T_{\text{max}}}{\phi F^* \sigma_v CR_c} \tag{3.9-3}
+$$
 
 여기서, <img src="../../assets/e7bbdf0f1a026adc643a0636ccde4cf07bdcc82cf8059ac20f51230486f70db7.gif" alt="KCSC image"> = 저항영역 보강재 길이(mm)
 
@@ -6074,7 +6116,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 최대 응력 영역에서
 
-<img src="../../assets/73bf8dc8328126a24f9fb3694bc0128c1a6b284761057e0ac41294fee177326f.gif" alt="KCSC image">                       (3.9-4)
+$$
+T_{\text{max}} \le \phi T_{al} R_c \tag{3.9-4}
+$$
 
 여기서, <img src="../../assets/0c8d03aeac71a20c8a81fac6169e3f5526acf6f682964795628de890ea27c5df.gif" alt="KCSC image"> = 식 (3.9-2)에서 결정된 보강재에 작용하는 하중계수를 고려한 설계하중(N/mm)
 
@@ -6088,7 +6132,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 벽체 전면부와 접합부에서
 
-<img src="../../assets/3bfb91920aabc1694473b62fe2fbda6f57cdaa7e3754015dc2356436e4785458.gif" alt="KCSC image">                        (3.9-5)
+$$
+T_0 \le \phi T_{ac} R_c \tag{3.9-5}
+$$
 
 여기서, <img src="../../assets/cf5f2904a218ca8c10d199031fc7d9d0033902f005837bea32fef01f3e505d1b.gif" alt="KCSC image"> = 3.9.6.2에서 명시된 보강재/전면판 접합부에서 하중계수를 고려한 설계하중(N/mm)
 
@@ -6118,7 +6164,9 @@ KDS 24 12 21(4.8)의 규정을 따른다. 전면판 뒤쪽으로 벽체 저면�
 
 가. 강재 보강재와 접합부에 대한 구조적 설계는 보강재 두께 <img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">를 결정하는 것으로 이루어진다.
 
-<img src="../../assets/3b931c8bca490770e48d0a020d7774cca7890e8db93324e5484acdf13c66de1c.gif" alt="KCSC image">                        (3.9-6)
+$$
+\bar{E}_c = \bar{E}_n - \bar{E}_s \tag{3.9-6}
+$$
 
 여기서, <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image"> = 그림 3.9-9의 설계 수명 종료 시 금속 보강재 두께(mm)
 
@@ -6283,7 +6331,9 @@ GRI 테스트 방법 GG7</td>
 
 보강재의 공칭인장저항력은 항복응력과 부식에 의한 손실(그림 3.9-9) 이후의 강재 보강재의 단면의 곱으로 구한다. 부식에 의해 발생하는 강 단면의 손실에 대한 규정은 3.9.6.4(2)①에 제시되어 있다. 보강재의 인장 저항력은 다음과 같다.
 
-<img src="../../assets/cca3ef7585f81126e50a4b51cf83af831cb479c87db90a15bcacc734aeac1bc4.gif" alt="KCSC image">                        (3.9-7)
+$$
+T_{al} = \frac{A_c F_y}{b} \tag{3.9-7}
+$$
 
 여기서, <img src="../../assets/d1035159de7994a9ac26ab20d8cfa75e120017719d152ab82e1272bcb35f0e6e.gif" alt="KCSC image"> = 공칭장기 보강재 설계강도(N/mm)
 
@@ -6297,7 +6347,9 @@ GRI 테스트 방법 GG7</td>
 
 가. 보강재의 공칭 인장 저항력은 다음과 같이 결정된다.
 
-<img src="../../assets/1dccfb3fd5d6116e987cf592eb60058a02b8744d0e7d123ee74d988643f85895.gif" alt="KCSC image">                         (3.9-8)
+$$
+T_{al} = \frac{T_{ult}}{RF} \tag{3.9-8}
+$$
 
 여기서, <img src="../../assets/1ca2ffe0979e01204f0e00e256a5a8265509a107a846e7c1529b0d2d4e718462.gif" alt="KCSC image">  (3.9-9)
 
@@ -6361,7 +6413,9 @@ GRI 테스트 방법 GG7</td>
 
 가. 콘크리트 전면판에 근입된 연결부위는 규정 KDS 24 14 21(4.5.3)에 의하여 설계한다. 보강재의 단위 폭 당 하중에 대한 공칭 장기 토목섬유 보강재의 연결강도 <img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">는 다음과 같다．
 
-<img src="../../assets/7ba86b4ee3a47719335888ba5fdcff00224f39b0207e91387488a740690652e4.gif" alt="KCSC image">                    (3.9-10)
+$$
+T_{ac} = \frac{T_{ult} \times CR_{cr}}{RF_D} \tag{3.9-10}
+$$
 
 여기서, <img src="../../assets/04d07fed0cea22eeddec30771d270fa423950a8835c34ab99820babf8463ac0c.gif" alt="KCSC image"> = 특정 구속압에서 전면판과 보강재 사이의 보강재 단위 폭 당 공칭 장기연결 설계강도(N/mm)
 
@@ -6405,9 +6459,13 @@ GRI 테스트 방법 GG7</td>
 
 (3) 보강재의 파단에 대한 설계 시, 교통장벽 충돌하중은 순간적으로 가해지기 때문에 토목섬유 보강재는 식 (3.9-11) 및 식 (3.9-12)와 같은 정적 및 일시적(충격) 하중 요소를 견디도록 설계해야 한다.
 
-<img src="../../assets/00cceb0f0e0aae2a7ff7465fc56b62a6e7bf0979ddf12e740f13d11cbe4fb457.gif" alt="KCSC image">                     (3.9-11)
+$$
+S_{rs} \ge \frac{T_{max} RF}{\phi R_c} \tag{3.9-11}
+$$
 
-<img src="../../assets/81486f3f7a8ed93530b61ff7aaee025d3598168147a82093b558fc0a3c37953d.gif" alt="KCSC image">                   (3.9-12)
+$$
+\Delta\sigma_H S_v \le \frac{\phi S_{rt} R_c}{RF_{ID} RF_D} \tag{3.9-12}
+$$
 
 여기서, <img src="../../assets/e012cc24e9ba3b6fa86c34252e146a6a4af201cd16f7206100bd0f520816b9fd.gif" alt="KCSC image"> = 규정 3.9.9.1에 따른 보강재 인접 영향영역의 교통방벽 충돌응력(MPa)
 
@@ -6461,7 +6519,9 @@ GRI 테스트 방법 GG7</td>
 
 (1) 보강토 옹벽의 교대는 3.5.2에서 3.5.5에 제시된 규정에 따라 형상을 결정한다. 교대 기초 아래의 보강토 옹벽은 기초의 압력에 의한 추가 하중과 받침부(bridge seat)에 작용하는 수평 하중을 옹벽 배면 토압에 부가하여 설계한다. 기초의 하중은 3.9.9.1에서 기술된 것처럼 분포한다. 임의의 보강재 위치에서 보강재에 작용하는 하중계수를 고려한 수평력, <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">는 다음과 같다.
 
-<img src="../../assets/812675d6c868b2432421da797546c773c0671be3e5b390afd8b0b01c3f9f43b3.gif" alt="KCSC image">                     (3.9-13)
+$$
+T_{max} = \sigma_{Hmax} S_v \tag{3.9-13}
+$$
 
 여기서, <img src="../../assets/436d32756de090f3ef4608d2215f5a797bd4d312c38ac5777d1558d22ba9c015.gif" alt="KCSC image"> = 식 (3.9-14)에 의해 정의된 i번째 층의 하중계수를 고려한 수평응력(MPa)
 
@@ -6469,7 +6529,9 @@ GRI 테스트 방법 GG7</td>
 
 (2) 3.9.9.1에 제시된 것처럼 보강된 교대의 수평응력은 다음과 같이 중첩에 의해 구한다.
 
-<img src="../../assets/167c9fcedc2ff18517df74da1d7bba36e9b29493cf6d5ccc680c8b30fe44aff2.gif" alt="KCSC image">             (3.9-14)
+$$
+\sigma_{Hmax} = \gamma_p (\sigma_v k_r + \Delta\sigma_v k_r + \Delta\sigma_H) \tag{3.9-14}
+$$
 
 여기서, <img src="../../assets/ee9d05036e27c407cf58e611a5c26612570fb1451eb043dee465590e60cf5800.gif" alt="KCSC image"> = 수직 토압에 대한 하중계수
 
@@ -6551,7 +6613,9 @@ GRI 테스트 방법 GG7</td>
 
 (2) 모듈 내부의 설계압력은 각 모듈에서 동일해야 하며, 아래에서 계산되는 값보다 작지 않아야 한다.
 
-<img src="../../assets/a6a81b4226ba5243bb355a88dd0550860352aa9e2c08c9361a02ff26986287e9.gif" alt="KCSC image">                 (3.10-1)
+$$
+P_b = \gamma_D g \gamma_s b \times 10^{-9} \tag{3.10-1}
+$$
 
 여기서, <img src="../../assets/a080bb91caf3feda1130e86bbdc6ade98f2bc734a24ed621c8af8ce96403d190.gif" alt="KCSC image"> = 모듈 내부의 설계압력(MPa)
 

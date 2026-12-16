@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "0.25 \\le \\beta \\le 1.2 \\text{ 일 때, } q_s = \\beta \\sigma_v' \\le 0.19"
+}
