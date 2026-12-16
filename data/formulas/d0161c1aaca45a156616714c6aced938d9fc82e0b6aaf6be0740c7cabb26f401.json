@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{P_u}{\\phi_c P_n} + \\frac{C_{mx}M_{ux}}{\\phi_b M_{nx}\\alpha_{nx}} + \\frac{C_{my}M_{uy}}{\\phi_b M_{ny}\\alpha_{ny}} \\le 1.0"
+}

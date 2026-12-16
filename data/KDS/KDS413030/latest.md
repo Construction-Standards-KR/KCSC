@@ -1490,7 +1490,9 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 (1) 각 구조부재와 접합부의 설계강도는 하중저항계수설계법의 하중조합에 근거하여 산정된 소요강도 이상이어야 한다.
 
-<img src="../../assets/1ad720cf489507861a9a037647915290a7ba69a6f3b65f5fcd0dd980c4c71b58.gif" alt="KCSC image">                         (1.6-1)
+$$
+R_u \le \phi R_n \tag{1.6-1}
+$$
 
 여기서, <img src="../../assets/6cce7fd6ffddc6db063305ac49200c9ad01da356fa276b0b4f3ffa6ef2e8caaf.gif" alt="KCSC image">：소요강도
 
@@ -1774,7 +1776,9 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 다. 식 3.4-1에 의한 계산
 
-<img src="../../assets/4ac8d7e3dfa51f2da73c807523b43dc55282e7302793f40f02a48be4fb9afe74.gif" alt="KCSC image">                  (3.4-1)
+$$
+F_{ya} = C F_{yc} + (1 - C) F_{yf} \le F_{uv} \tag{3.4-1}
+$$
 
 여기서, <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image"> : 압축부재 총단면 또는 휨재의 플랜지 총단면의 평균항복강도
 
@@ -1792,7 +1796,9 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 <img src="../../assets/cb7c55cba82ac692ba55d4cd326e24c55fffd74cc63a1ad63d2ab62bb9cdd2a6.gif" alt="KCSC image">: 단면의 요소두께
 
-<img src="../../assets/11f0e284615c4e709f6835f01301a35021285cbb5b91cd83fb02352fb8f2c18f.gif" alt="KCSC image">         (3.4-4)
+$$
+m = 0.192 (F_{uv} / F_{yv}) - 0.068 \tag{3.4-4}
+$$
 
 <img src="../../assets/0fb3ad7a7b6d6eb791d6331f02cd7bed6690b6dfe5032c19cfe22f5b007caa89.gif" alt="KCSC image">: 3.4 또는 4.9.2.3(3)에 정의된 원강재의 인장강도
 
@@ -1852,7 +1858,9 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 ㉮ 가상하중은 모든 층레벨에서 횡하중 형태로 가한다. 아래 ㉰항의 경우를 제외하면 가상하중은 다른 횡하중에 추가하며 모든 하중조합에 적용한다. 가상하중의 크기는 다음과 같다.
 
-<img src="../../assets/d7466a5ae9b75c722d71a868d642bdcbd2756e1b90a96a18454b43c78eb19688.gif" alt="KCSC image">                       (4.1-1)
+$$
+N_i = (1 / 240) Y_i \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/52f9fdd5f52e2a0de39d1842ff20f49036bc5848019b592e2557bc08401ec35e.gif" alt="KCSC image">: <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">층에 적용된 가상하중
 
@@ -1874,7 +1882,9 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 ㉮ <img src="../../assets/60e1b658fa16ba3b6e11d8c8a41952286f7517b8d57940b84bdbc4bee1833072.gif" alt="KCSC image">의 경우
 
-<img src="../../assets/6499e7d31d6bbffaf32590107849ed64f90a8efbc68db59541f321504073a205.gif" alt="KCSC image">                          (4.1-2)
+$$
+\tau_b = 1.0 \tag{4.1-2}
+$$
 
 ㉯ <img src="../../assets/eef53bda9acda7612062d6e79de5d98c1250839354c98f60fbcfdca0cb6dbb34.gif" alt="KCSC image">의 경우
 
@@ -1886,7 +1896,9 @@ $$
 
 <img src="../../assets/683bd8e43a7d3115e1699c5b724a850e03b0b7c5557a115d3aec3714bbaa9fef.gif" alt="KCSC image"> : 부재의 축방향 항복강도
 
-<img src="../../assets/c2cbd141826638b068c37fdcd69f49ace7e9bc5184f173bef945fa0f96406971.gif" alt="KCSC image">                                      (4.1-4)
+$$
+= F_y A_g \tag{4.1-4}
+$$
 
 여기서, <img src="../../assets/02301a5f15df78adf84556dca9167aac0899a132ac193249f3d6ca6f6e5fbbd3.gif" alt="KCSC image">: 항복강도
 
@@ -1948,7 +1960,9 @@ $$
 
 P-δ 효과에 의한 증폭계수 <img src="../../assets/51715690dc3de543411c7b29d2d13d1b0f3dd05e0064181b7bb4089340ce70a0.gif" alt="KCSC image">은 식 4.1-7에 의해 산정한다. 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">는 반복해석에 의해 산정하거나, <img src="../../assets/57c56044ff88c1e8fecdcbddee8adff614570f30294d6fb88c8f563927faf6c8.gif" alt="KCSC image">로 할 수 있다.
 
-<img src="../../assets/0b4b613f1ded18b58a7a30a8cc980b2bdf4f66960abfdf0e6e593ab64ef1bba2.gif" alt="KCSC image">                        (4.1-7)
+$$
+B_1 = C_m / (1 - P_u / P_{e1}) \ge 1.0 \tag{4.1-7}
+$$
 
 여기서, <img src="../../assets/c76f25b3cda14c8f2b07c074287f8e2547f95c625806fc6d6234776ce4d8b18f.gif" alt="KCSC image"> : 골조의 횡변형이 없다는 가정 하에 다음에 의해 산정한 계수
 
@@ -1966,7 +1980,9 @@ $$
 
 다. <img src="../../assets/169e5c34ed6d09ead7ea14b5325d5032098a193507d4ea94017c140fc96b32d4.gif" alt="KCSC image">는 휨평면에서 부재의 탄성임계좌굴강도이며, 부재의 양단부에서 횡변형이 없다는 조건하에 산정한다.
 
-<img src="../../assets/1a3e242c9315271e606ded1dd5786690c8a37391ec02dc6295a04010a9b2acad.gif" alt="KCSC image">                     (4.1-9)
+$$
+P_{e1} = \pi^2 E I / (K_1 L)^2 \tag{4.1-9}
+$$
 
 여기서 <img src="../../assets/2dda7549f281b985d96b970348185cc948df459e191a67c3db47d0874671966b.gif" alt="KCSC image"> :  4.1.1.2(1)③에 의해 수정된 휨평면에서 대한 휨강성
 
@@ -1978,11 +1994,17 @@ $$
 
 각층과 각횡변형의 방향에 대한 P-∆ 효과 증폭계수 <img src="../../assets/0e6533caa636cc9af9ad249a8f8898aa3c80b4632ab629a507582d67a34a2119.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
-<img src="../../assets/9d78d65a78b58fc0fb814b5d9124d53a1a645d8f70508a1e80c1e14ab5b8b669.gif" alt="KCSC image">             (4.1-10)
+$$
+B_2 = 1 / [1 - (P_{story} / P_{e,story})] \ge 1.0 \tag{4.1-10}
+$$
 
-<img src="../../assets/27b7bba58d225503069bee8069884f38746502972ffaad9ef7d0d1af97c11c4b.gif" alt="KCSC image">                   (4.1-11)
+$$
+P_{e,story} = R_M H F / \Delta_F \tag{4.1-11}
+$$
 
-<img src="../../assets/0d193faf262ebfc86e449c5147917043700ae8f49cf6c99cda808fd1f6e644af.gif" alt="KCSC image">               (4.1-12)
+$$
+R_M = 1.0 - 0.15 (P_{mf} / P_{story}) \tag{4.1-12}
+$$
 
 여기서, <img src="../../assets/1ce3b0f7d7f926f1e1ced48c5e56e098fc5600de1553f46fc62ceb14b9df7fcf.gif" alt="KCSC image">: 고려하는 층에서 지지되는 총 수직하중으로 횡력저항시스템에 속하지 않은 기둥들의 하중을 포함한다.
 
@@ -2058,9 +2080,13 @@ x축은 웨브에 수직인 도심축으로, y축은 웨브에 평행한 도심�
 
 가. 등분포하중의 경우
 
-<img src="../../assets/84a452e4a1a1144d2a9a45eecb07acfbd924fd879f16fa3329107dcb968a7f85.gif" alt="KCSC image">                       (4.1-13)
+$$
+P_{L1} = 1.5 [W_y K' - (W_x / 2) + (M_z / d)] \tag{4.1-13}
+$$
 
-<img src="../../assets/9358d0f3b6a176a598121d904914404687efd9fe4f01a7c6cb3ad4dddba0fc2d.gif" alt="KCSC image">            (4.1-14)
+$$
+P_{L2} = 1.5 [ W_y K' - ( W_x / 2 ) + ( M_z / d ) ] \tag{4.1-14}
+$$
 
 여기서, <img src="../../assets/34cc45fc0ba5ce911fa7a0083f1b32eac5f5cd6d21f96e693a4e31a4689d7059.gif" alt="KCSC image"> ,<img src="../../assets/72a04a7cd4e34f049861bcfeab85ac098e5731400c4b913758ea465e83b30270.gif" alt="KCSC image">  : 하중 <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image">의 x방향 및 y방향 성분; <img src="../../assets/34cc45fc0ba5ce911fa7a0083f1b32eac5f5cd6d21f96e693a4e31a4689d7059.gif" alt="KCSC image"> 와 <img src="../../assets/72a04a7cd4e34f049861bcfeab85ac098e5731400c4b913758ea465e83b30270.gif" alt="KCSC image"> 는  각각 양의 x와y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
 
@@ -2086,11 +2112,15 @@ x축은 웨브에 수직인 도심축으로, y축은 웨브에 평행한 도심�
 
 (가) C형 단면의 경우
 
-<img src="../../assets/1e380d7f5b679dfb2669eca8c3aae88fcc2438b3008b0cbcc85c34701a605e10.gif" alt="KCSC image">                 (4.1-16)
+$$
+P_{L1} = - P_{L2} = 1.5 K' W \tag{4.1-16}
+$$
 
 (나) Z형 단면의 경우
 
-<img src="../../assets/9929eaac326c73c714547120d2ecb42671c6858d00e9c0ad0b0d79a1dd8569fa.gif" alt="KCSC image">                  (4.1-17)
+$$
+P_{L1} = P_{L2} = 1.5 K' W \tag{4.1-17}
+$$
 
 여기서, <img src="../../assets/654fb2420bb08062ce5455c2dcf20450629de624886d5af32aea66dbc691a0ae.gif" alt="KCSC image"> : 횡지지부재 양쪽 각각 0.5a 이내에 작용하는 하중
 
@@ -2122,21 +2152,31 @@ x축은 웨브에 수직인 도심축으로, y축은 웨브에 평행한 도심�
 
 나. 집중하중의 경우
 
-<img src="../../assets/a0b140d11c0438a75d44a1b6d944a852eb890af71d5d6711078ac8ea507a853d.gif" alt="KCSC image">               (4.1-18)
+$$
+P_{L1} = P_y K' - ( P_x / 2 ) + ( M_z / d ) \tag{4.1-18}
+$$
 
-<img src="../../assets/74e8c7f86f8b3f0aa9211e5b9e46bbe8b6e65e3ad72609ffe058651a5554c425.gif" alt="KCSC image">               (4.1-19)
+$$
+P_{L2} = P_y K' - ( P_x / 2 ) - ( M_z / d ) \tag{4.1-19}
+$$
 
 집중하중이 웨브 평면을 통해 작용하는 경우(즉 <img src="../../assets/851cf9e48268921f453f4b0c4a582e55a0024db786ffd42e368dfe6017d7ce20.gif" alt="KCSC image">이고, <img src="../../assets/ac97a71c2ab28e0feca79660c2bfead010aac80cb32552ead779a63cd9249654.gif" alt="KCSC image">인 경우):
 
-<img src="../../assets/9ade88202d60538df26c36944c2de0ca2b36e6907efde887e6888066fd6cb75a.gif" alt="KCSC image">              (4.1-20)
+$$
+P_L = K' [ P + 1.4 \sum ( 1 - \frac{l}{a} ) P' ] \tag{4.1-20}
+$$
 
 (가) C형 단면의 경우
 
-<img src="../../assets/22665a16ecd521995b6f929f420e1d48bcb8400e296cc954cc89e306223fe7d0.gif" alt="KCSC image">                   (4.1-21)
+$$
+P_{L1} = - P_{L2} = K' P \tag{4.1-21}
+$$
 
 (나) Z형 단면의 경우
 
-<img src="../../assets/005a3fe1a85504f5edc6cf2146c87dcdccb9bbb8ff93bbad3f3c4531c5890162.gif" alt="KCSC image">                    (4.1-22)
+$$
+P_{L1} = P_{L2} = K' P \tag{4.1-22}
+$$
 
 여기서, <img src="../../assets/bc0870a4ba8031f516df073bae3362c9c82972a09b3708b0b947ce426d1fd12e.gif" alt="KCSC image"> ,<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 집중하중 <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">의 x방향 및 y방향 성분으로 양의 x와 y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
 
@@ -2168,7 +2208,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 (1)  횡지지재의 소요 설계강도  및 강성은 4.1.1의 요구요건에 따라 2차해석으로 산정하는 것이 허용된다. 또는 대안으로 개별 중심 축하중을 받는 압축부재가  소요압축강도를 발휘할 수 있는 적절한 중간 횡지지재(또는 다수의 횡지지재 포함)를 제공하려면, 횡지지재에 작용하는 소요설계강도는 식(4.1-22)에 따라 산정한다.
 
-<img src="../../assets/f269c75ae8928824575baddde025f1043f062aa64e7bdcf4a6982d543135c2e6.gif" alt="KCSC image">                      (4.1-22)
+$$
+P_{rb} = 0.01 P_{ra} \tag{4.1-22}
+$$
 
 여기서, <img src="../../assets/50e92d19e1ffd5142a91818e49ec9e00e9a342828b84986d0179cf75b2c8cd35.gif" alt="KCSC image"> : 축력 <img src="../../assets/52f5642083dfb39a0232b58e0df70fdd2fd73a793d78cb4c8086f69c57b507ea.gif" alt="KCSC image">를 받는 단일 압축부재를 지지하기 위한 횡지지재의 소요압축강도
 
@@ -2176,7 +2218,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 각 횡지지재의 강성은 식(4.1-23)에서 계산된 <img src="../../assets/db54da378b9fcea5b3ccbc54cddd85a40c2bab005278f91046f401ce76d13961.gif" alt="KCSC image">이상이어야 한다.
 
-<img src="../../assets/e49c63718c2e2b562000db3730dad3f3108bd9a30769c998a9a912c46f769391.gif" alt="KCSC image">                 (4.1-23)
+$$
+\beta_{rb} = \frac{2 [ 4 - ( 2 / n ) ]}{L_b} \left( \frac{P_{ra}}{\phi} \right) \tag{4.1-23}
+$$
 
 여기서, <img src="../../assets/008e0f5b375fad0be45fe073a25db953144a0a1585098dcdb902ac48a7ba197b.gif" alt="KCSC image"> 0.75
 
@@ -2200,7 +2244,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 (1) 총단면의 항복에 대한 공칭인장강도는 아래와 같이 산정한다.
 
-<img src="../../assets/2c3d1f74f05ff5e10cdd7eddf93c829f64254a0635da2c175bd79b8728a7df6e.gif" alt="KCSC image">                         (4.2-1)
+$$
+T_n = F_y A_g \tag{4.2-1}
+$$
 
 <img src="../../assets/97b8ee7c71d30e203aeb80de268184db43822e8b82d2e844d47ec0ba717f6cad.gif" alt="KCSC image">
 
@@ -2212,7 +2258,9 @@ l  : 집중하중 작용점에서 횡지지재까지의 거리
 
 (1) 순단면의 파단에 대한 공칭인장강도는 아래와 같이 산정한다.
 
-<img src="../../assets/e5c06034def356c99114c1e6c2faa26f96d0d387fa28c546986c291772d61a8d.gif" alt="KCSC image">                         (4.2-2)
+$$
+T_n = F_u A_e \tag{4.2-2}
+$$
 
 <img src="../../assets/86ace169e8a52335e2681b7f67ff300c2d8a148ac7fbb1fa3421edb47c0aa9e0.gif" alt="KCSC image">
 

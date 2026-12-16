@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "B_2 = 1 / [1 - (P_{story} / P_{e,story})] \\ge 1.0"
+}
