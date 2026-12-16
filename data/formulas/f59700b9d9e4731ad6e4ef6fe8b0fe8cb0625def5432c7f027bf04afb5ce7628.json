@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "B_m = F \\cdot N \\left[ \\frac{\\beta_1}{2} Q_m^2 + (\\beta_0 + \\beta_2 F) Q_m \\right] \\times 12"
+}

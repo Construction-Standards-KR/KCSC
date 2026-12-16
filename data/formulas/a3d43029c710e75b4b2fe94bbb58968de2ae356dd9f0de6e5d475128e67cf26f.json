@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\lambda_{DR} = \\left( 1 - \\frac{1}{R_{req}} \\right) \\frac{1.25 T_s}{T} + \\frac{1}{R_{req}}"
+}

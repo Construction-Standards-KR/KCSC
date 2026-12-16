@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{1}{2} (I_1 + I_2) \\Delta t - \\frac{1}{2} (O_1 + O_2) \\Delta t = S_2 - S_1"
+}

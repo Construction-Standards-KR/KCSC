@@ -588,9 +588,13 @@ captured_blocks_sha256: "585cc17c301fbd7b1e71764bbd5c5d0671bbce38c2dad1280e4406a
 
 ① 파이핑에 대한 댐의 안정성은 식 (2.6-1)에 의한 한계동수경사(<img src="../../assets/a4821380e96e3c35f873bcde46f2daabc3a323a622f0f03fce5505c813918554.gif" alt="KCSC image">)나 식 (2.6-2)에 의한 크리프비(creep ratio, <img src="../../assets/a2cebd6394c627d0630bd68858f6ba169d6b8b42589def495afef38fa6f044d4.gif" alt="KCSC image">)를 산정하여 검토한다.
 
-<img src="../../assets/690c07994378a94bb151f0ede73a23bf3f96e18d15a84887e3dd55041249e6d6.gif" alt="KCSC image">                                                  (2.6-1)
+$$
+i_c = \frac{h}{L} = \frac{G - 1}{1 + e} \tag{2.6-1}
+$$
 
-<img src="../../assets/cf110cc7c89af854593c99b29caeae8d299f7a90f844bd6f96cb0378604bb39d.gif" alt="KCSC image">                                                (2.6-2)
+$$
+C_c = \frac{\left( \frac{1}{3} B + \sum t \right)}{h} \tag{2.6-2}
+$$
 
 식에서, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">: 댐 하류 수위와 저수지 수위와의 수두차(m)
 
