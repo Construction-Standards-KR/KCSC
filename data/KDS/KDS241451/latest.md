@@ -1447,7 +1447,7 @@ $$
 
 <img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image"> = 포아송 비
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> = 원형 기초의 반지름 또는 정사각형 기초의 B/2(mm)
+$`r`$ = 원형 기초의 반지름 또는 정사각형 기초의 B/2(mm)
 
 <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image"> = 기초의 강성과 치수(dimension)를 고려한 영향계수
 
@@ -5213,7 +5213,7 @@ $$
 q_p = [ \sqrt{s} + \sqrt{(m \sqrt{s} + s)} ] q_u \tag{3.4-9}
 $$
 
-여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">, <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 파쇄암반 정수(표 3.4-2)
+여기서, $`s`$, <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : 파쇄암반 정수(표 3.4-2)
 
 <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> = 암의 일축압축강도(MPa)
 
@@ -5254,7 +5254,7 @@ E</td>
 CSIR 등급: RMR=100</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 7.00
 1.00</td>
@@ -5279,7 +5279,7 @@ Tightly interlocking undisturbed rock with unweathered joints at
 CSIR 등급: RMR=85</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 2.40
 0.082</td>
@@ -5304,7 +5304,7 @@ CSIR 등급: RMR=85</td>
 CSIR 등급: RMR=65</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 0.575
 0.00293</td>
@@ -5328,7 +5328,7 @@ CSIR 등급: RMR=65</td>
 CSIR 등급: RMR=44</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 0.128
 0.00009</td>
@@ -5352,7 +5352,7 @@ CSIR 등급: RMR=44</td>
 CSIR 등급: RMR=23</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 0.0029
 3×10-6</td>
@@ -5376,7 +5376,7 @@ CSIR 등급: RMR=23</td>
 CSIR 등급: RMR=3</td>
 <td>
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"></td>
+<code>s</code></td>
 <td>
 0.007
 1×10-7</td>

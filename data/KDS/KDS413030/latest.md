@@ -1138,15 +1138,15 @@ $`d_b`$       ：공칭지름(몸체 지름)
 
 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">        ：파스너의 게이지 열 사이의 가로방향 중심 간격
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">        ：웨브 평면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
+$`h`$        ：웨브 평면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">        ：웨브의 평판부 춤
+$`h`$        ：웨브의 평판부 춤
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">        ：중심선을 기준한 춤
+$`h`$        ：중심선을 기준한 춤
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">        ：구속판 요소에 인접한 요소의 폭
+$`h`$        ：구속판 요소에 인접한 요소의 폭
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">        ：단순끝단스티프너의 높이
+$`h`$        ：단순끝단스티프너의 높이
 
 <img src="../../assets/00b9da4bf77bae83851df10b97ae053c9c957b7ab2fb2ab0d5a93ff0f941cfef.gif" alt="KCSC image">      ：타정공구직결파스너의 콘크리트 속 매입 깊이
 
@@ -1234,9 +1234,9 @@ $`n`$        ：총 실험수
 
 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">       ：감소계수
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">        ：보정계수
+$`r`$        ：보정계수
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">        ：감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
+$`r`$        ：감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
 
 <img src="../../assets/50b22723f22647ad40a2e280af7f3f0cc2d0044b2188feef9e4c8a80147fe90d.gif" alt="KCSC image">       ：조립재 개별 단면의 감소하지 않은 원단면에 대한 최소 단면2차반경
 
@@ -1250,15 +1250,15 @@ $`n`$        ：총 실험수
 
 <img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image">    ：주축에 대한 단면2차 반경
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">        ：구멍 중심간 거리
+$`s`$        ：구멍 중심간 거리
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">        ：접합재의 압축응력 방향 중심간격
+$`s`$        ：접합재의 압축응력 방향 중심간격
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">        ：압축을 받는 덧판과 비일체형 스티프너 또는 기타의 요소를 접합하는 용접, 리벳 또는 볼트의 응력방향 간격
+$`s`$        ：압축을 받는 덧판과 비일체형 스티프너 또는 기타의 요소를 접합하는 용접, 리벳 또는 볼트의 응력방향 간격
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">        ：검토하는 단면 내의 볼트구멍의 개수로 나눈 박판의 폭
+$`s`$        ：검토하는 단면 내의 볼트구멍의 개수로 나눈 박판의 폭
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">        ：길이방향 접합부 간격
+$`s`$        ：길이방향 접합부 간격
 
 <img src="../../assets/9ef36f8682e3b043d95e26ca22e7991592a890fab38d08a61311e216b508d6a2.gif" alt="KCSC image">       ：2개의 연속적인 구멍 사이의 길이방향 중심간격
 
@@ -1266,7 +1266,7 @@ $`n`$        ：총 실험수
 
 <img src="../../assets/2050de7335e8b36f892b3accb87b5043399fdff4bbab591fc390781482762eb8.gif" alt="KCSC image">      ：끝단에서 구멍까지의 순연단거리
 
-<img src="../../assets/f186fe3529419f1bc8c3e60733332fd93c0a5799b39837562b71062aa8af4107.gif" alt="KCSC image">     ：두 개의 C형단면으로 I형단면을 조립하기 위한 용접 또는 기타 접합재의 길이방향 최대허용간격
+$`s_{\max}`$     ：두 개의 C형단면으로 I형단면을 조립하기 위한 용접 또는 기타 접합재의 길이방향 최대허용간격
 
 <img src="../../assets/13484702a172d8339c5777a7ee4bc0df35d4c7e1e85136f6c6ac1a1c30a789f7.gif" alt="KCSC image">       ：모든 실험결과에 대한 표준편차
 
@@ -1282,7 +1282,7 @@ $`n`$        ：총 실험수
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">        ：그림 4.8-14에서 4.8-16까지 설명된 용접부재의 두께
 
-<img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image">        ：관통(관입) 깊이와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> 중 작은 값
+$`t_c`$        ：관통(관입) 깊이와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> 중 작은 값
 
 <img src="../../assets/d35e30b10037fe16ca6d8ef65752a45ac6bd1fd221537f3bd9220568a3fb1456.gif" alt="KCSC image">        ：그루브용접의 유효목두께
 
@@ -2322,7 +2322,7 @@ $$
 
 $`L`$: 부재의 횡좌굴에 대한 비지지길이
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">: 감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
+$`r`$: 감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
 
 ① 닫힌 상자형 단면
 
@@ -2338,7 +2338,7 @@ $$
 
 여기서, <img src="../../assets/13830b4dcdefc013048934e39432308d118ea0ecd56b93289d1985f021caa042.gif" alt="KCSC image">: 국부좌굴응력과 휨좌굴응력이 같아지는 부재의 길이
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">: 감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
+$`r`$: 감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
 
 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">: 강재의 탄성계수
 
@@ -2402,7 +2402,7 @@ $$
 
 2축 대칭부재가 비틀림좌굴을 받는 경우, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.3.2.1에 의해 계산된 값과 <img src="../../assets/597aec2b3f510b23c1c6a79fe0125691b3b2b9dec1154a019d424f0ff22d46cd.gif" alt="KCSC image"> 중에서 작은 값으로 한다. 여기서 <img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image">는 (4.3-12)에 따라 산정한다.
 
-1축 대칭 비구속 L형 단면에서, 항복응력 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에서의 유효단면적 (<img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">)이 저감되지 않은 원단면적 (<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">)와 같은 경우  또는  4.3.3의 직접강도법에 따라 $`P_{nl} = P_{ne}`$인 경우에는, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">를 식(4.3-8)을 사용하여 산정한다. 여기서 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">은 최소단면반경을 사용한다.
+1축 대칭 비구속 L형 단면에서, 항복응력 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에서의 유효단면적 (<img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">)이 저감되지 않은 원단면적 (<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">)와 같은 경우  또는  4.3.3의 직접강도법에 따라 $`P_{nl} = P_{ne}`$인 경우에는, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">를 식(4.3-8)을 사용하여 산정한다. 여기서 $`r`$은 최소단면반경을 사용한다.
 
 ##### 4.3.2.3 점대칭단면
 
@@ -2844,7 +2844,7 @@ $$
 
 라. 전단력은 웨브 면적(구속판요소의 경우 <img src="../../assets/751cfc09242d1fadfe17123d6b4f4be79e48b2e04ea45432309311bad2d821f9.gif" alt="KCSC image">, 비구속판요소의 경우 <img src="../../assets/1d3d22a286ede12910b5e801bd62b2e3cf018f0c60240cca4e755abe615de87a.gif" alt="KCSC image">)에 <img src="../../assets/87c9114be66e20e8f45b4b87145fc0ab880d0652f42bd6368f806060ebab107b.gif" alt="KCSC image">를  곱한 값을 초과하지 않는다.
 
-여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브의 평판부 춤
+여기서, $`h`$ : 웨브의 평판부 춤
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 요소의 모재의 판두께
 
@@ -3296,7 +3296,7 @@ $$
 
 <img src="../../assets/ed8149dfe29d1de547b8fde4b4a347aa441440056b3ac4a34cd16f8d28cde157.gif" alt="KCSC image"> 웨브의 단면적(<img src="../../assets/3dfacbe17b2a13bf141901fb4290c6e95a295b42bea9ae2b282a2aae7cd836eb.gif" alt="KCSC image">)                             (4.5-8)
 
-여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 면을 따라 측정한 웨브의 평판 부분 춤
+여기서, $`h`$ : 웨브 면을 따라 측정한 웨브의 평판 부분 춤
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 웨브의 두께
 
@@ -3392,7 +3392,7 @@ $$
 
 여기서, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> : 웨브구멍의 춤
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
+$`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 웨브의 두께
 
@@ -3426,7 +3426,7 @@ $$
 I_{smin} = 5ht^3 [h/a - 0.7(a/h)] \ge (h/50)^4 \tag{4.5-18}
 $$
 
-여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 4.5.2.1절에 따라 산정한 값
+여기서, $`h`$, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 4.5.2.1절에 따라 산정한 값
 
 $`a`$: 횡방향 웨브 스티프너 간의 간격
 
@@ -3486,19 +3486,19 @@ $`R`$ : 안쪽 구부림 반지름
 
 <img src="../../assets/1ea6bbe61a2bffbab9e86213193bcd9db1ed216d3d20ad76ae010d0db4e40c07.gif" alt="KCSC image"> : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 웨브의 세장계수
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
+$`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
 ① 표 4.5.5-1은 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/191ae5b66e4497ac7353fefa721e237b44f316248e388919748b0a2cb0479a70.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 두 개의 C형 단면의 등을 맞대어 조립한  I형 단면 보에 적용한다.
 
 <table><caption>표 4.5.5-1 맞댄 웨브로 조립된 단면에 대한 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> </td> <td> <img src="../../assets/972823554aa4067966d8d192deaa8bdafe1fcd62e4c4c76289c6cc61f971d9a8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8a18e762bb67935c3589f9f644b71ce2551707c73a4541443e7e5f6e30f7e137.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5bbb727a7e97f57c33a250425c7894538ecf97cfdb73e988dfc07beed0fa9725.gif" alt="KCSC image"> </td> <td> <img src="../../assets/19249dc5f6b5b3157238fd0260f23bb0dcd2e3b521641a11e4b6ebd0f8754caa.gif" alt="KCSC image"> </td> <td> 제한 </td></tr><tr> <td rowspan="2"> 지점에 접합한 부재 </td> <td rowspan="2"> 구속 또는  부분구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지에 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <img src="../../assets/d21c5d2ad9941913794d8648e32b5110caa5b5a78d65ff77a22afaaee524f615.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 15.5 </td> <td> 0.09 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td> <td rowspan="2"> <img src="../../assets/d21c5d2ad9941913794d8648e32b5110caa5b5a78d65ff77a22afaaee524f615.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 36 </td> <td> 0.14 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <img src="../../assets/d21c5d2ad9941913794d8648e32b5110caa5b5a78d65ff77a22afaaee524f615.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-② 표 4.5.5-2는 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의 C형 단면 부재에 적용한다. 표 4.5.5-2에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 이상 이어야 한다.
+② 표 4.5.5-2는 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의 C형 단면 부재에 적용한다. 표 4.5.5-2에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
 표 4.5.5-2 단일 웨브 C형 단면의 강도저항계수 및 기타 계수
 
 <table><caption>주 1) d : 웨브 평면의 단면 전체 깊이</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> </td> <td> <img src="../../assets/972823554aa4067966d8d192deaa8bdafe1fcd62e4c4c76289c6cc61f971d9a8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8a18e762bb67935c3589f9f644b71ce2551707c73a4541443e7e5f6e30f7e137.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5bbb727a7e97f57c33a250425c7894538ecf97cfdb73e988dfc07beed0fa9725.gif" alt="KCSC image"> </td> <td> <img src="../../assets/19249dc5f6b5b3157238fd0260f23bb0dcd2e3b521641a11e4b6ebd0f8754caa.gif" alt="KCSC image"> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <img src="../../assets/4720dcd4a07d439b4e5f9e64881d0cc6d8f07aa14b3a526507460aede5c39489.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 7.5 </td> <td> 0.08 </td> <td> 0.12 </td> <td> 0.048 </td> <td> 0.85 </td> <td> <img src="../../assets/7bc6c0ecd86d8b5f48cb044f52e68574a90b0a93006df0f1f735b6209693b20c.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 20 </td> <td> 0.10 </td> <td> 0.08 </td> <td> 0.031 </td> <td> 0.85 </td> <td> <img src="../../assets/7bc6c0ecd86d8b5f48cb044f52e68574a90b0a93006df0f1f735b6209693b20c.gif" alt="KCSC image"> <img src="../../assets/b7eae1a418ce462a4019652c108349a8a6fed8cecec22cbe0c7a7000930fe7d5.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.80 </td> <td rowspan="2"> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <img src="../../assets/1f3f6be88846482da2f79bd36f9abbc3ca428a9ceefa130848419981ca1a581a.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <img src="../../assets/1f3f6be88846482da2f79bd36f9abbc3ca428a9ceefa130848419981ca1a581a.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <img src="../../assets/df35f8330a59614a91817dd0bccb7640ab37ca8f8bd0f73018044420c4d76329.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <img src="../../assets/df35f8330a59614a91817dd0bccb7640ab37ca8f8bd0f73018044420c4d76329.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
-③ 표 4.5.5-3은 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의  Z형 단면 부재에 적용한다. 표 4.5.5-3에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 이상 이어야 한다.
+③ 표 4.5.5-3은 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의  Z형 단면 부재에 적용한다. 표 4.5.5-3에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
 <table><caption>표 4.5.5-3 단일 웨브 Z형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image"> </td> <td> <img src="../../assets/972823554aa4067966d8d192deaa8bdafe1fcd62e4c4c76289c6cc61f971d9a8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8a18e762bb67935c3589f9f644b71ce2551707c73a4541443e7e5f6e30f7e137.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5bbb727a7e97f57c33a250425c7894538ecf97cfdb73e988dfc07beed0fa9725.gif" alt="KCSC image"> </td> <td> <img src="../../assets/19249dc5f6b5b3157238fd0260f23bb0dcd2e3b521641a11e4b6ebd0f8754caa.gif" alt="KCSC image"> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <img src="../../assets/4720dcd4a07d439b4e5f9e64881d0cc6d8f07aa14b3a526507460aede5c39489.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <img src="../../assets/b6c1e94d4954ec89e181bca916bd881bd05b3d286b32a7223f8bb15ddf089652.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.05 </td> <td> 0.16 </td> <td> 0.052 </td> <td> 0.85 </td> <td> <img src="../../assets/7bc6c0ecd86d8b5f48cb044f52e68574a90b0a93006df0f1f735b6209693b20c.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.07 </td> <td> 0.07 </td> <td> 0.04 </td> <td> 0.80 </td> <td> <img src="../../assets/7bc6c0ecd86d8b5f48cb044f52e68574a90b0a93006df0f1f735b6209693b20c.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 5 </td> <td> 0.09 </td> <td> 0.02 </td> <td> 0.001 </td> <td> 0.85 </td> <td rowspan="2"> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <img src="../../assets/d21c5d2ad9941913794d8648e32b5110caa5b5a78d65ff77a22afaaee524f615.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <img src="../../assets/1f3f6be88846482da2f79bd36f9abbc3ca428a9ceefa130848419981ca1a581a.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <img src="../../assets/df35f8330a59614a91817dd0bccb7640ab37ca8f8bd0f73018044420c4d76329.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <img src="../../assets/df35f8330a59614a91817dd0bccb7640ab37ca8f8bd0f73018044420c4d76329.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
@@ -3534,13 +3534,13 @@ $$
 
 ③ <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 상부플랜지와 하부플랜지를 연결하고 있는 하나의 견고한 웨브에 대하여, 집중하중 또는 반력에 대한 공칭강도를 나타낸다. 모자형 단면, 다중웨브 단면, C형 단면 또는 Z형 단면의 경우, <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 하나의 웨브에 대한 공칭강도이므로, 총공칭강도는 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">에, 고려하는 단면의 웨브 개수를 곱하여 산정한다.
 
-가. 한쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 이상인 조건으로 정의한다.
+가. 한쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5$`h`$ 이상인 조건으로 정의한다.
 
-나. 양쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> 미만인 조건으로 정의한다.
+나. 양쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5$`h`$ 미만인 조건으로 정의한다.
 
-다. 단부하중 또는 단부반력은, 그 지압면의 가장자리로부터 부재의 단부까지의 거리가 1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">이하인 조건으로 정의한다.
+다. 단부하중 또는 단부반력은, 그 지압면의 가장자리로부터 부재의 단부까지의 거리가 1.5$`h`$이하인 조건으로 정의한다.
 
-라. 내부 하중 또는 내부반력은, 여기서 달리 정의한 것을 제외하고, 지압면의 가장자리로부터 부재의 단부까지의 거리가 1.5<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">를 초과하는 조건으로 정의한다.
+라. 내부 하중 또는 내부반력은, 여기서 달리 정의한 것을 제외하고, 지압면의 가장자리로부터 부재의 단부까지의 거리가 1.5$`h`$를 초과하는 조건으로 정의한다.
 
 #### 4.5.6 구멍이 있는 C형 단면의 웨브크리플링강도
 
@@ -3570,7 +3570,7 @@ $$
 
 여기서, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> : 웨브 구멍의 춤
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 면을 따라 측정한 웨브의 평판 부분 춤
+$`h`$ : 웨브 면을 따라 측정한 웨브의 평판 부분 춤
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 웨브의 두께
 
@@ -3740,7 +3740,7 @@ $$
 
 (라) <img src="../../assets/515863bd2e29084f4c3ac58fe1f02870ead0413073577f8d826621eedb4edfe9.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">  : 웨브 면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
+여기서, $`h`$  : 웨브 면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">   : 웨브두께
 
@@ -3814,7 +3814,7 @@ $`M_u`$ : 집중하중 또는 반력 <img src="../../assets/d0790dac4563d1ffdc5d
 
 ##### 4.7.1.1 등을 맞댄 C형 단면 조립휨재
 
-(1) I형 단면을 구성하기 위하여 2개의 C형 단면을 조립할 때, 접합점(하나 이상의 용접 또는 기타의 접합재)의 길이방향 최대간격 <img src="../../assets/f186fe3529419f1bc8c3e60733332fd93c0a5799b39837562b71062aa8af4107.gif" alt="KCSC image">는 다음 식으로 구한다.
+(1) I형 단면을 구성하기 위하여 2개의 C형 단면을 조립할 때, 접합점(하나 이상의 용접 또는 기타의 접합재)의 길이방향 최대간격 $`s_{\max}`$는 다음 식으로 구한다.
 
 <img src="../../assets/b0cb6d7b68231d2a6e09a61d0e060eeab5433e0d88f30d89f2b8894d1bfb893d.gif" alt="KCSC image"> 과 <img src="../../assets/e8965ef60b400fdcc1cda23b1589f453a40c68a285fb439c7a36552822637383.gif" alt="KCSC image"> 중 작은 값                (4.7-1)
 
@@ -3828,7 +3828,7 @@ $`M_u`$ : 집중하중 또는 반력 <img src="../../assets/d0790dac4563d1ffdc5d
 
 <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image"> :접합부의 길이방향 간격을 산정하는데 있어 보에 작용하는 설계하중 (아래 산정 방법 참조)
 
-① 하중 <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">는 집중하중 또는 반력을 지압길이로 나누어 구한다. 등분포하중으로 설계하는 보에서는, 하중조합에 따라 구한 등분포하중 중에서 가장 큰 값의  3배를 <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">로 한다. 집중하중 또는 반력의 지압길이가 길이방향 접합간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">보다 작으면, 하중 또는 반력에 가장 근접한 접합부의 소요강도를 다음 식으로 구한다.
+① 하중 <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">는 집중하중 또는 반력을 지압길이로 나누어 구한다. 등분포하중으로 설계하는 보에서는, 하중조합에 따라 구한 등분포하중 중에서 가장 큰 값의  3배를 <img src="../../assets/bdfbffa5e4d0a66f3b88384e92b411aefd8fa850fc0769f7e49030b2b446e273.gif" alt="KCSC image">로 한다. 집중하중 또는 반력의 지압길이가 길이방향 접합간격 $`s`$보다 작으면, 하중 또는 반력에 가장 근접한 접합부의 소요강도를 다음 식으로 구한다.
 
 $$
 T_r = P_s m/2g \tag{4.7-2}
@@ -3838,7 +3838,7 @@ $$
 
 <img src="../../assets/55a22c86eb770cc337ba8d753a6c206dcb845b15b15e83fb6d3ba9061b29c52c.gif" alt="KCSC image"> : 인장을 받는 접합부의 소요강도
 
-② 접합점의 최대간격 <img src="../../assets/f186fe3529419f1bc8c3e60733332fd93c0a5799b39837562b71062aa8af4107.gif" alt="KCSC image">은, 직접적으로 그 접합점의 하중의 크기에 따라 결정된다. 따라서 보의 전 길이에 걸쳐 접합접의 간격을 균일하게 하는 경우에는, 하중의 크기가 국부적으로 최대인  지점에서 그 간격을 산정한다. 이러한 방법을 사용하여 비경제적으로 좁은 간격이 되는 경우에는 다음 방법 중 하나를 채택할 수 있다.
+② 접합점의 최대간격 $`s_{\max}`$은, 직접적으로 그 접합점의 하중의 크기에 따라 결정된다. 따라서 보의 전 길이에 걸쳐 접합접의 간격을 균일하게 하는 경우에는, 하중의 크기가 국부적으로 최대인  지점에서 그 간격을 산정한다. 이러한 방법을 사용하여 비경제적으로 좁은 간격이 되는 경우에는 다음 방법 중 하나를 채택할 수 있다.
 
 ③ 집중하중이 발생하는 지점에 보강 덧판을 플랜지에 용접한다. 이 보강 덧판과 플랜지를 연결하는 접합부의 설계전단강도를 <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">로 하고 보의 춤을 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">로 간주한다.
 
@@ -4016,7 +4016,7 @@ $$
 
 위에 명시한 제한사항을 벗어나는 경우에는 이 기준의 4.9.2.1에 따라 실규모 실험을 수행하거나 합리적인 공학적 해석 절차를 적용하여야 한다. 인접한 경간의 길이가 20%를 초과하여 달라지는 연속 띠장 및 중도리 시스템의 경우, 인접한 경간에 대한 $`R`$ 값은 표 4.7-1의 단순 경간의 값으로 취한다. 이 절에 규정한 절차에 대한 대안으로 4.9.2.1에 따라 실험을 수행할 수 있다.
 
-단순 경간 부재의 경우, 금속과 부재 사이의 절연재의 압축효과를 고려하여 $`R`$을 저감하여야 한다. 이 저감은 표 4.7-1에 다음 보정 계수 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">을 곱하여 계산한다.
+단순 경간 부재의 경우, 금속과 부재 사이의 절연재의 압축효과를 고려하여 $`R`$을 저감하여야 한다. 이 저감은 표 4.7-1에 다음 보정 계수 $`r`$을 곱하여 계산한다.
 
 <img src="../../assets/279b3f217eebf3f21bcd96e6dc226a836bd222853151331fb20d739742098836.gif" alt="KCSC image">                     ( 4.7-5)
 
@@ -4790,7 +4790,7 @@ $$
 
 ② 플레어베벨그루브용접에 평행한 하중인 경우(그림 4.8-15, 4.8-16)
 
-가.  <img src="../../assets/ef1e7c056979680471176c18a17e4192d986d72e372d0878391b06ffcbfb7880.gif" alt="KCSC image"> 또는 끝단스티프너 높이 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">가 용접 길이 $`L`$보다 작은 경우
+가.  <img src="../../assets/ef1e7c056979680471176c18a17e4192d986d72e372d0878391b06ffcbfb7880.gif" alt="KCSC image"> 또는 끝단스티프너 높이 $`h`$가 용접 길이 $`L`$보다 작은 경우
 
 $$
 P_{nv} = 0.75tLF_u \tag{4.8-29}
@@ -4798,7 +4798,7 @@ $$
 
 <img src="../../assets/7481a93d44b2a1db842d0957cb1fcefcd3ec45b3f113f6f7771ff6813aafa086.gif" alt="KCSC image">
 
-나. <img src="../../assets/6f76094860c5a5e5b7188b38deadc246c52f76e537f9e55e7fc40b0bd0651772.gif" alt="KCSC image"> 이고 끝단스티프너 높이 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">가 용접 길이 L 이상인 경우
+나. <img src="../../assets/6f76094860c5a5e5b7188b38deadc246c52f76e537f9e55e7fc40b0bd0651772.gif" alt="KCSC image"> 이고 끝단스티프너 높이 $`h`$가 용접 길이 L 이상인 경우
 
 $$
 P_{nv} = 1.5tLF_u \tag{4.8-30}
@@ -4830,7 +4830,7 @@ $`L`$ : 용접 길이
 
 <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">, <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 4.8.2.2(3)②가.절에서 정의되는 값
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 끝단스티프너 높이
+$`h`$ : 끝단스티프너 높이
 
 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image"> : 식 (4.8-32) 또는 (4.8-34)에 의해 산정된 플레어 그루브 용접의 유효 목두께
 
@@ -5030,7 +5030,7 @@ $`d`$ : 나사못의 공칭지름
 
 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> : 나사못 머리와 접촉하지 않는 부재의 두께
 
-<img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image"> : 관입 깊이와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> 중 작은 값
+$`t_c`$ : 관입 깊이와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image"> 중 작은 값
 
 <img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image"> : 나사못 머리 또는 와셔와 접촉하는 부재의 인장강도
 
@@ -6038,7 +6038,7 @@ $$
 
 구멍에 인접한 평판폭, $`c`$로 된 두개의 비구속 스트립으로 구성된다고 가정한다(그림 4.12-1참조). 구멍에 인접한 각 비구속 스트립의 유효폭($`b`$)은 4.12.1(1)을 따르되, 이 경우 판좌굴계수<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 0.43이고 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">는 $`c`$가 된다. 이 규정은 다음의 제한사항 내에서 적용가능하다.
 
-가. 구멍중심 간 간격(<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">)이 610mm 이상인 경우
+가. 구멍중심 간 간격($`s`$)이 610mm 이상인 경우
 
 나. 끝단에서 구멍까지의 순연단거리(<img src="../../assets/2050de7335e8b36f892b3accb87b5043399fdff4bbab591fc390781482762eb8.gif" alt="KCSC image">)가 254mm 이상인 경우
 
@@ -6160,7 +6160,7 @@ $$
 
 여기서, <img src="../../assets/1090f3c38d1b156d0e33792e6308c61dd78aca9c50c58b7235e740f45cb5d048.gif" alt="KCSC image"> : 웨브에 있는 구멍의 깊이
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브의 면을 따라 측정된 웨브 평판부분의 깊이
+$`h`$ : 웨브의 면을 따라 측정된 웨브 평판부분의 깊이
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 웨브의 두께
 
@@ -6178,7 +6178,7 @@ $$
 
 ##### 4.12.1.4 균일압축을 받는 단속접합으로 구속된 판요소
 
-(1) 이 장의 규정은 휨재의 압축 판요소에만 적용하고, 단부 보강한 덧판이 있는 다중 플루트 조립재에 한하여 규정을 적용한다. 균일압축을 받고 단속접합으로 구속된 요소에서 파스너의 간격(<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">)이 4.7.1.3에서 규정한 제한값을 초과하지 않을 경우, 유효폭은 4.12.1에 따라서 산정하여야 하나, 제한값을 초과할 경우는 아래의 ①과 ②에 따라서 유효폭을 산정한다.
+(1) 이 장의 규정은 휨재의 압축 판요소에만 적용하고, 단부 보강한 덧판이 있는 다중 플루트 조립재에 한하여 규정을 적용한다. 균일압축을 받고 단속접합으로 구속된 요소에서 파스너의 간격($`s`$)이 4.7.1.3에서 규정한 제한값을 초과하지 않을 경우, 유효폭은 4.12.1에 따라서 산정하여야 하나, 제한값을 초과할 경우는 아래의 ①과 ②에 따라서 유효폭을 산정한다.
 
 ① 강도 결정
 
@@ -6510,7 +6510,7 @@ $`A_s`$ : 스티프너의 총단면적
 
 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image"> : 평판요소에 작용하는 균일압축응력
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 구속판요소에 인접한 요소의 폭 (압축플랜지에서 다중 중간스티프너가 있는 모자형단면(⎍)의 웨브 높이는 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">이다. 인접한 요소의 폭이 서로 다르면, 가장 작은 값을 이용한다.)
+$`h`$ : 구속판요소에 인접한 요소의 폭 (압축플랜지에서 다중 중간스티프너가 있는 모자형단면(⎍)의 웨브 높이는 $`h`$이다. 인접한 요소의 폭이 서로 다르면, 가장 작은 값을 이용한다.)
 
 <img src="../../assets/f0b28405b794e5c0f88ee48e43265e4808d9463b5af1bfa3eac295bd43d79383.gif" alt="KCSC image"> : 판요소 평판부의 중심선에 대한 스티프너의 단면2차모멘트 (스티프너를 평판에 연결하는  반지름을 포함할 수 있다.)
 

@@ -460,7 +460,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> : 상·하 플랜지로부터 가장 가까운 접합부 두 열사이의 수직거리, mm
 
-● <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 면에서 측정한 웨브의 춤, mm
+● $`h`$ : 웨브 면에서 측정한 웨브의 춤, mm
 
 ● <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image"> : 휨-비틀림좌굴에 대한 단면성능
 
@@ -474,9 +474,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> : 웨브면에 작용하는 등분포 계수하중, N/mm
 
-● <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> : 감소되지 않은 단면의 단면2차반경, mm
+● $`r`$ : 감소되지 않은 단면의 단면2차반경, mm
 
-● <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> : 한 단면에서 볼트로부터 전달된 하중을 부재의 인장력으로 나눈 값
+● $`r`$ : 한 단면에서 볼트로부터 전달된 하중을 부재의 인장력으로 나눈 값
 
 ● <img src="../../assets/d4724016bce328ad2bd98eddeb784cd8ff07b7594509d25411c36a4d2a6373a1.gif" alt="KCSC image"> : ㄷ형강에서 웨브와 평행한 중립축에 대한 단면2차반경, mm
 
@@ -486,13 +486,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image"> : 주축에 대한 단면2차반경, mm
 
-● <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 파스너 간격, N
+● $`s`$ : 파스너 간격, N
 
-● <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 압축 덧판을 다른 요소와 접합하는 용접, 리벳 또는 볼트의 응력선 간격, mm
+● $`s`$ : 압축 덧판을 다른 요소와 접합하는 용접, 리벳 또는 볼트의 응력선 간격, mm
 
-● <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 용접 간격, N
+● $`s`$ : 용접 간격, N
 
-● <img src="../../assets/f186fe3529419f1bc8c3e60733332fd93c0a5799b39837562b71062aa8af4107.gif" alt="KCSC image"> : 두 개의 ㄷ형강으로 I형강을 만들기 위해 접합하는 용접 또는 다른 접합의 최대 허용 축방향 간격
+● $`s_{\max}`$ : 두 개의 ㄷ형강으로 I형강을 만들기 위해 접합하는 용접 또는 다른 접합의 최대 허용 축방향 간격
 
 ● <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 모재의 두께, mm
 
@@ -1044,7 +1044,7 @@ $$
 (h/t)_{max} = 300 \tag{4.1-8}
 $$
 
-여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 면을 따라 측정한 웨브의 평평한 부분의 깊이, mm
+여기서, $`h`$ : 웨브 면을 따라 측정한 웨브의 평평한 부분의 깊이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
 
@@ -1506,7 +1506,7 @@ $`D`$ : 1.0, 쌍으로 설치된 스티프너의 경우
 
 2.4, 단일 판 스티프너의 경우
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 면을 따라 측정한 웨브의 평평한 부분, mm
+$`h`$ : 웨브 면을 따라 측정한 웨브의 평평한 부분, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브의 두께, mm
 
@@ -1584,7 +1584,7 @@ $$
 F_t = (1.0 - 0.9 r + \frac{3 r d}{s}) F_u \le F_u \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> : 대상 단면에서 볼트에 의해 전달되는 힘을 단면에 있는 부재의 인장력으로 나눈 값(즉, 볼트배치가 하중방향으로 1행인 경우 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">=1, 하중방향으로 2행인 경우 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">=1/2, 3행인 경우 <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">=1/3 임). <img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image">이 0.2보다 작은 경우 0으로 간주한다.
+여기서, $`r`$ : 대상 단면에서 볼트에 의해 전달되는 힘을 단면에 있는 부재의 인장력으로 나눈 값(즉, 볼트배치가 하중방향으로 1행인 경우 $`r`$=1, 하중방향으로 2행인 경우 $`r`$=1/2, 3행인 경우 $`r`$=1/3 임). $`r`$이 0.2보다 작은 경우 0으로 간주한다.
 
 s  : 응력선에 수직인 볼트간 간격(게이지). 단일 볼트의 경우, s는 접합판재의 폭으로 한다. <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">= 4.2.2.1을 참조한다.
 
@@ -1912,7 +1912,7 @@ $$
 
 $`L`$ : 부재의 비지지 길이, mm
 
-<img src="../../assets/2b20d7a00361030c4ea3fb078576e0eed5cb2f00afcf70475be51e1dd2361a14.gif" alt="KCSC image"> : 전체 단면의 단면2차반경, mm
+$`r`$ : 전체 단면의 단면2차반경, mm
 
 ##### 4.4.2.2 비틀림좌굴이 발생하는 2축 또는 점 대칭단면
 
@@ -1984,7 +1984,7 @@ $$
 
 다. 웨브의 압축부분 깊이와 웨브두께 비가 <img src="../../assets/a2c0a1abf0d507837fb951c1053e9131f5b2890bfe5efe434e2a15084ff2d645.gif" alt="KCSC image">을 초과하지 않을 때
 
-라. 전단력이 0.35<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에 웨브면적(<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"><img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)을 곱한 값을 초과하지 않을 때
+라. 전단력이 0.35<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에 웨브면적($`h`$<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)을 곱한 값을 초과하지 않을 때
 
 마. 웨브와 수직재사이 각이 30°를 초과하지 않을 때
 
@@ -2232,7 +2232,7 @@ $$
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
+$`h`$ : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
 
 <img src="../../assets/4ddeca4666705665582a91bd01b7cf0d32b33c145edc172d6c944db64ca25168.gif" alt="KCSC image"> : 전단응력에 대응한 소성저감계수(<img src="../../assets/6d8d5b07e3951ff442f5586abc7575b6336a31ef346de347a5a913a00fc0079e.gif" alt="KCSC image">는 $`E_s`$에 상응하는 전단탄성계수)
 
@@ -2352,7 +2352,7 @@ $$
 
 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 종방향 압축상태에서의 항복강도, MPa
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
+$`h`$ : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
 
 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9da1e079c099103198b625.gif" alt="KCSC image">                          (4.5-49)
 
@@ -2560,7 +2560,7 @@ $$
 
 ##### 4.7.1.2 압축요소에서 접합부 간격
 
-(1) 압축 커버플레이트나 판재를 일체화되지 않은 스티프너나 다른 부재에 연결하는 용접 또는 볼트의 응력방향으로의 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 다음 값 이하로 하여야 한다.
+(1) 압축 커버플레이트나 판재를 일체화되지 않은 스티프너나 다른 부재에 연결하는 용접 또는 볼트의 응력방향으로의 간격 $`s`$는 다음 값 이하로 하여야 한다.
 
 ① 설계기준의 다른 절에서 규정된 접합부당 설계강도에 기초하여, 피연결재사이의 전단력을 전달하기 위해 필요한 간격
 

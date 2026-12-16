@@ -512,7 +512,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">          :       파스너 게이지선 사이의 횡방향 중심 간격 (mm)
 
-● <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">          :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리; 장변 방향의 기둥 폭 (mm)
+● $`h`$          :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리; 장변 방향의 기둥 폭 (mm)
 
 ● $`h_c`$          :       압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 필릿 또는 코너 반경을 제외한 거리의 2배 값 (mm), 조립단면의 경우 중립축으로부터 연결재선 사이의 거리 (mm), 또는 용접단면의 경우 플랜지 내측면 거리의 2배(mm)
 
@@ -544,15 +544,15 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/94dab51d56018d02f3eb1fed58befbdad3c3e615461e212b29d3a12b345c4e05.gif" alt="KCSC image">         :       강재단면의 단면2차회전반경 (mm)
 
-● <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">         :       구멍의 핏치 (mm) 또는 띠철근 간격 (mm)
+● $`s`$         :       구멍의 핏치 (mm) 또는 띠철근 간격 (mm)
 
 ● <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">         :       부재의 두께 (mm) 또는 원형강관의 두께 (mm)
 
 ● <img src="../../assets/adf4b3bb5cec811c92755e25d94eb8dcddc2ecb0cdddd399512af681a10e7c8a.gif" alt="KCSC image">         :       집중력을 전달하는 플랜지 또는 접합판의 두께 (mm)
 
-● <img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image">         :       기둥면과 접한 콘크리트의 두께(mm)
+● $`t_c`$         :       기둥면과 접한 콘크리트의 두께(mm)
 
-● <img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">         :       플랜지 두께(mm)
+● $`t_p`$         :       플랜지 두께(mm)
 
 ● <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">         :       웨브 또는 강관의 두께 (mm)
 

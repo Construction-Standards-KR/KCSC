@@ -116,9 +116,9 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·<img src="../../assets/132c179c4b8bc99fc3f421d849b4dca18fbf2a4440b6dd96e6c1952d6dcc1109.gif" alt="KCSC image"> : 균열시 취성적인 휨 파괴방지를 위한 최소 GFRP 보강 단면적, mm2
 
-·<img src="../../assets/2677c37063048791704bb8ba87c7ca741a54d796d1440e02a3d7163602630107.gif" alt="KCSC image">  : 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 내의 GFRP 전단보강근의 전체 단면적, mm2
+·<img src="../../assets/2677c37063048791704bb8ba87c7ca741a54d796d1440e02a3d7163602630107.gif" alt="KCSC image">  : 간격 $`s`$ 내의 GFRP 전단보강근의 전체 단면적, mm2
 
-·<img src="../../assets/ffcf6333c2609b7fad35703252863e65f60b901195e2165aa8dbbb66fcdbd37b.gif" alt="KCSC image">: 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 내의 GFRP 전단보강근의 최소 단면적, mm2
+·<img src="../../assets/ffcf6333c2609b7fad35703252863e65f60b901195e2165aa8dbbb66fcdbd37b.gif" alt="KCSC image">: 간격 $`s`$ 내의 GFRP 전단보강근의 최소 단면적, mm2
 
 ·$`b`$     : 부재의 압축면의 유효폭, mm
 
@@ -194,7 +194,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">    : 정착길이, mm
 
-·<img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">    : 보강근 묻힘 길이, mm
+·$`l_e`$    : 보강근 묻힘 길이, mm
 
 ·<img src="../../assets/9cc9ee0d7677923e2b5ca2b1df0b0384a9e3e1822b48a2b0d7a4b76bdad66e68.gif" alt="KCSC image">   : GFRP 보강근 갈고리의 꼬리 길이, mm
 
@@ -218,9 +218,9 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·<img src="../../assets/3faf9cf03f8b8623e93049de69aa79d5ea51dad0659859c3ab54bed525fb55f9.gif" alt="KCSC image">    : GFRP 보강근의 굽힘에 의한 감소 인장강도, MPa
 
-·<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">     : 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격, mm
+·$`s`$     : 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격, mm
 
-·<img src="../../assets/f186fe3529419f1bc8c3e60733332fd93c0a5799b39837562b71062aa8af4107.gif" alt="KCSC image">  : 휨 균열 제어를 위한 최대 허용 중심간 보강근 간격, mm
+·$`s_{\max}`$  : 휨 균열 제어를 위한 최대 허용 중심간 보강근 간격, mm
 
 ·<img src="../../assets/70c5c271883149be1b927a51aea7fb3a4443affb675cc8eee1231a8d74dd62af.gif" alt="KCSC image">    : GFRP 보강근의 표면에 작용하는 평균 부착응력, MPa
 
@@ -646,7 +646,7 @@ $$
 V_f = \frac{A_{fv} f_{fv} d}{s} \tag{6.2-3}
 $$
 
-여기서, <img src="../../assets/2677c37063048791704bb8ba87c7ca741a54d796d1440e02a3d7163602630107.gif" alt="KCSC image">는 거리 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">내의 전단보강근의 전체 단면적이며, <img src="../../assets/92ff6e9aa8f60c99967525efdc7987e303f276b9fc6acecaf234fd87900228d5.gif" alt="KCSC image">는 전단설계를 위한 GFRP 보강근의 인장강도이다.
+여기서, <img src="../../assets/2677c37063048791704bb8ba87c7ca741a54d796d1440e02a3d7163602630107.gif" alt="KCSC image">는 거리 $`s`$내의 전단보강근의 전체 단면적이며, <img src="../../assets/92ff6e9aa8f60c99967525efdc7987e303f276b9fc6acecaf234fd87900228d5.gif" alt="KCSC image">는 전단설계를 위한 GFRP 보강근의 인장강도이다.
 
 (5) 극한상태에서 GFRP 전단보강근의 응력제한은 식 (6.2-4)로부터 산정하며, 이 값은 굽힘부의 인장강도 <img src="../../assets/f82c4c176f5417193332619ff623173535c85f9d11c9da39c09ef64c22de468b.gif" alt="KCSC image"> 이내이어야 한다.
 
@@ -666,7 +666,7 @@ $$
 V_f = \frac{A_{fv} f_{fv} d}{s} (\sin\theta_s + \cos\theta_s) \tag{6.2-6}
 $$
 
-여기서, <img src="../../assets/e56fa40ee4283be699fcbbcc7a5882c9c9fb8123ee920d5c9a89df2d04e9e6a9.gif" alt="KCSC image">는 경사스터럽과 부재축의 사이각이며, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격이다.
+여기서, <img src="../../assets/e56fa40ee4283be699fcbbcc7a5882c9c9fb8123ee920d5c9a89df2d04e9e6a9.gif" alt="KCSC image">는 경사스터럽과 부재축의 사이각이며, $`s`$는 부재축방향 보강근과 평행한 방향의 GFRP 스터럽 간격이다.
 
 (8) 연속 나선 형태의 GFRP 스터럽이 사용되는 경우 공칭 전단 저항은 식 (6.2-7)을 사용하여 계산한다.
 

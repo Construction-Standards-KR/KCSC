@@ -866,7 +866,7 @@ $$
 
 ② 압축 부재를 접합하는 외부 부재는 다음을 만족해야 한다.
 
-가. 부재의 강도는 4.2.2의 요구조건을 만족해야 하며 유효길이 <img src="../../assets/1bd7d39d99f5dc5c0924fc4ce3111d40562668707a4faa77bd6347eb1731443a.gif" alt="KCSC image">로 한다. 여기서 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 피치이다.
+가. 부재의 강도는 4.2.2의 요구조건을 만족해야 하며 유효길이 <img src="../../assets/1bd7d39d99f5dc5c0924fc4ce3111d40562668707a4faa77bd6347eb1731443a.gif" alt="KCSC image">로 한다. 여기서 $`s`$는 피치이다.
 
 나. 접합재가 여러 열로 배치된 경우, 부재의 강도는 폭 <img src="../../assets/91fd87f424a0ede9ce6e399cbe7f6687149ecb9b6d0a14fdbbba90c599d8a878.gif" alt="KCSC image">에 대해 1.6.5(1)②의 요구조건을 만족해야 한다. 여기서 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">는 게이지이다.
 

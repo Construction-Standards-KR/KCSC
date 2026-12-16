@@ -166,7 +166,7 @@ $$
 l_e = (K_e)(l) \tag{4.3-3}
 $$
 
-여기서, <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image"> : 압축부재의 유효길이
+여기서, $`l_e`$ : 압축부재의 유효길이
 
 <img src="../../assets/bc970b24f504a91755102874f3cfc846b00695dec4c4a2311f74c5632db8a622.gif" alt="KCSC image"> : 압축부재에 대한 좌굴길이계수
 
@@ -338,7 +338,7 @@ $$
 
 (3) 휨부재의 두께가 너비를 초과할 때, 즉 <img src="../../assets/662113a6dd3946a1e45c67b79d6c49080f92fcd797504be08796c0759af2d803.gif" alt="KCSC image">일 때에는 지점에서의 회전과 횡변위를 막기 위하여 횡방향지지가 지점에 설치한다. 지점에 횡방향지지가 설치되어 있을 때, 휨부재의 길이 전체에 대한 횡방향지지는 요구되지 않으며, 비지지길이 <img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image">는 양지점 사이의 거리 혹은 캔틸레버의 길이이다. 휨부재가 회전이나 횡변위에 저항하기 위하여 단부뿐만 아니라 중간에도 횡방향지지가 설치한다면 비지지길이 <img src="../../assets/347507f940c24943812795188f8776a16bcedfb6615fec40b20b6464cb2d5658.gif" alt="KCSC image">는 횡방향지지점 사이의 거리이다.
 
-(4) 단일지간 휨부재 또는 캔틸레버 휨부재에서의 유효경간 <img src="../../assets/3a5db61924146f5811151d5f86f77e5f931cd96d8139434b8b523c942fa35be9.gif" alt="KCSC image">는 표 4.4-1에 따른다.
+(4) 단일지간 휨부재 또는 캔틸레버 휨부재에서의 유효경간 $`l_e`$는 표 4.4-1에 따른다.
 
 (5) 휨부재의 세장비는 다음 식에 따라 산정하며, 그 값이 50을 초과하지 않도록 한다.
 
@@ -782,7 +782,7 @@ $$
 
 <img src="../../assets/ed56aa66a8d576b75982584bc46550c2c8e20b0aff99b7866ea84d8e1151ffb9.gif" alt="KCSC image"> :덮개용판재의 두께방향 전단강성계수(표 4.7-3 참조)
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">:전단벽의 높이
+$`h`$:전단벽의 높이
 
 <img src="../../assets/a7fb0c846b39c6f10c8effd3fc9e220a0d599d4cfce564cdb30ee18826cf5634.gif" alt="KCSC image">:전단벽의 윗면에 작용하는 설계하중에 의한 최대단위전단력
 
@@ -828,7 +828,7 @@ $$
 
 여기서, <img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image"> : 현재의 응력에 저항하는 부재의 인장 및 압축 저항
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">:모멘트저항요소간의 중심간 거리
+$`h`$:모멘트저항요소간의 중심간 거리
 
 : 격막에서 격막의 현재의 중심간 거리
 
@@ -892,7 +892,7 @@ $$
 
 <img src="../../assets/f52e471990f8adcd7e0f1a349b4f9f74eb624e6748e7726c3798934503daf5c5.gif" alt="KCSC image"> : 개구부가 있는 전단벽에 작용하는 전단하중
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 개구부가 있는 전단벽의 높이
+$`h`$ : 개구부가 있는 전단벽의 높이
 
 <img src="../../assets/1c10d00be83b666db250d3c5dbfe539e2f7f79bbacf5a9491ff14dde95dbbc07.gif" alt="KCSC image"> : 표 4.7.9의 전단저항보정계수
 

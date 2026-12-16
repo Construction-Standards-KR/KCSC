@@ -910,7 +910,7 @@ $`a`$ ：콘크리트압축응력블록의 깊이, mm
 
 <img src="../../assets/bfab2134e6eb109df3fa4e124b98e6982903d9acd201f4561b5bff3641101402.gif" alt="KCSC image"> ：강재데크플레이트 리브의 공칭높이, mm
 
-<img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image"> ：데크 위에 있는 콘크리트슬래브의 두께, mm
+$`t_c`$ ：데크 위에 있는 콘크리트슬래브의 두께, mm
 
 <img src="../../assets/e1100459632db94981240fc9fb4806fec2899ff85769a7c4a71f5d998fde1f0f.gif" alt="KCSC image"> ：하현재의 최하부면으로부터 하현재의 단면 중심축까지의 거리, mm
 
@@ -956,7 +956,7 @@ $$
 
 <img src="../../assets/32c8ebeb4d2641585fddd0311cd44c384f3c88ce45eefaa3f2da080417c778eb.gif" alt="KCSC image">＝스터드 전단연결재 1개의 공칭전단강도, N
 
-<img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image">＝데크 위에 있는 콘크리트슬래브 두께, mm
+$`t_c`$＝데크 위에 있는 콘크리트슬래브 두께, mm
 
 ##### 4.9.3.2 웨브재의 설계
 

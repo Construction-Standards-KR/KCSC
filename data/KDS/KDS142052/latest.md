@@ -84,9 +84,9 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·$`A_s`$ : 인장철근의 단면적, mm2
 
-·<img src="../../assets/b88855f45477d632c635dc18fd8f3c1abe6e6ed3b68fa7e5272720e53e459900.gif" alt="KCSC image"> : 정착된 철근을 따라 쪼개질 가능성이 있는 면을 가로질러 배치된 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 이내에 있는 횡방향 철근의 전체 단면적, mm2
+·<img src="../../assets/b88855f45477d632c635dc18fd8f3c1abe6e6ed3b68fa7e5272720e53e459900.gif" alt="KCSC image"> : 정착된 철근을 따라 쪼개질 가능성이 있는 면을 가로질러 배치된 간격 $`s`$ 이내에 있는 횡방향 철근의 전체 단면적, mm2
 
-·$`A_v`$ : 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> 이내에 있는 전단철근의 단면적, mm2
+·$`A_v`$ : 간격 $`s`$ 이내에 있는 전단철근의 단면적, mm2
 
 ·<img src="../../assets/4782bd0c7afd17d6ada1855094caafb9af785d68d19799747ec148f8e53d9763.gif" alt="KCSC image"> : 정착되거나 이어지는 철선 1개의 단면적, mm2
 
@@ -102,13 +102,13 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·<img src="../../assets/705e2b5e088a0062118d43d8321746fd1efe85eb156c3be94b4d92ac4308a411.gif" alt="KCSC image"> : 프리스트레싱 강재의 유효응력(모든 프리스트레스 손실이 발생된 후), MPa
 
-·<img src="../../assets/0d5b59ec750e9b637bba3501372e17796d2158de7c39e2d23a64292c00fca445.gif" alt="KCSC image"> : 콘크리트의 쪼갬인장강도, MPa
+·$`f_{sp}`$ : 콘크리트의 쪼갬인장강도, MPa
 
-·<img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image"> : 철근의 설계기준항복강도, MPa
+·$`f_y`$ : 철근의 설계기준항복강도, MPa
 
 ·<img src="../../assets/55c8d8f08d5256969e9523cd69ec082156dfb4f29da0dfe3c9074269980100fe.gif" alt="KCSC image"> : 횡방향 철근의 설계기준항복강도, MPa
 
-·<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image"> : 부재의 전체 두께, mm
+·$`h`$ : 부재의 전체 두께, mm
 
 ·<img src="../../assets/67f7cc1e099eb8da44f8f3ed086d16d89f370913913741fa226c4776a6222be8.gif" alt="KCSC image"> : 모멘트 팔길이, mm
 
@@ -130,7 +130,7 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·$`n`$ : 쪼개질 가능성이 있는 평면을 따라 정착되거나 이어지는 철근 또는 철선의 수
 
-·<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 구간 내에 있는 횡방향 철근의 최대 중심간 간격, mm
+·$`s`$ : 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 구간 내에 있는 횡방향 철근의 최대 중심간 간격, mm
 
 ·<img src="../../assets/f7ba72631fe3ca3a1feadda3c34e391ba1f15e0f38e9ef356b82cc2960bd271f.gif" alt="KCSC image"> : 정착되거나 이어지는 철선의 간격, mm
 
@@ -222,7 +222,7 @@ $$
 
 횡방향 철근이 배치되어 있더라도 설계를 간편하게 하기 위해 <img src="../../assets/35c995b96d3a970ad8e831bc35eae53ab4583b21beeb3a4dd02f257a0e3b22c0.gif" alt="KCSC image">으로 사용할 수 있다.
 
-(4)휨부재에 배치된 철근량이 해석에 의해 요구되는 소요철근량을 초과하는 경우는 계산된 정착길이에 <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">를 곱하여 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">를 감소시킬 수 있다. 다만, 이때 감소시킨 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 300mm 이상이어야 한다. 또한 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">를 발휘하도록 정착을 특별히 요구하는 경우에는 이를 적용하지 않는다.
+(4)휨부재에 배치된 철근량이 해석에 의해 요구되는 소요철근량을 초과하는 경우는 계산된 정착길이에 <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">를 곱하여 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">를 감소시킬 수 있다. 다만, 이때 감소시킨 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 300mm 이상이어야 한다. 또한 $`f_y`$를 발휘하도록 정착을 특별히 요구하는 경우에는 이를 적용하지 않는다.
 
 (5)설계기준항복강도가 550MPa을 초과하는 철근에 대해서는 다음을 만족하여야 한다.
 
@@ -272,7 +272,7 @@ $$
 
 ③ D35 이하 180°갈고리 철근에서 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간을 3$`d_b`$ 이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 수직으로 둘러싼 경우   0.8
 
-④ 전체 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">를 발휘하도록 정착을 특별히 요구하지 않는 단면에서 휨철근이 소요철근량 이상 배치된 경우                                                <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">
+④ 전체 $`f_y`$를 발휘하도록 정착을 특별히 요구하지 않는 단면에서 휨철근이 소요철근량 이상 배치된 경우                                                <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">
 
 다만, 상기 ②와 ③에서 첫 번째 띠철근 또는 스터럽은 갈고리의 구부러진 부분 바깥면부터 2$`d_b`$ 이내에서 갈고리의 구부러진 부분을 둘러싸야 한다.
 
@@ -398,7 +398,7 @@ $$
 
 ① 절단점에서 $`V_u`$가 <img src="../../assets/a247f29ef2c7ec7b9cfcca363b4dd45d659a2e5917d4c51a3428aebaa7dbff7b.gif" alt="KCSC image">을 초과하지 않는 경우
 
-② 절단점에서 <img src="../../assets/fa7d02497d5b949a4415c679bf88844b398c619abebb5c9288bce55b17410333.gif" alt="KCSC image"> 이상의 구간까지 절단된 철근 또는 철선을 따라 전단과 비틀림에 대해 필요한 양을 초과하는 스터럽이 배치되어 있는 경우. 이때 초과되는 스터럽의 단면적 $`A_v`$는 <img src="../../assets/84f7ed94c7a2e5c1df802b3d6beba09a86fd9a285f5e210d4a80c47e4b6738e2.gif" alt="KCSC image"> 이상이어야 하고 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 <img src="../../assets/d46533aee77ec438a2a5e38068c25b4184e07ae8d924dcefca0d5cf4f046fbf3.gif" alt="KCSC image"> 이내이어야 한다.
+② 절단점에서 <img src="../../assets/fa7d02497d5b949a4415c679bf88844b398c619abebb5c9288bce55b17410333.gif" alt="KCSC image"> 이상의 구간까지 절단된 철근 또는 철선을 따라 전단과 비틀림에 대해 필요한 양을 초과하는 스터럽이 배치되어 있는 경우. 이때 초과되는 스터럽의 단면적 $`A_v`$는 <img src="../../assets/84f7ed94c7a2e5c1df802b3d6beba09a86fd9a285f5e210d4a80c47e4b6738e2.gif" alt="KCSC image"> 이상이어야 하고 간격 $`s`$는 <img src="../../assets/d46533aee77ec438a2a5e38068c25b4184e07ae8d924dcefca0d5cf4f046fbf3.gif" alt="KCSC image"> 이내이어야 한다.
 
 ③ D35 이하의 철근이며, 연속철근이 절단점에서 휨모멘트에 필요한 철근량의 2배 이상 배치되어 있고, $`V_u`$가 <img src="../../assets/20c5c1ff4264e86d74a09486c87fb32f6074d8ea2c327ad60b01b2e73b774e35.gif" alt="KCSC image">을 초과하지 않는 경우
 
@@ -406,9 +406,9 @@ $$
 
 (1)단순부재에서 정모멘트 철근의 1/3 이상, 연속부재에서 정모멘트 철근의 1/4 이상을 부재의 같은 면을 따라 받침부까지 연장하여야 한다. 보의 경우는 이러한 철근을 받침부 내로 150mm 이상 연장하여야 한다.
 
-(2)휨부재가 횡하중을 지지하는 주 구조물의 일부일 때, (1)에 따라 받침부 내로 연장되어야 할 정모멘트 철근은 받침부의 안쪽 면에서 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">를 발휘할 수 있도록 정착하여야 한다.
+(2)휨부재가 횡하중을 지지하는 주 구조물의 일부일 때, (1)에 따라 받침부 내로 연장되어야 할 정모멘트 철근은 받침부의 안쪽 면에서 설계기준항복강도 $`f_y`$를 발휘할 수 있도록 정착하여야 한다.
 
-(3)단순받침부와 변곡점의 정모멘트 철근은 4.1.2에 따라 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">에 대하여 계산된 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">가 식 (4.4-1)을 만족하도록 철근지름을 제한하여야 한다.
+(3)단순받침부와 변곡점의 정모멘트 철근은 4.1.2에 따라 $`f_y`$에 대하여 계산된 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">가 식 (4.4-1)을 만족하도록 철근지름을 제한하여야 한다.
 
 $$
 l_d \le \frac{M_n}{V_u} \tag{4.4-1}
@@ -422,7 +422,7 @@ $$
 \frac{V_u - 0.5 \phi V_s}{M_n} \le \frac{l_a}{l_d j d} \tag{4.4-2}
 $$
 
-(5)깊은보의 단순 받침부에서 정모멘트 철근은 받침부 전면에서 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">를 발휘할 수 있도록 정착하여야 한다. KDS 14 20 24에 따라 설계하는 경우 정모멘트 철근은 KDS 14 20 24(4.3.3)에 따라 정착하여야 한다. 또한, 깊은보의 내부 받침부에서 정모멘트 철근은 연속되거나 인접 경간의 정모멘트 철근과 겹침이음이 되도록 설계하여야 한다.
+(5)깊은보의 단순 받침부에서 정모멘트 철근은 받침부 전면에서 $`f_y`$를 발휘할 수 있도록 정착하여야 한다. KDS 14 20 24에 따라 설계하는 경우 정모멘트 철근은 KDS 14 20 24(4.3.3)에 따라 정착하여야 한다. 또한, 깊은보의 내부 받침부에서 정모멘트 철근은 연속되거나 인접 경간의 정모멘트 철근과 겹침이음이 되도록 설계하여야 한다.
 
 #### 4.4.3 부모멘트 철근의 정착
 
@@ -476,9 +476,9 @@ $$
 
 (3) 용접이음과 기계적이음은 다음 강도 규정에 따라야 한다.
 
-① 용접이음은 KS D 3504의 용접용 철근을 사용해야 하며, 철근의 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">의 125% 이상을 발휘할 수 있어야 한다.
+① 용접이음은 KS D 3504의 용접용 철근을 사용해야 하며, 철근의 설계기준항복강도 $`f_y`$의 125% 이상을 발휘할 수 있어야 한다.
 
-② 기계적이음은 철근의 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">의 125% 이상을 발휘할 수 있어야 한다.
+② 기계적이음은 철근의 설계기준항복강도 $`f_y`$의 125% 이상을 발휘할 수 있어야 한다.
 
 (4) 철근이 굽혀진 부위에서는 용접이음할 수 없으며, 굽힘이 시작되는 부위에서 철근지름의 2배 이상 떨어진 곳에서부터 용접이음을 시작할 수 있다.
 
@@ -564,7 +564,7 @@ $$
 
 #### 4.6.1 인장 용접이형철망의 이음
 
-(1)용접이형철망을 겹침이음하는 최소 길이는 두 장의 철망이 겹쳐진 길이가 1.3<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 이상 또한 200mm 이상이어야 한다. 이때 겹침이음길이 내에서 각 철망의 가장 바깥에 있는 교차철선 사이의 간격은 50mm 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.1의 규정에 따라 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">에 대하여 계산된 정착길이이다.
+(1)용접이형철망을 겹침이음하는 최소 길이는 두 장의 철망이 겹쳐진 길이가 1.3<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 이상 또한 200mm 이상이어야 한다. 이때 겹침이음길이 내에서 각 철망의 가장 바깥에 있는 교차철선 사이의 간격은 50mm 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.1의 규정에 따라 $`f_y`$에 대하여 계산된 정착길이이다.
 
 (2)겹침이음길이 사이에 교차철선이 없는 용접이형철망의 겹침이음은 이형철선의 겹침이음 규정에 따라야 한다.
 
@@ -572,9 +572,9 @@ $$
 
 #### 4.6.2 인장 용접원형철망의 이음
 
-(1)이음 위치에서 배치된 철근량이 해석 결과 요구되는 소요철근량의 2배 미만인 경우 각 철망의 가장 바깥 교차철선 사이를 잰 겹침길이는 교차철선 한 마디 간격에 50mm를 더한 길이, 1.5<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 또는 150mm 중 가장 큰 값 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.2의 규정에 따라 철선의 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">에 대하여 계산된 정착길이이다.
+(1)이음 위치에서 배치된 철근량이 해석 결과 요구되는 소요철근량의 2배 미만인 경우 각 철망의 가장 바깥 교차철선 사이를 잰 겹침길이는 교차철선 한 마디 간격에 50mm를 더한 길이, 1.5<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 또는 150mm 중 가장 큰 값 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.2의 규정에 따라 철선의 설계기준항복강도 $`f_y`$에 대하여 계산된 정착길이이다.
 
-(2)이음 위치에서 배치된 철근량이 해석 결과 요구되는 소요철근량의 2배 이상인 경우 각 철망의 가장 바깥 교차철선 사이를 잰 겹침길이는 1.5<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 또는 50mm 중 큰 값 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.2의 규정에 따라 철선의 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">에 대하여 계산된 정착길이이다.
+(2)이음 위치에서 배치된 철근량이 해석 결과 요구되는 소요철근량의 2배 이상인 경우 각 철망의 가장 바깥 교차철선 사이를 잰 겹침길이는 1.5<img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 또는 50mm 중 큰 값 이상이어야 한다. 여기서, <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 4.2.2의 규정에 따라 철선의 설계기준항복강도 $`f_y`$에 대하여 계산된 정착길이이다.
 
 ### 4.7 기둥 철근이음에 관한 특별 규정
 
@@ -582,14 +582,14 @@ $$
 
 (2)계수하중에 의해 철근이 압축응력을 받는 경우 겹침이음은 4.5.3(1)과 (2)에 따라야 하며, 해당되는 경우에는 다음 ①과 ②에도 따라야 한다.
 
-① 띠철근 압축부재의 경우 겹침이음길이 전체에 걸쳐서 띠철근의 유효단면적이 각 방향 모두 0.0015<img src="../../assets/004ffa65263ce1aa377f2f589460a7f08503690d80eb12f6ba97cf29dc388888.gif" alt="KCSC image"> 이상이면 겹침이음길이에 계수 0.83을 곱할 수 있다. 그러나 겹침이음길이는 300mm 이상이어야 한다. 여기서, 유효단면적은 부재의 치수 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">에 수직한 띠철근 가닥의 전체 단면적이다.
+① 띠철근 압축부재의 경우 겹침이음길이 전체에 걸쳐서 띠철근의 유효단면적이 각 방향 모두 0.0015<img src="../../assets/004ffa65263ce1aa377f2f589460a7f08503690d80eb12f6ba97cf29dc388888.gif" alt="KCSC image"> 이상이면 겹침이음길이에 계수 0.83을 곱할 수 있다. 그러나 겹침이음길이는 300mm 이상이어야 한다. 여기서, 유효단면적은 부재의 치수 $`h`$에 수직한 띠철근 가닥의 전체 단면적이다.
 
 ②나선철근 압축부재의 경우 나선철근으로 둘러싸인 축방향 철근의 겹침이음길이에 계수 0.75를 곱할 수 있다. 그러나 겹침이음길이는 300mm 이상이어야 한다.
 
-(3)계수하중이 작용할 때 철근이 0.5<img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image"> 이하의 인장응력을 받고 어느 한 단면에서 전체 철근의 1/2을 초과하는 철근이 겹침이음되면 B급 이음으로, 전체 철근의 1/2 이하가 겹침이음되고 그 겹침이음이 교대로 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 이상 서로 엇갈려 있으면 A급 이음으로 하여야 한다.
+(3)계수하중이 작용할 때 철근이 0.5$`f_y`$ 이하의 인장응력을 받고 어느 한 단면에서 전체 철근의 1/2을 초과하는 철근이 겹침이음되면 B급 이음으로, 전체 철근의 1/2 이하가 겹침이음되고 그 겹침이음이 교대로 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 이상 서로 엇갈려 있으면 A급 이음으로 하여야 한다.
 
-(4)계수하중이 작용할 때 철근이 0.5<img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">보다 큰 인장응력을 받는 경우 겹침이음은 B급 이음으로 하여야 한다.
+(4)계수하중이 작용할 때 철근이 0.5$`f_y`$보다 큰 인장응력을 받는 경우 겹침이음은 B급 이음으로 하여야 한다.
 
 (5)기둥 철근의 용접이음 또는 기계적이음은 4.5.1(3)① 또는 4.5.1(3)②의 요구 조건을 만족하여야 한다.
 
-(6)4.5.3(4)와 (5)에 따른 단부 지압이음은 이음이 서로 엇갈려 있거나 이음 위치에서 추가철근이 배치된 경우 압축을 받는 기둥 철근에 적용할 수 있다. 기둥 각 면에 배치된 연속철근은 그 면에 배치된 수직철근량에 설계기준항복강도 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">의 25%를 곱한 값 이상의 인장강도를 가져야 한다.
+(6)4.5.3(4)와 (5)에 따른 단부 지압이음은 이음이 서로 엇갈려 있거나 이음 위치에서 추가철근이 배치된 경우 압축을 받는 기둥 철근에 적용할 수 있다. 기둥 각 면에 배치된 연속철근은 그 면에 배치된 수직철근량에 설계기준항복강도 $`f_y`$의 25%를 곱한 값 이상의 인장강도를 가져야 한다.

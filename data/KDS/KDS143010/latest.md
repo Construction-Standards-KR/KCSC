@@ -74,7 +74,7 @@ $$
 A_n = A_g - ndt + \sum \frac{s^2}{4g} t \tag{4.1-2}
 $$
 
-여기서, <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image"> : 2개의 연속된 구멍의 종방향 중심간격 (피치) (mm)
+여기서, $`s`$ : 2개의 연속된 구멍의 종방향 중심간격 (피치) (mm)
 
 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image"> : 파스너 게이지선 사이의 횡방향 중심간격 (게이지) (mm)
 
@@ -162,7 +162,7 @@ $$
 
 ①  압연이나 성형 단면의 복부에 대하여, <img src="../../assets/aa9bc3ddcb98be59ba7beaf5d7e708eb804b3e06c9e30ee1eeecd883dabcae23.gif" alt="KCSC image">는 각 플랜지에서 필렛이나 모서리 반경을 감한 플랜지 사이의 순간격이다. <img src="../../assets/772104329c83138d370e6fdbf96c02c1e948c441fd4d7724ac1195dc8e5b5080.gif" alt="KCSC image">는 도심에서 필렛이나 모서리 반경을 감한 압축플랜지의 내측 면까지 거리의 2배이다.
 
-②  조립단면의 복부에 대하여 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 인접한 파스너의 열간거리 또는 용접한 경우 플랜지 사이의 순간격이며, <img src="../../assets/772104329c83138d370e6fdbf96c02c1e948c441fd4d7724ac1195dc8e5b5080.gif" alt="KCSC image">는 도심으로부터 압축플랜지에서 제일 가까운 파스너열 또는 용접한 경우 압축플랜지의 내측 면까지 거리의 2배이다.
+②  조립단면의 복부에 대하여 $`h`$는 인접한 파스너의 열간거리 또는 용접한 경우 플랜지 사이의 순간격이며, <img src="../../assets/772104329c83138d370e6fdbf96c02c1e948c441fd4d7724ac1195dc8e5b5080.gif" alt="KCSC image">는 도심으로부터 압축플랜지에서 제일 가까운 파스너열 또는 용접한 경우 압축플랜지의 내측 면까지 거리의 2배이다.
 
 ③  조립단면에서 플랜지 또는 다이아프램 플레이트에 대하여 폭 $`b`$는 파스너열 또는 용접선간의 거리이다.
 
@@ -598,7 +598,7 @@ $$
 
 ① 단면의 높이 폭비 <img src="../../assets/52e95fce50ea5c3bc00156f0cfd15ffb98d36ebe0e7d55f2d00e1423950941a9.gif" alt="KCSC image">는 6 이하이어야 한다.
 
-② 플랜지의 두께 <img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">는 복부의 두께<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">의 2배 이하이어야 한다.
+② 플랜지의 두께 $`t_p`$는 복부의 두께<img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">의 2배 이하이어야 한다.
 
 ③ 횡지지길이 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">는 식 (4.5-15)와 식 (4.5-16)의 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image"> 중 큰 값 이하이어야 한다.
 
@@ -656,7 +656,7 @@ $$
 
 <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image"> : 플랜지 사이의 순  높이
 
-이 경우, 전단면적은 플랜지 사이의 복부 높이 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">와 복부 두께 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">의 곱으로 산정한다.
+이 경우, 전단면적은 플랜지 사이의 복부 높이 $`h`$와 복부 두께 <img src="../../assets/f4807a2977e75d8248cd2b1f590b4917e4c7421d41c28d8fe5a240af0a479711.gif" alt="KCSC image">의 곱으로 산정한다.
 
 ##### 4.5.3.2 형강의 플랜지가 전단력을 받는 경우
 

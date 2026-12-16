@@ -122,7 +122,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/4879fb752eeb528284dd7ed9c30ee4dc56ec86bfb227978a987b74534fd53f93.gif" alt="KCSC image">: 퇴사압(kN/㎡)
 
-·<img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image">: 수심 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">까지의 총 동수압(kN/㎡)
+·<img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image">: 수심 $`h`$까지의 총 동수압(kN/㎡)
 
 ·<img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image">: 파압(kN/㎡)
 
@@ -206,7 +206,7 @@ $$
 P_t = \frac{7}{12} W_w K_1 H^{1/2} h^{3/2} \tag{1.6-2}
 $$
 
-식에서, <img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image"> : 수심 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">까지의 총 동수압(kN/㎡)
+식에서, <img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image"> : 수심 $`h`$까지의 총 동수압(kN/㎡)
 
 (5) 양압력
 
@@ -552,7 +552,7 @@ $$
 
 (4) 특별히 다른 규정이 없을 경우 $`f_{ck}`$는 재령 91일 강도를 기준으로 한다. 다른 재령에 시험을 했다면 $`f_{ck}`$의 시험일자를 설계도나 시방서에 명시한다.
 
-(5) 콘크리트 쪼갬인장강도 <img src="../../assets/0d5b59ec750e9b637bba3501372e17796d2158de7c39e2d23a64292c00fca445.gif" alt="KCSC image">에 관한 설계규정을 적용해야 할 경우에는 규정된 $`f_{ck}`$값에 해당하는 <img src="../../assets/0d5b59ec750e9b637bba3501372e17796d2158de7c39e2d23a64292c00fca445.gif" alt="KCSC image">의 값을 설정하기 위해서는 시험실 시험을 실시한다.
+(5) 콘크리트 쪼갬인장강도 $`f_{sp}`$에 관한 설계규정을 적용해야 할 경우에는 규정된 $`f_{ck}`$값에 해당하는 $`f_{sp}`$의 값을 설정하기 위해서는 시험실 시험을 실시한다.
 
 (6) 쪼갬인장강도 시험결과를 현장 콘크리트의 적합성 판단기준으로 사용할 수 없다.
 

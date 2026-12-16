@@ -1634,11 +1634,11 @@ $`f_{ck}`$   :       콘크리트의 설계기준 압축강도(MPa)
 
 <img src="../../assets/a22c97e0132938a720b8fb8561f58dcb0300e30c5721466014c5c7eac0f3759b.gif" alt="KCSC image">  :       설계하중으로 인한 비제어 플랜지 중앙점의 휨응력(MPa)
 
-<img src="../../assets/76ed863550157806c95bd76e2193c5518fa249c241e0843d700af019ffb4d5ed.gif" alt="KCSC image">   :       <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> 상태의 철근응력; 리브 웨브에서 면외 휨응력(MPa)
+$`f_r`$   :       <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> 상태의 철근응력; 리브 웨브에서 면외 휨응력(MPa)
 
-<img src="../../assets/93c0777edcb49b4ee8b3669f43ea3d569ac7821941a5c79279f64396bf8d3074.gif" alt="KCSC image">   :       사용하중조합I에 의한 이음점에서 검토대상 플랜지 두께 중앙에서의 최대 휨응력(MPa)
+$`f_s`$   :       사용하중조합I에 의한 이음점에서 검토대상 플랜지 두께 중앙에서의 최대 휨응력(MPa)
 
-<img src="../../assets/99921f8e8a212fc08e0350da149ad4ed6faa79c9d97dbfffb862213b258f0c4c.gif" alt="KCSC image">   :       교각 주철근의 휨응력 범위(MPa); 피로하중조합 하의 종방향 철근의 응력범위(MPa)
+$`f_{sr}`$   :       교각 주철근의 휨응력 범위(MPa); 피로하중조합 하의 종방향 철근의 응력범위(MPa)
 
 <img src="../../assets/77a95dc244ef20d195c4c0de9ab50f81ad5af4b0c7efac1ad09cd9e5e5165ff7.gif" alt="KCSC image">   :       서로 다른 하중으로 발생하는 인장플랜지 휨응력의 합(MPa)
 
@@ -1656,7 +1656,7 @@ $`f_{ck}`$   :       콘크리트의 설계기준 압축강도(MPa)
 
 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">     :       볼트열 간의 거리; 갭 K이음에서 용접부를 무시한 지강관 끝 사이의 간격(mm)
 
-<img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">     :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리, 조립단면의 경우 연결재선 사이의 거리 또는 용접한 경우에는 플랜지 간 순거리; 수평경계요소의 중심간 거리(mm); 좌굴의 부재축에 수직인 각 요소의 중심 간의 거리(mm)
+$`h`$     :       압연강재의 경우 필릿 또는 코너 반경을 제외한 플랜지 간 순거리, 조립단면의 경우 연결재선 사이의 거리 또는 용접한 경우에는 플랜지 간 순거리; 수평경계요소의 중심간 거리(mm); 좌굴의 부재축에 수직인 각 요소의 중심 간의 거리(mm)
 
 <img src="../../assets/517969bfe404705e8f3de1afbf08aa286afe1185961dbb42cc908a9638bf80ff.gif" alt="KCSC image">    :       리브웨브의 경사부분의 길이(mm)
 
@@ -1698,7 +1698,7 @@ $`h_c`$    :       압연형강의 경우 중립축으로부터 압축플랜지�
 
 <img src="../../assets/909801cabfadc01d2380fa2bb9bdb3bdbf2a1398f8504692b1481c06cd331456.gif" alt="KCSC image">     :       연직 대 수평경사 2:1로 산정한 차량진행 직각방향 활하중 분포폭 (m)
 
-<img src="../../assets/9b5e24978a56014706454e98a4f8a80b2f97558350e3cbd122ebf479b364b1a2.gif" alt="KCSC image">     :       연직 대 수평경사 1:1로 산정한 차량진행 방향 활하중 분포폭 (m)
+$`l_s`$     :       연직 대 수평경사 1:1로 산정한 차량진행 방향 활하중 분포폭 (m)
 
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image">   :       웨브 이음판 볼트의 수직방향 열수
 
@@ -1732,7 +1732,7 @@ $`n`$    :       트럭당 응력범위의 반복횟수; 강재에 대한 콘크
 
 <img src="../../assets/fadada946f03bf3a09c9b571c6c8c20e27f1a1da66355da2c49a61b0a7354267.gif" alt="KCSC image">    :       전단중심에 대한 극2차반경(회전반경)(mm)
 
-<img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">    :       인접한 2개 구멍의 응력방향 중심간격; 횡방향 철근의 종방향 간격; 합성 구조 부재의 종축을 따라 배치된 횡철근의 간격(mm)
+$`s`$    :       인접한 2개 구멍의 응력방향 중심간격; 횡방향 철근의 종방향 간격; 합성 구조 부재의 종축을 따라 배치된 횡철근의 간격(mm)
 
 <img src="../../assets/13484702a172d8339c5777a7ee4bc0df35d4c7e1e85136f6c6ac1a1c30a789f7.gif" alt="KCSC image">    :       합성 박스플랜지에서 전단연결재 사이의 횡방향 최대간격 (mm)
 
@@ -1746,7 +1746,7 @@ $`n`$    :       트럭당 응력범위의 반복횟수; 강재에 대한 콘크
 
 <img src="../../assets/5449a942985c0563f73f918892da34a10577860321da84d86383295cb652aa7a.gif" alt="KCSC image">    :       겹친 지강관의 두께(mm)
 
-<img src="../../assets/2eea618873a2ab50b7a6ab62578518f020e44c816a17f4bc8fba628ff08c84b2.gif" alt="KCSC image">    :       보강될 플랜지의 두께(mm)
+$`t_c`$    :       보강될 플랜지의 두께(mm)
 
 <img src="../../assets/2b4eb402c0277d9e209111714fd626c947f0cacd363be81730393ea4c3f6d213.gif" alt="KCSC image">    :       기둥 플랜지의 두께(mm)
 
@@ -1754,7 +1754,7 @@ $`n`$    :       트럭당 응력범위의 반복횟수; 강재에 대한 콘크
 
 <img src="../../assets/a1421bebd1cd983b32ea6e06b490144d178e04580b1b5ab15647a3eefcd0984b.gif" alt="KCSC image">  :       표면의 보강효과를 포함하는 바닥판의 유효두께(mm)
 
-<img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">    :       플랜지의 두께; ㄷ형강 전단연결재 플랜지의 두께(mm)
+$`t_p`$    :       플랜지의 두께; ㄷ형강 전단연결재 플랜지의 두께(mm)
 
 <img src="../../assets/d7302998861b397aaa7759d6a42a10222ed683fd3abf90a012257074b3defc2c.gif" alt="KCSC image">   :       하부플랜지의 두께(mm)
 
