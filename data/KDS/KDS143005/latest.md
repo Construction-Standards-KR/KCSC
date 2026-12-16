@@ -348,7 +348,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`C_m`$       :       관성력계수 (원형 부재일 경우 1.5~2.0)
 
-● <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">        :       형상계수
+● $`C_s`$        :       형상계수
 
 ●         :       고정하중; 원형 강관의 외경 (mm)
 
@@ -360,11 +360,11 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/0fec1dc3f037432a6336f92e84cc6d20ac5939c4a3160fda146c3a27b02b8b39.gif" alt="KCSC image">       :       압축력이 없는 경우 허용휨응력 (MPa)
 
-● <img src="../../assets/fc255bc01f602326927654bf85c2f66abfa2d4a7c49c8e1cdece6af24cebc793.gif" alt="KCSC image">        :       허용압축응력(MPa)
+● $`F_c`$        :       허용압축응력(MPa)
 
 ● <img src="../../assets/05f9132cc4419b1b5def852f98d61288b7b00964e19008a1457b78fc8a5d54c4.gif" alt="KCSC image">       :       휨모멘트가 없는 경우 허용압축응력 (MPa)
 
-● <img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image">        :       탄성좌굴응력 (MPa)
+● $`F_{\varepsilon}`$        :       탄성좌굴응력 (MPa)
 
 ● <img src="../../assets/1775d03617c7d23415be059ee2b81f8207b78101170b7a571990d438e44e8e00.gif" alt="KCSC image">       :       임계후프응력 (MPa)
 
@@ -476,9 +476,9 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`a`$         :       수직 보강재 사이의 거리
 
-● <img src="../../assets/ac6ac7713cf339789527beef014e75d820daa9aa4b956c9cd4415bbd01772862.gif" alt="KCSC image">         :       <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> 방향의 모멘트 확대계수
+● <img src="../../assets/ac6ac7713cf339789527beef014e75d820daa9aa4b956c9cd4415bbd01772862.gif" alt="KCSC image">         :       $`x`$ 방향의 모멘트 확대계수
 
-● <img src="../../assets/e7abe3abb3a828029ba7930d867da735d25aa1ac59d08600957001a4af5bc455.gif" alt="KCSC image">         :       <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image"> 방향의 모멘트 확대계수
+● <img src="../../assets/e7abe3abb3a828029ba7930d867da735d25aa1ac59d08600957001a4af5bc455.gif" alt="KCSC image">         :       $`y`$ 방향의 모멘트 확대계수
 
 ● <img src="../../assets/1e4a393203045e2f7b89d1546d51d96c616ff03b137d7f7596e9df3dad802686.gif" alt="KCSC image">         :       기둥 면과 접한 콘크리트 부분의 폭 (mm)
 

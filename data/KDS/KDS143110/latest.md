@@ -378,7 +378,7 @@ $$
 P_n = F_{cr}A_g \tag{4.2-1}
 $$
 
-(2) 임계좌굴응력 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">은 다음과 같이 산정한다.
+(2) 임계좌굴응력 $`F_{c\tau}`$은 다음과 같이 산정한다.
 
 ① <img src="../../assets/ccb9ef45befba1a23e17b4c3023a6e0ac6c48d05cb23996d9a34b61d4a6812ee.gif" alt="KCSC image"> 또는 <img src="../../assets/c09925656fbde377d7fe057e257940594f6ec0c1ade8df8a248dbaab5bc7ff8e.gif" alt="KCSC image">인 경우
 
@@ -392,7 +392,7 @@ $$
 F_{cr} = 0.877 F_e \tag{4.2-3}
 $$
 
-여기서,       <img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image"> : 탄성좌굴해석을 통하여 구하는 탄성좌굴응력
+여기서,       $`F_{\varepsilon}`$ : 탄성좌굴해석을 통하여 구하는 탄성좌굴응력
 
 <img src="../../assets/edc0da3bb1de5b37758a28b8505fa8fff16b9d9427a6bd0086c69eb85a3e4a16.gif" alt="KCSC image">(MPa)                               (4.2-4)
 
@@ -418,7 +418,7 @@ $$
 P_n = F_{cr}A_g \tag{4.2-5}
 $$
 
-(3) 임계좌굴응력 <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image">은 식 (4.2-2) 또는 식 (4.2-3)에 의해 계산하며, 이 경우에 적용되는 비틀림 또는 휨비틀림 탄성 좌굴응력(<img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image">)은 다음과 같이 산정한다.
+(3) 임계좌굴응력 <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image">은 식 (4.2-2) 또는 식 (4.2-3)에 의해 계산하며, 이 경우에 적용되는 비틀림 또는 휨비틀림 탄성 좌굴응력($`F_{\varepsilon}`$)은 다음과 같이 산정한다.
 
 ① 전단중심을 중심으로 비틀리는 2축대칭 부재의 경우
 
@@ -426,15 +426,15 @@ $$
 F_e = \left[ \frac{\pi^2 E C_w}{L_{cz}^2} + G J \right] \frac{1}{I_x + I_y} \tag{4.2-8}
 $$
 
-② 전단중심을 중심으로 비틀리는 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대칭인 1축대칭 부재의 경우
+② 전단중심을 중심으로 비틀리는 $`y`$축에 대칭인 1축대칭 부재의 경우
 
 $$
 F_e = \left( \frac{F_{ey} + F_{ez}}{2H} \right) \left[ 1 - \sqrt{1 - \frac{4F_{ey}F_{ez}H}{(F_{ey} + F_{ez})^2}} \right] \tag{4.2-9}
 $$
 
-ㄷ형강과 같이 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축에 대칭인 1축대칭 부재의 경우 식 (4.2-9)는 <img src="../../assets/88ae9f5afd74940e9b70606960e9db41b55e04eb5bbe1d540dea302743b26350.gif" alt="KCSC image">대신 <img src="../../assets/a9fd5eef5434cfc5613a63b87f6f67f28596a6a3f03cc370794a9f66c80e9cc9.gif" alt="KCSC image">를 적용한다.
+ㄷ형강과 같이 $`x`$축에 대칭인 1축대칭 부재의 경우 식 (4.2-9)는 $`F_{\varepsilon\mu}`$대신 $`F_{\varepsilon x}`$를 적용한다.
 
-③  전단중심을 중심으로 비틀리는 비대칭 부재의 경우 다음 3차 방정식의 해 중 가장 작은 해를 <img src="../../assets/83ff955926bc7a909c7742a199e65cf79eec4185f000ba11d7351f26de1c9af2.gif" alt="KCSC image">를 사용한다.
+③  전단중심을 중심으로 비틀리는 비대칭 부재의 경우 다음 3차 방정식의 해 중 가장 작은 해를 $`F_{\varepsilon}`$를 사용한다.
 
 $$
 (F_e - F_{ex})(F_e - F_{ey})(F_e - F_{ez}) - F_e^2(F_e - F_{ey})\left(\frac{x_0}{r_0}\right)^2 - F_e^2(F_e - F_{ex})\left(\frac{y_0}{r_0}\right)^2 = 0 \tag{4.2-10}
@@ -456,7 +456,7 @@ $$
 
 <img src="../../assets/8eb472cb3bf197585ed60e3a3c14c0473dcbbc0bf564a941fa14d8d2b1eff5c2.gif" alt="KCSC image"> : 단면의 도심에서 전단중심까지의 거리(mm)
 
-2축대칭 H형단면의 경우, <img src="../../assets/10dac4ee080e3e88de95770c9936f740290753d37bb0ece342e8022558313fe6.gif" alt="KCSC image"> 값을 사용할 수 있다. 여기서, <img src="../../assets/0f1edb243dd4dd1df21e953e7352118708b3005e37396463a36dcc1ba21640b5.gif" alt="KCSC image">는 플랜지 도심 간의 거리를 나타낸다. T형강과  쌍ㄱ형강의 경우, <img src="../../assets/e73365ce984345dc7f3179740f1ba285b29db5416fed2bb77b3909596b56a8d6.gif" alt="KCSC image">를 계산할 때 <img src="../../assets/ef743c7d89dfde355713148ccc8eec97bcea788b5ee20ac452b878226ac1c359.gif" alt="KCSC image">를 포함한 항을 삭제하고 <img src="../../assets/7dd7cc2282363dd1d13482f88aaad30a7f8f10b0df444e6dfb98d63f553c7134.gif" alt="KCSC image">를 0으로 놓는다.
+2축대칭 H형단면의 경우, <img src="../../assets/10dac4ee080e3e88de95770c9936f740290753d37bb0ece342e8022558313fe6.gif" alt="KCSC image"> 값을 사용할 수 있다. 여기서, <img src="../../assets/0f1edb243dd4dd1df21e953e7352118708b3005e37396463a36dcc1ba21640b5.gif" alt="KCSC image">는 플랜지 도심 간의 거리를 나타낸다. T형강과  쌍ㄱ형강의 경우, <img src="../../assets/e73365ce984345dc7f3179740f1ba285b29db5416fed2bb77b3909596b56a8d6.gif" alt="KCSC image">를 계산할 때 $`C_\omega`$를 포함한 항을 삭제하고 <img src="../../assets/7dd7cc2282363dd1d13482f88aaad30a7f8f10b0df444e6dfb98d63f553c7134.gif" alt="KCSC image">를 0으로 놓는다.
 
 ④  전단중심으로부터 떨어진 횡지지를 갖는 부재의 경우, 탄성비틀림좌굴하중 <img src="../../assets/b8ed7aceaf94b02832396d00fab4ffcc4cc06f78579894e4a9100be88dba6329.gif" alt="KCSC image">은 해석을 통해 결정한다.
 
@@ -632,7 +632,7 @@ $$
 
 여기서, $`A_e`$ : 감소된 유효폭 $`b_e`$, <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> 또는 <img src="../../assets/fc35814dba658cd1d36afa3e03455e8352a9f0fd75339af2e557d142e0237a4f.gif" alt="KCSC image">에 기초하여 계산된 단면의 유효면적 또는 식 (4.2-23) 또       는 식 (4.2-24)로 계산된 단면적의 합
 
-<img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> : 4.2.3 또는 4.2.4에 따라 계산된 임계응력. ㄱ형강의 경우 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">은 단지 4.2.3에 의해 계       산한다.
+$`F_{c\tau}`$ : 4.2.3 또는 4.2.4에 따라 계산된 임계응력. ㄱ형강의 경우 $`F_{c\tau}`$은 단지 4.2.3에 의해 계       산한다.
 
 (2) 유효단면적 $`A_e`$는 전체단면적 $`A_a`$로부터 <img src="../../assets/5d726ccc112e1b02d30feafe9f1091ece85d21076e6a4a632c8a16fd4516eabd.gif" alt="KCSC image">로 계산된  감소된 단면적을 감하여 산정할 수 있다.
 
@@ -762,7 +762,7 @@ $$
 
 여기서, <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복강도(MPa)
 
-<img src="../../assets/52d55fd736fc7d7f257918e9ad3b32639d92ba711bb730774cd0334ff7ce97ba.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축에 대한 소성단면계수(mm3)
+<img src="../../assets/52d55fd736fc7d7f257918e9ad3b32639d92ba711bb730774cd0334ff7ce97ba.gif" alt="KCSC image"> : $`x`$축에 대한 소성단면계수(mm3)
 
 (2) 횡비틀림좌굴강도
 
@@ -878,7 +878,7 @@ $$
 F_{cr} = \frac{C_b \pi^2 E}{\left(\frac{L_b}{r_t}\right)^2} \sqrt{1 + 0.078 \frac{J}{S_{xc}h_0}\left(\frac{L_b}{r_t}\right)^2} \tag{4.3-15}
 $$
 
-가. <img src="../../assets/72a6fdb016d384640fb00408d57af95a0001e6700a8a95db329d6b4f7f6387b0.gif" alt="KCSC image">의 경우, <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">의 값은 0으로 한다. <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image">는 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대한 압축플랜지의 단면2차모멘트이다. 응력 <img src="../../assets/f0dcd15ca3e150c035517c21232aabd59295fa5d8837bd216a411f3a1825df0d.gif" alt="KCSC image">은 다음과 같이 산정한다.
+가. <img src="../../assets/72a6fdb016d384640fb00408d57af95a0001e6700a8a95db329d6b4f7f6387b0.gif" alt="KCSC image">의 경우, <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">의 값은 0으로 한다. <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image">는 $`y`$축에 대한 압축플랜지의 단면2차모멘트이다. 응력 <img src="../../assets/f0dcd15ca3e150c035517c21232aabd59295fa5d8837bd216a411f3a1825df0d.gif" alt="KCSC image">은 다음과 같이 산정한다.
 
 (가) <img src="../../assets/f9bc8b40f032e5402cfbc65a7fff3f93263c342b3f250ca3525f39019f0727fd.gif" alt="KCSC image">의 경우
 
@@ -1332,7 +1332,7 @@ $$
 
 여기서, <img src="../../assets/918ef900107ea925b752dc23f6341d4fcf1703c6ebdc4a70d64eea3c43b69c40.gif" alt="KCSC image"> : 탄성단면계수(mm3)
 
-임계응력 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">은 다음과 같이 구한다.
+임계응력 $`F_{c\tau}`$은 다음과 같이 구한다.
 
 ① <img src="../../assets/464b8eb60092660075d88f702f119fa8648be3014e1b3deffc622c009887830c.gif" alt="KCSC image">인 경우
 
@@ -1354,7 +1354,7 @@ $$
 
 ###### 4.3.2.1.1.10 단일ㄱ형강
 
-이 조항은 횡비틀림 지지가 있거나 횡비틀림 지지가 없는 단일ㄱ형강에 대하여 적용한다.  연속적인 횡비틀림 지지가 되어 있는 단일ㄱ형강의 경우에는 기본축인 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">, <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축을 기준으로 한 단면제계수를 이용하여 설계가능하며, 연속적인 횡비틀림 지지가 없는 경우에는 단면의 주축(강축, 약축)을 기준으로 한 단면제계수를 이용하여 설계해야 한다.  공칭휨강도 $`M_n`$은 항복강도(소성모멘트), 횡비틀림좌굴강도, ㄱ형강 다리의 국부좌굴강도의 한계상태 중 최솟값으로 한다.
+이 조항은 횡비틀림 지지가 있거나 횡비틀림 지지가 없는 단일ㄱ형강에 대하여 적용한다.  연속적인 횡비틀림 지지가 되어 있는 단일ㄱ형강의 경우에는 기본축인 $`x`$, $`y`$축을 기준으로 한 단면제계수를 이용하여 설계가능하며, 연속적인 횡비틀림 지지가 없는 경우에는 단면의 주축(강축, 약축)을 기준으로 한 단면제계수를 이용하여 설계해야 한다.  공칭휨강도 $`M_n`$은 항복강도(소성모멘트), 횡비틀림좌굴강도, ㄱ형강 다리의 국부좌굴강도의 한계상태 중 최솟값으로 한다.
 
 (1) 항복강도
 
@@ -1646,7 +1646,7 @@ $$
 
 가. <img src="../../assets/e17d26007846d45d7b25026d2326e8387e9ab0631f9bc08fbb876f23cb54dd4c.gif" alt="KCSC image">  인 압연 H형강의 웨브의 경우, <img src="../../assets/d42aaae747c60616f3c0e15a597d031539e4b8a516e893767253c85a578ec3df.gif" alt="KCSC image"> 및 <img src="../../assets/9fd37a90fd46a2e34dfac0946a19eacf842e4b8fe2571ebcc72cf11513f95e42.gif" alt="KCSC image">을 적용한다.
 
-나. 원형강관을 제외한 모든 2축대칭 단면, 1축대칭 단면 및 ㄷ형강의 전단상수 <img src="../../assets/033bb7f7988a3969550404b74749c1a478c320cec1f3161462787e43eaf4e422.gif" alt="KCSC image">는 다음과 같이 산정한다.
+나. 원형강관을 제외한 모든 2축대칭 단면, 1축대칭 단면 및 ㄷ형강의 전단상수 $`C_v`$는 다음과 같이 산정한다.
 
 (가) <img src="../../assets/9f8f1e0812ee446c944b6ddbf39b24d4ebdc7b3811f87390d8bf66e3ffa39f02.gif" alt="KCSC image">  일 때
 
@@ -2754,7 +2754,7 @@ $$
 C_b = 1.75 - 1.05 \left(\frac{f_1}{f_2}\right) + 0.3 \left(\frac{f_1}{f_2}\right)^2 \le 2.3 \tag{4.3-173}
 $$
 
-<img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> $`\equiv`$ 탄성 횡비틀림좌굴응력 (MPa)
+$`F_{c\tau}`$ $`\equiv`$ 탄성 횡비틀림좌굴응력 (MPa)
 
 $$
 = \frac{C_b R_b \pi^2 E}{(L_b / r_t)^2} \tag{4.3-174}
@@ -2770,7 +2770,7 @@ $$
 
 <img src="../../assets/df6a58e0a19fa80a9f3ee53b8315dd1fe27ab3bade7ff3b6f567cf9ceb79837a.gif" alt="KCSC image"> : 잔류응력의 영향을 포함한 공칭항복강도에 도달할 때 압축플랜지 응력. 압축플랜지 횡방향 휨은 고려치 않고 0.7<img src="../../assets/bd3d00ba4551a8338f7726aa3f70032c85dde7e8f62222ae8eeb6ecb32aaafa3.gif" alt="KCSC image">와 <img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> 가운데 작은 값이지만 0.5<img src="../../assets/bd3d00ba4551a8338f7726aa3f70032c85dde7e8f62222ae8eeb6ecb32aaafa3.gif" alt="KCSC image"> 이상이어야 한다.
 
-<img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image"> : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">는 부록 B.3.1을 적용하여 구할 수 있다.
+$`D_c`$ : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 $`D_c`$는 부록 B.3.1을 적용하여 구할 수 있다.
 
 <img src="../../assets/50bad19d722afceeae2d749b9771be8eda35547a06a40b05f3f6ead8fae31ffd.gif" alt="KCSC image"> : 고려 중인 플랜지의 비지지길이 구간 중앙점에서의 횡방향 휨을 고려하지 않은 휨응력으로 최대 압축응력을 발생시키거나 압축이 전혀 작용하지 않는 경우에는 최소 인장응력을 발생시키는 설계모멘트로 산정한다. 이 응력은 계수하중에 의한 응력이며 압축일 경우가 양의 값이며 인장인 경우는 음의 값이다(MPa).
 
@@ -3910,7 +3910,7 @@ $$
 F_{nc}=F_{cb}\sqrt{1-\left(\frac{f_{v}}{\phi_{v}F_{cv}}\right)^{2}} \tag{4.3-265}
 $$
 
-①  여기서, <img src="../../assets/51be68a0bd819326a58a0af796e65038d3d4bfd5fc68324f7439345505034cb9.gif" alt="KCSC image">는 플랜지의 공칭압축좌굴강도로 다음과 같이 구한다.
+①  여기서, $`F_{cb}`$는 플랜지의 공칭압축좌굴강도로 다음과 같이 구한다.
 
 가. <img src="../../assets/715e8cacae598ca78a68558bce0b4e0dfbc73ce2ef4a339ad6d7fc7cef25992f.gif" alt="KCSC image">인 경우
 
@@ -4444,7 +4444,7 @@ $$
 
 ##### 4.4.1.1 압축력과 휨을 받는 1축 및 2축 대칭단면 부재
 
-(1) 2축 대칭단면 부재와 <img src="../../assets/c65e64a25f1e00254b2e8b34c5994e93e17c099eed205d22e7760e68f26cfc6a.gif" alt="KCSC image">의 값이 0.1 이상 0.9 이하로서 기하축(<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축 또는/과 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축)으로만 휨이 발생하도록 구속된 1축 및 2축 대칭단면 부재에 있어서 휨과 압축력의 상관관계는 식 (4.4-1)과 식 (4.4-2)에 의해 제한된다. 여기서, <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image">는 압축력을 받는 플랜지의 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대한 단면2차모멘트를 나타낸다. 이 조항의 규정 대신 4.4.2의 규정을 적용할 수 있다.
+(1) 2축 대칭단면 부재와 <img src="../../assets/c65e64a25f1e00254b2e8b34c5994e93e17c099eed205d22e7760e68f26cfc6a.gif" alt="KCSC image">의 값이 0.1 이상 0.9 이하로서 기하축($`x`$축 또는/과 $`y`$축)으로만 휨이 발생하도록 구속된 1축 및 2축 대칭단면 부재에 있어서 휨과 압축력의 상관관계는 식 (4.4-1)과 식 (4.4-2)에 의해 제한된다. 여기서, <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image">는 압축력을 받는 플랜지의 $`y`$축에 대한 단면2차모멘트를 나타낸다. 이 조항의 규정 대신 4.4.2의 규정을 적용할 수 있다.
 
 ① <img src="../../assets/b90242518a16fd0704efd0d5aa5bd678fa919c0dccfe196b6599e62b8c46bd7c.gif" alt="KCSC image">인 경우
 
@@ -4476,7 +4476,7 @@ $$
 
 ##### 4.4.1.2 인장력과 휨을 받는 1축 및 2축 대칭단면 부재
 
-(1) 기하축(<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축 또는/과 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축)으로만 휨이 발생하도록 구속된 1축 대칭단면 부재에 있어서 휨과 인장력의 상관관계는 식 (4.4-1) 및 식 (4.4-2)로 제한한다.
+(1) 기하축($`x`$축 또는/과 $`y`$축)으로만 휨이 발생하도록 구속된 1축 대칭단면 부재에 있어서 휨과 인장력의 상관관계는 식 (4.4-1) 및 식 (4.4-2)로 제한한다.
 
 여기서, <img src="../../assets/a2d959468f317bff169cb4ab7bffbdf7722655d9f4dcf35b7bdcac32aea46675.gif" alt="KCSC image"> : 하중조합으로 구한 소요인장강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
@@ -4558,9 +4558,9 @@ $$
 T_n = F_{cr} C \tag{4.4-5}
 $$
 
-여기서,<img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">는 강관의 비틀림상수이며, 임계좌굴응력 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">은 다음과 같이 산정한다.
+여기서,<img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">는 강관의 비틀림상수이며, 임계좌굴응력 $`F_{c\tau}`$은 다음과 같이 산정한다.
 
-① 원형강관에 대한 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">
+① 원형강관에 대한 $`F_{c\tau}`$
 
 식 (4.4-6)과 식 (4.4-7)중에 큰 값을 사용한다. 단, 0.6<img src="../../assets/9d6fdb264217140cfd4032a23ccd6a9bb60313efd4d134c2cc467b74c1b296d6.gif" alt="KCSC image">를 초과할 수는 없다.
 
@@ -4576,7 +4576,7 @@ $$
 
 $`D`$ : 외경 (mm)
 
-② 각형강관에 대한 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">
+② 각형강관에 대한 $`F_{c\tau}`$
 
 가. <img src="../../assets/362c3db412ded86640ce308ad6b1ce43841cffeb613a948e377b2a3457038fd4.gif" alt="KCSC image">
 
@@ -5034,7 +5034,7 @@ $`E_s`$ : 점성토의 변형계수, 67<img src="../../assets/42ebb933a59e81caa9
 
 ###### 4.5.4.1.11 처짐 검토
 
-(1) 파형강판 구조물의 허용변위는 공정단계별로 검토되어야 하며 아치형 파형강판 구조물에서 일반형의 경우에는 그림 4.5-9에서 정의한 구조물의 높이(R)의 5% 이내, 대골형의 경우에는 2% 이내로 한다. 박스형 파형강판 구조물의 경우에는 그림 4.5-11에서 정의한 구조물의 지간(<img src="../../assets/8001d0e18dd5ae036a87ed0f322ec1eeaa53c4fbeeac333d511e3932825831c3.gif" alt="KCSC image">)의 1% 이내로 한다.
+(1) 파형강판 구조물의 허용변위는 공정단계별로 검토되어야 하며 아치형 파형강판 구조물에서 일반형의 경우에는 그림 4.5-9에서 정의한 구조물의 높이(R)의 5% 이내, 대골형의 경우에는 2% 이내로 한다. 박스형 파형강판 구조물의 경우에는 그림 4.5-11에서 정의한 구조물의 지간($`D_s`$)의 1% 이내로 한다.
 
 (2) 허용변위의 기준값은 아래와 같다
 
@@ -5046,7 +5046,7 @@ $`E_s`$ : 점성토의 변형계수, 67<img src="../../assets/42ebb933a59e81caa9
 
 ###### 4.5.4.2.1 적용범위
 
-(1) 그림 4.5-8과 같은 아치형 파형강판 구조물은 구조물 높이(Rise)와 지간(Span)의 비가 0.3 이상이고, 아치단면의 최소곡률반경 <img src="../../assets/9c2c94abf57c818ca5439c4b150d5ef8d793e4105e203c723a8860b5a5377853.gif" alt="KCSC image">이 상부아치의 정점부 곡률반경 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">의 0.2배 이상이고, 종방향 이음부에서 인접하는 두 파형강판의 곡률반경 간의 비가 8 이하인 구조물설계에 적용한다. 그림 4.5-9는 다양한 아치형 파형강판 구조물의 단면형상과 지간 <img src="../../assets/e0d8dbab8d97d1f9ca1dbae14d23505880106dda5cb8c76b9a83ccbcecf6ea4d.gif" alt="KCSC image"> 및 높이 <img src="../../assets/16964660f0a693cbb6aef270ad327757722485f3b81e62f41006e8223a6fe557.gif" alt="KCSC image">의 정의를 보여준다.
+(1) 그림 4.5-8과 같은 아치형 파형강판 구조물은 구조물 높이(Rise)와 지간(Span)의 비가 0.3 이상이고, 아치단면의 최소곡률반경 <img src="../../assets/9c2c94abf57c818ca5439c4b150d5ef8d793e4105e203c723a8860b5a5377853.gif" alt="KCSC image">이 상부아치의 정점부 곡률반경 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">의 0.2배 이상이고, 종방향 이음부에서 인접하는 두 파형강판의 곡률반경 간의 비가 8 이하인 구조물설계에 적용한다. 그림 4.5-9는 다양한 아치형 파형강판 구조물의 단면형상과 지간 $`D_h`$ 및 높이 $`D_v`$의 정의를 보여준다.
 
 <img src="../../assets/1612aa93e4907d59139451ac7e126c2528acb2de9b1ea464e0811ef71e815854.gif" alt="KCSC image">
 
@@ -5118,7 +5118,7 @@ $`W'`$ : 상부아치 위 뒤채움 흙과 포장의 자중 (kN/m)
 
 ###### 4.5.4.2.3.2 활하중에 의한 압축력
 
-(1) 활하중에 의한 압축력은 차량진행 직각방향 하중분포, 차량진행방향 하중분포, 그리고 윤하중의 작용거리에 따른 영향을 엄밀히 고려하여 식 (4.5-23)으로 산정한다. 지간에 비해 토피가 낮은 구조물에서는 차량진행방향 하중분포 폭을 구조물의 전 지간으로 가정할 경우, 압축력을 과대평가할 수 있으므로 설계지간 <img src="../../assets/e0d8dbab8d97d1f9ca1dbae14d23505880106dda5cb8c76b9a83ccbcecf6ea4d.gif" alt="KCSC image">와 차량진행방향 하중분포 폭 $`l_s`$ 중 작은 값을 적용한다.
+(1) 활하중에 의한 압축력은 차량진행 직각방향 하중분포, 차량진행방향 하중분포, 그리고 윤하중의 작용거리에 따른 영향을 엄밀히 고려하여 식 (4.5-23)으로 산정한다. 지간에 비해 토피가 낮은 구조물에서는 차량진행방향 하중분포 폭을 구조물의 전 지간으로 가정할 경우, 압축력을 과대평가할 수 있으므로 설계지간 $`D_h`$와 차량진행방향 하중분포 폭 $`l_s`$ 중 작은 값을 적용한다.
 
 $$
 T_L = 0.5 D_h f_L m_f \tag{4.5-23}
@@ -6046,7 +6046,7 @@ $$
 
 ##### B.3.1 탄성범위 상태
 
-정모멘트부 합성단면의 경우, 탄성범위에서 압축을 받는 웨브의 높이 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">는 고정하중, 활하중 및 충격하중에 의한 강재 단면, 장기 합성단면과 단기 합성단면에 작용하는 하중에 의해 발생하는 응력의 대수적 합이 압축인 웨브의 높이다. 응력 다이아그램으로부터 정모멘트부 단면의 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">를 구하는 대신 아래 식을 적용할 수 있다.
+정모멘트부 합성단면의 경우, 탄성범위에서 압축을 받는 웨브의 높이 $`D_c`$는 고정하중, 활하중 및 충격하중에 의한 강재 단면, 장기 합성단면과 단기 합성단면에 작용하는 하중에 의해 발생하는 응력의 대수적 합이 압축인 웨브의 높이다. 응력 다이아그램으로부터 정모멘트부 단면의 $`D_c`$를 구하는 대신 아래 식을 적용할 수 있다.
 
 $$
 D_c = \left(\frac{-f_c}{|f_c| + f_t}\right)d - t_{fc} \ge 0 \tag{B.3.1-1}
@@ -6072,11 +6072,11 @@ $$
 
 <img src="../../assets/432bde7f8f1d05534846bade3f0ca5b5c76380e2b2d39cd3135c48bf7b09a8be.gif" alt="KCSC image">: 여러 하중에 의한 인장플랜지 휨응력의 합 (MPa). 계산 시 플랜지 횡방향 휨을 무시해야 한다.
 
-부모멘트부 합성단면의 경우 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">는 강재와 종방향 철근만으로 구성된 단면으로 계산한다. 사용한계상태에 의한 부모멘트부 합성단면의 휨응력을 계산할 때 콘크리트 바닥판이 유효한 것으로 간주하는 경우에는 식 (B.3.1-1)로 <img src="../../assets/59420d0597853465bb0cf33b3c0d58b18701d22731d3c2474136193197529f48.gif" alt="KCSC image">를 산정한다.
+부모멘트부 합성단면의 경우 $`D_c`$는 강재와 종방향 철근만으로 구성된 단면으로 계산한다. 사용한계상태에 의한 부모멘트부 합성단면의 휨응력을 계산할 때 콘크리트 바닥판이 유효한 것으로 간주하는 경우에는 식 (B.3.1-1)로 $`D_c`$를 산정한다.
 
 ##### B.3.2 소성모멘트 상태
 
-정모멘트부 합성단면의 경우, 소성중립축이 웨브 내에 있는 표 B.1-1의 해당 경우에 대하여 소성모멘트에서 압축을 받는 웨브의 높이 <img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 다음과 같이 구한다.
+정모멘트부 합성단면의 경우, 소성중립축이 웨브 내에 있는 표 B.1-1의 해당 경우에 대하여 소성모멘트에서 압축을 받는 웨브의 높이 $`D_{cp}`$는 다음과 같이 구한다.
 
 $$
 D_{cp} = \frac{D}{2}\left(\frac{F_{yt}A_t - F_{yc}A_c - 0.85f'_c A_s - F_{yrs}A_{rs}}{F_{yw}A_w} + 1\right) \tag{B.3.2-1}
@@ -6096,15 +6096,15 @@ $$
 
 <img src="../../assets/4f485837b6b55af0d3f43a10ad2f43de8bafac79e0ec65895ce53625c31da991.gif" alt="KCSC image">:  종방향보강재의 항복강도 (MPa)
 
-정모멘트를 받는 다른 모든 합성단면의 <img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 0이다.
+정모멘트를 받는 다른 모든 합성단면의 $`D_{cp}`$는 0이다.
 
-부모멘트부 합성단면의 경우, 소성중립축이 웨브 내에 있는 표 B.1-2의 해당 경우에 대하여 <img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 다음과 같이 구한다.
+부모멘트부 합성단면의 경우, 소성중립축이 웨브 내에 있는 표 B.1-2의 해당 경우에 대하여 $`D_{cp}`$는 다음과 같이 구한다.
 
 $$
 D_{cp} = \frac{D}{2A_w F_{yw}}[F_{yt}A_t + F_{yw}A_w + F_{yrs}A_{rs} - F_{yc}A_c] \tag{B.3.2-2}
 $$
 
-다른 모든 부모멘트부 합성단면의 <img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 $`D`$와 같다.
+다른 모든 부모멘트부 합성단면의 $`D_{cp}`$는 $`D`$와 같다.
 
 비합성단면의 경우 다음을 만족하면,
 
@@ -6112,13 +6112,13 @@ $$
 F_{yw}A_w \ge |F_{yc}A_c - F_{yt}A_t| \tag{B.3.2-3}
 $$
 
-<img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 다음과 같이 구한다.
+$`D_{cp}`$는 다음과 같이 구한다.
 
 $$
 D_{cp} = \frac{D}{2A_w F_{yw}}[F_{yt}A_t + F_{yw}A_w - F_{yc}A_c] \tag{B.3.2-4}
 $$
 
-다른 모든 비합성단면에서 <img src="../../assets/49a3d28633e3d80aca5af8856250460a9e76dcefc0ec19bc653c6fbc44096282.gif" alt="KCSC image">는 $`D`$와 같다.
+다른 모든 비합성단면에서 $`D_{cp}`$는 $`D`$와 같다.
 
 #### B.4 <img src="../../assets/e53012c88f95cd01512f6a3dec63a76dcaaef558dd7fe7bdb469f01e593480c6.gif" alt="KCSC image">&gt;1.0인 경우의 횡비틀림좌굴식
 

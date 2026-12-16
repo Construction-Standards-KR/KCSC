@@ -148,7 +148,7 @@ $`D`$ : 공칭고정하중
 
 ① 주부재에 대해 계산된 응력지표 <img src="../../assets/61429d95e106ffdf930af539564cce9281ffb95f8e083d8ba3f387ef57bd34db.gif" alt="KCSC image">에 해당하는 값을 그림 4.2-1에서 찾는다.
 
-② 보조부재에 대해 계산된 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">값까지 수평으로 이동한 후 가로좌표축 눈금을 읽는다.
+② 보조부재에 대해 계산된 $`C_s`$값까지 수평으로 이동한 후 가로좌표축 눈금을 읽는다.
 
 ③ 그 눈금은 주요부재의 유연도상수 상한치를 나타내며 이 상한치가 주부재에 대해 계산된 <img src="../../assets/24388a1701509c3b28448dbec833e1f2adfc649749e2db5969399c0597f503b6.gif" alt="KCSC image"> 값보다 크면 주부재와 보조부재의 조합된 강성은 충분한 것으로 판단할 수 있고 그렇지 않은 경우에는 주부재 또는 보조부재에 대한 강성보강이 필요하다. 또한 그림 4.2-2를 사용하여 위와 비슷한 과정을 검토해야 한다.
 
@@ -156,9 +156,9 @@ $`D`$ : 공칭고정하중
 
 ① 보조부재들은 무한강성의 주부재에 의해 지지되는 것으로 간주한다.
 
-② 계산된 응력지표 <img src="../../assets/1f67d3a6c74a9f1940f44a71a9c4559fbfe02e600449a3d6b0ad2efcf2f00b91.gif" alt="KCSC image">를 그림 4.2-2에서 찾고 <img src="../../assets/1f67d3a6c74a9f1940f44a71a9c4559fbfe02e600449a3d6b0ad2efcf2f00b91.gif" alt="KCSC image">를 나타내는 수평선과 <img src="../../assets/2308f10efe5e51d7fd89f6feb5009ef73d1a2f4ae9ed5d086e87ddca2878946f.gif" alt="KCSC image">에 해당하는 곡선의 교차점으로부터 보조부재의 유연도상수 상한치 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">를 결정한다.
+② 계산된 응력지표 <img src="../../assets/1f67d3a6c74a9f1940f44a71a9c4559fbfe02e600449a3d6b0ad2efcf2f00b91.gif" alt="KCSC image">를 그림 4.2-2에서 찾고 <img src="../../assets/1f67d3a6c74a9f1940f44a71a9c4559fbfe02e600449a3d6b0ad2efcf2f00b91.gif" alt="KCSC image">를 나타내는 수평선과 <img src="../../assets/2308f10efe5e51d7fd89f6feb5009ef73d1a2f4ae9ed5d086e87ddca2878946f.gif" alt="KCSC image">에 해당하는 곡선의 교차점으로부터 보조부재의 유연도상수 상한치 $`C_s`$를 결정한다.
 
-(4) 기둥에 지지된 보 사이에 설치된 메탈데크로 이루어진 지붕구조의 경우에는 지붕데크의 1m 폭 (<img src="../../assets/c928de9005e13d5357bf70cc450311700471a3f8cd76c23eb0a83e3d7aeebccd.gif" alt="KCSC image">)에 해당하는 유연도상수 <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image">를 계산하고 그림 4.2-1 또는 그림 4.2-2를 이용하여 강성을 평가한다.
+(4) 기둥에 지지된 보 사이에 설치된 메탈데크로 이루어진 지붕구조의 경우에는 지붕데크의 1m 폭 (<img src="../../assets/c928de9005e13d5357bf70cc450311700471a3f8cd76c23eb0a83e3d7aeebccd.gif" alt="KCSC image">)에 해당하는 유연도상수 $`C_s`$를 계산하고 그림 4.2-1 또는 그림 4.2-2를 이용하여 강성을 평가한다.
 
 <img src="../../assets/299980cd9fc64f84631a16e0b440f3646ab14c4bd8781a36dd212b2cc050cd11.gif" alt="KCSC image">
 

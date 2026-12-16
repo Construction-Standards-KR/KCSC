@@ -90,7 +90,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● 냉간성형 스테인리스강 구조부재 : 냉간성형 스테인리스강 구조부재는 열간압연에서 요구되는 추가 가열 없이 상온에서 절단, 절곡 등의 성형작업으로 제작된 형강으로 이루어진 부재를 말한다.
 
-● 단면2차모멘트 : 단면 내의 미소면적 <img src="../../assets/ffbacbc218c54ee0f74d16c0914bdd37590ed61be23723e7572f0a0b39e50d68.gif" alt="KCSC image">와 소정의 축까지의 거리 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">의 2승의 곱을 전단면 걸쳐서 적분하는 것을 그 축에 관한 단면2차모멘트라 한다. <img src="../../assets/c97a9db27568329c81af1aed4de9973d31600f04207a216ffca1f4d977bcb34c.gif" alt="KCSC image">
+● 단면2차모멘트 : 단면 내의 미소면적 <img src="../../assets/ffbacbc218c54ee0f74d16c0914bdd37590ed61be23723e7572f0a0b39e50d68.gif" alt="KCSC image">와 소정의 축까지의 거리 $`y`$의 2승의 곱을 전단면 걸쳐서 적분하는 것을 그 축에 관한 단면2차모멘트라 한다. <img src="../../assets/c97a9db27568329c81af1aed4de9973d31600f04207a216ffca1f4d977bcb34c.gif" alt="KCSC image">
 
 ● 단면2차반경 : 단면의 도심을 통과하는 축에 관한 단면2차모멘트 $`I`$를 단면적 $`A`$로 나눈 것의 제곱근을 말한다. <img src="../../assets/66ea086346b65d865ab2ad97b19b9b7c6196e4608f868b8dd85ba51c35aa4190.gif" alt="KCSC image">
 
@@ -212,15 +212,15 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/030f45a2fde6164cc44745872bcc13a3d37a42638b055de446aa8a8fae879ca8.gif" alt="KCSC image"> : 상관식 내의 단부 모멘트계수
 
-● <img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image"> : 횡비틀림좌굴에 대한 계수
+● $`C_s`$ : 횡비틀림좌굴에 대한 계수
 
 ● <img src="../../assets/a0bd12af483cbe67eb486034fb6d5aff772d32d4ac4c9adad00450c079a02d69.gif" alt="KCSC image"> : 전단스티프너계수
 
-● <img src="../../assets/ef743c7d89dfde355713148ccc8eec97bcea788b5ee20ac452b878226ac1c359.gif" alt="KCSC image"> : 단면의 뒤틀림상수, mm6
+● $`C_\omega`$ : 단면의 뒤틀림상수, mm6
 
 ● <img src="../../assets/c2bdd916a39af28a7f70c7b77b75915175bd17fe2a4d6ad862ab1af5869e10b4.gif" alt="KCSC image"> : 압축 변형률계수
 
-● <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image"> : 그림 4.1-4 및 4.1-5에서 정의한 계수
+● $`C_1`$ : 그림 4.1-4 및 4.1-5에서 정의한 계수
 
 ● <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> : 그림 4.1-4 및 4.1-5에서 정의한 계수
 
@@ -252,7 +252,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/8d1849b0c47d92193cc420a7412375e7502ad88e23d24a8ee05ad145392c224a.gif" alt="KCSC image"> : 구속판요소 압축요소에 대한 소성저감계수
 
-● <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> : 임계좌굴응력, MPa
+● $`F_{c\tau}`$ : 임계좌굴응력, MPa
 
 ● <img src="../../assets/e587330e46f91920a84345ba98a654f2f67aaed1b2a4345e2547c5db9c80ee1f.gif" alt="KCSC image"> : 고정하중 계수
 
@@ -322,9 +322,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/8fcefeaa96d3dd960ac09ad851e3064c7a8192a490c2556684295b77d51f8da1.gif" alt="KCSC image"> : 비틀림에 대한 유효길이계수
 
-● <img src="../../assets/9c3d1872c96e640bc6d4202dd9b8e47759b0226b18e3b4499727fa96369d30c7.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축 휨에 대한 유효길이계수
+● <img src="../../assets/9c3d1872c96e640bc6d4202dd9b8e47759b0226b18e3b4499727fa96369d30c7.gif" alt="KCSC image"> : $`x`$축 휨에 대한 유효길이계수
 
-● <img src="../../assets/e3bb80d0d303af6c3f5c8803ef4840ca80114dffa140a52d4c2bd84458c35ee3.gif" alt="KCSC image"> : <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 휨에 대한 유효길이계수
+● <img src="../../assets/e3bb80d0d303af6c3f5c8803ef4840ca80114dffa140a52d4c2bd84458c35ee3.gif" alt="KCSC image"> : $`y`$축 휨에 대한 유효길이계수
 
 ● $`L`$ : 단순보의 경우 전체경간, 연속보의 경우 변곡점 사이의 거리, 캔틸레버보의 경우 길이의 2배, mm
 
@@ -340,9 +340,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/98f70b4225d18cf364bc5979531afe859a3e8cfcf92286f4fbcc285c2cf3d595.gif" alt="KCSC image"> : 비틀림에 대한 압축부재의 비지지길이, mm
 
-● <img src="../../assets/3ae335e267f57ed2de5de7f9ed8b8c6839586a28f17059dcacb6a36f4fe88369.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축 휨에 대한 압축부재의 비지지길이, mm
+● <img src="../../assets/3ae335e267f57ed2de5de7f9ed8b8c6839586a28f17059dcacb6a36f4fe88369.gif" alt="KCSC image"> : $`x`$축 휨에 대한 압축부재의 비지지길이, mm
 
-● <img src="../../assets/413e16c8ee7cad3d6b24f1a9510a3ae92003f448f154a5d62fcd3edc9c69b5e4.gif" alt="KCSC image"> : <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 휨에 대한 압축부재의 비지지길이, mm
+● <img src="../../assets/413e16c8ee7cad3d6b24f1a9510a3ae92003f448f154a5d62fcd3edc9c69b5e4.gif" alt="KCSC image"> : $`y`$축 휨에 대한 압축부재의 비지지길이, mm
 
 ● $`M_c`$ : 임계모멘트, N·mm
 
@@ -354,9 +354,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`M_u`$ : 소요휨강도, N·mm
 
-● <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축에 대한 소요휨강도, N·mm
+● <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image"> : $`x`$축에 대한 소요휨강도, N·mm
 
-● <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image"> : <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축에 대한 소요휨강도, N·mm
+● <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image"> : $`y`$축에 대한 소요휨강도, N·mm
 
 ● <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image"> : 최대변형율, <img src="../../assets/3c20c57fcd048ec148fb5c6e05e0dfc1c6dd84898d5b2b291bd144f72d256136.gif" alt="KCSC image">를 유발하는 모멘트, N·mm
 
@@ -510,9 +510,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 웨브로부터의 플랜지 폭, mm
 
-● <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> : 집중하중으로부터 가새까지의 거리, mm
+● $`x`$ : 집중하중으로부터 가새까지의 거리, mm
 
-● <img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심으로부터 주축인 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축의 중심까지의 거리, mm
+● <img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심으로부터 주축인 $`x`$축의 중심까지의 거리, mm
 
 ● $`\alpha`$ : 스티프너의 유효단면적 산정을 위한 감소계수
 
@@ -1222,7 +1222,7 @@ $$
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image">, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
 
 <table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image"> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>I_s</code> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image"> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
@@ -1488,7 +1488,7 @@ $$
 A_{st} = \left\{ \frac{(1 - C_v)}{2} \right\} \times \left\{ \frac{a}{h} - \frac{(a/h)^2}{(a/h) + \sqrt{1 + (a/h)^2}} \right\} \times YDht \tag{4.1-52}
 $$
 
-여기서, <img src="../../assets/033bb7f7988a3969550404b74749c1a478c320cec1f3161462787e43eaf4e422.gif" alt="KCSC image"> = <img src="../../assets/14bae9d337d6bf95cdb577d44ad5cfe925d4e601e43d731671c4fa247f50b5a6.gif" alt="KCSC image">(<img src="../../assets/551638165bd582a769ed78c25b2488656e2d8c1de4853e45c9d4b80ba43fd274.gif" alt="KCSC image">인 경우)              (4.1-53)
+여기서, $`C_v`$ = <img src="../../assets/14bae9d337d6bf95cdb577d44ad5cfe925d4e601e43d731671c4fa247f50b5a6.gif" alt="KCSC image">(<img src="../../assets/551638165bd582a769ed78c25b2488656e2d8c1de4853e45c9d4b80ba43fd274.gif" alt="KCSC image">인 경우)              (4.1-53)
 
 = <img src="../../assets/f07a73c783354ece079e08d922cf1ae42cde3b43efb0e896a1c13a3276a975db.gif" alt="KCSC image">(<img src="../../assets/6bdbca607f6e94ff08f8755d73004c59f25eaab8b38937ccf7f1d7fc15d606ee.gif" alt="KCSC image">인 경우)            (4.1-54)
 
@@ -1880,7 +1880,7 @@ $$
 f_b = F_{cr} \tag{4.4-11}
 $$
 
-여기서, <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">     (4.4-12)
+여기서, $`F_{c\tau}`$ : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">     (4.4-12)
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
@@ -1942,7 +1942,7 @@ $$
 
 $`\theta`$ : <img src="../../assets/f084a195a4ceb639059ea51d9fdbe79591b81604ee3146ab9d56b21d4b01c4bf.gif" alt="KCSC image">                         (4.4-18)
 
-<img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 주 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">-축을 대한 도심과 전단중심까지의 거리, mm
+<img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 주 $`x`$-축을 대한 도심과 전단중심까지의 거리, mm
 
 <img src="../../assets/e6e3e07ff423aa01d29a072434d045ccccdb2bfad30f8f9bb05bed48a93db0b2.gif" alt="KCSC image"> : 전단중심에 대한 단면의 단면2차반경, mm
 
@@ -1950,7 +1950,7 @@ $$
 = \sqrt{r_x^2 + r_y^2 + x_0^2} \tag{4.4-19}
 $$
 
-<img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image">: 도심주축에 대한 단면의 단면2차반경 (단, 1축 대칭단면의 경우에 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">-축을 대칭축으로 가정한다), mm
+<img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image">: 도심주축에 대한 단면의 단면2차반경 (단, 1축 대칭단면의 경우에 $`x`$-축을 대칭축으로 가정한다), mm
 
 ##### 4.4.2.4 비대칭단면
 
@@ -2066,7 +2066,7 @@ $$
 f_b = F_{cr} \tag{4.5-12}
 $$
 
-여기서, <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image"> : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">, MPa
+여기서, $`F_{c\tau}`$ : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">, MPa
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
@@ -2136,9 +2136,9 @@ $$
 
 또는 $`M_c`$는 최댓값으로 <img src="../../assets/796a2d5267a8724029996bdd93a6a1ef73f2bc956d9b6c9776bd40f30a13a732.gif" alt="KCSC image">를 갖는 식(4.5-18)의 휨모멘트의 1/2로 산정할 수 있다.
 
-③ 1축 대칭단면에 대해 (<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">-축을 대칭축으로 가정한다)
+③ 1축 대칭단면에 대해 ($`x`$-축을 대칭축으로 가정한다)
 
-가. 대칭축에 대한 휨의 경우 (<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">-축은 전단중심이 음의 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> 좌표를 갖도록 위치된 대칭축이다)
+가. 대칭축에 대한 휨의 경우 ($`x`$-축은 전단중심이 음의 $`x`$ 좌표를 갖도록 위치된 대칭축이다)
 
 $$
 M_c = C_b r_0 A \sqrt{\sigma_{ey} \sigma_t} \tag{4.5-18}
@@ -2158,7 +2158,7 @@ $`L`$ : 부재의 비지지길이, mm
 
 <img src="../../assets/e41973d2cc23498fd4202db06978f94df3fa02b57569a93a5fcf3949a0419aeb.gif" alt="KCSC image"> : 전체단면을 적용하여 웨브에 평행한 전체단면의 무게중심축에 대한 단면의 압축부분의 단면 2차모멘트(단면 압축요소의 y축에 대한 단면2차모멘트), mm4
 
-<img src="../../assets/88c69821a7d7caa597ffd94ba65ed9a4471d16099a55224e09eb29635cad0c22.gif" alt="KCSC image"> : 1.0(도심의 전단중심 측에 압축을 발생시키는 모멘트에 대해)
+$`C_s`$ : 1.0(도심의 전단중심 측에 압축을 발생시키는 모멘트에 대해)
 
 -1.0(도심의 전단중심 측에 인장을 발생시키는 모멘트에 대해)
 
@@ -2196,11 +2196,11 @@ $`d`$ : 단면의 춤, mm
 
 <img src="../../assets/1b75b92c866d2374e4c312e72df96ca506110bb4387ed11f7fc0283576cc25a5.gif" alt="KCSC image"> : 초기전단탄성계수 <img src="../../assets/ae60a7e7512fb528c040078f8f6e2c6943b0f003abb25e98255bba0b9d4aca48.gif" alt="KCSC image">, MPa
 
-<img src="../../assets/1bed8bbb65821834e127733c87ef9dec1083ed117f316b403b8a4e6d18c51a3c.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축, <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 각각에서 휨에 대한 유효길이계수
+<img src="../../assets/1bed8bbb65821834e127733c87ef9dec1083ed117f316b403b8a4e6d18c51a3c.gif" alt="KCSC image"> : $`x`$축, $`y`$축 각각에서 휨에 대한 유효길이계수
 
 <img src="../../assets/8fcefeaa96d3dd960ac09ad851e3064c7a8192a490c2556684295b77d51f8da1.gif" alt="KCSC image"> : 비틀림에 대한 유효길이계수
 
-<img src="../../assets/09db6ded10750adc92c202d67d05cc06302ace5552338a8b7dda6ad134a78644.gif" alt="KCSC image"> : <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축, <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축 각각의 휨에 대한 압축부재의 비지지길이, mm
+<img src="../../assets/09db6ded10750adc92c202d67d05cc06302ace5552338a8b7dda6ad134a78644.gif" alt="KCSC image"> : $`x`$축, $`y`$축 각각의 휨에 대한 압축부재의 비지지길이, mm
 
 <img src="../../assets/98f70b4225d18cf364bc5979531afe859a3e8cfcf92286f4fbcc285c2cf3d595.gif" alt="KCSC image"> : 비틀림에 대한 압축부재의 비지지길이, mm
 
@@ -2208,7 +2208,7 @@ $`d`$ : 단면의 춤, mm
 
 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image"> : 단면의 생브낭 비틀림 상수, mm6
 
-<img src="../../assets/ef743c7d89dfde355713148ccc8eec97bcea788b5ee20ac452b878226ac1c359.gif" alt="KCSC image"> : 단면의 뒤틀림 상수, mm6
+$`C_\omega`$ : 단면의 뒤틀림 상수, mm6
 
 <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image"> : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f0753345417e6c8bf64228.gif" alt="KCSC image">          (4.5-25)
 
@@ -2324,7 +2324,7 @@ $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
 <img src="../../assets/a47da1afe18e86304dd61e5caebf2443871cff5cc11ab676c2289793bbc293fe.gif" alt="KCSC image"> : 6.9
 
-<img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image"> : <img src="../../assets/aa4849014213f73655edb999034b54359cd02e4e2089fc9f8d5f0ae4a817a895.gif" alt="KCSC image"> (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
+$`C_1`$ : <img src="../../assets/aa4849014213f73655edb999034b54359cd02e4e2089fc9f8d5f0ae4a817a895.gif" alt="KCSC image"> (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
 
 <img src="../../assets/767a10af508ae158242f178945e5d96d3db410ce5ca3e949c8b30d60e05b38c2.gif" alt="KCSC image"> (<img src="../../assets/cf05a31f9ddd4e1bb3c70068fccf75376f2c25dff9dcd93aefa691980edb6b39.gif" alt="KCSC image"> 일 때 )          (4.5-38)
 
@@ -2614,7 +2614,7 @@ $$
 
 ② 가새로부터 <img src="../../assets/cfcd1b07431206c4b59b0ade68502aad5593132a0e1dcd98ab391d31e37b02fe.gif" alt="KCSC image">과 <img src="../../assets/50e1f9e9a512df19f1e9b1e349a8e4b291759dae1eaf8950f9668e88a495c808.gif" alt="KCSC image">사이의 위치에서는 <img src="../../assets/2d7eb25bce7cc67e342af9a7e6eb8c6463610509b5b97b9927eb2dcd74724ff9.gif" alt="KCSC image"> 를 곱한 집중하중을 고려하여야 한다.
 
-여기서, <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> : 집중하중과 가새 사이의 거리, mm
+여기서, $`x`$ : 집중하중과 가새 사이의 거리, mm
 
 $`a`$ : 가새 중심선 사이의 거리, mm
 
