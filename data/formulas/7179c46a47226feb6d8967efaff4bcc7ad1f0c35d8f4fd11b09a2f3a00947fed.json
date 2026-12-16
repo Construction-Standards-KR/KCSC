@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_s = \\frac{1}{A_p}\\left[\\frac{(M_{b1}+M_{b2})}{(d_b-t_f)}-V_c\\right]"
+}

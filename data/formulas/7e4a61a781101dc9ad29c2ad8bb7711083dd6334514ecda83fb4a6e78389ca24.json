@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_e = I_s + \\sqrt{\\frac{V_h'}{V_h}} (I_{tr} - I_s)"
+}

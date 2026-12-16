@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{f_c}{F_c} + \\frac{C_{mx} f_{bx}}{\\left(1 - \\frac{f_c}{F'_{ex}}\\right) F_{bx}} + \\frac{C_{my} f_{by}}{\\left(1 - \\frac{f_c}{F'_{ey}}\\right) F_{by}} \\le 1.0"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S_m = S_s + \\frac{A_r}{3} (h_2 - 2 c_r) \\frac{F_{yr}}{F_y} + A_w (\\frac{h_2}{2} - \\frac{A_w F_y}{1.7 f_{ck} h_1})"
+}

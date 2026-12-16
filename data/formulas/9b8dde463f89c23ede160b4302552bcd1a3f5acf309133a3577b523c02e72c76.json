@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{ym} = F_y + 0.7 F_{yr} \\frac{A_r}{A_s} + 0.6 f_{ck} \\frac{A_c}{A_s}"
+}
