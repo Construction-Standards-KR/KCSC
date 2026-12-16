@@ -444,7 +444,7 @@ $`s`$ ：지형에서의 위치계수, 벽체·간판의 수직길이, m
 
 <img src="../../assets/9c96bb12deaf244dbbf06d4138e6f58a50e8efc5f81fda3ea51f56280dc30275.gif" alt="KCSC image"> ：기본풍속, m/s
 
-<img src="../../assets/7d7140982c272c6244afbd973913ed253f66033ffb6ce3dabaa3261a7c2d3ace.gif" alt="KCSC image"> ：지표면으로부터 임의 높이 <img src="../../assets/7b4b2a9e7e57b7751d5308c87cc1d0c06b5a59ed90aa9113c1cad06239bd715b.gif" alt="KCSC image">에 따른 설계풍속, m/s
+<img src="../../assets/7d7140982c272c6244afbd973913ed253f66033ffb6ce3dabaa3261a7c2d3ace.gif" alt="KCSC image"> ：지표면으로부터 임의 높이 $`\bar{Z}`$에 따른 설계풍속, m/s
 
 <img src="../../assets/032287eb81042cf6a6272cca454b96d31d8768c69707d43590abb60206c5742d.gif" alt="KCSC image"> ：퇴적량으로 인한 추가설하중의 폭, m
 

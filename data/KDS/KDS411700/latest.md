@@ -298,7 +298,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">    : 지진방향과 직각인 대상요소와 면진시스템의 강성중심과의 거리, 19장에서 탱크(또는 저장용기) 바닥으로부터 후프 힘이 고려되는 지점까지의 높이, m
 
-·  <img src="../../assets/7b4b2a9e7e57b7751d5308c87cc1d0c06b5a59ed90aa9113c1cad06239bd715b.gif" alt="KCSC image">     : 지진구역계수, g
+·  $`\bar{Z}`$     : 지진구역계수, g
 
 ·  <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">      : 구조물의 밑면으로부터 비구조요소가 부착된 높이
 
@@ -506,7 +506,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ① 기반암깊이가 3m 미만인 경우 <img src="../../assets/6d580a63b1dc79e6d2c4300cb0634280fc9a7da19dde82d83cddef8ba9c365d4.gif" alt="KCSC image">지반으로 볼 수 있다.
 
-② 기반암의 위치가 기준면으로부터 30m를 초과하는 경우 상부 30m에 대한 평균 전단파속도를 토층의 평균전단파속도(<img src="../../assets/e6cd24bce6f5edd721a47e717c83f2d78a92b41c0728e0c9184cc2ae001a6d39.gif" alt="KCSC image">)로 볼 수 있다.
+② 기반암의 위치가 기준면으로부터 30m를 초과하는 경우 상부 30m에 대한 평균 전단파속도를 토층의 평균전단파속도($`V_{s,soil}`$)로 볼 수 있다.
 
 ③ 대상지역의 지반을 분류할 수 있는 자료가 충분하지 않고, 지반의 종류가 <img src="../../assets/ec4464a9fc1484b98b7b8cf9f3ba3be7433867f7cd5943e77a717917f70199a0.gif" alt="KCSC image"> 일 가능성이 없는 경우에는 지반종류 <img src="../../assets/8fdb3508e50f70ae9b4908db080d996010ece6723339a575de3c8c5e032be550.gif" alt="KCSC image"> 를 적용할 수 있다.
 
@@ -524,13 +524,13 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 (1) 지진의 설계응답스펙트럼은 다음 식에 따라 구한 후 그림 4.2-1과 같이 작성한다.
 
-① <img src="../../assets/3d4baebeea420a095b2ea371d0e4a204db97fe48e5a0cd65c8708d213b335538.gif" alt="KCSC image">일 때, 스펙트럼가속도 <img src="../../assets/245f345968f7af46214a7cf03c384d268ba186464e3acaab90cbced45c1dd500.gif" alt="KCSC image">는 식 (4.2-1)에 의한다.
+① <img src="../../assets/3d4baebeea420a095b2ea371d0e4a204db97fe48e5a0cd65c8708d213b335538.gif" alt="KCSC image">일 때, 스펙트럼가속도 $`S_a`$는 식 (4.2-1)에 의한다.
 
-② <img src="../../assets/520df27cd114616c8f0e9b46258b18361dde2f306cf33289ec65cf7b608279f2.gif" alt="KCSC image">일 때, 스펙트럼가속도 <img src="../../assets/245f345968f7af46214a7cf03c384d268ba186464e3acaab90cbced45c1dd500.gif" alt="KCSC image">는 4.2.2에 따라 산정되는 <img src="../../assets/e8b9972e4fff44a1595e4c1bbe79cc0e2660f8f86c761ed9a9d938614f6f2b5d.gif" alt="KCSC image">와 같다.
+② <img src="../../assets/520df27cd114616c8f0e9b46258b18361dde2f306cf33289ec65cf7b608279f2.gif" alt="KCSC image">일 때, 스펙트럼가속도 $`S_a`$는 4.2.2에 따라 산정되는 <img src="../../assets/e8b9972e4fff44a1595e4c1bbe79cc0e2660f8f86c761ed9a9d938614f6f2b5d.gif" alt="KCSC image">와 같다.
 
-③ <img src="../../assets/acb95088b7382256a29ca37c4611d9e798ff60b4259f122a80a3e85dcce8edda.gif" alt="KCSC image">일 때, 스펙트럼가속도 <img src="../../assets/245f345968f7af46214a7cf03c384d268ba186464e3acaab90cbced45c1dd500.gif" alt="KCSC image">는 식 (4.2-2)에 의한다.
+③ <img src="../../assets/acb95088b7382256a29ca37c4611d9e798ff60b4259f122a80a3e85dcce8edda.gif" alt="KCSC image">일 때, 스펙트럼가속도 $`S_a`$는 식 (4.2-2)에 의한다.
 
-④ <img src="../../assets/67ea5be68879176d31eb0de7c804f13a77655b46137963bd8040c1d744f5fa21.gif" alt="KCSC image">일 때, 스펙트럼가속도 <img src="../../assets/245f345968f7af46214a7cf03c384d268ba186464e3acaab90cbced45c1dd500.gif" alt="KCSC image">는 식 (4.2-3)에 의한다.
+④ <img src="../../assets/67ea5be68879176d31eb0de7c804f13a77655b46137963bd8040c1d744f5fa21.gif" alt="KCSC image">일 때, 스펙트럼가속도 $`S_a`$는 식 (4.2-3)에 의한다.
 
 $$
 S_a = 0.6 \frac{S_{DS}}{T_0} T + 0.4 S_{DS} \tag{4.2-1}
@@ -590,7 +590,7 @@ $$
 
 #### 4.2.4 지하구조의 영향을 고려한 지반증폭계수의 보정
 
-(1) 지하구조물이 14장 지하구조물의 내진설계에 따라 지진토압에 대하여 안전하게 설계되어 있는 것으로 판단되는 경우, 지반종류가 <img src="../../assets/fc3855bf9c804745ee95a9e3c053608ca81be9925baefd396e12c78e57d7ae5d.gif" alt="KCSC image">, $`S_2`$ 또는 $`S_4`$ 에 속하며, 기초저면에서 암반까지의 평균 전단파속도가 260m/s 이상이고 지진토압과 지진하중이 기초저면의 지반에 직접 전달될 수 있도록 기초저면이 지반에 견고히 정착되어 있다면, 지하구조강성에 대한 지표면 운동의 강도를 반영하여 지진시 지반운동에 의한 지표면의 변위와 지진토압에 의한 지하구조물의 변위의 비율에 따라 지상구조에 적용되는 지반증폭계수를 조정할 수 있다.
+(1) 지하구조물이 14장 지하구조물의 내진설계에 따라 지진토압에 대하여 안전하게 설계되어 있는 것으로 판단되는 경우, 지반종류가 $`S_1`$, $`S_2`$ 또는 $`S_4`$ 에 속하며, 기초저면에서 암반까지의 평균 전단파속도가 260m/s 이상이고 지진토압과 지진하중이 기초저면의 지반에 직접 전달될 수 있도록 기초저면이 지반에 견고히 정착되어 있다면, 지하구조강성에 대한 지표면 운동의 강도를 반영하여 지진시 지반운동에 의한 지표면의 변위와 지진토압에 의한 지하구조물의 변위의 비율에 따라 지상구조에 적용되는 지반증폭계수를 조정할 수 있다.
 
 ## 5. 내진설계범주
 
@@ -3742,9 +3742,9 @@ $`V_c`$ : 유효슬로싱질량의 슬로싱 효과에 의해 의한 밑면전�
 
 <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image"> : 슬로싱주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">와 0.5% 감쇠비에 근거한 슬로싱 액체의 스펙트럼가속도로 다음과 같이 산정한다.
 
-<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">≤<img src="../../assets/15f51de50dcda0abf62c5260bc93475642818a0e613bd168489b3731d9f1f1de.gif" alt="KCSC image">인 경우, <img src="../../assets/762cf81b69d0de307aa9332ab04388349b59f264f54be9faff485e6e73a5a1f7.gif" alt="KCSC image">           (19.6-10)
+<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">≤$`T_L`$인 경우, <img src="../../assets/762cf81b69d0de307aa9332ab04388349b59f264f54be9faff485e6e73a5a1f7.gif" alt="KCSC image">           (19.6-10)
 
-<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">&gt;<img src="../../assets/15f51de50dcda0abf62c5260bc93475642818a0e613bd168489b3731d9f1f1de.gif" alt="KCSC image">인 경우, <img src="../../assets/1bfeffe75af031e390ee5d7e0ae67eb372c4e1d4832ad0da0ada565b9b7749df.gif" alt="KCSC image">             (19.6-11)
+<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">&gt;$`T_L`$인 경우, <img src="../../assets/1bfeffe75af031e390ee5d7e0ae67eb372c4e1d4832ad0da0ada565b9b7749df.gif" alt="KCSC image">             (19.6-11)
 
 단, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">산정 시 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image"> &gt; 4초일 경우, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">는 부지특성을 반영하여 결정할 수 있다.
 

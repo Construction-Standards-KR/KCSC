@@ -242,7 +242,7 @@ $`n`$   ：탄성계수비<img src="../../assets/f9a1513be457fd763506f037af0e03a
 
 $`P`$   ：설계용축하중(N)
 
-<img src="../../assets/3b3a025ec97675b776bfa574a96b80de00b543769751d9dad070860551340422.gif" alt="KCSC image">  ：보강조적조기둥에서 허용중심축하중(N)
+$`P_a`$  ：보강조적조기둥에서 허용중심축하중(N)
 
 <img src="../../assets/f583a2fd2193bec5871ec541a0dd2493eb9a3d7b492d5829f1dd00524e040614.gif" alt="KCSC image">  ：평형상태에서 공칭설계용축하중(N)
 

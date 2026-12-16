@@ -1496,21 +1496,21 @@ $`f_{ck}`$ ：콘크리트의 설계기준압축강도, MPa
 </tr>
 <tr>
 <td>
-<img src="../../assets/e725f0f8765c43f31a758d42d4a4ca96cdc911d2b9d16354124f5fc00999f86f.gif" alt="KCSC image">1)
+<code>\lambda_{m}</code>1)
 (고연성)</td>
 <td>
-<img src="../../assets/959c61aaf196ea983c8a9f95b9bb27a5c3e5f56fac4892bcb5c39e42a9b30267.gif" alt="KCSC image">2)
+<code>\lambda_{mc}</code>2)
 (중간연성)</td>
 </tr>
 <tr>
 <td>
 각형강관</td>
 <td>
-<img src="../../assets/92a9b78e75fdf971cf1da11246482f6da64a021c655db4b0a8939f67b7265614.gif" alt="KCSC image"></td>
+<code>\dot{w}_{i}</code></td>
 <td>
-1.4<img src="../../assets/31aa3461a998802e5c0b47b7cfe1ea4ec36cc6df0b861d65123cfb234b9d8d18.gif" alt="KCSC image"></td>
+1.4<code>\sqrt{\frac{E}{F_{y}}}</code></td>
 <td>
-2.26<img src="../../assets/31aa3461a998802e5c0b47b7cfe1ea4ec36cc6df0b861d65123cfb234b9d8d18.gif" alt="KCSC image"></td>
+2.26<code>\sqrt{\frac{E}{F_{y}}}</code></td>
 <td>
 <img src="../../assets/c5c16a56628ca51f58156977ce657bdb58a330b49fe4e4c2fa6de0832a035444.gif" alt="KCSC image"></td>
 </tr>
