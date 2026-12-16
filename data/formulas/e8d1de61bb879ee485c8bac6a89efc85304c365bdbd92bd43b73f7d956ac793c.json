@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "CRR_{7.5} = \\exp \\left( \\frac{\\begin{array}{l} (0.0073 \\times V_{S1})^{2.8011} - 4.8981 \\\\ - 0.0099 \\times \\ln (\\sigma'_v) + 0.0028 \\times FC - 0.4984 \\end{array}}{1.946} \\right)"
+}

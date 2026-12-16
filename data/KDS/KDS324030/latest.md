@@ -284,7 +284,9 @@ captured_blocks_sha256: "5452180740e31247bc7a539c8a3f9658c4af9087fdb445d03ab0d39
 
 (2) 객석 내 통로가 경사로 또는 수평로인 경우 다음 식에 의한 산출수량 이상을 설치한다.
 
-<img src="../../assets/7bca4de12b668d1dc16f7779fd462f38a623c259d79430d2dbc6fc34a072560a.gif" alt="KCSC image">                    (4.6-1)
+$$
+E_n \geqq \frac{\text{객석통로의 직선부분거리}(m)}{4} - 1 \tag{4.6-1}
+$$
 
 여기서, <img src="../../assets/8daa3f75d1ec904477bb895cdd30c5686e21f8b944aa9aac589e77fcb23d06f4.gif" alt="KCSC image"> : 설치수량 (개)
 

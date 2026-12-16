@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "CRR_{7.5} = 0.022 \\times \\left\\{ \\left( \\frac{V_{S1}}{100} \\right)^2 + 2.8 \\times \\left( \\frac{1}{V_{S1}^* - (V_{S1})} - \\frac{1}{V_{S1}^*} \\right) \\right\\}"
+}

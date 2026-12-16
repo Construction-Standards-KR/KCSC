@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta (N_1)_{60} = \\exp \\left( 1.63 + \\frac{9.7}{FC + 0.01} - \\left( \\frac{15.7}{FC + 0.01} \\right)^2 \\right)"
+}

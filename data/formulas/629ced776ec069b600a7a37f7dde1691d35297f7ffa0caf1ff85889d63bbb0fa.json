@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C_1 = 0.1 + 2 \\left( \\frac{A_s}{A_c + A_s} \\right) \\le 0.3"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_{S1}^* = \\begin{cases} 215 & \\text{for } FC \\le 5\\% \\\\ 215 - 0.5 \\times (FC - 5) & \\text{for } 5\\% < FC < 35\\% \\\\ 200 & \\text{for } FC \\ge 35\\% \\end{cases}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{no} = P_p - (P_p - P_y) \\frac{(\\lambda - \\lambda_p)^2}{(\\lambda_r - \\lambda_p)^2}"
+}

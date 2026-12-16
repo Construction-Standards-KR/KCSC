@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta q_{c1N} = \\left( 11.9 + \\frac{q_{c1N}}{14.6} \\right) \\times \\exp \\left( 1.63 - \\frac{9.7}{FC + 2} - \\left( \\frac{15.7}{FC + 2} \\right)^2 \\right)"
+}

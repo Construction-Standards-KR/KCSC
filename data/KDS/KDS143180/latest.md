@@ -134,7 +134,9 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (3) 연속된 길이방향 철근의 최소철근비 <img src="../../assets/fc177695452a9e87bbe3828efe834843707b4af50e052ef89ca4671c064a51d7.gif" alt="KCSC image">는 0.004로 하며 다음과 같은 식으로 구한다.
 
-<img src="../../assets/9ab87d40d384c3b49c3086c177b63b33a45d8bc380c523ca1e896bc23fccaae3.gif" alt="KCSC image">                          (4.4-1)
+$$
+\rho_{sr} = \frac{A_{sr}}{A_g} \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/bbe0678100624948fc5a8ca46c9913c2723ff15a63c027ae110cd2f5acf1e16e.gif" alt="KCSC image"> : 연속 길이방향 철근의 단면적(mm2)
 
@@ -156,17 +158,23 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 ① <img src="../../assets/ab60ce3cbf3e9dff55cbb0536d39a5ead880874c1e32102c419ddf48883ec735.gif" alt="KCSC image">  인 경우
 
-<img src="../../assets/d2ab0e9cec30ba465b1f99e5bcdf80098b6a69140ebd58265c344cd57b252318.gif" alt="KCSC image">                    (4.4-2)
+$$
+P_n = P_{no} \left[ 0.658^{\left( \frac{P_{no}}{P_e} \right)} \right] \tag{4.4-2}
+$$
 
 ② <img src="../../assets/435907a1be7c727d64c0b44c94f20a408ea44916e9defd081cb35ce99ae949e9.gif" alt="KCSC image">  인 경우
 
-<img src="../../assets/9e0a886d70786533329e862cff30bbadfc2a949b2719d4a746ae82f3497bc2fb.gif" alt="KCSC image">                       (4.4-3)
+$$
+P_n = 0.877 P_e \tag{4.4-3}
+$$
 
 여기서, <img src="../../assets/6c29b04e092290f404d609e6da68521a94494e6f464b3e4f46ec82a597ef2eee.gif" alt="KCSC image">                           (4.4-4)
 
 <img src="../../assets/4879fb752eeb528284dd7ed9c30ee4dc56ec86bfb227978a987b74534fd53f93.gif" alt="KCSC image"> :  탄성임계좌굴하중
 
-<img src="../../assets/e6760bf05e9d4572f8d52f2e2ab5951e5b3b3c557e3a773670dcd9597a4c2979.gif" alt="KCSC image">      (4.4-5)
+$$
+= \pi^2 (EI_{eff}) / (KL)^2 \tag{4.4-5}
+$$
 
 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> : 강재 단면적(mm2)
 
@@ -204,9 +212,13 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 <img src="../../assets/4d9e3c609a6b078351a1f982f16115731544dae222f1d5fab35c0b0ee1e26826.gif" alt="KCSC image"> : 합성단면의 유효강성(N·mm2). 단, 설계기준강도가 450MPa 초과하여도 콘크리트 전체단면적(<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image">)을 사용한다.
 
-<img src="../../assets/dcf85a17fa1218b6b1c39b754ea8fd5aaf9aecc50e78a1c3e36115b2ec3d059f.gif" alt="KCSC image"> (4.2-6)
+$$
+EI_{eff} = E_s I_s + 0.5 E_{sr} I_{sr} + C_1 E_c I_c \tag{4.2-6}
+$$
 
-<img src="../../assets/629ced776ec069b600a7a37f7dde1691d35297f7ffa0caf1ff85889d63bbb0fa.gif" alt="KCSC image">   (4.2-7)
+$$
+C_1 = 0.1 + 2 \left( \frac{A_s}{A_c + A_s} \right) \le 0.3 \tag{4.2-7}
+$$
 
 여기서, <img src="../../assets/d63ef3d3c54d118316dd12a2947269cef5dc3925d4a25593d09e47db2e62265d.gif" alt="KCSC image">는 매입형 합성압축부재의 유효강성을 구하기 위한 계수
 
@@ -216,7 +228,9 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (1) 매입형 합성기둥의 설계인장강도 <img src="../../assets/38aaf9314f26209ae2e0a3800e103e2689c07cd01e1a016a7a14e1fcf2045470.gif" alt="KCSC image">는 항복한계상태로부터 다음과 같이 구하며 강도저항계수 <img src="../../assets/97b8ee7c71d30e203aeb80de268184db43822e8b82d2e844d47ec0ba717f6cad.gif" alt="KCSC image">을 적용한다.
 
-<img src="../../assets/347a9f1a065abbfd85ec118beebebd3dc48682ea964333f45745a36280917e69.gif" alt="KCSC image">                    (4.4-8)
+$$
+P_n = F_y A_s + F_{ysr} A_{sr} \tag{4.4-8}
+$$
 
 ##### 4.4.1.4 상세요구사항
 
@@ -240,7 +254,9 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 ① 조밀단면
 
-<img src="../../assets/bff42906582e6622e75bb6ec155ef8d6e794393bb2c7905a8ab68ba0a437e8ad.gif" alt="KCSC image">                          (4.4-9)
+$$
+P_{no} = P_p \tag{4.4-9}
+$$
 
 여기서, <img src="../../assets/acc099fe5d7d219dd2f180e905133c961abd8ee02e86e7c0aeceb76d8e593b5a.gif" alt="KCSC image">        (4.4-10)
 
@@ -252,7 +268,9 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 ② 비조밀단면
 
-<img src="../../assets/b7a9fda978035f4c522fe708cfa0208646bb55f8cddac72cb084b1d3c3855d92.gif" alt="KCSC image">               (4.4-11)
+$$
+P_{no} = P_p - (P_p - P_y) \frac{(\lambda - \lambda_p)^2}{(\lambda_r - \lambda_p)^2} \tag{4.4-11}
+$$
 
 여기서, <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image">, <img src="../../assets/16b5da5d1b298a1563e37f00e742e674ab417313e8d5fa44c44f6069f7c8cd93.gif" alt="KCSC image">와 <img src="../../assets/6a3b9f36d9552db65223d3c365dc9285759d0dfe5bf702629a1aff4f4317fb2c.gif" alt="KCSC image">은 표 4.3-2의 폭(직경)두께비 제한값이며,
 
@@ -288,7 +306,9 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (1) 충전형 합성기둥의 설계인장강도 <img src="../../assets/38aaf9314f26209ae2e0a3800e103e2689c07cd01e1a016a7a14e1fcf2045470.gif" alt="KCSC image">은 항복한계상태로부터 다음과 같이 구한다.
 
-<img src="../../assets/347a9f1a065abbfd85ec118beebebd3dc48682ea964333f45745a36280917e69.gif" alt="KCSC image">                    (4.4-18)
+$$
+P_n = F_y A_s + F_{ysr} A_{sr} \tag{4.4-18}
+$$
 
 <img src="../../assets/97b8ee7c71d30e203aeb80de268184db43822e8b82d2e844d47ec0ba717f6cad.gif" alt="KCSC image">
 

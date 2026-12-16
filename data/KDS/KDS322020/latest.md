@@ -328,7 +328,9 @@ captured_blocks_sha256: "6a4773ccbad3484e6a062badab1830d219a1204e3f065c50c604ced
 
 가. 발전기 용량 산정은 다음과 같이 계산할 수 있으며, 해당 건축물의 소방부하, 비상부하 및 그 밖의 정전 시에 운전이 필요한 부하 등의 특성을 고려하여 산정할 수 있다.
 
-<img src="../../assets/9c47bdccfdb00ec0e830839e9df0f1773d90db248f87a706eb4495e9d1e2d620.gif" alt="KCSC image">                   (4.1-1)
+$$
+GP \ge [\Sigma P + (\Sigma Pm - PL) \times a + (PL \times a \times c)] \times k \tag{4.1-1}
+$$
 
 여기서,
 

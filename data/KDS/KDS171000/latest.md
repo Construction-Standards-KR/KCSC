@@ -482,7 +482,9 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ④ 인공합성 지반운동의 지속시간은 지진의 규모와 특성, 전파경로 및 부지의 국지적인 조건이 미치는 영향을 고려하여야 하며, 지진규모에 따른 구간선형 포락함수의 형상과 지속시간은 그림 4.2-3 및 표 4.2-9와 같다. 이 때 강진동지속시간(<img src="../../assets/4629be894b7e9ff4f55c24caf4e45a4f31496f9414ae1b6219d443ee8e30e2d5.gif" alt="KCSC image">)의 한쪽 파워스펙트럼밀도는 식(4.2-3)과 같이 구할 수 있다.
 
-<img src="../../assets/bf06bfc978b8704f8689c6006c9726be25af9fe27c4f5892f3871ec37ec6930d.gif" alt="KCSC image">                     (4.2-3)
+$$
+\mathcal{S}(f) = \frac{|F(f)|^2}{\pi t_m} \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/b97cccd90650c9cdf9942cd1e2aec0caaf005e1344b5c08977e2de94bc133cbe.gif" alt="KCSC image">는 강진동지속시간 구간에 해당되는 가속도시간이력의 푸리에진폭이다.
 
@@ -496,7 +498,9 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ⑤ 그림 4.2-3의 포락함수가 적용되지 않은 경우 강진동지속시간(<img src="../../assets/784f5b3c1ce40a8b42b7e40c1a16b65d32f4716e3d72269028d89d405bd5b7ab.gif" alt="KCSC image">)은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다. 누적에너지는 식(4.2-4)와 같이 정의된다.
 
-<img src="../../assets/6d8505a89c0a95369fbcce052b669d40ab4147ea13a1bbfc7fbddd98867340b5.gif" alt="KCSC image">               (4.2-4)
+$$
+E(t) = \int_0^t a^2(\tau) d\tau \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/c81447970ede2bb1431f360ee2650b1780620fa9c337334e6a2a88256ea76639.gif" alt="KCSC image">는 지반가속도시간이력이다.
 
@@ -756,11 +760,15 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 (6) 본 평가에서 액상화 발생 가능성은 대상 지반에서 액상화에 저항하는 반복저항응력비(CRR)를 지진에 의해 발생되는 반복전단응력비(CSR)로 나눈 안전율로 평가하며 안전율 1.0이하를 액상화 발생으로 판정한다. 이때 액상화 평가 안전율 계산은 다음과 같다.
 
-<img src="../../assets/83653f10e361948acaab5860616212e0d45c5e747c23773ad6237b33a55090b0.gif" alt="KCSC image">                    (4.7-1)
+$$
+FS = \frac{CRR}{CSR} \tag{4.7-1}
+$$
 
 ① 반복전단응력비(CSR)는 지반응답해석을 수행하여 다음 식을 따라 결정한다.
 
-<img src="../../assets/ee5e53b5a5117a356ab08a4d4bb6b531625321fa7ac89d3893868c977a03de1d.gif" alt="KCSC image">     (4.7-2)
+$$
+\text{반복전단응력비}(CSR) = 0.65 \frac{(\tau_{\max})_{d, GRA}}{\sigma_v} \tag{4.7-2}
+$$
 
 여기서,<img src="../../assets/5cbc152c481f2096e8fcc328387e604c85cab82aa7f24e98a21c3ded29cf2bf1.gif" alt="KCSC image">는 지반응답해석으로 얻어진 최대 전단응력이며, <img src="../../assets/0639913a97f43c56fd6763afeb908c70cccd44dac4753917cc1e318a37179f87.gif" alt="KCSC image">는 반복전단응력비를 산정하는 깊이의 연직유효응력이다. 반복전단응력비는 지반응답해석으로부터 산정된 지표면 최대지반가속도와 응력감소계수를 이용하여 결정할 수도 있다. 단, 지표면 최대지반가속도는 기반암에서의 유효수평지반가속도와 단주기지반증폭계수의 곱보다 크거나 같아야 한다.
 
@@ -768,17 +776,29 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 가. 표준관입시험(SPT)방법의 <img src="../../assets/35aa565536f1fa42fa44dec3133d69e21442956a685340f40adf7af678242517.gif" alt="KCSC image"> 및 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image"> 계산
 
-<img src="../../assets/a26d7f86e77db20bd9617881af7506099b7b1cbddbb30918b61eefcae8ebe65a.gif" alt="KCSC image">          (4.7-3)
+$$
+CRR_{7.5} = \exp \left( \frac{(N_1)_{60cs}}{14.1} + \left( \frac{(N_1)_{60cs}}{126} \right)^2 - \left( \frac{(N_1)_{60cs}}{23.6} \right)^3 + \left( \frac{(N_1)_{60cs}}{25.4} \right)^4 - 2.8 \right) \tag{4.7-3}
+$$
 
-<img src="../../assets/b938ec39bbb4bb327be31551d87528a027de431d54e82131653df6ee29916a48.gif" alt="KCSC image">                                           (4.7-4)
+$$
+(N_1)_{60cs} = (N_1)_{60} + \Delta (N_1)_{60} \tag{4.7-4}
+$$
 
-<img src="../../assets/87c1bd4fc158cf7c39c6cba0477cb534965a74a8e111edf0f7faff2c94c144ab.gif" alt="KCSC image">                                                    (4.7-5)
+$$
+(N_1)_{60} = C_N \times N_{60} \tag{4.7-5}
+$$
 
-<img src="../../assets/d611f57a2dbf3840a6c4cc48da1ba05726cc49d80a58e4f4a95e033559e3c772.gif" alt="KCSC image">                       (4.7-6)
+$$
+\Delta (N_1)_{60} = \exp \left( 1.63 + \frac{9.7}{FC + 0.01} - \left( \frac{15.7}{FC + 0.01} \right)^2 \right) \tag{4.7-6}
+$$
 
-<img src="../../assets/e72cd306e4bc89f31d3dd4e110cbb74be835c0ed44b07f2907c23b4549e105a4.gif" alt="KCSC image">                                                   (4.7-7)
+$$
+C_N = \left( \frac{P_a}{\sigma'_v} \right)^m \le 1.7 \tag{4.7-7}
+$$
 
-<img src="../../assets/f0c29eba4b300d196e9d79b423cd58e8c35c1f76a66873bab351dd691267475b.gif" alt="KCSC image">                                       (4.7-8)
+$$
+MSF = 1 + 0.376 \times (MSF_{\text{max}} - 1) \tag{4.7-8}
+$$
 
 여기서, <img src="../../assets/25ed91bfda7315244a88659585b254c09e58bee28a9ca41cac939ce713d4592c.gif" alt="KCSC image">, <img src="../../assets/95c2a9d61e263b83825e101b13d040ae1d1a58ac130016231e435a19848aacf5.gif" alt="KCSC image">이다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수(<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며,
 
@@ -786,13 +806,21 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 나. 콘관입시험(CPT)방법의 CRR 및 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image"> 계산
 
-<img src="../../assets/5483c3e765f718f18b5adb26811b2cf26d4815e9ed5cea402fa05d8b7dfd1f39.gif" alt="KCSC image">                                (4.7-9)
+$$
+CRR_{7.5} = \exp \left( \frac{q_{c1Ncs}}{113} + \left( \frac{q_{c1Ncs}}{1000} \right)^2 - \left( \frac{q_{c1Ncs}}{140} \right)^3 + \left( \frac{q_{c1Ncs}}{137} \right)^4 - 2.8 \right) \tag{4.7-9}
+$$
 
-<img src="../../assets/c8114f8396e0e8fa02b5eedffb716759121a1e62bbc00266bebd6eb29e7f11a7.gif" alt="KCSC image">                                                (4.7-10)
+$$
+q_{c1Ncs} = q_{c1N} + \Delta q_{c1N} \tag{4.7-10}
+$$
 
-<img src="../../assets/3bfa748d793813580036fa83bc188f60ddb8ffa41ef1cc08c2e72bfffe7b37b5.gif" alt="KCSC image">                                        (4.7-11)
+$$
+q_{c1N} = C_N \times q_{cN} = C_N \times \frac{q_c}{P_a} \tag{4.7-11}
+$$
 
-<img src="../../assets/20d0c92af7fda40e040c193700d4ad3ee108a30814ac49bd1808efb0873acef2.gif" alt="KCSC image">              (4.7-12)
+$$
+\Delta q_{c1N} = \left( 11.9 + \frac{q_{c1N}}{14.6} \right) \times \exp \left( 1.63 - \frac{9.7}{FC + 2} - \left( \frac{15.7}{FC + 2} \right)^2 \right) \tag{4.7-12}
+$$
 
 여기서, <img src="../../assets/1e54110646315b7e7849f747d8b4ced9d616bf66a969c35a18e4abe5ee95944b.gif" alt="KCSC image">과 <img src="../../assets/717da046cf5f12eace96c96d607d7101fe7d300b89b50e09547e965e009c6e5e.gif" alt="KCSC image">는 식(4.7-7)과 식(4.7-8)을 이용하고, <img src="../../assets/43fe4044cab9ae9a49e26fec1a31498bd6d76fbdfb46a9f76e1aa3e040443625.gif" alt="KCSC image">과 <img src="../../assets/04c753538ca6fb0d76b82c5bc832fe8c947eeac1361acb6d83434efd5889da15.gif" alt="KCSC image">을 적용한다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수(<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며, <img src="../../assets/af871c014f3a789345eedaeed5722b667208aefee98349ffa0daca8b81314d7f.gif" alt="KCSC image">는 SPT 방법에 제시된 것과 같고 <img src="../../assets/f467be2b58d9048cdfb58d61c022401743759d747e337f08c38e5c0156ffcecb.gif" alt="KCSC image">이다.
 
@@ -800,23 +828,37 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 1\) 방법 1
 
-<img src="../../assets/e8d1de61bb879ee485c8bac6a89efc85304c365bdbd92bd43b73f7d956ac793c.gif" alt="KCSC image">        (4.7-13)
+$$
+CRR_{7.5} = \exp \left( \frac{\begin{array}{l} (0.0073 \times V_{S1})^{2.8011} - 4.8981 \\ - 0.0099 \times \ln (\sigma'_v) + 0.0028 \times FC - 0.4984 \end{array}}{1.946} \right) \tag{4.7-13}
+$$
 
-<img src="../../assets/4bf1f9a551c5e78e37c13021df7306ffccfd7cb1a2defb86858194d8b8410b90.gif" alt="KCSC image">                                               (4.7-14)
+$$
+V_{s1} = C_v \times V_s \tag{4.7-14}
+$$
 
-<img src="../../assets/947b52f44d153eca75a56c750b4fcf9e66d4bc61bbd8d677c284e4c6a58ebd3a.gif" alt="KCSC image">                                          (4.7-15)
+$$
+C_v = \left( \frac{P_a}{\sigma'_v} \right)^{0.25} \le 1.5 \tag{4.7-15}
+$$
 
 여기서, 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 규모보정계수(<img src="../../assets/3bde4566335d5c1cbf9e850d681c26a1d2203b528e4fcd00dfb62a3fcb6ba7bd.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정한다.
 
 2\) 방법 2
 
-<img src="../../assets/9c71427bb64b7d979f9fd418dbf4c10a6d98e37daed5b31a791f8bb08131ecd4.gif" alt="KCSC image">            (4.7-16)
+$$
+CRR_{7.5} = 0.022 \times \left\{ \left( \frac{V_{S1}}{100} \right)^2 + 2.8 \times \left( \frac{1}{V_{S1}^* - (V_{S1})} - \frac{1}{V_{S1}^*} \right) \right\} \tag{4.7-16}
+$$
 
-<img src="../../assets/4bf1f9a551c5e78e37c13021df7306ffccfd7cb1a2defb86858194d8b8410b90.gif" alt="KCSC image">                                               (4.7-17)
+$$
+V_{s1} = C_v \times V_s \tag{4.7-17}
+$$
 
-<img src="../../assets/56ef9b6268e7ae62cc5dcc64a7d73e0828ea7cfea4171747c5b6efa05bed054d.gif" alt="KCSC image">                                         (4.7-18)
+$$
+C_v = \left( \frac{P_a}{\sigma_v'} \right)^{0.25} \le 1.4 \tag{4.7-18}
+$$
 
-<img src="../../assets/bf661d49d3b0ccebefc059357eebe2205cfdbc54846bed3c553f5198a21eaa39.gif" alt="KCSC image">            (4.7-19)
+$$
+V_{S1}^* = \begin{cases} 215 & \text{for } FC \le 5\% \\ 215 - 0.5 \times (FC - 5) & \text{for } 5\% < FC < 35\% \\ 200 & \text{for } FC \ge 35\% \end{cases} \tag{4.7-19}
+$$
 
 여기서, 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 규모보정계수(<img src="../../assets/a098ae88421b39e76ff8e686ba1784b9eb89cad5794d23d4fb2f6e1b0790a497.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정한다.
 

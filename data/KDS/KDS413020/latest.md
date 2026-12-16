@@ -250,7 +250,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 
 ③ 연속된 길이방향철근의 최소철근비 <img src="../../assets/fc177695452a9e87bbe3828efe834843707b4af50e052ef89ca4671c064a51d7.gif" alt="KCSC image">는 0.004로 하며 다음과 같은 식으로 구한다.
 
-<img src="../../assets/9ab87d40d384c3b49c3086c177b63b33a45d8bc380c523ca1e896bc23fccaae3.gif" alt="KCSC image">                         (4.1-1)
+$$
+\rho_{sr} = \frac{A_{sr}}{A_g} \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image">：연속길이방향철근의 단면적, mm2
 
@@ -268,7 +270,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 
 ② <img src="../../assets/46e6869abf1f7ed49e639d084ee8faec5117c2b0b2215cab06be496de310ab78.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/9e0a886d70786533329e862cff30bbadfc2a949b2719d4a746ae82f3497bc2fb.gif" alt="KCSC image">                       (4.1-3)
+$$
+P_n = 0.877 P_e \tag{4.1-3}
+$$
 
 여기서,
 
@@ -352,7 +356,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 
 ① 조밀단면
 
-<img src="../../assets/bff42906582e6622e75bb6ec155ef8d6e794393bb2c7905a8ab68ba0a437e8ad.gif" alt="KCSC image">                         (4.1-9)
+$$
+P_{no} = P_p \tag{4.1-9}
+$$
 
 여기서,
 
@@ -1736,7 +1742,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 
 (1) (2)의 요구사항을 따르는 보강된 강판을 갖는 합성강판전단벽의 전단항복한계상태에 근거한 설계강도 <img src="../../assets/e161c43821fef6a936932dd0554fa60d9532f51c5176981c5091cc27225ac16d.gif" alt="KCSC image">는
 
-<img src="../../assets/ad7cddcea3e863a4fd2c481b0b907bfbf6facdccdb2d10273fd40581d6180165.gif" alt="KCSC image">                      (4.2-2)
+$$
+V_{ns} = 0.6 A_{sp} F_y \tag{4.2-2}
+$$
 
 <img src="../../assets/bf77d820ba9fc9bd752756ead22f33581edbf690d95d53918914abfa87d8e70d.gif" alt="KCSC image">
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{반복전단응력비}(CSR) = 0.65 \\frac{(\\tau_{\\max})_{d, GRA}}{\\sigma_v}"
+}

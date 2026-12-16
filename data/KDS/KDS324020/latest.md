@@ -234,7 +234,9 @@ captured_blocks_sha256: "f7002347701d5fac152b9f2e2624d123bad9d3d4b62f91bb723ba32
 
 ② 차단시간이 5초 이내인 경우 단면적 계산식
 
-<img src="../../assets/417bd350edf3990efff28f65d39b3060d2c74adafb7358c48acdf7ab12daae1c.gif" alt="KCSC image">                                  (4.4-1)
+$$
+S = (\sqrt{I^2 \cdot t}) / k \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/42af26ae6df97d890236e919ee1ab7aa1e5b1fad296506834c6d8634ad6cc433.gif" alt="KCSC image"> : 도체의 단면적 (㎟)
 

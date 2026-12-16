@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "CRR_{7.5} = \\exp \\left( \\frac{(N_1)_{60cs}}{14.1} + \\left( \\frac{(N_1)_{60cs}}{126} \\right)^2 - \\left( \\frac{(N_1)_{60cs}}{23.6} \\right)^3 + \\left( \\frac{(N_1)_{60cs}}{25.4} \\right)^4 - 2.8 \\right)"
+}
