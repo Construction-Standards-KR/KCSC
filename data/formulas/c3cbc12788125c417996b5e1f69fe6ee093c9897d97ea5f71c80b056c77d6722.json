@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "s_c = \\sqrt{\\sum_{i=1}^{n} \\frac{(O_i - \\bar{O})^2}{(n-1)}}"
+}

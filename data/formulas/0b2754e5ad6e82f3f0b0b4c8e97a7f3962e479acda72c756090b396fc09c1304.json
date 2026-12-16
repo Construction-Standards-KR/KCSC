@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{내하율}(F) = \\frac{\\phi_A (\\phi R_n) - \\gamma_A (\\gamma_D D)}{\\gamma_A (\\gamma_L L) (1 + I)}"
+}

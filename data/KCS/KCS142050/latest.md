@@ -214,7 +214,9 @@ captured_blocks_sha256: "c19266aa427c11d6cdbe12680ddd1f588f671b4443ccde4588dcdd3
 
 굵은골재를 거푸집 안에 채워 넣을 때 낙하 충격이 가해지고 충격의 크기는 낙하높이에 따라 상이하게 되는데, 특히 수중에 투입할 경우는 물의 저항에 의하여 크게 완화된다. 굵은골재를 투입할 때의 압력은 식 (2.4-1)을 사용하여 구할 수 있다.
 
-<img src="../../assets/0f2a3c8e25f760eadb7db9c99345fa72fe467b3936b3e51edbcb8d6e05a9976a.gif" alt="P=(1+i)10  ^{-3} `W  _{a} h  _{a}">                    (2.4-1)
+$$
+P = (1 + i) 10^{-3} W_a h_a \tag{2.4-1}
+$$
 
 여기서,<img src="../../assets/d53cdd44995315032db99ed4cafd4738e94e0b53292f090bfb0a21b119f751d1.gif" alt="P">:굵은골재를 투입할 때 거푸집에 작용하는 압력(MPa)
 
@@ -230,7 +232,9 @@ captured_blocks_sha256: "c19266aa427c11d6cdbe12680ddd1f588f671b4443ccde4588dcdd3
 
 단, 응결의 영향이 없을 경우 모르타르의 상면으로부터의 깊이(m)는 2<img src="../../assets/6e4481d056f8404dacc435df673d91dc69c6c6643f5ed640d26749316c162c71.gif" alt="Rt">로 한다.
 
-<img src="../../assets/98c9799a520b261958085285980a4a0a03b45ffedb27abcad2f12ecc810c8c06.gif" alt="P  _{max} =(K  _{a} W  _{a} h  _{a} + {2W  _{m} RtV} over {100} ``) TIMES 10  ^{-3}">            (2.4-2)
+$$
+P_{\max} = (K_a W_a h_a + \frac{2 W_m R t V}{100}) \times 10^{-3} \tag{2.4-2}
+$$
 
 여기서,  <img src="../../assets/b52e8c06595d09c60716b636dc39bac13f2980775c26a3bed7ba5413a71528e2.gif" alt="P_max">:프리플레이스트 콘크리트의 최대 측압(MPa)
 

@@ -420,7 +420,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 (2)기둥의 휨강도는 식 (4.5-1)을 만족하여야 한다.
 
-<img src="../../assets/c49148510cdde158f0b1fd1e58a73d8720b86f6844342a7411d91aaeb68a089d.gif" alt="Sigma M  _{c}  GEQ (6/5) Sigma M  _{g}">                     (4.5-1)
+$$
+\Sigma M_c \ge (6/5)\Sigma M_g \tag{4.5-1}
+$$
 
 여기서, <img src="../../assets/a9f392c62a32fe30ab1741f2fe29996921bd908ced74296a43382a38767f7018.gif" alt="Sigma M  _{c}">는 접합부의 접합면에서 그 접합부에 연결된 기둥들의 설계휨강도의 합이다. 기둥의 휨강도는 고려되는 횡력방향에 일치되게 계수축력을 감안하여 계산하여야 하며, 결과적으로 최소 휨강도이어야 한다. <img src="../../assets/0fd26b03ce2879de96bcd7de476452c4f03998d6ceb29d4403d1c09e7348833d.gif" alt="Sigma M  _{g}">는 접합부의 접합면에서 그 접합부에 연결된 보의 설계휨강도의 합이다. 슬래브와 일체화되어 휨에 저항하는 T형보의 휨강도는 KDS 14 20 10(4.10)에 규정된 슬래브 유효폭 내에 있는 슬래브 철근을 고려하여 산정하여야 한다.
 
@@ -440,13 +442,19 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ① 나선 또는 원형후프철근의 체적철근비 <img src="../../assets/19e269c8ae98b1d6062b595a0c6bff3b67c9c9d233e3dd530b4de8eecf737e22.gif" alt="rho   _{s}">는 식 (4.5-2)로 결정된 값 이상으로 하여야 하며, KDS 14 20 20(식 (4.3-1))로 계산된 값 이상으로 하여야 한다.
 
-<img src="../../assets/3f136471ca71b720d5b90b283bb65bed03661e1c36af2bffe039d7c149dea899.gif" alt="rho   _{s} =0.12f  _{ck} /f  _{yh}">                      (4.5-2)
+$$
+\rho_s = 0.12 f_{ck} / f_{yh} \tag{4.5-2}
+$$
 
 ② 사각형 후프철근의 전체 단면적은 식 (4.5-3)과 식 (4.5-4)로 계산되는 값 이상으로 하여야 한다.
 
-<img src="../../assets/8118c12914350a36bb19e77ec8a585268dd44981ba2f13ba9e749caeae38dfd6.gif" alt="A  _{sh} =0.3(sh  _{c} f  _{ck} /f  _{yh} )[(A  _{g} /A  _{ch} )-1]">             (4.5-3)
+$$
+A_{sh} = 0.3(sh_c f_{ck} / f_{yh})[(A_g / A_{ch}) - 1] \tag{4.5-3}
+$$
 
-<img src="../../assets/64f8ecddabc16ab86085bdf6b7a8c05f05130d1f0c1c7f14d2e79465e83764e9.gif" alt="A  _{sh} =0.09sh  _{c} f  _{ck} /f  _{yh}">                   (4.5-4)
+$$
+A_{sh} = 0.09 sh_c f_{ck} / f_{yh} \tag{4.5-4}
+$$
 
 ③ 횡방향 철근은 단일 후프철근 또는 겹침 후프철근으로 이루어져야 한다. 이때 후프철근과 같은 굵기와 간격으로 된 연결철근을 사용할 수 있다. 연결철근의 끝은 외곽의 축방향 철근에 고정되어야 하고, 연속 연결철근은 축방향 철근을 따라 끝이 교대로 배치되어야 한다.
 
@@ -456,7 +464,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 (2)횡방향 철근 간격은 부재의 최소 단면치수의 1/4, 축방향 철근 지름의 6배, 또한 식 (4.5-5)에 규정한 <img src="../../assets/bfbff2fb14fc8705102aaf2048789143fea1b957c38f991674e59e54e4b619c4.gif" alt="s  _{x}"> 중 가장 작은 값 이하로 하여야 한다.
 
-<img src="../../assets/06ac34a5a9fe7865bdc7e86225f7c3abbab56f995b10903fb602f63ac1020e1f.gif" alt="s  _{x} =100+[(350-h  _{x} )/3]">                  (4.5-5)
+$$
+s_x = 100 + [(350 - h_x)/3] \tag{4.5-5}
+$$
 
 여기서, <img src="../../assets/bfbff2fb14fc8705102aaf2048789143fea1b957c38f991674e59e54e4b619c4.gif" alt="s  _{x}">값은 150mm보다 크지 않아야 하며, 100mm보다 작을 필요는 없다.
 
@@ -500,7 +510,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 경량콘크리트인 경우는 식 (4.6-2)를 만족하여야 한다.
 
-<img src="../../assets/22f7e9a97666f0b2f322e5e679e88b67af743398b2002310b909550d1d68c1c2.gif" alt="{h} over {d  _{b}}  GEQ 26 {f  _{y}} over {400}  GEQ 26">                     (4.6-2)
+$$
+\frac{h}{d_b} \ge 26 \frac{f_y}{400} \ge 26 \tag{4.6-2}
+$$
 
 #### 4.6.2 횡방향 철근
 
@@ -528,7 +540,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 (1)보통중량콘크리트에서 90°표준갈고리가 있는 철근의 정착길이 <img src="../../assets/25a2f900aa193e9e3cc7371c1234da2be23f6fa46e42b096f8d68b22d8da2076.gif" alt="l  _{dh}">는 D6에서 D35까지 철근의 경우 <img src="../../assets/13978947c952a59e1cf749d6730b19219be6b60aa5dba448a3a9d32e89238cc1.gif" alt="8d"> 이상, 150mm 이상, 또한 식 (4.6-3)에서 규정된 길이 이상이어야 한다.
 
-<img src="../../assets/ea7827664a2cda234473e842cf6185218198554b34ed0b91ce6e359c1b6eaafb.gif" alt="l  _{dh} `=`f  _{y} d  _{b} / LEFT ( 5.4 sqrt {f  _{ck}} RIGHT )">                   (4.6-3)
+$$
+l_{dh} = f_y d_b / (5.4 \sqrt{f_{ck}}) \tag{4.6-3}
+$$
 
 경량콘크리트에서 90°표준갈고리를 갖는 철근의 정착길이는 <img src="../../assets/5f8600ac5750ab6c25f0b35db5b5257355c90c87a60c3e0baac2dcdc95f990e2.gif" alt="10d  _{b}"> 이상, 190mm 이상, 또한 식 (4.6-3)으로 규정된 값의 1.25배 이상이어야 한다. 90°갈고리는 기둥이나 경계부재의 횡구속된 콘크리트 내까지 연장하여야 한다.
 
@@ -568,7 +582,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 (1)구조벽체의 공칭전단강도는 식 (4.7-1)의 값 이하이어야 한다.
 
-<img src="../../assets/b3677ec0777a9cef2db9d8b6d95f20d4355e52a6a061615ae2a72a0d856f1a0d.gif" alt="V  _{n} =A  _{cv} ( alpha   _{c} sqrt {f  _{ck}} + rho   _{n} f  _{y} )">                  (4.7-1)
+$$
+V_n = A_{cv} (\alpha_c \sqrt{f_{ck}} + \rho_n f_y) \tag{4.7-1}
+$$
 
 여기서, 계수 <img src="../../assets/f7354c5d87c058744417025a884682f50343e9750c5c56fd029275f07bce56f1.gif" alt="alpha   _{c}">의 값은 <img src="../../assets/70c8408ed24a85dafb179a929a3ae63371b11a74586455ff096fbe4ad62b7a89.gif" alt="h  _{w} /l  _{w}  LEQ 1.5">일 때 1/4, <img src="../../assets/043050c859a490f7fbae4b80d09f50ae6fbbeaacc011664f45ab5c6dfbf56928.gif" alt="h  _{w} /l  _{w}  GEQ 2.0">일 때 1/6이고, <img src="../../assets/f9d1b8c4fe598936c97216f4d78fd10251889786eb916a2e88d8b0d555fbba44.gif" alt="1.5 LEQ h  _{w} /l  _{w}  LEQ 2.0">일 때는 1/4와 1/6을 선형보간하여 결정하여야 한다.
 
@@ -594,7 +610,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ① 아래의 조건이 성립하는 경우에 압축영역은 특수경계요소로 설계하여야 한다.
 
-<img src="../../assets/c60dc0d85b1dfbbc4807e9c6168a9b05b55952f7bbd17958068e95f5a252900c.gif" alt="c GEQ  {l  _{w}} over {600( delta   _{u} /h  _{w} )}">                      (4.7-2)
+$$
+c \ge \frac{l_w}{600(\delta_u / h_w)} \tag{4.7-2}
+$$
 
 여기서, <img src="../../assets/9acfb2899416797266e2993cf0bdc9a5ad5bc3d7174001a9f7a41bf75c2afd15.gif" alt="delta   _{u} /h  _{w}">는 0.007 이상이어야 한다.
 
@@ -638,7 +656,9 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ② 공칭전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V  _{n}">은 식 (4.7-3)과 같이 결정하여야 한다.
 
-<img src="../../assets/c6d3a325654026d3a982d445ad2eac4a6d94c2ac5ded0a714413d2d211d22c9d.gif" alt="V  _{n} =2A  _{vd} f  _{y} sin alpha  LEQ (5sqrt {f  _{ck}}/6) A  _{cp}">             (4.7-3)
+$$
+V_n = 2 A_{vd} f_y \sin\alpha \le (5 \sqrt{f_{ck}} / 6) A_{cp} \tag{4.7-3}
+$$
 
 ③ 대각선 철근은 4.5.4((1)과 (3))의 규정과 식 (4.5-5)를 만족하는 횡철근으로 감싸주어야 한다. 또한 횡철근 간격은 철근 지름의 6배를 초과할 수 없다. 식 (4.5-3)과  KDS 14 20 20(식 (4.3-1))에서 사용되는 <img src="../../assets/198fdca8724710c4501805b650adc7e685417fffb5178d900ba03f2324b5b025.gif" alt="A  _{g}">를 계산하기 위해서 대각으로 배치된 각 다발철근의 4개 면은 KDS 14 20 50(4.3)에서 요구되는 최소 콘크리트 피복으로 가정하여야 한다. 대각철근을 감싸는 횡철근의 외단에서 외단까지의 거리는 <img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b _{w}">에 평행한 방향으로 <img src="../../assets/70497f27ce30f1c8184a7d30bbc04c9e6084aaa22880718b9cf62b6d13ef0882.gif" alt="b  _{w} /2"> 이상이어야 하고, 보 면 내에서는 대각선 철근에 대한 수직방향으로 <img src="../../assets/efeef576067c715c343469a983faeb806a3bdf26cfadb39d8c5fb16e92c8bccc.gif" alt="b  _{w} /5"> 이상이어야 한다. 연결보의 종방향에 대한 횡방향 또는 평행 철근은 각 방향으로 철근의 면적이 <img src="../../assets/715f40ef805bb054cfae0773dbe725ad72c5cad6ce9c47e509dc5acce432fcf6.gif" alt="0.002b _{w} s"> 이상이어야 하고, 간격은 300mm 이하이어야 한다.
 
