@@ -168,13 +168,13 @@ $`G`$ : 목재의 비중
 
 항복모드 <img src="../../assets/0f241c2d8404e9386e035b663e83e2af098b299f6f4960890da371cc0f038999.gif" alt="KCSC image">           (4.4-5)
 
-여기서, <img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image"> : 못의 지름
+여기서, $`D`$ : 못의 지름
 
 <img src="../../assets/0650563a86a811118c80e534300e51f30d34106497f832ea73391892cb5dcacc.gif" alt="KCSC image">:주부재의 장부촉지압내력
 
 <img src="../../assets/e5b089d631811e64eee46603911d46709886d98c99935e8a979ecf9f582c5e99.gif" alt="KCSC image">:측면부재의 장부촉지압내력
 
-<img src="../../assets/271537bfe8f7b3b5d60d81e4f821157038f98fd46cd8d259929397bef964b7c8.gif" alt="KCSC image">:목재의 장부촉지압내력＝117G1.84
+$`\mathfrak{F}_e`$:목재의 장부촉지압내력＝117G1.84
 
 <img src="../../assets/7215bd6eba5621a400f305bff741abbc8daa8f3ea5ea4ff84f95ad75eec736fc.gif" alt="KCSC image">: 못의 휨항복내력(MPa)
 
@@ -184,15 +184,15 @@ $`G`$: 목재의 비중 ＝0.35(삼나무류),0.40(잣나무류),0.45(소나무�
 
 <img src="../../assets/7b85515d066ee2690303c27444582973b783f6cb6963871e96d00d0277f83e1b.gif" alt="KCSC image">＝<img src="../../assets/a5e563a0147f12485512a1dacc2811a4547282b469408b7989659af49f5295d1.gif" alt="KCSC image">
 
-<img src="../../assets/13c05943f04cbbd63bdf8f0b1f1dbc019024eb50a6655e9e995eeecc2d9e0765.gif" alt="KCSC image">＝2.2(<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">≤4.5mm인 경우)
+<img src="../../assets/13c05943f04cbbd63bdf8f0b1f1dbc019024eb50a6655e9e995eeecc2d9e0765.gif" alt="KCSC image">＝2.2($`D`$≤4.5mm인 경우)
 
-＝2.4(4.5mm＜<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">≤5.0mm인 경우)
+＝2.4(4.5mm＜$`D`$≤5.0mm인 경우)
 
-＝2.6(5.0mm＜<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">≤5.5mm인 경우)
+＝2.6(5.0mm＜$`D`$≤5.5mm인 경우)
 
-＝2.8(5.5mm＜<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">＜6.5mm인 경우)
+＝2.8(5.5mm＜$`D`$＜6.5mm인 경우)
 
-＝3.0(<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">≥6.5mm인 경우)
+＝3.0($`D`$≥6.5mm인 경우)
 
 <img src="../../assets/bd7a0eb0603fbb809f07ba0fc643d5d7241a35a8b6578af9493bdee26c025c4b.gif" alt="KCSC image"> : 못의 길이
 
@@ -228,11 +228,11 @@ $$
 
 $`D`$ : 못의 지름
 
-(2) 끝면나뭇결계수 <img src="../../assets/093fb2a72c49fd548153a4c6bc75a57481317e3d1fcfc4ccff0207270fce706b.gif" alt="KCSC image">：못이 섬유에 평행하게 목재의 끝면에 박힌 경우 기준허용전단내력에 끝면나뭇결계수 <img src="../../assets/093fb2a72c49fd548153a4c6bc75a57481317e3d1fcfc4ccff0207270fce706b.gif" alt="KCSC image">＝0.67을 곱한다.
+(2) 끝면나뭇결계수 $`C_{eq}`$：못이 섬유에 평행하게 목재의 끝면에 박힌 경우 기준허용전단내력에 끝면나뭇결계수 $`C_{eq}`$＝0.67을 곱한다.
 
 (3) 격막계수 $`C_{di}`$：목재부재 위에 구조용 판재를 덮고 판재와 목재 사이를 못으로 접합하여 격막을 제조하는 경우 격막계수 <img src="../../assets/6d809eb7e521dc3b239b2ea24eaa9cf853ee57dc47a5cbeb0db67bb2512404fb.gif" alt="KCSC image">＝1.1을 곱한다.
 
-(4) 경사못계수 <img src="../../assets/a0cbf275d7bf4ac4726fbefbd133d45b69e7578730c798018d9c9fdffd420974.gif" alt="KCSC image">：경사못접합부를 사용하는 경우 기준허용전단내력에 경사못계수 <img src="../../assets/a0cbf275d7bf4ac4726fbefbd133d45b69e7578730c798018d9c9fdffd420974.gif" alt="KCSC image">＝0.83을 곱한다.
+(4) 경사못계수 $`C_{tn}`$：경사못접합부를 사용하는 경우 기준허용전단내력에 경사못계수 $`C_{tn}`$＝0.83을 곱한다.
 
 <table><caption>표 4.4-3 1면전단접합부에 대한 박스못 기준허용전단내력(<code>Z</code>)(단위：N)</caption><tbody><tr> <td> 측면부재의 두께 (mm) </td> <td> 못의 길이 (mm) </td> <td> 못의 지름 (mm) </td> <td> A1) </td> <td> B1) </td> <td> C1) </td> <td> D1) </td></tr><tr> <td rowspan="8"> 12 </td> <td> 50 </td> <td> 2.51 </td> <td> 210 </td> <td> 180 </td> <td> 160 </td> <td> 140 </td></tr><tr> <td> 63 </td> <td> 2.87 </td> <td> 260 </td> <td> 230 </td> <td> 200 </td> <td> 170 </td></tr><tr> <td> 76 </td> <td> 3.25 </td> <td> 330 </td> <td> 280 </td> <td> 240 </td> <td> 210 </td></tr><tr> <td> 82 </td> <td> 3.25 </td> <td> 330 </td> <td> 280 </td> <td> 240 </td> <td> 210 </td></tr><tr> <td> 89 </td> <td> 3.43 </td> <td> 350 </td> <td> 310 </td> <td> 270 </td> <td> 240 </td></tr><tr> <td> 101 </td> <td> 3.76 </td> <td> 400 </td> <td> 350 </td> <td> 300 </td> <td> 270 </td></tr><tr> <td> 114 </td> <td> 3.76 </td> <td> 400 </td> <td> 350 </td> <td> 300 </td> <td> 270 </td></tr><tr> <td> 127 </td> <td> 4.11 </td> <td> 470 </td> <td> 410 </td> <td> 360 </td> <td> 320 </td></tr><tr> <td rowspan="8"> 19 </td> <td> 50 </td> <td> 2.51 </td> <td> 240 </td> <td> 220 </td> <td> 190 </td> <td> 160 </td></tr><tr> <td> 63 </td> <td> 2.87 </td> <td> 320 </td> <td> 280 </td> <td> 230 </td> <td> 200 </td></tr><tr> <td> 76 </td> <td> 3.25 </td> <td> 390 </td> <td> 330 </td> <td> 280 </td> <td> 240 </td></tr><tr> <td> 82 </td> <td> 3.25 </td> <td> 390 </td> <td> 330 </td> <td> 280 </td> <td> 240 </td></tr><tr> <td> 89 </td> <td> 3.43 </td> <td> 420 </td> <td> 360 </td> <td> 310 </td> <td> 260 </td></tr><tr> <td> 101 </td> <td> 3.76 </td> <td> 470 </td> <td> 400 </td> <td> 340 </td> <td> 290 </td></tr><tr> <td> 114 </td> <td> 3.76 </td> <td> 470 </td> <td> 400 </td> <td> 340 </td> <td> 290 </td></tr><tr> <td> 127 </td> <td> 4.11 </td> <td> 570 </td> <td> 460 </td> <td> 400 </td> <td> 340 </td></tr><tr> <td rowspan="7"> 25 </td> <td> 63 </td> <td> 2.87 </td> <td> 320 </td> <td> 290 </td> <td> 260 </td> <td> 230 </td></tr><tr> <td> 76 </td> <td> 3.25 </td> <td> 410 </td> <td> 370 </td> <td> 320 </td> <td> 270 </td></tr><tr> <td> 82 </td> <td> 3.25 </td> <td> 410 </td> <td> 370 </td> <td> 320 </td> <td> 270 </td></tr><tr> <td> 89 </td> <td> 3.43 </td> <td> 460 </td> <td> 410 </td> <td> 350 </td> <td> 290 </td></tr><tr> <td> 101 </td> <td> 3.76 </td> <td> 560 </td> <td> 460 </td> <td> 390 </td> <td> 330 </td></tr><tr> <td> 114 </td> <td> 3.76 </td> <td> 560 </td> <td> 460 </td> <td> 390 </td> <td> 330 </td></tr><tr> <td> 127 </td> <td> 4.11 </td> <td> 630 </td> <td> 530 </td> <td> 450 </td> <td> 380 </td></tr><tr> <td rowspan="5"> 38 </td> <td> 82 </td> <td> 3.25 </td> <td> 410 </td> <td> 370 </td> <td> 330 </td> <td> 300 </td></tr><tr> <td> 89 </td> <td> 3.43 </td> <td> 460 </td> <td> 410 </td> <td> 370 </td> <td> 330 </td></tr><tr> <td> 101 </td> <td> 3.76 </td> <td> 530 </td> <td> 470 </td> <td> 420 </td> <td> 370 </td></tr><tr> <td> 114 </td> <td> 3.76 </td> <td> 530 </td> <td> 470 </td> <td> 420 </td> <td> 370 </td></tr><tr> <td> 127 </td> <td> 4.11 </td> <td> 630 </td> <td> 570 </td> <td> 500 </td> <td> 450 </td></tr><tr> <td colspan="7"> 주 1) KDS 41 50 10(표 3.2-5)에 따른다.    2) 표의 값은 주부재와 측면부재가 동일 수종인 경우에 적용한다.    3) 표에 나타나지 않은 부재의 두께 및 못의 치수에 대해서는 직선보간법을 적용한다.    4) 표의 기준허용전단내력은 다음의 휨항복내력을 갖는 박스못에 적용한다.      지름 2.51, 2.87, 3.25 및 3.43mm의 박스못에 대하여       <code>F_{16}</code>＝700MPa      지름 3.76 및 4.11mm의 박스못에 대하여                  <code>F_{16}</code>＝630MPa </td></tr></tbody></table>
 
@@ -296,7 +296,7 @@ $$
 
 항복모드 <img src="../../assets/4a0d0a91654ab182229ec18ffc971dfbd233a70ec4f16ec3eb720ce59bd8d500.gif" alt="KCSC image">           (4.5-6)
 
-여기서, <img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">: 볼트의 지름
+여기서, $`D`$: 볼트의 지름
 
 <img src="../../assets/0650563a86a811118c80e534300e51f30d34106497f832ea73391892cb5dcacc.gif" alt="KCSC image"> :주부재의 장부촉지압내력
 
@@ -376,7 +376,7 @@ $$
 
 항복모드 <img src="../../assets/392c8df946c593433bf53665edac86c698f0fde229f0256e9bde97220f48167b.gif" alt="KCSC image">        (4.5-11)
 
-여기서, <img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">:볼트의 지름
+여기서, $`D`$:볼트의 지름
 
 <img src="../../assets/010eb9d9612556ffe152a61b893759b240f816ba9cd5d83b9fa5d7199e380498.gif" alt="KCSC image">: 주부재의 장부촉지압내력
 
@@ -460,11 +460,11 @@ $$
 
 <table><caption>표 4.5-6 볼트에 대한 최소끝면거리</caption><tbody><tr> <td colspan="2" rowspan="2"> 하중방향 </td> <td colspan="2"> 최소끝면거리 </td></tr><tr> <td> 감소된 기준허용 전단내력 </td> <td> 총 기준허용 전단내력 </td></tr><tr> <td colspan="2"> 섬유에 수직한 압축 </td> <td> 2<code>D</code> </td> <td> 4<code>D</code> </td></tr><tr> <td colspan="2"> 섬유에 평행한 압축 </td> <td> 2<code>D</code> </td> <td> 4<code>D</code> </td></tr><tr> <td rowspan="2"> 섬유에  평행한 인장 </td> <td> 침엽수 </td> <td> 3.5<code>D</code> </td> <td> 7<code>D</code> </td></tr><tr> <td> 활엽수 </td> <td> 2.5<code>D</code> </td> <td> 5<code>D</code> </td></tr><tr> <td colspan="4"> 주) D : 볼트 지름 </td></tr></tbody></table>
 
-(2) 볼트의 끝면거리가 표 4.5-6에 수록된 감소된 기준허용전단내력을 위한 최소치와 총 기준허용전단내력을 위한 최소치의 중간인 경우에 위치계수 <img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">는 식(4.5-14)에 의한다.
+(2) 볼트의 끝면거리가 표 4.5-6에 수록된 감소된 기준허용전단내력을 위한 최소치와 총 기준허용전단내력을 위한 최소치의 중간인 경우에 위치계수 $`C_{\Delta}`$는 식(4.5-14)에 의한다.
 
 <img src="../../assets/8e61e00224a847a6f92262952248fd8f0b8c761fc4a951774efde547e13a3fb7.gif" alt="KCSC image"><img src="../../assets/081ab63cb6d393690cf2e4a79eb1ca9a98655af61e0c67e78a451ecc961f9ca0.gif" alt="KCSC image">           (4.5-14)
 
-(3) 볼트의 축에 경사진 하중이 작용하는 경우, 총 기준허용전단내력에 대한 최소전단면적은 총 기준허용전단내력에 대한 최소끝면거리를 갖는 평행부재접합부의 전단면적과 같아야 한다. 감소된 기준허용전단내력을 위한 최소전단면적은 총 기준허용전단내력을 위한 최소전단면적의 1/2로 하여야 한다. 실제 전단면적이 중간값을 갖는 경우에 위치계수 <img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">는 식(4.5-15)에 의한다.
+(3) 볼트의 축에 경사진 하중이 작용하는 경우, 총 기준허용전단내력에 대한 최소전단면적은 총 기준허용전단내력에 대한 최소끝면거리를 갖는 평행부재접합부의 전단면적과 같아야 한다. 감소된 기준허용전단내력을 위한 최소전단면적은 총 기준허용전단내력을 위한 최소전단면적의 1/2로 하여야 한다. 실제 전단면적이 중간값을 갖는 경우에 위치계수 $`C_{\Delta}`$는 식(4.5-15)에 의한다.
 
 <img src="../../assets/d712fb7050f665bd9bbd7ea34f671e825ddb7482d46b3375c6667e4db7eef181.gif" alt="KCSC image"><img src="../../assets/2bbe57e767f02ea18594766b477e27c6aac80c3d2a3bd9fdbb164655e23a3cc8.gif" alt="KCSC image">  (4.5-15)
 
@@ -474,7 +474,7 @@ $$
 
 <table><caption>표 4.5-7 1열 내의 볼트의 최소간격</caption><tbody><tr> <td rowspan="2"> 하중방향 </td> <td colspan="2"> 최소간격 </td></tr><tr> <td> 감소된 기준허용전단내력 </td> <td> 총 기준허용전단내력 </td></tr><tr> <td> 섬유에 평행한 하중 </td> <td> 3<code>D</code> </td> <td> 5<code>D</code> </td></tr><tr> <td> 섬유에 수직한 하중 </td> <td> 3<code>D</code> </td> <td> 5<code>D</code> </td></tr><tr> <td colspan="3"> 주) <code>D</code> : 볼트 지름 </td></tr></tbody></table>
 
-(2) 1열 내의 볼트의 간격이 표 4.5-7에 수록된 감소된 기준허용전단내력을 위한 최소치와 총 기준허용전단내력을 위한 최소치의 중간인 경우에 위치계수<img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">는 식(4.5-16)에 의한다.
+(2) 1열 내의 볼트의 간격이 표 4.5-7에 수록된 감소된 기준허용전단내력을 위한 최소치와 총 기준허용전단내력을 위한 최소치의 중간인 경우에 위치계수$`C_{\Delta}`$는 식(4.5-16)에 의한다.
 
 <img src="../../assets/d712fb7050f665bd9bbd7ea34f671e825ddb7482d46b3375c6667e4db7eef181.gif" alt="KCSC image"><img src="../../assets/0a8b2e201502bf150888a6c3b8a47fded7573a58d9b5b39e2576cba166f82f65.gif" alt="KCSC image">           (4.5-16)
 
@@ -594,15 +594,15 @@ $$
 
 <table><caption>표 4.6-5 래그나사못과 함께 사용되는 스프리트링 및 전단플레이트에 대한 관입깊이계수,<code>C_d</code></caption><tbody><tr> <td rowspan="2"> 접합파스너 </td> <td rowspan="2"> 측면 부재 </td> <td rowspan="2"> 기준허용전단 내력 </td> <td colspan="3"> 주부재에 대한 최소관입깊이 </td> <td rowspan="2"> 관입깊이 계수 <code>C_r</code> </td></tr><tr> <td> A1) </td> <td> B1) </td> <td> C1) D1) </td></tr><tr> <td rowspan="2">  64mm 스프리트링 102mm 스프리트링 102mm 전단플레이트 </td> <td rowspan="2"> 목재 또는 금속 </td> <td> 총 기준허용전단내력 </td> <td> 8<code>D</code>2) </td> <td> 10<code>D</code> </td> <td> 11<code>D</code> </td> <td> 1.0 </td></tr><tr> <td> 감소된 기준허용전단내력 </td> <td> 3.5<code>D</code> </td> <td> 4<code>D</code> </td> <td> 4.5<code>D</code> </td> <td> 0.75 </td></tr><tr> <td rowspan="3"> 67mm 전단플레이트 </td> <td rowspan="2"> 목재 </td> <td> 총 기준허용전단내력 </td> <td> 5<code>D</code> </td> <td> 7<code>D</code> </td> <td> 8<code>D</code> </td> <td> 1.0 </td></tr><tr> <td> 감소된 기준허용전단내력 </td> <td> 3.5<code>D</code> </td> <td> 4<code>D</code> </td> <td> 4.5<code>D</code>  </td> <td> 0.75 </td></tr><tr> <td> 금속 </td> <td> 총 기준허용전단내력 </td> <td> 3.5<code>D</code> </td> <td> 4<code>D</code> </td> <td> 4.5<code>D</code> </td> <td> 1.0 </td></tr><tr> <td colspan="7"> 주 1) KDS 41 50 10(표 3.2-5)에 따른다.    2) <code>D</code>:래그나사못의 못대 지름 </td></tr></tbody></table>
 
-(2) 금속측면판계수 <img src="../../assets/193edc60019dd7b859d36f1d8f087a4881c6e1750174c7614cbc0fdc0e2615b6.gif" alt="KCSC image">
+(2) 금속측면판계수 $`C_{st}`$
 
-102mm 전단플레이트가 목재측면부재 대신에 금속측면부재와 함께 사용되는 경우 섬유에 평행한 기준허용전단내력 <img src="../../assets/00523e974f9d0238f7259f847eb680f978d7ce05def52df8c12379b6e4322df3.gif" alt="KCSC image">에 표 4.6-6의 금속측면판계수 <img src="../../assets/193edc60019dd7b859d36f1d8f087a4881c6e1750174c7614cbc0fdc0e2615b6.gif" alt="KCSC image">를 곱해야 한다.
+102mm 전단플레이트가 목재측면부재 대신에 금속측면부재와 함께 사용되는 경우 섬유에 평행한 기준허용전단내력 <img src="../../assets/00523e974f9d0238f7259f847eb680f978d7ce05def52df8c12379b6e4322df3.gif" alt="KCSC image">에 표 4.6-6의 금속측면판계수 $`C_{st}`$를 곱해야 한다.
 
 <table><caption>표 4.6-6 섬유에 평행한 하중을 받는 102mm 전단플레이트에 대한 금속측면판계수, <code>C_m</code></caption><tbody><tr> <td> 수종군 </td> <td> 금속측면판계수, <code>C_t</code> </td></tr><tr> <td> A1) </td> <td> 1.11 </td></tr><tr> <td> B1) </td> <td> 1.05 </td></tr><tr> <td> C1) </td> <td> 1.00 </td></tr><tr> <td> D1) </td> <td> 1.00 </td></tr><tr> <td colspan="2"> 주 1) KDS 41 50 10(표 3.2-5)에 따른다. </td></tr></tbody></table>
 
-(3) 위치계수 <img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">
+(3) 위치계수 $`C_{\Delta}`$
 
-①스프리트링 또는 전단플레이트의 연단거리, 끝면거리 및 간격이 총 기준허용전단내력을 위한 최소치보다 작은 경우 4.6.3에서 결정되는 위치계수 <img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">의 최소치를 기준허용전단내력에 곱한다.
+①스프리트링 또는 전단플레이트의 연단거리, 끝면거리 및 간격이 총 기준허용전단내력을 위한 최소치보다 작은 경우 4.6.3에서 결정되는 위치계수 $`C_{\Delta}`$의 최소치를 기준허용전단내력에 곱한다.
 
 ②여러 개의 파스너가 동시에 사용되는 경우 그 파스너 내의 파스너에 대한 위치계수 중에서 최소치를 해당 파스너군 내의 모든 파스너에 적용한다.
 
@@ -616,7 +616,7 @@ $$
 
 (1) 섬유방향에 평행 또는 수직하중을 받는 부재
 
-목재의 측면에 설치되고 섬유방향에 평행 또는 수직하중을 받는 스프리트링 또는 전단플레이트에 대한 최소연단거리와 위치계수 <img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">는 표 4.6-7과 같다. 표 4.6-7에 주어진 값의 중간연단거리에 대한 위치계수를 구하기 위해서는 직선보간법을 적용한다.
+목재의 측면에 설치되고 섬유방향에 평행 또는 수직하중을 받는 스프리트링 또는 전단플레이트에 대한 최소연단거리와 위치계수 $`C_{\Delta}`$는 표 4.6-7과 같다. 표 4.6-7에 주어진 값의 중간연단거리에 대한 위치계수를 구하기 위해서는 직선보간법을 적용한다.
 
 (2) 섬유방향에 경사진 하중을 받는 부재
 
@@ -672,7 +672,7 @@ $$
 
 <img src="../../assets/8ff2599d0ea841e9224073dcac6a494908f0224c221bf986ee2c1b67ac8b1d02.gif" alt="KCSC image"> : 목재의 비중 ＝0.35(삼나무류), 0.40(잣나무류), 0.45(소나무류), 0.50(낙엽송류)
 
-<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">:래그나사못의 못대지름
+$`D`$:래그나사못의 못대지름
 
 <table><caption>표 4.7-1 래그나사못의 치수(단위：mm)</caption><tbody><tr> <td colspan="3"> <img src="../../assets/ddb6a6d49bac690317302b2a60f7752174ac9ad4035e28654ee593a9761c25b1.png" alt="KCSC image"> </td> <td colspan="3"> <code>D</code>＝나삿니가 없는 못대 지름 <code>D_r</code>＝나삿니부분의 골 지름 <code>W</code>＝머리부분의 너비 <code>H</code>＝머리부분의 높이 </td> <td colspan="3"> <code>S</code>＝나삿니가 없는 못대의 길이 <code>T</code>＝나삿니부분의 길이 <code>E</code>＝경사못끝의 길이 <code>\bar{N}</code>＝25mm당 나삿니의 수 </td></tr><tr> <td rowspan="2"> 공칭 길이 </td> <td rowspan="2"> 구분 </td> <td colspan="7"> 나삿니가 없는 못대 지름, <code>D</code> </td></tr><tr> <td> 6.5 </td> <td> 8 </td> <td> 9.5 </td> <td> 12.5 </td> <td> 16 </td> <td> 19 </td> <td> 25 </td></tr><tr> <td>   </td> <td> <code>D_r</code> <code>E</code> <code>H</code> <code>W</code> <code>\bar{N}</code> </td> <td> 4.5 4.0 4.5 11.0 10 </td> <td> 6.0 5.0 5.5 12.5 9 </td> <td> 6.5 5.5 6.5 14.0 7 </td> <td> 9.0 8.0 8.5 19.0 6 </td> <td> 12.0 10.0 10.5 14.0 5 </td> <td> 14.5 12.5 12.5 28.5 4.5 </td> <td> 20.0 17.5 17.0 38.0 3.5 </td></tr><tr> <td> 25 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 6.5 19.0 15.0 </td> <td> 6.5 19.0 14.5 </td> <td> 6.5 19.0 13.5 </td> <td> 6.5 19.0 11.0 </td> <td> － </td> <td> － </td> <td> －   </td></tr><tr> <td> 38 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 6.5 32.0 28.0 </td> <td> 6.5 32.0 27.0 </td> <td> 6.5 32.0 26.0 </td> <td> 6.5 32.0 24.0 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td> 51 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 12.5 38.0 34.0 </td> <td> 12.5 38.0 33.0 </td> <td> 12.5 38.0 32.0 </td> <td> 12.5 38.0 30.0 </td> <td> 12.5 38.0 28.0 </td> <td> － </td> <td> － </td></tr><tr> <td> 64 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 19.0 44.0 41.0 </td> <td> 19.0 44.0 40.0 </td> <td> 19.0 44.0 39.0 </td> <td> 19.0 44.0 37.0 </td> <td> 19.0 44.0 34.0 </td> <td> － </td> <td> － </td></tr><tr> <td> 76 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 25.0 51.0 47.0 </td> <td> 25.0 51.0 46.0 </td> <td> 25.0 51.0 45.0 </td> <td> 25.0 51.0 43.0 </td> <td> 25.0 51.0 40.0 </td> <td> 25.0 51.0 38.0 </td> <td> 25.0 51.0 33.0 </td></tr><tr> <td> 102 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 38.0 64.0 60.0 </td> <td> 38.0 64.0 59.0 </td> <td> 38.0 64.0 58.0 </td> <td> 38.0 64.0 56.0 </td> <td> 38.0 64.0 53.0 </td> <td> 38.0 64.0 51.0 </td> <td> 38.0 64.0 46.0 </td></tr><tr> <td> 152 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 64.0 89.0 85.0 </td> <td> 64.0 89.0 84.0 </td> <td> 64.0 89.0 83.0 </td> <td> 64.0 89.0 81.0 </td> <td> 64.0 89.0 79.0 </td> <td> 64.0 89.0 76.0 </td> <td> 64.0 89.0 71.0 </td></tr><tr> <td> 203 </td> <td> <code>S</code> <code>T</code> <code>T-E</code> </td> <td> 89.0 114.0 111.0 </td> <td> 89.0 114.0 110.0 </td> <td> 89.0 114.0 109.0 </td> <td> 89.0 114.0 106.0 </td> <td> 89.0 114.0 104.0 </td> <td> 89.0 114.0 102.0 </td> <td> 89.0 114.0 97.0 </td></tr></tbody></table>
 
@@ -696,7 +696,7 @@ $$
 
 항복모드  <img src="../../assets/3aa18a4d0a072763d7f8809b2477c5ebeba80592733306c326969544145166c3.gif" alt="KCSC image">         (4.7-4)
 
-여기서, <img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image"> : 래그나사못에서 나삿니가 없는 못대의 직경
+여기서, $`D`$ : 래그나사못에서 나삿니가 없는 못대의 직경
 
 <img src="../../assets/0650563a86a811118c80e534300e51f30d34106497f832ea73391892cb5dcacc.gif" alt="KCSC image"> : 주부재(래그나사못끝이 박힌 부재)의 장부촉지압내력
 
@@ -960,9 +960,9 @@ $$
 
 <img src="../../assets/75d964f46389ed9ba298332c0a52d31b2e51a701c93ba3da9369fae2a5e50be0.gif" alt="KCSC image">또는 <img src="../../assets/b121a39597216774fc3d9fe37cce618ab39f269155145e7d641ad826e9e734b8.gif" alt="KCSC image">중에서 작은 값
 
-<img src="../../assets/d23ef740f8de76446eaa2a71b4953acabbdcfb19cd86951be27c81bfd9dd326d.gif" alt="KCSC image">: 주부재의 탄성계수
+$`E_m`$: 주부재의 탄성계수
 
-<img src="../../assets/637ad46baba42ee1efe973b1b90f808d501ad4d35da8fcd00bf75984732598b5.gif" alt="KCSC image">: 측면부재의 탄성계수
+$`E_s`$: 측면부재의 탄성계수
 
 $`\mathcal{A}_m`$: 주부재의 총단면적
 
@@ -984,7 +984,7 @@ $`\mathcal{A}_s`$ : 측면부재의 총단면적의 합
 
 ＝375<img src="../../assets/5bbd8768b763b827679d84f5afaa00d0b7b118b3fccb4c95455f64802d9b4c78.gif" alt="KCSC image">(N/mm) (목재-금속 볼트 또는 래그나사못 접합부)
 
-<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">:볼트 또는 래그나사못의 지름
+$`D`$:볼트 또는 래그나사못의 지름
 
 (2) 무리작용계수의 적용 시 1열의 파스너는 다음 중의 하나로 정의한다.
 

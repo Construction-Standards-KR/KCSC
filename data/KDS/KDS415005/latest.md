@@ -196,85 +196,85 @@ $`C_d`$  ：접합부에 대한 관입깊이계수
 
 $`C_{di}`$  ：못접합부에 대한 격막계수
 
-<img src="../../assets/093fb2a72c49fd548153a4c6bc75a57481317e3d1fcfc4ccff0207270fce706b.gif" alt="KCSC image">  ：접합부에 대한 끝면나뭇결계수
+$`C_{eq}`$  ：접합부에 대한 끝면나뭇결계수
 
-<img src="../../assets/41ceebe245dce07566d2108d4f1c51a28fea446e27a80f275926c747cb14d9c6.gif" alt="KCSC image">  ：형상계수
+$`C_f`$  ：형상계수
 
-<img src="../../assets/a158fc64790a43ff43e57bc72452ded87bd8aa7a9c4bc679c20da13bbed21d2d.gif" alt="KCSC image">  ：평면사용계수
+$`C_u`$  ：평면사용계수
 
-<img src="../../assets/cbade9cfe06e191f112019fa71d2ef04226c0b159a8fd1ee7ce8f1e7e84b1448.gif" alt="KCSC image">  ：접합부에 대한 무리작용계수
+$`C_q`$  ：접합부에 대한 무리작용계수
 
-<img src="../../assets/6607fde954e0e682c8933120a1d9e5bad326dc883a06a66a3c47dd01e6b8f13d.gif" alt="KCSC image">   ：구조용 제재목에 대한 인사이징계수
+$`C_{\xi}`$   ：구조용 제재목에 대한 인사이징계수
 
-<img src="../../assets/fa344f1b5859e7e6e951a4a34cfb7f12e388059718ae7428dd586cf0aed15d4a.gif" alt="KCSC image">  ：규격재에 대한 반복부재계수
+$`C_{\tau}`$  ：규격재에 대한 반복부재계수
 
-<img src="../../assets/bffc1d602eaab65c040a4b3449826b0695ec088a2c0e9bc3e02c474d2248e254.gif" alt="KCSC image">  ：구조용 말뚝에 대한 단일말뚝계수
+$`C_{sp}`$  ：구조용 말뚝에 대한 단일말뚝계수
 
-<img src="../../assets/193edc60019dd7b859d36f1d8f087a4881c6e1750174c7614cbc0fdc0e2615b6.gif" alt="KCSC image">  ：100mm 전단플레이트접합부에 대한 금속측면판계수
+$`C_{st}`$  ：100mm 전단플레이트접합부에 대한 금속측면판계수
 
-<img src="../../assets/0025307e89449e9f7a59c6296328345641cc9e16b8d37378b458348eaa75fff3.gif" alt="KCSC image">  ：온도계수
+$`C_t`$  ：온도계수
 
-<img src="../../assets/a0cbf275d7bf4ac4726fbefbd133d45b69e7578730c798018d9c9fdffd420974.gif" alt="KCSC image">  ：못접합부에 대한 경사못계수
+$`C_{tn}`$  ：못접합부에 대한 경사못계수
 
-<img src="../../assets/a2daba8ecb1b7bcbe257aca545f514e71b96dbda3ea02e07d23e2bd23052773e.gif" alt="KCSC image">  ：부피계수
+$`C_v`$  ：부피계수
 
-<img src="../../assets/2889604d85ae1e875796a18bb3bee250d0d2bb67c23e5a971fdef80763ed6304.gif" alt="KCSC image">  ：접합부에 대한 위치계수
+$`C_{\Delta}`$  ：접합부에 대한 위치계수
 
-<img src="../../assets/672846717c09ebaf6ea2e64bb7e8ee8667beabfe5804f121f489556076d6b8ee.gif" alt="KCSC image">：탄성계수에 대한 변이계수
+$`COV_E`$：탄성계수에 대한 변이계수
 
-<img src="../../assets/806411a11d39f58f5cee01fa36523111a80f10b682a14e996e525f006f143847.gif" alt="KCSC image">   ：지름, mm
+$`D`$   ：지름, mm
 
 $`d'`$   ：직사각형 휨부재의 두께 또는 압축부재단면의 최소치수, mm
 
 $`d'`$   ：못이나 스파이크의 페니치수, mm
 
-<img src="../../assets/33c6c965ac39982a59e1d414a2fb5ea2dd45dea75b688d4b35f80e69c97ece5f.gif" alt="KCSC image">   ：접합부에서 부재의 유효두께, mm
+$`d_e`$   ：접합부에서 부재의 유효두께, mm
 
-<img src="../../assets/72fc7ba0696d75b796ddff73c736f9f68eb52952faab35b34759dea63e54d2bb.gif" alt="KCSC image">   ：따냄을 제외한 부재의 두께, mm
+$`d_n`$   ：따냄을 제외한 부재의 두께, mm
 
-<img src="../../assets/e27cdf62159afca3bf6336e3dce18ee99b35091a0d7a3125048cc74375d2f610.gif" alt="KCSC image">：횡방향지지면에서 직사각형압축부재의 단면치수, mm
+$`d_1, d_2`$：횡방향지지면에서 직사각형압축부재의 단면치수, mm
 
 $`e`$   ：편심, mm
 
-<img src="../../assets/1142a9fa5a0bfedac4f20cf6edd809bc96c63afcf601dc76bbd0478d24cf8688.gif" alt="KCSC image">：기준 및 설계 탄성계수, MPa
+$`E, E'`$：기준 및 설계 탄성계수, MPa
 
-<img src="../../assets/d23ef740f8de76446eaa2a71b4953acabbdcfb19cd86951be27c81bfd9dd326d.gif" alt="KCSC image">  ：주부재의 탄성계수, MPa
+$`E_m`$  ：주부재의 탄성계수, MPa
 
-<img src="../../assets/aa1d7f91fb8741c91f0fef313a0fe165acbe997653e80ec62aba2607ee2bf9bc.gif" alt="KCSC image">   ：하중이 작용하지 않는 부위의 최소측면거리, mm
+$`e_p`$   ：하중이 작용하지 않는 부위의 최소측면거리, mm
 
-<img src="../../assets/31e334d850dd4ae20abd10c03137a45f3c8025e46ccd1397b6e7898ca963b0c5.gif" alt="KCSC image">   ：하중이 작용하는 부위의 최소측면거리, mm
+$`e_c`$   ：하중이 작용하는 부위의 최소측면거리, mm
 
-<img src="../../assets/637ad46baba42ee1efe973b1b90f808d501ad4d35da8fcd00bf75984732598b5.gif" alt="KCSC image">  ：측면부재의 탄성계수, MPa
+$`E_s`$  ：측면부재의 탄성계수, MPa
 
 $`f_b`$   ：휨응력, MPa
 
-<img src="../../assets/fd69fb953c22656c2c47f249a424870276ab61ffe0726a99ef83bdd640170e6a.gif" alt="KCSC image">：기준 및 설계 허용휨응력, MPa
+$`F_b, F_b'`$：기준 및 설계 허용휨응력, MPa
 
-<img src="../../assets/ea901931e74f19328b4745becc7e38474613b1747b12c12871abc86983b2c8c7.gif" alt="KCSC image">  ：강축방향휨응력, MPa
+$`f_{b1}`$  ：강축방향휨응력, MPa
 
-<img src="../../assets/a74f2dd46c406604a17b2816add9d394edfac3cc6f564ca5470c08cbb809f3ec.gif" alt="KCSC image"> ：측면방향설계허용휨응력, MPa
+$`\mathfrak{F}_{b1}'`$ ：측면방향설계허용휨응력, MPa
 
-<img src="../../assets/d5d31c9c1ebaa834f076f636fb5c8c4bceb2e31ac697f2d6c85ab26b10fb33ee.gif" alt="KCSC image">  ：약축방향휨응력, MPa
+$`f_{b2}`$  ：약축방향휨응력, MPa
 
-<img src="../../assets/a03b9a3367c4a7e2ab64e202dbc271171acd82282a05377c0f8140c79197b6f4.gif" alt="KCSC image"> ：평면방향설계허용휨응력, MPa
+$`\mathfrak{F}_{b2}'`$ ：평면방향설계허용휨응력, MPa
 
-<img src="../../assets/7ca056a8663f82db06ed1953ae01ddac085658f72fdb8ffc0c5efb0b5fd432f5.gif" alt="KCSC image">  ：휨부재의 임계좌굴허용응력, MPa
+$`\mathfrak{F}_{bE}`$  ：휨부재의 임계좌굴허용응력, MPa
 
-<img src="../../assets/57a429b2a040cb69cdc36ab5321a82a1cab945c5c4bad5a35ba9fa57cbe99218.gif" alt="KCSC image">   ：섬유방향의 압축응력, MPa
+$`f_c`$   ：섬유방향의 압축응력, MPa
 
-<img src="../../assets/33f972841dc80f3c70f6ded97bee9fee33c22fb941da235770637885f3c6519a.gif" alt="KCSC image">  ：섬유방향설계압축응력, MPa
+$`f_c'`$  ：섬유방향설계압축응력, MPa
 
-<img src="../../assets/7269ffb0154649abe8ae584da2d690c0e8fb2e6e42925466a7962a21f3c46dc6.gif" alt="KCSC image">：섬유방향의 기준 및 설계 허용압축응력, MPa
+$`F_c, F_c'`$：섬유방향의 기준 및 설계 허용압축응력, MPa
 
-<img src="../../assets/158077635b4f61b38073328ce313b1468d8c2d09c331ab4874180e5cbbca2c8a.gif" alt="KCSC image">  ：압축부재의 임계좌굴허용응력, MPa
+$`\mathfrak{F}_{cE}`$  ：압축부재의 임계좌굴허용응력, MPa
 
-<img src="../../assets/939f8c37be05fa112af4470d5071ff592eef619a95aa66a86a86ba0d5a3d0d41.gif" alt="KCSC image">：횡방향지지면에서 압축부재의 임계좌굴허용응력, MPa
+$`F_{cE1}, F_{cE2}`$：횡방향지지면에서 압축부재의 임계좌굴허용응력, MPa
 
-<img src="../../assets/61fe52b627653dfc82ff771e2619d34b629e52eef6aa3221dd93dde0bd5635fe.gif" alt="KCSC image"> ：섬유직각방향의 압축응력, MPa
+$`f_{c\perp}`$ ：섬유직각방향의 압축응력, MPa
 
-<img src="../../assets/2b703dd0ea0fec9370d3eef27a55ef4d55d369ee126416a0508f085e3cda0b88.gif" alt="KCSC image">：섬유직각방향의 기준 및 설계 허용압축응력, MPa
+$`F_{c\perp}, F_{c\perp}'`$：섬유직각방향의 기준 및 설계 허용압축응력, MPa
 
-<img src="../../assets/271537bfe8f7b3b5d60d81e4f821157038f98fd46cd8d259929397bef964b7c8.gif" alt="KCSC image">  ：장부촉지압내력, MPa
+$`\mathfrak{F}_e`$  ：장부촉지압내력, MPa
 
 <img src="../../assets/010eb9d9612556ffe152a61b893759b240f816ba9cd5d83b9fa5d7199e380498.gif" alt="KCSC image"> ：주부재의 장부촉지압내력, MPa
 

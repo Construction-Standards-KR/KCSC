@@ -120,7 +120,7 @@ $$
 f_c = \frac{P}{A} \leqq F'_c \tag{4.3-1}
 $$
 
-여기서,  <img src="../../assets/57a429b2a040cb69cdc36ab5321a82a1cab945c5c4bad5a35ba9fa57cbe99218.gif" alt="KCSC image"> : 섬유방향의 압축응력
+여기서,  $`f_c`$ : 섬유방향의 압축응력
 
 $`P`$ : 총집충하중
 
@@ -186,7 +186,7 @@ $$
 
 여기서, <img src="../../assets/d2f4381f878a9e0f9544c106613831e8581755543ef56196f3c4b616d6fb5bf7.gif" alt="KCSC image"> : 기준허용압축응력에 $`C_p`$를 제외한 모든 적용 가능한 보정계수를 곱한 값
 
-<img src="../../assets/158077635b4f61b38073328ce313b1468d8c2d09c331ab4874180e5cbbca2c8a.gif" alt="KCSC image">＝<img src="../../assets/a73bda72c27c99c7ed66ec7b2cd3d0180869268f70ca0b46ecb1edaae55bad14.gif" alt="KCSC image">
+$`\mathfrak{F}_{cE}`$＝<img src="../../assets/a73bda72c27c99c7ed66ec7b2cd3d0180869268f70ca0b46ecb1edaae55bad14.gif" alt="KCSC image">
 
 <img src="../../assets/c39bf98308839f2080cb09c8e5b948bdc6223576764922bb0b9ce0b7d7763366.gif" alt="KCSC image">＝0.510－0.839·<img src="../../assets/6f9a8221953ff1a83fbcb78860ca8a1f16cd0afc09ae377a81f2339683e65412.gif" alt="KCSC image"> (표 4.3-2)
 
@@ -228,7 +228,7 @@ $$
 d = d_{\min} + (d_{\max} - d_{\min}) (1/3 \tag{4.3-6}
 $$
 
-<img src="../../assets/57a429b2a040cb69cdc36ab5321a82a1cab945c5c4bad5a35ba9fa57cbe99218.gif" alt="KCSC image">나 <img src="../../assets/6e9d0cc062c576ac112ce841d237ec87c98fddaea06db7d702a2fe79ae5d93eb.gif" alt="KCSC image">의 산정은 적용치수 <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">를 기초로 한다. 더욱이 변단면기둥의 임의 단면에서의 <img src="../../assets/57a429b2a040cb69cdc36ab5321a82a1cab945c5c4bad5a35ba9fa57cbe99218.gif" alt="KCSC image">는 섬유방향 기준허용압축응력에 기둥안정계수를 제외한 모든 적용 가능한 보정계수를 곱한 값을 초과하지 않도록 한다. 즉
+$`f_c`$나 <img src="../../assets/6e9d0cc062c576ac112ce841d237ec87c98fddaea06db7d702a2fe79ae5d93eb.gif" alt="KCSC image">의 산정은 적용치수 <img src="../../assets/938818db0c561999d2809ed538711e55da0e5be3f0493c3dacd19b5d84652b95.gif" alt="KCSC image">를 기초로 한다. 더욱이 변단면기둥의 임의 단면에서의 $`f_c`$는 섬유방향 기준허용압축응력에 기둥안정계수를 제외한 모든 적용 가능한 보정계수를 곱한 값을 초과하지 않도록 한다. 즉
 
 $$
 f_c \le (F_c)(C_D)(C_M)(C_t)(C_i) \tag{4.3-7}
@@ -432,7 +432,7 @@ $$
 
 $`d`$ : 직사각형 휨부재의 두께
 
-<img src="../../assets/72fc7ba0696d75b796ddff73c736f9f68eb52952faab35b34759dea63e54d2bb.gif" alt="KCSC image">: 따냄을 제외한 부재의 두께
+$`d_n`$: 따냄을 제외한 부재의 두께
 
 <img src="../../assets/9a63302104eaf2801bd7a7f1000f181e1861525f9ec082e4dceb0135c7f563d4.gif" alt="KCSC image"> :전단력(4.4.3.3에 주어진 경우는 제외)
 
@@ -458,9 +458,9 @@ $$
 
 (따냄의 깊이보다 작거나 같아야 한다. 즉, <img src="../../assets/2ac1930a61cb5eb6dd237fe458a2a4c14a971a1914f2e88dba93b0af3fe1cdc2.gif" alt="KCSC image">)
 
-<img src="../../assets/8117192cbe37817f27bc2c67a371ddbd4471274628facec4d06cf037237e9797.gif" alt="KCSC image">일 경우, <img src="../../assets/72fc7ba0696d75b796ddff73c736f9f68eb52952faab35b34759dea63e54d2bb.gif" alt="KCSC image">은 식(4.4-10)에서의 <img src="../../assets/3b3825b1377740946e1588e76bb48c135bd6488752c29e665d64a427fa980bc6.gif" alt="KCSC image">의 산정에 사용한다.
+<img src="../../assets/8117192cbe37817f27bc2c67a371ddbd4471274628facec4d06cf037237e9797.gif" alt="KCSC image">일 경우, $`d_n`$은 식(4.4-10)에서의 <img src="../../assets/3b3825b1377740946e1588e76bb48c135bd6488752c29e665d64a427fa980bc6.gif" alt="KCSC image">의 산정에 사용한다.
 
-<img src="../../assets/72fc7ba0696d75b796ddff73c736f9f68eb52952faab35b34759dea63e54d2bb.gif" alt="KCSC image">:따냄을 제외한 부재의 두께
+$`d_n`$:따냄을 제외한 부재의 두께
 
 보의 단부가 경사져 있다면 지지점의 내부면으로부터 측정한다.
 
@@ -484,9 +484,9 @@ $$
 f_v = \left[ \frac{3V}{2bd_e} \right] \left[ \frac{d}{d_e} \right] \tag{4.4-15}
 $$
 
-여기서,스프리트링과 전단플레이트의 경우, <img src="../../assets/33c6c965ac39982a59e1d414a2fb5ea2dd45dea75b688d4b35f80e69c97ece5f.gif" alt="KCSC image"> : 부재의 두께에서 하중을 받지 않는 부재측면과 스프리트링이나 전단플레이트의 가장 가까운 측면 사이의 거리를 뺀 값
+여기서,스프리트링과 전단플레이트의 경우, $`d_e`$ : 부재의 두께에서 하중을 받지 않는 부재측면과 스프리트링이나 전단플레이트의 가장 가까운 측면 사이의 거리를 뺀 값
 
-볼트 및 래그나사못의 경우, <img src="../../assets/33c6c965ac39982a59e1d414a2fb5ea2dd45dea75b688d4b35f80e69c97ece5f.gif" alt="KCSC image"> : 부재의 두께에서 하중을 받지 않는 부재측면과 볼트나  래그나사못 중심 사이의 거리를 뺀 값
+볼트 및 래그나사못의 경우, $`d_e`$ : 부재의 두께에서 하중을 받지 않는 부재측면과 볼트나  래그나사못 중심 사이의 거리를 뺀 값
 
 ② 접합부가 적어도 두께의 5배일 때, 즉 <img src="../../assets/fb36f9b5bb61deb0298ec45e447665c9e3470cd28f0f40112ddb75b240f606d7.gif" alt="KCSC image">일 때 전단응력은 다음 식에 의한다.
 
@@ -564,15 +564,15 @@ $$
 
 <img src="../../assets/82b731cbde4d724b09155df76dfe240d70ce38069dabe5a82bc9c5a4fa2c2b77.gif" alt="KCSC image">
 
-<img src="../../assets/ea901931e74f19328b4745becc7e38474613b1747b12c12871abc86983b2c8c7.gif" alt="KCSC image"> : 부재의 좁은면에 작용하는 휨응력
+$`f_{b1}`$ : 부재의 좁은면에 작용하는 휨응력
 
-<img src="../../assets/d5d31c9c1ebaa834f076f636fb5c8c4bceb2e31ac697f2d6c85ab26b10fb33ee.gif" alt="KCSC image"> : 부재의 넓은면에 작용하는 휨응력
+$`f_{b2}`$ : 부재의 넓은면에 작용하는 휨응력
 
 <img src="../../assets/6fc1819d3ad63c4eeecc4cbc77b7dab11addacd8c91ab57005df88fc8c4014c0.gif" alt="KCSC image"> : 넓은면의 단면치수
 
 <img src="../../assets/1b3b43dcb6869cb67f4838aaaa85fcbe606f6876158a957a2a939760e3a227e2.gif" alt="KCSC image"> : 좁은면의 단면치수
 
-(유효기둥길이 <img src="../../assets/6ab365b873e75b3c973c20203ac6cc8f94c70dfe7b40f8f40a2420ac7b89c9ed.gif" alt="KCSC image">과 <img src="../../assets/747a497c47f8cd5d62170d4dbad9d73278a9c5cce3b5d9f3a8d293c086cadb3a.gif" alt="KCSC image">는 4.3.2.1에 따라 결정하고, <img src="../../assets/b903fe0302237f2109ba40968e81a29d2acaa141f2a67092f6d6fafe39163666.gif" alt="KCSC image"> <img src="../../assets/c01de22c110ff8c68a2253acfa77f78278a2fb42d4348d268070554a839f95f1.gif" alt="KCSC image">, <img src="../../assets/0e9da2aae7d4d6b9aecdb7205045f71adecefbf9fb707e6970ec2af3eef18a99.gif" alt="KCSC image">는 4.3.2에 따라 결정한다. 그리고 <img src="../../assets/42e1677608bb1bdce92bf6c209eca75ad1f00f3a2c7cd520b1d9e97eb60ba1ce.gif" alt="KCSC image">, <img src="../../assets/7ca056a8663f82db06ed1953ae01ddac085658f72fdb8ffc0c5efb0b5fd432f5.gif" alt="KCSC image">는 4.4.2.3에 따라 결정한다.)
+(유효기둥길이 <img src="../../assets/6ab365b873e75b3c973c20203ac6cc8f94c70dfe7b40f8f40a2420ac7b89c9ed.gif" alt="KCSC image">과 <img src="../../assets/747a497c47f8cd5d62170d4dbad9d73278a9c5cce3b5d9f3a8d293c086cadb3a.gif" alt="KCSC image">는 4.3.2.1에 따라 결정하고, <img src="../../assets/b903fe0302237f2109ba40968e81a29d2acaa141f2a67092f6d6fafe39163666.gif" alt="KCSC image"> <img src="../../assets/c01de22c110ff8c68a2253acfa77f78278a2fb42d4348d268070554a839f95f1.gif" alt="KCSC image">, <img src="../../assets/0e9da2aae7d4d6b9aecdb7205045f71adecefbf9fb707e6970ec2af3eef18a99.gif" alt="KCSC image">는 4.3.2에 따라 결정한다. 그리고 <img src="../../assets/42e1677608bb1bdce92bf6c209eca75ad1f00f3a2c7cd520b1d9e97eb60ba1ce.gif" alt="KCSC image">, $`\mathfrak{F}_{bE}`$는 4.4.2.3에 따라 결정한다.)
 
 ### 4.6 지압설계
 
