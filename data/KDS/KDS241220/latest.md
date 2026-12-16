@@ -242,7 +242,7 @@ $$
 
 여기서, <img src="../../assets/0d10c4e2d87be8792335944c68ba63c089f676f3310c666c4e01d66384d389a5.gif" alt="P  _{h}"> : 수면에서 <img src="../../assets/efa170c3d234ab5d310ce09aa1c44ff112a549b00f09a996960df01c6d886469.gif" alt="h`">만큼 깊은 곳의 정수압 (kN/m2)
 
-<img src="../../assets/34b7965dd50c9bcbf7dbb29e348a9274aff8350e76441f9a8778c8f315e39d68.gif" alt="h">  : 수면에서의 깊이 (m)
+$`h`$  : 수면에서의 깊이 (m)
 
 <img src="../../assets/5faae8192ca2caa834e7fa7ab7671d94df47ec70a4af735ddbd71938c197a8fe.gif" alt="omega   _{0}"> : 물의 단위체적중량 (kN/m3)
 
@@ -292,7 +292,7 @@ $$
 
 (이 양은 홍수 후에는 없어진다.)
 
-<img src="../../assets/d05a5d1eef412cdb7d9f23e15983b78c99c9a4cd485458e50eba8e45774bdcef.gif" alt="B  _{a} `,`B  _{a prime }">:<img src="../../assets/12659fbb901c169ce92861f20b507998e6efcda599001f8cca30e1ca0c533fda.gif" alt="a"> 또는<img src="../../assets/d837dc8578026954a30e056ecb388774bf13886bf52fd7e22f67046a656d1a13.gif" alt="a prime `">에 있어서 구체의 폭 (m)
+<img src="../../assets/d05a5d1eef412cdb7d9f23e15983b78c99c9a4cd485458e50eba8e45774bdcef.gif" alt="B  _{a} `,`B  _{a prime }">:$`a`$ 또는<img src="../../assets/d837dc8578026954a30e056ecb388774bf13886bf52fd7e22f67046a656d1a13.gif" alt="a prime `">에 있어서 구체의 폭 (m)
 
 <img src="../../assets/9979e4f3f2bd12b04e82c52eae00a0da4316820e31b575c5e7e2977931975bbb.gif" alt="B  _{b} `,`B  _{b prime }"> :<img src="../../assets/64f2814373b82e5b3aff74a39be4152e1715008c5663cf6b756fe6fd6441f658.gif" alt="b"> 또는<img src="../../assets/bdba082903b89f42639da43c235d02b9bea3f7cf3dfbc7a07aaca7d546fdc8ae.gif" alt="b&#x27; `">에 있어서 구체의 폭 (m)
 

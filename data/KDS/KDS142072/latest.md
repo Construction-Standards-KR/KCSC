@@ -90,7 +90,7 @@ captured_blocks_sha256: "bf474e4a75a07c811e8370def8802cba969d844196b25ddc56253ae
 
 ·$`\hbar`$ : 부재의 두께, mm
 
-·<img src="../../assets/530e2308bcc77bb438497e7da6c7292172d99064ad7df21f132402eee901487c.gif" alt="I  _{cr}"> : 균열단면에 대한 단면2차모멘트, mm4
+·$`I_{cr}`$ : 균열단면에 대한 단면2차모멘트, mm4
 
 ·$`\tilde{k}`$ : 압축부재의 유효길이계수
 
@@ -98,7 +98,7 @@ captured_blocks_sha256: "bf474e4a75a07c811e8370def8802cba969d844196b25ddc56253ae
 
 ·$`l_{\omega}`$ : 전단력 방향의 전체 벽 또는 부분적인 벽의 길이, mm
 
-·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : 처짐을 계산할 때 부재의 최대 휨모멘트
+·$`M_a`$ : 처짐을 계산할 때 부재의 최대 휨모멘트
 
 ·$`M_{cr}`$ : 외력에 의해 단면에서 휨균열을 일으키는 휨모멘트, 균열휨모멘트
 
@@ -268,7 +268,7 @@ $$
 M_u = \frac{M_{ua}}{1 - \frac{5P_u l_c^2}{(0.75)48E_c I_{cr}}} \tag{4.3-6}
 $$
 
-여기서, <img src="../../assets/530e2308bcc77bb438497e7da6c7292172d99064ad7df21f132402eee901487c.gif" alt="I_cr">은 다음 식 (4.3-7)과 같다.
+여기서, $`I_{cr}`$은 다음 식 (4.3-7)과 같다.
 
 $$
 I_{cr} = \frac{E_s}{E_c}\left(A_s + \frac{P_u}{f_y}\frac{h}{2d}\right)(d-c)^2 + \frac{l_w c^3}{3} \tag{4.3-7}
@@ -276,13 +276,13 @@ $$
 
 식 (4.3-7)에서 <img src="../../assets/dc8ed66bf79eb49752080de45a77ec395033fc842f232c64cbf08280002d5d08.gif" alt="E_s / E_c">는 6 이상이어야 한다.
 
-(4)<img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 사용하중에 의한 최대 면외 처짐 <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 <img src="../../assets/30807b7a501898f45cf5a59345b73e7a3b824f76f62c3a467da3a87ad300ea5c.gif" alt="l  _{c} /150">을 초과하지 않아야 하고, 사용 횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 <img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M  _{a}">가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M  _{cr}">을 초과한다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 식 (4.3-8)에 의해 계산하여야 한다.
+(4)<img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 사용하중에 의한 최대 면외 처짐 <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 <img src="../../assets/30807b7a501898f45cf5a59345b73e7a3b824f76f62c3a467da3a87ad300ea5c.gif" alt="l  _{c} /150">을 초과하지 않아야 하고, 사용 횡하중과 편심 수직하중에 의한 벽체 높이 중앙부의 최대 휨모멘트로서 <img src="../../assets/5db8c4c03e5b807314b4f47301e1eb3a576b0f58705ef98fd8c40baed4f0d554.gif" alt="P``- DELTA "> 효과를 고려한 $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M  _{cr}">을 초과한다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA   _{s}">는 식 (4.3-8)에 의해 계산하여야 한다.
 
 $$
 \Delta_s = (2/3)\Delta_{cr} + \frac{(M_a - (2/3)M_{cr})}{(M_n - (2/3)M_{cr})}(\Delta_n - (2/3)\Delta_{cr}) \tag{4.3-8}
 $$
 
-여기서, <img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M  _{a}">가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M_cr">을 초과하지 않는다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA_s">는 식 (4.3-9)에 의해 계산하여야 한다.
+여기서, $`M_a`$가 <img src="../../assets/e64591afcc45450d115c964e0d3e9e9dc332f49f5b7f588d2b02346421a6abf6.gif" alt="(2/3)M_cr">을 초과하지 않는다면, <img src="../../assets/1303a735c250086aabe5f693b5eaca3c477cbc3a96dd1078887ac261b5d04064.gif" alt="DELTA_s">는 식 (4.3-9)에 의해 계산하여야 한다.
 
 $$
 \Delta_s = \left(\frac{M_a}{M_{cr}}\right)\Delta_{cr} \tag{4.3-9}
@@ -298,7 +298,7 @@ $$
 \Delta_n = \frac{5M_n l_c^2}{48E_c I_{cr}} \tag{4.3-11}
 $$
 
-여기서 <img src="../../assets/530e2308bcc77bb438497e7da6c7292172d99064ad7df21f132402eee901487c.gif" alt="I_cr">은 식 (4.3-7)에 의해 계산하고 <img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a">는 면외 처짐을 반복적으로 대입하여 계산한다.
+여기서 $`I_{cr}`$은 식 (4.3-7)에 의해 계산하고 $`M_a`$는 면외 처짐을 반복적으로 대입하여 계산한다.
 
 ### 4.4 비내력벽과 지중보
 

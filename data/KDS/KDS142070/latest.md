@@ -672,7 +672,7 @@ $$
 
 ·$`l_2`$ : 장변방향으로 순경간
 
-·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : $`l_1`$방향 경간의 휨모멘트
+·$`M_a`$ : $`l_1`$방향 경간의 휨모멘트
 
 ·<img src="../../assets/a5e6df46e3e1376bb10dedd5ef746845602b086c65cd0c775af828dc1bcac408.gif" alt="M_b"> : $`l_2`$방향 경간의 휨모멘트
 
@@ -718,7 +718,7 @@ $$
 
 <img src="../../assets/9699b79acfddb84ff112652576aac7bccae351cf4a51a07739c1297e03cebd70.gif" alt=" M sub b ~＝ ~ C_B w sub u{l sub 2} ^2   ">               부록 식 (4.2-2)
 
-(2)주열대 휨모멘트는 중간대와 경계선에서는 <img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a">와 <img src="../../assets/a5e6df46e3e1376bb10dedd5ef746845602b086c65cd0c775af828dc1bcac408.gif" alt="M_b">의 전체 값으로 하고, 패널의 단부로 가면서 이들 값의 1/3로 직선적으로 감소하는 것으로 계산하여야 한다.
+(2)주열대 휨모멘트는 중간대와 경계선에서는 $`M_a`$와 <img src="../../assets/a5e6df46e3e1376bb10dedd5ef746845602b086c65cd0c775af828dc1bcac408.gif" alt="M_b">의 전체 값으로 하고, 패널의 단부로 가면서 이들 값의 1/3로 직선적으로 감소하는 것으로 계산하여야 한다.
 
 (3)받침점의 한쪽의 부모멘트가 다른 쪽 값의 80%보다 작을 때는 그 차이를 슬래브의 상대 강도에 비례하여 재분배시켜야 한다.
 

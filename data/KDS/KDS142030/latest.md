@@ -72,9 +72,9 @@ captured_blocks_sha256: "84045959086503033291f165a1c09e6e12562a8945d74675e728d16
 
 ·$`\hbar`$ : 부재의 최소 두께, mm
 
-·<img src="../../assets/530e2308bcc77bb438497e7da6c7292172d99064ad7df21f132402eee901487c.gif" alt="I_cr"> : 균열 단면의 단면2차모멘트
+·$`I_{cr}`$ : 균열 단면의 단면2차모멘트
 
-·<img src="../../assets/12c688615736ef80aaf19ae4b193b6e7638bc26d1dc6ebb4088cb2ba6a3e3032.gif" alt="I_e"> : 유효단면2차모멘트
+·$`I_e`$ : 유효단면2차모멘트
 
 ·$`I_Q`$ : 철근을 무시한 콘크리트 전체 단면의 중심축에 대한 단면2차모멘트
 
@@ -86,33 +86,33 @@ captured_blocks_sha256: "84045959086503033291f165a1c09e6e12562a8945d74675e728d16
 
 ·$`f_{sp}`$ : 콘크리트의 쪼갬인장강도, MPa
 
-·<img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L"> : 활하중
+·$`L`$ : 활하중
 
 ·$`\tilde{i}`$ : 부재의 길이, mm
 
 ·$`z_n`$ : 보 부재의 순경간, 2방향 슬래브의 긴 변의 순경간
 
-·<img src="../../assets/e12a8873bbb32f70223eeadb21422a4a2bc2997f746c609a60dc4f80560869e8.gif" alt="M_a"> : 처짐을 계산할 때 부재의 최대 휨모멘트
+·$`M_a`$ : 처짐을 계산할 때 부재의 최대 휨모멘트
 
 ·$`M_{cr}`$ : 외력에 의해 단면에서 휨균열을 일으키는 휨모멘트
 
-·<img src="../../assets/ac40264135f0bcaf4adae3a28fab267e425ba9f1c00afb43d1cfa33874a10fb7.gif" alt="m_c"> : 콘크리트의 단위체적질량, kg/m3
+·$`m_c`$ : 콘크리트의 단위체적질량, kg/m3
 
 ·$`y_{\mp}`$ : 철근을 무시한 전체 단면의 중심축에서 인장연단까지 거리
 
 ·$`\alpha`$ : 보 양쪽의 슬래브 판의 중앙선에 의하여 구획되는 슬래브의 휨강성에 대한 보 휨강성의 비
 
-·<img src="../../assets/a01f7d3e0d711aab33336da2c9929a996cadfee677557c3d90bc9b8574ba9370.gif" alt="alpha_m"> : 한 슬래브 주변의 모든 보의 $`\alpha`$값의 평균값
+·$`\alpha_m`$ : 한 슬래브 주변의 모든 보의 $`\alpha`$값의 평균값
 
 ·$`\beta`$ : 2방향 슬래브에서 단변 방향에 대한 장변 방향의 순경간비
 
 ·$`\lambda`$ : 경량콘크리트계수 (KDS 14 20 10(4.4) 참고)
 
-·<img src="../../assets/dc6575cda609c9827fa63888d91bb909cf47c30e908da82fb653f189cfed0239.gif" alt="lambda   _{DELTA }"> : 장기 추가처짐에 대한 계수
+·$`\lambda_{\Delta}`$ : 장기 추가처짐에 대한 계수
 
-·<img src="../../assets/1f8636ecc52cc63bee1cdd7796acbf68b10695d5324905bdd06a1065677343af.gif" alt="xi"> : 지속하중에 대한 시간경과계수
+·$`\xi`$ : 지속하중에 대한 시간경과계수
 
-·<img src="../../assets/1d64209eb47370bd3650608186d4ec627592b792b36c1f0a4b57a82132652d39.gif" alt="rho&#x27;"> : 압축철근비
+·$`\rho'`$ : 압축철근비
 
 ## 2. 조사 및 계획
 
@@ -144,7 +144,7 @@ captured_blocks_sha256: "84045959086503033291f165a1c09e6e12562a8945d74675e728d16
 
 (2)처짐을 계산할 때 하중의 작용에 의한 순간처짐은 부재강성에 대한 균열과 철근의 영향을 고려하여 탄성처짐공식을 사용하여 계산하여야 한다.
 
-(3)부재의 강성도를 엄밀한 해석 방법으로 구하지 않는 한, 부재의 순간처짐은 콘크리트 탄성계수 $`\Xi_c`$(보통중량콘크리트 및 경량콘크리트)와 식 (4.2-1)의 유효단면2차모멘트를 이용하여 구하여야 하며, 어느 경우라도 <img src="../../assets/12c688615736ef80aaf19ae4b193b6e7638bc26d1dc6ebb4088cb2ba6a3e3032.gif" alt="I  _{e}">는 $`I_Q`$ 이하이어야 한다.
+(3)부재의 강성도를 엄밀한 해석 방법으로 구하지 않는 한, 부재의 순간처짐은 콘크리트 탄성계수 $`\Xi_c`$(보통중량콘크리트 및 경량콘크리트)와 식 (4.2-1)의 유효단면2차모멘트를 이용하여 구하여야 하며, 어느 경우라도 $`I_e`$는 $`I_Q`$ 이하이어야 한다.
 
 $$
 I_e = \left(\frac{M_{cr}}{M_a}\right)^3 I_g + \left[1 - \left(\frac{M_{cr}}{M_a}\right)^3\right] I_{cr} \tag{4.2-1}
@@ -168,7 +168,7 @@ $$
 \lambda_{\Delta} = \frac{\xi}{1 + 50 \rho'} \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/1d64209eb47370bd3650608186d4ec627592b792b36c1f0a4b57a82132652d39.gif" alt="rho&#x27;">는 단순 및 연속경간인 경우 보 중앙에서, 캔틸레버인 경우 받침부에서 구한 값으로 한다. 지속하중에 대한 시간경과계수 <img src="../../assets/1f8636ecc52cc63bee1cdd7796acbf68b10695d5324905bdd06a1065677343af.gif" alt="xi">는 다음과 같다.
+여기서, $`\rho'`$는 단순 및 연속경간인 경우 보 중앙에서, 캔틸레버인 경우 받침부에서 구한 값으로 한다. 지속하중에 대한 시간경과계수 $`\xi`$는 다음과 같다.
 
 5년 이상           2.0
 
@@ -178,7 +178,7 @@ $$
 
 3개월              1.0
 
-(6)식 (4.2-1)의 <img src="../../assets/12c688615736ef80aaf19ae4b193b6e7638bc26d1dc6ebb4088cb2ba6a3e3032.gif" alt="I  _{e}">값과 식 (4.2-4)의 장기처짐 효과를 고려하여 계산한 처짐량이 표 4.2-2에 제시된 최대 허용처짐값 이하이어야 한다.
+(6)식 (4.2-1)의 $`I_e`$값과 식 (4.2-4)의 장기처짐 효과를 고려하여 계산한 처짐량이 표 4.2-2에 제시된 최대 허용처짐값 이하이어야 한다.
 
 (7)보행자 및 차량하중 등 동하중을 주로 받는 구조물의 최대 허용처짐은 다음 규정을 만족하여야 한다.
 
@@ -192,7 +192,7 @@ $$
 
 (1)단변경간에 대한 장변경간의 비가 2를 초과하지 않는 슬래브 또는 기타 2방향 구조의 최소 두께는 4.2.2의 규정을 따라야 한다.
 
-(2)테두리보를 제외하고 슬래브 주변에 보가 없거나 보의 강성비 <img src="../../assets/a01f7d3e0d711aab33336da2c9929a996cadfee677557c3d90bc9b8574ba9370.gif" alt="alpha_m">이 0.2 이하일 경우, 슬래브의 최소 두께는 표 4.2-3의 값을 만족하여야 하고, 또한 다음 값 이상으로 하여야 한다.
+(2)테두리보를 제외하고 슬래브 주변에 보가 없거나 보의 강성비 $`\alpha_m`$이 0.2 이하일 경우, 슬래브의 최소 두께는 표 4.2-3의 값을 만족하여야 하고, 또한 다음 값 이상으로 하여야 한다.
 
 ① KDS 14 20 70(4.1.2.4) 에 따른 지판이 없는 슬래브의 경우: 120mm
 
@@ -200,15 +200,15 @@ $$
 
 <table><caption>표 4.2-3 내부에 보가 없는 슬래브의 최소 두께</caption><tbody><tr> <td rowspan="3"> 설계기준 항복강도 <img src="../../assets/ba5490adcb056e9300a02851cd6ea23195071d8da195d044df14c2be5311f8c7.gif" alt="bold f  _{y}">(MPa) </td> <td colspan="3"> 지판이 없는 경우 </td> <td colspan="3"> 지판이 있는 경우 </td></tr><tr> <td colspan="2"> 외부 슬래브 </td> <td rowspan="2"> 내부 슬래브 </td> <td colspan="2"> 외부 슬래브 </td> <td rowspan="2"> 내부 슬래브 </td></tr><tr> <td> 테두리보가 없는 경우 </td> <td> 테두리보가 있는 경우 </td> <td> 테두리보가 없는 경우 </td> <td> 테두리보가 있는 경우 </td></tr><tr> <td> 300 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/32 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/35 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/35 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/35 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/39 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/39 </td></tr><tr> <td> 350 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/34 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/34 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/34 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/37.5 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/37.5 </td></tr><tr> <td> 400 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/30 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/33 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/33 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/33 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/36 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/36 </td></tr><tr> <td> 500 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/28 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/33 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/33 </td></tr><tr> <td> 600 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/26 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/29 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/29 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/29 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td> <td> <img src="../../assets/58ce7504dc1adc3c063cf056c5d8aaffa3482ffc8079b6da9f26acf184d756d2.gif" alt="l  _{n}">/31 </td></tr></tbody></table>
 
-(3)보의 강성비 <img src="../../assets/a01f7d3e0d711aab33336da2c9929a996cadfee677557c3d90bc9b8574ba9370.gif" alt="alpha_m">이 0.2를 초과하는 보가 슬래브 주변에 있는 경우 슬래브의 최소 두께는 다음 규정을 따라야 한다.
+(3)보의 강성비 $`\alpha_m`$이 0.2를 초과하는 보가 슬래브 주변에 있는 경우 슬래브의 최소 두께는 다음 규정을 따라야 한다.
 
-① 강성비<img src="../../assets/a01f7d3e0d711aab33336da2c9929a996cadfee677557c3d90bc9b8574ba9370.gif" alt="alpha_m">이 0.2 초과 2.0 미만인 경우 다음 식 (4.2-5)의 값 이상으로 하여야 하며, 또한 120mm 이상으로 하여야 한다.
+① 강성비$`\alpha_m`$이 0.2 초과 2.0 미만인 경우 다음 식 (4.2-5)의 값 이상으로 하여야 하며, 또한 120mm 이상으로 하여야 한다.
 
 $$
 h = \frac{l_n \left(800 + \frac{f_y}{1.4}\right)}{36,000 + 5,000 \beta (\alpha_m - 0.2)} \tag{4.2-5}
 $$
 
-② 강성비 <img src="../../assets/a01f7d3e0d711aab33336da2c9929a996cadfee677557c3d90bc9b8574ba9370.gif" alt="alpha_m">이 2.0 이상인 경우 다음 식 (4.2-6) 이상으로 하여야 하며, 또한 90mm 이상으로 하여야 한다.
+② 강성비 $`\alpha_m`$이 2.0 이상인 경우 다음 식 (4.2-6) 이상으로 하여야 하며, 또한 90mm 이상으로 하여야 한다.
 
 $$
 h = \frac{l_n \left( 800 + \frac{f_y}{1.4} \right)}{36,000 + 9,000 \beta} \tag{4.2-6}
@@ -222,7 +222,7 @@ $$
 
 (1)KDS 14 20 60의 규정에 의해 설계된 휨부재에 대하여, 순간처짐은 일반적인 처짐 해석 방법이나 탄성처짐 공식으로 계산하여야 한다. 이때 KDS 14 20 60(4.1.2(3)) 에 규정된 비균열등급 부재는 콘크리트 전체 단면의 단면2차모멘트 $`I_Q`$를 사용할 수 있다.
 
-(2)KDS 14 20 60(4.1.2(3)) 에 규정된 완전균열등급과 부분균열등급 부재의 처짐은 균열환산단면 해석에 기초하여 2개의 직선으로 구성되는 모멘트-처짐 관계나 식 (4.2-1)에 따른 유효단면2차모멘트 <img src="../../assets/12c688615736ef80aaf19ae4b193b6e7638bc26d1dc6ebb4088cb2ba6a3e3032.gif" alt="I  _{e}">를 적용하여 계산하여야 한다.
+(2)KDS 14 20 60(4.1.2(3)) 에 규정된 완전균열등급과 부분균열등급 부재의 처짐은 균열환산단면 해석에 기초하여 2개의 직선으로 구성되는 모멘트-처짐 관계나 식 (4.2-1)에 따른 유효단면2차모멘트 $`I_e`$를 적용하여 계산하여야 한다.
 
 (3)프리스트레스트콘크리트 부재의 추가 장기처짐은 지속하중이 작용할 때 콘크리트와 철근의 응력을 고려하고, 콘크리트의 크리프 및 건조수축과 긴장재의 릴랙세이션의 영향을 고려하여 계산하여야 한다.
 

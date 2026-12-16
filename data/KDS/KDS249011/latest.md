@@ -234,7 +234,7 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 ● <img src="../../assets/cf4b1dbb54bb010de7b9f783632647b10006c4eea1c0da7c392674f048acf88d.gif" alt="K  _{V}"> = 탄성받침의 수직 압축강성(4.2.3.2)
 
-● <img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">   = PTFE 직경(4.2.6.6)
+● $`L`$   = PTFE 직경(4.2.6.6)
 
 ● <img src="../../assets/d0a6b2c7d487cfc1955ecf78d0cac8652e154c15915ec684ac65f87b76fda4a3.gif" alt="M  _{emax}">= 포트받침에서 탄성패드에 발생하는 최대구속모멘트(4.2.4.3)
 
@@ -1398,7 +1398,7 @@ $$
 2.2h \le t_p \le 8.0\text{mm} \tag{4.2-33}
 $$
 
-여기서,  <img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">     = PTFE의 직경(mm)
+여기서,  $`L`$     = PTFE의 직경(mm)
 
 (3) 유도궤도
 
@@ -1582,7 +1582,7 @@ $`\rho_s`$    = 전단력에 의한 볼트 1개의 작용력(kN)
 
 (6) 볼트의 최대 중심 간격은 표 4.2-22에 표시한 값 중에서 작은 것을 택하여야 한다.
 
-<table><caption>표 4.2-22 볼트의 최대 중심간격(mm)</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격 </td></tr><tr> <td colspan="2"> <img src="../../assets/0eee3cd38e1666ffc006a8b03077998c602ef5de0c52bb36afeb47ad26c1a162.gif" alt="p"> </td> <td> <img src="../../assets/e8e7fec4e6d04351660bad62a0e4b757e2506ac1c5ea62c07e370237b62ef9e3.gif" alt="g"> </td></tr><tr> <td> M24 </td> <td> 170 </td> <td rowspan="3"> <img src="../../assets/05e20cf56dd6eeac337ddd4805b86142009a8776c35b872403a655b2a4a2df5a.gif" alt="12t"> 지그재그인 경우 : <img src="../../assets/947ba0f7cbfd9b03f50a4b69d0653ecbcc5bc91dae2d0728aa141b938378dbdd.gif" alt="15t- {3} over {8} g"> 다만, <img src="../../assets/05e20cf56dd6eeac337ddd4805b86142009a8776c35b872403a655b2a4a2df5a.gif" alt="12t">이하 </td> <td rowspan="3"> <img src="../../assets/fb377ae3f83daa5e11d5c459feb45980a2858945cfc2541f0c3d769c62e7499b.gif" alt="24t"> 다만, 300 이하 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
+<table><caption>표 4.2-22 볼트의 최대 중심간격(mm)</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격 </td></tr><tr> <td colspan="2"> <img src="../../assets/0eee3cd38e1666ffc006a8b03077998c602ef5de0c52bb36afeb47ad26c1a162.gif" alt="p"> </td> <td> <code>a</code> </td></tr><tr> <td> M24 </td> <td> 170 </td> <td rowspan="3"> <img src="../../assets/05e20cf56dd6eeac337ddd4805b86142009a8776c35b872403a655b2a4a2df5a.gif" alt="12t"> 지그재그인 경우 : <img src="../../assets/947ba0f7cbfd9b03f50a4b69d0653ecbcc5bc91dae2d0728aa141b938378dbdd.gif" alt="15t- {3} over {8} g"> 다만, <img src="../../assets/05e20cf56dd6eeac337ddd4805b86142009a8776c35b872403a655b2a4a2df5a.gif" alt="12t">이하 </td> <td rowspan="3"> <img src="../../assets/fb377ae3f83daa5e11d5c459feb45980a2858945cfc2541f0c3d769c62e7499b.gif" alt="24t"> 다만, 300 이하 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
 
 여기서,   $`t`$ = 외측의 판 또는 형강의 두께(mm)
 

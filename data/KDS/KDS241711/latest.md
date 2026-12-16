@@ -434,9 +434,9 @@ $$
 
 <img src="../../assets/ffd7720b22d0e0ba7c0c63c32c733665c05e4ce4ab319275f7cfa98a8695f6de.gif" alt="N`=`(200`+`1.67L`+`6.66H)`(1`+`0.000125 theta   ^{2} `)"> (mm)       (4.2-1)
 
-여기서, <img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L"> : 인접 신축이음부까지 또는 교량단부까지의 거리(m).
+여기서, $`L`$ : 인접 신축이음부까지 또는 교량단부까지의 거리(m).
 
-다만, 지간 내에 힌지가 있는 경우의 <img src="../../assets/f7209c4e77b0d22ac2828ac895c4d9d5e2d14b06105769cb3ef1ad8c6e54c588.gif" alt="L">은 힌지 좌·우측방향의 거리인 <img src="../../assets/3d7889e583df60b087498b64db3a74590ae59d6116d2a340c793571ee4c32176.gif" alt="L  _{1}">과 <img src="../../assets/9ad3467b8ee7b766b7f0c67acd7e437feab36737774bffd8a19ab623456f2924.gif" alt="L  _{2}">의 합으로 한다              (그림 4.2-1 참조).
+다만, 지간 내에 힌지가 있는 경우의 $`L`$은 힌지 좌·우측방향의 거리인 <img src="../../assets/3d7889e583df60b087498b64db3a74590ae59d6116d2a340c793571ee4c32176.gif" alt="L  _{1}">과 <img src="../../assets/9ad3467b8ee7b766b7f0c67acd7e437feab36737774bffd8a19ab623456f2924.gif" alt="L  _{2}">의 합으로 한다              (그림 4.2-1 참조).
 
 <img src="../../assets/15f6c507d1645f8444e801c09c5852ae3a4ca17d0c7e4d60e6179c941d411684.gif" alt="H"> : 다음 각 경우에 대한 평균 높이(m)
 

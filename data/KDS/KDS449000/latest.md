@@ -194,7 +194,7 @@ captured_blocks_sha256: "7f71f081e5f5a5ea499ec90dc3b80b413ba682a29a50bee02417976
 
 (2) 현장여건에 따라 토질조사를 실시하고 시험을 통하여 구한 흙의 단위중량, 내부마찰각, 정지토압계수 등의 특성 값을 사용하는 것이 바람직하며, 이 값이 없는 경우에는 다음  표의 값을 사용할 수 있다. 다만, 제시된 값과 상이한 재료를 사용하는 경우에는 사용재료의 특성을 고려하여 구조안전성을 재검토하여야 한다.
 
-<table><caption>표 3.3-1 쌓기 재료 특성</caption><tbody><tr> <td> 구  분 </td> <td> 단위 </td> <td> 토사 </td> <td> 암 </td></tr><tr> <td> 흙의 단위중량(<img src="../../assets/1185f6dff4fc2b82b85b45d9e030db93599e876d4d4dcc8f855bc183d8649aa7.gif" alt="RM gamma_t">)  </td> <td> kN/m3 </td> <td> 19 </td> <td> 20 </td></tr><tr> <td> 내부마찰각    (<code>\phi</code>)  </td> <td> ° </td> <td> 30 </td> <td> 35 </td></tr><tr> <td> 정지토압계수 (<img src="../../assets/a9d0c188f952379ba4c071f6827c53398339663315f93e0d6de0d0148bf2869a.gif" alt="rm`1-sin( phi)"> ) </td> <td>   </td> <td> 0.50 </td> <td> 0.426 </td></tr></tbody></table>
+<table><caption>표 3.3-1 쌓기 재료 특성</caption><tbody><tr> <td> 구  분 </td> <td> 단위 </td> <td> 토사 </td> <td> 암 </td></tr><tr> <td> 흙의 단위중량(<code>\gamma_t</code>)  </td> <td> kN/m3 </td> <td> 19 </td> <td> 20 </td></tr><tr> <td> 내부마찰각    (<code>\phi</code>)  </td> <td> ° </td> <td> 30 </td> <td> 35 </td></tr><tr> <td> 정지토압계수 (<code>1-\sin(\phi)</code> ) </td> <td>   </td> <td> 0.50 </td> <td> 0.426 </td></tr></tbody></table>
 
 ## 4. 구조기준
 
@@ -224,7 +224,7 @@ $$
 
 여기서,    <img src="../../assets/bcb800bf0f984b3fda486780b227c4b21ec5b32938d8f9bdc4b21a565b2cfdd1.gif" alt="rmP  _{v}"> : 연직토압(kN/m²)
 
-<img src="../../assets/1185f6dff4fc2b82b85b45d9e030db93599e876d4d4dcc8f855bc183d8649aa7.gif" alt="rmgamma _t"> : 흙의 단위중량(kN/m³)
+$`\gamma_t`$ : 흙의 단위중량(kN/m³)
 
 <img src="../../assets/3962b35f334c2406a24a315b6d786d184ced24df1f0bbc7f818f41fcd96f62c3.gif" alt="rmD"> : 암거 상면의 토피두께(m)
 
@@ -324,7 +324,7 @@ $$
 
 (1) 재료계수는 각 하중조합에 대해 표 4.3-2에서 주어진 값을 적용하여야 한다.
 
-<table><caption>표 4.3-2 재료계수</caption><tbody><tr> <td> 하중조합 </td> <td> 콘크리트 <img src="../../assets/21d070d69224668975bcda8b68c6ce69a502646006588d2a6283b9d834ec1f69.gif" alt="bold  phi   _{c}"> </td> <td> 철근  </td></tr><tr> <td> 극한하중조합-I 사용하중조합-Ⅴ 극단상황하중조합-I </td> <td> 0.65 1.0 1.0 </td> <td> 0.90 1.0 1.0 </td></tr></tbody></table>
+<table><caption>표 4.3-2 재료계수</caption><tbody><tr> <td> 하중조합 </td> <td> 콘크리트 <code>\phi_c</code> </td> <td> 철근  </td></tr><tr> <td> 극한하중조합-I 사용하중조합-Ⅴ 극단상황하중조합-I </td> <td> 0.65 1.0 1.0 </td> <td> 0.90 1.0 1.0 </td></tr></tbody></table>
 
 ### 4.4 구조해석
 
@@ -776,7 +776,7 @@ $$
 
 \- 쌓기 재료(암거의 쌓기 재료와 동일한 재료)
 
-・흙의 단위중량(<img src="../../assets/1185f6dff4fc2b82b85b45d9e030db93599e876d4d4dcc8f855bc183d8649aa7.gif" alt="rmgamma _t">)=19.0 kN/㎥
+・흙의 단위중량($`\gamma_t`$)=19.0 kN/㎥
 
 ・내부마찰각(∅)=30°
 

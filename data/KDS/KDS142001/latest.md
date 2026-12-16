@@ -796,9 +796,9 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·$`\phi_{0,k}`$ : 작용 응력의 크기에 따라 보정된 $`\phi_0`$, 식 (3.1-11) 참조
 
-·<img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi _RH  "> : 외기의 상대습도와 부재 두께가 크리프에 미치는 영향계수, 식 (3.1-4) 참조
+·$`\phi_{RH}`$ : 외기의 상대습도와 부재 두께가 크리프에 미치는 영향계수, 식 (3.1-4) 참조
 
-·<img src="../../assets/417fcc962f17175054e03559b031e2e70992a7a12c633c9691666915f5fce7c5.gif" alt="phi_RH,T"> : 온도변화에 따라 보정된 <img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi_RH">, 식 (3.1-13) 참조
+·$`\phi_{RH,T}`$ : 온도변화에 따라 보정된 $`\phi_{RH}`$, 식 (3.1-13) 참조
 
 ### 1.6 설계고려사항
 
@@ -1000,7 +1000,7 @@ $$
 
 다. 온도변화에 따른 보정계수
 
-지속하중이 작용하는 동안 온도가 5 ℃에서 80 ℃까지 변화할 때 크리프계수는 식 (3.1-4)의 <img src="../../assets/6b830e2f09c342c21d850cb78e039f9242659c0c2058e292cdb7b2344dd7e8fb.gif" alt="phi_RH">를 식 (3.1-13)으로, 그리고 식 (3.1-8)의 $`\beta_H`$를 식 (3.1-14)로 보정하여 식 (3.1-12)에 의해 구하여야 한다.
+지속하중이 작용하는 동안 온도가 5 ℃에서 80 ℃까지 변화할 때 크리프계수는 식 (3.1-4)의 $`\phi_{RH}`$를 식 (3.1-13)으로, 그리고 식 (3.1-8)의 $`\beta_H`$를 식 (3.1-14)로 보정하여 식 (3.1-12)에 의해 구하여야 한다.
 
 $$
 \phi(t, t') = \beta_c(t - t') \phi_o + 0.0004(T - 20)^2 \tag{3.1-12}
@@ -1128,7 +1128,7 @@ $$
 
 ② 배합강도 $`f_{cr}`$은 상기 (1)의 요건에 맞는 표준편차의 계산을 위한 현장강도 기록자료가 없을 경우 또는 압축강도의 시험횟수가 14회 이하인 경우 다음 표 3.1-2에 따라 결정하여야 한다.
 
-<table><caption>표 3.1-2 시험횟수가 14회 이하이거나 기록이 없는 경우의 배합강도</caption><tbody><tr> <td> 설계기준압축강도, <img src="../../assets/e91501febe89b360575f487dded3d96d5975ec57f3488001683d298748c2f86c.gif" alt="bold f  _{ck}">(MPa) </td> <td> 배합강도, <img src="../../assets/a72d0ac8eeb9e016718f468c11fc976a0757dc45acaea9e8ecf909e5d8def398.gif" alt="bold f  _{cr}">(MPa) </td></tr><tr> <td> 21 미만 21 이상 35 이하 35 초과 </td> <td> <img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 7 <img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 8.5 1.1<img src="../../assets/5a566cd47edb673351891e742ed28754518104eff6fba5dae9ca43afb94516be.gif" alt="f  _{ck}"> ＋ 5.0 </td></tr></tbody></table>
+<table><caption>표 3.1-2 시험횟수가 14회 이하이거나 기록이 없는 경우의 배합강도</caption><tbody><tr> <td> 설계기준압축강도, <code>f_{ck}</code>(MPa) </td> <td> 배합강도, <code>f_{ct}</code>(MPa) </td></tr><tr> <td> 21 미만 21 이상 35 이하 35 초과 </td> <td> <code>f_{ck}</code> ＋ 7 <code>f_{ck}</code> ＋ 8.5 1.1<code>f_{ck}</code> ＋ 5.0 </td></tr></tbody></table>
 
 (3)배합강도는 시공 중 자료 취득이 가능하면, $`f_{ck}`$보다 커야 하는 $`f_{cr}`$의 초과 값은 다음의 ①과 ③을 동시에 만족하거나 또는 ②와 ③을 동시에 만족하는 경우 감소시킬 수 있다.
 
