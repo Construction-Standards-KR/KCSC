@@ -120,21 +120,21 @@ $`b`$ : 원형인 지주, 기초의 직경, 또는 정방형인 지주, 기초�
 
 $`d`$ : 지주, 지지대 또는 기둥의 지중 근입깊이(m)
 
-<img src="../../assets/75941d1324220e26d9eb2c6aa4fc8b5990c981f9925c8abb78d3344a25c5f143.gif" alt="KCSC image"> : 지표면으로부터 직접기초의 밑면까지의 깊이
+$`D_i`$ : 지표면으로부터 직접기초의 밑면까지의 깊이
 
 $`f_{ck}`$ : 콘크리트 또는 그라우트의 압축강도 (MPa)
 
-<img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image"> : 근입지주의 지주에 작용하는 횡력(kN)
+$`F_h`$ : 근입지주의 지주에 작용하는 횡력(kN)
 
-<img src="../../assets/d5c5131192a9be2b38b799bc7dee904532d8699a17a0ce77566f40dae093ad75.gif" alt="KCSC image"> : 나선철근 또는 횡보강 철근의 항복강도 (MPa)
+$`f_{yh}`$ : 나선철근 또는 횡보강 철근의 항복강도 (MPa)
 
-$`h`$ : 지표면에서 적용 횡력 <img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image">까지의 거리(<img src="../../assets/fca8e08198b669752032ceb3f4ec426177b8e42330f01270756d8abbd212d228.gif" alt="KCSC image">)
+$`h`$ : 지표면에서 적용 횡력 $`F_h`$까지의 거리($`m`$)
 
 $`h_c`$ : 후프철근의 중심간격으로 산정한 말뚝중심부의 단면치수 (mm)
 
-<img src="../../assets/4608a3c4c951d947db78ee857aed255c0eb98d7f7e0a84de314f58fb89381a28.gif" alt="KCSC image"> : 지표면에서 지주의 휨모멘트(kN.m)
+$`M_a`$ : 지표면에서 지주의 휨모멘트(kN.m)
 
-<img src="../../assets/fe28baa31186559be25dabf69662f5c5b8a72d3ca14e589bacd317e56c689244.gif" alt="KCSC image"> : 허용 수직지지력
+$`Q_a`$ : 허용 수직지지력
 
 <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> : 극한 수직지지력
 
@@ -596,11 +596,11 @@ $$
 q_a = \frac{q_u - q_0}{SF} + q_0 \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/fe28baa31186559be25dabf69662f5c5b8a72d3ca14e589bacd317e56c689244.gif" alt="KCSC image"> = 허용 수직지지력
+여기서, $`Q_a`$ = 허용 수직지지력
 
 <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> = 극한 수직지지력 , 최대 3,000 kPa로 제한한다.
 
-<img src="../../assets/95aaa756471edc5c5e836ae8c47772d32d0fe71a5e96180a182fac764afe0095.gif" alt="KCSC image"> = 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력(즉, <img src="../../assets/ed0f3537c9793f1a1ebbce5915b933fc371b2a409f94f16953771939004c8e60.gif" alt="KCSC image">, 여기서 <img src="../../assets/4c7a2b3f0dbb22d38674dd4d931cc92655b14cd31388dec500bdadb201269eea.gif" alt="KCSC image">와 <img src="../../assets/75941d1324220e26d9eb2c6aa4fc8b5990c981f9925c8abb78d3344a25c5f143.gif" alt="KCSC image">는 기초저면 위에 있는 원지반의 유효 단위체적중량과 깊이)
+<img src="../../assets/95aaa756471edc5c5e836ae8c47772d32d0fe71a5e96180a182fac764afe0095.gif" alt="KCSC image"> = 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력(즉, <img src="../../assets/ed0f3537c9793f1a1ebbce5915b933fc371b2a409f94f16953771939004c8e60.gif" alt="KCSC image">, 여기서 <img src="../../assets/4c7a2b3f0dbb22d38674dd4d931cc92655b14cd31388dec500bdadb201269eea.gif" alt="KCSC image">와 $`D_i`$는 기초저면 위에 있는 원지반의 유효 단위체적중량과 깊이)
 
 <img src="../../assets/3cc6359b54071968b2279a46fba0b1fc73de9e7ae2a08e89e7fc59d6e23cbace.gif" alt="KCSC image"> = 안전계수(3 이상)
 
@@ -688,7 +688,7 @@ $$
 
 ①  지표면 불구속 조건
 
-횡하중 <img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image">에 저항하기 위해 필요한 근입깊이 $`d`$는 지표면에서 강체 바닥 또는 단단한 지표 포장면 등에 의한 횡구속이 없는 경우 및 지표면 상부에서 구조적 횡격막에 의한 횡구속이 없는 경우에는 다음 공식을 사용하여 산정할 수 있다.
+횡하중 $`F_h`$에 저항하기 위해 필요한 근입깊이 $`d`$는 지표면에서 강체 바닥 또는 단단한 지표 포장면 등에 의한 횡구속이 없는 경우 및 지표면 상부에서 구조적 횡격막에 의한 횡구속이 없는 경우에는 다음 공식을 사용하여 산정할 수 있다.
 
 $$
 d = 0.5 A \left( 1 + \sqrt{1 + \frac{4.36 h}{A}} \right) \tag{4.3-1}
@@ -698,7 +698,7 @@ $$
 
 ② 지표면 구속조건
 
-횡하중 <img src="../../assets/b3469364edfe59d13c9bcfa18e1dd8bf00ed1e13d6cd56490cb076a579effeb3.gif" alt="KCSC image">에 저항하기 위해 필요한 근입깊이 $`d`$는 지표면에서 강체 바닥 또는 단단한 포장면 등에 의하여 횡구속이 되는 경우에는 다음 식을 사용하여 산정할 수 있다.
+횡하중 $`F_h`$에 저항하기 위해 필요한 근입깊이 $`d`$는 지표면에서 강체 바닥 또는 단단한 포장면 등에 의하여 횡구속이 되는 경우에는 다음 식을 사용하여 산정할 수 있다.
 
 $$
 d = \sqrt{\frac{4.25 F_h h}{S_3 b}} \tag{4.3-2}

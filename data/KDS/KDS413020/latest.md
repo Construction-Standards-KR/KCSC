@@ -134,7 +134,7 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <img src="../../assets/815bbb959eb860c2fdf7d915e0717d772d8bc8664d4eb746ed83e189c736cf27.gif" alt="KCSC image">
 조밀/비조밀</td>
 <td>
-<img src="../../assets/a7353a9151e9b3cd03db25eee756d46a1249089116f99c09428e9d09de63f267.gif" alt="KCSC image">
+<code>\lambda_r</code>
 비조밀/세장</td>
 <td>
 <img src="../../assets/372353d9edccafcf610c8667c341ccf626e108a7a7838687410762028aad0b39.gif" alt="KCSC image">
@@ -144,13 +144,13 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
  각형강관1)</td>
 <td>
-<img src="../../assets/732e75f30b5150c22e7c4f1b0df6f48ba2e6b3b185ee6a027397d02fade34d46.gif" alt="KCSC image"></td>
+<code>b/t</code></td>
 <td>
-<img src="../../assets/f2aca6329edf19ae9c6f1269442e1a24a094dc1765222b0a66fcb5ca89cc34c3.gif" alt="KCSC image"></td>
+<code>2\cdot 26\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/45c54fa7d5fef5d0ae5ae78049f2c17d202fb9764c4d42d4995da708df8ee7f3.gif" alt="KCSC image"></td>
+<code>3\cdot 00\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/c9f62dd53953315853b7441d4782ae801d254288650e45596f7a8d5f7ab86fc6.gif" alt="KCSC image"></td>
+<code>5\cdot 00\sqrt{\frac{E}{F_y}}</code></td>
 </tr>
 <tr>
 <td>
@@ -160,9 +160,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 <code>\frac{0.15E}{F_y}</code></td>
 <td>
-<img src="../../assets/334b4bb7b8bb133a08493988d7d1bbd7f8412183ac794b67f8c5dc05d6119825.gif" alt="KCSC image"></td>
+<code>\frac{0.19E}{F_y}</code></td>
 <td>
-<img src="../../assets/6ff45bf04009427a573b68e70bd05bf2067b471435804f67d068303ba92c1a9e.gif" alt="KCSC image"></td>
+<code>\frac{0.31E}{F_y}</code></td>
 </tr>
 <tr>
 <td colspan="5">
@@ -185,7 +185,7 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <img src="../../assets/815bbb959eb860c2fdf7d915e0717d772d8bc8664d4eb746ed83e189c736cf27.gif" alt="KCSC image">
 조밀/비조밀</td>
 <td>
-<img src="../../assets/a7353a9151e9b3cd03db25eee756d46a1249089116f99c09428e9d09de63f267.gif" alt="KCSC image">
+<code>\lambda_r</code>
 비조밀/세장</td>
 <td>
 <img src="../../assets/372353d9edccafcf610c8667c341ccf626e108a7a7838687410762028aad0b39.gif" alt="KCSC image">
@@ -195,25 +195,25 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 각형강관1)의 플랜지</td>
 <td>
-<img src="../../assets/732e75f30b5150c22e7c4f1b0df6f48ba2e6b3b185ee6a027397d02fade34d46.gif" alt="KCSC image"></td>
+<code>b/t</code></td>
 <td>
-<img src="../../assets/f2aca6329edf19ae9c6f1269442e1a24a094dc1765222b0a66fcb5ca89cc34c3.gif" alt="KCSC image"></td>
+<code>2\cdot 26\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/45c54fa7d5fef5d0ae5ae78049f2c17d202fb9764c4d42d4995da708df8ee7f3.gif" alt="KCSC image"></td>
+<code>3\cdot 00\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/c9f62dd53953315853b7441d4782ae801d254288650e45596f7a8d5f7ab86fc6.gif" alt="KCSC image"></td>
+<code>5\cdot 00\sqrt{\frac{E}{F_y}}</code></td>
 </tr>
 <tr>
 <td>
 각형강관1)의 웨브</td>
 <td>
-<img src="../../assets/4c8dccdc95a69373f0b8e954f380cb38f0bc9d761608ec148749697c93c36cf3.gif" alt="KCSC image"></td>
+<code>h/t</code></td>
 <td>
-<img src="../../assets/45c54fa7d5fef5d0ae5ae78049f2c17d202fb9764c4d42d4995da708df8ee7f3.gif" alt="KCSC image"></td>
+<code>3\cdot 00\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/c3114d78fc405344725b4f29170a95d9417f7edb60c4b9eb9b3aefbebfa021ed.gif" alt="KCSC image"></td>
+<code>5.70\sqrt{\frac{E}{F_y}}</code></td>
 <td>
-<img src="../../assets/c3114d78fc405344725b4f29170a95d9417f7edb60c4b9eb9b3aefbebfa021ed.gif" alt="KCSC image"></td>
+<code>5.70\sqrt{\frac{E}{F_y}}</code></td>
 </tr>
 <tr>
 <td>
@@ -221,11 +221,11 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 <code>D/t</code></td>
 <td>
-<img src="../../assets/b1137996145c17e986bb3065cb1ffc53a0752ff36d0a22fdfce74e8ea8119beb.gif" alt="KCSC image"></td>
+<code>\frac{0.09E}{F_y}</code></td>
 <td>
-<img src="../../assets/6ff45bf04009427a573b68e70bd05bf2067b471435804f67d068303ba92c1a9e.gif" alt="KCSC image"></td>
+<code>\frac{0.31E}{F_y}</code></td>
 <td>
-<img src="../../assets/6ff45bf04009427a573b68e70bd05bf2067b471435804f67d068303ba92c1a9e.gif" alt="KCSC image"></td>
+<code>\frac{0.31E}{F_y}</code></td>
 </tr>
 <tr>
 <td colspan="5">
@@ -746,14 +746,14 @@ $`F_{in}`$：표 4.1-3의 공칭부착응력, MPa
 
 <table>
 <caption>
-표 4.1-3 공칭부착응력, <img src="../../assets/4f4018b3b8574b0efbe112b378ae6671360876ee53abfb353bedd84b6c898ac4.gif" alt="KCSC image">
+표 4.1-3 공칭부착응력, <code>F_{in}</code>
 </caption>
 <tbody>
 <tr>
 <td colspan="2">
 단면 종류</td>
 <td>
-<img src="../../assets/3478acccdb247a4c5f58de3a23062cd1ec469bd5f653006db70cdf14cf7d5589.gif" alt="KCSC image">, MPa</td>
+<code>F_{in}</code>, MPa</td>
 </tr>
 <tr>
 <td colspan="2">
@@ -883,16 +883,16 @@ $`e_{mid-ht}`$：데크골의 중간높이에서, 스터드몸체 외면으로�
 
 <table>
 <caption>
-표 4.1-4 <img src="../../assets/d4665ca414a1d2c603731fa6f36ab873c84da2261461aeffece3549ac6e7ff0f.gif" alt="KCSC image">와 <img src="../../assets/ab1420aad633dc4108470ba1933c35556d979bd7af2e93f44c71615cea085d50.gif" alt="KCSC image">의 값
+표 4.1-4 <code>R_q</code>와 <code>R_v</code>의 값
 </caption>
 <tbody>
 <tr>
 <td colspan="3">
 조건</td>
 <td>
-<img src="../../assets/d0d0c98ecb00934e5f26b1a6708cb2abd5251150bf228e52b53b49026eb05140.gif" alt="KCSC image"></td>
+<code>R_k</code></td>
 <td>
-<img src="../../assets/66bb3239348c95e4964c751649d5f37d7d182f9a8b14b46318a5136e5dc9234d.gif" alt="KCSC image"></td>
+<code>R_p</code></td>
 </tr>
 <tr>
 <td colspan="3">
@@ -906,7 +906,7 @@ $`e_{mid-ht}`$：데크골의 중간높이에서, 스터드몸체 외면으로�
 <td rowspan="2">
 데크플레이트의 골방향이 강재보와 평행한 경우</td>
 <td colspan="2">
-<img src="../../assets/49d233d9a3b8c61daf923371138c2ab6dcc47d7124f39c0dce79728d369b34a7.gif" alt="KCSC image">1.5</td>
+<code>\frac{w_r}{h_r} \ge</code>1.5</td>
 <td>
 1.0</td>
 <td>
@@ -914,7 +914,7 @@ $`e_{mid-ht}`$：데크골의 중간높이에서, 스터드몸체 외면으로�
 </tr>
 <tr>
 <td colspan="2">
-<img src="../../assets/9b25224c7c5376179a0ea4e7f7511c51c56f724b58a3f0fb92b820ab79792942.gif" alt="KCSC image">1.5</td>
+<code>\frac{w_r}{h_r} &lt;</code>1.5</td>
 <td>
 0.851)</td>
 <td>
@@ -979,10 +979,10 @@ $`e_{mid-ht}`$：데크골의 중간높이에서, 스터드몸체 외면으로�
 <tr>
 <td colspan="5">
 주 1) 스터드가 1개인 경우<br>
-      약한 위치의 스터드앵커：<img src="../../assets/fb0c3fab22cc2e8c92c12fe892f941ddaa7cac3045dff1720f07a8f7f877691b.gif" alt="KCSC image">50 mm인 경우<br>
-      강한 위치의 스터드앵커：<img src="../../assets/a4335a1729ead056a5d4724f0f29ffc97fdb09ca249c16bae67625a7196b6777.gif" alt="KCSC image">50 mm인 경우
-     2) <img src="../../assets/4a40c732fbfcbc1d051d8ae697f4c5348bda57966a312e7e4eba0396b1ca0c74.gif" alt="KCSC image">= 리브의 공칭높이, mm
-         <img src="../../assets/2b6bcd1365f53d0f7fc96031cc101bd941336200745e4ddc7c7e9cee8db79182.gif" alt="KCSC image">= 4.1.3.2(3)에서 정의한 콘크리트 리브 또는 헌치의 평균폭, mm</td>
+      약한 위치의 스터드앵커：<code>e_{max-u} &lt;</code>50 mm인 경우<br>
+      강한 위치의 스터드앵커：<code>e_{max-u} \ge</code>50 mm인 경우
+     2) <code>h_r</code>= 리브의 공칭높이, mm
+         <code>w_r</code>= 4.1.3.2(3)에서 정의한 콘크리트 리브 또는 헌치의 평균폭, mm</td>
 </tr>
 </tbody>
 </table>
@@ -1029,7 +1029,7 @@ $`t_w`$：ㄷ형강앵커의 웨브두께, mm
 
 <table>
 <caption>
-표 4.1-5 스터드앵커의 최소 길이/직경비 <img src="../../assets/6656136b0b114f2cf52b85a33f99edcad8a44ed1099a38c2ad5303633687815a.gif" alt="KCSC image">
+표 4.1-5 스터드앵커의 최소 길이/직경비 <code>h/d</code>
 </caption>
 <tbody>
 <tr>
@@ -1044,30 +1044,30 @@ $`t_w`$：ㄷ형강앵커의 웨브두께, mm
 <td>
 전단</td>
 <td>
-<img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">≥5</td>
+<code>h/d</code>≥5</td>
 <td>
-<img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">≥7</td>
+<code>h/d</code>≥7</td>
 </tr>
 <tr>
 <td>
 인장</td>
 <td>
-<img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">≥8</td>
+<code>h/d</code>≥8</td>
 <td>
-<img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">≥10</td>
+<code>h/d</code>≥10</td>
 </tr>
 <tr>
 <td>
 전단과 인장의 조합력</td>
 <td>
-<img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">≥8</td>
+<code>h/d</code>≥8</td>
 <td>
 1)</td>
 </tr>
 <tr>
 <td colspan="3">
 주 1) 경량콘크리트에 묻힌 앵커에 대한 조합력의 작용효과는 관련 콘크리트 기준을 따른다.
-     2) <img src="../../assets/ab218345b3d2c8f65398dd536a0d4b41566b59aebf346a5827f7d14b0f69a5cd.gif" alt="KCSC image">＝스터드앵커의 몸체직경(<code>d</code>)에 대한 전체길이(<img src="../../assets/4e6f85d6133f62c67ce1e917df38e8e96738156cfa7ede4fc7b9242609b6eec9.gif" alt="KCSC image">) 비</td>
+     2) <code>h/d</code>＝스터드앵커의 몸체직경(<code>d</code>)에 대한 전체길이(<code>h</code>) 비</td>
 </tr>
 </tbody>
 </table>
