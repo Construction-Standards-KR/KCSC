@@ -364,7 +364,7 @@ $$
 
 식에서, <img src="../../assets/cf7729701c3823d51f6ad0b7c01de0ef40c5e14809e234b25a88b48d678fb9f0.gif" alt="KCSC image"> : 급경사수로 측벽 여유고(m)
 
-<img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image"> : 유속(m/s)
+$`V`$ : 유속(m/s)
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 수심(m)
 

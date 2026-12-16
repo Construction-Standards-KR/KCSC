@@ -474,7 +474,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 ·충전 콘크리트(joint concrete) : 벽식 구조에서 수평접합부의 일체화를 위하여 타설하는 콘크리트로서, 일반적으로 단면적이 작고 접합철근량이 많으며 또한 콘크리트에 타설되는 양도 작기 때문에 밀실하게 충전될 수 있도록 시공할 필요가 있음.
 
-·품질기준강도 : 구조계산에서 정해진 설계기준압축강도(<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">)와 내구성 설계를 반영한 내구성기준압축강도(<img src="../../assets/9f6555dc0fb32c46f21bb42882abe8005e4b5d7aabcc4bc539e54d2ac01b2834.gif" alt="KCSC image">)중에서 큰 값으로 결정된 강도
+·품질기준강도 : 구조계산에서 정해진 설계기준압축강도($`f_{ck}`$)와 내구성 설계를 반영한 내구성기준압축강도($`f_{cd}`$)중에서 큰 값으로 결정된 강도
 
 ·치올림, 치솟음(camber) : 자중에 의한 처짐을 고려하여 미리 보를 위로 휘게 한 것
 
@@ -934,7 +934,7 @@ captured_blocks_sha256: "8b2c810c5c439b129ac39d59c9d88d48d67e237f036e6ce09973a43
 
 (1) 구조물에 사용되는 콘크리트 압축강도가 소요의 강도를 갖기 위해서는 콘크리트 배합설계시 배합강도(<img src="../../assets/3eb478fd92ae954a942f6ddc58cc6a2ac0d1a1073165650a42820418428f230d.gif" alt="KCSC image">)를 정하여야한다.배합강도(<img src="../../assets/3eb478fd92ae954a942f6ddc58cc6a2ac0d1a1073165650a42820418428f230d.gif" alt="KCSC image">)는 (20±2)℃표준양생한 공시체의 압축강도로 표시하는 것으로 하고, 강도는 강도관리를 기준으로 하는 재령에 따른다.
 
-(2) 품질기준강도(<img src="../../assets/13f2ebf3088b5f4034978a6f9d39d405e8258d2b8cd28eaeba19e2f48a543692.gif" alt="KCSC image">)는 식 (2.2-1)과 같이 구조계산에서 정해진 설계기준압축강도(<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">)와 내구성 설계를 반영한 내구성기준압축강도(<img src="../../assets/9f6555dc0fb32c46f21bb42882abe8005e4b5d7aabcc4bc539e54d2ac01b2834.gif" alt="KCSC image">)중에서 큰 값으로 정한다.
+(2) 품질기준강도(<img src="../../assets/13f2ebf3088b5f4034978a6f9d39d405e8258d2b8cd28eaeba19e2f48a543692.gif" alt="KCSC image">)는 식 (2.2-1)과 같이 구조계산에서 정해진 설계기준압축강도($`f_{ck}`$)와 내구성 설계를 반영한 내구성기준압축강도($`f_{cd}`$)중에서 큰 값으로 정한다.
 
 <img src="../../assets/a75c19a2295aa8826342e1558841bec29319a97e302266450d928c067d120621.gif" alt="KCSC image"> (MPa)                 (2.2-1)
 

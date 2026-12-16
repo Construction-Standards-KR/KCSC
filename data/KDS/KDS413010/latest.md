@@ -676,7 +676,7 @@ $$
 b/t \le 0.94 \sqrt{E/F_y} \tag{4.15-3}
 $$
 
-여기서,  <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">：KDS 14 31 10 표 4.3-2에 규정된 값, mm
+여기서,  $`b`$：KDS 14 31 10 표 4.3-2에 규정된 값, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">：KDS 14 31 10 표 4.3-2에 규정된 값, mm
 
@@ -722,7 +722,7 @@ $$
 
 #### 4.15.7 보 및 기타 휨부재
 
-(1) 비탄성해석으로 설계된 보의 소요휨강도 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 설계강도 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">을 초과해서는 안 된다.
+(1) 비탄성해석으로 설계된 보의 소요휨강도 $`M_u`$는 설계강도 <img src="../../assets/06e5acfcbbf573ea54a4acdb909f48157bd3c0a8edbd16e14432f95ffd85d459.gif" alt="KCSC image">을 초과해서는 안 된다.
 
 여기서,
 

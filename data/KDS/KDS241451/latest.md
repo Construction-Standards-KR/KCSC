@@ -1069,7 +1069,7 @@ $$
 
 <img src="../../assets/1eeb3464b5aef2b74a954b3692ccd5721bb9b4af33e3f41a4a62dd7b58d3808a.gif" alt="KCSC image"> = 포아송 비, 현장이나 실내시험을 수행하지 않은 경우 표 3.2-1의 값 사용
 
-<img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">가 깊이에 따라 크게 변하지 않는 한, <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">는 기초 아래에서 기초폭의 1/2나 2/3 정도의 깊이에서 결정되어야 한다. 만일 지반 탄성계수가 깊이에 따라 크게 변한다면 <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">의 가중 평균을 사용할 수도 있다. 표 3.2-1에 사용된 기호의 설명은 다음과 같다.
+$`E_s`$가 깊이에 따라 크게 변하지 않는 한, $`E_s`$는 기초 아래에서 기초폭의 1/2나 2/3 정도의 깊이에서 결정되어야 한다. 만일 지반 탄성계수가 깊이에 따라 크게 변한다면 $`E_s`$의 가중 평균을 사용할 수도 있다. 표 3.2-1에 사용된 기호의 설명은 다음과 같다.
 
 <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image"> = 표준관입시험(SPT) 값
 
@@ -2237,13 +2237,13 @@ $$
 
 <img src="../../assets/f8534b742b02339749d51f4a81856d7e226da0048c0f8b92881c5c57a8d34077.gif" alt="KCSC image">, <img src="../../assets/c880038622a667a7e0ba0d7c814dacc4e246e98e9ed51edba8fa90ad4bbbabe5.gif" alt="KCSC image"> = 표 3.2-11과 표 3.2-12에 제시된 하중경사계수
 
-<img src="../../assets/fa84856302a37677332544c47b711ba39d0b2a1e975f2722663f198b41fd4a04.gif" alt="KCSC image"> = 표 3.2-13에 제시된 깊이계수
+$`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 다. 다음의 해석법을 적용한다.
 
 (가) 표 3.2-9와 표 3.2-10에서 <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">는 기초 깊이에서 초기의 유효연직응력이다. 즉, 수압이 보정된 굴착 전의 기초 바닥의 연직응력이다.
 
-(나) 표 3.2-11과 표 3.2-12에서 $`H`$와 <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image">는 각각 실제 수평응력, 실제 연직응력이다.
+(나) 표 3.2-11과 표 3.2-12에서 $`H`$와 $`V`$는 각각 실제 수평응력, 실제 연직응력이다.
 
 (다) 표 3.2-13의 <img src="../../assets/9ebee35e10f9362e4a8a50870be260b745aab4cf35f30b1c23b07fe93c08bcdb.gif" alt="KCSC image">는 기초 바닥면 위의 지반이 기초 아래의 지반처럼 양호하다면 사용할 수 있다. 지반이 연약하면 <img src="../../assets/91e11c85d4722bef640ca28f5bc84a3f5418aef02f5a5c7b3f84ff1bd8369cc5.gif" alt="KCSC image">을 사용한다.
 
@@ -4674,7 +4674,7 @@ $$
 
 여기서, <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> = 암석시편의 평균 일축압축강도(MPa)
 
-<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> = 무차원 깊이계수
+$`d`$ = 무차원 깊이계수
 
 <img src="../../assets/3d5d9e9d15a01d4a7a94505b23506e7f7882ab8c8b5d337e055305ea1e471216.gif" alt="KCSC image"> = 그림 3.3-14의 무차원 지지력계수
 
@@ -5426,7 +5426,7 @@ $$
 
 <img src="../../assets/528d149671bb4d16fba4ff5c74000d1b42a73f1bf15b093f48c790558784c9af.gif" alt="KCSC image"> = <img src="../../assets/7206bfd912af19d7a9a1fb0645020d96a885d29c954eb30b9eeb5ef07c893f52.gif" alt="KCSC image">(mm2)
 
-<img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image"> = 인발 부착계수
+$`N_u`$ = 인발 부착계수
 
 <img src="../../assets/1bb23b8bc767820305fbbbce35a6c4f28db56313270f5c558eee8e505b450b06.gif" alt="KCSC image"> = 확대선단부의 지름(mm)
 
@@ -5438,7 +5438,7 @@ $`D`$   = 말뚝지름(mm)
 
 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">   = 표 3.1-3에 나타나 있는 강도감소계수
 
-만일 지지층 상부에 팽창성 흙이 있다면 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">는 저면 바닥으로부터 상향으로 2<img src="../../assets/1bb23b8bc767820305fbbbce35a6c4f28db56313270f5c558eee8e505b450b06.gif" alt="KCSC image"> 또는 지지층에 근입된 말뚝길이 중에서 작은 값에 대한 평균값으로 한다. <img src="../../assets/78de002db3f2cbb1f6b70bc7a328721e2d886950cfafd3f014f2747ff67371de.gif" alt="KCSC image">값은 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">0.75인 경우 0.0부터 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">2.5인 경우 8.0까지 선형적으로 변한다고 가정한다. 여기서, <img src="../../assets/c7f0a4a5a057cda9352b62ca8170687a0a0092768434b9fe6839321c699f5a67.gif" alt="KCSC image">는 지지층의 깊이이다. 지지층의 최상부는 계절에 따라 함수비가 변하는 구역의 바닥면으로 한다.
+만일 지지층 상부에 팽창성 흙이 있다면 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">는 저면 바닥으로부터 상향으로 2<img src="../../assets/1bb23b8bc767820305fbbbce35a6c4f28db56313270f5c558eee8e505b450b06.gif" alt="KCSC image"> 또는 지지층에 근입된 말뚝길이 중에서 작은 값에 대한 평균값으로 한다. $`N_u`$값은 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">0.75인 경우 0.0부터 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">2.5인 경우 8.0까지 선형적으로 변한다고 가정한다. 여기서, <img src="../../assets/c7f0a4a5a057cda9352b62ca8170687a0a0092768434b9fe6839321c699f5a67.gif" alt="KCSC image">는 지지층의 깊이이다. 지지층의 최상부는 계절에 따라 함수비가 변하는 구역의 바닥면으로 한다.
 
 (3) 무리말뚝의 인발저항력
 

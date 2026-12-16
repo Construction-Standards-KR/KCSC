@@ -54,21 +54,21 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 $`a`$   ：압축대 깊이(mm)
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">   ：부재의 폭(mm)
+$`b`$   ：부재의 폭(mm)
 
-<img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">    ：변형률의 중립축 깊이(mm)
+$`c`$    ：변형률의 중립축 깊이(mm)
 
 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">  ：지진하중에 대한 변위산정계수
 
-<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">    ：종방향 인장철근의 중심에서 압축콘크리트 연단까지 거리(mm)
+$`d`$    ：종방향 인장철근의 중심에서 압축콘크리트 연단까지 거리(mm)
 
-<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">   ：보강철근의 단면 지름(mm)
+$`d_b`$   ：보강철근의 단면 지름(mm)
 
 <img src="../../assets/91b96892c9d621d7c45c5e8eeed7323a00663030f32de52f4f48492bb4cc74c3.gif" alt="KCSC image">   ：전단방향으로의 벽체의 두께(mm)
 
 <img src="../../assets/4c78f93e1276b4336f4613da4b747ba41aa48b080eb7ac6746cd7d3e80e100a5.gif" alt="KCSC image"> ：ALC 탄성계수 (MPa)
 
-<img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">  ：철근의 탄성계수(MPa)
+$`E_s`$  ：철근의 탄성계수(MPa)
 
 <img src="../../assets/c1ac2730178574e1f883645befe1ecfb44df1338aa8b313ccd9339710d60226f.gif" alt="KCSC image">   ：바닥 또는 지붕하중 계수축하중의 편심(mm)
 
@@ -90,7 +90,7 @@ $`a`$   ：압축대 깊이(mm)
 
 <img src="../../assets/c153761320821ac3e36ace15b0e4e04e42b5b187b1c2d60e1bdb1d9b5e6acb6b.gif" alt="KCSC image">  ：벽체의 세장비
 
-<img src="../../assets/9ff1e844e06e6442fe5c08e78c6e39fcaefcc19a4f0f0bdec30973316096a3f2.gif" alt="KCSC image">   ：균열단면2차모멘트(mm4)
+$`I_{cr}`$   ：균열단면2차모멘트(mm4)
 
 <img src="../../assets/19d8f9e6e74bfcd801dff9323e2d0b798df69651ad6d37f9cb6a8bdba99aaa96.gif" alt="KCSC image">  ：유효단면2차모멘트(mm4)
 
@@ -106,9 +106,9 @@ $`a`$   ：압축대 깊이(mm)
 
 <img src="../../assets/d546589222c7fcaa0fc7bd794f4ef67a198a03d63027444dbf1f248bdd4cf2b2.gif" alt="KCSC image">   ：ALC 벽체의 길이(mm)
 
-<img src="../../assets/77c391bff2906c4ff2a824a3ce0cc7210b1502862ad145ed86342c073e1594c3.gif" alt="KCSC image">  ：벽체의 균열 모멘트(N·m)
+$`M_{cr}`$  ：벽체의 균열 모멘트(N·m)
 
-<img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">  ：벽체작용 계수 모멘트(N·m)
+$`M_u`$  ：벽체작용 계수 모멘트(N·m)
 
 $`n`$   ：탄성계수비<img src="../../assets/87c5344bafdf89b8da3dbb79fa13527c013df77ed992285ea20a999ebcdfba84.gif" alt="KCSC image">
 
@@ -334,7 +334,7 @@ $$
 
 ③ ALC 조적조 압축연단의 최대변형률 <img src="../../assets/4fca3454d21f175bcc7071b68819e493ac6a4087096558b1a9f6685bcf98d873.gif" alt="KCSC image">는 등급 2 ALC의 경우 0.0012, 등급 4 ALC 이상의 경우 0.003으로 가정한다.
 
-④ 철근의 인장 및 압축 응력은 철근의 탄성 계수 <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image"> 와 철근의 변형률 <img src="../../assets/1b1e053d71674be9d34cca22c742dac6fdaf63053adc2333fb747cbd291685b7.gif" alt="KCSC image">으로 계산되며 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">을 초과하지 않는다. 4.3.3.5의 최대 휨 보강철근비를 만족하는 철근의 압축응력효과는 횡구속보강이 없는 경우 무시해야 한다.
+④ 철근의 인장 및 압축 응력은 철근의 탄성 계수 $`E_s`$ 와 철근의 변형률 <img src="../../assets/1b1e053d71674be9d34cca22c742dac6fdaf63053adc2333fb747cbd291685b7.gif" alt="KCSC image">으로 계산되며 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">을 초과하지 않는다. 4.3.3.5의 최대 휨 보강철근비를 만족하는 철근의 압축응력효과는 횡구속보강이 없는 경우 무시해야 한다.
 
 ⑤ ALC 조적조 인장강도는 부재의 강도 산정에서 무시한다.
 
@@ -354,7 +354,7 @@ $$
 l_e = 13 d_b \tag{4.3-1}
 $$
 
-여기서, <img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">  ：보강철근의 단면 지름(mm)
+여기서, $`d_b`$  ：보강철근의 단면 지름(mm)
 
 ##### 4.3.3.3 정착
 
@@ -540,7 +540,7 @@ $$
 
 ###### 4.3.4.2.2 횡보강재
 
-(1) <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 <img src="../../assets/020280fec5428c0100d4eaa41a5c294b8d74b21d3466ab0f1f1c8cb7bd558d4e.gif" alt="KCSC image">를 초과하는 경우 횡방향 보강이 필요하다. 계수전단력<img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">는 횡하중의 영향을 포함해야 한다. 횡방향 보강이 요구되는 경우, 다음의 규정을 적용한다.
+(1) $`V_u`$가 <img src="../../assets/020280fec5428c0100d4eaa41a5c294b8d74b21d3466ab0f1f1c8cb7bd558d4e.gif" alt="KCSC image">를 초과하는 경우 횡방향 보강이 필요하다. 계수전단력$`V_u`$는 횡하중의 영향을 포함해야 한다. 횡방향 보강이 요구되는 경우, 다음의 규정을 적용한다.
 
 ① 전단보강근의 양끝에 180° 후크가 있는 단일 철근이어야 한다.
 
@@ -612,7 +612,7 @@ $$
 
 유효 높이와 공칭 두께의 비(<img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">)가 30을 초과할 때, 계수 축응력은 <img src="../../assets/6b556f90bcbc387e101cd0058d9f57090bf27e6a49c206b3e9819db5cf8a57a6.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
-계수모멘트와 축력은 벽체 단면의 도심에서 산정한 값으로 벽체의 중앙부에서의 계수모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 식(4.3-16)을 계수 축력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 식(4.3-17)을 사용한다.
+계수모멘트와 축력은 벽체 단면의 도심에서 산정한 값으로 벽체의 중앙부에서의 계수모멘트 $`M_u`$는 식(4.3-16)을 계수 축력 <img src="../../assets/d0790dac4563d1ffdc5d2f74c71ced91c529492eaa76559b92840cad0c107503.gif" alt="KCSC image">는 식(4.3-17)을 사용한다.
 
 $$
 M_u = \frac{w_u h^2}{8} + P_{uf} \frac{e_u}{2} + P_u \delta_u \tag{4.3-16}
@@ -656,7 +656,7 @@ $$
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> ：벽체작용 계수 모멘트(N·m)
 
-(3) 계수모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 2차 해석 또는 1차 해석과 식(4.3-20)에서 식(4.3-22)으로 산정한다.
+(3) 계수모멘트 $`M_u`$는 2차 해석 또는 1차 해석과 식(4.3-20)에서 식(4.3-22)으로 산정한다.
 
 $$
 M_u = \psi M_{u,0} \tag{4.3-20}
@@ -688,7 +688,7 @@ $$
 
 ALC 조적조단면에 수평줄눈이 있는 경우에는 <img src="../../assets/0d232fc9e505937e2e7d51b2da85e3c455a1eab218083f7383894496cded38ff.gif" alt="KCSC image">의 값은 345 kPa 이하이어야 한다.
 
-(5) 균열단면 2차 모멘트 <img src="../../assets/9ff1e844e06e6442fe5c08e78c6e39fcaefcc19a4f0f0bdec30973316096a3f2.gif" alt="KCSC image"> 산정에서 중립축은 4.3.2 설계가정에 따라 결정된다. 축 방향 하중영향은 <img src="../../assets/9ff1e844e06e6442fe5c08e78c6e39fcaefcc19a4f0f0bdec30973316096a3f2.gif" alt="KCSC image">을 계산할 때 고려할 수 있다. 전체 구조해석으로 강성 값을 구하지 않는 한, 벽면에서 중립축을 갖는 그라우트 주입된 벽 또는 부분적으로 그라우트 주입된 벽체의 균열 단면 2차 모멘트는 식(4.3-24) 및 식(4.3-25)으로 구해야 한다.
+(5) 균열단면 2차 모멘트 $`I_{cr}`$ 산정에서 중립축은 4.3.2 설계가정에 따라 결정된다. 축 방향 하중영향은 $`I_{cr}`$을 계산할 때 고려할 수 있다. 전체 구조해석으로 강성 값을 구하지 않는 한, 벽면에서 중립축을 갖는 그라우트 주입된 벽 또는 부분적으로 그라우트 주입된 벽체의 균열 단면 2차 모멘트는 식(4.3-24) 및 식(4.3-25)으로 구해야 한다.
 
 $$
 I_{cr} = n \left( A_s + \frac{P_u}{f_y} \frac{t_{sp}}{2d} \right) (d - c)^2 + \frac{b(c)^3}{3} \tag{4.3-24}
@@ -732,7 +732,7 @@ $$
 
 (2) <img src="../../assets/df4dc296d208c05baae7ca330ed14d9ef1253ef7bb9bc127ae8d7267f4d8ed78.gif" alt="KCSC image"> 효과는 4.3.5.6.1 절 또는 4.3.5.6.2 절을 사용하여 전체 변형 계산에 포함된다.
 
-(3) 4.3.5.6.1 단순 지지조건인 경우, 중앙부 처짐(<img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">)은 식(4.3-18) 또는 식(4.3-19)으로 계산할 수 있어야 한다. 이 식에서 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">를 <img src="../../assets/12fbd3bf0165ea7b0da7dbbaec2f62b5160f1b372ae16d9c1b56c7cb9941307a.gif" alt="KCSC image">로 대체하고 <img src="../../assets/d50a426d92c426d4f2510442cb937901a708edd8089437f4daa8cd0ad9293111.gif" alt="KCSC image">를 <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">로 치환하여야 한다.
+(3) 4.3.5.6.1 단순 지지조건인 경우, 중앙부 처짐(<img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">)은 식(4.3-18) 또는 식(4.3-19)으로 계산할 수 있어야 한다. 이 식에서 $`M_u`$를 <img src="../../assets/12fbd3bf0165ea7b0da7dbbaec2f62b5160f1b372ae16d9c1b56c7cb9941307a.gif" alt="KCSC image">로 대체하고 <img src="../../assets/d50a426d92c426d4f2510442cb937901a708edd8089437f4daa8cd0ad9293111.gif" alt="KCSC image">를 <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">로 치환하여야 한다.
 
 (4)　4.3.5.6.2 처짐 <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">는 균열영향을 고려한 2차 해석 또는 <img src="../../assets/211f3fb03966b3caffa51023874907940f40aaa1fc3e07902846183a021f7e19.gif" alt="KCSC image">를 계수로 사용하여 증가된 처짐을 계산하는 1차 해석에 의해 결정되어야 한다. <img src="../../assets/437acc350e3da154571d4c08569f7705ad0f8e0d11840346955ebade776254bf.gif" alt="KCSC image">는 식(4.3-22)로 계산한다.
 
@@ -778,7 +778,7 @@ $$
 
 ② 이 절은 휨 한계 상태가 벽체 기초의 항복에 의해 지배되는 단일 곡률 상태의 벽체에 적용한다.
 
-가. 특수 경계요소들은 압축영역의 비율에 따라 만들어지고, 여기서 <img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">는
+가. 특수 경계요소들은 압축영역의 비율에 따라 만들어지고, 여기서 $`c`$는
 
 $$
 c \ge \frac{l_w}{600(C_d \delta_e / h_w)} \tag{4.3-31}

@@ -220,7 +220,7 @@ captured_blocks_sha256: "39dafc95bd65e4e47648aff4012d0825e0942c6ba3230fb6046b30f
 
 <img src="../../assets/7942d92d3bbda087d3df79c30020ac63be9acfbab8452eafcb265e2876c96eea.gif" alt="KCSC image">
 
-(2) 관개면적을 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">(㏊)라면 1일 조정용량 <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image">(㎥/d)는 다음과 같다.
+(2) 관개면적을 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">(㏊)라면 1일 조정용량 $`V`$(㎥/d)는 다음과 같다.
 
 <img src="../../assets/dc1d767a36b32f02a817ed04ca60aa668bc041a429aa3e089516cf50889f93d8.gif" alt="KCSC image">
 

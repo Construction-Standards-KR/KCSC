@@ -140,7 +140,7 @@ $`D`$   ：원형강관의 외경, mm
 
 <img src="../../assets/ea79617340368cd5d05490b0895747ca23db1030c244a5091fc0e08f326fd1b9.gif" alt="KCSC image">  ：철근의 설계기준항복강도, MPa
 
-<img src="../../assets/ed99243ff9de82b308ba9b48c13bf9e511d081b15b64fade631905bff7c14353.gif" alt="KCSC image">  ：설계모멘트강도, N·mm
+$`M_d`$  ：설계모멘트강도, N·mm
 
 <img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">  ：소성모멘트, N·mm
 
@@ -148,13 +148,13 @@ $`D`$   ：원형강관의 외경, mm
 
 <img src="../../assets/3332b30b5023916f03ffb054342932b050b73f39b24b5785066d3ceafaa5d996.gif" alt="KCSC image">：설계압축강도 최댓값, N
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">   ：각형강관에서 압축 판요소 폭(내측 치수), mm
+$`b`$   ：각형강관에서 압축 판요소 폭(내측 치수), mm
 
-<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">  ：콘크리트의 설계기준압축강도, MPa
+$`f_{ck}`$  ：콘크리트의 설계기준압축강도, MPa
 
 <img src="../../assets/410675ec173b64166b7b6579d8b76dbaedf308225fd66ba16b723fe451a0b5d2.gif" alt="KCSC image">：횡구속 콘크리트의 압축강도, MPa
 
-<img src="../../assets/0513da2993933b64a88e5fdcf5c5e377092b2595ca81fa064c7cae335ade6e84.gif" alt="KCSC image">  ：횡구속에 의한 유효압축응력, MPa
+$`f_{c2}`$  ：횡구속에 의한 유효압축응력, MPa
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">    ：각형강관 또는 원형강관의 압축 판요소 두께, mm
 
@@ -374,7 +374,7 @@ $`D`$   ：원형강관의 외경, mm
 
 원형강관；$`F_{cr} = \frac{0.72 F_y}{[(D/t)(F_y / E_s)]^{0.2}}`$              (4.3-2)
 
-여기서, <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image"> ：강재 탄성계수
+여기서, $`E_s`$ ：강재 탄성계수
 
 <img src="../../assets/e29bf3d98741683485a80ecd3c66ddbedb8ab74c727d88fbbe229c016898b4e4.gif" alt="KCSC image"> ：각형강관 압축 판요소의 폭(내측 치수)
 
@@ -412,11 +412,11 @@ $$
 \varepsilon_{cu,c} = \varepsilon_{cu} + 0.2 \left( \frac{f_{c2}}{f_{ck}} \right) \tag{4.3-4}
 $$
 
-여기서, <img src="../../assets/0513da2993933b64a88e5fdcf5c5e377092b2595ca81fa064c7cae335ade6e84.gif" alt="KCSC image"> ：극한한계상태에서 횡구속에 의한 유효압축응력
+여기서, $`f_{c2}`$ ：극한한계상태에서 횡구속에 의한 유효압축응력
 
-(3) (2)에서 강관 또는 횡철근에 의한 유효 횡구속응력<img src="../../assets/0513da2993933b64a88e5fdcf5c5e377092b2595ca81fa064c7cae335ade6e84.gif" alt="KCSC image">는 합성단면 상세 및 하중조건을 고려하여 적합한 방법으로 산정해야 한다. 별도 조사된 자료가 없다면, <img src="../../assets/0513da2993933b64a88e5fdcf5c5e377092b2595ca81fa064c7cae335ade6e84.gif" alt="KCSC image">는 4.3.3.2의 (4)~(6)을 따른다.
+(3) (2)에서 강관 또는 횡철근에 의한 유효 횡구속응력$`f_{c2}`$는 합성단면 상세 및 하중조건을 고려하여 적합한 방법으로 산정해야 한다. 별도 조사된 자료가 없다면, $`f_{c2}`$는 4.3.3.2의 (4)~(6)을 따른다.
 
-(4) 매입형 합성기둥에서 띠철근 또는 나선철근에 의한 구속효과를 고려한 <img src="../../assets/0513da2993933b64a88e5fdcf5c5e377092b2595ca81fa064c7cae335ade6e84.gif" alt="KCSC image">는 KDS 14 20 20을 따른다. 횡구속효과는 띠철근, 나선철근 또는 횡구속 성능이 확인된 강재단면(평판, 앵글 등) 타이에 의해 구속된 코어 콘크리트만 적용한다.
+(4) 매입형 합성기둥에서 띠철근 또는 나선철근에 의한 구속효과를 고려한 $`f_{c2}`$는 KDS 14 20 20을 따른다. 횡구속효과는 띠철근, 나선철근 또는 횡구속 성능이 확인된 강재단면(평판, 앵글 등) 타이에 의해 구속된 코어 콘크리트만 적용한다.
 
 (5) 원형강관을 사용한 충전형 합성기둥에서 강관에 의한 횡구속응력<img src="../../assets/822f6f521aee41f787af7043b00df103517f7707b728f643ddea48d0aa68c4b0.gif" alt="KCSC image">는 다음과 같다.
 
@@ -476,7 +476,7 @@ $$
 
 여기서, $`A_s`$, <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image"> 및 <img src="../../assets/5ef36ff14586c0acb3d45a6d7cae82756864ce2fdef9cf995fa9878e108b4c88.gif" alt="KCSC image">는 각각 합성단면에 사용된 강재, 철근 및 콘크리트의 단면적이다.
 
-(4) (2)와 (3)에 의하여 결정된 합성단면의 설계압축강도(<img src="../../assets/522462284e8248e9444e661c88885b2d6365285e4a297d5ecd432f86befd68a6.gif" alt="KCSC image">)와 설계휨강도(<img src="../../assets/ed99243ff9de82b308ba9b48c13bf9e511d081b15b64fade631905bff7c14353.gif" alt="KCSC image">)에는 강도감소계수를 고려하지 않는다.
+(4) (2)와 (3)에 의하여 결정된 합성단면의 설계압축강도(<img src="../../assets/522462284e8248e9444e661c88885b2d6365285e4a297d5ecd432f86befd68a6.gif" alt="KCSC image">)와 설계휨강도($`M_d`$)에는 강도감소계수를 고려하지 않는다.
 
 ##### 4.3.4.2 응력분포법
 
@@ -492,7 +492,7 @@ $$
 
 ② 인장대에서 강재 응력은 중립축 거리에 비례하는 삼각형 분포(<img src="../../assets/ef9f1b378e52c4a40e40adf05123246db519d43a130373ebafefe60fe2573f57.gif" alt="KCSC image">)로 가정하며, 콘크리트 인장응력은 무시한다.
 
-(3) 세장단면으로 분류되는 충전형 합성부재의 경우, 최외단 압축강재요소의 좌굴한계상태에 대한 탄성응력분포를 다음에 따라 적용한다. (탄성임계모멘트 <img src="../../assets/77c391bff2906c4ff2a824a3ce0cc7210b1502862ad145ed86342c073e1594c3.gif" alt="KCSC image">, 그림 4.3-3 (c) 참조)
+(3) 세장단면으로 분류되는 충전형 합성부재의 경우, 최외단 압축강재요소의 좌굴한계상태에 대한 탄성응력분포를 다음에 따라 적용한다. (탄성임계모멘트 $`M_{cr}`$, 그림 4.3-3 (c) 참조)
 
 ①  압축대에서 강재는 식(4.3-1) 또는 식(4.3-2)에 의한 국부좌굴강도 <img src="../../assets/373685877d8194b226e59ca1b19d6b917742df8c101842202ffcdb06ca866bd2.gif" alt="KCSC image">에 대한 삼각형 분포를 가정한다. 콘크리트는 최대응력 0.7<img src="../../assets/f476423f2c5fd5eb50c80f04a83800a995cd3582bd69df3be728ffe9031b82b3.gif" alt="KCSC image">에 대한 삼각형 분포로 가정한다.
 

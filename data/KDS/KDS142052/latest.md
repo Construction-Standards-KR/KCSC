@@ -90,15 +90,15 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·<img src="../../assets/4782bd0c7afd17d6ada1855094caafb9af785d68d19799747ec148f8e53d9763.gif" alt="KCSC image"> : 정착되거나 이어지는 철선 1개의 단면적, mm2
 
-·<img src="../../assets/685d6355a4027e6b0a65e7e60496a86ea8a7bafd35606cd2dbd7bd2d5637df58.gif" alt="KCSC image"> : 복부의 폭, mm
+·$`b_w`$ : 복부의 폭, mm
 
-·<img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image"> : 철근 간격 또는 피복 두께에 관련된 치수, mm. 4.1.2(3)② 참조
+·$`c`$ : 철근 간격 또는 피복 두께에 관련된 치수, mm. 4.1.2(3)② 참조
 
-·<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> : 부재의 유효깊이, mm
+·$`d`$ : 부재의 유효깊이, mm
 
-·<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> : 철근, 철선 또는 프리스트레싱 강연선의 공칭지름, mm
+·$`d_b`$ : 철근, 철선 또는 프리스트레싱 강연선의 공칭지름, mm
 
-·<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image"> : 콘크리트의 설계기준압축강도, MPa
+·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
 ·<img src="../../assets/705e2b5e088a0062118d43d8321746fd1efe85eb156c3be94b4d92ac4308a411.gif" alt="KCSC image"> : 프리스트레싱 강재의 유효응력(모든 프리스트레스 손실이 발생된 후), MPa
 
@@ -138,7 +138,7 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·<img src="../../assets/d4876546b577618f6ade079e1968ffb3e26956ec21d2774331bb3d9cf6a9de14.gif" alt="KCSC image"> : 전단철근에 의한 단면의 공칭전단강도, N
 
-·<img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image"> : 단면의 계수전단력, N
+·$`V_u`$ : 단면의 계수전단력, N
 
 ·<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> : 철근 배치 위치계수, 4.1.2(2) 참조
 
@@ -190,7 +190,7 @@ $$
 
 ② <img src="../../assets/c2a65801a693d2749838eadecc458b1d1de4c7fc26328b610493dc01ed69877a.gif" alt="KCSC image">도막계수
 
-가. 피복 두께가 3 <img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 미만 또는 순간격이 6 <img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 미만인 에폭시 도막 혹은 아연-에폭시 이중 도막 철근 또는 철선                                            1.5
+가. 피복 두께가 3 $`d_b`$ 미만 또는 순간격이 6 $`d_b`$ 미만인 에폭시 도막 혹은 아연-에폭시 이중 도막 철근 또는 철선                                            1.5
 
 나.  기타 에폭시 도막 혹은 아연-에폭시 이중 도막 철근 또는 철선   1.2
 
@@ -206,7 +206,7 @@ $$
 l_d = \frac{0.90 d_b f_y}{\lambda \sqrt{f_{ck}}} \frac{\alpha \beta \gamma}{\left( \frac{c + K_{tr}}{d_b} \right)} \tag{4.1-2}
 $$
 
-식 (4.1-2)에서 <img src="../../assets/a9c6756509dc730a60ffd193a46890e62e71a1bd1766c527caeac04487173bd8.gif" alt="KCSC image">은 2.5 이하이어야 한다. 그리고 식 (4.1-2)의 계수 <img src="../../assets/92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif" alt="KCSC image">, <img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">와 <img src="../../assets/6bf6f82ab9b98a15ea87c6926476e5e90550d84a1a3bc93bc07eedf852490ce4.gif" alt="KCSC image">은 다음과 같다.
+식 (4.1-2)에서 <img src="../../assets/a9c6756509dc730a60ffd193a46890e62e71a1bd1766c527caeac04487173bd8.gif" alt="KCSC image">은 2.5 이하이어야 한다. 그리고 식 (4.1-2)의 계수 <img src="../../assets/92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif" alt="KCSC image">, $`c`$와 <img src="../../assets/6bf6f82ab9b98a15ea87c6926476e5e90550d84a1a3bc93bc07eedf852490ce4.gif" alt="KCSC image">은 다음과 같다.
 
 ① <img src="../../assets/1cd520c4f8cc1bf6017a0984b076a92567d3e5592591badd53861ee36e10d370.gif" alt="KCSC image">철근 또는 철선의 크기계수
 
@@ -256,7 +256,7 @@ $$
 
 #### 4.1.5 표준갈고리를 갖는 인장 이형철근의 정착
 
-(1)단부에 표준갈고리가 있는 인장 이형철근의 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 다음 (2)의 기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">에 다음 (3)의 적용 가능한 모든 보정계수를 곱하여 구하여야 한다. 다만, 이렇게 구한 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 항상 8<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이상, 또한 150mm 이상이어야 한다.
+(1)단부에 표준갈고리가 있는 인장 이형철근의 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 다음 (2)의 기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">에 다음 (3)의 적용 가능한 모든 보정계수를 곱하여 구하여야 한다. 다만, 이렇게 구한 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 항상 8$`d_b`$ 이상, 또한 150mm 이상이어야 한다.
 
 (2)기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">는 다음 식 (4.1-4)에 의해 구할 수 있다. <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 에폭시 도막 혹은 아연-에폭시 이중 도막 철근의 경우 1.2, 아연도금 또는 도막되지 않은 철근의 경우 1.0이며, <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">는 KDS 14 20 10(4.4)에 따라 구한다.
 
@@ -268,23 +268,23 @@ $$
 
 ① D35 이하 철근에서 갈고리 평면에 수직방향인 측면 피복 두께가 70mm 이상이며, 90°갈고리에 대해서는 갈고리를 넘어선 부분의 철근 피복 두께가 50mm 이상인 경우 0.7
 
-② D35 이하 90°갈고리 철근에서 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간을 3<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 수직으로 둘러싼 경우 또는 갈고리 끝 연장부와 구부림부의 전 구간을 3<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 평행하게 둘러싼 경우    0.8
+② D35 이하 90°갈고리 철근에서 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간을 3$`d_b`$ 이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 수직으로 둘러싼 경우 또는 갈고리 끝 연장부와 구부림부의 전 구간을 3$`d_b`$이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 평행하게 둘러싼 경우    0.8
 
-③ D35 이하 180°갈고리 철근에서 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간을 3<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 수직으로 둘러싼 경우   0.8
+③ D35 이하 180°갈고리 철근에서 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간을 3$`d_b`$ 이하 간격으로 띠철근 또는 스터럽이 정착되는 철근을 수직으로 둘러싼 경우   0.8
 
 ④ 전체 <img src="../../assets/1267fee7aedde30997a0c9a52e747743230ba64fdee6ec56352921d420085c67.gif" alt="KCSC image">를 발휘하도록 정착을 특별히 요구하지 않는 단면에서 휨철근이 소요철근량 이상 배치된 경우                                                <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">
 
-다만, 상기 ②와 ③에서 첫 번째 띠철근 또는 스터럽은 갈고리의 구부러진 부분 바깥면부터 2<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이내에서 갈고리의 구부러진 부분을 둘러싸야 한다.
+다만, 상기 ②와 ③에서 첫 번째 띠철근 또는 스터럽은 갈고리의 구부러진 부분 바깥면부터 2$`d_b`$ 이내에서 갈고리의 구부러진 부분을 둘러싸야 한다.
 
 (4)갈고리는 압축을 받는 경우 철근정착에 유효하지 않은 것으로 보아야 한다.
 
-(5)부재의 불연속단에서 갈고리 철근의 양 측면과 상부 또는 하부의 피복 두께가 70mm 미만으로 표준갈고리에 의해 정착되는 경우에 전 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간에 3<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이하 간격으로 띠철근이나 스터럽으로 갈고리 철근을 둘러싸야 한다. 이때 첫 번째 띠철근 또는 스터럽은 갈고리의 구부러진 부분 바깥 면부터 2<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이내에서 갈고리의 구부러진 부분을 둘러싸야 한다. 이때 상기 (3)의 ②와 ③의 보정계수 0.8을 적용할 수 없다.
+(5)부재의 불연속단에서 갈고리 철근의 양 측면과 상부 또는 하부의 피복 두께가 70mm 미만으로 표준갈고리에 의해 정착되는 경우에 전 정착길이 <img src="../../assets/7e2d9a5a81cb1abd2e94f0836f8119470376922051d7fed12b2e71d0bd3cd606.gif" alt="KCSC image"> 구간에 3$`d_b`$ 이하 간격으로 띠철근이나 스터럽으로 갈고리 철근을 둘러싸야 한다. 이때 첫 번째 띠철근 또는 스터럽은 갈고리의 구부러진 부분 바깥 면부터 2$`d_b`$ 이내에서 갈고리의 구부러진 부분을 둘러싸야 한다. 이때 상기 (3)의 ②와 ③의 보정계수 0.8을 적용할 수 없다.
 
 (6)설계기준항복강도가 550MPa을 초과하는 철근을 사용하는 경우에는 상기 (3)의 ②와 ③의 보정계수 0.8을 적용할 수 없다.
 
 #### 4.1.6 확대머리 이형철근 및 기계적 인장 정착
 
-(1) 인장을 받는 확대머리 이형철근의 정착길이 <img src="../../assets/9021a265483aee3c30f3ce46d4c9c8ec16744a7b719a45a7ba52081d6ba1f279.gif" alt="KCSC image">는 정착 부위에 따라 다음 (2) 또는 (3)으로 구할 수 있다. 다만, 이렇게 구한 정착길이 <img src="../../assets/9021a265483aee3c30f3ce46d4c9c8ec16744a7b719a45a7ba52081d6ba1f279.gif" alt="KCSC image">는 항상 8<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 또한 150mm 이상이어야 한다. 또한 다음 조건을 만족해야 한다.
+(1) 인장을 받는 확대머리 이형철근의 정착길이 <img src="../../assets/9021a265483aee3c30f3ce46d4c9c8ec16744a7b719a45a7ba52081d6ba1f279.gif" alt="KCSC image">는 정착 부위에 따라 다음 (2) 또는 (3)으로 구할 수 있다. 다만, 이렇게 구한 정착길이 <img src="../../assets/9021a265483aee3c30f3ce46d4c9c8ec16744a7b719a45a7ba52081d6ba1f279.gif" alt="KCSC image">는 항상 8$`d_b`$ 또한 150mm 이상이어야 한다. 또한 다음 조건을 만족해야 한다.
 
 ① 확대머리의 순지압면적(<img src="../../assets/91bb6d51207656d1fd179c727bbf0258c8d38bb54a08d699b6f72fee1b3852d7.gif" alt="KCSC image">)은 4<img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> 이상이어야 한다.
 
@@ -304,15 +304,15 @@ $$
 
 식 (4.1-5)를 적용하기 위해서는 다음의 ①부터 ⑤까지 조건을 만족하여야 한다.
 
-① 철근 순피복두께는 1.35<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이상이어야 한다.
+① 철근 순피복두께는 1.35$`d_b`$ 이상이어야 한다.
 
-② 철근 순간격은 2<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이상이어야 한다.
+② 철근 순간격은 2$`d_b`$ 이상이어야 한다.
 
 ③ 확대머리의 뒷면이 횡보강철근 바깥 면부터 50mm 이내에 위치해야 한다.
 
 ④ 확대머리 이형철근이 정착된 접합부는 지진력저항시스템별로 요구되는 전단강도를 가져야 한다.
 
-⑤ <img src="../../assets/492a972746d32e51fd5a06dfeff0b4f34012d32195bcf217691e989cc6cb226f.gif" alt="KCSC image">인 경우는 KDS 14 20 54(4.3.2)에 따라 설계한다. 여기서, <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 확대머리 이형철근이 주철근으로 사용된 부재의 유효높이이다.
+⑤ <img src="../../assets/492a972746d32e51fd5a06dfeff0b4f34012d32195bcf217691e989cc6cb226f.gif" alt="KCSC image">인 경우는 KDS 14 20 54(4.3.2)에 따라 설계한다. 여기서, $`d`$는 확대머리 이형철근이 주철근으로 사용된 부재의 유효높이이다.
 
 (3) (2)외의 부위에 정착된 경우
 
@@ -322,9 +322,9 @@ $$
 
 단, 4.1.2(3)③에 따라 산정된 <img src="../../assets/6bf6f82ab9b98a15ea87c6926476e5e90550d84a1a3bc93bc07eedf852490ce4.gif" alt="KCSC image">값이 <img src="../../assets/7d4abdc6769c140901fcbbddf6eb565555327566fd6a2ee6f0d889b431751d0d.gif" alt="KCSC image"> 이상이어야 한다. 또한 식 (4.1-7)을 적용하기 위해서는 다음의 ①과 ② 조건을 만족하여야 한다.
 
-① 순피복두께는 2<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이상이어야 한다.
+① 순피복두께는 2$`d_b`$ 이상이어야 한다.
 
-② 철근 순간격은 4<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 이상이어야 한다.
+② 철근 순간격은 4$`d_b`$ 이상이어야 한다.
 
 (4) 압축력을 받는 경우에 확대머리의 영향을 고려할 수 없다.
 
@@ -386,7 +386,7 @@ $$
 
 (1)휨부재에서 최대 응력점과 경간 내에서 인장철근이 끝나거나 굽혀진 위험단면에서 철근의 정착에 대한 안전을 검토하여야 한다. 이때 4.4.2((3) 및 (4))의 규정도 만족하여야 한다.
 
-(2)휨철근은 휨모멘트를 저항하는 데 더 이상 철근을 요구하지 않는 점에서 부재의 유효깊이 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> 또는 12 <img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image"> 중 큰 값 이상으로 더 연장하여야 한다. 다만, 단순경간의 받침부와 캔틸레버의 자유단에서 이 규정은 적용되지 않는다.
+(2)휨철근은 휨모멘트를 저항하는 데 더 이상 철근을 요구하지 않는 점에서 부재의 유효깊이 $`d`$ 또는 12 $`d_b`$ 중 큰 값 이상으로 더 연장하여야 한다. 다만, 단순경간의 받침부와 캔틸레버의 자유단에서 이 규정은 적용되지 않는다.
 
 (3)연속철근은 구부러지거나 절단된 인장철근이 휨을 저항하는 데 더 이상 필요하지 않은 점에서 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image"> 이상의 묻힘길이를 확보하여야 한다.
 
@@ -396,11 +396,11 @@ $$
 
 (6)휨철근은 다음 조건 중 하나를 만족하지 않는 한 인장구역에서 절단할 수 없으며, 원칙적으로 전체 철근량의 50%를 초과하여 한 단면에서 절단할 수 없다.
 
-① 절단점에서 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 <img src="../../assets/a247f29ef2c7ec7b9cfcca363b4dd45d659a2e5917d4c51a3428aebaa7dbff7b.gif" alt="KCSC image">을 초과하지 않는 경우
+① 절단점에서 $`V_u`$가 <img src="../../assets/a247f29ef2c7ec7b9cfcca363b4dd45d659a2e5917d4c51a3428aebaa7dbff7b.gif" alt="KCSC image">을 초과하지 않는 경우
 
 ② 절단점에서 <img src="../../assets/fa7d02497d5b949a4415c679bf88844b398c619abebb5c9288bce55b17410333.gif" alt="KCSC image"> 이상의 구간까지 절단된 철근 또는 철선을 따라 전단과 비틀림에 대해 필요한 양을 초과하는 스터럽이 배치되어 있는 경우. 이때 초과되는 스터럽의 단면적 $`A_v`$는 <img src="../../assets/84f7ed94c7a2e5c1df802b3d6beba09a86fd9a285f5e210d4a80c47e4b6738e2.gif" alt="KCSC image"> 이상이어야 하고 간격 <img src="../../assets/03cdd80706f4bf3dd82e1082bd240b77967533c3abe5f2ea243f53d127b055df.gif" alt="KCSC image">는 <img src="../../assets/d46533aee77ec438a2a5e38068c25b4184e07ae8d924dcefca0d5cf4f046fbf3.gif" alt="KCSC image"> 이내이어야 한다.
 
-③ D35 이하의 철근이며, 연속철근이 절단점에서 휨모멘트에 필요한 철근량의 2배 이상 배치되어 있고, <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">가 <img src="../../assets/20c5c1ff4264e86d74a09486c87fb32f6074d8ea2c327ad60b01b2e73b774e35.gif" alt="KCSC image">을 초과하지 않는 경우
+③ D35 이하의 철근이며, 연속철근이 절단점에서 휨모멘트에 필요한 철근량의 2배 이상 배치되어 있고, $`V_u`$가 <img src="../../assets/20c5c1ff4264e86d74a09486c87fb32f6074d8ea2c327ad60b01b2e73b774e35.gif" alt="KCSC image">을 초과하지 않는 경우
 
 #### 4.4.2 정모멘트 철근의 정착
 
@@ -430,7 +430,7 @@ $$
 
 (2)부모멘트 철근은 4.1.1과 4.4.1(2)에 의한 소요묻힘길이를 경간 내에 확보하여야 한다.
 
-(3)받침부에서 부모멘트에 대해 배치된 전체 인장철근량의 1/3 이상은 변곡점을 지나 부재의 유효깊이 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">, <img src="../../assets/aa5f23bbbc660db2f0b667a44bdf8665152f9178763d9f960d0a45d0f3a22517.gif" alt="KCSC image"> 또는 순경간의 1/16 중 제일 큰 값 이상의 묻힘길이를 확보하여야 한다.
+(3)받침부에서 부모멘트에 대해 배치된 전체 인장철근량의 1/3 이상은 변곡점을 지나 부재의 유효깊이 $`d`$, <img src="../../assets/aa5f23bbbc660db2f0b667a44bdf8665152f9178763d9f960d0a45d0f3a22517.gif" alt="KCSC image"> 또는 순경간의 1/16 중 제일 큰 값 이상의 묻힘길이를 확보하여야 한다.
 
 (4)깊은보의 내부 받침부에서 부모멘트 철근은 인접경간의 부모멘트 철근과 연속되도록 설계하여야 한다.
 

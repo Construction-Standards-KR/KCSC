@@ -316,13 +316,13 @@ $$
 
 (1) 압축력 방향과 평행한 면 중에서 한 쪽 면에만 지지되어 있는 자유돌출판(비구속판요소)의 폭은 다음 값을 취하고, 그 치수는 표 4.2-2에 따른다.
 
-①  I, H형강 및 T형강 플랜지에 대한 폭 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 전체 플랜지폭 <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">의 반이다.
+①  I, H형강 및 T형강 플랜지에 대한 폭 $`b`$는 전체 플랜지폭 <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">의 반이다.
 
-② ㄱ형강의 다리, ㄷ형강 및 Z형강의 플랜지에 대한 폭 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 전체 공칭치수이다.
+② ㄱ형강의 다리, ㄷ형강 및 Z형강의 플랜지에 대한 폭 $`b`$는 전체 공칭치수이다.
 
-③ 플레이트에 대한 폭 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 자유단으로부터 연결재의 첫 번째 줄 혹은 용접선까지의 길이이다.
+③ 플레이트에 대한 폭 $`b`$는 자유단으로부터 연결재의 첫 번째 줄 혹은 용접선까지의 길이이다.
 
-④ T형강의 스템에 대한 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 단면의 전체 공칭높이로 한다.
+④ T형강의 스템에 대한 $`d`$는 단면의 전체 공칭높이로 한다.
 
 ###### 4.2.1.1.2 양연지지판(구속판요소)
 
@@ -332,11 +332,11 @@ $$
 
 ② 조립단면의 웨브에 대하여, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 인접한 연결재의 열간거리 또는 용접한 경우 플랜지 사이의 순간격이며, $`h_c`$는 도심으로부터 압축플랜지에서 제일 가까운 연결재열까지 거리 또는 용접한 경우 압축플랜지의 내측면까지 거리의 2배이다. <img src="../../assets/a3b598dc5952852517680c47123332b6be156213f408ef966912ee1e14d6a763.gif" alt="KCSC image">는 소성중립축으로부터 압축플랜지에서 제일 가까운 연결재 열까지 거리 또는 용접한 경우 압축플랜지의 내측면까지 거리의 2배이다.
 
-③ 조립단면에서 플랜지 또는 다이아프램 플레이트에 대하여, 폭 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 인접한 연결재의 열간거리 또는 용접선간의 거리이다.
+③ 조립단면에서 플랜지 또는 다이아프램 플레이트에 대하여, 폭 $`b`$는 인접한 연결재의 열간거리 또는 용접선간의 거리이다.
 
-④ 각형강관 단면의 플랜지에 대하여, 폭 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각 변의 내측 모서리 반경을 감한 웨브 사이의 순간격이다. 각형강관 단면의 웨브에 대하여, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 각 변의 내측 모서리 반경을 감한 플랜지 사이의 순간격이다. 만일 모서리 반경을 알 수 없으면 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">와 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 각 외측 치수에서 두께의 3배를 감한 값으로 취한다. 여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 설계벽두께이다. 여기서 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 전기저항용접 각형강관의 경우는 공칭벽두께의 0.93배, 서브머지드 아크용접 각형강관의 경우는 공칭벽두께를 사용한다.
+④ 각형강관 단면의 플랜지에 대하여, 폭 $`b`$는 각 변의 내측 모서리 반경을 감한 웨브 사이의 순간격이다. 각형강관 단면의 웨브에 대하여, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 각 변의 내측 모서리 반경을 감한 플랜지 사이의 순간격이다. 만일 모서리 반경을 알 수 없으면 $`b`$와 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">는 각 외측 치수에서 두께의 3배를 감한 값으로 취한다. 여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 설계벽두께이다. 여기서 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 전기저항용접 각형강관의 경우는 공칭벽두께의 0.93배, 서브머지드 아크용접 각형강관의 경우는 공칭벽두께를 사용한다.
 
-⑤ 유공커버플레이트의 경우, <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 인접한 연결재의 열간 수직거리이고 플레이트의 순단면적은 가장 넓은 구멍이 있는 곳에서 취한다.
+⑤ 유공커버플레이트의 경우, $`b`$는 인접한 연결재의 열간 수직거리이고 플레이트의 순단면적은 가장 넓은 구멍이 있는 곳에서 취한다.
 
 ###### 4.2.1.1.3 압축판요소의 폭두께비
 
@@ -410,7 +410,7 @@ $$
 
 #### 4.2.4 비세장판 단면을 가진 부재의 비틀림좌굴 및 휨비틀림좌굴에 대한 압축강도
 
-(1) 이 절은 비세장판 단면을 가지는 부재로서, 1축대칭 부재, 비대칭 부재, ＋형 또는 조립부재와 같은 2축대칭 부재, 비틀림에 대한 비지지길이가 휨좌굴에 대한 비지지길이를 초과하는 2축대칭 부재에 적용한다. 또한 <img src="../../assets/224136defd562fc0afdb47c553a1cb1d10f0fd07076057af82214b28ae7c511b.gif" alt="KCSC image">인 단일ㄱ형강 부재의 경우에도 적용된다. 여기서, <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 가장 긴 다리의 폭이며 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 두께이다.
+(1) 이 절은 비세장판 단면을 가지는 부재로서, 1축대칭 부재, 비대칭 부재, ＋형 또는 조립부재와 같은 2축대칭 부재, 비틀림에 대한 비지지길이가 휨좌굴에 대한 비지지길이를 초과하는 2축대칭 부재에 적용한다. 또한 <img src="../../assets/224136defd562fc0afdb47c553a1cb1d10f0fd07076057af82214b28ae7c511b.gif" alt="KCSC image">인 단일ㄱ형강 부재의 경우에도 적용된다. 여기서, $`b`$는 가장 긴 다리의 폭이며 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 두께이다.
 
 (2) 공칭압축강도 <img src="../../assets/33e750e2c264fd192fe70f8b99bf7fa5ec6aecf49fb4cc2881fda05a68b04778.gif" alt="KCSC image">은 비틀림좌굴과 휨비틀림좌굴에 대한 한계상태에 기초하여 다음과 같이 산정한다.
 
@@ -652,7 +652,7 @@ $$
 b_e = b \left(1 - c_1 \sqrt{\frac{F_{el}}{F_{cr}}}\right) \sqrt{\frac{F_{el}}{F_{cr}}} \tag{4.2-20}
 $$
 
-여기서, <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image"> : 부재의 폭(T형강의 경우 폭은 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">, 웨브에 대해서는 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">)
+여기서, $`b`$ : 부재의 폭(T형강의 경우 폭은 $`d`$, 웨브에 대해서는 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">)
 
 <img src="../../assets/277d27c5a8d675eeec28b0a34cba2409f3a51da2785328634195bcce47695c4c.gif" alt="KCSC image"> : 표 4.2-4로부터 계산된 유효폭 불완전 조정계수
 
@@ -1952,13 +1952,13 @@ $$
 
 (1) 응력 <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">는 고려 대상 플랜지가 있는 비지지길이 구간에서 발생하는 횡방향 휨응력을 제외한 플랜지 압축응력 중 가장 큰 값으로 한다.
 
-(2) 휨모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 비지지길이 구간 내에 작용하는 주축에 대한 휨모멘트 값 중 가장 큰 값으로 한다.
+(2) 휨모멘트 $`M_u`$는 비지지길이 구간 내에 작용하는 주축에 대한 휨모멘트 값 중 가장 큰 값으로 한다.
 
 (3) 응력 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">은 고려 대상 플랜지가 있는 비지지길이 구간에서 작용하는 횡방향 휨에 의한 응력 중 가장 큰 값으로 한다.
 
-휨강도가 항복, 플랜지 국부좌굴 또는 웨브 휨좌굴에 지배되는 경우에는, <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">, <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">와 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">은 고려 중인 단면에 해당되는 값으로 한다.
+휨강도가 항복, 플랜지 국부좌굴 또는 웨브 휨좌굴에 지배되는 경우에는, <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">, $`M_u`$와 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">은 고려 중인 단면에 해당되는 값으로 한다.
 
-<img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">, <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">와 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">의 값은 계수하중으로 구하고, 모든 강도식의 부호는 양으로 한다.
+<img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">, $`M_u`$와 <img src="../../assets/f90f1fbea3fa298547beedf84eb9e5e2c15d61ee6fbd34e9c630ec254fcb248b.gif" alt="KCSC image">의 값은 계수하중으로 구하고, 모든 강도식의 부호는 양으로 한다.
 
 연속적으로 횡지지된 플랜지의 횡방향 휨응력은 0으로 한다. 불연속적으로 횡지지된 플랜지의 횡방향 휨응력은 구조해석으로 구해야 하고 다음을 만족해야 한다.
 
@@ -3504,7 +3504,7 @@ $$
 
 (1) 일반사항
 
-이론적인 덮개판의 끝단은 설계하중에 의한 휨모멘트 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image"> 또는 휨응력 <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">가 플랜지의 설계휨강도와 같은 단면위치로 결정해야 한다. 덮개판은 이론적인 덮개판의 끝단보다 다음 조건들을 만족하도록 연장해야 한다.
+이론적인 덮개판의 끝단은 설계하중에 의한 휨모멘트 $`M_u`$ 또는 휨응력 <img src="../../assets/e1808a3185b96c8f9e69227291a9b3071957e8660638f26c678b755a2f43c765.gif" alt="KCSC image">가 플랜지의 설계휨강도와 같은 단면위치로 결정해야 한다. 덮개판은 이론적인 덮개판의 끝단보다 다음 조건들을 만족하도록 연장해야 한다.
 
 ①  실제 덮개판의 끝단은 KDS 14 31 20(4.2)에 규정된 피로조건의 응력범위 내에 있어야 한다.
 
@@ -4052,7 +4052,7 @@ $$
 
 <img src="../../assets/6547c607a20d0972db78ebcf3e73e92164542b806c8f52621560d2b5206b0288.gif" alt="KCSC image"> : 연직축에 대한 웨브의 경사각 (ﾟ)
 
-(2) 모든 단일 박스단면, 곡선교 단면, 그리고 4.3.3.2.2.3의 요구조건을 만족시키지 않거나 또는 4.3.3.2.1.1의 규정에 따라 플랜지 전체폭이 유효하지 않는 다중 박스단면교인 경우, <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">는 휨전단과 순수비틀림전단의 합으로 구해야 한다.
+(2) 모든 단일 박스단면, 곡선교 단면, 그리고 4.3.3.2.2.3의 요구조건을 만족시키지 않거나 또는 4.3.3.2.1.1의 규정에 따라 플랜지 전체폭이 유효하지 않는 다중 박스단면교인 경우, $`V_u`$는 휨전단과 순수비틀림전단의 합으로 구해야 한다.
 
 (3) 식 (4.3-182)를 검토할 때, 박스플랜지의 <img src="../../assets/8a9c22e320a5bd4f8999acc1b9cf9a8c74973bc68a022f0a34f08bbc1b20c168.gif" alt="KCSC image"> 또는 <img src="../../assets/193974bdba970f54cf9c1044cdf45681d2bed33d06907a911824b954124ffbaa.gif" alt="KCSC image">는 웨브 사이의 유효플랜지폭의 1/2로 한다. 이 때, 유효플랜지폭은 4.3.3.2.1.1의 규정으로 구하며 그 값은 18<img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서, <img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">는 박스플랜지의 두께이다.
 
@@ -4608,7 +4608,7 @@ $$
 
 ##### 4.4.3.2 비틀림, 전단, 휨, 축력을 동시에 받는 강관
 
-(1) 소요비틀림강도 <img src="../../assets/ec91abb16c77d62e2c0c74aa310c126984520bed262499bd0fa7a0179550cb3f.gif" alt="KCSC image">가 설계비틀림강도 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20% 이하이면 강관에 대한 비틀림, 전단, 휨 또는/과 축력의 상관관계는 4.4.1의 규정에 따라 산정하고 비틀림 효과는 무시한다. <img src="../../assets/ec91abb16c77d62e2c0c74aa310c126984520bed262499bd0fa7a0179550cb3f.gif" alt="KCSC image">가 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20%를 초과하면 비틀림, 전단, 휨 또는/과 축력의 상관관계는 다음의 식에 따라 제한한다.
+(1) 소요비틀림강도 $`T_u`$가 설계비틀림강도 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20% 이하이면 강관에 대한 비틀림, 전단, 휨 또는/과 축력의 상관관계는 4.4.1의 규정에 따라 산정하고 비틀림 효과는 무시한다. $`T_u`$가 <img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">의 20%를 초과하면 비틀림, 전단, 휨 또는/과 축력의 상관관계는 다음의 식에 따라 제한한다.
 
 $$
 \left(\frac{P_u}{P_r} + \frac{M_u}{M_r}\right) + \left(\frac{V_u}{V_r} + \frac{T_u}{T_r}\right)^2 \le 1.0 \tag{4.4-11}
@@ -5186,7 +5186,7 @@ $$
 
 (2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 <img src="../../assets/e2ad1d2d629270efb5058b5ceb125c77636828930977da50a868e7e2321ac731.gif" alt="KCSC image">(<img src="../../assets/d898bb0c3d361b3c971e6ec7188460680bab8328dcde46c890ad169561791f7b.gif" alt="KCSC image">)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
 
-(3) 아치단면의 곡률반경 $`R`$과 등가곡률반경 <img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">에 따라 설계좌굴강도 <img src="../../assets/603bed44c35399f5f8c661ed963344a0b2a3e793bdf96ab17d47f1bc25cef477.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(3) 아치단면의 곡률반경 $`R`$과 등가곡률반경 <img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">에 따라 설계좌굴강도 $`f_b`$는 다음과 같이 산정한다.
 
 ①  <img src="../../assets/25793ce87f60578d0cf32a6180b5ec59516504347b484180293c25bd4a629983.gif" alt="KCSC image">인 경우
 
@@ -5968,7 +5968,7 @@ $$
 
 비합성단면의 소성모멘트는 합성단면에 대한 표 B.1-1 및 표 B.1-2의 식에서 콘크리트 바닥판과 종방향 보강철근에 관한 항을 제거하고 계산해야 한다.
 
-<img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">계산식에서 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">는 요소단면력과 소성중립축 간의 거리이다. 요소단면력은 (a)플랜지와 콘크리트 바닥판의 중심점, (b)웨브의 중앙점, (c)철근의 중심에 작용한다. 모든 요소단면력, 치수 및 거리는 양의 값을 취해야 한다. 소성중립축의 위치와 소성모멘트는 표 B.1-1 및 표 B.1-2에 주어진 순서에 따라 검토해야 한다.
+<img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">계산식에서 $`d`$는 요소단면력과 소성중립축 간의 거리이다. 요소단면력은 (a)플랜지와 콘크리트 바닥판의 중심점, (b)웨브의 중앙점, (c)철근의 중심에 작용한다. 모든 요소단면력, 치수 및 거리는 양의 값을 취해야 한다. 소성중립축의 위치와 소성모멘트는 표 B.1-1 및 표 B.1-2에 주어진 순서에 따라 검토해야 한다.
 
 <table><caption>표 B.1-1 정모멘트단면에 대한 <img src="../../assets/3dc73fc84b19401be45733ae7df25def01a89005a17c32c4a0cc9dbe7a8794e5.gif" alt="KCSC image">와 <img src="../../assets/4912d4d3038c2822f659ae5e97b743d242a03e35514679e80a6d74f8a0a1030f.gif" alt="KCSC image"></caption><tbody><tr> <td> 경우 </td> <td> 소성중립축 </td> <td> 조건 </td> <td> <img src="../../assets/503f20e88e5d50563aad6827ae60cc276806cf36e2a54d71e7711d68ca239431.gif" alt="KCSC image">와 <img src="../../assets/c94832b3cbe156f2afa717905c8955f035eadf64b7e85ddffb81a69b7f03948c.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅰ </td> <td> 웨브 </td> <td> <img src="../../assets/fbb6445b7ebf25d639f236d26ba84e3db2426ba998cbc86d8a61eecad038476d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e63054daae64a19f6d184adbe184c2da7d72b17705cf4bebf2a336ade5c185b0.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅱ </td> <td> 상부플랜지 </td> <td> <img src="../../assets/66bd5e2790baad6c95d3d3276ca5b9551a8f5ec4eb224819594143d08db45199.gif" alt="KCSC image"> </td> <td> <img src="../../assets/91a7eb75d1d33fc8b2948874a77af315e4427f3beaf6da4e991e9f537fa60724.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅲ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/6eab96fe64f7efbdbf7b6451e068fd9fe393ded8c5e02285d51002e243e88a65.gif" alt="KCSC image"> </td> <td> <img src="../../assets/aaf7134d9997aea0b57fd732dff27f6d6fb71b6ac8c4c3ebdf7303084646bd78.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅳ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/4d6c1f85ceeb4579a3a9b7e00a81cfd04b30de75a7dd802ac7aaf8fa591c1b6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/64564c71fd2deca552d27a9eaa555819a3f74937d5a5b102b4db7d146499e5b8.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅴ </td> <td> 콘크리트 바닥판 (<img src="../../assets/3632e0c8494abf643f5adec99a443f1e1074588c2ffaadf21613351c45d624bb.gif" alt="KCSC image"> 위, <img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 아래부분) </td> <td> <img src="../../assets/cb58df8fbb4a3479a317a6743fbf4705377342c28e38a8243e862930fecbb968.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e9a34bd2c9383c1fb6d492bb044eb118f65525100157516a5f410c805f00aeb6.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅵ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 부분) </td> <td> <img src="../../assets/cc3b7ffd7b89a17f231e5d1c0f66a66ae10d9707ba1b2d714d1601bf74b3552b.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f2e33c38390951c45b7ce4261e8dcd324cf88654a763f9b75951cc0e0295a494.gif" alt="KCSC image"> </td></tr><tr> <td> Ⅶ </td> <td> 콘크리트 바닥판 (<img src="../../assets/5dcd3c832915b4d4e71fce53e018b28735026858ad370676f6c70361b6dc1235.gif" alt="KCSC image"> 윗부분) </td> <td> <img src="../../assets/5753cdd17311dfe2f41d629800f95cdb98246b15038dd961f9b959624c6ebad9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8afb0215afb264dfb292ce6a4cb9500577bcc44bd4ff75945439e015938a4d81.gif" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -6218,7 +6218,7 @@ $$
 
 여기서,  <img src="../../assets/f9bf062c61e1d3d43aa51463f85d5a89a50316301afff70e902fd6cc9507a374.gif" alt="KCSC image"> : 집중하중에 대한 공칭저항강도 (N)
 
-● 내측 지점 반력과 부재 단부로부터 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">보다 먼 거리 떨어진 위치에서 집중하중을 받는 경우
+● 내측 지점 반력과 부재 단부로부터 $`d`$보다 먼 거리 떨어진 위치에서 집중하중을 받는 경우
 
 $$
 R_n = (5k + N)F_{yw}t_w \tag{B.5.2-2}

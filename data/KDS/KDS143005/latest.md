@@ -354,7 +354,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">          :       지진하중
 
-● <img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">        :       강재의 탄성계수(MPa)
+● $`E_s`$        :       강재의 탄성계수(MPa)
 
 ● $`F_a`$         :       널말뚝의 허용휨응력 (MPa)
 
@@ -394,7 +394,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/0fcecd215978c9b030cfc4a74728c65cb0624de4358814b2410e27d8cb945c85.gif" alt="KCSC image">      :       이음점에서 웨브의 높이 중앙에 작용하는 수평합력(N)
 
-● <img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">          :       휨에 대한 단면2차모멘트(mm4)
+● $`I`$          :       휨에 대한 단면2차모멘트(mm4)
 
 ● <img src="../../assets/5aaa07fcb026f27149a7c2fad13944563f50b0a9dbae5ccd524c3fa7944e5d8b.gif" alt="KCSC image">          :       유효단면 2차 모멘트(mm4)
 
@@ -460,7 +460,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/8f6b3384e8ba8382c6aae25bb7bb84221493a0a024eca15f2571b1e248c76f2f.gif" alt="KCSC image">         :       전단지연에 의한 감소계수
 
-● <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image">         :       부재의 단위길이당의 체적; 설계풍속
+● $`V`$         :       부재의 단위길이당의 체적; 설계풍속
 
 ● <img src="../../assets/d0699d7f40c401a0eb4137dd33c3030c5cfa6865bb64089c6799ce66b652cabb.gif" alt="KCSC image">        :       기둥의 전단력 (N)
 
@@ -472,7 +472,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`W`$         :       풍하중
 
-● <img src="../../assets/cfc060fc5060455c392ba5d3d899503e27a90012096a075fd9ba091e37c360f8.gif" alt="KCSC image">         :       보강재의 항복강도에 대한 복부판의 항복강도의 비
+● $`V`$         :       보강재의 항복강도에 대한 복부판의 항복강도의 비
 
 ● $`a`$         :       수직 보강재 사이의 거리
 
@@ -486,7 +486,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/769086dbf6186db7eeadd72cdb4b2a4e55271b1815a9a1cb00242fe27d873139.gif" alt="KCSC image">          :       압축측 주근 중심으로부터 측정한 압축측 콘크리트 면까지의 거리와 인장측 주근 중심으로부터 측정한 인장측 콘크리트 면까지 거리의 평균값 (mm)
 
-● <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">         :       파스너 구멍의 직경(mm) 또는 강재 단면의 높이 (mm)
+● $`d`$         :       파스너 구멍의 직경(mm) 또는 강재 단면의 높이 (mm)
 
 ● <img src="../../assets/3c548583370f943375b5f6ae172eb31a309205dfc0ab316ced1b4be7e99ba20d.gif" alt="KCSC image">         :       필렛부분을 공제한 복부판의 순 높이(mm)
 
@@ -496,13 +496,13 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/64b576327474a59f8d87ee2a36db8f4a7dc1d3612d471bed376890a03c139c62.gif" alt="KCSC image">         :       작용하는 축방향 응력의 절댓값 (MPa)
 
-● <img src="../../assets/603bed44c35399f5f8c661ed963344a0b2a3e793bdf96ab17d47f1bc25cef477.gif" alt="KCSC image">         :       작용하는 휨응력의 절댓값 (MPa)
+● $`f_b`$         :       작용하는 휨응력의 절댓값 (MPa)
 
 ● <img src="../../assets/bdc99a7c85b2cd828fcac09d1edc8f80c359a5cf4a17d984b904b998c91a9c6d.gif" alt="KCSC image">         :       비지지구간에서 단면 최대 휨응력 (MPa)
 
 ● <img src="../../assets/7122e0b5c7b9a0b9aee8295f85be9abd6a236bd21658bfb21e55c3300b8c4173.gif" alt="KCSC image">       :       비지지구간에서 단면 최소 압축응력 (MPa)
 
-● <img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">       :       콘크리트의 설계기준 압축강도(MPa)
+● $`f_{ck}`$       :       콘크리트의 설계기준 압축강도(MPa)
 
 ● <img src="../../assets/ed9bfa2ed0371f1b85baa4267f297ee1121d38caf3aca4e18dca5d7b1123618c.gif" alt="KCSC image">         :       정수압에 의한 후프응력 (MPa) 또는 작용하는 후프압축응력의 절댓값 (MPa)
 

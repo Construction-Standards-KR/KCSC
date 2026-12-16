@@ -208,7 +208,7 @@ $$
 \frac{G_a G_b \left( \frac{\pi}{K} \right)^2 - 36}{6(G_a + G_b)} = \frac{\frac{\pi}{K}}{\tan(\pi / K)} \tag{4.3-2}
 $$
 
-여기서, 아래첨자 $`a`$ 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
+여기서, 아래첨자 $`a`$ 및 $`b`$는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
 
 $$
 G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.3-3}
@@ -220,7 +220,7 @@ $$
 
 <img src="../../assets/64132ffe8a0375e9cd4f3e68522b5f6d47d04b5602efde29c57d7bf6dc2d0458.gif" alt="KCSC image"> : 기둥의 비지지길이(mm4)
 
-<img src="../../assets/e2c0bed5608ca1cb28d3accdf50b879b4699b14b18df8e4c5a3324f87f22d575.gif" alt="KCSC image"> : 들보 혹은 다른 구속 부재의 단면2차모멘트(mm4)
+$`I_a`$ : 들보 혹은 다른 구속 부재의 단면2차모멘트(mm4)
 
 <img src="../../assets/aa0d6269e560e62284aeb384f5f3132c60686d3ede3ca5a8e7834b067745ad9a.gif" alt="KCSC image"> : 들보 혹은 다른 구속 부재의 지지점 간의 거리 (mm)
 

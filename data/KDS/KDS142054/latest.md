@@ -122,7 +122,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ∙<img src="../../assets/681206867907e004c118bba1a098a08cfa67577cd9b01682e550106e2aa870c4.gif" alt="KCSC image"> : 앵커 그룹에 작용하는 전단력의 편심. 전단력의 작용 위치부터 전단력에 저항하는 앵커 그룹 도심까지 거리, mm:다만 <img src="../../assets/681206867907e004c118bba1a098a08cfa67577cd9b01682e550106e2aa870c4.gif" alt="KCSC image">은 항상 양(＋) 값임.
 
-∙<img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image"> : 콘크리트의 설계기준압축강도, MPa
+∙$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
 ∙<img src="../../assets/9be4b9f7e2f0ded5a55289ba9513899a39ed4b384fbd78d67fc0a0fb937dceb7.gif" alt="KCSC image"> : 앵커 강재의 설계기준인장강도, MPa
 
@@ -371,7 +371,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 여기서, <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">는 KDS 14 20 10(4.4)에서 규정한 경량콘크리트계수이다. 해당 시험방법에 따른 평가시험으로 산정된 <img src="../../assets/6a93f65c8d9aba7cbf33b1cdfab11547068078c8081caf890ef0f976b9b3f655.gif" alt="KCSC image">를 사용할 수 있다.
 
-(7) 이 기준에서 계산 용도로 사용하는 콘크리트 설계기준압축강도 <img src="../../assets/f1937abb611de99908ea9b9cb19432666decd06d3a9c86e3a981ab1e9833888a.gif" alt="KCSC image">는 선설치앵커의 경우 70MPa, 후설치앵커의 경우 55MPa을 초과할 수 없다. 후설치앵커를 사용할 때 콘크리트 설계기준압축강도가 55MPa을 초과하는 경우 시험으로 검증하여야 한다.
+(7) 이 기준에서 계산 용도로 사용하는 콘크리트 설계기준압축강도 $`f_{ck}`$는 선설치앵커의 경우 70MPa, 후설치앵커의 경우 55MPa을 초과할 수 없다. 후설치앵커를 사용할 때 콘크리트 설계기준압축강도가 55MPa을 초과하는 경우 시험으로 검증하여야 한다.
 
 ### 4.2 앵커 강도에 관한 일반 규정
 

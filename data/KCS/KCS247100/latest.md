@@ -410,7 +410,7 @@ $$
 
 가. 소선 또는 연선을 구성하는 소선에 대하여 시험편을 표 2.6-1에 규정한 지름을 가진 중심쇠의 주위에 6회 이상 밀착하여 감는다. 감는 속도는 분당 15회 이내에서 일정하게 유지한다. 이때 도금층을 손가락으로 가볍게 비벼서 도금층에 균열과 박리가 발생하여서는 안 된다.
 
-<table><caption>표 2.6-1  도금부착성시험을 위한 중심쇠의 지름</caption><tbody><tr> <td> 소선의 공칭 지름 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">(mm) </td> <td> 중심쇠의 지름(mm) </td></tr><tr> <td> &lt;4 </td> <td> 4<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> </td></tr><tr> <td> ≥4 </td> <td> 5<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 2.6-1  도금부착성시험을 위한 중심쇠의 지름</caption><tbody><tr> <td> 소선의 공칭 지름 <code>d</code>(mm) </td> <td> 중심쇠의 지름(mm) </td></tr><tr> <td> &lt;4 </td> <td> 4<code>d</code> </td></tr><tr> <td> ≥4 </td> <td> 5<code>d</code> </td></tr></tbody></table>
 
 #### 2.6.3 행어용 로프의 도금
 

@@ -102,7 +102,7 @@ $`A_v`$  ：길이방향철근에 직교하는 전단보강근의 면적(mm2)
 
 <img src="../../assets/820c6b11b267c80d5d5068c08ed847a5eda4347e8c4954c4c2dd9f9e0a3cf15c.gif" alt="KCSC image"> ：휨부재의 압축철근의 유효단면적(mm2)
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">   ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
+$`b`$   ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
 <img src="../../assets/64324907972d7544070d515613701a1984258efa2ef76f5c0b4e9de392c9999f.gif" alt="KCSC image"> ：앵커볼트의 공칭전단력(N)
 
@@ -122,15 +122,15 @@ $`A_v`$  ：길이방향철근에 직교하는 전단보강근의 면적(mm2)
 
 <img src="../../assets/5c799dd9ed745d6326c6a20844a4d1fb62d33ee088d3652ab3a34d9e30506846.gif" alt="KCSC image">   ：T형이나 I형 단면의 복부의 폭(mm)
 
-<img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">   ：중립축에서 부재연단까지의 거리(mm)
+$`c`$   ：중립축에서 부재연단까지의 거리(mm)
 
 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">  ：공칭전단강도계수
 
 $`D`$   ：고정하중 또는 고정하중으로 발생하는 부재의 응력
 
-<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">   ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
+$`d`$   ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
 
-<img src="../../assets/63ab6bcceba2b654ee616bc8064758b58c40e4be7abed1c7fc326dc8ee135640.gif" alt="KCSC image">   ：철근직경(mm)
+$`d_b`$   ：철근직경(mm)
 
 <img src="../../assets/2e453fdc30746603a9d28431880de8a8f8be85a999f5d5fc37e7fde2bbfc4e17.gif" alt="KCSC image">  ：접합부를 관통하거나 묻히는 가장 큰 보의 길이방향철근의 직경(mm)
 
@@ -144,7 +144,7 @@ $`D`$   ：고정하중 또는 고정하중으로 발생하는 부재의 응력
 
 <img src="../../assets/a722c0e4bea1cc14089b5c7e591ca4c7f310d64375854c5794fed75431165a9c.gif" alt="KCSC image"> ：압축최대변형률
 
-<img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">  ：철근의 탄성계수(MPa)
+$`E_s`$  ：철근의 탄성계수(MPa)
 
 $`F`$   ：액체의 압력이나 무게 때문에 발생하는 하중이나 관계된 모멘트와 힘
 
@@ -196,7 +196,7 @@ $`h_c`$  ：구속철근의 중심과 중심 거리로 측정한 충전된 중�
 
 <img src="../../assets/517969bfe404705e8f3de1afbf08aa286afe1185961dbb42cc908a9638bf80ff.gif" alt="KCSC image">  ：벽이나 기둥의 유효높이(mm)
 
-<img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">    ：단면 중립축에서의 단면2차모멘트(mm4)
+$`I`$    ：단면 중립축에서의 단면2차모멘트(mm4)
 
 <img src="../../assets/70a47d970ab052149926397d66a17205b3b9cb107226e6d9ee255ed50741bbc4.gif" alt="KCSC image">   ：유효단면2차모멘트(mm4)
 
@@ -236,7 +236,7 @@ $`L`$   ：활하중 또는 활하중으로 발생하는 부재응력
 
 <img src="../../assets/12fbd3bf0165ea7b0da7dbbaec2f62b5160f1b372ae16d9c1b56c7cb9941307a.gif" alt="KCSC image"> ：패널중간높이에서 <img src="../../assets/4a285b83e62a4ebbde475407135ac7ef21072a3005ec6f090e4473e23f013094.gif" alt="KCSC image">-<img src="../../assets/80de45f4cac130154dd357ec31926b2822137242d7c7c14db991244c4748dca0.gif" alt="KCSC image"> 효과를 고려한 사용모멘트(N·mm)
 
-<img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">   ：계수모멘트(N·mm)
+$`M_u`$   ：계수모멘트(N·mm)
 
 $`n`$   ：탄성계수비<img src="../../assets/f9a1513be457fd763506f037af0e03a6e7e87b3d13b36c77658e2502dff8f045.gif" alt="KCSC image">
 
@@ -286,7 +286,7 @@ $`T`$   ：온도, 크리프, 수축, 정착의 효과
 
 <img src="../../assets/d4876546b577618f6ade079e1968ffb3e26956ec21d2774331bb3d9cf6a9de14.gif" alt="KCSC image">    ：전단보강근의 공칭전단강도(N)
 
-<img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">  ：조적조의 소요전단강도(N)
+$`V_u`$  ：조적조의 소요전단강도(N)
 
 $`W`$   ：풍하중 또는 이와 관련된 내부모멘트나 힘
 

@@ -882,7 +882,7 @@ $`a`$   = 짧은 지간의 길이(mm); 복부판 각면의 플랜지폭과 지�
 
 $`B`$   = 보의 간격 혹은 변곡점 간의 거리(mm) (4.6.7.4)
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">   = 긴 지간의 길이(mm); 보의 폭(mm); 평판요소의 폭(mm); 복부판 어느 한쪽으로의 플랜지 폭(mm); (4.6.2.6) (4.6.3.1) (4.6.7.2)
+$`b`$   = 긴 지간의 길이(mm); 보의 폭(mm); 평판요소의 폭(mm); 복부판 어느 한쪽으로의 플랜지 폭(mm); (4.6.2.6) (4.6.3.1) (4.6.7.2)
 
 <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">  = 특별한 지점단면의 플랜지 유효폭(mm) (4.6.7.2)
 
@@ -898,7 +898,7 @@ $`C`$   = 강성도 변수 (4.6.3.1)
 
 $`D`$  = 차로 당의 분포 폭(mm); 복부의 깊이(m)(4.6.3.1)
 
-<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">   = 세로보 및 보의 높이(mm); 부재의 높이(mm) (4.6.3.1)
+$`d`$   = 세로보 및 보의 높이(mm); 부재의 높이(mm) (4.6.3.1)
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">  =외부거더의 중심선과 차량방호책 또는 연석의 내측단부까지의 거리(mm) (4.6.3.1)
 
@@ -916,11 +916,11 @@ $`D`$  = 차로 당의 분포 폭(mm); 복부의 깊이(m)(4.6.3.1)
 
 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">   = 분배계수; 중력가속도(m/s2) (4.6.3.1)
 
-<img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">   = 단면 2차 모멘트(mm4) (4.5.3.3.(2)) (4.6.3.1)
+$`I`$   = 단면 2차 모멘트(mm4) (4.5.3.3.(2)) (4.6.3.1)
 
 <img src="../../assets/8c15781563624fa0a9db7a0c06b426bb35471d2d3d1a329fa35a9629adff3375.gif" alt="KCSC image">   = 기둥의 단면 2차 모멘트(mm4) (4.6.6)
 
-<img src="../../assets/e2c0bed5608ca1cb28d3accdf50b879b4699b14b18df8e4c5a3324f87f22d575.gif" alt="KCSC image">   = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4) (4.6.6)
+$`I_a`$   = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4) (4.6.6)
 
 <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">   = 극관성모멘트(mm4) (4.6.3.1)
 
@@ -952,7 +952,7 @@ $`L`$   =바닥판 지간장(m); 종방향 단부보 지간(m); 보의 지간장
 
 <img src="../../assets/2c32121b9f77446be5d5fbd28c160871626890e2efe410d822afabbfdf6295fc.gif" alt="KCSC image">  = 주철근이 차량방향에 직각인 경우 바닥판의 폭 1m에 대한 교축직각방향 활하중 모멘트(kN․m) (4.6.2.4(1))
 
-<img src="../../assets/2795f148bdbae985b35432b3329e255e5598a65591e17e0e44e4bc763b82c18c.gif" alt="KCSC image">  = 주철근이 차량방향에 평행인 경우 단순 바닥판의 폭 1m에 대한교축방향 활하중 모멘트(kN․m) (4.6.2.4(2))
+$`M_i`$  = 주철근이 차량방향에 평행인 경우 단순 바닥판의 폭 1m에 대한교축방향 활하중 모멘트(kN․m) (4.6.2.4(2))
 
 <img src="../../assets/e889495d409d0383f879cf0827f6a2dbadeb199d2093d1aeb1791ccd922fc88e.gif" alt="KCSC image"> =큰 횡방향 변위를 발생시키지 않는, 중력으로 인한 압축부재에서의 작은 단모멘트. 모멘트가 단일 곡률로 휘는 경우는 양, 이중 곡률로 휘는 경우는 음이 된다.
 
@@ -1142,7 +1142,7 @@ $$
 
 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> = 탄성계수(MPa)
 
-<img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image"> = 고려하고 있는 축에 대한 단면 2차 모멘트(mm4)
+$`I`$ = 고려하고 있는 축에 대한 단면 2차 모멘트(mm4)
 
 ③ 콘크리트 압축부재의 경우는 , KDS 24 14 21(1.4.6)의 규정도 적용된다.
 
@@ -1470,7 +1470,7 @@ C/L은 바닥판 지간(L)에 대한 캔틸레버 바닥판 길이(C)의 비율�
 
 $`a`$ = 짧은 지간의 길이
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image"> = 긴 지간의 길이
+$`b`$ = 긴 지간의 길이
 
 (2) 바닥판의 길이가 바닥판의 폭의 1.5배 이상일 경우, 전체 하중을 횡방향 철근이 받는다고 산정할 수 있다.
 
@@ -1564,11 +1564,11 @@ $`L`$= 종방향 단부보의 지간(m)
 
 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">  = 세로보, 보 및 거더의 단면적(mm2)
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">  = 보의 폭(mm)
+$`b`$  = 보의 폭(mm)
 
 $`C`$  = 강성도 변수
 
-<img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">  = 세로보 및 보의 높이(mm)
+$`d`$  = 세로보 및 보의 높이(mm)
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> = 외측거더의 중심선과 차량 방호벽 또는 연석의 내측단부까지의 거리(mm)
 
@@ -1624,17 +1624,17 @@ $$
 
 <img src="../../assets/83e6f7e36a20d27f007ff40b1a9fe0d4ce4b655f3127f5092776c482f4361ef9.gif" alt="KCSC image">= 바닥판재료의 탄성계수
 
-<img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">  = 보의 단면 2차 모멘트(mm4)
+$`I`$  = 보의 단면 2차 모멘트(mm4)
 
 <img src="../../assets/34ea467727dc97f9b2140ee5993ba84178d8e4563aeca6bf83abf61798b12bfc.gif" alt="KCSC image">= 보의 중심과 바닥판의 중심 사이의 거리(mm)
 
-(14) 식 4.6.12에서 상수 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">와 <img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">는 비합성단면의 값을 사용한다.
+(14) 식 4.6.12에서 상수 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">와 $`I`$는 비합성단면의 값을 사용한다.
 
 (15) 4.6.3.2와 4.6.3.3의 표에 나타난 교량 형식은 표 4.6.3에 보인 바와 같고, 이러한 형식의 교량에 대하여는 이 규정의 근사적인 방법을 적용할 수 있다.
 
 (16) 2.5.2.7(1)에서 허용된 경우를 제외하고, 근사적 혹은 정밀 해석방법에 관계없이 다중보로 이루어진 교량의 외측거더들은 내측거더보다 저항성이 떨어져서는 안 된다.
 
-(17) 표 4.6-3에서 단면유형 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">ʼ로 표기된 현장타설 콘크리트 다중박스거더에 대해 4.6.3.2와 4.6.3.3에 있는 분배계수는 복부판, 외측 복부판의 내민부분, 시공중인 복부판과 인접복부판 사이의 플랜지 절반으로 구성되는 전형적인 형상에 적용되어야 한다.
+(17) 표 4.6-3에서 단면유형 $`d`$ʼ로 표기된 현장타설 콘크리트 다중박스거더에 대해 4.6.3.2와 4.6.3.3에 있는 분배계수는 복부판, 외측 복부판의 내민부분, 시공중인 복부판과 인접복부판 사이의 플랜지 절반으로 구성되는 전형적인 형상에 적용되어야 한다.
 
 (18) 발주자의 동의하에, 표 4.6-4에서 제공하는 간이값을 사용할 수 있다.
 
@@ -1700,7 +1700,7 @@ $$
 
 ② 기본설계에서는 <img src="../../assets/587bb5c1f049dda4681ee7ac4b282e602b3e32b0dcaeacb56eb2a306d5a67f3f.gif" alt="KCSC image"> 항을 1.0으로 취할 수 있다.
 
-③ 다중보 바닥판에 사용되는 콘크리트 박스거더에 대해서 <img src="../../assets/0a28a75ba42d32cc2667e13d8b27b501ac9416808a1d4519196c31a89f6f39bd.gif" alt="KCSC image">값이나 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">값이 표 4.6-8의 적용범위를 벗어날 경우, 전단력에 대한 분배계수를 모멘트에 대한 경우와 동일하게 취급할 수 있다.
+③ 다중보 바닥판에 사용되는 콘크리트 박스거더에 대해서 $`I`$값이나 <img src="../../assets/9ad637b4faf73468ed72d2c244fb74eb02be3153ea2e2a7f6b92770c06cc1ccf.gif" alt="KCSC image">값이 표 4.6-8의 적용범위를 벗어날 경우, 전단력에 대한 분배계수를 모멘트에 대한 경우와 동일하게 취급할 수 있다.
 
 <table><caption>표 4.6-8 내측거더에서 전단력 계산을 위한 차로당 활하중 분배</caption><tbody><tr> <td> 상부구조의 형태 </td> <td> 표 4.6.3의 적용단면 </td> <td> 한개 재하차로 </td> <td> 두개 이상 재하차로 </td> <td> 적용 범위 </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판을 지지하는 강재거더 또는 T형 및 더블 T형 단면 콘크리트 거더 </td> <td rowspan="2"> a, e, k 그리고 일체로 거동하게 서로 경우 i, j 적용 </td> <td>  <img src="../../assets/10b047eb1ced5600636929b2fbd8d66d32e018a00ee99b0cfd2757378d72de67.gif" alt="KCSC image"> </td> <td> <img src="../../assets/995b2f62806e50cc7be07f25d0f2d4767dedc81f73e1767512a85d375ad750fb.gif" alt="KCSC image"> <img src="../../assets/4806b2f0cfb660ae73fb2f3e438ae00098cb80e5f4def9ab848b693b22162937.gif" alt="KCSC image"> </td> <td> 1100 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 4900 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 73000 110 ≤ <img src="../../assets/61cc205b68422ae6d189b23ccfb54e7c8b6c9fa19e875e317591480aff3f3c32.gif" alt="KCSC image"> ≤ 300   <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≥ 4 </td></tr><tr> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> = 3 </td></tr><tr> <td> 콘크리트 다중 박스거더,  박스 단면 </td> <td> d </td> <td>  <img src="../../assets/d5a05761dde1d604910f1a309e590a5615c7ec62ba2c898dc59268b23cfb5fd2.gif" alt="KCSC image"> </td> <td>  <img src="../../assets/475086f73db034a067d2e6507363e8f30a960414d980f7b5eed95a7be0a71914.gif" alt="KCSC image">  </td> <td> 1800 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 4000 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 73000 890 ≤ <img src="../../assets/e880235822942fa2cccfd48b9366a667464437bcf413b80af3783f3a71d5d7b5.gif" alt="KCSC image"> ≤2800 <img src="../../assets/cecb5d7b3cd024cfa00ba9a39087802efd3074d69f9caa81065cdc574b150638.gif" alt="KCSC image"> ≥ 3  </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판을 지지하는 일련의 콘크리트 단일 박스거더 </td> <td rowspan="2"> b, c </td> <td> <img src="../../assets/963fbc04b3a4975771e99710c215d2c9f676db2819627c216a67275fbc9855cd.gif" alt="KCSC image"> </td> <td> <img src="../../assets/34158693608d6686cbebf4a68921da7bdb6be0d3a85fb3875e8d869f9a824c20.gif" alt="KCSC image"> </td> <td> 1800 ≤ <img src="../../assets/fc2db38b62ff2d22898741512d972f03e2a3cebfd72dcd4933f5a9b0ff69011e.gif" alt="KCSC image"> ≤ 5500 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 43000 450 ≤ <img src="../../assets/e880235822942fa2cccfd48b9366a667464437bcf413b80af3783f3a71d5d7b5.gif" alt="KCSC image"> ≤ 1700 <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≥ 3  </td></tr><tr> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> S &gt; 5500 </td></tr><tr> <td> 다중보 바닥판을 지지하는 콘크리트 박스거더 </td> <td> f, g </td> <td> <img src="../../assets/16198abe6b6ee521aaa8a31d17daaf57c38949116a2daae0911efc7bdc9e22d7.gif" alt="KCSC image">  </td> <td> <img src="../../assets/357014ce2de476d1c83cd117fa98ad5c98893ca310a5fa450ced29353e998db3.gif" alt="KCSC image"> <img src="../../assets/7411b2dda03746c58fdd773dce770977b911bc2bf08a44b403023b20d16e1a42.gif" alt="KCSC image"> </td> <td> 900 ≤ <img src="../../assets/f7261d68728145dfff13ce27165b159a74df5862b2ca61cf2f90ac73713c822f.gif" alt="KCSC image"> ≤ 1500 6000 ≤ <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> ≤ 37000 5 ≤ <img src="../../assets/85910ff2d105a34b2b6a5a9afc5bb8c6c7ca1627d5ae31eec1f9bc98ed360ebd.gif" alt="KCSC image"> ≤ 20 <img src="../../assets/7941a5f89d7bef120690d57649905fc4a482f8c91f11d8f7ac5abf4106997850.gif" alt="KCSC image">  </td></tr><tr> <td> 다중보 바닥판에 사용된 박스거더 외의 콘크리트 거더 </td> <td> h 그리고 접합면에서 상대수직변위가 일어나지 않을 정도로 연결된 경우 i, j 적용 </td> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> N/A </td></tr><tr> <td> 강 격자 바닥판을 지지하는 강재 거더 </td> <td> a </td> <td> 지렛대 법칙 </td> <td> 지렛대 법칙 </td> <td> N/A </td></tr><tr> <td> 콘크리트 바닥판을 지지하는 강재 다중 박스거더  </td> <td> b, c </td> <td colspan="3"> 표 4.6.4의 규정 적용 </td></tr></tbody></table>
 
@@ -1790,7 +1790,7 @@ $$
 \frac{G_a G_b \left( \frac{\pi}{K} \right)^2 - 36}{6(G_a + G_b)} = \frac{\frac{\pi}{K}}{\tan(\pi / K)} \tag{4.6-19}
 $$
 
-여기서, 아래첨자 $`a`$ 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
+여기서, 아래첨자 $`a`$ 및 $`b`$는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
 
 $$
 G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.6-20}
@@ -1904,7 +1904,7 @@ $$
 
 <img src="../../assets/05cb98630108f9d81c530c5b407006b45b1425eb6a324ac544d840213bd537dd.gif" alt="KCSC image">= 상부구조물의 높이(mm)
 
-<img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image"> = 복부판 어느 한쪽으로의 플랜지폭(mm)
+$`b`$ = 복부판 어느 한쪽으로의 플랜지폭(mm)
 
 예를 들면, 그림 4.6-8에 있는 <img src="../../assets/e4a7b6f340efd03d4ebeed28d8a45581c76647de48019e2c95b2006da6a35295.gif" alt="KCSC image">, <img src="../../assets/4631cd1323450eae3fc90414a576bed2ebdfced25188725f9fad7246cbfcc5a3.gif" alt="KCSC image"> 및 <img src="../../assets/dfda6cbdd8dc2bf18940bfcb9e43b1086b8a75109b6cbe9d8d81bd85e9b674ab.gif" alt="KCSC image">
 
