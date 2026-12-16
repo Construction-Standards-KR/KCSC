@@ -164,7 +164,7 @@ captured_blocks_sha256: "0fb6b8dfbe8c5359134be2c9e10ffbb45337cba00fef5f60c55cfa1
 
 <img src="../../assets/fb1ebc21022d45e2cf385e4f16d37b5f74236737a82d9cce88db8817865ec852.gif" alt="KCSC image"> = 발주자에 의해 정해진 계획차로의 폭 (m)
 
-다만, 식 (4.3.1)에 의한 $`N`$이 1이며 <img src="../../assets/c55434e192403cf3b3bbc819f51bf1911399e518eb3ecabc3869cf12c28de217.gif" alt="KCSC image">가 6.0 m 이상인 경우에는 재하차로의 수($`N`$)를 2로 한다.
+다만, 식 (4.3.1)에 의한 $`N`$이 1이며 $`W_C`$가 6.0 m 이상인 경우에는 재하차로의 수($`N`$)를 2로 한다.
 
 (2) 재하차로의 폭 $`W`$는 식  (4.3-2)와 같다.
 
@@ -640,7 +640,7 @@ $`\hat{z}`$ = 지상 또는 수면으로부터 구조물의 대표 높이(m)로 
 
 <img src="../../assets/0e870fdb377119140c8c1b5a7c1e0144b36864a306a39e408f1a4d5358763141.gif" alt="KCSC image"> = 설계고도 $`\hat{z}`$에서의 10분 평균 설계기준풍속(m/s)
 
-<img src="../../assets/5de726e725ef689415275ea751db470422c5b985336551bde4993c6d2ceb7c32.gif" alt="KCSC image"> = $`\hat{z}`$와 표 4.10-2의 <img src="../../assets/0fcc6193c356e865ccac024f1a33e270c45ce0953637aa96ad31bb88c5f65d92.gif" alt="KCSC image"> 중에서 큰 값
+<img src="../../assets/5de726e725ef689415275ea751db470422c5b985336551bde4993c6d2ceb7c32.gif" alt="KCSC image"> = $`\hat{z}`$와 표 4.10-2의 $`z_{b}`$ 중에서 큰 값
 
 <table><caption>표 4.10-2 지표조도구분에 의한 각종 계수들</caption><tbody><tr> <td> 지표조도 구분 </td> <td> 지표 상황 </td> <td> a </td> <td> a2 </td> <td> <img src="../../assets/8598c22a845781fabfc2da4e4fe83483d8dcc8d7b7f207a2e227531140d2a3d9.gif" alt="KCSC image"> </td> <td> c </td> <td> ε </td> <td> <img src="../../assets/797f3501ae5c2361d02f72a5e736c6e78f180cf1882f2ac29775a070b7cd525a.gif" alt="KCSC image">(m) </td> <td> <img src="../../assets/ab71efc732c2aa70ab1fd43b1e2b0222ee12cf2a87c63fbea5894267c6fd3142.gif" alt="KCSC image">(m) </td> <td> <img src="../../assets/7299ca293fb5b05dde1e2f2c2285f1620d47cd60a98dc7c6d6b06e0b22b08cc8.gif" alt="KCSC image">(m) </td></tr><tr> <td> I </td> <td> · 해상, 해안 </td> <td> 0.12 </td> <td> 0.174 </td> <td> 1.25 </td> <td> 0.15 </td> <td> 0.125 </td> <td> 200 </td> <td> 2 </td> <td> 200 </td></tr><tr> <td> II </td> <td> · 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 0.210 </td> <td> 1.54 </td> <td> 0.20 </td> <td> 0.200 </td> <td> 150 </td> <td> 5 </td> <td> 300 </td></tr><tr> <td> III </td> <td> · 수목과 저층건축물이 밀집하여 있는 지역 · 중, 고층 건물이 산재하여 있는 지역 · 완만한 구릉지 </td> <td> 0.22 </td> <td> 0.286 </td> <td> 2.22 </td> <td> 0.30 </td> <td> 0.333 </td> <td> 100 </td> <td> 10 </td> <td> 400 </td></tr><tr> <td> IV </td> <td> · 중, 고층 건물이 밀집하여 있는 지역 · 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 0.400 </td> <td> 3.33 </td> <td> 0.45 </td> <td> 0.500 </td> <td> 50 </td> <td> 20 </td> <td> 500 </td></tr></tbody></table>
 

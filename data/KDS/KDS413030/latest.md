@@ -902,7 +902,7 @@ $`R_i`$       ：시험으로 구한 강도
 
 $`R_{\underline{u}}`$       ：소요강도
 
-$`R_1`$, <img src="../../assets/2a3afccafa798ef172ae5d6eb3105305c31be139c1c3c4f4d3b77e33c03b4713.gif" alt="KCSC image">   ：바깥쪽 구부림 반지름(외측곡률반경)
+$`R_1`$, $`R_2`$   ：바깥쪽 구부림 반지름(외측곡률반경)
 
 $`S`$        ：1.28<img src="../../assets/370b904583bd7271fcf7b375edbeb890666d76107e972c2fe49b6b2a769222ed.gif" alt="KCSC image">
 
@@ -914,7 +914,7 @@ $`S_e`$       ：압축연단의 응력이 $`F_n`$일 때 산정한 유효단면
 
 <img src="../../assets/f79cc812bceed03f378caca2017779dd67ffa1c8700e0d641b76680c17099be6.gif" alt="KCSC image">       ：인장연단의 응력이 $`F_x`$일 때 산정한 유효단면계수
 
-<img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image">       ：압축연단에 대한 감소하지 않은 원단면의 탄성단면계수
+$`S_i`$       ：압축연단에 대한 감소하지 않은 원단면의 탄성단면계수
 
 <img src="../../assets/235eeed44f20d79510499447d6e51ef46a3f8b6ca2f41a3cf219a35589130204.gif" alt="KCSC image">     ：최초로 항복하는 연단에 대한 순단면의 단면계수
 
@@ -4866,7 +4866,7 @@ $`t_w`$ = <img src="../../assets/04c541bf0142cbf5725f324a72da4ca8c5964b0502d6391
 
 <img src="../../assets/817134612d32e3ea43d2c2cc8c076e988527344125173ed02ef5b863a9d00210.gif" alt="KCSC image"> : 표면과 평평하게 채운 그루브용접(즉, <img src="../../assets/6e1b5a3e690e13d27836565a0f5b292ee4532dc85ee53910b6572abf3daafa18.gif" alt="KCSC image">)의 유효목두께, 표 4.8-2에 따라 산정한다.
 
-$`R_1`$, <img src="../../assets/2a3afccafa798ef172ae5d6eb3105305c31be139c1c3c4f4d3b77e33c03b4713.gif" alt="KCSC image"> : 그림 4.8-18의 외측 곡률반경
+$`R_1`$, $`R_2`$ : 그림 4.8-18의 외측 곡률반경
 
 <img src="../../assets/2f6e1f828fb78bda5c6acef960b6aaafddb61b4ea5ab7157ba2b8ce757daf410.png" alt="KCSC image">
 

@@ -2030,7 +2030,7 @@ $$
 M_{ld} = S_f f_b \tag{4.5-7}
 $$
 
-여기서, <img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image"> : 전체 단면의 탄성단면계수(단면의 압축측 최외단의 전단면의 탄성단면계수), mm3
+여기서, $`S_i`$ : 전체 단면의 탄성단면계수(단면의 압축측 최외단의 전단면의 탄성단면계수), mm3
 
 $`f_b`$ : 다음 식으로 산정한 국부변형에 대한 허용압축응력은 $`F_x`$ 이하이어야 한다.
 
@@ -2098,7 +2098,7 @@ $$
 
 여기서, $`F_x`$ : 설계기준항복강도, MPa
 
-<img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image"> : 전체 단면의 탄성단면계수, mm3
+$`S_i`$ : 전체 단면의 탄성단면계수, mm3
 
 <img src="../../assets/8964ad84ce2af19ce83fdc00210f3483a8f9ff624885d08f0f87455d0ca3e8d1.gif" alt="KCSC image"> : 식(5.2-4)에 의해 구한 값
 
@@ -2114,7 +2114,7 @@ $$
 M_n = S_c (M_c / S_f) \tag{4.5-15}
 $$
 
-여기서, <img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image"> : 압축 최연단의 전체 단면의 탄성단면계수, mm3
+여기서, $`S_i`$ : 압축 최연단의 전체 단면의 탄성단면계수, mm3
 
 $`S_c`$ : 압축 최연단에서 응력 <img src="../../assets/ede63fb982373079efbc2ba73f274a03427442bec73114ec3287e7a7bddf59a0.gif" alt="KCSC image">로 계산되는 유효단면의 탄성단면계수, mm3
 

@@ -5370,7 +5370,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/7a2e7506dcc9fff116a2162f16ac18e8e4ae48f25110817522fef10530e61e90.gif" alt="KCSC image">
 
-$`H_e`$ : 토피고 <img src="../../assets/a67bbe801c5770e6e50d4ce0a3c85e2ae2be62a239e691a2bd40e197133358f5.gif" alt="KCSC image">와 <img src="../../assets/fe607c532731d48a10740a3dfad5fc3c74ddfa281e6bd0e87a8134e3193b04f4.gif" alt="KCSC image"> 중 작은 값 (m)
+$`H_e`$ : 토피고 $`H`$와 <img src="../../assets/fe607c532731d48a10740a3dfad5fc3c74ddfa281e6bd0e87a8134e3193b04f4.gif" alt="KCSC image"> 중 작은 값 (m)
 
 <img src="../../assets/3c868b9a81258fcb9ca3aa514bbb7d7b2ae43c517bf5e999d3d90c133d98c04b.gif" alt="KCSC image">, <img src="../../assets/674e4c57dedee9048103910bee43ad4ef9fda63385e30901ef2b0380fcca4e60.gif" alt="KCSC image">, <img src="../../assets/b228247b8386dcc265dd2d5bc0f13187c5fcdbf0ac85cdc71dd9e5a9ced71a87.gif" alt="KCSC image"> 및 <img src="../../assets/fe41143bb6cffe8b1cdfa643ba8b7e7e2acad17b84e26d79edf885e83600217e.gif" alt="KCSC image"> : 8.4.2.5.2절의 시공 중 검토식 참조
 
