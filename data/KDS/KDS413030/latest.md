@@ -710,7 +710,7 @@ $`M_{л\bar{i}}`$      ：횡변위가 구속된(가새) 구조물에 대해 하
 
 $`M_{nx}`$, $`M_{ny}`$ ：4.4에 따라 산정한 도심축에 대한 공칭휨강도
 
-$`M_{nxt}`$, <img src="../../assets/afaa9cff9e38fb1705f7405a587185495ccab57e7befd907ce039fda5dcbc241.gif" alt="KCSC image">：도심축에 대한 공칭휨강도
+$`M_{nxt}`$, $`M_{n,\mu d}`$：도심축에 대한 공칭휨강도
 
 $`M_p`$      ：소성휨모멘트
 
@@ -718,15 +718,15 @@ $`M_s`$      ：2차효과를 고려한 소요휨강도
 
 $`M_{ux}`$, $`M_{uy}`$ ：중립축에 대한 소요휨강도
 
-$`M_{\mu}`$      ：항복모멘트 (=<img src="../../assets/fa8817e080315ea260f83e6d1b7e848b9c7233fcaaf33a5ecb6283182bf4e376.gif" alt="KCSC image">)
+$`M_{\mu}`$      ：항복모멘트 (=$`S_{i\mu}F_{\mu}`$)
 
 $`M_{\mu c}`$      ：압축항복 시작점의 모멘트 (인장항복 이후)
 
-<img src="../../assets/dfa52957a226683012f36ac4ba685981b6b663dd16825bb75ba408389db66b0a.gif" alt="KCSC image">    ：부재 순단면 항복모멘트
+$`M_{\mu,net}`$    ：부재 순단면 항복모멘트
 
-<img src="../../assets/b69445484d3309d324cd6d204a206d060032efb6d9ad12ab4395a991fb0b1b0b.gif" alt="KCSC image">     ：최대인장변형률에서의 항복모멘트
+$`M_{\mu,\pm 3}`$     ：최대인장변형률에서의 항복모멘트
 
-<img src="../../assets/e6725ec284e7945b61b2df695774eb4f28b9a43fb6ffc192efd916d49d9cb667.gif" alt="KCSC image">      ：전단중심에 대한 비틀림모멘트
+$`M_{:}`$      ：전단중심에 대한 비틀림모멘트
 
 $`M_1`$, $`M_2`$  ：비지지구간에서의 최대, 최소 휨모멘트
 
@@ -736,11 +736,11 @@ $`N`$       ：지압길이
 
 $`N`$       ：설계수명 내의 응력범위 변동 수
 
-<img src="../../assets/87ddd292c3416b27bf66398dc58f83349a59d61cc2edc9136365464b970cfb09.gif" alt="KCSC image">       ：일련의 고정열상에 있는 고정장치의 수
+$`N_a`$       ：일련의 고정열상에 있는 고정장치의 수
 
 $`N_i`$       ：$`i`$층의 가상하중
 
-<img src="../../assets/df5da9f1dd4b2b50dcb5839f0f7733635b5caf559c96f88128dfb3147b3ab601.gif" alt="KCSC image">       ：지붕 경사면상의 중도리 선의 수
+$`N_p`$       ：지붕 경사면상의 중도리 선의 수
 
 $`P`$        ：전문성계수
 
@@ -752,37 +752,37 @@ $`P_u`$       ：중도리의 경간 중간의 횡지지 소요강도를 산정�
 
 $`P_u`$       ：휨모멘트가 작용할 때의 집중하중 또는 반력에 대한 소요강도
 
-<img src="../../assets/21a50e70f72fe108c898c799555db4cbf5c6c1ee83c99005e1dee33a0a6f9677.gif" alt="KCSC image">      ：압축에 대한 탄성좌굴강도로서, 전체(휨, 비틀림, 휨비틀림)좌굴강도 <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">, 국부좌
+$`P_{cs}`$      ：압축에 대한 탄성좌굴강도로서, 전체(휨, 비틀림, 휨비틀림)좌굴강도 $`P_{cse}`$, 국부좌
 
-굴강도 <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">, 단면형상변형좌굴강도 <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">
+굴강도 $`P_{csl}`$, 단면형상변형좌굴강도 $`P_{csd}`$
 
-<img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">     ：단면형상변형좌굴강도
+$`P_{csd}`$     ：단면형상변형좌굴강도
 
-<img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">     ：전체좌굴강도
+$`P_{cse}`$     ：전체좌굴강도
 
-<img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">      ：국부좌굴강도
+$`P_{csl}`$      ：국부좌굴강도
 
-<img src="../../assets/1757be087bda9ebb2aa97484e5c976b9785a1b6f8edffb33c27c740a693c44d3.gif" alt="KCSC image">      ：<img src="../../assets/4bca12f2efd0466793cf9e083fbedd9c67fa8ca105a4f0ccfdfb95e04a7efba6.gif" alt="KCSC image">에서의 단면형상변형좌굴 공칭강도
+$`P_{d2}`$      ：$`\lambda_{d2}`$에서의 단면형상변형좌굴 공칭강도
 
 $`P_{e1}`$      ：부재 양단의 횡변위가 없다고 가정하여 산정한 휨평면에 대한 탄성임계좌굴강도
 
-<img src="../../assets/f874d452bd9c941d8520f4707d2d0c1ea95e11a98880e89e501838813b003c57.gif" alt="KCSC image">   ：횡변위좌굴해석 또는 식 (4.1-11)로 산정한 골조의 횡변위 방향에 대한 해당 층의 탄           성임계좌굴강도
+$`P_{e,story}`$   ：횡변위좌굴해석 또는 식 (4.1-11)로 산정한 골조의 횡변위 방향에 대한 해당 층의 탄           성임계좌굴강도
 
 $`P_i`$       ：$`i`$번째 중도리에서 구조물에 유입되는 수평력
 
-<img src="../../assets/6cd9cfaa5229bec3eed35b3a3ab5798278c7049d2d7f9e1c6fbfbb11972e08d2.gif" alt="KCSC image">      ：$`j`$번째 고정장치에 의해 지지되는 수평력
+$`P_{L_i}`$      ：$`j`$번째 고정장치에 의해 지지되는 수평력
 
-<img src="../../assets/d256b20d0c0489f21329a28dc893e747a7153db46c6f766da890dd95f097b1de.gif" alt="KCSC image">, <img src="../../assets/62abc65f4157e365814044433b60fad65014c9a8d7bcccb2b0e34c47241ea13f.gif" alt="KCSC image"> ：횡지지 소요축력
+$`P_{L_1}`$, $`P_{L_2}`$ ：횡지지 소요축력
 
 $`P_{ii}`$       ：구조물에 횡변위가 발생하는 비횡구속골조에 대해 계수하중을 적용하여 1차탄성해석으로 구한 축력
 
-<img src="../../assets/9bbdb72dd13930e30a04a4ae9860986025aa70420f589c5ea2b52bbaae637014.gif" alt="KCSC image">      ：횡지지되어야 할 개개의 중심압축 부재의 소요압축강도
+$`P_{sa}`$      ：횡지지되어야 할 개개의 중심압축 부재의 소요압축강도
 
-<img src="../../assets/ea2da28f226704819fefd7318f908d472c2d9b9f93fb8e8d69d451bb771ddc95.gif" alt="KCSC image">      ：축력 <img src="../../assets/9bbdb72dd13930e30a04a4ae9860986025aa70420f589c5ea2b52bbaae637014.gif" alt="KCSC image">를 받는 단일 압축 부재를 횡지지하기 위한 소요횡지지강도
+$`P_{sb}`$      ：축력 $`P_{sa}`$를 받는 단일 압축 부재를 횡지지하기 위한 소요횡지지강도
 
-<img src="../../assets/4c6e36aba0c67d5e9b26339f8e888412b19db12ec65c66dbb567f3c467edecc0.gif" alt="KCSC image">      ：예측강도에 대한 시험강도 비의 평균
+$`P_{ra}`$      ：예측강도에 대한 시험강도 비의 평균
 
-<img src="../../assets/4c6e36aba0c67d5e9b26339f8e888412b19db12ec65c66dbb567f3c467edecc0.gif" alt="KCSC image">      ：전문성계수의 평균값
+$`P_{ra}`$      ：전문성계수의 평균값
 
 $`P_{mf}`$     ：해당 층에서 횡변위를 고려하는 방향의 모멘트골조를 구성하는 기둥의 총 수직하중
 
@@ -802,59 +802,59 @@ $`P_n`$       ：플레어용접공칭강도
 
 $`P_n`$       ：공칭 볼트강도
 
-<img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">      ：공칭지압강도
+$`P_{rb}`$      ：공칭지압강도
 
-<img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">      ：타정공구직결파스너 하나당 공칭 지압강도 및 공칭젖힘강도
+$`P_{rb}`$      ：타정공구직결파스너 하나당 공칭 지압강도 및 공칭젖힘강도
 
-<img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">      ：단부가 돌출된 C형단면 또는 Z형단면 부재의 공칭웨브크리플링강도
+$`P_{rc}`$      ：단부가 돌출된 C형단면 또는 Z형단면 부재의 공칭웨브크리플링강도
 
-<img src="../../assets/f083501f83d6247fd4ec7e655bc526d2e52a2fd5db52836b8d7f5a1c0db523e0.gif" alt="KCSC image">      ：단면형상변형좌굴 공칭축강도
+$`P_{rd}`$      ：단면형상변형좌굴 공칭축강도
 
-<img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image">      ：전체좌굴 공칭축강도
+$`P_{re}`$      ：전체좌굴 공칭축강도
 
-<img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image">      ：국부좌굴 공칭축강도
+$`P_{n,1}`$      ：국부좌굴 공칭축강도
 
-<img src="../../assets/7af83fdef17c0dcf45aae315725c60b40ae4e8c5a9c3646ecfc2aed970994c31.gif" alt="KCSC image">     ：타정공구직결파스너 하나당 전단을 받을 때의 공칭뽑힘강도
+$`P_{n,os}`$     ：타정공구직결파스너 하나당 전단을 받을 때의 공칭뽑힘강도
 
-<img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image">     ：나사못 하나당 접합판의 공칭뽑힘강도
+$`P_{n,ot}`$     ：나사못 하나당 접합판의 공칭뽑힘강도
 
-<img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image">     ：타정공구직결파스너 하나당 인장을 받을 때의 공칭뽑힘강도
+$`P_{n,ot}`$     ：타정공구직결파스너 하나당 인장을 받을 때의 공칭뽑힘강도
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image">     ：나사못 하나당 공칭빠짐강도
+$`P_{n,ov}`$     ：나사못 하나당 공칭빠짐강도
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image">     ：타정공구직결파스너 하나당 공칭 빠짐강도
+$`P_{n,ov}`$     ：타정공구직결파스너 하나당 공칭 빠짐강도
 
-<img src="../../assets/41eb16cbae45f2fc622f4a49716c2d43accace0e45f2729fccc6a72c7a4b0b6e.gif" alt="KCSC image">      ：공칭 블록전단파단강도
+$`P_{n,r}`$      ：공칭 블록전단파단강도
 
 $`P_{n,i}`$      ：용접부의 공칭인장강도
 
 $`P_{n,i}`$      ：횡변위가 구속된 구조물에 대해 계수하중을 적용하여 1차탄성해석으로 구한 축력
 
-<img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image">     ：타정공구직결파스너의 공칭인장강도
+$`P_{n,tp}`$     ：타정공구직결파스너의 공칭인장강도
 
-<img src="../../assets/6900280a82688ddf89991f69d59efdc9e4359016da277477ab01700bcd704dbd.gif" alt="KCSC image">     ：나사못의 공칭인장강도
+$`P_{n,ts}`$     ：나사못의 공칭인장강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：아크점용접의 공칭전단강도
+$`P_{n,v}`$      ：아크점용접의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：아크봉합용접의 공칭전단강도
+$`P_{n,v}`$      ：아크봉합용접의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：상부 측면겹침 아크봉합용접의 공칭전단강도
+$`P_{n,v}`$      ：상부 측면겹침 아크봉합용접의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：플레어 그루브용접의 공칭전단강도
+$`P_{n,v}`$      ：플레어 그루브용접의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：전기저항용접의 공칭전단강도
+$`P_{n,v}`$      ：전기저항용접의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：나사못 하나당 접합판의 공칭전단강도
+$`P_{n,v}`$      ：나사못 하나당 접합판의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：타정공구직결파스너의 공칭전단강도
+$`P_{n,v}`$      ：타정공구직결파스너의 공칭전단강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">      ：공칭 전단파단강도
+$`P_{n,v}`$      ：공칭 전단파단강도
 
-<img src="../../assets/24be56686a6d7e1334d0fd46dac7fe533c8bf3de6e1ea18b440865681adf7c02.gif" alt="KCSC image">     ：타정공구직결파스너의 공칭전딘강도
+$`P_{n,vp}`$     ：타정공구직결파스너의 공칭전딘강도
 
-<img src="../../assets/a4802c81d75e40612d66b8dc5fead4d55160fedab5e9dff33625be5da4bdd53d.gif" alt="KCSC image">     ：나사못의 공칭전단강도
+$`P_{n,vs}`$     ：나사못의 공칭전단강도
 
-<img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">, <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> ：$`t_1`$과 $`t_2`$에 해당하는 각 접합의 공칭전단강도
+$`P_{n,v1}`$, $`P_{n,v2}`$ ：$`t_1`$과 $`t_2`$에 해당하는 각 접합의 공칭전단강도
 
 $`P_r`$       ：2차해석에 의한 소요압축강도
 
@@ -1410,7 +1410,7 @@ $`\lambda`$,$`\lambda_c`$     ：세장비
 
 <img src="../../assets/ab7a37663df99b9f1e7aa5e8864d6baa349b1b0fc273774def08b2933f5a44cd.gif" alt="KCSC image">      ：타정공구직결파스너의 첨단부 길이
 
-<img src="../../assets/b19c1c684e0a19bc3e157154e1dd0724fc787a3e8957d26c3cae54ef167ef9fe.gif" alt="KCSC image">,<img src="../../assets/4bca12f2efd0466793cf9e083fbedd9c67fa8ca105a4f0ccfdfb95e04a7efba6.gif" alt="KCSC image">   ：기둥 또는 보의 세장비
+<img src="../../assets/b19c1c684e0a19bc3e157154e1dd0724fc787a3e8957d26c3cae54ef167ef9fe.gif" alt="KCSC image">,$`\lambda_{d2}`$   ：기둥 또는 보의 세장비
 
 <img src="../../assets/e123935b53d1a2825dc00452d4164e07cf2dec7502f06d8ec59b59eb6e07c9d7.gif" alt="KCSC image">       ：세장비
 
@@ -2278,7 +2278,7 @@ $`F_u`$ : 인장강도
 
 #### 4.3.2 항복 및 전체 좌굴(휨좌굴, 비틀림좌굴 및 휨비틀림좌굴)
 
-(1) 항복과 전체(휨좌굴, 비틀림좌굴 및 휨비틀림좌굴)좌굴에 대한 공칭축강도 <img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image">는 이 절을 따라 산정한다. 설계강도 산정을 위한 강도저항계수는 1.5.3.3을 따른다.
+(1) 항복과 전체(휨좌굴, 비틀림좌굴 및 휨비틀림좌굴)좌굴에 대한 공칭축강도 $`P_{re}`$는 이 절을 따라 산정한다. 설계강도 산정을 위한 강도저항계수는 1.5.3.3을 따른다.
 
 $$
 P_{ne} = F_n A_g \tag{4.3-1}
@@ -2420,13 +2420,13 @@ $`L_x`$: x축에 대한 휨을 받는 압축재의 비지지길이
 
 #### 4.3.3 항복 및 전체좌굴과 상호작용하는 국부좌굴
 
-(1) 항복 및 전체좌굴과 상호작용하는 국부좌굴에 대한 공칭축강도 <img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image">는 이 절을 따라 산정한다. 모든 부재는 국부좌굴과 항복 또는 국부좌굴과 전체좌굴과의 상호작용으로 인한 강도저하 가능성에 대해 검토한다. 이 상호작용에 따른 강도저하는 4.3.3.1의 유효폭법 또는 4.3.3.2의 직접강도법에 의해 고려하여야 한다. 강도저항계수는 아래의 값을 사용한다.
+(1) 항복 및 전체좌굴과 상호작용하는 국부좌굴에 대한 공칭축강도 $`P_{n,1}`$는 이 절을 따라 산정한다. 모든 부재는 국부좌굴과 항복 또는 국부좌굴과 전체좌굴과의 상호작용으로 인한 강도저하 가능성에 대해 검토한다. 이 상호작용에 따른 강도저하는 4.3.3.1의 유효폭법 또는 4.3.3.2의 직접강도법에 의해 고려하여야 한다. 강도저항계수는 아래의 값을 사용한다.
 
 <img src="../../assets/18ddae20dbdbee38b3870645246d9c5a01af7b70b29fcab902635be382a9cf71.gif" alt="KCSC image">
 
 ##### 4.3.3.1 유효폭법
 
-(1) 유효폭법을 사용할 경우, 국부좌굴에 대한 공칭축강도 <img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image">은 다음과 같이 산정한다.
+(1) 유효폭법을 사용할 경우, 국부좌굴에 대한 공칭축강도 $`P_{n,1}`$은 다음과 같이 산정한다.
 
 $$
 P_{nl} = F_n A_e \le P_{ne} \tag{4.3-14}
@@ -2436,7 +2436,7 @@ $$
 
 $`A_e`$: 4.3.3.1(1)과 4.3.3.1(2)에 의해 결정된 응력 $`F_n`$에서의 유효단면적
 
-<img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image">: 4.3.2에 의해 결정되는 항복과 전체좌굴을 고려한 공칭축강도
+$`P_{re}`$: 4.3.2에 의해 결정되는 항복과 전체좌굴을 고려한 공칭축강도
 
 중심축하중을 받는 L형단면은 4.6.1.2의 $`M_{ux}`$와 $`M_{uy}`$의 정의에서 명시된 추가휨모멘트를 고려하여 설계한다.
 
@@ -2478,7 +2478,7 @@ $$
 
 ##### 4.3.3.2 직접강도법
 
-(1) 직접강도법 적용 시, 국부좌굴축강도 <img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image">는 4.3.3.2(1)①과 4.3.3.2(1)②에 따라 산정한다.
+(1) 직접강도법 적용 시, 국부좌굴축강도 $`P_{n,1}`$는 4.3.3.2(1)①과 4.3.3.2(1)②에 따라 산정한다.
 
 ① 구멍이 없는 부재
 
@@ -2496,13 +2496,13 @@ $$
 
 여기서, <img src="../../assets/a861fd8e30ac9af49538712be48e777a2f0c3c46af295db8cf936741e199bd46.gif" alt="KCSC image">                                  (4.3-20)
 
-여기서, <img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image">: 4.3.2.1에서 4.3.2.5에 의해 산정된 전체축강도
+여기서, $`P_{re}`$: 4.3.2.1에서 4.3.2.5에 의해 산정된 전체축강도
 
-<img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">: 4.13에 의해 산정된 탄성임계국부좌굴강도
+$`P_{csl}`$: 4.13에 의해 산정된 탄성임계국부좌굴강도
 
 ② 원형구멍이 있는 부재
 
-본 절은 구멍을 포함하는 압축재의 국부좌굴에 대한 공칭축강도 <img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image">는 4.12.1.1(1)①에 따라 산정한다. 다만, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">은 구멍의 영향을 반영하며, 다음을 따른다.
+본 절은 구멍을 포함하는 압축재의 국부좌굴에 대한 공칭축강도 $`P_{n,1}`$는 4.12.1.1(1)①에 따라 산정한다. 다만, $`P_{csl}`$은 구멍의 영향을 반영하며, 다음을 따른다.
 
 $$
 P_{nl} \le P_{ynet} \tag{4.3-21}
@@ -2516,13 +2516,13 @@ $`F_x`$: 항복강도
 
 #### 4.3.4 단면형상변형좌굴
 
-(1) 단면형상변형좌굴 공칭축강도 <img src="../../assets/f083501f83d6247fd4ec7e655bc526d2e52a2fd5db52836b8d7f5a1c0db523e0.gif" alt="KCSC image">는 이 절에 따라 산정한다. 이 절의 규정은 I형, Z형, C형, 모자형 단면과, 기타 플랜지 끝단에 스티프너가 있는 열린단면에 적용한다. 설계강도 산정을 위한 강도저항계수는 다음의 값을 적용한다.
+(1) 단면형상변형좌굴 공칭축강도 $`P_{rd}`$는 이 절에 따라 산정한다. 이 절의 규정은 I형, Z형, C형, 모자형 단면과, 기타 플랜지 끝단에 스티프너가 있는 열린단면에 적용한다. 설계강도 산정을 위한 강도저항계수는 다음의 값을 적용한다.
 
 <img src="../../assets/18ddae20dbdbee38b3870645246d9c5a01af7b70b29fcab902635be382a9cf71.gif" alt="KCSC image">
 
 ##### 4.3.4.1 구멍이 없는 부재
 
-(1) 공칭축강도 <img src="../../assets/f083501f83d6247fd4ec7e655bc526d2e52a2fd5db52836b8d7f5a1c0db523e0.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1) 공칭축강도 $`P_{rd}`$는 다음과 같이 산정한다.
 
 ① <img src="../../assets/97a38682c632bae3dc2731a19e985f6449ccb9d3d912a16629026b2193afe1c4.gif" alt="KCSC image">인 경우
 
@@ -2544,11 +2544,11 @@ $$
 
 $`F_x`$: 항복강도
 
-<img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">: 4.13에 의해 산정한 탄성임계단면형상변형좌굴강도
+$`P_{csd}`$: 4.13에 의해 산정한 탄성임계단면형상변형좌굴강도
 
 ##### 4.3.4.2 구멍이 있는 부재
 
-(1) 구멍이 있는 부재 단면형상변형좌굴 공칭축강도 <img src="../../assets/f083501f83d6247fd4ec7e655bc526d2e52a2fd5db52836b8d7f5a1c0db523e0.gif" alt="KCSC image">는 4.3.4.1을 통해 결정하되 <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">은 구멍의 영향을 포함하여 산정되어야 하며, <img src="../../assets/3eb43ffb2ea76d5d9afbc4e01244d31d41a467e8e53381d19462813e886d04ea.gif" alt="KCSC image"> 인 경우는 다음을 따른다.
+(1) 구멍이 있는 부재 단면형상변형좌굴 공칭축강도 $`P_{rd}`$는 4.3.4.1을 통해 결정하되 $`P_{csd}`$은 구멍의 영향을 포함하여 산정되어야 하며, <img src="../../assets/3eb43ffb2ea76d5d9afbc4e01244d31d41a467e8e53381d19462813e886d04ea.gif" alt="KCSC image"> 인 경우는 다음을 따른다.
 
 ① <img src="../../assets/291cb0a280e3326f53b178322bb005f5fe08e43c93a3f0c0eebf4d511f7619a8.gif" alt="KCSC image">
 
@@ -3512,13 +3512,13 @@ $`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
 <table><caption>지점의 파스너 간격이 450mm보다 큰 다중 웨브 데크 단면은 지점에 접합하지 않은 부재 로 간주한다.</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <img src="../../assets/972823554aa4067966d8d192deaa8bdafe1fcd62e4c4c76289c6cc61f971d9a8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8a18e762bb67935c3589f9f644b71ce2551707c73a4541443e7e5f6e30f7e137.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5bbb727a7e97f57c33a250425c7894538ecf97cfdb73e988dfc07beed0fa9725.gif" alt="KCSC image"> </td> <td> <img src="../../assets/19249dc5f6b5b3157238fd0260f23bb0dcd2e3b521641a11e4b6ebd0f8754caa.gif" alt="KCSC image"> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.04 </td> <td> 0.25 </td> <td> 0.025 </td> <td> 0.90 </td> <td rowspan="2"> <img src="../../assets/e481499556a3e7b44e46df9624db0c31a091664b3b74ceef2976a4d075b7b99b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.12 </td> <td> 0.14 </td> <td> 0.040 </td> <td> 0.85 </td> <td rowspan="2"> <img src="../../assets/ca6705bec41c7e0aa4fb25f55aef00a4a81ee9809aa77406c0c34b996bc5e882.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.11 </td> <td> 0.21 </td> <td> 0.020 </td> <td> 0.85 </td></tr><tr> <td rowspan="4"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 3 </td> <td> 0.04 </td> <td> 0.29 </td> <td> 0.028 </td> <td> 0.60 </td> <td rowspan="2"> <img src="../../assets/e481499556a3e7b44e46df9624db0c31a091664b3b74ceef2976a4d075b7b99b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 6 </td> <td> 0.16 </td> <td> 0.15 </td> <td> 0.050 </td> <td> 0.90 </td> <td rowspan="2"> <img src="../../assets/e5b5dbdd2d64927f42c8507b4271faaf5b27c49b56db60316225a5cc452ffd2b.gif" alt="KCSC image"> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.10 </td> <td> 0.10 </td> <td> 0.046 </td> <td> 0.90 </td></tr></tbody></table>
 
-(2) 대안으로, 단부가 돌출된 C형 또는 Z형 단면 부재의 단부 한쪽 플랜지 하중조건인 경우, 공칭웨브크리플링강도 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 다음과 같이 산정하여야 하며, 내부 한쪽 플랜지 하중조건의 공칭웨브크리플링강도 보다 크지 않아야 한다.
+(2) 대안으로, 단부가 돌출된 C형 또는 Z형 단면 부재의 단부 한쪽 플랜지 하중조건인 경우, 공칭웨브크리플링강도 $`P_{rc}`$는 다음과 같이 산정하여야 하며, 내부 한쪽 플랜지 하중조건의 공칭웨브크리플링강도 보다 크지 않아야 한다.
 
 $$
 P_{nc} = \alpha P_n \tag{4.5-25}
 $$
 
-여기서, <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image"> : 단부가 돌출된 C형 또는 Z형 단면 부재의 공칭웨브크리플링강도
+여기서, $`P_{rc}`$ : 단부가 돌출된 C형 또는 Z형 단면 부재의 공칭웨브크리플링강도
 
 $$
 \alpha = \frac{1.34(L_o/h)^{0.26}}{0.009(h/t) + 0.3} \ge 1.0 \tag{4.5-26}
@@ -3532,7 +3532,7 @@ $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한
 
 ② <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">의 값이 200보다 큰 휨재의 웨브에 대해서는 집중하중 또는 반력을 웨브에 직접적으로 전달하도록 적절한 조치를 한다.
 
-③ $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 상부플랜지와 하부플랜지를 연결하고 있는 하나의 견고한 웨브에 대하여, 집중하중 또는 반력에 대한 공칭강도를 나타낸다. 모자형 단면, 다중웨브 단면, C형 단면 또는 Z형 단면의 경우, $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">는 하나의 웨브에 대한 공칭강도이므로, 총공칭강도는 $`P_n`$과 <img src="../../assets/258f32c8be0260abd6274e0ecdb921447399ce407d5373a196dbf3965a13353c.gif" alt="KCSC image">에, 고려하는 단면의 웨브 개수를 곱하여 산정한다.
+③ $`P_n`$과 $`P_{rc}`$는 상부플랜지와 하부플랜지를 연결하고 있는 하나의 견고한 웨브에 대하여, 집중하중 또는 반력에 대한 공칭강도를 나타낸다. 모자형 단면, 다중웨브 단면, C형 단면 또는 Z형 단면의 경우, $`P_n`$과 $`P_{rc}`$는 하나의 웨브에 대한 공칭강도이므로, 총공칭강도는 $`P_n`$과 $`P_{rc}`$에, 고려하는 단면의 웨브 개수를 곱하여 산정한다.
 
 가. 한쪽 플랜지 하중 또는 반력은, 그 집중하중 또는 반력의 지압면 가장자리와 인접한 반대편의 집중하중 또는 반력의 지압면 가장자리 사이의 순거리가 1.5$`h`$ 이상인 조건으로 정의한다.
 
@@ -3654,9 +3654,9 @@ $`M_{ux}`$, $`M_{uy}`$ :  4.1.1에 따라 산정한 소요휨강도
 
 <img src="../../assets/86a41526a80309318ad665f19c312e0982697e05f920052d55df36f7b147bbb7.gif" alt="KCSC image"> : 4.4에 따라 산정한 도심축에 대한 설계휨강도
 
-<img src="../../assets/f988c04fd91c24b2a58ecafbe2c30ec851991c779aaaa2816f6c8bd4c6816afd.gif" alt="KCSC image"> : 4.3.3.2에 정의된 국부좌굴에 대한 공칭축강도
+$`P_{n,1}`$ : 4.3.3.2에 정의된 국부좌굴에 대한 공칭축강도
 
-<img src="../../assets/ea8c73853e7f962b68bcd9f625b7414ee5fa8397652f81793d4c4c14a0688251.gif" alt="KCSC image"> : 4.3.2에 정의된 항복 및 전체좌굴에 대한 공칭축강도
+$`P_{re}`$ : 4.3.2에 정의된 항복 및 전체좌굴에 대한 공칭축강도
 
 #### 4.6.2 휨과 전단을 받는 부재
 
@@ -4406,7 +4406,7 @@ $$
 
 <img src="../../assets/387c7f80e19ec946e00448005dfb132f1f1843fe32f74dc3a99809e6d3889187.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 아크점용접의 공칭전단강도
+여기서, $`P_{n,v}`$ : 아크점용접의 공칭전단강도
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> : 용융 영역의 유효지름
 
@@ -4436,7 +4436,7 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 나. 박판과 박판 접합부에 대한 전단강도
 
-동일한 두께의 두 박판 사이의 각 용접에 대한 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 식 (4.8-9)에 따라 결정한다.
+동일한 두께의 두 박판 사이의 각 용접에 대한 공칭전단강도 $`P_{n,v}`$는 식 (4.8-9)에 따라 결정한다.
 
 $$
 P_{nv} = 1\cdot 65 t d_a F_u \tag{4.8-9}
@@ -4444,7 +4444,7 @@ $$
 
 <img src="../../assets/6430f2b5cdc402e6211735c852c2204c130c21a9126a2155d8955545cb017b5a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">  : 박판과 박판 접합의 공칭전단강도
+여기서, $`P_{n,v}`$  : 박판과 박판 접합의 공칭전단강도
 
 $`t_{\ddagger}`$ : 단일 용접 시트의 모재 두께(도금 두께 제외)
 
@@ -4564,7 +4564,7 @@ $`V_u`$ : 하중조합에 따른 연결 파스너 별 소요전단강도
 
 ① 박판과 두꺼운 지지판 사이의 용접전단강도
 
-아크봉합용접의 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 식 (4.8-14)와 식 (4.8-15) 중 작은 값을 사용하여 결정한다.
+아크봉합용접의 공칭전단강도 $`P_{n,v}`$는 식 (4.8-14)와 식 (4.8-15) 중 작은 값을 사용하여 결정한다.
 
 $$
 P_{nv} = \left(\frac{\pi d_e^2}{4} + L d_e\right) 0.75 F_{xx} \tag{4.8-14}
@@ -4576,7 +4576,7 @@ $$
 
 <img src="../../assets/b87d0410595eebfaf140e3a85ce9fdb85fc825f526033f9840111a7097f9223a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 아크봉합용접의 공칭전단강도
+여기서, $`P_{n,v}`$ : 아크봉합용접의 공칭전단강도
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image"> : 용융 영역의 아크봉합용접의 유효폭
 
@@ -4596,7 +4596,7 @@ $`F_u`$, $`F_{rr}`$, $`t_{\ddagger}`$ 의 정의는 4.8.2.2(2)①절을 참조
 
 ② 박판과 박판 사이의 용접전단강도
 
-동일한 두께의 두 시트 사이의 각 용접에 대한 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 식 (4.8-18)에 따라 결정한다.
+동일한 두께의 두 시트 사이의 각 용접에 대한 공칭전단강도 $`P_{n,v}`$는 식 (4.8-18)에 따라 결정한다.
 
 $$
 P_{nv} = 1.65 t d_a F_u \tag{4.8-18}
@@ -4604,7 +4604,7 @@ $$
 
 <img src="../../assets/6430f2b5cdc402e6211735c852c2204c130c21a9126a2155d8955545cb017b5a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 박판과 박판 접합의 공칭전단강도
+여기서, $`P_{n,v}`$ : 박판과 박판 접합의 공칭전단강도
 
 <img src="../../assets/7a27b4fc0e31333de32db259e865cbef161636dd775f3bc0d48f5060206afd39.gif" alt="KCSC image"> : 두께 중간 지점에서의 아크봉합용접의 평균 폭(폭의 정의는 그림 4.8-10 참조)
 
@@ -4632,7 +4632,7 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 (1) 상부 측면겹침 아크봉합용접의 전단강도
 
-상부 측면겹침 아크봉합용접의 길이방향 하중에 대한 공칭 전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 식 (4.8-20)에 따라 결정한다. 다음과 같은 제한을 적용한다.
+상부 측면겹침 아크봉합용접의 길이방향 하중에 대한 공칭 전단강도 $`P_{n,v}`$는 식 (4.8-20)에 따라 결정한다. 다음과 같은 제한을 적용한다.
 
 ① <img src="../../assets/3e54fc57d8a76c18fe2a4ecd02f07dccffd8f84afb0722449224f96984a13e86.gif" alt="KCSC image"> ≤32 mm
 
@@ -4656,7 +4656,7 @@ $$
 
 <img src="../../assets/b87d0410595eebfaf140e3a85ce9fdb85fc825f526033f9840111a7097f9223a.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 상부 측면겹침 아크봉합용접의 공칭전단강도
+여기서, $`P_{n,v}`$ : 상부 측면겹침 아크봉합용접의 공칭전단강도
 
 $`F_u`$ : 3.2.1, 3.2.2, 또는 3.2.3에 따라 결정된 접합판의 최소 인장강도
 
@@ -4692,7 +4692,7 @@ $`F_{sy}`$ : 3.2.1, 3.2.2, 또는 3.2.3에 따라 결정된 접합판의 최소 
 
 ② 박판과 더 두꺼운 강재와의 용접
 
-(2) 모살용접의 공칭 전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 이 절의 규정에 따라 결정된 <img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">과 <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> 중 작은 값으로 한다.
+(2) 모살용접의 공칭 전단강도 $`P_{n,v}`$는 이 절의 규정에 따라 결정된 $`P_{n,v1}`$과 $`P_{n,v2}`$ 중 작은 값으로 한다.
 
 ① 용접선에 평행한 하중인 경우
 
@@ -4738,7 +4738,7 @@ $`t_{\ddagger}`$ : $`t_1`$과 $`t_2`$ 중 작은 값
 
 $`F_{u1}`$, $`F_{u2}`$ : 접합재 $`t_1`$과 $`t_2`$ 각각의 인장강도
 
-<img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">, <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> : $`t_1`$과 $`t_2`$에 해당하는 각 접합의 공칭전단강도
+$`P_{n,v1}`$, $`P_{n,v2}`$ : $`t_1`$과 $`t_2`$에 해당하는 각 접합의 공칭전단강도
 
 ③ 추가적으로 t &gt; 2.54mm인 경우, ①과 ②에 따라 결정된 공칭 강도는 다음의 $`P_n`$ 값을 초과하지 않아야 한다.
 
@@ -4772,7 +4772,7 @@ $`t_w`$ : 유효 목두께
 
 (1) 이 기준에서 다루는 플레어그루브용접은 모든 용접자세에 대하여, 박판과 박판 사이의 플레어V형그루브용접, 박판과 박판 사이의 플레어베벨그루브용접, 또는 박판과 더 두꺼운 강재 사이의 플레어베벨그루브용접에 적용한다.
 
-(2) 플레어그루브용접의 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 이 절의 규정에 따라 산정한다. 제작자가 품질검사에 의하여 식 (4.8-32) 또는 식 (4.8-34)에 따라 계산된 유효목두께 $`t_w`$보다 더 큰 유효 목두께를 지속적으로 산출할 수 있다는 것을 증명한다면, 더 큰 유효목두께를 사용할 수 있다.
+(2) 플레어그루브용접의 공칭전단강도 $`P_{n,v}`$는 이 절의 규정에 따라 산정한다. 제작자가 품질검사에 의하여 식 (4.8-32) 또는 식 (4.8-34)에 따라 계산된 유효목두께 $`t_w`$보다 더 큰 유효 목두께를 지속적으로 산출할 수 있다는 것을 증명한다면, 더 큰 유효목두께를 사용할 수 있다.
 
 (3) 품질검사는 용접 길이 중간과 용접부 양단에서 용접 축에 수직으로 단면을 절단하여 수행하여야 한다. 그러한 단면절단은 제작에 사용된 범위를 대표하는 재료의 크기에 대한 다수의 조합으로 구성하여야 한다.
 
@@ -4876,7 +4876,7 @@ $`R_1`$, $`R_2`$ : 그림 4.8-18의 외측 곡률반경
 
 ##### 4.8.2.7 전기저항용접
 
-(1) 전기저항(점)용접의 공칭전단강도 <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">이 장의 규정에 따라 산정한다.
+(1) 전기저항(점)용접의 공칭전단강도 $`P_{n,v}`$이 장의 규정에 따라 산정한다.
 
 <img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
 
@@ -4892,7 +4892,7 @@ $$
 P_{nv} = 7.6t + 8.57 \tag{4.8-36}
 $$
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 전기저항용접의 공칭전단강도(kN)
+여기서, $`P_{n,v}`$ : 전기저항용접의 공칭전단강도(kN)
 
 t : 가장 얇은 외측 박판의 두께(mm)
 
@@ -4952,7 +4952,7 @@ Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯�
 
 ① 볼트구멍의 변형이 설계 고려사항이 아닌 경우의 지압강도
 
-볼트구멍 주변의 변형이 설계 고려사항이 아닌 경우에는 개별 볼트의 접합판에 대한 공칭지압강도 <img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">는 식 (4.8-37)에 따라 산정한다.
+볼트구멍 주변의 변형이 설계 고려사항이 아닌 경우에는 개별 볼트의 접합판에 대한 공칭지압강도 $`P_{rb}`$는 식 (4.8-37)에 따라 산정한다.
 
 $$
 P_{nb} = C m_f d t F_u \tag{4.8-37}
@@ -4976,7 +4976,7 @@ $`F_u`$ : 3.2, 3.3에 따른 강재(접합판)의 인장강도
 
 ② 볼트구멍의 변형이 설계 고려사항인 경우의 지압강도
 
-볼트구멍 주변의 변형이 설계 고려사항인 경우, 공칭지압강도, <img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">는 식 (4.8-38)에 따라 산정한다. 이때, 설계강도는 ①에 따라 산정한 설계강도를 초과할 수 없다.
+볼트구멍 주변의 변형이 설계 고려사항인 경우, 공칭지압강도, $`P_{rb}`$는 식 (4.8-38)에 따라 산정한다. 이때, 설계강도는 ①에 따라 산정한 설계강도를 초과할 수 없다.
 
 $$
 P_{nb} = (4.64\alpha t + 1.53) d t F_u \tag{4.8-38}
@@ -5016,15 +5016,15 @@ $`d_h`$ : 나사못의 머리 지름 또는 와셔붙이 육각머리 직결나�
 
 <img src="../../assets/b990301ff5d725e1b91c9717f25990f9762794a8493bb37c579d183258f479ab.gif" alt="KCSC image"> : 유효빠짐저항 지름
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">: 나사못 하나당 접합판의 공칭전단강도
+$`P_{n,v}`$: 나사못 하나당 접합판의 공칭전단강도
 
-<img src="../../assets/a4802c81d75e40612d66b8dc5fead4d55160fedab5e9dff33625be5da4bdd53d.gif" alt="KCSC image"> : 제조자의 보고서 또는 독자적인 시험에 따라 결정한 나사못의 공칭전단강도
+$`P_{n,vs}`$ : 제조자의 보고서 또는 독자적인 시험에 따라 결정한 나사못의 공칭전단강도
 
-<img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭뽑힘강도
+$`P_{n,ot}`$ : 나사못 하나당 접합판의 공칭뽑힘강도
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭빠짐강도
+$`P_{n,ov}`$ : 나사못 하나당 접합판의 공칭빠짐강도
 
-<img src="../../assets/6900280a82688ddf89991f69d59efdc9e4359016da277477ab01700bcd704dbd.gif" alt="KCSC image"> : 제조자의 보고서 또는 독자적인 시험에 따라 결정한 나사못의 공칭인장강도
+$`P_{n,ts}`$ : 제조자의 보고서 또는 독자적인 시험에 따라 결정한 나사못의 공칭인장강도
 
 $`t_1`$ : 나사못 머리 또는 와셔와 접촉하는 부재의 두께
 
@@ -5048,9 +5048,9 @@ $`F_{u2}`$ : 나사못 머리 또는 와셔와 접촉하지 않는 부재의 인
 
 (1) 나사못 젖힘과 접합판 지압에 의한 전단강도 제한
 
-나사못 하나 당 접합판의 공칭전단강도, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 이 절에 따라 산정한다.
+나사못 하나 당 접합판의 공칭전단강도, $`P_{n,v}`$는 이 절에 따라 산정한다.
 
-① $`t_2`$/$`t_1`$ ≤ 1.0인 경우, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 다음 중, 최솟값으로 결정된다.
+① $`t_2`$/$`t_1`$ ≤ 1.0인 경우, $`P_{n,v}`$는 다음 중, 최솟값으로 결정된다.
 
 $$
 P_{nv} = 4.2(t_2^3 d)^{0.5} F_{u2} \tag{4.8-39}
@@ -5064,7 +5064,7 @@ $$
 P_{nv} = 2.7t_2 dF_{u2} \tag{4.8-41}
 $$
 
-② $`t_2`$/$`t_1`$ ＞ 2.5인 경우, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 다음 중, 최솟값으로 결정된다.
+② $`t_2`$/$`t_1`$ ＞ 2.5인 경우, $`P_{n,v}`$는 다음 중, 최솟값으로 결정된다.
 
 $$
 P_{nv} = 2.7t_1 dF_{u1} \tag{4.8-42}
@@ -5074,11 +5074,11 @@ $$
 P_{nv} = 2.7t_2 dF_{u2} \tag{4.8-43}
 $$
 
-③ 1.0 &lt; $`t_2`$/$`t_1`$ &lt; 2.5인 경우, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image">는 상기의 두 경우에서 계산된 값을 직선보간하여 결정한다.
+③ 1.0 &lt; $`t_2`$/$`t_1`$ &lt; 2.5인 경우, $`P_{n,v}`$는 상기의 두 경우에서 계산된 값을 직선보간하여 결정한다.
 
 (2) 나사못의 전단
 
-나사못의 공칭전단강도는 4.8.4에 정의한 <img src="../../assets/a4802c81d75e40612d66b8dc5fead4d55160fedab5e9dff33625be5da4bdd53d.gif" alt="KCSC image">로 한다. 4.8.4에 정의한 값 대신에 4.9.2.1절에 따라 결정한 강도저항계수를 사용할 수 있다. 단, 이때 <img src="../../assets/4b89177acf1c445c854369787f6ca58a8d04861eb41a749de7be01289358fedd.gif" alt="KCSC image">는 0.5 이상이어야 한다.
+나사못의 공칭전단강도는 4.8.4에 정의한 $`P_{n,vs}`$로 한다. 4.8.4에 정의한 값 대신에 4.9.2.1절에 따라 결정한 강도저항계수를 사용할 수 있다. 단, 이때 <img src="../../assets/4b89177acf1c445c854369787f6ca58a8d04861eb41a749de7be01289358fedd.gif" alt="KCSC image">는 0.5 이상이어야 한다.
 
 ##### 4.8.4.4 인장
 
@@ -5086,7 +5086,7 @@ $$
 
 ① 나사못 뽑힘강도
 
-나사못 하나당 접합판의 공칭뽑힘강도, <img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image">는 다음 식으로 산정한다.
+나사못 하나당 접합판의 공칭뽑힘강도, $`P_{n,ot}`$는 다음 식으로 산정한다.
 
 $$
 P_{not} = 0.85t_c dF_{u2} \tag{4.8-44}
@@ -5094,7 +5094,7 @@ $$
 
 ② 접합판 빠짐강도
 
-나사못 하나당 접합판의 공칭빠짐강도, <img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image">는 다음 식으로 산정한다.
+나사못 하나당 접합판의 공칭빠짐강도, $`P_{n,ov}`$는 다음 식으로 산정한다.
 
 $$
 P_{nov} = 1.5 t_1 d'_w F_{u1} \tag{4.8-45}
@@ -5120,7 +5120,7 @@ $$
 
 ③ 나사못의 인장
 
-나사못의 공칭인장강도는 4.8.4에서 정의한 <img src="../../assets/6900280a82688ddf89991f69d59efdc9e4359016da277477ab01700bcd704dbd.gif" alt="KCSC image">로 한다. 4.8.4에 정의한 값 대신에 4.9.2.1절에 따라 결정한 강도저항계수를 사용할 수 있다. 단, 이때 <img src="../../assets/4b89177acf1c445c854369787f6ca58a8d04861eb41a749de7be01289358fedd.gif" alt="KCSC image">는 0.5 이상이어야 한다.
+나사못의 공칭인장강도는 4.8.4에서 정의한 $`P_{n,ts}`$로 한다. 4.8.4에 정의한 값 대신에 4.9.2.1절에 따라 결정한 강도저항계수를 사용할 수 있다. 단, 이때 <img src="../../assets/4b89177acf1c445c854369787f6ca58a8d04861eb41a749de7be01289358fedd.gif" alt="KCSC image">는 0.5 이상이어야 한다.
 
 ##### 4.8.4.5 전단과 인장의 조합응력
 
@@ -5138,11 +5138,11 @@ $$
 
 $`T_u`$ : 나사못 하나당 소요인장강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭전단강도
+$`P_{n,v}`$ : 나사못 하나당 접합판의 공칭전단강도
 
 = <img src="../../assets/7153e7281177f426a9e5d7d81207f58b06c6ef5aea1e43f4c2f6627913fb1c3d.gif" alt="KCSC image">                               (4.8-48)
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭빠짐강도
+$`P_{n,ov}`$ : 나사못 하나당 접합판의 공칭빠짐강도
 
 =<img src="../../assets/bd648d19afa64033384f5997070c58a69b6e68e52f7b29f6728a68f214190b4d.gif" alt="KCSC image">                               (4.8-49)
 
@@ -5164,7 +5164,7 @@ $`\hat{\phi}`$ = 0.65
 
 ⑥ <img src="../../assets/8ba1a180357a965a9acc59b23a04b8cdead27d968a3dfcd7f09440fde4a67600.gif" alt="KCSC image"> ≥ 2.5
 
-접합부에 편심하중이 작용하여 나사에 비균일 빠짐하중이 발생하는 경우, 공칭 빠짐강도는 0.5<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image">로 산정한다.
+접합부에 편심하중이 작용하여 나사에 비균일 빠짐하중이 발생하는 경우, 공칭 빠짐강도는 0.5$`P_{n,ov}`$로 산정한다.
 
 (2) 전단과 나사못 뽑힘의 조합응력
 
@@ -5176,11 +5176,11 @@ $$
 \frac{V_u}{P_{nv}} + \frac{T_u}{P_{not}} \le 1.15 \phi \tag{4.8-50}
 $$
 
-여기서, <img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭전단강도
+여기서, $`P_{n,v}`$ : 나사못 하나당 접합판의 공칭전단강도
 
 = <img src="../../assets/668865a0706c0c88651316bb445a4bd567a816edff7fa26b7f4824aa5653af33.gif" alt="KCSC image">                           (4.8-51)
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image"> : 나사못 하나당 접합판의 공칭뽑힘강도
+$`P_{n,ov}`$ : 나사못 하나당 접합판의 공칭뽑힘강도
 
 = <img src="../../assets/2a7819824e5b7f2dcd1bf0161ed03981ee37a27d081caa5aae963a64b55e4a6d.gif" alt="KCSC image">                              (4.8-52)
 
@@ -5212,9 +5212,9 @@ $$
 
 $`T_u`$ : 소요인장강도
 
-<img src="../../assets/a4802c81d75e40612d66b8dc5fead4d55160fedab5e9dff33625be5da4bdd53d.gif" alt="KCSC image"> : 나사못의 공칭전단강도
+$`P_{n,vs}`$ : 나사못의 공칭전단강도
 
-<img src="../../assets/6900280a82688ddf89991f69d59efdc9e4359016da277477ab01700bcd704dbd.gif" alt="KCSC image"> : 나사못의 공칭인장강도
+$`P_{n,ts}`$ : 나사못의 공칭인장강도
 
 $`\hat{\phi}`$ : 4.8.4절에 따른 강도저항계수, ($`\hat{\phi}`$=0.50)
 
@@ -5230,7 +5230,7 @@ $`\hat{\phi}`$ : 4.8.4절에 따른 강도저항계수, ($`\hat{\phi}`$=0.50)
 
 대안으로, 4.9.2에 따라 결정한 강도저항계수 $`\hat{\phi}`$를 사용하여 독립적인 시험에 기반한 특정한 설계강도를 사용할 수 있다.
 
-④  <img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image">와 <img src="../../assets/24be56686a6d7e1334d0fd46dac7fe533c8bf3de6e1ea18b440865681adf7c02.gif" alt="KCSC image">는 제조자가 제공한 값을 사용할 수 있다.
+④  $`P_{n,tp}`$와 $`P_{n,vp}`$는 제조자가 제공한 값을 사용할 수 있다.
 
 (2) 4.8.5에서는 다음의 기호를 적용한다.
 
@@ -5262,21 +5262,21 @@ $`F_{\mu 2}`$ : 타정공구직결파스너의 머리 또는 와셔와 접촉하
 
 <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image"> : 타정공구직결파스너의 첨단부 길이 (그림 4.8-20 참고)
 
-<img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 공칭 지압강도 및 공칭젖힘강도
+$`P_{rb}`$ : 타정공구직결파스너 하나당 공칭 지압강도 및 공칭젖힘강도
 
-<img src="../../assets/7af83fdef17c0dcf45aae315725c60b40ae4e8c5a9c3646ecfc2aed970994c31.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 전단을 받을 때의 공칭뽑힘강도
+$`P_{n,os}`$ : 타정공구직결파스너 하나당 전단을 받을 때의 공칭뽑힘강도
 
-<img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 인장을 받을 때의 공칭뽑힘강도
+$`P_{n,ot}`$ : 타정공구직결파스너 하나당 인장을 받을 때의 공칭뽑힘강도
 
-<img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 공칭빠짐강도
+$`P_{n,ov}`$ : 타정공구직결파스너 하나당 공칭빠짐강도
 
 $`P_{n,i}`$ : 타정공구직결파스너 하나당 공칭인장강도
 
-<img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image"> : 타정공구직결파스너의 공칭인장강도
+$`P_{n,tp}`$ : 타정공구직결파스너의 공칭인장강도
 
-<img src="../../assets/df6043f33b726ecd70b75b3b73eb3d0f85696af5122948baa674381172019f3d.gif" alt="KCSC image"> : 타정공구직결파스너 하나당 공칭전단강도
+$`P_{n,v}`$ : 타정공구직결파스너 하나당 공칭전단강도
 
-<img src="../../assets/24be56686a6d7e1334d0fd46dac7fe533c8bf3de6e1ea18b440865681adf7c02.gif" alt="KCSC image"> : 타정공구직결파스너의 공칭전단강도
+$`P_{n,vp}`$ : 타정공구직결파스너의 공칭전단강도
 
 $`t_1`$ : 타정공구직결파스너의 머리 또는 와셔와 접촉하는 부재의 두께
 
@@ -5302,7 +5302,7 @@ $`t_w`$ : 강재 와셔의 두께
 
 ①  타정공구로 직결한 파스너의 인장강도
 
-타정공구직결파스너의 공칭인장강도, <img src="../../assets/341c15718d2b8b65dc09c179b3be8060a521e32ef49792dc20867422f9304738.gif" alt="KCSC image">는 식 4.8-54에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
+타정공구직결파스너의 공칭인장강도, $`P_{n,tp}`$는 식 4.8-54에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
 
 $$
 P_{ntp} = (d / 2)^2 \pi F_{uh} \tag{4.8-54}
@@ -5322,13 +5322,13 @@ $$
 
 ②  타정공구로 직결한 파스너의 뽑힘강도
 
-타정공구직결파스너의 공칭뽑힘강도, <img src="../../assets/afbad3fe923fc0b77d6b6f2768f121858f6672a246a34645c9542855dd6845d9.gif" alt="KCSC image">는 4.9.2에 따라 산정한 강도저항계수, <img src="../../assets/1c3e3c3b648e219d62b808b3e7be60414799bd0351b20b36dd3798c63f18ff81.gif" alt="KCSC image">를 사용하여 독자적인 시험을 통하여 결정하여야 한다. 대안으로, 타정공구직결파스너의 전체 첨단부 길이, <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image">가 $`t_2`$보다 짧은 접합부의 경우에는 다음의 강도저항계수를 사용하여 설계강도를 산정할 수 있다.
+타정공구직결파스너의 공칭뽑힘강도, $`P_{n,ot}`$는 4.9.2에 따라 산정한 강도저항계수, <img src="../../assets/1c3e3c3b648e219d62b808b3e7be60414799bd0351b20b36dd3798c63f18ff81.gif" alt="KCSC image">를 사용하여 독자적인 시험을 통하여 결정하여야 한다. 대안으로, 타정공구직결파스너의 전체 첨단부 길이, <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image">가 $`t_2`$보다 짧은 접합부의 경우에는 다음의 강도저항계수를 사용하여 설계강도를 산정할 수 있다.
 
 $`\hat{\phi}`$ = 0.40
 
 ③  타정공구로 직결한 파스너 접합판의 빠짐강도
 
-접합판의 공칭빠짐강도, <img src="../../assets/7340faa3cb710b43c384d03ec09dbcd396bc52891f084b97b09c8061534365a0.gif" alt="KCSC image">는 식 4.8-56에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
+접합판의 공칭빠짐강도, $`P_{n,ov}`$는 식 4.8-56에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
 
 $$
 P_{nov} = \alpha_w t_1 d'_w F_{u1} \tag{4.8-56}
@@ -5350,7 +5350,7 @@ $`\hat{\phi}`$ = 0.50
 
 ①  타정공구로 직결한 파스너의 전단강도
 
-타정공구로 직결한 파스너의 공칭전단강도, <img src="../../assets/24be56686a6d7e1334d0fd46dac7fe533c8bf3de6e1ea18b440865681adf7c02.gif" alt="KCSC image">는 식 (4.8-57)에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
+타정공구로 직결한 파스너의 공칭전단강도, $`P_{n,vp}`$는 식 (4.8-57)에 따라 산정하며, 다음의 강도저항계수를 사용해야 한다.
 
 $$
 P_{nvp} = 0.6 (d / 2)^2 \pi F_{uh} \tag{4.8-57}
@@ -5362,7 +5362,7 @@ $`\hat{\phi}`$ = 0.60
 
 ②  접합판 지압강도와 파스너 젖힘강도
 
-타정공구로 직결한 파스너의 전체 첨단부 길이, <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image">가 $`t_2`$보다 짧은 타정공구직결파스너의 경우, 접합판의 공칭 지압강도와 젖힘강도, <img src="../../assets/755f43ee3adc580c98b6a3478f335e2fb8e4494c2bd1bab2d7d59703b7e4288b.gif" alt="KCSC image">는 식 (4.8-58)에 따라 산정한다. 설계강도를 산정하기 위해 다음의 강도저항계수를 사용해야 한다.
+타정공구로 직결한 파스너의 전체 첨단부 길이, <img src="../../assets/47e87344196ea47c5cef67f7419681c6b7dbb1540c8e7dcdae5512f810180d60.gif" alt="KCSC image">가 $`t_2`$보다 짧은 타정공구직결파스너의 경우, 접합판의 공칭 지압강도와 젖힘강도, $`P_{rb}`$는 식 (4.8-58)에 따라 산정한다. 설계강도를 산정하기 위해 다음의 강도저항계수를 사용해야 한다.
 
 $$
 P_{nvp} = \alpha_b d_s t_1 F_{u1} \tag{4.8-58}
@@ -5384,7 +5384,7 @@ $`\hat{\phi}`$ = 0.80
 
 ③  전단에 의한 파스너 뽑힘강도
 
-깊이가 0.6$`t_2`$ 이상인 강재를 관통한 타정공구직결파스너의 경우, 전단을 받을 때의 파스너 공칭뽑힘강도, <img src="../../assets/7af83fdef17c0dcf45aae315725c60b40ae4e8c5a9c3646ecfc2aed970994c31.gif" alt="KCSC image">는 식 (4.8-59)에 따라 산정한다. 설계강도를 산정하기 위해 다음의 강도저항계수를 사용해야 한다.
+깊이가 0.6$`t_2`$ 이상인 강재를 관통한 타정공구직결파스너의 경우, 전단을 받을 때의 파스너 공칭뽑힘강도, $`P_{n,os}`$는 식 (4.8-59)에 따라 산정한다. 설계강도를 산정하기 위해 다음의 강도저항계수를 사용해야 한다.
 
 $$
 P_{nos} = \frac{d_{ae}^{1.5} t_2^{0.2} (F_{y2} E^2)^{1/3}}{30} \tag{4.8-59}
@@ -6726,7 +6726,7 @@ $$
 
 ① 전체좌굴
 
-전체좌굴하중 <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">은 다음과 같이 산정해야 한다.
+전체좌굴하중 $`P_{cse}`$은 다음과 같이 산정해야 한다.
 
 $$
 P_{cre} = A_{g} F_{cre} \tag{4.13-4}
@@ -6794,7 +6794,7 @@ $$
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트
 
-② 국부좌굴 ($`F_{csl}`$, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
+② 국부좌굴 ($`F_{csl}`$, $`P_{csl}`$)
 
 부재의 국부좌굴강도는 다음과 같이 단면의 요소 중 가장 작은 좌굴응력을 기반으로 해야 한다.
 
@@ -6818,9 +6818,9 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 요소의 평판 폭
 
-③ 단면형상변형좌굴 ($`F_{csd}`$, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
+③ 단면형상변형좌굴 ($`F_{csd}`$, $`P_{csd}`$)
 
-이 장의 규정은 보강재가 단순 끝단스티프너인 모든 열린 단면에 적용하고 복합 끝단스티프너인 경우에는 동일한 치수의 보강플랜지가 있는 열린 단면에 적용한다. 탄성 단면형상변형좌굴 하중 <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">는 다음과 같이 계산해야 한다.
+이 장의 규정은 보강재가 단순 끝단스티프너인 모든 열린 단면에 적용하고 복합 끝단스티프너인 경우에는 동일한 치수의 보강플랜지가 있는 열린 단면에 적용한다. 탄성 단면형상변형좌굴 하중 $`P_{csd}`$는 다음과 같이 계산해야 한다.
 
 $$
 P_{crd} = A_g F_{crd} \tag{4.13-10}
@@ -6908,7 +6908,7 @@ $$
 
 ##### 4.13.3.2 구멍이 있는 압축 부재
 
-(1) 구멍이 있는 부재의 전체좌굴 ($`F_{cse}`$, <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">)
+(1) 구멍이 있는 부재의 전체좌굴 ($`F_{cse}`$, $`P_{cse}`$)
 
 전체좌굴강도인 <img src="../../assets/671344d5d447d9ba7abb61074d8de2b06c487fbf58a2df3fad26c607d46a7870.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
@@ -7002,11 +7002,11 @@ $$
 
 변수 <img src="../../assets/44bdcaa8fb71454abc70c19926bf8e410a9eb2a717eb4e89b6d2bb599175f8bc.gif" alt="KCSC image">, <img src="../../assets/031f2669b29a76983a28c9ef5eb3c72464aefa6417cab2134c33e77303f582c3.gif" alt="KCSC image">, <img src="../../assets/7639c9ff9647e1c9424ec57394b95f4e4637644d15775361c2b8b2f1ce0c3ad3.gif" alt="KCSC image">, <img src="../../assets/0c252992cccb0f63c721ae1eef737285f760d938d14699907c81d0a2a1401409.gif" alt="KCSC image"> 와 <img src="../../assets/8c7b8cebf9e4b8207eb0e01ca4ab1abacdabb6c8d4d555368f594eb8de99a05e.gif" alt="KCSC image">는 표 4.13-2에 정의되어 있고, 4.3와 4.5는 4.13.3.1(1)에 정의되어 있다.
 
-(2) 구멍이 있는 부재의 국부좌굴($`F_{csl}`$, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
+(2) 구멍이 있는 부재의 국부좌굴($`F_{csl}`$, $`P_{csl}`$)
 
 구멍이 있는 부재의 국부좌굴은 4.13.3.1(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비보강인 요소와 구멍이 없는 별도의 요소로 계산 한다. 구멍 위치에서 비보강인 요소의 경우, 좌굴응력은 순단면을 고려하기 위해 <img src="../../assets/c0c9bd7de5de973ec336669b3c3f4e141045a3151ff515206e40e8f4786f8963.gif" alt="KCSC image"> 비율을 곱하여 수정한다.
 
-(3) 구멍이 있는 부재의 단면형상변형좌굴($`F_{csd}`$, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
+(3) 구멍이 있는 부재의 단면형상변형좌굴($`F_{csd}`$, $`P_{csd}`$)
 
 4.13.3.1(3)의 기하학적 기준을 충족하고 웨브에 구멍이 있는 부재의 경우 단면형상변형좌굴 강도는 4.13.3.1(3)에 따라 결정하고, 식 4.12-14및 4.13-15에서의 두께 $`t_{\ddagger}`$는 다음과 같이 수정된 두께 $`t_{\tau}`$로 대체한다.
 
