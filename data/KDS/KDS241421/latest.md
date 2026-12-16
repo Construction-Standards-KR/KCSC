@@ -6377,7 +6377,7 @@ F_{tie} = l_i \cdot 10 N/m \ge 70 kN \tag{4.6-26}
 $$
 
 여기서, <img src="../../assets/97f8d58e8081056ebef9daaec21d68665878d5c356413fad1aec3b6eec9b32de.gif" alt="KCSC image">= 타이의 작용인장력
-<img src="../../assets/c55976ec2455dcf1be1dc0d92168faa1ec1f8aa49a36c2e8847c9b563f9a8753.gif" alt="KCSC image"> = 외측 경간길이
+$`l_s`$ = 외측 경간길이
 
 ③ 구조물 내부에 테두리 보가 설치되는 구조물은 완전 정착된 외부 테두리 보의 경우와 동일한 방법으로 주변타이를 배치하여야 한다.
 
