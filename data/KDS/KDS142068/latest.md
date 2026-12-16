@@ -276,9 +276,9 @@ captured_blocks_sha256: "ec5f00d7012f453fee67f850b0c061c6d2fb202303d4ff6eaddfc82
 
 ·<img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">: 횡방향 하중과 연직하중에 의한 횡방향 이동을 반영하기 위한 계수로서, 비횡구속골조에 대한 휨모멘트 확대계수
 
-·<img src="../../assets/1c230b99abbec0eb84bf1fc44ee0bfa6d8ef0f0cae0cedea4b99141218d012c0.gif" alt="KCSC image">: 압축연단 콘크리트의 변형률
+·$`\varepsilon_c`$: 압축연단 콘크리트의 변형률
 
-·<img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">: 콘크리트의 극한변형률
+·$`\varepsilon_{cu}`$: 콘크리트의 극한변형률
 
 ·<img src="../../assets/a93494cc5f0c35a6d6835010c18d0cf1e30f94be5639b97e13435e7b2a6ffaeb.gif" alt="KCSC image">: 공칭 강도에서 최외단 인장 GFRP 보강근의 순인장변형률(크리프, 건조수축 및 온도에 의해 발생한 변형률 제외)
 
@@ -286,7 +286,7 @@ captured_blocks_sha256: "ec5f00d7012f453fee67f850b0c061c6d2fb202303d4ff6eaddfc82
 
 ·<img src="../../assets/aa78114b0e8369313446dc716c7327a7f44ba2154a9f0b3e735f56a2915f282c.gif" alt="KCSC image">: GFRP 보강근의 보장파괴변형률
 
-·<img src="../../assets/f4b4ba1080a07ec047ec69388907445da1ddfac7402caa1e3d8ecfdf89718cbe.gif" alt="KCSC image">: 콘크리트 등가직사각형 압축응력블럭의 크기를 나타내는 계수로서 KDS 14 20 20과 동일
+·$`\eta`$: 콘크리트 등가직사각형 압축응력블럭의 크기를 나타내는 계수로서 KDS 14 20 20과 동일
 
 ·<img src="../../assets/ed91faf6c929d08bf54d314930fda1685b6e1aa0df3bf04937b7caefe43cb876.gif" alt="KCSC image">: 장기 추가처짐에 대한 계수
 
@@ -468,7 +468,7 @@ $$
 \phi M_n \ge M_u \tag{4.2-1}
 $$
 
-② 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 힘의 평형조건과 변형률의 적합조건에 기초하여 산정하여야 하며, KDS 14 20 20 (4.1.1(7))의 응력-변형률 관계를 이용한 압축연단 콘크리트의 변형률 <img src="../../assets/1c230b99abbec0eb84bf1fc44ee0bfa6d8ef0f0cae0cedea4b99141218d012c0.gif" alt="KCSC image">와 중립축의 깊이 $`c`$를 먼저 구한 후에 공칭휨강도를 계산한다.
+② 공칭휨강도 <img src="../../assets/83782c079660ef9b41fff31c0706dfce951639e8391e307f18e8109442e2c973.gif" alt="KCSC image">은 힘의 평형조건과 변형률의 적합조건에 기초하여 산정하여야 하며, KDS 14 20 20 (4.1.1(7))의 응력-변형률 관계를 이용한 압축연단 콘크리트의 변형률 $`\varepsilon_c`$와 중립축의 깊이 $`c`$를 먼저 구한 후에 공칭휨강도를 계산한다.
 
 ③ GFRP 보강 휨부재의 파괴는 최외단 인장 GFRP 보강근의 순인장변형률 <img src="../../assets/de31d6bfc253ef00eb89568c7d498a7f80e152b51ad2ebdf8aa365801621a6e4.gif" alt="KCSC image">와 GFRP 보강근의 설계파괴변형률 <img src="../../assets/096b2768aa5a9da934b9aba8248a6221f74f1fecf7ef111ce22724df1bfe26a7.gif" alt="KCSC image">의 관계에 따라 콘크리트의 압축파괴, GFRP 보강근의 인장파단, 콘크리트의 압축파괴와 GFRP 보강근의 인장파단이 동시에 발생하는 균형파괴로 구분할 수 있다. <img src="../../assets/b913cb8ba9fe2a9d76087786c0350669cfe9cbdf77c765f446ec72fa9f35718b.gif" alt="KCSC image">인 경우 GFRP 보강근이 인장파단되는 인장지배단면, <img src="../../assets/0b30bc1233011cffd816a36d0740fcc2103365dad5f35f9ee1a42c3974d643d8.gif" alt="KCSC image">인 경우 콘크리트 압축파괴가 발생하는 압축지배단면,<img src="../../assets/6db6083db41529172ce358624e2e906e562b66b7793ce56e505d8a4b901b296f.gif" alt="KCSC image">인 경우 변화구간 단면이라고 한다.
 

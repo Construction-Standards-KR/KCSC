@@ -298,7 +298,7 @@ $`W`$   ：풍하중 또는 이와 관련된 내부모멘트나 힘
 
 <img src="../../assets/5fcd6b4446a49154a37ca73af72332118b1cb7ce899122001c2c04a5488ef3b5.gif" alt="KCSC image">  ：계수하중에 대한 변위(mm)
 
-<img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">    ：면적 <img src="../../assets/2ab471f4b5dce5589f5c7845b17c588b6e7d63d2526cd60831696387d674808a.gif" alt="KCSC image">에 대한 휨인장철근면적 $`A_s`$의 비율
+$`\rho`$    ：면적 <img src="../../assets/2ab471f4b5dce5589f5c7845b17c588b6e7d63d2526cd60831696387d674808a.gif" alt="KCSC image">에 대한 휨인장철근면적 $`A_s`$의 비율
 
 <img src="../../assets/2899b87184c1e5b7ec4b24e5b60fd4ee9a6a6c529f59406761897003aef9e6c2.gif" alt="KCSC image">   ：균형철근비
 

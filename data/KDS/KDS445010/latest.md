@@ -112,7 +112,7 @@ $$
 
 여기서, MR     : 회복탄성계수(MPa)
 
-<img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">      : 체적응력(=σ1+σ2+σ3)(kPa)
+$`\theta`$      : 체적응력(=σ1+σ2+σ3)(kPa)
 
 k1, k2   : 구성모델의 모델계수
 

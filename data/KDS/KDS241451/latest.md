@@ -1445,7 +1445,7 @@ $$
 
 여기서, <img src="../../assets/fd4149db06135bf50c10250b3ad7beb65b3309c9f5cf5a9da1f2f9d8ae93d6dc.gif" alt="KCSC image"> = 재하면적 바닥의 연직응력(MPa)
 
-<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image"> = 포아송 비
+$`\nu`$ = 포아송 비
 
 $`r`$ = 원형 기초의 반지름 또는 정사각형 기초의 B/2(mm)
 
@@ -1455,7 +1455,7 @@ $`r`$ = 원형 기초의 반지름 또는 정사각형 기초의 B/2(mm)
 
 <img src="../../assets/d2744cd0def8ac59eb7a4d1d98deaab3df6c431a3812065c880ae6dd5383179d.gif" alt="KCSC image"> = 기초의 모양과 강성에 관한 계수
 
-다. 강성기초의 경우 <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">는 표 3.2-2에 제시된 <img src="../../assets/d2744cd0def8ac59eb7a4d1d98deaab3df6c431a3812065c880ae6dd5383179d.gif" alt="KCSC image">를 이용하여 구할 수 있다. 실내시험결과를 이용할 수 없다면, 암반의 종류에 따른 전형적인 포아송 비(<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">)를 표 3.2-3에서 구한다. 암반의 변형계수인 <img src="../../assets/371b1c239f9f4b70faae4119ec63d85c0e089cf7ffeda4bf648da3a5b1490644.gif" alt="KCSC image">은 현장시험과 실내시험의 결과를 바탕으로 결정되어야 한다. 또는 <img src="../../assets/371b1c239f9f4b70faae4119ec63d85c0e089cf7ffeda4bf648da3a5b1490644.gif" alt="KCSC image">은 암질지수(RQD)로부터 계산된 암반의 불연속면의 빈도를 고려한 저항계수 <img src="../../assets/10f18d18b54a67819a2e20b0ef1862ca3bbd4af6f3ab73eba5688d3569e2ebd4.gif" alt="KCSC image">와 일축압축시험으로부터 구한 신선암의 탄성계수 <img src="../../assets/9f2e04ec30235dbf3a92ebaafd8349820f44752fe51e8bb583e1fa3a08f410a2.gif" alt="KCSC image">를 곱하여 다음과 같이 구할 수 있다(Gardner, 1987).
+다. 강성기초의 경우 <img src="../../assets/b3222cd448ace2777503a6ad5cb056acb6fe02a294e8748b06183a03116aa77b.gif" alt="KCSC image">는 표 3.2-2에 제시된 <img src="../../assets/d2744cd0def8ac59eb7a4d1d98deaab3df6c431a3812065c880ae6dd5383179d.gif" alt="KCSC image">를 이용하여 구할 수 있다. 실내시험결과를 이용할 수 없다면, 암반의 종류에 따른 전형적인 포아송 비($`\nu`$)를 표 3.2-3에서 구한다. 암반의 변형계수인 <img src="../../assets/371b1c239f9f4b70faae4119ec63d85c0e089cf7ffeda4bf648da3a5b1490644.gif" alt="KCSC image">은 현장시험과 실내시험의 결과를 바탕으로 결정되어야 한다. 또는 <img src="../../assets/371b1c239f9f4b70faae4119ec63d85c0e089cf7ffeda4bf648da3a5b1490644.gif" alt="KCSC image">은 암질지수(RQD)로부터 계산된 암반의 불연속면의 빈도를 고려한 저항계수 <img src="../../assets/10f18d18b54a67819a2e20b0ef1862ca3bbd4af6f3ab73eba5688d3569e2ebd4.gif" alt="KCSC image">와 일축압축시험으로부터 구한 신선암의 탄성계수 <img src="../../assets/9f2e04ec30235dbf3a92ebaafd8349820f44752fe51e8bb583e1fa3a08f410a2.gif" alt="KCSC image">를 곱하여 다음과 같이 구할 수 있다(Gardner, 1987).
 
 <img src="../../assets/e9b8f2d895155866b0e0bd71a69bf60ff631ae4553df2d7b8f3337c030f11884.gif" alt="KCSC image">                       (3.2.16)
 
@@ -4428,7 +4428,7 @@ $$
 
 ② <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> 방법
 
-가. 유효응력법에 근거한 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> 방법은 말뚝의 주면마찰력을 예측하는데 이용된다. MPa을 단위로 하는 공칭 단위 주면마찰력은 다음 식과 같이 유효응력에 근거하여 정의된다.
+가. 유효응력법에 근거한 $`\theta`$ 방법은 말뚝의 주면마찰력을 예측하는데 이용된다. MPa을 단위로 하는 공칭 단위 주면마찰력은 다음 식과 같이 유효응력에 근거하여 정의된다.
 
 $$
 q_s = \beta \sigma_v' \tag{3.3-10}
@@ -4506,9 +4506,9 @@ $$
 
 나. Nordlund 방법은 점성토의 변단면(nonprismatic) 말뚝에 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">방법을 적용하는데 사용한다. 이 경우 저항계수는 표 3.1-2에 명시된 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">방법의 계수를 사용한다.
 
-③ <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image"> 방법
+③ $`\lambda`$ 방법
 
-<img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image"> 방법은 단위 주면마찰력을 수동토압과 관련지어 사용하며 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구한다.
+$`\lambda`$ 방법은 단위 주면마찰력을 수동토압과 관련지어 사용하며 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구한다.
 
 $$
 q_s = \lambda (\sigma_v' + 2 S_u) \tag{3.3-11}
@@ -5068,7 +5068,7 @@ $$
 
 (2) 주면마찰력
 
-① 사질토에 설치된 현장타설말뚝의 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> 방법에 의한 공칭지지력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구하며, 단위는 MPa이다.
+① 사질토에 설치된 현장타설말뚝의 $`\theta`$ 방법에 의한 공칭지지력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구하며, 단위는 MPa이다.
 
 $$
 0.25 \le \beta \le 1.2 \text{ 일 때, } q_s = \beta \sigma_v' \le 0.19 \tag{3.4-4}
@@ -5956,7 +5956,7 @@ $$
 
 ##### 3.9.5.3 활동
 
-3.2.3.3의 규정을 적용한다. 보강토체 바닥면의 활동마찰계수는 기초 지반의 마찰각을 사용하여 결정한다. 띠보강재와 같은 불연속 보강재의 경우에 활동마찰계수는 보강토체의 마찰각 <img src="../../assets/b87ef77b0b38c78f905ca36dfab1789093ad4627b754c0d19b90581b46304945.gif" alt="KCSC image">와 기초 지반의 마찰각 <img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image"> 중 작은 값을 사용해야 한다. 격자나 판 형태의 연속 보강재의 경우 활동마찰계수는 <img src="../../assets/b87ef77b0b38c78f905ca36dfab1789093ad4627b754c0d19b90581b46304945.gif" alt="KCSC image">, <img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image"> 및 흙-보강재 접촉 내부마찰각 <img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image"> 중 가장 작은 값을 사용해야 한다. 만약 측정한 값이 없다면 기초지반의 최대 마찰각(<img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image">)을 30°로, 최대 흙-보강재 상호 내부마찰각 <img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">를 <img src="../../assets/a5c9ef5fe98fa04e372383bf925348196625099a4fa46e37875f26e485dbe833.gif" alt="KCSC image">로 가정하여, 사용할 수 있다.
+3.2.3.3의 규정을 적용한다. 보강토체 바닥면의 활동마찰계수는 기초 지반의 마찰각을 사용하여 결정한다. 띠보강재와 같은 불연속 보강재의 경우에 활동마찰계수는 보강토체의 마찰각 <img src="../../assets/b87ef77b0b38c78f905ca36dfab1789093ad4627b754c0d19b90581b46304945.gif" alt="KCSC image">와 기초 지반의 마찰각 <img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image"> 중 작은 값을 사용해야 한다. 격자나 판 형태의 연속 보강재의 경우 활동마찰계수는 <img src="../../assets/b87ef77b0b38c78f905ca36dfab1789093ad4627b754c0d19b90581b46304945.gif" alt="KCSC image">, <img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image"> 및 흙-보강재 접촉 내부마찰각 $`\rho`$ 중 가장 작은 값을 사용해야 한다. 만약 측정한 값이 없다면 기초지반의 최대 마찰각(<img src="../../assets/0bf27b81f15894033cb4372d065cc423b4aff241e83ef929c3d23653460a8b72.gif" alt="KCSC image">)을 30°로, 최대 흙-보강재 상호 내부마찰각 $`\rho`$를 <img src="../../assets/a5c9ef5fe98fa04e372383bf925348196625099a4fa46e37875f26e485dbe833.gif" alt="KCSC image">로 가정하여, 사용할 수 있다.
 
 ##### 3.9.5.4 지지력
 

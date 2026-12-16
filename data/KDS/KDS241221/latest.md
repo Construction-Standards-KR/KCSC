@@ -682,7 +682,7 @@ $`D`$ = 교량 총높이(m) (그림 4.10-1 참조)
 
 ##### 4.10.2.2 태풍이나 돌풍에 취약한 지역에 위치한 중대지간 교량의 설계풍압
 
-구조물의 정적설계를 위한 단위면적당 작용하는 풍압 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">(Pa)는 설계기준풍속 <img src="../../assets/f16637763313aed13265808d9be86ffa96101977ca185af5149654bf41eaeb91.gif" alt="KCSC image">(m/s), 공기밀도 <img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">(=1.25kg/m3), 항력계수 $`C_D`$ 및 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">를 사용하여 식 (4.10-3)에 의하여 구한다.
+구조물의 정적설계를 위한 단위면적당 작용하는 풍압 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">(Pa)는 설계기준풍속 <img src="../../assets/f16637763313aed13265808d9be86ffa96101977ca185af5149654bf41eaeb91.gif" alt="KCSC image">(m/s), 공기밀도 $`\rho`$(=1.25kg/m3), 항력계수 $`C_D`$ 및 거스트계수 <img src="../../assets/d433e22adc8b2c2ae02ab572e616fd5fe8e36e5e7a8085d5ee6570ebe61f9f5b.gif" alt="KCSC image">를 사용하여 식 (4.10-3)에 의하여 구한다.
 
 <img src="../../assets/e093b4343aa797aab6572b548fa7958162b577bb991835fbeff9704fdd992f22.gif" alt="KCSC image"> <img src="../../assets/d937da2634a8a7a89bd59f6eaaedaaca271d94f2c2c61beec11936a797c78c6e.gif" alt="KCSC image">                (4.10-3)
 
@@ -1100,7 +1100,7 @@ $$
 R_B = 1 + \frac{\theta}{45^\circ} \tag{4.18-7}
 $$
 
-여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">  = 그림 4.18-1에 나타낸 꺾임 혹은 곡선영역의 회전 각도(단위: 도)
+여기서, $`\theta`$  = 그림 4.18-1에 나타낸 꺾임 혹은 곡선영역의 회전 각도(단위: 도)
 
 <img src="../../assets/8a804afd3752a959aafdfeb937bdedd142c359644e88753f75e82ef933d24d54.gif" alt="KCSC image">
 

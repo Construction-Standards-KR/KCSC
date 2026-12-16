@@ -700,15 +700,15 @@ $$
 
 ##### 4.15.5.1 가새골조
 
-(1) 비탄성해석으로 설계된 가새골조에서 가새는 설계하중을 받을 때 탄성상태로 남아 있도록 설계되어야 한다. 기둥과 압축가새에 대한 소요축방향강도는 <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">(0.85<img src="../../assets/ad777b0f5b882ac7fc2c143fd4e312d136dba6721a45e6adddf3e7e4d82519bf.gif" alt="KCSC image">)를 초과해서는 안 된다.
+(1) 비탄성해석으로 설계된 가새골조에서 가새는 설계하중을 받을 때 탄성상태로 남아 있도록 설계되어야 한다. 기둥과 압축가새에 대한 소요축방향강도는 $`\phi_c`$(0.85<img src="../../assets/ad777b0f5b882ac7fc2c143fd4e312d136dba6721a45e6adddf3e7e4d82519bf.gif" alt="KCSC image">)를 초과해서는 안 된다.
 
-여기서, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">＝0.90
+여기서, $`\phi_c`$＝0.90
 
 ##### 4.15.5.2 모멘트골조
 
-(1) 비탄성해석으로 설계된 모멘트골조에서 기둥의 소요축방향강도는 <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">(0.75<img src="../../assets/ad777b0f5b882ac7fc2c143fd4e312d136dba6721a45e6adddf3e7e4d82519bf.gif" alt="KCSC image">)를 넘어서는 안 된다.
+(1) 비탄성해석으로 설계된 모멘트골조에서 기둥의 소요축방향강도는 $`\phi_c`$(0.75<img src="../../assets/ad777b0f5b882ac7fc2c143fd4e312d136dba6721a45e6adddf3e7e4d82519bf.gif" alt="KCSC image">)를 넘어서는 안 된다.
 
-여기서, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">＝0.90
+여기서, $`\phi_c`$＝0.90
 
 #### 4.15.6 기둥 및 기타 압축부재
 

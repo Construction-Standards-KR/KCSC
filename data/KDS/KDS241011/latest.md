@@ -988,7 +988,7 @@ $`S`$   = 보 또는 복부판의 간격(mm) (4.6.3.1)
 
 <img src="../../assets/26829f525bb47e3d21128dbcd9c3892fb2fa07b009e242f53bfc6ff38330b6c9.gif" alt="KCSC image">   = 강재격자 혹은 주름진 강판의 높이(mm) (4.6.3.1)
 
-<img src="../../assets/91de27ebae09f9b88f7a37b886e156d22768c091075bc787a92f36300bfadf73.gif" alt="KCSC image">   = 구조적 덧씌움 두께(mm) (4.6.3.1)
+$`t_0`$   = 구조적 덧씌움 두께(mm) (4.6.3.1)
 
 <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">   = 콘크리트 슬래브의 두께(mm) (4.6.3.1)
 
@@ -1008,9 +1008,9 @@ $`W`$  = 최외측 면간의 교폭(mm) (4.6.3.1)
 
 <img src="../../assets/9c864608379e2519da16c2cb90afbe67f57e3b90bfd1863706d3ffdd617bbdd5.gif" alt="KCSC image">  = 지지되지 않은 형상의 처짐에 대한 모멘트나 응력의 확대계수 (4.5.3.3 (2))
 
-<img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">   = 사교의 사각(도) (4.6.3.1) (4.6.4)
+$`\theta`$   = 사교의 사각(도) (4.6.3.1) (4.6.4)
 
-<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">   = 포아송 비 (4.6.3.1)
+$`\nu`$   = 포아송 비 (4.6.3.1)
 
 <img src="../../assets/80b8dac66f12205aa6dbb6ab250a243d77a117cddea8f42345f3b5268db33792.gif" alt="KCSC image">  = 2차 효과를 고려한 설계응력(MPa) (4.5.3.3 (2))
 
@@ -1598,7 +1598,7 @@ $`S`$  = 보 또는 복부판의 간격(mm)
 
 <img src="../../assets/26829f525bb47e3d21128dbcd9c3892fb2fa07b009e242f53bfc6ff38330b6c9.gif" alt="KCSC image">  = 강재 격자구조 또는 주름진 강판의 높이(mm)
 
-<img src="../../assets/91de27ebae09f9b88f7a37b886e156d22768c091075bc787a92f36300bfadf73.gif" alt="KCSC image">  = 구조적 덧씌움의 두께(mm)
+$`t_0`$  = 구조적 덧씌움의 두께(mm)
 
 <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">  = 콘크리트 슬래브의 두께(mm)
 
@@ -1608,7 +1608,7 @@ $`W`$  = 최외측 면간의 교폭(mm)
 
 <img src="../../assets/926b7f4dcc5fdecd9d1b05c6544d6eada0f9c0926b63bf6b79a98c0d32ffdf64.gif" alt="KCSC image">  = 사교의 사각(도)
 
-<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">  = 포아송비
+$`\nu`$  = 포아송비
 
 (12) 별도로 규정되지 않는다면, 여기서 사용되거나 4.6.3.2와 4.6.3.3에 있는 면적과 단면2차모멘트, 비틀림상수에 대한 구조적인 인자들은 공용중 합성단면의 단면상수를 적용한다.
 
@@ -1762,7 +1762,7 @@ $$
 r=1.05-0.25\tan\theta \le 1.00 \tag{4.6-17}
 $$
 
-여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image"> = 사각(도)
+여기서, $`\theta`$ = 사각(도)
 
 #### 4.6.5 트러스교와 아치교의 근사적 해석방법
 

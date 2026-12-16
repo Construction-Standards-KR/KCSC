@@ -234,7 +234,7 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·<img src="../../assets/2d73e5e146c415ae19be26bc3dabbdc41b7e327c1eace5a090c0360875640acf.gif" alt="KCSC image">: 각 층 격막의 중량
 
-·<img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">: 상대에너지소산률, <img src="../../assets/e88a804d4f1e3f9653b7e536244bf77aac25927820696bacf7186332396fe30a.gif" alt="KCSC image">
+·$`\theta`$: 상대에너지소산률, <img src="../../assets/e88a804d4f1e3f9653b7e536244bf77aac25927820696bacf7186332396fe30a.gif" alt="KCSC image">
 
 ·<img src="../../assets/101df2a5d3dc43d10782bdab6db6c3a416b29a5c0d145f71dc5df4eb25ca2d7b.gif" alt="KCSC image">, <img src="../../assets/29f76700b20b6c3ba60a472fa256440b45686f67a4a0896e45acd6cb263fda52.gif" alt="KCSC image">: 한계변위비의 정방향(+)과 부방향(-) 변위비
 

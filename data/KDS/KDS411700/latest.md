@@ -932,7 +932,7 @@ $$
 
 <img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image"> 및 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">：밑면으로부터 층바닥 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image"> 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">까지의 높이(m)
 
-<img src="../../assets/39de66308d5f23ddca4be280e27d714b840ae4cc7907f32b86fbb0801e1dd2c3.gif" alt="KCSC image">：다음에 의해 결정되는 전도모멘트감소계수
+$`\tau`$：다음에 의해 결정되는 전도모멘트감소계수
 
 ① 최상층으로부터 10번째 층까지는  1.0
 
@@ -962,7 +962,7 @@ $$
 
 (3) 변위해석만을 목적으로 할 경우에는 건축물의 고유주기 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image">의 산정에 7.2-3에 제시된 주기의 상한값을 적용할 필요는 없다.
 
-또한, 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 <img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image">효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">는 7.2.8.2에 정의된 안정계수이다.
+또한, 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 <img src="../../assets/6fb2b822df39316eabb0e40226e12673bee434752ccce8409fcb3481b1b0e027.gif" alt="KCSC image">효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
 
 ##### 7.2.8.2 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
 
@@ -982,17 +982,17 @@ $$
 
 <img src="../../assets/45cdbec92be9ec9621bb2fa9ffeeb7da7ab8ee97c91fa6822c634df38b648ef6.gif" alt="KCSC image">：표 6.2-1에 의한 변위증폭계수
 
-(2) 식 (7.2-14)에 따라 산정한 안정계수 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">는 다음 식에 의한 <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image">를 초과할 수 없다. <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">가 <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image">를 초과할 경우에는 구조물이 불안정할 가능성이 크기 때문에 재설계하여야 한다.
+(2) 식 (7.2-14)에 따라 산정한 안정계수 $`\theta`$는 다음 식에 의한 <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image">를 초과할 수 없다. $`\theta`$가 <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image">를 초과할 경우에는 구조물이 불안정할 가능성이 크기 때문에 재설계하여야 한다.
 
 $$
 \theta_{max} = \frac{0.5}{\beta C_d} \leqq 0.25 \tag{7.2-15}
 $$
 
-여기서, <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">：<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">층과 <img src="../../assets/ccb268be806752a9c73bc0eb761164edd1c8abaa28b293187c8841781e6b100e.gif" alt="KCSC image">층 사이의 설계전단강도에 대한 소요전단강도의 비이며, 별도의 산정 없이 안전측으로 <img src="../../assets/9266ee9c96cd599570f250cedd13d2959ba9e07a9630d3e14b6c3823e51cf604.gif" alt="KCSC image">을 사용할 수 있다.
+여기서, $`\theta`$：<img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">층과 <img src="../../assets/ccb268be806752a9c73bc0eb761164edd1c8abaa28b293187c8841781e6b100e.gif" alt="KCSC image">층 사이의 설계전단강도에 대한 소요전단강도의 비이며, 별도의 산정 없이 안전측으로 <img src="../../assets/9266ee9c96cd599570f250cedd13d2959ba9e07a9630d3e14b6c3823e51cf604.gif" alt="KCSC image">을 사용할 수 있다.
 
-(3)안정계수 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">가 0.1보다 크고, <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image"> 이하일 경우에는 합리적인 방법으로 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석을 수행하여 층간변위와 부재력을 구하여야 한다. <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석 대신에 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 층간변위와 부재력을 증대하여 사용하여도 좋다.
+(3)안정계수 $`\theta`$가 0.1보다 크고, <img src="../../assets/60d4812090cab8efd6f5979f66d94259300962b3d7e066eb8b08ecc2efcc4cdb.gif" alt="KCSC image"> 이하일 경우에는 합리적인 방법으로 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석을 수행하여 층간변위와 부재력을 구하여야 한다. <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석 대신에 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 층간변위와 부재력을 증대하여 사용하여도 좋다.
 
-(4)<img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">효과가 자동적으로 고려되는 해석을 하더라도 식 (7.2-15)의 제한값을 만족하여야 한다. 이 경우에는 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석에 의한 결과값으로 식 (7.2-14)의 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">를 산정하고, 이 값을 (1＋<img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">)로 나눈 값을 안정계수 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">로 하여 식 (7.2-15)의 제한값을 검토하여도 좋다.
+(4)<img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">효과가 자동적으로 고려되는 해석을 하더라도 식 (7.2-15)의 제한값을 만족하여야 한다. 이 경우에는 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석에 의한 결과값으로 식 (7.2-14)의 $`\theta`$를 산정하고, 이 값을 (1＋$`\theta`$)로 나눈 값을 안정계수 $`\theta`$로 하여 식 (7.2-15)의 제한값을 검토하여도 좋다.
 
 #### 7.2.9 지반－구조물 상호작용
 
@@ -2332,7 +2332,7 @@ $$
 
 여기서, $`V`$：7.2.1에 따라 결정되는 해당 방향의 설계지진하중에 의한 밑면 전단력, kN
 
-<img src="../../assets/f4b4ba1080a07ec047ec69388907445da1ddfac7402caa1e3d8ecfdf89718cbe.gif" alt="KCSC image">：감쇠장치의 감쇠성능에 따라 구조물에 작용하는 하중이 저감되는 정도를 고려한 예상감쇠보정계수로서, 17.4.3의 절차에 따라 확인하여야 한다.
+$`\eta`$：감쇠장치의 감쇠성능에 따라 구조물에 작용하는 하중이 저감되는 정도를 고려한 예상감쇠보정계수로서, 17.4.3의 절차에 따라 확인하여야 한다.
 
 나. 지진력저항시스템의 구조요소 중에서 감쇠시스템에 속하거나 감쇠장치에 따라 발생하는 힘에 저항하도록 요구되는 구조요소의 최소강도는 17.2.2(1)②의 추가적인 요구조건을 만족하여야 한다.
 
@@ -2452,7 +2452,7 @@ $$
 
 (1) 감쇠보정계수
 
-17.2.2(1)①의 지진력저항시스템 설계를 위한 최소밑면전단력 <img src="../../assets/6fc27fb6b4d93615602455672ffa77261000f69e7d299d1fb27cdc696976039a.gif" alt="KCSC image">결정에 적용된 감쇠보정계수 <img src="../../assets/f4b4ba1080a07ec047ec69388907445da1ddfac7402caa1e3d8ecfdf89718cbe.gif" alt="KCSC image">는 다음 식에 따라 결정된 <img src="../../assets/3d556b6e0aa50a115ed970168683b6242fdcdc45e703728106513ebc5db8d227.gif" alt="KCSC image">보다 작지 않아야 한다.
+17.2.2(1)①의 지진력저항시스템 설계를 위한 최소밑면전단력 <img src="../../assets/6fc27fb6b4d93615602455672ffa77261000f69e7d299d1fb27cdc696976039a.gif" alt="KCSC image">결정에 적용된 감쇠보정계수 $`\eta`$는 다음 식에 따라 결정된 <img src="../../assets/3d556b6e0aa50a115ed970168683b6242fdcdc45e703728106513ebc5db8d227.gif" alt="KCSC image">보다 작지 않아야 한다.
 
 $$
 \eta_h = \frac{V_h}{V_{he}} \tag{17.4-1}

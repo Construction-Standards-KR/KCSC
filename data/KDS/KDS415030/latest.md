@@ -720,7 +720,7 @@ $$
 
 <img src="../../assets/b4231f8e9776ba7978a80dd71e0acd16903decc3470eff6f6bddc92dff7b600a.gif" alt="KCSC image">＝측면부재의 두께(mm)
 
-(2) 목재가 섬유에 경사각 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">의 하중을 받는 경우에 그 부재에 대한 장부촉지압내력 <img src="../../assets/efc29a9af2e63ebc17132a0b7f01ae34aec2ab2bea019708a68798d3a55c2efb.gif" alt="KCSC image">는 식(4.7-5)에 의한다.
+(2) 목재가 섬유에 경사각 $`\theta`$의 하중을 받는 경우에 그 부재에 대한 장부촉지압내력 <img src="../../assets/efc29a9af2e63ebc17132a0b7f01ae34aec2ab2bea019708a68798d3a55c2efb.gif" alt="KCSC image">는 식(4.7-5)에 의한다.
 
 $$
 F_{e\theta} = \frac{F_{e\parallel} F_{e\perp}}{F_{e\parallel} \sin^2 \theta + F_{e\perp} \cos^2 \theta} \tag{4.7-5}

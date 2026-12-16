@@ -78,7 +78,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 비조밀단면：국부좌굴이 발생하기 전에 압축요소에 항복응력이 발생할 수 있으나 회전능력이 3을 갖지 못하는 합성단면
 
-● 비조밀판요소：판폭두께비 <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하고 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">이하인 압축 판요소<img src="../../assets/20dcc9d3c3c47ce988d919b2924d1b9bff68721911f0e03e3e9555a3d7f31aa6.gif" alt="KCSC image">
+● 비조밀판요소：판폭두께비 $`\lambda`$가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하고 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">이하인 압축 판요소<img src="../../assets/20dcc9d3c3c47ce988d919b2924d1b9bff68721911f0e03e3e9555a3d7f31aa6.gif" alt="KCSC image">
 
 ● 사용성 한계상태：구조물의 외형, 유지 및 관리, 내구성, 사용자의 안락감 또는 기계류의 정상적인 기능 등을 유지하기 위한 구조물의 능력에 영향을 미치는 한계상태
 
@@ -88,7 +88,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 세장단면：탄성범위 내에서 국부좌굴이 발생할 수 있는 세장판요소가 있는 합성단면
 
-● 세장판요소：판폭두께비 <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">가 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">을 초과하는 압축 판요소<img src="../../assets/c5ab81f20b6fe111644a15cf5619af9926e059eaaf882014339855ecbf12816f.gif" alt="KCSC image">
+● 세장판요소：판폭두께비 $`\lambda`$가 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">을 초과하는 압축 판요소<img src="../../assets/c5ab81f20b6fe111644a15cf5619af9926e059eaaf882014339855ecbf12816f.gif" alt="KCSC image">
 
 ● 소성모멘트：부재에 작용하는 휨모멘트가 완전소성에 도달하여 단면이 전체적으로 항복하는 것
 
@@ -102,7 +102,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 조밀단면：소성응력분포가 발생할 수 있고 국부좌굴이 발생하기 전에 약 3 이상의 곡률연성비(회전능력)를 발휘할 수 있는 합성단면
 
-● 조밀판요소：판폭두께비 <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하지 않는 압축 판요소<img src="../../assets/d50cec7cf0a2bbf089197b9ea9fcc72a4eaf149024d62aba3da67f91447435e2.gif" alt="KCSC image">
+● 조밀판요소：판폭두께비 $`\lambda`$가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하지 않는 압축 판요소<img src="../../assets/d50cec7cf0a2bbf089197b9ea9fcc72a4eaf149024d62aba3da67f91447435e2.gif" alt="KCSC image">
 
 ● 중연성도시스템：중간 수준의 비탄성 연성거동과 지진에너지 흡수능력이 요구되는 지진력저항시스템으로서, 중간모멘트골조 등 중간구조시스템이 포함됨
 
@@ -162,7 +162,7 @@ $`f_{c2}`$  ：횡구속에 의한 유효압축응력, MPa
 
 <img src="../../assets/e4361987495c37e730249d93210b77e65c5744d8c17246c9cb752e25e31099a1.gif" alt="KCSC image">：횡구속 콘크리트의 한계압축변형률
 
-<img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">   ：강재 판요소의 폭두께비
+$`\lambda`$   ：강재 판요소의 폭두께비
 
 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">  ：조밀판요소에 대한 판폭두께비 제한값
 
@@ -172,7 +172,7 @@ $`f_{c2}`$  ：횡구속에 의한 유효압축응력, MPa
 
 <img src="../../assets/e47f7afe441bd04ffd567ab0e690bc461e9faf3b4c13f5ee5dc3f6fefb07b082.gif" alt="KCSC image">  ：철근의 재료설계강도계수(= 0.90)
 
-<img src="../../assets/4785a622d5f03c0cd50154b138d87ccfd3b6ad76e896c6870b1dc2d1fb64b1ef.gif" alt="KCSC image">  ：강재의 재료설계강도계수(= 0.9)
+$`\phi_s`$  ：강재의 재료설계강도계수(= 0.9)
 
 ### 1.6 설계 고려사항
 
@@ -400,7 +400,7 @@ $`D`$ ：원형강관의 외측 직경
 
 ##### 4.3.3.2 콘크리트
 
-(1) 횡구속되지 않은 콘크리트의 최대압축응력과 한계변형률은 각각 <img src="../../assets/9229bb861b4537b1bd80adbf962609898a01610c7f186eba7b1a1d2bbab45532.gif" alt="KCSC image"> 및 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">로 정의된다. 응력-변형률 관계는 KDS 14 20 20 (4.1.1) 을 따른다.
+(1) 횡구속되지 않은 콘크리트의 최대압축응력과 한계변형률은 각각 <img src="../../assets/9229bb861b4537b1bd80adbf962609898a01610c7f186eba7b1a1d2bbab45532.gif" alt="KCSC image"> 및 $`\varepsilon_{cu}`$로 정의된다. 응력-변형률 관계는 KDS 14 20 20 (4.1.1) 을 따른다.
 
 (2) 강관 또는 횡철근에 의해 횡구속된 콘크리트의 최대압축응력과 한계변형률은 각각 <img src="../../assets/a053b1f49d76a4bfd42826a52ab48ba612dbbb02ae32f8efb4385ba723fa0883.gif" alt="KCSC image"> 및 <img src="../../assets/0b29c2adf4c152ba57e0b89dcdc4013110b089adb0494e3ef9e51e84ac0db0d6.gif" alt="KCSC image">로 정의된다. 응력-변형률 관계는 KDS 14 20 20을 따른다. 별도의 조사된 상세한 자료가 없는 경우, 횡구속 콘크리트의 <img src="../../assets/d8c9fd27bdb8bb824fc81454671e40693b749f7eb9df47854222e44b7ce7a390.gif" alt="KCSC image">와 <img src="../../assets/c39a005b9c852b1835f21c28fc44b3ccdaa88e49282cea7a76b87d9e744ce5f1.gif" alt="KCSC image">는 다음과 같이 구할 수 있다.
 

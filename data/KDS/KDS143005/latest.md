@@ -566,15 +566,15 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/d50a426d92c426d4f2510442cb937901a708edd8089437f4daa8cd0ad9293111.gif" alt="KCSC image">         :       구조물 또는 부재의 처짐의 한계치
 
-● <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">         :       꺽임각
+● $`\theta`$         :       꺽임각
 
-● <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">          :       판요소의 폭두께비
+● $`\lambda`$          :       판요소의 폭두께비
 
 ● <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">        :       조밀판요소에 대한 폭두께비 한계값
 
 ● <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">        :       비조밀판요소에 대한 폭두께비 한계값
 
-● <img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">          :       포아송비
+● $`\nu`$          :       포아송비
 
 ## 2. 조사 및 계획
 

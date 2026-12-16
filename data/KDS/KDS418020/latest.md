@@ -152,7 +152,7 @@ $`W`$  : 단면계수
 
 <img src="../../assets/0fe0134e5e1b9ef8aa1e021ad090f83b7870fe2b7517e4396441e69d59959c42.gif" alt="KCSC image">, <img src="../../assets/a120331d7071460e187a2afdc77f4bfe1d160cfd07d6c1785b2563c647f414fb.gif" alt="KCSC image">: 접합유리 또는 복층유리에서 전단면의 도심으로부터 각 유리판의 도심까지의 거리
 
-<img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">   : 접합유리에서 합성작용의 정도
+$`\lambda`$   : 접합유리에서 합성작용의 정도
 
 <img src="../../assets/9491252ae1c05cf55d18f945f64540ef1efba3a61d4d0138b74e2d3935d6108b.gif" alt="KCSC image"> : 접합유리에서 휨실험으로 증명한 합성작용의 정도
 

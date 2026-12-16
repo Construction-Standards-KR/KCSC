@@ -242,77 +242,77 @@ $`t_{c\mathrm{min,dur}}`$= 철근과 프리스트레싱 강재의 내구성을 �
 
 $`t_p`$   = 플랜지 두께(mm)
 
-<img src="../../assets/417bb98ded550cde84d5ef3d29a4e0f657300ad7fbcf9088187b26e0502c5781.gif" alt="KCSC image">  = 계수하중에 의한 전단응력
+$`v_u`$  = 계수하중에 의한 전단응력
 
-<img src="../../assets/e98d8f36025ff891c8c2c1ca4ab89d1d1534cfe8c921cc1d9432f523440c3ed7.gif" alt="KCSC image">  = 플랜지와 복부 계면에 작용하는 계수전단응력
+$`v_{u,j}`$  = 플랜지와 복부 계면에 작용하는 계수전단응력
 
-<img src="../../assets/b1d654101424cf51de0bd42fac11b027e420d96071e57b0b4e7c86ded73f4450.gif" alt="KCSC image">  = 설계 균열폭(mm)(식 (4.2-4) 참조)
+$`w_k`$  = 설계 균열폭(mm)(식 (4.2-4) 참조)
 
 z    = 단면의 내부 모멘트 팔길이(mm)
 
-<img src="../../assets/88df2b1a62cfb2560d85d9625124109aa1991a68797147d00df521b56f5ae8bf.gif" alt="KCSC image"> = 축력이 전단강도에 미치는 영향을 반영하는 계수(4.1.2.3(4) 참조)
+$`\alpha_{c\omega}`$ = 축력이 전단강도에 미치는 영향을 반영하는 계수(4.1.2.3(4) 참조)
 
-<img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">   = 휨부재의 압축 합력의 작용점 위치 계수
+$`\theta`$   = 휨부재의 압축 합력의 작용점 위치 계수
 
-<img src="../../assets/a33b95a7714806319432c61e7c78c776657f35cfd0f3ca2a7ad5b000f8371d5e.gif" alt="KCSC image">= 재령에 따른 콘크리트 강도 보정 계수
+$`\beta_{cc}(t)`$= 재령에 따른 콘크리트 강도 보정 계수
 
-<img src="../../assets/99c51594dcddd778ac28df98fb30c6d011010e04cf682247f82b08a845986747.gif" alt="KCSC image">  = 시멘트 종류에 따른 콘크리트 강도 보정 계수
+$`\beta_{sc}`$  = 시멘트 종류에 따른 콘크리트 강도 보정 계수
 
-<img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image">   = 휨인장(주인장) 철근비
+$`\rho`$   = 휨인장(주인장) 철근비
 
-<img src="../../assets/2419d184a400ed5104beca1a615c2098b01d81032f292a0a06e3f1dfc50fa7cc.gif" alt="KCSC image">  = 유효 인장철근비
+$`\rho_e`$  = 유효 인장철근비
 
-<img src="../../assets/ba0bb50ea8e7f2fb8fc2f198d293f1a01dd8e85c49cf63329f2cec53c0305f03.gif" alt="KCSC image">   = 면요소의 종방향 철근비
+$`\rho_i`$   = 면요소의 종방향 철근비
 
-<img src="../../assets/530a8a6ccebfa123861f40e1bec9fdb6a826976dce46e5fc54aa4f9196e74492.gif" alt="KCSC image">   = 면요소의 횡방향 철근비
+$`\rho_\pm`$   = 면요소의 횡방향 철근비
 
-<img src="../../assets/3558f5d3a8e0e781346759e5c61401900811f55e7886a55942cc59813b84bb78.gif" alt="KCSC image">  = 골재의 절대(노)건조 밀도
+$`\gamma_a`$  = 골재의 절대(노)건조 밀도
 
-<img src="../../assets/5ddc2ffc3f6322e74e1dfc36eb05bad44519b6617c68553e6146863f784fa6d9.gif" alt="KCSC image">   = 하중계수(부분안전계수)
+$`\gamma_1`$   = 하중계수(부분안전계수)
 
-<img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">   = 부재의 전단경간-깊이 비
+$`\lambda`$   = 부재의 전단경간-깊이 비
 
-<img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">   = 부재 복부에 형성된 스트럿의 경사각
+$`\theta`$   = 부재 복부에 형성된 스트럿의 경사각
 
-<img src="../../assets/20a7588db9220f2285a67a1b1fbaf1a50da7db34fd39fe1ecbc48f7925aa77bb.gif" alt="KCSC image">  = 거더 플랜지에 형성된 스트럿의 경사각
+$`\theta_i`$  = 거더 플랜지에 형성된 스트럿의 경사각
 
-<img src="../../assets/11104a18d4dea7cf7736ead40639e82ed96d52ae99dd89da7cc3e9563c07e6b6.gif" alt="KCSC image">  = 시공이음면에서 콘크리트 인장강도에 따른 부착계수
+$`\mu_1`$  = 시공이음면에서 콘크리트 인장강도에 따른 부착계수
 
-<img src="../../assets/27357158042e28abe170ac588edc1130bcea38b0e02071ddf32939dc20728d91.gif" alt="KCSC image">  = 계면의 거칠기에 따른 작용 직각응력 마찰계수(표 4.1-1 참조)
+$`\mu_2`$  = 계면의 거칠기에 따른 작용 직각응력 마찰계수(표 4.1-1 참조)
 
-<img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">  = 콘크리트의 재료계수(표 1.4-1 참조)
+$`\phi_c`$  = 콘크리트의 재료계수(표 1.4-1 참조)
 
-<img src="../../assets/4785a622d5f03c0cd50154b138d87ccfd3b6ad76e896c6870b1dc2d1fb64b1ef.gif" alt="KCSC image">  = 철근 또는 프리스트레싱 강재의 재료계수(표 1.4-1 참조)
+$`\phi_s`$  = 철근 또는 프리스트레싱 강재의 재료계수(표 1.4-1 참조)
 
-<img src="../../assets/39de66308d5f23ddca4be280e27d714b840ae4cc7907f32b86fbb0801e1dd2c3.gif" alt="KCSC image">   = 비틀림력에 의한 비틀림 응력
+$`\tau`$   = 비틀림력에 의한 비틀림 응력
 
-<img src="../../assets/1c230b99abbec0eb84bf1fc44ee0bfa6d8ef0f0cae0cedea4b99141218d012c0.gif" alt="KCSC image">   = 콘크리트의 압축 변형률
+$`\varepsilon_c`$   = 콘크리트의 압축 변형률
 
-<img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">  = 최대 압축응력에서의 콘크리트 압축 변형률
+$`\varepsilon_{c0}`$  = 최대 압축응력에서의 콘크리트 압축 변형률
 
-<img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">  = 콘크리트 극한한계상태의 압축변형률
+$`\varepsilon_{cu}`$  = 콘크리트 극한한계상태의 압축변형률
 
-<img src="../../assets/1b1e053d71674be9d34cca22c742dac6fdaf63053adc2333fb747cbd291685b7.gif" alt="KCSC image">   = 철근의 인장 변형률
+$`\mathcal{E}_s`$   = 철근의 인장 변형률
 
-<img src="../../assets/c25baf36cc99714b0b402418c4ebfe6a1ff2110c8fda3990e41f98a98a727e0e.gif" alt="KCSC image">  = 콘크리트의 수축 변형률
+$`\mathcal{E}_{sh}`$  = 콘크리트의 수축 변형률
 
-<img src="../../assets/d5d9742916460ace65ac0d842ee512dd45d8a7858b0661363017d2b321fd93fe.gif" alt="KCSC image">  = 철근 혹은 프리스트레스 강재의 극한한계상태의 변형률
+$`\mathcal{E}_{su}`$  = 철근 혹은 프리스트레스 강재의 극한한계상태의 변형률
 
-<img src="../../assets/5757468530b053d5c0e6cbf8453a360ffb321ca7c73d52261d75fece67ff34d6.gif" alt="KCSC image">   = 철근의 항복변형률
+$`\mathcal{E}_{\underline{y}}`$   = 철근의 항복변형률
 
-<img src="../../assets/f4b4ba1080a07ec047ec69388907445da1ddfac7402caa1e3d8ecfdf89718cbe.gif" alt="KCSC image">   = 휨부재의 극한한계상태에서 단면 응력블록 등가응력 계수(1.5.3 참조)
+$`\eta`$   = 휨부재의 극한한계상태에서 단면 응력블록 등가응력 계수(1.5.3 참조)
 
-<img src="../../assets/7d3ae9e31a541b343c47b02a69d94a9cf4fcef7e96d2a0dd556a15d28b87a08d.gif" alt="KCSC image">   = 경량콘크리트 계수
+$`\eta_i`$   = 경량콘크리트 계수
 
-<img src="../../assets/66c66392de2a6a4349e1f9061532342d5efbaeb7392222003090c7099dc4091f.gif" alt="KCSC image">   = 인장강화효과를 반영하는 분포계수
+$`\zeta`$   = 인장강화효과를 반영하는 분포계수
 
-<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">   = 2축-응력 상태인 콘크리트의 유효강도계수
+$`\nu`$   = 2축-응력 상태인 콘크리트의 유효강도계수
 
-<img src="../../assets/9c853b1dd5217be8e553df9dc8064cf69796332c922cec4b6d12da68f8fce1ba.gif" alt="KCSC image">= 시간 t와 <img src="../../assets/91de27ebae09f9b88f7a37b886e156d22768c091075bc787a92f36300bfadf73.gif" alt="KCSC image"> 사이의 크리프 계수
+$`\varphi(t,t_0)`$= 시간 t와 $`t_0`$ 사이의 크리프 계수
 
-<img src="../../assets/971cec25b9da42954c53759256293fbabf4fa4b43a8a8db58a6cc846f9380315.gif" alt="KCSC image">= 고부식성 노출환경에서 4.4.4.2(5)에서 추천하는 피복두께 증가값
+$`\Delta t_{c,dur,\gamma}`$= 고부식성 노출환경에서 4.4.4.2(5)에서 추천하는 피복두께 증가값
 
-<img src="../../assets/701d68e150b4edda9f5c2d511b44eca484bb69eac8f106ddff0542dfa8219cd7.gif" alt="KCSC image">= 스테인리스 강재를 사용할 경우 기준 4.4.4.2(7)에서 추천하는 최소피복두께 감소값
+$`\Delta t_{c,dur,st}`$= 스테인리스 강재를 사용할 경우 기준 4.4.4.2(7)에서 추천하는 최소피복두께 감소값
 
 <img src="../../assets/e9ac89b2e3771ed878fa55c176dadd568821b9c467050ad5fbb941e529017cd6.gif" alt="KCSC image">= 코팅과 같은 추가 표면처리를 하는 경우 4.4.4.2(8)에서 추천하는 최소피복두께 감소값
 
@@ -594,7 +594,7 @@ $$
 
 <img src="../../assets/3fd1f765d035360ae2a81efec1f1c1c90599df8d248a2462310386952358b8b2.gif" alt="KCSC image"><img src="../../assets/f219e42b583d9cbdd91e8ab1dac74cc18c71ba5b1effd4d1e8c3a18fc3077d44.gif" alt="KCSC image">               (1.5-3)
 
-여기서, <img src="../../assets/f4b4ba1080a07ec047ec69388907445da1ddfac7402caa1e3d8ecfdf89718cbe.gif" alt="KCSC image"> = 탄성해석으로 구한 휨모멘트에서 재분배할 수 있는 휨모멘트의 비율
+여기서, $`\eta`$ = 탄성해석으로 구한 휨모멘트에서 재분배할 수 있는 휨모멘트의 비율
 
   (<img src="../../assets/dafcf02951d45b36f1d13e9aeee3360983047145afbec1829e7fca47d6b824fc.gif" alt="KCSC image">, 4.6.2.1(3) 참조)
 
@@ -602,7 +602,7 @@ $$
 
 $`d`$ = 단면의 유효깊이
 
-<img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">= 3.1.2.5에 따른 단면의 극한한계변형률
+$`\varepsilon_{cu}`$= 3.1.2.5에 따른 단면의 극한한계변형률
 
 #### 1.5.4 소성해석
 
@@ -1028,7 +1028,7 @@ $$
 
 <img src="../../assets/778c981eef7f1872b1f7b33960bf17bfe92faba43448842a05fef193a35287ad.gif" alt="KCSC image">= 릴랙세이션에 의한 프리스트레스의 변화량, 식 (3.3-1)에서 식 (3.3-3)까지를 적용할 때 <img src="../../assets/3279c56e79c56934f9e7a7a654073c4d1b8a3b56d76f338a3c75774b2fc49215.gif" alt="KCSC image">일 때의 값을 사용하는데, 여기서 <img src="../../assets/ae80fb211b90837e24b6a468dba86b57afd5088e82bd709663be28450551e5bd.gif" alt="KCSC image">는 프리스트레스와 지속 하중에 의한 강재의 초기 응력
 
-<img src="../../assets/32ec5554b36f6d985481a0a7cd149ed1a560c3ef9ff3460a5c06b46890d8ee2b.gif" alt="KCSC image"> = 시간 <img src="../../assets/91de27ebae09f9b88f7a37b886e156d22768c091075bc787a92f36300bfadf73.gif" alt="KCSC image">일 때 재하된 하중에 의한 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때의 크리프 계수
+<img src="../../assets/32ec5554b36f6d985481a0a7cd149ed1a560c3ef9ff3460a5c06b46890d8ee2b.gif" alt="KCSC image"> = 시간 $`t_0`$일 때 재하된 하중에 의한 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때의 크리프 계수
 
 <img src="../../assets/6b84cd11aa5be1cc2db396cccc6710eb248c2905a40237761464d6f362e02c2b.gif" alt="KCSC image"> = 고정하중과 기타 지속하중에 의한 강재 위치에서의 콘크리트 응력
 
@@ -1212,7 +1212,7 @@ $$
 \eta_l = 0.40 + 0.60 \gamma_g / 2,200 \tag{3.1-9}
 $$
 
-여기서, <img src="../../assets/3558f5d3a8e0e781346759e5c61401900811f55e7886a55942cc59813b84bb78.gif" alt="KCSC image">는 절대건조 밀도의 상한값이다.
+여기서, $`\gamma_a`$는 절대건조 밀도의 상한값이다.
 
 <table>
 <caption>
@@ -1288,7 +1288,7 @@ $$
 \eta_E = (\gamma_g / 2,200)^2 \tag{3.1-11}
 $$
 
-여기서, <img src="../../assets/3558f5d3a8e0e781346759e5c61401900811f55e7886a55942cc59813b84bb78.gif" alt="KCSC image">는 절대건조 밀도의 상한값이다.
+여기서, $`\gamma_a`$는 절대건조 밀도의 상한값이다.
 
 (3) 포아송 비의 값은 실험에 의하지 않는 경우 일반적으로 비균열 콘크리트에 대해 1/6, 균열 콘크리트에 대해 0을 취할 수 있다.
 
@@ -1556,15 +1556,15 @@ $$
 
 <img src="../../assets/f146a9a7dd6faf21dbd32eca31ce8617dd032c7c1179cf1d70bbdaebcec34344.gif" alt="KCSC image"> 구간에서, <img src="../../assets/c7fb69d59777c2ed61ef6d09a131418e0a7f627d65387da15a48cd23d2405682.gif" alt="KCSC image">           (3.1-39)
 
-여기서, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 콘크리트에 대한 재료계수로 1.4.2.3에서 정의된 값이며,
+여기서, $`\phi_c`$는 콘크리트에 대한 재료계수로 1.4.2.3에서 정의된 값이며,
 
 $`n`$은 상승 곡선부의 형상을 나타내는 지수,
 
-<img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">는 최대 응력에 처음 도달할 때의 변형률,
+$`\varepsilon_{c0}`$는 최대 응력에 처음 도달할 때의 변형률,
 
-<img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 극한변형률이다.
+$`\varepsilon_{cu}`$는 극한변형률이다.
 
-콘크리트 강도가 40 MPa 이하인 경우, $`n`$, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">, <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 강도가 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여, $`n`$, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">의 값을 0.0001씩 증가시키고 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">의 값을 0.0001씩 감소시키며, $`n`$은 식 (3.1-40)에 따라 결정한다.(표 3.1-3)
+콘크리트 강도가 40 MPa 이하인 경우, $`n`$, $`\varepsilon_{c0}`$, $`\varepsilon_{cu}`$는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 강도가 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여, $`n`$, $`\varepsilon_{c0}`$의 값을 0.0001씩 증가시키고 $`\varepsilon_{cu}`$의 값을 0.0001씩 감소시키며, $`n`$은 식 (3.1-40)에 따라 결정한다.(표 3.1-3)
 
 $$
 n = 1\cdot 2 + 1\cdot 5 \left( \frac{100 - f_{ck}}{60} \right)^4 \le 2\cdot 0 \tag{3.1-40}
@@ -1730,7 +1730,7 @@ $$
 f_{cd} = \phi_c \alpha_{cc} f_{ck} \tag{3.1-47}
 $$
 
-여기서, $`f_{cd}`$는 설계압축강도이고, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 표 1.4-1에 주어진 콘크리트의 재료계수이며. <img src="../../assets/0ae6f346ad0af1c500e39a96d8ed4f899fc139fc0c74f7ac25f7b52a3c545033.gif" alt="KCSC image"> 는 유효계수로 0.85다.
+여기서, $`f_{cd}`$는 설계압축강도이고, $`\phi_c`$는 표 1.4-1에 주어진 콘크리트의 재료계수이며. <img src="../../assets/0ae6f346ad0af1c500e39a96d8ed4f899fc139fc0c74f7ac25f7b52a3c545033.gif" alt="KCSC image"> 는 유효계수로 0.85다.
 
 (2) 설계인장강도
 
@@ -1740,13 +1740,13 @@ $$
 f_{ctd} = \phi_c \alpha_{ct} f_{ctk} \tag{3.1-48}
 $$
 
-여기서, $`f_{ctd}`$는 설계인장강도이고, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 표 1.4-1에 주어진 콘크리트의 재료계수이며, <img src="../../assets/01eb406f31493f2464d8a78dd729be5fc41404283e9222118ff34b8b7763bb4e.gif" alt="KCSC image">는 인장강도 유효계수로 콘크리트 압축대의 쪼갬인장강도를 산정할 때 유효계수 값은 0.85를 취하고, 그 외의 경우 유효계수는 모두 1.0을 적용한다.
+여기서, $`f_{ctd}`$는 설계인장강도이고, $`\phi_c`$는 표 1.4-1에 주어진 콘크리트의 재료계수이며, <img src="../../assets/01eb406f31493f2464d8a78dd729be5fc41404283e9222118ff34b8b7763bb4e.gif" alt="KCSC image">는 인장강도 유효계수로 콘크리트 압축대의 쪼갬인장강도를 산정할 때 유효계수 값은 0.85를 취하고, 그 외의 경우 유효계수는 모두 1.0을 적용한다.
 
 ##### 3.1.2.7 증기양생한 콘크리트 재료
 
 (1) 강도
 
-① 콘크리트 혹은 콘크리트 부재를 증기 양생하는 경우 28일 이전 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일의 콘크리트 압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 식 (3.1-2)에 온도에 따라 조정한 콘크리트 재령 <img src="../../assets/d3ca63d8eb3a5d7c29ec2a5dc04dde072ad4bcc895b5886e5bda5adeaf778ee0.gif" alt="KCSC image">를 대입하여 구할 수 있다.(식 (3.1-24) 참조) 이때 계수 <img src="../../assets/a33b95a7714806319432c61e7c78c776657f35cfd0f3ca2a7ad5b000f8371d5e.gif" alt="KCSC image">는 1.0 이하이다. 또한, 증기양생의 효과는 식 (3.1-49)를 사용할 수 있다.
+① 콘크리트 혹은 콘크리트 부재를 증기 양생하는 경우 28일 이전 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일의 콘크리트 압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 식 (3.1-2)에 온도에 따라 조정한 콘크리트 재령 <img src="../../assets/d3ca63d8eb3a5d7c29ec2a5dc04dde072ad4bcc895b5886e5bda5adeaf778ee0.gif" alt="KCSC image">를 대입하여 구할 수 있다.(식 (3.1-24) 참조) 이때 계수 $`\beta_{cc}(t)`$는 1.0 이하이다. 또한, 증기양생의 효과는 식 (3.1-49)를 사용할 수 있다.
 
 $$
 f_{cm}(t) = f_{cmp} + \frac{f_{cm} - f_{cmp}}{\log(28 - t_p + 1)} \log(t - t_p + 1) \tag{3.1-49}
@@ -1922,7 +1922,7 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 (6) 위에 주어진 값들은 완성된 구조물 내에서 프리스트레싱 강재의 온도 범위가 <img src="../../assets/e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif" alt="KCSC image">40 ℃와 +100 ℃ 사이에 있으면 유효한 것으로 가정해도 좋다.
 
-(7) 강재 응력에 대한 설계값은 이상화된 응력-변형률 곡선을 프리스트레싱 강재에 대한 재료계수 <img src="../../assets/4785a622d5f03c0cd50154b138d87ccfd3b6ad76e896c6870b1dc2d1fb64b1ef.gif" alt="KCSC image">를 곱하여 구한다.(1.4.2.3 참조)
+(7) 강재 응력에 대한 설계값은 이상화된 응력-변형률 곡선을 프리스트레싱 강재에 대한 재료계수 $`\phi_s`$를 곱하여 구한다.(1.4.2.3 참조)
 
 (8) 단면 설계에서 프리스트레싱 긴장재의 응력-변형 관계는 다음 중 하나로 가정하여도 좋다.
 
@@ -1958,9 +1958,9 @@ Class 3:<img src="../../assets/0ed168e76dfee36fff07f2942ee1e55e64575aa7906523d16
 
 ##### 4.1.1.2 휨 및 축력이 작용하는 부재의 극한한계상태 검증
 
-(1) 휨과 축력이 동시에 작용하는 부재에서 중립축이 단면 내에 있을 경우에는 콘크리트 압축 연단의 변형률은  3.1.2.5의 콘크리트 강도에 따라 규정된 한계변형률 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image"> 이하로 제한하여야 하며, 철근과 프리스트레스 강재의 극한한계변형률은 3.2와 3.3에서 규정된 설계한계변형률 <img src="../../assets/db3ae3d9797a3b2322d3e5f5a9667df4d7b8237f42e5ad4a422e007f5fdfb4d0.gif" alt="KCSC image"> 이하로 제한하여야 한다.
+(1) 휨과 축력이 동시에 작용하는 부재에서 중립축이 단면 내에 있을 경우에는 콘크리트 압축 연단의 변형률은  3.1.2.5의 콘크리트 강도에 따라 규정된 한계변형률 $`\varepsilon_{cu}`$ 이하로 제한하여야 하며, 철근과 프리스트레스 강재의 극한한계변형률은 3.2와 3.3에서 규정된 설계한계변형률 <img src="../../assets/db3ae3d9797a3b2322d3e5f5a9667df4d7b8237f42e5ad4a422e007f5fdfb4d0.gif" alt="KCSC image"> 이하로 제한하여야 한다.
 
-(2) 휨과 축력이 동시에 작용하는 부재의 가능한 변형률 분포 범위는 아래 그림 4.1-1과 같다. 휨과 축력이 동시에 작용하는 부재에서 압축력이 지배적이어서 중립축이 단면 밖에 놓일 경우에는 압축연단의 한계변형률은 그림 4.1-1에 보인 것과 같이 $`C`$점을 기준으로 회전하여 구한 <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">에서 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image"> 사이 값 이하로 제한하여야 한다.
+(2) 휨과 축력이 동시에 작용하는 부재의 가능한 변형률 분포 범위는 아래 그림 4.1-1과 같다. 휨과 축력이 동시에 작용하는 부재에서 압축력이 지배적이어서 중립축이 단면 밖에 놓일 경우에는 압축연단의 한계변형률은 그림 4.1-1에 보인 것과 같이 $`C`$점을 기준으로 회전하여 구한 $`\varepsilon_{c0}`$에서 $`\varepsilon_{cu}`$ 사이 값 이하로 제한하여야 한다.
 
 <img src="../../assets/99a1bea15767646cc83516d0482ebf4d93bd9e7b2ee99e0dea93ce82cef7302f.gif" alt="KCSC image">
 
@@ -2145,7 +2145,7 @@ $$
 V_{cd,max} = 0.5\phi_c\nu f_{ck}b_w d \tag{4.1-11}
 $$
 
-여기서 <img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">는 다음 식으로 정의된 콘크리트 압축강도 유효계수이다.
+여기서 $`\nu`$는 다음 식으로 정의된 콘크리트 압축강도 유효계수이다.
 
 $$
 \nu = 0.6\left(1 - \frac{f_{ck}}{250}\right) \tag{4.1-12}
@@ -2233,7 +2233,7 @@ $$
 V_{d,max,com} = \alpha_{cw} V_{d,max} \tag{4.1-22}
 $$
 
-여기서 $`V_{d,\mathrm{max}}`$는 각각 식 (4.1.17)과 식 (4.1.20)로 구하고, <img src="../../assets/88df2b1a62cfb2560d85d9625124109aa1991a68797147d00df521b56f5ae8bf.gif" alt="KCSC image"> 값은 다음과 같다.
+여기서 $`V_{d,\mathrm{max}}`$는 각각 식 (4.1.17)과 식 (4.1.20)로 구하고, $`\alpha_{c\omega}`$ 값은 다음과 같다.
 
 <img src="../../assets/b8866feeafe7f8375cdd31cbec0b96c4de11b04ed01d9957a2135bd852c69fbc.gif" alt="KCSC image">: <img src="../../assets/9644c5975abf5769f16a48644c3ad90288a26a1a5cffe0a74effb1e9e6f56cd1.gif" alt="KCSC image">          (4.1-23a)
 
@@ -2271,7 +2271,7 @@ $$
 
 (8) 하중이 단면의 하면 근처에 작용하는 경우, 단면 상면으로 하중을 전달하기 위해 충분한 수직 철근을 전단 저항에 필요한 전단철근량에 추가하여 배치하여야 한다.
 
-(9) 프리캐스트 요소를 외부 긴장재로 연결하는 세그먼트 가설 공법으로 제작된 거더의 경우, 작용 하중이 증가함에 따라 각 세그먼트 이음부에 틈이 벌어져 복부 경사 압축대의 압축 응력을 전달하는데 유효한 단면 깊이가 중립축 깊이 $`c`$ 값까지 감소한다. 이 경우 유효한 전단강도는 먼저 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">를 가정하고 식 (4.1-16)을 변환한 식 (4.1-27)에 따라 깊이 $`c`$의 최솟값을 도출하여 산정하여야 한다.
+(9) 프리캐스트 요소를 외부 긴장재로 연결하는 세그먼트 가설 공법으로 제작된 거더의 경우, 작용 하중이 증가함에 따라 각 세그먼트 이음부에 틈이 벌어져 복부 경사 압축대의 압축 응력을 전달하는데 유효한 단면 깊이가 중립축 깊이 $`c`$ 값까지 감소한다. 이 경우 유효한 전단강도는 먼저 $`\theta`$를 가정하고 식 (4.1-16)을 변환한 식 (4.1-27)에 따라 깊이 $`c`$의 최솟값을 도출하여 산정하여야 한다.
 
 $$
 c = \frac{V_u}{b_w \nu \phi_c f_{ck}} (\cot\theta + \tan\theta) \tag{4.1-27}
@@ -2287,7 +2287,7 @@ $$
 
 그림 4.1.5 세그멘트 조립 공법으로 시공된 교량 상부구조 복부의 경사 응력장의 제한
 
-(10) 부재가 경량콘크리트로 제작되었을 경우에는 (1)에서 (8)까지의 규정에 나타나는 콘크리트 유효강도계수를 식 (4.1-29)로 치환한 값을 적용하여 모든 $`V_{d,\mathrm{max}}`$를 산정하여야 한다. 여기서 <img src="../../assets/7d3ae9e31a541b343c47b02a69d94a9cf4fcef7e96d2a0dd556a15d28b87a08d.gif" alt="KCSC image">은 식 (3.1-9)로 규정된 경량콘크리트 계수이다.
+(10) 부재가 경량콘크리트로 제작되었을 경우에는 (1)에서 (8)까지의 규정에 나타나는 콘크리트 유효강도계수를 식 (4.1-29)로 치환한 값을 적용하여 모든 $`V_{d,\mathrm{max}}`$를 산정하여야 한다. 여기서 $`\eta_i`$은 식 (3.1-9)로 규정된 경량콘크리트 계수이다.
 
 $$
 \nu = 0.5 \eta_l (1 - \frac{f_{ck}}{250}) \tag{4.1-29}
@@ -2295,7 +2295,7 @@ $$
 
 ##### 4.1.2.4 T형 단면 부재의 플랜지와 복부 사이 계면 전단
 
-(1)플랜지 내민부와 복부 사이 연직 계면의 작용 하중에 의한 종방향 전단응력 <img src="../../assets/e98d8f36025ff891c8c2c1ca4ab89d1d1534cfe8c921cc1d9432f523440c3ed7.gif" alt="KCSC image">는 식 (4.1-30)에 의해 산정하여야 한다.
+(1)플랜지 내민부와 복부 사이 연직 계면의 작용 하중에 의한 종방향 전단응력 $`v_{u,j}`$는 식 (4.1-30)에 의해 산정하여야 한다.
 
 $$
 v_{uf} = \frac{\Delta C}{t_f \Delta x} \tag{4.1-30}
@@ -2327,9 +2327,9 @@ $$
 v_{uf} < \phi_c \nu f_{ck} \sin\theta_f \cos\theta_f \tag{4.1-32}
 $$
 
-(4) 플랜지와 복부 사이의 연직 계면에 전단과 횡방향 휨모멘트가 조합된 경우의 횡방향 소요 철근량은 식 (4.1-31)의 소요 전단철근량이거나 또는 이 전단철근량의 <img src="../../assets/3fd490b7e6c761e71d629bebadb72a85826770c044a618ad85b6b5607396f3cc.gif" alt="KCSC image">과 횡방향 소요 휨철근량의 합 중에서 큰 값으로 하여야 한다. 후자일 경우, 휨철근은 휨인장 영역에 배치하여야 하고, 전단에 필요한 철근의 <img src="../../assets/3fd490b7e6c761e71d629bebadb72a85826770c044a618ad85b6b5607396f3cc.gif" alt="KCSC image">은 휨인장 영역과 휨압축영역 사이에 나누어 배치하여야 한다. 또한, 콘크리트 경사 스트럿의 압축 파괴를 검증하기 위한 전단응력 <img src="../../assets/e98d8f36025ff891c8c2c1ca4ab89d1d1534cfe8c921cc1d9432f523440c3ed7.gif" alt="KCSC image">는 플랜지 깊이 $`t_p`$를 휨압축 영역에 해당하는 두께로 감소시켜 산정하여야 한다. 전단과 동시에 횡방향 휨이 작용하는 플랜지는 4.1.7의 겹판요소 모델 설계법을 적용하여 정밀한 검증을 수행할 수 있다.
+(4) 플랜지와 복부 사이의 연직 계면에 전단과 횡방향 휨모멘트가 조합된 경우의 횡방향 소요 철근량은 식 (4.1-31)의 소요 전단철근량이거나 또는 이 전단철근량의 <img src="../../assets/3fd490b7e6c761e71d629bebadb72a85826770c044a618ad85b6b5607396f3cc.gif" alt="KCSC image">과 횡방향 소요 휨철근량의 합 중에서 큰 값으로 하여야 한다. 후자일 경우, 휨철근은 휨인장 영역에 배치하여야 하고, 전단에 필요한 철근의 <img src="../../assets/3fd490b7e6c761e71d629bebadb72a85826770c044a618ad85b6b5607396f3cc.gif" alt="KCSC image">은 휨인장 영역과 휨압축영역 사이에 나누어 배치하여야 한다. 또한, 콘크리트 경사 스트럿의 압축 파괴를 검증하기 위한 전단응력 $`v_{u,j}`$는 플랜지 깊이 $`t_p`$를 휨압축 영역에 해당하는 두께로 감소시켜 산정하여야 한다. 전단과 동시에 횡방향 휨이 작용하는 플랜지는 4.1.7의 겹판요소 모델 설계법을 적용하여 정밀한 검증을 수행할 수 있다.
 
-(5) <img src="../../assets/e98d8f36025ff891c8c2c1ca4ab89d1d1534cfe8c921cc1d9432f523440c3ed7.gif" alt="KCSC image">가 <img src="../../assets/ffa4368d1bf10cf366977b895e35145d53d0a7ba544dae2fc70397d691b3df63.gif" alt="KCSC image"> 이하인 경우 휨철근량 이상의 추가적인 횡방향 철근은 배치할 필요가 없다.
+(5) $`v_{u,j}`$가 <img src="../../assets/ffa4368d1bf10cf366977b895e35145d53d0a7ba544dae2fc70397d691b3df63.gif" alt="KCSC image"> 이하인 경우 휨철근량 이상의 추가적인 횡방향 철근은 배치할 필요가 없다.
 
 (6) 플랜지의 종방향 인장철근은 계면전단 위험구간을 지나서 충분히 정착하여야 한다.
 
@@ -2341,7 +2341,7 @@ $$
 v_u \le v_d \tag{4.1-33}
 $$
 
-여기서, <img src="../../assets/417bb98ded550cde84d5ef3d29a4e0f657300ad7fbcf9088187b26e0502c5781.gif" alt="KCSC image"> = 계수하중에 의한 계면에서 전단응력
+여기서, $`v_u`$ = 계수하중에 의한 계면에서 전단응력
 
 <img src="../../assets/ab8c86b8eeed23d776fd8918ad98dfa681073dd3a4ac0a1f7542c4cd82ccdeef.gif" alt="KCSC image"> = 계면의 설계전단강도
 
@@ -2431,7 +2431,7 @@ $$
 </tbody>
 </table>
 
-(4) 시공 이음 계면에 현저하게 큰 균열이 발생할 가능성이 있는 경우이거나 피로 또는 동적 하중이 작용하는 경우의 <img src="../../assets/11104a18d4dea7cf7736ead40639e82ed96d52ae99dd89da7cc3e9563c07e6b6.gif" alt="KCSC image"> 값으로 표 4.1-1에서 제시된 값의 절반을 취해야 한다.
+(4) 시공 이음 계면에 현저하게 큰 균열이 발생할 가능성이 있는 경우이거나 피로 또는 동적 하중이 작용하는 경우의 $`\mu_1`$ 값으로 표 4.1-1에서 제시된 값의 절반을 취해야 한다.
 
 (5) 합성 거더교의 거더와 바닥판 사이 계면에는 종방향으로 계단처럼 몇 구간으로 구분하여 각 구간마다 횡방향 철근 또는 전단연결재를 등간격으로 배치할 수 있다. 이때 설계전단강도 <img src="../../assets/ab8c86b8eeed23d776fd8918ad98dfa681073dd3a4ac0a1f7542c4cd82ccdeef.gif" alt="KCSC image">는 <img src="../../assets/7e74082d9181097297f1b1665d4ce660ee72d20ab24cd7e80fae22b1eea6def2.gif" alt="KCSC image">경사로 배치된 각 철근으로부터 구한 인장 합력을 기준으로 산정하여야 한다.
 
@@ -2558,11 +2558,11 @@ $$
 
 (2) 뚫림전단 설계는 다음과 같이 하여야 한다.
 
-① 기둥 둘레 또는 재하면 둘레에서 계수하중에 의해 유발된 최대 뚫림전단응력은 <img src="../../assets/417bb98ded550cde84d5ef3d29a4e0f657300ad7fbcf9088187b26e0502c5781.gif" alt="KCSC image"><img src="../../assets/649e82e8b6785f0eaf176f2239f4bf60ad79ce085946917b8fef036913a69383.gif" alt="KCSC image"> 조건을 만족하여야 한다.
+① 기둥 둘레 또는 재하면 둘레에서 계수하중에 의해 유발된 최대 뚫림전단응력은 $`v_u`$<img src="../../assets/649e82e8b6785f0eaf176f2239f4bf60ad79ce085946917b8fef036913a69383.gif" alt="KCSC image"> 조건을 만족하여야 한다.
 
-② 검토하는 위험단면에서 계수하중에 의한 최대 뚫림전단응력 <img src="../../assets/417bb98ded550cde84d5ef3d29a4e0f657300ad7fbcf9088187b26e0502c5781.gif" alt="KCSC image">가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image"> 보다 작은 경우에는 뚫림전단철근을 배치할 필요가 없다.
+② 검토하는 위험단면에서 계수하중에 의한 최대 뚫림전단응력 $`v_u`$가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image"> 보다 작은 경우에는 뚫림전단철근을 배치할 필요가 없다.
 
-③ 검토하는 위험단면에서 <img src="../../assets/417bb98ded550cde84d5ef3d29a4e0f657300ad7fbcf9088187b26e0502c5781.gif" alt="KCSC image">가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image">를 초과하는 경우에는 4.1.4.4의 규정에 따라 뚫림전단 보강 철근을 배치하여야 한다.
+③ 검토하는 위험단면에서 $`v_u`$가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image">를 초과하는 경우에는 4.1.4.4의 규정에 따라 뚫림전단 보강 철근을 배치하여야 한다.
 
 (3) 계수하중에 의한 최대 전단응력은 식 (4.1-43)으로 산정하여야 한다.
 
@@ -2576,7 +2576,7 @@ $$
 
 <img src="../../assets/aa02c98b587f5a0f7a8c3ee977201aee7a7e45cd889d0f0a27714eb03de6df9e.gif" alt="KCSC image"> = 검토하는 위험단면의 둘레길이
 
-(4) 받침점 반력이 위험단면 둘레에 대해 편심으로 작용하는 경우의 계수하중에 의한 최대 전단응력은 식 (4.1-43)의 값에 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">를 곱하여야 하며, <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">의 값은 다음과 같이 구하여야 한다.
+(4) 받침점 반력이 위험단면 둘레에 대해 편심으로 작용하는 경우의 계수하중에 의한 최대 전단응력은 식 (4.1-43)의 값에 $`\theta`$를 곱하여야 하며, $`\theta`$의 값은 다음과 같이 구하여야 한다.
 
 ① 사각형 기둥의 경우
 
@@ -2748,7 +2748,7 @@ $`f_{cd,max} = 0.85(1 - f_{ck}/250)\phi_c f_{ck}`$ : <img src="../../assets/dc64
 
 <img src="../../assets/27b4cb1b88cbed4ef47b3ce9d4ce75c1d2678f3f079528cdad2b4e3e0884785e.gif" alt="KCSC image"> : <img src="../../assets/ebbc1f6d5848006a9de158845abc5d0a1fd906825d4460aecba5056048c14b57.gif" alt="KCSC image">         (4.1-54)
 
-여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">= 철근이 1방향으로 만 배치된 경우 스트럿과 횡방향 철근 사이의 각도철근이 2방향 이상 배치되면 스트럿에 의해 발생하는 횡방향 응력을 저항하기 위해 철근이 배치되었는지의 여부를 고려하여 각도를 정한다.
+여기서, $`\theta`$= 철근이 1방향으로 만 배치된 경우 스트럿과 횡방향 철근 사이의 각도철근이 2방향 이상 배치되면 스트럿에 의해 발생하는 횡방향 응력을 저항하기 위해 철근이 배치되었는지의 여부를 고려하여 각도를 정한다.
 
 (3) 깊은 보와 브래킷과 같이 집중 하중점 사이 영역의 전단 설계 방법이 4.1.2.2와 4.1.2.3에 주어져 있다.
 
@@ -2884,7 +2884,7 @@ $`f_{c2}`$ = 콘크리트 스트럿에 유발된 압축응력
 
 <img src="../../assets/9da6aaa3ea0526a6f31e410da47dd14d006486ae8911790748f10cbaf2b31270.gif" alt="KCSC image">과 <img src="../../assets/55c8d8f08d5256969e9523cd69ec082156dfb4f29da0dfe3c9074269980100fe.gif" alt="KCSC image"> = 각각 종방향 철근과 횡방향 철근의 항복응력
 
-<img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">는 종방향 축(철근)에 대한 스트럿의 경사각이다.
+$`\theta`$는 종방향 축(철근)에 대한 스트럿의 경사각이다.
 
 (3) 콘크리트 판요소는 소성이론의 하한해를 적용하여 설계할 수 있다.
 
@@ -2894,11 +2894,11 @@ $$
 f_{c2,max} = v f_{ck}(1 - 0.032|\theta - \theta_{el}|) \tag{4.1-62}
 $$
 
-여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image"> = 소성이론 하한해를 적용할 때 사용한 경사각
+여기서, $`\theta`$ = 소성이론 하한해를 적용할 때 사용한 경사각
 
 <img src="../../assets/4d43ffc7c3103849054b67cff915a1024a05d985992562b828e16d94c679357d.gif" alt="KCSC image"> = 작용하중에 의해 탄성 이론으로 계산한 응력 상태의 주응력 경사각
 
-<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image"> = 식 (4.1.12)에 정의된 콘크리트 압축강도 유효계수
+$`\nu`$ = 식 (4.1.12)에 정의된 콘크리트 압축강도 유효계수
 
 현저한 유효 강도 감소를 방지하기 위해 경사각의 차이 <img src="../../assets/4f5c46da72037f3cdca93d7fde95cc28280e022d4b7ed8371d5bcc4ff4556a14.gif" alt="KCSC image">는 극한한계상태에서는 15° 이하로, 사용한계상태 검증에서는 5°이하로 제한하여야 한다.
 
@@ -3461,7 +3461,7 @@ $$
 
 <img src="../../assets/f937fdf56fb902f46b37988ebc978a3f17eccb42ba7bbf8b55f46a7a078390be.gif" alt="KCSC image"> = 부재의 하중작용에 따른 계수로, 휨모멘트를 받는 부재는 0.5, 직접인장력을 받는 부재는 1.0
 
-<img src="../../assets/2419d184a400ed5104beca1a615c2098b01d81032f292a0a06e3f1dfc50fa7cc.gif" alt="KCSC image"> = 콘크리트의 유효인장면적을 기준으로 한 강재비
+$`\rho_e`$ = 콘크리트의 유효인장면적을 기준으로 한 강재비
 
 $`d_b`$ = 철근콘크리트나 긴장재와 철근이 같이 사용된 프리스트레스트 콘크리트의 경우에는 가장 큰 인장철근의 지름을, 긴장재만 사용된 프리스트레스트 콘크리트의 경우에는 4.2.3.2(3)에서 규정한 프리스트레싱 강재의 등가지름<img src="../../assets/c894513c8ea68fcb4858310d7bcfa6788e9738425c0b205c8bedad5981f33532.gif" alt="KCSC image">를 적용
 
@@ -3473,7 +3473,7 @@ $$
 l_{r,max} = \frac{1}{(\cos\theta/l_{rl,max})+(\sin\theta/l_{rt,max})} \tag{4.2-8}
 $$
 
-여기서, <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image"> 는 종방향 철근과 압축 주응력 방향 사잇각이고, <img src="../../assets/91e848f48c8b405b18e465f95c4406e1b49475a5a0c3cf66f7af4afe63196e32.gif" alt="KCSC image">과 <img src="../../assets/c04c6bdf08a2a91f9397840025e8e267dce0e2e206380ecf11f2b8982b9d4eda.gif" alt="KCSC image">는 종방향과 횡방향에서 각각 계산한 균열 간격이다.
+여기서, $`\theta`$ 는 종방향 철근과 압축 주응력 방향 사잇각이고, <img src="../../assets/91e848f48c8b405b18e465f95c4406e1b49475a5a0c3cf66f7af4afe63196e32.gif" alt="KCSC image">과 <img src="../../assets/c04c6bdf08a2a91f9397840025e8e267dce0e2e206380ecf11f2b8982b9d4eda.gif" alt="KCSC image">는 종방향과 횡방향에서 각각 계산한 균열 간격이다.
 
 #### 4.2.4 처짐
 
@@ -3499,7 +3499,7 @@ $$
 
 <img src="../../assets/64fb7b159bb20fa53678649a9086dbc242ff72115f947fd65eacf0b10409eda7.gif" alt="KCSC image"> = 기준 철근비 (<img src="../../assets/c2cdfab94dfcd2c0b80523bd8a393d79201083128067545800d8846a8f2edc3e.gif" alt="KCSC image">)
 
-<img src="../../assets/13753a4f1e7034e679ab81f48475fa84a2bdd4e4f94de39a152940e0565c6c16.gif" alt="KCSC image"> = 지간 중앙(캔틸레버의 경우 지지단)의 인장 철근비
+$`\rho`$ = 지간 중앙(캔틸레버의 경우 지지단)의 인장 철근비
 
 <img src="../../assets/d6c87fa7f4ab5c95da379db2a7dab172dfe7eb46b8402d000a477ea9443a60d2.gif" alt="KCSC image"> = 지간 중앙(캔틸레버의 경우 지지단)의 압축 철근비
 
@@ -3601,13 +3601,13 @@ $$
 \Delta_{e} = \zeta\Delta_{crack} + (1-\zeta)\Delta_{uncrack} \tag{4.2-11}
 $$
 
-여기서, <img src="../../assets/bf1bb7e2ed36fe118c201b4fac46146b7ffb1c2bc26bddd47d77cfd9b5953249.gif" alt="KCSC image">는 부재 전 경간에 걸친 평균 유효 변형량(처짐, 곡률, 축변형량 등을 포함)이고, <img src="../../assets/60617952e9694593851090a9140e0d9f9c4d5f5e2b0dec073e0450a9f4124a85.gif" alt="KCSC image">은 비균열 상태일 때의 변형량이며, <img src="../../assets/29aa7b02ebc00310664e51206a4ccc0dd384c8b43dc69fc1496539b7f949aa89.gif" alt="KCSC image">는 완전균열상태일 때의 변형량이다. <img src="../../assets/66c66392de2a6a4349e1f9061532342d5efbaeb7392222003090c7099dc4091f.gif" alt="KCSC image">는 식 (4.2-12)로 주어진 분포 계수이다.
+여기서, <img src="../../assets/bf1bb7e2ed36fe118c201b4fac46146b7ffb1c2bc26bddd47d77cfd9b5953249.gif" alt="KCSC image">는 부재 전 경간에 걸친 평균 유효 변형량(처짐, 곡률, 축변형량 등을 포함)이고, <img src="../../assets/60617952e9694593851090a9140e0d9f9c4d5f5e2b0dec073e0450a9f4124a85.gif" alt="KCSC image">은 비균열 상태일 때의 변형량이며, <img src="../../assets/29aa7b02ebc00310664e51206a4ccc0dd384c8b43dc69fc1496539b7f949aa89.gif" alt="KCSC image">는 완전균열상태일 때의 변형량이다. $`\zeta`$는 식 (4.2-12)로 주어진 분포 계수이다.
 
 $$
 \zeta = 1 - \beta\left(\frac{f_{sr}}{f_{so}}\right)^{2} \tag{4.2-12}
 $$
 
-여기서, <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 평균 변형률에 미치는 하중의 반복 지속 기간을 반영하는 계수로, 단기 하중에 대해 1.0을 장기 또는 반복하중에 대해 0.5를 취하며, $`f_{so}`$는 균열 단면을 기준으로 계산한 인장 철근 응력,$`f_{sr}`$는 첫 균열이 발생한 직후에 균열 면에서 계산한 철근 인장응력이다. 분포계수는 <img src="../../assets/0baa20d4520e297e97bd896178f770f0a0d5b69278fcddc1549d0b2dfe96c091.gif" alt="KCSC image"> 범위로 비균열 부재에서 <img src="../../assets/84c3b2ee2f54461eafee413c59b4a230eb13ba1ac7f9541c7d0f960c018b32b7.gif" alt="KCSC image">이다.
+여기서, $`\theta`$는 평균 변형률에 미치는 하중의 반복 지속 기간을 반영하는 계수로, 단기 하중에 대해 1.0을 장기 또는 반복하중에 대해 0.5를 취하며, $`f_{so}`$는 균열 단면을 기준으로 계산한 인장 철근 응력,$`f_{sr}`$는 첫 균열이 발생한 직후에 균열 면에서 계산한 철근 인장응력이다. 분포계수는 <img src="../../assets/0baa20d4520e297e97bd896178f770f0a0d5b69278fcddc1549d0b2dfe96c091.gif" alt="KCSC image"> 범위로 비균열 부재에서 <img src="../../assets/84c3b2ee2f54461eafee413c59b4a230eb13ba1ac7f9541c7d0f960c018b32b7.gif" alt="KCSC image">이다.
 
 (3) 크리프 변형이 발생되는 지속하중에서의 총변형량은 식 (4.2-13)에 의한 콘크리트 유효탄성계수를 적용하여 계산할 수 있다.
 
@@ -4155,9 +4155,9 @@ $$
 
 (4) 철근과 프리스트레싱 강재의 내구성을 고려한 최소피복두께 $`t_{c\mathrm{min,dur}}`$는 환경노출등급에 따라 표 4.4-4에 제시되어 있다.
 
-(5) 염화물 또는 해수에 노출되는 고부식성 환경에 대한 추가적인 안전을 확보하기 위하여 최소피복두께를 <img src="../../assets/971cec25b9da42954c53759256293fbabf4fa4b43a8a8db58a6cc846f9380315.gif" alt="KCSC image">만큼 증가시켜야 한다. <img src="../../assets/971cec25b9da42954c53759256293fbabf4fa4b43a8a8db58a6cc846f9380315.gif" alt="KCSC image">는 아래 값을 적용하되, 실험 데이터와 신뢰할 수 있는 내구성 예측을 통해 타당한 근거를 제시할 경우 이보다 작은 값을 적용할 수 있다.
+(5) 염화물 또는 해수에 노출되는 고부식성 환경에 대한 추가적인 안전을 확보하기 위하여 최소피복두께를 $`\Delta t_{c,dur,\gamma}`$만큼 증가시켜야 한다. $`\Delta t_{c,dur,\gamma}`$는 아래 값을 적용하되, 실험 데이터와 신뢰할 수 있는 내구성 예측을 통해 타당한 근거를 제시할 경우 이보다 작은 값을 적용할 수 있다.
 
-<img src="../../assets/971cec25b9da42954c53759256293fbabf4fa4b43a8a8db58a6cc846f9380315.gif" alt="KCSC image"> = 5mm(ED1/ES1), 10mm(ED2/ES2), 15mm(ED3/ES3)
+$`\Delta t_{c,dur,\gamma}`$ = 5mm(ED1/ES1), 10mm(ED2/ES2), 15mm(ED3/ES3)
 
 (6) 표 4.4-1에서 요구하는 최소 강도보다 아래에서 정하는 값 이상 큰 강도를 사용하는 경우, 시공과정에서 철근 위치의 변동이 없는 슬래브 형상의 부재인 경우, 콘크리트를 제조할 때 특별한 품질관리방안이 확보되었다고 승인받은 경우에는 최소피복두께를 각각 5mm 감소시킬 수 있다.
 
@@ -4165,7 +4165,7 @@ $$
 
 ② 염화물이나 해수에 노출된 경우(ED, ES 등급): 10MPa
 
-(7) 스테인리스 철근을 사용하거나 다른 특별한 조치를 취한 경우에는 <img src="../../assets/701d68e150b4edda9f5c2d511b44eca484bb69eac8f106ddff0542dfa8219cd7.gif" alt="KCSC image">만큼 최소피복두께를 감소시킬 수 있다. 다만 이러한 경우 부착강도를 비롯한 모든 관련된 재료적 특성에 의한 영향을 고려하여야 한다. <img src="../../assets/701d68e150b4edda9f5c2d511b44eca484bb69eac8f106ddff0542dfa8219cd7.gif" alt="KCSC image">는 일반적으로 0mm를 적용하되, 실험 데이터와 신뢰할 수 있는 내구성 예측 기법에 따른 타당한 근거를 제시한 경우에는 0mm보다 큰 값을 적용할 수 있다.
+(7) 스테인리스 철근을 사용하거나 다른 특별한 조치를 취한 경우에는 $`\Delta t_{c,dur,st}`$만큼 최소피복두께를 감소시킬 수 있다. 다만 이러한 경우 부착강도를 비롯한 모든 관련된 재료적 특성에 의한 영향을 고려하여야 한다. $`\Delta t_{c,dur,st}`$는 일반적으로 0mm를 적용하되, 실험 데이터와 신뢰할 수 있는 내구성 예측 기법에 따른 타당한 근거를 제시한 경우에는 0mm보다 큰 값을 적용할 수 있다.
 
 (8) 코팅과 같은 추가 표면처리를 한 콘크리트의 경우 <img src="../../assets/e9ac89b2e3771ed878fa55c176dadd568821b9c467050ad5fbb941e529017cd6.gif" alt="KCSC image"> 만큼 최소피복두께를 감소시킬 수 있다. <img src="../../assets/e9ac89b2e3771ed878fa55c176dadd568821b9c467050ad5fbb941e529017cd6.gif" alt="KCSC image">는 일반적으로 0 mm를 적용하되, 실험 데이터와 신뢰할 수 있는 내구성 예측 기법에 따른 타당한 근거를 제시한 경우에는 0mm보다 큰 값을 적용할 수 있다.
 
@@ -6306,7 +6306,7 @@ $$
 
 (5) 집중하중으로 인한 인장력은 스트럿 타이 모델 또는 다른 적절한 방법(1.5 참조)으로 계산해야 한다. (2)의 인장력을 저항할 수 있게 철근 상세를 결정한다. 이때 철근은 설계강도를 갖는 것으로 한다. 철근응력이 300MPa 이하이면 균열에 대한 검토는 생략할 수 있다.
 
-(6) 근사적으로 프리스트레싱 힘은 정착기구의 끝에서 부터 <img src="../../assets/5c8644e2efde23a4810d98e04576841cfb625c6bcbbaaa41c072bb1e6ada4805.gif" alt="KCSC image">의 각도(그림 4.6-21 참조)로 확산되는 것으로 가정할 수 있다. 여기서 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 <img src="../../assets/c5f9a43a53e2803b87b9c1d41c281aadeee35d0917c7933cf5816d710bdaa690.gif" alt="KCSC image">으로 가정할 수 있다.
+(6) 근사적으로 프리스트레싱 힘은 정착기구의 끝에서 부터 <img src="../../assets/5c8644e2efde23a4810d98e04576841cfb625c6bcbbaaa41c072bb1e6ada4805.gif" alt="KCSC image">의 각도(그림 4.6-21 참조)로 확산되는 것으로 가정할 수 있다. 여기서 $`\theta`$는 <img src="../../assets/c5f9a43a53e2803b87b9c1d41c281aadeee35d0917c7933cf5816d710bdaa690.gif" alt="KCSC image">으로 가정할 수 있다.
 
 <img src="../../assets/4aecbc97b9adbe941db2cbb99e975e0492fa23a388ce06e128ab9917b789be5c.gif" alt="KCSC image">
 

@@ -142,13 +142,13 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 ·<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> : 철근 배치 위치계수, 4.1.2(2) 참조
 
-·<img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image"> : 도막계수, 4.1.2(2), 4.1.5(2) 참조
+·$`\theta`$ : 도막계수, 4.1.2(2), 4.1.5(2) 참조
 
 ·<img src="../../assets/067c381d439338843a0423715cb8472efd59969441879cc4c494e215542a102e.gif" alt="KCSC image"> : 전체 인장철근량에 대한 절단된 철근량의 비
 
 ·<img src="../../assets/92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif" alt="KCSC image"> : 철근 크기에 따른 계수, 4.1.2(3) 참조
 
-·<img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image"> : 경량콘크리트계수, KDS 14 20 10(4.3.4) 참조
+·$`\lambda`$ : 경량콘크리트계수, KDS 14 20 10(4.3.4) 참조
 
 ·φ : 강도감소계수
 
@@ -180,7 +180,7 @@ $$
 
 <table><caption>표 4.1-1 보정계수</caption><tbody><tr> <td>                  철근지름 조건 </td> <td> D19 이하의 철근과  이형철선 </td> <td> D22 이상의 철근 </td></tr><tr> <td> 정착되거나 이어지는 철근의 순간격이 <img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image"> 이상이고, 피복 두께도 <img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image"> 이상이면서 <img src="../../assets/982dd578ec1d88c3b8d69c982e57599908b907fe65f58b6d82383d4c200e4e7b.gif" alt="KCSC image"> 전 구간에 이 기준에서 규정된 최소 철근량 이상의 스터럽 또는 띠철근을 배치한 경우 또는 정착되거나 이어지는 철근의 순간격이 2<img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image"> 이상이고 피복 두께가 <img src="../../assets/6eb6fc2d3791892f194c7ac8f63029f51ff5b7ed519ab7ba7d3b07b166d12286.gif" alt="KCSC image"> 이상인 경우 </td> <td> <img src="../../assets/29361758566fc0afa2b2d54860b68c01e304ca2ab9461f672ad73a93822988b9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/35347556dad67be1a94723ca45219fcd91b046b11c791c97170ad1b661b10efb.gif" alt="KCSC image"> </td></tr><tr> <td> 기타 </td> <td> <img src="../../assets/26dea086800e9fb55517e175908518f6b7d597ac19c17e9cb928c38287ac1283.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fe9b8bba43579b192b235d72c25b1c06b5948dad8389edfc1e1d3631adec1f39.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-그리고 표 4.1-1에 수록된 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">, <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 다음과 같이 구할 수 있다.
+그리고 표 4.1-1에 수록된 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">, $`\theta`$는 다음과 같이 구할 수 있다.
 
 ① <img src="../../assets/ca5843164fd0a63664e1af27d750c33cc7a36528848ce081982c6abaf2671262.gif" alt="KCSC image">철근배치 위치계수
 
@@ -196,9 +196,9 @@ $$
 
 다.  아연도금 혹은 도막되지 않은 철근 또는 철선                   1.0
 
-③ 에폭시 도막철근이 상부철근인 경우에 상부철근의 위치계수 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">와 도막계수 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">의 곱, <img src="../../assets/f69cf8dd2733dd8ae7d3d70cd8f73c36d2393a957c8d84c872ae2d7f518b78d2.gif" alt="KCSC image">가 1.7보다 클 필요는 없다.
+③ 에폭시 도막철근이 상부철근인 경우에 상부철근의 위치계수 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">와 도막계수 $`\theta`$의 곱, <img src="../../assets/f69cf8dd2733dd8ae7d3d70cd8f73c36d2393a957c8d84c872ae2d7f518b78d2.gif" alt="KCSC image">가 1.7보다 클 필요는 없다.
 
-④ <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">는 KDS 14 20 10(4.4)에 따른다.
+④ $`\lambda`$는 KDS 14 20 10(4.4)에 따른다.
 
 (3)인장 이형철근 및 이형철선의 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 다음 식 (4.1-2)에 따라 구할 수 있다.
 
@@ -258,7 +258,7 @@ $$
 
 (1)단부에 표준갈고리가 있는 인장 이형철근의 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 다음 (2)의 기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">에 다음 (3)의 적용 가능한 모든 보정계수를 곱하여 구하여야 한다. 다만, 이렇게 구한 정착길이 <img src="../../assets/0deec4a5788b3940fb6e5a72ba4372d9257b8945249b6c0cd49e871a21827561.gif" alt="KCSC image">는 항상 8$`d_b`$ 이상, 또한 150mm 이상이어야 한다.
 
-(2)기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">는 다음 식 (4.1-4)에 의해 구할 수 있다. <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 에폭시 도막 혹은 아연-에폭시 이중 도막 철근의 경우 1.2, 아연도금 또는 도막되지 않은 철근의 경우 1.0이며, <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">는 KDS 14 20 10(4.4)에 따라 구한다.
+(2)기본정착길이 <img src="../../assets/9645b424ffff59c2a1336943263e78e69679c9b8468b31c74c23caa1744e3921.gif" alt="KCSC image">는 다음 식 (4.1-4)에 의해 구할 수 있다. $`\theta`$는 에폭시 도막 혹은 아연-에폭시 이중 도막 철근의 경우 1.2, 아연도금 또는 도막되지 않은 철근의 경우 1.0이며, $`\lambda`$는 KDS 14 20 10(4.4)에 따라 구한다.
 
 $$
 l_{hb} = \frac{0.24 \beta d_b f_y}{\lambda \sqrt{f_{ck}}} \tag{4.1-4}
@@ -300,7 +300,7 @@ $$
 \psi = 0.6 + 0.3 \frac{c_{so}}{d_b} + 0.38 \frac{K_{tr}}{d_b} \le 1.375 \tag{4.1-6}
 $$
 
-여기서, <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 4.1.5(2)에 따라 구한다. <img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image">는 측면피복과 횡보강철근에 의한 영향계수이고, <img src="../../assets/bbdabbaa9bd6d77c1ea3a58aea85c942c6cfdcd15015ec361ecdf8ad4fec318f.gif" alt="KCSC image">는 철근표면에서의 측면피복두께이며, <img src="../../assets/6bf6f82ab9b98a15ea87c6926476e5e90550d84a1a3bc93bc07eedf852490ce4.gif" alt="KCSC image">은 확대머리 이형철근을 횡구속한 경우에 4.1.2(3)③에 따라 산정하고 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">보다 큰 경우 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">을 사용한다.
+여기서, $`\theta`$는 4.1.5(2)에 따라 구한다. <img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image">는 측면피복과 횡보강철근에 의한 영향계수이고, <img src="../../assets/bbdabbaa9bd6d77c1ea3a58aea85c942c6cfdcd15015ec361ecdf8ad4fec318f.gif" alt="KCSC image">는 철근표면에서의 측면피복두께이며, <img src="../../assets/6bf6f82ab9b98a15ea87c6926476e5e90550d84a1a3bc93bc07eedf852490ce4.gif" alt="KCSC image">은 확대머리 이형철근을 횡구속한 경우에 4.1.2(3)③에 따라 산정하고 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">보다 큰 경우 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">을 사용한다.
 
 식 (4.1-5)를 적용하기 위해서는 다음의 ①부터 ⑤까지 조건을 만족하여야 한다.
 
@@ -338,7 +338,7 @@ $$
 
 (2)휨부재에 배치된 철근량이 해석에 의해 요구되는 소요철근량을 초과하는 경우는 (1)에서 구한 정착길이에 <img src="../../assets/60b97ee627649e6bb142061bd4da680b5cacea820797be0e502fd686f0ab83a9.gif" alt="KCSC image">를 곱하여 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">를 감소시킬 수 있다. 다만, 4.6.1의 규정에 따라 겹침이음길이를 계산하는 경우를 제외하고 감소시킨 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">는 200mm 이상이어야 한다.
 
-(3)다음 (5)와 (6)의 철망계수를 사용하여 에폭시 도막된 용접이형철망의 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">를 구할 때, 4.1.2(2)②의 에폭시 도막에 따른 계수 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">는 1.0을 사용할 수 있다.
+(3)다음 (5)와 (6)의 철망계수를 사용하여 에폭시 도막된 용접이형철망의 정착길이 <img src="../../assets/d99f9b0a9cb0529731161aaabde5feab5e0bb2f773e00712638ab009923bcfd8.gif" alt="KCSC image">를 구할 때, 4.1.2(2)②의 에폭시 도막에 따른 계수 $`\theta`$는 1.0을 사용할 수 있다.
 
 (4)원형철선이 정착길이 방향으로 용접이형철망 내에 배치된 경우 철망은 4.2.2에 따라 정착되어야 한다.
 
@@ -362,7 +362,7 @@ $$
 l_d = 3.23 \frac{A_w}{s_w} \left( \frac{f_y}{\lambda \sqrt{f_{ck}}} \right) \times \left( \frac{\text{소요} A_s}{\text{배근} A_s} \right) \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image">는 4.1.2(2)의 규정에 따라 구하여야 한다.
+여기서, $`\lambda`$는 4.1.2(2)의 규정에 따라 구하여야 한다.
 
 ### 4.3 프리스트레싱 강연선의 정착
 
