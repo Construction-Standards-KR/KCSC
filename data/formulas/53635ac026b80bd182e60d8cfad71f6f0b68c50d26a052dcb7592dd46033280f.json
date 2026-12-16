@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "v_d = \\phi_c \\mu_1 f_{ctk} + \\mu_2 f_n + \\phi_s \\rho f_y (\\mu_2 \\sin\\alpha + \\cos\\alpha) \\le 0.5 \\phi_c \\nu f_{ck}"
+}

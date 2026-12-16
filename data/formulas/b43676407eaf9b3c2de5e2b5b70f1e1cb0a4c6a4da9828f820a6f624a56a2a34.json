@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{\\phi_s f_y A_{v,max}}{b_w s} \\le 0.5\\nu\\phi_c f_{ck}\\frac{\\sin\\alpha}{1 - \\cos\\alpha}"
+}

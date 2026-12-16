@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "v_{csd} = 0.75 v_{cd} + (\\frac{1.5d}{s_r}) A_v \\phi_s f_{yv,ef} (\\frac{1}{u_1 d}) \\sin\\alpha"
+}
