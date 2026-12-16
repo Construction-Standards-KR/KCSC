@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\tau_{q,\\max} = \\max(\\tau_d + \\tau) < 1\\cdot 5 f_{tj}"
+}

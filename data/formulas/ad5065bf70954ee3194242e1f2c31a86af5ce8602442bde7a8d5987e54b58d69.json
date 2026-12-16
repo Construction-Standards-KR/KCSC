@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\tan\\theta = \\frac{R_u - \\sum_{i=1}^k F_i \\sin\\alpha_i}{\\sum_{i=1}^k F_i \\cos\\alpha_i - H_u}"
+}

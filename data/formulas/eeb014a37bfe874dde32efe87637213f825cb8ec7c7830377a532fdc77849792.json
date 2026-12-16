@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "W = R_u - \\sum_i F_i \\sin\\alpha_i - \\frac{z_r A_s f_{sy} \\sin(\\alpha + \\beta_u)}{s_s \\gamma_s \\sin\\beta_u}"
+}

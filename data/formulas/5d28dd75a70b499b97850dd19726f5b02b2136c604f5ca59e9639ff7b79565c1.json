@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_b = \\max \\begin{cases} \\max(A_{bj}) \\\\ 0\\cdot 15 \\frac{\\max(F_{j0})}{f_{s,\\mathrm{lim}}} \\end{cases}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sum_i F_{i,\\mathrm{lim}} \\cos\\alpha_i - H_u \\ge \\left( R_u - \\sum_i F_{i,\\mathrm{lim}} \\sin\\alpha_i \\right) \\cot\\beta_u"
+}

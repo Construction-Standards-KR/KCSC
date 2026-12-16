@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_{t,\\mathrm{min}} = \\frac{0.04 R_u}{f_{sy}} \\times \\gamma_s \\times (5 - 4k)"
+}

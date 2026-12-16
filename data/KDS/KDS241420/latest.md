@@ -1978,7 +1978,9 @@ $$
 
 가. 표면 효과에 저항하기 위한 철근(<img src="../../assets/7bcfa0d5bce69f6105e69b38e3cb5e2dba8f21bc9988cf054ca01043a8283b56.gif" alt="KCSC image">)량은 식 (4.5-42)로부터 구할 수 있다.
 
-<img src="../../assets/ebff5b8d3e63db9f652c59279a32d2c4c49136cd81260ad780fbc62e002661a7.gif" alt="KCSC image">                   (4.5-42)
+$$
+A_s = 0\cdot 04 \frac{\max(F_{j0})}{f_{s,\mathrm{lim}}} \tag{4.5-42}
+$$
 
 여기서, <img src="../../assets/a7a799c241c83531e002282f9c8952a8ae44ee24f95c3ed671c4524f5765d814.gif" alt="KCSC image">은 철근의 설계강도로서 일반적으로 <img src="../../assets/c901b68bd0bd136b61d32df118c845d2c3d79c1dc024d64f3a1f8b3fbfd54ce2.gif" alt="KCSC image">이다.
 
@@ -1992,7 +1994,9 @@ $$
 
 나. 식 (4.5-43)으로부터 구한 콘크리트의 횡방향 인장응력(<img src="../../assets/738490ffb54d15d957a20f4540e3ea22378a63d628654f87a270540d5a0212d3.gif" alt="KCSC image">)은 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1.25배보다 크지 않아야 한다.
 
-<img src="../../assets/2ad88652d3efb894efcf6735779bea5b30ade54eda6164e7ff7c156e9fbd731f.gif" alt="KCSC image">              (4.5-43)
+$$
+f_{tej} = 0\cdot 5 \left(1 - \frac{a_j}{d_j}\right) \frac{F_{j0}}{e' d_j} < 1\cdot 25 f_{tj} \tag{4.5-43}
+$$
 
 여기서,   <img src="../../assets/661d826b52dcc4b0c8db349280f3e1fa9be44be83fe6b8b0d372df5daab35a72.gif" alt="KCSC image">는 계산단면에서의 정착장치의 크기
 
@@ -2010,11 +2014,15 @@ $$
 
 다. 식 (4.5-44)로 구한 콘크리트의 압축응력(<img src="../../assets/7148b636b4861abfe5ac56543dd9b400d1773c8fd430b52c6f5a0f59e21531b0.gif" alt="KCSC image">)은 콘크리트의 압축강도의 2/3보다 크지 않아야 한다.
 
-<img src="../../assets/9eee372ebcf54290db49e084a9398537bd8d5e7a6cd96217cc73e1a0bbf24043.gif" alt="KCSC image">                   (4.5-44)
+$$
+f_{xmj} = \frac{F_{j0}}{e' d_j} < \frac{2}{3} f_{ck} \tag{4.5-44}
+$$
 
 라. PS강재 j에 대한 파열 철근량은
 
-<img src="../../assets/ebc29f500532214320329ab475a5811989b4b1340f37063e81c8d7288240c0dc.gif" alt="KCSC image">                      (4.5-45)
+$$
+A_{bj} = \frac{R_j}{k_j f_{s,\mathrm{lim}}} \tag{4.5-45}
+$$
 
 여기서, <img src="../../assets/6e332bd859f2e3505609b982274838be9c8fa3c1b085021496c988f3ba9e53ae.gif" alt="KCSC image">는 외측 PS강재인 경우
 
@@ -2024,7 +2032,9 @@ $$
 
 마. 최종적으로 파열 효과에 저항하는 철근량(<img src="../../assets/1becac3966a62f7af11c3bc24be6b6a36d239ccc2ff7e9a6f0ad02c1dbc5f41d.gif" alt="KCSC image">)는 식 (4.5-46)과 같이 정해야 한다.
 
-<img src="../../assets/5d28dd75a70b499b97850dd19726f5b02b2136c604f5ca59e9639ff7b79565c1.gif" alt="KCSC image">                (4.5-46)
+$$
+A_b = \max \begin{cases} \max(A_{bj}) \\ 0\cdot 15 \frac{\max(F_{j0})}{f_{s,\mathrm{lim}}} \end{cases} \tag{4.5-46}
+$$
 
 바. <img src="../../assets/1becac3966a62f7af11c3bc24be6b6a36d239ccc2ff7e9a6f0ad02c1dbc5f41d.gif" alt="KCSC image">는 정착단면(<img src="../../assets/d69cb3a8a2afc39bb1a5cefd76d3c906a6eee427b52116d1831c40296d9b007e.gif" alt="KCSC image">)으로부터 <img src="../../assets/fa4f87e56cd4bdd813a830b0d0ff5f7e224405a6b1fe64ba3c6e0b6a5792e58b.gif" alt="KCSC image"> 떨어진 곳까지 배치해야 한다.
 
@@ -2076,7 +2086,9 @@ $$
 
 가. 횡방향 좌표 t에서 모든 단면의 표준 전달 전단응력은:
 
-<img src="../../assets/e0f8a2a9a0c017f76c849d770634d729a87c7e89a3aef52b03602b5aa495f300.gif" alt="KCSC image">                        (4.5-50)
+$$
+\tau_d = \frac{2 V_x}{e' l_a} \tag{4.5-50}
+$$
 
 여기서, <img src="../../assets/8b45d150d4a4a8748fc3b123e72e7211b1a51c00673961967f953ec7500a317d.gif" alt="KCSC image">는 도입길이(단면의 높이와 같다).
 
@@ -2084,17 +2096,23 @@ $$
 
 나. 횡방향 좌표 t의 단면의 최대 전단응력은 전달전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)과 가장 불리한 하중조합에 의하여 결정된 최대 전단응력(<img src="../../assets/b58c85b1f55019516c3e920e76d3be1b3aace08ff371ef6c6b9cc44d6470b8d0.gif" alt="KCSC image">)과의 합이며 단면에 발생하는 최대 전단응력은 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1.5배보다 크지 않아야 한다.
 
-<img src="../../assets/d008548993fd1dae42b21aaf5f9e22bb71d3aafa9a8486971a25e2b5c3cd85a2.gif" alt="KCSC image">               (4.5-51)
+$$
+\tau_{q,\max} = \max(\tau_d + \tau) < 1\cdot 5 f_{tj} \tag{4.5-51}
+$$
 
 ③ 철근
 
 가. 정착단면(<img src="../../assets/d69cb3a8a2afc39bb1a5cefd76d3c906a6eee427b52116d1831c40296d9b007e.gif" alt="KCSC image">)와 일반단면(<img src="../../assets/20a91861e88028e7767b19d177a2a7f4400c92c9ab15c1093b321c9f64c746d7.gif" alt="KCSC image">) 사이에 배치해야 하는 철근량은 식 (4.5-52) 같이 결정할 수 있다.
 
-<img src="../../assets/e5fa33cf18a0ef0838f55333b0c56f6453ee123f27c79fae9a8f64af4441d782.gif" alt="KCSC image">                    (4.5-52)
+$$
+A_t = \frac{|V_{xe}| - N_{te}}{f_{s,\mathrm{lim}}} \tag{4.5-52}
+$$
 
 여기서, <img src="../../assets/14056294bccfeed7737f5541d1c22a60296f2c7768d47e5a365102d92538c97e.gif" alt="KCSC image">는 압축력(<img src="../../assets/9190e7bedbe10f26f46c80f811c3c2bbd6934f0f407be7cfa7cea41019e8b653.gif" alt="KCSC image">)또는 인장력(<img src="../../assets/42561c698143c22278b368a40ad25bd999f2d5be281866447c0766de1cfdaaa2.gif" alt="KCSC image">)이 될 수 있다.
 
-<img src="../../assets/6a60f69045151f8f7eee1d17d858478fdcde5c315cd7e10df12dfe18ce2dfd8f.gif" alt="KCSC image">                    (4.5-53)
+$$
+V_{xe} = V_x \left[ 1 - \left( \frac{f_{tj}}{3 \tau_d} \right)^2 \right] \tag{4.5-53}
+$$
 
 식 (4.5-53)에서 도입전단응력(<img src="../../assets/601101f71dd0f426870c64fe28a4654ffe835b9a9fc1c9be682c957da11ee47a.gif" alt="KCSC image">)가 콘크리트의 인장강도(<img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">)의 1/3보다 작아지면, 콘크리트가 전단력을 부담한다고 가정해야 한다.
 
@@ -2126,7 +2144,9 @@ $$
 
 (가) 받침에서 가까운 순으로 PS강재의 번호를 매기면, 압력선의 각 <img src="../../assets/444cc290e6d1edfcd55a26f00c3224fa74b9fcd03e0e483c767a4be6f048ca85.gif" alt="KCSC image">는 식 (4.5-54)으로 계산할 수 있다.
 
-<img src="../../assets/ad5065bf70954ee3194242e1f2c31a86af5ce8602442bde7a8d5987e54b58d69.gif" alt="KCSC image">                 (4.5-54)
+$$
+\tan\theta = \frac{R_u - \sum_{i=1}^k F_i \sin\alpha_i}{\sum_{i=1}^k F_i \cos\alpha_i - H_u} \tag{4.5-54}
+$$
 
 여기서, <img src="../../assets/260f2cad459eb47913d01e5cb5e07a8ec22412f1ce23f6ca4359421efdb73f29.gif" alt="KCSC image">는 PS강재 i의 각
 
@@ -2138,7 +2158,9 @@ $$
 
 (나) 실제의 설계에서는 식 (4.5-54)의 <img src="../../assets/4e5eb842ebe2955df24faf35491b4071337735886af7d739c2545005a5676634.gif" alt="KCSC image">는 <img src="../../assets/1057af405e026f0d85040d92b40d121e8e3138275745c03e14a9c8408327410f.gif" alt="KCSC image">로 치환할 수 있으며, <img src="../../assets/1057af405e026f0d85040d92b40d121e8e3138275745c03e14a9c8408327410f.gif" alt="KCSC image">는 <img src="../../assets/fbe836a8ba6c6c5f1b952a0d17790b53fa780491e6623547b6f6f5a86ded25e3.gif" alt="KCSC image">에 PS강재 i의 단면적을 곱한 힘이다.
 
-<img src="../../assets/3809254d7bd092f993f4709f4c4d3a2c8cf9f15b6cad80c960df88b080a8819a.gif" alt="KCSC image">                   (4.5-55)
+$$
+f_{i,\mathrm{lim}} = \min \begin{cases} 1\cdot 2 f_{pm} \\ \frac{f_{py}}{\gamma_p} \end{cases} \tag{4.5-55}
+$$
 
 <img src="../../assets/8d466aea42744fdfb94de59c89156069015a2ce4aec4a4580abf34f4710bcd91.gif" alt="KCSC image">은 긴장 후 PS강재의 예상응력
 
@@ -2156,19 +2178,25 @@ $$
 
 (나) PS강재 r의 위치는 식 (4.5-56)을 만족할 때에만 존재해야 한다.
 
-<img src="../../assets/2ecfdaaa453ac642b454bbbeb86d2e3acbb72718a237984d47827bc5c3b9cda0.gif" alt="KCSC image">       (4.5-56)
+$$
+\sum_i F_{i,\mathrm{lim}} \cos\alpha_i - H_u \ge \left( R_u - \sum_i F_{i,\mathrm{lim}} \sin\alpha_i \right) \cot\beta_u \tag{4.5-56}
+$$
 
 다. 수직력에 대한 평형방정식을 세운다.
 
 ㉮ 단부 스트럿 높이(<img src="../../assets/b158dd11ece3a08eece068ccc9793913deae159df5994aeb5a63bef02f01bf84.gif" alt="KCSC image">)를 식 (4.5-57)로부터 구해야 한다.
 
-<img src="../../assets/6afd9dd8da7f57476e6a87b80da8a698025c15fdb93bc32cdec145c76021081d.gif" alt="KCSC image">                       (4.5-57)
+$$
+z_r = d_r - d_b \tag{4.5-57}
+$$
 
 여기서, <img src="../../assets/4a87a5c2d363bf99a2c573a0d0ea0ee48d6079aa6b8e2241fd019c268d02aefe.gif" alt="KCSC image">는 받침축에서의 거더 위에서 PS강재 r까지의 거리 <img src="../../assets/c05b71bb42969e31cbffd71bcdc1f3d7d8ae5b84d2c65fba2905a02d7e1606b0.gif" alt="KCSC image">는 일반적으로 <img src="../../assets/f56af88ae739082ec2c96b02ee1f24aacd08a73665d8170b23870ed30eb62a46.gif" alt="KCSC image">이며, h는 거더의 높이이다.
 
 ㉯ 수직력에 대한 받침면적의 일반적인 평형식은 식 (4.5-58) 같이 표현할 수 있다.
 
-<img src="../../assets/eeb014a37bfe874dde32efe87637213f825cb8ec7c7830377a532fdc77849792.gif" alt="KCSC image">         (4.5-58)
+$$
+W = R_u - \sum_i F_i \sin\alpha_i - \frac{z_r A_s f_{sy} \sin(\alpha + \beta_u)}{s_s \gamma_s \sin\beta_u} \tag{4.5-58}
+$$
 
 여기서, <img src="../../assets/30bf27f18ec8e9d4015ea8d27e873d39a75a76c16d69564e0910240285f99c73.gif" alt="KCSC image">는 콘크리트에 의하여 전달된 수직력
 
@@ -2194,11 +2222,15 @@ $$
 
 (나) 콘크리트가 부담하는 전단력(W)은 식 (4.5-60)과 같다.
 
-<img src="../../assets/66749b59f6d718cd97f76354f110b85c116265eb542d75785eeeeb9a2f2500a4.gif" alt="KCSC image">                       (4.5-60)
+$$
+W \le b_n z \frac{f_{tj}}{3} \tag{4.5-60}
+$$
 
 (다) 식 (4.5-61)로부터 수직철근의 양을 구할 수 있다.
 
-<img src="../../assets/aa81479366d5e8a990507153d07e6292ba84bf8abb0ad80541a10dbb70261b3f.gif" alt="KCSC image">             (4.5-61)
+$$
+\tau_{u,red} - \frac{z_r A_s f_{sy} \sin(\alpha + \beta_u)}{z b_n s_s \gamma_s \sin\beta_u} \le \frac{f_{tj}}{3} \tag{4.5-61}
+$$
 
 마. 위에서 산정한 수직철근의 양을 <img src="../../assets/ee9551c0426d23eb459ef25f0461e20eeece1649100b247b56cc95ea35719fab.gif" alt="KCSC image">의 크기에 따라 다음과 같이 조정해야 한다.
 
@@ -2214,7 +2246,9 @@ $$
 
 가. 예상 파열면에 작용하는 모든 힘에 대한 안정방정식을 세운다.
 
-<img src="../../assets/44c218cf4bad29adf8e4285def5d42ba9d3c20cf689ddbfbc06f90f24102e60a.gif" alt="KCSC image">            (4.5-62)
+$$
+\frac{A_l f_{sy}}{\gamma_s} \ge \lambda(R_u + F_{v,\mathrm{lim}}) + H_u - F_{H,\mathrm{lim}} \tag{4.5-62}
+$$
 
 여기서, <img src="../../assets/1fa20001d73369392d9581e9b94c8b60e60c15bc093e7cb12f03f5589d82dc17.gif" alt="KCSC image">는 수평 철근량
 
@@ -2230,13 +2264,17 @@ $$
 
 <img src="../../assets/0ea3895b2064d39b4a60a471dbb123a1bfac4cb9693dd52df629ee90fae69e3e.gif" alt="KCSC image">는 콘크리트의 내부마찰각
 
-<img src="../../assets/7a70bad09ae10b804032e2525b7fec59a0ba1ab818360b091b7e255230a91b6e.gif" alt="KCSC image">                    (4.5-63)
+$$
+\lambda = \frac{\cot\beta - \tan\theta}{1 + \cot\beta \tan\theta} \tag{4.5-63}
+$$
 
 나. 위 식으로부터 수평 철근량(<img src="../../assets/1fa20001d73369392d9581e9b94c8b60e60c15bc093e7cb12f03f5589d82dc17.gif" alt="KCSC image">)을 산정해야 한다.
 
 다. 수평철근량은 식 (4.5-64)로 산정된 최소철근량(<img src="../../assets/396abd1802026f06711238d7578629bcb8c5fab5333a7526c66ea35b71dbd05f.gif" alt="KCSC image">) 이상이어야 한다.
 
-<img src="../../assets/948df9624c27abdae3d6b63d5e4a5b58f1e89f75130a0342cb3d118d6b1f6115.gif" alt="KCSC image">              (4.5-64)
+$$
+A_{t,\mathrm{min}} = \frac{0.04 R_u}{f_{sy}} \times \gamma_s \times (5 - 4k) \tag{4.5-64}
+$$
 
 <img src="../../assets/bbfede515f897c1dc0ad093da1c93568271036e00b76defed0f84f4d32a4e2cb.gif" alt="묶음 개체입니다.">
 
@@ -2334,7 +2372,9 @@ $$
 
 ① 3연선 또는 7연선은 위험단면을 넘어 식 (4.5-65)의 정착길이 이상으로 부착시켜야 한다.
 
-<img src="../../assets/3b98c1972f4c79999eec03b2a66878e8af1fb1b1bba401826500127fb75bc1cb.gif" alt="KCSC image">                   (4.5-65)
+$$
+l_d = 1.5 \left( f_{ps} - \frac{2}{3} f_{pe} \right) D \tag{4.5-65}
+$$
 
 여기서, <img src="../../assets/8b0589f70f64d358379637f09654bb226155baab18b5aec87dc617b367206d4c.gif" alt="KCSC image">：정착길이mm 
 
@@ -2474,7 +2514,9 @@ $$
 
 가. 슬래브 궤도를 지지하는 1방향 또는 2방향 슬래브의 차륜하중에 의한 휨모멘트의 설계에 있어서는 식 (4.8-1)의 환산등분포하중을 사용해야 한다.
 
-<img src="../../assets/b24e80547e388c9628cc7fc6fae1e402cbe713039eea1af2e62ef93819ce1a0d.gif" alt="KCSC image">                         (4.8-1)
+$$
+w = \frac{P}{a \times b'} \tag{4.8-1}
+$$
 
 여기서, <img src="../../assets/600c78be0ed68592d2f0c2ff367ca6b9b9fe29bbb278c82d98b7a23f97a6f3c5.gif" alt="KCSC image">：환산등분포하중(kN/m<img src="../../assets/667d93b534433864e9c083727d375f525238bc85d2fc8687e26c5753f36f3438.gif" alt="KCSC image">)
 
@@ -2530,11 +2572,15 @@ $$
 
 (가) <img src="../../assets/009536499fca296c22ab82e3f26bc9a412e6bd46e5c22349fd7455b89376e5c4.gif" alt="KCSC image">의 경우(그림 4.8-6(b) 참조)
 
-<img src="../../assets/4ef73a0673102e29ee5c359222671a666b86f8b699d86b117a8129403368e979.gif" alt="KCSC image">                   (4.8-2)
+$$
+b_e = v + 2 \times 1.2x \left( 1 - \frac{x}{l} \right) \tag{4.8-2}
+$$
 
 (나) <img src="../../assets/fd343794f0e9be2711da9803fe0e9d40682705a8c58350a227888e0b057e2431.gif" alt="KCSC image">의 경우(그림 4.8-6(c) 참조)
 
-<img src="../../assets/35092c7a7c161b9dda099a27c30f814347eedf62c18d1f4b42f21376b448772d.gif" alt="KCSC image">                   (4.8-3)
+$$
+b_e = v + c + 1.2x \left( 1 - \frac{x}{l} \right) \tag{4.8-3}
+$$
 
 나. 단순지지된 1방향 슬래브가 궤도상의 윤하중을 받는 경우로서 윤하중의 이동 방향이 슬래브의 지간방향과 일치하는 경우에는 슬래브의 유효폭은 슬래브 지간의 크기까지이고, 인접한 궤도의 중심간 거리 이하라야 한다.
 
@@ -2898,7 +2944,9 @@ $$
 
 (1) 연속거더교의 중간지점상의 휨모멘트는 보 이론으로는 지점상에서 뾰족한 분포로 나타나나 실제의 거더에서는 받침부폭, 거더의 높이, 가로보 등의 영향을 받아 그림 4.11-3에서와 같이 된다. 따라서 중간지점상의 설계휨모멘트는 식 (4.11-1)에 의하여 계산할 수 있다.
 
-<img src="../../assets/84cad396bca8384c6c82b94e0bc4338d6e692632e74112c74c4e434da8cbe513.gif" alt="KCSC image">                      (4.11-1)
+$$
+M_1 = M - \frac{w a^2}{8} \tag{4.11-1}
+$$
 
 다만, <img src="../../assets/f651b5beede1877dc82ec04abf52c759330bbbe493b2a22138c58f4eb4a83f73.gif" alt="KCSC image">
 
@@ -3114,7 +3162,9 @@ $$
 
 (3) 복부의 휨모멘트에 대하여 배치된 철근량의 1/2은 교축방향의 설계를 할 때 사인장철근으로 간주하여도 된다. 사인장 철근량을 계산할 때의 재하상태가 4.13.4(1)에 규정된 재하상태인 복부에 최대휨모멘트가 생기는 재하상태와 반드시 일치하는 것은 아니기 때문에 복부에 생기는 휨모멘트에 저항하기 위하여 필요한 철근량의 1/2까지 사인장철근으로 볼 수 있도록 하였다.
 
-<img src="../../assets/4b31378ef2a485c2bb6eba2c3ea3b56abe8680c2cf7a8e309aabf5ff7df68808.gif" alt="KCSC image">                  (4.13-1)
+$$
+A_s = A_{s1} + 0.5 A_{s2} + A_t \tag{4.13-1}
+$$
 
 여기서, <img src="../../assets/7bcfa0d5bce69f6105e69b38e3cb5e2dba8f21bc9988cf054ca01043a8283b56.gif" alt="KCSC image">：1개의 복부에 배치된 철근량
 
@@ -3194,7 +3244,9 @@ $$
 
 그림 4.14.1 아치축선
 
-<img src="../../assets/d23c5ac1918b5b7142f9c99012ca9508494a62b1985754d640779f2ecde6d6b6.gif" alt="KCSC image">                 (4.14-1)
+$$
+y = \frac{f}{m-1}(\cosh(k\xi)-1) \tag{4.14-1}
+$$
 
 여기서, <img src="../../assets/c9abeda97094fa042cd7ca5ff524193fa8e9a88ca3f754604f9f9c6b0568fb68.gif" alt="KCSC image">
 
@@ -3408,7 +3460,9 @@ $$
 
 ① 전단응력, <img src="../../assets/894a03ff1a561dd60f82d30ab71de7a0a86e4a6824bacb0ee36d925a35a15fe5.gif" alt="KCSC image">는 식 (4.15-1)에 의해 구해야 한다.
 
-<img src="../../assets/85e449344fa387e737417a06928d53431c16df782338b0860342f13393afa228.gif" alt="KCSC image">                         (4.15-1)
+$$
+v_c = \frac{V}{b_w d} \tag{4.15-1}
+$$
 
 여기서, <img src="../../assets/43fdd210562caa06bd60cadd148cd731ab634fbd604977f976d4a60dfb858fdb.gif" alt="KCSC image">는 고려하는 단면에서의 설계전단력이다.
 
@@ -3424,19 +3478,25 @@ $$
 
 ③ 축방향 인장력을 받는 부재의 경우 식 (4.15-2)에 의해 상세한 계산을 하지 않는 한 전단철근이 전체 전단력을 부담하도록 설계해야 한다.
 
-<img src="../../assets/055d741c662e34aae980dc9f834d0d17a6acd1bf3cb793137f0adc2b85843cae.gif" alt="KCSC image">                  (4.15-2)
+$$
+v_{ca} = 0.08 \left( 1 + \frac{N}{1.75 A_g} \right) \sqrt{f_{ck}} \tag{4.15-2}
+$$
 
 여기서, <img src="../../assets/aef60fa6e680a8e868ac31bd2072eadb8450c7dbf4a1c497e089e434619c3351.gif" alt="KCSC image">은 인장력일 경우 부(－)의 값이며, <img src="../../assets/50ac694e4bada95d0e6a6c2d6b6fcff0f76364f824ead50ac0c48b95b32772af.gif" alt="KCSC image">의 단위는 MPa이다.
 
 ④ 전단력과 휨모멘트만을 받는 부재에 대한 허용전단응력 <img src="../../assets/38bea676b34e98e5c0aec938906c64a5d836cffd953647f89c94620ae2aed09f.gif" alt="KCSC image">는 식 (4.15-3)으로 계산해야 한다.
 
-<img src="../../assets/e06514daaca859cff0147890866e520dd83d5d45dcc04c1363e3e09762901caf.gif" alt="KCSC image">              (4.15-3)
+$$
+v_{ca} = 0.07 \sqrt{f_{ck}} + 7.8 \rho_w \frac{V d}{M} \le 0.13 \sqrt{f_{ck}} \tag{4.15-3}
+$$
 
 여기서, <img src="../../assets/35acd477e2f1a413d1f290e0d2673e3f22b2c4fdb1339c53fb594b9ef1d8834a.gif" alt="KCSC image">은 고려하는 단면에서 전단력와 동시에 발생하는 단면의 휨모멘트로서 <img src="../../assets/6488ba50410eb0fb924c20b3eba0de0ef68d53a4f3ac93d8d622f7430a485c81.gif" alt="KCSC image">의 크기는 1.0이하로 취해야 한다.
 
 ⑤ 축방향 압축력을 받는 부재에 대한 허용전단응력 <img src="../../assets/38bea676b34e98e5c0aec938906c64a5d836cffd953647f89c94620ae2aed09f.gif" alt="KCSC image">는 식 (4.15-4)로 계산해야 한다.
 
-<img src="../../assets/c6ae092a99b8cdf77ed43c1befe962ce93fe352405509d16b7a7687709209a3b.gif" alt="KCSC image">                  (4.15-4)
+$$
+v_{ca} = 0.08 \left( 1 + \frac{N}{11.5 A_g} \right) \sqrt{f_{ck}} \tag{4.15-4}
+$$
 
 여기서, <img src="../../assets/aab8ebc0e3bf25198bec494c1884d231cff3205a1f0886bb3dd30f3cff0931a2.gif" alt="KCSC image">의 단위는 MPa이다.
 
@@ -3488,7 +3548,9 @@ $$
 
 다. 가 또는 해석에 의해 전단철근이 요구되는 경우, 전단철근의 최소 단면적은 식 (4.15-5)로 구해야 한다.
 
-<img src="../../assets/23eb9e904117fa48ee2c25a8bb80a0a7f8bba9abe94e1f6bb3c6a015419f11da.gif" alt="KCSC image">                   (4.15-5)
+$$
+A_{v\min} = 0.0625 \sqrt{f_{ck}} \frac{b_w s}{f_{yt}} \tag{4.15-5}
+$$
 
 그러나 최소 전단철근량은 <img src="../../assets/d78c89fa08ec42666b75a3891f83e4047b4da6f1e870a5d72105e2c4d9c36e49.gif" alt="KCSC image">보다 작지 않아야 한다. 여기서, <img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="KCSC image">와 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="KCSC image">의 단위는 mm이다.
 
@@ -3498,15 +3560,21 @@ $$
 
 나. 부재축에 직각인 전단철근을 사용하는 경우 전단철근 단면적 <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="KCSC image">는 식 (4.15-6)에 따라 구해야 한다.
 
-<img src="../../assets/ebc616ed6c75f2ae80d9cf31916da84ea0d8ed2a6dee4690cca275dafa9ff15b.gif" alt="KCSC image">                    (4.15-6)
+$$
+A_v = \frac{(v_c - v_{ca})b_w s}{f_{sa}} \tag{4.15-6}
+$$
 
 다. 경사스터럽이 전단철근으로 사용되는 경우, 전단철근 단면적 A v는 식 (4.15-7)로 구해야 한다.
 
-<img src="../../assets/880366d2610a18c3210f5f33cabc15ee1de99b1d1f15cdde6ee09ad39bcdfa2d.gif" alt="KCSC image">                  (4.15-7)
+$$
+A_v = \frac{(v_c - v_{ca})b_w s}{f_{sa}(\sin\alpha + \cos\alpha)} \tag{4.15-7}
+$$
 
 라. 전단철근이 1개의 굽힘철근 또는 받침점에서 모두 같은 거리에서 구부린 평행한 1조의 철근으로 될 경우의 전단철근 단면적 <img src="../../assets/c2b3a17260cd7a74275d5bb95a37c6e2ff305fd1b8966b7adb5748f886abf8ec.gif" alt="KCSC image">는 식 (4.15-8)로 구해야 한다.
 
-<img src="../../assets/fa34b1fa84aa6d426f566062beb5c8e46368f19e4957104190ea13300aab0ed2.gif" alt="KCSC image">                    (4.15-8)
+$$
+A_v = \frac{(v_c - v_{ca})b_w s}{f_{sa}\sin\alpha} \tag{4.15-8}
+$$
 
 다만, <img src="../../assets/4fda1326b59a6ec3dfd6539eccd424521b87af3e08786efd4abb2e4af20e0b34.gif" alt="KCSC image">는 <img src="../../assets/c99b440e408ea7f499d47805af6e6c4ab46c5ad8146c009747fb12b6a7832827.gif" alt="KCSC image">를 초과할 수 없다.
 
@@ -3540,13 +3608,17 @@ $$
 
 ② 설계전단응력 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">는 식 (4.15-9)에 의해 구해야 한다.
 
-<img src="../../assets/3af4b5e3bb025f48f2e57b88616e4a42bc8ac58ad9fb09066227c029ea918043.gif" alt="KCSC image">                        (4.15-9)
+$$
+v_c = \frac{V}{b_0 d} \tag{4.15-9}
+$$
 
 여기서, <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="KCSC image">와 <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="KCSC image">는 각각 4.15.7(6)①나에서 정의된 위험단면에서 전단력과 둘레길이이다.
 
 ③ 전단철근을 두지 않은 경우 설계 전단응력 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">는 식(4.15-10)에 의해 주어지는 허용전단응력 <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
-<img src="../../assets/3e8f0dff78bd27443b763bd799a0c6cfd52f9c469276209d5b155c12187a2bae.gif" alt="KCSC image">                 (4.15-10)
+$$
+v_{ca} = 0.08 \left( 1 + \frac{2}{\beta_c} \right) \sqrt{f_{ck}} \tag{4.15-10}
+$$
 
 다만, <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">는 <img src="../../assets/8fbba5ed8ff5a5f91a9c79b77e7d8740ce9d88e32435fd3dc0b30595967fa69a.gif" alt="KCSC image">를 초과할 수 없다. 여기서 <img src="../../assets/c125255483643353bd9d3317ceaf5f239614d674281b80fc92371a4db241e7c7.gif" alt="KCSC image">는 집중하중이나 반력을 받는 면적의 짧은 변에 대한 긴 변의 비이다. 경량 콘크리트가 사용되는 경우에는 4.15.7(2)⑥으로 수정된 값을 적용시켜야 한다.
 
