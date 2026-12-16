@@ -86,7 +86,7 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ·<img src="../../assets/49d8a4e22320dcf1a3fee8f02489112f75379c24ed27d246dac6009883acf00f.gif" alt="KCSC image"> : 상부면 경사와 접근유속에 따른 상수 또는 가속도가 방사류 운동에 작용하는 비율
 
-·<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 사출궤도 계수
+·$`\bar{k}`$ : 사출궤도 계수
 
 ·<img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 수문의 폭(m)
 

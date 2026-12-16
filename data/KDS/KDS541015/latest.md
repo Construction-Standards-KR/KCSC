@@ -798,13 +798,13 @@ $$
 
 식에서, <img src="../../assets/dedac2df5a60c0d36069bf39389a3e84de840e8c4ce8f0582c3dfef037f62a31.gif" alt="KCSC image">: 연간 농업용수 편익(원)
 
-<img src="../../assets/8a885f4c90f2e3799adfaf630c12eb8f10095288ee9df0e1fced4a2173bee0e8.gif" alt="KCSC image">: 사업후 작물<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">의 생산 증가량(kgf/ha)
+<img src="../../assets/8a885f4c90f2e3799adfaf630c12eb8f10095288ee9df0e1fced4a2173bee0e8.gif" alt="KCSC image">: 사업후 작물$`\bar{k}`$의 생산 증가량(kgf/ha)
 
-<img src="../../assets/34b05cf5a3a341a24402eb63d28a7da78f716d339b99fe05421faf5c5933b810.gif" alt="KCSC image">: 작물<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">의 도매가격(원/kgf)
+<img src="../../assets/34b05cf5a3a341a24402eb63d28a7da78f716d339b99fe05421faf5c5933b810.gif" alt="KCSC image">: 작물$`\bar{k}`$의 도매가격(원/kgf)
 
-<img src="../../assets/775254c187c5c9e67e6d2ef0eea4f544a886cee9f2d587d9485cf7b647479223.gif" alt="KCSC image">: 작물<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">의 생산비용(원/kgf)
+<img src="../../assets/775254c187c5c9e67e6d2ef0eea4f544a886cee9f2d587d9485cf7b647479223.gif" alt="KCSC image">: 작물$`\bar{k}`$의 생산비용(원/kgf)
 
-<img src="../../assets/f7640c19fe5ec2090f25b29e30f1ed93e662e22ab9ad90e0932c995b2804127f.gif" alt="KCSC image">: 작물<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">의 경지면적(ha)
+<img src="../../assets/f7640c19fe5ec2090f25b29e30f1ed93e662e22ab9ad90e0932c995b2804127f.gif" alt="KCSC image">: 작물$`\bar{k}`$의 경지면적(ha)
 
 <img src="../../assets/2ac0986a85a3dbdcdef39891839fce1a6acd448ccb081b65f53bf19eb10344c8.gif" alt="KCSC image">: 총 작물 수
 

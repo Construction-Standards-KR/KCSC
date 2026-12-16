@@ -36,7 +36,7 @@ captured_blocks_sha256: "ba640cbc78d86878b3a61da443345389163524aab7c7c9b92812f90
 
 ### 1.5 기호의 정의
 
-· <img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image"> : 댐체 콘크리트의 탄성계수
+· $`E_c`$ : 댐체 콘크리트의 탄성계수
 
 · <img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image"> : 기초암반의 탄성계수
 
@@ -392,7 +392,7 @@ t: 아치두께(<img src="../../assets/692d8deefb146f2df88db2560050c87d8165fabb3
 
 (5) 암반의 탄성계수
 
-① 기초암반의 탄성계수(<img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image">)는 댐체 콘크리트의 탄성계수(<img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">)와 더불어 댐의 응력 검토의 한 요소이다.
+① 기초암반의 탄성계수(<img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image">)는 댐체 콘크리트의 탄성계수($`E_c`$)와 더불어 댐의 응력 검토의 한 요소이다.
 
 ② <img src="../../assets/4c45042e91dc1ebd821be2a80403d0548e1250e2eebe50f877487019d0aa50b0.gif" alt="KCSC image">가 클 때에는 아치의 하중 분담율이 크게 되어 크라운의 압축응력도 크게 나타나는 경향이 있는 점 등을 고려해서 댐을 설계한다.
 

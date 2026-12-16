@@ -464,7 +464,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/c54a3d42c8e264ac8b510bec6083c2124ea5377244c77104eeb495a9bf09a45f.gif" alt="KCSC image"> : 휨-비틀림좌굴에 대한 단면성능
 
-● <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 판좌굴계수
+● $`\bar{k}`$ : 판좌굴계수
 
 ● <img src="../../assets/8464194e2f9a6c8fd53a1bc6cb3ca0e72a4a94d71acfec1d511d9edc187d7c08.gif" alt="KCSC image"> : 전단좌굴계수
 
@@ -1086,7 +1086,7 @@ $$
 
 <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image"> : 초기탄성계수, MPa
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">   : 평판 좌굴계수(웨브에 의해 지지된 구속판요소 요소의 경우에 평판좌굴계수는 4.0이며, 연단 스티프너 또는 단일 중간스티프너로 보강된 요소의 경우에 평판좌굴계수는 2.4를 준수하여야 한다)
+$`\bar{k}`$   : 평판 좌굴계수(웨브에 의해 지지된 구속판요소 요소의 경우에 평판좌굴계수는 4.0이며, 연단 스티프너 또는 단일 중간스티프너로 보강된 요소의 경우에 평판좌굴계수는 2.4를 준수하여야 한다)
 
 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
@@ -1168,7 +1168,7 @@ $$
 b_2 = b_e - b_1 \tag{4.1-18}
 $$
 
-여기서, <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image"> : 4.1.2.1에 따라 결정된 유효폭 $`b`$로, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">으로 대체하고 다음 식에 의해 산정된 평판좌굴계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">를 사용하여야 한다., mm
+여기서, <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image"> : 4.1.2.1에 따라 결정된 유효폭 $`b`$로, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">으로 대체하고 다음 식에 의해 산정된 평판좌굴계수 $`\bar{k}`$를 사용하여야 한다., mm
 
 $$
 k = 4 + 2(1 - \psi)^3 + 2(1 - \psi) \tag{4.1-19}
@@ -1192,7 +1192,7 @@ $$
 
 (1) 내력산정을 위한 유효폭
 
-균일 압축을 받는 비구속판 요소의 유효폭, $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 평판좌굴계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 0.5를 적용하고 평판폭 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">는 그림 4.1-3과 같이 결정하여야 한다.
+균일 압축을 받는 비구속판 요소의 유효폭, $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 평판좌굴계수 $`\bar{k}`$는 0.5를 적용하고 평판폭 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">는 그림 4.1-3과 같이 결정하여야 한다.
 
 <img src="../../assets/e574d926bfe9ee901041d1de94618a1b5b66039cb30e3691627b20a6ac52c5c9.gif" alt="KCSC image">
 
@@ -1206,23 +1206,23 @@ $$
 
 (2) 처짐산정을 위한 유효폭
 
-처짐을 산정할 때 적용되는 유효폭은 4.1.2.1(1)을 준수하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체하고 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 0.5로 한다.
+처짐을 산정할 때 적용되는 유효폭은 4.1.2.1(1)을 준수하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/f9cf33015079e05ae54b6c5e5250164b9aaa8df3af3c1e9f58fb165d00a1e26e.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 ##### 4.1.3.2 응력구배를 갖는 비구속판 요소와 연단스티프너
 
 (1) 내력산정을 위한 유효폭
 
-응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 그림 4.1-5와 같이 요소에서 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image">로 대체하고 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 0.5로 한다.
+응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 그림 4.1-5와 같이 요소에서 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 <img src="../../assets/530d4bb9ab2f42a56d2797162a492bbfbf58a2cd8c974232d153b3e4537fb770.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 (2) 처짐산정을 위한 유효폭
 
-응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(2)에 따라 결정하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/25846d600e6db5c45aeb46cbd5ffa5700218a1fb29d1ede8a454fd2ab6cdb055.gif" alt="KCSC image">로 대체하고 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 0.5로 한다.
+응력구배를 갖는 비구속판 압축요소와 연단스티프너의 유효폭 $`b`$는 4.1.2.1(2)에 따라 결정하여야 한다. 단,  처짐산정을 위해 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">를 <img src="../../assets/25846d600e6db5c45aeb46cbd5ffa5700218a1fb29d1ede8a454fd2ab6cdb055.gif" alt="KCSC image">로 대체하고 $`\bar{k}`$는 0.5로 한다.
 
 #### 4.1.4 연단스티프너 또는 단일 중간스티프너를 갖는 요소의 유효폭
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image">, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image"> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <img src="../../assets/cdd42b390ebeb2eb3542b161211b2dd500d7cb1bbe8c5f4c76f31aa13fc9627e.gif" alt="KCSC image">, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
 
 <table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image"> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image"> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image"> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
@@ -1274,7 +1274,7 @@ $`A_s`$= <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b
 
 여기서,
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">= <img src="../../assets/d2ff434c57f187584793c4d9ba775f80810a363b3d2907c58a1f1539557365f1.gif" alt="KCSC image">                            (4.1-26)
+$`\bar{k}`$= <img src="../../assets/d2ff434c57f187584793c4d9ba775f80810a363b3d2907c58a1f1539557365f1.gif" alt="KCSC image">                            (4.1-26)
 
 $`A_s`$= <img src="../../assets/e9d7128357420f8f59825a23ed75eeb69e43eeed23b3b8c7dc033689f1a24d58.gif" alt="KCSC image">                    (4.1-27)
 
@@ -1290,7 +1290,7 @@ $$
 
 여기서,
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">= <img src="../../assets/5326d5371c6975ecc67f0c10011d1e9f5a2c81c77afac7ef22e0602b7bb66aba.gif" alt="KCSC image">                   (4.1-29)
+$`\bar{k}`$= <img src="../../assets/5326d5371c6975ecc67f0c10011d1e9f5a2c81c77afac7ef22e0602b7bb66aba.gif" alt="KCSC image">                   (4.1-29)
 
 $`A_s`$= <img src="../../assets/e9d7128357420f8f59825a23ed75eeb69e43eeed23b3b8c7dc033689f1a24d58.gif" alt="KCSC image">                    (4.1-30)
 
@@ -1346,7 +1346,7 @@ $$
 
 여기서,
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">= <img src="../../assets/b21b5fe7f65ee37bae6c8037871881ed379bd2a2a0b0f0931981e9bdbcb34e9a.gif" alt="KCSC image">                    (4.1-38)
+$`\bar{k}`$= <img src="../../assets/b21b5fe7f65ee37bae6c8037871881ed379bd2a2a0b0f0931981e9bdbcb34e9a.gif" alt="KCSC image">                    (4.1-38)
 
 <img src="../../assets/382985be71e26feda934fe10ee56265e87c82c40a06fd1e9d72289e407ff4ce6.gif" alt="KCSC image">= <img src="../../assets/a4ff7856ef4afd1b257c6c6f77edb7e4b2fbf2c3cbc2783f963216b3d0eb8a48.gif" alt="KCSC image">                         (4.1-39)
 
@@ -1884,7 +1884,7 @@ $$
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 평판좌굴계수
+$`\bar{k}`$ : 평판좌굴계수
 
 $`\nu`$ : 포아송비(= 0.3)
 
@@ -2070,7 +2070,7 @@ $$
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 평판좌굴계수
+$`\bar{k}`$ : 평판좌굴계수
 
 $`\nu`$ : 푸아송비(= 0.3)
 
@@ -2354,7 +2354,7 @@ $$
 
 $`h`$ : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9da1e079c099103198b625.gif" alt="KCSC image">                          (4.5-49)
+$`\bar{k}`$ : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9da1e079c099103198b625.gif" alt="KCSC image">                          (4.5-49)
 
 <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : <img src="../../assets/6a1e84ab83a7f3fd28285a9e85af07e99399d26e4e00af4c096a6d694213f8b9.gif" alt="KCSC image">                              (4.5-50)
 

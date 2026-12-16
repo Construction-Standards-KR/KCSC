@@ -48,7 +48,7 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 <img src="../../assets/f217cb9b9e82993b955926dcf6a607ff3b3c56ef051c7594a3e17d19b51b1d4a.gif" alt="KCSC image"> : 용접의 영향을 받는 구간의 유효순단면적
 
-<img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image">  : 요소의 전단면적
+$`A_a`$  : 요소의 전단면적
 
 <img src="../../assets/efd837ff8bcc6311f6a66189818538d42c4ffd9ca6b2cf95e460c07d82820283.gif" alt="KCSC image">  : 요소의 전단면적 중 압축을 받는 면적
 
@@ -84,7 +84,7 @@ $`D`$   : 봉의 지름
 
 <img src="../../assets/f71a007891ff9d166ad20a3f4f33efffdfc0c4bf558ca3343303e1f88ea251ca.gif" alt="KCSC image"> : 전체 단면이 용접의 영향을 받은 경우의 전단응력
 
-<img src="../../assets/4084cc4b25261706684a4c5692e041301e097b622b374a71f2be91b9dfb911b1.gif" alt="KCSC image">   : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트
+$`I_{\bar{j}}`$   : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트
 
 <img src="../../assets/9424bb1c56e48d85c3c5a643a1f0c846356b9efe0e09c53365e506b6e39c3c83.gif" alt="KCSC image">   : <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">축의 단면2차모멘트
 
@@ -110,7 +110,7 @@ $`b`$   : 지지되지 않은 단부에서 지지요소의 두께 중간까지�
 
 $`c`$   : 중심축에서 압축연단까지의 거리
 
-<img src="../../assets/da761a4f87ab19f7493474c3429b9913362eb5a50fee308ef5b16455444af4d8.gif" alt="KCSC image">   : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
+$`C_c`$   : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
 
 <img src="../../assets/b9b205dc4acb6eaac2e116d2f981c48b3b42ed9a0731bf78e84fd4f3776d0953.gif" alt="KCSC image">  : 균일압축하중을 받는 요소의 중심선에서 단면중심축까지의 거리
 
@@ -180,7 +180,7 @@ $$
 
 <img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 용접의 영향을 받은 구간의 단면적
 
-<img src="../../assets/44209bb904c2bbd7a24eb3711bcc102cbb3ae50bf4c71c9da88240763f31bd13.gif" alt="KCSC image">    : 요소의 전단면적
+$`A_a`$    : 요소의 전단면적
 
 ① 일단구속 평판요소
 
@@ -260,7 +260,7 @@ $$
 m = \begin{cases} 1.15 + c_o(2c_c) & -1 < c_o/c_c < 1 \\ 1.3/(1 - c_o/c_c) & c_o/c_c \le -1 \\ 0.65 & c_o = -c_c \end{cases} \tag{1.6-12}
 $$
 
-<img src="../../assets/da761a4f87ab19f7493474c3429b9913362eb5a50fee308ef5b16455444af4d8.gif" alt="KCSC image"> : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
+$`C_c`$ : 중심축에서 최대압축응력이 발생하는 압축연단까지의 거리
 
 <img src="../../assets/491d10b17120f573fb5eea9637794d2e0f60729417f16736d91128349fa59e9b.gif" alt="KCSC image"> : 중심축에서 반대편 연단까지의 거리
 
@@ -506,7 +506,7 @@ $$
 
 <img src="../../assets/9844710302562ae536999ee41430a25acd5602a1cfd90c1d216b4db172e60eef.gif" alt="KCSC image">    : 휨압축 하중을 받는 요소의 압축연단에서 단면중심축까지의 거리
 
-<img src="../../assets/4084cc4b25261706684a4c5692e041301e097b622b374a71f2be91b9dfb911b1.gif" alt="KCSC image">     : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트. 균일압축을 받는 요소, 균일인장을 받는 요소를 포함한다.
+$`I_{\bar{j}}`$     : 단면중심축에서 측정한 균일압축하중을 받는 요소의 단면2차모멘트. 균일압축을 받는 요소, 균일인장을 받는 요소를 포함한다.
 
 <img src="../../assets/a6969cfe9013321090a8ad7b9ee8393f7ab90327f542853ae95bd16e12bdb9e5.gif" alt="KCSC image">     : 단면중심축에서 측정한 휨압축하중을 받는 요소의 단면2차모멘트. 균일압축을 받는 요소, 균일인장을 받는 요소를 포함한다.
 

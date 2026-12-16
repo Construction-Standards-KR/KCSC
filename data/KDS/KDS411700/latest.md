@@ -864,7 +864,7 @@ $$
 
 여기서, <img src="../../assets/403b08e88f2fea9f9aaca7dc4d74f6af617af358abfb926eb717858c1e8d8ffa.gif" alt="KCSC image">：수직분포계수
 
-<img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">：건축물 주기에 따른 분포계수
+$`\bar{k}`$：건축물 주기에 따른 분포계수
 
 <img src="../../assets/05de66048b1ae7229e3085f8ecfa4a253a9f78a594830679a03e92b37f4654eb.gif" alt="KCSC image">：0.5초 이하의 주기를 가진 건축물
 
@@ -3476,7 +3476,7 @@ $$
 
 ② 적재선반을 지지하는 바닥을 구조물의 밑면으로 한다. 식 (7.2-9)에서 <img src="../../assets/6aed163a490809b8cfadc75c77e6fbaa2cbb4f1cf88b645731589486c911ad52.gif" alt="KCSC image">과 <img src="../../assets/69886c9fbe109e7ea3f329b43b62882e704f4ac45a43e1949f048824b80a496d.gif" alt="KCSC image">는 밑면에서부터 측정한 선반 각 층의 높이로 한다.
 
-③ 계수 <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">는 1.0으로 할 수 있다.
+③ 계수 $`\bar{k}`$는 1.0으로 할 수 있다.
 
 ##### 19.4.3.4 횡변위
 

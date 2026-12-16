@@ -950,7 +950,7 @@ $$
 R_n = 2 F_y t [5k + N] \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
+여기서, $`\bar{k}`$ : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
 
 (나) T형 접합에서 측벽의 국부크리플링의 한계상태(<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
 

@@ -294,7 +294,7 @@ $`A_c`$ ：콘크리트단면적, mm2(단, 강재코어의 설계기준공칭항
 
 <img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image">：연속된 길이방향철근의 단면적, mm2
 
-<img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image"> ：콘크리트의 탄성계수, MPa
+$`E_c`$ ：콘크리트의 탄성계수, MPa
 
 $`E_s`$ ：강재의 탄성계수, MPa
 
@@ -842,7 +842,7 @@ $$
 
 여기서,  <img src="../../assets/da722c0bcedb37e24815b1d7745503bb79f3df52b16c2ce8332ebfeb06166c6c.gif" alt="KCSC image">：스터드앵커의 단면적, mm2
 
-<img src="../../assets/6b35add587761624f6d4828d107ac7ee0fc885c536adaa57779dc16edc47ae2b.gif" alt="KCSC image">：콘크리트의 탄성계수, MPa
+$`E_c`$：콘크리트의 탄성계수, MPa
 
 <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">：스터드앵커의 설계기준인장강도, MPa
 
