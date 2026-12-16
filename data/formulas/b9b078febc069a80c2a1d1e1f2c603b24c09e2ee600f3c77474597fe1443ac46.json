@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\rho_l = \\rho_{h,\\mathrm{min}} + 0.5 \\left( 2.5 - \\frac{h_w}{l_w} \\right) \\left( \\rho_h - \\rho_{h,\\mathrm{min}} \\right)"
+}

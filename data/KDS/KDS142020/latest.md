@@ -274,19 +274,29 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ① 원점에서 최대 응력에 처음 도달할 때까지의 상승 곡선부는 식 (4.1-1)에 의해 계산하고, 이후 극한변형률 <img src="../../assets/0500aa3a6f07490ac17438501da531e202424675b9d9a13115a749b2fda66491.gif" alt="varepsilon   _{cu}">까지는 식 (4.1-2)에 의해 계산한다.
 
-<img src="../../assets/f3976e3bd1892c1c14e7c8787624c0f01f54fe633fcd1b7c7e4d875d43e78b3b.gif" alt="f  _{c} = 0.85`f  _{ck}  LEFT [ 1- LEFT ( 1- {varepsilon   _{c}} over {varepsilon   _{co}} RIGHT )  ^{n} RIGHT ]">                (4.1-1)
+$$
+f_c = 0.85 f_{ck} \left[ 1 - \left( 1 - \frac{\varepsilon_c}{\varepsilon_{co}} \right)^n \right] \tag{4.1-1}
+$$
 
-<img src="../../assets/1160e37bf812461e20a563bfed7c57c57775e83850c90fb89aa476d9a314051a.gif" alt="f  _{c} = 0.85`f  _{ck}  ">                       (4.1-2)
+$$
+f_c = 0.85 f_{ck} \tag{4.1-2}
+$$
 
 여기서, <img src="../../assets/9b450dbcc2d2309bdc86a851541e06bf5ec318375f80dd82f7e87a4fab9ad420.gif" alt="n">은 상승 곡선부의 형상을 나타내는 지수, <img src="../../assets/b4429632c499f56bf4cf8328399c74adfa5a57e6b22d02f5d7d4314546c8a0bc.gif" alt="varepsilon   _{c}">는 콘크리트의 압축변형률, <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}">는 최대 응력에 처음 도달할 때의 변형률이다.
 
 ② 콘크리트 압축강도가 40MPa 이하인 경우 <img src="../../assets/9b450dbcc2d2309bdc86a851541e06bf5ec318375f80dd82f7e87a4fab9ad420.gif" alt="n">, <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}">, <img src="../../assets/0500aa3a6f07490ac17438501da531e202424675b9d9a13115a749b2fda66491.gif" alt="varepsilon   _{cu}">는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 압축강도가 40MPa을 초과하는 경우, <img src="../../assets/9b450dbcc2d2309bdc86a851541e06bf5ec318375f80dd82f7e87a4fab9ad420.gif" alt="n">은 식 (4.1-3)에 따라 결정하며 매 10MPa의 강도 증가에 대하여 식 (4.1-4)와 같이 <img src="../../assets/63535f6b3dfeace62c92d88d34664e30830729993affbc30e3dacc3ab0056b54.gif" alt="varepsilon   _{co}">의 값을 0.0001씩 증가시키고 식 (4.1-5)와 같이 <img src="../../assets/0500aa3a6f07490ac17438501da531e202424675b9d9a13115a749b2fda66491.gif" alt="varepsilon   _{cu}">의 값을 0.0001씩 감소시킨다.
 
-<img src="../../assets/4f0da3ea29f733c11012f9470dcdfb8f49a355408db8d6bc7157ac391d617899.gif" alt="n=1.2+1.5 LEFT ( {100-f  _{ck}} over {60} RIGHT )  ^{4} ` LEQ `2.0">               (4.1-3)
+$$
+n = 1.2 + 1.5 \left( \frac{100 - f_{ck}}{60} \right)^4 \le 2.0 \tag{4.1-3}
+$$
 
-<img src="../../assets/867302a35e78b969075d6f6194b188f353440fd1b1290c880d4f67dfb4cd1d4d.gif" alt="varepsilon   _{co} =0.002+ LEFT ( {f  _{ck} -40} over {100,000} RIGHT ) ` GEQ `0.002">              (4.1-4)
+$$
+\varepsilon_{co} = 0.002 + \left( \frac{f_{ck} - 40}{100,000} \right) \ge 0.002 \tag{4.1-4}
+$$
 
-<img src="../../assets/991afaff56e49d3d0bd2f8664af905cbf2959255744ece10e154ca1df4d1fef3.gif" alt="varepsilon   _{cu} =0.0033- LEFT ( {f  _{ck} -40} over {100,000} RIGHT ) ` LEQ `0.0033">             (4.1-5)
+$$
+\varepsilon_{cu} = 0.0033 - \left( \frac{f_{ck} - 40}{100,000} \right) \le 0.0033 \tag{4.1-5}
+$$
 
 단, 콘크리트의 압축강도가 90MPa을 초과하는 경우에는 성능실험을 통한 조사연구에 의하여 이 값들을 선정하고 근거를 명시하여야 한다.
 
@@ -310,7 +320,9 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ② 별도로 조사된 상세한 자료가 없는 경우 다음 식으로 콘크리트의 압축강도와 변형률이 증가된 포물선-직선 형상의 응력-변형률 관계를 사용할 수 있다. 원점에서 최대 응력에 처음 도달할 때까지의 상승 곡선부는 식 (4.1-6)에 의해 계산하고, 이후 극한변형률 <img src="../../assets/f2cc9bee75d0e5cc3fba48b34f20cfaf5e55f64dec3a926a47f56e6b47ead6a4.gif" alt="varepsilon   _{cu,c}">까지는 식 (4.1-7)에 의해 계산한다.
 
-<img src="../../assets/32bfb546ebf9e121048d99fbe1343ebb0dc08f24b871a326246b2f2f78b7bf93.gif" alt="f  _{c} = 0.85`f  _{ck,c}  LEFT [ 1- LEFT ( 1- {varepsilon   _{c}} over {varepsilon   _{co,c}} RIGHT )  ^{n} RIGHT ]">               (4.1-6)
+$$
+f_c = 0.85 f_{ck,c} \left[ 1 - \left( 1 - \frac{\varepsilon_c}{\varepsilon_{co,c}} \right)^n \right] \tag{4.1-6}
+$$
 
 <img src="../../assets/29307b93c2d52c3beeab310b13072116d11c1390877aff94aa9f71ac0b9f0b1d.gif" alt="f  _{c} = 0.85`f  _{ck,c}  ">                       (4.1-7)
 

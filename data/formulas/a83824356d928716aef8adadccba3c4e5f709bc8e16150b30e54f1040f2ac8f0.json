@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A_{l,\\min} = \\frac{0.42\\sqrt{f_{ck}}A_{cp}}{f_y} - \\left(\\frac{A_t}{s}\\right)p_h\\frac{f_{yt}}{f_y}"
+}

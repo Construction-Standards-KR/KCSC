@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\varepsilon_{co} = 0.002 + \\left( \\frac{f_{ck} - 40}{100,000} \\right) \\ge 0.002"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left( \\frac{M_{u1} - \\phi_f M_{F1}}{\\phi_v M_{v1}} \\right) + \\left( \\frac{M_{u2} - \\phi_f M_{F2}}{\\phi_v M_{v2}} \\right) \\le 1"
+}

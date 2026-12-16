@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left(\\frac{V_u}{b_w d}\\right) + \\left(\\frac{T_u p_h}{1.7 A_{oh}^2}\\right) \\le \\phi\\left(\\frac{V_c}{b_w d} + \\frac{2\\sqrt{f_{ck}}}{3}\\right)"
+}

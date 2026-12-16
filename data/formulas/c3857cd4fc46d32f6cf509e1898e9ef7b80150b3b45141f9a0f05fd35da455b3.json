@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V_c = \\left[ 0.05 \\lambda \\sqrt{f_{ck}} + \\frac{l_w \\left( 0.10 \\lambda \\sqrt{f_{ck}} + 0.2 \\frac{N_u}{l_w h} \\right)}{\\frac{M_u}{V_u} - \\frac{l_w}{2}} \\right] hd"
+}
