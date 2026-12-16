@@ -934,7 +934,7 @@ $`\hbar`$  ：기둥이나 붙임 기둥, 벽의 유효높이(mm)
 
 <img src="../../assets/bf571ccd82a9d09c161cda7d32374f159bc20a23794ce067a255a97cd8348eb3.gif" alt="KCSC image">：조적조의 공칭압축강도(N)
 
-<img src="../../assets/cd46a23416bb0c2e0ab8096a50b3e617f4ba6702cdd3569c0708720dbe5bc428.gif" alt="KCSC image">  ：단면의 회전반경
+$`r`$  ：단면의 회전반경
 
 #### 4.3.4 공칭전단강도
 
