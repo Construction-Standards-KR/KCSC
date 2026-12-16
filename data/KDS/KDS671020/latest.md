@@ -108,7 +108,7 @@ captured_blocks_sha256: "46c349bbf657d3807c747278a10de9842f1bd3cd403691508f1fd67
 
 ·<img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image"> : 중력가속도(m/s2)
 
-·<img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : 댐 높이(m)
+·$`H`$ : 댐 높이(m)
 
 ·<img src="../../assets/68e9d3ff7cdabc59eb46322e3a500b3b4efb5b2dd8c51c39be126bfd5cf23efc.gif" alt="KCSC image"> : 여유고(m)
 

@@ -2087,7 +2087,7 @@ $$
 
 <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> = 기초 길이(mm)
 
-<img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> = 실제 수평하중(N)
+$`H`$ = 실제 수평하중(N)
 
 <img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image"> = 실제 연직하중(N)
 
@@ -3457,7 +3457,7 @@ $$
 
 <img src="../../assets/39b8149e9cc3c3523b38c4a788e7145586e0699086bdf3d00092df7a58c6620f.gif" alt="KCSC image"> = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
 
-<img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image">  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수평하중
+$`H`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수평하중
 
 <img src="../../assets/51222f5e96c14b7bda8da1ea2632d0e50682ab76e915d34f710a8c980512a862.gif" alt="KCSC image">  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수직하중
 

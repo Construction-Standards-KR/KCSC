@@ -207,7 +207,7 @@ $$
 R_{sh} = 0.5813 + 0.013(2H/l) - 0.0001(2H/l)^2 \tag{1.6-3}
 $$
 
-여기서, <img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : 망 또는 패널의 지면에서 상부까지의 높이
+여기서, $`H`$ : 망 또는 패널의 지면에서 상부까지의 높이
 
 <img src="../../assets/c2be8a060d237b93cc4946012cc31a680bc8061dcd473e80ec3e1d197e4cc387.gif" alt="KCSC image"> : 망 또는 패널의 길이
 

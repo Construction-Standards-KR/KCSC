@@ -1176,7 +1176,7 @@ $$
 
 여기서, <img src="../../assets/7ab6b3c9abd16c66abb1cddd17e261783ea4bc0a6554b5f559f06e26d85f7d5a.gif" alt="KCSC image"> = 파괴확률
 
-<img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> = 교각내하력(<img src="../../assets/f6c6aae7f9d2cacdfca272aa50f457e451281cb517ca65031275239561df8162.gif" alt="KCSC image">)이 상부구조물의 횡방향 내하력(<img src="../../assets/a729aa3da384f11eb56ecf0002cf9d81e03e63c2ae8ac28dfa1fdbc80595caae.gif" alt="KCSC image">)으로 표현되는 수평하중에 대한 교량구조물의 강도(단위: N)
+$`H`$ = 교각내하력(<img src="../../assets/f6c6aae7f9d2cacdfca272aa50f457e451281cb517ca65031275239561df8162.gif" alt="KCSC image">)이 상부구조물의 횡방향 내하력(<img src="../../assets/a729aa3da384f11eb56ecf0002cf9d81e03e63c2ae8ac28dfa1fdbc80595caae.gif" alt="KCSC image">)으로 표현되는 수평하중에 대한 교량구조물의 강도(단위: N)
 
 $`F`$ = 선박충격하중, <img src="../../assets/58b89871bccd79d69919e917395af1ccb9d569015cf12aaa80645d9555c61bee.gif" alt="KCSC image">, <img src="../../assets/0a60ba349e45d955e9c24912ad878f184a6f37c3f8a99f7464a1503041a4d026.gif" alt="KCSC image">, <img src="../../assets/d7c4ce97c305ed446405430e510524dc4ec57300a3c28d15fe820d0877edd8ca.gif" alt="KCSC image">,  또는 <img src="../../assets/ea0801fe456fa16af927bf8dd2d851c6b9cca435e3ae3f4b0b54b760a11c2d7e.gif" alt="KCSC image">, 이들은 각각 4.18.8, 4.18.10.1, 4.18.10.2 및 4.18.10.3에 기술되었다.(단위:N)
 

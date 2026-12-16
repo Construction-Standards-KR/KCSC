@@ -432,4 +432,4 @@ $$
 
 <img src="../../assets/4105b4214d5c2aa87a574486515187b4f9b05050f69b0e114ce39019dfd30d79.gif" alt="KCSC image">  : 횡하중에 의한 1차 층간변위 (mm) (단, 해석에서 사용하기 위해 요구되는 강성을 이용하여 계산한다(직접해석법을 사용할 때 4.2.1.3에서 규정한 감소된 강성을 사용). 구조물의 평면상에서 <img src="../../assets/4105b4214d5c2aa87a574486515187b4f9b05050f69b0e114ce39019dfd30d79.gif" alt="KCSC image">가 변하는 경우에는 중력하중에 비례하는 평균변위로 하거나 최대변위로 한다)
 
-<img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : <img src="../../assets/4105b4214d5c2aa87a574486515187b4f9b05050f69b0e114ce39019dfd30d79.gif" alt="KCSC image">를 계산하기 위해 사용된 횡하중에 의하여 고려되는 변위의 방향으로 발생하는 층전단력 (N)
+$`H`$ : <img src="../../assets/4105b4214d5c2aa87a574486515187b4f9b05050f69b0e114ce39019dfd30d79.gif" alt="KCSC image">를 계산하기 위해 사용된 횡하중에 의하여 고려되는 변위의 방향으로 발생하는 층전단력 (N)
