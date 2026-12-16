@@ -342,7 +342,7 @@ $$
 
 (1) 압축력을 받는 압축판요소의 비세장판 요소와 세장판 요소를 구분하는 폭두께비 한계값은 표 4.2-2에 따른다.
 
-<table><caption>표 4.2-2 압축력을 받는 압축 판요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 단면 </td> <td rowspan="2"> 구분 </td> <td rowspan="2"> 판요소에 대한 설명 </td> <td rowspan="2"> 폭두께비 </td> <td> 폭두께비 한계값 </td> <td rowspan="2"> 예 </td></tr><tr> <td> <img src="../../assets/19bb8fc2566392a5e5de36a61111f5eaefd480049218158a9d19ce6f734e71da.gif" alt="KCSC image"> (비세장/세장) </td></tr><tr> <td rowspan="4"> 자 유 돌 출 판  </td> <td> 1 </td> <td> - 압연 H형강의 플랜지  -압연 H형강으로부터 돌출된 플레이트 - 서로 접한 쌍ㄱ형강의 돌출된 다리 - ㄷ형강의 플랜지 - T형강의 플랜지 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ad659a46808d988c2b260773c61ad6b38529d9f1edc820bb459d83b5cb391399.gif" alt="KCSC image"> </td> <td> <img src="../../assets/88f7bfd946efb26203522acf06b3ebf652439b3ca4fad8325352404c3193efcb.gif" alt="KCSC image"> </td></tr><tr> <td> 2 </td> <td> - 용접 H형강의 플랜지  -용접 H형강으로부터 돌출된 플레이트 또는 ㄱ형강 다리  </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td>   <img src="../../assets/06e4b6a8c23f46ee1b1908300439ed5a58488d65e59e690c9d667df663f89522.gif" alt="KCSC image"> 1) </td> <td> <img src="../../assets/726090ff9fef1f90d7cc77cb39b5634645fc0a5c9ec6e27fc71fed5c7c2cda40.gif" alt="KCSC image"> </td></tr><tr> <td> 3 </td> <td> - ㄱ형강의 다리 - 낄판을 낀 쌍ㄱ형강의 다리 - 그 외 모든 한쪽만 지지된 판 요소 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/98c008ffe83f47bb7db5ab8fd3b069d849750f18c5295a6af9b99e37e00ad336.gif" alt="KCSC image"> </td> <td> <img src="../../assets/806826f06b050f15ab39eac72b9f9fac7f5e484b10da38212be32fa6d774418d.gif" alt="KCSC image"> </td></tr><tr> <td> 4 </td> <td> - T형강의 스템 </td> <td> <img src="../../assets/aa6b42ea60a0b9489880685ab20a4ea4e5460b6db1158d05e98516d53f662ecd.gif" alt="KCSC image"> </td> <td> <img src="../../assets/104eb2110b774f0be1b2973d8096669ec5f5c5d05e5f495e8749b243eb5c2f37.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8e59b2d37d60c4475c860c818f8f6e28bc8355f0190bed906054fb780a4f04e4.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="5"> 양 연 지 지 판 </td> <td> 5 </td> <td> - 2축 대칭 H형강의 웨브와 ㄷ형강 </td> <td> <img src="../../assets/eb00a37de71765554fc8badf11394d266ba4a6e286073f53898b1f51f12d4d57.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d3938f6812380e6a1eeca67698adbeba90bcf0780dd41ae7bc11dee2eb43fe61.gif" alt="KCSC image"> </td> <td> <img src="../../assets/af06666d40c634d1cefc36ca6ec7d8c7edb2fcd249ce2cb3546b8292292ee0e1.gif" alt="KCSC image"> </td></tr><tr> <td> 6 </td> <td> -균일한 두께를 갖는 각형강관과 박스의 벽 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f62326a5eca87f9d6a056de2761aad2ba5f19e777d2eedbcb3d76b4dc100cd21.gif" alt="KCSC image"> </td> <td> <img src="../../assets/de1722acd5e37e036ac59d5c93f7a7ee25fbc0528f14509fe5498633caa9a325.gif" alt="KCSC image"> </td></tr><tr> <td> 7 </td> <td> - 플랜지 커버플레이트 -연결재 또는 용접선 사이의 다이아프램 플레이트 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f62326a5eca87f9d6a056de2761aad2ba5f19e777d2eedbcb3d76b4dc100cd21.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c35cac79d9f85873bdfba2b008ccf3dd7fb0acc214209880f6ed9d76b243ce24.gif" alt="KCSC image"> </td></tr><tr> <td> 8 </td> <td> - 그 외 모든 양쪽이 지지된 판요소 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d3938f6812380e6a1eeca67698adbeba90bcf0780dd41ae7bc11dee2eb43fe61.gif" alt="KCSC image"> </td> <td> <img src="../../assets/280dea0399bf2f213635ef83564cf06f6e66837f2c1fc95e7eafe8f74c1d2219.gif" alt="KCSC image"> </td></tr><tr> <td> 9 </td> <td> - 원형강관 </td> <td> <img src="../../assets/1599364ef92277ef9e6f6bb6c71d297197fe2d3d84e3ff4db498a35eb30d39ee.gif" alt="KCSC image"> </td> <td> <img src="../../assets/bb030404b3b77c5ef646c4cc9e88137601f340ea2813c26e15238985c498a4df.gif" alt="KCSC image"> </td> <td> <img src="../../assets/1949af0bf36dc6997858f3821e00ce6c9ed16be7b41998b7b716146908521ace.gif" alt="KCSC image"> </td></tr><tr> <td colspan="6"> 주 1) <img src="../../assets/ed0944f019b25cdfbbbe233f8cffb818e0760c38be77051a6b687ce8677c6acd.gif" alt="KCSC image">, 여기서 <img src="../../assets/5d0487547f17296458382ff8f06d121221eab36c8d932f95a55075a71ae38f3b.gif" alt="KCSC image">  </td></tr></tbody></table>
+<table><caption>표 4.2-2 압축력을 받는 압축 판요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 단면 </td> <td rowspan="2"> 구분 </td> <td rowspan="2"> 판요소에 대한 설명 </td> <td rowspan="2"> 폭두께비 </td> <td> 폭두께비 한계값 </td> <td rowspan="2"> 예 </td></tr><tr> <td> <code>\lambda_r</code> (비세장/세장) </td></tr><tr> <td rowspan="4"> 자 유 돌 출 판  </td> <td> 1 </td> <td> - 압연 H형강의 플랜지  -압연 H형강으로부터 돌출된 플레이트 - 서로 접한 쌍ㄱ형강의 돌출된 다리 - ㄷ형강의 플랜지 - T형강의 플랜지 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ad659a46808d988c2b260773c61ad6b38529d9f1edc820bb459d83b5cb391399.gif" alt="KCSC image"> </td> <td> <img src="../../assets/88f7bfd946efb26203522acf06b3ebf652439b3ca4fad8325352404c3193efcb.gif" alt="KCSC image"> </td></tr><tr> <td> 2 </td> <td> - 용접 H형강의 플랜지  -용접 H형강으로부터 돌출된 플레이트 또는 ㄱ형강 다리  </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td>   <img src="../../assets/06e4b6a8c23f46ee1b1908300439ed5a58488d65e59e690c9d667df663f89522.gif" alt="KCSC image"> 1) </td> <td> <img src="../../assets/726090ff9fef1f90d7cc77cb39b5634645fc0a5c9ec6e27fc71fed5c7c2cda40.gif" alt="KCSC image"> </td></tr><tr> <td> 3 </td> <td> - ㄱ형강의 다리 - 낄판을 낀 쌍ㄱ형강의 다리 - 그 외 모든 한쪽만 지지된 판 요소 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/98c008ffe83f47bb7db5ab8fd3b069d849750f18c5295a6af9b99e37e00ad336.gif" alt="KCSC image"> </td> <td> <img src="../../assets/806826f06b050f15ab39eac72b9f9fac7f5e484b10da38212be32fa6d774418d.gif" alt="KCSC image"> </td></tr><tr> <td> 4 </td> <td> - T형강의 스템 </td> <td> <img src="../../assets/aa6b42ea60a0b9489880685ab20a4ea4e5460b6db1158d05e98516d53f662ecd.gif" alt="KCSC image"> </td> <td> <img src="../../assets/104eb2110b774f0be1b2973d8096669ec5f5c5d05e5f495e8749b243eb5c2f37.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8e59b2d37d60c4475c860c818f8f6e28bc8355f0190bed906054fb780a4f04e4.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="5"> 양 연 지 지 판 </td> <td> 5 </td> <td> - 2축 대칭 H형강의 웨브와 ㄷ형강 </td> <td> <img src="../../assets/eb00a37de71765554fc8badf11394d266ba4a6e286073f53898b1f51f12d4d57.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d3938f6812380e6a1eeca67698adbeba90bcf0780dd41ae7bc11dee2eb43fe61.gif" alt="KCSC image"> </td> <td> <img src="../../assets/af06666d40c634d1cefc36ca6ec7d8c7edb2fcd249ce2cb3546b8292292ee0e1.gif" alt="KCSC image"> </td></tr><tr> <td> 6 </td> <td> -균일한 두께를 갖는 각형강관과 박스의 벽 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f62326a5eca87f9d6a056de2761aad2ba5f19e777d2eedbcb3d76b4dc100cd21.gif" alt="KCSC image"> </td> <td> <img src="../../assets/de1722acd5e37e036ac59d5c93f7a7ee25fbc0528f14509fe5498633caa9a325.gif" alt="KCSC image"> </td></tr><tr> <td> 7 </td> <td> - 플랜지 커버플레이트 -연결재 또는 용접선 사이의 다이아프램 플레이트 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f62326a5eca87f9d6a056de2761aad2ba5f19e777d2eedbcb3d76b4dc100cd21.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c35cac79d9f85873bdfba2b008ccf3dd7fb0acc214209880f6ed9d76b243ce24.gif" alt="KCSC image"> </td></tr><tr> <td> 8 </td> <td> - 그 외 모든 양쪽이 지지된 판요소 </td> <td> <img src="../../assets/5be06d9360a6d6d2b6c2250eaaff047f7075ce66e7f978383f8e867e6fef41c9.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d3938f6812380e6a1eeca67698adbeba90bcf0780dd41ae7bc11dee2eb43fe61.gif" alt="KCSC image"> </td> <td> <img src="../../assets/280dea0399bf2f213635ef83564cf06f6e66837f2c1fc95e7eafe8f74c1d2219.gif" alt="KCSC image"> </td></tr><tr> <td> 9 </td> <td> - 원형강관 </td> <td> <img src="../../assets/1599364ef92277ef9e6f6bb6c71d297197fe2d3d84e3ff4db498a35eb30d39ee.gif" alt="KCSC image"> </td> <td> <img src="../../assets/bb030404b3b77c5ef646c4cc9e88137601f340ea2813c26e15238985c498a4df.gif" alt="KCSC image"> </td> <td> <img src="../../assets/1949af0bf36dc6997858f3821e00ce6c9ed16be7b41998b7b716146908521ace.gif" alt="KCSC image"> </td></tr><tr> <td colspan="6"> 주 1) <img src="../../assets/ed0944f019b25cdfbbbe233f8cffb818e0760c38be77051a6b687ce8677c6acd.gif" alt="KCSC image">, 여기서 <img src="../../assets/5d0487547f17296458382ff8f06d121221eab36c8d932f95a55075a71ae38f3b.gif" alt="KCSC image">  </td></tr></tbody></table>
 
 #### 4.2.2 유효길이와 세장비 제한
 
@@ -748,7 +748,7 @@ $$
 
 <table><caption>표 4.3-2 휨부재 단면의 폭두께비 제한</caption><tbody><tr> <td rowspan="2">   </td> <td colspan="2" rowspan="2"> 판요소에 대한 설명 </td> <td rowspan="2"> 폭 두께비 </td> <td colspan="2"> 폭두께비 제한 값 </td> <td rowspan="2"> 예 </td></tr><tr> <td> <img src="../../assets/16b5da5d1b298a1563e37f00e742e674ab417313e8d5fa44c44f6069f7c8cd93.gif" alt="KCSC image"> (조밀/비조밀) </td> <td> <img src="../../assets/6a3b9f36d9552db65223d3c365dc9285759d0dfe5bf702629a1aff4f4317fb2c.gif" alt="KCSC image"> (비조밀/세장) </td></tr><tr> <td rowspan="5"> 자유돌출판 </td> <td> ①   </td> <td> 압연 H형강, ㄷ형강 및 T형강의 플랜지 </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0cc980a0d1836768bbe4afc95c79c6a685a5becfadb4c2f262ee95c9374a8f80.gif" alt="KCSC image"> </td> <td> <img src="../../assets/77b469cdec6f77f91be55537dffc2adcf024de7a401d76f8fdaa89e4df378004.gif" alt="KCSC image"> </td> <td> <img src="../../assets/bbc9e92a27f5a2455953eb4fabf547189f7f1cfa6afc50bd32a30b1c3a245cf8.gif" alt="KCSC image"> </td></tr><tr> <td> ②   </td> <td> 2축 또는 1축 대칭인 용접 H형강의 플랜지 </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0cc980a0d1836768bbe4afc95c79c6a685a5becfadb4c2f262ee95c9374a8f80.gif" alt="KCSC image"> </td> <td> <img src="../../assets/74f7ce57f0fbc5677869deb17537e6aff0a6a44a19afe79c556dfe38ad7c51cd.gif" alt="KCSC image">1),2) </td> <td> <img src="../../assets/19e54fb2ef22afc1201d026f6f1c9da4ede0bf3163c5162c7316e1de9459f577.gif" alt="KCSC image"> </td></tr><tr> <td> ③ </td> <td> 단일 ㄱ형강의 다리 </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/2cd23469f4c3a5aff919eb31bd3fd44381cf81dc17b271984e6c14fee2dde30d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/df4499d4f046daa1763c63af5482d754b187491544a89bd16cfb25247927e5b0.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0cb7746d009702dcc886dc8bd940189832d9aacd42508b1b2ce83e273117c73a.gif" alt="KCSC image"> </td></tr><tr> <td> ④   </td> <td> 약축 휨을 받는 압연 H형강, ㄷ형강의 플랜지 </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/0cc980a0d1836768bbe4afc95c79c6a685a5becfadb4c2f262ee95c9374a8f80.gif" alt="KCSC image"> </td> <td> <img src="../../assets/77b469cdec6f77f91be55537dffc2adcf024de7a401d76f8fdaa89e4df378004.gif" alt="KCSC image"> </td> <td> <img src="../../assets/71538266e658e56d7d70018134fa1a3ec22f96733015bca40b833b06332069d0.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> T형강의 플랜지 </td> <td> <img src="../../assets/0274d830a19511c5e96c3d511ae66e0851618d3c48f14e485c4a87f4eed20d21.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f1bd59a0e713814afe25f73fefb5277f6e5f141a8c34fb845d2ff9b42635655a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c260e48ba08d98ea6bf10e617d76e6db65dd4ce17f11d294301d60c472c35c5b.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f2c372268de8dcced47567234398582383fe6498a837961dbda4f0aacaaba4a3.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 양연지지판 </td> <td> ①   </td> <td> -2축 대칭 H형강의 웨브 -ㄷ형강의 웨브 </td> <td> <img src="../../assets/74420f02d66144608277a06843ac109c94e9ed104e86b0613112c93bbc65ddc3.gif" alt="KCSC image"> </td> <td> <img src="../../assets/385de4054a47de5cf3f3a3b3245e7bee93a2bb67086a4609b122913072c6e82b.gif" alt="KCSC image"> </td> <td> <img src="../../assets/17f628f92953c5439971ce28ad4c416823ada2ca8554aa7438950633c255ee60.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b8de645dd61dfcddb1c557cc684e2c4ef41425090d492432a443c323d10de7d6.gif" alt="KCSC image"> </td></tr><tr> <td> ② </td> <td> 1축 대칭 H형강의 웨브 </td> <td> <img src="../../assets/081dc71497f0ae8e49f752b7a5405d38f33231d756aceb8521091a18d3cebcc0.gif" alt="KCSC image"> </td> <td> <img src="../../assets/81f5ea5e453464016f5f8f2de64e0dd8b699988863f920f2e608c314f5fe3dab.gif" alt="KCSC image"> </td> <td> <img src="../../assets/17f628f92953c5439971ce28ad4c416823ada2ca8554aa7438950633c255ee60.gif" alt="KCSC image"> </td> <td> <img src="../../assets/503b8387e913a849d9acc64d8e9bce06bd7d119529ab81bee4e930233a189167.gif" alt="KCSC image"> </td></tr><tr> <td> ③   </td> <td> 균일한 두께를 갖는 각형강관과 박스의 플랜지   </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/945ee0fcf33c82cda11dc771e636e28aa6f2c11f379eb8229006839de4d3ed96.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fca2db87a029791e6f6a230a94cca68cf19e9f3805da68a70a737da146b6d710.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4cbd59ed0d253be100941f2464e957c445cbfc00028b528d34b6993e70cba37c.gif" alt="KCSC image"> </td></tr><tr> <td> ④     </td> <td> -플랜지 커버플레이트 -연결재 또는 용접선 사이의 다이아프램 플레이트 </td> <td> <img src="../../assets/4fdcce189cf2be00e64cc7cb10f7d4739cdc3447d87740ac5d64ee3a820e7f8a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/945ee0fcf33c82cda11dc771e636e28aa6f2c11f379eb8229006839de4d3ed96.gif" alt="KCSC image"> </td> <td> <img src="../../assets/fca2db87a029791e6f6a230a94cca68cf19e9f3805da68a70a737da146b6d710.gif" alt="KCSC image"> </td> <td> <img src="../../assets/12c86160746c1d6eff7bf67d2d7f725945b719b448d173e9488ea87549a98b80.gif" alt="KCSC image"> </td></tr><tr> <td> ⑤ </td> <td> 각형강관과 박스의 웨브 </td> <td> <img src="../../assets/b3b30cf9f6ebf716a91509a99aef26a98aec6d41931a07e80aa9e53745b63791.gif" alt="KCSC image"> </td> <td> <img src="../../assets/800f2beddc6381b6a94cb4f838ffa7a82106303151f41d768a818d39e26ec183.gif" alt="KCSC image"> </td> <td> <img src="../../assets/17f628f92953c5439971ce28ad4c416823ada2ca8554aa7438950633c255ee60.gif" alt="KCSC image"> </td> <td> <img src="../../assets/48076053fa9b7540a4df238bcee50939c11f6fd01c68f2bd07a8917a91ba88a8.gif" alt="KCSC image"> </td></tr><tr> <td> ⑥ </td> <td> 원형강관 </td> <td> <img src="../../assets/5ce77fc463e7210c24e3b736e925565dcf2399f1927505086d172efb892f7456.gif" alt="KCSC image"> </td> <td> <img src="../../assets/9dfc0407e4faa30e7947e8dd64ca49fab953d2de6cf1987f5df6c35da176eb56.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f28c4cbb0bf26c275d93a14e584e2d64f571acd6eb9827eafe0ec0507c074ef7.gif" alt="KCSC image"> </td> <td> <img src="../../assets/dd5f06a395aa19c42dd3e88b647e9ea4c8d94911606f00119f3312f2812e8f26.gif" alt="KCSC image"> </td></tr><tr> <td colspan="7"> 주 1) <img src="../../assets/ed0944f019b25cdfbbbe233f8cffb818e0760c38be77051a6b687ce8677c6acd.gif" alt="KCSC image">, 여기서 <img src="../../assets/c116b06b54dd684471aca3e79bf7d3cb3465dc93c3943ec2280e2cf08ba96b55.gif" alt="KCSC image">     2) <img src="../../assets/45db61d74a01bde08e0685fb435478c1998c73a47f966722e3c7fe4fe18ffa18.gif" alt="KCSC image"> : 약축 휨을 받는 경우, 웨브가 세장판 단면인 용접 H형강이 강축 휨을 받는 경우, 그리고 조밀단면 웨브 또는 비조밀단면 웨브이고 <img src="../../assets/a9ce37b1acc79e5d0aa4d48ce4c153e71cf5a37ffe50a2a81e5929cd1f799d48.gif" alt="KCSC image">인 용접 H형강이 강축 휨을 받는 경우  <img src="../../assets/a6be9cea9699a0aedbd6ca72d11ee1d4476435801f0211ffd0f7e1bd4a23d6e0.gif" alt="KCSC image">: 조밀단면 웨브 또는 비조밀단면 웨브이고 <img src="../../assets/f1831a5b94946ba3f1866537ddf7d54122489ff66895651f41674deb9c3d600b.gif" alt="KCSC image">인 용접 H형강이 강축 휨을 받는 경우 </td></tr></tbody></table>
 
-<table><caption>표 4.3-3 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <img src="../../assets/a444c4a9b4524d0e963a4b525c581a5854d6050e5aa17b5ce7048c60c9ceb7fd.gif" alt="KCSC image"> (조밀/비조밀) </td> <td> <img src="../../assets/6e72eca52a15bd62fa66141668c0fc0ef3bf1c9e941122be27dec7eff08a4eec.gif" alt="KCSC image"> (비조밀/세장) </td> <td> <img src="../../assets/5d7eb60ee94eb1d2838983235711bcc7a14dcf2cb41dc18310e1bc953724f069.gif" alt="KCSC image"> (최대허용) </td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td> <img src="../../assets/f7261d68728145dfff13ce27165b159a74df5862b2ca61cf2f90ac73713c822f.gif" alt="KCSC image">/<img src="../../assets/293dc41a171eab2dd28002d050ef788b8e47b8ed49d59ef9bc86a0791aeb9136.gif" alt="KCSC image"> </td> <td> <img src="../../assets/889fb576b1eafef6786b6f4ef5a53c154b0ed9931eff41b079850b9421c0fc1f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b905adc6b5c0a106a898b29df993c1f3f0205ebfe7c8e09452dc29bde996bcf8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c2c1afe34009cb6f73ac19dcb0cc40a093ac80a9c84ada822f37b202aafadb17.gif" alt="KCSC image"> </td></tr><tr> <td> 각형강관1)의 웨브 </td> <td> <img src="../../assets/689b4f078b082b8be7e3387e4b128d8cc0ffa473acd86a392e55333b95283e8a.gif" alt="KCSC image">/<img src="../../assets/293dc41a171eab2dd28002d050ef788b8e47b8ed49d59ef9bc86a0791aeb9136.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b905adc6b5c0a106a898b29df993c1f3f0205ebfe7c8e09452dc29bde996bcf8.gif" alt="KCSC image"> </td> <td> <img src="../../assets/794866919235b164a298670611a0b04b7db59f2ecacd27611d62c4c7ef2bb2bc.gif" alt="KCSC image"> </td> <td> <img src="../../assets/794866919235b164a298670611a0b04b7db59f2ecacd27611d62c4c7ef2bb2bc.gif" alt="KCSC image"> </td></tr><tr> <td> 원형강관 </td> <td> <img src="../../assets/8cebab5baf3a5b3c8847270b37ccc4aa496589418131850744aedfe173967ec1.gif" alt="KCSC image">/<img src="../../assets/293dc41a171eab2dd28002d050ef788b8e47b8ed49d59ef9bc86a0791aeb9136.gif" alt="KCSC image"> </td> <td> <img src="../../assets/6e4ba8ddd7642692095c9a9e71e5ceb98d2da04a4a886b31da30a4623770f91f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e276b5412fbc62b393de5acf5d680f1b7e6375f3f5e7879c4fd87c8b520e66d6.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e276b5412fbc62b393de5acf5d680f1b7e6375f3f5e7879c4fd87c8b520e66d6.gif" alt="KCSC image"> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
+<table><caption>표 4.3-3 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td> <td> <code>\lambda_{\max}</code> (최대허용) </td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td> <code>i</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 각형강관1)의 웨브 </td> <td> <code>h</code>/<code>t</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>L</code>/<code>t</code> </td> <td> <code>\frac{0.09E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
 ###### 4.3.2.1.1.2 강축 휨을 받는 2축대칭 H형강 또는 ㄷ형강 조밀단면 부재
 
@@ -1184,7 +1184,7 @@ $$
 M_n = M_p - (M_p - F_y S) \left( 3.57 \frac{b}{t_f} \sqrt{\frac{F_y}{E}} - 4.0 \right) \le M_p \tag{4.3-42}
 $$
 
-여기서, <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 플랜지의 폭(mm)
+여기서, $`b`$ : 플랜지의 폭(mm)
 
 <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : 플랜지의 두께(mm)
 
@@ -1250,7 +1250,7 @@ $$
 
 <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 탄성단면계수(mm3)
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 원형강관의 외경(mm)
+$`D`$ : 원형강관의 외경(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 원형강관의 두께(mm)
 
@@ -1448,7 +1448,7 @@ $$
 
 여기서, <img src="../../assets/1b41cfa1f332e0ed0757ef30771107c784f26738a5560af66d2ec8bb13860d4f.gif" alt="KCSC image">      (4.3-70)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 압축을 받는 다리부분의 외측 폭(mm)
+$`b`$ : 압축을 받는 다리부분의 외측 폭(mm)
 
 <img src="../../assets/6a603549fccb6e70af15e1869417f53d8952bbe218445d56eff7462fb6fad552.gif" alt="KCSC image"> : 휨축에 대한 다리 압축부분의 탄성단면계수(mm3).
 
@@ -1828,7 +1828,7 @@ $$
 
 여기서, <img src="../../assets/9e97fd33a2f8f7b1a3f01350be02615ecc90c3622c46e6d8f91f5c698a40cd73.gif" alt="KCSC image"> : 강관의 전단면적(mm2)
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 강관의 외경(mm)
+$`D`$ : 강관의 외경(mm)
 
 <img src="../../assets/73dee8180da382b2842c5300fed6ba585f018e388df74fbd76c4e602865ce34e.gif" alt="KCSC image"> : 최대전단력 작용점과 전단력이 0인 점 사이의 거리(mm)
 
@@ -3314,7 +3314,7 @@ $$
 
 중심축에 대한 수직보강재의 단면2차모멘트 (mm4)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image">와 <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> 중 작은 값 (mm)
+$`b`$ : <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image">와 $`D`$ 중 작은 값 (mm)
 
 <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 인접한 웨브 폭들 중 작은 값 (mm)
 
@@ -4208,7 +4208,7 @@ $$
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : 휨축에 수직한 축에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 판 사이의 순간격(mm)
+$`b`$ : 판 사이의 순간격(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 판 두께(mm)
 
@@ -4220,7 +4220,7 @@ $$
 
 <img src="../../assets/639db1b94a600f966e0d32f7c0b6591b7dafa4db277d374e5c921fe505187821.gif" alt="KCSC image">인 경우 : <img src="../../assets/e5919939fecdd65c6326f5feddb3372cf474340d9b7164169b7d4b0bb64c2596.gif" alt="KCSC image">         (4.3-291)
 
-여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 원형강관의 외경(mm)
+여기서, $`D`$ : 원형강관의 외경(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 강관의 두께(mm)
 
@@ -4288,7 +4288,7 @@ $`f_{ck}`$ : 콘크리트의 최소 28일 압축강도(MPa)
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : 휨평면에서의 부재높이(mm)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 휨평면에 수직인 부재의 폭(mm)
+$`b`$ : 휨평면에 수직인 부재의 폭(mm)
 
 <img src="../../assets/9d49ef2da655ab97be95c2445a01168a4f7bbc8984899a6fe17b8cf12a80e1f3.gif" alt="KCSC image"> : 철근의 최소항복강도(MPa)
 
@@ -4322,7 +4322,7 @@ $$
 
 <img src="../../assets/9d49ef2da655ab97be95c2445a01168a4f7bbc8984899a6fe17b8cf12a80e1f3.gif" alt="KCSC image"> : 전단철근의 최소항복강도(MPa)
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 강재의 웨브높이(mm)
+$`D`$ : 강재의 웨브높이(mm)
 
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 강재의 웨브두께(mm)
 
@@ -4344,7 +4344,7 @@ $$
 V_n = 1\cdot 16 D t_w F_y \tag{4.3-298}
 $$
 
-여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 강관의 웨브높이(mm)
+여기서, $`D`$ : 강관의 웨브높이(mm)
 
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 강관의 두께(mm)
 
@@ -4574,7 +4574,7 @@ $$
 
 여기서, <img src="../../assets/1faad62f0dd01dccfc58ea0475835c58737a8a1438e19a219479fda88194754a.gif" alt="KCSC image"> : 부재의 길이 (mm)
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 외경 (mm)
+$`D`$ : 외경 (mm)
 
 ② 각형강관에 대한 <img src="../../assets/397ff5e255d2b49cd3cbde74660178053b1ee0721b763e3c423c83fa565360a6.gif" alt="KCSC image">
 
@@ -4864,7 +4864,7 @@ $$
 \frac{6\cdot 0 M_u}{\phi_f D^3 F_y} + \left( \frac{2\cdot 2 V_u}{\phi_v D^2 F_y} \right)^3 \le 0\cdot 95 \tag{4.5-14}
 $$
 
-여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 핀의 직경 (mm)
+여기서, $`D`$ : 핀의 직경 (mm)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 설계하중에 의한 휨모멘트 (N·mm)
 
@@ -4892,7 +4892,7 @@ $$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판의 두께 (mm)
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 핀의 직경 (mm)
+$`D`$ : 핀의 직경 (mm)
 
 <img src="../../assets/fc2bc7d102e51636625f69babeff231807454350e80c7dc3cb115de5a5728393.gif" alt="KCSC image"> : 지압에 대한 저항계수로서 <img src="../../assets/ef34b848e735c1e7b4e6f350740cf3f13ac28ad5173a3fd5bfc5d9d9d421722c.gif" alt="KCSC image"> $`\equiv`$ 1.0
 
@@ -4906,7 +4906,7 @@ $$
 
 여기서,  <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 핀의 최소항복강도 (MPa)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  : 아이바 몸체의 폭 (mm)
+$`b`$  : 아이바 몸체의 폭 (mm)
 
 ##### 4.5.2.4 핀과 너트
 

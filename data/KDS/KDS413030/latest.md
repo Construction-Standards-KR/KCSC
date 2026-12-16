@@ -1556,7 +1556,7 @@ $`\hat{\phi}`$：4.1, 4.9, 4.11에서 규정한 강도저항계수
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 요소의 두께
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 끝단스티프너 요소의 평판 폭 (중간스티프너 무시)
+$`b`$ : 끝단스티프너 요소의 평판 폭 (중간스티프너 무시)
 
 <img src="../../assets/0cc2cc41d21e4f32557aa5b94a760b7ac1d8f62fdf45f75c48bf32d693093b9b.gif" alt="KCSC image"> : 끝단스티프너 요소의 외측기준 폭 (중간스티프너 무시)
 
@@ -2822,7 +2822,7 @@ $$
 
 여기서, <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> : 강재의 항복강도
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 닫힌 원통형 단면의 외경
+$`D`$ : 닫힌 원통형 단면의 외경
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 원통형 단면의 두께
 
@@ -4064,7 +4064,7 @@ $$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : C형 또는 Z형 단면 두께
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : C형 또는 Z형 단면 플랜지 폭
+$`b`$ : C형 또는 Z형 단면 플랜지 폭
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> : C형 또는 Z형 단면 깊이
 
@@ -4204,7 +4204,7 @@ $$
 
 <img src="../../assets/87305a4ff423b5fe65818dec35a8822f7cc51139c4c2304d7074c34dc6906a5b.gif" alt="KCSC image"> : 전단중심으로부터 웨브 면의 중심까지의 거리(Z형 단면에 대하여 m = 0)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 중도리의 상부 플랜지 폭
+$`b`$ : 중도리의 상부 플랜지 폭
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 중도리의 두께
 
@@ -6454,7 +6454,7 @@ $$
 
 = <img src="../../assets/5031662f5070e5e7405b49c18ff3c751a34ca62955bbb65bd2e51cbc4e8e254a.gif" alt="KCSC image">                 (4.12-47)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 유효폭
+$`b`$ : 유효폭
 
 <img src="../../assets/98c2ba6455e51a7eea36f0373cf45b5b42d4ff8a5df586bc56b849f75f52f99d.gif" alt="KCSC image">, <img src="../../assets/6556ec7969b53bc1c15d12c0605326a431da92047d8c7a3ff77d2a113ef51b45.gif" alt="KCSC image"> : 유효폭의 부분 (그림 4.12-10참조)
 
@@ -6876,7 +6876,7 @@ $$
 
 <table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/1a1f16d2f03fc4f438a7b283fe5bd5c0f805257852ee204812c3df278094ebfb.gif" alt="KCSC image"> <img src="../../assets/b57c92a06a47a6d4f7f741f6c161395c3a35d87f569765c78dd25110ad174d4d.gif" alt="KCSC image"> <img src="../../assets/878e37435917566fc16f102da7ac0fdb1e6fcea273ccc65c8f91bbd586c667d3.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/b3fd74bf181d5c6fdbc73edd290c395e750fa115107421a6653ad31ef0c95502.gif" alt="KCSC image"> <img src="../../assets/01f874e1eb61010e4d3b086ec33eca004ed4274bf2f0081e58b7131ca9f493ec.gif" alt="KCSC image"> <img src="../../assets/e8afdbdc91d8644b78c8e998a0328a3d5c60e8ee3668a300e96c6f097edfff2d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <img src="../../assets/6aa236af3bcbcdbc7a0aa7bb6f80ee4569b608f21d54f37543e3b1982010ad57.gif" alt="KCSC image"> <img src="../../assets/4364403a6e46b88a6b248c6fb75fba52cdfe412e6214a562a777f02c922c8929.gif" alt="KCSC image"> <img src="../../assets/bb184a493ca735be5e813c8a1673c0d55fbddc4e0beeed4e166962fb201f22b6.gif" alt="KCSC image"> <img src="../../assets/ffc3685ef61dcb695418fbb152a6bdd527aa05b668a2f54e7d3e4aff40e79426.gif" alt="KCSC image"> <img src="../../assets/34098095ea4191e5ec4536e7575d60407831ca62158f944b57be0aa329d894ec.gif" alt="KCSC image"> <img src="../../assets/5abff94f4ae950fe27f244b5b004bb9c00b04239bfe08afacc889d0b8613e295.gif" alt="KCSC image"> <img src="../../assets/25a2a56e20bb9a3cb55afcc2c9d8bf00a623aeb6149ce463a775910554e497d2.gif" alt="KCSC image"> <img src="../../assets/cd413a10861551b0a7ef8f5dd41df9d2bd98aafa190ae0034ce1b5fc13f66fe5.gif" alt="KCSC image"> <img src="../../assets/c2caf10934cd3f21b013e8b1cf7ad51031c1e0620f1478c9b21a882a72842cb3.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-주1) <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">는 단면의 중간선 치수이다.
+주1) $`b`$, <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">, <img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">는 단면의 중간선 치수이다.
 
 2\) <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">-<img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">축시스템은 플랜지의 중심에 위치하며 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">는 중심에서 오른쪽으로, <img src="../../assets/d998a233caa5b9d72c07c95f86c592e130f2b8f218f4b7d5a34922f9b7ccc0b9.gif" alt="KCSC image">는 중심에서 아래로, 향하는 것을 양(+)으로 한다.
 

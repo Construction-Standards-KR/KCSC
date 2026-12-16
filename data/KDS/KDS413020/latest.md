@@ -156,9 +156,9 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 원형강관</td>
 <td>
-<img src="../../assets/5686bd65aa0e1fb78de371f289956a69b1a6acbf93cdd7c0401e7b2161b56a0b.gif" alt="KCSC image"></td>
+<code>D/t</code></td>
 <td>
-<img src="../../assets/a2d02b7469cd5fe7b987c9f58f416a8aa1e0ca452881e1ede614f730ae81e596.gif" alt="KCSC image"></td>
+<code>\frac{0.15E}{F_y}</code></td>
 <td>
 <img src="../../assets/334b4bb7b8bb133a08493988d7d1bbd7f8412183ac794b67f8c5dc05d6119825.gif" alt="KCSC image"></td>
 <td>
@@ -219,7 +219,7 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 원형강관</td>
 <td>
-<img src="../../assets/5686bd65aa0e1fb78de371f289956a69b1a6acbf93cdd7c0401e7b2161b56a0b.gif" alt="KCSC image"></td>
+<code>D/t</code></td>
 <td>
 <img src="../../assets/b1137996145c17e986bb3065cb1ffc53a0752ff36d0a22fdfce74e8ea8119beb.gif" alt="KCSC image"></td>
 <td>
@@ -1518,11 +1518,11 @@ $`f_{ck}`$ ：콘크리트의 설계기준압축강도, MPa
 <td>
 원형강관</td>
 <td>
-<img src="../../assets/5686bd65aa0e1fb78de371f289956a69b1a6acbf93cdd7c0401e7b2161b56a0b.gif" alt="KCSC image"></td>
+<code>D/t</code></td>
 <td>
-<img src="../../assets/d359411b2bcc5ec1649337edcf092c246245c92f794aa26b13626bae6d30504e.gif" alt="KCSC image"></td>
+<code>\frac{0.076E}{F_y}</code></td>
 <td>
-<img src="../../assets/a2d02b7469cd5fe7b987c9f58f416a8aa1e0ca452881e1ede614f730ae81e596.gif" alt="KCSC image"></td>
+<code>\frac{0.15E}{F_y}</code></td>
 <td>
 <img src="../../assets/ba8382c9cea95ac7380e9bb86e9ba17278341c61df7406ed6dade6c3f10e6e36.gif" alt="KCSC image"></td>
 </tr>

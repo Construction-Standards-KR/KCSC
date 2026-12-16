@@ -278,7 +278,7 @@ captured_blocks_sha256: "f7df8fba003ad96b1531f84a11c8d449578a346f3f2e008bc0b2c4b
 
 <img src="../../assets/ab563b4573ac8e9393340230ff85808c56e9c7b20a103ebd20544d15759fa7d9.gif" alt="KCSC image">  에서,    (4.3-1)
 
-여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> : 풍압력(kg/m²)
+여기서, $`D`$ : 풍압력(kg/m²)
 
 <img src="../../assets/f1d7b028c1b8d77f98ede390fa8d900f85c87fcd71a267277e721d8755de3ec8.gif" alt="KCSC image"> : 공기의 밀도(1.25kg·sec²/m³)
 

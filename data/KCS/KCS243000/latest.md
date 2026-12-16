@@ -742,7 +742,7 @@ captured_blocks_sha256: "770d484ce96d2ddc92fde4814f7ec0cb2536c20d8fc2e390e7ca327
 
 <img src="../../assets/437903d3e01c24595305eea3a0e413cc6f336ffb2d0410a75772e29688e3876b.gif" alt="KCSC image">               (식 3.1-1)
 
-여기서, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image">: 패널 경계의 최소길이(mm)
+여기서, $`D`$: 패널 경계의 최소길이(mm)
 
 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">: 패널 강판의 최소두께(mm)
 

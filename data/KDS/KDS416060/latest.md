@@ -522,7 +522,7 @@ $$
 V_{nALC} = 0.0664 \sqrt{f'_{ALC}} b d \tag{4.3-14}
 $$
 
-여기서, <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：부재의 폭(mm)
+여기서, $`b`$  ：부재의 폭(mm)
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> ：종방향 인장철근의 중심에서 압축콘크리트 연단까지 거리(mm)
 
@@ -698,7 +698,7 @@ $$
 c = \frac{A_s f_y + P_u}{0.57 f_{ALC}' b} \tag{4.3-25}
 $$
 
-여기서, <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：부재의 폭(mm)
+여기서, $`b`$  ：부재의 폭(mm)
 
 <img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image">  ：변형률의 중립축 깊이(mm)
 

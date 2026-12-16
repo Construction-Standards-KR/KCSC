@@ -366,7 +366,7 @@ $`I_e`$ ：풍하중에서의 중요도계수
 
 <img src="../../assets/2666c68daf6c40c0708dd522d461054ef5f5c0c270d43ce3fb4b304b0c67b0fa.gif" alt="KCSC image">   ：단부효과계수
 
-$`L`$ ：<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">, <img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> 중 큰 값, m
+$`L`$ ：<img src="../../assets/8b645f911dc36ad0049333844a90ccae2a6bf1fce33fbfe5715cd2c05f903ec2.gif" alt="KCSC image">, $`D`$ 중 큰 값, m
 
 <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">  ：지붕의 경간, 아치지붕 건축물에서 <img src="../../assets/67a7e68ab94fd7fdfe85d3bdb674b1bf77856b98348eb3d84e62725722ed7493.gif" alt="KCSC image">, <img src="../../assets/b1d25f34bafa16e111d95b0902b19cb5a1bfbb89d14e457f6b74de008c7049f6.gif" alt="KCSC image">, <img src="../../assets/d5e39decf3527499283f59fe0f1c53b08ec1a325792abf298a78353614e2111c.gif" alt="KCSC image"> 중 작은 값, 각종 단일 부재의 길이, m
 

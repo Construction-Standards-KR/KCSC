@@ -314,7 +314,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/eff48e03b0021174aba02130bc0d1226392a240a76cda8ba0b77dca5b81a3fba.gif" alt="KCSC image">    : 저장된 액체의 단위중량
 
-·  <img src="../../assets/5d7eb60ee94eb1d2838983235711bcc7a14dcf2cb41dc18310e1bc953724f069.gif" alt="KCSC image">  : 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 증가 시 변동계수
+·  $`\lambda_{\max}`$  : 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 증가 시 변동계수
 
 ·  <img src="../../assets/6195fa8d06f6ee76c9a444800b29afedd63931634742886c1bf3dbcc2d94836c.gif" alt="KCSC image">   : 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 감소 시 변동계수
 
@@ -2388,7 +2388,7 @@ $$
 
 여기서,
 
-<img src="../../assets/5d7eb60ee94eb1d2838983235711bcc7a14dcf2cb41dc18310e1bc953724f069.gif" alt="KCSC image"> = 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 증가 시 변동계수로서 1.2 이상의 값
+$`\lambda_{\max}`$ = 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 증가 시 변동계수로서 1.2 이상의 값
 
 <img src="../../assets/6195fa8d06f6ee76c9a444800b29afedd63931634742886c1bf3dbcc2d94836c.gif" alt="KCSC image"> = 장치원형시험 결과에 품질관리 및 유지관리상의 추가적인 변동성을 고려한 특성치 감소 시 변동계수로서 0.85 이하의 값
 

@@ -484,7 +484,7 @@ $$
 
 <img src="../../assets/0168721aa9a9750cdc06e0fb6443906ed3a5b2cd35b35732835ef8e77aae7af8.gif" alt="KCSC image">, <img src="../../assets/c0d9b1d739ebf8be4cdaf2c3c5e11ac7855b82147d17c6a9c3831870b7001cb7.gif" alt="KCSC image">: 전단면의 도심으로부터 각 유리판의 도심까지의 거리
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  : 유리판의 너비
+$`b`$  : 유리판의 너비
 
 <img src="../../assets/f25e7b2c1c58c7014263767f82c233f94357d2416938403637a28fcd9a37e69e.gif" alt="KCSC image"> : 중간막 재료의 전단탄성계수
 

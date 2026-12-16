@@ -147,7 +147,7 @@ $$
 
 여기서 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image"> : 원료수 결빙시간 \[<img src="../../assets/0a33f6c705f728e2a7b818c021ef99aae6a70a9a1c1895c66d1e5df8e62b377d.gif" alt="KCSC image">\]
 <img src="../../assets/cd61dbc4c68fc271b00c90fa98027c300802973340f9b37b17fe301252d6ea23.gif" alt="KCSC image">: 결빙계수 \[<img src="../../assets/70a8a22b52f4e54d5143803635b38c82ca8a6e7720ca87033eae143b37f8bf06.gif" alt="KCSC image">\]
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image"> : 얼음 두께 \[<img src="../../assets/d93a6c0ea0b50e62de34d1959b0fcb385600ac7014e93da7da0079abc56825b3.gif" alt="KCSC image">\]
+$`b`$ : 얼음 두께 \[<img src="../../assets/d93a6c0ea0b50e62de34d1959b0fcb385600ac7014e93da7da0079abc56825b3.gif" alt="KCSC image">\]
 <img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image">: 브라인 온도 \[K\]
 
 결빙계수(C)는 브라인 유속 및 브라인에 넣는 빙관의 침지 깊이에 따라 다르며 일반적으로 0.53∼0.60의 범위에 있다. 설계 시 표준값으로 0.53을 적용할 수 있다.

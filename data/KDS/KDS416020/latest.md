@@ -492,7 +492,7 @@ $$
 
 여기서, <img src="../../assets/046219595c7a4936a49eb5a2f3a69ee3e80251ad2e98304fe43e8f2b422f19e4.gif" alt="KCSC image"> ：설계모멘트(N·mm)
 
-<img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
+$`b`$  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
 

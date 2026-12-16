@@ -2602,7 +2602,7 @@ $$
 
 여기서, <img src="../../assets/028c939732843cd7f1cce2c666150c48eba169f654b401732ab190d4f06aa91a.gif" alt="KCSC image">: 편심 거리
 
-<img src="../../assets/6d3803f803478921b812bb79cb571130c0cd12504b772fe98920ecf3e0485a25.gif" alt="KCSC image"> = 원형 단면 기둥의 지름
+$`D`$ = 원형 단면 기둥의 지름
 
 <table>
 <caption>
