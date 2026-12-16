@@ -3630,7 +3630,9 @@ $$
 
 ① 600 mm 이상의 토피를 가진 상자거더암거 슬래브의 전단응력 <img src="../../assets/894a03ff1a561dd60f82d30ab71de7a0a86e4a6824bacb0ee36d925a35a15fe5.gif" alt="KCSC image">는 식 (4.15-11)로 구해도 좋다.
 
-<img src="../../assets/7c1c994e9c8f17137b448fdd1aa63293afae8e8d2740e5fc541199feff8b0f71.gif" alt="KCSC image">         (4.15-11)
+$$
+v_c = 0.08 \sqrt{f_{ck}} + 15.4 \rho_w \frac{Vd}{M} \le 0.15 \sqrt{f_{ck}} \tag{4.15-11}
+$$
 
 ② 단일 암거이고, 슬래브와 벽체가 일체로 시공되었을 경우에는 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">를 <img src="../../assets/c99b440e408ea7f499d47805af6e6c4ab46c5ad8146c009747fb12b6a7832827.gif" alt="KCSC image">보다 작게 취할 필요는 없고, 단순지지된 슬래브에서는 <img src="../../assets/83abf71b78196cb6378ca4cbed89552f4af633d3b507f0fb2dd89af0f128219c.gif" alt="KCSC image">보다 작게 취할 필요가 없다. <img src="../../assets/41d3e8f78e810a8010736ff81db5a53c218177a00b90bd3ea27b4cc359736df1.gif" alt="KCSC image">는 1.0이하이어야 하고, <img src="../../assets/616bfe91a19dcd26c8d98ed654a39eb2a6281b0a6721e6b92a2acb8fa5f5766d.gif" alt="KCSC image">은 고려하는 단면에서 <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="KCSC image">와 동시에 발생하는 실제의 설계휨모멘트이다.
 

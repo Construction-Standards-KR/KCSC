@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V = Re - Rs, \\gamma_t = \\frac{Ws}{V}, \\gamma_d = \\frac{\\gamma_t}{1 + (\\frac{\\omega}{100})}"
+}

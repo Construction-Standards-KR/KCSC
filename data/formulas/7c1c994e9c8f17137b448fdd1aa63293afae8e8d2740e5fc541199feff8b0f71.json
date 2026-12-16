@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "v_c = 0.08 \\sqrt{f_{ck}} + 15.4 \\rho_w \\frac{Vd}{M} \\le 0.15 \\sqrt{f_{ck}}"
+}

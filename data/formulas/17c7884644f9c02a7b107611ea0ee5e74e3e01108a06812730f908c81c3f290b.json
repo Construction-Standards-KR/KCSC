@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{현장건조밀도} = \\frac{\\text{현장습윤밀도}}{a + (W_f / 100)}"
+}

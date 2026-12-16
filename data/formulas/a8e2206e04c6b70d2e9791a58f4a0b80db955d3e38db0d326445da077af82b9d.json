@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{시험실최대건조밀도} = \\frac{\\text{다짐곡선정점 (0점)의습윤밀도}}{1 + (W_f / 100)}"
+}

@@ -690,9 +690,13 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 개간지의 토층이 얕거나 토성이 사력토 또는 불량토이거나 저습지이면 객토에 의해 경토를 개선한다. 객토량은 다음 식으로 계산한다.
 
-<img src="../../assets/f48dc2c8b65aeda9468069224391dae56ec2906987cd540cfe74c84d4f167480.gif" alt="KCSC image">                   (4.5-1)
+$$
+H_1 = \frac{W_3 H_3 - W_2 H_2}{W_1} \tag{4.5-1}
+$$
 
-<img src="../../assets/0fbd2ed590415f8b9ef2431bb869a56687d3133d6bf38a52c1b5235d339625bf.gif" alt="KCSC image">                   (4.5-2)
+$$
+H_2 = \frac{W_3 H_3 (P_3 - P_1)}{W_2 (P_2 - P_1)} \tag{4.5-2}
+$$
 
 식에서, <img src="../../assets/e92b24b679956ac95da10fcb267c0192f5e5c04722ffd282177f1768b5e03054.gif" alt="KCSC image"> : 원토(개량할 흙)의 가비중
 
@@ -716,7 +720,9 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 만약에 <img src="../../assets/184aa3c17a32145595870241e50468dcda664e76735c94f16438a4053c0ba36b.gif" alt="KCSC image"> + <img src="../../assets/b4122f58c58b7b270dcc70df74c587909bbbadde43a6bb16dcfece17fb19b8bb.gif" alt="KCSC image"> =<img src="../../assets/9965f5f421c3a60cb68dfb956dd069bb6ab87e8bf0d243e2d9567fb7dae18ec2.gif" alt="KCSC image">이라 가정하면 <img src="../../assets/b4122f58c58b7b270dcc70df74c587909bbbadde43a6bb16dcfece17fb19b8bb.gif" alt="KCSC image">는 다음 식으로 구한다.
 
-<img src="../../assets/0ef5ea453061cd71bd15aadd58732e9b13ef60076ab8549747f9b227765846c8.gif" alt="KCSC image">             (4.5-3)
+$$
+H_2 = \frac{W_1 H_3 (P_3 - P_1)}{W_2 (P_2 - P_3) + W_1 (P_3 - P_1)} \tag{4.5-3}
+$$
 
 이 식은 <img src="../../assets/184aa3c17a32145595870241e50468dcda664e76735c94f16438a4053c0ba36b.gif" alt="KCSC image"> + <img src="../../assets/b4122f58c58b7b270dcc70df74c587909bbbadde43a6bb16dcfece17fb19b8bb.gif" alt="KCSC image"> =<img src="../../assets/9965f5f421c3a60cb68dfb956dd069bb6ab87e8bf0d243e2d9567fb7dae18ec2.gif" alt="KCSC image">의 가정에 한계가 있으나 그 값이 불명확한 <img src="../../assets/60fb639e246c1ad7fe90c62d843c0825cd5cff6053cc7743abfe0cef71583adb.gif" alt="KCSC image">을 포함하지 않는 점이 식 (2)보다 우수하다. 어느 식을 이용하더라도 결과에 큰 차가 없다. 다만, 채토량은 수축․침하를 고려하며, 여유량은 토질에 따라 보통 점토는 10%, 점질토는 22%, 사질양토는 12~15% 정도의 기준에 따른다.
 
@@ -728,7 +734,9 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 일반 토공작업에서의 운반횟수는 다음 식으로 나타낸다.
 
-<img src="../../assets/69df18bd19202cc21294a573dc99875d5eed941b86f82fb41e19f2d545527363.gif" alt="KCSC image">                      (4.5-4)
+$$
+N = T / \frac{2D}{V} + t \tag{4.5-4}
+$$
 
 식에서,   <img src="../../assets/8754e8b5f0889fd1c312f59f9b8bfd1cc5a194ae724d6ec03f2e13f6d03c2d38.gif" alt="KCSC image"> : 1일의 운반횟수
 

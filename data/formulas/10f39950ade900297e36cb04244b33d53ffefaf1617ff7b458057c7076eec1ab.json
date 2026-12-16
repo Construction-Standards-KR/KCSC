@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k = \\frac{Q}{2\\pi H^3} [ H \\log_e \\{ \\frac{H}{Y} + \\sqrt{1 + (\\frac{H}{Y})^2} \\} - \\sqrt{Y^2 + H^2} + Y"
+}

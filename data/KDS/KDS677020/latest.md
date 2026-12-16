@@ -62,7 +62,9 @@ captured_blocks_sha256: "b751fa612d7c7fcbeab93c1d3b7c08706e09eaf31b6f5eed6038fd7
 
 년 평균유실토량을 구하는 실험식은 다음 식 (2.3-1)과 같다.
 
-<img src="../../assets/4a388fc93bc25444c832e7969444681a82c2016e8efad5d1ebd97dc209d99601.gif" alt="KCSC image">                     (2.3-1)
+$$
+A = R \cdot K \cdot S_e \cdot C \cdot P \tag{2.3-1}
+$$
 
 여기서,  A : 예측되는 년 평균유실토량
 
@@ -70,11 +72,15 @@ R : 강우계수로 <img src="../../assets/1ceb3bd382b45a39ca4fb49335fbcb09c2be3
 
 K : 토양계수로
 
-<img src="../../assets/4dd1bcfc32902a47a3ee1e547240f48426a9edb3f84b27e054a746cc838e793e.gif" alt="KCSC image">                      (2.3-2)
+$$
+K = \frac{0.278}{600} \times E \tag{2.3-2}
+$$
 
 <img src="../../assets/d8de31e71eaea68fb10611d9518d1eb88508b113aa8f599e6d1269fc43d1ddca.gif" alt="KCSC image"> : 사면장계수로
 
-<img src="../../assets/8d5e5b9b6436312cc0e791d642c200931d84b069bafcdf138d2ea04503739aea.gif" alt="KCSC image">                (2.3-3)
+$$
+S_e = \sqrt{L}(0\cdot 067S + 0\cdot 952 S^2) \tag{2.3-3}
+$$
 
 L:사면장(m), S:<img src="../../assets/e081886d1d0ed02eaf30610beaaa8835cd80094ed70d598bcce284d30cbf1a72.gif" alt="KCSC image">(<img src="../../assets/a5a5efd2373f91d542b01075df4a0db91527ebfd9954c79efc092b716bd5f9d1.gif" alt="KCSC image">)에 의해서 구한다.
 

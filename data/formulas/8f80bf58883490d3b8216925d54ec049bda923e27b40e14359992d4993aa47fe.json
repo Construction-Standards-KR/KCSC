@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{현장함수비로 다짐한 건조밀도} = \\frac{\\text{다짐곡선상0\\%시의습윤밀도}}{1 + (W_f / 100)}"
+}
