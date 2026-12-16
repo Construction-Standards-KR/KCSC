@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S_g^{1-sided}(\\omega) = S_0^{1-sided} \\frac{1+4\\xi_g^2(\\omega/\\omega_g)^2}{[1-(\\omega/\\omega_g)^2]^2+4\\xi_g^2(\\omega/\\omega_g)^2} \\times \\frac{(\\omega/\\omega_{cp})^4}{[1-(\\omega/\\omega_{cp})^2]^2+4\\xi_{cp}^2(\\omega/\\omega_{cp})^2}"
+}
