@@ -240,7 +240,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">    : 슬로싱 성분의 스펙트럼가속도
 
-·  <img src="../../assets/a3a33deadc53e92949c9e796a48647d2f968b95ebad82a0eeeefe5f73edd3c42.gif" alt="KCSC image">   : 지반운동에 대한 5% 감쇠비의 스펙트럼가속도에서 <img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image"> 에 해당하는 값, (g)
+·  <img src="../../assets/a3a33deadc53e92949c9e796a48647d2f968b95ebad82a0eeeefe5f73edd3c42.gif" alt="KCSC image">   : 지반운동에 대한 5% 감쇠비의 스펙트럼가속도에서 $`T_i`$ 에 해당하는 값, (g)
 
 ·  <img src="../../assets/fa24493bc0c6e554239ae72274c67e232dd511c851eebbcb5fa2135de167f826.gif" alt="KCSC image">  : 수직설계응답가속도스펙트럼의 최댓값 또는 합리적인 해석을 통해 결정된 수직방향주기 에 해당하는 수직설계스펙트럼가속도의 값
 
@@ -250,7 +250,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  $`T`$    : 건축물 또는 건물외구조물의 기본진동주기(초)
 
-·  <img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image">    : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
+·  $`T_i`$    : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
 
 ·  $`T_c`$    : 슬로싱 1차모드의 고유 주기
 
@@ -3728,9 +3728,9 @@ $`V_c`$ : 유효슬로싱질량의 슬로싱 효과에 의해 의한 밑면전�
 
 <img src="../../assets/41224ace928dc726fadd33c74fd4177427763e7df90456e17f3d46588e963bf8.gif" alt="KCSC image"> : 슬로싱 하중을 유발하는 액체 중량의 일부
 
-<img src="../../assets/a3a33deadc53e92949c9e796a48647d2f968b95ebad82a0eeeefe5f73edd3c42.gif" alt="KCSC image"> : 중력가속도의 단위로 나타낸 지반운동에 대한 5% 감쇠비의 스펙트럼가속도에서 <img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image"> 에 해당하는 값으로 다음과 같이 산정할 수 있다.
+<img src="../../assets/a3a33deadc53e92949c9e796a48647d2f968b95ebad82a0eeeefe5f73edd3c42.gif" alt="KCSC image"> : 중력가속도의 단위로 나타낸 지반운동에 대한 5% 감쇠비의 스펙트럼가속도에서 $`T_i`$ 에 해당하는 값으로 다음과 같이 산정할 수 있다.
 
-<img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image"> : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
+$`T_i`$ : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
 
 <img src="../../assets/c8eb8ab3483a0b96ea9041fd0b793995b722abf18e1dc09c2c22ee0bf85a50b9.gif" alt="KCSC image">인 경우, <img src="../../assets/44c2dca45ce7826e76ea47e4c4b9250f8fd4bb4ead80112324fb81b3f417702a.gif" alt="KCSC image">                 (19.6-7)
 
