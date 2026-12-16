@@ -1276,7 +1276,7 @@ $$
 
 <img src="../../assets/274576c57e3acd68578f6c1b2d18cab696569a4ea922e903d840e4f5fc897b0d.gif" alt="KCSC image">：슬립량(mm)
 
-<img src="../../assets/d6d1724db30d6070aa7051911cfb5f9d5409e5a9219ed16c0afb20b981057498.gif" alt="KCSC image"> ：PS강재의 길이(mm)
+$`i`$ ：PS강재의 길이(mm)
 
 <img src="../../assets/b41dd9ef9f56ffe1724ece9e0885996ea682a72c112cd26319562a4cde4fca64.gif" alt="KCSC image">：PS강재의 탄성계수(MPa)
 
@@ -2472,7 +2472,7 @@ $`\bar{x}`$   : 부분분포하중의 중심에서 가장 가까운 슬래브의
 
 ② 표 4.8-1에 규정되어 있는 철근콘크리트 바닥판의 궤도부분에 대한 최소두께는 일반적인 조건하에서 궤도 바닥판의 최소두께에 대한 기준을 보인 것이다. 따라서 바닥판에 손상이 생기면 보수작업이 곤란한 철도교량, 바닥판을 지지하는 거더의 강성이 현저하게 차이가 나서 휨모멘트가 부가되는 철도교량 등 특수한 조건하에 있는 철도교량에 대하여는 그 영향을 고려하여 바닥판의 두께를 결정하는 것이 바닥판의 내구성을 확보한다는 관점에서 보면 합리적이다. 따라서, 궤도부분 바닥판의 최소두께는 200 mm 또는 표 4.8-1에 있는 값 중에서 큰 값으로 해야 한다. 그러나, 특수한 조건하에 있는 철도교량의 바닥판의 최소두께는 표 4.8-1에 있는 값보다 크게 해야 한다. 표 4.8-1에서 캔틸레버판의 최소두께는 지지보 복부 전면에서의 두께를 말한다.
 
-<table><caption>표 4.8-1 궤도부분 바닥판의 최소두께 (mm)</caption><tbody><tr> <td colspan="2">               바닥판 지간의 방향(주) 바닥판의 구분 </td> <td> 궤도 진행 방향에 직각 </td> <td> 궤도 진행 방향에 평행 </td></tr><tr> <td colspan="2"> 단순판 </td> <td> <img src="../../assets/15e16fe9315d76ebbf9024a6eba53994439207b34da81d99485c64c41e3d9fce.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8b04f82e65a16f348a3c7fbdf79ebf2fce8ca0167b3b70c2eb231148186635b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 연속판 </td> <td> <img src="../../assets/3c1a78ad82097e269ae896f8983d104525b2c9d5a45e2c6249bc7b8f890c618d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cac88b6670fe844a15dede0d5c02617548ab61c20dacdc6291815c89a019c68a.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 캔틸레버판 </td> <td> <img src="../../assets/f4c6807e069627f4e3cb53037221d1f6616de050a1e5c3e48e7b4a932b0e1f6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d8ff1876a2ce75cc6f3954b945fd13b9719b2827b33151a46c8a3461ac9c28da.gif" alt="KCSC image"> </td> <td rowspan="2"> <img src="../../assets/2a711fcf64c536c888e5d541940d90fdec5422506de613494b69cd0568508bb4.gif" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/aea112b0731ddaf69755c84fb2bfbe19875785c213478c756fa2fc4728958fff.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4bef4298d7af7092f5d35db932b1b620ceb57d53d1912bfac6b00bb2318c19b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="4"> 주) 바닥판 지간의 방향은 그림 4.8-3에 따라야 한다.  <img src="../../assets/d6d1724db30d6070aa7051911cfb5f9d5409e5a9219ed16c0afb20b981057498.gif" alt="KCSC image">(m)은 4.8.3에서 규정한 바닥판의 지간 </td></tr></tbody></table>
+<table><caption>표 4.8-1 궤도부분 바닥판의 최소두께 (mm)</caption><tbody><tr> <td colspan="2">               바닥판 지간의 방향(주) 바닥판의 구분 </td> <td> 궤도 진행 방향에 직각 </td> <td> 궤도 진행 방향에 평행 </td></tr><tr> <td colspan="2"> 단순판 </td> <td> <img src="../../assets/15e16fe9315d76ebbf9024a6eba53994439207b34da81d99485c64c41e3d9fce.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8b04f82e65a16f348a3c7fbdf79ebf2fce8ca0167b3b70c2eb231148186635b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 연속판 </td> <td> <img src="../../assets/3c1a78ad82097e269ae896f8983d104525b2c9d5a45e2c6249bc7b8f890c618d.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cac88b6670fe844a15dede0d5c02617548ab61c20dacdc6291815c89a019c68a.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 캔틸레버판 </td> <td> <img src="../../assets/f4c6807e069627f4e3cb53037221d1f6616de050a1e5c3e48e7b4a932b0e1f6c.gif" alt="KCSC image"> </td> <td> <img src="../../assets/d8ff1876a2ce75cc6f3954b945fd13b9719b2827b33151a46c8a3461ac9c28da.gif" alt="KCSC image"> </td> <td rowspan="2"> <img src="../../assets/2a711fcf64c536c888e5d541940d90fdec5422506de613494b69cd0568508bb4.gif" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/aea112b0731ddaf69755c84fb2bfbe19875785c213478c756fa2fc4728958fff.gif" alt="KCSC image"> </td> <td> <img src="../../assets/4bef4298d7af7092f5d35db932b1b620ceb57d53d1912bfac6b00bb2318c19b3.gif" alt="KCSC image"> </td></tr><tr> <td colspan="4"> 주) 바닥판 지간의 방향은 그림 4.8-3에 따라야 한다.  <code>i</code>(m)은 4.8.3에서 규정한 바닥판의 지간 </td></tr></tbody></table>
 
 <img src="../../assets/348bbf13a78c543e15fd254753d3c968bdf3344957fa96db5055095d54e0c6a0.gif" alt="묶음 개체입니다.">
 
@@ -2608,7 +2608,7 @@ $$
 
 위쪽 배력철근 <img src="../../assets/254cd44b57c0e3aa831133595201ec6fdc174f8680055d8a4545854f6c3375b0.gif" alt="KCSC image">             (4.8.5)
 
-여기서, <img src="../../assets/48df921ebed9912e971cbc7a1c5e301a841bcfe4b50c92981a6d7d387c93d3a8.gif" alt="KCSC image">, $`b`$는 지간직각방향의 하중폭(m) 및 유효폭(m), <img src="../../assets/d6d1724db30d6070aa7051911cfb5f9d5409e5a9219ed16c0afb20b981057498.gif" alt="KCSC image">은 지간(m)이다.
+여기서, <img src="../../assets/48df921ebed9912e971cbc7a1c5e301a841bcfe4b50c92981a6d7d387c93d3a8.gif" alt="KCSC image">, $`b`$는 지간직각방향의 하중폭(m) 및 유효폭(m), $`i`$은 지간(m)이다.
 
 나. 1방향 슬래브의 배력철근은 일반적으로 정철근의 바로 위, 부철근의 바로 밑에 배치해야 한다.
 
