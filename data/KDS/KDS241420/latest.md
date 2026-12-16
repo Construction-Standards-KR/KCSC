@@ -830,7 +830,7 @@ $`f_{ci}`$   ＝ 프리스트레스 도입시의 콘크리트 압축강도(MPa)
 
 $`f_{ck}`$   ＝ 콘크리트의 설계기준강도(MPa)
 
-<img src="../../assets/23477f441d09d03dead74bc9db517108f39241b7fc39391c8fde8218b199f494.gif" alt="KCSC image">   ＝ 손실이 일어난 후 유효 긴장응력(MPa)
+$`f_{pe}`$   ＝ 손실이 일어난 후 유효 긴장응력(MPa)
 
 <img src="../../assets/08cfd46bf8ea4a4f456101fbcb9057bd46dd8408136a20b47d867c53419e0256.gif" alt="KCSC image">   ＝ 포스트텐션 부재에서 정착단에서의 긴장응력(MPa)
 
@@ -866,7 +866,7 @@ $`\hbar`$    ＝ 부재의 총 높이(mm)
 
 <img src="../../assets/563deab529e72cd6b4d45bda55efee86dc96b00bb561fbd7d0943a8188eb37b5.gif" alt="KCSC image">   ＝ 플랜지를 갖는 부재의 플랜지 평균 두께(mm)
 
-<img src="../../assets/3296ba78c816df708e00cf190a611b9b1cd294b4386bc0e396b40858d787f2fb.gif" alt="KCSC image">     ＝ 단면도심에서의 단면 2차모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
+$`\mathbf{I}`$     ＝ 단면도심에서의 단면 2차모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
 
 <img src="../../assets/d188e96f702c859cc0c79f0d22fa242f849db96c375acfe513f0e30f639982d9.gif" alt="KCSC image">    ＝ 긴장재의 단위 길이당 파상마찰 계수 (1/m)
 
@@ -1648,7 +1648,7 @@ $$
 
 (4) PS강재의 응력($`f_{ps}`$)
 
-① 변형률 적합방법 등의 자세한 해석을 수행하여 얻은 정확한 강재의 응력 $`f_{ps}`$값을 모르는 경우에 대하여 <img src="../../assets/23477f441d09d03dead74bc9db517108f39241b7fc39391c8fde8218b199f494.gif" alt="KCSC image">의 값이 <img src="../../assets/f926279656c40338c28b7645b906949ebdd81986051b12997647e203da223e53.gif" alt="KCSC image">이상이면 $`f_{ps}`$값을 식 (4.5-22)와 같이 근사적으로 취한다.
+① 변형률 적합방법 등의 자세한 해석을 수행하여 얻은 정확한 강재의 응력 $`f_{ps}`$값을 모르는 경우에 대하여 $`f_{pe}`$의 값이 <img src="../../assets/f926279656c40338c28b7645b906949ebdd81986051b12997647e203da223e53.gif" alt="KCSC image">이상이면 $`f_{ps}`$값을 식 (4.5-22)와 같이 근사적으로 취한다.
 
 가. PS긴장재가 부착된 부재
 

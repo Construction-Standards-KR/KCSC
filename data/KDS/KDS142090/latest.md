@@ -202,7 +202,7 @@ captured_blocks_sha256: "2434e0dadcbf8e61ba594d250d62ea57821e3824ec8c23d7f27e761
 
 ·$`\hbar`$ : 부재의 깊이, mm
 
-·<img src="../../assets/3296ba78c816df708e00cf190a611b9b1cd294b4386bc0e396b40858d787f2fb.gif" alt="I"> : 충격계수
+·$`\mathbf{I}`$ : 충격계수
 
 ·$`K`$ : 조사 및 시험횟수에 따라 통계적으로 주어지는 계수
 
@@ -408,7 +408,7 @@ $$
 \text{내하율}(F) = \frac{\phi_A (\phi R_n) - \gamma_A (\gamma_D D)}{\gamma_A (\gamma_L L) (1 + I)} \tag{4.1-5}
 $$
 
-여기서, <img src="../../assets/09f379f50a64410fcc6abc5abb0ff05ebe2807347f7e50de4c11ff7689a450d5.gif" alt="phi   _{A} ( phi R  _{n} )">는 규정한 평가 저항강도이고, <img src="../../assets/54c1bf4e0013ac45aadc5fb5002c048f698ef940fdd893b2b3d9104e44ceb268.gif" alt="gamma   _{A} ( gamma   _{D} D)">와 <img src="../../assets/c36b591404d0abedd4804d5180eb774ad0aaf72eda99e6f99375ac4b48cc583b.gif" alt="gamma   _{A} ( gamma   _{L} L)">은 각각 고정하중과 정적 활하중에 의한 평가하중영향이며, <img src="../../assets/3296ba78c816df708e00cf190a611b9b1cd294b4386bc0e396b40858d787f2fb.gif" alt="I">는 충격계수이다. 단, 현장재하시험을 수행하여 내하율을 산정할 경우에는 부록 4.2.4의 규정을 따라야 한다.
+여기서, <img src="../../assets/09f379f50a64410fcc6abc5abb0ff05ebe2807347f7e50de4c11ff7689a450d5.gif" alt="phi   _{A} ( phi R  _{n} )">는 규정한 평가 저항강도이고, <img src="../../assets/54c1bf4e0013ac45aadc5fb5002c048f698ef940fdd893b2b3d9104e44ceb268.gif" alt="gamma   _{A} ( gamma   _{D} D)">와 <img src="../../assets/c36b591404d0abedd4804d5180eb774ad0aaf72eda99e6f99375ac4b48cc583b.gif" alt="gamma   _{A} ( gamma   _{L} L)">은 각각 고정하중과 정적 활하중에 의한 평가하중영향이며, $`\mathbf{I}`$는 충격계수이다. 단, 현장재하시험을 수행하여 내하율을 산정할 경우에는 부록 4.2.4의 규정을 따라야 한다.
 
 #### 4.2 재하시험에 의한 평가
 

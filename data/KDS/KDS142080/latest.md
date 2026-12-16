@@ -118,7 +118,7 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ·<img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}"> : 구속보강철근 중심 간의 거리로 측정한 기둥 내부의 단면치수, mm
 
-·<img src="../../assets/ec5937fdd809550a3f58bbf422770e26ecb4f28fcb66c96d77d72917c186eb87.gif" alt="h  _{w}"> : 전체 벽 또는 고려되는 부분 벽의 높이, mm
+·$`h_w`$ : 전체 벽 또는 고려되는 부분 벽의 높이, mm
 
 ·<img src="../../assets/4d1d2f2c57d6bb395af0ef2103dd06dc3f9d01e5983dc727b5d923b1fc3b8d0c.gif" alt="h  _{x}"> : 후프철근이나 기둥 띠철근의 최대 수평간격, mm
 
