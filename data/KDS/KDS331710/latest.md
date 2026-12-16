@@ -1438,7 +1438,7 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 </tbody>
 </table>
 
-여기서, <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">는 표준설계응답스펙트럼에서 스펙트럼가속도가 상수인 구간의 상한통제주기(s), $`R_0`$은 초과강도를 고려하여 수정된 응답수정계수, $`\Delta_x`$는 항복변위이다. 단위요소의 실제 시스템항복강도($`F_{y,real}`$)를 알 수 있는 경우 <img src="../../assets/6724072cc3160e953f0403f468805663a96c2ce350d70bb9b8ce6fa4e00358ea.gif" alt="KCSC image">이고, 그렇지 않은 경우 표 4.4-1의 시스템초과강도계수(<img src="../../assets/bb13bf9d9ac35164c282feb75e6b716de85aca8246c6bb12d70eb3452a8dfede.gif" alt="KCSC image">)를 사용하면 <img src="../../assets/6f3f24ccc2105c455cbafa00a548bfd41996a4b59d211dac512c4a66e56a13cd.gif" alt="KCSC image">이다. 다만 변위를 보수적으로 검토하기 위해 $`R`$을 사용할 수 있다.
+여기서, <img src="../../assets/24479345f3282699361a83c612635b87fc79a6a7ee5253926bfde9db6f16a30e.gif" alt="KCSC image">는 표준설계응답스펙트럼에서 스펙트럼가속도가 상수인 구간의 상한통제주기(s), $`R_0`$은 초과강도를 고려하여 수정된 응답수정계수, $`\Delta_x`$는 항복변위이다. 단위요소의 실제 시스템항복강도($`F_{y,real}`$)를 알 수 있는 경우 <img src="../../assets/6724072cc3160e953f0403f468805663a96c2ce350d70bb9b8ce6fa4e00358ea.gif" alt="KCSC image">이고, 그렇지 않은 경우 표 4.4-1의 시스템초과강도계수($`\Omega_0`$)를 사용하면 <img src="../../assets/6f3f24ccc2105c455cbafa00a548bfd41996a4b59d211dac512c4a66e56a13cd.gif" alt="KCSC image">이다. 다만 변위를 보수적으로 검토하기 위해 $`R`$을 사용할 수 있다.
 
 (3) 응답수정계수를 사용하고(<img src="../../assets/a12a5475acd94d842f2edcf45df051584996b8391efc383e8ba624a99a1a6b75.gif" alt="KCSC image">) 고차모드의 영향이 큰 경우, 비선형해석을 통해 변위를 계산한다.
 

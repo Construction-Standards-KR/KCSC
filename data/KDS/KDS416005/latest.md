@@ -136,7 +136,7 @@ $`d_b`$   ：철근직경(mm)
 
 <img src="../../assets/f3e5ff7b8f657251feb10b241953b332c0ba6f86f7fafe27c7ddec89c5f1f073.gif" alt="KCSC image">  ：접합부를 관통하는 가장 큰 기둥의 길이방향철근의 직경(mm)
 
-<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">   ：지진의 하중효과 또는 관련 내부모멘트와 힘
+$`E`$   ：지진의 하중효과 또는 관련 내부모멘트와 힘
 
 <img src="../../assets/620484947c3960d16e9734e478b02aee1b869f18e3cb1889323960ee9dd1afa6.gif" alt="KCSC image">   ：<img src="../../assets/5ec873b25addafbda417714df41f43c5e5bff44835a772e01306737125d9481e.gif" alt="KCSC image">의 편심길이(mm)
 

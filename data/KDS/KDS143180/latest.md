@@ -330,7 +330,7 @@ $$
 
 (1) 외력이 매입형 합성부재 또는 충전형 합성부재에 축방향으로 가해질 때, 부재로의 힘 도입과 부재 안에서의 길이방향 전단력의 전달은 이 조항에 있는 힘의 분배에 대한 요구사항에 따라 평가한다.
 
-(2) 4.4.3.3에 따라 결정된 적절한 힘 전달기구의 설계강도 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">은 4.4.3.2에서 구한 길이방향 소요전단력 <img src="../../assets/ebe89dc098cc5e658c59b7060baa333cd6d66e2985aaf826f254fa38a733f433.gif" alt="KCSC image"> 이상이어야 한다.
+(2) 4.4.3.3에 따라 결정된 적절한 힘 전달기구의 설계강도 $`\phi R_n`$은 4.4.3.2에서 구한 길이방향 소요전단력 <img src="../../assets/ebe89dc098cc5e658c59b7060baa333cd6d66e2985aaf826f254fa38a733f433.gif" alt="KCSC image"> 이상이어야 한다.
 
 ##### 4.4.3.2 힘의 분배
 
@@ -948,9 +948,9 @@ $$
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">＝상현재 중심에서 콘크리트압축블록 중심까지의 수직거리, mm
 
-<img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">＝하현재의 최소인장강도, MPa
+$`F_u`$＝하현재의 최소인장강도, MPa
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">＝하현재의 최소항복강도, MPa
+$`F_x`$＝하현재의 최소항복강도, MPa
 
 $`N`$＝정모멘트가 최대가 되는 위치와 모멘트가 0이 되는 위치 사이 안에 있는 스터드전단연결재 개수
 

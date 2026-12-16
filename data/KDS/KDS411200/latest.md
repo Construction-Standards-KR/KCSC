@@ -190,9 +190,9 @@ captured_blocks_sha256: "ace62df8480aae6bc66ab52022ea4b5bc1c439d0eb33c29ad83b038
 
 ### 1.5 기호의 정의
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> ：영향면적(단, <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">≧36m2)
+$`A`$ ：영향면적(단, $`A`$≧36m2)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> ：유효수압면적, 독립벽체 또는 독립간판의 총면적, 옥상 구조물과 설치물의 풍향에 대한 수직 수압면적, m2
+$`A`$ ：유효수압면적, 독립벽체 또는 독립간판의 총면적, 옥상 구조물과 설치물의 풍향에 대한 수직 수압면적, m2
 
 $`a`$ ：건축물의 벽면 및 지붕면 모서리 국부풍압력을 받는 곳으로 건축물 최소폭의 0.1배 또는 0.4$`H`$ 중 작은 값, m
 
@@ -666,7 +666,7 @@ $$
 (0.9 \text{ 또는 } 1.2)D + A_k + 0.5L + 0.2S \tag{1.7-16}
 $$
 
-여기서, <img src="../../assets/15793df1753feeaafbf68f4a9eb155b1369c7ff41c4b4227c32a9ac937edcdd8.gif" alt="KCSC image">돌발사고 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">에 의한 하중
+여기서, <img src="../../assets/15793df1753feeaafbf68f4a9eb155b1369c7ff41c4b4227c32a9ac937edcdd8.gif" alt="KCSC image">돌발사고 $`A`$에 의한 하중
 
 (2) 돌발하중에 의하여 손상을 입은 구조물의 잔존저항능력은 책임구조기술자가 식별하여 선정한 구조요소를 가상적으로 제거하고, 다음의 하중조합으로 평가한다.
 
@@ -764,7 +764,7 @@ $$
 
 여기서, <img src="../../assets/fccc364c19617f34e5bba6b097f38b311080ae869452e7eed29f0d7e8701a9a7.gif" alt="KCSC image">：활하중저감계수
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">：영향면적(단, <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">≧36m2)
+$`A`$：영향면적(단, $`A`$≧36m2)
 
 #### 3.5.2 영향면적
 
@@ -2042,7 +2042,7 @@ $`D`$：건축구조물의 깊이 (m)
 
 <img src="../../assets/33c3f464b6d133e58d191519fa4948c4a7767bd95eda7dacf16bec8b6b63c7ac.gif" alt="KCSC image">： 설계속도압 (N/m2) (5.5에 따른다)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">： 지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의 유효수압면적 (m2)
+$`A`$： 지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의 유효수압면적 (m2)
 
 단, 1개 층을 대상으로 할 때의 유효수압면적은  <img src="../../assets/9fcf31b2e7b3fbfbbd9e1ed6859e7e863a450e3ca7938c3ce9092188a5eee208.gif" alt="KCSC image">, $`h`$는 층높이 (m)
 
@@ -2160,7 +2160,7 @@ $$
 
 <img src="../../assets/33c3f464b6d133e58d191519fa4948c4a7767bd95eda7dacf16bec8b6b63c7ac.gif" alt="KCSC image">： 속도압 (N/m2) (5.5에 따른다)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">： 지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의  유효수압면적 (㎡)
+$`A`$： 지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의  유효수압면적 (㎡)
 
 단, 1개 층을 대상으로 할 때의 유표수압면적은  <img src="../../assets/9fcf31b2e7b3fbfbbd9e1ed6859e7e863a450e3ca7938c3ce9092188a5eee208.gif" alt="KCSC image">, $`h`$는 층높이 (m)
 
@@ -2232,7 +2232,7 @@ $`\hat{z}`$ ：지표면으로부터의 높이 (m)
 
 $`H`$ ：건축구조물의 기준높이 (m) (5.1.2(6)에 따른다)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">：지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의 면적 (m2)
+$`A`$：지상높이 <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">에서  풍향에 수직한 면에 투영된 건축구조물의 면적 (m2)
 
 <img src="../../assets/731fcaa6092540798fb363896b58b8be83ccefbfa69875220464577b1c454f2e.gif" alt="KCSC image"> : 풍직각방향의 1차고유진동수 (Hz)
 
@@ -2272,7 +2272,7 @@ $`D`$ : 부재의 바깥지름 (m)
 
 <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image"> : 부재의 총질량 (kg)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">： 부재단부에서 거리 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> (m)에 있어서 대표면적(m2)
+$`A`$： 부재단부에서 거리 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> (m)에 있어서 대표면적(m2)
 
 <img src="../../assets/8f653e435ad89a1b38287490a52c009f1bc2f471c3e4ff8c2bfe7cb2d2f30d37.gif" alt="KCSC image"> : 부재의 휨진동 1차감쇠비
 
@@ -2300,7 +2300,7 @@ $`D`$ : 부재의 바깥지름 (m)
 
 $`C_D`$：풍력계수(표 5.7-8에 따른다)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">  ：독립벽체 또는 독립간판의 총면적 (m2)
+$`A`$  ：독립벽체 또는 독립간판의 총면적 (m2)
 
 #### 5.12.2 옥상건축구조물 및 옥상설치물
 
@@ -2310,9 +2310,9 @@ $`C_D`$：풍력계수(표 5.7-8에 따른다)
 
 여기서, <img src="../../assets/33c3f464b6d133e58d191519fa4948c4a7767bd95eda7dacf16bec8b6b63c7ac.gif" alt="KCSC image">： 옥상건축구조물 또는 설치물의 평균높이 $`H`$에 대한 설계속도압 (N/m2) (5.5에 따른다)
 
-<img src="../../assets/25ddfa9e506aa600d1005450b5393a06e04cec05c5143ddd23ae78c6adc4420d.gif" alt="KCSC image">： <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">가 0.1<img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image"> 이하인 옥상건축구조물과 설비에 대해서는 1.9이다. <img src="../../assets/011aa3b6fddbf4a5723129c8abbc6e9f2e1c6c85f0e0af08ee378f75c0d04a46.gif" alt="KCSC image">은 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">값이 0.1<img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image">에서 <img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image">까지 증가하면 1.9에서 1.0까지 선형적으로 줄일 수 있다.
+<img src="../../assets/25ddfa9e506aa600d1005450b5393a06e04cec05c5143ddd23ae78c6adc4420d.gif" alt="KCSC image">： $`A`$가 0.1<img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image"> 이하인 옥상건축구조물과 설비에 대해서는 1.9이다. <img src="../../assets/011aa3b6fddbf4a5723129c8abbc6e9f2e1c6c85f0e0af08ee378f75c0d04a46.gif" alt="KCSC image">은 $`A`$값이 0.1<img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image">에서 <img src="../../assets/91e1946885d0f7fcada106ae6b240c0903a3865e8d09eb39c750320831f8af36.gif" alt="KCSC image">까지 증가하면 1.9에서 1.0까지 선형적으로 줄일 수 있다.
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">： 옥상건축구조물과 설치물의 풍향에 대한 수직 수압면적 (m2)
+$`A`$： 옥상건축구조물과 설치물의 풍향에 대한 수직 수압면적 (m2)
 
 (2) 지붕면 평균높이 20 m 이하인 건물의 옥상건축구조물 및 옥상설치물의 수직풍하중 <img src="../../assets/481e061ac0093863e70a6a994dbf2c980ccfb965285c6778435f53b227593e9a.gif" alt="KCSC image">는 식(5.12-3)에 따라  산정한다.
 
@@ -2362,17 +2362,17 @@ $`C_D`$：풍력계수 (표 5.7-9에 따른다.)
 
 <img src="../../assets/687b31d536d376eb3569ba48abee199a5b33dcac54ab4e817cb6afa7e026eb1c.gif" alt="KCSC image">(N)                   (5.12-6)
 
-여기서, <img src="../../assets/3489aaa408a2697d1a12a30299bf2993ed0cbd789260fdddb84ca18258e5d665.gif" alt="KCSC image">：면적 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">의 중심높이 $`h`$에서의 설계속도압 (N/m2)(5.5에 따른다)
+여기서, <img src="../../assets/3489aaa408a2697d1a12a30299bf2993ed0cbd789260fdddb84ca18258e5d665.gif" alt="KCSC image">：면적 $`A`$의 중심높이 $`h`$에서의 설계속도압 (N/m2)(5.5에 따른다)
 
 <img src="../../assets/de4492c4292e06c6fbde2932b45760c70e7b151aa9f80e820b23454b5d6c59d2.gif" alt="KCSC image">：풍방향가스트영향계수 (5.6.1에 따른다)
 
 $`C_D`$：풍력계수 (표 5.7-10~표 5.7-13에 따른다)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> ：풍향에 수직인 수압면적 (m2)
+$`A`$ ：풍향에 수직인 수압면적 (m2)
 
 #### 5.12.7 설계용 최소풍하중
 
-(1) 기타구조물(개방형간판, 래티스구조물, 굴뚝, 탱크)에 대한 설계용 최소풍하중은 650 N/m2 ×<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> 이상이어야 한다. 여기서, <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">는 유효수압면적이다.
+(1) 기타구조물(개방형간판, 래티스구조물, 굴뚝, 탱크)에 대한 설계용 최소풍하중은 650 N/m2 ×$`A`$ 이상이어야 한다. 여기서, $`A`$는 유효수압면적이다.
 
 ### 5.13 풍하중의 조합
 
@@ -2710,7 +2710,7 @@ $`H`$： 건축구조물의 기준높이 (m) (5.1.2(6)에 따른다)
 
 <img src="../../assets/f9dd3fdb444aa7044398e27734afbc8abf73f932cbec13b04ca5a3ab8ca21ca2.gif" alt="KCSC image">：풍력계수 (표 5.15-1에 따른다.)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> ：유효수압면적 (m2)
+$`A`$ ：유효수압면적 (m2)
 
 단, 주골조설계용 풍압(벽면에 수직으로 작용하는 외압)에 해당하는 <img src="../../assets/b5747a1322b20e142a1f37721d4e8ef5f1de95eb37fd1e0f0c81dd6fc7eef2b5.gif" alt="KCSC image">는 675 N/m2보다 작지 않아야 한다.
 

@@ -634,7 +634,7 @@ captured_blocks_sha256: "0d0961cd410de716e64f96af2674c024218f4bab34533ac6d747ec2
 
 여기서,  <img src="../../assets/1435da75f54115b003a103e7292d5f2e3d036791fa9988c182b771119d7e5781.gif" alt="KCSC image">：부재의 총단면적, mm2
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">：강재의 항복강도, MPa
+$`F_x`$：강재의 항복강도, MPa
 
 <img src="../../assets/30f0206205f81c527d82dd67f962667c288ecce67d0bf84a5e08eab60187bfd1.gif" alt="KCSC image">：압축저항계수(＝0.90)
 
@@ -658,7 +658,7 @@ $$
 
 여기서,  <img src="../../assets/cf3c8c608b278c220af5575eea9990780728f1417f77fffc6981e89b7d9dcf94.gif" alt="KCSC image">：강재의 탄성계수(＝200,000MPa)
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> ：사용되는 강재의 항복강도, MPa
+$`F_x`$ ：사용되는 강재의 항복강도, MPa
 
 <img src="../../assets/bb119476e2994bbbc8270c6beb7b04a2dec725f8d02880c1daac75e1b576abfa.gif" alt="KCSC image"> ：KDS 14 31 10 표 4.3-2에 규정된 값, mm
 

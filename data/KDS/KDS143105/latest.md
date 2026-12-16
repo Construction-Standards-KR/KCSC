@@ -328,7 +328,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 서브머지드아크용접: 두 모재의 접합부에 입상의 용제, 즉 플럭스를 놓고 그 플럭스 속에서 용접봉과 모재 사이에 아크를 발생시켜 그 열로 용접하는 방법
 
-● 설계강도: 공칭강도와 저항계수의 곱, <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">(design strength)
+● 설계강도: 공칭강도와 저항계수의 곱, $`\phi R_n`$(design strength)
 
 ● 설계경간: 바닥판에 대해서 주축방향에 있는 인접한 지지부재들 사이의 중심과 중심거리(design span)
 
@@ -406,7 +406,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 아크용접: 모재와 전극 또는 2개의 전극 간에 생기는 아크열을 이용하는 용접법
 
-● 안전계수: 공칭강도와 실제강도 사이의 오차, 공칭하중과 실제하중 사이의 오차, 하중을 하중효과로 변환하는 해석과정의 불확실성, 또는 파괴모드 및 파괴결과에 따른 위험도를 반영하기 위한 계수, <img src="../../assets/9405124bbbabea84198fe0282e543469c9bdc5f877ecaa7090a73b98fc9072ba.gif" alt="KCSC image">(safety factor)
+● 안전계수: 공칭강도와 실제강도 사이의 오차, 공칭하중과 실제하중 사이의 오차, 하중을 하중효과로 변환하는 해석과정의 불확실성, 또는 파괴모드 및 파괴결과에 따른 위험도를 반영하기 위한 계수, $`\Omega`$(safety factor)
 
 ● 안정성: 구조부재, 골조 또는 구조체가 하중의 작은 변화 또는 기학적인 변화에도 큰 변위를 발생하지 않고 안정한 평형상태에 있는 경우
 
@@ -448,9 +448,9 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 열절단: 가스, 플라즈마 및 레이저를 이용한 절단(thermally cut)
 
-● 예상인장강도: 공칭인장강도 <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">에 <img src="../../assets/07216bcfc1c6694916f6c647a6fcb53be5ac34e797a4b06a923011c54ce62a70.gif" alt="KCSC image">를 곱하여 산정되는 부재의 인장강도(expected  tensile strength)
+● 예상인장강도: 공칭인장강도 $`F_u`$에 $`R_i`$를 곱하여 산정되는 부재의 인장강도(expected  tensile strength)
 
-● 예상항복강도: 공칭항복강도 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에 <img src="../../assets/8b355f33f9935aa02c9043591c5e3f0aab81f1156cef3543f8143c6271841f1e.gif" alt="KCSC image">를 곱하여 산정되는 부재의 항복강도(expected yield    strength)
+● 예상항복강도: 공칭항복강도 $`F_x`$에 $`R_x`$를 곱하여 산정되는 부재의 항복강도(expected yield    strength)
 
 ● 예열: 균열발생이나 열영향부의 경화를 막기 위해서 용접 또는 가스절단하기 전에 모재에 미리 열을 가하는 것
 
@@ -492,7 +492,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 유효순단면: 전단지체의 영향을 고려하여 보정된 순단면적(effective net area)
 
-● 유효길이: 압축재 좌굴공식에 사용되는 등가좌굴길이 <img src="../../assets/d195a94fb621a45a3f27769569b9206e727aa8e35f651e51bb19dc60463be952.gif" alt="KCSC image">로서 분기좌굴해석으로부터 결정(effective length)
+● 유효길이: 압축재 좌굴공식에 사용되는 등가좌굴길이 $`KL`$로서 분기좌굴해석으로부터 결정(effective length)
 
 ● 유효길이계수: 유효좌굴길이와 부재의 비지지길이의 비, $`K'`$(effective length  factor)
 
@@ -608,7 +608,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 중심가새골조: 부재에 주로 축력이 작용하는 가새골조. 동심가새골조라고도 함.
 
-● 증폭지진하중: 지진하중의 수평성분 <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">에 시스템초과강도계수 <img src="../../assets/bb13bf9d9ac35164c282feb75e6b716de85aca8246c6bb12d70eb3452a8dfede.gif" alt="KCSC image">를 곱한 것(amplified    seismic load)
+● 증폭지진하중: 지진하중의 수평성분 $`E`$에 시스템초과강도계수 $`\Omega_0`$를 곱한 것(amplified    seismic load)
 
 ● 지강관: 강관접합에서 주강관 또는 주요부재에 붙어있는 부재(branch member)
 
@@ -632,7 +632,7 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ● 차륜하중: 규정된 설계축하중의 1/2
 
-● 초과강도계수: 증폭지진하중을 산정할 경우 사용되는 계수, <img src="../../assets/bb13bf9d9ac35164c282feb75e6b716de85aca8246c6bb12d70eb3452a8dfede.gif" alt="KCSC image">(overstrength factor)
+● 초과강도계수: 증폭지진하중을 산정할 경우 사용되는 계수, $`\Omega_0`$(overstrength factor)
 
 ● 최소기대사용온도: 100년의 평균재현기간을 기준으로 1시간 평균최저온도(lowest  anticipated service temperature)
 
@@ -816,17 +816,17 @@ captured_blocks_sha256: "aef2d0bdd04735ac071664f6e93baa47bb03c7fc3afd73b33b50441
 
 ### 1.5 기호의 정의
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">    :       단면적(㎟); 피로상세범주; 지간계수; 리브 웨브의 간격 중에서 큰 것(mm)
+$`A`$    :       단면적(㎟); 피로상세범주; 지간계수; 리브 웨브의 간격 중에서 큰 것(mm)
 
-<img src="../../assets/5b3de6453fceb1eb7b290ab6abde6644ab80368df4744e1b276fae587b0299a7.gif" alt="KCSC image">   :       콘크리트의 재하면적(㎟)
+$`A_b`$   :       콘크리트의 재하면적(㎟)
 
 $`A_b`$   :       볼트의 공칭단면적; 핀 플레이트의 지압면적; 수평경계요소의 단면적(㎟)
 
-<img src="../../assets/a7c4723e9df3c4a06b47f92af6191c8994dec0deec9197bcb45033bdc62d0b72.gif" alt="KCSC image">   :       겹치는 지강관의 단면적(㎟)
+$`A_{bi}`$   :       겹치는 지강관의 단면적(㎟)
 
-<img src="../../assets/5a6bdab9de74b7efeb7a239bfaff49e5f5f0ed38e153f22ce400485df3be506a.gif" alt="KCSC image">  :       겹친 지강관의 단면적(㎟)
+$`A_{bj}`$  :       겹친 지강관의 단면적(㎟)
 
-<img src="../../assets/9763a4c3af782a81ca750964a9ded4ff861f17e2152b1ba21c5ec7a3c2f12734.gif" alt="KCSC image">  :       하부플랜지의 단면적 (㎟)
+$`A_{bot}`$  :       하부플랜지의 단면적 (㎟)
 
 $`A_c`$   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 내의 콘크리트 단면적; 수직경계요소의 단면적(㎟); 시공장비 축하중(kN)
 
@@ -972,7 +972,7 @@ $`D`$   :       원형 강관의 외경; 주강관의 외경; 부재의 외경; 
 
 <img src="../../assets/c9f4e0d15ff260e76cecaec06734fa7dc89c400c026155f1712c4411d9fb6bf2.gif" alt="KCSC image"> :       구조물의 모든 층에 대한 최대 $`L`$에 대한 $`D`$의 비
 
-<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">    :       강재의 탄성계수(MPa); 지진하중
+$`E`$    :       강재의 탄성계수(MPa); 지진하중
 
 $`E_c`$    :       콘크리트의 탄성계수(MPa)
 
@@ -1054,7 +1054,7 @@ $`F_a`$   :       축방향응력 (MPa)
 
 <img src="../../assets/a6900be7593ff70350e67e5a9eeccf50231b4a2c477df12bfb366dde2d6bf9ea.gif" alt="KCSC image">   :       사용하중에 의한 이음점 플랜지의 설계응력(MPa)
 
-<img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">   :       강재의 최소인장강도; 풍하중을 제외한 설계하중에 의한 바닥플랜지의 휨응력; 스터 드연결재의 최소인장강도; 강관의 인장강도; 강관부재의 극한강도; 피접합재의 공칭 인장강도(MPa); 스터드 전단연결재의 설계기준 인장강도(MPa)
+$`F_u`$   :       강재의 최소인장강도; 풍하중을 제외한 설계하중에 의한 바닥플랜지의 휨응력; 스터 드연결재의 최소인장강도; 강관의 인장강도; 강관부재의 극한강도; 피접합재의 공칭 인장강도(MPa); 스터드 전단연결재의 설계기준 인장강도(MPa)
 
 <img src="../../assets/30da79ed2f42edb875e9a8a0b4a4df56aa8f9d9f539c1ec7c2131e174f7adcfb.gif" alt="KCSC image">  :       볼트의 최소인장강도(MPa)
 
@@ -1062,7 +1062,7 @@ $`F_a`$   :       축방향응력 (MPa)
 
 <img src="../../assets/551c1a13813f8ba9c5f947a0f61632777302462ea98c4fe3f325d49e43b2989a.gif" alt="KCSC image">   :       용접 모재의 인장강도; 풍하중에 의한 플랜지 연단의 휨응력(MPa)
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">   :       핀의 항복강도; 강재의 항복강도; 강재의 설계기준 항복강도; 강관의 항복강도; 기둥 웨브의 명시된 최소항복응력; 주강관의 항복강도(MPa)
+$`F_x`$   :       핀의 항복강도; 강재의 항복강도; 강재의 설계기준 항복강도; 강관의 항복강도; 기둥 웨브의 명시된 최소항복응력; 주강관의 항복강도(MPa)
 
 <img src="../../assets/8569b3c97d7eeefb9ba519c66936720e6884b24c5b962d5a3ac0050bcead8083.gif" alt="KCSC image">   :       바닥플랜지의 최소항복강도; 지강관의 항복강도(MPa)
 
@@ -1450,7 +1450,7 @@ $`R`$    :       소성회전, 전단 상관계수; 응답수정계수; 파형�
 
 <img src="../../assets/5fd82131d1d48c2c27ead99572684ac66dfc63a48950ef3f42aebd37dabafa5c.gif" alt="KCSC image"> :       지압보강재의 설계지압강도 (N)
 
-<img src="../../assets/07216bcfc1c6694916f6c647a6fcb53be5ac34e797a4b06a923011c54ce62a70.gif" alt="KCSC image">    :       예상인장강도 대 최소인장강도의 비
+$`R_i`$    :       예상인장강도 대 최소인장강도의 비
 
 <img src="../../assets/5aeab0c6e88594ec9687b71c379405e23061e66d20c0497de0787f54f3ffcd7b.gif" alt="KCSC image">   :       지간 및 토피고에 따른 하중감소계수
 
@@ -1458,7 +1458,7 @@ $`R`$    :       소성회전, 전단 상관계수; 응답수정계수; 파형�
 
 <img src="../../assets/3dbc4ee1259cb7b99feb6938e9fb338171c92df1f2e0540624fb814ca67bfd5d.gif" alt="KCSC image">   :       패널존의 공칭전단강도(N)
 
-<img src="../../assets/8b355f33f9935aa02c9043591c5e3f0aab81f1156cef3543f8143c6271841f1e.gif" alt="KCSC image">    :       예상항복강도 대 최소항복강도의 비
+$`R_x`$    :       예상항복강도 대 최소항복강도의 비
 
 $`S`$    :       탄성단면계수(mm3); 유효경간길이(mm); 병렬구조물의 인접구조물 간 최소거리 (m)
 
@@ -1808,7 +1808,7 @@ $`\hat{z}`$    :       주축휨을 나타내는 아래첨자
 
 <img src="../../assets/93e140705ae912a80dc06cf4009ae0167c04f6a6de6277ce3c480f415eb4e655.gif" alt="KCSC image"> :       중력기둥하중을 포함한 중력하중의 합
 
-<img src="../../assets/bb13bf9d9ac35164c282feb75e6b716de85aca8246c6bb12d70eb3452a8dfede.gif" alt="KCSC image">   :       시스템 초과강도계수
+$`\Omega_0`$   :       시스템 초과강도계수
 
 $`\alpha`$    :       선팽창계수; 분리비율(separation ratio); 플랜지 이음판 설계 시 적용되는 계수
 
@@ -2130,7 +2130,7 @@ $`\gamma_1`$ :  하중계수
 
 #### 3.4.1 강재의 강도
 
-(1) 표 3.1-1에  나타낸  구조용  강재의  항복강도 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> 및 인장강도 <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">는  표 3.4-1~표 3.4-3에  나타낸 값으로  한다. 다만,  표 3.4-1~표 3.4-3에 항복강도 및 인장강도가 정의 되지 않은 강재는 표 3.1-1의 관련 KS표준에 명시된 재료의 강도값을 사용한다.
+(1) 표 3.1-1에  나타낸  구조용  강재의  항복강도 $`F_x`$ 및 인장강도 $`F_u`$는  표 3.4-1~표 3.4-3에  나타낸 값으로  한다. 다만,  표 3.4-1~표 3.4-3에 항복강도 및 인장강도가 정의 되지 않은 강재는 표 3.1-1의 관련 KS표준에 명시된 재료의 강도값을 사용한다.
 
 <table><caption>표 3.4-1 주요 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SM275 SMA2751) </td> <td> SS315 </td> <td> SM355 SMA3551) </td> <td> SS410 </td> <td> SM420 </td> <td> SS450 </td> <td> SM4602) SMA4603) </td> <td> SS550 </td></tr><tr> <td rowspan="5"> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 275 </td> <td> 315 </td> <td> 355 </td> <td> 410 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 265 </td> <td> 305 </td> <td> 345 </td> <td> 400 </td> <td> 410 </td> <td> 440 </td> <td> 450 </td> <td> 540 </td></tr><tr> <td> 40mm 초과 75mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 255 </td> <td> 295 </td> <td> 335 </td> <td> - </td> <td> 400 </td> <td> - </td> <td> 430 </td> <td> - </td></tr><tr> <td> 75mm 초과 100mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 245 </td> <td> 295 </td> <td> 325 </td> <td> - </td> <td> 390 </td> <td> - </td> <td> 420 </td> <td> - </td></tr><tr> <td> 100mm 초과 </td> <td> 195 </td> <td> 235 </td> <td> 235 </td> <td> 275 </td> <td> 305 </td> <td> - </td> <td> 380 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> </td> <td>   </td> <td> 330 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td> <td> 540 </td> <td> 520 </td> <td> 590 </td> <td> 570 </td> <td> 690 </td></tr><tr> <td colspan="12"> 주1) SMA275CW,CP, SMA355CW, CP 적용두께 100mm 이하 주2) SM460B, C는 주문자 제조자 협정에 따라 150mm 이하  강판 제조 가능 주3) SMA460W, P 적용두께는 100mm 이하 </td></tr></tbody></table>
 
@@ -2144,7 +2144,7 @@ $`\gamma_1`$ :  하중계수
 
 <table><caption>표 3.4-3 경량 및 기타 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강재  기호     강도 </td> <td> SWH275  SSC275 SHP2751)  </td> <td> SWH355 SHP3551) </td> <td> SWH420 </td> <td> SHP4501) </td> <td> SWH460 </td> <td> SPY3452)  </td> <td> SPY380M </td> <td> SPY450 </td> <td> SY300 </td> <td> SY400 </td> <td> SPA3)  </td></tr><tr> <td> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 345 </td> <td> 380 </td> <td> 450 </td> <td> 300 </td> <td> 400 </td> <td> 355 </td></tr><tr> <td> <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 550 </td> <td> 570 </td> <td> 450 </td> <td> 500 </td> <td> 550 </td> <td> 500 </td> <td> 550 </td> <td> 4904) </td></tr><tr> <td colspan="12"> 주1) 16mm 이상의 SHP 강의 항복강도(<img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">)는 각각 265, 345, 440MPa 주2) SPY345M의 인장강도(<img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image">)는 485MPa 이상  주3) SPA -H 적용두께는 16mm 이하 열간압연 강판, 강대 및 형강, SPA-C 적용두께는 0.6mm 이상, 2.3mm 이하 냉간압연 강판 및 강대 주4)  두께 3mm 미만 SPA-H  강판 및 강대의 인장강도는 주문자 제조자 협정에 따라 510 MPa 이상 적용가능 </td></tr></tbody></table>
 
-(2) 표 3.1-2에 나타낸 표면처리제품, 단조품, 선재 및 선재2차제품의 항복강도 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> 및 인장강도 <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">는 해당 KS 표준에 명시된 재료의 강도 값을 사용한다. 특히, 단조품의 경우 해당 KS 표준에서 명시하고 있는 열처리 조건에 따른 재료의 강도 값을 사용해야 한다.
+(2) 표 3.1-2에 나타낸 표면처리제품, 단조품, 선재 및 선재2차제품의 항복강도 $`F_x`$ 및 인장강도 $`F_u`$는 해당 KS 표준에 명시된 재료의 강도 값을 사용한다. 특히, 단조품의 경우 해당 KS 표준에서 명시하고 있는 열처리 조건에 따른 재료의 강도 값을 사용해야 한다.
 
 #### 3.4.2 접합재료의 강도
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{array}{l} \\bar{Y} = (\\frac{t_t}{2}) \\left[ \\frac{P_w + P_c - P_{rt} - P_{rb}}{P_t} + 1 \\right] \\\\ M_p = \\frac{P_t}{2t_t} \\left[ \\bar{Y}^2 + (t_t - \\bar{Y})^2 \\right] + \\\\ \\left[ P_{rt} d_{rt} + P_{rb} d_{rb} + P_w d_w + P_c d_c \\right] \\end{array}"
+}

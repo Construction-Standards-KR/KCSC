@@ -1214,7 +1214,7 @@ $`T_1`$ : 외측조의 유기물 온도 (℃)
 
 <img src="../../assets/052283c2adfc38fb3d670a64a0940ff17187e8fd7dafad2169e3c7041c964acc.gif" alt="KCSC image"> : 열교환기에서 외계로 방사되는 열량(kcal/hr)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 열교환기의 방열면적(m2)
+$`A`$ : 열교환기의 방열면적(m2)
 
 $`K'`$ : 열교환기의 총열전달계수 (kcal/(m2·℃·hr))
 

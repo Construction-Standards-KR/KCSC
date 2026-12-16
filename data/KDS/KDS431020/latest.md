@@ -78,7 +78,7 @@ captured_blocks_sha256: "2d5cb49e74b33149ccd78ece70dc4aa081a02636d1c04975dd42eaa
 
 ④ 풍하중($`W`$)
 
-⑤ 지진하중(<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)
+⑤ 지진하중($`E`$)
 
 #### 1.6.3 하중조합
 

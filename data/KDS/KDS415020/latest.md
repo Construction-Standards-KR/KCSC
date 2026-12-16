@@ -90,7 +90,7 @@ $$
 
 $`P`$ : 총집충하중
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 단면적
+$`A`$ : 단면적
 
 <img src="../../assets/55e9fb15a0783aefe8244c5aece49036fc5e38032c8937c04365835d38d86024.gif" alt="KCSC image"> : 섬유방향의 설계 허용인장응력
 
@@ -124,7 +124,7 @@ $$
 
 $`P`$ : 총집충하중
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 단면적
+$`A`$ : 단면적
 
 <img src="../../assets/dd148d93f0c189e6dd75e7466c9abe674599ed0ff2d11fb6c98eb3e0cf4cdd17.gif" alt="KCSC image"> : 섬유방향의 설계 허용압축응력
 
@@ -720,11 +720,11 @@ $$
 \Delta = \frac{0\cdot 052 v L^3}{E A b} + \frac{v L}{4 G_t} + 0\cdot 000614 L e_n + \frac{\Sigma (\Delta_c X_c)}{2 b} \tag{4.7-1}
 $$
 
-여기서, <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> :현재의 단면적
+여기서, $`A`$ :현재의 단면적
 
 $`b`$ : 수평격막의 너비
 
-<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> : 현재의 탄성계수
+$`E`$ : 현재의 탄성계수
 
 <img src="../../assets/5b30b87af3fa7b8f7e882eac93cc7b975c3e860361746acf4b10fcf7adb227b7.gif" alt="KCSC image"> :못의 변형 (표 4.7-2 참조)
 

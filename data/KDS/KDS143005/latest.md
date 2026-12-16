@@ -304,7 +304,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ### 1.5 기호의 정의
 
-● <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">         :       단면적(mm2)
+● $`A`$         :       단면적(mm2)
 
 ● $`A_b`$         :       볼트의 공칭단면적(mm2)
 
@@ -352,7 +352,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ●         :       고정하중; 원형 강관의 외경 (mm)
 
-● <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">          :       지진하중
+● $`E`$          :       지진하중
 
 ● $`E_s`$        :       강재의 탄성계수(MPa)
 
@@ -372,11 +372,11 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image">        :       인장부재의 기본허용응력 (MPa) 또는 고장력볼트의 허용인장응력 (MPa)
 
-● <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">         :       강재의 최소인장강도 또는 스터드 전단연결재의 인장강도 (MPa)
+● $`F_u`$         :       강재의 최소인장강도 또는 스터드 전단연결재의 인장강도 (MPa)
 
 ● $`F_v`$         :       허용전단응력(MPa)
 
-● <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">        :       강재의 항복강도 (MPa)
+● $`F_x`$        :       강재의 항복강도 (MPa)
 
 ● <img src="../../assets/8569b3c97d7eeefb9ba519c66936720e6884b24c5b962d5a3ac0050bcead8083.gif" alt="KCSC image">       :       지강관의 항복강도(MPa)
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_t + P_w + P_o + P_{rb} \\ge \\left( \\frac{c_{rt}}{t_s} \\right) P_s + P_{rt}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\overline{Y} = (t_s) \\left[ \\frac{P_{rb} + P_o + P_w + P_t - P_{rt}}{P_s} \\right] \\\\ M_o = \\left( \\frac{\\overline{Y}^2 P_s}{2 t_s} \\right) + \\\\ \\left[ P_{rt} d_{rt} + P_{rb} d_{rb} + P_o d_o + P_w d_w + P_t d_t \\right]"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\overline{Y} = (\\frac{D}{2}) \\left[ \\frac{P_t - P_o - P_s - P_{rt} - P_{rb}}{P_v} + 1 \\right] \\\\ M_c = \\frac{P_v}{2D} \\left[ \\overline{Y}^2 + (D - \\overline{Y})^2 \\right] + \\\\ \\left[ P_s d_s + P_{ct} d_{ct} + P_{cb} d_{cb} + P_o d_o + P_t d_t \\right]"
+}

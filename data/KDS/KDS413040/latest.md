@@ -92,7 +92,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● 단면2차모멘트 : 단면 내의 미소면적 <img src="../../assets/ffbacbc218c54ee0f74d16c0914bdd37590ed61be23723e7572f0a0b39e50d68.gif" alt="KCSC image">와 소정의 축까지의 거리 <img src="../../assets/bc8707588f3f6cf031d95f8440cf6cbb01630c3ce3f21a4ecb2c9753e6716b4b.gif" alt="KCSC image">의 2승의 곱을 전단면 걸쳐서 적분하는 것을 그 축에 관한 단면2차모멘트라 한다. <img src="../../assets/c97a9db27568329c81af1aed4de9973d31600f04207a216ffca1f4d977bcb34c.gif" alt="KCSC image">
 
-● 단면2차반경 : 단면의 도심을 통과하는 축에 관한 단면2차모멘트 $`I`$를 단면적 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">로 나눈 것의 제곱근을 말한다. <img src="../../assets/66ea086346b65d865ab2ad97b19b9b7c6196e4608f868b8dd85ba51c35aa4190.gif" alt="KCSC image">
+● 단면2차반경 : 단면의 도심을 통과하는 축에 관한 단면2차모멘트 $`I`$를 단면적 $`A`$로 나눈 것의 제곱근을 말한다. <img src="../../assets/66ea086346b65d865ab2ad97b19b9b7c6196e4608f868b8dd85ba51c35aa4190.gif" alt="KCSC image">
 
 ● 단면계수 : 단면 도심을 통과하는 축에 관한 단면2차모멘트를 $`I`$, 그 축에서 가장 먼 인장측 또는 압축측의 점까지의 거리를 <img src="../../assets/1bd86004bce21db4e6047e217fb0a1fee9be32a7a2a48d16a4e429b4e462dbaa.gif" alt="KCSC image">라 하면, 다음의 식 <img src="../../assets/c1c3d8fea5e1fbfc2d3b8c8c0be22eae2d684dd9caa5205c3f9222987095f64d.gif" alt="KCSC image">를 각각 인장측단면계수, 압축측단면계수라 한다. <img src="../../assets/360f053dd708034590e5943bb4be805e0ef3e9f8ca8943c6bea0b9a05cc710a4.gif" alt="KCSC image">, <img src="../../assets/d6043520a01da13cf0c922638f584f793bee28058d001454bba4a6f1e226351c.gif" alt="KCSC image">
 
@@ -110,7 +110,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● 사용한계상태 : 구조물의 외형, 유지 및 관리, 내구성, 사용자의 안락감 또는 기계류의 정상적인 기능 등을 유지하기 위한 구조물의 능력에 영향을 미치는 한계상태.
 
-● 설계강도 : 공칭강도와 저항계수의 곱, <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">
+● 설계강도 : 공칭강도와 저항계수의 곱, $`\phi R_n`$
 
 ● 설계유효폭 : 설계 시 요소의 평판폭이 감소된 경우, 감소된 설계폭을 유효폭 또는 설계유효폭이라 한다.
 
@@ -178,7 +178,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ### 1.5 기호의 정의
 
-● <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 부재의 총단면적, mm2
+● $`A`$ : 부재의 총단면적, mm2
 
 ● $`A_b`$ : 볼트의 공칭단면적, mm2
 
@@ -232,7 +232,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`D`$ : 전단스티프너계수
 
-● <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> : 지진하중, N
+● $`E`$ : 지진하중, N
 
 ● <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image"> : 초기탄성계수, MPa
 
@@ -272,13 +272,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/b54479ba120523c054df80bd8d01ea4f3b98bf65e1e90effb58c10d8119bf5d5.gif" alt="KCSC image"> : 순단면의 공칭인장응력, MPa
 
-● <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> : 축방향 인장강도, MPa
+● $`F_u`$ : 축방향 인장강도, MPa
 
 ● <img src="../../assets/6401d94710ea9340d717b460b0af55ac0ed0ca3d2f867c9946d10b81851a981c.gif" alt="KCSC image"> : 열처리된 모재의 축방향 인장강도, MPa
 
 ● <img src="../../assets/718efc109f36a72a0580bd13c9dffbac65293e7fa0769d992f6bb4eed2a1a206.gif" alt="KCSC image"> : 용접봉 등급의 강도수준, MPa
 
-● <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 설계에 사용되는 설계항복강도, 1.5.4.2의 냉강성형에 따른 증가된 강도를 초과하지 않아야 한다,  MPa
+● $`F_x`$ : 설계에 사용되는 설계항복강도, 1.5.4.2의 냉강성형에 따른 증가된 강도를 초과하지 않아야 한다,  MPa
 
 ● <img src="../../assets/bd3d00ba4551a8338f7726aa3f70032c85dde7e8f62222ae8eeb6ecb32aaafa3.gif" alt="KCSC image"> : 압축항복강도, MPa
 
@@ -288,7 +288,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/f996dcd5774b47f51b098119dfccce4b250ef13420fdfda0ee56faac76ad9c5e.gif" alt="KCSC image"> : 전단항복강도, MPa
 
-● <img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브의 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">와 스티프너의 항복강도, <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image"> 중 작은 값, MPa
+● <img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브의 항복강도, $`F_x`$와 스티프너의 항복강도, <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image"> 중 작은 값, MPa
 
 ● <img src="../../assets/1b75b92c866d2374e4c312e72df96ca506110bb4387ed11f7fc0283576cc25a5.gif" alt="KCSC image"> : 초기전단탄성계수, MPa
 
@@ -622,7 +622,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 여기서,
 
-<table><tbody><tr> <td> <code>D</code> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <code>L_r</code> </td> <td> = 지붕활하중 </td></tr><tr> <td> <code>S</code> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image"> </td> <td> = 지진하중 </td></tr><tr> <td> <code>T</code> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <code>R</code> </td> <td> = 강우하중 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>D</code> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <code>L_r</code> </td> <td> = 지붕활하중 </td></tr><tr> <td> <code>S</code> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <code>E</code> </td> <td> = 지진하중 </td></tr><tr> <td> <code>T</code> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <code>R</code> </td> <td> = 강우하중 </td></tr></tbody></table>
 
 (4) 주차장과 공공집회 장소를 제외하고 기본등분포활하중이 5 <img src="../../assets/f59862a2da3f5a3fd739221a38d68f2905a2e0cf394d8b005ed26db8543873e8.gif" alt="KCSC image"> 이하인 용도에 대해서는 (3)항의 하중조합 ③, ④ 및 ⑤에서 활하중에 대한 하중계수를 0.5로 조정할 수 있다.
 
@@ -654,7 +654,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 (2) 강도설계는 각 구조요소나 구조체의 공칭강도에 저항계수를 곱하여 산정한 설계강도가 소요강도보다 크도록 설계하여야 한다.
 
-(3) 설계강도는 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">이다. 여기서, $`\hat{\phi}`$는 저항계수이고, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 4.3의 접합, 4.4의 인장재, 4.5의 압축재, 4.6의 휨재, 4.7의 조합력을 받는 부재, 4.8의 조립부재 및 가새부재에 대한 설계식에 따라 산정한 공칭강도이다. 구조부재와 접합부는 적절한 구조적 안전성을 확보하여야 한다.
+(3) 설계강도는 $`\phi R_n`$이다. 여기서, $`\hat{\phi}`$는 저항계수이고, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 4.3의 접합, 4.4의 인장재, 4.5의 압축재, 4.6의 휨재, 4.7의 조합력을 받는 부재, 4.8의 조립부재 및 가새부재에 대한 설계식에 따라 산정한 공칭강도이다. 구조부재와 접합부는 적절한 구조적 안전성을 확보하여야 한다.
 
 (4) 저항계수는 구조부재와 접합부의 한계상태에 따라 각각의 절에 규정된 값을 사용하여야 한다.
 
@@ -816,7 +816,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 #### 3.4.1 항복강도
 
-(1) 설계 시에 사용하는 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">는 3.5.1에 명시된 최소항복강도, 4.8 스테인리스강 시험에 의해 결정된 강도 또는 3.4.2 냉간성형에 의해 증가된 강도를 초과할 수 없다.
+(1) 설계 시에 사용하는 항복강도, $`F_x`$는 3.5.1에 명시된 최소항복강도, 4.8 스테인리스강 시험에 의해 결정된 강도 또는 3.4.2 냉간성형에 의해 증가된 강도를 초과할 수 없다.
 
 #### 3.4.2 냉간성형에 따른 강도증가
 
@@ -862,15 +862,15 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 (1) 3.2.1의 냉간성형 구조용 스테인리스강의 강판 및 강대, ㄱ형강, ㄷ형강, 립ㄷ형강, 모자형강, 봉강, 강관과 볼트의 항복강도 및 인장강도는 KS에 규정된 값을 기초로 하며 표 3.5-1~표 3.5-6에 나타낸 값으로 한다.
 
-<table><caption>표 3.5-1 냉간성형 스테인리스강 강판 및 강대의 재료강도(KS D 3698), (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> </td> <td> 최소인장강도, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS439 </td> <td> 175 </td> <td> 360 </td></tr><tr> <td> STS430J1L </td> <td> 205 </td> <td> 390 </td></tr><tr> <td> STS445NF </td> <td> 245 </td> <td> 410 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329LD </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329FLD </td> <td> 450 </td> <td> 620 </td></tr></tbody></table>
+<table><caption>표 3.5-1 냉간성형 스테인리스강 강판 및 강대의 재료강도(KS D 3698), (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <code>F_x</code> </td> <td> 최소인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS439 </td> <td> 175 </td> <td> 360 </td></tr><tr> <td> STS430J1L </td> <td> 205 </td> <td> 390 </td></tr><tr> <td> STS445NF </td> <td> 245 </td> <td> 410 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329LD </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329FLD </td> <td> 450 </td> <td> 620 </td></tr></tbody></table>
 
-<table><caption>표 3.5-2 냉간성형 스테인리스강 형강의 재료강도(KS D 3690) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> </td> <td> 최소인장강도, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304  </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS304N2 </td> <td> 345 </td> <td> 690 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS444 </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+<table><caption>표 3.5-2 냉간성형 스테인리스강 형강의 재료강도(KS D 3690) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <code>F_x</code> </td> <td> 최소인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304  </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS304N2 </td> <td> 345 </td> <td> 690 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS444 </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
 
-<table><caption>표 3.5-3 냉간가공 스테인리스 강봉 (스테인리스 강봉)의 재료강도(KS D 3692) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> </td> <td> 인장강도, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="4"> 오스테나이트계 </td> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr></tbody></table>
+<table><caption>표 3.5-3 냉간가공 스테인리스 강봉 (스테인리스 강봉)의 재료강도(KS D 3692) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="4"> 오스테나이트계 </td> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr></tbody></table>
 
-<table><caption>표 3.5-4 기계구조용 스테인리스강 강관의 재료강도(KS D 3536) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> </td> <td> 인장강도, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TKA STS304 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TKA STS316 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD TKA STS329FLD TKA </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 TKA STS430 TKC </td> <td> 245 </td> <td> 410 </td></tr><tr> <td> STS439 TKC </td> <td> 205 </td> <td> 410 </td></tr></tbody></table>
+<table><caption>표 3.5-4 기계구조용 스테인리스강 강관의 재료강도(KS D 3536) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TKA STS304 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TKA STS316 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD TKA STS329FLD TKA </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 TKA STS430 TKC </td> <td> 245 </td> <td> 410 </td></tr><tr> <td> STS439 TKC </td> <td> 205 </td> <td> 410 </td></tr></tbody></table>
 
-<table><caption>표 3.5-5 배관용 스테인리스 강관의 재료강도(KS D 3576) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> </td> <td> 인장강도, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD J3LTP STS329FLD LDTP </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> 페라이트계 </td> <td> STS430 TP </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+<table><caption>표 3.5-5 배관용 스테인리스 강관의 재료강도(KS D 3576) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD J3LTP STS329FLD LDTP </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> 페라이트계 </td> <td> STS430 TP </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
 
 <table><caption>표 3.5-6 스테인리스강 볼트, 스크류 및 스터드의 재료강도(KS B 0241)</caption><tbody><tr> <td> 스테인리스강 강재 종별 </td> <td> 등급 </td> <td> 강도구분 </td> <td> 나사지름범위 </td> <td> 인장강도 (MPa) </td> <td> 0.2% 영구변형시 응력 (MPa) </td> <td> 파단후 신장,  (mm) </td></tr><tr> <td rowspan="3"> 오스테나이트계 </td> <td rowspan="3"> A1, A2, A3, A4, A5 </td> <td> 50 </td> <td> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">M39 </td> <td> 500 </td> <td> 210 </td> <td> 0.6<code>d</code> </td></tr><tr> <td> 70 </td> <td> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">M24 </td> <td> 700 </td> <td> 450 </td> <td> 0.4<code>d</code> </td></tr><tr> <td> 80 </td> <td> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image">M24 </td> <td> 800 </td> <td> 600 </td> <td> 0.3<code>d</code> </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td rowspan="2"> F1 </td> <td> 45 </td> <td rowspan="2"> <img src="../../assets/48e39cac0917bf5e7a4cb4dfccd40cda315f1637db1aaaf27132d685609a36b5.gif" alt="KCSC image">24mm </td> <td> 450 </td> <td> 250 </td> <td> 0.2<code>d</code> </td></tr><tr> <td> 60 </td> <td> 600 </td> <td> 410 </td> <td> 0.2<code>d</code> </td></tr><tr> <td colspan="7">    * 오스테나이트계 강도구분 70과 80의 호칭 나사 지름이 24 mm를 초과하는 볼트의 기계적 성질은 사용자와 생산자간의 협약에 따르고 이 표에 따라 강도구분을 표시한다.   ** <code>d</code>는 호칭 나사지름  *** 너트는 볼트와 동일등급에 대해 동일 인장강도를 확보하여야 한다. **** 스테인리스강 평와셔는 KS B 1326에 따라 비커스 경도 HV 120 이상을 확보하여야 한다. </td></tr></tbody></table>
 
@@ -1456,7 +1456,7 @@ $$
 
 = <img src="../../assets/fe7267d336732d28a3d6579b3785ad8ba86c084befc5f9bc1cd4bbd4871b145a.gif" alt="KCSC image">(단부 지점 수직스티프너의 경우), mm2
 
-<img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> 또는 수직스티프너 항복강도, <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image"> 중 작은 값, MPa
+<img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브 항복강도, $`F_x`$ 또는 수직스티프너 항복강도, <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image"> 중 작은 값, MPa
 
 $`A_b`$ : <img src="../../assets/e0a72017778afadb1d10eae13d02016c76cfff53360ff746c0386c1a041e9dea.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
 
@@ -1552,7 +1552,7 @@ $`P_n`$ : 볼트 1개당 판의 종방향 공칭전단강도, N
 
 $`d`$ : 공칭 볼트 직경, mm
 
-<img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image"> : 길이방향으로 접합된 판의 설계기준인장강도, MPa
+$`F_u`$ : 길이방향으로 접합된 판의 설계기준인장강도, MPa
 
 (2) 추가적으로, 볼트구멍 중심사이의 최소거리(피치 또는 게이지)는 볼트머리, 와셔, 그리고 렌치를 위해 충분한 간격을 제공하여야 하고, 공칭볼트 직경 $`d`$의 3배 이상이어야 한다. 또한, 표준구멍 중심에서 접합판재의 연단 또는 타 경계까지의 거리는 <img src="../../assets/6e94b95347420a29fce02e577f2c0b1dcffc9c9de2ed7217e93ca6a4f588a9b7.gif" alt="KCSC image"> 이상이어야 한다.
 
@@ -1586,7 +1586,7 @@ $$
 
 여기서, $`r`$ : 대상 단면에서 볼트에 의해 전달되는 힘을 단면에 있는 부재의 인장력으로 나눈 값(즉, 볼트배치가 하중방향으로 1행인 경우 $`r`$=1, 하중방향으로 2행인 경우 $`r`$=1/2, 3행인 경우 $`r`$=1/3 임). $`r`$이 0.2보다 작은 경우 0으로 간주한다.
 
-s  : 응력선에 수직인 볼트간 간격(게이지). 단일 볼트의 경우, s는 접합판재의 폭으로 한다. <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">= 4.2.2.1을 참조한다.
+s  : 응력선에 수직인 볼트간 간격(게이지). 단일 볼트의 경우, s는 접합판재의 폭으로 한다. <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, $`F_u`$= 4.2.2.1을 참조한다.
 
 또한, 설계인장강도는 다음 값을 초과하여서는 안된다.
 
@@ -1596,7 +1596,7 @@ $$
 P_n = F_y A_n \tag{4.2-5}
 $$
 
-여기서, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 피접합부의 인장상태 설계기준항복강도, MPa
+여기서, $`F_x`$ : 피접합부의 인장상태 설계기준항복강도, MPa
 
 ##### 4.2.2.3 피접합부 판재의 지압강도
 
@@ -1622,7 +1622,7 @@ $$
 F_p = 2.75 F_u \tag{4.2-8}
 $$
 
-여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, <img src="../../assets/5f9f63b05731009b4d641fe25a668b74e913169adc9275bc114d3244feda384d.gif" alt="KCSC image">= 4.2.2.1의 정의에 따른다.
+여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, $`F_u`$= 4.2.2.1의 정의에 따른다.
 
 ##### 4.2.2.4 스테인리스강 볼트의 전단과 인장강도
 
@@ -1786,7 +1786,7 @@ $$
 
 <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image"> : 인장순단면적, mm2
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 3.5.1의 항복강도, MPa
+$`F_x`$ : 3.5.1의 항복강도, MPa
 
 (2) 인장부재에서 연결부에 볼트접합이 적용되는 경우, 피접합부의 설계인장강도는 4.2.2.3에 의해 산정한다.
 
@@ -1822,7 +1822,7 @@ $`A_0`$ : <img src="../../assets/7d36c5f2079da5b417a4478adb3292af29c48a994cfadc0
 
 <img src="../../assets/0c61802d3cde6cc558dfe7ea6889e50ddc7201e6e3f62eca31f1eabaab1701a3.gif" alt="KCSC image"> : <img src="../../assets/a4dd065f03bb284321c0e0c89fa5cc6610b9ae7e0ac8b9c186d6901a2214dbab.gif" alt="KCSC image">           (4.4-5)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 전체 단면적, mm2
+$`A`$ : 전체 단면적, mm2
 
 <img src="../../assets/256cbf3f9f8048e76516f52be543f3f8ea7a9bfd5a79127d4bfb4f9023b89e9a.gif" alt="KCSC image"> : 좌굴응력에 상응하는 소성저감계수(<img src="../../assets/ec8f190208b889f30f5d2d157f78864770729d0ff45c5136e8c1f332ce9953b0.gif" alt="KCSC image">)
 
@@ -1842,7 +1842,7 @@ $$
 P_n = A f_b \tag{4.4-6}
 $$
 
-여기서, <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 전체단면적, mm2
+여기서, $`A`$ : 전체단면적, mm2
 
 $`f_b`$ : 다음 식에 의해 산정되는 허용압축응력, MPa
 
@@ -1972,7 +1972,7 @@ $$
 M_n = S_e F_y \tag{4.5-1}
 $$
 
-여기서, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 재료의 항복강도, MPa
+여기서, $`F_x`$ : 재료의 항복강도, MPa
 
 $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
@@ -1980,11 +1980,11 @@ $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 가. 부재가 뒤틀림, 횡좌굴, 비틀림좌굴 또는 비틀림-휨 좌굴을 받지 않을 때
 
-나. 냉간성형이 항복강도 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">를 산정하는데 영향을 미치지 않을 때
+나. 냉간성형이 항복강도 $`F_x`$를 산정하는데 영향을 미치지 않을 때
 
 다. 웨브의 압축부분 깊이와 웨브두께 비가 <img src="../../assets/a2c0a1abf0d507837fb951c1053e9131f5b2890bfe5efe434e2a15084ff2d645.gif" alt="KCSC image">을 초과하지 않을 때
 
-라. 전단력이 0.35<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">에 웨브면적($`h`$<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)을 곱한 값을 초과하지 않을 때
+라. 전단력이 0.35$`F_x`$에 웨브면적($`h`$<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)을 곱한 값을 초과하지 않을 때
 
 마. 웨브와 수직재사이 각이 30°를 초과하지 않을 때
 
@@ -2032,7 +2032,7 @@ $$
 
 여기서, <img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image"> : 전체 단면의 탄성단면계수(단면의 압축측 최외단의 전단면의 탄성단면계수), mm3
 
-$`f_b`$ : 다음 식으로 산정한 국부변형에 대한 허용압축응력은 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> 이하이어야 한다.
+$`f_b`$ : 다음 식으로 산정한 국부변형에 대한 허용압축응력은 $`F_x`$ 이하이어야 한다.
 
 가. 미소 국부변형이 허용되는 경우
 
@@ -2096,7 +2096,7 @@ $$
 M_n = K_c F_y S_f \tag{4.5-14}
 $$
 
-여기서, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 설계기준항복강도, MPa
+여기서, $`F_x`$ : 설계기준항복강도, MPa
 
 <img src="../../assets/afc02acfb3592b84da77721fbdb27ad952f7fce1bdbffeaa5ed95f485d808b89.gif" alt="KCSC image"> : 전체 단면의 탄성단면계수, mm3
 
@@ -2168,7 +2168,7 @@ $`L`$ : 부재의 비지지길이, mm
 
 <img src="../../assets/75eb75f4fab5d77bcd58adb5f0ed56d132c92effe7533b7e61185331c84ac088.gif" alt="KCSC image"> : <img src="../../assets/1769dfdbf05d1dc1dd02d85864f8fd80a3ee945def913f9b691c2269d6db6ea6.gif" alt="KCSC image">          (4.5-22)
 
-<img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 총단면적, mm2
+$`A`$ : 총단면적, mm2
 
 <img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image"> : 초기탄성계수, MPa
 
@@ -2350,7 +2350,7 @@ $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
 <img src="../../assets/9315ffcb76b1b18b6df8adcd0b66586728593a5947eb9370efb31378512cb23a.gif" alt="KCSC image"> : <img src="../../assets/d60d3be25c6a88ce520fc54a201b44188984ddbc3a69a5e2b778168cf0d210c8.gif" alt="KCSC image">                      (4.5-48)
 
-<img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> : 종방향 압축상태에서의 항복강도, MPa
+$`F_x`$ : 종방향 압축상태에서의 항복강도, MPa
 
 $`h`$ : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
 
@@ -2434,7 +2434,7 @@ $$
 
 $`P_n`$ : 4.4.2에 따라 산정된 공칭축강도, N
 
-<img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image"> : <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">과 <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image">가 동일하다는 조건하에 4.4.2에 따라 산정된 공칭축강도, N
+<img src="../../assets/4cf1ae1061ebca13240c649c31ca45f185dff9c255a3270e3938d4d24cdc3389.gif" alt="KCSC image"> : <img src="../../assets/dd619f140d73936a6da3938bf14d792f3c6b3f4c4d96086eabf985a1865158fd.gif" alt="KCSC image">과 $`F_x`$가 동일하다는 조건하에 4.4.2에 따라 산정된 공칭축강도, N
 
 <img src="../../assets/cb929e2c8477896c1613fe745ff904745c1f8b7d93cb15a3bfe1a2d4103a96a3.gif" alt="KCSC image">, <img src="../../assets/8603407aa4c77949949dee51ef196c7bf6dcfb062f9fb03eb376c0bfffe5fce0.gif" alt="KCSC image"> : 4.5에 따라 산정된 도심축에 대한 공칭휨강도 , N·mm
 
