@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{공시체의 밀도}(\\text{g}/\\text{cm}^3) = \\frac{\\text{건조공시체의 공기중 질량}(\\text{g})}{\\begin{pmatrix} \\text{공시체의 표면건조질량}(\\text{g}) \\\\ - \\text{공시체의 수중질량}(\\text{g}) \\end{pmatrix}} \\times 25^\\circ\\text{C } \\text{물의 밀도}(\\text{g}/\\text{cm}^3)"
+}

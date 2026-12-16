@@ -268,7 +268,9 @@ f : 노면과 타이어 간의 종방향미끄럼마찰계수(노면습윤상태
 
 가. 운전자가 앞쪽의 장애물을 발견하고 브레이크를 밟아 자동차를 정지시키려할 때 정지하는 거리는 그 도로의 종단경사에 따라 변화하게 된다. 즉, 제동거리가 오르막 경사구간에서는 감소하고 내리막 경사구간에서는 증가하게 되므로 종단경사 구간에서는 다음 식을 만족하는 정지시거를 확보하여야 한다.
 
-<img src="../../assets/d6c47055014acda3d122ceffd8ad670cce7a13e0096f4e9cd82f7cef6784d524.gif" alt="KCSC image">    (4.2-4)
+$$
+D = 0.694V + \frac{V^2}{254(f \pm s/100)} \tag{4.2-4}
+$$
 
 여기서, D      : 정지시거(m)
 
@@ -320,7 +322,9 @@ s       : 종단경사(%)
 
 ① 고속 자동차가 앞지르기가 가능하다고 판단하고 가속하여 반대편 차로로 진입하기 직전까지 주행한 거리 - d1
 
-<img src="../../assets/fb3b1d946c66607c1cf67cc5590736025a5885f531ef7087b28c2efad7ecb522.gif" alt="KCSC image">  (4.2-7)
+$$
+d_1 = \frac{V_0}{3.6} \cdot t_1 + \frac{1}{2} \cdot a t_1^2 \tag{4.2-7}
+$$
 
 여기서, <img src="../../assets/a87b4191ced1b2a9cf1b56a8ce42c8fa5abb677d800d0e7980ceebc1ff5dde7e.gif" alt="KCSC image">     : 앞지르기 당하는 차량의 속도(km/h)
 
@@ -330,7 +334,9 @@ a       : 평균가속도(m/sec2)
 
 ② 고속 자동차가 반대편 차로로 진입하여 앞지르기할 때까지 주행하는 거리 - <img src="../../assets/096926a7576797a1a15611d2d4bed503dca25b6f7c86c51d4a73bf03fb8ff5b6.gif" alt="KCSC image">
 
-<img src="../../assets/5ebb0b32e9ee4b7bf713ae9be12a1ec2e51cbfd60a8a270fbd78bb2bae377f19.gif" alt="KCSC image">   (4.2-8)
+$$
+d_2 = \frac{V}{3.6} \cdot t_2 \tag{4.2-8}
+$$
 
 여기서, V : 고속 자동차의 반대편 차로에서의 주행속도(km/h) = 설계속도
 
@@ -342,7 +348,9 @@ t2 : 앞지르기를 시작하여 완료하기까지의 시간(sec), 8.2∼10.4�
 
 ④ 고속자동차가 앞지르기 완료할 때까지 마주 오는 자동차가 주행한 거리 - <img src="../../assets/d84e79fcc6b7569d6be5ba00e406d17ca59570570f85cf27cb344c78ed0a24d4.gif" alt="KCSC image">
 
-<img src="../../assets/23cc3e79672dabc1a7a9f9ef6276f77b356251ca6c75f4866237e5de43bccbeb.gif" alt="KCSC image"> (4.2-9)
+$$
+d_4 = \frac{2}{3} d_2 = \frac{2}{3} \cdot \frac{V}{3.6} \cdot t_2 = \frac{V}{5.4} t_2 \tag{4.2-9}
+$$
 
 ⑤ 앞지르기시거(Passing sight distance) : d1 + d2 + d3 + d4
 
@@ -386,7 +394,9 @@ t2 : 앞지르기를 시작하여 완료하기까지의 시간(sec), 8.2∼10.4�
 
 가. 평면곡선부를 주행하는 자동차 주행의 특성을 고려할 때 안전성과 쾌적성 측면에서 도로에 편경사를 설치하나 도시지역 도로에서는 도로 주변의 상황, 교차점에서 가로 상호 간의 관계, 배수 등의 문제로 때때로 편경사를 설치할 수 없는 경우가 많다. 따라서 도시지역 도로의 횡방향미끄럼마찰계수는 설계속도 60km/h 이상인 도로에서는 0.14, 설계속도 60km/h 미만인 도로에서는 0.15를 넘지 않도록 한다.
 
-<img src="../../assets/5d91953b0e2c0f149d52cf45e66a327b7eede5b7090470838a9378870285fb15.gif" alt="KCSC image">  (4.3-2)
+$$
+i = \frac{V^2}{127R} - (0.14 \sim 0.15) \tag{4.3-2}
+$$
 
 <table><caption>표 4.3-5 도시지역 도로의 편경사와 평면곡선 반지름의 관계</caption><tbody><tr> <td rowspan="2"> 편경사의 값(%) </td> <td colspan="5"> 평면곡선 반지름(m) </td></tr><tr> <td> 60km/h </td> <td> 50km/h </td> <td> 40km/h </td> <td> 30km/h </td> <td> 20km/h </td></tr><tr> <td> 6 </td> <td> 140 이상 145 미만 </td> <td> 90 이상  95 미만 </td> <td> 60 이상  63 미만 </td> <td> 30 이상  32 미만 </td> <td> 15 이상  16 미만 </td></tr><tr> <td> 5 </td> <td> 145 이상  155 미만 </td> <td> 95 이상  100 미만 </td> <td> 63 이상  65 미만 </td> <td> 32 이상  35 미만 </td> <td> 16 이상  17 미만 </td></tr><tr> <td> 4 </td> <td> 155 이상  165 미만 </td> <td> 100 이상  110 미만 </td> <td> 65 이상  70 미만 </td> <td> 35 이상  38 미만 </td> <td> 17 이상  18 미만 </td></tr><tr> <td> 3 </td> <td> 165 이상  175 미만 </td> <td> 110 이상  115 미만 </td> <td> 70 이상  75 미만 </td> <td> 38 이상  40 미만 </td> <td> 18 이상  19 미만 </td></tr><tr> <td> 2 </td> <td> 175 이상  240 미만 </td> <td> 115 이상  155 미만 </td> <td> 75 이상  90 미만 </td> <td> 40 이상  55 미만 </td> <td> 19 이상  25 미만 </td></tr><tr> <td> NC </td> <td> 240 이상 </td> <td> 155 이상 </td> <td> 90 이상 </td> <td> 55 이상 </td> <td> 25 이상 </td></tr><tr> <td colspan="6"> 주) NC: 표준횡단 경사 적용(편경사 생략) </td></tr></tbody></table>
 
@@ -416,7 +426,9 @@ t2 : 앞지르기를 시작하여 완료하기까지의 시간(sec), 8.2∼10.4�
 
 가. 편경사의 설치는 완화구간 전 길이에 걸쳐서 행하는 것으로 다시 말하면 완화곡선길이는 편경사를 완전하게 변화시켜 설치할 수 있는 길이 이상이어야 하며 다음 식에 의하여 결정하여야 한다.
 
-<img src="../../assets/1e768174cf140735a95e363e4a79e2b49ea2c2a419414b8c08b9745f3e37ab98.gif" alt="KCSC image">   (4.3-3)
+$$
+L_s = \frac{B \cdot \Delta i}{q} \tag{4.3-3}
+$$
 
 여기서, <img src="../../assets/5bc571da0b99e3364a965b9a0dda929658ee6e41b26a7fe3d67d68e0ad366f7d.gif" alt="KCSC image">     : 편경사의 접속설치길이(m)
 
@@ -472,7 +484,9 @@ q      : 편경사 접속 설치율(m/m)
 
 다. 위의 값에서 식 (4.4-3)과 식 (4.4-4)를 비교하면(4.4-3)이 항상 크므로 설계속도에 따른 정지시거를 확보하기 위해서는 (4.4-3)을 만족하여야 하며, 종단곡선 변화 비율로 나타내면 다음과 같다.
 
-<img src="../../assets/2413595886f2bff8c824e0ad92cbaef6a8e365ea09a53f5ab208be6cc8fee6aa.gif" alt="KCSC image">       (4.4-5)
+$$
+K = \frac{D^2}{385} \tag{4.4-5}
+$$
 
 여기서, <img src="../../assets/53b60c166d2755bf3b56f792b671775cfaa686f36393c6eefe8ae25078d27414.gif" alt="KCSC image">      : 볼록형 종단곡선 변화비율(m/%)
 
@@ -502,7 +516,9 @@ q      : 편경사 접속 설치율(m/m)
 
 다. 위의 값에서 식 (4.4-6)과 식 (4.4-7)을 비교하면 (4.4-6)의 값이 항상 크다. 그러므로 오목형 종단곡선의 길이는 (4.4-6)으로 산정하며 이 식을 종단곡선 변화비율로 나타내면 다음과 같다.
 
-<img src="../../assets/8f800dffd8d5dd1fe0e2f84b292a15cdc0bafe00367cb3f15c268af0d89ac5a3.gif" alt="KCSC image"> (4.4-8)
+$$
+K = \frac{D^2}{120 + 3\cdot 5D} \tag{4.4-8}
+$$
 
 여기서, <img src="../../assets/467808746cf6d8e7b9adc7065bfae2d5e246e0acccd75b0d946ef3cc3b912a85.gif" alt="KCSC image">: 오목형 종단곡선 변화비율(m/%)
 

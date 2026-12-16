@@ -62,15 +62,23 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (1) 홍수지역에 위치한 구조물 설계에 대해서는 홍수재해지역의 분류에 적합한 하중조합을 설정해서 설계 또는 검토한다. 다만 기본 하중조합과 지하수압·토압 (H)을 고려한 하중조합에 추가한다. 환경부 홍수위험지도의 홍수심도 2.0 m 이상 지역과 해안침수예상도에서 정한 지역에서는 식(4.1-1, 2)를 사용한다.
 
-<img src="../../assets/f2a1c89c2891b2daa7284cfc120943f4b7261bfe9eaa14fecdcde981362a2b34.gif" alt="KCSC image">       (4.1-1)
+$$
+1\cdot 2D + 1\cdot 0W + 2\cdot 0F_a + L + 0\cdot 5(L_r \text{ 또는 } S \text{ 또는 } R) \tag{4.1-1}
+$$
 
-<img src="../../assets/c312150caf3070f655dc0ac8c627554cf69006be8b221eb172e3f244bb0bf0fd.gif" alt="KCSC image">                 (4.1-2)
+$$
+0.9 D + 1.0 W + 2.0 F_{a} + 1.6 H \tag{4.1-2}
+$$
 
 홍수위험도지도의 2.0 m 이하 지역에서는 식(4.1-3, 4)를 사용한다.
 
-<img src="../../assets/7d69917ef350dd147b417089a5563967f5d0235dfd5d4be69fabd4c96180158f.gif" alt="KCSC image">       (4.1-3)
+$$
+1.2 D + 0.5 W + 1.0 F_{a} + L + 0.5(L_{r} \text{ 또는 } S \text{ 또는 } R) \tag{4.1-3}
+$$
 
-<img src="../../assets/c814af151b1b852b24658bc662efbc039183dade8d11beeae26a81048527aa6a.gif" alt="KCSC image">                 (4.1-4)
+$$
+0.9 D + 0.5 W + 1.0 F_{a} + 1.6 H \tag{4.1-4}
+$$
 
 #### 4.1.3 설계강도
 
@@ -104,13 +112,17 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 <img src="../../assets/eaed71878bc90cde349bd56f6dd0f7b2ed9b0af265151e553f9cd72f70fd2957.gif" alt="KCSC image">가 413MPa를 초과하지 않고 대칭 보강되어 있는 벽체에 대해서는 <img src="../../assets/c65de46cc8d3234e64a1edd65d10b7313f45efb8b8f4e2dcb13c13b77336b381.gif" alt="KCSC image">이 <img src="../../assets/bf982f75b3ec6c88bd33dbca457447ca8707b37b2a88dceeabb0eb0e5ae1bce2.gif" alt="KCSC image"> 또는 <img src="../../assets/8c74742d3fb6c1cdb010a38b09d92b77b7a34217b245402856c5684968ab6e45.gif" alt="KCSC image">에서 0까지 변할 때, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">값이 0.85까지 선형적으로 변한다. 속찬 충전벽에 대해서 <img src="../../assets/f583a2fd2193bec5871ec541a0dd2493eb9a3d7b492d5829f1dd00524e040614.gif" alt="KCSC image">값은 식(4.1-10)에 의해 구할 수 있다.
 
-<img src="../../assets/728b4d65a0cb7dc41799397457eb854cc56e418b80f5c552d2b361f7d4a8f9cd.gif" alt="KCSC image">                     (4.1-10)
+$$
+P_{b} = 0.85 f_{m}' b a_{b} \tag{4.1-10}
+$$
 
 여기서, <img src="../../assets/a080bb91caf3feda1130e86bbdc6ade98f2bc734a24ed621c8af8ce96403d190.gif" alt="KCSC image"> ：평형상태에서 공칭설계용축하중(N)
 
 <img src="../../assets/6a0b4f9d2495f81f4c17e24ad20468360c3b110052daa944ee5ee7bb00c734cb.gif" alt="KCSC image"> ：철근의 탄성계수(MPa)
 
-<img src="../../assets/983cbc89e3aca82793e1942cd24aed952c9ba91aa975a4ac52d12b912c171866.gif" alt="KCSC image">     (4.1-11)
+$$
+a_{b} = 0.85 d \left\{ \frac{e_{mu}}{e_{mu} + \frac{f_{y}}{E_{s}}} \right\} \tag{4.1-11}
+$$
 
 <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
@@ -128,7 +140,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (1) 축하중이 있거나 또는 없는 휨에 대해 <img src="../../assets/4487666a03592774e2f976e26f6a97e0ff11b4a3aac914f120724e590054a38c.gif" alt="KCSC image">값은 식 (4.1-12)에 의해서 결정된다. 하지만 <img src="../../assets/4487666a03592774e2f976e26f6a97e0ff11b4a3aac914f120724e590054a38c.gif" alt="KCSC image">값은 0.65보다 작거나 0.85보다 커서는 안 된다.
 
-<img src="../../assets/065e5e3395af2524d3b24d5172135885d0146e3e8b03a28d10ad9a8935173e9a.gif" alt="KCSC image">                   (4.1-12)
+$$
+\phi = 0.85 - 2 \left( \frac{P_{u}}{A_{n} f_{m}'} \right) \tag{4.1-12}
+$$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> ：계수축하중(N)
 
@@ -154,9 +168,13 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (2) 앵커볼트의 공칭강도에 강도감소계수를 곱한 값이 요구강도 이상이어야 한다. 앵커볼트의 공칭인장성능은 식 (4.1-13)이나 식 (4.1-14)의 값 중에서 작은 값으로 한다.
 
-<img src="../../assets/d38b4e45bc97c723e3787b51bc2b8f84b66db524bbbea93a731a4fb8091e25bb.gif" alt="KCSC image">                   (4.1-13)
+$$
+B_{tn} = 0.084 A_{p} \sqrt{f_{m}'} \tag{4.1-13}
+$$
 
-<img src="../../assets/2f51de2311ee573f62aac485339e81ab711a51c971b172061ab5344022433799.gif" alt="KCSC image">                     (4.1-14)
+$$
+B_{tn} = 0.4 A_{b} f_{y} \tag{4.1-14}
+$$
 
 여기서, <img src="../../assets/9328258ef0564f8ee4c0ad12c8c5e03edf800533f021af26f650d1f8fa7cf271.gif" alt="KCSC image"> ：앵커볼트의 공칭인장력(N)
 
@@ -170,9 +188,13 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 앵커볼트의 면적 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">는 식 (4.1-15)과 식 (4.1-16)의 값 중에 작은 값으로 하여, 인접 앵커볼트가 겹쳐질 경우 면적 <img src="../../assets/5995260d24d140908555856b5f385fbe53fe1464f8e7e7e300bb91e2d4490c8a.gif" alt="KCSC image">값은 겹쳐진 넓이의 절반을 공제한 면적으로 한다.
 
-<img src="../../assets/7b2be47a3d89d3b2792cbefa5861f61c6ea9edd6021bd77ba64c0659b60846e0.gif" alt="KCSC image">                         (4.1-15)
+$$
+A_{p} = \pi l_{b}^{2} \tag{4.1-15}
+$$
 
-<img src="../../assets/0b4040ac17aace47c00d97eeca218a107c836628f6f109a46ca251cc322b70d4.gif" alt="KCSC image">                        (4.1-16)
+$$
+A_{p} = \pi l_{be}^{2} \tag{4.1-16}
+$$
 
 여기서, <img src="../../assets/5197946f6e46ec5377efbef33906a643b129705512bcf5324cee1295fba6da0e.gif" alt="KCSC image"> ：앵커볼트의 정착길이(mm)
 
@@ -180,9 +202,13 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 앵커볼트의 공칭전단성능은 식(4.1-17)와 식(4.1-18)의 값 중에서 작은 값으로 한다.
 
-<img src="../../assets/c82f0f05f54b4b90af8d80b357fab8307805a69db7498fd941d0f794b7559a3f.gif" alt="KCSC image">                   (4.1-17)
+$$
+B_{sn} = 2750^{\ddagger} \sqrt{f_{m}' A_{b}} \tag{4.1-17}
+$$
 
-<img src="../../assets/a2d2c529c6425b0dcd17a31e761190fddb803745b9ea9bfe23518173d4f3adc4.gif" alt="KCSC image">                     (4.1-18)
+$$
+B_{sn} = 0.25 A_{b} f_{y} \tag{4.1-18}
+$$
 
 여기서, <img src="../../assets/37cb26084d8a8ea0ae871d114b93f6fb47d0b1d8f614bfd84385d81242cf2972.gif" alt="KCSC image"> ：앵커볼트의 공칭전단력(N)
 
@@ -192,7 +218,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 전단과 인장을 동시에 받는 앵커볼트의 경우 식 (4.1-19)을 만족하도록 설계한다.
 
-<img src="../../assets/fe85b01dc8b9ef1d914fca25d5e98f276817aad82037afaf778427f6918bf58f.gif" alt="KCSC image">                  (4.1-19)
+$$
+\frac{b_{tu}}{\phi B_{tn}} + \frac{b_{su}}{\phi B_{sn}} \leqq 1.0 \tag{4.1-19}
+$$
 
 여기서, <img src="../../assets/c9c81df2662f621c8cc10e251f4cda4e60b4c2f4313bc8d33734d6bc410b4f45.gif" alt="KCSC image"> ：앵커볼트에 의해 지지되는 계수인장력(N)
 
@@ -246,7 +274,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 보강근의 매입길이는 식 (4.2-1)에 의해서 결정된다.
 
-<img src="../../assets/0fae2ce9034410a32e4d0a9d83318701d37f0054b8f9ecc008a8aec5368c17c1.gif" alt="KCSC image">                          (4.2-1)
+$$
+l_d = \frac{l_{de}}{\phi} \tag{4.2-1}
+$$
 
 여기서,     <img src="../../assets/3935faea18d74cbbd92e539390955d0400ff6538c0d197655f9e42d876296798.gif" alt="KCSC image">               (4.2-2)
 
@@ -258,7 +288,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 ① 철근에 대한 최소이음길이는 305 mm 또는 식(4.2-3)에 의한 값으로 한다.
 
-<img src="../../assets/9a4462660899942399ca648364ae682d254f2fd32eb7fe9d1ee0fc721abd840a.gif" alt="KCSC image">                         (4.2-3)
+$$
+l_d = \frac{l_{de}}{\phi} \tag{4.2-3}
+$$
 
 접촉되지 않는 철근의 이음인 경우 두 철근간의 간격은 필요이음길이의 1/5 또는 203 mm를 넘지 않도록 한다.
 
@@ -298,7 +330,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (1) 단면의 공칭축력 <img src="../../assets/78ea745ac591c2afdd2116658af82387ce2f11e6343ea484c011aeace667b9d9.gif" alt="KCSC image"> 및 공칭휨강도 <img src="../../assets/3c8391608977c7742adb4030f066fd115d2da1d81b836beeaca3fdbeca046796.gif" alt="KCSC image">는 4.2.1.2와 4.2.3.2의 설계가정에 의거하여 결정되어야 한다. 최대 공칭축방향 압축강도는 식 (4.2-4)에 따라 결정되어야 한다.
 
-<img src="../../assets/72d95e76dd1de638a583fb61d89113c8e3dace468b43d25e9745daa428820c9c.gif" alt="KCSC image">               (4.2-4)
+$$
+P_n = 0.80 [0.85 f_m'(A_e - A_s) + f_y A_s] \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
 
@@ -306,11 +340,15 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (2) 공칭전단강도는 식 (4.2-5)에 의해 결정된다.
 
-<img src="../../assets/66263b382bbf926283e987e1cc7cc9b159eca718a84562903d429faaacd35060.gif" alt="KCSC image">                       (4.2-5)
+$$
+V_n = V_m + V_s \tag{4.2-5}
+$$
 
 여기서,<img src="../../assets/a74c7259236a8aeac39584d3007cfe22f55cb3351b092267501ae10aeaf5bc17.gif" alt="KCSC image">  최대 <img src="../../assets/2a7d5340aa76211b1e2e2096b795ecf0af2e6cb39a1bfd842c24b1d20dc727e7.gif" alt="KCSC image">이며                  (4.2-6)
 
-<img src="../../assets/e937d37bd1c43b942020dbd71ea4d47c20baba81b2ed787316fbabc847c66525.gif" alt="KCSC image">                        (4.2-7)
+$$
+V_s = A_e \rho_n f_y \tag{4.2-7}
+$$
 
 여기서, <img src="../../assets/2fb9ef245660c84ebd04bab9e319c263abceea85a575ed7a6627d6308a0d76cb.gif" alt="KCSC image"> ：공칭전단강도계수
 
@@ -466,7 +504,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (1) 휨응력의 계산에 있어서 축력과 처짐에 영향을 미치는 벽체의 세장비를 고려하여 주어진 이 조항의 과정은 식(4.2-8)에 주어진 것과 같이 최대 휨응력이 작용하는 위치에서 수직응력이 0.04<img src="../../assets/c91dc3fe97b8536345fa0ddbe600b00052447bfb2153e0b6f5d74c957571c932.gif" alt="KCSC image">을 넘지 않을 때 사용될 수 있다. 이때 <img src="../../assets/38d24a75ae0f235cb76d7e01244192f420046ea76ae3a4266142213b2a141f5a.gif" alt="KCSC image">의 값은 41.3 MPa를 넘을 수 없다.
 
-<img src="../../assets/830db2e98aebde773b435ec5c6ec430205a1e8db073df66d4618d308a930b395.gif" alt="KCSC image">                     (4.2-8)
+$$
+\frac{P_w + P_f}{A_g} \leqq 0.04 f_m' \tag{4.2-8}
+$$
 
 여기서, <img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image"> ：시공 중인 단면에 대한 벽의 부담자중(N)
 
@@ -478,9 +518,13 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 벽체높이의 중간지점에 발생하는 계수휨응력 <img src="../../assets/229e314c5379341a5f2888053191a8277652761c27141bb78ec5b26906b3ae7c.gif" alt="KCSC image">는 식 (4.2-9)에 따라 산정한다.
 
-<img src="../../assets/6f9216aec3c3047ce54beeb1e15ef619bcef93bd0a15c191b02f45265706e23a.gif" alt="KCSC image">                 (4.2-9)
+$$
+M_u = \frac{w_u h^2}{8} + P_{uf} \frac{e}{2} + P_u \Delta_u \tag{4.2-9}
+$$
 
-<img src="../../assets/4553c99b40d290849e28f5d1c8678febc0f308e2f729820370677428b923a704.gif" alt="KCSC image">                      (4.2-10)
+$$
+P_u = P_{uw} + P_{uf} \tag{4.2-10}
+$$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> ：계수축하중(N)
 
@@ -498,7 +542,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 면외하중에 의한 벽체의 설계강도는 식 (4.2-11)에 의하여 산정한다.
 
-<img src="../../assets/409b20a72d878315521dd1b643cc7aa3e13d74f74089418d4df66ed285ff4b46.gif" alt="KCSC image">                        (4.2-11)
+$$
+M_u \leqq \phi M_n \tag{4.2-11}
+$$
 
 여기서, <img src="../../assets/2d2d32eafb68e27f99f2efc1b89fb5ceeae8d97b936a32ade5e47d1e6cfb8dfe.gif" alt="KCSC image">                (4.2-12)
 
@@ -516,7 +562,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (4) 공칭전단강도는 식 (4.2-15)에 의해 산정된다.
 
-<img src="../../assets/0bd3a557e68750f127a3f76a9945f0906ea4014cc2220782eca27ee6934b20b0.gif" alt="KCSC image">                  (4.2-15)
+$$
+V_n = 0.166 A_{mv} \sqrt{f_m'} \tag{4.2-15}
+$$
 
 여기서, <img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> ：공칭전단강도(N)
 
@@ -526,7 +574,9 @@ captured_blocks_sha256: "5066be093a9945c9c37e807f538809a04889778eb9c90915c15176f
 
 (1) 수평 및 수직 사용하중을 받는 벽체의 중간높이에 발생하는 처짐<img src="../../assets/2bd5c3a09d12af1a85856f3bc8f6b37da491b617268bfd76e572ffaf2106b73e.gif" alt="KCSC image">는 다음 식에 의해 제한된다.
 
-<img src="../../assets/9d6dcf4256bcf11b1d25a4c7d17df14c561210ed5818cf6a5e58c2188b2624db.gif" alt="KCSC image">                       (4.2-16)
+$$
+\Delta_s = 0.007 h \tag{4.2-16}
+$$
 
 여기서, <img src="../../assets/7c877b77d5a4f6c35aef515e02615224df7b2f7fa467ee36cb32f16304c41eca.gif" alt="KCSC image"> ：지지되는 지점 사이 벽의 높이(mm)
 

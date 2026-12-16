@@ -374,7 +374,9 @@ captured_blocks_sha256: "695f4e5783a916f1fc5fe508a97ae1a297fa883175bf89181ebddbe
 
 (1)기층용 아스팔트 혼합물의 기준밀도는 감독자의 승인을 받은 현장배합에 대해서 골재의 25mm 이상의 부분을 같은 중량의 13mm∼25mm의 골재로 치환한 후 실내에서 혼합하여 3개의 마샬 공시체를 제작하고 다음 식으로 구한 마샬 공시체의 밀도의 평균값을 기준밀도로 한다. 또한 기준밀도의 결정에 있어서는 공사감독자의 승인을 받아야 한다.
 
-<img src="../../assets/04932bef062cd6d405c758c53584d23a0f950da265e544563a00c63365b142c2.gif" alt="KCSC image"> (2.4-1)
+$$
+\text{공시체의 밀도}(\text{g}/\text{cm}^3) = \frac{\text{건조공시체의 공기중 질량}(\text{g})}{\begin{pmatrix} \text{공시체의 표면건조질량}(\text{g}) \\ - \text{공시체의 수중질량}(\text{g}) \end{pmatrix}} \times 25^\circ\text{C } \text{물의 밀도}(\text{g}/\text{cm}^3) \tag{2.4-1}
+$$
 
 ### 2.5 시멘트 안정처리 기층 재료
 
@@ -704,7 +706,9 @@ captured_blocks_sha256: "695f4e5783a916f1fc5fe508a97ae1a297fa883175bf89181ebddbe
 
 (5) 연속식 플랜트에서는 다음 식으로 구한 혼합시간을 45초 이상으로 관리하여야 한다.
 
-<img src="../../assets/484aac3bcf04b600a4162fcb1905764c9e65cabf5d609426075d162b93e8e33a.gif" alt="KCSC image">   (3.4-1)
+$$
+\text{혼합시간}(\text{초}) = \frac{\text{믹서의 전용량 }(kg)}{\text{매초당 믹서의 배출량 }(kg/\text{초})} \tag{3.4-1}
+$$
 
 (6)배치식 플랜트나 연속식 플랜트의 어느 것을 사용하든 혼합시간은 현장배합 시험 결과에 따라 결정하여야 하며, 믹서에서 배출할 때의 혼합물 온도는 시험배합에서 결정된 혼합물의 온도에서 <img src="../../assets/e8a371ee539503c1bd283b25adb835417aaaa4ba1ad9c86d314b1762de90f926.gif" alt="KCSC image">10℃의 범위 내에 있어야 한다. 중온 아스팔트 혼합물의 경우 140℃를 가열 아스팔트 혼합물의 경우 180℃를 넘어서는 안 된다.
 

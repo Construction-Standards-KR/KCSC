@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{혼합시간}(\\text{초}) = \\frac{\\text{믹서의 전용량}(\\text{kg})}{\\text{매초 당 믹서의 배출량}(\\text{kg}/\\text{초})}"
+}
