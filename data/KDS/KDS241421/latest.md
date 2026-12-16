@@ -2588,9 +2588,9 @@ $$
 
 $`\bar{k}`$ = 기둥 치수 <img src="../../assets/dfb25bf9a4a0b15320f63586b788d8761a27dc7aa519d913386ddb35ed490278.gif" alt="KCSC image">과 <img src="../../assets/8def02aaa9c5fabb6714c01deb2d92a22458d7025de4fe82e27b9661646784a0.gif" alt="KCSC image">의 비에 따른 계수이며, 이 값은 비균등 전단 및 휨과 비틀림에 의한 불균형모멘트에 비례하는 함수이다(표 4.1-2 참조).
 
-<img src="../../assets/277d27c5a8d675eeec28b0a34cba2409f3a51da2785328634195bcce47695c4c.gif" alt="KCSC image"> = 하중 편심방향과 평행한 방향의 기둥 치수
+$`c_1`$ = 하중 편심방향과 평행한 방향의 기둥 치수
 
-<img src="../../assets/2cd892a59e89878beb9e88b4a36690cc5f2a66b95bef770a4ef989a17438300c.gif" alt="KCSC image"> = 하중 편심방향에 직각인 방향의 기둥 치수
+$`c_2`$ = 하중 편심방향에 직각인 방향의 기둥 치수
 
 <img src="../../assets/06fed7acd71569f06c8d5f21a4452e4a3398a36a28e761a3a8e1924401482f72.gif" alt="KCSC image"> = <img src="../../assets/a991e97760b67ad5db69afb11bd38e4ccc7fe8bd798858534d01fff1f956ec4e.gif" alt="KCSC image"> : 그림 4.1-10과 같은 위험단면둘레 1차모멘트
 

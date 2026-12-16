@@ -272,7 +272,7 @@ $$
 P_{no} = P_p - (P_p - P_y) \frac{(\lambda - \lambda_p)^2}{(\lambda_r - \lambda_p)^2} \tag{4.4-11}
 $$
 
-여기서, <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image">, <img src="../../assets/16b5da5d1b298a1563e37f00e742e674ab417313e8d5fa44c44f6069f7c8cd93.gif" alt="KCSC image">와 <img src="../../assets/6a3b9f36d9552db65223d3c365dc9285759d0dfe5bf702629a1aff4f4317fb2c.gif" alt="KCSC image">은 표 4.3-2의 폭(직경)두께비 제한값이며,
+여기서, <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image">, $`\lambda_p`$와 $`\lambda_r`$은 표 4.3-2의 폭(직경)두께비 제한값이며,
 
 <img src="../../assets/917accd4c86f71b20de179a39039395a1d8e78b415db1114fb3989cbc5d9be3f.gif" alt="KCSC image">는 식 (4.4-10)에 의해 결정된다.
 
@@ -614,7 +614,7 @@ $$
 M_n = M_p - (M_p - M_y) \left( \frac{\lambda - \lambda_p}{\lambda_r - \lambda_p} \right) \tag{4.5-4}
 $$
 
-여기서,  <img src="../../assets/16b5da5d1b298a1563e37f00e742e674ab417313e8d5fa44c44f6069f7c8cd93.gif" alt="KCSC image">와 <img src="../../assets/6a3b9f36d9552db65223d3c365dc9285759d0dfe5bf702629a1aff4f4317fb2c.gif" alt="KCSC image">은 표 4.3-2의 판폭(직경)두께비 제한값
+여기서,  $`\lambda_p`$와 $`\lambda_r`$은 표 4.3-2의 판폭(직경)두께비 제한값
 
 <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 인장플랜지의 항복과 압축플랜지의 첫 항복에 대응하는 항복모멘트(N·mm). 첫 항복에서의 저항능력은 0.7$`f_{ck}`$의 최대 콘크리트 압축응력과 <img src="../../assets/b482efff1b74672208839b01da64eedb01221a6bd8a4c44bac92be8bceb010e6.gif" alt="KCSC image">의 최대 강재응력의 선형탄성 응력분포로 가정하여 계산한다.
 
