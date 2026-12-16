@@ -4090,9 +4090,9 @@ $`v`$  = 총연직력(N)
 
 (4) 다음은 그림 3.2-11에서 적용된 기호이다.
 
-<img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image"> = 단위 전단저항력, <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image"> 또는 <img src="../../assets/0f51c006d67ac6723cf2c4d524536dd8b08f0d6e1f17a60595d27b48bfb2b7d3.gif" alt="KCSC image"> 중 작은 값
+$`q_s`$ = 단위 전단저항력, <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image"> 또는 <img src="../../assets/0f51c006d67ac6723cf2c4d524536dd8b08f0d6e1f17a60595d27b48bfb2b7d3.gif" alt="KCSC image"> 중 작은 값
 
-<img src="../../assets/44e77b865eeb4a9b6b22b4c7992d19a718be5c46fbacfb553e5f359e3b87a63a.gif" alt="KCSC image"> = <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image"> 그림의 면적(어둡게 칠한 면적)
+<img src="../../assets/44e77b865eeb4a9b6b22b4c7992d19a718be5c46fbacfb553e5f359e3b87a63a.gif" alt="KCSC image"> = $`q_s`$ 그림의 면적(어둡게 칠한 면적)
 
 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image"> = 비배수 전단강도(MPa)
 
@@ -4386,7 +4386,7 @@ $`Q_s`$ = 말뚝의 주면마찰력(N)
 
 <img src="../../assets/627e72492d258aa35589e8f207987f325b38fca7995e171d9b631854546e91e5.gif" alt="KCSC image"> = 말뚝의 단위 선단지지력(MPa)
 
-<img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image"> = 말뚝의 단위 주면마찰력(MPa)
+$`q_s`$ = 말뚝의 단위 주면마찰력(MPa)
 
 $`A_s`$ = 말뚝 주면면적(mm2)
 
@@ -4508,7 +4508,7 @@ $$
 
 ③ $`\lambda`$ 방법
 
-$`\lambda`$ 방법은 단위 주면마찰력을 수동토압과 관련지어 사용하며 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구한다.
+$`\lambda`$ 방법은 단위 주면마찰력을 수동토압과 관련지어 사용하며 $`q_s`$는 다음과 같이 구한다.
 
 $$
 q_s = \lambda (\sigma_v' + 2 S_u) \tag{3.3-11}
@@ -4524,7 +4524,7 @@ $`\lambda`$   = 그림 3.3-4에서 제시한 경험 계수
 
 ④ 사질토층에 대한 Nordlund/Thurman 방법
 
-가. 유효응력법은 모래층이나 비소성 실트층에 한해서 적용한다. 공칭 단위주면마찰력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같은 식에 의해서 산정되며 단위는 MPa이다.
+가. 유효응력법은 모래층이나 비소성 실트층에 한해서 적용한다. 공칭 단위주면마찰력 $`q_s`$는 다음과 같은 식에 의해서 산정되며 단위는 MPa이다.
 
 $$
 q_s = K_\delta C_F \sigma_v' \frac{\sin(\delta + \omega)}{\cos \omega} \tag{3.3-12}
@@ -4636,7 +4636,7 @@ $`D`$ = 말뚝의 폭 또는 직경(mm)
 
 ② 주면마찰력
 
-사질토에 설치된 말뚝의 공칭 주면마찰력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같으며 단위는 MPa이다.
+사질토에 설치된 말뚝의 공칭 주면마찰력 $`q_s`$는 다음과 같으며 단위는 MPa이다.
 
 가. 배토 말뚝
 
@@ -4650,7 +4650,7 @@ $$
 q_s = 0.00096 \bar{N} \tag{3.3-18}
 $$
 
-여기서, <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image"> = 타입말뚝에 대한 단위 주면마찰력(MPa)
+여기서, $`q_s`$ = 타입말뚝에 대한 단위 주면마찰력(MPa)
 
 <img src="../../assets/3f3f5687c55947f90809d171dc0360dee9a31658af88bf4f29c600722a6c7925.gif" alt="KCSC image"> = 말뚝 주면을 따라 얻은 보정하지 않은 평균 SPT 타격횟수(타/300mm)
 
@@ -5068,7 +5068,7 @@ $$
 
 (2) 주면마찰력
 
-① 사질토에 설치된 현장타설말뚝의 $`\theta`$ 방법에 의한 공칭지지력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 다음과 같이 구하며, 단위는 MPa이다.
+① 사질토에 설치된 현장타설말뚝의 $`\theta`$ 방법에 의한 공칭지지력 $`q_s`$는 다음과 같이 구하며, 단위는 MPa이다.
 
 $$
 0.25 \le \beta \le 1.2 \text{ 일 때, } q_s = \beta \sigma_v' \le 0.19 \tag{3.4-4}
@@ -5139,7 +5139,7 @@ $$
 
 (2) 주면마찰력
 
-암반에 근입된 현장타설말뚝의 주면마찰력 <img src="../../assets/97133cb1c614b8089b14166b05444f8cd08f8deda9f7e140d59690a89774c3a0.gif" alt="KCSC image">는 Horvath와 Kenney(1979) 방법에 따른 다음 식으로 구하며, 단위는 MPa이다.
+암반에 근입된 현장타설말뚝의 주면마찰력 $`q_s`$는 Horvath와 Kenney(1979) 방법에 따른 다음 식으로 구하며, 단위는 MPa이다.
 
 $$
 q_s = 0.65 \alpha_E p_a \left( \frac{q_u}{p_a} \right)^{0.5} < 7.8 p_a \left( \frac{f_c'}{p_a} \right)^{0.5} \tag{3.4-7}

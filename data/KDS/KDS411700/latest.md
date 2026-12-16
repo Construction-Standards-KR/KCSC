@@ -818,13 +818,13 @@ $`S_{D1}`$ ：4.2에 따라 결정한 주기 1초에서의 설계스펙트럼가
 
 #### 7.2.3 고유주기 산정법
 
-(1) 구조물의 고유주기는 7.2.4의 약산식에 따라 산정하거나 저항요소의 변형특성과 구조적 특성을 고려한 수치해석적 방법으로 구할 수 있다. 다만, 수치해석적 방법에 의하여 산정한 고유주기는 약산식에 따라 구한 고유주기 <img src="../../assets/7e130bb17f6ba10b2ac1744b387f3266b8ef08b2c123b8f6c221a994367fb871.gif" alt="KCSC image">에 표 7.2-1의 주기상한계수 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 곱한 값을 초과할 수 없다.
+(1) 구조물의 고유주기는 7.2.4의 약산식에 따라 산정하거나 저항요소의 변형특성과 구조적 특성을 고려한 수치해석적 방법으로 구할 수 있다. 다만, 수치해석적 방법에 의하여 산정한 고유주기는 약산식에 따라 구한 고유주기 $`T_a`$에 표 7.2-1의 주기상한계수 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 곱한 값을 초과할 수 없다.
 
 <table><caption>표 7.2-1 주기상한계수, <img src="../../assets/4814592c826e0f778fe073dd7facd7b606d1992de8518e85ddd7da65dc268a7c.gif" alt="KCSC image"></caption><tbody><tr> <td> <img src="../../assets/dbfaa3cb53405288bf1b980872ebbc4472a490e9ca13cbe7355dbf9403439962.gif" alt="KCSC image"> </td> <td> <code>c_{\mathbf{b}}</code> </td></tr><tr> <td> 0.4 이상 </td> <td> 1.4 </td></tr><tr> <td> 0.3 </td> <td> 1.4 </td></tr><tr> <td> 0.2 </td> <td> 1.5 </td></tr><tr> <td> 0.15 </td> <td> 1.6 </td></tr><tr> <td> 0.1 이하 </td> <td> 1.7 </td></tr><tr> <td colspan="2"> ※<img src="../../assets/4a1af1561319d5243dea2efe076c555338b5b89af09a2dfcd16ef5ca35abc90d.gif" alt="KCSC image">의 중간값에 해당할 경우 주기상한계수 <code>c_{\mathbf{L}}</code>는 직선보간한다. </td></tr></tbody></table>
 
 #### 7.2.4 고유주기의 약산법
 
-(1) 근사고유주기 <img src="../../assets/7e130bb17f6ba10b2ac1744b387f3266b8ef08b2c123b8f6c221a994367fb871.gif" alt="KCSC image">(초)는  식 (7.2-6)에 따라 구한다.
+(1) 근사고유주기 $`T_a`$(초)는  식 (7.2-6)에 따라 구한다.
 
 $$
 T_a = C_t h_n^x \tag{7.2-6}

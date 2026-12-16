@@ -1186,13 +1186,13 @@ $$
 
 ② 슬래브콘크리트의 압축응력블록깊이와 모멘트저항팔길이
 
- 슬래브콘크리트 등가직사각형 압축응력블록의 깊이 $`a`$와 모멘트저항팔길이 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">는 다음 식으로 구한다.
+ 슬래브콘크리트 등가직사각형 압축응력블록의 깊이 $`a`$와 모멘트저항팔길이 $`d_e`$는 다음 식으로 구한다.
 
 <img src="../../assets/58fbcd8304f5200177320d5d088af9d3e11b540b02c109cc83494155eeebf147.gif" alt="KCSC image">, mm                 (4.1-38)
 
 <img src="../../assets/496c56c48facbe5ac1a702286bc8fa36b119371f033c09a15e6d60b4a3686bf3.gif" alt="KCSC image">, mm              (4.1-39)
 
-여기서,  <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">：모멘트저항 팔길이, 즉 하현재의 단면중심에서 슬래브콘크리트 압축블록의 중심까지 거리, mm
+여기서,  $`d_e`$：모멘트저항 팔길이, 즉 하현재의 단면중심에서 슬래브콘크리트 압축블록의 중심까지 거리, mm
 
 $`a`$ ：콘크리트압축응력블록의 깊이, mm
 
@@ -1242,7 +1242,7 @@ $`A_{nt}`$＝하현재의 인장저항 순단면적, mm2
 
 $`b_e`$＝트러스 상부에 있는 콘크리트슬래브 유효폭, mm
 
-<img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">＝상현재 중심에서 콘크리트압축블록 중심까지의 수직거리, mm
+$`d_e`$＝상현재 중심에서 콘크리트압축블록 중심까지의 수직거리, mm
 
 $`F_u`$＝하현재의 최소인장강도, MPa
 
