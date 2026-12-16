@@ -534,7 +534,7 @@ $`\mathcal{R}`$ : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0
 
 <img src="../../assets/777ca68756882a9e6dc83efe6cfbd95a5c0309821c276314afa8e2d278c0c871.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="KCSC image"> : 호저토의 공극률, $`K`$ : 확산상수, t  : 경과시간(day), <img src="../../assets/bafd54e852bf8a3a202c38b3b89e2fee931d61a538fb628472a137be8911a849.gif" alt="KCSC image"> : 확산속도(m/day)
+여기서,  $`\alpha`$ : 호저토의 공극률, $`K`$ : 확산상수, t  : 경과시간(day), <img src="../../assets/bafd54e852bf8a3a202c38b3b89e2fee931d61a538fb628472a137be8911a849.gif" alt="KCSC image"> : 확산속도(m/day)
 
 ⑩ 지하수 유입량
 

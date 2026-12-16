@@ -166,7 +166,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/3917001311cbfea237773d028ebc75f4eb0dde73d20f859613347bd9f0cb96dd.gif" alt="M_s"> : 횡변위를 일으키는 하중에 의한 휨모멘트
 
-·<img src="../../assets/7cd24df0b0d2e414678ddeb843fc10f0a2690eb41702eb8c295ec433e332a614.gif" alt="M_u"> : 단면의 계수휨모멘트
+·$`\mathcal{M}_{u}`$ : 단면의 계수휨모멘트
 
 ·<img src="../../assets/567e997c2dd2d56c32855420e9c386d37aca9545eae4b8d96ec2976ad60cb2cb.gif" alt="M_1"> : 압축부재의 단부 계수휨모멘트 중 작은 값:단일 곡률로 휜 경우에는 양(＋), 이중 곡률로 휜 경우에는 음(－)의 부호를 가짐.
 
@@ -200,9 +200,9 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·$`s`$ : 철근의 중심 간격, mm
 
-·<img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u"> : 1개 층의 수평 계수전단력
+·$`V_u`$ : 1개 층의 수평 계수전단력
 
-·<img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="alpha "> : 콘크리트 압축합력의 크기를 나타내는 계수
+·$`\alpha`$ : 콘크리트 압축합력의 크기를 나타내는 계수
 
 ·<img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="beta "> : 콘크리트 압축합력의 작용 위치를 나타내는 계수
 
@@ -216,7 +216,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/8348203599e3124dbd8fdbabb213939ccad06ad9cf5fd19c765ceae740e81948.gif" alt="delta_s"> : 횡방향 하중과 연직하중에 의한 횡방향 이동을 반영하기 위한 계수로서, 비횡구속골조에 대한 휨모멘트 확대계수
 
-·<img src="../../assets/2171bc60c338784eb2f5ca246d223c671126b0728a37dbffd16cd68a171d62d0.gif" alt="DELTA_o"> : <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">에 의하여 한 층의 상부와 하부 사이에 생기는 상대적인 횡변위로서, 1차 탄성 골조해석과 4.4.2(1)에서 규정된 강성으로 계산된 값
+·<img src="../../assets/2171bc60c338784eb2f5ca246d223c671126b0728a37dbffd16cd68a171d62d0.gif" alt="DELTA_o"> : $`V_u`$에 의하여 한 층의 상부와 하부 사이에 생기는 상대적인 횡변위로서, 1차 탄성 골조해석과 4.4.2(1)에서 규정된 강성으로 계산된 값
 
 ·<img src="../../assets/b4429632c499f56bf4cf8328399c74adfa5a57e6b22d02f5d7d4314546c8a0bc.gif" alt="varepsilon  _{c}"> : 콘크리트의 압축변형률
 
@@ -400,7 +400,7 @@ $$
 
 ③ 프리스트레스트콘크리트 부재의 설계축강도 <img src="../../assets/f093344cfbbfe579a66ca3ee77e4be0ff4d66988ae04dc4ca30e77eaed19b53a.gif" alt="phi P_n  ">은 편심이 없는 경우의 설계축강도 <img src="../../assets/c4ece799e3b17b0b7ab0a30d178ffc782b873715678da7a0ebd67eed548c373c.gif" alt="phi P_o~  ">에 대해서 나선철근 부재는 0.85배, 띠철근 부재는 0.80배를 초과하지 않아야 한다.
 
-(8)압축력을 받는 부재는 그 축력에 의해 수반될 수 있는 최대 휨모멘트에 대해 설계되어야 한다. 주어진 편심에서 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P_u">는 상기 (7)의 값을 초과하지 않아야 한다. 그리고 최대 계수휨모멘트 <img src="../../assets/7cd24df0b0d2e414678ddeb843fc10f0a2690eb41702eb8c295ec433e332a614.gif" alt="M_u">는 4.4의 규정에 따른 장주효과를 고려하여 증대되어야 한다.
+(8)압축력을 받는 부재는 그 축력에 의해 수반될 수 있는 최대 휨모멘트에 대해 설계되어야 한다. 주어진 편심에서 계수축력 <img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P_u">는 상기 (7)의 값을 초과하지 않아야 한다. 그리고 최대 계수휨모멘트 $`\mathcal{M}_{u}`$는 4.4의 규정에 따른 장주효과를 고려하여 증대되어야 한다.
 
 ### 4.2 휨부재 설계의 제한 사항
 
@@ -574,7 +574,7 @@ $$
 Q = \frac{\Delta_o \sum P_u}{V_u l_c} \tag{4.4-3}
 $$
 
-여기서, <img src="../../assets/7264093e640dda81782dcde49ddb9b7aa790be9b10f97bce2248b85f0f7cbc7c.gif" alt="Sigma P_u">와 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">는 각각 해당 층의 전체 수직 축력과 층전단력이다. 그리고 <img src="../../assets/2171bc60c338784eb2f5ca246d223c671126b0728a37dbffd16cd68a171d62d0.gif" alt="DELTA_o">는 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">로 인한 해당 층의 상단과 하단 사이의 탄성 1차 해석에 의한 상대변위이다.
+여기서, <img src="../../assets/7264093e640dda81782dcde49ddb9b7aa790be9b10f97bce2248b85f0f7cbc7c.gif" alt="Sigma P_u">와 $`V_u`$는 각각 해당 층의 전체 수직 축력과 층전단력이다. 그리고 <img src="../../assets/2171bc60c338784eb2f5ca246d223c671126b0728a37dbffd16cd68a171d62d0.gif" alt="DELTA_o">는 $`V_u`$로 인한 해당 층의 상단과 하단 사이의 탄성 1차 해석에 의한 상대변위이다.
 
 #### 4.4.6 횡구속 골조 압축부재의 확대휨모멘트
 

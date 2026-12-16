@@ -198,7 +198,7 @@ $`f_{ck}`$     ＝ 콘크리트의 설계기준압축강도(<img src="../../asse
 
 <img src="../../assets/1c18305a3c1e35d69886b63e2f9cac588e1e2da077bd7c44ece3c4e612c6f2b3.gif" alt="KCSC image">    ＝ 재령 28일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
-<img src="../../assets/e7b3d355decc7a265e3521b20265278520bd8bf215f65bbeb2496cf2a52a366d.gif" alt="KCSC image"> ＝ 재령<img src="../../assets/1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif" alt="KCSC image">일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
+<img src="../../assets/e7b3d355decc7a265e3521b20265278520bd8bf215f65bbeb2496cf2a52a366d.gif" alt="KCSC image"> ＝ 재령$`t`$일에서 콘크리트의 평균압축강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
 <img src="../../assets/fd2aaab07fa38d6601ddd379b98dca91ebe7128c90016620e6f1dc1334034303.gif" alt="KCSC image">     ＝ 콘크리트 타설 후 j일에서의 콘크리트의 인장강도(<img src="../../assets/3896d924fa0b8768f5520b6cd109990cbbec85156ff8609b9b715e9c278c8e52.gif" alt="KCSC image">)
 
@@ -238,9 +238,9 @@ $`s`$       ＝ 표준편차(<img src="../../assets/3896d924fa0b8768f5520b6cd109
 
 <img src="../../assets/38307923e2a7badd867b095c08fb62f9b5c57d65679245216ae7f7f8d48c62bc.gif" alt="KCSC image">      ＝ 시멘트 종류에 따른 건조수축에 미치는 영향계수
 
-<img src="../../assets/4a001570612fedefac3b17a3073fb231477ab28f584eaea62fe25a885d1212d4.gif" alt="KCSC image"> ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서<img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="KCSC image">의 응력이 가해졌을 때 시간 <img src="../../assets/1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif" alt="KCSC image">일에서의 탄성변형률과 크리프를 포함한 전체 변형률
+<img src="../../assets/4a001570612fedefac3b17a3073fb231477ab28f584eaea62fe25a885d1212d4.gif" alt="KCSC image"> ＝ 재령 <img src="../../assets/b3376be1387150ec1dc98763926c4fb27380aa359b5db525b9f8cc4516d65249.gif" alt="KCSC image">일에서<img src="../../assets/f156372feb83b1dc3a414f99f992b9d2d4880395afb942d5531ca7e5b57bc624.gif" alt="KCSC image">의 응력이 가해졌을 때 시간 $`t`$일에서의 탄성변형률과 크리프를 포함한 전체 변형률
 
-<img src="../../assets/985d04e693e0081b6f2bb560d59939f04fa7bde2c7b862a7fcebd5711a48206c.gif" alt="KCSC image">＝ 재령 <img src="../../assets/97dab1b2b9ca7c2a8df758df164a1206fe24d65f3779e7950490b94ca2482ce5.gif" alt="KCSC image">에서 외기에 노출된 콘크리트의 재령 <img src="../../assets/1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif" alt="KCSC image">에서의 전체 건조수축 변형률
+<img src="../../assets/985d04e693e0081b6f2bb560d59939f04fa7bde2c7b862a7fcebd5711a48206c.gif" alt="KCSC image">＝ 재령 <img src="../../assets/97dab1b2b9ca7c2a8df758df164a1206fe24d65f3779e7950490b94ca2482ce5.gif" alt="KCSC image">에서 외기에 노출된 콘크리트의 재령 $`t`$에서의 전체 건조수축 변형률
 
 <img src="../../assets/48965a47158fd393b9fdd2aaa01821f9c5c9c56659bfd4927f16670cd9b4ec8d.gif" alt="KCSC image">    ＝ 개념 건조수축계수
 
@@ -746,7 +746,7 @@ $$
 
 공칭수평전단강도 <img src="../../assets/571fc0e7c70f675d87a79e400de7a105b16284def8f997c2fb5b7f83afd69561.gif" alt="KCSC image">는 <img src="../../assets/cec0aad066a1c87cf57a86a59c9c8c0db39b78cc862408199ce5aafe578c8fba.gif" alt="KCSC image">로 하며, <img src="../../assets/2bc9fdce1e5f74580ec92b46f93fc5bbc6e55dceb39bdb636a53a87233ee4f34.gif" alt="KCSC image">보다 크게 취할 수 없다. 여기서, <img src="../../assets/a7d1677405c3c64de3a5053d0e55fc55628528d8fdf83fe014001607ffb32afe.gif" alt="KCSC image">는 <img src="../../assets/bc902714c43af32fe60f79e6dee35cadc64c2fa5069788a74805f8387aa073fd.gif" alt="KCSC image">이다.
 
-라. 고려하는 단면에서 계수전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="KCSC image">가 <img src="../../assets/07456864256d0c3c61b2f32029a281490290ed5e39f167ca80c3b6300576ec6f.gif" alt="KCSC image">를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6)의 전단마찰 규정에 부합되도록 해야 한다.
+라. 고려하는 단면에서 계수전단력 $`V_u`$가 <img src="../../assets/07456864256d0c3c61b2f32029a281490290ed5e39f167ca80c3b6300576ec6f.gif" alt="KCSC image">를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6)의 전단마찰 규정에 부합되도록 해야 한다.
 
 마. 4.4.4(2)에서 $`d'`$는 긴장재와 종방향 인장철근의 중심에서 압축측 연단까지의 거리이며, 프리스트레스트콘크리트 부재의경우 <img src="../../assets/10de90c068dfa0c33b3cb96cce78764a34770189c479dfc33736af86d2a42d17.gif" alt="KCSC image"> 이상이어야 한다.
 
@@ -882,7 +882,7 @@ $`\mathbf{I}`$     ＝ 단면도심에서의 단면 2차모멘트(mm<img src="..
 
 <img src="../../assets/f9125b53def6eb6a184b21f5647a6c7e6c825e5e1e662365bd4e9c7e138844fd.gif" alt="KCSC image">  ＝ 부재의 공칭모멘트
 
-<img src="../../assets/7cd24df0b0d2e414678ddeb843fc10f0a2690eb41702eb8c295ec433e332a614.gif" alt="KCSC image">  ＝ 단면의 계수모멘트( &lt; <img src="../../assets/1d0386be8140b60185fe8e3fd7416e1d1eb3f63b1aa612c0f03f6210543e42e9.gif" alt="KCSC image"> )
+$`\mathcal{M}_{u}`$  ＝ 단면의 계수모멘트( &lt; <img src="../../assets/1d0386be8140b60185fe8e3fd7416e1d1eb3f63b1aa612c0f03f6210543e42e9.gif" alt="KCSC image"> )
 
 <img src="../../assets/37fc014b40b40a0df7aa6792d41a9e8ebfe1af0c7bb018b731571a290c0262fc.gif" alt="KCSC image">    ＝ 단면도심에서의 단면 1차 모멘트(mm<img src="../../assets/6b5dd97c0cf49c66607bc1c8dfcc57e72ae1ab7e5c710fb3d43698d109643f1d.gif" alt="KCSC image">)
 
@@ -892,29 +892,29 @@ $`s`$    ＝ 복부철근의 횡방향 간격(mm)
 
 <img src="../../assets/f2ff100c2cfcda3c34244f2331608faa808cf284e05970c1e6e214c6c6d60ffa.gif" alt="KCSC image">    ＝ 횡방향 허용 수평 전단응력
 
-<img src="../../assets/0f8152474ebaeef650ccb3fa2e4454fb97d0301e7a33b2e99afeace349e00c14.gif" alt="KCSC image">   ＝ 콘크리트가 부담하는 공칭전단강도
+$`V_c`$   ＝ 콘크리트가 부담하는 공칭전단강도
 
-<img src="../../assets/90a016d5c65805af9579947c9d0d3c45c7034606f67203e9de2ed54402127d83.gif" alt="KCSC image">   ＝ 전단과 모멘트의 조합에 의해 사인장균열이 발생할 때 콘크리트가 부담하는 공칭전단강도
+$`V_{cs}`$   ＝ 전단과 모멘트의 조합에 의해 사인장균열이 발생할 때 콘크리트가 부담하는 공칭전단강도
 
-<img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="KCSC image">  ＝ 복부의 과도한 주인장응력으로 인해 사인장균열이 발생할 때 콘크리트가 부담하는 공칭전단강도
+$`V_{cw}`$  ＝ 복부의 과도한 주인장응력으로 인해 사인장균열이 발생할 때 콘크리트가 부담하는 공칭전단강도
 
-<img src="../../assets/dd560a336677d824126ce0b68ccecebde3cfe2a7a2478880da516c3517f309ff.gif" alt="KCSC image">   ＝ 사용 고정하중에 의해 발생하는 단면의 전단력
+$`V_d`$   ＝ 사용 고정하중에 의해 발생하는 단면의 전단력
 
-<img src="../../assets/e333c2b47b8e93b1b3e287822a6c3a494b113dbd475b1f201ac2e81ccba4af4a.gif" alt="KCSC image">   ＝ <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">를 발생시키는 외부 작용하중에 의해 발생하는 단면의 계수전단력
+$`V_g`$   ＝ <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">를 발생시키는 외부 작용하중에 의해 발생하는 단면의 계수전단력
 
-<img src="../../assets/f32acd0ca30e4935c1d9fc00da41cb7b18c02a7897d72067d7f51a561986f63a.gif" alt="KCSC image">   ＝ 단면의 유효 프리스트레스 힘의 수직분력
+$`V_p`$   ＝ 단면의 유효 프리스트레스 힘의 수직분력
 
-<img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="KCSC image">   ＝ 전단철근이 부담하는 공칭 전단강도
+$`V_s`$   ＝ 전단철근이 부담하는 공칭 전단강도
 
-<img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="KCSC image">   ＝ 단면의 계수 전단력
+$`V_u`$   ＝ 단면의 계수 전단력
 
 <img src="../../assets/1eb66f5ffc21da4b13c14fc4f82dffe6b99be10c7a17cf16fe4771e1eba6f7d2.gif" alt="KCSC image">   ＝ 외부 작용하중에 의해 인장응력이 발생하는 단면의 최외연에 대한 합성단면의 계수
 
 <img src="../../assets/ac40264135f0bcaf4adae3a28fab267e425ba9f1c00afb43d1cfa33874a10fb7.gif" alt="KCSC image">   ＝ 콘크리트의 단위질량(kg/m<img src="../../assets/4786df485e405c287fed1d75b830466fdf84cff0861b39f2acd9d514de3d6d03.gif" alt="KCSC image">)
 
-<img src="../../assets/eaf81b05a85881c0aaac31f5345b697de95434a11bf4a7496648fe4018b5f64e.gif" alt="KCSC image">    ＝ 철근을 무시한 총 단면의 도심축으로부터 인장측 연단까지의 거리(mm)
+$`y_{\mp}`$    ＝ 철근을 무시한 총 단면의 도심축으로부터 인장측 연단까지의 거리(mm)
 
-<img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="KCSC image">    ＝ 정착단에서 임의점 $`\bar{x}`$까지 프리스트레스 긴장재의 각의 총 변화(rad)
+$`\alpha`$    ＝ 정착단에서 임의점 $`\bar{x}`$까지 프리스트레스 긴장재의 각의 총 변화(rad)
 
 <img src="../../assets/25ec9c6d6123c2f029fd54c4169650dc2cd3de8b09aa0ae0e37457f0bc5fbc34.gif" alt="KCSC image">   ＝ 등가직사각형 응력분포의 깊이와 중립축 거리와의 비
 
@@ -1860,29 +1860,29 @@ $$
 
 ② 콘크리트가 부담하는 전단강도
 
-가. 휨철근에 의한 전체 인장강도의 40 %보다 큰 유효 프리스트레스힘을 받는 부재의 경우, 나에 따라 좀 더 정밀한 계산이 되지 않으면 전단강도 <img src="../../assets/0f8152474ebaeef650ccb3fa2e4454fb97d0301e7a33b2e99afeace349e00c14.gif" alt="KCSC image"> 는 식 (4.5-35)에 따라야 한다.
+가. 휨철근에 의한 전체 인장강도의 40 %보다 큰 유효 프리스트레스힘을 받는 부재의 경우, 나에 따라 좀 더 정밀한 계산이 되지 않으면 전단강도 $`V_c`$ 는 식 (4.5-35)에 따라야 한다.
 
 $$
 V_c = \left( 0.05 \sqrt{f_{ck}} + 4.9 \frac{V_u d_p}{M_u} \right) b_w d_p \tag{4.5-35}
 $$
 
-그러나 <img src="../../assets/0f8152474ebaeef650ccb3fa2e4454fb97d0301e7a33b2e99afeace349e00c14.gif" alt="KCSC image">는 <img src="../../assets/508a20b23a6982a3b25ce32c4ffc488034590cb8550dd9e0b6d6001e376a4b89.gif" alt="KCSC image">보다 작지 않아야 하며, <img src="../../assets/d68bc2f59a5038d4d6e8733ebf7c2565433f70bea0cff1a69a654b0287806fd3.gif" alt="KCSC image">나 나의 값보다 크지 않아야 한다. 그리고 <img src="../../assets/ca0e1ff7bd923b6ebb19c924f4744045ee5a80cf757ac41596339609d28ad4cb.gif" alt="KCSC image">는 1.0보다 크지 않아야 한다. 여기서 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="KCSC image">와 <img src="../../assets/7cd24df0b0d2e414678ddeb843fc10f0a2690eb41702eb8c295ec433e332a614.gif" alt="KCSC image">는 고려단면에서 동시에 발생하는 단면력이다. 식 (4.5-35)를 적용할 때, <img src="../../assets/ca0e1ff7bd923b6ebb19c924f4744045ee5a80cf757ac41596339609d28ad4cb.gif" alt="KCSC image">에서 $`d_p`$는 압축연단에서 프리스트레스 도심까지의 거리이다.
+그러나 $`V_c`$는 <img src="../../assets/508a20b23a6982a3b25ce32c4ffc488034590cb8550dd9e0b6d6001e376a4b89.gif" alt="KCSC image">보다 작지 않아야 하며, <img src="../../assets/d68bc2f59a5038d4d6e8733ebf7c2565433f70bea0cff1a69a654b0287806fd3.gif" alt="KCSC image">나 나의 값보다 크지 않아야 한다. 그리고 <img src="../../assets/ca0e1ff7bd923b6ebb19c924f4744045ee5a80cf757ac41596339609d28ad4cb.gif" alt="KCSC image">는 1.0보다 크지 않아야 한다. 여기서 $`V_u`$와 $`\mathcal{M}_{u}`$는 고려단면에서 동시에 발생하는 단면력이다. 식 (4.5-35)를 적용할 때, <img src="../../assets/ca0e1ff7bd923b6ebb19c924f4744045ee5a80cf757ac41596339609d28ad4cb.gif" alt="KCSC image">에서 $`d_p`$는 압축연단에서 프리스트레스 도심까지의 거리이다.
 
-나. 콘크리트가 부담하는 전단강도 <img src="../../assets/0f8152474ebaeef650ccb3fa2e4454fb97d0301e7a33b2e99afeace349e00c14.gif" alt="KCSC image">는 다음의 <img src="../../assets/90a016d5c65805af9579947c9d0d3c45c7034606f67203e9de2ed54402127d83.gif" alt="KCSC image">또는 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="KCSC image">중에서 작은 값으로 해야 한다.
+나. 콘크리트가 부담하는 전단강도 $`V_c`$는 다음의 $`V_{cs}`$또는 $`V_{cw}`$중에서 작은 값으로 해야 한다.
 
-전단강도 <img src="../../assets/90a016d5c65805af9579947c9d0d3c45c7034606f67203e9de2ed54402127d83.gif" alt="KCSC image">는 식 (4.5-36)을 따라야 한다.
+전단강도 $`V_{cs}`$는 식 (4.5-36)을 따라야 한다.
 
 <img src="../../assets/a39aa800b9eb3bb481b5a839f04228daa72f02bb58a12b1c19a7eec137450155.gif" alt="KCSC image">            (4.5-36)
 
-이 값은 0.14<img src="../../assets/c4ae0fcee9c0ae5b07e86758660dbbbc50bec6605eec4a72398c34d78177eae3.gif" alt="KCSC image">보다 작을 필요는 없고, $`d_p`$는 $`0.8h`$보다 작게 취할 필요가 없다. 외부에서 작용한 계수하중은 상재 고정하중, 토압, 활하중을 포함하며, 이 계수하중으로부터 <img src="../../assets/e333c2b47b8e93b1b3e287822a6c3a494b113dbd475b1f201ac2e81ccba4af4a.gif" alt="KCSC image">와 <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">가 결정된다. 여기서, 외부하중에 의해 휨균열이 발생하는 균열모멘트는 식 (4.5-37)과 같다.
+이 값은 0.14<img src="../../assets/c4ae0fcee9c0ae5b07e86758660dbbbc50bec6605eec4a72398c34d78177eae3.gif" alt="KCSC image">보다 작을 필요는 없고, $`d_p`$는 $`0.8h`$보다 작게 취할 필요가 없다. 외부에서 작용한 계수하중은 상재 고정하중, 토압, 활하중을 포함하며, 이 계수하중으로부터 $`V_g`$와 <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">가 결정된다. 여기서, 외부하중에 의해 휨균열이 발생하는 균열모멘트는 식 (4.5-37)과 같다.
 
 $$
 M_{cr} = \frac{I}{y_t} (0.5 \sqrt{f_{ck}} + f_{pe} - f_d) \tag{4.5-37}
 $$
 
-외부하중에 의해 발생하는 단면의 최대계수모멘트 <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">와 전단력 <img src="../../assets/e333c2b47b8e93b1b3e287822a6c3a494b113dbd475b1f201ac2e81ccba4af4a.gif" alt="KCSC image">는 해당 단면에 최대모멘트를 유발하는 하중조합으로부터 계산해야 한다.
+외부하중에 의해 발생하는 단면의 최대계수모멘트 <img src="../../assets/f0f86c6dcb2599f4642a808687604c48c19d201458386808655cc9a0848cd26c.gif" alt="KCSC image">와 전단력 $`V_g`$는 해당 단면에 최대모멘트를 유발하는 하중조합으로부터 계산해야 한다.
 
-(가) 전단강도 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="KCSC image">는 식 (4.5-38)을 따라야 한다.
+(가) 전단강도 $`V_{cw}`$는 식 (4.5-38)을 따라야 한다.
 
 $$
 V_{cw} = (0.29 \sqrt{f_{ck}} + 0.3 f_{pc}) b_w d_p + V_p \tag{4.5-38}
@@ -1902,7 +1902,7 @@ $$
 
 여기서, <img src="../../assets/b64362871bad16aecfbd1ab37451148a296b77786d7899d6d3a4ccf9e48408d3.gif" alt="KCSC image">는 간격 s내에 있는 전단철근의 단면적이다. <img src="../../assets/c99f278d4d6ab955fcff0fe972a6bbfb8299539b8f04b385a84766781cb70362.gif" alt="KCSC image">는 <img src="../../assets/d15e0658247955539997a56b3579ad1841c1ed61323d02583bbfd17a26e3494f.gif" alt="KCSC image">보다 크게 취해서는 안 되고, d를 0.8<img src="../../assets/34b7965dd50c9bcbf7dbb29e348a9274aff8350e76441f9a8778c8f315e39d68.gif" alt="KCSC image">보다 작게 취할 필요는 없다.
 
-나. 전단철근의 간격 s는 0.75 $`\hbar`$ 또는 600 mm보다 커서는 안 된다. 다만 <img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="KCSC image">가 <img src="../../assets/9e897264be9a682b67e2d48225102cf07020b5a29456de553a0eada32dfaa112.gif" alt="KCSC image">를 초과하면 최대 철근간격은 1/2로 감소시킨다.
+나. 전단철근의 간격 s는 0.75 $`\hbar`$ 또는 600 mm보다 커서는 안 된다. 다만 $`V_s`$가 <img src="../../assets/9e897264be9a682b67e2d48225102cf07020b5a29456de553a0eada32dfaa112.gif" alt="KCSC image">를 초과하면 최대 철근간격은 1/2로 감소시킨다.
 
 다. 전단철근의 최소 단면적은 식 (4.5-40)과 같다.
 
@@ -2432,7 +2432,7 @@ $`i_d`$   : 고정하중에 대한 바닥판의 지간(m)
 
 $`s`$   : 피복층의 두께(mm)
 
-<img src="../../assets/1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif" alt="KCSC image">    : 슬래브의 두께(mm)
+$`t`$    : 슬래브의 두께(mm)
 
 <img src="../../assets/efdec593479730a28cb47cf66a951ddcaec77c4a900e59aa4b5f36d02b3ba5c4.gif" alt="KCSC image"> : 하중의 접촉면 길이(mm)
 
@@ -2596,7 +2596,7 @@ $$
 
 (가) 등분포하중을 받는 경우, 슬래브의 길이 1 m당 일반적으로 슬래브 폭 1m당의 인장철근 단면적의 1/6 이상으로 해야 한다.
 
-(나) 부분분포하중을 받는 경우는 가.항 의 배력철근에 부분분포하중에 대해 필요한 슬래브 폭 1 m당의 인장철근 단면적의 <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="KCSC image">배를 더한 것으로 해야 한다. 이 <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="KCSC image">는 다음에 따라야 한다.
+(나) 부분분포하중을 받는 경우는 가.항 의 배력철근에 부분분포하중에 대해 필요한 슬래브 폭 1 m당의 인장철근 단면적의 $`\alpha`$배를 더한 것으로 해야 한다. 이 $`\alpha`$는 다음에 따라야 한다.
 
 ㉮ 슬래브 중앙부근 재하
 
@@ -2858,7 +2858,7 @@ $`z_n`$      : 받침의 중심간격(m)
 
 #### 4.10.3 구조해석
 
-(1) 거더의 단면력은 격자 구조이론에 의하여 계산해야 한다. 다만 직교로서 바닥판의 지간이 짧고 판구조로 볼 수 있을 때에는 직교이방성 판이론에 따라 단면력을 계산하여도 된다. 한편, 보도가 양측에 설치된 경우 캔틸레버 슬래브의 내민길이가 주거더 간격의 1/2 이하인 경우, 그리고 4.10.2(1) 및 (2)의 규정에 따라 가로보가 설치된 경우에는 다음의 방법에 따라 주거더의 단면력을 계산하여도 좋다. 고정하중은 전체 고정하중에 의한 단면력을 주거더의 개수로 나눈 값을 주거더의 단면력으로 해야 한다. 열차하중은 바닥판의 폭에 주재하하중을 만재시켜서 구한 단면력을 주거더의 개수로 나눈 값으로 하는데 이형(耳형) 계수 <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="KCSC image">, 그 밖의 형태의 거더에는 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="KCSC image">를 곱하여 주거더의 단면력으로 하여도 좋다.(표 4.10-1 참조)
+(1) 거더의 단면력은 격자 구조이론에 의하여 계산해야 한다. 다만 직교로서 바닥판의 지간이 짧고 판구조로 볼 수 있을 때에는 직교이방성 판이론에 따라 단면력을 계산하여도 된다. 한편, 보도가 양측에 설치된 경우 캔틸레버 슬래브의 내민길이가 주거더 간격의 1/2 이하인 경우, 그리고 4.10.2(1) 및 (2)의 규정에 따라 가로보가 설치된 경우에는 다음의 방법에 따라 주거더의 단면력을 계산하여도 좋다. 고정하중은 전체 고정하중에 의한 단면력을 주거더의 개수로 나눈 값을 주거더의 단면력으로 해야 한다. 열차하중은 바닥판의 폭에 주재하하중을 만재시켜서 구한 단면력을 주거더의 개수로 나눈 값으로 하는데 이형(耳형) 계수 $`\alpha`$, 그 밖의 형태의 거더에는 <img src="../../assets/7bfd7ce3702b00bca6a52a80911b875655efd5577f4c124b4d82fb080c86fdfa.gif" alt="KCSC image">를 곱하여 주거더의 단면력으로 하여도 좋다.(표 4.10-1 참조)
 
 <table><caption>표 4.10-1 계수 <img src="../../assets/13274364f97f40e6d118024a9b80a71783d6b0182f45ed31eaa20f1b9d432747.gif" alt="KCSC image"> 및 <img src="../../assets/c2fc44bdddc180846533c46da6e9c92a5256740f13a14121c939c54a3868983e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td> 바닥판의 폭(m) </td> <td> <img src="../../assets/13274364f97f40e6d118024a9b80a71783d6b0182f45ed31eaa20f1b9d432747.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c2fc44bdddc180846533c46da6e9c92a5256740f13a14121c939c54a3868983e.gif" alt="KCSC image"> </td></tr><tr> <td> 5.5 m 이상 5.5 m 미만 </td> <td> 1.1 1.0 </td> <td> 0.95 1.0 </td></tr></tbody></table>
 
@@ -3556,7 +3556,7 @@ $$
 
 ⑥ 전단철근의 설계는 다음 규정에 따라야 한다.
 
-가. 설계전단응력<img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">가 콘크리트의 허용전단응력 <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">를 초과하는 곳은 다음 나에서 아까지의 규정에 따라 전단철근을 두어야 한다.
+가. 설계전단응력$`v_c`$가 콘크리트의 허용전단응력 <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">를 초과하는 곳은 다음 나에서 아까지의 규정에 따라 전단철근을 두어야 한다.
 
 나. 부재축에 직각인 전단철근을 사용하는 경우 전단철근 단면적 $`A_v`$는 식 (4.15-6)에 따라 구해야 한다.
 
@@ -3606,7 +3606,7 @@ $$
 
 나. 슬래브 또는 확대기초가 2방향 슬래브로 작용하여 슬래브의 면에 수직한 위험단면이 집중하중이나 반력을 받는 면적의 주위에 걸쳐 연장되는 경우에는 슬래브 또는 확대기초판은 4.15.7(6)② 및 4.15.7(6)③에 따라 설계해야 한다. 이 때 위험단면의 둘레 길이 <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="KCSC image">는 최소로 되어야 하나 집중하중이나 반력을 받는 면적의 주변에서 d/2보다 가까이 위치시킬 필요는 없다.
 
-② 설계전단응력 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">는 식 (4.15-9)에 의해 구해야 한다.
+② 설계전단응력 $`v_c`$는 식 (4.15-9)에 의해 구해야 한다.
 
 $$
 v_c = \frac{V}{b_0 d} \tag{4.15-9}
@@ -3614,7 +3614,7 @@ $$
 
 여기서, <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="KCSC image">와 <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="KCSC image">는 각각 4.15.7(6)①나에서 정의된 위험단면에서 전단력과 둘레길이이다.
 
-③ 전단철근을 두지 않은 경우 설계 전단응력 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">는 식(4.15-10)에 의해 주어지는 허용전단응력 <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">를 초과하지 않아야 한다.
+③ 전단철근을 두지 않은 경우 설계 전단응력 $`v_c`$는 식(4.15-10)에 의해 주어지는 허용전단응력 <img src="../../assets/890f950bb65de0a9873ed65e5d80f37d1beeb4f8fc7521912ae4008cced5051d.gif" alt="KCSC image">를 초과하지 않아야 한다.
 
 $$
 v_{ca} = 0.08 \left( 1 + \frac{2}{\beta_c} \right) \sqrt{f_{ck}} \tag{4.15-10}
@@ -3634,7 +3634,7 @@ $$
 v_c = 0.08 \sqrt{f_{ck}} + 15.4 \rho_w \frac{Vd}{M} \le 0.15 \sqrt{f_{ck}} \tag{4.15-11}
 $$
 
-② 단일 암거이고, 슬래브와 벽체가 일체로 시공되었을 경우에는 <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="KCSC image">를 <img src="../../assets/c99b440e408ea7f499d47805af6e6c4ab46c5ad8146c009747fb12b6a7832827.gif" alt="KCSC image">보다 작게 취할 필요는 없고, 단순지지된 슬래브에서는 <img src="../../assets/83abf71b78196cb6378ca4cbed89552f4af633d3b507f0fb2dd89af0f128219c.gif" alt="KCSC image">보다 작게 취할 필요가 없다. <img src="../../assets/41d3e8f78e810a8010736ff81db5a53c218177a00b90bd3ea27b4cc359736df1.gif" alt="KCSC image">는 1.0이하이어야 하고, <img src="../../assets/616bfe91a19dcd26c8d98ed654a39eb2a6281b0a6721e6b92a2acb8fa5f5766d.gif" alt="KCSC image">은 고려하는 단면에서 <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="KCSC image">와 동시에 발생하는 실제의 설계휨모멘트이다.
+② 단일 암거이고, 슬래브와 벽체가 일체로 시공되었을 경우에는 $`v_c`$를 <img src="../../assets/c99b440e408ea7f499d47805af6e6c4ab46c5ad8146c009747fb12b6a7832827.gif" alt="KCSC image">보다 작게 취할 필요는 없고, 단순지지된 슬래브에서는 <img src="../../assets/83abf71b78196cb6378ca4cbed89552f4af633d3b507f0fb2dd89af0f128219c.gif" alt="KCSC image">보다 작게 취할 필요가 없다. <img src="../../assets/41d3e8f78e810a8010736ff81db5a53c218177a00b90bd3ea27b4cc359736df1.gif" alt="KCSC image">는 1.0이하이어야 하고, <img src="../../assets/616bfe91a19dcd26c8d98ed654a39eb2a6281b0a6721e6b92a2acb8fa5f5766d.gif" alt="KCSC image">은 고려하는 단면에서 <img src="../../assets/a0c9f396a6b339cb1425befb172452f5041b6631c04d01ae220b7983ffff2f13.gif" alt="KCSC image">와 동시에 발생하는 실제의 설계휨모멘트이다.
 
 (8) 브래킷과 내민받침에 대한 전단설계
 

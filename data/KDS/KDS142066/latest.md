@@ -104,7 +104,7 @@ captured_blocks_sha256: "81433a16959e78bbd7c9f0bc6ce97d1ed69388da88e7a37ba300290
 
 ·<img src="../../assets/1b2d182739d1cf0844eae91b5d1e99ea4f7d4d104c6c470f013b2efaeeecc9dd.gif" alt="V_nh"> : 공칭 수평전단강도, N
 
-·<img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u"> : 설계할 때 고려하는 단면의 계수전단력
+·$`V_u`$ : 설계할 때 고려하는 단면의 계수전단력
 
 ·<img src="../../assets/b4d0cf13f9638c7664f522478a0451ebcd9a5ae702c340085394739c3f512125.gif" alt="beta_d"> : 횡구속 골조에서는 <img src="../../assets/cdcc6671fe57647d38dd8426e60faa4205ade9536100845afe18b6a99b66d72e.gif" alt="beta   _{d} &lt; beta   _{dns}">를, 비횡구속 골조에서는 <img src="../../assets/ccb5f4a5d35a663fdddb18ae6b28321066f9091ab29091db3d036ef0798554af.gif" alt="beta   _{d} &lt; beta   _{ds}">를 사용한다.
 
@@ -170,7 +170,7 @@ $$
 
 ③ 4.2.3에서 규정한 최소 전단연결재가 있고 접촉면이 청결하고 부유물이 없으며 표면이 약 6mm 깊이로 거칠게 만들어진 경우, 공칭수평전단강도 <img src="../../assets/1b2d182739d1cf0844eae91b5d1e99ea4f7d4d104c6c470f013b2efaeeecc9dd.gif" alt="V_nh">는 <img src="../../assets/2f151b5a1d6b09193e51b4144026f185c621e0054c40dd03e1809d92088a3c9e.gif" alt="(1.8+0.6` rho   _{v} f  _{y} )` lambda b  _{v} d">로 하며, <img src="../../assets/16dca94f380ff45aa3f98143237584b2c47cc8790c7013c97d4b8e16909bcd5f.gif" alt="3.5b_v d">보다 크게 취할 수는 없다. <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda">는 KDS 14 20 10(4.4)에 따르며, <img src="../../assets/a7d1677405c3c64de3a5053d0e55fc55628528d8fdf83fe014001607ffb32afe.gif" alt="rho_v">는 <img src="../../assets/bc902714c43af32fe60f79e6dee35cadc64c2fa5069788a74805f8387aa073fd.gif" alt="A_v /(b_v s)">이다.
 
-④ 고려하는 단면에서 계수전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">가 <img src="../../assets/07456864256d0c3c61b2f32029a281490290ed5e39f167ca80c3b6300576ec6f.gif" alt="phi(3.5b_v d)">를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6.2)의 전단마찰 규정에 부합되도록 하여야 한다.
+④ 고려하는 단면에서 계수전단력 $`V_u`$가 <img src="../../assets/07456864256d0c3c61b2f32029a281490290ed5e39f167ca80c3b6300576ec6f.gif" alt="phi(3.5b_v d)">를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6.2)의 전단마찰 규정에 부합되도록 하여야 한다.
 
 ⑤ 4.2.2에서 $`d'`$는 긴장재와 종방향 인장철근의 중심에서 압축측 연단까지의 거리이며, 프리스트레스트콘크리트 부재의 경우 0.8$`\hbar`$ 이상이어야 한다.
 

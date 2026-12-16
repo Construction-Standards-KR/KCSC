@@ -206,7 +206,7 @@ $$
 E_e(t)=\psi(t)\times 8,500\sqrt[3]{f_{cm}(t)} \tag{1.12-2}
 $$
 
-여기서, <img src="../../assets/2860faa37c9c789eac4979a07d77bee8bb891b38e7664c9519265ee0d77f01fb.gif" alt="E_e (t)">:재령<img src="../../assets/1ef319511ef26dc50612a9d82c9d8b188e9da3322f97ac24b74f6f98ac8ebea1.gif" alt="t">일에서유효탄성계수(MPa)
+여기서, <img src="../../assets/2860faa37c9c789eac4979a07d77bee8bb891b38e7664c9519265ee0d77f01fb.gif" alt="E_e (t)">:재령$`t`$일에서유효탄성계수(MPa)
 
 <img src="../../assets/79e13ac0be0234b35bb6b889e34cc3516bf1ace8690697f5491630a2bd5ede6d.gif" alt="psi(t)">:온도가 상승할 때 크리프 영향이 커짐에 따른 탄성계수의 보정계수
 
