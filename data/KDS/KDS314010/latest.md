@@ -297,7 +297,7 @@ $$
 여기서 <img src="../../assets/d503b38b3a3a20e37c7df3229aacfdd401c114544b639b5e9714100d76493d51.gif" alt="KCSC image"> : 유효 내용적 ㎥
 <img src="../../assets/acea6dcc9087f14d8b9dd5e2e26ceb0fda8d6bdc80fd9bc59e2e70f84a33ded8.gif" alt="KCSC image"> : 건물의 길이(벽 중심선으로 부터) m
 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 건물의 폭(벽 중심선으로 부터) m
-<img src="../../assets/107cb6989bcdf8281d982543d65b442e06f138642a09843482385d678d6cafeb.gif" alt="KCSC image"> : 건물의 유효높이(보나 덕트의 하단) m
+$`\bar{h}`$ : 건물의 유효높이(보나 덕트의 하단) m
 
 단위 체적당 환기열량과, 내용적과 온도차에 따른 환기횟수는 냉장고 부하계산 설계에 따르며 4.4-1 및 표 4.4-2와 같다.
 
