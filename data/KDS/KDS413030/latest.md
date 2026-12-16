@@ -684,7 +684,7 @@ $`M_d`$      ：4.4에 정의된 직접강도법에 의한 공칭휨강도 $`M_n
 
 <img src="../../assets/536c38af586dca1b43213508fc5f2d4ca48389a8416b06dce353539f25688741.gif" alt="KCSC image">      ：<img src="../../assets/ed60082030e0a959083ad53e4d1b0d8a0424b16e8078ab745981d4bd9161c279.gif" alt="KCSC image">에서의 단면형상변형좌굴에 대한 공칭휨강도
 
-<img src="../../assets/adfd8f2eb2a9dc150c4273f53c45903903da8f948f5d5ad4d5767db05e35f924.gif" alt="KCSC image">      ：구조물에 횡변위가 발생하는 경우(비가새 골조에 대해), 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
+$`M_{l\bar{i}}`$      ：구조물에 횡변위가 발생하는 경우(비가새 골조에 대해), 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
 
 <img src="../../assets/3baa4d75dc67c15049cd0da59cc6b8f5482c27f995ec721519ef99dfbaf541a9.gif" alt="KCSC image">      ：재료계수의 평균값
 
@@ -706,15 +706,15 @@ $`M_n`$      ：공칭휨강도
 
 <img src="../../assets/b5e464c1770c412f44adcaf52af5488f5c054d3e0df53ba8a73c0850f17ec414.gif" alt="KCSC image">     ：축력이 없을 때 $`F_n = F_y`$ 또는 <img src="../../assets/841a2f6ff797904a62bdc00216937e63a2b5f1cdf2fe59a5ed45cbc3478f9292.gif" alt="KCSC image">로 하여 4.4.3에 따라 도심축 x에 대하여 산정한 설계휨강도
 
-<img src="../../assets/01be44c3f403d3b6393cfb3397fd7ab3d7dc0081768ebee9178e613bb64d0e36.gif" alt="KCSC image">      ：횡변위가 구속된(가새) 구조물에 대해 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
+$`M_{л\bar{i}}`$      ：횡변위가 구속된(가새) 구조물에 대해 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
 
 <img src="../../assets/cb929e2c8477896c1613fe745ff904745c1f8b7d93cb15a3bfe1a2d4103a96a3.gif" alt="KCSC image">, <img src="../../assets/8603407aa4c77949949dee51ef196c7bf6dcfb062f9fb03eb376c0bfffe5fce0.gif" alt="KCSC image"> ：4.4에 따라 산정한 도심축에 대한 공칭휨강도
 
 <img src="../../assets/fad182b45c1516e4cd366ef55f2c5567160208c738cb2415f45dc1a41c37cad3.gif" alt="KCSC image">, <img src="../../assets/afaa9cff9e38fb1705f7405a587185495ccab57e7befd907ce039fda5dcbc241.gif" alt="KCSC image">：도심축에 대한 공칭휨강도
 
-<img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">      ：소성휨모멘트
+$`M_p`$      ：소성휨모멘트
 
-<img src="../../assets/307df0955681dbef838acba5e474f4774d38706a52ba28bb7c3e5b37843f7fed.gif" alt="KCSC image">      ：2차효과를 고려한 소요휨강도
+$`M_s`$      ：2차효과를 고려한 소요휨강도
 
 <img src="../../assets/757e84aed7986c05ff3b539bbb644365ad52474418a906c17dcf8cd5e55fd99f.gif" alt="KCSC image">, <img src="../../assets/0383b68756f1bfe4db4e677fa053dfc2393feadebddf16954773ff6fda13787d.gif" alt="KCSC image"> ：중립축에 대한 소요휨강도
 

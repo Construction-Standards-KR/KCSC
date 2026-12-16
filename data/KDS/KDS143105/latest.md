@@ -1178,7 +1178,7 @@ $`L_h`$   :       보 소성힌지 사이의 거리(mm)
 
 $`L_{in}`$   :       하중도입부의 길이(mm)
 
-<img src="../../assets/be4b28b5aba2cb505861a76ff3d11908300bd5f9bb30070fa9adcf7ca886fc07.gif" alt="KCSC image">   :       최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이(mm)
+$`L_{\bar{n}}`$   :       최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이(mm)
 
 $`L_p`$   :       소성거동을 보장하는 비지지길이의 한계(mm); 최대정모멘트(활하중+충격하중)에 인 접한 지점과 거더 단부 사이의 호의 길이(mm)
 
@@ -1186,79 +1186,79 @@ $`L_r`$   :       비탄성 횡방향 비틀림좌굴을 보장하는 비지지�
 
 $`L_v`$    :       최대전단력 작용점과 전단력이 0인 점 사이의 거리(mm)
 
-<img src="../../assets/793f5c1a5a0eef0ca2a6d94f4e16a61a1fe12104bd9f0cd9d7f8df4924e52319.gif" alt="KCSC image">   :       활하중
+$`L_{\bar{E}}`$   :       활하중
 
-<img src="../../assets/9e3f34db205ab961abbca704079ff0d66b48cab12bdae26dcac9d12629c06ad1.gif" alt="KCSC image">  :       비지지구간에서 1/4지점의 모멘트(N·mm)
+$`M_A`$  :       비지지구간에서 1/4지점의 모멘트(N·mm)
 
-<img src="../../assets/5dd3c9e0f26e6d99deb98f43e732708319fe34d12b9e5a9c5d5a6d69a944b5b2.gif" alt="KCSC image">   :       비지지구간에서 중앙부의 단부모멘트(N·mm); 상부 아치 정점부 위의 고정하중에 의한 휨모멘트(kN·m/m)
+$`M_B`$   :       비지지구간에서 중앙부의 단부모멘트(N·mm); 상부 아치 정점부 위의 고정하중에 의한 휨모멘트(kN·m/m)
 
-<img src="../../assets/925c8e7424023a21f66a8a4630fd8aca6e4f201e90f548bcb37b0379a3d0dffa.gif" alt="KCSC image">  :       비지지구간에서 3/4지점의 모멘트(N·mm); 설계하중에 의한 기둥모멘트(N·mm); 시공 중 활하중에 의한 휨모멘트(kN·m/m)
+$`M_C`$  :       비지지구간에서 3/4지점의 모멘트(N·mm); 설계하중에 의한 기둥모멘트(N·mm); 시공 중 활하중에 의한 휨모멘트(kN·m/m)
 
-<img src="../../assets/a65f5b424491df0631b3ba4754a99f3ebf6e4616a94ffdb62bd552ec79cdb16f.gif" alt="KCSC image">  :       고정하중에 의한 정점부 휨모멘트(kN·m/m)
+$`M_{cD}`$  :       고정하중에 의한 정점부 휨모멘트(kN·m/m)
 
-<img src="../../assets/5c4cdb35b8e168450e1001dd5bcafd684c8eb780c8f334e154cbe00d0bb162dd.gif" alt="KCSC image">  :       지진하중에 의한 정점부 휨모멘트(kN·m/m)
+$`M_{cE}`$  :       지진하중에 의한 정점부 휨모멘트(kN·m/m)
 
-<img src="../../assets/5eb2d77ea0059e7ddd48da099991ef39c6bf14b7e5dc30ab18fff144f5dfa187.gif" alt="KCSC image">  :       정점부 설계휨모멘트(kN·m/m)
+$`M_{ci}`$  :       정점부 설계휨모멘트(kN·m/m)
 
-<img src="../../assets/081eb572ac629cd6cbed809aa42fec762c5cf2a98667956b83eaaddee78512bf.gif" alt="KCSC image">  :       활하중에 의한 정점부 휨모멘트(kN·m/m)
+$`M_{cL}`$  :       활하중에 의한 정점부 휨모멘트(kN·m/m)
 
-<img src="../../assets/111bd9e5a9f0789d33f991b164a2924f14509663db2ad7ff4e5b44802741fa32.gif" alt="KCSC image">  :       강축휨에 대한 휨-비틀림강도(N·mm)
+$`M_{cx}`$  :       강축휨에 대한 휨-비틀림강도(N·mm)
 
-<img src="../../assets/a2738033db67fe8bc3f8abc31eaf5d59729f077f361190e9cebda1781f147af3.gif" alt="KCSC image">  :       상부아치 정점부 위의 고정하중에 의한 휨모멘트(kN·m/m); 정점부와 어깨부의 고정하중 및 휨모멘트의 합 (kN·m/m)
+$`M_D`$  :       상부아치 정점부 위의 고정하중에 의한 휨모멘트(kN·m/m); 정점부와 어깨부의 고정하중 및 휨모멘트의 합 (kN·m/m)
 
-<img src="../../assets/5b237c7dca532ceeab704b9584ad63ade8c8526fa90483569e9506c1469e25e4.gif" alt="KCSC image">   :       탄성 횡좌굴모멘트(N·mm)
+$`M_E`$   :       탄성 횡좌굴모멘트(N·mm)
 
-<img src="../../assets/9901fdf3be4ce845fa8257829579c330519986b2f650c13c630780adad50e023.gif" alt="KCSC image">   :       완공 후 작용하는 휨모멘트(kN·m/m)
+$`M_i`$   :       완공 후 작용하는 휨모멘트(kN·m/m)
 
-<img src="../../assets/f59bcdbceaf96e41896e38c891ee6f5df5cc350ee1806b81093fb7d54e1ce979.gif" alt="KCSC image">  :       가로보의 설계모멘트(N·mm)
+$`M_{ib}`$  :       가로보의 설계모멘트(N·mm)
 
-<img src="../../assets/ddf4191a5621ee89b7f20b375a985b121e9539b8f834da62d95288c0155c40e8.gif" alt="KCSC image">  :       인접보로부터 전달되는 축중하중에 의한 바닥판의 종방향 설계모멘트(N·mm)
+$`M_{il}`$  :       인접보로부터 전달되는 축중하중에 의한 바닥판의 종방향 설계모멘트(N·mm)
 
-<img src="../../assets/87fffdf061ec0d24c77edb6f844b948e2ae45b4749f5bc5740930266f676bf34.gif" alt="KCSC image">  :       인접리브로부터 전달되는 축중하중에 의한 바닥판의 횡방향 설계모멘트(N·mm)
+$`M_{i\bar{i}}`$  :       인접리브로부터 전달되는 축중하중에 의한 바닥판의 횡방향 설계모멘트(N·mm)
 
-<img src="../../assets/a674d3e56353631dca4344da92f2e6acb6b01e748ab07f1142bc3f40b88f1b6d.gif" alt="KCSC image">  :       소성힌지에서의 설계모멘트(N·mm)
+$`M_h`$  :       소성힌지에서의 설계모멘트(N·mm)
 
-<img src="../../assets/2854a6728a104d37eb2ceabd971c660127fb27b0a2bc34289850b4fce536a638.gif" alt="KCSC image"> :       고정하중에 의한 어깨부 휨모멘트(kN·m/m)
+$`M_{hD}`$ :       고정하중에 의한 어깨부 휨모멘트(kN·m/m)
 
-<img src="../../assets/12fac9a3232aa308ffa7ac1bd5192b1008df1d593efe3393fcc87f62987a865c.gif" alt="KCSC image"> :       지진하중에 의한 어깨부 휨모멘트(kN·m/m)
+$`M_{hE}`$ :       지진하중에 의한 어깨부 휨모멘트(kN·m/m)
 
-<img src="../../assets/9cc1916977d59e9b826cdac75347b0064c511f2fbcc06973dc39b6176a1eeac7.gif" alt="KCSC image">  :       어깨부 설계 휨모멘트(kN·m/m)
+$`M_{hi}`$  :       어깨부 설계 휨모멘트(kN·m/m)
 
-<img src="../../assets/3b284d1e394411901b11a8e72d4ea5306c32cdf3dafb45c8dd27f8462c5d3d70.gif" alt="KCSC image">  :       활하중에 의한 어깨부 휨모멘트(kN·m/m)
+$`M_{hL}`$  :       활하중에 의한 어깨부 휨모멘트(kN·m/m)
 
-<img src="../../assets/369f2f248fec3b705254f496bfbcac65c46f8f3b3c8538f3e2dbb8f859858386.gif" alt="KCSC image">   :       완공 후 활하중에 의한 휨모멘트; 트럭하중에 의한 휨모멘트 (kN·m/m)
+$`M_L`$   :       완공 후 활하중에 의한 휨모멘트; 트럭하중에 의한 휨모멘트 (kN·m/m)
 
 $`M_i`$   :       비지지부재 단부에서의 설계하중에 의한 최소모멘트(N·mm)
 
-<img src="../../assets/adfd8f2eb2a9dc150c4273f53c45903903da8f948f5d5ad4d5767db05e35f924.gif" alt="KCSC image">  :       골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차모멘트(N·mm)
+$`M_{l\bar{i}}`$  :       골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차모멘트(N·mm)
 
-<img src="../../assets/ccd93df275ec889bb22f56a0203993b8cb2fce3a44d6f90d0518bbfe200eda16.gif" alt="KCSC image"> :       최대휨강도; 비지지구간에서 모멘트 중 가장 큰 값(N·mm)
+$`M_{\mathrm{max}}`$ :       최대휨강도; 비지지구간에서 모멘트 중 가장 큰 값(N·mm)
 
-<img src="../../assets/9275fa0c3f4ef11e6d47b18321be81741fc9ceb1b362a3249cfe0817c6f7d564.gif" alt="KCSC image"> :       비지지길이 구간 중앙점에서의 강축에 대한 휨모멘트 (N·mm)
+$`M_{m id}`$ :       비지지길이 구간 중앙점에서의 강축에 대한 휨모멘트 (N·mm)
 
 $`M_n`$  :       공칭휨강도(N·mm)
 
-<img src="../../assets/42846dc68abee5b2f042a721fe3787dc0429164c14fe7ddef53082bb2fad338b.gif" alt="KCSC image">  :       압축플랜지 항복기준 공칭휨저항강도 (N·mm)
+$`M_{лc}`$  :       압축플랜지 항복기준 공칭휨저항강도 (N·mm)
 
-<img src="../../assets/925fa406a6cf473aca13d7074581c46f1c131188c0eb39dec921967ce0122a48.gif" alt="KCSC image">  :       내측 지점에서의 공칭휨강도(N·mm)
+$`M_{лp}`$  :       내측 지점에서의 공칭휨강도(N·mm)
 
-<img src="../../assets/01be44c3f403d3b6393cfb3397fd7ab3d7dc0081768ebee9178e613bb64d0e36.gif" alt="KCSC image">  :       골조의 횡변위가 발생하지 않을 때의 하중조합으로 구해진 1차모멘트(N·mm); 인장플랜지 항복기준 공칭휨저항강도 (N·mm)
+$`M_{л\bar{i}}`$  :       골조의 횡변위가 발생하지 않을 때의 하중조합으로 구해진 1차모멘트(N·mm); 인장플랜지 항복기준 공칭휨저항강도 (N·mm)
 
-<img src="../../assets/267c2444e34b61fc940ba80d6fba476c1ffb1138c152b1faa8682c1824297084.gif" alt="KCSC image">   :       $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. (N·mm)
+$`M_o`$   :       $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. (N·mm)
 
-<img src="../../assets/26cbec2c37a6402ecab335cf4c755c2f772eb0f7347962923d1d7168490c56a0.gif" alt="KCSC image">   :       소성휨강도(N·mm)
+$`M_p`$   :       소성휨강도(N·mm)
 
-<img src="../../assets/88cfa75eae22fef6e97bd47dc27a0f19f601fc32da5c47a68565e991445e643b.gif" alt="KCSC image">  :       기둥의 공칭소성휨강도(N·mm)
+$`M_{pc}`$  :       기둥의 공칭소성휨강도(N·mm)
 
-<img src="../../assets/8ed680632f4174bc371e00056c0be9b20e49ab14fe2d0de4212e134446e9213a.gif" alt="KCSC image">  :       유효소성휨강도(N·mm)
+$`M_{pe}`$  :       유효소성휨강도(N·mm)
 
-<img src="../../assets/6996c3a89b592397c0c11aa96c7b6eda97e992650dd92b89bbb0675d98bbf3fb.gif" alt="KCSC image">  :       파형강판의 소성모멘트강도(kN·m/m)
+$`M_{pi}`$  :       파형강판의 소성모멘트강도(kN·m/m)
 
-<img src="../../assets/2745fa8bd6dd921b99df29d8fff6d7c0386b09cdcb8628eff6e5424b027cfa56.gif" alt="KCSC image">  :       콘크리트로 채워진 부재에서 강재 단면의 소성휨강도(N·mm)
+$`M_{ps}`$  :       콘크리트로 채워진 부재에서 강재 단면의 소성휨강도(N·mm)
 
-<img src="../../assets/307df0955681dbef838acba5e474f4774d38706a52ba28bb7c3e5b37843f7fed.gif" alt="KCSC image">   :       설계휨강도(N·mm); 하중조합으로 구해진 소요 2차휨강도 (N·mm)
+$`M_s`$   :       설계휨강도(N·mm); 하중조합으로 구해진 소요 2차휨강도 (N·mm)
 
-<img src="../../assets/7df9b456de3bfba2e26ebe3e6d5e7cea508d043d76d2aacd48529b983f39ec66.gif" alt="KCSC image">  :       가로보의 설계휨강도(N·mm)
+$`M_{sb}`$  :       가로보의 설계휨강도(N·mm)
 
 <img src="../../assets/0170082ade725fe81b174fcc8e50bce4d6c84082dec9dbe73625f68308afe4cf.gif" alt="KCSC image">  :       종방향 리브의 설계휨강도(N·mm)
 
@@ -1290,7 +1290,7 @@ $`M_u`$  :       설계하중에 의한 휨모멘트 ; 설계하중에 의한 �
 
 <img src="../../assets/bc9b85e11ba6ad8a7e6eae0a59849f4e10f9c05fb077c7f96adf1b2d7d2ba6c9.gif" alt="KCSC image">  :       인장플랜지 항복기준 항복모멘트 (N·mm)
 
-$`M_1`$   :       상부아치 정점부까지 고정하중에 의한 휨모멘트(kN·m/m); $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, $`M_2`$와  <img src="../../assets/267c2444e34b61fc940ba80d6fba476c1ffb1138c152b1faa8682c1824297084.gif" alt="KCSC image">또는 <img src="../../assets/9275fa0c3f4ef11e6d47b18321be81741fc9ceb1b362a3249cfe0817c6f7d564.gif" alt="KCSC image">를 선형 보간하여 구한 모멘트 중 $`C_b`$값을 작게 발생시키는 것으로 한다. (N·mm)
+$`M_1`$   :       상부아치 정점부까지 고정하중에 의한 휨모멘트(kN·m/m); $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, $`M_2`$와  $`M_o`$또는 $`M_{m id}`$를 선형 보간하여 구한 모멘트 중 $`C_b`$값을 작게 발생시키는 것으로 한다. (N·mm)
 
 $`M_2`$   :       브레이싱 양단지점에서 플랜지에 압축응력을 발생시키는 강축에 대한 휨모멘트의 최댓값 (N·mm)
 
@@ -1394,7 +1394,7 @@ $`P_u`$   :       설계 축방향 하중; 설계하중에 의한 볼트당 인�
 
 <img src="../../assets/e8c869c5e0c3891671399a5c913e70825a82fbd3a951a57720c0526c2db13626.gif" alt="KCSC image">  :       강재스터드 전단연결재의 공칭전단강도 (N)
 
-<img src="../../assets/b05009eebd3c0fde1fdfa77e1b7e023b35e1dd02ac67934c0595741f51d2ab42.gif" alt="KCSC image">   :       <img src="../../assets/307df0955681dbef838acba5e474f4774d38706a52ba28bb7c3e5b37843f7fed.gif" alt="KCSC image">이 되기 위한 웨브와 압축플랜지의 세장비
+<img src="../../assets/b05009eebd3c0fde1fdfa77e1b7e023b35e1dd02ac67934c0595741f51d2ab42.gif" alt="KCSC image">   :       $`M_s`$이 되기 위한 웨브와 압축플랜지의 세장비
 
 <img src="../../assets/9dfbe9c1bbd3133e57ba823d9bd1d78da7e72add579d989e6d9ea6f795b9f6c2.gif" alt="KCSC image">   :       전단연결재의 설계전단강도(N)
 
