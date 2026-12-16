@@ -46,7 +46,7 @@ captured_blocks_sha256: "90e5833a2c6760eabcc61f46655ec00376507609b1a1f213ebcdef4
 
 ### 1.5 기호의 정의
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">  ：조적벽체 순단면적(mm2)
+$`A_n`$  ：조적벽체 순단면적(mm2)
 
 <img src="../../assets/6e2458d4bf8b03f82cdbca4b3a691632c8abda5432a6269f39a95c6f6d9b374b.gif" alt="KCSC image"> ：전단벽체에 전단응력이 작용하는 순단면적(mm2)
 

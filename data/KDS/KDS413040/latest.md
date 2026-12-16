@@ -192,13 +192,13 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`A_e`$ : $`F_n`$응력상태에서의 유효단면적, mm2
 
-● <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image"> : 순단면적, mm2
+● $`A_n`$ : 순단면적, mm2
 
 ● $`A_0`$: 감소단면적, mm2
 
 ● $`A_s`$: 수직스티프너의 단면적, mm2
 
-● <img src="../../assets/820c6b11b267c80d5d5068c08ed847a5eda4347e8c4954c4c2dd9f9e0a3cf15c.gif" alt="KCSC image">: 스티프너의 유효단면적, mm2
+● $`A_s'`$: 스티프너의 유효단면적, mm2
 
 ● $`A_{st}`$ : 전단스티프너의 총단면적, mm2
 
@@ -1568,7 +1568,7 @@ $$
 P_n = A_n F_t \tag{4.2-2}
 $$
 
-여기서, <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image"> : 피접합부 판재의 순단면, mm2
+여기서, $`A_n`$ : 피접합부 판재의 순단면, mm2
 
 $`F_{\bar{t}}`$ : 볼트머리와 너트 아래에 와셔가 있는 접합부에 대한 공칭인장응력으로,                    다음과 같이 결정한다., MPa
 
@@ -1784,7 +1784,7 @@ $$
 
 <img src="../../assets/61052e80a18fb00592f7d278bd527f397e90b2c298966f171f92e9089f721d10.gif" alt="KCSC image"> : 인장에 대한 저항계수
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image"> : 인장순단면적, mm2
+$`A_n`$ : 인장순단면적, mm2
 
 $`F_x`$ : 3.5.1의 항복강도, MPa
 

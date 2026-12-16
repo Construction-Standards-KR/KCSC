@@ -204,7 +204,7 @@ captured_blocks_sha256: "f629da8eef1519e6676bf09058e9dd93e9beea588d757c1f09f7570
 
 ● 성능시험: 이 기준의 1 ~ 4.8과 4.10~ 4.11 또는 이 기준의 참고문헌에 따라서 성능을 산정할 수 없는 구조부재, 접합부 및 조립재에 대해 실시하는 시험
 
-● 순단면적: 총단면적에서 구멍, 개구부 및 잘라낸 부분의 면적을 감한 단면적, <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">
+● 순단면적: 총단면적에서 구멍, 개구부 및 잘라낸 부분의 면적을 감한 단면적, $`A_n`$
 
 ● 안정성: 골조요소, 골조 또는 구조체가 하중과 형상의 경미한 변동에 대해 대변형을 일으키지 않고 하중을 받을 수 있는 상태
 
@@ -344,7 +344,7 @@ $`A_a`$       ：스티프너를 포함한 부재의 총단면적
 
 <img src="../../assets/800f1fa31200e683c6392d6149c768ee7cfd19ccb4e6b9deb722998cf1867d5b.gif" alt="KCSC image">      ：전단을 받는 부재의 총단면적
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">       ：부재의 순단면적
+$`A_n`$       ：부재의 순단면적
 
 <img src="../../assets/94753a38d709b696d57c3f5ce574f52927676288c2fc24b616a210c6f7fdfb7f.gif" alt="KCSC image">     ：구멍 위치에서의 순단면적
 

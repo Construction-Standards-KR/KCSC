@@ -52,7 +52,7 @@ $`A_a`$  : 요소의 전단면적
 
 <img src="../../assets/efd837ff8bcc6311f6a66189818538d42c4ffd9ca6b2cf95e460c07d82820283.gif" alt="KCSC image">  : 요소의 전단면적 중 압축을 받는 면적
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">  : 웨브 또는 봉의 순단면적,  파이프 또는 강관의 순단면적
+$`A_n`$  : 웨브 또는 봉의 순단면적,  파이프 또는 강관의 순단면적
 
 $`A_v`$  : 전단면적
 
@@ -368,7 +368,7 @@ $`A_e`$  : 유효순단면적
 
 #### 4.1.2 단면적의 산정
 
-(1) 부재의 순단면적 <img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">과 유효순단면적 $`A_e`$는 KDS 14 31 10(4.1)에 따라 산정한다.
+(1) 부재의 순단면적 $`A_n`$과 유효순단면적 $`A_e`$는 KDS 14 31 10(4.1)에 따라 산정한다.
 
 (2) 다만, 알루미늄구조에서는 다음을 고려하여야 한다.
 
@@ -680,7 +680,7 @@ $$
 
 여기서,
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">    : 웨브 또는 봉의 순단면적
+$`A_n`$    : 웨브 또는 봉의 순단면적
 
 <img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 웨브 또는 봉 면적 중 용접의 영향을 받은 면적
 
@@ -702,7 +702,7 @@ $$
 
 여기서,
 
-<img src="../../assets/0ccdbacde32b6a93f7dd7a6bd2e9e73502fbbcde7eb93d2bf49e4ee94538a6eb.gif" alt="KCSC image">    : 파이프 또는 강관의 순단면적
+$`A_n`$    : 파이프 또는 강관의 순단면적
 
 <img src="../../assets/9e0ec61e3a1ee3d2db8ace047af7034f645219ddf8c81d89b53122d6f572f4ac.gif" alt="KCSC image">   : 파이프 또는 강관의 면적 중 용접의 영향을 받은 면적
 
