@@ -742,7 +742,9 @@ $$
 
 ② 각봉 및 대칭상자형 단면의 경우
 
-<img src="../../assets/c05f3007d7a6e0710b2493e045c87e21c1bf9b686a3dc0d7054eb6469c84a8eb.gif" alt="KCSC image">       (4.15-7)
+$$
+L_{pd} = \left[ 0.17 + 0.10 \left( \frac{M_1}{M_2} \right) \right] \left( \frac{E}{F_y} \right) r_y \ge 0.10 \left( \frac{E}{F_y} \right) r_y \tag{4.15-7}
+$$
 
 원형 혹은 정방형 단면의 부재 및 약축에 대해 휨을 받는 보의 경우 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image">에 대한 제한이 없다.
 

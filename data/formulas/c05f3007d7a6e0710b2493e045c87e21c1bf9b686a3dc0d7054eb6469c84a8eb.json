@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L_{pd} = \\left[ 0.17 + 0.10 \\left( \\frac{M_1}{M_2} \\right) \\right] \\left( \\frac{E}{F_y} \\right) r_y \\ge 0.10 \\left( \\frac{E}{F_y} \\right) r_y"
+}

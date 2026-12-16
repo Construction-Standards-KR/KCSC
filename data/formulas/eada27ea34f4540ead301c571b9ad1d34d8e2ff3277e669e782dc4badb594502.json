@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{nt}' = 1.3 F_{nt} - \\frac{F_{nt}}{\\phi F_{nv}} f_v \\le F_{nt}"
+}

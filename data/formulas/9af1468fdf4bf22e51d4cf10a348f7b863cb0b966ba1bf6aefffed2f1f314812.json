@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_n = [0.6 F_u A_{nv} + U_{bs} F_u A_{nt}] \\le [0.6 F_y A_{gv} + U_{bs} F_u A_{nt}]"
+}

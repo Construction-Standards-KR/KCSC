@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\tan^4 \\alpha = \\frac{1 + \\frac{t_w L}{2 A_c}}{1 + t_w h \\left( \\frac{1}{A_b} + \\frac{h^3}{360 I_c L} \\right)}"
+}
