@@ -136,9 +136,9 @@ $`M_a`$ : 지표면에서 지주의 휨모멘트(kN.m)
 
 $`Q_a`$ : 허용 수직지지력
 
-<img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> : 극한 수직지지력
+$`Q_u`$ : 극한 수직지지력
 
-<img src="../../assets/95aaa756471edc5c5e836ae8c47772d32d0fe71a5e96180a182fac764afe0095.gif" alt="KCSC image"> : 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력
+$`Q_0`$ : 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력
 
 $`P`$ : 하중조합에 의해 결정된 말뚝의 축하중 (kN)
 
@@ -148,17 +148,17 @@ $`P_u`$ : 나선형 말뚝의 허용설계축하중을 산정할 때 사용하�
 
 $`s`$ : 말뚝의 길이 방향 횡보강 철근의 간격 (mm)
 
-<img src="../../assets/3cc6359b54071968b2279a46fba0b1fc73de9e7ae2a08e89e7fc59d6e23cbace.gif" alt="KCSC image"> : 극한지지력으로부터 허용지지력을 산정하기 위한 안전계수
+$`SF`$ : 극한지지력으로부터 허용지지력을 산정하기 위한 안전계수
 
-<img src="../../assets/0397e482843da26fa788911c35f868c3f25ad9fa69c1d2b09fda84d54f706793.gif" alt="KCSC image"> : 철근과 케이싱을 무시한 말뚝단면의 탄성 단면계수 (mm3)
+$`S_m`$ : 철근과 케이싱을 무시한 말뚝단면의 탄성 단면계수 (mm3)
 
-<img src="../../assets/ad0ae3b5dfe164ebee9d39f7ee6ba641fd9949a8e309ee83b378f80e74ca135a.gif" alt="KCSC image"> : 얕은기초의 수직 총침하량
+$`S_t`$ : 얕은기초의 수직 총침하량
 
 $`S_1`$ : 근입깊이의 1/3깊이를 기준하여 4.2에 명시된 허용횡방향 지지력(kPa)
 
 $`S_3`$ : 근입깊이에 해당하는 깊이를 기준하여 4.2에 명시된 허용횡방향지지력(kPa)
 
-<img src="../../assets/4c7a2b3f0dbb22d38674dd4d931cc92655b14cd31388dec500bdadb201269eea.gif" alt="KCSC image"> : 기초저면 위에 있는 원지반의 유효 단위중량
+$`\gamma_s^f`$ : 기초저면 위에 있는 원지반의 유효 단위중량
 
 $`\rho_s`$ : 나선철근체적비 (나선철근체적/콘크리트체적)
 
@@ -598,19 +598,19 @@ $$
 
 여기서, $`Q_a`$ = 허용 수직지지력
 
-<img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image"> = 극한 수직지지력 , 최대 3,000 kPa로 제한한다.
+$`Q_u`$ = 극한 수직지지력 , 최대 3,000 kPa로 제한한다.
 
-<img src="../../assets/95aaa756471edc5c5e836ae8c47772d32d0fe71a5e96180a182fac764afe0095.gif" alt="KCSC image"> = 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력(즉, <img src="../../assets/ed0f3537c9793f1a1ebbce5915b933fc371b2a409f94f16953771939004c8e60.gif" alt="KCSC image">, 여기서 <img src="../../assets/4c7a2b3f0dbb22d38674dd4d931cc92655b14cd31388dec500bdadb201269eea.gif" alt="KCSC image">와 $`D_i`$는 기초저면 위에 있는 원지반의 유효 단위체적중량과 깊이)
+$`Q_0`$ = 기초의 저면 수평선에서 상부지반의 유효중량에 의한 압력(즉, <img src="../../assets/ed0f3537c9793f1a1ebbce5915b933fc371b2a409f94f16953771939004c8e60.gif" alt="KCSC image">, 여기서 $`\gamma_s^f`$와 $`D_i`$는 기초저면 위에 있는 원지반의 유효 단위체적중량과 깊이)
 
-<img src="../../assets/3cc6359b54071968b2279a46fba0b1fc73de9e7ae2a08e89e7fc59d6e23cbace.gif" alt="KCSC image"> = 안전계수(3 이상)
+$`SF`$ = 안전계수(3 이상)
 
 ##### 4.2.4.2 침하량
 
-(1) 얕은기초의 총침하량 <img src="../../assets/ad0ae3b5dfe164ebee9d39f7ee6ba641fd9949a8e309ee83b378f80e74ca135a.gif" alt="KCSC image">의 산정방법은 KDS 11 50 05에 따른다.
+(1) 얕은기초의 총침하량 $`S_t`$의 산정방법은 KDS 11 50 05에 따른다.
 
 ##### 4.2.4.3 극한 수직지지력
 
-(1) 얕은기초의 극한 수직지지력 <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image">는 KDS 11 50 05에 따라 산정한 <img src="../../assets/8bd7583d4c5c6da1b55b53b96e3f300f6a69b27ff48b2494bcba6eec3c915246.gif" alt="KCSC image">로 한다.
+(1) 얕은기초의 극한 수직지지력 $`Q_u`$는 KDS 11 50 05에 따라 산정한 <img src="../../assets/8bd7583d4c5c6da1b55b53b96e3f300f6a69b27ff48b2494bcba6eec3c915246.gif" alt="KCSC image">로 한다.
 
 ### 4.3 기초벽, 옹벽, 근입 지주 및 지지대
 
@@ -972,7 +972,7 @@ KDS 41 17 00의 내진설계범주 ‘C’ 또는 ‘D’에 해당하는 구조
 
 말뚝에 사용하는 재료의 허용응력은 표 4.5-1에서 규정한 값을 초과해서는 안 된다.
 
-<table><caption>표 4.5-1 말뚝에 사용하는 재료의 허용응력</caption><tbody><tr> <td> 재료 종류 및 조건 </td> <td> 최대허용응력1) </td></tr><tr> <td> 1. 압축을 받는 콘크리트 또는 그라우트2) </td> <td>   </td></tr><tr> <td> • 4.5.3.2(7)에 따른 영구케이싱된 현장타설 </td> <td> <img src="../../assets/8e0764228ea3c300e9636ecbb0a6ac725fc01e1ad5d63a7b6aebc13ea2a75d81.gif" alt="KCSC image"> </td></tr><tr> <td> • 강관 및 기타 영구케이싱 또는 암반 속 현장타설 </td> <td> <img src="../../assets/5ba2f91ea438022c981590de6c6b188349393531ac8a37af293feecfe385be46.gif" alt="KCSC image"> </td></tr><tr> <td> • 영구케이싱이 없는 현장타설 </td> <td> <img src="../../assets/abd833f5f228d0690a502d060acc14635b7de7c0184bb8fd2cd04d27b00ac52b.gif" alt="KCSC image"> </td></tr><tr> <td> • 프리캐스트 </td> <td> <img src="../../assets/5ba2f91ea438022c981590de6c6b188349393531ac8a37af293feecfe385be46.gif" alt="KCSC image"> </td></tr><tr> <td> • 프리스트레스트 프리캐스트 </td> <td> <img src="../../assets/1ab17f9b1e825fe079b65dc1217ad45bc4ce45e68d217d59b5b9edd7e8cecd86.gif" alt="KCSC image"> </td></tr><tr> <td> 2. 압축을 받는 철근   </td> <td> <img src="../../assets/171e8ecc247a38dfd0e98aeb527ca0858ae27cb18bd7cd38ccc35d717aa49517.gif" alt="KCSC image"> </td></tr><tr> <td> 3. 압축을 받는 강재 </td> <td>   </td></tr><tr> <td> • 콘크리트충전강관 내부의 코어 </td> <td> <img src="../../assets/f77aaa5460bc1ce4e716d031d8031550c64dcab9ca47691025735598708c5b07.gif" alt="KCSC image"> </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <img src="../../assets/f77aaa5460bc1ce4e716d031d8031550c64dcab9ca47691025735598708c5b07.gif" alt="KCSC image"> </td></tr><tr> <td> • 마이크로파일용 강관 </td> <td> <img src="../../assets/a6f562976d8383aca42ea2faff4669af2be425623e8b941451060c92a4ad3b2b.gif" alt="KCSC image"> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <img src="../../assets/a1416ac202a993c12912635bde46931aa8f7e9e4ce74dc56af456d75fb2dc1ed.gif" alt="KCSC image"> </td></tr><tr> <td> • 나선형 강재 </td> <td> <img src="../../assets/ad0e0f675fcf46f1f20ca5a2c377b46ce8ff7fa66f17c1a3981636588a07d1da.gif" alt="KCSC image"> </td></tr><tr> <td> 4. 인장을 받는 철근 </td> <td>   </td></tr><tr> <td> • 마이크로파일 내부 철근 </td> <td> <img src="../../assets/26c5f9673102a3d98e6975c03eeb3167500c0f35dd635a24977b5b486ed6bb08.gif" alt="KCSC image">  </td></tr><tr> <td> • 이외 철근 </td> <td> <img src="../../assets/2bd03cb79a222769cc68528ed130fa048228dba747a6705f8cbd7f4d2b584335.gif" alt="KCSC image"> </td></tr><tr> <td> 5. 인장을 받는 강재 </td> <td>   </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <img src="../../assets/35927ef05580594f202b2b954e979128f196fbcb1dbe10dae82d8d9140f59595.gif" alt="KCSC image"> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <img src="../../assets/a1416ac202a993c12912635bde46931aa8f7e9e4ce74dc56af456d75fb2dc1ed.gif" alt="KCSC image"> </td></tr><tr> <td> • 나선형 강재 </td> <td> <img src="../../assets/ad0e0f675fcf46f1f20ca5a2c377b46ce8ff7fa66f17c1a3981636588a07d1da.gif" alt="KCSC image"> </td></tr><tr> <td> 6. 목재 </td> <td>  KDS 41 50 00에 따른다. </td></tr><tr> <td colspan="2"> 1) <code>f_{ck}</code>는 콘크리트 또는 그라우트의 설계기준압축강도, <img src="../../assets/346542ce4b30fa0a7336505be6f7f7bf7a59001266fade03a1fb920844e38e0f.gif" alt="KCSC image">는 유효 프리스트레스 힘에 의한 총콘크리트단면에 대한 압축응력, <code>f_y</code>는 철근의 설계기준항복강도, <code>F_x</code>는 강재의 설계기준항복강도, <code>F_u</code>는 강재의 최소인장강도. 2) 콘크리트 순단면적에 적용하는 응력(콘크리트 표면 안의 총단면에 적용하는 응력. 임시 또는 영구 케이싱이 사용되는 경우 케이싱의 내면이 콘크리트 표면으로 고려되어야 한다.). </td></tr></tbody></table>
+<table><caption>표 4.5-1 말뚝에 사용하는 재료의 허용응력</caption><tbody><tr> <td> 재료 종류 및 조건 </td> <td> 최대허용응력1) </td></tr><tr> <td> 1. 압축을 받는 콘크리트 또는 그라우트2) </td> <td>   </td></tr><tr> <td> • 4.5.3.2(7)에 따른 영구케이싱된 현장타설 </td> <td> <code>0.40f_{ck}</code> </td></tr><tr> <td> • 강관 및 기타 영구케이싱 또는 암반 속 현장타설 </td> <td> <code>0.33f_{ck}</code> </td></tr><tr> <td> • 영구케이싱이 없는 현장타설 </td> <td> <code>0.30f_{ck}</code> </td></tr><tr> <td> • 프리캐스트 </td> <td> <code>0.33f_{ck}</code> </td></tr><tr> <td> • 프리스트레스트 프리캐스트 </td> <td> <code>0.33f_{ck}-0.27f_{pc}</code> </td></tr><tr> <td> 2. 압축을 받는 철근   </td> <td> <code>0.40f_y \le 200\text{MPa}</code> </td></tr><tr> <td> 3. 압축을 받는 강재 </td> <td>   </td></tr><tr> <td> • 콘크리트충전강관 내부의 코어 </td> <td> <code>0.50F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <code>0.50F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 마이크로파일용 강관 </td> <td> <code>0.40F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <code>0.35F_y \le 110\text{MPa}</code> </td></tr><tr> <td> • 나선형 강재 </td> <td> <code>0.60F_y \le 0.50F_u</code> </td></tr><tr> <td> 4. 인장을 받는 철근 </td> <td>   </td></tr><tr> <td> • 마이크로파일 내부 철근 </td> <td> <code>0.60f_y</code>  </td></tr><tr> <td> • 이외 철근 </td> <td> <code>0.50f_y \le 165\text{MPa}</code> </td></tr><tr> <td> 5. 인장을 받는 강재 </td> <td>   </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <code>0.50F_y &lt; 220\text{MPa}</code> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <code>0.35F_y \le 110\text{MPa}</code> </td></tr><tr> <td> • 나선형 강재 </td> <td> <code>0.60F_y \le 0.50F_u</code> </td></tr><tr> <td> 6. 목재 </td> <td>  KDS 41 50 00에 따른다. </td></tr><tr> <td colspan="2"> 1) <code>f_{ck}</code>는 콘크리트 또는 그라우트의 설계기준압축강도, <code>f_{pc}</code>는 유효 프리스트레스 힘에 의한 총콘크리트단면에 대한 압축응력, <code>f_y</code>는 철근의 설계기준항복강도, <code>F_x</code>는 강재의 설계기준항복강도, <code>F_u</code>는 강재의 최소인장강도. 2) 콘크리트 순단면적에 적용하는 응력(콘크리트 표면 안의 총단면에 적용하는 응력. 임시 또는 영구 케이싱이 사용되는 경우 케이싱의 내면이 콘크리트 표면으로 고려되어야 한다.). </td></tr></tbody></table>
 
 (7) 케이싱된 현장타설말뚝의 허용압축응력 증가
 

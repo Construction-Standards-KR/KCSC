@@ -6546,7 +6546,7 @@ $$
 V_u = q_u b_e \tag{4.7-1}
 $$
 
-여기서, <img src="../../assets/46ac11667a837e895aa17fedaf634a8d3d2788e58eea0ca6475cba1cbd0e62dd.gif" alt="KCSC image">는 계수하중에 의한 전단 응력이고, $`b_e`$는 연결 방향의 길이로서 일반적인 경우 500 mm이다.
+여기서, $`Q_u`$는 계수하중에 의한 전단 응력이고, $`b_e`$는 연결 방향의 길이로서 일반적인 경우 500 mm이다.
 
 <img src="../../assets/d9606db7b2957f0b3745bddffa636d5ea744d4871eac594c548b93676d385e58.gif" alt="KCSC image">
 

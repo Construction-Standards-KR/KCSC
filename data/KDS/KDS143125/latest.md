@@ -1082,7 +1082,7 @@ $`S`$ : 주강관의 탄성단면계수 (mm2)
 
 접합 형상이 다음의 적용한계 내에 있을 때만 이 규정을 적용할 수 있다.
 
-(1) 연결부(접합부) 편심: K형 접합에 대하여,  <img src="../../assets/474a4f62f9a70a3b752aca5947222c2ff60371eec3ce95bbac5fe2bcd0c06e46.gif" alt="KCSC image">, 여기서 $`D`$는 바깥지름, <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image">는 지강관에서 떨어진 거리로서 양의 수를 나타낸다.
+(1) 연결부(접합부) 편심: K형 접합에 대하여,  <img src="../../assets/474a4f62f9a70a3b752aca5947222c2ff60371eec3ce95bbac5fe2bcd0c06e46.gif" alt="KCSC image">, 여기서 $`D`$는 바깥지름, $`e`$는 지강관에서 떨어진 거리로서 양의 수를 나타낸다.
 
 (2) 지강관 각도: <img src="../../assets/53e3b36d9006d29a4f5a76db6b01b70ee89ddfa789688693f166730720095cfb.gif" alt="KCSC image">
 
@@ -1196,7 +1196,7 @@ $`S`$ : 주강관의 탄성단면계수 (mm2)
 
 접합형상이 다음 한계 내에 있을 때에만 이 규정을 적용할 수 있다.
 
-(1) 연결부(접합부) 편심 : K형 접합에 대하여, <img src="../../assets/b90d53290d9fd015695704febddd64efd5b23f38438c42d1a841b300f7e5073f.gif" alt="KCSC image">. 여기서, $`H`$는 주강관의 높이, <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image">는 지강관에서 떨어진 거리로 양의 수이다.
+(1) 연결부(접합부) 편심 : K형 접합에 대하여, <img src="../../assets/b90d53290d9fd015695704febddd64efd5b23f38438c42d1a841b300f7e5073f.gif" alt="KCSC image">. 여기서, $`H`$는 주강관의 높이, $`e`$는 지강관에서 떨어진 거리로 양의 수이다.
 
 (2) 지강관 각도 : <img src="../../assets/53e3b36d9006d29a4f5a76db6b01b70ee89ddfa789688693f166730720095cfb.gif" alt="KCSC image">
 

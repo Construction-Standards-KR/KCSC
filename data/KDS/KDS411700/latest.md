@@ -162,43 +162,43 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  $`A_e`$   : 1층에서 지진하중 방향에 평행한 전단벽의 전단단면적, ㎡
 
-·  <img src="../../assets/eecf28308074fc9093aba63b1116193ed9d2605338710e9e40c4bf8eec79c6d7.gif" alt="KCSC image">    : 건물 i층의 층응답가속도
+·  $`a_i`$    : 건물 i층의 층응답가속도
 
-·  <img src="../../assets/200f83ea7d35d4721009e5f6677f81dc0db7031e5f102baa766fcb6f6e176c47.gif" alt="KCSC image">   :  i층에서 x모드의 층가속도,
+·  $`A_{fx}`$   :  i층에서 x모드의 층가속도,
 
-·  <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">   : 비구조요소의 증폭계수
+·  $`a_p`$   : 비구조요소의 증폭계수
 
 ·  $`b`$    : 구조물의 가장 짧은 평면치수로서 $`d`$에 대하여 직각으로 측정된 값, m
 
-·  <img src="../../assets/3db2008787ac8185a2759cfb23002f18bc420ffac33487c86582d80bb186bf52.gif" alt="KCSC image">   : 유효감쇠(<img src="../../assets/ad4ab924d942dfa575e11ccb81e329ead5350307e3864e5ecfd41d14d048549d.gif" alt="KCSC image">)에 대한 표 16.3-1의 수치계수
+·  $`B_D`$   : 유효감쇠($`\beta_D`$)에 대한 표 16.3-1의 수치계수
 
 ·  $`d`$     : 구조물의 가장 긴 평면치수, m
 
 ·  $`D`$    : 탱크(또는 저장용기) 직경
 
-·  <img src="../../assets/54c9d9153a74eaab221bea940287172adf1f7f7b7449baf71df88cf4e2759ebe.gif" alt="KCSC image">    : 탱크(또는 저장용기) 내부 직경
+·  $`D_i`$    : 탱크(또는 저장용기) 내부 직경
 
-·  <img src="../../assets/7b7689f92f76597d08c83ccb40ce65ebf78bca7645c8b5ec2bdc8f3ecc5f6d9a.gif" alt="KCSC image">   : 비구조요소의 동적증폭계수 (그림 18.2-1)
+·  $`D_{AF}`$   : 비구조요소의 동적증폭계수 (그림 18.2-1)
 
-·  <img src="../../assets/4964c76e1296a2a3ce19013780811fc98ab4d67689c6f0447b89c2fca366d80c.gif" alt="KCSC image">   : 1층에서 지진하중 방향에 평행한 전단벽의 길이, m
+·  $`D_e`$   : 1층에서 지진하중 방향에 평행한 전단벽의 길이, m
 
-·  <img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">   : 면진시스템의 강성중심에서 식 (16.3-2)로 구한 설계변위, m
+·  $`D_D`$   : 면진시스템의 강성중심에서 식 (16.3-2)로 구한 설계변위, m
 
-·  <img src="../../assets/521533d705d9f953835d16ab073a3b18ab213a6a169272ca732983acf0b6169b.gif" alt="KCSC image">   : 면진시스템의 강성중심에서 식 (16.3-3)로 구한 최대변위, m
+·  $`D_M`$   : 면진시스템의 강성중심에서 식 (16.3-3)로 구한 최대변위, m
 
-·  <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">    : 비구조요소가 수용해야 할 지진에 의한 상대변위
+·  $`D_p`$    : 비구조요소가 수용해야 할 지진에 의한 상대변위
 
-·  <img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image">   : 비구조요소가 수용해야 할 지진에 의한 상대변위로 건물의 중요도계수가 고려된 값
+·  $`D_{p1}`$   : 비구조요소가 수용해야 할 지진에 의한 상대변위로 건물의 중요도계수가 고려된 값
 
-·  <img src="../../assets/73521a247c93a03a9bfc62039134bfdd2a51a255a6fe06a27a958d4a5278b192.gif" alt="KCSC image"> :비틀림에 의한 추가변위를 포함한 면진시스템의 총 설계변위, m
+·  $`D_{TD}`$ :비틀림에 의한 추가변위를 포함한 면진시스템의 총 설계변위, m
 
-·  <img src="../../assets/306c9ea3121ffe64d766e32a233e158c79ffd12323424a4a6841dd0765c70ada.gif" alt="KCSC image"> :비틀림에 의한 추가변위를 포함한 면진시스템의 총 최대변위, m
+·  $`D_{TM}`$ :비틀림에 의한 추가변위를 포함한 면진시스템의 총 최대변위, m
 
-·  <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image">    : 면진 상부구조의 질량중심과 면진시스템의 강성중심 사이의 실제 편심거리와 힘의 방향 에 직각인 건물 치수 중 최댓값의 5%로 정의되는 우발편심거리를 합한 값, m
+·  $`e`$    : 면진 상부구조의 질량중심과 면진시스템의 강성중심 사이의 실제 편심거리와 힘의 방향 에 직각인 건물 치수 중 최댓값의 5%로 정의되는 우발편심거리를 합한 값, m
 
-·  <img src="../../assets/2114bb32b9a66246f99a61d8181a4963c5e75b9c835c814862b3fbb9a47f4e9f.gif" alt="KCSC image">   :설계변위에서의 사이클당 소산에너지, kN·m
+·  $`E_D`$   :설계변위에서의 사이클당 소산에너지, kN·m
 
-·  <img src="../../assets/b08274339efbe62fc09403fc7f4c46b6ca2d26241a20024dfab6b6a365e702a9.gif" alt="KCSC image"> : 한 사이클의 하중재하 시 면진장치에서 소산된 에너지로서 힘－변위 곡선에 따라 둘러싸인 면적, kN·m
+·  $`E_{loop}`$ : 한 사이클의 하중재하 시 면진장치에서 소산된 에너지로서 힘－변위 곡선에 따라 둘러싸인 면적, kN·m
 
 ·  <img src="../../assets/210a1f6562a5d857287e1f2d7c41538ba47d7529319fe4a5b5091265d614e520.gif" alt="KCSC image">  : 최대변위에서의 사이클당 소산에너지, kN·m
 
@@ -302,7 +302,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/645585a499c90e895b2e64c84c4073b1d007f4fa30a2d94d296ef541b7366fc6.gif" alt="KCSC image">      : 구조물의 밑면으로부터 비구조요소가 부착된 높이
 
-·  <img src="../../assets/ad4ab924d942dfa575e11ccb81e329ead5350307e3864e5ecfd41d14d048549d.gif" alt="KCSC image">   : 식 (16.5-7)로 구한 설계변위시 면진시스템 유효감쇠
+·  $`\beta_D`$   : 식 (16.5-7)로 구한 설계변위시 면진시스템 유효감쇠
 
 ·  $`\beta_{eff}`$  : 식 (16.5-2)로 구한 개개 면진장치의 유효감쇠
 
@@ -2078,7 +2078,7 @@ $$
 
 <img src="../../assets/139a54786dba064b6b19bb2e229b1cff6b6adf2585558cfeda803123dc3a2058.gif" alt="KCSC image">：최대고려지진의 1초주기 스펙트럼가속도
 
-<img src="../../assets/3db2008787ac8185a2759cfb23002f18bc420ffac33487c86582d80bb186bf52.gif" alt="KCSC image">,<img src="../../assets/c034a5b09a7bb8d191e87b2dde0c69d1adb2d697a635e78bb2af8b3101a15094.gif" alt="KCSC image">：유효감쇠(<img src="../../assets/ad4ab924d942dfa575e11ccb81e329ead5350307e3864e5ecfd41d14d048549d.gif" alt="KCSC image">,<img src="../../assets/4b093a08b4f54f0b4591db0be60252b44f4df84cff85c1db03d59510eade0213.gif" alt="KCSC image">)에 대한 감쇠계수 (표 16.3-1에 따른다.)
+$`B_D`$,<img src="../../assets/c034a5b09a7bb8d191e87b2dde0c69d1adb2d697a635e78bb2af8b3101a15094.gif" alt="KCSC image">：유효감쇠($`\beta_D`$,<img src="../../assets/4b093a08b4f54f0b4591db0be60252b44f4df84cff85c1db03d59510eade0213.gif" alt="KCSC image">)에 대한 감쇠계수 (표 16.3-1에 따른다.)
 
 <img src="../../assets/8204b260571368d385b3728f664566f0f61d73df0c0c8e2d0ff1b29b2ffaae81.gif" alt="KCSC image">：설계변위에서 면진구조물의 유효주기
 
@@ -2090,7 +2090,7 @@ $$
 
 <table><caption>표 16.3-1 유효감쇠에 따른 감쇠계수, <img src="../../assets/7d07ded4fd20a87c8be16ad9251f6663be254eb476aee7b1d247cf8660ee0040.gif" alt="KCSC image"> 또는 <img src="../../assets/2193cab8f676f340d9402975f9c3bb6e51f37ab6fcf57437f9258ed689c4b014.gif" alt="KCSC image"></caption><tbody><tr> <td> 유효 감쇠, <img src="../../assets/04659dced46df7753a04c461494241e5e09ffe79378af92e2eabb57457bb2d32.gif" alt="KCSC image"> 또는 <img src="../../assets/ea2c835d7d8d04a8c4acaca099713a30e80fc7a88a0ecd03abcffcdca8a06613.gif" alt="KCSC image">(임계퍼센트)a,b </td> <td> <img src="../../assets/f5c4bb366866f30c0a64b3ef315cbd6190b8482a9a42dfa4e8bbade001f6b433.gif" alt="KCSC image"> 또는 <img src="../../assets/58cae64bb29d31aa285f550706752b714aab901d62440f32f0135425fceda793.gif" alt="KCSC image"> </td></tr><tr> <td> ≤2 </td> <td> 0.8 </td></tr><tr> <td> 5 </td> <td> 1.0 </td></tr><tr> <td> 10 </td> <td> 1.2 </td></tr><tr> <td> 20 </td> <td> 1.5 </td></tr><tr> <td> 30 </td> <td> 1.7 </td></tr><tr> <td> 40 </td> <td> 1.9 </td></tr><tr> <td> ≥50 </td> <td> 2.0 </td></tr><tr> <td colspan="2"> a 감쇠계수는 16.5.3(2)에 따라 결정된 면진시스템의 유효감쇠에 근거해야 한다. b 주어진 유효감쇠 이외의 유효감쇠에 해당하는 감쇠계수는 선형보간으로 구한다. </td></tr></tbody></table>
 
-(2) 면진시스템 요소들의 총 설계변위 <img src="../../assets/73521a247c93a03a9bfc62039134bfdd2a51a255a6fe06a27a958d4a5278b192.gif" alt="KCSC image">와 총 최대변위 <img src="../../assets/306c9ea3121ffe64d766e32a233e158c79ffd12323424a4a6841dd0765c70ada.gif" alt="KCSC image">는 다음 식보다 작아서는 안 된다.
+(2) 면진시스템 요소들의 총 설계변위 $`D_{TD}`$와 총 최대변위 $`D_{TM}`$는 다음 식보다 작아서는 안 된다.
 
 $$
 D_{TD} = D_D \left[ 1 + y \frac{12 e}{b^2 + d^2} \right] \tag{16.3-4}
@@ -2100,9 +2100,9 @@ $$
 D_{TM} = D_M \left[ 1 + y \frac{12 e}{b^2 + d^2} \right] \tag{16.3-5}
 $$
 
-여기서, <img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">：설계변위, m
+여기서, $`D_D`$：설계변위, m
 
-<img src="../../assets/521533d705d9f953835d16ab073a3b18ab213a6a169272ca732983acf0b6169b.gif" alt="KCSC image">：최대변위, m
+$`D_M`$：최대변위, m
 
 $`b`$  ：구조물의 가장 짧은 평면치수. $`d`$에 대하여 직 각으로 측정된 값, m
 
@@ -2110,7 +2110,7 @@ $`d`$ ：구조물의 가장 긴 평면치수, m
 
 $`y`$ ：지진방향과 직각인 대상요소와 면진시스템의 강성중심과의 거리, m
 
-<img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image"> ：면진 상부구조의 질량 중심과 면진시스템의 강성중심 사이의 실제 편심거리와 힘의 방향에 직각인 건물 치수 중 최댓값의 5%로 정의되는 우발편심거리를 합한 값, m
+$`e`$ ：면진 상부구조의 질량 중심과 면진시스템의 강성중심 사이의 실제 편심거리와 힘의 방향에 직각인 건물 치수 중 최댓값의 5%로 정의되는 우발편심거리를 합한 값, m
 
 #### 16.3.7 최소 지진력
 
@@ -2164,9 +2164,9 @@ $$
 
 가. 설계 풍하중 값으로 20회 반복가력
 
-나. 다음의 변위증분에 대하여 각각 3회 반복가력：0.25<img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">, 0.5<img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">, 1.0<img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">, 1.0<img src="../../assets/521533d705d9f953835d16ab073a3b18ab213a6a169272ca732983acf0b6169b.gif" alt="KCSC image">,
+나. 다음의 변위증분에 대하여 각각 3회 반복가력：0.25$`D_D`$, 0.5$`D_D`$, 1.0$`D_D`$, 1.0$`D_M`$,
 
-다. 총 최대변위에 대하여 3회 반복가력 1.0<img src="../../assets/306c9ea3121ffe64d766e32a233e158c79ffd12323424a4a6841dd0765c70ada.gif" alt="KCSC image">
+다. 총 최대변위에 대하여 3회 반복가력 1.0$`D_{TM}`$
 
 ② 시험의 생략
 
@@ -2222,7 +2222,7 @@ $$
 
 (1) 최대·최소 유효강성
 
-설계변위에서 면진시스템의 최대유효강성 <img src="../../assets/afd0a26cab34c3b4fea4b8aab752820a760965b9f5abeb9b01121aff01242f73.gif" alt="KCSC image">와 최소유효강성 <img src="../../assets/29ee291f4a2e170ed22bc9a3323852f9cd197b64746c0128ab5c2af126d3e158.gif" alt="KCSC image">은 16.5.2(1)①나.의 1.0<img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image"> 변위에 대한 반복시험결과에 기초하여 다음 식에 따라 산정한다.
+설계변위에서 면진시스템의 최대유효강성 <img src="../../assets/afd0a26cab34c3b4fea4b8aab752820a760965b9f5abeb9b01121aff01242f73.gif" alt="KCSC image">와 최소유효강성 <img src="../../assets/29ee291f4a2e170ed22bc9a3323852f9cd197b64746c0128ab5c2af126d3e158.gif" alt="KCSC image">은 16.5.2(1)①나.의 1.0$`D_D`$ 변위에 대한 반복시험결과에 기초하여 다음 식에 따라 산정한다.
 
 $$
 k_{Dmax} = \frac{\sum \left| F_D^+ \right|_{max} + \sum \left| F_D^- \right|_{max}}{2 D_D} \tag{16.5-3}
@@ -2260,7 +2260,7 @@ $$
 
 (2) 유효감쇠
 
-설계변위와 최대변위에서 면진시스템의 유효감쇠 <img src="../../assets/ad4ab924d942dfa575e11ccb81e329ead5350307e3864e5ecfd41d14d048549d.gif" alt="KCSC image">, <img src="../../assets/4b093a08b4f54f0b4591db0be60252b44f4df84cff85c1db03d59510eade0213.gif" alt="KCSC image">는 16.5.2(1)①나.의 1.0<img src="../../assets/7b914d8bd469224ef1c11e28460f5fd54085d25fbe9b64ecedfae3c9f6497297.gif" alt="KCSC image">와 1.0<img src="../../assets/521533d705d9f953835d16ab073a3b18ab213a6a169272ca732983acf0b6169b.gif" alt="KCSC image"> 변위에 대한 반복시험결과에 기초하여 다음 식에 따라 각각 산정한다.
+설계변위와 최대변위에서 면진시스템의 유효감쇠 $`\beta_D`$, <img src="../../assets/4b093a08b4f54f0b4591db0be60252b44f4df84cff85c1db03d59510eade0213.gif" alt="KCSC image">는 16.5.2(1)①나.의 1.0$`D_D`$와 1.0$`D_M`$ 변위에 대한 반복시험결과에 기초하여 다음 식에 따라 각각 산정한다.
 
 $$
 \beta_D = \frac{\sum E_D}{2 \pi k_{Dmax} D_D^2} \tag{16.5-7}
@@ -2764,13 +2764,13 @@ $$
 
 여기서,
 
-<img src="../../assets/200f83ea7d35d4721009e5f6677f81dc0db7031e5f102baa766fcb6f6e176c47.gif" alt="KCSC image">: i층에서 x모드의 층가속도,
+$`A_{fx}`$: i층에서 x모드의 층가속도,
 
 <img src="../../assets/57157534a575fbb8c18e51aadd99bc26ea5fc6f6f85249dadc80f89aee59b94d.gif" alt="KCSC image"> : i층에서 x모드의 모드참여계수,
 
 <img src="../../assets/71b1f4ac84b5a3aa87a56732f6438e2831cec984978344c58f0b42b9f00130b9.gif" alt="KCSC image"> : x모드의 스펙트럼가속도,
 
-<img src="../../assets/7b7689f92f76597d08c83ccb40ce65ebf78bca7645c8b5ec2bdc8f3ecc5f6d9a.gif" alt="KCSC image">: 비구조요소의 동적증폭계수. 비구조요소의 고유주기 <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">와 건물의 x 모드의 고유주기 <img src="../../assets/ab140e63ccf66503b3cee08564854ae8e6b93d0b7c587309e77fabe1715e44b7.gif" alt="KCSC image">의 비율의 함수로서 그림 18.2-1로부터 구한다.
+$`D_{AF}`$: 비구조요소의 동적증폭계수. 비구조요소의 고유주기 <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">와 건물의 x 모드의 고유주기 <img src="../../assets/ab140e63ccf66503b3cee08564854ae8e6b93d0b7c587309e77fabe1715e44b7.gif" alt="KCSC image">의 비율의 함수로서 그림 18.2-1로부터 구한다.
 
 (3) 간략층응답스펙트럼은 각 모드의 층가속도스펙트럼중 최댓값으로 결정하나 건물저면의 스펙트럼가속도보다는 커야 한다.
 
@@ -2782,7 +2782,7 @@ $$
 
 #### 18.2.3 상대변위
 
-(1) 비구조요소가 수용해야 할 지진에 의한 상대변위 <img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image">는 다음과 같이 계산한다.
+(1) 비구조요소가 수용해야 할 지진에 의한 상대변위 $`D_{p1}`$는 다음과 같이 계산한다.
 
 $$
 D_{pI} = D_p I_E \tag{18.2-6}
@@ -2792,35 +2792,35 @@ $$
 
 <img src="../../assets/9af9d0e41fbf51c0cd26cdd9c0d62bd8e94c29fe612a154fcfe2c26cd58ef3b2.gif" alt="KCSC image"> : 2.2의 중요도계수
 
-<img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">: 아래 (1)과 (2)의 규정에 의해 산정되는 상대변위
+$`D_p`$: 아래 (1)과 (2)의 규정에 의해 산정되는 상대변위
 
-① 동일한 구조물 또는 구조시스템상의 수직 위치가 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
+① 동일한 구조물 또는 구조시스템상의 수직 위치가 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 $`D_p`$는 다음과 같이 계산한다.
 
 $$
 D_p = \delta_{x.A} - \delta_{y.A} \tag{18.2-7}
 $$
 
-혹은 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 7.3.3의 응답스펙트럼해석법 혹은 7.3.4.2의 선형시간이력해석에 의해 구해진 값을 사용할 수 있다.
+혹은 $`D_p`$는 7.3.3의 응답스펙트럼해석법 혹은 7.3.4.2의 선형시간이력해석에 의해 구해진 값을 사용할 수 있다.
 
-<img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음 값을 초과할 필요는 없다.
+$`D_p`$는 다음 값을 초과할 필요는 없다.
 
 $$
 D_p = (X - Y) \frac{\Delta_{a.A}}{h_{sx}} \tag{18.2-8}
 $$
 
-② 독립된 2개의 구조물 또는 구조시스템상의 수직 위치가 각각 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음과 같이 계산한다.
+② 독립된 2개의 구조물 또는 구조시스템상의 수직 위치가 각각 $`\mathcal{X}`$와 $`\mu`$인 두 연결점에 대하여 $`D_p`$는 다음과 같이 계산한다.
 
 $$
 D_p = |\delta_{xA}| + |\delta_{yB}| \tag{18.2-9}
 $$
 
-<img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">는 다음 값을 초과할 필요는 없다.
+$`D_p`$는 다음 값을 초과할 필요는 없다.
 
 $$
 D_p = \frac{X \Delta_{aA}}{h_{sx}} + \frac{Y \Delta_{aB}}{h_{sx}} \tag{18.2-10}
 $$
 
-여기서,<img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">：비구조요소가 수용해야 할 지진에 의한 상대변위
+여기서,$`D_p`$：비구조요소가 수용해야 할 지진에 의한 상대변위
 
 <img src="../../assets/df6bc04d1712a8bb4d23f2e2a691ae18ce203a0c6ef6bbd79be57b1623323e0c.gif" alt="KCSC image">：허용층간변위를 정의하기 위하여 사용된 층고
 
@@ -2900,7 +2900,7 @@ $$
 
 <img src="../../assets/90e4aeedf3823cd6989909504a129687e0294e8c8f46c6dbe8bab14d69d8b43a.gif" alt="KCSC image">：커튼월, 상점 앞면, 칸막이벽에서 유리의 탈락이 발생하는 상대변위로 해석 혹은 실험을 통해 산정하되 13mm 보다 커야 한다.
 
-<img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image">：18.2.3에 의해 산정되는 구조물의 상대변위
+$`D_{p1}`$：18.2.3에 의해 산정되는 구조물의 상대변위
 
 단, 다음 조건을 만족하는 경우 예외로 한다.
 
@@ -2984,11 +2984,11 @@ $$
 
 #### 18.3.7 피난경로상의 계단 및 램프
 
-(1) 지진력저항시스템의 일부가 아니고 단지 그에 부착된 피난경로상의 계단 및 램프는 다이어프램 변형을 포함하여 18.2.3에 정의된 지진 상대변위 <img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image">를 수용할 수 있어야 한다. 순 상대변위는 임의의 수평방향으로 발생한다고 가정해야 한다. 이러한 요소는 다음의 요구 사항에 따라 직접적으로 구조에 지지되거나 기계적 연결 및 고정장치를 통해 지지되어야 한다.
+(1) 지진력저항시스템의 일부가 아니고 단지 그에 부착된 피난경로상의 계단 및 램프는 다이어프램 변형을 포함하여 18.2.3에 정의된 지진 상대변위 $`D_{p1}`$를 수용할 수 있어야 한다. 순 상대변위는 임의의 수평방향으로 발생한다고 가정해야 한다. 이러한 요소는 다음의 요구 사항에 따라 직접적으로 구조에 지지되거나 기계적 연결 및 고정장치를 통해 지지되어야 한다.
 
-① 슬롯 형 또는 대형 구멍이 있는 슬라이딩 연결부, 키퍼 어셈블리 또는 엔드 스톱이 있는 슬라이딩 베어링 지지부, 금속 부착물의 변형에 의한 이동을 허용하는 연결부는 수직방향 지지능력의 손실 혹은 변위에 의한 압축력의 유발없이 <img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image"> 혹은 13mm 중 큰 값에 해당하는 변위를 수용할 수 있어야 한다.
+① 슬롯 형 또는 대형 구멍이 있는 슬라이딩 연결부, 키퍼 어셈블리 또는 엔드 스톱이 있는 슬라이딩 베어링 지지부, 금속 부착물의 변형에 의한 이동을 허용하는 연결부는 수직방향 지지능력의 손실 혹은 변위에 의한 압축력의 유발없이 $`D_{p1}`$ 혹은 13mm 중 큰 값에 해당하는 변위를 수용할 수 있어야 한다.
 
-② 키퍼 어셈블리 또는 엔드 스톱이 없는 슬라이딩 베어링 지지대는 수직 지지력의 손실없이 1.5<img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image"> 혹은 25mm 중 큰 값에 해당하는 변위를 수용할 수 있어야 한다. 이탈방지 장치는 파손시 연직지지력의 상실을 초래해지 않는다면 허용된다.
+② 키퍼 어셈블리 또는 엔드 스톱이 없는 슬라이딩 베어링 지지대는 수직 지지력의 손실없이 1.5$`D_{p1}`$ 혹은 25mm 중 큰 값에 해당하는 변위를 수용할 수 있어야 한다. 이탈방지 장치는 파손시 연직지지력의 상실을 초래해지 않는다면 허용된다.
 
 ③ 금속 지지대는 ②에 정의된 상대변위를 수용할 수 있는 회전능력을 가져야 한다. 이 금속 지지대의 강도는 볼트 전단, 용접 파괴 또는 다른 취성 파괴모드에 의해 지배되어서는 안된다.
 
@@ -3000,7 +3000,7 @@ $$
 
 (1) 치장벽돌을 제외하고 구조물에 부착되거나 구조물을 둘러싸는 외부의 비구조벽 패널 또는 그 요소는 18.2.3에 정의된 상대변위와 온도 변화로 인한 움직임을 수용하도록 설계되어야 한다. 이러한 요소는 다음의 요구 사항을 만족시키도록 구조물에 직접 부착되거나 기계적 정착 및 고정 장치를 통해 지지되어야 한다.
 
-① 연결부 및 패널 조인트는 18.2.3에서 결정된 상대 지진 변위 (<img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image">) 또는 13mm 중 큰 값에 해당하는 층변형을 수용할 수 있어야 한다.
+① 연결부 및 패널 조인트는 18.2.3에서 결정된 상대 지진 변위 ($`D_{p1}`$) 또는 13mm 중 큰 값에 해당하는 층변형을 수용할 수 있어야 한다.
 
 ② 미끄러짐 혹은 나사산이 있는 강봉의 휨을 통해 층변형을 수용하도록 설계된 연결부는 다음의 요구조건 모두를 만족해야 한다.
 
@@ -3020,7 +3020,7 @@ L = 강봉의 순길이 (mm)
 
 d = 강봉의 직경 (mm)
 
-<img src="../../assets/80d57fa46a7df22d9d3d2dd3d27cbd2e90617f4390aaf54328b66ab60c15ef96.gif" alt="KCSC image"> = 상대변위 요구량 (mm)
+$`D_{p1}`$ = 상대변위 요구량 (mm)
 
 ③ 연결 부재 자체는 용접부 또는 용접부 부근의 콘크리트 파손 또는 취성 파괴를 방지하기에 충분한 연성 및 회전능력을 가져야 한다.
 
@@ -3280,13 +3280,13 @@ d = 강봉의 직경 (mm)
 
 #### 19.2.1 중량 합계의 25% 미만일 경우
 
-(1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25%보다 작은 경우, 건물외구조물에 작용하는 설계지진력은 18장에 따라 산정하여야 한다. 여기서 $`R_p`$와 <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">의 값은 18장의 규정에 따라 결정하여야 한다. 지지구조물은 그 유효중량에 건물외구조물의 중량을 포함하여 8장 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계하여야 한다.
+(1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25%보다 작은 경우, 건물외구조물에 작용하는 설계지진력은 18장에 따라 산정하여야 한다. 여기서 $`R_p`$와 $`a_p`$의 값은 18장의 규정에 따라 결정하여야 한다. 지지구조물은 그 유효중량에 건물외구조물의 중량을 포함하여 8장 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계하여야 한다.
 
 #### 19.2.2 중량 합계의 25% 이상일 경우
 
 (1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25% 이상인 경우, 건물외구조물의 설계지진력은 건물외구조물과 지지구조물로 구성된 전체 시스템의 해석결과로부터 다음과 같이 결정한다.
 
-① 건물외구조물의 고유주기 $`T`$가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 $`R`$값은 지지구조물의 $`R`$값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 $`R_p`$의 값은 표 19.3-2에 명시된 건물외구조물의 $`R`$값을 사용하며, <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">값은 1.0을 사용한다.
+① 건물외구조물의 고유주기 $`T`$가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 $`R`$값은 지지구조물의 $`R`$값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 $`R_p`$의 값은 표 19.3-2에 명시된 건물외구조물의 $`R`$값을 사용하며, $`a_p`$값은 1.0을 사용한다.
 
 ② 건물외구조물의 고유주기 $`T`$가 0.06초 이상인 경우에는 건물외구조물과 지지구조물은 적절한 강성과 유효중량 분포를 갖는 조합 모델로 함께 모델링해야 한다. 조합구조물은 건물외구조물 또는 지지구조물의 $`R`$값 중 더 작은 값을 조합 시스템의 $`R`$값으로 정하여 19.4에 따라 설계하여야 한다. 건물외구조물과 부속물은 함께 해석한 후 건물외구조물에 가해진 힘에 대하여 설계하여야 한다.
 
@@ -3610,7 +3610,7 @@ $$
 
 여기서,
 
-<img src="../../assets/54c9d9153a74eaab221bea940287172adf1f7f7b7449baf71df88cf4e2759ebe.gif" alt="KCSC image"> : 탱크(또는 저장용기) 내부 직경
+$`D_i`$ : 탱크(또는 저장용기) 내부 직경
 
 <img src="../../assets/36c5b478b086d93113cc9ef21cd794a43cb56ee3762205b2446cb1e902c6b314.gif" alt="KCSC image"> : 탱크(또는 저장용기) 내부의 액체 높이
 
@@ -3776,7 +3776,7 @@ $$
 \delta_s = 0.42 D_i I_E S_{ac} \tag{19.6-13}
 $$
 
-<img src="../../assets/54c9d9153a74eaab221bea940287172adf1f7f7b7449baf71df88cf4e2759ebe.gif" alt="KCSC image">는 원통형 탱크일 경우 탱크의 내부 직경, 직사각형 탱크일 경우 고려 대상 지진력에 평행한 방향의 탱크 내부 길이 $`L`$을 사용한다.
+$`D_i`$는 원통형 탱크일 경우 탱크의 내부 직경, 직사각형 탱크일 경우 고려 대상 지진력에 평행한 방향의 탱크 내부 길이 $`L`$을 사용한다.
 
 ② 슬로싱에 대비한 탱크의 여유고를 결정하는 경우 중요도계수 $`I_{\text{Б}}`$= 1.0을 적용한다.
 

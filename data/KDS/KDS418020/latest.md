@@ -104,7 +104,7 @@ $`b`$   : 유리판의 너비
 
 $`E`$   : 유리판의 탄성계수
 
-<img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image">   : 편심거리
+$`e`$   : 편심거리
 
 <img src="../../assets/3dd5071bd7a712115e7cd68adc2bfb7727893010e9981fd80a75fa325c328e0b.gif" alt="KCSC image">  : 접합유리 및 복층유리에서 중간막 재료의 전단탄성계수
 

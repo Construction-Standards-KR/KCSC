@@ -2512,7 +2512,7 @@ $$
 M_n = M_p \left( 1.07 - 0.7 \frac{D_p}{D_t} \right) \tag{4.3-148}
 $$
 
-여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image"> : 콘크리트 바닥판의 상단에서 소성모멘트의 중립축까지의 거리 (mm)
+여기서, $`D_p`$ : 콘크리트 바닥판의 상단에서 소성모멘트의 중립축까지의 거리 (mm)
 
 <img src="../../assets/9607bf65169088ffe8d70c990be1dd0da199006f7f0b03626e2215cad06967d6.gif" alt="KCSC image"> : 합성단면의 전체높이 (mm)
 
@@ -2538,7 +2538,7 @@ $$
 M_n = M_p \left( 1.0 - 0.95 \frac{D_p}{D_t} \right) \tag{4.3-151}
 $$
 
-여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image">  : 콘크리트 바닥판의 상단에서 소성모멘트 중립축까지의 거리 (mm)
+여기서, $`D_p`$  : 콘크리트 바닥판의 상단에서 소성모멘트 중립축까지의 거리 (mm)
 
 <img src="../../assets/9607bf65169088ffe8d70c990be1dd0da199006f7f0b03626e2215cad06967d6.gif" alt="KCSC image">  : 합성단면의 전체높이 (mm)
 
@@ -2616,7 +2616,7 @@ $$
 D_p \le 0.42 D_t \tag{4.3-158}
 $$
 
-여기서, <img src="../../assets/f756fbbcb6d800fb8717fc5642d5fc5071c3012e54c657cc04dcb44145775966.gif" alt="KCSC image"> : 소성모멘트 상태에서 콘크리트 바닥판의 상단에서 중립축까지의 거리 (mm)
+여기서, $`D_p`$ : 소성모멘트 상태에서 콘크리트 바닥판의 상단에서 중립축까지의 거리 (mm)
 
 <img src="../../assets/9607bf65169088ffe8d70c990be1dd0da199006f7f0b03626e2215cad06967d6.gif" alt="KCSC image"> : 합성단면의 전체높이 (mm)
 
@@ -5562,7 +5562,7 @@ $`F_y`$: 파형강판의 항복강도 (MPa)
 
 ###### 4.5.4.3.5 이음부 강도
 
-(1) 휨에 대해서만 설계하는 경우에 이음부 강도, <img src="../../assets/f420f120505a33d467698c3b510ea5497c6bcdd04f3af18928542adcb09c37d4.gif" alt="KCSC image">는 $`M_{pi}`$이상이어야 한다. 압축력과 휨을 동시에 고려할 경우에 이음부 강도 <img src="../../assets/4dc3a0635315ec4de7d6eeeaa4320d3fae275cb1a707187dd97e865d6505b8a5.gif" alt="KCSC image">는 $`T_i`$ 이상이어야 한다. 압축 및 휨에 의한 이음부 공칭강도 <img src="../../assets/c667ed1d7a6178be8512be04d3c96f51bbffaab9388c4683f110b74671a1c97e.gif" alt="KCSC image"> 및  <img src="../../assets/0397e482843da26fa788911c35f868c3f25ad9fa69c1d2b09fda84d54f706793.gif" alt="KCSC image">은 국내·외 기준에 등재된 값의 사용을 원칙으로 한다.
+(1) 휨에 대해서만 설계하는 경우에 이음부 강도, <img src="../../assets/f420f120505a33d467698c3b510ea5497c6bcdd04f3af18928542adcb09c37d4.gif" alt="KCSC image">는 $`M_{pi}`$이상이어야 한다. 압축력과 휨을 동시에 고려할 경우에 이음부 강도 <img src="../../assets/4dc3a0635315ec4de7d6eeeaa4320d3fae275cb1a707187dd97e865d6505b8a5.gif" alt="KCSC image">는 $`T_i`$ 이상이어야 한다. 압축 및 휨에 의한 이음부 공칭강도 <img src="../../assets/c667ed1d7a6178be8512be04d3c96f51bbffaab9388c4683f110b74671a1c97e.gif" alt="KCSC image"> 및  $`S_m`$은 국내·외 기준에 등재된 값의 사용을 원칙으로 한다.
 
 (2) 이음부는 설계하중에 의한 이음부의 휨모멘트와 <img src="../../assets/fa40287f0c30a2e029d97fe0c80bf2675dbebf5c0af5f5cf2e7ad1a0b69b5bc7.gif" alt="KCSC image"> 중 큰 값을 사용하여 설계한다.
 
