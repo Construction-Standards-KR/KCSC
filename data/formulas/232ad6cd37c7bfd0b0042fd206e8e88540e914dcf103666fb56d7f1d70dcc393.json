@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "r_{o,avg} = \\sqrt{x_{o,avg}^2 + y_{o,avg}^2 + \\frac{I_{x,avg} + I_{y,avg}}{A_{avg}}}"
+}

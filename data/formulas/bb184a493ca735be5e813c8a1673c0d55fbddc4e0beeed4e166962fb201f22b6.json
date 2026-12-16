@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{xf} = \\frac{t(t^2b^2 + 4bd^3 - 4bd^3\\cos^2(\\theta) + t^2bd + d^4 - d^4\\cos^2(\\theta))}{12(b+d)}"
+}

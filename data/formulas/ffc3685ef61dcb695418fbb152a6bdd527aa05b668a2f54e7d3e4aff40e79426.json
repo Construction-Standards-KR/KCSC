@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{yf} = \\frac{t(b^4 + 4db^3 + 6d^2b^2\\cos(\\theta) + 4d^3b\\cos^2(\\theta) + d^4\\cos^2(\\theta))}{12(b+d)}"
+}

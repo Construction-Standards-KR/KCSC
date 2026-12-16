@@ -1802,7 +1802,7 @@ $$
 
 <img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> = 기둥의 브레이싱이 되지 않은 길이(mm4)
 
-<img src="../../assets/e12c136a8248bb4d43b4550c8ee1d0487c0e97dcb93946da42eece97eb9118f3.gif" alt="KCSC image"> = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4)
+$`I_2`$ = 들보 혹은 다른 구속 부재의 단면 2차 모멘트(mm4)
 
 $`L_2`$= 들보 혹은 다른 구속 부재의 지지점간의 거리(mm)
 

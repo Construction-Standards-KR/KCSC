@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "J_{avg} = \\frac{J_g L_g + J_{net} L_{net}}{L}"
+}

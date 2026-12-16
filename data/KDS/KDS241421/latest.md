@@ -738,7 +738,7 @@ $$
 
 여기서, <img src="../../assets/cfc405aab7e7e74e8cc75294fa6f601a4f0505d48104b303392508ae841148f6.gif" alt="KCSC image">= 콘크리트의 탄성계수(MPa)
 
-<img src="../../assets/e12c136a8248bb4d43b4550c8ee1d0487c0e97dcb93946da42eece97eb9118f3.gif" alt="KCSC image">= 도심축에 대한 콘크리트 총단면의 단면2차모멘트(<img src="../../assets/6b95cb3c20b052a7fee7e01f81cd41dee1af795ef66dd9deb9e9a906c6f9072b.gif" alt="KCSC image">)
+$`I_2`$= 도심축에 대한 콘크리트 총단면의 단면2차모멘트(<img src="../../assets/6b95cb3c20b052a7fee7e01f81cd41dee1af795ef66dd9deb9e9a906c6f9072b.gif" alt="KCSC image">)
 
 $`E_s`$= 종방향 철근의 탄성계수(MPa)
 
