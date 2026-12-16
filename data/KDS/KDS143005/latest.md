@@ -546,9 +546,9 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`s`$         :       구멍의 핏치 (mm) 또는 띠철근 간격 (mm)
 
-● <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">         :       부재의 두께 (mm) 또는 원형강관의 두께 (mm)
+● $`t_{\ddagger}`$         :       부재의 두께 (mm) 또는 원형강관의 두께 (mm)
 
-● <img src="../../assets/adf4b3bb5cec811c92755e25d94eb8dcddc2ecb0cdddd399512af681a10e7c8a.gif" alt="KCSC image">         :       집중력을 전달하는 플랜지 또는 접합판의 두께 (mm)
+● $`t_b`$         :       집중력을 전달하는 플랜지 또는 접합판의 두께 (mm)
 
 ● $`t_c`$         :       기둥면과 접한 콘크리트의 두께(mm)
 
@@ -558,9 +558,9 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/c80f4462ea6dcc383fd79f5490ecca475f2b7172fb5202caf54198c9d90079d3.gif" alt="KCSC image">         :       기둥 복부판 두께 (mm)
 
-● <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">         :       플레이트 폭 (mm)
+● $`w`$         :       플레이트 폭 (mm)
 
-● <img src="../../assets/cc41c2a7d7b0a27cb91646cfe9ee40f46d6f9d9fd58312a3e1a34eb212849843.gif" alt="KCSC image">        :       데크플레이트 골의 평균 폭(mm)
+● $`w_r`$        :       데크플레이트 골의 평균 폭(mm)
 
 ● $`\hat{z}`$         :       변단면 부재에서 작은 단면에서부터의 거리 (mm)
 

@@ -106,7 +106,7 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (1) 압축력을 받는 충전형 합성부재의 단면은 조밀, 비조밀, 세장요소(표 4.3-1을 참조)로 분류한다. 충전형 합성단면의 압축 강재요소 중 최대 폭두께비가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하지 않는다면 조밀로 분류한다. 하나 또는 그 이상의 압축 강재요소의 최대 폭두께비가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하고 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하지 않는다면 비조밀로 분류한다. 압축 강재요소 중에서 최대 폭두께비가 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하는 요소가 있으면 세장으로 분류한다. 최대 허용 폭두께비는 표 4.3-1을 따른다.
 
-(2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께(<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
+(2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께($`t_{\ddagger}`$)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
 
 <table><caption>표 4.3-1 압축력을 받는 충전형 합성부재 압축 강재요소의 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> 조밀/비조밀 </td> <td> <code>\lambda_r</code> 비조밀/세장 </td> <td> <code>\lambda_{\max}</code> 최대허용 </td></tr><tr> <td> 각형강관1) </td> <td> <code>b</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>D</code>/<code>t</code> </td> <td> <code>\frac{0.15E}{F_y}</code> </td> <td> <code>\frac{0.19E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
@@ -114,7 +114,7 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (1) 휨을 받는 충전형 합성부재의 단면은 조밀, 비조밀, 세장으로 분류한다. 충전형합성단면의 압축강재요소 중 최대폭두께비가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하지 않는다면 조밀로 분류한다. 하나 또는 그 이상의 압축강재요소의 최대폭두께비가 <img src="../../assets/817a3b7d8056da4a78ab4257cac0b2ed39357603ef8b182dbc35fb6263892c41.gif" alt="KCSC image">를 초과하고 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하지 않는다면 비조밀로 분류한다. 압축강재요소 중에서 최대폭두께비가 <img src="../../assets/5076302dd85dee29290304e0ca08a0730127b6f6bfdbf7fa8b408b8b95b65c2d.gif" alt="KCSC image">를 초과하는 요소가 있으면 세장으로 분류한다. 최대허용 폭두께비는 표 4.3-2를 따른다.
 
-(2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께(<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
+(2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께($`t_{\ddagger}`$)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
 
 <table><caption>표 4.3-2 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td> <td> <code>\lambda_{\max}</code> (최대허용) </td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td> <code>i</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 각형강관1)의 웨브 </td> <td> <code>h</code>/<code>t</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>L</code>/<code>t</code> </td> <td> <code>\frac{0.09E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
@@ -512,7 +512,7 @@ $`M_n`$은 동바리의 영향을 고려하여 항복한계상태에 대해 탄�
 
 강재보와 데크플레이트 슬래브로 이루어진 합성부재의 설계휨강도는 4.5.2(1)과 4.5.2(2)에 따라 구하되 다음과 같은 조건들을 만족해야 한다.
 
-가. 데크플레이트의 공칭골깊이는 75 mm 이하이어야 한다. 더 큰 골높이의 사용은 실험과 해석을 통하여 정당성을 증명해야 한다. 골의 폭 또는 헌치의 평균폭 <img src="../../assets/cc41c2a7d7b0a27cb91646cfe9ee40f46d6f9d9fd58312a3e1a34eb212849843.gif" alt="KCSC image">은 50 mm 이상이어야 하며 계산에 사용될 경우 데크플레이트 상단의 최소 순폭 이하로 한다.
+가. 데크플레이트의 공칭골깊이는 75 mm 이하이어야 한다. 더 큰 골높이의 사용은 실험과 해석을 통하여 정당성을 증명해야 한다. 골의 폭 또는 헌치의 평균폭 $`w_r`$은 50 mm 이상이어야 하며 계산에 사용될 경우 데크플레이트 상단의 최소 순폭 이하로 한다.
 
 나. 콘크리트 슬래브와 강재보를 연결하는 스터드는 직경이 19 mm 이하이어야 하며 데크플레이트를 통하거나 아니면 강재보에 직접 용접해야 한다. 스터드는 부착 후 데크플레이트 상단 위로 38 mm 이상 돌출해야 하며 스터드 전단연결재의 상단 위로 13 mm 이상의 콘크리트피복이 있어야 한다.
 
@@ -526,7 +526,7 @@ $`M_n`$은 동바리의 영향을 고려하여 항복한계상태에 대해 탄�
 
 ③ 데크플레이트의 골방향이 강재보와 평행인 경우
 
-골 내부의 콘크리트는 합성단면의 성능산정에 포함될 수 있으며 $`A_c`$의 계산에 포함한다. 지지보 위의 데크플레이트 골은 길이방향으로 절단한 후 간격을 벌림으로써 콘크리트 헌치를 형성하도록 할 수 있다. 데크플레이트의 공칭깊이가 40 mm 이상일 때 골 또는 헌치의 평균 폭 <img src="../../assets/cc41c2a7d7b0a27cb91646cfe9ee40f46d6f9d9fd58312a3e1a34eb212849843.gif" alt="KCSC image">은 스터드가 일렬배치인 경우에는 50 mm 이상이어야 하며 추가되는 스터드마다 스터드 직경의 4배를 더해 주어야 한다.
+골 내부의 콘크리트는 합성단면의 성능산정에 포함될 수 있으며 $`A_c`$의 계산에 포함한다. 지지보 위의 데크플레이트 골은 길이방향으로 절단한 후 간격을 벌림으로써 콘크리트 헌치를 형성하도록 할 수 있다. 데크플레이트의 공칭깊이가 40 mm 이상일 때 골 또는 헌치의 평균 폭 $`w_r`$은 스터드가 일렬배치인 경우에는 50 mm 이상이어야 하며 추가되는 스터드마다 스터드 직경의 4배를 더해 주어야 한다.
 
 (5) 강재와 슬래브 사이의 하중전달
 

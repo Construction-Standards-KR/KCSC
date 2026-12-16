@@ -578,7 +578,7 @@ $$
 \Delta M_u = f_{u,sup} t / 8 \tag{1.5-2}
 $$
 
-여기서, <img src="../../assets/2ddae4ac03752a4e99ae6a980431ba2174688f2b7503f895c1308546b549bd9f.gif" alt="KCSC image">는 받침점의 계수 반력이고, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 받침점 폭( 그림 1.5-1(b) 참조)이다.
+여기서, <img src="../../assets/2ddae4ac03752a4e99ae6a980431ba2174688f2b7503f895c1308546b549bd9f.gif" alt="KCSC image">는 받침점의 계수 반력이고, $`t_{\ddagger}`$는 받침점 폭( 그림 1.5-1(b) 참조)이다.
 
 #### 1.5.3 휨모멘트 재분배
 
@@ -816,7 +816,7 @@ $$
 
 ① 포스트텐션 정착장치 위치의 국부적인 콘크리트의 파쇄나 쪼갬이 방지되어야 한다.
 
-② 프리스트레스가 개개의 프리스트레싱 강재에 순차적으로 도입될 때, 소요 콘크리트 압축강도는 감소될 수 있다. 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">에서의 최소압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 관련된 규정에 제시된 100% 프리스트레싱을 위한 콘크리트 압축강도의 50% 이상이어야 한다. 이러한 최소압축강도와 100% 프리스트레싱을 위한 압축강도 사이에서, 프리스트레스는 30%∼100% 범위로 보간할 수 있다.
+② 프리스트레스가 개개의 프리스트레싱 강재에 순차적으로 도입될 때, 소요 콘크리트 압축강도는 감소될 수 있다. 시간 $`t_{\ddagger}`$에서의 최소압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 관련된 규정에 제시된 100% 프리스트레싱을 위한 콘크리트 압축강도의 50% 이상이어야 한다. 이러한 최소압축강도와 100% 프리스트레싱을 위한 압축강도 사이에서, 프리스트레스는 30%∼100% 범위로 보간할 수 있다.
 
 ③ 긴장 또는 프리스트레스를 전달할 때 작용되는 프리스트레스 힘과 기타 하중에 의한 구조물 내의 콘크리트 압축응력은 다음과 같이 제한하여야 한다.
 
@@ -824,7 +824,7 @@ $$
 f_c \le 0.6 f_{ck}(t) \tag{1.5-8}
 $$
 
-여기서, <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 프리스트레스 힘을 받게 되는 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때의 콘크리트의 설계기준압축강도이다. <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 (1.4.2.3)에 따라 정할 수 있다. 프리텐션 부재의 경우, 실험이나 경험에 의해 입증될 수 있다면 프리스트레스 전달시의 응력은 <img src="../../assets/83697ccb33dede86960c7f8ad6b48e26707c34af39a3b1549da6cc1f29634af9.gif" alt="KCSC image">로 증가될 수 있다. 만일 압축응력이 영구히 <img src="../../assets/8ae43a63b4f5c6a1acc7bd9fb23ee438e5b261dbc2eafee2166fbbb7206fa6ac.gif" alt="KCSC image">를 초과할 때에는 크리프의 비선형성을 고려하여야 한다.
+여기서, <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 프리스트레스 힘을 받게 되는 시간 $`t_{\ddagger}`$일 때의 콘크리트의 설계기준압축강도이다. <img src="../../assets/950b2ae57d3e201ae99b186816c7a6f26a6aee16c1aba404088b79275baead37.gif" alt="KCSC image">는 (1.4.2.3)에 따라 정할 수 있다. 프리텐션 부재의 경우, 실험이나 경험에 의해 입증될 수 있다면 프리스트레스 전달시의 응력은 <img src="../../assets/83697ccb33dede86960c7f8ad6b48e26707c34af39a3b1549da6cc1f29634af9.gif" alt="KCSC image">로 증가될 수 있다. 만일 압축응력이 영구히 <img src="../../assets/8ae43a63b4f5c6a1acc7bd9fb23ee438e5b261dbc2eafee2166fbbb7206fa6ac.gif" alt="KCSC image">를 초과할 때에는 크리프의 비선형성을 고려하여야 한다.
 
 (3) 계측
 
@@ -840,7 +840,7 @@ $$
 
 여기서, <img src="../../assets/73fe4fa6ff4710dd39aba6f2a6e5bb1f214490bd472c139be4471c96b12abcfc.gif" alt="KCSC image">는 긴장 도입 직후의 프리스트레싱 강재의 응력으로 <img src="../../assets/6f1bc5656b77ea3ef9059fda5d3b3eb97575d423721cef828925a9fe55226402.gif" alt="KCSC image"> 또는 <img src="../../assets/842dbae4ab2031817103dbeda2f3b1db829596e81d47972ae9e0185d9716a3b3.gif" alt="KCSC image"> 중 작은 값이며, <img src="../../assets/44d82b57181d74220cd60f8a520319c11a0266ceccdf701ab1ec4c20f6b994d5.gif" alt="KCSC image">는 긴장력이 도입되는 시간이다.
 
-(2) 임의 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> 및 프리스트레싱 강재의 긴장단으로부터의 거리 $`x`$(또는 원호길이)에서의 긴장력 <img src="../../assets/f4e0ca7094d7e1a91cf6226d6408ac6a49bd8174624557e3b3ad08eda778c563.gif" alt="KCSC image">는 긴장단에서의 최대 힘 <img src="../../assets/8457163933b66bf7685ba18a445d95a733b0649b724821ccd01fac853aeb8567.gif" alt="KCSC image">에서 손실을 제외한 값이다.
+(2) 임의 시간 $`t_{\ddagger}`$ 및 프리스트레싱 강재의 긴장단으로부터의 거리 $`x`$(또는 원호길이)에서의 긴장력 <img src="../../assets/f4e0ca7094d7e1a91cf6226d6408ac6a49bd8174624557e3b3ad08eda778c563.gif" alt="KCSC image">는 긴장단에서의 최대 힘 <img src="../../assets/8457163933b66bf7685ba18a445d95a733b0649b724821ccd01fac853aeb8567.gif" alt="KCSC image">에서 손실을 제외한 값이다.
 
 (3) 프리스트레스 힘 <img src="../../assets/8457163933b66bf7685ba18a445d95a733b0649b724821ccd01fac853aeb8567.gif" alt="KCSC image">를 결정할 때는 다음의 영향을 고려하여야 한다.
 
@@ -852,7 +852,7 @@ $$
 
 ④ 정착장치의 활동에 의한 <img src="../../assets/164b3e41a23227fb978e78e262978e0a826b79586c4a4c251f10b8dd75c93f1f.gif" alt="KCSC image">
 
-(4) 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">가 <img src="../../assets/44d82b57181d74220cd60f8a520319c11a0266ceccdf701ab1ec4c20f6b994d5.gif" alt="KCSC image">를 초과할 때의 프리스트레스 힘의 평균값 <img src="../../assets/91ed614f930b0bc9274211a9956639966b7bce6abcd302b2f532280f35bb209d.gif" alt="KCSC image">는 프리스트레싱 방법에 따라 결정되어야 한다. 이때 1.5.7.3(3)에 제시된 영향뿐만 아니라, 콘크리트의 크리프와 건조수축 및 PS강재의 장기 릴랙세이션에 의한 프리스트레스의 손실도 고려하여야 한다.
+(4) 시간 $`t_{\ddagger}`$가 <img src="../../assets/44d82b57181d74220cd60f8a520319c11a0266ceccdf701ab1ec4c20f6b994d5.gif" alt="KCSC image">를 초과할 때의 프리스트레스 힘의 평균값 <img src="../../assets/91ed614f930b0bc9274211a9956639966b7bce6abcd302b2f532280f35bb209d.gif" alt="KCSC image">는 프리스트레싱 방법에 따라 결정되어야 한다. 이때 1.5.7.3(3)에 제시된 영향뿐만 아니라, 콘크리트의 크리프와 건조수축 및 PS강재의 장기 릴랙세이션에 의한 프리스트레스의 손실도 고려하여야 한다.
 
 ##### 1.5.7.4 프리스트레스의 손실
 
@@ -878,7 +878,7 @@ $$
 \Delta P_c = A_p E_p \sum \left[ \frac{j \Delta f_c(t)}{E_{cm}(t)} \right] \tag{1.5-10}
 $$
 
-여기서, <img src="../../assets/60c3be1cb15931a017d2c9721180b50b1c2f29dfd1c942a758ec6a90ce270ba2.gif" alt="KCSC image"> = 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때 도입되는 프리스트레싱 강재의 도심위치에서의 응력 변화량
+여기서, <img src="../../assets/60c3be1cb15931a017d2c9721180b50b1c2f29dfd1c942a758ec6a90ce270ba2.gif" alt="KCSC image"> = 시간 $`t_{\ddagger}`$일 때 도입되는 프리스트레싱 강재의 도심위치에서의 응력 변화량
 
 <img src="../../assets/2983adf7140c932653c05d65dd8b3d91edd6a0ffbc72d44cd4eab535ea3508a8.gif" alt="KCSC image"> 또는 1(프리스트레싱 이후에 가해지는 영구하중에 의한 응력 변화량에 대하여).
 
@@ -1016,7 +1016,7 @@ $$
 \Delta f_{p,c+s+r} = \frac{\varepsilon_s(t,t_o) E_p + 0.8 \Delta f_{pr} + \alpha \phi(t,t_o) (f_{c(g+q)} + f_{cpo})}{1 + \alpha \frac{A_p}{A_c} \left(1 + \frac{A_c}{I_c} z_{cp}^2\right) [1 + 0.8 \phi(t,t_o)]} \tag{1.5-12}
 $$
 
-여기서, <img src="../../assets/c2a779c42e57e9d63a0aaed65d926546704db36df975dcd6b6245e972a864221.gif" alt="KCSC image"> = 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때 크리프, 건조수축, 그리고 릴랙세이션에 의한 $`x`$위치에서             의 강재의 응력변화량
+여기서, <img src="../../assets/c2a779c42e57e9d63a0aaed65d926546704db36df975dcd6b6245e972a864221.gif" alt="KCSC image"> = 시간 $`t_{\ddagger}`$일 때 크리프, 건조수축, 그리고 릴랙세이션에 의한 $`x`$위치에서             의 강재의 응력변화량
 
 <img src="../../assets/b84bddd1165eb219ac702e0b06af2011f37326db85e8764fb7cf77ea4b3222cd.gif" alt="KCSC image">= 최종건조수축에 대한 식 (3.1-30)의 값으로부터 얻는 건조수축 변형률
 
@@ -1028,7 +1028,7 @@ $$
 
 <img src="../../assets/778c981eef7f1872b1f7b33960bf17bfe92faba43448842a05fef193a35287ad.gif" alt="KCSC image">= 릴랙세이션에 의한 프리스트레스의 변화량, 식 (3.3-1)에서 식 (3.3-3)까지를 적용할 때 <img src="../../assets/3279c56e79c56934f9e7a7a654073c4d1b8a3b56d76f338a3c75774b2fc49215.gif" alt="KCSC image">일 때의 값을 사용하는데, 여기서 <img src="../../assets/ae80fb211b90837e24b6a468dba86b57afd5088e82bd709663be28450551e5bd.gif" alt="KCSC image">는 프리스트레스와 지속 하중에 의한 강재의 초기 응력
 
-<img src="../../assets/32ec5554b36f6d985481a0a7cd149ed1a560c3ef9ff3460a5c06b46890d8ee2b.gif" alt="KCSC image"> = 시간 $`t_0`$일 때 재하된 하중에 의한 시간 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일 때의 크리프 계수
+<img src="../../assets/32ec5554b36f6d985481a0a7cd149ed1a560c3ef9ff3460a5c06b46890d8ee2b.gif" alt="KCSC image"> = 시간 $`t_0`$일 때 재하된 하중에 의한 시간 $`t_{\ddagger}`$일 때의 크리프 계수
 
 <img src="../../assets/6b84cd11aa5be1cc2db396cccc6710eb248c2905a40237761464d6f362e02c2b.gif" alt="KCSC image"> = 고정하중과 기타 지속하중에 의한 강재 위치에서의 콘크리트 응력
 
@@ -1130,7 +1130,7 @@ $$
 
 여기서, <img src="../../assets/0e10047d3e1c7c0f095360b7068c6e13cc45e86413c8fd4efb967385d837932c.gif" alt="KCSC image">는 평균압축강도와 기준압축강도의 차이로 기준압축강도 40MPa 이하의 콘크리트에 대해서는 4MPa, 기준압축강도 60MPa 이상의 콘크리트에 대해서는 6MPa이며, 기준압축강도 40MPa과 60MPa 사이의 콘크리트에 대해서는 두 값에 대한 직선보간으로 결정한다.
 
-(3) 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서 콘크리트의 압축강도는 시멘트 종류, 온도 및 양생조건에 따라 다르다. 표준 양생된 콘크리트의 각 재령에서 평균압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 아래 식을 이용하여 평가할 수 있다.
+(3) 재령 $`t_{\ddagger}`$일에서 콘크리트의 압축강도는 시멘트 종류, 온도 및 양생조건에 따라 다르다. 표준 양생된 콘크리트의 각 재령에서 평균압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 아래 식을 이용하여 평가할 수 있다.
 
 $$
 f_{cm}(t) = \beta_{cc}(t) f_{cm} \tag{3.1-2}
@@ -1142,7 +1142,7 @@ $$
 \beta_{cc}(t) = \exp \left\{ \beta_{sc} \left[ 1 - \left( \frac{28}{t} \right)^{1/2} \right] \right\} \tag{3.1-3}
 $$
 
-<img src="../../assets/4c4c001de1a9a452244b352d0945415d5ce106fc70a27cb42b0926e3392c5df4.gif" alt="KCSC image">  : 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서 콘크리트 평균압축강도
+<img src="../../assets/4c4c001de1a9a452244b352d0945415d5ce106fc70a27cb42b0926e3392c5df4.gif" alt="KCSC image">  : 재령 $`t_{\ddagger}`$일에서 콘크리트 평균압축강도
 
 <img src="../../assets/7cadc607c43f47b6452dc2d59331c2f37ed62175c051213084ce5233aa931efd.gif" alt="KCSC image">: 재령 28일에서 콘크리트 평균압축강도
 
@@ -1196,7 +1196,7 @@ $$
 
 여기서, <img src="../../assets/45c70dcb3fd628ca7ae89e8f363f7421988bb98c8a34c11700045ab76fe2f9de.gif" alt="KCSC image"> : 식 (3.1-3)의 값
 
-<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> : <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">가 28일 미만이면 <img src="../../assets/e1aa0aff4888d7dcf64514f4094bceef42d9a66cfbc98b3b4d7d6be3453c8dd7.gif" alt="KCSC image">
+<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> : $`t_{\ddagger}`$가 28일 미만이면 <img src="../../assets/e1aa0aff4888d7dcf64514f4094bceef42d9a66cfbc98b3b4d7d6be3453c8dd7.gif" alt="KCSC image">
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">가 28일 이상이면 <img src="../../assets/4a743222b34d87ffa555c328b3dffe0c5a98aa63dd3e063cbf186d3042435a92.gif" alt="KCSC image">
 
@@ -1302,7 +1302,7 @@ $$
 E_c(t) = \sqrt{\beta_{cc}(t)} E_c \tag{3.1-12}
 $$
 
-여기서, <img src="../../assets/f99f0ede13dbedefeb40623e7888acab03ae3b31d2d06ed2905b4f96b83b88ad.gif" alt="KCSC image">는 재령 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일에서의 값이고, $`E_c`$는 재령 28일에서 결정되는 값이다. <img src="../../assets/03e93e591c582c0e1f3a92f69503d1f7956c33fcee0eeb92b54bf8e0b41a7ea5.gif" alt="KCSC image">는 식 (3.1-3)을 따른다.
+여기서, <img src="../../assets/f99f0ede13dbedefeb40623e7888acab03ae3b31d2d06ed2905b4f96b83b88ad.gif" alt="KCSC image">는 재령 $`t_{\ddagger}`$일에서의 값이고, $`E_c`$는 재령 28일에서 결정되는 값이다. <img src="../../assets/03e93e591c582c0e1f3a92f69503d1f7956c33fcee0eeb92b54bf8e0b41a7ea5.gif" alt="KCSC image">는 식 (3.1-3)을 따른다.
 
 ##### 3.1.2.3 크리프
 
@@ -1416,7 +1416,7 @@ $$
 \varepsilon_{sh}(t, t_s) = \varepsilon_{sho} \beta_s(t-t_s) \tag{3.1-30}
 $$
 
-여기서, <img src="../../assets/e89e12e52ce7901259f84b7ba1b2d81ccc4232204fa9389397c7fe20a2e563b1.gif" alt="KCSC image">와 <img src="../../assets/4eb680e72828af531e83ffb44b534cb4d6a1309ca7e9b8fba62f866e336362c7.gif" alt="KCSC image">는 다음 식 (3.1-31)에서 식 (3.1-34)까지를 이용하여 계산하여야하며, <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 콘크리트가 대기 중에 노출되었을 때의 재령(일)이다.
+여기서, <img src="../../assets/e89e12e52ce7901259f84b7ba1b2d81ccc4232204fa9389397c7fe20a2e563b1.gif" alt="KCSC image">와 <img src="../../assets/4eb680e72828af531e83ffb44b534cb4d6a1309ca7e9b8fba62f866e336362c7.gif" alt="KCSC image">는 다음 식 (3.1-31)에서 식 (3.1-34)까지를 이용하여 계산하여야하며, $`t_s`$는 콘크리트가 대기 중에 노출되었을 때의 재령(일)이다.
 
 $$
 \varepsilon_{sho} = \varepsilon_s(f_{cm}) \beta_{RH} \tag{3.1-31}
@@ -1746,7 +1746,7 @@ $$
 
 (1) 강도
 
-① 콘크리트 혹은 콘크리트 부재를 증기 양생하는 경우 28일 이전 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">일의 콘크리트 압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 식 (3.1-2)에 온도에 따라 조정한 콘크리트 재령 <img src="../../assets/d3ca63d8eb3a5d7c29ec2a5dc04dde072ad4bcc895b5886e5bda5adeaf778ee0.gif" alt="KCSC image">를 대입하여 구할 수 있다.(식 (3.1-24) 참조) 이때 계수 $`\beta_{cc}(t)`$는 1.0 이하이다. 또한, 증기양생의 효과는 식 (3.1-49)를 사용할 수 있다.
+① 콘크리트 혹은 콘크리트 부재를 증기 양생하는 경우 28일 이전 $`t_{\ddagger}`$일의 콘크리트 압축강도 <img src="../../assets/228713e7430ee9f733a0995074438270a976b5a5a429997f667983bcd7d7223e.gif" alt="KCSC image">는 식 (3.1-2)에 온도에 따라 조정한 콘크리트 재령 <img src="../../assets/d3ca63d8eb3a5d7c29ec2a5dc04dde072ad4bcc895b5886e5bda5adeaf778ee0.gif" alt="KCSC image">를 대입하여 구할 수 있다.(식 (3.1-24) 참조) 이때 계수 $`\beta_{cc}(t)`$는 1.0 이하이다. 또한, 증기양생의 효과는 식 (3.1-49)를 사용할 수 있다.
 
 $$
 f_{cm}(t) = f_{cmp} + \frac{f_{cm} - f_{cmp}}{\log(28 - t_p + 1)} \log(t - t_p + 1) \tag{3.1-49}
@@ -2950,7 +2950,7 @@ $$
 
 ∙ 판-2의 횡방향 인장응력：<img src="../../assets/a720a91aa69ebf2e1df08de89f67a147e7068878ff75ba4e305674057689d058.gif" alt="KCSC image">            (4.1-70)
 
-여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 쉘요소의 두께이고, <img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image">와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image">는 각 판의 두께이다.
+여기서, $`t_{\ddagger}`$는 쉘요소의 두께이고, <img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image">와 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image">는 각 판의 두께이다.
 
 (6) (5)에서 산정한 면내력이 작용하는 상층과 하층의 최적의 두께는 4.1.7.1의 설계 방법을 반복 수행하여 결정할 수 있으며, 두 층의 경사각을 다르게 설정하여 설계해도 좋다.
 
@@ -6623,7 +6623,7 @@ A_s = 0\cdot 25 (t/h) N_u / f_{yd} \tag{4.7-2}
 $$
 
 여기서, <img src="../../assets/5dcf6e4e4c68c805da921c6f1f40e0809697721e3f990e594d641683af052fa7.gif" alt="KCSC image">= 각 표면에서 철근 면적
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> = 연결층의 두께
+$`t_{\ddagger}`$ = 연결층의 두께
 $`h`$= 철근방향의 접착층의 치수
 $`N_u`$= 연결부의 계수압축력
 

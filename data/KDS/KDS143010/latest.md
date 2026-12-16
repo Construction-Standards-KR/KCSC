@@ -66,7 +66,7 @@ $$
 
 $`d`$ : 파스너 구멍의 직경 (mm)
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 부재의 두께 (mm)
+$`t_{\ddagger}`$ : 부재의 두께 (mm)
 
 ② 엇모배치인 경우
 
@@ -124,7 +124,7 @@ $`U`$ 값은 다음과 같다. 다만, 실험이나 다른 합리적인 방법�
 
 여기서, <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image"> : 유효용접길이 (mm)
 
-<img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 플레이트 폭 (용접선 사이의 거리) (mm)
+$`w`$ : 플레이트 폭 (용접선 사이의 거리) (mm)
 
 가. 하중이 플레이트의 단부에서 두 연단을 따라 종방향의 용접에 의해 플레이트에 전달될 때, 용접길이는 플레이트의 폭보다 커야 한다.
 
@@ -1720,7 +1720,7 @@ $$
 
 <img src="../../assets/6a7fd0d7c612ac2d4a48beda131301ce968fdbb1c3b5494c66868e5e4e5edfa4.gif" alt="KCSC image">: 스터드연결재의 높이 (mm), 단 <img src="../../assets/61a921871432ee2fa930f9228ce95f27fa4b2dd9b18e72d9648e9bda0eacf98b.gif" alt="KCSC image">
 
-다만, 데크플레이트가 강재 보 위에서 연속하지 않고 절단 및 격리되어 보의 플랜지에 직접 용접된 경우, 격리된 거리를 <img src="../../assets/cc41c2a7d7b0a27cb91646cfe9ee40f46d6f9d9fd58312a3e1a34eb212849843.gif" alt="KCSC image">로 하여 감소계수 식 (4.7-39)를 사용할 수 있다.
+다만, 데크플레이트가 강재 보 위에서 연속하지 않고 절단 및 격리되어 보의 플랜지에 직접 용접된 경우, 격리된 거리를 $`w_r`$로 하여 감소계수 식 (4.7-39)를 사용할 수 있다.
 
 ③ 데크플레이트의 골 방향이 강재 보와 평행인 경우
 
@@ -2994,7 +2994,7 @@ $$
 
 ② 축방향력이 압축인 경우
 
-축방향력이 압축이고, 강관의 바깥쪽 지름$`D`$와 강관의 두께<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">의 비(<img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image"> )가 60 이하인 경우 허용압축응력$`F_c`$는 식 (4.4-1) 및 식 (4.4-2)으로 구한다. <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 60보다 큰 경우에는 국부좌굴에 대한 고려가 필요하므로 식 (4.4-1) 및 식 (4.4-2)에서 $`F_x`$ 대신에 탄성 국부좌굴응력 <img src="../../assets/4893dde7bb07de7fc9ab0a325283fdaa3c0e3e9f81fa141752f0591af7d0983e.gif" alt="KCSC image"> 혹은 비탄성 국부좌굴응력 <img src="../../assets/9514f437717750e3002332a9ad81b83ace88b31e00630abbabb8b05687c5a2d7.gif" alt="KCSC image"> 중에서 작은 값을 대입하여, $`C_c`$와 $`F_c`$를 계산한다.
+축방향력이 압축이고, 강관의 바깥쪽 지름$`D`$와 강관의 두께$`t_{\ddagger}`$의 비(<img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image"> )가 60 이하인 경우 허용압축응력$`F_c`$는 식 (4.4-1) 및 식 (4.4-2)으로 구한다. <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 60보다 큰 경우에는 국부좌굴에 대한 고려가 필요하므로 식 (4.4-1) 및 식 (4.4-2)에서 $`F_x`$ 대신에 탄성 국부좌굴응력 <img src="../../assets/4893dde7bb07de7fc9ab0a325283fdaa3c0e3e9f81fa141752f0591af7d0983e.gif" alt="KCSC image"> 혹은 비탄성 국부좌굴응력 <img src="../../assets/9514f437717750e3002332a9ad81b83ace88b31e00630abbabb8b05687c5a2d7.gif" alt="KCSC image"> 중에서 작은 값을 대입하여, $`C_c`$와 $`F_c`$를 계산한다.
 
 가. 탄성 국부좌굴응력, <img src="../../assets/4893dde7bb07de7fc9ab0a325283fdaa3c0e3e9f81fa141752f0591af7d0983e.gif" alt="KCSC image">
 

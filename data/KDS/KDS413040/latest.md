@@ -484,7 +484,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/e6e3e07ff423aa01d29a072434d045ccccdb2bfad30f8f9bb05bed48a93db0b2.gif" alt="KCSC image"> : 전단중심축에 대한 단면의 극단면2차반경, mm
 
-● <img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image"> : 주축에 대한 단면2차반경, mm
+● $`r_x`$, $`r_y`$ : 주축에 대한 단면2차반경, mm
 
 ● $`s`$ : 파스너 간격, N
 
@@ -494,17 +494,17 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● $`s_{\max}`$ : 두 개의 ㄷ형강으로 I형강을 만들기 위해 접합하는 용접 또는 다른 접합의 최대 허용 축방향 간격
 
-● <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 모재의 두께, mm
+● $`t_{\ddagger}`$ : 모재의 두께, mm
 
-● <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 접합부에서 가장 얇은 판 두께, mm
+● $`t_{\ddagger}`$ : 접합부에서 가장 얇은 판 두께, mm
 
-● <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image"> : 다중지지판 요소의 등가두께, mm
+● $`t_s`$ : 다중지지판 요소의 등가두께, mm
 
 ● $`t_w`$ : 용접 유효목두께, mm
 
-● <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 곡률을 제외한 요소의 폭, mm
+● $`w`$ : 곡률을 제외한 요소의 폭, mm
 
-● <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 지압판의 폭, mm
+● $`w`$ : 지압판의 폭, mm
 
 ● <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 웨브 바깥부분 또는 각형강관형 또는 U형의 경우 웨브 사이 거리의 1/2 바깥부분 플랜지의 폭, mm
 
@@ -956,7 +956,7 @@ $$
 
 (1) 최대폭두께비
 
-최대 허용폭두께비, <img src="../../assets/438fb94d7707abadc5c53ad9a2b0cc0d6b6ca7449f7c2e1de81f541af383a63f.gif" alt="KCSC image">는 중간스티프너는 무시하고 요소의 실제두께, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">를 사용하여 다음과 같이 산정한다.
+최대 허용폭두께비, <img src="../../assets/438fb94d7707abadc5c53ad9a2b0cc0d6b6ca7449f7c2e1de81f541af383a63f.gif" alt="KCSC image">는 중간스티프너는 무시하고 요소의 실제두께, $`t_{\ddagger}`$를 사용하여 다음과 같이 산정한다.
 
 ① 웨브와 접합된 비구속판 압축요소, 플랜지요소, 단순 립으로 구속된 압축요소의 경우,
 
@@ -982,9 +982,9 @@ $$
 (w/t)_{\max} = 50 \tag{4.1-4}
 $$
 
-여기서, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 평판 폭, mm
+여기서, $`w`$ : 평판 폭, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 평판 두께, mm
+$`t_{\ddagger}`$  : 평판 두께, mm
 
 $`D`$ : 립의 전체 깊이(그림 4.1-5 참조), mm
 
@@ -1004,7 +1004,7 @@ $$
 
 여기서,  <img src="../../assets/24a04bd5f3c435464a21535ce41aec9258c52f732fa3e0216fcd62fde6e2211b.gif" alt="KCSC image"> : 플랜지폭 또는 각형강관형 또는 U형 보 웨브 간 거리의 1/2, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 플랜지 두께, mm
+$`t_{\ddagger}`$  : 플랜지 두께, mm
 
 <img src="../../assets/7d35a51257eedfca69220dfcbbe75486cda284960422d6f6cd8a0fd77b4589be.gif" alt="KCSC image"> : 면외변형의 크기(단, 단면깊이의 5% 이내로 제한한다)
 
@@ -1046,7 +1046,7 @@ $$
 
 여기서, $`h`$ : 웨브 면을 따라 측정한 웨브의 평평한 부분의 깊이, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
+$`t_{\ddagger}`$  : 웨브 두께, mm
 
 단, 웨브가 두 개 이상의 판으로 구성되는 경우, 폭두께비는 각각의 평판에 대하여 산정한다.
 
@@ -1070,7 +1070,7 @@ $$
 b = \rho w \tag{4.1-10}
 $$
 
-여기서, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 평판 폭(지압판의 폭) (그림 4.1-1 참조), mm
+여기서, $`w`$ : 평판 폭(지압판의 폭) (그림 4.1-1 참조), mm
 
 <img src="../../assets/3ec8678ec88dfcb6d4d40fd4481fc2644989957121d026962d626c923450213d.gif" alt="KCSC image"> : 감소계수 (<img src="../../assets/62667d8fb8f36094d49571d5df1361bb185fe72f9b3755f620791feff0c433aa.gif" alt="KCSC image">)                     (4.1-11)
 
@@ -1080,7 +1080,7 @@ $$
 \lambda = \left(\frac{1.052}{\sqrt{k}}\right)\left(\frac{w}{t}\right)\left(\sqrt{\frac{f}{E_0}}\right) \tag{4.1-12}
 $$
 
-여기서,  <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 균일 압축력을 받는 구속판요소 요소의 두께, mm
+여기서,  $`t_{\ddagger}`$  : 균일 압축력을 받는 구속판요소 요소의 두께, mm
 
 <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">  : 유효설계 폭에 근거한 압축요소의 응력, MPa
 
@@ -1124,7 +1124,7 @@ $$
 b_d = \rho w \tag{4.1-14}
 $$
 
-여기서, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 평판 폭, mm
+여기서, $`w`$ : 평판 폭, mm
 
 $`\rho`$ : 식(4.1-11)과 (4.1-12)에 의해 결정되는 감소계수,
 
@@ -1192,7 +1192,7 @@ $$
 
 (1) 내력산정을 위한 유효폭
 
-균일 압축을 받는 비구속판 요소의 유효폭, $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 평판좌굴계수 $`\bar{k}`$는 0.5를 적용하고 평판폭 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">는 그림 4.1-3과 같이 결정하여야 한다.
+균일 압축을 받는 비구속판 요소의 유효폭, $`b`$는 4.1.2.1(1)에 따라 산정한다. 단, 평판좌굴계수 $`\bar{k}`$는 0.5를 적용하고 평판폭 $`w`$는 그림 4.1-3과 같이 결정하여야 한다.
 
 <img src="../../assets/e574d926bfe9ee901041d1de94618a1b5b66039cb30e3691627b20a6ac52c5c9.gif" alt="KCSC image">
 
@@ -1222,7 +1222,7 @@ $$
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <code>d_s</code> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <code>d_s</code>는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> <code>S</code> </td> <td> = <img src="../../assets/a0276dacff28a278b267a92f71c6429eb6bf35c992cdbf9f7eedad746a3efc22.gif" alt="KCSC image">                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <code>w</code>, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <code>d_s</code> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <code>d_s</code>는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <img src="../../assets/9859864846d003178ff3155c56bd6b3945ffd3a054099079fa875fcf431bb228.gif" alt="KCSC image"> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <img src="../../assets/ba5513acf562afed085b1ab94131f3cdbff00783f5be4a36a4c1523ba9bcc3fc.gif" alt="KCSC image"> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
 
 <table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image"> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>I_s</code> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <img src="../../assets/0a8977b78e4251e285fa8b2f88c0234d6bfa62d637fb550b8c58b85840850ff2.gif" alt="KCSC image"> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
@@ -1396,7 +1396,7 @@ $`I_s`$ : 구속된 요소와 평행한 중립축에 대한 전체 스티프너�
 
 ② 한 개의 웨브와 연단스티프너 사이 중간스티프너의 간격이 4.1.2.1에 따라 결정된 스티프너 사이 보조요소가 <img src="../../assets/d86cd49051011ab2307edab722ff294dc01b5257f1d41b95bcb771afe7a470ec.gif" alt="KCSC image">일 경우, 한 개의 (웨브에 가장 가까운) 중간스티프너만이 유효한 것으로 간주한다.
 
-③ 중간스티프너의 간격이 4.1.2.1에서 결정한 스티프너 사이의 요소 간격과 매우 근접한 경우($`b = w`$), 모든 스티프너가 유효한 것으로 간주할 수 있다. 전체의 다중 구속판요소 요소의 폭두께비를 산정할 때, 이와 같은 요소는 중간스티프너로 구속되는 않은 “등가요소”의 폭으로 대체하여 산정한다. 단, “등가요소”의 폭, <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image">는 웨브의 전체 폭 또는 웨브에서 연단스티프너 사이의 거리를 적용하고, “등가요소”의 두께, <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 다음 식에 의해 산정한다.
+③ 중간스티프너의 간격이 4.1.2.1에서 결정한 스티프너 사이의 요소 간격과 매우 근접한 경우($`b = w`$), 모든 스티프너가 유효한 것으로 간주할 수 있다. 전체의 다중 구속판요소 요소의 폭두께비를 산정할 때, 이와 같은 요소는 중간스티프너로 구속되는 않은 “등가요소”의 폭으로 대체하여 산정한다. 단, “등가요소”의 폭, <img src="../../assets/302d69359c89acad2b72aa654b6b9eb2630a8f5e2ba8ea6c36a49a83afa5866c.gif" alt="KCSC image">는 웨브의 전체 폭 또는 웨브에서 연단스티프너 사이의 거리를 적용하고, “등가요소”의 두께, $`t_s`$는 다음 식에 의해 산정한다.
 
 $$
 t_s = \sqrt[3]{\frac{12 I_{sf}}{b_0}} \tag{4.1-45}
@@ -1468,9 +1468,9 @@ $`A_b`$ : <img src="../../assets/e0a72017778afadb1d10eae13d02016c76cfff53360ff74
 
 <img src="../../assets/58513bdfcbf314ff27358891d2762053297fdbef462d0ecb8b9daf18a26444bf.gif" alt="KCSC image"> : 수직스티프너의 길이, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 보 웨브의 두께, mm
+$`t_{\ddagger}`$  : 보 웨브의 두께, mm
 
-냉간성형강 수직스티프너의 구속판요소 및 비구속판 요소의 <img src="../../assets/c6d952ada1a49990503b78824fff6686ee0c83f95c3ad2066215105a51b406ec.gif" alt="KCSC image">비는 각각 <img src="../../assets/e28224e22d1929a0918e47d0ed7201aa3662ed036230bcc32a8dd02a168a38a2.gif" alt="KCSC image">와 <img src="../../assets/382c3a8d959d39f9016c22b412c22c8ee65b6fc25b86ffcd47d4fbf21a57c429.gif" alt="KCSC image">를 초과하지 않아야 한다. 단, $`F_{\mu s}`$는 수직스티프너 강재의 항복강도이고 <img src="../../assets/748d3424765ecbd811f03e5ae08d323a228965589a7a1da1884f84a4f0e251ae.gif" alt="KCSC image">는 수직스티프너 강재의 두께이다.
+냉간성형강 수직스티프너의 구속판요소 및 비구속판 요소의 <img src="../../assets/c6d952ada1a49990503b78824fff6686ee0c83f95c3ad2066215105a51b406ec.gif" alt="KCSC image">비는 각각 <img src="../../assets/e28224e22d1929a0918e47d0ed7201aa3662ed036230bcc32a8dd02a168a38a2.gif" alt="KCSC image">와 <img src="../../assets/382c3a8d959d39f9016c22b412c22c8ee65b6fc25b86ffcd47d4fbf21a57c429.gif" alt="KCSC image">를 초과하지 않아야 한다. 단, $`F_{\mu s}`$는 수직스티프너 강재의 항복강도이고 $`t_s`$는 수직스티프너 강재의 두께이다.
 
 ##### 4.1.6.2 전단스티프너
 
@@ -1508,7 +1508,7 @@ $`D`$ : 1.0, 쌍으로 설치된 스티프너의 경우
 
 $`h`$ : 웨브 면을 따라 측정한 웨브의 평평한 부분, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브의 두께, mm
+$`t_{\ddagger}`$  : 웨브의 두께, mm
 
 ##### 4.1.6.3 기타 스티프너
 
@@ -1548,7 +1548,7 @@ $`P_n`$ : 볼트 1개당 판의 종방향 공칭전단강도, N
 
 <img src="../../assets/d6c7c4f98b8109942077978785773e184d8a14b30d532a92198f4b192e45010f.gif" alt="KCSC image"> : 표준구멍의 중심에서 인접 구멍의 가까운 연단 또는 피접합부의 단부까지 하중방향으로 측정된 거리, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피접합부 두께, mm
+$`t_{\ddagger}`$  : 가장 얇은 피접합부 두께, mm
 
 $`d`$ : 공칭 볼트 직경, mm
 
@@ -1586,7 +1586,7 @@ $$
 
 여기서, $`r`$ : 대상 단면에서 볼트에 의해 전달되는 힘을 단면에 있는 부재의 인장력으로 나눈 값(즉, 볼트배치가 하중방향으로 1행인 경우 $`r`$=1, 하중방향으로 2행인 경우 $`r`$=1/2, 3행인 경우 $`r`$=1/3 임). $`r`$이 0.2보다 작은 경우 0으로 간주한다.
 
-s  : 응력선에 수직인 볼트간 간격(게이지). 단일 볼트의 경우, s는 접합판재의 폭으로 한다. <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, $`F_u`$= 4.2.2.1을 참조한다.
+s  : 응력선에 수직인 볼트간 간격(게이지). 단일 볼트의 경우, s는 접합판재의 폭으로 한다. $`t_{\ddagger}`$, $`d`$, $`F_u`$= 4.2.2.1을 참조한다.
 
 또한, 설계인장강도는 다음 값을 초과하여서는 안된다.
 
@@ -1622,7 +1622,7 @@ $$
 F_p = 2.75 F_u \tag{4.2-8}
 $$
 
-여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">, $`d`$, $`F_u`$= 4.2.2.1의 정의에 따른다.
+여기서, $`t_{\ddagger}`$, $`d`$, $`F_u`$= 4.2.2.1의 정의에 따른다.
 
 ##### 4.2.2.4 스테인리스강 볼트의 전단과 인장강도
 
@@ -1692,7 +1692,7 @@ $`P_n`$ : 그루브용접의 공칭강도, N
 
 $`L`$ : 용접길이, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피용접재(모재)의 두께, mm
+$`t_{\ddagger}`$  : 가장 얇은 피용접재(모재)의 두께, mm
 
 ##### 4.2.3.2 필릿용접
 
@@ -1754,7 +1754,7 @@ $`P_n`$ : 필릿용접의 공칭강도, N
 
 $`L`$ : 필릿용접의 길이, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 가장 얇은 피용접재(모재)의 두께, mm
+$`t_{\ddagger}`$  : 가장 얇은 피용접재(모재)의 두께, mm
 
 $`t_w`$ : 유효목두께\[= <img src="../../assets/e544bb571c4e106cfd11d955f9a4081fb225cda7af5e4357a6e2c8307cc06111.gif" alt="KCSC image"> 또는 <img src="../../assets/4a5f70ef4cad4dc1d4d68e4f3b1a4606ee2454dd3ea9ff61003304b7bc56b7a3.gif" alt="KCSC image"> 중 작은 값\], mm
 
@@ -1950,7 +1950,7 @@ $$
 = \sqrt{r_x^2 + r_y^2 + x_0^2} \tag{4.4-19}
 $$
 
-<img src="../../assets/12e836e183b3700b8517888110d4dc1e6fcbf412f3db9b14ddea9ba823ba03af.gif" alt="KCSC image">, <img src="../../assets/71949b085002c79c20fc51043ec0865dc553130bbf0058e95dc1d93e139a9872.gif" alt="KCSC image">: 도심주축에 대한 단면의 단면2차반경 (단, 1축 대칭단면의 경우에 $`x`$-축을 대칭축으로 가정한다), mm
+$`r_x`$, $`r_y`$: 도심주축에 대한 단면의 단면2차반경 (단, 1축 대칭단면의 경우에 $`x`$-축을 대칭축으로 가정한다), mm
 
 ##### 4.4.2.4 비대칭단면
 
@@ -1984,7 +1984,7 @@ $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 다. 웨브의 압축부분 깊이와 웨브두께 비가 <img src="../../assets/a2c0a1abf0d507837fb951c1053e9131f5b2890bfe5efe434e2a15084ff2d645.gif" alt="KCSC image">을 초과하지 않을 때
 
-라. 전단력이 0.35$`F_x`$에 웨브면적($`h`$<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">)을 곱한 값을 초과하지 않을 때
+라. 전단력이 0.35$`F_x`$에 웨브면적($`h`$$`t_{\ddagger}`$)을 곱한 값을 초과하지 않을 때
 
 마. 웨브와 수직재사이 각이 30°를 초과하지 않을 때
 
@@ -2230,7 +2230,7 @@ $$
 
 $`V_n`$ : 보의 공칭전단강도, N
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
+$`t_{\ddagger}`$  : 웨브 두께, mm
 
 $`h`$ : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
 
@@ -2358,7 +2358,7 @@ $`\bar{k}`$ : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9
 
 $`m`$ : <img src="../../assets/6a1e84ab83a7f3fd28285a9e85af07e99399d26e4e00af4c096a6d694213f8b9.gif" alt="KCSC image">                              (4.5-50)
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : 웨브 두께, mm
+$`t_{\ddagger}`$  : 웨브 두께, mm
 
 $`N`$ : 지압의 실제길이. 동일하지 않는 지압길이에 대해 분포되는 두 개의 동일하고 반대인 집중하중에 대해서 더 작은 값을 적용하여야 한다. mm
 
@@ -2536,7 +2536,7 @@ $`d`$ : ㄷ형강 보 깊이, mm
 
 $`D`$ : 보강 립의 깊이, mm
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : ㄷ형강 단면의 두께, mm
+$`t_{\ddagger}`$  : ㄷ형강 단면의 두께, mm
 
 $`\alpha`$ : 계수
 
@@ -2564,9 +2564,9 @@ $$
 
 ① 설계기준의 다른 절에서 규정된 접합부당 설계강도에 기초하여, 피연결재사이의 전단력을 전달하기 위해 필요한 간격
 
-② <img src="../../assets/1f0c54a1b0c5308f69ebc3eeae10a9831ab1b9d3fb7611fdd40522b9c11ccea9.gif" alt="KCSC image">. 단, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 커버플레이트 또는 판재의 두께, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 사용하중에서 커버플레이트 또는 판재의 응력, <img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">는 압축상태에서 접선계수이다.
+② <img src="../../assets/1f0c54a1b0c5308f69ebc3eeae10a9831ab1b9d3fb7611fdd40522b9c11ccea9.gif" alt="KCSC image">. 단, $`t_{\ddagger}`$는 커버플레이트 또는 판재의 두께, <img src="../../assets/7665ec12866e81ac86c42cd81b4aff46882cea127a92551d752bf98fab90425a.gif" alt="KCSC image">는 사용하중에서 커버플레이트 또는 판재의 응력, <img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">는 압축상태에서 접선계수이다.
 
-③ 접합부내에 가장 폭이 좁은 비보강 압축요소의 평면폭 <img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">의 3배
+③ 접합부내에 가장 폭이 좁은 비보강 압축요소의 평면폭 $`w`$의 3배
 
 (2) 그러나, ①항 또는 ②항에 의해 더 가까운 간격이 요구되지 않는 접합부 간격은 다음과 같다.
 

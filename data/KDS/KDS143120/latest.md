@@ -162,9 +162,9 @@ $$
 
 (필릿용접의 경우 (<img src="../../assets/5befdaa6ee5dec07a2aae0104bc4300b99bc1e33a71cd482dde518cdd0e7c9a2.gif" alt="KCSC image">)는 1.0임.)
 
-<img src="../../assets/8f476a049fddbeb64288994bda56868b80be7e25fdb399a04e6985880f05a969.gif" alt="KCSC image"> : 하중을 받는 판의 두께 (mm)
+$`t_p`$ : 하중을 받는 판의 두께 (mm)
 
-<img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image"> : 하중 전달판 두께방향의 필릿용접의 각장 (mm)
+$`w`$ : 하중 전달판 두께방향의 필릿용접의 각장 (mm)
 
 <table><caption>표 4.1-2 일정진폭 피로한계값(<code>(\Delta F)_{TN}</code>) 및 반복횟수(<code>N_{TN}</code>)</caption><tbody><tr> <td> 상세범주 </td> <td> <code>(\Delta F)_{TN}</code>(MPa) </td> <td> <code>N_{TN}</code>(×106) </td></tr><tr> <td> A </td> <td> 165.0 </td> <td> 1.83 </td></tr><tr> <td> B </td> <td> 110.0 </td> <td> 2.95 </td></tr><tr> <td> B' </td> <td> 82.7 </td> <td> 3.54 </td></tr><tr> <td> C </td> <td> 69.0 </td> <td> 4.38 </td></tr><tr> <td> C' </td> <td> 82.7 </td> <td> 2.55 </td></tr><tr> <td> D </td> <td> 48.3 </td> <td> 6.40 </td></tr><tr> <td> E </td> <td> 31.0 </td> <td> 12.12 </td></tr><tr> <td> E' </td> <td> 17.9 </td> <td> 22.32 </td></tr><tr> <td> 축방향인장을 받는 F8T 볼트 </td> <td> 100.0 </td> <td> 0.84 </td></tr><tr> <td> 축방향인장을 받는 F10T(S10T) 볼트 </td> <td> 110.0 </td> <td> 0.77 </td></tr><tr> <td> 축방향인장을 받는 F13T(S13T) 볼트 </td> <td> 80.0 </td> <td> 0.84 </td></tr></tbody></table>
 

@@ -270,7 +270,7 @@ $`s`$    ：주철근간격에 평행한 방향에서 스터럽 또는 굽힘철
 
 $`T`$   ：온도, 크리프, 수축, 정착의 효과
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">    ：겹, 벽 또는 기둥의 유효두께(mm)
+$`t_{\ddagger}`$    ：겹, 벽 또는 기둥의 유효두께(mm)
 
 $`U`$   ：계수하중 또는 이와 관련된 내부모멘트와 힘에 저항하는데 필요한 강도
 
@@ -292,7 +292,7 @@ $`W`$   ：풍하중 또는 이와 관련된 내부모멘트나 힘
 
 <img src="../../assets/2ca750fb00f73c764d908851172ad8dc0f056f9d582056cc43ed9078ad526ad4.gif" alt="KCSC image">  ：계수등분포횡하중
 
-<img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">   ：재하시험에서 24시간 하중작용시 최대처짐
+$`\Delta`$   ：재하시험에서 24시간 하중작용시 최대처짐
 
 <img src="../../assets/2bd5c3a09d12af1a85856f3bc8f6b37da491b617268bfd76e572ffaf2106b73e.gif" alt="KCSC image">  ：계수하중하에서 건축물 중간높이에 일어나는 횡변위(mm)
 

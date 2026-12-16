@@ -1190,7 +1190,7 @@ $`V`$    = 설계충돌속도(단위:m/s)
 
 <img src="../../assets/b4c200837cefd2ba36a4968034f6d0248a31e955c752a1c64ba89627fa1598cd.gif" alt="KCSC image"> = 최소설계충돌속도(단위:m/s), 교량이 설치된 곳의 연평균유속보다 커야 한다.
 
-<img src="../../assets/166e03b1bcad990cf0a3ce6f22b14e425f127b304401f1c15e26ac616178bfd3.gif" alt="KCSC image">    = 수로의 중심선에서 교각표면까지의 거리(단위:mm)
+$`\bar{X}`$    = 수로의 중심선에서 교각표면까지의 거리(단위:mm)
 
 <img src="../../assets/6acba88767915395f3ac537f5111e6bf57d96c0fe3ac89ce6f458e61198dcc6d.gif" alt="KCSC image"> = 수로의 중심선에서 항로폭 끝단까지의 거리(단위:mm)
 

@@ -722,11 +722,11 @@ $$
 
 #### 6.6.1 상호작용 효과
 
-(1) 강성이 큰 비구조요소에 연결되어 있는 모멘트골조는 이러한 요소의 영향으로 인해 수직하중 및 지진력저항능력이 저해되지 않도록 설계하여야 한다. 설계 시 7.2.8.1에서 산정된 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">에 해당하는 변형에서 구조시스템에 대한 이 요소의 영향을 고려하고 대비하여야 한다. 또한 어떤 구조물이 5.3에서 정의한 하나 혹은 그 이상의 비정형성을 갖는지 여부를 결정할 때에도 이 요소들의 영향을 반드시 고려하여야 한다.
+(1) 강성이 큰 비구조요소에 연결되어 있는 모멘트골조는 이러한 요소의 영향으로 인해 수직하중 및 지진력저항능력이 저해되지 않도록 설계하여야 한다. 설계 시 7.2.8.1에서 산정된 설계층간변위 $`\Delta`$에 해당하는 변형에서 구조시스템에 대한 이 요소의 영향을 고려하고 대비하여야 한다. 또한 어떤 구조물이 5.3에서 정의한 하나 혹은 그 이상의 비정형성을 갖는지 여부를 결정할 때에도 이 요소들의 영향을 반드시 고려하여야 한다.
 
 #### 6.6.2 변형의 적합성
 
-(1) 고려하는 방향의 지진력저항시스템에 포함되지 않은 모든 구조요소는 7.2.7.1에 따라 결정된 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">에 의하여 발생하는 모멘트와 전단력뿐만 아니라 수직하중에 저항할 수 있는 연성능력을 발휘하도록 설계한다. 허용응력설계법을 사용할 경우, <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 하중계수 0.7을 곱하지 않은 지진력에 대해 산정한다. 고려하는 방향의 지진력저항시스템에 포함되지 않은 부재에 발생되는 모멘트와 전단력은 인접한 강한 구조 및 비구조요소에 의한 강성 증가효과를 포함하여 산정한다.
+(1) 고려하는 방향의 지진력저항시스템에 포함되지 않은 모든 구조요소는 7.2.7.1에 따라 결정된 설계층간변위 $`\Delta`$에 의하여 발생하는 모멘트와 전단력뿐만 아니라 수직하중에 저항할 수 있는 연성능력을 발휘하도록 설계한다. 허용응력설계법을 사용할 경우, $`\Delta`$는 하중계수 0.7을 곱하지 않은 지진력에 대해 산정한다. 고려하는 방향의 지진력저항시스템에 포함되지 않은 부재에 발생되는 모멘트와 전단력은 인접한 강한 구조 및 비구조요소에 의한 강성 증가효과를 포함하여 산정한다.
 
 ## 7. 지진하중의 계산 및 구조해석
 
@@ -944,7 +944,7 @@ $`\tau`$：다음에 의해 결정되는 전도모멘트감소계수
 
 ##### 7.2.8.1 층간변위의 결정
 
-(1) 층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 주어진 층의 상·하단 질량 중심의 횡변위 차이로서 산정한다. 허용응력설계의 경우에도 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 지진하중에 하중계수 0.7을 곱하지 않고 산정하여야 한다. 건물이 표 5.3-1에 의한 평면비정형성의 유형 H－1과 내진설계범주 ʻCʼ와 ʻDʼ로 분류된 경우에 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 주어진 층의 상·하단 모서리 변위 간 차이 중 최대값으로 한다.
+(1) 층간변위 $`\Delta`$는 주어진 층의 상·하단 질량 중심의 횡변위 차이로서 산정한다. 허용응력설계의 경우에도 $`\Delta`$는 지진하중에 하중계수 0.7을 곱하지 않고 산정하여야 한다. 건물이 표 5.3-1에 의한 평면비정형성의 유형 H－1과 내진설계범주 ʻCʼ와 ʻDʼ로 분류된 경우에 $`\Delta`$는 주어진 층의 상·하단 모서리 변위 간 차이 중 최대값으로 한다.
 
 (2) <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층의 층변위 <img src="../../assets/0f5039d0d874d27b991fea1d13de8bc42fa82854657688ed4b39229881992385.gif" alt="KCSC image">는 다음 식에 의해서 결정한다.
 
@@ -962,7 +962,7 @@ $$
 
 (3) 변위해석만을 목적으로 할 경우에는 건축물의 고유주기 <img src="../../assets/6314826ac5dcad69e49aeb4feaa52b9eb176f182c2395591802311c9820d7354.gif" alt="KCSC image">의 산정에 7.2-3에 제시된 주기의 상한값을 적용할 필요는 없다.
 
-또한, 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 $`P - \Delta`$효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
+또한, 설계층간변위 $`\Delta`$는 $`P - \Delta`$효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
 
 ##### 7.2.8.2 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
 
@@ -1258,7 +1258,7 @@ $$
 
 #### 8.2.3 변형과 횡변위 제한
 
-(1) 설계층간변위 <img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image">는 어느 층에서도 표 8.2-1에 규정한 허용층간변위 <img src="../../assets/c5d94dd284f172c73bb161c41e954cca1aa60e191c7afb600f6729a926cddff4.gif" alt="KCSC image">를 초과할 수 없다.
+(1) 설계층간변위 $`\Delta`$는 어느 층에서도 표 8.2-1에 규정한 허용층간변위 <img src="../../assets/c5d94dd284f172c73bb161c41e954cca1aa60e191c7afb600f6729a926cddff4.gif" alt="KCSC image">를 초과할 수 없다.
 
 <table><caption>표 8.2-1 허용층간변위 <img src="../../assets/bacddcdd30d43066ed3e27e9f751a50555e26e7fa35194f2cf29c7ea31d73bbb.gif" alt="KCSC image"></caption><tbody><tr> <td rowspan="2">   </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 허용층간변위 <img src="../../assets/b7e1cad044290c79244dcea6d83361205431686afcd569a62fe073bd3cd47a11.gif" alt="KCSC image"> </td> <td> 0.010<img src="../../assets/5abb2162b5e5efe061b0eade8e7f9d333f7e6b6c38d746a18fe86f7ef1de778a.gif" alt="KCSC image"> </td> <td> 0.015<img src="../../assets/5abb2162b5e5efe061b0eade8e7f9d333f7e6b6c38d746a18fe86f7ef1de778a.gif" alt="KCSC image"> </td> <td> 0.020<img src="../../assets/5abb2162b5e5efe061b0eade8e7f9d333f7e6b6c38d746a18fe86f7ef1de778a.gif" alt="KCSC image"> </td></tr><tr> <td colspan="4"> <img src="../../assets/5abb2162b5e5efe061b0eade8e7f9d333f7e6b6c38d746a18fe86f7ef1de778a.gif" alt="KCSC image">：<img src="../../assets/0b96c3dc57427ef2cefafa67fcf9c7117edfd66f7fa8d1fe695bba76e3972c8e.gif" alt="KCSC image">층 층고 </td></tr></tbody></table>
 
@@ -3494,7 +3494,7 @@ $$
 
 ② 수직 반력의 분포는 탱크 또는 저장용기와 지지구조의 상대적인 강성을 고려하여 결정한다. 탱크 또는 저장용기가 격자 보로 지지되는 경우, 중량과 전도에 의해 계산된 수직 반력은 불균등 지지를 고려하여 최소한 20% 할증되어야 한다. 격자 보와 저장용기의 부착물은 할증된 하중에 대해 설계하여야 한다.
 
-③ P-<img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image"> 효과 혹은 구조물과 탱크의 부딪힘을 검토할 경우 탱크 및 저장용기의 횡변위와 지지구조의 횡변형 모두를 고려하여야 한다. P-<img src="../../assets/4561179c206a7f40a1cf45a572c485a88f10edbc9b45db7fff0b0c2e9b0a2dbb.gif" alt="KCSC image"> 효과는 표 19.3-2의 적절한 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image"> 값을 이용하여 탄성해석에 의한 변위에 <img src="../../assets/a9f1b37c5aab4e00455a0d2e6da6634f1eda47a2b094ded5eb0549640f7c0b62.gif" alt="KCSC image">를 곱한 값을 사용하여 평가한다.
+③ P-$`\Delta`$ 효과 혹은 구조물과 탱크의 부딪힘을 검토할 경우 탱크 및 저장용기의 횡변위와 지지구조의 횡변형 모두를 고려하여야 한다. P-$`\Delta`$ 효과는 표 19.3-2의 적절한 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image"> 값을 이용하여 탄성해석에 의한 변위에 <img src="../../assets/a9f1b37c5aab4e00455a0d2e6da6634f1eda47a2b094ded5eb0549640f7c0b62.gif" alt="KCSC image">를 곱한 값을 사용하여 평가한다.
 
 (2) 지지구조와 일체인 탱크 및 저장용기는 19.6.10에 따라 설계하여야 한다.
 
@@ -3664,7 +3664,7 @@ $$
 
 여기서,
 
-<img src="../../assets/cc41c2a7d7b0a27cb91646cfe9ee40f46d6f9d9fd58312a3e1a34eb212849843.gif" alt="KCSC image"> : 외피 둘레를 따라 탱크 벽면에 작용하는 지붕하중(N/m). 영구적인 지붕하중만 포함하며, 지붕 활하중은 제외한다.
+$`w_r`$ : 외피 둘레를 따라 탱크 벽면에 작용하는 지붕하중(N/m). 영구적인 지붕하중만 포함하며, 지붕 활하중은 제외한다.
 
 <img src="../../assets/d2107c90dc6eb82dca969d4cbd6b6c02ae377a6fd3c155f8c55b84eeb4b9b210.gif" alt="KCSC image"> : 전도모멘트(N-m)에 저항하는 탱크 외벽 주변의 내용물 중량으로, 그 크기는 탱크 바닥판의 휨강도에 의하여 결정됨.
 

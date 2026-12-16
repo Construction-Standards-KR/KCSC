@@ -136,7 +136,7 @@ captured_blocks_sha256: "032060cb06e8acad8868883710ba1fddca8b7a693292b279ddc47cb
 
 #### 4.2.2 부분용입용접
 
-(1) 부분용입용접의 유효목두께는 <img src="../../assets/3bec172b99aa172c1e4d86fe4daf61b4e90a0ea901bed4294f7e689db415c165.gif" alt="KCSC image"> (mm) 이상으로 한다. 다만, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 두꺼운 쪽 판두께이다.
+(1) 부분용입용접의 유효목두께는 <img src="../../assets/3bec172b99aa172c1e4d86fe4daf61b4e90a0ea901bed4294f7e689db415c165.gif" alt="KCSC image"> (mm) 이상으로 한다. 다만, $`t_{\ddagger}`$는 두꺼운 쪽 판두께이다.
 
 (2) 부분용입 용접부의 단면형상에 따른 유효목두께 산정은 표 4.2-1에 따른다.
 

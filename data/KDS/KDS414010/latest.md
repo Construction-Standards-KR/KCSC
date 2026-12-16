@@ -156,7 +156,7 @@ $`f_{ck}`$  ：콘크리트의 설계기준압축강도, MPa
 
 $`f_{c2}`$  ：횡구속에 의한 유효압축응력, MPa
 
-<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">    ：각형강관 또는 원형강관의 압축 판요소 두께, mm
+$`t_{\ddagger}`$    ：각형강관 또는 원형강관의 압축 판요소 두께, mm
 
 <img src="../../assets/2723d0b1c056e192c47fc0be12d4e3ae2aa08b0f31034f688703d20d2d201917.gif" alt="KCSC image">  ：콘크리트의 한계압축변형률
 

@@ -166,9 +166,9 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 ###### 4.1.2.1.2 부분용입 그루브용접
 
-(1) 토목구조물의 경우, 부분용입 그루브용접의 유효목두께는 <img src="../../assets/3bec172b99aa172c1e4d86fe4daf61b4e90a0ea901bed4294f7e689db415c165.gif" alt="KCSC image"> (mm) 이상으로 한다. 여기서, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 연결부(접합부)의 두꺼운 쪽 판의 두께이다.  단, 부분용입 그루브용접의 유효목두께는 얇은 쪽 판의 두께 이하이어야 한다.
+(1) 토목구조물의 경우, 부분용입 그루브용접의 유효목두께는 <img src="../../assets/3bec172b99aa172c1e4d86fe4daf61b4e90a0ea901bed4294f7e689db415c165.gif" alt="KCSC image"> (mm) 이상으로 한다. 여기서, $`t_{\ddagger}`$는 연결부(접합부)의 두꺼운 쪽 판의 두께이다.  단, 부분용입 그루브용접의 유효목두께는 얇은 쪽 판의 두께 이하이어야 한다.
 
-(2) 건축구조물의 경우, 부분용입 그루브용접의 최소유효목두께는 계산에 의한 응력전달에 필요한 값 이상, 또한 표 4.1-3의 값 이상으로 한다. 다만, 표에서 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">는 접합되는 얇은쪽 판두께이다.
+(2) 건축구조물의 경우, 부분용입 그루브용접의 최소유효목두께는 계산에 의한 응력전달에 필요한 값 이상, 또한 표 4.1-3의 값 이상으로 한다. 다만, 표에서 $`t_{\ddagger}`$는 접합되는 얇은쪽 판두께이다.
 
 (3) 부분용입 그루브용접의 용접방법 및 그루브 형상에 따른 유효목두께는 표 4.1-4에 따른다.
 
@@ -202,7 +202,7 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 <table><caption>표 4.1-6(b) 토목구조물 필릿용접의 최소치수 (mm)</caption><tbody><tr> <td> 연결부(접합부)의 두꺼운 쪽 소재 두께 <code>t</code> </td> <td> 필릿용접의 최소치수  </td></tr><tr> <td>  <code>t \le 20</code> <code>t &gt; 20</code> </td> <td> 6 8 </td></tr></tbody></table>
 
-(2) 겹침이음의 필릿용접 최대치수 s는 연단이 용접되는 판의 두께  <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">에 대해서,
+(2) 겹침이음의 필릿용접 최대치수 s는 연단이 용접되는 판의 두께  $`t_{\ddagger}`$에 대해서,
 
 ①  <img src="../../assets/09a78ee2c7c4de7c809970900dc99e5a00d87579eec95717e6b9f81fea9cd321.gif" alt="KCSC image">일 때, <img src="../../assets/e035b8c9d4a4cdf36c9536606ac4231fab8a3d2941f31ded5a8881c01bde5eeb.gif" alt="KCSC image">
 
@@ -950,7 +950,7 @@ $$
 R_n = 2 F_y t [5k + N] \tag{4.2-4}
 $$
 
-여기서, $`\bar{k}`$ : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
+여기서, $`\bar{k}`$ : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5$`t_{\ddagger}`$로 한다.
 
 (나) T형 접합에서 측벽의 국부크리플링의 한계상태(<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
 
@@ -1024,7 +1024,7 @@ $$
 R_n = 0.8t^2 [1 + (6N/B)(t/t_p)^{1.5}] [EF_y t_p / t]^{0.5} \tag{4.2-12}
 $$
 
-(2) 위의 절차는, 집중하중이 마구리판(두께 <img src="../../assets/8f476a049fddbeb64288994bda56868b80be7e25fdb399a04e6985880f05a969.gif" alt="KCSC image">)을 통하여 2.5:1의 경사로 폭이 B인 강관의 두 벽체에 분포하여 전달된다고 가정한 것이다.
+(2) 위의 절차는, 집중하중이 마구리판(두께 $`t_p`$)을 통하여 2.5:1의 경사로 폭이 B인 강관의 두 벽체에 분포하여 전달된다고 가정한 것이다.
 
 (3) <img src="../../assets/85508fbfa8e40d81b9b43fe3246f04fc12b2fb9687879e5dfa65a866a7e026d5.gif" alt="KCSC image"> 인 경우, 강관의 설계강도는 4개의 벽체가 부담하는 값으로 한다.
 
@@ -1254,7 +1254,7 @@ $$
 P_n \sin\theta = 2F_y t[5k+N] \tag{4.2-27}
 $$
 
-여기서, $`k`$ : 강관 모서리의 외부반경(mm), 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
+여기서, $`k`$ : 강관 모서리의 외부반경(mm), 명확하지 않을 경우에 1.5$`t_{\ddagger}`$로 한다.
 
 $`N`$ : 주강관축에 평행한 하중지지길이(mm), <img src="../../assets/22259c9fe875a6669d4581f2722ca8c3d8c7ce41cbbad69417c584277b407b21.gif" alt="KCSC image">
 
@@ -1360,9 +1360,9 @@ $$
 
 <img src="../../assets/2a76de3de4b3e74a3a30e8dc2d0048faebf1cf9475b9082652deb788c63420cf.gif" alt="KCSC image"> : 겹치는 지강관의 높이 (mm)
 
-<img src="../../assets/f55f2f38f64a4347227bd891714d452ded63f0f6287ee383e5e946f4c30c17cb.gif" alt="KCSC image"> : 겹치는 지강관의 두께 (mm)
+$`t_{b\bar{i}}`$ : 겹치는 지강관의 두께 (mm)
 
-<img src="../../assets/5449a942985c0563f73f918892da34a10577860321da84d86383295cb652aa7a.gif" alt="KCSC image"> : 겹친 지강관의 두께 (mm)
+$`t_{bj}`$ : 겹친 지강관의 두께 (mm)
 
 (2) 겹쳐진 지강관의 강도 $`P_n`$은 식 (4.2-36), 식 (4.2-37) 및 식 (4.2-38)에 의한 겹치는 지강관의 강도 $`P_n`$에 계수 <img src="../../assets/91cef5e872479d348486fd18cd8b3264dbe5dcc9cf2e1b298dfabc76deea1f1a.gif" alt="KCSC image">를 곱한 값을 초과하지 않아야 한다.
 

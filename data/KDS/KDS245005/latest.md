@@ -274,7 +274,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`\xi`$     : 지속하중에 대한 시간경과계수
 
-·<img src="../../assets/9098977a2c25177475c532d59eb5e7f13c24d8659c25b340c9698aac29d06dbe.gif" alt="KCSC image">     : 콘크리트 부재의 최대 허용균열폭, mm
+·$`w`$     : 콘크리트 부재의 최대 허용균열폭, mm
 
 ·<img src="../../assets/958325f9eea69607080e6e1b7d0e09da67cdc8dc551f24cb7aee1717f7b42a7d.gif" alt="KCSC image">    : 굽힘에 의한 스터럽의 강도감소비
 
@@ -346,7 +346,7 @@ $$
 X = \frac{f_{ub}}{f_u} \tag{3.2-3}
 $$
 
-여기서, $`F_{ub}`$는 콘크리트에 묻힌 GFRP 스터럽 시험체의 파괴시 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2), <img src="../../assets/304a8a4d6993a5aec357e61c203b33a2161dac79a3eec01fa75808db40285273.gif" alt="KCSC image">는 3.3절에 따른 인장 특성 시험을 통한 극한인장강도(MPa), 그리고 <img src="../../assets/166e03b1bcad990cf0a3ce6f22b14e425f127b304401f1c15e26ac616178bfd3.gif" alt="KCSC image">는 굽힘에 의한 강도감소비이다.
+여기서, $`F_{ub}`$는 콘크리트에 묻힌 GFRP 스터럽 시험체의 파괴시 최대하중(N), <img src="../../assets/d610556eef5c517f9af58eb5f7142fed46c12034b4a45e58f9e4522c5075e5b4.gif" alt="KCSC image">는 GFRP 보강근 시편 1개의 단면적(mm2), <img src="../../assets/304a8a4d6993a5aec357e61c203b33a2161dac79a3eec01fa75808db40285273.gif" alt="KCSC image">는 3.3절에 따른 인장 특성 시험을 통한 극한인장강도(MPa), 그리고 $`\bar{X}`$는 굽힘에 의한 강도감소비이다.
 
 ##### 3.2.2.3 부착강도
 
