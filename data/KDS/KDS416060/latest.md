@@ -512,7 +512,7 @@ $$
 
 여기서, <img src="../../assets/7e10bf5f95af8b016676e8da5f372f3cc858009214611b37477b2f172af55d85.gif" alt="KCSC image">  ：전단뱡향으로의 벽체의 두께(mm)
 
-<img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> ：철근의 중심 간격(mm)
+$`s`$ ：철근의 중심 간격(mm)
 
 전단강도 $`V_{ns}`$는 ALC 전단벽의 매립된 철근에 대해서만 적용한다.
 

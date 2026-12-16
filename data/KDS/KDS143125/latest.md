@@ -548,7 +548,7 @@ $$
 
 <img src="../../assets/a89664e23dc1c9c9d79451e464ae54165791427dda3b3ab2e068f2d2bd31a550.gif" alt="KCSC image"> : 전단저항 순단면적 (mm2)
 
-<img src="../../assets/68cb85e7fe506bbeb7b8484841ab3b71a21f26be33b5f63988e2824584e86b17.gif" alt="KCSC image"> : 인장저항 순단면적 (mm2)
+$`A_{n1}`$ : 인장저항 순단면적 (mm2)
 
 <img src="../../assets/ac7209f9f5a60bbf71351fb40f7ca614578de39b256386c2f06b7c3b99b5440e.gif" alt="KCSC image"> : 인장응력이 균일할 경우 1.0, 불균일할 경우 0.5 적용
 
@@ -768,7 +768,7 @@ $$
 
 식 (4.1-33)과 식 (4.1-34)은 다음의 정의를 따른다.
 
-<img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image">     : 플랜지폭 (mm)
+$`b_j`$     : 플랜지폭 (mm)
 
 <img src="../../assets/dc7db96d6581790aaf9b23711e2ef0c0e2b3b9e24bef5e1c15cb8a2d110ab689.gif" alt="KCSC image">    : 하중작용 지점에서 <img src="../../assets/ba72020bd93230b8fff71a7d9a8972dd432b278adc84eb672623567aeeee1762.gif" alt="KCSC image"> 일 때, <img src="../../assets/c2be0e6cd2f26e724966d8a1e497c3037eb6651b950cae3de59f95235331ab93.gif" alt="KCSC image"> (MPa)
 

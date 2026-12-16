@@ -86,7 +86,7 @@ $$
 A_n = A_g - ndt + \Sigma \frac{s^2}{4g}t \tag{4.1-2}
 $$
 
-여기서, <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> : 인접한 2개 구멍의 응력 방향 중심간격(mm)
+여기서, $`s`$ : 인접한 2개 구멍의 응력 방향 중심간격(mm)
 
 $`a`$ : 연결재 게이지선 사이의 응력 수직방향 중심간격(mm)
 
@@ -1158,7 +1158,7 @@ $$
 
 <img src="../../assets/bd73efbe297d3fc76cd426dcc4ca7ddea123af756e32843a69abf3c34162aecd.gif" alt="KCSC image"> : <img src="../../assets/e823044e5b5a911d15a268c9945c2d5358963b976b31ae96c573f0a0c851b072.gif" alt="KCSC image">축에 대한 탄성단면계수(mm3); ㄷ형강의 경우 최소단면계수
 
-<img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> : 플랜지의 폭(mm)
+$`b_j`$ : 플랜지의 폭(mm)
 
 <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : 플랜지의 두께(mm)
 
@@ -1320,7 +1320,7 @@ $$
 M_n = \frac{0.7 E S_{xc}}{\left( \frac{b_f}{2 t_f} \right)^2} \tag{4.3-57}
 $$
 
-여기서, <img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> : 플랜지의 폭(mm)
+여기서, $`b_j`$ : 플랜지의 폭(mm)
 
 <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : 플랜지의 두께(mm)
 
@@ -2074,7 +2074,7 @@ $$
 k = \frac{11.64}{\left( \frac{D_c - d_s}{D} \right)^2} \tag{4.3-117}
 $$
 
-여기서,  <img src="../../assets/8e35c1edf8e7db68a4f7623ef05f178c7e4f5f9696b9a4f303984684b9c59691.gif" alt="KCSC image"> : 종방향 수평보강재 중심선과 압축플랜지 안쪽 면 사이의 거리 (mm)
+여기서,  $`d_s`$ : 종방향 수평보강재 중심선과 압축플랜지 안쪽 면 사이의 거리 (mm)
 
 웨브의 양쪽 단이 압축을 받는 경우에는  $`\bar{k}`$는 7.2를 사용한다.
 
@@ -3260,7 +3260,7 @@ $$
 16 t_p \ge b_t \ge b_f / 4 \tag{4.3-218}
 $$
 
-여기서, <img src="../../assets/d4d67f885be31e0b9f59ecd7fb1bf354e3d5959b91dbddb0602fefc19d621a0e.gif" alt="KCSC image"> : I-단면의 경우, 가장 넓은 압축플랜지의 전폭; U-형단면의 경우, 가장 넓은 압축플랜지의 전폭; 폐단면 박스거더의 경우 <img src="../../assets/edc731e19c7af9a3de98e9cd8f018c5b9fa44af4929346678cea404822f5af78.gif" alt="KCSC image"> 제한치는 적용되지 않는다. (mm)
+여기서, $`b_j`$ : I-단면의 경우, 가장 넓은 압축플랜지의 전폭; U-형단면의 경우, 가장 넓은 압축플랜지의 전폭; 폐단면 박스거더의 경우 <img src="../../assets/edc731e19c7af9a3de98e9cd8f018c5b9fa44af4929346678cea404822f5af78.gif" alt="KCSC image"> 제한치는 적용되지 않는다. (mm)
 
 <img src="../../assets/1dd21f8746a468baec7c08e78b6bed6b48aaec52e231be44b6979b95f8db859f.gif" alt="KCSC image"> : 수직보강재의 두께 (mm)
 
@@ -4328,7 +4328,7 @@ $`D`$ : 강재의 웨브높이(mm)
 
 <img src="../../assets/2912468d45b51471f64a7efd27140001dd46e764b86e52604f742b2f552317fe.gif" alt="KCSC image">  : 사인장균열에 대한 전단철근의 단면적(mm2)
 
-<img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image">  : 전단철근의 간격(mm)
+$`s`$  : 전단철근의 간격(mm)
 
 $`d`$  : 전단평면 내의 부재높이(mm)
 
@@ -5204,7 +5204,7 @@ $$
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
-<img src="../../assets/2df2c10745515f97341a84ecd42e7d664945ab6c24c9d2348877fce788de0c39.gif" alt="KCSC image">: 병렬구조물에 따른 감소계수
+$`F_m`$: 병렬구조물에 따른 감소계수
 
 단일구조물과 대골형 병렬구조물 : <img src="../../assets/388611d919992907264af8cca672c4a23f70d9a07e7d26eb75f2d886c4b7c797.gif" alt="KCSC image">
 

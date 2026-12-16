@@ -2107,7 +2107,7 @@ $`d`$ =단면유효깊이 (mm)
 
 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">= 주인장 철근량 (<img src="../../assets/afce6d908ec8ce0f3dc642cd5f824c886c45171b293c2ba2e7b95d3553805bf3.gif" alt="KCSC image">)
 
-<img src="../../assets/2b65f156eeeebe747e923a3ef68c62d2d1eb2152aa64ec15ec796b0fbaecc1a4.gif" alt="KCSC image">= 단면의 복부폭 (mm)
+$`b_{\omega}`$= 단면의 복부폭 (mm)
 
 <img src="../../assets/333afaacaccb8119bc6608627f4b14451bb2229e790d9f0e7feb053637315a78.gif" alt="KCSC image">= <img src="../../assets/f641dd06b089d3151446b86aa54ac24514127c46d06d6d9308f6525684a704a7.gif" alt="KCSC image"> (MPa)
 
@@ -2195,7 +2195,7 @@ $$
 
 <img src="../../assets/db1c3da6ba993aab5fe6b686816320d63fe2c953b568f9a8756040c94d9c4bc3.gif" alt="KCSC image"> = 단면 내부 팔길이, 근사적으로 <img src="../../assets/64b62531cbc0f10db9f6478d0e76b06e309eb41c49d320f30773fd62a72c8a8e.gif" alt="KCSC image"> 값을 사용
 
-<img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> = 전단철근 간격
+$`s`$ = 전단철근 간격
 
 <img src="../../assets/1eeb3464b5aef2b74a954b3692ccd5721bb9b4af33e3f41a4a62dd7b58d3808a.gif" alt="KCSC image"> = 식 (4.1-12)로 정의한 콘크리트 압축강도 유효계수
 

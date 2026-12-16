@@ -1240,7 +1240,7 @@ $$
 
 $`\hbar`$ : 장변방향의 기둥 폭 (mm)
 
-<img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image"> : 띠철근 간격 (mm)
+$`s`$ : 띠철근 간격 (mm)
 
 ③ 철근의 피복두께는 40 mm 이상이어야 하며, 강재와 철근과의 간격은 25 mm 이상이어야 한다.
 

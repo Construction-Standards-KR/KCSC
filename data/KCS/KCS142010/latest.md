@@ -958,7 +958,7 @@ $`f_{cn}`$＞ 35MPa인 경우                                             (2.2-4
 
 ②′<img src="../../assets/0ed889eb004d1c1e98db4032a5b0b5b17101f5aa917b1b5193c231b0d8dea62e.gif" alt="KCSC image">(MPa)
 
-여기서,  <img src="../../assets/cff66614a6f7663ad33f4d7fa326cbabc7427138f303bc7051a9b9daeb32dd23.gif" alt="KCSC image">;압축강도의 표준편차(MPa)
+여기서,  $`s`$;압축강도의 표준편차(MPa)
 
 (5) 현장 배치플랜트인 경우는 (4)항에서 호칭강도($`f_{cn}`$) 대신에 기온보정강도($`T_n`$)을 고려한 품질기준강도(<img src="../../assets/13f2ebf3088b5f4034978a6f9d39d405e8258d2b8cd28eaeba19e2f48a543692.gif" alt="KCSC image">)를 사용할 수 있다.
 

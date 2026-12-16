@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{1}{1.1 + \\frac{b_f}{b_w + 2b_f} + \\frac{\\bar{x}}{L}}"
+}
