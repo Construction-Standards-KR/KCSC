@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{y}{H_d} = \\frac{1}{K} \\left( \\frac{x}{H_d} \\right)^n"
+}

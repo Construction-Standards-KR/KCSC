@@ -110,7 +110,9 @@ captured_blocks_sha256: "3a4b5447c7528c13048af2fbf6967927da0a625cdd5d7427535dc1e
 
 (2) 취수설비에서의 유량은 오리피스 흐름으로 식 (4.1-1)에 의하여 산정한다.
 
-<img src="../../assets/f40995c11159240b8ae8e23c0f89aff25ad25f730cc87fe7cfe0acc93f658376.gif" alt="KCSC image">                     (4.1-1)
+$$
+Q = CA\sqrt{2gh} \tag{4.1-1}
+$$
 
 식에서, <img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 유량(㎥/s)
 

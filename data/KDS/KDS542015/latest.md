@@ -190,7 +190,9 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ① 미국개척국 방법(그림 4.2-1 참조)
 
-<img src="../../assets/8b36b23bb0cd83fb80697ba63d440c705ba0b9b48d8d19566590d83ce668a81c.gif" alt="KCSC image">                     (4.2-1)
+$$
+\frac{y}{H_d} = K \left( \frac{x}{H_d} \right)^n \tag{4.2-1}
+$$
 
 식에서, <img src="../../assets/89411c23fe84c8740b101027822a32ea34ed247d11ce4384778777c369358402.gif" alt="KCSC image"> : 설계수두(접근속도수두 포함, 월류웨어의 형상에 관한 수두, m)
 
@@ -204,7 +206,9 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 ② 미국육군공병단 방법(그림 4.2-2참조)
 
-<img src="../../assets/ef53613fac1aa3a2a3e081d07f2a090333d58f30c1b4e438e370a2d083672f92.gif" alt="KCSC image">                     (4.2-2)
+$$
+\frac{y}{H_d} = \frac{1}{K} \left( \frac{x}{H_d} \right)^n \tag{4.2-2}
+$$
 
 식에서, <img src="../../assets/89411c23fe84c8740b101027822a32ea34ed247d11ce4384778777c369358402.gif" alt="KCSC image"> : 설계수두(접근속도수두 제외, m)
 
@@ -218,7 +222,9 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 (7) 웨어마루의 유량공식은 식 (4.2-3)과 같다.
 
-<img src="../../assets/92a68563454c695507cc2c06d9c060b3b75faf0df1bc2ab464d653f5ef901e82.gif" alt="KCSC image">                      (4.2-3)
+$$
+Q = C L_e H_e^{3/2} \tag{4.2-3}
+$$
 
 식에서, <img src="../../assets/2e0bb09476066fc2f591e545d78fca542f180bcfc9cf42eaf9c4226e7546d163.gif" alt="KCSC image"> : 유량(<img src="../../assets/8dd729387dce1270b78ecaa7caf3e866140b440698c2b4efe978c5eedb00dd51.gif" alt="KCSC image">)
 
@@ -230,7 +236,9 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 (8) 수문으로 유량이 조절되는 경우의 유량공식은 식 (4.2-4)과 같다.
 
-<img src="../../assets/e9b590e3e435a12ae864039c80a2d0dc15b74833751b08e6677ca8851bbb2f0f.gif" alt="KCSC image">               (4.2-4)
+$$
+Q = \frac{2}{3} \sqrt{2g} C L (H_1^{3/2} - H_2^{3/2}) \tag{4.2-4}
+$$
 
 식에서, <img src="../../assets/da5a8f413282baf13ebf0d96c4e5c42710f6cc5d29773b4d7a71b4a5a71a0a4e.gif" alt="KCSC image"> : 중력가속도(9.8m/<img src="../../assets/f7db063ed43a3d6314b24aa2aa272087c90ae838746ca0dc756f152808a8bb4a.gif" alt="KCSC image">)
 
@@ -294,7 +302,9 @@ captured_blocks_sha256: "e0c1418ec357760e9019117a04afca617e8c3f71f6c68e4e9a369a3
 
 (4) 급경사수로 폭을 확대 또는 축소할 경우에도 원활한 유황과 완전한 확대 및 축소 효과를 내기 위해서 변화 각도를 적절하게 정한다. 급경사수로의 변화 각도는 다음의 한계각도 이내로 한다.
 
-<img src="../../assets/2acacc9c936b61a1578840673063bcea202a3fa11f8b6d107b1f2b4c07202b5c.gif" alt="KCSC image">                     (4.3-1)
+$$
+\tan \theta \le \frac{1}{3 F_s} \tag{4.3-1}
+$$
 
 식에서, <img src="../../assets/6547c607a20d0972db78ebcf3e73e92164542b806c8f52621560d2b5206b0288.gif" alt="KCSC image"> : 수로의 변화각도(°)
 

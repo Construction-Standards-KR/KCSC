@@ -292,7 +292,9 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 (가) 아스팔트 콘크리트 코어 배합설계시 골재 입도는 풀러(Fuller)의 입도곡선을 따른다(ICOLD Bulletin 84, 1992).
 
-<img src="../../assets/42c7ec0bd9bc0d8a07d21d88fab0a6aba51df452312998719a1b1bb0a607867e.gif" alt="KCSC image">                            (4.2-1)
+$$
+P_i = \left( \frac{d_i}{d_{max}} \right)^{0\cdot 41} \times 100(\%) \tag{4.2-1}
+$$
 
 식에서,                <img src="../../assets/66902de8ba86fe86a47ce08d26839a7343e97018e7001cc46476e59d8aff98dc.gif" alt="KCSC image"> : 통과중량 백분률, <img src="../../assets/a157668c928486b1b0b35759e0e52e65429725e7dba00ce52672b6c581bde89c.gif" alt="KCSC image"> : 골재 입도 , <img src="../../assets/cbe40d4099d3666b036e572b417185b8a1cc7e81566edc8a7a226b2110e4efc2.gif" alt="KCSC image"> : 최대 골재 입도
 
@@ -474,13 +476,17 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 가. 홍수위 기준
 
-<img src="../../assets/e4d4abdf3e43ec84334cb5eec552b4dc7043b0050d1348a450ee6fca35db81a2.gif" alt="KCSC image">                   (4.2-2)
+$$
+\text{홍수위}(FWL) + H_i \tag{4.2-2}
+$$
 
 <img src="../../assets/a7ec438c143242490e1795d028e07d5d3094e34e5622c3002b45dfc37db4526c.gif" alt="KCSC image">
 
 나. 최고수위기준
 
-<img src="../../assets/25010f117868bb5414f381baf4e66b82cc511db9db2085dd5e7ca93e087ef55b.gif" alt="KCSC image">                  (4.2-3)
+$$
+\text{최고수위}(MWL) + H_i \tag{4.2-3}
+$$
 
 <img src="../../assets/e40beab9c021a2265d36ff23d797153254fc7d06cb653776035afc1bcff8396b.gif" alt="KCSC image">
 
@@ -500,9 +506,13 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 가. 저수지의 파고는 심해파로 생각할 수 있으므로 대안거리, 풍속의 요소로서 SMB(Sverdrup-Munk-Bretschneider)법에 의하여 유의파고(<img src="../../assets/7f41a7da2af6fa232500ddc9175d372cb3dc7970403d4e30e3f6468fc04b3f29.gif" alt="KCSC image">)와 파장(<img src="../../assets/a96316ff28cb28e47d55316e5c11a7cddca7efd7f27cba67c908d05645a2e090.gif" alt="KCSC image">)을 구한다.
 
-<img src="../../assets/4ee3db56adc6c9489c0b8d9836c3ebd3482713797b90be1dd1f76302e8ca25e7.gif" alt="KCSC image">                  (4.2-4)
+$$
+h_w = 0.00086 U^{1.1} F^{0.45} \tag{4.2-4}
+$$
 
-<img src="../../assets/339f88f06dbe163b1b3f95593a0303993eba573eb52fa0f247754fd731e2196f.gif" alt="KCSC image">                   (4.2-5)
+$$
+L = 0.011 U^{0.54} F^{0.56} \tag{4.2-5}
+$$
 
 식에서,      <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(m)
 
@@ -518,7 +528,9 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 가. 지진에 의한 파랑의 저수지 수면으로부터의 높이는 일반적으로 식 (4.2-6)에 의하여 산정한다. 이때 <img src="../../assets/fc35814dba658cd1d36afa3e03455e8352a9f0fd75339af2e557d142e0237a4f.gif" alt="KCSC image">는 상시만수위 상태에서 지진에 의한 저수지 수면 이상의 파랑의 높이를 의미하며, 홍수위를 기준으로 한 여유고를 산정할 때는 <img src="../../assets/648655e34301a659f4a31b798c28aa0cb6024f0bd33be3badf1456154340acc3.gif" alt="KCSC image">를 적용한다.
 
-<img src="../../assets/57db81686ff4da78a8dcf85c07f1cdaef994ba999556f67aba3e3d9c2fef7c66.gif" alt="KCSC image">                    (4.2-6)
+$$
+h_e = \frac{K_h \cdot \tau}{2\pi} \sqrt{g H_0} \tag{4.2-6}
+$$
 
 식에서,       <img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
 
@@ -554,7 +566,9 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 ④ 침하량의 대부분은 시공 중에 끝나고 완공후의 침하량은 작으므로 그 지점에서의 댐 높이의 1% 내외로 하면 충분하다. 록필댐의 최종 침하량은 다음 식으로 나타낼 수 있다.
 
-<img src="../../assets/66dd76de207f2f35697402f643fb98cd83a166ef7d86705ff9bcfd51598bc1a6.gif" alt="KCSC image">                     (4.2-7)
+$$
+S = 0.001 H^{3/2} \tag{4.2-7}
+$$
 
 식에서,            <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : 총 침하량(m)
 
@@ -628,7 +642,9 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 ③ 수정 투수계수(<img src="../../assets/77643a978c1082d6b969d89df437a0f67a093bf7851c244ab7c0543e364b4261.gif" alt="KCSC image">)는 다음 식으로 구할 수 있다.
 
-<img src="../../assets/acf1e1d2db5dc7feb8f313c41a10edf8875ccfbde27cb0eff5a3d41cbda18a2b.gif" alt="KCSC image">                      (4.2-8)
+$$
+\overline{k} = \sqrt{k_h \cdot k_v} \tag{4.2-8}
+$$
 
 식에서,           <img src="../../assets/6eb36b8caeca21b2a852ee8bee48743ac390f9a592c0d3da7219e42b310de578.gif" alt="KCSC image"> : 수정 투수계수(㎝/s)
 

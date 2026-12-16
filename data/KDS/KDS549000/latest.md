@@ -568,13 +568,17 @@ $$
 
 (가) 홍수위 기준
 
-<img src="../../assets/6c54ae17a7546c51bbeb6960b9fa0cadb2672fba020de99aed09d12bd63e87db.gif" alt="KCSC image">                            (4.4-1)
+$$
+\text{홍수위(FWL)} + H_f \tag{4.4-1}
+$$
 
 <img src="../../assets/074fc813a81c5c4204079b50159aed7c3ff2d65033462655a7c4b747df2f2040.gif" alt="KCSC image">
 
 (나) 최고수위 기준
 
-<img src="../../assets/516dc1e9a07f35553208ff64f0ac5910fce627a7bd21169c9faa4bf5217a405c.gif" alt="KCSC image">                             (4.4-2)
+$$
+\text{최고수위(MWL)} + H_f \tag{4.4-2}
+$$
 
 <img src="../../assets/17d253a816ccb9c1737c3d64ed24e7279f0eb9068db8addf270ec91542f91c7c.gif" alt="KCSC image">
 
@@ -594,7 +598,9 @@ $$
 
 나. 소규모댐에서 댐마루 폭은 일반적으로 식 (4.4-3)에 의하여 산정한다.
 
-<img src="../../assets/22841711af08e7f35a3d03e7132594e38c45b49766ca5ea572523e5babf9453f.gif" alt="KCSC image">                                      (4.4-3)
+$$
+w = \frac{z}{5} + 3 \tag{4.4-3}
+$$
 
 식에서, <img src="../../assets/5eafa61dd8f34fda024f10aca94999fa2f2099a46a4b8b96c4ea0ddeafc07aa4.gif" alt="KCSC image"> : 댐마루 폭(m)
 
@@ -688,11 +694,15 @@ $$
 
 (가) 홍수위 기준 : 홍수위<img src="../../assets/fbcf730bdec7b924e0286c66548ffb60d87c400e0965f9b105e28cd0b6a02310.gif" alt="KCSC image">
 
-<img src="../../assets/d17b6ec47362dc4a460cbcc440be597d82246af47dacfdc3826fcee6d9162aa8.gif" alt="KCSC image">                           (4.5-1)
+$$
+H_f \ge h_w + \frac{h_e}{2} \tag{4.5-1}
+$$
 
 (나) 최고수위 기준 : 최고수위<img src="../../assets/9c7fef7f051e9a13a3989690ee4e895c93f42069e0ff656bb6b21f069569d767.gif" alt="KCSC image">
 
-<img src="../../assets/bd633c485ee320e454090364957aa36b19c7a3ac512a46c8f771956c3f81c5f9.gif" alt="KCSC image">                                 (4.5-2)
+$$
+H_f \ge h_w \tag{4.5-2}
+$$
 
 식에서, <img src="../../assets/277d1f608503af9376792c61998bc25423d1b3845dafb1c4869a0e76679ab93f.gif" alt="KCSC image"> : 여유고(m, 단 <img src="../../assets/c18c0a81a2700cf9100792c827dd2d7fec9b9e4671544fbd67653a14d26d9dff.gif" alt="KCSC image">이면 <img src="../../assets/34b2f05f18b5f6d36ed62f66801dff76990a1e065ea74345da8442e4877db0c8.gif" alt="KCSC image">)
 

@@ -186,7 +186,9 @@ captured_blocks_sha256: "1d08692b158c30bfaccaafda43bff22f27aa8d90b17dd4e46d99bfd
 
 (2) 두께는 기초암반과 구조물의 변위를 고려하여 기초처리 시 그라우트 압력에 저항할 수 있도록 설계하며, 특수한 지반을 제외하고는 일반적으로 0.2MPa ~ 0.4MPa의 압력이 작용하는 것으로 하여 다음 식과 같이 산정할 수 있다.
 
-<img src="../../assets/c4ee01982fab525c511d4241c1c974b0de1ef4f1ca27e78d0f733e7f222fbe56.gif" alt="KCSC image">              (4.3-2)
+$$
+P = S_{\bar{w}} + A_f > 0\cdot 25 \sim 0\cdot 4 \tag{4.3-2}
+$$
 
 식에서,  <img src="../../assets/53be013c2030a36c0b5b78c358ee3558de0a37184c75700a6d514dc44405d7bf.gif" alt="KCSC image">   : 그라우트 압력에 저항하는 힘(MPa)
 
@@ -282,9 +284,13 @@ captured_blocks_sha256: "1d08692b158c30bfaccaafda43bff22f27aa8d90b17dd4e46d99bfd
 
 ③ 입도범위를 별도로 규정하고 있지는 않으나, 누수 시 차수벽지지존의 세굴을 방지하기 위하여 다음과 같은 입도조건을 참고로 하여 설계한다.
 
-<img src="../../assets/3dc6443637aa115ead9d91f458bae89306c12e21f20df5d8feb15aa9646141cd.gif" alt="KCSC image">               (4.4-1)
+$$
+\frac{D_{15F}}{D_{85B}} < 5, \frac{D_{50F}}{D_{50B}} < 25 \tag{4.4-1}
+$$
 
-<img src="../../assets/f893c1c74a82959487d966542d4cfe97cf01543c3784380b71ef11e89f283ad2.gif" alt="KCSC image">                     (4.4-2)
+$$
+5 < \frac{D_{15F}}{D_{15B}} < 20 \tag{4.4-2}
+$$
 
 식에서,   <img src="../../assets/01a0dc961daad2d78ee7df15a8ab6bdceb6f321d45aff72332029cf0dc9a4c39.gif" alt="KCSC image">, <img src="../../assets/e0dd612f38072105134cfc6859d42073991104828eb4a595103ec0da1c2d48ef.gif" alt="KCSC image"> : 필터존의 15%, 50% 입경크기(mm)
 

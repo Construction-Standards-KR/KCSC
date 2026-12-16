@@ -186,7 +186,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ③ 지진력이 작용하는 경우에 상시만수위면 아래 임의 점에서 발생하는 동수압은 다음 식 (1.6-1)에 의해서 계산하며, 이것은 댐축 방향으로 1m 폭을 갖는 연직면에 수평으로 작용한다.
 
-<img src="../../assets/0310c02f8ce971420e910ef2e385b1974aebfd0a3ee3b83df45201b08816de47.gif" alt="KCSC image">                  (1.6-1)
+$$
+P_d = \frac{7}{8} W_w K_1 \sqrt{H h} \tag{1.6-1}
+$$
 
 식에서, <img src="../../assets/9ad403bb395680d879a11f1835a1cea2de7c34cc086b6935126555c95cf85df5.gif" alt="KCSC image"> : 지진 시 저수에 의한 동수압(kN/㎡)
 
@@ -200,7 +202,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ④ 댐축 방향으로 1m 폭을 갖는 연직면에 수평으로 작용하는 총 동수압은 식 (1.6-2)와 같다.
 
-<img src="../../assets/213b86a6dadbb200be291c4b46c2d5c29c896293bd67f941770453284530805c.gif" alt="KCSC image">                (1.6-2)
+$$
+P_t = \frac{7}{12} W_w K_1 H^{1/2} h^{3/2} \tag{1.6-2}
+$$
 
 식에서, <img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image"> : 수심 <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">까지의 총 동수압(kN/㎡)
 
@@ -222,11 +226,15 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 가. Molitor 공식
 
-<img src="../../assets/4ab81f587e5298cddbef0d61d505ab7714ad03e2d1bb0cd0815cb5f68e6cc417.gif" alt="KCSC image">           (1.6-3)
+$$
+h_w = 0.06 \sqrt{V F} + 0.76 - 0.27 \sqrt[4]{F} \tag{1.6-3}
+$$
 
 나. Stevenson 공식
 
-<img src="../../assets/1f13dd979c126bdeec529f12b7006ca7f483ed7a1e29f946bc9a7d1ebf0c1f18.gif" alt="KCSC image">              (1.6-4)
+$$
+h_w = 0.75 + \frac{1}{3} \sqrt{F} - \frac{1}{4} \sqrt[4]{F} \tag{1.6-4}
+$$
 
 식에서, <img src="../../assets/178d8c055378b86b4881cda965dc2dc0bb8b7273f34b116f089b165a0bca705c.gif" alt="KCSC image"> : 전파고(m)
 
@@ -242,7 +250,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ③ 댐 설계에 적용할 수 있는 파의 작용에 대한 개략적인 형태는 그림 1.6-3과 같다. 최대 단위압력은 정수위상의 약 <img src="../../assets/ac2910f6ab71d645099358ad46ea61837396d745d7150a77bcfa278d740c8ccd.gif" alt="KCSC image">에서 일어나며, 그 값은 식 (1.6-5)로 구한다. 이때 전파고는 식 (1.6-3) 및 식 (1.6-4)를 사용하여 산정한다.
 
-<img src="../../assets/8485d3af4aa910b17fa38394739d3edae91c7bf11a8b8fc0a39429b4bd442342.gif" alt="KCSC image">                      (1.6-5)
+$$
+P_w = 2 W_w h_w^2 \tag{1.6-5}
+$$
 
 식에서, <img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image"> : 파압(kN/㎡)
 
@@ -264,7 +274,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ② 퇴적토사의 압력은 댐 상류면이 경사인 경우 경사면상의 연직토압은 수압과 같은 방법으로 취급하고 수평토압은 Rankine식으로 계산하며 식 (1.6-6)과 같다.
 
-<img src="../../assets/3122435aac6dc59199a3b8cee00a96220b8c946aaca935228642380ff41e49eb.gif" alt="KCSC image">                      (1.6-6)
+$$
+P_e = C_e W_s h_s \tag{1.6-6}
+$$
 
 식에서, <img src="../../assets/4879fb752eeb528284dd7ed9c30ee4dc56ec86bfb227978a987b74534fd53f93.gif" alt="KCSC image"> :  퇴사압(kN/㎡)
 
@@ -358,11 +370,15 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 가. 홍수위 기준 : 홍수위<img src="../../assets/89eda5122f2eed1047c2c25784ff43ec659c78c1b302f9772d53843ff5868d18.gif" alt="KCSC image">
 
-<img src="../../assets/29bdcf7540352389e3dbbadda1d74d8e7f35ea6a17fa3742b7fcc6ce315d4df4.gif" alt="KCSC image">                  (4.2-1)
+$$
+H_f \ge h_{sw} + \frac{h_e}{2} + h_a \tag{4.2-1}
+$$
 
 나.  최고수위 기준 : 최고수위<img src="../../assets/b957b8029938b71bf7ee626c9811ec1c616e3a2daec70c0b2dd779f55f10f78d.gif" alt="KCSC image">
 
-<img src="../../assets/1020224770222e7e26144477984a74f65cdf060a1677a5eff377b1c4e1c6fffe.gif" alt="KCSC image">                     (4.2-2)
+$$
+H_f \ge h_{sw} + h_a \tag{4.2-2}
+$$
 
 식에서, <img src="../../assets/68e9d3ff7cdabc59eb46322e3a500b3b4efb5b2dd8c51c39be126bfd5cf23efc.gif" alt="KCSC image"> : 여유고(m, 단 <img src="../../assets/029cf523335ee79660340d956ce17ca3cbc58c1f72acdab0e4dd212fae58fecd.gif" alt="KCSC image">이면 <img src="../../assets/7d4320ecd01cd96bd2c128f3e41ffe40f6a702a15c963cd6a9d74a6e14cd498d.gif" alt="KCSC image">)
 
@@ -376,7 +392,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ③ 바람에 의한 파랑의 저수지 수면에서의 높이(유의파고)는 댐 제체의 상류면이 연직 또는 연직에 가까운 경우에는 SMB법에 의하여 식 (4.2-3)과 같이 산정한다.
 
-<img src="../../assets/aeb27c5ac171721c6c0911ad4ead6d133bd09c5cc5368b98a0748b860f0b7611.gif" alt="KCSC image">                  (4.2-3)
+$$
+h_{sw} = 0\cdot 00086 U^{1\cdot 1} F^{0\cdot 45} \tag{4.2-3}
+$$
 
 식에서, <img src="../../assets/984977ca875c1a66708e352398b5f0cdf7841620905f597ba0f07df86d444e04.gif" alt="KCSC image"> : 유의파고(m)
 
@@ -386,7 +404,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ④ 지진에 의한 파랑의 저수지 수면으로부터 높이는 일반적으로 다음 식 (4.2-4)에 의하여 산정한다.
 
-<img src="../../assets/8e945a371cd55bc9d7a1a0d68e55f4119a142cf883f08c9eefeaf475f5157965.gif" alt="KCSC image">                    (4.2-4)
+$$
+h_e = \frac{K_h \cdot \tau_e}{2\pi} \sqrt{g H_0} \tag{4.2-4}
+$$
 
 식에서, <img src="../../assets/59cd85da955b86519bf99189c9b1ad89daff57c40bb5711630c549489640cabc.gif" alt="KCSC image"> : 지진에 의한 파랑고(m)
 
@@ -420,7 +440,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ② 콘크리트중력댐의 활동에 대한 안정은 다음의 Henny식으로 산정되는 전단마찰 안전율로 결정한다.
 
-<img src="../../assets/eb943b16672101e9e16f84be6aa66826a4f13f0fbc6d3f22658f8dd8f620cb91.gif" alt="KCSC image">                  (4.2-5)
+$$
+S \cdot F = \frac{f V_b + \tau l}{H_b} \ge 4 \tag{4.2-5}
+$$
 
 식에서, <img src="../../assets/436790b5054f89dc01047ce5e4c57d70a845b290c142406ae7245fd41744c891.gif" alt="KCSC image"> : 전단마찰 안전율(≥4)
 
@@ -474,7 +496,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ② 콘크리트중력댐과 기초암반의 접촉면에서 전단마찰 안전율은 식 (4.2-5)로 구하고, 국소 전단파괴에 대한 안전율은 식 (4.2-6)으로 계산하여 전단면의 위치, 방향, 암반의 성상 등을 고려하여 검토한다.
 
-<img src="../../assets/62bdac3144ff3c0067ed193b465b3d53c765e0b862b219a2bacde567c678ceb6.gif" alt="KCSC image">                (4.2-6)
+$$
+S \cdot F' = \frac{\tau_0' + f' (\sigma - u)}{\tau'} \tag{4.2-6}
+$$
 
 식에서, <img src="../../assets/a484c8c20b0e59dd39c7d89d1f5e9ce0e6419ea75ac96c7b2a485080ed446c56.gif" alt="KCSC image"> : 국소 전단마찰 안전율(2.0 이상)
 
@@ -836,7 +860,9 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ③ 콘크리트중력댐에서 하류단 부근의 단층 치환처리 심도는  식 (4.4-1)로 계산한다.
 
-<img src="../../assets/94254816dce8966d7ed0e8606cf5be0e39047e05335e702d46f39d233f70079d.gif" alt="KCSC image">                  (4.4-1)
+$$
+d = \frac{n_f \cdot H_m - f_i \cdot V_f}{2 \sqrt{l_r^2 + m} \cdot \tau_0 \cdot l_r} \tag{4.4-1}
+$$
 
 식에서, <img src="../../assets/a2ecea1da4e45262fe3dda3a4ce78e59db70a47a38a6cfac2315bb55a541a453.gif" alt="KCSC image"> : 전단마찰 안전율
 

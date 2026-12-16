@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "d = \\frac{n_f \\cdot H_m - f_i \\cdot V_f}{2 \\sqrt{l_r^2 + m} \\cdot \\tau_0 \\cdot l_r}"
+}
