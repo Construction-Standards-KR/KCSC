@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "K_a = \\frac{\\cos^2(\\phi - \\theta)}{\\cos^2 \\theta \\cos(\\theta + \\delta) \\left[ 1 + \\sqrt{\\frac{\\sin(\\phi + \\delta) \\sin(\\phi - \\alpha)}{\\cos(\\theta + \\delta) \\cos(\\theta - \\alpha)}} \\right]^2}"
+}
