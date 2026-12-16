@@ -1344,81 +1344,81 @@ $`P_{1n}`$  :       강도한계상태에서 전단연결재의 설계를 위한
 
 $`P_{2n}`$  :       강도한계상태에서 전단연결재의 설계를 위한 내측 지점부에 위치한 콘크리트 바닥판의 종방향 힘 (N)
 
-<img src="../../assets/d63eef5762f37890e74ad7429102176914e7dc7c42ccee429d6dec58c90b4c81.gif" alt="KCSC image">  :       골조의 횡변위가 발생하지 않을 때의 하중조합으로 구해진 1차축강도(N)
+$`P_{\pi \hat{t}}`$  :       골조의 횡변위가 발생하지 않을 때의 하중조합으로 구해진 1차축강도(N)
 
-<img src="../../assets/a9ae8c7f4eeb17e9303a2566c19897e7c1acab48f181bce0acda9be734506eca.gif" alt="KCSC image">  :       전단면의 항복에 대한 공칭인장강도(N)
+$`P_{\pi \mu}`$  :       전단면의 항복에 대한 공칭인장강도(N)
 
 $`P_{n0}`$  :       길이효과를 고려하지 않은 공칭인장강도(N)
 
-<img src="../../assets/54d140748ee265ae8c6dad419631f4542173668874b0b1487324b192835d718c.gif" alt="KCSC image">   :       편심이 없는 합성기둥의 공칭축강도(N)
+$`P_0`$   :       편심이 없는 합성기둥의 공칭축강도(N)
 
-<img src="../../assets/f3364aa3747d00477405c3edb94788bc4fa5de72c35dd0daa0b641b2b7ea7e76.gif" alt="KCSC image">   :       콘크리트의 공칭지압강도(N); 강도한계상태에서 전단연결재의 설계를 위해 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 종방향 전단력으로 <img src="../../assets/685964dbfa30d0742640981d2cd2ffc65430a20a7f9653a37a8694ba98b45fd4.gif" alt="KCSC image">와  <img src="../../assets/4db0deaa0ecf2f0ac4eff2e9f863a6f75035a29275792cddae1ee23dc66ed63c.gif" alt="KCSC image">중 작은 값(N)
+$`P_p`$   :       콘크리트의 공칭지압강도(N); 강도한계상태에서 전단연결재의 설계를 위해 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 종방향 전단력으로 $`P_{1p}`$와  $`P_{2p}`$중 작은 값(N)
 
-<img src="../../assets/685964dbfa30d0742640981d2cd2ffc65430a20a7f9653a37a8694ba98b45fd4.gif" alt="KCSC image">  :       강도한계상태에서 전단연결재의 설계를 위해 최대 정모멘트(활하중+충격하중) 지점 에서 콘크리트 바닥판의 종방향 힘(N)
+$`P_{1p}`$  :       강도한계상태에서 전단연결재의 설계를 위해 최대 정모멘트(활하중+충격하중) 지점 에서 콘크리트 바닥판의 종방향 힘(N)
 
-<img src="../../assets/4db0deaa0ecf2f0ac4eff2e9f863a6f75035a29275792cddae1ee23dc66ed63c.gif" alt="KCSC image">  :       강도한계상태에서 전단연결재의 설계를 위해 최대 정모멘트(활하중+충격하중) 지점 에서 거더의 종방향 힘 (N)
+$`P_{2p}`$  :       강도한계상태에서 전단연결재의 설계를 위해 최대 정모멘트(활하중+충격하중) 지점 에서 거더의 종방향 힘 (N)
 
-<img src="../../assets/ac537c03454ae873c454ecc445a7f3789795b9d678e51a7eaf0e4a15a1fd03de.gif" alt="KCSC image">  :       파형강판의 소성압축강도 (kN/m)
+$`P_{pi}`$  :       파형강판의 소성압축강도 (kN/m)
 
-<img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image">   :       축방향 설계강도; 핀 보강판의 설계지압강도; 바닥판의 공칭인장강도(N); 하중조합으로 구해진 소요2차축강도;하중조합으로 구해진 소요축압축강도 (N); 합성부재에 가해지는 소요외력 (N)
+$`P_r`$   :       축방향 설계강도; 핀 보강판의 설계지압강도; 바닥판의 공칭인장강도(N); 하중조합으로 구해진 소요2차축강도;하중조합으로 구해진 소요축압축강도 (N); 합성부재에 가해지는 소요외력 (N)
 
-<img src="../../assets/190410a53d481428dee4427e943d7e5a00b1e6a8e73f0c5be97c2783603cac4a.gif" alt="KCSC image">  :       강재에 직접 가해지는 외력의 일부 힘 (N)
+$`P_{rs}`$  :       강재에 직접 가해지는 외력의 일부 힘 (N)
 
-<img src="../../assets/920ab9c29f9f242728e92e9edbb60d07ea1353bb3c6671a1a794ff3eb53cb3ed.gif" alt="KCSC image"> :       층에 의해 지지되는 전체 수직하중, 이 하중은 횡하중 저항시스템이 아닌 기둥에 작용하는 하중도 포함한 하중조합임. (N)
+$`P_{s\hat{t}ory}`$ :       층에 의해 지지되는 전체 수직하중, 이 하중은 횡하중 저항시스템이 아닌 기둥에 작용하는 하중도 포함한 하중조합임. (N)
 
-<img src="../../assets/890ad6e84487aff8fa319b1d73ca86aa2b1a96c98387bd31e15ccc386a2e3f62.gif" alt="KCSC image">   :       최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 콘크리트 바닥판의 총 종방향 전단력으로 $`P_p`$와 $`P_n`$의 합 (N)
+$`P_T`$   :       최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 콘크리트 바닥판의 총 종방향 전단력으로 $`P_p`$와 $`P_n`$의 합 (N)
 
-<img src="../../assets/20c122b10d0e9d4e2edbeb13725b6daac157ea1a39d13216697d897e3628b57a.gif" alt="KCSC image">   :       볼트의 최소 소요인장력(N)
+$`P_{\hat{t}}`$   :       볼트의 최소 소요인장력(N)
 
 $`P_u`$   :       설계 축방향 하중; 설계하중에 의한 볼트당 인장력 혹은 전단력; 강바닥판 리브의 하중; 합성기둥의 소요축강도; 기둥의 소요압축강도; 링크의 소요압축강도(N)
 
-<img src="../../assets/782fd3fdf0085217cc4c58c433b1e0dd459d4c4d3a97ec615a741f873db1a18e.gif" alt="KCSC image">   :       부재의 항복강도; 축항복강도(N)
+$`P_{\mu}`$   :       부재의 항복강도; 축항복강도(N)
 
-<img src="../../assets/59e389a9d9f345d4c436c937b15dd1d537e64b4cfbda86cc581a68cf85ac9ec9.gif" alt="KCSC image">   :       순단면의 파단에 대한 공칭인장강도(N)
+$`P_{\nu}`$   :       순단면의 파단에 대한 공칭인장강도(N)
 
-<img src="../../assets/f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif" alt="KCSC image">    :       설계하중(소요강도); 단면 중립축에 대한 조밀단면의 환산단면의 단면1차모멘트(mm3); 단기 합성단면의 중립축에 대한 바닥판 환산단면적의 단면1차모멘트 (mm3); 모든 세장압축 판요소를 고려하는 순감소계수
+$`Q`$    :       설계하중(소요강도); 단면 중립축에 대한 조밀단면의 환산단면의 단면1차모멘트(mm3); 단기 합성단면의 중립축에 대한 바닥판 환산단면적의 단면1차모멘트 (mm3); 모든 세장압축 판요소를 고려하는 순감소계수
 
-<img src="../../assets/fff0e6da8252d2e891f3adcc4b85cdfae44bbcddd17cb6e4b918d028fda2899b.gif" alt="KCSC image">   :       세장한 양연지지판의 저감계수
+$`Q_a`$   :       세장한 양연지지판의 저감계수
 
-<img src="../../assets/2b1777d64d3d071302ca6abc9d71e3f2e11ed19e910a01ec7d0c3837293b342d.gif" alt="KCSC image">  :       설계인장강도 (N)
+$`Q_{c\bar{t}}`$  :       설계인장강도 (N)
 
-<img src="../../assets/5fee4a77457d7e0813a267a7125ec9d07d1e72b830a927aa4e378e076471471b.gif" alt="KCSC image">  :       설계전단강도 (N)
+$`Q_{c\nu}`$  :       설계전단강도 (N)
 
-<img src="../../assets/e090cad845ebca48c23118c312c9ee502794e4454e056a8233d3c768e7bf0fa2.gif" alt="KCSC image">   :       주관-응력상관변수
+$`Q_i`$   :       주관-응력상관변수
 
-<img src="../../assets/f0a05bbf870a54e66b8bb74aa6fe93b0fc38391fe746c47da0d76b3101d36e19.gif" alt="KCSC image">  :       플랜지의 좌굴강도에 대한 항복강도의 비
+$`Q_{ij}`$  :       플랜지의 좌굴강도에 대한 항복강도의 비
 
-<img src="../../assets/32c8ebeb4d2641585fddd0311cd44c384f3c88ce45eefaa3f2da080417c778eb.gif" alt="KCSC image">   :       전단연결재의 공칭전단강도(N)
+$`Q_{\pi}`$   :       전단연결재의 공칭전단강도(N)
 
-<img src="../../assets/1376476c7fe8b777ce21ed57788c2104a9fe3e927b9bf246717a6f6bdf933682.gif" alt="KCSC image">  :       강재스터드 전단연결재의 공칭인장강도 (N)
+$`Q_{\pi\bar{t}}`$  :       강재스터드 전단연결재의 공칭인장강도 (N)
 
-<img src="../../assets/e8c869c5e0c3891671399a5c913e70825a82fbd3a951a57720c0526c2db13626.gif" alt="KCSC image">  :       강재스터드 전단연결재의 공칭전단강도 (N)
+$`Q_{\pi\nu}`$  :       강재스터드 전단연결재의 공칭전단강도 (N)
 
-<img src="../../assets/b05009eebd3c0fde1fdfa77e1b7e023b35e1dd02ac67934c0595741f51d2ab42.gif" alt="KCSC image">   :       $`M_s`$이 되기 위한 웨브와 압축플랜지의 세장비
+$`Q_p`$   :       $`M_s`$이 되기 위한 웨브와 압축플랜지의 세장비
 
-<img src="../../assets/9dfbe9c1bbd3133e57ba823d9bd1d78da7e72add579d989e6d9ea6f795b9f6c2.gif" alt="KCSC image">   :       전단연결재의 설계전단강도(N)
+$`Q_r`$   :       전단연결재의 설계전단강도(N)
 
-<img src="../../assets/21334e9e0a4544875d0e0d3a0c1508cecb6c493ad8885d730b36faffb989d161.gif" alt="KCSC image">  :       소요인장강도 (N)
+$`Q_{r\hat{t}}`$  :       소요인장강도 (N)
 
-<img src="../../assets/e82a4ea6ed8733a789083436cd845756287fdd6ea54b7b4490e854324bb0daf0.gif" alt="KCSC image">  :       소요전단강도 (N)
+$`Q_{rv}`$  :       소요전단강도 (N)
 
-<img src="../../assets/5a2f5d18a33127e63a68154a84e744f8a52e66b1dbcd34e3e0dc1491268eb3f3.gif" alt="KCSC image">   :       세장한 자유돌출판의 저감계수
+$`Q_s`$   :       세장한 자유돌출판의 저감계수
 
-<img src="../../assets/36d79608016e12ed790c6d46c091c37c3665624eb2102dd550640a08eb616555.gif" alt="KCSC image">   :       설계하중에 의한 볼트당 프라잉 인장력(N)
+$`Q_u`$   :       설계하중에 의한 볼트당 프라잉 인장력(N)
 
 $`R`$    :       소성회전, 전단 상관계수; 응답수정계수; 파형강판 지중구조물 상부 또는 측면 곡률반경 (m); 패널 내의 최소 거더반경 (mm); 반응수정계수
 
-<img src="../../assets/c1b94cc7db8e9629cb05eb5bfbd90ea1d5925c1f65687815c0d2cba3c63b9309.gif" alt="KCSC image">   :       허용강도설계법의 요구강도
+$`R_a`$   :       허용강도설계법의 요구강도
 
-<img src="../../assets/d5526ab1a64d04529cad1d770a2e0dc333f80cb18d9139ba0c2ca550ce0444fe.gif" alt="KCSC image">   :       단면형상에 따른 감소계수
+$`R_B`$   :       단면형상에 따른 감소계수
 
-<img src="../../assets/7f1fa9c7eb1a26964512a217cba1a793af2403839c87a61695cf09f517a1c8ad.gif" alt="KCSC image">   :       조밀단면의 하중저감계수(load-shedding factor)
+$`R_b^*`$   :       조밀단면의 하중저감계수(load-shedding factor)
 
-<img src="../../assets/31b0b86dc959b66fcb0226602a648bafb34d77c06ed6744000b376e484c620b9.gif" alt="KCSC image"> :       플랜지 응력감소계수
+$`R_b, R_h`$ :       플랜지 응력감소계수
 
-<img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">   :       파형강판 구조물 상부의 곡률반경 (m)
+$`R_c`$   :       파형강판 구조물 상부의 곡률반경 (m)
 
-<img src="../../assets/dce6a971eb68b1a19ebd6dd250f565161a8fec274541de822025b79b66ddd7bc.gif" alt="KCSC image">  :       이음점에서 $`F_{ci}`$와 <img src="../../assets/9a2d26f301084e010963c277ba41c7e560a59285a4a86ae1b833a0dceb91dae0.gif" alt="KCSC image">비의 절댓값
+$`R_{ci}`$  :       이음점에서 $`F_{ci}`$와 $`f_{ci}`$비의 절댓값
 
 <img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">   :       등가곡률반경 (mm)
 
@@ -1620,7 +1620,7 @@ $`f_b`$   :       모멘트확대계수를 고려한 설계하중에 의한 최�
 
 <img src="../../assets/01b05b7d9beb153c1b8666a667744461dbbb739eb4625ecb909adc31b477746d.gif" alt="KCSC image">   :       콘크리트의 최소압축강도(MPa)
 
-<img src="../../assets/9a2d26f301084e010963c277ba41c7e560a59285a4a86ae1b833a0dceb91dae0.gif" alt="KCSC image">   :       설계피로하중의 2배와 영구사용하중에 의한 압축플랜지의 탄성 휨응력(MPa)
+$`f_{ci}`$   :       설계피로하중의 2배와 영구사용하중에 의한 압축플랜지의 탄성 휨응력(MPa)
 
 $`f_{ck}`$   :       콘크리트의 설계기준 압축강도(MPa)
 

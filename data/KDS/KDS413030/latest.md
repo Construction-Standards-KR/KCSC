@@ -856,17 +856,17 @@ $`P_{n,i}`$      ：횡변위가 구속된 구조물에 대해 계수하중을 �
 
 <img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">, <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> ：<img src="../../assets/7b855df7a8b732df771ee355cb80d2ba5cf796d3b62c790afb4ff1e751c0f3f6.gif" alt="KCSC image">과 <img src="../../assets/dfcc48516fa5c3c8aa6e77bdf23faf5aa72d99c94a25e04260e7f1253cdec107.gif" alt="KCSC image">에 해당하는 각 접합의 공칭전단강도
 
-<img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image">       ：2차해석에 의한 소요압축강도
+$`P_r`$       ：2차해석에 의한 소요압축강도
 
 <img src="../../assets/0e747713a09c1a643efb21a6e72e55e1ad3adae1730e279a1be9c82dfc374e27.gif" alt="KCSC image">       ：가장 불리한 하중조합에 의한 집중하중 또는 반력
 
-<img src="../../assets/920ab9c29f9f242728e92e9edbb60d07ea1353bb3c6671a1a794ff3eb53cb3ed.gif" alt="KCSC image">    ：횡력저항시스템에 속하지 않는 기둥의 하중을 포함한, 해당 층에서 지지되는 총 수직하중
+$`P_{s\hat{t}ory}`$    ：횡력저항시스템에 속하지 않는 기둥의 하중을 포함한, 해당 층에서 지지되는 총 수직하중
 
 <img src="../../assets/70fafa09ff421bd57a90d6c7d02468209f6d2d2e6bd5e5b8a92d7c438354d3ab.gif" alt="KCSC image">    ：계수하중 $`P`$의 x축, y축 성분
 
 <img src="../../assets/197161542408d5806503a5b67536a4d6468a16c00b26c18ca5916e5c83460878.gif" alt="KCSC image">      ：C형단면 휨재의 공칭웨브크리플링강도
 
-<img src="../../assets/782fd3fdf0085217cc4c58c433b1e0dd459d4c4d3a97ec615a741f873db1a18e.gif" alt="KCSC image">       ：부재의 축방향 항복강도
+$`P_{\mu}`$       ：부재의 축방향 항복강도
 
 <img src="../../assets/1af62c85fff3a8a7a662102bd23fdb3b3be0f6bfc14ed6137ccb7e77a40ab67c.gif" alt="KCSC image">     ：부재의 순단면에 대한 항복강도
 
@@ -882,7 +882,7 @@ $`R`$        ：바깥쪽 구부림 반지름(외측곡률반경)
 
 <img src="../../assets/8771151fd372354a45bdac6325bfc175d749f8fc7ade7eb3f63e3444bfdc0d92.gif" alt="KCSC image">       ：감소계수
 
-<img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">       ：감소계수
+$`R_c`$       ：감소계수
 
 <img src="../../assets/281bac4a53d0ff97c52115fbaa01af2118bcfbe2fac8ee7de344b39086dd6353.gif" alt="KCSC image">       ：$`I_s`$/<img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">
 
@@ -3546,7 +3546,7 @@ $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한
 
 (1) 지압길이 내에 웨브 구멍이 있는 경우에는 지압스티프너를 사용하여야 한다.
 
-보의 웨브에 구멍이 있는 경우에는 4.5.5에 따른 설계웨브크리플링강도에 이 절에서 규정한 감소계수 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">를 곱하여 산정한다.
+보의 웨브에 구멍이 있는 경우에는 4.5.5에 따른 설계웨브크리플링강도에 이 절에서 규정한 감소계수 $`R_c`$를 곱하여 산정한다.
 
 이 절의 규정은 다음의 제한범위 내에서 적용한다.
 
@@ -3578,7 +3578,7 @@ $`d`$ : 단면의 춤
 
 $`L_h`$ : 웨브 구멍의 길이
 
-(2) 웨브 구멍이 지압길이 내에 있지 않은 단부 한쪽 플랜지 반력\[표(4.5.5-1), 식(4.5-24) 적용\]에 대한 감소계수 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(2) 웨브 구멍이 지압길이 내에 있지 않은 단부 한쪽 플랜지 반력\[표(4.5.5-1), 식(4.5-24) 적용\]에 대한 감소계수 $`R_c`$는 다음과 같이 산정한다.
 
 $$
 R_c = 1.01 - 0.325 d_h/h + 0.083 x/h \le 1.0 \tag{4.5-27}
@@ -3586,7 +3586,7 @@ $$
 
 <img src="../../assets/0d99838d9778e8f9a388d411c148190828b7208a9e642510a22ed4f90324188b.gif" alt="KCSC image">25 mm
 
-(3) 웨브 구멍의 어느 부분도 지압길이 내에 있지 않은 내부 한쪽 플랜지 반력\[식(4.5-24), 표(4.5.5-2) 적용\]에 대한 감소계수 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(3) 웨브 구멍의 어느 부분도 지압길이 내에 있지 않은 내부 한쪽 플랜지 반력\[식(4.5-24), 표(4.5.5-2) 적용\]에 대한 감소계수 $`R_c`$는 다음과 같이 산정한다.
 
 $$
 R_c = 0.9 - 0.047 d_h/h + 0.053 x/h \le 1.0 \tag{4.5-28}

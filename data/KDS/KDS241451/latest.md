@@ -4380,9 +4380,9 @@ $$
 
 <img src="../../assets/ff462560507e20576b5af95bf9ae36901af007d309057546dbfd0cf843a68602.gif" alt="KCSC image"> = 외말뚝의 지지력(N)
 
-<img src="../../assets/b05009eebd3c0fde1fdfa77e1b7e023b35e1dd02ac67934c0595741f51d2ab42.gif" alt="KCSC image"> = 말뚝의 선단지지력(N)
+$`Q_p`$ = 말뚝의 선단지지력(N)
 
-<img src="../../assets/5a2f5d18a33127e63a68154a84e744f8a52e66b1dbcd34e3e0dc1491268eb3f3.gif" alt="KCSC image"> = 말뚝의 주면마찰력(N)
+$`Q_s`$ = 말뚝의 주면마찰력(N)
 
 <img src="../../assets/627e72492d258aa35589e8f207987f325b38fca7995e171d9b631854546e91e5.gif" alt="KCSC image"> = 말뚝의 단위 선단지지력(MPa)
 
@@ -6146,7 +6146,7 @@ $$
 
 ③ <img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">는 강재 보강재의 경우 3.9.6.4(4)①에 토목섬유 보강재의 경우 3.9.6.4(4)②에 명시된 바에 따라 벽체 연결부위에서 결정한다. <img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">을 결정할 때에는 벽체 전면의 바로 뒤쪽과 보강재 뒤채움 영역 내의 환경적 조건 차이, 그리고 보강재 접합의 장기 내구성에 대한 효과를 고려해야 한다.
 
-④ <img src="../../assets/269d2db6f1717177e1e644e1306fe19a2173c65163ed810a280e2c0b28451d95.gif" alt="KCSC image">는 보강재의 단위 폭당 장기강도이며, 이 값에 보강재 점유율 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">을 곱하면 벽체 단위 폭당 하중인 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 바로 비교할 수 있다(<img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">와 <img src="../../assets/e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif" alt="KCSC image">에도 마찬가지로 적용된다). 강재띠나 강봉과 같은 불연속 보강재의 경우, 보강재의 강도는 그림 3.9-9과 3.9-10에서 제시된 것처럼 벽체의 단위 폭 당 강도로 바뀐다. 연속 보강재 층의 경우 <img src="../../assets/9826bd1ba549e181dfb03b034c67ca9de7be66798c4eb6b66f93ce23d43e99de.gif" alt="KCSC image">, <img src="../../assets/a62b4baae34e500bdce5147f3451f38386aee23876ac130f10d336da8204b963.gif" alt="KCSC image">이다.
+④ <img src="../../assets/269d2db6f1717177e1e644e1306fe19a2173c65163ed810a280e2c0b28451d95.gif" alt="KCSC image">는 보강재의 단위 폭당 장기강도이며, 이 값에 보강재 점유율 $`R_c`$을 곱하면 벽체 단위 폭당 하중인 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 바로 비교할 수 있다(<img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">와 <img src="../../assets/e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif" alt="KCSC image">에도 마찬가지로 적용된다). 강재띠나 강봉과 같은 불연속 보강재의 경우, 보강재의 강도는 그림 3.9-9과 3.9-10에서 제시된 것처럼 벽체의 단위 폭 당 강도로 바뀐다. 연속 보강재 층의 경우 <img src="../../assets/9826bd1ba549e181dfb03b034c67ca9de7be66798c4eb6b66f93ce23d43e99de.gif" alt="KCSC image">, <img src="../../assets/a62b4baae34e500bdce5147f3451f38386aee23876ac130f10d336da8204b963.gif" alt="KCSC image">이다.
 
 <img src="../../assets/57d3a9a02d35d106ce1749467d5e23d5503a25451ce212de54b4a8d7d818495b.gif" alt="KCSC image">
 

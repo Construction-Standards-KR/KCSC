@@ -664,7 +664,7 @@ $`F_x`$ ：사용되는 강재의 항복강도, MPa
 
 $`P_u`$ ：소요압축강도, N
 
-<img src="../../assets/782fd3fdf0085217cc4c58c433b1e0dd459d4c4d3a97ec615a741f873db1a18e.gif" alt="KCSC image"> ：부재의 항복강도, N
+$`P_{\mu}`$ ：부재의 항복강도, N
 
 <img src="../../assets/49cc49c4922da1283fd12546631503720056bfc85cbac3f19bbfd4d91ade46e0.gif" alt="KCSC image"> ：웨브두께, mm
 

@@ -2123,7 +2123,7 @@ $$
 
 여기서, $`I`$  = 단면2차모멘트
 
-<img src="../../assets/f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif" alt="KCSC image"> = 도심축 위쪽 단면의 도심축에 대한 단면1차모멘트
+$`Q`$ = 도심축 위쪽 단면의 도심축에 대한 단면1차모멘트
 
 <img src="../../assets/529753914c477e3ac57b3b0dbed30454495967dbd4e83a46e960adac6d77a741.gif" alt="KCSC image"> <img src="../../assets/eda1c6ba1d0a53068a03a3ed1bca972f9cd1a752a83e052f609e152d1e47c4b4.gif" alt="KCSC image"> 1.0 : 프리텐션 부재
 

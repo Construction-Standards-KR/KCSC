@@ -300,9 +300,9 @@ $$
 P_r \le 0.5 P_y \tag{4.4-1}
 $$
 
-여기서, <img src="../../assets/d729429775fc5822897e9c1401c159ac9a4d2006844a551b8432c1776f753ef3.gif" alt="KCSC image"> : 하중조합으로 구해진 소요축강도 (N)
+여기서, $`P_r`$ : 하중조합으로 구해진 소요축강도 (N)
 
-<img src="../../assets/782fd3fdf0085217cc4c58c433b1e0dd459d4c4d3a97ec615a741f873db1a18e.gif" alt="KCSC image"> : 축항복강도(<img src="../../assets/fab76788c8f64b48c3073f82b02748439f89ab4d6a89fc89556bf006dd2a091c.gif" alt="KCSC image">)(N)
+$`P_{\mu}`$ : 축항복강도(<img src="../../assets/fab76788c8f64b48c3073f82b02748439f89ab4d6a89fc89556bf006dd2a091c.gif" alt="KCSC image">)(N)
 
 #### 4.4.2 소요강도
 
