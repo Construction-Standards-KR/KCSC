@@ -368,7 +368,7 @@ $`A_v`$      ：웨브의 단면적
 
 $`A_{web,gross}`$ ：부재 전 길이에 걸친 웨브 표면적
 
-<img src="../../assets/270039168761c5f3138b39a587b6c45766e63e9212aa1e14f920b5ea8e532f98.gif" alt="KCSC image">  ：부재 전 길이에 걸친 웨브 표면적에서 구멍 면적을 뺀 표면적
+$`A_{w,net}`$  ：부재 전 길이에 걸친 웨브 표면적에서 구멍 면적을 뺀 표면적
 
 $`B_c`$       ：모서리(곡면부)의 항복응력 결정을 위한 계수
 
@@ -386,9 +386,9 @@ $`C_b`$       ：모멘트 변화를 고려한 휨강도 보정계수
 
 $`C_c`$       ：상관계수
 
-<img src="../../assets/4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif" alt="KCSC image">       ：표 4.11-1의 상수
+$`C_i`$       ：표 4.11-1의 상수
 
-<img src="../../assets/1ea6bbe61a2bffbab9e86213193bcd9db1ed216d3d20ad76ae010d0db4e40c07.gif" alt="KCSC image">       ：웨브의 세장계수
+$`C_h`$       ：웨브의 세장계수
 
 $`C_m`$      ：골조의 횡방향 변형이 발생하지 않을 때의 계수
 
@@ -396,33 +396,33 @@ $`C_n`$      ：지압길이계수
 
 $`C_p`$       ：보정계수
 
-<img src="../../assets/6cffdab55c0e8eb47995288e16c9e9c475123c96dd8fe8bd954d5488e213e0f5.gif" alt="KCSC image">       ：안쪽 구부림 반지름계수
+$`C_R`$       ：안쪽 구부림 반지름계수
 
 $`C_s`$       ：횡비틀림좌굴계수
 
-<img src="../../assets/042c03a59e495c68e86201a5d240bac84163366ed0a1fe5238baf1122c813584.gif" alt="KCSC image">     ：단부모멘트계수
+$`C_{TF}`$     ：단부모멘트계수
 
 $`C_v`$       ：횡방향웨브스티프너계수
 
 $`C_\omega`$       ：단면의 비틀림 와핑상수
 
-<img src="../../assets/749a10b96ff101382da6700540d4075c2ba6d27e7b42c4c3974796af8ebc6079.gif" alt="KCSC image">    ：구멍에서의 단면 두께 0 으로 가정한 순 와핑 상수
+$`C_{w,net}`$    ：구멍에서의 단면 두께 0 으로 가정한 순 와핑 상수
 
-<img src="../../assets/823eea05d2e37ef337be8a66c541e19c4ee544954373ed3c641cc684d3733f1b.gif" alt="KCSC image">      ：플랜지의 비틀림 와핑 상수
+$`C_{\omega i}`$      ：플랜지의 비틀림 와핑 상수
 
 $`C_{\mu}`$       ：압축 변형률 계수
 
-<img src="../../assets/f12a20a75dc49a4ba6cec26843feb074f63e05f6269380b1a5d26be678a742a3.gif" alt="KCSC image">      ：압축 변형률 계수
+$`C_{y i}`$      ：압축 변형률 계수
 
-<img src="../../assets/64a633c0c2a7bba1812f1dc752ca5da6ae54e2fb0428502b010d613d9e45af4e.gif" alt="KCSC image">      ：항복 변형률에 대한 최대 인장 변형률의 비
+$`C_{y \pm}`$      ：항복 변형률에 대한 최대 인장 변형률의 비
 
-<img src="../../assets/cbc70593a6dc414d4a650f8ac6bb5601e093f8244a737a39011bb9c08c6588a2.gif" alt="KCSC image"> ：축방향 좌굴 계수
+$`C_1, C_2, C_3`$ ：축방향 좌굴 계수
 
-<img src="../../assets/48435e057fe2be8e8e282bd9bb5d25d7da36c19cb0fe8ece1d61becbc5a7590e.gif" alt="KCSC image">：계수
+$`C_1, C_2, C_3, C_4`$：계수
 
-<img src="../../assets/480786529c3359a39b95c5ce2ccff04eb03b369f0b002cdf917e6ea8543534f3.gif" alt="KCSC image"> ：표 4.7-2 ~ 표 4.7-4에 표로 표시된 계수
+$`C1 \sim C6`$ ：표 4.7-2 ~ 표 4.7-4에 표로 표시된 계수
 
-<img src="../../assets/152524ff3ffeae874e1bd55a2a387a12e1ebd951baa7a4e7c632294c9b095d16.gif" alt="KCSC image">       ：보정계수
+$`C_{\phi}`$       ：보정계수
 
 $`D`$       ：원통형 단면의 외경
 
@@ -438,37 +438,37 @@ $`F`$        ：횡변위를 고려하는 방향의 횡하중에 의한 층전�
 
 $`F_a`$       ：가속도기반 지반계수
 
-<img src="../../assets/b46d102bf1ff08ee0954f67fd826fd9498085d6ef0d93958a91cbe3eb8692fd3.gif" alt="KCSC image">      ：기본응력계수 (455 MPa)
+$`F_{bs}`$      ：기본응력계수 (455 MPa)
 
 $`F_c`$       ：기둥의 임계좌굴응력
 
 $`F_{c\tau}`$      ：전단탄성좌굴응력
 
-$`F_{c\tau}`$      ：<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">:전체(휨, 비틀림 또는 휨비틀림), <img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">:국부, 또는 <img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">:압축에서의 탄성단면형상변형좌굴응력
+$`F_{c\tau}`$      ：$`F_{cse}`$:전체(휨, 비틀림 또는 휨비틀림), $`F_{csl}`$:국부, 또는 $`F_{csd}`$:압축에서의 탄성단면형상변형좌굴응력
 
-$`F_{c\tau}`$      ：<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">:전체(횡비틀림), <img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">:국부, 또는 <img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">:최외측압축단을 기준으로 하는 탄성단면형상변형좌굴응력
+$`F_{c\tau}`$      ：$`F_{cse}`$:전체(횡비틀림), $`F_{csl}`$:국부, 또는 $`F_{csd}`$:최외측압축단을 기준으로 하는 탄성단면형상변형좌굴응력
 
-<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">      ：탄성단면형상변형좌굴응력
+$`F_{csd}`$      ：탄성단면형상변형좌굴응력
 
-<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">      ：탄성임계(휨)좌굴응력
+$`F_{cse}`$      ：탄성임계(휨)좌굴응력
 
-<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">      ：휨비틀림좌굴응력
+$`F_{cse}`$      ：휨비틀림좌굴응력
 
-<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">      ：적용 가능한 탄성전체좌굴응력 중에서 최솟값
+$`F_{cse}`$      ：적용 가능한 탄성전체좌굴응력 중에서 최솟값
 
-<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">      ：가중평균 단면성능에 기반한 적용 가능한 전체탄성좌굴응력 중에서 최솟값
+$`F_{cse}`$      ：가중평균 단면성능에 기반한 적용 가능한 전체탄성좌굴응력 중에서 최솟값
 
-<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">      ：탄성임계횡비틀림좌굴응력
+$`F_{cse}`$      ：탄성임계횡비틀림좌굴응력
 
-<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">      ：단면의 최소임계좌굴응력
+$`F_{csl}`$      ：단면의 최소임계좌굴응력
 
-<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">      ：판 탄성좌굴응력
+$`F_{csl}`$      ：판 탄성좌굴응력
 
-<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">      ：단면 내의 모든 요소의 국부좌굴응력 중에서 가장 작은 값
+$`F_{csl}`$      ：단면 내의 모든 요소의 국부좌굴응력 중에서 가장 작은 값
 
-<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">      ：압축측 최외단에서의 국부좌굴응력
+$`F_{csl}`$      ：압축측 최외단에서의 국부좌굴응력
 
-<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">      ：탄성단면형상변형좌굴응력
+$`F_{csd}`$      ：탄성단면형상변형좌굴응력
 
 $`F_m`$      ：제작계수의 평균값
 
@@ -480,45 +480,45 @@ $`F_n`$       ：볼트의 공칭강도
 
 $`F_{ni}`$      ：볼트의 공칭인장강도
 
-<img src="../../assets/8c824d8530a42df99e9feca0531371d97aeadc8e35020f829f376215a7e87306.gif" alt="KCSC image">      ：인장과 전단의 조합력을 받는 볼트의 공칭인장강도
+$`F_{n\tilde{\phi}}`$      ：인장과 전단의 조합력을 받는 볼트의 공칭인장강도
 
 $`F_{nv}`$      ：볼트의 공칭전단강도
 
-<img src="../../assets/cb9ef99b3a1bcfdb7224734821e05762b46bd8bf85103846b70052699ebd3b17.gif" alt="KCSC image">      ：설계응력범위
+$`F_{3R}`$      ：설계응력범위
 
 $`F_{sy}`$      ：3.2.1, 3.2.2 또는 3.2.3에 따라 결정된 접합판의 설계기준 최소항복강도
 
 $`F_{sy}`$      ：3.2 또는 3.3에 명시된 설계기준 항복강도
 
-<img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image">     ：피로임계응력
+$`F_{TH}`$     ：피로임계응력
 
 $`F_u`$       ：강재의 인장강도
 
 $`F_u`$       ：볼트의 인장강도
 
-<img src="../../assets/827d7ea9d5830678182a56859fd58143c079d9bd3d94c6ccf397d8624dbf9307.gif" alt="KCSC image">      ：경화 강재를 사용한 타정공구직결파스너의 인장강도
+$`F_{uh}`$      ：경화 강재를 사용한 타정공구직결파스너의 인장강도
 
-<img src="../../assets/3e19679753a3cd615d21024455bf302d73a387b944ac3f634beb191c2791c825.gif" alt="KCSC image">      ：비경화 강재를 사용한 타정공구직결파스너의 인장강도
+$`F_{u\tilde{\phi}}`$      ：비경화 강재를 사용한 타정공구직결파스너의 인장강도
 
-<img src="../../assets/afcb75a09af96c433157742b89d0797925bae7bf11469ac97f599c67c9f9bf78.gif" alt="KCSC image">      ：3장에 의해 명시되거나 4.9.2.3(3)에 따라 설정된 원강재의  인장응력
+$`F_{uv}`$      ：3장에 의해 명시되거나 4.9.2.3(3)에 따라 설정된 원강재의  인장응력
 
-<img src="../../assets/7d9f959e12cd5f66c91f9f8bc3ef943b4fe790683ce5d2f54d05e6f4a229840a.gif" alt="KCSC image">  ：접합재 $`t_1`$과 $`t_2`$ 각각의 인장강도
+$`F_{u1}, F_{u2}`$  ：접합재 $`t_1`$과 $`t_2`$ 각각의 인장강도
 
-<img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image">      ：나사못 머리 또는 와셔와 접촉하는 부재의 인장강도
+$`F_{u1}`$      ：나사못 머리 또는 와셔와 접촉하는 부재의 인장강도
 
-<img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image">      ：타정공구직결파스너의 머리 또는 와셔와 접촉하는 부재의 인장강도
+$`F_{u1}`$      ：타정공구직결파스너의 머리 또는 와셔와 접촉하는 부재의 인장강도
 
-<img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image">      ：나사못 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
+$`F_{u2}`$      ：나사못 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
 
-<img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image">      ：타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
+$`F_{u2}`$      ：타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
 
-<img src="../../assets/3e0693e352a292b8411e4919e203c04f4a7dc7d821569a054cc50bdaa78977a0.gif" alt="KCSC image">      ：지압스티프너의 $`F_{\mu s}`$와 보 웨브의 $`F_x`$ 중에서 작은 값
+$`F_{\omega\mu}`$      ：지압스티프너의 $`F_{\mu s}`$와 보 웨브의 $`F_x`$ 중에서 작은 값
 
 $`F_{rr}`$      ：용접재의 인장강도
 
 $`F_x`$       ：강재의 항복강도
 
-<img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image">      ：단면의 평균항복강도
+$`F_{\mu a}`$      ：단면의 평균항복강도
 
 $`F_{\mu c}`$      ：모서리(곡면부)의 인장항복강도
 
@@ -526,19 +526,19 @@ $`F_{\mu i}`$      ：평판부의 가중평균 인장강도
 
 $`F_{\mu s}`$      ：스티프너 강재의 항복강도
 
-<img src="../../assets/ab0c4e8bb8a3a52885a48660e615bc0940e329a918762cae3f3276aa71f760f8.gif" alt="KCSC image">      ：3장에 명시되거나 4.9.2.3(3)에 따라 정의된 원강재의 인장항복강도
+$`F_{\mu\nu}`$      ：3장에 명시되거나 4.9.2.3(3)에 따라 정의된 원강재의 인장항복강도
 
-<img src="../../assets/6b6e5dba02b8195fb51db7e26da8ed7a0874b7eb51853a69bf466e85e221bb22.gif" alt="KCSC image">      ：타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 항복강도
+$`F_{\mu 2}`$      ：타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 항복강도
 
 $`G`$       ：강재의 전단탄성계수
 
 $`H`$       ：층고
 
-<img src="../../assets/c18cae47558a21059ef882ba58a6eef023c9eba634051770f1416ab7fc82e2c3.gif" alt="KCSC image">    ：타정공구직결파스너 강재의 로크웰 C 경도
+$`HRC_p`$    ：타정공구직결파스너 강재의 로크웰 C 경도
 
 $`I_a`$        ：각 구성요소가 구속판요소로 거동하기에 충분한 적정크기 스티프너의 단면2차모멘트
 
-<img src="../../assets/d865b9c32791dd18d05d9508a459139419a93b8d7677eb11fa475a0b8d3f7ed8.gif" alt="KCSC image">      ：좌굴축에 대한 가중 평균 단면2차모멘트
+$`I_{avg}`$      ：좌굴축에 대한 가중 평균 단면2차모멘트
 
 $`I_{\text{Б}}`$       ：지진에 대한 구조물의 중요도계수
 
@@ -548,17 +548,17 @@ $`I_a`$        ：총단면의 단면2차모멘트
 
 $`I_a`$        ：좌굴축에 대한 총단면의 단면2차모멘트
 
-<img src="../../assets/ab8177d09f4320c2748c922844fc70800c1f3e1b14ba4e30063d8ba8c8aac204.gif" alt="KCSC image">      ：좌굴축에 대한 순단면의 단면2차모멘트
+$`I_{net}`$      ：좌굴축에 대한 순단면의 단면2차모멘트
 
 $`I_s`$        ：구속할 판요소와 평행한 스티프너의 자체 도심축에 대한, 스티프너의 감소되지 않은 단면2차모멘트
 
 $`I_s`$        ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트
 
-<img src="../../assets/fccb3a97c46dedcdeb97ef237784593179bc5f64e21cc7e73ad3e205f3180bd0.gif" alt="KCSC image">     ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트의 쵯솟값
+$`I_{smin}`$     ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트의 쵯솟값
 
-<img src="../../assets/f0b28405b794e5c0f88ee48e43265e4808d9463b5af1bfa3eac295bd43d79383.gif" alt="KCSC image">       ：요소의 평판 부분의 중심선에 대한 스티프너의 단면2차모멘트
+$`I_{sp}`$       ：요소의 평판 부분의 중심선에 대한 스티프너의 단면2차모멘트
 
-<img src="../../assets/042f9e81dc17a608c7e193573aac13aa40c38f90f05b77632bf10b568f877852.gif" alt="KCSC image">     ：x축 및 y축에 대한 원단면의 단면2차모멘트
+$`I_x, I_y`$     ：x축 및 y축에 대한 원단면의 단면2차모멘트
 
 <img src="../../assets/47386d95cadb36f6e41035fb2774e05d9ad178a6e93b2dc088e78aa79acdce87.gif" alt="KCSC image"> ：x축 및 y축에 대한 가중 평균 단면2차모멘트
 
@@ -1766,9 +1766,9 @@ $`F_y`$ : 공칭항복강도
 
 #### 3.4.2 냉간성형에 의한 강도 증가
 
-(1) 냉간성형에 의한 강도 증가는 $`F_x`$대신 <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image">(전단면의 평균항복강도)를 사용하여 고려할 수 있다. 이러한 강도 증가는 4.2, 4.3, 4.4(4.4.2.4 제외) 및 4.6.1, 4.7.4, 4.7.6.2에 한정하며, 응력수준 $`F_x`$에서 국부좌굴 또는 단면형상 변화좌굴에 의한 강도저감이 발생하지 않는 경우에 적용한다. 구체적으로 기둥의 경우, 4.3.1에 따라 $`P_{nl} = P_{ne}`$ 및 4.3.4에 따라 $`P_{nd} = P_y`$를 적용하며, 보의 경우는 4.4.3에 따라 <img src="../../assets/0ceda2eceb4b82cbd684d1146f49da2ed7405d95c6d98b6721d4b5886e6a8da9.gif" alt="KCSC image"> 및 4.4.4에 따라 $`M_{nd} = M_y`$를 적용할 수 있다. 냉간성형에 따른 강도증가 제한조건 및 <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image">결정은 다음의 ①, ②, ③에 따른다.
+(1) 냉간성형에 의한 강도 증가는 $`F_x`$대신 $`F_{\mu a}`$(전단면의 평균항복강도)를 사용하여 고려할 수 있다. 이러한 강도 증가는 4.2, 4.3, 4.4(4.4.2.4 제외) 및 4.6.1, 4.7.4, 4.7.6.2에 한정하며, 응력수준 $`F_x`$에서 국부좌굴 또는 단면형상 변화좌굴에 의한 강도저감이 발생하지 않는 경우에 적용한다. 구체적으로 기둥의 경우, 4.3.1에 따라 $`P_{nl} = P_{ne}`$ 및 4.3.4에 따라 $`P_{nd} = P_y`$를 적용하며, 보의 경우는 4.4.3에 따라 <img src="../../assets/0ceda2eceb4b82cbd684d1146f49da2ed7405d95c6d98b6721d4b5886e6a8da9.gif" alt="KCSC image"> 및 4.4.4에 따라 $`M_{nd} = M_y`$를 적용할 수 있다. 냉간성형에 따른 강도증가 제한조건 및 $`F_{\mu a}`$결정은 다음의 ①, ②, ③에 따른다.
 
-① 강재의 설계 항복강도 <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image">는 다음 방법에 의해 산정한다.
+① 강재의 설계 항복강도 $`F_{\mu a}`$는 다음 방법에 의해 산정한다.
 
 가. 전체단면 인장시험(4.9.2.3(1)① 참조)
 
@@ -1780,7 +1780,7 @@ $$
 F_{ya} = C F_{yc} + (1 - C) F_{yf} \le F_{uv} \tag{3.4-1}
 $$
 
-여기서, <img src="../../assets/46a09c26678bf518eef1e2bec146218cb9cef305108b92be55797c6af708db80.gif" alt="KCSC image"> : 압축부재 총단면 또는 휨재의 플랜지 총단면의 평균항복강도
+여기서, $`F_{\mu a}`$ : 압축부재 총단면 또는 휨재의 플랜지 총단면의 평균항복강도
 
 <img src="../../assets/eedf7500429620ca4721aa4fd08bbc751e65a0f2962f2b0faa91bf66decb4f4d.gif" alt="KCSC image"> : 압축부재의 경우 전체 원단면적에 대한 모서리 (곡면부) 전체 단면적의 비, 휨부재의 경우, 설계를 지배하는 플랜지의 전체 원단면적에 대한 모서리(곡면부) 전체 단면적의 비
 
@@ -1790,7 +1790,7 @@ $$
 
 여기서, <img src="../../assets/2ebf49dc17711680e9b8ce27a4488a6974c5306667f3d171bdd33611559f87c0.gif" alt="KCSC image">       (3.4-3)
 
-<img src="../../assets/ab0c4e8bb8a3a52885a48660e615bc0940e329a918762cae3f3276aa71f760f8.gif" alt="KCSC image"> : 3.4 또는 4.9.2.3(3)에 정의된 원강재의 설계기준항복강도
+$`F_{\mu\nu}`$ : 3.4 또는 4.9.2.3(3)에 정의된 원강재의 설계기준항복강도
 
 <img src="../../assets/39f9536622617ae862ad107dc04948f47ac453adf4bb553bd762c99d7719cca2.gif" alt="KCSC image">: 모서리 (곡면부)의 내측 반경
 
@@ -2060,7 +2060,7 @@ $`F`$ : 고려하는 횡변위방향에 대한 계수하중에 의한 층전단�
 
 ① 가새골조시스템, 전단벽시스템 및 횡하중에 대한 횡방향 안전성과 저항력이 기둥의 휨강성에 의존하지 않는 구조시스템에서는, 합리적인 공학적 해석에 의해 더 낮은 값이 적절하다는 것을 입증하지 않는 한, 압축을 받는 부재의 $`K_r`$ 및 $`K_x`$는 1.0으로 사용한다.
 
-② 모멘트골조 시스템과 기둥의 휨강성이 횡하중에 대한 횡방향 안정성 및 저항에 기여하는 기타구조 시스템에서는, 휨강성이 횡방향 안정성 및 내력에 기여하는 것으로 간주되는 기둥의 $`K_r`$와 $`K_x`$ 또는 탄성 임계좌굴 응력(최대좌굴응력) <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 구조물의 횡방향 좌굴해석으로 산정한다. 휨강성이 횡방향 안정성과 횡하중에 대한 저항에 기여하는 것으로 간주되지 않는 기둥의 $`K_r`$와 $`K_x`$는 1.0으로 한다.
+② 모멘트골조 시스템과 기둥의 휨강성이 횡하중에 대한 횡방향 안정성 및 저항에 기여하는 기타구조 시스템에서는, 휨강성이 횡방향 안정성 및 내력에 기여하는 것으로 간주되는 기둥의 $`K_r`$와 $`K_x`$ 또는 탄성 임계좌굴 응력(최대좌굴응력) $`F_{cse}`$는 구조물의 횡방향 좌굴해석으로 산정한다. 휨강성이 횡방향 안정성과 횡하중에 대한 저항에 기여하는 것으로 간주되지 않는 기둥의 $`K_r`$와 $`K_x`$는 1.0으로 한다.
 
 예외: 모든 층에서 2차해석 최대층간변위와 1차해석 최대층간변위의 비가 1.1이하이면, 모든 기둥 설계에서 $`K_r`$ 또는 $`K_x`$를 1.0으로 할 수 있다.
 
@@ -2304,7 +2304,7 @@ $$
 
 여기서, <img src="../../assets/fb406f295efc05a035b4808b9c3fb1c777a1f6daa00e2a5e267616ffd4a29986.gif" alt="KCSC image">                                (4.3-4)
 
-여기서, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">: 4.3.2.1에서 4.3.2.5 또는 4.13에 의해 결정된 탄성 전체(휨좌굴, 비틀림좌굴, 휨비틀림좌굴)좌굴응력 중 최솟값
+여기서, $`F_{cse}`$: 4.3.2.1에서 4.3.2.5 또는 4.13에 의해 결정된 탄성 전체(휨좌굴, 비틀림좌굴, 휨비틀림좌굴)좌굴응력 중 최솟값
 
 $`F_x`$: 항복강도
 
@@ -2342,7 +2342,7 @@ $`r`$: 감소하지 않은 원단면의 좌굴축에 대한 단면2차반경
 
 $`E`$: 강재의 탄성계수
 
-<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">: (4.12-4)에 의해 산정된 단면의 최소임계좌굴응력
+$`F_{csl}`$: (4.12-4)에 의해 산정된 단면의 최소임계좌굴응력
 
 $`R_r`$: 감소계수
 
@@ -2350,7 +2350,7 @@ $`KL`$: 4.1에 의해 결정된 유효좌굴길이
 
 ##### 4.3.2.2 비틀림 또는 휨비틀림 좌굴에 지배받는 2축 또는 1축 대칭부재
 
-(1) 휨비틀림좌굴을 받는 1축 대칭 부재의 경우, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.3.2.1을 통해 산정된 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">와 다음의 식을 통해 산정된 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image"> 중 작은 값을 사용한다.
+(1) 휨비틀림좌굴을 받는 1축 대칭 부재의 경우, $`F_{cse}`$는 4.3.2.1을 통해 산정된 $`F_{cse}`$와 다음의 식을 통해 산정된 $`F_{cse}`$ 중 작은 값을 사용한다.
 
 $$
 F_{cre} = \frac{1}{2\beta} \left[ (\sigma_{ex} + \sigma_t) - \sqrt{(\sigma_{ex} + \sigma_t)^2 - 4\beta \sigma_{ex} \sigma_t} \right] \tag{4.3-8}
@@ -2400,13 +2400,13 @@ $`L_x`$: x축에 대한 휨을 받는 압축재의 비지지길이
 
 1축 대칭부재의 경우, x축은 대칭축으로 한다.
 
-2축 대칭부재가 비틀림좌굴을 받는 경우, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.3.2.1에 의해 계산된 값과 <img src="../../assets/597aec2b3f510b23c1c6a79fe0125691b3b2b9dec1154a019d424f0ff22d46cd.gif" alt="KCSC image"> 중에서 작은 값으로 한다. 여기서 $`\sigma_{\ddagger}`$는 (4.3-12)에 따라 산정한다.
+2축 대칭부재가 비틀림좌굴을 받는 경우, $`F_{cse}`$는 4.3.2.1에 의해 계산된 값과 <img src="../../assets/597aec2b3f510b23c1c6a79fe0125691b3b2b9dec1154a019d424f0ff22d46cd.gif" alt="KCSC image"> 중에서 작은 값으로 한다. 여기서 $`\sigma_{\ddagger}`$는 (4.3-12)에 따라 산정한다.
 
-1축 대칭 비구속 L형 단면에서, 항복응력 $`F_x`$에서의 유효단면적 ($`A_e`$)이 저감되지 않은 원단면적 ($`A`$)와 같은 경우  또는  4.3.3의 직접강도법에 따라 $`P_{nl} = P_{ne}`$인 경우에는, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">를 식(4.3-8)을 사용하여 산정한다. 여기서 $`r`$은 최소단면반경을 사용한다.
+1축 대칭 비구속 L형 단면에서, 항복응력 $`F_x`$에서의 유효단면적 ($`A_e`$)이 저감되지 않은 원단면적 ($`A`$)와 같은 경우  또는  4.3.3의 직접강도법에 따라 $`P_{nl} = P_{ne}`$인 경우에는, $`F_{cse}`$를 식(4.3-8)을 사용하여 산정한다. 여기서 $`r`$은 최소단면반경을 사용한다.
 
 ##### 4.3.2.3 점대칭단면
 
-(1) 점대칭단면의 경우, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.3.2.2에 의해 결정되는 $`\sigma_{\ddagger}`$와 4.3.2.1에 의해 단면의 소주축방향에 대해 결정된 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">중 작은 값을 사용한다.
+(1) 점대칭단면의 경우, $`F_{cse}`$는 4.3.2.2에 의해 결정되는 $`\sigma_{\ddagger}`$와 4.3.2.1에 의해 단면의 소주축방향에 대해 결정된 $`F_{cse}`$중 작은 값을 사용한다.
 
 ##### 4.3.2.4 비대칭단면
 
@@ -2468,7 +2468,7 @@ $$
 R = F_y / (2 F_{cre}) \le 1.0 \tag{4.3-17}
 $$
 
-여기서, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">: 4.3.2.1에 의해 산정된 탄성휨좌굴강도
+여기서, $`F_{cse}`$: 4.3.2.1에 의해 산정된 탄성휨좌굴강도
 
 ② 원형구멍이 있는 부재
 
@@ -2708,7 +2708,7 @@ $`C_w`$ : 단면의 비틀림 와핑 상수
 
 1축 대칭단면의 경우, x축을 대칭축으로 삼는다.
 
-2축 대칭 I형단면의 경우, 대안으로 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image"> 값은 다음의 식을 이용하여 산정한다.
+2축 대칭 I형단면의 경우, 대안으로 $`F_{cse}`$ 값은 다음의 식을 이용하여 산정한다.
 
 $$
 F_{cre} = \frac{C_b \pi^2 E d I_{yc}}{S_f (K_y L_y)^2} \tag{4.4-11}
@@ -2720,7 +2720,7 @@ $`I_{yc}`$ : 웨브에 평행한 전체단면(저감되지 않은 원단면) 도
 
 ③ 대칭축에 수직인 도심축에 대한 1축대칭 단면의 휨
 
-대칭축에 수직인 도심축에 대한 휨을 받는 1축대칭단면의 탄성좌굴응력, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">은 다음과 같이 산정한다. 여기서 x 축은 전단중심이 음의 x 좌표를 갖도록 하는 단면의 대칭축이다.
+대칭축에 수직인 도심축에 대한 휨을 받는 1축대칭단면의 탄성좌굴응력, $`F_{cse}`$은 다음과 같이 산정한다. 여기서 x 축은 전단중심이 음의 x 좌표를 갖도록 하는 단면의 대칭축이다.
 
 <img src="../../assets/afc497c956d0f887f4b900d107c24fac8a0d726d0adb2c2f2d4d0594728345b9.gif" alt="KCSC image">           (4.4-12)<img src="../../assets/fe0d5260fd5fbb1c81cbcce50697e6a1e5507b5a407b6ffd1ab10f5a2efa3949.gif" alt="KCSC image">
 
@@ -2746,11 +2746,11 @@ $`\sigma_{ex} = \frac{\pi^{2}E}{(K_{x}L_{x}/r_{x})^{2}}`$                       
 
 ④ 점대칭 단면
 
-웨브와 직교이며 도심을 통과하는 x 축에 휨을 받는 점대칭 Z형단면의 탄성좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 산정한다.
+웨브와 직교이며 도심을 통과하는 x 축에 휨을 받는 점대칭 Z형단면의 탄성좌굴응력 $`F_{cse}`$는 다음과 같이 산정한다.
 
 <img src="../../assets/9bb481caecf310d9a77c6d642d963c0ef7cc4ccb5ae572f5742e77edcc3b8a96.gif" alt="KCSC image">                        (4.4-16)<img src="../../assets/a272974eefe6fb1cb10c26c1e9615e6515d3218f05ab9dd9cecef26e848640ee.gif" alt="KCSC image">
 
-또는 대안으로 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 식 (4.4-16)을 사용하여 산정한다.
+또는 대안으로 $`F_{cse}`$는 식 (4.4-16)을 사용하여 산정한다.
 
 <img src="../../assets/eb96b35b0703245f124b07823dc8f2581b860add42108b25045bc89566818725.gif" alt="KCSC image">                     (4.4-17)<img src="../../assets/77dc23683c09c99e55dc5bd0737807725c91dedf6ff37d2001d550267cbd47cc.gif" alt="KCSC image">
 
@@ -2770,7 +2770,7 @@ $`F_x`$ : 강재의 항복응력
 
 다른 변수는 4.3.2.1(1)②에 정의되어 있다.
 
-횡방향 비지지길이가 식 (4.4-19)에 의해 산정된 $`L_u`$보다 클 경우, 대칭축에 대한 휨을 받을 때  탄성 좌굴 응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">은 다음과 같이 산정한다.
+횡방향 비지지길이가 식 (4.4-19)에 의해 산정된 $`L_u`$보다 클 경우, 대칭축에 대한 휨을 받을 때  탄성 좌굴 응력 $`F_{cse}`$은 다음과 같이 산정한다.
 
 <img src="../../assets/ee9c81f5075e79a47379dc16ee445f88ea0596275c1398b340a393449d3b5e24.gif" alt="KCSC image">                      (4.4-19)<img src="../../assets/a71b8e735d1c8dc499b26c7f09408e000b8bcdfee1dea37ee94a280212700d16.gif" alt="KCSC image">
 
@@ -2780,7 +2780,7 @@ $`F_x`$ : 강재의 항복응력
 
 ##### 4.4.2.2 구멍이 있는 보
 
-(1) 단면에 구멍이 있는 경우 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.13에 따라 구멍의 영향을 고려하여야 한다.
+(1) 단면에 구멍이 있는 경우 $`F_{cse}`$는 4.13에 따라 구멍의 영향을 고려하여야 한다.
 
 단, 유효폭법에서 구멍 크기가 4.12.1.3의 제한사항을 충족하는 경우 이 항의 내용은 요구되지 않는다.
 
@@ -3476,7 +3476,7 @@ $`F_x`$: 3.4.1에 따라 산정한 설계항복강도
 
 $`\theta`$ : 웨브면과 지압면 사이 각도(<img src="../../assets/e44720899a72aec33c99b128eddf061127918c38d32e884ad67c3b2586740aa1.gif" alt="KCSC image">)
 
-<img src="../../assets/6cffdab55c0e8eb47995288e16c9e9c475123c96dd8fe8bd954d5488e213e0f5.gif" alt="KCSC image"> : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 안쪽 구부림 반지름 계수
+$`C_R`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 안쪽 구부림 반지름 계수
 
 $`R`$ : 안쪽 구부림 반지름
 
@@ -3484,7 +3484,7 @@ $`C_n`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 지압길이
 
 $`N`$ : 지압길이(최소 20 mm)
 
-<img src="../../assets/1ea6bbe61a2bffbab9e86213193bcd9db1ed216d3d20ad76ae010d0db4e40c07.gif" alt="KCSC image"> : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 웨브의 세장계수
+$`C_h`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 웨브의 세장계수
 
 $`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
@@ -4736,7 +4736,7 @@ $$
 
 $`t_{\ddagger}`$ : $`t_1`$과 $`t_2`$ 중 작은 값
 
-<img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image">, <img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image"> : 접합재 $`t_1`$과 $`t_2`$ 각각의 인장강도
+$`F_{u1}`$, $`F_{u2}`$ : 접합재 $`t_1`$과 $`t_2`$ 각각의 인장강도
 
 <img src="../../assets/f2b9b97bee6aeab8169cb0e674bb2c86fe1a12da8ff564e73170fc0064eecccd.gif" alt="KCSC image">, <img src="../../assets/ecbe7710dc7f0bd86e47b96b3ac89f9f3c82b94ee03721a2422139f933ee9a6b.gif" alt="KCSC image"> : $`t_1`$과 $`t_2`$에 해당하는 각 접합의 공칭전단강도
 
@@ -5032,9 +5032,9 @@ $`t_2`$ : 나사못 머리와 접촉하지 않는 부재의 두께
 
 $`t_c`$ : 관입 깊이와 $`t_2`$ 중 작은 값
 
-<img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image"> : 나사못 머리 또는 와셔와 접촉하는 부재의 인장강도
+$`F_{u1}`$ : 나사못 머리 또는 와셔와 접촉하는 부재의 인장강도
 
-<img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image"> : 나사못 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
+$`F_{u2}`$ : 나사못 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
 
 ##### 4.8.4.1 최소간격
 
@@ -5160,7 +5160,7 @@ $`\hat{\phi}`$ = 0.65
 
 ④ 4.8.4.4절의 와셔 치수에 대한 요구조건 적용
 
-⑤ <img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image"> ≤ 483MPa
+⑤ $`F_{u1}`$ ≤ 483MPa
 
 ⑥ <img src="../../assets/8ba1a180357a965a9acc59b23a04b8cdead27d968a3dfcd7f09440fde4a67600.gif" alt="KCSC image"> ≥ 2.5
 
@@ -5194,7 +5194,7 @@ $`\hat{\phi}`$ = 0.60
 
 ② 와셔 유무에 관계없이 지름 4,2mm, 4.8mm, 5.5mm, 6.3mm의 직결나사못
 
-③  <img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image"> ≤ 834MPa
+③  $`F_{u2}`$ ≤ 834MPa
 
 ④ 1.0 ≤<img src="../../assets/2d9e83e02d89fbec2561b9ea9d897bcea87a2d9c49d32edf1edabce3cbbaa133.gif" alt="KCSC image"> ≤ 1.62
 
@@ -5246,17 +5246,17 @@ $`d_s`$ : 파스너 몸체의 공칭지름
 
 $`E`$ : 강재의 탄성계수
 
-<img src="../../assets/b46d102bf1ff08ee0954f67fd826fd9498085d6ef0d93958a91cbe3eb8692fd3.gif" alt="KCSC image"> : 기본응력계수 (455 MPa)
+$`F_{bs}`$ : 기본응력계수 (455 MPa)
 
-<img src="../../assets/805d068fa2401f461ee6729817284373a478c00e6353296bf16e41b1313dd3ab.gif" alt="KCSC image"> : 타정공구직결파스너의 머리 또는 와셔와 접촉하는 부재의 인장강도
+$`F_{u1}`$ : 타정공구직결파스너의 머리 또는 와셔와 접촉하는 부재의 인장강도
 
-<img src="../../assets/ab995d510f0dd271fbc0744038351614bd9a61bc1d9a6e45ad5739941dac672c.gif" alt="KCSC image"> : 타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
+$`F_{u2}`$ : 타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 인장강도
 
-<img src="../../assets/827d7ea9d5830678182a56859fd58143c079d9bd3d94c6ccf397d8624dbf9307.gif" alt="KCSC image"> : 경화 강재를 사용한 타정공구직결파스너의 인장강도
+$`F_{uh}`$ : 경화 강재를 사용한 타정공구직결파스너의 인장강도
 
-<img src="../../assets/3e19679753a3cd615d21024455bf302d73a387b944ac3f634beb191c2791c825.gif" alt="KCSC image"> : 비경화 강재를 사용한 타정공구직결파스너의 인장강도
+$`F_{u\tilde{\phi}}`$ : 비경화 강재를 사용한 타정공구직결파스너의 인장강도
 
-<img src="../../assets/6b6e5dba02b8195fb51db7e26da8ed7a0874b7eb51853a69bf466e85e221bb22.gif" alt="KCSC image"> : 타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 항복강도
+$`F_{\mu 2}`$ : 타정공구직결파스너의 머리 또는 와셔와 접촉하지 않는 부재의 항복강도
 
 <img src="../../assets/e88da518afa99ddba628f8ea055ff17523ccda46d2747434d0c161d319987055.gif" alt="KCSC image"> : 타정공구직결파스너 강재의 로크웰 C 경도
 
@@ -5310,9 +5310,9 @@ $$
 
 $`\hat{\phi}`$ = 0.60
 
-식 (4.8-54)의 <img src="../../assets/827d7ea9d5830678182a56859fd58143c079d9bd3d94c6ccf397d8624dbf9307.gif" alt="KCSC image">는 식 4.8-55에 따라 산정한다. <img src="../../assets/e88da518afa99ddba628f8ea055ff17523ccda46d2747434d0c161d319987055.gif" alt="KCSC image">가 52 이상인 파스너의 경우,
+식 (4.8-54)의 $`F_{uh}`$는 식 4.8-55에 따라 산정한다. <img src="../../assets/e88da518afa99ddba628f8ea055ff17523ccda46d2747434d0c161d319987055.gif" alt="KCSC image">가 52 이상인 파스너의 경우,
 
-<img src="../../assets/827d7ea9d5830678182a56859fd58143c079d9bd3d94c6ccf397d8624dbf9307.gif" alt="KCSC image">=1,790MPa 로 적용할 수 있다.
+$`F_{uh}`$=1,790MPa 로 적용할 수 있다.
 
 $$
 F_{uh} = F_{bs} e^{(HRC_p / 40)} \tag{4.8-55}
@@ -5358,7 +5358,7 @@ $$
 
 $`\hat{\phi}`$ = 0.60
 
-여기서, <img src="../../assets/827d7ea9d5830678182a56859fd58143c079d9bd3d94c6ccf397d8624dbf9307.gif" alt="KCSC image">은 4.8.5.2(1)에 따라 산정한다.
+여기서, $`F_{uh}`$은 4.8.5.2(1)에 따라 산정한다.
 
 ②  접합판 지압강도와 파스너 젖힘강도
 
@@ -5822,7 +5822,7 @@ $`c_i`$ : 플랜지 말림 변위량
 
 ③ 일반적인 건물의 횡력저항시스템 및 건물외피요소에 작용하는 지진 또는 풍하중의 효과에 대해서 피로를 고려할 필요는 없다.
 
-④ 활하중의 응력범위가 표 4.11-1에 주어진 피로임계응력 <img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image">보다 작을 경우 피로를 고려할 필요가 없다. 활하중의 적용 반복횟수가 20,000번 미만일 경우 피로강도는 평가할 필요가 없다.
+④ 활하중의 응력범위가 표 4.11-1에 주어진 피로임계응력 $`F_{TH}`$보다 작을 경우 피로를 고려할 필요가 없다. 활하중의 적용 반복횟수가 20,000번 미만일 경우 피로강도는 평가할 필요가 없다.
 
 ⑤ 이 장의 규정에 의해 결정된 피로강도는 부식방지 처리되었거나 혹은 유해하지 않은 환경에 노출된 구조물에 적용하여야 한다.
 
@@ -5830,7 +5830,7 @@ $`c_i`$ : 플랜지 말림 변위량
 
 ⑦ 계약서에는 접합부에 대해 용접사이즈를 포함한 완벽한 상세를 제공하거나, 또는 계획된 설계수명과 모멘트, 전단력 및 반력의 최대범위를 규정하여야 한다.
 
-<table><caption>표 4.11-1 냉간성형 강구조물에 대한 피로 설계변수</caption><tbody><tr> <td> 요소 타입 </td> <td> 응력 범주 </td> <td> <img src="../../assets/4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image"> (MPa) </td> <td> 참고 그림 </td></tr><tr> <td> 전단 단부 및 냉간성형 모서리를 포함하는 금속 모재 및 압연 표면처리된 요소 </td> <td> I </td> <td> 3.2×1010 </td> <td> 172 </td> <td> 그림 4.11-1 </td></tr><tr> <td> 길이방향으로의 연속 용접에 의해 접합된 부재에서 금속 모재 및 용접 금속 </td> <td> II </td> <td> 1.0×1010 </td> <td> 103 </td> <td> 그림 4.11-2 </td></tr><tr> <td> 플레이트나 보에 용접으로 부착된 요소, 50.8mm 이하의 횡방향 모살용접 및 연속적인 길이방향 모살용접, 볼트나 나사못 접합부, 점용접   </td> <td> III </td> <td> 3.2×109 </td> <td> 110 </td> <td> 그림 4.11-3 그림 4.11-4 </td></tr><tr> <td> 작용응력 방향과 평행한 50.8mm 초과의 길이방향 모살용접된 요소 및 작용응력 방향과 평행한 단속용접  </td> <td> IV </td> <td> 1.0×109 </td> <td> 62 </td> <td> 그림 4.11-4 </td></tr></tbody></table>
+<table><caption>표 4.11-1 냉간성형 강구조물에 대한 피로 설계변수</caption><tbody><tr> <td> 요소 타입 </td> <td> 응력 범주 </td> <td> <code>C_i</code> </td> <td> <code>F_{TH}</code> (MPa) </td> <td> 참고 그림 </td></tr><tr> <td> 전단 단부 및 냉간성형 모서리를 포함하는 금속 모재 및 압연 표면처리된 요소 </td> <td> I </td> <td> 3.2×1010 </td> <td> 172 </td> <td> 그림 4.11-1 </td></tr><tr> <td> 길이방향으로의 연속 용접에 의해 접합된 부재에서 금속 모재 및 용접 금속 </td> <td> II </td> <td> 1.0×1010 </td> <td> 103 </td> <td> 그림 4.11-2 </td></tr><tr> <td> 플레이트나 보에 용접으로 부착된 요소, 50.8mm 이하의 횡방향 모살용접 및 연속적인 길이방향 모살용접, 볼트나 나사못 접합부, 점용접   </td> <td> III </td> <td> 3.2×109 </td> <td> 110 </td> <td> 그림 4.11-3 그림 4.11-4 </td></tr><tr> <td> 작용응력 방향과 평행한 50.8mm 초과의 길이방향 모살용접된 요소 및 작용응력 방향과 평행한 단속용접  </td> <td> IV </td> <td> 1.0×109 </td> <td> 62 </td> <td> 그림 4.11-4 </td></tr></tbody></table>
 
 <img src="../../assets/6ad0006b954716d28af18634c7f2d5f2075d56f3caa912076ce92ab45107db80.png" alt="KCSC image">
 
@@ -5874,25 +5874,25 @@ $$
 F_{3R} = (\alpha C_i / N)^{0.333} \ge F_{TH} \tag{4.11-1}
 $$
 
-여기서, <img src="../../assets/cb9ef99b3a1bcfdb7224734821e05762b46bd8bf85103846b70052699ebd3b17.gif" alt="KCSC image"> : 설계응력범위
+여기서, $`F_{3R}`$ : 설계응력범위
 
 $`\alpha`$ : 단위 변환을 위한 계수
 
 = 327 (SI 단위)
 
-<img src="../../assets/4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif" alt="KCSC image"> : 표 4.11-1에서 정해진 상수
+$`C_i`$ : 표 4.11-1에서 정해진 상수
 
 N : 설계수명 내의 응력범위 변동수
 
 = 1일 응력범위 변동수<img src="../../assets/a077b43c8e396f68dabc4e7713709dc9a6966284e64939ea44bdc7bdf339f4b2.gif" alt="KCSC image">설계수명 년 수
 
-<img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image"> : 피로 임계응력, 표 4.11-1에 제시된 확정되지 않은 설계수명에 대한 최대응력범위
+$`F_{TH}`$ : 피로 임계응력, 표 4.11-1에 제시된 확정되지 않은 설계수명에 대한 최대응력범위
 
 #### 4.11.4 볼트와 나사부
 
-(1) 전단력이 작용하는 기계적으로 접합된 연결부에 대해, 연결된 재료 내의 최대 응력범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다. <img src="../../assets/4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif" alt="KCSC image"> 계수는 <img src="../../assets/5d92f57110b6e540bf7678a3165b08f329451757bf28ad66865023c7271e9981.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 <img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image">는 48 MPa의 값을 취한다.
+(1) 전단력이 작용하는 기계적으로 접합된 연결부에 대해, 연결된 재료 내의 최대 응력범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다. $`C_i`$ 계수는 <img src="../../assets/5d92f57110b6e540bf7678a3165b08f329451757bf28ad66865023c7271e9981.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
 
-(2) 완전히 체결되지 않은 고장력볼트, 일반볼트 그리고 절삭, 연마 혹은 압연나사산을 지닌 나사형앵커로드에 대해, 지렛대 작용에 의한 하중이 추가된 축력 및 모멘트로부터 인장 순단면적에 대한 인장응력의 최대범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다.  <img src="../../assets/4a69075a3fe8b5e9d2927ce2492fa82120599baeeb0d140683ac7c0c5c0d0e4f.gif" alt="KCSC image"> 계수는 <img src="../../assets/7f70b8d0f7a4044b5fb17c0f1012c4b9985be8cea5cbeb12b2513f05348e33d7.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 <img src="../../assets/180f7c3fe01ecefa928fbbe47d5075f1afbfbc24405537a15b613cda3de50f10.gif" alt="KCSC image">는 48 MPa의 값을 취한다.
+(2) 완전히 체결되지 않은 고장력볼트, 일반볼트 그리고 절삭, 연마 혹은 압연나사산을 지닌 나사형앵커로드에 대해, 지렛대 작용에 의한 하중이 추가된 축력 및 모멘트로부터 인장 순단면적에 대한 인장응력의 최대범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다.  $`C_i`$ 계수는 <img src="../../assets/7f70b8d0f7a4044b5fb17c0f1012c4b9985be8cea5cbeb12b2513f05348e33d7.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
 
 (3) 인장 순단면적은 식 (4.11-2)을 이용해 계산하여야 한다.
 
@@ -6512,7 +6512,7 @@ $`f`$ : 평판요소에 작용하는 균일압축응력
 
 $`h`$ : 구속판요소에 인접한 요소의 폭 (압축플랜지에서 다중 중간스티프너가 있는 모자형단면(⎍)의 웨브 높이는 $`h`$이다. 인접한 요소의 폭이 서로 다르면, 가장 작은 값을 이용한다.)
 
-<img src="../../assets/f0b28405b794e5c0f88ee48e43265e4808d9463b5af1bfa3eac295bd43d79383.gif" alt="KCSC image"> : 판요소 평판부의 중심선에 대한 스티프너의 단면2차모멘트 (스티프너를 평판에 연결하는  반지름을 포함할 수 있다.)
+$`I_{sp}`$ : 판요소 평판부의 중심선에 대한 스티프너의 단면2차모멘트 (스티프너를 평판에 연결하는  반지름을 포함할 수 있다.)
 
 $`\bar{k}`$ : 요소의 판좌굴계수
 
@@ -6794,7 +6794,7 @@ $$
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트
 
-② 국부좌굴 (<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
+② 국부좌굴 ($`F_{csl}`$, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
 
 부재의 국부좌굴강도는 다음과 같이 단면의 요소 중 가장 작은 좌굴응력을 기반으로 해야 한다.
 
@@ -6818,7 +6818,7 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 요소의 평판 폭
 
-③ 단면형상변형좌굴 (<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
+③ 단면형상변형좌굴 ($`F_{csd}`$, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
 
 이 장의 규정은 보강재가 단순 끝단스티프너인 모든 열린 단면에 적용하고 복합 끝단스티프너인 경우에는 동일한 치수의 보강플랜지가 있는 열린 단면에 적용한다. 탄성 단면형상변형좌굴 하중 <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">는 다음과 같이 계산해야 한다.
 
@@ -6908,7 +6908,7 @@ $$
 
 ##### 4.13.3.2 구멍이 있는 압축 부재
 
-(1) 구멍이 있는 부재의 전체좌굴 (<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">, <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">)
+(1) 구멍이 있는 부재의 전체좌굴 ($`F_{cse}`$, <img src="../../assets/00f10909c66b53ba81b128c97bb99b44e1bbef5d3156bbf1654e4df2a5c47abb.gif" alt="KCSC image">)
 
 전체좌굴강도인 <img src="../../assets/671344d5d447d9ba7abb61074d8de2b06c487fbf58a2df3fad26c607d46a7870.gif" alt="KCSC image">는 다음과 같이 계산한다.
 
@@ -6924,7 +6924,7 @@ $$
 
 ① 비틀림 또는 휨비틀림 좌굴을 받지 않는 구멍이 있는 단면
 
-이중 대칭 단면, 폐쇄 단면, 비틀림 또는 휨비틀림 좌굴을 받지 않는 다른 단면의 경우, 구멍이 있는 부재의 탄성휨좌굴응력, <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산한다.
+이중 대칭 단면, 폐쇄 단면, 비틀림 또는 휨비틀림 좌굴을 받지 않는 다른 단면의 경우, 구멍이 있는 부재의 탄성휨좌굴응력, $`F_{cse}`$는 다음과 같이 계산한다.
 
 $$
 F_{cre} = \frac{\pi^2 E I_{avg}}{A_g (KL)^2} \tag{4.13-18}
@@ -6942,7 +6942,7 @@ $`L`$ : 좌굴 축에 대한 비지지길이
 
 ② 비틀림 또는 휨비틀림 좌굴을 받는 (구멍이 있는) 이중 또는 단일 대칭 단면
 
-부재의 길이방향 중간높이에서 대칭인 구멍의 영향을 포함하는 단일 대칭단면이 휨비틀림 좌굴응력을 받는 경우, 좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 4.13.3.2(1)①에 따라 계산된 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">에서 작은 값을 취한다. <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산한다.
+부재의 길이방향 중간높이에서 대칭인 구멍의 영향을 포함하는 단일 대칭단면이 휨비틀림 좌굴응력을 받는 경우, 좌굴응력 $`F_{cse}`$는 4.13.3.2(1)①에 따라 계산된 $`F_{cse}`$에서 작은 값을 취한다. $`F_{cse}`$는 다음과 같이 계산한다.
 
 $$
 F_{cre} = \frac{1}{2 \beta} \left[ (\sigma_{ex} + \sigma_t) - \sqrt{(\sigma_{ex} + \sigma_t)^2 - 4 \beta \sigma_{ex} \sigma_t} \right] \tag{4.13-19}
@@ -6964,11 +6964,11 @@ $$
 
 ③ 구멍이 있는 점 대칭 단면
 
-구멍이 있는 점 대칭 단면의 경우 4.13.3.2(1)②에서 정의된 바와 같이 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">를 작은 $`\sigma_{\ddagger}`$의 값으로 취해야 하며 2.3.2.1에서 계산한 것과 같이 단면의 부 주축을 사용하여야 한다.
+구멍이 있는 점 대칭 단면의 경우 4.13.3.2(1)②에서 정의된 바와 같이 $`F_{cse}`$를 작은 $`\sigma_{\ddagger}`$의 값으로 취해야 하며 2.3.2.1에서 계산한 것과 같이 단면의 부 주축을 사용하여야 한다.
 
 ④ 구멍이 있는 비대칭 단면
 
-비대칭 단면을 포함한 모든 단면의 경우 전체 좌굴 응력인 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 구멍을 가진 부재에 대해 다음 3차 방정식의 가장 작은 값의 근으로 결정한다.
+비대칭 단면을 포함한 모든 단면의 경우 전체 좌굴 응력인 $`F_{cse}`$는 구멍을 가진 부재에 대해 다음 3차 방정식의 가장 작은 값의 근으로 결정한다.
 
 <img src="../../assets/d28b8069eeb5b511a1a7a7bedfce2dfed5faf6ac00b8d719c9202780e8efd7ed.gif" alt="KCSC image">
 
@@ -7002,11 +7002,11 @@ $$
 
 변수 <img src="../../assets/44bdcaa8fb71454abc70c19926bf8e410a9eb2a717eb4e89b6d2bb599175f8bc.gif" alt="KCSC image">, <img src="../../assets/031f2669b29a76983a28c9ef5eb3c72464aefa6417cab2134c33e77303f582c3.gif" alt="KCSC image">, <img src="../../assets/7639c9ff9647e1c9424ec57394b95f4e4637644d15775361c2b8b2f1ce0c3ad3.gif" alt="KCSC image">, <img src="../../assets/0c252992cccb0f63c721ae1eef737285f760d938d14699907c81d0a2a1401409.gif" alt="KCSC image"> 와 <img src="../../assets/8c7b8cebf9e4b8207eb0e01ca4ab1abacdabb6c8d4d555368f594eb8de99a05e.gif" alt="KCSC image">는 표 4.13-2에 정의되어 있고, 4.3와 4.5는 4.13.3.1(1)에 정의되어 있다.
 
-(2) 구멍이 있는 부재의 국부좌굴(<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
+(2) 구멍이 있는 부재의 국부좌굴($`F_{csl}`$, <img src="../../assets/5f99e919b09a83144bc479e9a1468385638978433c62738c575a45c3db57046f.gif" alt="KCSC image">)
 
-구멍이 있는 부재의 국부좌굴은 4.13.3.1(2)에 따라 계산한다. 모든 요소에 대해 <img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비보강인 요소와 구멍이 없는 별도의 요소로 계산 한다. 구멍 위치에서 비보강인 요소의 경우, 좌굴응력은 순단면을 고려하기 위해 <img src="../../assets/c0c9bd7de5de973ec336669b3c3f4e141045a3151ff515206e40e8f4786f8963.gif" alt="KCSC image"> 비율을 곱하여 수정한다.
+구멍이 있는 부재의 국부좌굴은 4.13.3.1(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비보강인 요소와 구멍이 없는 별도의 요소로 계산 한다. 구멍 위치에서 비보강인 요소의 경우, 좌굴응력은 순단면을 고려하기 위해 <img src="../../assets/c0c9bd7de5de973ec336669b3c3f4e141045a3151ff515206e40e8f4786f8963.gif" alt="KCSC image"> 비율을 곱하여 수정한다.
 
-(3) 구멍이 있는 부재의 단면형상변형좌굴(<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
+(3) 구멍이 있는 부재의 단면형상변형좌굴($`F_{csd}`$, <img src="../../assets/2f53d9f2be5bf9c786e954d147a623bab224bf38407e200c727f61a61a7b05e7.gif" alt="KCSC image">)
 
 4.13.3.1(3)의 기하학적 기준을 충족하고 웨브에 구멍이 있는 부재의 경우 단면형상변형좌굴 강도는 4.13.3.1(3)에 따라 결정하고, 식 4.12-14및 4.13-15에서의 두께 $`t_{\ddagger}`$는 다음과 같이 수정된 두께 $`t_{\tau}`$로 대체한다.
 
@@ -7034,11 +7034,11 @@ $$
 
 (1)휨을 받는 냉간성형강 구조용 부재의 좌굴모멘트는 이 장에 따라 해석적으로 산정할 수 있다.
 
-① 전체좌굴 (<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">, <img src="../../assets/9ffceb48ffb16bde66e74652b9f0b0bdb8be7895bd5f1ff50efe5d851460e35f.gif" alt="KCSC image">)
+① 전체좌굴 ($`F_{cse}`$, <img src="../../assets/9ffceb48ffb16bde66e74652b9f0b0bdb8be7895bd5f1ff50efe5d851460e35f.gif" alt="KCSC image">)
 
 휨을 받는 부재의 전체(횡비틀림) 좌굴모멘트는 적용 가능한  4.4.2.1에  의해 결정한다.
 
-② 국부좌굴 (<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">, <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">)
+② 국부좌굴 ($`F_{csl}`$, <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">)
 
 부재의 국부좌굴 모멘트 <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">은 다음과 같이 최외측 압축단에서의 단면의 요소들 중 가장 작은 좌굴응력값을 기반으로 한다.
 
@@ -7062,7 +7062,7 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 요소의 평판 폭
 
-③ 단면형상변형좌굴 (<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">, <img src="../../assets/f765d884875e317e99b8c1f76b8c2f1ad21af9ec742dd7cee48d2136897c58a7.gif" alt="KCSC image">)
+③ 단면형상변형좌굴 ($`F_{csd}`$, <img src="../../assets/f765d884875e317e99b8c1f76b8c2f1ad21af9ec742dd7cee48d2136897c58a7.gif" alt="KCSC image">)
 
 이 장의 규정은 단일 웨브 열린 단면과 압축플랜지가 웨브의 한쪽으로 연장되어 단일 가장자리가 보강되어 있는 임의의 열린 단면에 적용할 수 있다. 여기서 스티프너는 단순 또는 복합  끝단스티프너 중 하나를 일컫는다.
 
@@ -7108,7 +7108,7 @@ $$
 
 ##### 4.13.3.4 구멍이 있는 부재
 
-(1) 구멍이 있는 휨재의 횡비틀림좌굴강도 (<img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">, <img src="../../assets/9ffceb48ffb16bde66e74652b9f0b0bdb8be7895bd5f1ff50efe5d851460e35f.gif" alt="KCSC image">)
+(1) 구멍이 있는 휨재의 횡비틀림좌굴강도 ($`F_{cse}`$, <img src="../../assets/9ffceb48ffb16bde66e74652b9f0b0bdb8be7895bd5f1ff50efe5d851460e35f.gif" alt="KCSC image">)
 
 전체좌굴 모멘트 <img src="../../assets/9ffceb48ffb16bde66e74652b9f0b0bdb8be7895bd5f1ff50efe5d851460e35f.gif" alt="KCSC image">는 다음과 같이 계산될 수 있다.
 
@@ -7124,7 +7124,7 @@ $$
 
 ① 대칭축 휨에 대한 (구멍이 있는) 단일 또는 이중 대칭 단면
 
-부재 길이방향에 따라 대칭으로 배치된 구멍을 가지는 단일 또는 이중 대칭 단면에서 대칭축을 중심으로 구부러지는 전체(횡비틀림)좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산한다.
+부재 길이방향에 따라 대칭으로 배치된 구멍을 가지는 단일 또는 이중 대칭 단면에서 대칭축을 중심으로 구부러지는 전체(횡비틀림)좌굴응력 $`F_{cse}`$는 다음과 같이 계산한다.
 
 $$
 F_{cre} = C_b \frac{r_{o,avg} A_g}{S_f} \sqrt{\sigma_{ey} \sigma_t} \tag{4.13-37}
@@ -7136,7 +7136,7 @@ $$
 
 ② 구멍이 있는 점 대칭단면
 
-길이방향으로 대칭으로 간격을 둔 구멍을 가지며 단면에서 웨브에 수직이고 도심을 지나는 $`\mathcal{X}`$축 휨에 대한 점 대칭 Z-단면에 대한 전체(횡비틀림) 좌굴응력 <img src="../../assets/03bb3054af6e7d188aaa99d744fc0ae8aaa9a1c0de0761df7ee2ef89cd732103.gif" alt="KCSC image">는 다음과 같이 계산해야 한다.
+길이방향으로 대칭으로 간격을 둔 구멍을 가지며 단면에서 웨브에 수직이고 도심을 지나는 $`\mathcal{X}`$축 휨에 대한 점 대칭 Z-단면에 대한 전체(횡비틀림) 좌굴응력 $`F_{cse}`$는 다음과 같이 계산해야 한다.
 
 $$
 F_{cre} = C_b \frac{r_{o,avg} A_g}{2 S_f} \sqrt{\sigma_{ey} \sigma_t} \tag{4.13-38}
@@ -7154,11 +7154,11 @@ $$
 
 모든 변수는 4.13.3.4(1)①과 4.13.3.2(1)④에 정의되어 있다.
 
-(2) 구멍이 있는 부재의 국부좌굴 (<img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">, <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">)
+(2) 구멍이 있는 부재의 국부좌굴 ($`F_{csl}`$, <img src="../../assets/cd86b371a6108925b343243c3ba7ddb3377d77710cd296808684bca2bde90244.gif" alt="KCSC image">)
 
-구멍이 있는 부재의 국부좌굴은 4.13.3.2(2)에 따라 계산한다. 모든 요소에 대해 <img src="../../assets/6d3f09b3fd40732f125e21d53319a4849840dad42be705e0ac4cc56545e1c996.gif" alt="KCSC image">을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비지지 요소와 구멍이 없는 별도의 요소로 계산한다. 구멍 위치에서의 비지지 요소의 경우, 순단면을 고려하기 위해 좌굴응력에 <img src="../../assets/c28c6ac7c0071344ce292429e6a4b133835a2c6ef4e66e723021a6e448c6a84f.gif" alt="KCSC image"> 비율을 곱하여 좌굴응력을 수정한다.
+구멍이 있는 부재의 국부좌굴은 4.13.3.2(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비지지 요소와 구멍이 없는 별도의 요소로 계산한다. 구멍 위치에서의 비지지 요소의 경우, 순단면을 고려하기 위해 좌굴응력에 <img src="../../assets/c28c6ac7c0071344ce292429e6a4b133835a2c6ef4e66e723021a6e448c6a84f.gif" alt="KCSC image"> 비율을 곱하여 좌굴응력을 수정한다.
 
-(3) 구멍이 있는 부재의 단면형상변형좌굴 (<img src="../../assets/478bce9cb2b59e6f2261ed7018e1a26ce0556adf5fb0bf7f611c5ccfeebeec24.gif" alt="KCSC image">, <img src="../../assets/f765d884875e317e99b8c1f76b8c2f1ad21af9ec742dd7cee48d2136897c58a7.gif" alt="KCSC image">)
+(3) 구멍이 있는 부재의 단면형상변형좌굴 ($`F_{csd}`$, <img src="../../assets/f765d884875e317e99b8c1f76b8c2f1ad21af9ec742dd7cee48d2136897c58a7.gif" alt="KCSC image">)
 
 4.13.3.3의 기하학적 기준을 충족하고 웨브에 구멍이 있는 부재의 경우, 단면형상변형좌굴 모멘트는 4.13.3.3(1)③에 따르고, 식 (4.13-35)에서 제시된 두께 $`t_{\ddagger}`$는 다음과 같이 수정된 두께 $`t_{\tau}`$로 대체하여 결정한다.
 

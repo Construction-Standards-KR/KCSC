@@ -2236,7 +2236,7 @@ $`h`$ : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
 
 $`G_s/G_0`$ : 전단응력에 대응한 소성저감계수($`G_s`$는 $`E_s`$에 상응하는 전단탄성계수)
 
-<img src="../../assets/ab0c4e8bb8a3a52885a48660e615bc0940e329a918762cae3f3276aa71f760f8.gif" alt="KCSC image"> : 전단항복강도<img src="../../assets/35de74f0dd365ea476b339a4a0af2d6957cd519e10c04ace73c51350aaaf3db9.gif" alt="KCSC image">, MPa
+$`F_{\mu\nu}`$ : 전단항복강도<img src="../../assets/35de74f0dd365ea476b339a4a0af2d6957cd519e10c04ace73c51350aaaf3db9.gif" alt="KCSC image">, MPa
 
 웨브가 두 개 또는 그 이상의 판재로 구성된 경우, 각 판재는 전단력을 분담하여 전달하는 개별요소로 간주한다.
 
