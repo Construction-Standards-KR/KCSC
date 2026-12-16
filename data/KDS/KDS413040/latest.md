@@ -90,11 +90,11 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● 냉간성형 스테인리스강 구조부재 : 냉간성형 스테인리스강 구조부재는 열간압연에서 요구되는 추가 가열 없이 상온에서 절단, 절곡 등의 성형작업으로 제작된 형강으로 이루어진 부재를 말한다.
 
-● 단면2차모멘트 : 단면 내의 미소면적 <img src="../../assets/ffbacbc218c54ee0f74d16c0914bdd37590ed61be23723e7572f0a0b39e50d68.gif" alt="KCSC image">와 소정의 축까지의 거리 $`y`$의 2승의 곱을 전단면 걸쳐서 적분하는 것을 그 축에 관한 단면2차모멘트라 한다. <img src="../../assets/c97a9db27568329c81af1aed4de9973d31600f04207a216ffca1f4d977bcb34c.gif" alt="KCSC image">
+● 단면2차모멘트 : 단면 내의 미소면적 $`dA`$와 소정의 축까지의 거리 $`y`$의 2승의 곱을 전단면 걸쳐서 적분하는 것을 그 축에 관한 단면2차모멘트라 한다. $`I_x = \int y^2 dA`$
 
-● 단면2차반경 : 단면의 도심을 통과하는 축에 관한 단면2차모멘트 $`I`$를 단면적 $`A`$로 나눈 것의 제곱근을 말한다. <img src="../../assets/66ea086346b65d865ab2ad97b19b9b7c6196e4608f868b8dd85ba51c35aa4190.gif" alt="KCSC image">
+● 단면2차반경 : 단면의 도심을 통과하는 축에 관한 단면2차모멘트 $`I`$를 단면적 $`A`$로 나눈 것의 제곱근을 말한다. $`i = \sqrt{I/A}`$
 
-● 단면계수 : 단면 도심을 통과하는 축에 관한 단면2차모멘트를 $`I`$, 그 축에서 가장 먼 인장측 또는 압축측의 점까지의 거리를 <img src="../../assets/1bd86004bce21db4e6047e217fb0a1fee9be32a7a2a48d16a4e429b4e462dbaa.gif" alt="KCSC image">라 하면, 다음의 식 <img src="../../assets/c1c3d8fea5e1fbfc2d3b8c8c0be22eae2d684dd9caa5205c3f9222987095f64d.gif" alt="KCSC image">를 각각 인장측단면계수, 압축측단면계수라 한다. <img src="../../assets/360f053dd708034590e5943bb4be805e0ef3e9f8ca8943c6bea0b9a05cc710a4.gif" alt="KCSC image">, <img src="../../assets/d6043520a01da13cf0c922638f584f793bee28058d001454bba4a6f1e226351c.gif" alt="KCSC image">
+● 단면계수 : 단면 도심을 통과하는 축에 관한 단면2차모멘트를 $`I`$, 그 축에서 가장 먼 인장측 또는 압축측의 점까지의 거리를 $`y_1, y_2`$라 하면, 다음의 식 <img src="../../assets/c1c3d8fea5e1fbfc2d3b8c8c0be22eae2d684dd9caa5205c3f9222987095f64d.gif" alt="KCSC image">를 각각 인장측단면계수, 압축측단면계수라 한다. <img src="../../assets/360f053dd708034590e5943bb4be805e0ef3e9f8ca8943c6bea0b9a05cc710a4.gif" alt="KCSC image">, <img src="../../assets/d6043520a01da13cf0c922638f584f793bee28058d001454bba4a6f1e226351c.gif" alt="KCSC image">
 
 ● 듀플렉스계(오스테나이트계-페라이트계) 스테인리스강 : 상온에서 오스테나이트상과 페라이트상의 혼합조직으로 강도가 우수하고 결정립이 미세화되며 응력부식 균열, 틈새부식 및 공식에 대해 저항성이 우수하고 기계적 강도가 높음. 또한 열팽창계수가 낮고 용접이 용이
 
@@ -548,7 +548,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/3e6323b3d4669e547770b0446c09626dca73e566499bb4ae05b2ec49e8e87cac.gif" alt="KCSC image"> : 3.048$`C`$
 
-● <img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image"> : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
+● $`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
 
 ● $`\hat{\phi}`$ : 저항계수
 
@@ -1174,7 +1174,7 @@ $$
 k = 4 + 2(1 - \psi)^3 + 2(1 - \psi) \tag{4.1-19}
 $$
 
-<img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image"> : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
+$`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
 
 <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">, <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">  : 그림 4.1-2에서 유효단면을 기초로 산정한 응력으로, <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">은 압축(+)응력이고 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">는 인장(-)응력 또는 압축(+)응력이 될 수 있다. <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">과 <img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">가 모두 압축응력인 경우, <img src="../../assets/cacdc13f9dbb664aaa5b3b4b40f1acecb7df10aa55bc958b9044882223e70a63.gif" alt="KCSC image">≥<img src="../../assets/2a3c98ba9510d776d4d33b73364852668f6ff62179ae369717cac4ebe5dc1096.gif" alt="KCSC image">이다., MPa
 

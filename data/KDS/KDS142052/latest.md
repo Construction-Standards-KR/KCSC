@@ -300,7 +300,7 @@ $$
 \psi = 0.6 + 0.3 \frac{c_{so}}{d_b} + 0.38 \frac{K_{tr}}{d_b} \le 1.375 \tag{4.1-6}
 $$
 
-여기서, $`\theta`$는 4.1.5(2)에 따라 구한다. <img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image">는 측면피복과 횡보강철근에 의한 영향계수이고, <img src="../../assets/bbdabbaa9bd6d77c1ea3a58aea85c942c6cfdcd15015ec361ecdf8ad4fec318f.gif" alt="KCSC image">는 철근표면에서의 측면피복두께이며, $`K_{ir}`$은 확대머리 이형철근을 횡구속한 경우에 4.1.2(3)③에 따라 산정하고 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">보다 큰 경우 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">을 사용한다.
+여기서, $`\theta`$는 4.1.5(2)에 따라 구한다. $`\psi`$는 측면피복과 횡보강철근에 의한 영향계수이고, <img src="../../assets/bbdabbaa9bd6d77c1ea3a58aea85c942c6cfdcd15015ec361ecdf8ad4fec318f.gif" alt="KCSC image">는 철근표면에서의 측면피복두께이며, $`K_{ir}`$은 확대머리 이형철근을 횡구속한 경우에 4.1.2(3)③에 따라 산정하고 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">보다 큰 경우 <img src="../../assets/6e7a0e4a9ec651cf9f43674fe3353bf221ed1c08c46dfff784b91aaa6279c517.gif" alt="KCSC image">을 사용한다.
 
 식 (4.1-5)를 적용하기 위해서는 다음의 ①부터 ⑤까지 조건을 만족하여야 한다.
 

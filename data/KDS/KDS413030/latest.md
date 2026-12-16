@@ -352,7 +352,7 @@ $`A_n`$       ：부재의 순단면적
 
 $`A_0`$       ：국부좌굴을 고려해 감소된 단면적
 
-<img src="../../assets/6e2458d4bf8b03f82cdbca4b3a691632c8abda5432a6269f39a95c6f6d9b374b.gif" alt="KCSC image">      ：전단을 받는 부재의 순단면적(힘과 평행 방향)
+$`A_{nv}`$      ：전단을 받는 부재의 순단면적(힘과 평행 방향)
 
 $`A_p`$       ：지붕판의 단위폭당 총단면적
 
@@ -542,7 +542,7 @@ $`H`$       ：층고
 
 $`I_{\text{Б}}`$       ：지진에 대한 구조물의 중요도계수
 
-<img src="../../assets/19d8f9e6e74bfcd801dff9323e2d0b798df69651ad6d37f9cb6a8bdba99aaa96.gif" alt="KCSC image">      ：유효단면2차모멘트
+$`I_{eff}`$      ：유효단면2차모멘트
 
 $`I_a`$        ：총단면의 단면2차모멘트
 
@@ -5774,11 +5774,11 @@ $`R_n`$ : 모든 실험결과의 평균값
 
 #### 4.10.1 유효폭법에 대한 사용성 판정
 
-(1) 사용하중에 의한 임의의 모멘트 $`M`$에서의 휨처짐은 4.12에 따라 산정한 유효단면2차모멘트 <img src="../../assets/19d8f9e6e74bfcd801dff9323e2d0b798df69651ad6d37f9cb6a8bdba99aaa96.gif" alt="KCSC image">를 이용하여 산정할 수 있다.
+(1) 사용하중에 의한 임의의 모멘트 $`M`$에서의 휨처짐은 4.12에 따라 산정한 유효단면2차모멘트 $`I_{eff}`$를 이용하여 산정할 수 있다.
 
 #### 4.10.2 직접강도법에 대한 사용성 판정
 
-(1) 사용하중에 의한 임의의 모멘트 $`M`$ 에서의 휨처짐은 전체 단면2차모멘트 $`I_a`$를 다음 식 (4.10-1)에 주어진 유효 단면2차모멘트, <img src="../../assets/19d8f9e6e74bfcd801dff9323e2d0b798df69651ad6d37f9cb6a8bdba99aaa96.gif" alt="KCSC image">로 감소시켜 산정할 수 있다:
+(1) 사용하중에 의한 임의의 모멘트 $`M`$ 에서의 휨처짐은 전체 단면2차모멘트 $`I_a`$를 다음 식 (4.10-1)에 주어진 유효 단면2차모멘트, $`I_{eff}`$로 감소시켜 산정할 수 있다:
 
 $$
 I_{eff} = I_a (M_d / M) \le I_a \tag{4.10-1}
@@ -6076,7 +6076,7 @@ $`b_o`$ : 그림 4.12-4에서 정의된 압축플랜지의 최외단부 폭
 
 $`\bar{k}`$ : 판좌굴계수
 
-<img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image"> : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">의 절대값                                              (4.12-11)
+$`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">의 절대값                                              (4.12-11)
 
 (2) 강도 결정
 
@@ -6320,7 +6320,7 @@ $`t_{\ddagger}`$ : 요소의 두께
 
 $`w`$ : 비구속판요소의 평판 폭, <img src="../../assets/9bf88fbbfc4c9aca4c0fcb68a6a9d297045ea3f2660b48e1c1df90520fb92975.gif" alt="KCSC image">
 
-<img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image"> : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">의 절댓값                                             (4.12-29)
+$`\psi`$ : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">의 절댓값                                             (4.12-29)
 
 $`\lambda`$ : 4.12.1(1)에서 정의된 세장비, 여기서 $`f`$는 유효요소에 작용하는 최대압축응력과 같다.
 

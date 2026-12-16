@@ -78,7 +78,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 비조밀단면：국부좌굴이 발생하기 전에 압축요소에 항복응력이 발생할 수 있으나 회전능력이 3을 갖지 못하는 합성단면
 
-● 비조밀판요소：판폭두께비 $`\lambda`$가 $`\lambda_p`$를 초과하고 $`\lambda_r`$이하인 압축 판요소<img src="../../assets/20dcc9d3c3c47ce988d919b2924d1b9bff68721911f0e03e3e9555a3d7f31aa6.gif" alt="KCSC image">
+● 비조밀판요소：판폭두께비 $`\lambda`$가 $`\lambda_p`$를 초과하고 $`\lambda_r`$이하인 압축 판요소$`(\lambda_p < \lambda \le \lambda_r)`$
 
 ● 사용성 한계상태：구조물의 외형, 유지 및 관리, 내구성, 사용자의 안락감 또는 기계류의 정상적인 기능 등을 유지하기 위한 구조물의 능력에 영향을 미치는 한계상태
 
@@ -88,7 +88,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 세장단면：탄성범위 내에서 국부좌굴이 발생할 수 있는 세장판요소가 있는 합성단면
 
-● 세장판요소：판폭두께비 $`\lambda`$가 $`\lambda_r`$을 초과하는 압축 판요소<img src="../../assets/c5ab81f20b6fe111644a15cf5619af9926e059eaaf882014339855ecbf12816f.gif" alt="KCSC image">
+● 세장판요소：판폭두께비 $`\lambda`$가 $`\lambda_r`$을 초과하는 압축 판요소$`(\lambda > \lambda_r)`$
 
 ● 소성모멘트：부재에 작용하는 휨모멘트가 완전소성에 도달하여 단면이 전체적으로 항복하는 것
 
@@ -102,7 +102,7 @@ captured_blocks_sha256: "3bf7ecf76c877175087307dd4997a7f775b162b32cd1b9d6c9a3b57
 
 ● 조밀단면：소성응력분포가 발생할 수 있고 국부좌굴이 발생하기 전에 약 3 이상의 곡률연성비(회전능력)를 발휘할 수 있는 합성단면
 
-● 조밀판요소：판폭두께비 $`\lambda`$가 $`\lambda_p`$를 초과하지 않는 압축 판요소<img src="../../assets/d50cec7cf0a2bbf089197b9ea9fcc72a4eaf149024d62aba3da67f91447435e2.gif" alt="KCSC image">
+● 조밀판요소：판폭두께비 $`\lambda`$가 $`\lambda_p`$를 초과하지 않는 압축 판요소$`(\lambda \le \lambda_p)`$
 
 ● 중연성도시스템：중간 수준의 비탄성 연성거동과 지진에너지 흡수능력이 요구되는 지진력저항시스템으로서, 중간모멘트골조 등 중간구조시스템이 포함됨
 
@@ -138,7 +138,7 @@ $`F_{c\tau}`$  ：강재 또는 강관의 국부좌굴강도, MPa
 
 $`F_x`$  ：강재 또는 강관의 항복강도, MPa
 
-<img src="../../assets/ea79617340368cd5d05490b0895747ca23db1030c244a5091fc0e08f326fd1b9.gif" alt="KCSC image">  ：철근의 설계기준항복강도, MPa
+$`f_{ys}`$  ：철근의 설계기준항복강도, MPa
 
 $`M_d`$  ：설계모멘트강도, N·mm
 
@@ -146,21 +146,21 @@ $`M_p`$  ：소성모멘트, N·mm
 
 $`M_{\mu}`$  ：항복모멘트, N·mm
 
-<img src="../../assets/3332b30b5023916f03ffb054342932b050b73f39b24b5785066d3ceafaa5d996.gif" alt="KCSC image">：설계압축강도 최댓값, N
+$`P_{d,\max}`$：설계압축강도 최댓값, N
 
 $`b`$   ：각형강관에서 압축 판요소 폭(내측 치수), mm
 
 $`f_{ck}`$  ：콘크리트의 설계기준압축강도, MPa
 
-<img src="../../assets/410675ec173b64166b7b6579d8b76dbaedf308225fd66ba16b723fe451a0b5d2.gif" alt="KCSC image">：횡구속 콘크리트의 압축강도, MPa
+$`f_{ck,c}`$：횡구속 콘크리트의 압축강도, MPa
 
 $`f_{c2}`$  ：횡구속에 의한 유효압축응력, MPa
 
 $`t_{\ddagger}`$    ：각형강관 또는 원형강관의 압축 판요소 두께, mm
 
-<img src="../../assets/2723d0b1c056e192c47fc0be12d4e3ae2aa08b0f31034f688703d20d2d201917.gif" alt="KCSC image">  ：콘크리트의 한계압축변형률
+$`\varepsilon_{cu}`$  ：콘크리트의 한계압축변형률
 
-<img src="../../assets/e4361987495c37e730249d93210b77e65c5744d8c17246c9cb752e25e31099a1.gif" alt="KCSC image">：횡구속 콘크리트의 한계압축변형률
+$`\varepsilon_{cu,c}`$：횡구속 콘크리트의 한계압축변형률
 
 $`\lambda`$   ：강재 판요소의 폭두께비
 
@@ -170,7 +170,7 @@ $`\lambda_r`$  ：비조밀판요소에 대한 판폭두께비 제한값
 
 $`\phi_c`$  ：콘크리트 재료설계강도계수(= 0.65)
 
-<img src="../../assets/e47f7afe441bd04ffd567ab0e690bc461e9faf3b4c13f5ee5dc3f6fefb07b082.gif" alt="KCSC image">  ：철근의 재료설계강도계수(= 0.90)
+$`\phi_s`$  ：철근의 재료설계강도계수(= 0.90)
 
 $`\phi_s`$  ：강재의 재료설계강도계수(= 0.9)
 
@@ -450,7 +450,7 @@ $$
 
 ##### 4.3.3.3 철근
 
-(1) 철근의 최대응력은 인장과 압축에 대하여 모두 항복강도<img src="../../assets/ea79617340368cd5d05490b0895747ca23db1030c244a5091fc0e08f326fd1b9.gif" alt="KCSC image">을  사용하며, 항복 이후 <img src="../../assets/ea79617340368cd5d05490b0895747ca23db1030c244a5091fc0e08f326fd1b9.gif" alt="KCSC image">을 유지한다.
+(1) 철근의 최대응력은 인장과 압축에 대하여 모두 항복강도$`f_{ys}`$을  사용하며, 항복 이후 $`f_{ys}`$을 유지한다.
 
 (2) 철근의 한계변형률은 별도로 정의되지 않는다.
 
