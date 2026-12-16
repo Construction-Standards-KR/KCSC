@@ -352,9 +352,9 @@ $$
 P_u = P_{nt} + B_2 P_{lt} \tag{4.5-2}
 $$
 
-여기서, <img src="../../assets/b1d25f34bafa16e111d95b0902b19cb5a1bfbb89d14e457f6b74de008c7049f6.gif" alt="KCSC image"> : 압축과 휨을 받는 부재와 각 부재의 휨방향에 대한 <img src="../../assets/076500380d1aa4053aeb1f283477e862f5b0db2c0bf31a62a2763710cf9c57ca.gif" alt="KCSC image"> 효과를 설명하기 위한 증폭계수(단, 압축을 받지 않는 부재에 대한 <img src="../../assets/b1d25f34bafa16e111d95b0902b19cb5a1bfbb89d14e457f6b74de008c7049f6.gif" alt="KCSC image">은 1이다)
+여기서, $`B_1`$ : 압축과 휨을 받는 부재와 각 부재의 휨방향에 대한 <img src="../../assets/076500380d1aa4053aeb1f283477e862f5b0db2c0bf31a62a2763710cf9c57ca.gif" alt="KCSC image"> 효과를 설명하기 위한 증폭계수(단, 압축을 받지 않는 부재에 대한 $`B_1`$은 1이다)
 
-<img src="../../assets/d5e39decf3527499283f59fe0f1c53b08ec1a325792abf298a78353614e2111c.gif" alt="KCSC image"> : 구조물의 각 층의 층횡변위의 방향에 대한 <img src="../../assets/2693a85e6fd504b9e0a379fd7c87513867e3332b6a69525cfc7f9c7157ccce47.gif" alt="KCSC image"> 효과를 설명하기 위한 증폭계수
+$`B_2`$ : 구조물의 각 층의 층횡변위의 방향에 대한 <img src="../../assets/2693a85e6fd504b9e0a379fd7c87513867e3332b6a69525cfc7f9c7157ccce47.gif" alt="KCSC image"> 효과를 설명하기 위한 증폭계수
 
 <img src="../../assets/41cc0a13c22f2d102815cabbc63ca802eac4497f60632a885bf4bf2830ff2853.gif" alt="KCSC image"> : 골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차모멘트(N·mm)
 

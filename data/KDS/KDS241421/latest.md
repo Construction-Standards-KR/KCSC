@@ -7092,7 +7092,7 @@ $`F_u`$ = 받침점 반력
 
 <img src="../../assets/87c7cbb76caf52ff59b596d400e134f53d0b02fdfeb3b0aaf7d4ed7c0c324e68.gif" alt="KCSC image">   : 부가 고정하중으로 시공중에는 일반적으로 없는 경우가 많다.
 
-<img src="../../assets/298f01274fbccf4b091afedd21d9bc97b68d6ac401e789cce9de36930c3ecd8f.gif" alt="KCSC image">  : 시공중 분포 활하중 : 주요 특수가설장비와는 별도로 플랜트, 기계류 등 잡동사니에 의한 것으로 바닥 면적당 480<img src="../../assets/1e70f4fd652b6bbb6437b14ad97b4f0b92b413745725216f786e6d53b99139bf.gif" alt="KCSC image">를 취한다. 캔틸레버공법에서 이 하중은 한 쪽에는 480<img src="../../assets/1e70f4fd652b6bbb6437b14ad97b4f0b92b413745725216f786e6d53b99139bf.gif" alt="KCSC image">, 반대편은 240<img src="../../assets/1e70f4fd652b6bbb6437b14ad97b4f0b92b413745725216f786e6d53b99139bf.gif" alt="KCSC image">을 적용한다.
+<img src="../../assets/298f01274fbccf4b091afedd21d9bc97b68d6ac401e789cce9de36930c3ecd8f.gif" alt="KCSC image">  : 시공중 분포 활하중 : 주요 특수가설장비와는 별도로 플랜트, 기계류 등 잡동사니에 의한 것으로 바닥 면적당 480$`\mathrm{N/m^2}`$를 취한다. 캔틸레버공법에서 이 하중은 한 쪽에는 480$`\mathrm{N/m^2}`$, 반대편은 240$`\mathrm{N/m^2}`$을 적용한다.
 
 <img src="../../assets/b8d16e8905c9c3e8819b8cb45e980b6ebbd64318dd324122467b5bd683b801b6.gif" alt="KCSC image">   : 특수 가설장비 : 이동식 거푸집, 이동식 가설 거더와 윈치, 트러스나 유사한 주요 보조시설, 세그먼트 운반트럭 등의 특수 장비하중과 세그먼트 인양 시 가설장비에 의한 최대하중
 
