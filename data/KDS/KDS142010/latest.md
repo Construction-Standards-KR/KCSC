@@ -160,7 +160,7 @@ captured_blocks_sha256: "886f52bd64f238ef957cacc7c528b1738bc2de6fe69bc19271753db
 
 ·$`\rho'`$ : 압축철근비
 
-·<img src="../../assets/adf9c0c9ed9471998529508eacefac0ae6d595b107825dc5dd6d8a6235137050.gif" alt="rho_b"> : 균형철근비
+·$`\rho_b`$ : 균형철근비
 
 ## 2. 조사 및 계획
 
