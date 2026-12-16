@@ -212,7 +212,7 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 (1) 거푸집 및 동바리, 비계 및 안전시설물 설계 시 하중조합 및 허용응력증가계수는 표 3.3-1에 따라 적용한다.
 
-<table><caption>표 3.3-1 거푸집 및 동바리 등의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <img src="../../assets/7b66ebec75634799f3a87089c41a4348aee1b554830938de01ebf8def729e311.gif" alt="KCSC image"> </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <img src="../../assets/660b76b5de882d52f989a6929d65fd17cd7e21e715145c067c0e364191c3f1c9.gif" alt="KCSC image"> </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td> <img src="../../assets/82ca77a7aa76c1989255c142e1ce50d4b6c36e53668f48e90b2e6fa964757a05.gif" alt="KCSC image"> </td> <td> 1.50 </td></tr></tbody></table>
+<table><caption>표 3.3-1 거푸집 및 동바리 등의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <code>D + L_i + M</code> </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <code>D + W</code> </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td> <code>D + L_s + M + S</code> </td> <td> 1.50 </td></tr></tbody></table>
 
 #### 3.3.2 가설흙막이공
 
@@ -222,7 +222,7 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 (1) 가설교량 및 노면 복공 설계 시 하중조합 및 허용응력증가계수는 표 3.3-2에 따라 적용한다.
 
-<table><caption>표 3.3-2 가설교량 및 노면 복공의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중 조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <img src="../../assets/184b207d1851a27dd50b13b7567864cd341bf2f62e45b4fc7e24135145ee5273.gif" alt="KCSC image">  </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <img src="../../assets/c7972ceae4010908343a5f546104fbfe63ee36ed6ce477ea99715a33a84ed6f4.gif" alt="KCSC image">  </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td>  <img src="../../assets/d814054fad7c554c6a6ca5a8ed2ddf28d94d0a8811e07106927401dfa522a84c.gif" alt="KCSC image">  </td> <td> 1.25 </td></tr><tr> <td> 4 </td> <td>  <img src="../../assets/44605ee56013fd24efd4701dd122fb05139ae1bd66933aa0f81be6b24b6bae28.gif" alt="KCSC image"> </td> <td> 1.50 </td></tr><tr> <td> 5 </td> <td> <img src="../../assets/6b9d3d2c12c1140932d6dfbe3d1820859bfb602ece111d435794dbfeba96d8f0.gif" alt="KCSC image"> </td> <td> 1.50 </td></tr><tr> <td> 6 </td> <td> <img src="../../assets/9343d07b537ec4a1c5b34b71d29ffc45de6d1c6549f4eab9ac71506b0b2948c6.gif" alt="KCSC image"> </td> <td> 1.50 </td></tr><tr> <td colspan="3"> 단, 재사용 강재일 경우 각 CASE별 허용응력 증가계수에 허용응력 감소계수 0.9를 곱하여 사용한다. </td></tr></tbody></table>
+<table><caption>표 3.3-2 가설교량 및 노면 복공의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중 조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <code>D + L_w</code>  </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <code>D + L_w + I</code>  </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td>  <code>D + L_w + W + T</code>  </td> <td> 1.25 </td></tr><tr> <td> 4 </td> <td>  <code>D + L_w + I + F + H + W + T</code> </td> <td> 1.50 </td></tr><tr> <td> 5 </td> <td> <code>D + w(\text{이동시}) + I + F + W + T</code> </td> <td> 1.50 </td></tr><tr> <td> 6 </td> <td> <code>D + w(\text{작업시}) + F + W + T</code> </td> <td> 1.50 </td></tr><tr> <td colspan="3"> 단, 재사용 강재일 경우 각 CASE별 허용응력 증가계수에 허용응력 감소계수 0.9를 곱하여 사용한다. </td></tr></tbody></table>
 
 ### 3.4 구조해석
 

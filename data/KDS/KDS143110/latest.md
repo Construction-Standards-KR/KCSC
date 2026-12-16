@@ -3140,7 +3140,7 @@ $$
 
 여기서,
 
-<img src="../../assets/6218fd1fe049da5980c50552c6cfac4cb2d2173dd51679e5eea865447fe2ca41.gif" alt="KCSC image"> : 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 종방향 전단력으로  다음 중 작은 값을 취한다 (N).
+$`P_p`$ : 최대정모멘트(활하중+충격하중) 지점에서 콘크리트 바닥판의 총 종방향 전단력으로  다음 중 작은 값을 취한다 (N).
 
 $$
 P_{1p} = 0.85 f_c' b_s t_s \tag{4.3-207}
@@ -5480,11 +5480,11 @@ $$
 
 <img src="../../assets/b6b8a00913f7e7908ef4c3adca6f8bcbe3bc45500d0649081a11f3043a2f6dc8.gif" alt="KCSC image">
 
-<img src="../../assets/9a6a527a90999a48958ed5a089f4239a126134b3f4e71f107816470845496f7b.gif" alt="KCSC image"> : 고정하중 시공단계별 지간에 따른 계수
+$`k_1`$ : 고정하중 시공단계별 지간에 따른 계수
 
 (<img src="../../assets/b1f23936e0b4df9a2a6106532cdce3110e79e760767a260048344e4afd59b816.gif" alt="KCSC image">
 
-<img src="../../assets/9d2b0d52d1e90467f489a5a98dae15ff75c5bc31e815abed4ffb4f64493485d1.gif" alt="KCSC image"> : 고정하중 시공단계별 지간에 따른 계수 (<img src="../../assets/58dcf719ce0b235bca3125ee6807537f795d232c4bdaeb118918af1dbf09c5b5.gif" alt="KCSC image"> )
+$`k_2`$ : 고정하중 시공단계별 지간에 따른 계수 (<img src="../../assets/58dcf719ce0b235bca3125ee6807537f795d232c4bdaeb118918af1dbf09c5b5.gif" alt="KCSC image"> )
 
 <img src="../../assets/f5a2fbca94af8941c0be7010d8f79d01cac56d2d1eb7b7b15e2e268e29de4d73.gif" alt="KCSC image"> : 토피고(m)
 

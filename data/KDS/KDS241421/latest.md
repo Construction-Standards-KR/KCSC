@@ -3179,7 +3179,7 @@ $$
 
 <img src="../../assets/b428e7bf0b9d239cfc248deb7f968b91dbf2c85dd38f391c45ad3dd3a0f1da41.gif" alt="KCSC image">m : <img src="../../assets/6829cefe595454ed91ff4c0e2474ec3bb32fdcccbfb28c6fdb963c08103a5f07.gif" alt="KCSC image">m 일 때
 
-<img src="../../assets/9a6a527a90999a48958ed5a089f4239a126134b3f4e71f107816470845496f7b.gif" alt="KCSC image"> = 축력이 응력 분포에 미치는 영향을 반영하는 계수
+$`k_1`$ = 축력이 응력 분포에 미치는 영향을 반영하는 계수
 
 = 1.5 :축력 <img src="../../assets/e260f060d78a68794812a64e6dd43d691f34f98a5005b9e3c2cabc7ab4e783d2.gif" alt="KCSC image">가 압축력일 때
 
