@@ -5178,7 +5178,7 @@ $$
 d_{b,n} = d_b \sqrt{n_b} \le 55 \text{ mm} \tag{4.5-10}
 $$
 
-여기서, <img src="../../assets/5a01814e01b8c481f16053a7d336318fc14418a6ef65786597ecc58801292c48.gif" alt="KCSC image">는 다발에서 철근의 수로 제한 값은 다음과 같다.
+여기서, $`n_b`$는 다발에서 철근의 수로 제한 값은 다음과 같다.
 
 <img src="../../assets/f3d3d53fb80220f20311ac516556a73eb88bd01be8ce6959d203b0dd213eba3b.gif" alt="KCSC image"> ; 압축영역의 수직철근과 겹침이음 연결부의 철근
 
@@ -5262,7 +5262,7 @@ $$
 
 <img src="../../assets/b1befb00cb48a42ba6c2678348ed6917ea10f8a98ba288b62c7f95b6739c06e0.gif" alt="KCSC image">= 부재의 공칭강도가 필요할 때의 프리스트레싱 강재의 평균응력(MPa)
 
-<img src="../../assets/cd5bd06bcae63c16824d761203db025d847b6dfdc85b6d9cecb2b4595f101061.gif" alt="KCSC image"> = 28일 콘크리트 압축강도(MPa)
+$`f'_c`$ = 28일 콘크리트 압축강도(MPa)
 
 300mm 혹은 그 이상의 콘크리트가 아래에 타설된 프리텐션 보의 어떤 긴장재에 대해서도 식 (4.5-12)에 1.3의 승수가 곱해질 수 있다.
 
