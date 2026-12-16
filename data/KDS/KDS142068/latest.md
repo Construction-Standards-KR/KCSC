@@ -726,7 +726,7 @@ $$
 k_s = \left( \frac{0.3}{d} \right)^{0.25} \tag{4.3-3}
 $$
 
-여기서 $`\bar{k}_p`$는 콘크리트 전단강도에 대한 축력의 영향계수로서, <img src="../../assets/25cf319d94e4b3cc69b6014a44f01d6a7e5744317a6f9cb841a64664e7cd92f7.gif" alt="KCSC image">의 단위는N/mm2이며 $`N_u`$는 인장력일 때 음(－)이다. $`k_s`$는 크기효과계수로서 식 (4.3-3)에서 <img src="../../assets/666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif" alt="KCSC image">의 단위는 m이다. 또한 <img src="../../assets/2811662d97ff807fb37fd6cc5671614782663a9f0e36d4d5f5b59dbad8904b88.gif" alt="KCSC image">이며, 4.3.3.3의 최소 전단보강근 규정을 만족하는 경우, $`k_s`$ = 1을 사용한다. $`\beta_v`$는 GFRP 보강근 콘크리트 부재의 전단 및 뚫림강도에 대한 부분강도조정계수로서 0.5를 사용한다.
+여기서 $`\bar{k}_p`$는 콘크리트 전단강도에 대한 축력의 영향계수로서, <img src="../../assets/25cf319d94e4b3cc69b6014a44f01d6a7e5744317a6f9cb841a64664e7cd92f7.gif" alt="KCSC image">의 단위는N/mm2이며 $`N_u`$는 인장력일 때 음(－)이다. $`k_s`$는 크기효과계수로서 식 (4.3-3)에서 $`d`$의 단위는 m이다. 또한 <img src="../../assets/2811662d97ff807fb37fd6cc5671614782663a9f0e36d4d5f5b59dbad8904b88.gif" alt="KCSC image">이며, 4.3.3.3의 최소 전단보강근 규정을 만족하는 경우, $`k_s`$ = 1을 사용한다. $`\beta_v`$는 GFRP 보강근 콘크리트 부재의 전단 및 뚫림강도에 대한 부분강도조정계수로서 0.5를 사용한다.
 
 #### 4.3.3 전단보강근에 의한 전단강도
 
@@ -1468,7 +1468,7 @@ $$
 
 (1) 면내 전단강도 <img src="../../assets/f0ffa98879188d7a199a435562bb4c0c13d36d5c1243cad33fe420a87ad9d12e.gif" alt="KCSC image">은 다음 ①~③에 따라 계산하며, 보강근은 4.3.3의 제한사항을 만족하여야 한다.
 
-① <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image">은 4.3.2에 따라 계산한다. 이때 <img src="../../assets/1f3f1097b74961900feede9cfc1272349bd39aead4e437c221d60be8310f60a7.gif" alt="KCSC image">를 $`h`$로 대체하고 <img src="../../assets/666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif" alt="KCSC image">를 <img src="../../assets/ae03325a646248d301f2400f3732b3379579f36646ccf9bb6fe1cc871eb38ded.gif" alt="KCSC image">로 대체할 수 있다. 만약 변형률 적합조건해석에 의해 산정된다면 압축부 최외단에서부터 보강근의 인장력 중심까지 거리인 $`d`$ 보다 큰 경우 이를 적용할 수 있다.
+① <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image">은 4.3.2에 따라 계산한다. 이때 <img src="../../assets/1f3f1097b74961900feede9cfc1272349bd39aead4e437c221d60be8310f60a7.gif" alt="KCSC image">를 $`h`$로 대체하고 $`d`$를 <img src="../../assets/ae03325a646248d301f2400f3732b3379579f36646ccf9bb6fe1cc871eb38ded.gif" alt="KCSC image">로 대체할 수 있다. 만약 변형률 적합조건해석에 의해 산정된다면 압축부 최외단에서부터 보강근의 인장력 중심까지 거리인 $`d`$ 보다 큰 경우 이를 적용할 수 있다.
 
 ② <img src="../../assets/c9488bfeea57c9306a510319ce39c3e538656e4d105e5da122c2cb517ed002b5.gif" alt="KCSC image">는 전단이 작용하는 방향으로 배치된 횡방향 전단보강근에 의해 제공되며, 4.3.3.4에 따라 계산한다.
 

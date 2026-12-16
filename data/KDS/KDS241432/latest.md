@@ -180,7 +180,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/dc711a7683e07abab82c5c82fb726843dafa0447469a0d6c8487d557b413ede6.gif" alt="KCSC image">      =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값 (4.2.1.2)
 
-·<img src="../../assets/dea52a01f4cab9c95b05296d9a133317b46f1878e92a6bf2151192f883aa7424.gif" alt="KCSC image">           =압축 부재의 전단면적(mm2) (4.6.1.2), (4.8)
+·$`A_g`$           =압축 부재의 전단면적(mm2) (4.6.1.2), (4.8)
 
 ·<img src="../../assets/8159f2954dc67085a011951fd5d3c218408fb58f0befe9269e8398700876fc21.gif" alt="KCSC image">           =인장 부재의 순단면적(mm2) (4.8)
 
@@ -1738,7 +1738,7 @@ $$
 
 <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image">       = 보강재 판요소 또는 저판의 두께(mm)
 
-<img src="../../assets/666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif" alt="KCSC image">      = 보강재 판요소 또는 저판의 폭(mm)
+$`d`$      = 보강재 판요소 또는 저판의 폭(mm)
 
 $`k`$      = 좌굴계수 (그림 4.7-1 및 표 4.7-1 참조)
 

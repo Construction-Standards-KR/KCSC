@@ -996,7 +996,7 @@ $`W`$  = 최외측 면간의 교폭(mm) (4.6.3.1)
 
 <img src="../../assets/4b70e6dc2f9bcaa5e5f0c7b81d1d10980a71d9ec01d3d28608b5ec88c3e4be2c.gif" alt="KCSC image"> = 복부판 간격의 절반과 내민부분의 합(mm) (4.6.3.1)
 
-<img src="../../assets/06fed7acd71569f06c8d5f21a4452e4a3398a36a28e761a3a8e1924401482f72.gif" alt="KCSC image"> = 1차로 재하의 경우 : 실제 교폭과 9000mm 중 작은 값,
+$`W_1`$ = 1차로 재하의 경우 : 실제 교폭과 9000mm 중 작은 값,
 
 2차로 이상 재하의 경우 : 실제 교폭과 18,000mm 중 작은 값 (4.6.4)
 
@@ -1748,7 +1748,7 @@ $$
 
 <img src="../../assets/57889fc2db78a0b804e17882ff0efbb94134493ad30f62893608630face40241.gif" alt="KCSC image"> = 실제 지간장과 18000mm 중 작은 값(mm)
 
-<img src="../../assets/06fed7acd71569f06c8d5f21a4452e4a3398a36a28e761a3a8e1924401482f72.gif" alt="KCSC image"> = 1 차로 재하의 경우 : 실제 교폭과 9000mm 중 작은 값
+$`W_1`$ = 1 차로 재하의 경우 : 실제 교폭과 9000mm 중 작은 값
 
 2 차로 이상 재하의 경우 : 실제 교폭과 18000mm 중 작은 값
 

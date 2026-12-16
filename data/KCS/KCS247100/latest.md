@@ -400,7 +400,7 @@ $$
 
 <img src="../../assets/83030a7eaf2ac9772ffd1fc4eac167064dfed188c22da51c781b8d9e9193e0d9.gif" alt="KCSC image">   : 도금제거강선 무게(g)
 
-<img src="../../assets/666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif" alt="KCSC image">     : 도금제거강선 지름(mm)
+$`d`$     : 도금제거강선 지름(mm)
 
 <img src="../../assets/c27bfca4979dc79994e69a95bbe0dd9777355534542ab951ecf85b121005afc9.gif" alt="KCSC image">    : 도금 무게(g/m2)
 
