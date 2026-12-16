@@ -178,7 +178,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·<img src="../../assets/d4dae8608b8c6d7ad956e36f254a32e32d2cf3742539f3672fa2ca1ddf4d3b11.gif" alt="KCSC image">     = 암석의 일축압축강도 (4.2.6.4, 4.6.2)
 
-·<img src="../../assets/568d73e424d4c5902532feb3b29f1b4bf2ab0916493945ccfddde0cddcf51e2c.gif" alt="KCSC image">     = 응답수정계수 (4.6.1)
+·$`\bar{R}`$     = 응답수정계수 (4.6.1)
 
 ·<img src="../../assets/92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif" alt="KCSC image">     = 말뚝사이의 중심간격 (4.9.5)
 

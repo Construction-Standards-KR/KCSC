@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C = 0.875 V_0 - \\frac{0.875 V_0 - V_s}{0.25} (\\frac{Hf}{V_s} - 0.25)"
+}
