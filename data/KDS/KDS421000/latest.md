@@ -80,7 +80,7 @@ captured_blocks_sha256: "0f50eaa6820cba86bae93552b32c240d419f2ebc0baf5f67837e186
 
 1층과 2층 바닥의 활하중이 표 1.2-2를 초과하는 건축물
 
-<table><caption>표 1.2-2 1층과 2층 바닥의 활하중 제한</caption><tbody><tr> <td> 용도 </td> <td> 활하중 (kN/m2) </td> <td> 비고 </td></tr><tr> <td> 주택용도<img src="../../assets/e1e1a0f21a048ad60fa158c494f1199555b803ee0bc4b3b007b54d2f42b8640a.gif" alt="KCSC image"> </td> <td> 2.0 </td> <td rowspan="2"> 조적벽을 고려하지 않은 바닥하중 </td></tr><tr> <td> 근린생활시설 </td> <td> 4.0 </td></tr><tr> <td colspan="3"> 주 1)  주택용도의 경우 조적 벽체 2.0 kN/㎡ 추가 가능 (목구조 및 전통목구조는 제외)           </td></tr></tbody></table>
+<table><caption>표 1.2-2 1층과 2층 바닥의 활하중 제한</caption><tbody><tr> <td> 용도 </td> <td> 활하중 (kN/m2) </td> <td> 비고 </td></tr><tr> <td> 주택용도<code>1</code> </td> <td> 2.0 </td> <td rowspan="2"> 조적벽을 고려하지 않은 바닥하중 </td></tr><tr> <td> 근린생활시설 </td> <td> 4.0 </td></tr><tr> <td colspan="3"> 주 1)  주택용도의 경우 조적 벽체 2.0 kN/㎡ 추가 가능 (목구조 및 전통목구조는 제외)           </td></tr></tbody></table>
 
 ③ 지붕의 활하중
 
