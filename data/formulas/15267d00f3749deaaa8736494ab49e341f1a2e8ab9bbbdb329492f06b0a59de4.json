@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left|\\frac{f_{ua}}{F_{ca}} + \\frac{f_{ubw}}{F_{cbw}} + \\frac{f_{ubz}}{F_{cbz}}\\right| \\le 1.0"
+}

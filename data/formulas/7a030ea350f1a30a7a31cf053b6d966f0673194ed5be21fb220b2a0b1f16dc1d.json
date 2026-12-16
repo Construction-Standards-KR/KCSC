@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{P_u}{P_{ry}} \\times \\left(1\\cdot 5 - 0\\cdot 5 \\frac{P_u}{P_{ry}}\\right) + \\left(\\frac{M_{ux}}{C_b M_{rx}}\\right) \\le 1.0"
+}

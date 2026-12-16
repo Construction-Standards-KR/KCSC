@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_s = \\frac{5.34 + 2.84 \\left( \\frac{I_s}{w t_{fc}^3} \\right)^{\\frac{1}{3}}}{(n+1)^2} \\le 5.34"
+}

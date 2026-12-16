@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_n = F_y S \\left[ 1 - \\frac{0.064 F_y S l}{A E} \\left( \\frac{\\sum \\left( \\frac{b}{t} \\right)}{I_y} \\right)^{0.5} \\right]"
+}
