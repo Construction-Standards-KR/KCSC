@@ -74,7 +74,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/7b5f24b3351ae46f3eef590059be5e4c5c8324446b49e22eebbccc8fef8b0aaf.gif" alt="KCSC image">: 토압계수(<img src="../../assets/a27e6cbe786c819444ce862ca4098a464c1b7c1032e57ebb41904bbd4496f325.gif" alt="KCSC image">, 0.4~0.6)
 
-·<img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">: 대안거리(m)
+·$`F`$: 대안거리(m)
 
 ·$`f`$: 댐 제체의 재료 또는 기초암반의 내부마찰계수
 
@@ -240,7 +240,7 @@ $$
 
 $`v`$ : 풍속(m/s)
 
-<img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(㎞)
+$`F`$ : 대안거리(㎞)
 
 ② 수위상승을 정수압 설계에 고려할 경우에는 그림 1.6-2와 같이 파랑에 의하여 상승한 수위만큼을 정수압 계산에 추가하며,  이때 파랑고는 불규칙한 파랑을 유의파로 대표시켜, 파랑과 주기를 풍속, 대안거리 및 취송시간과의 관계식으로 정립하여 공학적으로 가장 사용빈도가 높은  식 (4.2-3)과 같은 SMB법에 의한 유의파고 산정식을 적용한다.
 
@@ -398,7 +398,7 @@ $$
 
 식에서, <img src="../../assets/984977ca875c1a66708e352398b5f0cdf7841620905f597ba0f07df86d444e04.gif" alt="KCSC image"> : 유의파고(m)
 
-<img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(m)
+$`F`$ : 대안거리(m)
 
 $`U`$ : 10분간 지속되는 최대풍속(m/s)
 

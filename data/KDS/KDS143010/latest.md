@@ -2898,7 +2898,7 @@ $$
 F = C_d \frac{w}{2g} A u |u| + C_m \frac{w}{g} V \frac{\partial u}{\partial t} \tag{4.8-17}
 $$
 
-여기서, <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 부재에 작용하는 단위길이당의 파력
+여기서, $`F`$ : 부재에 작용하는 단위길이당의 파력
 
 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 해수 단위중량 (=10.06kN/m3)
 
@@ -2944,7 +2944,7 @@ $$
 F = C f_c D h \tag{4.8-19}
 $$
 
-여기서, <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 빙력
+여기서, $`F`$ : 빙력
 
 <img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> : 얼음의 1축 압축강도
 

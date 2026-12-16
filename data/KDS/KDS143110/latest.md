@@ -4284,7 +4284,7 @@ $`f_{ck}`$ : 콘크리트의 최소 28일 압축강도(MPa)
 
 <img src="../../assets/e0192a5c41d5db5ead3b02ac2d482dfeed94ed1b6fa19eed3d81413a311343fe.gif" alt="KCSC image"> : 주철근의 단면적(mm2)
 
-<img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image"> : 주철근 중심을 기준으로 한 피복두께(mm)
+$`c`$ : 주철근 중심을 기준으로 한 피복두께(mm)
 
 $`d`$ : 휨평면에서의 부재높이(mm)
 
@@ -4332,7 +4332,7 @@ $`D`$ : 강재의 웨브높이(mm)
 
 $`d`$  : 전단평면 내의 부재높이(mm)
 
-<img src="../../assets/70d6b1587a33ab04406541da1bf4ead479b11c3494aad2051c9cbb3087510e25.gif" alt="KCSC image">  : 주철근 중심을 기준으로 한 피복두께(mm)
+$`c`$  : 주철근 중심을 기준으로 한 피복두께(mm)
 
 ###### 4.3.3.3.3.2 충전형 강관
 

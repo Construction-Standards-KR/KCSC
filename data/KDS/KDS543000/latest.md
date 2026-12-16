@@ -66,7 +66,7 @@ captured_blocks_sha256: "74aeae97eb0da0186283943412475c0c2d2edcd0d4d1fd5847ff125
 
 · $`d_{\max}`$ : 최대 골재 입도
 
-· <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(m)
+· $`F`$ : 대안거리(m)
 
 · $`a`$ : 중력가속도(m/s2)
 
@@ -514,7 +514,7 @@ $$
 L = 0.011 U^{0.54} F^{0.56} \tag{4.2-5}
 $$
 
-식에서,      <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image"> : 대안거리(m)
+식에서,      $`F`$ : 대안거리(m)
 
 $`U`$ : 10분간 지속되는 최대풍속(m/s)
 
