@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{d,\\max} = 0.8 \\left[ \\phi_s F_y A_s + \\phi_r f_{yr} A_{sr} + \\phi_c 0.85 f_{ck} A_c \\right]"
+}

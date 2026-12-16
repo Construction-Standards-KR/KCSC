@@ -668,7 +668,9 @@ $$
 \psi = \frac{1}{1 - \frac{P_u}{P_e}} \tag{4.3-21}
 $$
 
-<img src="../../assets/5df11cc481b6b896f6d04877d454c874b1d65325f2a1d620623abe577454769c.gif" alt="KCSC image">                     (4.3-22)
+$$
+P_e = \frac{\pi^2 E_{ALC} I_{eff}}{h^2} \tag{4.3-22}
+$$
 
 여기서, <img src="../../assets/0a400a3d49a3296bdd0b5b9988834a8d879e034a2349a37c6c7fa69c59ffcb4a.gif" alt="KCSC image">일 때, <img src="../../assets/030e80122a41dfa7feba800f3d3f51b5de31f9653dc0562fe6d3b74c5dee1629.gif" alt="KCSC image">는 <img src="../../assets/b0f843605b9a9bd4d22de9123ff46727d90a4caa2c5bb2e12c6759398fe44457.gif" alt="KCSC image">으로 한다.
 
@@ -678,7 +680,9 @@ $$
 
 (4) 벽체의 균열모멘트는 식(4.3-23)으로 산정하며 <img src="../../assets/0d232fc9e505937e2e7d51b2da85e3c455a1eab218083f7383894496cded38ff.gif" alt="KCSC image">는 3.1.3에서 정의한다.
 
-<img src="../../assets/ee101276e93f3141783f71d9b57b588d6c22817f87d36df240800c4635f12b4c.gif" alt="KCSC image">                  (4.3-23)
+$$
+M_{cr} = S_n \left( f_{rALC} + \frac{P}{A_n} \right) \tag{4.3-23}
+$$
 
 여기서, <img src="../../assets/5647f5f0f207dd65238785c10bf5d3eb302938562f3aae2d801149e8d34eb11c.gif" alt="KCSC image"> ：ALC의 파괴계수(MPa)
 
@@ -686,9 +690,13 @@ ALC 조적조단면에 수평줄눈이 있는 경우에는 <img src="../../asset
 
 (5) 균열단면 2차 모멘트 <img src="../../assets/9ff1e844e06e6442fe5c08e78c6e39fcaefcc19a4f0f0bdec30973316096a3f2.gif" alt="KCSC image"> 산정에서 중립축은 4.3.2 설계가정에 따라 결정된다. 축 방향 하중영향은 <img src="../../assets/9ff1e844e06e6442fe5c08e78c6e39fcaefcc19a4f0f0bdec30973316096a3f2.gif" alt="KCSC image">을 계산할 때 고려할 수 있다. 전체 구조해석으로 강성 값을 구하지 않는 한, 벽면에서 중립축을 갖는 그라우트 주입된 벽 또는 부분적으로 그라우트 주입된 벽체의 균열 단면 2차 모멘트는 식(4.3-24) 및 식(4.3-25)으로 구해야 한다.
 
-<img src="../../assets/56818fff071742de389aeba28c1516a98911495f52ccf6d7d87acd63e9fb36a6.gif" alt="KCSC image">            (4.3-24)
+$$
+I_{cr} = n \left( A_s + \frac{P_u}{f_y} \frac{t_{sp}}{2d} \right) (d - c)^2 + \frac{b(c)^3}{3} \tag{4.3-24}
+$$
 
-<img src="../../assets/e5d0ea078fceba3b1a4f5dab2f821d7f1d964cf831af6d2d69092a2f3b40d5fa.gif" alt="KCSC image">                     (4.3-25)
+$$
+c = \frac{A_s f_y + P_u}{0.57 f_{ALC}' b} \tag{4.3-25}
+$$
 
 여기서, <img src="../../assets/d7fc14467acffe854eaa7a18e6124416f851ea2e10020738b5d62f324bac0967.gif" alt="KCSC image">  ：부재의 폭(mm)
 
@@ -700,19 +708,27 @@ ALC 조적조단면에 수평줄눈이 있는 경우에는 <img src="../../asset
 
 (6) 면외 하중을 받는 벽체 설계강도는 식(4.3-26)에 따른다.
 
-<img src="../../assets/d1d057ccbad347ff719ab800cd519df6d66e4a2d9e620eeb55e491e28acd47c5.gif" alt="KCSC image">                       (4.3-26)
+$$
+M_u \le \phi M_n \tag{4.3-26}
+$$
 
 철근이 벽체 단면의 중심에 위치한다면 식(4.3-27)과 식(4.3-28)을 사용하여 휨 강도를 산정한다.
 
-<img src="../../assets/7ab09b87d9ca849553e6e87f2b00b334b0ae88346ae29f412317f77ad53b3bec.gif" alt="KCSC image">                 (4.3-27)
+$$
+M_n = (A_s f_y + P_u) \left( d - \frac{a}{2} \right) \tag{4.3-27}
+$$
 
-<img src="../../assets/9c290a5e9cf45be8d202df731fa82d840f2344aa7f09fafa5d780744f79bb06a.gif" alt="KCSC image">                     (4.3-28)
+$$
+a = \frac{(P_u + A_s f_y)}{0.85 f_{ALC}' b} \tag{4.3-28}
+$$
 
 ##### 4.3.5.6 변형
 
 (1) 허용 응력 설계의 하중 조합에 의한 수평 중앙부 변형(<img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">)은 식(4.3-29)으로 제한된다.
 
-<img src="../../assets/e0f7b80ae2a591a5a55159f17aa7812812a153ca109cbefe7dcc89f894caca6c.gif" alt="KCSC image">                       (4.3-29)
+$$
+\delta_s \le 0.007 h \tag{4.3-29}
+$$
 
 (2) <img src="../../assets/df4dc296d208c05baae7ca330ed14d9ef1253ef7bb9bc127ae8d7267f4d8ed78.gif" alt="KCSC image"> 효과는 4.3.5.6.1 절 또는 4.3.5.6.2 절을 사용하여 전체 변형 계산에 포함된다.
 
@@ -746,7 +762,9 @@ ALC 조적조단면에 수평줄눈이 있는 경우에는 <img src="../../asset
 
 (1) 휨 균열강도는 식(4.3-30)에 따라 계산되며, 여기서 <img src="../../assets/0d232fc9e505937e2e7d51b2da85e3c455a1eab218083f7383894496cded38ff.gif" alt="KCSC image">는 3.1.3에서 주어진다.
 
-<img src="../../assets/a288f754aba8b3f1b85cd01d04545ced2471ce4ac53eb81ee51ad2cb5f7c4da0.gif" alt="KCSC image">                  (4.3-30)
+$$
+V_{cr} = \frac{S_n}{h} \left( f_{rALC} + \frac{P}{A_n} \right) \tag{4.3-30}
+$$
 
 여기서, <img src="../../assets/5647f5f0f207dd65238785c10bf5d3eb302938562f3aae2d801149e8d34eb11c.gif" alt="KCSC image"> ：ALC의 파괴계수(MPa)
 
@@ -762,7 +780,9 @@ ALC 조적조단면에 수평줄눈이 있는 경우에는 <img src="../../asset
 
 가. 특수 경계요소들은 압축영역의 비율에 따라 만들어지고, 여기서 <img src="../../assets/c384fcb82a19e94ee39a53274a45ae080798c200eb046ccc9b8891f043815ade.gif" alt="KCSC image">는
 
-<img src="../../assets/e4a2d49427c8062f18ffb90305ae2d11fa9e770d786d205255a21110508329eb.gif" alt="KCSC image">                    (4.3-31)
+$$
+c \ge \frac{l_w}{600(C_d \delta_e / h_w)} \tag{4.3-31}
+$$
 
 여기서, <img src="../../assets/2fb9ef245660c84ebd04bab9e319c263abceea85a575ed7a6627d6308a0d76cb.gif" alt="KCSC image">  ：지진하중에 대한 변위산정계수
 

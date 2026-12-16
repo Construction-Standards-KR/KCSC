@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\varepsilon_{cu,c} = \\varepsilon_{co,c} \\left[ 1 + \\frac{1.46}{b/t} \\left( \\frac{F_y}{f_{ck}} \\right) \\right] \\le 0.01"
+}

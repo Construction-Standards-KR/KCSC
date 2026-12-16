@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{cr} = n \\left( A_s + \\frac{P_u}{f_y} \\frac{t_{sp}}{2d} \\right) (d - c)^2 + \\frac{b(c)^3}{3}"
+}

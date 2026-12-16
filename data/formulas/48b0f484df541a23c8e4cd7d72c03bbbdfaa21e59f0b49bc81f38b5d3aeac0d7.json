@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "E_t = \\frac{d\\sigma}{d\\epsilon} = \\frac{E_0 F_y}{F_y + 0.002 n E_0 \\left( \\frac{\\sigma}{F_y} \\right)^{n-1}}"
+}

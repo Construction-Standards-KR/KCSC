@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\eta = \\sqrt{\\frac{E_t}{E_s}} = \\sqrt{\\frac{F_y}{F_y + 0.002 n E_0 \\left( \\frac{\\sigma}{F_y} \\right)^{n-1}}}"
+}
