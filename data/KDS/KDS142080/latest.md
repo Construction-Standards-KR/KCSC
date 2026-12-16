@@ -74,7 +74,7 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ·<img src="../../assets/41960875bf4d352f0c46be766de7060e35513df02a694a9f70d102a2f874e50e.gif" alt="A  _{ch}"> : 횡방향 철근의 외곽으로 측정한 구조 부재의 단면적, mm2
 
-·<img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A  _{cp}"> : 전단에 저항하는 독립 지주나 수평벽 부분의 콘크리트 단면적, mm2
+·$`A_{cp}`$ : 전단에 저항하는 독립 지주나 수평벽 부분의 콘크리트 단면적, mm2
 
 ·<img src="../../assets/7268b64622f5730fc3c5432677038eeb01cf49fa6827122165c2ff1fb4776529.gif" alt="A  _{cv}"> : 전단력을 고려하는 방향의 단면 길이와 복부 두께로 이루어지는 콘크리트의 순단면적, mm2
 
@@ -86,21 +86,21 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 2\) 보의 축부터 기둥의 측면까지 수직으로 측정한 값들 중 작은 값의 2배
 
-·<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}"> : 간격이 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">이고 치수 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">에 수직한 횡방향 철근(연결 철근 포함)의 전체 단면적, mm2
+·<img src="../../assets/03f8cbd3bdce1414c115efb85616ebbb6ea7df27dd8de965b00aa455ba84d0e7.gif" alt="A  _{sh}"> : 간격이 $`s`$이고 치수 <img src="../../assets/abd884cf9f154c74e4deb24e9568818f0b2d68233480aec7d3a064682dd64913.gif" alt="h  _{c}">에 수직한 횡방향 철근(연결 철근 포함)의 전체 단면적, mm2
 
 ·<img src="../../assets/9ad790734f8c3b45d438faaf19c362d63c642e2ffd86c305f1bc6ad3677d45d4.gif" alt="A  _{vd}"> : 대각선으로 보강된 연결보에서 대각선 철근의 각 무리별 전체 단면적, mm2
 
 ·$`b`$ : 구조 부재의 유효압축플랜지 폭, mm
 
-·<img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b  _{w}"> : 복부 폭 또는 원형단면의 지름, mm
+·$`b_w`$ : 복부 폭 또는 원형단면의 지름, mm
 
 ·<img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c"> : 압축연단부터 중립축까지 거리(KDS 14 20 20(4.1.1) 참조):설계변위 <img src="../../assets/800f86e7285d44fc7b4c7e19d6e953a0b216b7442931a6910d1c24c8595d6cfe.gif" alt="delta   _{u}">에 해당되는 공칭휨강도와 계수축력에 대하여 계산된 가장 큰 중립축 깊이(4.7.6(2) 참조)
 
-·<img src="../../assets/13ab6c9d2ab63fcc6bcda7a0741b4c5842bb17a1b2514fa15d7bfb7654e37fd7.gif" alt="c  _{1}"> : 경간 <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l _{1}">에 평행하게 측정된 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷 변의 길이
+·$`c_1`$ : 경간 <img src="../../assets/3a9620ee79e30fe11d8c392442a1cd42535014e8d797ff915572eddaffdc87f7.gif" alt="l _{1}">에 평행하게 측정된 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷 변의 길이
 
-·<img src="../../assets/2c322eee8ef1911ba422bdadbf1ce71d0bf273811c53336f6c2d2855d334b58b.gif" alt="c_2"> : 경간 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}">에 평행하게 측정된 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷 변의 길이
+·$`c_2`$ : 경간 <img src="../../assets/f99c404996779d5219d66c734f66803721488e168cc6da4dca8504c0148171d3.gif" alt="l  _{2}">에 평행하게 측정된 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷 변의 길이
 
-·<img src="../../assets/6daa3d4b557a96b3951f7209d15f2e14b350921d80d87cace61a0b627b873a8b.gif" alt="c  _{t}"> : 기둥의 내측 면에서 <img src="../../assets/13ab6c9d2ab63fcc6bcda7a0741b4c5842bb17a1b2514fa15d7bfb7654e37fd7.gif" alt="c  _{1}">과 평행한 방향으로 측정된 슬래브단부까지 거리:<img src="../../assets/13ab6c9d2ab63fcc6bcda7a0741b4c5842bb17a1b2514fa15d7bfb7654e37fd7.gif" alt="c  _{1}">을 초과할 수 없음.
+·<img src="../../assets/6daa3d4b557a96b3951f7209d15f2e14b350921d80d87cace61a0b627b873a8b.gif" alt="c  _{t}"> : 기둥의 내측 면에서 $`c_1`$과 평행한 방향으로 측정된 슬래브단부까지 거리:$`c_1`$을 초과할 수 없음.
 
 ·$`d'`$ : 단면의 유효깊이, mm
 
@@ -144,7 +144,7 @@ captured_blocks_sha256: "bcd346b663dc78c49a71e2c5df5148dbfafbfd811d3d05786f09975
 
 ·<img src="../../assets/a7121cdef4d880a0715d44be76691f3e6d4743e6d17c1f8d653e8445eeaa8b95.gif" alt="P _{u}"> : 부재의 계수축력
 
-·<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> : 구조 부재의 축방향에 따라 측정한 횡방향 철근의 간격, mm
+·$`s`$ : 구조 부재의 축방향에 따라 측정한 횡방향 철근의 간격, mm
 
 ·<img src="../../assets/f22502d10b07ac817c644275d086849b0ea2e758343b67f068ff3b02642b0e85.gif" alt="s  _{o}"> : 횡방향 철근의 최대 간격, mm
 
@@ -592,7 +592,7 @@ $$
 
 (3)벽체는 면내 전단저항력을 갖기 위하여 전단철근을 2방향으로 배치하여야 한다. <img src="../../assets/044b5e94b47b7aa8c1c8fae0c76a95825bf8cfb33d0d78673c6ac67189dddc11.gif" alt="h  _{w} /l  _{w}">비가 2.0을 초과하지 않으면, 철근비 <img src="../../assets/a7d1677405c3c64de3a5053d0e55fc55628528d8fdf83fe014001607ffb32afe.gif" alt="rho   _{v}">는 <img src="../../assets/7087c31c92b46adb9376585e96e07a09f3a944cc8da3c2b49ff43f179598eaa0.gif" alt="rho   _{n}"> 이상이어야 한다.
 
-(4)한 횡방향력을 같이 부담하는 모든 벽기둥의 전단강도는 <img src="../../assets/22b3303db71e7113e325aa479a50a32b6cdfd94d9539b14824a154aa56878724.gif" alt="(2  sqrt {f  _{ck}}/3)A  _{cv}">를 초과할 수 없다. 이때, <img src="../../assets/7268b64622f5730fc3c5432677038eeb01cf49fa6827122165c2ff1fb4776529.gif" alt="A  _{cv}">는 전체 단면적이다. 개개의 벽체기둥의 공칭전단강도는 <img src="../../assets/24f0bf0e208220c2be1c42db9c10e70b4010cf630f104a6394e36f8047687db4.gif" alt="( 5 sqrt {f  _{ck}}/6)A  _{cp} "> 이하이어야 한다. 여기서, <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A  _{cp}">는 고려하는 벽기둥의 단면적을 나타낸다.
+(4)한 횡방향력을 같이 부담하는 모든 벽기둥의 전단강도는 <img src="../../assets/22b3303db71e7113e325aa479a50a32b6cdfd94d9539b14824a154aa56878724.gif" alt="(2  sqrt {f  _{ck}}/3)A  _{cv}">를 초과할 수 없다. 이때, <img src="../../assets/7268b64622f5730fc3c5432677038eeb01cf49fa6827122165c2ff1fb4776529.gif" alt="A  _{cv}">는 전체 단면적이다. 개개의 벽체기둥의 공칭전단강도는 <img src="../../assets/24f0bf0e208220c2be1c42db9c10e70b4010cf630f104a6394e36f8047687db4.gif" alt="( 5 sqrt {f  _{ck}}/6)A  _{cp} "> 이하이어야 한다. 여기서, $`A_{cp}`$는 고려하는 벽기둥의 단면적을 나타낸다.
 
 (5)수평부분벽과 연결보의 공칭전단강도는 <img src="../../assets/24f0bf0e208220c2be1c42db9c10e70b4010cf630f104a6394e36f8047687db4.gif" alt="(5 sqrt {f  _{ck}} /6)A  _{cp}">를 초과할 수 없다. 여기서, <img src="../../assets/abca966a74ce2c5056a9c982b731deb06a6a65be10be1dddf3749c87830fc920.gif" alt="A  _{cp}">는 수평부분벽 또는 연결보의 단면적을 나타낸다.
 
@@ -660,7 +660,7 @@ $$
 V_n = 2 A_{vd} f_y \sin\alpha \le (5 \sqrt{f_{ck}} / 6) A_{cp} \tag{4.7-3}
 $$
 
-③ 대각선 철근은 4.5.4((1)과 (3))의 규정과 식 (4.5-5)를 만족하는 횡철근으로 감싸주어야 한다. 또한 횡철근 간격은 철근 지름의 6배를 초과할 수 없다. 식 (4.5-3)과  KDS 14 20 20(식 (4.3-1))에서 사용되는 $`\mathcal{A}_q`$를 계산하기 위해서 대각으로 배치된 각 다발철근의 4개 면은 KDS 14 20 50(4.3)에서 요구되는 최소 콘크리트 피복으로 가정하여야 한다. 대각철근을 감싸는 횡철근의 외단에서 외단까지의 거리는 <img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b _{w}">에 평행한 방향으로 <img src="../../assets/70497f27ce30f1c8184a7d30bbc04c9e6084aaa22880718b9cf62b6d13ef0882.gif" alt="b  _{w} /2"> 이상이어야 하고, 보 면 내에서는 대각선 철근에 대한 수직방향으로 <img src="../../assets/efeef576067c715c343469a983faeb806a3bdf26cfadb39d8c5fb16e92c8bccc.gif" alt="b  _{w} /5"> 이상이어야 한다. 연결보의 종방향에 대한 횡방향 또는 평행 철근은 각 방향으로 철근의 면적이 <img src="../../assets/715f40ef805bb054cfae0773dbe725ad72c5cad6ce9c47e509dc5acce432fcf6.gif" alt="0.002b _{w} s"> 이상이어야 하고, 간격은 300mm 이하이어야 한다.
+③ 대각선 철근은 4.5.4((1)과 (3))의 규정과 식 (4.5-5)를 만족하는 횡철근으로 감싸주어야 한다. 또한 횡철근 간격은 철근 지름의 6배를 초과할 수 없다. 식 (4.5-3)과  KDS 14 20 20(식 (4.3-1))에서 사용되는 $`\mathcal{A}_q`$를 계산하기 위해서 대각으로 배치된 각 다발철근의 4개 면은 KDS 14 20 50(4.3)에서 요구되는 최소 콘크리트 피복으로 가정하여야 한다. 대각철근을 감싸는 횡철근의 외단에서 외단까지의 거리는 $`b_w`$에 평행한 방향으로 <img src="../../assets/70497f27ce30f1c8184a7d30bbc04c9e6084aaa22880718b9cf62b6d13ef0882.gif" alt="b  _{w} /2"> 이상이어야 하고, 보 면 내에서는 대각선 철근에 대한 수직방향으로 <img src="../../assets/efeef576067c715c343469a983faeb806a3bdf26cfadb39d8c5fb16e92c8bccc.gif" alt="b  _{w} /5"> 이상이어야 한다. 연결보의 종방향에 대한 횡방향 또는 평행 철근은 각 방향으로 철근의 면적이 <img src="../../assets/715f40ef805bb054cfae0773dbe725ad72c5cad6ce9c47e509dc5acce432fcf6.gif" alt="0.002b _{w} s"> 이상이어야 하고, 간격은 300mm 이하이어야 한다.
 
 ④ 4.5.4(1)과 (3)을 만족하는 보 단면에 대하여 횡방향 철근 간격은 150mm와 대각선철근 직경의 6배 중 작은 값 이하이어야 하며, 수직 및 수평방향으로 각각 200mm를 초과하지 않도록 연결철근을 배치하여야 한다. 각 연결철근과 횡방향 철근의 갈고리는 동등 이상의 직경인 축방향 철근에 연결하여야 하며 기계적 정착철근을 연결철근으로 사용할 수 있다.
 

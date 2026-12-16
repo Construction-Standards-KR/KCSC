@@ -150,9 +150,9 @@ D25 이하의 철근은 구부린 끝에서 6$`d_b`$ 이상 더 연장하여야 
 
 ① 휨부재, 벽체, 압축부재에서의 유효깊이 $`d'`$에 대한 허용오차와 콘크리트의 최소 피복 두께에 대한 허용오차는 표 4.2-1에 따라야 한다.
 
-<table><caption>표 4.2-1 허용오차</caption><tbody><tr> <td> 유효깊이(<img src="../../assets/7c7dd0ef98670905e029b9ca4fd7359cc8682256537e8da1c54ea4d1972ba929.gif" alt="bold d">) </td> <td> 허용범위 </td> <td> 콘크리트 최소 피복 두께1) </td></tr><tr> <td> <img src="../../assets/a0e63f7c37bc30abd0c5226eada8449affd0a0b75509eff5d0958849b830a34f.gif" alt="d">≤200mm <img src="../../assets/a0e63f7c37bc30abd0c5226eada8449affd0a0b75509eff5d0958849b830a34f.gif" alt="d">＞200mm </td> <td> <img src="../../assets/e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif" alt="±">10mm <img src="../../assets/e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif" alt="±">13mm </td> <td> －10mm －13mm </td></tr><tr> <td colspan="3"> 주 1) 다만, 하단 거푸집까지의 순거리에 대한 허용오차는 －7mm이다. 또한 모든 경우의 피복 두께 허용오차는 도면 또는 구조기준에서 요구하는 최소 피복 두께의 －1/3을 초과하지 않아야 한다. </td></tr></tbody></table>
+<table><caption>표 4.2-1 허용오차</caption><tbody><tr> <td> 유효깊이(<code>d</code>) </td> <td> 허용범위 </td> <td> 콘크리트 최소 피복 두께1) </td></tr><tr> <td> <code>d</code>≤200mm <code>d</code>＞200mm </td> <td> <code>\pm</code>10mm <code>\pm</code>13mm </td> <td> －10mm －13mm </td></tr><tr> <td colspan="3"> 주 1) 다만, 하단 거푸집까지의 순거리에 대한 허용오차는 －7mm이다. 또한 모든 경우의 피복 두께 허용오차는 도면 또는 구조기준에서 요구하는 최소 피복 두께의 －1/3을 초과하지 않아야 한다. </td></tr></tbody></table>
 
-② 종방향으로 철근을 구부리거나 철근이 끝나는 단부의 허용오차는 <img src="../../assets/e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif" alt="±">50mm이다. 다만, 브래킷과 내민받침의 불연속단에서 허용오차는 <img src="../../assets/e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif" alt="±">13mm이며 그 밖의 부재의 불연속단에서 허용오차는 <img src="../../assets/e3eb934ce17a915d7cb03f5ea02a487a1328682627136168b8084e1fc8533e50.gif" alt="±">25mm이다. 또한 부재의 불연속단에서도 상기 ①의 최소 피복 두께 규정을 적용하여야 한다.
+② 종방향으로 철근을 구부리거나 철근이 끝나는 단부의 허용오차는 $`\pm`$50mm이다. 다만, 브래킷과 내민받침의 불연속단에서 허용오차는 $`\pm`$13mm이며 그 밖의 부재의 불연속단에서 허용오차는 $`\pm`$25mm이다. 또한 부재의 불연속단에서도 상기 ①의 최소 피복 두께 규정을 적용하여야 한다.
 
 ③ 철근이 설계된 도면상의 배치 위치에서 $`d_b`$ 이상 벗어나야 할 경우에는 책임구조기술자의 승인을 받아야 한다.
 

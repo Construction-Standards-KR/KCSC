@@ -300,7 +300,7 @@ $$
 
 ·<img src="../../assets/7d97868ba71c101fd209e572cbcdafa94f2397eff4dbe779004a8995eece6331.gif" alt="A_cte"> : 콘크리트의 유효인장면적, 일반적으로 철근이나 긴장재 주위의 콘크리트 유효인장깊이 <img src="../../assets/65a34dff6114d579a72e138369e7d162142c5090de9493a036783a2e300b07c4.gif" alt="d_cte">와 단면의 폭으로 결정되는 콘크리트 면적, mm2
 
-·<img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s"> : 휨부재의 인장철근량, mm2
+·$`A_s`$ : 휨부재의 인장철근량, mm2
 
 ·$`d'`$ : 유효깊이, mm
 

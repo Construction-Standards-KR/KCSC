@@ -834,7 +834,7 @@ $$
 
 <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}"> = 나선철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
-<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> = 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
+$`s`$ = 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
 $$
 \rho_s = 0.45 \left( \frac{A_g}{A_c} - 1 \right) \frac{f_{ck}}{f_{yh}} \tag{4.6-5}
@@ -846,7 +846,7 @@ $$
 \rho_s = 0.12 \frac{f_{ck}}{f_{yh}} \tag{4.6-6}
 $$
 
-여기서, <img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A  _{c}"> = 나선철근 외측표면을 기준으로 한 기둥 심부의 면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+여기서, $`A_c`$ = 나선철근 외측표면을 기준으로 한 기둥 심부의 면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 $`\mathcal{A}_q`$= 기둥의 총단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
@@ -1112,7 +1112,7 @@ $$
 
 <img src="../../assets/cc81f587e93e8c15fae40580782eac0f31a0cc5b19cf6145f1478511a1dede16.gif" alt="d  _{s}"> = 나선철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
-<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">  = 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
+$`s`$  = 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
 $$
 \rho_s = 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \tag{4.6-15}
@@ -1200,7 +1200,7 @@ $$
 V_s = \frac{\Sigma A_{ct} f_{yh} l_{ct}}{s} \tag{4.6-25}
 $$
 
-여기서, <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A  _{v}"> = 전단철근으로 작용하는 띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+여기서, $`A_v`$ = 전단철근으로 작용하는 띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
 <img src="../../assets/b66a53001d49c2843c21133a15307bed87507dd68b177871ac2bc7cf1f480a58.gif" alt="A  _{sp}"> = 나선철근 또는 원형 후프띠철근의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
 
@@ -1212,7 +1212,7 @@ $$
 
 <img src="../../assets/74a45c51ed50394ec6ccf37b9ac8486ba6e2647b413913def179088e70f66634.gif" alt="l  _{ct}">= 원형단면에 배근되는 보강띠철근에서 갈고리 부분과 연장길이를 제외한 길이(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
-<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">= 띠철근 또는 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
+$`s`$= 띠철근 또는 나선철근의 수직간격(<img src="../../assets/1c68eed971d64e7093aed2ca2ac6dac06f07aeb89d460ff77af2cdb8f2c1ee63.gif" alt="rm mm">)
 
 (6) 축력 작용에 의한 공칭전단강도는 식 (4.6-26)을 적용한다.
 

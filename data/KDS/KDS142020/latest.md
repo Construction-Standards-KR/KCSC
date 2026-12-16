@@ -76,7 +76,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
-·<img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s"> : 휨부재의 인장철근량, mm2
+·$`A_s`$ : 휨부재의 인장철근량, mm2
 
 ·<img src="../../assets/de50cdb0d29df0f91c76753dfe61b5224135f730830683ca104cde8aab602c0e.gif" alt="A_{ s,` min}"> : 최소 휨철근량, mm2, 4.2.2 참조
 
@@ -104,7 +104,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/bacc55f1b69cf73a569e37b120e123c633bd8ada20d9670ff1820ec868588d4f.gif" alt="b _{i}"> : 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격, mm
 
-·<img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b_w"> : 부재의 복부 폭, mm
+·$`b_w`$ : 부재의 복부 폭, mm
 
 ·<img src="../../assets/99d7b33598e5893325d3cc98b42516c5d99238504683fda30d4a14b566ee31b6.gif" alt="c"> : 압축연단에서 중립축까지 거리, mm
 
@@ -198,7 +198,7 @@ captured_blocks_sha256: "2a3763aa739a907a2de4f712e917340f4cabf590c111aa57e66ff1d
 
 ·<img src="../../assets/aa37a7b688dfe9139130a5179639a6160dc7bc5c881b202ee6096b5bbb5ca02a.gif" alt="r"> : 압축부재의 단면회전반지름
 
-·<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> : 철근의 중심 간격, mm
+·$`s`$ : 철근의 중심 간격, mm
 
 ·<img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u"> : 1개 층의 수평 계수전단력
 
@@ -352,7 +352,7 @@ $$
 f_2 = \rho_{r\min} f_{yh} \left( 1 - \frac{s}{b_{cl}} \right) \left( 1 - \frac{s}{b_{cs}} \right) \left( 1 - \frac{\Sigma b_i^2 / 6}{b_{cl} b_{cs}} \right) \tag{4.1-12}
 $$
 
-여기서, <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 부재의 축방향으로 측정한 횡구속 철근의 간격이며, $`\rho_s`$은 식 (4.1-13)으로 구한다.
+여기서, $`s`$는 부재의 축방향으로 측정한 횡구속 철근의 간격이며, $`\rho_s`$은 식 (4.1-13)으로 구한다.
 
 $$
 \rho_s = \frac{4 A_{sp}}{s d_c} \tag{4.1-13}
@@ -436,7 +436,7 @@ $$
 
 (3)휨인장철근은 다음 (4)에 규정된 바에 따라 부재 단면의 최대 휨인장영역 내에 배치되어야 한다.
 
-(4)콘크리트 인장연단에 가장 가까이에 배치되는 철근의 중심 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 식 (4.2-3)과 식 (4.2-4)에 의해 계산된 값 중에서 작은 값 이하로 하여야 한다. KDS 14 20 30(부록)에 따라 균열을 검증하는 경우에는 이 규정을 따르지 않을 수 있다.
+(4)콘크리트 인장연단에 가장 가까이에 배치되는 철근의 중심 간격 $`s`$는 식 (4.2-3)과 식 (4.2-4)에 의해 계산된 값 중에서 작은 값 이하로 하여야 한다. KDS 14 20 30(부록)에 따라 균열을 검증하는 경우에는 이 규정을 따르지 않을 수 있다.
 
 $$
 s = 375 \left( \frac{\kappa_{cr}}{f_s} \right) - 2.5 c_c \tag{4.2-3}
@@ -446,11 +446,11 @@ $$
 s = 300 \left( \frac{\kappa_{cr}}{f_s} \right) \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 $`f_{\bar{u}}`$의 2/3를 근사적으로 사용할 수 있다.
+여기서, <img src="../../assets/bb110de9b2e9b1f5abacc8b8ce5ee5fc81f7e4831233009bad697d947b463fd0.gif" alt="kappa_cr">은 KDS 14 20 30(부록)에 정의된 건조환경에 노출되는 경우에는 280이고, 그 외의 환경에 노출되는 경우에는 210이다. <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 인장철근이나 긴장재의 표면과 콘크리트 표면 사이의 최소 두께이다. 철근이 하나만 배치된 경우에는 인장연단의 폭을 $`s`$로 하며, <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 사용하중 상태에서 인장연단에서 가장 가까이에 위치한 철근의 응력이다. 다만, 간단한 방법으로 균열을 검증하고자 할 때 <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f_s">는 $`f_{\bar{u}}`$의 2/3를 근사적으로 사용할 수 있다.
 
 (5)T형보의 플랜지가 인장을 받는 경우에는 휨인장철근을 KDS 14 20 10(4.3.10) 에서 정의된 유효플랜지폭이나 경간의 1/10의 폭 중에서 작은 폭에 걸쳐서 분포시켜야 한다. 만일 유효플랜지폭이 경간의 1/10을 넘는 경우에는 종방향 철근을 플랜지 바깥부분에 추가로 배치하여야 한다.
 
-(6)보나 장선의 깊이 $`\hbar`$가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 상기 (4)에 따라 결정하며, 여기서 <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
+(6)보나 장선의 깊이 $`\hbar`$가 900mm를 초과하면 종방향 표피철근을 인장연단부터 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 지점까지 부재 양쪽 측면을 따라 균일하게 배치하여야 한다. 이때 표피철근의 간격 $`s`$는 상기 (4)에 따라 결정하며, 여기서 <img src="../../assets/e123dc08545dd139d22f0387828d2add0b97befd80cbf3185b40558af9620541.gif" alt="c  _{c}">는 표피철근의 표면에서 부재 측면까지 최단 거리이다. 개개의 철근이나 철망의 응력을 결정하기 위하여 변형률 적합조건에 따라 해석을 하는 경우 이러한 철근은 강도계산에 포함될 수 있다.
 
 #### 4.2.4 깊은보의 설계
 

@@ -74,13 +74,13 @@ captured_blocks_sha256: "81433a16959e78bbd7c9f0bc6ce97d1ed69388da88e7a37ba300290
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A_c"> : 수평전단에 대하여 검토되는 접촉 면적, mm2
+·$`A_c`$ : 수평전단에 대하여 검토되는 접촉 면적, mm2
 
 ·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
 ·<img src="../../assets/b79595a29dea0f88b8deba96c922341361ae1951568d091487988e7720a0c6f6.gif" alt="A_sx"> : 합성단면에서 구조용 형강 또는 강관의 단면적, mm2
 
-·<img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v"> : 거리 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 이내의 전단 연결재의 단면적, mm2
+·$`A_v`$ : 거리 $`s`$ 이내의 전단 연결재의 단면적, mm2
 
 ·<img src="../../assets/6e388190733d87ab8da8d5f333f53dfd5e024edbeafb474923b9f3c4b3869d2f.gif" alt="b_s"> : 각형강의 폭, mm
 
@@ -100,7 +100,7 @@ captured_blocks_sha256: "81433a16959e78bbd7c9f0bc6ce97d1ed69388da88e7a37ba300290
 
 ·<img src="../../assets/aa37a7b688dfe9139130a5179639a6160dc7bc5c881b202ee6096b5bbb5ca02a.gif" alt="r"> : 압축부재의 단면 회전반지름
 
-·<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> : 부재 길이방향의 전단연결재 간격
+·$`s`$ : 부재 길이방향의 전단연결재 간격
 
 ·<img src="../../assets/1b2d182739d1cf0844eae91b5d1e99ea4f7d4d104c6c470f013b2efaeeecc9dd.gif" alt="V_nh"> : 공칭 수평전단강도, N
 
@@ -174,7 +174,7 @@ $$
 
 ⑤ 4.2.2에서 $`d'`$는 긴장재와 종방향 인장철근의 중심에서 압축측 연단까지의 거리이며, 프리스트레스트콘크리트 부재의 경우 0.8$`\hbar`$ 이상이어야 한다.
 
-(3)수평전단력은 합성부재의 임의 요소에서 압축력이나 인장력의 실제 변화량을 계산하여 구하며, 이러한 힘은 이를 지지하는 요소에 수평전단력으로 전달할 수 있도록 조치하여야 한다. 계수수평전단력은 (2)에 규정된 수평전단강도 <img src="../../assets/905fa69ebb6b64396c6e51badfa455ffd817582489332f200bb44d1b6e4afab1.gif" alt="phi V_nh"> 이하이어야 한다. 이때 <img src="../../assets/75cd45578a6bffa6587ac323471b96c89f01fe73052652ed709ced08cd8c3f87.gif" alt="b_v d"> 대신에 접촉면적 <img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A_c">를 사용하여야 한다.
+(3)수평전단력은 합성부재의 임의 요소에서 압축력이나 인장력의 실제 변화량을 계산하여 구하며, 이러한 힘은 이를 지지하는 요소에 수평전단력으로 전달할 수 있도록 조치하여야 한다. 계수수평전단력은 (2)에 규정된 수평전단강도 <img src="../../assets/905fa69ebb6b64396c6e51badfa455ffd817582489332f200bb44d1b6e4afab1.gif" alt="phi V_nh"> 이하이어야 한다. 이때 <img src="../../assets/75cd45578a6bffa6587ac323471b96c89f01fe73052652ed709ced08cd8c3f87.gif" alt="b_v d"> 대신에 접촉면적 $`A_c`$를 사용하여야 한다.
 
 (4)수평전단력에 저항하는 전단연결재를 상기 (3)에 만족되도록 설계할 때, 부재축을 따라 전단연결재의 간격과 단면적은 부재 내의 전단력 분포를 반영하여 결정하여야 한다.
 

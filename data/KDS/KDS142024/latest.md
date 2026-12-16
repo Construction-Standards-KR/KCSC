@@ -70,9 +70,9 @@ captured_blocks_sha256: "05b4c72783b12d027a292bfb6b518da0ef16fc6cae53cab6afe46a7
 
 ·$`b`$ : 부재의 두께, mm
 
-·<img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A  _{c}"> : 스트럿의 유효단면적, mm2
+·$`A_c`$ : 스트럿의 유효단면적, mm2
 
-·<img src="../../assets/c59e7236241b9e0f4ecff37cd1489895f68ca4936c7a987bf881f7780c7c6137.gif" alt="A  _{n}"> : 절점영역 경계면 또는 절점영역을 형성하는 요소의 단면적, mm2
+·$`A_n`$ : 절점영역 경계면 또는 절점영역을 형성하는 요소의 단면적, mm2
 
 ·$`A_{ps}`$ : 긴장재 타이의 단면적, mm2
 
@@ -276,7 +276,7 @@ $$
 F_{nn} = f_{ce} A_n \tag{4.4-1}
 $$
 
-여기서, <img src="../../assets/90c011ec523573ab40aed2d885e10619cda0570e3d2b9ec8f967c2793c69189d.gif" alt="f  _{ce}">는 4.4.1에 주어진 절점영역의 유효압축강도이고, <img src="../../assets/c59e7236241b9e0f4ecff37cd1489895f68ca4936c7a987bf881f7780c7c6137.gif" alt="A  _{n}">은 <img src="../../assets/a507b238bcc98b2737edf5856cd8cad6aec0ad1cdb34a7c9b94f802c573b6fef.gif" alt="F  _{u}">의 작용선에 직각인 절점영역 경계면의 면적 또는 합력 작용선에 직각인 절점영역 경계면의 면적이다.
+여기서, <img src="../../assets/90c011ec523573ab40aed2d885e10619cda0570e3d2b9ec8f967c2793c69189d.gif" alt="f  _{ce}">는 4.4.1에 주어진 절점영역의 유효압축강도이고, $`A_n`$은 <img src="../../assets/a507b238bcc98b2737edf5856cd8cad6aec0ad1cdb34a7c9b94f802c573b6fef.gif" alt="F  _{u}">의 작용선에 직각인 절점영역 경계면의 면적 또는 합력 작용선에 직각인 절점영역 경계면의 면적이다.
 
 #### 4.4.3 유효압축강도
 

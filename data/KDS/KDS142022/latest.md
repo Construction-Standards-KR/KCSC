@@ -70,71 +70,71 @@ captured_blocks_sha256: "5f126b7baa71d9e9360718c052aa7518e46cd0b6ecdffe84f7535d1
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/4b80976fd874ed4b060c6f528024d85857f7c2fa62cba4af0a2c866512aa2028.gif" alt="a_v"> : 전단경간, 즉 집중하중과 받침부 내면 사이의 거리
+·$`a_v`$ : 전단경간, 즉 집중하중과 받침부 내면 사이의 거리
 
-·<img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A_c"> : 전단전달에 기여하는 콘크리트의 단면적, mm2
+·$`A_c`$ : 전단전달에 기여하는 콘크리트의 단면적, mm2
 
-·<img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> : 콘크리트 단면에서 외부 둘레로 둘러싸인 면적, mm2
+·$`A_{cp}`$ : 콘크리트 단면에서 외부 둘레로 둘러싸인 면적, mm2
 
-·<img src="../../assets/44c37cb9c19da414173bf9162185b17e7d47afa2fc2e7ad91c9b16676ef7960a.gif" alt="A_f"> : 브래킷 또는 내민받침에서 계수휨모멘트\[<img src="../../assets/bd9d32d32b14660de2818ac5a79841ac109b64df01d8b0c8d79a7bf005e841cc.gif" alt="V_u a_v + N_uc (h-d)">\]에 저항하는 철근의 단면적, mm2
+·$`A_f`$ : 브래킷 또는 내민받침에서 계수휨모멘트\[$`V_u a_v + N_{uc} (h - d)`$\]에 저항하는 철근의 단면적, mm2
 
 ·$`\mathcal{A}_q`$ : 전체 단면적, mm2
 
-·<img src="../../assets/04eb93931589d82315952ce376984b1ea4dec5f974827619459a974c9216ef31.gif" alt="A_h"> : 휨인장철근에 평행한 전단철근의 단면적, mm2
+·$`A_h`$ : 휨인장철근에 평행한 전단철근의 단면적, mm2
 
-·<img src="../../assets/1025f60fcc10513efef4975d52bd80ce3d3a7c86ecd0e41c3057839fd01ebbcd.gif" alt="A_l"> : 비틀림에 저항하는 종방향 철근의 전체 단면적, mm2
+·$`A_i`$ : 비틀림에 저항하는 종방향 철근의 전체 단면적, mm2
 
-·<img src="../../assets/c59e7236241b9e0f4ecff37cd1489895f68ca4936c7a987bf881f7780c7c6137.gif" alt="A_n"> : 브래킷 또는 내민받침에서 인장력 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">에 저항하는 철근의 단면적, mm2
+·$`A_n`$ : 브래킷 또는 내민받침에서 인장력 $`N_{uc}`$에 저항하는 철근의 단면적, mm2
 
-·<img src="../../assets/5b369c088f9fabfc7c453c06c9a60eacab293c7f83a9212880aebaeb24e6aad7.gif" alt="A_o"> : 전단흐름에 의해 닫혀진 단면적, mm2
+·$`A_o`$ : 전단흐름에 의해 닫혀진 단면적, mm2
 
-·<img src="../../assets/7a015b9c683789ec3705121586d5132f28d458e20175884e8a2146808f9ad80a.gif" alt="A_oh"> : 가장 바깥의 비틀림 보강철근의 중심으로 닫혀진 단면적, mm2
+·$`A_{oh}`$ : 가장 바깥의 비틀림 보강철근의 중심으로 닫혀진 단면적, mm2
 
 ·$`A_{ps}`$ : 인장영역에서 긴장재의 단면적, mm2
 
-·<img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s"> : 인장철근의 단면적, mm2
+·$`A_s`$ : 인장철근의 단면적, mm2
 
-·<img src="../../assets/66fc21f82258a6a20f3204c4b1107cbaec42a65873b18acc7d92237fcef085f7.gif" alt="A_t"> : 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 내의 비틀림에 저항하는 폐쇄스터럽 한 가닥의 단면적, mm2
+·$`A_i`$ : 간격 $`s`$ 내의 비틀림에 저항하는 폐쇄스터럽 한 가닥의 단면적, mm2
 
-·<img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A  _{v}"> : 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 내의 전단철근의 단면적 또는 깊은보의 경우 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 내의 휨인장철근에 수직한 전단철근의 전체 단면적, mm2
+·$`A_v`$ : 간격 $`s`$ 내의 전단철근의 단면적 또는 깊은보의 경우 간격 $`s`$ 내의 휨인장철근에 수직한 전단철근의 전체 단면적, mm2
 
-·<img src="../../assets/eb78b58d0d9d7681d90d1486bf537af315e3243183eb5d659d9229df6fdfd152.gif" alt="A_vf"> : 전단마찰철근의 단면적, mm2
+·$`A_{vf}`$ : 전단마찰철근의 단면적, mm2
 
-·<img src="../../assets/5a4fff77590ac35595eac863e884c18d2fb21fa0765342ea1419b917c7c56a3b.gif" alt="A_vh"> : 간격 <img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h"> 내의 휨인장철근에 평행한 전단철근의 단면적, mm2
+·$`A_{vh}`$ : 간격 $`s_h`$ 내의 휨인장철근에 평행한 전단철근의 단면적, mm2
 
-·<img src="../../assets/9f9b48ccc9c3de2e6bc46f1bffe58a84af9427c2202442b5e6954df506d6f43d.gif" alt="A_{v,min}"> : 최소 전단철근량, mm2
+·$`A_{v,\min}`$ : 최소 전단철근량, mm2
 
 ·$`b`$ : 부재 압축면의 폭, mm
 
-·<img src="../../assets/6997b7b8a7dbb55d5951362f8186a70641d7db71ffa08bada71bb471f0d4bfb6.gif" alt="b_o"> : 슬래브와 기초판에서 2방향 전단에 대한 위험단면의 둘레, mm
+·$`b_o`$ : 슬래브와 기초판에서 2방향 전단에 대한 위험단면의 둘레, mm
 
-·<img src="../../assets/31c1d0f04d1aaca6c912dc5f1cde668488f72a711578fa43fb2fef2b6ad70152.gif" alt="b_t"> : 비틀림모멘트에 저항하는 폐쇄스터럽을 포함하는 단면의 폭, mm
+·$`b_i`$ : 비틀림모멘트에 저항하는 폐쇄스터럽을 포함하는 단면의 폭, mm
 
-·<img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b_w"> : 복부의 폭, mm
+·$`b_w`$ : 복부의 폭, mm
 
-·<img src="../../assets/32fd2a5b1a56059d00955a15673d592c81a3f44d81feb33e33de72d3bb4d0760.gif" alt="b_1"> : 휨모멘트가 결정되는 경간방향으로 4.11.1에서 정의된 위험단면의 폭, mm
+·$`b_1`$ : 휨모멘트가 결정되는 경간방향으로 4.11.1에서 정의된 위험단면의 폭, mm
 
-·<img src="../../assets/2b4d3bd6ddaa80ec4286568772520430f868d92ee6d859e71adc82cc3ed32aa8.gif" alt="b_2"> : <img src="../../assets/32fd2a5b1a56059d00955a15673d592c81a3f44d81feb33e33de72d3bb4d0760.gif" alt="b_1">에 직각방향으로 측정된 위험단면의 폭, mm
+·$`b_2`$ : $`b_1`$에 직각방향으로 측정된 위험단면의 폭, mm
 
-·<img src="../../assets/13ab6c9d2ab63fcc6bcda7a0741b4c5842bb17a1b2514fa15d7bfb7654e37fd7.gif" alt="c_1"> : 휨모멘트가 결정되는 경간방향의 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷의 치수, mm
+·$`c_1`$ : 휨모멘트가 결정되는 경간방향의 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷의 치수, mm
 
-·<img src="../../assets/2c322eee8ef1911ba422bdadbf1ce71d0bf273811c53336f6c2d2855d334b58b.gif" alt="c_2"> : 휨모멘트가 결정되는 경간의 직각방향의 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷의 치수, mm
+·$`c_2`$ : 휨모멘트가 결정되는 경간의 직각방향의 직사각형 또는 등가직사각형 기둥, 기둥머리 또는 브래킷의 치수, mm
 
-·<img src="../../assets/72bba3da13b30fa98c76900db16a855448c88fbc91b929671577677d9d196649.gif" alt="c  _{N1}">, <img src="../../assets/ffa85949fa226e0c5923cc957a320fba8ca18d6a76c1fcb88839554aea5c6265.gif" alt="c  _{N2}"> : 슬래브-기둥 접합부 위험단면에서 편심전단에 대한 중립축부터 전면과 후면까지 거리
+·$`c_{N1}`$, $`c_{N2}`$ : 슬래브-기둥 접합부 위험단면에서 편심전단에 대한 중립축부터 전면과 후면까지 거리
 
-·<img src="../../assets/55aef56b9e6e0efe9d50fd650a4043fdfb1b62c26c3217e3b76b41490766b27f.gif" alt="c_u"> : 압축철근의 영향을 무시하고 계산된 슬래브 위험단면의 압축대 깊이의 평균값
+·$`c_u`$ : 압축철근의 영향을 무시하고 계산된 슬래브 위험단면의 압축대 깊이의 평균값
 
-·$`d'`$ : 철근콘크리트 부재의 경우에는 종방향 인장철근의 중심에서 압축콘크리트 연단까지 거리이며, 프리스트레스트콘크리트 부재의 경우에는 긴장재와 철근 도심에서 연단까지 거리와 <img src="../../assets/5c0e0a0a45974943f464adee58c4f1b96760fdf03eca202bcebdc886d90bdfa1.gif" alt="0.8h"> 중 큰 값(원형단면의 경우 압축콘크리트 연단에서 부재의 반대측 절반 부분에 있는 인장철근군의 중심까지 거리보다 큰 값), mm
+·$`d'`$ : 철근콘크리트 부재의 경우에는 종방향 인장철근의 중심에서 압축콘크리트 연단까지 거리이며, 프리스트레스트콘크리트 부재의 경우에는 긴장재와 철근 도심에서 연단까지 거리와 $`0.8h`$ 중 큰 값(원형단면의 경우 압축콘크리트 연단에서 부재의 반대측 절반 부분에 있는 인장철근군의 중심까지 거리보다 큰 값), mm
 
 ·$`d_p`$ : 압축콘크리트 연단에서 프리스트레스트 긴장재의 도심까지 거리
 
-·<img src="../../assets/efc8ae28d46f6f9f06072849c21bcb5b401a2ecf61982dbfaf9e8080bafafd24.gif" alt="e"> : 슬래브-접합부 기둥면과 슬래브 단부 사이의 거리
+·$`e`$ : 슬래브-접합부 기둥면과 슬래브 단부 사이의 거리
 
-·<img src="../../assets/b0ca6f7664b2bd6f06934a02e1117bfa8cf41c3d335988af24e9058a933d07c9.gif" alt="f  _{cc}"> : 슬래브-기둥 접합부 위험단면의 압축대에 작용하는 평균 압축응력, MPa
+·$`f_{cc}`$ : 슬래브-기둥 접합부 위험단면의 압축대에 작용하는 평균 압축응력, MPa
 
 ·$`f_{ck}`$ : 콘크리트의 설계기준압축강도, MPa
 
-·<img src="../../assets/2274daf8d39dab5bd3e3b5ac4cf879af013d5e6ed36bb4adc920c901cb8b2edb.gif" alt="f_d"> : 작용하중에 의하여 인장응력이 생긴 단면의 연단에서 하중계수를 곱하지 않은 고정하중으로 인한 응력, MPa
+·$`f_d`$ : 작용하중에 의하여 인장응력이 생긴 단면의 연단에서 하중계수를 곱하지 않은 고정하중으로 인한 응력, MPa
 
 ·<img src="../../assets/694538f64dd57e28538a9860f6dee0bed8bff46c2b872a3d9a61ca14f620635e.gif" alt="f_pc"> : 작용하중을 저항하는 단면의 중심에서 모든 프리스트레스의 손실을 감안한 콘크리트의 압축응력 또는 단면의 중심이 플랜지 내에 위치할 경우는 복부와 플랜지의 교차점에서 압축응력, MPa
 
@@ -194,15 +194,15 @@ captured_blocks_sha256: "5f126b7baa71d9e9360718c052aa7518e46cd0b6ecdffe84f7535d1
 
 ·<img src="../../assets/4a130d6d0925e25394fba49da70dc05f44f717c5adcf4ce3315ed70d92b6a1cb.gif" alt="N_u"> : <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">와 동시에 발생하는 단면에 수직한 크리프와 건조수축으로 인한 인장의 영향을 포함하는 계수축력으로서 압축은 양(＋), 인장은 음(－)의 값
 
-·<img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc"> : <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">와 동시에 작용하는 브래킷 또는 내민받침의 상부에 가해진 계수인장력으로서 인장에 대해서 양(＋)의 값
+·$`N_{uc}`$ : <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">와 동시에 작용하는 브래킷 또는 내민받침의 상부에 가해진 계수인장력으로서 인장에 대해서 양(＋)의 값
 
 ·<img src="../../assets/2aafaa9f72d16403afa0cdc5445be125315605164c98dbb71ee5014ab4f71f06.gif" alt="p_cp"> : 콘크리트 단면의 외부 둘레길이, mm
 
 ·<img src="../../assets/bba126e03d0a26dc44de912126ad4b2aa828f537af4b1ea73961c8553b21c8e3.gif" alt="p_h"> : 가장 바깥의 횡방향 폐쇄스터럽 중심선의 둘레, mm
 
-·<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> : 종방향 철근에 평행한 방향으로 전단 또는 비틀림철근의 간격, mm
+·$`s`$ : 종방향 철근에 평행한 방향으로 전단 또는 비틀림철근의 간격, mm
 
-·<img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h"> : 종방향 철근에 수직방향으로 전단 또는 비틀림철근의 간격 또는 벽체에서 수평철근의 간격, mm
+·$`s_h`$ : 종방향 철근에 수직방향으로 전단 또는 비틀림철근의 간격 또는 벽체에서 수평철근의 간격, mm
 
 ·<img src="../../assets/4ead169d813d6c5b93ff91ee323cb9ec0e284484ca0a964405c6e3aa4c843f9d.gif" alt="s_v"> : 벽체에서 수직철근의 간격, mm
 
@@ -398,7 +398,7 @@ $$
 V_{ci} = 0.05 \lambda \sqrt{f_{ck}} b_w d_p + V_d + \frac{V_i M_{cre}}{M_{\max}} \tag{4.2-8}
 $$
 
-여기서, $`d_p`$는 <img src="../../assets/5c0e0a0a45974943f464adee58c4f1b96760fdf03eca202bcebdc886d90bdfa1.gif" alt="0.8h"> 이상이어야 하며, <img src="../../assets/4c81629eaa11f97837167af82e25f5706512456b5fc120c6c2db12f224767660.gif" alt="M  _{cre}">를 다음 식 (4.2-9)에 의해 계산한다.
+여기서, $`d_p`$는 $`0.8h`$ 이상이어야 하며, <img src="../../assets/4c81629eaa11f97837167af82e25f5706512456b5fc120c6c2db12f224767660.gif" alt="M  _{cre}">를 다음 식 (4.2-9)에 의해 계산한다.
 
 $$
 M_{cre} = \left( \frac{I}{y_t} \right) \left( 0.5 \lambda \sqrt{f_{ck}} + f_{pcc} - f_d \right) \tag{4.2-9}
@@ -412,7 +412,7 @@ $$
 V_{cw} = \left( 0.29 \lambda \sqrt{f_{ck}} + 0.3 f_{pc} \right) b_w d_p + V_p \tag{4.2-10}
 $$
 
-여기서, $`d_p`$를 <img src="../../assets/5c0e0a0a45974943f464adee58c4f1b96760fdf03eca202bcebdc886d90bdfa1.gif" alt="0.8h">보다 작게 취할 필요는 없다. 다른 방법으로서, 부재의 도심축에서 또는 도심축이 플랜지 내에 있을 때는 플랜지와 복부의 교차선에서 <img src="../../assets/9128acc22066e931ee545e14e15be83bd2b375898c675a6f17f72b3c258616d2.gif" alt="lambda  sqrt {f  _{ck}} /3">의 주인장응력을 일으키는 고정하중과 활하중의 합에 해당되는 전단력으로 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="V_cw">를 계산할 수 있다. 합성부재에서는 활하중을 저항하는 단면을 사용하여 주인장응력을 계산하여야 한다.
+여기서, $`d_p`$를 $`0.8h`$보다 작게 취할 필요는 없다. 다른 방법으로서, 부재의 도심축에서 또는 도심축이 플랜지 내에 있을 때는 플랜지와 복부의 교차선에서 <img src="../../assets/9128acc22066e931ee545e14e15be83bd2b375898c675a6f17f72b3c258616d2.gif" alt="lambda  sqrt {f  _{ck}} /3">의 주인장응력을 일으키는 고정하중과 활하중의 합에 해당되는 전단력으로 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="V_cw">를 계산할 수 있다. 합성부재에서는 활하중을 저항하는 단면을 사용하여 주인장응력을 계산하여야 한다.
 
 (4)프리텐션 부재에서 받침부의 안쪽 면에서 <img src="../../assets/45bbf18642e38b53da375e585cc9bc0b613c1ace893ce9b5731150c9fbdb6de5.gif" alt="h/2"> 거리에 있는 단면부터 부재의 단부까지 거리가 프리텐셔닝 긴장재의 전달길이보다 짧은 경우에는 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="V_cw">를 계산할 때 감소된 프리스트레스 힘을 고려하여야 한다. 또한 이 <img src="../../assets/fca1b5864ae5e62b23256363a398979897122960d22b40a9abe2d275752f0c90.gif" alt="V_cw">의 값을 식 (4.2-7)의 상한값으로 취하여야 한다. 프리스트레스 힘을 긴장재 끝에서 영이고, 긴장재 단부부터 전달길이 만큼 떨어진 거리에서 최댓값으로 선형적으로 변화한다고 가정하여야 한다. 긴장재의 전달길이는 강연선의 경우 지름의 50배, 단일 강선의 경우 지름의 100배로 가정할 수 있다.
 
@@ -440,7 +440,7 @@ $$
 
 (3)전단철근의 설계기준항복강도는 500MPa을 초과할 수 없다. 다만, 벽체의 전단철근 또는 용접 이형철망을 사용할 경우 전단철근의 설계기준항복강도는 600MPa을 초과할 수 없다.
 
-(4)프리스트레스트콘크리트 부재에 4.3의 규정을 적용하는 경우, 유효깊이는 압축콘크리트 연단부터 긴장재와 철근의 도심까지 거리로 하여야 한다.이 값은 <img src="../../assets/5c0e0a0a45974943f464adee58c4f1b96760fdf03eca202bcebdc886d90bdfa1.gif" alt="0.8h"> 이상이어야 한다.
+(4)프리스트레스트콘크리트 부재에 4.3의 규정을 적용하는 경우, 유효깊이는 압축콘크리트 연단부터 긴장재와 철근의 도심까지 거리로 하여야 한다.이 값은 $`0.8h`$ 이상이어야 한다.
 
 (5)전단철근으로 사용하는 스터럽과 기타 철근 또는 철선은 콘크리트 압축연단부터 거리 $`d'`$만큼 연장하여야 하며, KDS 14 20 52(4.4.4) 의 규정에 따라 정착하여야 한다.
 
@@ -476,7 +476,7 @@ $$
 A_{v,min} = 0.0625 \sqrt{f_{ck}} \frac{b_w s}{f_{yt}} \tag{4.3-1}
 $$
 
-그러나 최소 전단철근량은 <img src="../../assets/d78c89fa08ec42666b75a3891f83e4047b4da6f1e870a5d72105e2c4d9c36e49.gif" alt="0.35b_w s /f_yt">보다 작지 않아야 한다. 여기서, <img src="../../assets/7f48bc2c770e29bdfd37308304e98d74af2d587ba8e94176bdb44ae3afc19740.gif" alt="b_w">와 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">의 단위는 mm이다.
+그러나 최소 전단철근량은 <img src="../../assets/d78c89fa08ec42666b75a3891f83e4047b4da6f1e870a5d72105e2c4d9c36e49.gif" alt="0.35b_w s /f_yt">보다 작지 않아야 한다. 여기서, $`b_w`$와 $`s`$의 단위는 mm이다.
 
 (4)휨철근 또는 긴장재 인장강도의 40% 이상의 유효프리스트레스 힘이 작용하는 프리스트레스트콘크리트 부재에 대한 최소 전단철근량은 식 (4.3-1)과 식 (4.3-2)에 의해 구한 값 중 작은 값 이상으로 하여야 한다.
 
@@ -494,9 +494,9 @@ $$
 V_s = \frac{A_v f_{yt} d}{s} \tag{4.3-3}
 $$
 
-여기서, <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v">는 거리 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 내의 전단철근의 전체 단면적이며, <img src="../../assets/e717e8de966b1beeef83267f51384a41946bdb812b368e89af024d612278d362.gif" alt="f_yt">는 전단철근의 설계기준항복강도이다.
+여기서, $`A_v`$는 거리 $`s`$ 내의 전단철근의 전체 단면적이며, <img src="../../assets/e717e8de966b1beeef83267f51384a41946bdb812b368e89af024d612278d362.gif" alt="f_yt">는 전단철근의 설계기준항복강도이다.
 
-(3)원형 띠철근, 후프철근 또는 나선철근을 전단철근으로 사용한 경우, 식 (4.3-3)을 사용하여 <img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="V_s">를 산정하여야 한다. 이때 $`d'`$는 원형 단면 부재에 대하여 4.2.1(3)에 규정한 값을 사용하여야 하며, <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v">는 종방향 철근과 평행하게 잰 간격 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> 내에 배치된 나선철근, 후프철근 또는 원형 띠철근의 두 가닥 면적에 해당한다.
+(3)원형 띠철근, 후프철근 또는 나선철근을 전단철근으로 사용한 경우, 식 (4.3-3)을 사용하여 <img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="V_s">를 산정하여야 한다. 이때 $`d'`$는 원형 단면 부재에 대하여 4.2.1(3)에 규정한 값을 사용하여야 하며, $`A_v`$는 종방향 철근과 평행하게 잰 간격 $`s`$ 내에 배치된 나선철근, 후프철근 또는 원형 띠철근의 두 가닥 면적에 해당한다.
 
 (4)경사스터럽을 전단철근으로 사용하는 경우는 전단강도 <img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="V_s">를 식 (4.3-4)에 따라 계산하여야 한다.
 
@@ -504,7 +504,7 @@ $$
 V_s = \frac{A_v f_{yt} (\sin\alpha + \cos\alpha) d}{s} \tag{4.3-4}
 $$
 
-여기서, <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="alpha">는 경사스터럽과 부재축의 사이각이며 <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">는 종방향 철근과 평행한 방향의 철근 간격이다.
+여기서, <img src="../../assets/170920e9b0eb2fe41ee625cdd834e829e431083f3aa614c9ce878a7593c19a90.gif" alt="alpha">는 경사스터럽과 부재축의 사이각이며 $`s`$는 종방향 철근과 평행한 방향의 철근 간격이다.
 
 (5)전단철근이 1개의 굽힘철근 또는 받침부에서 모두 같은 거리에서 구부린 평행한 1조의 철근으로 구성될 경우의 <img src="../../assets/75020dd13712812c99da7951e67a3fe5d6c632238707b19e1483e62233f0c598.gif" alt="V_s">는 식 (4.3-5)에 따라 계산하여야 한다.
 
@@ -548,9 +548,9 @@ $$
 T_u < \phi(\lambda \sqrt{f_{ck}}/12)\frac{A_{cp}^2}{p_{cp}}\sqrt{1+\frac{N_u}{A_g\lambda \sqrt{f_{ck}}/3}} \tag{4.4-3}
 $$
 
-속이 빈 단면에서 $`\mathcal{A}_q`$는 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp">대신에 사용할 수 있으며, 단면의 외부경계선은 규정에 따라야 한다.
+속이 빈 단면에서 $`\mathcal{A}_q`$는 $`A_{cp}`$대신에 사용할 수 있으며, 단면의 외부경계선은 규정에 따라야 한다.
 
-(2)플랜지를 갖는 독립부재 및 슬래브와 일체로 친 부재에서 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> 및 <img src="../../assets/2aafaa9f72d16403afa0cdc5445be125315605164c98dbb71ee5014ab4f71f06.gif" alt="p_cp">를 산정할 때 사용한 돌출 플랜지 폭은 KDS 14 20 70(4.1.2.1(4))의 규정을 따라야 한다. 다만, 플랜지를 포함하여 산정한 <img src="../../assets/473b291a8e0c5324139def8641db5980d7d11606a44fb0cf996523803c5c923f.gif" alt="A_cp ^2 /p_cp"> 값이 플랜지를 포함하지 않은 경우의 값보다 작은 경우는 KDS 14 20 70(4.1.2.1(4))의 규정을 따르지 않아도 된다.
+(2)플랜지를 갖는 독립부재 및 슬래브와 일체로 친 부재에서 $`A_{cp}`$ 및 <img src="../../assets/2aafaa9f72d16403afa0cdc5445be125315605164c98dbb71ee5014ab4f71f06.gif" alt="p_cp">를 산정할 때 사용한 돌출 플랜지 폭은 KDS 14 20 70(4.1.2.1(4))의 규정을 따라야 한다. 다만, 플랜지를 포함하여 산정한 <img src="../../assets/473b291a8e0c5324139def8641db5980d7d11606a44fb0cf996523803c5c923f.gif" alt="A_cp ^2 /p_cp"> 값이 플랜지를 포함하지 않은 경우의 값보다 작은 경우는 KDS 14 20 70(4.1.2.1(4))의 규정을 따르지 않아도 된다.
 
 #### 4.4.2 계수비틀림모멘트의 계산
 
@@ -570,7 +570,7 @@ $$
 
 <img src="../../assets/38ff83854da467b2a63c1d38e666f1d45d647bfaa1882153ad086313f7202b1f.gif" alt="phi ( lambda  sqrt {f  _{ck}} /3) {A  _{cp} ^{2}} over {p  _{cp}} sqrt {1+ {N  _{u}} over {A  _{g}  lambda  sqrt {f  _{ck}} /3}}">
 
-①，② 및 ③에서 동일하게 재분배된 휨모멘트 및 전단력은 인접부재의 설계에 고려하여야 한다. 속이 빈 단면의 경우 상기 (2)에서는 $`\mathcal{A}_q`$가 <img src="../../assets/1148342ab258e4768c7925899088e74c0ce4e57e057efc091b31fcdf950c346f.gif" alt="A_cp"> 대신에 사용될 수 없다.
+①，② 및 ③에서 동일하게 재분배된 휨모멘트 및 전단력은 인접부재의 설계에 고려하여야 한다. 속이 빈 단면의 경우 상기 (2)에서는 $`\mathcal{A}_q`$가 $`A_{cp}`$ 대신에 사용될 수 없다.
 
 (3)정밀한 해석을 수행하지 않은 경우, 슬래브에 의해 전달되는 비틀림 하중은 전체 부재에 걸쳐 균등하게 분포하는 것으로 가정할 수 있다.
 
@@ -618,7 +618,7 @@ $$
 T_n = \frac{2A_o A_t f_{yt}}{s}\cot\theta \tag{4.5-4}
 $$
 
-여기서, <img src="../../assets/5b369c088f9fabfc7c453c06c9a60eacab293c7f83a9212880aebaeb24e6aad7.gif" alt="A_o">를 <img src="../../assets/bcf79da90f8d3cbcbe2837dc49325f7c9445f8d6d921d5348e35d23097f71b43.gif" alt="0.85A_oh">로 취할 수 있고, 압축경사각은 30°<img src="../../assets/4ed65383af88a6a83c838bf63155144f8c074c14d31f83355581d26e23aec181.gif" alt=" le theta  le ">60°로서 프리스트레싱되지 않은 부재나 프리스트레스 힘이 주철근 인장강도의 40% 미만인 경우는 45°로 취할 수 있으며, 프리스트레스 힘이 주철근 인장강도의 40% 이상인 경우는 37.5°로 취할 수 있다.
+여기서, $`A_o`$를 <img src="../../assets/bcf79da90f8d3cbcbe2837dc49325f7c9445f8d6d921d5348e35d23097f71b43.gif" alt="0.85A_oh">로 취할 수 있고, 압축경사각은 30°<img src="../../assets/4ed65383af88a6a83c838bf63155144f8c074c14d31f83355581d26e23aec181.gif" alt=" le theta  le ">60°로서 프리스트레싱되지 않은 부재나 프리스트레스 힘이 주철근 인장강도의 40% 미만인 경우는 45°로 취할 수 있으며, 프리스트레스 힘이 주철근 인장강도의 40% 이상인 경우는 37.5°로 취할 수 있다.
 
 (3)비틀림모멘트에 저항하기 위한 추가적인 종방향 철근은 다음 식 (4.5-5)의 값 이상이어야 한다.
 
@@ -696,7 +696,7 @@ $$
 
 (1)전단력 전달면은 식 (4.1-1)을 기본으로 설계하여야 하며, 이때 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 4.6.1((2), (3)) 또는 4.6.2에 따라 계산하여야 한다.
 
-(2)균열은 해당 전단면에 걸쳐 발생한다고 가정하여야 한다. 소요 전단마찰철근 단면적 <img src="../../assets/eb78b58d0d9d7681d90d1486bf537af315e3243183eb5d659d9229df6fdfd152.gif" alt="A_vf">는 4.6.2에 따라 계산하여야 한다. 그 밖의 전단전달 설계 방법에 의하여 예측된 강도가 다양한 실험결과와 실질적으로 일치하는 경우 그 설계 방법을 적용하여야 한다.
+(2)균열은 해당 전단면에 걸쳐 발생한다고 가정하여야 한다. 소요 전단마찰철근 단면적 $`A_{vf}`$는 4.6.2에 따라 계산하여야 한다. 그 밖의 전단전달 설계 방법에 의하여 예측된 강도가 다양한 실험결과와 실질적으로 일치하는 경우 그 설계 방법을 적용하여야 한다.
 
 (3)전단전달강도를 계산할 때는 4.6.2와 4.6.3의 규정을 적용하여야 한다.
 
@@ -736,11 +736,11 @@ $$
 
 여기서 <img src="../../assets/5ad871a3c147c4bfe9a0676d06ddbe84f8ce51aa2e782703d994dd24fe9e6835.gif" alt="lambda ">는 KDS 14 20 10(4.3.4) 에 따른다.
 
-(4)일체로 친 콘크리트나 4.6.3(1)의 규정에 따라 표면을 거칠게 만든 굳은 콘크리트에 새로 친 보통콘크리트의 경우 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/6841316825637ad9ec98d4da69103313df7fcb73c2b428cf70e88d9e792f92e9.gif" alt="0.2 f_ck A_c">, <img src="../../assets/79e4bb7f3e23a1b45fb3143e43f67503969e9aa878989839826bb6d808f971c3.gif" alt="(3.3+0.08f  _{ck} )A  _{c}"> 및 <img src="../../assets/86485e3ba5c13b9bf43cb99e9a23374c034eadac153704c10a50c69aa52064fe.gif" alt="11A  _{c}"> (단위는 N) 중 가장 작은 값 이하로 하여야 한다. 그 밖의 경우 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/6841316825637ad9ec98d4da69103313df7fcb73c2b428cf70e88d9e792f92e9.gif" alt="0.2 f_ck A_c">, 또한 <img src="../../assets/787046c03ca311dfee748ffff31c9ce27062d43a594790950b3ff33a5ae1dfcf.gif" alt="5.5A  _{c}"> 이하로 하여야 한다. 여기서 <img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A_c">는 전단전달에 저항하는 콘크리트 단면의 면적이다. 강도가 서로 다른 콘크리트를 친 경우 낮은 강도 콘크리트의 $`f_{ck}`$ 값을 사용하여 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">을 산정하여야 한다.
+(4)일체로 친 콘크리트나 4.6.3(1)의 규정에 따라 표면을 거칠게 만든 굳은 콘크리트에 새로 친 보통콘크리트의 경우 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/6841316825637ad9ec98d4da69103313df7fcb73c2b428cf70e88d9e792f92e9.gif" alt="0.2 f_ck A_c">, <img src="../../assets/79e4bb7f3e23a1b45fb3143e43f67503969e9aa878989839826bb6d808f971c3.gif" alt="(3.3+0.08f  _{ck} )A  _{c}"> 및 <img src="../../assets/86485e3ba5c13b9bf43cb99e9a23374c034eadac153704c10a50c69aa52064fe.gif" alt="11A  _{c}"> (단위는 N) 중 가장 작은 값 이하로 하여야 한다. 그 밖의 경우 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/6841316825637ad9ec98d4da69103313df7fcb73c2b428cf70e88d9e792f92e9.gif" alt="0.2 f_ck A_c">, 또한 <img src="../../assets/787046c03ca311dfee748ffff31c9ce27062d43a594790950b3ff33a5ae1dfcf.gif" alt="5.5A  _{c}"> 이하로 하여야 한다. 여기서 $`A_c`$는 전단전달에 저항하는 콘크리트 단면의 면적이다. 강도가 서로 다른 콘크리트를 친 경우 낮은 강도 콘크리트의 $`f_{ck}`$ 값을 사용하여 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">을 산정하여야 한다.
 
 (5)전단마찰철근의 설계기준항복강도는 500MPa 이하로 하여야 한다.
 
-(6)전단면에 순인장력이 작용할 때는 이에 저항하기 위해서 철근을 추가로 두어야 한다. 한편 소요철근량 <img src="../../assets/eb78b58d0d9d7681d90d1486bf537af315e3243183eb5d659d9229df6fdfd152.gif" alt="A_vf">를 계산할 때, 전단면에 영구적으로 작용하는 순압축력은 전단마찰철근이 저항하는 힘 <img src="../../assets/d5a0711353e0023dedc475e1d2f0c38e81b9720eb703f42e632dd56126f778f7.gif" alt="A_vf f_y">에 추가되는 힘으로 고려할 수 있다.
+(6)전단면에 순인장력이 작용할 때는 이에 저항하기 위해서 철근을 추가로 두어야 한다. 한편 소요철근량 $`A_{vf}`$를 계산할 때, 전단면에 영구적으로 작용하는 순압축력은 전단마찰철근이 저항하는 힘 <img src="../../assets/d5a0711353e0023dedc475e1d2f0c38e81b9720eb703f42e632dd56126f778f7.gif" alt="A_vf f_y">에 추가되는 힘으로 고려할 수 있다.
 
 (7)전단마찰철근을 전단면에 걸쳐 적절하게 배치하여야 하며, 철근 양쪽에 정착길이를 확보하거나 갈고리 또는 특수한 장치에 용접하여 철근이 설계기준항복강도를 발휘할 수 있도록 양측에 정착시켜야 한다.
 
@@ -762,9 +762,9 @@ $$
 
 #### 4.7.2 최소 철근량 산정 및 배치
 
-(1)휨인장철근과 직각인 수직전단철근의 단면적 <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v">를 <img src="../../assets/9105e8ba3241e7f62e0f5a404916b6b05181260d5cf79a9a0c999316e1a13beb.gif" alt="0.0025b  _{w} s"> 이상으로 하여야 하며, <img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s">를 <img src="../../assets/21441595f5e7a5c383a380e625e20b466b62d24133d3bf2472e1e10505a35676.gif" alt="d/5"> 이하, 또한 300mm 이하로 하여야 한다.
+(1)휨인장철근과 직각인 수직전단철근의 단면적 $`A_v`$를 <img src="../../assets/9105e8ba3241e7f62e0f5a404916b6b05181260d5cf79a9a0c999316e1a13beb.gif" alt="0.0025b  _{w} s"> 이상으로 하여야 하며, $`s`$를 <img src="../../assets/21441595f5e7a5c383a380e625e20b466b62d24133d3bf2472e1e10505a35676.gif" alt="d/5"> 이하, 또한 300mm 이하로 하여야 한다.
 
-(2)휨인장철근과 평행한 수평전단철근의 단면적 <img src="../../assets/5a4fff77590ac35595eac863e884c18d2fb21fa0765342ea1419b917c7c56a3b.gif" alt="A_vh">를 <img src="../../assets/f9e35caf165a2ea2c5d782730a421bbb95cc90b8009b32388d0d59f5a1698808.gif" alt="0.0015b  _{w} s_h"> 이상으로 하여야 하며, <img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h">를 <img src="../../assets/21441595f5e7a5c383a380e625e20b466b62d24133d3bf2472e1e10505a35676.gif" alt="d/5"> 이하, 또한 300mm 이하로 하여야 한다.
+(2)휨인장철근과 평행한 수평전단철근의 단면적 $`A_{vh}`$를 <img src="../../assets/f9e35caf165a2ea2c5d782730a421bbb95cc90b8009b32388d0d59f5a1698808.gif" alt="0.0015b  _{w} s_h"> 이상으로 하여야 하며, $`s_h`$를 <img src="../../assets/21441595f5e7a5c383a380e625e20b466b62d24133d3bf2472e1e10505a35676.gif" alt="d/5"> 이하, 또한 300mm 이하로 하여야 한다.
 
 (3)상기 (1)과 (2)에 의한 최소 철근 대신 KDS 14 20 24를 만족하는 철근을 배치할 수 있다.
 
@@ -772,7 +772,7 @@ $$
 
 #### 4.8.1 설계 일반
 
-(1)4.8의 규정은 전단경간에 대한 깊이의 비 <img src="../../assets/5b793db7a1070f38b22682ef93f005c290a3e313aa2ca5c68e12e327cd353787.gif" alt="a_v /d">가 1.0 이하이고, <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">보다 크지 않은 계수수평인장력 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">를 받는 브래킷과 내민받침의 설계에 적용하여야 한다. 이때 유효깊이 $`d'`$의 크기는 기둥면에서 측정한 값이다.
+(1)4.8의 규정은 전단경간에 대한 깊이의 비 <img src="../../assets/5b793db7a1070f38b22682ef93f005c290a3e313aa2ca5c68e12e327cd353787.gif" alt="a_v /d">가 1.0 이하이고, <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">보다 크지 않은 계수수평인장력 $`N_{uc}`$를 받는 브래킷과 내민받침의 설계에 적용하여야 한다. 이때 유효깊이 $`d'`$의 크기는 기둥면에서 측정한 값이다.
 
 (2)전단경간에 대한 깊이의 비 <img src="../../assets/5b793db7a1070f38b22682ef93f005c290a3e313aa2ca5c68e12e327cd353787.gif" alt="a_v /d">가 2 이하인 경우는 KDS 14 20 24를 이용하여 설계할 수 있다.
 
@@ -780,37 +780,37 @@ $$
 
 #### 4.8.2 설계단면력 및 강도의 계산
 
-(1)받침부 면의 단면은 계수전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">와 계수휨모멘트 <img src="../../assets/34b102558364e5cc1d1e476e99ff238b71712ae4c2215987e46f91bb50008705.gif" alt="[V_u a_v + N_uc (h-d)]"> 및 계수수평인장력 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">를 동시에 견디도록 설계하여야 한다.
+(1)받침부 면의 단면은 계수전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">와 계수휨모멘트 <img src="../../assets/34b102558364e5cc1d1e476e99ff238b71712ae4c2215987e46f91bb50008705.gif" alt="[V_u a_v + N_uc (h-d)]"> 및 계수수평인장력 $`N_{uc}`$를 동시에 견디도록 설계하여야 한다.
 
 (2)4.8에 따른 설계에서 모든 단면력에 대한 강도감소계수 <img src="../../assets/6aa3038cb0f3005f1295033dea5b7e8c91953e208ca809ecf55f869b06a00703.gif" alt="phi">를 전단강도에 대한 강도감소계수 0.75로 취하여야 한다.
 
-(3)전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">에 저항할 전단마찰철근 <img src="../../assets/eb78b58d0d9d7681d90d1486bf537af315e3243183eb5d659d9229df6fdfd152.gif" alt="A_vf">의 설계는 4.6에 따라야 한다.
+(3)전단력 <img src="../../assets/0330e2f4e6b059bfff5639bcb6829ba1bd8361c439dbfae815ba7da2015574f6.gif" alt="V_u">에 저항할 전단마찰철근 $`A_{vf}`$의 설계는 4.6에 따라야 한다.
 
 ① 보통중량콘크리트에 대한 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/1e4238badb77e126ae6749f43f1a90d747d1b67706c068723835174ca3ec5b48.gif" alt="0.2f  _{ck} b  _{w} d">,<img src="../../assets/0bc618dbb7c33047c6a43ffa5ddb726f3d844bb72776cc796c603bec7cd19916.gif" alt="(3.3+0.08f  _{ck`} )b  _{w} d"> 및 <img src="../../assets/5c00a15fc63286ae05a3a66be46f9f12ad6963c94b27622b2ecfa74b59900fcb.gif" alt="11b  _{w} d"> 중 가장 작은 값을 초과할 수 없다.
 
 ② 전경량콘크리트 또는 모래경량콘크리트에 대한 전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V_n">은 <img src="../../assets/e1eaf8076e176587ce912a37e088b613e9c043309159dd0e0bd44840b904e59d.gif" alt="(0.2-0.07a  _{v} /d)"><img src="../../assets/4f468fa816ed9ff1682cbf0dd9e0632609d6b579a2f92acff91bd5d8f64184f4.gif" alt="f  _{ck} b  _{w} d">와 <img src="../../assets/8abb971a85f318b222b4e6d23473026f9d08a23105e6eda148040958946dfc08.gif" alt="(5.6-2.0a  _{v} /d)f  _{ck} b  _{w} d"> 중의 작은 값을 초과할 수 없다.
 
-(4)계수휨모멘트 <img src="../../assets/34b102558364e5cc1d1e476e99ff238b71712ae4c2215987e46f91bb50008705.gif" alt="[V_u a_v + N_uc (h-d)]">에 저항할 철근 <img src="../../assets/44c37cb9c19da414173bf9162185b17e7d47afa2fc2e7ad91c9b16676ef7960a.gif" alt="A_f">는 KDS 14 20 20(4.1, 4.2)에 따라 구하여야 한다.
+(4)계수휨모멘트 <img src="../../assets/34b102558364e5cc1d1e476e99ff238b71712ae4c2215987e46f91bb50008705.gif" alt="[V_u a_v + N_uc (h-d)]">에 저항할 철근 $`A_f`$는 KDS 14 20 20(4.1, 4.2)에 따라 구하여야 한다.
 
-(5)계수인장력 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">에 저항할 철근 <img src="../../assets/c59e7236241b9e0f4ecff37cd1489895f68ca4936c7a987bf881f7780c7c6137.gif" alt="A_n">은  <img src="../../assets/2942eba1ff53448570a33e2e0e840d3a362928994646c27b2c82763489eb8db9.gif" alt=" phi A  _{n} f  _{y}  GEQ N  _{uc}">에 의해 결정하여야 한다. 브래킷 또는 내민받침 위에 놓이는 부재가 인장력을 피하도록 특별한 장치가 마련되어 있지 않는 한 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">를 <img src="../../assets/740b303407802231037ddad8a4520ed1a113e3fd35bc67643b4783fb2ff76057.gif" alt="0.2V_u"> 이상으로 하여야 한다. 이때 인장력 <img src="../../assets/aafdda80afecc6a8e4583dcc74c2201127b477db87ce7caa79fd975d5822bec2.gif" alt="N_uc">는 인장력이 비록 크리프, 건조수축 또는 온도 변화에 기인한 경우라도 활하중으로 간주하여야 한다.
+(5)계수인장력 $`N_{uc}`$에 저항할 철근 $`A_n`$은  <img src="../../assets/2942eba1ff53448570a33e2e0e840d3a362928994646c27b2c82763489eb8db9.gif" alt=" phi A  _{n} f  _{y}  GEQ N  _{uc}">에 의해 결정하여야 한다. 브래킷 또는 내민받침 위에 놓이는 부재가 인장력을 피하도록 특별한 장치가 마련되어 있지 않는 한 $`N_{uc}`$를 <img src="../../assets/740b303407802231037ddad8a4520ed1a113e3fd35bc67643b4783fb2ff76057.gif" alt="0.2V_u"> 이상으로 하여야 한다. 이때 인장력 $`N_{uc}`$는 인장력이 비록 크리프, 건조수축 또는 온도 변화에 기인한 경우라도 활하중으로 간주하여야 한다.
 
-(6)주인장철근의 단면적 <img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">는 (<img src="../../assets/c640a1bc455fa119e42ccefc0890891dcb2639bb263a077130ae62efa1d5ef56.gif" alt="A_f + A_n">)와 <img src="../../assets/440e32c1d3381e66cb93c065db429f3149a26c168541298a1d42468f9bfc70e4.gif" alt="(2A  _{vf} /3+A  _{n})"> 중에서 큰 값 이상이어야 한다.
+(6)주인장철근의 단면적 $`A_s`$는 (<img src="../../assets/c640a1bc455fa119e42ccefc0890891dcb2639bb263a077130ae62efa1d5ef56.gif" alt="A_f + A_n">)와 <img src="../../assets/440e32c1d3381e66cb93c065db429f3149a26c168541298a1d42468f9bfc70e4.gif" alt="(2A  _{vf} /3+A  _{n})"> 중에서 큰 값 이상이어야 한다.
 
 #### 4.8.3 철근 상세
 
-(1)<img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">와 나란한 폐쇄스터럽이나 띠철근의 전체 단면적 <img src="../../assets/04eb93931589d82315952ce376984b1ea4dec5f974827619459a974c9216ef31.gif" alt="A_h">는 <img src="../../assets/1e5e0bbf1d5aa91c3951a54625448af323d7fe51ff4885b7be8b01a349ecd693.gif" alt="0.5(A_s - A_n )"> 이상이어야 하고, <img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">에 인접한 유효깊이의 <img src="../../assets/8b3d531685490d9180207c6677a88563c388482883ec5b7bffb7452e639a48d2.gif" alt="2/3"> 내에 균등하게 배치하여야 한다.
+(1)$`A_s`$와 나란한 폐쇄스터럽이나 띠철근의 전체 단면적 $`A_h`$는 <img src="../../assets/1e5e0bbf1d5aa91c3951a54625448af323d7fe51ff4885b7be8b01a349ecd693.gif" alt="0.5(A_s - A_n )"> 이상이어야 하고, $`A_s`$에 인접한 유효깊이의 <img src="../../assets/8b3d531685490d9180207c6677a88563c388482883ec5b7bffb7452e639a48d2.gif" alt="2/3"> 내에 균등하게 배치하여야 한다.
 
 (2)주인장철근의 철근비 <img src="../../assets/fed16cfd60190ae7a9af16a8eaabbe04a76c7eaa1570313400a5f02dab3bb570.gif" alt=" A_s / bd">를 <img src="../../assets/79ba98967e02da0c795dc7924085c4e1288bd5c7b41d779cd63fcded66a26484.gif" alt="0.04"><img src="../../assets/1e401350f24ea022564287106c1fbf875c6e311a64b18033c0f0ba7f329cf89d.gif" alt="(f_ck / f_y )"> 이상으로 하여야 한다.
 
-(3)브래킷 또는 내민받침의 전면에서 주인장철근 <img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">를 다음 방법 중 한 방법에 의해 정착시켜야 한다.
+(3)브래킷 또는 내민받침의 전면에서 주인장철근 $`A_s`$를 다음 방법 중 한 방법에 의해 정착시켜야 한다.
 
-① 적어도 같은 크기의 횡방향 철근에 구조적으로 용접되어야 하며, 이 용접은 주인장철근 <img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">의 설계기준항복강도를 발휘할 수 있도록 설계되어야 한다.
+① 적어도 같은 크기의 횡방향 철근에 구조적으로 용접되어야 하며, 이 용접은 주인장철근 $`A_s`$의 설계기준항복강도를 발휘할 수 있도록 설계되어야 한다.
 
 ② 주인장철근은 자유단에서 수평으로 구부려 지지부재에 정착되도록 하여야 한다.
 
 ③ 그 밖에 확실한 정착 방법을 사용하여야 한다.
 
-(4)브래킷 또는 내민받침 위에서 하중이 작용하는 지압면은 주인장철근 <img src="../../assets/a12b916fa05a2c2105a7ea6a8214e26733da19b8ea08d8be81fa565904c10abd.gif" alt="A_s">의 직선 부분보다 나와 있지 않아야 하며, 또 횡방향 정착철근을 사용하는 경우는 이 철근의 내측면보다 나와 있지 않아야 한다.
+(4)브래킷 또는 내민받침 위에서 하중이 작용하는 지압면은 주인장철근 $`A_s`$의 직선 부분보다 나와 있지 않아야 하며, 또 횡방향 정착철근을 사용하는 경우는 이 철근의 내측면보다 나와 있지 않아야 한다.
 
 ### 4.9 벽체에 대한 전단 설계
 
@@ -850,7 +850,7 @@ $$
 V_s = \frac{A_{vh} f_y d}{s_h} \tag{4.9-3}
 $$
 
-여기서, <img src="../../assets/5a4fff77590ac35595eac863e884c18d2fb21fa0765342ea1419b917c7c56a3b.gif" alt="A_vh">는 <img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h"> 거리 내의 수평전단철근의 단면적이며, $`d'`$는 4.9.1(3)에 따라야 한다. 그리고 수직전단철근을 4.9.3(4)에 따라 배치하여야 한다.
+여기서, $`A_{vh}`$는 $`s_h`$ 거리 내의 수평전단철근의 단면적이며, $`d'`$는 4.9.1(3)에 따라야 한다. 그리고 수직전단철근을 4.9.3(4)에 따라 배치하여야 한다.
 
 #### 4.9.3 최소 철근량 및 배치
 
@@ -858,7 +858,7 @@ $$
 
 (2)콘크리트의 전체 수직단면적에 대한 수평전단철근 단면적의 비 <img src="../../assets/fe8a9a31acfc416045879a121c8ec3bd9d719d57db27102f7962c3a67516d9c8.gif" alt="rho_h">는 전단철근의 설계기준항복강도가 400MPa 이하인 경우 0.0025 이상, 400MPa 초과인 경우 0.0025×400/$`f_{\bar{u}}`$ 이상으로 하여야 한다. 다만, 이 단면적비의 계산에서 $`f_{\bar{u}}`$는 500MPa를 초과할 수 없다.
 
-(3)수평전단철근의 간격 <img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h">는 <img src="../../assets/eef6765ffe17cb3bf180392426d72b3b311015ebedecec3a8b3f9596277a9cb9.gif" alt="l_w /5"> 이하, <img src="../../assets/8b66271ff4c8f4eafcb3f75cf5598484eb7eef91ade1b0ed8a9eb7334a96871c.gif" alt="3h"> 이하, 또한 450mm 이하로 하여야 한다. 다만, 벽체의 단부 또는 접합부에서 수평전단철근의 후크정착 또는 기계적 정착을 사용하는 경우, 간격 <img src="../../assets/e4b66914bca077d8b8e62e20c00616d97d4eba6b928580e571ade7f151a69ec4.gif" alt="s_h">는 <img src="../../assets/ac1b6b320616990d1245919e56f347da1c376d3219e1f784230d3b0ce5554427.gif" alt="l_w ">/3 이하, 3$`\hbar`$ 이하 또한 450mm 이하로 하여야 한다. 어떤 경우에도 수평전단철근의 간격은 $`\hbar`$보다 작을 필요는 없다.
+(3)수평전단철근의 간격 $`s_h`$는 <img src="../../assets/eef6765ffe17cb3bf180392426d72b3b311015ebedecec3a8b3f9596277a9cb9.gif" alt="l_w /5"> 이하, <img src="../../assets/8b66271ff4c8f4eafcb3f75cf5598484eb7eef91ade1b0ed8a9eb7334a96871c.gif" alt="3h"> 이하, 또한 450mm 이하로 하여야 한다. 다만, 벽체의 단부 또는 접합부에서 수평전단철근의 후크정착 또는 기계적 정착을 사용하는 경우, 간격 $`s_h`$는 <img src="../../assets/ac1b6b320616990d1245919e56f347da1c376d3219e1f784230d3b0ce5554427.gif" alt="l_w ">/3 이하, 3$`\hbar`$ 이하 또한 450mm 이하로 하여야 한다. 어떤 경우에도 수평전단철근의 간격은 $`\hbar`$보다 작을 필요는 없다.
 
 (4)콘크리트의 전체 수평단면적에 대한 수직전단철근 단면적의 비 <img src="../../assets/f98133900ed6fe35a399a3bc2716607bd55e1ef92123b0b2069c5a2e34f70e13.gif" alt="rho_l">은 식 (4.9-4)의 값 이상, 또한 <img src="../../assets/72c5666c66d743765d8f52ef23fccef18ce1d5e857ae7f2ccfa28b6996400dd7.gif" alt="rho   _{h,min}"> 이상으로 하여야 한다.
 
@@ -884,7 +884,7 @@ $$
 
 (2)슬래브 또는 기초판이 폭이 넓은 보와 같이 휨거동을 할 때, 설계위험단면은 전체 폭으로 이루어진 단면으로 하고 4.1에서 4.3까지의 규정에 따라 설계하여야 한다.
 
-(3)슬래브 또는 기초판이 2방향으로 휨거동을 할 때, 슬래브 또는 기초판은 4.11.2에서 4.11.7까지 규정에 따라 설계하여야 한다. 이때 위험단면의 둘레길이 <img src="../../assets/6997b7b8a7dbb55d5951362f8186a70641d7db71ffa08bada71bb471f0d4bfb6.gif" alt="b  _{o}">는 최소로 되어야 하나 집중하중, 반력구역, 기둥, 기둥머리 또는 지판 등의 경계로부터 <img src="../../assets/0e5ac6d2f83c4ae2c92219d6849d8e523d4d8bbb7e2a726bb1516c618b00692c.gif" alt="d/2">보다 가까이 위치시킬 필요는 없다.
+(3)슬래브 또는 기초판이 2방향으로 휨거동을 할 때, 슬래브 또는 기초판은 4.11.2에서 4.11.7까지 규정에 따라 설계하여야 한다. 이때 위험단면의 둘레길이 $`b_o`$는 최소로 되어야 하나 집중하중, 반력구역, 기둥, 기둥머리 또는 지판 등의 경계로부터 <img src="../../assets/0e5ac6d2f83c4ae2c92219d6849d8e523d4d8bbb7e2a726bb1516c618b00692c.gif" alt="d/2">보다 가까이 위치시킬 필요는 없다.
 
 (4)(3)의 경우 사각형 형태의 기둥, 집중하중 또는 반력구역에 대한 전단위험단면은 네 변에 나란한 직선으로 정의할 수 있다.
 
@@ -902,7 +902,7 @@ $$
 v_c = \lambda k_s k_{bo} f_{te} \cot \psi (c_u / d) \tag{4.11-2}
 $$
 
-여기서, <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="v  _{c}">는 콘크리트 재료의 공칭전단응력강도, <img src="../../assets/6997b7b8a7dbb55d5951362f8186a70641d7db71ffa08bada71bb471f0d4bfb6.gif" alt="b  _{o}">는 4.11.1(3)에서 정의되는 위험단면의 둘레길이, <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda ">는 경량콘크리트계수, <img src="../../assets/ed96f199f9c2b343153349f9ef2c01ff931541e909215e514bb0dd2deef644fb.gif" alt="k  _{s}">는 슬래브의 두께계수, 그리고 <img src="../../assets/9797c71dff687002bfe22142f91b96d0875d7f7cc06c40c2e3bd3b68eee72778.gif" alt="k  _{bo}">는 위험단면 둘레길이의 영향계수, <img src="../../assets/10eebe7ace748f99ca4fd04cbe157ba1e229644c040e21690f59d03d256d0220.gif" alt="f  _{te}">는 압축대 콘크리트의 인장강도, <img src="../../assets/c7b27f9c9f97156d57404f24b51bffaf20849a2a63ee76bc535c60595a5ef123.gif" alt="psi ">는 슬래브 휨 압축대의 균열각도, <img src="../../assets/55aef56b9e6e0efe9d50fd650a4043fdfb1b62c26c3217e3b76b41490766b27f.gif" alt="c  _{u}">는 압축철근의 영향을 무시하고 계산된 슬래브 위험단면 압축대 깊이의 평균값, 그리고 <img src="../../assets/b0ca6f7664b2bd6f06934a02e1117bfa8cf41c3d335988af24e9058a933d07c9.gif" alt="f  _{cc}">는 위험단면의 압축대에 작용하는 평균 압축응력이다.
+여기서, <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="v  _{c}">는 콘크리트 재료의 공칭전단응력강도, $`b_o`$는 4.11.1(3)에서 정의되는 위험단면의 둘레길이, <img src="../../assets/fbb781e58b27ca244f177b30ec36989fa46b15ff5fd9c4940964a40ca1678335.gif" alt="lambda ">는 경량콘크리트계수, <img src="../../assets/ed96f199f9c2b343153349f9ef2c01ff931541e909215e514bb0dd2deef644fb.gif" alt="k  _{s}">는 슬래브의 두께계수, 그리고 <img src="../../assets/9797c71dff687002bfe22142f91b96d0875d7f7cc06c40c2e3bd3b68eee72778.gif" alt="k  _{bo}">는 위험단면 둘레길이의 영향계수, <img src="../../assets/10eebe7ace748f99ca4fd04cbe157ba1e229644c040e21690f59d03d256d0220.gif" alt="f  _{te}">는 압축대 콘크리트의 인장강도, <img src="../../assets/c7b27f9c9f97156d57404f24b51bffaf20849a2a63ee76bc535c60595a5ef123.gif" alt="psi ">는 슬래브 휨 압축대의 균열각도, $`c_u`$는 압축철근의 영향을 무시하고 계산된 슬래브 위험단면 압축대 깊이의 평균값, 그리고 $`f_{cc}`$는 위험단면의 압축대에 작용하는 평균 압축응력이다.
 
 $$
 k_s = (300 / d)^{0.25} \le 1.1 \tag{4.11-3}
@@ -936,7 +936,7 @@ $$
 V_c = v_c b_o d + V_p \tag{4.11-9}
 $$
 
-여기서, <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="b_0">는 4.11.1(3)에서 정의되는 위험단면의 둘레길이, <img src="../../assets/08556ebd1c1a27cf46adb60d20072d340b5acfd52269737b408fc619868702ae.gif" alt="V_p">는 위험단면에서 모든 유효프리스트레스 힘의 수직성분이다. <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="v  _{c}">는 식 (4.11-2)에서 계산한다. 이때 <img src="../../assets/55aef56b9e6e0efe9d50fd650a4043fdfb1b62c26c3217e3b76b41490766b27f.gif" alt="{c} _{u}">는 슬래브의 위험단면 압축대 깊이의 평균값으로서, 압축철근의 영향을 무시하고 위험단면에 작용하는 프리스트레스 압축력의 영향을 고려하여 단면해석을 통하여 계산한다.
+여기서, <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="b_0">는 4.11.1(3)에서 정의되는 위험단면의 둘레길이, <img src="../../assets/08556ebd1c1a27cf46adb60d20072d340b5acfd52269737b408fc619868702ae.gif" alt="V_p">는 위험단면에서 모든 유효프리스트레스 힘의 수직성분이다. <img src="../../assets/c7d89a882993799da7644c601a829ce299d4ddd9a79df768d5fa503b72a02ed2.gif" alt="v  _{c}">는 식 (4.11-2)에서 계산한다. 이때 $`c_u`$는 슬래브의 위험단면 압축대 깊이의 평균값으로서, 압축철근의 영향을 무시하고 위험단면에 작용하는 프리스트레스 압축력의 영향을 고려하여 단면해석을 통하여 계산한다.
 
 (4)다음 ①, ②, ③을 만족하는 경우 전단강도는 식 (4.11-9)에 따라 구할 수 있다. 그렇지 않은 경우는 상기 (2)의 규정을 적용하여야 한다.
 
@@ -960,7 +960,7 @@ $$
 V_s = \frac{A_v f_s d}{s} \tag{4.11-10}
 $$
 
-여기서, <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v">는 전단위험단면에 따라 배치된 모든 전단철근의 단면적이다. <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f  _{s}">는 뚫림전단파괴시 전단철근에 작용하는 응력으로서 <img src="../../assets/7c3ad3debae8d1d671cd01a7762245243c5396bbf9a45d342542e868010126a6.gif" alt="f  _{s} =0.5f  _{yt}">로 정의하며, <img src="../../assets/e717e8de966b1beeef83267f51384a41946bdb812b368e89af024d612278d362.gif" alt="f  _{yt}">는 400MPa를 초과할 수 없다.
+여기서, $`A_v`$는 전단위험단면에 따라 배치된 모든 전단철근의 단면적이다. <img src="../../assets/e62c9087607dbdd89640bf082b66c451c77136cfe2c67d51bf7df4cb6ab80c7b.gif" alt="f  _{s}">는 뚫림전단파괴시 전단철근에 작용하는 응력으로서 <img src="../../assets/7c3ad3debae8d1d671cd01a7762245243c5396bbf9a45d342542e868010126a6.gif" alt="f  _{s} =0.5f  _{yt}">로 정의하며, <img src="../../assets/e717e8de966b1beeef83267f51384a41946bdb812b368e89af024d612278d362.gif" alt="f  _{yt}">는 400MPa를 초과할 수 없다.
 
 (3)공칭전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V  _{n}">은 <img src="../../assets/9fd54e8f3dcf43afc83bf07bf5b8035fbc1896528cf8dab0129d154e5655a83d.gif" alt="0.58f  _{ck} b  _{o} c  _{u}"> 이하이어야 한다. 여기서, <img src="../../assets/7a81e669bfe8e30977d6db10f568569d59f6591145226d7d1419e2de2377c627.gif" alt="b_0">은 4.11.1(3)에서 정의된 위험단면의 둘레길이이다.
 
@@ -1014,7 +1014,7 @@ $$
 
 (1)확대머리 전단스터드는 슬래브 또는 기초판의 부재 면에 수직으로 배치하여 전단보강용으로 사용할 수 있으며, 다음 (2)에서 (4)의 규정을 만족하여야 한다. 부속철물을 포함하여 전단스터드의 총 높이는 부재 두께에서 상하 콘크리트 피복 두께와 주철근의 직경의 절반을 뺀 값보다 작지 않아야 한다.
 
-(2)4.11.1(3)에서 정의된 위험단면에 대하여 공칭전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V  _{n}">는 4.11.3(2)와 (3)에 따라 계산하여야 한다. 식 (4.11-10)에서 <img src="../../assets/18129d8297b85f3968a5dbc8d142caef25ec3ed9174981769d883ac41ccf1e22.gif" alt="A_v">는 기둥면의 둘레방향을 따라 배치되는 전단스터드의 한 열 내부의 전단스터드 총 단면적이며, <img src="../../assets/4e6e8f94c8f5175d7519b30029ee295204fde0b3445f6eeaf237abf60bf61497.gif" alt="s">는 기둥면의 둘레방향을 따라 배치되는 전단스터드 각 열간 간격이다.
+(2)4.11.1(3)에서 정의된 위험단면에 대하여 공칭전단강도 <img src="../../assets/f1b1c8a0071e03f4616952b6f0f1f3775f5035535506d0048055a1694d96b58e.gif" alt="V  _{n}">는 4.11.3(2)와 (3)에 따라 계산하여야 한다. 식 (4.11-10)에서 $`A_v`$는 기둥면의 둘레방향을 따라 배치되는 전단스터드의 한 열 내부의 전단스터드 총 단면적이며, <img src="../../assets/4e6e8f94c8f5175d7519b30029ee295204fde0b3445f6eeaf237abf60bf61497.gif" alt="s">는 기둥면의 둘레방향을 따라 배치되는 전단스터드 각 열간 간격이다.
 
 (3)전단스터드의 첫 번째 열과 기둥면의 간격은 <img src="../../assets/0e5ac6d2f83c4ae2c92219d6849d8e523d4d8bbb7e2a726bb1516c618b00692c.gif" alt="d/2"> 이하이어야 한다. 전단스터드 열 사이의 간격은 기둥의 각 면에서 직교방향으로 측정하며, 그 거리가 일정하여야 한다. 프리스트레스트콘크리트 슬래브와 기초판은 4.11.2(3)과 (4)를 만족하는 경우, 전단스터드 각 열에서 스터드 간의 간격은 <img src="../../assets/f349056aeeade158fcb7f116499f4c6d7614d3bd3138ea60d23addb501aa9c9f.gif" alt="0.75d">를 초과할 수 없다. 그 외 모든 슬래브와 기초판에서는 스터드 간 간격이 <img src="../../assets/f3acc4fbacaac65429e172ea73a054441633a49cdd7a617ac38eb05c8dbb9a7c.gif" alt="0.5`d"> 이하이어야 한다.
 

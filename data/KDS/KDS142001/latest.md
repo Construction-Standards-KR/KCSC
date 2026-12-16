@@ -728,7 +728,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ### 1.5 기호의 정의
 
-·<img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A  _{c}"> : 부재의 단면적, mm2
+·$`A_c`$ : 부재의 단면적, mm2
 
 ·<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="E  _{c}"> : 콘크리트의 탄성계수, MPa
 
@@ -752,7 +752,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·<img src="../../assets/aec2e94a89717063d9feebadbe4e7d478b32aee1017845e072edddc006a98ae3.gif" alt="RH"> : 외기의 상대습도, %
 
-·<img src="../../assets/5f4794d04b805d030232a38112bd28069df0149dc906c3b3b5fdc88c67f133d1.gif" alt="s"> : 표준편차, MPa
+·$`s`$ : 표준편차, MPa
 
 ·<img src="../../assets/1eeb5ad06a9b1685adeadd2b8823d85535f8ce6e16d517ff1e78519efddffaf4.gif" alt="t~"> : 콘크리트의 재령, 일(day)
 
@@ -764,7 +764,7 @@ captured_blocks_sha256: "530ed26b17c0cc6b05eca2af878826d6962fc07238bb23bf64cc3a1
 
 ·<img src="../../assets/da8e0384a1ec18ec42d2cbc73289beacbf50add63c32e9af24c236abf73cec2e.gif" alt="T  ">  : 외기 또는 양생온도, ℃
 
-·<img src="../../assets/0dedd32b7751a4d2f46ac5e10a5cbaf39cbf424f706c42c772e9c526743bb47c.gif" alt="u"> : 단면적 <img src="../../assets/8329795eafdffd4cd496aec0fab6de4908c18ff4327faf2881ca629329f67248.gif" alt="A_c  ">의 둘레 중에서 수분이 외기로 확산되는 둘레길이, mm
+·<img src="../../assets/0dedd32b7751a4d2f46ac5e10a5cbaf39cbf424f706c42c772e9c526743bb47c.gif" alt="u"> : 단면적 $`A_c`$의 둘레 중에서 수분이 외기로 확산되는 둘레길이, mm
 
 ·<img src="../../assets/877bf2cbab4a841bab80afa02efc870d4eb686eddae9abdbf8320a563cbc8c5a.gif" alt="beta (f _{cm} )"> : 콘크리트 강도가 크리프에 미치는 영향함수, 식 (3.1-5) 참조
 
