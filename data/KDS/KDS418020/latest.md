@@ -98,9 +98,9 @@ $`B`$   : 유리판 단면의 폭
 
 $`b`$   : 유리판의 너비
 
-<img src="../../assets/d530cea18b26f14e30994c968bb858bab5e777d6107be57514d962e1d58f1e06.gif" alt="KCSC image">   : 최소 실란트 접착너비
+$`b_i`$   : 최소 실란트 접착너비
 
-<img src="../../assets/12d0ae145d859b2ed034b0b2966205e2528daef8756199cfd5eca79ff4d15eff.gif" alt="KCSC image">   : 백킹바와 접합된 복층유리의 실란트 최소너비
+$`C_f`$   : 백킹바와 접합된 복층유리의 실란트 최소너비
 
 $`E`$   : 유리판의 탄성계수
 
@@ -110,9 +110,9 @@ $`G_i`$  : 접합유리 및 복층유리에서 중간막 재료의 전단탄성�
 
 $`I`$    : 단면2차모멘트
 
-<img src="../../assets/df05c68a6e247d9ae52819fc74b7bd122343e9cd8f18f48ce04be20898bdaf7b.gif" alt="KCSC image">, <img src="../../assets/ac0f0eb4bd65e81b6703d04ce9e98d9bdfb083dfea01a37136db1b5574ff7087.gif" alt="KCSC image"> : 접합유리 또는 복층유리에서 각 유리판의 단면2차모멘트
+$`I_1`$, $`I_2`$ : 접합유리 또는 복층유리에서 각 유리판의 단면2차모멘트
 
-<img src="../../assets/2ee6e8c4220da365d7059b2af7eb5d279980d9458c9a999105803f9bc146443a.gif" alt="KCSC image">  : 접합유리에서 등가 단면2차모멘트
+$`I_{eq}`$  : 접합유리에서 등가 단면2차모멘트
 
 <img src="../../assets/6f4a4717f60365155748815ad0d6182a1c092f8415689f34687dc33c129084d6.gif" alt="KCSC image"> : 접합유리에서 검토할 유리판의 하중분담계수
 

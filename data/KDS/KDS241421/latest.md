@@ -1714,7 +1714,7 @@ $`d_c`$는 원형 단면의 횡구속 철근 외측표면을 기준으로 한 �
 
 <img src="../../assets/8075dcc2d88e584e1b06791fe7fb6ddfbf2065efeb80a144c376fe0928aa5cf4.gif" alt="KCSC image">는 사각형 횡구속 띠철근 외측표면을 기준으로 한 콘크리트 심부의 단면 치수 중에서 큰 값(mm),
 
-<img src="../../assets/f80b1823f1441acb7ef3c0582cb544a9b77533a4f05bad120926e467a1e815cf.gif" alt="KCSC image">는 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격(mm)으로, 식 (3.1-46b)에는 단면 둘레의 변을 따라 존재하는 모든 <img src="../../assets/d530cea18b26f14e30994c968bb858bab5e777d6107be57514d962e1d58f1e06.gif" alt="KCSC image">를 계산에 포함한다(그림 3.1-4 참조).
+<img src="../../assets/f80b1823f1441acb7ef3c0582cb544a9b77533a4f05bad120926e467a1e815cf.gif" alt="KCSC image">는 후프띠철근의 모서리나 보강띠철근의 갈고리로 구속된 축방향 철근 사이의 중심 간격(mm)으로, 식 (3.1-46b)에는 단면 둘레의 변을 따라 존재하는 모든 $`b_i`$를 계산에 포함한다(그림 3.1-4 참조).
 
 <img src="../../assets/f12e6a53cb90356b20e63b0209891ac0a09e23360f00dedf636d4d537989e7e2.gif" alt="KCSC image">
 
