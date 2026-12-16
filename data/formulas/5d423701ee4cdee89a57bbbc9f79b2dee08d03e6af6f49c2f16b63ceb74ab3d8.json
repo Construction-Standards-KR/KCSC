@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_n = 0.60 F_y d_c t_w \\left(1 + \\frac{3b_{cf}t_{cf}^2}{d_b d_c t_w}\\right) \\left(1.9 - \\frac{1.2P_r}{P_c}\\right)"
+}

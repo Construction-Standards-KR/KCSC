@@ -5424,11 +5424,15 @@ A.3.2로 구한 국부좌굴강도와 A.3.3으로 구한 횡비틀림좌굴강�
 
 ● 내측 지점 반력과 부재 단부로부터 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image">보다 먼 거리 떨어진 위치에서 집중하중을 받는 경우
 
-<img src="../../assets/57c0e059a2ef1a96c6d237ef5e1d93f3320aecd39e4aede84186653d9784a1f1.gif" alt="KCSC image">                   (B.5.2-2)
+$$
+R_n = (5k + N)F_{yw}t_w \tag{B.5.2-2}
+$$
 
 ● 그 밖의 경우
 
-<img src="../../assets/5c26e88868e9784269ac05e6d860e99e0eee63f8751a690d38fcba30d79933de.gif" alt="KCSC image">                  (B.5.2-3)
+$$
+R_n = (2.5k + N)F_{yw}t_w \tag{B.5.2-3}
+$$
 
 여기서,  <img src="../../assets/38bbec7f84a5cf8e162c7146d08c2f1cd46e6a9ecc71cdbd6692a9d2f9b84cae.gif" alt="KCSC image"> : 지압에 대한 강도저항계수
 

@@ -662,7 +662,9 @@ $$
 
 (1) 플랜지에 수직으로 용접된 판에 작용된 인장력에 의해 국부휨을 받는 플랜지의 설계강도 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)은 다음과 같이 산정한다.
 
-<img src="../../assets/4cca0da5a3ec12ef199d1eb6160043266147a8e78d060e846f12d696fe4df204.gif" alt="KCSC image">                      (4.1-27)
+$$
+R_n = 6.25t_f^2 F_{yf} \tag{4.1-27}
+$$
 
 여기서, <img src="../../assets/d31bb3f6d9f5f1056238eaf24d776c527e8f0d352217e331419f346f4af266c4.gif" alt="KCSC image"> :  플랜지의 항복강도 (MPa)
 
@@ -682,11 +684,15 @@ $$
 
 ① 인장 또는 압축 집중하중의 작용점에서 재단까지의 거리가 부재깊이 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image">를 초과할 경우
 
-<img src="../../assets/57c0e059a2ef1a96c6d237ef5e1d93f3320aecd39e4aede84186653d9784a1f1.gif" alt="KCSC image">                    (4.1-28)
+$$
+R_n = (5k + N)F_{yw}t_w \tag{4.1-28}
+$$
 
 ② 상기의 집중하중의 작용점에서 재단까지의 거리가 부재깊이 <img src="../../assets/004f7f41b0d7953f093dff7025bd07aaced3255e0d0ed602ed33a4d32f4cb4b6.gif" alt="KCSC image"> 이하일 경우
 
-<img src="../../assets/5c26e88868e9784269ac05e6d860e99e0eee63f8751a690d38fcba30d79933de.gif" alt="KCSC image">                   (4.1-29)
+$$
+R_n = (2.5k + N)F_{yw}t_w \tag{4.1-29}
+$$
 
 여기서,    <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 플랜지의 바깥쪽 면으로부터 웨브 필릿선단까지의 거리 (mm)
 
@@ -708,17 +714,23 @@ $$
 
 ① 집중하중이 재단에서 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image"> 이상 떨어진 지점에 작용할 때
 
-<img src="../../assets/b5e628397ade1af7720084863111cfe682415b8268d1101fa88a11351a50addb.gif" alt="KCSC image">          (4.1-30)
+$$
+R_n = 0.80t_w^2\left[1+3\left(\frac{N}{d}\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{4.1-30}
+$$
 
 ② 집중하중이 재단에서 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image"> 미만 떨어진 지점에 작용할 때
 
 가. <img src="../../assets/a73e5839426d1caf7e53f74e6843b0262c9dc7279bae2280cda83d0134863d46.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/9134cc0e67d1f22a7a29043ee73560052bd779f8fd07b611e9193801c0e0d3a9.gif" alt="KCSC image">             (4.1-31)
+$$
+R_n = 0.40t_w^2\left[1+3\left(\frac{N}{d}\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{4.1-31}
+$$
 
 나. <img src="../../assets/7ab24d5611df5b204aec13ff26274582875b2cf1bea67149c18101c9fbdb0650.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/b2ea31647668d688d612b3c29e07f1704c648512ab388c9bc37e02142710bd71.gif" alt="KCSC image">           (4.1-32)
+$$
+R_n = 0.40t_w^2\left[1+\left(\frac{4N}{d}-0.2\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{4.1-32}
+$$
 
 여기서,  <img src="../../assets/ef42e28fcc1f5901048e7a97ab7d4a8fbe4c62556a767546d44cb6f507a90b3f.gif" alt="KCSC image">  : 플랜지 두께 (mm)
 
@@ -734,7 +746,9 @@ $$
 
 가. <img src="../../assets/e852357eaad4c45211d19a00cc673c0476772dc124da0bbd9d18475c2bb97720.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/58684d1343bf11f67d6c87090112625096d4576147f97c1bcf28e9355226d914.gif" alt="KCSC image">                      (4.1-33)
+$$
+R_n = \frac{C_r t_w^3 t_f}{h^2}\left[1+0.4\left(\frac{h/t_w}{l/b_f}\right)^3\right] \tag{4.1-33}
+$$
 
 나. <img src="../../assets/3abd66aa12356248e62f7f4cf669b7aa94e02cf343dbdfe0f98208fe2f69ca5a.gif" alt="KCSC image">일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
 
@@ -744,7 +758,9 @@ $$
 
 가. <img src="../../assets/3e81c78be4b6687e909850b048fb79a4ed8a18f858e90b29aaa19fc8cb8c963b.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/7cb22c9d9c2364948e9d3d18b6c2b22f74f2eb1bfa4f600d8b6cb89ecdbf74c6.gif" alt="KCSC image">                         (4.1-34)
+$$
+R_n = \frac{C_r t_w^3 t_f}{h^2}\left[0.4\left(\frac{h/t_w}{l/b_f}\right)^3\right] \tag{4.1-34}
+$$
 
 나. <img src="../../assets/591e400325e06390266577bd768323e8c8deaaf5c9ceb302db3b8359664f58f8.gif" alt="KCSC image">일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
 
@@ -774,7 +790,9 @@ $$
 
 (2) 웨브 압축좌굴 한계상태에 대한 설계강도 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)은 다음에 의해 산정한다.
 
-<img src="../../assets/7a1fca08e2f6ce29ee675bbd23bf4c545e056939b7b2d87ef17973fa64f8192f.gif" alt="KCSC image">                    (4.1-35)
+$$
+R_n = \frac{24 t_w^3 \sqrt{EF_{yw}}}{h} \tag{4.1-35}
+$$
 
 (3) 부재 단부로부터 한 쌍의 집중하중에 저항하는 거리가 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image">보다 작을 경우, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">의 50%를 저감한다.
 
@@ -790,21 +808,29 @@ $$
 
 가. <img src="../../assets/82e5e3d996d166661c3c0c790c6418ea9861e1d40c272294f71403e76ade4731.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/55f7d038c99b1ba018f65c10e3ef0fb19f650e332fa278ebd8a2f636a8ec2582.gif" alt="KCSC image">                      (4.1-36)
+$$
+R_n = 0.60 F_y d_c t_w \tag{4.1-36}
+$$
 
 나. <img src="../../assets/ac52f0fb5a27f0ab9cccb1ed110d769f4402925e8cb2c37beaf3ea9ea7b3db46.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/b9e17a28144c55993dfa749167b4ac92520ce5a13ceea6d457a8d9d80475d1ad.gif" alt="KCSC image">                 (4.1-37)
+$$
+R_n = 0.60 F_y d_c t_w \left(1.4 - \frac{P_r}{P_c}\right) \tag{4.1-37}
+$$
 
 ②  골조 안정성에 대한 소성 패널존 변형을 포함하는 것이 해석에 고려될 때
 
 가. <img src="../../assets/89cdf7ef61eafcec38968fcbd599c09ca2d219bdc73dbf14176a88ac70f48c84.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/1d1b2a9332e8686361a3d14a19f9219485bfd93777b929c29002293ce443bb46.gif" alt="KCSC image">                (4.1-38)
+$$
+R_n = 0.60 F_y d_c t_w \left(1 + \frac{3 b_{cf} t_{cf}^2}{d_b d_c t_w}\right) \tag{4.1-38}
+$$
 
 나. <img src="../../assets/e9804e605ebec6da4abcef692cdf49f9e57a5ee61db07f7fb9d117d56ddccf89.gif" alt="KCSC image">일 때,
 
-<img src="../../assets/5d423701ee4cdee89a57bbbc9f79b2dee08d03e6af6f49c2f16b63ceb74ab3d8.gif" alt="KCSC image">           (4.1-39)
+$$
+R_n = 0.60 F_y d_c t_w \left(1 + \frac{3b_{cf}t_{cf}^2}{d_b d_c t_w}\right) \left(1.9 - \frac{1.2P_r}{P_c}\right) \tag{4.1-39}
+$$
 
 식 (4.1-36), 식 (4.1-37), 식 (4.1-38) 및 식 (4.1-39)는 다음의 정의를 따른다.
 
@@ -876,7 +902,9 @@ $$
 
 (1) 집중하중이 강관축에 직각으로 분포할 때, 국부항복 한계상태에 관한 설계강도 <img src="../../assets/5be26fb22a8d103707c5464260cac799243e9984b1180ccc619647d86783cb7c.gif" alt="KCSC image">(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)은 다음과 같이 산정한다.
 
-<img src="../../assets/82d046200f583c69ad09ec270fe1dbdce78525d63e030dd44c3b23500aa0dd61.gif" alt="KCSC image">              (4.2-1)
+$$
+\phi R_n = F_y t^2 [5.5 / (1 - 0.81 B_p / D)] Q_f \tag{4.2-1}
+$$
 
 여기서,<img src="../../assets/e090cad845ebca48c23118c312c9ee502794e4454e056a8233d3c768e7bf0fa2.gif" alt="KCSC image">는 식 (4.2-13)에 따른다.
 
@@ -898,11 +926,15 @@ $$
 
 가. 하중이 전달된 판내의 비균일 하중분포에 의한 판재의 국부항복 한계상태(<img src="../../assets/460c247cde6ade70b8e67fc04e6d41ab64547a028fbdcdcc75fd031371dce049.gif" alt="KCSC image">)
 
-<img src="../../assets/170069d2970b25ddbb28cc8232d9705a0a8599716af3fbed9b712815d6391c4a.gif" alt="KCSC image">              (4.2-2)
+$$
+R_n = [10 F_y t / (B/t)] B_p \le F_{yp} t_p B_p \tag{4.2-2}
+$$
 
 나. 전단항복(뚫림)의 한계상태(<img src="../../assets/460c247cde6ade70b8e67fc04e6d41ab64547a028fbdcdcc75fd031371dce049.gif" alt="KCSC image">)
 
-<img src="../../assets/5335acc93dd2998f45a8866277afc8ba590ea6c87a17da4ef65ba7163ab6cfa2.gif" alt="KCSC image">                   (4.2-3)
+$$
+R_n = 0.6 F_y t [2t_p + 2B_{ep}] \tag{4.2-3}
+$$
 
 여기서, <img src="../../assets/acd64139cf52a38d72fd15b6797a3e28fc311ef107d85379e41b653ce16757e6.gif" alt="KCSC image">
 
@@ -914,25 +946,33 @@ $$
 
 (가) 측벽 국부항복의 한계상태(<img src="../../assets/291320c9d6224f1f3ff00c00edacda0cb72f2d24ccbb647a706862fa319d606c.gif" alt="KCSC image">)
 
-<img src="../../assets/38f80aff72616c791185152da516443a2256478c66da3088c0d2e5919c8a5b47.gif" alt="KCSC image">                     (4.2-4)
+$$
+R_n = 2 F_y t [5k + N] \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image"> : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
 
 (나) T형 접합에서 측벽의 국부크리플링의 한계상태(<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
 
-<img src="../../assets/26357a6e79b04d5efea2d9bfe6c11ed7857e1819ebd55232c0be89ee28496561.gif" alt="KCSC image">            (4.2-5)
+$$
+R_n = 1.6 t^2 [1 + 3N / (H - 3t)] (E F_y)^{0.5} Q_f \tag{4.2-5}
+$$
 
 여기서, <img src="../../assets/e090cad845ebca48c23118c312c9ee502794e4454e056a8233d3c768e7bf0fa2.gif" alt="KCSC image">는 식 (4.2-22)에 따른다.
 
 (다) X형 접합에서 측벽의 국부좌굴의 한계상태(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)
 
-<img src="../../assets/4740bc7d92032bb904237dbd45a40b3b2dd30279b9e96183fe5e47d195f83d4c.gif" alt="KCSC image">                       (4.2-6)
+$$
+R_n = [48 t^3 / (H - 3t)] (E F_y)^{0.5} Q_f \tag{4.2-6}
+$$
 
 여기서, <img src="../../assets/e090cad845ebca48c23118c312c9ee502794e4454e056a8233d3c768e7bf0fa2.gif" alt="KCSC image">는 식 (4.2-22)에 따른다.
 
 (3) 강관과 직교하는 판과의 접합에서 강관 벽의 연성으로 인하여 용접선에서 하중전달이 불균등해지는 현상을 용접설계에서 고려해야 한다. 이에 대한 방법은 각형강관에 대한 홈용접이나 필릿용접의 유효길이 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 다음과 같이 제한하여 충족시킬 수 있다.
 
-<img src="../../assets/1ede7197907304f9e17bf85f950aab1a2e91063f731add7eb6a2c95680dce2db.gif" alt="KCSC image">           (4.2-7)
+$$
+L_e = 2 [10 / (B/t)] [(F_y t) / (F_{yp} t_p)] B_p \le 2B_p \tag{4.2-7}
+$$
 
 여기서, <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">: 직교하는 판 양측의 용접에 대한 총 용접유효길이 (mm) 식 (4.2-7) 대신 다른 합리적인 방법에 의하여 구할 수 있다.
 
@@ -944,7 +984,9 @@ $$
 
 추가적인 제한요건 : T형 접합에 대하여 <img src="../../assets/cdb09143e8ccb37f67a76a26800a4ae32c84328347311b724ba4cdc875bdfb83.gif" alt="KCSC image">, X형 접합에 대하여 <img src="../../assets/92303ca20c0337587f2bfc18e9edf5fb738698f885b1a9581dcaec2aac40ee61.gif" alt="KCSC image">(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)
 
-<img src="../../assets/0137d5d6789a9451b6481968e3c51ddd7194bfafe68aef9dc1cbc2c8c074772a.gif" alt="KCSC image">                (4.2-8)
+$$
+R_n = 5.5 F_y t^2 (1 + 0.25 N / D) Q_f \tag{4.2-8}
+$$
 
 여기서, <img src="../../assets/e090cad845ebca48c23118c312c9ee502794e4454e056a8233d3c768e7bf0fa2.gif" alt="KCSC image">는 식 (4.2-13)에 따른다.
 
@@ -952,7 +994,9 @@ $$
 
 추가적인 제한요건 : 하중을 받는 관 벽에 관한 <img src="../../assets/9a372f9e5efdb94e32beaff8ab99e28f265ecee2f76071a8a3905a48659922d2.gif" alt="KCSC image">(<img src="../../assets/0c82f560a3dab83100c931599e7eebfd690a831551c67e963c4c24cfd1f2d264.gif" alt="KCSC image">)
 
-<img src="../../assets/f82f90e98f0d0e268e413dfaa2bc5fd282c972a0a5ab264ae82c939b41307a37.gif" alt="KCSC image">       (4.2-9)
+$$
+R_n = [F_y t^2 / (1 - t_p / B)] [2N / B + 4(1 - t_p / B)^{0.5} Q_f] \tag{4.2-9}
+$$
 
 여기서,<img src="../../assets/972b550b4ece53f16965fb3e7517d4f6f93ece2d4006adef6345d3932c5f8aa2.gif" alt="KCSC image">,  <img src="../../assets/8f6b3384e8ba8382c6aae25bb7bb84221493a0a024eca15f2571b1e248c76f2f.gif" alt="KCSC image">는 식 (4.2-24)에 따른다.
 
@@ -960,7 +1004,9 @@ $$
 
 (1) 각형강관의 부재축선 상을 따라 분포되는 집중하중이 부재축에 대해 편심을 가지고 평행인 방향으로 작용할 때, 그 연결부(접합부)는 다음 사항을 확인해야 한다.
 
-<img src="../../assets/811a97bda883eb50132168642f395bc470f55ebf783821eb2af716e7005695eb.gif" alt="KCSC image">                        (4.2-10)
+$$
+F_{yp} t_p \le F_u t \tag{4.2-10}
+$$
 
 ##### 4.2.1.5 각형강관의 단부 마구리판에 작용하는 축방향 집중하중
 
@@ -968,11 +1014,15 @@ $$
 
 ① 한 개의 벽체에 대한 국부항복 한계상태 (<img src="../../assets/0c82f560a3dab83100c931599e7eebfd690a831551c67e963c4c24cfd1f2d264.gif" alt="KCSC image">)
 
-<img src="../../assets/02f52ec8d612e09084ff5824861ae415bc73037b2409b379a08054414659a790.gif" alt="KCSC image">                 (4.2-11)
+$$
+R_n = F_y t [5t_p + N] \le B F_y t \tag{4.2-11}
+$$
 
 ② 한 개의 벽체에 대한 국부 크리플링 한계상태 (<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
 
-<img src="../../assets/c6c4d71b6397fd517ad200fa699c53eec52b0431c8623a1a4c24d30dd22a3096.gif" alt="KCSC image">          (4.2-12)
+$$
+R_n = 0.8t^2 [1 + (6N/B)(t/t_p)^{1.5}] [EF_y t_p / t]^{0.5} \tag{4.2-12}
+$$
 
 (2) 위의 절차는, 집중하중이 마구리판(두께 <img src="../../assets/8f476a049fddbeb64288994bda56868b80be7e25fdb399a04e6985880f05a969.gif" alt="KCSC image">)을 통하여 2.5:1의 경사로 폭이 B인 강관의 두 벽체에 분포하여 전달된다고 가정한 것이다.
 
@@ -1010,7 +1060,9 @@ $$
 
 ②주강관이 압축인 경우
 
-<img src="../../assets/b3da6b9d51626d826417272640cb860ba613bafffc36bfdf8a70b8ca6339e261.gif" alt="KCSC image">                   (4.2-13)
+$$
+Q_f = 1.0 - 0.3 U(1 + U) \tag{4.2-13}
+$$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image"> ; 유용성비       (4.2-14)
 
@@ -1060,17 +1112,23 @@ T- 및 Y-형 접합에서 지강관의 설계강도 <img src="../../assets/0dee2
 
 (1) T- 및 Y-형 접합에 주강관 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)
 
-<img src="../../assets/6d707f936636a5643036438acb186b3bced9d9c72e1b7ee5c91ef18a24d45097.gif" alt="KCSC image">             (4.2-15)
+$$
+P_n sin	heta = F_y t^2 [3.1 + 15.6 eta^2] gamma^{0.2} Q_f \tag{4.2-15}
+$$
 
 (2) 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image">)
 
-<img src="../../assets/576fd33017db2bfe5fdc538572b4be43fb8729a72a2bfda2778672daccee4eba.gif" alt="KCSC image">             (4.2-16)
+$$
+P_n = 0.6 F_y t pi D_b [(1 + sin	heta)/2 sin^2	heta] \tag{4.2-16}
+$$
 
 <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 일 때, 이 한계상태는 검토할 필요가 없다.
 
 (3) X형 이음에서 주강관 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image"> )
 
-<img src="../../assets/e717603cafcd97662e79d308692e1042d78ed0cb424b5c664727f6c26577d981.gif" alt="KCSC image">              (4.2-17)
+$$
+P_n sin	heta = F_y t^2 [5.7/(1 - 0.81eta)] Q_f \tag{4.2-17}
+$$
 
 ###### 4.2.2.1.3  K형 접합의 압축력을 받는 지강관
 
@@ -1080,21 +1138,29 @@ K형 접합에서 지강관의 설계강도 <img src="../../assets/0dee27c59cab1
 
 ① 압축 지강관의 경우
 
-<img src="../../assets/225056a54f1092f49a813176f837d9ffbdc1d3e04c0264bea17b54797c834462.gif" alt="KCSC image">            (4.2-18)
+$$
+P_n sin	heta = F_y t^2 [2.0 + 11.33 D_b / D] Q_g Q_f \tag{4.2-18}
+$$
 
 여기서,<img src="../../assets/c7f0a4a5a057cda9352b62ca8170687a0a0092768434b9fe6839321c699f5a67.gif" alt="KCSC image">는 단지 압축 지강관에 대하여만 관련된다.
 
-<img src="../../assets/ee90c62dd98d2a778f7021b6885ac7af5a02a60814b36380a1a4ac1fa87ea705.gif" alt="KCSC image">                (4.2-19)
+$$
+Q_g = \gamma^{0.2} \left[ 1 + \frac{0.024\gamma^{1.2}}{e^{\left( \frac{0.5g}{t} - 1.33 \right)} + 1} \right] \tag{4.2-19}
+$$
 
 간격접합에서 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">(용접치수를 무시한 주강관 상단부를 따라 측정된)는 양수이다. 겹침접합에서 <img src="../../assets/c261a246de6ccc883e6cefd9484471ec1d954bdfdf63d9454a40ecfaada60c96.gif" alt="KCSC image">는 음수이고 <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image">와 같다.
 
 ② 인장 지강관의 경우
 
-<img src="../../assets/7deae6c264b9a027682e91d420fdd61527bd65b3bbf7e2ee2e0e87db202dc74c.gif" alt="KCSC image">                 (4.2-20)
+$$
+P_n \sin\theta = (P_n \sin\theta)_{\text{압축기준}} \tag{4.2-20}
+$$
 
 (2) 간격 K형 접합에서 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/576fd33017db2bfe5fdc538572b4be43fb8729a72a2bfda2778672daccee4eba.gif" alt="KCSC image">             (4.2-21)
+$$
+P_n = 0.6 F_y t pi D_b [(1 + sin	heta)/2 sin^2	heta] \tag{4.2-21}
+$$
 
 ##### 4.2.2.2 각형강관
 
@@ -1106,11 +1172,15 @@ K형 접합에서 지강관의 설계강도 <img src="../../assets/0dee27c59cab1
 
 ② T, Y, X형 접합에서 주강관이 압축인 경우
 
-<img src="../../assets/638cdc32cb0750ac309aeb6ab9e1dacf9f4b596cb8cbe000bd9d3523ae81f5a5.gif" alt="KCSC image">                   (4.2-22)
+$$
+Q_f = 1.3 - 0.4 U / \beta \le 1 \tag{4.2-22}
+$$
 
 ③ 간격 K형 접합에서 주강관이 압축인 경우
 
-<img src="../../assets/a98e4d2624c6a2fb891af4ce603381a6ed5d71cce1167389d65c0effc74acc10.gif" alt="KCSC image">                 (4.2-23)
+$$
+Q_f = 1.3 - 0.4 U / \beta_{eff} \le 1 \tag{4.2-23}
+$$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비                       (4.2-24)
 
@@ -1164,13 +1234,17 @@ T, Y, X형 접합에서 지강관의 설계강도 <img src="../../assets/0dee27c
 
 (1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image">)
 
-<img src="../../assets/82602984d551711d5bdea58b8a7d02657539333a05114bff8ebbca33ef09e835.gif" alt="KCSC image">         (4.2-25)
+$$
+P_n \sin\theta = F_y t^2 [2\eta / (1 - \beta) + 4 / (1 - \beta)^{0.5}] Q_f \tag{4.2-25}
+$$
 
 <img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image">일 때, 이 제한은 검토할 필요가 없다.
 
 (2) 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image">)
 
-<img src="../../assets/ea8f85ddd87fb6de7d69d6711fe2ca4343a115abb25c95ced42d4b594d02cc87.gif" alt="KCSC image">               (4.2-26)
+$$
+P_n \sin\theta = 0.6 F_y t B [2\eta + 2\beta_{eop}] \tag{4.2-26}
+$$
 
 식 (4.2-26)에서 유효외부뚫림변수 <img src="../../assets/54a67c65abb6a1645d71abea58f82b32478a54169ea557004d5247f5360715dd.gif" alt="KCSC image">는 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">를 초과하지 못한다. 이 한계상태는 <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image">일 때와 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">, <img src="../../assets/dc038c0dfabc9088de1d38e896ad783b22b4fc1f621cd0ad973be31bc4a9ffce.gif" alt="KCSC image">일 때 검토할 필요가 없다.
 
@@ -1356,7 +1430,9 @@ T, Y, X형 접합에서 지강관의 설계강도 <img src="../../assets/0dee27c
 
 ② 주강관이 압축인 경우
 
-<img src="../../assets/b3da6b9d51626d826417272640cb860ba613bafffc36bfdf8a70b8ca6339e261.gif" alt="KCSC image">                  (4.2-51)
+$$
+Q_f = 1.0 - 0.3 U(1 + U) \tag{4.2-51}
+$$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비             (4.2-52)
 

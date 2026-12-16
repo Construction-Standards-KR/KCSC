@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_n = 0.8t^2 [1 + (6N/B)(t/t_p)^{1.5}] [EF_y t_p / t]^{0.5}"
+}

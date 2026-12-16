@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_n = \\frac{C_r t_w^3 t_f}{h^2}\\left[0.4\\left(\\frac{h/t_w}{l/b_f}\\right)^3\\right]"
+}
