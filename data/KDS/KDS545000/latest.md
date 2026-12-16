@@ -122,43 +122,43 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·$`P_e`$: 퇴사압(kN/㎡)
 
-·<img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image">: 수심 $`h`$까지의 총 동수압(kN/㎡)
+·$`P_i`$: 수심 $`h`$까지의 총 동수압(kN/㎡)
 
-·<img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image">: 파압(kN/㎡)
+·$`P_w`$: 파압(kN/㎡)
 
-·<img src="../../assets/436790b5054f89dc01047ce5e4c57d70a845b290c142406ae7245fd41744c891.gif" alt="KCSC image">: 전단마찰 안전율(≥4)
+·$`S \cdot F`$: 전단마찰 안전율(≥4)
 
-·<img src="../../assets/a484c8c20b0e59dd39c7d89d1f5e9ce0e6419ea75ac96c7b2a485080ed446c56.gif" alt="KCSC image">: 국소 전단마찰 안전율(2.0 이상)
+·$`S \cdot F'`$: 국소 전단마찰 안전율(2.0 이상)
 
 ·$`U`$: 10분간 지속되는 최대풍속(m/s)
 
 ·$`v`$: 풍속(m/s)
 
-·<img src="../../assets/d71ae54ca579b02ae4915fd430826aed4b00ba1389f4b5d06df17e83c634dc84.gif" alt="KCSC image">: 전단면에 작용하는 전 연직력(MPa)
+·$`V_c`$: 전단면에 작용하는 전 연직력(MPa)
 
-·<img src="../../assets/8f118ee79c770ee2984708af46b60b0687cdca217aa70da4d560431aa1e009d3.gif" alt="KCSC image">: $`(B+2md+2b)`$의 구간에 작용하는 수직력(kN)
+·$`V_f`$: $`(B+2md+2b)`$의 구간에 작용하는 수직력(kN)
 
-·<img src="../../assets/5550be23b37531caca7e3e5cd7a0119654b727ddd630d9a33eb08c46efded6a1.gif" alt="KCSC image">: 퇴사의 단위중량(kN/㎥)
+·$`W_d`$: 퇴사의 단위중량(kN/㎥)
 
-·<img src="../../assets/c3d4ac0f11f9b1a9a3103fd98a43000c900a119af996eeabed3e5a78d249a3de.gif" alt="KCSC image">: 퇴사의 수중 단위중량(=<img src="../../assets/875416752bda6169a16dffc83c63d0a64fd37195408f799cc0fbc881ecc22eb8.gif" alt="KCSC image">, kN/㎥),
+·$`W_s`$: 퇴사의 수중 단위중량(=$`W_d - (1-n)W_w`$, kN/㎥),
 
-·<img src="../../assets/9b8da925bdfe0e53ce859744107c313255f95817410492c1e0d86abcaf808b75.gif" alt="KCSC image">: 물의 단위중량(kN/㎥)
+·$`W_w`$: 물의 단위중량(kN/㎥)
 
-·<img src="../../assets/c6ed180af2f132dd3308cf20089a921ddaed26833323e0db6e71fc755c4e256d.gif" alt="KCSC image">: 안식각(수중에서 35°, 25°, 15°)
+·$`\Phi`$: 안식각(수중에서 35°, 25°, 15°)
 
 ·$`\bar{\tau}`$: 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
 
-·<img src="../../assets/67496f27e42fd92e27dc2378a09dbeab5ccd8585e4dc418f632cae33ae8de60f.gif" alt="KCSC image">: 지진파의 주기(1sec)
+·$`\tau_e`$: 지진파의 주기(1sec)
 
-·<img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image">: 전단강도(kN, 암반의 <img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image">와 콘크리트의 <img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image"> 중 작은 값)
+·$`\bar{\tau}_0`$: 전단강도(kN, 암반의 $`\bar{\tau}_0`$와 콘크리트의 $`\bar{\tau}_0`$ 중 작은 값)
 
-·<img src="../../assets/7f9ea1617a3d8d966962f80df50959932099f2720d88f0ae0739f846130734da.gif" alt="KCSC image">: 국소 전단면에 작용하는 전단응력(지진의 경우를 포함, MPa)
+·$`\bar{\tau}'`$: 국소 전단면에 작용하는 전단응력(지진의 경우를 포함, MPa)
 
-·<img src="../../assets/d539877e1e7ab780f8b0d009dca4021c4738ce2593937a46c5f5446d5d3770ca.gif" alt="KCSC image">: 국소 전단강도(MPa)
+·$`\bar{\tau}'_0`$: 국소 전단강도(MPa)
 
-·<img src="../../assets/69ab4cee06a0e3d9a85b8b5456dfc667b9427f39e1f596058d9508139380f6dd.gif" alt="KCSC image">: 국소 전단면에 작용하는 간극수압(MPa)
+·$`\mathcal{U}`$: 국소 전단면에 작용하는 간극수압(MPa)
 
-·<img src="../../assets/10968782e62c27022267234f5bef91a6472a31bb28eda77edf7ce7d72d98131b.gif" alt="KCSC image">: 국소 전단면에 작용하는 연직응력(지진의 경우를 포함, MPa)
+·$`\sigma`$: 국소 전단면에 작용하는 연직응력(지진의 경우를 포함, MPa)
 
 ### 1.6 해석과 설계원칙
 
@@ -192,7 +192,7 @@ $$
 
 식에서, $`P_d`$ : 지진 시 저수에 의한 동수압(kN/㎡)
 
-<img src="../../assets/9b8da925bdfe0e53ce859744107c313255f95817410492c1e0d86abcaf808b75.gif" alt="KCSC image"> : 물의 단위중량(kN/㎥)
+$`W_w`$ : 물의 단위중량(kN/㎥)
 
 $`K_1`$ : 설계 지진계수
 
@@ -206,7 +206,7 @@ $$
 P_t = \frac{7}{12} W_w K_1 H^{1/2} h^{3/2} \tag{1.6-2}
 $$
 
-식에서, <img src="../../assets/5db105098b624dee0b1cc380f08118dddaf3f3e4a2d71575a07a99beb962a93a.gif" alt="KCSC image"> : 수심 $`h`$까지의 총 동수압(kN/㎡)
+식에서, $`P_i`$ : 수심 $`h`$까지의 총 동수압(kN/㎡)
 
 (5) 양압력
 
@@ -254,11 +254,11 @@ $$
 P_w = 2 W_w h_w^2 \tag{1.6-5}
 $$
 
-식에서, <img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image"> : 파압(kN/㎡)
+식에서, $`P_w`$ : 파압(kN/㎡)
 
 $`h_w`$ : 전파고(m)
 
-<img src="../../assets/9b8da925bdfe0e53ce859744107c313255f95817410492c1e0d86abcaf808b75.gif" alt="KCSC image"> : 물의 단위중량(kN/㎥)
+$`W_w`$ : 물의 단위중량(kN/㎥)
 
 <img src="../../assets/28a5c280b1c34308062a3787dd67eea1d4bf75d58ab2b3f7ae02ed0603149053.gif" alt="KCSC image">
 
@@ -282,13 +282,13 @@ $$
 
 $`C_e`$ :  토압계수($`=\frac{1-\sin\phi}{1+\sin\phi}`$, 0.4~0.6)
 
-<img src="../../assets/c6ed180af2f132dd3308cf20089a921ddaed26833323e0db6e71fc755c4e256d.gif" alt="KCSC image"> :  안식각(수중에서 35°, 25°, 15°)
+$`\Phi`$ :  안식각(수중에서 35°, 25°, 15°)
 
-<img src="../../assets/c3d4ac0f11f9b1a9a3103fd98a43000c900a119af996eeabed3e5a78d249a3de.gif" alt="KCSC image"> : 퇴사의 수중 단위중량(=<img src="../../assets/875416752bda6169a16dffc83c63d0a64fd37195408f799cc0fbc881ecc22eb8.gif" alt="KCSC image">, kN/㎥),
+$`W_s`$ : 퇴사의 수중 단위중량(=$`W_d - (1-n)W_w`$, kN/㎥),
 
-<img src="../../assets/5550be23b37531caca7e3e5cd7a0119654b727ddd630d9a33eb08c46efded6a1.gif" alt="KCSC image"> :  퇴사의 단위중량(kN/㎥)
+$`W_d`$ :  퇴사의 단위중량(kN/㎥)
 
-<img src="../../assets/9b8da925bdfe0e53ce859744107c313255f95817410492c1e0d86abcaf808b75.gif" alt="KCSC image"> :  물의 단위중량(kN/㎥)
+$`W_w`$ :  물의 단위중량(kN/㎥)
 
 $`\eta`$ :  공극율(0.3~0.45)
 
@@ -412,7 +412,7 @@ $$
 
 $`K_h`$ : 설계진도(상시만수위시의 수평지진계수)
 
-<img src="../../assets/67496f27e42fd92e27dc2378a09dbeab5ccd8585e4dc418f632cae33ae8de60f.gif" alt="KCSC image"> : 지진파의 주기(1sec)
+$`\tau_e`$ : 지진파의 주기(1sec)
 
 $`H_0`$  : 상시만수위시의 저수지 수심(m)
 
@@ -444,13 +444,13 @@ $$
 S \cdot F = \frac{f V_b + \tau l}{H_b} \ge 4 \tag{4.2-5}
 $$
 
-식에서, <img src="../../assets/436790b5054f89dc01047ce5e4c57d70a845b290c142406ae7245fd41744c891.gif" alt="KCSC image"> : 전단마찰 안전율(≥4)
+식에서, $`S \cdot F`$ : 전단마찰 안전율(≥4)
 
 $`f`$ : 댐 제체의 재료 또는 기초암반의 내부마찰계수
 
 $`\bar{\tau}`$ : 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
 
-<img src="../../assets/d71ae54ca579b02ae4915fd430826aed4b00ba1389f4b5d06df17e83c634dc84.gif" alt="KCSC image"> : 전단면에 작용하는 전 연직력(MPa)
+$`V_c`$ : 전단면에 작용하는 전 연직력(MPa)
 
 $`H_c`$ : 전단면에 작용하는 전 수평력(MPa)
 
@@ -500,17 +500,17 @@ $$
 S \cdot F' = \frac{\tau_0' + f' (\sigma - u)}{\tau'} \tag{4.2-6}
 $$
 
-식에서, <img src="../../assets/a484c8c20b0e59dd39c7d89d1f5e9ce0e6419ea75ac96c7b2a485080ed446c56.gif" alt="KCSC image"> : 국소 전단마찰 안전율(2.0 이상)
+식에서, $`S \cdot F'`$ : 국소 전단마찰 안전율(2.0 이상)
 
-<img src="../../assets/d539877e1e7ab780f8b0d009dca4021c4738ce2593937a46c5f5446d5d3770ca.gif" alt="KCSC image"> : 국소 전단강도(MPa)
+$`\bar{\tau}'_0`$ : 국소 전단강도(MPa)
 
 $`f'`$ : 국소 내부마찰계수
 
-<img src="../../assets/69ab4cee06a0e3d9a85b8b5456dfc667b9427f39e1f596058d9508139380f6dd.gif" alt="KCSC image"> : 국소 전단면에 작용하는 간극수압(MPa)
+$`\mathcal{U}`$ : 국소 전단면에 작용하는 간극수압(MPa)
 
-<img src="../../assets/10968782e62c27022267234f5bef91a6472a31bb28eda77edf7ce7d72d98131b.gif" alt="KCSC image"> : 국소 전단면에 작용하는 연직응력(지진의 경우를 포함, MPa)
+$`\sigma`$ : 국소 전단면에 작용하는 연직응력(지진의 경우를 포함, MPa)
 
-<img src="../../assets/7f9ea1617a3d8d966962f80df50959932099f2720d88f0ae0739f846130734da.gif" alt="KCSC image"> : 국소 전단면에 작용하는 전단응력(지진의 경우를 포함, MPa)
+$`\bar{\tau}'`$ : 국소 전단면에 작용하는 전단응력(지진의 경우를 포함, MPa)
 
 #### 4.2.6 제체의 안정성 검토
 
@@ -868,13 +868,13 @@ $$
 
 $`H_m`$ : $`(B+2md+2b)`$의 구간에 작용하는 수평력(kN)
 
-<img src="../../assets/8f118ee79c770ee2984708af46b60b0687cdca217aa70da4d560431aa1e009d3.gif" alt="KCSC image"> : $`(B+2md+2b)`$의 구간에 작용하는 수직력(kN)
+$`V_f`$ : $`(B+2md+2b)`$의 구간에 작용하는 수직력(kN)
 
 <img src="../../assets/ee7ffa2f6edd8f92a03e2a4dd005ef98800807f88c7c1002ce4243e299494ced.gif" alt="KCSC image"> : 그림 4.4-2에 표시한 각각의 길이(m, $`b`$는 통상 0.5m ~ 1.0m)
 
 $`f_s`$ : 내부마찰계수(암반의 $`f_s`$와 콘크리트의 $`f_s`$ 중 작은 값)
 
-<img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image"> : 전단강도(kN, 암반의 <img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image">와 콘크리트의 <img src="../../assets/33ca1a6faeaec5504a40dde1f22ea6c121e4a3ba3cbd7353d935cbf0c070672c.gif" alt="KCSC image"> 중 작은 값)
+$`\bar{\tau}_0`$ : 전단강도(kN, 암반의 $`\bar{\tau}_0`$와 콘크리트의 $`\bar{\tau}_0`$ 중 작은 값)
 
 $`i_1`$ : 콘크리트 치환길이(m, 통상 댐 하류 기초단부 폭)
 

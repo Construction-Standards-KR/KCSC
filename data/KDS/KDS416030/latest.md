@@ -508,7 +508,7 @@ $$
 \frac{P_w + P_f}{A_g} \leqq 0.04 f_m' \tag{4.2-8}
 $$
 
-여기서, <img src="../../assets/9d6272e4cc5a378b7fb297ed3f30f3b4beee7df0de172e641c12a12376dd2f96.gif" alt="KCSC image"> ：시공 중인 단면에 대한 벽의 부담자중(N)
+여기서, $`P_w`$ ：시공 중인 단면에 대한 벽의 부담자중(N)
 
 $`P_f`$ ：바닥 또는 지붕의 기여면적에 대한 하중(N)
 

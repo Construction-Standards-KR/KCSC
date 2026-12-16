@@ -538,7 +538,7 @@ $$
 
 <img src="../../assets/355095d9bd6679a6c3d0a8b9598710bd381fe86dbbfc1134dfb4629132abb24e.gif" alt="KCSC image"> : 압축 플랜지와 압축 복부 부분의 1/3을 합한 단면의 복부축에 대한 단면2차반경 (mm)
 
-<img src="../../assets/3b4c678cbe289577680973c99d4c054195640b28a35c08f714244c982d9565bc.gif" alt="KCSC image"> : 압축 플랜지의 면적 (mm2)
+$`A_f`$ : 압축 플랜지의 면적 (mm2)
 
 <img src="../../assets/e7e74e43f2ab3542b9fbd49137ecfa73a3fa4a6f7577a893e70931e0e01e6c37.gif" alt="KCSC image">
 
@@ -890,7 +890,7 @@ $$
 
 <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 복부판의 단면적 (mm2)
 
-<img src="../../assets/3b4c678cbe289577680973c99d4c054195640b28a35c08f714244c982d9565bc.gif" alt="KCSC image"> : 압축 플랜지 단면적 (mm2)
+$`A_f`$ : 압축 플랜지 단면적 (mm2)
 
 <img src="../../assets/81fb5df5dabf389dcb02a37a941b85168d4bd700fe7a57178cbcb4da2d2cee6f.gif" alt="KCSC image">
 
@@ -2906,7 +2906,7 @@ $`a`$ : 중력가속도
 
 $`C_d`$ : 항력계수 (원형부재의 경우 0.6~1.0)
 
-<img src="../../assets/69ab4cee06a0e3d9a85b8b5456dfc667b9427f39e1f596058d9508139380f6dd.gif" alt="KCSC image"> : 파도에 의한 물입자 속도
+$`\mathcal{U}`$ : 파도에 의한 물입자 속도
 
 <img src="../../assets/c76f25b3cda14c8f2b07c074287f8e2547f95c625806fc6d6234776ce4d8b18f.gif" alt="KCSC image"> : 관성력계수(원형부재의 경우 1.5~2.0)
 
