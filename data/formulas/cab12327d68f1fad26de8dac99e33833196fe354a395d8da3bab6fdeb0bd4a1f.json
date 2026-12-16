@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\lambda = \\frac{I_{eq}}{I} = \\left(\\frac{t_{eq}}{\\sum_i^n t_i}\\right)^3"
+}

@@ -162,11 +162,15 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 \- 용접되지 않은 요소
 
-<img src="../../assets/122f27975e81fe520340019863c93d845e0bb673779a7e2ab2015130c262cf51.gif" alt="KCSC image">                          (1.6-1)
+$$
+F_c = F_{co} \tag{1.6-1}
+$$
 
 \- 용접된 요소
 
-<img src="../../assets/268438ad31dc70ccbe48ba7e01ac96f8528886087a3e2d24d5efc2ca138ce625.gif" alt="KCSC image">              (1.6-2)
+$$
+F_c = F_{co}(1 - A_{wz} / A_g) + F_{cw} A_{wz} / A_g \tag{1.6-2}
+$$
 
 여기서,
 
@@ -186,7 +190,9 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 여기서,
 
-<img src="../../assets/3d340e805f8402fcc6ef8f18fd155d228449f4f44aac80c956106e74d78ae14d.gif" alt="KCSC image">                       (1.6-3)
+$$
+\lambda_1 = \frac{B_p - F_{cy}}{5 \cdot 0 D_p} \tag{1.6-3}
+$$
 
 <img src="../../assets/7d1a058fd5a17472943fc9681668e36175dbddd3aa2dffacfc64ee1ac589edbe.gif" alt="KCSC image">(탄성좌굴 경우)                          (1.6-4)
 
@@ -200,9 +206,13 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 여기서,
 
-<img src="../../assets/ba5bad403bff8dd5297d037b711f6791d603200ddc9d824d0d8dffcd5e6ca316.gif" alt="KCSC image">                       (1.6-6)
+$$
+\lambda_1 = \frac{B_p - F_{cy}}{1 \cdot 6 D_p} \tag{1.6-6}
+$$
 
-<img src="../../assets/7a700e5e0dcb2e17f6bcbc9abb70fa787cb607238818c4493464445a4d6e5b50.gif" alt="KCSC image">                          (1.6-7)
+$$
+\lambda_2 = \frac{k_1 B_p}{1.6} \tag{1.6-7}
+$$
 
 (2) 휨압축을 받는 요소의 강도
 
@@ -210,7 +220,9 @@ captured_blocks_sha256: "86319f890d648e421a2f54b72a79cb8e4cec405632c85cfd9d51d75
 
 \- 용접되지 않은 요소
 
-<img src="../../assets/47b545a95197814258c615e5cd4d9ce1b0f24d5dadab3602b9fea09dbb4becbf.gif" alt="KCSC image">                          (1.6-8)
+$$
+F_b = F_{bo} \tag{1.6-8}
+$$
 
 \- 용접된 요소
 

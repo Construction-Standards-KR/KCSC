@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\alpha = \\frac{I_1 + I_2}{I_s} ; \\beta = \\frac{t_i}{G_i b(z_1 + z_2)^2} \\frac{EI_s}{L_{cr}^2} ; \\\\ I_s = b(t_1 z_1^2 + t_2 z_2^2)"
+}

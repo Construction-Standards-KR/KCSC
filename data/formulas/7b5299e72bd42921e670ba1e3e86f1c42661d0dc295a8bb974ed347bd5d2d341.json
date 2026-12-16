@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "N_{cr} = \\frac{\\pi^2(1+\\alpha+\\pi^2\\alpha\\beta)}{1+\\pi^2\\beta} \\frac{EI_s}{L_{cr}^2}"
+}

@@ -332,7 +332,9 @@ $$
 
 (1) 접합유리의 합성작용을 고려하지 않는 경우 개별적인 유리판의 하중분담은 다음 식을 이용한다.
 
-<img src="../../assets/ae22ed6171cb957bf1896bba83d3cafb52fce8cca9e030028c2deb1d3e95f7aa.gif" alt="KCSC image">                       (4.2-1)
+$$
+k_{pane} = \frac{t_{pane}^3}{\sum_i^n t_i^3} \tag{4.2-1}
+$$
 
 여기서, <img src="../../assets/27ae92f6994d83ac4425db7f22a9d9f7e54d22dc58a701fc21b0f2d9fca3e269.gif" alt="KCSC image">: 검토할 유리판의 하중분담계수
 
@@ -344,7 +346,9 @@ $$
 
 (2) 실험으로 검증한 합성작용의 효과는 접합유리의 등가 단면의 유리판 성능의 70%를 초과할 수 없다. 합성효과계수는 다음과 같이 정한다.
 
-<img src="../../assets/cab12327d68f1fad26de8dac99e33833196fe354a395d8da3bab6fdeb0bd4a1f.gif" alt="KCSC image">                           (4.2-2)
+$$
+\lambda = \frac{I_{eq}}{I} = \left(\frac{t_{eq}}{\sum_i^n t_i}\right)^3 \tag{4.2-2}
+$$
 
 단, 합성효과는 단기적으로 작용하는 하중에 대하여 고려하여야 한다.
 
@@ -398,7 +402,9 @@ $$
 
 (1) 최대 처짐과 압축응력 및 좌굴하중은 유리판의 개수에 따라 단면2차모멘트 값으로 산정한다. 중앙부의 최대처짐은 다음 식으로 산정한다.
 
-<img src="../../assets/918c4daa9338bd05d61ead0369e4ca7aa112a974b56a0ba64cb54291d04d2ee9.gif" alt="KCSC image">           (4.3-1)
+$$
+w_{max} = \frac{e}{\cos(L_{cr}/2\sqrt{N/N_{cr}})} + \frac{w_0}{1-N/N_{cr}} \tag{4.3-1}
+$$
 
 여기서, <img src="../../assets/9cd0460e0d9aaf26c0df3094783adfe7dc555f31d2993db807386928bde28ff6.gif" alt="KCSC image">: 중앙부 최대처짐
 
@@ -416,7 +422,9 @@ $$
 
 ① 4변 단순지지
 
-<img src="../../assets/f42adb8c2f56a698deb2d161665a3864c8c2fd7b2e6794e1a3fcf658b402005c.gif" alt="KCSC image">                             (4.3-2)
+$$
+w_0 = \frac{k_\omega p a^4}{E t_{eff}^3} \tag{4.3-2}
+$$
 
 여기서, <img src="../../assets/2e273f197daf9b230a0331c16339622020366b0f9dac0315e1fdba67448713a4.gif" alt="KCSC image"> : 중앙부 처짐 (mm)
 
@@ -434,13 +442,17 @@ $$
 
 ② 2변 단순지지
 
-<img src="../../assets/ecb6832910887ff39297014094ede692c470d49598a1b6bdeb6054528b5e94f2.gif" alt="KCSC image">                         (4.3-3)
+$$
+w_0 = \frac{5 p a^4}{32 E t_{eff}^3} \tag{4.3-3}
+$$
 
 ##### 4.3.1.3 응력산정
 
 (1) 최대압축응력은 식 (4.3-4)을 이용할 수 있다.
 
-<img src="../../assets/209814b96aae50716ecf58e60b40fa3c3f95dd532cb90156d6fdb36624a3537b.gif" alt="KCSC image">          (4.3-4)
+$$
+\sigma_{max} = \frac{N}{A} \pm \frac{M}{W} = \frac{N}{A} \pm \frac{N}{W}(w_{max} + w_0 + e) \tag{4.3-4}
+$$
 
 여기서, <img src="../../assets/bed1702eaca8aa8c0590a4e4aca73e6313e044b4184c38024227c79e5763c518.gif" alt="KCSC image">: 최대압축응력
 
@@ -454,13 +466,17 @@ $$
 
 (2) 접합유리 또는 복층유리의 좌굴하중은 식 (4.3-5)으로 산정한다.
 
-<img src="../../assets/7b5299e72bd42921e670ba1e3e86f1c42661d0dc295a8bb974ed347bd5d2d341.gif" alt="KCSC image">                 (4.3-5)
+$$
+N_{cr} = \frac{\pi^2(1+\alpha+\pi^2\alpha\beta)}{1+\pi^2\beta} \frac{EI_s}{L_{cr}^2} \tag{4.3-5}
+$$
 
 여기서, <img src="../../assets/2d12549b8b5a0621ff3306c3bda03c65b98498fb66d2c8eaef5fd681cafc9e83.gif" alt="KCSC image"> : 유리판의 탄성계수
 
 ① 2중 유리판 좌굴하중 산정에 적용하는 계수는 식(4.3-6)을 사용한다.
 
-<img src="../../assets/02ea8281ed82707f88f328ea2ebed1a4cc160c333af760fe63e6bdf8cd01fa35.gif" alt="KCSC image">               (4.3-6)
+$$
+\alpha = \frac{I_1 + I_2}{I_s} ; \beta = \frac{t_i}{G_i b(z_1 + z_2)^2} \frac{EI_s}{L_{cr}^2} ; \\ I_s = b(t_1 z_1^2 + t_2 z_2^2) \tag{4.3-6}
+$$
 
 여기서, <img src="../../assets/8f2687d1c960e3e8b03bbc4587493ee600403488fb6714460a7cbfb00015a4a5.gif" alt="KCSC image">, <img src="../../assets/ff0efe12e36d0fd5dee694a04e65963938214c055b5732300a131427939be80c.gif" alt="KCSC image">: 각 유리판의 단면2차모멘트
 
@@ -476,11 +492,15 @@ $$
 
 ② 3중 복층 유리판의 좌굴하중 산정을 위해 필요한 계수산정은 식 (4.3-7)을 사용한다.
 
-<img src="../../assets/6e84ebed34c69ac160c166b5b236eee9fdaa51ea5791d0237a451fb6bbc98820.gif" alt="KCSC image">                 (4.3-7)
+$$
+\alpha = \frac{2I_1 + I_2}{I_s} ; \beta = \frac{t_i}{2G_i b z_1^2} \frac{EI_s}{L_{cr}^2} ; \\ I_s = 2bt_1 z_1^2 \tag{4.3-7}
+$$
 
 (3) 접합유리의 등가두께는 강도와 처짐산정을 위하여 식 (4.3-8)을 이용한다.
 
-<img src="../../assets/cb4fd39142a2039213cddae92d68e281b8c9d61f062f74ee103178636dd2214c.gif" alt="KCSC image">                   (4.3-8)
+$$
+t_{eq} = \sqrt[3]{\frac{12I_s(1+\alpha+\pi^2\alpha\beta)}{b(1+\pi^2\beta)}} \tag{4.3-8}
+$$
 
 #### 4.3.2 커튼 월
 
@@ -536,7 +556,9 @@ $$
 
 (1) 4변 실란트지지의 경우, 실란트의 최소접착너비는 다음 식으로 결정한다.
 
-<img src="../../assets/535b77e52c5677a382c06be7e15f2b568b27a67f95b4e735c86b098c73ac860d.gif" alt="KCSC image">                                (4.4-1)
+$$
+b_i = \frac{0.5p L_s}{p_b} \tag{4.4-1}
+$$
 
 여기서, <img src="../../assets/f80b1823f1441acb7ef3c0582cb544a9b77533a4f05bad120926e467a1e815cf.gif" alt="KCSC image"> : 최소 실란트 접착너비 (mm)
 
@@ -550,7 +572,9 @@ $$
 
 (1) 복층유리판이 백킹바의 충분한 접착강도를 확보하기 위하여, 실란트의 최소너비는 다음 식을 만족하여야 한다.
 
-<img src="../../assets/a08e4c91c8e07c4bc928d7c4398417167addf05748fc72623d30cf1321d9018b.gif" alt="KCSC image">                              (4.4-2)
+$$
+c_i = \frac{0.5p_0 L_s}{p_b} \tag{4.4-2}
+$$
 
 여기서, <img src="../../assets/7ced8eed234f20d0c75f445c11daac2a0687c8afd5654a4abbe0086a220c453b.gif" alt="KCSC image">: 백킹바와 접합된 복층유리의 실란트 최소너비 (mm)
 

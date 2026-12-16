@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "w_{max} = \\frac{e}{\\cos(L_{cr}/2\\sqrt{N/N_{cr}})} + \\frac{w_0}{1-N/N_{cr}}"
+}

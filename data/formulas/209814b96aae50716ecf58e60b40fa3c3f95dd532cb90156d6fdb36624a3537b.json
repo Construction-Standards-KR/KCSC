@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sigma_{max} = \\frac{N}{A} \\pm \\frac{M}{W} = \\frac{N}{A} \\pm \\frac{N}{W}(w_{max} + w_0 + e)"
+}
