@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M_n = F_{yb} [ Z_b - (1 - b_{eoi}/B_b) B_b H_b t_b ]"
+}

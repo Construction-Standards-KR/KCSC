@@ -60,7 +60,9 @@ captured_blocks_sha256: "f6545b126d4d0ee0e7a919d223e636cecd332daff05a824b75b817e
 
 (1) 하중유발피로를 고려하는 경우, 각 구조상세는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/d0f2f2b9e16b09bfa968fba33101a57ed8787110005ef185343e6be4318e8842.gif" alt="KCSC image">                      (4.1-1)
+$$
+\gamma (\Delta f) \le (\Delta F)_n \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/c149b960e57464e28fec91e4d564a409c033bde09a6da4671920fc6ea9a0d1e8.gif" alt="KCSC image"> : 하중조합 규정에 명시된 하중계수
 
@@ -116,13 +118,19 @@ captured_blocks_sha256: "f6545b126d4d0ee0e7a919d223e636cecd332daff05a824b75b817e
 
 (1) 일정진폭응력에 대한 각 상세별 공칭피로강도는 다음과 같다.
 
-<img src="../../assets/fee8281bb0fa6b5665cddf3b01a645173475ef45c1ab70a507e69c8dc61dd489.gif" alt="KCSC image">           (4.1-2)
+$$
+(\Delta F)_n = \left(\frac{N_{TH}}{N}\right)^{\frac{1}{3}} (\Delta F)_{TH} , \quad N \le N_{TH} \tag{4.1-2}
+$$
 
 (2) 다양한 진폭응력에 대한 각 상세별 공칭피로강도는 다음과 같다.
 
-<img src="../../assets/fee8281bb0fa6b5665cddf3b01a645173475ef45c1ab70a507e69c8dc61dd489.gif" alt="KCSC image">           (4.1-3)
+$$
+(\Delta F)_n = \left(\frac{N_{TH}}{N}\right)^{\frac{1}{3}} (\Delta F)_{TH} , \quad N \le N_{TH} \tag{4.1-3}
+$$
 
-<img src="../../assets/514695a4781ca97cc352f1cf706b15869acfd611b966ca48e3b9470a112a8e98.gif" alt="KCSC image">   (4.1-4)
+$$
+= \left(\frac{N_{TH}}{N}\right)^{\frac{1}{5}} (\Delta F)_{TH} , \quad N_{TH} \le N \le N_{CL} \tag{4.1-4}
+$$
 
 여기서, <img src="../../assets/9694ed6b020083d475b5bf3011a9ac2e915739bba59a4a15f2f1d5f6371a1cbc.gif" alt="KCSC image"> : 대상 구조상세가 설계수명 동안 받을 것으로 예상되는 활하중에 의한 응력범위 반        복횟수
 

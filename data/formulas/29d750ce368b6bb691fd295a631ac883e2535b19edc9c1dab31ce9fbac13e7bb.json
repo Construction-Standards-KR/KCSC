@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= [10 / (B / t)] [(F_y t) / (F_{ybi} t_{bi})] B_{bi} \\le B_{bi}"
+}

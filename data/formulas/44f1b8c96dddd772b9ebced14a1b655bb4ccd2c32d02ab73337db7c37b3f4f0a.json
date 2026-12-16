@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_{e,i} = \\frac{2 O_v}{50} \\left[ \\left( 1 - \\frac{O_v}{100} \\right) \\left( \\frac{H_{bi}}{\\sin\\theta_i} \\right) + \\frac{O_v}{100} \\left( \\frac{H_{bi}}{\\sin(\\theta_i + \\theta_j)} \\right) \\right] + b_{eoi} + b_{eoj}"
+}

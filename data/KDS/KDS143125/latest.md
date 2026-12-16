@@ -1254,7 +1254,9 @@ $$
 
 ①  국부항복의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/0058cb6131755f39b3095b75ce4af780cff68e60066a9d04d8bed7db935a0a38.gif" alt="KCSC image">                  (4.2-27)
+$$
+P_n \sin\theta = 2F_y t[5k+N] \tag{4.2-27}
+$$
 
 여기서, <img src="../../assets/1df557d14ddd06dd77465ff1a204c67fe4c3c67e2a0057f1651280aace506bd2.gif" alt="KCSC image"> : 강관 모서리의 외부반경(mm), 명확하지 않을 경우에 1.5<img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">로 한다.
 
@@ -1262,15 +1264,21 @@ $$
 
 ②  T, Y형 접합에서 측벽 국부크리플링의 한계상태(<img src="../../assets/9673c39d52f464aac0491ff4eda43ca9cd30f19ca1f86cc520919f7f8d824686.gif" alt="KCSC image">)
 
-<img src="../../assets/23db9545938712dc0e08a6419536e631307a6c30f7adbe4b3b9a1bc3a49639b2.gif" alt="KCSC image">         (4.2-28)
+$$
+P_n \sin\theta = 1.6t^2 [1+3N/(H-3t)](EF_y)^{0.5} Q_f \tag{4.2-28}
+$$
 
 ③  X형 접합에서 측벽 국부크리플링의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)
 
-<img src="../../assets/7e24e6084734992075730faf543c2fd5cfef47274a958ad4b522f2eb86083d77.gif" alt="KCSC image">             (4.2-29)
+$$
+P_n \sin\theta = [48t^3/(H-3t)](EF_y)^{0.5} Q_f \tag{4.2-29}
+$$
 
 (4) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/3149eb4de4d024df59861d93939b6b1d1dda416d7632e117ba2340fbb1acce15.gif" alt="KCSC image">                (4.2-30)
+$$
+P_n = F_{yb} t_b [2H_b + 2b_{eoi} - 4t_b] \tag{4.2-30}
+$$
 
 여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">            (4.2-31)
 
@@ -1292,11 +1300,15 @@ $$
 
 ①  주강관벽 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image"> )
 
-<img src="../../assets/3c21f16471f17d0d9f24dd455222a6cc439bdb5fa04f88c7b2a0647ef2785f29.gif" alt="KCSC image">                (4.2-32)
+$$
+P_n \sin\theta = F_y t^2 [9.8\beta_{eff} \gamma^{0.5}] Q_f \tag{4.2-32}
+$$
 
 ②  전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/f36eeb0ce27aec0f8b0260a72498550a7feb9c196166185b40c073280c4af31b.gif" alt="KCSC image">              (4.2-33)
+$$
+P_n \sin\theta = 0.6F_y t B [2\eta + \beta + \beta_{eop}] \tag{4.2-33}
+$$
 
 식 (4.2-33)에서 유효외부뚫림변수 <img src="../../assets/54a67c65abb6a1645d71abea58f82b32478a54169ea557004d5247f5360715dd.gif" alt="KCSC image"> 는 <img src="../../assets/5a41f3c35e55709769cc248aecf151fdcaee881b8287ba7a22df7ecd43a9c756.gif" alt="KCSC image">를 초과해서는 안 된다. 이 한계상태는 <img src="../../assets/c2f8217f3bb141bae91c2a3fe6b62c43ca493c292657b1d84efcf3d5252442f4.gif" alt="KCSC image"> 또는 지강관이 정사각형이 아닌 경우에만 검토할 필요가 있다.
 
@@ -1304,7 +1316,9 @@ $$
 
 ④  비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/fc6e7defea142e19be26635ecb542d6e67d447263eac955c8c95f3f7d1f3c957.gif" alt="KCSC image">              (4.2-34)
+$$
+P_n = F_{yb} t_b [2 H_b + B_b + b_{eoi} - 4 t_b] \tag{4.2-34}
+$$
 
 여기서,  <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">    (4.2-35)
 
@@ -1316,19 +1330,27 @@ $$
 
 ① 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 <img src="../../assets/5381ca6dbae12850de881da1bfdba53db509fe2470e8b162c88dcefd14333701.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/30200467b06ad6476a0f79bf5906ffd0fb1e76a7761e7f4ce8fd911e19c1f8fc.gif" alt="KCSC image">         (4.2-36)
+$$
+P_n = F_{ybi} t_{bi} [(O_v / 50) (2 H_{bi} - 4 t_{bi}) + b_{eoi} + b_{eov}] \tag{4.2-36}
+$$
 
 ② 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 <img src="../../assets/faca71f83533ba3cda7fc6de5a28ae0d68697e7ca366495671ebe2ff77997b80.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/ce811f47ba1654a8cfd54a2d1db3fc48546c2c7ecab8f336dd55fbd2bd908517.gif" alt="KCSC image">             (4.2-37)
+$$
+P_n = F_{ybi} t_{bi} [2 H_{bi} - 4 t_{bi} + b_{eoi} + b_{eov}] \tag{4.2-37}
+$$
 
 ③ 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 <img src="../../assets/f0f2147baefebea98ffc5203ae9a6400e7092c86a42a2aba7ff03720e4427160.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/fb0b6e62f49e4ae884714a2030f7aa7483f996f343aead1467da09ebfc074aee.gif" alt="KCSC image">             (4.2-38)
+$$
+P_n = F_{ybi} t_{bi} [2 H_{bi} - 4 t_{bi} + B_{bi} + b_{eov}] \tag{4.2-38}
+$$
 
 여기서, <img src="../../assets/ef7c7b37a946ffcaa56336beab3b7b79c390d7271b5b1d9fff7f67c4d34f5659.gif" alt="KCSC image"> : 주강관에 용접된 지강관 면의 유효폭
 
-<img src="../../assets/29d750ce368b6bb691fd295a631ac883e2535b19edc9c1dab31ce9fbac13e7bb.gif" alt="KCSC image">            (4.2-39)
+$$
+= [10 / (B / t)] [(F_y t) / (F_{ybi} t_{bi})] B_{bi} \le B_{bi} \tag{4.2-39}
+$$
 
 <img src="../../assets/91aae26f2dbc1fb0ba5dc893181abe83050f2ab75ce00b5e2413aef79c36e333.gif" alt="KCSC image"> : 겹친 브레이스에 용접된 지강관 면의 유효폭           <img src="../../assets/acc0b7d0bd745104d719c0b85a6e9097123e915012836ab78c9f17edb887772a.gif" alt="KCSC image">         (4.2-40)
 
@@ -1360,11 +1382,15 @@ $$
 
 ① <img src="../../assets/9ad9126c36a011250b35c8437cdbab54a89631b3f17fdffee907092ec221e29e.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/6d79c52229331e32826a57fbdc956f56390122ed4ba3f306c1e62417ae982a16.gif" alt="KCSC image">              (4.2-41)
+$$
+L_e = \frac{2 (H_b - 1.2 t_b)}{\sin \theta} + (B_b - 1.2 t_b) \tag{4.2-41}
+$$
 
 ② <img src="../../assets/432d51a8bc54bcf925428ceed2f9ee0f39df6ce862656b73ea16f12301f42c13.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/b0217b9098c1242e9e1e4287d985fc01856c36b990364c6bf60f5d2dfd2aa682.gif" alt="KCSC image">                    (4.2-42)
+$$
+L_e = \frac{2(H_b - 1.2t_b)}{\sin\theta} \tag{4.2-42}
+$$
 
 50<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">와 60<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">사이의 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
 
@@ -1372,11 +1398,15 @@ $$
 
 ① <img src="../../assets/9ad9126c36a011250b35c8437cdbab54a89631b3f17fdffee907092ec221e29e.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/cf39b1594e4a644348f3ee27c34629daa8868d76304e65aee79d9e8a0482d84b.gif" alt="KCSC image">              (4.2-43)
+$$
+L_e = \frac{2(H_b - 1.2t_b)}{\sin\theta} + 2(B_b - 1.2t_b) \tag{4.2-43}
+$$
 
 ② <img src="../../assets/432d51a8bc54bcf925428ceed2f9ee0f39df6ce862656b73ea16f12301f42c13.gif" alt="KCSC image">인 경우
 
-<img src="../../assets/6d79c52229331e32826a57fbdc956f56390122ed4ba3f306c1e62417ae982a16.gif" alt="KCSC image">               (4.2-44)
+$$
+L_e = \frac{2 (H_b - 1.2 t_b)}{\sin \theta} + (B_b - 1.2 t_b) \tag{4.2-44}
+$$
 
 ③  50<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">와 60<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image"> 사이의 <img src="../../assets/d1ff872b574c0addb8453c31a117742c80b0b227145a4998ddb4e994181a6d6e.gif" alt="KCSC image">값에 대한 <img src="../../assets/f7313b8a168df380c2c670f56ac6f31e8e743be6f09d8888d101d5283d735c96.gif" alt="KCSC image">를 구하기 위하여 직선보간법을 사용한다.
 
@@ -1388,27 +1418,39 @@ $$
 
 ①  25%≤<img src="../../assets/64d7662a07cd42d1af31de414187a87dc946ae7eff3bde84e21385536aca3dd7.gif" alt="KCSC image">&lt;50%인 경우
 
-<img src="../../assets/44f1b8c96dddd772b9ebced14a1b655bb4ccd2c32d02ab73337db7c37b3f4f0a.gif" alt="KCSC image">    (4.2-45)
+$$
+l_{e,i} = \frac{2 O_v}{50} \left[ \left( 1 - \frac{O_v}{100} \right) \left( \frac{H_{bi}}{\sin\theta_i} \right) + \frac{O_v}{100} \left( \frac{H_{bi}}{\sin(\theta_i + \theta_j)} \right) \right] + b_{eoi} + b_{eoj} \tag{4.2-45}
+$$
 
 ②  50%≤<img src="../../assets/64d7662a07cd42d1af31de414187a87dc946ae7eff3bde84e21385536aca3dd7.gif" alt="KCSC image">&lt;80%인 경우
 
-<img src="../../assets/b1589d9cc977d36c6adf64df2907cc44a1657800b7a117dca2a636d3b9f7bb6a.gif" alt="KCSC image">  (4.2-46)
+$$
+l_{e,i} = 2 \left[ \left( 1 - \frac{O_v}{100} \right) \left( \frac{H_{bi}}{\sin\theta_i} \right) + \frac{O_v}{100} \left( \frac{H_{bi}}{\sin(\theta_i + \theta_j)} \right) \right] + b_{eoi} + b_{eoj} \tag{4.2-46}
+$$
 
 ③  80%≤<img src="../../assets/64d7662a07cd42d1af31de414187a87dc946ae7eff3bde84e21385536aca3dd7.gif" alt="KCSC image">&lt;100%인 경우
 
-<img src="../../assets/25b5383fe16cecd8f8df90f11fb5f2aa4dab068ebc04c68f49efc2c3d85725e3.gif" alt="KCSC image">  (4.2-47)
+$$
+l_{e,i} = 2 \left[ \left( 1 - \frac{O_v}{100} \right) \left( \frac{H_{bi}}{\sin\theta_i} \right) + \frac{O_v}{100} \left( \frac{H_{bi}}{\sin(\theta_i + \theta_j)} \right) \right] + B_{bi} + b_{eoi} \tag{4.2-47}
+$$
 
 <img src="../../assets/2af434fbb0b11c6129b46352fcc2b7f00a9784938467032d655369d9b4351435.gif" alt="KCSC image"> 또는 <img src="../../assets/af677ee54bd4f499c78cd1505f715478a2ad40705ca253a992bc9643be61a74c.gif" alt="KCSC image">일 경우, <img src="../../assets/459a839a95e18dba93390fe2a18ec5fcb511f5781d839fac356e62d28ea30640.gif" alt="KCSC image">는 <img src="../../assets/a93aa8b7649743a35c3106364069251a5b2723e5844dc3176df892145fb733e0.gif" alt="KCSC image">를 초과해서는 안 되며, <img src="../../assets/2af434fbb0b11c6129b46352fcc2b7f00a9784938467032d655369d9b4351435.gif" alt="KCSC image"> 또는 <img src="../../assets/9560e24bc4175691a4ed3c8d066d301d1e3cd86421205f8933b39f7237beeea5.gif" alt="KCSC image">일 경우, <img src="../../assets/c0a4a79f7d3573f8414a177634fbb6c69d67251a86b8e22a6ce5371391345929.gif" alt="KCSC image">는 <img src="../../assets/59a97c010f5a398ebc5b164a296dbf44dfeadfc675c37cd327e96202e3eefb61.gif" alt="KCSC image">를 초과해서는 안 된다.
 
 겹쳐진 지강관에 대한 총유효용접길이는
 
-<img src="../../assets/cadc33a345ac96b4f1d187d2cf78964a705c71ab9028c6f121ed84b7de5bd936.gif" alt="KCSC image">                   (4.2-48)
+$$
+l_{e,j} = \frac{2 H_{bj}}{\sin\theta_j} + 2 b_{eoj} \tag{4.2-48}
+$$
 
-<img src="../../assets/9faff40388ce1833379dce4c4d1f55821ecdd3788b8dccbb60b94268cc9fb638.gif" alt="KCSC image">               (4.2-49)
+$$
+b_{eoj} = \frac{10}{B/t} \left( \frac{F_y t}{F_{ybj} t_{bj}} \right) B_{bj} \le B_{bj} \tag{4.2-49}
+$$
 
 <img src="../../assets/6af6de0cecf7c4d895632b287a5728b5b8eba68a99c69455a1a8514de61528d8.gif" alt="KCSC image"> 또는 <img src="../../assets/8109f656d10eb5fcc93870397809c2ab1208fb971908a5a96ea138e5f9ae469e.gif" alt="KCSC image">인 경우,
 
-<img src="../../assets/5d083cddaf606374ddb6da13871c338b9c3b6cbcfb62bdc5c373ef3134aed518.gif" alt="KCSC image">                 (4.2-50)
+$$
+l_{e,j} = \frac{2(H_{bj} - 1.2t_{bj})}{\sin\theta_j} \tag{4.2-50}
+$$
 
 #### 4.2.3 강관 간의 모멘트접합
 
@@ -1472,11 +1514,15 @@ $$
 
 ① 주강관 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image"> )
 
-<img src="../../assets/83ba975e6e624e90887eb1ecde94655981b825e1d9ab012067e3cd06e81f508b.gif" alt="KCSC image">                (4.2-53)
+$$
+M_n \sin\theta = 5.39 F_y t^2 \gamma^{0.5} \beta D_b Q_f \tag{4.2-53}
+$$
 
 ② 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/8f82b46f6ad2f48e74885c21f75b7db18eff4d987d809ed250b3c54382f2963a.gif" alt="KCSC image">             (4.2-54)
+$$
+M_n = 0.6 F_y t D_b^2 [(1 + 3\sin\theta) / 4\sin^2\theta] \tag{4.2-54}
+$$
 
 (2) <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 이면 이 한계상태는 검토할 필요가 없다.
 
@@ -1486,11 +1532,15 @@ $$
 
 ① 주강관 소성화의 한계상태(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image"> )
 
-<img src="../../assets/cca0b7bd419afa3d0057d30d5444f77d127045cbe9d5334e534bec666204ddee.gif" alt="KCSC image">            (4.2-55)
+$$
+M_n \sin\theta = F_y t^2 D_b [3.0 / (1 - 0.81\beta)] Q_f \tag{4.2-55}
+$$
 
 ② 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/aa20bfbab8437555fda81786d6a26525874a19a8b108113c91750049c7f79aad.gif" alt="KCSC image">               (4.2-56)
+$$
+M_n = 0.6 F_y t D_b^2 [(3 + \sin\theta) / 4\sin^2\theta] \tag{4.2-56}
+$$
 
 (2) <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 이면 이 한계상태는 검토할 필요가 없다.
 
@@ -1498,7 +1548,9 @@ $$
 
 (1) 지강관의 압축력, 면내 휨모멘트, 면외 휨모멘트 또는 이러한 하중효과들의 조합력을 받는 연결부(접합부)는 다음을 만족해야 한다.
 
-<img src="../../assets/b6644ebcf2732af60c3b9da5fc666aaf358ecdbd920c4042e86cae039bdb7241.gif" alt="KCSC image">   (4.2-57)
+$$
+(P_u/\phi P_n)+(M_{u-ip}/\phi M_{n-ip})^2+(M_{u-op}/\phi M_{n-op}) \le 1\cdot 0 \tag{4.2-57}
+$$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합을 사용하는 지강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
@@ -1522,7 +1574,9 @@ $$
 
 ②  주강관이 압축인 경우
 
-<img src="../../assets/c7932936d9b686393089a3ab4fa382167b978b936e3322fd1407f878c3b13b3a.gif" alt="KCSC image">                  (4.2-58)
+$$
+Q_f = (1.3 - 0.4 U/\beta) \le 1 \tag{4.2-58}
+$$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비    (4.2-59)
 
@@ -1566,13 +1620,17 @@ $$
 
 (1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/d8823dce94281e3277104d502758b043670fffc99f49f2cc0149b4af02b244d9.gif" alt="KCSC image">      (4.2-60)
+$$
+M_n = F_y t^2 H_b [(1/2\eta) + 2/(1-\beta)^{0\cdot 5} + \eta/(1-\beta)] Q_f \tag{4.2-60}
+$$
 
 <img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 
 (2) 측벽 국부좌굴의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/88f822d3aaa384cb0d3dd1994b6629cbff33bc1b52289f031bab3687ba5c3917.gif" alt="KCSC image">                   (4.2-61)
+$$
+M_n = 0\cdot 5 F_y^* t (H_b + 5t)^2 \tag{4.2-61}
+$$
 
 여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image">: T형 접합에 대하여 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">
 
@@ -1582,7 +1640,9 @@ $$
 
 (3) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/cbb2a96945f69ee97bc2f5aebb7745d596a0f0216353fb4925941feb77c963af.gif" alt="KCSC image">             (4.2-62)
+$$
+M_n = F_{yb} [ Z_b - (1 - b_{eoi}/B_b) B_b H_b t_b ] \tag{4.2-62}
+$$
 
 여기서, <img src="../../assets/257a0e80e937c256ece198838e113bb4efe0ab759e8a016e2cae22f8f37d9038.gif" alt="KCSC image">         (4.2-63)
 
@@ -1596,13 +1656,17 @@ $$
 
 (1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/927c2040d0a5b3fc3a9cde9a0b65634f7d70e4409e01e5c78371753175581503.gif" alt="KCSC image">      (4.2-64)
+$$
+M_n = F_y t^2 [0\cdot 5 H_b(1+\beta)/(1-\beta) + [2BB_b(1+\beta)/(1-\beta)]^{0\cdot 5}] Q_f \tag{4.2-64}
+$$
 
 <img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image"> 이상이면 이 한계상태는 검토할 필요가 없다.
 
 (2) 측벽 국부항복의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/3157ecad296b1e01fdb055600cac03c2f7b969205a369c6a45fe7e804c382ec0.gif" alt="KCSC image">                 (4.2-65)
+$$
+M_n = F_y^* t(B-t)(H_b+5t) \tag{4.2-65}
+$$
 
 여기서, <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image"> : T형 접합에 대하여 <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image">
 
@@ -1612,7 +1676,9 @@ $$
 
 (3) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
 
-<img src="../../assets/8edb2ebc46056b9192f48dd6ab427e3dc26f4fddf4ed238c2bf1899d06e06618.gif" alt="KCSC image">            (4.2-66)
+$$
+M_n = F_{yb} [Z_b - 0\cdot 5(1-b_{eoi}/B_b)^2 B_b^2 t_b] \tag{4.2-66}
+$$
 
 여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">           (4.2-67)
 
@@ -1622,7 +1688,9 @@ $$
 
 (4) 주강관 뒤틀림의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
 
-<img src="../../assets/aa490f73bf3d7413d6cae6b54a7d7c9a1b24f676ece94d7558367a71b311d609.gif" alt="KCSC image">             (4.2-68)
+$$
+M_n = 2F_y t [ H_b t + [BHt(B+H)]^{0\cdot 5} ] \tag{4.2-68}
+$$
 
 주강관 뒤틀림이 다른 조치에 의하여 방지되어 있다면 X형 접합 또는 T형 접합에서 이 한계상태는 검토할 필요가 없다.
 
@@ -1630,7 +1698,9 @@ $$
 
 (1) 지강관의 압축력, 면내 휨모멘트, 면외 휨모멘트 또는 이러한 하중효과들의 조합력을 받는 연결부(접합부)는 다음을 만족해야 한다.
 
-<img src="../../assets/b6644ebcf2732af60c3b9da5fc666aaf358ecdbd920c4042e86cae039bdb7241.gif" alt="KCSC image">    (4.2-69)
+$$
+(P_u/\phi P_n)+(M_{u-ip}/\phi M_{n-ip})^2+(M_{u-op}/\phi M_{n-op}) \le 1\cdot 0 \tag{4.2-69}
+$$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합을 사용하는 지강관의 소요축강도 (N)
 
