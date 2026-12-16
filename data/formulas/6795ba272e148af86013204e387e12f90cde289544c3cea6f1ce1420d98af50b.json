@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "0.83 \\left[ 0.06 + \\left( \\frac{S}{4300} \\right)^{0\\cdot 4} \\left( \\frac{S}{L} \\right)^{0\\cdot 3} \\left( \\frac{K_g}{L t_s^3} \\right)^{0\\cdot 1} \\right]"
+}

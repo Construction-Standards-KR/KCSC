@@ -2073,7 +2073,7 @@ $$
 N_{cm} = N_c [1 + 0.2 (B / L)] [1 - 1.3 (H / V)] \tag{3.2-24}
 $$
 
-여기서, <img src="../../assets/53f6db582139d9e64c876cd560aee0b464368d6f10105019620a1fed2d619948.gif" alt="KCSC image"> = 5.0 = 비교적 평평한 지반, 식 (3.2-23)에 사용
+여기서, $`N_c`$ = 5.0 = 비교적 평평한 지반, 식 (3.2-23)에 사용
 
 = 7.5 = 비교적 평평한 지반, 식 (3.2-24)에 사용
 
@@ -2143,7 +2143,7 @@ $`s_c`$= 1.0：연속 기초
 
 = <img src="../../assets/7e422a1f97398476f20d40308382efc62265050c416a9612f396ab8577a68822.gif" alt="KCSC image"> : <img src="../../assets/c1ba24a1cdc82bfffe6c86ae451b467cfbbdc9bac505b715e510925f13bfd95a.gif" alt="KCSC image">인 직사각형 기초          (3.2-29)
 
-여기서, <img src="../../assets/53f6db582139d9e64c876cd560aee0b464368d6f10105019620a1fed2d619948.gif" alt="KCSC image"> = 지지력계수
+여기서, $`N_c`$ = 지지력계수
 
 <img src="../../assets/763f24f1fe3191e8ac69dd9bcca5b27e489515aee4156c1dfbd2f1c8980a080f.gif" alt="KCSC image"> = 수정 지지력 계수
 
