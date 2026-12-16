@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{nv} = [4.0(F_u / F_{sy}) - 1.52](t / L_w)^{0.33} L_w t F_u"
+}
