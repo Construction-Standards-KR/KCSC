@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{b}{t_s} \\le 0.408 \\sqrt{\\frac{E}{f_a + \\frac{f_b}{3}}} \\le 12"
+}

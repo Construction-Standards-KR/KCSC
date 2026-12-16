@@ -56,7 +56,9 @@ KDS 14 31 10의 해당 규정을 따른다.
 
 ② 프라잉 작용에 의한 인장력은 다음과 같다.
 
-<img src="../../assets/3aa844fd7cd4b99909ad98ebf4f1d0958bb5fd2d6090982038ec07aebcb92d08.gif" alt="KCSC image">                     (4.1-1)
+$$
+Q_u = \left( \frac{3b}{8a} - \frac{t^3}{328000} \right) P_u \tag{4.1-1}
+$$
 
 여기서, <img src="../../assets/590b3daab43dee12f03be9f468a45277a48f0357ba49ac7f441c661acae3bc39.gif" alt="KCSC image"> = 설계하중으로 인한 볼트 1개당 프라잉 인장력(N)으로서 압축인 경우는 0으로 한다.
 
@@ -486,7 +488,9 @@ KDS 24 10 11(4.6.2)에 기술된 해석의 근사적 탄성방법이나, , KDS 2
 
 나. 직교이방성 강바닥판의 단면 치수는 아래의 식을 만족해야 한다.
 
-<img src="../../assets/284c43fea194674ac91d577e0509eb639379edc4d3eb2f111df67732f25dc912.gif" alt="KCSC image">                  (4.10-1)
+$$
+\frac{t_r a^3}{t_{d,eff}^3 h'} \le 400 \tag{4.10-1}
+$$
 
 여기서, <img src="../../assets/4c2de8b0fc370ef84b60757aa4fc14d652479429fe4abd4da8a12a4adf02f12f.gif" alt="KCSC image">= 리브 복부판의 두께(mm)
 
@@ -646,11 +650,15 @@ KDS 24 10 11(4.6.7)의 규정을 적용한다.
 
 전체인장, 국부휨 및 전체 전단력을 동시에 받는 바닥판은 다음을 만족해야 한다.
 
-<img src="../../assets/7472a1194cbb4459c4222b7850238ec98fabb950a213a7853387e7d57b4cd22d.gif" alt="KCSC image">                    (4.11-1)
+$$
+\frac{P_u}{P_r} + \frac{M_{ur}}{M_{rr}} \le 1.33 \tag{4.11-1}
+$$
 
 여기서,
 
-<img src="../../assets/327b0edaec86e8cb35a6fdd279fd727e44688faffc3e473e053e0ed3c8c27905.gif" alt="KCSC image">                 (4.11-2)
+$$
+P_u = A_{d,eff} (f_a^2 + 3 f_{vq}^2)^{0.5} \tag{4.11-2}
+$$
 
 여기서, <img src="../../assets/a6c3c86de65fb5f227f77130906c406886ec17dae473b035d8409937878bee04.gif" alt="KCSC image">   = 바닥판의 전체 축방향 응력(MPa)
 
@@ -672,7 +680,9 @@ KDS 24 10 11(4.6.7)의 규정을 적용한다.
 
 가로보와 바닥판의 설계휨강도는 다음 조건을 만족해야 한다.
 
-<img src="../../assets/29d8662b2f9efe9825c82fe5a4c69575c32b07bc0541e78507457c3866a40c08.gif" alt="KCSC image">                     (4.11-3)
+$$
+\frac{M_{fb}}{M_{rb}} + \frac{M_{ft}}{M_{rt}} \le 1.0 \tag{4.11-3}
+$$
 
 여기서, <img src="../../assets/db39b6b39c53bc81e73c17bd7e81d51283ba856147119a5f75a689ea279a73ae.gif" alt="KCSC image"> = 설계하중에 의해 가로보에 작용되는 모멘트(N․mm)
 
@@ -698,7 +708,9 @@ KDS 24 10 11(4.6.7)의 규정을 적용한다.
 
 (1) 아치리브 복부판의 세장비는 다음 식을 만족해야 한다.
 
-<img src="../../assets/0f03d1ecd556cf3aa18dad502caec9a17211bbbd217a75ad9cbb5a9ea49c6e64.gif" alt="KCSC image">                       (4.11-4)
+$$
+\frac{D}{t_w} = k \sqrt{\frac{E}{f_a}} \tag{4.11-4}
+$$
 
 여기서, <img src="../../assets/188beb9737b75f67047e99b1352b5968c1ae954c9d907d70ca7f448787df7df4.gif" alt="KCSC image"> = 설계하중에 의한 축방향응력(MPa)
 
@@ -710,7 +722,9 @@ KDS 24 10 11(4.6.7)의 규정을 적용한다.
 
 (3) 보강재의 폭-두께비는 다음 식을 만족해야 한다.
 
-<img src="../../assets/7d15fab8220fdd1081d123f4e22c6e0971a2b2e745d378303321069e646d264b.gif" alt="KCSC image">                (4.11-5)
+$$
+\frac{b}{t_s} \le 0.408 \sqrt{\frac{E}{f_a + \frac{f_b}{3}}} \le 12 \tag{4.11-5}
+$$
 
 여기서, <img src="../../assets/f7fc3c1972e34b1ad2082ff54428fad17a6b0f10283c58185d79a86605349549.gif" alt="KCSC image">= 모멘트 확대계수를 고려한 설계하중에 의한 최대응력(MPa)
 
@@ -720,11 +734,15 @@ KDS 24 10 11(4.6.7)의 규정을 적용한다.
 
 (1) 복부판 사이에 있는 플랜지의 경우 :
 
-<img src="../../assets/7a1e83e825bb5a0b516201f7860c2dddcc8973273f2a3c22daa0fe62c7c4871b.gif" alt="KCSC image">                    (4.11-6)
+$$
+\frac{b}{t} \le 1.06 \sqrt{\frac{E}{f_a + f_b}} \tag{4.11-6}
+$$
 
 (2) 복부판 외측 플랜지의 경우 :
 
-<img src="../../assets/eba91fcf34c5d90c0a44ba95dda57899287163a006490765be47c7921a0db27f.gif" alt="KCSC image">                 (4.11-7)
+$$
+\frac{b}{t} \le 0.408 \sqrt{\frac{E}{f_a + f_b}} \le 12 \tag{4.11-7}
+$$
 
 ### 4.12 말뚝
 

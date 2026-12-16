@@ -480,7 +480,9 @@ RC, PC, PHC 말뚝의 콘크리트의 허용응력은 표 4.1-3의 값으로 한
 
 (나) 열차하중은 식 (4.2-1)에 의해 분포하중으로 취급해야 한다.
 
-<img src="../../assets/d6b17bcc36b3d782e8cb41a7af689f7c2d0676013741bac4fbed7856d35af9e7.gif" alt="KCSC image">                          (4.2-1)
+$$
+q_2 = \frac{p}{a b} \tag{4.2-1}
+$$
 
 여기서 <img src="../../assets/6ecb055eb0b28c618d2adc264e620e22471cc96fb7d515104d34f7ede4f0245f.gif" alt="KCSC image"> : 환산등분포하중(kN/m2)
 
@@ -740,7 +742,9 @@ RC, PC, PHC 말뚝의 콘크리트의 허용응력은 표 4.1-3의 값으로 한
 
 나. 짧은 변 방향의 휨철근은 식 (4.2-4)으로 결정되는 철근량을 확대기초의 짧은 변의 폭만큼의 중심구간 폭에 걸쳐 균등하게 배치해야 하며, 중심구간폭의 중심선은 기둥 또는 교각의 중심선으로 한다.  나머지 철근량은 기초 중심구간 폭의 외측부분에 균등하게 배치해야 한다.
 
-<img src="../../assets/1a79360837903241d08d2896c8d8dfc77793958d0d150386cb98ad92334c9d96.gif" alt="KCSC image">                     (4.2-4)
+$$
+A_{s,m} = \frac{2}{1 + \beta} A_{s,s} \tag{4.2-4}
+$$
 
 여기서, <img src="../../assets/8dbb8a1d80d1125ea390e34a2f70cc55fff5bd6ba70217edf00bd348a9894c54.gif" alt="KCSC image">: 기초 중심구간 폭에 배치해야 할 철근량(mm2)
 

@@ -672,7 +672,9 @@ $$
 
 또는
 
-<img src="../../assets/c515eaa6fb93e1e47e63b267fb2f71af3360c69bdceda1c08bf83981fb993a37.gif" alt="KCSC image">                    (2.6-13)
+$$
+A_{sh} = 0.12 a h_c \frac{f_{ck}}{f_{yh}} \tag{2.6-13}
+$$
 
 여기서, <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image"> : 띠철근의 수직간격(mm)
 
@@ -724,9 +726,13 @@ $$
 
 ④ 벽체의 전단철근은 연속되어야 하고 균일하게 배치되어야 하며, 공칭전단강도 <img src="../../assets/e8e2e84922724b206993bdab7cb3bb4aa54148d1f1032808323b8fb46fd8d74b.gif" alt="KCSC image">은 식 (2.6-14)와 식 (2.6-15)의 값 중 작은 값을 취한다.
 
-<img src="../../assets/957b266fa17845e67e993bc93d15c6843c07f025dfd78262421aacaf90f46135.gif" alt="KCSC image">                   (2.6-14)
+$$
+V_n = 0.66 \sqrt{f_{ck}} b d \tag{2.6-14}
+$$
 
-<img src="../../assets/f03876086c83597d71f0767d859c61614313ed6d9c05c60e6cb1066552e05340.gif" alt="KCSC image">               (2.6-15)
+$$
+V_n = (0.165 \sqrt{f_{ck}} + \rho_h f_{yh}) b d \tag{2.6-15}
+$$
 
 (5) 중공 원형 교각
 
@@ -800,7 +806,9 @@ $$
 
 다. 2.6(2)⑥다의 식 (2.6-7)에서, <img src="../../assets/1b5998e6233786b8d949a5c814eb6e595b253dbf712d0a6d1cd96e0f236492f2.gif" alt="KCSC image">는 외측 원형후프철근의 중심을 기준으로 형성되는 원형의 지름으로 하여야 한다. 단면의 내측에도 원형후프철근이 배치된 경우에는 식 (2.6-16)에 따라 계산하여야 한다. 여기서 <img src="../../assets/319e4159551c71e4f4a8b2ea1705644a2d0b7af800f153679b93a96ae7ed22f7.gif" alt="KCSC image">는 내측 원형후프철근의 중심을 기준으로 형성되는 원형의 지름이고, <img src="../../assets/e27884c21a83817c0d37fbb9f375e4fb4b99992856cf27a9f7ea125048a572d3.gif" alt="KCSC image">는 내측 원형후프철근의 수직간격이다.
 
-<img src="../../assets/0f8bac698181221122d5597ffdb337da626a85718148634ca43e162ef768a6a4.gif" alt="KCSC image">            (2.6-16)
+$$
+V_s = \frac{\pi}{2} \left( \frac{A_{sp} f_{yh} D_c}{s} + \frac{A_{sp} f_{yh} D_{ci}}{s_i} \right) \tag{2.6-16}
+$$
 
 ### 2.7 지진격리교량의 설계
 
@@ -872,9 +880,13 @@ $$
 
 나. 교량해석은 지진격리받침의 특성을 고려하여 수행한다. 지진격리받침의 비선형거동을 단순화하기 위해서 이중선형모델을 사용할 수 있다. 지진격리받침의 유효강성  및 지진격리시스템의 등가감쇠비 는 식 (2.7-1) 및 식 (2.7-2)에 의해 산출한다. 해석에 사용되는 지진격리받침의 유효강성은 설계변위에서 계산되어야 한다.
 
-<img src="../../assets/91f0551af75672151a6002b8d596a2a69a1128b551a6354d236763f3f1457b0f.gif" alt="KCSC image">                      (2.7-1)
+$$
+k_{eff} = \frac{F_p - F_n}{d_p - d_n} \tag{2.7-1}
+$$
 
-<img src="../../assets/06b5e74236b8bcdd33c3367d37c2f62ef0cfa1c90c00fc2dcf302b37fe4f2795.gif" alt="KCSC image">              (2.7-2)
+$$
+\beta_i = \frac{1}{2\pi} \frac{\text{전체EDC면적}}{\sum (k_{eff} d_i^2)} \times 100(\%) \tag{2.7-2}
+$$
 
 여기서,  : 지진격리장치의 원형시험 시, 한 cycle 동안의 최대부변위량 발생시의 수평력
 
@@ -906,7 +918,9 @@ W : 상부구조물의 총중량이다.
 
 등가지진력을 결정하기 위해서 사용되는 탄성지진응답계수<img src="../../assets/70be1ca7a86fe6615d8c772362cf78481b408eb131e8a8dc57dd65634d027304.gif" alt="KCSC image"> 는 식 (2.7-4)의 무차원식으로 구할 수 있다. 단, 값은 보다 크게 취할 필요는 없다.
 
-<img src="../../assets/c3d9f8c10c5b1693e96d9dcdd65b657730873c4ffbd4471ffeb8e548d2bacc78.gif" alt="KCSC image">                   (2.7-4)
+$$
+C_s = \frac{K_{eff} \times d}{W} = \frac{A S_i}{T_{eff} B} \tag{2.7-4}
+$$
 
 지반에 대한 상부구조의 총변위 <img src="../../assets/57adfee48ac38c5be5d46905e1625e2be8cf004f5e10459acf76d67f8fe95062.gif" alt="KCSC image">는 식 (2.7-5)로 구한다.
 
@@ -918,7 +932,9 @@ W : 상부구조물의 총중량이다.
 
 유효주기 는 식 (2.7-6)으로 구한다.
 
-<img src="../../assets/a6ace7260833596726c223a20b241ef057c2a91ebf053c84d36d4a8043534806.gif" alt="KCSC image">                     (2.7-6)
+$$
+T_{eff} = 2\pi \sqrt{\frac{W}{K_{eff} g}} \tag{2.7-6}
+$$
 
 여기서, 는 지진격리교량의 유효강성이다.
 
@@ -1060,7 +1076,9 @@ W : 상부구조물의 총중량이다.
 
 (2) 소요 응답수정계수는 식 (2-1)에 따라 결정한다. 지진하중에 따른 탄성지진모멘트는 2.6(2)②의 휨강성을 적용한 탄성해석을 수행하여 결정하며, 2.2(4)의 규정에 따라 조합해야 한다.
 
-<img src="../../assets/2425335ef256b28de52f8a31d910b3c183440ce388691492d3f564b15e6bc74f.gif" alt="KCSC image">                         (2-1)
+$$
+R_{req} = \frac{M_{el}}{\phi M_n} \tag{2-1}
+$$
 
 여기서, <img src="../../assets/0139aeeee6c82bb686b62acf2181ac4c60572d3b77a4483f1dfb0084c40ef161.gif" alt="KCSC image"> : 소요 응답수정계수
 
@@ -1072,17 +1090,25 @@ W : 상부구조물의 총중량이다.
 
 (4) 소요 응답수정계수가 1.0 이상인 소성힌지구역의 소요 변위연성도 <img src="../../assets/aa266b91205d99e657108d551817ca0488278b637c0377f1441d276ede0135a0.gif" alt="KCSC image">는 식 (2-2)에 따라 결정한다. 교량의 주축방향 1차 모드 주기 <img src="../../assets/deb9d27053e7ae4de0bafb409a6d5b5010a75001c8fb848258b7dcefac1f1ab1.gif" alt="KCSC image">가 통제주기 <img src="../../assets/b1e15184201f29b51f41a2fececc0761b1c2fca981d77dc066208e3debe0aa74.gif" alt="KCSC image">의 1.25배보다 작은 경우에는 변위연성도-응답수정계수 상관계수 <img src="../../assets/e30f3dfeb9a3763e1c2f1141e28572f5639352aea5d89da8066766a252a8c507.gif" alt="KCSC image">을 식 (2-3)에 따라 결정하며, 그 외에는 1.0으로 한다. 통제주기 <img src="../../assets/b1e15184201f29b51f41a2fececc0761b1c2fca981d77dc066208e3debe0aa74.gif" alt="KCSC image">는 2.3(2)①의 식 (2.3-1)로 계산되는 탄성지진응답계수 <img src="../../assets/83d72cc9ab86a94f96d73ada2816f2474f99c6461b1dc74e00e426e21b97ad7c.gif" alt="KCSC image">가 제한값 2.5A와 같아지는 주기로서, 지반조건 Ⅰ,Ⅱ, Ⅲ, Ⅳ에 대하여 0.33초, 0.44초, 0.61초, 0.94초를 각각 적용한다.
 
-<img src="../../assets/6f433733d5611fc55c97ea2f4b18ce1849606257f6620fcecc603049ecad707e.gif" alt="KCSC image">                        (2-2)
+$$
+\mu_{\Delta} = \lambda_{DR} R_{req} \tag{2-2}
+$$
 
-<img src="../../assets/b20b88a567265d03b5efe81daac6a25407c0257af56261aaaa4ae4b53c7e2e5e.gif" alt="KCSC image">                (2-3)
+$$
+\lambda_{DR} = \left( 1 - \frac{1}{R_{req}} \right) \frac{1.25 T_s}{T} + \frac{1}{R_{req}} \tag{2-3}
+$$
 
 (5) 소요 변위연성도의 최댓값은 식 (2-4)에 따라 결정한다.
 
-<img src="../../assets/1ba5c51cfd2d779e18b997e394c68ad372e5f78d5b5340e557b8ff066cf8cc18.gif" alt="KCSC image">                    (2-4)
+$$
+\mu_{\Delta, \text{max}} = 2 (L_s / h) \le 5.0 \tag{2-4}
+$$
 
 (6) 소요 곡률연성도 <img src="../../assets/55b12115348311db2f7b502aec35b416acc825e1ce2443b03e192b3c996b5815.gif" alt="KCSC image">는 식 (2-5)에 따라 결정해야 한다.
 
-<img src="../../assets/73d85f87b69d2465293e314a72b1ff77b3008f9a669f62c91b0aaa0f117f5507.gif" alt="KCSC image">                (2-5)
+$$
+\mu_{\phi} = \frac{\mu_{\Delta} - 0.5 \left\{ 0.7 + 0.75 \left( \frac{h}{L_s} \right) \right\}}{0.13 \left( 1.1 + \frac{h}{L_s} \right)} \tag{2-5}
+$$
 
 여기서, <img src="../../assets/06e27fcf1e80a7e565eac02b0c02e72c74fb484407d5972f8d11f3ae46e362f1.gif" alt="KCSC image"> : 고려하는 방향으로의 단면 최대 두께
 
@@ -1106,13 +1132,21 @@ $$
 
 <img src="../../assets/8f0440e1881750aa6f33624412df9797f561bd44029b80643f7310ad6caaa8b6.gif" alt="KCSC image"> : 나선철근의 수직간격(mm)
 
-<img src="../../assets/4496cdbf3d67d35cb221994706e65e248467703ede215df93768c21842353f7d.gif" alt="KCSC image">                    (3-2)
+$$
+\rho_s = 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \tag{3-2}
+$$
 
-<img src="../../assets/8e09fc5b2bb8c50baeaf9d7d78fb6a21e9231e14150485a432a919c48d2a6319.gif" alt="KCSC image">               (3-3)
+$$
+\alpha = 3 ( \mu_{\phi} + 1 ) \frac{P_u}{f_{ck} A_g} + 0.8 \mu_{\phi} - 3.5 \tag{3-3}
+$$
 
-<img src="../../assets/4d9d6a86f797fbb45a8f260e110485dac1d84901a00a61691d0548a6ea5ceb49.gif" alt="KCSC image">                        (3-4)
+$$
+\beta = \frac{f_y}{350} - 0.12 \tag{3-4}
+$$
 
-<img src="../../assets/68ec622ca9ba4a2f06d8289a6ffa7db824a04d3d15ba610b06022abd4a1f33da.gif" alt="KCSC image">                      (3-5)
+$$
+\gamma = 0.1 ( \rho_l - 0.01 ) \tag{3-5}
+$$
 
 여기서, <img src="../../assets/2cfd4723f5b0014987dcf2cff8cbd413ae6639172b85f666595516b3e20922e2.gif" alt="KCSC image"> : 콘크리트의 설계기준 압축강도(MPa)
 
@@ -1132,7 +1166,9 @@ $$
 
 (4) 사각형기둥에서 심부구속 횡방향철근의 총 소요 단면적 <img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">는 식 (3-6)로 결정한다.
 
-<img src="../../assets/3eb754f85e298c1e7d3081f2e0ec8dc10a8bcb3fc9ebfc23ebb2c5778fdd6341.gif" alt="KCSC image">               (3-6)
+$$
+A_{sh} = 0.9 a h_c \left( 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \right) \tag{3-6}
+$$
 
 여기서, <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image"> : 띠철근의 수직간격(mm)
 
@@ -1148,7 +1184,9 @@ $$
 
 (3) 단부구역의 공칭전단강도는 식 (4-1)에 따라야 하며, 단부구역을 제외한 구역의 공칭전단강도는 2.6(2)⑥의 규정에 따른다.
 
-<img src="../../assets/ac1e60df9e0a7828d8848548310a4b9cd705f3671c7e5405e6bd04c49c68ba04.gif" alt="KCSC image">                      (4-1)
+$$
+V_n = V_c + V_s + V_p \tag{4-1}
+$$
 
 여기서, <img src="../../assets/8bae99e4d8938f5726660d8afbe20a8594c0cf245630c192d93e352ec4f8928e.gif" alt="KCSC image"> : 콘크리트에 의한 공칭전단강도
 
@@ -1158,13 +1196,19 @@ $$
 
 (4) 콘크리트에 의한 공칭전단강도는 전단강도를 검토하는 기둥의 주축에 대한 소요 변위연성도 <img src="../../assets/aa266b91205d99e657108d551817ca0488278b637c0377f1441d276ede0135a0.gif" alt="KCSC image">를 고려하여 식 (4-2)에 따라 계산해야 한다. 소요 변위연성도가 2.0 이하인 경우에는 계수 k로 0.3을 적용하며, 소요 변위연성도가 2.0을 초과하는 경우에는 식 (4-3)에 따른 값을 적용해야 한다. 전단 유효단면적 <img src="../../assets/6729a363beacecefcf59c15aff5bee6faf173d899f4f48a63e4a70b07847bcfb.gif" alt="KCSC image">는 원형단면과 사각형단면에 대하여 기둥 총단면적 <img src="../../assets/09c17d09110f2ebe5aa0fc2dfe02679202a09d36877e0479fe7e2de1a52f89ea.gif" alt="KCSC image">의 0.8배를 적용하며, I형 단면이나 사각형 중공단면과 같이 복부가 구분되는 단면은 복부폭과 유효깊이의 곱(<img src="../../assets/e1beb5022cd4700e74952ff3c00f46573a4c9b049bc8352b391eb1910f1a39d7.gif" alt="KCSC image">)을 적용한다.
 
-<img src="../../assets/aad866ea9966eb08d7930694b5ccc986e18c032ce58a43c7dfcd483568d7b2c3.gif" alt="KCSC image">                        (4-2)
+$$
+V_c = k \sqrt{f_{ck}} A_e \tag{4-2}
+$$
 
-<img src="../../assets/8a6272c2e96c307854ad8e53acef7c8cefd684e8a0dd6839132d16dfb7a5f1e3.gif" alt="KCSC image">                    (4-3)
+$$
+k = 0.3 - 0.1 ( \mu_{\Delta} - 2 ) \tag{4-3}
+$$
 
 (5) 전단철근에 의한 공칭전단강도를 결정할 때 사각형 띠철근단면에 대해서는 식 (4-4), 원형단면의 나선철근 또는 원형 후프띠철근에 대해서는 식 (4-5)를 적용한다. 원형 후프띠철근에 보강띠철근이 추가된 경우에는 식 (4-6)으로 계산되는 보강띠철근에 의한 공칭전단강도를 추가할 수 있다.
 
-<img src="../../assets/b66ef44e7cf6fb6cf66e211831e24304373bd176889503254147b71e17a6d670.gif" alt="KCSC image">                        (4-4)
+$$
+V_s = \frac{A_v f_{yh} D_c}{s} \tag{4-4}
+$$
 
 $$
 V_s = \frac{\pi}{2} \frac{A_{sp} f_{yh} D_c}{s} \tag{4-5}
@@ -1190,7 +1234,9 @@ $$
 
 (6) 축력 작용에 의한 공칭전단강도는 식 (4-7)을 적용한다.
 
-<img src="../../assets/9706c2e59eeabf452c8a60e58f6ed6969a03a775f9e6c516c92b4efc2bc7761b.gif" alt="KCSC image">                       (4-7)
+$$
+V_p = 0.15 \frac{P_u h}{L_s} \tag{4-7}
+$$
 
 여기서, <img src="../../assets/95aa543fcb03a4ce3db4f7893e6208e980dfd8991876528001101150400ef705.gif" alt="KCSC image"> : 교각의 최소 계수축력(N)
 

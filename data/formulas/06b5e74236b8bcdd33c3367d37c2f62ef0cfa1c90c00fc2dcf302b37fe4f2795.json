@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_i = \\frac{1}{2\\pi} \\frac{\\text{전체EDC면적}}{\\sum (k_{eff} d_i^2)} \\times 100(\\%)"
+}
