@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "w_f = \\sqrt{0.061 t d \\sqrt{E} / f_{av}} \\sqrt[4]{(100 c_f / d)}"
+}

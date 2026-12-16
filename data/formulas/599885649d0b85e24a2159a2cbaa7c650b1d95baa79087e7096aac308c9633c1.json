@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_d = \\frac{(1 + \\beta^2)^2 + 2 \\sum_{i=1}^n \\gamma_i \\omega_i}{\\beta^2 \\left( 1 + 2 \\sum_{i=1}^n \\delta_i \\omega_i \\right)}"
+}
