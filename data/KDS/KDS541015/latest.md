@@ -140,7 +140,7 @@ captured_blocks_sha256: "1180ed7a77090dbd4ecb38acf85d7f9d9473156bb71a997f2093630
 
 · <img src="../../assets/4ef89d081dd2cd3fc27a32884e834e908d87d141c7b20a24fc0b8589527dc719.gif" alt="KCSC image">   : <img src="../../assets/989c8e184c5e846098dbedc8732f7b7614a490bf648cdd1c43fc66b4e4691e07.gif" alt="KCSC image">에서의 유출량(m3/s)
 
-· <img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image">   : 출력(kW)
+· $`p`$   : 출력(kW)
 
 · <img src="../../assets/f7159e5026f39281b262415a40292ea0a4d1fad848cddd6937cd46d177664ea8.gif" alt="KCSC image">   : 산업별 한계생산가치(원/m3)
 

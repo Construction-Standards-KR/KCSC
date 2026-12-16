@@ -232,7 +232,7 @@ $$
 
 여기서,
 
-<img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">      =지역 연 평균 기온(℃)
+$`T`$      =지역 연 평균 기온(℃)
 
 $`T_0`$     =기준온도, 확산계수 측정실험 시 온도로 한다(일반적으로 <img src="../../assets/4760cb95f2f2a7cb802cd1853aae95fe562eb44e8dd078e934edb217a78e7abf.gif" alt="KCSC image">).
 

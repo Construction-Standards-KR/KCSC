@@ -498,7 +498,7 @@ DS-3800(배전선로 내뢰기준)의 3.1항 (2)호 “선로와 피뢰기간의
 
 #### 1.4 기호
 
-<img src="../../assets/92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif" alt="KCSC image"> : 보호도체 굵기(㎟)
+$`S`$ : 보호도체 굵기(㎟)
 
 <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image"> : 보호 장치 동작시간(초)
 
@@ -506,7 +506,7 @@ DS-3800(배전선로 내뢰기준)의 3.1항 (2)호 “선로와 피뢰기간의
 
 $`k`$ : 도체 재질(구리도체 적용), 초기온도와 최종온도에 따라 정해지는 계수
 
-<img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image"> : 한국전력공사 배전용 변압기 용량
+$`p`$ : 한국전력공사 배전용 변압기 용량
 
 (154 kV/22.9 kV/6.6 kV, 60 MVA)
 
@@ -574,7 +574,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 <img src="../../assets/52e36804a47fe07eb63d48369a9a7d65d9d30cb76f88685151ebf4302e1006dd.gif" alt="KCSC image"> <img src="../../assets/2c6e901e2b8986c4a3b0a7c6ab5a24ec0c0cdac3a0afc51021048d15c1749288.gif" alt="KCSC image"> ㎟
 
-여기서, <img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image"> : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
+여기서, $`i`$ : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
 
 ② 지락전류 계산식
 
@@ -660,7 +660,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 #### 1.4 기호
 
-<img src="../../assets/92f29996b2b0d183fd84da8ee6d1f5b0fc63c62bda99635715909a582a0e0dbd.gif" alt="KCSC image"> : 보호도체 굵기\[㎟\]
+$`S`$ : 보호도체 굵기\[㎟\]
 
 <img src="../../assets/c76667294855bbe415c6b871dd9aefed4bd22ee0dce877b86e22b6bc9e8c8474.gif" alt="KCSC image"> : 보호장치 동작시간\[sec\]
 
@@ -668,7 +668,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 $`k`$ ; 도체 재질(구리도체 적용), 초기온도와 최종온도에 따라 정해지는 계수
 
-<img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image"> : 변압기 용량\[kVA\]
+$`p`$ : 변압기 용량\[kVA\]
 
 <img src="../../assets/26005f58bc1cdfd937fce48c1f67039ee1eccdb1101fae6d9eecdd4b8ece3e76.gif" alt="KCSC image"> : 변압기 선간전압(380 V)
 
@@ -752,7 +752,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 <img src="../../assets/52e36804a47fe07eb63d48369a9a7d65d9d30cb76f88685151ebf4302e1006dd.gif" alt="KCSC image"> <img src="../../assets/2c6e901e2b8986c4a3b0a7c6ab5a24ec0c0cdac3a0afc51021048d15c1749288.gif" alt="KCSC image">  ㎟
 
-여기서, <img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image"> : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
+여기서, $`i`$ : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
 
 ② 지락전류 계산식
 
@@ -784,7 +784,7 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 <img src="../../assets/6372e8436f86443fdaa7c25a12776ed8aa62ae8cf77d862153482b73eb2ef5c2.gif" alt="KCSC image">: 보호도체온도 160℃일 때 저항조정계수
 
-<img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf0f3a7a434364ed03e4965bc.gif" alt="KCSC image">: 0.83577 <img src="../../assets/7e90c939d36aad66b097b3ace76744fc32e21bff9eaa72422fc2daa33f4724d9.gif" alt="KCSC image">: 160℃
+$`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf0f3a7a434364ed03e4965bc.gif" alt="KCSC image">: 0.83577 <img src="../../assets/7e90c939d36aad66b097b3ace76744fc32e21bff9eaa72422fc2daa33f4724d9.gif" alt="KCSC image">: 160℃
 
 <img src="../../assets/ba134e778a24d53e46af8431d61089a5b23c7a53e9fdedf96cf4b7f7e44ed499.gif" alt="KCSC image">
 

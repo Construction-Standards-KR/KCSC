@@ -896,7 +896,7 @@ $`A_2`$  : 관수로의 단면적(<img src="../../assets/3f187bfeb1f9e1ab64e35f9
 
 <img src="../../assets/158b1a53c9d58c560578327bd520248069b203eb5fc91d4868fc06ced5c51b12.gif" alt="KCSC image">  : 중력가속도(m/sec2)
 
-<img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">  : 안전계수 (2.0 ~ 2.5)
+$`a`$  : 안전계수 (2.0 ~ 2.5)
 
 ##### 4.12.2.3 압력수조 (Air chamber or Pressure vessel)
 

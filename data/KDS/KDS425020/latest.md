@@ -520,7 +520,7 @@ captured_blocks_sha256: "645f310b190effd10ee0f8435a5edc24f4aee0c616cbe3692981c35
 
 <img src="../../assets/dbf3eff6eab7ce525d770874be294d216df6d056f03929641d820126a0c32e88.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image"> : <img src="../../assets/a2f13bd2924eea458abcc73cf25540ff39296b597782f249886b2c4f41391d34.gif" alt="KCSC image"> 방향별 목골조 수
+여기서,  $`n`$ : <img src="../../assets/a2f13bd2924eea458abcc73cf25540ff39296b597782f249886b2c4f41391d34.gif" alt="KCSC image"> 방향별 목골조 수
 
 <img src="../../assets/02c021b4c3f7cb14962ba1afd4de1fd3accd681ed6bc2cda4773e55b170c7a02.gif" alt="KCSC image"> : 개별 목골조의 개구부율에 따른 목골조전단벽계수(표 4.10-17)
 

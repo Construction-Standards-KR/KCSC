@@ -236,7 +236,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif" alt="KCSC image">            =강재의 전단탄성계수(MPa) (4.6.1.2)
 
-·<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">             =단면2차모멘트(mm4) (4.6.1.2)
+·$`i`$             =단면2차모멘트(mm4) (4.6.1.2)
 
 ·<img src="../../assets/ed0d4ef86e666265ff0939155eff65f0bd4ed1ada62685681d77fa76e7cb813d.gif" alt="KCSC image">            =수평보강재의 단면2차모멘트(mm4) (4.7.11.2)
 
@@ -274,7 +274,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/4b7dc6a94971267358a0dfb4ed6740418086336df1a8cdf0eb074c3586482c78.gif" alt="KCSC image">          =무한수명 응력범위(cut-off Limit)에 해당하는 응력범위 반복횟수 (4.2.1.2)
 
-·<img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">            =트럭당 응력범위의 반복횟수; 강재에 대한 콘크리트의 탄성계수비; 전단연결재의 수; 볼트의 수 (4.2.1.2)
+·$`n`$            =트럭당 응력범위의 반복횟수; 강재에 대한 콘크리트의 탄성계수비; 전단연결재의 수; 볼트의 수 (4.2.1.2)
 
 ·<img src="../../assets/7e4dfd6822f93bb8f55e3a80eed35720a17e1a5f935a0dcd89da814ed0cc9282.gif" alt="KCSC image">           =공칭강도; 공칭지압강도; 공칭압축강도 (4.6.1.2)
 
@@ -294,7 +294,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/6588fb53a5afc2ff91e283539c2b95568b74586607bc7e665f08299680d91140.gif" alt="KCSC image">            =콘크리트 바닥판의 두께(mm); 보강재의 두께(mm) (4.7.11.2)
 
-·<img src="../../assets/f0ffa98879188d7a199a435562bb4c0c13d36d5c1243cad33fe420a87ad9d12e.gif" alt="KCSC image">           =공칭전단강도(N) (4.8)
+·$`V_n`$           =공칭전단강도(N) (4.8)
 
 ·<img src="../../assets/babfefe9cfe1b4c61707813565fbf825921981023f84196c00199396a7106339.gif" alt="KCSC image">           =설계하중에 의한 전단력(N) (4.8)
 
@@ -302,7 +302,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">            =플랜지에 있는 수평보강재의 간격과 웨브에 가장 가까운 플랜지 수평보강재와 웨브간의 거리중 큰 값(mm); 박스거더 단면에서 플랜지의 중심간격(mm) (4.2.1.2)
 
-·<img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">            =플랜지 이음판 설계 시 적용되는 계수 (4.8)
+·$`a`$            =플랜지 이음판 설계 시 적용되는 계수 (4.8)
 
 ·$`\beta`$            =플랜지 유효단면적 계산 시 플랜지 전단면적에 적용되는 계수 (4.8)
 
@@ -604,7 +604,7 @@ $$
 
 <img src="../../assets/f020c064aec129dfb6709c96f17b091e0d03f91574bc027fe7c5a360d5dd5792.gif" alt="KCSC image">            =설계수명(Design Life),(년)
 
-<img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">              =표 4.2-3에서 선택한 트럭 한 대 통과 시 발생하는 응력범위의 반복횟수
+$`n`$              =표 4.2-3에서 선택한 트럭 한 대 통과 시 발생하는 응력범위의 반복횟수
 
 <img src="../../assets/dc711a7683e07abab82c5c82fb726843dafa0447469a0d6c8487d557b413ede6.gif" alt="KCSC image">       =한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값(<img src="../../assets/fdb302678d7aba1034a44b4ef9aef63175293b1356c787c7e68fdde060690709.gif" alt="KCSC image"> : Average Daily Truck Traffic)
 
@@ -726,11 +726,11 @@ $$
 
 여기서,
 
-<img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image">      = 개별 부재의 축방향 압축력
+$`p`$      = 개별 부재의 축방향 압축력
 
 <img src="../../assets/a1c71a231794b4baa85b7aee44404d531d0ba19f29a0fdc1a2aa818ed941ba91.gif" alt="KCSC image">      = 개별 부재의 탄성계수
 
-<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">       = 개별 부재의 약축에 대한 단면2차모멘트
+$`i`$       = 개별 부재의 약축에 대한 단면2차모멘트
 
 식 (4.5-1)을 풀어서 구조 시스템의 고유치와 이에 대응되는 고유벡터를 얻는다. 이 때, 공학적으로 의미 있는 값은 최소 고유치이며 여기에 대응되는 고유벡터는 탄성좌굴 해석으로부터 얻어진 좌굴 모드이다.
 
@@ -758,11 +758,11 @@ $$
 
 여기서,
 
-<img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image">      = 개별 부재의 축방향 압축력
+$`p`$      = 개별 부재의 축방향 압축력
 
 <img src="../../assets/77c96afa4bbdf2c1df88112a070fea42d66dd6e644d328a0a48066628161dab0.gif" alt="KCSC image">     = 개별 부재의 접선탄성계수
 
-<img src="../../assets/26ffbf689480923e8f00c88d05e2b4530597e75749ec030a10041db3bc2ab17e.gif" alt="KCSC image">       = 개별 부재의 약축에 대한 단면2차모멘트
+$`i`$       = 개별 부재의 약축에 대한 단면2차모멘트
 
 접선탄성계수는 식 (4.5-5)을 이용하여 산정한다.
 
@@ -790,7 +790,7 @@ $$
 
 <img src="../../assets/07e850790c4e2004971e16f89f610a4ff23c7949f722148b547824e859a77fd8.gif" alt="KCSC image">  = 구조시스템의 탄성 강성행렬
 
-<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  = 가상축력이 반영된(즉, 개별 부재의 축방향 압축력 <img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image">에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
+<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  = 가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
 
 <img src="../../assets/70b65a4e2a126f19fc23b2ad9b600037b0a79d6873058dce5405461bff584e5d.gif" alt="KCSC image">       = 가상축력이 반영된 구조시스템의 고유치
 
@@ -816,7 +816,7 @@ $$
 
 <img src="../../assets/e22f7581625548ecbfd6a5c54ed314a00e1d65a4829a8486d395fecac1c09969.gif" alt="KCSC image"> =비탄성좌굴 해석에서 수렴된 비탄성 강성행렬
 
-<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  =가상축력이 반영된(즉, 개별 부재의 축방향 압축력 <img src="../../assets/f1b04ca5334705ad93b9e959934ec2f9de0bb0c367a2a511e3e3f900c243fecc.gif" alt="KCSC image">에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
+<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  =가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
 
 <img src="../../assets/70b65a4e2a126f19fc23b2ad9b600037b0a79d6873058dce5405461bff584e5d.gif" alt="KCSC image">     = 가상축력이 반영된 구조시스템의 고유치
 
@@ -1294,7 +1294,7 @@ $$
 
 <img src="../../assets/0de1c08032dcf6598445e8893c1e94e7a5d3d355206aa8e352ad7f6d6fb90076.gif" alt="KCSC image">     = 박스거더단면의 폐합단면적(mm2)
 
-<img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">      = 설계하중에 의한 내부 토크(N·mm)
+$`T`$      = 설계하중에 의한 내부 토크(N·mm)
 
 <img src="../../assets/07288a13ec380b1ec4c2532196553d8293f1d36a435396506342039dc81952b2.gif" alt="KCSC image">      = 플랜지 두께(mm)
 
@@ -1474,7 +1474,7 @@ $`k`$      =균일분포 압축응력에 대한 판의 좌굴계수
 
 <img src="../../assets/7f5a40a48d6d98a93ca945e7a4d9d15632cbdd56ab9c1cb0089fa6ff44589c90.gif" alt="KCSC image">     = 4.6.1.10에 규정된 하이브리드 단면의 응력감소계수
 
-<img src="../../assets/10bd4e51efdee44db17b6a515f556f9ff34389098e65bf0dab8592f51fe19adf.gif" alt="KCSC image">      = 설계하중에 의한 내부토크(N·mm)
+$`T`$      = 설계하중에 의한 내부토크(N·mm)
 
 (3)2개 이하 종방향보강재로 보강된 압축플랜지
 
@@ -1510,7 +1510,7 @@ $$
 
 <img src="../../assets/e997cbb058f82f8051901a629ba6c2c89990cca0bc44b1813261a86407bf0022.gif" alt="KCSC image">      = 보강되는 판의 보강재쪽 표면을 기준으로 한 종방향보강재의 단면2차모멘트(mm4)
 
-<img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">      = 등간격인 종방향보강재의 수
+$`n`$      = 등간격인 종방향보강재의 수
 
 <img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 압축플랜지의 종방향보강재 사이 폭 또는 웨브로부터 가장 가까운 종방향보강재 까지의 거리 중 큰 값(mm)
 
@@ -1564,7 +1564,7 @@ $$
 
 <img src="../../assets/d74f83095f33d9c6342a0beac683a69420478d61e21e6d791b344f3746ed4dc7.gif" alt="KCSC image">       = 횡방향보강재로 지지된 종방향 보강재의 비지지길이(mm)
 
-<img src="../../assets/51b923e3c90f75f6793557550d1d47cb9653d388e0c265974ca13bbf66e2c7b0.gif" alt="KCSC image">         = 스트럿 단면의 플랜지 저판에 평행한 축에 대한 단면2차반경(mm)
+$`r`$         = 스트럿 단면의 플랜지 저판에 평행한 축에 대한 단면2차반경(mm)
 
 강박스거더가 휨에 의한 압축과 동시에 휨 또는 비틀림에 의한 전단응력이 발생하는 보강판의 압축극한강도 <img src="../../assets/8a8f485342547e654422fa4289a1d2ee2893b58c5116820e03ffefefd294d4fb.gif" alt="KCSC image">는 다음 식으로 산정한다.
 
@@ -1590,7 +1590,7 @@ $$
 
 <img src="../../assets/3a7e02cdd2013e9e7b52505d8e2a4e1e7b91bed609eb13924054e912b6a09439.gif" alt="KCSC image">  = 웨브와 연결된 플랜지 저판의 최대 휨전단응력(MPa)
 
-<img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">    = 고려중인 박스의 압축플랜지 종방향보강재의 개수
+$`n`$    = 고려중인 박스의 압축플랜지 종방향보강재의 개수
 
 <img src="../../assets/420efd4e463490c8d6df2ca02750c907fbf0a5132a84c7cc61cefe18c0594c44.gif" alt="KCSC image"> = 웨브와 연결된 플랜지 저판의 평균 비틀림전단응력(MPa)
 
@@ -1648,7 +1648,7 @@ $`k`$      = 등분포 수직 응력의 판의 좌굴계수
 
 <img src="../../assets/866f66a63063658faf7371dac2ffee233646b5777ba6737357bd01b1cf89a1f4.gif" alt="KCSC image">
 
-<img src="../../assets/962c3aa6daf15bc1661fe05cc51752b30aff3ce5502729ca4596e913c62a3a70.gif" alt="KCSC image">      = 등간격인 종방향 보강재의 수
+$`n`$      = 등간격인 종방향 보강재의 수
 
 <img src="../../assets/29ff539577cefe660bca52cd4fe91d8a759e0d542729f9e4e052a912394a8da2.gif" alt="KCSC image">      = 압축플랜지의 종방향 보강재 사이 폭과 웨브에서 가장 가까운 종방향 보강재까지의 거리 중 큰 값(mm)
 
@@ -1678,7 +1678,7 @@ $`k`$      = 등분포 수직 응력의 판의 좌굴계수
 
 $`h`$      = 보강재 높이(mm)
 
-<img src="../../assets/7cf245e2ce7394ee3fc75a1576d0b2981cce9654e6df3be483cb8de3f714bd49.gif" alt="KCSC image">      = 보강재 두께(mm)
+$`t_r`$      = 보강재 두께(mm)
 
 <img src="../../assets/330a532e4b14dc7fbed52c785a3ba940b73cfa37c5f5db3358158834587da71c.gif" alt="KCSC image">      = 저판에 수직을 이루는 축에 대한 저판을 제외한 보강재 단면의 단면2차반경(mm)
 
