@@ -234,7 +234,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  $`R`$    : 반응수정계수
 
-·  <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">   : 비구조요소의 반응수정계수
+·  $`R_p`$   : 비구조요소의 반응수정계수
 
 ·  $`S`$    : 재현주기 2400년을 기준으로 정의되는 최대고려지진의 유효지반가속도
 
@@ -252,7 +252,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/8a22b9403e8af484890ab7aeb6cfc10ee88d8b3b6fcd8bc828bc93bb79a46c06.gif" alt="KCSC image">    : 탱크 구조물과 충격하중에 기여하는 내용물의 고유주기
 
-·  <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">    : 슬로싱 1차모드의 고유 주기
+·  $`T_c`$    : 슬로싱 1차모드의 고유 주기
 
 ·  <img src="../../assets/ed1def020873473d50014d87b412a1c80ec66991a1c1189183d030b4090b246e.gif" alt="KCSC image">   : 비구조요소의 기본진동주기(초)
 
@@ -260,7 +260,7 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 ·  <img src="../../assets/066c3b1d9b04af94e2132b101c5349820fb78377122dd1b158f65c54c7f8e009.gif" alt="KCSC image">  : 최대고려지진에 대한 구조물의 비선형 거동에 따라 최대변위에서 결정되는 1차모드의 유효주기, 초(s)
 
-·  <img src="../../assets/c8941183e9b283b7dc4e17b787bba0eaec4d398c559f62a70fc36f8454983084.gif" alt="KCSC image">   : 설계변위에서 면진구조물의 유효주기,초(s)
+·  $`T_D`$   : 설계변위에서 면진구조물의 유효주기,초(s)
 
 ·  <img src="../../assets/a146b2bba20f16aa56b5f67c004a9d040c2fce3265b50e2c6b8070bd65f89da7.gif" alt="KCSC image">  : 최대변위에서 면진구조물의 유효주기, 초(s)
 
@@ -2044,7 +2044,7 @@ $$
 
 #### 16.3.3 지반운동
 
-(1) 시간이력해석을 위한 설계지진파는 7.3.4.1에 따른다. 다만, 지진파의 크기를 조정하기 위한 주기의 범위는 0.5<img src="../../assets/c8941183e9b283b7dc4e17b787bba0eaec4d398c559f62a70fc36f8454983084.gif" alt="KCSC image">부터 1.25<img src="../../assets/a146b2bba20f16aa56b5f67c004a9d040c2fce3265b50e2c6b8070bd65f89da7.gif" alt="KCSC image">으로 한다.
+(1) 시간이력해석을 위한 설계지진파는 7.3.4.1에 따른다. 다만, 지진파의 크기를 조정하기 위한 주기의 범위는 0.5$`T_D`$부터 1.25<img src="../../assets/a146b2bba20f16aa56b5f67c004a9d040c2fce3265b50e2c6b8070bd65f89da7.gif" alt="KCSC image">으로 한다.
 
 #### 16.3.4 설계값의 산정
 
@@ -2132,7 +2132,7 @@ $$
 
 (3) $`V_s`$는 계수풍하중에 상응하는 밑면전단력보다 커야 하며, 다음 값 중 최댓값의 60%보다 작아서는 안 된다. 단, 면진 상부구조가 5.3에 정의된 비정형구조물인 경우에는 다음 값의 80%보다 작아서는 안 된다.
 
-① 동일 내진 중량 <img src="../../assets/a3a61398d3809c5fbe15e55b3549f7941f70d3e1905010d3984b15d12077aaaa.gif" alt="KCSC image">와 면진주기 <img src="../../assets/c8941183e9b283b7dc4e17b787bba0eaec4d398c559f62a70fc36f8454983084.gif" alt="KCSC image">를 갖는 밑면이 고정된 구조물에 대하여 7.2의 등가정적해석법에 의한 밑면전단력
+① 동일 내진 중량 <img src="../../assets/a3a61398d3809c5fbe15e55b3549f7941f70d3e1905010d3984b15d12077aaaa.gif" alt="KCSC image">와 면진주기 $`T_D`$를 갖는 밑면이 고정된 구조물에 대하여 7.2의 등가정적해석법에 의한 밑면전단력
 
 ② 면진시스템의 탄성한계에 상응하는 수평지진력의 1.5배
 
@@ -2196,7 +2196,7 @@ $$
 
 ④ 면진장치 종속성 시험
 
-가. 속도의존성：면진장치의 하중－변형특성이 하중속도에 의존성이 있는 경우에는 16.5.2(1)①에서 규정된 각각의 시험은 유효진동수(1/<img src="../../assets/c8941183e9b283b7dc4e17b787bba0eaec4d398c559f62a70fc36f8454983084.gif" alt="KCSC image">)에서 동적으로 수행하여야 한다.
+가. 속도의존성：면진장치의 하중－변형특성이 하중속도에 의존성이 있는 경우에는 16.5.2(1)①에서 규정된 각각의 시험은 유효진동수(1/$`T_D`$)에서 동적으로 수행하여야 한다.
 
 나. 압축하중 종속성：수직하중을 지지하는 면진장치는 총 최대변위에서 최소·최대 수직하중에 대하여 정적으로 시험하여야 한다. 지진하중 $`E`$ 산정은 $`S_{Ds}`$를 <img src="../../assets/733b04ffcc92da328a13c8bfbde6248af299f0155531df85196a0a6f6cb5660c.gif" alt="KCSC image">로 대체하여 산정하며, 지진에 의해 발생되는 수직하중 <img src="../../assets/392ef0ff14938fed5813aced594c3fede9eeb98ee5c4230030a25ddf69163597.gif" alt="KCSC image">는 최대고려지진에 의한 최대응답으로 한다.
 
@@ -3280,13 +3280,13 @@ d = 강봉의 직경 (mm)
 
 #### 19.2.1 중량 합계의 25% 미만일 경우
 
-(1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25%보다 작은 경우, 건물외구조물에 작용하는 설계지진력은 18장에 따라 산정하여야 한다. 여기서 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">와 <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">의 값은 18장의 규정에 따라 결정하여야 한다. 지지구조물은 그 유효중량에 건물외구조물의 중량을 포함하여 8장 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계하여야 한다.
+(1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25%보다 작은 경우, 건물외구조물에 작용하는 설계지진력은 18장에 따라 산정하여야 한다. 여기서 $`R_p`$와 <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">의 값은 18장의 규정에 따라 결정하여야 한다. 지지구조물은 그 유효중량에 건물외구조물의 중량을 포함하여 8장 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계하여야 한다.
 
 #### 19.2.2 중량 합계의 25% 이상일 경우
 
 (1) 건물외구조물의 중량이 건물외구조물과 지지구조물의 중량 합계의 25% 이상인 경우, 건물외구조물의 설계지진력은 건물외구조물과 지지구조물로 구성된 전체 시스템의 해석결과로부터 다음과 같이 결정한다.
 
-① 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값은 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">의 값은 표 19.3-2에 명시된 건물외구조물의 $`R`$값을 사용하며, <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">값은 1.0을 사용한다.
+① 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 미만인 경우에는 강체요소로 간주한다. 지지구조물은 1장에서 18장까지 또는 ‘19.4 건물과 유사한 건물외구조물’의 요구사항에 따라 적절하게 설계되어야 하며, 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값은 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값을 사용할 수 있다. 건물외구조물과 부속물은 18장의 절차에 따라 설계하여야 하며, 여기서 $`R_p`$의 값은 표 19.3-2에 명시된 건물외구조물의 $`R`$값을 사용하며, <img src="../../assets/cc91aec6beafbcdcad0e0a7b67c355bc90f00d0a4cf5fd6aadf23cb2a2eba1f7.gif" alt="KCSC image">값은 1.0을 사용한다.
 
 ② 건물외구조물의 고유주기 <img src="../../assets/ee42ab1e0936e137361b9731b669f78650fa967d83fe306571d2ce1fdb8e7ca8.gif" alt="KCSC image">가 0.06초 이상인 경우에는 건물외구조물과 지지구조물은 적절한 강성과 유효중량 분포를 갖는 조합 모델로 함께 모델링해야 한다. 조합구조물은 건물외구조물 또는 지지구조물의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값 중 더 작은 값을 조합 시스템의 <img src="../../assets/8293a687aeebde99fce93c1db0a537529f3b7ca232d0a74087bfc7ea09bc9b4f.gif" alt="KCSC image">값으로 정하여 19.4에 따라 설계하여야 한다. 건물외구조물과 부속물은 함께 해석한 후 건물외구조물에 가해진 힘에 대하여 설계하여야 한다.
 
@@ -3740,15 +3740,15 @@ $`V_c`$ : 유효슬로싱질량의 슬로싱 효과에 의해 의한 밑면전�
 
 식 (19.6-8)과 식 (19.6-9)에 의한 <img src="../../assets/a3a33deadc53e92949c9e796a48647d2f968b95ebad82a0eeeefe5f73edd3c42.gif" alt="KCSC image">는 19.3.3(2)에서 요구하는 최솟값 이상이어야 한다. 충격하중 및 슬로싱 하중은 식 (19.6-4)의 직접합 대신 제곱합제곱근법을 사용하여 조합할 수 있다.
 
-<img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image"> : 슬로싱주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">와 0.5% 감쇠비에 근거한 슬로싱 액체의 스펙트럼가속도로 다음과 같이 산정한다.
+<img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image"> : 슬로싱주기 $`T_c`$와 0.5% 감쇠비에 근거한 슬로싱 액체의 스펙트럼가속도로 다음과 같이 산정한다.
 
-<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">≤$`T_L`$인 경우, <img src="../../assets/762cf81b69d0de307aa9332ab04388349b59f264f54be9faff485e6e73a5a1f7.gif" alt="KCSC image">           (19.6-10)
+$`T_c`$≤$`T_L`$인 경우, <img src="../../assets/762cf81b69d0de307aa9332ab04388349b59f264f54be9faff485e6e73a5a1f7.gif" alt="KCSC image">           (19.6-10)
 
-<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">&gt;$`T_L`$인 경우, <img src="../../assets/1bfeffe75af031e390ee5d7e0ae67eb372c4e1d4832ad0da0ada565b9b7749df.gif" alt="KCSC image">             (19.6-11)
+$`T_c`$&gt;$`T_L`$인 경우, <img src="../../assets/1bfeffe75af031e390ee5d7e0ae67eb372c4e1d4832ad0da0ada565b9b7749df.gif" alt="KCSC image">             (19.6-11)
 
-단, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">산정 시 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image"> &gt; 4초일 경우, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">는 부지특성을 반영하여 결정할 수 있다.
+단, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">산정 시 $`T_c`$ &gt; 4초일 경우, <img src="../../assets/0704cacaf1597354a7920fe0d9b15752004440e7cf861fcec94f3fd61f75a793.gif" alt="KCSC image">는 부지특성을 반영하여 결정할 수 있다.
 
-슬로싱 1차모드의 고유 주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">는 다음과 같이 산정한다.
+슬로싱 1차모드의 고유 주기 $`T_c`$는 다음과 같이 산정한다.
 
 $$
 T_c = 2\pi \sqrt{\frac{D}{3.68g \tanh(\frac{3.68H}{D})}} \tag{19.6-12}
@@ -3924,7 +3924,7 @@ $$
 
 (1) 타워 또는 지지대, 정착부, 기초의 전도에 대한 설계는 저장물을 무게중심에 작용하는 강체질량으로 가정하여 수행한다. 유체-구조물 상호작용의 영향은 다음의 경우에 한하여 하중, 유효주기, 시스템 질량중심 등을 결정할 때 고려할 수 있다.
 
-① 슬로싱주기 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 저장된 액체를 강체질량으로 볼 경우의 탱크의 고유주기 $`T`$의 3배보다 클 경우
+① 슬로싱주기 $`T_c`$가 저장된 액체를 강체질량으로 볼 경우의 탱크의 고유주기 $`T`$의 3배보다 클 경우
 
 ② 용기의 형상을 고려하여 저장물의 슬로싱 효과(슬로싱에 참여하는 질량비율, 중심 등)가 정밀한 유체-구조물 상호작용 해석 또는 실험에 의하여 결정된 경우
 
@@ -3986,7 +3986,7 @@ $$
 
 ##### 19.6.11.4 유효질량
 
-(1) 슬로싱이 일어날 수 있는 액체 표면이 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
+(1) 슬로싱이 일어날 수 있는 액체 표면이 존재하고 $`T_c`$가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
 
 ##### 19.6.11.5 보일러 및 압력용기의 지지대와 부속물
 
@@ -4014,7 +4014,7 @@ $$
 
 ##### 19.6.12.3 유효 질량
 
-(1) 슬로싱이 일어날 수 있는 액체가 존재하고 <img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
+(1) 슬로싱이 일어날 수 있는 액체가 존재하고 $`T_c`$가 3$`T`$보다 큰 경우, 유체-구조물 상호작용(슬로싱)을 고려하여 저장물의 유효질량을 결정해야 한다. 압력, 온도 등과 함께 물질밀도의 변화 또는 변동을 고려한다.
 
 ##### 19.6.12.4 기둥과 가새로 지지된 구형 저장용기
 

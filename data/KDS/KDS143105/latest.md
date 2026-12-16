@@ -1420,97 +1420,97 @@ $`R_c`$   :       파형강판 구조물 상부의 곡률반경 (m)
 
 $`R_{ci}`$  :       이음점에서 $`F_{ci}`$와 $`f_{ci}`$비의 절댓값
 
-<img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">   :       등가곡률반경 (mm)
+$`R_e`$   :       등가곡률반경 (mm)
 
-<img src="../../assets/6d6e1aca02f9b6dd92f218e7ac8f488e2b4a382aab282b846e57fe747de7717f.gif" alt="KCSC image">   :       그룹의 효과를 고려한 계수
+$`R_a`$   :       그룹의 효과를 고려한 계수
 
-<img src="../../assets/039db5fe98f286e38675869d4167806ca729de322668748ee18bdc57ccf2c739.gif" alt="KCSC image">   :       휨강성비; 지간 및 토피고에 따른 감소계수
+$`R_l`$   :       휨강성비; 지간 및 토피고에 따른 감소계수
 
-<img src="../../assets/6517709fc9fc193d62e8d8865ba02b796a79d9d2b64e51dbe94696e3254d849d.gif" alt="KCSC image">   :       $`P - \Delta`$에 대한 $`P - \delta`$의 영향을 설명하는 계수
+$`R_M`$   :       $`P - \Delta`$에 대한 $`P - \delta`$의 영향을 설명하는 계수
 
-<img src="../../assets/75c2a616e61ec1f3fe38b9a3203dcd78df97cf41de2c054fe12fdcb2a0ae7557.gif" alt="KCSC image">   :       단면형상계수
+$`R_m`$   :       단면형상계수
 
-<img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">   :       볼트연결부의 공칭강도(N 또는MPa); 공칭강도(=1.0 가새골조구조시스템; =0.85 모멘트골조 및 혼합골조); 집중하중에 대한 공칭 저항강도 (N); H형강 또는 강관의 전 둘레길이와 하중도입부의 길이에 해당하는 공칭부착강도 (N)
+$`R_n`$   :       볼트연결부의 공칭강도(N 또는MPa); 공칭강도(=1.0 가새골조구조시스템; =0.85 모멘트골조 및 혼합골조); 집중하중에 대한 공칭 저항강도 (N); H형강 또는 강관의 전 둘레길이와 하중도입부의 길이에 해당하는 공칭부착강도 (N)
 
-<img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">   :       전단연결재의 위치에 따른 효과를 고려한 계수
+$`R_p`$   :       전단연결재의 위치에 따른 효과를 고려한 계수
 
-<img src="../../assets/515aef2bfb16e5afac5d53c8757cec9a5e08267e01d074ef503808dc4cfc3450.gif" alt="KCSC image"> :       핀의 지압강도(N)
+$`(R_{pB})_r`$ :       핀의 지압강도(N)
 
-<img src="../../assets/dfdd6c6b7521022876f581c02715ce60e58abf466dceb75da77d6fef82c7062c.gif" alt="KCSC image">   :       압축플랜지에 대한 웨브 소성화계수 (MPa)
+$`R_{pc}`$   :       압축플랜지에 대한 웨브 소성화계수 (MPa)
 
-<img src="../../assets/174297a57426f57f705415f9a1272cc4eb1468d7ae5af034283d77c8f60a9433.gif" alt="KCSC image">  :       휨강도 감소계수
+$`R_{pa}`$  :       휨강도 감소계수
 
-<img src="../../assets/b771e85da013e9dc7f737b34c44464a306d0b44b6ae26614d5d1136b622e9336.gif" alt="KCSC image">  :       인장플랜지에 대한 웨브 소성화계수 (MPa)
+$`R_{pt}`$  :       인장플랜지에 대한 웨브 소성화계수 (MPa)
 
-<img src="../../assets/78ebdb69a166d92d42ebdb6f2845748b39741bfd89a528215e623937725bb978.gif" alt="KCSC image">   :       강도한계상태에서 볼트 또는 용접연결부의 설계강도(N 또는MPa)
+$`R_r`$   :       강도한계상태에서 볼트 또는 용접연결부의 설계강도(N 또는MPa)
 
-<img src="../../assets/c9989d161bb5e4060442425f0f6b0801971e0822a070b6159b9e9a32b981da65.gif" alt="KCSC image">   :       전단과 인장을 동시에 받는 볼트의 공칭전단강도(N)
+$`R_s`$   :       전단과 인장을 동시에 받는 볼트의 공칭전단강도(N)
 
-<img src="../../assets/3204bf3115d88e02697a297867a903ec23323553f257005f0e99c4cdc2dc7b23.gif" alt="KCSC image"> :       지압보강재의 공칭지압강도 (N)
+$`(R_{sb})_n`$ :       지압보강재의 공칭지압강도 (N)
 
-<img src="../../assets/5fd82131d1d48c2c27ead99572684ac66dfc63a48950ef3f42aebd37dabafa5c.gif" alt="KCSC image"> :       지압보강재의 설계지압강도 (N)
+$`(R_{sb})_r`$ :       지압보강재의 설계지압강도 (N)
 
 $`R_i`$    :       예상인장강도 대 최소인장강도의 비
 
-<img src="../../assets/5aeab0c6e88594ec9687b71c379405e23061e66d20c0497de0787f54f3ffcd7b.gif" alt="KCSC image">   :       지간 및 토피고에 따른 하중감소계수
+$`R_v`$   :       지간 및 토피고에 따른 하중감소계수
 
-<img src="../../assets/6cce7fd6ffddc6db063305ac49200c9ad01da356fa276b0b4f3ffa6ef2e8caaf.gif" alt="KCSC image">   :       한계상태설계법의 요구강도(N); 계수 집중하중 또는 베어링 반력 (N)
+$`R_{\underline{u}}`$   :       한계상태설계법의 요구강도(N); 계수 집중하중 또는 베어링 반력 (N)
 
-<img src="../../assets/3dbc4ee1259cb7b99feb6938e9fb338171c92df1f2e0540624fb814ca67bfd5d.gif" alt="KCSC image">   :       패널존의 공칭전단강도(N)
+$`R_{\underline{v}}`$   :       패널존의 공칭전단강도(N)
 
 $`R_x`$    :       예상항복강도 대 최소항복강도의 비
 
 $`S`$    :       탄성단면계수(mm3); 유효경간길이(mm); 병렬구조물의 인접구조물 간 최소거리 (m)
 
-<img src="../../assets/4fee658e7187385f9b27b3b52769bcd7192207cfb90062cbed43b0756eb9c371.gif" alt="KCSC image">    :       휨축에 대한 단면 압축부분의 탄성단면계수(mm3)
+$`S_c`$    :       휨축에 대한 단면 압축부분의 탄성단면계수(mm3)
 
-<img src="../../assets/b6d8f830333024477d8f76cd1c540bb8bb5538a2f624a445d5abc5c5056c8a4a.gif" alt="KCSC image">  :       압축플랜지의 유효폭 $`b_e`$에 대한 유효단면계수(mm3)
+$`S_{eff}`$  :       압축플랜지의 유효폭 $`b_e`$에 대한 유효단면계수(mm3)
 
-<img src="../../assets/11abcbc30ce59d46df9d69345e0232d370b7e763b68023c700d427e97d210387.gif" alt="KCSC image">    :       이음부 공칭강도 (kN/m)
+$`S_s`$    :       이음부 공칭강도 (kN/m)
 
-<img src="../../assets/0a354b7cdb58e717faa518c8bc42613f1142845d3461c61146080411e76536e7.gif" alt="KCSC image">    :       강축에 대한 탄성단면계수(mm3)
+$`S_{\underline{v}}`$    :       강축에 대한 탄성단면계수(mm3)
 
-<img src="../../assets/9ae44d93faab204444520b87676148b27f987c77dfdbb474d24829d0458e1924.gif" alt="KCSC image">   :       압축플랜지의 강축에 대한 탄성단면계수(mm3)
+$`S_{\underline{v}c}`$   :       압축플랜지의 강축에 대한 탄성단면계수(mm3)
 
-<img src="../../assets/afcbf31d795c56e991bd55a74cc1bc6a64d0b40e2257e222f8cc1fafb070b3f6.gif" alt="KCSC image">         : 플랜지의 탄성단면계수(mm3)
+$`S_{\underline{v}e}, S_{\underline{v}i}`$         : 플랜지의 탄성단면계수(mm3)
 
-<img src="../../assets/ff18cdfc7434f017d4b41e741713ab08cda3f1435764f994dc07fdf904a4184a.gif" alt="KCSC image">         : 인장과 압축플랜지에 대한 단면계수(mm3); 인장플랜지의 강축에 대한 탄성단면계수 (mm3)
+$`S_{x\dagger}, S_{xc}`$         : 인장과 압축플랜지에 대한 단면계수(mm3); 인장플랜지의 강축에 대한 탄성단면계수 (mm3)
 
 $`S_u`$    :       ㄷ형강의 경우 최소단면계수(mm3)
 
 $`T`$    :       설계하중으로 인한 내적토크(N·mm)
 
-<img src="../../assets/d05af3ff1e4ce075185df8a3261322d3f1640e1adc5be5b81dcc560dfe51db86.gif" alt="KCSC image">   :       시공장비에 의한 압축력(kN/m)
+$`T_C`$   :       시공장비에 의한 압축력(kN/m)
 
-<img src="../../assets/1f3e6fe60653b3bafca7004a0e104abe967e35dadb0b776a44674e07f7db938f.gif" alt="KCSC image">   :       비틀림강도(N·mm)
+$`T_c`$   :       비틀림강도(N·mm)
 
-<img src="../../assets/c8941183e9b283b7dc4e17b787bba0eaec4d398c559f62a70fc36f8454983084.gif" alt="KCSC image">   :       고정하중에 의한 압축력(kN/m)
+$`T_D`$   :       고정하중에 의한 압축력(kN/m)
 
-<img src="../../assets/4603b84404246848d964ce6405e00084f3ccbf4e3fc7de4bfc48b101d8d2494d.gif" alt="KCSC image">   :       지진하중에 의한 압축력 (kN/m)
+$`T_E`$   :       지진하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/f9f6aed3eeb1c1aacef8644f03f7e0c20eb04ed6005493bd0dd9ecbc771a20c4.gif" alt="KCSC image">   :       설계압축력 (kN/m)
+$`T_i`$   :       설계압축력 (kN/m)
 
 $`T_L`$   :       활하중에 의한 압축력 (kN/m)
 
 $`T_n`$   :       공칭비틀림강도(N·mm); 볼트의 공칭인장강도(N)
 
-<img src="../../assets/f25a011fa7726df49be0894cfd7cc6cec0777f626285beeebb7870388bf0a72a.gif" alt="KCSC image">   :       설계볼트장력(N)
+$`T_o`$   :       설계볼트장력(N)
 
-<img src="../../assets/4fb267c6832f79889680a1d177cc2e3eac5c66f7ddb551c8675f147999803d93.gif" alt="KCSC image">   :       소요비틀림강도(N·mm)
+$`T_r`$   :       소요비틀림강도(N·mm)
 
 $`T_u`$   :       한계상태설계법의 하중조합에 의한 인장력; 하중조합에 의한 볼트 1개가 받는 인장력(N)
 
-<img src="../../assets/8f6b3384e8ba8382c6aae25bb7bb84221493a0a024eca15f2571b1e248c76f2f.gif" alt="KCSC image">    :       전단뒤짐(전단지연)에 의한 감소계수
+$`U`$    :       전단뒤짐(전단지연)에 의한 감소계수
 
-<img src="../../assets/233bcf2153ac77ff052cb5875250fee2e295583133753b57344bdf761f4d318c.gif" alt="KCSC image">  :       H형강 또는 강관의 둘레길이 (mm)
+$`U_{in}`$  :       H형강 또는 강관의 둘레길이 (mm)
 
 $`V`$    :       유공판에 추가적으로 작용하는 전단력; 기둥에 작용하는 전단력(N)
 
-<img src="../../assets/ec3fbea2c4ed586e5287ae5621253be1b3fb3f023c63bd81fb5440587b82d559.gif" alt="KCSC image">   :       전단연결재에 의해 전달되는 전단력(N)
+$`V'`$   :       전단연결재에 의해 전달되는 전단력(N)
 
 $`V_c`$   :       전단강도(N)
 
-<img src="../../assets/47cab70a120047708465930196bfc186cf0cb30c802fc46c643b088ee09b3a21.gif" alt="KCSC image">   :       인접 웨브패널의 공칭전단좌굴강도 중 작은 값 (N)
+$`V_{cr}`$   :       인접 웨브패널의 공칭전단좌굴강도 중 작은 값 (N)
 
 $`V_i`$   :       피로하중조합 하의 연직전단력 발생범위 (N)
 

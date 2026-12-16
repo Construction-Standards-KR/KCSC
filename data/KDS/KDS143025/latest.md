@@ -208,7 +208,7 @@ captured_blocks_sha256: "032060cb06e8acad8868883710ba1fddca8b7a693292b279ddc47cb
 
 (2) 허용전단력
 
-고장력 볼트의 허용전단력 <img src="../../assets/3dbc4ee1259cb7b99feb6938e9fb338171c92df1f2e0540624fb814ca67bfd5d.gif" alt="KCSC image">는 다음과 같다.
+고장력 볼트의 허용전단력 $`R_{\underline{v}}`$는 다음과 같다.
 
 $$
 R_v = n A_b F_v \tag{4.3-1}
@@ -258,7 +258,7 @@ $$
 
 (2) 허용전단력
 
-리벳 및 볼트접합의 허용전단내력 <img src="../../assets/3dbc4ee1259cb7b99feb6938e9fb338171c92df1f2e0540624fb814ca67bfd5d.gif" alt="KCSC image">는 식 (4.4-1) 및 식 (4.4-2) 중 작은 값으로 한다.
+리벳 및 볼트접합의 허용전단내력 $`R_{\underline{v}}`$는 식 (4.4-1) 및 식 (4.4-2) 중 작은 값으로 한다.
 
 $$
 R_v = n A_b F_v \tag{4.4-1}

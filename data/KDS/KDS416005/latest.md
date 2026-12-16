@@ -272,7 +272,7 @@ $`T`$   ：온도, 크리프, 수축, 정착의 효과
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">    ：겹, 벽 또는 기둥의 유효두께(mm)
 
-<img src="../../assets/8f6b3384e8ba8382c6aae25bb7bb84221493a0a024eca15f2571b1e248c76f2f.gif" alt="KCSC image">   ：계수하중 또는 이와 관련된 내부모멘트와 힘에 저항하는데 필요한 강도
+$`U`$   ：계수하중 또는 이와 관련된 내부모멘트와 힘에 저항하는데 필요한 강도
 
 <img src="../../assets/70c5c271883149be1b927a51aea7fb3a4443affb675cc8eee1231a8d74dd62af.gif" alt="KCSC image">   ：철근의 단위표면적에 대한 부착응력(MPa)
 

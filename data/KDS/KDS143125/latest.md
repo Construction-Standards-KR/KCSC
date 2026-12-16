@@ -584,7 +584,7 @@ $$
 
 (1) 설계지압강도 $`\phi R_n`$은 국부압축항복의 한계상태를 가정하여 다음과 같이 산정한다.(<img src="../../assets/9673c39d52f464aac0491ff4eda43ca9cd30f19ca1f86cc520919f7f8d824686.gif" alt="KCSC image">)
 
-(2) 공칭지압강도 <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 지압형태에 따라 다음과 같이 산정한다.
+(2) 공칭지압강도 $`R_n`$은 지압형태에 따라 다음과 같이 산정한다.
 
 ##### 4.1.7.1 공장가공면, 핀의 구멍, 지압보강재 등의 지압
 
@@ -672,7 +672,7 @@ $$
 
 (2) 부재 플랜지에 걸쳐 작용하는 하중구간의 길이가 <img src="../../assets/05fd7a41a5cd23c3aac4c6c2f737bf874f69bb03e5b2094e6b47bde01672c0d4.gif" alt="KCSC image">보다 작으면 (여기서, <img src="../../assets/cb30c2af02cee0824c46991c9b26259257bccd251275f39290201b1d614dc73b.gif" alt="KCSC image">는 부재의 플랜지 폭), 식 (4.1-25)의 검토는 필요하지 않다.
 
-(3) 부재 단부로부터 집중하중에 저항하는 거리가 <img src="../../assets/0dc006e878fd5a402363063245e7f5fbe33164002943d2a0ad234104201b9197.gif" alt="KCSC image">보다 작은 경우 <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">의 50%를 저감하여야 한다.
+(3) 부재 단부로부터 집중하중에 저항하는 거리가 <img src="../../assets/0dc006e878fd5a402363063245e7f5fbe33164002943d2a0ad234104201b9197.gif" alt="KCSC image">보다 작은 경우 $`R_n`$의 50%를 저감하여야 한다.
 
 (4) 필요한 경우, 수직보강재 한 쌍을 설치한다.
 
@@ -794,7 +794,7 @@ $$
 R_n = \frac{24 t_w^3 \sqrt{EF_{yw}}}{h} \tag{4.1-35}
 $$
 
-(3) 부재 단부로부터 한 쌍의 집중하중에 저항하는 거리가 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image">보다 작을 경우, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">의 50%를 저감한다.
+(3) 부재 단부로부터 한 쌍의 집중하중에 저항하는 거리가 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image">보다 작을 경우, $`R_n`$의 50%를 저감한다.
 
 (4) 필요한 경우에 단일 수직보강재와 한 쌍의 수직보강재 또는 웨브의 전체깊이를 덮는 2중 플레이트를 설치한다.
 
@@ -998,7 +998,7 @@ $$
 R_n = [F_y t^2 / (1 - t_p / B)] [2N / B + 4(1 - t_p / B)^{0.5} Q_f] \tag{4.2-9}
 $$
 
-여기서,<img src="../../assets/972b550b4ece53f16965fb3e7517d4f6f93ece2d4006adef6345d3932c5f8aa2.gif" alt="KCSC image">,  <img src="../../assets/8f6b3384e8ba8382c6aae25bb7bb84221493a0a024eca15f2571b1e248c76f2f.gif" alt="KCSC image">는 식 (4.2-24)에 따른다.
+여기서,<img src="../../assets/972b550b4ece53f16965fb3e7517d4f6f93ece2d4006adef6345d3932c5f8aa2.gif" alt="KCSC image">,  $`U`$는 식 (4.2-24)에 따른다.
 
 ##### 4.2.1.4 강관폭의 중심에 종방향으로 분포된 종방향 집중하중
 

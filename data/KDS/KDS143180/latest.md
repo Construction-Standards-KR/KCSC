@@ -368,7 +368,7 @@ $$
 
 ##### 4.4.3.3 힘 전달기구
 
-(1) 직접부착작용, 전단열결 및 직접지압에 의한 힘 전달기구의 공칭강도 <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 다음 규정에 따라 산정된다. 이 중에서 가장 큰 공칭강도의 힘 전달기구를 사용할 수 있으나, 이러한 힘 전달기구들은 중첩하여 사용할 수 없다.
+(1) 직접부착작용, 전단열결 및 직접지압에 의한 힘 전달기구의 공칭강도 $`R_n`$은 다음 규정에 따라 산정된다. 이 중에서 가장 큰 공칭강도의 힘 전달기구를 사용할 수 있으나, 이러한 힘 전달기구들은 중첩하여 사용할 수 없다.
 
 (2) 길이방향 전단력 <img src="../../assets/ebe89dc098cc5e658c59b7060baa333cd6d66e2985aaf826f254fa38a733f433.gif" alt="KCSC image">이 직접부착강도에 의한 설계전단강도를 초과할 경우에는 ① 또는 ②에 의한 힘의 전달기구를 사용하여야 한다.
 
@@ -712,7 +712,7 @@ $$
 
 <img src="../../assets/251aaf3472d5b1e30d33a761dbf4d999d16bb10b0bdb43f10f4575e8ac70c983.gif" alt="KCSC image"> : 콘크리트의 단위체적 당 무게(<img src="../../assets/7e1a474796e8953c5c64dd1efee2e60df1f69fd4e8ceac3a2319bbf5944c45e0.gif" alt="KCSC image"> kg/m3)
 
-(2) 표 4.8-1은 여러 가지 경우에 대한 <img src="../../assets/6d6e1aca02f9b6dd92f218e7ac8f488e2b4a382aab282b846e57fe747de7717f.gif" alt="KCSC image">와 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image">의 값을 나타낸 것이다.
+(2) 표 4.8-1은 여러 가지 경우에 대한 $`R_a`$와 $`R_p`$의 값을 나타낸 것이다.
 
 <table><caption>표 4.3-4 <code>R_g</code>와 <code>R_p</code>의 값</caption><tbody><tr> <td colspan="3"> 조건 </td> <td> <code>R_g</code> </td> <td> <code>R_p</code> </td></tr><tr> <td colspan="3"> 골데크플레이트를 사용하지 않은 경우 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 데크플레이트의 골방향이 강재보와 평행한 경우 </td> <td colspan="2">  <code>\frac{w_r}{h_r}\ge 1.5</code> </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td colspan="2"> <code>\frac{w_r}{h_r}&lt; 1.5</code> </td> <td> 0.85* </td> <td> 0.75 </td></tr><tr> <td rowspan="6"> 데크플레이트의 골방향이 강재보에 직각인 경우에 데크플레이트의 골 당 스터드 전단연결재의 개수 </td> <td rowspan="3"> 약한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.6 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.6 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.6 </td></tr><tr> <td rowspan="3"> 강한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.75 </td></tr><tr> <td colspan="5"> <code>h_r</code> : 리브의 공칭높이 (mm) <code>w_+</code> : 콘크리트 리브 또는 헌치의 평균 폭 (mm)  * : 스터드 전단연결재가 1개인 경우 ·약한 위치의 스터드 전단연결재 : <code>e_{mix-bt} &lt;</code>50 mm인 경우 ·강한 위치의 스터드 전단연결재 : <code>e_{mix-bt} \ge</code>50 mm인 경우 </td></tr></tbody></table>
 

@@ -716,7 +716,7 @@ $$
 
 <img src="../../assets/dd1ceba1aa1181bc994f411cad5e30eed8a77d9c420e3f593a24d5c490d0dfeb.gif" alt="KCSC image">＝접합부 내 모든 부재의 섬유주행경사와 하중방향 사이 각의 최대치(0°≤<img src="../../assets/04323d3db3aeba82e7bb301d09e2fb76bdad09e508086e3cbc888d2902ec9fb9.gif" alt="KCSC image">≤90°)
 
-<img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">＝<img src="../../assets/4264f5605a854024649330c5cc1886e702b325efd8913ab74d9b6b2eb84c781f.gif" alt="KCSC image">
+$`R_e`$＝<img src="../../assets/4264f5605a854024649330c5cc1886e702b325efd8913ab74d9b6b2eb84c781f.gif" alt="KCSC image">
 
 <img src="../../assets/b4231f8e9776ba7978a80dd71e0acd16903decc3470eff6f6bddc92dff7b600a.gif" alt="KCSC image">＝측면부재의 두께(mm)
 
