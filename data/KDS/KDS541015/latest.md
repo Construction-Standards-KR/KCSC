@@ -154,7 +154,7 @@ captured_blocks_sha256: "1180ed7a77090dbd4ecb38acf85d7f9d9473156bb71a997f2093630
 
 · $`Q`$   : 발전사용수량(m3/s)
 
-· <img src="../../assets/9ab2c4bc3b95f6c58fa7eae440454407fcab20c5bdf12770c19ae0f225f0a630.gif" alt="KCSC image">   : 산업별 연간 공업용수 공급량(m3/년)
+· $`Q_i`$   : 산업별 연간 공업용수 공급량(m3/년)
 
 · <img src="../../assets/4f183f469de9a6734a2b30951adfa2e5f262b311014dcc8f37195517f114f21a.gif" alt="KCSC image"> : 사업후 작물$`k`$의 생산 증가량(kgf/ha)
 

@@ -86,7 +86,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·$`Q`$    :하중계수를 고려한 총 설계하중효과 (4.1.5)
 
-·<img src="../../assets/9ab2c4bc3b95f6c58fa7eae440454407fcab20c5bdf12770c19ae0f225f0a630.gif" alt="KCSC image">    :각 하중의 하중효과 (4.1.5)
+·$`Q_i`$    :각 하중의 하중효과 (4.1.5)
 
 ·<img src="../../assets/be93f02a40bcc5ddadb14ed0db75fd364d071741dc6f3c2cf838eaa3d6329291.gif" alt="KCSC image">   :계수저항 - 콘크리트부재에 대하여는 <img src="../../assets/1731c58eeb0dd3d60abf5a6077d072a4afd62437e7374fc4a9f5890356f447e3.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/66d9d6016cf8cbde16f5b1c2b80b7cedc7d45a703966e66ac3b4b3371a703f2f.gif" alt="KCSC image">적용 (4.1.5)
 
@@ -96,7 +96,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·$`\beta`$    :신뢰도지수 (1.2, 4.1.7.3)
 
-·<img src="../../assets/dc8ad10af69074aa1c4c5090d1b7554b23777cd40c87f25e6c1dca6f45f3619c.gif" alt="KCSC image">    :각 하중의 하중계수 - 하중효과에 곱하는 통계기반 계수 (4.1.5)
+·$`\gamma_i`$    :각 하중의 하중계수 - 하중효과에 곱하는 통계기반 계수 (4.1.5)
 
 ·$`\phi`$    :저항계수 (4.1.5)
 
@@ -156,9 +156,9 @@ $$
 
 $`Q`$     = 하중계수를 고려한 총 설계하중효과
 
-<img src="../../assets/dc8ad10af69074aa1c4c5090d1b7554b23777cd40c87f25e6c1dca6f45f3619c.gif" alt="KCSC image">      = 하중계수 : 하중효과에 곱하는 통계기반 계수
+$`\gamma_i`$      = 하중계수 : 하중효과에 곱하는 통계기반 계수
 
-<img src="../../assets/9ab2c4bc3b95f6c58fa7eae440454407fcab20c5bdf12770c19ae0f225f0a630.gif" alt="KCSC image">     = 하중효과
+$`Q_i`$     = 하중효과
 
 <img src="../../assets/659daddd08b469218080d3572344dd681890d8ad563a4ab46c28210bf28fc203.gif" alt="KCSC image">    = 저항수정계수 : 교량의 설계수명과 중요도, 부재의 사용수명을 고려하여 설정된 목표신뢰도에 부합하여 설계할 수 있도록  이 기준 4.1.7에 규정된 계수
 

@@ -198,7 +198,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`X_L`$           =설계선박 전체길이의 3배 거리 (4.17.4)
 
-·<img src="../../assets/fd8eda0612e30abaf34326b839391f9f9d04ecb7136213daf94f43138994f821.gif" alt="KCSC image">           =기초와 교각의 오프셋거리 (4.17.5.1)
+·$`Y_p`$           =기초와 교각의 오프셋거리 (4.17.5.1)
 
 ·$`\phi`$            =교축직각방향과 항로가 이루는 각 (4.17.3.5)
 
@@ -206,15 +206,15 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·$`\delta_c`$            =케이블의 새그 (4.19.2)
 
-·<img src="../../assets/9f75acfbf2ac7f0a53b8a5f9d7560d9db04a6e76f81c6feda115c8af39f5dc71.gif" alt="KCSC image">            =교축방향의 탑정변위 (4.19.1)
+·$`\delta_T`$            =교축방향의 탑정변위 (4.19.1)
 
-·<img src="../../assets/e087066ce5cfe748ac9439db9f9a5870d708721a7933b36092eae893cd32bd90.gif" alt="KCSC image">            =파압의 작용높이 (4.9.3.1)
+·$`\eta^*`$            =파압의 작용높이 (4.9.3.1)
 
 ·$`\theta`$            =주탑 기면의 회전변위 (4.14), 항로의 꺾임 혹은 곡선영역의 회전각(°) (4.17.3.5)
 
 ·$`\rho`$            =물의 밀도 (4.9.3.1, 4.9.4)
 
-·<img src="../../assets/a064b03edb2474d34760bc54a092e8a7707214e5228a7acc19d4713eebf49076.gif" alt="KCSC image">            =각 주파수 (<img src="../../assets/74a33d95006dd7fb5913e316142085d87048ae613ab273a05d2f117b8853bb24.gif" alt="KCSC image">) (4.9.4), 선박충돌 기하학적확률 모형의 표준편차 (4.17.3.5)
+·$`\sigma`$            =각 주파수 ($`2\pi/T`$) (4.9.4), 선박충돌 기하학적확률 모형의 표준편차 (4.17.3.5)
 
 ## 2. 조사 및 계획
 
@@ -352,13 +352,13 @@ $$
 
 표준차로하중 모형 1은 종방향으로 균등하게 분포된 하중으로 표 4.3-2의 값을 적용한다. 횡방향으로는 3,000mm의 폭으로 균등하게 분포되어 있다.
 
-<table><caption>표 4.3-2  표준차로하중 모형 1</caption><tbody><tr> <td> 길이(m) </td> <td> 등분포하중의 크기(kN/m) </td></tr><tr> <td> <img src="../../assets/b0631d2cd77b88718fe24b51f8efe9455da76e47089da19dc1d0b5a6cf0ce6d4.gif" alt="KCSC image"> </td> <td> 12.7 </td></tr><tr> <td> <img src="../../assets/eafb182a140debd6a56822d9ee251a57574479f13ffb97a758ebc10a5f27578f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/cec8c49b5a46e1fa3e82e01944471d9608a4b9308581ac3bf00632d6c341be65.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 여기서, <code>L</code>은 일반교량과 케이블교량에서 지간의 길이(m)이다. </td></tr></tbody></table>
+<table><caption>표 4.3-2  표준차로하중 모형 1</caption><tbody><tr> <td> 길이(m) </td> <td> 등분포하중의 크기(kN/m) </td></tr><tr> <td> <code>L \le 60</code> </td> <td> 12.7 </td></tr><tr> <td> <code>L &gt; 60</code> </td> <td> <code>12\cdot 7 \times \left(\frac{60}{L}\right)^{0\cdot 10}</code> </td></tr><tr> <td colspan="2"> 여기서, <code>L</code>은 일반교량과 케이블교량에서 지간의 길이(m)이다. </td></tr></tbody></table>
 
 ② 표준차로하중 모형 2
 
 표준차로하중 모형 2는 종방향으로 균등하게 분포된 하중으로 표 4.3-3의 값을 적용한다. 횡방향으로는 3,000mm의 폭으로 균등하게 분포되어 있다.
 
-<table><caption>표 4.3-3  표준차로하중 모형 2</caption><tbody><tr> <td> 길이(m) </td> <td> 등분포하중의 크기(kN/m) </td></tr><tr> <td> <img src="../../assets/71fdf7fca8c4547c4d4a468e3a0105761ba3a2307064565a6095b1f8161dc364.gif" alt="KCSC image"> </td> <td> 12.7 </td></tr><tr> <td> <img src="../../assets/a2627381f1d37cf2f42d144a0180efb2921ecd51f8a42ece5e4f70dc1f3cbcef.gif" alt="KCSC image"> </td> <td> <img src="../../assets/2fb532e81518302ff8a295491fa02baa51fdf16cddb248f55f438f1f2882bb0f.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 여기서, <img src="../../assets/a6c74ea2da93331a470d32df2a71968a5c69fcf70877672bfd3b8ce6ba7c2321.gif" alt="KCSC image">는 고려하는 단면에 유효한 영향을 주는 영향선 길이(m)이다. </td></tr></tbody></table>
+<table><caption>표 4.3-3  표준차로하중 모형 2</caption><tbody><tr> <td> 길이(m) </td> <td> 등분포하중의 크기(kN/m) </td></tr><tr> <td> <code>L_i \le 60</code> </td> <td> 12.7 </td></tr><tr> <td> <code>L_i &gt; 60</code> </td> <td> <code>12\cdot 7 \times \left(\frac{60}{L_I}\right)^{0\cdot 15}</code> </td></tr><tr> <td colspan="2"> 여기서, <code>L_i</code>는 고려하는 단면에 유효한 영향을 주는 영향선 길이(m)이다. </td></tr></tbody></table>
 
 (4)교량에 궤도차량하중이 있다면 발주자가 궤도차량하중의 특성과 궤도차량과 일반차량간의 예상되는 상호관계를 규정해야한다.
 
@@ -396,7 +396,7 @@ $$
 
 (1)자전거길을 포함한 보도 등에는 표 4.3-4의 등분포하중을 재하한다.
 
-<table><caption>표 4.3-4  보도 등에 재하하는 등분포하중</caption><tbody><tr> <td> 지간길이(m) </td> <td> <img src="../../assets/8d6e99c5f71f1ed02f3621c84c5763f429f7e77e889f5268f2c630ab3ebdc319.gif" alt="KCSC image"> </td> <td> <img src="../../assets/248e3b20b9b3deaf4634b9acdaa987027f4bd0cbc89e38fe5343fe0a5dd1c29f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/f036482fa0eb9c4ba5b8c768e68879f078b2c994f5463ca6e938b40e44335109.gif" alt="KCSC image"> </td> <td> <img src="../../assets/a49f83544e5e0fdc6abc611537a3787aa28ada6f97ad32dbb002c9ad25a8aafc.gif" alt="KCSC image"> </td></tr><tr> <td> 하중(MPa) </td> <td> <img src="../../assets/929c26b283e6c056d6cea477b045c79c553fb689ead253cfcc6adbb6beae7726.gif" alt="KCSC image"> </td> <td> <img src="../../assets/3bc5972b7b14fa8894740890801910bbab69fef034bf22238f52e6ce29a56269.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8b4375cf9c7a81bf12bb25b3b8e95d63b71dcc850bf8e4857efecdbdd50d5c81.gif" alt="KCSC image"> </td> <td> <img src="../../assets/c185fd3f0de2e445904c33483eb45f1d9afffde738756f415993bc6ce2937054.gif" alt="KCSC image"> </td></tr><tr> <td colspan="5"> <code>L</code> : 거더 등의 지간(m). 다만, 중앙지간길이가 200m 이상인 교량에 대해서는 원칙적으로 중앙 지간길이를 취한다. </td></tr></tbody></table>
+<table><caption>표 4.3-4  보도 등에 재하하는 등분포하중</caption><tbody><tr> <td> 지간길이(m) </td> <td> <code>L \le 80</code> </td> <td> <code>80 &lt; L \le 130</code> </td> <td> <code>130 &lt; L \le 200</code> </td> <td> <code>L &gt; 200</code> </td></tr><tr> <td> 하중(MPa) </td> <td> <code>3.5 \times 10^{-3}</code> </td> <td> <code>(4.3 - 0.01 L) \times 10^{-3}</code> </td> <td> <code>3.0 \times 10^{-3}</code> </td> <td> <code>\frac{0.6}{L}</code> </td></tr><tr> <td colspan="5"> <code>L</code> : 거더 등의 지간(m). 다만, 중앙지간길이가 200m 이상인 교량에 대해서는 원칙적으로 중앙 지간길이를 취한다. </td></tr></tbody></table>
 
 (2)자전거길을 포함한 전체 보도의 폭이 2.0m를 초과하는 경우에는, 2.0m를 초과하는 부분에 표 4.3-4의 값의 85%, 3.0m를 초과하는 부분에는 표 4.3-4의 값의 70%를 적용한다. 구조해석 시에는 전체폭에 대한 평균 등분포하중값을 계산하여 적용할 수 있다.
 
@@ -506,7 +506,7 @@ $`T_s`$             =유의파고 계산에 사용된 개별파의 주기를 평
 
 ##### 4.9.3.1 파압산정식
 
-(1)파압의 작용높이 <img src="../../assets/e087066ce5cfe748ac9439db9f9a5870d708721a7933b36092eae893cd32bd90.gif" alt="KCSC image">와 기초 및 상부교각에 작용하는 파압 <img src="../../assets/dc613441a274aa56f4b81345e2c30983f6dc4cda812ca887d6e2095fe4c1284c.gif" alt="KCSC image">, <img src="../../assets/7072b66bfc85fbe043ad0a531fe79c973c3bdfe1c09e0fd0bc56e1290325e22e.gif" alt="KCSC image">, <img src="../../assets/befa4facb8901fc60d6db0c433b796c69bfd22a0d654c5964b74523a5282d787.gif" alt="KCSC image"> 그리고 <img src="../../assets/72ba3f5b2d827a25ec35760fe96796b38c1b2780567c50c8ff69def68b5cc7ed.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1)파압의 작용높이 $`\eta^*`$와 기초 및 상부교각에 작용하는 파압 <img src="../../assets/dc613441a274aa56f4b81345e2c30983f6dc4cda812ca887d6e2095fe4c1284c.gif" alt="KCSC image">, <img src="../../assets/7072b66bfc85fbe043ad0a531fe79c973c3bdfe1c09e0fd0bc56e1290325e22e.gif" alt="KCSC image">, <img src="../../assets/befa4facb8901fc60d6db0c433b796c69bfd22a0d654c5964b74523a5282d787.gif" alt="KCSC image"> 그리고 <img src="../../assets/72ba3f5b2d827a25ec35760fe96796b38c1b2780567c50c8ff69def68b5cc7ed.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
 $$
 \eta^* = 0.75(1 + \cos \beta) H_{\max} \tag{4.9-5}
@@ -674,7 +674,7 @@ $$
 
 (1)바닥판이 콘크리트인 강재나 콘크리트 상부구조에서 수직온도경사는 표 4.11-2 및 그림 4.11-1을 택한다. 상부의 온도가 높을 때 <img src="../../assets/e59e8222c3192c490a827d0ddecb98f56fbd2e763ef5219d28e974f1dd1f6179.gif" alt="KCSC image">과 <img src="../../assets/30dff3aa68fca51b351d07526f33663fd73726d073ce016dda27eeb56c74136c.gif" alt="KCSC image">의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을 아스팔트 포장에는 -0.2를 곱하여 구한다.
 
-<table><caption>표 4.11-2  온도차 기본값</caption><tbody><tr> <td> <code>T_1</code> </td> <td colspan="2"> 23℃ </td></tr><tr> <td> <img src="../../assets/7b702327b74abb77e9a5ec171b79bdaefc670f5397c80a9fec51c150ea4c2261.gif" alt="KCSC image"> </td> <td colspan="2"> 6℃ </td></tr><tr> <td> <img src="../../assets/b9a3fef68504817d6f2fd0148955857499cf1953848343e01710d2b0a87e2c6b.gif" alt="KCSC image"> </td> <td colspan="2"> 0℃, 또는 조사에 의한 값(최대 3℃) </td></tr><tr> <td rowspan="3"> <img src="../../assets/f02ca9cda4c828875972c31b74afa3e77f62637422c9701250aec320119a55e7.gif" alt="KCSC image"> </td> <td> 두께가 400mm 이상 콘크리트부재 </td> <td> 300mm </td></tr><tr> <td> 두께가 400mm 미만 콘크리트부재 </td> <td> 실제 두께보다 100mm 작은 값 </td></tr><tr> <td> 강재 부재(<code>t_{\ddagger}</code>는 바닥판 두께) </td> <td> 300mm </td></tr></tbody></table>
+<table><caption>표 4.11-2  온도차 기본값</caption><tbody><tr> <td> <code>T_1</code> </td> <td colspan="2"> 23℃ </td></tr><tr> <td> <code>T_2</code> </td> <td colspan="2"> 6℃ </td></tr><tr> <td> <code>T_3</code> </td> <td colspan="2"> 0℃, 또는 조사에 의한 값(최대 3℃) </td></tr><tr> <td rowspan="3"> <code>A</code> </td> <td> 두께가 400mm 이상 콘크리트부재 </td> <td> 300mm </td></tr><tr> <td> 두께가 400mm 미만 콘크리트부재 </td> <td> 실제 두께보다 100mm 작은 값 </td></tr><tr> <td> 강재 부재(<code>t_{\ddagger}</code>는 바닥판 두께) </td> <td> 300mm </td></tr></tbody></table>
 
 <table><caption>그림 4.11-1  강재와 콘크리트 상부구조에 발생하는 수직온도분포</caption><tbody><tr> <td> <img src="../../assets/d7a5876754c75db52ede91f4f19b2cb5eef983fa43feabb21075307a85d5b583.png" alt="KCSC image"> </td></tr></tbody></table>
 
@@ -944,7 +944,7 @@ $$
 
 (4)기하학적확률
 
-교량부근에서 항로를 이탈한 선박의 항로를 모형화하는데 정규분포를 이용할 수 있다. 기하학적확률($`PG`$)은 그림 4.17-3에 나타낸 바와 같이 교각의 양 측면에 놓인 두 선박의 중심선 사이의 범위에서 정규분포곡선을 적분한 면적이다. 이 정규분포의 표준편차(<img src="../../assets/a064b03edb2474d34760bc54a092e8a7707214e5228a7acc19d4713eebf49076.gif" alt="KCSC image">)는 이 기준의 4.17.3.3에 따라서 선택된 선박분류등급에 따른 선박의 전체길이($`LOA`$)와 같다고 가정한다.
+교량부근에서 항로를 이탈한 선박의 항로를 모형화하는데 정규분포를 이용할 수 있다. 기하학적확률($`PG`$)은 그림 4.17-3에 나타낸 바와 같이 교각의 양 측면에 놓인 두 선박의 중심선 사이의 범위에서 정규분포곡선을 적분한 면적이다. 이 정규분포의 표준편차($`\sigma`$)는 이 기준의 4.17.3.3에 따라서 선택된 선박분류등급에 따른 선박의 전체길이($`LOA`$)와 같다고 가정한다.
 
 이 정규분포의 평균위치는 선박통과경로의 중심선으로 잡아야 한다. $`PG`$는 각 선박분류등급에 대한 선박의 폭(<img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">)과 충돌부 유효폭($`B_P`$)에 근거하여 결정될 수 있다.
 
@@ -1018,7 +1018,7 @@ $`D_E`$     = 이물의 깊이
 
 $`R_L`$     = 경사선수길이
 
-<img src="../../assets/fd8eda0612e30abaf34326b839391f9f9d04ecb7136213daf94f43138994f821.gif" alt="KCSC image">     = 기초와 교각의 오프셋거리
+$`Y_p`$     = 기초와 교각의 오프셋거리
 
 $`H_L`$     = 바지선 선수부 깊이
 
@@ -1060,7 +1060,7 @@ $`H_L`$     = 바지선 선수부 깊이
 
 여기서,
 
-<img src="../../assets/9f75acfbf2ac7f0a53b8a5f9d7560d9db04a6e76f81c6feda115c8af39f5dc71.gif" alt="KCSC image"> = 교축방향의 탑정변위
+$`\delta_T`$ = 교축방향의 탑정변위
 
 $`h_x`$ = 주탑 저면으로부터 케이블 최상단 정착점까지의 높이(m)
 

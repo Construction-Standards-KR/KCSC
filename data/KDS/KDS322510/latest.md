@@ -416,9 +416,9 @@ captured_blocks_sha256: "f1ee21c8dea7390db1addb9143e5c948d3dea1df3df8526effaf001
 
 (2) 보호장치의 정격차단전류는 수용 지점의 예상단락전류(KS C IEC 60909-0)보다 큰 것을 선정한다.
 
-(3) 전원공급원을 포함한 선로 등의 루프임피던스를 계산하여 예상되는 지락고장전류(<img src="../../assets/1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif" alt="KCSC image">)를 산정한다.
+(3) 전원공급원을 포함한 선로 등의 루프임피던스를 계산하여 예상되는 지락고장전류($`I_g`$)를 산정한다.
 
-(4) 보호장치의 지락고장전류(<img src="../../assets/1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif" alt="KCSC image">)에 대한 보호여부를 검토하여야 하며, 표 4.1-1에서 보호장치의 최대 차단시간 이내에 차단될 수 있는 동작전류를 산정하고, 그 값은 예상 지락고장전류(<img src="../../assets/1bac0460cd107901e92b2ec3aa496e453143ba8eab6ff95f74942a6524f4e605.gif" alt="KCSC image">)보다 작아야 한다.
+(4) 보호장치의 지락고장전류($`I_g`$)에 대한 보호여부를 검토하여야 하며, 표 4.1-1에서 보호장치의 최대 차단시간 이내에 차단될 수 있는 동작전류를 산정하고, 그 값은 예상 지락고장전류($`I_g`$)보다 작아야 한다.
 
 <table><caption>        표 4.1-1 분기회로의 최대 차단시간</caption><tbody><tr> <td rowspan="2"> 공칭대지전압 </td> <td colspan="2"> TN 계통 </td> <td colspan="2"> TT 계통 </td></tr><tr> <td> 32 A 이하 </td> <td> 32 A 초과 </td> <td> 32 A 이하 </td> <td> 32 A 초과 </td></tr><tr> <td> 120 V 이하 </td> <td> 0.8초 </td> <td> 5초 </td> <td> 0.3초 </td> <td> 1초 </td></tr><tr> <td> 230 V 이하 </td> <td> 0.4초 </td> <td> 5초 </td> <td> 0.2초 </td> <td> 1초 </td></tr><tr> <td> 400 V 이하 </td> <td> 0.2초 </td> <td> 5초 </td> <td> 0.07초 </td> <td> 1초 </td></tr><tr> <td> 400 V 초과 </td> <td> 0.1초 </td> <td> 5초 </td> <td> 0.04초 </td> <td> 1초 </td></tr></tbody></table>
 
