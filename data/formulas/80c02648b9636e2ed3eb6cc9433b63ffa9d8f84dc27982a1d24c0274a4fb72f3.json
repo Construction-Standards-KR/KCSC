@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "N_m = (\\frac{1}{\\beta_m} + \\kappa s_c N_c) \\le s_c N_c"
+}

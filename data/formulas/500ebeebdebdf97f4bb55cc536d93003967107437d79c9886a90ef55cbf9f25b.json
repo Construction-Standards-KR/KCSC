@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S_c = \\left[ \\frac{H_c}{(1+e_o)} \\right] \\left[ C_c \\log \\left( \\frac{\\sigma'_f}{\\sigma'_{pc}} \\right) \\right]"
+}

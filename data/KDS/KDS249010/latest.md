@@ -52,7 +52,9 @@ captured_blocks_sha256: "d8cbcc55d59ec34e8c584dc0b1d6b890a8f0c1ce73df634932a9c7c
 
 ① 받침에 작용하는 부의 반력은 식  (4.1-1)에 의해 검토한다.
 
-<img src="../../assets/9d608e05e496b49fd3446ea134d8364a6bbef234a5907465ee131dedbb8b758f.gif" alt="R~=~1.6(R  _{l} +R  _{i} +R  _{d1} )+ {R  _{d2}} over {1.3}">                (4.1-1)
+$$
+R=1.6(R_l+R_i+R_{d1})+\frac{R_{d2}}{1.3} \tag{4.1-1}
+$$
 
 여기서,  <img src="../../assets/77ee9fce6785da4e7c5c9d4c11198ed3bb2cc6dfe753c2f682deceb6f51a4561.gif" alt="R"> : 지점에 생긴 반력(부의 반력이 생긴 경우 부(-) 부호로 해야 한다.)
 
@@ -90,9 +92,13 @@ captured_blocks_sha256: "d8cbcc55d59ec34e8c584dc0b1d6b890a8f0c1ce73df634932a9c7c
 
 ② 콘크리트교의 건조수축과 크리프의 영향에 의한 이동량은 일반적으로 다음과 같이 정의한다.
 
-<img src="../../assets/977d3055821132903dcf25551f8aa890accc77d6467bf991f852ccc6381d79b4.gif" alt="DELTA l  _{s} = DELTA T CDOT  alpha  CDOT l CDOT  beta `">                    (4.1-2)
+$$
+\Delta l_s=\Delta T\cdot\alpha\cdot l\cdot\beta \tag{4.1-2}
+$$
 
-<img src="../../assets/effe73dc8fbd9ae1770a51607bcd21db7cbc45a356d57cd6e97de5d5eabee9d5.gif" alt="DELTA l  _{c} = {P  _{i}} over {E  _{c} A  _{c}}  CDOT  phi  CDOT l CDOT  beta `">                    (4.1-3)
+$$
+\Delta l_c=\frac{P_i}{E_c A_c}\cdot\phi\cdot l\cdot\beta \tag{4.1-3}
+$$
 
 여기서, Δls : 콘크리트의 건조수축에 의한 이동량
 

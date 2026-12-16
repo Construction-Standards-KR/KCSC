@@ -1478,7 +1478,9 @@ max(<img src="../../assets/5a9a52b4a39ecb324208966716807d91e1be337be0d02df4baaf3
 
 미끄럼요소에 대한 조합이 표 4.2-10과 같은 경우 극한한계상태에서 아래 조건을 만족시켜야 한다.
 
-<img src="../../assets/54537e1547379daa1aabad30f8797f76b0f7817437f3aaa8414ef9ba30c5ba2f.gif" alt="N  _{sd}  LEQ  {f  _{k}} over {1.4}  TIMES A  _{r}"> (4.2-37)
+$$
+N_{sd}\le\frac{f_k}{1.4}\times A_r \tag{4.2-37}
+$$
 
 여기서,         <img src="../../assets/ad92941e4d2fed72387f83780298c1f68bfb663f489a5c4b6d25f00d90cb6d45.gif" alt="N  _{sd}">   = 극한한계상태에서의 작용 축력(N)
 
@@ -1530,7 +1532,9 @@ max(<img src="../../assets/5a9a52b4a39ecb324208966716807d91e1be337be0d02df4baaf3
 
 ① 축방향력 또는 전단력을 받는 판을 연결하는 경우의 볼트는 식 (4.2-38)을 만족하여야 한다.
 
-<img src="../../assets/b921835a9b95e9a2f8130c16caa8d5b71f838eb86e107616d42988d6e19bc40a.gif" alt="rho = {P} over {n}  LEQ  rho   _{a}">     (4.2-38)
+$$
+\rho=\frac{P}{n}\le\rho_a \tag{4.2-38}
+$$
 
 여기서,         <img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="rho ">     = 볼트 1개에 작용하는 힘(kN)
 
@@ -1542,7 +1546,9 @@ max(<img src="../../assets/5a9a52b4a39ecb324208966716807d91e1be337be0d02df4baaf3
 
 ② 휨모멘트가 작용하는 판을 연결하는 경우의 볼트는 식 (4.2-39)를 만족하여야 한다.
 
-<img src="../../assets/72b350a602c301ba2c18afd77136e7b16d5bad7f47dc7c850fa49e19848f1b86.gif" alt="rho = {M} over {sum _{} ^{} y  _{i} ^{2}} y  _{i}  LEQ  {y  _{i}} over {y  _{n}}  rho   _{a}">     (4.2-39)
+$$
+\rho=\frac{M}{\sum y_i^2}y_i\le\frac{y_i}{y_n}\rho_a \tag{4.2-39}
+$$
 
 여기서,  <img src="../../assets/1e582878a7428e2516d7a2206ccd99e4b6fd64a602dbbb20a0069761effb6f16.gif" alt="rho ">     = 볼트 1개에 작용하는 힘(kN)
 
@@ -1558,7 +1564,9 @@ max(<img src="../../assets/5a9a52b4a39ecb324208966716807d91e1be337be0d02df4baaf3
 
 ③ 축방향력, 휨모멘트 및 전단력이 함께 작용하는 판을 연결할 경우의 볼트는 식 (4.2-40)을 만족하여야 한다.
 
-<img src="../../assets/4e6bbd9db0252c87b6d7ef92e12c657f0b013af461474449eda4bd21388d8f29.gif" alt="sqrt {( rho   _{p} + rho   _{m} )  ^{2} + rho   _{s} ^{2}}  LEQ  rho   _{a}">   (4.2-40)
+$$
+\sqrt{(\rho_p+\rho_m)^2+\rho_s^2}\le\rho_a \tag{4.2-40}
+$$
 
 여기서,  <img src="../../assets/ec2ece532821231d21bde963cf3bf976f798be90923f15e130ae914b6194507e.gif" alt="rho   _{p}">    = 축방향력에 의한 볼트 1개의 작용력(kN)
 
@@ -1684,7 +1692,9 @@ $$
 
 (5) 만약 전단변형률 <img src="../../assets/617bf4e0c1b2a670948bbefe5615ccb0553d5101e7fb0f8ea724e2b0aee8f4ca.gif" alt="gamma">와 전단탄성계수 <img src="../../assets/9038249f7f59f7c93d88e52de0befc5ec02ae85b6c030e9e3111b01ffa8cdd30.gif" alt="G">의 관계가 선형적으로 표현할 수 없다면 수평 전단강성은 다음과 같이 표현된다.
 
-<img src="../../assets/957b24403ac65c86cf1220290351e36d14be76f6498494384e47792aca15790f.gif" alt="K  _{h} =G  _{eq} ( gamma ) {A} over {T  _{r}}"> (4.3-5)
+$$
+K_h=G_{eq}(\gamma)\frac{A}{T_r} \tag{4.3-5}
+$$
 
 이때 <img src="../../assets/d0c3835f04b4abfe0092d5b8d164048fcf488820be049a7cd3bd9c01bcd00387.gif" alt="G_eq (gamma)">는 전단변형률의 함수로서 실험에 의한 실측데이터로부터 결정해야 한다.
 
@@ -1716,7 +1726,9 @@ $$
 
 단, <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">는 1차 형상계수 S1이 8보다 작을 경우 근삿값으로서 <img src="../../assets/f992212c1303c1f1314597e94ecdc8359468784c03269afabc0d8f73d99bfc43.gif" alt="{E_ap}">를 사용할 수 있으며, S1이 8보다 큰 경우에는 정확한 전단변형율을 얻기 위해 고무층 내부에서의 전단변형율 해석을 실시한다. S1이 15보다 클 경우에는 근사적인 방법으로서 <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">=<img src="../../assets/3dc74f6ce22e18704c1e124903f96f6da99cc58064c42ffae4cbad3afd9adb1e.gif" alt="{E_c}">로 놓고 계산한 <img src="../../assets/b67953729f61d2dd607920d4fd215524f25628e8bfe75be42bb2739c79ff0450.gif" alt="gamma   _{c} ">와 <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">=<img src="../../assets/f992212c1303c1f1314597e94ecdc8359468784c03269afabc0d8f73d99bfc43.gif" alt="{E_ap}">로 놓고 계산한 <img src="../../assets/b67953729f61d2dd607920d4fd215524f25628e8bfe75be42bb2739c79ff0450.gif" alt="gamma   _{c} ">를 다음과 같이 가중 평균한 값을 사용할 수 있다.
 
-<img src="../../assets/36e4d7c8cf37e94f8ed7368dcc8ca1535010a1877babbd517cd4e7c2c3cf43e9.gif" alt="gamma   _{c} = { gamma   _{c}  ( E _{c} ^{s} = E _{c} ) +3 gamma _{c} (E _{c} ^{s} = E _{ap} ) } over {4}"> (4.3-10)
+$$
+\gamma_c=\frac{\gamma_c(E_c^s=E_c)+3\gamma_c(E_c^s=E_{cp})}{4} \tag{4.3-10}
+$$
 
 (2) 회전에 의한 국부 전단변형율은 다음과 같이 계산한다.
 
@@ -1726,7 +1738,9 @@ $$
 
 (3) 수평변위, 압축력, 회전에 의한 총 전단변형율은 다음과 같이 검토한다.
 
-<img src="../../assets/e15986b381db4953ee67b1e3c9d29a8e70fdeec3f65ad8e6027a63ae8b39cc7f.gif" alt="sum _{} ^{}  gamma = gamma   _{c} + gamma   _{s} + gamma   _{r}  LEQ  gamma   _{a}">  (4.3-13)
+$$
+\sum\gamma=\gamma_c+\gamma_s+\gamma_r\le\gamma_a \tag{4.3-13}
+$$
 
 여기서, 허용 총 전단변형율 <img src="../../assets/6f05a4820d9db6be2cc275aa36112dd03379cf1b5f76a542421c147cc68bdbed.gif" alt=" gamma   _{a}">는 고무의 종류와 시험편에 따라 다음 표의 값을 사용한다.
 
@@ -1756,7 +1770,9 @@ $$
 
 지진격리받침에 작용하는 최대압축응력은 다음의 조건을 만족해야 한다.
 
-<img src="../../assets/00492e8710291751532bd54e4d47e54b286c14afab04d10754df100c170abdb8.gif" alt="sigma   _{max} = {P  _{max}} over {A  _{e}}">   (4.3-18)
+$$
+\sigma_{max}=\frac{P_{max}}{A_e} \tag{4.3-18}
+$$
 
 <table><caption>표 4.3-2 최대압축응력</caption><tbody><tr> <td> 1차 형상계수 <img src="../../assets/17c875c0bb2bdafb3463904aed24138a5f1d2f17df2afd7392da5951f7678258.gif" alt="S  _{1}"> </td> <td> 최대압축응력(MPa) </td></tr><tr> <td> <img src="../../assets/5639dad0b21b8df4dd218efa2e7978e7ebb6e092ceebd428c02d3f9235fdf610.gif" alt="S  _{1} &lt;8"> </td> <td> 8 </td></tr><tr> <td> <img src="../../assets/d22076f6a2eff5f3fa57ec39c64cd189184c302cc102b770a9d9c2a38437471a.gif" alt="8 LEQ S  _{1} &lt;12"> </td> <td> <img src="../../assets/17c875c0bb2bdafb3463904aed24138a5f1d2f17df2afd7392da5951f7678258.gif" alt="S  _{1}"> </td></tr><tr> <td> <img src="../../assets/05ca4c3f022ad6234f6f5621dcb123ad3a037f70162fe7766407c09221673200.gif" alt="12 LEQ S  _{1}"> </td> <td> 12 </td></tr></tbody></table>
 
@@ -1764,7 +1780,9 @@ $$
 
 지진격리받침에 작용하는 부반력에 의한 인장응력은 다음의 조건을 만족해야 한다.
 
-<img src="../../assets/cf5d30884d827119112bd88499534e84ca991b1bf3cc4b7e332005bbec8dae0d.gif" alt="sigma   _{t} = {V} over {A  _{e}}  LEQ  sigma   _{te}">  (4.3-19)
+$$
+\sigma_t=\frac{V}{A_e}\le\sigma_{te} \tag{4.3-19}
+$$
 
 <table><caption>표 4.3-3 허용인장응력</caption><tbody><tr> <td> 구분 </td> <td colspan="2"> 허용인장응력 </td></tr><tr> <td> 상시 </td> <td colspan="2"> <img src="../../assets/5e62bb4984edfe65d178354c9cee0a8f6c24a76f3eb8199b5589790dfa8dd0e9.gif" alt="sigma   _{te} =0MPa"> </td></tr><tr> <td rowspan="2"> 지진 시 </td> <td> <img src="../../assets/337307cc4e1e5cdcee66011db8d9a03da3936d710073f78393edd34ab1190186.gif" alt="G=0.8MPa"> 일때 </td> <td> <img src="../../assets/8c0f23bc40ea0a2040d97cafbe933df161d41b0a1dbd39dcc2d89fa6e112e9f3.gif" alt="sigma   _{te} =1.6MPa"> </td></tr><tr> <td> <img src="../../assets/db9c1998ac3ed825cbd2cc111950fc0b80c356e72d9d27eae968bf1deb29e811.gif" alt="G GEQ 1.0MPa"> 일때 </td> <td> <img src="../../assets/85f6659f4149a490840b471e207dc760f0bd3509436c9335b6c5e080ba61b315.gif" alt="sigma   _{te} =2.0MPa"> </td></tr></tbody></table>
 

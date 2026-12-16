@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "H_{CRIT} = \\frac{3 B \\ln \\left( \\frac{q_1}{q_2} \\right)}{2 (1 + \\frac{B}{L})}"
+}
