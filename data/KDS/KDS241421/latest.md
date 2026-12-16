@@ -4800,7 +4800,7 @@ $`l_b`$ : 식 (4.5-3)과 같다.
 <td>
 그 외의 형태</td>
 <td>
-<img src="../../assets/addf5da309eee4308d052e00db667027c10447ef3482e6ad120a80d8e9c07f28.gif" alt="KCSC image"></td>
+<code>\alpha_s = 1.0</code></td>
 <td>
  </td>
 </tr>
@@ -4995,7 +4995,7 @@ $$
 
 <table>
 <caption>
-표 4.5-5 계수 <img src="../../assets/8c85effde127b3820b9df4ede4dcfc9563b5917b9abd58a3cc3c09bca232b234.gif" alt="KCSC image">의 값
+표 4.5-5 계수 <code>\alpha_s</code>의 값
 </caption>
 <tbody>
 <tr>
@@ -5012,7 +5012,7 @@ $$
 </tr>
 <tr>
 <td>
-<img src="../../assets/e1c93693d797dd45c14a1f0803001b5b0e7bab12e64f6cee4cec679bf57de006.gif" alt="KCSC image"></td>
+<code>\alpha_s</code></td>
 <td>
 1</td>
 <td>
@@ -5113,21 +5113,21 @@ $$
 </tr>
 <tr>
 <td>
-<img src="../../assets/3715adec703665584f294b8a92bbb8615e6e0d0cb3ce307bd492a8f050236075.gif" alt="KCSC image"></td>
+<code>d_b \le 6</code></td>
 <td>
-<img src="../../assets/0065e4bf486d40126954c11d59023624b52d7e4fe7ff23ae25230897c1983190.gif" alt="KCSC image"> ; 겹침이음길이내에서 최소한 1와이어 피치</td>
+<code>\ge 150 \text{mm}</code> ; 겹침이음길이내에서 최소한 1와이어 피치</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/8fb3b9ca393eb12e9e32fd68def446e1b8e393c12992731b174229c63bf59fd1.gif" alt="KCSC image"></td>
+<code>6 &lt; d_b \le 8.5</code></td>
 <td>
-<img src="../../assets/b957f49a7edd78df8d4f4966c4180362168be1310a2055911666358b1844f071.gif" alt="KCSC image"> ; 최소한 2 와이어 피치</td>
+<code>\ge 250 \text{mm}</code> ; 최소한 2 와이어 피치</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/dbc24e361f647b6784ed80c75522354a6d251d5f5ad2e01b761814740f8cea5e.gif" alt="KCSC image"></td>
+<code>8.5 &lt; d_b \le 12</code></td>
 <td>
-<img src="../../assets/6f6c3c6904ffd2ffac18407349273ce6129bd4ba0a3b45ed25243dfae6a7e249.gif" alt="KCSC image"> ; 최소한 2 와이어 피치</td>
+<code>\ge 350 \text{mm}</code> ; 최소한 2 와이어 피치</td>
 </tr>
 </tbody>
 </table>
@@ -6163,27 +6163,27 @@ $$
 <tbody>
 <tr>
 <td>
-말뚝의 단면적, <img src="../../assets/12da5eca4c9fd517d877ab944266ee3f3ddc734714ece59c6ef4922bd38db344.gif" alt="KCSC image"></td>
+말뚝의 단면적, <code>A_c</code></td>
 <td>
-최소 축방향 철근량, <img src="../../assets/3424ce2928120fa68e434d6114292e055ba85b58bc168a880d893762d889b0a2.gif" alt="KCSC image"></td>
+최소 축방향 철근량, <code>A_s</code></td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/89bbe99f08495366c6ed2b43e1cddc690e61a2c75cb7ee54709da5872f1a3556.gif" alt="KCSC image"></td>
+<code>A_c \le 0.5m^2</code></td>
 <td>
-<img src="../../assets/191d296f3439512abeeed71963aeafeff34db4e129d6770358b2295c5fa317be.gif" alt="KCSC image"></td>
+<code>A_s \ge 0.005 \cdot A_c</code></td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/8da5cee0e115c76cd53d73d2acfbff87184a7f47db1866dd086088dbed06c784.gif" alt="KCSC image"></td>
+<code>0.5m^2 &lt; A_c \le 1.0m^2</code></td>
 <td>
-<img src="../../assets/7596ab77d20f5cdbc795405fc34a7c8e0883b1c476e2070f2904da64eaeb5029.gif" alt="KCSC image"></td>
+<code>A_s \ge 25cm^2</code></td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/8e19c2786b897105d9e03511d85d87e11956b56f3b80f59284f721334c282cff.gif" alt="KCSC image"></td>
+<code>A_c &gt; 1.0m^2</code></td>
 <td>
-<img src="../../assets/ace36a7c74e2be0d4102360e974888362053eb493d0e0cfd7f9fc7a64bbc6164.gif" alt="KCSC image"></td>
+<code>A_s \ge 0.0025 \cdot A_c</code></td>
 </tr>
 </tbody>
 </table>
@@ -6671,7 +6671,7 @@ $$
 d = c + \Delta a_2 + r \tag{4.7-4}
 $$
 
-여기서, $`c`$는 콘크리트 피복 두께이며, <img src="../../assets/4bb3185cae21647e25bf27167bca0d34eb5cb7f36028d990741256a8c0598784.gif" alt="KCSC image">는 허용오차로서 정의는 그림 4.7-5 및 그림 4.7-6을 참조한다.
+여기서, $`c`$는 콘크리트 피복 두께이며, $`\Delta a_2`$는 허용오차로서 정의는 그림 4.7-5 및 그림 4.7-6을 참조한다.
 
 <img src="../../assets/93fe1098f0c64c99f5d5f71da1812ab849a9a4f41657d4ac1cf6213878451c06.gif" alt="KCSC image">
 
@@ -6733,18 +6733,18 @@ $$
 
 <table>
 <caption>
-표 4.7-1 <img src="../../assets/b772948795784140e4d2d73932660b522ddc708943917349d190f116e993931c.gif" alt="KCSC image">의 최솟값 (단위: mm)
+표 4.7-1 <code>a_1</code>의 최솟값 (단위: mm)
 </caption>
 <tbody>
 <tr>
 <td>
-상대 지압응력 <img src="../../assets/9f177be1678d899b52313907c00656d11ab7767752bd93d1c77b2289f92ea33b.gif" alt="KCSC image"></td>
+상대 지압응력 <code>f_{ct}/f_{cd}</code></td>
 <td>
-<img src="../../assets/ef5b4e78f00685e2e65b48e7e753cc666738d298ecdf196287129b1cd20c7a02.gif" alt="KCSC image"></td>
+<code>\le 0.15</code></td>
 <td>
 0.15~0.4</td>
 <td>
-<img src="../../assets/613a9c1c7b406ad701f5398a6b1ee70264e4abb7e49460906187ba4cad09d72c.gif" alt="KCSC image"></td>
+<code>&gt; 0.4</code></td>
 </tr>
 <tr>
 <td>
@@ -6781,20 +6781,20 @@ $$
 
 <table>
 <caption>
-표 4.7-2 지지하는 부재의 바깥쪽 끝으로부터 가정한 길이 <img src="../../assets/cffdbb665539438c09fbff27787926076005e92c9f38d6fe54ab6293a9337c52.gif" alt="KCSC image"> (단위: mm)
+표 4.7-2 지지하는 부재의 바깥쪽 끝으로부터 가정한 길이 <code>a_2</code> (단위: mm)
 </caption>
 <tbody>
 <tr>
 <td>
 지점 재료와 종류</td>
 <td>
-<img src="../../assets/9f177be1678d899b52313907c00656d11ab7767752bd93d1c77b2289f92ea33b.gif" alt="KCSC image"></td>
+<code>f_{ct}/f_{cd}</code></td>
 <td>
-<img src="../../assets/ef5b4e78f00685e2e65b48e7e753cc666738d298ecdf196287129b1cd20c7a02.gif" alt="KCSC image"></td>
+<code>\le 0.15</code></td>
 <td>
 0.15~0.4</td>
 <td>
-<img src="../../assets/613a9c1c7b406ad701f5398a6b1ee70264e4abb7e49460906187ba4cad09d72c.gif" alt="KCSC image"></td>
+<code>&gt; 0.4</code></td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -6821,7 +6821,7 @@ $$
 <tr>
 <td rowspan="2">
 철근 및
-콘크리트(강도<img src="../../assets/29773b604b6ef41f70c399043c61d31be91a75d2ab193b4e74fef747509f8ec3.gif" alt="KCSC image">) </td>
+콘크리트(강도<code>\ge 30\text{ MPa}</code>) </td>
 <td>
 선지지</td>
 <td>
@@ -6845,7 +6845,7 @@ $$
 <td rowspan="2">
 무근 콘크리트,
 철근 및
-콘크리트(강도<img src="../../assets/b7e3e1b32d504de17a5ee5068e20f333b83178ddfec46ac8eaf0cc64e0f86037.gif" alt="KCSC image">)</td>
+콘크리트(강도<code>\le 30\text{ MPa}</code>)</td>
 <td>
 선지지</td>
 <td>
@@ -6896,7 +6896,7 @@ $$
 
 <table>
 <caption>
-표 4.7-3 지지되는 부재의 바깥쪽 끝으로부터 가정한 길이 <img src="../../assets/0c1c5297460ad8fbe4cc8e82c42799b0a1da2becfcdfffac8a5fd3a4d79205d9.gif" alt="KCSC image">(단위: mm)
+표 4.7-3 지지되는 부재의 바깥쪽 끝으로부터 가정한 길이 <code>a_3</code>(단위: mm)
 </caption>
 <tbody>
 <tr>
@@ -6948,26 +6948,26 @@ $$
 
 <table>
 <caption>
-표 4.7-4 받침면 사이 순간격의 오차에 대한 허용값 <img src="../../assets/4bb3185cae21647e25bf27167bca0d34eb5cb7f36028d990741256a8c0598784.gif" alt="KCSC image">
+표 4.7-4 받침면 사이 순간격의 오차에 대한 허용값 <code>\Delta a_2</code>
 </caption>
 <tbody>
 <tr>
 <td>
 지지 재료</td>
 <td>
-<img src="../../assets/95157e13edfc7d2b2b143011b367c4826b51c6c5ed423c65b659e1e7e5c8ae47.gif" alt="KCSC image"></td>
+<code>\Delta a_2</code></td>
 </tr>
 <tr>
 <td>
 강재 또는 프리캐스트 콘크리트</td>
 <td>
-<img src="../../assets/9b46d3ed468c65fc720d8c9d0b753d610f717d7d96f0b9d90444c942912059e8.gif" alt="KCSC image"></td>
+<code>10 \le l/1200 \le 30\text{ mm}</code></td>
 </tr>
 <tr>
 <td>
 벽돌쌓기 부재 또는 현장타설 콘크리트</td>
 <td>
-<img src="../../assets/e8ee4779de5a8e4cb1cbe53cdb32f53df2e814c2410c40148159571798f0efb0.gif" alt="KCSC image"></td>
+<code>15 \le l/1200 + 5 \le 40\text{ mm}</code></td>
 </tr>
 <tr>
 <td colspan="2">
@@ -7172,13 +7172,13 @@ $$
 </tr>
 <tr>
 <td>
-<img src="../../assets/d36d9f7419133596665cc882c1c9fff7552afc14cc88da51de83c038c3bc75f4.gif" alt="KCSC image"></td>
+<code>DC</code></td>
 <td>
-<img src="../../assets/839feabe5187d23e110af504506079419811cdc5a0a2b7b529cc060a8e04b7c5.gif" alt="KCSC image"></td>
+<code>DIFF</code></td>
 <td>
-<img src="../../assets/cd4f07f5ce0e178e954683036ee2bdfe89f6d5e9b2309263c57cc6cc8f879c5f.gif" alt="KCSC image"></td>
+<code>j</code></td>
 <td>
-<img src="../../assets/fe0f77d793b02c222d95b6f15b23d66b82ea8f161ca85a50f9ad50ce8e70ca1f.gif" alt="KCSC image"></td>
+<code>CL</code></td>
 <td>
 <img src="../../assets/e17baa969db0342df4ca4e2c941528abf16eeb20b2125b2008a54730b749b4b2.gif" alt="KCSC image"></td>
 <td>
