@@ -630,7 +630,7 @@ $$
 
 ### 6.1 지진력저항시스템의 설계계수
 
-(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">, 시스템초과강도계수 <img src="../../assets/892eaabbd22934eb22c775fe081ada171b00127738d5325f1f67338499418ab5.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용할 수 있다.
+(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/892eaabbd22934eb22c775fe081ada171b00127738d5325f1f67338499418ab5.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/7f75835fe5bd4fb24b700210855ef01e8dc6ceb420bfc12babc7df0ff3bc9a48.gif" alt="KCSC image">를 사용할 수 있다.
 
 ### 6.2 지진력저항시스템의 정의
 
@@ -706,7 +706,7 @@ $$
 
 #### 6.4.3 수평 조합에 대한 계수
 
-(1) 반응수정계수 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 $`R`$값 중 최솟값을 사용하여야 한다. 변위증폭계수 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image"> 및 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">는 그 방향의 $`R`$에 상응하는 값을 사용하여야 한다.
+(1) 반응수정계수 $`R`$은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 $`R`$값 중 최솟값을 사용하여야 한다. 변위증폭계수 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image"> 및 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">는 그 방향의 $`R`$에 상응하는 값을 사용하여야 한다.
 
 #### 6.4.4 조합골조의 설계
 
@@ -806,7 +806,7 @@ $$
 
 여기서, <img src="../../assets/9c3f9056246e64340407d0dd904bacdc9b56fa3e89f03bd8fac69a3ab134f494.gif" alt="KCSC image"> ：표 2.2-1에 따라 결정된 건축물의 중요도계수
 
-<img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image"> ：표 6.2-1에 따라 결정한 반응수정계수
+$`R`$ ：표 6.2-1에 따라 결정한 반응수정계수
 
 <img src="../../assets/e8b9972e4fff44a1595e4c1bbe79cc0e2660f8f86c761ed9a9d938614f6f2b5d.gif" alt="KCSC image">：4.2에 따른 단주기 설계스펙트럼가속도
 
@@ -1076,7 +1076,7 @@ $$
 
 <img src="../../assets/5e24513af1c612f8143894a98cef0ed3ce4bca376a095d73e906f900b93e2f10.gif" alt="KCSC image">：설계스펙트럼 또는 대지특성에 맞는 응답스펙트럼에 따라 결정되는 모드별 주기 <img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">에 대응하는 모드 설계스펙트럼가속도
 
-<img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">：표 6.2-1에 의한 반응수정계수
+$`R`$：표 6.2-1에 의한 반응수정계수
 
 단, 각 방향별 1차 모드를 제외한 주기가 0.3초 미만인 고차모드의 지진응답계수 <img src="../../assets/671a8d2039df0a92475b63e7bb00943cf078c0facc594bd575cefa50274213b3.gif" alt="KCSC image">은 식 (7.3-4)로도 구할 수 있다.
 

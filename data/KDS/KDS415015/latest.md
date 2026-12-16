@@ -74,9 +74,9 @@ captured_blocks_sha256: "b7890af1444e41b67a86988fd79301beb5905e0336b05743d8bc87d
 
 ② $`D`$＋$`L`$
 
-③ $`D`$＋$`L`$＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
+③ $`D`$＋$`L`$＋($`L_r`$ or $`S`$)
 
-④$`D`$＋$`L`$＋($`W`$ or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋(<img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image"> or $`S`$)
+④$`D`$＋$`L`$＋($`W`$ or 0.7<img src="../../assets/1a303685a3664d629c46855eb4f63d5f4aa53ec0e68e3dee86bc04bdf612a1c7.gif" alt="KCSC image">)＋($`L_r`$ or $`S`$)
 
 (3)필요에 따라 구조물을 시공할 때의 하중이나 그 외의 특수한 하중도 고려한다.
 

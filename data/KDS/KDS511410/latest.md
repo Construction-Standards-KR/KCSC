@@ -332,9 +332,9 @@ captured_blocks_sha256: "08718fa279c9dd04fc8f44bd40b280e8fd2706b71574c748361f464
 <td>
 식</td>
 <td>
-<img src="../../assets/45b473812dcbc443cfa9b3a24e062abaa4e6c6bb5e5f672ead52710957865712.gif" alt="KCSC image"></td>
+<code>a</code></td>
 <td>
-<img src="../../assets/64b4075850939f12fe146c044051c9da88de5eed8ba339ae3414bd53abb9a007.gif" alt="KCSC image"></td>
+<code>T_1</code></td>
 <td>
 설명</td>
 </tr>
@@ -342,11 +342,11 @@ captured_blocks_sha256: "08718fa279c9dd04fc8f44bd40b280e8fd2706b71574c748361f464
 <td>
 Weibull</td>
 <td>
-<img src="../../assets/0cc4a3709b1134d41a7451df6d365abd5ef04e7e7ff3de1296882d4c8fbcb877.gif" alt="KCSC image"></td>
+<code>\frac{i}{n+1}</code></td>
 <td>
 0 </td>
 <td>
-<img src="../../assets/cb1487bb9ad1384ccbf2c3cb8c7d604e84986c08f58ab43f504af992754eec8a.gif" alt="KCSC image"></td>
+<code>n+1</code></td>
 <td>
 불편초과확률분포형에 적용</td>
 </tr>
@@ -354,11 +354,11 @@ Weibull</td>
 <td>
 Median</td>
 <td>
-<img src="../../assets/f120d6330f8ad60f9c81322912fd39c5e6dc90b71f41b31452f2e0735e23455e.gif" alt="KCSC image"></td>
+<code>\frac{i-0.3175}{n+0.365}</code></td>
 <td>
 0.3175</td>
 <td>
-<img src="../../assets/9aa66955bb316554193c127cc16e35543f852688873e620108b88bd3b37ce7a8.gif" alt="KCSC image"></td>
+<code>1.47n+0.5</code></td>
 <td>
 중앙초과확률분포형에 적용</td>
 </tr>

@@ -794,7 +794,7 @@ $$
 
 식 (4.3-5)에서 <img src="../../assets/b2f19e61940305cbe457196f562f052338c7f78319f9d1906bbe1eb35d87cf9b.gif" alt="KCSC image"> 값은 안전측으로 설계할 경우, 1.0 값을 사용할 수 있다.
 
-소성한계 비지지길이 <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image"> 및 비탄성한계 비지지길이 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">은 다음과 같이 산정한다.
+소성한계 비지지길이 <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image"> 및 비탄성한계 비지지길이 $`L_r`$은 다음과 같이 산정한다.
 
 $$
 L_p = 1.76 r_y \sqrt{\frac{E}{F_y}} \tag{4.3-6}
@@ -898,7 +898,7 @@ $$
 L_p = 1.1r_t \sqrt{\frac{E}{F_y}} \tag{4.3-17}
 $$
 
-비탄성 비틀림좌굴 한계상태에서의 한계 비지지길이 <img src="../../assets/b4cde48369e7e1bd986af528353faf4a552bdcecc28352adf78ac55ed08ea368.gif" alt="KCSC image">은
+비탄성 비틀림좌굴 한계상태에서의 한계 비지지길이 $`L_r`$은
 
 $$
 L_r = 1.95r_t \frac{E}{F_L} \sqrt{\frac{J}{S_{xc}h_0}} \sqrt{1 + \sqrt{1 + 6.76\left(\frac{F_L}{E} \frac{S_{xc}h_0}{J}\right)^2}} \tag{4.3-18}
@@ -5014,7 +5014,7 @@ $$
 
 ###### 4.5.4.1.7 토피고
 
-(1) 파형강판 구조물의 상부 뒤채움 흙의 높이는 활하중에 의한 응력집중을 분산시켜 구조물의 안정성을 확보할 수 있도록 구조물형식에 따른 최소토피고 <img src="../../assets/1db4cf4e911282cd6d82c401d98f13662cb5a31c5c9fd171b0062243f0714dd5.gif" alt="KCSC image"> 이상 확보해야 한다. 설계토피고 <img src="../../assets/7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif" alt="KCSC image">는 그림 4.5-7과 같이 산정하는데 최소토피고가 확보되지 않는 경우에는 콘크리트 등으로 적절한 보강이 필요하다.
+(1) 파형강판 구조물의 상부 뒤채움 흙의 높이는 활하중에 의한 응력집중을 분산시켜 구조물의 안정성을 확보할 수 있도록 구조물형식에 따른 최소토피고 <img src="../../assets/1db4cf4e911282cd6d82c401d98f13662cb5a31c5c9fd171b0062243f0714dd5.gif" alt="KCSC image"> 이상 확보해야 한다. 설계토피고 $`H`$는 그림 4.5-7과 같이 산정하는데 최소토피고가 확보되지 않는 경우에는 콘크리트 등으로 적절한 보강이 필요하다.
 
 <img src="../../assets/c727f42817cb3df84ec18dfd9412f544b031cd902c78407d63e6e881440d26eb.gif" alt="KCSC image"> <img src="../../assets/a8f3d54092eb1abddc55be86aa832e71aa24c99210bcde4bcc51558dc0469426.gif" alt="KCSC image"> <img src="../../assets/bb6d522e20c5e89ea83a77eeaadca5e5759777ac9ef22f8fc1de9fe877f55f09.gif" alt="KCSC image">
 
@@ -5160,7 +5160,7 @@ $$
 
 ###### 4.5.4.2.3.4 충격계수
 
-(1) 도로의 지중구조물인 경우에는 활하중에 따른 충격계수를 적용하며, 충격계수 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">는 토피고 <img src="../../assets/7f9305c3dbe5ecc179435ce858051ce28d59e527ae031bf0c10716ed4968c683.gif" alt="KCSC image">에 따라 다음과 같이 산정한다. 최소 충격계수 <img src="../../assets/38e7e15ce963e92a0b519ddc9060a4d87134950328a33a8d4b04821552d90026.gif" alt="KCSC image">는 0.1을 적용한다.
+(1) 도로의 지중구조물인 경우에는 활하중에 따른 충격계수를 적용하며, 충격계수 <img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image">는 토피고 $`H`$에 따라 다음과 같이 산정한다. 최소 충격계수 <img src="../../assets/38e7e15ce963e92a0b519ddc9060a4d87134950328a33a8d4b04821552d90026.gif" alt="KCSC image">는 0.1을 적용한다.
 
 $$
 i = 0.4 (1 - 0.5 \times H) \ge 0.1 \tag{4.5-25}
@@ -5186,7 +5186,7 @@ $$
 
 (2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 <img src="../../assets/e2ad1d2d629270efb5058b5ceb125c77636828930977da50a868e7e2321ac731.gif" alt="KCSC image">(<img src="../../assets/d898bb0c3d361b3c971e6ec7188460680bab8328dcde46c890ad169561791f7b.gif" alt="KCSC image">)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
 
-(3) 아치단면의 곡률반경 <img src="../../assets/00f1f0f3a047865fe469771f02ba1ae0ae5129b9e5159210e87619948c98ccb5.gif" alt="KCSC image">과 등가곡률반경 <img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">에 따라 설계좌굴강도 <img src="../../assets/603bed44c35399f5f8c661ed963344a0b2a3e793bdf96ab17d47f1bc25cef477.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(3) 아치단면의 곡률반경 $`R`$과 등가곡률반경 <img src="../../assets/74121544a91efdae0c3fb7043587e29e7529b2f94e265af24e623f22337efac1.gif" alt="KCSC image">에 따라 설계좌굴강도 <img src="../../assets/603bed44c35399f5f8c661ed963344a0b2a3e793bdf96ab17d47f1bc25cef477.gif" alt="KCSC image">는 다음과 같이 산정한다.
 
 ①  <img src="../../assets/25793ce87f60578d0cf32a6180b5ec59516504347b484180293c25bd4a629983.gif" alt="KCSC image">인 경우
 
