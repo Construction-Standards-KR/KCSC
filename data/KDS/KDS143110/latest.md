@@ -516,7 +516,7 @@ $$
 
 여기서, $`L`$ : 트러스 현 중심선에서 작업점 사이의 부재 길이(mm)
 
-<img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : 단축에 대해 좌굴에 대한 부재의 유효길이(mm)
+$`L_c`$ : 단축에 대해 좌굴에 대한 부재의 유효길이(mm)
 
 <img src="../../assets/e7fa4e2394eb3f361d19249aaab6c6624933051ab175f7031d6d69291e945bbc.gif" alt="KCSC image"> : ㄱ형강의 긴 쪽 다리의 길이(mm)
 
@@ -558,7 +558,7 @@ $$
 
 <img src="../../assets/bbbeba86a14388ba95ffcb97bdc694fd6dcedac0a8aa714bcd60fb3b8ecd15d9.gif" alt="KCSC image"> : 고려하는 좌굴방향으로 단일부재로 거동하는 조립부재의 세장비
 
-<img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : 조립부재의 유효길이
+$`L_c`$ : 조립부재의 유효길이
 
 <img src="../../assets/64ee722b8628720fec13de980603b496409f83f893bf0945b5d8f303755523dd.gif" alt="KCSC image"> = 0.5 (서로 맞닿은 ㄱ형강일 경우)
 
@@ -3232,7 +3232,7 @@ $$
 
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 웨브두께 (mm)
 
-<img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 길이 (mm)
+$`L_c`$ : ㄷ형강 전단연결재의 길이 (mm)
 
 ###### 4.3.3.1.11 보강재
 

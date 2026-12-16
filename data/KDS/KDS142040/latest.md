@@ -290,7 +290,7 @@ $$
 \gamma_p B_p\leqq\phi_k B_k \tag{2.3-1}
 $$
 
-여기서, <img src="../../assets/9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif" alt="gamma   _{p}"> : 콘크리트에 관한 환경계수
+여기서, $`\gamma_p`$ : 콘크리트에 관한 환경계수
 
 <img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi   _{k}"> : 콘크리트에 관한 내구성 감소계수
 
@@ -554,7 +554,7 @@ $$
 \gamma_p D_p \leqq \phi_k D_k \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif" alt="gamma   _{p}"> : 염해에 대한 환경계수로서 일반적으로 1.11
+여기서, $`\gamma_p`$ : 염해에 대한 환경계수로서 일반적으로 1.11
 
 <img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi_k"> : 염해에 대한 내구성감소계수로서 일반적으로 0.86
 
@@ -642,7 +642,7 @@ $$
 \gamma_p F_d \leqq \phi_k F_{\text{lim}} \tag{4.4-1}
 $$
 
-여기서, <img src="../../assets/9033cd20c38ccc7b3a53daaae1a806605a41caa1ae0fd1042f795db9c5c392ae.gif" alt="gamma _p"> : 동해에 대한 환경계수로서 일반적으로 1.0
+여기서, $`\gamma_p`$ : 동해에 대한 환경계수로서 일반적으로 1.0
 
 <img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi _k"> : 동해에 대한 내구성 감소계수로서 일반적으로 0.8~1.0을 사용하고, KS F 2456(A법)에 따라서 콘크리트의 상대동탄성계수를 구하는 경우에는 일반적으로 1.0
 

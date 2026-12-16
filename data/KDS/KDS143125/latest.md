@@ -414,7 +414,7 @@ $$
 
 $`F_{u}`$ : 피접합재의 공칭인장강도 (MPa)
 
-<img src="../../assets/55788fb3e2d9adb110a849cfa07694655d2d746506edd1b536a0828fdfa71635.gif" alt="KCSC image"> : 하중방향 순간격, 구멍의 끝과 피접합재의 끝 또는 인접구멍의 끝까지의 거리 (mm)
+$`L_c`$ : 하중방향 순간격, 구멍의 끝과 피접합재의 끝 또는 인접구멍의 끝까지의 거리 (mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 피접합재의 두께 (mm)
 
