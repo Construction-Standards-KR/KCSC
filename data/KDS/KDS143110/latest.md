@@ -212,7 +212,7 @@ $$
 
 여기서, <img src="../../assets/98e799504ef084ce439888f56527b8f6703c7f7a9560fbb4f7a5446152a0e61e.gif" alt="KCSC image">(mm2)
 
-<img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 핀구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리(mm)
+$`a`$ : 핀구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리(mm)
 
 $`d`$ : 핀직경(mm)
 
@@ -566,7 +566,7 @@ $$
 
 = 0.86 (다른 모든 경우)
 
-<img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 연결재 사이의 길이(mm)
+$`a`$ : 연결재 사이의 길이(mm)
 
 <img src="../../assets/8084eba12372df497551d229520459f1511991ccbda38e22b3c41577987cb37b.gif" alt="KCSC image"> : 개별부재의 최소 단면2차반경(mm)
 
@@ -1290,7 +1290,7 @@ $$
 
 <img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif" alt="KCSC image"> : 강재의 전단탄성계수(MPa)
+$`G`$ : 강재의 전단탄성계수(MPa)
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image">  : 비틀림상수(mm4)
 
@@ -1584,7 +1584,7 @@ $$
 \left(\frac{h}{t_w}\right)_{max} = \frac{0.4 E}{F_y} \tag{4.3-82}
 $$
 
-여기서, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 수직보강재의 순간격(mm)
+여기서, $`a`$ : 수직보강재의 순간격(mm)
 
 $`\hbar`$ : 웨브의 높이(mm)
 
@@ -1702,7 +1702,7 @@ $$
 k_v = 5 \tag{4.3-92}
 $$
 
-여기서, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 수직보강재의 순간격(mm)
+여기서, $`a`$ : 수직보강재의 순간격(mm)
 
 (2) 수직보강재
 
@@ -2166,7 +2166,7 @@ $`k`$ : 4.3.3.1.1.9(2)에 규정된 수평보강재가 설치된 웨브의 휨�
 
 $`\eta`$ : 6.3.1.1.1(1)②에 규정된 탄성계수비
 
-<img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 콘크리트 바닥판의 두께 (mm)
+$`\dot{t}_s`$ : 콘크리트 바닥판의 두께 (mm)
 
 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image"> : 탄성범위 내에서 웨브의 압축 측 높이 (mm). 합성단면의 경우 <img src="../../assets/d4803928ca6055a0d53b8ab45faee2d0b3b0fb9ac219802c861b03d300da4779.gif" alt="KCSC image">는 부록 B.3.1을 적용하여 구할 수 있다.
 
@@ -3164,7 +3164,7 @@ $$
 
 $`R`$ : <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
 
-<img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 콘크리트 바닥판의 두께 (mm)
+$`\dot{t}_s`$ : 콘크리트 바닥판의 두께 (mm)
 
 ②  직선 경간이나 경간 일부가 직선인 구간에 대해서는 $`F_{p}`$를 0으로 할 수 있다.
 
@@ -3442,7 +3442,7 @@ $$
 b_l \le 0\cdot 48 t_s \sqrt{\frac{E}{F_{ys}}} \tag{4.3-234}
 $$
 
-여기서, <img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 보강재의 두께 (mm)
+여기서, $`\dot{t}_s`$ : 보강재의 두께 (mm)
 
 (3) 단면2차모멘트와 회전반경
 
@@ -4100,7 +4100,7 @@ $$
 b_l \le 0.48 t_s \sqrt{\frac{E}{F_{yc}}} \tag{4.3-284}
 $$
 
-여기서, <img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 종방향보강재 돌출요소의 두께 (mm)
+여기서, $`\dot{t}_s`$ : 종방향보강재 돌출요소의 두께 (mm)
 
 (3) 플랜지와 평행한 축에 대해 보강재하단에서의 보강재 1개의 단면2차모멘트 $`\bar{I}_{\bar{i}}`$은 다음을 만족해야 한다.
 
@@ -4826,7 +4826,7 @@ $`\eta`$ : 경간 내에서 가새 지점의 수
 
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 보 웨브의 두께 (mm)
 
-<img src="../../assets/50c631db408034e21994e443e15f530b5b1fb804884ab66ad685f149022d205b.gif" alt="KCSC image"> : 웨브 보강재의 두께 (mm)
+$`\dot{t}_s`$ : 웨브 보강재의 두께 (mm)
 
 <img src="../../assets/107f44ff0d6c6723a3de4d0d519555f92b31c287e7c899cca3b8269cb4d056be.gif" alt="KCSC image"> : 웨브 보강재의 폭 (mm)(양면 보강인 경우, 양쪽 폭의 합을 사용)
 

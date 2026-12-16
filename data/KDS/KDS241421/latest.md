@@ -1196,7 +1196,7 @@ $$
 
 여기서, <img src="../../assets/45c70dcb3fd628ca7ae89e8f363f7421988bb98c8a34c11700045ab76fe2f9de.gif" alt="KCSC image"> : 식 (3.1-3)의 값
 
-<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> : $`t_{\ddagger}`$가 28일 미만이면 <img src="../../assets/e1aa0aff4888d7dcf64514f4094bceef42d9a66cfbc98b3b4d7d6be3453c8dd7.gif" alt="KCSC image">
+$`a`$ : $`t_{\ddagger}`$가 28일 미만이면 <img src="../../assets/e1aa0aff4888d7dcf64514f4094bceef42d9a66cfbc98b3b4d7d6be3453c8dd7.gif" alt="KCSC image">
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">가 28일 이상이면 <img src="../../assets/4a743222b34d87ffa555c328b3dffe0c5a98aa63dd3e063cbf186d3042435a92.gif" alt="KCSC image">
 
@@ -2033,7 +2033,7 @@ $$
 여기서, <img src="../../assets/460c9cdb4295e75c6fbe78ce2c715840a4915f49d8ec117d99a58f9a202b56d8.gif" alt="KCSC image">, <img src="../../assets/f343b9a979fbde726c95454f9cd7e425a8a694e08ad8482e253fb8c60e0451fa.gif" alt="KCSC image"> : 2차 모멘트를 포함하는 y와 z의 두 주축에 대한 계수휨모멘트
 <img src="../../assets/bd4702bac5b01cdc24f31a1bdc9785f8e1132f87e50a9ee7722af536d7ce28e0.gif" alt="KCSC image">, <img src="../../assets/bd847f7266e241510e8f063e433609ac90948dc0ddf2958bad06ec72adaab4d8.gif" alt="KCSC image"> : y와 z의 두 주축에 대한 설계휨강도
 
-<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> = 단면 형상과 축력비에 따른 지수
+$`a`$ = 단면 형상과 축력비에 따른 지수
 
   원형 단면과 타원형 단면의 경우, <img src="../../assets/c5983b938cf061dd5abcfcce27296fd34d511f1f630439c082f6771b70bcd2fc.gif" alt="KCSC image">
 
@@ -2375,7 +2375,7 @@ $$
 
 <img src="../../assets/7df9bdefd0c88e49f03bc26f8b7e050c40de7aa3bb156ac1b9dd57dcf4e89975.gif" alt="KCSC image">로 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">는 계면을 가로지르는 철근량, <img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image">는 계면의 면적
 
-<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image">= 그림 4.1-7에 정의한 사잇각으로 <img src="../../assets/ea92557b4ea74c355d4d4b52ede00cfacc6d647e8b0eba3210d36bf8aab72cc4.gif" alt="KCSC image">의 범위
+$`a`$= 그림 4.1-7에 정의한 사잇각으로 <img src="../../assets/ea92557b4ea74c355d4d4b52ede00cfacc6d647e8b0eba3210d36bf8aab72cc4.gif" alt="KCSC image">의 범위
 
 <img src="../../assets/1eeb3464b5aef2b74a954b3692ccd5721bb9b4af33e3f41a4a62dd7b58d3808a.gif" alt="KCSC image">= 식 (4.1-12)로 정한 콘크리트 압축강도 유효계수
 
@@ -2672,7 +2672,7 @@ $$
 v_d = 0.85\phi_c\kappa(100\rho_l f_{ck})^{1/3}\frac{2d}{a} \ge 0.4\phi_c f_{ctk}\frac{2d}{a} \tag{4.1-47}
 $$
 
-여기서, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> = 기둥면에서부터 검토하는 위험단면까지의 거리
+여기서, $`a`$ = 기둥면에서부터 검토하는 위험단면까지의 거리
 
 ##### 4.1.4.4 전단철근이 있는 슬래브 또는 기초판의 뚫림전단강도
 
@@ -5754,7 +5754,7 @@ $$
 A_{v,\min}(1.5 \sin\alpha + \cos\alpha)/(s, s_t) \ge (0.08 \sqrt{f_{ck}} / f_y \tag{4.6-17}
 $$
 
-여기서, <img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> = 주철근과 전단철근 사이의 경사각(예, 수직전단철근 <img src="../../assets/b42a0bc6d84958672b54247412fa553167d4b498b8f9694c0328697a4e3439d3.gif" alt="KCSC image">, <img src="../../assets/f0734aa741d5ec4c348ca4ce3ed9203232627389c8a0e951781ce3769eb38b39.gif" alt="KCSC image">)
+여기서, $`a`$ = 주철근과 전단철근 사이의 경사각(예, 수직전단철근 <img src="../../assets/b42a0bc6d84958672b54247412fa553167d4b498b8f9694c0328697a4e3439d3.gif" alt="KCSC image">, <img src="../../assets/f0734aa741d5ec4c348ca4ce3ed9203232627389c8a0e951781ce3769eb38b39.gif" alt="KCSC image">)
 
 <img src="../../assets/a2e277a8142de699e96d8ea250ca7b4ad29151a0de8d7adc225e7e4aa997b2c9.gif" alt="KCSC image">= 경사방향의 전단철근 간격
 

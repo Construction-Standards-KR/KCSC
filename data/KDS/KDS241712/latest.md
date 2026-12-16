@@ -104,7 +104,7 @@ captured_blocks_sha256: "2b6df628c640e336c93c8e6f845481aee60df664e18e25e1d66eddc
 
 <img src="../../assets/0e50d2092a66dfad35bae7ce8db67af7aa5016349ba6d0511ee93848b4aeaff5.gif" alt="KCSC image">     = 소선의 변형률이 0.2 %인 곳에서의 케이블 강도(0.2 % 오프셋강도) (4.1.2.4)
 
-<img src="../../assets/d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif" alt="KCSC image">        = 콘크리트 기준압축강도(MPa) (4.6.4.2)
+$`f_{ck}`$        = 콘크리트 기준압축강도(MPa) (4.6.4.2)
 
 $`f_{\bar{x}}`$        = <img src="../../assets/4f199f64b641ef4d73c3e5f26708539a1fe5090911b2b3859c98db6d5beb6d5c.gif" alt="KCSC image"> 산정 시 전단철근의 항복강도 (4.6.4.2)
 
@@ -732,7 +732,7 @@ $$
 
 여기서,
 
-<img src="../../assets/d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif" alt="KCSC image">     = 콘크리트 기준압축강도(MPa)
+$`f_{ck}`$     = 콘크리트 기준압축강도(MPa)
 
 <img src="../../assets/fd770be73920222c16c207ac79741da5d8604e6d415bd0a65128a1e469951b25.gif" alt="KCSC image">      = <img src="../../assets/8ce624de9bf1d89d5191b7615fab56306300eee579876646cf57a5534f919712.gif" alt="KCSC image">  다만, <img src="../../assets/ac9021baa2d97b622c319c7d87f94bc96a814596a588f394e65a849dca6b4ff6.gif" alt="KCSC image">
 

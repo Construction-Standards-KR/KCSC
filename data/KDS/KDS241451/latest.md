@@ -6022,7 +6022,7 @@ $$
 
 (2) 벽체 전면 연결부위의 보강 하중
 
-벽체 전면의 보강재 연결 부위에 작용하는 하중계수를 고려한 인장하중, <img src="../../assets/e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif" alt="KCSC image">은 벽체와 보강재 종류에 상관없이 모든 벽체 구조에 대하여 하중계수를 고려한 최대 보강 인장력 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 같다.
+벽체 전면의 보강재 연결 부위에 작용하는 하중계수를 고려한 인장하중, $`\bar{T}_0`$은 벽체와 보강재 종류에 상관없이 모든 벽체 구조에 대하여 하중계수를 고려한 최대 보강 인장력 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 같다.
 
 ##### 3.9.6.3 보강재 인발
 
@@ -6060,7 +6060,7 @@ $`\phi`$ = 표 3.1-4의 보강재 인발에 대한 저항계수
 
 <img src="../../assets/bd075b45e8f051caabf8203d88c0d1ade30f181c65a3121a1a299b89e43664db.gif" alt="KCSC image"> = 인발마찰계수
 
-<img src="../../assets/5477645a99d42ff4d1357de3bd5e1659f529e92f2c687d6c29b6ecb223420906.gif" alt="KCSC image"> = 크기효과 보정계수
+$`a`$ = 크기효과 보정계수
 
 <img src="../../assets/7cd53952b07a527c2e475a0672ae0fcb20eceaa6ce59f29e9241b1e1745b1cc0.gif" alt="KCSC image"> = 저항영역의 보강재 높이에서 하중계수를 고려하지 않은 수직응력(MPa)
 
@@ -6146,7 +6146,7 @@ $$
 
 ③ <img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">는 강재 보강재의 경우 3.9.6.4(4)①에 토목섬유 보강재의 경우 3.9.6.4(4)②에 명시된 바에 따라 벽체 연결부위에서 결정한다. <img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">을 결정할 때에는 벽체 전면의 바로 뒤쪽과 보강재 뒤채움 영역 내의 환경적 조건 차이, 그리고 보강재 접합의 장기 내구성에 대한 효과를 고려해야 한다.
 
-④ <img src="../../assets/269d2db6f1717177e1e644e1306fe19a2173c65163ed810a280e2c0b28451d95.gif" alt="KCSC image">는 보강재의 단위 폭당 장기강도이며, 이 값에 보강재 점유율 $`R_c`$을 곱하면 벽체 단위 폭당 하중인 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 바로 비교할 수 있다(<img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">와 <img src="../../assets/e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif" alt="KCSC image">에도 마찬가지로 적용된다). 강재띠나 강봉과 같은 불연속 보강재의 경우, 보강재의 강도는 그림 3.9-9과 3.9-10에서 제시된 것처럼 벽체의 단위 폭 당 강도로 바뀐다. 연속 보강재 층의 경우 <img src="../../assets/9826bd1ba549e181dfb03b034c67ca9de7be66798c4eb6b66f93ce23d43e99de.gif" alt="KCSC image">, <img src="../../assets/a62b4baae34e500bdce5147f3451f38386aee23876ac130f10d336da8204b963.gif" alt="KCSC image">이다.
+④ <img src="../../assets/269d2db6f1717177e1e644e1306fe19a2173c65163ed810a280e2c0b28451d95.gif" alt="KCSC image">는 보강재의 단위 폭당 장기강도이며, 이 값에 보강재 점유율 $`R_c`$을 곱하면 벽체 단위 폭당 하중인 <img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">와 바로 비교할 수 있다(<img src="../../assets/d8aa1945adfc0d342ff42972720b17a5adbfe6d11676524affb9526c06decf39.gif" alt="KCSC image">와 $`\bar{T}_0`$에도 마찬가지로 적용된다). 강재띠나 강봉과 같은 불연속 보강재의 경우, 보강재의 강도는 그림 3.9-9과 3.9-10에서 제시된 것처럼 벽체의 단위 폭 당 강도로 바뀐다. 연속 보강재 층의 경우 <img src="../../assets/9826bd1ba549e181dfb03b034c67ca9de7be66798c4eb6b66f93ce23d43e99de.gif" alt="KCSC image">, <img src="../../assets/a62b4baae34e500bdce5147f3451f38386aee23876ac130f10d336da8204b963.gif" alt="KCSC image">이다.
 
 <img src="../../assets/57d3a9a02d35d106ce1749467d5e23d5503a25451ce212de54b4a8d7d818495b.gif" alt="KCSC image">
 
@@ -6405,7 +6405,7 @@ $$
 
 ① 강재 보강재
 
-가. 연결부는 보강된 뒤채움과 벽체 전면판 사이의 변위 차이뿐만 아니라 3.9.6.2(2)에서 제시된 주동하중 <img src="../../assets/e1974448dd45672ec581e92eff7a675199257f3efc93ba5fbbaf299b1f50fa35.gif" alt="KCSC image">에 의한 응력에 저항하도록 설계되어야 한다. 전면판에 근입된 연결요소는 연결하중을 지탱하기 위하여 적절한 결합길이와 지지면적을 가지도록 설계되어야 한다. 근입된 연결부의 지지 능력은 KDS 24 14 21(4.5.3)에 제시된 실험을 통하여 검토한다. 강재 보강재와 벽체전면판 요소 사이의 연결, 예를 들어 용접, 볼트, 핀 등은 KDS 24 14 31(4.9)의 규정에 의거하여 설계한다.
+가. 연결부는 보강된 뒤채움과 벽체 전면판 사이의 변위 차이뿐만 아니라 3.9.6.2(2)에서 제시된 주동하중 $`\bar{T}_0`$에 의한 응력에 저항하도록 설계되어야 한다. 전면판에 근입된 연결요소는 연결하중을 지탱하기 위하여 적절한 결합길이와 지지면적을 가지도록 설계되어야 한다. 근입된 연결부의 지지 능력은 KDS 24 14 21(4.5.3)에 제시된 실험을 통하여 검토한다. 강재 보강재와 벽체전면판 요소 사이의 연결, 예를 들어 용접, 볼트, 핀 등은 KDS 24 14 31(4.9)의 규정에 의거하여 설계한다.
 
 나. 연결재료는 규정 3.9.6.4,(2),①에 따라 부식에 의한 손실을 고려할 수 있도록 설계되어야 한다. 부식에 의해 잠재적 손실분을 평가할 때는 보강토체 내부의 환경과 전면판 환경의 가능한 차이점을 고려해야 한다.
 

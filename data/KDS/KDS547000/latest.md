@@ -40,7 +40,7 @@ captured_blocks_sha256: "ba640cbc78d86878b3a61da443345389163524aab7c7c9b92812f90
 
 · <img src="../../assets/0a3e57c07308521f2a1e6ab02eb625bb0c8ae57e9078b2ac9ca7e0854bcb3146.gif" alt="KCSC image"> : 기초암반의 탄성계수
 
-· <img src="../../assets/d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif" alt="KCSC image">: 콘크리트 설계기준강도(MPa)
+· $`f_{ck}`$: 콘크리트 설계기준강도(MPa)
 
 · <img src="../../assets/1b22f2c09a7560bbdefd9ef39c85dbcf50a702fb4a756713607696e040cb220e.gif" alt="KCSC image"> : 콘크리트의 평균 압축강도(<img src="../../assets/da54257d8a4cf16b97eaa41c30cedbfefed522e8d02870ffd9974aebe5c62563.gif" alt="KCSC image">, MPa)
 

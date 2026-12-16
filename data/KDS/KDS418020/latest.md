@@ -432,7 +432,7 @@ $$
 
 $`\breve{y}`$ : 설계압력 (kPa)
 
-<img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 단변길이 (mm)
+$`a`$ : 단변길이 (mm)
 
 또는 2변 단순지지에서 지지점 간격 (mm)
 

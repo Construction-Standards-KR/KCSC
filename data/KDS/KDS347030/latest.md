@@ -232,7 +232,7 @@ $`D`$: 사용종자의 1g당 단위립수(립수/g)
 
 <img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">: 비탈입지조건에 따른 공법별 보정계수
 
-<img src="../../assets/dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif" alt="KCSC image">: 시공 시기의 보정률
+$`G`$: 시공 시기의 보정률
 
 (3) 파종량의 할증
 

@@ -76,7 +76,7 @@ captured_blocks_sha256: "4a811859ae46dbb0cabcf0dbc84df69b60fff0eaba411cc7187c0e8
 
 ·<img src="../../assets/d6f8990a7a9e105e7a4f4fd8a5fda4b066b70a863010e186b520be8ec343459e.gif" alt="KCSC image">: 대안거리(m)
 
-·<img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image">: 댐 제체의 재료 또는 기초암반의 내부마찰계수
+·$`f`$: 댐 제체의 재료 또는 기초암반의 내부마찰계수
 
 ·<img src="../../assets/228928530f89a2c4f3fc5e83033a383e2b0bbfe84f069760a2298613828bd3bd.gif" alt="KCSC image">: 내부마찰계수(암반의 <img src="../../assets/228928530f89a2c4f3fc5e83033a383e2b0bbfe84f069760a2298613828bd3bd.gif" alt="KCSC image">와 콘크리트의 <img src="../../assets/228928530f89a2c4f3fc5e83033a383e2b0bbfe84f069760a2298613828bd3bd.gif" alt="KCSC image"> 중 작은 값)
 
@@ -446,7 +446,7 @@ $$
 
 식에서, <img src="../../assets/436790b5054f89dc01047ce5e4c57d70a845b290c142406ae7245fd41744c891.gif" alt="KCSC image"> : 전단마찰 안전율(≥4)
 
-<img src="../../assets/ef37d64cefc200af37046755a41af69902f1729bcdca604a352ae82f3628a886.gif" alt="KCSC image"> : 댐 제체의 재료 또는 기초암반의 내부마찰계수
+$`f`$ : 댐 제체의 재료 또는 기초암반의 내부마찰계수
 
 $`\bar{\tau}`$ : 댐 제체의 재료 또는 기초암반의 순 전단강도(MPa)
 

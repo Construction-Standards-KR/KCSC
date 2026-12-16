@@ -134,7 +134,7 @@ $$
 
 식에서, $`W'`$ : 파종량(g/m²)
 
-<img src="../../assets/dc159d8973ae771a96f22d835481c56718de374462835b5bbd72498f7f5bf5c8.gif" alt="KCSC image"> : m²당 희망립수(립/m²)
+$`G`$ : m²당 희망립수(립/m²)
 
 <img src="../../assets/8ef2c3e086ec4d08472bec570db1a7d663788551bb173906ef31b5eb4b4d374a.gif" alt="KCSC image"> : g당 평균립수(립/g)
 

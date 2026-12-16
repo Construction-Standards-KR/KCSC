@@ -652,7 +652,7 @@ $$
 
 <img src="../../assets/cb0b353ec360cfe7ec8577a98a17384f203a17cbb4a32fa544f5250246538b2e.gif" alt="KCSC image">이면 <img src="../../assets/f73b98727e6e4cc714422a6d5b6de7e3b0c6cb53dd7359766d73154f600a0eab.gif" alt="KCSC image">
 
-<img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image"> : 수직 보강재 간격
+$`a`$ : 수직 보강재 간격
 
 $`\hbar`$ : 플랜지 사이의 순  높이
 
@@ -924,7 +924,7 @@ $$
 A_{st} \ge \frac{1-C_v}{2}\left[\frac{a}{h}-\frac{\left(\frac{a}{h}\right)^2}{\sqrt{1+\left(\frac{a}{h}\right)^2}}\right]YDht \tag{4.5-44}
 $$
 
-여기서, <img src="../../assets/770357fb95fd5051333c5a533e4496a1470cab8b4959dee94899faae5e716e17.gif" alt="KCSC image">, <img src="../../assets/daa954b20c2888afdd64dc0895cdeea9ecc2b77a641b03af9d3bd279805534d0.gif" alt="KCSC image">, $`\hbar`$, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> 는 4.5.3을 참조
+여기서, <img src="../../assets/770357fb95fd5051333c5a533e4496a1470cab8b4959dee94899faae5e716e17.gif" alt="KCSC image">, $`a`$, $`\hbar`$, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> 는 4.5.3을 참조
 
 <img src="../../assets/473315ac9a36c86a41a44317a49ab183bbdd671cbb34f7d6efdac52c07f1a019.gif" alt="KCSC image"> = 보강재의 항복강도에 대한 복부판의 항복강도의 비
 
