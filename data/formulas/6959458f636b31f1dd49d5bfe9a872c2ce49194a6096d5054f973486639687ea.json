@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "l_{r,max} = \\frac{1}{(\\cos\\theta/l_{rl,max})+(\\sin\\theta/l_{rt,max})}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{c2,max} = v f_{ck}(1 - 0.032|\\theta - \\theta_{el}|)"
+}

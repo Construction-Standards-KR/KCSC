@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{c2,max} = \\left[0.85 - \\frac{f_s}{\\phi_s f_y}(0.85 - v)\\right]f_{ck}"
+}

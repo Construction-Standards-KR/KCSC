@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{cd,max} = 0.75(1 - f_{ck}/250)\\phi_c f_{ck}"
+}

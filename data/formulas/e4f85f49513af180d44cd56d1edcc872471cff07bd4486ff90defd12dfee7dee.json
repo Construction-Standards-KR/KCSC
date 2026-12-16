@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_d = \\phi_c(0.85f_{ck})A_{c0}\\sqrt{\\frac{A_{c1}}{A_{c0}}} \\le 3.0\\phi_c(0.85f_{ck})A_{c0}"
+}

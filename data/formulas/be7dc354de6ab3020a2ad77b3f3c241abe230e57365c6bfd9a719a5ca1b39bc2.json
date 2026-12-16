@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "w_k = l_{r,max}(\\varepsilon_{sm} - \\varepsilon_{cm})"
+}
