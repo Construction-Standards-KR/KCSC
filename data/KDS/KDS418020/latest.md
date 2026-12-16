@@ -92,7 +92,7 @@ captured_blocks_sha256: "1876896358f932455315ba51c81342fbd30bc7bac343202146be7a4
 
 <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">   : 단면적
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">   : 단변길이 또는 2변 단순지지에서 지지점 간격
+$`a`$   : 단변길이 또는 2변 단순지지에서 지지점 간격
 
 $`B`$   : 유리판 단면의 폭
 
@@ -126,7 +126,7 @@ $`B`$   : 유리판 단면의 폭
 
 <img src="../../assets/230eaa634fb2512c81d8ab66e7b0689c766b16cffe34f07ab900ec33496e25bd.gif" alt="KCSC image"> : 좌굴하중
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">   : 접합유리에서 유리판의 총 개수
+$`n`$   : 접합유리에서 유리판의 총 개수
 
 <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image">   : 설계압력 또는 유리창에 작용하는 허용풍압
 

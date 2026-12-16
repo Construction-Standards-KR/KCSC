@@ -790,7 +790,7 @@ A = 실제 두께보다 100mm 작은 값
 
 A = 300mm, t = 콘크리트 바닥판의 두께
 
-(2) 상부의 온도가 높을 때의 <img src="../../assets/5d321c969ec8a3b83d222ac82f69b12e56226f14a279b15584464b5cef03b903.gif" alt="KCSC image">과 <img src="../../assets/c33f309a485e881803ee28deea3ef9e3fb6873df5bc0348067ead19ce1086c29.gif" alt="KCSC image">의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을, 아스팔트포장에는 -0.2를 곱하여 구한다.
+(2) 상부의 온도가 높을 때의 $`T_1`$과 <img src="../../assets/c33f309a485e881803ee28deea3ef9e3fb6873df5bc0348067ead19ce1086c29.gif" alt="KCSC image">의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을, 아스팔트포장에는 -0.2를 곱하여 구한다.
 
 (3) 현장조사에 의하여 <img src="../../assets/4f4ffbe866a757016380c8c8776bcab62f051c7eaf4c1411007ee5a244cc1165.gif" alt="KCSC image">의 값을 정하지 않는 경우, <img src="../../assets/4f4ffbe866a757016380c8c8776bcab62f051c7eaf4c1411007ee5a244cc1165.gif" alt="KCSC image">의 값은 영(0oC)으로 하여야 한다. 그러나 3oC를 넘어서는 안 된다.
 

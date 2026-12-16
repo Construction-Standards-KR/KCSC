@@ -878,7 +878,7 @@ $$
 
 <img src="../../assets/17b6f0ea8bd1421295379e173c3e76ccccea9ad02790569ee70387408276be92.gif" alt="KCSC image">  = 보강재의 전체면적(mm2) (4.6.7.4)
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">   = 짧은 지간의 길이(mm); 복부판 각면의 플랜지폭과 지간길이의 1/4 중에서 작은 값을 플랜지 유효폭으로 취하였을 경우 유효폭이 변화되는 지간 부위; 종방향 보강재의 간격 혹은 직교이방성 강바닥판의 리브 폭(mm) (4.6.2.6) (4.6.7.2) (4.6.7.4)
+$`a`$   = 짧은 지간의 길이(mm); 복부판 각면의 플랜지폭과 지간길이의 1/4 중에서 작은 값을 플랜지 유효폭으로 취하였을 경우 유효폭이 변화되는 지간 부위; 종방향 보강재의 간격 혹은 직교이방성 강바닥판의 리브 폭(mm) (4.6.2.6) (4.6.7.2) (4.6.7.4)
 
 $`B`$   = 보의 간격 혹은 변곡점 간의 거리(mm) (4.6.7.4)
 
@@ -968,7 +968,7 @@ $`L`$   =바닥판 지간장(m); 종방향 단부보 지간(m); 보의 지간장
 
 <img src="../../assets/79e0401b2105d9c1adb46a56c7f80e403e792fd7464df2d175cec5df507b8634.gif" alt="KCSC image">  = 3.6.1.1에 정의된 재하차로 수 (4.6.3.1) (4.6.4) (4.6.3.2)
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">   = 보와 바닥판 사이의 탄성계수비 (4.6.3.1)
+$`n`$   = 보와 바닥판 사이의 탄성계수비 (4.6.3.1)
 
 <img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">   = 설계차량활하중의 1후륜하중(kN); 개별부재의 축방향력 (4.6.2.4) (4.6.2.8)(4.6.6)
 
@@ -1468,7 +1468,7 @@ C/L은 바닥판 지간(L)에 대한 캔틸레버 바닥판 길이(C)의 비율�
 
 여기서,     <img src="../../assets/95d01151bd98aa117e0275142613f7ce7e525f2bf7f48a9e4578f681374d798d.gif" alt="KCSC image"> = 짧은 지간 방향으로 전달되는 하중의 비율
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> = 짧은 지간의 길이
+$`a`$ = 짧은 지간의 길이
 
 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image"> = 긴 지간의 길이
 
@@ -1790,7 +1790,7 @@ $$
 \frac{G_a G_b \left( \frac{\pi}{K} \right)^2 - 36}{6(G_a + G_b)} = \frac{\frac{\pi}{K}}{\tan(\pi / K)} \tag{4.6-19}
 $$
 
-여기서, 아래첨자 <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
+여기서, 아래첨자 $`a`$ 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
 
 $$
 G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.6-20}
@@ -1914,7 +1914,7 @@ $$
 
 <img src="../../assets/3b1ec45e8b2a7eeaf26bcb0703962268e228562bc420e5ca8ecbcf35095ba7ac.gif" alt="KCSC image">=그림 4.6-7에서 결정된 내부지점 혹은 캔틸레버 구간에서의 플랜지 유효폭(mm); <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">의 특별한 경우
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> = 그림 4.6-6에 보인 바와 같이 복부판 각면의 플랜지폭과 지간길이의 1/4 중에서 작은 값을 플랜지 유효폭으로 취하였을 경우 유효폭이 변화되는 지간 부위
+$`a`$ = 그림 4.6-6에 보인 바와 같이 복부판 각면의 플랜지폭과 지간길이의 1/4 중에서 작은 값을 플랜지 유효폭으로 취하였을 경우 유효폭이 변화되는 지간 부위
 
 <img src="../../assets/c55976ec2455dcf1be1dc0d92168faa1ec1f8aa49a36c2e8847c9b563f9a8753.gif" alt="KCSC image"> = 표 4.6-14에서 정의된 <img src="../../assets/3b1ec45e8b2a7eeaf26bcb0703962268e228562bc420e5ca8ecbcf35095ba7ac.gif" alt="KCSC image"> 및 <img src="../../assets/08f837e0a7bb5ac644fe66ec0014fd7b1b9411b55358030068b17006f0761319.gif" alt="KCSC image">을 결정하기 위해 그림 4.6.8에 규정된 지간장(mm)
 

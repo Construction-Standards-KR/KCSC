@@ -204,7 +204,7 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">: 가시설물의 존치기간, 년
 
-·<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">: 전단키의 개수
+·$`n`$: 전단키의 개수
 
 ·<img src="../../assets/585ee8fe947c907c26471bdc671221993f447b1f77d0759a14cc0fcb3278609d.gif" alt="KCSC image">: 비초과 확률, %
 

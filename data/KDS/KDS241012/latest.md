@@ -98,7 +98,7 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 ·<img src="../../assets/dc8ad10af69074aa1c4c5090d1b7554b23777cd40c87f25e6c1dca6f45f3619c.gif" alt="KCSC image">    :각 하중의 하중계수 - 하중효과에 곱하는 통계기반 계수 (4.1.5)
 
-·<img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">    :저항계수 (4.1.5)
+·$`\phi`$    :저항계수 (4.1.5)
 
 ·<img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">    :재료계수 - 콘크리트 재료계수는 <img src="../../assets/400dbd9b2bf6a0671f1b1495958b535b7c48fb4c34a00410716f27420893a66a.gif" alt="KCSC image">, 철근과 강재의 재료계수는 <img src="../../assets/32859e9d8d1e8376dca972ab15f48e784630ab9cad4846ca3bbbcbc125273c92.gif" alt="KCSC image">(4.1.5)
 
@@ -164,7 +164,7 @@ $$
 
 <img src="../../assets/be93f02a40bcc5ddadb14ed0db75fd364d071741dc6f3c2cf838eaa3d6329291.gif" alt="KCSC image">     = 계수저항 : 콘크리트 부재에 대하여는 <img src="../../assets/02823d7422a9037e463fd27f970c914df3da81964b874956f15148be7eb74651.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/88ca927a4bd3fcf24e3c1d049d7924aae12434017ffeeee4b0490b4c02a9c92e.gif" alt="KCSC image">을 적용
 
-(여기서, <img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">와 <img src="../../assets/41e2ae4327d9b87dd99ad78c744e382b6cb0cf5da6a06df91dba4a42ea893496.gif" alt="KCSC image">는 각각 KDS 24 14 22에 규정된 재료계수와 재료의 기준강도이며, <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">는 KDS 24 14 32와 KDS 24 14 42, KDS 24 14 22에 규정된 저항계수, <img src="../../assets/cc4767f75c7aee5b7413b082c16a50291387cada0b144e7f806ed30a2952a8fe.gif" alt="KCSC image">은 단면의 공칭저항을 의미함).
+(여기서, <img src="../../assets/66fe61735f20807c9817894866e37add2741dfaa3c632f8f1e49589d837c2e67.gif" alt="KCSC image">와 <img src="../../assets/41e2ae4327d9b87dd99ad78c744e382b6cb0cf5da6a06df91dba4a42ea893496.gif" alt="KCSC image">는 각각 KDS 24 14 22에 규정된 재료계수와 재료의 기준강도이며, $`\phi`$는 KDS 24 14 32와 KDS 24 14 42, KDS 24 14 22에 규정된 저항계수, <img src="../../assets/cc4767f75c7aee5b7413b082c16a50291387cada0b144e7f806ed30a2952a8fe.gif" alt="KCSC image">은 단면의 공칭저항을 의미함).
 
 극한한계상태에 대해서는 KDS 24 14 22(4.2) 에 따라 재료계수를, KDS 24 14 32(4.1.4)와 KDS 24 14 42(4.1.4)에 따라 저항계수를 적용하며, 사용한계상태와 피로한계상태, 극단상황한계상태에 대해서는 재료계수 및 저항계수를 1.0으로 적용
 

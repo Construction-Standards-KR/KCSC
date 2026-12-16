@@ -60,11 +60,11 @@ captured_blocks_sha256: "7a37a73fdd3a9f0e8556dfdf6a51ed498324f5246b4c1aebfa0eb0d
 
 ### 1.5 기호의 정의
 
-∙<img src="../../assets/d5471f31be64b08445b963ba2bef06f1811d66d34ae1b76b74cbf2c1392c66e9.gif" alt="KCSC image">  : 장기부식두께를 고려한 보강재의 단면적(m2)
+∙$`A_c`$  : 장기부식두께를 고려한 보강재의 단면적(m2)
 
-∙<img src="../../assets/1d6a9d3652b461076e36916ebc8df27bc49686d68c8399ba07b5f60dc41f2e09.gif" alt="KCSC image">    : 보강재의 폭(m)
+∙$`b`$    : 보강재의 폭(m)
 
-∙<img src="../../assets/6bbb04d0cf584431110159f158789d25d11aa361e04583a2b2c75d523c3935a4.gif" alt="KCSC image">  : 흙/보강재 접촉면 마찰효율
+∙$`C_{ds}`$  : 흙/보강재 접촉면 마찰효율
 
 ∙<img src="../../assets/7d0e043b8b9e7314a49e579bee6f0e2b127d19b32fc3237b5e7138798552ad01.gif" alt="KCSC image">  : 보강재 종류에 따른 안전율
 
@@ -264,7 +264,7 @@ $$
 
 <img src="../../assets/3c6a42b8229b0bff4c85ac6fe71d89fece2eb39a232c77c9d214cf6ec12bc097.gif" alt="KCSC image">      : 금속 보강재의 항복강도(kN/m2)
 
-<img src="../../assets/1d6a9d3652b461076e36916ebc8df27bc49686d68c8399ba07b5f60dc41f2e09.gif" alt="KCSC image">      : 보강재 폭(m)
+$`b`$      : 보강재 폭(m)
 
 <img src="../../assets/c0ba658ca38ef9da060a623f26c03c7e32d154c826d2b23e7d76e02700928a57.gif" alt="KCSC image">     : 보강재 중심축 사이의 수평간격(m)
 
@@ -687,7 +687,7 @@ H/5</td>
 
 ① 내적활동은 보강재 층을 따른 활동파괴로 저면활동에 대한 안정성 검토와 같은 방법으로 검토한다.
 
-② 보강재 층을 따른 저항력은 흙의 마찰계수(<img src="../../assets/60cb5e851218463bb238d02b216ac7b0621e6630eca6868e75e1328f7c198484.gif" alt="KCSC image">)에 흙/보강재 접촉면 마찰효율(<img src="../../assets/6bbb04d0cf584431110159f158789d25d11aa361e04583a2b2c75d523c3935a4.gif" alt="KCSC image">)을 고려하여 산정하여야 한다. 이때, 접촉면 마찰효율(<img src="../../assets/6bbb04d0cf584431110159f158789d25d11aa361e04583a2b2c75d523c3935a4.gif" alt="KCSC image">)은 흙/보강재 접촉면 마찰시험을 통하여 결정하여야 하며, 시험결과가 없을 때는 <img src="../../assets/6bbb04d0cf584431110159f158789d25d11aa361e04583a2b2c75d523c3935a4.gif" alt="KCSC image"> = 0.67을 사용할 수 있다.
+② 보강재 층을 따른 저항력은 흙의 마찰계수(<img src="../../assets/60cb5e851218463bb238d02b216ac7b0621e6630eca6868e75e1328f7c198484.gif" alt="KCSC image">)에 흙/보강재 접촉면 마찰효율($`C_{ds}`$)을 고려하여 산정하여야 한다. 이때, 접촉면 마찰효율($`C_{ds}`$)은 흙/보강재 접촉면 마찰시험을 통하여 결정하여야 하며, 시험결과가 없을 때는 $`C_{ds}`$ = 0.67을 사용할 수 있다.
 
 ### 4.7 지진 시 안정해석
 

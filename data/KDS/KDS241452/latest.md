@@ -224,7 +224,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 ·<img src="../../assets/07e93815e3940c97ea080c5a7013daa81bc9f4231e0c1968aa1e16010aa73227.gif" alt="KCSC image">     = 흙의 내부마찰각 (4.2.4.3, 4.2.5, 4.2.6.2, 4.7.2.3)
 
-·<img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">     = 저항계수 (4.3.4)
+·$`\phi`$     = 저항계수 (4.3.4)
 
 ·<img src="../../assets/5413a8ab341d693edcb4d5d739141309c57ee11e96e1a084c385eb07835a6c50.gif" alt="KCSC image">    = 저항수정계수 (4.3.4)
 

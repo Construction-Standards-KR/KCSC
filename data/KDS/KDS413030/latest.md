@@ -972,15 +972,15 @@ $`W`$       ：횡지지점 양쪽 0.5a 거리 내에 작용하는 가장 불리
 
 <img src="../../assets/41709eb111210694d105be3b34b7ccce0850ca0b7055a9b747806000e97607a7.gif" alt="KCSC image">       ：소성단면계수
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">        ：횡지지점 중심간 거리
+$`a`$        ：횡지지점 중심간 거리
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">        ：횡방향스티프너가 없는 웨브의 전단판 길이 또는 횡방향스티프너를 가진 웨브의 횡방향스티프너 간의 순간격
+$`a`$        ：횡방향스티프너가 없는 웨브의 전단판 길이 또는 횡방향스티프너를 가진 웨브의 횡방향스티프너 간의 순간격
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">        ：중간 파스너 또는 점용접 간격
+$`a`$        ：중간 파스너 또는 점용접 간격
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">        ：웨브의 바깥쪽 면에서 파스너까지의 거리
+$`a`$        ：웨브의 바깥쪽 면에서 파스너까지의 거리
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">        ：지름이 변하는 머리를 가진 타정공구로 직결한 파스너의 큰 쪽 머리의 지름
+$`a`$        ：지름이 변하는 머리를 가진 타정공구로 직결한 파스너의 큰 쪽 머리의 지름
 
 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">        ：끝단스티프너 요소의 평판 폭(중간스티프너 무시)
 
@@ -1204,21 +1204,21 @@ $`W`$       ：횡지지점 양쪽 0.5a 거리 내에 작용하는 가장 불리
 
 <img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image">       ：지압접합 유형에 따른 보정계수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：계수
+$`n`$        ：계수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：위험단면상의 파스너의 수
+$`n`$        ：위험단면상의 파스너의 수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：요소의 스티프너 수
+$`n`$        ：요소의 스티프너 수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：등간격으로 배치된 중간 횡지지재 개수
+$`n`$        ：등간격으로 배치된 중간 횡지지재 개수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：시험체에서 동일 부하면적을 가진 고정장치의 수(고정장치가 파괴된 경우), 또는           동일한 경간과 하중을 받는 지붕판의 수(고정장치가 파괴되지 않은 경우)
+$`n`$        ：시험체에서 동일 부하면적을 가진 고정장치의 수(고정장치가 파괴된 경우), 또는           동일한 경간과 하중을 받는 지붕판의 수(고정장치가 파괴되지 않은 경우)
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：위험 단면상의 파스너의 수
+$`n`$        ：위험 단면상의 파스너의 수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：인치(길이당) 나사산의 수
+$`n`$        ：인치(길이당) 나사산의 수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">        ：총 실험수
+$`n`$        ：총 실험수
 
 <img src="../../assets/5a01814e01b8c481f16053a7d336318fc14418a6ef65786597ecc58801292c48.gif" alt="KCSC image">       ：파단선 상에 있는 파스너 수
 
@@ -2226,7 +2226,7 @@ $$
 
 <img src="../../assets/db54da378b9fcea5b3ccbc54cddd85a40c2bab005278f91046f401ce76d13961.gif" alt="KCSC image"> : 단일 압축부재를 횡지지하기 위한 횡지지재의 최소 소요강성
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">  : 등간격으로 배치된 중간 횡지지재 개수
+$`n`$  : 등간격으로 배치된 중간 횡지지재 개수
 
 <img src="../../assets/55107d58ec26414d32953fcef44e01b917a438cb985a554b5cc63c7c20e70625.gif" alt="KCSC image"> : 중심 축압축력을 받는 개별 부재에 설치된 횡지지재 사이의 거리
 
@@ -3364,7 +3364,7 @@ $$
 k_v = 5.340 + \frac{4.00}{(a/h)^2} \tag{4.5-14}
 $$
 
-여기서, <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 횡방향 스티프너가 없는 웨브의 전단판의 길이
+여기서, $`a`$ : 횡방향 스티프너가 없는 웨브의 전단판의 길이
 
 : 횡방향 스티프너를 가진 웨브의 횡방향 스티프너 간의 순간격
 
@@ -3428,7 +3428,7 @@ $$
 
 여기서, <img src="../../assets/c509115030017d5c307dbbabfe838bf11a2fc04424539cea07d85190af07321b.gif" alt="KCSC image">, <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 4.5.2.1절에 따라 산정한 값
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">: 횡방향 웨브 스티프너 간의 간격
+$`a`$: 횡방향 웨브 스티프너 간의 간격
 
 횡방향 웨브 스티프너의 총단면적은 다음의 식으로 얻어진 값 이상이어야 한다.
 
@@ -5234,7 +5234,7 @@ $$
 
 (2) 4.8.5에서는 다음의 기호를 적용한다.
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 지름이 변하는 파스너 머리에서 가장 큰 머리지름
+$`a`$ : 지름이 변하는 파스너 머리에서 가장 큰 머리지름
 
 <img src="../../assets/6045eb8fd57cd192f0e3ab12af3eae7bc89788511b85e689d4dd59c8a7229de0.gif" alt="KCSC image"> : 박히는 쪽 표면에서 측정한 파스너의 지름, 파스너의 첨단부 전체가 반대 쪽 표면 뒤에 위치하는 경우에는 <img src="../../assets/4e56e1bec0e544ef1b7ca68de33456abd2720e0344928ce867447095db5c3e0b.gif" alt="KCSC image">
 
@@ -6524,7 +6524,7 @@ $$
 
 $`R`$ : 단면형상변형 판좌굴계수에 대한 수정계수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image"> : 요소의 스티프너 개수
+$`n`$ : 요소의 스티프너 개수
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image"> : 요소의 두께
 

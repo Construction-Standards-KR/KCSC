@@ -140,7 +140,7 @@ $`T`$   = 인장력
 
 <img src="../../assets/f3092065ed706d175d870dd1daa98d16e34773a756c1d634fc54f85ebed8c7f1.gif" alt="KCSC image">  = 작용하는 계수하중에 의한 단면 전단력
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">   = 전단경간, 즉 받침부 내면과 집중하중점 사이 거리
+$`a`$   = 전단경간, 즉 받침부 내면과 집중하중점 사이 거리
 
 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">   = 단면 폭(mm)
 
@@ -218,7 +218,7 @@ $`T`$   = 인장력
 
 <img src="../../assets/9b5e24978a56014706454e98a4f8a80b2f97558350e3cbd122ebf479b364b1a2.gif" alt="KCSC image">   = 부착 전달길이
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">   = 콘크리트 탄성계수비
+$`n`$   = 콘크리트 탄성계수비
 
 <img src="../../assets/0b38170ce92513f44498f79d7143bf3f1141d4d689ec161807cfa68054b6a0cd.gif" alt="KCSC image">  = 면적 <img src="../../assets/d9672a128f11f6957c835fbe073581511ad5bbe9b865d7830435f3322bf63569.gif" alt="KCSC image">를 가지는 콘크리트 단면의 둘레 길이(mm)
 
@@ -882,7 +882,7 @@ $$
 
 <img src="../../assets/2983adf7140c932653c05d65dd8b3d91edd6a0ffbc72d44cd4eab535ea3508a8.gif" alt="KCSC image"> 또는 1(프리스트레싱 이후에 가해지는 영구하중에 의한 응력 변화량에 대하여).
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">의 값이 큰 경우 근사적으로 ½을 취할 수 있다.
+$`n`$의 값이 큰 경우 근사적으로 ½을 취할 수 있다.
 
 <img src="../../assets/da683be2dace1526b2d7c0b5ec2ef2c4b0c92e41d92579800964e23e4e615bad.gif" alt="KCSC image"> 연속적으로 긴장되는 동일한 프리스트레싱 강재의 개수
 
@@ -1378,7 +1378,7 @@ $$
 
 <img src="../../assets/4af1ec1ca6aef89c26c4ce306a7199c61970ec8bdd1feb8c8a97f528d45779e9.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/a3108dfb5dc0e9dce53fc79a9084b24fcad1a2111faccccb46ea42ac506739c5.gif" alt="KCSC image">는 <img src="../../assets/299a4442e0b9404863c652d907e2d67f5749534315f1359f57510b2e01096e86.gif" alt="KCSC image">일 동안 지속된 온도(℃), <img src="../../assets/299a4442e0b9404863c652d907e2d67f5749534315f1359f57510b2e01096e86.gif" alt="KCSC image">는 일정한 온도가 지속된 기간(일)이고, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 일정한 온도를 유지한 단계의 수이다.
+여기서, <img src="../../assets/a3108dfb5dc0e9dce53fc79a9084b24fcad1a2111faccccb46ea42ac506739c5.gif" alt="KCSC image">는 <img src="../../assets/299a4442e0b9404863c652d907e2d67f5749534315f1359f57510b2e01096e86.gif" alt="KCSC image">일 동안 지속된 온도(℃), <img src="../../assets/299a4442e0b9404863c652d907e2d67f5749534315f1359f57510b2e01096e86.gif" alt="KCSC image">는 일정한 온도가 지속된 기간(일)이고, $`n`$은 일정한 온도를 유지한 단계의 수이다.
 
 ② 작용 응력의 크기에 따른 보정계수
 
@@ -1558,13 +1558,13 @@ $$
 
 여기서, <img src="../../assets/cc9e2ba7e5db56ce2736bd848c113bc9e530c8124980b1b258bbadda0a7ddbe1.gif" alt="KCSC image">는 콘크리트에 대한 재료계수로 1.4.2.3에서 정의된 값이며,
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 상승 곡선부의 형상을 나타내는 지수,
+$`n`$은 상승 곡선부의 형상을 나타내는 지수,
 
 <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">는 최대 응력에 처음 도달할 때의 변형률,
 
 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 극한변형률이다.
 
-콘크리트 강도가 40 MPa 이하인 경우, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">, <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 강도가 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">의 값을 0.0001씩 증가시키고 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">의 값을 0.0001씩 감소시키며, <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 식 (3.1-40)에 따라 결정한다.(표 3.1-3)
+콘크리트 강도가 40 MPa 이하인 경우, $`n`$, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">, <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">는 각각 2.0, 0.002, 0.0033으로 한다. 콘크리트 강도가 40 MPa을 초과할 경우에는 매 10 MPa의 강도 증가에 대하여, $`n`$, <img src="../../assets/d0be8d986fbc6dd93b28637a56d5f73b2c82855b2122c2597e751c6e09fef648.gif" alt="KCSC image">의 값을 0.0001씩 증가시키고 <img src="../../assets/13a2b14ea0d312953d14bf3f43a9bf46428427d125027bbf43045b7db6caae11.gif" alt="KCSC image">의 값을 0.0001씩 감소시키며, $`n`$은 식 (3.1-40)에 따라 결정한다.(표 3.1-3)
 
 $$
 n = 1\cdot 2 + 1\cdot 5 \left( \frac{100 - f_{ck}}{60} \right)^4 \le 2\cdot 0 \tag{3.1-40}
@@ -1617,7 +1617,7 @@ $$
 </tr>
 <tr>
 <td>
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image"></td>
+<code>n</code></td>
 <td colspan="7">
 2.0</td>
 <td>

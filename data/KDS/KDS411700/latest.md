@@ -878,7 +878,7 @@ $$
 
 <img src="../../assets/7243c1ada24e86bc5bd66db68cc2a6eb615dca63ab1426bcd6144a9a3f4ca224.gif" alt="KCSC image">：<img src="../../assets/797e5ec9a17099ad1d268d34677559707211f092b2f081984b7318711b6482af.gif" alt="KCSC image"> 또는 <img src="../../assets/230186f950b5908b6d4112801b06c5323e7ae811359b4fc4ab670fa807fdcca8.gif" alt="KCSC image">층 바닥에서의 중량
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">：층수
+$`n`$：층수
 
 #### 7.2.6 수평전단력분포
 

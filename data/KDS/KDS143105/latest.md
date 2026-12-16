@@ -1552,7 +1552,7 @@ $`W`$   :       상부아치 위 뒤채움 흙과 포장의 자중(kN/m)
 
 <img src="../../assets/03c946999a33eadcbaf51fa0e226634bcd3a1c31bc813223483f3c293e8a91a7.gif" alt="KCSC image">   :       <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축에 대한 소성단면계수(mm3)
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">    :       응력 중심에서 중립축까지의 거리; 볼트 중심에서 연단까지의 거리; 핀 구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리; 다중 박스단면에서 인접 박스 간의 플랜지 중심간 거리; 보강재의 간격; 접합재 사이의 거리(mm)
+$`a`$    :       응력 중심에서 중립축까지의 거리; 볼트 중심에서 연단까지의 거리; 핀 구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리; 다중 박스단면에서 인접 박스 간의 플랜지 중심간 거리; 보강재의 간격; 접합재 사이의 거리(mm)
 
 <img src="../../assets/a45df2e1d5ff68e07cb0d5933199daaf9d526cce8ec0af8df956bd98d091b1eb.gif" alt="KCSC image"> :       각 개재의 최대 기둥세장비
 
@@ -1704,7 +1704,7 @@ $`h_c`$    :       압연형강의 경우 중립축으로부터 압축플랜지�
 
 <img src="../../assets/af7d8c3749de084eca3ce9da42904e613bda48d0b5145733ec1444b8696fa7a4.gif" alt="KCSC image">   :       차량하중이 재하되는 차선수에 따른 보정계수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">    :       트럭당 응력범위의 반복횟수; 강재에 대한 콘크리트의 탄성계수비; 전단연결재의 수; 볼트의 수; 인장력에 의한 파단선상에 있는 구멍의 수; 차선 수
+$`n`$    :       트럭당 응력범위의 반복횟수; 강재에 대한 콘크리트의 탄성계수비; 전단연결재의 수; 볼트의 수; 인장력에 의한 파단선상에 있는 구멍의 수; 차선 수
 
 <img src="../../assets/bf4fbfce7b4b7b9a0ea96108a6a5bf391cf776a9207da8f5fcd04bb0d9426aec.gif" alt="KCSC image">  :       부모멘트영역에서의 비합성단면의 고정하중에 의한 모멘트부호 변환점에서 요구되는 추가 전단연결재의 개수
 

@@ -208,7 +208,7 @@ $$
 \frac{G_a G_b \left( \frac{\pi}{K} \right)^2 - 36}{6(G_a + G_b)} = \frac{\frac{\pi}{K}}{\tan(\pi / K)} \tag{4.3-2}
 $$
 
-여기서, 아래첨자 <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
+여기서, 아래첨자 $`a`$ 및 <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image">는 각각 기둥의 양단을 표시하며, 사용된 기호의 정의는 다음과 같다.
 
 $$
 G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.3-3}

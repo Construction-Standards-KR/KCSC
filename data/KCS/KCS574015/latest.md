@@ -1252,7 +1252,7 @@ $`R`$ : 저항(ohms, Ω)
 
 여기서, <img src="../../assets/f30e8f52cc0642cea2d8337f55a928c8758d780860ef6d854c297cf70e641236.gif" alt="KCSC image"> : 회로를 통과한 전하량(coulombs)
 
-<img src="../../assets/2b1b8f3ad009ff775978131bfe62143ff6a1da7f7b028a9aa7ce6d24e301f8e7.gif" alt="KCSC image"> : 실험시작 후 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">분이 경과하였을 때의 전류(amperes)
+<img src="../../assets/2b1b8f3ad009ff775978131bfe62143ff6a1da7f7b028a9aa7ce6d24e301f8e7.gif" alt="KCSC image"> : 실험시작 후 $`n`$분이 경과하였을 때의 전류(amperes)
 
 라. 부착력 시험
 

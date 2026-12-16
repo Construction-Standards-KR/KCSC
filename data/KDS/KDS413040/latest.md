@@ -412,9 +412,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image"> : 웨브 강재의 항복강도를 스티프너 강재의 항복강도로 나눈 값
 
-● <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 구속 웨브의 경우, 수직스티프너 사이의 거리, mm
+● $`a`$ : 구속 웨브의 경우, 수직스티프너 사이의 거리, mm
 
-● <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 플랜지 가새 사이의 거리, mm
+● $`a`$ : 플랜지 가새 사이의 거리, mm
 
 ● <img src="../../assets/fed9d0841351ac7a782a07b184046423c59729e7b80ebaa2a5e94fcc68acbba9.gif" alt="KCSC image"> : 압축 요소의 설계 유효폭, mm
 
@@ -470,7 +470,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/115b9327d35de4926b4f17b52f446edd768e71726240df110c80f3ff7e65adcb.gif" alt="KCSC image"> : ㄷ형강에서 전단중심과 웨브 중심 사이의 거리, mm
 
-● <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image"> : 계수
+● $`n`$ : 계수
 
 ● <img src="../../assets/93f79771d8d2b932cc010aa2f47d6acec86afc8224cd55d39ee7d1698c181989.gif" alt="KCSC image"> : 웨브면에 작용하는 등분포 계수하중, N/mm
 
@@ -856,7 +856,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ### 3.5 재료강도 및 재료정수
 
-(1) 이 기준에서 사용하는 스테인리스강의 재료강도 및 재료정수는 3.5.1과 3.5.2에 수록한다. 냉간성형 스테인리스강 부재의 설계에 있어서 초기탄성계수(<img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image">), 포아송비(<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">) 할선탄성계수(<img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">) 및 접선탄성계수(<img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">)의 값과 산정식은 3.5.2에 제시되어 있다. 또한, 할선탄성계수와 접선탄성계수를 계산하기 위한 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">은 표 3.5-7에 제시된 값 또는 식 (3.5-4)의 수정 Ramberg-Osgood 방정식에 따라 산정한 값을 사용하여야 한다.
+(1) 이 기준에서 사용하는 스테인리스강의 재료강도 및 재료정수는 3.5.1과 3.5.2에 수록한다. 냉간성형 스테인리스강 부재의 설계에 있어서 초기탄성계수(<img src="../../assets/de74c185a6461f067b8ffa4505323711a77d13f39df7b66a6cc968a48ed53be2.gif" alt="KCSC image">), 포아송비(<img src="../../assets/961d5bc8417d7edb3c1ad14805d9ae2bf9ab202eca735d3db5be82d09f26f766.gif" alt="KCSC image">) 할선탄성계수(<img src="../../assets/9d4314b49ab0287abc4e13728b494d6502abbf3cc44181ab2275af2d2ae57cd4.gif" alt="KCSC image">) 및 접선탄성계수(<img src="../../assets/23a2e5d6d529ca1c39504846ccaef370de2a8188d76602f73e5ac63fb434225c.gif" alt="KCSC image">)의 값과 산정식은 3.5.2에 제시되어 있다. 또한, 할선탄성계수와 접선탄성계수를 계산하기 위한 $`n`$은 표 3.5-7에 제시된 값 또는 식 (3.5-4)의 수정 Ramberg-Osgood 방정식에 따라 산정한 값을 사용하여야 한다.
 
 #### 3.5.1 재료강도
 
@@ -914,9 +914,9 @@ $$
 E_t = \frac{d\sigma}{d\epsilon} = \frac{E_0 F_y}{F_y + 0.002 n E_0 \left( \frac{\sigma}{F_y} \right)^{n-1}} \tag{3.5-3}
 $$
 
-③ 할선탄성계수 및 접선탄성계수를 구하기 위한 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">값은 표 3.5-7에 나타낸 값으로 하며, 이 기준에 포함되지 않은 스테인리스강에 대해서는 스테인리스강의 인장강도시험 결과를 통해 얻어진 두 재료정수를 적용하고자 하는 경우에는 다음의 식(3.5-4)를 사용하여 그 값을 산정한다.
+③ 할선탄성계수 및 접선탄성계수를 구하기 위한 $`n`$값은 표 3.5-7에 나타낸 값으로 하며, 이 기준에 포함되지 않은 스테인리스강에 대해서는 스테인리스강의 인장강도시험 결과를 통해 얻어진 두 재료정수를 적용하고자 하는 경우에는 다음의 식(3.5-4)를 사용하여 그 값을 산정한다.
 
-<table><caption>표 3.5-7 스테인리스강 강재 종별 <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">값 </caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> <img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image">값 </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 10.30 </td></tr><tr> <td> STS301L </td> <td> 5.94 </td></tr><tr> <td> STS304 </td> <td> 7.74 </td></tr><tr> <td> STS304L </td> <td> 11.80 </td></tr><tr> <td> STS316 </td> <td> 7.59 </td></tr><tr> <td> STS316L </td> <td> 11.51 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 9.81 </td></tr><tr> <td> STS439 </td> <td> 11.95 </td></tr><tr> <td> STS430J1L </td> <td> 14.92 </td></tr><tr> <td> STS445NF </td> <td> 12.86 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 6.94 </td></tr><tr> <td> STS329LD </td> <td> 12.0 </td></tr><tr> <td> STS329FLD </td> <td> 7.62 </td></tr></tbody></table>
+<table><caption>표 3.5-7 스테인리스강 강재 종별 <code>n</code>값 </caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> <code>n</code>값 </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 10.30 </td></tr><tr> <td> STS301L </td> <td> 5.94 </td></tr><tr> <td> STS304 </td> <td> 7.74 </td></tr><tr> <td> STS304L </td> <td> 11.80 </td></tr><tr> <td> STS316 </td> <td> 7.59 </td></tr><tr> <td> STS316L </td> <td> 11.51 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 9.81 </td></tr><tr> <td> STS439 </td> <td> 11.95 </td></tr><tr> <td> STS430J1L </td> <td> 14.92 </td></tr><tr> <td> STS445NF </td> <td> 12.86 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 6.94 </td></tr><tr> <td> STS329LD </td> <td> 12.0 </td></tr><tr> <td> STS329FLD </td> <td> 7.62 </td></tr></tbody></table>
 
 $$
 n = \ln(20) / \ln(F_y / R_{p0.01}) \tag{3.5-4}
@@ -1496,7 +1496,7 @@ $$
 
 = <img src="../../assets/cb14d5c880f7854f04a0b37bf96a50339e644e771369624dc302951a0b30fff5.gif" alt="KCSC image">(<img src="../../assets/f74c75d99fb7c0adedc6e1aa4572703b7ffb061a1a63f480388765c455fa7c00.gif" alt="KCSC image">인 경우)         (4.1-56)
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 수직스티프너 사이의 길이, mm
+$`a`$ : 수직스티프너 사이의 길이, mm
 
 <img src="../../assets/8dd52bb06864a3602a1d5cdcbc639720ec47a3f2caafca92751fc88ead112e0a.gif" alt="KCSC image"> : 웨브의 항복강도와 수평스티프너의 항복강도 비
 
@@ -2616,7 +2616,7 @@ $$
 
 여기서, <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image"> : 집중하중과 가새 사이의 거리, mm
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> : 가새 중심선 사이의 거리, mm
+$`a`$ : 가새 중심선 사이의 거리, mm
 
 <img src="../../assets/4b61fe9ccf11ce4fec57d423e3af5324f52470f987f1f7ed936f780c3d79e735.gif" alt="KCSC image"> : <img src="../../assets/a244508dfadb7ff7287fdbb5a87b83d59145448ea0310b128d4f76723b975f29.gif" alt="KCSC image"> (ㄷ형강의 경우)                   (4.7-3)
 
@@ -2694,7 +2694,7 @@ $$
 
 <img src="../../assets/762a49a1ab0e1fa9e91a7dcdc59b8f3e4cfaf08460ed47dd0b074823b50a6a49.gif" alt="KCSC image"> : 4.7.2 (1)에서 결정된 시험하중 대 예상하중 비의 변동계수
 
-<img src="../../assets/edc38614f7f4432a3a61eaf48e717373c0ffe61e232d9bd0b4b446632048e0aa.gif" alt="KCSC image"> : 시험 횟수
+$`n`$ : 시험 횟수
 
 <img src="../../assets/1c450dc671b2f8179f42a58a1c978d3dd13c19124b1b67d0a4bcb8aff42271c7.gif" alt="KCSC image"> : 하중효과의 변동계수(= 0.21)
 

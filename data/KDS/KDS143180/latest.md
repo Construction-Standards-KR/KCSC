@@ -892,7 +892,7 @@ $$
 
 (1) 콘크리트슬래브의 유효폭은 4.5.1(2)에 따른다.
 
-(2) 슬래브콘크리트 등가직사각형 압축응력블록의 깊이 <img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image">와 모멘트저항팔길이 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">는 다음 식으로 구한다.
+(2) 슬래브콘크리트 등가직사각형 압축응력블록의 깊이 $`a`$와 모멘트저항팔길이 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">는 다음 식으로 구한다.
 
 <img src="../../assets/58fbcd8304f5200177320d5d088af9d3e11b540b02c109cc83494155eeebf147.gif" alt="KCSC image">, mm                  (4.9-1)
 
@@ -900,7 +900,7 @@ $$
 
 여기서,  <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">：모멘트저항 팔길이, 즉 하현재의 단면중심에서 슬래브콘크리트 압축블록의 중심까지 거리, mm
 
-<img src="../../assets/76633ef61840863ddad2ea0d4eecfe89d69782f1e45b66692c5193d0db0c0d47.gif" alt="KCSC image"> ：콘크리트압축응력블록의 깊이, mm
+$`a`$ ：콘크리트압축응력블록의 깊이, mm
 
 <img src="../../assets/4edf7aa06bfffe9c92a39fa2be4ca74df490712f095f03120efedfa4b5ad00c1.gif" alt="KCSC image">：하현재의 인장저항 총단면적, mm2
 

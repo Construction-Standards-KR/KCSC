@@ -200,7 +200,7 @@ captured_blocks_sha256: "0af781b137ac43537023eb4a2658496bc57600f3c693ab4e1e95a05
 
 ·<img src="../../assets/fd8eda0612e30abaf34326b839391f9f9d04ecb7136213daf94f43138994f821.gif" alt="KCSC image">           =기초와 교각의 오프셋거리 (4.17.5.1)
 
-·<img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">            =교축직각방향과 항로가 이루는 각 (4.17.3.5)
+·$`\phi`$            =교축직각방향과 항로가 이루는 각 (4.17.3.5)
 
 ·<img src="../../assets/ed7ccc5015ce8c9367ece05a38e78707ee11a85ca861e00a2d6532ab0b49effd.gif" alt="KCSC image">            =파향이 구조물의 법선과 이루는 각(angle) (4.9.3.1)
 
@@ -958,7 +958,7 @@ $$
 
 <img src="../../assets/d1b148def8000f1df71a754ee8d96ae45a3e62b49c242408e5b151d8623f3428.gif" alt="KCSC image">     = 충돌부 유효폭
 
-<img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">      = 교축직각방향과 항로가 이루는 각
+$`\phi`$      = 교축직각방향과 항로가 이루는 각
 
 (5)충돌보호계수
 

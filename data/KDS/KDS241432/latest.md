@@ -190,7 +190,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·<img src="../../assets/417351d1a42ea1efbfa12d448705e3e4bc89fb77fa74fabac91e3d763ff22f02.gif" alt="KCSC image">           =웨브단면적(mm2) (4.8)
 
-·<img src="../../assets/1d6a9d3652b461076e36916ebc8df27bc49686d68c8399ba07b5f60dc41f2e09.gif" alt="KCSC image">             =아이바 몸체의 폭(mm) (4.6.1.2)
+·$`b`$             =아이바 몸체의 폭(mm) (4.6.1.2)
 
 ·<img src="../../assets/f7177cb211441b94b015166990703e6773a6f6e3cf418af38257973b1404055f.gif" alt="KCSC image">            =종방향보강재의 폭(mm) (4.7.11.2)
 
@@ -486,15 +486,15 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 \- 용접선에 평행한 전단력                           <img src="../../assets/ac3aece90cd225c667b90b1420c9c363c4f733e1b04f1d1aa48be1a6c948de20.gif" alt="KCSC image">    = 0.80
 
-\- 용접선에 평행한 인장 또는 압축력                 <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">      = 모재 <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">
+\- 용접선에 평행한 인장 또는 압축력                 $`\phi`$      = 모재 $`\phi`$
 
-\- 유효단면적에 수직한 압축력                      <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">      = 모재 <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">
+\- 유효단면적에 수직한 압축력                      $`\phi`$      = 모재 $`\phi`$
 
 \- 유효단면적에 수직한 인장력                      <img src="../../assets/4ed0a28a90bd2668bb8e6de354d4d720f60492eec471fedf28da3276255c2a26.gif" alt="KCSC image">    = 0.80
 
 ·필릿용접 시의 용접금속에 대해 :
 
-\- 용접선에 평행한 방향의 인장 또는 압축력         <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">      = 모재 <img src="../../assets/fc2a7743b7978e9a2f0dc38e5ed2ad03eff22b5502b221277f828696ce3b9b86.gif" alt="KCSC image">
+\- 용접선에 평행한 방향의 인장 또는 압축력         $`\phi`$      = 모재 $`\phi`$
 
 \- 용접금속의 목에 작용하는 전단력                 <img src="../../assets/027e613e1356a87878ab4701cd2dc24ef4bebb0777fe3953fd9fa24c4196f1c0.gif" alt="KCSC image">     = 0.80
 
@@ -1726,7 +1726,7 @@ $$
 
 <img src="../../assets/eaa0f588a93452e81169285bc804ef5fe59bad1446b4f21b8027d371e2537722.gif" alt="KCSC image">
 
-<img src="../../assets/1d6a9d3652b461076e36916ebc8df27bc49686d68c8399ba07b5f60dc41f2e09.gif" alt="KCSC image"> = 폐단면 종방향보강재 판요소의 폭(mm)
+$`b`$ = 폐단면 종방향보강재 판요소의 폭(mm)
 
 개단면 및 폐단면 종방향보강재의 단면을 구성하는 모든 판요소의 탄성국부좌굴강도 <img src="../../assets/dd63f48113c09e50dcf793783d2f674cdf0651b221602533a05a9b098e671421.gif" alt="KCSC image">를 식 (4.7-40)으로 검토해야 하며, 모든 판요소의 극한강도 가운데 가장 작은 값이 보강재의 극한강도 <img src="../../assets/1dba2c3c3034c13fac85d6a70affbd58113dea3ec4a2e661598ac57931e9b4e7.gif" alt="KCSC image">에 해당된다.
 

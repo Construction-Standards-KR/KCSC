@@ -271,7 +271,7 @@ captured_blocks_sha256: "dd9365a980d39338a4821eac54ae3fe3f49c6700225f4c170321163
 <td rowspan="2">
 재하속도</td>
 <td colspan="2">
-하중증가 시 : <img src="../../assets/468aaea3406864975288d093ef1d8719b77f25c88932a79b3e0663ff84ea2b6d.gif" alt="KCSC image"></td>
+하중증가 시 : <code>\frac{\text{계획최대하중}}{\text{하중단계수}}/\text{min}</code></td>
 </tr>
 <tr>
 <td colspan="2">
@@ -1077,9 +1077,9 @@ captured_blocks_sha256: "dd9365a980d39338a4821eac54ae3fe3f49c6700225f4c170321163
 <td>
 하중속도</td>
 <td>
-<img src="../../assets/a147633bef0117a0853d0c9c79e9443b67f5ed1597632352dcf4d8a2845c80d2.gif" alt="KCSC image">(톤/분)</td>
+<code>\frac{\text{계획최대하중}}{8\sim 20}</code>(톤/분)</td>
 <td>
-<img src="../../assets/bdba52806d6c4f5f76953efb87729c57c696fef1df97c6cfe9e92d85dc3de788.gif" alt="KCSC image">(톤/분)</td>
+<code>\frac{\text{계획최대하중}}{4\sim 10}</code>(톤/분)</td>
 </tr>
 <tr>
 <td>
