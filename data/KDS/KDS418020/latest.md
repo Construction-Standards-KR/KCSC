@@ -118,7 +118,7 @@ $`I`$    : 단면2차모멘트
 
 <img src="../../assets/038fd877f3fee17817f15c7f11eda9d8522ed9e9b515da6c5611489bc27b9006.gif" alt="KCSC image">  : 좌굴길이
 
-<img src="../../assets/30b8cf8f56576228689932474ec156c5f3b261cfd0bdaa9b1aa06f7e9d86d34c.gif" alt="KCSC image">  : 각형 유리창의 단변길이
+$`L_s`$  : 각형 유리창의 단변길이
 
 <img src="../../assets/62bb467d515553d2eb0d421d53a6624a96136e975b13701986f507d7b3493686.gif" alt="KCSC image">  : 모멘트
 

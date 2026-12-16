@@ -34,19 +34,19 @@ captured_blocks_sha256: "2354f26eaf028b0e0278982855f6db070e1064494e656fc90aab571
 
 ● $`I_p`$ ：주부재의 단면2차모멘트 (mm4)
 
-● <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image"> ：보조부재의 단면2차모멘트 (mm4)
+● $`I_s`$ ：보조부재의 단면2차모멘트 (mm4)
 
-● <img src="../../assets/ebdb5ee486139982d0dc9a5e75a1bb0e1c5c153bade8ec05ca9d8def9bafe1ef.gif" alt="KCSC image"> ：보조부재에 의해 지지되는 데크의 단면2차모멘트 (mm4/m)
+● $`I_d`$ ：보조부재에 의해 지지되는 데크의 단면2차모멘트 (mm4/m)
 
-● <img src="../../assets/370f293a0f6563b774878a7d46b8090c3b51f6c8ec1d2ddb6072ea213c5b13c8.gif" alt="KCSC image"> ：큰보방향의 기둥간격 (주요 부재길이) (m)
+● $`L_p`$ ：큰보방향의 기둥간격 (주요 부재길이) (m)
 
-● <img src="../../assets/30b8cf8f56576228689932474ec156c5f3b261cfd0bdaa9b1aa06f7e9d86d34c.gif" alt="KCSC image"> ：큰보의 수직방향 기둥간격(보조 부재길이) (m)
+● $`L_s`$ ：큰보의 수직방향 기둥간격(보조 부재길이) (m)
 
 ● $`R`$ ：물고임의 기여를 제외한 빗물이나 눈에 의한 공칭하중 (MPa)
 
 ● $`S`$ ：보조부재간격 (m)
 
-● <img src="../../assets/2bb7c53992b68ba79c9d4a60e626c622e216a9f821f7aa8c44263fbcec022905.gif" alt="KCSC image"> ：하중조합<img src="../../assets/953b5c59b474afd20f2c8079dc42f14d55b129aec358827c0d3277561b4d4d2d.gif" alt="KCSC image">에 의한 응력
+● $`f_0`$ ：하중조합$`(D+R)`$에 의한 응력
 
 ## 2. 조사 및 계획
 
@@ -120,7 +120,7 @@ $$
 
 <img src="../../assets/59df2dd95a738b807e90e97a66310e5c37cd0936649794aead59aa075ff8805b.gif" alt="KCSC image"> : 보조부재에 의해 지지되는 데크의 단면2차모멘트 (mm4/m)
 
-(2) 위 식의 적용에 있어서 트러스와 강재 장선의 경우는 단면2차모멘트, <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">를 15% 저감해야 한다. 그리고 강재 데크가 주부재에 의해 직접 지지되는 경우 보조부재로 간주한다.
+(2) 위 식의 적용에 있어서 트러스와 강재 장선의 경우는 단면2차모멘트, $`I_s`$를 15% 저감해야 한다. 그리고 강재 데크가 주부재에 의해 직접 지지되는 경우 보조부재로 간주한다.
 
 #### 4.2.2 물고임에 대한 개선된 설계
 

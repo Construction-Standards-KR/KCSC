@@ -308,7 +308,7 @@ $`f_{ck}`$ ：콘크리트의 설계기준압축강도, MPa
 
 <img src="../../assets/8c15781563624fa0a9db7a0c06b426bb35471d2d3d1a329fa35a9629adff3375.gif" alt="KCSC image"> ：콘크리트단면의 단면2차모멘트, mm4
 
-<img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image"> ：강재단면의 단면2차모멘트, mm4
+$`I_s`$ ：강재단면의 단면2차모멘트, mm4
 
 <img src="../../assets/aad71ad9db250bbf3a510ace4b9ec15ac79b923dd31e18f24ab122e2b093ee40.gif" alt="KCSC image"> ：철근단면의 단면2차모멘트, mm4
 

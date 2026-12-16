@@ -550,9 +550,9 @@ $`I_a`$        ：좌굴축에 대한 총단면의 단면2차모멘트
 
 <img src="../../assets/ab8177d09f4320c2748c922844fc70800c1f3e1b14ba4e30063d8ba8c8aac204.gif" alt="KCSC image">      ：좌굴축에 대한 순단면의 단면2차모멘트
 
-<img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">        ：구속할 판요소와 평행한 스티프너의 자체 도심축에 대한, 스티프너의 감소되지 않은 단면2차모멘트
+$`I_s`$        ：구속할 판요소와 평행한 스티프너의 자체 도심축에 대한, 스티프너의 감소되지 않은 단면2차모멘트
 
-<img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">        ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트
+$`I_s`$        ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트
 
 <img src="../../assets/fccb3a97c46dedcdeb97ef237784593179bc5f64e21cc7e73ad3e205f3180bd0.gif" alt="KCSC image">     ：웨브 면내의 한 축에 대한 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 실제 단면2차모멘트의 쵯솟값
 
@@ -884,7 +884,7 @@ $`R`$        ：바깥쪽 구부림 반지름(외측곡률반경)
 
 <img src="../../assets/23c812f113ee95cfe13c0119788bc9babed122df77deec7be6c0e4bb20e3fabd.gif" alt="KCSC image">       ：감소계수
 
-<img src="../../assets/281bac4a53d0ff97c52115fbaa01af2118bcfbe2fac8ee7de344b39086dd6353.gif" alt="KCSC image">       ：<img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">/<img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">
+<img src="../../assets/281bac4a53d0ff97c52115fbaa01af2118bcfbe2fac8ee7de344b39086dd6353.gif" alt="KCSC image">       ：$`I_s`$/<img src="../../assets/c3adf88c3a26588cd074a525eb3401e14c847732a1cb1870eb135a842dfa142e.gif" alt="KCSC image">
 
 <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">       ：공칭강도
 
@@ -1652,7 +1652,7 @@ $`b`$ : 끝단스티프너 요소의 평판 폭 (중간스티프너 무시)
 
 <table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속) </caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SGLH295Y SGLC295Y1) </td> <td> SGLH335Y SGLC335Y1) </td> <td> SGLH365Y SGLC365Y1) </td> <td> SGLH400Y </td> <td> SGLC560Y2) </td></tr><tr> <td> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 295 </td> <td> 335 </td> <td> 365 </td> <td> 400 </td> <td> 560 </td></tr><tr> <td> <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> </td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 400 </td> <td> 440 </td> <td> 490 </td> <td> 540 </td> <td> 570 </td></tr><tr> <td colspan="7"> 주 1) SGLC295Y, SGLC335Y, SGLC365Y의 판두께는 0.25mm 이상 2.3mm 이하      2) SGLC560Y의 판두께는 0.25mm 이상 2.0mm 이하 </td></tr></tbody></table>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SPCD </td> <td> SPCE </td> <td> SPCF </td> <td> SPCG </td> <td> SSC275 </td> <td> SPA-H SPA-C </td> <td> SH450P SH450S </td> <td> ZSS295Y </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="4"> 0.6 이상 </td> <td> 1.6~6.0 </td> <td> 16 이하1) </td> <td> 6.0~352) </td> <td> 0.8~2.5 </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <img src="../../assets/284d6aa14bfa971725337d241764f722434aef8c1d6ad939fcf0cfde87077e18.gif" alt="KCSC image"> </td> <td> 240 </td> <td> 220 </td> <td> 210 </td> <td> 190 </td> <td> 275 </td> <td> 335 </td> <td> 450 </td> <td> 295 </td></tr><tr> <td> <img src="../../assets/e1f71af15c4144f74a6dfe297a85940554c2152dc2888ad338266cfed0e50993.gif" alt="KCSC image"> </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 410 </td> <td> 490 </td> <td> 590 </td> <td> 400 </td></tr><tr> <td colspan="10"> 주 1) SPA-C의 판두께는 0.6mm 이상 2.3mm 이하      2) SH450S의 판두께는 35mm 이하 </td></tr></tbody></table>
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SPCD </td> <td> SPCE </td> <td> SPCF </td> <td> SPCG </td> <td> SSC275 </td> <td> SPA-H SPA-C </td> <td> SH450P SH450S </td> <td> ZSS295Y </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="4"> 0.6 이상 </td> <td> 1.6~6.0 </td> <td> 16 이하1) </td> <td> 6.0~352) </td> <td> 0.8~2.5 </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <code>F_1</code> </td> <td> 240 </td> <td> 220 </td> <td> 210 </td> <td> 190 </td> <td> 275 </td> <td> 335 </td> <td> 450 </td> <td> 295 </td></tr><tr> <td> <code>F_L</code> </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 410 </td> <td> 490 </td> <td> 590 </td> <td> 400 </td></tr><tr> <td colspan="10"> 주 1) SPA-C의 판두께는 0.6mm 이상 2.3mm 이하      2) SH450S의 판두께는 35mm 이하 </td></tr></tbody></table>
 
 <table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SS315 </td> <td> SS410 </td> <td> SS450 </td> <td> SS550 </td></tr><tr> <td rowspan="2"> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 315 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 305 </td> <td> 400 </td> <td> 440 </td> <td> 540 </td></tr><tr> <td> <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> </td> <td> 100mm 이하 </td> <td> 330 </td> <td> 410 </td> <td> 490 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr></tbody></table>
 
@@ -1660,9 +1660,9 @@ $`b`$ : 끝단스티프너 요소의 평판 폭 (중간스티프너 무시)
 
 <table><caption>표 3.2-2 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호   판 두께  </td> <td> SM275-TMC SN275-TMC </td> <td> SM355-TMC SN355-TMC </td> <td> SM420-TMC </td> <td> SM460-TMC SN460-TMC </td></tr><tr> <td> <img src="../../assets/adac9245773b30065cba48018c9521a4d1e185239d7420a7c5a8c77712f93b79.gif" alt="KCSC image"> </td> <td> 80mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td></tr><tr> <td> <img src="../../assets/0861e94eeb99ce8e6175842d7488c79ca7ee52aeea2f8df371adafd660504b3b.gif" alt="KCSC image"> </td> <td> 80mm 이하 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr></tbody></table>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SNT275 </td> <td> SNT355 </td> <td> SNT460 </td> <td> SNRT275A </td> <td> SNRT295E </td> <td> SNRT355A </td> <td> SNRT360E </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="3"> 2.3~402) </td> <td colspan="4"> 6.0~402) </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <img src="../../assets/284d6aa14bfa971725337d241764f722434aef8c1d6ad939fcf0cfde87077e18.gif" alt="KCSC image"> </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 275 </td> <td> 295 </td> <td> 355 </td> <td> 360 </td></tr><tr> <td> <img src="../../assets/e1f71af15c4144f74a6dfe297a85940554c2152dc2888ad338266cfed0e50993.gif" alt="KCSC image"> </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주 1) SNRT295E의 판두께는 22 mm 이하 </td></tr></tbody></table>
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SNT275 </td> <td> SNT355 </td> <td> SNT460 </td> <td> SNRT275A </td> <td> SNRT295E </td> <td> SNRT355A </td> <td> SNRT360E </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="3"> 2.3~402) </td> <td colspan="4"> 6.0~402) </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <code>F_1</code> </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 275 </td> <td> 295 </td> <td> 355 </td> <td> 360 </td></tr><tr> <td> <code>F_L</code> </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주 1) SNRT295E의 판두께는 22 mm 이하 </td></tr></tbody></table>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재         종별 판두께 </td> <td> SGT275 SRT2751) </td> <td> SGT355 SRT3551) </td> <td> SGT410 SRT4101) </td> <td> SGT450 SRT4501) </td> <td> SGT550 SRT5501) </td></tr><tr> <td> <img src="../../assets/284d6aa14bfa971725337d241764f722434aef8c1d6ad939fcf0cfde87077e18.gif" alt="KCSC image"> </td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> <img src="../../assets/e1f71af15c4144f74a6dfe297a85940554c2152dc2888ad338266cfed0e50993.gif" alt="KCSC image"> </td> <td> 40mm 이하 </td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr><tr> <td colspan="7"> 주 1) SRT275, SRT355, SRT410, SRT450, SRT550의 판두께는 30 mm 이하 </td></tr></tbody></table>
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재         종별 판두께 </td> <td> SGT275 SRT2751) </td> <td> SGT355 SRT3551) </td> <td> SGT410 SRT4101) </td> <td> SGT450 SRT4501) </td> <td> SGT550 SRT5501) </td></tr><tr> <td> <code>F_1</code> </td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> <code>F_L</code> </td> <td> 40mm 이하 </td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr><tr> <td colspan="7"> 주 1) SRT275, SRT355, SRT410, SRT450, SRT550의 판두께는 30 mm 이하 </td></tr></tbody></table>
 
 (2) 구조부재, 데크, 접합부 등에 사용되는 강재는 3.2와 3.3의 사용범위와 제한을 따른다.
 
@@ -3420,7 +3420,7 @@ $$
 
 (1) 전단에 대한 횡방향 웨브 스티프너가 필요한 경우, 그 간격은 4.5.2.2절에 따라 산정하는 공칭전단강도 $`V_n`$에 맞추어야 하며, <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">는 <img src="../../assets/7b5c7307185c84349dd87f5d3b0096d81f5d9efe98b4c9ae44ac0427ad086775.gif" alt="KCSC image"> 와 3.0을 초과하지 않아야 한다.
 
-한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 웨브 면내의 한 축에 대한 실제 단면2차모멘트 <img src="../../assets/b744231d5751ea41dbca90aaff9cf539100d691baaae4e6561e669d10bccf879.gif" alt="KCSC image">의 최솟값은 다음과 같이 식(4.5-18)에 따라 산정한다.
+한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 웨브 면내의 한 축에 대한 실제 단면2차모멘트 $`I_s`$의 최솟값은 다음과 같이 식(4.5-18)에 따라 산정한다.
 
 $$
 I_{smin} = 5ht^3 [h/a - 0.7(a/h)] \ge (h/50)^4 \tag{4.5-18}
