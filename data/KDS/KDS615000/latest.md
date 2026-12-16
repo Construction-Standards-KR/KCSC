@@ -506,7 +506,7 @@ SRT를 관리하기 위해서는 HRT, 활성슬러지 미생물량, 유기물량
 <tbody>
 <tr>
 <td colspan="5">
-<img src="../../assets/d5fa0cccda336c51bf7f386e37c5c075593a969b496933d3fe57aee2447aed7d.gif" alt="KCSC image"></td>
+<code>P_{x,vss}=\frac{QY(S_o-S)}{1+k_d\theta_c}+\frac{QY_n(NO_x)}{1+k_{dn}\theta_c}+\frac{f_d k_d YQ(S_o-S)\theta_c}{1+k_d\theta_c}+QX_{o,i}</code></td>
 </tr>
 <tr>
 <td>

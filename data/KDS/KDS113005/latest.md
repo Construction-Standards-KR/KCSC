@@ -48,15 +48,15 @@ captured_blocks_sha256: "d689e064583cbfa4c951a87e42d8cd20b31ca7f33f94da378adcf7e
 
 ### 1.5 기호의 정의
 
-∙선행압밀하중(<img src="../../assets/779718d2e725c28f4c267ee3699aa8ccd74ff5a1ce08ff1209760c136df01499.gif" alt="KCSC image">) : 과거에 점토가 받았던 최대유효연직응력
+∙선행압밀하중($`\sigma_{vp}'`$) : 과거에 점토가 받았던 최대유효연직응력
 
-∙압축지수(<img src="../../assets/923f9a21fe88d05be607db8ae86b290fa745c5861b27754c8e8f3b1acd048bd7.gif" alt="KCSC image">) : 압밀시험 결과 얻어진 <img src="../../assets/b66c94c2a3b7681fc5c956d75034e3d7f7032f4df9a720c99f6c789d1a593c9f.gif" alt="KCSC image"> 관계곡선에서 직선 부분(원시 압축)의 기울기
+∙압축지수($`C_c`$) : 압밀시험 결과 얻어진 $`e-\log\sigma'`$ 관계곡선에서 직선 부분(원시 압축)의 기울기
 
-∙재압축지수(<img src="../../assets/f15d7624af4b2dc3a7504e0f27778dd2c7a6c4ed79a4fff63df83906548574aa.gif" alt="KCSC image">) : 압밀시험 결과 얻어진 <img src="../../assets/b66c94c2a3b7681fc5c956d75034e3d7f7032f4df9a720c99f6c789d1a593c9f.gif" alt="KCSC image"> 관계곡선에서 재압축 곡선(과압밀영역)의 기울기
+∙재압축지수($`C_r`$) : 압밀시험 결과 얻어진 $`e-\log\sigma'`$ 관계곡선에서 재압축 곡선(과압밀영역)의 기울기
 
-∙초기간극비(<img src="../../assets/b82ed45df82db00cc2cd78167b6f7a3394aa8dc0c0f349571a402a3cf89e0344.gif" alt="KCSC image">) : 압밀시험 시작 전 시료의 초기 간극비
+∙초기간극비($`e_0`$) : 압밀시험 시작 전 시료의 초기 간극비
 
-∙압밀계수(<img src="../../assets/e48486a2e9f0963450e2f013366d17517c153e20b28df8c742ccecc3c1cc8e5a.gif" alt="KCSC image">) : 지반의 압밀속도 즉, 지반의 압밀침하가 진행되는데 걸리는 시간을 계산하기 위해 필요한 값. 압밀시험 결과 얻어진 시간-압축량 관계곡선으로부터 구할 수 있음.
+∙압밀계수($`C_v`$) : 지반의 압밀속도 즉, 지반의 압밀침하가 진행되는데 걸리는 시간을 계산하기 위해 필요한 값. 압밀시험 결과 얻어진 시간-압축량 관계곡선으로부터 구할 수 있음.
 
 ### 1.6 연약지반의 판정
 
@@ -109,7 +109,7 @@ N값</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/d4dae8608b8c6d7ad956e36f254a32e32d2cf3742539f3672fa2ca1ddf4d3b11.gif" alt="KCSC image"> (kN/㎡)</td>
+<code>q_u</code> (kN/㎡)</td>
 <td>
 60 이하</td>
 <td>
@@ -119,7 +119,7 @@ N값</td>
 </tr>
 <tr>
 <td>
-<img src="../../assets/1b0651ec1fd00c2a47f7821576ede9de33f3767f3bce2f6e2ab6637d4c4b82a6.gif" alt="KCSC image"> (kN/㎡)</td>
+<code>q_c</code> (kN/㎡)</td>
 <td>
 800 이하 </td>
 <td>
@@ -242,7 +242,7 @@ KS F 2316</td>
 
 ### 3.1 일반사항
 
-(1) 점성토층의 침하특성 파악을 위해 토성시험 및 압밀시험 결과로부터 선행압밀하중(<img src="../../assets/779718d2e725c28f4c267ee3699aa8ccd74ff5a1ce08ff1209760c136df01499.gif" alt="KCSC image">), 압축 및 재압축지수(<img src="../../assets/923f9a21fe88d05be607db8ae86b290fa745c5861b27754c8e8f3b1acd048bd7.gif" alt="KCSC image">, <img src="../../assets/f15d7624af4b2dc3a7504e0f27778dd2c7a6c4ed79a4fff63df83906548574aa.gif" alt="KCSC image">), 초기간극비(<img src="../../assets/b82ed45df82db00cc2cd78167b6f7a3394aa8dc0c0f349571a402a3cf89e0344.gif" alt="KCSC image">), 압밀계수(<img src="../../assets/e48486a2e9f0963450e2f013366d17517c153e20b28df8c742ccecc3c1cc8e5a.gif" alt="KCSC image">, <img src="../../assets/bf7294ef2168a762e83bbe620aeb0006e885561ffc8afc385ce29b65f2619f8b.gif" alt="KCSC image">) 등을 분석하여야 한다.
+(1) 점성토층의 침하특성 파악을 위해 토성시험 및 압밀시험 결과로부터 선행압밀하중($`\sigma_{vp}'`$), 압축 및 재압축지수($`C_c`$, $`C_r`$), 초기간극비($`e_0`$), 압밀계수($`C_v`$, <img src="../../assets/bf7294ef2168a762e83bbe620aeb0006e885561ffc8afc385ce29b65f2619f8b.gif" alt="KCSC image">) 등을 분석하여야 한다.
 
 (2) 침하량 계산 시 다음 사항을 고려하여야 한다.
 

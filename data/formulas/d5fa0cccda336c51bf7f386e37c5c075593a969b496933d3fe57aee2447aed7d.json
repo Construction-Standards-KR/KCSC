@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P_{x,vss}=\\frac{QY(S_o-S)}{1+k_d\\theta_c}+\\frac{QY_n(NO_x)}{1+k_{dn}\\theta_c}+\\frac{f_d k_d YQ(S_o-S)\\theta_c}{1+k_d\\theta_c}+QX_{o,i}"
+}

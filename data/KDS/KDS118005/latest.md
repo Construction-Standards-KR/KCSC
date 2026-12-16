@@ -186,9 +186,9 @@ $$
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">= 토압계수
 
-<img src="../../assets/aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif" alt="KCSC image">= 교통 상재하중에 대한 등가 흙의 높이(m, 표 1.7-2, 1.7-3 참조)로서 표에 제시되지 않은 중간 값은 선형보간법으로 구함
+$`h_{eq}`$= 교통 상재하중에 대한 등가 흙의 높이(m, 표 1.7-2, 1.7-3 참조)로서 표에 제시되지 않은 중간 값은 선형보간법으로 구함
 
-표 1.7-2 차량의 이동방향과 평행하는 옹벽의 교통 상재하중에 대한 등가상재하중 높이(<img src="../../assets/aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif" alt="KCSC image">)
+표 1.7-2 차량의 이동방향과 평행하는 옹벽의 교통 상재하중에 대한 등가상재하중 높이($`h_{eq}`$)
 
 <table>
 <tbody>
@@ -198,7 +198,7 @@ $$
 <td>
 옹벽 높이 H (m)</td>
 <td>
-등가 상재하중높이 <img src="../../assets/aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif" alt="KCSC image"> (m)</td>
+등가 상재하중높이 <code>h_{eq}</code> (m)</td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -247,7 +247,7 @@ $$
 </tbody>
 </table>
 
-표 1.7-3 차량의 이동방향과 직교하는 옹벽의 교통 상재하중에 대한 등가상재하중 높이(<img src="../../assets/aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif" alt="KCSC image">)
+표 1.7-3 차량의 이동방향과 직교하는 옹벽의 교통 상재하중에 대한 등가상재하중 높이($`h_{eq}`$)
 
 <table>
 <tbody>
@@ -255,7 +255,7 @@ $$
 <td>
 옹벽 높이 H (m)</td>
 <td>
-등가 상재하중높이 <img src="../../assets/aeb07ab44475343e83b14f0d59003f9013d351531f96fdb702c213fc87f49698.gif" alt="KCSC image"> (m)</td>
+등가 상재하중높이 <code>h_{eq}</code> (m)</td>
 </tr>
 <tr>
 <td>

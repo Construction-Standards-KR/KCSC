@@ -106,7 +106,7 @@ captured_blocks_sha256: "2b6df628c640e336c93c8e6f845481aee60df664e18e25e1d66eddc
 
 <img src="../../assets/d2f3b32c342a9588256c717064fb5ccbe30a773439b70c49bf1463a7c530bc69.gif" alt="KCSC image">        = 콘크리트 기준압축강도(MPa) (4.6.4.2)
 
-<img src="../../assets/6bb6009533b6375961e6da07161764817f071fdb320d0805f7bbf01866acde0f.gif" alt="KCSC image">        = <img src="../../assets/4f199f64b641ef4d73c3e5f26708539a1fe5090911b2b3859c98db6d5beb6d5c.gif" alt="KCSC image"> 산정 시 전단철근의 항복강도 (4.6.4.2)
+$`f_{\bar{x}}`$        = <img src="../../assets/4f199f64b641ef4d73c3e5f26708539a1fe5090911b2b3859c98db6d5beb6d5c.gif" alt="KCSC image"> 산정 시 전단철근의 항복강도 (4.6.4.2)
 
 <img src="../../assets/c3d67ea107e2b84efb7aa2a4bd3d986072e3f1b1ebd00cc9a53f1709c6006d9e.gif" alt="KCSC image">         = <img src="../../assets/4cee8dc60e1b84b9370ad2215981d44b17f17bdfd1f987c920d9c82348054bc8.gif" alt="KCSC image"> 산정 시 고려하는 방향으로의 단면 치수 (4.6.4.2)
 
@@ -764,7 +764,7 @@ $$
 
 <img src="../../assets/c1351c76c09b7f322220861ff9a98919fbc1becb5d3531ce6d772b4149ac114b.gif" alt="KCSC image">   = 전단철근의 단면적
 
-<img src="../../assets/6bb6009533b6375961e6da07161764817f071fdb320d0805f7bbf01866acde0f.gif" alt="KCSC image">   = 전단철근의 항복강도
+$`f_{\bar{x}}`$   = 전단철근의 항복강도
 
 <img src="../../assets/666f8b5fd6065420df84c3b64d05a6d215c98d778206f3e1fadc960a66cc08ea.gif" alt="KCSC image">    = 단면의 유효깊이
 

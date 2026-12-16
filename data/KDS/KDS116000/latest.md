@@ -231,9 +231,9 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 사용기간</td>
 <td>
-인장재 극한하중(<img src="../../assets/436ba4235e2d470c578fe26b76a527c3616e45ee88bc28483dcacf8cae7ba248.gif" alt="KCSC image">)에 대하여</td>
+인장재 극한하중(<code>T_H</code>)에 대하여</td>
 <td>
-인장재 항복하중(<img src="../../assets/97d1480717b32c25e718db7dfaa734623adf8daed61d67ad2d451e9c07d8a53a.gif" alt="KCSC image">)에 대하여</td>
+인장재 항복하중(<code>T_R</code>)에 대하여</td>
 </tr>
 <tr>
 <td colspan="2">
@@ -241,9 +241,9 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 미만</td>
 <td>
-0.65<img src="../../assets/b00cd761ae575f1ee601769cb5b841cf0c358a12e7db28bb4cf780fe30c3890f.gif" alt="KCSC image"></td>
+0.65<code>T_w</code></td>
 <td>
-0.80<img src="../../assets/81af94dc7494b65659fec059b465a291894f2a35c756f20d65ac6647572eef31.gif" alt="KCSC image"></td>
+0.80<code>T_x</code></td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -253,9 +253,9 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 이상</td>
 <td>
-0.60<img src="../../assets/b00cd761ae575f1ee601769cb5b841cf0c358a12e7db28bb4cf780fe30c3890f.gif" alt="KCSC image"></td>
+0.60<code>T_w</code></td>
 <td>
-0.75<img src="../../assets/81af94dc7494b65659fec059b465a291894f2a35c756f20d65ac6647572eef31.gif" alt="KCSC image"></td>
+0.75<code>T_x</code></td>
 </tr>
 <tr>
 <td>
@@ -263,9 +263,9 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 이상</td>
 <td>
-0.75<img src="../../assets/b00cd761ae575f1ee601769cb5b841cf0c358a12e7db28bb4cf780fe30c3890f.gif" alt="KCSC image"></td>
+0.75<code>T_w</code></td>
 <td>
-0.90<img src="../../assets/81af94dc7494b65659fec059b465a291894f2a35c756f20d65ac6647572eef31.gif" alt="KCSC image"></td>
+0.90<code>T_x</code></td>
 </tr>
 </tbody>
 </table>
