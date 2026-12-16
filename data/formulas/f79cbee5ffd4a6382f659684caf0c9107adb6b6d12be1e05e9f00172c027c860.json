@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{비용}\\cdot\\text{편익 비 }(B/C\\text{비율}) = \\sum_n^N BPV_n / \\sum_m^M CPV_m = TBPV / TCPV"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{순현재가치}(NPV)| = \\sum_{t=0}^{n} \\frac{\\sum_{j=m}^{M} B_{it} - \\sum_{j=m}^{M} C_{jt}}{(1+r)^t}"
+}

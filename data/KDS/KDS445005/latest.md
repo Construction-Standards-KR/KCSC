@@ -66,7 +66,9 @@ captured_blocks_sha256: "d8593676f1ebe2a5b0a758f306b03c7ee92f53da7c0d64e8380bf38
 
 (1) 대상도로의 설계기간 동안에 설계차로를 통과하는 전체 혼합 교통량(설계 교통량)을 의미하며, 월별 또는 시간대별 차종 분포 및 축하중 분포를 고려하여 적용한다. 설계차로에 대한 설계교통량은 다음 식을 적용하여 결정한다.
 
-<img src="../../assets/675df4aa18e48b28c6f3a544f71bf56936a7eb1d4fe9659a7134eb898cb7ed37.gif" alt="KCSC image">  (4.1-1)
+$$
+AADT_{DD,DL} = D_D \times D_L \times AADT \tag{4.1-1}
+$$
 
 여기서, DD :방향별 분배계수로 표 4.1-1의 값을 참조하여 적용
 
@@ -88,7 +90,9 @@ AADT : 해석기간 동안의 양방향 누가 교통량
 
 ① 아스팔트 콘크리트 재료의 동탄성계수(\|E\*\|)는 시간의 함수로 동탄성계수 실험을 통하여 식 (4.1-2)과 같이 나타내어질 수 있다.
 
-<img src="../../assets/fdd29861c929ba9f33ba0224998faa48fb091084634e2e7e6d70d8db37437e4c.gif" alt="KCSC image">      (4.1-2)
+$$
+\log(|E^*|) = \delta + \frac{\alpha}{1 + \exp^{\beta - \gamma \log(t_r)}} \tag{4.1-2}
+$$
 
 여기서, α, β, γ, δ : 모형계수
 
@@ -98,7 +102,9 @@ tr : 온도를 고려한 시간
 
 ① 쇄석기층 및 보조기층 입상재료의 탄성계수(E)는 식 (4.1-3)을 이용하여 결정할 수 있다.
 
-<img src="../../assets/0c514ef28485d0374e6b9b6f4ecccbb7dfe6685ba76d855a8e788768b0af5305.gif" alt="KCSC image">      (4.1-3)
+$$
+E = k_1 + k_2 \cdot \theta \tag{4.1-3}
+$$
 
 여기서, E : 탄성계수(MPa)
 
@@ -110,7 +116,9 @@ k1,k2 : 구성모델의 모델계수
 
 ① 노상 입상재료의 회복탄성계수(MR)는 식 (4.1-4)을 이용하여 결정할 수 있다.
 
-<img src="../../assets/7ac94c8d9011749651611dc3900a9b51975d9812cdd6cc0f7decee453206c60c.gif" alt="KCSC image"> (4.1-4)
+$$
+M_R = k_1 \theta^{k_2} \sigma_d^{k_3} \tag{4.1-4}
+$$
 
 여기서, MR     : 회복탄성계수(MPa)
 
@@ -144,7 +152,9 @@ MR = 17.6 × CBR0.64   (4.1-5)
 
 (2) 다음은 아스팔트 콘크리트 포장의 IRI와 공용수명, 영구변형량 및 균열과의 관계를 나타낸다.
 
-<img src="../../assets/56109e600b6d3432191481c0ca70065a99360729125b6670b041777ee8ffe87a.gif" alt="KCSC image">  (4.1-6)
+$$
+\mathrm{IRI} = \mathrm{IRI}_0 + 0-066 \mathrm{AGE} + 0-08 \mathrm{RUT} + 0-05 \mathrm{CRACK} \tag{4.1-6}
+$$
 
 여기서, IRI0    : 초기평탄성           AGE   : 공용수명(년)
 
@@ -152,7 +162,9 @@ RUT   : 영구변형량(cm)      CRACK : 균열률(%)
 
 (3) 다음은 아스팔트 콘크리트 포장층의 영구변형률과 탄성변형률, 교통량, 온도 및 공극률과의 관계를 나타낸다.
 
-<img src="../../assets/96ff9835683c887b32894c640fb819facdb1c9000a2eff53199f391fc20c506b.gif" alt="KCSC image"> (4.1-7)
+$$
+\epsilon_p = \epsilon_r K_{\mathrm{Rut}} 10^D N^A T^B V_a^C \tag{4.1-7}
+$$
 
 여기서, <img src="../../assets/a93fce5905a172ec96e212edb8a84b3edbcdaab23553ecc73dcfe6652225aef9.gif" alt="KCSC image">      : 탄성변형률   KRut    : 깊이조정 함수
 
@@ -162,7 +174,9 @@ RUT   : 영구변형량(cm)      CRACK : 균열률(%)
 
 (4) 다음은 아스팔트 콘크리트 포장층의 총균열 모형을 나타내고 있다.
 
-<img src="../../assets/ff2e5276e1f4b3de5db922a0207de0eb8cd8575f40492ef16bf3fe813d50df77.gif" alt="KCSC image">   (4.1-8)
+$$
+\mathrm{Crack}(\%) = \mathrm{BU}(\%) + \frac{0-3 \mathrm{TD}(\%)}{3-6 \times 1000} \times 100 \tag{4.1-8}
+$$
 
 여기서, BU(%) : 상향균열률
 

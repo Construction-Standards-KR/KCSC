@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{clr}(t) = f_{clr}28 \\times \\left(\\frac{t}{a + bt}\\right)"
+}

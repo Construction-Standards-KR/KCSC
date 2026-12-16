@@ -76,7 +76,9 @@ captured_blocks_sha256: "7045926d05c4a7499e8968e481731c2ddca0aae42303ea03bb3c3bc
 
 (1)하중계수를 고려한 총 설계하중은 다음과 같이 결정된다.
 
-<img src="../../assets/f7d61fa1928acbc7975588a4ca7ba98b3d975112f759f0d72eb0a5bb1c8d6b2f.gif" alt="KCSC image">                        (4.1-1)
+$$
+Q = \sum \gamma_i Q_i \tag{4.1-1}
+$$
 
 여기서,
 

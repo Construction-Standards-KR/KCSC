@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{내부수익률 } (IRR) = \\sum_{t=0}^{T} \\frac{\\sum_{i=n}^{N} B_{it} - \\sum_{j=m}^{M} C_{jt}}{(1 + ir)^t} = 0"
+}

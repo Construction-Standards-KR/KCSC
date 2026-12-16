@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{다짐도} = \\frac{\\text{현장 다짐 후건조밀도 } (\\gamma_d)}{\\text{실내 다짐 후 최대건조밀도}(\\gamma_{dmax})} \\times 100(\\%)"
+}

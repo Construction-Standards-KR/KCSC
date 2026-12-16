@@ -148,7 +148,9 @@ captured_blocks_sha256: "6643795476bedb8976b0fcde9e11279776a4400587655aac607d4e9
 
 (1)별도로 규정이 없는 한, 케이블교량의 각 구성요소와 연결은 각 한계상태에 대하여 식 (4.1-1)을 만족하여야 한다. 모든 한계상태는 동등한 중요도를 갖는 것으로 고려한다.
 
-<img src="../../assets/9fdd5ca4906874e7a6a0c82fd0de5748d75ef16a82576acce4b85f3921bf728b.gif" alt="KCSC image">                    (4.1-1)
+$$
+Q = \sum \gamma_i Q_i \le \phi_{nR} R_{\gamma} \tag{4.1-1}
+$$
 
 여기서,
 

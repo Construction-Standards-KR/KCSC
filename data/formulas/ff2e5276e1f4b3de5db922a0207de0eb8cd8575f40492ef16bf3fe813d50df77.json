@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\mathrm{Crack}(\\%) = \\mathrm{BU}(\\%) + \\frac{0-3 \\mathrm{TD}(\\%)}{3-6 \\times 1000} \\times 100"
+}

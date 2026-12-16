@@ -144,7 +144,9 @@ captured_blocks_sha256: "f91a343f8273de76ab977c82dfe9a52dcfdcee14d9cd891dadb88b7
 
 나. 터널 출구에서 인터체인지 변이구간의 시점까지의 소요이격 거리는 다음과 같이 산정한다.
 
-<img src="../../assets/85559fb765f150efb3ee1fe2cbafac6bbd680bf491412155f5f9ba8e9bf5ff9d.gif" alt="KCSC image">   (4.2-1)
+$$
+\mathrm{L} = l_1 + l_2 + l_3 = \frac{V \cdot t_1}{3-6} + \frac{V \cdot t_2}{3-6} + \frac{V \cdot t_3 \cdot (n-1)}{3-6} \tag{4.2-1}
+$$
 
 여기서, L      : 소요이격거리(m)     <img src="../../assets/7eab54425b6b016d91d8af28f5bf6f38333b484b2127f1b5044a7ba44ce38bda.gif" alt="KCSC image"> : 조도순응거리
 
