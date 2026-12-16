@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "M = \\frac{D^2}{8R} - \\frac{D^4}{384R^3} \\cdots = \\frac{D^2}{8R}(1 - \\frac{D^2}{78R^2} \\cdots) \\fallingdotseq \\frac{D^2}{8R}"
+}

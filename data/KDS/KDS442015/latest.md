@@ -156,7 +156,7 @@ t : 반응시간(sec)
 
 ① 비신호교차로에 접근하는 자동차의 운전자는 교차로에 이르기 전에 교차대상이 되는 자동차를 인지할 수 있는 충분한 시간을 가져야 한다. 평면교차로 시거는 운전자가 교차하는 도로에서 자동차가 접근하는 것을 처음 볼 수 있는 인지반응시간(2초)과 속도를 조절하는 데 걸리는 시간(1초)을 합하여 총 3초 동안 이동한 지점의 거리로 가정한다.
 
-<table><caption>표 4.2-3 자동차가 3초 동안 이동한 평균 거리</caption><tbody><tr> <td> 속도(km/h) </td> <td> 20 </td> <td> 30 </td> <td> 40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td></tr><tr> <td> 거리(m) </td> <td> 20 </td> <td> 25 </td> <td> 35 </td> <td> 40 </td> <td> 50 </td> <td> 60 </td> <td> 65 </td></tr><tr> <td colspan="8"> 주) 3초 동안 이동한 거리(m) : <img src="../../assets/cd7bb2e29be65c052c3b24ac4bf98d413894a7896851a4998be68fc0fccb027c.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.2-3 자동차가 3초 동안 이동한 평균 거리</caption><tbody><tr> <td> 속도(km/h) </td> <td> 20 </td> <td> 30 </td> <td> 40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td></tr><tr> <td> 거리(m) </td> <td> 20 </td> <td> 25 </td> <td> 35 </td> <td> 40 </td> <td> 50 </td> <td> 60 </td> <td> 65 </td></tr><tr> <td colspan="8"> 주) 3초 동안 이동한 거리(m) : <code>a = V_a / 1.2, b = V_b / 1.2</code> </td></tr></tbody></table>
 
 ② 교차로를 통행하는 운전자들은 교차로에서 벌어지는 상황을 파악하여 대처할 수 있도록 최소 정지시거가 확보되어야 하며, 이를 위해서는 시거 삼각형 내의 장애물이 없도록 한다.
 
