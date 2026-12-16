@@ -306,7 +306,7 @@ $$
 
 $`A_v`$ :순전단면적 (mm²)
 
-<img src="../../assets/96988964961f519ee4d5b1684e5a2d1cac12fcb5d35040ae3857befd08d256ce.gif" alt="KCSC image">  :순인장면적 (mm²)
+$`A_t`$  :순인장면적 (mm²)
 
 ### 4.6 접합요소
 

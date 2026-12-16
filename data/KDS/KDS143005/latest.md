@@ -318,25 +318,25 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/a4a95a4742c714dc161d8bd87136be2ce96c43281422e11b910a3439c4364bf6.gif" alt="KCSC image">       :       인장 플랜지의 유효단면적(mm2)
 
-● <img src="../../assets/8f02c9b5d43cb938d1ba82d575fea8c19eb8f7a2812263af2a9b7decb28bdf11.gif" alt="KCSC image">       :       플랜지의 총단면적(mm2)
+● $`A_{fg}`$       :       플랜지의 총단면적(mm2)
 
-● <img src="../../assets/5f9c196c28d4522531c8efb1f129448cf6b10117321007d411648c1e678b3895.gif" alt="KCSC image">       :       인장플랜지의 순단면적(mm2)
+● $`A_{fn}`$       :       인장플랜지의 순단면적(mm2)
 
-● <img src="../../assets/bbd4c9e8db3a13ca7389b00c27a430ac7aa463cd648e82147bf45c4ce70622df.gif" alt="KCSC image">        :       부재의 총단면적(mm2)
+● $`A_g`$        :       부재의 총단면적(mm2)
 
 ● $`A_h`$        :       띠철근 총단면적 (mm2)
 
 ● <img src="../../assets/2f74327ff6024b9c9281811751919eef06fb975ec6fac7814f8bc87bf5a01da2.gif" alt="KCSC image">       :       합성단면적(mm2)
 
-● <img src="../../assets/c51d6b30e9dea76f4e8c10b4935025233cab10ccaed040843d1ad82a96e1c957.gif" alt="KCSC image">        :       부재의 순단면적(mm2)
+● $`A_л`$        :       부재의 순단면적(mm2)
 
-● <img src="../../assets/c96363b3e605cd69894e3898bd9cbc8ad60ca855c0fdc6a8b8b978a5aeb0665d.gif" alt="KCSC image">        :       주철근의 단면적 (mm2)
+● $`A_s`$        :       주철근의 단면적 (mm2)
 
 ● $`A_s`$        :       강재의 단면적 (mm2)
 
-● <img src="../../assets/b140d6fac7498dfde03bae9cf1fe56b7ff55c9acefb4057b1ca111afa0006012.gif" alt="KCSC image">       :       스터드연결재의 단면적(mm2)
+● $`A_{sc}`$       :       스터드연결재의 단면적(mm2)
 
-● <img src="../../assets/96988964961f519ee4d5b1684e5a2d1cac12fcb5d35040ae3857befd08d256ce.gif" alt="KCSC image">        :       순인장 면적(mm2)
+● $`A_t`$        :       순인장 면적(mm2)
 
 ● $`A_v`$       :       복부의 단면적 (mm2)
 

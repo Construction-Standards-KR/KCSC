@@ -158,7 +158,7 @@ captured_blocks_sha256: "d90d37debe742bf2efcc95186d5f047a9d703bc598d7f916b56a8a2
 
 (3) 횡방향철근은 KDS 14 20 80에 명시된 바와 같이 후프이여야 하며 다음의 요구사항을 만족해야 한다.
 
-① 띠철근의 최소면적 <img src="../../assets/4ac5c3307eed807b6dda4649aca2c068f5c40b0684b4300c2b7ed1985d9b876e.gif" alt="KCSC image">는 다음 식을 만족해야 한다.
+① 띠철근의 최소면적 $`A_{sh}`$는 다음 식을 만족해야 한다.
 
 $$
 A_{sh} = 0.09 h_{cc} s \left( 1 - \frac{F_y A_s}{P_n} \right) \left( \frac{f_{ck}}{F_{yh}} \right) \tag{4.1-1}

@@ -830,93 +830,93 @@ $`A_{bot}`$  :       하부플랜지의 단면적 (㎟)
 
 $`A_c`$   :       압축플랜지 단면적; 콘크리트 단면적; 유효폭 내의 콘크리트 단면적; 수직경계요소의 단면적(㎟); 시공장비 축하중(kN)
 
-<img src="../../assets/866e8990041d41a8675050462c3849751d08ccd19cab423ef9f4a1281fc068ed.gif" alt="KCSC image">           : 종방향 리브를 포함한 바닥판의 유효단면적(㎟)
+$`A_d, e_{ii}`$           : 종방향 리브를 포함한 바닥판의 유효단면적(㎟)
 
-<img src="../../assets/4f52cd603b88290d75983ca88e608bf0aee294ab56b3cc212d159fb48b09f190.gif" alt="KCSC image">           : 일평균 트럭교통량
+$`ADTT`$           : 일평균 트럭교통량
 
-<img src="../../assets/5d39d5497571ce737e628d1f7f369062c9be0fc50e7ac31173f65475f2835c43.gif" alt="KCSC image">        : 일차선 당 일평균 트럭교통량
+$`ADTT_{SL}`$        : 일차선 당 일평균 트럭교통량
 
 $`A_e`$   :       유효순단면적(㎟)
 
-<img src="../../assets/1737f870e4117472ed081620226419e092b48287928062d0c9f2a321fff05607.gif" alt="KCSC image"> :       감소된 유효폭(<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">)을 고려하여 산정한 유효단면적의 합(㎟)
+$`A_{eff}`$ :       감소된 유효폭($`b_e`$)을 고려하여 산정한 유효단면적의 합(㎟)
 
 $`A_f`$   :       집중하중을 전달하는 플랜지의 면적; 기둥의 플랜지면적(㎟); 단면형상과 토피고에 따른 무차원 아칭계수
 
-<img src="../../assets/0bee928064acaac358cd0b6020571c44390c701fd5b10c53eae2d8da65d5bcb3.gif" alt="KCSC image">  :       하부플랜지의 단면적(㎟)
+$`A_{fb}`$  :       하부플랜지의 단면적(㎟)
 
-<img src="../../assets/a39df062bf90420ca4f57636a9c19dfc2f95318e8912f843159039118742f688.gif" alt="KCSC image">  :       압축플랜지의 단면적(㎟)
+$`A_{fc}`$  :       압축플랜지의 단면적(㎟)
 
-<img src="../../assets/8f02c9b5d43cb938d1ba82d575fea8c19eb8f7a2812263af2a9b7decb28bdf11.gif" alt="KCSC image">  :       플랜지의 총단면적(㎟)
+$`A_{fg}`$  :       플랜지의 총단면적(㎟)
 
-<img src="../../assets/5f9c196c28d4522531c8efb1f129448cf6b10117321007d411648c1e678b3895.gif" alt="KCSC image">  :       인장플랜지의 순단면적(㎟)
+$`A_{fn}`$  :       인장플랜지의 순단면적(㎟)
 
 $`A_{ft}`$  :       인장플랜지의 단면적(㎟)
 
-<img src="../../assets/bbd4c9e8db3a13ca7389b00c27a430ac7aa463cd648e82147bf45c4ce70622df.gif" alt="KCSC image">   :       부재의 총단면적; 설계벽두께를 기초로 한 강관의 전단면적; 합성부재의 총단면적(㎟)
+$`A_g`$   :       부재의 총단면적; 설계벽두께를 기초로 한 강관의 전단면적; 합성부재의 총단면적(㎟)
 
-<img src="../../assets/654452dfd92e828e79f6d99a74761e04dfb1092289b595f6424b3f154aa81ae2.gif" alt="KCSC image">  :       부재의 순단면적에서 <img src="../../assets/97c7495927ea2497bc0ca2e552860988d0e4fa412a9dcc3ff19029e5713a5f72.gif" alt="KCSC image">를 뺀 값(㎟)
+$`A_{gn}`$  :       부재의 순단면적에서 $`A_{ne}`$를 뺀 값(㎟)
 
-<img src="../../assets/876bd13cf5a8ca6c70a6b00744b24f4363d01feac6b0cbc95a9c17feb5c26f10.gif" alt="KCSC image">  :       인장저항 총단면적(㎟)
+$`A_{дф}`$  :       인장저항 총단면적(㎟)
 
-<img src="../../assets/4be9d57c848f82c8e8b271792e5eaa54a7f92fd6257a3ae5a519cee4edfa10d8.gif" alt="KCSC image">  :       전단저항 총단면적(㎟)
+$`A_{ду}`$  :       전단저항 총단면적(㎟)
 
-<img src="../../assets/a0d0b10ff69faf06b2c7341d9b6e36c68810abbcf04af73c137b694d5e9b8cd0.gif" alt="KCSC image">   :       수평가속도계수
+$`A_н`$   :       수평가속도계수
 
-<img src="../../assets/3ef022c5768b7d7c89252dc41d77f70dacddae17e2a847ff0064b87942f9b383.gif" alt="KCSC image">   :       차량축하중 (kN)
+$`A_i`$   :       차량축하중 (kN)
 
-<img src="../../assets/c51d6b30e9dea76f4e8c10b4935025233cab10ccaed040843d1ad82a96e1c957.gif" alt="KCSC image">   :       부재의 순단면적(㎟)
+$`A_л`$   :       부재의 순단면적(㎟)
 
-<img src="../../assets/97c7495927ea2497bc0ca2e552860988d0e4fa412a9dcc3ff19029e5713a5f72.gif" alt="KCSC image">  :       순단면적(㎟)
+$`A_{ne}`$  :       순단면적(㎟)
 
-<img src="../../assets/f75e472dde06215e5454f56272f16c0f8bbdc0161498f90d323008f8c8b983ec.gif" alt="KCSC image">  :       인장저항 순단면적(㎟)
+$`A_{лф}`$  :       인장저항 순단면적(㎟)
 
-<img src="../../assets/70c1a831d66b1ba9edcd3606f3a760bddbbb7d325a93826d3704d145ed96356e.gif" alt="KCSC image">  :       전단저항 총단면적(㎟)
+$`A_{лу}`$  :       전단저항 총단면적(㎟)
 
 $`A_0`$   :       박스형단면의 내부단면적(㎟)
 
 $`A_p`$   :       핀의 단면적; 연결부의 윗 판과 아랫 판의 접합단면적의 합이나 연결판의 면적 중 적은 면적(㎟)
 
-<img src="../../assets/b702bdc9473eca86d61768865266f27a558d8146d2d495ef3b35235430793227.gif" alt="KCSC image">  :       투영된 지압면적(㎟)
+$`A_{рб}`$  :       투영된 지압면적(㎟)
 
-<img src="../../assets/44e3ba5cbab8bd7bc5f00ae5a89c0bbd7427c751269bdd9879a70d601a705156.gif" alt="KCSC image">  :       지압보강재의 유효단면적(㎟)
+$`A_{рл}`$  :       지압보강재의 유효단면적(㎟)
 
-<img src="../../assets/c96363b3e605cd69894e3898bd9cbc8ad60ca855c0fdc6a8b8b978a5aeb0665d.gif" alt="KCSC image">   :       콘크리트 슬래브의 유효폭 내에 있는 적절하게 정착된 길이방향 철근의 단면적; 주철근의 단면적; 플랜지 유효폭 내의 철근 단면적(㎟)
+$`A_s`$   :       콘크리트 슬래브의 유효폭 내에 있는 적절하게 정착된 길이방향 철근의 단면적; 주철근의 단면적; 플랜지 유효폭 내의 철근 단면적(㎟)
 
 $`A_s`$   :       강재의 단면적; 슬래브의 단면적; 보강재의 전단면적(㎟); 내부지점부에서 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (㎟)
 
-<img src="../../assets/da722c0bcedb37e24815b1d7745503bb79f3df52b16c2ce8332ebfeb06166c6c.gif" alt="KCSC image">  :       강재스터드 전단연결재의 단면적(㎟)
+$`A_{sa}`$  :       강재스터드 전단연결재의 단면적(㎟)
 
-<img src="../../assets/b140d6fac7498dfde03bae9cf1fe56b7ff55c9acefb4057b1ca111afa0006012.gif" alt="KCSC image">  :       스터드연결재의 단면적(㎟)
+$`A_{sc}`$  :       스터드연결재의 단면적(㎟)
 
-<img src="../../assets/4ac5c3307eed807b6dda4649aca2c068f5c40b0684b4300c2b7ed1985d9b876e.gif" alt="KCSC image">  :       띠철근의 최소단면적(㎟)
+$`A_{sh}`$  :       띠철근의 최소단면적(㎟)
 
-<img src="../../assets/3fd128f31713f3b23ea730ae5d64d26118c1b63420df4346effefb400df92163.gif" alt="KCSC image">  :       합성전단벽의 강판 수평단면적(㎟)
+$`A_{sp}`$  :       합성전단벽의 강판 수평단면적(㎟)
 
-<img src="../../assets/a48cb59e1469c92ee9651378239e26f2909ebf59c71141be8637e258d5ffb43a.gif" alt="KCSC image">  :       연속된 길이방향 철근의 단면적(㎟)
+$`A_{sr}`$  :       연속된 길이방향 철근의 단면적(㎟)
 
-<img src="../../assets/bc1ba5954affa07dcebb58696901cc1b4f03fc50de60400fc36534106c7aee03.gif" alt="KCSC image">  :       보강재의 단면적(㎟)
+$`A_{st}`$  :       보강재의 단면적(㎟)
 
-<img src="../../assets/96988964961f519ee4d5b1684e5a2d1cac12fcb5d35040ae3857befd08d256ce.gif" alt="KCSC image">   :       인장플랜지의 단면적(㎟)
+$`A_t`$   :       인장플랜지의 단면적(㎟)
 
-<img src="../../assets/474ac740f119b18c451c2d5a346cbd44e10f29fe6330cdf4445b0187e46d43df.gif" alt="KCSC image">  :       합성단면에서 유효폭 내의 철근과 플랜지의 총단면적(㎟)
+$`A_{tf}`$  :       합성단면에서 유효폭 내의 철근과 플랜지의 총단면적(㎟)
 
-<img src="../../assets/a08079d25cdaeb688cc042cd6e21dbf710fe4caa14730a383a160d4a1d29cd2e.gif" alt="KCSC image">  :       블록전단상태에서 인장파단 총단면적(㎟)
+$`A_{ta}`$  :       블록전단상태에서 인장파단 총단면적(㎟)
 
-<img src="../../assets/41e8f6a104492ddddff97cf6478ea5f9ce7a295a4043d58e1b6dabf6e62fe4e2.gif" alt="KCSC image">   :       블록전단상태에서 인장파단 순단면적(㎟)
+$`A_{tn}`$   :       블록전단상태에서 인장파단 순단면적(㎟)
 
-<img src="../../assets/899188cdf4fa9c58731008a9ce84b99ec2af2d772df3518dc732025cdf972ea9.gif" alt="KCSC image">   :       수직가속도계수
+$`A_v`$   :       수직가속도계수
 
 $`A_v`$   :       사인장을 지지하는 수직철근의 단면적(㎟)
 
 $`A_{v\theta}`$  :       블록전단상태에서 전단파단 총단면적(㎟)
 
-<img src="../../assets/33496a196d006540b5a536cf76933e03669b577af8d86b431f108d26d18dfa1b.gif" alt="KCSC image">  :       블록전단상태에서 전단파단 순단면적(㎟)
+$`A_{vn}`$  :       블록전단상태에서 전단파단 순단면적(㎟)
 
 $`A_v`$   :       웨브의 단면적; 용접의 유효면적(㎟)
 
-<img src="../../assets/f3565908674ba9ff9f97ae78832f1e37bb5fa67e1bb77a63a6634ca3bfe26c52.gif" alt="KCSC image">   :       베이스플레이트의 면적(㎟); 콘크리트의 재하면적 (㎟)
+$`A_1`$   :       베이스플레이트의 면적(㎟); 콘크리트의 재하면적 (㎟)
 
-<img src="../../assets/8c1fbf114e707ec8c1176471cef2c9e35a0428c5c91aa88f42087f179e70f2ac.gif" alt="KCSC image">   :       베이스플레이트와 닮은꼴의 콘크리트 지지부분의 최대면적(㎟)
+$`A_2`$   :       베이스플레이트와 닮은꼴의 콘크리트 지지부분의 최대면적(㎟)
 
 $`B`$    :       접합평면과 90<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">를 이루는 각형 강관폭(mm); 접합평면과 90<img src="../../assets/0b685878641e28241fce1767a4b75757f8906bc16e3650a391c08dab0a74ce55.gif" alt="KCSC image">를 이루는 각형주강관의 폭(mm); 수직보강재 단면에 대한 상수
 
@@ -1464,7 +1464,7 @@ $`S`$    :       탄성단면계수(mm3); 유효경간길이(mm); 병렬구조�
 
 <img src="../../assets/4fee658e7187385f9b27b3b52769bcd7192207cfb90062cbed43b0756eb9c371.gif" alt="KCSC image">    :       휨축에 대한 단면 압축부분의 탄성단면계수(mm3)
 
-<img src="../../assets/b6d8f830333024477d8f76cd1c540bb8bb5538a2f624a445d5abc5c5056c8a4a.gif" alt="KCSC image">  :       압축플랜지의 유효폭 <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">에 대한 유효단면계수(mm3)
+<img src="../../assets/b6d8f830333024477d8f76cd1c540bb8bb5538a2f624a445d5abc5c5056c8a4a.gif" alt="KCSC image">  :       압축플랜지의 유효폭 $`b_e`$에 대한 유효단면계수(mm3)
 
 <img src="../../assets/11abcbc30ce59d46df9d69345e0232d370b7e763b68023c700d427e97d210387.gif" alt="KCSC image">    :       이음부 공칭강도 (kN/m)
 
@@ -1562,7 +1562,7 @@ $`a`$    :       응력 중심에서 중립축까지의 거리; 볼트 중심에
 
 <img src="../../assets/98692054d84aee87110edcd6d65e7b0de0549283789c54c3ed725aa4331698c3.gif" alt="KCSC image">   :       기둥 플랜지의 폭(mm)
 
-<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">    :       감소된 유효폭
+$`b_e`$    :       감소된 유효폭
 
 <img src="../../assets/4f51a2939af13cc41f4f38832bfb9536d55783f5d785d0d06e16d21853a76611.gif" alt="KCSC image">  :       유효연단거리
 

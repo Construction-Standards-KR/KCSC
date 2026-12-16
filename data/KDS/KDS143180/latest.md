@@ -904,7 +904,7 @@ $`a`$ ：콘크리트압축응력블록의 깊이, mm
 
 <img src="../../assets/4edf7aa06bfffe9c92a39fa2be4ca74df490712f095f03120efedfa4b5ad00c1.gif" alt="KCSC image">：하현재의 인장저항 총단면적, mm2
 
-<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image"> ：트러스 상부에 있는 콘크리트슬래브의 유효폭, mm
+$`b_e`$ ：트러스 상부에 있는 콘크리트슬래브의 유효폭, mm
 
 <img src="../../assets/307ca2d81d3c720980a9513581a2cec2e2efcb6e9eab5e4642acc8607d5d8634.gif" alt="KCSC image"> ：강재트러스의 전체 춤, mm
 
@@ -944,7 +944,7 @@ $$
 
 <img src="../../assets/f8c3e082a6d065cf077aa705da22c444e343395b1af4d6b146ef5c3c4ceda91f.gif" alt="KCSC image">＝하현재의 인장저항 순단면적, mm2
 
-<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">＝트러스 상부에 있는 콘크리트슬래브 유효폭, mm
+$`b_e`$＝트러스 상부에 있는 콘크리트슬래브 유효폭, mm
 
 <img src="../../assets/a568d267fd472342406cce31d70dbabf9e4f0ad529b51c3f3cfda046d79a22ee.gif" alt="KCSC image">＝상현재 중심에서 콘크리트압축블록 중심까지의 수직거리, mm
 

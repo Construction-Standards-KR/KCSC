@@ -884,7 +884,7 @@ $`B`$   = 보의 간격 혹은 변곡점 간의 거리(mm) (4.6.7.4)
 
 $`b`$   = 긴 지간의 길이(mm); 보의 폭(mm); 평판요소의 폭(mm); 복부판 어느 한쪽으로의 플랜지 폭(mm); (4.6.2.6) (4.6.3.1) (4.6.7.2)
 
-<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">  = 특별한 지점단면의 플랜지 유효폭(mm) (4.6.7.2)
+$`b_e`$  = 특별한 지점단면의 플랜지 유효폭(mm) (4.6.7.2)
 
 <img src="../../assets/701b1e11b93451f8dd73e88aaef05c285648b9e2cfd42104970910a7f6f28d93.gif" alt="KCSC image"> = 내부 지간에 대한 플랜지 유효폭을 결정하기 위한 계수(4.6.7.2)
 
@@ -1908,11 +1908,11 @@ $`b`$ = 복부판 어느 한쪽으로의 플랜지폭(mm)
 
 예를 들면, 그림 4.6-8에 있는 <img src="../../assets/e4a7b6f340efd03d4ebeed28d8a45581c76647de48019e2c95b2006da6a35295.gif" alt="KCSC image">, <img src="../../assets/4631cd1323450eae3fc90414a576bed2ebdfced25188725f9fad7246cbfcc5a3.gif" alt="KCSC image"> 및 <img src="../../assets/dfda6cbdd8dc2bf18940bfcb9e43b1086b8a75109b6cbe9d8d81bd85e9b674ab.gif" alt="KCSC image">
 
-<img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">= 표 4.6-14에서 결정되어지는 경간내의 특별한 지점단면의 플랜지 유효폭(mm)
+$`b_e`$= 표 4.6-14에서 결정되어지는 경간내의 특별한 지점단면의 플랜지 유효폭(mm)
 
-<img src="../../assets/08f837e0a7bb5ac644fe66ec0014fd7b1b9411b55358030068b17006f0761319.gif" alt="KCSC image">= 그림 4.6-7에서 결정된 경간의 내부 구간에서의 플랜지 유효폭(mm); <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">의 특별한 경우
+<img src="../../assets/08f837e0a7bb5ac644fe66ec0014fd7b1b9411b55358030068b17006f0761319.gif" alt="KCSC image">= 그림 4.6-7에서 결정된 경간의 내부 구간에서의 플랜지 유효폭(mm); $`b_e`$의 특별한 경우
 
-<img src="../../assets/3b1ec45e8b2a7eeaf26bcb0703962268e228562bc420e5ca8ecbcf35095ba7ac.gif" alt="KCSC image">=그림 4.6-7에서 결정된 내부지점 혹은 캔틸레버 구간에서의 플랜지 유효폭(mm); <img src="../../assets/912eef61e24335d5fb735aaaab51601ce606b1913f1bda127354f6837e87ba2a.gif" alt="KCSC image">의 특별한 경우
+<img src="../../assets/3b1ec45e8b2a7eeaf26bcb0703962268e228562bc420e5ca8ecbcf35095ba7ac.gif" alt="KCSC image">=그림 4.6-7에서 결정된 내부지점 혹은 캔틸레버 구간에서의 플랜지 유효폭(mm); $`b_e`$의 특별한 경우
 
 $`a`$ = 그림 4.6-6에 보인 바와 같이 복부판 각면의 플랜지폭과 지간길이의 1/4 중에서 작은 값을 플랜지 유효폭으로 취하였을 경우 유효폭이 변화되는 지간 부위
 
