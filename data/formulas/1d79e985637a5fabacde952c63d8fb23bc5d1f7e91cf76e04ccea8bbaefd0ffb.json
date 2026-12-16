@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_n = \\frac{F_y t^2}{1 - \\frac{t_p}{B}} \\left( \\frac{2N}{B} + 4 \\sqrt{1 - \\frac{t_p}{B}} Q_f \\right)"
+}
