@@ -200,7 +200,7 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·<img src="../../assets/0402b7d94a48e09f3ffd60f10f5cda746610b2608044461fc1202c57c58a8f98.gif" alt="KCSC image">: 지진하중에 의해 발생하는 탄성모멘트
 
-·<img src="../../assets/2ace499e317d58d34b233bbe73484c52447991e0d40f9a6e6059cb118bf53724.gif" alt="KCSC image">: 길이방향(최소) 철근의 인장강도를 <img src="../../assets/e054e4749c219a2fd3d94d3af5ef61ff75d869fe6027d9f69a2d7584e05081f1.gif" alt="KCSC image">, 강도감소계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 부재의 예상 휨강도이며축력을 고려함
+·<img src="../../assets/2ace499e317d58d34b233bbe73484c52447991e0d40f9a6e6059cb118bf53724.gif" alt="KCSC image">: 길이방향(최소) 철근의 인장강도를 <img src="../../assets/e054e4749c219a2fd3d94d3af5ef61ff75d869fe6027d9f69a2d7584e05081f1.gif" alt="KCSC image">, 강도감소계수 $`\hat{\phi}`$를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 부재의 예상 휨강도이며축력을 고려함
 
 ·<img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">: 가시설물의 존치기간, 년
 
@@ -230,7 +230,7 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·<img src="../../assets/fee3b1d0b05e8941d86530c8eedc033c6567b2039d218b148088ee8222589deb.gif" alt="KCSC image">: 접합부 전단키의 전단강도, N
 
-·<img src="../../assets/e2057ec3c51a520fedfec5b72dc665fd3835280c487d3a9ac7ac20ed43eba021.gif" alt="KCSC image">: 설계전단력. 부재 각 단부의 접합부 면에서 발생 가능한 최대 전단력으로 결정되며, 이러한 접합면의 힘은 부재의 계수축력을 고려한 예상 최대 휨강도 <img src="../../assets/2ace499e317d58d34b233bbe73484c52447991e0d40f9a6e6059cb118bf53724.gif" alt="KCSC image">를 사용하여 결정하며, 길이방향(최소) 철근의 인장강도를 <img src="../../assets/e054e4749c219a2fd3d94d3af5ef61ff75d869fe6027d9f69a2d7584e05081f1.gif" alt="KCSC image">, 강도감소계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 전단력
+·<img src="../../assets/e2057ec3c51a520fedfec5b72dc665fd3835280c487d3a9ac7ac20ed43eba021.gif" alt="KCSC image">: 설계전단력. 부재 각 단부의 접합부 면에서 발생 가능한 최대 전단력으로 결정되며, 이러한 접합면의 힘은 부재의 계수축력을 고려한 예상 최대 휨강도 <img src="../../assets/2ace499e317d58d34b233bbe73484c52447991e0d40f9a6e6059cb118bf53724.gif" alt="KCSC image">를 사용하여 결정하며, 길이방향(최소) 철근의 인장강도를 <img src="../../assets/e054e4749c219a2fd3d94d3af5ef61ff75d869fe6027d9f69a2d7584e05081f1.gif" alt="KCSC image">, 강도감소계수 $`\hat{\phi}`$를 1.0으로 가정하고, 접합부 재료 성질을 사용하여 계산한 전단력
 
 ·<img src="../../assets/2d73e5e146c415ae19be26bc3dabbdc41b7e327c1eace5a090c0360875640acf.gif" alt="KCSC image">: 각 층 격막의 중량
 
@@ -238,7 +238,7 @@ captured_blocks_sha256: "a55c03650237abb5769188ade63911ca05d7899c613b2e57010ee5a
 
 ·<img src="../../assets/101df2a5d3dc43d10782bdab6db6c3a416b29a5c0d145f71dc5df4eb25ca2d7b.gif" alt="KCSC image">, <img src="../../assets/29f76700b20b6c3ba60a472fa256440b45686f67a4a0896e45acd6cb263fda52.gif" alt="KCSC image">: 한계변위비의 정방향(+)과 부방향(-) 변위비
 
-·<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">: 강도감소계수
+·$`\hat{\phi}`$: 강도감소계수
 
 ### 1.6 설계고려사항
 

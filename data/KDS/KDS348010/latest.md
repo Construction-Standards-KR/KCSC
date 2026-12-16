@@ -258,4 +258,4 @@ captured_blocks_sha256: "72f0cc5f7a8f26d5a9fa7fcd577750af82e85a2a13d09697e650c51
 
 (4) 양봉사: 벌통을 놓는 장소를 말하며, 노천형, 가축사형, 인삼밭형, 일반 양봉사형, 비닐하우스형, 조립식양봉사형과 같은 유형으로 구분한다.
 
-(5) 벌통의 배치: 일반적인 표준벌통(벌집 10장)의 규격은 폭원<img src="../../assets/4ae060ac633714d7290a58a18f614af7366567bdf1b28ece668e8765207879ee.gif" alt="KCSC image">뒷길이<img src="../../assets/4ae060ac633714d7290a58a18f614af7366567bdf1b28ece668e8765207879ee.gif" alt="KCSC image"> 높이가 약 50<img src="../../assets/4ae060ac633714d7290a58a18f614af7366567bdf1b28ece668e8765207879ee.gif" alt="KCSC image">55 <img src="../../assets/4ae060ac633714d7290a58a18f614af7366567bdf1b28ece668e8765207879ee.gif" alt="KCSC image">40 (cm)이므로, 이를 고려하여 벌통을 배치한다.
+(5) 벌통의 배치: 일반적인 표준벌통(벌집 10장)의 규격은 폭원$`\times`$뒷길이$`\times`$ 높이가 약 50$`\times`$55 $`\times`$40 (cm)이므로, 이를 고려하여 벌통을 배치한다.

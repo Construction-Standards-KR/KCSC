@@ -306,7 +306,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image">         :       단면적(mm2)
 
-● <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image">         :       볼트의 공칭단면적(mm2)
+● $`A_b`$         :       볼트의 공칭단면적(mm2)
 
 ● <img src="../../assets/a381d092f15650cf4f6c2dd963bd057e9b1771d85d5ebc77f4dbc2239d26cf07.gif" alt="KCSC image">       :       이음부 상하에서 콘크리트가 직접 접촉하는 지압면의 면적 (mm2)
 
@@ -338,7 +338,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● <img src="../../assets/96988964961f519ee4d5b1684e5a2d1cac12fcb5d35040ae3857befd08d256ce.gif" alt="KCSC image">        :       순인장 면적(mm2)
 
-● <img src="../../assets/4782bd0c7afd17d6ada1855094caafb9af785d68d19799747ec148f8e53d9763.gif" alt="KCSC image">       :       복부의 단면적 (mm2)
+● $`A_v`$       :       복부의 단면적 (mm2)
 
 ● $`C`$         :       빙압계수 (0.3~0.7)
 

@@ -144,7 +144,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● 인장강도 : 재료가 견딜 수 있는 최대 인장응력
 
-● 저항계수 : 공칭강도와 실제강도 사이의 불가피한 오차 또는 파괴모드 및 파괴결과가 부차적으로 유발하는 위험도를 반영하기 위한 계수, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">
+● 저항계수 : 공칭강도와 실제강도 사이의 불가피한 오차 또는 파괴모드 및 파괴결과가 부차적으로 유발하는 위험도를 반영하기 위한 계수, $`\hat{\phi}`$
 
 ● 전단중심 : 전단력이 작용할 때, 단면에 비틀림 변형이 발생되지 않기 위하여 필요한 단면 내 전단력의 작용점
 
@@ -180,9 +180,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/73f698cad6077ae68640b30d4c612cf8b5a7fc15a02c4e9f5746607f56292439.gif" alt="KCSC image"> : 부재의 총단면적, mm2
 
-● <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> : 볼트의 공칭단면적, mm2
+● $`A_b`$ : 볼트의 공칭단면적, mm2
 
-● <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> : 집중하중을 받는 내부지지 수직스티프너의 경우, <img src="../../assets/47277f3060fb41209c8a136c9d67605943ab559dacc8b490c7f63592b7e041a1.gif" alt="KCSC image">, mm2
+● $`A_b`$ : 집중하중을 받는 내부지지 수직스티프너의 경우, <img src="../../assets/47277f3060fb41209c8a136c9d67605943ab559dacc8b490c7f63592b7e041a1.gif" alt="KCSC image">, mm2
 
 단부 수직스티프너의 경우, <img src="../../assets/b67a67f832ffb1ac0639b98d0f779735d6f58ba08e727e105cba6b310b421b03.gif" alt="KCSC image">, mm2
 
@@ -514,9 +514,9 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/173956b60c171b547920f1e9f68c9d1a4a9bab0dde45aaba892cffe488ac233d.gif" alt="KCSC image"> : 전단중심으로부터 주축인 <img src="../../assets/eb08390b29a06f1e2240f52ab5e620cd7c2678e88a64242ce1d2f2bbac8b34c1.gif" alt="KCSC image">축의 중심까지의 거리, mm
 
-● <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> : 스티프너의 유효단면적 산정을 위한 감소계수
+● $`\alpha`$ : 스티프너의 유효단면적 산정을 위한 감소계수
 
-● <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> : 립(lip)으로 보강한 단면의 경우, <img src="../../assets/54c44484a5e43da7ff9b0843a4b0d17c9efb530a29ac5339f1d5c7ac1be4050a.gif" alt="KCSC image">; 립(lip)으로 보강하지 않은 단면의 경우, <img src="../../assets/31af0c47f37993ea415c151f6df6ad74f6a066581a631db3b01d9c8b06caf8da.gif" alt="KCSC image">
+● $`\alpha`$ : 립(lip)으로 보강한 단면의 경우, <img src="../../assets/54c44484a5e43da7ff9b0843a4b0d17c9efb530a29ac5339f1d5c7ac1be4050a.gif" alt="KCSC image">; 립(lip)으로 보강하지 않은 단면의 경우, <img src="../../assets/31af0c47f37993ea415c151f6df6ad74f6a066581a631db3b01d9c8b06caf8da.gif" alt="KCSC image">
 
 ● <img src="../../assets/4b566dd28f8d88437eea13a5397d53e1d7181a9195d7aecb441fb7ddf6578faa.gif" alt="KCSC image"> : 증폭계수
 
@@ -550,7 +550,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ● <img src="../../assets/0b75f5c88034d9a237a8e65f67c9c80f3edea0b2b6bd712b68c8b6ddd5f4df06.gif" alt="KCSC image"> : <img src="../../assets/9ad27f29f896f15bd6cf4cb79d9edd88f6333cefecbe884969454afd0aff2bd0.gif" alt="KCSC image">
 
-● <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> : 저항계수
+● $`\hat{\phi}`$ : 저항계수
 
 ● <img src="../../assets/298d26c18d108d82c27595e3adda14e646887fbee2a85dca7dff08a8889ebfb6.gif" alt="KCSC image"> : 휨강도 저항계수
 
@@ -654,7 +654,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 (2) 강도설계는 각 구조요소나 구조체의 공칭강도에 저항계수를 곱하여 산정한 설계강도가 소요강도보다 크도록 설계하여야 한다.
 
-(3) 설계강도는 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">이다. 여기서, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">는 저항계수이고, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 4.3의 접합, 4.4의 인장재, 4.5의 압축재, 4.6의 휨재, 4.7의 조합력을 받는 부재, 4.8의 조립부재 및 가새부재에 대한 설계식에 따라 산정한 공칭강도이다. 구조부재와 접합부는 적절한 구조적 안전성을 확보하여야 한다.
+(3) 설계강도는 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">이다. 여기서, $`\hat{\phi}`$는 저항계수이고, <img src="../../assets/7684f589528526c9ba15ee2737a303128530e255e3429c2bfc2f45fdcd1f585d.gif" alt="KCSC image">은 4.3의 접합, 4.4의 인장재, 4.5의 압축재, 4.6의 휨재, 4.7의 조합력을 받는 부재, 4.8의 조립부재 및 가새부재에 대한 설계식에 따라 산정한 공칭강도이다. 구조부재와 접합부는 적절한 구조적 안전성을 확보하여야 한다.
 
 (4) 저항계수는 구조부재와 접합부의 한계상태에 따라 각각의 절에 규정된 값을 사용하여야 한다.
 
@@ -1450,7 +1450,7 @@ $$
 
 ① <img src="../../assets/131506dff0568351da200f6c1d9131b2b9dbab5f9de5f058985a2577c8de91b5.gif" alt="KCSC image">                                                (4.1-50)
 
-② <img src="../../assets/b0e74754babf86d54adaa7a822557e4d8b6b9a9596de4e595b0c9672167f6382.gif" alt="KCSC image">4.5.2의 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">를 <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image">로 대체하여 산정한 공칭압축강도
+② <img src="../../assets/b0e74754babf86d54adaa7a822557e4d8b6b9a9596de4e595b0c9672167f6382.gif" alt="KCSC image">4.5.2의 <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image">를 $`A_b`$로 대체하여 산정한 공칭압축강도
 
 여기서, <img src="../../assets/c08d3e3962c10c329b1b19555e000bf83a68dc72ee2223908032c715438cdc62.gif" alt="KCSC image"> : <img src="../../assets/9ebd3d3c7a0ac8711419e7414715b7f8bd7b2c1289f489bb10a057b4821296de.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
 
@@ -1458,7 +1458,7 @@ $$
 
 <img src="../../assets/14f27a65f34d1e6e613ceb8951ccffe0486c8d27b2054ef62ba085c6d6087540.gif" alt="KCSC image"> : 보 웨브 항복강도, <img src="../../assets/d46e59fd3beb05e8b597640a7bf1495831e2355c5cf935e1e68ebe23fd9b22be.gif" alt="KCSC image"> 또는 수직스티프너 항복강도, <img src="../../assets/d28a77b0875786ff893bf29db3a726c5f69062f4dedb94ae04806df515fea3cc.gif" alt="KCSC image"> 중 작은 값, MPa
 
-<img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> : <img src="../../assets/e0a72017778afadb1d10eae13d02016c76cfff53360ff746c0386c1a041e9dea.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
+$`A_b`$ : <img src="../../assets/e0a72017778afadb1d10eae13d02016c76cfff53360ff746c0386c1a041e9dea.gif" alt="KCSC image">(중간 지점과 집중하중 하부 수직스티프너의 경우), mm2
 
 = <img src="../../assets/1f17a1e41fb5d7cc4fdc7ff93d02cf1b9c6ed24d7d8a7f4e8c0649f532fc0352.gif" alt="KCSC image">(단부 지점 수직스티프너의 경우), mm2
 
@@ -1542,7 +1542,7 @@ $$
 P_n = t e F_u \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> : 저항계수
+여기서, $`\hat{\phi}`$ : 저항계수
 
 $`P_n`$ : 볼트 1개당 판의 종방향 공칭전단강도, N
 
@@ -1628,17 +1628,17 @@ $$
 
 (1) 스테인리스강 볼트의 소요전단강도와 소요인장강도는 다음의 설계강도를 초과하지 않아야 한다.
 
-<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 표 4.2-2에 주어진 강도저항계수
+$`\hat{\phi}`$ = 표 4.2-2에 주어진 강도저항계수
 
 $$
 P_n = A_b F_n \tag{4.2-9}
 $$
 
-여기서, <img src="../../assets/576c3f7a8001d76eba9831a8e9d869c1644ee0eeb2c3f7861d08fff4b2208b82.gif" alt="KCSC image"> : 볼트의 총단면적, mm2
+여기서, $`A_b`$ : 볼트의 총단면적, mm2
 
 $`F`$ : = 표 4.2-2에서 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image"> 또는 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image">, MPa
 
-<table><caption>  표 4.2-2 스테인리스강 볼트의 공칭전단강도 및 공칭인장강도</caption><tbody><tr> <td rowspan="2"> 스테인리스 강종 </td> <td rowspan="2"> 볼트 직경 d (mm) </td> <td colspan="2"> 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">; <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 0.65 </td> <td rowspan="2"> 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image"> <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">=0.75 (MPa) </td> <td rowspan="2"> 소재인장강도a (MPa) </td></tr><tr> <td> 나사부가 전단면에 포함되지 않은 경우 (MPa) </td> <td> 나사부가 전단면에 포함된 경우 (MPa) </td></tr><tr> <td rowspan="3"> 오스테나이트계  (A1, A2, A3, A4, A5) </td> <td> ≤ 39 </td> <td> 250 </td> <td> 187 </td> <td> 375 </td> <td> 500 </td></tr><tr> <td> ≤ 24 </td> <td> 350 </td> <td> 262 </td> <td> 525 </td> <td> 700 </td></tr><tr> <td> ≤ 24 </td> <td> 400 </td> <td> 300 </td> <td> 600 </td> <td> 800 </td></tr><tr> <td rowspan="2"> 페라이트계 (F1) </td> <td rowspan="2"> ≤ 24 </td> <td> 225 </td> <td> 168 </td> <td> 337 </td> <td> 450 </td></tr><tr> <td> 300 </td> <td> 225 </td> <td> 450 </td> <td> 600 </td></tr><tr> <td colspan="6"> a. KS B 0241에 의한다. </td></tr></tbody></table>
+<table><caption>  표 4.2-2 스테인리스강 볼트의 공칭전단강도 및 공칭인장강도</caption><tbody><tr> <td rowspan="2"> 스테인리스 강종 </td> <td rowspan="2"> 볼트 직경 d (mm) </td> <td colspan="2"> 공칭전단강도 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">; <code>\hat{\phi}</code> = 0.65 </td> <td rowspan="2"> 공칭인장강도 <img src="../../assets/4f7df5acc5db64dfa04990793d81ece2d429daacfe7604270fdb878db4e89fe1.gif" alt="KCSC image"> <code>\hat{\phi}</code>=0.75 (MPa) </td> <td rowspan="2"> 소재인장강도a (MPa) </td></tr><tr> <td> 나사부가 전단면에 포함되지 않은 경우 (MPa) </td> <td> 나사부가 전단면에 포함된 경우 (MPa) </td></tr><tr> <td rowspan="3"> 오스테나이트계  (A1, A2, A3, A4, A5) </td> <td> ≤ 39 </td> <td> 250 </td> <td> 187 </td> <td> 375 </td> <td> 500 </td></tr><tr> <td> ≤ 24 </td> <td> 350 </td> <td> 262 </td> <td> 525 </td> <td> 700 </td></tr><tr> <td> ≤ 24 </td> <td> 400 </td> <td> 300 </td> <td> 600 </td> <td> 800 </td></tr><tr> <td rowspan="2"> 페라이트계 (F1) </td> <td rowspan="2"> ≤ 24 </td> <td> 225 </td> <td> 168 </td> <td> 337 </td> <td> 450 </td></tr><tr> <td> 300 </td> <td> 225 </td> <td> 450 </td> <td> 600 </td></tr><tr> <td colspan="6"> a. KS B 0241에 의한다. </td></tr></tbody></table>
 
 (2) 전단과 인장의 조합력을 받는 볼트의 경우, 소요인장강도는 설계강도, <img src="../../assets/0dee27c59cab1639c5ce4df570edc7bb5dc609f8919e02fb93aef945a6cd8320.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서, <img src="../../assets/9673c39d52f464aac0491ff4eda43ca9cd30f19ca1f86cc520919f7f8d824686.gif" alt="KCSC image">와 <img src="../../assets/a01fddfd6b13d6830b22d457f781dbf3506c1e80fa32f926d54094788e7f6657.gif" alt="KCSC image">이다. <img src="../../assets/d79c3df445fd4d7aa842cf882d6a9d7f3483f4bf913488da03e4922ef9db5755.gif" alt="KCSC image">는 다음에 의거하여 결정하여야 한다.
 
@@ -1658,7 +1658,7 @@ $$
 
 <img src="../../assets/9d4e335044064be9fbf9ffba5baff60b88e7b8e81d7277242a1b8bdcf374d486.gif" alt="KCSC image"> : 동일한 계수하중으로 산출된 소요전단응력, MPa
 
-(3) 소요전단강도는 설계전단강도, <img src="../../assets/4215f9c2a1b71217ff18146e21e37286a75e3a035f8318501347b245bda92ff0.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">과 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">는 표 4.2-2에 따라 결정하여야 한다.
+(3) 소요전단강도는 설계전단강도, <img src="../../assets/4215f9c2a1b71217ff18146e21e37286a75e3a035f8318501347b245bda92ff0.gif" alt="KCSC image">를 초과하지 않아야 한다. 여기서, $`\hat{\phi}`$과 <img src="../../assets/43f7b2fe3d825143769aedf58157ba545f1a5d4a7a8c09d389a9e9329bfc8b42.gif" alt="KCSC image">는 표 4.2-2에 따라 결정하여야 한다.
 
 #### 4.2.3 용접접합
 
@@ -2538,7 +2538,7 @@ $`D`$ : 보강 립의 깊이, mm
 
 <img src="../../assets/a4a98d1306d8c9d2018ae6affe3b9715ab6c3a533b39f45ce9a6f3a68017c7c5.gif" alt="KCSC image">  : ㄷ형강 단면의 두께, mm
 
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> : 계수
+$`\alpha`$ : 계수
 
 1.0 (보강 립이 있는 단면의 경우)
 
@@ -2668,7 +2668,7 @@ $$
 
 <img src="../../assets/eeaf142349886c77765afaba4aec9e0e97a78a346a75faaed884fe2cfc8803aa.gif" alt="KCSC image"> : 모든 시험 결과의 평균값
 
-<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> : 저항계수
+$`\hat{\phi}`$ : 저항계수
 
 $$
 1.5(M_m F_m P_m) \times \exp(-\beta_o \sqrt{V_M^2 + V_F^2 + C_p V_P^2 + V_Q^2}) \tag{4.8-2}
@@ -2700,7 +2700,7 @@ $`n`$ : 시험 횟수
 
 이러한 <img src="../../assets/5afd5eb3e19d695eee0aa6a0fdd05302359fa984e4bdf2f6f7647fa35ac128e6.gif" alt="KCSC image">과 <img src="../../assets/02333fb32626d53e949b7ca42a6baa19829d96e3627009713b50c01f89a6510f.gif" alt="KCSC image">의 값들은, 재료물성과 제작에 대한 충분한 정보를 토대로 주어지면 이들 통계자료를 사용할 수 있다. 이 기준에서 규정되지 않은 스테인리스강의 경우, <img src="../../assets/071635ab3793ebecbad6cc48c6cea4795f7f03cd17f43dd2d48e4b610d2559a5.gif" alt="KCSC image">과 <img src="../../assets/fb4ec8c0baede2b32cf1c33cc2af6929897f70c4dc4b41854902390ec7498a14.gif" alt="KCSC image">의 값들은 사용재료에 대한 통계분석을 통해 결정하여야 한다.
 
-실제 사용에서 과도한 변형 등에 의해 기능장애가 의문시되는 경우 수용가능한 수준의 변형에서 발휘된 실험강도가 가장 불리한 하중조합에 기반한 소요강도 이상이어야 한다\[식(4.8-1)을 만족하여야 한다\]. 단, 이 경우에 저항계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">는 1.0으로 하고, 고정하중에 대한 하중계수는 1.0으로 할 수 있다.
+실제 사용에서 과도한 변형 등에 의해 기능장애가 의문시되는 경우 수용가능한 수준의 변형에서 발휘된 실험강도가 가장 불리한 하중조합에 기반한 소요강도 이상이어야 한다\[식(4.8-1)을 만족하여야 한다\]. 단, 이 경우에 저항계수 $`\hat{\phi}`$는 1.0으로 하고, 고정하중에 대한 하중계수는 1.0으로 할 수 있다.
 
 ③ 시험단면의 스테인리스강의 항복강도가 설계기준강도보다 큰 경우, 스테인리스강의 설계기준강도는 제조자가 사용하고자 하는 스테인리스강 설계기준 최소항복강도로 시험결과를 하향 조정하여야 한다. 단, 냉간성형에 따른 재료강도의 증가는 3.4.2에 따라 허용할 수 있다. 그러나 시험체의 항복강도가 설계기준 최소항복강도 미만인 경우, 스테인리스강의 설계기준강도는 시험결과를 상향 조정하여서는 안된다.
 

@@ -182,7 +182,7 @@ $$
 
 여기서, <img src="../../assets/7a4478d4b22d401f955299a2cf25d0dc6f4345472e4e8457a7b4aece23100104.gif" alt="KCSC image">= 상재하중에 의해 발생된 수평방향의 토압 증가량(kN/m2)
 
-<img src="../../assets/92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif" alt="KCSC image">= 흙의 단위중량(kN/m3)
+$`\gamma'`$= 흙의 단위중량(kN/m3)
 
 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">= 토압계수
 

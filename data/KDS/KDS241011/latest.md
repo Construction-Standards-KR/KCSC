@@ -108,7 +108,7 @@ $$
 
 <img src="../../assets/136e615d5d587ebb986051a2de4b577050361d808b1eb375912523ab15a7d10b.gif" alt="KCSC image">                     (1.3.3)
 
-여기서, <img src="../../assets/bab7df71501e46c33dab6bb6b5f8e1d4752d93291fbadaa05ce62511cb1f6855.gif" alt="KCSC image">= 계수저항 : 콘크리트부재에 대하여는 <img src="../../assets/34f2c78663ca07d0b7dcd6387684fe1304fed9941a86e5dbb8c74ed84e1bb570.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/f5ef166551034fa4aa967a290ed1397f9e95463559972dd11b54165af05749f1.gif" alt="KCSC image">을 적용한다. (여기서, <img src="../../assets/8f8dae8b63c8212e14b30897bb4f76d8ce65788eee67aeec30a663721422abe4.gif" alt="KCSC image"> 및 <img src="../../assets/e7f3155bc177bdbe7d58078ba70939a3368a144cfc0dcd6e531df10c7627af77.gif" alt="KCSC image">는 , KDS 24 14 21에 정의된 재료계수 및 재료의 기준강도, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> 및 <img src="../../assets/f9bf062c61e1d3d43aa51463f85d5a89a50316301afff70e902fd6cc9507a374.gif" alt="KCSC image">은 KDS 24 14 31, KDS 24 14  51 및 KDS 24 17 11에서 적용하는 저항계수 및 공칭저항)
+여기서, <img src="../../assets/bab7df71501e46c33dab6bb6b5f8e1d4752d93291fbadaa05ce62511cb1f6855.gif" alt="KCSC image">= 계수저항 : 콘크리트부재에 대하여는 <img src="../../assets/34f2c78663ca07d0b7dcd6387684fe1304fed9941a86e5dbb8c74ed84e1bb570.gif" alt="KCSC image">, 그 이외에는 <img src="../../assets/f5ef166551034fa4aa967a290ed1397f9e95463559972dd11b54165af05749f1.gif" alt="KCSC image">을 적용한다. (여기서, <img src="../../assets/8f8dae8b63c8212e14b30897bb4f76d8ce65788eee67aeec30a663721422abe4.gif" alt="KCSC image"> 및 <img src="../../assets/e7f3155bc177bdbe7d58078ba70939a3368a144cfc0dcd6e531df10c7627af77.gif" alt="KCSC image">는 , KDS 24 14 21에 정의된 재료계수 및 재료의 기준강도, $`\hat{\phi}`$ 및 <img src="../../assets/f9bf062c61e1d3d43aa51463f85d5a89a50316301afff70e902fd6cc9507a374.gif" alt="KCSC image">은 KDS 24 14 31, KDS 24 14  51 및 KDS 24 17 11에서 적용하는 저항계수 및 공칭저항)
 
 <img src="../../assets/ed387f5ab0cd26e9169be8f7e45a76b2fefbc67d9328eb74a590f83c01a43a10.gif" alt="KCSC image">= 하중효과
 
@@ -1146,7 +1146,7 @@ $`I`$ = 고려하고 있는 축에 대한 단면 2차 모멘트(mm4)
 
 ③ 콘크리트 압축부재의 경우는 , KDS 24 14 21(1.4.6)의 규정도 적용된다.
 
-④ 해석을 통하여 더 작은 값을 사용하여도 좋다고 인정된 경우 외에는 브레이싱에 의하여 가로흔들이가 구속되는 부재의 <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">는 1.0을 사용한다. 가로흔들이가 구속되지 않는 부재의 <img src="../../assets/4fd98f14367ccedbcf8b6d6a3a519398e635b6bf0ca8b3467f9d2cfaf2e2511c.gif" alt="KCSC image">는 가로흔들이를 구속시켜서 산정하고, <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">는 가로흔들이 구속을 해제한 상태에서 <img src="../../assets/4fd98f14367ccedbcf8b6d6a3a519398e635b6bf0ca8b3467f9d2cfaf2e2511c.gif" alt="KCSC image">산정 시 구속에 의한 반력을 역으로 재하하여 계산한다.
+④ 해석을 통하여 더 작은 값을 사용하여도 좋다고 인정된 경우 외에는 브레이싱에 의하여 가로흔들이가 구속되는 부재의 $`\delta_s`$는 1.0을 사용한다. 가로흔들이가 구속되지 않는 부재의 <img src="../../assets/4fd98f14367ccedbcf8b6d6a3a519398e635b6bf0ca8b3467f9d2cfaf2e2511c.gif" alt="KCSC image">는 가로흔들이를 구속시켜서 산정하고, $`\delta_s`$는 가로흔들이 구속을 해제한 상태에서 <img src="../../assets/4fd98f14367ccedbcf8b6d6a3a519398e635b6bf0ca8b3467f9d2cfaf2e2511c.gif" alt="KCSC image">산정 시 구속에 의한 반력을 역으로 재하하여 계산한다.
 
 ⑤ 가로흔들이가 구속되어 있고 지점사이에 횡하중이 없는 부재에 대한 <img src="../../assets/888bc4e8f36aeb198930c1d146899ff42d740ad19326205cfa30a91438f9d174.gif" alt="KCSC image">은 다음의 식으로부터 계산된다.
 
@@ -1166,7 +1166,7 @@ $$
 
 ⑨ 압축부재가 두개의 주축에 대해 휨을 받는 경우, 각 주축에 대한 모멘트를 각 주축의 구속 조건으로부터 정해지는 <img src="../../assets/1bbd98f3639e083dfa03fa20cb51b1a2b5892771072a84963e7b57c2adb2a909.gif" alt="KCSC image">만큼 증가시켜야 한다.
 
-⑩ 같은 높이에서의 여러 개의 압축부재군이 벤트(bent)를 형성하는 경우나 동일한 상부구조에 연결되어 구조물의 가로흔들이에 일체로 저항하는 경우 모든 압축부재에 대하여 <img src="../../assets/ef28c03d087ad002d4d55f46d433b2c7d273f5ef30a8935b3811f9732e34b060.gif" alt="KCSC image">를 계산하여야 하며, 모든 압축부재에 작용하는 압축력의 합 <img src="../../assets/19e2fe5e19aeafeb56e005690c60d4c68ae4df06f794be181f562b0d34fc2137.gif" alt="KCSC image">와 <img src="../../assets/e287acc4170eed4164843fbb67edfd472ee780c5ff68d67c41c5536b99f267ee.gif" alt="KCSC image">를 사용한다.
+⑩ 같은 높이에서의 여러 개의 압축부재군이 벤트(bent)를 형성하는 경우나 동일한 상부구조에 연결되어 구조물의 가로흔들이에 일체로 저항하는 경우 모든 압축부재에 대하여 $`\delta_s`$를 계산하여야 하며, 모든 압축부재에 작용하는 압축력의 합 <img src="../../assets/19e2fe5e19aeafeb56e005690c60d4c68ae4df06f794be181f562b0d34fc2137.gif" alt="KCSC image">와 <img src="../../assets/e287acc4170eed4164843fbb67edfd472ee780c5ff68d67c41c5536b99f267ee.gif" alt="KCSC image">를 사용한다.
 
 (3) 모멘트 확대계수법 - 아치의 경우
 

@@ -82,7 +82,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ### 1.5 기호의 정의
 
-∙<img src="../../assets/91bb6d51207656d1fd179c727bbf0258c8d38bb54a08d699b6f72fee1b3852d7.gif" alt="KCSC image"> : 스터드 또는 앵커볼트의 헤드 지압 면적, mm2
+∙$`A_{brg}`$ : 스터드 또는 앵커볼트의 헤드 지압 면적, mm2
 
 ∙<img src="../../assets/14769a793224e17a0157726ae97c40d9442c12fbe7f1ccda2209eb4f35897c84.gif" alt="KCSC image"> : 인장을 받는 부착식 앵커의 부착강도 산정을 위한 단일 앵커 또는 앵커 그룹의 투영영향면적, mm2
 
@@ -206,7 +206,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 ∙<img src="../../assets/365723d01e74b28a63524c2174c04cc732e987388fe5bc944d46d1e168028e46.gif" alt="KCSC image"> : 비균열콘크리트에 사용된 부착식 앵커의 특성부착강도, MPa
 
-∙<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> : 강도감소계수
+∙$`\hat{\phi}`$ : 강도감소계수
 
 ∙<img src="../../assets/1d35d0937f1dde5a25fe0f3fc4333ed8b8d98122c3ef2307555f6ba036f97eb7.gif" alt="KCSC image"> : 균열 유무에 따른 인장강도에 대한 수정계수
 
@@ -333,7 +333,7 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 
 (마) 0.75<img src="../../assets/01af12287f9ae82556a4d0919b97a576a550773f247d2fb62da93bfe4a78413f.gif" alt="KCSC image"> 또는 <img src="../../assets/c3d519f901dba0506b049efc28bf0f4149f1b1be488a2c92b060ec655fff4b7e.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">는 4.2(7)에 따른다.
+여기서, $`\hat{\phi}`$는 4.2(7)에 따른다.
 
 마. 4.3.2(9)에 따라 앵커철근이 사용된 경우, 4.3.2(9)에 제시된 것 이상으로 설계인장강도를 감소시키지 않아도 된다.
 
@@ -521,7 +521,7 @@ $$
 
 (6)묻힘깊이 <img src="../../assets/1e03e4521f8d4288469bd8304a8f0b001e4db1d33deeeeef4cb1e9580b55bc3f.gif" alt="KCSC image">를 갖는 부착식 앵커의 부착강도는 4.3.5를 만족해야한다.
 
-(7)앵커의 강도감소계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">는 다음과 같다.
+(7)앵커의 강도감소계수 $`\hat{\phi}`$는 다음과 같다.
 
 ① 연성강재요소의 강도에 의해 지배되는 앵커
 

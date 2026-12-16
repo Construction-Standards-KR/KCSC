@@ -48,7 +48,7 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 ##### 4.1.1.1 설계일반
 
-(1) 접합부의 설계강도 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">은 이 기준에 따라 산정한다. 다만 저항계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">가 시설물 기준에 별도로 명시된 경우,  해당 시설물 기준의 저항계수를 적용한다.
+(1) 접합부의 설계강도 <img src="../../assets/ee6459949a70c3268711a9d1a6d055600767dfaaab2bd8a6cad3970bb1e69122.gif" alt="KCSC image">은 이 기준에 따라 산정한다. 다만 저항계수 $`\hat{\phi}`$가 시설물 기준에 별도로 명시된 경우,  해당 시설물 기준의 저항계수를 적용한다.
 
 (2) 접합부의 소요강도는 명시된 설계하중에 대한 구조해석에 의해 결정되어야 한다.
 
@@ -434,11 +434,11 @@ $$
 R_n = \mu h_f T_0 N_s \tag{4.1-12}
 $$
 
-①  표준구멍 또는 하중방향에 수직인 단슬롯에 대하여, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 1.00
+①  표준구멍 또는 하중방향에 수직인 단슬롯에 대하여, $`\hat{\phi}`$ = 1.00
 
-②  과대구멍 또는 하중방향에 평행한 단슬롯에 대하여, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 0.85
+②  과대구멍 또는 하중방향에 평행한 단슬롯에 대하여, $`\hat{\phi}`$ = 0.85
 
-③  장슬롯에 대하여, <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 0.70
+③  장슬롯에 대하여, $`\hat{\phi}`$ = 0.70
 
 여기서, <img src="../../assets/2ae27cc77929e8f90435174f7928fab999640bcc0e4390bf3d6aa488f770cece.gif" alt="KCSC image">: 미끄럼계수
 

@@ -529,7 +529,7 @@ Engineering News Record 공식 </td>
 외말뚝의 연직압축저항력-정역학적 해석법과 정재하시험, <img src="../../assets/aefc831f004b38cb6423c903c5421644bfdf4336ce86d99233bf8b909608cc5c.gif" alt="KCSC image"></td>
 <td>
 주면마찰력과 선단지지: 점성토와 혼합토
-  <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> 방법 (Tomlinson, 1987; Skempton, 1951)
+  <code>\alpha</code> 방법 (Tomlinson, 1987; Skempton, 1951)
   <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image"> 방법 (Esrig과 Kirby, 1979; Skempton, 1951)
   <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image"> 방법 (Vijayvergiya와 Focht, 1972; Skempton, 1951)
  정역학적 저항력공식 (한국지반공학회, 2009): 선단부 SPT N 값 50 미만
@@ -579,7 +579,7 @@ CPT 방법 (Schmertmann)
 외말뚝의 인발저항력, <img src="../../assets/856d2fb8fd5c8cdb7b381ab1906c2631233ecd89b9117d497846c560021e7050.gif" alt="KCSC image"><img src="../../assets/57e096d07f627e96a9bd7b9723a54af1f40c49660fa728e3f719e6518f33d7b6.gif" alt="KCSC image"></td>
 <td>
 Nordlund 방법
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> 방법
+<code>\alpha</code> 방법
 <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image"> 방법
 <img src="../../assets/bcf61fc1344e8492cd17b3924f71af2dc1ec361022364879091ef089065ed302.gif" alt="KCSC image"> 방법
 SPT 방법
@@ -646,7 +646,7 @@ CPT 방법
 <td>
 점성토의 주면마찰력</td>
 <td>
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">방법(O'Neill과 Reese, 1999)</td>
+<code>\alpha</code>방법(O'Neill과 Reese, 1999)</td>
 <td>
 0.45</td>
 </tr>
@@ -733,7 +733,7 @@ AASHTO(1996)</td>
 <td>
 점성토</td>
 <td>
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> 방법(O'Neill과 Reese, 1999)</td>
+<code>\alpha</code> 방법(O'Neill과 Reese, 1999)</td>
 <td>
 0.35</td>
 </tr>
@@ -2011,7 +2011,7 @@ $$
 q_R = \phi q_n = \phi q_{ult} \tag{3.2-18}
 $$
 
-여기서 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image"> = 3.1.5에서 규정된 저항계수.
+여기서 $`\hat{\phi}`$ = 3.1.5에서 규정된 저항계수.
 
 <img src="../../assets/722d26b22a79615c24cd23952e745c0dfe9b526cde89590f2cfb32ce60e3251e.gif" alt="KCSC image"> = <img src="../../assets/8bd7583d4c5c6da1b55b53b96e3f300f6a69b27ff48b2494bcba6eec3c915246.gif" alt="KCSC image"> = 공칭지지력(MPa).
 
@@ -2165,7 +2165,7 @@ $$
 
 여기서, <img src="../../assets/75941d1324220e26d9eb2c6aa4fc8b5990c981f9925c8abb78d3344a25c5f143.gif" alt="KCSC image"> = 기초 깊이(mm)
 
-<img src="../../assets/92f118b4aad4c59d962fa8267255293e091effc876516cb11fb3cbdbb960f7db.gif" alt="KCSC image"> = 사질토 또는 자갈의 전체단위중량, 즉 습윤단위중량(kN/m3)
+$`\gamma'`$ = 사질토 또는 자갈의 전체단위중량, 즉 습윤단위중량(kN/m3)
 
 $`B`$  = 기초 폭(mm)
 
@@ -4408,9 +4408,9 @@ $`A_p`$  = 말뚝 선단면적(mm2)
 
 다음 규정된 세 가지 방법 중 하나 또는 그 이상을 선택하여 사용한다.
 
-① <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> 방법
+① $`\alpha`$ 방법
 
-전응력에 근거한 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image"> 방법은 말뚝과 점성토사이의 부착력을 점성토의 비배수 전단강도와 관련지어 사용한다. MPa을 단위로 하는 공칭 단위 주면마찰력은 다음 식과 같다.
+전응력에 근거한 $`\alpha`$ 방법은 말뚝과 점성토사이의 부착력을 점성토의 비배수 전단강도와 관련지어 사용한다. MPa을 단위로 하는 공칭 단위 주면마찰력은 다음 식과 같다.
 
 $$
 q_s = \alpha S_u \tag{3.3-9}
@@ -4418,9 +4418,9 @@ $$
 
 여기서, <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">  = 평균 비배수 전단강도(MPa)
 
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">  = <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">에 곱해지는 부착계수
+$`\alpha`$  = <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">에 곱해지는 부착계수
 
-부착계수 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">는 그림 3.3-2와 같이 비배수강도 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">에 따라 달라진다.
+부착계수 $`\alpha`$는 그림 3.3-2와 같이 비배수강도 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">에 따라 달라진다.
 
 <img src="../../assets/5633299eb0da2bc2221c1e085d83cc336e7a328236057137e3ca78c12a7655e8.gif" alt="KCSC image">
 
@@ -5002,7 +5002,7 @@ $$
 
 (1) 말뚝의 주면마찰력 산정
 
-① 점성토에 설치되어 비배수 재하 상태에 있는 현장타설말뚝의 공칭 단위 주면마찰력은 다음과 같이 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">방법으로 산정하며, 단위는 MPa이다.
+① 점성토에 설치되어 비배수 재하 상태에 있는 현장타설말뚝의 공칭 단위 주면마찰력은 다음과 같이 $`\alpha`$방법으로 산정하며, 단위는 MPa이다.
 
 $$
 q_s = \alpha S_u \tag{3.4-1}
@@ -5020,7 +5020,7 @@ $$
 
 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">    = 평균 비배수전단강도(MPa)
 
-<img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">     = 부착력 계수(무차원값)
+$`\alpha`$     = 부착력 계수(무차원값)
 
 <img src="../../assets/ba92c419fa8331eb12fe6fe316956def4f32ca01cbd0b12be5cce8a11e7433ac.gif" alt="KCSC image">     = 대기압(=0.101MPa)
 
@@ -5436,7 +5436,7 @@ $`D`$   = 말뚝지름(mm)
 
 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">   = 저면 위로 확대선단부 지름의 2배 거리 내 평균 비배수전단강도(MPa)
 
-<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">   = 표 3.1-3에 나타나 있는 강도감소계수
+$`\hat{\phi}`$   = 표 3.1-3에 나타나 있는 강도감소계수
 
 만일 지지층 상부에 팽창성 흙이 있다면 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image">는 저면 바닥으로부터 상향으로 2<img src="../../assets/1bb23b8bc767820305fbbbce35a6c4f28db56313270f5c558eee8e505b450b06.gif" alt="KCSC image"> 또는 지지층에 근입된 말뚝길이 중에서 작은 값에 대한 평균값으로 한다. $`N_u`$값은 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">0.75인 경우 0.0부터 <img src="../../assets/9af307034b45d5ce7db7c69830f65184207c19a1a322a45f6635c512abbc5d15.gif" alt="KCSC image">2.5인 경우 8.0까지 선형적으로 변한다고 가정한다. 여기서, <img src="../../assets/c7f0a4a5a057cda9352b62ca8170687a0a0092768434b9fe6839321c699f5a67.gif" alt="KCSC image">는 지지층의 깊이이다. 지지층의 최상부는 계절에 따라 함수비가 변하는 구역의 바닥면으로 한다.
 
@@ -5584,7 +5584,7 @@ b  : 선로 직각방향에 대한 열차하중의 분포폭(m)
 
 (1) 배면경사가 있는 옹벽의 전체 안정성은 해석 시 한계평형방법을 사용하여 평가하여야 한다. 시공 편의상 임시로 절토하는 경우도 그 경사에 대해 전체 안정성을 평가해야 한다. 연약한 지반 위에 시공하는 교대나 옹벽 등에 대해서는 별도의 조사, 시험 및 해석이 필요하다.
 
-(2) 사면의 전체 안정성에 대한 평가는 사용하중조합-Ⅰ 및 적합한 저항계수에 따라서 기초의 유무와 관계없이 검토하여야 한다. 저항계수 <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">는 더욱 상세한 자료가 없을 경우에는 다음의 값을 사용할 수 있다.
+(2) 사면의 전체 안정성에 대한 평가는 사용하중조합-Ⅰ 및 적합한 저항계수에 따라서 기초의 유무와 관계없이 검토하여야 한다. 저항계수 $`\hat{\phi}`$는 더욱 상세한 자료가 없을 경우에는 다음의 값을 사용할 수 있다.
 
 ① 지반정수들이 분명하고 경사면이 구조요소를 지지하거나 포함하지 않는 곳: 0.75
 
@@ -6068,7 +6068,7 @@ $$
 
 <img src="../../assets/42cc08b47e535fc13bacd84e2058522296f6e44d39573ffb716d9d8d63bc5f67.gif" alt="KCSC image"> = 3.9.6.4(1)의 보강재 점유율
 
-③ <img src="../../assets/5c229ceec0d87802e5d1b2077f55448cfc4e3abe50e06647cb1f35b22bbd765e.gif" alt="KCSC image">과 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">는 사용할 채움재 또는 유사한 흙에 대한 인발 시험으로부터 구하거나, 경험적/이론적으로 결정할 수 있다. 입도균등한 사질토 즉, 균등계수 <img src="../../assets/476754408e842f2d694927f1afc0467d7408a447dcd5f32148ce60af09069edd.gif" alt="KCSC image">인 사질토를 제외한 표준 채움재(AASHTO LRFD 교량건설 시방서, 규정 7.3.6.3)에 대하여 실내시험을 수행하지 못했을 경우, 그림 3.9-8과 표 3.9-1에서 제시된 보수적인 <img src="../../assets/5c229ceec0d87802e5d1b2077f55448cfc4e3abe50e06647cb1f35b22bbd765e.gif" alt="KCSC image">와 <img src="../../assets/b082985bfd236f8ae887711bddc0dd0996440f93e01d37764216ae76c920db25.gif" alt="KCSC image">을 이용할 수 있다. 돌기가 있는 강재 띠에 대해서 벽체 뒤채움의 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 모른다면 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 4로 가정하고 <img src="../../assets/08de4025a420db99130f2f858111ddd15b4b6bffbd59386f6c1507ca9046d819.gif" alt="KCSC image">를 결정한다.
+③ <img src="../../assets/5c229ceec0d87802e5d1b2077f55448cfc4e3abe50e06647cb1f35b22bbd765e.gif" alt="KCSC image">과 $`\alpha`$는 사용할 채움재 또는 유사한 흙에 대한 인발 시험으로부터 구하거나, 경험적/이론적으로 결정할 수 있다. 입도균등한 사질토 즉, 균등계수 <img src="../../assets/476754408e842f2d694927f1afc0467d7408a447dcd5f32148ce60af09069edd.gif" alt="KCSC image">인 사질토를 제외한 표준 채움재(AASHTO LRFD 교량건설 시방서, 규정 7.3.6.3)에 대하여 실내시험을 수행하지 못했을 경우, 그림 3.9-8과 표 3.9-1에서 제시된 보수적인 <img src="../../assets/5c229ceec0d87802e5d1b2077f55448cfc4e3abe50e06647cb1f35b22bbd765e.gif" alt="KCSC image">와 $`\alpha`$을 이용할 수 있다. 돌기가 있는 강재 띠에 대해서 벽체 뒤채움의 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 모른다면 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 4로 가정하고 <img src="../../assets/08de4025a420db99130f2f858111ddd15b4b6bffbd59386f6c1507ca9046d819.gif" alt="KCSC image">를 결정한다.
 
 <table>
 <caption>

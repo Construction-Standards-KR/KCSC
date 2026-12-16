@@ -108,7 +108,7 @@ captured_blocks_sha256: "2b2aa3f55c69d179af9994603fd28ea1ffffcfb7f3981b16cb7baac
 
 쉴드(shield) 장비의 적용규격은 “표 3.1-1”을 참고하여 현장에 필요한 규격을 적용한다.
 
-<table><caption>표 3.1-1  쉴드(shield) 장비의 적용규격</caption><tbody><tr> <td> 구  분 </td> <td> 적용 규격(외부직경) </td> <td> 비  고 </td></tr><tr> <td> 쉴드(shield) 장비 </td> <td> <img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">2,800~<img src="../../assets/18fb05260337831daad2ac9f134a974d23a6913da8c659f534ca6762df5b57b8.gif" alt="KCSC image">8,000mm </td> <td>   </td></tr></tbody></table>
+<table><caption>표 3.1-1  쉴드(shield) 장비의 적용규격</caption><tbody><tr> <td> 구  분 </td> <td> 적용 규격(외부직경) </td> <td> 비  고 </td></tr><tr> <td> 쉴드(shield) 장비 </td> <td> <code>\hat{\phi}</code>2,800~<code>\hat{\phi}</code>8,000mm </td> <td>   </td></tr></tbody></table>
 
 ##### 3.1.1.3 추진설비
 
