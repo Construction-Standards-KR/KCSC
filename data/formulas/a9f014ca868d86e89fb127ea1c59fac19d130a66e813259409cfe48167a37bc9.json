@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{cb} = R_b R_h F_{yc} \\left[ \\Delta - \\left( \\Delta - \\frac{\\Delta - 0.3}{R_h} \\right) \\left( \\frac{\\lambda_f - \\lambda_p}{\\lambda_r - \\lambda_p} \\right) \\right]"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "g = C_{cr} - C_i - (C_s - C_i) \\mathrm{erfc} \\left[ \\frac{d_c}{2 \\sqrt{k_T k_h k_{cr} D_0 \\left[ \\frac{t_0^m}{1-m} (t_c^{1-m} - t_{ex}^{1-m}) + \\left(\\frac{t_0}{t_c}\\right)^m (t-t_c) \\right]}} \\right]"
+}

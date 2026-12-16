@@ -154,7 +154,9 @@ captured_blocks_sha256: "2a973e43acb61a083ee18d0aa899a4f7f6bc71159f365bc1c0467f9
 
 (1) 한계상태방정식은 식 (4.5-1)을 적용한다.
 
-<img src="../../assets/d8f38773f11aa04d820a16618307a39b6d4246c814993fbdf497288ab17f2316.gif" alt="KCSC image"> (4.5-1)
+$$
+g = C_{cr} - C_i - (C_s - C_i) \mathrm{erfc} \left[ \frac{d_c}{2 \sqrt{k_T k_h k_{cr} D_0 \left[ \frac{t_0^m}{1-m} (t_c^{1-m} - t_{ex}^{1-m}) + \left(\frac{t_0}{t_c}\right)^m (t-t_c) \right]}} \right] \tag{4.5-1}
+$$
 
 여기서,
 
@@ -196,7 +198,9 @@ captured_blocks_sha256: "2a973e43acb61a083ee18d0aa899a4f7f6bc71159f365bc1c0467f9
 
 ②확산계수가 일정한 값에 도달하는 시기보다 도장 성능 유지기간이 큰 경우는 아래 식 (4.5-2)를 적용한다.
 
-<img src="../../assets/758961a6492fc8438e3cfbd8ba58c8dfa49ae9573b74809dbec22807d995207f.gif" alt="KCSC image">  (4.5-2)
+$$
+g = C_{cr} - C_i - (C_s - C_i) \mathrm{erfc} \left[ \frac{d_c}{2 \sqrt{k_T k_h k_{cr} D_0 \left(\frac{t_0}{t_c}\right)^m (t-t_s)}} \right] \tag{4.5-2}
+$$
 
 여기서,
 
@@ -204,7 +208,9 @@ captured_blocks_sha256: "2a973e43acb61a083ee18d0aa899a4f7f6bc71159f365bc1c0467f9
 
 (3)기준재령 확산계수는 기왕의 실험데이터를 사용하여 가정하는 것이 좋다. 만약 실험데이터가 부족할 경우 아래 식을 이용하여 가정할 수 있다.
 
-<img src="../../assets/4385ba642c0826e3963f3943d35e5902da03480c4eba36244d394f9b2620e88f.gif" alt="KCSC image">            (4.5-3)
+$$
+D_0 = D_{28, \mathrm{PC}} = 1 \times 10^{(-12.06 \div 2.40 W/B)} \tag{4.5-3}
+$$
 
 <img src="../../assets/34a7a1a6f711cb276ea401dfe4f1cea83dffa8db004b2f69e2d7411917f094b6.gif" alt="KCSC image">        (4.5-4)
 
