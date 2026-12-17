@@ -6617,7 +6617,7 @@ $$
 P_b = \gamma_D g \gamma_s b \times 10^{-9} \tag{3.10-1}
 $$
 
-여기서, <img src="../../assets/a080bb91caf3feda1130e86bbdc6ade98f2bc734a24ed621c8af8ce96403d190.gif" alt="KCSC image"> = 모듈 내부의 설계압력(MPa)
+여기서, $`P_u`$ = 모듈 내부의 설계압력(MPa)
 
 $`a`$ = 중력가속도(m/s2)
 

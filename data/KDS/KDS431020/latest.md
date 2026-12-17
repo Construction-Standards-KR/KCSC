@@ -132,7 +132,7 @@ captured_blocks_sha256: "2d5cb49e74b33149ccd78ece70dc4aa081a02636d1c04975dd42eaa
 
 #### 1.6.5 선팽창 계수
 
-(1) 케이블 재료의 선팽창 계수는 <img src="../../assets/5760eb8d3a7d6b159cfb4e2f7507851539229dc721987f7e685c61221b40d880.gif" alt="KCSC image">를 기준으로 한다.
+(1) 케이블 재료의 선팽창 계수는 $`1.2\times 10^{-5}/^\circ\mathrm{C}`$를 기준으로 한다.
 
 ## 4. 설계
 
