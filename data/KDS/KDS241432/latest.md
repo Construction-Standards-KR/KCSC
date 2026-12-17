@@ -484,7 +484,7 @@ captured_blocks_sha256: "d2b9e010547f2b8c25b9c8c2f6d0becc98875a7c921e598d1cebb0b
 
 ·부분용입 그루브용접 시 용접금속에 대해 :
 
-\- 용접선에 평행한 전단력                           <img src="../../assets/ac3aece90cd225c667b90b1420c9c363c4f733e1b04f1d1aa48be1a6c948de20.gif" alt="KCSC image">    = 0.80
+\- 용접선에 평행한 전단력                           $`\phi_{e2}`$    = 0.80
 
 \- 용접선에 평행한 인장 또는 압축력                 $`\phi`$      = 모재 $`\phi`$
 
@@ -600,7 +600,7 @@ $$
 
 여기서,
 
-$`N`$              =<img src="../../assets/651fa4e9adfcdb417d7ba8b069bc144f7a76ec73c28e1df613bb10a321d7fdb6.gif" alt="KCSC image">
+$`N`$              =$`365(DL)nADTT_{SL}`$
 
 $`DL`$            =설계수명(Design Life),(년)
 
@@ -616,7 +616,7 @@ $`N_{TH}`$           =일정진폭 피로한계값($`(\Delta F)_{TH}`$)에 해�
 
 반복횟수(표 4.2-4)
 
-$`N_{CL}`$            =무한수명공칭피로강도(<img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">)에 해당하는 응력범위
+$`N_{CL}`$            =무한수명공칭피로강도($`(\Delta F)_{CL}`$)에 해당하는 응력범위
 
 반복횟수(표 4.2-5)
 
@@ -624,7 +624,7 @@ $`N_{CL}`$            =무한수명공칭피로강도(<img src="../../assets/6ed
 
 그림 4.2-1  피로강도곡선
 
-③$`N`$이 $`N_{CL}`$을 초과하거나 트럭교통량을 명확히 규정할 수 없는 경우는 표 4.2-5에 주어진 무한수명에 해당하는 공칭 피로강도 <img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">를 적용할 수 있다.
+③$`N`$이 $`N_{CL}`$을 초과하거나 트럭교통량을 명확히 규정할 수 없는 경우는 표 4.2-5에 주어진 무한수명에 해당하는 공칭 피로강도 $`(\Delta F)_{CL}`$를 적용할 수 있다.
 
 ④불연속된 판에 의해 하중을 받고 응력 방향과 수직한 방향으로 필릿용접 또는 부분용입그루브용접 연결된 상세부 모재 및 용접금속에 대한 공칭피로강도는 다음과 같다.
 
@@ -634,11 +634,11 @@ $$
 
 여기서,
 
-<img src="../../assets/dee5f2ecdbd7324bc9242aa950e201f2b8798557da5facad517b899894dc36a8.gif" alt="KCSC image">  = 상세범주 $`c`$에 대한 공칭피로강도(MPa)
+$`(\Delta F)_n^c`$  = 상세범주 $`c`$에 대한 공칭피로강도(MPa)
 
-<img src="../../assets/9cb9aee2eef5e2bcb9daf35f7e8ac270bcf8dd0c8f8909ee71d7bedcb181781a.gif" alt="KCSC image">     = 하중전달판의 두께방향으로의 용접루트 사이간격(mm)
+$`2a`$     = 하중전달판의 두께방향으로의 용접루트 사이간격(mm)
 
-(필릿용접의 경우 (<img src="../../assets/c9dc6f35ddf2551453f9b95d7dfb0cffa0711da151549e85624b8c7603e1dcbb.gif" alt="KCSC image">)는 1.0 임.)
+(필릿용접의 경우 ($`2a/t_p`$)는 1.0 임.)
 
 $`\dot{t}_p`$      = 하중을 받는 판의 두께(mm)
 
@@ -706,17 +706,17 @@ $`w`$      = 하중전달판 두께 방향의 필릿용접의 각장(mm)
 
 (1)재료의 탄성 거동과 분기형 좌굴이론을 근간으로 한 탄성좌굴 해석은 식 (4.5-1)의 고유치 해석을 사용한다.
 
-<img src="../../assets/845ff4969d152529f4d5d743cae3b905cd0f95bd1498756081b3c5fe0aab95ab.gif" alt="KCSC image">$`K`$<img src="../../assets/915f8925898f196047f0958314da73164451cfd3877e005ef6edafb2ce2ab544.gif" alt="KCSC image">                   (4.5-1)
+$`([K_E]+`$$`K`$$`[K_G])\{\phi\}=0`$                   (4.5-1)
 
 여기서,
 
-<img src="../../assets/38ce60ee36dfbd5a9d5fbc875eb84337f5c729f2e45f761081598b2d4e4e0a5e.gif" alt="KCSC image">   = 구조시스템의 탄성 강성행렬
+$`[K_E]`$   = 구조시스템의 탄성 강성행렬
 
-<img src="../../assets/65e645c6d864e787af9b7154784c2f481a7b7f565ca8cf3d4213180b18a5f976.gif" alt="KCSC image">   = 구조시스템의 기하 강성행렬
+$`[K_G]`$   = 구조시스템의 기하 강성행렬
 
 $`K`$      = 구조시스템의 고유치
 
-<img src="../../assets/d85c0f18d95369dbe1d7dab49c4f54fa3bf5e115421ab07a81abb8e211a44a9e.gif" alt="KCSC image">    = 구조시스템의 고유벡터
+$`\{\phi\}`$    = 구조시스템의 고유벡터
 
 개별 부재의 유효좌굴길이는 식 (4.5-2)을 적용하여 산정한다.
 
@@ -738,17 +738,17 @@ $`i`$       = 개별 부재의 약축에 대한 단면2차모멘트
 
 (1)재료의 비탄성 거동과 분기형 좌굴이론을 근간으로 한 비탄성좌굴 해석은 식 (4.5-3)의 고유치 해석을 반복하여 사용한다.
 
-<img src="../../assets/f71a4805c1d3e60fa08128b6269abd744be1722a6a4d19e904524170b4f5aaef.gif" alt="KCSC image">$`K`$<img src="../../assets/915f8925898f196047f0958314da73164451cfd3877e005ef6edafb2ce2ab544.gif" alt="KCSC image">                   (4.5-3)
+$`([K_{E_t}]=`$$`K`$$`[K_G])\{\phi\}=0`$                   (4.5-3)
 
 여기서,
 
-<img src="../../assets/80fb35cb3607482bd65ecbbef3e63ae96a43bd0c1d1bfa6cff8d27d143586ee3.gif" alt="KCSC image">           = 구조시스템의 비탄성 강성행렬
+$`[K_{E_t}]`$           = 구조시스템의 비탄성 강성행렬
 
-<img src="../../assets/65e645c6d864e787af9b7154784c2f481a7b7f565ca8cf3d4213180b18a5f976.gif" alt="KCSC image">           = 구조시스템의 기하 강성행렬
+$`[K_G]`$           = 구조시스템의 기하 강성행렬
 
 $`K`$              = 구조시스템의 고유치
 
-<img src="../../assets/d85c0f18d95369dbe1d7dab49c4f54fa3bf5e115421ab07a81abb8e211a44a9e.gif" alt="KCSC image">            = 구조시스템의 고유벡터
+$`\{\phi\}`$            = 구조시스템의 고유벡터
 
 개별 부재의 유효좌굴길이는 식 (4.5-4)을 적용하여 산정한다.
 
@@ -760,7 +760,7 @@ $$
 
 $`p`$      = 개별 부재의 축방향 압축력
 
-<img src="../../assets/77c96afa4bbdf2c1df88112a070fea42d66dd6e644d328a0a48066628161dab0.gif" alt="KCSC image">     = 개별 부재의 접선탄성계수
+$`E_t`$     = 개별 부재의 접선탄성계수
 
 $`i`$       = 개별 부재의 약축에 대한 단면2차모멘트
 
@@ -772,9 +772,9 @@ $$
 
 여기서,
 
-<img src="../../assets/069c32a743cf9a5ad4e3e70e6a15d8cdbbec6b4d716849e9745b10a4a44c0e5c.gif" alt="KCSC image">   = 개별 부재의 탄성좌굴하중
+$`P_{cr,e}`$   = 개별 부재의 탄성좌굴하중
 
-<img src="../../assets/f4d4b7153b00cf6eb7d8c758d1ff5cb3c45ca56794e594e288f351af4e3ac9d5.gif" alt="KCSC image">    = 개별 부재의 비탄성좌굴하중
+$`P_{cr}`$    = 개별 부재의 비탄성좌굴하중
 
 $`E`$      = 개별 부재의 탄성계수
 
@@ -784,17 +784,17 @@ $`E`$      = 개별 부재의 탄성계수
 
 ①가상축력을 적용한 탄성좌굴 해석법
 
-<img src="../../assets/845ff4969d152529f4d5d743cae3b905cd0f95bd1498756081b3c5fe0aab95ab.gif" alt="KCSC image"><img src="../../assets/70b65a4e2a126f19fc23b2ad9b600037b0a79d6873058dce5405461bff584e5d.gif" alt="KCSC image"><img src="../../assets/03efbda026c8d1793871e9e8971b144588477711e2647b55c848bda2dcc60211.gif" alt="KCSC image">                  (4.5-6)
+$`([K_E]+`$$`\bar{K}`$$`[\bar{K}_G])\{\bar{\phi}\}=\{0\}`$                  (4.5-6)
 
 여기서,
 
-<img src="../../assets/07e850790c4e2004971e16f89f610a4ff23c7949f722148b547824e859a77fd8.gif" alt="KCSC image">  = 구조시스템의 탄성 강성행렬
+$`[K_E]`$  = 구조시스템의 탄성 강성행렬
 
-<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  = 가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
+$`[\bar{K}_G]`$  = 가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 $`\Delta P`$를 더한) 구조시스템의 기하 강성행렬
 
-<img src="../../assets/70b65a4e2a126f19fc23b2ad9b600037b0a79d6873058dce5405461bff584e5d.gif" alt="KCSC image">       = 가상축력이 반영된 구조시스템의 고유치
+$`\bar{K}`$       = 가상축력이 반영된 구조시스템의 고유치
 
-<img src="../../assets/bde85fe4b3f27e67b760462ab05d0e3d135dd2e19bd2c9464a9894a51bad63f6.gif" alt="KCSC image">     = 가상축력이 반영된 구조시스템의 고유벡터
+$`\{\bar{\phi}\}`$     = 가상축력이 반영된 구조시스템의 고유벡터
 
 개별 부재의 유효좌굴길이는 식 (4.5-7)을 적용하여 산정한다.
 
@@ -804,7 +804,7 @@ $$
 
 여기서,
 
-<img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image"> = 가상축력법에서 얻어진 개별 부재의 최종 가상축력
+$`\Delta P`$ = 가상축력법에서 얻어진 개별 부재의 최종 가상축력
 
 ②가상축력을 적용한 비탄성좌굴 해석법
 
@@ -814,13 +814,13 @@ $$
 
 여기서,
 
-<img src="../../assets/e22f7581625548ecbfd6a5c54ed314a00e1d65a4829a8486d395fecac1c09969.gif" alt="KCSC image"> =비탄성좌굴 해석에서 수렴된 비탄성 강성행렬
+$`[K_{E_t}^{conv}]`$ =비탄성좌굴 해석에서 수렴된 비탄성 강성행렬
 
-<img src="../../assets/338b19a4174b5c3e10cdebf47dbeb71e115930bfac2ebda5e976be9ee27a27a0.gif" alt="KCSC image">  =가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 <img src="../../assets/d351c3db67d565ac75eb0a7e830c0ce1b8e2e3e3b22964a7a9596fb087f3ec1f.gif" alt="KCSC image">를 더한) 구조시스템의 기하 강성행렬
+$`[\bar{K}_G]`$  =가상축력이 반영된(즉, 개별 부재의 축방향 압축력 $`p`$에 가상축력 $`\Delta P`$를 더한) 구조시스템의 기하 강성행렬
 
-<img src="../../assets/70b65a4e2a126f19fc23b2ad9b600037b0a79d6873058dce5405461bff584e5d.gif" alt="KCSC image">     = 가상축력이 반영된 구조시스템의 고유치
+$`\bar{K}`$     = 가상축력이 반영된 구조시스템의 고유치
 
-<img src="../../assets/bde85fe4b3f27e67b760462ab05d0e3d135dd2e19bd2c9464a9894a51bad63f6.gif" alt="KCSC image">    = 가상축력이 반영된 구조시스템의 고유벡터
+$`\{\bar{\phi}\}`$    = 가상축력이 반영된 구조시스템의 고유벡터
 
 개별 부재의 유효좌굴길이는 식 (4.5-9)을 적용하여 산정한다.
 
@@ -1226,7 +1226,7 @@ $$
 
 $`\phi_f`$     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
 
-<img src="../../assets/1cdf28f4b0c9b58021d54ab08adb966fc737c376b7c9fe1d6af678c2692cb6ea.gif" alt="KCSC image">     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
+$`f_{bu}`$     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
 
 $`F_{nc}`$    = 이 기준 4.7.7.2(2)에 규정된 압축플랜지의 공칭 휨저항강도(MPa)
 
@@ -1250,9 +1250,9 @@ $$
 
 여기서,
 
-<img src="../../assets/8beecf26d06d32c8906097df397f80bb8df79026cd242ccb126285dc76d9189a.gif" alt="KCSC image">    = 이 기준 4.7.7.2(2)에 규정된 인장플랜지의 공칭 휨저항강도(MPa)
+$`F_{nt}`$    = 이 기준 4.7.7.2(2)에 규정된 인장플랜지의 공칭 휨저항강도(MPa)
 
-동바리공법을 사용한 경우, 강도한계상태에서의 콘크리트바닥판의 최대 종방향 압축응력은 <img src="../../assets/596e0f7fbe616585184d16fd59f83a68eada806c83976e419271276c28d5b840.gif" alt="KCSC image">을 초과해서는 안 된다.
+동바리공법을 사용한 경우, 강도한계상태에서의 콘크리트바닥판의 최대 종방향 압축응력은 $`0.6f_{ci}`$을 초과해서는 안 된다.
 
 (2)공칭 휨저항강도
 
@@ -1292,7 +1292,7 @@ $$
 
 여기서,
 
-<img src="../../assets/0de1c08032dcf6598445e8893c1e94e7a5d3d355206aa8e352ad7f6d6fb90076.gif" alt="KCSC image">     = 박스거더단면의 폐합단면적(mm2)
+$`A_0`$     = 박스거더단면의 폐합단면적(mm2)
 
 $`T`$      = 설계하중에 의한 내부 토크(N·mm)
 
@@ -1336,7 +1336,7 @@ $$
 
 $`\phi_f`$     = 이 기준 4.1.4.2에 규정된 휨에 대한 강도저항계수
 
-<img src="../../assets/1cdf28f4b0c9b58021d54ab08adb966fc737c376b7c9fe1d6af678c2692cb6ea.gif" alt="KCSC image">     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
+$`f_{bu}`$     = 플랜지 횡방향 휨이나 종방향 뒴을 고려하지 않은 플랜지 종방향 응력(MPa)
 
 $`F_{nc}`$    = 이 기준 4.7.8.2(2) ~ (3)에 규정된 압축플랜지의 공칭 휨저항강도(MPa)
 
@@ -1364,7 +1364,7 @@ $$
 
 여기서,
 
-<img src="../../assets/8beecf26d06d32c8906097df397f80bb8df79026cd242ccb126285dc76d9189a.gif" alt="KCSC image">= 이 기준 4.7.8.3에 규정된 인장플랜지의 공칭 휨저항강도(MPa)
+$`F_{nt}`$= 이 기준 4.7.8.3에 규정된 인장플랜지의 공칭 휨저항강도(MPa)
 
 ##### 4.7.8.2 압축플랜지의 휨저항강도
 
@@ -1380,41 +1380,41 @@ $$
 F_{nc} = F_{cb} \sqrt{1 - \left( \frac{f_v}{\phi_v F_{cv}} \right)^2} \tag{4.7-15}
 $$
 
-여기서, <img src="../../assets/3490cf77c0f906c561e0af52ec5d5ba2e53940771096e27a58992086c7841c5f.gif" alt="KCSC image">는 플랜지의 공칭압축좌굴강도로 다음과 같이 구한다.
+여기서, $`F_{cb}`$는 플랜지의 공칭압축좌굴강도로 다음과 같이 구한다.
 
-① <img src="../../assets/3d7fa7446a2fbf0696e68b8ee6656d0d4d7accbc2fa77f16ce70e21ecb3d82db.gif" alt="KCSC image"> 인 경우 :
+① $`\lambda_f \le \lambda_p`$ 인 경우 :
 
 $$
 F_{cb} = R_b R_h F_{yc} \Delta \tag{4.7-16a}
 $$
 
-② <img src="../../assets/3eab18f8e0d533f5e3c87057cb1b4d728db50729fba001cb239f97935aaa41c6.gif" alt="KCSC image"> 인 경우 :
+② $`\lambda_p < \lambda_f < \lambda_r`$ 인 경우 :
 
 $$
 F_{cb} = R_b R_h F_{yc} \left[ \Delta - \left( \Delta - \frac{\Delta - 0.3}{R_h} \right) \left( \frac{\lambda_f - \lambda_p}{\lambda_r - \lambda_p} \right) \right] \tag{4.7-16b}
 $$
 
-③ <img src="../../assets/b46eb19b0885ffef92ce0c687eb699df3df3c0fda106dc0690d7fc765348c437.gif" alt="KCSC image">인 경우 :
+③ $`\lambda_f > \lambda_r`$인 경우 :
 
 $$
 F_{cb} = \frac{0.9 E R_b k}{\lambda_f^2} \tag{4.7-16c}
 $$
 
-<img src="../../assets/1d518cf1734b95fe619cc6dba8538a380253af6f113f2786526cb1475d0943d0.gif" alt="KCSC image">는 전단만이 작용할 때 플랜지의 공칭전단좌굴강도로 다음과 같이 구한다.
+$`F_{cv}`$는 전단만이 작용할 때 플랜지의 공칭전단좌굴강도로 다음과 같이 구한다.
 
-④ <img src="../../assets/5ff7785daed700d9e6b237a1ede0f05ce4f59c5336a08efc06c2b601d8649adc.gif" alt="KCSC image"> 인 경우 :
+④ $`\lambda_f \le 1.12 \sqrt{\frac{E k_s}{F_{yc}}}`$ 인 경우 :
 
 $$
 F_{cv} = 0.58 F_{yc} \tag{4.7-17a}
 $$
 
-⑤ <img src="../../assets/daac3ed483a5b629e17bbe9ff988c6cb136f0e86491ea5fb0942dbc008c73877.gif" alt="KCSC image"> 인 경우 :
+⑤ $`1.12 \sqrt{\frac{E k_s}{F_{yc}}} < \lambda_f \le 1.40 \sqrt{\frac{E k_s}{F_{yc}}}`$ 인 경우 :
 
 $$
 F_{cv} = \frac{0.65 \sqrt{F_{yc} E k_s}}{\lambda_f} \tag{4.7-17b}
 $$
 
-⑥ <img src="../../assets/e8a3f22551743dd6d9d071fbcfca6723d9097e510da15ed4eb74ad3ed60dd347.gif" alt="KCSC image"> 인 경우 :
+⑥ $`\lambda_f > 1.40 \sqrt{\frac{E k_s}{F_{yc}}}`$ 인 경우 :
 
 $$
 F_{cv} = \frac{0.9 E k_s}{\lambda_f^2} \tag{4.7-17c}
@@ -1422,7 +1422,7 @@ $$
 
 여기서,
 
-<img src="../../assets/6039542c8cd3ad2ff140a8cf1fb3d7a2198d0dab4e10446104eb475cc58b65a1.gif" alt="KCSC image"> = 압축플랜지의 세장비
+$`\lambda_f`$ = 압축플랜지의 세장비
 
 $$
 = \frac{b_{fc}}{t_{fc}} \tag{4.7-18a}
@@ -1468,7 +1468,7 @@ $`\phi_v`$     = 전단에 대한 강도저항계수
 
 <img src="../../assets/51d71bb395a466735763ba6ab653bfb6a203f1b0c3cb5b5be93f23f07cd23bbf.gif" alt="KCSC image">     = 웨브 사이의 압축플랜지 폭(m)
 
-<img src="../../assets/0de1c08032dcf6598445e8893c1e94e7a5d3d355206aa8e352ad7f6d6fb90076.gif" alt="KCSC image">     = 박스거더단면의 폐합단면적(mm2)
+$`A_0`$     = 박스거더단면의 폐합단면적(mm2)
 
 $`R_b`$     = 4.6.1.10에 규정된 웨브 하중저감계수
 
