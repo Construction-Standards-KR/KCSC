@@ -1682,7 +1682,7 @@ $$
 
 여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">           (4.2-67)
 
-<img src="../../assets/4e36e95c779f8858f99709a91cf27055f1fc493fcff84dae969d9fece98dd7c5.gif" alt="KCSC image"> : 휨축에 대한 지강관의 소성단면계수 (<img src="../../assets/f5a01ef9aae4e5baf348bbd6e6882f819433a4edfe8ff4df02e1f4b48d6784d3.gif" alt="KCSC image">)
+<img src="../../assets/4e36e95c779f8858f99709a91cf27055f1fc493fcff84dae969d9fece98dd7c5.gif" alt="KCSC image"> : 휨축에 대한 지강관의 소성단면계수 ($`\text{mm}^2`$)
 
 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 

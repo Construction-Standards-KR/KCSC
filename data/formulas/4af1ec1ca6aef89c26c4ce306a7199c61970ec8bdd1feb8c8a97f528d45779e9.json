@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\alpha=\\begin{cases}-1&: 2\\text{종 시멘트}\\\\0&: 1\\text{종, 5종 시멘트}\\\\1&: 3\\text{종 시멘트}\\end{cases}"
+}

@@ -514,7 +514,7 @@ $$
 
 여기서, <img src="../../assets/66d20fd49ec668bdd2b67ded1a7368f3fd7c8a7395e2bd5db0e7c75a0ac1564d.gif" alt="KCSC image"> : 강판의 공칭전단강도 (mm)
 
-<img src="../../assets/106f63992b717e15f0517ac6b540b88d73f2a1415c80cc45738ccce9cc79ec5d.gif" alt="KCSC image"> : 보강된 강판의 수평단면적 (mm2)
+$`A_{sp}`$ : 보강된 강판의 수평단면적 (mm2)
 
 $`F_y`$ : 강판의 항복강도 (MPa)
 
