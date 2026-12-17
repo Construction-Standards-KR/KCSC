@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "W_r = (2\\pi n_L)^2 \\sin \\left( \\frac{\\pi x}{L} \\right) \\frac{M}{L} \\frac{0.26 V_r^*}{0.75 S_C^{1.1} + 0.36 V_r^*} A"
+}

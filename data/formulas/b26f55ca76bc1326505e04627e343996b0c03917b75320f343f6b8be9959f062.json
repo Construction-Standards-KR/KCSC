@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_W = \\frac{1}{w_2 \\sqrt{2\\pi}} \\exp \\left\\{ -0.5 \\left[ \\frac{\\ln (n_m^* / w_3) + 0.5 w_2^2}{w_2} \\right]^2 \\right\\}"
+}

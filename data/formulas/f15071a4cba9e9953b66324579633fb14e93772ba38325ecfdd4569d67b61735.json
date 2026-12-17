@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_V = \\frac{1}{\\nu_2 \\sqrt{2\\pi}} \\exp \\left\\{ -0.5 \\left[ \\frac{\\ln (n_s^* / \\nu_3) + 0.5 \\nu_2^2}{\\nu_2} \\right]^2 \\right\\}"
+}
