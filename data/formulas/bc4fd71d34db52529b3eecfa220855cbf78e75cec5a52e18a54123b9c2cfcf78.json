@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "1.0 \\le 1 + 0.4(L/L_m)^{0.7}(1 + M_1/M_2)^{0.7} \\le 1.3"
+}

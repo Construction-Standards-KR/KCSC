@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_v = \\frac{0.9}{\\sin 2\\varphi} \\left[ \\frac{1}{(L/h)^2 \\cos^2 \\varphi} + C_1 (L/h)^2 \\cos^2 \\varphi + C_2 (1 + 2 \\sin^2 \\varphi) \\right]"
+}

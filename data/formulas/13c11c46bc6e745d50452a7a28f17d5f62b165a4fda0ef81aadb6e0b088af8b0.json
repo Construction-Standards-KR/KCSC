@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L_{crd} = \\left\\{ \\frac{4\\pi^4 h_o(1 - \\mu^2)}{t^3} \\left[ I_{xf}(x_{of} - h_{xf})^2 + C_{wf} - \\frac{I_{xyf}^2}{I_{yf}}(x_{of} - h_{xf})^2 \\right] + \\frac{\\pi^4 h_o^4}{720} \\right\\}^{1/4}"
+}

@@ -6942,7 +6942,7 @@ $`L`$ : 좌굴 축에 대한 비지지길이
 
 $`A_g`$ : 부재의 총단면적
 
-<img src="../../assets/18ba142c32a767df017cf82fb4694ce39646742bad2e1409614109a2973e7e9a.gif" alt="KCSC image"> : 4.13-2에 정의된 좌굴 축에 대한 가중 평균 단면2차모멘트
+$`I_{avg}`$ : 4.13-2에 정의된 좌굴 축에 대한 가중 평균 단면2차모멘트
 
 <table><caption>표 4.13-2 부재 길이의 중간정도 위치에 구멍이 대칭으로 분포한 경우 가중된 평균 단면 물성치</caption><tbody><tr> <td> 평균 특성 </td> <td> 공식 </td></tr><tr> <td> 단면적 </td> <td> <code>A_{avg} = \frac{A_g L_g + A_{net} L_{net}}{L}</code> </td></tr><tr> <td> 좌굴 축에 대한 단면2차모멘트 </td> <td> <code>I_{avg} = \frac{I_g L_g + I_{net} L_{net}}{L}</code> </td></tr><tr> <td> 비틀림상수 </td> <td> <code>J_{avg} = \frac{J_g L_g + J_{net} L_{net}}{L}</code> </td></tr><tr> <td> <code>\mathcal{X}</code>축 방향에서 도심으로부터 전단 중심까지의 거리 </td> <td> <code>x_{o,avg} = \frac{x_{o,g} L_g + x_{o,net} L_{net}}{L}</code> </td></tr><tr> <td> <code>\mu</code>축 방향에서 중심으로부터 전단 중심까지의 거리 </td> <td> <code>y_{o,avg} = \frac{y_{o,g} L_g + y_{o,net} L_{net}}{L}</code> </td></tr><tr> <td> 전단 중심에 대한 극관성반경 </td> <td> <code>r_{o,avg} = \sqrt{x_{o,avg}^2 + y_{o,avg}^2 + \frac{I_{x,avg} + I_{y,avg}}{A_{avg}}}</code> </td></tr><tr> <td colspan="2">  주 1) 변수 정의 <code>A_g</code>, <code>A_{n, e\pm}</code> : 총단면적, 순단면적 <code>L_2</code> : 구멍이 없는 부분의 길이 <code>L_{n, e\pm}</code> : 구멍의 길이, 또는 순 단면 길이 <code>L</code> : 좌굴 축에 대한 비지지길이     = <code>L_2 + L_{n, e\pm}</code> <code>I_2</code>, <code>I_{n, e\pm}</code> : 좌굴 축에 대한 총단면의 단면2차모멘트, 좌굴 축에 대한 순단면의 단면2차모멘트 <code>J_2</code>, <code>J_{n, e\pm}</code> : 총단면의 비틀림상수, 순단면의 비틀림상수 <code>x_{0,2}</code>, <code>x_{0, n, e\pm}</code> : <code>\mathcal{X}</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mathcal{X}</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <code>y_{0,2}</code>, <code>y_{0, n, e\pm}</code> : <code>\mu</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mu</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <code>\tau_{0,2}</code>, <code>r_{0, n, e\pm}</code> : 총단면의 전단중심에 대한 극관성반경, 순단면의 전단중심에 대한 극관성반경 </td></tr></tbody></table>
 
@@ -6960,13 +6960,13 @@ $$
 \sigma_t = \frac{1}{A_g r_{o,avg}^2} \left[ G J_{avg} + \frac{\pi^2 E C_{w,net}}{(K_t L_t)^2} \right] \tag{4.13-21}
 $$
 
-여기서, <img src="../../assets/998a557652df610ad7109fae3cd6f028dc9c37a738f7b5814845b4f1a7cadab3.gif" alt="KCSC image"> : 구멍에서의 단면 두께를 0으로 가정한 순 와핑상수
+여기서, $`C_{w, net}`$ : 구멍에서의 단면 두께를 0으로 가정한 순 와핑상수
 
 $$
 \beta = 1 - \left( \frac{x_{o,avg}}{r_{o,avg}} \right)^2 \tag{4.13-22}
 $$
 
-변수 $`A_g`$, <img src="../../assets/44bdcaa8fb71454abc70c19926bf8e410a9eb2a717eb4e89b6d2bb599175f8bc.gif" alt="KCSC image">, <img src="../../assets/516e849705a9e63d3374c8cff0568a8a5f373728ed78e4e444b59d2942691c26.gif" alt="KCSC image">, <img src="../../assets/ce3f616218902550ed2b209c51d5298c35c72656c42b44d57bb2b117a2b148c5.gif" alt="KCSC image">, <img src="../../assets/4a13d7e30926ae9a7199d0e060901a26a07f810254def7c7ca601f0f3ad2263e.gif" alt="KCSC image">는 4.13-2에 정의된 구멍이 있는 가중 평균 단면 특성이며 4.3과 4.5는 4.13.3.1(1)에 정의된다.
+변수 $`A_g`$, $`I_{x, avg}`$, $`J_{avg}`$, $`r_{o, avg}`$, $`x_{o, avg}`$는 4.13-2에 정의된 구멍이 있는 가중 평균 단면 특성이며 4.3과 4.5는 4.13.3.1(1)에 정의된다.
 
 ③ 구멍이 있는 점 대칭 단면
 
@@ -6976,7 +6976,7 @@ $$
 
 비대칭 단면을 포함한 모든 단면의 경우 전체 좌굴 응력인 $`F_{cse}`$는 구멍을 가진 부재에 대해 다음 3차 방정식의 가장 작은 값의 근으로 결정한다.
 
-<img src="../../assets/d28b8069eeb5b511a1a7a7bedfce2dfed5faf6ac00b8d719c9202780e8efd7ed.gif" alt="KCSC image">
+$`(F_{cre} - \sigma_{ex})(F_{cre} - \sigma_{ey})(F_{cre} - \sigma_t) - F_{cre}^2(F_{cre} - \sigma_{ey})\left(\frac{x_{o, avg}}{r_{o, avg}}\right)^2 - F_{cre}^2(F_{cre} - \sigma_{ex})\left(\frac{y_{o, avg}}{r_{o, avg}}\right)^2 = 0`$
 
 (4.13-23)
 
@@ -7002,15 +7002,15 @@ $`L_x`$, $`L_y`$ : $`x`$축에 대한 휨을 받는 부재의 비지지길이, $
 
 $`L_z`$ : 비틀림에 대한 부재의 비지지길이
 
-<img src="../../assets/516e849705a9e63d3374c8cff0568a8a5f373728ed78e4e444b59d2942691c26.gif" alt="KCSC image"> : 표 4.13-2에 정의된 가중평균 비틀림 상수
+$`J_{avg}`$ : 표 4.13-2에 정의된 가중평균 비틀림 상수
 
-<img src="../../assets/13f1e8b23f6f9b23e95ff0648c00f59cd80ea0827a3ca33c52c6521b4ced9f54.gif" alt="KCSC image"> : 구멍에서의 단면 두께를 0으로 가정한 순 와핑상수
+$`C_{w, net}`$ : 구멍에서의 단면 두께를 0으로 가정한 순 와핑상수
 
-변수 <img src="../../assets/44bdcaa8fb71454abc70c19926bf8e410a9eb2a717eb4e89b6d2bb599175f8bc.gif" alt="KCSC image">, <img src="../../assets/031f2669b29a76983a28c9ef5eb3c72464aefa6417cab2134c33e77303f582c3.gif" alt="KCSC image">, <img src="../../assets/7639c9ff9647e1c9424ec57394b95f4e4637644d15775361c2b8b2f1ce0c3ad3.gif" alt="KCSC image">, <img src="../../assets/0c252992cccb0f63c721ae1eef737285f760d938d14699907c81d0a2a1401409.gif" alt="KCSC image"> 와 <img src="../../assets/8c7b8cebf9e4b8207eb0e01ca4ab1abacdabb6c8d4d555368f594eb8de99a05e.gif" alt="KCSC image">는 표 4.13-2에 정의되어 있고, 4.3와 4.5는 4.13.3.1(1)에 정의되어 있다.
+변수 $`I_{x, avg}`$, $`I_{y, avg}`$, $`x_{o, avg}`$, $`y_{o, avg}`$ 와 $`r_{o, avg}`$는 표 4.13-2에 정의되어 있고, 4.3와 4.5는 4.13.3.1(1)에 정의되어 있다.
 
 (2) 구멍이 있는 부재의 국부좌굴($`F_{csl}`$, $`P_{csl}`$)
 
-구멍이 있는 부재의 국부좌굴은 4.13.3.1(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비보강인 요소와 구멍이 없는 별도의 요소로 계산 한다. 구멍 위치에서 비보강인 요소의 경우, 좌굴응력은 순단면을 고려하기 위해 <img src="../../assets/c0c9bd7de5de973ec336669b3c3f4e141045a3151ff515206e40e8f4786f8963.gif" alt="KCSC image"> 비율을 곱하여 수정한다.
+구멍이 있는 부재의 국부좌굴은 4.13.3.1(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비보강인 요소와 구멍이 없는 별도의 요소로 계산 한다. 구멍 위치에서 비보강인 요소의 경우, 좌굴응력은 순단면을 고려하기 위해 $`A = t / A_g`$ 비율을 곱하여 수정한다.
 
 (3) 구멍이 있는 부재의 단면형상변형좌굴($`F_{csd}`$, $`P_{csd}`$)
 
@@ -7026,15 +7026,15 @@ $`L_h`$ : 구멍의 길이
 
 $`L_{\sigma d}`$ : 총 단면을 갖는 부재의 반파장 단면형상변형좌굴, 수치적으로 결정하거나 (식. 4.13-16)을 사용한다.
 
-4.13.3.1(3)의 기하학적 기준을 충족하고 웨브를 따라 정형화된 구멍을 갖는 부재의 경우, 단면형상변형좌굴 강도는 4.13.3.1(3)에 따라 결정하고, 식 2.3.1.3-4, 2.3.1.3-6 및 2.3.1.3-7에서의 두께 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 다음과 같이 수정된 두께 <img src="../../assets/43e64fc1ca08a6b962b4561e0e408dacedde76c1e84b49e936dca413553cf3bb.gif" alt="KCSC image">로 대체한다.
+4.13.3.1(3)의 기하학적 기준을 충족하고 웨브를 따라 정형화된 구멍을 갖는 부재의 경우, 단면형상변형좌굴 강도는 4.13.3.1(3)에 따라 결정하고, 식 2.3.1.3-4, 2.3.1.3-6 및 2.3.1.3-7에서의 두께 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 다음과 같이 수정된 두께 $`t_g`$로 대체한다.
 
 $$
 t_r = t \left( \frac{A_{web\ net}}{A_{web\ gross}} \right)^{1/3} \tag{4.13-28}
 $$
 
-여기서, <img src="../../assets/1b4c881fd0ee158e01ed3fbbeef49e9668c1dedbcced2c4ab6e475d7105e82a7.gif" alt="KCSC image"> : 구멍면적을 제외한 부재 길이방향의 웨브 표면적
+여기서, $`A_{web,net}`$ : 구멍면적을 제외한 부재 길이방향의 웨브 표면적
 
-<img src="../../assets/2a77643ceee03fb0250582ec12df085418d7203a731058703a9f8a684640263e.gif" alt="KCSC image"> : 부재길이 방향의 웨브 표면적
+$`A_{web\ gross}`$ : 부재길이 방향의 웨브 표면적
 
 ##### 4.13.3.3 휨을 받는 부재
 
@@ -7080,15 +7080,15 @@ $$
 M_{crd} = S_f F_{crd} \tag{4.13-31}
 $$
 
-여기서, <img src="../../assets/ebd9dbe74b5b14e598f84f28ecd55e59d6fc1dc74bae26bc4593134904c5e059.gif" alt="KCSC image">                            (4.13-32)
+여기서, $`F_{crd} = \beta \frac{k_{\phi fe} + k_{\phi we} + k_{\phi}}{\tilde{k}_{\phi fg} + \tilde{k}_{\phi wg}}`$                            (4.13-32)
 
 여기서, <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image"> : 모멘트 구배를 고려하기 위한 값으로 보수적으로는 1.0으로 취할 수 있다.
 
-= <img src="../../assets/bc4fd71d34db52529b3eecfa220855cbf78e75cec5a52e18a54123b9c2cfcf78.gif" alt="KCSC image">      (4.13-33)
+= $`1.0 \le 1 + 0.4(L/L_m)^{0.7}(1 + M_1/M_2)^{0.7} \le 1.3`$      (4.13-33)
 
 여기서, $`L`$ : $`L_{\sigma d}`$와 $`L_m`$의 최소값
 
-여기서, <img src="../../assets/13c11c46bc6e745d50452a7a28f17d5f62b165a4fda0ef81aadb6e0b088af8b0.gif" alt="KCSC image">
+여기서, $`L_{crd} = \left\{ \frac{4\pi^4 h_o(1 - \mu^2)}{t^3} \left[ I_{xf}(x_{of} - h_{xf})^2 + C_{wf} - \frac{I_{xyf}^2}{I_{yf}}(x_{of} - h_{xf})^2 \right] + \frac{\pi^4 h_o^4}{720} \right\}^{1/4}`$
 
 (4.13-34)
 
@@ -7106,11 +7106,11 @@ $`\tilde{k}_{\phi f e}`$ : 플랜지/웨브 접합부에서 플랜지에 의해 
 
 $`\tilde{k}_{\phi w e}`$ : 플랜지/웨브접합부에서 웨브로부터 요구하는 기하학적 회전강성,
 
-=<img src="../../assets/bb502ffbf42bfaa7ec0c82941d558574e29d1d1d37064f4c99460474c3b8a9df.gif" alt="KCSC image">
+=$`\frac{h_o t \pi^2}{13440} \left[ \frac{[45360(1 - \xi_{web}) + 62160]\left(\frac{L}{h_o}\right)^2 + 448\pi^2 + \left(\frac{h_o}{L}\right)^2[53 + 3(1 - \xi_{web})]\pi^4}{\pi^4 + 28\pi^2\left(\frac{L}{h_o}\right)^2 + 420\left(\frac{L}{h_o}\right)^4} \right]`$
 
 (4.13-35)
 
-여기서, <img src="../../assets/97670a4e4401eb1060b02c788945df7a79f3506a0e42aa9e049daf5f4731d93d.gif" alt="KCSC image"> = <img src="../../assets/8040e96a2f3f84eaeb12f6c3fa4a4d9a2f5a1ff50dcd0328a72ae05281b4d2bd.gif" alt="KCSC image">는 웨브의 응력 구배이고, <img src="../../assets/bf8f4a91c5ed212d0a728df5bead3d3d390b653215e8079d9ddee47fa5fcba9d.gif" alt="KCSC image">과 <img src="../../assets/6dab8dfbc77876ad492f91b5323a6f020c121a0a4b05af2c688222b83dd9d1a8.gif" alt="KCSC image">는 웨브의 반대쪽 끝에서의 응력이다. <img src="../../assets/590b3f74e69bbb9be864180e3b618d46b43833490337bc6ec8796aebca5a0bbd.gif" alt="KCSC image"> 압축, 압축은 양수, 인장은 음수 그리고 응력은 전단면을 근거로 계산한다. (예: 순수 대칭 휨, <img src="../../assets/e016e6a42af615ee03a516330a1c96c9f7e29a283c376b5a53aa5fe413dcc3cd.gif" alt="KCSC image">, <img src="../../assets/8957fa6acc64c9d126b521d7abb62990f1da1608a682069734479f5f1e282d34.gif" alt="KCSC image">)
+여기서, $`\xi_{web}`$ = $`(f_1 - f_2) / f_1`$는 웨브의 응력 구배이고, $`f_1`$과 $`f_2`$는 웨브의 반대쪽 끝에서의 응력이다. $`f_1 > f_2`$ 압축, 압축은 양수, 인장은 음수 그리고 응력은 전단면을 근거로 계산한다. (예: 순수 대칭 휨, $`f_1 = -f_2`$, $`\bar{\varepsilon}_{web} = 2`$)
 
 다른 모든 변수는 4.13.3.2(3)에 정의되어 있다.
 
@@ -7164,7 +7164,7 @@ $$
 
 (2) 구멍이 있는 부재의 국부좌굴 ($`F_{csl}`$, $`M_{crl}`$)
 
-구멍이 있는 부재의 국부좌굴은 4.13.3.2(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비지지 요소와 구멍이 없는 별도의 요소로 계산한다. 구멍 위치에서의 비지지 요소의 경우, 순단면을 고려하기 위해 좌굴응력에 <img src="../../assets/c28c6ac7c0071344ce292429e6a4b133835a2c6ef4e66e723021a6e448c6a84f.gif" alt="KCSC image"> 비율을 곱하여 좌굴응력을 수정한다.
+구멍이 있는 부재의 국부좌굴은 4.13.3.2(2)에 따라 계산한다. 모든 요소에 대해 $`F_{csl}`$을 결정할 때, 구멍이 있는 요소는 구멍 위치에서 비지지 요소와 구멍이 없는 별도의 요소로 계산한다. 구멍 위치에서의 비지지 요소의 경우, 순단면을 고려하기 위해 좌굴응력에 $`S_{fnet} / S_f`$ 비율을 곱하여 좌굴응력을 수정한다.
 
 (3) 구멍이 있는 부재의 단면형상변형좌굴 ($`F_{csd}`$, $`M_{csd}`$)
 
@@ -7188,9 +7188,9 @@ $$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 웨브의 두께
 
-<img src="../../assets/2c74218bc17efbe5f46a8c9f61f8dc3772a9c90433ecd791dd4c88845dd94968.gif" alt="KCSC image"> : 부재길이에 따른 구멍 면적을 제외한 웨브의 표면 단면적
+$`A_{web net}`$ : 부재길이에 따른 구멍 면적을 제외한 웨브의 표면 단면적
 
-<img src="../../assets/fb4350b63e0d9a72efdc0b114e6c8e5e0a55256de922b348427c182a4e18fda2.gif" alt="KCSC image"> : 부재길이에 따른 웨브의 표면 단면적
+$`A_{web gross}`$ : 부재길이에 따른 웨브의 표면 단면적
 
 ##### 4.13.3.5 전단좌굴강도 ($`V_{cr}`$)
 
@@ -7214,17 +7214,17 @@ $`\hbar`$ : 웨브의 면을 따라 측정되는 웨브의 면 부분의 깊이
 
 $`k_u`$ : 전단좌굴계수 4.5.2.3에 따라 계산되거나, 단일 웨브 및 일연지지 압축 플랜지가 있는 열린 단면에 대해 스티프너가 단순 또는 복합 끝단스티프너인 웨브의 한쪽으로 연장되는 전단좌굴계수는 다음과 같이 계산할 수 있다.
 
-<img src="../../assets/2ec2aca94b22aa989bf1762822fc2d67316f5d0a7c1f297b71487af14a3dbf35.gif" alt="KCSC image">
+$`k_v = \frac{0.9}{\sin 2\varphi} \left[ \frac{1}{(L/h)^2 \cos^2 \varphi} + C_1 (L/h)^2 \cos^2 \varphi + C_2 (1 + 2 \sin^2 \varphi) \right]`$
 
 (4.13-43)
 
-여기서, <img src="../../assets/7b9fb25044b2c474eda488137e00d9edd600696a99970b711cc634e0aa204271.gif" alt="KCSC image"> = arccos<img src="../../assets/e4ee90f59a231f3433b16506f0c62214ccdd9f8275b73d765860d572c3e1382f.gif" alt="KCSC image">                    (4.13-44)
+여기서, $`\varphi`$ = arccos$`(\sqrt{C_3 + \sqrt{C_3^2 + C_4}})`$                    (4.13-44)
 
-<img src="../../assets/68860d5bc6db591b86e64fc11af787724a3a05085f4a669c36eb8e31c2dd1102.gif" alt="KCSC image">
+$`C_1 = \frac{5.143\varepsilon^2 + 64.58\varepsilon + 108.6}{\varepsilon^2 + 20.57\varepsilon + 108.6}`$
 
-<img src="../../assets/9a1ed1c4a66a81e462c95c259ec5582df3be7033cc52cc3541b95c56f99b6ef8.gif" alt="KCSC image">
+$`C_2 = \frac{2.472\varepsilon^2 + 41.14\varepsilon + 217.2}{\varepsilon^2 + 20.57\varepsilon + 108.6}`$
 
-<img src="../../assets/365b488e72226c3248be5e1d0a87a4a9eb5ad7670f4a0ff3ea8e844baaa4eb78.gif" alt="KCSC image">
+$`C_3 = \frac{1.5 C_2 - \frac{2}{(L/h)^2}}{4 C_2 + C_1 (L/h)^2}`$
 
 <img src="../../assets/4ae9529e385592eb989a61c3d675b68be142b51bb7bafbadbb4532b11e675a3e.gif" alt="KCSC image">
 
