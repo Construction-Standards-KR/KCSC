@@ -288,7 +288,7 @@ $$
 E_n \geqq \frac{\text{객석통로의 직선부분거리}(m)}{4} - 1 \tag{4.6-1}
 $$
 
-여기서, <img src="../../assets/8daa3f75d1ec904477bb895cdd30c5686e21f8b944aa9aac589e77fcb23d06f4.gif" alt="KCSC image"> : 설치수량 (개)
+여기서, $`E_r`$ : 설치수량 (개)
 
 ### 4.7 비상조명등
 

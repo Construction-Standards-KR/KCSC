@@ -220,7 +220,7 @@ captured_blocks_sha256: "f5a65b2c1574cd70db9b2c8cef7597ca6e624e2373add8b55d56db6
 
 <img src="../../assets/7cc0c190b5d5ec58017d1f7513009199a6a12b156965c2ea14fa6429a7dd7c3e.gif" alt="KCSC image">
 
-그림 4.2-3 피뢰시스템 등급별 각 접지극의 최소길이 <img src="../../assets/f720aabe750cec6ab752a250eb8a1db821ac7f41793e47909f40803309b05387.gif" alt="KCSC image">
+그림 4.2-3 피뢰시스템 등급별 각 접지극의 최소길이 $`i_1`$
 
 (4) 접지극시스템의 접지저항이 10 Ω 이하인 경우는, (2)와 (3)에도 불구하고 최소 길이 이하로 할 수 있다.
 
