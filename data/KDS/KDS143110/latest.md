@@ -1164,7 +1164,7 @@ $`b_j`$ : 플랜지의 폭(mm)
 
 ###### 4.3.2.1.1.7 각형강관
 
-이 조항은 강축 또는 약축 휨을 받는 조밀 또는 비조밀단면 웨브 및 조밀, 비조밀 또는 세장판 단면플랜지를 갖는 직사각형, 정사각형 및 2축대칭 각형강관에 적용한다. 공칭휨강도 <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image">은 항복강도(소성모멘트), 플랜지 국부좌굴강도 및 웨브 국부좌굴강도의 한계상태 중 최솟값으로 한다.
+이 조항은 강축 또는 약축 휨을 받는 조밀 또는 비조밀단면 웨브 및 조밀, 비조밀 또는 세장판 단면플랜지를 갖는 직사각형, 정사각형 및 2축대칭 각형강관에 적용한다. 공칭휨강도 $`M_n`$은 항복강도(소성모멘트), 플랜지 국부좌굴강도 및 웨브 국부좌굴강도의 한계상태 중 최솟값으로 한다.
 
 (1) 항복강도
 
@@ -2488,7 +2488,7 @@ $$
 
 <img src="../../assets/1bc74ec5518e43b70f5be2135493d459e8f8c695baa41d62b92152c1d3b5280c.gif" alt="KCSC image"> : 4.3.3.1.1.6에 규정된 플랜지 횡방향 휨응력 (MPa)
 
-<img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 4.3.3.1.7.1(2)에 규정된 공칭휨강도 (N·mm)
+$`M_n`$ : 4.3.3.1.7.1(2)에 규정된 공칭휨강도 (N·mm)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 4.3.3.1.1.6에 규정된 단면의 주축에 대한 휨모멘트 (N·mm)
 
@@ -2824,7 +2824,7 @@ $$
 
 여기서, <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항계수
 
-<img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image">  : 4.3.3.1.9.2 및 4.3.3.1.9.3에 규정된 공칭전단강도 (N)
+$`V_n`$  : 4.3.3.1.9.2 및 4.3.3.1.9.3에 규정된 공칭전단강도 (N)
 
 <img src="../../assets/c1d2d658fe4741d21c953aae6a468a896e8d79774473be3eea5a797fb3f38080.gif" alt="KCSC image"> : 설계하중에 의한 웨브의 전단력 (N)
 
@@ -2856,7 +2856,7 @@ $$
 
 <img src="../../assets/a5e17b48e126b0dc629c7a0af81a0a6a58d74fbe6bd2096873fe927030a06ee5.gif" alt="KCSC image"> : 전단좌굴강도 (N)
 
-<img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> : 공칭전단강도 (N)
+$`V_n`$ : 공칭전단강도 (N)
 
 <img src="../../assets/cac8734cbb8db57f84989e0af0571bfec5f2cbda1961c7c9fdbcdf34b1c7e28d.gif" alt="KCSC image"> : 소성전단력 (N)
 
@@ -3344,7 +3344,7 @@ $$
 I_t \ge I_{t2} \tag{4.3-228}
 $$
 
-여기서, <img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> : 4.3.3.1.9.3에 규정된 전단좌굴강도와 사인장강도의 조합공칭강도로 산정한 인접 웨브 패널의 공칭전단강도 중 작은 값 (N)
+여기서, $`V_n`$ : 4.3.3.1.9.3에 규정된 전단좌굴강도와 사인장강도의 조합공칭강도로 산정한 인접 웨브 패널의 공칭전단강도 중 작은 값 (N)
 
 다. 수평보강재가 있는 경우, 수직보강재는 또한 다음 조건을 만족해야 한다.
 
@@ -3782,7 +3782,7 @@ $$
 
 여기서,  $`\phi_f`$: 휨에 대한 강도저항계수
 
-<img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 4.3.3.2.7.1(2)에 규정된 단면의 공칭휨강도 (N·mm)
+$`M_n`$ : 4.3.3.2.7.1(2)에 규정된 단면의 공칭휨강도 (N·mm)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 계수하중에 의한 단면의 주축에 대한 휨모멘트 (N·mm)
 
@@ -4150,7 +4150,7 @@ $$
 M_r = \phi_f M_n \tag{4.3-286}
 $$
 
-여기서, <img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> : 4.3.3.3.2.2 및 4.3.3.3.2.3에 규정된 비합성 및 합성부재에 대한 공칭휨강도(N·mm)
+여기서, $`M_n`$ : 4.3.3.3.2.2 및 4.3.3.3.2.3에 규정된 비합성 및 합성부재에 대한 공칭휨강도(N·mm)
 
 $`\phi_f`$ : 강도한계상태에서 휨에 대한 강도저항계수
 
@@ -4166,7 +4166,7 @@ $$
 V_r = \phi_v V_n \tag{4.3-287}
 $$
 
-여기서, <img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> : 비합성부재 및 합성부재의 웨브에 대한 4.3.3.1.9.2 및 4.3.3.3.3에 규정된 공칭전단
+여기서, $`V_n`$ : 비합성부재 및 합성부재의 웨브에 대한 4.3.3.1.9.2 및 4.3.3.3.3에 규정된 공칭전단
 
 강도(N)
 
@@ -5362,7 +5362,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/f347af8ef22416fbe24b2a8e98ed086192131acf156458d097073ab30f875120.gif" alt="KCSC image">
 
-<img src="../../assets/fc9c1c11677bbd5f00b81b5d34ad460e79427d917f606b9998abadc010a3a02e.gif" alt="KCSC image"> : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_D`$ : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
 <img src="../../assets/11f8ae2f5e01c17c1bc06e34152be80a4290a4d296404937504b130d623366a5.gif" alt="KCSC image">
 
@@ -5476,7 +5476,7 @@ $$
 
 여기서,  <img src="../../assets/2d7eb0f9e6d68d6fae1911e3053298c67f17a309d436f4b62f64b2911caf7975.gif" alt="KCSC image"> : 정점부 휨모멘트 분배계수 (<img src="../../assets/71cc03cbb58013981b60dc48959432da69c571a6fc2e580035c3a3f0b8c05bc2.gif" alt="KCSC image"> )
 
-<img src="../../assets/fc9c1c11677bbd5f00b81b5d34ad460e79427d917f606b9998abadc010a3a02e.gif" alt="KCSC image"> : 정점부와 어깨부의 고정하중 및 휨모멘트의 합 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> )
+$`M_D`$ : 정점부와 어깨부의 고정하중 및 휨모멘트의 합 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> )
 
 <img src="../../assets/b6b8a00913f7e7908ef4c3adca6f8bcbe3bc45500d0649081a11f3043a2f6dc8.gif" alt="KCSC image">
 

@@ -566,7 +566,7 @@ $$
 V_n = 0.166 A_{mv} \sqrt{f_m'} \tag{4.2-15}
 $$
 
-여기서, <img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image"> ：공칭전단강도(N)
+여기서, $`V_n`$ ：공칭전단강도(N)
 
 <img src="../../assets/91e39c655c65df68d2c00570d0f298b2af6e1f1c0cc0132feb1899c3d212b8b5.gif" alt="KCSC image">：벽두께와 전단력이 작용하는 방향의 단면의 길이를 경계로 하는 조적단면의 순면적(mm2)
 
@@ -596,7 +596,7 @@ $$
 
 <img src="../../assets/d8c2c31d8ac62b11baf839009070c7511b27bd703ff1dd5a4e0cb707566ba42a.gif" alt="KCSC image">：조적조의 공칭균열모멘트(N·mm)
 
-<img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image"> ：공칭모멘트(N·mm)
+$`M_n`$ ：공칭모멘트(N·mm)
 
 <img src="../../assets/d5d609e107353dce269c7bbef2d190af53f738f9b390246a6c6ca78db39bbf1d.gif" alt="KCSC image"> ：패널중간높이에서 $`\underline{p}`$-<img src="../../assets/ed97e5e07ac3d030213c8d07788da7fa93b8a103870faef2796a1333ec9c3335.gif" alt="KCSC image"> 효과를 고려한 사용모멘트(N·mm)
 

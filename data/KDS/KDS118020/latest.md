@@ -147,13 +147,13 @@ $$
 FS_{slide} = \frac{S_R}{S_D} \geqq FS \tag{4.3-1}
 $$
 
-여기서, <img src="../../assets/1a69f42f65bc1d7e57b41b2bae86c822c9616a4edc2a8de7ef7ce75a65738d6d.gif" alt="KCSC image">：활동에 대한 안전율
+여기서, $`FS_{slide}`$：활동에 대한 안전율
 
-<img src="../../assets/86385e23eb99514e17d89cb98558497d23fea7c8ccf78549994d9915266c274a.gif" alt="KCSC image">：기초지반의 수평저항력
+$`S_R`$：기초지반의 수평저항력
 
-<img src="../../assets/54e39189996dd4d4156a7722573830156daf85f140edec5a336c5ec8b524f26e.gif" alt="KCSC image">：옹벽에 가해지는 수평하중
+$`S_D`$：옹벽에 가해지는 수평하중
 
-<img src="../../assets/822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif" alt="KCSC image">：설계안전율
+$`FS`$：설계안전율
 
 #### 4.3.2 전도에 대한 안정성
 
@@ -163,13 +163,13 @@ $$
 FS_{over} = \frac{M_R}{M_D} \geqq FS \tag{4.3-2}
 $$
 
-여기서, <img src="../../assets/5adbb7bbb454541e6c07f8284c3af024e088b413dd370ae8ec26c18e349ee529.gif" alt="KCSC image">：전도에 대한 안전율
+여기서, $`FS_{over}`$：전도에 대한 안전율
 
-<img src="../../assets/ac0aa69cfaada80c281f2a55d6b1e62526a62360dc94a66d5612a15e6fc57281.gif" alt="KCSC image">：옹벽의 자중에 의한 저항모멘트
+$`M_R`$：옹벽의 자중에 의한 저항모멘트
 
-<img src="../../assets/fc9c1c11677bbd5f00b81b5d34ad460e79427d917f606b9998abadc010a3a02e.gif" alt="KCSC image">：파괴쐐기에 의한 활동모멘트
+$`M_D`$：파괴쐐기에 의한 활동모멘트
 
-<img src="../../assets/822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif" alt="KCSC image">：설계안전율
+$`FS`$：설계안전율
 
 #### 4.3.3 지지력에 대한 안정성
 
@@ -179,13 +179,13 @@ $$
 FS_{bear} = \frac{q_u}{q_{max}} \geqq FS \tag{4.3-3}
 $$
 
-여기서, <img src="../../assets/59388dc9083b0bc5f68553ca655af033eaabd263fbb8868262a991f4951a7c8b.gif" alt="KCSC image">：지지력에 대한 안전율
+여기서, $`FS_{bear}`$：지지력에 대한 안전율
 
-<img src="../../assets/4774a96ab59edc86f7756adb77e2a95ed8e99854fdd39b99f56f4908856ca634.gif" alt="KCSC image">：지반의 극한지지력
+$`q_u`$：지반의 극한지지력
 
-<img src="../../assets/ed99b918ff80af836a3d77c9d69055da976391bf8a5d58bbf986913461471731.gif" alt="KCSC image">：최대 지반반력
+$`q_{max}`$：최대 지반반력
 
-<img src="../../assets/822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif" alt="KCSC image">：설계안전율
+$`FS`$：설계안전율
 
 ### 4.4 내적안정해석(기대기옹벽자체의 안정해석)
 
@@ -195,13 +195,13 @@ $$
 FS_{shear} = \frac{V_n}{S_D} \geqq FS \tag{4.4-1}
 $$
 
-여기서, <img src="../../assets/f8d0396f997021dc87754c5a1d281ab09a227ee5e8796885f3ca8d1f7126018d.gif" alt="KCSC image">：전단파괴에 대한 안전율
+여기서, $`FS_{shear}`$：전단파괴에 대한 안전율
 
-<img src="../../assets/f9c9817e67dbc9200f5e2676c70aa3574572f1d8923b890aa142ee39a260a0d0.gif" alt="KCSC image">：벽체의 전단저항력 (계단식 옹벽의 경우 수평저항력)
+$`V_n`$：벽체의 전단저항력 (계단식 옹벽의 경우 수평저항력)
 
-<img src="../../assets/54e39189996dd4d4156a7722573830156daf85f140edec5a336c5ec8b524f26e.gif" alt="KCSC image">：벽체에 발생하는 최대 전단력
+$`S_D`$：벽체에 발생하는 최대 전단력
 
-<img src="../../assets/822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif" alt="KCSC image">：설계안전율
+$`FS`$：설계안전율
 
 (2) 모멘트에 대한 안정해석은 벽체에 작용하는 하중에 의해 벽체내부에 발생하는 최대모멘트가 벽체의 저항모멘트보다 작은지 검토한다.
 
@@ -209,13 +209,13 @@ $$
 FS_{moment} = \frac{M_n}{M_D} \geqq FS \tag{4.4-2}
 $$
 
-여기서, <img src="../../assets/a12fa84ad1dc08d486f723bfb309c1169b8900dd9a1421729c52751ea5cfe031.gif" alt="KCSC image">：모멘트에 대한 안전율
+여기서, $`FS_{moment}`$：모멘트에 대한 안전율
 
-<img src="../../assets/87c244de8cbf5c8e27112b1e7c1b0f2788bbddcc97edd0c3b1fccce152315feb.gif" alt="KCSC image">：벽체의 저항모멘트
+$`M_n`$：벽체의 저항모멘트
 
-<img src="../../assets/fc9c1c11677bbd5f00b81b5d34ad460e79427d917f606b9998abadc010a3a02e.gif" alt="KCSC image">：벽체에 발생하는 최대 모멘트
+$`M_D`$：벽체에 발생하는 최대 모멘트
 
-<img src="../../assets/822b8e0f4f97f0e286dc822f42854676ddf86fb99ddb508203fbd643cf23e7e1.gif" alt="KCSC image">：설계안전율
+$`FS`$：설계안전율
 
 ### 4.5 기대기옹벽의 배수시설
 

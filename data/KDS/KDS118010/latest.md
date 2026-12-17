@@ -190,19 +190,19 @@ captured_blocks_sha256: "7a37a73fdd3a9f0e8556dfdf6a51ed498324f5246b4c1aebfa0eb0d
 
 ⑦ 보강재와 흙과의 결속력은 경계면의 마찰저항 또는 지지저항에 의하여 결정되므로 보강재는 효과적으로 결속력을 얻을 수 있는 형상이어야 한다.
 
-(3) 보강재의 장기설계인장강도(<img src="../../assets/fa5d0528735d42090237638825c637366b7b082c0633df175237604e6318ef46.gif" alt="KCSC image">)는 장기인장강도(<img src="../../assets/9ebbfdecbc7dcf8d15b43955f49c9e8e2f71dbd9e80e0ae216b1c9a13ebfa5d7.gif" alt="KCSC image">)에 안전율을 적용하여 계산하며, 보강재 종류에 따른 안전율은 표 3.1-1과 같다.
+(3) 보강재의 장기설계인장강도($`T_a`$)는 장기인장강도($`T_i`$)에 안전율을 적용하여 계산하며, 보강재 종류에 따른 안전율은 표 3.1-1과 같다.
 
 $$
 T_a = \frac{T_l}{F_s} \cdot R_c \tag{3.1-1}
 $$
 
-여기서, <img src="../../assets/a22b82a7cbc40ac29cc6fe605b264380d417b6a5af11b686fb815a0eecf83691.gif" alt="KCSC image">     : 보강재의 장기설계인장강도(kN/m)
+여기서, $`T_a`$     : 보강재의 장기설계인장강도(kN/m)
 
-<img src="../../assets/8954ca5228d7a1d671325dd1d52f521900076438794a8a6960b2bcc679ca0c99.gif" alt="KCSC image">     : 보강재의 장기인장강도(kN/m)
+$`T_i`$     : 보강재의 장기인장강도(kN/m)
 
-<img src="../../assets/1a99cc1404d94c84fb5d7e28b18854b6ccd26aaaba60f7857a5bc7418ff3389c.gif" alt="KCSC image">     : 포설면적비(<img src="../../assets/b9521f2765730aee62f40e63ad04ca830bed8c4662a2b4579f6b74291b9cbc7f.gif" alt="KCSC image">, 전체 면적에 포설되는 경우는 1)
+$`R_c`$     : 포설면적비($`= b/S_h`$, 전체 면적에 포설되는 경우는 1)
 
-<img src="../../assets/4c393d04a85992082ad5dfe80c189970acea8c057e4ad978e48ae9c10c08c85b.gif" alt="KCSC image">     : 보강재 종류에 따른 안전율(표 3.1-1 참조)
+$`F_s`$     : 보강재 종류에 따른 안전율(표 3.1-1 참조)
 
 <table>
 <caption>
@@ -258,7 +258,7 @@ $$
 T_l = \frac{f_y A_c}{b} \tag{3.1-2}
 $$
 
-여기서, <img src="../../assets/8954ca5228d7a1d671325dd1d52f521900076438794a8a6960b2bcc679ca0c99.gif" alt="KCSC image">      : 보강재의 장기인장강도(kN/m)
+여기서, $`T_i`$      : 보강재의 장기인장강도(kN/m)
 
 <img src="../../assets/f84588f1f04c06b0b448875fbc715d142e4b4151d43d203241ed36eb09b3a21b.gif" alt="KCSC image">     : 장기부식두께를 고려한 보강재의 단면적(m2)
 
@@ -274,7 +274,7 @@ $$
 T_l = \frac{T_{ult}}{RF} \tag{3.1-3}
 $$
 
-여기서, <img src="../../assets/8954ca5228d7a1d671325dd1d52f521900076438794a8a6960b2bcc679ca0c99.gif" alt="KCSC image">     : 보강재의 장기인장강도(kN/m)
+여기서, $`T_i`$     : 보강재의 장기인장강도(kN/m)
 
 <img src="../../assets/3f48979078dbb24f90424c137e64e28867f5d7431113a041c365cb9060134d1d.gif" alt="KCSC image">    : 지오신세틱스 보강재의 극한인장강도 (kN/m)
 
@@ -681,7 +681,7 @@ H/5</td>
 
 (3) 가상파괴면에서 각각의 보강재에 작용하는 최대인장력(<img src="../../assets/b5d6bb0e895b19f7afae1a1ac35f6bcc09413cda0e42e6af9bfe752bf7f5a478.gif" alt="KCSC image">)은 각 보강재 위치에서 작용하는 수평토압과 보강재의 수직설치 간격을 고려하여 계산한다.
 
-(4) 층별 보강재의 장기설계인장강도(<img src="../../assets/a22b82a7cbc40ac29cc6fe605b264380d417b6a5af11b686fb815a0eecf83691.gif" alt="KCSC image">)와 안전율을 고려한 인발저항력(<img src="../../assets/82c1aeee5f8fa887e4e8aa0def1f6747900d46d1cf9d2573b3dee9b490774773.gif" alt="KCSC image">)이 각각의 보강재 위치에서 구한 최대인장력($`T_{max}`$)보다 커야 한다.
+(4) 층별 보강재의 장기설계인장강도($`T_a`$)와 안전율을 고려한 인발저항력(<img src="../../assets/82c1aeee5f8fa887e4e8aa0def1f6747900d46d1cf9d2573b3dee9b490774773.gif" alt="KCSC image">)이 각각의 보강재 위치에서 구한 최대인장력($`T_{max}`$)보다 커야 한다.
 
 (5) 내적활동에 대한 안정성
 
