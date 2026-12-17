@@ -490,7 +490,7 @@ $`M_n`$은 동바리의 영향을 고려하여 항복한계상태에 대해 탄�
 
 여기서, $`\hbar`$ :  웨브의 높이(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브의 두께(mm)
+$`t_w`$ : 웨브의 두께(mm)
 
 (3) 부모멘트에 대한 휨강도
 
@@ -726,7 +726,7 @@ $$
 
 여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지두께(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 웨브두께(mm)
+$`t_w`$ : ㄷ형강 전단연결재의 웨브두께(mm)
 
 <img src="../../assets/a4317d13e421c9b9752cc30f9e02dc6d7ecda73a58613dfd9997670b8c3b309c.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 길이(mm)
 
@@ -848,7 +848,7 @@ $$
 
 여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지 두께 (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 웨브 두께 (mm)
+$`t_w`$ : ㄷ형강 전단연결재의 웨브 두께 (mm)
 
 <img src="../../assets/a4317d13e421c9b9752cc30f9e02dc6d7ecda73a58613dfd9997670b8c3b309c.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 길이 (mm)
 

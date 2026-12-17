@@ -125,11 +125,11 @@ q_0 = C_w \cdot (t_w - 0) + q_l + C_i \cdot (0 - t_b) \tag{4.2-1}
 $$
 
 여기서 $`q_0`$ : 제빙부하\[$`kJ/kg`$\]
-$`C_w`$: 물의 비열 \[<img src="../../assets/29c882fa32f82098f13a3f2b797a3581529dd4c8041d066430b41a87702096de.gif" alt="KCSC image">\]
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 원료수의 초기온도 \[K\]
-<img src="../../assets/4e49e051907b676106ba642ff1529d482b96d2ae1e5b73d9a5751f916bc93cb7.gif" alt="KCSC image">: 물의 동결잠열 \[$`kJ/kg`$\]
-<img src="../../assets/a75c0242eaeddde9f4f45fec2b6f2ec98ac0da8a84fc4762e6f74e1f964567bf.gif" alt="KCSC image">: 얼음의 비열 \[<img src="../../assets/29c882fa32f82098f13a3f2b797a3581529dd4c8041d066430b41a87702096de.gif" alt="KCSC image">\]
-<img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image"> : 브라인의  온도 \[K\]
+$`C_w`$: 물의 비열 \[$`kJ/kg^\circ C`$\]
+$`t_w`$ : 원료수의 초기온도 \[K\]
+$`q`$: 물의 동결잠열 \[$`kJ/kg`$\]
+$`C_f`$: 얼음의 비열 \[$`kJ/kg^\circ C`$\]
+$`t_o`$ : 브라인의  온도 \[K\]
 
 ② 외부에서 제빙장치로 침입하는 부하는 제빙조를 통해 침입하는 부하, 빙관의 뚜껑을 통한 열의 침입, 복사에 의한 손실, 브라인 교반기나 원료수의 교반에 의한 열손실이 등이 있다. 이에 대한 상세한 계산이 어려울 경우 장치의 규모와 구조를 고려하여 일반적으로 물을 동결시키는 제빙부하의 10∼30% 범위에서 결정한다.
 
@@ -146,9 +146,9 @@ T = C \frac{b^2}{(-t_b)} \tag{4.2-2}
 $$
 
 여기서 $`T`$ : 원료수 결빙시간 \[$`\hbar`$\]
-$`c`$: 결빙계수 \[<img src="../../assets/70a8a22b52f4e54d5143803635b38c82ca8a6e7720ca87033eae143b37f8bf06.gif" alt="KCSC image">\]
-$`b`$ : 얼음 두께 \[<img src="../../assets/d93a6c0ea0b50e62de34d1959b0fcb385600ac7014e93da7da0079abc56825b3.gif" alt="KCSC image">\]
-<img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image">: 브라인 온도 \[K\]
+$`c`$: 결빙계수 \[$`hK/cm^2`$\]
+$`b`$ : 얼음 두께 \[$`cm`$\]
+$`t_o`$: 브라인 온도 \[K\]
 
 결빙계수(C)는 브라인 유속 및 브라인에 넣는 빙관의 침지 깊이에 따라 다르며 일반적으로 0.53∼0.60의 범위에 있다. 설계 시 표준값으로 0.53을 적용할 수 있다.
 
@@ -162,7 +162,7 @@ $$
 
 여기서 $`N`$ : 1일 생산 제빙 1ton당의 설비 빙관수
 $`T`$: 결빙시간 \[$`\hbar`$\]
-$`W'`$ : 빙관 중량 \[<img src="../../assets/16a7ce81350d9f16c2ce3a574f6b68deab1357d8e37a82e482263b6e3a9e0925.gif" alt="KCSC image">\]
+$`W'`$ : 빙관 중량 \[$`kg`$\]
 
 #### 4.2.2 빙관
 

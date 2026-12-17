@@ -934,7 +934,7 @@ $$
 
 <img src="../../assets/84740bb3f5261bc35a7be2454f1d424e128b6f0ea60da45b30fa3fe2a7331337.gif" alt="KCSC image"> : 압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 모살 또는 코너반경을 제외한 거리의 2배 값; 조립단면의 경우 중립축으로부터 파스너선 사이의 거리  또는 용접한 경우에는 플랜지의 내측면 거리의 2배 값(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브두께(mm)
+$`t_w`$ : 웨브두께(mm)
 
 <img src="../../assets/6cab258e34b593659a5c50db6022353a08e81932e34fcc2740d23b945bdf0468.gif" alt="KCSC image"> :  표 4.3-2의 조밀단면 웨브의 한계 폭두께비
 
@@ -1106,7 +1106,7 @@ $$
 
 $`\hbar`$ : 압연강재의 경우 모살 또는 코너반경을 제외한 플랜지 간 순거리, 조립단면의 경우           파스너선 사이의 거리 또는 용접한 경우에는 플랜지 간 순거리 (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브두께(mm)
+$`t_w`$ : 웨브두께(mm)
 
 (4) 인장플랜지 항복강도
 
@@ -1214,7 +1214,7 @@ $$
 
 여기서, $`\hbar`$ : 웨브의 폭(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브의 두께(mm)
+$`t_w`$ : 웨브의 두께(mm)
 
 <img src="../../assets/918ef900107ea925b752dc23f6341d4fcf1703c6ebdc4a70d64eea3c43b69c40.gif" alt="KCSC image"> : 강축에 대한 탄성단면계수(mm3)
 
@@ -1588,7 +1588,7 @@ $$
 
 $`\hbar`$ : 웨브의 높이(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브의 두께(mm)
+$`t_w`$ : 웨브의 두께(mm)
 
 보강재가 없는 보는 <img src="../../assets/18dd9f838a7b966128c94c2a816c4a3633c1a840654a1f3b3aa7f2b49ea24f05.gif" alt="KCSC image">의 값이 260을 초과해서는 안 되며, 웨브의 면적은 압축플랜지면적의 10배를 초과할 수 없다.
 
@@ -1666,7 +1666,7 @@ $$
 C_v = \frac{1.51 E k_v}{(h / t_w)^2 F_y} \tag{4.3-88}
 $$
 
-여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 부재 전체춤(깊이) $`d`$와 웨브의 두께 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">의 곱(mm2)
+여기서, <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 부재 전체춤(깊이) $`d`$와 웨브의 두께 $`t_w`$의 곱(mm2)
 
 $`\hbar`$ : 압연형강의 경우, 플랜지 간 순거리에서 필릿 또는 코너반경을 뺸거리 (mm),
 
@@ -3230,7 +3230,7 @@ $$
 
 여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지두께 (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 웨브두께 (mm)
+$`t_w`$ : ㄷ형강 전단연결재의 웨브두께 (mm)
 
 $`L_c`$ : ㄷ형강 전단연결재의 길이 (mm)
 
@@ -4324,7 +4324,7 @@ $$
 
 $`D`$ : 강재의 웨브높이(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 강재의 웨브두께(mm)
+$`t_w`$ : 강재의 웨브두께(mm)
 
 <img src="../../assets/2912468d45b51471f64a7efd27140001dd46e764b86e52604f742b2f552317fe.gif" alt="KCSC image">  : 사인장균열에 대한 전단철근의 단면적(mm2)
 
@@ -4346,7 +4346,7 @@ $$
 
 여기서, $`D`$ : 강관의 웨브높이(mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 강관의 두께(mm)
+$`t_w`$ : 강관의 두께(mm)
 
 (2) 원형강관
 
@@ -4824,7 +4824,7 @@ $`E`$ : 강재의 탄성계수 (N/mm2)
 
 $`C_b`$ : 4.3의 모멘트 분포에 따른 보정계수
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 보 웨브의 두께 (mm)
+$`t_w`$ : 보 웨브의 두께 (mm)
 
 $`\dot{t}_s`$ : 웨브 보강재의 두께 (mm)
 

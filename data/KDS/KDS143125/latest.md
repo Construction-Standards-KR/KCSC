@@ -700,7 +700,7 @@ $$
 
 $`N`$ : 집중하중이 작용하는 폭 (다만 $`k`$보다 작지 않을 것) (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 웨브두께 (mm)
+$`t_w`$ : 웨브두께 (mm)
 
 $`d`$ : 부재의 전체깊이 (mm)
 
@@ -782,7 +782,7 @@ $`i`$      : 하중점에서 각 플랜지의 횡방향 비지지길이 (mm)
 
 <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image">     : 플랜지 두께 (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">     : 웨브 두께 (mm)
+$`t_w`$     : 웨브 두께 (mm)
 
 ##### 4.1.10.5 웨브 압축좌굴강도
 
@@ -850,7 +850,7 @@ $`F_y`$     : 기둥 웨브의 명시된 최소 항복강도 (MPa)
 
 <img src="../../assets/da0bfd23e292fce69b1402b501d0a0109a063bec1fa6e793017edbfa2a668021.gif" alt="KCSC image">     : 기둥 플랜지의 두께 (mm)
 
-<img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image">     : 기둥 웨브의 두께 (mm)
+$`t_w`$     : 기둥 웨브의 두께 (mm)
 
 (3) 필요한 경우 2중 플레이트 또는 한 쌍의 대각보강재를 강접합경계 내에 설치해야 한다.
 
