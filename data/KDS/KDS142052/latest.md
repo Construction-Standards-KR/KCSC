@@ -22,7 +22,7 @@ captured_blocks_sha256: "c9b2a2204dccc8b3a515302f7dd60d5721b4baf2fcc46c2d750b7cf
 
 (2) 철근 및 용접철망의 이음에 대해서도 이 기준의 규정을 적용하여야 한다.
 
-(3) 이 기준에서 사용하는 <img src="../../assets/577f10a3dbcd9b2e4683df47c00eed05068219df6e39fa3de84793db377d2f7f.gif" alt="KCSC image">값은 8.4MPa을 초과할 수 없다.
+(3) 이 기준에서 사용하는 $`\sqrt{f_{ck}}`$값은 8.4MPa을 초과할 수 없다.
 
 (4) 이 기준의 철근 상세 관련 요구 조건과 더불어 KDS 14 20 50(4.7)의 구조 일체성 요구 조건을 만족하여야 한다.
 

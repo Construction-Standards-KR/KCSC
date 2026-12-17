@@ -502,7 +502,7 @@ q : 단위폭당의 유입량 (이 때는 월류량), ⊿v : v1 ー v2, g : 중�
 
 여기서, <img src="../../assets/c0307e6a872906950cf4754508b9d815c635d2edfe3e919df4f7dd50cf5e95c4.gif" alt="KCSC image"> : 종거 (원점은 방사류부 기점으로 한다), <img src="../../assets/eaa8fa6b246d3159d2ad427ef66a9459cc09c6df216adc8fee65639178ccb7bc.gif" alt="KCSC image"> : 횡거,
 
-<img src="../../assets/4664a5bf30e91eff07f09bd00720eb126cadaebd44070ebaef44666a1675044e.gif" alt="KCSC image"> : 방사류로 기점의 속도수두, <img src="../../assets/03ddd191e8f4d7db3480ce41eee31b01525567f24e6e54639c2c33be45c681bb.gif" alt="KCSC image"> : 방사류 기점에서의 수로의 경사각,
+<img src="../../assets/4664a5bf30e91eff07f09bd00720eb126cadaebd44070ebaef44666a1675044e.gif" alt="KCSC image"> : 방사류로 기점의 속도수두, $`\theta`$ : 방사류 기점에서의 수로의 경사각,
 
 $`K`$ : 중력에 의한 가속도가 방사류의 운동에 작용하는 비율 (보통 0.5 이하)
 

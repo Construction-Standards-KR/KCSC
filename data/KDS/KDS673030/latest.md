@@ -577,13 +577,13 @@ captured_blocks_sha256: "511d0fee842abeb4007ee846dc839a5d92b3c9eff5fe5f4be3d78f5
 
 (3) 스크린의 유효 폭은 쓰레기의 양과 질에 따라 결정한다.
 
-(4) 스크린의 경사각도는 기계식제진방식의 경우에는 <img src="../../assets/f60a81a1abe6eae30c41af31974b3eb990b5b4985409cd35fbd8afc55d1eff8b.gif" alt="KCSC image"> 전후, 수동식제진방식인 경우는 <img src="../../assets/16c83065cf806a0566a4ea16f0a0992390fe12ecf878c9ae66c81af53e726fad.gif" alt="KCSC image"> 전후를 표준으로 하지만 가능하면 작게 하는 것이 바람직하다.
+(4) 스크린의 경사각도는 기계식제진방식의 경우에는 $`\theta = 70^\circ`$ 전후, 수동식제진방식인 경우는 $`\theta = 45 \sim 60^\circ`$ 전후를 표준으로 하지만 가능하면 작게 하는 것이 바람직하다.
 
-(5) 스크린 전면의 수로 내의 평균유속<img src="../../assets/0da5fef8afc176d30e95b9f886ada06c811c0daf643a8fd8d8095c596e38d2a9.gif" alt="KCSC image">는 계획유량 내에서 운전가능 최저수위의 상태로
+(5) 스크린 전면의 수로 내의 평균유속$`V`$는 계획유량 내에서 운전가능 최저수위의 상태로
 
-① 수동식제진방식일 때 <img src="../../assets/9a67318815503cdcf7b5f8485e152e8111918e8bee56e0f35a2267e7c8d98097.gif" alt="KCSC image">m/s 이하
+① 수동식제진방식일 때 $`V = 0.3`$m/s 이하
 
-② 기계식제진방식일 때 <img src="../../assets/d5e0c4d616f8c5e04708782804f41ecd4dfd38d08e3d25c5efe8129dec012310.gif" alt="KCSC image">m/s 이하를 목표로 하고 계획 이외의 과대 유량 시에도 최대 1m/s 이하로 한다.
+② 기계식제진방식일 때 $`V = 0.5`$m/s 이하를 목표로 하고 계획 이외의 과대 유량 시에도 최대 1m/s 이하로 한다.
 
 (6) 스크린 강도는 계획최고수위 상태에서 1m 정도의 수위차가 발생하여도 지장이 없어야 하므로 필요시 스크린 배후에 보강 빔을 설치한다.
 

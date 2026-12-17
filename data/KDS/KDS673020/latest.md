@@ -552,39 +552,39 @@ captured_blocks_sha256: "623da8ee044db05359cc9b32a02a86d57eb9eec503e2b12feb0b229
 
 ① 전동기의 회전수는 동력전달장치를 고려할 경우에는 감속비를 고려하여 회전수를 결정하여야 한다. 펌프와 직결하는 전동기의 회전수는 다음의 조건을 만족하도록 결정하여야 한다.
 
-<img src="../../assets/6a61956337d2f0883d797e0e451aee187bea509387658e86b2d9c657518fdf20.gif" alt="KCSC image">                                                                         (식 4.7-1)
+$`N_m \le N`$                                                                         (식 4.7-1)
 
-<img src="../../assets/60bc9431334772bc6e0cbd3b99ad4301685d536d0829d92124212649149083f0.gif" alt="KCSC image">: 전동기실회전수 (rpm)
+$`N_m`$: 전동기실회전수 (rpm)
 
 유도전동기회전수 = 동기속도-슬립
 
 동기전동기회전수 = 동기속도
 
-<img src="../../assets/059f7b3f92fc027b66fbe2293af6fef38c0e9f97437a53920fc763121e5ac579.gif" alt="KCSC image">
+$`\text{동기속도} = \frac{120 \times \text{전원주파수}}{\text{극수}}`$
 
-<img src="../../assets/5955323d1dda5e644068e0b7f9e3be770cee9d0b6cd289972551362d663ad230.gif" alt="KCSC image">: 펌프회전수 (‘펌프의 설치높이와 회전수의 결정’에 따라 구한 회전수)
+$`N`$: 펌프회전수 (‘펌프의 설치높이와 회전수의 결정’에 따라 구한 회전수)
 
 ② 내연기관의 회전수는 펌프실 바닥 하중, 펌프실 공간, 기어감속기의 감속비, 소음, 진동, 회전부정율, 동력전달계의 위험속도, 클러치(Clutch)의 용량 등이 직접, 간접으로 영향을 주기 때문에 경제적인 측면을 포함하여 내연기관의 종류에 따른 정격출력, 정격회전수를 충분히 검토하여 결정하여야 한다.
 
 (2) 원동기의 출력은 다음식으로 산출한다.
 
-<img src="../../assets/601bed6ca17c47dbfd54d87c06c4654421b9c67a56a8c3850700bf73536c32a6.gif" alt="KCSC image">               (식 4.7-2)
+$`P = \frac{\gamma \cdot Q \cdot H}{60 \times 10^3 \times \eta_p \cdot \eta_g \cdot \eta_e} \cdot (1 + R)`$               (식 4.7-2)
 
-<img src="../../assets/badbd53fd23f9887e332da154f7e3d30574bfcb0c06f372bdde95c08ae69f1fe.gif" alt="KCSC image"> : 원동기의 출력 (kW)
+$`F`$ : 원동기의 출력 (kW)
 
 $`\eta`$ : 물의 비중량 (N/㎥)
 
-<img src="../../assets/5611a6c432acfb06721b1721ae775c584b585454f29e85e3709be06a16be1d0f.gif" alt="KCSC image"> : 펌프 토출량 (㎥/min)
+$`Q`$ : 펌프 토출량 (㎥/min)
 
-<img src="../../assets/3c039366df61090844636434dbefca3cfe9d47ab1b2ff8e293bcb0d914b97d4a.gif" alt="KCSC image"> : 펌프 전양정 (m)
+$`H`$ : 펌프 전양정 (m)
 
-<img src="../../assets/01a5146334d1a902fa9871825917e1dea571f844c6a1962eae3aafd4104d99c1.gif" alt="KCSC image"> : 펌프효율 (소수)
+$`\eta_p`$ : 펌프효율 (소수)
 
-<img src="../../assets/4d3372fe6e91f4f96244e2a3836efed4954e2c5f4ac350353093f467ff7a0b31.gif" alt="KCSC image"> : 기어감속기의 전달효율 (소수)
+$`\eta_q`$ : 기어감속기의 전달효율 (소수)
 
-<img src="../../assets/263dd4accc0e6d5fe824b6172de9c95c7b78963d3b7c726a47c2f8bf76be9fba.gif" alt="KCSC image"> : 유체커플링의 전달효율 (소수)
+$`\eta_e`$ : 유체커플링의 전달효율 (소수)
 
-<img src="../../assets/6bf0d78313a49e55406ef4cb732a1855aab42377c65ad755d78d44655d402501.gif" alt="KCSC image"> : 원동기의 여유율 (소수)
+$`R`$ : 원동기의 여유율 (소수)
 
 ① 원동기 출력은 펌프 운전범위 내에서 과부하가 생기지 않도록 여유를 줄 필요가 있다.
 
@@ -596,9 +596,9 @@ $`\eta`$ : 물의 비중량 (N/㎥)
 
 ※ 표준대기 조건
 
-대기압 (<img src="../../assets/2ef7070f163ff81d80135e0f6b1bcb139e534f2001c89ab4838e789c4860d493.gif" alt="KCSC image">): 100 kPa (750mmHg),  상대습도 (<img src="../../assets/78d04186670df31411b5f8365238b8ae4c3342e681d3fb0c044dff57ce3c6745.gif" alt="KCSC image">): 30%
+대기압 ($`p_r`$): 100 kPa (750mmHg),  상대습도 ($`\Phi_r`$): 30%
 
-대기온도(<img src="../../assets/54f0ac80e679f9b2bb5e4b5325c0df6ed08ae99daf421183d6d103b5a4a92478.gif" alt="KCSC image">): 298 K (25 ℃), 급기냉각기의 물 온도 (<img src="../../assets/9042c33389a049f7a46693a82e04a6b4915004918bb70932c3f8041b2adddef1.gif" alt="KCSC image">): 298 K (25 ℃)
+대기온도($`T_r`$): 298 K (25 ℃), 급기냉각기의 물 온도 ($`T_{cr}`$): 298 K (25 ℃)
 
 (4) 펌프효율은 KS 규격에 따르며, 전양정을 고려하여 A효율과 B효율 사이값을 선정한다.
 
@@ -876,11 +876,11 @@ $`\eta`$ : 물의 비중량 (N/㎥)
 
 (2) 저수조의 개략용량은 다음 식의 강체이론에 의하여 구할 수 있다.
 
-<img src="../../assets/d51dcf27fe410db98a8ac7e281a63840dec9f7b88a17ad4b4c496c69b07e9711.gif" alt="KCSC image">                                           (식 4.12-1)
+$`V_{av} = \frac{Q_2}{2g} \left( \frac{L_2}{A_2 H_2} - \frac{L_1}{A_1 H_1} \right) \cdot \alpha`$                                           (식 4.12-1)
 
-여기서, <img src="../../assets/b7b0d1c91e45432bebdede66638dd83e3f7843f8e91c48af4eb9df9fffb49bd3.gif" alt="KCSC image"> : 저수조의 유효용량 (<img src="../../assets/ca9be598932fd307c131d8a2ea730e55dabdd8cd66c32fcba6d65a6abf088f8e.gif" alt="KCSC image">)
+여기서, $`V_{av}`$ : 저수조의 유효용량 ($`m^3`$)
 
-$`Q`$  : 관수로의 운전 시 유량 (<img src="../../assets/c5f6b1c3e71b6b747a1be5888378abc63a09ef6ae5f0cac02d029b27273728aa.gif" alt="KCSC image">)
+$`Q`$  : 관수로의 운전 시 유량 ($`m^3/sec`$)
 
 $`H_1`$  : 흡입수조수면과 저수조수면 간의 실양정(수위차) (m)
 

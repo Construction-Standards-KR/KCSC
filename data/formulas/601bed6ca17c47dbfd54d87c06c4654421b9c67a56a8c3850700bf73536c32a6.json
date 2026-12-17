@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "P = \\frac{\\gamma \\cdot Q \\cdot H}{60 \\times 10^3 \\times \\eta_p \\cdot \\eta_g \\cdot \\eta_e} \\cdot (1 + R)"
+}
