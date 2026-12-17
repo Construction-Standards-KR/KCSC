@@ -180,7 +180,7 @@ $$
 
 $`A_p`$ ：조적조에 삽입되어 묻힌 앵커볼트에 의한 콘크리트 깔때기형태의 원면적(mm2)
 
-<img src="../../assets/1fd3b3d7b90e5e5115d501c40283a990a42a8145ce8e645537c4efc69122efe6.gif" alt="KCSC image"> ：앵커볼트의 단면적(mm2)
+$`A_c`$ ：앵커볼트의 단면적(mm2)
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image">：28일 양생일 때 조적의 규정 압축강도(MPa)
 
@@ -212,7 +212,7 @@ $$
 
 여기서, <img src="../../assets/37cb26084d8a8ea0ae871d114b93f6fb47d0b1d8f614bfd84385d81242cf2972.gif" alt="KCSC image"> ：앵커볼트의 공칭전단력(N)
 
-<img src="../../assets/1fd3b3d7b90e5e5115d501c40283a990a42a8145ce8e645537c4efc69122efe6.gif" alt="KCSC image"> ：앵커볼트의 단면적(mm2)
+$`A_c`$ ：앵커볼트의 단면적(mm2)
 
 하중방향에서 앵커볼트의 단부거리 <img src="../../assets/8a0bb2984470e3eaffd00dbc8275a7e6a9207c898bb486e901ff6509b330ce81.gif" alt="KCSC image">가 볼트지름의 12배 이하이면, 식 (4.1-17)의 $`B_{tn}`$값은 <img src="../../assets/8a0bb2984470e3eaffd00dbc8275a7e6a9207c898bb486e901ff6509b330ce81.gif" alt="KCSC image">가 40 mm인 곳이 0이 되도록 선형보간하여 감소시켜 사용한다. 인접한 앵커볼트가 $`8d_b`$ 이내에 있으면 식 (4.1.17)에 의한 인접 앵커볼트의 공칭전단성능은 볼트간 중심간격이 볼트직경의 4배인 경우에 공칭전단강도의 0.75배로 하여 직선보간 감소시켜 사용한다.
 

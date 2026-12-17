@@ -776,7 +776,7 @@ $`b`$ :전단벽의 너비
 
 $`d_a`$ : 설계전단하중(<img src="../../assets/a7fb0c846b39c6f10c8effd3fc9e220a0d599d4cfce564cdb30ee18826cf5634.gif" alt="KCSC image">)하에서 홀드다운의 수직변위(파스너의 미끄러짐, 접합철물의 인장변형, 고정볼트의 인장변형 등을 포함)
 
-<img src="../../assets/fe7dec71b3af917c992073a479944026fee629134b95cae35bafd030ef32afd8.gif" alt="KCSC image"> :경계부재(전단벽 경계의 수직부재)의 탄성계수
+$`E`$ :경계부재(전단벽 경계의 수직부재)의 탄성계수
 
 <img src="../../assets/5b30b87af3fa7b8f7e882eac93cc7b975c3e860361746acf4b10fcf7adb227b7.gif" alt="KCSC image"> : 못의 변형 (표 4.7-2 참조)
 
