@@ -196,7 +196,7 @@ $$
 
 식에서, $`H_d`$ : 설계수두(접근속도수두 포함, 월류웨어의 형상에 관한 수두, m)
 
-<img src="../../assets/5e25323ba2c4db90050253477e4c72669a37d322014891eb9cf9ed7d56f0e488.gif" alt="KCSC image"> : 웨어마루 정점에 원점을 둔 좌표계
+$`x, y`$ : 웨어마루 정점에 원점을 둔 좌표계
 
 <img src="../../assets/ab62af8fe17d3ac60891bbdd73d62614f81901718a82f0339d1b199e934ec528.gif" alt="KCSC image"> : 상류면 경사와 접근유속에 따른 상수
 
@@ -212,7 +212,7 @@ $$
 
 식에서, $`H_d`$ : 설계수두(접근속도수두 제외, m)
 
-<img src="../../assets/5e25323ba2c4db90050253477e4c72669a37d322014891eb9cf9ed7d56f0e488.gif" alt="KCSC image"> : 웨어마루에 원점을 둔 좌표계
+$`x, y`$ : 웨어마루에 원점을 둔 좌표계
 
 <img src="../../assets/ab62af8fe17d3ac60891bbdd73d62614f81901718a82f0339d1b199e934ec528.gif" alt="KCSC image"> : 설계수두와 접근수로 높이에 따른 상수
 

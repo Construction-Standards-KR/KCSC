@@ -2446,7 +2446,7 @@ $`P_{re}`$: 4.3.2에 의해 결정되는 항복과 전체좌굴을 고려한 공
 
 가. 닫힌 원통형단면
 
-외경두께비 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image">보다 크지 않는 경우, 유효단면적 $`A_e`$는 다음과 같이 산정한다.
+외경두께비 $`D/t`$가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image">보다 크지 않는 경우, 유효단면적 $`A_e`$는 다음과 같이 산정한다.
 
 $$
 A_e = A_o + R(A - A_o) \tag{4.3-15}
@@ -2786,7 +2786,7 @@ $`F_x`$ : 강재의 항복응력
 
 ##### 4.4.2.3 닫힌 원통형 단면에 대한 항복개시강도
 
-(1) 외경두께비 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image">이하인 닫힌 원통형 단면 부재의 경우, 공칭휨강도, $`M_{ne}`$은 식 (4.4-20)에 따라 산정한다.
+(1) 외경두께비 $`D/t`$가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image">이하인 닫힌 원통형 단면 부재의 경우, 공칭휨강도, $`M_{ne}`$은 식 (4.4-20)에 따라 산정한다.
 
 (2) 강도저항계수는 아래의 값으로 한다.
 
@@ -2970,7 +2970,7 @@ $`F_y`$ : 강재의 항복강도
 
 구멍이 없는 부재의 경우, 단면을 구성하는 각 요소의 유효폭으로부터 $`S_e`$를 산정한다. 모든 요소의 유효폭은 최대압축응력 $`F_n`$에서 4.12에 따라 산정한다.
 
-외경두께비 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image"> 이하인 닫힌 원통형 부재의 경우 국부좌굴을 확인할 필요가 없다.
+외경두께비 $`D/t`$가 <img src="../../assets/0ccbebf7e6c5a1c564a4a6eb7809798e5e36ae6eff6fa5bccee32a961cd77cd1.gif" alt="KCSC image"> 이하인 닫힌 원통형 부재의 경우 국부좌굴을 확인할 필요가 없다.
 
 ② 구멍이 있는 부재
 
@@ -6792,7 +6792,7 @@ $$
 
 여기서, <img src="../../assets/591865d7b1d61e4c567e502a7535c2c92f5caa03ad31e3e42d83fc671f3fa1e3.gif" alt="KCSC image"> : $`\mathcal{X}`$축에 대한 단면2차모멘트
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트
+$`I_y`$ : $`\mu`$축에 대한 단면2차모멘트
 
 ② 국부좌굴 ($`F_{csl}`$, $`P_{csl}`$)
 

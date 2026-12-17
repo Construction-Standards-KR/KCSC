@@ -5054,7 +5054,7 @@ $$
 
 여기서, $`D`$ = 말뚝의 지름(mm)
 
-<img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> = 말뚝의 관입깊이(mm)
+$`Z`$ = 말뚝의 관입깊이(mm)
 
 <img src="../../assets/4edcea0122d871df68fb21bdfa35c01f2eeb7622b3956df0ed0674aaed37464e.gif" alt="KCSC image"> = 비배수전단강도(MPa)
 

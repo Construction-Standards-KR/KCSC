@@ -1128,9 +1128,9 @@ $$
 M_n = M_p = F_y Z_y \le 1.6 F_y S_y \tag{4.3-37}
 $$
 
-여기서, <img src="../../assets/deec4fd946639df2f0afedfc1685dabaa56f8b590d40671062b37ac410255be3.gif" alt="KCSC image"> : 약축에 대한 소성단면계수(mm3)
+여기서, $`Z_y`$ : 약축에 대한 소성단면계수(mm3)
 
-<img src="../../assets/bd73efbe297d3fc76cd426dcc4ca7ddea123af756e32843a69abf3c34162aecd.gif" alt="KCSC image"> : 약축에 대한 탄성단면계수(mm3)
+$`S_y`$ : 약축에 대한 탄성단면계수(mm3)
 
 (2) 플랜지 국부좌굴강도
 
@@ -1148,15 +1148,15 @@ $$
 M_n = F_{cr} S_y \tag{4.3-39}
 $$
 
-여기서,  <img src="../../assets/ead6dd96689b0af67c196ebc66d3dbbd26f096ad06f740cdba1654dd28e298b6.gif" alt="KCSC image">     (4.3-40)
+여기서,  $`F_{cr} = \frac{0.69E}{\left(\frac{b_f}{2t_f}\right)^2}`$     (4.3-40)
 
-<img src="../../assets/7570e8c4e6a37dc5e1a181ccca579618530d216cc570f9540c4ca48c30851a6d.gif" alt="KCSC image">
+$`\lambda = \frac{b_f}{t_f}`$
 
-<img src="../../assets/f8258b66ea934e9fdd0ded0b8652b8bedfd30722c246ce14f32ba5d21b636f96.gif" alt="KCSC image"> : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
+$`\lambda_{pf} = \lambda_p`$ : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
 
-<img src="../../assets/0633f34f63310b7d167f76f0f6cde9713a98bd5f1346a1a7e22ad46ba4022396.gif" alt="KCSC image"> : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
+$`\lambda_{rf} = \lambda_r`$ : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
 
-<img src="../../assets/bd73efbe297d3fc76cd426dcc4ca7ddea123af756e32843a69abf3c34162aecd.gif" alt="KCSC image"> : $`u`$축에 대한 탄성단면계수(mm3); ㄷ형강의 경우 최소단면계수
+$`S_y`$ : $`u`$축에 대한 탄성단면계수(mm3); ㄷ형강의 경우 최소단면계수
 
 $`b_j`$ : 플랜지의 폭(mm)
 
@@ -1172,7 +1172,7 @@ $$
 M_n = M_p = F_y Z \tag{4.3-41}
 $$
 
-여기서, <img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 소성단면계수(mm3)
+여기서, $`Z`$ : 소성단면계수(mm3)
 
 (2) 플랜지 국부좌굴강도
 
@@ -1196,7 +1196,7 @@ $$
 M_n = F_y S_{eff} \tag{4.3-43}
 $$
 
-여기서, <img src="../../assets/1c5c16d0518183e43d5ea4fd9640c3febe1c9a1b05c64e8ec1b2283d6535aa93.gif" alt="KCSC image"> : 압축플랜지의 유효폭 <img src="../../assets/f2811b374d581f4a5196ee975878f5d068f8f81c2569fe477f79035cdcec2370.gif" alt="KCSC image">에 대한 유효단면계수
+여기서, $`S_{eff}`$ : 압축플랜지의 유효폭 $`b_e`$에 대한 유효단면계수
 
 $$
 b_e = 1.92 t_f \sqrt{\frac{E}{F_y}} \left[ 1 - \frac{0.38}{b / t_f} \sqrt{\frac{E}{F_y}} \right] \le b \tag{4.3-44}
@@ -1220,7 +1220,7 @@ $`S_x`$ : 강축에 대한 탄성단면계수(mm3)
 
 ###### 4.3.2.1.1.8 원형강관
 
-이 조항은 <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image"> 비가 <img src="../../assets/d9ac4af220c91f66dd875b30fbf13330bdd6fc1c0e8ed34d6b7c58b054bf7785.gif" alt="KCSC image">보다 적은 원형강관에 적용한다. 공칭휨강도 $`M_n`$은 항복강도(소성모멘트) 및 국부좌굴강도의 한계상태 중 최솟값으로 한다.
+이 조항은 $`D/t`$ 비가 $`0.45E/F_y`$보다 적은 원형강관에 적용한다. 공칭휨강도 $`M_n`$은 항복강도(소성모멘트) 및 국부좌굴강도의 한계상태 중 최솟값으로 한다.
 
 (1) 항복강도
 
@@ -1228,7 +1228,7 @@ $$
 M_n = M_p = F_y Z \tag{4.3-46}
 $$
 
-여기서,  <img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 소성단면계수(mm3)
+여기서,  $`Z`$ : 소성단면계수(mm3)
 
 (2) 국부좌굴강도
 
@@ -1246,7 +1246,7 @@ $$
 M_n = F_{cr} S \tag{4.3-48}
 $$
 
-여기서, <img src="../../assets/a527d98c8511bfce09fc6503f60606e0e6a58edc75737a5b40d9485a9d4edef3.gif" alt="KCSC image">      (4.3-49)
+여기서, $`F_{cr} = \frac{0.33E}{(D/t)}`$      (4.3-49)
 
 $`S`$ : 탄성단면계수(mm3)
 
@@ -1276,7 +1276,7 @@ $$
 M_p = M_y \tag{4.3-52}
 $$
 
-③  쌍ㄱ형강의 웨브가 압축인 경우, <img src="../../assets/7509e6cc137c2d25054675016cea2c42fa2ac6c1c581e72430385a72eaf75e9d.gif" alt="KCSC image">
+③  쌍ㄱ형강의 웨브가 압축인 경우, $`M_p = 1.5 M_y`$
 
 (2) 횡비틀림좌굴강도
 
@@ -1284,11 +1284,11 @@ $$
 M_n = M_{cr} = \frac{\pi \sqrt{E I_y G J}}{L_b} [ B + \sqrt{1 + B^2} ] \tag{4.3-53}
 $$
 
-여기서,  <img src="../../assets/c557a39d5d18c4a9440a19aa7ac326bd7e42f23a14d47a07ac130078d99ef96f.gif" alt="KCSC image"> (4.3-54)
+여기서,  $`B = \pm 2.3 \left(\frac{d}{L_b}\right) \sqrt{\frac{I_y}{J}}`$ (4.3-54)
 
 $`L_r`$ : 횡비지지길이(mm)
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트(mm4)
+$`I_y`$ : $`\mu`$축에 대한 단면2차모멘트(mm4)
 
 $`G`$ : 강재의 전단탄성계수(MPa)
 
@@ -1302,7 +1302,7 @@ $$
 M_n = F_{cr} S_{xc} \tag{4.3-55}
 $$
 
-여기서, <img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : 압축플랜지의 탄성단면계수(mm3)
+여기서, $`S_{xc}`$ : 압축플랜지의 탄성단면계수(mm3)
 
 $`F_{cr}`$은 다음과 같이 산정한다.
 
@@ -1334,19 +1334,19 @@ $$
 
 임계응력 $`F_{c\tau}`$은 다음과 같이 구한다.
 
-① <img src="../../assets/464b8eb60092660075d88f702f119fa8648be3014e1b3deffc622c009887830c.gif" alt="KCSC image">인 경우
+① $`\frac{d}{t_w} \le 0.84 \sqrt{\frac{E}{F_y}}`$인 경우
 
 $$
 F_{cr} = F_y \tag{4.3-59}
 $$
 
-② <img src="../../assets/de457443934f35ef45d0759a67a16e12e308385c836750ec0fd9a3494645fba7.gif" alt="KCSC image">인 경우
+② $`0.84 \sqrt{\frac{E}{F_y}} < \frac{d}{t_w} \le 1.52 \sqrt{\frac{E}{F_y}}`$인 경우
 
 $$
 F_{cr} = \left[ 1.43 - 0.515 \frac{d}{t_w} \sqrt{\frac{F_y}{E}} \right] F_y \tag{4.3-60}
 $$
 
-③ <img src="../../assets/d6cc383f9562ec30a9840bd5bd9c8ec2453819b752d6e46099bd7d40e016671c.gif" alt="KCSC image">인 경우
+③ $`\frac{d}{t_w} > 1.52 \sqrt{\frac{E}{F_y}}`$인 경우
 
 $$
 F_{cr} = \frac{1.52 E}{\left( \frac{d}{t_w} \right)^2} \tag{4.3-61}
@@ -1362,25 +1362,25 @@ $$
 M_n = 1\cdot 5 M_y \tag{4.3-62}
 $$
 
-여기서,<img src="../../assets/614461606bed8478b43a5fed961e712a1f7ec97135d1929af8148e7776e56e4a.gif" alt="KCSC image"> : 휨축에 대한 항복모멘트(N·mm)
+여기서,$`M_y`$ : 휨축에 대한 항복모멘트(N·mm)
 
 (2) 횡비틀림좌굴강도
 
 연속적인 횡비틀림 지지가 없는 경우에 대하여
 
-① <img src="../../assets/b4744e1b736101dda745112a34a1f3a3520ae8280469b17e60c55ce0eecd4bd8.gif" alt="KCSC image">의 경우
+① $`M_e \le M_y`$의 경우
 
 $$
 M_n = \left( 0\cdot 92 - \frac{0\cdot 17 M_e}{M_y} \right) M_e \tag{4.3-63}
 $$
 
-② <img src="../../assets/281a86d16cee49dc0c482de26d101bf75551f40c091df34a6730f3521f733da3.gif" alt="KCSC image">의 경우
+② $`M_e > M_y`$의 경우
 
 $$
 M_n = \left( 1\cdot 92 - 1\cdot 17 \sqrt{\frac{M_y}{M_e}} \right) M_y \le 1\cdot 5 M_y \tag{4.3-64}
 $$
 
-여기서, <img src="../../assets/a932a1dbc9ab0f04e44ced37f5e2c23cb767f67c525f3f1afce04edf38a93b53.gif" alt="KCSC image">는 탄성횡비틀림좌굴모멘트이며 다음과 같이 산정한다.
+여기서, $`M_e`$는 탄성횡비틀림좌굴모멘트이며 다음과 같이 산정한다.
 
 가. 횡비틀림 지지가 없는 등변ㄱ형강의 경우
 
@@ -1396,13 +1396,13 @@ $$
 M_e = \frac{0\cdot 66 E b^4 t C_b}{L^2} \left[ \sqrt{1 + 0\cdot 78 \left( \frac{L_b t}{b^2} \right)^2} + 1 \right] \tag{4.3-65b}
 $$
 
-$`M_{\mu}`$의 값은 <img src="../../assets/38b10d09c8db7ccd81d37029c9532f68d7cc020566f5371a5f602a6dfa1c6580.gif" alt="KCSC image">축에 대한 단면계수를 사용하여 계산된 항복모멘트에 0.8배를 곱한 값을 취한다.
+$`M_{\mu}`$의 값은 $`x, y`$축에 대한 단면계수를 사용하여 계산된 항복모멘트에 0.8배를 곱한 값을 취한다.
 
 나. 최대모멘트가 발생한 위치에만 횡비틀림 지지가 되어 있는 경우
 
 $`M_E`$의 값은 식 (4.3-65a) 또는 식 (4.3-65b)에 산정된 $`M_E`$값에 1.25배를 곱한 값을 취한다.
 
-$`M_{\mu}`$의 값은 <img src="../../assets/38b10d09c8db7ccd81d37029c9532f68d7cc020566f5371a5f602a6dfa1c6580.gif" alt="KCSC image">축에 대한 단면계수를 사용하여 산정된 항복모멘트 값을 취한다.
+$`M_{\mu}`$의 값은 $`x, y`$축에 대한 단면계수를 사용하여 산정된 항복모멘트 값을 취한다.
 
 다. 등변ㄱ형강이 강축에 휨을 받는 경우
 
@@ -1420,15 +1420,15 @@ $$
 
 $`L_r`$ : 횡비지지길이(mm3)
 
-<img src="../../assets/761584c00d6181d797dcc802c41caf373f7b2e07be60ef81dbb4194229f339e8.gif" alt="KCSC image"> : 약축에 대한 단면2차모멘트(mm4)
+$`I_z`$ : 약축에 대한 단면2차모멘트(mm4)
 
 $`r_z`$ : 약축에 대한 단면2차반경(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : ㄱ형강다리의 두께
 
-<img src="../../assets/47a7e5e5a7a06ca2d36e2a38d1265d56e5233c36099eb5834a289aee13636513.gif" alt="KCSC image"><img src="../../assets/c0c19f3dbdb67a4b1fd2b87db7dd0fb043b009751c3c8094372651f4033df5ab.gif" alt="KCSC image">
+$`\beta_w =`$<img src="../../assets/c0c19f3dbdb67a4b1fd2b87db7dd0fb043b009751c3c8094372651f4033df5ab.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/a0b613a2f0cc41788f44c46fcec7c38680ff794a516c6d8d8bece7b5b46c5b99.gif" alt="KCSC image">는 단면중심에서 $`\hat{z}`$축의 전단중심까지의 거리이고 $`I_{\omega}`$는 주축에 대한 단면2차모멘트이다. 압축을 받는 다리길이가 짧은 경우 (+)의 값을, 압축을 받는 다리길이가 긴 경우 (<img src="../../assets/15c84519ca39039db2ece394778ff5c53bb5e3889a6f3d45acc6d576b6a11247.gif" alt="KCSC image">)의 값을 갖는다.
+여기서,  $`z_0`$는 단면중심에서 $`\hat{z}`$축의 전단중심까지의 거리이고 $`I_{\omega}`$는 주축에 대한 단면2차모멘트이다. 압축을 받는 다리길이가 짧은 경우 (+)의 값을, 압축을 받는 다리길이가 긴 경우 ($`-`$)의 값을 갖는다.
 
 (3) ㄱ형강 다리의 국부좌굴강도
 
@@ -1446,13 +1446,13 @@ $$
 M_n = F_{cr} S_c \tag{4.3-69}
 $$
 
-여기서, <img src="../../assets/1b41cfa1f332e0ed0757ef30771107c784f26738a5560af66d2ec8bb13860d4f.gif" alt="KCSC image">      (4.3-70)
+여기서, $`F_{\sigma} = \frac{0.71E}{(b/t)^2}`$      (4.3-70)
 
 $`b`$ : 압축을 받는 다리부분의 외측 폭(mm)
 
-<img src="../../assets/6a603549fccb6e70af15e1869417f53d8952bbe218445d56eff7462fb6fad552.gif" alt="KCSC image"> : 휨축에 대한 다리 압축부분의 탄성단면계수(mm3).
+$`S_c`$ : 휨축에 대한 다리 압축부분의 탄성단면계수(mm3).
 
-연속적인 횡비틀림 지지가 없는  경우, <img src="../../assets/6a603549fccb6e70af15e1869417f53d8952bbe218445d56eff7462fb6fad552.gif" alt="KCSC image">의 값은 기본축인 <img src="../../assets/5e25323ba2c4db90050253477e4c72669a37d322014891eb9cf9ed7d56f0e488.gif" alt="KCSC image">축에 대해 산정한 값의 0.8배를 취한다.
+연속적인 횡비틀림 지지가 없는  경우, $`S_c`$의 값은 기본축인 $`x, y`$축에 대해 산정한 값의 0.8배를 취한다.
 
 ###### 4.3.2.1.1.11 각형 또는 원형강봉
 
@@ -1460,7 +1460,7 @@ $`b`$ : 압축을 받는 다리부분의 외측 폭(mm)
 
 (1) 항복강도
 
-①  <img src="../../assets/c37cb77536f4c6c269aebac289cfab040fa62fcad0097dcd6b25ec753787c136.gif" alt="KCSC image">을 만족하는 강축 휨을 받는 각형강봉, 약축 휨을 받는 각형강봉 또는
+①  $`\frac{L_b d}{t^2} \le \frac{0.08E}{F_y}`$을 만족하는 강축 휨을 받는 각형강봉, 약축 휨을 받는 각형강봉 또는
 
 원형강봉의 경우
 
@@ -1470,13 +1470,13 @@ $$
 
 (2) 횡좌굴강도
 
-① 강축 휨을 받는 각형강봉에서 <img src="../../assets/5aba406f5cb9abc7628e9fa04b43aea4dc03859f144e8e00129ed852b4cf68e9.gif" alt="KCSC image">인 경우
+① 강축 휨을 받는 각형강봉에서 $`\frac{0.08E}{F_y} < \frac{L_b d}{t^2} \le \frac{1.9E}{F_y}`$인 경우
 
 $$
 M_n = C_b \left[ 1\cdot 52 - 0\cdot 274 \left( \frac{L_b d}{t^2} \right) \frac{F_y}{E} \right] M_y \le M_p \tag{4.3-72}
 $$
 
-② 강축 휨을 받는 각형강봉에서 <img src="../../assets/0633f18f14d3cba22a09cf2f7c55b16621029aed6d0df9d0c9518c4acdcc026b.gif" alt="KCSC image">인 경우
+② 강축 휨을 받는 각형강봉에서 $`\frac{L_b d}{t^2} > \frac{1.9E}{F_y}`$인 경우
 
 $$
 M_n = F_{cr} S_x \le M_p \tag{4.3-73}
@@ -1506,7 +1506,7 @@ $$
 M_n = F_n S \tag{4.3-75}
 $$
 
-여기서, <img src="../../assets/b5faddd99683924f613f9939d3c812c68a3895b1603f59db9b72ba6ce4342e4e.gif" alt="KCSC image"> : 휨축에 대한 탄성단면계수 중 최솟값(mm3)
+여기서, $`S`$ : 휨축에 대한 탄성단면계수 중 최솟값(mm3)
 
 (1) 항복강도
 
@@ -1568,7 +1568,7 @@ $$
 
 작은 플랜지의 단면2차모멘트(mm4)
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차모멘트 (mm4)
+$`I_y`$ : $`\mu`$축에 대한 단면2차모멘트 (mm4)
 
 또한 세장판 단면 웨브를 갖는 H형강 부재는 다음 사항도 만족해야 한다.
 
@@ -2012,7 +2012,7 @@ $`F_{cr}`$ : 식 (4.3-174) 또는 부록 식 (A.3.3-8)로부터 결정된 플랜
 
 $`M_u`$ : 고려 대상 플랜지압축부의 비지지길이 내에서 작용하는 주축에 대한 휨모멘트 중 가장 큰 값
 
-<img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : 압축플랜지의 주축에 대한 탄성단면계수(=<img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">)(mm3)
+$`S_{xc}`$ : 압축플랜지의 주축에 대한 탄성단면계수(=<img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">)(mm3)
 
 ###### 4.3.3.1.1.7 부모멘트 구간의 최소 바닥판철근
 
@@ -2262,7 +2262,7 @@ $$
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
-<img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 주축에 대한 탄성단면계수 (mm3)
+$`S_{xc}`$ : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 주축에 대한 탄성단면계수 (mm3)
 
 (2) 불연속으로 횡지지된 인장플랜지
 
@@ -2550,7 +2550,7 @@ $$
 M_n \le 1.3 R_h M_y \tag{4.3-152}
 $$
 
-여기서,  <img src="../../assets/614461606bed8478b43a5fed961e712a1f7ec97135d1929af8148e7776e56e4a.gif" alt="KCSC image"> : 부록 B.2에 규정된 항복모멘트 (N·mm)
+여기서,  $`M_y`$ : 부록 B.2에 규정된 항복모멘트 (N·mm)
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 응력감소계수
 
@@ -4206,7 +4206,7 @@ $`A`$ : 박스를 형성하는 판의 중심선으로 둘러싸인 면적(mm2)
 
 $`i`$ : 비지지길이(mm)
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : 휨축에 수직한 축에 대한 단면2차모멘트(mm4)
+$`I_y`$ : 휨축에 수직한 축에 대한 단면2차모멘트(mm4)
 
 $`b`$ : 판 사이의 순간격(mm)
 
@@ -4276,7 +4276,7 @@ $`\phi_c`$ : 강도한계상태에서 압축에 대한 강도저항계수
 
 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> : 부록 B.2에 규정된 합성단면의 항복모멘트(N·mm)
 
-<img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 소성단면계수(mm3)
+$`Z`$ : 소성단면계수(mm3)
 
 <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브단면적(mm2)
 
@@ -4820,7 +4820,7 @@ $`\eta`$ : 경간 내에서 가새 지점의 수
 
 $`E`$ : 강재의 탄성계수 (N/mm2)
 
-<img src="../../assets/8a06116e9c4383b3442f254e3f6d83cf3f3d9bcc969a31f217b8843c8cfce4cc.gif" alt="KCSC image"> : 약축에 대한 단면2차모멘트 (mm4)
+$`I_y`$ : 약축에 대한 단면2차모멘트 (mm4)
 
 $`C_b`$ : 4.3의 모멘트 분포에 따른 보정계수
 
@@ -5332,7 +5332,7 @@ $`A_c`$ : 시공장비 축하중 (kN)
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
-<img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 파형강판의 소성단면계수 (mm3/mm)
+$`Z`$ : 파형강판의 소성단면계수 (mm3/mm)
 
 <table><caption>표 4.5-7 등가선하중 산정을 위한 <code>k_L</code>값</caption><tbody><tr> <td rowspan="2"> 토피고 (m) </td> <td colspan="3"> <code>k_R</code> (m) </td></tr><tr> <td> 차축 당 2륜 </td> <td> 차축 당 4륜 </td> <td> 차축 당 8륜 </td></tr><tr> <td> 0.3 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 2.6 </td></tr><tr> <td> 0.6 </td> <td> 1.6 </td> <td> 2.0 </td> <td> 2.8 </td></tr><tr> <td> 0.9 </td> <td> 2.1 </td> <td> 2.7 </td> <td> 3.2 </td></tr><tr> <td> 1.5 </td> <td> 3.7 </td> <td> 3.8 </td> <td> 4.1 </td></tr><tr> <td> 2.1 </td> <td> 4.4 </td> <td> 4.4 </td> <td> 4.5 </td></tr><tr> <td> 3.0 </td> <td> 4.9 </td> <td> 4.9 </td> <td> 4.9 </td></tr><tr> <td> 4.6 </td> <td> 6.7 </td> <td> 6.7 </td> <td> 6.7 </td></tr><tr> <td> 6.1 </td> <td> 8.5 </td> <td> 8.5 </td> <td> 8.5 </td></tr><tr> <td> 9.1 </td> <td> 12.2 </td> <td> 12.2 </td> <td> 12.2 </td></tr></tbody></table>
 
@@ -5386,7 +5386,7 @@ $`R_v`$ : 지간 및 토피고에 따른 하중감소계수
 
 <img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/4361bd605ae2672a2b77a41c8aaa17422b5abb446ba81c367e549f21bd056308.gif" alt="KCSC image">
 
-<img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image">  : 파형강판의 소성단면계수 (mm3/mm)
+$`Z`$  : 파형강판의 소성단면계수 (mm3/mm)
 
 ###### 4.5.4.2.6 이음부 강도
 
@@ -5556,7 +5556,7 @@ $$
 
 여기서, <img src="../../assets/8c4702a52bbd8c338e18b67dbf2aa9c920193d26fdf75e7ed6e0e7bb32085568.gif" alt="KCSC image">: 소성힌지 저항계수
 
-<img src="../../assets/d49840344b8c2a8bdcbd2770c5a2bca35e3de573735d04157a330958a43aa39e.gif" alt="KCSC image"> : 파형강판의 소성단면계수 (mm3/mm)
+$`Z`$ : 파형강판의 소성단면계수 (mm3/mm)
 
 $`F_y`$: 파형강판의 항복강도 (MPa)
 
@@ -5624,7 +5624,7 @@ $`M_u`$: 4.3.3.1.1.6의 규정에 따라 구한 강축에 대한 단면의 휨�
 
 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image">: B.2의 규정으로 구한 압축플랜지 항복기준 항복모멘트 (N·mm)
 
-<img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
+$`S_{xc}`$ : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
 
 ##### A.1.2 불연속적으로 횡지지된 인장플랜지
 
@@ -5692,7 +5692,7 @@ $$
 
 <img src="../../assets/d353349900c4d2028af58b5999f51e9afaedff755512796e21df0cbd1ad1fca7.gif" alt="KCSC image"> : B.3.2에 규정된 소성모멘트 적용 시 압축을 받는 웨브의 높이 (mm)
 
-<img src="../../assets/614461606bed8478b43a5fed961e712a1f7ec97135d1929af8148e7776e56e4a.gif" alt="KCSC image"> : B.2에 규정된 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image">와 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> 중 작은 값의 항복모멘트 (N·mm)
+$`M_y`$ : B.2에 규정된 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image">와 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> 중 작은 값의 항복모멘트 (N·mm)
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
@@ -5820,7 +5820,7 @@ $$
 
 $`R_{pc}`$  : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
 
-<img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image">  : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
+$`S_{xc}`$  : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
 
 <img src="../../assets/0c68e4c2210bb3e0025c135b7ea29bd67d8b2d3686f2598f5d58aa12aea585fb.gif" alt="KCSC image">  : <img src="../../assets/b945e6697714b3140766a9c0063c9fc324ef9507e2a75542ae955e51acb6727d.gif" alt="KCSC image">로 구하는 인장플랜지의 강축에 대한 탄성단면계수 (mm3)
 
@@ -5926,7 +5926,7 @@ $`M_2`$ : 브레이싱 양단지점에서 플랜지에 압축응력을 발생시
 
 $`R_{pc}`$ : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
 
-<img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
+$`S_{xc}`$ : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
 
 <img src="../../assets/0c68e4c2210bb3e0025c135b7ea29bd67d8b2d3686f2598f5d58aa12aea585fb.gif" alt="KCSC image"> : <img src="../../assets/b945e6697714b3140766a9c0063c9fc324ef9507e2a75542ae955e51acb6727d.gif" alt="KCSC image">로 구하는 인장플랜지의 강축에 대한 탄성단면계수 (mm3)
 
@@ -6032,7 +6032,7 @@ $$
 
 <img src="../../assets/8e3f3d971f647a2b91822b7c988db32f751f20bf7cbe1aab7e20155b07a267ab.gif" alt="KCSC image">, <img src="../../assets/edfb13908400157e814282bce19be2d4d1d25f05e93f30cb7c77f11d45f493f0.gif" alt="KCSC image"> 및 <img src="../../assets/b67e95936ab0a47f80b9565bcf5a2ec1cf2a16e1a0a76fe0ea41889b2249c345.gif" alt="KCSC image"> : 단면에 적용되는 계수하중에 의한 모멘트 (N·mm)
 
-<img src="../../assets/614461606bed8478b43a5fed961e712a1f7ec97135d1929af8148e7776e56e4a.gif" alt="KCSC image">는 압축플랜지 항복모멘트 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> 또는 인장플랜지 항복모멘트 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> 가운데 작은 값이다.
+$`M_y`$는 압축플랜지 항복모멘트 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> 또는 인장플랜지 항복모멘트 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> 가운데 작은 값이다.
 
 ##### B.2.3 부모멘트부 합성단면
 

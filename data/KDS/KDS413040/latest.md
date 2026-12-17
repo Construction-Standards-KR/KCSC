@@ -828,7 +828,7 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 ① 4.2.2에 따라 결정된 유효폭 감소계수, $`\rho`$에 의하여 단면의 각 구성요소의 비율이 결정된 축력을 받는 부재, 휨재의 플랜지 및 각형강관 단면
 
-② 외경 대 부재 두께의 비, <img src="../../assets/feb04322dedb986fbd3df79e9e32c9ef622b15eaba35dd4b562eb9bd5feb2a35.gif" alt="KCSC image">가 <img src="../../assets/bb96c2ac22e7eb6814cab7f0c001f9f1d3cb53e92306cd0184ee21025b049ee4.gif" alt="KCSC image">를 초과하지 않는 원형강관
+② 외경 대 부재 두께의 비, $`D/t`$가 <img src="../../assets/bb96c2ac22e7eb6814cab7f0c001f9f1d3cb53e92306cd0184ee21025b049ee4.gif" alt="KCSC image">를 초과하지 않는 원형강관
 
 ##### 3.4.2.2 제한사항
 
