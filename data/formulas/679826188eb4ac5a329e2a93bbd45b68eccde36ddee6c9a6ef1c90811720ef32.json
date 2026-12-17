@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{cases} X = \\int_{AB} f(F_j) e' dt \\\\ T = \\int_{AB}^{AB} \\tau(F_j) e' dt \\end{cases}"
+}
