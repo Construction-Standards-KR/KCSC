@@ -52,7 +52,7 @@ KDS 14 31 10의 해당 규정을 따른다.
 
 (5) 인장피로를 받는 볼트는 KDS 14 31 25(4.1.3)의 규정을 만족시켜야 한다.
 
-①  고장력볼트가 축방향의 피로하중을 받는 경우 볼트의 응력범위 <img src="../../assets/e6fe0c5e27bd325141a4a0c60b66d98a4c810027b30114b5abd71e4958d256d5.gif" alt="KCSC image">는 KDS 24 12 21 (4.3.1.4)에 규정된 충격을 포함하는 피로설계 활하중에 프라잉력을 합한 것이며 KDS 14 31 20 (식 (4.1-1))을 만족해야 한다. 볼트의 응력범위 산정에는 볼트의 공칭직경이 사용된다. 계산된 프라잉 작용력은 외부 하중으로 인한 작용력의 60 %를 초과해서는 안 된다. ASTM A307에 따른 저탄소강 볼트는 피로하중을 받는 연결부에 사용할 수 없다.
+①  고장력볼트가 축방향의 피로하중을 받는 경우 볼트의 응력범위 $`\Delta f`$는 KDS 24 12 21 (4.3.1.4)에 규정된 충격을 포함하는 피로설계 활하중에 프라잉력을 합한 것이며 KDS 14 31 20 (식 (4.1-1))을 만족해야 한다. 볼트의 응력범위 산정에는 볼트의 공칭직경이 사용된다. 계산된 프라잉 작용력은 외부 하중으로 인한 작용력의 60 %를 초과해서는 안 된다. ASTM A307에 따른 저탄소강 볼트는 피로하중을 받는 연결부에 사용할 수 없다.
 
 ② 프라잉 작용에 의한 인장력은 다음과 같다.
 
@@ -60,9 +60,9 @@ $$
 Q_u = \left( \frac{3b}{8a} - \frac{t^3}{328000} \right) P_u \tag{4.1-1}
 $$
 
-여기서, <img src="../../assets/590b3daab43dee12f03be9f468a45277a48f0357ba49ac7f441c661acae3bc39.gif" alt="KCSC image"> = 설계하중으로 인한 볼트 1개당 프라잉 인장력(N)으로서 압축인 경우는 0으로 한다.
+여기서, $`Q_u`$ = 설계하중으로 인한 볼트 1개당 프라잉 인장력(N)으로서 압축인 경우는 0으로 한다.
 
-<img src="../../assets/3b22ccb36663c8e342e1294b61a8ac4c0de28963b8bbc9dc221aaa061b4f91a5.gif" alt="KCSC image"> = 설게하중에 의한 볼트 1개당 인장력(N)
+$`P_u`$ = 설게하중에 의한 볼트 1개당 인장력(N)
 
 $`a`$   = 볼트의 중심에서 연단까지 거리(mm)
 
@@ -82,33 +82,33 @@ $`t`$   = 가장 얇은 연결부의 두께(mm)
 
 극한한계상태에 대한 저항계수 $`\phi`$는 다음 값을 취한다.
 
-휨에 대해                                           <img src="../../assets/af6cc268107a86279bcf3f9b5819871ba1eb9ae01b29d40fd781816da63ea770.gif" alt="KCSC image">
+휨에 대해                                           $`\phi_f = 1.00`$
 
-전단에 대해                                          <img src="../../assets/6637449567d3bde464e9d8cbf8d45616e76d0e19d7ea515e5ae7099dc2611025.gif" alt="KCSC image">
+전단에 대해                                          $`\phi_v = 1.00`$
 
-축방향 압축력에 대해(강재)                           <img src="../../assets/6a127492b5be20e62c77916c1ebd1f9e9a03c6ca07a57a35d1c23769e2a1ebd5.gif" alt="KCSC image">
+축방향 압축력에 대해(강재)                           $`\phi_c = 0.90`$
 
-축방향 압축력에 대해(합성부재)                       <img src="../../assets/6a127492b5be20e62c77916c1ebd1f9e9a03c6ca07a57a35d1c23769e2a1ebd5.gif" alt="KCSC image">
+축방향 압축력에 대해(합성부재)                       $`\phi_c = 0.90`$
 
-인장력에 대해(순단면 적용 시 파단)                   <img src="../../assets/58c21bced2283ecd3acb54b33ca7547c48f22fc65cea97c194dac2ff61f79ebb.gif" alt="KCSC image">
+인장력에 대해(순단면 적용 시 파단)                   $`\phi_u = 0.80`$
 
-인장력에 대해(총단면 적용 시 항복)                   <img src="../../assets/19969352f9b6d672045f6e173d161b5f4f2c1045df4f8b77b92b26f16a60847d.gif" alt="KCSC image">
+인장력에 대해(총단면 적용 시 항복)                   $`\phi_y = 0.95`$
 
-핀의 지압력에 대해                                   <img src="../../assets/2c9f38c3538e9ff859abd8567665ae1851ef5971246d5b2eb0d041bdf7925048.gif" alt="KCSC image">
+핀의 지압력에 대해                                   $`\phi_b = 1.00`$
 
-볼트의 지압력에 대해                                 <img src="../../assets/208338a06bea11867ace0f0c08bbef9c994e977d944b6dca71ad64fc334086a8.gif" alt="KCSC image">
+볼트의 지압력에 대해                                 $`\phi_{bb} = 0.80`$
 
-전단연결재에 대해                                   <img src="../../assets/e8dd83df235d23c8617327467350446084bf114140dddfb42f0836359403e74d.gif" alt="KCSC image">
+전단연결재에 대해                                   $`\phi_{sc} = 0.85`$
 
-인장력을 받는 고장력 볼트 F8T, F10T, F13T에 대해    <img src="../../assets/973c1b691676e627cb1f582dc00c307848316b5583ddbfba1afa88616f435826.gif" alt="KCSC image">
+인장력을 받는 고장력 볼트 F8T, F10T, F13T에 대해    $`\phi_t = 0.80`$
 
-인장력을 받는 일반볼트에 대해                       <img src="../../assets/973c1b691676e627cb1f582dc00c307848316b5583ddbfba1afa88616f435826.gif" alt="KCSC image">
+인장력을 받는 일반볼트에 대해                       $`\phi_t = 0.80`$
 
-전단력을 받는 고장력 볼트 F8T, F10T, F13T에 대해    <img src="../../assets/973c1b691676e627cb1f582dc00c307848316b5583ddbfba1afa88616f435826.gif" alt="KCSC image">
+전단력을 받는 고장력 볼트 F8T, F10T, F13T에 대해    $`\phi_t = 0.80`$
 
-전단력을 받는 일반볼트에 대해                       <img src="../../assets/a158b6c622914770d21b06d870c7b8bd6b9dadc19b0a6d8460e48ca44c9b190c.gif" alt="KCSC image">
+전단력을 받는 일반볼트에 대해                       $`\phi_s = 0.65`$
 
-블록전단에 대해                                     <img src="../../assets/81de88ea17e171931ecd7332b017044f3f8128a952f952132779aed890c2ef06.gif" alt="KCSC image">
+블록전단에 대해                                     $`\phi_{bs} = 0.80`$
 
 완전용입 그루브용접시의 용접 금속에 대해
 
@@ -152,7 +152,7 @@ $`t`$   = 가장 얇은 연결부의 두께(mm)
 
 · 강관 파일의 축방향력에 대해                    <img src="../../assets/6583d6699f09d8249533ec6dde13dad5d5d6cf2746f2614f75f25aee8cb4ca39.gif" alt="KCSC image">
 
-· 휨에 대해                                      <img src="../../assets/af6cc268107a86279bcf3f9b5819871ba1eb9ae01b29d40fd781816da63ea770.gif" alt="KCSC image">
+· 휨에 대해                                      $`\phi_f = 1.00`$
 
 항타시의 저항계수에 대해                             <img src="../../assets/38e1e5188cab88a90f594a278a8e6c49335f4aefe1ef9728d7ac625ee5aaa99f.gif" alt="KCSC image">
 
