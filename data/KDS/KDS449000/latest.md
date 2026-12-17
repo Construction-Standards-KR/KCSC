@@ -446,19 +446,19 @@ $`l = l_s`$                       ($`l_s/B \ge 1.5`$)
 
 <img src="../../assets/eaa078861b8e54806acbeec64540e70e0a92819a82e1a72b58383e044abd1237.png" alt="그림입니다.원본 그림의 이름: CLP000043e40154.bmp원본 그림의 크기: 가로 837pixel, 세로 347pixel">
 
-(가) <img src="../../assets/5a96d044c8c062bd940ec91ba5227a074c6724d8e603a08744dd45f8551d036e.gif" alt="l _{s} /B```&lt;`1.5">인 경우
+(가) $`l_s/B < 1.5`$인 경우
 
 <img src="../../assets/5545680e60a6de937c107277f0d1821da2a3b086c4198b5778dcda1785d772d7.png" alt="그림입니다.원본 그림의 이름: CLP000043e40001.bmp원본 그림의 크기: 가로 546pixel, 세로 352pixel">
 
-(나) <img src="../../assets/16e73548ab99b8c817a35a04d465399ea3858d7d5ef1ad32f8dd15acfffa1916.gif" alt="l _{s} /B``` GEQ `1.5">인 경우
+(나) $`l_s/B \geqq 1.5`$인 경우
 
 그림 4.7-1 경사암거의 경간방향
 
-(4) 경사 슬래브 부재에 대하여는 그림 4.7-2 (가)와  그림 4.7-2 (나)와 같이 철근을 배치한다. 그림에서 사각지간(<img src="../../assets/8fd5f7a88f316f8a2b86aa16d8a39af84a8f05bb5f5016b26df1135d007d35ee.gif" alt="l _{s}">) 방향에 철근을 배치하는 범위는 벽체중심선 직각방향보다 사각지간 방향으로 인장응력이 더 큰 범위로 하면 된다. 이 범위는 사각지간을 슬래브의 전 폭으로 나눈  <img src="../../assets/f8281c20e7164f02ed97756b10c53f74e735c160dc6bf4408f7799624b99e28c.gif" alt="l _{s} /B"> 가  1.5 이상인 경우에는 슬래브 전폭, <img src="../../assets/f8281c20e7164f02ed97756b10c53f74e735c160dc6bf4408f7799624b99e28c.gif" alt="l _{s} /B"> 가 1.5 미만인 경우에는 자유단에서 <img src="../../assets/83e8bd90241206e5741bae90ab68e57e4f9191957223f5265daffe8c5927e677.gif" alt="l _{s} /5"> 만큼 떨어진 위치까지로 한다.
+(4) 경사 슬래브 부재에 대하여는 그림 4.7-2 (가)와  그림 4.7-2 (나)와 같이 철근을 배치한다. 그림에서 사각지간($`l_s`$) 방향에 철근을 배치하는 범위는 벽체중심선 직각방향보다 사각지간 방향으로 인장응력이 더 큰 범위로 하면 된다. 이 범위는 사각지간을 슬래브의 전 폭으로 나눈  $`l_s/B`$ 가  1.5 이상인 경우에는 슬래브 전폭, $`l_s/B`$ 가 1.5 미만인 경우에는 자유단에서 $`l_s/5`$ 만큼 떨어진 위치까지로 한다.
 
 <img src="../../assets/efa4ccd3a0c105396050b7da2278c210cbd99d67471aab5ca42528d04dbff517.png" alt="그림입니다.원본 그림의 이름: CLP000043e40002.bmp원본 그림의 크기: 가로 1320pixel, 세로 696pixel">
 
-(가) <img src="../../assets/5a96d044c8c062bd940ec91ba5227a074c6724d8e603a08744dd45f8551d036e.gif" alt="l _{s} /B```&lt;`1.5">인 경우                (나) <img src="../../assets/16e73548ab99b8c817a35a04d465399ea3858d7d5ef1ad32f8dd15acfffa1916.gif" alt="l _{s} /B``` GEQ `1.5">인 경우
+(가) $`l_s/B < 1.5`$인 경우                (나) $`l_s/B \geqq 1.5`$인 경우
 
 그림 4.7-2 경사 암거의 철근 배치
 
@@ -466,15 +466,15 @@ $`l = l_s`$                       ($`l_s/B \ge 1.5`$)
 
 (1) 해석에 의하여 소요철근량을 산정한 휨부재단면의 경우 다음 값 중 큰 값 이상의 철근량을 배근하여야 한다.
 
-<img src="../../assets/800ad6c82c901c3ba23549969471975ea294d8338e194e8c6d08c9a9ea6436ef.gif" alt="A _{s,`min} = {0.25 sqrt {f _{ck}}} over {f _{y}} b _{w} d,````````````A _{s,`min} = {1.4} over {f _{y}} b _{w} d">
+$`A_{s,\text{min}} = \frac{0.25\sqrt{f_{ck}}}{f_y}b_w d, \quad A_{s,\text{min}} = \frac{1.4}{f_y}b_w d`$
 
-여기서, <img src="../../assets/7a45b3656d6ee487b1a7c9f277be4ad44677cac86687a46f7b5148a56eaed02c.gif" alt="A _{s}"> : 철근의 단면적 (<img src="../../assets/d49b457bdc6e9afe401cf9ab042d260e972d7d5cf9f37cfc4445c1c4aa6cc1d1.gif" alt="rmmm  ^{2}">)
+여기서, $`A_s`$ : 철근의 단면적 ($`\text{mm}^2`$)
 
-<img src="../../assets/61ab189a727fb1eea2dc1adaa2cd194d2bd763a5b0ec1767199845c61abaa5af.gif" alt="f _{ck}"> : 콘크리트의 설계기준압축강도(MPa)
+$`f_{ck}`$ : 콘크리트의 설계기준압축강도(MPa)
 
-<img src="../../assets/93b152f7dc23e8b42adaf1f45503caf8f7db0d8964acf996a3bb00057eb77951.gif" alt="f _y} "> : 철근의 항복강도(MPa)
+$`f_y`$ : 철근의 항복강도(MPa)
 
-<img src="../../assets/751969cc5c0d97f3c2a071ea45f503818922093b6a1bfcc510504594cc34df8d.gif" alt="b _{w}"> : 부재의 폭(mm)
+$`b_w`$ : 부재의 폭(mm)
 
 $`d`$ : 부재의 유효깊이(mm)
 
@@ -486,11 +486,11 @@ $`d`$ : 부재의 유효깊이(mm)
 
 (2) 수축과 온도변화에 대한 보강철근의 방향별 단면적은 다음 값을 만족하여야 한다.
 
-<img src="../../assets/1d2d0ffa6aa4c35096374f697d15958c258edcf19b7625f068c3483c62bba73e.gif" alt="A _{s}  GEQ 0.75``A _{g} `/`f _{yd}">
+$`A_s \geqq 0.75 A_g / f_{yd}`$
 
-여기서, $`A_g`$ : 부재의 총 단면적(<img src="../../assets/d49b457bdc6e9afe401cf9ab042d260e972d7d5cf9f37cfc4445c1c4aa6cc1d1.gif" alt="rmmm  ^{2}">)
+여기서, $`A_g`$ : 부재의 총 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/fe8e98eaa76997c1dfb0ac85ffc8382b73c21af191a52bdd1bf1fc2a7bc67b1d.gif" alt="f _{yd}"> : 철근의 설계기준항복강도(MPa)
+$`f_{yd}`$ : 철근의 설계기준항복강도(MPa)
 
 (3) 인장철근의 최소단면적은 필요한 수축철근량과 같아야 한다.
 
@@ -498,7 +498,7 @@ $`d`$ : 부재의 유효깊이(mm)
 
 (5) 상부슬래브 지간 중앙부 하면의 배력철근은 주철근량의 20% 이상 배근되어야 한다. 단, 벽체 부근의 상부 주철근과 같이 배력철근방향 휨모멘트가 발생하지 않는 영역은 예외로 한다.
 
-(6) 벽체의 수평 철근은 각 벽체의 표면에 배치되어야 한다. 수평 철근량은 수직 철근량의 25% 또는 <img src="../../assets/d2b046c977e1b3e7bf7170ffd5144cb41db2e8468d021fd37a7399310f2e356c.gif" alt="0.001A  _{c}"> ( $`A_c`$는 콘크리트단면적)중 큰 값 이상이어야 한다.
+(6) 벽체의 수평 철근은 각 벽체의 표면에 배치되어야 한다. 수평 철근량은 수직 철근량의 25% 또는 $`0.001 A_c`$ ( $`A_c`$는 콘크리트단면적)중 큰 값 이상이어야 한다.
 
 (7) 철근 최대간격에 관한 규정은 다음과 같다.
 
@@ -588,7 +588,7 @@ $`d`$ : 부재의 유효깊이(mm)
 
 ② 기반면에서의 설계속도응답스펙트럼은 표층지반(지표면으로부터 기반면 사이의 지반)의 응답을 고유주기에 따라 기반면의 응답으로 수정한 속도응답스펙트럼이다.
 
-③ 내진성능수준별 감쇠비(<img src="../../assets/203ef638f02585e8d58944ee89438f3cfc96a4f9df7b9fbb3045e72224a06ea5.gif" alt="xi ">, %단위)는 붕괴방지수준인 경우 20%를 적용한다. 발주처 요구에 따라 기능수행수준을 고려하는 경우는 10%를 적용한다. 단, 별도의 합리적인 해석에 의하여 감쇠비를 산정하는 경우 이를 적용할 수 있다.
+③ 내진성능수준별 감쇠비($`\xi`$, %단위)는 붕괴방지수준인 경우 20%를 적용한다. 발주처 요구에 따라 기능수행수준을 고려하는 경우는 10%를 적용한다. 단, 별도의 합리적인 해석에 의하여 감쇠비를 산정하는 경우 이를 적용할 수 있다.
 
 ④ 기반면에서의 설계속도응답스펙트럼은 ③ 에 따라 결정된 감쇠비를 적용하고 4.8.2(5)②에 따라 구한 암반지반 설계지반운동의 가속도 설계응답스펙트럼에서 다음 식 (4.8-1)으로부터 환산 할 수 있다.
 
@@ -596,13 +596,13 @@ $$
 S_v = \frac{T}{2\pi} S_a \tag{4.8-1}
 $$
 
-여기서,  <img src="../../assets/fb849f2af62cd15f0d2d7266ba73e92edc124e6571ab36ae0364b55157e9d8e8.gif" alt="S  _{v}"> : 스펙트럼속도 (m/s)
+여기서,  $`S_v`$ : 스펙트럼속도 (m/s)
 
 $`S_a`$ : 스펙트럼가속도 (m/s2)
 
-<img src="../../assets/513cfe5859dc632327ddaccdf70586527b6ec71c3361b86e58840d74b486575e.gif" alt="T``"> : 고유주기 (s)
+$`T`$ : 고유주기 (s)
 
-⑤ 유효수평지반가속도($`\mathcal{S}`$)를 행정구역에 따라 결정하는 경우 ③ 및 ④ 에 따라 구한 기반면에서의 설계속도응답스펙트럼 <img src="../../assets/fb849f2af62cd15f0d2d7266ba73e92edc124e6571ab36ae0364b55157e9d8e8.gif" alt="S_v">를 도시하면 그림 4.8-1와 같다.
+⑤ 유효수평지반가속도($`\mathcal{S}`$)를 행정구역에 따라 결정하는 경우 ③ 및 ④ 에 따라 구한 기반면에서의 설계속도응답스펙트럼 $`S_v`$를 도시하면 그림 4.8-1와 같다.
 
 <img src="../../assets/7ebeb7370c6fa30743291fbcc5bb14ae2f7e7afadeabb8d6583b8dd687b37a88.png" alt="그림입니다.원본 그림의 이름: CLP0000599c0003.bmp원본 그림의 크기: 가로 611pixel, 세로 408pixel">
 
@@ -786,7 +786,7 @@ $`S_a`$ : 스펙트럼가속도 (m/s2)
 
 ・철근 항복 강도(fy) = 400 MPa 이상
 
-・철근 콘크리트 단위중량(<img src="../../assets/bef778ff142ea5638531a0023f0a9c7682f809f4d7193725767ada4017438278.gif" alt="rmm_c">)=24.5 kN/㎥
+・철근 콘크리트 단위중량($`m_c`$)=24.5 kN/㎥
 
 (2) 토압
 
@@ -806,7 +806,7 @@ $$
 M_x = \int_0^x \frac{1}{2} K_o \times \gamma_t \times h x^2 \times (X - x) d x \\ = \frac{1}{2} K_o \times \gamma_t \int_0^x (\frac{x}{n} + h o)^2 (X - x) d x \\ = \frac{1}{2} K_o \times \gamma_t \left[ \frac{h o^2 \times X^2}{2} + \frac{h o \times X^3}{3n} + \frac{X^4}{12n^2} \right] \tag{6.3-1}
 $$
 
-여기서, <img src="../../assets/9aec805f5dc2f7cfc40fac8f1b636bda4204f60e66f9a6fb0fa1969e891e7445.gif" alt="rm n= {it l} / {h_n }">  마찬가지로,
+여기서, $`n = l / h_n`$  마찬가지로,
 
 $$
 V_x = \frac{1}{2} K_o \times \gamma_t \left[ h_0^2 X + \frac{h o X^2}{n} + \frac{X^3}{3n^2} \right] \tag{6.3-2}
@@ -818,27 +818,27 @@ $$
 m_A = \frac{M_{x=\ell}}{h_A} \times \alpha \qquad v_A = \frac{V_{x=\ell}}{h_A} \times \alpha \tag{6.3-3}
 $$
 
-여기서 <img src="../../assets/3ea8bf04ca90c91d2b308ff39b92b1c75b2410780c2ea0c2241bbf048f72fadc.gif" alt="rmM  _{x}"> : 날개벽 끝단에서 X의 위치에서의 휨모멘트(kN・m)
+여기서 $`M_x`$ : 날개벽 끝단에서 X의 위치에서의 휨모멘트(kN・m)
 
-<img src="../../assets/723f29bc20d57a3862e5fa773ce1c9f9b7c224e2175d60285aec84bdee0cce0a.gif" alt="rmV  _{x}"> : 날개벽에서의 X 위치에서의 전단력(kN)
+$`V_x`$ : 날개벽에서의 X 위치에서의 전단력(kN)
 
-<img src="../../assets/2d7348ee548890ec0c52bb54628d7f9c17cbb2ff2f51fc7b8e836669b6f20fc6.gif" alt="rmm  _{A}"> : 날개벽에서의 단위폭당 휨모멘트(kN・m/m)
+$`m_A`$ : 날개벽에서의 단위폭당 휨모멘트(kN・m/m)
 
-<img src="../../assets/b72ff5d71bc3413c5663b1a2c2280af44e9579c02c249f996c7109b0356dce74.gif" alt="rmv  _{A}"> : 날개벽에서의 단위폭당 전단력(kN/m)
+$`v_A`$ : 날개벽에서의 단위폭당 전단력(kN/m)
 
 $`\alpha`$  : 암거본체와 연결부의 강성영향에 의한 증가계수 $`\alpha`$=1.2
 
-<img src="../../assets/956dc57e54ee4034cb389a22a99f855fabda76129a86523911b70b8a06194399.gif" alt="rmK  _{o}"> : 1-sin∅=1-sin30°=0.5
+$`K_0`$ : 1-sin∅=1-sin30°=0.5
 
 ∅ : 쌓기 재료 내부 마찰각
 
-<img src="../../assets/2f30d9960705014d0bee07078e85dd1a9677f03f2ca8f5353678b70f67a36e67.gif" alt="rmh  _{A}"> : 날개벽 부근의 유효깊이(m)
+$`h_A`$ : 날개벽 부근의 유효깊이(m)
 
-<img src="../../assets/a4496c8cf847923c3da3087da987553f82ff0a0c8612cde86a230b17b3bbd083.gif" alt="rmh  _{O}"> : 날개벽 단부에서 수직부의 높이(m)
+$`h_0`$ : 날개벽 단부에서 수직부의 높이(m)
 
-<img src="../../assets/66fed973654de09cc65cad7b1d96176fb1467eddb421269af455fe25f8c3629b.gif" alt="rmh  _{n}"> : 날개벽 단부에서 경사부의 높이(m)
+$`h_n`$ : 날개벽 단부에서 경사부의 높이(m)
 
-<img src="../../assets/443c9b59b9021941a6dd63675df3b01f52647023c759feb7eef36ee827201285.gif" alt="rmgamma _t"> : 흙의 단위중량 =19.0 kN/㎥
+$`\gamma_t`$ : 흙의 단위중량 =19.0 kN/㎥
 
 <img src="../../assets/6f00e25a62f3201b62c6f65ffed83228e798414afda748a57025fd2da14cdef8.png" alt="KCSC image">
 
