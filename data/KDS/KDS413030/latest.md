@@ -3918,7 +3918,7 @@ $`f_c`$ :  하중조합에 따른 덧판의 압축응력
 
 (1) 압축재의 설계
 
-공칭압축강도 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image">은 4.7.6.1(1)①절 ~ 4.7.6.1(1)③절에서 규정한 <img src="../../assets/771a0f7fda434ac4f15ed1c183bffbcb5f9fd2486fa6f5e4bbde669f3abb198c.gif" alt="KCSC image">, <img src="../../assets/1ece130c7a9324d040ad6d4b6e6218857d4a6c41c43cadec97bb96cfd6261890.gif" alt="KCSC image"> 및 <img src="../../assets/9c1c8ff69bd37b50a8dee1e6336b6ea5a35f4de9505b51bf53baffd4a7ab6bed.gif" alt="KCSC image">중에서 최솟값으로 한다. 1.5.4의 기하학적 및 재료적 제한을 만족하는 부재에 대한  강도저항계수는 다음과 같다.
+공칭압축강도 $`P_n`$은 4.7.6.1(1)①절 ~ 4.7.6.1(1)③절에서 규정한 <img src="../../assets/771a0f7fda434ac4f15ed1c183bffbcb5f9fd2486fa6f5e4bbde669f3abb198c.gif" alt="KCSC image">, <img src="../../assets/1ece130c7a9324d040ad6d4b6e6218857d4a6c41c43cadec97bb96cfd6261890.gif" alt="KCSC image"> 및 <img src="../../assets/9c1c8ff69bd37b50a8dee1e6336b6ea5a35f4de9505b51bf53baffd4a7ab6bed.gif" alt="KCSC image">중에서 최솟값으로 한다. 1.5.4의 기하학적 및 재료적 제한을 만족하는 부재에 대한  강도저항계수는 다음과 같다.
 
 $`\phi_c`$  = 0.85
 
@@ -4040,7 +4040,7 @@ $`\phi_b`$  = 0.90
 
 이 규정은 한쪽 플랜지만 관통 파스너로 데크 또는 외장판에 부착되고 길이방향 축으로 중심 하중을 받는 C형 또는 Z형 단면에 적용하여야 한다. 단순경간 또는 연속경간의  C형 또는 Z형 단면의 공칭압축강도는 다음의 ①과 ②에 따라 산정한다. 4.3.4절에 따른 단면형상변형좌굴에 대한 고려사항은 제외할 수 있다.
 
-①  약축 공칭압축강도 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image">은 식 4.7-7에 따라 산정한다. 설계압축강도는 이 절의 강도저항계수를 사용하여 1.6.3.3에 따라 산정한다.
+①  약축 공칭압축강도 $`P_n`$은 식 4.7-7에 따라 산정한다. 설계압축강도는 이 절의 강도저항계수를 사용하여 1.6.3.3에 따라 산정한다.
 
 $$
 P_n = C_1 C_2 C_3 A E/29500 \tag{4.7-7}
@@ -4318,7 +4318,7 @@ $$
 
 <img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">
 
-② 유효면적에 작용하는 전단에 대한 공칭강도 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image">은 식 (4.8-2)과 식 (4.8-3)으로 산정한 값 중에서 작은 값이어야 한다.
+② 유효면적에 작용하는 전단에 대한 공칭강도 $`P_n`$은 식 (4.8-2)과 식 (4.8-3)으로 산정한 값 중에서 작은 값이어야 한다.
 
 $$
 P_n = L t_e 0\cdot 6 F_{xx} \tag{4.8-2}

@@ -486,7 +486,7 @@ $$
 
 <img src="../../assets/7bf2857c8dd36b4c7c90229f92d77800a668740c67c28ce32e58fbf80dd05af5.gif" alt="KCSC image"> : 핀의 소성단면계수 (mm3)
 
-(2) 휨모멘트를 받는 핀의 설계전단강도 $`\phi V_n`$은 다음과 같이 산정한다.(<img src="../../assets/bf77d820ba9fc9bd752756ead22f33581edbf690d95d53918914abfa87d8e70d.gif" alt="KCSC image">)
+(2) 휨모멘트를 받는 핀의 설계전단강도 $`\phi V_n`$은 다음과 같이 산정한다.($`\phi = 0.9`$)
 
 $$
 V_n = 0.6 F_y A_p \tag{4.1-15}

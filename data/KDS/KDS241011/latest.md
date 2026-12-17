@@ -1798,7 +1798,7 @@ $$
 
 여기서, <img src="../../assets/04dfba4b489cae11372b233198fa5830a4c3c78b01139f90ce32c15b43be4ac0.gif" alt="KCSC image"> = 휨이 발생하는 면내의 기둥 한쪽단에 강결된 부재의 물성치 합
 
-<img src="../../assets/04f3916929f0c545cae9ff886d71b9dede881ac0142a84b0a4bf0761539ed29b.gif" alt="KCSC image"> = 기둥의 단면 2차 모멘트(mm4)
+$`I_c`$ = 기둥의 단면 2차 모멘트(mm4)
 
 $`L_c`$ = 기둥의 브레이싱이 되지 않은 길이(mm4)
 

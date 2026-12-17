@@ -138,7 +138,7 @@ $$
 
 $`F_y`$ : 항복강도(MPa)
 
-<img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image"> : 공칭인장강도(N)
+$`P_n`$ : 공칭인장강도(N)
 
 ##### 4.1.3.2 유효순단면의 파단한계상태
 
@@ -300,7 +300,7 @@ $`d`$ : 핀직경(mm)
 
 #### 4.2.1 일반규정
 
-(1) 설계압축강도 <img src="../../assets/ba5ce805adb40643bfada1ba86fd963a7e9752db737d75674f4b15bdd679749c.gif" alt="KCSC image">은 다음과 같이 산정한다. 공칭압축강도 $`P_n`$은 적용하는 휨좌굴, 비틀림좌굴, 휨-비틀림좌굴의 한계상태 중 작은 값으로 한다. 강도저항계수는 <img src="../../assets/90e615db2221865885a418bc6d8a4d24dbbd4d55b548f87b74239b5caf8028d3.gif" alt="KCSC image">을 적용한다. 표 4.2-1은 압축부재 단면의 형상과 세장판 유무에 따라 적용하는 절과 그 한계상태를 나타낸다.
+(1) 설계압축강도 $`\phi_c P_n`$은 다음과 같이 산정한다. 공칭압축강도 $`P_n`$은 적용하는 휨좌굴, 비틀림좌굴, 휨-비틀림좌굴의 한계상태 중 작은 값으로 한다. 강도저항계수는 <img src="../../assets/90e615db2221865885a418bc6d8a4d24dbbd4d55b548f87b74239b5caf8028d3.gif" alt="KCSC image">을 적용한다. 표 4.2-1은 압축부재 단면의 형상과 세장판 유무에 따라 적용하는 절과 그 한계상태를 나타낸다.
 
 <table><caption>표 4.2-1 압축부재에 적용하는 절과 한계상태</caption><tbody><tr> <td rowspan="2"> 단면 </td> <td colspan="2"> 세장판이 없는 경우 (비세장판 단면) </td> <td colspan="2"> 세장판이 있는 경우 (세장판 단면) </td></tr><tr> <td> 절 </td> <td> 한계상태 </td> <td> 절 </td> <td> 한계상태 </td></tr><tr> <td> <code>I</code> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/15b7ebb7b71096a708d6bc37777311d0b691c52dada78c3220e55bef332df48d.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/c4590a9607ee1d41e738de9ddce760fa94de967ef6089743be23a94d8d1f257c.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 </td></tr><tr> <td> <img src="../../assets/e37c721c205a3acc90c4eb20cd7346429e5a25f4bd466db9c2d3110bdc7116cb.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 </td></tr><tr> <td> <img src="../../assets/81fa7e1da0358993b8c9e379b829cef12d35ca3a18123edbc42673a9a6f6e8ac.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/c46042e5e0f5f4e02e0a4f02b8412a3653f93ddc737342e276feca52b25dae2d.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 4.2.6 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.6 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/35e4eaa9ed94ab4c2080dc3f8a8898511378ca99f9e4cae77c20126fad7efc3c.png" alt="KCSC image"> </td> <td> 4.2.5 </td> <td>   </td> <td> 4.2.5 </td> <td>   </td></tr><tr> <td> <img src="../../assets/5c5c8a820d5b3afd8e82e52f5a731bb85a6bbc15f31229d0f33bce4a2b27101d.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 해당없음 </td> <td> 해당없음 </td></tr><tr> <td> ㄱ형강을 제외한 비대칭 단면 </td> <td> 4.2.4 </td> <td> 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨비틀림좌굴 </td></tr></tbody></table>
 
@@ -4268,7 +4268,7 @@ $`M_n`$은 <img src="../../assets/226925ce91287a2e80167fd13cba0f030fd9630dbd7cba
 
 여기서, $`P_u`$ : 설계축방향하중(N)
 
-<img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image"> : 4.2.8.2에 규정된 공칭압축강도(N)
+$`P_n`$ : 4.2.8.2에 규정된 공칭압축강도(N)
 
 $`\phi_c`$ : 강도한계상태에서 압축에 대한 강도저항계수
 
