@@ -550,7 +550,7 @@ $`M_1`$:보의 횡지지점 모멘트 중에서 작은 값 (N·mm)
 
 $`M_2`$ :보의 횡지지점 모멘트 중에서 큰 값 (N·mm)
 
-<img src="../../assets/91923caa3e9e361936cdaedbdc29b468c6b3aa2fd5c4600f7abf3a0104b0cc9e.gif" alt="KCSC image">는 단곡률 휨의 경우 부(-), 복곡률 휨의 경우 정(+)로 한다.
+$`(M_1/M_2)`$는 단곡률 휨의 경우 부(-), 복곡률 휨의 경우 정(+)로 한다.
 
 ③ ㄷ형강인 경우 식 (4.5-10)을 적용한다.
 
@@ -596,7 +596,7 @@ $$
 F_b = 0.66 F_y \tag{4.5-14}
 $$
 
-① 단면의 높이 폭비 <img src="../../assets/52e95fce50ea5c3bc00156f0cfd15ffb98d36ebe0e7d55f2d00e1423950941a9.gif" alt="KCSC image">는 6 이하이어야 한다.
+① 단면의 높이 폭비 $`d/b`$는 6 이하이어야 한다.
 
 ② 플랜지의 두께 $`t_p`$는 복부의 두께$`t_w`$의 2배 이하이어야 한다.
 
@@ -610,7 +610,7 @@ $$
 L_c = 8,300 \frac{b}{F_y} \tag{4.5-16}
 $$
 
-여기서,  <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image">의 기호는 4.5.2.1에 따른다.
+여기서,  $`M_1/M_2`$의 기호는 4.5.2.1에 따른다.
 
 (2) (1)항의 적용범위를 벗어난 조밀단면과 비조밀단면의 경우
 
@@ -630,7 +630,7 @@ $$
 
 (2) 전단면적에 대한 허용전단응력 $`F_v`$는 다음과 같이 산정한다.
 
-①  <img src="../../assets/c4e56112651f524f96fcb721a11d389c0036923468a9d7b2de5faedebc069ddb.gif" alt="KCSC image">인 경우
+①  $`h/t_w \le 1,000/\sqrt{F_y}`$인 경우
 
 $$
 F_v = 0.4 F_y \tag{4.5-18}
@@ -638,19 +638,19 @@ $$
 
 이 경우 전단면적은 보의 전체 높이$`d`$와 복부 두께$`t_w`$의 곱으로 산정한다.
 
-②  <img src="../../assets/d5c3e134a24ac1868b639626ec3d0900a0e4bca7ffa17751ac7cc49633b94f29.gif" alt="KCSC image"> 인 경우
+②  $`h/t_w > 1,000/\sqrt{F_y}`$ 인 경우
 
 $$
 F_v = \frac{F_y}{2.89} C_v \le 0.4 F_y \tag{4.5-19}
 $$
 
-여기서, <img src="../../assets/33fcf855378e61b710a7ce63c9a6740cca2a46f0b7dd3a9d9583b03630878eab.gif" alt="KCSC image"> 이면 <img src="../../assets/31c9c49481ba5b98cc0e1a3a37d2967735f7b8da9e942e0b49bd86c24b392199.gif" alt="KCSC image">
+여기서, $`C_v \le 0.8`$ 이면 $`C_v = \frac{310,000k_v}{F_y(h/t_w)^2}`$
 
-<img src="../../assets/ae3c35eb260f471e4bb83ff9a6199c51453429043da4b1e5fe1828f23dc83334.gif" alt="KCSC image"> 이면 <img src="../../assets/55d8e2b50378f7ce06b290d88df09d7e19358358030bac840f4beaff766d9c73.gif" alt="KCSC image">
+$`C_v > 0.8`$ 이면 $`C_v = \frac{500}{h/t_w}\sqrt{\frac{k_v}{F_y}}`$
 
-<img src="../../assets/1797a0d962bd8d6b37bd666afa13b87c6af535d4271bd6a1a24467bcd53347bd.gif" alt="KCSC image">이면 <img src="../../assets/1cb4abd0c125a9bc554910dd749e8040762a8fe80e37e9b51fbd896e1284fbc4.gif" alt="KCSC image">
+$`a/h \le 1.0`$이면 $`k_v = 4 + \frac{5.34}{(a/h)^2}`$
 
-<img src="../../assets/cb0b353ec360cfe7ec8577a98a17384f203a17cbb4a32fa544f5250246538b2e.gif" alt="KCSC image">이면 <img src="../../assets/f73b98727e6e4cc714422a6d5b6de7e3b0c6cb53dd7359766d73154f600a0eab.gif" alt="KCSC image">
+$`a/h > 1.0`$이면 $`k_v = 5.34 + \frac{4}{(a/h)^2}`$
 
 $`a`$ : 수직 보강재 간격
 
@@ -666,7 +666,7 @@ $`\hbar`$ : 플랜지 사이의 순  높이
 
 (1) $`h / t_w`$&gt; 260이고 최대전단응력 $`F_v`$가 식 (4.5-19)보다 큰 경우 수직보강재가 필요하다.
 
-(2) 보강재가 필요한 경우, 그 간격은 전단응력이 식 (4.5-19) 또는 식 (4.5-42)의 허용전단응력을 초과하지 않도록 하여야 하며 다음 식 (4.5-20)을 만족하여야 한다. 다만, 식 (4.5-20)의 <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">값은 3.0을 초과할 수 없다.
+(2) 보강재가 필요한 경우, 그 간격은 전단응력이 식 (4.5-19) 또는 식 (4.5-42)의 허용전단응력을 초과하지 않도록 하여야 하며 다음 식 (4.5-20)을 만족하여야 한다. 다만, 식 (4.5-20)의 $`a/h`$값은 3.0을 초과할 수 없다.
 
 $$
 \frac{a}{h} \leqq [\frac{260}{(h/t_{\omega})}]^2 \tag{4.5-20}
@@ -688,15 +688,15 @@ $$
 d = d_0 (1 + \gamma \frac{z}{L}) \tag{4.5-21}
 $$
 
-여기서,   <img src="../../assets/8df34ef0dee5a0586ff49b8e50071729a0826374209b3b75b569d9ce89c2b968.gif" alt="KCSC image">: 변단면 부재에서 작은 단면의 높이 (mm)
+여기서,   $`d_0`$: 변단면 부재에서 작은 단면의 높이 (mm)
 
-<img src="../../assets/93a6685c3ee47276b7502f890570f81924e3d4b9e0bccfaf97ec32b598467e39.gif" alt="KCSC image"> : 변단면 부재에서 큰 단면의 높이 (mm)
+$`d_L`$ : 변단면 부재에서 큰 단면의 높이 (mm)
 
-<img src="../../assets/cd7fb330c4f302104232ce819db101bbad578f150350a784bd0f1c5828e877b8.gif" alt="KCSC image">로서 <img src="../../assets/bb0b68e9653eb1a014adb994ffeb298cf64d21dac51621622c3c197544ac08bf.gif" alt="KCSC image"> 와 6.0중 작은 값 이하
+$`\gamma = (d_L - d_0)/d_0`$로서 $`0.26S(L/d_0)`$ 와 6.0중 작은 값 이하
 
-<img src="../../assets/9fd210501c0e6c1dd7d5164df5576ea7d038a88f5e114bf14db7e8dbdd6fc90a.gif" alt="KCSC image"> : 변단면 부재의 작은 단면에서부터의 거리 (mm)
+$`2`$ : 변단면 부재의 작은 단면에서부터의 거리 (mm)
 
-<img src="../../assets/17b310bbf267e7dfe59ffcc3fc9c646038be794f88b30a91755443a355e60f14.gif" alt="KCSC image"> : 변단면 부재의 비지지길이 (mm)
+$`L`$ : 변단면 부재의 비지지길이 (mm)
 
 ##### 4.5.5.2 허용인장응력
 
@@ -706,41 +706,41 @@ $$
 
 (1) 변단면 압축부재의 허용압축응력 $`F_{cy}`$는 유효세장비 $`S`$에 따라 다음과 같이 산정한다.
 
-① <img src="../../assets/8f33f52918ccf770407e04a16fd0de1c70ca26669d212ac2d0b44fc13d4cf3e0.gif" alt="KCSC image"> 인 경우
+① $`S \leqq C_c`$ 인 경우
 
 $$
 F_{c\gamma} = \frac{(1.0 - \frac{S^2}{2C_c^2})F_y}{\frac{5}{3} + \frac{3S}{8C_c} - \frac{S^3}{8C_c^3}} \tag{4.5-22}
 $$
 
-②  <img src="../../assets/0ff28aee4848e082ef610004b2e90388ae9ec3a6769a408f84c8d7613aa9cf32.gif" alt="KCSC image"> 인 경우
+②  $`S > C_c`$ 인 경우
 
 $$
 F_{c\gamma} = \frac{12\pi^2 E_s}{23S^2} \tag{4.5-23}
 $$
 
-여기서, <img src="../../assets/aed200e41831f527a7e103e0fce89b44d55dd8c8911fb3861306b69c127ead7e.gif" alt="KCSC image">: 약축 휨에 대해서는 <img src="../../assets/70dfee98baa16d58c542bd437e4a4a649b4ad073a31a97ddd47ec31e48314b97.gif" alt="KCSC image">이고, 강축 휨에 대해서는 <img src="../../assets/ba2cd89d1d0691be2ca50a873f100f892e19c3a839ec31d22bfdbb275def5e0e.gif" alt="KCSC image">
+여기서, $`S`$: 약축 휨에 대해서는 $`KL/r_{oy}`$이고, 강축 휨에 대해서는 $`K_y L/r_{ox}`$
 
-<img src="../../assets/95e53e8a7ea6a6b00d89117c1b192ac9543c544a9504a0df488a14a465763bc7.gif" alt="KCSC image"> : 등단면 부재의 유효길이계수
+$`K`$ : 등단면 부재의 유효길이계수
 
-<img src="../../assets/ff8c36b4921be4083a545100860fad1c4843bf62632076b68b74dda8c0a91f8e.gif" alt="KCSC image">: 등단면 부재의 유효길이 (mm)
+$`KL`$: 등단면 부재의 유효길이 (mm)
 
-<img src="../../assets/5e30cd08d541db475db1b29909df741dc1eeb6501fe854d12e26dc9ca8f42519.gif" alt="KCSC image">: 이론적 해석에 의해 결정된 변단면 부재의 유효길이계수
+$`K_y`$: 이론적 해석에 의해 결정된 변단면 부재의 유효길이계수
 
-<img src="../../assets/64d9e633842c0562023c1f60656c29c12efa42a04fb6b8717e62a103831e3649.gif" alt="KCSC image">: 변단면 부재의 작은 단면에서 강축에 대한 단면2차반경 (mm)
+$`r_{ox}`$: 변단면 부재의 작은 단면에서 강축에 대한 단면2차반경 (mm)
 
-<img src="../../assets/598891faefcdeb68bc152b80875ad08b83bc6e21445efb7a73175058cd4680fe.gif" alt="KCSC image">: 변단면 부재의 작은 단면에서 약축에 대한 단면2차반경 (mm)
+$`r_{oy}`$: 변단면 부재의 작은 단면에서 약축에 대한 단면2차반경 (mm)
 
 ##### 4.5.5.4 허용휨응력
 
 (1) 변단면부재의 허용휨응력 $`F_{by}`$는 다음과 같이 산정한다.
 
-① <img src="../../assets/3d7931196bee5b554f651e9bc49f66f84386686392f2ed62a827d932dbb313e3.gif" alt="KCSC image"> 인 경우
+① $`F_{by} \le F_y/3`$ 인 경우
 
 $$
 F_{b\gamma} = \frac{2}{3} [1.0 - \frac{F_y}{6B\sqrt{F_{s\gamma}^2 + F_{\omega\gamma}^2}}] F_y \le 0.6F_y \tag{4.5-24}
 $$
 
-②  <img src="../../assets/65266c91e91f7ce09f64f2423de7393991030b48099cdd4f71b2a1395e6b9a05.gif" alt="KCSC image"> 인 경우
+②  $`F_{by} > F_y/3`$ 인 경우
 
 $$
 F_{b\gamma} = B \sqrt{F_{s\gamma}^2 + F_{\omega\gamma}^2} \tag{4.5-25}
@@ -764,9 +764,9 @@ $$
 d_{\omega} = 1.0 + 0.00385\gamma \sqrt{L/r_{T0}} \tag{4.5-29}
 $$
 
-여기서, <img src="../../assets/c1c5ceff78b6e52247bba9328eed7ab54c0a22df7e097a9f43437261f19a562c.gif" alt="KCSC image">:변단면 내 작은 단면에서 압축플랜지와 압축복부 부분의 1/3을 합한 단면의 복부 축에 대한 단면2차반경 (mm)
+여기서, $`\gamma_{M0}`$:변단면 내 작은 단면에서 압축플랜지와 압축복부 부분의 1/3을 합한 단면의 복부 축에 대한 단면2차반경 (mm)
 
-<img src="../../assets/c5fdbba3b0d24c9e8931df1f1e5bd1c413d2714775eb5a353bb86f7178340d4f.gif" alt="KCSC image">:압축플랜지의 단면적 (mm2)
+$`A_f`$:압축플랜지의 단면적 (mm2)
 
 ③ 또한 $`B`$는 다음과 같이 결정된다.
 
@@ -776,13 +776,13 @@ $$
 B = 1.0 + 0.37 \left(1.0 - \frac{M_1}{M_2}\right) + 0.5\gamma \left(1.0 - \frac{M_1}{M_2}\right) \ge 1.0 \tag{4.5-30}
 $$
 
-나. 비지지길이가 거의 동일한 두 인접 구간 중 큰 단면을 갖는 구간에서 최대휨응력 <img src="../../assets/c7736636c9f8d664e1b91316fb451623999416c792bc6f84182fd4ef54a3d6ab.gif" alt="KCSC image">가 발생하고, <img src="../../assets/0f583a81c860e0a4a81593ba97d23a8682202fe345150e2f4b91cf58914641aa.gif" alt="KCSC image">은 부재의 2구간 중 작은 단부에서의 휨응력이면
+나. 비지지길이가 거의 동일한 두 인접 구간 중 큰 단면을 갖는 구간에서 최대휨응력 $`f_{b2}`$가 발생하고, $`f_{b1}`$은 부재의 2구간 중 작은 단부에서의 휨응력이면
 
 $$
 B = 1.0 + 0.58 \left(1.0 - \frac{f_{b1}}{f_{b2}}\right) + 0.7\gamma \left(1.0 - \frac{f_{b1}}{f_{b2}}\right) \ge 1.0 \tag{4.5-31}
 $$
 
-다. 부재의 비지지길이가 거의 동일한 인접한 2구간 중 작은 단면의 단부에서 최대휨응력 <img src="../../assets/c7736636c9f8d664e1b91316fb451623999416c792bc6f84182fd4ef54a3d6ab.gif" alt="KCSC image">가 발생하고, <img src="../../assets/0f583a81c860e0a4a81593ba97d23a8682202fe345150e2f4b91cf58914641aa.gif" alt="KCSC image">은 부재의 2구간 중 큰 단면의 단부에서의 휨응력이면
+다. 부재의 비지지길이가 거의 동일한 인접한 2구간 중 작은 단면의 단부에서 최대휨응력 $`f_{b2}`$가 발생하고, $`f_{b1}`$은 부재의 2구간 중 큰 단면의 단부에서의 휨응력이면
 
 $$
 B = 1.0 + 0.55 \left( 1.0 + \frac{f_{b1}}{f_{b2}} \right) + 2.2 \gamma \left( 1.0 + \frac{f_{b1}}{f_{b2}} \right) \ge 1.0 \tag{4.5-32}
@@ -1164,7 +1164,7 @@ $`f_0`$ : 휨압축응력 (MPa)
 
 $`C_m`$ :  1) 휨면 내에서 절점의 이동이 구속되고, 그 지지점 사이에 수평하중을 받지 않는 골조 내에서 구속된 압축부재의 경우 : <img src="../../assets/f348ae53c4523c9407484fcb0d84f2e7c1c005619cbfae0eae3de9698f7a05c7.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image">는 휨면 내에서 구속되지 않은 부재 양단부 모멘트 중 큰 단부모멘트에 대한 작은 단부모멘트의 비율이다. 그리고<img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image">의 부호는 부재가 단곡률 휨인 경우 부(-), 복곡률 휨인 경우 정(+)이다.
+여기서, $`M_1/M_2`$는 휨면 내에서 구속되지 않은 부재 양단부 모멘트 중 큰 단부모멘트에 대한 작은 단부모멘트의 비율이다. 그리고$`M_1/M_2`$의 부호는 부재가 단곡률 휨인 경우 부(-), 복곡률 휨인 경우 정(+)이다.
 
 2\) 하중면 내에서 절점 이동이 구속되어 있고, 그 지지점 사이에 수평하중을 받는 골조 내의 압축부재에 대해서 $`C_m`$의 값은 엄밀한 해석에 의하지 않는 경우 다음 값을 따른다.
 
