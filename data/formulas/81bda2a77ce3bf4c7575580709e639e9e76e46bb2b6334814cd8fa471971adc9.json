@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "m_{ot} = \\sqrt{\\frac{S}{5}}(1.80L - \\frac{320}{L}\\sqrt{\\frac{L}{S}})"
+}
