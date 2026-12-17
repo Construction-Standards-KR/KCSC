@@ -1054,7 +1054,7 @@ $$
 
 <img src="../../assets/e6b98140db355ee83c0a04b482b52b63e02d14488ec2815ca1b2579c7db1a22b.gif" alt="KCSC image">：$`m`$차 모드벡터의 $`i`$층 성분
 
-<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">：유효건물중량 $`W`$중 $`i`$층의 유효중량으로 <img src="../../assets/b17c2b61daae6ad739404829911bac3192496d849d46eb8503b06937e1104ec9.gif" alt="KCSC image">는 모든 고정하중 및 다음의 하중을 포함한다.
+<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">：유효건물중량 $`W`$중 $`i`$층의 유효중량으로 $`W`$는 모든 고정하중 및 다음의 하중을 포함한다.
 
 ① 창고로 쓰이는 공간에서는 활하중의 최소 25%(공용 차고와 개방된 주차장 건물의 경우에는 활하중은 포함시킬 필요가 없음)
 

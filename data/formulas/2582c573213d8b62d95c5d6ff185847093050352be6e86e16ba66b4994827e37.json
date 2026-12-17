@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "-1 + \\sqrt{\\frac{2(1 + R_e)}{R_e} + \\frac{F_{yb}(2 + R_e) D^2}{2 F_{em} t_s^2}}"
+}
