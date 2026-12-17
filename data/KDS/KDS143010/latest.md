@@ -1874,7 +1874,7 @@ $$
 \delta = 0\cdot 045 \frac{P R^3}{E I} \tag{4.8-5(b)}
 $$
 
-여기서, <img src="../../assets/7a7b7c4ef0acf65fd561b9ab7ff0135f7d2aa8b0f4f2a5a3506b8bccb33b2b19.gif" alt="KCSC image"> : 작용하중 (N)
+여기서, $`P`$ : 작용하중 (N)
 
 <img src="../../assets/e7caaddf2229e87be2de1167a14d036f70eb1dbec65ddbacb2f1cf57d048ad5d.gif" alt="KCSC image">  : 링보강재의 단면 2차 모멘트 (mm4)
 
@@ -2900,7 +2900,7 @@ $$
 
 여기서, $`F`$ : 부재에 작용하는 단위길이당의 파력
 
-<img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 해수 단위중량 (=10.06kN/m3)
+$`\omega`$ : 해수 단위중량 (=10.06kN/m3)
 
 $`a`$ : 중력가속도
 

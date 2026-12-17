@@ -1482,7 +1482,7 @@ $`b`$ = 긴 지간의 길이
 
 <table><caption>표 4.6-2 등분포 고정하중에 의한 바닥판의 단위폭(1m)당 설계휨모멘트(kN․m/m)</caption><tbody><tr> <td> 판의 구분 </td> <td> 휨모멘트의 종류 </td> <td> 바닥판 지간방향의 휨모멘트 </td></tr><tr> <td> 단순판 </td> <td> 지간 휨모멘트 </td> <td> <code>+wl_d^2/S</code> </td></tr><tr> <td> 캔틸레버판 </td> <td> 지점 휨모멘트 </td> <td> <code>-wl_d^2/2</code> </td></tr><tr> <td rowspan="2"> 연속판 </td> <td> 지간 휨모멘트 </td> <td> <code>+wl_d^2/10</code> </td></tr><tr> <td> 지점 휨모멘트 </td> <td> <code>- w l_d^2 /10</code> </td></tr></tbody></table>
 
-여기서,  <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image">= 등분포 고정하중(kN/m2)
+여기서,  $`\omega`$= 등분포 고정하중(kN/m2)
 
 <img src="../../assets/5802548d4eb34cef45504ebabdad488dab94e73c296d8c49a4b76b5612315d0a.gif" alt="KCSC image">= 고정하중에 대한 바닥판의 지간(m)
 
