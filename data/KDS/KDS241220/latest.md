@@ -300,7 +300,7 @@ $$
 
 <img src="../../assets/e18c68654ed4f62a331648f6988f5603f9f062515d5fe223c3403cc0f6f15d67.gif" alt="v  _{f}"> ：홍수시의 최대유속 (m/s)
 
-한편, 작용위치는 평상시는<img src="../../assets/ef652baf646286322a5bb6f18cb9442d213496700e82feefab5f794b4838fd4c.gif" alt="b`">에서 <img src="../../assets/564019115ca6f2ca9cecbd3110bff8823e152ceda48d20df88396036a3c65739.gif" alt="0.6`H  _{n} `">까지, 홍수 시는 <img src="../../assets/4809bd7cc870e2f86a717a8138dd45f57cd88a9f8cfe45a82233befa551b6838.gif" alt="b prime `">에서 <img src="../../assets/3d786bb58a6e950f394d4f994e27961396a15efa81660aa789420ba1f25dd945.gif" alt="0.6`H  _{f} `">의 높이가 된다.
+한편, 작용위치는 평상시는$`b`$에서 <img src="../../assets/564019115ca6f2ca9cecbd3110bff8823e152ceda48d20df88396036a3c65739.gif" alt="0.6`H  _{n} `">까지, 홍수 시는 <img src="../../assets/4809bd7cc870e2f86a717a8138dd45f57cd88a9f8cfe45a82233befa551b6838.gif" alt="b prime `">에서 <img src="../../assets/3d786bb58a6e950f394d4f994e27961396a15efa81660aa789420ba1f25dd945.gif" alt="0.6`H  _{f} `">의 높이가 된다.
 
 <img src="../../assets/1e9761f73ec845cc59c67f550ec996743c548010f5a3bc9b5db4150f2d377a41.gif" alt="KCSC image">
 
