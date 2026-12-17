@@ -780,9 +780,9 @@ $$
 
 <img src="../../assets/bc83384d369f021884684fc07e576e7f7284f525ac77f53ac551749cb4cb2410.gif" alt="KCSC image"> : 송풍관의 단면적 (㎡)     γ : 공기의 비중량 (일반적으로 1.2kg/㎥)
 
-<img src="../../assets/965995570d94833074efa30b65a79f4f3a2812f432409b708a24ff1c9cc315a8.gif" alt="KCSC image"> : 팬의 풍량 (㎥/min)     <img src="../../assets/1b1695e50c2fa34f8dd0de2dacc647e6c509ead9e4266ca8ee9ecc1ddd5d2846.gif" alt="KCSC image"> : 팬의 이론동력 (kW)
+<img src="../../assets/965995570d94833074efa30b65a79f4f3a2812f432409b708a24ff1c9cc315a8.gif" alt="KCSC image"> : 팬의 풍량 (㎥/min)     $`H_1`$ : 팬의 이론동력 (kW)
 
-<img src="../../assets/9d481648ab22838f36392990150c368a136b4ba9ef49e3a6ad4a07ef99318cec.gif" alt="KCSC image"> : 압력손실 (㎜H2O)       <img src="../../assets/880d2095b7f37a25ff3a451fc9c4e7890646050c672e4d526386073bed6f4d8d.gif" alt="KCSC image"> : 팬의 축동력 (kW)
+<img src="../../assets/9d481648ab22838f36392990150c368a136b4ba9ef49e3a6ad4a07ef99318cec.gif" alt="KCSC image"> : 압력손실 (㎜H2O)       $`H_2`$ : 팬의 축동력 (kW)
 
 λ : 압력손실계수           <img src="../../assets/bdd19aa593006549907034b67c1d6f9f04bc103fec933b0f02380bdae63cc5e0.gif" alt="KCSC image"> : 송풍기 효율
 

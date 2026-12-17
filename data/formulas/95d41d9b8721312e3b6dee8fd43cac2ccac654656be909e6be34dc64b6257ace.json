@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta h = \\frac{Q_1(v_1 + v_2)}{g(Q_1 + Q_2)} \\left( \\Delta v + \\frac{q \\cdot v_2 \\Delta x}{Q_1} \\right)"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(Q_o) = Q_3 \\left\\{ 1 + \\frac{2(Q_2 - Q_1)}{Q_2 + Q_1} \\right\\}"
+}

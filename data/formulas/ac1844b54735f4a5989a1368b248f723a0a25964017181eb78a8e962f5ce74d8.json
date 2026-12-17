@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "y = x \\tan \\Theta + \\frac{K x^2}{4 h_c \\cos^2 \\Theta}"
+}
