@@ -1756,11 +1756,11 @@ $`L`$ : 필릿용접의 길이, mm
 
 $`t_{\ddagger}`$  : 가장 얇은 피용접재(모재)의 두께, mm
 
-$`t_w`$ : 유효목두께\[= <img src="../../assets/e544bb571c4e106cfd11d955f9a4081fb225cda7af5e4357a6e2c8307cc06111.gif" alt="KCSC image"> 또는 <img src="../../assets/4a5f70ef4cad4dc1d4d68e4f3b1a4606ee2454dd3ea9ff61003304b7bc56b7a3.gif" alt="KCSC image"> 중 작은 값\], mm
+$`t_w`$ : 유효목두께\[= $`0\cdot 7 S_1`$ 또는 $`0\cdot 7 S_2`$ 중 작은 값\], mm
 
 $`F_{rr}`$ : 용접봉의 인장강도(표 4.2-3 참조), MPa
 
-<img src="../../assets/32ea9a86b3f3356b4dc274f9b0bbe01a35e431a7088f64b5b69f17266301e918.gif" alt="KCSC image"> : 필릿용접치수, mm
+$`S_1, S_2`$ : 필릿용접치수, mm
 
 <table><caption>     표 4.2-3 피복아크 용접봉의 기계적 성질(KS D 7014)</caption><tbody><tr> <td> KS  용접봉 종류 </td> <td> 최소인장강도 <code>F_{rr}</code> (MPa) </td> <td> 최소연신율 <code>E_{xx}</code>(%) </td></tr><tr> <td> E308 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E308L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E308N2 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td> E309 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Nb </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309NbL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Mo </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309MoL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E312 </td> <td> 660 </td> <td> 22 </td></tr><tr> <td> E16-8-2 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E316 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E316L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E316J1L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E317 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E317L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E318 </td> <td> 550 </td> <td> 25 </td></tr><tr> <td> E329J1 </td> <td> 590 </td> <td> 18 </td></tr><tr> <td> E347 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E347L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E349 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td colspan="3"> 주) 상기에 언급되지 않은 용접봉의 경우 KS D 7014에 규정된 시험 또는 이와 동등한 공인기관의 용접시험을 통하여 용접봉 및 이를 사용한 용접부의 건전성을 반드시 확인하여야 하며, 관련 결과를 근거로 품질관리 기관의 사용허가를 득한 후 사용하여야 한다. </td></tr></tbody></table>
 
@@ -1772,9 +1772,9 @@ $`F_{rr}`$ : 용접봉의 인장강도(표 4.2-3 참조), MPa
 
 #### 4.3.2 인장재의 설계
 
-(1) 중심축 인장재의 경우, 설계인장강도 <img src="../../assets/d83cdbdd180139062cde7913f9690f76fd53e601cab1c729c75ba12f1856ba45.gif" alt="KCSC image">은 다음 식으로 산정한다.
+(1) 중심축 인장재의 경우, 설계인장강도 $`\phi_t T_n`$은 다음 식으로 산정한다.
 
-<img src="../../assets/af1408b16dc15c4245b63191ff7c163ff4fa0170e03154d52b671dd3199d3575.gif" alt="KCSC image">
+$`\phi_t = 0.85`$
 
 $$
 T_n = A_n F_y \tag{4.3-1}
@@ -1802,39 +1802,39 @@ $`F_x`$ : 3.5.1의 항복강도, MPa
 
 $`\phi_c`$=0.85
 
-$`P_n`$=<img src="../../assets/ee43374e3030b56d39bb7702c5d4135e24246602c2047558f732889febe13cfc.gif" alt="KCSC image">                         (4.4-1)
+$`P_n`$=$`A_e F_n`$                         (4.4-1)
 
-\- 원형강관 압축부재의 경우(단, 직경-두께비, <img src="../../assets/4a6a9c74291e9042c46fe3440f6d7cfd44a567ee6059450a1e9629a34644a157.gif" alt="KCSC image">가 <img src="../../assets/044fa53a7ad67c21ef6add4dbbca7bddb46146a49f19faadf10cb56d4e39c858.gif" alt="KCSC image"> 이하인 경우),
+\- 원형강관 압축부재의 경우(단, 직경-두께비, $`D/t`$가 $`0\cdot 881 E_0 / F_y`$ 이하인 경우),
 
 계수축하중과 모멘트의 합력이 도심에 부재축방향으로 작용하는 하나의 하중이 작용한 원형강관 부재의 설계압축강도는 다음과 같이 산정한다.
 
 $`\phi_c`$=0.80
 
-$`P_n`$=<img src="../../assets/ee43374e3030b56d39bb7702c5d4135e24246602c2047558f732889febe13cfc.gif" alt="KCSC image">                         (4.4-2)
+$`P_n`$=$`A_e F_n`$                         (4.4-2)
 
 여기서, $`F_n`$ : 4.4.2.1에 의해 산정한 비틀림 좌굴을 받지 않는 부재의 휨좌굴 응력, MPa
 
-$`A_e`$ : <img src="../../assets/fc338ab2463802bcbd2633dfa929605c34db8c53e70200d2dd9d81dee1f244fa.gif" alt="KCSC image">,mm2 (4.4-3)
+$`A_e`$ : $`[1 - (1 - (E_t / E_0)^2)(1 - A_0 / A)] A`$,mm2 (4.4-3)
 
-$`A_0`$ : <img src="../../assets/7d36c5f2079da5b417a4478adb3292af29c48a994cfadc01a41d114db8738ac2.gif" alt="KCSC image">(단, A 이하이어야 한다)
+$`A_0`$ : $`K_c A \le A`$(단, A 이하이어야 한다)
 
-(<img src="../../assets/78f17143d9f77ba0e54e67a21c7748ce7343fa8d0434a76d5438df4b614a03a8.gif" alt="KCSC image">일 경우), mm2       (4.4-4)
+($`D/t \le 0\cdot 881 E_0 / F_y`$일 경우), mm2       (4.4-4)
 
-$`K_c`$ : <img src="../../assets/a4dd065f03bb284321c0e0c89fa5cc6610b9ae7e0ac8b9c186d6901a2214dbab.gif" alt="KCSC image">           (4.4-5)
+$`K_c`$ : $`\frac{(1 - C)(E_0 / F_y)}{(8.93 - \lambda_c)(D/t)} + \frac{5.882 C}{8.93 - \lambda_c}`$           (4.4-5)
 
 $`A`$ : 전체 단면적, mm2
 
-<img src="../../assets/256cbf3f9f8048e76516f52be543f3f8ea7a9bfd5a79127d4bfb4f9023b89e9a.gif" alt="KCSC image"> : 좌굴응력에 상응하는 소성저감계수(<img src="../../assets/ec8f190208b889f30f5d2d157f78864770729d0ff45c5136e8c1f332ce9953b0.gif" alt="KCSC image">)
+$`E_t / E_0`$ : 좌굴응력에 상응하는 소성저감계수($`= \eta`$)
 
 $`E_0`$ : 초기탄성계수, MPa
 
-<img src="../../assets/a5ce7de60965db0906cdc1e8f0a21b77ae0b6689d005749f10bbfc4e5f115a7d.gif" alt="KCSC image"> : 접선탄성계수, MPa
+$`E_t`$ : 접선탄성계수, MPa
 
-$`C`$ : 항복강도 대 유효비례한계강도의 비(<img src="../../assets/24fa4629478012e79942d5f4295691b0d6b94098c4cee2041d1cb0cbbbc2863f.gif" alt="KCSC image">) (표 3.5-8)
+$`C`$ : 항복강도 대 유효비례한계강도의 비($`= F_y / F_{pr}`$) (표 3.5-8)
 
-$`\lambda_c`$ : <img src="../../assets/b10fee486ef52d4d60f01bab65666a541f0e7ed89dc1ecabc831aa627386ca73.gif" alt="KCSC image"> (규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
+$`\lambda_c`$ : $`3.048C`$ (규정된 비 $`C`$ 에 근거한 $`(E_0 / F_y) / (D / t)`$ 의 한계값)
 
-(2) 사용하중 하에 압축부재의 국부변형이 제한되어야 할 경우, 설계압축강도 <img src="../../assets/f41b77d82f8150c885accc027d826b957dac361310859d3456360dea11f3d14a.gif" alt="KCSC image">는 다음 식으로 산정한다.
+(2) 사용하중 하에 압축부재의 국부변형이 제한되어야 할 경우, 설계압축강도 $`\phi_d P_{ld}`$는 다음 식으로 산정한다.
 
 $`\phi_d`$= 1.0
 
@@ -1880,7 +1880,7 @@ $$
 f_b = F_{cr} \tag{4.4-11}
 $$
 
-여기서, $`F_{c\tau}`$ : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">     (4.4-12)
+여기서, $`F_{c\tau}`$ : 임계 좌굴응력$`\left[ = \frac{\pi^2 k \eta E_0}{12 (1 - \nu^2) (w/t)^2} \right]`$     (4.4-12)
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
@@ -1894,9 +1894,9 @@ $`E_s`$ : 할선탄성계수 (3.5.2.4 재료정수), MPa
 
 $`E_{\ddagger}`$ : 접선탄성계수 (3.5.2.4 재료정수), MPa
 
-(3) ㄱ형강 단면은 소요축강도 $`P_u`$와 ㄱ형강 다리의 끝에 압축을 발생시키는 주축 방향 휨모멘트 <img src="../../assets/334d0904cd3c84d78c041a8cf587ca6a9a14a586deed77cc3e17b395a89c1e59.gif" alt="KCSC image">을 동시에 고려하여 설계하여야 한다.
+(3) ㄱ형강 단면은 소요축강도 $`P_u`$와 ㄱ형강 다리의 끝에 압축을 발생시키는 주축 방향 휨모멘트 $`P_u L / 1000`$을 동시에 고려하여 설계하여야 한다.
 
-(4) 모든 압축부재의 세장비, <img src="../../assets/1448f41c3ef262f317d32913bc2dc19068e6a17bdfa47de662ee2677346dde47.gif" alt="KCSC image">은 200을 초과하지 않아야 한다. 단, 시공 중 세장비는 300을 초과하지 않아야 한다.
+(4) 모든 압축부재의 세장비, $`KL / r`$은 200을 초과하지 않아야 한다. 단, 시공 중 세장비는 300을 초과하지 않아야 한다.
 
 ##### 4.4.2.1 비틀림 또는 휨-비틀림좌굴을 받지 않는 단면
 
@@ -1918,7 +1918,7 @@ $`r`$ : 전체 단면의 단면2차반경, mm
 
 (1) 비틀림좌굴이 발생하는 2축 또는 점 대칭단면의 경우, $`F_n`$은 4.4.2.1의 압축응력과 다음 식에 의해 산정된 응력 중 작은 값으로 하여야 한다.
 
-<img src="../../assets/5d54555fd03c511cffb243708be74b55fe1338363b1d7acb7ca6f2e525bfbe26.gif" alt="KCSC image"><img src="../../assets/04591a808398d573b163c39c6456b9416d2efb58ca4c89aa717ddc2a2947049d.gif" alt="KCSC image">           (4.4-14)
+$`F_n =`$$`\sigma_t = \left( \frac{1}{A r_o^2} \right) \left[ G_o J + \frac{\pi^2 E_o C_w}{(K_t L_t)^2} \right] \left( \frac{E_t}{E_o} \right)`$           (4.4-14)
 
 여기서, $`F_n`$ : 4.6.1.2에 의해 산정한다.
 
@@ -1938,9 +1938,9 @@ $$
 
 여기서,  $`\sigma_{\ddagger}`$ : 4.6.1.2에 의해 산정한다.
 
-$`\sigma_{ex}`$ : <img src="../../assets/4bdb67becbea3a2b6ac2a03aca160fbc59526084c29584b38f21171c2416e182.gif" alt="KCSC image">                 (4.4-17)
+$`\sigma_{ex}`$ : $`\left[ \frac{\pi^2 E_0}{(K_y L_y / r_y)^2} \right] \left( \frac{E_t}{E_0} \right)`$                 (4.4-17)
 
-$`\theta`$ : <img src="../../assets/f084a195a4ceb639059ea51d9fdbe79591b81604ee3146ab9d56b21d4b01c4bf.gif" alt="KCSC image">                         (4.4-18)
+$`\theta`$ : $`1 - (x_0/r_0)^2`$                         (4.4-18)
 
 $`x_0`$ : 주 $`x`$-축을 대한 도심과 전단중심까지의 거리, mm
 
@@ -1982,13 +1982,13 @@ $`S_e`$ : 유효단면의 탄성단면계수, mm3
 
 나. 냉간성형이 항복강도 $`F_x`$를 산정하는데 영향을 미치지 않을 때
 
-다. 웨브의 압축부분 깊이와 웨브두께 비가 <img src="../../assets/a2c0a1abf0d507837fb951c1053e9131f5b2890bfe5efe434e2a15084ff2d645.gif" alt="KCSC image">을 초과하지 않을 때
+다. 웨브의 압축부분 깊이와 웨브두께 비가 $`\lambda_1`$을 초과하지 않을 때
 
 라. 전단력이 0.35$`F_x`$에 웨브면적($`h`$$`t_{\ddagger}`$)을 곱한 값을 초과하지 않을 때
 
 마. 웨브와 수직재사이 각이 30°를 초과하지 않을 때
 
-공칭휨강도, $`M_n`$은 ① 또는 <img src="../../assets/6ce08023fd99ac331c6ea3d9ef686caf4353ca42642aaebc89fd3b9ee0bac8f1.gif" alt="KCSC image">의 최대 압축변형도에 도달했을 때를 기준으로 산정한 1.25<img src="../../assets/aab1eb26eb17de6930977141ed4dde5c68a71ac77a6cacaaeb19d471cb0edf7d.gif" alt="KCSC image"> 이하이어야 한다.
+공칭휨강도, $`M_n`$은 ① 또는 $`C_y \varepsilon_y`$의 최대 압축변형도에 도달했을 때를 기준으로 산정한 1.25$`S_e F_y`$ 이하이어야 한다.
 
 여기서, $`\epsilon_u`$ : 항복변형도 (= $`F_{\mu}/E_0`$)
 
@@ -1998,13 +1998,13 @@ $`C_{\mu}`$ : 다음 식으로 산정된 압축변형도계수
 
 (가) 중간 스티프너가 없는 구속판요소 압축요소
 
-<img src="../../assets/dd82defa7eddbdb9ca466a554c0aaacbd6573c4847a80b21efdb8b682e95175c.gif" alt="KCSC image">인 경우,       <img src="../../assets/ada12b6e32e572630b364110b35a4004f51e89e669e5a43b239266fa51b5e017.gif" alt="KCSC image">                  (4.5-2)
+$`\frac{w}{t} \le \lambda_1`$인 경우,       $`C_y = 3`$                  (4.5-2)
 
-<img src="../../assets/675d98a517a49647b00e2e5a263f6a316a8f0a3efd2d982a47efa299e1ed5027.gif" alt="KCSC image">인 경우,  $`C_{\mu}`$=<img src="../../assets/d5aceb264ed0838d458aec85e7fb13df8debd1ddc4c8062697f52b020d5cf416.gif" alt="KCSC image">           (4.5-3)
+$`\lambda_1 < \frac{w}{t} < \lambda_2`$인 경우,  $`C_{\mu}`$=$`3 - 2 \left( \frac{w/t - \lambda_1}{\lambda_2 - \lambda_1} \right)`$           (4.5-3)
 
-<img src="../../assets/4afd6ebaf0deaa4708340e247ba7c4eba0dd07620c5ed6c19c53379dce0928fd.gif" alt="KCSC image">인 경우,       $`C_{\mu}`$=1                  (4.5-4)
+$`\frac{w}{t} \ge \lambda_2`$인 경우,       $`C_{\mu}`$=1                  (4.5-4)
 
-여기서, <img src="../../assets/06867e0d559127336b990d8abf3ec0496c484d1c814185b98bf29d6e2046f5ee.gif" alt="KCSC image">                            (4.5-5)
+여기서, $`\lambda_1 = \frac{1.11}{\sqrt{\frac{F_{yc}}{E_0}}}`$                            (4.5-5)
 
 $$
 \lambda_2 = \frac{1.28}{\sqrt{\frac{F_{yc}}{E_0}}} \tag{4.5-6}
@@ -2022,7 +2022,7 @@ $`C_{\mu}`$=1
 
 ③ 국부변형 고려사항
 
-공칭사용하중하에서 휨재의 국부변형이 제한될 때, 설계휨강도, <img src="../../assets/43989f2754a65b00f4d55d61453fee8b0b70dc88c0ab7ef209d32d7be23d4bbb.gif" alt="KCSC image">는 다음 식으로 산정한다.
+공칭사용하중하에서 휨재의 국부변형이 제한될 때, 설계휨강도, $`\phi_d M_{id}`$는 다음 식으로 산정한다.
 
 <img src="../../assets/23ecb05b999053d977eb63fb1c926f756cd21683f9d2eceaacb2729a43027977.gif" alt="KCSC image">
 
@@ -2066,7 +2066,7 @@ $$
 f_b = F_{cr} \tag{4.5-12}
 $$
 
-여기서, $`F_{c\tau}`$ : 임계 좌굴응력<img src="../../assets/099a0882a3e0192ebb778a435fdc6c77c3abd804e3e8084b1b0ed2e2604f4a48.gif" alt="KCSC image">, MPa
+여기서, $`F_{c\tau}`$ : 임계 좌굴응력$`\left[ = \frac{\pi^2 k \eta E_0}{12 (1 - \nu^2) (w/t)^2} \right]`$, MPa
 
 $`\eta`$ : 압축응력에 상응하는 소성저감계수
 
@@ -2082,7 +2082,7 @@ $`E_{\ddagger}`$ : 접선탄성계수, MPa
 
 ④ 휨을 받는 원형강관의 경우
 
-휨을 받는 원형강관의 경우에 직경-두께비가 <img src="../../assets/044fa53a7ad67c21ef6add4dbbca7bddb46146a49f19faadf10cb56d4e39c858.gif" alt="KCSC image"> 이하인 원형강관 부재에 적용한다. 축하중, 전단, 국부 집중하중 또는 반력의 영향을 받지 않는 경우에 소요휨강도는 $`\phi_b M_n`$를 초과하지 않아야 한다. 단, <img src="../../assets/a2fd4ca376a425e1033b04f2053224805ddf928cd33ce010a4467ea72fd25121.gif" alt="KCSC image">이고, $`M_n`$은 직경-두께비에 따라 다음 식으로 산정한다.
+휨을 받는 원형강관의 경우에 직경-두께비가 $`0\cdot 881 E_0 / F_y`$ 이하인 원형강관 부재에 적용한다. 축하중, 전단, 국부 집중하중 또는 반력의 영향을 받지 않는 경우에 소요휨강도는 $`\phi_b M_n`$를 초과하지 않아야 한다. 단, <img src="../../assets/a2fd4ca376a425e1033b04f2053224805ddf928cd33ce010a4467ea72fd25121.gif" alt="KCSC image">이고, $`M_n`$은 직경-두께비에 따라 다음 식으로 산정한다.
 
 \- <img src="../../assets/57c6164bd5156b0c6373e1e05ac4d06c6187fa709baf81e93308e6aef40ea275.gif" alt="KCSC image">인 경우,
 
@@ -2104,7 +2104,7 @@ $`S_i`$ : 전체 단면의 탄성단면계수, mm3
 
 $`C`$ : 항복강도 대 유효비례한계강도의 비(= <img src="../../assets/bdcdcf060a946bb0e98d77e32915a001cb4840ba4b302f51a69ceaad1f90c831.gif" alt="KCSC image">)
 
-$`\lambda_c`$ : <img src="../../assets/d4e95dd603168ca9a8b57d2776a02c49ba1b10be6fb30eec588df8f03fdc3690.gif" alt="KCSC image">(규정된 비 $`C`$ 에 근거한 <img src="../../assets/8593c3a46f6262deeaf91f2a25dbdc98b2240ac9f9d33e20709fc9fe07a6b1e4.gif" alt="KCSC image"> 의 한계값)
+$`\lambda_c`$ : <img src="../../assets/d4e95dd603168ca9a8b57d2776a02c49ba1b10be6fb30eec588df8f03fdc3690.gif" alt="KCSC image">(규정된 비 $`C`$ 에 근거한 $`(E_0 / F_y) / (D / t)`$ 의 한계값)
 
 ##### 4.5.1.2 횡좌굴강도
 
@@ -2430,7 +2430,7 @@ $$
 
 여기서, $`P_u`$ : 소요축강도, N
 
-$`M_{ux}`$, $`M_{uy}`$ : 소요축강도를 위해 결정된 유효단면의 도심축에 대한 소요휨강도\[ㄱ형강 단면의 경우, $`M_{uy}`$는 소요휨강도 또는 소요휨강도와 <img src="../../assets/334d0904cd3c84d78c041a8cf587ca6a9a14a586deed77cc3e17b395a89c1e59.gif" alt="KCSC image"> 의 합($`P_n`$의 작은 값에 대해)\]
+$`M_{ux}`$, $`M_{uy}`$ : 소요축강도를 위해 결정된 유효단면의 도심축에 대한 소요휨강도\[ㄱ형강 단면의 경우, $`M_{uy}`$는 소요휨강도 또는 소요휨강도와 $`P_u L / 1000`$ 의 합($`P_n`$의 작은 값에 대해)\]
 
 $`P_n`$ : 4.4.2에 따라 산정된 공칭축강도, N
 

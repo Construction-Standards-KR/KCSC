@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{(1 - C)(E_0 / F_y)}{(8.93 - \\lambda_c)(D/t)} + \\frac{5.882 C}{8.93 - \\lambda_c}"
+}

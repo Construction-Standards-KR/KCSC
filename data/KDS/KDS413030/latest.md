@@ -2840,7 +2840,7 @@ $`D`$ : 닫힌 원통형 단면의 외경
 
 나. 냉간 가공의 효과는 항복강도 $`F_x`$ 결정에 포함되지 않는다.
 
-다. 웨브의 압축 부분 깊이의 두께에 대한 비율은 식 (4.4-26)에 정의된 대로 <img src="../../assets/a2c0a1abf0d507837fb951c1053e9131f5b2890bfe5efe434e2a15084ff2d645.gif" alt="KCSC image">을 초과하지 않는다.
+다. 웨브의 압축 부분 깊이의 두께에 대한 비율은 식 (4.4-26)에 정의된 대로 $`\lambda_1`$을 초과하지 않는다.
 
 라. 전단력은 웨브 면적(구속판요소의 경우 <img src="../../assets/751cfc09242d1fadfe17123d6b4f4be79e48b2e04ea45432309311bad2d821f9.gif" alt="KCSC image">, 비구속판요소의 경우 <img src="../../assets/1d3d22a286ede12910b5e801bd62b2e3cf018f0c60240cca4e755abe615de87a.gif" alt="KCSC image">)에 $`0\cdot 6 F_y`$를  곱한 값을 초과하지 않는다.
 
@@ -2868,7 +2868,7 @@ $`C_{\mu}`$ : 다음과 같이 산정된 압축 변형률 계수
 
 중간 구속재가 없는 압축 요소의 경우 $`C_{\mu}`$는 다음과 같이 계산한다.
 
-<img src="../../assets/324946f72914a4df2dbc4f52239abe29e6ef1f2812ab52395e7ca7951bc6d769.gif" alt="KCSC image">인 경우                   <img src="../../assets/ada12b6e32e572630b364110b35a4004f51e89e669e5a43b239266fa51b5e017.gif" alt="KCSC image">
+<img src="../../assets/324946f72914a4df2dbc4f52239abe29e6ef1f2812ab52395e7ca7951bc6d769.gif" alt="KCSC image">인 경우                   $`C_y = 3`$
 
 <img src="../../assets/5d7ea4023bb42d34f74b54205d1820f8808866f72a0ce98cba5e671bc912677e.gif" alt="KCSC image">인 경우           <img src="../../assets/837f45bd13b84ebd3f71aad413fb8e45959d6432e6f9f575f719ea09e5fbb1ca.gif" alt="KCSC image">           (4.4-25)
 
@@ -2886,7 +2886,7 @@ $$
 
 ㉮ 길이방향 한쪽 끝은 압축을 받고 다른 쪽은 인장을 받아 생기는 응력 구배를 가지는 비구속 압축요소
 
-<img src="../../assets/61dadc51b2f586228093024d84f2087f3d0e7dfb4815b01896b517c1fba468a3.gif" alt="KCSC image">인 경우              <img src="../../assets/ada12b6e32e572630b364110b35a4004f51e89e669e5a43b239266fa51b5e017.gif" alt="KCSC image">
+<img src="../../assets/61dadc51b2f586228093024d84f2087f3d0e7dfb4815b01896b517c1fba468a3.gif" alt="KCSC image">인 경우              $`C_y = 3`$
 
 <img src="../../assets/6790a1c722e78f5b30f85a68492db356ec34dcbae0d66f977e4bb0ea2a3aa8c4.gif" alt="KCSC image">인 경우       <img src="../../assets/fdf17f4832f9492b11f1be404174f1374cc5ff4c681cffe577d91e106949fad9.gif" alt="KCSC image">   (4.4-28)
 
@@ -3634,7 +3634,7 @@ $`\phi_b`$ = 0.90
 
 <img src="../../assets/86a41526a80309318ad665f19c312e0982697e05f920052d55df36f7b147bbb7.gif" alt="KCSC image"> : 4.4에 따라 산정한 압축좌굴을 고려한 각 도심축에 대한 설계휨강도
 
-<img src="../../assets/d83cdbdd180139062cde7913f9690f76fd53e601cab1c729c75ba12f1856ba45.gif" alt="KCSC image"> : 4.2절에 따라 산정한 설계축인장강도
+$`\phi_t T_n`$ : 4.2절에 따라 산정한 설계축인장강도
 
 ##### 4.6.1.2 압축력과 휨을 받는 부재
 
@@ -3846,7 +3846,7 @@ $`T_s`$ : 인장을 받는 접합부의 소요강도
 
 ##### 4.7.1.2 2개의 단면을 맞댄 조립압축재
 
-(1) 2개의 단면을 맞대어 조립한 압축재는, 다음 수정사항을 거쳐 4.3.2에 따라 설계압축강도를 산정한다. 좌굴 양상이 개별 부재 사이의 접합재에 전단력을 발생시키는 상대적 변형을 수반하는 경우에는, <img src="../../assets/1448f41c3ef262f317d32913bc2dc19068e6a17bdfa47de662ee2677346dde47.gif" alt="KCSC image">을 다음 식으로 산정한 <img src="../../assets/47225bb420a27017164720be6cddd18ea47e9803420f8d82af5a480435e9e87e.gif" alt="KCSC image">으로 대체한다.
+(1) 2개의 단면을 맞대어 조립한 압축재는, 다음 수정사항을 거쳐 4.3.2에 따라 설계압축강도를 산정한다. 좌굴 양상이 개별 부재 사이의 접합재에 전단력을 발생시키는 상대적 변형을 수반하는 경우에는, $`KL / r`$을 다음 식으로 산정한 <img src="../../assets/47225bb420a27017164720be6cddd18ea47e9803420f8d82af5a480435e9e87e.gif" alt="KCSC image">으로 대체한다.
 
 $$
 \left(\frac{KL}{r}\right)_m = \sqrt{\left(\frac{KL}{r}\right)_o^2 + \left(\frac{a}{r_i}\right)^2} \tag{4.7-3}

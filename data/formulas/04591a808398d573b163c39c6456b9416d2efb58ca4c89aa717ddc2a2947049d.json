@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sigma_t = \\left( \\frac{1}{A r_o^2} \\right) \\left[ G_o J + \\frac{\\pi^2 E_o C_w}{(K_t L_t)^2} \\right] \\left( \\frac{E_t}{E_o} \\right)"
+}
