@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_s = \\frac{W'}{U} = \\frac{\\frac{1}{2} r_{sub} D^2}{\\frac{1}{2} r_{\\omega} D h_a} = \\frac{D r_{sub}}{h_a r_{\\omega}}"
+}

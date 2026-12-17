@@ -704,7 +704,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 여기서, <img src="../../assets/470aa72a5800db727fe19ddc7b4bf58b53f761ef78ab264be8c185adb5c37c90.gif" alt="KCSC image">：궤도중심의 각 측으로 확대할 치수(mm)
 
-<img src="../../assets/bcfed94a7efe078bd0e860a4fa65f92b880fe7a1a04682adf4423cdef0aa3993.gif" alt="KCSC image">：선로 곡선반경(m)
+$`\bar{R}`$：선로 곡선반경(m)
 
 나. 위의 규정에 의한 확대치수는 완화곡선구간에서 이를 체감해야한다. 완화곡선이 없는 경우에는 원곡선 시·종점에 접속한 직선 구간 26m 이상의 길이에서 이를 체감해야 한다.
 

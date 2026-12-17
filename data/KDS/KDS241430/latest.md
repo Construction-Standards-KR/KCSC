@@ -278,15 +278,15 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 (2) 기호
 
-<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">   : 부재의 좌굴길이(mm)
+$`l`$   : 부재의 좌굴길이(mm)
 
-<img src="../../assets/d743d042cd36ed878be651dfc3d549bd9f803190891c44082d1029e7adc916f6.gif" alt="KCSC image"> : 부재의 세장비
+$`l/\tau`$ : 부재의 세장비
 
-<img src="../../assets/5ca2cc7a00fb07179c42d209c13aba3c294f4fc3cc9094f601ab99855cef0657.gif" alt="KCSC image">  : 고려하는 축에 대한 단면2차반지름(mm)
+$`\tau`$  : 고려하는 축에 대한 단면2차반지름(mm)
 
 #### 4.1.2 부재의 세장비
 
-(1) 부재의 세장비 <img src="../../assets/d743d042cd36ed878be651dfc3d549bd9f803190891c44082d1029e7adc916f6.gif" alt="KCSC image">은 원칙적으로 표 4.1-1에 제시한 값 이하로 한다. 다만,  <img src="../../assets/2d8a48e65cbf092eb9d637bc3bd69d0bb46c96abaeb173301f86334b83f955d5.gif" alt="KCSC image">, <img src="../../assets/5ede668ea1f974a253689ea949bc31e336bc1378355e497e67df670d0a962b0a.gif" alt="KCSC image">의 값은 4.2 따른다.
+(1) 부재의 세장비 $`l/\tau`$은 원칙적으로 표 4.1-1에 제시한 값 이하로 한다. 다만,  $`i`$, $`\tau`$의 값은 4.2 따른다.
 
 (2) 주압축부재는 열차하중에 의해 압축응력이 발생하는 부재를 말하며, 주요하중에 의해 힘을 받지 않는 그림 4.1-1에 표시된 것과 같은 부재들은 부압축재로 분류한다.
 
@@ -412,35 +412,35 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 (4) 기호
 
-<img src="../../assets/5b821fd541270cd2114c7d602f80c77d3a3db536bdcabaa0d51cee750c020922.gif" alt="KCSC image">   : 플랜지의 폭 (mm)
+$`\dot{b}`$   : 플랜지의 폭 (mm)
 
-<img src="../../assets/d84020309fed7c57c275c2e728c629c748c1d53ceb0fdc57e3f24a15c2ece2b3.gif" alt="KCSC image">  : 박스형단면 및 U형 단면의 경우 복부판 중심간격, 하로플레이트거더의 경우 주거더 중심간격 (mm)
+$`\hat{\dot{b}}`$  : 박스형단면 및 U형 단면의 경우 복부판 중심간격, 하로플레이트거더의 경우 주거더 중심간격 (mm)
 
-<img src="../../assets/546b203fdb64d615a98bfb0a084ad9737ebc20f9a6d9950fe39679e7e5b02666.gif" alt="KCSC image">  : 응력범위 (MPa)
+$`f_R`$  : 응력범위 (MPa)
 
-<img src="../../assets/cdbcd6226982641b33fc21a244f4310f74583b15e41074355bc985e85ddc336a.gif" alt="KCSC image">  : 용접루트부에서 용입되지 않은 것을 가정할 때 표 4.2-9 허용피로응력범위의 상세범주 C에 해당하는 허용응력범위 (MPa)
+$`f_R^C`$  : 용접루트부에서 용입되지 않은 것을 가정할 때 표 4.2-9 허용피로응력범위의 상세범주 C에 해당하는 허용응력범위 (MPa)
 
-<img src="../../assets/1a5588c8c3347a8571da9df32e15613b58ff38d529172339ff8e169b1054b6a7.gif" alt="KCSC image"> : 허용피로응력범위 (MPa)
+$`f_{Rf_{ad}}`$ : 허용피로응력범위 (MPa)
 
-<img src="../../assets/518feaf5f58583a837f728b44429dee3736668569828b3225728c0cb5373a2fe.gif" alt="KCSC image">   : 부재 지간 (m)
+$`\underline{L}`$   : 부재 지간 (m)
 
-<img src="../../assets/7e3df40026f2a95f839c267812209d493be98cfd26caa90b39a592ad47bb2cbe.gif" alt="KCSC image">   : 부재의 좌굴길이, 플랜지의 고정점간 거리 (mm)
+$`i`$   : 부재의 좌굴길이, 플랜지의 고정점간 거리 (mm)
 
-<img src="../../assets/e5da3b6a8d6553b5a284f279e63087f484c9ee9b9206ab8674a1d2d973bc323f.gif" alt="KCSC image"> : 세장비
+$`\left(\frac{i}{\tau}\right)`$ : 세장비
 
-<img src="../../assets/67236f1aa24b3eb6fbe98f7b6cde351e3d27d2870c223794d6deaa2882adea91.gif" alt="KCSC image"> : 등가세장비
+$`\left( \frac{l}{r} \right)_0`$ : 등가세장비
 
-<img src="../../assets/52a160d66f73d7cc751088c963dcb37e901f7ef1c6ce843fe4484d03e256ada0.gif" alt="KCSC image">   : 응력반복횟수
+$`\bar{\Lambda}`$   : 응력반복횟수
 
-<img src="../../assets/bcfed94a7efe078bd0e860a4fa65f92b880fe7a1a04682adf4423cdef0aa3993.gif" alt="KCSC image">   : 용접에서의 반경 (mm)
+$`\bar{R}`$   : 용접에서의 반경 (mm)
 
-<img src="../../assets/6994d48e7ead2910c52c4d322a92b95fedcbb8e2f07d2eb42964cc952d282569.gif" alt="KCSC image">    : 고려하는 축에 대한 총단면의 단면2차반지름 (mm)
+$`r`$    : 고려하는 축에 대한 총단면의 단면2차반지름 (mm)
 
-<img src="../../assets/aa8b00c66763d998ab02f3cfe5346997b1a9fb0c340f9453df80385cfb4ff291.gif" alt="KCSC image">   : 플랜지의 두께(<img src="../../assets/c7fce3bb526af6b476cd585cc85b38887714aa53471fb20d7a4b711a57348363.gif" alt="KCSC image">)와 복부판 두께(<img src="../../assets/e3c2d1d7b0ffe89829571a2b650484aa75561e477376127ba428885c02dd6ca9.gif" alt="KCSC image">)의 비
+$`\alpha`$   : 플랜지의 두께($`t_f`$)와 복부판 두께($`t_\omega`$)의 비
 
-<img src="../../assets/3d50e378fe05ffac0db4ce75cf37cc204f68873f8e1695e6fd3ce1f89b0f15a4.gif" alt="KCSC image">   : 복부판 높이(<img src="../../assets/d74ddefdafde568573d5ce97632c1e4244646c0f48bf071d44fa36d5441c895f.gif" alt="KCSC image">)와 플랜지폭(<img src="../../assets/5b821fd541270cd2114c7d602f80c77d3a3db536bdcabaa0d51cee750c020922.gif" alt="KCSC image">)의 비
+$`\mathcal{B}`$   : 복부판 높이($`\hbar`$)와 플랜지폭($`\dot{b}`$)의 비
 
-<img src="../../assets/a002d69d470ea17e77859f9356c8f5903ac834ef5a505dd5be97ff73aec24307.gif" alt="KCSC image">   : 기둥의 유효좌굴길이 계산 시 곱하는 계수(<img src="../../assets/06790bc680c33b49ee48de3d07f974e1ff38f04b5660fbdc413e1c12e632d351.gif" alt="KCSC image">)
+$`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / H`$)
 
 #### 4.2.2 구조용 강재 및 용접부의 허용응력
 
@@ -476,23 +476,23 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 <table><caption>표 4.2-3 부재의 좌굴길이</caption><tbody><tr> <td> 부재 </td> <td> <code>i</code> </td></tr><tr> <td> 트러스의 현재 트러스의 복부재(면외) 트러스의 복부재(면내) 수평브레이싱 및 수직브레이싱 </td> <td> 골조길이 골조길이 골조길이의 0.9 골조길이 </td></tr></tbody></table>
 
-(3) 좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)의 산정방법
+(3) 좌굴길이($`l`$)의 산정방법
 
 ① 표 4.2-2의 축방향응력에 관한 식은 부재의 양단이 힌지인 압축재의 좌굴길이를 기초로 한 것이고, 또한 휨응력의 식에서는 등가세장비를 사용해야 한다. 다음에 실제로 자주 사용되는 구조물의 좌굴길이의 산정방법에 대해 예시하였다.
 
-가. 상로 플레이트거더교 : 압축플랜지, 수평브레이싱, 버팀재 등에 대해서는 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">이 골조길이가 되는 것이 원칙이다. 수직브레이싱에 있어서는 2개의 부재가 교차하고 있는 경우에 면외좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 골조길이를, 면내 좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 교점이 용접 또는 고장력볼트로 견고하게 연결되어 있으면 골조길이의 반으로 해야 한다.
+가. 상로 플레이트거더교 : 압축플랜지, 수평브레이싱, 버팀재 등에 대해서는 $`l`$이 골조길이가 되는 것이 원칙이다. 수직브레이싱에 있어서는 2개의 부재가 교차하고 있는 경우에 면외좌굴길이($`l`$)는 골조길이를, 면내 좌굴길이($`l`$)는 교점이 용접 또는 고장력볼트로 견고하게 연결되어 있으면 골조길이의 반으로 해야 한다.
 
 <img src="../../assets/5438aa387803b30b2c91f26856191138a066f14545f9f3cfbd982b41962fc483.gif" alt="KCSC image">
 
 그림 4.2-1 상로 플레이트거더교
 
-나. 상로 박스거더교: 1실박스거더의 경우에 좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 지간을 취하지만, 복선에서 좌우의 박스거더가 견고하게 연결되어 있을 때에는 그 간격을 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">로 본다.
+나. 상로 박스거더교: 1실박스거더의 경우에 좌굴길이($`l`$)는 지간을 취하지만, 복선에서 좌우의 박스거더가 견고하게 연결되어 있을 때에는 그 간격을 $`l`$로 본다.
 
 <img src="../../assets/85e4b1c4f38ac1c36c65cc92c2413d02f9f8aaadb3fefbf49a0e894861ea52c4.gif" alt="KCSC image">
 
 그림 4.2-2 상로 박스거더교
 
-다. 하로 플레이트거더교 : 상부플랜지의 좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 가로보 및 니브레이스의 강도와 관계가 있는데 견고한 니브레이스가 있는 경우에는 가로보 간격으로 해야 한다. 또한 강바닥판식 하로 플레이트거더의 경우에는 보통 사용되는 가로보의 간격과 강도라면 세장비가 작은 경우의 허용압축응력을 사용한다. 하부수평브레이싱에 대해서는 X형으로 교차하는 2개 중에서 1개만이 인장에 저항한다고 보는 것이 원칙이므로, 압축재로서 좌굴길이를 고려할 필요는 없고 인장재로서 세장비의 제한이 있다. 이때의 세장비의 계산에 사용하는 부재의 길이는 세로보 등으로부터 견고한 부재로 수평브레이싱 부재를 지지하는 경우는 수평브레이싱 면외방향에 대해서는 bb 또는 bp를, 면내방향에 대해서는 ab 또는 bp를 부재길이로 볼 수 있다.(그림 4.2-3 참조) 세로보의 상부플랜지에 수평브레이싱이 붙어 있는 경우는 가의 상로 플레이트거더 규정을 따른다. 그림 4.2-4와 같이 중간에 버팀재와 보강재로 세로보의 전도에 저항하는 경우에는 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">은 버팀재에 의해 분할되는 것으로 한다.
+다. 하로 플레이트거더교 : 상부플랜지의 좌굴길이($`l`$)는 가로보 및 니브레이스의 강도와 관계가 있는데 견고한 니브레이스가 있는 경우에는 가로보 간격으로 해야 한다. 또한 강바닥판식 하로 플레이트거더의 경우에는 보통 사용되는 가로보의 간격과 강도라면 세장비가 작은 경우의 허용압축응력을 사용한다. 하부수평브레이싱에 대해서는 X형으로 교차하는 2개 중에서 1개만이 인장에 저항한다고 보는 것이 원칙이므로, 압축재로서 좌굴길이를 고려할 필요는 없고 인장재로서 세장비의 제한이 있다. 이때의 세장비의 계산에 사용하는 부재의 길이는 세로보 등으로부터 견고한 부재로 수평브레이싱 부재를 지지하는 경우는 수평브레이싱 면외방향에 대해서는 bb 또는 bp를, 면내방향에 대해서는 ab 또는 bp를 부재길이로 볼 수 있다.(그림 4.2-3 참조) 세로보의 상부플랜지에 수평브레이싱이 붙어 있는 경우는 가의 상로 플레이트거더 규정을 따른다. 그림 4.2-4와 같이 중간에 버팀재와 보강재로 세로보의 전도에 저항하는 경우에는 $`l`$은 버팀재에 의해 분할되는 것으로 한다.
 
 <img src="../../assets/141b6ec435851846467085a3c1d58370d6f986f62ef62cc89dd526597de2dbaf.gif" alt="KCSC image">
 
@@ -502,19 +502,19 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 그림 4.2-4 세로보
 
-라. 하로 박스거더교: 가로보와 니브레이스가 있는 경우에는 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">을 가로보의 간격으로 하는 것이 일반적이나, 가로보의 강도가 충분하지 않은 경우에는 가로보의 강도를 고려하여 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">을 실제보다 길게 택할 필요가 있다.(그림 4.2-5 참조)
+라. 하로 박스거더교: 가로보와 니브레이스가 있는 경우에는 $`l`$을 가로보의 간격으로 하는 것이 일반적이나, 가로보의 강도가 충분하지 않은 경우에는 가로보의 강도를 고려하여 $`l`$을 실제보다 길게 택할 필요가 있다.(그림 4.2-5 참조)
 
 <img src="../../assets/54a872a62863a818d056bdc5d76a1dd9dd028da9d5c1e9991f5ab86c113d5690.gif" alt="KCSC image">
 
 그림 4.2-5 하로 박스거더교
 
-마. 상로 연속 박스거더교 : 박스거더 단면의 단선 상로 연속교의 경우는 그림 4.2-6을 따른다. 복선에서 단일박스거더를 병렬배치하고 양박스거더를 중간에서 견고하게 결합한 경우에는 나를 기준으로 해야 한다. 또한 하로 플레이트거더나 I형단면의 2개 주거더를 수평브레이싱으로 연결한 경우, 주거더의 좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 가 및 나를 따른다.
+마. 상로 연속 박스거더교 : 박스거더 단면의 단선 상로 연속교의 경우는 그림 4.2-6을 따른다. 복선에서 단일박스거더를 병렬배치하고 양박스거더를 중간에서 견고하게 결합한 경우에는 나를 기준으로 해야 한다. 또한 하로 플레이트거더나 I형단면의 2개 주거더를 수평브레이싱으로 연결한 경우, 주거더의 좌굴길이($`l`$)는 가 및 나를 따른다.
 
 <img src="../../assets/4a6ba0dd83368034c512ffdb95a44ae6b52733cd50d1b79d3a543ff48fc82298.gif" alt="KCSC image">
 
 그림 4.2-6 상로 연속 박스거더교
 
-바. 상로 게르버 박스거더교: 1실박스거더의 경우, <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">은 그림 4.2-7을 따른다. 다만, 그림(b)에 있어서 돌출길이 <img src="../../assets/0511d79de93017bfedbf129d2bdff08b3dccbdc647cf8294871269c1cce87297.gif" alt="KCSC image">가 철도교에서는 일반적으로 작기 때문에 중앙 경간의 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">에 대해서는 연속거더의 중앙 경간의 경우와 다른 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">=<img src="../../assets/15824a96e6c436230d6e7383a93da77a6e3d385292d11ca314ff97210eb8ff5f.gif" alt="KCSC image">를 취하는 것으로 해야 한다. 병렬한 단선거더의 중간에서 서로 결합한 경우 및 하로 플레이트거더나 I형 단면 상로 플레이트거더의 경우 등에 대해서는 마에서 서술한 것과 동일하게 적용된다.
+바. 상로 게르버 박스거더교: 1실박스거더의 경우, $`l`$은 그림 4.2-7을 따른다. 다만, 그림(b)에 있어서 돌출길이 $`L_2`$가 철도교에서는 일반적으로 작기 때문에 중앙 경간의 $`l`$에 대해서는 연속거더의 중앙 경간의 경우와 다른 $`l`$=<img src="../../assets/15824a96e6c436230d6e7383a93da77a6e3d385292d11ca314ff97210eb8ff5f.gif" alt="KCSC image">를 취하는 것으로 해야 한다. 병렬한 단선거더의 중간에서 서로 결합한 경우 및 하로 플레이트거더나 I형 단면 상로 플레이트거더의 경우 등에 대해서는 마에서 서술한 것과 동일하게 적용된다.
 
 <img src="../../assets/8d1a73607897ea189276386999afebc57e422ec1463b62b8f0887f74e0fa5cca.gif" alt="KCSC image">
 
@@ -532,7 +532,7 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 그림 4.2-9 트러스
 
-자. 라멘 교각: 라멘 교각에 대해서는 거더와 기둥의 강성비, 지점 조건, 또는 라멘의 거더에 올려진 교량의 주거더가 라멘 구조를 어떻게 구속하고 있는가 등에 따라 압축부분을 검토하기 위한 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">의 산정방법이 달라진다. 라멘 구조 형식은 종류가 매우 많은데 그림4.2-10에 나타낸 바와 같이 박스형 단면이며 1층 단경간 라멘의 거더 위에 교량의 주거더를 올려놓는 방식이 가장 많이 사용된다. 이러한 경우의 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">을 결정하는 방법을 표 4.2-4에 예시하였다. 기둥의 <img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">은 표 4.2-4의 값에 기둥의 길이 <img src="../../assets/c2231d951aee0bdfeff734b9635b40f0b3aa193f2ea000c6ccc206b8f308358a.gif" alt="KCSC image">를 곱하여 구한다.
+자. 라멘 교각: 라멘 교각에 대해서는 거더와 기둥의 강성비, 지점 조건, 또는 라멘의 거더에 올려진 교량의 주거더가 라멘 구조를 어떻게 구속하고 있는가 등에 따라 압축부분을 검토하기 위한 $`l`$의 산정방법이 달라진다. 라멘 구조 형식은 종류가 매우 많은데 그림4.2-10에 나타낸 바와 같이 박스형 단면이며 1층 단경간 라멘의 거더 위에 교량의 주거더를 올려놓는 방식이 가장 많이 사용된다. 이러한 경우의 $`l`$을 결정하는 방법을 표 4.2-4에 예시하였다. 기둥의 $`l`$은 표 4.2-4의 값에 기둥의 길이 <img src="../../assets/c2231d951aee0bdfeff734b9635b40f0b3aa193f2ea000c6ccc206b8f308358a.gif" alt="KCSC image">를 곱하여 구한다.
 
 <img src="../../assets/5cdc69f8f5149e59d78d9495183503c5d8b2ddf2df58b14b870437d1e8b2ffbf.gif" alt="KCSC image">
 
@@ -938,7 +938,7 @@ $$
 
 (3) 기호
 
-<img src="../../assets/5b821fd541270cd2114c7d602f80c77d3a3db536bdcabaa0d51cee750c020922.gif" alt="KCSC image">    : 판의 폭(mm)
+$`\dot{b}`$    : 판의 폭(mm)
 
 <img src="../../assets/8b712e7c7c500277ff8b4599ef65b1048fcf89a584ce2a865d35b8c7549d7543.gif" alt="KCSC image"> : 판의 최대폭-두께비
 
@@ -960,7 +960,7 @@ $$
 
 <img src="../../assets/4e97ebe14868d3c9c0ba42fb165d20b548c5241e0836147d325acfad95da1588.gif" alt="KCSC image">    : 수평보강재의 총단면의 단면2차모멘트(mm4)
 
-<img src="../../assets/7e3df40026f2a95f839c267812209d493be98cfd26caa90b39a592ad47bb2cbe.gif" alt="KCSC image">     : 부재의 좌굴길이(mm)
+$`i`$     : 부재의 좌굴길이(mm)
 
 <img src="../../assets/d540e1813de8c7c839615c1728d22c901f8d4a6e624ea92c7028d4b6c591a6d7.gif" alt="KCSC image">     : 보강재에 의해 나뉘어지는 수
 
@@ -968,7 +968,7 @@ $$
 
 <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393575a049ba3b009ae5441b5c98b.gif" alt="KCSC image">    : 판의 두께(mm)
 
-<img src="../../assets/aa8b00c66763d998ab02f3cfe5346997b1a9fb0c340f9453df80385cfb4ff291.gif" alt="KCSC image">    : 판의 길이(<img src="../../assets/afbdcbb959e88171070eee521debdb48068ae546d179b0d371a1a9269303b21e.gif" alt="KCSC image">)와 판의 폭(<img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image">)과의 비(<img src="../../assets/e191bcd21281b0a37304fd6357b0d9bb78749059c362727d62c0e72a0f3885ad.gif" alt="KCSC image">)
+$`\alpha`$    : 판의 길이(<img src="../../assets/afbdcbb959e88171070eee521debdb48068ae546d179b0d371a1a9269303b21e.gif" alt="KCSC image">)와 판의 폭(<img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image">)과의 비(<img src="../../assets/e191bcd21281b0a37304fd6357b0d9bb78749059c362727d62c0e72a0f3885ad.gif" alt="KCSC image">)
 
 <img src="../../assets/210b1a19b2809ae289f19578fd588d928ef1ab50c676a4490d1c31e549df95cc.gif" alt="KCSC image">    : 강성비
 
@@ -1000,7 +1000,7 @@ $$
 
 <img src="../../assets/d540e1813de8c7c839615c1728d22c901f8d4a6e624ea92c7028d4b6c591a6d7.gif" alt="KCSC image">   : 보강재에 의해 나누어지는 수(4.4.2와 동일)
 
-<img src="../../assets/5b821fd541270cd2114c7d602f80c77d3a3db536bdcabaa0d51cee750c020922.gif" alt="KCSC image">  : 보강된 판의 폭(mm)(표 4.4-1의 적용예를 참조)
+$`\dot{b}`$  : 보강된 판의 폭(mm)(표 4.4-1의 적용예를 참조)
 
 <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393575a049ba3b009ae5441b5c98b.gif" alt="KCSC image">  : 보강된 판의 두께(mm)(표 4.4-1의 적용예를 참조)
 
@@ -1020,7 +1020,7 @@ $$
 I = \frac{1}{11} b t^3 \gamma \tag{4.4-1}
 $$
 
-여기서,  <img src="../../assets/5b821fd541270cd2114c7d602f80c77d3a3db536bdcabaa0d51cee750c020922.gif" alt="KCSC image"> : 표 4.4-1의 ③에 보이는 판의 폭(mm)
+여기서,  $`\dot{b}`$ : 표 4.4-1의 ③에 보이는 판의 폭(mm)
 
 <img src="../../assets/aec543d7033812ec5810832c78bc3beabc4a4738c2268e6850d904b4679b481c.gif" alt="KCSC image"> : 식 4.4-2∼식 4.4-5에 의해서 산출된 강성비
 
@@ -1312,7 +1312,7 @@ $`s`$ : 안쪽 용접선으로부터 구멍까지의 최대폭(mm)
 
 (3) 기호
 
-<img src="../../assets/518feaf5f58583a837f728b44429dee3736668569828b3225728c0cb5373a2fe.gif" alt="KCSC image"> : 4.5.4(4)에서 보여준 하중에 대한 바닥판의 지간(mm)
+$`\underline{L}`$ : 4.5.4(4)에서 보여준 하중에 대한 바닥판의 지간(mm)
 
 <img src="../../assets/a336140463c4df3dbcc45ba85ac8217ba0588fc6f44dc75256c0399e37ad3bfb.gif" alt="KCSC image"> : 세로보를 단순거더로 보고 계산한 지간 중앙의(궤도-구조물간의 상호작용을 제외한) 주하중에 의한 휨모멘트.
 
@@ -2290,7 +2290,7 @@ $$
 
 <img src="../../assets/930c48c76f866d5e3f1d5064e3fba05d7038129ddcf82adfc961e8f67b667fef.gif" alt="KCSC image">       : 강거더의 중립축(S-S)에 관한 단면2차모멘트(mm4)
 
-<img src="../../assets/518feaf5f58583a837f728b44429dee3736668569828b3225728c0cb5373a2fe.gif" alt="KCSC image">       : 지간(mm)
+$`\underline{L}`$       : 지간(mm)
 
 <img src="../../assets/02df9cb94519695509c16ed6b42cc75ae3330df5ec3618ad396289e01918b641.gif" alt="KCSC image"> : 강재와 콘크리트의 탄성계수비
 
@@ -2406,7 +2406,7 @@ $$
 
 여기서, <img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image"> : 그림 4.9-2 참조
 
-<img src="../../assets/518feaf5f58583a837f728b44429dee3736668569828b3225728c0cb5373a2fe.gif" alt="KCSC image"> : 지간
+$`\underline{L}`$ : 지간
 
 <img src="../../assets/716988e4ea7e8061b890b60e8ef7ef411d2991fbb893d341143e5af46a32e4bb.gif" alt="KCSC image">
 
@@ -2702,7 +2702,7 @@ $`t`$  : 연결판의 두께(mm)
 
 ② 트러스면 외의 유효좌굴길이는 부재의 골조길이로 함을 원칙으로 해야 한다. 다만, 수평브레이싱, 수직브레이싱 및 교문브레이싱에 의해 지지된 주트러스 현재 및 복부재는 그 지지점간을 유효좌굴길이로 한다.
 
-③ 그림 4.10-3(a)에 표시된 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">부재와 같이 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 크기가 다른 압축력이 작용하고 트러스면 외에 버팀부재가 없는 경우, 부재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 트러스면 외에 대한 유효좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 식 (4.10-1)에 의해 구할 수 있다.
+③ 그림 4.10-3(a)에 표시된 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">부재와 같이 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 크기가 다른 압축력이 작용하고 트러스면 외에 버팀부재가 없는 경우, 부재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 트러스면 외에 대한 유효좌굴길이($`l`$)는 식 (4.10-1)에 의해 구할 수 있다.
 
 $$
 l = \left( 0.75 + 0.25 \frac{P_2}{P_1} \right) L \tag{4.10-1}
@@ -2710,7 +2710,7 @@ $$
 
 여기서, <img src="../../assets/ab73a2443747a5e9955e14a724b2af1252bf8e4e66e26377588fee20add7507c.gif" alt="KCSC image">,<img src="../../assets/b6f9fa629ebdd581c3399dc9590a0f15e6f89ad10ff8e7515a26aeb7b9852fea.gif" alt="KCSC image">는 부재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 각 격간장 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 작용하는 압축력이며 <img src="../../assets/5f28a5ed260f7062cb0449ce41f5fcca36619e5f77c8fb03b5d99f3682bda804.gif" alt="KCSC image">이다.
 
-또한 그림 4.10-3(b)에 표시된 K트러스의 수직재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">와 같이 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 부호가 반대인 축력이 작용하고 트러스면 외에 부팀부재가 없는 경우, 부재<img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 트러스면 외에 대한 유효좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 식 (4.10-1)에 의해 구할 수 있다.
+또한 그림 4.10-3(b)에 표시된 K트러스의 수직재 <img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">와 같이 <img src="../../assets/92b04f7031c9eccad4346f83407a452f19073865b665da43761bb1e7bcec8251.gif" alt="KCSC image">, <img src="../../assets/2f41531d4df5611f6b8c0fb33843c6978005dab1dd025f469e9a3aa685c0e3e4.gif" alt="KCSC image">에 부호가 반대인 축력이 작용하고 트러스면 외에 부팀부재가 없는 경우, 부재<img src="../../assets/3a3ff1e7f650982e452ccd2ae61adc3e92720f1326855a1b05fc09d4e1b7a8e4.gif" alt="KCSC image">의 트러스면 외에 대한 유효좌굴길이($`l`$)는 식 (4.10-1)에 의해 구할 수 있다.
 
 <table><tbody><tr> <td> <code>l = \left(0.75 - 0.25 \frac{P_2}{P_1}\right) L \quad (P_1 \geqq P_2) \\ l = 0.5 L \quad (P_1 &lt; P_2)</code> </td> <td> } </td></tr></tbody></table>
 
@@ -3134,9 +3134,9 @@ $$
 
 (마)  <img src="../../assets/5fbc0b16ff2322f52f1fdb871c37af14574f147eab57e92de7cfe1c039c06f2d.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/bcfed94a7efe078bd0e860a4fa65f92b880fe7a1a04682adf4423cdef0aa3993.gif" alt="KCSC image">：원형 기둥의 반경(mm)
+여기서, $`\bar{R}`$：원형 기둥의 반경(mm)
 
-<img src="../../assets/5ca2cc7a00fb07179c42d209c13aba3c294f4fc3cc9094f601ab99855cef0657.gif" alt="KCSC image">：맨홀의 반경(mm)
+$`\tau`$：맨홀의 반경(mm)
 
 <img src="../../assets/763bc3475adaf9cba7cbdeb0a29a44ae691643a845251827845133ef53665c6f.gif" alt="KCSC image">：거더의 플랜지 두께(mm)
 
@@ -3304,9 +3304,9 @@ $$
 
 #### 4.12.4 라멘의 전체좌굴
 
-(1) 라멘기둥의 유효좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)는 특별히 엄밀한 계산을 하지 않을 때는 표 4.2-4를 따른다.
+(1) 라멘기둥의 유효좌굴길이($`l`$)는 특별히 엄밀한 계산을 하지 않을 때는 표 4.2-4를 따른다.
 
-(2) 축방향 압축력과 휨모멘트가 함께 작용하는 라멘부재의 좌굴에 대한 검토는 4.3.3의 규정을 따른다. 이 경우 허용압축응력(<img src="../../assets/9abc3f84db385e4b345642afa22ae945efd4ae50ae597afa8e3a710b48eada8a.gif" alt="KCSC image">)은 표 4.2-4에 표시한 유효좌굴길이(<img src="../../assets/42646e0497536ea9827d98cf0627062a6da2fe70fac307b83288efca31d33437.gif" alt="KCSC image">)를 사용하여 4.2.2의 규정에 따라 구한다. 그러나 특수한 구조형식의 라멘이나 단면이 현저하게 변화하는 경우에 대해서는 별도로 엄밀한 검토를 해야 한다.
+(2) 축방향 압축력과 휨모멘트가 함께 작용하는 라멘부재의 좌굴에 대한 검토는 4.3.3의 규정을 따른다. 이 경우 허용압축응력(<img src="../../assets/9abc3f84db385e4b345642afa22ae945efd4ae50ae597afa8e3a710b48eada8a.gif" alt="KCSC image">)은 표 4.2-4에 표시한 유효좌굴길이($`l`$)를 사용하여 4.2.2의 규정에 따라 구한다. 그러나 특수한 구조형식의 라멘이나 단면이 현저하게 변화하는 경우에 대해서는 별도로 엄밀한 검토를 해야 한다.
 
 #### 4.12.5 방식
 
