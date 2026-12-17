@@ -5458,7 +5458,7 @@ $$
 
 $`n_c`$   : 파단선상에 있는 파스너의 수
 
-<img src="../../assets/d996cf379816af1740d6b545969d09b130487e8bbbbdb30c217f78be98173165.gif" alt="KCSC image">   : 구멍의 지름
+$`d_h`$   : 구멍의 지름
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">   :  플랜지를 따낸 웨브 의 두께
 
@@ -5472,23 +5472,23 @@ $$
 
 여기서, $`A_e`$  : 인장력을 받는 부재의 유효순단면적
 
-= <img src="../../assets/474a47d035ee028618833e31aa14f3c8c30fd0908e4bd2668ab303275882a3a2.gif" alt="KCSC image">                                   (4.8-64)
+= $`U_{s1} A_{n\pm}`$                                   (4.8-64)
 
 여기서, $`U_{s1}`$ : 표 4.8-8에 의한 전단지연계수
 
 $`A_{n1}`$ : 인장력을 받는 순단면적 (힘과 수직인 방향), 표 4.8-8에 명시된 경우는 그에 따름.
 
-= <img src="../../assets/519430ffb3d870884ed96d0be01a52f5d9e7dc3a73fa83a2c1d69d9e2cda0181.gif" alt="KCSC image">              (4.8-65)
+= $`A_g - n_b d_h t + t \Sigma [s'^2 / (4g + 2d_h)]`$              (4.8-65)
 
 여기서, $`A_g`$ : 부재의 총단면적
 
-<img src="../../assets/0138275a56e619b028c7658b6fb3ecc3189b4aa0b9532d6603eb0101c63f1dad.gif" alt="KCSC image">   :  2개의 연속적인 구멍 사이의 길이방향 중심 간격
+$`s'`$   :  2개의 연속적인 구멍 사이의 길이방향 중심 간격
 
 $`a`$   :   파스너 게이지 라인 사이의 가로방향 중심 간격
 
 $`n_c`$  : 파단선상에 있는 볼트의 수
 
-<img src="../../assets/d996cf379816af1740d6b545969d09b130487e8bbbbdb30c217f78be98173165.gif" alt="KCSC image">  : 표준구멍의 지름
+$`d_h`$  : 표준구멍의 지름
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">    :  단면의 모재 두께
 
@@ -5496,7 +5496,7 @@ $`F_{u}`$  : 3.2 또는 3.3에 명시된 접합부재의 인장강도
 
 ##### 4.8.6.3 블록전단파단
 
-(1) 공칭블록전단파단강도 <img src="../../assets/7f2b930139f0eadeae53445182964cbf8901330dd6a0e811c47980bd295e80cf.gif" alt="KCSC image">는 다음 중 작은 값으로 결정한다.
+(1) 공칭블록전단파단강도 $`P_{n,r}`$는 다음 중 작은 값으로 결정한다.
 
 $$
 P_{nr} = 0.6 F_y A_{gv} + U_{bs} F_u A_{nt} \tag{4.8-66}
@@ -5564,7 +5564,7 @@ $`F_{u}`$  : 3.2 또는 3.3에 명시한 접합부의 인장 강도
 
 (2) 전단에 의한 파스너의 뽑힘강도
 
-그림 4.8-20(a)에 나타낸 것과 같이 냉간성형강 골조와 콘크리트 연결부에 사용되는 타정공구직결파스너의 경우, 전단에 대한 공칭뽑힘강도, <img src="../../assets/507623f71e49f16d395ad724779f37d1766c468db1bc808639421dea39ef07b4.gif" alt="KCSC image"> 으로 사용할 수 있으며, 다음의 강도저항계수를 적용한다.
+그림 4.8-20(a)에 나타낸 것과 같이 냉간성형강 골조와 콘크리트 연결부에 사용되는 타정공구직결파스너의 경우, 전단에 대한 공칭뽑힘강도, $`P_{nos} = 6,450N`$ 으로 사용할 수 있으며, 다음의 강도저항계수를 적용한다.
 
 $`\hat{\phi}`$ =  0.50
 
@@ -5574,9 +5574,9 @@ $`\hat{\phi}`$ =  0.50
 
 ② 설계기준압축강도 $`f_{ck}`$ = 17.2 MPa 이상인 보통중량콘크리트
 
-③ $`d_c`$ ≥  3<img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image">,
+③ $`d_c`$ ≥  3$`h_{ET}`$,
 
-④ <img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image"> ≥  25mm,
+④ $`h_{ET}`$ ≥  25mm,
 
 ⑤ 표 4.8-9에 의한 최소 연단거리 및 간격.
 
@@ -5584,7 +5584,7 @@ $`\hat{\phi}`$ =  0.50
 
 $`d_c`$ : 지지 콘크리트의 두께
 
-<img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image"> :  파스너의 콘크리트 속 매입깊이
+$`h_{ET}`$ :  파스너의 콘크리트 속 매입깊이
 
 ### 4.9 특수한 경우의 강도
 
@@ -5630,13 +5630,13 @@ $$
 \sum \gamma_i Q_i \le \phi R_n \tag{4.9-1}
 $$
 
-여기서, <img src="../../assets/8b4099b98e4996b649c938511b2e240c3c6b2b0b903ab2157f27b9523c35cbee.gif" alt="KCSC image"> = 1.5.2에 따라 산정한 가장 결정적인 하중조합에 근거한 소요강도(계수하중효과) 이며, $`\gamma_i`$ 와 <img src="../../assets/ed387f5ab0cd26e9169be8f7e45a76b2fefbc67d9328eb74a590f83c01a43a10.gif" alt="KCSC image">는 각각 하중계수 및 하중효과이다.
+여기서, $`\sum \gamma_i Q_i`$ = 1.5.2에 따라 산정한 가장 결정적인 하중조합에 근거한 소요강도(계수하중효과) 이며, $`\gamma_i`$ 와 $`Q_i`$는 각각 하중계수 및 하중효과이다.
 
 $`\phi`$ : 저항계수
 
-= <img src="../../assets/fc28f4cf36134bab42b21625277050e0df33e59c21da32ce41889b1ab6e8ed6f.gif" alt="KCSC image">                   (4.9-2)
+= $`C_{\phi} (M_m F_m P_m) e^{-\beta_0 \sqrt{V_M^2 + V_F^2 + C_p V_p^2 + V_Q^2}}`$                   (4.9-2)
 
-여기서, <img src="../../assets/d21e157a37a64b6cf41ae34f3709ae145b5b20b759fec2652511fc6360e62ae4.gif" alt="KCSC image"> : 보정계수
+여기서, $`C_{\phi}`$ : 보정계수
 
 = 1.52
 
@@ -5650,13 +5650,13 @@ $`P_m`$ : 실험 평가된 요소에 대한 직업계수 $`F`$의 평균값
 
 = 1.0 (설계강도가 4.9.2.1(1)①에 따라 결정될 경우)  또는,
 
-= <img src="../../assets/685f5039fa7a448673196bc374eec64d4cd0c706adae3edc3e42021d7c1a363d.gif" alt="KCSC image"> (설계강도가 4.9.2.1(1)②에 따라 결정될 경우)           (4.9-3)
+= $`\frac{\sum_{i=1}^n \frac{R_{i,j}}{R_{n,j}}}{n}`$ (설계강도가 4.9.2.1(1)②에 따라 결정될 경우)           (4.9-3)
 
 여기서, <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image"> : 실험지수로 1부터 n까지 값을 지닌다. (n은 수행된 총 실험의 개수)
 
-<img src="../../assets/e355a604e8f4ae3ca34168ede5bb1bfbcb0a675bdaf933a4c2b31af56157a9b5.gif" alt="KCSC image"> :<img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">번째 실험의 실험강도
+$`R_{t,f}`$ :<img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">번째 실험의 실험강도
 
-<img src="../../assets/d997376d3c8e6d2455495db1988fe683daa2f9ba889605c29487c3de66e7f199.gif" alt="KCSC image"> : 합리적인 공학분석 모델에 따라 계산된 i번째 실험의 공칭강도
+$`R_{n,f}`$ : 합리적인 공학분석 모델에 따라 계산된 i번째 실험의 공칭강도
 
 $`e`$ : 자연로그 밑
 
@@ -5668,13 +5668,13 @@ $`\beta_0`$ : 목표신뢰지수
 
 = 1.5 (데크 혹은 마감재에 고정된 인장플랜지 및 횡방향으로 구속되지 않은 압축 플랜지를 지닌 보의 경우)
 
-<img src="../../assets/6174195af2557fb4edacd1f50efcdcfaf665d436321c18b2ed4f6b8b48e9066c.gif" alt="KCSC image"> : 관련 요소의 형태에 대해 표 4.9-1에 제시된 재료계수에 대한 변동계수
+$`V_{3d}`$ : 관련 요소의 형태에 대해 표 4.9-1에 제시된 재료계수에 대한 변동계수
 
 $`V_F`$ : 관련 요소의 형상에 대해 표 4.9-1에 제시된 제작계수에 대한 변동계수
 
-<img src="../../assets/66d0a8613d774846619f33f296eff0554c32fcf1cc05685f4ce5e44cc481f74d.gif" alt="KCSC image"> : 보정계수
+$`C_F`$ : 보정계수
 
-= <img src="../../assets/84d0c5826895e4cda63cf555e339cfc3dbe7546b09f90723a064e3d643c43407.gif" alt="KCSC image"> (n ≥ 4일 경우)                            (4.9-4)
+= $`\frac{m}{m-2}\left(1+\frac{1}{n}\right)`$ (n ≥ 4일 경우)                            (4.9-4)
 
 = 5.7 ( n = 3일 경우)
 
@@ -5684,15 +5684,15 @@ m : 자유도 (= n - 1)
 
 $`V_F`$ : 실험결과의 변동계수, 단 0.065보다 작지 않아야 한다.
 
-= <img src="../../assets/d56662a84ebb9bc486649aaff48d8ede587462292a74c0484a2fb323b69e9686.gif" alt="KCSC image"> (설계강도가4.9.2.1(1)①에 따라 결정될 경우)      (4.9-5)
+= $`\frac{s_t}{R_n}`$ (설계강도가4.9.2.1(1)①에 따라 결정될 경우)      (4.9-5)
 
-= <img src="../../assets/81fd3bd82a93ddf2c4160609133975efca46a580ea350b51c0d02f8163180ab3.gif" alt="KCSC image"> (설계강도가 4.9.2.1(1)②에 따라 결정될 경우)    (4.9-6)
+= $`\frac{s_c}{P_m}`$ (설계강도가 4.9.2.1(1)②에 따라 결정될 경우)    (4.9-6)
 
 여기서, $`\delta_j`$ : 모든 실험결과의 표준편차,
 
-<img src="../../assets/d7de2cae5859d097b3c66be1c5b63a471dc8fa1a1ea8b329d947b894608ff9f5.gif" alt="KCSC image"> : 모든 실험결과에 대한 <img src="../../assets/e355a604e8f4ae3ca34168ede5bb1bfbcb0a675bdaf933a4c2b31af56157a9b5.gif" alt="KCSC image">/<img src="../../assets/d997376d3c8e6d2455495db1988fe683daa2f9ba889605c29487c3de66e7f199.gif" alt="KCSC image">의 표준편차
+$`s_c`$ : 모든 실험결과에 대한 $`R_{t,f}`$/$`R_{n,f}`$의 표준편차
 
-<img src="../../assets/8c0276146a1a1ebd01a5f50de824c4406364c5079a371bd9073bf68d77283f34.gif" alt="KCSC image"> : 하중효과의 변동계수
+$`V_c`$ : 하중효과의 변동계수
 
 = 0.21
 
@@ -5700,7 +5700,7 @@ $`V_F`$ : 실험결과의 변동계수, 단 0.065보다 작지 않아야 한다.
 
 $`C_c`$ : 상관계수
 
-= <img src="../../assets/5cccd102cec3568faca38521831ee4ca12ad6a032c3fa5145f80945438f0da58.gif" alt="KCSC image">         (4.9-7)
+= $`\frac{n\sum R_{t,i}R_{n,i}-(\sum R_{t,i})\sum R_{n,i})}{\sqrt{n(\sum R_{t,i}^2)-(\sum R_{t,i})^2}\sqrt{n(\sum R_{n,i}^2)-(\sum R_{n,i})^2}}`$         (4.9-7)
 
 $`R_n`$ : 모든 실험결과의 평균값
 
@@ -5786,7 +5786,7 @@ $$
 
 여기서, $`M_d`$ : 4.4장의 직접강도법에서 정의된 공칭휨강도 $`M_n`$, 단 모든 수식에서 $`M_{\mu}`$를 $`M`$으로 치환한다.
 
-$`M`$ : 고려하는 부재의 사용하중에 의한 모멘트 <img src="../../assets/104a35165d4ea3b4596bea65285f7fc22195c8af825f877d68cce634751ee5ae.gif" alt="KCSC image">
+$`M`$ : 고려하는 부재의 사용하중에 의한 모멘트 $`(M \le M_y)`$
 
 #### 4.10.3 플랜지 말림
 
@@ -5884,15 +5884,15 @@ $`C_i`$ : 표 4.11-1에서 정해진 상수
 
 N : 설계수명 내의 응력범위 변동수
 
-= 1일 응력범위 변동수<img src="../../assets/a077b43c8e396f68dabc4e7713709dc9a6966284e64939ea44bdc7bdf339f4b2.gif" alt="KCSC image">설계수명 년 수
+= 1일 응력범위 변동수$`\times 365 \times`$설계수명 년 수
 
 $`F_{TH}`$ : 피로 임계응력, 표 4.11-1에 제시된 확정되지 않은 설계수명에 대한 최대응력범위
 
 #### 4.11.4 볼트와 나사부
 
-(1) 전단력이 작용하는 기계적으로 접합된 연결부에 대해, 연결된 재료 내의 최대 응력범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다. $`C_i`$ 계수는 <img src="../../assets/5d92f57110b6e540bf7678a3165b08f329451757bf28ad66865023c7271e9981.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
+(1) 전단력이 작용하는 기계적으로 접합된 연결부에 대해, 연결된 재료 내의 최대 응력범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다. $`C_i`$ 계수는 $`22 \times 10^S`$의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
 
-(2) 완전히 체결되지 않은 고장력볼트, 일반볼트 그리고 절삭, 연마 혹은 압연나사산을 지닌 나사형앵커로드에 대해, 지렛대 작용에 의한 하중이 추가된 축력 및 모멘트로부터 인장 순단면적에 대한 인장응력의 최대범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다.  $`C_i`$ 계수는 <img src="../../assets/7f70b8d0f7a4044b5fb17c0f1012c4b9985be8cea5cbeb12b2513f05348e33d7.gif" alt="KCSC image">의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
+(2) 완전히 체결되지 않은 고장력볼트, 일반볼트 그리고 절삭, 연마 혹은 압연나사산을 지닌 나사형앵커로드에 대해, 지렛대 작용에 의한 하중이 추가된 축력 및 모멘트로부터 인장 순단면적에 대한 인장응력의 최대범위는 식 (4.11-1)을 이용해 계산된 설계응력범위를 초과하지 않아야 한다.  $`C_i`$ 계수는 $`3.9 \times 10^S`$의 값을 취한다. 피로임계응력 $`F_{TH}`$는 48 MPa의 값을 취한다.
 
 (3) 인장 순단면적은 식 (4.11-2)을 이용해 계산하여야 한다.
 
@@ -5940,11 +5940,11 @@ $$
 
 $`a`$ : 국부감소계수로서 다음과 같이 산정한다.
 
-<img src="../../assets/7c55a6a00eb2110858d57f51b5fdd29bd80e8282dc34f719bcc924178788e864.gif" alt="KCSC image">일 때, <img src="../../assets/7d02b57d3414496eeaaf57e4e4c6f5970149042fc999cb2801429900cb75afc1.gif" alt="KCSC image">
+$`\lambda \le 0.673`$일 때, $`\rho = 1`$
 
-<img src="../../assets/e447bebadd2dd9362a9820a01ad22b84b1512a203a16ed7de40e4f5eaf505eaf.gif" alt="KCSC image">일 때, <img src="../../assets/5b459baf2508c35cb69a16c036ed70f556d72e989f759764c10988799ad5ad76.gif" alt="KCSC image">                  (4.12-2)
+$`\lambda > 0.673`$일 때, $`(1 - 0.22 / \lambda) / \lambda`$                  (4.12-2)
 
-$`\lambda`$는 세장비, <img src="../../assets/d7717e0a263669154fec0807501a40ccfc253ef1be5b58c5306ddfc7d0ea0dc3.gif" alt="KCSC image">                        (4.12-3)
+$`\lambda`$는 세장비, $`(= \sqrt{\frac{f}{F_{\sigma l}}})`$                        (4.12-3)
 
 여기서, $`f`$ : 고려하는 요소의 압축응력으로서 다음과 같이 산정한다.
 
@@ -5982,23 +5982,23 @@ $$
 
 $`\rho`$ : 국부감소계수로서 다음의 2가지 방법 중에서 한가지로 산정한다.
 
-① 유효폭의 보수적인 예측으로 4.12.1(1)에 의하며, $`f`$를 <img src="../../assets/7c5faf5c765bcf3d9f1ede1eb3bab4f977655c17d64aa819c7fb0c8570a642be.gif" alt="KCSC image">로 대체한다. 여기서 <img src="../../assets/7c5faf5c765bcf3d9f1ede1eb3bab4f977655c17d64aa819c7fb0c8570a642be.gif" alt="KCSC image">는 고려하는 요소의 계산된 압축응력이다.
+① 유효폭의 보수적인 예측으로 4.12.1(1)에 의하며, $`f`$를 $`f_d`$로 대체한다. 여기서 $`f_d`$는 고려하는 요소의 계산된 압축응력이다.
 
 ② 길이방향 모서리의 웨브에 의해 지지되는 구속판요소에 대해서는, 다음과 같이 국부감소계수($`a`$)를 계산함으로서 유효폭에 대해 개선된 예측값을 구한다.
 
 단, 모든 경우에서 $`a`$는 1 이하이다.
 
-가. <img src="../../assets/7c55a6a00eb2110858d57f51b5fdd29bd80e8282dc34f719bcc924178788e864.gif" alt="KCSC image">일 때, <img src="../../assets/7d02b57d3414496eeaaf57e4e4c6f5970149042fc999cb2801429900cb75afc1.gif" alt="KCSC image">
+가. $`\lambda \le 0.673`$일 때, $`\rho = 1`$
 
-나. <img src="../../assets/1215b128c9fef2848443e793486c47675b0694d7d83a35459a048a3af87d0cfd.gif" alt="KCSC image">일 때, <img src="../../assets/05f0ef89f269071ee1edf849215ed55bf1c04ff97f7ef543e75c5d87dbcbb40b.gif" alt="KCSC image">
+나. $`0.673 < \lambda \le \lambda_c`$일 때, $`\rho = (1.358 - 0.461 / \lambda) / \lambda`$
 
 (4.12-6)
 
-다. <img src="../../assets/caaebb8c572373648935b44059fec6cabdcba6032c62a2165f546325f4bb3957.gif" alt="KCSC image">일 때, <img src="../../assets/3abba81ca8fdeeb752fe451b9d4f29beaaacbe70e075a1ee3d70e7c3421ecb85.gif" alt="KCSC image">
+다. $`\lambda > \lambda_c`$일 때, $`\rho = (0.41 + 0.59 \sqrt{F_v / f_d} - 0.22 / \lambda) / \lambda`$
 
 (4.12-7)
 
-여기서, $`\lambda`$ : 식 (4.12-3)에서 $`f`$를 <img src="../../assets/7c5faf5c765bcf3d9f1ede1eb3bab4f977655c17d64aa819c7fb0c8570a642be.gif" alt="KCSC image">로 대체하여 계산한 세장비
+여기서, $`\lambda`$ : 식 (4.12-3)에서 $`f`$를 $`f_d`$로 대체하여 계산한 세장비
 
 $$
 \lambda_c = 0.256 + 0.328 \frac{w}{t} \sqrt{\frac{F_y}{E}} \tag{4.12-8}
@@ -6542,9 +6542,9 @@ $$
 b_e = \rho \left( \frac{A_g}{t} \right) \tag{4.12-51}
 $$
 
-여기서, <img src="../../assets/7c55a6a00eb2110858d57f51b5fdd29bd80e8282dc34f719bcc924178788e864.gif" alt="KCSC image">일 때, <img src="../../assets/61a011ed2e005d242ba0d667731ec2407719248a3d87b92da1934ba132c9c64f.gif" alt="KCSC image">
+여기서, $`\lambda \le 0.673`$일 때, <img src="../../assets/61a011ed2e005d242ba0d667731ec2407719248a3d87b92da1934ba132c9c64f.gif" alt="KCSC image">
 
-<img src="../../assets/e447bebadd2dd9362a9820a01ad22b84b1512a203a16ed7de40e4f5eaf505eaf.gif" alt="KCSC image">일 때, <img src="../../assets/255245320eb7b8fd9551dbd9603220550829bdffb58c59ac914cec25cc3abc2a.gif" alt="KCSC image">                 (4.12-52)
+$`\lambda > 0.673`$일 때, <img src="../../assets/255245320eb7b8fd9551dbd9603220550829bdffb58c59ac914cec25cc3abc2a.gif" alt="KCSC image">                 (4.12-52)
 
 $$
 \lambda = \sqrt{\frac{f}{F_{cr}}} \tag{4.12-53}

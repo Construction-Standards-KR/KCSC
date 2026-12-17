@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{\\sum_{i=1}^n \\frac{R_{i,j}}{R_{n,j}}}{n}"
+}

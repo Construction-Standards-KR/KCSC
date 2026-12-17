@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{n\\sum R_{t,i}R_{n,i}-(\\sum R_{t,i})\\sum R_{n,i})}{\\sqrt{n(\\sum R_{t,i}^2)-(\\sum R_{t,i})^2}\\sqrt{n(\\sum R_{n,i}^2)-(\\sum R_{n,i})^2}}"
+}
