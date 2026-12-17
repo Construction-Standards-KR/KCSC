@@ -472,7 +472,7 @@ $$
 
 $`T_a`$ : 표 4.1-10에 따른 설계볼트장력 (kN)
 
-<img src="../../assets/8656c364b9e56a60b4fad3d0eba9e729b04498ec13b4e133b8b7e6b7367e0fe9.gif" alt="KCSC image"> : 소요인장력 (kN)
+$`T_u`$ : 소요인장력 (kN)
 
 ##### 4.1.3.8 핀접합
 
