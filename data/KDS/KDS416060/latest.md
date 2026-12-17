@@ -632,7 +632,7 @@ $`\hbar`$  ：유효높이(mm)
 
 <img src="../../assets/051a66a73ec494d7f48b7f9514b4ba724ead3ab9b4fec3490741ad86dde6ad35.gif" alt="KCSC image">  ：계수하중에 대한 처짐(mm)
 
-<img src="../../assets/55fe00a05a3bce05e1a2045ebe92cdc5b365450d8432d5999755e0ee77650c7d.gif" alt="KCSC image">  ：면외 계수 등분포 하중(N/mm)
+$`w_u`$  ：면외 계수 등분포 하중(N/mm)
 
 계수 하중에 대한 처짐($`\delta_u`$)은 식(4.3-18)과 식(4.3-19)을 사용한다.
 

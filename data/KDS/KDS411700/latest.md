@@ -966,7 +966,7 @@ $$
 
 ##### 7.2.8.2 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
 
-(1) 다음 식에 따라 산정한 안정계수 $`\theta`$가 0.1 이하인 경우에는 층전단력과 모멘트로 인한 부재력 및 층간변위의 산정에 <img src="../../assets/52010c2cfd189d44ebda34bcebc8f152733434f21c5575ed3ced26e76913935c.gif" alt="KCSC image">효과를 고려하지 않아도 좋다.
+(1) 다음 식에 따라 산정한 안정계수 $`\theta`$가 0.1 이하인 경우에는 층전단력과 모멘트로 인한 부재력 및 층간변위의 산정에 $`P-\Delta`$효과를 고려하지 않아도 좋다.
 
 $$
 \theta = \frac{P_x \Delta}{V_x h_{sx} C_d} \tag{7.2-14}
@@ -1158,7 +1158,7 @@ $$
 
 ##### 7.3.3.6 횡변위결정과 <img src="../../assets/eeb4fb617531bd42938849ccdae54175fd2ab046661a53139482980a283fa95c.gif" alt="KCSC image">효과
 
-(1) 비탄성횡변위의 결정과 <img src="../../assets/52010c2cfd189d44ebda34bcebc8f152733434f21c5575ed3ced26e76913935c.gif" alt="KCSC image">효과에 대한 고려는 7.2.7에 따른다. 다만, 해석에서 <img src="../../assets/52010c2cfd189d44ebda34bcebc8f152733434f21c5575ed3ced26e76913935c.gif" alt="KCSC image">효과를 고려하는 경우에는 추가로 <img src="../../assets/52010c2cfd189d44ebda34bcebc8f152733434f21c5575ed3ced26e76913935c.gif" alt="KCSC image">효과를 고려하지 않는다.
+(1) 비탄성횡변위의 결정과 $`P-\Delta`$효과에 대한 고려는 7.2.7에 따른다. 다만, 해석에서 $`P-\Delta`$효과를 고려하는 경우에는 추가로 $`P-\Delta`$효과를 고려하지 않는다.
 
 #### 7.3.4 시간이력해석
 
