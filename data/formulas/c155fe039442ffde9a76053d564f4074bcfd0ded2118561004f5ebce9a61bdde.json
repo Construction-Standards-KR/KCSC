@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{A}{T} : \\text{수면폭에 대한수로 단면적과의 비} \\\\ Z = \\sqrt{\\frac{A}{T}} : \\text{한계류 계산에 대한 단면 요소로 표시하면 한계류는 } F_r = \\frac{V}{\\sqrt{gd}} = 1 \\\\ V = \\frac{Q}{A} = \\sqrt{gd}"
+}

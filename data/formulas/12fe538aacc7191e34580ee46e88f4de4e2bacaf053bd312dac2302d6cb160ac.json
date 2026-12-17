@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q = \\frac{Q}{B} \\text{ or } B \\frac{Q}{q}, \\quad V_c = \\sqrt[3]{g \\cdot q} (m/s) \\\\ V_1 = \\sqrt[3]{g} \\cdot q - 1.52 (m/s) \\quad D_c = \\frac{q}{V_c} = \\sqrt[3]{\\frac{q^2}{g}}"
+}

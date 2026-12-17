@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "b = \\frac{Q}{a^{\\frac{1}{2}} \\times 1.70 \\times H_c^{\\frac{3}{2}}} = \\frac{Q}{a^{\\frac{1}{2}} \\times 1.70 \\times (h_1 + \\frac{V_1^2}{2g})^{\\frac{3}{2}}}"
+}

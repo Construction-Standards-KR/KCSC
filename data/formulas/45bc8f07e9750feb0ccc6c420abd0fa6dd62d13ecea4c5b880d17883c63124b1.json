@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{aligned} P_1 + M_1 &= P_2 + M_2 \\\\ \\frac{Q V_1}{g} + A_1 Y_1 &= \\frac{Q V_2}{g} + A_2 Y_2 = \\frac{Q V_2}{g} + A_2 (d_2 - \\frac{D}{2}) \\\\ \\frac{Q_{\\Delta} V}{g} + A_1 Y_1 &= A_2 (d - \\frac{D}{2}) \\\\ \\frac{Q_{\\Delta} V}{g} + A_1 Y_1 &= A_2 (d_2 - \\frac{D}{2}) \\\\ d_2 &= \\frac{Q_{\\Delta} V}{A_2 g} + \\frac{A_1}{A_2} Y_1 + \\frac{D}{2} \\\\ F &= d_1 + h_{V1} - d_2 + h_{VP} \\end{aligned}"
+}

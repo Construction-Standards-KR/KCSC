@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "h_i = 0.5 \\Delta h_v = 0.5 (h_{VC} - h_{V1}) = 0.5 ( \\frac{V_c^2}{2g} - \\frac{V_1^2}{2g} )"
+}
