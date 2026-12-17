@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= K \\cdot v_n^2 \\cdot \\left( \\frac{B_a + B_b}{2} \\cdot H_n \\right)"
+}
