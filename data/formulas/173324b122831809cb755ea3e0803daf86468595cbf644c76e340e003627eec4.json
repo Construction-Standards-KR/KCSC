@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{aligned} q_1 &= \\frac{Q}{B_1} \\\\ V_1 &= \\frac{q_1}{d_1} \\\\ F_r &= \\frac{V_1}{\\sqrt{g d_1}} \\end{aligned}"
+}

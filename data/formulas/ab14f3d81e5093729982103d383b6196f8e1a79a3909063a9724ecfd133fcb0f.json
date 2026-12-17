@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L = \\frac{B-b}{2}cota\n\\cot a = 3.375 \\times \\frac{V}{\\sqrt{gd\\cos\\theta}} (\\text{바닥이 직선일 때})"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{aligned} \\frac{L_d}{y} &= 4.30 D^{0.27} \\\\ \\frac{d_f}{y} &= 1.00 D^{0.32} \\\\ \\frac{d_1}{y} &= 0.54 D^{0.425} \\\\ \\frac{d_2}{y} &= 1.66 D^{0.27} \\end{aligned}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "h_{v1} + d_1 + Z_1 = h_{v2} + d_2 + h_f\nh_{v1} = \\frac{V_1^2}{2g}, \\quad h_{v2} = \\frac{V_2^2}{2g}, \\quad h_f = \\frac{V_m^2 n^2 L}{R_m^{4/3}}"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "y = X\\tan\\theta + \\frac{KX^2}{4h_v\\cos^2\\theta}\nS = \\tan\\theta + \\frac{KX}{2h_v\\cos^2\\theta}"
+}
