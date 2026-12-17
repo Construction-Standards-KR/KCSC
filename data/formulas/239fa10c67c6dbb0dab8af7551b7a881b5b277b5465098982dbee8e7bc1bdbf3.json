@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k = 226 \\times \\sqrt{\\ln(\\frac{\\beta + \\theta_f}{\\beta + \\theta_i})} = 226 \\times \\sqrt{\\ln(\\frac{234.5 + 160}{234.5 + 40})} = 136"
+}

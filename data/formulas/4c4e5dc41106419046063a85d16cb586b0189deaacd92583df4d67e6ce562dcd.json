@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k = \\sqrt{\\frac{Q_c(\\beta+20^\\circ\\text{C})}{\\rho_{20}}\\ln(\\frac{\\beta+\\theta_f}{\\beta+\\theta_i})}"
+}

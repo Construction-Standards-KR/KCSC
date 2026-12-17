@@ -534,19 +534,19 @@ NGR : Neutral Ground Reactor
 
 \- 초기온도 40℃, 최대허용온도 160℃ 적용($`k`$ = 136)
 
-<img src="../../assets/4c4e5dc41106419046063a85d16cb586b0189deaacd92583df4d67e6ce562dcd.gif" alt="KCSC image">
+$`k = \sqrt{\frac{Q_c(\beta+20^\circ\text{C})}{\rho_{20}}\ln(\frac{\beta+\theta_f}{\beta+\theta_i})}`$
 
-<img src="../../assets/3d250554f2881dba43a66e96ff5acb2119041e36613d697811bd6fe819caa41e.gif" alt="KCSC image"> : 20℃에서 도체 재료의 용적 열용량
+$`Q_c`$ : 20℃에서 도체 재료의 용적 열용량
 
 $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
-<img src="../../assets/9275a026b9e39aeb41f4e8f66a17b9afb80619ad63ea7e3cb3b69e30f0abc468.gif" alt="KCSC image"> : 20℃에서 도체 재료의 전기적 저항률
+$`\rho_{20}`$ : 20℃에서 도체 재료의 전기적 저항률
 
-<img src="../../assets/23065b3b82b59fe4c12ef024cb039e18fcf853bb4166dbe69460460eec1c421e.gif" alt="KCSC image"> : 도체의 최종온도     <img src="../../assets/246d933bd24e3f870145346a61edd7e8d0156ba6156abb12072686da266169ea.gif" alt="KCSC image"> : 도체의 초기온도
+$`\theta_f`$ : 도체의 최종온도     $`\theta_i`$ : 도체의 초기온도
 
-<img src="../../assets/41aeb332e7d2ff5db09351d343192ff48ee10618ec78e7a6c01b782171fd84cd.gif" alt="KCSC image"> = 226
+$`\sqrt{\frac{Q_c(\beta+20^\circ\text{C})}{\rho_{20}}}`$ = 226
 
-<img src="../../assets/239fa10c67c6dbb0dab8af7551b7a881b5b277b5465098982dbee8e7bc1bdbf3.gif" alt="KCSC image">
+$`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \times \sqrt{\ln(\frac{234.5 + 160}{234.5 + 40})} = 136`$
 
 (3) 전원측(22.9 kV 가공배전선로) 전력계통의 설비 조건
 
@@ -702,19 +702,19 @@ $`Z`$ : 지락 사고점에서 전원까지 사고계통 임피던스 합
 
 \- 초기온도 40℃, 최대허용온도 160℃ 적용(k=136)
 
-<img src="../../assets/4c4e5dc41106419046063a85d16cb586b0189deaacd92583df4d67e6ce562dcd.gif" alt="KCSC image">
+$`k = \sqrt{\frac{Q_c(\beta+20^\circ\text{C})}{\rho_{20}}\ln(\frac{\beta+\theta_f}{\beta+\theta_i})}`$
 
-<img src="../../assets/3d250554f2881dba43a66e96ff5acb2119041e36613d697811bd6fe819caa41e.gif" alt="KCSC image"> : 20℃에서 도체 재료의 용적 열용량
+$`Q_c`$ : 20℃에서 도체 재료의 용적 열용량
 
 $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
-<img src="../../assets/9275a026b9e39aeb41f4e8f66a17b9afb80619ad63ea7e3cb3b69e30f0abc468.gif" alt="KCSC image"> : 20℃에서 도체 재료의 전기적 저항률
+$`\rho_{20}`$ : 20℃에서 도체 재료의 전기적 저항률
 
-<img src="../../assets/23065b3b82b59fe4c12ef024cb039e18fcf853bb4166dbe69460460eec1c421e.gif" alt="KCSC image"> : 도체의 최종온도     <img src="../../assets/246d933bd24e3f870145346a61edd7e8d0156ba6156abb12072686da266169ea.gif" alt="KCSC image"> : 도체의 초기온도
+$`\theta_f`$ : 도체의 최종온도     $`\theta_i`$ : 도체의 초기온도
 
-<img src="../../assets/41aeb332e7d2ff5db09351d343192ff48ee10618ec78e7a6c01b782171fd84cd.gif" alt="KCSC image"> = 226
+$`\sqrt{\frac{Q_c(\beta+20^\circ\text{C})}{\rho_{20}}}`$ = 226
 
-<img src="../../assets/239fa10c67c6dbb0dab8af7551b7a881b5b277b5465098982dbee8e7bc1bdbf3.gif" alt="KCSC image">
+$`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \times \sqrt{\ln(\frac{234.5 + 160}{234.5 + 40})} = 136`$
 
 (3) 변압기 %임피던스(표준소비효율-몰드변압기 기준)
 
@@ -760,15 +760,15 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 <img src="../../assets/c812f5d0880ec5b972b83240d9bff8681adc35b2ba5398d38510fdc1cd82b0b5.gif" alt="KCSC image"> A
 
-<img src="../../assets/eefb70a9b3ccd6e7dc5afae7d23ef2d09923a5f610113d2ac5cea1967797cea5.gif" alt="KCSC image">
+(Z\_1, Z\_2 : 정상, 역상 임피던스   Z\_0 : 영상 임피던스)
 
 그러나, 구내 3상 4선식 배전계통의 경우 보호도체는 변압기 중성점에 연결되어 있어 1선 지락사고는 선도체와 보호도체가 단락된 상태이므로 이것은 단상 단락사고로 해석할 수 있으며, 1선 지락사고 점에서 전원까지 사고계통의 전체 고장임피던스와 전원전압에 의거하여 다음 식으로 1선 지락사고전류를 산출할 수 있다.           <img src="../../assets/ad4c6c5581b537602799eacf3413691ad6b53d4f4a6a8a04dad72ca3d1ef9a51.gif" alt="KCSC image"> A
 
-<img src="../../assets/7b5bd018cc5d833ff5857459edc2a3c44a31ba25ce9756a9fefc62b6f6bc0869.gif" alt="KCSC image"> : 변압기 임피던스  <img src="../../assets/31911680a33457733b60a1487003721bce26d233c300e6f3862f4f939f691025.gif" alt="KCSC image"> : 선도체 임피던스
+<img src="../../assets/7b5bd018cc5d833ff5857459edc2a3c44a31ba25ce9756a9fefc62b6f6bc0869.gif" alt="KCSC image"> : 변압기 임피던스  $`Z_l`$ : 선도체 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> : 보호도체 임피던스
+$`Z_{PE}`$ : 보호도체 임피던스
 
-(단, 변압기 2차 측 단자에서 주차단기(ACB 등)에 연결되는 선도체는 비교적 단면적이 크고 배선거리가 짧아서 사고계통 전체 고장임피던스 대비 선도체 임피던스가 상당히 작으므로 선도체 임피던스 <img src="../../assets/31911680a33457733b60a1487003721bce26d233c300e6f3862f4f939f691025.gif" alt="KCSC image">은 지락전류 산정에서 무시한다)
+(단, 변압기 2차 측 단자에서 주차단기(ACB 등)에 연결되는 선도체는 비교적 단면적이 크고 배선거리가 짧아서 사고계통 전체 고장임피던스 대비 선도체 임피던스가 상당히 작으므로 선도체 임피던스 $`Z_l`$은 지락전류 산정에서 무시한다)
 
 ③ 변압기 임피던스 계산식(변압기의 %임피던스를 변압기 임피던스로 환산)
 
@@ -776,17 +776,17 @@ $`\beta`$ : 해당도체 0℃에서 저항률의 온도계수 역수(234.5)
 
 ④ 보호도체온도 160℃ 일 때 저항조정계수 산출
 
-<img src="../../assets/65be99cf58c21524e15e8a6bd7901066aca5c9dba1bcd7afd1aa72468be3fc4a.gif" alt="KCSC image">
+$`\delta_b = [1 + \alpha(T_m - T_{20})] \times \delta_a`$
 
-<img src="../../assets/a4fb49cf93c1a9c62271849bb14eef2e6709079b9031fe452f96b885373724d4.gif" alt="KCSC image">
+$`\delta_{a} = \frac{1}{1 + \alpha (T_{m} - 20)}`$
 
-<img src="../../assets/ea2cbd088b5a3344b88218f8afa1578c31ad6c30478fd7f4b301782d7f0bb90c.gif" alt="KCSC image">
+$`= \frac{1}{1 + 0\cdot 00393(70 - 20)} = 0.83577`$
 
-<img src="../../assets/6372e8436f86443fdaa7c25a12776ed8aa62ae8cf77d862153482b73eb2ef5c2.gif" alt="KCSC image">: 보호도체온도 160℃일 때 저항조정계수
+$`\delta_{b}`$: 보호도체온도 160℃일 때 저항조정계수
 
-$`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf0f3a7a434364ed03e4965bc.gif" alt="KCSC image">: 0.83577 <img src="../../assets/7e90c939d36aad66b097b3ace76744fc32e21bff9eaa72422fc2daa33f4724d9.gif" alt="KCSC image">: 160℃
+$`a`$; 0.00393  $`\delta_{a}`$: 0.83577 $`T_{m}`$: 160℃
 
-<img src="../../assets/ba134e778a24d53e46af8431d61089a5b23c7a53e9fdedf96cf4b7f7e44ed499.gif" alt="KCSC image">
+$`\delta_{b} = [1 + 0.00393(160 - 20)] \times 0.83577 = 1.2956`$
 
 #### 3.3 보호도체 산정 예시
 
@@ -814,7 +814,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.4637×1.2956)+j 0.1056\]÷1000×10
+$`Z_{PE}`$ = \[(0.4637×1.2956)+j 0.1056\]÷1000×10
 
 = 0.006007+j 0.001056 = 0.0060991Ω
 
@@ -848,7 +848,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.3217×1.2956)+j 0.1012\]÷1000×10
+$`Z_{PE}`$ = \[(0.3217×1.2956)+j 0.1012\]÷1000×10
 
 = 0.004167+j 0.001012 = 0.004288 Ω
 
@@ -882,7 +882,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.2324×1.2956)+j 0.1056\]÷1000×10
+$`Z_{PE}`$ = \[(0.2324×1.2956)+j 0.1056\]÷1000×10
 
 = 0.003011+j 0.001056 = 0.003190 Ω
 
@@ -916,7 +916,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.185×1.2956)+j 0.0995\]÷1000×10
+$`Z_{PE}`$ = \[(0.185×1.2956)+j 0.0995\]÷1000×10
 
 = 0.002396+j 0.000995 = 0.002594 Ω
 
@@ -950,7 +950,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.185×1.2956)+j 0.0995\]÷1000×10
+$`Z_{PE}`$ = \[(0.185×1.2956)+j 0.0995\]÷1000×10
 
 = 0.002396+j 0.000995 = 0.002594 Ω
 
@@ -984,7 +984,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.1508×1.2956)+j0.0992\]÷1000×10
+$`Z_{PE}`$ = \[(0.1508×1.2956)+j0.0992\]÷1000×10
 
 = 0.001953+j 0.000992 = 0.002190 Ω
 
@@ -1018,7 +1018,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
+$`Z_{PE}`$ = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
 
 = 0.001575+j 0.000999 Ω
 
@@ -1052,7 +1052,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
+$`Z_{PE}`$ = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
 
 = 0.001575+j 0.000999 = 0.001865 Ω
 
@@ -1086,7 +1086,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.0942×1.2956)+j 0.0993\]÷1000×10
+$`Z_{PE}`$ = \[(0.0942×1.2956)+j 0.0993\]÷1000×10
 
 = 0.001220+j 0.000993 = 0.001573 Ω
 
@@ -1120,7 +1120,7 @@ $`a`$; 0.00393  <img src="../../assets/a8dfac3f2d27dc153b34b9d3992d83ec2f833efcf
 
 도체온도 160℃ 임피던스
 
-<img src="../../assets/da31c56763d86a53a1363a449e4c743e371cbcd8df644e184c0b649ea1940e84.gif" alt="KCSC image"> = \[(0.0768×1.2956)+j 0.0988\]÷1000×10
+$`Z_{PE}`$ = \[(0.0768×1.2956)+j 0.0988\]÷1000×10
 
 = 0.000995+j 0.000988 Ω
 
