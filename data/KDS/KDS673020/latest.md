@@ -886,15 +886,15 @@ $`H_1`$  : 흡입수조수면과 저수조수면 간의 실양정(수위차) (m)
 
 $`H_2`$  : 저수조수면과 토출수조수면 간의 실양정(수위차) (m)
 
-$`A_1`$  : 관수로의 단면적(<img src="../../assets/3f187bfeb1f9e1ab64e35f99c39d4c87153e3b42b63d39bcec032dc181fa4887.gif" alt="KCSC image">) (펌프-저수조 간)
+$`A_1`$  : 관수로의 단면적($`\mathfrak{x}^2`$) (펌프-저수조 간)
 
-$`A_2`$  : 관수로의 단면적(<img src="../../assets/3f187bfeb1f9e1ab64e35f99c39d4c87153e3b42b63d39bcec032dc181fa4887.gif" alt="KCSC image">) (저수조-토출수조 간)
+$`A_2`$  : 관수로의 단면적($`\mathfrak{x}^2`$) (저수조-토출수조 간)
 
-<img src="../../assets/57889fc2db78a0b804e17882ff0efbb94134493ad30f62893608630face40241.gif" alt="KCSC image">  : 관수로(m) (펌프 - 저수조 간) 길이(m)
+$`L_1`$  : 관수로(m) (펌프 - 저수조 간) 길이(m)
 
-<img src="../../assets/20fbde222a6a3e906d9deffc3674772b297ca8285767622a74f10dbd1b278831.gif" alt="KCSC image">  : 관수로(m) (저수조-토출수조 간) 길이(m)
+$`L_2`$  : 관수로(m) (저수조-토출수조 간) 길이(m)
 
-<img src="../../assets/158b1a53c9d58c560578327bd520248069b203eb5fc91d4868fc06ced5c51b12.gif" alt="KCSC image">  : 중력가속도(m/sec2)
+$`\mathfrak{g}`$  : 중력가속도(m/sec2)
 
 $`a`$  : 안전계수 (2.0 ~ 2.5)
 

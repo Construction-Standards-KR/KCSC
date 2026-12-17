@@ -1196,7 +1196,7 @@ $`V_u`$ : 소요전단강도 (N)
 
 ##### 4.10.1.1 전단강도
 
-(1) 패널의 설계전단강도 <img src="../../assets/d685c3a3cbdae98870e54d826f4ba288d02a72b3d2d422b166bb3606ef4ca12b.gif" alt="KCSC image">(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)은 전단항복 한계상태에 따라 다음과 같이 산정한다.
+(1) 패널의 설계전단강도 $`\phi V_n`$(<img src="../../assets/7f301fb81274d10711b7c41c43b2e5fe6091d51d0e89e51a8b402e4944322863.gif" alt="KCSC image">)은 전단항복 한계상태에 따라 다음과 같이 산정한다.
 
 $$
 V_n = 0.42 F_y t_w L_{cf} \sin 2\alpha \tag{4.10.1.1-1}

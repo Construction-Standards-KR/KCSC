@@ -214,10 +214,10 @@ captured_blocks_sha256: "0ee3b2346560864cdc18af819363be391a40e718a053d58989a1123
 
 (3) 호칭강도와 물-결합재비를 적산온도 방식에 의하여 정한 경우, 사용한 콘크리트의 품질관리 또는 품질 검사를 위한 압축강도시험의 재령은 식 (3.5-1)로부터 정하여야 한다. 다만, 시험체의 양생은 (20 ± 2) ℃인 수중양생으로 한다.
 
-<img src="../../assets/42fb8df5e93c7021fc763f7778873ef58c9b209702169e00ce8ee28a37c9a753.gif" alt="KCSC image">(일)                      (3.5-1)
+$`Z_{\mathfrak{n}} = \frac{M}{30}`$(일)                      (3.5-1)
 
-여기서,<img src="../../assets/1d092242c6076da0dafc47aae68f6fb0e4af14ae0b6bcbaee82c05f5d22833dc.gif" alt="KCSC image">:압축강도 시험을 할 재령(일)
+여기서,$`Z_{\mathfrak{n}}`$:압축강도 시험을 할 재령(일)
 
-<img src="../../assets/8a0b338830b8d4bef03eb2b9ebda8379a72dfeedd60803c9d61cba13274f2bce.gif" alt="KCSC image"> :배합을 정하기 위하여 사용한 적산온도의 값(oD·D)
+$`\mathfrak{N}`$ :배합을 정하기 위하여 사용한 적산온도의 값(oD·D)
 
 <table><caption>표 3.5-1 한중콘크리트의 온도관리 및 검사</caption><tbody><tr> <td> 항목 </td> <td> 시험·검사 방법 </td> <td> 시기·횟수 </td> <td> 판정기준 </td></tr><tr> <td> 외기온 </td> <td rowspan="3"> 온도측정 </td> <td rowspan="3"> 공사시작 전 및  공사 중 </td> <td> 일평균기온 4 ℃ 이하 </td></tr><tr> <td> 타설 때의 온도 </td> <td> (5 ∼ 20) ℃ 이내 및 계획된 온도의 범위내, 계획하는 온도의 범위는 3.2 운반 및 3.3 타설에 적합할 것 </td></tr><tr> <td> 양생 중의 콘크리트온도 혹은 보온양생된 공간의 온도 </td> <td> 계획된 온도 범위 내, 계획할 온도 범위는 3.4 양생에 적합할 것 </td></tr></tbody></table>
