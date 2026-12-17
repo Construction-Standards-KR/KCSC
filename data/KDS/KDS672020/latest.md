@@ -3598,7 +3598,7 @@ L: 물넘이 길이 (m) μ: 월류계수 (0.644 정도)
 
 ㉯ 伊藤, 本間공식
 
-<img src="../../assets/cbd2d4ceaa5bd4d6db06577b2c34286d85aed20602af5f6fd6effb146b38be92.gif" alt="KCSC image">
+$`Q = \frac{2}{3} \mu \sqrt{2g} Lh^{3/2}`$
 
 여기서,  Q: 물넘이 월류량 (㎥/s) h: 물넘이 월류평균수심 (m)
 
@@ -3626,11 +3626,11 @@ L: 물넘이 길이 (m) μ: 월류계수 (0.50～0.55)
 
 ㉱ 가정한 모든 수치를 사용하여 아래 식으로 월류량을 계산한다.
 
-<img src="../../assets/74cdd745bb4474411b5cf7cbf76215a6489f2189e978090cbe706a831938fce6.gif" alt="KCSC image">
+$`Q_w = C \cdot L \cdot H_{em}^{3/2}`$
 
 여기서,  Qw: 물넘이의 월류량 (㎥/s)
 
-C: 월류계수 = 1.838( 1+0.0012/H em)(1<img src="../../assets/d5dac340ea9a8ca2f009c9974270ce9c89c04f72c88451ebed547c02da7e8d88.gif" alt="KCSC image">
+C: 월류계수 = 1.838( 1+0.0012/H em)(1$`-\sqrt{\frac{H_{em}}{L}/10)}`$
 
 Hem: 평균월류수심{(He1+He2)/2} (m)
 
@@ -3638,15 +3638,15 @@ He1, He2: 물넘이의 상·하류단 월류수심 (m)
 
 ㉲ 수로의 측면보 구간에 있어서 마찰손실수두(Hf)와 여수의 손실수두(Hb)는 아래 식을 이용하여 계산한다.
 
-<img src="../../assets/10b3c3ae4a6910c0bc67eb38b81a508bcc4d90fa8711cb5dff7fb9e6ca8d3d93.gif" alt="KCSC image">
+$`H_f = (\frac{n^2 \cdot V_m^2}{R_m^{4/3}}) \times L \\ H_b = f_b \frac{V_1^2}{2g}`$
 
 여기서,
 
-<img src="../../assets/a76327ec344dfc98ef40ec26c2d32b4fecabdcbcde807f3a1873101fafb5882d.gif" alt="KCSC image">
+$`f_b = 0.52807Qr - \sqrt{0.0788Q + 0.0003} + 0.0171 \\ n : Manning\text{조도계수} \\ V_m = \frac{V_1 + V_2}{2}`$
 
 V 1,V 2 : 상·하류단 단면의 평균유속 (m/s)
 
-<img src="../../assets/fad1c4c700fe3c099b545757241ebec8ef563a634f0f6113f5040058920a60e7.gif" alt="KCSC image"> (R 1 ,R 2: 상·하류단의 경심)
+$`R_m = \frac{R_1 + R_2}{2}`$ (R 1 ,R 2: 상·하류단의 경심)
 
 Q r : 여수의 비(Q 2/Q 1)
 
@@ -3658,9 +3658,9 @@ Q 2: 하류측 유량 (㎥/s)
 
 E 1=E 2+Z+Hf +Hb
 
-여기서, E1: 상류단의 비에너지(=<img src="../../assets/f83a1aaa96cdbe39697cfc846c3670445377bd8624837490b8d81cb5b05b5c11.gif" alt="KCSC image">
+여기서, E1: 상류단의 비에너지(=$`H_1 + \frac{V_1^2}{2g}) (m)`$
 
-E2: 하류단의 비에너지 (=<img src="../../assets/9cee247c66c52334647a9f03a428e720aa8425351b19c6ea3a1d92be807b329e.gif" alt="KCSC image">
+E2: 하류단의 비에너지 (=$`H_2 + \frac{V_2^2}{2g}) (m)`$
 
 · 위의 식이 성립되지 않을 때는 물넘이 길이(L)와 상류단 월류수심 ( He 1 )을 수정하여 식을 까지 계산을 반복한다. 그래도 조정이 안 되면 맨 처음으로 되 돌아가 하류단 월류수심 ( He 2 ) 값을 검토하여 수정 계산한다.
 
@@ -3686,7 +3686,7 @@ E2: 하류단의 비에너지 (=<img src="../../assets/9cee247c66c52334647a9f03a
 
 ④ 아래의 식의 우변은 한계압을 대기압수두 Ha의 0.7 배로 하여 구한 사이펀의 작동한계이다. 이용수두에서 구한 좌변의 유량이 이 이상이면 사이펀 작용이 불안정하게 되므로 이 값이 설계의 기본조건으로 된다.
 
-<img src="../../assets/9c09c9649c332bf2bf5d5fccb77a7eb2407e7f0dab94b885de63beb824089f62.gif" alt="KCSC image">)
+$`q = \frac{Q}{B} = C \cdot D\sqrt{2gH} \le R_c \sqrt{0.72(2gH_{at})} \cdot I_n(R_s/R_c)`$)
 
 여기서,  q: 단위폭당 월류량 (㎥/s/m) Q: 월류량 (㎥/s)
 
@@ -4138,7 +4138,7 @@ R c: throat 저면의 곡률반경 (m) H ar : 대기압수두 (≒10.33m)
 
 <img src="../../assets/a4c26662956f54476410a4b9d62f128ff8216742cf8a66c784fdc411228d6f28.png" alt="그림입니다.원본 그림의 이름: CLP000004e00024.bmp원본 그림의 크기: 가로 427pixel, 세로 345pixel">
 
-&lt;그림 4.7-9&gt; 수문의 유량계수 <img src="../../assets/6e454173c35a9615a30c34af5d08c15d178c7bdaa320636e5f3f126a463bafec.gif" alt="KCSC image">
+&lt;그림 4.7-9&gt; 수문의 유량계수 $`C_{d}`$
 
 식 4.7-1은 인양게이트에 대한 Henry의 실험식으로 유량계수 Ca와 h1/d, h2/d와의 관계를 그림 4.7-9와 같다.
 
@@ -4198,7 +4198,7 @@ A: 분수관의 통수단면적 (m2)
 
 f e : 유입손실계수 (표 4.9.2)
 
-f : 관의 마찰손실계수 <img src="../../assets/144f34a278eb45678fe7f34de998a3e6a56b47bf495d0f1e6627fdb06bd3fb38.gif" alt="KCSC image">
+f : 관의 마찰손실계수 $`f=\frac{124.5n^{2}}{D^{1/3}}`$
 
 n : 분수관의 조도계수
 
@@ -4220,7 +4220,7 @@ f o : 유출손실계수 ( f o = 1.0)
 
 <img src="../../assets/3ddc997db3ac96e77bf3f87a3f87bce1072e993ac1cb9329e06029e0ae844384.png" alt="그림입니다.원본 그림의 이름: CLP000004e00026.bmp원본 그림의 크기: 가로 616pixel, 세로 424pixel">
 
-&lt;표 4.7-2&gt; 통관식 분수공의 유입에 따른 손실계수(<img src="../../assets/c078ca160caeff9cc4be83de14ca882d89603bb9c24e8b5bdcc3943c23396d50.gif" alt="KCSC image">)
+&lt;표 4.7-2&gt; 통관식 분수공의 유입에 따른 손실계수($`f_c`$)
 
 ② 더블오리피스 게이트 분수공
 
@@ -4272,7 +4272,7 @@ f e : 유입손실계수 ( f e=0.5)
 
 f o : 유출손실계수 ( f o=1.0)
 
-f : 마찰손실계수 <img src="../../assets/144f34a278eb45678fe7f34de998a3e6a56b47bf495d0f1e6627fdb06bd3fb38.gif" alt="KCSC image">
+f : 마찰손실계수 $`f=\frac{124.5n^{2}}{D^{1/3}}`$
 
 L: 분수관의 길이 (m)
 
@@ -4332,9 +4332,9 @@ d 1, d 2: 하류측 정류부의 수심 (m)
 
 정류부의 길이 L=L 1+L 2, L'=L 1+L 3          (4.7-11)
 
-상류측의 접속수로 <img src="../../assets/399fefd57c040161901df811afd6dac405c3f96990a9c817b3d87a016610a88f.gif" alt="KCSC image">       (4.7-12)
+상류측의 접속수로 $`\ell_1 = \frac{W - B}{2\tan 10^\circ 00'} \geqq 3.00 m`$       (4.7-12)
 
-하류측 접속수로 <img src="../../assets/70e775003b1937dfb62cc25457582bf4cc7652909f0cc17570ad22194b136571.gif" alt="KCSC image">         (4.7-13)
+하류측 접속수로 $`\ell_2 = \frac{W_1 - B_2}{2\tan 10^\circ 00'} \geqq 3.00 \\ \ell_3 = \frac{W_2 - B_3}{2\tan 10^\circ 00'} \geqq 3.00`$         (4.7-13)
 
 여기서, W: 수로폭 (m)
 
@@ -4548,7 +4548,7 @@ B 1: 수로폭 (계획수면폭을 가정) (m)
 
 l 1: 3( B 1+ B 3 ) 정도 (m)
 
-<img src="../../assets/f3e36f6de4249efb54f71bf6ce200de2e6ae7a5469c3a0d36620e7cc78bca8e8.gif" alt="KCSC image">
+$`I_2 : I_2 = R \cdot \tan\frac{\theta}{2} - \frac{B_2 + B_3}{2} \cdot \frac{1}{\tan\theta} (m)`$
 
 L: 합류공의 길이 L= l 1+ l 2 (m)
 
@@ -4558,7 +4558,7 @@ L: 합류공의 길이 L= l 1+ l 2 (m)
 
 ① 합류에 의한 손실수두
 
-<img src="../../assets/2a5c9596a465f2f8ee4973c39d0e12b573622768beb0007d1e48a79d87b01b81.gif" alt="KCSC image">
+$`h_1 = \frac{1}{2g}(V_2 \cdot \sin\theta)^2 + (V_2 \cdot \cos\theta - V_1)^2 \\ \frac{1}{2g}(V_2^2 + V_1^2 - 2V_1 \cdot V_2 \cdot \cos\theta)`$
 
 h l : 합류에 의한 손실수두 (m)
 
@@ -4570,7 +4570,7 @@ v 2: 지선수로 유속 (m/s)
 
 ② 마찰에 의한 손실수두
 
-<img src="../../assets/b96ee82c0b17367bc90e68519c28fae5b7339f9e22cb2a0c63339d3a1408c809.gif" alt="KCSC image">
+$`h_f = \frac{I_1 + I_3}{2} L`$
 
 h f : 마찰손실수두 (m)
 

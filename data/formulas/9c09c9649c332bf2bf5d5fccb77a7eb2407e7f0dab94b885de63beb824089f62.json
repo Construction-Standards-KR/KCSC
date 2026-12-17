@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "q = \\frac{Q}{B} = C \\cdot D\\sqrt{2gH} \\le R_c \\sqrt{0.72(2gH_{at})} \\cdot I_n(R_s/R_c)"
+}

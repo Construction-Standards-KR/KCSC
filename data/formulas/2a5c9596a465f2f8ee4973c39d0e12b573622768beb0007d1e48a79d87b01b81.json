@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "h_1 = \\frac{1}{2g}(V_2 \\cdot \\sin\\theta)^2 + (V_2 \\cdot \\cos\\theta - V_1)^2 \\\\ \\frac{1}{2g}(V_2^2 + V_1^2 - 2V_1 \\cdot V_2 \\cdot \\cos\\theta)"
+}
