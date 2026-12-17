@@ -1856,7 +1856,7 @@ $$
 \delta \le \frac{R}{500} \tag{4.8-4}
 $$
 
-여기서, <img src="../../assets/5c85be3273f7ba048a40b81c663758cc0dd262b5a3fb0e07fdbc24e19cff64be.gif" alt="KCSC image"> : 격점부 변형량 (mm)
+여기서, $`\delta`$ : 격점부 변형량 (mm)
 
 $`R`$ : 강관의 반지름 (mm)
 
