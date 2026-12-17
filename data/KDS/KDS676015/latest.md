@@ -188,9 +188,9 @@ $$
 
 여기서,  <img src="../../assets/7d0fef43e8033a9c1aba3b6ff52be7cc332df40b47341b685adc672d864aa632.gif" alt="KCSC image"> : 경사도(°),
 
-<img src="../../assets/8d476626cef627c5c7f72cf889026aaa2cb96a88fb2602df73f4c81d066375db.gif" alt="KCSC image"> : 표고차
+$`h`$ : 표고차
 
-<img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image"> : 지형도상 등고선의 간격
+$`d`$ : 지형도상 등고선의 간격
 
 $`M`$ : 지형도축척의 도수 (예: 축척 1/5,000인 경우 5,000)
 

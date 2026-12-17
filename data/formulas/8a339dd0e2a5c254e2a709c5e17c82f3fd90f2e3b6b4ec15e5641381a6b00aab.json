@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q=\\frac{\\pi K(h^2-d^2)}{2.3\\log\\frac{R}{r}(t+\\frac{d}{0.5r})^{0.5}(\\frac{d}{2h-t})^{0.25}}"
+}
