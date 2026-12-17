@@ -2170,11 +2170,11 @@ $`\gamma_p = 1.15`$ (사용하중 조합의 경우)
 
 $`\gamma_p = 1.00`$ (계수하중조합의 경우)
 
-나. 압력선의 각이 <img src="../../assets/220665f46f7600662ad6102c8313ef7ebc10e34288681a1d9b0c6dc5c7998e39.gif" alt="KCSC image">보다 작게 되는 PS강재 r의 위치를 찾는다.
+나. 압력선의 각이 $`\beta_u`$보다 작게 되는 PS강재 r의 위치를 찾는다.
 
 (가) PS강재 r에서 다음의 조건을 만족하면 압력선의 각이 $`\beta_u`$보다 작게 된다.
 
-<img src="../../assets/98ab88751fd3a9b53506cfc06332bd5c2aebced6020e2e2ee3f59eb91acfa3da.gif" alt="KCSC image">
+$`\begin{cases}\tan\theta_k \le \tan\beta_u \\ \tan\theta_{k-1} > \tan\beta_u\end{cases}`$
 
 (나) PS강재 r의 위치는 식 (4.5-56)을 만족할 때에만 존재해야 한다.
 
@@ -2184,13 +2184,13 @@ $$
 
 다. 수직력에 대한 평형방정식을 세운다.
 
-㉮ 단부 스트럿 높이(<img src="../../assets/b158dd11ece3a08eece068ccc9793913deae159df5994aeb5a63bef02f01bf84.gif" alt="KCSC image">)를 식 (4.5-57)로부터 구해야 한다.
+㉮ 단부 스트럿 높이($`z_r`$)를 식 (4.5-57)로부터 구해야 한다.
 
 $$
 z_r = d_r - d_b \tag{4.5-57}
 $$
 
-여기서, <img src="../../assets/4a87a5c2d363bf99a2c573a0d0ea0ee48d6079aa6b8e2241fd019c268d02aefe.gif" alt="KCSC image">는 받침축에서의 거더 위에서 PS강재 r까지의 거리 $`d_b`$는 일반적으로 <img src="../../assets/f56af88ae739082ec2c96b02ee1f24aacd08a73665d8170b23870ed30eb62a46.gif" alt="KCSC image">이며, h는 거더의 높이이다.
+여기서, $`d_r`$는 받침축에서의 거더 위에서 PS강재 r까지의 거리 $`d_b`$는 일반적으로 $`h/10`$이며, h는 거더의 높이이다.
 
 ㉯ 수직력에 대한 받침면적의 일반적인 평형식은 식 (4.5-58) 같이 표현할 수 있다.
 
@@ -2200,25 +2200,25 @@ $$
 
 여기서, $`W`$는 콘크리트에 의하여 전달된 수직력
 
-<img src="../../assets/eb69a7bc60a6e6f797fff00f033dfdd132e550139caed5d9d5e2dfbaddae4443.gif" alt="KCSC image">는 철근의 항복강도
+$`f_{sy}`$는 철근의 항복강도
 
-$`\alpha`$는 스터럽의 경사각으로 <img src="../../assets/28ab704d485f5e67c5c1eb9798f9c54692a6e305c69beca2619c2aa74a74f331.gif" alt="KCSC image">와 <img src="../../assets/a13ba3e72101ffc32af9368a3be12fee97312080a514b1488383b0b990b61ca6.gif" alt="KCSC image">사이의 값
+$`\alpha`$는 스터럽의 경사각으로 $`45^\circ`$와 $`90^\circ`$사이의 값
 
-<img src="../../assets/bded18d68201e74e2857c5419738cdc4943ef3cd2eb115f18d8612193775268c.gif" alt="KCSC image">는 스터럽의 간격
+$`s_s`$는 스터럽의 간격
 
 $`A_s`$는 스터럽 한 개의 단면적
 
 라. 수직철근의 양을 산정해야 한다.
 
-(가) 식 (4.5-58)의 양변을 <img src="../../assets/18705348b255eb3b1b9042bdae8c9b7bfea3d0780cc144c7f8cf13f30acf93cf.gif" alt="KCSC image">으로 나누어 정리하면 식 (4.5-59)와 같이 된다.
+(가) 식 (4.5-58)의 양변을 $`b_n z`$으로 나누어 정리하면 식 (4.5-59)와 같이 된다.
 
-                   <img src="../../assets/d99740cbdca85484b54f25652ca3f75e72f61327b9065e4d17e7204cf8d3e268.gif" alt="KCSC image">             (4.5-59)
+                   $`\frac{W}{b_n z} = \tau_{u,red} - \frac{z_r A_s f_{sy} \sin(\alpha + \beta_u)}{z b_n s_s \gamma_s \sin\beta_u}`$             (4.5-59)
 
-여기서, <img src="../../assets/0d5483af6ff6eb8a1b828e130f84c56d6838314ed5dc6f5076453c09c29dde6d.gif" alt="KCSC image">
+여기서, $`V_{u,red} = R_u - \sum_f F_{f,lim} \sin\alpha_f`$
 
-<img src="../../assets/f344471d71e86cf567774e3ac06f13051d7e31426a73c20701382cae803f7c60.gif" alt="KCSC image">
+$`\tau_{u,red} = \frac{V_{u,red}}{b_n z}`$
 
-<img src="../../assets/428dfe160190e9d1fd4c9fa1f13e6c27d4fe25b091554e5ce58d0b2a8b1b9378.gif" alt="KCSC image">
+$`z = \frac{I}{Q}`$
 
 (나) 콘크리트가 부담하는 전단력(W)은 식 (4.5-60)과 같다.
 
@@ -2232,11 +2232,11 @@ $$
 \tau_{u,red} - \frac{z_r A_s f_{sy} \sin(\alpha + \beta_u)}{z b_n s_s \gamma_s \sin\beta_u} \le \frac{f_{tj}}{3} \tag{4.5-61}
 $$
 
-마. 위에서 산정한 수직철근의 양을 <img src="../../assets/ee9551c0426d23eb459ef25f0461e20eeece1649100b247b56cc95ea35719fab.gif" alt="KCSC image">의 크기에 따라 다음과 같이 조정해야 한다.
+마. 위에서 산정한 수직철근의 양을 $`z/z_r`$의 크기에 따라 다음과 같이 조정해야 한다.
 
-(가) <img src="../../assets/e5d527a3c9b4e1f73761042b34d0ad4e9963fc67a292810a10976b4880ff349f.gif" alt="KCSC image">인 경우: 수직철근의 양은 충분하므로 조정할 필요가 없다.
+(가) $`z_r \ge z`$인 경우: 수직철근의 양은 충분하므로 조정할 필요가 없다.
 
-(나) <img src="../../assets/ef49e73ec3df4d54fbadf162b1adbe665c0023a143be9205a2bb4823893a3914.gif" alt="KCSC image">인 경우: 받침 축으로부터 <img src="../../assets/75c3337390419ce6a0a905757731902ceb44d019242df6ec7fb1b320070ce1f3.gif" alt="KCSC image"> 구간에서, 수직철근의 양을 <img src="../../assets/ee9551c0426d23eb459ef25f0461e20eeece1649100b247b56cc95ea35719fab.gif" alt="KCSC image">배 만큼 증가시킨다.
+(나) $`z_r < z`$인 경우: 받침 축으로부터 $`z_r \cot \beta_u`$ 구간에서, 수직철근의 양을 $`z/z_r`$배 만큼 증가시킨다.
 
 (5) 하단 코너부의 안정성
 
@@ -2250,27 +2250,27 @@ $$
 \frac{A_l f_{sy}}{\gamma_s} \ge \lambda(R_u + F_{v,\mathrm{lim}}) + H_u - F_{H,\mathrm{lim}} \tag{4.5-62}
 $$
 
-여기서, <img src="../../assets/1fa20001d73369392d9581e9b94c8b60e60c15bc093e7cb12f03f5589d82dc17.gif" alt="KCSC image">는 수평 철근량
+여기서, $`A_j`$는 수평 철근량
 
 $`R_u`$는 받침에서의 수직력
 
 $`H_u`$는 받침에서의 수평력
 
-<img src="../../assets/b4f20327e42c873e9ae27e3ec4cd5babb0cbd73f6bd900c3b4b4ab88bda8a3f9.gif" alt="KCSC image">는 코너에서 정착된 프리스트레스 힘의 수평부분
+$`F_{x,lim}`$는 코너에서 정착된 프리스트레스 힘의 수평부분
 
-<img src="../../assets/e9c484612a699b9928005e1a8dc66dfadcb2df93e8172c1d56e362b90db19db3.gif" alt="KCSC image">는 코너에서 정착된 프리스트레스 힘의 수직부분
+$`F_{v,lim}`$는 코너에서 정착된 프리스트레스 힘의 수직부분
 
 $`\theta`$는 예상 파열면과 연직축과 이루는 각
 
-<img src="../../assets/0ea3895b2064d39b4a60a471dbb123a1bfac4cb9693dd52df629ee90fae69e3e.gif" alt="KCSC image">는 콘크리트의 내부마찰각
+$`\beta = \arctan \frac{2}{3}`$는 콘크리트의 내부마찰각
 
 $$
 \lambda = \frac{\cot\beta - \tan\theta}{1 + \cot\beta \tan\theta} \tag{4.5-63}
 $$
 
-나. 위 식으로부터 수평 철근량(<img src="../../assets/1fa20001d73369392d9581e9b94c8b60e60c15bc093e7cb12f03f5589d82dc17.gif" alt="KCSC image">)을 산정해야 한다.
+나. 위 식으로부터 수평 철근량($`A_j`$)을 산정해야 한다.
 
-다. 수평철근량은 식 (4.5-64)로 산정된 최소철근량(<img src="../../assets/396abd1802026f06711238d7578629bcb8c5fab5333a7526c66ea35b71dbd05f.gif" alt="KCSC image">) 이상이어야 한다.
+다. 수평철근량은 식 (4.5-64)로 산정된 최소철근량($`A_{s,min}`$) 이상이어야 한다.
 
 $$
 A_{t,\mathrm{min}} = \frac{0.04 R_u}{f_{sy}} \times \gamma_s \times (5 - 4k) \tag{4.5-64}
@@ -2376,7 +2376,7 @@ $$
 l_d = 1.5 \left( f_{ps} - \frac{2}{3} f_{pe} \right) D \tag{4.5-65}
 $$
 
-여기서, <img src="../../assets/8b0589f70f64d358379637f09654bb226155baab18b5aec87dc617b367206d4c.gif" alt="KCSC image">：정착길이mm 
+여기서, $`l_d`$：정착길이mm 
 
 $`D`$：강연선의 공칭지름mm 
 
@@ -2414,7 +2414,7 @@ $`f_{ps}`$, $`f_{pe}`$의 단위는 MPa
 
 (3) 기호
 
-<img src="../../assets/bd41c338158f2b438c63e5fcfa50a88c7934f778086a9766dd09aa9903ba02f5.gif" alt="KCSC image"> : 그림 4.8-4에 나타낸 등분포하중이 분포되는 축거(軸距), (m)
+$`a', b'`$ : 그림 4.8-4에 나타낸 등분포하중이 분포되는 축거(軸距), (m)
 
 $`c`$   : 부분분포하중의 분포폭의 단(端)에서 슬래브의 자유단까지의 거리(m)
 
@@ -2422,11 +2422,11 @@ $`\tilde{i}`$    : 바닥판의 지간(m) 또는 슬래브의 지간(m)
 
 $`i_d`$   : 고정하중에 대한 바닥판의 지간(m)
 
-<img src="../../assets/1014f178f421b3cd1ca69ddce44972c7467d55dfd307493b0b458f515f5a0596.gif" alt="KCSC image">   : 고정슬래브의 지간
+$`i_j`$   : 고정슬래브의 지간
 
 $`M_d`$  : 고정하중에 의한 캔틸레버판의 설계휨모멘트
 
-<img src="../../assets/064936c0bb38ef3d719cbd156bca64f06bea6faae4a0f8f7e5b60a62bd8cde55.gif" alt="KCSC image">  : 충격을 포함한 캔틸레버판의 열차하중에 의한 설계휨모멘트
+$`N_i`$  : 충격을 포함한 캔틸레버판의 열차하중에 의한 설계휨모멘트
 
 $`P`$   : 축중(軸重), (kN)
 
@@ -2434,7 +2434,7 @@ $`s`$   : 피복층의 두께(mm)
 
 $`t`$    : 슬래브의 두께(mm)
 
-<img src="../../assets/efdec593479730a28cb47cf66a951ddcaec77c4a900e59aa4b5f36d02b3ba5c4.gif" alt="KCSC image"> : 하중의 접촉면 길이(mm)
+$`t_1, t_2`$ : 하중의 접촉면 길이(mm)
 
 $`v`$   : 지간방향에 직각인 하중의 분포폭(m)
 
@@ -2524,7 +2524,7 @@ $`P`$：축중(軸重), (kN)
 
 $`\alpha`$：축거(軸距), (m)
 
-<img src="../../assets/261f8022d7b6c4428bcbe7bdc5b633a597a233eeee5c638e50ddbf3b163b19a8.gif" alt="KCSC image">：그림 4.8-4에 나타난 값 (m)
+$`b'`$：그림 4.8-4에 나타난 값 (m)
 
 나. 특히 차륜하중의 분포의 영향을 검토하려는 경우, 차륜하중은 궤도구조에 따라 그림 4.8-4에 나타낸 부분분포하중으로 고려해야 한다.
 
@@ -2532,7 +2532,7 @@ $`\alpha`$：축거(軸距), (m)
 
 그림 4.8-4 슬래브 궤도의 열차하중 분포폭
 
-여기서, $`\bar{f}`$는 궤도 중심선원호의 중심으로부터 곡선 내측지점을 연결한 선까지의 거리(m), <img src="../../assets/b8bf62a334077e03000a1ab594af48cff9e18e020086c06f9fc5393537c4d0de.gif" alt="KCSC image">는 슬래브궤도의 높이, $`a`$는 방수공의 지름, $`h`$는 슬래브의 두께
+여기서, $`\bar{f}`$는 궤도 중심선원호의 중심으로부터 곡선 내측지점을 연결한 선까지의 거리(m), $`\varepsilon`$는 슬래브궤도의 높이, $`a`$는 방수공의 지름, $`h`$는 슬래브의 두께
 
 ④ 등분포고정하중에 의한 연속판의 휨모멘트는 단지간과 중앙지간에서 다르지만 설계를 간략화하기 위해서 등분포 고정하중에 의한 바닥판의 단위폭(m)당의 설계휨모멘트는 표 4.8-3에 의해 계산해야 한다.
 
@@ -2564,19 +2564,19 @@ $`\alpha`$：축거(軸距), (m)
 
 ③ 단순지지된 1방향 슬래브의 유효폭
 
-가. 단순지지된 1방향 슬래브가 1개의 부분분포하중을 받는 경우의 슬래브의 유효폭 <img src="../../assets/3c0bf250b8990f8b418f32565661843f0cdb2b2810014b724f4974dd7966a012.gif" alt="KCSC image">는 다음 값으로 해야 한다. (그림 4.8-6 참조)
+가. 단순지지된 1방향 슬래브가 1개의 부분분포하중을 받는 경우의 슬래브의 유효폭 $`b_e`$는 다음 값으로 해야 한다. (그림 4.8-6 참조)
 
 <img src="../../assets/90b25363e3aae189b1f553bf02097a63219d7ec83c13ebfe2390b40414decd91.gif" alt="묶음 개체입니다.">
 
 그림 4.8-6 1방향 슬래브의 유효폭
 
-(가) <img src="../../assets/009536499fca296c22ab82e3f26bc9a412e6bd46e5c22349fd7455b89376e5c4.gif" alt="KCSC image">의 경우(그림 4.8-6(b) 참조)
+(가) $`c \ge 1.2x(1 - \frac{x}{l})`$의 경우(그림 4.8-6(b) 참조)
 
 $$
 b_e = v + 2 \times 1.2x \left( 1 - \frac{x}{l} \right) \tag{4.8-2}
 $$
 
-(나) <img src="../../assets/fd343794f0e9be2711da9803fe0e9d40682705a8c58350a227888e0b057e2431.gif" alt="KCSC image">의 경우(그림 4.8-6(c) 참조)
+(나) $`c < 1.2x(1 - \frac{x}{l})`$의 경우(그림 4.8-6(c) 참조)
 
 $$
 b_e = v + c + 1.2x \left( 1 - \frac{x}{l} \right) \tag{4.8-3}
@@ -2586,7 +2586,7 @@ $$
 
 ④ 고정된 1방향 슬래브의 유효폭
 
-가. 양단이 고정된 1방향 슬래브가 이동하지 않는 부분 분포하중을 받는 경우의 슬래브의 유효폭은 식 (4.8-2) 및 식 (4.8-3)의 l을 0.6<img src="../../assets/c6868de753c372116c5a8917c7ddd7282f2971dc65fa23a7bbee4d868162cf69.gif" alt="KCSC image">로 놓고 구한 값으로 해야 한다.
+가. 양단이 고정된 1방향 슬래브가 이동하지 않는 부분 분포하중을 받는 경우의 슬래브의 유효폭은 식 (4.8-2) 및 식 (4.8-3)의 l을 0.6$`i_j`$로 놓고 구한 값으로 해야 한다.
 
 나. 양단이 고정된 1방향 슬래브가 궤도상을 이동하는 윤하중을 받는 경우로서 윤하중의 이동방향이 슬래브의 지간방향과 일치하는 경우에는 슬래브의 유효폭은 슬래브의 지간에 0.6배 까지로 하고, 인접한 궤도의 중심간 거리 이하라야 한다.
 
@@ -2600,9 +2600,9 @@ $$
 
 ㉮ 슬래브 중앙부근 재하
 
-아래쪽 배력철근 <img src="../../assets/7687f6d9df7d1524ca0fa49e50befc786447caba6e7066f94c157eb138f85e24.gif" alt="KCSC image">   (4.8.4)
+아래쪽 배력철근 $`\alpha = \left(1 - 0.25 \frac{l}{b}\right)\left(1 - 0.8 \frac{v}{b}\right)`$   (4.8.4)
 
-다만, <img src="../../assets/302a9ff64f224876d97726052e036fd71029af61ea1355344c04620effcfe423.gif" alt="KCSC image">의 경우에는 <img src="../../assets/c64396f1b42fd4fd9fba183498a81e354ff3d5725059a00b3b0fa9d605c704f8.gif" alt="KCSC image">일 때 $`\alpha`$값을 사용해야 한다.
+다만, $`\frac{l}{b} > 2.5`$의 경우에는 <img src="../../assets/c64396f1b42fd4fd9fba183498a81e354ff3d5725059a00b3b0fa9d605c704f8.gif" alt="KCSC image">일 때 $`\alpha`$값을 사용해야 한다.
 
 ㉯ 슬래브 연단부근 재하
 
@@ -3328,7 +3328,7 @@ $$
 
 <img src="../../assets/72de334796824b1058f7d3051179647eebf11ba0bd09daf9d15594daf3b348f3.gif" alt="KCSC image"> : 단면의 전체 면적(mm$`3`$)
 
-$`A_v`$ : 간격 <img src="../../assets/b8bf62a334077e03000a1ab594af48cff9e18e020086c06f9fc5393537c4d0de.gif" alt="KCSC image">이내에 있는 전단철근의 단면적(mm$`3`$)
+$`A_v`$ : 간격 $`\varepsilon`$이내에 있는 전단철근의 단면적(mm$`3`$)
 
 $`A_s`$ : 인장철근의 단면적(mm$`3`$)
 
@@ -3362,7 +3362,7 @@ $`\eta`$ : 탄성계수비 ＝ <img src="../../assets/136f57af0820e90752c022180d
 
 $`P_u`$ : 주어진 편심에서 계수축력
 
-<img src="../../assets/b8bf62a334077e03000a1ab594af48cff9e18e020086c06f9fc5393537c4d0de.gif" alt="KCSC image"> : 축방향 철근과 나란한 방향으로 측정한 전단철근의 간격(mm)
+$`\varepsilon`$ : 축방향 철근과 나란한 방향으로 측정한 전단철근의 간격(mm)
 
 <img src="../../assets/894a03ff1a561dd60f82d30ab71de7a0a86e4a6824bacb0ee36d925a35a15fe5.gif" alt="KCSC image"> : 설계전단응력(MPa)
 

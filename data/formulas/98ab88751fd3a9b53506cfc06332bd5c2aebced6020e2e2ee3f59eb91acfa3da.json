@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\begin{cases}\\tan\\theta_k \\le \\tan\\beta_u \\\\ \\tan\\theta_{k-1} > \\tan\\beta_u\\end{cases}"
+}
