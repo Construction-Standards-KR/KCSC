@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C1(t=\\infty)=\\frac{CI\\times Q+VK\\times A1\\times C2+VSD\\times A2\\times C2}{Q+VK\\times A1+VSD\\times A2}"
+}

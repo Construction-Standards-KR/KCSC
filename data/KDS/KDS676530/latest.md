@@ -304,19 +304,19 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 ① 담수호 물수지방정식
 
-담수호에 있어 물수지 요소의 종류와 그 관계를 식으로 나타내면 다음과 같은 물수지방정식을 얻을 수 있다. 즉, $`t`$일의 저수량 <img src="../../assets/8e15dbb0a9cd2c40e7d12986705eed62ea34375b3c58d0e38e66da6eb8053c1b.gif" alt="KCSC image">는 다음 식과 같다.
+담수호에 있어 물수지 요소의 종류와 그 관계를 식으로 나타내면 다음과 같은 물수지방정식을 얻을 수 있다. 즉, $`t`$일의 저수량 $`S_t`$는 다음 식과 같다.
 
-<img src="../../assets/c0f8cbc7177ed4592968ca164e769d04585b9d9a3388c9be75d94f0c18aa818b.gif" alt="KCSC image">
+$`S_t = S_{t-1} + I_t + U_t + P_t - (R_t + O_t + E_t + G_t + D_t)`$
 
-<img src="../../assets/69bc08316c8b31f1442b05133f525784d01e28ef2e79c6ab68b684029dcef5af.gif" alt="KCSC image">일의 저수량
+$`S_{t-1} = t-1`$일의 저수량
 
-여기서,  <img src="../../assets/ae2015975c33b5391369110da6124fc395076c22ffcc71d2ce1c08c41be4a88d.gif" alt="KCSC image"> : t일의 지표수유입량(㎥/일), <img src="../../assets/83a9afaf8a9b78e8ecf830e4656524f35f5f93227a80192564fecf3bf595925e.gif" alt="KCSC image"> : 지하수 유입량(㎥/일)
+여기서,  $`I_t`$ : t일의 지표수유입량(㎥/일), $`U_t`$ : 지하수 유입량(㎥/일)
 
-<img src="../../assets/5c109e074b2ac690837a2a173c2282a3f9a27bfbd0a83b5bca71a49e069ff7da.gif" alt="KCSC image"> : 수면상 강수량(㎥/일: 강우량x수면적), <img src="../../assets/d77408674e5abfde0dde195021aa7c11e343450534a0b94878beedc72cacfe58.gif" alt="KCSC image"> : 양수장에 의한 용수공급량(㎥/일)
+$`P_t`$ : 수면상 강수량(㎥/일: 강우량x수면적), $`R_t`$ : 양수장에 의한 용수공급량(㎥/일)
 
-<img src="../../assets/7711f41bcbd510de6e6ca45314258b989809cf5d75b4d22277a825952a2654d7.gif" alt="KCSC image"> : 배수문에 의한 잉여수 배제량(㎥/일), <img src="../../assets/9612efe808eb641a77376342cefb4c3e1b6d771a8c5ce9ef62a8bc1164f7fcda.gif" alt="KCSC image"> : 수면증발량(㎥/일:증발량x수면적)
+$`O_t`$ : 배수문에 의한 잉여수 배제량(㎥/일), $`E_t`$ : 수면증발량(㎥/일:증발량x수면적)
 
-<img src="../../assets/121a88f056e4e3bc7cb54d50a77dec02333806c4a9f5a14851db779c7eb5e0eb.gif" alt="KCSC image"> : 지중침투손실량(㎥/일), <img src="../../assets/3dc79b22b7203e3b6a816cc971b3f6910c0a3be56024ad23ca6b7f084714fa96.gif" alt="KCSC image"> : 배수문 및 방조제 누수량(㎥/일)
+$`G_t`$ : 지중침투손실량(㎥/일), $`D_t`$ : 배수문 및 방조제 누수량(㎥/일)
 
 ② 기간필요저수량
 
@@ -442,17 +442,17 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 위의 수학적 접근방법의 결함을 개선하고 표준담수호의 특성을 고려한 미나미 담수화이론식은 다음과 같다.
 
-<img src="../../assets/d3986b8524f91d9bb7a8feba5394d44935d79e95b2ff8d198ff4522ee2db0624.gif" alt="KCSC image">
+$`C1(t=\infty)=\frac{CI\times Q+VK\times A1\times C2+VSD\times A2\times C2}{Q+VK\times A1+VSD\times A2}`$
 
-여기서,  <img src="../../assets/f703e69eb48320d2b65cee884da606ceb3a170f2274b0cc0aa3f12f56282e895.gif" alt="KCSC image"> : 담수층의 염도(tf/㎥), <img src="../../assets/808748e2fe83ba0b4e6f86be0059fd212401a5e35537611d0d49c7929463c79e.gif" alt="KCSC image"> : 염수층의 염도 또는 초기의 해수의 염도(tf/㎥)
+여기서,  $`C1`$ : 담수층의 염도(tf/㎥), $`C2`$ : 염수층의 염도 또는 초기의 해수의 염도(tf/㎥)
 
-<img src="../../assets/0c84dd26be3d4bddc0862dce490e457996710743f94aa846499de4cd2e76422f.gif" alt="KCSC image"> : 하천유입수의 염도(tf/㎥), $`Q`$ : 하천의 유입량(㎥/s)
+$`CI`$ : 하천유입수의 염도(tf/㎥), $`Q`$ : 하천의 유입량(㎥/s)
 
-<img src="../../assets/76344f64954d7534e41b89c3368ecb4d90fd4f1d5756d88ca5f8d5ebbd1c81b5.gif" alt="KCSC image"> : 내부경계층에서 담수층으로 혼입되는 염분확산속도(m/s)
+$`VK`$ : 내부경계층에서 담수층으로 혼입되는 염분확산속도(m/s)
 
-<img src="../../assets/bafd54e852bf8a3a202c38b3b89e2fee931d61a538fb628472a137be8911a849.gif" alt="KCSC image"> : 호저토에서 담수층으로 확산되는 염분확산속도(m/s)
+$`VSD`$ : 호저토에서 담수층으로 확산되는 염분확산속도(m/s)
 
-<img src="../../assets/4b882b5df2cb5087f0d5e63836e1a05bfa75e38065021425a13a72153df0a6f8.gif" alt="KCSC image"> : 내부경계면의 표면적, <img src="../../assets/2623b037999d90abba6431e8b98fcdeb9906d1a9bfe0cfc0fc9dc9b143a2e53f.gif" alt="KCSC image"> : 담수층과 호저토가 접하는 면적
+$`A1`$ : 내부경계면의 표면적, $`A2`$ : 담수층과 호저토가 접하는 면적
 
 ##### 4.1.6.4 담수화계산
 
@@ -484,21 +484,21 @@ captured_blocks_sha256: "84d82395dd32ad50f94387d2bbb591d5561e54f7b20c4a0833d25d1
 
 외해의 염수밀도는 1.03, 담수의 밀도는 1.0으로 보고 밀도에 의한 수두차(EPS)를 계산한다.
 
-<img src="../../assets/09ee7643579700150bab828daecf2ff612514b7cc654386f7af74fc205f40478.gif" alt="KCSC image">
+$`EPS=0.0291(HI-HS)`$
 
-여기서,  <img src="../../assets/63f75fb3c9ca0aca1e1cff2e50375dfb369e7fdf82f5d84427e905a1350809dd.gif" alt="KCSC image"> : 담수호수위(m)
+여기서,  $`HI`$ : 담수호수위(m)
 
-<img src="../../assets/aec6acc91f80fbace239bd6f4cd7ceeaf080859010369c09321d0da82f256c78.gif" alt="KCSC image"> : 외조위(m)
+$`HS`$ : 외조위(m)
 
-수두차, <img src="../../assets/e2ba4dcf337a919b839efab323a78488a704d9a6bb2ea4d910927c0b8524982c.gif" alt="KCSC image">이다.
+수두차, $`DH=HI-(HS+EPS)`$이다.
 
 나. 제염암거 배제량(QC) 계산은 다음 식에 의한다.
 
-<img src="../../assets/08d943907538951ac3cbc1f85fa2103f98ebc8b9afe07bf971594dc61a3f9b42.gif" alt="KCSC image">
+$`FD = \frac{2gN^2}{R^{1/3}} \\ \overline{V} = \sqrt{\frac{2g \times DH}{FD \times \frac{CL}{R} + 1.5}} \\ QC = A \times \overline{V}`$
 
-여기서,  <img src="../../assets/d9d60c2ea806efc615adb23be2bf0fc965d30dde232ce198ef9383af0bf1b4bd.gif" alt="KCSC image"> : 마찰손실계수, $`g`$ : 중력가속도(9.8m/<img src="../../assets/7ae1c207b0df37949f3492fbba1bf836be64b6e2c4d354eb3b124b297b85943b.png" alt="KCSC image">), $`N`$ : 조도계수
+여기서,  $`FD`$ : 마찰손실계수, $`g`$ : 중력가속도(9.8m/$`S^2`$), $`N`$ : 조도계수
 
-$`\mathcal{R}`$ : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0479927bbfd3f9b000431742980e2c273706c.gif" alt="KCSC image"> : 유속(m/sec), <img src="../../assets/1b02da5cbfa1a3aedb20675312e61f5789f3605caa7d592f55ffcf1f6f4cd938.gif" alt="KCSC image"> : 제염암거의 연장(m), $`A`$ : 제염암거단면적(㎥)
+$`\mathcal{R}`$ : 윤변(m), $`\overline{V}`$ : 유속(m/sec), $`CL`$ : 제염암거의 연장(m), $`A`$ : 제염암거단면적(㎥)
 
 다. 제염펌프의 배수량
 
@@ -522,7 +522,7 @@ $`\mathcal{R}`$ : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0
 
 라. 관개환원 수량 확산율 = 0.2
 
-⑦ 내부경계층으로부터 담수층으로 혼입되는 염분확산속도(VK) 담수호의 실험결과를 이용하는 것이 보통이며 평균적인 실험결과치는 <img src="../../assets/1612dfc1c5933739f716d8d3c2a724f2a646c6cebb79472beb825551068659a7.gif" alt="KCSC image">이다.
+⑦ 내부경계층으로부터 담수층으로 혼입되는 염분확산속도(VK) 담수호의 실험결과를 이용하는 것이 보통이며 평균적인 실험결과치는 $`VK = 10^{-8} m/sec`$이다.
 
 ⑧ 풍량에 의한 혼입속도(VKW)
 
@@ -530,23 +530,23 @@ $`\mathcal{R}`$ : 윤변(m), <img src="../../assets/2e7e5255c72c386838f021a75da0
 
 ⑨ 호저토로 부터의 염분확산 속도(VSD)
 
-호저토에서의 염분확산속도(VSD)는 미나미에 의하면 개략 <img src="../../assets/d1dbbdbe09f1666158504fb4fc5865db0770deb55d5f7331ca1586fefb94ff0b.gif" alt="KCSC image">정도라고 하지만 일반적으로 확산속도는 경과시간증가에 따라 감소하는 영향이 있기 때문에 네덜란드의 실험식을 쓴다.
+호저토에서의 염분확산속도(VSD)는 미나미에 의하면 개략 $`10^{-9} m/s`$정도라고 하지만 일반적으로 확산속도는 경과시간증가에 따라 감소하는 영향이 있기 때문에 네덜란드의 실험식을 쓴다.
 
-<img src="../../assets/777ca68756882a9e6dc83efe6cfbd95a5c0309821c276314afa8e2d278c0c871.gif" alt="KCSC image">
+$`VSD = \alpha \sqrt{\frac{K}{\pi t}}`$
 
-여기서,  $`\alpha`$ : 호저토의 공극률, $`K`$ : 확산상수, t  : 경과시간(day), <img src="../../assets/bafd54e852bf8a3a202c38b3b89e2fee931d61a538fb628472a137be8911a849.gif" alt="KCSC image"> : 확산속도(m/day)
+여기서,  $`\alpha`$ : 호저토의 공극률, $`K`$ : 확산상수, t  : 경과시간(day), $`VSD`$ : 확산속도(m/day)
 
 ⑩ 지하수 유입량
 
 간척지로부터 담수호로 유입되는 지하수유입량을 계산하기 위해서 다음 식을 이용한다.
 
-<img src="../../assets/74853a827acf481f9f98f0edabf073ecf68e81d2ab26e70ff47547b77d8b725c.gif" alt="KCSC image">
+$`QPP = DIS \times CK \times \frac{HG^2 - HO^2}{2R}`$
 
-여기서,  <img src="../../assets/d7ffa339681f44f6640257b4f9beb613242dd1d4fbe1e999f15aa37fc91a5be8.gif" alt="KCSC image"> : 호안장(m) 즉 만수위와 홍수위중간에 있어서의 호조변장
+여기서,  $`DIS`$ : 호안장(m) 즉 만수위와 홍수위중간에 있어서의 호조변장
 
-<img src="../../assets/ede5d5808c0d0dbf6f577c1e30dce4b976ef4f047c9034a3327ebef8f3dbc492.gif" alt="KCSC image"> : 호주변 간척지의 투수계수, $`\mathcal{R}`$ : 호에서 간척지까지의 영향반경
+$`CK`$ : 호주변 간척지의 투수계수, $`\mathcal{R}`$ : 호에서 간척지까지의 영향반경
 
-<img src="../../assets/e2429a8c1d3645f4f43368c1625798ed61b44794b24d5b8b73735bb1c9d8e916.gif" alt="KCSC image"> : 호수면에서 불투수층까지의 깊이
+$`Ho`$ : 호수면에서 불투수층까지의 깊이
 
 <img src="../../assets/f188d6e2ffc279d9ca9f28a011000daba4dc4752fe10d8680df0f5216f0f62f5.gif" alt="KCSC image"> : 간척지 끝부분의 지하수위에서 불투수층까지의 깊이
 
