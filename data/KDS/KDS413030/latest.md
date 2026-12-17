@@ -2678,7 +2678,7 @@ $`M_C`$ : 비지지구간의 3/4 지점 모멘트의 절댓값
 
 = <img src="../../assets/2c4bec96a3622b062cfc52fa6ff077914a383a69ee08b44ed1979db82d8e23bc.gif" alt="KCSC image">                               (4.4-8)
 
-여기서, <img src="../../assets/913a76d72f743a56f1214ab28fd15e877a83b079c7da9ee37201305cafbdec39.gif" alt="KCSC image"> : 도심 주축에 대한 단면2차 반경
+여기서, $`r_x, r_y`$ : 도심 주축에 대한 단면2차 반경
 
 $`x_0`$ : 도심에서 전단중심까지의 x축 주축 방향 거리
 

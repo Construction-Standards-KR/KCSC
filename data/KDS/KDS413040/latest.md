@@ -2024,7 +2024,7 @@ $`C_{\mu}`$=1
 
 공칭사용하중하에서 휨재의 국부변형이 제한될 때, 설계휨강도, $`\phi_d M_{id}`$는 다음 식으로 산정한다.
 
-<img src="../../assets/23ecb05b999053d977eb63fb1c926f756cd21683f9d2eceaacb2729a43027977.gif" alt="KCSC image">
+$`\phi_d = 1.0`$
 
 $$
 M_{ld} = S_f f_b \tag{4.5-7}
@@ -2082,15 +2082,15 @@ $`E_{\ddagger}`$ : 접선탄성계수, MPa
 
 ④ 휨을 받는 원형강관의 경우
 
-휨을 받는 원형강관의 경우에 직경-두께비가 $`0\cdot 881 E_0 / F_y`$ 이하인 원형강관 부재에 적용한다. 축하중, 전단, 국부 집중하중 또는 반력의 영향을 받지 않는 경우에 소요휨강도는 $`\phi_b M_n`$를 초과하지 않아야 한다. 단, <img src="../../assets/a2fd4ca376a425e1033b04f2053224805ddf928cd33ce010a4467ea72fd25121.gif" alt="KCSC image">이고, $`M_n`$은 직경-두께비에 따라 다음 식으로 산정한다.
+휨을 받는 원형강관의 경우에 직경-두께비가 $`0\cdot 881 E_0 / F_y`$ 이하인 원형강관 부재에 적용한다. 축하중, 전단, 국부 집중하중 또는 반력의 영향을 받지 않는 경우에 소요휨강도는 $`\phi_b M_n`$를 초과하지 않아야 한다. 단, $`\phi_b = 0\cdot 9`$이고, $`M_n`$은 직경-두께비에 따라 다음 식으로 산정한다.
 
-\- <img src="../../assets/57c6164bd5156b0c6373e1e05ac4d06c6187fa709baf81e93308e6aef40ea275.gif" alt="KCSC image">인 경우,
+\- $`D/t \le 0\cdot 112E_0/F_y`$인 경우,
 
 $$
 M_n = F_y S_f \tag{4.5-13}
 $$
 
-\- <img src="../../assets/4b5443ac7a8408e394a6dea3815f58ee98163ba1dde278770c3e26f073497c5e.gif" alt="KCSC image">인 경우,
+\- $`0\cdot 112E_0/F_y < D/t \le 0\cdot 881E_0/F_y`$인 경우,
 
 $$
 M_n = K_c F_y S_f \tag{4.5-14}
@@ -2100,11 +2100,11 @@ $$
 
 $`S_i`$ : 전체 단면의 탄성단면계수, mm3
 
-<img src="../../assets/8964ad84ce2af19ce83fdc00210f3483a8f9ff624885d08f0f87455d0ca3e8d1.gif" alt="KCSC image"> : 식(5.2-4)에 의해 구한 값
+$`K_c`$ : 식(5.2-4)에 의해 구한 값
 
-$`C`$ : 항복강도 대 유효비례한계강도의 비(= <img src="../../assets/bdcdcf060a946bb0e98d77e32915a001cb4840ba4b302f51a69ceaad1f90c831.gif" alt="KCSC image">)
+$`C`$ : 항복강도 대 유효비례한계강도의 비(= $`F_y / F_{pr}`$)
 
-$`\lambda_c`$ : <img src="../../assets/d4e95dd603168ca9a8b57d2776a02c49ba1b10be6fb30eec588df8f03fdc3690.gif" alt="KCSC image">(규정된 비 $`C`$ 에 근거한 $`(E_0 / F_y) / (D / t)`$ 의 한계값)
+$`\lambda_c`$ : $`3\cdot 048 C`$(규정된 비 $`C`$ 에 근거한 $`(E_0 / F_y) / (D / t)`$ 의 한계값)
 
 ##### 4.5.1.2 횡좌굴강도
 
@@ -2116,7 +2116,7 @@ $$
 
 여기서, $`S_i`$ : 압축 최연단의 전체 단면의 탄성단면계수, mm3
 
-$`S_c`$ : 압축 최연단에서 응력 <img src="../../assets/ede63fb982373079efbc2ba73f274a03427442bec73114ec3287e7a7bddf59a0.gif" alt="KCSC image">로 계산되는 유효단면의 탄성단면계수, mm3
+$`S_c`$ : 압축 최연단에서 응력 $`M_c / S_i`$로 계산되는 유효단면의 탄성단면계수, mm3
 
 $`M_c`$ : $`M_{\mu}`$의 최댓값을 갖는 다음 조건항 ①, ② 또는 ③에 따라 산정한 임계모멘트, N·mm
 
@@ -2152,7 +2152,7 @@ $$
 M_c = C_s C_b A \sigma_{ex} \times \left(j + C_s \sqrt{j^2 + r_o^2 \frac{\sigma_t}{\sigma_{ex}}}\right) \tag{4.5-19}
 $$
 
-여기서, $`M_{\mu}`$ : 전체단면의 압축 최연단에서 초기항복을 발생시키는 휨모멘트(= <img src="../../assets/1c47d2b96b2e0911b530d0604bd9b8c77bbe6e81289afca27b6eb1a399f41d46.gif" alt="KCSC image">), N·mm
+여기서, $`M_{\mu}`$ : 전체단면의 압축 최연단에서 초기항복을 발생시키는 휨모멘트(= $`S_i F_y`$), N·mm
 
 $`L`$ : 부재의 비지지길이, mm
 
@@ -2162,11 +2162,11 @@ $`C_s`$ : 1.0(도심의 전단중심 측에 압축을 발생시키는 모멘트�
 
 -1.0(도심의 전단중심 측에 인장을 발생시키는 모멘트에 대해)
 
-$`\sigma_{ex}`$ : <img src="../../assets/647c48dd935b13a69045539157a0216be65edafbac70a7a01e8c1690b7f90e19.gif" alt="KCSC image">                  (4.5-20)
+$`\sigma_{ex}`$ : $`\left[ \frac{\pi^2 E_0}{(K_x L_x / r_x)^2} \right] \left( \frac{E_t}{E_0} \right)`$                  (4.5-20)
 
-$`\sigma_{ey}`$ : <img src="../../assets/981b19142cf93191e092f9bcbfac6ce421ecf02c78c93ba0f80b33f580732875.gif" alt="KCSC image">                  (4.5-21)
+$`\sigma_{ey}`$ : $`\left[ \frac{\pi^2 E_0}{(K_y L_y / r_y)^2} \right] \left( \frac{E_t}{E_0} \right)`$                  (4.5-21)
 
-$`\sigma_{\ddagger}`$ : <img src="../../assets/1769dfdbf05d1dc1dd02d85864f8fd80a3ee945def913f9b691c2269d6db6ea6.gif" alt="KCSC image">          (4.5-22)
+$`\sigma_{\ddagger}`$ : $`\left( \frac{1}{A r_0^2} \right) \left[ G_0 J + \frac{\pi^2 E_0 C_w}{(K_z L_z)^2} \right] \left( \frac{E_t}{E_0} \right)`$          (4.5-22)
 
 $`A`$ : 총단면적, mm2
 
@@ -2176,7 +2176,7 @@ $`E_{\ddagger}/E_0`$ :  소성저감계수
 
 $`C_b`$ : 보수적으로 1.0 또는 다음 식으로 산정한 휨모멘트 계수
 
-= <img src="../../assets/d2ba0141f0a5e8579b18702df330d9098cc2fa638a3d3f7451519ccf92869a9a.gif" alt="KCSC image">      (4.5-23)
+= $`\frac{12.5M_{\mathrm{max}}}{2.5M_{\mathrm{max}}+3M_A+4M_B+3M_C}`$      (4.5-23)
 
 $`M_{\mathrm{max}}`$ : 비지지 부분의 최대 휨모멘트의 절댓값, N·mm
 
@@ -2190,17 +2190,17 @@ $`d`$ : 단면의 춤, mm
 
 $`r_0`$ : 전단중심에 대한 단면2차반경, mm
 
-= <img src="../../assets/36c5244c59cd24836df17fa358bb097be3d9764d8832e026eb50989cdc9d971a.gif" alt="KCSC image">                     (4.5-24)
+= $`\sqrt{r_x^2+r_y^2+x_0^2}`$                     (4.5-24)
 
-<img src="../../assets/913a76d72f743a56f1214ab28fd15e877a83b079c7da9ee37201305cafbdec39.gif" alt="KCSC image"> : 도심주축에 대한 단면2차반경, mm
+$`r_x, r_y`$ : 도심주축에 대한 단면2차반경, mm
 
-$`G_0`$ : 초기전단탄성계수 <img src="../../assets/ae60a7e7512fb528c040078f8f6e2c6943b0f003abb25e98255bba0b9d4aca48.gif" alt="KCSC image">, MPa
+$`G_0`$ : 초기전단탄성계수 $`= E_0/[2(1+\nu)]`$, MPa
 
-<img src="../../assets/1bed8bbb65821834e127733c87ef9dec1083ed117f316b403b8a4e6d18c51a3c.gif" alt="KCSC image"> : $`x`$축, $`y`$축 각각에서 휨에 대한 유효길이계수
+$`K_x, K_y`$ : $`x`$축, $`y`$축 각각에서 휨에 대한 유효길이계수
 
 $`K_t`$ : 비틀림에 대한 유효길이계수
 
-<img src="../../assets/09db6ded10750adc92c202d67d05cc06302ace5552338a8b7dda6ad134a78644.gif" alt="KCSC image"> : $`x`$축, $`y`$축 각각의 휨에 대한 압축부재의 비지지길이, mm
+$`L_x, L_y`$ : $`x`$축, $`y`$축 각각의 휨에 대한 압축부재의 비지지길이, mm
 
 $`L_t`$ : 비틀림에 대한 압축부재의 비지지길이, mm
 
@@ -2210,7 +2210,7 @@ $`J`$ : 단면의 생브낭 비틀림 상수, mm6
 
 $`C_\omega`$ : 단면의 뒤틀림 상수, mm6
 
-$`j`$ : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f0753345417e6c8bf64228.gif" alt="KCSC image">          (4.5-25)
+$`j`$ : $`\frac{1}{2I_y}\left(\int_A x^3 dA + \int_A xy^2 dA\right) - x`$          (4.5-25)
 
 <img src="../../assets/69c840a0c8492689d0d496d7b8f507673f807f3455a90cf54d4331fce9e77e67.gif" alt="KCSC image"> 는 구조안전측면에서 모든 경우에 대해서 1.0을 적용할 수 있다. 자유단이 비지지된 캔틸레버나 돌출부에 대해서는 1.0을 적용하여야 한다. 축하중과 휨모멘트의 조합력을 받는 부재의 경우(4.7.1)에는 1.0을 적용하여야 한다.
 
@@ -2218,13 +2218,13 @@ $`j`$ : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f075334
 
 (1) 설계전단강도, $`\phi_v V_n`$은 다음 식으로 산정한다.
 
-<img src="../../assets/f1aa616b92a1265ce41edbca2cb4aa1dd6ca4446d8b6e021ef39d23b4b19dc2b.gif" alt="KCSC image">
+$`\phi_v = 0.85`$
 
 $$
 V_n = \frac{4\cdot 84 E_o t^3 (G_s / G_0)}{h} \tag{4.5-26}
 $$
 
-단, $`\phi_v V_n`$은 0.95<img src="../../assets/d5849c365733a45db8c38e22a40c27efb54bd028cfe67c432b4d9b34d2678398.gif" alt="KCSC image"> 이하이어야 한다.
+단, $`\phi_v V_n`$은 0.95$`(F_{yv}ht)`$ 이하이어야 한다.
 
 여기서, $`\phi_v`$ : 전단저항계수
 
@@ -2236,11 +2236,11 @@ $`h`$ : 웨브 평면을 따라 측정된 웨브의 평판 부분의 춤, mm
 
 $`G_s/G_0`$ : 전단응력에 대응한 소성저감계수($`G_s`$는 $`E_s`$에 상응하는 전단탄성계수)
 
-$`F_{\mu\nu}`$ : 전단항복강도<img src="../../assets/35de74f0dd365ea476b339a4a0af2d6957cd519e10c04ace73c51350aaaf3db9.gif" alt="KCSC image">, MPa
+$`F_{\mu\nu}`$ : 전단항복강도$`(=0.6F_y)`$, MPa
 
 웨브가 두 개 또는 그 이상의 판재로 구성된 경우, 각 판재는 전단력을 분담하여 전달하는 개별요소로 간주한다.
 
-예외) 4.2.6의 요구사항을 만족하는 횡방향 스티프너를 갖는 보 웨브의 경우, 공칭전단강도는,<img src="../../assets/f7c37e64ae7de3105233cf47e2e8630f3d13d9ccde61c58414412ec04dfcdbcc.gif" alt="KCSC image">로 계산하여야 한다. 단, $`k_u`$는 4.2.6에 따라 결정하여야 한다.
+예외) 4.2.6의 요구사항을 만족하는 횡방향 스티프너를 갖는 보 웨브의 경우, 공칭전단강도는,$`V_n = 0.904k_v E_0 t^3 (G_s/G_0)/h`$로 계산하여야 한다. 단, $`k_u`$는 4.2.6에 따라 결정하여야 한다.
 
 #### 4.5.3 휨과 전단의 조합력이 작용할 때의 강도
 
@@ -2250,7 +2250,7 @@ $$
 \left( \frac{M_u}{\phi_b M_n} \right)^2 + \left( \frac{V_u}{\phi_v V_n} \right)^2 \le 1.0 \tag{4.5-27}
 $$
 
-횡방향 웨브 스티프너를 갖는 보의 경우, 소요휨강도와 소요전단강도는 각각 $`\phi_b M_n`$과 $`\phi_v V_n`$를 초과하여서는 안된다. <img src="../../assets/b10ad94501643c52907e97802b760df32dd148f8209502bbfec5d9cdafe777d8.gif" alt="KCSC image"> &gt; 0.5 및 <img src="../../assets/ac83b20952bcbf6da2398ec017161d9d15df206fac66e22ccfe066fef5dfafc0.gif" alt="KCSC image">&gt; 0.7인 경우, $`M_u`$와 $`V_u`$는 다음의 상관관계식을 만족하여야 한다.
+횡방향 웨브 스티프너를 갖는 보의 경우, 소요휨강도와 소요전단강도는 각각 $`\phi_b M_n`$과 $`\phi_v V_n`$를 초과하여서는 안된다. $`M_u / (\phi_b M_n)`$ &gt; 0.5 및 $`V_n / (\phi_v V_n)`$&gt; 0.7인 경우, $`M_u`$와 $`V_u`$는 다음의 상관관계식을 만족하여야 한다.
 
 $$
 0\cdot 6 \frac{M_u}{\phi_b M_n} + \frac{V_u}{\phi_v V_n} \le 1.3 \tag{4.5-28}
@@ -2268,9 +2268,9 @@ $`V_n`$ : 전단만이 작용할 때 공칭전단강도(4.5.2), N·mm
 
 (1) 기준은 집중하중 또는 반력을 받는 휨부재의 웨브 또는 부재의 길이방향에 수직으로 작용하는 요소와 웨브에 압축응력을 유발하는 요소에 적용할 수 있다.
 
-(2) 폭두께비 $`h/t`$가 200 이하인 휨부재의 무보강 평판 웨브의 크리플링을 방지하기 위해서, 집중하중과 반력에 대한 소요강도는 $`\phi_w P_n`$을 초과하여서는 안된다. 하나의 무보강 웨브와 H형 단면의 경우 <img src="../../assets/ab0796e6e0a3154dd778cc86e174bd82186e451f667bbac6e2380e5190e3124e.gif" alt="KCSC image">이고, $`P_n`$은 표 4.5-1에 주어져 있다. 폭두께비 $`h/t`$가 200을 초과하는 휨부재의 웨브는 웨브에 직접적으로 집중하중 또는 반력을 전달하는 적절한 방법을 제공하여야 한다.
+(2) 폭두께비 $`h/t`$가 200 이하인 휨부재의 무보강 평판 웨브의 크리플링을 방지하기 위해서, 집중하중과 반력에 대한 소요강도는 $`\phi_w P_n`$을 초과하여서는 안된다. 하나의 무보강 웨브와 H형 단면의 경우 $`\phi_v = 0.70`$이고, $`P_n`$은 표 4.5-1에 주어져 있다. 폭두께비 $`h/t`$가 200을 초과하는 휨부재의 웨브는 웨브에 직접적으로 집중하중 또는 반력을 전달하는 적절한 방법을 제공하여야 한다.
 
-(3) 표 4.5-1의 식은 <img src="../../assets/d7ce1ffd00015e6e83cdf36db286410dbcb513695b759b897a11aff5412b2018.gif" alt="KCSC image"> ≤ 210, <img src="../../assets/bc6e9832a01fd8020359e85f85639ac10a11a7461761134ba4aeef2c9be3d14d.gif" alt="KCSC image"> ≤ 3.5일 때, <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 6인 보와 <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 7인 데크에 적용하여야 한다.
+(3) 표 4.5-1의 식은 $`N / t`$ ≤ 210, $`N / h`$ ≤ 3.5일 때, $`R / t`$ ≤ 6인 보와 $`R / t`$ ≤ 7인 데크에 적용하여야 한다.
 
 <table><caption>   표 4.5-1 웨브 크리플링 공칭강도, <code>P_n</code></caption><tbody><tr> <td colspan="2" rowspan="2"> 하중조건 </td> <td colspan="2"> 단일 웨브를 가지는 형상 </td> <td> H형 단면 또는 유사한 단면a </td></tr><tr> <td> 보강 또는 부분 보강된 플랜지 </td> <td> 비보강 플랜지 </td> <td> 보강, 부분보강, 비보강 플랜지 </td></tr><tr> <td rowspan="2"> 반력 간격 &gt;<code>1.5h^b</code> </td> <td> 단부반력 c </td> <td> 식(4.5-29) </td> <td> 식(4.5-30) </td> <td> 식(4.5-31) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-32) </td> <td> 식(4.5-32) </td> <td> 식(4.5-33) </td></tr><tr> <td rowspan="2"> 반력 간격 <code>\le 1.5h^e</code> </td> <td> 단부반력 c </td> <td> 식(4.5-34) </td> <td> 식(4.5-34) </td> <td> 식(4.5-35) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-36) </td> <td> 식(4.5-36) </td> <td> 식(4.5-37) </td></tr><tr> <td colspan="5"> a 웨브를 맞대어 연결된 두개의 ㄷ 형강으로 만든 H형 단면 또는 웨브의 회전이 구속된 유사 단면 (예를 들어 두 ㄱ형강을 ㄷ형강에 용접하여 만들어진 H형 단면) b 상부플랜지 또는 하부플랜지에 하나의 집중하중 또는 반력이 작용하는 조건에서, 지압부 연단과 인접하는 반대 집중하중 또는 반력 사이의 순거리가 1.5h보다 클 때  c 보의 단부반력 또는 캔틸레버 끝단에 집중하중이 작용하는 조건에서 지압부 연단에서 보의 단부까지의 거리가 1.5h미만일 때 d 지압부 끝단에서 보의 단부까지의 거리가 1.5h이상일 때 반력과 집중하중에 대해 e 상부플랜지 및 하부플랜지에 동시에 반대방향으로 두 개의 집중하중이 작용하거나 집중하중과 반력이 같은 작용선상에 위치하는 경우로써 인접한 지압부 연단 사이거리가 1.5h이하일 때  </td></tr></tbody></table>
 
@@ -2286,7 +2286,7 @@ $$
 P_n = t^2 C_3 C_4 C_\theta \left( 217 - 0\cdot 28 \frac{h}{t} \right) \times \left( 1 + 0.01 \frac{N}{t} \right) \times C_t \tag{4.5-30}
 $$
 
-<img src="../../assets/5624a915e3b462159fbfa99edcaaa8db7f071e664bd536b27687e3a0d3a65525.gif" alt="KCSC image">일 때, <img src="../../assets/b743ce86fa1bba3dbf6f29bb4b8d762e2a7adf737845b3afc331bbed5f4b94ef.gif" alt="KCSC image">계수는  <img src="../../assets/024a0ede57a5e37bbaa46bffd3cda941b5bb49c5d200a51a046802fdc98d9f25.gif" alt="KCSC image"> 까지 증가한다.
+$`\frac{N}{t} < 60`$일 때, $`\left(1 + 0.01 \frac{N}{t}\right)`$계수는  $`\left(0.71 + 0.015 \frac{N}{t}\right)`$ 까지 증가한다.
 
 $$
 P_n = t^2 F_y C_\theta \left( 10 + 1.25 \sqrt{\frac{N}{t}} \right) \tag{4.5-31}
@@ -2296,7 +2296,7 @@ $$
 P_n = t^2 C_1 C_2 C_\theta \left( 538 - 0.74 \frac{h}{t} \right) \times \left( 1 + 0.007 \frac{N}{t} \right) \times C_t \tag{4.5-32}
 $$
 
-<img src="../../assets/c67e3d498708ff7bed4583cf0c9232ce86ac00229e99aca76543f053af6e697c.gif" alt="KCSC image">일 때, <img src="../../assets/54f2ae6eefe917c23b30dee46e7f276f861e4f283d3fdb8b4b6ddfe4afe35fd2.gif" alt="KCSC image">계수는 <img src="../../assets/024a0ede57a5e37bbaa46bffd3cda941b5bb49c5d200a51a046802fdc98d9f25.gif" alt="KCSC image"> 까지 증가한다.
+$`\frac{N}{t} > 60`$일 때, $`\left(1 + 0.007 \frac{N}{t}\right)`$계수는 $`\left(0.71 + 0.015 \frac{N}{t}\right)`$ 까지 증가한다.
 
 $$
 P_n = t^2 F_y C_5 (0.88 + 0.12 m) \times \left( 15 + 3.25 \sqrt{\frac{N}{t}} \right) \tag{4.5-33}
@@ -2324,7 +2324,7 @@ $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
 $`C_{\ddagger}`$ : 6.9
 
-$`C_1`$ : <img src="../../assets/aa4849014213f73655edb999034b54359cd02e4e2089fc9f8d5f0ae4a817a895.gif" alt="KCSC image"> (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
+$`C_1`$ : $`(1.22 - 0.22k)k`$ (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
 
 <img src="../../assets/767a10af508ae158242f178945e5d96d3db410ce5ca3e949c8b30d60e05b38c2.gif" alt="KCSC image"> (<img src="../../assets/cf05a31f9ddd4e1bb3c70068fccf75376f2c25dff9dcd93aefa691980edb6b39.gif" alt="KCSC image"> 일 때 )          (4.5-38)
 
