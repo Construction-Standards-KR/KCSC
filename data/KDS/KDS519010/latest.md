@@ -144,7 +144,7 @@ KDS 24 10 11 교량설계 일반사항
 
 <img src="../../assets/fe8ca03f7f0030f83483c58ddc9b169bd65b92992d3770623d0d5401b02dba23.gif" alt="KCSC image">                      식(4.1-1)
 
-여기서 <img src="../../assets/eeecc9c9540750c4a788118b39eace9e8a8b992ef32e1aff63c91f053924e893.gif" alt="KCSC image">은 경간장(m)이고 <img src="../../assets/cbfbb9a839fe20271d79ded94fce1bb2ca7264c27a97ffc7f069a49fa0c03c9a.gif" alt="KCSC image">는 계획홍수량(㎥/s)이다.
+여기서 $`L`$은 경간장(m)이고 <img src="../../assets/cbfbb9a839fe20271d79ded94fce1bb2ca7264c27a97ffc7f069a49fa0c03c9a.gif" alt="KCSC image">는 계획홍수량(㎥/s)이다.
 
 (3) 다음의 각 항목에 해당하는 교량의 경간장은 하천관리상 큰 지장을 줄 우려가 없다고 인정될 때는 (2)의 규정에 관계없이 다음 각 호에서 제시하는 값 이상으로 할 수 있다.
 

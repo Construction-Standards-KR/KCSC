@@ -476,7 +476,7 @@ $$
 
 <img src="../../assets/751969cc5c0d97f3c2a071ea45f503818922093b6a1bfcc510504594cc34df8d.gif" alt="b _{w}"> : 부재의 폭(mm)
 
-<img src="../../assets/801048a7b061d0858229bfeb5d019915b260333ba2f85b03652a8671e428a3bb.gif" alt="d} "> : 부재의 유효깊이(mm)
+$`d`$ : 부재의 유효깊이(mm)
 
 단, 다음의 경우에는 최소철근비를 적용하지 않는다.
 
@@ -488,7 +488,7 @@ $$
 
 <img src="../../assets/1d2d0ffa6aa4c35096374f697d15958c258edcf19b7625f068c3483c62bba73e.gif" alt="A _{s}  GEQ 0.75``A _{g} `/`f _{yd}">
 
-여기서, <img src="../../assets/a354186ed4880943e30628136c5e73ba6dd57f36f2aff36e2056eec9feb69c65.gif" alt="A _{g}"> : 부재의 총 단면적(<img src="../../assets/d49b457bdc6e9afe401cf9ab042d260e972d7d5cf9f37cfc4445c1c4aa6cc1d1.gif" alt="rmmm  ^{2}">)
+여기서, $`A_g`$ : 부재의 총 단면적(<img src="../../assets/d49b457bdc6e9afe401cf9ab042d260e972d7d5cf9f37cfc4445c1c4aa6cc1d1.gif" alt="rmmm  ^{2}">)
 
 <img src="../../assets/fe8e98eaa76997c1dfb0ac85ffc8382b73c21af191a52bdd1bf1fc2a7bc67b1d.gif" alt="f _{yd}"> : 철근의 설계기준항복강도(MPa)
 
