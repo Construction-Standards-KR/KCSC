@@ -6018,13 +6018,13 @@ $`F_y`$ : 항복강도
 
 유효폭($`b`$)은 다음의 식 (4.12-9) 또는 식 (4.12-10)에 의해 산정한다.
 
-<img src="../../assets/0f5f39f322a43a8ffe6cfe65fd94dbe2ef22fd772c9f376d2a32b276f3048101.gif" alt="KCSC image"> 및 <img src="../../assets/c725e741ef2f003e75ba146e865d33a99f801d431e8d2a48bb0db5eaa94401d2.gif" alt="KCSC image">를 충족하고, 구멍중심 간 거리가 <img src="../../assets/cc578634240e4a393f3d7d937f9ca9e78048f404688e8696337e04e460ea7cea.gif" alt="KCSC image"> 이상이며 또한 <img src="../../assets/0cb4089e06305f93428978d5abfd71f1fa0e4e382f8b4050441cfc696e50318c.gif" alt="KCSC image">이상이면,
+$`0 \leq \frac{d_h}{w} \leq 0.50`$ 및 $`\frac{w}{t} \leq 70`$를 충족하고, 구멍중심 간 거리가 $`0.50w`$ 이상이며 또한 $`3d_h`$이상이면,
 
-$`\lambda \le 0.673`$일 때, <img src="../../assets/1c43551f4786f888a1864eb2cb7537a3c5dab42d42e4b870cba6153a484793ee.gif" alt="KCSC image">                             (4.12-9)
+$`\lambda \le 0.673`$일 때, $`b = w - d_h`$                             (4.12-9)
 
-$`\lambda > 0.673`$일 때, <img src="../../assets/f9eb59013b317ab02df4bf6d9e8a6ab65baa58fb3f0ac49bb80c57dbfc4e99be.gif" alt="KCSC image">   (4.12-10)
+$`\lambda > 0.673`$일 때, $`b = \frac{w \left[ 1 - \frac{0.22}{\lambda} - \frac{0.8d_h}{w} + \frac{0.085d_h}{w\lambda} \right]}{\lambda}`$   (4.12-10)
 
-모든 경우에서 <img src="../../assets/4e16353020b537c567e69790abc7608fba203555111cdbb1a7bcaad000cd7570.gif" alt="KCSC image">
+모든 경우에서 $`b \leq w - d_h`$
 
 여기서, $`w`$ : 평판 폭
 
@@ -6032,7 +6032,7 @@ $`t_{\ddagger}`$ : 요소의 두께
 
 $`d_h`$ : 구멍의 지름
 
-$`\lambda`$ : 4.12.1에서 정의된, 판좌굴계수, <img src="../../assets/0b696a3e32bef989ce2f9929c05b3de64f0ef1377566d6e80b4f0858ef6dfd0b.gif" alt="KCSC image"> 일 때의 세장비이다.
+$`\lambda`$ : 4.12.1에서 정의된, 판좌굴계수, $`k = 4.0`$ 일 때의 세장비이다.
 
 ② 비원형 구멍이 있는 구속판요소
 
@@ -6046,7 +6046,7 @@ $`\lambda`$ : 4.12.1에서 정의된, 판좌굴계수, <img src="../../assets/0b
 
 라. 구멍의 길이($`L_h`$)가 114mm 이하인 경우
 
-마. 구멍의 깊이($`d_h`$)와 최외단부 폭($`w_0`$)의 비(<img src="../../assets/2fc3c58f79efc5787eb4fcb71b729c6380c61d6fc3b0dac07810f94c28992148.gif" alt="KCSC image">)가 0.5 이하인 경우
+마. 구멍의 깊이($`d_h`$)와 최외단부 폭($`w_0`$)의 비($`d_h / w_0`$)가 0.5 이하인 경우
 
 대안으로, 유효폭($`b`$)은 관련 기준에 따라 수행한 단주압축실험에 의해서 결정할 수 있다.
 
@@ -6070,7 +6070,7 @@ $`b_e`$ : 4.12.1절에 따라 산정한 유효폭 $`b`$로서, $`f`$를 $`f_1`$�
 
 $`b_o`$ : 그림 4.12-4에서 정의된 압축플랜지의 최외단부 폭
 
-$`f_1`$, $`f_2`$ : 유효단면을 기준으로 산정한 응력(그림 4.12-3참조)이고, <img src="../../assets/a91c7e8edb60e930d3e5a91c38060f292649fd24e1322aacbc66ff2c55d1e82e.gif" alt="KCSC image">
+$`f_1`$, $`f_2`$ : 유효단면을 기준으로 산정한 응력(그림 4.12-3참조)이고, $`f_1 \geq f_2`$
 
 $`h_0`$ : 그림 4.12-4에 정의된 웨브의 최외단부 높이
 
@@ -6086,19 +6086,19 @@ $$
 k = 4 + 2(1 + \psi)^3 + 2(1 + \psi) \tag{4.12-12}
 $$
 
-<img src="../../assets/c28feb59a1b560b4c40ae4eb04909f9a5a391ce26e8e75d119c17647af9d9a95.gif" alt="KCSC image">인 경우
+$`h_0 / b_0 \leq 4`$인 경우
 
 $$
 b_1 = b_e / (3 + \psi) \tag{4.12-13}
 $$
 
-<img src="../../assets/5c43ddb9be91ec4613e4e67a85387691450a7984243c819ec6209287e9c280cb.gif" alt="KCSC image">일 때, <img src="../../assets/307ca9dfab233fda145df470e8272ab89115babfb9bc922de3d4f49b9622520d.gif" alt="KCSC image">                (4.12-14)
+$`\psi > 0.236`$일 때, $`b_2 = b_e/2`$                (4.12-14)
 
-<img src="../../assets/c47dc900e0173df9eff09dd03ece868b4c868d4c6d32d581f30c7235452ade73.gif" alt="KCSC image">일 때, $`b_2 = b_e - b_1`$               (4.12-15)
+$`\psi \le 0.236`$일 때, $`b_2 = b_e - b_1`$               (4.12-15)
 
-추가로, <img src="../../assets/77a3c353544871aac5bd95f87cc6407d0d57bccaac27dfbf484e96a658f0a409.gif" alt="KCSC image">는 유효단면을 기준으로 산정한 웨브의 압축부분을 초과할 수 없다.
+추가로, $`b_1 + b_2`$는 유효단면을 기준으로 산정한 웨브의 압축부분을 초과할 수 없다.
 
-<img src="../../assets/e0cc2c3061d3d56dade7a1a19fcd137d4eab7454166dcbcd6b345523ce760d84.gif" alt="KCSC image">인 경우
+$`h_0/b_0 > 4`$인 경우
 
 $$
 b_1 = b_e / (3 + \psi) \tag{4.12-16}
@@ -6168,9 +6168,9 @@ $`L_h`$ : 웨브에 있는 구멍의 길이
 
 (2) 강도 결정
 
-<img src="../../assets/f7743a5c3c085796da1e2130f1d43e096e2fde3c1c535598617789c187d1c6dd.gif" alt="KCSC image">인 경우, 그림 4.12-3의 유효폭$`b_1`$과 $`b_2`$은 웨브에 구멍이 없다고 가정하여4.12.1.2(2)에 따라 산정한다.
+$`d_h/h < 0.38`$인 경우, 그림 4.12-3의 유효폭$`b_1`$과 $`b_2`$은 웨브에 구멍이 없다고 가정하여4.12.1.2(2)에 따라 산정한다.
 
-<img src="../../assets/a3c8a9c7dfa4f9977cc3b1249b2d148ab9d06e55a9096439406d0353992a28e4.gif" alt="KCSC image">인 경우, 유효폭은 그림 4.12-3처럼 웨브의 압축부분이 구멍에 인접한 비구속판요소로 구성되고 <img src="../../assets/838b16e430661ebbca63a4a0d89eff8cc9f893b72ee7da1cddb5d576ffc89486.gif" alt="KCSC image">으로 가정하여 4.12.1.2(2)에 따라 산정한다.
+$`d_h/h \ge 0.38`$인 경우, 유효폭은 그림 4.12-3처럼 웨브의 압축부분이 구멍에 인접한 비구속판요소로 구성되고 $`f = f_1`$으로 가정하여 4.12.1.2(2)에 따라 산정한다.
 
 (3) 사용성 검토
 
@@ -6184,17 +6184,17 @@ $`L_h`$ : 웨브에 있는 구멍의 길이
 
 균일압축을 받는 단속접합으로 구속된 판요소의 유효폭은 다음과 같이 산정한다.
 
-가. <img src="../../assets/eef934951e779aa50bc162c7867d29d5aaf17885c68fc7ea57cb846eb00eb90f.gif" alt="KCSC image">일 때, 접합선 사이 압축요소의 유효폭은 4.12.1(1)을 따른다.
+가. $`f < F_c`$일 때, 접합선 사이 압축요소의 유효폭은 4.12.1(1)을 따른다.
 
-나. <img src="../../assets/4d8e9a4452a79fe6863a14c395a2f29f622552953ad1df3dfa4a4bbebdc6c510.gif" alt="KCSC image">일 때, 접합선 사이 압축요소의 유효폭은 4.12.1(1)을 따르되, 감소계수$`\rho`$는 4.12.1에 정의된 값과 식 (4.12-21)에 의해 산정한 값 중 작은 값으로 한다.
+나. $`f \ge F_c`$일 때, 접합선 사이 압축요소의 유효폭은 4.12.1(1)을 따르되, 감소계수$`\rho`$는 4.12.1에 정의된 값과 식 (4.12-21)에 의해 산정한 값 중 작은 값으로 한다.
 
 $$
 \rho = \rho_s \rho_m \tag{4.12-21}
 $$
 
-여기서, <img src="../../assets/0a4551e3ebb4885b1c65b085f04efddd1226d47931833cf25bc9429a69f7ccab.gif" alt="KCSC image">일 때, <img src="../../assets/d6a78d4f4e44926e504636b870e9394df53c1591bd759b173126cacdebc3536e.gif" alt="KCSC image">
+여기서, $`\lambda_p \le 0.673`$일 때, $`\rho_s = 1.0`$
 
-<img src="../../assets/c280db6912fb3c5bfcde60284d60f99fb5dd1f9e0e78ef4963ea4d224bf9e9e1.gif" alt="KCSC image">일 때, <img src="../../assets/a1721a227af27779e470b16ebe2a4b442ad046013dca1814ce21a14ffeef1055.gif" alt="KCSC image">              (4.12-22)
+$`\lambda_s > 0.673`$일 때, $`\rho_s = (1.0 - 0.22 / \lambda_s) / \lambda_s`$              (4.12-22)
 
 $$
 \lambda_p = \sqrt{\frac{F_c}{F_{cr}}} \tag{4.12-23}
@@ -6202,7 +6202,7 @@ $$
 
 여기서, $`F_c`$ : 압축요소의 기둥 임계좌굴응력,
 
-= <img src="../../assets/06ffab89c17e206187e7b8456784609cb4ad90620ed1068f0e7d68397395c8ad.gif" alt="KCSC image">                             (4.12-24)
+= $`3.29 \frac{E}{(s/t)^2}`$                             (4.12-24)
 
 $`s`$ : 압축응력선상에 있는 연결재의 중심 간 간격
 
@@ -6210,7 +6210,7 @@ $`E`$ : 강재의 탄성계수
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 압축측 덧판의 두께
 
-<img src="../../assets/630e7eda7107e3c78a13f70647d2b2c17e42e3e8a219e4d83f4674e8617543d5.gif" alt="KCSC image"> : 식 (4.12-4)의 임계좌굴응력이고, $`\omega`$는 연결재의 횡방향 간격
+$`F_{cr}`$ : 식 (4.12-4)의 임계좌굴응력이고, $`\omega`$는 연결재의 횡방향 간격
 
 $$
 \rho_m = S \frac{F_v}{f} \sqrt{\frac{t F_c}{d f}} \le 1.0 \tag{4.12-25}
@@ -6224,25 +6224,25 @@ $`f`$ : 지배적인 최연단 응력이 항복강도 $`F_x`$에 이를 때 단�
 
 다. 이 장의 기준은 다음의 제한사항을 만족하는 형상에 적용한다.
 
-(가) <img src="../../assets/e3244eb7fe73e09fcbdc659aa87472c3dade4e3615b3ff611bcd394fdd07a31a.gif" alt="KCSC image">
+(가) $`38.1\text{mm} \le d \le 191\text{mm}`$
 
-(나) <img src="../../assets/a1e7f283e6a972070c008d17efe60fe27b6b8de165600ed188c08ee5209b4bd6.gif" alt="KCSC image">
+(나) $`0.889\text{mm} \le t \le 1.52\text{mm}`$
 
-(다) <img src="../../assets/352d2ea6e2a993da18ddc4a043e28d78ed4b3ff34bd0e91569db0d42d460a6c5.gif" alt="KCSC image">
+(다) $`50.8\text{mm} \le s \le 203\text{mm}`$
 
-(라) <img src="../../assets/4242598915c0f72d1b6c3dd1e60b3ddbe902f68076d681d2a18ac83873aae640.gif" alt="KCSC image">
+(라) $`228\text{MPa} \le F_y \le 414\text{MPa}`$
 
-(마) <img src="../../assets/ad20e413fd2dd681e262126a008406b73d3916f5747938f1b753fb0c540a78e3.gif" alt="KCSC image">
+(마) $`100 \le w/t \le 350`$
 
 단부 스티프너의 유효폭과 평판 부분$`e`$는 다음과 같이 수정하여 4.12.3(1)①에  따라 산정한다.
 
-<img src="../../assets/eef934951e779aa50bc162c7867d29d5aaf17885c68fc7ea57cb846eb00eb90f.gif" alt="KCSC image">인 경우, <img src="../../assets/a7157ac79d580d0a8024d1bbfb57620998b1db385cb88dff1334e1ad9c672593.gif" alt="KCSC image">                  (4.12-26)
+$`f < F_c`$인 경우, $`w = e`$                  (4.12-26)
 
-<img src="../../assets/4d8e9a4452a79fe6863a14c395a2f29f622552953ad1df3dfa4a4bbebdc6c510.gif" alt="KCSC image">인 경우, 평판 부분$`e`$에 대해서 식 (4.12-43)와 식 (4.12-44)의 유효폭$`b`$는 다음 3가지 사항을 반영하여 4.12.1(1)에 따라 산정한다.
+$`f \ge F_c`$인 경우, 평판 부분$`e`$에 대해서 식 (4.12-43)와 식 (4.12-44)의 유효폭$`b`$는 다음 3가지 사항을 반영하여 4.12.1(1)에 따라 산정한다.
 
-㉮ <img src="../../assets/a7157ac79d580d0a8024d1bbfb57620998b1db385cb88dff1334e1ad9c672593.gif" alt="KCSC image">
+㉮ $`w = e`$
 
-㉯ <img src="../../assets/8e4ea3fac10b60242c33ed57021519c227d28e35b8548c4c5161b3c9da00e896.gif" alt="KCSC image">이면 $`\bar{k}`$는 표 4.12-1을 따르고,
+㉯ $`D/e \le 0.8`$이면 $`\bar{k}`$는 표 4.12-1을 따르고,
 
 <img src="../../assets/29b457864848c3b9958a6ed591489851f1d2aa4f47461a326e2b22bb7c0e5056.gif" alt="KCSC image">이면 $`\bar{k}`$는 1.25이다.
 
@@ -6310,7 +6310,7 @@ $`b`$ : 지지된 단부로부터 측정한 유효폭으로, 4.12.1(1)을 따른
 
 $`b_o`$ : 보강되지 않은 C형 단면에서 비구속판요소의 전체 폭 (그림 4.12-9 참조)
 
-$`f_1`$, $`f_2`$ : 그림 4.12-7 ~ 4.12-9에 나타낸 압축응력이고, <img src="../../assets/a91c7e8edb60e930d3e5a91c38060f292649fd24e1322aacbc66ff2c55d1e82e.gif" alt="KCSC image">
+$`f_1`$, $`f_2`$ : 그림 4.12-7 ~ 4.12-9에 나타낸 압축응력이고, $`f_1 \geq f_2`$
 
 $`h_0`$ : 보강되지 않은 C형 단면의 전체 높이 (그림 4.12-9 참조)
 
