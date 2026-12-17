@@ -430,13 +430,13 @@ captured_blocks_sha256: "68dd1b7184a303108db8ec584b81252f128934f08c2e07aa975f040
 
 ① 배합강도
 
-가. 구조물에 사용된 콘크리트의 압축강도가 설계기준 강도보다 작아지지 않도록 현장 콘크리트의 품질변동을 고려하여 콘크리트의 배합강도(<img src="../../assets/17483110437ce604d8db61b4f6927335483890e39b931b966fc1a1b3c3e28eaf.gif" alt="KCSC image"> )를 설계기준 강도($`f_{cd}`$ )보다 충분히 크게 정한다.
+가. 구조물에 사용된 콘크리트의 압축강도가 설계기준 강도보다 작아지지 않도록 현장 콘크리트의 품질변동을 고려하여 콘크리트의 배합강도($`f_{ct}`$ )를 설계기준 강도($`f_{cd}`$ )보다 충분히 크게 정한다.
 
 나. 콘크리트 배합강도는 다음의 두 식으로 계산한 값 중 큰 값으로 정한다.
 
-<img src="../../assets/621ce6c01b1822fd744500d1c8faa74713a94a4f5e73f2f6589cf47b437fa34e.gif" alt="KCSC image"> = <img src="../../assets/30a34413c3ff90c97d890c401ec9f0b8cf2e388a5dd755c8d12f611754c9cce4.gif" alt="KCSC image"> + 1.34s (MPa)          (2.1-1)
+$`f_{ct}`$ = $`f_{ck}`$ + 1.34s (MPa)          (2.1-1)
 
-<img src="../../assets/621ce6c01b1822fd744500d1c8faa74713a94a4f5e73f2f6589cf47b437fa34e.gif" alt="KCSC image"> = <img src="../../assets/30a34413c3ff90c97d890c401ec9f0b8cf2e388a5dd755c8d12f611754c9cce4.gif" alt="KCSC image"> + 2.33s - 3.5 (MPa)
+$`f_{ct}`$ = $`f_{ck}`$ + 2.33s - 3.5 (MPa)
 
 여기서, s: 압축강도의 표준편차(㎫)
 

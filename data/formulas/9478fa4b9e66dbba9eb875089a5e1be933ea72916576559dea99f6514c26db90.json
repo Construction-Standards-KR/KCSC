@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{\\sum \\text{각 방향별 평면환산거리} \\times \\text{각 방향별 환승객수}}{\\text{총 환승객수}}"
+}
