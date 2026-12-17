@@ -6562,9 +6562,9 @@ $$
 
 $`\bar{k}`$ = $`\min(Rk_d, k_{loc})`$                   (4.12-55)
 
-<img src="../../assets/15928a7de57f0a2b0a5384450f718f5058a82f435c8f0f19d04303a42b32c8f1.gif" alt="KCSC image">일 때, <img src="../../assets/fff207831f8b9c4f5b5bde1deb3bc15491600c7616d43d53e5cfb433f5495372.gif" alt="KCSC image">
+$`b_0/h < 1`$일 때, $`R = 2`$
 
-<img src="../../assets/8d4562f66eae022bc475bfa507b27952195b2cdadc5d6547229a439271694a31.gif" alt="KCSC image">일 때, <img src="../../assets/f66b284b8669a2dfff490a3079165b9dae69856acf4a95cd2633c7e107cd4e24.gif" alt="KCSC image">            (4.12-56)
+$`b_0/h \geqq 1`$일 때, $`R = \frac{11 - b_0/h}{5} \geqq \frac{1}{2}`$            (4.12-56)
 
 <img src="../../assets/9118ad99eb6598657ccf87b02f7c06f355f26ba62e04660bbf5d702199bbed1d.png" alt="KCSC image">
 
@@ -6588,7 +6588,7 @@ $$
 k_d = \frac{(1 + \beta^2)^2 + \gamma(1 + n)}{\beta^2 \{ 1 + \delta(n + 1) \}} \tag{4.12-58}
 $$
 
-여기서, <img src="../../assets/480dee4d81523aba609450ab1631beaaf3bed046f4c6b91c1442193f2bcfd210.gif" alt="KCSC image">                            (4.12-59)
+여기서, $`\beta = \{1 + \gamma(n+1)\}^{\frac{1}{4}}`$                            (4.12-59)
 
 $$
 \gamma = \frac{10.92 I_{sp}}{b_0 t^3} \tag{4.12-60}
@@ -6598,7 +6598,7 @@ $$
 \delta = \frac{A_s}{b_0 t} \tag{4.12-61}
 $$
 
-<img src="../../assets/dc1b545eed9de56d904ead7375875e2da91ef70d80cc193d9073c4eb68e33e52.gif" alt="KCSC image">이면, 횡지지에 의한 강도증가를 보완하기 위해 $`\theta`$를 <img src="../../assets/94a687a965c241ac6291fd8ff48b62680b7475e6d1944010ed2ac4ec3a41d2ef.gif" alt="KCSC image">로 대체할 수 있다.
+$`L_{br} < \beta b_0`$이면, 횡지지에 의한 강도증가를 보완하기 위해 $`\theta`$를 $`L_{br}/b_0`$로 대체할 수 있다.
 
 ② 사용성 검토
 
@@ -6618,7 +6618,7 @@ $$
 k_d = \frac{(1 + \beta^2)^2 + 2 \sum_{i=1}^n \gamma_i \omega_i}{\beta^2 \left( 1 + 2 \sum_{i=1}^n \delta_i \omega_i \right)} \tag{4.12-63}
 $$
 
-여기서, <img src="../../assets/14bae3568d173d5de1fd76308018fe04100a0ddc0b2edcbe3f37b4842f36dd75.gif" alt="KCSC image">                             (4.12-64)
+여기서, $`\beta = \left(2 \sum_{i=1}^{n} \gamma_i \omega_i + 1\right)^{\frac{1}{4}}`$                             (4.12-64)
 
 $$
 \gamma_{f} = \frac{10.92(I_{sp})_{f}}{b_{0}t^{3}} \tag{4.12-65}
@@ -6632,7 +6632,7 @@ $$
 \delta_{f} = \frac{(A_{s})_{f}}{b_{0}t} \tag{4.12-67}
 $$
 
-<img src="../../assets/dc1b545eed9de56d904ead7375875e2da91ef70d80cc193d9073c4eb68e33e52.gif" alt="KCSC image">이면, 횡지지에 의한 강도증가를 보완하기 위해 $`\theta`$를 <img src="../../assets/94a687a965c241ac6291fd8ff48b62680b7475e6d1944010ed2ac4ec3a41d2ef.gif" alt="KCSC image">로 대체할 수 있다.
+$`L_{br} < \beta b_0`$이면, 횡지지에 의한 강도증가를 보완하기 위해 $`\theta`$를 $`L_{br}/b_0`$로 대체할 수 있다.
 
 ② 사용성 검토
 
@@ -6644,13 +6644,13 @@ $$
 
 중간스티프너가 있는 단부구속판요소의 유효폭, $`b_e`$는 다음과 같이 산정한다.
 
-① <img src="../../assets/61849998eba658b11ea79871db91ac9a372b7c3214209a7a57f6bd6048af0ccb.gif" alt="KCSC image">이면, 요소는 전단면이 유효하고, 국부좌굴감소는 하지 않아도 된다.
+① $`b_0/t \leqq 0.328 S`$이면, 요소는 전단면이 유효하고, 국부좌굴감소는 하지 않아도 된다.
 
-② <img src="../../assets/8d7adf120182548553655126b5c753dc4c61ccf3fe7bb2ba2118db87cb15cfe9.gif" alt="KCSC image">이면, 판좌굴계수 $`\bar{k}`$는 4.12.3을 따르되, 모든 식에서 $`b_o`$는 $`w`$를 대체한다.
+② $`b_0/t > 0.328 S`$이면, 판좌굴계수 $`\bar{k}`$는 4.12.3을 따르되, 모든 식에서 $`b_o`$는 $`w`$를 대체한다.
 
-가. 4.12.3에서 산정한 $`\bar{k}`$가 4보다 작으면(<img src="../../assets/391e78bd6ee579cc6a8bf515a16a1fd974b466740cec55cfafa9da17299e0fd8.gif" alt="KCSC image">), 중간스티프너는 무시하고 유효폭 산정은 4.12.3을 따른다.
+가. 4.12.3에서 산정한 $`\bar{k}`$가 4보다 작으면($`k < 4`$), 중간스티프너는 무시하고 유효폭 산정은 4.12.3을 따른다.
 
-나. 4.12.3절에서 산정한 $`\bar{k}`$가 4와 같다면(<img src="../../assets/2a7899b45ea92ca8fe9d499237513fca620e4c8ee0479133f649fd3541426175.gif" alt="KCSC image">), 단부구속판요소의 유효폭은 4.12.4.1의 규정을 따르되, 다음 예외사항을 고려한다.
+나. 4.12.3절에서 산정한 $`\bar{k}`$가 4와 같다면($`k = 4`$), 단부구속판요소의 유효폭은 4.12.4.1의 규정을 따르되, 다음 예외사항을 고려한다.
 
 4.12.4.1에 따라 산정한 $`R`$은 1보다 작거나 같아야 한다.
 
@@ -6678,9 +6678,9 @@ $$
 P_{cr} = A_{g} F_{cr} \tag{4.13-1}
 $$
 
-여기서, <img src="../../assets/5bbcc84784575121b9328c35872a0df89a8f211caf304fda2b019ab5292f04b2.gif" alt="KCSC image"> : 압축에 대한 탄성좌굴강도로서, $`P_{ce}`$-전체(휨, 비틀림, 또는 휨비틀림)좌굴강도, $`P_{ci}`$-국부좌굴강도, 또는 $`P_{cd}`$-단면형상변형좌굴강도.
+여기서, $`P_{\sigma}`$ : 압축에 대한 탄성좌굴강도로서, $`P_{ce}`$-전체(휨, 비틀림, 또는 휨비틀림)좌굴강도, $`P_{ci}`$-국부좌굴강도, 또는 $`P_{cd}`$-단면형상변형좌굴강도.
 
-$`F_{cr}`$ : 압축에 대한 탄성좌굴응력으로서, $`F_{cre}`$- 전체(휨, 비틀림, 또는 휨비틀림)좌굴응력,  <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">- 국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">- 단면형상변형좌굴응력.
+$`F_{cr}`$ : 압축에 대한 탄성좌굴응력으로서, $`F_{cre}`$- 전체(휨, 비틀림, 또는 휨비틀림)좌굴응력,  $`F_{\sigma i}`$- 국부좌굴응력, 또는 $`F_{\sigma d}`$- 단면형상변형좌굴응력.
 
 $`A_g`$ : 부재의 총단면적
 
@@ -6692,7 +6692,7 @@ $$
 
 여기서, $`N_0`$ : $`M_{ce}`$-전체좌굴모멘트(횡비틀림), $`M_{ci}`$-국부좌굴모멘트, 또는 $`M_{crd}`$-휨 축에 대한 탄성단면형상변형좌굴모멘트
 
-$`F_{cr}`$ : $`F_{cre}`$-전체좌굴응력(횡비틀림), <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">-국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">-최외측압축단에 대한 탄성단면형상변형좌굴응력
+$`F_{cr}`$ : $`F_{cre}`$-전체좌굴응력(횡비틀림), $`F_{\sigma i}`$-국부좌굴응력, 또는 $`F_{\sigma d}`$-최외측압축단에 대한 탄성단면형상변형좌굴응력
 
 $`S_f`$ : 최외측압축단에서 산정된 감소하지 않은 총단면의 탄성단면계수
 
@@ -6772,7 +6772,7 @@ $`L_y`$ : $`y`$축에 대한 휨을 받는 부재의 비지지길이
 
 $`L_z`$ : 비틀림에 대한 부재의 비지지길이
 
-<img src="../../assets/0343012562fe873e0bdcacc6aaed0290959ca14b2177daf271b44729cbe37d8c.gif" alt="KCSC image"> : $`\mathcal{X}`$축에 대한 단면2차반경
+$`\bar{\gamma}_Y`$ : $`\mathcal{X}`$축에 대한 단면2차반경
 
 $`r_y`$ : $`\mu`$축에 대한 단면2차반경
 
@@ -6786,7 +6786,7 @@ $`C_w`$ : 단면의 비틀림 와핑 상수
 
 $`x_a`$ : $`\mathcal{X}`$축 방향 도심부터 전단중심까지의 거리
 
-<img src="../../assets/80b9083763183aa939a0471d23594db84aebb4a02be554ab2b099c9bb86a3b89.gif" alt="KCSC image"> : $`\mu`$축 방향 도심부터 전단중심까지의 거리
+$`\mu_a`$ : $`\mu`$축 방향 도심부터 전단중심까지의 거리
 
 $`r_0`$ : 전단중심에 대한 극관성반경
 
@@ -6808,7 +6808,7 @@ $$
 
 여기서, $`A_g`$ : 부재의 총단면적
 
-<img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image"> : 단면의 모든 요소 중에서 가장 작은 국부좌굴응력
+$`F_{\sigma i}`$ : 단면의 모든 요소 중에서 가장 작은 국부좌굴응력
 
 $$
 = k\frac{\pi^2 E}{12(1-\mu^2)}\left(\frac{t}{w}\right)^2 \tag{4.13-9}
@@ -6838,13 +6838,13 @@ $$
 F_{crd} = \frac{k_{\phi fe} + k_{\phi we} + k_\phi}{\tilde{k}_{\phi fg} \tilde{k}_{\phi wg}} \tag{4.13-11}
 $$
 
-여기서, <img src="../../assets/fc0d1c43423c01367a95daabc913962c8e82da80bd362e00e327ce8ce366320a.gif" alt="KCSC image"> : 플랜지에서 플랜지/웨브 교차점으로 제공되는 탄성 회전강성
+여기서, $`k_{\phi f e}`$ : 플랜지에서 플랜지/웨브 교차점으로 제공되는 탄성 회전강성
 
 $$
 = \left( \frac{\pi}{L} \right)^4 \left[ EI_{xf} (x_{0f} - h_{xf})^2 + EC_{wf} - E \frac{I_{xyf}^2}{I_{yf}} (x_{0f} - h_{xf})^2 \right] + \left( \frac{\pi}{L} \right)^2 GJ_f, \tag{4.13-12}
 $$
 
-<img src="../../assets/6608bd48c78a3e27185fa20fb394ea3fa124ec3b91ffe2ca919bd54ece8d0193.gif" alt="KCSC image"> : 웨브에서 플랜지/웨브 교차점으로 제공되는 탄성 회전강성
+$`k_{\phi w e}`$ : 웨브에서 플랜지/웨브 교차점으로 제공되는 탄성 회전강성
 
 $$
 = \frac{Et^3}{6h_0(1-\mu^2)} \tag{4.13-13}
@@ -6854,31 +6854,31 @@ $$
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 모재의 두께
 
-<img src="../../assets/7d18c9c2b0265527c86e29f632a6f29572d07447ca9be8277a28546ed1a6b028.gif" alt="KCSC image"> : 요소(횡지지, 패널, 피복재)를 구속함으로써 부재의 플랜지/웨브 접합부에 제공되는 회전 강성(플랜지가 구속되지 않으면 0). 두 개의 플랜지에 제공되는 회전강성이 다르면 더 작은 회전 강성을 사용한다.
+$`k_{\phi}`$ : 요소(횡지지, 패널, 피복재)를 구속함으로써 부재의 플랜지/웨브 접합부에 제공되는 회전 강성(플랜지가 구속되지 않으면 0). 두 개의 플랜지에 제공되는 회전강성이 다르면 더 작은 회전 강성을 사용한다.
 
-<img src="../../assets/25c5c87bff8ae295dad580f14a4c25c4914d2d64c1d0ae73d08edfea5f97fa4a.gif" alt="KCSC image"> : 플랜지/웨브 교차점에서 플랜지에 요구되는 기하학적 회전강성
+$`\tilde{k}_{\phi f e}`$ : 플랜지/웨브 교차점에서 플랜지에 요구되는 기하학적 회전강성
 
-<img src="../../assets/ac85bc1265534f29897d01ccaf6aa6b432ee906b52fc7644fd4a025e1061eef1.gif" alt="KCSC image">
+$`=\left(\frac{\pi}{L}\right)^2\left\{A_f\left[(x_{0f}-h_{xf})^2\left(\frac{I_{xyf}}{I_{yf}}\right)^2-2y_{0f}(x_{0f}-h_{xf})\left(\frac{I_{xyf}}{I_{yf}}\right)+h_{xf}^2+y_{0f}^2\right]+I_{xf}+I_{yf}\right\}`$
 
 (4.13-14)
 
-<img src="../../assets/5bd34ff93b7064b245d06c8049d8e023259a1e1be00537bc5efc18a24be0d2f2.gif" alt="KCSC image"> : 플랜지/웨브 교차점에서 웨브에 요구되는 기하학적 회전강성
+$`\tilde{k}_{\phi w e}`$ : 플랜지/웨브 교차점에서 웨브에 요구되는 기하학적 회전강성
 
 $$
 = \left( \frac{\pi}{L} \right)^2 \frac{t h_0^3}{60} \tag{4.13-15}
 $$
 
-여기서, $`L`$ : <img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image">와 <img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">의 최소값
+여기서, $`L`$ : $`L_{\sigma d}`$와 $`L_m`$의 최소값
 
-여기서, <img src="../../assets/b7fdc83aa3dd4f49e6151336656838896fee60640367a7dbd9640c6583cf1c6e.gif" alt="KCSC image">
+여기서, $`L_{crd}=\left\{6\pi^4 h_o(1-\mu^2)\left[I_{xf}(x_{0f}-h_{xf})^2+C_{wf}-\frac{I_{xyf}^2}{I_{yf}}(x_{0f}-h_{xf})^2\right]\right\}^{1/4}`$
 
 (4.13-16)
 
-<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image"> : 단면형상변형좌굴을 구속하는 구속점 사이의 거리
+$`L_m`$ : 단면형상변형좌굴을 구속하는 구속점 사이의 거리
 
-(연속적으로 구속된 부재에서는 <img src="../../assets/757ffbe06eefffb3c6676b9e86b10541a2ba0458c907f838b835f3db4dc1f848.gif" alt="KCSC image">)
+(연속적으로 구속된 부재에서는 $`L_m=L_{crd}`$)
 
-변수 $`A_f`$, <img src="../../assets/7ca9d8602e20639f3099a38ed267931ef7d0c5ca5b20182d5f85b469c0090648.gif" alt="KCSC image">, <img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image">, <img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image">, <img src="../../assets/2c761a948525234eda3f1d9528b952d7fb945bb3cf416909771377653b97bd1f.gif" alt="KCSC image">, <img src="../../assets/154ea20d728c9649f860b74d966f3d0a77a4cd370aa28b3cf445a1c561f5a42d.gif" alt="KCSC image">, <img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image">, <img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image">, <img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> 는 표 2.3.1.3-1에서 정의되며 변수 $`L_x`$, $`L_y`$, $`L_z`$, $`E`$, $`G`$, $`\mu`$, $`A_g`$는 4.13.3.1과 4.13.3.1(2)에서 정의된다.
+변수 $`A_f`$, $`J_f`$, $`I_{xf}`$, $`I_{yf}`$, $`I_{xyf}`$, $`C_{wf}`$, $`x_{0f}`$, $`y_{0f}`$, $`h_{xf}`$ 는 표 2.3.1.3-1에서 정의되며 변수 $`L_x`$, $`L_y`$, $`L_z`$, $`E`$, $`G`$, $`\mu`$, $`A_g`$는 4.13.3.1과 4.13.3.1(2)에서 정의된다.
 
 <table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <code>A_{f} = (b+d)t</code> <code>J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3</code> <code>I_{xf} = \frac{t(t^2b^2 + 4bd^3 + t^2bd + d^4)}{12(b+d)}</code> <code>I_{yf} = \frac{t(b^4 + 4db^3)}{12(b+d)}</code> <code>I_{xyf} = \frac{tb^2d^2}{4(b+d)}</code> <code>C_{\omega f} = 0</code> <code>x_{0f} = \frac{b^2}{2(b+d)}</code> <code>h_{xf} = \frac{-(b^2 + 2db)}{2(b+d)}</code> <code>h_{yf} = y_{0f} = \frac{-d^2}{2(b+d)}</code> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <code>A_{f} = (b+d)t</code> <code>J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3</code> <code>I_{xf} = \frac{t(t^2b^2 + 4bd^3 - 4bd^3\cos^2(\theta) + t^2bd + d^4 - d^4\cos^2(\theta))}{12(b+d)}</code> <code>I_{yf} = \frac{t(b^4 + 4db^3 + 6d^2b^2\cos(\theta) + 4d^3b\cos^2(\theta) + d^4\cos^2(\theta))}{12(b+d)}</code> <code>I_{xyf} = \frac{tbd^2\sin(\theta)(b+d\cos(\theta))}{4(b+d)}</code> <code>C_{\omega f} = 0</code> <code>x_{of} = \frac{b^2 - d^2\cos(\theta)}{2(b+d)}</code> <code>h_{xf} = \frac{-(b^2 + 2db + d^2\cos(\theta))}{2(b+d)}</code> <code>h_{yf} = y_{of} = \frac{-d^2\sin(\theta)}{2(b+d)}</code> </td></tr></tbody></table>
 
@@ -6894,23 +6894,23 @@ $`A_f`$ : 플랜지 단면적(끝단스티프너 포함)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 단면의 두께
 
-<img src="../../assets/7ca9d8602e20639f3099a38ed267931ef7d0c5ca5b20182d5f85b469c0090648.gif" alt="KCSC image"> : 플랜지의 비틀림 상수(끝단스티프너 포함)
+$`J_f`$ : 플랜지의 비틀림 상수(끝단스티프너 포함)
 
-<img src="../../assets/e9093b721728c031ffef0ed73c406b7d260420a02e29aa2f6ac11132916c00a1.gif" alt="KCSC image"> : 플랜지의 $`\mathcal{X}`$축 단면2차모멘트
+$`I_{xf}`$ : 플랜지의 $`\mathcal{X}`$축 단면2차모멘트
 
-<img src="../../assets/9f208ed9b81cdf79ed4266ed382c423c3fbb50be0e65631d4e72127640a4f3f3.gif" alt="KCSC image"> : 플랜지의 $`\mu`$축 단면2차모멘트
+$`I_{yf}`$ : 플랜지의 $`\mu`$축 단면2차모멘트
 
-<img src="../../assets/2c761a948525234eda3f1d9528b952d7fb945bb3cf416909771377653b97bd1f.gif" alt="KCSC image"> : 플랜지의 단면상승모멘트
+$`I_{xyf}`$ : 플랜지의 단면상승모멘트
 
-<img src="../../assets/154ea20d728c9649f860b74d966f3d0a77a4cd370aa28b3cf445a1c561f5a42d.gif" alt="KCSC image"> : 플랜지의 비틀림 와핑 상수
+$`C_{wf}`$ : 플랜지의 비틀림 와핑 상수
 
-<img src="../../assets/7854898e71b1065c1deb3b65f1f2df46e23344524dba8bbfb7a31c35f7c657ef.gif" alt="KCSC image"> : $`\mathcal{X}`$축 방향 플랜지 도심에서 플랜지 전단중심까지의 거리
+$`x_{0f}`$ : $`\mathcal{X}`$축 방향 플랜지 도심에서 플랜지 전단중심까지의 거리
 
-<img src="../../assets/89b3bbb99ce75b106a94342fc7b44a006bdb16a468b721b185197221614507ac.gif" alt="KCSC image"> : $`\mu`$축 방향 플랜지 중심에서 플랜지 전단중심까지의 거리
+$`y_{0f}`$ : $`\mu`$축 방향 플랜지 중심에서 플랜지 전단중심까지의 거리
 
-<img src="../../assets/4a026b7e88acd76d238e1147fe012a3bdde658153701acdb997db454f97379f0.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mathcal{X}`$축 거리
+$`h_{xf}`$ : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mathcal{X}`$축 거리
 
-<img src="../../assets/b1f43d8bcdaad7be82b4fe6a15714fd6e09f33db79f8942e8841d88902507e1f.gif" alt="KCSC image"> : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mu`$축 거리
+$`h_{yf}`$ : 플랜지 중심으로부터 플랜지/웨브 교차점까지의 $`\mu`$축 거리
 
 ##### 4.13.3.2 구멍이 있는 압축 부재
 
@@ -7024,7 +7024,7 @@ $$
 
 $`L_h`$ : 구멍의 길이
 
-<img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image"> : 총 단면을 갖는 부재의 반파장 단면형상변형좌굴, 수치적으로 결정하거나 (식. 4.13-16)을 사용한다.
+$`L_{\sigma d}`$ : 총 단면을 갖는 부재의 반파장 단면형상변형좌굴, 수치적으로 결정하거나 (식. 4.13-16)을 사용한다.
 
 4.13.3.1(3)의 기하학적 기준을 충족하고 웨브를 따라 정형화된 구멍을 갖는 부재의 경우, 단면형상변형좌굴 강도는 4.13.3.1(3)에 따라 결정하고, 식 2.3.1.3-4, 2.3.1.3-6 및 2.3.1.3-7에서의 두께 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 다음과 같이 수정된 두께 <img src="../../assets/43e64fc1ca08a6b962b4561e0e408dacedde76c1e84b49e936dca413553cf3bb.gif" alt="KCSC image">로 대체한다.
 
@@ -7054,7 +7054,7 @@ $$
 
 여기서, $`S_f`$ : 최대 압축응력과 관련하여 산정된 총단면의 탄성단면계수
 
-<img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image"> : 최외측 압축단에서의 국부 좌굴응력
+$`F_{\sigma i}`$ : 최외측 압축단에서의 국부 좌굴응력
 
 $$
 = k\frac{\pi^2 E}{12(1-\mu^2)}\left(\frac{t}{w}\right)^2 \tag{4.13-30}
@@ -7086,25 +7086,25 @@ $$
 
 = <img src="../../assets/bc4fd71d34db52529b3eecfa220855cbf78e75cec5a52e18a54123b9c2cfcf78.gif" alt="KCSC image">      (4.13-33)
 
-여기서, $`L`$ : <img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image">와 <img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">의 최소값
+여기서, $`L`$ : $`L_{\sigma d}`$와 $`L_m`$의 최소값
 
 여기서, <img src="../../assets/13c11c46bc6e745d50452a7a28f17d5f62b165a4fda0ef81aadb6e0b088af8b0.gif" alt="KCSC image">
 
 (4.13-34)
 
-<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image"> : 단면형상변형좌굴을 구속하는 구속점 사이의 거리 (연속적으로 구속된 부재의 경우 <img src="../../assets/757ffbe06eefffb3c6676b9e86b10541a2ba0458c907f838b835f3db4dc1f848.gif" alt="KCSC image">)
+$`L_m`$ : 단면형상변형좌굴을 구속하는 구속점 사이의 거리 (연속적으로 구속된 부재의 경우 $`L_m=L_{crd}`$)
 
-$`M_1`$, $`M_2`$ : 보의 비지지구간(<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">)에서의 최대, 최소 모멘트이다. $`M_1/M_2`$ 는 모멘트가 역 곡률을 일으킬 때는 양수, 단일 곡률로 구부릴 때는 음수이다.
+$`M_1`$, $`M_2`$ : 보의 비지지구간($`L_m`$)에서의 최대, 최소 모멘트이다. $`M_1/M_2`$ 는 모멘트가 역 곡률을 일으킬 때는 양수, 단일 곡률로 구부릴 때는 음수이다.
 
-<img src="../../assets/fc0d1c43423c01367a95daabc913962c8e82da80bd362e00e327ce8ce366320a.gif" alt="KCSC image"> : 플랜지에 의해 플랜지/웨브 접속부로 제공되는 탄성회전강성으로 식 4.13-11에 의해 주어진다.
+$`k_{\phi f e}`$ : 플랜지에 의해 플랜지/웨브 접속부로 제공되는 탄성회전강성으로 식 4.13-11에 의해 주어진다.
 
-<img src="../../assets/6608bd48c78a3e27185fa20fb394ea3fa124ec3b91ffe2ca919bd54ece8d0193.gif" alt="KCSC image"> : 웨브에 의해 플랜지/웨브 접속부로 제공되는 탄성회전강성
+$`k_{\phi w e}`$ : 웨브에 의해 플랜지/웨브 접속부로 제공되는 탄성회전강성
 
-<img src="../../assets/7d18c9c2b0265527c86e29f632a6f29572d07447ca9be8277a28546ed1a6b028.gif" alt="KCSC image"> : 구속 요소(횡지지, 패널, 피복재)에 의해 부재의 플랜지/웨브 접합부에 제공되는 회전 강성(압축 플랜지가 구속되지 않으면 0)
+$`k_{\phi}`$ : 구속 요소(횡지지, 패널, 피복재)에 의해 부재의 플랜지/웨브 접합부에 제공되는 회전 강성(압축 플랜지가 구속되지 않으면 0)
 
-<img src="../../assets/25c5c87bff8ae295dad580f14a4c25c4914d2d64c1d0ae73d08edfea5f97fa4a.gif" alt="KCSC image"> : 플랜지/웨브 접합부에서 플랜지에 의해 요하는 기하학적 회전강성 식 4.13-13에 의해 주어진다.
+$`\tilde{k}_{\phi f e}`$ : 플랜지/웨브 접합부에서 플랜지에 의해 요하는 기하학적 회전강성 식 4.13-13에 의해 주어진다.
 
-<img src="../../assets/5bd34ff93b7064b245d06c8049d8e023259a1e1be00537bc5efc18a24be0d2f2.gif" alt="KCSC image"> : 플랜지/웨브접합부에서 웨브로부터 요구하는 기하학적 회전강성,
+$`\tilde{k}_{\phi w e}`$ : 플랜지/웨브접합부에서 웨브로부터 요구하는 기하학적 회전강성,
 
 =<img src="../../assets/bb502ffbf42bfaa7ec0c82941d558574e29d1d1d37064f4c99460474c3b8a9df.gif" alt="KCSC image">
 
@@ -7178,7 +7178,7 @@ $$
 
 $`L_h`$ : 구멍의 길이
 
-<img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image"> : 수치적이나 식 (4.13-34)를 사용함으로서 정의된 부재의 전단면에 대한 단면형상변형좌굴 반파장 길이
+$`L_{\sigma d}`$ : 수치적이나 식 (4.13-34)를 사용함으로서 정의된 부재의 전단면에 대한 단면형상변형좌굴 반파장 길이
 
 4.13.3.3(1)③의 기하학적 기준을 충족하고 웨브를 따라 패턴이 있는 구멍(들)을 갖는 부재의 경우에는 단면형상좌굴모멘트를 4.13.3.3(1)③에 따라 산정해야 한다. 식 (4.13-34) 및 식 (4.13-35)에서 제시된 두께 $`t_{\ddagger}`$는 다음과 같이 수정된 두께 $`t_{\tau}`$로 대체한다.
 
@@ -7228,12 +7228,12 @@ $`k_u`$ : 전단좌굴계수 4.5.2.3에 따라 계산되거나, 단일 웨브 �
 
 <img src="../../assets/4ae9529e385592eb989a61c3d675b68be142b51bb7bafbadbb4532b11e675a3e.gif" alt="KCSC image">
 
-$`L`$ : <img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image">과 <img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">의 최소값
+$`L`$ : $`L_{\sigma d}`$과 $`L_m`$의 최소값
 
 여기서, <img src="../../assets/8bb3102e6a181bd891e0b6dbedf80a45527e13a4005e955a18988240c7ed2612.gif" alt="KCSC image">
 
-<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image"> : 전단좌굴을 구속하는 구속점 사이의 거리
+$`L_m`$ : 전단좌굴을 구속하는 구속점 사이의 거리
 
 <img src="../../assets/26d400af9e6b47b3cf34bae64eeb5e232d181b184c336dc49d659efec414a2fd.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/fc0d1c43423c01367a95daabc913962c8e82da80bd362e00e327ce8ce366320a.gif" alt="KCSC image"> : 플랜지/웨브 교차부에서 플랜지에 의한 탄성회전강성
+여기서, $`k_{\phi f e}`$ : 플랜지/웨브 교차부에서 플랜지에 의한 탄성회전강성

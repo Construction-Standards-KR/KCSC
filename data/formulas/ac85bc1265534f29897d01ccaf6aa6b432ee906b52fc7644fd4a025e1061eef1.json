@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "=\\left(\\frac{\\pi}{L}\\right)^2\\left\\{A_f\\left[(x_{0f}-h_{xf})^2\\left(\\frac{I_{xyf}}{I_{yf}}\\right)^2-2y_{0f}(x_{0f}-h_{xf})\\left(\\frac{I_{xyf}}{I_{yf}}\\right)+h_{xf}^2+y_{0f}^2\\right]+I_{xf}+I_{yf}\\right\\}"
+}

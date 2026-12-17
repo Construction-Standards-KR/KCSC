@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta = \\left(2 \\sum_{i=1}^{n} \\gamma_i \\omega_i + 1\\right)^{\\frac{1}{4}}"
+}
