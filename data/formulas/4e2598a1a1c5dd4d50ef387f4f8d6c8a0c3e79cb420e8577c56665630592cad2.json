@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "GR = (860 \\times 10^{-6}) \\cdot (\\rho_b \\times D_s \\times A) \\cdot (\\frac{ESP_i - ESP_f}{100}) \\cdot CEC"
+}

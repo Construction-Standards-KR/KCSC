@@ -302,31 +302,31 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 #### 4.1.4 계단밭의 표준단면
 
-계단밭은 ① 재배작물과 재배관리, ② 토양보전, ③ 시공기계의 종류 등을 감안하여 결정하는데 &lt;그림 4.1-3&gt;은 계단밭의 표준단면이다. 등고선에 따라서 조성하는 계단밭(콘터테라스)에서는 원경사 <img src="../../assets/4b7641926c8ffd41d3fbd289db06e81053bfe3b2ddd3efd82d961ce55b220359.gif" alt="KCSC image">에 따라서 전면폭 <img src="../../assets/b6dfdb80e3cacb2b0b12023c4d2a7f458a2693b58a69575d2201e18461e7d6da.gif" alt="KCSC image">가 변화하는데 절토층 <img src="../../assets/cbd8724584b07ce97873e453c7a1f4125dae6a3ee3f8eadee3a71a08f84ba149.gif" alt="KCSC image">와 성토층 <img src="../../assets/5090406d54cfeb4ce1bbeaf1290301f9d73d3f5d131359a337e99d039f9d7667.gif" alt="KCSC image">가 같은 경우를 예로 계단밭의 제원을 계산한 결과는 &lt;표 4.1-2&gt;와 같다.
+계단밭은 ① 재배작물과 재배관리, ② 토양보전, ③ 시공기계의 종류 등을 감안하여 결정하는데 &lt;그림 4.1-3&gt;은 계단밭의 표준단면이다. 등고선에 따라서 조성하는 계단밭(콘터테라스)에서는 원경사 $`\theta`$에 따라서 전면폭 $`b`$가 변화하는데 절토층 $`C_s`$와 성토층 $`B_s`$가 같은 경우를 예로 계단밭의 제원을 계산한 결과는 &lt;표 4.1-2&gt;와 같다.
 
 <img src="../../assets/146bbfd80b0b0a15671cadf4caa998aea63b50a3a70437ef35b812402139e272.png" alt="KCSC image">
 
 &lt;그림 4.1-3&gt; 계단밭의 표준단면
 
-<img src="../../assets/b6dfdb80e3cacb2b0b12023c4d2a7f458a2693b58a69575d2201e18461e7d6da.gif" alt="KCSC image"> : 전면폭         <img src="../../assets/4a7b687a618be31adfe6aaa5fb60af90b3779c64fa47cac33c0ce5a571fe8f61.gif" alt="KCSC image"> : 전면경사도
+$`b`$ : 전면폭         $`a`$ : 전면경사도
 
-<img src="../../assets/d5882d3fa0961701633cf447607af3af4442768e1e675a35334d6736f62c7b7f.gif" alt="KCSC image"> : 계단폭               <img src="../../assets/4b7641926c8ffd41d3fbd289db06e81053bfe3b2ddd3efd82d961ce55b220359.gif" alt="KCSC image"> : 원경사도
+$`B`$ : 계단폭               $`\theta`$ : 원경사도
 
-<img src="../../assets/72f9ffb683f03ed1c57e68afcc9c830147fb8f53af32836dbe2f2736db799c99.gif" alt="KCSC image"> : 절토폭              <img src="../../assets/650512c7ad7d7a9f18ced8c0c5703a41426e268892cb42ffe57a55b81b5c34de.gif" alt="KCSC image"> : 절토사면 경사도
+$`B_1`$ : 절토폭              $`\beta`$ : 절토사면 경사도
 
-<img src="../../assets/c45ccedde0ca92619d0461cf1b26f51b3d2a8677637eff97af3ad6e0d85ce33f.gif" alt="KCSC image"> : 절토고              <img src="../../assets/1149c0c081a69ba18bca090035a9faeab711481909996b136f9fb96b42f93ac0.gif" alt="KCSC image"> : 성토사면 경사도
+$`h_1`$ : 절토고              $`\epsilon`$ : 성토사면 경사도
 
-<img src="../../assets/d5ac734a8fda1595041079eca8557ea42f89544b4d16f12228281ddadf5258f3.gif" alt="KCSC image"> : 성토고              <img src="../../assets/cbd8724584b07ce97873e453c7a1f4125dae6a3ee3f8eadee3a71a08f84ba149.gif" alt="KCSC image"> : 절토량
+$`h_2`$ : 성토고              $`C_s`$ : 절토량
 
-<img src="../../assets/e579fc41f5e1ea82a9f1aa2653af77272aeaa8a1e1e4c5a996e79702b09e3a1c.gif" alt="KCSC image"> : 계단고               <img src="../../assets/5090406d54cfeb4ce1bbeaf1290301f9d73d3f5d131359a337e99d039f9d7667.gif" alt="KCSC image"> : 성토량
+$`H`$ : 계단고               $`B_s`$ : 성토량
 
-<img src="../../assets/479fdcb4093e336689191d60c59a0ad5bb642c45a169f32e69d28ee87b701a41.gif" alt="KCSC image"> : 초생대폭              $`x`$ : 중심점에서 상단 비탈
+$`g`$ : 초생대폭              $`x`$ : 중심점에서 상단 비탈
 
-<img src="../../assets/a683a010a2adc24fd8b2bb39c389fae2423d0ffafb110efc849b5015bea40a1a.gif" alt="KCSC image"> : 절토사면 길이     끝까지의 거리
+$`S_1`$ : 절토사면 길이     끝까지의 거리
 
-<img src="../../assets/3f298eafd7c5b9b308c8e35488318fff2459dabc427bb1699b029c87ffe2268a.gif" alt="KCSC image"> : 성토사면 길이 <img src="../../assets/72f9ffb683f03ed1c57e68afcc9c830147fb8f53af32836dbe2f2736db799c99.gif" alt="KCSC image"> : 중심점에서 상단 비탈
+$`S_2`$ : 성토사면 길이 $`B_1`$ : 중심점에서 상단 비탈
 
-<img src="../../assets/60bbf4029f4d84f3f83999b7226cbcec9c9f1a6d4345a89ce409e5da129e467e.gif" alt="KCSC image"> : 경지폭            머리까지의 거리
+$`c`$ : 경지폭            머리까지의 거리
 
 <table><caption>&lt;표 4.1-2&gt; 원경사별 계단밭 단면 제원</caption><tbody><tr> <td> <code>\ominus^\circ</code> </td> <td> <code>x</code> </td> <td> <code>C_s = (B_g)</code> </td> <td> <code>B_j</code> </td> <td> <code>B - B_j</code> </td> <td> <code>\hbar_1</code> </td> <td> <code>\hbar_2</code> </td> <td> <code>S_1</code> </td> <td> <code>S_2</code> </td> <td> <code>H</code> </td></tr><tr> <td> 15.0 17.5 20.0 22.5 25.0 27.5 30.5 </td> <td> 0.515b 0.520b 0.526b 0.532b 0.538b 0.548b 0.559b </td> <td> 0.0347b2 0.0458b2 0.0586b2 0.0663b2 0.0907b2 0.1132b2 0.1416b2 </td> <td> 0.569b 0.590b 0.614b 0.642b 0.671b 0.711b 0.751b </td> <td> 0.604b 0.640b 0.681b 0.729b 0.790b 0.860b 0.952b </td> <td> 0.107b 0.141b 0.207b 0.219b 0.266b 0.325b 0.384b </td> <td> 0.119b 0.159b 0.207b 0.261b 0.328b 0.408b 0.511b </td> <td> 0.120b 0.158b 0.199b 0.145b 0.297b 0.363b 0.439b </td> <td> 0.168b 0.225b 0.293b 0.369b 0.464b 0.577b 0.723b </td> <td> 0.314b 0.388b 0.491b 0.568b 0.681b 0.823b 0.984b </td></tr><tr> <td colspan="10"> 주) <code>\alpha = 5^\circ, \beta = 63^\circ 26' (\tan\beta = 2), e = 45^\circ</code> </td></tr></tbody></table>
 
@@ -350,9 +350,9 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 #### 4.1.5 경토면의 조성 및 기울기
 
-(1) 경토면의 경사 기울기 (<img src="../../assets/4b7641926c8ffd41d3fbd289db06e81053bfe3b2ddd3efd82d961ce55b220359.gif" alt="KCSC image">)
+(1) 경토면의 경사 기울기 ($`\theta`$)
 
-토성과 작물에 따라 다르나 기울기<img src="../../assets/2ea7310277c47baeaa0fc9c1ddf41a4b79af6469925409856b07760f55d46870.gif" alt="KCSC image">가 클수록 안기장(ℓ)이 길어서 재배면적이 크고 추가 토양이 적으므로 조성비도 싸게 할 수 있다. 그러나 기울기가 크면 그만큼 침식방지 효과가 감소되며 기계시공이 곤란하므로 영농에 출력과 기계력을 이용할 수 있게끔 <img src="../../assets/4b7641926c8ffd41d3fbd289db06e81053bfe3b2ddd3efd82d961ce55b220359.gif" alt="KCSC image"> = 3~5˚ 로 하고 최대 8˚ 이하로 하는 것이 좋다. 일반적으로 경토면의 기울기는 6˚ 이하가 좋고 3~5˚가 가장 좋으며 수평으로 만들 필요는 없다. 반면 10˚ 이상이 되면 토양이나 비료가 유실되기 쉬우므로 계단밭은 사면경작과 크게 차이는 없다.
+토성과 작물에 따라 다르나 기울기<img src="../../assets/2ea7310277c47baeaa0fc9c1ddf41a4b79af6469925409856b07760f55d46870.gif" alt="KCSC image">가 클수록 안기장(ℓ)이 길어서 재배면적이 크고 추가 토양이 적으므로 조성비도 싸게 할 수 있다. 그러나 기울기가 크면 그만큼 침식방지 효과가 감소되며 기계시공이 곤란하므로 영농에 출력과 기계력을 이용할 수 있게끔 $`\theta`$ = 3~5˚ 로 하고 최대 8˚ 이하로 하는 것이 좋다. 일반적으로 경토면의 기울기는 6˚ 이하가 좋고 3~5˚가 가장 좋으며 수평으로 만들 필요는 없다. 반면 10˚ 이상이 되면 토양이나 비료가 유실되기 쉬우므로 계단밭은 사면경작과 크게 차이는 없다.
 
 (2) 계단비탈의 경사각 (<img src="../../assets/6a8700b0bad786d8e8b54c9c4cdf12fadcc895d1f594cf674668bba19fcef24a.gif" alt="KCSC image">)
 
@@ -360,7 +360,7 @@ KDS 67 45 20 (농업생산기반정비사업 계획설계기준 - 농지배수�
 
 <table><caption>&lt;표 4.1-4&gt; 원경사도 비탈기울기 계단폭에 대한 비탈면과 경작면폭   (경작면이 수평인 경우)</caption><tbody><tr> <td rowspan="3">   </td> <td colspan="2"> 비탈기울기 </td> <td colspan="4"> 50˚ </td> <td colspan="4"> 60˚ </td> <td colspan="4"> 70˚ </td></tr><tr> <td colspan="2">  계단폭 </td> <td colspan="2"> 27m </td> <td colspan="2"> 36m </td> <td colspan="2"> 27m </td> <td colspan="2"> 36m </td> <td colspan="2"> 27m </td> <td colspan="2"> 36m </td></tr><tr> <td> 항 목 </td> <td>   </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td> <td rowspan="2"> 비탈 면폭 </td> <td rowspan="2"> 경작면폭 </td></tr><tr> <td colspan="2"> 원경사도(˚) </td> <td>   </td></tr><tr> <td colspan="3"> 12 14 16 18 20 22 24 26 28 30 </td> <td> 7.5m 8.7 10.2 11.4 12.9 13.1 15.6 17.1 18.6 20.4 </td> <td> 22.2m 21.3 20.4 19.5 28.9 18.0 16.8 15.9 15.0 13.8 </td> <td> 9.9m 11.7 13.5 15.3 17.1 18.9 21.0 22.8 24.9 27.0 </td> <td> 29.7m 28.5 27.3 26.1 24.9 23.7 22.5 21.3 19.8 18.6 </td> <td> 6.6m 7.8 9.0 10.2 11.4 12.6 13.8 15.3 16.5 18.0 </td> <td> 23.7m 23.1 22.5 21.9 21.3 20.7 20.1 19.5 18.6 18.0 </td> <td> 8.7m 10.5 12.0 13.5 15.0 16.8 18.6 20.4 22.2 24.0 </td> <td> 31.5m 30.9 30.0 29.4 28.5 27.6 26.7 25.8 24.9 24.0 </td> <td> 6.0m 7.2 8.4 9.3 10.5 11.7 12.9 14.1 15.3 16.5 </td> <td> 24.9m 24.6 24.3 23.7 23.4 23.1 22.5 22.2 21.9 21.3 </td> <td> 8.1m 9.6 11.1 12.6 14.1 15.6 17.1 18.6 20.4 22.2 </td> <td> 33.3m 32.7 32.4 31.8 31.2 30.6 30.3 29.7 29.1 28.5 </td></tr></tbody></table>
 
-비탈면에 잔디를 심는 대신 다년생 목초나 사료, 비료목을 심도록 하면 <img src="../../assets/650512c7ad7d7a9f18ced8c0c5703a41426e268892cb42ffe57a55b81b5c34de.gif" alt="KCSC image">를 무리하게 만들지 않아도 좋다. 비탈 기울기의 한계는 &lt;표 4.1-5&gt;와 같이 절토면은 60~65˚, 성토면은 50~55˚로 하고, 목초비탈면이면 35~45˚, 석축은 75˚로 하는 것이 일반적인 한계이다.
+비탈면에 잔디를 심는 대신 다년생 목초나 사료, 비료목을 심도록 하면 $`\beta`$를 무리하게 만들지 않아도 좋다. 비탈 기울기의 한계는 &lt;표 4.1-5&gt;와 같이 절토면은 60~65˚, 성토면은 50~55˚로 하고, 목초비탈면이면 35~45˚, 석축은 75˚로 하는 것이 일반적인 한계이다.
 
 <table><caption>&lt;표 4.1-5&gt; 계단밭의 비탈 기울기</caption><tbody><tr> <td> 경사도(˚) </td> <td> 수직거리 </td> <td> 수평거리 </td> <td> 기   울   기 </td></tr><tr> <td> 75 70 65 60 55 50 45 40 34 </td> <td> 1 〃 〃 〃 〃 〃 〃 〃 〃 </td> <td> 0.27 0.36 0.47 0.58 0.70 0.84 1.00 1.40 1.50 </td> <td>   1 / 0.27   석축   1 / 0.36    〃   1 / 0.47   절취면   1 / 0.58    〃   1 / 0.70   성토면   1 / 0.84    〃   1 / 1.00   목초성토면   1 / 1.40     〃   1 / 1.50     〃 </td></tr></tbody></table>
 
