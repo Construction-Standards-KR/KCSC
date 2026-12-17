@@ -174,7 +174,7 @@ captured_blocks_sha256: "7745d51198162745d27b721e255dac522f5a369b5e25d2bfad4e805
 
 한 겹 이상의 펠트를 사용하여 라이너 두께를 결정할 때, 완성된 CIPP가 튜브 이음부에서 국부적으로 두꺼워지는 것을 방지하도록 하여야 한다. 또한 통수능력을 고려한 최대 허용 두께는 설계자가 제시하는 조건을 준수한다.
 
-<img src="../../assets/8321277edad443cf130c875269dec726b0d652ac04ffc1758185abc80018a513.gif" alt="KCSC image">
+$`t = \frac{D_o}{[\frac{2KE_LC}{PN(1-\nu^2)}]^{\frac{1}{3}} + 1}`$
 
 <table><tbody><tr> <td> 여기서, </td> <td> <code>P</code> </td> <td> = </td> <td>  지하수 수압 (kg/cm2) </td></tr><tr> <td>   </td> <td> <code>K</code>   </td> <td> =   </td> <td>  지지향상계수  (기존 관에 대한 전체지지 경우의 최소값 7.0) </td></tr><tr> <td>   </td> <td> <code>E_{L}</code> </td> <td> = </td> <td>  라이너의 장기 휨 탄성계수 (kg/cm2) </td></tr><tr> <td>   </td> <td> <code>v</code> </td> <td> = </td> <td>  포아송 비 (평균 0.3) </td></tr><tr> <td>   </td> <td> SDR </td> <td> = </td> <td>  라이너의 표준 치수비(D/t) </td></tr><tr> <td>   </td> <td> D </td> <td> = </td> <td>  기존관의 직경 (외경, mm) </td></tr><tr> <td>   </td> <td> t </td> <td> = </td> <td>  라이너 두께 (mm) </td></tr><tr> <td>   </td> <td> <code>C</code> </td> <td> = </td> <td>  형상 감소계수 =<code>[(1 - \frac{q}{100}) / (1 + \frac{q}{100})^2]^3</code> </td></tr><tr> <td>   </td> <td> <code>N</code> </td> <td> = </td> <td>  안전계수 </td></tr></tbody></table>
 
