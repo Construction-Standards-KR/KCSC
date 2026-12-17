@@ -2013,7 +2013,7 @@ $$
 
 여기서 $`\hat{\phi}`$ = 3.1.5에서 규정된 저항계수.
 
-<img src="../../assets/722d26b22a79615c24cd23952e745c0dfe9b526cde89590f2cfb32ce60e3251e.gif" alt="KCSC image"> = <img src="../../assets/8bd7583d4c5c6da1b55b53b96e3f300f6a69b27ff48b2494bcba6eec3c915246.gif" alt="KCSC image"> = 공칭지지력(MPa).
+<img src="../../assets/722d26b22a79615c24cd23952e745c0dfe9b526cde89590f2cfb32ce60e3251e.gif" alt="KCSC image"> = $`Q_{uit}`$ = 공칭지지력(MPa).
 
 기초가 편심하중을 받을 때에는 지지력에 관련된 모든 공식, 표 및 그림에 표기된 $`L`$과 $`B`$ 대신 3.2.3.1(5)에 규정된 <img src="../../assets/9573d7330a01674a0c64b2fbeafab187a872d5e961badb76716e3ce583162946.gif" alt="KCSC image">과 <img src="../../assets/669cd75a24cd4e97f198d5882453e67cc979326d9f9cf8dd8e2497a102b64911.gif" alt="KCSC image">을 사용해야 한다.
 

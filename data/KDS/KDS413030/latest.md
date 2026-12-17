@@ -1716,7 +1716,7 @@ $`F_y`$ : 공칭항복강도
 
 <img src="../../assets/cb7c55cba82ac692ba55d4cd326e24c55fffd74cc63a1ad63d2ab62bb9cdd2a6.gif" alt="KCSC image">: 단면두께
 
-<img src="../../assets/cf3c8c608b278c220af5575eea9990780728f1417f77fffc6981e89b7d9dcf94.gif" alt="KCSC image">: 탄성계수
+$`E`$: 탄성계수
 
 <img src="../../assets/e1bc3d403ce03b7f6b72b7b2c8b96aa9c8cb38de5170e4d0c4bb5495eab3be1d.gif" alt="KCSC image">: 3.2.3에서 정의된 최소 항복강도, $`\le`$550MPa
 
