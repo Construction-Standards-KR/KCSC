@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_t = \\begin{cases} 0.6 F_y : \\text{총단면적에 대한 검토} & (4.3-1) \\\\ 0.5 F_u : \\text{유효단면적에 대한 검토} & (4.3-2) \\end{cases}"
+}
