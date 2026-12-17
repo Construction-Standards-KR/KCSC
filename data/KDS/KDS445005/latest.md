@@ -108,7 +108,7 @@ $$
 
 여기서, E : 탄성계수(MPa)
 
-θ : 체적응력(=<img src="../../assets/73b68e58c4715ce8cd1b9b6a5c52089b5dcc6f1c696bef6842ec04a9d0960b60.gif" alt="KCSC image">)(kPa)
+θ : 체적응력(=$`\sigma_1 + \sigma_2 + \sigma_3`$)(kPa)
 
 k1,k2 : 구성모델의 모델계수
 
@@ -166,11 +166,11 @@ $$
 \epsilon_p = \epsilon_r K_{\mathrm{Rut}} 10^D N^A T^B V_a^C \tag{4.1-7}
 $$
 
-여기서, <img src="../../assets/a93fce5905a172ec96e212edb8a84b3edbcdaab23553ecc73dcfe6652225aef9.gif" alt="KCSC image">      : 탄성변형률   KRut    : 깊이조정 함수
+여기서, $`\epsilon_r`$      : 탄성변형률   KRut    : 깊이조정 함수
 
-$`N`$      : 교통량       <img src="../../assets/fe5ed0df62948498ead0ad2124362206e3265cee321202ebce62fc6b31868c1d.gif" alt="KCSC image">      : 온도(℃)
+$`N`$      : 교통량       $`\bar{T}`$      : 온도(℃)
 
-<img src="../../assets/e9948a21718bfb31c6249fc5f27a244b35c8975f84bcc7894a8a6ebbfd04a431.gif" alt="KCSC image">     : 공극률(%)   A, B, C, D : 모형계수
+$`\bar{V}_s`$     : 공극률(%)   A, B, C, D : 모형계수
 
 (4) 다음은 아스팔트 콘크리트 포장층의 총균열 모형을 나타내고 있다.
 

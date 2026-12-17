@@ -176,15 +176,15 @@ captured_blocks_sha256: "d40ddd3630415e317230393a4b7155afe45a654e2bbd462f0c0ce9c
 
 (1) 설치 시 신축이음의 유간($`\Delta l_{set}`$) 계산은 다음 식을 따른다.
 
-<img src="../../assets/fb9082ad7f43e77e65c102d80acb9f76bb76bd3b401138becf91fcd9d782f7eb.gif" alt="KCSC image">
+$`\Delta l_{set} = \alpha \cdot (T_{max} - T_{set}) \cdot L + \text{여유량} \quad (3.3-1)`$
 
-여기서, <img src="../../assets/aa6ebb1b5e1477b09ab383647b34459b4c6ea641f4dcd0dead3495628928bf6f.gif" alt="KCSC image">   =  설치 시 유간(mm)
+여기서, $`\Delta l_{set}`$   =  설치 시 유간(mm)
 
 $`\alpha`$      =  선팽창계수
 
-<img src="../../assets/5331566edc1c1fc2e6409feecbdef182457425d11f56eaea9cbb531d7936f43d.gif" alt="KCSC image">   =  최고온도(℃)
+$`T_{max}`$   =  최고온도(℃)
 
-<img src="../../assets/be0887ab22f8b08ff6899bce959b39e0b45b3734f9ccba60497d3444042e7bf6.gif" alt="KCSC image">    =  설치 시 온도(℃)
+$`T_{set}`$    =  설치 시 온도(℃)
 
 $`L`$      = 신축길이(m)
 
@@ -194,11 +194,11 @@ $`L`$      = 신축길이(m)
 
 <img src="../../assets/a0c7362c8c2f0f030408c9d738aea8e6b8d87559116320fb8f8333c53a6dfa6c.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/c5e43f333f2f73dab5aa13ebb4f2c9a6933c422428468997b6fb7f0905f69dd7.gif" alt="KCSC image"> = 제품의 유간 조정량(mm)
+여기서, $`\Delta l_{cal}`$ = 제품의 유간 조정량(mm)
 
-<img src="../../assets/aa6ebb1b5e1477b09ab383647b34459b4c6ea641f4dcd0dead3495628928bf6f.gif" alt="KCSC image"> = 설치 시 유간(mm)
+$`\Delta l_{set}`$ = 설치 시 유간(mm)
 
-<img src="../../assets/57e5809f5552c61278deb5f4f916004110a13957eb66af2221cc18cd71ff52e2.gif" alt="KCSC image">  = 반입 시 제품의 유간(mm)
+$`\Delta l_m`$  = 반입 시 제품의 유간(mm)
 
 ### 3.4 현장이음
 

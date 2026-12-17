@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "A = 2.2233 + 0.0099(D_f - D_{eff})^2 - 0.1534(D_f - D_{eff})"
+}

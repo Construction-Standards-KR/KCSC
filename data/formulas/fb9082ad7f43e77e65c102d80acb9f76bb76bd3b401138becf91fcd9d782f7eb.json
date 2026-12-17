@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta l_{set} = \\alpha \\cdot (T_{max} - T_{set}) \\cdot L + \\text{여유량} \\quad (3.3-1)"
+}

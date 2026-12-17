@@ -220,9 +220,9 @@ $$
 d_1 = v \cdot t = \frac{V}{3-6} \cdot t \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/6ff81a72ec49f04e53b2e9c55f01c58cdfd02956f80ac5a208eb45d5fae15aa4.gif" alt="KCSC image">      : 반응시간 동안의 주행거리
+여기서, $`d_1`$      : 반응시간 동안의 주행거리
 
-<img src="../../assets/5d037834030c0f2701736d9ec858994cbbd48e33ae3df504d8e3ec044adbae81.gif" alt="KCSC image">      : 주행속도(m/sec)
+$`v`$      : 주행속도(m/sec)
 
 <img src="../../assets/1cc9c78050fdc0dd6fc89b42d0b01d0e2b5504679201e6623b39c0d91b8bce4d.gif" alt="KCSC image">      : 주행속도(km/h)
 
@@ -242,7 +242,7 @@ $$
 
 $`f`$      : 노면과 타이어 간의 종방향미끄럼마찰계수
 
-<img src="../../assets/5d037834030c0f2701736d9ec858994cbbd48e33ae3df504d8e3ec044adbae81.gif" alt="KCSC image">      : 주행속도(m/sec)
+$`v`$      : 주행속도(m/sec)
 
 <img src="../../assets/1cc9c78050fdc0dd6fc89b42d0b01d0e2b5504679201e6623b39c0d91b8bce4d.gif" alt="KCSC image">      : 주행속도(km/h)
 

@@ -480,7 +480,7 @@ $$
 
 여기서, <img src="../../assets/8f2687d1c960e3e8b03bbc4587493ee600403488fb6714460a7cbfb00015a4a5.gif" alt="KCSC image">, <img src="../../assets/ff0efe12e36d0fd5dee694a04e65963938214c055b5732300a131427939be80c.gif" alt="KCSC image">: 각 유리판의 단면2차모멘트
 
-<img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f209baa0a9b7b2059c06f0bf1a0.gif" alt="KCSC image">, <img src="../../assets/9d9679cdb7d2fbaf279f9f29eb891c3211c505115e907864cef54deca872e0f6.gif" alt="KCSC image">: 각 유리판의 두께
+$`\dot{t}_1`$, $`\dot{t}_2`$: 각 유리판의 두께
 
 <img src="../../assets/0168721aa9a9750cdc06e0fb6443906ed3a5b2cd35b35732835ef8e77aae7af8.gif" alt="KCSC image">, <img src="../../assets/c0d9b1d739ebf8be4cdaf2c3c5e11ac7855b82147d17c6a9c3831870b7001cb7.gif" alt="KCSC image">: 전단면의 도심으로부터 각 유리판의 도심까지의 거리
 
