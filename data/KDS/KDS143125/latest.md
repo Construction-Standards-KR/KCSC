@@ -1028,7 +1028,7 @@ $$
 
 (3) $`5t_p + N \ge B`$ 인 경우, 강관의 설계강도는 4개의 벽체가 부담하는 값으로 한다.
 
-(4) <img src="../../assets/1f9764363ca65ab012fe6907417a58ba6b59fd78d16765ac8021cd4b7f927cfa.gif" alt="KCSC image"> 인 경우, 강관의 설계강도는 하중이 분포하는 2개의 벽체가 부담하는 값으로 한다.
+(4) $`5t_p + N < B`$ 인 경우, 강관의 설계강도는 하중이 분포하는 2개의 벽체가 부담하는 값으로 한다.
 
 <table><tbody><tr> <td colspan="2"> 표 4.2-1 각형강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td> 접합형태 </td> <td> 연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> <img src="../../assets/b6a49b9cecf6cde592041a810577e0457dca4b71e1b4dd7cab459aed8241f1e4.gif" alt="KCSC image"> </td> <td> <code>\beta \le 0.85</code>    기본: 주강관의 소성화 </td></tr><tr> <td> <code>R_n = \frac{F_y t^2}{1 - \frac{t_p}{B}} \left( \frac{2N}{B} + 4 \sqrt{1 - \frac{t_p}{B}} Q_f \right)</code> </td></tr><tr> <td rowspan="6"> <img src="../../assets/bb0d4237f2658021924619a41ec581de0f6ca53fbe21b97a5f4429505ab4d739.gif" alt="KCSC image"> </td> <td> <code>\beta \approx 1.0</code>   기본: 강관의 측벽강도 </td></tr><tr> <td> 인장과 압축: <code>R_n = 2 F_y t [5k + N]</code> T형 접합의 압축 : <code>R_n = 1.6 t^2 \left[ 1 + \frac{3N}{H - 3t} \right] \sqrt{E F_y} Q_f</code> X형 접합의 압축: <code>R_n = \frac{48 t^3}{H - 3t} \sqrt{E F_y} Q_f</code> </td></tr><tr> <td> <code>0.85 \le \beta \le 1 - 2t/B</code>   기본: 뚫림전단 파괴 </td></tr><tr> <td> <code>R_n = 0.6 F_y t [2t_p + 2B_{ep}]</code> </td></tr><tr> <td> 모든 <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image"> 기본: 비균일 하중분포 </td></tr><tr> <td> <code>R_n = \frac{10}{B/t} F_y t B_p \le F_{yp} t_p B_p</code> </td></tr><tr> <td colspan="2"> 수식과 사용범위 </td></tr><tr> <td colspan="2"> <code>\frac{B}{t} \le 35</code> : 횡방향 판의 경우   <code>\le 40</code> : 종방향 판의 경우 <code>0.25 &lt; \frac{B_p}{B} \le 1.0</code> : 횡방향 판의 경우 <code>B_{ep} : \frac{10B_p}{B/t} \le B_p</code> <code>k</code>  : 강관의 모서리 외부반경 <code>\ge 1.5t</code> <code>Q_f :</code> 1.0 (주관이 인장을 받는 횡방향 판 접합) <code>Q_f : 1.3 - 0.4 \frac{U}{\beta} \le 1.0</code> (주관이 압축을 받는 횡방향 판 접합) <code>Q_f : \sqrt{1 - U^2}</code> (종방향 판의 경우) </td></tr></tbody></table>
 
@@ -1038,11 +1038,11 @@ $$
 
 (1) 강관구조의 트러스접합은 하나 이상의 지강관으로 구성되고 연결부(접합부)를 통과하는 연속적인  주강관에 직접 용접된 연결부(접합부)로 정의하며 다음과 같이 분류한다.
 
-① 지강관의 뚫림하중(<img src="../../assets/f38e00c9ffe0bc8be283dc9f23fa823bf7b75c7ccb41033977d05e4ac2922304.gif" alt="KCSC image">)이 주강관의 보 전단력과 평형을 이루며, 그 접합을 지강관이 주강관과 수직이면 T형 접합으로 분류하고, 다르면 Y형 접합으로 분류한다.
+① 지강관의 뚫림하중($`P_r \sin\theta`$)이 주강관의 보 전단력과 평형을 이루며, 그 접합을 지강관이 주강관과 수직이면 T형 접합으로 분류하고, 다르면 Y형 접합으로 분류한다.
 
-② 지강관의 뚫림하중(<img src="../../assets/f38e00c9ffe0bc8be283dc9f23fa823bf7b75c7ccb41033977d05e4ac2922304.gif" alt="KCSC image">)이 연결부(접합부)의 같은 평면 상에서 다른 지강관의 하중과(20% 이내로) 평형을 이룬다면, 그 접합을 K형 접합으로 분류한다. 힘의 평형을 이루는 주요 지강관들 사이에 적절한 간격이 있어야 한다. N형 접합은 K형 접합의 한 형태로 고려할 수 있다. 하나의 지강관이 주강관에 수직인 K형 접합을 N형 접합으로 부른다.
+② 지강관의 뚫림하중($`P_r \sin\theta`$)이 연결부(접합부)의 같은 평면 상에서 다른 지강관의 하중과(20% 이내로) 평형을 이룬다면, 그 접합을 K형 접합으로 분류한다. 힘의 평형을 이루는 주요 지강관들 사이에 적절한 간격이 있어야 한다. N형 접합은 K형 접합의 한 형태로 고려할 수 있다. 하나의 지강관이 주강관에 수직인 K형 접합을 N형 접합으로 부른다.
 
-③ 뚫림하중(<img src="../../assets/f38e00c9ffe0bc8be283dc9f23fa823bf7b75c7ccb41033977d05e4ac2922304.gif" alt="KCSC image">)이 주강관을 관통하고 반대편 지강관에 의해 평형을 이룰 때, 그 접합을 X형 접합으로 분류한다.
+③ 뚫림하중($`P_r \sin\theta`$)이 주강관을 관통하고 반대편 지강관에 의해 평형을 이룰 때, 그 접합을 X형 접합으로 분류한다.
 
 ④ 연결부(접합부)가 2개 이상의 주요 지강관을 가지고 있거나 한 평면 이상의 평면에서 지강관을 갖는 경우, 그 접합은 일반이음 또는 다평면 이음으로 분류한다.
 
@@ -1056,7 +1056,7 @@ $$
 
 ① 주강관이 인장인 경우
 
-<img src="../../assets/cc9c2fbc5a17eee5f05e048e6f733627f612b632ab280b1160f4ebaf4daf9ef0.gif" alt="KCSC image">
+$`Q_f = 1.0`$
 
 ②주강관이 압축인 경우
 
@@ -1064,7 +1064,7 @@ $$
 Q_f = 1.0 - 0.3 U(1 + U) \tag{4.2-13}
 $$
 
-여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image"> ; 유용성비       (4.2-14)
+여기서, $`U = |P_u / A_g F_c + M_u / S F_c|`$ ; 유용성비       (4.2-14)
 
 $`P_u`$ : 주강관의 소요압축강도(N); K-이음에서 $`P_u`$은 더 작은 압축응력을 갖는 이음부분에서 결정한다.(작은 $`U`$값)
 
@@ -1076,35 +1076,35 @@ $`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
-<img src="../../assets/67d7bf76045a1ac1c850b77f64b92bc1906955fd0d1fc2bac9cfc0bb8cef2163.gif" alt="KCSC image"> (MPa)
+$`F_c = F_y`$ (MPa)
 
 ###### 4.2.2.1.1 적용한계
 
 접합 형상이 다음의 적용한계 내에 있을 때만 이 규정을 적용할 수 있다.
 
-(1) 연결부(접합부) 편심: K형 접합에 대하여,  <img src="../../assets/474a4f62f9a70a3b752aca5947222c2ff60371eec3ce95bbac5fe2bcd0c06e46.gif" alt="KCSC image">, 여기서 $`D`$는 바깥지름, $`e`$는 지강관에서 떨어진 거리로서 양의 수를 나타낸다.
+(1) 연결부(접합부) 편심: K형 접합에 대하여,  $`-0.55 D \le e \le 0.25 D`$, 여기서 $`D`$는 바깥지름, $`e`$는 지강관에서 떨어진 거리로서 양의 수를 나타낸다.
 
-(2) 지강관 각도: <img src="../../assets/53e3b36d9006d29a4f5a76db6b01b70ee89ddfa789688693f166730720095cfb.gif" alt="KCSC image">
+(2) 지강관 각도: $`\theta \ge 30^\circ`$
 
 (3) 주강관벽 세장비: 벽지름 두께비로 T, Y, K-형 이음에서 50이하; X형 접합에서 40 이하
 
 (4) 인장 지강관벽의 세장비: 벽지름 두께비로 50 이하
 
-(5) 압축 지강관벽의 세장비: 벽지름 두께비로 <img src="../../assets/b1abaaae4705ba65ee18cf2ec03b795191615fdc5d81ca707866d76220b91352.gif" alt="KCSC image"> 이하
+(5) 압축 지강관벽의 세장비: 벽지름 두께비로 $`0.05 E / F_y`$ 이하
 
-(6) 폭비: T, Y, X, 겹침 K형 접합은, <img src="../../assets/ff9dbe467984fd9aaf204165584a155d03265a2733ca0db71f9689dcdd9b36ec.gif" alt="KCSC image">이고, 간격 K형 접합은 <img src="../../assets/2f3f4d4954bd5bcf0478667be5cd76ea63085fc570109b7bfdfe2002043c0c56.gif" alt="KCSC image"> <img src="../../assets/d892b789a856067d7987a3fa38559140d7e3ec0846eb63ae7910e8720aa65a07.gif" alt="KCSC image">
+(6) 폭비: T, Y, X, 겹침 K형 접합은, $`0.2 < D_b / D \le 1.0`$이고, 간격 K형 접합은 $`0.4 \le`$ $`D_b / D \le 1.0`$
 
 (7) 간격 K접합인 경우: $`g`$는 지강관 벽두께 총합 이상
 
-(8) 겹침 K접합인 경우: <img src="../../assets/d3d54b8ad74aef9f17124ada070c4d55ff55d5142b792c2b9d36f0ac44a9d9e6.gif" alt="KCSC image">
+(8) 겹침 K접합인 경우: $`25\% \le O_v \le 100\%`$
 
-여기서, <img src="../../assets/0d4cf55c6b9b53f1459d479f5d13cb288d67a1ee1fd222a3e145be0b6866a997.gif" alt="KCSC image">; $`p`$는 주강관에 대한 겹치는 지강관의 투영길이; $`q`$는 (주강관의 접촉면에서 측정한 겹친 길이) 겹침접합의 경우 더 큰 지강관(또는 직경이 같다면 더 두꺼운 지강관)이 주강관에 직접 연결되는 ‘관통부재’이다.
+여기서, $`O_v = (q/p) \times 100\%`$; $`p`$는 주강관에 대한 겹치는 지강관의 투영길이; $`q`$는 (주강관의 접촉면에서 측정한 겹친 길이) 겹침접합의 경우 더 큰 지강관(또는 직경이 같다면 더 두꺼운 지강관)이 주강관에 직접 연결되는 ‘관통부재’이다.
 
 (9) 겹침접합의 지강관 두께비: 겹치는 지강관의 두께는 겹쳐지는 지강관 두께 이하로 한다.
 
-(10) 강도: 주강관과 지강관에 대하여 <img src="../../assets/20ac4f5cd74e47a5452d8add265b9fb0032f3da0baa1ef849b40eaed7edc662e.gif" alt="KCSC image">
+(10) 강도: 주강관과 지강관에 대하여 $`F_y \le 360\text{ MPa}`$
 
-(11) 연성: <img src="../../assets/e1679b234f22ebbe9eed62a9962fdbef4b2e046714c119fb590708e3ac955b82.gif" alt="KCSC image">
+(11) 연성: $`F_y/F_u \le 0.8`$
 
 ###### 4.2.2.1.2  T, Y, X형 접합의 압축력을 받는 지강관
 
@@ -1116,13 +1116,13 @@ $$
 P_n \sin\theta = F_y t^2 \left[3.1 + 15.6\beta^2\right]\gamma^{0.2}Q_f \tag{4.2-15}
 $$
 
-(2) 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image">)
+(2) 전단항복(뚫림)의 한계상태($`\phi = 0.95`$)
 
 $$
 P_n = 0.6 F_y t pi D_b [(1 + sin	heta)/2 sin^2	heta] \tag{4.2-16}
 $$
 
-<img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 일 때, 이 한계상태는 검토할 필요가 없다.
+$`\beta > (1 - 1/\gamma)`$ 일 때, 이 한계상태는 검토할 필요가 없다.
 
 (3) X형 이음에서 주강관 소성화의 한계상태($`\phi = 0.90`$ )
 
@@ -1156,7 +1156,7 @@ $$
 P_n \sin\theta = (P_n \sin\theta)_{\text{압축기준}} \tag{4.2-20}
 $$
 
-(2) 간격 K형 접합에서 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+(2) 간격 K형 접합에서 전단항복(뚫림)의 한계상태($`\phi = 0.95`$ )
 
 $$
 P_n = 0.6 F_y t pi D_b [(1 + sin	heta)/2 sin^2	heta] \tag{4.2-21}
@@ -1168,7 +1168,7 @@ $$
 
 ① 주강관이 인장인 경우
 
-<img src="../../assets/9d3d6aea7d681b3607b45a69404f164bd494bdc65584ca42fee9563577436285.gif" alt="KCSC image">
+$`Q_i = 1`$
 
 ② T, Y, X형 접합에서 주강관이 압축인 경우
 
@@ -1182,7 +1182,7 @@ $$
 Q_f = 1.3 - 0.4 U / \beta_{eff} \le 1 \tag{4.2-23}
 $$
 
-여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비                       (4.2-24)
+여기서, $`U = |P_u / A_g F_c + M_u / S F_c|`$; 유용성비                       (4.2-24)
 
 $`P_u`$ : 주강관의 소요축강도($`N`$); 간격 K형 접합에서 $`P_u`$는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
 
@@ -1194,37 +1194,37 @@ $`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
-<img src="../../assets/67d7bf76045a1ac1c850b77f64b92bc1906955fd0d1fc2bac9cfc0bb8cef2163.gif" alt="KCSC image"> (MPa)
+$`F_c = F_y`$ (MPa)
 
 ###### 4.2.2.2.1 적용한계
 
 접합형상이 다음 한계 내에 있을 때에만 이 규정을 적용할 수 있다.
 
-(1) 연결부(접합부) 편심 : K형 접합에 대하여, <img src="../../assets/b90d53290d9fd015695704febddd64efd5b23f38438c42d1a841b300f7e5073f.gif" alt="KCSC image">. 여기서, $`H`$는 주강관의 높이, $`e`$는 지강관에서 떨어진 거리로 양의 수이다.
+(1) 연결부(접합부) 편심 : K형 접합에 대하여, $`-0.55H \le e \le 0.25H`$. 여기서, $`H`$는 주강관의 높이, $`e`$는 지강관에서 떨어진 거리로 양의 수이다.
 
-(2) 지강관 각도 : <img src="../../assets/53e3b36d9006d29a4f5a76db6b01b70ee89ddfa789688693f166730720095cfb.gif" alt="KCSC image">
+(2) 지강관 각도 : $`\theta \ge 30^\circ`$
 
 (3) 주강관벽 세장비 : 벽의 폭두께비로 간격 K, T, Y, X형 접합에서 35 이하; 겹침 K형 접합에서 30 이하
 
 (4) 인장 지강관벽 세장비 : 벽의 폭두께비로 35 이하
 
-(5) 압축 지강관벽 세장비 : 벽의 폭두께비로 <img src="../../assets/50ec5e7f6fd29587a8517cfb43d62dec3e8da7d385e19bbc532af8606d6d936b.gif" alt="KCSC image"> 이하이며 간격 K형 접합과 T, Y, X형 접합에서 35 이하; 겹침 K형 접합에서 <img src="../../assets/06a8b7a70c715243513134b3727ce8de0ac76edaf566fe2c55f2089c7f42a10c.gif" alt="KCSC image"> 이하
+(5) 압축 지강관벽 세장비 : 벽의 폭두께비로 $`1.25(E/F_{yb})^{0.5}`$ 이하이며 간격 K형 접합과 T, Y, X형 접합에서 35 이하; 겹침 K형 접합에서 $`1.1(E/F_{yb})^{0.5}`$ 이하
 
 (6) 폭비 : 주강관의 벽폭에 대한 지강관의 벽폭의 비로 T, Y, X와 겹침 K형 접합에서 0.25 이상; 간격 K형 접합에서 0.35 이상
 
-(7) 형상비 : 0.5<img src="../../assets/e8c9556d0902350138f29f954baa8b20ea3288bab252700aa6575c5c75542262.gif" alt="KCSC image">높이와 폭의 비<img src="../../assets/e8c9556d0902350138f29f954baa8b20ea3288bab252700aa6575c5c75542262.gif" alt="KCSC image">2.0
+(7) 형상비 : 0.5$`\le`$높이와 폭의 비$`\le`$2.0
 
-(8) 겹침접합 : <img src="../../assets/d3d54b8ad74aef9f17124ada070c4d55ff55d5142b792c2b9d36f0ac44a9d9e6.gif" alt="KCSC image">
+(8) 겹침접합 : $`25\% \le O_v \le 100\%`$
 
-여기서, <img src="../../assets/0d4cf55c6b9b53f1459d479f5d13cb288d67a1ee1fd222a3e145be0b6866a997.gif" alt="KCSC image">.  $`p`$는 주강관에 대한 겹쳐지는 지강관의 투영길이; 주강관의 접촉면에서 측정한 겹친길이다. 겹침접합에서 더 큰 지강관(또는 폭이 같다면 두께가 더 큰)이 주강관에 연결되는 “관통부재”이다.
+여기서, $`O_v = (q/p) \times 100\%`$.  $`p`$는 주강관에 대한 겹쳐지는 지강관의 투영길이; 주강관의 접촉면에서 측정한 겹친길이다. 겹침접합에서 더 큰 지강관(또는 폭이 같다면 두께가 더 큰)이 주강관에 연결되는 “관통부재”이다.
 
 (9) 겹침 K접합에서 지강관의 폭비 : 겹쳐진 지강관의 폭에 대한 겹치는 지강관의 폭비로 0.75 이상
 
 (10) 겹침 K접합에서 지강관 두께비 : 겹치는 지강관의 두께는 겹쳐지는 지강관의 두께 이하로 한다.
 
-(11) 강도 : 주강관과 지강관에 대하여 <img src="../../assets/20ac4f5cd74e47a5452d8add265b9fb0032f3da0baa1ef849b40eaed7edc662e.gif" alt="KCSC image">
+(11) 강도 : 주강관과 지강관에 대하여 $`F_y \le 360\text{ MPa}`$
 
-(12) 연성 : <img src="../../assets/e1679b234f22ebbe9eed62a9962fdbef4b2e046714c119fb590708e3ac955b82.gif" alt="KCSC image">
+(12) 연성 : $`F_y/F_u \le 0.8`$
 
 (13) 다른 제한들은 특별규정을 적용한다.
 
@@ -1238,15 +1238,15 @@ $$
 P_n \sin\theta = F_y t^2 [2\eta / (1 - \beta) + 4 / (1 - \beta)^{0.5}] Q_f \tag{4.2-25}
 $$
 
-<img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image">일 때, 이 제한은 검토할 필요가 없다.
+$`\beta > 0.85`$일 때, 이 제한은 검토할 필요가 없다.
 
-(2) 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image">)
+(2) 전단항복(뚫림)의 한계상태($`\phi = 0.95`$)
 
 $$
 P_n \sin\theta = 0.6 F_y t B [2\eta + 2\beta_{eop}] \tag{4.2-26}
 $$
 
-식 (4.2-26)에서 유효외부뚫림변수 <img src="../../assets/54a67c65abb6a1645d71abea58f82b32478a54169ea557004d5247f5360715dd.gif" alt="KCSC image">는 $`\theta`$를 초과하지 못한다. 이 한계상태는 <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image">일 때와 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">, <img src="../../assets/dc038c0dfabc9088de1d38e896ad783b22b4fc1f621cd0ad973be31bc4a9ffce.gif" alt="KCSC image">일 때 검토할 필요가 없다.
+식 (4.2-26)에서 유효외부뚫림변수 $`\beta_{eop} = 5\beta/\gamma`$는 $`\theta`$를 초과하지 못한다. 이 한계상태는 $`\beta > (1 - 1/\gamma)`$일 때와 $`\beta < 0.85`$, $`B/t \ge 10`$일 때 검토할 필요가 없다.
 
 (3) 측벽강도의 한계상태에 관하여 인장 지강관의 설계강도는 측벽 국부항복의 설계강도로 취급한다. 측벽강도의 한계상태에 관하여 압축 지강관의 설계강도는 측벽 국부항복응력과 측벽 국부크리플링강도 중에서 작은 값으로 한다. 90$`0`$보다 작은 지강관을 갖는 X형 접합에 대하여는, 주강관 측벽의 전단파괴에 관하여  KDS 14 31 10(4.3.2.1.2.5)에 추가적으로 검토해야 한다.
 
@@ -1260,7 +1260,7 @@ $$
 
 여기서, $`k`$ : 강관 모서리의 외부반경(mm), 명확하지 않을 경우에 1.5$`t_{\ddagger}`$로 한다.
 
-$`N`$ : 주강관축에 평행한 하중지지길이(mm), <img src="../../assets/22259c9fe875a6669d4581f2722ca8c3d8c7ce41cbbad69417c584277b407b21.gif" alt="KCSC image">
+$`N`$ : 주강관축에 평행한 하중지지길이(mm), $`H_b/\sin\theta`$
 
 ②  T, Y형 접합에서 측벽 국부크리플링의 한계상태($`\phi = 0.75`$)
 
@@ -1274,25 +1274,25 @@ $$
 P_n \sin\theta = [48t^3/(H-3t)](EF_y)^{0.5} Q_f \tag{4.2-29}
 $$
 
-(4) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+(4) 비균일 하중분포로 인한 국부항복의 한계상태($`\phi = 0.95`$ )
 
 $$
 P_n = F_{yb} t_b [2H_b + 2b_{eoi} - 4t_b] \tag{4.2-30}
 $$
 
-여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">            (4.2-31)
+여기서, $`b_{eff} = [10/(B/t)][F_y t/(F_{yb}t_b)]B_b \le B_b`$            (4.2-31)
 
-<img src="../../assets/7d3f81119ca8dd388e0ec626c109ac9febc054608d55f0fe8f49f2e508832424.gif" alt="KCSC image"> 이면 이 한계상태는 검토할 필요가 없다.
+$`\beta < 0.85`$ 이면 이 한계상태는 검토할 필요가 없다.
 
 ###### 4.2.2.2.3 간격 K형 접합에서 압축력을 받는 지강관
 
 간격 K형 접합의 경우, 지강관의 설계강도 $`\phi P_n`$은 주강관벽 소성화, 전단항복(뚫림), 전단항복, 비균일 하중분포로 인한 전단항복과 국부항복의 한계상태들에 따라 구한 최솟값으로 한다. 4.2.2.2.1의 적용한계와 더불어 다음의 한계상태들을 적용해야 한다.
 
-(1) <img src="../../assets/4f41ff74fcb16d05fc49ce7c7337f77f965cd196e91349e0950d0d8f0f8dac87.gif" alt="KCSC image">
+(1) $`B_b/B \ge 0.1+\gamma/50`$
 
-(2) <img src="../../assets/8bb425a20a98236f014f367d015de30da2f0028aa5e604f9d63f6fb734594f82.gif" alt="KCSC image">
+(2) $`B_{eff} \ge 0.35`$
 
-(3) <img src="../../assets/8ddf1f30f2d3e3524413322aa92d8aef97e572c5d6db3d9b6b246e3fa131c61d.gif" alt="KCSC image">
+(3) $`\zeta = g/B \ge 0.5(1-\beta_{eff})`$
 
 (4) 간격: $`g`$, 지강관 벽두께의 총합 이상
 
@@ -1304,37 +1304,37 @@ $$
 P_n \sin\theta = F_y t^2 [9.8\beta_{eff} \gamma^{0.5}] Q_f \tag{4.2-32}
 $$
 
-②  전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+②  전단항복(뚫림)의 한계상태($`\phi = 0.95`$ )
 
 $$
 P_n \sin\theta = 0.6F_y t B [2\eta + \beta + \beta_{eop}] \tag{4.2-33}
 $$
 
-식 (4.2-33)에서 유효외부뚫림변수 <img src="../../assets/54a67c65abb6a1645d71abea58f82b32478a54169ea557004d5247f5360715dd.gif" alt="KCSC image"> 는 $`\theta`$를 초과해서는 안 된다. 이 한계상태는 <img src="../../assets/c2f8217f3bb141bae91c2a3fe6b62c43ca493c292657b1d84efcf3d5252442f4.gif" alt="KCSC image"> 또는 지강관이 정사각형이 아닌 경우에만 검토할 필요가 있다.
+식 (4.2-33)에서 유효외부뚫림변수 $`\beta_{eop} = 5\beta/\gamma`$ 는 $`\theta`$를 초과해서는 안 된다. 이 한계상태는 $`B_b < (B-2t)`$ 또는 지강관이 정사각형이 아닌 경우에만 검토할 필요가 있다.
 
 ③  간격에서 주강관의 전단항복의 한계상태에 관하여, 설계강도는  KDS 14 31 10(4.2)에 따라 검토한다. 이 한계상태는 주강관이 정사각형이 아닌 경우에만 검토할 필요가 있다.
 
-④  비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+④  비균일 하중분포로 인한 국부항복의 한계상태($`\phi = 0.95`$ )
 
 $$
 P_n = F_{yb} t_b [2 H_b + B_b + b_{eoi} - 4 t_b] \tag{4.2-34}
 $$
 
-여기서,  <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">    (4.2-35)
+여기서,  $`b_{eff} = [10/(B/t)][F_y t/(F_{yb}t_b)]B_b \le B_b`$    (4.2-35)
 
-이 한계상태는 지강관이 정사각형이 아니거나 <img src="../../assets/fd994397eab60292411a1c1523faa2234d895fe94e3d0e66e6a91f88738d466b.gif" alt="KCSC image">인 경우에만 검토할 필요가 있다.
+이 한계상태는 지강관이 정사각형이 아니거나 $`B/t < 15`$인 경우에만 검토할 필요가 있다.
 
 ###### 4.2.2.2.4 겹침 K형 접합에서 압축력을 받는 지강관
 
-(1) 겹침 K형 접합에서 지강관의 설계강도 $`\phi P_n`$은 비균일 하중분포로 인한 국부항복의 한계상태로부터 결정한다.(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image">)
+(1) 겹침 K형 접합에서 지강관의 설계강도 $`\phi P_n`$은 비균일 하중분포로 인한 국부항복의 한계상태로부터 결정한다.($`\phi = 0.95`$)
 
-① 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 <img src="../../assets/5381ca6dbae12850de881da1bfdba53db509fe2470e8b162c88dcefd14333701.gif" alt="KCSC image">인 경우
+① 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 $`25\% \le O_v < 50\%`$인 경우
 
 $$
 P_n = F_{ybi} t_{bi} [(O_v / 50) (2 H_{bi} - 4 t_{bi}) + b_{eoi} + b_{eov}] \tag{4.2-36}
 $$
 
-② 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 <img src="../../assets/faca71f83533ba3cda7fc6de5a28ae0d68697e7ca366495671ebe2ff77997b80.gif" alt="KCSC image">인 경우
+② 겹치는 지강관에 대하여, 그리고 겹치는 지강관의 측정된 겹침이 $`50\% \le O_v < 80\%`$인 경우
 
 $$
 P_n = F_{ybi} t_{bi} [2 H_{bi} - 4 t_{bi} + b_{eoi} + b_{eov}] \tag{4.2-37}
@@ -1468,7 +1468,7 @@ $$
 
 ① 주강관이 인장인 경우
 
-<img src="../../assets/cc9c2fbc5a17eee5f05e048e6f733627f612b632ab280b1160f4ebaf4daf9ef0.gif" alt="KCSC image">
+$`Q_f = 1.0`$
 
 ② 주강관이 압축인 경우
 
@@ -1476,7 +1476,7 @@ $$
 Q_f = 1.0 - 0.3 U(1 + U) \tag{4.2-51}
 $$
 
-여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비             (4.2-52)
+여기서, $`U = |P_u / A_g F_c + M_u / S F_c|`$; 유용성비             (4.2-52)
 
 $`P_u`$ : 주강관의 소요축강도 (N)
 
@@ -1488,25 +1488,25 @@ $`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
-<img src="../../assets/67d7bf76045a1ac1c850b77f64b92bc1906955fd0d1fc2bac9cfc0bb8cef2163.gif" alt="KCSC image"> (MPa)
+$`F_c = F_y`$ (MPa)
 
 ###### 4.2.3.1.1 적용한계
 
 이음 형상이 다음의 적용한계 내에 있을 때에만 이 규정을 적용할 수 있다.
 
-(1) 지강관 각도: <img src="../../assets/53e3b36d9006d29a4f5a76db6b01b70ee89ddfa789688693f166730720095cfb.gif" alt="KCSC image">
+(1) 지강관 각도: $`\theta \ge 30^\circ`$
 
 (2) 주강관벽 세장비: 벽지름 두께비로 T, Y, K형 접합에서 50 이하, X형 접합에서 40 이하
 
 (3) 인장 지강관벽의 세장비: 벽지름 두께비로 50 이하
 
-(4) 압축 지강관벽의 세장비: 벽지름 두께비로 <img src="../../assets/b1abaaae4705ba65ee18cf2ec03b795191615fdc5d81ca707866d76220b91352.gif" alt="KCSC image"> 이하
+(4) 압축 지강관벽의 세장비: 벽지름 두께비로 $`0.05 E / F_y`$ 이하
 
 (5) 폭비: <img src="../../assets/33a0a7dd03238506e00a942a12d3d63fa0e5630a1c952692c7b329cea2a49b98.gif" alt="KCSC image">
 
-(6) 강도: 주강관과 지강관에 대하여 <img src="../../assets/20ac4f5cd74e47a5452d8add265b9fb0032f3da0baa1ef849b40eaed7edc662e.gif" alt="KCSC image">
+(6) 강도: 주강관과 지강관에 대하여 $`F_y \le 360\text{ MPa}`$
 
-(7) 연성: <img src="../../assets/e1679b234f22ebbe9eed62a9962fdbef4b2e046714c119fb590708e3ac955b82.gif" alt="KCSC image">
+(7) 연성: $`F_y/F_u \le 0.8`$
 
 ###### 4.2.3.1.2 T, Y, X형 접합에서 지강관의 면내휨모멘트
 
@@ -1518,13 +1518,13 @@ $$
 M_n \sin\theta = 5.39 F_y t^2 \gamma^{0.5} \beta D_b Q_f \tag{4.2-53}
 $$
 
-② 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+② 전단항복(뚫림)의 한계상태($`\phi = 0.95`$ )
 
 $$
 M_n = 0.6 F_y t D_b^2 [(1 + 3\sin\theta) / 4\sin^2\theta] \tag{4.2-54}
 $$
 
-(2) <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 이면 이 한계상태는 검토할 필요가 없다.
+(2) $`\beta > (1 - 1/\gamma)`$ 이면 이 한계상태는 검토할 필요가 없다.
 
 ###### 4.2.3.1.3 T, Y, X형 접합에서 지강관의 면외 휨모멘트
 
@@ -1536,13 +1536,13 @@ $$
 M_n \sin\theta = F_y t^2 D_b [3.0 / (1 - 0.81\beta)] Q_f \tag{4.2-55}
 $$
 
-② 전단항복(뚫림)의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+② 전단항복(뚫림)의 한계상태($`\phi = 0.95`$ )
 
 $$
 M_n = 0.6 F_y t D_b^2 [(3 + \sin\theta) / 4\sin^2\theta] \tag{4.2-56}
 $$
 
-(2) <img src="../../assets/c69ff4fd110bfab842a918f14322dc45a38cfbd435e3cc25fc6dbad8f8cb6aef.gif" alt="KCSC image"> 이면 이 한계상태는 검토할 필요가 없다.
+(2) $`\beta > (1 - 1/\gamma)`$ 이면 이 한계상태는 검토할 필요가 없다.
 
 ###### 4.2.3.1.4 T, Y, X형 접합에서 지강관의 휨모멘트와 압축력의 조합
 
@@ -1570,7 +1570,7 @@ $$
 
 ①  주강관이 인장인 경우
 
-<img src="../../assets/cc9c2fbc5a17eee5f05e048e6f733627f612b632ab280b1160f4ebaf4daf9ef0.gif" alt="KCSC image">
+$`Q_f = 1.0`$
 
 ②  주강관이 압축인 경우
 
@@ -1578,7 +1578,7 @@ $$
 Q_f = (1.3 - 0.4 U/\beta) \le 1 \tag{4.2-58}
 $$
 
-여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비    (4.2-59)
+여기서, $`U = |P_u / A_g F_c + M_u / S F_c|`$; 유용성비    (4.2-59)
 
 $`P_u`$ : 주강관의 소요축강도 ($`N`$)
 
@@ -1590,7 +1590,7 @@ $`F_c`$ : 설계응력 (MPa)
 
 $`S`$ : 주강관의 탄성단면계수 (mm2)
 
-<img src="../../assets/67d7bf76045a1ac1c850b77f64b92bc1906955fd0d1fc2bac9cfc0bb8cef2163.gif" alt="KCSC image"> (MPa)
+$`F_c = F_y`$ (MPa)
 
 ###### 4.2.3.2.1 적용한계
 
@@ -1608,9 +1608,9 @@ $`S`$ : 주강관의 탄성단면계수 (mm2)
 
 (6) 형상비: 0.5$`\le`$높이와 폭의 비$`\le`$2.0
 
-(7) 강도: 주강관과 지강관에 대하여 <img src="../../assets/20ac4f5cd74e47a5452d8add265b9fb0032f3da0baa1ef849b40eaed7edc662e.gif" alt="KCSC image">
+(7) 강도: 주강관과 지강관에 대하여 $`F_y \le 360\text{ MPa}`$
 
-(8) 연성: <img src="../../assets/e1679b234f22ebbe9eed62a9962fdbef4b2e046714c119fb590708e3ac955b82.gif" alt="KCSC image">
+(8) 연성: $`F_y/F_u \le 0.8`$
 
 (9) 다른 제한들은 특별규정을 적용한다.
 
@@ -1624,7 +1624,7 @@ $$
 M_n = F_y t^2 H_b [(1/2\eta) + 2/(1-\beta)^{0\cdot 5} + \eta/(1-\beta)] Q_f \tag{4.2-60}
 $$
 
-<img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
+$`\beta > 0.85`$이면 이 한계상태는 검토할 필요가 없다.
 
 (2) 측벽 국부좌굴의 한계상태($`\phi = 1.00`$ )
 
@@ -1636,9 +1636,9 @@ $$
 
 <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image">: X형 접합에 대하여 <img src="../../assets/08918e79c5f125715fe9e02b852d5ef14d4f466026e7689071775a87102acf21.gif" alt="KCSC image">
 
-<img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
+$`\beta < 0.85`$이면 이 한계상태는 검토할 필요가 없다.
 
-(3) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+(3) 비균일 하중분포로 인한 국부항복의 한계상태($`\phi = 0.95`$ )
 
 $$
 M_n = F_{yb} [ Z_b - (1 - b_{eoi}/B_b) B_b H_b t_b ] \tag{4.2-62}
@@ -1648,7 +1648,7 @@ $$
 
 $`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 (mm2)
 
-<img src="../../assets/7d3f81119ca8dd388e0ec626c109ac9febc054608d55f0fe8f49f2e508832424.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
+$`\beta < 0.85`$이면 이 한계상태는 검토할 필요가 없다.
 
 ###### 4.2.3.2.3 T, X형 접합에서 지강관의 면외 휨모멘트
 
@@ -1660,7 +1660,7 @@ $$
 M_n = F_y t^2 [0\cdot 5 H_b(1+\beta)/(1-\beta) + [2BB_b(1+\beta)/(1-\beta)]^{0\cdot 5}] Q_f \tag{4.2-64}
 $$
 
-<img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image"> 이상이면 이 한계상태는 검토할 필요가 없다.
+$`\beta > 0.85`$ 이상이면 이 한계상태는 검토할 필요가 없다.
 
 (2) 측벽 국부항복의 한계상태($`\phi = 1.00`$ )
 
@@ -1672,19 +1672,19 @@ $$
 
 <img src="../../assets/28d85cd1da6e00857ec21fee3227be887349f697c580925b5e90abea29b7d00d.gif" alt="KCSC image"> : X형 접합에 대하여 <img src="../../assets/08918e79c5f125715fe9e02b852d5ef14d4f466026e7689071775a87102acf21.gif" alt="KCSC image">
 
-<img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
+$`\beta < 0.85`$이면 이 한계상태는 검토할 필요가 없다.
 
-(3) 비균일 하중분포로 인한 국부항복의 한계상태(<img src="../../assets/9e7daf1e9ee54ad2839232dcb73611b9517ac6a05bfeff296e72e844a15fe290.gif" alt="KCSC image"> )
+(3) 비균일 하중분포로 인한 국부항복의 한계상태($`\phi = 0.95`$ )
 
 $$
 M_n = F_{yb} [Z_b - 0\cdot 5(1-b_{eoi}/B_b)^2 B_b^2 t_b] \tag{4.2-66}
 $$
 
-여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">           (4.2-67)
+여기서, $`b_{eff} = [10/(B/t)][F_y t/(F_{yb}t_b)]B_b \le B_b`$           (4.2-67)
 
 $`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 ($`\text{mm}^2`$)
 
-<img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
+$`\beta < 0.85`$이면 이 한계상태는 검토할 필요가 없다.
 
 (4) 주강관 뒤틀림의 한계상태($`\phi = 1.00`$ )
 
