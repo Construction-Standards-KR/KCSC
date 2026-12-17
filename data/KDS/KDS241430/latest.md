@@ -792,27 +792,27 @@ $`M_{eq} = 0.6M_1 + 0.4M_2`$                       (4.3.8)
 
 $`I_x, I_y`$   : 각각 강축 및 약축에 대한 총단면의 단면 2차 모멘트(mm4)
 
-<img src="../../assets/a9e84b3d9587fb54446aa6e40a4bd097da2d297825ae2c0a0839d64c0d4f673d.gif" alt="KCSC image">  : 각각 검토하려는 단면의 순단면적 및 총단면적(mm2)
+$`A_{\eta_1}, A_{\eta_2}`$  : 각각 검토하려는 단면의 순단면적 및 총단면적(mm2)
 
-<img src="../../assets/56dff2d76946cc5fd1794ab945da9955b9fe99ade33fac72f60c6ece2e9fe733.gif" alt="KCSC image"> : 각각 검토하려는 강축에 대한 플랜지의 순단면적 및 총단면적(mm2)
+$`A_{f_{\eta_1}}, A_{f_{\eta_2}}`$ : 각각 검토하려는 강축에 대한 플랜지의 순단면적 및 총단면적(mm2)
 
-<img src="../../assets/6afdda8274dfab3f98ab425ccf44fc85509acb8cbf794b1d66e3694c8b659369.gif" alt="KCSC image"> : 각각 검토하려는 약축에 대한 플랜지의 순단면적 및 총단면적(mm2)
+$`A_{f_{\eta_1}}', A_{f_{\eta_2}}'`$ : 각각 검토하려는 약축에 대한 플랜지의 순단면적 및 총단면적(mm2)
 
-<img src="../../assets/0d7fbd730475560bdd59285ae8ffb95e73e05aae1141354a6c536ada940f389a.gif" alt="KCSC image"> : 각각 강축에서부터 휨에 관한 인장 및 압축연단까지의 거리(mm)
+$`\mathfrak{U}_{\pm}, \mathfrak{U}_c`$ : 각각 강축에서부터 휨에 관한 인장 및 압축연단까지의 거리(mm)
 
-<img src="../../assets/091daa01ad5dea8f7da4739b35726c98239526f19fc8fa641a5058597625b6d0.gif" alt="KCSC image"> : 각각 약축에서부터 휨에 관한 인장 및 압축연단까지의 거리(mm)
+$`\mathfrak{U}_{\pm}', \mathfrak{U}_c'`$ : 각각 약축에서부터 휨에 관한 인장 및 압축연단까지의 거리(mm)
 
-<img src="../../assets/8d3fbadc3d81259e20c079264aac85d9ae5cce920736e89676ba53b8f2642aef.gif" alt="KCSC image"> : 4.2.2에 규정한 기본 허용인장응력(MPa)
+$`f_{\pm a}`$ : 4.2.2에 규정한 기본 허용인장응력(MPa)
 
-<img src="../../assets/427434a89a337d54e266868ad047e825bfb32786fcf708189a26ed31b41e2e88.gif" alt="KCSC image"> : 표 4.2-2에서<img src="../../assets/9dd79cb13f1e4ea182fce9e97e1c32a6b56cf31d165c1a5528a8a13acfe98225.gif" alt="KCSC image">≒0 때의 허용 압축응력(MPa). 다만 최대폭-두께비를 완화한 경우에는 표 4.4-3에 나타낸 거더의 압축 플랜지의 허용압축응력(MPa)(다만, 표 4.4-3의 단서는 고려하지 않는다.)
+$`f_{caa}`$ : 표 4.2-2에서$`\mathfrak{U}_{\tau}`$≒0 때의 허용 압축응력(MPa). 다만 최대폭-두께비를 완화한 경우에는 표 4.4-3에 나타낸 거더의 압축 플랜지의 허용압축응력(MPa)(다만, 표 4.4-3의 단서는 고려하지 않는다.)
 
-<img src="../../assets/3e834c45ffb169d8112b565afaefb2da47babb90e754dbf7d9aca90de5f6408e.gif" alt="KCSC image"> : 강축 또는 약축에 관한 허용좌굴응력(N) 가운데 작은 쪽의 값으로<img src="../../assets/2198ccf7db554f39d06c38e52ab188b7074bbd8d7416158fee51406ba5e0209e.gif" alt="KCSC image">로 계산해야 한다. 이 경우의<img src="../../assets/d755c1cbc7944e590867a4a3fa55f5fd08f448361c078c2f46853ee4c2bf288e.gif" alt="KCSC image">는 표 4.2-2에 나타낸 <img src="../../assets/741a1dd926f8198851bf8b968896a703c28d53e3d1cf9478077d43b21cc1e1ed.gif" alt="KCSC image">에 따라 변화하는 허용축방향 압축응력(MPa)이다. 다만, 최대폭-두께비를 완화하는 경우에는 표 4.4-3에 나타낸 기둥의 허용압축응력(MPa)을 적용한다.
+$`P_{ca}`$ : 강축 또는 약축에 관한 허용좌굴응력(N) 가운데 작은 쪽의 값으로$`A_{\eta}f_{ca}`$로 계산해야 한다. 이 경우의$`f_{ca}`$는 표 4.2-2에 나타낸 $`l/\tau`$에 따라 변화하는 허용축방향 압축응력(MPa)이다. 다만, 최대폭-두께비를 완화하는 경우에는 표 4.4-3에 나타낸 기둥의 허용압축응력(MPa)을 적용한다.
 
-<img src="../../assets/178d782658ea0a19deb96e898816eb7e0f9d5923d7f35c63c54fd2debb3ea6db.gif" alt="KCSC image"> : 횡좌굴을 고려한 강축에 대한 허용휨모멘트(N·mm)로서 <img src="../../assets/5106959dd40ba3a601221ce85a8f874ce25965eb7584d586ff231aee48435026.gif" alt="KCSC image">로 계산해야 한다. 이 경우 <img src="../../assets/fb7f202482f4360dfeb873239d1e44f18d045e2fcb676bf87f74ac2efbc27a55.gif" alt="KCSC image">는 표 4.2-2에 나타낸 <img src="../../assets/fcf380aa55c2b9ad3690fabf419adce5ab44c43bf87a71110aa0461f7f24c94a.gif" alt="KCSC image">에 따라 변화하는 허용압축응력(MPa)이다. 다만 최대폭-두께비를 완화하는 경우에는 표 4.4-3에 나타낸 거더의 압축플랜지의 허용압축응력(MPa)을 적용한다.
+$`M_{xa}`$ : 횡좌굴을 고려한 강축에 대한 허용휨모멘트(N·mm)로서 $`f_{ca}I_x / v_c`$로 계산해야 한다. 이 경우 $`f_{ca}`$는 표 4.2-2에 나타낸 $`(l/r)_e`$에 따라 변화하는 허용압축응력(MPa)이다. 다만 최대폭-두께비를 완화하는 경우에는 표 4.4-3에 나타낸 거더의 압축플랜지의 허용압축응력(MPa)을 적용한다.
 
-<img src="../../assets/44260a882f2aa3ef95060dd9c5e8f92d69500773e9d28bcab826cf01de85a735.gif" alt="KCSC image"> : 약축에 대한 허용휨모멘트(N·mm)로서 <img src="../../assets/3d0f4e3084d4646548a7ad455a579ed64abf29f1d92283f25f652b55a31fe20b.gif" alt="KCSC image">로 계산해야 한다. 이 경우 <img src="../../assets/fb7f202482f4360dfeb873239d1e44f18d045e2fcb676bf87f74ac2efbc27a55.gif" alt="KCSC image">는 표 4.2-2에 나타낸 <img src="../../assets/066efab7df31e7474f5496145dceb06a6dbe3e81671ed3513b3fccb73ee57059.gif" alt="KCSC image">일 때의 허용휨압축응력(MPa)이다.
+$`M_{ya}`$ : 약축에 대한 허용휨모멘트(N·mm)로서 $`f_{ca}I_y / v_c'`$로 계산해야 한다. 이 경우 $`f_{ca}`$는 표 4.2-2에 나타낸 $`(l/r)_e \doteqdot 0`$일 때의 허용휨압축응력(MPa)이다.
 
-(4) 피로에 대해서는 4.2.3의 규정에 따라 검토한다. 이 때 <img src="../../assets/cf3157ca5bd7abe1e218ac1ed0215bbe71bce1af42b9615737d02d46efc571d7.gif" alt="KCSC image"> 및 <img src="../../assets/4fd9d405f6be364a1869ee92dee96adfc6698ae4109e2c5cac81a343e42b351b.gif" alt="KCSC image">은 4.3.2에 의한 휨응력과 4.3.6(1) 또는 4.3.6(3)에 의한 축방향력이 동시에 작용하는 경우에 대해 합산한 계산작용응력의 대수적최대치 및 최소치를 적용해야 한다.
+(4) 피로에 대해서는 4.2.3의 규정에 따라 검토한다. 이 때 $`f_{\max}`$ 및 $`f_{\min}`$은 4.3.2에 의한 휨응력과 4.3.6(1) 또는 4.3.6(3)에 의한 축방향력이 동시에 작용하는 경우에 대해 합산한 계산작용응력의 대수적최대치 및 최소치를 적용해야 한다.
 
 #### 4.3.4 부재의 전단응력
 
@@ -822,11 +822,11 @@ $$
 v_m = \frac{S}{A_w} \tag{4.3-9}
 $$
 
-여기서, <img src="../../assets/6acd9fd4cef793b61aa09a46453af3e525aab1801be1c04dca5be0f8ee3d855c.gif" alt="KCSC image">: 복부판에 작용하는 평균 전단응력(MPa)
+여기서, $`v_m`$: 복부판에 작용하는 평균 전단응력(MPa)
 
-<img src="../../assets/852f59a6e605d2fa025adfed0047ec24e510cd5f8738399b6bd29e842865aad8.gif" alt="KCSC image">   : 계산 단면에 작용하는 전단력(N)
+$`s`$   : 계산 단면에 작용하는 전단력(N)
 
-<img src="../../assets/a7b0c716302bd27bbe34b64ae41dfbcdfe4772488d3a778d89d4ff0d8764d66f.gif" alt="KCSC image">: 복부판의 총단면적(mm2)
+$`A_v`$: 복부판의 총단면적(mm2)
 
 위에서, 복부판의 평균 전단응력은 전단력이 복부판에 균일하게 작용하는 것으로 가정한 약산식으로 복부판의 전단응력에 의한 좌굴 검토 또는 허용전단응력을 비교하는 경우에 사용해야 한다. 다만, 플랜지와 복부판을 연결하는 필릿용접부에 작용하는 전단응력을 계산하는 경우에는 4.8.2(4)를 적용한다.
 
@@ -850,7 +850,7 @@ $`t`$  : 복부판 또는 플랜지의 두께(mm)
 
 그림 4.3-1 전단중심 및 비틀림모멘트
 
-② 일반적으로 철도교에 이용되는 박스거더의 경우 위에 나타낸 식에 의해 전단력을 구해도 실용상 충분한 정밀도를 갖는다. 박스거더의 비틀림모멘트는 원심력, 차량횡하중 또는 차륜횡압하중, 곡선의 편심 및 열차재하시의 풍하중과 지진의 영향 등의 횡력에 의해 발생되므로, 비틀림모멘트에 의한 전단응력(<img src="../../assets/3745f0ce2f14289414424f92584a2207fd89624ab861303ee5a9e752e1aea9de.gif" alt="KCSC image">)를 4.3.4(1)에서의 전단응력에 가산해야 한다.
+② 일반적으로 철도교에 이용되는 박스거더의 경우 위에 나타낸 식에 의해 전단력을 구해도 실용상 충분한 정밀도를 갖는다. 박스거더의 비틀림모멘트는 원심력, 차량횡하중 또는 차륜횡압하중, 곡선의 편심 및 열차재하시의 풍하중과 지진의 영향 등의 횡력에 의해 발생되므로, 비틀림모멘트에 의한 전단응력($`v_t`$)를 4.3.4(1)에서의 전단응력에 가산해야 한다.
 
 #### 4.3.5 휨모멘트와 전단력과의 합성응력 검토
 
@@ -862,13 +862,13 @@ $$
 \sqrt{\left(\frac{f}{f_a}\right)^2 + \left(\frac{v}{v_a}\right)^2} \le 1 \cdot 1 \tag{4.3-11}
 $$
 
-다만, $`f`$ 및 $`v`$는 각각 <img src="../../assets/a069c78c6d14fed9367901f297c60edd1ffca468c256bf9ae4a0992f217e5ab2.gif" alt="KCSC image"> 및 $`v_c`$이하이어야 한다.
+다만, $`f`$ 및 $`v`$는 각각 $`f_c`$ 및 $`v_c`$이하이어야 한다.
 
 여기서, $`f`$  : 식 4.3-1에 의해 산출한 휨응력(MPa)
 
 $`v`$  :  4.3.4또는 4.8.2(4)에 의해 산출한 전단응력(MPa)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image"> : 표 4.2-1에서의 ①, ④, ⑥, ⑧(KDS 24 12 10(4.2.3)의 규정에 의해 증가된 경우를 포함해야 한다.)
+$`f_c`$ : 표 4.2-1에서의 ①, ④, ⑥, ⑧(KDS 24 12 10(4.2.3)의 규정에 의해 증가된 경우를 포함해야 한다.)
 
 $`v_c`$ :  표 4.2-1에서의 ②, ⑤, ⑦, ⑧(KDS 24 12 10(4.2.3)의 규정에 의해 증가된 경우를 포함해야 한다.)
 
@@ -878,25 +878,25 @@ $`v_c`$ :  표 4.2-1에서의 ②, ⑤, ⑦, ⑧(KDS 24 12 10(4.2.3)의 규정�
 
 그림 4.3-2  검토단면
 
-③ 연속 플레이트거더나 캔틸레버 거더의 중간지점 부근, 하로플레이트거더나 트러스의 가로보 및 라멘 모서리부 부근 등은 <img src="../../assets/2bbddb4f48ae1fa4a747e444698626a6bb1d54c7fcaf807eac3b2ebb71ec0f91.gif" alt="KCSC image">, <img src="../../assets/2f7ca276a7fcb114e26970ff70a29cd827fabae792a75394853b152ebe29c5b6.gif" alt="KCSC image">가 동시에 크게 되므로 주의를 요한다. 또, 단순거더에서도 거더 끝에 가깝고, 전단력이 큰 위치에서 작은 플랜지 단면을 사용한 경우에는, 합성응력이 크게 되는 경우가 있으므로 검토해야 한다.
+③ 연속 플레이트거더나 캔틸레버 거더의 중간지점 부근, 하로플레이트거더나 트러스의 가로보 및 라멘 모서리부 부근 등은 $`f`$, $`v`$가 동시에 크게 되므로 주의를 요한다. 또, 단순거더에서도 거더 끝에 가깝고, 전단력이 큰 위치에서 작은 플랜지 단면을 사용한 경우에는, 합성응력이 크게 되는 경우가 있으므로 검토해야 한다.
 
 (2) 피로 검토
 
 ① 피로 검토는 원칙적으로 4.2.3에 의한다. 즉, 수직응력과 전단응력의 각각에 대해 4.2.3에 따라서 피로 검토를 한 경우에는 원칙적으로 합성응력에 대한 피로 검토를 하지 않아도 된다. 다만, 받침보와 가로보 등, 수직응력과 전단응력이 동시에 최대가 될 수도 있는 부재에 대해서는 합성응력에 대한 피로 검토를 해야 한다. 그 경우 피로 검토는 식 (4.3-12)에 의해 산출한 합성응력의 범위와 4.2.3에 규정한 허용피로응력 범위를 이용해 검토하면 된다.
 
-<img src="../../assets/8a8aca0daa969b16e5f9cfa5544b341d1ad3232af8ee9889e3e74547a9295996.gif" alt="KCSC image">(<img src="../../assets/bab2e1b322b07e9c8d8224963f879c0121912dc44bd8d1def0ddab6229572b2b.gif" alt="KCSC image">)              (4.3-12)
+$`f_{p\max} = \frac{1}{2}`$($`f_{\max} + \sqrt{f_{\max}^2 + 4v_{\max}^2}`$)              (4.3-12)
 
-<img src="../../assets/ee61531adde127ae536e09126aaa66bdf0eeb6ef6b132f8ff5769890fd0a55ca.gif" alt="KCSC image">(<img src="../../assets/063b04df2cd26ab428f943f0a72f1b135a06da6626c360765e2923d034bb6714.gif" alt="KCSC image">)             (4.3-13)
+$`f_{p\min} = \frac{1}{2}`$($`f_{\min} + \sqrt{f_{\min}^2 + 4v_{\min}^2}`$)             (4.3-13)
 
 $$
 \Delta f_p = f_{pmax} - f_{pmin} \tag{4.3-14}
 $$
 
-여기서,  <img src="../../assets/2546044fc6f9e63ea3a2b337242a3d6c18f96d52d2e8ed7401e57032ba7f228d.gif" alt="KCSC image"> : 최대휨응력(MPa)
+여기서,  $`f_{\max}`$ : 최대휨응력(MPa)
 
-<img src="../../assets/08ee4a84e8dc25a6825603d01dcd452e9b3f8849056a213f2f3d19468ee28689.gif" alt="KCSC image"> : 최소휨응력(MPa)
+$`f_{\min}`$ : 최소휨응력(MPa)
 
-<img src="../../assets/575500817b693211c28498d6c92e8c98526856656e6bff96018ee8f8f25fc951.gif" alt="KCSC image"> : 최대전단응력(MPa)
+$`v_{\max}`$ : 최대전단응력(MPa)
 
 <img src="../../assets/e6a4a970012f29b88dcad3b6abbc48e806dfbfb62d2b7422b0917f86be9a5b2d.gif" alt="KCSC image"> : 최소전단응력(MPa)
 
@@ -1518,9 +1518,9 @@ $$
 
 : 힘 작용방향으로의 볼트의 최소연단거리(mm)
 
-<img src="../../assets/2bbddb4f48ae1fa4a747e444698626a6bb1d54c7fcaf807eac3b2ebb71ec0f91.gif" alt="KCSC image">  : 축력 또는 휨에 의해 용접부나 강재에 발생하는 수직응력(MPa)
+$`f`$  : 축력 또는 휨에 의해 용접부나 강재에 발생하는 수직응력(MPa)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image">  : 용접부나 강재의 허용인장응력 및 허용압축응력(MPa)
+$`f_c`$  : 용접부나 강재의 허용인장응력 및 허용압축응력(MPa)
 
 : 힘 작용방향에 직각인 방향의 볼트간 거리(mm)
 
@@ -1678,7 +1678,7 @@ $`\hat{\mu}`$  : 전개도형의 중립축에서 계산위치까지의 거리(mm
 
 그림 4.6-7 필릿용접의 휨응력 계산을 위한 목 단면의 전개
 
-③ 전단력에 의한 응력(<img src="../../assets/2f7ca276a7fcb114e26970ff70a29cd827fabae792a75394853b152ebe29c5b6.gif" alt="KCSC image">)은 (11)의 식 (4.6-1)에 의하여 구한다. 다만, L형강, H형강, ㄷ형강 및 이것과 유사한 단면에서의 전단력은 복부(또는 전단력을 주로 받는 부재요소)의 용접만으로 저항하는 것으로 가정한다.
+③ 전단력에 의한 응력($`v`$)은 (11)의 식 (4.6-1)에 의하여 구한다. 다만, L형강, H형강, ㄷ형강 및 이것과 유사한 단면에서의 전단력은 복부(또는 전단력을 주로 받는 부재요소)의 용접만으로 저항하는 것으로 가정한다.
 
 ④ 휨모멘트와 전단력을 동시에 받는 경우에는 식 (4.6-3)으로 검토한다.
 
@@ -1690,11 +1690,11 @@ $$
 
 $`v`$ : ② 에 따라 산출한 응력(MPa)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image"> : 표 4.2-1과 표 4.2-2에 따른 허용응력(MPa)
+$`f_c`$ : 표 4.2-1과 표 4.2-2에 따른 허용응력(MPa)
 
 $`v_c`$ : 용접부의 허용전단응력(MPa)
 
-다만, $`f`$ 및 는 각각 <img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image"> 및 $`v_c`$를 넘어서는 안 된다.
+다만, $`f`$ 및 는 각각 $`f_c`$ 및 $`v_c`$를 넘어서는 안 된다.
 
 #### 4.6.3 고장력볼트 및 핀이음
 
@@ -1822,7 +1822,7 @@ $`j`$ :부재의 중립축에 관한 이음판 총단면의 단면2차모멘트(
 
 $`\hat{\mu}`$ :부재의 중립축으로부터 이음판 연단까지의 거리(mm)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image"> : &lt;표 4.2.12&gt;에 규정된 허용응력(MPa)의 상한값
+$`f_c`$ : &lt;표 4.2.12&gt;에 규정된 허용응력(MPa)의 상한값
 
 라. 모재 한쪽의 이음판 소요 두께가 25 mm를 초과하는 경우에는 두께 10 mm 이상, 21 mm 이하의 2개 또는 3개의 판재를 사용한다.
 
@@ -2618,7 +2618,7 @@ $`t`$ : 온도차, <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393
 
 여기서, <img src="../../assets/e6a4a970012f29b88dcad3b6abbc48e806dfbfb62d2b7422b0917f86be9a5b2d.gif" alt="KCSC image"> : 스터드에 작용하는 최소전단응력(MPa)
 
-<img src="../../assets/575500817b693211c28498d6c92e8c98526856656e6bff96018ee8f8f25fc951.gif" alt="KCSC image">: 스터드에 작용하는 최대전단응력(MPa)
+$`v_{\max}`$: 스터드에 작용하는 최대전단응력(MPa)
 
 $`H`$ : 스터드의 전 높이(mm)
 
@@ -2940,7 +2940,7 @@ $`g`$ : 표 4.11-2에 표시한 값, 여기서 <img src="../../assets/d3f6e3918b
 
 <img src="../../assets/7d3a730b21dd65c0dd2b26503d8892d10bc629699890ba117dc33dcff2c5106e.gif" alt="KCSC image"> : 구조용 강재 및 용접부의 허용응력의 규정에 의한 아치부재의 허용축방향 압축응력의 평균값(MPa)
 
-<img src="../../assets/8d3fbadc3d81259e20c079264aac85d9ae5cce920736e89676ba53b8f2642aef.gif" alt="KCSC image">: 보강거더의 하부플랜지의 허용인장응력의 평균값(MPa)
+$`f_{\pm a}`$: 보강거더의 하부플랜지의 허용인장응력의 평균값(MPa)
 
 <img src="../../assets/88a6e25c3e126b5143b4d2f8972937a70ff0a1aaa4707f550da6ae9e362a50d4.gif" alt="KCSC image"> :<img src="../../assets/d817ae401bba274fd73db12ad7fdafd6f81bffc6f95ecfc0c367382f6f0e6b45.gif" alt="KCSC image">(보강 거더에 축력이 생기는 경우)
 
@@ -2996,11 +2996,11 @@ $`g`$ : 표 4.11-2에 표시한 값, 여기서 <img src="../../assets/d3f6e3918b
 
 (5) 기호
 
-<img src="../../assets/2bbddb4f48ae1fa4a747e444698626a6bb1d54c7fcaf807eac3b2ebb71ec0f91.gif" alt="KCSC image">       : 전단지연을 고려한 수직응력(MPa)
+$`f`$       : 전단지연을 고려한 수직응력(MPa)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image">      : 허용인장응력(MPa)
+$`f_c`$      : 허용인장응력(MPa)
 
-<img src="../../assets/2f7ca276a7fcb114e26970ff70a29cd827fabae792a75394853b152ebe29c5b6.gif" alt="KCSC image">      : 작용전단응력(MPa)
+$`v`$      : 작용전단응력(MPa)
 
 $`v_c`$      : 허용전단응력(MPa)
 
@@ -3106,11 +3106,11 @@ $$
 \left( \frac{f}{f_a} \right)^2 + \left( \frac{v}{v_a} \right)^2 \leqq 1.0 \tag{4.12-6}
 $$
 
-여기서,  <img src="../../assets/2bbddb4f48ae1fa4a747e444698626a6bb1d54c7fcaf807eac3b2ebb71ec0f91.gif" alt="KCSC image">：전단지연을 고려한 수직응력(MPa)
+여기서,  $`f`$：전단지연을 고려한 수직응력(MPa)
 
-<img src="../../assets/2f7ca276a7fcb114e26970ff70a29cd827fabae792a75394853b152ebe29c5b6.gif" alt="KCSC image">：플랜지 단면에 대해서는 전단류이론에 의해 구한 전단응력, 복부판에 대해서는 L. S.Beedle의 방법에 의해 구한 전단응력(MPa)
+$`v`$：플랜지 단면에 대해서는 전단류이론에 의해 구한 전단응력, 복부판에 대해서는 L. S.Beedle의 방법에 의해 구한 전단응력(MPa)
 
-<img src="../../assets/849daeb4d9ffa2674c386d3eb01c1d485a588d09aa0e0029b205d8c45edce173.gif" alt="KCSC image"> : 4.2.2에 규정된 허용인장응력
+$`f_c`$ : 4.2.2에 규정된 허용인장응력
 
 $`v_c`$ : 4.2.2에 규정된 허용전단응력 또는 0.45<img src="../../assets/0f7816ba38bedc0954af61f0dfbf5321b4f6dd16d7b8e09cc432adb9da3a36c8.gif" alt="KCSC image">
 
