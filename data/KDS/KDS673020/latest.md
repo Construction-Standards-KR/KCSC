@@ -882,9 +882,9 @@ $`\eta`$ : 물의 비중량 (N/㎥)
 
 $`Q`$  : 관수로의 운전 시 유량 (<img src="../../assets/c5f6b1c3e71b6b747a1be5888378abc63a09ef6ae5f0cac02d029b27273728aa.gif" alt="KCSC image">)
 
-<img src="../../assets/7e09c430d1c9bb0faad5be0c50077d7846f4fbfb0a46dc90a0f3f50c1c7b8d23.gif" alt="KCSC image">  : 흡입수조수면과 저수조수면 간의 실양정(수위차) (m)
+$`H_1`$  : 흡입수조수면과 저수조수면 간의 실양정(수위차) (m)
 
-<img src="../../assets/d3ba978290d966024c349ae342f96788cb20d11542fa7bd0ecec6f988f0ea28e.gif" alt="KCSC image">  : 저수조수면과 토출수조수면 간의 실양정(수위차) (m)
+$`H_2`$  : 저수조수면과 토출수조수면 간의 실양정(수위차) (m)
 
 $`A_1`$  : 관수로의 단면적(<img src="../../assets/3f187bfeb1f9e1ab64e35f99c39d4c87153e3b42b63d39bcec032dc181fa4887.gif" alt="KCSC image">) (펌프-저수조 간)
 

@@ -240,7 +240,7 @@ captured_blocks_sha256: "93d7005795602c081d1e6a103f06000bd8d534ed42873061f5fa0bd
 
 (3) 전면벽체의 설계는 네일두부에 작용하는 인장력과 전면벽체 배면에 작용하는 토압 등에 대한 힘의 평형조건을 만족하여야 한다. 이때 전면벽체에 가해지는 하중은 전면벽체 배면에 균등하게 작용하는 것으로 하며, 전면벽체의 보강효과는 보강 비탈면 안정해석 시 고려하지 않는다.
 
-(4) 네일 1개당 전면벽체에 작용하는 하중은 네일의 설계인장력(<img src="../../assets/e8ebdd99f597217540922b8eb758a3341c6db9f9f339c92ca1f2361e67d0de31.gif" alt="KCSC image">)에 전면벽체 형식에 따른 저감계수(<img src="../../assets/c5ae284e97de1b9d5f9dabc2c13f468d78f04419fe696c82bcaa8ed778b13140.gif" alt="KCSC image">)를 곱한 값과 전면벽체 1개에 작용하는 주동토압의 크기(<img src="../../assets/150c3f3fd5c0fc4aaa7d870b5d248717a2e657c7eaf7289f04571b1fc320c404.gif" alt="KCSC image">)를 비교하여 큰 값을 적용하며, 전면벽체의 단위면적당 작용하는 하중(<img src="../../assets/dd13382261258807680ba4c11db6b50aaf8478e722aeb195236b91cd631151d2.gif" alt="KCSC image">)는 식(4.1-2)와 같다.
+(4) 네일 1개당 전면벽체에 작용하는 하중은 네일의 설계인장력($`P_D`$)에 전면벽체 형식에 따른 저감계수($`\mu`$)를 곱한 값과 전면벽체 1개에 작용하는 주동토압의 크기(<img src="../../assets/150c3f3fd5c0fc4aaa7d870b5d248717a2e657c7eaf7289f04571b1fc320c404.gif" alt="KCSC image">)를 비교하여 큰 값을 적용하며, 전면벽체의 단위면적당 작용하는 하중(<img src="../../assets/dd13382261258807680ba4c11db6b50aaf8478e722aeb195236b91cd631151d2.gif" alt="KCSC image">)는 식(4.1-2)와 같다.
 
 $$
 T_0 = \max \begin{cases} P = \mu P_D \\ P = P_a \end{cases} \tag{4.1-1}
