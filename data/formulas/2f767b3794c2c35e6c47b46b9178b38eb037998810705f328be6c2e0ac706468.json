@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "erf(z) = \\frac{2}{\\sqrt{\\pi}} \\int_{0}^{z} \\exp(-\\eta^{2})d\\eta"
+}
