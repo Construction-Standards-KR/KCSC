@@ -376,7 +376,7 @@ $$
 
 또한 벽체 단부를 제외하고, 4.3.4.1.2의 전단강도 요구조건을 충족하기 위해 필요한 수평 철근의 단부는 180° 구부려 모서리 수직 보강 철근과 연결해야한다. 단일 스터럽 또는 U-스터럽의 단부는 다음 방법 중 한가지 방법으로 고정되어야 한다.
 
-① 표준 후크의 묻힘길이 <img src="../../assets/3ddb700394b29a2abdb62f53d382e32afcbe0ca2aa16dcca227505ce07df7d15.gif" alt="KCSC image"> 이상 - 스터럽의 유효묻힘길이는 부재 중앙 깊이와 <img src="../../assets/a646ca33aaaf7eb0bafd38034cd4b9f952ffe865caed5ec11cb68e442100de17.gif" alt="KCSC image">에서 후크의 시작점 (접선 지점) 사이의 거리로 취한다.
+① 표준 후크의 묻힘길이 <img src="../../assets/3ddb700394b29a2abdb62f53d382e32afcbe0ca2aa16dcca227505ce07df7d15.gif" alt="KCSC image"> 이상 - 스터럽의 유효묻힘길이는 부재 중앙 깊이와 $`d/2`$에서 후크의 시작점 (접선 지점) 사이의 거리로 취한다.
 
 ② 전단 보강근의 직경이 D-16 및 이하인 경우에는 135° 이상 구부려 <img src="../../assets/311d4371d19e7a82bce7e13d13446f4814afee1118939ed5c177edc71fb71aec.gif" alt="KCSC image">이상의 정착길이를 확보하여 길이 방향 철근에 긴결한다. 묻힘 길이 <img src="../../assets/311d4371d19e7a82bce7e13d13446f4814afee1118939ed5c177edc71fb71aec.gif" alt="KCSC image">는 부재의 높이의 1/2(<img src="../../assets/3ddb700394b29a2abdb62f53d382e32afcbe0ca2aa16dcca227505ce07df7d15.gif" alt="KCSC image">)과 후크의 시작점 (접선 지점) 사이의 거리로 취한다.
 
