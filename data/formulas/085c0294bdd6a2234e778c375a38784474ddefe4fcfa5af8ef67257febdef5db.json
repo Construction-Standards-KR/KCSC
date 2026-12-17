@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R = \\sqrt{\\frac{1}{\\xi} R_n R_D R_L (0.53 + 0.47 R_B)}"
+}

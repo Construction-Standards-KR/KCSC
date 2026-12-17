@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_B = \\frac{1}{B_1} - \\frac{1}{2 B_1^2} (1 - e^{-2 B_1})"
+}

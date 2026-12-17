@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = \\sqrt{\\frac{1}{1 + 0.63 \\left( \\frac{L + D}{L_{\\bar{z}}} \\right)^{0.63}}}"
+}
