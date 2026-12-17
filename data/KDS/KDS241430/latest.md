@@ -1236,7 +1236,7 @@ $`f`$ : 복부판 연단의 휨압축응력(MPa)으로 보강재 사이의 평�
 
 (5) 수평보강재
 
-① 수평보강재를 1단으로 사용하는 경우 그 위치는 압축플랜지로부터 $`0.2D`$부근에 배치하는 것으로 하고 수평보강재의 소요단면2차모멘트<img src="../../assets/5ef51549225c3e0ede96627999d75ab4c66a59e1eaaeaa61b0d31015e5a039fc.gif" alt="KCSC image">는 식 (4.4-20)에 의해 산출한 값 이상이 되어야 한다.
+① 수평보강재를 1단으로 사용하는 경우 그 위치는 압축플랜지로부터 $`0.2D`$부근에 배치하는 것으로 하고 수평보강재의 소요단면2차모멘트$`(I)`$는 식 (4.4-20)에 의해 산출한 값 이상이 되어야 한다.
 
 $$
 I = 5dt^3 \quad \text{단}, d/D \leqq 2 \tag{4.4-20}
@@ -1244,13 +1244,13 @@ $$
 
 ② 또한 수평보강재의 최대폭-두께비는 표 4.4-1의 ①에 의하지만, 다른 단면형태의 수직보강재를 사용하는 경우에는 이를 적용하지 않아도 된다.
 
-③ 여기서, $`j`$ : 수평보강재의 총단면의 단면2차모멘트(mm4)로 <img src="../../assets/6feea571704a41fab0800593f9a21fd9f2631b5f8fadd8079523b96ff19fda50.gif" alt="KCSC image">값 계산시의 기준축은 그림 4.4-2를 따른다.
+③ 여기서, $`j`$ : 수평보강재의 총단면의 단면2차모멘트(mm4)로 $`I`$값 계산시의 기준축은 그림 4.4-2를 따른다.
 
 ④ 수평보강재를 2단 이상 배치할 경우에는 표 4.4-6의 값을 따르지 않는다.
 
 (6) 중간수직보강재
 
-① 중간수직보강재의 소요단면2차모멘트<img src="../../assets/5ef51549225c3e0ede96627999d75ab4c66a59e1eaaeaa61b0d31015e5a039fc.gif" alt="KCSC image">는 식 (4.4-21)에 의해 산출된 값 이상이어야 한다.
+① 중간수직보강재의 소요단면2차모멘트$`(I)`$는 식 (4.4-21)에 의해 산출된 값 이상이어야 한다.
 
 $$
 I = \frac{5}{22} d_s t^3 \gamma \tag{4.4-21}
@@ -1258,9 +1258,9 @@ $$
 
 여기서, $`d_s`$: 실제 설계에서 정한 보강재 간격(mm)
 
-$`I`$: 중간수직보강재의 총단면의 단면2차모멘트(mm4)로서, <img src="../../assets/6feea571704a41fab0800593f9a21fd9f2631b5f8fadd8079523b96ff19fda50.gif" alt="KCSC image">값 계산 시의 기준축은 그림 4.4-2를 따른다.
+$`I`$: 중간수직보강재의 총단면의 단면2차모멘트(mm4)로서, $`I`$값 계산 시의 기준축은 그림 4.4-2를 따른다.
 
-<img src="../../assets/cf7159f57c3076ec6f6fb14a9c0eebb1ecb55bcf78bbf3dc6e3c38c5ccd26947.gif" alt="KCSC image">: 식 (4.4-22)에 의해서 산출한 강성비
+$`\gamma`$: 식 (4.4-22)에 의해서 산출한 강성비
 
 ② 또한, 중간수직보강재의 최대폭-두께비는 16 이하로 하지만 다른 단면 형태의 보강재를 사용할 경우에는 이를 따르지 않는다.
 
@@ -1268,7 +1268,7 @@ $$
 \gamma = 25 \left( \frac{D}{d} \right)^2 - 20 \tag{4.4-22}
 $$
 
-다만, <img src="../../assets/8098a4d52c372e9cf5612cc33f5fc564c7767c511ae81f6e9d4636bf6b184c6b.gif" alt="KCSC image">로 해야 한다.
+다만, $`\gamma \geqq 5`$로 해야 한다.
 
 (7) 구멍 뚫린 판을 가진 부재
 
@@ -1276,11 +1276,11 @@ $$
 
 구멍 뚫린 판의 치수간의 관계는 다음과 같다.
 
-<img src="../../assets/5ca462b4edcecf33bee9cdc5a88f1d48ac7a5294fce5d826ff1caf4a3f6e752e.gif" alt="KCSC image">, <img src="../../assets/8728f5297c8a41b1ab6af5816e213bf2585c5d213cf955a4cf92e829ee04b0b1.gif" alt="KCSC image">, <img src="../../assets/664ca5117ddff540bae36cf433a7eed7fc9e3490625aa6cc508f977bd18a2c4a.gif" alt="KCSC image">, <img src="../../assets/91ecb1079019a082ad4a72876a8ec58eef036f70d9c04f53b2c3de2bf8d42c5f.gif" alt="KCSC image">mm
+$`a \leqq 2c`$, $`c_1 \geqq b`$, $`c_2 \geqq 1.25b`$, $`r \geqq 40`$mm
 
 <img src="../../assets/3c0602602959c6879c7243648567925723675f9954b95c2bc31b39adb5ec22e9.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/099a52fbfb6bedfd3d731145ef6864642ef6bf3ed5893407f0dadb5e65505a4b.gif" alt="KCSC image"> : 안쪽 용접선간의 거리(mm)
+여기서, $`b`$ : 안쪽 용접선간의 거리(mm)
 
 $`t`$: 구멍 뚫린 판의 두께(mm)
 
@@ -1288,11 +1288,11 @@ $`s`$ : 안쪽 용접선으로부터 구멍까지의 최대폭(mm)
 
 $`a`$ : 응력방향에서 잰 구멍의 길이(mm)
 
-<img src="../../assets/6ad9d68335ed4649388d82a54311f2b7bb95a400bce54630a964445f58e7d10a.gif" alt="KCSC image"> : 구멍의 폭(mm)
+$`c`$ : 구멍의 폭(mm)
 
-<img src="../../assets/79273a099093676df000683972d5c1b5fa415f3472c2f68ad65bc2c69d20c0d3.gif" alt="KCSC image"> : 구멍과 구멍 사이의 판의 길이(mm)
+$`c_1`$ : 구멍과 구멍 사이의 판의 길이(mm)
 
-<img src="../../assets/38aad1a145c4c1d919cc3add3b72d458be44fbde604e8c4467278850ac3ce9d0.gif" alt="KCSC image"> : 단부 구멍의 끝과 구멍 뚫린 판 끝과의 응력방향에서 잰 최단거리(mm)
+$`c_2`$ : 단부 구멍의 끝과 구멍 뚫린 판 끝과의 응력방향에서 잰 최단거리(mm)
 
 $`\hat{r}`$ : 구멍 끝의 곡률반경(mm)
 
@@ -1314,7 +1314,7 @@ $`\hat{r}`$ : 구멍 끝의 곡률반경(mm)
 
 $`\underline{L}`$ : 4.5.4(4)에서 보여준 하중에 대한 바닥판의 지간(mm)
 
-<img src="../../assets/a336140463c4df3dbcc45ba85ac8217ba0588fc6f44dc75256c0399e37ad3bfb.gif" alt="KCSC image"> : 세로보를 단순거더로 보고 계산한 지간 중앙의(궤도-구조물간의 상호작용을 제외한) 주하중에 의한 휨모멘트.
+$`\mathcal{M}_0`$ : 세로보를 단순거더로 보고 계산한 지간 중앙의(궤도-구조물간의 상호작용을 제외한) 주하중에 의한 휨모멘트.
 
 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트
 
@@ -1468,7 +1468,7 @@ $$
 \text{아래쪽 배력철근 } \alpha = \left( 1 - 0.25 \frac{L}{b} \right) \left( 1 - 0.8 \frac{v}{b} \right) \tag{4.5-1}
 $$
 
-다만, <img src="../../assets/eaa0abc2cc391e46c3616a1f39bd003a3ffda44e3d6233f6e28b671f936e7f21.gif" alt="KCSC image">의 경우에는 <img src="../../assets/87b6669fbaa4fed1a55703647fab8b0a89ec12ab14d0dba0063070430c66e2fd.gif" alt="KCSC image">일 때 $`\alpha`$값을 사용한다.
+다만, $`\frac{L}{b} > 2.5`$의 경우에는 $`\frac{L}{b} = 2.5`$일 때 $`\alpha`$값을 사용한다.
 
 ㉯ 슬래브 연단부근 재하의 경우
 
@@ -1476,7 +1476,7 @@ $$
 \text{위쪽 배력철근 } \alpha = \frac{L}{8000} \left( 1 - 2 \frac{v}{b} \right) \tag{4.5-2}
 $$
 
-여기서, $`v`$, $`i`$는 지간직각방향의 하중폭(mm) 및 유효폭(mm), <img src="../../assets/b9a04c0e99d256441423662e6109638cd026f10846a47dc85b18e0577e119d07.gif" alt="KCSC image">은 지간(mm)이다.
+여기서, $`v`$, $`i`$는 지간직각방향의 하중폭(mm) 및 유효폭(mm), $`\underline{r}`$은 지간(mm)이다.
 
 나. 1방향 슬래브의 배근철근은 일반적으로 정철근의 바로 위, 부철근의 바로 밑에 배치한다.
 
@@ -1550,11 +1550,11 @@ $`p`$   : 힘 작용방향에 평행인 방향의 볼트간 거리(mm)
 
 : 볼트와 모재의 허용전단응력비
 
-<img src="../../assets/36be2b8e5124497c95a83de64d8e1f3644197a8cfdecf4ba0c2fcbe642de1fc2.gif" alt="KCSC image">  : 볼트 한 개에 작용하는 힘(kN)
+$`c_1`$  : 볼트 한 개에 작용하는 힘(kN)
 
-<img src="../../assets/845b5e4bebacb78b2e4d2962662657a1f510b56a052df902652b6927b44b5ccc.gif" alt="KCSC image">  : 교축방향 이음의 고장력볼트 한 개에 작용하는 힘(kN)
+$`p_h`$  : 교축방향 이음의 고장력볼트 한 개에 작용하는 힘(kN)
 
-<img src="../../assets/181e579639f06965aef5f66ec37fc0696271179518f5f61799a567db25f8f3b5.gif" alt="KCSC image">  : 고장력볼트 한 개의 허용력(kN)
+$`p_c`$  : 고장력볼트 한 개의 허용력(kN)
 
 #### 4.6.2 용접이음
 
@@ -1726,13 +1726,13 @@ $$
 \rho = \frac{P}{n} \leqq \rho_a \tag{4.6-4}
 $$
 
-여기서, <img src="../../assets/36be2b8e5124497c95a83de64d8e1f3644197a8cfdecf4ba0c2fcbe642de1fc2.gif" alt="KCSC image">: 볼트 및 핀 1개에 작용하는 힘(kN)
+여기서, $`c_1`$: 볼트 및 핀 1개에 작용하는 힘(kN)
 
 $`\mathcal{F}`$ : 이음부에 작용하는 힘(kN)
 
 $`\eta`$ : 이음에 사용한 볼트의 수(&lt;그림 4.6.8&gt; 참조)
 
-<img src="../../assets/f7ce9b4b0e20d0344bac6c9e9307743094bafc9e238204034a41b44b9fc3874f.gif" alt="KCSC image">: 볼트 및 핀 1개의 허용력(kN)
+$`p_a`$: 볼트 및 핀 1개의 허용력(kN)
 
 ② 고장력볼트를 이용한 마찰이음의 경우에는 볼트 1개의 허용력은 표 4.2-10에 규정한 값에 따라 계산한다.
 
@@ -1754,17 +1754,17 @@ $$
 \rho = \frac{M}{\sum y_i^2} y_i \leqq \frac{y_i}{y_n} \rho_a \tag{4.6-5}
 $$
 
-여기서, <img src="../../assets/36be2b8e5124497c95a83de64d8e1f3644197a8cfdecf4ba0c2fcbe642de1fc2.gif" alt="KCSC image"> : 볼트 1개에 작용하는 힘(kN)
+여기서, $`c_1`$ : 볼트 1개에 작용하는 힘(kN)
 
-<img src="../../assets/181e579639f06965aef5f66ec37fc0696271179518f5f61799a567db25f8f3b5.gif" alt="KCSC image"> : 볼트 1개의 허용력(kN)
+$`p_c`$ : 볼트 1개의 허용력(kN)
 
 $`M`$ : 휨모멘트(kN-mm)
 
-<img src="../../assets/10e25ee531fb5effb7e8b074c9d0933b9ca0d29489037205a55b1cb604a567ba.gif" alt="KCSC image"> : 판의 중립축으로부터 볼트까지의 거리(mm)
+$`\mathcal{U}_a`$ : 판의 중립축으로부터 볼트까지의 거리(mm)
 
-<img src="../../assets/fd4ccf423373fecb70a8aa4d64436c62a219ad53d5c7f539a353b30b3262373a.gif" alt="KCSC image"> : 접합선의 한쪽 편에 있는 볼트군의 집합
+$`\Sigma`$ : 접합선의 한쪽 편에 있는 볼트군의 집합
 
-<img src="../../assets/d94aca5d9ea8b5ff168e08f5dad976eaac250a687cee4a60809bdf454491d518.gif" alt="KCSC image"> : 판의 중립축으로부터 가장자리 볼트까지의 거리. 다만, 같은 연결부의 플랜지를 볼트로 연결한 경우에는 중립축으로부터 플랜지의 압축연 또는 인장연까지의 거리(mm)
+$`\mathcal{H}_{\pi}`$ : 판의 중립축으로부터 가장자리 볼트까지의 거리. 다만, 같은 연결부의 플랜지를 볼트로 연결한 경우에는 중립축으로부터 플랜지의 압축연 또는 인장연까지의 거리(mm)
 
 ③ 축방향력, 휨모멘트 및 전단력이 함께 작용하는 복부판을 연결할 경우의 볼트는 식 (4.6-6)을 만족하도록 설계한다.
 
@@ -1772,13 +1772,13 @@ $$
 \sqrt{(\rho_p + \rho_m)^2 + \rho_s^2} \leqq \rho_a \tag{4.6-6}
 $$
 
-여기서, <img src="../../assets/64dff236ca517bf7c34a8d7b4cfaeeee4284fac4bb0956045b7370cdfda28fb7.gif" alt="KCSC image"> : 축방향력에 의한 볼트 1개의 작용력(kN)
+여기서, $`\rho_1`$ : 축방향력에 의한 볼트 1개의 작용력(kN)
 
-<img src="../../assets/2eefba7fa4c1a5113ecad2c8f543d86c8f83bd6f29edebb42f4f7793b96e1fb7.gif" alt="KCSC image"> : 휨모멘트에 의한 볼트 1개의 작용력(kN)
+$`\rho_{\pi}`$ : 휨모멘트에 의한 볼트 1개의 작용력(kN)
 
-<img src="../../assets/cd4622f848b5fed925177d33309f78b5d6f61e1650523993350acaca3ef223c4.gif" alt="KCSC image"> : 전단력에 의한 볼트 1개의 작용력(kN)
+$`\rho_S`$ : 전단력에 의한 볼트 1개의 작용력(kN)
 
-<img src="../../assets/181e579639f06965aef5f66ec37fc0696271179518f5f61799a567db25f8f3b5.gif" alt="KCSC image"> : 볼트 1개의 허용력(kN)
+$`p_c`$ : 볼트 1개의 허용력(kN)
 
 ④ 플랜지 또는 복부판을 교축방향으로 따라가며 서로를 볼트이음하는 경우는 식 (4.6-7)을 만족하도록 설계한다.
 
@@ -1786,19 +1786,19 @@ $$
 \rho_h = \frac{S Q}{I} \frac{p}{n} \leqq \rho_a \tag{4.6-7}
 $$
 
-여기서, <img src="../../assets/845b5e4bebacb78b2e4d2962662657a1f510b56a052df902652b6927b44b5ccc.gif" alt="KCSC image"> : 교축방향 이음의 고장력볼트 1개에 작용하는 힘(kN)
+여기서, $`p_h`$ : 교축방향 이음의 고장력볼트 1개에 작용하는 힘(kN)
 
 $`\underline{c}`$ : 계산 단면에 작용하는 전단력(kN)
 
-<img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> : 이음선 외측 총단면의 단면1차모멘트로 플레이트거더 총단면의 중립축에 대한 값(mm3)
+$`\mathfrak{c}`$ : 이음선 외측 총단면의 단면1차모멘트로 플레이트거더 총단면의 중립축에 대한 값(mm3)
 
 $`j`$ : 부재 총단면의 중립축에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/4309b2eaccb6c2d808e12cf37d4e215fadea0f2f0b6506a40f7bb51bdc72dd01.gif" alt="KCSC image"> : 고장력볼트의 피치(mm)
+$`\mathfrak{z}`$ : 고장력볼트의 피치(mm)
 
-<img src="../../assets/2d4b9b7b5af4d525e3a2da3ce0add42255c02359df1a08ece2df1a9de48d5d7a.gif" alt="KCSC image"> : 접합선에 직각 방향의 볼트의 수
+$`\mathfrak{n}`$ : 접합선에 직각 방향의 볼트의 수
 
-<img src="../../assets/f7ce9b4b0e20d0344bac6c9e9307743094bafc9e238204034a41b44b9fc3874f.gif" alt="KCSC image">: 볼트 1개의 허용력(kN)
+$`p_a`$: 볼트 1개의 허용력(kN)
 
 (6) 이음판의 설계
 
@@ -1836,17 +1836,17 @@ $`f_c`$ : &lt;표 4.2.12&gt;에 규정된 허용응력(MPa)의 상한값
 
 ① 인장재의 순단면적은 판의 순폭과 판두께의 곱으로 한다. 이 경우 재편의 순폭은 총폭에서 볼트구멍의 폭을 뺀 것으로 한다. 다만 접시머리볼트의 경우는 총단면적에서 볼트 줄기단면 및 접시머리부 공제면적을 뺀 것으로 한다.
 
-② 볼트구멍을 지그재그로 연결한 임의의 단면에 있어서 재편의 순폭은 총폭에서 그 단면의 인접 볼트구멍에 대해 순차로 식 (4.6-9)에 의한 폭 <img src="../../assets/3765bc6d1930ba35fa0328f454aab554ae6ab244da740a0bb0719a5016958b99.gif" alt="KCSC image">를 뺀 것으로 한다.
+② 볼트구멍을 지그재그로 연결한 임의의 단면에 있어서 재편의 순폭은 총폭에서 그 단면의 인접 볼트구멍에 대해 순차로 식 (4.6-9)에 의한 폭 $`\mathfrak{u}`$를 뺀 것으로 한다.
 
 $$
 w = d - \frac{p^2}{4q} \tag{4.6-9}
 $$
 
-여기서, <img src="../../assets/62403b3337259e378f6dd02fd56439a8b2c38085fe44e8c5653eddb669ba2427.gif" alt="KCSC image"> : 볼트구멍의 지름(mm)
+여기서, $`\dot{a}`$ : 볼트구멍의 지름(mm)
 
-<img src="../../assets/4309b2eaccb6c2d808e12cf37d4e215fadea0f2f0b6506a40f7bb51bdc72dd01.gif" alt="KCSC image">  : 볼트의 피치(mm)
+$`\mathfrak{z}`$  : 볼트의 피치(mm)
 
-<img src="../../assets/4cfdcbad7a8ef768cf387fcad7638add0dc3a6c36b322e50a7c0c1c2283a7279.gif" alt="KCSC image"> : 볼트의 선간거리(mm)
+$`\mathfrak{a}`$ : 볼트의 선간거리(mm)
 
 ③ T형, ＋형, 박스형 등의 조합단면의 부재에 있어서는 단면을 구성하는 재편마다 ① 및 ②에 의한 방법으로 계산한다.
 
@@ -1868,17 +1868,17 @@ $$
 
 여기서, $`t`$ : 외측 판 또는 형강의 두께(mm)
 
-<img src="../../assets/4309b2eaccb6c2d808e12cf37d4e215fadea0f2f0b6506a40f7bb51bdc72dd01.gif" alt="KCSC image"> : 피치, 힘 작용방향의 볼트간 거리(mm)
+$`\mathfrak{z}`$ : 피치, 힘 작용방향의 볼트간 거리(mm)
 
-<img src="../../assets/4cfdcbad7a8ef768cf387fcad7638add0dc3a6c36b322e50a7c0c1c2283a7279.gif" alt="KCSC image"> : 게이지, 힘 작용직각방향의 볼트선간 거리(mm)
+$`\mathfrak{a}`$ : 게이지, 힘 작용직각방향의 볼트선간 거리(mm)
 
-(<img src="../../assets/4cfdcbad7a8ef768cf387fcad7638add0dc3a6c36b322e50a7c0c1c2283a7279.gif" alt="KCSC image"> 및 <img src="../../assets/4309b2eaccb6c2d808e12cf37d4e215fadea0f2f0b6506a40f7bb51bdc72dd01.gif" alt="KCSC image">는 그림 4.6-12 참조)
+($`\mathfrak{a}`$ 및 $`\mathfrak{z}`$는 그림 4.6-12 참조)
 
 일반적인 경우            지그재그 배치의 경우
 
 <img src="../../assets/a32e813b4b77f816f65bd69bf375862a94cdf33b8d6220ac76533d8c74972a19.gif" alt="KCSC image">
 
-그림 4.6-12 볼트의 피치(<img src="../../assets/0c17acf9fd08949d0c2ca659234e7dcf63c238cc2d4678297ed749c70277e20a.gif" alt="KCSC image">)와 선간거리(<img src="../../assets/044d26c1fde1cbf43f98a4229dad311318d2d078e371419666f0c832605a29b1.gif" alt="KCSC image">)
+그림 4.6-12 볼트의 피치($`\mathfrak{x}`$)와 선간거리($`\mathfrak{q}`$)
 
 ② 인장재를 이음하는 볼트의 힘작용방향 최대 중심간격은 <img src="../../assets/1bcf4c96ec0448d83a8ef820d99a5f769bd4b4b22c87da47f343b3f2adf19fc0.gif" alt="KCSC image">로 한다. 또한, 300 mm를 초과해서는 안 된다.
 
@@ -2150,7 +2150,7 @@ $$
 
 $`\underline{c}`$  : 계산하는 단면에 작용하는 전단력(N)
 
-<img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> : 총단면의 중립축에 관한 플랜지판의 단면1차모멘트(mm3)
+$`\mathfrak{c}`$ : 총단면의 중립축에 관한 플랜지판의 단면1차모멘트(mm3)
 
 $`j`$ : 플레이트거더의 총단면의 중립축에 대한 단면2차모멘트(mm4)
 
@@ -2270,7 +2270,7 @@ $$
 
 <img src="../../assets/2d8d4344e2204b358f6bd28a8f37a7356ea8e3be1cb12ced3bbb272c4d23ee24.gif" alt="KCSC image">       : 바닥판과 강거더와의 접촉부에서 바닥판 헌치하단의 폭(mm)
 
-<img src="../../assets/62403b3337259e378f6dd02fd56439a8b2c38085fe44e8c5653eddb669ba2427.gif" alt="KCSC image">       : 스터드 줄기의 지름(mm)
+$`\dot{a}`$       : 스터드 줄기의 지름(mm)
 
 <img src="../../assets/ed9fa99bfdc5717af0a543f0eb419be25b1bef4cd612c58340f2607cbbfda41d.gif" alt="KCSC image">       : 콘크리트의 탄성계수(MPa)
 
@@ -2630,7 +2630,7 @@ $`\dot{a}`$  : 스터드의 줄기지름(mm)
 
 나. 스터드는 교축직각방향으로는 2개 이상을 배치한다.
 
-다. 스터드의 최소 중심간격은 교축방향에 있어서<img src="../../assets/7a5797cc5fe10614c93b9ebb89aff871d7873fd7c3d4a602ad4d57b5724517ab.gif" alt="KCSC image">(단, 100mm 이상)로 하고 교축직각 방향에 있어서는 <img src="../../assets/fdaf4c879bcdffd3501184a3567f7cd29917580944338141d206e831198fdabf.gif" alt="KCSC image">로 한다. 여기서, <img src="../../assets/62403b3337259e378f6dd02fd56439a8b2c38085fe44e8c5653eddb669ba2427.gif" alt="KCSC image">는 스터드 줄기의 지름이다.
+다. 스터드의 최소 중심간격은 교축방향에 있어서<img src="../../assets/7a5797cc5fe10614c93b9ebb89aff871d7873fd7c3d4a602ad4d57b5724517ab.gif" alt="KCSC image">(단, 100mm 이상)로 하고 교축직각 방향에 있어서는 <img src="../../assets/fdaf4c879bcdffd3501184a3567f7cd29917580944338141d206e831198fdabf.gif" alt="KCSC image">로 한다. 여기서, $`\dot{a}`$는 스터드 줄기의 지름이다.
 
 라. 스터드와 강거더 플랜지 연단과의 최소 순간격은 25 mm로 한다.
 

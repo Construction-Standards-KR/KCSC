@@ -100,7 +100,7 @@ KDS 24 10 10 (1.2)의 관련 용어를 따른다.
 
 <img src="../../assets/8196798f14f194d166d46fc3cacd09f32c5d2fef6fb83f162e2bc3d292965ae3.gif" alt="KCSC image">  : 충격 또는 이에 따른 단면력
 
-<img src="../../assets/b9a04c0e99d256441423662e6109638cd026f10846a47dc85b18e0577e119d07.gif" alt="KCSC image">  : 활하중 또는 이에 따른 단면력
+$`\underline{r}`$  : 활하중 또는 이에 따른 단면력
 
 <img src="../../assets/916c428f3d4365c44938e5e9cb4a5e3fa1ad33ed699fa35194d11d4be62b3771.gif" alt="KCSC image"> : 활하중에 의한 차량횡하중
 
