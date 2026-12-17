@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_a = \\frac{E}{Z_t + Z_{PE}} = \\frac{220}{0.005636 + j0.02339 + 0.006007 + j0.001056} = 8,125"
+}

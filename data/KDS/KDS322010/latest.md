@@ -580,15 +580,15 @@ $`S = \frac{\sqrt{t}}{k} \times I`$ $`= \frac{\sqrt{t}}{136} \times I`$ ㎟
 
 $`I_g = \frac{3 \times 100}{Z_1 + Z_2 + Z_0} \times \text{기준전류}(\frac{100MVA}{\sqrt{3} \times 22.9kV})`$
 
-$`Z_1 = Z_2 = Z_t + Z_{l1}`$ <img src="../../assets/05cf807146fd90f72512034812709cdd303a95a17c919030316553f4adb8d386.gif" alt="KCSC image">
+$`Z_1 = Z_2 = Z_t + Z_{l1}`$ $`Z_0 = Z_t + Z_{l0} + (3 \times NGR)`$
 
-<img src="../../assets/3c9b261ae8bf3d77cbec720a4bec9839729f1a74368dc1aa4efc71e5c70e150d.gif" alt="KCSC image">
+$`Z_t : \text{한전 배전용변압기 } \%Z`$
 
-<img src="../../assets/0f0fb761593936daaf50033bf49375c5a700e978a48cc28300761d820d81c30a.gif" alt="KCSC image">
+$`(\text{정상분 } Z_{HM}, \text{ 영상분 } Z_{ML} \text{ 적용})`$
 
-<img src="../../assets/b5463ed38f274fcbd9e6c3c3cd020156850feb6ebe46b1f051602666e97b6e36.gif" alt="KCSC image">
+$`Z_{l1} : \text{선로의 정상 } \%Z`$
 
-<img src="../../assets/4f9c6b6e3774c63cb87abd262e49e638d5575b748c6753ee513870eeaa417eee.gif" alt="KCSC image">
+$`Z_{l0} : \text{선로의 영상 } \%Z`$
 
 #### 3.2 보호도체 산정 예시(22.9 kV 가공배전선로 1 km)
 
@@ -596,45 +596,45 @@ $`Z_1 = Z_2 = Z_t + Z_{l1}`$ <img src="../../assets/05cf807146fd90f7251203481270
 
 (1) 배전계통 100 MVA 기준 %임피던스 산출
 
-① 배전용 변압기 (<img src="../../assets/7b5bd018cc5d833ff5857459edc2a3c44a31ba25ce9756a9fefc62b6f6bc0869.gif" alt="KCSC image">)
+① 배전용 변압기 ($`Z_t`$)
 
-<img src="../../assets/5a512644b717405efe55b9da7c62c2cb5f9beb63fd985091e5ae1f1100c8abec.gif" alt="KCSC image">
+$`Z_{HM} = \frac{\text{기준용량}}{\text{자기용량}} \times \%Z = \frac{100}{60} \times 20 = j33.33[\%]`$
 
-<img src="../../assets/d34d0d6f540969aab9c5025b8292b0aa93399818ca8ac91744c32b16367adb06.gif" alt="KCSC image">
+$`Z_{ML} = \frac{\text{기준용량}}{\text{자기용량}} \times \%Z = \frac{100}{20} \times 3 = j15[\%]`$
 
-② 배전선로 (<img src="../../assets/d0741faebc0e0b3212f0be803122c6cb5c9f1f92754a80b35120db4d166fe0cf.gif" alt="KCSC image">) ACSR 160 ㎟(DS-4920부표)
+② 배전선로 ($`Z_{l1}`$) ACSR 160 ㎟(DS-4920부표)
 
-<img src="../../assets/06c7d3d90c98697db015c3b7b0e364733cec2ef747fa37311a3f775ccdb21b10.gif" alt="KCSC image">
+$`Z_{l1} = 3.47 + j7.46[\%]`$
 
-③ 배전선로(<img src="../../assets/996015604d269305365d4ea02819d627d53570c631c89752a31cb95ac61c8659.gif" alt="KCSC image">) ACSR 160 ㎟-95 ㎟(DS-4920 부표)
+③ 배전선로($`Z_{l0}`$) ACSR 160 ㎟-95 ㎟(DS-4920 부표)
 
-<img src="../../assets/200c416fa27a2b32d8643ea8281549a053f85a9681c9a21ce592b4ce596cf6cc.gif" alt="KCSC image">
+$`Z_{l0} = 11.99 + j29.26[\%]`$
 
-④ <img src="../../assets/dd138b622f6ba76c31d5cc701d8fba6b44f9a460f2f192720845ab8f201cf8c2.gif" alt="KCSC image">
+④ $`Z_{NGR} = j0.6 \times \frac{\text{기준용량}}{10 \times V^2} = j0.6 \times \frac{100,000}{10 \times 22.9^2} = j11.44 [\%]`$
 
-⑤ 정상 및 역상 %임피던스(<img src="../../assets/d58fcb8ecc5c4eb7fbadc5b41299696d5969205096af41c37de019708e9b95e3.gif" alt="KCSC image">)합계
+⑤ 정상 및 역상 %임피던스($`Z_1, Z_2`$)합계
 
-<img src="../../assets/aaa4dcec9b398be51a5ee901e5011cc73a4825fb7158b8c172ee99eb573ab05c.gif" alt="KCSC image">
+$`Z_1 = Z_2 = Z_{HM} + Z_{l1} = j33.33 + 3.47 + j7.46`$
 
-<img src="../../assets/1abcb4e444b8c9e1a21980d826e5e06bc71e12cdedb5e933c762c5c71e196bd0.gif" alt="KCSC image">
+$`= 3.47 + j40.79 [\%]`$
 
-⑥ 영상 %임피던스(<img src="../../assets/767b52fdbc83ac4725de6d22dde7a33b2a1dc1602634b805ea0d0d4c9036419c.gif" alt="KCSC image">)합계
+⑥ 영상 %임피던스($`Z_0`$)합계
 
-<img src="../../assets/5f322608e01e222ef81f6f3ed6775a051cc9111f78a832f1fff6f0229b919572.gif" alt="KCSC image">
+$`Z_0 = Z_{ML} + Z_{l0} + (3 \times NGR)`$
 
-<img src="../../assets/f67da25209957506d1babbcde72fc1cc8e4901843b26b011a93e53e63e8a5c61.gif" alt="KCSC image">\[%\]
+$`= j15 + 11.99 + j29.26 + (3 \times j11.44) = 11.99 + j78.58`$\[%\]
 
 (2) 지락전류 산정
 
-<img src="../../assets/d278fc5e109beaf4640e93cb0c72b7f211a451535b2dce22ec6653efdccdcbda.gif" alt="KCSC image">
+$`I_g = \frac{3 \times 100}{Z_1 + Z_2 + Z_0} \times \frac{100MVA}{\sqrt{3} \times 22.9kV}`$
 
-<img src="../../assets/15e3b8189c655563457a54c8ce5e57c8579c1f033bbd9a005173cb7fd72a70a9.gif" alt="KCSC image">
+$`= \frac{3 \times 100}{2(3.47 + j40.79) + (11.99 + j78.58)} \times \frac{100,000}{\sqrt{3} \times 22.9}`$
 
 = 4,712.9 A
 
 (3) 보호도체 굵기 산정
 
-<img src="../../assets/ba74ccfe0d0a5ff83facee82ce6cd98a6418f36a38f6ce04c0f7ab7d95c8b42f.gif" alt="KCSC image"> ㎟
+$`S = \frac{\sqrt{t}}{k} I_g = \frac{\sqrt{1}}{136} \times 4,712.9 = 34.65`$ ㎟
 
 따라서, 22.9 kV 수전설비 배전반외함의 보호도체는 비닐절연전선 35 ㎟ 이상을 선정한다.
 
@@ -758,13 +758,13 @@ $`S = \frac{\sqrt{t}}{k} \times I`$ $`= \frac{\sqrt{t}}{136} \times I`$  ㎟
 
 전력계통의 1선 지락사고전류 계산식 다음과 같다.
 
-<img src="../../assets/c812f5d0880ec5b972b83240d9bff8681adc35b2ba5398d38510fdc1cd82b0b5.gif" alt="KCSC image"> A
+$`I_g = \frac{\sqrt{3}V}{Z_1 + Z_2 + Z_0}`$ A
 
 (Z\_1, Z\_2 : 정상, 역상 임피던스   Z\_0 : 영상 임피던스)
 
-그러나, 구내 3상 4선식 배전계통의 경우 보호도체는 변압기 중성점에 연결되어 있어 1선 지락사고는 선도체와 보호도체가 단락된 상태이므로 이것은 단상 단락사고로 해석할 수 있으며, 1선 지락사고 점에서 전원까지 사고계통의 전체 고장임피던스와 전원전압에 의거하여 다음 식으로 1선 지락사고전류를 산출할 수 있다.           <img src="../../assets/ad4c6c5581b537602799eacf3413691ad6b53d4f4a6a8a04dad72ca3d1ef9a51.gif" alt="KCSC image"> A
+그러나, 구내 3상 4선식 배전계통의 경우 보호도체는 변압기 중성점에 연결되어 있어 1선 지락사고는 선도체와 보호도체가 단락된 상태이므로 이것은 단상 단락사고로 해석할 수 있으며, 1선 지락사고 점에서 전원까지 사고계통의 전체 고장임피던스와 전원전압에 의거하여 다음 식으로 1선 지락사고전류를 산출할 수 있다.           $`I_g = \frac{V/\sqrt{3}}{Z} = \frac{E}{Z_t + Z_l + Z_{PE}}`$ A
 
-<img src="../../assets/7b5bd018cc5d833ff5857459edc2a3c44a31ba25ce9756a9fefc62b6f6bc0869.gif" alt="KCSC image"> : 변압기 임피던스  $`Z_l`$ : 선도체 임피던스
+$`Z_t`$ : 변압기 임피던스  $`Z_l`$ : 선도체 임피던스
 
 $`Z_{PE}`$ : 보호도체 임피던스
 
@@ -772,7 +772,7 @@ $`Z_{PE}`$ : 보호도체 임피던스
 
 ③ 변압기 임피던스 계산식(변압기의 %임피던스를 변압기 임피던스로 환산)
 
-<img src="../../assets/5e6ed49f0f29aa82c5edebb7073034d42de1cae927545cc9a8c141484fbe2e3d.gif" alt="KCSC image"> <img src="../../assets/eb18ab4199ba4f07d799f215247b8be720b94d2e623c09f74eade9e40faa6eda.gif" alt="KCSC image"> Ω
+$`Z = \frac{V^2 \times \%Z}{P[VA]} \times \frac{1}{100}`$ $`= \frac{V^2 \times \%Z}{P[kVA]} \times 10^{-5}`$ Ω
 
 ④ 보호도체온도 160℃ 일 때 저항조정계수 산출
 
@@ -794,15 +794,15 @@ $`\delta_{b} = [1 + 0.00393(160 - 20)] \times 0.83577 = 1.2956`$
 
 <table><tbody><tr> <td> 여기서, 보호도체는 변압기 중성점보호도체와 저압배전반 금속외함 보호도체이며, 주접지단자함까지 배선거리는 각각 5 m, 전체 배선거리 10 m로 한다. </td></tr></tbody></table>
 
-(1) 변압기용량- 300 kVA 이하(%Z = 5%, <img src="../../assets/044675430f55509e9fa1990e282aa93e4081365632b0d8f0878315f24f346a3f.gif" alt="KCSC image">)
+(1) 변압기용량- 300 kVA 이하(%Z = 5%, $`X/R = 4.15`$)
 
 ① 변압기 임피던스 산출
 
-<img src="../../assets/d2122b9827dfd4999d05cd26903c2fa812ead8133edb96044762052473e45f7e.gif" alt="KCSC image"> Ω
+$`Z_t = \frac{V^2 \times \%Z}{P(kVA)} \times 10^{-5} = \frac{380^2 \times 5}{300} \times 10^{-5} = 0.024066`$ Ω
 
-<img src="../../assets/bc3a4a79b628a7a42b089058f1b994908626dede667930cafe888bcb3bae4566.gif" alt="KCSC image"> Ω
+$`R_t = \frac{Z_t}{\sqrt{1 + (X/R)^2}} = \frac{0.02406}{\sqrt{1 + (4.15)^2}} = 0.005636`$ Ω
 
-<img src="../../assets/10d38e5797fa93c46409e17b567bdb493e5d6e50d145acb619000079cbb84c3d.gif" alt="KCSC image"> Ω
+$`X_t = \frac{Z_t}{\sqrt{1 + 1/(X/R)^2}} = \frac{0.02406}{\sqrt{1 + 1/(4.15)^2}} = j0.02339`$ Ω
 
 ② 보호도체 임피던스
 
@@ -820,23 +820,23 @@ $`Z_{PE}`$ = \[(0.4637×1.2956)+j 0.1056\]÷1000×10
 
 ③ 1선 지락전류 산출
 
-<img src="../../assets/d6be41cb3155a9c3f8b9ae93f304e719724b3ad59544230e455e496d49871d45.gif" alt="KCSC image"> A
+$`I_a = \frac{E}{Z_t + Z_{PE}} = \frac{220}{0.005636 + j0.02339 + 0.006007 + j0.001056} = 8,125`$ A
 
 ④ 보호도체 굵기 산출
 
-<img src="../../assets/8fee814e904e88e37db91edd1e3577dcb563c9e264a9ca6ba832235509055cd6.gif" alt="KCSC image"> ㎟
+$`S = \frac{\sqrt{t}}{k} I_a = \frac{\sqrt{0.5}}{136} \times 8,125 = 42.2`$ ㎟
 
 따라서, 보호도체 50 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(2) 변압기용량 - 500 kVA(%Z = 5%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 4.69)
+(2) 변압기용량 - 500 kVA(%Z = 5%, $`X/R =`$ 4.69)
 
 ① 변압기 임피던스 산출
 
-<img src="../../assets/91abecb1504b1c23faf1c2c0eed978690530cf92c7e569ffeeddb5a25068cf7a.gif" alt="KCSC image"> Ω
+$`Z_t = \frac{V^2 \times \%Z}{P(kVA)} \times 10^{-5} = \frac{380^2 \times 5}{500} \times 10^{-5} = 0.01444`$ Ω
 
-<img src="../../assets/12d69edd9644ae0950a949d41d080b9353151bec71354c6dd2cfdb7940394074.gif" alt="KCSC image"> Ω
+$`R_t = \frac{Z_t}{\sqrt{1 + (X/R)^2}} = \frac{0.01444}{\sqrt{1 + (4.69)^2}} = 0.003011`$ Ω
 
-<img src="../../assets/4df134daef235c06cc9d44b142ca6f7f1b907aa204dc6eb1bf3d5dc4b99922b4.gif" alt="KCSC image"> Ω
+$`X_t = \frac{Z_t}{\sqrt{1 + 1/(X/R)^2}} = \frac{0.01444}{\sqrt{1 + 1/(4.69)^2}} = j0.014122`$ Ω
 
 ② 보호도체 임피던스
 
@@ -862,7 +862,7 @@ $`Z_{PE}`$ = \[(0.3217×1.2956)+j 0.1012\]÷1000×10
 
 따라서, 보호도체 70 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(3) 변압기용량 - 750 kVA(%Z = 6%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 5.24)
+(3) 변압기용량 - 750 kVA(%Z = 6%, $`X/R =`$ 5.24)
 
 ① 변압기 임피던스 산출
 
@@ -896,7 +896,7 @@ $`Z_{PE}`$ = \[(0.2324×1.2956)+j 0.1056\]÷1000×10
 
 따라서, 보호도체 95 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(4) 변압기용량 - 1,000 kVA(%Z = 6%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 5.71)
+(4) 변압기용량 - 1,000 kVA(%Z = 6%, $`X/R =`$ 5.71)
 
 ① 변압기 임피던스 산출
 
@@ -930,7 +930,7 @@ $`Z_{PE}`$ = \[(0.185×1.2956)+j 0.0995\]÷1000×10
 
 따라서, 보호도체 120 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(5) 변압기용량 - 1,250 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 6.14)
+(5) 변압기용량 - 1,250 kVA(%Z = 7%, $`X/R =`$ 6.14)
 
 ① 변압기 임피던스 산출
 
@@ -964,7 +964,7 @@ $`Z_{PE}`$ = \[(0.185×1.2956)+j 0.0995\]÷1000×10
 
 따라서, 보호도체 120 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(6) 변압기용량 - 1,500 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 6.54)
+(6) 변압기용량 - 1,500 kVA(%Z = 7%, $`X/R =`$ 6.54)
 
 ① 변압기 임피던스 산출
 
@@ -998,7 +998,7 @@ $`Z_{PE}`$ = \[(0.1508×1.2956)+j0.0992\]÷1000×10
 
 따라서, 보호도체 150 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(7) 변압기용량 - 1,750 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 6.92)
+(7) 변압기용량 - 1,750 kVA(%Z = 7%, $`X/R =`$ 6.92)
 
 ① 변압기 임피던스 산출
 
@@ -1032,7 +1032,7 @@ $`Z_{PE}`$ = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
 
 따라서, 보호도체 185 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(8) 변압기용량 - 2,000 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 7.29)
+(8) 변압기용량 - 2,000 kVA(%Z = 7%, $`X/R =`$ 7.29)
 
 ① 변압기 임피던스 산출
 
@@ -1066,7 +1066,7 @@ $`Z_{PE}`$ = \[(0.1216×1.2956)+j 0.0999\]÷1000×10
 
 따라서, 보호도체 185 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(9) 변압기용량 - 2,500 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 10.47)
+(9) 변압기용량 - 2,500 kVA(%Z = 7%, $`X/R =`$ 10.47)
 
 ① 변압기 임피던스 산출
 
@@ -1100,7 +1100,7 @@ $`Z_{PE}`$ = \[(0.0942×1.2956)+j 0.0993\]÷1000×10
 
 따라서, 보호도체 240 ㎟ 이상을 선정하며, 배전반 내의 공통 보호도체(버스바 등)는 이 굵기 이상으로 한다.
 
-(10) 변압기용량 - 3,000 kVA(%Z = 7%, <img src="../../assets/4d657b509c9e72ca462d59de7ba979d7cf07f1f7507f2307e32b0ab11fd08cca.gif" alt="KCSC image"> 10.8)
+(10) 변압기용량 - 3,000 kVA(%Z = 7%, $`X/R =`$ 10.8)
 
 ① 변압기 임피던스 산출
 
