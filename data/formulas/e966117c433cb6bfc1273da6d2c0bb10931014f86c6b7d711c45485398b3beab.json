@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_L = \\sum_{j=1}^m \\frac{4 k_j (1 + 0.5 \\beta_j) \\beta_j}{\\pi} \\frac{(n_L / n_{pj})^2}{[1 - (n_L / n_{pj})^2\\}^2 + 4 \\beta_j^2 (n_L / n_{pj})^2]}"
+}

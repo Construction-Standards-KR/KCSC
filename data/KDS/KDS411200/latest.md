@@ -1864,7 +1864,7 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 (6) 굴뚝, 탱크, 옥상설비 및 이와 유사한 건축구조물
 
-굴뚝, 탱크, 옥상설비 및 이와 유사한 건축구조물의 주골조설계용 풍력계수 $`C_{D}`$는 표 5.7-11에 따른다. 단면의 형태, 표면조건 및 단면 최소치수에 대한 높이의 비에 따라 적용한다. 옥상 위에 설치한 팔각뿔 형태 첨탑건축구조물의 풍력계수<img src="../../assets/ae8467c34bd1d2b1ba3851076025dfec14b5680316b30fd85a37e510d91f312a.gif" alt="KCSC image">는 표 5.7-12에 따른다.
+굴뚝, 탱크, 옥상설비 및 이와 유사한 건축구조물의 주골조설계용 풍력계수 $`C_{D}`$는 표 5.7-11에 따른다. 단면의 형태, 표면조건 및 단면 최소치수에 대한 높이의 비에 따라 적용한다. 옥상 위에 설치한 팔각뿔 형태 첨탑건축구조물의 풍력계수$`C_D`$는 표 5.7-12에 따른다.
 
 <table><caption>표 5.7-11 굴뚝, 탱크 및 유사 구조물의 풍력계수 <code>C_D</code></caption><tbody><tr> <td rowspan="2"> 단면형태 </td> <td rowspan="2"> 표면조건 </td> <td colspan="3"> <code>C_D</code> </td></tr><tr> <td> <code>h/d</code>＝1 </td> <td> <code>h/d</code>＝7 </td> <td> <code>h/d</code>＝25 </td></tr><tr> <td> 사각형(면에 직각풍) </td> <td> 모든 경우 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 2.0 </td></tr><tr> <td> 사각형(단면 대각선풍) </td> <td> 모든 경우 </td> <td> 1.0 </td> <td> 1.1 </td> <td> 1.5 </td></tr><tr> <td> 육각형 혹은 팔각형 </td> <td> 모든 경우 </td> <td> 1.0 </td> <td> 1.2 </td> <td> 1.4 </td></tr><tr> <td rowspan="3"> 원형<code>(d\sqrt{q_{*}}&gt;5.3)</code> </td> <td> 미끄러운 면 </td> <td> 0.5 </td> <td> 0.6 </td> <td> 0.7 </td></tr><tr> <td> 거친 면 <code>(d'/d\fallingdotseq 0.02)</code> </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td></tr><tr> <td> 매우 거친 면 <code>(d'/d\fallingdotseq 0.08)</code> </td> <td> 0.8 </td> <td> 1.0 </td> <td> 1.2 </td></tr><tr> <td> 원형<code>(d\sqrt{q_{*}}\le 5.3)</code> </td> <td> 모든 경우 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 1.2 </td></tr><tr> <td colspan="5"> 주]  위의 표에 없는 <code>C_{D}</code>값은 <code>h/d</code>의 값에 따라 직선보간하여 사용할 수 있다. 기호]  <code>d</code>：원형 단면의 지름 또는 사각, 육각 혹은 팔각형 단면의 수평 최소치수 (m)  <code>d'</code>：리브 및 스포일러와 같은 내민 요소의 깊이 (m)  <code>h</code>：건축구조물의 높이 (m)  <code>q_{*}</code>：지표면으로부터 임의높이 <code>\hat{z}</code>에 대한 설계속도압 (N/m2) </td></tr></tbody></table>
 
@@ -1886,7 +1886,7 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 ### 5.8 외장재설계용 피크풍압계수
 
-(1) 외장재설계용 피크풍압계수에는 피크외압계수 $`\hat{C}_{pe}`$, 피크내압계수 <img src="../../assets/7e87d565845fb0f9230477823a8286f91293923b0380a4377f0aaffd484e5e96.gif" alt="KCSC image">, 피크순압력계수 <img src="../../assets/836b8a6a0d5291a4ba11aaf89683a8d1b6f4eba20ae9565c9fcd5d4f45689673.gif" alt="KCSC image">가 있다.
+(1) 외장재설계용 피크풍압계수에는 피크외압계수 $`\hat{C}_{pe}`$, 피크내압계수 $`\hat{C}_{pi}`$, 피크순압력계수 $`\hat{C}_N`$가 있다.
 
 #### 5.8.1 피크외압계수
 
@@ -1940,7 +1940,7 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 ⑧ 원형평면을 가진 건축구조물
 
-원형평면을 가진 건축구조물의 외장재설계용 피크외압계수 $`\hat{C}_{pe}`$는 표 5.8-8에 따른다. 단, <img src="../../assets/99795fbe98e1f16ad99adacc063b92b8eeee4c5383b8c33bdfb2087dcc5d924d.gif" alt="KCSC image">인 건축구조물에만 적용한다.
+원형평면을 가진 건축구조물의 외장재설계용 피크외압계수 $`\hat{C}_{pe}`$는 표 5.8-8에 따른다. 단, $`H/d \leqq 8`$인 건축구조물에만 적용한다.
 
 <table><caption>표 5.8-8 원형평면을 가진 건축구조물의 피크외압계수 <code>\hat{C}_{pe}</code> ①벽면</caption><tbody><tr> <td colspan="11">  · 정의 피크외압계수  <code>\hat{C}_{pe} = k_z (1 + 7 I_z)</code>             여기서, <code>k_z</code>：높이방향압력분포계수로 표 5.7-1에 따라 구한다.  <code>I_z</code>：지표면으로부터 높이 <code>\hat{z}</code>에서의 난류강도로 식(5.5-3.a)에 따라 구한다.                         단, <code>H &lt; z_b</code>인 경우 위의 <code>k_z</code>, <code>I_z</code>을 구할 때는 <code>H</code>에서의 값으로 한다.  <code>z_{b}</code>: 대기경계층시작높이 (m)  (표 5.5-3에 따른다)    ·부의 피크외압계수  <code>\hat{C}_{pe} = -[(k_1 - 1)k_2 + k_3 + 1.4](1 + 7 I_H)</code>                여기서, <code>k_1</code>：<code>H/d</code>의 영향을 나타내는 계수로 표 5.7-5에 따라 구한다.  <code>k_2</code>：표면거칠기의 영향을 나타내는 계수로 표 5.7-5에 따라 구한다.  <code>k_3</code>：단부효과를 나타내는 계수로 아래 표에 따라 구한다.  <code>I_H</code>：기준높이 <code>H</code>에서의 난류강도로 식(5.5-3.a)에서 <code>\hat{z}</code>를 <code>H</code>로 대체한                                      값. </td> <td colspan="2"> <img src="../../assets/553a0d984be1eb0834d7af35343532dda6a56d4ae1f8c9a494e1aa765a521e3a.png" alt="KCSC image"> 벽면 <img src="../../assets/b85899428b58cc5f56d46ab321e08fb1d2e5babf0d28c346daf3150369f333ca.png" alt="KCSC image"> 지붕면   <code>d</code>：건축구조물의 외경 (m) <code>H</code>：기준높이 (m) </td></tr><tr> <td colspan="13"> <code>k_3</code> </td></tr><tr> <td colspan="2"> 하층부 </td> <td colspan="11"> 상층부 </td></tr><tr> <td colspan="2" rowspan="2"> <code>0.2</code> </td> <td colspan="4"> <code>H/d \le 2</code> </td> <td colspan="3"> <code>2 &lt; H/d \le 7</code> </td> <td colspan="4"> <code>7 &lt; H/d \le 8</code> </td></tr><tr> <td colspan="4"> <code>0.2</code> </td> <td colspan="3"> <code>0.1(H/d)</code> </td> <td colspan="4"> <code>0.7</code> </td></tr><tr> <td colspan="11">     ② 지붕면 </td> <td colspan="2">   </td></tr><tr> <td colspan="11">    ·정의 피크외압계수: 검토할 필요 없다.    ·부의 피크외압계수 <code>\hat{C}_{pe}</code> </td> <td colspan="2">   </td></tr><tr> <td colspan="4"> <code>R_a</code>부 </td> <td colspan="4"> <code>R_b</code>부 </td> <td colspan="5"> <code>R_c</code>부 </td></tr><tr> <td> <code>H/d</code> ＝0 </td> <td colspan="2"> <code>H/d</code> ＝0.25 </td> <td> <code>H/d</code> ＝1 </td> <td> <code>H/d</code> =0 </td> <td colspan="2"> <code>H/d</code> ＝0.25 </td> <td> <code>H/d</code> ＝1 </td> <td colspan="2"> <code>H/d</code> =0 </td> <td colspan="2"> <code>H/d</code> ＝0.25 </td> <td> <code>H/d</code> ＝1 </td></tr><tr> <td> -4.4 </td> <td colspan="2"> －5.1 </td> <td> －3.3 </td> <td> -1.5 </td> <td colspan="2"> －3.7 </td> <td> －3.0 </td> <td colspan="2"> -0.4 </td> <td colspan="2"> －2.3 </td> <td> －2.3 </td></tr><tr> <td colspan="13"> 주] 1) 표에 주어진 <code>H/d</code>의 중간값에 대해서는 직선보간하여 사용한다.       2) <code>H/d &gt; 1</code>인 경우에는 <code>H/d = 1</code>의 값을 사용한다. </td></tr></tbody></table>
 
@@ -1952,7 +1952,7 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 #### 5.8.2 피크내압계수
 
-(1) 벽 및 지붕의 외장재설계용 피크내압계수 <img src="../../assets/7e87d565845fb0f9230477823a8286f91293923b0380a4377f0aaffd484e5e96.gif" alt="KCSC image">는 개구부 크기에 따라 표 5.8-9에 따라 정한다. 단,  벽 또는 지붕 각 표면에서의 개구부면적의 합이 그 표면면적의 30%를 초과할 경우에는 표 5.8-9에 주어진 값을 적용할 수 없다.
+(1) 벽 및 지붕의 외장재설계용 피크내압계수 $`\hat{C}_{pi}`$는 개구부 크기에 따라 표 5.8-9에 따라 정한다. 단,  벽 또는 지붕 각 표면에서의 개구부면적의 합이 그 표면면적의 30%를 초과할 경우에는 표 5.8-9에 주어진 값을 적용할 수 없다.
 
 <table><caption>표 5.8-9 벽 및 지붕의 외장재설계용 피크내압계수 <code>\hat{C}_{pi}</code></caption><tbody><tr> <td colspan="2"> 밀폐의 분류 </td> <td> <code>\tilde{C}_{pi}</code> </td></tr><tr> <td rowspan="6"> 밀폐형건축구조물 </td> <td> 한 벽면 틈새, 그 외 표면 밀폐 </td> <td>  +1.40 또는 -0.80  </td></tr><tr> <td> 마주보는 두 벽면 틈새, 그 외 표면 밀폐 </td> <td> +0.40 또는 -0.80 </td></tr><tr> <td> 이웃하는 두 벽면 틈새, 그 외 표면 밀폐 </td> <td> +0.40 또는 -0.60 </td></tr><tr> <td> 이웃하는 세 벽면 틈새, 그 외 표면 밀폐 모든 표면(벽면 및 지붕) 틈새 </td> <td> 0.00 또는 -1.20 </td></tr><tr> <td> 모든 벽면 틈새, 지붕 밀폐 </td> <td> 0.00 또는 -0.80 </td></tr><tr> <td> 모든 표면(벽면 및 지붕) 밀폐 </td> <td> 0.00 또는 -0.40 </td></tr><tr> <td rowspan="3"> 부분밀폐형 건축구조물 </td> <td> 탁월 개구부 1 </td> <td> ＋1.10 또는 －1.10 </td></tr><tr> <td> 탁월 개구부 2 </td> <td> ＋1.40 또는 －1.40 </td></tr><tr> <td> 윗면이 개방된 사일로, 굴뚝 </td> <td> -1.20 </td></tr><tr> <td colspan="2"> 개방형건축구조물 </td> <td> 0.00 </td></tr><tr> <td colspan="3"> 주] 1) 밀폐형건축구조물은 정압 받는 벽에 있는 개구부의 총면적이 그 벽 면적의 1% 이하인 경우    2) 틈새는 공기가 누출되는 면적이 그 표면면적의 0.01 %에서 0.1 %일 때    3) 밀폐는 틈새의 면적이 그 표면면적의 0.01 % 이하일 때     4) 탁월개구부 1은 탁월개구부가 있는 표면의 개구부면적이 그 외  표면 개구부면적의 2배    5) 탁월개구부 2는 탁월개구부가 있는 표면의 개구부면적이 그 외 표면 개구부면적의 3배 이상    6)  개방형은 각 벽면이  80 % 이상 개방되었을 때     7)  밀폐의 분류가 위 표 구분의 중간에 속할 경우에는 직선보간 한다. </td></tr></tbody></table>
 
@@ -1960,13 +1960,13 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 (1) 편지붕
 
-직사각형 평면을 가진 독립편지붕의 외장재설계용 피크순압력계수 <img src="../../assets/d9d53a203553ba212292b3b2517d6dc1910b93a77b0858c3932ec08470ed9c0e.gif" alt="KCSC image">는 표 5.8-10에 따라 정한다.
+직사각형 평면을 가진 독립편지붕의 외장재설계용 피크순압력계수 $`\bar{C}_N`$는 표 5.8-10에 따라 정한다.
 
 <table><caption>표 5.8-10 독립편지붕의 피크순압력계수 <code>\hat{C}_N</code></caption><tbody><tr> <td rowspan="3"> 지붕 경사각 <code>\theta</code>(°) </td> <td rowspan="3"> 유효수압 면적 </td> <td colspan="12"> <img src="../../assets/6e7f29b48ebac3a23b4afd5542023fad342745595e7087313dec85535c5549da.gif" alt="KCSC image"><code>\hat{C}_N</code> </td></tr><tr> <td colspan="6"> 개방흐름 </td> <td colspan="6"> 장애흐름 </td></tr><tr> <td colspan="2"> 영역③ </td> <td colspan="2"> 영역② </td> <td colspan="2"> 영역① </td> <td colspan="2"> 영역③ </td> <td colspan="2"> 영역② </td> <td colspan="2"> 영역① </td></tr><tr> <td rowspan="3"> 0 </td> <td> <code>\le a^2</code> </td> <td> 5.1  </td> <td> －7.0  </td> <td> 3.8  </td> <td> －3.6  </td> <td> 2.6  </td> <td> －2.3  </td> <td> 2.1  </td> <td> －7.7  </td> <td> 1.7 </td> <td> －3.8  </td> <td> 1.1 </td> <td> －2.6  </td></tr><tr> <td> <code>&gt; a^2, \le 4a^2</code> </td> <td> 3.8  </td> <td> －3.6  </td> <td> 3.8  </td> <td> －3.6  </td> <td> 2.6  </td> <td> －2.3  </td> <td> 1.7 </td> <td> －3.8  </td> <td> 1.7 </td> <td> －3.8  </td> <td> 1.1 </td> <td> －2.6  </td></tr><tr> <td> <code>&gt; 4a^2</code> </td> <td> 2.6  </td> <td> －2.3  </td> <td> 2.6  </td> <td> －2.3  </td> <td> 2.6  </td> <td> －2.3  </td> <td> 1.1 </td> <td> －2.6  </td> <td> 1.1 </td> <td> －2.6  </td> <td> 1.1 </td> <td> －2.6  </td></tr><tr> <td rowspan="3"> 7.5 </td> <td> <code>\le a^2</code> </td> <td> 6.8  </td> <td> －9.0  </td> <td> 5.1  </td> <td> －4.5  </td> <td> 3.4  </td> <td> －3.0  </td> <td> 3.4  </td> <td> －10.9  </td> <td> 2.6  </td> <td> －5.5  </td> <td> 1.7 </td> <td> －3.6  </td></tr><tr> <td> <code>&gt; a^2, \le 4a^2</code> </td> <td> 5.1  </td> <td> －4.5  </td> <td> 5.1  </td> <td> －4.5  </td> <td> 3.4  </td> <td> －3.0  </td> <td> 2.6  </td> <td> －5.5  </td> <td> 2.6  </td> <td> －5.5  </td> <td> 1.7 </td> <td> －3.6  </td></tr><tr> <td> <code>&gt; 4a^2</code> </td> <td> 3.4  </td> <td> －3.0  </td> <td> 3.4  </td> <td> －3.0  </td> <td> 3.4  </td> <td> －3.0  </td> <td> 1.7 </td> <td> －3.6  </td> <td> 1.7 </td> <td> －3.6  </td> <td> 1.7 </td> <td> －3.6  </td></tr><tr> <td rowspan="3"> 15 </td> <td> <code>\le a^2</code> </td> <td> 7.7  </td> <td> －8.1  </td> <td> 5.8  </td> <td> －6.2  </td> <td> 3.8  </td> <td> －4.1  </td> <td> 5.1  </td> <td> －9.0  </td> <td> 3.8  </td> <td> －6.8  </td> <td> 2.6  </td> <td> －4.5  </td></tr><tr> <td> <code>&gt; a^2, \le 4a^2</code> </td> <td> 5.8  </td> <td> －6.2  </td> <td> 5.8  </td> <td> －6.2  </td> <td> 3.8  </td> <td> －4.1  </td> <td> 3.8  </td> <td> －6.8  </td> <td> 3.8  </td> <td> －6.8  </td> <td> 2.6  </td> <td> －4.5  </td></tr><tr> <td> <code>&gt; 4a^2</code> </td> <td> 3.8  </td> <td> －4.1  </td> <td> 3.8  </td> <td> －4.1  </td> <td> 3.8  </td> <td> －4.1  </td> <td> 2.6  </td> <td> －4.5  </td> <td> 2.6  </td> <td> －4.5  </td> <td> 2.6  </td> <td> －4.5  </td></tr><tr> <td rowspan="3"> 30 </td> <td> <code>\le a^2</code> </td> <td> 11.1  </td> <td> －10.7  </td> <td> 8.3  </td> <td> －8.1  </td> <td> 5.5  </td> <td> －5.3  </td> <td> 6.8  </td> <td> －9.8  </td> <td> 5.1  </td> <td> －7.5  </td> <td> 3.4  </td> <td> －4.9  </td></tr><tr> <td> <code>&gt; a^2, \le 4a^2</code> </td> <td> 8.3  </td> <td> －8.1  </td> <td> 8.3  </td> <td> －8.1  </td> <td> 5.5  </td> <td> －5.3  </td> <td> 5.1  </td> <td> －7.5  </td> <td> 5.1  </td> <td> －7.5  </td> <td> 3.4  </td> <td> －4.9  </td></tr><tr> <td> <code>&gt; 4a^2</code> </td> <td> 5.5  </td> <td> －5.3  </td> <td> 5.5  </td> <td> －5.3  </td> <td> 5.5  </td> <td> －5.3  </td> <td> 3.4  </td> <td> －4.9  </td> <td> 3.4  </td> <td> －4.9  </td> <td> 3.4  </td> <td> －4.9  </td></tr><tr> <td rowspan="3"> 45 </td> <td> <code>\le a^2</code> </td> <td> 11.1  </td> <td> －9.8  </td> <td> 8.3  </td> <td> －7.5  </td> <td> 5.5  </td> <td> －4.9  </td> <td> 9.0  </td> <td> －8.1  </td> <td> 6.8  </td> <td> －6.2  </td> <td> 4.5  </td> <td> －4.1  </td></tr><tr> <td> <code>&gt; a^2, \le 4a^2</code> </td> <td> 8.3  </td> <td> －7.5  </td> <td> 8.3  </td> <td> －7.5  </td> <td> 5.5  </td> <td> －4.9  </td> <td> 6.8  </td> <td> －6.2  </td> <td> 6.8  </td> <td> －6.2  </td> <td> 4.5  </td> <td> －4.1  </td></tr><tr> <td> <code>&gt; 4a^2</code> </td> <td> 5.5  </td> <td> －4.9  </td> <td> 5.5  </td> <td> －4.9  </td> <td> 5.5  </td> <td> －4.9  </td> <td> 4.5  </td> <td> －4.1  </td> <td> 4.5  </td> <td> －4.1  </td> <td> 4.5  </td> <td> －4.1  </td></tr><tr> <td colspan="14"> 주] 1) 개방흐름은 지붕 밑의 공간이 50 % 이상 장애물 없이 트인 경우이고, 장애흐름은 지붕 밑의 공간이 50 % 이상 장애물로 막힌 경우이다.       2) ＋부호는 지붕의 윗 표면에 대해 압력이 아랫방향으로 작용하는 경우이고, －부호는 위 방향으로 작용하는 경우이다.       3) 표에서 주어진 <code>\theta</code>의 중간 값은 직선보간하여 사용한다.       4) 외장재설계는 표에 주어진 정압과 부압계수에 대해 수행해야 한다.        5) <code>a</code>：건축구조물 최소폭의 0.1배 또는 0.4<code>H</code> 중 작은 값, 단 1.0  m보다 작지 않아야 한다.  <code>H</code>：기준높이 (m)  <code>d</code>：건축구조물의 풍방향 수평길이 (m)   <img src="../../assets/0a527356424f46cb1212cac0425377780a80cd6508f0d048aa04b037a109bd9f.png" alt="KCSC image"> <img src="../../assets/faa5cafc3af798feddef8f634d20f5f679ecf613496f2267a94b66d42865606e.png" alt="KCSC image">    </td></tr></tbody></table>
 
 (2) 경사지붕
 
-직사각형 평면을 가진 독립경사지붕의 외장재설계용 피크순압력계수 <img src="../../assets/d9d53a203553ba212292b3b2517d6dc1910b93a77b0858c3932ec08470ed9c0e.gif" alt="KCSC image">는 표 5.8-11에 따라 정한다.
+직사각형 평면을 가진 독립경사지붕의 외장재설계용 피크순압력계수 $`\bar{C}_N`$는 표 5.8-11에 따라 정한다.
 
 <table><caption>표 5.8-11 독립경사지붕의 피크순압력계수 <code>\hat{C}_N</code></caption><tbody><tr> <td colspan="5">   ① 정의 피크순압력계수 </td></tr><tr> <td colspan="2">   </td> <td colspan="2"> 지붕경사각 <code>\theta</code>° </td> <td> <code>\hat{C}_N</code> </td></tr><tr> <td colspan="2" rowspan="3"> <code>R_a</code>부 </td> <td colspan="2"> －30°≤<code>\theta</code>≤－10° </td> <td> (0.65－0.015<code>\theta</code>)(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="2"> －10°＜<code>\theta</code>＜10° </td> <td> 0.8(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="2"> 10°≤<code>\theta</code>≤30° </td> <td> (0.55＋0.025<code>\theta</code>)(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="2" rowspan="3"> <code>R_b</code>부 </td> <td colspan="2"> －30°≤<code>\theta</code>≤－10° </td> <td> (0.9－0.02<code>\theta</code>)(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="2"> －10°＜<code>\theta</code>＜10° </td> <td> 1.1(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="2"> 10°≤<code>\theta</code>≤30° </td> <td> (0.85＋0.025<code>\theta</code>)(1＋7<code>I_H</code>) </td></tr><tr> <td colspan="5"> 주] 1)  <code>I_H</code>：기준높이 <code>H</code>에서의 난류강도로 식(5.5-3.a)에서 <code>\hat{z}</code>를 <code>H</code>로 대체한 값.  <code>\theta</code>：표 5.7-7의 주)에서 정해지는 지붕경사각  <code>i</code>：<code>4H</code>, <code>B_1</code>, <code>B_2</code> 중 작은 값        2) 정의 피크순압력계수는 지붕에 대해 풍압력이 아랫방향으로 작용하는 경우이다.   </td></tr><tr> <td colspan="5">   ② 부의 피크순압력계수 </td></tr><tr> <td>   </td> <td colspan="2"> 지붕경사각 <code>\theta</code>° </td> <td colspan="2"> <code>\hat{C}_N</code> </td></tr><tr> <td rowspan="2"> <code>R_a</code>부 </td> <td colspan="2"> <code>|\theta|</code>＜10 </td> <td colspan="2"> －3.5 </td></tr><tr> <td colspan="2"> 10≤<code>|\theta|</code>≤30 </td> <td colspan="2"> －2.9－0.06<code>|\theta|</code> </td></tr><tr> <td rowspan="2"> <code>R_b</code>부 </td> <td colspan="2"> <code>|\theta|</code>＜10 </td> <td colspan="2"> －4.5 </td></tr><tr> <td colspan="2"> 10≤<code>|\theta|</code>≤30 </td> <td colspan="2"> －3.8－0.075<code>|\theta|</code> </td></tr><tr> <td colspan="5"> 주: 1) <code>\theta</code>：표 5.7-7&gt;의 주)에서 정해지는 지붕경사각.     2) 부의 피크순압력계수는 지붕에 대해 풍압력이 윗방향으로 작용하는 경우이다. <img src="../../assets/9fde8a35822e3dac2a5ca1bff62d931ae360b6180b90b8f5289c3372b8a561d0.png" alt="KCSC image">          |<code>\theta</code>|＜10°  <img src="../../assets/4c74d73452696f46d14744aa2eea1057a714e87359d8da585e592ffa538204c5.gif" alt="KCSC image">10°≤|<code>\theta</code>|＜30° </td></tr></tbody></table>
 
@@ -1978,11 +1978,11 @@ $`H/d`$≤8인 건축구조물에만 적용한다.
 
 ① 평면형상이 사각형이고 높이방향으로 일정하다.
 
-② <img src="../../assets/2d839b55c90c0ae36c10dd5698f4bc2de11b61692a0c6a697db58cecae3829e4.gif" alt="KCSC image">
+② $`\frac{H}{\sqrt{BD}} \leqq 6`$
 
-③ <img src="../../assets/c2ba7070e3cded92a0ec94fee5e71b84eedf8a5bbe000436221078d0186277f8.gif" alt="KCSC image">
+③ $`0.2 \leqq \frac{D}{B} \leqq 5`$
 
-④ <img src="../../assets/c276ecff6d38ec6324e80f3d62cb41cde1d7e801b902fc7ee51bed82a5171227.gif" alt="KCSC image">
+④ $`\frac{V_H}{n_L \sqrt{BD}} \leqq 10`$
 
 여기서, $`H`$：건축구조물의 기준높이 (m)  (5.1.2(6)에 따른다)
 
@@ -1996,19 +1996,19 @@ $`n_L`$：풍직각방향1차고유진동수 (Hz)
 
 #### 5.9.2 산정식
 
-(1) 지상높이 $`\hat{z}`$에서의 구조골조용 풍직각방향풍하중 <img src="../../assets/86dd02c0ce614b28e4c37643a4f743473f4e21c6d6f6c55335d8fb22acdf0159.gif" alt="KCSC image">은 식(5.9-1)에 따라 산정한다.
+(1) 지상높이 $`\hat{z}`$에서의 구조골조용 풍직각방향풍하중 $`W_L(z)`$은 식(5.9-1)에 따라 산정한다.
 
-<img src="../../assets/84b0f1096791ec8ca352915bf278b2530bf73c1646db4b6bdbb8aebe16c125b0.gif" alt="KCSC image">(N)                               (5.9-1)
+$`W_L(z) = 3 g_L C_{M,L}' q_H A \left(\frac{z}{H}\right) \sqrt{1 + \phi_L^2 R_L}`$(N)                               (5.9-1)
 
-단, <img src="../../assets/c58e8b17c6aa0e922ef1b413c9ec5b003656a23c3d311dd96a04b8833025146d.gif" alt="KCSC image">
+단, $`g_L = \sqrt{2 \ln(600 n_L) + 1.2}`$
 
-<img src="../../assets/0c6b0a86d0b2521d101d1372b54d06323f84f6f51ba86a3508100c69be9064aa.gif" alt="KCSC image">        (5.9-1. a)
+$`C_{M,L}' = 0.0073(D/B)^3 - 0.0629(D/B)^2 + 0.1959(D/B)`$        (5.9-1. a)
 
-<img src="../../assets/76e573c67d2b20763d36958e3f249559841cb81c71277f75f58f1e0243e55551.gif" alt="KCSC image">                                                                         (5.9-1. b)
+$`\phi_L = \left( \frac{z}{H} \right)^{\beta - 1} \phi'_L`$                                                                         (5.9-1. b)
 
-<img src="../../assets/77fb50d0dc40749095e9e851e5de6c4bd6e5d078538672fab4fe25aeae62fb5d.gif" alt="KCSC image">                                                                               (5.9-1. c)
+$`\phi'_L = \frac{M}{3 M_L^*} \lambda`$                                                                               (5.9-1. c)
 
-<img src="../../assets/8e0d7a100308289c3c01e46f50c1f7b712b1a87b9a533c37a890aca48a88a5b2.gif" alt="KCSC image">                                                               (5.9-1.d)
+$`M_L^* = \int_0^H m(z) \mu^2(z) dz`$                                                               (5.9-1.d)
 
 $`\beta = 1.0`$ : 중앙부에 코어가 있는 모멘트저항골조 건축구조물 또는 큰 기둥과 전단가새로  이루어진 건축구조물
 
@@ -2016,25 +2016,25 @@ $`\beta = 1.5`$ : 세장한 캔틸레버형 건축구조물 및 중앙의 철근
 
 $`\beta = 2.0`$ : 탑, 굴뚝
 
-<img src="../../assets/ebc52bfa233a2ad48235d317cff8cde1ae21794fc022eada4ba841f2d6d4c1ad.gif" alt="KCSC image">                                                                      (5.9-1.d)
+$`R_L = \frac{\pi F_L}{4 \zeta_L}`$                                                                      (5.9-1.d)
 
-<img src="../../assets/e966117c433cb6bfc1273da6d2c0bb10931014f86c6b7d711c45485398b3beab.gif" alt="KCSC image">(5.9-1.e)
+$`F_L = \sum_{j=1}^m \frac{4 k_j (1 + 0.5 \beta_j) \beta_j}{\pi} \frac{(n_L / n_{pj})^2}{[1 - (n_L / n_{pj})^2\}^2 + 4 \beta_j^2 (n_L / n_{pj})^2]}`$(5.9-1.e)
 
-<img src="../../assets/c7ebd35f0f717754b36248ab818a257106780e529b0051a9187c7ba2fba00a33.gif" alt="KCSC image">
+$`k_1 = 1.0`$
 
-<img src="../../assets/83f5ee1aad310847ea8d964b278b09a3d996ea79e9cf46c580adcf1d5f172585.gif" alt="KCSC image">
+$`k_2 = 0.01`$
 
-<img src="../../assets/0f0f76752d2656a3aaa4d01f1806845ffacd95b7e94d8317323a8161b84260cf.gif" alt="KCSC image">
+$`m = \begin{cases} 1 & (D/B < 3) \\ 2 & (D/B \geqq 3) \end{cases}`$
 
-<img src="../../assets/dbea19d8f67403560780ebeb499a4056d7de25d4d46597e5a125a115b3abf31c.gif" alt="KCSC image">      (<img src="../../assets/2c4c14b2e58049bc9dedf6cd9281c026bf37b760649333429782599345298c81.gif" alt="KCSC image">)
+$`n_{p1} = \frac{0.11}{[1 + 0.39(D/B)^2]^{0.8}} \frac{V_H}{B}`$      ($`0.2 \leqq D/B \leqq 5`$)
 
-<img src="../../assets/8bca924391cad28d8abb37d9ee4fe911dfc416cee8acfe0c980207c713e5e574.gif" alt="KCSC image">           (<img src="../../assets/da8ec5414e21fcc5843075069f46a2735164c5d57d35809d6ba54410d6f04be8.gif" alt="KCSC image">)
+$`n_{p2} = \frac{0.61}{(D/B)^{0.89}} \frac{V_H}{B}`$           ($`3 \leqq D/B \leqq 5`$)
 
-<img src="../../assets/10325d6d75e37e131f8183759990469cffaa6c4f2360d3b476ed8280f0bcf497.gif" alt="KCSC image"><img src="../../assets/d88638ba563b3c610c869651801c45bead63cd1e886f7542abcb8a5a47e397f5.gif" alt="KCSC image">
+$`\beta_1 =`$$`\frac{3.41(D/B)^4 - 12.69(D/B)^3 + 14.13(D/B)^2 - 7.01(D/B) + 1.41}{3.83(D/B)^4 - 11.45(D/B)^3 + 7.56(D/B)^2 - 2.98(D/B) + 1}`$
 
-<img src="../../assets/936dd0955fe6d6a7a59a92fca3ee87286f56ff3939b92fa04a936475fc2d3f60.gif" alt="KCSC image">
+$`(0.2 \leqq D/B \leqq 5)`$
 
-<img src="../../assets/417af6221b1bb8bc8260bce6aa99581eae0af3bcd056ca678e1945b9f9ed169d.gif" alt="KCSC image"> <img src="../../assets/222172928d7e198d1165c2ed67ad19012348f11db3e985b4af4670381da1b27a.gif" alt="KCSC image">
+$`\beta_2 = \frac{0.31}{(D/B)^{0.41}}`$ $`(3 \leqq D/B \leqq 5)`$
 
 여기서,  $`g_L`$： 풍직각방향피크펙터
 
@@ -2044,7 +2044,7 @@ $`Q_H`$： 설계속도압 (N/m2) (5.5에 따른다)
 
 $`A`$： 지상높이 $`\hat{z}`$에서  풍향에 수직한 면에 투영된 건축구조물의 유효수압면적 (m2)
 
-단, 1개 층을 대상으로 할 때의 유효수압면적은  <img src="../../assets/9fcf31b2e7b3fbfbbd9e1ed6859e7e863a450e3ca7938c3ce9092188a5eee208.gif" alt="KCSC image">, $`h`$는 층높이 (m)
+단, 1개 층을 대상으로 할 때의 유효수압면적은  $`A = Bh`$, $`h`$는 층높이 (m)
 
 $`\hat{z}`$： 지표면으로부터의 높이 (m)
 
@@ -2058,15 +2058,15 @@ $`B`$： 건축구조물의 대표폭 (m)
 
 $`D`$： 건축구조물의 깊이 (m)
 
-<img src="../../assets/6ce0f86d43dde62288179206511c7ebe9ea5e848780faec4ba1e73cd7e8d88d5.gif" alt="KCSC image"> : 풍직각방향 진동모드보정계수
+$`\phi_L`$ : 풍직각방향 진동모드보정계수
 
-<img src="../../assets/d2f481d0997dfa0e65d3f01328508b319788cf75d84377d4e80c794ea904bfdc.gif" alt="KCSC image"> : 풍직각방향 진동모드 보정에 관한 계수 (그림 5.9-1)
+$`\phi'_L`$ : 풍직각방향 진동모드 보정에 관한 계수 (그림 5.9-1)
 
-<img src="../../assets/5d3699e1323116a33e77f1b6342e87f155210fee242caa497402b4a9b394f904.gif" alt="KCSC image">: 풍직각방향 일반화질량의 진동모드차이에 따른 모드보정계수
+$`\frac{M}{3M_L^*}`$: 풍직각방향 일반화질량의 진동모드차이에 따른 모드보정계수
 
 $`M`$ : 건축구조물의 지상부 총질량 (kg)
 
-<img src="../../assets/d91a1d7b6491fcefc301f8491235ec66af8b442dfe2c4484c8568ddd7c96c3c7.gif" alt="KCSC image"> : 풍직각방향1차진동일반화질량 (kg)
+$`M_L^*`$ : 풍직각방향1차진동일반화질량 (kg)
 
 $`\lambda`$ :  일반화변동풍력의  진동모드의 차이에 따른  보정계수로 식 (5.6-1.i)에 따른다.
 
@@ -2074,7 +2074,7 @@ $`m(z)`$ : 높이 $`\hat{z}`$에서 단위높이당 질량 (kg/m)
 
 $`\mu(z)`$ : 건축구조물의 진동모드로 식(5.6-2.c)에 따름
 
-$`\theta`$  : 1차진동모드 <img src="../../assets/c1f239753f377df16f058fc9fea5553d784daaa2b8ce8bfef031a9d9ebcd159d.gif" alt="KCSC image">의 연직분포형상지수, $`\theta`$는 건축구조물의 자유진동해석에서  구한 모드형상으로부터 산정함. 모드형상을 알 수 없는 경우에는 이 기준에서 제시한   $`\theta`$값을 사용할 수 있음.
+$`\theta`$  : 1차진동모드 $`\mu_1 = \left(\frac{z}{H}\right)^\beta`$의 연직분포형상지수, $`\theta`$는 건축구조물의 자유진동해석에서  구한 모드형상으로부터 산정함. 모드형상을 알 수 없는 경우에는 이 기준에서 제시한   $`\theta`$값을 사용할 수 있음.
 
 $`F_L`$： 풍직각방향진동의 풍력스펙트럼계수 (그림 5.9-2)
 
@@ -2096,11 +2096,11 @@ $`V_H`$： 설계풍속 (m/s) (5.5.1에 따른다.)
 
 ① 평면형상이 사각형이고 높이방향으로 일정하다.
 
-② <img src="../../assets/2d839b55c90c0ae36c10dd5698f4bc2de11b61692a0c6a697db58cecae3829e4.gif" alt="KCSC image">
+② $`\frac{H}{\sqrt{BD}} \leqq 6`$
 
-③ <img src="../../assets/c2ba7070e3cded92a0ec94fee5e71b84eedf8a5bbe000436221078d0186277f8.gif" alt="KCSC image">
+③ $`0.2 \leqq \frac{D}{B} \leqq 5`$
 
-④ <img src="../../assets/7292e5941cc8576bf027e224db2a4071430e9f0d0e50b57a1c8520c4b6062ad8.gif" alt="KCSC image">
+④ $`\frac{V_H}{n_T \sqrt{BD}} \le 10`$
 
 여기서,  $`H`$ ： 건축구조물의 기준높이 (m) (5.1.2(6)에 따른다)
 
@@ -2162,7 +2162,7 @@ $`Q_H`$： 속도압 (N/m2) (5.5에 따른다)
 
 $`A`$： 지상높이 $`\hat{z}`$에서  풍향에 수직한 면에 투영된 건축구조물의  유효수압면적 (㎡)
 
-단, 1개 층을 대상으로 할 때의 유표수압면적은  <img src="../../assets/9fcf31b2e7b3fbfbbd9e1ed6859e7e863a450e3ca7938c3ce9092188a5eee208.gif" alt="KCSC image">, $`h`$는 층높이 (m)
+단, 1개 층을 대상으로 할 때의 유표수압면적은  $`A = Bh`$, $`h`$는 층높이 (m)
 
 $`\hat{z}`$： 지표면으로부터의 높이 (m)
 
@@ -2518,7 +2518,7 @@ $`B`$： 건축구조물의 대표폭 (m)
 
 $`n_L`$： 풍직각방향1차고유진동수 (Hz)
 
-<img src="../../assets/d91a1d7b6491fcefc301f8491235ec66af8b442dfe2c4484c8568ddd7c96c3c7.gif" alt="KCSC image">： 풍직각방향1차진동일반화질량 (kg)으로 식(5.9-1.c)에 따라 산정한다.
+$`M_L^*`$： 풍직각방향1차진동일반화질량 (kg)으로 식(5.9-1.c)에 따라 산정한다.
 
 $`\lambda`$  :  일반화변동풍력의 진동모드 차이에 따른 모드보정계수로 식(5.6-1.i)에 따른다.
 
@@ -2630,7 +2630,7 @@ $`H`$： 건축구조물의 기준높이 (m) (5.1.2(6)에 따른다.)
 
 $`B`$： 건축구조물의 대표폭 (m)
 
-<img src="../../assets/d91a1d7b6491fcefc301f8491235ec66af8b442dfe2c4484c8568ddd7c96c3c7.gif" alt="KCSC image">：풍직각방향1차진동일반화질량 (kg)으로 (식(5.9-1.c)에 따라 산정한다
+$`M_L^*`$：풍직각방향1차진동일반화질량 (kg)으로 (식(5.9-1.c)에 따라 산정한다
 
 $`R_l`$ ：풍직각방향공진계수로 식(5.9-1.d)에 따라 산정한다.
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "n_{p1} = \\frac{0.11}{[1 + 0.39(D/B)^2]^{0.8}} \\frac{V_H}{B}"
+}
