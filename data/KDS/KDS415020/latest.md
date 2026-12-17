@@ -380,7 +380,7 @@ $$
 
 여기서, $`f_{v}`$ : 섬유방향의 전단응력
 
-<img src="../../assets/3f45236173cc89855bae50e285bb69e262e31ce88ed3541c7dddbbbbaa4a5ab0.gif" alt="KCSC image"> : 섬유방향의 설계 허용전단응력
+$`F'_v`$ : 섬유방향의 설계 허용전단응력
 
 휨부재에서 섬유직각방향 전단응력에 대한 검토는 생략한다.
 
@@ -434,7 +434,7 @@ $`d`$ : 직사각형 휨부재의 두께
 
 $`d_n`$: 따냄을 제외한 부재의 두께
 
-<img src="../../assets/9a63302104eaf2801bd7a7f1000f181e1861525f9ec082e4dceb0135c7f563d4.gif" alt="KCSC image"> :전단력(4.4.3.3에 주어진 경우는 제외)
+$`V`$ :전단력(4.4.3.3에 주어진 경우는 제외)
 
 (2) 원형 단면을 갖고 단부의 인장측에서 따냄을 한 휨부재에서 섬유방향 전단응력은 다음 식에 의한다.
 
@@ -454,11 +454,11 @@ $$
 f_v = \frac{3V}{2b \left[ d - \left( \frac{d - d_n}{d_n} \right) e \right]} \tag{4.4-13}
 $$
 
-여기서,<img src="../../assets/e539d50b1f81ae577e54801c6aa5a8532f43a4af2c246bde992d17a57646e507.gif" alt="KCSC image"> : 지지점의 안쪽면에서 연장된 따냄까지의 거리.
+여기서,$`e`$ : 지지점의 안쪽면에서 연장된 따냄까지의 거리.
 
-(따냄의 깊이보다 작거나 같아야 한다. 즉, <img src="../../assets/2ac1930a61cb5eb6dd237fe458a2a4c14a971a1914f2e88dba93b0af3fe1cdc2.gif" alt="KCSC image">)
+(따냄의 깊이보다 작거나 같아야 한다. 즉, $`e \le d_n`$)
 
-<img src="../../assets/8117192cbe37817f27bc2c67a371ddbd4471274628facec4d06cf037237e9797.gif" alt="KCSC image">일 경우, $`d_n`$은 식(4.4-10)에서의 <img src="../../assets/3b3825b1377740946e1588e76bb48c135bd6488752c29e665d64a427fa980bc6.gif" alt="KCSC image">의 산정에 사용한다.
+$`e > d_n`$일 경우, $`d_n`$은 식(4.4-10)에서의 $`f_v`$의 산정에 사용한다.
 
 $`d_n`$:따냄을 제외한 부재의 두께
 
@@ -474,7 +474,7 @@ $$
 
 여기서, $`f_{v}`$ : 섬유방향의 전단응력
 
-<img src="../../assets/3f45236173cc89855bae50e285bb69e262e31ce88ed3541c7dddbbbbaa4a5ab0.gif" alt="KCSC image"> : 섬유방향의 설계 허용전단응력
+$`F'_v`$ : 섬유방향의 설계 허용전단응력
 
 (1) 휨부재의 접합부를 스프리트링 또는 전단플레이트, 래그나사못 등으로 고정할 때, 전단응력 $`f_v`$는 다음과 같다(4.4.3.3에 주어진 경우는 제외).
 
@@ -488,37 +488,37 @@ $$
 
 볼트 및 래그나사못의 경우, $`d_e`$ : 부재의 두께에서 하중을 받지 않는 부재측면과 볼트나  래그나사못 중심 사이의 거리를 뺀 값
 
-② 접합부가 적어도 두께의 5배일 때, 즉 <img src="../../assets/fb36f9b5bb61deb0298ec45e447665c9e3470cd28f0f40112ddb75b240f606d7.gif" alt="KCSC image">일 때 전단응력은 다음 식에 의한다.
+② 접합부가 적어도 두께의 5배일 때, 즉 $`5d`$일 때 전단응력은 다음 식에 의한다.
 
 $$
 f_v = \left[ \frac{3V}{2bd_e} \right] \tag{1.4-16}
 $$
 
-부재의 감소된 두께 <img src="../../assets/35fff7ecfa97c89268f58c456df146e2e26da78d41e564eb491dd83b7069f981.gif" alt="KCSC image">에 따라 산정된 실제전단응력은 섬유방향 설계허용전단응력의 150%를 초과하지 않아야 한다. 더불어 부재의 총단면적에 기초한 전단응력은 설계허용전단응력을 초과하지 않도록 한다.
+부재의 감소된 두께 $`d_e`$에 따라 산정된 실제전단응력은 섬유방향 설계허용전단응력의 150%를 초과하지 않아야 한다. 더불어 부재의 총단면적에 기초한 전단응력은 설계허용전단응력을 초과하지 않도록 한다.
 
-(2) 내부 파스너를 사용할 때 <img src="../../assets/3b3825b1377740946e1588e76bb48c135bd6488752c29e665d64a427fa980bc6.gif" alt="KCSC image">는 4.4.3.4에 따라 산정한다.
+(2) 내부 파스너를 사용할 때 $`f_v`$는 4.4.3.4에 따라 산정한다.
 
 #### 4.4.4 처짐
 
 ##### 4.4.4.1 처짐의 산정
 
-(1) 설계에서 휨에 의한 처짐을 산정할 필요가 있을 때에는 이 기준의 허용탄성계수 <img src="../../assets/ceb1a1fa9b40f8a60b4ec4ca07d32336858cd3c277203b44a6b778dad1da9d0b.gif" alt="KCSC image">를 사용하여 산정한다. 보의 최대처짐은 활하중만 고려할 때에는 부재길이의 1/360, 활하중과 고정하중을 함께 고려할 때에는 1/240보다 작아야 한다.
+(1) 설계에서 휨에 의한 처짐을 산정할 필요가 있을 때에는 이 기준의 허용탄성계수 $`E'`$를 사용하여 산정한다. 보의 최대처짐은 활하중만 고려할 때에는 부재길이의 1/360, 활하중과 고정하중을 함께 고려할 때에는 1/240보다 작아야 한다.
 
 ##### 4.4.4.2 장기하중
 
-(1) 장기하중하에서 전체 처짐을 감소시킬 필요가 있을 때, 부재의 크기를 증가시켜 처짐에 대한 여분의 강성을 부여한다. 전체 처짐 <img src="../../assets/4855605f46b2f69268c38b604543d4ef98ec0afc5c30117783aafecd8d330ca1.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1) 장기하중하에서 전체 처짐을 감소시킬 필요가 있을 때, 부재의 크기를 증가시켜 처짐에 대한 여분의 강성을 부여한다. 전체 처짐 $`\Delta_T`$는 다음과 같이 산정한다.
 
 $$
 \Delta_T = K_{cr} \Delta_{LT} + \Delta_{ST} \tag{4.4-17}
 $$
 
-여기서,<img src="../../assets/efb8a686ffd975adc2d64f6f8668e5822c718681ba4b0849f8d54173092c41f2.gif" alt="KCSC image">(장기처짐계수)＝1.5(집성재, 건조된 제재목)
+여기서,$`K_{cr}`$(장기처짐계수)＝1.5(집성재, 건조된 제재목)
 
 ＝2.0(미건조제재목)
 
-<img src="../../assets/f350fb8e783437f1a8bb0bbe4dea25e7e7f556caf4442fee4df63a6626e33e4f.gif" alt="KCSC image">:장기설계하중에 의한 처짐
+$`\Delta_{LT}`$:장기설계하중에 의한 처짐
 
-<img src="../../assets/6bad57ed9bdf5ee21ee781de5b21773c2c1ae1fed905f88be799ea9b3b1d0dce.gif" alt="KCSC image">:단기설계하중에 의한 처짐
+$`\Delta_{gT}`$:단기설계하중에 의한 처짐
 
 ### 4.5 휨과 축하중의 조합
 
@@ -538,41 +538,41 @@ $$
 
 $`f_{c}`$ : 섬유방향의 압축응력
 
-<img src="../../assets/5b5da9fa65f2df360031dbf408a197a30ac79e8672fd395a88899dbc444bf56f.gif" alt="KCSC image">：기준허용휨응력에 $`C_L`$을 제외한 모든 적용 가능한 보정계수를 곱한 값
+$`F_b^*`$：기준허용휨응력에 $`C_L`$을 제외한 모든 적용 가능한 보정계수를 곱한 값
 
-<img src="../../assets/5a254ddd36c59b6a3cd4f6c6c53665053757b1289fdfcf6adb2c8ad61f8c0df3.gif" alt="KCSC image">：기준허용휨응력에 $`C_V`$을 제외한 모든 적용 가능한 보정계수를 곱한 값
+$`F_t^{**}`$：기준허용휨응력에 $`C_V`$을 제외한 모든 적용 가능한 보정계수를 곱한 값
 
 #### 4.5.2 휨과 축압축
 
 (1) 1축 또는 2축 휨과 축방향압축이 조합된 하중을 받는 부재는 다음과 같은 식을 만족하도록 한다.
 
-<img src="../../assets/ebdee14850257e428b6e1edc64719bb37400a0a350630beccf9f0d24326d7fff.gif" alt="KCSC image">
+$`\left[\frac{f_c}{F_c'}\right]^2 + \frac{f_{b1}}{F_{b1}' [1 - (f_c/F_{cE1})]}`$
 
 $$
 + \frac{f_{b2}}{{F_{b2}}' [1 - (f_c / F_{cE2}) - (f_{b1} / F_{bE})^2]} \leqq 1\cdot 0 \tag{4.5-3}
 $$
 
-<img src="../../assets/794f12742c71c5cfdafe423354b5b7564c66c65526ccdb5a6d01e0a53704e3bd.gif" alt="KCSC image">
+$`\frac{f_c}{F_{cE2}} + \left(\frac{f_{b1}}{F_{bE}}\right)^2 < 1.0`$
 
-여기서,1축휨에 대하여, <img src="../../assets/eee41001514f884a1f33b0662f780a4f77ab1e467c01e61ecba25fabb073f5ec.gif" alt="KCSC image">
+여기서,1축휨에 대하여, $`f_c < F_{cE1} = \frac{K_{cE} E'}{(l_{e1}/d_1)^2}`$
 
 2축휨에 대하여,
 
-<img src="../../assets/bebb90ae82525cdc6704e432536e4c22e753e51d17eb34608d4a133110abe7e4.gif" alt="KCSC image">
+$`f_c < F_{cE1} = \frac{K_{cE} E'}{(l_{e1}/d_1)^2}`$
 
-<img src="../../assets/0f0992d485763e44d39fcbdc11d4fc3eb76c696619815947f47d28a2bccc8fc2.gif" alt="KCSC image">
+$`f_c < F_{cE2} = \frac{K_{cE} E'}{(l_{e2}/d_2)^2}`$
 
-<img src="../../assets/82b731cbde4d724b09155df76dfe240d70ce38069dabe5a82bc9c5a4fa2c2b77.gif" alt="KCSC image">
+$`f_{b1} < F_{bE} = \frac{K_{bE} E'}{(R_B)^2}`$
 
 $`f_{b1}`$ : 부재의 좁은면에 작용하는 휨응력
 
 $`f_{b2}`$ : 부재의 넓은면에 작용하는 휨응력
 
-<img src="../../assets/6fc1819d3ad63c4eeecc4cbc77b7dab11addacd8c91ab57005df88fc8c4014c0.gif" alt="KCSC image"> : 넓은면의 단면치수
+$`d_1`$ : 넓은면의 단면치수
 
-<img src="../../assets/1b3b43dcb6869cb67f4838aaaa85fcbe606f6876158a957a2a939760e3a227e2.gif" alt="KCSC image"> : 좁은면의 단면치수
+$`d_2`$ : 좁은면의 단면치수
 
-(유효기둥길이 <img src="../../assets/6ab365b873e75b3c973c20203ac6cc8f94c70dfe7b40f8f40a2420ac7b89c9ed.gif" alt="KCSC image">과 <img src="../../assets/747a497c47f8cd5d62170d4dbad9d73278a9c5cce3b5d9f3a8d293c086cadb3a.gif" alt="KCSC image">는 4.3.2.1에 따라 결정하고, <img src="../../assets/b903fe0302237f2109ba40968e81a29d2acaa141f2a67092f6d6fafe39163666.gif" alt="KCSC image"> <img src="../../assets/c01de22c110ff8c68a2253acfa77f78278a2fb42d4348d268070554a839f95f1.gif" alt="KCSC image">, <img src="../../assets/0e9da2aae7d4d6b9aecdb7205045f71adecefbf9fb707e6970ec2af3eef18a99.gif" alt="KCSC image">는 4.3.2에 따라 결정한다. 그리고 <img src="../../assets/42e1677608bb1bdce92bf6c209eca75ad1f00f3a2c7cd520b1d9e97eb60ba1ce.gif" alt="KCSC image">, $`\mathfrak{F}_{bE}`$는 4.4.2.3에 따라 결정한다.)
+(유효기둥길이 $`l_{e1}`$과 $`l_{e2}`$는 4.3.2.1에 따라 결정하고, $`F_c',`$ $`F_{cE1}`$, $`F_{cE2}`$는 4.3.2에 따라 결정한다. 그리고 $`F_{b1}', F_{b2}'`$, $`\mathfrak{F}_{bE}`$는 4.4.2.3에 따라 결정한다.)
 
 ### 4.6 지압설계
 
@@ -586,11 +586,11 @@ $$
 
 여기서, $`f_{\text{д}}`$ : 섬유방향의 지압응력
 
-<img src="../../assets/d24fb1c540143a0c74edd557788c08d12d3e133e22fea511fa5114ef2256da0c.gif" alt="KCSC image"> : 섬유방향의 설계 허용지압응력
+$`F_a'`$ : 섬유방향의 설계 허용지압응력
 
-(2) 충분한 횡방향지지가 있고 단부절단면이 정확하게 사각형이고 수평이라면 섬유방향 설계허용지압응력 <img src="../../assets/c470347f9aa766256b99e50cd88c87c76a45ab94a5018c399ca7b139b3678c85.gif" alt="KCSC image">은 압축부재의 전면지압에 적용한다.
+(2) 충분한 횡방향지지가 있고 단부절단면이 정확하게 사각형이고 수평이라면 섬유방향 설계허용지압응력 $`F_a'`$은 압축부재의 전면지압에 적용한다.
 
-(3) <img src="../../assets/3df65de75372722a411ef795f423447ac0e48ae6cc749e5865476b2a0b6d0bf4.gif" alt="KCSC image">일 때, 지압은 금속판이나 금속띠쇠 또는 작용하중을 분산시키기에 충분한 강성과 내구력을 갖는 균일한 재료 위에서 작용하도록 한다. 압축부재의 전면지압에 대하여 강성이 큰 삽입물이 필요한 경우 인접한 단부 사이에 꼭 들어맞게 삽입된 금속판이나 이와 동등 이상의 재료를 사용한다.
+(3) $`f_a > (0.75)(F_a')`$일 때, 지압은 금속판이나 금속띠쇠 또는 작용하중을 분산시키기에 충분한 강성과 내구력을 갖는 균일한 재료 위에서 작용하도록 한다. 압축부재의 전면지압에 대하여 강성이 큰 삽입물이 필요한 경우 인접한 단부 사이에 꼭 들어맞게 삽입된 금속판이나 이와 동등 이상의 재료를 사용한다.
 
 #### 4.6.2 섬유직각방향지압
 
@@ -600,9 +600,9 @@ $$
 f_{c\perp} \leqq F_{c\perp}' \tag{4.6-2}
 $$
 
-여기서,  <img src="../../assets/c8f90228651a35777e39c839d72a57cb4ec5b1e5651a1527c77df51192b9c17c.gif" alt="KCSC image"> : 섬유직각방향의 압축응력
+여기서,  $`f_{c\perp}`$ : 섬유직각방향의 압축응력
 
-<img src="../../assets/039fc88bf3f76d01c05fa2f5387fc080664899514007d993c0905cc625b41b60.gif" alt="KCSC image"> : 섬유직각방향의 설계 허용압축응력
+$`F_{c\perp}'`$ : 섬유직각방향의 설계 허용압축응력
 
 휨부재의 단부에서 지압면적을 산정할 때, 부재가 휨에 따라 지압의 안쪽가장자리에 작용하는 압력이 부재단부에서의 압력보다 커지는 현상은 고려할 필요가 없다.
 
@@ -614,11 +614,11 @@ $$
 F_{\theta}' = \frac{F_q' F_{c\perp}'}{F_q' \sin^2\theta + F_{c\perp}' \cos^2\theta} \tag{4.6-3}
 $$
 
-여기서, <img src="../../assets/d9d20ab52d96ae877faff495f71077c3ff1ac87ae15c06b0ec978f0d29c90793.gif" alt="KCSC image">:섬유경사방향의 설계 허용지압응력
+여기서, $`F_\theta'`$:섬유경사방향의 설계 허용지압응력
 
-<img src="../../assets/d24fb1c540143a0c74edd557788c08d12d3e133e22fea511fa5114ef2256da0c.gif" alt="KCSC image"> : 섬유방향의 설계 허용지압응력
+$`F_a'`$ : 섬유방향의 설계 허용지압응력
 
-<img src="../../assets/039fc88bf3f76d01c05fa2f5387fc080664899514007d993c0905cc625b41b60.gif" alt="KCSC image"> : 섬유직각방향의 설계 허용압축응력
+$`F_{c\perp}'`$ : 섬유직각방향의 설계 허용압축응력
 
 $`\theta`$:하중이 가해지는 방향과 섬유방향(부재의 길이방향축)이 이루는 각
 
@@ -686,7 +686,7 @@ $`\theta`$:하중이 가해지는 방향과 섬유방향(부재의 길이방향�
 
 (2) 기본진동주기
 
-목구조의 근사기본진동주기($`T_a`$)를 산정하기 위하여 KDS 41 17 00(7.2.4) 의 식 (7.2-6)에서 좌굴강성계수 <img src="../../assets/2e81646097a8b39ef1eb20ada70f3a777c337e61d9892f788fa06e7b7521d321.gif" alt="KCSC image">의 값으로 0.049를 적용한다.
+목구조의 근사기본진동주기($`T_a`$)를 산정하기 위하여 KDS 41 17 00(7.2.4) 의 식 (7.2-6)에서 좌굴강성계수 $`C_T`$의 값으로 0.049를 적용한다.
 
 (3) 지진력의 연직분포
 

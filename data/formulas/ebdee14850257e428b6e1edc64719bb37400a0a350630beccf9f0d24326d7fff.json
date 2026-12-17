@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left[\\frac{f_c}{F_c'}\\right]^2 + \\frac{f_{b1}}{F_{b1}' [1 - (f_c/F_{cE1})]}"
+}
