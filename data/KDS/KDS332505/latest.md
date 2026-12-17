@@ -1564,7 +1564,7 @@ c : 일차침전지 슬러지 인발농도  1～3%
 
 펌프의 전동기 출력 P
 
-<img src="../../assets/f36c16b6d5b17bcbe10f219aaf927602832817c250d0a186955502be7d270d9b.gif" alt="KCSC image">
+$`P = \frac{K \times \gamma \times Q \times H}{\eta} \times (1 + \alpha)`$
 
 Ｐ : 전동기 출력 kW
 
@@ -1578,7 +1578,7 @@ PS단위의 경우   0.222
 
 α : 여유율    전동기  0.2
 
-<img src="../../assets/1729707feccd6a2a7287bb27ed1c21fe4b3437d10ef3db9fff6813190d0c5b0b.gif" alt="KCSC image">
+$`\eta = \eta_1 \times \eta_2`$
 
 η₁ : 펌프 효율
 
@@ -1813,7 +1813,7 @@ PS단위의 경우   0.222
 
 ① 잉여슬러지량은 유입하수중의 고형물량에서 일차침전지 인발고형물량 및 처리수에서 유출되는 고형물량을 공제하여 구한다.
 
-<img src="../../assets/8c43c7c905507a86a2e3a57c926aeb038187ca38cd067de7b20310fe12d4d945.gif" alt="KCSC image">
+$`q_0 = \frac{[S - (0.5S + 0.15S)] \times 10^{-6} \times Q \times 100}{\text{인발슬러지농도}} \\ = \frac{0.35 \times S \times 10^{-6} \times Q \times 100}{\text{인발슬러지농도}}`$
 
 ｑ : 잉여슬러지량  (㎥/day)
 
@@ -2055,7 +2055,7 @@ PS단위의 경우   0.222
 
 ① 소화조의 유효용량은 다음 식에 의해서 결정한다.
 
-<img src="../../assets/d355a5855298cda8087be20393f0f3437fb20631132e981fd278a89576efcd67.gif" alt="KCSC image">
+$`V = Q \cdot T`$
 
 Ｖ : 1차 또는 2차 소화조 용량  ㎥
 
@@ -2207,7 +2207,7 @@ PS단위의 경우   0.222
 
 여과속도의 산출은 다음 식과 같다.
 
-<img src="../../assets/36bb05b1d300ea251bb970b93db05c334c82b2078f0072f17a8da8d124ad69fd.gif" alt="KCSC image">
+$`R = (1 - \frac{W}{100}) \times \frac{Q}{A} \times 10^3`$
 
 Ｒ : 여과속도  kg/m․hr
 
@@ -2292,7 +2292,7 @@ A : 유효여포 폭  m
 
 슬러지공급펌프 용량은 다음 식과 같다.
 
-<img src="../../assets/bbb5a0f365d3e48a6456e2296a2f26866ec758dbca63837473ba66d0969c854c.gif" alt="KCSC image">
+$`q_0 = \frac{R \times W}{60} \times \frac{100}{c} \times K`$
 
 ｑ0 : 슬러지공급펌프 1대당 토출량  ℓ/min
 
@@ -2312,7 +2312,7 @@ A : 유효여포 폭  m
 
 약품공급펌프 용량은 다음 식과 같다.
 
-<img src="../../assets/5db52269283e469e9ee26405038e02d4b67fff20f5a98e4146753784c0191be1.gif" alt="KCSC image">
+$`Q_1 = \frac{r \times C_0 \times Q}{100 \times C_1} \times \frac{1}{60} \times k`$
 
 Ｑ1 : 약액공급펌프 1대당의 용량 ㎥/min
 
@@ -2350,7 +2350,7 @@ A : 유효여포 폭  m
 
 슬러지공급펌프 용량은 다음 식과 같다.
 
-<img src="../../assets/5b8a590156423f4490f8904ae638d8de33f532b7f8d1c64b69e9735ba0c3496c.gif" alt="KCSC image">
+$`Q_1 = k \times Q \times \frac{1}{60}`$
 
 Ｑ₁: 슬러지공급펌프 1대당의 용량 ㎥/min
 
@@ -2366,7 +2366,7 @@ A : 유효여포 폭  m
 
 약품공급펌프 용량은 다음 식과 같다.
 
-<img src="../../assets/5db52269283e469e9ee26405038e02d4b67fff20f5a98e4146753784c0191be1.gif" alt="KCSC image">
+$`Q_1 = \frac{r \times C_0 \times Q}{100 \times C_1} \times \frac{1}{60} \times k`$
 
 Ｑ₁: 약액공급펌프 1대당의 용량 ㎥/min
 
@@ -2402,7 +2402,7 @@ A : 유효여포 폭  m
 
 여과속도의 산출은 다음 식을 따른다.
 
-<img src="../../assets/1c47120100f56df913bd0730df9ef94eac6dfe3b6fad6c348e8907ff3e32a0c6.gif" alt="KCSC image">
+$`R = (1 - \frac{w}{100}) \times \frac{Q}{A} \times 10^3`$
 
 Ｒ : 여과속도 kg/㎡․hr
 
@@ -2422,7 +2422,7 @@ A : 유효여포 폭  m
 
 가. 1회 운전당 처리고형물량 q₁kg/회
 
-<img src="../../assets/e42ec8f108480d10093af4ea7dc1a4693df8840bbd56884f5b14a171266f9c11.gif" alt="KCSC image">
+$`q_1 = R \times A \times \frac{t_1}{60}`$
 
 Ｒ : 여과속도  kg/㎡․hr
 
@@ -2432,7 +2432,7 @@ A : 유효여포 폭  m
 
 나. 1회 운전당 슬러지공급량 q2 ℓ/회
 
-<img src="../../assets/946ae2789318270a9368b1d5c0e8291e51f349aea11d0fdb800ce37b7ea5d176.gif" alt="KCSC image">
+$`q_2 = \frac{100 \times q_1}{c} \times (1 + \alpha)`$
 
 ｑ₁: 1회 운전당 처리고형물량  kg/회
 

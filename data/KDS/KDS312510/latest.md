@@ -76,7 +76,7 @@ KDS 31 25 05 공기조화설비설계 일반사항 1.4 용어의 정의를 참�
 
 ② 연료는 공급형식, 대기오염, 경제성, 취급자격 등을 고려하여 결정한다.
 
-③ 가열열량(<img src="../../assets/12ba83c8955ef1f28e86ef81f2064dcc9a54a792e9d46f0d754fceeed3922a7d.gif" alt="KCSC image">)이 냉동능력(<img src="../../assets/9ddeb5aa3433d74c0f68e672ba06319131a3762cfbb85ed4940743af0088bab6.gif" alt="KCSC image">)과 비교해서 크지 않을 경우는 (<img src="../../assets/12ba83c8955ef1f28e86ef81f2064dcc9a54a792e9d46f0d754fceeed3922a7d.gif" alt="KCSC image">/<img src="../../assets/9ddeb5aa3433d74c0f68e672ba06319131a3762cfbb85ed4940743af0088bab6.gif" alt="KCSC image">&gt;0.90) 냉방 시에 열원능력이 과대하지 않도록 한다.
+③ 가열열량($`H_{Rh}`$)이 냉동능력($`H_{Rc}`$)과 비교해서 크지 않을 경우는 ($`H_{Rh}`$/$`H_{Rc}`$&gt;0.90) 냉방 시에 열원능력이 과대하지 않도록 한다.
 
 #### 4.1.2. 설계 시 고려사항
 

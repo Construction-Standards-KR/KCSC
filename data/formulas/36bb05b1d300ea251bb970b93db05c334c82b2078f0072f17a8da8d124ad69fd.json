@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R = (1 - \\frac{W}{100}) \\times \\frac{Q}{A} \\times 10^3"
+}

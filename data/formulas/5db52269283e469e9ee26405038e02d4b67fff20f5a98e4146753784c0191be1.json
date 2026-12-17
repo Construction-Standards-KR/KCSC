@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q_1 = \\frac{r \\times C_0 \\times Q}{100 \\times C_1} \\times \\frac{1}{60} \\times k"
+}

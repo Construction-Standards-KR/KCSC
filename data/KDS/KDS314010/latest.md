@@ -63,8 +63,8 @@ Q_1 = K A \Delta T \tag{4.1-1}
 $$
 
 여기서 $`K`$ : 구조체 총괄열전달계수 kW/(㎡․K)
-<img src="../../assets/a80502dc241922dca1d0006c1c7cfc092c4868a4519d57e6b9469b9d6ad140cf.gif" alt="KCSC image"> : 외기와 접한 벽체 면적 ㎡
-<img src="../../assets/ba1215e90fdd82d5e0be31f477ade9e8ad27665ef5b9b9e480ab1cfcf7351eb0.gif" alt="KCSC image"> : 외기($`T_1`$)와 냉동고($`T_2`$)와의 온도차 K
+$`A`$ : 외기와 접한 벽체 면적 ㎡
+$`\Delta T`$ : 외기($`T_1`$)와 냉동고($`T_2`$)와의 온도차 K
 
 (2) 외기온도의 보정
 
@@ -84,10 +84,10 @@ $$
 Q_2 = G C_P (T_3 - T_4) / 24 \tag{4.2-1}
 $$
 
-여기서,  <img src="../../assets/49b6c223cb3cb9be878a23d46833feba3813ac57e2634d6e4c778ac2721c61dd.gif" alt="KCSC image"> : 1일중 입고되는 냉장품의 중량 kg
-<img src="../../assets/1508649ef75e05435b818b935fcf24ebd7f09d366c710d8d9022dc2143bc48a7.gif" alt="KCSC image"> : 냉장품의 비열 J/(kg․K)
-<img src="../../assets/980f2b6012c647c39dc752e135a2f6b1817e4b37d96e174b0a978f538c34a0e0.gif" alt="KCSC image"> : 입고 냉장품의 온도  K
-<img src="../../assets/07b3c401cd81309b4ec765670fa75ec37069158b89edafc5d5a540824f122ad2.gif" alt="KCSC image"> : 냉장실의 온도  K
+여기서,  $`G`$ : 1일중 입고되는 냉장품의 중량 kg
+$`C_p`$ : 냉장품의 비열 J/(kg․K)
+$`T_s`$ : 입고 냉장품의 온도  K
+$`T_d`$ : 냉장실의 온도  K
 
 (2) 위 식에서 1회 입고량은,
 
@@ -115,7 +115,7 @@ $$
 Q_{3.0} = W N n / 24 \tag{4.3-1}
 $$
 
-여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 전동 송풍기 총 동력 kW
+여기서 $`H`$ : 전동 송풍기 총 동력 kW
 $`\lambda`$ : 전동 송풍기 수량
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 1일 동안의 전동 송풍기 사용 시간 h
 
@@ -127,7 +127,7 @@ $$
 Q_{3.1} = W N n/24 \tag{4.3-2}
 $$
 
-여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 하역기기 총 동력 kW
+여기서 $`H`$ : 하역기기 총 동력 kW
 $`\lambda`$ : 하역기기의 대수
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 1일 동안의 하역기기 사용시간 h
 
@@ -200,7 +200,7 @@ $$
 Q_{3.2} = W N n/24 \tag{4.3-3}
 $$
 
-여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 인체에서 발생하는 열량 kW
+여기서 $`H`$ : 인체에서 발생하는 열량 kW
 $`\lambda`$ : 냉장실에서 작업하는 인원수
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 1일 동안 작업시간 h
 
@@ -265,11 +265,11 @@ $$
 Q_{3.3} = W N n/24 \tag{4.3-4}
 $$
 
-여기서 <img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 전등 총 동력 kW
+여기서 $`H`$ : 전등 총 동력 kW
 $`\lambda`$ : 전등 대수
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 1일 동안의 전등 사용시간 h
 
-이상에서 저장고 내의 총 발생열 <img src="../../assets/35613aa714b14250b0e6b34dec3f374a9098e23a8bb4ae3c3939fbcb65ff4bbb.gif" alt="KCSC image">는 아래의 식(4.3-5)로 나타낼 수 있다.
+이상에서 저장고 내의 총 발생열 $`Q_s`$는 아래의 식(4.3-5)로 나타낼 수 있다.
 
 $$
 Q_3 = \sum_{i=1}^3 Q_{3,i} \tag{4.3-5}
@@ -284,8 +284,8 @@ Q_4 = V(h_a - h_r)n/24 \tag{4.4-1}
 $$
 
 여기서 <img src="../../assets/d503b38b3a3a20e37c7df3229aacfdd401c114544b639b5e9714100d76493d51.gif" alt="KCSC image"> : 냉장실의 유효 내용적 ㎥/h
-<img src="../../assets/fe49b307e5864e83c2606aa624f93ad0ae6617a8fa4ff7fa3e3bacde57aef2e3.gif" alt="KCSC image"> : 외부 공기의 엔탈피 KJ/kg
-<img src="../../assets/9b31650f125bd87b6b3a5f22f6ae63ac2a5d475c0e5f7a595fb28dd3e147dd35.gif" alt="KCSC image"> : 내부 공기의 엔탈피 KJ/kg
+$`\hbar a`$ : 외부 공기의 엔탈피 KJ/kg
+$`\hbar r`$ : 내부 공기의 엔탈피 KJ/kg
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 1일 동안 환기 회수
 
 (2) 유효 내용적은 외형 용적에 90%에 해당하는 용적으로 아래의 식(4.4-2)로 구한다.
@@ -296,7 +296,7 @@ $$
 
 여기서 <img src="../../assets/d503b38b3a3a20e37c7df3229aacfdd401c114544b639b5e9714100d76493d51.gif" alt="KCSC image"> : 유효 내용적 ㎥
 $`L`$ : 건물의 길이(벽 중심선으로 부터) m
-<img src="../../assets/4d2de0670aadf36d71a5cb9b08d480e41184ebfb2a4b511d207c9eca657f369f.gif" alt="KCSC image"> : 건물의 폭(벽 중심선으로 부터) m
+$`H`$ : 건물의 폭(벽 중심선으로 부터) m
 $`\bar{h}`$ : 건물의 유효높이(보나 덕트의 하단) m
 
 단위 체적당 환기열량과, 내용적과 온도차에 따른 환기횟수는 냉장고 부하계산 설계에 따르며 4.4-1 및 표 4.4-2와 같다.
@@ -576,7 +576,7 @@ $`\bar{h}`$ : 건물의 유효높이(보나 덕트의 하단) m
 </tbody>
 </table>
 
-<img src="../../assets/c28dde9a70c2438c0020d8c73fb3f0cb60c452e63423feba2f5cfe4339c55032.gif" alt="KCSC image">:저장고 내외 온도차.
+$`\Delta t`$:저장고 내외 온도차.
 
 ㈜ 상기 표는 보관형 냉동냉장창고에 적용한다. 저온유통형 물류창고는 운영방식에 따라 환기 회수가 커짐으로 별도로 정하여 적용한다.
 
@@ -588,16 +588,16 @@ $$
 Q_5 = G R n/24 \tag{4.5-1}
 $$
 
-여기서 <img src="../../assets/49b6c223cb3cb9be878a23d46833feba3813ac57e2634d6e4c778ac2721c61dd.gif" alt="KCSC image"> : 1회 입고량 kg
+여기서 $`G`$ : 1회 입고량 kg
 <img src="../../assets/b0623a1164da2833727f5370a5cb437e0330bdfe88b805ad0aafae0799bbb62e.gif" alt="KCSC image"> : 입고 횟수
 $`R`$ : 호흡열 kW/kg
 
 ### 4.6 안전율을 고려한 총부하
 
-일반적으로 안전율을 10%로 할 때, 안전율을 고려한 부하 <img src="../../assets/f7ca176878ee7a4e30209a3259728335c42cbab24bfb4e12318bae7d57a2a506.gif" alt="KCSC image">는 다음의 식(4.6-1)으로 계산할 수 있다.
+일반적으로 안전율을 10%로 할 때, 안전율을 고려한 부하 $`Q_8`$는 다음의 식(4.6-1)으로 계산할 수 있다.
 
-<img src="../../assets/e7e4f761a2a8d9495c2d104ce898139cf8e1138d68ac45b85c0d73ab6e5be5d2.gif" alt="KCSC image">, kW               (4.6-1)
+$`Q_6 = \sum_{j=1}^{5} Q_j \times 0.1`$, kW               (4.6-1)
 
-따라서 저장고내 총 열부하 <img src="../../assets/737a4bb47332b98af3931bf5eff0ce8474654963054db3e0dfc7e0f31833918e.gif" alt="KCSC image">, kW는 아래 식(4.6-2)와 같이 계산된다.
+따라서 저장고내 총 열부하 $`Q_T`$, kW는 아래 식(4.6-2)와 같이 계산된다.
 
-<img src="../../assets/b9a92bfde5e9d0502d7042c83a33e1c944edfcd3fb28d8c0aabf4b64c9721ed7.gif" alt="KCSC image">, kW                    (4.6-2)
+$`Q_T = \sum_{j=1}^{6} Q_j`$, kW                    (4.6-2)

@@ -386,7 +386,7 @@ $$
 C_m = 0.6 - 0.4 (M_1 / M_2) \tag{4.5-4}
 $$
 
-위 식에서 1차해석에서 계산된 <img src="../../assets/91a1ced159c5d26035c3c568ca1ea0ed7b3b6e8a57c56942e2e7039cadbe14f6.gif" alt="KCSC image">과 <img src="../../assets/5c612d55e2e40802b4f17699af951f87726aea6f8131f70e70d979273731f611.gif" alt="KCSC image">는 1차해석에서 계산되며, 휨평면 상에서 비지지된 부분의 양끝에서 발생하는 모멘트로서 각각 절댓값이 작은 것과 큰 것이다. <img src="../../assets/2277e676aaefc03157b9abf0eb484123026b1b15455ca02dca61399646a15997.gif" alt="KCSC image">는 부재의 휨이 복곡률이면 양(<img src="../../assets/ed3a5bb543a0b64739b685b95991e2fd3b3f8c9bda80e272be5aa63eb9521eb0.gif" alt="KCSC image">)의 값이며, 부재의 휨이 단곡률이면 음(<img src="../../assets/e04fea3a8bba9a5cc5436933ec696bee5596befd66f1a65e6553e381f71a4ce5.gif" alt="KCSC image">)의 값을 갖는다.
+위 식에서 1차해석에서 계산된 <img src="../../assets/91a1ced159c5d26035c3c568ca1ea0ed7b3b6e8a57c56942e2e7039cadbe14f6.gif" alt="KCSC image">과 <img src="../../assets/5c612d55e2e40802b4f17699af951f87726aea6f8131f70e70d979273731f611.gif" alt="KCSC image">는 1차해석에서 계산되며, 휨평면 상에서 비지지된 부분의 양끝에서 발생하는 모멘트로서 각각 절댓값이 작은 것과 큰 것이다. <img src="../../assets/2277e676aaefc03157b9abf0eb484123026b1b15455ca02dca61399646a15997.gif" alt="KCSC image">는 부재의 휨이 복곡률이면 양(<img src="../../assets/ed3a5bb543a0b64739b685b95991e2fd3b3f8c9bda80e272be5aa63eb9521eb0.gif" alt="KCSC image">)의 값이며, 부재의 휨이 단곡률이면 음($`-`$)의 값을 갖는다.
 
 ② 지지점 사이에 횡하중이 작용하는 보-기둥부재의 $`C_m`$은 해석에 의해 계산하거나 모든 경우에 있어 보수적으로 1.0으로 할 수 있다.
 

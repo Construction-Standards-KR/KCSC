@@ -1108,7 +1108,7 @@ c : 일차침전지 슬러지(sludge) 인발농도  1~3%
 
 펌프의 전동기 출력 P
 
-<img src="../../assets/f36c16b6d5b17bcbe10f219aaf927602832817c250d0a186955502be7d270d9b.gif" alt="KCSC image">
+$`P = \frac{K \times \gamma \times Q \times H}{\eta} \times (1 + \alpha)`$
 
 Ｐ : 전동기 출력 kW
 
@@ -1122,7 +1122,7 @@ PS단위의 경우       0.222
 
 α : 여유율 전동기       0.2
 
-<img src="../../assets/1729707feccd6a2a7287bb27ed1c21fe4b3437d10ef3db9fff6813190d0c5b0b.gif" alt="KCSC image">
+$`\eta = \eta_1 \times \eta_2`$
 
 η₁ : 펌프(pump) 효율
 
@@ -1263,7 +1263,7 @@ PS단위의 경우       0.222
 
 가. 잉여슬러지량(sludge)은 유입하수 중의 고형물량에서 일차침전지 인발고형물량 및 처리수에서 유출되는 고형물량을 공제하여 구한다.
 
-<img src="../../assets/9cfe36e40d193512be5fad96fcd03c23a372fd08b4004dfc855a01e31bf62498.gif" alt="KCSC image">
+$`q_0 = \frac{0.35 \times S \times 10^{-6} \times Q \times 100}{\text{인발슬러지 (sludge)농도}}`$
 
 ｑ0 : 잉여슬러지량  (㎥/day)
 
