@@ -202,9 +202,9 @@ $$
 0.5 F_u A_{fn} \ge 0.6 F_y A_{fg} \tag{4.1-5}
 $$
 
-여기서, <img src="../../assets/e3a2c66e8af92daece0c4e3f452a98ef75f9c1afa4c26a9174041410ad828f18.gif" alt="KCSC image"> :인장 플랜지의 순단면적 (mm2)
+여기서, $`A_{fn}`$ :인장 플랜지의 순단면적 (mm2)
 
-<img src="../../assets/8d0a024a9fe97ceb65091609eae9173a36249f7994b0fdc2661e5b64a698a312.gif" alt="KCSC image"> :플랜지의 총단면적 (mm2)
+$`A_{fg}`$ :플랜지의 총단면적 (mm2)
 
 ②  만일 <img src="../../assets/eefb3faa268b5d91d62a2c3432e06b52e7dfa75ba52833eee257dcbd39097822.gif" alt="KCSC image"> 이면 부재의 단면특성은 인장플랜지 유효단면적 $`A_{fe}`$에 근거하여 산정한다.
 
@@ -664,7 +664,7 @@ $`\hbar`$ : 플랜지 사이의 순  높이
 
 #### 4.5.4 중간 보강재
 
-(1) <img src="../../assets/18dd9f838a7b966128c94c2a816c4a3633c1a840654a1f3b3aa7f2b49ea24f05.gif" alt="KCSC image">&gt; 260이고 최대전단응력 $`F_v`$가 식 (4.5-19)보다 큰 경우 수직보강재가 필요하다.
+(1) $`h / t_w`$&gt; 260이고 최대전단응력 $`F_v`$가 식 (4.5-19)보다 큰 경우 수직보강재가 필요하다.
 
 (2) 보강재가 필요한 경우, 그 간격은 전단응력이 식 (4.5-19) 또는 식 (4.5-42)의 허용전단응력을 초과하지 않도록 하여야 하며 다음 식 (4.5-20)을 만족하여야 한다. 다만, 식 (4.5-20)의 <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">값은 3.0을 초과할 수 없다.
 
@@ -888,7 +888,7 @@ $$
 
 (하이브리드보가 아닌 경우 <img src="../../assets/b7dd51173e414b5a197f18ee1452436550bd9a681c4193e66d196b11316c212f.gif" alt="KCSC image"> 로 한다.)
 
-<img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 복부판의 단면적 (mm2)
+$`A_w`$ : 복부판의 단면적 (mm2)
 
 $`A_f`$ : 압축 플랜지 단면적 (mm2)
 

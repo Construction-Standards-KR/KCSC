@@ -6702,7 +6702,7 @@ $$
 
 $`F_{cr}`$ : 전단탄성좌굴응력
 
-<img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브의 총단면적
+$`A_w`$ : 웨브의 총단면적
 
 #### 4.13.2 수치적 해
 
@@ -7200,7 +7200,7 @@ $$
 
 $`E`$ : 강재의 탄성계수
 
-<img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브의 단면적
+$`A_w`$ : 웨브의 단면적
 
 $`\mu`$ : 강재의 푸아송비
 
