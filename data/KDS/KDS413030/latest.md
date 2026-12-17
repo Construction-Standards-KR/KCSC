@@ -3046,7 +3046,7 @@ $$
 
 <img src="../../assets/23bac64a9d64b18d057cb535eace9ec21e8342526d6ae7a27a37fe6378e54661.gif" alt="KCSC image"> : 4.13에 따라 결정된 탄성임계국부좌굴모멘트
 
-<img src="../../assets/912ff22479c6990146e8ec08b0b7bb73b825d380635e19ba9fb832fb661c2a80.gif" alt="KCSC image"> : 식 (4.4-32)에 따른 소성휨모멘트
+$`M_p`$ : 식 (4.4-32)에 따른 소성휨모멘트
 
 <img src="../../assets/2bde3a80c297178903e2b2fd821d50d880d5277931b35d84b97a14af741f380a.gif" alt="KCSC image"> : 4.4.2.1에 따른 항복모멘트
 
@@ -3164,7 +3164,7 @@ $$
 
 <img src="../../assets/0c986eaff8e34e792b55f4f7d08c305b9354324d380ca070214f76df87ae0b26.gif" alt="KCSC image"> : 4.13에 의한 탄성임계 단면형상변형좌굴모멘트
 
-<img src="../../assets/912ff22479c6990146e8ec08b0b7bb73b825d380635e19ba9fb832fb661c2a80.gif" alt="KCSC image"> : 식 (4.4-32)에 의한 부재 소성휨모멘트
+$`M_p`$ : 식 (4.4-32)에 의한 부재 소성휨모멘트
 
 <img src="../../assets/b63d081f31e2f75bc0046ee103ca597565c51166b72936c9d9ac0b19bb0aedc7.gif" alt="KCSC image"> : 4.4.2.1에 의한 부재 항복모멘트
 
@@ -3836,7 +3836,7 @@ $$
 
 여기서, <img src="../../assets/6fca094f93f15a85c26aea8d9ad01cf968e1e2b9c983713bd47b09fd834b138e.gif" alt="KCSC image"> : 하중조합에 따라 산정한 가장 큰 집중하중 또는 반력
 
-<img src="../../assets/55a22c86eb770cc337ba8d753a6c206dcb845b15b15e83fb6d3ba9061b29c52c.gif" alt="KCSC image"> : 인장을 받는 접합부의 소요강도
+$`T_s`$ : 인장을 받는 접합부의 소요강도
 
 ② 접합점의 최대간격 $`s_{\max}`$은, 직접적으로 그 접합점의 하중의 크기에 따라 결정된다. 따라서 보의 전 길이에 걸쳐 접합접의 간격을 균일하게 하는 경우에는, 하중의 크기가 국부적으로 최대인  지점에서 그 간격을 산정한다. 이러한 방법을 사용하여 비경제적으로 좁은 간격이 되는 경우에는 다음 방법 중 하나를 채택할 수 있다.
 

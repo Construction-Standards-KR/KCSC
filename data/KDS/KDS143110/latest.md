@@ -4528,7 +4528,7 @@ $`F_{ca}`$ : 설계축방향응력($`= \phi_c F_{cr}`$), 압축에 대해서는 
 
 $`f_{ubw}, f_{ubz}`$ : 부재 단면의 특정위치에서 하중조합으로 구한 소요휨응력(MPa)
 
-$`F_{cbw}, F_{cbz}`$ : 4.3에 따라 결정된 설계휨응력(<img src="../../assets/1a59c2edcc28a7232b351f068f4e3f20d09a52f0dea2982dadc785262d5705f8.gif" alt="KCSC image">)(MPa) 특정 위치의 단면계수의 값을 사용하고, 응력의 부호를 고려해야 한다.
+$`F_{cbw}, F_{cbz}`$ : 4.3에 따라 결정된 설계휨응력($`= \frac{\phi_b M_n}{S}`$)(MPa) 특정 위치의 단면계수의 값을 사용하고, 응력의 부호를 고려해야 한다.
 
 $`\omega`$ : 강주축 휨을 나타내는 아래첨자
 
@@ -4550,9 +4550,9 @@ $`\phi_b`$ : 휨에 대한 저항계수($`=`$0.90)
 
 ##### 4.4.3.1 원형과 각형강관의 비틀림강도
 
-(1) 비틀림항복과 비틀림좌굴의 한계상태를 고려한 원형과 직사각형 강관의 설계비틀림강도 <img src="../../assets/afe9c5469ef3505f4efca674aa675e2062c45b8518bc3e6efdec47d07e8541e4.gif" alt="KCSC image">은 다음과 같이 산정한다.
+(1) 비틀림항복과 비틀림좌굴의 한계상태를 고려한 원형과 직사각형 강관의 설계비틀림강도 $`\phi_T T_n`$은 다음과 같이 산정한다.
 
-<img src="../../assets/bbab5f3a315962554b715eaa7622c33c0d6a53c3650087c2e8c47ac4718f5998.gif" alt="KCSC image">
+$`\phi_T = 0.90`$
 
 $$
 T_n = F_{cr} C \tag{4.4-5}
@@ -4562,7 +4562,7 @@ $$
 
 ① 원형강관에 대한 $`F_{c\tau}`$
 
-식 (4.4-6)과 식 (4.4-7)중에 큰 값을 사용한다. 단, 0.6<img src="../../assets/9d6fdb264217140cfd4032a23ccd6a9bb60313efd4d134c2cc467b74c1b296d6.gif" alt="KCSC image">를 초과할 수는 없다.
+식 (4.4-6)과 식 (4.4-7)중에 큰 값을 사용한다. 단, 0.6$`F_y`$를 초과할 수는 없다.
 
 $$
 F_{cr} = \frac{1\cdot 23 E}{\sqrt{\frac{L}{D}} \left(\frac{D}{t}\right)^{\frac{5}{4}}} \tag{4.4-6}
@@ -4578,19 +4578,19 @@ $`D`$ : 외경 (mm)
 
 ② 각형강관에 대한 $`F_{c\tau}`$
 
-가. <img src="../../assets/362c3db412ded86640ce308ad6b1ce43841cffeb613a948e377b2a3457038fd4.gif" alt="KCSC image">
+가. $`h/t \le 2.45 \sqrt{E/F_y}`$
 
 $$
 F_{cr} = 0\cdot 6 F_y \tag{4.4-8}
 $$
 
-나. <img src="../../assets/c072f607c92b61558a3d2f43945902d07d2023f610413aee95ae5bb069d3bd10.gif" alt="KCSC image">
+나. $`2.45 \sqrt{E/F_y} < h/t \le 3.07 \sqrt{E/F_y}`$
 
 $$
 F_{cr} = \frac{0.6 F_y (2.45 \sqrt{E/F_y})}{\left(\frac{h}{t}\right)} \tag{4.4-9}
 $$
 
-다. <img src="../../assets/ba976f1d59779c39a0ed1831dcc7e9b4be721ddf071b146ecd725019e2549693.gif" alt="KCSC image">
+다. $`3.07 \sqrt{E/F_y} < h/t \le 260`$
 
 $$
 F_{cr} = \frac{0.458 \pi^2 E}{\left(\frac{h}{t}\right)^2} \tag{4.4-10}
@@ -4602,9 +4602,9 @@ $$
 
 (2) 비틀림전단상수 $`C`$는 다음과 같이 안전측으로 취할 수 있다.
 
-①  원형강관 : <img src="../../assets/45b452678f9b6bbb312d246904e53781fbc2b6c726377611651ea151ad3c996e.gif" alt="KCSC image">
+①  원형강관 : $`C = \frac{\pi (D-t)^2 t}{2}`$
 
-②  각형강관 : <img src="../../assets/b5746cd2d295e3c00c82975d5441023d2078f34be322dc93d0ed1452fc59dba3.gif" alt="KCSC image">
+②  각형강관 : $`C = 2(B-t)(H-t)t - 4.5(4-\pi)t^3`$
 
 ##### 4.4.3.2 비틀림, 전단, 휨, 축력을 동시에 받는 강관
 
@@ -4616,25 +4616,25 @@ $$
 
 여기서, $`P_u`$ : 하중조합으로 구한 소요축강도 (N)
 
-$`P_r`$ : 4.1 또는 4.2에 따라 산정된 설계인장강도 또는 설계압축강도 (<img src="../../assets/a90572b1751d2d101685f8b5db7c12084ca16b97be03a692cbaa9fb9e911318d.gif" alt="KCSC image">)(N)
+$`P_r`$ : 4.1 또는 4.2에 따라 산정된 설계인장강도 또는 설계압축강도 ($`= \phi P_n`$)(N)
 
 $`M_u`$ : 하중조합으로 구한 소요휨강도 (N·mm)
 
-<img src="../../assets/7b8a073adac35cb6d0bd737adfda692aebe12e7e71276fcf15d0ff822ee495d8.gif" alt="KCSC image"> : 4.3에 따라 산정된 설계휨강도($`=\phi_b M_n`$) (N·mm)
+$`M_r`$ : 4.3에 따라 산정된 설계휨강도($`=\phi_b M_n`$) (N·mm)
 
 $`V_u`$ : 하중조합으로 구한 소요전단강도 (N)
 
-$`V_r`$ : 4.3.2.1.2에 따라 산정된 설계전단강도(<img src="../../assets/3a31b5ac131df153ee3181a124a7b4d76dd91c808ffeaf6461743600634cad54.gif" alt="KCSC image">) (N)
+$`V_r`$ : 4.3.2.1.2에 따라 산정된 설계전단강도($`= \phi_v V_n`$) (N)
 
 $`T_u`$ : 하중조합으로 구한 소요비틀림강도 (N·mm)
 
-<img src="../../assets/55a22c86eb770cc337ba8d753a6c206dcb845b15b15e83fb6d3ba9061b29c52c.gif" alt="KCSC image"> : 4.4.3.1에 따라 산정된 설계비틀림강도 (N·mm)
+$`T_s`$ : 4.4.3.1에 따라 산정된 설계비틀림강도 (N·mm)
 
 ##### 4.4.3.3 비틀림과 조합응력을 받는 비강관 부재
 
 (1) 비강관 부재들의 설계비틀림강도은 다음과 같이 수직응력항복 한계상태, 전단응력항복 한계상태, 좌굴 한계상태에 따라 구해진 값들 중 가장 작은 값을 택한다.
 
-<img src="../../assets/d45cb5b9ffe7d0d19fe316e22a05cbf2cc6bc5fe81f95cbe276d7f729e82af50.gif" alt="KCSC image">
+$`\phi_T = 0.90`$
 
 ①  수직응력항복 한계상태
 
@@ -4668,11 +4668,11 @@ $$
 
 여기서, $`P_u`$ : 하중조합으로 구해진 소요인장강도 (N)
 
-<img src="../../assets/064b88e0a20d7e340bdc03b4d3f79a13d7616fffb38535ab10a999b5cf87542d.gif" alt="KCSC image"> : 4.1.3.2에 따라 산정된 인장파단의 한계상태에 대한 설계인장강도 ($`=\phi_t P_n`$) (N)
+$`P_i`$ : 4.1.3.2에 따라 산정된 인장파단의 한계상태에 대한 설계인장강도 ($`=\phi_t P_n`$) (N)
 
-<img src="../../assets/2bbcf9de71d9b0e36dcf2ee499beb6030126800a71601a3fe6d446696df04f6f.gif" alt="KCSC image">: 하중조합으로 구한 소요휨강도 (N·mm)
+$`M_{\omega x}`$: 하중조합으로 구한 소요휨강도 (N·mm)
 
-<img src="../../assets/21edae2e8f275eb31fc0f7cba7874f46149441a997c667f2abcfa1381b127849.gif" alt="KCSC image"> : 4.3.2.1.1.13에 따라 정하는 설계휨강도($`=\phi_b M_n`$) 또는 고려되어지지 않은 볼트 구멍으로 산정된 소성모멘트 <img src="../../assets/912ff22479c6990146e8ec08b0b7bb73b825d380635e19ba9fb832fb661c2a80.gif" alt="KCSC image"> (N·mm)
+$`M_{\zeta x}`$ : 4.3.2.1.1.13에 따라 정하는 설계휨강도($`=\phi_b M_n`$) 또는 고려되어지지 않은 볼트 구멍으로 산정된 소성모멘트 $`M_p`$ (N·mm)
 
 $`\phi_{st}`$ : 4.1.3.2에서 규정된 인장파단에 대한 저항계수($`=`$0.75)
 
@@ -4708,11 +4708,11 @@ $$
 \beta_{bu} = \frac{1}{\phi} \left(\frac{2 P_u}{L_b}\right) \tag{4.5-2}
 $$
 
-여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
+여기서, $`\phi = 0.75`$
 
 $`L_r`$ : 가새간의 길이(비지지길이) (mm)
 
-<img src="../../assets/ec520ab80f1ac7027d055d94538a4db51026712d2e11fbc36be8b45d961c1c07.gif" alt="KCSC image"> : 소요압축강도 (N)
+$`P_{bu}`$ : 소요압축강도 (N)
 
 ###### 4.5.1.2.2 절점구속 가새
 
@@ -4728,11 +4728,11 @@ $$
 \beta_{bu} = \frac{1}{\phi} \left(\frac{8 P_u}{L_b}\right) \tag{4.5-4}
 $$
 
-여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
+여기서, $`\phi = 0.75`$
 
-<img src="../../assets/ec520ab80f1ac7027d055d94538a4db51026712d2e11fbc36be8b45d961c1c07.gif" alt="KCSC image"> : 소요압축강도 (N)
+$`P_{bu}`$ : 소요압축강도 (N)
 
-(1) <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">의 값이 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">(여기서, <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">는 $`K'`$값이 1인 기둥의 소요강도에 요구되는 최대 비지지길이) 보다 작은 경우에는 식 (4.5-4)의 <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">대신에 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">를 적용해도 된다.
+(1) $`L_b`$의 값이 $`L_c`$(여기서, $`L_c`$는 $`K'`$값이 1인 기둥의 소요강도에 요구되는 최대 비지지길이) 보다 작은 경우에는 식 (4.5-4)의 $`L_b`$대신에 $`L_c`$를 적용해도 된다.
 
 ##### 4.5.1.3 보 안정용 가새
 
@@ -4756,7 +4756,7 @@ $$
 \beta_{bu} = \frac{1}{\phi} \left( \frac{4 M_u C_d}{L_b h_0} \right) \tag{4.5-6}
 $$
 
-여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
+여기서, $`\phi = 0.75`$
 
 $`h_0`$ : 플랜지 도심간의 거리 (mm)
 
@@ -4780,11 +4780,11 @@ $$
 \beta_{bu} = \frac{1}{\phi} \left( \frac{10 M_u C_d}{L_b h_0} \right) \tag{4.5-8}
 $$
 
-여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
+여기서, $`\phi = 0.75`$
 
 $`M_u`$ : 소요휨강도 (N·mm)
 
-<img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">의 값이 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">(여기서, <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">는 보의 소요휨강도 <img src="../../assets/3f318c9c3e2264f8fa12ab69879b1a10043d135803a3485b1ab8f80c8a431681.gif" alt="KCSC image">에 요구되는 최대 비지지길이)보다 작은 경우에는 식 (4.5-8)의 <img src="../../assets/d12ebb7c613d8a4da5ebe698978e7388936b9e8d33238031bdab7f7095dccae6.gif" alt="KCSC image">대신에 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">를 적용해도 된다.
+$`L_b`$의 값이 $`L_c`$(여기서, $`L_c`$는 보의 소요휨강도 $`M_u`$에 요구되는 최대 비지지길이)보다 작은 경우에는 식 (4.5-8)의 $`L_b`$대신에 $`L_c`$를 적용해도 된다.
 
 ###### 4.5.1.3.2 비틀림좌굴 가새
 
@@ -4812,7 +4812,7 @@ $$
 \beta_{sec} = \frac{3\cdot 3 E}{h_0} \left( \frac{1\cdot 5 h_0 t_w^3}{12} + \frac{t_s b_s^3}{12} \right) \tag{4.5-12}
 $$
 
-여기서, <img src="../../assets/757b834d18884391fda1bf8da9bf4479d673134bc01938c6480e6c8bb8171ca3.gif" alt="KCSC image">
+여기서, $`\phi = 0.75`$
 
 $`L`$ : 부재 경간길이 (mm)
 
@@ -4830,19 +4830,19 @@ $`\dot{t}_s`$ : 웨브 보강재의 두께 (mm)
 
 $`b_s`$ : 웨브 보강재의 폭 (mm)(양면 보강인 경우, 양쪽 폭의 합을 사용)
 
-<img src="../../assets/8f123426e6611b427d79b84938a0b2be018645033f5024ac4a0b856dab03d25d.gif" alt="KCSC image"> : 웨브 비틀림을 배제한 가새의 강성 (N·mm/rad)
+$`\beta_1`$ : 웨브 비틀림을 배제한 가새의 강성 (N·mm/rad)
 
-<img src="../../assets/9fc43e5d9f942e7b56d05f1b84f95fa56717851d8c5d2a4ccca59e05857a0e6a.gif" alt="KCSC image"> : 웨브의 비틀림강성 (N·mm/rad)(웨브의 중간보강재가 있는 경우 이의 효과를 포함)
+$`\beta_{sec}`$ : 웨브의 비틀림강성 (N·mm/rad)(웨브의 중간보강재가 있는 경우 이의 효과를 포함)
 
 $`M_u`$ : 소요휨강도 (N·mm)
 
-만약, <img src="../../assets/71a6704e2b3a417049b8b23ef84254619ebbc1d52245e8eed2a8cc9cad6134df.gif" alt="KCSC image">이면, 식 (4.5-10)은 음수가 되는데, 이는 웨브의 비틀림강성이 부적절하기 때문에 보의 비틀림좌굴가새가 비효율적임을 가리킨다.
+만약, $`\beta_{sec} < \beta_T`$이면, 식 (4.5-10)은 음수가 되는데, 이는 웨브의 비틀림강성이 부적절하기 때문에 보의 비틀림좌굴가새가 비효율적임을 가리킨다.
 
-필요하다면, 웨브 보강 중간보강재는 보의 전체높이에 걸쳐 설치해야 한다. 특히, 비틀림좌굴가새가 있는 경우에는 가새가 부착되는 플랜지까지 중간보강재를 연장해야 한다. 대안으로서, 비틀림좌굴가새가 직접 부착되지 않는 플랜지의 경우에 보의 중간보강재는 플랜지에서 <img src="../../assets/15b4ac36591834edcd29be0061a6b934b1b6411aeeabeed0271ffa38275b0880.gif" alt="KCSC image">거리만큼 떨어진 위치까지만 설치해도 무방하다. 설계한 비지지길이가 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">보다 작은 경우에는 식 (4.5-9)의 <img src="../../assets/743192c6acb9a49a61d6eb8d912f97cc6229a7b3e32f08c619f2ae7cc923c777.gif" alt="KCSC image">대신에 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">를 적용해도 된다.
+필요하다면, 웨브 보강 중간보강재는 보의 전체높이에 걸쳐 설치해야 한다. 특히, 비틀림좌굴가새가 있는 경우에는 가새가 부착되는 플랜지까지 중간보강재를 연장해야 한다. 대안으로서, 비틀림좌굴가새가 직접 부착되지 않는 플랜지의 경우에 보의 중간보강재는 플랜지에서 $`4 t_w`$거리만큼 떨어진 위치까지만 설치해도 무방하다. 설계한 비지지길이가 $`L_c`$보다 작은 경우에는 식 (4.5-9)의 $`L_b`$대신에 $`L_c`$를 적용해도 된다.
 
 ###### 4.5.1.3.2.2 연속 비틀림좌굴 가새
 
-(1) 연속 비틀림좌굴 가새의 경우, 식 (4.5-9), 식 (4.5-10) 및 식 (4.5-11)의 사용에 있어서 <img src="../../assets/ff89c3b60fbae16b96c3471a7b723a6f94d9171003613dd956b85143eca599ad.gif" alt="KCSC image">의 값은 1, <img src="../../assets/743192c6acb9a49a61d6eb8d912f97cc6229a7b3e32f08c619f2ae7cc923c777.gif" alt="KCSC image">는 <img src="../../assets/f43e5209ba1c578516d847ea4b71db41bff4c7f0e0dc29cab14e75461cc29248.gif" alt="KCSC image">로서 적용하며, 가새의 모멘트와 강성은 단위길이 당의 값으로 주어지게 된다. 비보강 웨브의 뒤틀림강성도는 다음과 같다.
+(1) 연속 비틀림좌굴 가새의 경우, 식 (4.5-9), 식 (4.5-10) 및 식 (4.5-11)의 사용에 있어서 $`L / n`$의 값은 1, $`L_b`$는 $`L_c`$로서 적용하며, 가새의 모멘트와 강성은 단위길이 당의 값으로 주어지게 된다. 비보강 웨브의 뒤틀림강성도는 다음과 같다.
 
 $$
 \beta_{sec} = \frac{3\cdot 3 E t_w^3}{12 h_0} \tag{4.5-13}
@@ -4872,9 +4872,9 @@ $`V_u`$ : 설계하중에 의한 전단력 (N)
 
 $`F_y`$ : 핀의 항복강도 (MPa)
 
-<img src="../../assets/f9a8b5c5fe56d4c7215cf98df2ef9f325671a4396050a5bd3a2fdc2e38de567c.gif" alt="KCSC image"> : 휨에 대한 저항계수로서 <img src="../../assets/f9a8b5c5fe56d4c7215cf98df2ef9f325671a4396050a5bd3a2fdc2e38de567c.gif" alt="KCSC image">$`=`$1.0
+$`\phi_f`$ : 휨에 대한 저항계수로서 $`\phi_f`$$`=`$1.0
 
-<img src="../../assets/68a38104967e934b4b9e0f5e25c09deb145f5cdd5db54083235fb7ecc6021bb5.gif" alt="KCSC image"> : 전단에 대한 저항계수로서 <img src="../../assets/68a38104967e934b4b9e0f5e25c09deb145f5cdd5db54083235fb7ecc6021bb5.gif" alt="KCSC image">$`=`$1.0
+$`\phi_u`$ : 전단에 대한 저항계수로서 $`\phi_u`$$`=`$1.0
 
 $`M_u`$와 $`V_u`$는 동일한 단면에서 구한 값을 사용한다.
 
@@ -4894,7 +4894,7 @@ $$
 
 $`D`$ : 핀의 직경 (mm)
 
-<img src="../../assets/fc2bc7d102e51636625f69babeff231807454350e80c7dc3cb115de5a5728393.gif" alt="KCSC image"> : 지압에 대한 저항계수로서 <img src="../../assets/ef34b848e735c1e7b4e6f350740cf3f13ac28ad5173a3fd5bfc5d9d9d421722c.gif" alt="KCSC image"> $`\equiv`$ 1.0
+$`\phi_t`$ : 지압에 대한 저항계수로서 $`\phi_h`$ $`\equiv`$ 1.0
 
 ##### 4.5.2.3 아이바 핀의 최소치수
 
@@ -4940,13 +4940,13 @@ $`b`$  : 아이바 몸체의 폭 (mm)
 
 (1) 점성토
 
-<img src="../../assets/5fe516eaa12eaffc9bd5ade3d8491c181aafd719b9b80b9f033de6f78f009beb.gif" alt="KCSC image">(mm)                    (4.5-18)
+$`1.4 \left| \frac{E_p I_p}{E_s} \right|^{0-25}`$(mm)                    (4.5-18)
 
 (2) 사질토
 
-<img src="../../assets/cc5d175297e8158e493be357b18646d79338bc1b82f79a4a445914d217c6f568.gif" alt="KCSC image">(mm)                    (4.5-19)
+$`1-8 \left| \frac{E_p I_p}{n_h} \right|^{0-25}`$(mm)                    (4.5-19)
 
-여기서, <img src="../../assets/2f32f27ba3def9a5260ac9b9c746961a5f0af86bf69d9848597db1d4a6d8d11a.gif" alt="KCSC image"> : 말뚝의 변형계수 (MPa)
+여기서, $`E_p`$ : 말뚝의 변형계수 (MPa)
 
 $`I_s`$ : 말뚝의 단면2차모멘트 (mm4)
 
