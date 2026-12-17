@@ -676,9 +676,9 @@ $$
 A_{sh} = 0.12 a h_c \frac{f_{ck}}{f_{yh}} \tag{2.6-13}
 $$
 
-여기서, <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image"> : 띠철근의 수직간격(mm)
+여기서, $`a`$ : 띠철근의 수직간격(mm)
 
-<img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">: 수직간격이 <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image">이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을  포함하는 횡방향철근의 총 단면적(mm2), 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산해야 한다.
+<img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">: 수직간격이 $`a`$이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을  포함하는 횡방향철근의 총 단면적(mm2), 직사각형 기둥의 두 주축 모두에 대하여 별도로 계산해야 한다.
 
 $`h_c`$ : 띠철근 기둥의 고려하는 방향으로의 띠철근 외측표면을 기준으로 한 심부의 단면 치수(mm)
 
@@ -1170,9 +1170,9 @@ $$
 A_{sh} = 0.9 a h_c \left( 0.008 \alpha \beta \frac{f_{ck}}{f_{yh}} + \gamma \right) \tag{3-6}
 $$
 
-여기서, <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image"> : 띠철근의 수직간격(mm)
+여기서, $`a`$ : 띠철근의 수직간격(mm)
 
-<img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">: 수직간격이 <img src="../../assets/838023145e25b42ca8f24516cbba105657c0c0efd090d81b362cf77576110da3.gif" alt="KCSC image">이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총 단면적(mm2). 직사각형 기둥의 두 주축 모두에 대하여 별도 로 계산해야 한다.
+<img src="../../assets/f9131e6ed2fa7a648808f22e4cad54131b0248e09a966341b7be8776eee1b6e5.gif" alt="KCSC image">: 수직간격이 $`a`$이고, 심부의 단면치수가 $`h_c`$인 단면을 가로지르는 보강띠철근을 포함하는 횡방향철근의 총 단면적(mm2). 직사각형 기둥의 두 주축 모두에 대하여 별도 로 계산해야 한다.
 
 $`h_c`$ : 띠철근 기둥의 고려하는 방향으로의, 띠철근 외측표면을 기준으로 한 심부의 단면 치수(mm)
 

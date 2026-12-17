@@ -1534,7 +1534,7 @@ $$
 
 : 이음부에 작용하는 힘(kN)
 
-<img src="../../assets/c57e2494ec7a9a97a6020b7e150724502d55c7eb4e88361d02ed160d78c0c7c0.gif" alt="KCSC image">   : 힘 작용방향에 평행인 방향의 볼트간 거리(mm)
+$`p`$   : 힘 작용방향에 평행인 방향의 볼트간 거리(mm)
 
 : 이음선 외측의 총단면에 대한 단면1차모멘트로 플레이트거더 전체 단면의 중립축을 기준으로 계산한 값(mm3)
 
@@ -3066,7 +3066,7 @@ $`g`$ : 표 4.11-2에 표시한 값, 여기서 <img src="../../assets/d3f6e3918b
 
 <img src="../../assets/87b2caf2f2c5604e3f9b600ccd878fa66277b14308420d8550842e277c7194bc.gif" alt="KCSC image"> :<img src="../../assets/1be8cd05d56fadb5427b4483cb6da3b8e808d7efc6cf553938b05028d090693a.gif" alt="KCSC image">에 대한 값으로 식 (4.12-2) 또는 그림 4.12-3으로 부터 구해야 한다.
 
-<img src="../../assets/be86d8e5839b0d9403ab4ab11313df3eeb64b1aa45f1be86450a1dd2e3a03660.gif" alt="KCSC image"> : 복부판 중심간격(mm)
+$`b`$ : 복부판 중심간격(mm)
 
 <img src="../../assets/57adfee48ac38c5be5d46905e1625e2be8cf004f5e10459acf76d67f8fe95062.gif" alt="KCSC image"> : 거더 및 기둥의 플랜지 중심간격(mm)
 
@@ -3174,7 +3174,7 @@ $$
 
 <img src="../../assets/31c1d9ccd2b0f24df86804d1372940020dcdd59eb332d67b70061378eea947b6.gif" alt="KCSC image"> ：계수, 앵커볼트 구멍이 있는 구획에 대해 <img src="../../assets/d65e5e2bfb0ec1deff1d41af353687300ffba4383103d122b38cc70ed66d1e99.gif" alt="KCSC image">, 앵커볼트 구멍이 없는 구획<img src="../../assets/d6880887c7bbcd9f44c391bd09f4394da916867e9fbd3f041057fc9653a54710.gif" alt="KCSC image">
 
-<img src="../../assets/c57e2494ec7a9a97a6020b7e150724502d55c7eb4e88361d02ed160d78c0c7c0.gif" alt="KCSC image"> ：베이스 플레이트에 작용하는 최대등분포압축력(MPa)
+$`p`$ ：베이스 플레이트에 작용하는 최대등분포압축력(MPa)
 
 <img src="../../assets/c47e474a39a1952a218e240741c0839afbd848bd3adc6b1000c86eea0ab8d6f7.gif" alt="KCSC image">  ：리브의 내측간격(mm)
 

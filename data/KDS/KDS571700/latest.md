@@ -152,7 +152,7 @@ captured_blocks_sha256: "d15dc2a96d5811f49edf2f047bcff8c29960ca794e5ac7c17f5a123
 
 그림 4.4-2 암반지반(기반암) 평설계지반운동의 속도 표준설계응답스펙트럼(5% 감쇠비)
 
-<table><caption>표 4.4-2 수평설계지반운동의 표준설계응답스펙트럼 전이주기</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> <img src="../../assets/aab04856aa76162bfa1820fd68154888c6f2e22670c1249ae86e23bbdd94f6d5.gif" alt="KCSC image"> (단주기스펙트럼증폭계수) </td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td> <img src="../../assets/a0340827ea3e391ea7380bc2c6c6c1b6a7072892cbead9788e683c2d54bef8b6.gif" alt="KCSC image"> </td> <td> <img src="../../assets/219e937b448fa07a822ccae057b3f7f6b788260d98d69684306a610d89cd7406.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b9c4fb12205ba4d89a1009d0d5782c50d2b45ff371c1724697b21c4676154687.gif" alt="KCSC image"> </td></tr><tr> <td> 수평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
+<table><caption>표 4.4-2 수평설계지반운동의 표준설계응답스펙트럼 전이주기</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> <code>\alpha_{A}</code> (단주기스펙트럼증폭계수) </td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td> <code>\mathcal{T}_0</code> </td> <td> <code>\mathcal{T}_s</code> </td> <td> <code>\mathcal{T}_I</code> </td></tr><tr> <td> 수평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
 
 나. 5% 감쇠비에 수직설계지반운동의 가속도 표준설계응답스펙트럼은 가.에 있는 수평설계지반운동의 가속도 표준설계스펙트럼과 동일한 형상을 가지며, 최대 유효 수평지반가속도에 대한 최대 유효 수직지반가속도의 비는 0.77이다.
 

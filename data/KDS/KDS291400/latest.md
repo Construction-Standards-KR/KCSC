@@ -702,7 +702,7 @@ captured_blocks_sha256: "2e163a8e0cea3185bd256b917d00d1ae9130658f9dabaa1a9e6431e
 
 그림 4.1-13 공동구 설치 예
 
-<table><caption>표 4.1-4 D/B0 ≥ 0.5인 경우의 노면활하중(<code>DB</code>-24 기준)</caption><tbody><tr> <td> 토피고(<code>D</code>, m) </td> <td> 노면활하중 <img src="../../assets/5807c89eb1f1a5de2888377e4f44a6ffe5d91fd938b24e11edfdb85d1e1eb0f8.gif" alt="(P  _{v1} ,````kN/㎡)"> </td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39.0 </td> <td rowspan="6">  매설깊이 중간값은 노면활하중 상위값 적용 </td></tr><tr> <td> 1.5 </td> <td> 25.0 </td></tr><tr> <td> 2.0 </td> <td> 18.0 </td></tr><tr> <td> 2.5 </td> <td> 14.0 </td></tr><tr> <td> 3.0 </td> <td> 11.0 </td></tr><tr> <td> 3.5 이상 </td> <td> 10.0 </td></tr></tbody></table>
+<table><caption>표 4.1-4 D/B0 ≥ 0.5인 경우의 노면활하중(<code>DB</code>-24 기준)</caption><tbody><tr> <td> 토피고(<code>D</code>, m) </td> <td> 노면활하중 <code>(P_{v1}, kN/m^2)</code> </td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39.0 </td> <td rowspan="6">  매설깊이 중간값은 노면활하중 상위값 적용 </td></tr><tr> <td> 1.5 </td> <td> 25.0 </td></tr><tr> <td> 2.0 </td> <td> 18.0 </td></tr><tr> <td> 2.5 </td> <td> 14.0 </td></tr><tr> <td> 3.0 </td> <td> 11.0 </td></tr><tr> <td> 3.5 이상 </td> <td> 10.0 </td></tr></tbody></table>
 
 나. $`\frac{D}{B_o}`$〈 0.5인 경우에는 표 4.1-5와 같다.
 
