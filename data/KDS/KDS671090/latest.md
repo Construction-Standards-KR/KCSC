@@ -430,17 +430,17 @@ captured_blocks_sha256: "a1f4b34bf3df70d11e9b3bc650cca8269022fbad13b0bd266576981
 
 (2) 저수운영규칙을 계획적으로 관리하려면 다음의 자료를 수집하고 정리하여야 한다.
 
-①  저수량 <img src="../../assets/1c7b05950ba3254e67b8902109067497d305b61ec13418cb25cf28dd338b2740.gif" alt="KCSC image"> ㎥  : 저수위를 측정하고, 이를 수량으로 환산하여 저수위<img src="../../assets/115357ba364eeb92397f628cc9ccabab57a2a90c3a251a7c9d916abe805c34a3.gif" alt="KCSC image">와 저수량<img src="../../assets/1c7b05950ba3254e67b8902109067497d305b61ec13418cb25cf28dd338b2740.gif" alt="KCSC image">을 함께 기록한다.
+①  저수량 $`V`$ ㎥  : 저수위를 측정하고, 이를 수량으로 환산하여 저수위$`H`$와 저수량$`V`$을 함께 기록한다.
 
-②  방류량<img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image"> ㎥/s  : 이수방류량, 발전방류량, 홍수방류량, 총방류량 등 방류의 목적별로 기록한다.
+②  방류량$`Q`$ ㎥/s  : 이수방류량, 발전방류량, 홍수방류량, 총방류량 등 방류의 목적별로 기록한다.
 
-③  유입량<img src="../../assets/44c9d8d69ab01b93c21352900be7b8d94f14e60d28959e614af9d18744e1a9ff.gif" alt="KCSC image"> ㎥/s : 저수량과 방류량의 수지로부터 유입량을 계산하여 기록한다.
+③  유입량$`I`$ ㎥/s : 저수량과 방류량의 수지로부터 유입량을 계산하여 기록한다.
 
-④  방류요청량<img src="../../assets/e4cc7442226f53bb5181f2a745c234045c7a3ce4525fefc5f9a78dd6aae23b3a.gif" alt="KCSC image"> ㎥/s : 수혜지구가 요청한 방류량 또는 계획 예정된 방류량을 기록한다.
+④  방류요청량$`R`$ ㎥/s : 수혜지구가 요청한 방류량 또는 계획 예정된 방류량을 기록한다.
 
-⑤ 취수량<img src="../../assets/657179c128f6e82fb93aaf539bb94ce118466baafa115c98185d40b533d0d42e.gif" alt="KCSC image"> ㎥/s : 수혜지구의 간선수로에서의 실제의 취수량을 기록한다.
+⑤ 취수량$`0`$ ㎥/s : 수혜지구의 간선수로에서의 실제의 취수량을 기록한다.
 
-⑥  방류제한량<img src="../../assets/1c7a76da7f6d7eadad95a182c1451917b9fcfb0a49235abdd4bf0731a16b8ccd.gif" alt="KCSC image"> ㎥/s : 방류요청량<img src="../../assets/e4cc7442226f53bb5181f2a745c234045c7a3ce4525fefc5f9a78dd6aae23b3a.gif" alt="KCSC image">과 방류량<img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image">의 차를 구하여 기록한다.
+⑥  방류제한량$`s`$ ㎥/s : 방류요청량$`R`$과 방류량$`Q`$의 차를 구하여 기록한다.
 
 #### 4.1.4 홍수관리
 
@@ -526,29 +526,29 @@ captured_blocks_sha256: "a1f4b34bf3df70d11e9b3bc650cca8269022fbad13b0bd266576981
 
 ㉮ 저수지 유입하천의 유량으로부터 추정하는 방법
 
-<img src="../../assets/111b7da78bd2d08423e73a590e2e3231708460d63587fdee3880d33d01031e0b.gif" alt="KCSC image">     ………………………………………………………………(4.1-1)
+$`Q = \sum a_i Q_i`$     ………………………………………………………………(4.1-1)
 
-<img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image"> : 저수지 유입량
+$`Q`$ : 저수지 유입량
 
-<img src="../../assets/813729a273d07ecc051513ef83fc7d7c0a0525cc152ef2bd1d327d2614d7037e.gif" alt="KCSC image">: 저수지에 유입하는 하천의 수위관측소<img src="../../assets/9cbf603c085bce177510908068f30ff5f09f7246efa638b21f8a29d41a7e7905.gif" alt="KCSC image">에서의 추정유량
+$`Q_i`$: 저수지에 유입하는 하천의 수위관측소$`i`$에서의 추정유량
 
-<img src="../../assets/71b6ccf42524fc160d70d169b2631633ee6379a0e232e590752dc56e82c9f747.gif" alt="KCSC image"> : 보정계수, <img src="../../assets/813729a273d07ecc051513ef83fc7d7c0a0525cc152ef2bd1d327d2614d7037e.gif" alt="KCSC image"> 와<img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image">의 관계, 유량관측소의 유역면적과 댐지점 유역면적의 비율로부터 정한다.
+$`a_i`$ : 보정계수, $`Q_i`$ 와$`Q`$의 관계, 유량관측소의 유역면적과 댐지점 유역면적의 비율로부터 정한다.
 
 ㉮의 방법은 저수지에 유입하는 하천에 설치된 수위 관측소의 관측수위로부터 수위-유량곡선에 의해 추정되는 유량을 기초로 하므로 댐 지점의 순간유량이 빨리 추정할 수 있으나, 수위-유량곡선의 정확도가 떨어지는 경우가 있다.
 
 ㉯ 저수지 수위변동과 방류량으로부터 산정하는 방법
 
-<img src="../../assets/9017c3cea6eb8f2f153a8f18471ffc2ba1ed098dab8b84c01524c0b072db832b.gif" alt="KCSC image">     ………………………………(4.1-2)
+$`Q = \frac{V[H(t_2)] - V[H(t_1)] + \sum_{i=1}^{n} \Delta t_i Q_{oi}}{t_2 - t_1}`$     ………………………………(4.1-2)
 
-<img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image"> : 저수지 유입량
+$`Q`$ : 저수지 유입량
 
-<img src="../../assets/f0e4fa2703b80c7e19dccbf31de415bc9434e0ef711a9d6d2f6ecb6e69856835.gif" alt="KCSC image"> : 현재시각 <img src="../../assets/36f9f7c9ac6da0227f12d860127320346986daba1830d0dde349788426c6450b.gif" alt="KCSC image">시에서의 저수위 <img src="../../assets/0826f9118c5a6c2ead2206dc854c4dd71195c662e2ebe2abfebbcdfcc7e42bcd.gif" alt="KCSC image">에 대응하는 저수량
+$`V[H(t_2)]`$ : 현재시각 $`t_2`$시에서의 저수위 $`H(t_2)`$에 대응하는 저수량
 
-<img src="../../assets/e5dfb02eaf47fb4d7c0aae288def91270dfc761ead84491eff3c852bd6c23d49.gif" alt="KCSC image"> : 현재시각 <img src="../../assets/36f9f7c9ac6da0227f12d860127320346986daba1830d0dde349788426c6450b.gif" alt="KCSC image">시보다 일정시간 전의 시각 <img src="../../assets/05f02325f62fa188a11f3a9b0f27d7dd929d0b8fa8964683c5a2cde140a2a17f.gif" alt="KCSC image">시에서의 저수위<img src="../../assets/ca696b16925c514e84f4db4e66ae65238cb514478c1da3da3f6ebd6fa977e102.gif" alt="KCSC image">에 대응하는 저수량
+$`V[H(t_1)]`$ : 현재시각 $`t_2`$시보다 일정시간 전의 시각 $`t_1`$시에서의 저수위$`H(t_1)`$에 대응하는 저수량
 
-<img src="../../assets/d2253d2342e6da642026e0550ad5ef400ed33159bd41299f8aaa80381d611452.gif" alt="KCSC image">  : <img src="../../assets/6d49c06d9c98c9127dcd9ec5f60e93a90d0bbd9c48e53a4d379f196dc5e62faf.gif" alt="KCSC image"> 시간 내의 전 방류량으로 n은<img src="../../assets/6d49c06d9c98c9127dcd9ec5f60e93a90d0bbd9c48e53a4d379f196dc5e62faf.gif" alt="KCSC image"> 시간의 구분수
+$`\sum \Delta t_i Q_{oi}`$  : $`t_1 \sim t_2`$ 시간 내의 전 방류량으로 n은$`t_1 \sim t_2`$ 시간의 구분수
 
-㉯의 방법은 시각 <img src="../../assets/6d49c06d9c98c9127dcd9ec5f60e93a90d0bbd9c48e53a4d379f196dc5e62faf.gif" alt="KCSC image">의 평균유입량을 산정하는 것이므로 시각 <img src="../../assets/36f9f7c9ac6da0227f12d860127320346986daba1830d0dde349788426c6450b.gif" alt="KCSC image">의 순간유입량을 표현할 수 없는 결점이 있다. 이것은 <img src="../../assets/6d49c06d9c98c9127dcd9ec5f60e93a90d0bbd9c48e53a4d379f196dc5e62faf.gif" alt="KCSC image">의 시간 간격을 단축하는 것에 의해 어느 정도 개선할 수 있지만 유입량 변화가 급격할 경우에는 저수지내 수면경사가 일정하지 않아 <img src="../../assets/6d49c06d9c98c9127dcd9ec5f60e93a90d0bbd9c48e53a4d379f196dc5e62faf.gif" alt="KCSC image">을 짧게 취하면 오히려 유입량 추정값이 진동하는 난점이 있다. 따라서 식(4.1-2)에서<img src="../../assets/f830fcd1d54c1a8d35d75ce43c3f68ee8ecde9c519fe7cfaed8db2bfc5d5757f.gif" alt="KCSC image">의 형태로 되어 있지 않다.
+㉯의 방법은 시각 $`t_1 \sim t_2`$의 평균유입량을 산정하는 것이므로 시각 $`t_2`$의 순간유입량을 표현할 수 없는 결점이 있다. 이것은 $`t_1 \sim t_2`$의 시간 간격을 단축하는 것에 의해 어느 정도 개선할 수 있지만 유입량 변화가 급격할 경우에는 저수지내 수면경사가 일정하지 않아 $`t_1 \sim t_2`$을 짧게 취하면 오히려 유입량 추정값이 진동하는 난점이 있다. 따라서 식(4.1-2)에서$`n = 1`$의 형태로 되어 있지 않다.
 
 라. 방류량의 증가한도
 
@@ -608,7 +608,7 @@ captured_blocks_sha256: "a1f4b34bf3df70d11e9b3bc650cca8269022fbad13b0bd266576981
 
 나. 증가율방류
 
-(가) 댐으로부터의 방류는 하류수위에 급격한 변동이 발생하지 않도록 하는 것을 기본으로 한다. 그러나, 유입량이 급격히 증가하는 경우에는 조작규정에 단서사항을 설치하여 해당유입량의 증가율의 범위 내에서 방류량을 증가시키는 것을 용인하고 있다. 이 방류는 댐 유입량이 급증하는 경우에 댐안전 관리를 도모하는 긴급의 대응이다. 단서조건 방류에 의한 현재 유입변화율(<img src="../../assets/ca9193b615e07d643a08d385672a20884d183392b0c8a61ded8241fd0177b191.gif" alt="KCSC image">) 및 방류할 수 있는 한도량(<img src="../../assets/56fd561b1c67b7f1bf89336b57afff4376bc18c319324afe8478f062f0e75ac4.gif" alt="KCSC image">)은 다음 식으로 구해진다.
+(가) 댐으로부터의 방류는 하류수위에 급격한 변동이 발생하지 않도록 하는 것을 기본으로 한다. 그러나, 유입량이 급격히 증가하는 경우에는 조작규정에 단서사항을 설치하여 해당유입량의 증가율의 범위 내에서 방류량을 증가시키는 것을 용인하고 있다. 이 방류는 댐 유입량이 급증하는 경우에 댐안전 관리를 도모하는 긴급의 대응이다. 단서조건 방류에 의한 현재 유입변화율($`i`$) 및 방류할 수 있는 한도량(<img src="../../assets/56fd561b1c67b7f1bf89336b57afff4376bc18c319324afe8478f062f0e75ac4.gif" alt="KCSC image">)은 다음 식으로 구해진다.
 
 현재유입변화율<img src="../../assets/a34ef03d0dddd3dbbb590b9bca4184ecadd4bbb67388c51824c700388a9e402c.gif" alt="KCSC image">     ………………………………………(4.1-3)
 

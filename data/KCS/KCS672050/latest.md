@@ -700,7 +700,7 @@ $$
 Q = \frac{k \cdot P \cdot W}{a \cdot t} \tag{3.8-1}
 $$
 
-여기서,  <img src="../../assets/29f2497f11011fdf27340529adf6f18880e37eb176f04150e0f15936796a1ab5.gif" alt="KCSC image"> : 소요환기량 (㎥/min)
+여기서,  $`Q`$ : 소요환기량 (㎥/min)
 
 $`p`$ : 표준 발생치 (㎥/㎏)
 
@@ -712,7 +712,7 @@ W : 1회 발파당 폭약사용량 (㎏)
 
 $`k`$ : 환기계수 <img src="../../assets/8842c43bc3cea82b8eb865a6d54da08633482bef7dc083bc2fc94b722f750586.gif" alt="KCSC image">
 
-<img src="../../assets/e4cc7442226f53bb5181f2a745c234045c7a3ce4525fefc5f9a78dd6aae23b3a.gif" alt="KCSC image"> : 송기식은 1, 송배기 병용식은 0.7
+$`R`$ : 송기식은 1, 송배기 병용식은 0.7
 
 허용농도 α는 일산화탄소(CO)는 50ppm, 일산화질소(NO)는 25ppm을 기준으로 한다.
 

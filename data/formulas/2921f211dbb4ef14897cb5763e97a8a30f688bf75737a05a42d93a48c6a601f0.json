@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\rho_{f,ts} = \\max(0.018 \\times \\frac{414}{f_{fu}} \\frac{E_s}{E_f}, 0.0014) \\le 0.0036"
+}

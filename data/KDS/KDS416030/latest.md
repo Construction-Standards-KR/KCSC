@@ -284,7 +284,7 @@ $$
 
 $`d_b`$  ：철근직경(mm)
 
-<img src="../../assets/f1d594cbe9714c3f1703a212a42ed98442c4ea0517cf32ccbf296238c7b52787.gif" alt="KCSC image">는 <img src="../../assets/191f9306c4da69771d2525009a1f2d9de3ab50f228b746e28a5b4732d988046a.gif" alt="KCSC image">를 넘지 않도록 한다. 보강근의 최소매입길이는 305 mm이다. 보강근 이음은 다음 중 하나를 만족해야 한다.
+<img src="../../assets/f1d594cbe9714c3f1703a212a42ed98442c4ea0517cf32ccbf296238c7b52787.gif" alt="KCSC image">는 $`3d_b`$를 넘지 않도록 한다. 보강근의 최소매입길이는 305 mm이다. 보강근 이음은 다음 중 하나를 만족해야 한다.
 
 ① 철근에 대한 최소이음길이는 305 mm 또는 식(4.2-3)에 의한 값으로 한다.
 

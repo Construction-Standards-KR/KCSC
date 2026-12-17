@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = \\frac{V[H(t_2)] - V[H(t_1)] + \\sum_{i=1}^{n} \\Delta t_i Q_{oi}}{t_2 - t_1}"
+}
