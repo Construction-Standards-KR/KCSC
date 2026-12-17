@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_{cre} = \\frac{C_s A \\sigma_{ex}}{C_{TF} S_f} [j + C_S \\sqrt{j^2 + r_o^2 (\\sigma_t / \\sigma_{ex})}]"
+}
