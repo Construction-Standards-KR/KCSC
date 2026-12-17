@@ -512,9 +512,9 @@ $`p`$ : 한국전력공사 배전용 변압기 용량
 
 $`V`$ : 정격전압(22.9 kV)
 
-$`E`$ : 상전압(<img src="../../assets/24ea30afe930be0123f2d8f5f6ab5c257af39929cbf946ffc2ad599efdb75aa3.gif" alt="KCSC image"> kV)
+$`E`$ : 상전압($`\frac{22.9}{\sqrt{3}}`$ kV)
 
-<img src="../../assets/3b5e5131b20a349b2ee4e3b22404a5a518c2f5c2e7a4adc42fbadd92aea3737a.gif" alt="KCSC image"> : 지락사고 점에서 본 전원 측 %임피던스
+$`\% Z`$ : 지락사고 점에서 본 전원 측 %임피던스
 
 NGR : Neutral Ground Reactor
 
@@ -572,15 +572,15 @@ $`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \ti
 
 ① 보호도체 계산식
 
-<img src="../../assets/52e36804a47fe07eb63d48369a9a7d65d9d30cb76f88685151ebf4302e1006dd.gif" alt="KCSC image"> <img src="../../assets/2c6e901e2b8986c4a3b0a7c6ab5a24ec0c0cdac3a0afc51021048d15c1749288.gif" alt="KCSC image"> ㎟
+$`S = \frac{\sqrt{t}}{k} \times I`$ $`= \frac{\sqrt{t}}{136} \times I`$ ㎟
 
 여기서, $`i`$ : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
 
 ② 지락전류 계산식
 
-<img src="../../assets/d69c66e9d48cfb7ccef7905fd0495ab2682a0538a5ac23194be77d923823793d.gif" alt="KCSC image">
+$`I_g = \frac{3 \times 100}{Z_1 + Z_2 + Z_0} \times \text{기준전류}(\frac{100MVA}{\sqrt{3} \times 22.9kV})`$
 
-<img src="../../assets/eb7e44a347f661ae66d91100eefdafd240a78f389a0f8dac491536984fd0c13e.gif" alt="KCSC image"> <img src="../../assets/05cf807146fd90f72512034812709cdd303a95a17c919030316553f4adb8d386.gif" alt="KCSC image">
+$`Z_1 = Z_2 = Z_t + Z_{l1}`$ <img src="../../assets/05cf807146fd90f72512034812709cdd303a95a17c919030316553f4adb8d386.gif" alt="KCSC image">
 
 <img src="../../assets/3c9b261ae8bf3d77cbec720a4bec9839729f1a74368dc1aa4efc71e5c70e150d.gif" alt="KCSC image">
 
@@ -750,7 +750,7 @@ $`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \ti
 
 ① 보호도체 계산식
 
-<img src="../../assets/52e36804a47fe07eb63d48369a9a7d65d9d30cb76f88685151ebf4302e1006dd.gif" alt="KCSC image"> <img src="../../assets/2c6e901e2b8986c4a3b0a7c6ab5a24ec0c0cdac3a0afc51021048d15c1749288.gif" alt="KCSC image">  ㎟
+$`S = \frac{\sqrt{t}}{k} \times I`$ $`= \frac{\sqrt{t}}{136} \times I`$  ㎟
 
 여기서, $`i`$ : 보호장치를 통해 흐를 수 있는 예상 고장전류 실효값(A)
 

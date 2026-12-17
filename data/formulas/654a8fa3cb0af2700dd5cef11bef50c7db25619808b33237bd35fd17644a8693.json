@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Z_g = \\frac{V^2 \\times X_d''}{P(kVA)} \\times 10^{-5} = \\frac{380^2 \\times 20}{938} \\times 10^{-5} = 0.0307889"
+}

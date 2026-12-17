@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_g = \\frac{3 \\times 100}{Z_1 + Z_2 + Z_0} \\times \\text{기준전류}(\\frac{100MVA}{\\sqrt{3} \\times 22.9kV})"
+}
