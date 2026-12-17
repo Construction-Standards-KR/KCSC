@@ -5184,17 +5184,17 @@ $`A`$ : 파형강판의 단면적 (mm2/mm)
 
 $`f_0`$ : 설계좌굴강도 (MPa)
 
-(2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 $`\pm \theta_0`$(<img src="../../assets/d898bb0c3d361b3c971e6ec7188460680bab8328dcde46c890ad169561791f7b.gif" alt="KCSC image">)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
+(2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 $`\pm \theta_0`$($`\theta_0 = 1-6 + 0-2\log [EI/(E_m R^3)]`$)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
 
 (3) 아치단면의 곡률반경 $`R`$과 등가곡률반경 $`R_e`$에 따라 설계좌굴강도 $`f_b`$는 다음과 같이 산정한다.
 
-①  <img src="../../assets/25793ce87f60578d0cf32a6180b5ec59516504347b484180293c25bd4a629983.gif" alt="KCSC image">인 경우
+①  $`R \le R_e`$인 경우
 
 $$
 f_b = \phi_t F_m \left[ F_y - \frac{F_y^2}{12 E \rho} \left( \frac{K R}{r} \right)^2 \right] \tag{4.5-27}
 $$
 
-②  <img src="../../assets/e59e1ab16cb681555c199d78ad2ff81318e2ff7d42d9f6a0e308342ff96da80f.gif" alt="KCSC image">인 경우
+②  $`R > R_e`$인 경우
 
 $$
 f_b = \frac{3 \phi_t \rho F_m E}{(K R / r)^2} \tag{4.5-28}
@@ -5206,39 +5206,39 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 $`F_m`$: 병렬구조물에 따른 감소계수
 
-단일구조물과 대골형 병렬구조물 : <img src="../../assets/388611d919992907264af8cca672c4a23f70d9a07e7d26eb75f2d886c4b7c797.gif" alt="KCSC image">
+단일구조물과 대골형 병렬구조물 : $`F_m = 1.0`$
 
-대골형을 제외한 병렬구조물 : <img src="../../assets/bc3e4dfdcf1538e1de0cfac2fdddfac9724b764992c342c0f23821af9d475694.gif" alt="KCSC image">
+대골형을 제외한 병렬구조물 : $`F_m = (0.85 + 0.3 S/D_h) \le 1.0`$
 
-$`S`$ : 병렬구조물의 인접 구조물 간 최소거리 (<img src="../../assets/8f534c8f51bc08f4487f83f949951b5640fc6ec95bdda13134862620937fa994.gif" alt="KCSC image">)
+$`S`$ : 병렬구조물의 인접 구조물 간 최소거리 ($`m`$)
 
-<img src="../../assets/127526a77318137c1452943013935e9f711ecedb6f4dcbfa544dce52554ed518.gif" alt="KCSC image"> : 등가곡률반경 (mm) <img src="../../assets/a819a7ab21929fb44ea8a2cf763ad361347e28192f4d85e761ad11a0be93fc54.gif" alt="KCSC image">
+$`R_e`$ : 등가곡률반경 (mm) $`\left( R_e = \frac{r}{K} \left[ \frac{6 E \rho}{F_y} \right]^{0-5} \right)`$
 
 $`E`$ : 파형강판의 탄성계수 (MPa)
 
 $`\gamma`$ : 파형강판의 회전반경 (mm)
 
-$`a`$ : 토피고를 고려한 감소계수 <img src="../../assets/6d99771a08ce371316c2b4f0b12cbde90401df2d303a0bf36e5d1c26aa7c2997.gif" alt="KCSC image">
+$`a`$ : 토피고를 고려한 감소계수 $`\left( \rho = \left[ 1000 \frac{(H+H')}{R_c} \right]^{0-5} \le 1.0 \right)`$
 
-<img src="../../assets/68ed997842188a67803a41da0466f09cada63451a2e8f0224af2db44a97da71d.gif" alt="KCSC image"> : 인접한 흙에 대한 구조물의 상대강성계수 <img src="../../assets/f42fcf5064cc371b1d6d5cc4ade1820dabe2752a0662dba905327fad190def1a.gif" alt="KCSC image">
+$`K'`$ : 인접한 흙에 대한 구조물의 상대강성계수 $`\left( K = \lambda \left[ \frac{EI}{E_m R^3} \right]^{0-25} \right)`$
 
-$`\lambda`$ : 구조물 높이와 $`D_h`$의 비가 0.4 이하인 단일곡률 부분아치의 경우를 제외한 상부는            <img src="../../assets/024adf862bb9f621b53b7c7d37e5d38a233e45435389eb9151907649a0f0588e.gif" alt="KCSC image">  이고, 그 외는 <img src="../../assets/2699e983d7b19b67b00bc833f3dba84e3f8fa3ad686647fcde64826afbab6fc2.gif" alt="KCSC image"> 적용
+$`\lambda`$ : 구조물 높이와 $`D_h`$의 비가 0.4 이하인 단일곡률 부분아치의 경우를 제외한 상부는            $`\lambda = 1.22 \left[ 1.0 + 1.6 \left\{ EI / ( E_m R_c^3 ) \right\}^{0.25} \right]`$  이고, 그 외는 $`\lambda = 1.22`$ 적용
 
-<img src="../../assets/e01f86591a6e86eec672e2b8a90fab88145b76621056574a7eec5d64ad8e4f68.gif" alt="KCSC image">: 뒤채움 흙의 탄성계수 (MPa)
+$`E_m`$: 뒤채움 흙의 탄성계수 (MPa)
 
-상부 강판에서는 <img src="../../assets/8da07e24bdc3efd4db7b3f6db0666c9c9e6a3b474db28348a7bd0aa4120356cf.gif" alt="KCSC image">
+상부 강판에서는 $`\left( E_m = E_s \left[ 1 - \left\{ \frac{R_c}{R_c + 1000 ( H + H' )} \right\}^2 \right] \right)`$
 
-측면 및 하부 강판에서는 <img src="../../assets/38e2997fbe8682f218c23d24a05dd170c20b794d2d1eff34e3b418a9c9328b84.gif" alt="KCSC image">
+측면 및 하부 강판에서는 $`E_m = E_s`$
 
 $`E_s`$ : 측면 및 하부 강판 뒤채움 흙의 할선탄성계수 (MPa)
 
 $`R`$ : 파형강판 지중구조물 상부 또는 측면 곡률반경 (mm)
 
-<img src="../../assets/42cc08b47e535fc13bacd84e2058522296f6e44d39573ffb716d9d8d63bc5f67.gif" alt="KCSC image"> : 파형강판 구조물 상부의 곡률반경 (mm)
+$`R_c`$ : 파형강판 구조물 상부의 곡률반경 (mm)
 
 $`H`$ : 토피고 (m)
 
-<img src="../../assets/f2893ddab43ddbd568563046523be50e34514b6101e0bd1713b6767f6bbabf5a.gif" alt="KCSC image"> : 단면 정점부에서 스프링라인까지 연직거리의 1/2 (m)
+$`H'`$ : 단면 정점부에서 스프링라인까지 연직거리의 1/2 (m)
 
 $`j`$ : 파형강판의 단면2차모멘트 (mm4/mm)
 
@@ -5256,39 +5256,39 @@ $$
 \left( \frac{P}{P_{pf}} \right)^2 + \left| \frac{M}{M_{pf}} \right| \le 1 \tag{4.5-29}
 $$
 
-여기서, <img src="../../assets/bab0c4d47eaab99c939e8c65bdae807379992d145f63bf84d411dc7281dd6162.gif" alt="KCSC image"> : 시공 중 작용하는 압축력 (kN/m) <img src="../../assets/f773c56c1386fc2101b54e97b9c8232119f6eb5ff475ac348f34388c1921d5ac.gif" alt="KCSC image">
+여기서, $`P`$ : 시공 중 작용하는 압축력 (kN/m) $`( P = T_D + T_c )`$
 
 $`T_{D}`$ : 파형강판에 작용하는 고정하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/79f1cdc187e1edbab7f52ffcc9a6ad65d350be1829fb9ddf3245b48976c9ea21.gif" alt="KCSC image"> : 파형강판에 작용하는 시공장비에 의한 압축력 (kN/m)
+$`T_c`$ : 파형강판에 작용하는 시공장비에 의한 압축력 (kN/m)
 
-<img src="../../assets/724956c39bed8d4a61ea6121c641bd25f2eda5a3b3842aea003c20a3f78cc75c.gif" alt="KCSC image"> : 파형강판의 소성압축강도 (kN/m) <img src="../../assets/431a6a629a6729d9762f7f29a33295af1e9b30fb244a1eddeccf4c2e1870703d.gif" alt="KCSC image">
+$`P_{pf}`$ : 파형강판의 소성압축강도 (kN/m) $`( P_{pf} = \phi_{hc} A F_y )`$
 
-<img src="../../assets/73f3d8acbdfd986218abbc29c6adfd170fea83985ddfebfd094aba820cd397ac.gif" alt="KCSC image"> : 시공 중 소성힌지 저항계수
+$`\phi_{hc}`$ : 시공 중 소성힌지 저항계수
 
 $`A`$ : 파형강판의 단면적 (mm2/mm)
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
-<img src="../../assets/ed22a31319fbe8c7b0d344da875974dcc95eab08b689ae3956699458eb0f5d38.gif" alt="KCSC image"> : 시공 중 작용하는 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/c15b6d3e8d7bf878a297971fd4c47f4aa2c7b624c8595edc1f479534dadd97b8.gif" alt="KCSC image">
+$`M`$ : 시공 중 작용하는 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$) $`(M = M_1 + M_B + M_C)`$
 
-$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/f347af8ef22416fbe24b2a8e98ed086192131acf156458d097073ab30f875120.gif" alt="KCSC image">
+$`(M_1 = K_{m1} R_B \gamma D_h^3)`$
 
-$`M_B`$ : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_B`$ : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/ad6a86dace968b836f51c64bc33a0354b542ff46b7421fde44da22e71f7f5358.gif" alt="KCSC image">
+$`(M_B = - K_{m2} R_B \gamma D_h^2 H_c)`$
 
-$`M_C`$ : 시공 중 활하중에 의한 휨모멘트  (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_C`$ : 시공 중 활하중에 의한 휨모멘트  ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/ab2467a90a6a9867b2b9bfe0a69421c352217d54ca96390a7d041067307bb10c.gif" alt="KCSC image">
+$`(M_C = K_{m3} R_L D_h A_c / k_4)`$
 
-<img src="../../assets/971f3832628447f073fdfd2ebb76d013ea20551e492fe459b575558ef0fab8e8.gif" alt="KCSC image"> : 시공 중 안정성 검토대상 토피고 (m)
+$`H_c`$ : 시공 중 안정성 검토대상 토피고 (m)
 
-단, 시공 중 검토대상 토피고 <img src="../../assets/1926933343a0e2a69575b6111b04595d04d08cf1bb9c840151ed216181162f85.gif" alt="KCSC image">가 최소토피고보다 작은 경우 작용 압축력 <img src="../../assets/bab0c4d47eaab99c939e8c65bdae807379992d145f63bf84d411dc7281dd6162.gif" alt="KCSC image">는 0으로 가정한다.
+단, 시공 중 검토대상 토피고 $`H_c`$가 최소토피고보다 작은 경우 작용 압축력 $`P`$는 0으로 가정한다.
 
-<img src="../../assets/3c868b9a81258fcb9ca3aa514bbb7d7b2ae43c517bf5e999d3d90c133d98c04b.gif" alt="KCSC image">, <img src="../../assets/674e4c57dedee9048103910bee43ad4ef9fda63385e30901ef2b0380fcca4e60.gif" alt="KCSC image">, <img src="../../assets/b228247b8386dcc265dd2d5bc0f13187c5fcdbf0ac85cdc71dd9e5a9ced71a87.gif" alt="KCSC image">: 고정하중 시공단계 및 활하중 재하 시 휨강성비에 따른 무차원계수
+$`K_{m1}`$, $`K_{m2}`$, $`K_{m3}`$: 고정하중 시공단계 및 활하중 재하 시 휨강성비에 따른 무차원계수
 
 <img src="../../assets/1ad262b6a723811addd75c368baf294f306aafa8b2bd0bb7df0b5f1707d91098.gif" alt="KCSC image"> <img src="../../assets/32305354e295ee2eb0e93441b38c6c2d8d96e7c1661d2e0963c0439a5cdebea0.gif" alt="KCSC image">
 
@@ -5328,7 +5328,7 @@ $`A_c`$ : 시공장비 축하중 (kN)
 
 <img src="../../assets/23944720d91e130c5814907229ce57b464fae654b0b8de988e3cfdf7d6c6f165.gif" alt="KCSC image"> : 표 4.5-7에서 제시된 등가선하중 환산계수 (m)
 
-<img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/3240dbc5b14616b62b2e7c4a38cfa13060cee511c1e8d1284995a165c7375c3e.gif" alt="KCSC image">
+<img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 ($`\text{kN}\cdot\text{m}/\text{m}`$) <img src="../../assets/3240dbc5b14616b62b2e7c4a38cfa13060cee511c1e8d1284995a165c7375c3e.gif" alt="KCSC image">
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
@@ -5346,7 +5346,7 @@ $$
 
 여기서,  <img src="../../assets/7c12e811e8f9a9d158e577d8c9bb8004042be41c6ecb2f03968f248815374635.gif" alt="KCSC image"> : 설계압축력 <img src="../../assets/7c12e811e8f9a9d158e577d8c9bb8004042be41c6ecb2f03968f248815374635.gif" alt="KCSC image">는 4.5.4.2.3 식 (4.5-21)을 적용하여 구한다.
 
-<img src="../../assets/724956c39bed8d4a61ea6121c641bd25f2eda5a3b3842aea003c20a3f78cc75c.gif" alt="KCSC image"> : 파형강판의 소성압축강도 (kN/m) <img src="../../assets/442bd2515b744f992ed5376e18cde749a60ca2e97a2f21d1f8e75eb74ce6896c.gif" alt="KCSC image">
+$`P_{pf}`$ : 파형강판의 소성압축강도 (kN/m) <img src="../../assets/442bd2515b744f992ed5376e18cde749a60ca2e97a2f21d1f8e75eb74ce6896c.gif" alt="KCSC image">
 
 <img src="../../assets/8c4702a52bbd8c338e18b67dbf2aa9c920193d26fdf75e7ed6e0e7bb32085568.gif" alt="KCSC image"> : 완공 후 소성힌지저항계수
 
@@ -5354,25 +5354,25 @@ $`A`$ : 파형강판의 단면적 (mm2/mm)
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
-<img src="../../assets/a69f7847835d61a38d2783882c28a886cfbce5c88483d41bf8c907e53aa635d9.gif" alt="KCSC image"> : 완공 후 작용하는 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/a69f7847835d61a38d2783882c28a886cfbce5c88483d41bf8c907e53aa635d9.gif" alt="KCSC image"> : 완공 후 작용하는 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
 <img src="../../assets/a3caf6349ac35a8579470e2cc0506827998940f5226facce481e8c138d5a7d01.gif" alt="KCSC image">
 
-$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/f347af8ef22416fbe24b2a8e98ed086192131acf156458d097073ab30f875120.gif" alt="KCSC image">
+$`(M_1 = K_{m1} R_B \gamma D_h^3)`$
 
-$`M_D`$ : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_D`$ : 상부 아치 정점부 위의 고정하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
 <img src="../../assets/11f8ae2f5e01c17c1bc06e34152be80a4290a4d296404937504b130d623366a5.gif" alt="KCSC image">
 
-<img src="../../assets/c58adfdbf5258e92d608ab666a180e3b474557f741eb985fa68c395c1073a576.gif" alt="KCSC image"> : 완공 후 활하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/c58adfdbf5258e92d608ab666a180e3b474557f741eb985fa68c395c1073a576.gif" alt="KCSC image"> : 완공 후 활하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
 <img src="../../assets/7a2e7506dcc9fff116a2162f16ac18e8e4ae48f25110817522fef10530e61e90.gif" alt="KCSC image">
 
 $`H_e`$ : 토피고 $`H`$와 <img src="../../assets/fe607c532731d48a10740a3dfad5fc3c74ddfa281e6bd0e87a8134e3193b04f4.gif" alt="KCSC image"> 중 작은 값 (m)
 
-<img src="../../assets/3c868b9a81258fcb9ca3aa514bbb7d7b2ae43c517bf5e999d3d90c133d98c04b.gif" alt="KCSC image">, <img src="../../assets/674e4c57dedee9048103910bee43ad4ef9fda63385e30901ef2b0380fcca4e60.gif" alt="KCSC image">, <img src="../../assets/b228247b8386dcc265dd2d5bc0f13187c5fcdbf0ac85cdc71dd9e5a9ced71a87.gif" alt="KCSC image"> 및 <img src="../../assets/fe41143bb6cffe8b1cdfa643ba8b7e7e2acad17b84e26d79edf885e83600217e.gif" alt="KCSC image"> : 8.4.2.5.2절의 시공 중 검토식 참조
+$`K_{m1}`$, $`K_{m2}`$, $`K_{m3}`$ 및 <img src="../../assets/fe41143bb6cffe8b1cdfa643ba8b7e7e2acad17b84e26d79edf885e83600217e.gif" alt="KCSC image"> : 8.4.2.5.2절의 시공 중 검토식 참조
 
 $`R_v`$ : 지간 및 토피고에 따른 하중감소계수
 
@@ -5384,7 +5384,7 @@ $`R_v`$ : 지간 및 토피고에 따른 하중감소계수
 
 단, 토피고가 3.0m 보다 큰 경우는 4.9m 적용
 
-<img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/4361bd605ae2672a2b77a41c8aaa17422b5abb446ba81c367e549f21bd056308.gif" alt="KCSC image">
+<img src="../../assets/33e1622bdae7f2b3ca9b60226b2c96f3e4592fda79dcf810f998dd0c1b54a501.gif" alt="KCSC image"> : 파형강판의 소성모멘트강도 ($`\text{kN}\cdot\text{m}/\text{m}`$) <img src="../../assets/4361bd605ae2672a2b77a41c8aaa17422b5abb446ba81c367e549f21bd056308.gif" alt="KCSC image">
 
 $`Z`$  : 파형강판의 소성단면계수 (mm3/mm)
 
@@ -5438,21 +5438,21 @@ $$
 M_{hf} = \alpha_D M_{hD} + \max\{\alpha_L M_{hL} (1 + i), \alpha_E M_{hE}\} \tag{4.5-33}
 $$
 
-여기서, <img src="../../assets/b0d4bf6949a9d482fb4a81891af79e3b35e9c4a324aaa7dd3605fc27113e07c8.gif" alt="KCSC image"> : 정점부 설계휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+여기서, <img src="../../assets/b0d4bf6949a9d482fb4a81891af79e3b35e9c4a324aaa7dd3605fc27113e07c8.gif" alt="KCSC image"> : 정점부 설계휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/4db8a2904a5ce90d76dbc9f3d9b403253bd837162c445551e39440ea4fc507b9.gif" alt="KCSC image"> : 고정하중에 의한 정점부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/4db8a2904a5ce90d76dbc9f3d9b403253bd837162c445551e39440ea4fc507b9.gif" alt="KCSC image"> : 고정하중에 의한 정점부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/61d680ca97b396cf4a954a9ae8b380613f8fd30b0440f6743afebad62a79648e.gif" alt="KCSC image"> : 활하중에 의한 정점부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/61d680ca97b396cf4a954a9ae8b380613f8fd30b0440f6743afebad62a79648e.gif" alt="KCSC image"> : 활하중에 의한 정점부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/ac79b4de0d13a3ecdfc1213007610d6c435fce9f92f730e063c6d640b2d2ab72.gif" alt="KCSC image"> : 지진하중에 의한 정점부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/ac79b4de0d13a3ecdfc1213007610d6c435fce9f92f730e063c6d640b2d2ab72.gif" alt="KCSC image"> : 지진하중에 의한 정점부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/97b5fc91a9534606bd37071637da8e7c6f5491634740b953653c4e2f0b99ebde.gif" alt="KCSC image"> : 어깨부 설계휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/97b5fc91a9534606bd37071637da8e7c6f5491634740b953653c4e2f0b99ebde.gif" alt="KCSC image"> : 어깨부 설계휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/3a8d0ea05166f3e63ce9b0d4804a6f69a5760ed1c267dc95b05e3012f19cad7e.gif" alt="KCSC image"> : 고정하중에 의한 어깨부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/3a8d0ea05166f3e63ce9b0d4804a6f69a5760ed1c267dc95b05e3012f19cad7e.gif" alt="KCSC image"> : 고정하중에 의한 어깨부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/5c76d2d538b0d603f130801d4c9621e0f8f40fac0de437cdcb620e06edc7bf56.gif" alt="KCSC image"> : 활하중에 의한 어깨부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/5c76d2d538b0d603f130801d4c9621e0f8f40fac0de437cdcb620e06edc7bf56.gif" alt="KCSC image"> : 활하중에 의한 어깨부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
-<img src="../../assets/61be49ed2cb91ad7b585f99bb13d9ba0edc88cb175b5fc59a1d0d553c885190e.gif" alt="KCSC image"> : 지진하중에 의한 어깨부 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+<img src="../../assets/61be49ed2cb91ad7b585f99bb13d9ba0edc88cb175b5fc59a1d0d553c885190e.gif" alt="KCSC image"> : 지진하중에 의한 어깨부 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$)
 
 $`\alpha_D`$ : 고정하중 하중계수
 
@@ -5476,7 +5476,7 @@ $$
 
 여기서,  <img src="../../assets/2d7eb0f9e6d68d6fae1911e3053298c67f17a309d436f4b62f64b2911caf7975.gif" alt="KCSC image"> : 정점부 휨모멘트 분배계수 (<img src="../../assets/71cc03cbb58013981b60dc48959432da69c571a6fc2e580035c3a3f0b8c05bc2.gif" alt="KCSC image"> )
 
-$`M_D`$ : 정점부와 어깨부의 고정하중 및 휨모멘트의 합 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> )
+$`M_D`$ : 정점부와 어깨부의 고정하중 및 휨모멘트의 합 ($`\text{kN}\cdot\text{m}/\text{m}`$ )
 
 <img src="../../assets/b6b8a00913f7e7908ef4c3adca6f8bcbe3bc45500d0649081a11f3043a2f6dc8.gif" alt="KCSC image">
 
@@ -5506,7 +5506,7 @@ $$
 
 <img src="../../assets/bf72919095b3c3c25f7b1b26665aeab859eecd72975af1f20ce07325c28a88d7.gif" alt="KCSC image"> : 어깨부 휨모멘트 감소계수 (<img src="../../assets/8e8627ee1b1b963d7cb0e37218deff36ffb8026b19a434e6ab7a02b2d6ffe525.gif" alt="KCSC image">  )
 
-<img src="../../assets/c58adfdbf5258e92d608ab666a180e3b474557f741eb985fa68c395c1073a576.gif" alt="KCSC image"> : 트럭하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> ) (<img src="../../assets/89b2210aa4f3e6869824db1beb66f097e3281898e69052b135ab5a4c5532a696.gif" alt="KCSC image"> )
+<img src="../../assets/c58adfdbf5258e92d608ab666a180e3b474557f741eb985fa68c395c1073a576.gif" alt="KCSC image"> : 트럭하중에 의한 휨모멘트 ($`\text{kN}\cdot\text{m}/\text{m}`$ ) (<img src="../../assets/89b2210aa4f3e6869824db1beb66f097e3281898e69052b135ab5a4c5532a696.gif" alt="KCSC image"> )
 
 $`C_1`$ : 차량 축 개수와 지간에 따른 감소계수
 
@@ -5540,7 +5540,7 @@ $$
 M_{h_E} = (1 - \kappa) M_E \tag{4.5-39}
 $$
 
-여기서, <img src="../../assets/bfa3081a424d3bc1b2506634969ca60ab06a77d591f065494f35d99da8dcbba0.gif" alt="KCSC image"> : 지진하중에 의한 휨모멘트(<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> ) (<img src="../../assets/d93df798bfbf8c33512287d70d1c8490ad49be5efeb678992d0c2f0043d6db8a.gif" alt="KCSC image">)
+여기서, <img src="../../assets/bfa3081a424d3bc1b2506634969ca60ab06a77d591f065494f35d99da8dcbba0.gif" alt="KCSC image"> : 지진하중에 의한 휨모멘트($`\text{kN}\cdot\text{m}/\text{m}`$ ) (<img src="../../assets/d93df798bfbf8c33512287d70d1c8490ad49be5efeb678992d0c2f0043d6db8a.gif" alt="KCSC image">)
 
 $`A_v`$ : 수직가속도계수 $`(A_v = \frac{2}{3} A_H)`$
 

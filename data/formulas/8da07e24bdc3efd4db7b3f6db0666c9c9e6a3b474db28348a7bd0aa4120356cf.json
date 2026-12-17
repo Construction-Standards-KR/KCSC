@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\left( E_m = E_s \\left[ 1 - \\left\\{ \\frac{R_c}{R_c + 1000 ( H + H' )} \\right\\}^2 \\right] \\right)"
+}
