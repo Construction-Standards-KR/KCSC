@@ -1936,9 +1936,9 @@ $`l_s`$ = 표 4.6-14에서 정의된 $`b_s`$ 및 $`b_m`$을 결정하기 위해 
 
 <img src="../../assets/f5367e7ac3312d6edadc11f766a7f893d77bb9d084a67b3a883c4d4af3ffd4e5.gif" alt="KCSC image">
 
-그림 4.6-7 주어진 <img src="../../assets/19f209db03a38062b752aa3cfed4a6bce644cc770af3fb026c4af1f8115bca92.gif" alt="KCSC image"> 값에 대한 유효 플랜지폭 계수 <img src="../../assets/5c9b3a7c2e4331e35dbb1b0a454424928b81301d79e6a28fc7c0d0e890bd6aeb.gif" alt="KCSC image">과 $`b_s`$
+그림 4.6-7 주어진 $`b/l_i`$ 값에 대한 유효 플랜지폭 계수 $`b_m`$과 $`b_s`$
 
-(<img src="../../assets/19f209db03a38062b752aa3cfed4a6bce644cc770af3fb026c4af1f8115bca92.gif" alt="KCSC image"> 값이 주어졌을 때 <img src="../../assets/5c9b3a7c2e4331e35dbb1b0a454424928b81301d79e6a28fc7c0d0e890bd6aeb.gif" alt="KCSC image">과 $`b_s`$에 대한 유효 플랜지폭 계수)
+($`b/l_i`$ 값이 주어졌을 때 $`b_m`$과 $`b_s`$에 대한 유효 플랜지폭 계수)
 
 <img src="../../assets/115e7713deab61e9650c52ed1789d3630418c43f521953221f05c9394071373d.gif" alt="KCSC image">
 
@@ -1948,7 +1948,7 @@ $`l_s`$ = 표 4.6-14에서 정의된 $`b_s`$ 및 $`b_m`$을 결정하기 위해 
 
 <img src="../../assets/bae180a234cb8cf32275dafc4ace61f9876d00cd7be966fdf1523ceb64258e6e.gif" alt="KCSC image">
 
-그림 4.6-9 축방향력에 대한 유효 플랜지 폭 <img src="../../assets/ca8dc22308fdd5069f4d73bd42dd348956f752e2fb67d5a6d7a24e5c9eda5e29.gif" alt="KCSC image">
+그림 4.6-9 축방향력에 대한 유효 플랜지 폭 $`b_n`$
 
 ##### 4.6.7.3 현장타설 콘크리트 다중박스거더
 
@@ -1966,7 +1966,7 @@ $`l_s`$ = 표 4.6-14에서 정의된 $`b_s`$ 및 $`b_m`$을 결정하기 위해 
 
 $`B`$    = 그림 4.6.11에서 보인 간격(mm)
 
-<img src="../../assets/2156c9e0f7d8a9786ec5cfd138769a10d59217f382a0fdc10fe9c8af6a23564b.gif" alt="KCSC image"> = 그림 4.6.11에서 보인 변곡점 간의 거리
+$`L_1, L_2`$ = 그림 4.6.11에서 보인 변곡점 간의 거리
 
 $`A_s`$   = 보강재의 전체 면적(mm2)
 

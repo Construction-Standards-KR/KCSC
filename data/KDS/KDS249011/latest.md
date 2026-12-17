@@ -534,9 +534,9 @@ captured_blocks_sha256: "48b26fd6528f7618af2a050948f6d8243ad14daa0a254ff686c7683
 
 (2) 각종 이동량 및 시공 여유량 등을 모두 고려하여 차량 진행방향으로 산정한 신축이음 노면 최대 틈새 간격(W, mm)은 다음을 만족하여야 한다.
 
-① 틈새가 하나인 경우(for single gap):<img src="../../assets/61048a6dd034a4612362790441607d21adb375be0ecb4d20e5812a3130176ed8.gif" alt="W~ LEQ `100` rm `mm">
+① 틈새가 하나인 경우(for single gap):$`W \le 100 \text{ mm}`$
 
-② 틈새가 여러 개인 모듈 형식(for multiple modular gaps):<img src="../../assets/9b0dfae1c53eae6074aa4b153b40a5ecd6b6406ff40e2a6e248ca7c3d7bd028a.gif" alt="W~ LEQ `80 rm ``mm">
+② 틈새가 여러 개인 모듈 형식(for multiple modular gaps):$`W \le 80 \text{ mm}`$
 
 (3) 강교량인 경우 노면 틈새 간격은 계수하중을 고려한 극한 이동 상태에서 최소 25mm 이상이어야 한다. 콘크리트교량인 경우 크리프 및 건조수축 변형을 감안하여 초기에 일시적으로 최소 틈새 간격이 25mm 보다 작을 수 있다.
 
@@ -616,7 +616,7 @@ $$
 \Delta f\le \frac{1}{2}\Delta F_{TH} \tag{4.1-1}
 $$
 
-여기서, <img src="../../assets/a771a0e82069a153c074f76c92f4e9fd84248fef169ffbabb0e3fb3777d33ce4.gif" alt="DELTA f ">는 수직하중과 수평하중이 동시에 작용한 상태에서 계산된 활하중 응력범위이고, <img src="../../assets/7075b0874f3d834517d88d62be69427014f51ba8b434aa9367739eac6a8e4599.gif" alt="DELTA F_TH">는  KDS 14 31 20(표 4.1-3)에서 피로 상세범주에 해당하는 일정 피로 진폭 한계값이다.
+여기서, $`\Delta f`$는 수직하중과 수평하중이 동시에 작용한 상태에서 계산된 활하중 응력범위이고, $`\Delta F_{TH}`$는  KDS 14 31 20(표 4.1-3)에서 피로 상세범주에 해당하는 일정 피로 진폭 한계값이다.
 
 ##### 4.1.5.6 기타
 
@@ -680,21 +680,21 @@ $$
 V_{Sd}\le V_{Rd} \tag{4.2-1}
 $$
 
-여기서, <img src="../../assets/9a606e5d8484b29dfab0f487c7047085ecc0a3183aa724d582a93654fe45164a.gif" alt="V  _{Sd}">     = 전단하중효과(N)
+여기서, $`V_{Sd}`$     = 전단하중효과(N)
 
-<img src="../../assets/23e9ef4039fb8f59dc6a18324c77b62d28a03af9019fd5f35499fa7cff524a0d.gif" alt="V  _{Rd}">    = 설계강도(<img src="../../assets/fc82eb05600c5efc8fb11bae27e3bbc9a4007b390a7ccc70977ea8111af9d828.gif" alt="{mu   _{k}} over {gamma   _{u}} ·`N  _{Sd} +V  _{pd}">)(N)
+$`V_{Rd}`$    = 설계강도($`\frac{\mu_k}{\gamma_u} \cdot N_{Sd} + V_{pd}`$)(N)
 
-<img src="../../assets/975cbc653b2c0a7d6ca3ae33846c31a35d73df285aed77f2dd834e68f93c01e0.gif" alt="N  _{Sd}">    = <img src="../../assets/9a606e5d8484b29dfab0f487c7047085ecc0a3183aa724d582a93654fe45164a.gif" alt="V  _{Sd}">와 함께 이음부에 연직으로 작용하는 최소 하중(N)
+$`N_{Sd}`$    = $`V_{Sd}`$와 함께 이음부에 연직으로 작용하는 최소 하중(N)
 
-<img src="../../assets/07da11537dcefacf644fef19837433dbc214dc6196d3c32da15177ae06e58f52.gif" alt="V  _{pd}">    = 고정장치의 설계강도(N)
+$`V_{pd}`$    = 고정장치의 설계강도(N)
 
-<img src="../../assets/4f176ddcd364b34442da0cb5f77881a2b863299535f3c0112aa3950293b95e17.gif" alt="mu   _{k}">     = 마찰계수
+$`\mu_k`$     = 마찰계수
 
 = 0.4(강재‐강재간 마찰)
 
 = 0.6(강재‐콘크리트간 마찰)
 
-<img src="../../assets/5efd701dbc3f6d0b5c8f0d101ac0a6cf3a7309e62fe448a84e1e4daf481b0429.gif" alt="gamma   _{u}">      = 2.0(강재‐강재간 마찰)
+$`\gamma_u`$      = 2.0(강재‐강재간 마찰)
 
 = 1.2(강재‐콘크리트간 마찰)
 
