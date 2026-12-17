@@ -708,9 +708,9 @@ captured_blocks_sha256: "2e163a8e0cea3185bd256b917d00d1ae9130658f9dabaa1a9e6431e
 
 <table><caption>표 4.1-5 D/B0 &lt; 0.5인 경우의 노면활하중(<code>DB</code>-24 기준)</caption><tbody><tr> <td> <code>\frac{D}{B_o}</code> </td> <td> 노면활하중 <code>(P_{v1} \times D, \mathrm{kN/m}^2)</code> </td> <td> 비고 </td></tr><tr> <td> 0.1 </td> <td> 17.0 </td> <td rowspan="4"> <code>\frac{D}{B_o}</code>의 중간값은 <code>P_{v1} \times D</code>의 상위값을 적용, 노면활하중 <code>P_{v1}</code>은 표의 값을 <code>D</code>로 나누어 구함 </td></tr><tr> <td> 0.2 </td> <td> 27.0 </td></tr><tr> <td> 0.3 </td> <td> 33.0 </td></tr><tr> <td> 0.4 이상 </td> <td> 36.0 </td></tr></tbody></table>
 
-※ $`D`$ : 토피고(<img src="../../assets/7b74164705d05ea8368872d3acc5a23f883cb7b35227a819c19373c89c96e723.gif" alt="rm`m">)
+※ $`D`$ : 토피고($`m`$)
 
-<img src="../../assets/22ceb22403cce6ea09b38840f5add274d5f9419ab1c6f66a9282c097230eba86.gif" alt="B  _{o}"> : 암거폭(다련 박스인 경우 외측 1박스의 폭, 벽체두께포함) (<img src="../../assets/7b74164705d05ea8368872d3acc5a23f883cb7b35227a819c19373c89c96e723.gif" alt="rm`m">)
+$`B_0`$ : 암거폭(다련 박스인 경우 외측 1박스의 폭, 벽체두께포함) ($`m`$)
 
 다. 매설깊이 1.0 m 이내의 경우 이동하중을 직접 재하하고 상부 슬래브는 바닥판 기준을 따라 설계한다.
 
@@ -730,23 +730,23 @@ $$
 P_0 = K_0 (q + \gamma_t h_1 + \gamma_{\mathrm{Sub}} h_2) \tag{4.1-1}
 $$
 
-여기서,    <img src="../../assets/38fcfc91ac004b56c45e012d66a1492eec62673c3d215b8d977380fea9b98f52.gif" alt="rm P  _{0}"> : 토압 (kN/㎡)
+여기서,    $`P_0`$ : 토압 (kN/㎡)
 
-<img src="../../assets/6967c1c16d9d6021b4ce306d1d63054b44587327871b9d51c5cbde7cf2abf74f.gif" alt="rm K  _{0}"> : 정지토압계수
+$`K_0`$ : 정지토압계수
 
-느슨한 사질토의 경우 <img src="../../assets/bc45d88538d57d17ce54fbf5359ac91818f64c8052f274324845123be3206882.gif" alt="rm K  _{0} `=~1-sin phi ">
+느슨한 사질토의 경우 $`K_0 = 1 - \sin\phi`$
 
 풍화토이상 연암까지 공내재하시험 측정한 초기응력 값(가중평균값) 적용
 
-<img src="../../assets/14170df04caf4ac4cf0ae71e890bf25d4ba0b5e41aa85e58434d5b26fdf3c5ce.gif" alt="rm q"> :  상재하중 (kN/㎡)
+$`q`$ :  상재하중 (kN/㎡)
 
-<img src="../../assets/d7dbb451325e9eff204deded2faf941fae05e6db93be15bca6e5dfd14a41fc0c.gif" alt="rm  gamma   _{t}"> :  지표에서 지하수면까지의 흙의 단위중량 (kN/㎥)
+$`\gamma_t`$ :  지표에서 지하수면까지의 흙의 단위중량 (kN/㎥)
 
-<img src="../../assets/c32926efbd9b8f7522ec4e29cb05276413ce14422f1bdc846743588010cf496f.gif" alt="rm  gamma   _{"> :  지하수면 이하의 흙의 단위중량 (kN/㎥)
+$`\gamma_{sub}`$ :  지하수면 이하의 흙의 단위중량 (kN/㎥)
 
-<img src="../../assets/93eaa4735cb9971eacf0c8bbe0990a72edf90aef4efd5c63a6c39102649c1369.gif" alt="rm h  _{1}"> :  지표면에서 지하수면까지의 깊이 (m)
+$`h_1`$ :  지표면에서 지하수면까지의 깊이 (m)
 
-<img src="../../assets/68ae9c3412b3bf79a36d88586947c39cf9333c7028f324385465e757e2140278.gif" alt="rm h  _{2}"> :  지하수면에서 측압을 구하려는 위치까지의 깊이 (m)
+$`h_2`$ :  지하수면에서 측압을 구하려는 위치까지의 깊이 (m)
 
 $`\phi`$ :  흙의 내부마찰각 (°)
 
@@ -762,7 +762,7 @@ $$
 P_a = K_a (q + \gamma_t h_1 + \gamma_{\mathrm{Sub}} h_2) \tag{4.1-2}
 $$
 
-여기서, 주동토압계수(<img src="../../assets/a058d238407b8b0d6fc625ef47a2a618f3d1dac6f9bad26b2be5f5966769a9a3.gif" alt="rm K  _{a}">)의 산정식은 안정검토시에는 Rankine 토압공식, 부재력 산정 시에는 Coulomb 토압공식을 사용한다.
+여기서, 주동토압계수($`K_a`$)의 산정식은 안정검토시에는 Rankine 토압공식, 부재력 산정 시에는 Coulomb 토압공식을 사용한다.
 
 (다) 흙의 단위중량과 내부마찰각은 보링자료, 토질시험 값 등과 같이 지반조사 자료의 분석과 경험을 종합적으로 고려하며 실내 및 현장시험에 의하지 않았을 경우에는 책임기술자의 판단아래 지반공학적 근거에 입각한 관계식이나 구조물 기초 설계기준 등 관련 자료의 값을 참고로 사용한다.
 
@@ -798,13 +798,13 @@ $$
 
 여기서, $`t`$  : 박스 구조물의 상부 슬래브에 작용하는 온도변화
 
-$`a`$  : 매설깊이(m)에 따른 저감률 <img src="../../assets/cf2e8dee0fe10c44255e5b375c4f70b6aee3cdd733e2714e3f975b2dde3635b3.gif" alt="a~=~1~-~h_0    "> (<img src="../../assets/52897a3632eb75dae6ad4111edffb0cc92926aed36f91f19d3e0da620b2c3e9d.gif" alt="h_0    "> : 매설깊이)
+$`a`$  : 매설깊이(m)에 따른 저감률 $`a = 1 - h_0`$ ($`h_0`$ : 매설깊이)
 
-<img src="../../assets/80befc732140c182f10617ad9130b2b79213623509094857844741359d92532a.gif" alt="t_0    "> : 지표면에서의 기본온도 변화
+$`t_0`$ : 지표면에서의 기본온도 변화
 
-상부슬래브 두께가 700 mm 이상인 경우 <img src="../../assets/7e10e275e7810807a5634b67dc03abb889cde153aa3229b5a402520aa730c58a.gif" alt="t_0 ~=~±10℃    ">
+상부슬래브 두께가 700 mm 이상인 경우 $`t_0 = \pm 10^\circ\mathrm{C}`$
 
-상부슬래브 두께가 700 mm 미만인 경우 <img src="../../assets/8a4e18e4a3ff67bca6c9cdad54c94fb5b9ac5fc8c5aefc3da7d9f41529321ca5.gif" alt="t_0 ~=~±15℃    ">
+상부슬래브 두께가 700 mm 미만인 경우 $`t_0 = \pm 15^\circ\mathrm{C}`$
 
 ⑦ 콘크리트의 건조수축
 
@@ -846,9 +846,9 @@ $$
 B = \gamma_w b h \tag{4.1-4}
 $$
 
-여기서,    <img src="../../assets/49c22da8d03a80635f4229892d84b71d0addf52bcb5d11116ac1045cc21e002e.gif" alt="B"> : 부력 (kN/m)
+여기서,    $`B`$ : 부력 (kN/m)
 
-<img src="../../assets/5f1a1a464beeadf6f98b24355c95b5174c322b264e6e9e80dd8564d3872d053f.gif" alt="rm gamma_ {"> : 물의 단위중량 ($`\mathrm{kN/m}^3`$)
+$`\gamma_w`$ : 물의 단위중량 ($`\mathrm{kN/m}^3`$)
 
 $`b`$ : 구조물 외부 폭(m)
 
@@ -860,7 +860,7 @@ $`\hbar`$ : 구조물 외부 높이 (m)
 
 ② 부력에 대한 저항력
 
-가. 부력에 대한 저항력(R)은 고정하중인 구체자중<img src="../../assets/391f247c30adeb67d5a8adfdc5984f50701485029dbe92f7fde8003982fc6f8e.gif" alt="rm LEFT ( W_{1} RIGHT )"> 및 상재고정하중<img src="../../assets/e6bc59e96825f58873acb85773e6e26dd151d9c9c7bf484c47826d30d36fa19b.gif" alt="rm LEFT ( W _{2} RIGHT )">과 상재토 예상파괴면의 전단저항력(점착력+마찰력)<img src="../../assets/14030dde3439f9bf81aee720360945f00ef4cf0dc34e43d3a5b50808f3572fe5.gif" alt="rm LEFT ( rm P _{s} RIGHT )">의 총합으로 한다.
+가. 부력에 대한 저항력(R)은 고정하중인 구체자중$`(\overline{W}_1)`$ 및 상재고정하중$`(\overline{W}_2)`$과 상재토 예상파괴면의 전단저항력(점착력+마찰력)$`(P_s)`$의 총합으로 한다.
 
 (가) 구체자중은 구조물 자중만을 고려하는 것으로 한다.
 
@@ -878,21 +878,21 @@ $$
 R = W_1 + W_2 + P_s \tag{4.1-4}
 $$
 
-<img src="../../assets/abf1e2fb9469fc47d801a44524aec0d75cc081991a31456f8652311acb7480f7.gif" alt="rm P  _{s~} =~2`````c`````D`+`K  _{u} ``` gamma ````D  ^{2} ````tan` delta ">
+$`P_s = 2 c D + K_u \gamma D^2 \tan \delta`$
 
-여기서,    <img src="../../assets/030385cf1517f20a18cb204e4a9fde0c1cd5b7d45f2609b664895124e59f479a.gif" alt="rm c"> : 점착력 (kN/㎡)
+여기서,    $`c`$ : 점착력 (kN/㎡)
 
 $`\mathbb{D}`$ : 적용 심도 (m)
 
-<img src="../../assets/b90f972c19f8fea3dbb4ef0bdb611cd0b6c184e3babdd695c4ab8a2147514595.gif" alt="rm K  _{u}"> : 정지토압 계수 K0와 수동토압계수 Kp 사이의 값으로 적용할 수 있으나 안전을 고려하여 정지토압계수를 적용
+$`K_u`$ : 정지토압 계수 K0와 수동토압계수 Kp 사이의 값으로 적용할 수 있으나 안전을 고려하여 정지토압계수를 적용
 
 $`\gamma`$ : 지하수위를 고려한 습윤상태의 단위중량 (kN/㎥)
 
-<img src="../../assets/aff850326247235f0242e74940558bd81865d65ca24cbd4063bad6c51bd4eedb.gif" alt="rm tan` delta "> : 지반 파괴면이 구조물에 인접하여 있으므로 안전측으로 고려하여 구조물과 지반의 상대 마찰각 적용(<img src="../../assets/92abb0e0959012629055960a9210438cf32c38e3829b2520f52e2c04a23b0122.gif" alt="rm  delta ``=`(2/3)` phi ">)
+$`\tan \delta`$ : 지반 파괴면이 구조물에 인접하여 있으므로 안전측으로 고려하여 구조물과 지반의 상대 마찰각 적용($`\delta = (2/3)\phi`$)
 
 ③ 안정검토
 
-가. 부력에 대한 안전율(<img src="../../assets/df8e21c7e8b9bb6100ba1e424edd2b7bdab6f26e94b00de8055cace20bc78c59.gif" alt="RM F_s  ">)은 다음 조건을 만족하여야 한다.
+가. 부력에 대한 안전율($`F_s`$)은 다음 조건을 만족하여야 한다.
 
 안전율(Fs) = 저항력(R) / 부력(B)   (4.1-5)
 
