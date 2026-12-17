@@ -1022,7 +1022,7 @@ PS강선, PS강봉, PS강연선은 한국산업표준 KS D 7002, KS D 3505에 �
 
 ㉯ 프리스트레스에 의한 최대 압축응력이 <img src="../../assets/8c3312fbf9098443242e8f0235238585172a3e4e309beee76891d878fce6f10d.gif" alt="KCSC image">보다 작고, 바닥판 슬래브의 연속 보강철근의 철근비(<img src="../../assets/739d37e7c85a0837bce6c849497d8ef44e8d83b6d109dfa9754591e887161142.gif" alt="KCSC image">)가 0.015보다 작으면 극한강도의 부모멘트를 계산할 때 프리스트레스로 인한 거더의 초기 프리컴프레션(Pre-compression)의 영향은 무시한다.
 
-㉰ 다이아프램(diaphragm) 콘크리트의 강도를 고려하지 않고 거더 콘크리트의 압축강도를 사용하여 계수 부(<img src="../../assets/0cbaada698a97bd658c06d14f82d5acefced73b8ad753d1fb64399c910b0e7d6.gif" alt="KCSC image">)저항모멘트를 계산한다.
+㉰ 다이아프램(diaphragm) 콘크리트의 강도를 고려하지 않고 거더 콘크리트의 압축강도를 사용하여 계수 부($`-`$)저항모멘트를 계산한다.
 
 라. 사용하중상태에서 구체 근처 거더의 압축프리스트레스와 부 활하중모멘트의 영향에 의한 구체 근처의 거더 단부에서의 압축응력은 <img src="../../assets/7e5a4fdcfa04206628b2f4e8e6dfa031f3bd6f8abd7573cbd9992ba09fe740dd.gif" alt="KCSC image">를 넘지 않아야 한다.
 

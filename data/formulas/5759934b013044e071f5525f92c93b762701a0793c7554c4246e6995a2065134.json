@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{1}{C_1} \\frac{P}{K_V} \\ge \\frac{(a \\cdot \\theta_a + b \\cdot \\theta_b)}{2}"
+}

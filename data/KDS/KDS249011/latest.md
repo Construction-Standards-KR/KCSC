@@ -1720,11 +1720,11 @@ $$
 
 (1) 압축력에 의한 국부 전단변형율은 다음과 같이 계산한다.
 
-직사각형 지진격리장치 : <img src="../../assets/eeee5ef12c3d3c78c2f09a6bb2815646c9464638cf55af2dee37cef61c59a4ae.gif" alt="gamma   _{c} = {8.5`·`S  _{1} `·`P  _{max}} over {E  _{c} ^{s} `·`A  _{e}}">      (4.3-8)
+직사각형 지진격리장치 : $`\gamma_c = \frac{8 \cdot 5 \cdot S_1 \cdot P_{\max}}{E_c^s \cdot A_e}`$      (4.3-8)
 
-원형 지진격리장치 : <img src="../../assets/f38173d69db99442f5016e7d4ce04bde444728c492ce060369994f5421eae799.gif" alt="gamma   _{c} = {6.0`·`S  _{1} `·`P  _{max}} over {E  _{c} ^{s} `·`A  _{e}}">  (4.3-9)
+원형 지진격리장치 : $`\gamma_c = \frac{6 \cdot 0 \cdot S_1 \cdot P_{\max}}{E_c^s \cdot A_e}`$  (4.3-9)
 
-단, <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">는 1차 형상계수 S1이 8보다 작을 경우 근삿값으로서 $`\bar{E}_{cap}`$를 사용할 수 있으며, S1이 8보다 큰 경우에는 정확한 전단변형율을 얻기 위해 고무층 내부에서의 전단변형율 해석을 실시한다. S1이 15보다 클 경우에는 근사적인 방법으로서 <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">=$`\Xi_c`$로 놓고 계산한 $`\gamma_c`$와 <img src="../../assets/bd9b91e9f58b03b20b1813b4abe9a92ee5308c087dba86e4517499834453939a.gif" alt="{E_c}^s">=$`\bar{E}_{cap}`$로 놓고 계산한 $`\gamma_c`$를 다음과 같이 가중 평균한 값을 사용할 수 있다.
+단, $`E_c^s`$는 1차 형상계수 S1이 8보다 작을 경우 근삿값으로서 $`\bar{E}_{cap}`$를 사용할 수 있으며, S1이 8보다 큰 경우에는 정확한 전단변형율을 얻기 위해 고무층 내부에서의 전단변형율 해석을 실시한다. S1이 15보다 클 경우에는 근사적인 방법으로서 $`E_c^s`$=$`\Xi_c`$로 놓고 계산한 $`\gamma_c`$와 $`E_c^s`$=$`\bar{E}_{cap}`$로 놓고 계산한 $`\gamma_c`$를 다음과 같이 가중 평균한 값을 사용할 수 있다.
 
 $$
 \gamma_c=\frac{\gamma_c(E_c^s=E_c)+3\gamma_c(E_c^s=E_{cp})}{4} \tag{4.3-10}
@@ -1732,9 +1732,9 @@ $$
 
 (2) 회전에 의한 국부 전단변형율은 다음과 같이 계산한다.
 
-직사각형 지진격리장치 : <img src="../../assets/93920303992bb912316d1b31ce269933d28d0e48df7796e0c06769c81b658668.gif" alt="gamma   _{r} = {a  ^{2} `·` theta   _{a} +b  ^{2} `·` theta   _{b}} over {2t  _{r} ^{2} n}">     (4.3-11)
+직사각형 지진격리장치 : $`\gamma_r = \frac{a^2 \cdot \theta_a + b^2 \cdot \theta_b}{2 t_r^2 n}`$     (4.3-11)
 
-원형 지진격리장치 : <img src="../../assets/06d48a21c73d959771c725043362529b1b4f00fb6519dd1bdaac2a82705dd5da.gif" alt="gamma   _{r} =6.0`·`S  _{1} ^{2} `·` theta /n">    (4.3-12)
+원형 지진격리장치 : $`\gamma_r = 6 \cdot 0 \cdot S_1^2 \cdot \theta / n`$    (4.3-12)
 
 (3) 수평변위, 압축력, 회전에 의한 총 전단변형율은 다음과 같이 검토한다.
 
@@ -1750,21 +1750,21 @@ $$
 
 받침의 부가되는 압축력과 회전력의 조합에 의한 회전 성능은 다음을 만족하여야 한다.
 
-직사각형 지진격리장치 : <img src="../../assets/5759934b013044e071f5525f92c93b762701a0793c7554c4246e6995a2065134.gif" alt="{1} over {C  _{1}} {P} over {K  _{V}}  GEQ  {(a`·` theta   _{a} +b`·` theta   _{b} )} over {2}"> (4.3-14)
+직사각형 지진격리장치 : $`\frac{1}{C_1} \frac{P}{K_V} \ge \frac{(a \cdot \theta_a + b \cdot \theta_b)}{2}`$ (4.3-14)
 
-원형 지진격리장치 : <img src="../../assets/08b8fd56569b21fbfcb46cead9940db634351b66ad371f406386c281d1aed5e2.gif" alt="{1} over {C  _{1}} {P} over {K  _{V}}  GEQ  {d  _{o} `·` theta } over {2}">   (4.3-15)
+원형 지진격리장치 : $`\frac{1}{C_1} \frac{P}{K_V} \ge \frac{d_o \cdot \theta}{2}`$   (4.3-15)
 
-여기서, <img src="../../assets/0cdb2da6559ead3886f5cc87b02e1dbeed9166a5909f010f732c9bd934eb65eb.gif" alt="C  _{1}">은 압축강성 Kv의 불확실성을 고려하기 위한 안전계수로서 1.3을 사용한다.
+여기서, $`a_1`$은 압축강성 Kv의 불확실성을 고려하기 위한 안전계수로서 1.3을 사용한다.
 
 ##### 4.3.3.4 좌굴 검토
 
 지진격리받침이 상시와 지진 시의 수직압축하중에 의해 좌굴 가능성이 있는지 다음 식으로 검토한다.
 
-직사각형 지진격리장치 : <img src="../../assets/d62fbb56ddca90e36c4948ef15d9cd3bdfea369d68d513be1156890ecc655745.gif" alt="{P  _{max}} over {A  _{e}}  LEQ  {1} over {varphi } `·` {a  _{e} `·`G`·`S  _{1}} over {T  _{r}}">  (4.3-16)
+직사각형 지진격리장치 : $`\frac{P_{\max}}{A_e} \le \frac{1}{\varphi} \cdot \frac{a_e \cdot G \cdot S_1}{T_r}`$  (4.3-16)
 
-원형 지진격리장치 : <img src="../../assets/b4865046d7a0e40ee39856dc3f2c818932b1b887f0b4531d8d57bccf462f87ae.gif" alt="{P  _{max}} over {A  _{e}}  LEQ  {1} over {varphi } `·` {d  _{o} `·`G`·`S  _{1}} over {T  _{r}}">       (4.3-17)
+원형 지진격리장치 : $`\frac{P_{\max}}{A_e} \le \frac{1}{\varphi} \cdot \frac{d_o \cdot G \cdot S_1}{T_r}`$       (4.3-17)
 
-여기서, <img src="../../assets/8ff7d4a4c01fce24b73411be39709dd305c389728d7b49eac96308e363066832.gif" alt="varphi ">는 상시에 2.5, 지진 시에 1.5이다.
+여기서, $`\varphi`$는 상시에 2.5, 지진 시에 1.5이다.
 
 ##### 4.3.3.5 최대압축응력
 
@@ -1802,7 +1802,7 @@ $$
 
 지진격리받침과 그 재료는 화학적, 물리적, 기계적 성질이 충분히 안정적이어야 하며, 전수 품질시험을 실시하여 다음의 조건을 만족하여야 한다.
 
-(1) 전수의 지진격리받침을 대상으로 측정한 평균 유효강성은 설계값의 ±10% 이내이어야 하고, 각각의 유효강성은 설계값의 ±20 % 이내이어야 한다. 또한, 평균 EDC 값은 설계값의 <img src="../../assets/0cbaada698a97bd658c06d14f82d5acefced73b8ad753d1fb64399c910b0e7d6.gif" alt="-">15% 이상이어야 하고 각각의 EDC 값은 설계값의 <img src="../../assets/0cbaada698a97bd658c06d14f82d5acefced73b8ad753d1fb64399c910b0e7d6.gif" alt="-">25% 이상이어야 한다.
+(1) 전수의 지진격리받침을 대상으로 측정한 평균 유효강성은 설계값의 ±10% 이내이어야 하고, 각각의 유효강성은 설계값의 ±20 % 이내이어야 한다. 또한, 평균 EDC 값은 설계값의 $`-`$15% 이상이어야 하고 각각의 EDC 값은 설계값의 $`-`$25% 이상이어야 한다.
 
 <table><caption>표 4.3-4 지진격리받침 유효강성과 EDC의 품질 기준 </caption><tbody><tr> <td>   </td> <td> <code>k_{eff}</code> </td> <td> EDC </td></tr><tr> <td> 개체차 </td> <td> ±20% </td> <td> -25% </td></tr><tr> <td> 평균값 </td> <td> ±10% </td> <td> -15% </td></tr></tbody></table>
 
