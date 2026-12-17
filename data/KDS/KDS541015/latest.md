@@ -570,7 +570,7 @@ $`S_1`$, $`S_2`$: <img src="../../assets/337847a109e1111ae08aff8a4ccda97cf5e84f2
 
 식에서, <img src="../../assets/ecdd85d69e046baf354f1c9a7f96622c31e13348c91e7d750da6fb534e05f8fe.gif" alt="KCSC image">: 저수지 수면증발량(mm)
 
-<img src="../../assets/dc2fffbd1de2e85cd8bebebe7d8433c57a39b7f76487ad750961d6efe493fec3.gif" alt="KCSC image">: 저수지 수면에 내린 강수량(mm)
+$`P_r`$: 저수지 수면에 내린 강수량(mm)
 
 <img src="../../assets/bab7df71501e46c33dab6bb6b5f8e1d4752d93291fbadaa05ce62511cb1f6855.gif" alt="KCSC image">: 저수지 수면적 만큼의 유입량 감소량(mm)
 

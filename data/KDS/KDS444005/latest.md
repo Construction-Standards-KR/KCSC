@@ -92,9 +92,9 @@ captured_blocks_sha256: "ac2623114d409ca4b74584db542f6e5d988d54626d17a6ddba0423f
 
 Q=0.2778×106×I×(C1ㆍA1+C2ㆍA2) (4.2-1)
 
-여기서, <img src="../../assets/d63ef3d3c54d118316dd12a2947269cef5dc3925d4a25593d09e47db2e62265d.gif" alt="KCSC image">     : 유출계수(포장부, 0.9)
+여기서, $`C_1`$     : 유출계수(포장부, 0.9)
 
-<img src="../../assets/f5a42bd5e24b93fbc2b945b50d92402caec4941c5591529354c801816d66f68a.gif" alt="KCSC image">     : 유출계수(절개부, 0.8)
+$`C_2`$     : 유출계수(절개부, 0.8)
 
 I      : 강우강도(mm/h)
 
