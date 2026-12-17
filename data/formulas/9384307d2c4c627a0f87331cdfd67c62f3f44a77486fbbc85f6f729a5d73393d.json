@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{sc} = \\begin{cases} 4 : \\text{2종, 시멘트} \\\\ 5 : \\text{1종, 5종 시멘트} \\\\ 8 : \\text{3종 시멘트} \\end{cases}"
+}

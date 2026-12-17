@@ -118,7 +118,7 @@ $$
 I_{cr}(t)=\frac{f_{sp}(t)}{f_t(t)} \tag{1.9-1}
 $$
 
-여기서, <img src="../../assets/8c5269547520bba0ecd6722202fa0edefbaf3876d293d9fd19c4634d6945456d.gif" alt="I_{cr} (t)">:재령 <img src="../../assets/100fe93e38139cff97de08145af32859c79f99e4b51457ec22ce02f8c24c548f.gif" alt="t">일에서 온도균열지수
+여기서, $`I_c(t)`$:재령 <img src="../../assets/100fe93e38139cff97de08145af32859c79f99e4b51457ec22ce02f8c24c548f.gif" alt="t">일에서 온도균열지수
 
 <img src="../../assets/c0a89e8173e1fd523374ac0d05a4167751e2460c6cc382e9c1d5212d6eb337b7.gif" alt="f  _{sp} `(t`)">:재령 <img src="../../assets/100fe93e38139cff97de08145af32859c79f99e4b51457ec22ce02f8c24c548f.gif" alt="t">일에서 콘크리트의 쪼갬인장강도(MPa)로서 재령 및 양생온도를 고려하여 구하되, 식 (1.12-1)을 사용하여 근삿값을 구할 수 있음.
 

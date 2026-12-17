@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{sc} = \\begin{cases} 0.35 : \\text{1종 시멘트 습윤 양생} \\\\ 0.15 : \\text{1종 시멘트 증기 양생} \\\\ 0.25 : \\text{3종 시멘트 습윤 양생} \\\\ 0.12 : \\text{3종 시멘트 증기 양생} \\\\ 0.40 : \\text{2종 시멘트} \\end{cases}"
+}
