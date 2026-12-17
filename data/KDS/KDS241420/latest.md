@@ -582,67 +582,67 @@ $`f_{ck}`$  = 콘크리트의 설계기준압축강도(MPa)
 
 $`f_{ct}`$  = 경량 콘크리트의 평균쪼갬인장강도(MPa)
 
-<img src="../../assets/eedd9817839224951be5609f809d8b6c67aacc7cb84873c5e83ada34f75a0427.gif" alt="KCSC image"> = 평형변형률 상태의 압축철근의 응력(MPa)
+$`f_{sb}'`$ = 평형변형률 상태의 압축철근의 응력(MPa)
 
-<img src="../../assets/9ed95aeab07b268225aea35dbae75a26b044db0c125458d97ddf4e93fd00fc29.gif" alt="KCSC image">  = 철근의 항복강도(MPa)
+$`f_u`$  = 철근의 항복강도(MPa)
 
-<img src="../../assets/bc6c19deac546697c45081c658fea2602115052ceb7c3f5ce7afd72db8c5c512.gif" alt="KCSC image">  = 종방향 비틀림 철근의 항복강도(MPa)
+$`f_{ui}`$  = 종방향 비틀림 철근의 항복강도(MPa)
 
-<img src="../../assets/c09cbf199d4e5e9c227816b02b6dfc80ed8380df64ced3e2417ee79a3e776937.gif" alt="KCSC image"> = 폐합된 횡비틀림 철근의 항복강도(MPa)
+$`f_{uv}`$ = 폐합된 횡비틀림 철근의 항복강도(MPa)
 
-<img src="../../assets/226f35990703b1d267a23f299895c424fa00bbb282b0f637ce5faffc5c3e480c.gif" alt="KCSC image">   = 단면의 도심에 대한 콘크리트 총단면의 단면 2차모멘트
+$`I_a`$   = 단면의 도심에 대한 콘크리트 총단면의 단면 2차모멘트
 
-<img src="../../assets/4998bdfb5c2e5f58ca804349d6be65e1e1a6345e6a8e53c0b027a1c307ee9919.gif" alt="KCSC image">  = 단면의 도심에 대한 철근의 단면 2차모멘트
+$`I_{se}`$  = 단면의 도심에 대한 철근의 단면 2차모멘트
 
-<img src="../../assets/6e54fe7dc1faf9af29ed3af94199fa3a1d9c67866a7dd956c6f664401e80864d.gif" alt="KCSC image">   = 유효길이계수
+$`k`$   = 유효길이계수
 
-<img src="../../assets/d1c5a81dd03305beb085dd3595cdc39f4da5fb06cb2493ea2b026c9c1aa7dc0a.gif" alt="KCSC image">   = 지지부 내면 사이의 순지간
+$`i_n`$   = 지지부 내면 사이의 순지간
 
 $`l_u`$   = 압축부재의 비지지장
 
-<img src="../../assets/d078e0182c011cb8c8d75f9facc1afa87a8715c1d6f73986ba213e2905852ba3.gif" alt="KCSC image"> = 단면의 공칭휨강도
+$`M_n`$ = 단면의 공칭휨강도
 
-<img src="../../assets/1a427154f6041e4884449920b0c4d00d4cea1d5567e48ecacb67680cdc151829.gif" alt="KCSC image"> = 소요 휨강도
+$`M_u`$ = 소요 휨강도
 
-<img src="../../assets/f1b1da171bea7bc6703b13378412085d011e1ebfde967d354d615877bac63f0f.gif" alt="KCSC image"> = 2축휨을 받는 경우의 단면의 <img src="../../assets/4168a6644bf25dd192c97b271dbad3f0a2f9c451de519b3e6aa6060a361a00e8.gif" alt="KCSC image">방향으로의 계수휨강도
+$`M_{ux}, M_{uy}`$ = 2축휨을 받는 경우의 단면의 $`x, y`$방향으로의 계수휨강도
 
-<img src="../../assets/24ddb8f3af0ece5cdefd91943a6654bb9ba7c1362909e4ed06b0e3db859d0d8a.gif" alt="KCSC image"> = 2축휨을 받는 경우의 단면의<img src="../../assets/4168a6644bf25dd192c97b271dbad3f0a2f9c451de519b3e6aa6060a361a00e8.gif" alt="KCSC image">방향으로의 공칭휨강도
+$`M_{nx}, M_{ny}`$ = 2축휨을 받는 경우의 단면의$`x, y`$방향으로의 공칭휨강도
 
-<img src="../../assets/010d7fa30ebb4224b2de1a55b451fa24c249a557c6c9f29a506890dfbc7b1605.gif" alt="KCSC image">  = 압축부재 끝단의 계수 모멘트,<img src="../../assets/75d94ab9c60f6709089eee40c472cd2d752c75a8cc2c4810ff7d2406ef349922.gif" alt="KCSC image">는 기둥의 상·하부 단모멘트 중 큰 값
+$`M_{1}, M_{2}`$  = 압축부재 끝단의 계수 모멘트,$`M_{2}`$는 기둥의 상·하부 단모멘트 중 큰 값
 
-<img src="../../assets/a421d3208f063e04573754f9a2fde49fb40d1d579209091e7701fc0eec4b72ee.gif" alt="KCSC image">  = 부재곡률의 영향을 고려한 확대모멘트
+$`M_{c}`$  = 부재곡률의 영향을 고려한 확대모멘트
 
-<img src="../../assets/2c6cd976dbfc8213dfe72237f900451ad9c856734110338b7afd3f46472ddcc0.gif" alt="KCSC image">  = 임계하중
+$`P_{c}`$  = 임계하중
 
-<img src="../../assets/53dc494dcf422b54b7f897b603b43cbab3bb2eebad7f78b63305e91e34813ec8.gif" alt="KCSC image"> = 2축휨을 받는 경우의 공칭 축하중강도
+$`P_{nxy}`$ = 2축휨을 받는 경우의 공칭 축하중강도
 
-<img src="../../assets/640ef58cce074def9ddf177fcd75f9e38dbd49065ea0122f2538526510e6a1d7.gif" alt="KCSC image"> = 휨이 x축 방향으로만 고려되는 경우의 <img src="../../assets/61d53330f0c84343bfebd314de33675b50d0452327b919472ee959e6fd278bf8.gif" alt="KCSC image">에 부합하는 단면의 공칭축하중강도
+$`P_{nx}`$ = 휨이 x축 방향으로만 고려되는 경우의 $`M_{nx}`$에 부합하는 단면의 공칭축하중강도
 
-<img src="../../assets/6e1a5bbdc6ee186bfda64d24a6100524d4b227587c72bec6887e74ba4c7f5535.gif" alt="KCSC image">
+$`(M_{nx} = P_{nx}e_{y}, e_{x} = 0)`$
 
-<img src="../../assets/849ad87b513db1f7207be8205ca1a7c880f213e65abd9e93d0d0142c1be284c3.gif" alt="KCSC image"> = 휨이 y축 방향으로만 고려되는 경우의 <img src="../../assets/eb8d0ad259278f4fb6cee7f1c0857fe55ef549022c416ee1f83a8f1be853505a.gif" alt="KCSC image">에 부합하는 단면의 공칭 축하중강도<img src="../../assets/7ed068d569aa5c75b0e12314f74b928388efbde6a2de31cad722994819a5623c.gif" alt="KCSC image">
+$`P_{ny}`$ = 휨이 y축 방향으로만 고려되는 경우의 $`M_{ny}`$에 부합하는 단면의 공칭 축하중강도$`(M_{ny} = P_{ny}e_{x}, e_{y} = 0)`$
 
-<img src="../../assets/630e3a9a0e49b71ec863b540ca4f4405b0e9c1f6a6bda46f3edf009a01bd95a6.gif" alt="KCSC image">  = 순수 축하중강도 <img src="../../assets/5a4d90f7e0e1b7d86df7112c6ffa2d946602468fc332a9b14d24920afeb1e02f.gif" alt="KCSC image">
+$`P_0`$  = 순수 축하중강도 $`(e_x = e_y = 0)`$
 
-<img src="../../assets/1c8c1b28c8d669238e5dc18ef7d1887f5dfcb7db2ee19f84f4c9b5064e92f6d3.gif" alt="KCSC image">  = 계수축하중
+$`P_u`$  = 계수축하중
 
-<img src="../../assets/c4436dac37e99650f114669f14cc27a68d1da3aeee0ffd3947c56c2aa2d5a4e9.gif" alt="KCSC image">  = 외곽부 폐합 횡방향 비틀림 철근의 중심선의 둘레길이
+$`p_h`$  = 외곽부 폐합 횡방향 비틀림 철근의 중심선의 둘레길이
 
-<img src="../../assets/a0b14309e538a1fd95e51407e3e99112dbe9d67591f7d3a12fdc3b908e3bea0b.gif" alt="KCSC image">  = 전단면의 둘레 길이
+$`p_{cp}`$  = 전단면의 둘레 길이
 
-<img src="../../assets/656bc0ed6f2c01f1c98138690006b0a4b66674479d4b865b235ba8f2cc0ffba1.gif" alt="KCSC image">   = 회전반경
+$`\gamma`$   = 회전반경
 
-<img src="../../assets/0297211ca93d728d0bd85d1b5d25dea04def4176a50251a92397eaaac470f16e.gif" alt="KCSC image">   = 부재 축방향으로의 전단철근의 간격
+$`g`$   = 부재 축방향으로의 전단철근의 간격
 
-<img src="../../assets/8730ba48aa38bf8306d0e27a0414e90651956b5a1295e1fe5819c0e95a27eb6f.gif" alt="KCSC image"> = 비틀림 균열모멘트
+$`T_{cr}`$ = 비틀림 균열모멘트
 
-<img src="../../assets/8af0f3a4cbd850bada0c7bf7ca32bdcaac62edb824f6582b56e679737c6f5560.gif" alt="KCSC image">  = 계수 비틀림모멘트
+$`T_u`$  = 계수 비틀림모멘트
 
-<img src="../../assets/331cb17219e8fbae675df3c41cf3a3ee92cb82b73ecb3fdca11458775545d6e8.gif" alt="KCSC image">  = 단면의 공칭전단력
+$`V_n`$  = 단면의 공칭전단력
 
-<img src="../../assets/c36d14ff9e0f223161734bfc58a56cb85beb8564f421a617e6632f72edb8a9e0.gif" alt="KCSC image"> = 공칭 수평전단강도
+$`V_{nh}`$ = 공칭 수평전단강도
 
-<img src="../../assets/3c7d703d55ddb69bd8d8a4ca6d6eaec25ca6bdd0d516f7588dcaa8b81dd12175.gif" alt="KCSC image">  = 소요전단력
+$`V_u`$  = 소요전단력
 
 <img src="../../assets/fca2f76076a1dcfaec3f4ef77b0646125372167315013479c57bc7bc9e750cbb.gif" alt="KCSC image">    = 경사스터럽과 부재축선 사이의 각
 
@@ -662,7 +662,7 @@ $`l_u`$   = 압축부재의 비지지장
 
 전체 계수축하중에 대한 최대 계수지속축하중의 비
 
-<img src="../../assets/6b29451a57e47a686732a08f05dcdf3522c83ea078007ce42e1f52d506799d5e.gif" alt="KCSC image">  = 일차탄성 골조해석으로 구한 <img src="../../assets/3c7d703d55ddb69bd8d8a4ca6d6eaec25ca6bdd0d516f7588dcaa8b81dd12175.gif" alt="KCSC image">로 인해 발생한 해당 층의 상·하부 사이의 상대횡변위
+<img src="../../assets/6b29451a57e47a686732a08f05dcdf3522c83ea078007ce42e1f52d506799d5e.gif" alt="KCSC image">  = 일차탄성 골조해석으로 구한 $`V_u`$로 인해 발생한 해당 층의 상·하부 사이의 상대횡변위
 
 $`\delta_{ns}`$  = 횡방향 변위가 방지된 골조구조에서 압축부재의 양단사이의 부재곡률의 영향을 반영한 모멘트 확대계수
 
@@ -754,7 +754,7 @@ $$
 
 사. 수평전단력에 저항하는 전단연결재를 4.4.4(2)②바에 만족되도록 설계할 때, 부재축을 따라 전단연결재의 간격과 단면적은 부재 내의 전단력 분포를 반영하여 결정하여야 한다.
 
-아. 상호 연결된 요소사이에 접촉면을 가로질러 인장력이 존재할 경우에, 최소의 전단연결재가 KDS 14 20 22(4.6)에 따라 배치된 경우에만 접촉에 의한 전단전달을 허용해야 한다. 접촉면을 통과하는 철근 중 KDS 14 20 22(4.6)에 규정된 최소량을 초과하는 철근량의 매 %당 전단강도<img src="../../assets/c36d14ff9e0f223161734bfc58a56cb85beb8564f421a617e6632f72edb8a9e0.gif" alt="KCSC image">를 <img src="../../assets/3ad6d00ad774a6cb99f766622fb0669bdff0f5f54df4497a7729b08125f3778f.gif" alt="KCSC image">씩 증가시켜도 좋다.
+아. 상호 연결된 요소사이에 접촉면을 가로질러 인장력이 존재할 경우에, 최소의 전단연결재가 KDS 14 20 22(4.6)에 따라 배치된 경우에만 접촉에 의한 전단전달을 허용해야 한다. 접촉면을 통과하는 철근 중 KDS 14 20 22(4.6)에 규정된 최소량을 초과하는 철근량의 매 %당 전단강도$`V_{nh}`$를 <img src="../../assets/3ad6d00ad774a6cb99f766622fb0669bdff0f5f54df4497a7729b08125f3778f.gif" alt="KCSC image">씩 증가시켜도 좋다.
 
 ③ 수평전단에 대한 연결재
 
@@ -774,7 +774,7 @@ $$
 V_c = \left( 0\cdot 178 \sqrt{f_{ck}} + 32\cdot 4 \frac{\rho V_u d}{M_u} \right) b d \tag{4.4-3}
 $$
 
-② 그러나 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/06c1d49a81e8d22dd2a48b58ea27430c3c4dfca83da1aea01c991770c1361f91.gif" alt="KCSC image">를 초과할 수 없다. 다만, 단일 사각형 암거에 대해서만은 벽체와 일체로 된 슬래브의 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/4f0962be0b743c2543e8e1ce602bf692dea02a8438541887a11c0a7253789620.gif" alt="KCSC image">보다 작게 취할 필요는 없으며, 또 단순지지된 슬래브의 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/f4e4805dec30ba98fe443593878bc2fd7f0719b335c776f43cec5d3958b954ca.gif" alt="KCSC image">보다 작게 취할 필요는 없다. <img src="../../assets/1a427154f6041e4884449920b0c4d00d4cea1d5567e48ecacb67680cdc151829.gif" alt="KCSC image">와 <img src="../../assets/3c7d703d55ddb69bd8d8a4ca6d6eaec25ca6bdd0d516f7588dcaa8b81dd12175.gif" alt="KCSC image">는 고려되는 단면에서 동시에 발생하는 계수단면력으로서<img src="../../assets/d564332253954a1f1f2f667f8aebddf120f5f81c3d0fb61f1f9c4359d58ee25f.gif" alt="KCSC image">의 값은 1.0보다 크게 취하여서는 안 된다.
+② 그러나 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/06c1d49a81e8d22dd2a48b58ea27430c3c4dfca83da1aea01c991770c1361f91.gif" alt="KCSC image">를 초과할 수 없다. 다만, 단일 사각형 암거에 대해서만은 벽체와 일체로 된 슬래브의 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/4f0962be0b743c2543e8e1ce602bf692dea02a8438541887a11c0a7253789620.gif" alt="KCSC image">보다 작게 취할 필요는 없으며, 또 단순지지된 슬래브의 <img src="../../assets/dd29aee5f8f154f5354a163670bd8512b5676c605f0d90c0a4695afb7741b656.gif" alt="KCSC image">는 <img src="../../assets/f4e4805dec30ba98fe443593878bc2fd7f0719b335c776f43cec5d3958b954ca.gif" alt="KCSC image">보다 작게 취할 필요는 없다. $`M_u`$와 $`V_u`$는 고려되는 단면에서 동시에 발생하는 계수단면력으로서<img src="../../assets/d564332253954a1f1f2f667f8aebddf120f5f81c3d0fb61f1f9c4359d58ee25f.gif" alt="KCSC image">의 값은 1.0보다 크게 취하여서는 안 된다.
 
 (5) 브래킷 및 내민받침의 전단 설계는 KDS 14 20 22(4.8)에 따른다.
 
