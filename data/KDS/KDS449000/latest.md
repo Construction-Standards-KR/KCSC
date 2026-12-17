@@ -826,7 +826,7 @@ $$
 
 <img src="../../assets/b72ff5d71bc3413c5663b1a2c2280af44e9579c02c249f996c7109b0356dce74.gif" alt="rmv  _{A}"> : 날개벽에서의 단위폭당 전단력(kN/m)
 
-<img src="../../assets/e76a483cb060190e60118433830206f52e7b150018bacb55e7a1883e495b360a.gif" alt="alpha ">  : 암거본체와 연결부의 강성영향에 의한 증가계수 <img src="../../assets/e76a483cb060190e60118433830206f52e7b150018bacb55e7a1883e495b360a.gif" alt="alpha ">=1.2
+$`\alpha`$  : 암거본체와 연결부의 강성영향에 의한 증가계수 $`\alpha`$=1.2
 
 <img src="../../assets/956dc57e54ee4034cb389a22a99f855fabda76129a86523911b70b8a06194399.gif" alt="rmK  _{o}"> : 1-sin∅=1-sin30°=0.5
 
