@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{d_s \\times UC_B}{d_A \\times UC_A} = \\frac{(ASG_A - SG_W)^{2/3}}{(SG_B - SG_W)^{2/3}}"
+}

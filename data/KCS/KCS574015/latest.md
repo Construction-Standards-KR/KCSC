@@ -754,7 +754,7 @@ KS F 4930 규격 또는 동등 이상의 것을 사용하여야 하며, 규정�
 
 ④ 방수를 하지 않는 부분에 재료가 흐트러지거나 분사되는 것을 방지할 수 있도록 PE필름 및 마스킹 테이프로 보양한다.
 
-<img src="../../assets/456853ca5e5df81883a73b48c078e3811ad9dac2b6d8bb948e877cd24e45e01f.gif" alt="KCSC image">⑵ 철부표면
+$`2\frac{1}{2}`$⑵ 철부표면
 
 철부표면은 스웨덴규격협회의 탈청처리기준 SIS 055900 Sa    또는 이와 동등한 기준으로 표면건조가 25~75$`\mu`$가 되도록 연마제 세정작업을 실시하고 고압공기로 먼지나 기타 잔여물을 제거한다.
 
@@ -1238,7 +1238,7 @@ KS F 2451에 준하는 모르터 시험체를 사용하고, 형성 후 48시간 
 
 염소이온 침투 저항성 시험방법은 먼저 지름 10mm, 두께 50mm의 콘크리트 바탕체에 방수·방식제를 도포하고 소정의 기간 동안 양생시킨 후 실험을 실시하는 동안 전해질 용액이 새지 않도록 에폭시를 옆면에 도포한다. 시험편을 시험셀에 장착한 후 전원은 60V의 직류를 ±0.1V 정도로 안정적으로 공급하며, 전류의 측정은 기지(旣知)의 저항체를 회로에 연결하여 전압을 측정함으로써 얻을 수 있다. 확산셀에 들어가는 전해질 용액은 적용된 전압셀 (－) 전극에 3.0%의 NaCl 용액을 채우고 (+) 전극에는 0.3N의 NaOH 용액을 채운다. 시험 중 30분마다 저항에 걸리는 전압을 6시간까지 측정하여 기록을 하는데, 이때 전압은 0.1mV까지 측정이 가능해야 하고 측정한 전압값은 다음 식에 의하여 전류값으로 환산한다(KS F 2711 준용).
 
-<img src="../../assets/fb07be6986e94528ab368baa62b639169669c8a2eb3451879957e74c04c2e0b6.gif" alt="KCSC image">1.0
+$`I= V/R= V/`$1.0
 
 여기서, $`I`$  : 전류(amperes, A)
 
@@ -1248,11 +1248,11 @@ $`R`$ : 저항(ohms, Ω)
 
 측정은 30분 간격으로 6시간 동안 저항 양단에 걸리는 전압을 측정하고 이를 전류로 환산한 후 다음 식을 이용하여 회로를 통과한 총전하량을 산정한다.
 
-<img src="../../assets/e56185502f7a27c80d97eece039d77f0dd8369b0b2748e0a625c24a2f4d56955.gif" alt="KCSC image">900×(I0+2I30+2I60+……+2I330+I360)
+$`Q=`$900×(I0+2I30+2I60+……+2I330+I360)
 
 여기서, $`Q`$ : 회로를 통과한 전하량(coulombs)
 
-<img src="../../assets/2b1b8f3ad009ff775978131bfe62143ff6a1da7f7b028a9aa7ce6d24e301f8e7.gif" alt="KCSC image"> : 실험시작 후 $`n`$분이 경과하였을 때의 전류(amperes)
+In : 실험시작 후 $`n`$분이 경과하였을 때의 전류(amperes)
 
 라. 부착력 시험
 
@@ -1276,7 +1276,7 @@ b. 어태치먼트 부착
 
 <table><tbody><tr> <td> <img src="../../assets/f2dbc693bde291c0b3e633a870e588d16ef6129155152ea82d44e7f4a29a635a.gif" alt="KCSC image"> </td> <td> <img src="../../assets/a255d41f60b40423eb4d43d048ab267cf250f89e1e9305465a0dc1665ca1a04d.gif" alt="KCSC image"> </td></tr><tr> <td> (a) 시험편과 상부 인장지그 결합도 </td> <td> (b) 시험편과 하부 인장지그 결합도 </td></tr></tbody></table>
 
-<img src="../../assets/e0abd1a9e50fdef7459590c6d3347d87d8b8832b3c6c59ad64b75f53db8c67e4.gif" alt="KCSC image">
+ㄱ    ㄴ    ㄷ
 
 <table><tbody><tr> <td> <img src="../../assets/7b17b34c10ccb54ca76461f460f1baf58b790cf8d3664604348b8b5236d655aa.gif" alt="KCSC image"> </td> <td> <img src="../../assets/5259a35341f639b1c85368cae2194ade10413786426c62514311da3b09b354fa.gif" alt="KCSC image">  </td></tr><tr> <td> <img src="../../assets/5281f34b4b15b41248229953b4ab5a63cdf414196a9cc0d422591836f9ee701f.gif" alt="KCSC image">     </td> <td> <img src="../../assets/6fd8f067a8145a087d1a7614b8cdb2bec431f73db15f5e89738842840f5bb332.png" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/6133b035056bf35d9a52277a26618d08428a17f16ef6faad393a9809a3cda6ef.gif" alt="KCSC image"> </td> <td>  <table><caption>(단위:mm)</caption><tbody><tr> <td> 부위 </td> <td> 치수 </td> <td> 부위 </td> <td> 치수 </td></tr><tr> <td> a </td> <td> 17 </td> <td> f </td> <td> 18 </td></tr><tr> <td> b </td> <td> 10 </td> <td> g </td> <td> 75 </td></tr><tr> <td> c </td> <td> 45 </td> <td> h </td> <td> 58 </td></tr><tr> <td> d </td> <td> 5 </td> <td> i </td> <td> 92 </td></tr><tr> <td> e </td> <td> 10 </td> <td> j </td> <td> 100 </td></tr></tbody></table> </td></tr><tr> <td colspan="2"> (c) 상·하부 인장지그 상세 제원 </td></tr></tbody></table>
 
