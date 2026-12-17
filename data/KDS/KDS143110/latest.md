@@ -52,11 +52,11 @@ captured_blocks_sha256: "428e87e5d5ca14d0b36d21020b6fa37df9398af499a12e5ae9a33e1
 
 (2) 교량 강구조의 경우, 아이바, 봉강, 케이블, 판을 제외한 모든 인장부재의 세장비는 다음을 만족해야 한다.
 
-①  교번응력을 받는 주부재           <img src="../../assets/03b39e7a514eb1f073a8463cab512a06dfbd212ddb8979d2ed32d3a575f6f7c4.gif" alt="KCSC image">
+①  교번응력을 받는 주부재           $`L/r \le 140`$
 
-②  교번응력을 받지 않는 주부        <img src="../../assets/1c20200a8450663adde8f4fbce86268e86821c5b99db22cef1dd4ac036f0a17e.gif" alt="KCSC image">
+②  교번응력을 받지 않는 주부        $`L/r \le 200`$
 
-③  2차 부재                         <img src="../../assets/09e1f810326da5c6203204472da821df856a13073ec5aab4caebd00c2e33bf1a.gif" alt="KCSC image">
+③  2차 부재                         $`L/r \le 240`$
 
 #### 4.1.2 단면적의 산정
 
@@ -66,7 +66,7 @@ captured_blocks_sha256: "428e87e5d5ca14d0b36d21020b6fa37df9398af499a12e5ae9a33e1
 
 ##### 4.1.2.2 순단면적
 
-(1) 부재의 순단면적 $`A_n`$은 각 요소의 두께와 순폭을 곱한 값들의 합이며 식 (4.1-1) 또는 식 (4.1-2)로 계산한다. 인장과 전단을 받는 부재의 순단면적을 산정하는 경우 볼트구멍의 폭은 KDS 14 31 25 표 4.1-1의 구멍 공칭치수로 한다. 대각선 또는 지그재그선의 한 부분을 지나는 연속된 구멍의 경우, 순폭은 전체 폭에서 일련의 모든 구멍의 직경 또는 슬롯 치수의 합을 빼고 각 게이지에 대한  <img src="../../assets/865d8df4be63bcf880c219aabb0b659c28dc7f32441f9175526839cdc1457cac.gif" alt="KCSC image">를 더한 값으로 구한다. 순단면적 $`A_n`$은 최소 순단면적을 갖는 파단선으로부터 구한다.
+(1) 부재의 순단면적 $`A_n`$은 각 요소의 두께와 순폭을 곱한 값들의 합이며 식 (4.1-1) 또는 식 (4.1-2)로 계산한다. 인장과 전단을 받는 부재의 순단면적을 산정하는 경우 볼트구멍의 폭은 KDS 14 31 25 표 4.1-1의 구멍 공칭치수로 한다. 대각선 또는 지그재그선의 한 부분을 지나는 연속된 구멍의 경우, 순폭은 전체 폭에서 일련의 모든 구멍의 직경 또는 슬롯 치수의 합을 빼고 각 게이지에 대한  $`s^2/4g`$를 더한 값으로 구한다. 순단면적 $`A_n`$은 최소 순단면적을 갖는 파단선으로부터 구한다.
 
 ① 정렬배치인 경우
 
@@ -132,7 +132,7 @@ $$
 P_n = F_y A_g \tag{4.1-4}
 $$
 
-<img src="../../assets/4a988bbe9352493b04b794dca89eef80c2d1a9c4629c8be208cb832d7ad7b34c.gif" alt="KCSC image">
+$`\phi_t = 0.90`$
 
 여기서, $`A_g`$ : 부재의 총단면적(mm2)
 
@@ -148,7 +148,7 @@ $$
 P_n = F_u A_e \tag{4.1-5}
 $$
 
-<img src="../../assets/16927ce000a38ff314767ba6ce8567310cd8f3dc82a513fde6594cdf1d6f4a7e.gif" alt="KCSC image">
+$`\phi_t = 0.75`$
 
 여기서, $`A_e`$ : 유효 순단면적(mm2)
 
@@ -190,9 +190,9 @@ $$
 P_n = 2tb_{eff}F_u \tag{4.1-6}
 $$
 
-<img src="../../assets/16927ce000a38ff314767ba6ce8567310cd8f3dc82a513fde6594cdf1d6f4a7e.gif" alt="KCSC image">
+$`\phi_t = 0.75`$
 
-여기서, <img src="../../assets/f92253dc3be3a9b49edcd3a1d670b6ed3e70118de124948e6b777a091cbe2097.gif" alt="KCSC image"> : 유효연단거리 (= 2<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">+16)(mm)
+여기서, $`b_{eff}`$ : 유효연단거리 (= 2<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">+16)(mm)
 
 다만, 볼트구멍 연단으로부터 작용하는 힘의 직각방향으로 측정한 부재의 연단까지 거리보다 크지 않아야 한다.
 
@@ -208,9 +208,9 @@ $$
 P_n = 0.6F_u A_{sf} \tag{4.1-7}
 $$
 
-<img src="../../assets/16927ce000a38ff314767ba6ce8567310cd8f3dc82a513fde6594cdf1d6f4a7e.gif" alt="KCSC image">
+$`\phi_t = 0.75`$
 
-여기서, <img src="../../assets/98e799504ef084ce439888f56527b8f6703c7f7a9560fbb4f7a5446152a0e61e.gif" alt="KCSC image">(mm2)
+여기서, $`A_{sf} = 2t(a + d/2)`$(mm2)
 
 $`a`$ : 핀구멍의 연단으로부터 힘의 방향과 평행하게 측정한 부재의 연단까지의 최단거리(mm)
 
@@ -234,7 +234,7 @@ $`d`$ : 핀직경(mm)
 
 ②  핀이 전하중상태에서 피접합재들 간의 상대변위를 발생시킬 경우, 핀구멍의 직경은 핀직경보다 1 mm를 초과하여 크면 안 된다.
 
-③  핀구멍이 있는 플레이트의 폭은 <img src="../../assets/c17d0b1cf91d1f75ec915a7c0b7fea4e98aeb8e5589cefc363499ff55bd79b99.gif" alt="KCSC image"> 이상이어야 하며, 핀 구멍의 베어링 끝을 넘어 부재축에 평행한 핀구멍의 최소 연단거리 $`a`$는  <img src="../../assets/187b5193c36a16860ba59c22f3e99b6df31c360cc98dce7f6bbd0302935ea6ff.gif" alt="KCSC image">이상이어야 한다.
+③  핀구멍이 있는 플레이트의 폭은 $`2b_{eff} + d`$ 이상이어야 하며, 핀 구멍의 베어링 끝을 넘어 부재축에 평행한 핀구멍의 최소 연단거리 $`a`$는  $`1.33 b_{eff}`$이상이어야 한다.
 
 ④  핀 구멍 너머의 모서리는 부재의 축에 대해 45°로 절단할 수 있다. 단, 절단부에 수직인 평면에서 핀 구멍 너머의 순단면적은 부재 축에 평행한 핀 구멍 너머에 필요한 것 이상이어야 한다.
 
@@ -246,7 +246,7 @@ $`d`$ : 핀직경(mm)
 
 ③  핀구멍의 중심은 모재판의 종축선 상에 위치해야 한다. 핀구멍의 직경은 핀의 직경보다 0.8 mm 이상 커서는 안 된다.
 
-④  최소항복강도가 460 <img src="../../assets/b70d5f1fb29bbea94c6d90827579f280dc787366dec77b29e0773e6086525833.gif" alt="KCSC image"> 보다 큰 강재의 경우 구멍의 직경은 모재판과 핀 보강판의 두께를 합한 값의 5배를 초과해서는 안 된다.
+④  최소항복강도가 460 MPa 보다 큰 강재의 경우 구멍의 직경은 모재판과 핀 보강판의 두께를 합한 값의 5배를 초과해서는 안 된다.
 
 ⑤  모재판과 핀 보강판의 두께의 합은 구멍 끝에서 모재 판 또는 보강판의 연단까지의 거리에서 순폭의 12% 이상이어야 한다. 모재판의 두께는 핀구멍이 없는 단면의 폭의 12% 이상이어야 한다.
 
@@ -266,7 +266,7 @@ $`d`$ : 핀직경(mm)
 
 ③  핀 직경은 아이바 몸체폭의 7/8배 이상이어야하고, 핀 구멍의 직경은 핀 직경보다 1 mm를 초과하여 크면 안 된다.
 
-④  $`F_x`$가 460<img src="../../assets/b70d5f1fb29bbea94c6d90827579f280dc787366dec77b29e0773e6086525833.gif" alt="KCSC image">를 초과하는 강재의 구멍직경은 플레이트 두께의 5배를 초과할 수 없고 아이바 몸체의 폭은 그에 따라 감소시켜야 한다.
+④  $`F_x`$가 460MPa를 초과하는 강재의 구멍직경은 플레이트 두께의 5배를 초과할 수 없고 아이바 몸체의 폭은 그에 따라 감소시켜야 한다.
 
 ⑤  핀 플레이트와 필러 플레이트를 밀착접촉으로 조임하기 위해 외부 너트를 사용하는 경우에만 13 mm 미만의 플레이트 두께가 허용된다.
 
@@ -300,7 +300,7 @@ $`d`$ : 핀직경(mm)
 
 #### 4.2.1 일반규정
 
-(1) 설계압축강도 $`\phi_c P_n`$은 다음과 같이 산정한다. 공칭압축강도 $`P_n`$은 적용하는 휨좌굴, 비틀림좌굴, 휨-비틀림좌굴의 한계상태 중 작은 값으로 한다. 강도저항계수는 <img src="../../assets/90e615db2221865885a418bc6d8a4d24dbbd4d55b548f87b74239b5caf8028d3.gif" alt="KCSC image">을 적용한다. 표 4.2-1은 압축부재 단면의 형상과 세장판 유무에 따라 적용하는 절과 그 한계상태를 나타낸다.
+(1) 설계압축강도 $`\phi_c P_n`$은 다음과 같이 산정한다. 공칭압축강도 $`P_n`$은 적용하는 휨좌굴, 비틀림좌굴, 휨-비틀림좌굴의 한계상태 중 작은 값으로 한다. 강도저항계수는 $`\phi_c = 0.90`$을 적용한다. 표 4.2-1은 압축부재 단면의 형상과 세장판 유무에 따라 적용하는 절과 그 한계상태를 나타낸다.
 
 <table><caption>표 4.2-1 압축부재에 적용하는 절과 한계상태</caption><tbody><tr> <td rowspan="2"> 단면 </td> <td colspan="2"> 세장판이 없는 경우 (비세장판 단면) </td> <td colspan="2"> 세장판이 있는 경우 (세장판 단면) </td></tr><tr> <td> 절 </td> <td> 한계상태 </td> <td> 절 </td> <td> 한계상태 </td></tr><tr> <td> <code>I</code> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/15b7ebb7b71096a708d6bc37777311d0b691c52dada78c3220e55bef332df48d.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/c4590a9607ee1d41e738de9ddce760fa94de967ef6089743be23a94d8d1f257c.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 </td></tr><tr> <td> <img src="../../assets/e37c721c205a3acc90c4eb20cd7346429e5a25f4bd466db9c2d3110bdc7116cb.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 </td></tr><tr> <td> <img src="../../assets/81fa7e1da0358993b8c9e379b829cef12d35ca3a18123edbc42673a9a6f6e8ac.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/c46042e5e0f5f4e02e0a4f02b8412a3653f93ddc737342e276feca52b25dae2d.png" alt="KCSC image"> </td> <td> 4.2.3 4.2.4 4.2.6 </td> <td> 휨좌굴 휨비틀림좌굴 </td> <td> 4.2.6 4.2.7 </td> <td> 국부좌굴 휨좌굴 휨비틀림좌굴 </td></tr><tr> <td> <img src="../../assets/35e4eaa9ed94ab4c2080dc3f8a8898511378ca99f9e4cae77c20126fad7efc3c.png" alt="KCSC image"> </td> <td> 4.2.5 </td> <td>   </td> <td> 4.2.5 </td> <td>   </td></tr><tr> <td> <img src="../../assets/5c5c8a820d5b3afd8e82e52f5a731bb85a6bbc15f31229d0f33bce4a2b27101d.png" alt="KCSC image"> </td> <td> 4.2.3 </td> <td> 휨좌굴 </td> <td> 해당없음 </td> <td> 해당없음 </td></tr><tr> <td> ㄱ형강을 제외한 비대칭 단면 </td> <td> 4.2.4 </td> <td> 휨비틀림좌굴 </td> <td> 4.2.7 </td> <td> 국부좌굴 휨비틀림좌굴 </td></tr></tbody></table>
 
@@ -5634,7 +5634,7 @@ $$
 M_u + \frac{1}{3} f_l S_{xt} \le \phi_f M_{nt} \tag{A.1.2-1}
 $$
 
-여기서, <img src="../../assets/22afad9da4e9e3073fb90a64ab28edd15707fea62fc28d4fda771ca4f78ec057.gif" alt="KCSC image"> : A.4의 규정으로 구한 인장플랜지 항복기준 공칭휨저항강도 (N·mm)
+여기서, $`M_{lt}`$ : A.4의 규정으로 구한 인장플랜지 항복기준 공칭휨저항강도 (N·mm)
 
 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : B.2의 규정으로 구한 인장플랜지 항복기준 항복모멘트 (N·mm)
 
