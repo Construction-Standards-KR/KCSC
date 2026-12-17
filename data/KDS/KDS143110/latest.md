@@ -524,7 +524,7 @@ $`L_c`$ : 단축에 대해 좌굴에 대한 부재의 유효길이(mm)
 
 <img src="../../assets/b26f86c50e171f9572306bc869f330aa03d47af1fe22eaeb594d195e559558ba.gif" alt="KCSC image"> : 접합된 다리에 평행한 기하학적 축에 대한 단면2차반경(mm)
 
-<img src="../../assets/e021b53692ef304357a486ef4fd0d846ffe12f1f82508d4f02f2f19abd00b5fb.gif" alt="KCSC image"> : 약축에 대한 단면2차반경(mm)
+$`r_z`$ : 약축에 대한 단면2차반경(mm)
 
 #### 4.2.6 조립 압축재
 
@@ -1422,7 +1422,7 @@ $$
 
 <img src="../../assets/761584c00d6181d797dcc802c41caf373f7b2e07be60ef81dbb4194229f339e8.gif" alt="KCSC image"> : 약축에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/e021b53692ef304357a486ef4fd0d846ffe12f1f82508d4f02f2f19abd00b5fb.gif" alt="KCSC image"> : 약축에 대한 단면2차반경(mm)
+$`r_z`$ : 약축에 대한 단면2차반경(mm)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : ㄱ형강다리의 두께
 

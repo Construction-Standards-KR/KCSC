@@ -6686,7 +6686,7 @@ $$
 M_{cr} = S_{f} F_{cr} \tag{4.13-2}
 $$
 
-여기서, <img src="../../assets/64cc3c555fd6eb527914ff1b5c9c3f89e02f76c18af52df922a92a0faeef5e1a.gif" alt="KCSC image"> : <img src="../../assets/2cf4aeaebc6395a56cbb5afcf35f63802ddea93eb2080bd3338db0d1bd1f7f8f.gif" alt="KCSC image">-전체좌굴모멘트(횡비틀림), <img src="../../assets/795f8ca3ec995239cc1fbd147ffb011feffb6192035aecf92b4d3cc28db2ff6a.gif" alt="KCSC image">-국부좌굴모멘트, 또는 <img src="../../assets/0c986eaff8e34e792b55f4f7d08c305b9354324d380ca070214f76df87ae0b26.gif" alt="KCSC image">-휨 축에 대한 탄성단면형상변형좌굴모멘트
+여기서, $`N_0`$ : <img src="../../assets/2cf4aeaebc6395a56cbb5afcf35f63802ddea93eb2080bd3338db0d1bd1f7f8f.gif" alt="KCSC image">-전체좌굴모멘트(횡비틀림), <img src="../../assets/795f8ca3ec995239cc1fbd147ffb011feffb6192035aecf92b4d3cc28db2ff6a.gif" alt="KCSC image">-국부좌굴모멘트, 또는 <img src="../../assets/0c986eaff8e34e792b55f4f7d08c305b9354324d380ca070214f76df87ae0b26.gif" alt="KCSC image">-휨 축에 대한 탄성단면형상변형좌굴모멘트
 
 <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : <img src="../../assets/d09fc52291b579cb458be25296cd7491cb6c4a109d494b8914da14b5a3716072.gif" alt="KCSC image">-전체좌굴응력(횡비틀림), <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">-국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">-최외측압축단에 대한 탄성단면형상변형좌굴응력
 
@@ -6770,7 +6770,7 @@ $$
 
 <img src="../../assets/0343012562fe873e0bdcacc6aaed0290959ca14b2177daf271b44729cbe37d8c.gif" alt="KCSC image"> : $`\mathcal{X}`$축에 대한 단면2차반경
 
-<img src="../../assets/1282c72a01513f853c2c73b5ac070b5275f199907d71638fc19da28693cb0504.gif" alt="KCSC image"> : $`\mu`$축에 대한 단면2차반경
+$`r_y`$ : $`\mu`$축에 대한 단면2차반경
 
 <img src="../../assets/f63d8c1f4e6ef5004da16ede7815d913a1f6008b2aa93f931a00479d96e222f6.gif" alt="KCSC image"> : 단면의 비틀림 상수
 
