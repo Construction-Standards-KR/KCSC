@@ -146,7 +146,7 @@ $$
 
 여기서, $`P_u`$ ：계수축하중(N)
 
-<img src="../../assets/335356e499bcdde90eff0090d65f92d052c689ae9dfd96b689925acb78d20f47.gif" alt="KCSC image"> ：조적조의 순단면적(mm2)
+$`A_n`$ ：조적조의 순단면적(mm2)
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image"> ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
@@ -926,7 +926,7 @@ $$
 
 <img src="../../assets/efc371bd0c129587edb920cd061c5d438e8ad5fe71998dc902f03e0a7c5daee7.gif" alt="KCSC image">인 경우, <img src="../../assets/15ffd2c6af441875627976f133386fbd489dd675c0d0a7fbb01675d65c5a7b6f.gif" alt="KCSC image">        (4.3-2)
 
-여기서, <img src="../../assets/335356e499bcdde90eff0090d65f92d052c689ae9dfd96b689925acb78d20f47.gif" alt="KCSC image">：조적조의 순단면적(mm2)
+여기서, $`A_n`$：조적조의 순단면적(mm2)
 
 <img src="../../assets/94ff68e0d1af9fcf8ad6907c97862941785b1bf8d745269467e487b73bb2f6c8.gif" alt="KCSC image">：조적조의 28일 압축강도(MPa)
 

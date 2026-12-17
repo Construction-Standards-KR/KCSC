@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{st} \\ge I_{st1} + (I_{st2} - I_{st1})\\left[\\frac{V_r - V_{c1}}{V_{c2} - V_{c1}}\\right]"
+}
