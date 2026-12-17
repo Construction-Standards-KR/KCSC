@@ -462,7 +462,7 @@ $$
 
 ① 강재 $`\phi_s`$= 0.9
 
-② 콘크리트 <img src="../../assets/1926cfa0d96adc1ca46dfe660bbde27a4a633c3bbbcb70e39fc57fecca93e81c.gif" alt="KCSC image">= 0.65
+② 콘크리트 $`\phi_c`$= 0.65
 
 ③ 철근 <img src="../../assets/9d5e67d131b395fd9e6e891ab8ac2cea7dcb965f2894ee5fa4cbe044229d27b6.gif" alt="KCSC image">= 0.90
 
