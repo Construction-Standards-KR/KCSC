@@ -276,19 +276,19 @@ captured_blocks_sha256: "f7df8fba003ad96b1531f84a11c8d449578a346f3f2e008bc0b2c4b
 
 방풍망 설계에 필요한 최대풍압은 다음의 공식으로 산출한다.
 
-<img src="../../assets/ab563b4573ac8e9393340230ff85808c56e9c7b20a103ebd20544d15759fa7d9.gif" alt="KCSC image">  에서,    (4.3-1)
+$`D = \frac{1}{2} \times \rho \times C \times \alpha \times V^2 \times A`$  에서,    (4.3-1)
 
 여기서, $`D`$ : 풍압력(kg/m²)
 
-<img src="../../assets/f1d7b028c1b8d77f98ede390fa8d900f85c87fcd71a267277e721d8755de3ec8.gif" alt="KCSC image"> : 공기의 밀도(1.25kg·sec²/m³)
+$`a`$ : 공기의 밀도(1.25kg·sec²/m³)
 
-<img src="../../assets/fe337203518d6ca630afc047a8472d02c49c49958eb23ae8ac6087e33cf3c757.gif" alt="KCSC image"> : 저항계수(판상구조물이므로 1.2로 한다)
+$`c`$ : 저항계수(판상구조물이므로 1.2로 한다)
 
-<img src="../../assets/891be67008bc3ced77b342488ef418e5020ee307efe4ee78bdac51496753dc92.gif" alt="KCSC image"> : 방풍망의 차폐율
+$`a`$ : 방풍망의 차폐율
 
-<img src="../../assets/70183571024ab20afbfc6ec483da6b4d6385b58b8dc010f0df53a5800e31a4c6.gif" alt="KCSC image"> : 최대풍속(m/sec)
+$`\bar{v}`$ : 최대풍속(m/sec)
 
-<img src="../../assets/e5eb66e9cbf8d04ac1db98268eb5c1c1aaa21aee9964cf4fa0410c617af316a9.gif" alt="KCSC image"> : 물체의 최대 투영 면적(m²)
+$`A`$ : 물체의 최대 투영 면적(m²)
 
 ② 방풍망기초 설계
 

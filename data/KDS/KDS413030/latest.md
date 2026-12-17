@@ -3880,7 +3880,7 @@ $`a`$ : 중간 파스너 또는 점용접 간격
 
 $`E`$ : 강재의 탄성계수
 
-<img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> :  하중조합에 따른 덧판의 압축응력
+$`f_c`$ :  하중조합에 따른 덧판의 압축응력
 
 ③ 접합부에 속한 가장 좁은 비구속 압축 요소의 평판 폭 <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image">의 3배, 그러나 더 좁은 간격이 위의 ① 또는 ②에서 요구되지 않는 한, <img src="../../assets/2ccd34e5ab08dc676a9ecab6aa81289a45d20c64363300859fbd43d5c1d7020a.gif" alt="KCSC image"> 인 경우 <img src="../../assets/611392bfd38f9c0c0cdc954f4f3aab4fd6e6d53700dfa8ffb731a8e7570d645e.gif" alt="KCSC image">, <img src="../../assets/90fc86f39838af4b051ef68578f98d5e2ace792467cb3630f79596f7142ced0c.gif" alt="KCSC image">인 경우 <img src="../../assets/b08c92b6de00efcb54ff08b37a5d5bb1587a19b9f91fa457c992f16b194644ae.gif" alt="KCSC image"> 보다 작을 필요는 없다.
 

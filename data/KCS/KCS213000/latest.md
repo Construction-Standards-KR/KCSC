@@ -246,7 +246,7 @@ captured_blocks_sha256: "e66eaa146f8e5aea48553b648039286378ae10126a6c60bde12a541
 
 ④ 흙의 전단강도, 암반의 절리 및 강도특성
 
-⑤ 수평지반 반력계수(<img src="../../assets/d7ad098f84ca5c852114f18786ea374e939e4b61985bb0c35559a6fde27e2003.gif" alt="KCSC image">)
+⑤ 수평지반 반력계수($`K_h`$)
 
 ⑥ 지하수위
 

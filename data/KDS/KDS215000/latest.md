@@ -128,31 +128,31 @@ $$
 P = W \cdot H \tag{1.6-1}
 $$
 
-여기서,<img src="../../assets/cc73f7b914be8232bfb3a6474fed9915497776ee8fd74fb645de74902ca69971.gif" alt="KCSC image"> : 콘크리트의 측압(kN/m2)
+여기서,$`P`$ : 콘크리트의 측압(kN/m2)
 
-<img src="../../assets/b69c43e3bcc3b5d8e54509609738e720c61e1dc0ce02607c46b453592e38ceb5.gif" alt="KCSC image"> : 굳지 않은 콘크리트의 단위중량(kN/m3)
+$`W`$ : 굳지 않은 콘크리트의 단위중량(kN/m3)
 
 $`H`$ : 콘크리트의 타설 높이(m)
 
 (4) 콘크리트 슬럼프가 175mm 이하이고, 다짐깊이 1.2m 이하의 일반적인 내부진동다짐으로 타설되는 기둥 및 벽체의 콘크리트 측압은 다음과 같다. 다만, 측압 공식을 적용하기 위해 기둥은 수직 부재로서 장변의 치수가 2m 미만이어야 하며, 벽체는 수직 부재로서 한쪽 장변의 치수가 2m 이상이어야 한다.
 
-① 기둥의 측압은 다음 식으로 산정 할 수 있다. 다만, 이 경우 측압의 최솟값은 30<img src="../../assets/46b685e1647927f77c88644bdab83ef3ca30fd936cae587ed8b201f1cd801a4c.gif" alt="KCSC image">kN/m2 이상이고, 최댓값은 <img src="../../assets/cfebf47256b12d37a179835739e370adf9e15279f3baec30283bcd0db1eeecb5.gif" alt="KCSC image">값 이하이다.
+① 기둥의 측압은 다음 식으로 산정 할 수 있다. 다만, 이 경우 측압의 최솟값은 30$`C_w`$kN/m2 이상이고, 최댓값은 $`W \cdot H`$값 이하이다.
 
 $$
 P = C_{\omega} \cdot C_c \left[ 7.2 + \frac{790 R}{T + 18} \right] \tag{1.6-2}
 $$
 
-여기서, <img src="../../assets/0a1b0ceacf8843de193a3b3d90715caca50d44f82f994d37f5c0be0d56dac406.gif" alt="KCSC image"> : 콘크리트 측압(kN/m2)
+여기서, $`P`$ : 콘크리트 측압(kN/m2)
 
-<img src="../../assets/a01c15b2607cb42ee3d727b7729960e8f7bbb45b10949c1a6e0bb3d323f22a8e.gif" alt="KCSC image"> : 표 1.6-1의 단위중량 계수
+$`C_{\omega}`$ : 표 1.6-1의 단위중량 계수
 
-<img src="../../assets/18850240b3eb2c5eb0ca8546f9599ee21b312142e6896874d830ecccf136c7ea.gif" alt="KCSC image"> : 표 1.6-2의 첨가물 계수
+$`C_c`$ : 표 1.6-2의 첨가물 계수
 
 $`R`$ : 콘크리트 타설속도(m/h)
 
 $`T`$ : 타설되는 콘크리트의 온도(℃)
 
-② 벽체의 측압은 콘크리트 타설속도에 따라 다음과 같이 구분하며, 이 경우에 측압의 최솟값은 30<img src="../../assets/46b685e1647927f77c88644bdab83ef3ca30fd936cae587ed8b201f1cd801a4c.gif" alt="KCSC image">kN/m2 이상이고, 최댓값은 <img src="../../assets/cfebf47256b12d37a179835739e370adf9e15279f3baec30283bcd0db1eeecb5.gif" alt="KCSC image">값 이하이다.
+② 벽체의 측압은 콘크리트 타설속도에 따라 다음과 같이 구분하며, 이 경우에 측압의 최솟값은 30$`C_w`$kN/m2 이상이고, 최댓값은 $`W \cdot H`$값 이하이다.
 
 가. 타설속도가 2.1m/h 이하이고, 타설높이가 4.2m 미만인 벽체
 
@@ -266,7 +266,7 @@ $`F`$ : 비초과 확률(60%)
 
 ### 1.9 변형기준
 
-(1) 거푸집 널의 변형기준은 공사시방서에 따르며, 달리 명시가 없는 경우는 표면의 평탄하기 등급에 따라 순 간격(<img src="../../assets/2e3de709665472e883894cbbbd485c084cf1f8309ec41853f328c44ba43db858.gif" alt="KCSC image">) 1.5m 이내의 변형이 표 1.9-1의 상대변형과 절대변형 중 작은 값 이하가 되어야 한다.
+(1) 거푸집 널의 변형기준은 공사시방서에 따르며, 달리 명시가 없는 경우는 표면의 평탄하기 등급에 따라 순 간격($`i_n`$) 1.5m 이내의 변형이 표 1.9-1의 상대변형과 절대변형 중 작은 값 이하가 되어야 한다.
 
 <table><caption>표 1.9-1 거푸집 널의 변형기준</caption><tbody><tr> <td> 표면의 등급 </td> <td> 상대변형 </td> <td> 절대변형 </td></tr><tr> <td> A급 </td> <td> <code>l_k</code>/360 </td> <td>  3mm </td></tr><tr> <td> B급 </td> <td> <code>l_k</code>/270 </td> <td>  6mm </td></tr><tr> <td> C급 </td> <td> <code>l_k</code>/180 </td> <td> 13mm </td></tr><tr> <td colspan="3">  주 1) A급 - 미관상 중요한 노출콘크리트 면,  B급 - 마감이 있는 콘크리트 면, C급 - 미관상 중요하지 않은 노출콘크리트 면 2) 순간격(<code>l_k</code>)은 거푸집을 지지하는 동바리 또는 거푸집 긴결재의 지간거리를 의미한다. </td></tr></tbody></table>
 

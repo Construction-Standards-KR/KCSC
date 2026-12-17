@@ -282,15 +282,15 @@ $$
 
 ② 목재의 섬유방향의 허용 좌굴응력의 값은 식 (3.3-5) 또는 식 (3.3-6)으로 산출한 값 이하로 한다.
 
-<img src="../../assets/4a895242c21eccfe1dd55dc4e2e0e65e6e74c74fc104ee2997616273fa130cdc.gif" alt="KCSC image">인 경우 <img src="../../assets/8818433311f0137a4fecf4877da46ca9a42a39d6490b7a62738a6b8c047e7127.gif" alt="KCSC image">                    (3.3-5)
+$`l_k/r \le 100`$인 경우 $`f_k = f_c(1 - 0.007l_k r)`$                    (3.3-5)
 
-<img src="../../assets/77b0f430a7051881cdb486113570fff6d3d87ca6e1639acd3aa8e83a91f47c39.gif" alt="KCSC image">인 경우 <img src="../../assets/da212743bdf07b209cb3299364e5ffa6831cdadb6ac1381d5d707a50f16ffb61.gif" alt="KCSC image">                        (3.3-6)
+$`l_k/r > 100`$인 경우 $`f_k = \frac{0.3f_c}{(l_k/100r)^2}`$                        (3.3-6)
 
-여기서, <img src="../../assets/27ff3262b38eb0b34cefed8029cc2e53ce9c081b32ac53a5e7ee215905b0c455.gif" alt="KCSC image"> : 지주길이(지주의 구속점 사이의 길이 가운데 최대의 길이) (mm)
+여기서, $`l_k`$ : 지주길이(지주의 구속점 사이의 길이 가운데 최대의 길이) (mm)
 
 $`\gamma`$ : 지주의 최소단면 2차반지름(mm)
 
-<img src="../../assets/fb1a44f63e0cb9571b4d900dceddd4c80ba3f0181057d2d191321632d4289186.gif" alt="KCSC image"> : 허용 압축응력(MPa)
+$`f_c`$ : 허용 압축응력(MPa)
 
 <img src="../../assets/30975fbbb9e27a4785ade90f6f566b9a16aa1af0a41718c2cea4c73b036e1ccb.gif" alt="KCSC image"> : 허용 좌굴응력(MPa)
 
