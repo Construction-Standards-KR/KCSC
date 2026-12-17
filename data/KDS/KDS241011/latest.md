@@ -1400,23 +1400,23 @@ $`M_i = 18L`$(kN․m/m)                    (4.6-3)
 
 여기서, L은 거더 간 중심거리로서 6.0~12.0 m 이고, $`i`$는 충격계수이다.
 
-<img src="../../assets/d3dc1fe19d6c152690288de430359af72f77cb26fffdfc4a72def7d15ac1e6f2.gif" alt="KCSC image">는 콘크리트 바닥판에 대한 강재거더의 상대강성으로 아래의 식을 이용하여 구한다.
+$`S`$는 콘크리트 바닥판에 대한 강재거더의 상대강성으로 아래의 식을 이용하여 구한다.
 
-<img src="../../assets/7ad7af7a5d15d42b273caae7324257c9a0c3f46192fed88bb7818203dae10c16.gif" alt="KCSC image">
+$`S = \frac{E_s I_q}{l D_s}`$
 
-<img src="../../assets/cf9b3dab384c6d2f7831aae12a207a22d5ca39f34622e5ab6c4350db2d9a7257.gif" alt="KCSC image">
+$`D_s = \frac{T_c^3 E_c}{12(1-\nu_c^2)}`$
 
-<img src="../../assets/c205618a2d3ad0a271bc51900768bb6128d2c63cf0373116776b1c517e12cab4.gif" alt="KCSC image"> 거더의 탄성계수
+$`E_s :`$ 거더의 탄성계수
 
-<img src="../../assets/7590410eb45005e09d4f4e77c55c752d9366a5fa17f2b851f8c418f5861314a6.gif" alt="KCSC image"> 바닥판 콘크리트의 탄성계수
+$`E_c :`$ 바닥판 콘크리트의 탄성계수
 
-<img src="../../assets/2f6079a7cc5670f6aacc4b2e96afe821c8ab3efb1f859ff9bcb3dc3b84cf7623.gif" alt="KCSC image"> 거더의 단면2차모멘트
+$`I_q :`$ 거더의 단면2차모멘트
 
-<img src="../../assets/2a757ee32270eba730c39ba6dd07d05df37d70d76358fd305444be1c0c2665ab.gif" alt="KCSC image"> 거더의 지간
+$`l :`$ 거더의 지간
 
-<img src="../../assets/b20c387ca3795f1e03390ca8dbd770eeb9833304a631289283d05ce544f6e304.gif" alt="KCSC image"> 바닥판의 두께(지간 중앙부 두께)
+$`T_c :`$ 바닥판의 두께(지간 중앙부 두께)
 
-<img src="../../assets/9b6266474a0e7e1d93c77b40cbf11a627a44ee00cfb05f6233b33d31899caff5.gif" alt="KCSC image"> 콘크리트의 포아송 비
+$`\nu_c :`$ 콘크리트의 포아송 비
 
 ##### 4.6.2.5 캔틸레버 바닥판
 
@@ -1432,7 +1432,7 @@ $$
 
 이 때 폭 1m당의 휨모멘트를 아래의 식을 이용하여 구한다.
 
-<img src="../../assets/3e0f4d33dbde3ead75926f2e1edc285ed1ee0ec61c84f67dd0b835f18ec89b2e.gif" alt="KCSC image">(kN․m)                    (4.6-5)
+$`M = \frac{P}{E} X`$(kN․m)                    (4.6-5)
 
 여기서, $`\bar{X}`$는 하중점에서 지지점까지의 거리(m) 이다.
 
@@ -1440,11 +1440,11 @@ $$
 
 캔틸레버 바닥판 위에 작용하는 트럭 윤하중은 다음과 같은 폭에 분포한다고 가정한다.
 
-<img src="../../assets/fd62f10cdf119b1a37a08b8b6a87df09574d9473cafe97a09387055619d11584.gif" alt="KCSC image">m                 (4.6-6)
+$`E = 0.35X + 0.98 < 2.1`$m                 (4.6-6)
 
 이 때 폭 1m당의 휨모멘트를 아래의 식을 이용하여 구한다.
 
-<img src="../../assets/29bccf305c3c0b5c679f8b68a24b4b6d8cd2f6c99ad4d1809e228ba30d80d6f3.gif" alt="KCSC image">(kN․m)                     (4.6-7)
+$`M = \frac{P}{E} X`$(kN․m)                     (4.6-7)
 
 (3) 지간의 길이가 6 m를 초과하는 장지간 바닥판의 캔틸레버 바닥판인 경우
 
@@ -1454,7 +1454,7 @@ $$
 
 여기서, L은 거더 간 중심거리로서 6.0~12.0 m 이고, $`i`$는 충격계수이다.
 
-<img src="../../assets/d3dc1fe19d6c152690288de430359af72f77cb26fffdfc4a72def7d15ac1e6f2.gif" alt="KCSC image">는 콘크리트 바닥판에 대한 강재거더의 상대강성을 나타내며, 4.6.2.4(3)의 규정을 따른다.
+$`S`$는 콘크리트 바닥판에 대한 강재거더의 상대강성을 나타내며, 4.6.2.4(3)의 규정을 따른다.
 
 C/L은 바닥판 지간(L)에 대한 캔틸레버 바닥판 길이(C)의 비율로서 0.3~0.5인 경우에 한해서 식을 적용할 수 있다.
 
@@ -1462,9 +1462,9 @@ C/L은 바닥판 지간(L)에 대한 캔틸레버 바닥판 길이(C)의 비율�
 
 (1) 사변이 지지되어 양방향으로 철근을 보강하는 교량바닥판의 경우, 짧은 지간 방향으로 전달되는 하중비율은 다음과 같은 식으로 표현된다.
 
-등분포하중의 경우,          <img src="../../assets/1e81a8c796d7755d8798d3d3cceae0841f5e05647f28db7c536f323ad5736630.gif" alt="KCSC image">
+등분포하중의 경우,          $`p = b^4 / (a^4 + b^4)`$
 
-중앙에 집중하중이 작용하는 경우,   <img src="../../assets/0c3cf2d11134c13b149d3c9cd84066b5a9fd98448ea45ce9d0395d44395394db.gif" alt="KCSC image">    (4.6-8)
+중앙에 집중하중이 작용하는 경우,   $`p = b^3 / (a^3 + b^3)`$    (4.6-8)
 
 여기서,     $`p`$ = 짧은 지간 방향으로 전달되는 하중의 비율
 
@@ -1484,7 +1484,7 @@ $`b`$ = 긴 지간의 길이
 
 여기서,  $`\omega`$= 등분포 고정하중(kN/m2)
 
-<img src="../../assets/5802548d4eb34cef45504ebabdad488dab94e73c296d8c49a4b76b5612315d0a.gif" alt="KCSC image">= 고정하중에 대한 바닥판의 지간(m)
+$`i_d`$= 고정하중에 대한 바닥판의 지간(m)
 
 ##### 4.6.2.8 종방향 단부보
 
@@ -1492,9 +1492,9 @@ $`b`$ = 긴 지간의 길이
 
 (2) 단부보의 설계에 사용되는 활하중 휨모멘트의 크기는 다음과 같다.
 
-단순판 : <img src="../../assets/b5d88601be58f4a43cafa76d91c4c57ac1381356e5d8dcd0f691c07dc77f5a4f.gif" alt="KCSC image">(kN․m/m)
+단순판 : $`0.10PL`$(kN․m/m)
 
-연속판 : <img src="../../assets/1c13e2dffed01cfc9e89f8e73db6b28eda27052ed06cb9bf64e2d51dd2b84791.gif" alt="KCSC image">(kN․m/m)                 (4.6-9)
+연속판 : $`0.08PL`$(kN․m/m)                 (4.6-9)
 
 여기서,  $`P`$= 윤하중
 
@@ -1606,7 +1606,7 @@ $`W`$  = 최외측 면간의 교폭(mm)
 
 $`W_e`$ = 복부판 간격의 절반과 내민부분의 합(mm)
 
-<img src="../../assets/926b7f4dcc5fdecd9d1b05c6544d6eada0f9c0926b63bf6b79a98c0d32ffdf64.gif" alt="KCSC image">  = 사교의 사각(도)
+$`\theta`$  = 사교의 사각(도)
 
 $`\nu`$  = 포아송비
 
@@ -1618,11 +1618,11 @@ $$
 K_g = n (I + A e_g^2) \tag{4.6-12}
 $$
 
-여기서, <img src="../../assets/5b2a261f41a3fcb44aad6ca923036fbfad85a6323b26d287679c3ed54a0df7e0.gif" alt="KCSC image">   (4.6.13)
+여기서, $`n = \frac{E_B}{E_D}`$   (4.6.13)
 
-<img src="../../assets/b2a0eafd152f699802de6c73c95b6c70392bbd9dd31e335dac34d3a167c8ee4a.gif" alt="KCSC image">= 보재료의 탄성계수
+$`E_B`$= 보재료의 탄성계수
 
-<img src="../../assets/83e6f7e36a20d27f007ff40b1a9fe0d4ce4b655f3127f5092776c482f4361ef9.gif" alt="KCSC image">= 바닥판재료의 탄성계수
+$`E_D`$= 바닥판재료의 탄성계수
 
 $`I`$  = 보의 단면 2차 모멘트(mm4)
 
@@ -1646,7 +1646,7 @@ $`e_A`$= 보의 중심과 바닥판의 중심 사이의 거리(mm)
 
 ① 콘크리트 바닥판을 지지하는 내측거더에서 활하중에 의한 휨모멘트를 표 4.6.4의 설계 재하차로 수에 따른 분배계수를 적용하여 결정할 수 있다.
 
-② 기본 설계 시 <img src="../../assets/110b56ab0160b7c7d8274b5d476ca01bafc94dcdcf40d1974c9791fa14f3910f.gif" alt="KCSC image"> 항과 <img src="../../assets/587bb5c1f049dda4681ee7ac4b282e602b3e32b0dcaeacb56eb2a306d5a67f3f.gif" alt="KCSC image">를 1.0으로 취할 수 있다.
+② 기본 설계 시 $`K_d / (L t_s^3)`$ 항과 $`I / J`$를 1.0으로 취할 수 있다.
 
 ③ 전단키가 있는 다중보 바닥에 사용된 콘크리트 거더(박스단면 제외)의 경우에는 다음 규정을 따른다.
 
@@ -1656,7 +1656,7 @@ $`e_A`$= 보의 중심과 바닥판의 중심 사이의 거리(mm)
 
 ④ 표 4.6-5의 분배계수를 사용하여 콘크리트 바닥판이 있는 다중 강 박스거더에 대한 활하중에 의한 휨모멘트를 계산할 수 있다.
 
-⑤ 박스거더의 간격이 교축 방향에 따라 변할 경우 재하차로 수 $`N_L`$값을 KDS 24 12 21(4.3.1.1) 에서 규정한 바와 같이 지간 중앙의 폭<img src="../../assets/ca61c92a2b2f363f62e56e1757d1018eb4a9a6716e67bb76055abf11246bf4c1.gif" alt="KCSC image">를 사용하여 결정한다.
+⑤ 박스거더의 간격이 교축 방향에 따라 변할 경우 재하차로 수 $`N_L`$값을 KDS 24 12 21(4.3.1.1) 에서 규정한 바와 같이 지간 중앙의 폭$`\bar{W}`$를 사용하여 결정한다.
 
 <table><caption>표 4.6-5 내측거더의 휨 모멘트 계산을 위한 차로당 활하중 분배계수</caption><tbody><tr> <td> 보의 형태 </td> <td> 표 4.6-3의 적용 단면 </td> <td> 분배 계수 </td> <td> 적용 범위 </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판, 완전채움 격자 또는 부분채움 격자 바닥판을 지지하는 강재 보 또는 T형 및 더블 T 형 단면 콘크리트 거더 </td> <td rowspan="2"> a, e, k 그리고 일체로 거동하게 서로 연결된 경우 i, j 적용 </td> <td> 한개 재하차로 : <code>0.83 \left[ 0.06 + \left( \frac{S}{4300} \right)^{0\cdot 4} \left( \frac{S}{L} \right)^{0\cdot 3} \left( \frac{K_g}{L t_s^3} \right)^{0\cdot 1} \right]</code> 두개 이상 재하차로 :  <code>0.9 \left[ 0.075 + \left( \frac{S}{2900} \right)^{0\cdot 6} \left( \frac{S}{L} \right)^{0\cdot 2} \left( \frac{K_g}{L t_s^3} \right)^{0\cdot 1} \right]</code> </td> <td>  1100 ≤ <code>S</code> ≤ 4900  110 ≤ <code>t_s</code> ≤ 300  6000 ≤ <code>L</code> ≤ 73000  <code>N_c</code> ≥ 4   4×109 ≤ <code>K_g</code> ≤ 3×1012 </td></tr><tr> <td> <code>N_c</code>=3을 사용한 식의 값과 지렛대 법칙을 사용한 값 중 작은 값 </td> <td> <code>N_c</code> = 3 </td></tr><tr> <td> 현장타설 콘크리트 다중박스 </td> <td> d </td> <td> 한개 재하차로 : <code>0.83 \left[ \left( 1.75 + \frac{S}{1100} \right) \left( \frac{300}{L} \right)^{0\cdot 35} \left( \frac{1}{N_c} \right)^{0\cdot 45} \right]</code> 두개 이상 재하차로 : <code>0.9 \left( \frac{13}{N_c} \right)^{0\cdot 3} \left( \frac{S}{430} \right) \left( \frac{1}{L} \right)^{0\cdot 35}</code> </td> <td> 2100 ≤ <code>S</code> ≤ 4000 18000 ≤ <code>L</code> ≤ 73000   <code>N_c</code> ≥ 3    만약 <code>N_c</code> &gt; 8 이면 <code>N_c</code> = 8 </td></tr><tr> <td rowspan="2"> 콘크리트 바닥판을 지지하는 일련의 콘크리트 단일 박스거더  </td> <td rowspan="2"> b, c </td> <td> 한개 재하차로 : <code>0.83\left(\frac{S}{910}\right)^{0.35}\left(\frac{Sd}{L^2}\right)^{0.25}</code> 두개 이상 재하차로 : <code>0.9\left(\frac{S}{1900}\right)^{0.6}\left(\frac{Sd}{L^2}\right)^{0.125}</code> </td> <td> 1800 ≤ <code>S</code> ≤ 5500 6000 ≤ <code>L</code> ≤ 43000 450 ≤ <code>d</code> ≤ 1700  <code>N_c</code> ≥ 3 </td></tr><tr> <td> 지렛대 법칙 사용 </td> <td> S &gt; 5500 </td></tr><tr> <td rowspan="2"> 다중 보 바닥판을 지지하는 콘크리트 거더 </td> <td> f, g </td> <td> 한개 재하차로 : <code>0.83k\left(\frac{b}{2.8L}\right)^{0.5}\left(\frac{I}{J}\right)^{0.25}</code> 여기서, <code>k=2.5(N_b)^{-0.2} \ge 1.5</code> 두개 이상 재하차로 : <code>0.9k\left(\frac{b}{7600}\right)^{0.6}\left(\frac{b}{L}\right)^{0.2}\left(\frac{I}{J}\right)^{0.06}</code> </td> <td> 900 ≤ <code>b</code> ≤ 1500 6000 ≤ <code>L</code> ≤ 37000  5 ≤ <code>N_c</code> ≤ 20 </td></tr><tr> <td> h 그리고 접합면에서 상태 수직변위가 일어나지 않을 정도로 연결된 경우 i, j 적용 </td> <td> 재하 차로수에 무관하게 적용：<code>0.9S/D</code>  여기서, <code>C=K(W/L) \le K</code>,  <code>C \le 5</code> 일 때  <code>D=300[11.5-N_L+1.4N_L(1-0.2C)^2]</code> <code>C &gt; 5</code> 일 때 <code>D=300(11.5-N_L)</code> <code>K=\sqrt{\frac{(1+\mu)I}{J}}</code> 기본설계 시 사용할 수 있는 <code>K</code> 값 : <table><tbody><tr> <td> 보 형태 </td> <td> <code>K</code> </td></tr><tr> <td> 중실 직사각형 보 중공 직사각형 보 박스거더 ㄷ형 보 T 형 보 더블 T형 보 </td> <td> 0.7 0.8 1.0 2.2 2.0 2.0 </td></tr></tbody></table> </td> <td> Skew ≤ 45° <code>N_L</code> ≤ 6 </td></tr><tr> <td> 강격자 바닥판을 지지하는  강재 거더  </td> <td> a </td> <td> 한개 재하차로: <code>t_g</code>&lt;100mm 일 때 <code>S</code>/2760 <code>t_g</code>≥100mm 일 때 <code>S</code>/3660   두개 이상 재하차로:  <code>t_g</code>&lt;100mm 일 때 3<code>S</code>/8000 <code>t_g</code>≥100mm 일 때 9<code>S</code>/30500 </td> <td> <code>S</code> ≤ 1800 mm         <code>S</code> ≤ 3200 mm </td></tr><tr> <td> 콘크리트 바닥판을 지지하는 다중 강박스거더 </td> <td> b, c </td> <td> 재하차로수에 관계없이 적용: <code>0.9\left(0.05+0.85\frac{N_L}{N_b}+\frac{0.425}{N_L}\right)</code> </td> <td> 0.5 ≤ <code>\frac{N_L}{N_b}</code> ≤ 1.5 </td></tr></tbody></table>
 
@@ -1678,7 +1678,7 @@ $`N_L`$= 재하차로 수
 
 $`e`$ = 각 거더의 무게중심으로부터 설계트럭과 설계차선하중의 편심거리(mm)
 
-<img src="../../assets/a041f808543753578e14601b51e48be7133cc189f899a74d4e8b91df200c34d5.gif" alt="KCSC image">= 거더들의 무게중심으로부터 외측거더에 이르는 수평거리(mm)
+$`X_{e\gamma i}`$= 거더들의 무게중심으로부터 외측거더에 이르는 수평거리(mm)
 
 $`N_c`$= 거더의 총수
 
@@ -1688,7 +1688,7 @@ $`N_c`$= 거더의 총수
 
 인접지간 지지부의 사각 차이가 10° 미만인 사교에서는 보의 휨 모멘트를 표 4.6.6과 같이 감소시킬 수 있다.
 
-<img src="../../assets/6128d483262fd752d5b243d0004cafd7807569ba12f55c8a1676122d90118564.gif" alt="KCSC image">
+$`\blacksquare`$
 
 <table><caption>표 4.6-7 사교지지부에서 교축방향 보의 모멘트 하중분배계수의 감소계수</caption><tbody><tr> <td> 상부 구조의 형태 </td> <td> 표 4.6-3의  적용 단면 </td> <td> 감소 계수 </td> <td> 적용 범위 </td></tr><tr> <td> 콘크리트 바닥판을 지지하는 강재 거더 또는 T형 및 더블 T 형 단면 콘크리트 거더 </td> <td> a, e, k 그리고 일체로 거동하게 서로 연결된 경우 i, j 적용 </td> <td>  <code>1-c_1(\tan\theta)^{1.5}\\c_1=0.25\left(\frac{K_g}{Lt_s^3}\right)^{0.25}\left(\frac{S}{L}\right)^{0.5}\\\text{만약}\theta &lt; 30^\circ\text{이면 }c_1=0.0\\\text{만약}\theta &gt; 60^\circ\text{이면 }\theta=60^\circ</code> </td> <td> 30o ≤ <code>\theta</code> ≤ 60o 1100 ≤ <code>S</code> ≤ 4900 6000 ≤ <code>L</code> ≤ 73000  <code>N_c</code> ≥ 4 </td></tr><tr> <td> 콘크리트 바닥판을 지지하는 일련의 콘크리트 박스거더, 다중보 바닥판을 지지하는 콘크리트 박스거더 및 더블 T형 단면 콘크리트 거더 </td> <td> b, c, d, f, g, h그리고 접촉면에서 수직 변위가 발생하지 않도록 충분히 연결된 경우 i, j 적용 </td> <td> <code>1.05-0.25\times\tan\theta\le 1.0\\\text{만약}\theta &gt; 60^\circ\text{이면}\\\theta=60^\circ\text{를 사용}</code> </td> <td> 0 ≤ <code>\theta</code> ≤ 60o </td></tr></tbody></table>
 
@@ -1698,7 +1698,7 @@ $`N_c`$= 거더의 총수
 
 ① 내측거더의 활하중에 대한 전단력은 표 4.6.7의 분배계수를 적용하여 결정할 수 있다. 표 4.6.7에 포함되어 있지 않은 형식의 내측거더에 대한 전단력 계산 시 지점부에 재하되는 윤하중 혹은 축하중에 대한 횡분배는 지렛대 법칙을 이용한다.
 
-② 기본설계에서는 <img src="../../assets/587bb5c1f049dda4681ee7ac4b282e602b3e32b0dcaeacb56eb2a306d5a67f3f.gif" alt="KCSC image"> 항을 1.0으로 취할 수 있다.
+② 기본설계에서는 $`I / J`$ 항을 1.0으로 취할 수 있다.
 
 ③ 다중보 바닥판에 사용되는 콘크리트 박스거더에 대해서 $`I`$값이나 $`J`$값이 표 4.6-8의 적용범위를 벗어날 경우, 전단력에 대한 분배계수를 모멘트에 대한 경우와 동일하게 취급할 수 있다.
 
@@ -1796,7 +1796,7 @@ $$
 G = \frac{\sum (E_c I_c / L_c)}{\sum (E_g I_g / L_g)} \tag{4.6-20}
 $$
 
-여기서, <img src="../../assets/04dfba4b489cae11372b233198fa5830a4c3c78b01139f90ce32c15b43be4ac0.gif" alt="KCSC image"> = 휨이 발생하는 면내의 기둥 한쪽단에 강결된 부재의 물성치 합
+여기서, $`\beth`$ = 휨이 발생하는 면내의 기둥 한쪽단에 강결된 부재의 물성치 합
 
 $`I_c`$ = 기둥의 단면 2차 모멘트(mm4)
 
@@ -1808,7 +1808,7 @@ $`L_2`$= 들보 혹은 다른 구속 부재의 지지점간의 거리(mm)
 
 $`K'`$ = 기둥의 유효길이계수
 
-(3) 식 (4.6-18)과 (4.6-19)에 대응하는 그림 4.6-5와 그림 4.6-6은 $`K'`$, <img src="../../assets/29ef7bc046e941e61545c5cb09948b0f3d590fe686f8a3ecd0ea5fc560755d90.gif" alt="KCSC image"> 그리고 <img src="../../assets/55babc5bce524b8fb4b2580cf667d0fc3d4b98e549b3f81fd6ec91c0fc5458fb.gif" alt="KCSC image">의 관계를 나타내는 차트이며, 이 차트를 사용하여 $`K'`$의 값을 직접 구할 수 있다.
+(3) 식 (4.6-18)과 (4.6-19)에 대응하는 그림 4.6-5와 그림 4.6-6은 $`K'`$, $`G_a`$ 그리고 $`G_b`$의 관계를 나타내는 차트이며, 이 차트를 사용하여 $`K'`$의 값을 직접 구할 수 있다.
 
 (4) 식 (4.6-18)와 (4.6.19) 및 그림 4.6-5와 그림 4.6-6에 주어진 차트는 모두 이상화된 지지조건으로 유도된 것이다. 실제의 조건이 위에서 설명한 이상화된 조건과 현저하게 다를 경우, 그림 4.6-5와 그림 4.6-6의 차트를 사용하면 실제 상황과 맞지 않는 비현실적인 설계가 될 수 있다.
 
@@ -1824,7 +1824,7 @@ $`K'`$ = 기둥의 유효길이계수
 
 ① 기둥 지점이 기초나 지반에 의해 지지되고 있으나 완전히 강결되어 있지 않을 때, $`G`$값은 이론적으로 무한히 큰 값을 가진다. 그러나 실제적으로 마찰없는 활절로 설계된 경우를 제외하고는 실제 설계에서는 $`G`$값을 10 으로 취할 수 있다. 만약 기둥의 끝이 적절히 설계된 기초에 완전히 강결되었다면 $`G`$값을 1로 취할 수 있으며, 해석에 의해 검증된다면 이보다 더 작은 값을 사용할 수 있다.
 
-② 그림 4.6-5, 그림 4.6-6을 이용하여 K를 구할 경우, 모든 절점들은 강결되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.6-13과 같이 수정할 필요가 있다. 즉 상대 강성비인 $`G`$값 산정 시, 실제 거더길이 $`L_a`$대신에 수정 거더길이 <img src="../../assets/1aae9d5e62a61eb8f3ac520e146909b5b13c396e217992331753bce0c1ed48aa.gif" alt="KCSC image">을 적용한다.
+② 그림 4.6-5, 그림 4.6-6을 이용하여 K를 구할 경우, 모든 절점들은 강결되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.6-13과 같이 수정할 필요가 있다. 즉 상대 강성비인 $`G`$값 산정 시, 실제 거더길이 $`L_a`$대신에 수정 거더길이 $`\mathcal{L}_A^f`$을 적용한다.
 
 <table><caption>표 4.6-13 거더의 수정길이 <code>L_e'</code></caption><tbody><tr> <td> 원단의 경계조건 </td> <td> 브레이싱이 설치된 뼈대구조 </td> <td> 브레이싱이 없는 뼈대구조 </td></tr><tr> <td> 고정단 </td> <td> <code>0.5 L_e</code> </td> <td> 1.5<code>L_2</code> </td></tr><tr> <td> 힌지단 </td> <td> <code>L_2/1.5</code> </td> <td> 2.0<code>L_2</code> </td></tr></tbody></table>
 
@@ -1852,7 +1852,7 @@ $`K'`$ = 기둥의 유효길이계수
 
 ① 계수하중에 대한 선형탄성해석으로부터 각 부재의 축력 $`P`$를 산정한다.
 
-② 탄성강도행렬과 축력에 대한 기하학적 강도행렬을 이용하여 좌굴고유치 <img src="../../assets/1eb7dc680855f0e96058a997e5a08eaa188f4b797da4b08ea6f0e39cbc303740.gif" alt="KCSC image">를 산정한다.
+② 탄성강도행렬과 축력에 대한 기하학적 강도행렬을 이용하여 좌굴고유치 $`\lambda_{cr}`$를 산정한다.
 
 ③ 개별부재의 유효길이계수를 다음 식으로 구한다.
 
@@ -1862,9 +1862,9 @@ $$
 
 여기서, $`\bar{p}`$ = 개별부재의 축방향력
 
-<img src="../../assets/a2f2cfbfaa12d81bd82e7f3a53819783e2551bd32d4c1bbdcec78ab2d0931c11.gif" alt="KCSC image"> = 개별부재의 탄성 휨강성
+$`EI`$ = 개별부재의 탄성 휨강성
 
-<img src="../../assets/7eed73d637fdd0bb277f1650e5fc3e0cfb39332ee9dc36297eca5a0a616ae8b2.gif" alt="KCSC image">= 개별부재의 유효좌굴길이
+$`KL(=L_g)`$= 개별부재의 유효좌굴길이
 
 #### 4.6.7 플랜지 유효폭
 
@@ -1894,9 +1894,9 @@ $$
 
 (1) 플랜지 유효폭은 다음의 조건을 만족시키는 경우 실제 플랜지의 폭으로 가정할 수 있다
 
-<img src="../../assets/676705f652744b45c2efb5b9b5fb21aaa49484bcf275bb7b6d1d6a655fcf13ff.gif" alt="KCSC image">
+$`b \le 0.1l_i`$
 
-<img src="../../assets/8ce029b0c8b78e6531aa2fa473e58cedc906d9f0ea3a47d7d8711594e0c9ac37.gif" alt="KCSC image">
+$`b \le 0.3d_0`$
 
 그렇지 않은 경우, 플랜지 유효폭은 표 4.6-14, 그림 4.6-7~그림 4.6-9에 규정된 폭을 취한다.
 
@@ -1906,7 +1906,7 @@ $`d_o`$= 상부구조물의 높이(mm)
 
 $`b`$ = 복부판 어느 한쪽으로의 플랜지폭(mm)
 
-예를 들면, 그림 4.6-8에 있는 $`b_1`$, $`b_2`$ 및 <img src="../../assets/dfda6cbdd8dc2bf18940bfcb9e43b1086b8a75109b6cbe9d8d81bd85e9b674ab.gif" alt="KCSC image">
+예를 들면, 그림 4.6-8에 있는 $`b_1`$, $`b_2`$ 및 $`b_a`$
 
 $`b_e`$= 표 4.6-14에서 결정되어지는 경간내의 특별한 지점단면의 플랜지 유효폭(mm)
 
