@@ -2131,7 +2131,7 @@ $$
 \beta_m = \frac{B L}{2 (B + L) H_{s2}} \tag{3.2-28}
 $$
 
-<img src="../../assets/2d7eb0f9e6d68d6fae1911e3053298c67f17a309d436f4b62f64b2911caf7975.gif" alt="KCSC image">= <img src="../../assets/8d0022cf5e9097e96c1b46e3c8815ac9d3fe9a97f9138473fe95a6bce79cb2ef.gif" alt="KCSC image">
+$`\bar{h}`$= <img src="../../assets/8d0022cf5e9097e96c1b46e3c8815ac9d3fe9a97f9138473fe95a6bce79cb2ef.gif" alt="KCSC image">
 
 <img src="../../assets/cbec6571270b4a3532aa081c8221feb525cdf4c5f8e0358dfc5a5e9481f7cb54.gif" alt="KCSC image">= 상부층의 전단강도(MPa)
 
