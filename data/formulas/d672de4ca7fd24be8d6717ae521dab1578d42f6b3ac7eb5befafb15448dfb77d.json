@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{\\Delta f_{pr}}{f_{pi}} = 0.66\\rho_{1,000} e^{9.1\\mu}\\left(\\frac{t}{1,000}\\right)^{0.75(1 - \\mu)} 10^{-5}"
+}
