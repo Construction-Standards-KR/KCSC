@@ -2244,9 +2244,9 @@ $`f_{ca}`$: 주거더의 허용휨압축응력(MPa)
 
 <img src="../../assets/552d8b4c64453733dedd6096939a6a73febf2850fc2c0182ee01db9d22048509.gif" alt="KCSC image"> / 100                      (4.8-7)
 
-여기서, <img src="../../assets/d89caab0fe72cba1aeebaa6ec894d093fa1695edbe6419e6d638d4db1b0cca70.gif" alt="KCSC image"> : 강도를 검토하기 위한 수평력(N)
+여기서, $`\bar{h}`$ : 강도를 검토하기 위한 수평력(N)
 
-<img src="../../assets/92247dbc66623629098b1ce1e75c5205c871fbffff359707ad01009742b4ad2f.gif" alt="KCSC image"> : 상부플랜지에 작용하는 연단휨압축응력(MPa)
+$`f_c`$ : 상부플랜지에 작용하는 연단휨압축응력(MPa)
 
 #### 4.8.5 강바닥판으로서의 응력과 상부플랜지로써의 응력의 합성
 
@@ -2262,43 +2262,43 @@ $`f_{ca}`$: 주거더의 허용휨압축응력(MPa)
 
 (3) 기호
 
-<img src="../../assets/de1810dbe1fdfae46ebc4c55764ddf5399e925d80c1d5789f082c80ae6bd50fd.gif" alt="KCSC image">      : 유효폭 내의 바닥판의 단면적(mm2)
+$`A_c`$      : 유효폭 내의 바닥판의 단면적(mm2)
 
-<img src="../../assets/21f246c324fca0ac4949aaf98fb8b58babe448c003eb09c592bef6416b549a73.gif" alt="KCSC image">      : 강거더의 단면적(mm2)
+$`A_s`$      : 강거더의 단면적(mm2)
 
-<img src="../../assets/dbbe2e696e29680994680e69d3208d1349e758f68e66b6f5f0c333ba798f1cad.gif" alt="KCSC image">       : 바닥판의 유효폭(mm)
+$`b_e`$       : 바닥판의 유효폭(mm)
 
-<img src="../../assets/2d8d4344e2204b358f6bd28a8f37a7356ea8e3be1cb12ced3bbb272c4d23ee24.gif" alt="KCSC image">       : 바닥판과 강거더와의 접촉부에서 바닥판 헌치하단의 폭(mm)
+$`b_c`$       : 바닥판과 강거더와의 접촉부에서 바닥판 헌치하단의 폭(mm)
 
 $`\dot{a}`$       : 스터드 줄기의 지름(mm)
 
-<img src="../../assets/ed9fa99bfdc5717af0a543f0eb419be25b1bef4cd612c58340f2607cbbfda41d.gif" alt="KCSC image">       : 콘크리트의 탄성계수(MPa)
+$`E_c`$       : 콘크리트의 탄성계수(MPa)
 
-<img src="../../assets/dba52173b71a92df0f33a48ce803c8d35be91083fc3e0104abf35fcc18f5d1e7.gif" alt="KCSC image">      : 강재의 탄성계수(MPa)
+$`E_s`$      : 강재의 탄성계수(MPa)
 
-<img src="../../assets/e68e26f8d49354a6de29a1e1f946a6721a7ab6529a34fe0146bfea842a15135f.gif" alt="KCSC image">      : 콘크리트의 설계기준강도(MPa)
+$`f_{ci}`$      : 콘크리트의 설계기준강도(MPa)
 
-<img src="../../assets/1f37e7cf05428c8747e3197a8d2d280ab383b2f19dd8ccaa62ddea6ad9d5cab5.gif" alt="KCSC image">       : 바닥판과 강거더와의 접촉부에서 콘크리트의 응력(MPa)
+$`f_{ca}`$       : 바닥판과 강거더와의 접촉부에서 콘크리트의 응력(MPa)
 
-<img src="../../assets/2943889b32b46eb58736917a981292999c5c609f74319a74139a1250e2490ccf.gif" alt="KCSC image">      : 바닥판의 상연에 있어서의 교축방향의 콘크리트 응력(MPa)
+$`f_{cu}`$      : 바닥판의 상연에 있어서의 교축방향의 콘크리트 응력(MPa)
 
-<img src="../../assets/0501f47a9e234677a403c4aac7d8c73abea3741487d28c4feee801ff5c631556.gif" alt="KCSC image">      : 강거더 하연의 응력(MPa)
+$`f_{si}`$      : 강거더 하연의 응력(MPa)
 
-<img src="../../assets/97ca686f8c30cc7e3115a454f5a1829511210882bc57032c7444ed3481d9b680.gif" alt="KCSC image">      : 바닥판과 강거더와의 접촉부에서 강거더의 응력(MPa)
+$`f_{su}`$      : 바닥판과 강거더와의 접촉부에서 강거더의 응력(MPa)
 
-<img src="../../assets/c48a7a73317040e3571300555556df295638ec7a6717cda672c4a8f73db3fefa.gif" alt="KCSC image">       : 유효폭 내 바닥판의 중립축(C-C)에 관한 단면2차모멘트(mm4)
+$`I_{c}`$       : 유효폭 내 바닥판의 중립축(C-C)에 관한 단면2차모멘트(mm4)
 
-<img src="../../assets/930c48c76f866d5e3f1d5064e3fba05d7038129ddcf82adfc961e8f67b667fef.gif" alt="KCSC image">       : 강거더의 중립축(S-S)에 관한 단면2차모멘트(mm4)
+$`I_{s}`$       : 강거더의 중립축(S-S)에 관한 단면2차모멘트(mm4)
 
 $`\underline{L}`$       : 지간(mm)
 
-<img src="../../assets/02df9cb94519695509c16ed6b42cc75ae3330df5ec3618ad396289e01918b641.gif" alt="KCSC image"> : 강재와 콘크리트의 탄성계수비
+$`n=E_{s}/E_{c}`$ : 강재와 콘크리트의 탄성계수비
 
-<img src="../../assets/1e519695dc8c75d286aaa7dd97182abf7c47f87f9a03d3b0ba30ab9920b589b8.gif" alt="KCSC image">      : 허용내하력<img src="../../assets/9c9eea04e3bfb47a57abc806d80b08c04c39a131cb9af34d4de2cf22209c6f29.gif" alt="KCSC image">
+$`Q_{c}`$      : 허용내하력$`(N)`$
 
-<img src="../../assets/bcf4a29a1c6aa30e8fdc3c712eef32618a464e550e3142eabe6132bc19975846.gif" alt="KCSC image">       : 콘크리트의 건조수축률
+$`\varepsilon_{s}`$       : 콘크리트의 건조수축률
 
-<img src="../../assets/32ebde18ef52b5f157934c82a8acdf8b7614c47c43761289ed31af0e70d5aef3.gif" alt="KCSC image">   : 콘크리트의 크리프계수
+$`\phi_{1}, \phi_{2}`$   : 콘크리트의 크리프계수
 
 #### 4.9.2 합성거더의 단면
 
@@ -2308,17 +2308,17 @@ $`\underline{L}`$       : 지간(mm)
 
 그림 4.9-1  합성거더의 기호
 
-여기서, <img src="../../assets/2b1c83496bf3f859a5d94194a5a3635063727b20108b0277aab8a9e76442db8c.gif" alt="KCSC image"> :바닥판의 유효폭(mm)
+여기서, $`b_{c}`$ :바닥판의 유효폭(mm)
 
-<img src="../../assets/0718cad4c62562bf3200038d27418d411bd491dcc2b0bb23776cfa61c01e601a.gif" alt="KCSC image"> :바닥판과 강거더와의 접촉부에서 바닥판 헌치하단의 폭(mm)
+$`b_{c}`$ :바닥판과 강거더와의 접촉부에서 바닥판 헌치하단의 폭(mm)
 
-<img src="../../assets/0b138bf584c98f183814e92afd5d36dd847a760195f0cf8b5b829398a32678ff.gif" alt="KCSC image"> :바닥판의 두께(mm)
+$`h_{c}`$ :바닥판의 두께(mm)
 
-<img src="../../assets/a54d7efc65a433931adfc79b5f83d3f4d9b870c4350d57e1a8065440bce3c101.gif" alt="KCSC image"> :강거더의 상부플랜지 상연에서 바닥판 상연까지의 거리(mm)
+$`h_{i}`$ :강거더의 상부플랜지 상연에서 바닥판 상연까지의 거리(mm)
 
-<img src="../../assets/b10284f5465aba00ba2027c74005b62c4840ab4bfb2aa118539614f289ab835b.gif" alt="KCSC image"> :강거더의 높이(mm)
+$`h_{\varepsilon}`$ :강거더의 높이(mm)
 
-<img src="../../assets/a409842766277cd507416000310b0af3514e62767983c16267404618e91dd543.gif" alt="KCSC image"> : 합성거더의 높이(mm)
+$`h = h_c \div h_{\varepsilon}`$ : 합성거더의 높이(mm)
 
 C-C :유효폭 내의 바닥판 단면의 중립축
 
@@ -2326,15 +2326,15 @@ S-S :강거더 단면의 중립축
 
 V-V :강재로 환산한 합성단면의 중립축
 
-<img src="../../assets/7b7cb108305f32e377088d72fda3e381f742b2b55004ab35ec2b490ddbbb468d.gif" alt="KCSC image"> :C-C와 S-S와의 거리(mm)
+$`\dot{d}`$ :C-C와 S-S와의 거리(mm)
 
-<img src="../../assets/160f09a64207a2797d031cc67a1e3d277e8e89a7309a674878dc8cd31fc1fe74.gif" alt="KCSC image"> :V-V와 C-C와의 거리(mm)
+$`d_1`$ :V-V와 C-C와의 거리(mm)
 
-<img src="../../assets/40dc07024a14403ec91a3a216b33f3bd350e2185563860049be46f9014592400.gif" alt="KCSC image"> :V-V와 S-S와의 거리(mm)
+$`d_{\varepsilon}`$ :V-V와 S-S와의 거리(mm)
 
-<img src="../../assets/df5fef1638248559127de8002939b3702435bbba6c4ef56afd5931aa03136799.gif" alt="KCSC image"> :V-V에서 바닥판 상연까지의 거리(mm)
+$`y_1`$ :V-V에서 바닥판 상연까지의 거리(mm)
 
-<img src="../../assets/387fd31b3da2ec0ebc95c30c723663b73e5bf0e06149da9789cafe8e855832d5.gif" alt="KCSC image"> :V-V에서 강거더의 하연까지의 거리(mm)
+$`y_{\varepsilon}`$ :V-V에서 강거더의 하연까지의 거리(mm)
 
 #### 4.9.3 설계도에 기재하는 사항
 
@@ -2390,7 +2390,7 @@ $$
 b_e = \lambda_1 + \lambda_2 + 2b_s + b_c \tag{4.9-1}
 $$
 
-여기서, <img src="../../assets/de71b622e47c13519622f57b5174cc81342149de818f90d6c5598fbfef89848a.gif" alt="KCSC image"> : 헌치의 수평폭, 헌치의 경사가 45°보다 작은 경우에는 그림 4.9-2와 같이 취한다.
+여기서, $`b_s`$ : 헌치의 수평폭, 헌치의 경사가 45°보다 작은 경우에는 그림 4.9-2와 같이 취한다.
 
 $`\lambda_1`$ : 주거더 내측의 한쪽 유효폭
 
@@ -2398,11 +2398,11 @@ $`\lambda_2`$ : 돌출부의 한쪽 유효폭
 
 $`\lambda_1`$ 및 $`\lambda_2`$는 다음 식에 의하여 계산한다.
 
-<img src="../../assets/f730a52b54ae955d21a6a4fe1d53aa653f7c2637d12501e91e45b1b266cb27b5.gif" alt="KCSC image">
+$`b/L \leqq 0.05 \quad \lambda_1 \text{ 또는 } \lambda_2 = b`$
 
-<img src="../../assets/c0b6bdebd5c1c267d8ce7e5ce99738a92b615567a2c2f987f79162c1a0d98cb5.gif" alt="KCSC image">
+$`0.05 \leqq b/L < 0.3 \quad \lambda_1 \text{ 또는 } \lambda_2 = \{1.1 - 2(b/L)\}b`$
 
-<img src="../../assets/3e0b6fc7d3f66a80d7917e1c6805ddf3a875e66d153f063ec95063201cea2524.gif" alt="KCSC image">
+$`b/L \geqq 0.3 \quad \lambda_1 \text{ 또는 } \lambda_2 = 0.15L`$
 
 여기서, $`i`$ : 그림 4.9-2 참조
 
@@ -2414,7 +2414,7 @@ $`\underline{L}`$ : 지간
 
 (5) 바닥판 콘크리트의 크리프
 
-① 합성 후 고정하중에 의한 주거더 단면 응력을 계산하는 경우에 바닥판 콘크리트의 크리프계수 <img src="../../assets/89ca6140694cb6423914ea71e97be1b7ac1cf86c301e9493ae5cb3546b982374.gif" alt="KCSC image">은 2.0을 표준으로 한다.
+① 합성 후 고정하중에 의한 주거더 단면 응력을 계산하는 경우에 바닥판 콘크리트의 크리프계수 $`\phi_1`$은 2.0을 표준으로 한다.
 
 ② 콘크리트의 응력계산은 크리프를 고려한 콘크리트의 탄성계수를 사용한다. 즉, 단면 환산을 하는 경우에는 <img src="../../assets/b4c9d9ef52e05448b05ed26511cf85f086f4f0ef996a9df8be7b0a04fa34c411.gif" alt="KCSC image">대신에 <img src="../../assets/e8f98aa8de940dd8b6096991c6aa4d92efd9ff4248e261e91e10508f41eef23d.gif" alt="KCSC image"><img src="../../assets/74ec06d825df5cd2fa7181b06c131395b50574e02c2608a7fb8cd14acbef5c1c.gif" alt="KCSC image">을 사용한다.
 
@@ -2610,7 +2610,7 @@ $`t`$ : 온도차, $`t`$앞의 부호는 바닥판이 강거더보다 낮은 경
 
 ① 허용내하력
 
-가. 스터드의 허용내하력(<img src="../../assets/1e519695dc8c75d286aaa7dd97182abf7c47f87f9a03d3b0ba30ab9920b589b8.gif" alt="KCSC image">)는 식 (4.9-16)∼식  (4.9-17)로 계산한다.
+가. 스터드의 허용내하력($`Q_{c}`$)는 식 (4.9-16)∼식  (4.9-17)로 계산한다.
 
 <img src="../../assets/10870e1eb115c5eddaefcf58777e6ce9faacd8f984b7ab5b9be56fc015ace810.gif" alt="KCSC image"> 의 경우     <img src="../../assets/c631a51e39de526ca38259e00e6070d17539c653a87fa337816466fd4b1a89cd.gif" alt="KCSC image">          (4.9-16)
 
@@ -2886,7 +2886,7 @@ $$
 \frac{H}{A_o} \leqq 0.35 f \tag{4.11-6}
 $$
 
-여기서, <img src="../../assets/d89caab0fe72cba1aeebaa6ec894d093fa1695edbe6419e6d638d4db1b0cca70.gif" alt="KCSC image"> : &lt;그림 4.11.1&gt;에 나타낸 재하에 의하여 편측 아치부재에 작용하는 축방향력의 수평성분(N)
+여기서, $`\bar{h}`$ : &lt;그림 4.11.1&gt;에 나타낸 재하에 의하여 편측 아치부재에 작용하는 축방향력의 수평성분(N)
 
 <img src="../../assets/f5b8de99b875270dbb5aa53cecc82c5f6f6bf27176b615c878eb9986c264dd47.gif" alt="KCSC image"> : 편측 아치부재의 총단면적의 평균치(mm2)
 
