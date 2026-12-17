@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "n = \\frac{1}{2}(1 + \\frac{4\\pi h/L}{\\sin h\\frac{4\\pi h}{L}}), C_0 = \\frac{gt}{2\\pi} \\\\ C = \\sqrt{\\frac{gl}{2\\pi}\\tan h\\frac{2\\pi h}{L}}"
+}
