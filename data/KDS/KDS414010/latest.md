@@ -400,7 +400,7 @@ $`D`$ ：원형강관의 외측 직경
 
 ##### 4.3.3.2 콘크리트
 
-(1) 횡구속되지 않은 콘크리트의 최대압축응력과 한계변형률은 각각 <img src="../../assets/9229bb861b4537b1bd80adbf962609898a01610c7f186eba7b1a1d2bbab45532.gif" alt="KCSC image"> 및 $`\varepsilon_{cu}`$로 정의된다. 응력-변형률 관계는 KDS 14 20 20 (4.1.1) 을 따른다.
+(1) 횡구속되지 않은 콘크리트의 최대압축응력과 한계변형률은 각각 $`0-85f_{ck}`$ 및 $`\varepsilon_{cu}`$로 정의된다. 응력-변형률 관계는 KDS 14 20 20 (4.1.1) 을 따른다.
 
 (2) 강관 또는 횡철근에 의해 횡구속된 콘크리트의 최대압축응력과 한계변형률은 각각 <img src="../../assets/a053b1f49d76a4bfd42826a52ab48ba612dbbb02ae32f8efb4385ba723fa0883.gif" alt="KCSC image"> 및 <img src="../../assets/0b29c2adf4c152ba57e0b89dcdc4013110b089adb0494e3ef9e51e84ac0db0d6.gif" alt="KCSC image">로 정의된다. 응력-변형률 관계는 KDS 14 20 20을 따른다. 별도의 조사된 상세한 자료가 없는 경우, 횡구속 콘크리트의 <img src="../../assets/d8c9fd27bdb8bb824fc81454671e40693b749f7eb9df47854222e44b7ce7a390.gif" alt="KCSC image">와 <img src="../../assets/c39a005b9c852b1835f21c28fc44b3ccdaa88e49282cea7a76b87d9e744ce5f1.gif" alt="KCSC image">는 다음과 같이 구할 수 있다.
 

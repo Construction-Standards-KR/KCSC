@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "v_1 = \\frac{q_1}{t_1} = \\frac{q(t-t_2)}{(2t-t_1-t_2)t_1}"
+}

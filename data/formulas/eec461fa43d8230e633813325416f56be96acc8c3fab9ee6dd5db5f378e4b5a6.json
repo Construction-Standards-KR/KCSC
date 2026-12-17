@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{nl1} = \\frac{n_{l1}}{t_1} = \\frac{n_l(t-t_2)}{(2t-t_1-t_2)t_1}"
+}

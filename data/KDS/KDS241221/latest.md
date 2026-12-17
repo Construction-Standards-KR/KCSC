@@ -838,7 +838,7 @@ $$
 C = \frac{4}{3} \frac{v^2}{gR} \tag{4.15-1}
 $$
 
-여기서,  <img src="../../assets/2cc435c38208d6d48e0394295417dfb87ab947caaa20c7407faa215d10deb518.gif" alt="KCSC image"> = 도로 설계속도(m/s),
+여기서,  $`v`$ = 도로 설계속도(m/s),
 
 $`g`$ = 중력가속도(m/s2),
 
