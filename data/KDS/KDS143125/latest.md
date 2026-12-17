@@ -1184,7 +1184,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비                       (4.2-24)
 
-$`P_u`$ : 주강관의 소요축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">); 간격 K형 접합에서 $`P_u`$는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
+$`P_u`$ : 주강관의 소요축강도($`N`$); 간격 K형 접합에서 $`P_u`$는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
 
 $`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
@@ -1552,7 +1552,7 @@ $$
 (P_u/\phi P_n)+(M_{u-ip}/\phi M_{n-ip})^2+(M_{u-op}/\phi M_{n-op}) \le 1\cdot 0 \tag{4.2-57}
 $$
 
-여기서, $`P_u`$ : 하중조합을 사용하는 지강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+여기서, $`P_u`$ : 하중조합을 사용하는 지강관의 소요축강도 ($`N`$)
 
 <img src="../../assets/57aebff994325485bca09a2d3cbe81584476f561bc6e67fe784c92e3a3898d92.gif" alt="KCSC image"> : 4.2.2.2.2로부터 구한 설계강도
 
@@ -1580,7 +1580,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비    (4.2-59)
 
-$`P_u`$ : 주강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+$`P_u`$ : 주강관의 소요축강도 ($`N`$)
 
 $`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
@@ -1646,7 +1646,7 @@ $$
 
 여기서, <img src="../../assets/257a0e80e937c256ece198838e113bb4efe0ab759e8a016e2cae22f8f37d9038.gif" alt="KCSC image">         (4.2-63)
 
-<img src="../../assets/4e36e95c779f8858f99709a91cf27055f1fc493fcff84dae969d9fece98dd7c5.gif" alt="KCSC image"> : 휨축에 대한 지강관의 소성단면계수 (mm2)
+$`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 (mm2)
 
 <img src="../../assets/7d3f81119ca8dd388e0ec626c109ac9febc054608d55f0fe8f49f2e508832424.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 
@@ -1682,7 +1682,7 @@ $$
 
 여기서, <img src="../../assets/9299e81474a4dd499095e5d41854e96ae6da361b2c9fc35103b7c084c1499db0.gif" alt="KCSC image">           (4.2-67)
 
-<img src="../../assets/4e36e95c779f8858f99709a91cf27055f1fc493fcff84dae969d9fece98dd7c5.gif" alt="KCSC image"> : 휨축에 대한 지강관의 소성단면계수 ($`\text{mm}^2`$)
+$`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 ($`\text{mm}^2`$)
 
 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 

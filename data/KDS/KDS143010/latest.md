@@ -420,7 +420,7 @@ $`F_y`$ : 강재의 항복강도 (MPa)
 
 (2) 조립부재의 재축방향의 접합간격은 소재 세장비가 조립압축부재의 최대세장비를 초과하지 않도록 한다.
 
-(3) 단일래티스 부재의 세장비 <img src="../../assets/8e8d1544f666f5e07104237cc0437e7474061ae460953272d87e9cdec4c51f64.gif" alt="KCSC image">은 140 이하로 하고, 복래티스의 경우에는 <img src="../../assets/8e8d1544f666f5e07104237cc0437e7474061ae460953272d87e9cdec4c51f64.gif" alt="KCSC image">를 200 이하로 하며, 그 교차점을 접합한다.
+(3) 단일래티스 부재의 세장비 $`L/r`$은 140 이하로 하고, 복래티스의 경우에는 $`L/r`$를 200 이하로 하며, 그 교차점을 접합한다.
 
 (4) 압축력을 받는 래티스의 길이는 단일래티스의 경우에는 주부재와 접합되는 비지지된 대각선의 길이이며, 복래티스의 경우에는 이 길이의 70%로 한다.
 
@@ -1068,7 +1068,7 @@ $$
 
 <img src="../../assets/1ccdc4f027374261b6dd5b31430b2e59935c021d50d32292e2ba1ad57bc7e0a6.gif" alt="KCSC image"> : 기둥 복부판의 두께 (mm)
 
-<img src="../../assets/15d31da51b3e857e59e7dbec4a2cb57e85302c0672c0b3b1c701f84a0c49eaf9.gif" alt="KCSC image"> : 기둥의 항복강도 (MPa)
+$`F_{yc}`$ : 기둥의 항복강도 (MPa)
 
 ##### 4.5.7.6 패널영역의 전단강도
 
@@ -3152,7 +3152,7 @@ $$
 
 여기서, <img src="../../assets/2d2707cfb0fa95950be26adf71297ca48382213b260ad108da548d5cf67883eb.gif" alt="KCSC image"> : 지관부재의 항복강도
 
-<img src="../../assets/15d31da51b3e857e59e7dbec4a2cb57e85302c0672c0b3b1c701f84a0c49eaf9.gif" alt="KCSC image"> : 주관부재의 항복강도로 $`F_y`$와 <img src="../../assets/ff2d6a7cd1a85c90c6aed1d408a75641992f4bb4a18c99ae4f60b554f45cfd93.gif" alt="KCSC image">중  작은 값
+$`F_{yc}`$ : 주관부재의 항복강도로 $`F_y`$와 <img src="../../assets/ff2d6a7cd1a85c90c6aed1d408a75641992f4bb4a18c99ae4f60b554f45cfd93.gif" alt="KCSC image">중  작은 값
 
 θ  : 주관에 대한 지관의 경사각
 

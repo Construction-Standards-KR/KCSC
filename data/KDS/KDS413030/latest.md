@@ -7018,7 +7018,7 @@ $$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 웨브의 두께
 
-<img src="../../assets/c3c2f805e9e93d8e3e895b8386df8730cda179113684052f75776e6e199d76d5.gif" alt="KCSC image"> : 구멍의 길이
+$`L_h`$ : 구멍의 길이
 
 <img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image"> : 총 단면을 갖는 부재의 반파장 단면형상변형좌굴, 수치적으로 결정하거나 (식. 4.13-16)을 사용한다.
 
@@ -7172,7 +7172,7 @@ $$
 
 여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 웨브의 두께
 
-<img src="../../assets/c3c2f805e9e93d8e3e895b8386df8730cda179113684052f75776e6e199d76d5.gif" alt="KCSC image"> : 구멍의 길이
+$`L_h`$ : 구멍의 길이
 
 <img src="../../assets/5857ad059480564e77f58bf9a0bbcdf4fc68a7e7ee24f1d6843f4aac9ed8344c.gif" alt="KCSC image"> : 수치적이나 식 (4.13-34)를 사용함으로서 정의된 부재의 전단면에 대한 단면형상변형좌굴 반파장 길이
 

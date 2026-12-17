@@ -142,7 +142,7 @@ $$
 \tau_b = 4 (P_u / P_y) [1 - (P_u / P_y)] \tag{4.2-3}
 $$
 
-여기서, $`P_u`$ : 하중조합으로 구해진 소요축압축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+여기서, $`P_u`$ : 하중조합으로 구해진 소요축압축강도 ($`N`$)
 
 <img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 축항복강도(<img src="../../assets/470919dd58ab6ebc76269f6b623fdf95652a922a5f7239b63a7584c8ca8b73ed.gif" alt="KCSC image">) (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
@@ -362,11 +362,11 @@ $`B_2`$ : 구조물의 각 층의 층횡변위의 방향에 대한 <img src="../
 
 $`M_u`$ : 하중조합으로 구해진 소요 2차휨강도(N·mm)
 
-<img src="../../assets/ec7a9c2a8ff7b5f082949dc12fa478c7d4d6183c842c12ec863d08df1dc31a00.gif" alt="KCSC image"> : 골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+<img src="../../assets/ec7a9c2a8ff7b5f082949dc12fa478c7d4d6183c842c12ec863d08df1dc31a00.gif" alt="KCSC image"> : 골조의 횡변위가 발생할 때의 하중조합으로 구해진 1차축강도($`N`$)
 
-<img src="../../assets/59ee7beecbe200378ebee658cf6dd244654f5cf63bfa1e845514790778a2e36d.gif" alt="KCSC image"> : 골조의 횡변위가 발생하지 않을 때의 하중으로 구해진 1차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+<img src="../../assets/59ee7beecbe200378ebee658cf6dd244654f5cf63bfa1e845514790778a2e36d.gif" alt="KCSC image"> : 골조의 횡변위가 발생하지 않을 때의 하중으로 구해진 1차축강도($`N`$)
 
-$`P_u`$ : 하중조합으로 구해진 소요 2차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+$`P_u`$ : 하중조합으로 구해진 소요 2차축강도($`N`$)
 
 ##### 4.5.2.1 $`P-\delta`$효과에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">
 
