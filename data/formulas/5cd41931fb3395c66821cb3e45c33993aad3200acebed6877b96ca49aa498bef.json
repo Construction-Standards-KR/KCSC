@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta \\xi = \\begin{cases} 0.026L - 0.38, & \\text{for } 15 \\le L \\le 30m \\\\ -0.024L + 1.12, & \\text{for } 30 \\le L \\le 45m \\end{cases}"
+}
