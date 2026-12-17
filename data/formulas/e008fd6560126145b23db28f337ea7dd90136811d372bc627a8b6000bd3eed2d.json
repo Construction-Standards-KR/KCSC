@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "= \\frac{2D_c t_w}{b_{fc}t_{fc} + b_s t_s(1 - f_{DC1}/F_{yc})/3n}"
+}
