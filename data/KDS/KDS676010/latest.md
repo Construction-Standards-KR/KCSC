@@ -742,11 +742,11 @@ $$
 
 $`T`$ : 순노동시간 450분으로 가정함.
 
-<img src="../../assets/87395821af7e13988d1cd4cb94c0dd292f870efbc25a637a66f6f4dacdd21855.gif" alt="KCSC image"> : 운반거리(m)
+$`D`$ : 운반거리(m)
 
-<img src="../../assets/741e1ca4d086a199ff5483955c57dfa697644d38d0327be9df1534cdabc662fe.gif" alt="KCSC image"> : 평균속도로 트럭 250m/분
+$`\bar{V}`$ : 평균속도로 트럭 250m/분
 
-<img src="../../assets/7caebd47db81ecdc6c46bfef2c0b5ecbcedb2a330d82606faf8ee09b791588af.gif" alt="KCSC image">  : 적하 대기시간으로 토운차 6~15분, 트럭 20~25분
+$`t`$  : 적하 대기시간으로 토운차 6~15분, 트럭 20~25분
 
 <table><caption>&lt;표 4.5-6&gt; 운반방법과 특성</caption><tbody><tr> <td> 기 구 </td> <td> 규 격 </td> <td> 단위용적 (㎥) </td> <td> 적하대기시간 (분) </td> <td> 동력 </td> <td> 1㎞왕복 시간(분) </td> <td> 운반거리 (m) </td> <td> 비고 </td></tr><tr> <td> 지게 </td> <td> 가로 91㎝, 깊이 52㎝, 열린각 70˚ </td> <td> 0.04~0.05 </td> <td> 2~2.5 </td> <td> 인력 1인 어깨 </td> <td> 29 </td> <td> 50~80 </td> <td> 1㎥는 20~25짐 </td></tr><tr> <td> 목도 </td> <td> 85cm평방 </td> <td> 0.06~0.07 </td> <td> 2 </td> <td>   </td> <td> 29 </td> <td> 100 </td> <td> 1㎥는 15~18짐 </td></tr><tr> <td> 리어카 </td> <td> 2바퀴 </td> <td> 0.2~0.3 </td> <td>   </td> <td> 인력 2인 어깨 </td> <td> 28 </td> <td> 200 </td> <td>   </td></tr><tr> <td> 손수레 </td> <td> 1바퀴 </td> <td> 0.08~0.14 </td> <td> 8 </td> <td> 인 력 </td> <td> 29 </td> <td> 150 </td> <td>   </td></tr><tr> <td> 우마차 </td> <td> 4바퀴 </td> <td> 0.72 </td> <td> 8 </td> <td> 축 력 </td> <td> 27~32 </td> <td> 100~1,000 </td> <td>   </td></tr><tr> <td> 토운차 </td> <td> 2인압 </td> <td> 0.6~0.7 </td> <td> 20 </td> <td> 인 력 </td> <td> 27 </td> <td> 200~700 </td> <td>   </td></tr><tr> <td> 트럭 </td> <td> 보통 덤프차 </td> <td> 0.6~1.2 </td> <td> 7 </td> <td> 기관력 </td> <td>   </td> <td> 6,000 </td> <td>   </td></tr><tr> <td> 토운차 </td> <td> 8ton  다수연결 </td> <td> 1.2 </td> <td> 20 </td> <td> 기관력 </td> <td>   </td> <td> 4,000 </td> <td>   </td></tr><tr> <td> 스크레퍼 (카리올) </td> <td>   </td> <td> 3.0~6.5 </td> <td>   </td> <td> 기관력 </td> <td>   </td> <td> 100~500 </td> <td>   </td></tr><tr> <td> 턴아플 (모터스크레퍼) </td> <td>   </td> <td> 6.5 </td> <td>   </td> <td> 기관력 </td> <td>   </td> <td> 1,500 </td> <td>   </td></tr><tr> <td> 불도저 </td> <td>   </td> <td> 1.2~2.4 </td> <td>   </td> <td> 기관력 </td> <td>   </td> <td> 50~100 </td> <td>   </td></tr></tbody></table>
 

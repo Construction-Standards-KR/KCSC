@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{일반차량의 5년 후의 대형차량계획대수 (대/일)} = \\frac{\\text{현재대형차량대수} + 10\\text{년 후 대형차량대수}}{2} \\div \\text{차선수}"
+}
