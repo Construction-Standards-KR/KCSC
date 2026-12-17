@@ -190,9 +190,9 @@ $`V=K\left\{\sqrt{\frac{R}{\rho}G+(WR\sin\varphi)^2}-WR\sin\varphi\right\}\times
 
 $`b`$ : 등압선의 기압 (mb), $`R`$ : 등압선의 곡률 반경 (㎝),
 
-$`G`$ : 기압경도= <img src="../../assets/df825fc16af3aa1f47e48eb82bd54e457e5223af422948c8d2d10c9c7abc6f91.gif" alt="KCSC image">
+$`G`$ : 기압경도= $`\frac{1,000\Delta b}{L}(g/cm^2\cdot S^2)`$
 
-<img src="../../assets/2c8d31a5ad3cc745d3807cfea97b0495f607494708a5e447fbce4e707f1de8e7.gif" alt="KCSC image"> : 지구자전의 각속도 = 7.3 ×<img src="../../assets/ff7b6eafea3294339a6c111d8b8880625ea94be806920a63d7370b9597eb7bbd.gif" alt="KCSC image">, <img src="../../assets/6e9f3fdf2538373f188ce8eda970b29b4e21aa7e7e896f756d466961d5e413e5.gif" alt="KCSC image">  : 위도 (도), $`\Delta b`$ : 등압선간의 기압차 (mb)
+$`u`$ : 지구자전의 각속도 = 7.3 ×$`10^{-\delta}`$, $`\xi`$  : 위도 (도), $`\Delta b`$ : 등압선간의 기압차 (mb)
 
 $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
@@ -208,17 +208,17 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 다. 해안상에 풍속계가 설치되어 있는 경우
 
-<img src="../../assets/c981788d2cf4ce1d19609150a8a57e056c0b8140f95490683744793c5e8ab477.gif" alt="KCSC image"> (지상풍에 대한 해상풍의 비)은 보정하지 않는다.
+$`R_I`$ (지상풍에 대한 해상풍의 비)은 보정하지 않는다.
 
-라. <img src="../../assets/c981788d2cf4ce1d19609150a8a57e056c0b8140f95490683744793c5e8ab477.gif" alt="KCSC image">보정은 그림에 의하고 대안거리가 16㎞이내이면<img src="../../assets/c981788d2cf4ce1d19609150a8a57e056c0b8140f95490683744793c5e8ab477.gif" alt="KCSC image"> =1.2를 사용하고 <img src="../../assets/d36ed1c7cd7e3801d0bd7f1291368a6dc966b8f09cf545f5f1b9bd9c0c1f168b.gif" alt="KCSC image">&gt; 18.5m/s일 때는 <img src="../../assets/91f7ddf6c1eb8e131d388a1b4e620017d569235bf002c848e921f64ee64234ba.gif" alt="KCSC image">=0.9를 사용한다.
+라. $`R_I`$보정은 그림에 의하고 대안거리가 16㎞이내이면$`R_I`$ =1.2를 사용하고 $`U_I`$&gt; 18.5m/s일 때는 $`R_I`$=0.9를 사용한다.
 
-마. <img src="../../assets/fed0cce3166086bc3c1ded69e07a9098520780ce63f2b59d5400dc9b6f735f52.gif" alt="KCSC image"> (해수와 대기의 온도차를 고려한 보정)를 수정한다.
+마. $`R_1`$ (해수와 대기의 온도차를 고려한 보정)를 수정한다.
 
 바. 지속시간에 따른 보정을 한다.
 
 사. 다음 식으로 풍력변수를 보정한다.
 
-<img src="../../assets/117eeee24f0469eafc43363cd6de90dde42abe37bea000fd6a7989eb8710fdab.gif" alt="KCSC image">
+$`U_A = 0\cdot 71 U^{1\cdot 23}(m/s)`$
 
 (4) 취송(吹送)거리와 시간
 
@@ -226,7 +226,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 가. 등압선이 퍼져있지 않을 경우
 
-바람이 불어오는 구역의 가장자리는 소요지점을 중심으로 하여 직선자를 회전시켜 이것이 저기압(태풍)의 전면에 있어서 각각의 등압선과 <img src="../../assets/c4e3e93f8ee4df0caaf153521c97198d5bae0fc69c1604817b3d215a294bb836.gif" alt="KCSC image">에서 만나는 교점을 이은 곡면이 된다. 마찬가지로 후면의 가장자리는 저기압의 후면에 있어서의 각각의 등압선과 <img src="../../assets/8729dac4b5e165233535ba8f1206eb67f3b6bcb7a850e8e2e1501af717c3d55a.gif" alt="KCSC image">에서 만나는 경우의 곡면이다.
+바람이 불어오는 구역의 가장자리는 소요지점을 중심으로 하여 직선자를 회전시켜 이것이 저기압(태풍)의 전면에 있어서 각각의 등압선과 $`10^\circ \sim 15^\circ`$에서 만나는 교점을 이은 곡면이 된다. 마찬가지로 후면의 가장자리는 저기압의 후면에 있어서의 각각의 등압선과 $`45^\circ \sim 65^\circ`$에서 만나는 경우의 곡면이다.
 
 이 경우에 불어오는 거리는 풍향의 방향으로 측정한 두 곡면간의 거리이다.
 
@@ -238,7 +238,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 취송시간은 육상측후소의 바람에 관한 자료로부터 산정한다.
 
-단, 자세한 일기도를 얻을 수 있을 때에는 일기도에서 추정한다.  파랑의 예보 또는 추산을 할 경우에 불어오는 시간은 풍향의 변화가 ±<img src="../../assets/e5a086d1bd0c2b8e97d46d868e21b7f535f38ebc106a8f9bdcdfab3217cd1fe7.gif" alt="KCSC image">의 범위 내에 있는 시간을 사용한다.
+단, 자세한 일기도를 얻을 수 있을 때에는 일기도에서 추정한다.  파랑의 예보 또는 추산을 할 경우에 불어오는 시간은 풍향의 변화가 ±$`22^\circ 30'`$의 범위 내에 있는 시간을 사용한다.
 
 ③ 10분 평균풍속에 대한 취송시간 평균풍속의 비
 
@@ -306,41 +306,41 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 우리나라 연안의 해일 현상은 별로 없으며 대부분의 경우 기상고조현상이가 할 수 있다.
 
-해일의 파장 <img src="../../assets/6ea38551324dfa10301d8af5a9824f50fdba28a87c31d358606b3919fad7e56a.gif" alt="KCSC image">
+해일의 파장 $`L = T \cdot \sqrt{gh}`$
 
-해일의 전파속도 <img src="../../assets/24bb17d3c14789162192ed9250411ffd23f5c220a1ded65a693853c9ad71961b.gif" alt="KCSC image">
+해일의 전파속도 $`C = \sqrt{gh}`$
 
-해일의 파고변형: <img src="../../assets/f4561b7bc2b540e35507830bd60ec1817b2ba6179dd28ce89ea17f93e7e8ca7d.gif" alt="KCSC image">
+해일의 파고변형: $`\frac{H}{H_o} = (\frac{b_o}{b})^{1/2} \cdot (\frac{h_o}{h})^{1/4} - Green\text{법칙}`$
 
-여기서,  $`L`$ : 해일의 파장 (m), <img src="../../assets/ccc4d3b3fac921086e47ef61951d84330ed5d35ae047b5604fb33591b7d59585.gif" alt="KCSC image"> : 해일의 주기 (s), <img src="../../assets/3863c23a88a7482e6f973df45c43334f42834430b137d63a24ac16816654f457.gif" alt="KCSC image"> : 중력가속도 (9.8m/s²), $`h`$ : 수심 (m)
+여기서,  $`L`$ : 해일의 파장 (m), $`T`$ : 해일의 주기 (s), $`g`$ : 중력가속도 (9.8m/s²), $`h`$ : 수심 (m)
 
-<img src="../../assets/2344a1a8bb16d0638affc53e1caa73b228bc27802d3e22b9dd80036146cde726.gif" alt="KCSC image"> : 해일의 전파속도 (m/s), <img src="../../assets/654627167c6e3fccc262f0b4cdbc450a8dea26a00737cf2aa3e01cf8b6185fef.gif" alt="KCSC image"> : 소요지점의 해일의 높이 (m)
+$`C`$ : 해일의 전파속도 (m/s), $`H`$ : 소요지점의 해일의 높이 (m)
 
-<img src="../../assets/8dd60fb85a17b83d1e85522748f0271ac2a947c65b997ca8dc5701854a59bd83.gif" alt="KCSC image"> : 수심ho  만의 나비가 <img src="../../assets/4b985ba2924e97891f000d23795a44a17372f1697ca6bb6b73bd583c8a393003.gif" alt="KCSC image">인 점에서의 파고(m), $`b`$ : 소요지점의 만폭 (m),
+$`H_c`$ : 수심ho  만의 나비가 $`b_c`$인 점에서의 파고(m), $`b`$ : 소요지점의 만폭 (m),
 
-<img src="../../assets/b59d7df243eaa97cc86680556609296db10b4b8a30f470474240e3c3ea5d781c.gif" alt="KCSC image"> : 파고측정지점의 수심 (m), $`h`$ : 소요지점의 수심 (m)
+$`H_o`$ : 파고측정지점의 수심 (m), $`h`$ : 소요지점의 수심 (m)
 
 (2) 해일의 런업 (Runup)높이
 
 해안경사가 1 : 30인 경우
 
-<img src="../../assets/51d406a484f98af0bc27f1bbf767f20ad81dafa74285362a33b2410393276a3c.gif" alt="KCSC image">
+$`\frac{R}{H} = 0.381(\frac{H}{L})^{-0.316}`$
 
 해안경사가 1 : 60인 경우
 
-<img src="../../assets/160aab1eb3d5f92972ceb2116c287f2aa19d136b9cf486f6f5f5d71f46e578f0.gif" alt="KCSC image">
+$`\frac{R}{H} = 0.206(\frac{H}{L})^{-0.316}`$
 
 여기서, $`R`$ : 정수면으로부터 측정한 해일의 런업 한계 높이(m)
 
-<img src="../../assets/654627167c6e3fccc262f0b4cdbc450a8dea26a00737cf2aa3e01cf8b6185fef.gif" alt="KCSC image"> : 임의점의 압력 (m), $`L`$ : 파고측정점에서의 파장 (m)
+$`H`$ : 임의점의 압력 (m), $`L`$ : 파고측정점에서의 파장 (m)
 
 (3) 해일의 수평압력
 
-<img src="../../assets/957fa6b7adfe6d8e976c9086e754a3e4f574ba51d4164383a99ea1732fc8d80e.gif" alt="KCSC image">
+$`P = \frac{W}{2} \cdot H`$
 
-여기서,  <img src="../../assets/fe1db5ea498718b16278ed022fecb4804d83b74fb618828bd69a898e0d615f48.gif" alt="KCSC image"> : 해일가 구조물에 작용하는 수평압력 (tf/㎡)
+여기서,  $`F`$ : 해일가 구조물에 작용하는 수평압력 (tf/㎡)
 
-<img src="../../assets/2c8d31a5ad3cc745d3807cfea97b0495f607494708a5e447fbce4e707f1de8e7.gif" alt="KCSC image"> : 해수단위중량 (tf/㎡), <img src="../../assets/654627167c6e3fccc262f0b4cdbc450a8dea26a00737cf2aa3e01cf8b6185fef.gif" alt="KCSC image"> : 구조물 전면의 파고(m)
+$`u`$ : 해수단위중량 (tf/㎡), $`H`$ : 구조물 전면의 파고(m)
 
 (4) 부진동(副振動)에 의한 편차
 
@@ -352,9 +352,9 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 ① 물결파랑에 의한 수면상승은 수면이 평형상태에 도달하는 데 충분한 기간동안의 많은 파동의 운동을 포함하고 있으며 평형을 이루는데 필요한 시간은 알려지지 않았지만 최소한 1시간정도라고 한다.
 
-② 또한 스펙트럼상에서 매우 파고가 큰 것은 빈번하게 발생되지 않으므로 수면상승에 현저한 영향을 미치지 못하는 유의파고(<img src="../../assets/f186421c8f22f60564d0842adb620da1c78d1e69ed2a855c569b74316295e25d.gif" alt="KCSC image">)를 설계에 적용하여도 무방하다.
+② 또한 스펙트럼상에서 매우 파고가 큰 것은 빈번하게 발생되지 않으므로 수면상승에 현저한 영향을 미치지 못하는 유의파고($`H_{s}`$)를 설계에 적용하여도 무방하다.
 
-③ 해안상에 파랑의 런업에 의해서 도달되는 최고높이를 구하려면 파랑에 의한 수면상승 (<img src="../../assets/27e63f3a41f7de3249271ce68e6dacf99fe2f841a712008b52597d016e25a6be.gif" alt="KCSC image">) 및 기타 영향인자(천문조 바람에 의한 수면상승 등)에 의해 발생되는 런업의 높이를 추정해야 한다.
+③ 해안상에 파랑의 런업에 의해서 도달되는 최고높이를 구하려면 파랑에 의한 수면상승 ($`H_{m0}`$) 및 기타 영향인자(천문조 바람에 의한 수면상승 등)에 의해 발생되는 런업의 높이를 추정해야 한다.
 
 가. 단색파에 의한 수면상승
 
@@ -370,7 +370,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 파랑에 관한 제원가운데 설계에 필요한 항목 및 기호는 다음과 같은 것으로 한다.
 
-파고H(m), 수심d(m), 제방선에 대한 파향(<img src="../../assets/291720a20aed4749d1ba1ee0a2725448448f3035476ed039208afc2a1ed518ff.gif" alt="KCSC image">), 파장$`L`$(m), 주기 <img src="../../assets/ccc4d3b3fac921086e47ef61951d84330ed5d35ae047b5604fb33591b7d59585.gif" alt="KCSC image">(<img src="../../assets/aecdd6d2ab0ab53db92f7f1b93b07026bee210150decccd28fd0c25d8f0e98a9.gif" alt="KCSC image">), 파속<img src="../../assets/2344a1a8bb16d0638affc53e1caa73b228bc27802d3e22b9dd80036146cde726.gif" alt="KCSC image">(m/s), 파력 <img src="../../assets/fe1db5ea498718b16278ed022fecb4804d83b74fb618828bd69a898e0d615f48.gif" alt="KCSC image">(tf/㎡), 런업 (Run up), 높이$`R`$(m), 월파량 <img src="../../assets/10dcb25e7c898e146262ee086e8037b5a1040642c39919fc93ead23e897c252a.gif" alt="KCSC image">(㎥), 전에너지(1파장당) <img src="../../assets/1bbf347f48892b91a413ac7f1d68117a4bffccc2bbdd19451be687b7de9c34de.gif" alt="KCSC image">(tfm), 단위시간에 단위나비(폭)를 수송할 수 있는 평균에너지 <img src="../../assets/2c8d31a5ad3cc745d3807cfea97b0495f607494708a5e447fbce4e707f1de8e7.gif" alt="KCSC image"> (tfm), 해수단위중량 w(1.03tf㎥), 중력가속도 g(m/s²), 원주<img src="../../assets/e6d3b6ecfa6dc8ded4898fee9f67287ed7d50fcd99d2f15cd505a2d171018924.gif" alt="KCSC image">, 심해파 제원은 기호의 아래에 첨자 <img src="../../assets/9be1b7f9d94c36e1405e79ea647c681f08a741c842209130280cf67347e27c9a.gif" alt="KCSC image">을 붙이고 쇄파제원은 첨자를 붙이지 않는다.
+파고H(m), 수심d(m), 제방선에 대한 파향($`\theta`$), 파장$`L`$(m), 주기 $`T`$($`s`$), 파속$`C`$(m/s), 파력 $`F`$(tf/㎡), 런업 (Run up), 높이$`R`$(m), 월파량 $`Q`$(㎥), 전에너지(1파장당) $`E`$(tfm), 단위시간에 단위나비(폭)를 수송할 수 있는 평균에너지 $`u`$ (tfm), 해수단위중량 w(1.03tf㎥), 중력가속도 g(m/s²), 원주$`\pi`$, 심해파 제원은 기호의 아래에 첨자 $`c`$을 붙이고 쇄파제원은 첨자를 붙이지 않는다.
 
 <img src="../../assets/da90241a2f5594af10cc62f4c93f7c92de3e3e44fc045c20420b2b2c393017e3.png" alt="KCSC image">
 
@@ -518,9 +518,9 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 (나) 준강체 : H₁∼ <img src="../../assets/96796ca6222107ba92629db48d0e9bbb901b5974794e2be550f6ab1a5c64def6.gif" alt="KCSC image">
 
-(다) 소성체 : <img src="../../assets/1c7228cf2666c37a51ba98d244a97f6e0a797c4e6851657caa8c15ec65bcb44d.gif" alt="KCSC image"> ∼ <img src="../../assets/f186421c8f22f60564d0842adb620da1c78d1e69ed2a855c569b74316295e25d.gif" alt="KCSC image">
+(다) 소성체 : <img src="../../assets/1c7228cf2666c37a51ba98d244a97f6e0a797c4e6851657caa8c15ec65bcb44d.gif" alt="KCSC image"> ∼ $`H_{s}`$
 
-사석재는 소성체로 간주하고 <img src="../../assets/1c7228cf2666c37a51ba98d244a97f6e0a797c4e6851657caa8c15ec65bcb44d.gif" alt="KCSC image"> 또는 <img src="../../assets/f186421c8f22f60564d0842adb620da1c78d1e69ed2a855c569b74316295e25d.gif" alt="KCSC image">의 선택은 다음 사항을 고려하여 결정한다.
+사석재는 소성체로 간주하고 <img src="../../assets/1c7228cf2666c37a51ba98d244a97f6e0a797c4e6851657caa8c15ec65bcb44d.gif" alt="KCSC image"> 또는 $`H_{s}`$의 선택은 다음 사항을 고려하여 결정한다.
 
 (라) 구조물의 중요도 및 유지관리, 배후지의 경제가치의 대소
 
@@ -576,11 +576,11 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 여기서,  <img src="../../assets/1af6c8d79a897ebb7507a0de3859f28f83b8930a871b7134fd5316dda6b6fca3.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/64801e45a04d91ca9d4ddb651567a28c7d8c820fcbd1b2c4cad96c0ff8d55d3b.gif" alt="KCSC image"> : 천수계수, <img src="../../assets/654627167c6e3fccc262f0b4cdbc450a8dea26a00737cf2aa3e01cf8b6185fef.gif" alt="KCSC image">  : 소요위치에 대한 파고 (m)
+여기서,  <img src="../../assets/64801e45a04d91ca9d4ddb651567a28c7d8c820fcbd1b2c4cad96c0ff8d55d3b.gif" alt="KCSC image"> : 천수계수, $`H`$  : 소요위치에 대한 파고 (m)
 
-<img src="../../assets/8dd60fb85a17b83d1e85522748f0271ac2a947c65b997ca8dc5701854a59bd83.gif" alt="KCSC image"> : 심해에서의 파고 (m), <img src="../../assets/9c6b4baa3b31881805e4382b16e8867136877d9d492c76c5b13b5b9293513c66.gif" alt="KCSC image"> : 심해파랑의 속도 (m/s),
+$`H_c`$ : 심해에서의 파고 (m), <img src="../../assets/9c6b4baa3b31881805e4382b16e8867136877d9d492c76c5b13b5b9293513c66.gif" alt="KCSC image"> : 심해파랑의 속도 (m/s),
 
-<img src="../../assets/2344a1a8bb16d0638affc53e1caa73b228bc27802d3e22b9dd80036146cde726.gif" alt="KCSC image">  : 소요위치의 파랑의 속도 (m/s)
+$`C`$  : 소요위치의 파랑의 속도 (m/s)
 
 ② 굴절에 의한 파향(波向) 변화
 
@@ -668,7 +668,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 <img src="../../assets/a85f92ab75a55949404dbf47595f739cc178f7b37d2edbf3c1a39ad5bcb0acb9.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/291720a20aed4749d1ba1ee0a2725448448f3035476ed039208afc2a1ed518ff.gif" alt="KCSC image"> : 구조물의 경사각, <img src="../../assets/de2e36c26d8b5cbdcf61d2a009992e745303b640796e5253ef6f4a296649daad.gif" alt="KCSC image"> : 입사파고 (m),  <img src="../../assets/c70f399d75b1fe730f9d6684d47b0239a79bf621749d9e13ba917e473ad8ebcc.gif" alt="KCSC image"> : 심해파의 파장 (m)
+여기서,  $`\theta`$ : 구조물의 경사각, <img src="../../assets/de2e36c26d8b5cbdcf61d2a009992e745303b640796e5253ef6f4a296649daad.gif" alt="KCSC image"> : 입사파고 (m),  <img src="../../assets/c70f399d75b1fe730f9d6684d47b0239a79bf621749d9e13ba917e473ad8ebcc.gif" alt="KCSC image"> : 심해파의 파장 (m)
 
 나. X = <img src="../../assets/90989d9d4c7f2c67445ad786172574f8c438b5a4bc11ef889b5cbd4d43e826b8.gif" alt="KCSC image">
 
@@ -736,11 +736,11 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 <img src="../../assets/38be29183f65b02a5c0c8ba09045cfe244c37adfc1633d1ba08877acf892e39b.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/2c8d31a5ad3cc745d3807cfea97b0495f607494708a5e447fbce4e707f1de8e7.gif" alt="KCSC image"> : 피복층의 개당중량 (tf), <img src="../../assets/fdd062d913e1aa108ca5f121f762b8ea68be14c3a2813611d6f9e07aefe4d7b4.gif" alt="KCSC image"> : 피복공의 공기중 단위중량 (tf/㎥)
+여기서,  $`u`$ : 피복층의 개당중량 (tf), <img src="../../assets/fdd062d913e1aa108ca5f121f762b8ea68be14c3a2813611d6f9e07aefe4d7b4.gif" alt="KCSC image"> : 피복공의 공기중 단위중량 (tf/㎥)
 
-<img src="../../assets/611e533c12ba755c0592c488f5123420927647c76eec59a85ddeef5fd2664b9a.gif" alt="KCSC image"> : 피복공의 해수에 대한 비중 (<img src="../../assets/d338e9b839d6d39977d057a28911e949f9dcbe3b0ce798bf347da7814643d29b.gif" alt="KCSC image">), <img src="../../assets/291720a20aed4749d1ba1ee0a2725448448f3035476ed039208afc2a1ed518ff.gif" alt="KCSC image"> : 구조물 경사각,
+<img src="../../assets/611e533c12ba755c0592c488f5123420927647c76eec59a85ddeef5fd2664b9a.gif" alt="KCSC image"> : 피복공의 해수에 대한 비중 (<img src="../../assets/d338e9b839d6d39977d057a28911e949f9dcbe3b0ce798bf347da7814643d29b.gif" alt="KCSC image">), $`\theta`$ : 구조물 경사각,
 
-<img src="../../assets/654627167c6e3fccc262f0b4cdbc450a8dea26a00737cf2aa3e01cf8b6185fef.gif" alt="KCSC image"> : 설계파고 (m), <img src="../../assets/571ef2236177d88ae55ec5fef5a8d8ee5c49848d7d77be5ba9899a46f468de1e.gif" alt="KCSC image"> : 안정계수
+$`H`$ : 설계파고 (m), <img src="../../assets/571ef2236177d88ae55ec5fef5a8d8ee5c49848d7d77be5ba9899a46f468de1e.gif" alt="KCSC image"> : 안정계수
 
 (11) 런업 (Run up) 높이
 
@@ -810,7 +810,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 <img src="../../assets/76d17067d28d2d48facfcde20e3f7925185c78befb29ec552cb496fd8a793581.gif" alt="KCSC image"> : 쇄파선에서의 파봉과 물가선과 이루는 각 (˚)
 
-<img src="../../assets/ccc4d3b3fac921086e47ef61951d84330ed5d35ae047b5604fb33591b7d59585.gif" alt="KCSC image"> : 파랑의 주기 (s), <img src="../../assets/3863c23a88a7482e6f973df45c43334f42834430b137d63a24ac16816654f457.gif" alt="KCSC image"> : 9.8 m/s²,  <img src="../../assets/76d17067d28d2d48facfcde20e3f7925185c78befb29ec552cb496fd8a793581.gif" alt="KCSC image">  값은 원칙적으로 굴절도에서 구한다.
+$`T`$ : 파랑의 주기 (s), $`g`$ : 9.8 m/s²,  <img src="../../assets/76d17067d28d2d48facfcde20e3f7925185c78befb29ec552cb496fd8a793581.gif" alt="KCSC image">  값은 원칙적으로 굴절도에서 구한다.
 
 ② 취송류의 추정
 
@@ -822,7 +822,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 <img src="../../assets/758338edb8d6a3cd3992fe0dc3593e98e3ab9f4847d1edfca6676823863b2dfe.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/73689d853f2d46105db561fa88a3382deed35f7443b1eff091a07b83dbf43072.gif" alt="KCSC image"> : 마칠심도 (m), <img src="../../assets/6e9f3fdf2538373f188ce8eda970b29b4e21aa7e7e896f756d466961d5e413e5.gif" alt="KCSC image"> : 그 점의 위도 (。), $`\bar{U}`$ : 풍속 (m/s)
+여기서,  <img src="../../assets/73689d853f2d46105db561fa88a3382deed35f7443b1eff091a07b83dbf43072.gif" alt="KCSC image"> : 마칠심도 (m), $`\xi`$ : 그 점의 위도 (。), $`\bar{U}`$ : 풍속 (m/s)
 
 ③ 조석류의 추정
 
@@ -832,7 +832,7 @@ $`L`$ : 등압선 간격 (㎝), $`t`$ : 온도 (℃), $`K`$ : 보정계수
 
 <img src="../../assets/3c2b2db179cb9fbf96c0ff8922d287e2001697475af6e2183bb6db5515a8dece.gif" alt="KCSC image">
 
-여기서,  $`\bar{V}`$ : 조석류의 최대류속 (m/s), <img src="../../assets/3863c23a88a7482e6f973df45c43334f42834430b137d63a24ac16816654f457.gif" alt="KCSC image"> : 중력가속도 (m/s²), $`R`$ : 조권(潮卷) (m)
+여기서,  $`\bar{V}`$ : 조석류의 최대류속 (m/s), $`g`$ : 중력가속도 (m/s²), $`R`$ : 조권(潮卷) (m)
 
 $`h`$ : 수로의 평균수심 (m)
 
@@ -840,7 +840,7 @@ $`h`$ : 수로의 평균수심 (m)
 
 <img src="../../assets/83a112df23281ce338ebed95eab20e6fccaa745723d46d6799457b2d2e22482c.gif" alt="KCSC image">
 
-여기서,  $`\bar{V}`$ : 조석류의 유속 (m/s), <img src="../../assets/3863c23a88a7482e6f973df45c43334f42834430b137d63a24ac16816654f457.gif" alt="KCSC image"> : 중력가속도 (m/s²),
+여기서,  $`\bar{V}`$ : 조석류의 유속 (m/s), $`g`$ : 중력가속도 (m/s²),
 
 ξ : 평균수면에서 측정한 높은쪽의 해면상승량 (m),
 
@@ -848,7 +848,7 @@ $`h`$ : 수로의 평균수심 (m)
 
 (단 해면이 평균 수면이하의 경우에는 부호를 취함),
 
-<img src="../../assets/2344a1a8bb16d0638affc53e1caa73b228bc27802d3e22b9dd80036146cde726.gif" alt="KCSC image"> : 계수 해협이 길고 큰 경우 C &lt; 1.0 해협이 좁고 짧을때 C ≒ 1.0
+$`C`$ : 계수 해협이 길고 큰 경우 C &lt; 1.0 해협이 좁고 짧을때 C ≒ 1.0
 
 ④ 하구밀도류
 
@@ -866,7 +866,7 @@ $`h`$ : 수로의 평균수심 (m)
 
 여기서,  <img src="../../assets/a1d841f39b612fe399a89c66c562872047cf2cc5e7070333555c810d78273e0c.gif" alt="KCSC image">,  $`L`$ : 한계조건에 있는 염수쐐기의 길이 (m),
 
-<img src="../../assets/81f325a47f045950fbeb6c3f9f8d61f71f63a71c9deb8c5caab49856c64d310f.gif" alt="KCSC image"> : 하수의 밀도 (kgf/㎥),  <img src="../../assets/75ff2e0da690a5c1c69371c412a9e0bb4c45b6581394d306cb91afaf7470457c.gif" alt="KCSC image"> : 해수의 밀도 (kgf/㎥), <img src="../../assets/3863c23a88a7482e6f973df45c43334f42834430b137d63a24ac16816654f457.gif" alt="KCSC image"> : 중력 가속도 (m/s²)
+<img src="../../assets/81f325a47f045950fbeb6c3f9f8d61f71f63a71c9deb8c5caab49856c64d310f.gif" alt="KCSC image"> : 하수의 밀도 (kgf/㎥),  <img src="../../assets/75ff2e0da690a5c1c69371c412a9e0bb4c45b6581394d306cb91afaf7470457c.gif" alt="KCSC image"> : 해수의 밀도 (kgf/㎥), $`g`$ : 중력 가속도 (m/s²)
 
 $`h`$ : 소요단면에서의 전수심 (m), <img src="../../assets/da76b4aa30098c539a265e01c9ebf3e3c3e36f09fb8a06214b69496ef4c381a6.gif" alt="KCSC image"> : 무감조구역의 하수유속 (m/s)
 
@@ -926,7 +926,7 @@ $`h`$ : 소요단면에서의 전수심 (m), <img src="../../assets/da76b4aa3009
 
 계산할 때는 우선 설계에 쓰이는 심해파로 부터 굴절, 회절, 수심변화, 쇄파 기타시설물 등의 영향을 고려하여 방조제 예정선 전면의 파고에 대한제원을 구하여 그 제원 또는 그것에 상당하는 심해파(Ho')의 제원으로부터 쇄파고와 런업의 높이를 구한다.
 
-② 방조제의 제항표고 결정을 위한 런업높이 추정과 피복공의 규모 및 규격결정에 쓰이는 파고는 일반적으로 유의파 (<img src="../../assets/f186421c8f22f60564d0842adb620da1c78d1e69ed2a855c569b74316295e25d.gif" alt="KCSC image">)를 채택하여도 무방하나 2.1.4항에서 언급한 바와 같이 방조제의 규모가 크거나 간척지의 중요도에 따라 Hs∼H5 범위 내에서 채택할 수 있다. 방조내에 공업단지, 도시개발 등 중요한 시설이 계획된 경우에는 모형실험을 통하여 설계파를 결정하여야한다.
+② 방조제의 제항표고 결정을 위한 런업높이 추정과 피복공의 규모 및 규격결정에 쓰이는 파고는 일반적으로 유의파 ($`H_{s}`$)를 채택하여도 무방하나 2.1.4항에서 언급한 바와 같이 방조제의 규모가 크거나 간척지의 중요도에 따라 Hs∼H5 범위 내에서 채택할 수 있다. 방조내에 공업단지, 도시개발 등 중요한 시설이 계획된 경우에는 모형실험을 통하여 설계파를 결정하여야한다.
 
 (7) 여유고 및 장기침하
 
@@ -1720,7 +1720,7 @@ k : 높이가중지수
 
 ③ 편심하중을 받을 때의 지지력
 
-구조물의 접지압 (<img src="../../assets/d6e993ea43e27003a27bec23eccc93a45d11ccc9c227c7d211d950d5fc2b9878.gif" alt="KCSC image">)은 구조물의 총하중 (<img src="../../assets/fe1db5ea498718b16278ed022fecb4804d83b74fb618828bd69a898e0d615f48.gif" alt="KCSC image">)이 푸팅 중심에 작용할 때는 <img src="../../assets/a53653cf51fd9a597b363a009587a243acbe331ab008658e0d4a5f8414be8703.gif" alt="KCSC image">로 되나 편심하중이 작용할 때는 편심거리가 멀어질수록 최대접지압 (<img src="../../assets/a03c7ed6c64b57b8350a9d503a1d839f9a2c8b12dfa8ad2d0dfbc4c91c985201.gif" alt="KCSC image">)은 더욱 커진다. 그러므로 구조물을 설계할 때에는 가급적 편심거리를 짧게 해야 한다.
+구조물의 접지압 (<img src="../../assets/d6e993ea43e27003a27bec23eccc93a45d11ccc9c227c7d211d950d5fc2b9878.gif" alt="KCSC image">)은 구조물의 총하중 ($`F`$)이 푸팅 중심에 작용할 때는 <img src="../../assets/a53653cf51fd9a597b363a009587a243acbe331ab008658e0d4a5f8414be8703.gif" alt="KCSC image">로 되나 편심하중이 작용할 때는 편심거리가 멀어질수록 최대접지압 (<img src="../../assets/a03c7ed6c64b57b8350a9d503a1d839f9a2c8b12dfa8ad2d0dfbc4c91c985201.gif" alt="KCSC image">)은 더욱 커진다. 그러므로 구조물을 설계할 때에는 가급적 편심거리를 짧게 해야 한다.
 
 다) 기초의 침하
 
