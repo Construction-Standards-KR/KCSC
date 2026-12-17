@@ -148,7 +148,7 @@ $$
 
 그림 4.1-1 피로강도곡선
 
-(4) <img src="../../assets/8f025028ecc279a1c20851828ac269f37484a7befbb3115bcb58eef1e07ccffd.gif" alt="KCSC image">이 <img src="../../assets/bb4b061fbe6eaa3838705c46581aa03a9fd1a2133cbcd2a42ba7143385ccf50e.gif" alt="KCSC image">을 초과하거나 트럭 교통량을 명확히 규정할 수 없는 경우는 표 4.1-3에 주어진 무한수명에 해당하는 공칭 피로강도 <img src="../../assets/37839d4d1d5d086e175c6c07c3787f6e2f692ad24bba0857ffe732cd8d2a6247.gif" alt="KCSC image">를 적용할 수 있다.
+(4) $`N`$이 <img src="../../assets/bb4b061fbe6eaa3838705c46581aa03a9fd1a2133cbcd2a42ba7143385ccf50e.gif" alt="KCSC image">을 초과하거나 트럭 교통량을 명확히 규정할 수 없는 경우는 표 4.1-3에 주어진 무한수명에 해당하는 공칭 피로강도 <img src="../../assets/37839d4d1d5d086e175c6c07c3787f6e2f692ad24bba0857ffe732cd8d2a6247.gif" alt="KCSC image">를 적용할 수 있다.
 
 (5) 불연속된 판에 의해 하중을 받고 응력방향과 수직한 방향으로 필릿용접 또는 부분용입 그루브용접 연결된 상세부 모재에 대한 공칭피로강도는 다음과 같다.
 

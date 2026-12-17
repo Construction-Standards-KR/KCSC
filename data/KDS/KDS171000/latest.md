@@ -412,7 +412,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 그림 4.2-1 가속도표준설계응답스펙트럼(암반지반)
 
-<table><caption> 표 4.2-5 가속도표준설계응답스펙트럼 전이주기 </caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> <img src="../../assets/34e7d3298bc04bd8ea3ca2596021aa4679bf07600d082e7ad751c3588abfb3e7.gif" alt="KCSC image"> (단주기스펙트럼 증폭계수) </td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td> <img src="../../assets/f07a289f89c44a127c2810c546a508971a5aa4f23742c002514d4b9e80931806.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b2412b0a776dd0e2c682db3b226c13ec5c50175ab59319a3e5e44414c9484798.gif" alt="KCSC image"> </td> <td> <img src="../../assets/3aa5928417f95e5b4b125086103482b6f35ad6e5af7c4b662e1022bec21ec6d1.gif" alt="KCSC image"> </td></tr><tr> <td> 수 평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
+<table><caption> 표 4.2-5 가속도표준설계응답스펙트럼 전이주기 </caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> <code>\alpha_A</code> (단주기스펙트럼 증폭계수) </td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td> <img src="../../assets/f07a289f89c44a127c2810c546a508971a5aa4f23742c002514d4b9e80931806.gif" alt="KCSC image"> </td> <td> <code>T_S</code> </td> <td> <code>T_L</code> </td></tr><tr> <td> 수 평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
 
 <table><caption> 표 4.2-6 주기영역별 설계스펙트럼가속도(<code>S_a</code>)</caption><tbody><tr> <td> 주기(<code>T</code>, sec) </td> <td> <code>0 \le T \le T_0</code> </td> <td> <code>T_0 \le T \le T_g</code> </td> <td> <code>T_g \le T \le T_L</code> </td> <td> <code>T_L \le T</code> </td></tr><tr> <td> 설계스펙트럼가속도 (<code>S_a</code>, g) </td> <td> <code>(1+30T)\times S</code> </td> <td> <code>2.8S</code> </td> <td> <code>\frac{0.84}{T}\times S</code> </td> <td> <code>\frac{2.52}{T^2}\times S</code> </td></tr></tbody></table>
 
@@ -430,7 +430,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 그림 4.2-2 가속도표준설계응답스펙트럼(토사지반)
 
-② 유효수평지반가속도(<img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)에 따른 단주기지반증폭계수(<img src="../../assets/688612e17950bb40ffc7aa3e84aa472c3d4d64ae62fd5834839bb747a1a84d2e.gif" alt="KCSC image">)와 장주기지반증폭계수(<img src="../../assets/6046e406d528a4ef41bb4b7347913ecd8d1d0d6e934e68f95dcd6292dbae22b5.gif" alt="KCSC image">)는 표 4.2-8을 이용하여 결정한다. 유효수평지반가속도(<img src="../../assets/04ea4030a8162caab734b2c418482f68a77c45156ad0dd924c140f0395fc8795.gif" alt="KCSC image">)의 값이 중간 값에 해당할 경우 직선보간하여 결정한다.
+② 유효수평지반가속도($`S`$)에 따른 단주기지반증폭계수($`F_a`$)와 장주기지반증폭계수($`F_v`$)는 표 4.2-8을 이용하여 결정한다. 유효수평지반가속도($`S`$)의 값이 중간 값에 해당할 경우 직선보간하여 결정한다.
 
 <table><caption>표 4.2-8 지반증폭계수(<code>F_a</code> 및 <code>F_v</code>)</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 단주기지반증폭계수, <code>F_a</code> </td> <td colspan="3"> 장주기지반증폭계수, <code>F_v</code> </td></tr><tr> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td></tr><tr> <td> <code>S_2</code> </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td> <code>S_4</code> </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td> <code>S_5</code> </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr></tbody></table>
 

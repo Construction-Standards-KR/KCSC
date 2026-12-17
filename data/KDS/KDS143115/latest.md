@@ -242,7 +242,7 @@ $`K'`$ : 기둥의 유효길이계수
 
 그림 4.3-2 가새가 없는 뼈대의 유효길이계수를 계산하기 위한 차트
 
-②  그림 4.3-1 및 4.3-2를 이용하여 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">를 계산할 경우, 모든 절점들은 강하게 결속되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.3-2와 같이 수정할 필요가 있다. 즉 상대 강성비인 <img src="../../assets/a43ddfc530ca63f0a7ce72bdb94b15916a5ce393d7e38c4826947856220409c1.gif" alt="KCSC image">값 계산시, 실제 거더길이 <img src="../../assets/c0e5cec8be56dafd21b2bec7270a3a4fa7693e5ee3e2db74f7bbc9169f2ed7a2.gif" alt="KCSC image">대신에 수정 거더길이 <img src="../../assets/655e879d30037fe78d2e8042de614cd78d31829cb26c7df28c2cbeb1a616d676.gif" alt="KCSC image">을 적용하여야 한다.
+②  그림 4.3-1 및 4.3-2를 이용하여 $`K'`$를 계산할 경우, 모든 절점들은 강하게 결속되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.3-2와 같이 수정할 필요가 있다. 즉 상대 강성비인 $`G`$값 계산시, 실제 거더길이 <img src="../../assets/c0e5cec8be56dafd21b2bec7270a3a4fa7693e5ee3e2db74f7bbc9169f2ed7a2.gif" alt="KCSC image">대신에 수정 거더길이 <img src="../../assets/655e879d30037fe78d2e8042de614cd78d31829cb26c7df28c2cbeb1a616d676.gif" alt="KCSC image">을 적용하여야 한다.
 
 <table><caption>표 4.3-2 거더의 수정길이 <code>L_e'</code></caption><tbody><tr> <td> 원단의 경계조건 </td> <td> 브레이싱이 설치된 뼈대구조 </td> <td> 브레이싱이 없는 뼈대구조 </td></tr><tr> <td> 고정단 </td> <td> <code>0.5 L_e</code> </td> <td> 1.5<code>L_2</code> </td></tr><tr> <td> 힌지단 </td> <td> <code>L_2/1.5</code> </td> <td> 2.0<code>L_2</code> </td></tr></tbody></table>
 

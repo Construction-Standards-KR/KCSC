@@ -624,7 +624,7 @@ $`N_{CL}`$            =무한수명공칭피로강도(<img src="../../assets/6ed
 
 그림 4.2-1  피로강도곡선
 
-③<img src="../../assets/a13bed9cdb9841ffcc56496ff466ba97d4f0f5a51324da172e275fcaa450fbf4.gif" alt="KCSC image">이 <img src="../../assets/4b7dc6a94971267358a0dfb4ed6740418086336df1a8cdf0eb074c3586482c78.gif" alt="KCSC image">을 초과하거나 트럭교통량을 명확히 규정할 수 없는 경우는 표 4.2-5에 주어진 무한수명에 해당하는 공칭 피로강도 <img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">를 적용할 수 있다.
+③$`N`$이 $`N_{CL}`$을 초과하거나 트럭교통량을 명확히 규정할 수 없는 경우는 표 4.2-5에 주어진 무한수명에 해당하는 공칭 피로강도 <img src="../../assets/6ed983a974b00463b392d968536ab0a8fabbe42174b40d9496c0ced1f14f138f.gif" alt="KCSC image">를 적용할 수 있다.
 
 ④불연속된 판에 의해 하중을 받고 응력 방향과 수직한 방향으로 필릿용접 또는 부분용입그루브용접 연결된 상세부 모재 및 용접금속에 대한 공칭피로강도는 다음과 같다.
 
