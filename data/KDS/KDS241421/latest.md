@@ -4889,35 +4889,35 @@ $$
 F_{btd} = l_{td} d_{b,t} \sigma_{td} \le F_{wd} \tag{4.5-6}
 $$
 
-여기서, $`F_{wd}`$ = 용접의 설계전단강도(항복력 $`A_s f_y`$에 계수를 곱하여 정한다. 예를 들어 <img src="../../assets/2662470c3d713c8f07d02df8e5388f5e268b34b963e54785537dd3755c56c8d3.gif" alt="KCSC image">, $`A_s`$는 정착철근의 단면적, <img src="../../assets/6bde0394f2538ff300bd36d27786929267df4f7d6f72de721b19f915ebc65507.gif" alt="KCSC image">는 설계 항복강도)
+여기서, $`F_{wd}`$ = 용접의 설계전단강도(항복력 $`A_s f_y`$에 계수를 곱하여 정한다. 예를 들어 $`0.5A_s f_{yd}`$, $`A_s`$는 정착철근의 단면적, $`f_{yd}`$는 설계 항복강도)
 
-<img src="../../assets/b56585c0fce12da5524155fc3ecf862643b20122b732dcd601a299dc233f2c18.gif" alt="KCSC image"> = 횡방향 철근의 설계길이
+$`l_{yd}`$ = 횡방향 철근의 설계길이
 
-<img src="../../assets/9b1f0796a4c0d90ae7cb42a0af19ae0a5e5b8d0cc420a9f0d46e98a7c46bec5f.gif" alt="KCSC image">  = 횡방향 철근의 길이
+$`l_{b,t}`$  = 횡방향 철근의 길이
 
-<img src="../../assets/2bb128173b9fea02d79447d92a07d9e94cf87b9b797b8f51be1e7ea94ef268a5.gif" alt="KCSC image"> = 횡방향 철근의 지름
+$`d_{b,t}`$ = 횡방향 철근의 지름
 
-$`\mu`$  = 함수 (<img src="../../assets/f913fae936695052d5868a36fe5ee21756d38c7f2cf233a11bcc7b3b646a05e2.gif" alt="KCSC image">)
+$`\mu`$  = 함수 ($`y = 0.015 + 0.14e^{(-0.13x)}`$)
 
-$`\mathcal{X}`$  = 형상과 관련 있는 함수(<img src="../../assets/882d1df70b86c228df0b8464b310823a57f3b7c2feb177f90d53447a126ce85d.gif" alt="KCSC image">)
+$`\mathcal{X}`$  = 형상과 관련 있는 함수($`x = 2/(c/d_{b,t}) + 1`$)
 
 $`c`$  = 양쪽철근에 수직한 콘크리트 피복두께
 
 (3) 같은 크기의 두 철근이 정착되는 철근의 맞은 편에 용접되는 경우의 정착력은 식 (4.5-6) 값의 두 배로 한다.
 
-(4) 두 철근이 <img src="../../assets/e32b229785dbe1407d098d22e67173a1ab3605af97a40fa4ad873238b8818216.gif" alt="KCSC image">의 최소 간격으로 같은 면에 용접되는 경우에는 정착력을 1.4배 한다.
+(4) 두 철근이 $`3d_b`$의 최소 간격으로 같은 면에 용접되는 경우에는 정착력을 1.4배 한다.
 
-(5) 공칭지름 12mm 이하의 <img src="../../assets/f3e71e5099b416ceaae339ec547223da87bab9855eae4c53e096014da5ccbd0a.gif" alt="KCSC image"> 철근의 경우, 용접된 횡철근의 정착력은 주로 용접 조인트의 설계강도에 의해 결정 된다. 최대 지름 12 mm의 용접된 횡철근의 정착력은 다음 식으로 계산된다.
+(5) 공칭지름 12mm 이하의 $`f_{yd} = 500 \text{ MPa}`$ 철근의 경우, 용접된 횡철근의 정착력은 주로 용접 조인트의 설계강도에 의해 결정 된다. 최대 지름 12 mm의 용접된 횡철근의 정착력은 다음 식으로 계산된다.
 
 $$
 F_{btd} = F_{wd} \le 12 A_s f_{cd} d_{b,t} / d_b \tag{4.5-7}
 $$
 
-여기서, <img src="../../assets/a1fa1e0ed4b55406db0a800d47919d0103ddf2482a6b836eb7cae09fe73b693b.gif" alt="KCSC image"> = 용접의 설계전단강도(식 (4.5-6) 참조)
+여기서, $`F_{wd}`$ = 용접의 설계전단강도(식 (4.5-6) 참조)
 
-$`d_{b,t}`$ = 횡방향 철근의 지름 <img src="../../assets/f5600adc3f882fc7646133c3c60b032e13b8219b855e71a3394cf25cac13a367.gif" alt="KCSC image">
+$`d_{b,t}`$ = 횡방향 철근의 지름 $`d_{b,t} \le 12 \text{ mm}`$
 
-$`d_b`$  = 정착철근의 지름 <img src="../../assets/2871db84a3820a61bf230238d472b946b1f939dc1cc5feb53dd9c39fe02ffb41.gif" alt="KCSC image">
+$`d_b`$  = 정착철근의 지름 $`d_b \le 12 \text{ mm}`$
 
 $`d_{b,t}`$ 보다 작은 간격으로 두개의 용접된 철근을 사용하는 경우, 식 (4.5-7)의 정착길이는 1.4배 하여야 한다.
 
@@ -4963,7 +4963,7 @@ $`d_{b,t}`$ 보다 작은 간격으로 두개의 용접된 철근을 사용하�
 
 ① 겹침이음된 두 철근 사이의 횡방향 순거리는 4$`d_b`$ 또는 50mm 이하이어야 한다. 이를 만족하지 못하는 경우, 겹침이음 길이는 4$`d_b`$ 또는 50mm를 넘는 순간격만큼 동등한 길이로 증가시켜야 한다.
 
-② 인접한 두 겹침이음의 축방향 거리는 겹침이음 길이(<img src="../../assets/bc242a6eaf9abacc191cd3fc666bcee41494013eadd662d5dcae2fa803740e00.gif" alt="KCSC image">)의 0.3배 이상이 되어야 한다.
+② 인접한 두 겹침이음의 축방향 거리는 겹침이음 길이($`l_0`$)의 0.3배 이상이 되어야 한다.
 
 ③ 인접한 겹침이음의 경우, 철근사이의 순거리는 2$`d_b`$ 또는 20mm 이상이 되어야 한다.
 
@@ -4989,9 +4989,9 @@ $$
 l_{0,min} > \max(0.3 \alpha_6 l_b ; 15 d_b ; 200 \text{ mm}) \tag{4.5-9}
 $$
 
-<img src="../../assets/c6b7cf128c49e402fbf72809d4c93a8bf33a1e8fb6dbbc1c262f794a892d4e9b.gif" alt="KCSC image">의 값들은 표 4.5-4와 같다. 그러나, $`\alpha_3`$의 계산에 있어서 <img src="../../assets/f6e347ac0019f6509ed5ba5b46b594a572bdfb51f1210d1e95a3ff4c15e65ddd.gif" alt="KCSC image">는 <img src="../../assets/1bf270786927e43df0a4e4523b33b277dfeb3b1e9e9219abe7504aeaf8c2fbfa.gif" alt="KCSC image">로 하여야 한다. $`A_s`$는 겹침이음철근 1개의 면적이다. <img src="../../assets/ca7afee27b7a4935a0a2ba1b88fbbf3674b99048f4a84d77deddf159ec2de192.gif" alt="KCSC image">는 필요 철근 단면적이며, <img src="../../assets/94b05aa27d468cd030f410a902a0038907255a97f3105dbf535f8ae4d8436c33.gif" alt="KCSC image">는 사용한 철근의 단면적이다.
+$`\alpha_1, \alpha_2, \alpha_3, \alpha_5`$의 값들은 표 4.5-4와 같다. 그러나, $`\alpha_3`$의 계산에 있어서 $`\sum A_{st,min}`$는 $`1.0 A_s`$로 하여야 한다. $`A_s`$는 겹침이음철근 1개의 면적이다. $`A_{s,req}`$는 필요 철근 단면적이며, $`A_{s,prov}`$는 사용한 철근의 단면적이다.
 
-<img src="../../assets/cd550ffe62a64b27bb76b0d11ee4721a3c8adc101f88651753187f857ade4aa6.gif" alt="KCSC image">이지만 1.5를 넘어서는 안된다. 여기서, <img src="../../assets/cd7375825ad5a6d2bd4cbd1d182cccec70c83a4f5c811d8005a0e736f366fda5.gif" alt="KCSC image">은 고려하는 겹침길이의 중앙으로부터 0.65 <img src="../../assets/9856c010ae8b16c8d8124441ffa356022e66ff47b42cae51c64fee03610ce6d2.gif" alt="KCSC image">내에 겹침이음된 철근의 비이다.(그림 4.5-11참조) <img src="../../assets/4849b6494f5095ee2e8a43bd6b72571908cc0ba058632fc25be9c5e136d995df.gif" alt="KCSC image">의 값은 표 4.5-5에 주어져 있다.
+$`\alpha_6 = (\rho_1 / 25)^{0.5}`$이지만 1.5를 넘어서는 안된다. 여기서, $`\rho_1`$은 고려하는 겹침길이의 중앙으로부터 0.65 $`l_0`$내에 겹침이음된 철근의 비이다.(그림 4.5-11참조) $`\alpha_6`$의 값은 표 4.5-5에 주어져 있다.
 
 <table>
 <caption>
@@ -5032,7 +5032,7 @@ $$
 <img src="../../assets/8198bf9097b33d1390302ad9b02a1abe28fbad3191a19109a5f3885558af7e8e.gif" alt="KCSC image">
 
 주) 그림에서 Ⅱ번 철근과 Ⅲ번 철근은 고려하는 단면의 외측에 있다.
-                     따라서 이경우의 겹침이음의 비율은 50%이고 <img src="../../assets/b5838581bcf29364582a9dbf25f64d7d7b2a44ee199f69034eb58801d7e4075c.gif" alt="KCSC image">=1.4이다.
+                     따라서 이경우의 겹침이음의 비율은 50%이고 $`\alpha_6`$=1.4이다.
 
 그림 4.5-11 하나의 단면에서 겹침이음된 철근의 비율
 
@@ -5044,7 +5044,7 @@ $$
 
 ② 겹침이음 철근의 지름이 20mm 보다 작은 경우 또는 겹침이음철근의 비율이 어느 한 부분에서 25%보다 작은 경우에는, 전단철근이나 띠철근으로 배치된 횡방향 철근이 횡방향 인장력에 대해 충분하다고 가정할 수 있다.
 
-③겹침이음 철근의 지름이 20mm 이상인 경우, 횡방향 철근의 전체면적$`A_{st}`$(겹침이음된 철근에 평행한 모든 횡방향 철근 단면적의 합)은 겹침이음된 철근 하나의 면적($`A_s`$)보다 작아서는 안된다(<img src="../../assets/1e632bd0a38415ff5339aa104fa49ca6395ff78d8d229eee2d1d18b3596bc32d.gif" alt="KCSC image">).
+③겹침이음 철근의 지름이 20mm 이상인 경우, 횡방향 철근의 전체면적$`A_{st}`$(겹침이음된 철근에 평행한 모든 횡방향 철근 단면적의 합)은 겹침이음된 철근 하나의 면적($`A_s`$)보다 작아서는 안된다($`\sum A_{st} \ge 1\cdot 0 A_s`$).
 
   횡방향 철근은 겹침이음 철근과 콘크리트 표면 사이에 겹침이음 철근의 방향에 수직으로 배치하여야 한다. 만약에 50% 이상의 철근이 한 지점에서 겹침이음되고 또한, 단면 내에서 이웃하는 겹침이음 사이의 거리(a)가 10$`d_b`$ 이하라면(그림 4.5-10 참조) 횡방향 철근은 띠철근 또는 단면 내에 정착되는 U형 철근형태로 배치하여야 한다.
 
@@ -5066,7 +5066,7 @@ $$
 
 ② 피로 하중이 발생하는 경우에는 교번배열을 적용하여야 한다.
 
-③ 교번배열의 경우, 주철근을 위한 겹침 배열(lapping arrangement)는 4.5.5.2를 따라야한다. 횡방향 철근의 어떠한 유리한 효과라도 무시하여야 한다. 따라서, <img src="../../assets/5e8f9b81e2353535398a6cbbd73b162ae80ae34706d6683708d245076011b182.gif" alt="KCSC image">을 취한다.
+③ 교번배열의 경우, 주철근을 위한 겹침 배열(lapping arrangement)는 4.5.5.2를 따라야한다. 횡방향 철근의 어떠한 유리한 효과라도 무시하여야 한다. 따라서, $`\alpha_3 = 1.0`$을 취한다.
 
 <img src="../../assets/92a1c7758fab2fc1c1dbb9d1f2a1cf5c97070f1ae931926523d717d8f63987d2.gif" alt="KCSC image">
 
@@ -5082,17 +5082,17 @@ $$
 
   교번배열의 경우, 표 4.5-5의 값을 적용할 수 있다.
 
-층배열 격자의 경우, 임의의 단면에서 겹침이음되는 주철근의 비율은 용접철망의 단위 단면적<img src="../../assets/8f22882ee48bb3462aae87cf15f1bfdf0ad3c7d445707bc2247f409fc2d5c5e6.gif" alt="KCSC image">에 따라 다르다.
+층배열 격자의 경우, 임의의 단면에서 겹침이음되는 주철근의 비율은 용접철망의 단위 단면적$`(A_s/s)_{prov}`$에 따라 다르다.
 
-\- <img src="../../assets/731ca4edef6a7ca1d2a728825d729c5ea8da501f61888ac750b2a24b70fda665.gif" alt="KCSC image"> 의 경우, 100%
+\- $`(A_s/s)_{prov} \le 1200 \mathrm{mm}^2/\mathrm{m}`$ 의 경우, 100%
 
-\- <img src="../../assets/d2c3ca3c498bcad17afd7bd1b8dae5c33ef28a69a44b95fd7b804d3edb7b8b28.gif" alt="KCSC image"> 의 경우, 60%
+\- $`(A_s/s)_{prov} \ge 1200 \mathrm{mm}^2/\mathrm{m}`$ 의 경우, 60%
 
 여기서, $`s`$는 철근 간격
 
-<img src="../../assets/8f22882ee48bb3462aae87cf15f1bfdf0ad3c7d445707bc2247f409fc2d5c5e6.gif" alt="KCSC image">는 사용한 철근의 단위 단면적 (철근단면적을 철근 간격으로 나눈 값)이다.
+$`(A_s/s)_{prov}`$는 사용한 철근의 단위 단면적 (철근단면적을 철근 간격으로 나눈 값)이다.
 
-  복수 층의 연결부는 최소한 1.3<img src="../../assets/b61e2118ee17027381a3480c3cfe84bf47048b4b31af73b6e3228ab5449674cb.gif" alt="KCSC image">만큼 엇갈리게 배치해야 한다(<img src="../../assets/b61e2118ee17027381a3480c3cfe84bf47048b4b31af73b6e3228ab5449674cb.gif" alt="KCSC image">는 4.5.5.3에서 결정된다.).
+  복수 층의 연결부는 최소한 1.3$`l_0`$만큼 엇갈리게 배치해야 한다($`l_0`$는 4.5.5.3에서 결정된다.).
 
 ⑦ 겹침이음 영역에서의 추가적인 횡방향 철근은 필요하지 않다.
 
@@ -5146,15 +5146,15 @@ $$
 
 (6) 직선의 정착길이에 대한 경우, 위의 (5)에 기술된 추가적인 보강철근의 단면적은 다음의 값 이상이어야 한다.
 
-① 인장면에 평행한 방향으로 :<img src="../../assets/75ca8e221ab08bb0265dd6c4cd0fd4b12ffbee6160a13ce4cb71eef40b5d0c24.gif" alt="KCSC image">
+① 인장면에 평행한 방향으로 :$`A_{sh} = 0\cdot 25 A_s n_1`$
 
-② 인장면에 수직인 방향으로 :<img src="../../assets/b78192f4fbc29c9a2a46de870033a0e29011468d7ebc8697535701b93013b934.gif" alt="KCSC image">
+② 인장면에 수직인 방향으로 :$`A_{sv} = 0\cdot 25 A_s n_2`$
 
 여기서, $`\mathcal{A}_s`$ = 정착철근의 단면적
 
-<img src="../../assets/9fe9e96673adc411f9cfb09c6cdb282a0154dbece02817a4ce2c1d27c096931f.gif" alt="KCSC image"> = 부재내의 같은 위치에 정착된 철근 층의 수
+$`n_1`$ = 부재내의 같은 위치에 정착된 철근 층의 수
 
-<img src="../../assets/3b5513ee4f2cc5989f68d2f2025d70714b823a7f028a5e978e4f1b6f64873866.gif" alt="KCSC image"> = 각 층에서 정착된 철근의 수
+$`n_2`$ = 각 층에서 정착된 철근의 수
 
 <img src="../../assets/76b8fd75b412b4a8a9f2094a9466e00d50d836ba83f9003696763c1d050d627c.gif" alt="KCSC image">
 
@@ -5162,7 +5162,7 @@ $$
 
 (7) 추가된 횡방향 철근은 정착구역에서 균일하게 분포되어야 하고 철근의 간격은 주철근 지름의 5배를 넘어서는 안된다.
 
-(8) 지름이 큰 철근에 대한 표피철근 단면적은 큰 지름 철근의 직각 방향으로는 <img src="../../assets/8d68524c22744fcf03dbd91b1e6361914d33f67e2489c3cd6d56fe80d6e9d555.gif" alt="KCSC image">, 평행한 방향으로는 <img src="../../assets/3ec7684d4ba5d080b908032660fa2c62bbf9c8a1ff464cc982ade400855311d9.gif" alt="KCSC image">이상이어야 한다.
+(8) 지름이 큰 철근에 대한 표피철근 단면적은 큰 지름 철근의 직각 방향으로는 $`0\cdot 01 A_{ct,ext}`$, 평행한 방향으로는 $`0\cdot 02 A_{ct,ext}`$이상이어야 한다.
 
 #### 4.5.7 다발철근에 대한 추가 규정
 
@@ -5208,7 +5208,7 @@ $$
 
 (2) 등가 지름이 32mm이하인 2개의 철근으로 구성된 다발철근은 개별 철근을 엇갈리지 않고 겹쳐 이을 수 있다.
 
-(3) 등가 지름이 32mm 보다 큰 2개의 철근으로 구성되거나 또는 3개의 철근으로 구성된 다발철근의 경우, 개별 철근은 그림 4.5-16에 나타낸 것과 같이 종방향으로 최소한 <img src="../../assets/ef964f3a7e8df932d6db3126d922bad10b3cb3ad614b7ec6d82c0f8023510a7c.gif" alt="KCSC image">정도 엇갈리게 배치되어야 한다. 이런 경우 철근 1개의 지름을 <img src="../../assets/bc242a6eaf9abacc191cd3fc666bcee41494013eadd662d5dcae2fa803740e00.gif" alt="KCSC image">의 계산에 사용할 수 있다. 어떠한 겹침이음 단면에서도 4개 이상의 철근이 배치되지 않도록 주의하여야 한다.
+(3) 등가 지름이 32mm 보다 큰 2개의 철근으로 구성되거나 또는 3개의 철근으로 구성된 다발철근의 경우, 개별 철근은 그림 4.5-16에 나타낸 것과 같이 종방향으로 최소한 <img src="../../assets/ef964f3a7e8df932d6db3126d922bad10b3cb3ad614b7ec6d82c0f8023510a7c.gif" alt="KCSC image">정도 엇갈리게 배치되어야 한다. 이런 경우 철근 1개의 지름을 $`l_0`$의 계산에 사용할 수 있다. 어떠한 겹침이음 단면에서도 4개 이상의 철근이 배치되지 않도록 주의하여야 한다.
 
 <img src="../../assets/e622f2483d2581ba3a348d103500edf36cb53f9ce394499c0c0e56ea3a5a98fe.gif" alt="KCSC image">
 
