@@ -394,15 +394,15 @@ $`\frac{d_s \times UC_B}{d_A \times UC_A} = \frac{(ASG_A - SG_W)^{2/3}}{(SG_B - 
 
 $`d_A`$     : 안트라사이트의 유효경
 
-<img src="../../assets/30eee38fca4903f44a1240b010df073f7992368732482825cfa3701557613ea7.gif" alt="KCSC image">   : 여과모래의 균등계수
+$`UC_s`$   : 여과모래의 균등계수
 
-<img src="../../assets/5eb6dc9b635da27b3d51ba987850cfeba97b9bf34e06e28fcfc1dd3b1c6de5f8.gif" alt="KCSC image">   : 안트라사이트의 균등계수
+$`UC_A`$   : 안트라사이트의 균등계수
 
-<img src="../../assets/7f585556397e7e64e89ab7b7d1f921561781cd518b35f5cb957854dc3a432564.gif" alt="KCSC image">    : 여과모래의 비중
+$`SG_s`$    : 여과모래의 비중
 
-<img src="../../assets/315ddd631c17a38e896b865da98620b409b0364b8c210d4141e797f9643e0813.gif" alt="KCSC image">  : 안트라사이트의 표면건조포화 비중
+$`ASG_A`$  : 안트라사이트의 표면건조포화 비중
 
-<img src="../../assets/efdf1d337fe9414b283df58286ff7f49f77892047d8f188b67ecc120ac8c198d.gif" alt="KCSC image">   : 물의 비중
+$`SG_w`$   : 물의 비중
 
 ⑸ 안트라사이트 반입 전, 국가공인기관의 시험성적서와 견본품을 공사감독자(건설사업관리자)에게 제출하여야 하며, 공사감독자(건설사업관리자)는 현장에 반입되는 안트라사이트에 대하여 필요하다고 인정될 때 추가로 공인기관의 시험을 요구할 수 있다.
 
@@ -772,21 +772,21 @@ $`d_A`$     : 안트라사이트의 유효경
 
 ⑷ F/A(Filter/Adsorber) 여과방식인 경우, 입상활성탄과 여과모래의 상관관계가 다음과 같이 합치되도록 여과모래의 유효경을 조정하여 공급하여야 하며 두 여재 사이의 관계를 다음과 같이 성립토록 한다. 좌변과 우변의 차이는 ±0.025mm이내여야 한다.
 
-<img src="../../assets/3fb0943a44585473b22b00fe9d46875d475d0bd4faca18365e5968895b5e3d23.gif" alt="KCSC image">
+$`\frac{d_{sand} \times UC_{sand}}{d_{GAC} \times UC_{GAC}} = \frac{(SG_{GAC} - SG_{water})^{2/3}}{(SG_{sand} - SG_{water})^{2/3}}`$
 
-여기서,  <img src="../../assets/ff955d3d7259ad51c367c1c5753c9fd280d592a065a3a95635bf1fe2cdbd41b7.gif" alt="KCSC image">   : 여과사의 유효경
+여기서,  $`d_{sand}`$   : 여과사의 유효경
 
-<img src="../../assets/28b1bd15b302523f9567d7020645d8748a6db790fa3aa82dfac9562501a5b6f0.gif" alt="KCSC image">   : 입상활성탄의 유효경
+$`d_{GAC}`$   : 입상활성탄의 유효경
 
-<img src="../../assets/0fb09a050e9a56772d3d2e97cb9566ea00704894d26a4885f1a0bbb98fed8134.gif" alt="KCSC image"> : 여과사의 균등계수
+$`UC_{sand}`$ : 여과사의 균등계수
 
-<img src="../../assets/4600c9ec39857a4629668b653a70b08ce6db33b6e50442c1c735fc27c0ad0a50.gif" alt="KCSC image"> : 입상활성탄의 균등계수
+$`UC_{GAC}`$ : 입상활성탄의 균등계수
 
-<img src="../../assets/f3d98468cf681c0e3f24cc9f046a0c9774ca1b5a4ee95186d99211d368193f50.gif" alt="KCSC image"> : 여과사의 비중
+$`SG_{sand}`$ : 여과사의 비중
 
-<img src="../../assets/1184e1ccd383032587ab8a5bff231d725063c1ec8b024eb0e18c0de9a20ab279.gif" alt="KCSC image"> : 입상활성탄의 비중(SSD)
+$`SG_{GAC}`$ : 입상활성탄의 비중(SSD)
 
-<img src="../../assets/f3ad69bf0a069ce0198c0c7f7e8d92363282fb451e0ca863714ae7e60626f3e3.gif" alt="KCSC image"> : 물의 비중 (1)
+$`SG_{water}`$ : 물의 비중 (1)
 
 ⑸ 수온 및 팽창율에 따른 입상활성탄의 역세척 속도 및 여과속도에 따른 clean bed headloss를 제시하여야 한다. 또한, 역세척속도(rinse)는 수온 30℃, 팽창율 25%를 기준으로 하고, 최대 역세척 속도는 역세척 펌프의 용량을 감안하여 결정하여야 한다.
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{d_{sand} \\times UC_{sand}}{d_{GAC} \\times UC_{GAC}} = \\frac{(SG_{GAC} - SG_{water})^{2/3}}{(SG_{sand} - SG_{water})^{2/3}}"
+}
