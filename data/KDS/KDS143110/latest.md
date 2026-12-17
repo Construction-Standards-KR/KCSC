@@ -3200,9 +3200,9 @@ $$
 F_T = P_T \frac{L_n}{R} \tag{4.3-214}
 $$
 
-여기서, <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이 (mm)
+여기서, $`L_n`$ : 최대 정모멘트 지점과 이에 인접한 내측 지점의 중심선 사이의 호의 길이 (mm)
 
-$`R`$ : <img src="../../assets/5659211285c51154fd06b0f70cf368233a0ca50d5b752bf1d7e50dd7ba26776c.gif" alt="KCSC image"> 구간 내의 최소 거더반경 (mm)
+$`R`$ : $`L_n`$ 구간 내의 최소 거더반경 (mm)
 
 ④  직선 경간이나 경간 일부가 직선인 구간에 대해서는 $`F_T`$를 0으로 할 수 있다.
 
@@ -3244,7 +3244,7 @@ $`L_c`$ : ㄷ형강 전단연결재의 길이 (mm)
 
 ②  다이아프램이나 수직 브레이싱의 이음판으로 사용되는 보강재는 상·하 플랜지에 접합시켜야 한다.
 
-③  수직보강재-웨브 용접단부와 이에 인접한 웨브-플랜지 용접부 또는 수평보강재-웨브 용접단까지의 거리는 <img src="../../assets/3a37ca23217b017a52b99750d10b0b4b8ad7e0d9da8415f43e820ecc8fd8b873.gif" alt="KCSC image">이상 그리고 <img src="../../assets/357defcbd65d7ae8d1c2de5b958686042ba1587b24ac6a46ef8115b1359e50cc.gif" alt="KCSC image">와 100 mm 이하이어야 한다.
+③  수직보강재-웨브 용접단부와 이에 인접한 웨브-플랜지 용접부 또는 수평보강재-웨브 용접단까지의 거리는 $`4t_w`$이상 그리고 $`6t_w`$와 100 mm 이하이어야 한다.
 
 (2) 돌출폭
 
@@ -3260,13 +3260,13 @@ $$
 16 t_p \ge b_t \ge b_f / 4 \tag{4.3-218}
 $$
 
-여기서, $`b_j`$ : I-단면의 경우, 가장 넓은 압축플랜지의 전폭; U-형단면의 경우, 가장 넓은 압축플랜지의 전폭; 폐단면 박스거더의 경우 <img src="../../assets/edc731e19c7af9a3de98e9cd8f018c5b9fa44af4929346678cea404822f5af78.gif" alt="KCSC image"> 제한치는 적용되지 않는다. (mm)
+여기서, $`b_j`$ : I-단면의 경우, 가장 넓은 압축플랜지의 전폭; U-형단면의 경우, 가장 넓은 압축플랜지의 전폭; 폐단면 박스거더의 경우 $`b_f/4`$ 제한치는 적용되지 않는다. (mm)
 
-<img src="../../assets/1dd21f8746a468baec7c08e78b6bed6b48aaec52e231be44b6979b95f8db859f.gif" alt="KCSC image"> : 수직보강재의 두께 (mm)
+$`t_w`$ : 수직보강재의 두께 (mm)
 
 (3) 단면2차모멘트
 
-①  수직보강재 양쪽 웨브에서 전단력 <img src="../../assets/83e9c744a793c90a459710e3c21971f2538a13bdca2d7847bbb77eeea84c3438.gif" alt="KCSC image">가 설계전단좌굴강도 <img src="../../assets/5404884622dcd0d0b56e81c124f30e0e162f444ab724dce557ac8e139386d61d.gif" alt="KCSC image">보다 크지 않은 경우, 수직보강재의 단면2차모멘트 <img src="../../assets/f0f9e3ccf210aef475d12f9d24b7a386351095d9ea6619334d4d38aa19e29f5d.gif" alt="KCSC image">는 다음 값 중 작은 값을 만족해야 한다.
+①  수직보강재 양쪽 웨브에서 전단력 $`V_u`$가 설계전단좌굴강도 $`\phi_v V_{cr}`$보다 크지 않은 경우, 수직보강재의 단면2차모멘트 $`I_x`$는 다음 값 중 작은 값을 만족해야 한다.
 
 $$
 I_t \ge I_{t1} \tag{4.3-219}
@@ -3310,29 +3310,29 @@ $`V_\sigma`$ : 인접 웨브 패널의 공칭전단좌굴강도 중 작은 값 (
 
 $`V_u`$ : 설계조합하중에 의한 인접 웨브의 전단력 중 큰 값 (N)
 
-<img src="../../assets/6ddb84e6317a40eb42eecbd3084cac25d2a822d8aad6fa18132fa2da9418f534.gif" alt="KCSC image">   : 한 쪽 면만 보강된 경우는 웨브와의 접합면에 대하여, 양면 보강된 경우에는 웨브의
+$`I_y`$   : 한 쪽 면만 보강된 경우는 웨브와의 접합면에 대하여, 양면 보강된 경우에는 웨브의
 
 중심축에 대한 수직보강재의 단면2차모멘트 (mm4)
 
-$`b`$ : <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image">와 $`D`$ 중 작은 값 (mm)
+$`b`$ : $`d_0`$와 $`D`$ 중 작은 값 (mm)
 
-<img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 인접한 웨브 폭들 중 작은 값 (mm)
+$`d_0`$ : 인접한 웨브 폭들 중 작은 값 (mm)
 
 $`j`$ : 보강재 휨강성 변수
 
-<img src="../../assets/20eed61d7f12bfde52dc3d4d9e3b26b9686b50aedce6f19032fb6185c36918ec.gif" alt="KCSC image"> : <img src="../../assets/586987380046aaa2456a6c56b2beb028a7b053f0c38d272dd415ff945a36bb77.gif" alt="KCSC image">와 1.0 중 큰 값
+$`\rho_s`$ : $`F_{yw}/F_{cs}`$와 1.0 중 큰 값
 
-<img src="../../assets/22706d952360a054347e2ca3ac16c063902a51683ca80a53ca453a8901a0c7c5.gif" alt="KCSC image"> : 보강재의 국부좌굴강도 (MPa)
+$`F_{cs}`$ : 보강재의 국부좌굴강도 (MPa)
 
-<img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 보강재의 최소 항복강도 (MPa)
+$`F_{ys}`$ : 보강재의 최소 항복강도 (MPa)
 
 $`c`$ : 식 (4.3-185), 식 (4.3-186) 또는 식 (4.3-187)에 규정된 전단항복강도에 대한      전단좌굴강도의 비. 비보강 웨브의 경우 $`\bar{k}`$$`\equiv`$5.0을 적용한다.
 
 $`V_p`$ : 소성전단력 (N)
 
-②  수직보강재의 한쪽 또는 양쪽 웨브에서 전단력 <img src="../../assets/83e9c744a793c90a459710e3c21971f2538a13bdca2d7847bbb77eeea84c3438.gif" alt="KCSC image">가 설계전단좌굴강도 <img src="../../assets/5404884622dcd0d0b56e81c124f30e0e162f444ab724dce557ac8e139386d61d.gif" alt="KCSC image">보다 커서 웨브의 후좌굴강도 또는 사인장강도가 요구되는 경우, 수직보강재의 단면2차모멘트 <img src="../../assets/f0f9e3ccf210aef475d12f9d24b7a386351095d9ea6619334d4d38aa19e29f5d.gif" alt="KCSC image">는 다음을 만족해야 한다.
+②  수직보강재의 한쪽 또는 양쪽 웨브에서 전단력 $`V_u`$가 설계전단좌굴강도 $`\phi_v V_{cr}`$보다 커서 웨브의 후좌굴강도 또는 사인장강도가 요구되는 경우, 수직보강재의 단면2차모멘트 $`I_x`$는 다음을 만족해야 한다.
 
-가. <img src="../../assets/d4c29b68309b26b3d43612c0f30dadcef120190c4c6d5e3c9eb154d260f4c65b.gif" alt="KCSC image"> 인 경우
+가. $`I_{z2} \ge I_{z1}`$ 인 경우
 
 $$
 I_t \ge I_{t1} + (I_{t2} - I_{t1}) \left( \frac{V_u - \phi_v V_{cr}}{\phi_v V_n - \phi_v V_{cr}} \right) \tag{4.3-227}
@@ -3352,11 +3352,11 @@ $$
 I_t \ge \left( \frac{b_t}{b_l} \right) \left( \frac{D}{3\cdot 0 d_0} \right) I_l \tag{4.3-229}
 $$
 
-여기서, <img src="../../assets/f1888e84a53c5aed0d8d927afb759ab6ce3d07046dd645ac9b6d969db603073e.gif" alt="KCSC image"> : 수직보강재의 돌출폭 (mm)
+여기서, $`h_p`$ : 수직보강재의 돌출폭 (mm)
 
 $`b_l`$ : 수평보강재의 돌출폭 (mm)
 
-<img src="../../assets/8daadee4433f134090e75c407fbf3bce34fc784ba52d0c229eee12ee16b20760.gif" alt="KCSC image"> : 4.3.3.1.11.3(3)에 규정된 수평보강재의 단면2차모멘트 (mm4)
+$`I_f`$ : 4.3.3.1.11.3(3)에 규정된 수평보강재의 단면2차모멘트 (mm4)
 
 ###### 4.3.3.1.11.2  하중집중점 지압보강재
 
@@ -3376,9 +3376,9 @@ $$
 b_t \le 0\cdot 48 t_p \sqrt{\frac{E}{F_{ys}}} \tag{4.3-230}
 $$
 
-여기서, <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 지압보강재의 최소항복강도 (MPa)
+여기서, $`F_{ys}`$ : 지압보강재의 최소항복강도 (MPa)
 
-<img src="../../assets/1dd21f8746a468baec7c08e78b6bed6b48aaec52e231be44b6979b95f8db859f.gif" alt="KCSC image"> : 지압보강재의 두께 (mm)
+$`t_w`$ : 지압보강재의 두께 (mm)
 
 (3) 지압강도
 
@@ -3390,31 +3390,31 @@ $$
 
 여기서, $`\phi_r`$ : 지압에 대한 강도저항계수
 
-<img src="../../assets/9fe932e132ada5fe6b2890305a4e9eb3433e9494ae12ed77a0f29a980c6424cd.gif" alt="KCSC image"> $`=`$ 지압보강재의 공칭지압강도 (N)
+$`(R_{sb})_n`$ $`=`$ 지압보강재의 공칭지압강도 (N)
 
 $$
 = 1\cdot 4 A_{pn} F_{ys} \tag{4.3-232}
 $$
 
-<img src="../../assets/95598a9561ff6f6708fb9a1c2f6c21adbe3d513a24250e1f014feb505f2d5074.gif" alt="KCSC image"> : 웨브 용접면으로부터 돌출된 지압보강재의 단면적으로서 플랜지 연단 위의 돌출부는 포함하지 않는다. (mm2)
+$`A_{pn}`$ : 웨브 용접면으로부터 돌출된 지압보강재의 단면적으로서 플랜지 연단 위의 돌출부는 포함하지 않는다. (mm2)
 
-<img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 지압보강재의 최소항복강도 (MPa)
+$`F_{ys}`$ : 지압보강재의 최소항복강도 (MPa)
 
 (4) 지압보강재의 축방향 강도
 
 ① 일반사항
 
-설계축방향강도 $`P_r`$은 지압보강재의 최소항복강도 $`F_{\mu s}`$를 사용하여 4.2에 따라 결정한다. 회전반경은 웨브 중심축에 대해 계산하며 유효길이는 <img src="../../assets/db55e9159d0b8e6520cf146c5ec32d4785a5eceef38b9011c0eb5ed3957083fb.gif" alt="KCSC image">로 한다. 여기서, $`D`$는 웨브 높이이다.
+설계축방향강도 $`P_r`$은 지압보강재의 최소항복강도 $`F_{\mu s}`$를 사용하여 4.2에 따라 결정한다. 회전반경은 웨브 중심축에 대해 계산하며 유효길이는 $`0.75D`$로 한다. 여기서, $`D`$는 웨브 높이이다.
 
 ② 유효단면
 
 가. 웨브에 볼트로 접합된 보강재의 경우는 지압보강재 만을 유효 기둥단면으로 취급한다.
 
-나. 웨브에 용접된 보강재의 경우, 유효 기둥단면에 웨브의 일부를 포함한다. 웨브에 용접으로 접합된 2개의 지압보강재가 사용된 경우는 지압보강재의 양쪽으로 각각 <img src="../../assets/033ed978870d9057616af1774a5cf26e6f021b5c07374a4ab88bdd8212f58e51.gif" alt="KCSC image">이내의 웨브를 유효 기둥단면으로 본다. 만약 1쌍 이상의 지압보강재가 사용된 경우에는 지압보강재 중 가장 외측 보강재들로부터 각각 <img src="../../assets/033ed978870d9057616af1774a5cf26e6f021b5c07374a4ab88bdd8212f58e51.gif" alt="KCSC image">이내의 웨브를 유효 기둥단면으로 본다.
+나. 웨브에 용접된 보강재의 경우, 유효 기둥단면에 웨브의 일부를 포함한다. 웨브에 용접으로 접합된 2개의 지압보강재가 사용된 경우는 지압보강재의 양쪽으로 각각 $`9t_w`$이내의 웨브를 유효 기둥단면으로 본다. 만약 1쌍 이상의 지압보강재가 사용된 경우에는 지압보강재 중 가장 외측 보강재들로부터 각각 $`9t_w`$이내의 웨브를 유효 기둥단면으로 본다.
 
 다. 연속지간의 내부지점부 하이브리드 단면에서 웨브의 최소항복강도가 플랜지의 최소항복강도의 70%보다 작으면 웨브는 유효단면에서 제외시켜야 한다.
 
-라. 웨브의 최소항복강도가 보강재의 항복강도보다 작으면 웨브 유효단면은 <img src="../../assets/14ddbfe29cc4e0769f5b2f35277feacea2ef07285a7de59471c85eb2b5eb6d04.gif" alt="KCSC image">의 비로 줄여야 한다.
+라. 웨브의 최소항복강도가 보강재의 항복강도보다 작으면 웨브 유효단면은 $`F_{yw}/F_{ys}`$의 비로 줄여야 한다.
 
 ###### 4.3.3.1.11.3 수평보강재
 
@@ -3430,7 +3430,7 @@ $$
 
 여기서,  $`\phi_f`$ : 휨에 대한 강도저항계수
 
-<img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image"> : 보강재의 최소항복강도 (MPa)
+$`F_{ys}`$ : 보강재의 최소항복강도 (MPa)
 
 $`R_h`$ : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 응력감소계수
 
@@ -3478,13 +3478,13 @@ $$
 = \frac{0.95 d_0^2}{R t_w} \le 12 \tag{4.3-239}
 $$
 
-여기서, <img src="../../assets/0ab30ac16c84a0e5f27f55a7a5410e482836f9477af819e473d6bd3bf1009e04.gif" alt="KCSC image"> : 수직보강재 간격 (mm)
+여기서, $`d_0`$ : 수직보강재 간격 (mm)
 
-<img src="../../assets/8daadee4433f134090e75c407fbf3bce34fc784ba52d0c229eee12ee16b20760.gif" alt="KCSC image"> : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 단면2차 모멘트 (mm4). $`F_{yw}`$가 <img src="../../assets/52e9a96b0cbf02b18f47d3fa48a94678d15c5e7c4bafbab524c304ea7e47a56f.gif" alt="KCSC image">보다 작을 경우 유효단면에 포함된 웨브의 폭을 <img src="../../assets/3e5abb287443943f2036c1bfa30e7b013ee3eb42c338b70417ca03b0867ac20a.gif" alt="KCSC image">비로 감소시킨다.
+$`I_f`$ : 수평보강재와 웨브 유효폭 $`18t_w`$를 포함한 조합단면의 중립축에 대한 단면2차 모멘트 (mm4). $`F_{yw}`$가 $`F_{ys}`$보다 작을 경우 유효단면에 포함된 웨브의 폭을 $`F_{yw}/F_{ys}`$비로 감소시킨다.
 
 $`R`$ : 해당 패널의 최소 거더반경 (mm)
 
-$`\gamma`$ : 수평보강재와 웨브 유효폭 <img src="../../assets/da49909add34eb7ecf37ad460656f72669f68d6237a044f0a55e07fb3b1e7de0.gif" alt="KCSC image">를 포함한 조합단면의 중립축에 대한 회전반경 (mm)
+$`\gamma`$ : 수평보강재와 웨브 유효폭 $`18t_w`$를 포함한 조합단면의 중립축에 대한 회전반경 (mm)
 
 ###### 4.3.3.1.12 덮개판
 
@@ -3676,7 +3676,7 @@ $$
 = \frac{T}{2 A_0 t_f} \tag{4.3-251}
 $$
 
-여기서, <img src="../../assets/0f75be58948579953364633f3a72acd341246fc448f0dfc3417751359155f278.gif" alt="KCSC image"> : 박스거더 단면의 폐합단면적 (mm2)
+여기서, $`A_0`$ : 박스거더 단면의 폐합단면적 (mm2)
 
 $`R_h`$  : 4.3.3.1.1.10(1)에 규정된 하이브리드계수
 
@@ -3814,7 +3814,7 @@ $$
 
 여기서,  $`F_{np}`$ : 4.3.3.2.7.2(2)에 규정된 인장플랜지의 공칭휨강도 (MPa)
 
-강도한계상태에서 4.3.3.1.1.1(1)④의 규정으로 산정한 콘크리트 바닥판의 최대 종방향 압축응력은 <img src="../../assets/30c47da83f78dbaec2213e53ff68029879e843be0f5e1f853a23862f84e4d2cc.gif" alt="KCSC image">을 초과해서는 안 된다.
+강도한계상태에서 4.3.3.1.1.1(1)④의 규정으로 산정한 콘크리트 바닥판의 최대 종방향 압축응력은 $`0.6f_c'`$을 초과해서는 안 된다.
 
 (2) 공칭휨강도
 
@@ -3846,7 +3846,7 @@ $$
 =\frac{T}{2A_{0}t_{fc}} \tag{4.3-259}
 $$
 
-여기서,  <img src="../../assets/0f75be58948579953364633f3a72acd341246fc448f0dfc3417751359155f278.gif" alt="KCSC image"> : 박스거더 단면의 폐합단면적 (mm2)
+여기서,  $`A_0`$ : 박스거더 단면의 폐합단면적 (mm2)
 
 $`T`$ : 계수하중에 의한 내부 비틀림모멘트 (N·mm)
 
@@ -3912,39 +3912,39 @@ $$
 
 ①  여기서, $`F_{cb}`$는 플랜지의 공칭압축좌굴강도로 다음과 같이 구한다.
 
-가. <img src="../../assets/715e8cacae598ca78a68558bce0b4e0dfbc73ce2ef4a339ad6d7fc7cef25992f.gif" alt="KCSC image">인 경우
+가. $`\lambda_f \le \lambda_p`$인 경우
 
 $$
 F_{cb}=R_{b}R_{h}F_{yc}\Delta \tag{4.3-266}
 $$
 
-나. <img src="../../assets/54b6ca40975c2ad46387e6a0be4bbed9e4c764f1183f152bf634aa1bf9ca6d14.gif" alt="KCSC image">인 경우
+나. $`\lambda_p < \lambda_f \le \lambda_r`$인 경우
 
 $$
 F_{cb}=R_{b}R_{h}F_{yc}\left[\Delta-\left(\Delta-\frac{\Delta-0.3}{R_{h}}\right)\left(\frac{\lambda_{f}-\lambda_{p}}{\lambda_{r}-\lambda_{p}}\right)\right] \tag{4.3-267}
 $$
 
-다. <img src="../../assets/c2fca5841a9a24a2a2b083110e40f3976fe1f771d998569936b4a219eec4e95c.gif" alt="KCSC image">인 경우
+다. $`\lambda_f > \lambda_r`$인 경우
 
 $$
 F_{cb}=\frac{0.9ER_{b}k}{\lambda_{f}^{2}} \tag{4.3-268}
 $$
 
-② <img src="../../assets/f34f5f7c89942f3f75b1e4b0a82058c585d627b9543cc77b9e60cc68fe590455.gif" alt="KCSC image">는 전단만 작용할 때 플랜지의 공칭전단좌굴강도로 다음과 같이 구한다.
+② $`F_{cv}`$는 전단만 작용할 때 플랜지의 공칭전단좌굴강도로 다음과 같이 구한다.
 
-가. <img src="../../assets/bef7c45ee840e740b9840ef605d3c6cc31664a65d7dcc32a48b321cbc60f1425.gif" alt="KCSC image"> 인 경우
+가. $`\lambda_f \le 1.12 \sqrt{\frac{Ek_s}{F_{yc}}}`$ 인 경우
 
 $$
 F_{cv}=0.58F_{yc} \tag{4.3-269}
 $$
 
-나. <img src="../../assets/8aa0f7f80f6b9d62f6f2051241e68038034ef768b2291142be81fa68c0b8707d.gif" alt="KCSC image"> 인 경우
+나. $`1.12 \sqrt{\frac{Ek_s}{F_{yc}}} < \lambda_f \le 1.40 \sqrt{\frac{Ek_s}{F_{yc}}}`$ 인 경우
 
 $$
 F_{cv}=\frac{0.65\sqrt{F_{yc}Ek_{s}}}{\lambda_{f}} \tag{4.3-270}
 $$
 
-다. <img src="../../assets/0dac448f0ef14e922b1f112b085a69cef49e50fb3d09a805379740ab6c46ee0d.gif" alt="KCSC image"> 인 경우
+다. $`\lambda_f > 1.40 \sqrt{\frac{Ek_s}{F_{yc}}}`$ 인 경우
 
 $$
 F_{cv}=\frac{0.9Ek_{s}}{\lambda_{f}^{2}} \tag{4.3-271}
@@ -3952,7 +3952,7 @@ $$
 
 여기서,
 
-$`\lambda_i`$$`=`$압축플랜지의 세장비<img src="../../assets/39f49c2cf12445171ca6b422ecc661174fd662759654847497f870ee0c36d30f.gif" alt="KCSC image">                          (4.3-272)
+$`\lambda_i`$$`=`$압축플랜지의 세장비$`= \frac{b_{fc}}{t_{fc}}`$                          (4.3-272)
 
 $$
 \lambda_{p}=0.57\sqrt{\frac{Ek}{F_{yc}\Delta}} \tag{4.3-273}
@@ -3972,9 +3972,9 @@ $$
 =\frac{T}{2A_{0}t_{fc}} \tag{4.3-276}
 $$
 
-$`F_{yr}`$$`=`$잔류응력이 고려된 압축플랜지의 항복강도 또는 웨브의 최소항복강도 중 작은 값 (MPa) <img src="../../assets/6d5f36607c29a02eb1682584242f64bbe01a32bb02fbcb6a4d030e14e4a15a65.gif" alt="KCSC image">                                       (4.3-277)
+$`F_{yr}`$$`=`$잔류응력이 고려된 압축플랜지의 항복강도 또는 웨브의 최소항복강도 중 작은 값 (MPa) $`= (\Delta - 0.3)F_{yc} \le F_{yw}`$                                       (4.3-277)
 
-<img src="../../assets/487d9734d870b9c5dd1628563d1330044bdf3a65ca5e54df44f41b8f48788ea8.gif" alt="KCSC image"> $`=`$ 균일분포 압축응력에 대한 판의 좌굴계수$`=`$ 4.0
+$`k`$ $`=`$ 균일분포 압축응력에 대한 판의 좌굴계수$`=`$ 4.0
 
 <img src="../../assets/8925ff08b9928a9dbdb5d8f7ec84a835834cb2eca65520f6a8e0991702bf18d4.gif" alt="KCSC image"> $`=`$ 전단응력에 대한 판의 좌굴계수$`=`$ 5.34
 
@@ -3984,7 +3984,7 @@ $`\phi_u`$ : 전단에 대한 강도저항계수
 
 $`b_{fc}`$ : 웨브 사이의 압축플랜지 폭 (mm)
 
-<img src="../../assets/0f75be58948579953364633f3a72acd341246fc448f0dfc3417751359155f278.gif" alt="KCSC image"> : 박스거더 단면의 폐합단면적 (mm2)
+$`A_0`$ : 박스거더 단면의 폐합단면적 (mm2)
 
 $`R_b`$ : 6.3.1.1.10(2)에 규정된 웨브 응력감소계수
 

@@ -170,7 +170,7 @@ $$
 \frac{b_t}{B_t} + \frac{b_v}{B_v} \leqq 1.0 \tag{4.1-13}
 $$
 
-여기서, <img src="../../assets/f1888e84a53c5aed0d8d927afb759ab6ce3d07046dd645ac9b6d969db603073e.gif" alt="KCSC image"> ：앵커볼트에 작용하는 계산된 인장력(N)
+여기서, $`h_p`$ ：앵커볼트에 작용하는 계산된 인장력(N)
 
 <img src="../../assets/04726487a0af2ac99be6fa2c45f96ea52f1e39ac61ad2eca0b9fd11f80dafb0d.gif" alt="KCSC image"> ：앵커볼트에 작용하는 계산된 전단력(N)
 
