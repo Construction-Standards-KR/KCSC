@@ -6188,7 +6188,7 @@ $$
 
 ● $`L_b > L_r`$ 인 경우
 
-\- <img src="../../assets/78ce3db2397899f4f9cad43862d6a2eb5b4ca5f83595c3850c16971a89193c98.gif" alt="KCSC image">이면
+\- $`L_b \le 1.95r_t \frac{C_b S_{xc} E}{R_{pc} M_{yc}} \sqrt{\frac{J}{S_{xc} h}} \sqrt{1 + \sqrt{1 + 6.76 \left( \frac{R_{pc} M_{yc}}{C_b S_{xc} E} \frac{S_{xc} h}{J} \right)^2}}`$이면
 
 $$
 M_{nc} = R_{pc} M_{yc} \tag{B.4.2-4}
@@ -6238,7 +6238,7 @@ $`k`$ : 집중하중 또는 지압 반력에 저항하는 플랜지의 외측 �
 
 $`N`$ : 베어링의 길이 (mm). 단부 베어링에서는 $`k`$ 이상이어야 한다.
 
-<img src="../../assets/da4a06b5674d3b91fb771c2645e664b7b526e4b5fef028503c26684017227acb.gif" alt="KCSC image"> : 계수집중하중 또는 베어링 반력 (N)
+$`R_u`$ : 계수집중하중 또는 베어링 반력 (N)
 
 ##### B.5.3 웨브 크리플링
 
@@ -6250,7 +6250,7 @@ $$
 
 여기서, $`R_n`$ : 집중하중에 대한 공칭저항강도 (N)
 
-● 내측 지점반력과 부재단부로부터 <img src="../../assets/bad1c3f477b032bf766ed0e55e8eadb2f9b298bbf6b751330b875448fa35f54a.gif" alt="KCSC image"> 이상 떨어진 위치에서 집중하중을 받는 경우
+● 내측 지점반력과 부재단부로부터 $`d/2`$ 이상 떨어진 위치에서 집중하중을 받는 경우
 
 $$
 R_n = 0.8t_w^2\left[1 + 3\left(\frac{N}{d}\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{B.5.3-2}

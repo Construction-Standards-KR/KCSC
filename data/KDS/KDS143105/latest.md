@@ -1938,11 +1938,11 @@ $$
 \sum \eta_i \gamma_i q_i \le \phi R_n \tag{1.6-1}
 $$
 
-여기서, <img src="../../assets/de1ded7d96256d429e1f39d65eda509ecd81d2d3ac921c6b7a73da2d73cfac59.gif" alt="KCSC image"> : 하중수정계수
+여기서, $`\eta_i`$ : 하중수정계수
 
-<img src="../../assets/e8f0a524a0effbf45e3af5cf19ce43602703ba744cef2dcdd71485d22bbca759.gif" alt="KCSC image"> : 하중계수
+$`\gamma_i`$ : 하중계수
 
-<img src="../../assets/63df60a701b9cdcfa025f8bb88c34fb0b6b8d2a5d33dbeae6e2a8f35bfe4ee22.gif" alt="KCSC image"> : 하중 또는 하중효과
+$`q_i`$ : 하중 또는 하중효과
 
 $`\phi`$ : 공칭저항에 곱하는 강도저항계수
 
@@ -1974,7 +1974,7 @@ $`R_n`$ :공칭저항
 
 ##### 1.6.3.1 강도
 
-(1) 부재 및 연결부의 설계강도(<img src="../../assets/9752334f60e98db2c5c872d75509e09f3e45e7cfe50dbb80d7c57663c3e5ca63.gif" alt="KCSC image">)가 강도한계상태의 하중조합에 근거하여 산정된 소요강도(<img src="../../assets/657df5aa768bb1c21947d789cbb9c8246cc972826210f127e41aa79b94aec918.gif" alt="KCSC image">) 이상이 되어야 한다.
+(1) 부재 및 연결부의 설계강도($`\phi R_n`$)가 강도한계상태의 하중조합에 근거하여 산정된 소요강도($`\sum \eta_i \gamma_i q_i`$) 이상이 되어야 한다.
 
 ##### 1.6.3.2 안전성
 

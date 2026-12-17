@@ -576,7 +576,7 @@ $$
 
 #### 4.2.3 지반증폭계수
 
-(1) 단주기 지반증폭계수 $`F_a`$와 1초 주기 지반증폭계수 <img src="../../assets/3809c126c18c1014801de6ce56fd223332153f43d5bf8a61b7016bb3ff3adc57.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 따른다.
+(1) 단주기 지반증폭계수 $`F_a`$와 1초 주기 지반증폭계수 $`F_u`$는 각각 표 4.2-1과 표 4.2-2에 따른다.
 
 <table><caption>표 4.2-1 단주기지반증폭계수, <code>F_a</code></caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td> <code>s</code>≦0.1 </td> <td> <code>s</code>＝0.2 </td> <td> <code>s</code>＝0.3 </td></tr><tr> <td> <code>s_1</code> </td> <td> 1.12 </td> <td> 1.12 </td> <td> 1.12 </td></tr><tr> <td> <code>s_2</code> </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td></tr><tr> <td> <code>S_4</code> </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td></tr><tr> <td> <code>S_5</code> </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td></tr><tr> <td colspan="4"> *<img src="../../assets/7232a9972a85e8ba38256adbb6c87ee3018ca62a848d8f5428c2abd346861b04.gif" alt="KCSC image">는 3.2에서 정의된 유효지반가속도의 값이다. 위 표에서 <img src="../../assets/7232a9972a85e8ba38256adbb6c87ee3018ca62a848d8f5428c2abd346861b04.gif" alt="KCSC image">의 중간값에 대하여는 직선보간한다. </td></tr></tbody></table>
 
@@ -2756,7 +2756,7 @@ $`R_p`$：비구조요소의 반응수정계수(표 18.3-1 또는 표 18.4-1)
 
 (1) 간략층응답스펙트럼은 7.3.3에 의한 응답스펙트럼해석결과로부터 결정한다. 이때 구조물의 고유주기와 모드형상은 각 직교방향별로 최소한 3차모드까지 고려되어야 한다. 포함되는 모드의 가장 짧은 주기는 설계대상 비구조요소 고유주기의 80%보다 작거나 같아야 한다.
 
-(2) 각 방향별 모드별 층가속도스펙트럼은 식 (18.2-5)을 사용하여 비구조요소의 주기 <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">의 함수로 표현된다.
+(2) 각 방향별 모드별 층가속도스펙트럼은 식 (18.2-5)을 사용하여 비구조요소의 주기 $`T_p`$의 함수로 표현된다.
 
 $$
 A_{fX} = y_{fX} S_{0X} D_{AF} \tag{18.2-5}
@@ -2770,7 +2770,7 @@ $`p_{ex}`$ : i층에서 x모드의 모드참여계수,
 
 <img src="../../assets/71b1f4ac84b5a3aa87a56732f6438e2831cec984978344c58f0b42b9f00130b9.gif" alt="KCSC image"> : x모드의 스펙트럼가속도,
 
-$`D_{AF}`$: 비구조요소의 동적증폭계수. 비구조요소의 고유주기 <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">와 건물의 x 모드의 고유주기 <img src="../../assets/ab140e63ccf66503b3cee08564854ae8e6b93d0b7c587309e77fabe1715e44b7.gif" alt="KCSC image">의 비율의 함수로서 그림 18.2-1로부터 구한다.
+$`D_{AF}`$: 비구조요소의 동적증폭계수. 비구조요소의 고유주기 $`T_p`$와 건물의 x 모드의 고유주기 <img src="../../assets/ab140e63ccf66503b3cee08564854ae8e6b93d0b7c587309e77fabe1715e44b7.gif" alt="KCSC image">의 비율의 함수로서 그림 18.2-1로부터 구한다.
 
 (3) 간략층응답스펙트럼은 각 모드의 층가속도스펙트럼중 최댓값으로 결정하나 건물저면의 스펙트럼가속도보다는 커야 한다.
 
@@ -2834,13 +2834,13 @@ $$
 
 #### 18.2.4 비구조요소의 주기
 
-(1) 비구조요소의 기본주기(비구조요소의 지지점과 건물구조체와의 연결장치 포함) <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">는 요소와 지지점, 그리고 연결장치가 간단한 스프링과 질량으로 이루어진 단자유도시스템으로써 해석적으로 나타낼 수 있는 경우 다음 식으로 계산할 수 있다.
+(1) 비구조요소의 기본주기(비구조요소의 지지점과 건물구조체와의 연결장치 포함) $`T_p`$는 요소와 지지점, 그리고 연결장치가 간단한 스프링과 질량으로 이루어진 단자유도시스템으로써 해석적으로 나타낼 수 있는 경우 다음 식으로 계산할 수 있다.
 
 $$
 T_p = 2\pi \sqrt{\frac{W_p}{K_p g}} \tag{18.2-11}
 $$
 
-여기서,        <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">：비구조요소의 기본주기
+여기서,        $`T_p`$：비구조요소의 기본주기
 
 <img src="../../assets/d0a03fa8dc955ae741e26bc22292a13a71050b741753dc3e6dfdec60ee56b49b.gif" alt="KCSC image">：비구조요소의 운전하중
 
@@ -2848,7 +2848,7 @@ $`a`$：중력가속도
 
 <img src="../../assets/9d9cf210c4242fde1dbb4d8cf9741cdc9334701f764498f547fb8bfc9f5cd4bd.gif" alt="KCSC image">：지지점과 연결장치의 강성이 고려된 비구조요소의 무게중심에서 강성.
 
-(2) 또 다른 방법으로, 기본주기 <img src="../../assets/f646b08fce06f1bbff1233a706c69a33083b2c95cf2e2fa9def75318c5b5b0f5.gif" alt="KCSC image">는 실험데이터 또는 적절히 입증된 해석에 의하여 결정할 수 있다.
+(2) 또 다른 방법으로, 기본주기 $`T_p`$는 실험데이터 또는 적절히 입증된 해석에 의하여 결정할 수 있다.
 
 (3) 주기가 0.06초 미만일 경우 강체로 간주한다.
 

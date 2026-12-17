@@ -50,11 +50,11 @@ captured_blocks_sha256: "3fcc36671417e17a703a11f9082f83b59011b8634325d5710597eee
 
 #### 4.1.2 총단면적
 
-(1) 부재의 총단면적 <img src="../../assets/1435da75f54115b003a103e7292d5f2e3d036791fa9988c182b771119d7e5781.gif" alt="KCSC image">는 부재축에 직각방향인 각 요소의 전체폭과 두께를 곱한 값들의 합이다.
+(1) 부재의 총단면적 $`A_g`$는 부재축에 직각방향인 각 요소의 전체폭과 두께를 곱한 값들의 합이다.
 
 #### 4.1.3 순단면적
 
-(1) 부재의 순단면적 <img src="../../assets/e4e0bf23c6a4c5178b11c770797498db971943aae6875bc8608ad949233f7271.gif" alt="KCSC image">은 각 요소의 순폭과 두께를 곱한 값들의 합이다. 중심인장을 받는 파스너 접합부재의 순단면적은 파스너 구멍의 영향을 고려하여 구한다.
+(1) 부재의 순단면적 $`\mathcal{A}_n`$은 각 요소의 순폭과 두께를 곱한 값들의 합이다. 중심인장을 받는 파스너 접합부재의 순단면적은 파스너 구멍의 영향을 고려하여 구한다.
 
 ① 정열 배치인 경우
 
@@ -80,7 +80,7 @@ $`g`$ : 파스너 게이지선 사이의 횡방향 중심간격 (게이지) (mm)
 
 #### 4.1.4 유효순단면적
 
-(1) 하중이 연결재로부터 각 단면에 직접적으로 전달될 때 유효순단면적 <img src="../../assets/934e589c263bf9be208d1627af134fd9f72f3cff82d3ff7f58b748b59ab941c7.gif" alt="KCSC image">는 순단면적 <img src="../../assets/e4e0bf23c6a4c5178b11c770797498db971943aae6875bc8608ad949233f7271.gif" alt="KCSC image">과 같다.
+(1) 하중이 연결재로부터 각 단면에 직접적으로 전달될 때 유효순단면적 $`\mathcal{A}_e`$는 순단면적 $`\mathcal{A}_n`$과 같다.
 
 (2) 파스너접합인 경우
 
@@ -88,9 +88,9 @@ $$
 A_e = U A_n \tag{4.1-3}
 $$
 
-여기서, <img src="../../assets/35fd1633cf0a507323d21fe1ad3cf784692a629d4d3c13e06166ce52ff275576.gif" alt="KCSC image"> : 부재의 순단면적 (mm2)
+여기서, $`A_n`$ : 부재의 순단면적 (mm2)
 
-<img src="../../assets/e52bc4ab03a3de409d57a66fe437557bef89f00226b5a741457cb2b2407fd345.gif" alt="KCSC image"> :감소계수
+$`\bar{U}`$ :감소계수
 
 $`U`$ 값은 다음과 같다. 다만, 실험이나 다른 합리적인 방법에 의해 정할 수 있다.
 
@@ -112,15 +112,15 @@ $$
 A_e = U A_g \tag{4.1-4}
 $$
 
-여기서 <img src="../../assets/1435da75f54115b003a103e7292d5f2e3d036791fa9988c182b771119d7e5781.gif" alt="KCSC image"> : 부재의 총단면적 (mm2)
+여기서 $`A_g`$ : 부재의 총단면적 (mm2)
 
 $`U`$ 값은 다음과 같다. 다만, 실험이나 다른 합리적인 방법에 의해 정할 수 있다.
 
-① <img src="../../assets/aeaf83f30db99aef89559d630de3b95aecb357f4764c0eb2d8774c824925951a.gif" alt="KCSC image"> 인 경우                  $`U`$ = 1.00
+① $`l \ge 2 w`$ 인 경우                  $`U`$ = 1.00
 
-② <img src="../../assets/d4c181a8ffc397da9c8156f8a809fd17296cfd42deb72f48c5a9d2bf643d03bd.gif" alt="KCSC image"> 인 경우          $`U`$ = 0.87
+② $`2 w > l \ge 1.5 w`$ 인 경우          $`U`$ = 0.87
 
-③ <img src="../../assets/3779840fd80a3b72ed1d703c50a6aa14c61ef61c77883e88c951a12c886e0d70.gif" alt="KCSC image"> 인 경우             $`U`$ = 0.75
+③ $`1.5 w > l \ge w`$ 인 경우             $`U`$ = 0.75
 
 여기서, <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image"> : 유효용접길이 (mm)
 
@@ -128,7 +128,7 @@ $`w`$ : 플레이트 폭 (용접선 사이의 거리) (mm)
 
 가. 하중이 플레이트의 단부에서 두 연단을 따라 종방향의 용접에 의해 플레이트에 전달될 때, 용접길이는 플레이트의 폭보다 커야 한다.
 
-나. 하중이 I형강, H형강, 또는 이러한 형강으로부터 절단한 구조용 T형강의 전체 단면이 아닌 일부 단면에 횡방향 용접에 의하여 전달될 때, <img src="../../assets/934e589c263bf9be208d1627af134fd9f72f3cff82d3ff7f58b748b59ab941c7.gif" alt="KCSC image">는 직접 연결된 요소의 단면적으로 한다.
+나. 하중이 I형강, H형강, 또는 이러한 형강으로부터 절단한 구조용 T형강의 전체 단면이 아닌 일부 단면에 횡방향 용접에 의하여 전달될 때, $`\mathcal{A}_e`$는 직접 연결된 요소의 단면적으로 한다.
 
 #### 4.1.5 안정성
 
@@ -142,9 +142,9 @@ $`w`$ : 플레이트 폭 (용접선 사이의 거리) (mm)
 
 (1) 강재 단면은 조밀단면, 비조밀단면, 세장요소단면으로 구분한다.
 
-① 조밀단면: 단면의 플랜지가 복부에 연속적으로 연결되고, 그 단면의 압축요소 폭두께비 <img src="../../assets/3ece96476102ab39a2546ab694cb8d6231fb5e4c1e62d757d58cf17b5e570385.gif" alt="KCSC image">가 표 4.1-1의 <img src="../../assets/edbedb45e8b47ad6d5221563386e2f52bb85cac3c35f39184401d27343174678.gif" alt="KCSC image">를 초과하지 않는 단면(<img src="../../assets/f7e24a5942d8fdb482519876a83282ab875678e75465e17bd2d9a8dd7dc62f64.gif" alt="KCSC image"> )
+① 조밀단면: 단면의 플랜지가 복부에 연속적으로 연결되고, 그 단면의 압축요소 폭두께비 $`\lambda`$가 표 4.1-1의 $`\lambda_p`$를 초과하지 않는 단면($`\lambda \le \lambda_p`$ )
 
-② 비조밀단면: 폭두께비 <img src="../../assets/3ece96476102ab39a2546ab694cb8d6231fb5e4c1e62d757d58cf17b5e570385.gif" alt="KCSC image">가 <img src="../../assets/5cb9a24623ca1a1eea73d4f186b862ea0226a04e730fe349d6f771633940f952.gif" alt="KCSC image">를 초과하고 <img src="../../assets/2cf5628010968682eea94eb3cd8b31ea00530246b2dceb814eb7290cbe845f3e.gif" alt="KCSC image">을 초과하지 않는 요소를 하나 이상 포함한 단면(<img src="../../assets/1a7342b86995392b20b8fd0b109e8b068a56767f94c460676357e6d468c84a35.gif" alt="KCSC image"> )
+② 비조밀단면: 폭두께비 $`\lambda`$가 $`\lambda_g`$를 초과하고 $`\lambda_\gamma`$을 초과하지 않는 요소를 하나 이상 포함한 단면(<img src="../../assets/1a7342b86995392b20b8fd0b109e8b068a56767f94c460676357e6d468c84a35.gif" alt="KCSC image"> )
 
 ③ 세장판 단면: 폭두께비가 표 4.1-1의 을 초과하는 요소를 하나 이상 포함한 단면(<img src="../../assets/baf1b343eb7424e03763a109eeea5498880578dfd70cd22a1e563207ec656c53.gif" alt="KCSC image">)
 
@@ -956,7 +956,7 @@ $$
 
 여기서, $`f_u`$ : 복부판 평균전단응력 (복부판 단면적으로 나눈 전단응력)
 
-<img src="../../assets/3809c126c18c1014801de6ce56fd223332153f43d5bf8a61b7016bb3ff3adc57.gif" alt="KCSC image"> : 식 (4.5.42)에 의한 복부판 허용전단응력
+$`F_u`$ : 식 (4.5.42)에 의한 복부판 허용전단응력
 
 #### 4.5.7 집중하중을 받는 플랜지 및 복부판
 
@@ -1180,7 +1180,7 @@ $$
 \frac{f_t}{F_t} + \frac{f_{bx}}{F_{bx}} + \frac{f_{by}}{F_{by}} \le 1.0 \tag{4.6-5}
 $$
 
-여기서, <img src="../../assets/456c08bd03a723173937ea3336e064a2c06687bcaf30c2d3e19e169f14631c08.gif" alt="KCSC image"> : 허용인장응력 (MPa)
+여기서, $`F_y`$ : 허용인장응력 (MPa)
 
 $`f_i`$ : 축인장응력 (MPa)
 

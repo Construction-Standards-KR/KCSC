@@ -112,9 +112,9 @@ $$
 
 <img src="../../assets/ed387f5ab0cd26e9169be8f7e45a76b2fefbc67d9328eb74a590f83c01a43a10.gif" alt="KCSC image">= 하중효과
 
-<img src="../../assets/e8f0a524a0effbf45e3af5cf19ce43602703ba744cef2dcdd71485d22bbca759.gif" alt="KCSC image">= 하중계수 : 하중효과에 적용하는 통계적 산출계수
+$`\gamma_i`$= 하중계수 : 하중효과에 적용하는 통계적 산출계수
 
-<img src="../../assets/de1ded7d96256d429e1f39d65eda509ecd81d2d3ac921c6b7a73da2d73cfac59.gif" alt="KCSC image">= 하중수정계수 : 연성, 여용성, 구조물의 중요도에 관련된 계수
+$`\eta_i`$= 하중수정계수 : 연성, 여용성, 구조물의 중요도에 관련된 계수
 
 <img src="../../assets/388151edb4b0bf4d9d7c639c227b31633f817479849f1a6226f06a87160a2202.gif" alt="KCSC image">= 1.3.3에 규정된 연성에 관련된 계수
 

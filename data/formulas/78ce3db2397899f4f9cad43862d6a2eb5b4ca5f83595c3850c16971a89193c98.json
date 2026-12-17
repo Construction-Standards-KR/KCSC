@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L_b \\le 1.95r_t \\frac{C_b S_{xc} E}{R_{pc} M_{yc}} \\sqrt{\\frac{J}{S_{xc} h}} \\sqrt{1 + \\sqrt{1 + 6.76 \\left( \\frac{R_{pc} M_{yc}}{C_b S_{xc} E} \\frac{S_{xc} h}{J} \\right)^2}}"
+}
