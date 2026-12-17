@@ -514,13 +514,13 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 그림 4.2-6 상로 연속 박스거더교
 
-바. 상로 게르버 박스거더교: 1실박스거더의 경우, $`l`$은 그림 4.2-7을 따른다. 다만, 그림(b)에 있어서 돌출길이 $`L_2`$가 철도교에서는 일반적으로 작기 때문에 중앙 경간의 $`l`$에 대해서는 연속거더의 중앙 경간의 경우와 다른 $`l`$=<img src="../../assets/15824a96e6c436230d6e7383a93da77a6e3d385292d11ca314ff97210eb8ff5f.gif" alt="KCSC image">를 취하는 것으로 해야 한다. 병렬한 단선거더의 중간에서 서로 결합한 경우 및 하로 플레이트거더나 I형 단면 상로 플레이트거더의 경우 등에 대해서는 마에서 서술한 것과 동일하게 적용된다.
+바. 상로 게르버 박스거더교: 1실박스거더의 경우, $`l`$은 그림 4.2-7을 따른다. 다만, 그림(b)에 있어서 돌출길이 $`L_2`$가 철도교에서는 일반적으로 작기 때문에 중앙 경간의 $`l`$에 대해서는 연속거더의 중앙 경간의 경우와 다른 $`l`$=$`I_a`$를 취하는 것으로 해야 한다. 병렬한 단선거더의 중간에서 서로 결합한 경우 및 하로 플레이트거더나 I형 단면 상로 플레이트거더의 경우 등에 대해서는 마에서 서술한 것과 동일하게 적용된다.
 
 <img src="../../assets/8d1a73607897ea189276386999afebc57e422ec1463b62b8f0887f74e0fa5cca.gif" alt="KCSC image">
 
 그림 4.2-7 상로 게르버 박스거더교
 
-사. 드워프 거더교 : 드워프 거더의 경우는 우선 레일 지지부 간의 주거더의 좌굴에 관해서 검토하고(그림 4.2-8의 <img src="../../assets/3fee59f08bfae5c3351243ef817321c4b2fc2202518cfbd51f2144c1c1725a92.gif" alt="KCSC image">과 <img src="../../assets/d5d4b13468a4fb6624b56b7fde7815192b8fa63f4a5a946f7badd996081a6dfb.gif" alt="KCSC image">참조), 1선로분(2주거더)의 부재의 좌굴을 검토해야 한다.(그림 4.2-8의 <img src="../../assets/3279e0ea7a01761ebaffec06c0bf5e733416db7d7cd5941694b555b67172b44f.gif" alt="KCSC image">와 <img src="../../assets/1aa847013b17e2cc54e7c3d6e4fc6552a1a9a4a80c9dfa3dea5d40018aceb156.gif" alt="KCSC image">참조)
+사. 드워프 거더교 : 드워프 거더의 경우는 우선 레일 지지부 간의 주거더의 좌굴에 관해서 검토하고(그림 4.2-8의 $`i_1`$과 $`b_1`$참조), 1선로분(2주거더)의 부재의 좌굴을 검토해야 한다.(그림 4.2-8의 $`i_2`$와 $`b_2`$참조)
 
 <img src="../../assets/a485da80c547b608264a5a1cd01e7a741f4376886669a1cd81c818c478da5044.gif" alt="KCSC image">
 
@@ -532,7 +532,7 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 그림 4.2-9 트러스
 
-자. 라멘 교각: 라멘 교각에 대해서는 거더와 기둥의 강성비, 지점 조건, 또는 라멘의 거더에 올려진 교량의 주거더가 라멘 구조를 어떻게 구속하고 있는가 등에 따라 압축부분을 검토하기 위한 $`l`$의 산정방법이 달라진다. 라멘 구조 형식은 종류가 매우 많은데 그림4.2-10에 나타낸 바와 같이 박스형 단면이며 1층 단경간 라멘의 거더 위에 교량의 주거더를 올려놓는 방식이 가장 많이 사용된다. 이러한 경우의 $`l`$을 결정하는 방법을 표 4.2-4에 예시하였다. 기둥의 $`l`$은 표 4.2-4의 값에 기둥의 길이 <img src="../../assets/c2231d951aee0bdfeff734b9635b40f0b3aa193f2ea000c6ccc206b8f308358a.gif" alt="KCSC image">를 곱하여 구한다.
+자. 라멘 교각: 라멘 교각에 대해서는 거더와 기둥의 강성비, 지점 조건, 또는 라멘의 거더에 올려진 교량의 주거더가 라멘 구조를 어떻게 구속하고 있는가 등에 따라 압축부분을 검토하기 위한 $`l`$의 산정방법이 달라진다. 라멘 구조 형식은 종류가 매우 많은데 그림4.2-10에 나타낸 바와 같이 박스형 단면이며 1층 단경간 라멘의 거더 위에 교량의 주거더를 올려놓는 방식이 가장 많이 사용된다. 이러한 경우의 $`l`$을 결정하는 방법을 표 4.2-4에 예시하였다. 기둥의 $`l`$은 표 4.2-4의 값에 기둥의 길이 $`H`$를 곱하여 구한다.
 
 <img src="../../assets/5cdc69f8f5149e59d78d9495183503c5d8b2ddf2df58b14b870437d1e8b2ffbf.gif" alt="KCSC image">
 
@@ -540,11 +540,11 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 <table><caption>표 4.2-4 라멘구조의 좌굴길이</caption><tbody><tr> <td colspan="2"> 기둥의 받침조건   부재 </td> <td> 힌지 </td> <td> 고정 </td></tr><tr> <td colspan="2"> 거더 </td> <td> <code>l = B</code> </td> <td> <code>l = B</code> </td></tr><tr> <td rowspan="2"> 기둥 </td> <td> 라멘 면내 </td> <td> <code>n = 1.64 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 2.32</code> </td> <td> <code>n = 0.82 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 1.16</code> </td></tr><tr> <td> 라멘 면외 </td> <td> <code>n = \left(\frac{4a}{B} + 0.3\right)\left(1 - \frac{b}{B}\right)^2 + 0.7</code> <code>\text{단, } n \geqq 1</code> </td> <td> <code>n = 2</code> </td></tr></tbody></table>
 
-여기서, <img src="../../assets/9e23cc8f277c3f02ef5dddc60b5c1aca101a546e03a89b3b762be6db6901b4fb.gif" alt="KCSC image"> : 그림 4.2-10 참조
+여기서, $`B, H, b, a`$ : 그림 4.2-10 참조
 
-<img src="../../assets/26f9ffe33cef061b8872b034f75ab34a5b50e99268ac30d317b174b8204dd240.gif" alt="KCSC image"> : 기둥의 좌굴 계산시 기둥길이에 곱하는 계수
+$`\eta`$ : 기둥의 좌굴 계산시 기둥길이에 곱하는 계수
 
-즉, <img src="../../assets/05945fa09ea7e9c840d4349ea4d36156c764c428a7e0a497f75ca23f69dd99a3.gif" alt="KCSC image">
+즉, $`n=i/H`$
 
 차. 아치교: 아치교의 경우는 4.11.3의 규정을 따른다.
 
@@ -564,7 +564,7 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 ⑤ 피로설계를 위한 활하중은 KDS 24 12 20(4.1.3)의 규정을 따른다.
 
-⑥ 응력범위(<img src="../../assets/11e7c0f9a1a5f4509cc88ae3447a748df730ef0a013dc7c1af73762b06533a2b.gif" alt="KCSC image"> )은 활하중, 충격하중 그리고 원심하중에 의해서 계산된 최대응력값과 최소응력값의 차이로 규정한다.
+⑥ 응력범위($`f_H`$ )은 활하중, 충격하중 그리고 원심하중에 의해서 계산된 최대응력값과 최소응력값의 차이로 규정한다.
 
 ⑦ 다양한 상세구조의 형식이나 위치는 그림 4.2-10과 표 4.2-9에 설명되어 있다.
 
@@ -628,53 +628,53 @@ KDS 24 10 10(3.1(4))의 규정을 따른다.
 
 (2) 기호
 
-<img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image">  : 복부판 및 플랜지의 중심선으로 둘러싸인 면적(mm2)
+$`A`$  : 복부판 및 플랜지의 중심선으로 둘러싸인 면적(mm2)
 
-<img src="../../assets/5b6316f64987ed33816da2c665ce8efe2a52d4c48a28ee13a1facf3501ed507c.gif" alt="KCSC image"> : 강축에 대한 인장플랜지의 총단면적(mm2)
+$`A_{fi}`$ : 강축에 대한 인장플랜지의 총단면적(mm2)
 
-<img src="../../assets/57bfe1d60b85dd9915a9214c0d4b874797e48bf763745579cafeb9cc54f805b1.gif" alt="KCSC image"> : 약축에 대한 인장플랜지의 총단면적(mm2)
+$`A_{f2}'`$ : 약축에 대한 인장플랜지의 총단면적(mm2)
 
-<img src="../../assets/b7fb424a8a7f162218fe70bbf97442673afe70e52c7eeff6881f795ef012a07c.gif" alt="KCSC image"> : 강축에 대한 인장플랜지의 순단면적(mm2)
+$`A_{fn}`$ : 강축에 대한 인장플랜지의 순단면적(mm2)
 
-<img src="../../assets/9f4cbf0ac07f78bf31dba0499f3b228f875d21d710fd718ce2efeac1a262e600.gif" alt="KCSC image"> : 약축에 대한 인장플랜지의 순단면적(mm2)
+$`A_{fn}'`$ : 약축에 대한 인장플랜지의 순단면적(mm2)
 
-<img src="../../assets/16b87ceadf1afd323d4382961e8e107f0d16310e3eb3d7ba8e993cb513c205c0.gif" alt="KCSC image"> : 단면의 총단면적(mm2)
+$`A_2`$ : 단면의 총단면적(mm2)
 
-<img src="../../assets/3532493c75ff72d21d61e15fb5ab00b0a4fcce2a0c441d473877e4929492363d.gif" alt="KCSC image"> : 단면의 순단면적(mm2)
+$`A_n`$ : 단면의 순단면적(mm2)
 
-<img src="../../assets/f8ce1c2ebea39275c4e94d64d97592ccca2504c4750f50c4c6beb6ff7837440e.gif" alt="KCSC image"> : 복부판의 총단면적(mm2)
+$`A_w`$ : 복부판의 총단면적(mm2)
 
-<img src="../../assets/32774bdf1b742671b02ee8bf06e7bedc789cd9d50882c84e6d3859f0aeb9b186.gif" alt="KCSC image">  : 4.3.2①의 규정에 의해 산출한 휨응력(MPa)
+$`f`$  : 4.3.2①의 규정에 의해 산출한 휨응력(MPa)
 
-<img src="../../assets/b8a752ea38b6e5f7d7289bd100f71f9f50f2cf7999ef925c5ceba7bbe5cfc973.gif" alt="KCSC image"> : 표 4.2-1의 ①, ④, ⑥, ⑧(MPa)
+$`f_a`$ : 표 4.2-1의 ①, ④, ⑥, ⑧(MPa)
 
-<img src="../../assets/0e55d518d471f877034133883c469cbc03e0db5a0d39e9acb9a7e2e02dc23dc6.gif" alt="KCSC image">  : 휨 압축연단 응력(MPa)
+$`f_c`$  : 휨 압축연단 응력(MPa)
 
-<img src="../../assets/b1750d385016af2674112e27c07ae79a351e00eb161a9bd40a218b7743020bd9.gif" alt="KCSC image"> : 표 4.2-2에 나타낸 <img src="../../assets/790fb485899f5b108e95938e0b14f93922cd37189ebfd9ab0ac511517cc073f8.gif" alt="KCSC image"> 때의 허용압축응력(MPa)
+$`f_{cac}`$ : 표 4.2-2에 나타낸 $`l/r \fallingdotseq 0`$ 때의 허용압축응력(MPa)
 
-<img src="../../assets/ebd132f21435ec312ca32667eea6ce2ec06e02b7b6176c59ecbbd87d8762dfd8.gif" alt="KCSC image">  : 휨 인장연단 응력(MPa)
+$`f_e`$  : 휨 인장연단 응력(MPa)
 
-<img src="../../assets/b7feb31c12691704cfbc01840de97cbec20385b6f4d4ae21f4f997f00663591d.gif" alt="KCSC image"> : 표 4.2-1에 규정한 기본 허용인장응력(MPa)
+$`f_{ex}`$ : 표 4.2-1에 규정한 기본 허용인장응력(MPa)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image">   : 플레이트거더의 총단면의 중립축에 대한 단면2차모멘트(mm4)
+$`j`$   : 플레이트거더의 총단면의 중립축에 대한 단면2차모멘트(mm4)
 
-<img src="../../assets/27fdc39db50b57384527e1355814a1991caa4b4278b4ef3e485e769f535d5cb3.gif" alt="KCSC image">  : 강축에 대한 총단면의 단면2차모멘트(mm4)
+$`I_y`$  : 강축에 대한 총단면의 단면2차모멘트(mm4)
 
-<img src="../../assets/7850d170edbff6f603175fb6b85d01e9872a71e342ebb4a382730177d74a7e7d.gif" alt="KCSC image">  : 약축에 대한 총단면의 단면2차모멘트(mm4)
+$`I_e`$  : 약축에 대한 총단면의 단면2차모멘트(mm4)
 
 <img src="../../assets/119a7961fee20fab7641ac45704fc3febba9674a1face9438de33df7bfe4fe79.gif" alt="KCSC image">   : 부재의 좌굴길이(mm)
 
-<img src="../../assets/fd696813c070d6f613fc4ec99e8fbda2cf4518cbd527a5aebe57d266f366138c.gif" alt="KCSC image">  : 휨모멘트(N·mm)
+$`M`$  : 휨모멘트(N·mm)
 
-<img src="../../assets/a4e18e2b60d9ed7e6ba69e56c2d34378fd86e78f0afc65a359ebfa9aca140b10.gif" alt="KCSC image"> : 휨모멘트가 직선적으로 변화하는 경우의 등가모멘트(N·mm)
+$`M_{ex}`$ : 휨모멘트가 직선적으로 변화하는 경우의 등가모멘트(N·mm)
 
-<img src="../../assets/e8bd92c176337a012fba3b81819c8a111393f72469b6be2c621c4e3d607ee300.gif" alt="KCSC image"> : 전단 중심에서의 비틀림모멘트(N·mm)
+$`M_e`$ : 전단 중심에서의 비틀림모멘트(N·mm)
 
-<img src="../../assets/a00bfad68631c34438b2662489417029bf5bf38e90c1cdfc0205d68b99b59c01.gif" alt="KCSC image"> : 강축에 작용하는 휨모멘트(N·mm)
+$`M_y`$ : 강축에 작용하는 휨모멘트(N·mm)
 
-<img src="../../assets/a6c4d00b01ae90f63030b0fb177f2ff630d3eb82aea2032ddb9a7647b688228f.gif" alt="KCSC image"> : 횡좌굴을 고려한 강축에 대한 허용휨모멘트(N·mm)
+$`M_{ey}`$ : 횡좌굴을 고려한 강축에 대한 허용휨모멘트(N·mm)
 
-<img src="../../assets/840ce8145f778767bfd5a5c6927eae84b8852e9ecf8cba22970c35fa2300d72d.gif" alt="KCSC image"> : 약축에 작용하는 휨모멘트(N·mm)
+$`M_i`$ : 약축에 작용하는 휨모멘트(N·mm)
 
 <img src="../../assets/0bc914669a0584333eb6b7efe61727da5cf788c5caf19ff240c0ff8df86fb128.gif" alt="KCSC image"> : 약축에 대한 허용휨모멘트(N·mm)
 
@@ -840,9 +840,9 @@ $$
 
 여기서, <img src="../../assets/37b5fbc0d2956549291d1a0971d9b73c35100d76e4d2d5ce17b7d93ce2ad7ed4.gif" alt="KCSC image"> : 비틀림모멘트에 의한 전단응력(MPa)
 
-<img src="../../assets/e8bd92c176337a012fba3b81819c8a111393f72469b6be2c621c4e3d607ee300.gif" alt="KCSC image"> : 전단 중심에서의 비틀림모멘트(N·mm)
+$`M_e`$ : 전단 중심에서의 비틀림모멘트(N·mm)
 
-<img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image"> : 복부판 및 플랜지의 중심선으로 둘러싸인 면적(mm2)
+$`A`$ : 복부판 및 플랜지의 중심선으로 둘러싸인 면적(mm2)
 
 $`t`$  : 복부판 또는 플랜지의 두께(mm)
 
@@ -1004,7 +1004,7 @@ $`\dot{b}`$  : 보강된 판의 폭(mm)(표 4.4-1의 적용예를 참조)
 
 <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393575a049ba3b009ae5441b5c98b.gif" alt="KCSC image">  : 보강된 판의 두께(mm)(표 4.4-1의 적용예를 참조)
 
-<img src="../../assets/32774bdf1b742671b02ee8bf06e7bedc789cd9d50882c84e6d3859f0aeb9b186.gif" alt="KCSC image">  : 최대작용압축응력(MPa) 다만, 허용응력을 증가시켜도 좋은 하중의 조합이 되는 경우에는 KDS 24 12 10(표 4.2-1)의 계수로 나눈 값이다.
+$`f`$  : 최대작용압축응력(MPa) 다만, 허용응력을 증가시켜도 좋은 하중의 조합이 되는 경우에는 KDS 24 12 10(표 4.2-1)의 계수로 나눈 값이다.
 
 <img src="../../assets/c161aee812191e9b4bd8ffd3775b11cd54c52356d0214afe7a89d239f782252f.gif" alt="KCSC image">: 표 4.2-2(a)에서 <img src="../../assets/2d05b8ab3b0ae29d4fc4a758840a2b140f80b4eec5ed1c247d316cead006a9ed.gif" alt="KCSC image">에 의해 변화하는 허용압축응력(MPa)
 
@@ -1052,7 +1052,7 @@ $$
 
 $`\alpha`$  : 그림 4.4-1에 보인 판의 길이(<img src="../../assets/afbdcbb959e88171070eee521debdb48068ae546d179b0d371a1a9269303b21e.gif" alt="KCSC image">)와 판의 폭(<img src="../../assets/223922a314baef423d0283734da7147bbd4ac86e3c2166620fcb3dab3549e604.gif" alt="KCSC image">)과의 비(<img src="../../assets/e191bcd21281b0a37304fd6357b0d9bb78749059c362727d62c0e72a0f3885ad.gif" alt="KCSC image">)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image">  : 보강재 총단면의 단면2차모멘트(mm4)로, 그림 4.4-2의 <img src="../../assets/0776f085502d749fefad5da46894d913d8158b2615ecf53bbb29298122912751.gif" alt="KCSC image">축에 관한 것
+$`j`$  : 보강재 총단면의 단면2차모멘트(mm4)로, 그림 4.4-2의 <img src="../../assets/0776f085502d749fefad5da46894d913d8158b2615ecf53bbb29298122912751.gif" alt="KCSC image">축에 관한 것
 
 <img src="../../assets/4f5943845393b6631117f681724d5d47668c86db1abe254e60adc7155b5135d2.gif" alt="KCSC image"> : 보강재 1개의 단면적<img src="../../assets/8d37555a04f73c4781836d50a2e656dfa55c8326f02281a868c04999516dd423.gif" alt="KCSC image">과 보강판의 단면적(<img src="../../assets/755e3c34d6a85fbadd5bf22ceca995d0e93aba3efd761bf82df40f758dfe2e14.gif" alt="KCSC image">)과의 비<img src="../../assets/040f36acab8d78a45db92e2770abb3ded75c4a5427dea369c07fdd14f01c7795.gif" alt="KCSC image">
 
@@ -1232,7 +1232,7 @@ $$
 
 <img src="../../assets/5f1c4e0fafa38042a15439ff65a3cde75b1168245b37e3465970240bacb37e43.gif" alt="KCSC image"> : 복부판 연단의 휨압축응력(MPa)으로 보강재 사이의 평균값을 적용한다.
 
-또한 허용응력을 증가시켜도 좋은 하중의 조합인 경우에는, <img src="../../assets/03e1133deaea326412d4403bab3f03b3e5d28695ff1c20d796bc5fa4258ec72b.gif" alt="KCSC image"> 및 <img src="../../assets/32774bdf1b742671b02ee8bf06e7bedc789cd9d50882c84e6d3859f0aeb9b186.gif" alt="KCSC image">는  KDS 24 12 10(표 4.2-1)에서의 허용응력증가계수로 나눈 값을 취한다.
+또한 허용응력을 증가시켜도 좋은 하중의 조합인 경우에는, <img src="../../assets/03e1133deaea326412d4403bab3f03b3e5d28695ff1c20d796bc5fa4258ec72b.gif" alt="KCSC image"> 및 $`f`$는  KDS 24 12 10(표 4.2-1)에서의 허용응력증가계수로 나눈 값을 취한다.
 
 (5) 수평보강재
 
@@ -1244,7 +1244,7 @@ $$
 
 ② 또한 수평보강재의 최대폭-두께비는 표 4.4-1의 ①에 의하지만, 다른 단면형태의 수직보강재를 사용하는 경우에는 이를 적용하지 않아도 된다.
 
-③ 여기서, <img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image"> : 수평보강재의 총단면의 단면2차모멘트(mm4)로 <img src="../../assets/6feea571704a41fab0800593f9a21fd9f2631b5f8fadd8079523b96ff19fda50.gif" alt="KCSC image">값 계산시의 기준축은 그림 4.4-2를 따른다.
+③ 여기서, $`j`$ : 수평보강재의 총단면의 단면2차모멘트(mm4)로 <img src="../../assets/6feea571704a41fab0800593f9a21fd9f2631b5f8fadd8079523b96ff19fda50.gif" alt="KCSC image">값 계산시의 기준축은 그림 4.4-2를 따른다.
 
 ④ 수평보강재를 2단 이상 배치할 경우에는 표 4.4-6의 값을 따르지 않는다.
 
@@ -1668,9 +1668,9 @@ $$
 
 여기서,  $`f`$: 필릿용접에 발생하는 휨응력(MPa)
 
-<img src="../../assets/fd696813c070d6f613fc4ec99e8fbda2cf4518cbd527a5aebe57d266f366138c.gif" alt="KCSC image"> : 이음에 작용하는 휨모멘트(N·mm)
+$`M`$ : 이음에 작용하는 휨모멘트(N·mm)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image">  : 필릿용접의 목 단면을 부재단면에 평행한 면에 전개해서 얻어진 도형의 단면2차모멘트(mm4) (그림 4.6-7 참조)
+$`j`$  : 필릿용접의 목 단면을 부재단면에 평행한 면에 전개해서 얻어진 도형의 단면2차모멘트(mm4) (그림 4.6-7 참조)
 
 <img src="../../assets/68eac92bc991f8bd25e88d570168540fc00b9bfb5c4cf283dc8e2750e9bd0680.gif" alt="KCSC image">  : 전개도형의 중립축에서 계산위치까지의 거리(mm)
 
@@ -1758,7 +1758,7 @@ $$
 
 <img src="../../assets/181e579639f06965aef5f66ec37fc0696271179518f5f61799a567db25f8f3b5.gif" alt="KCSC image"> : 볼트 1개의 허용력(kN)
 
-<img src="../../assets/fd696813c070d6f613fc4ec99e8fbda2cf4518cbd527a5aebe57d266f366138c.gif" alt="KCSC image"> : 휨모멘트(kN-mm)
+$`M`$ : 휨모멘트(kN-mm)
 
 <img src="../../assets/10e25ee531fb5effb7e8b074c9d0933b9ca0d29489037205a55b1cb604a567ba.gif" alt="KCSC image"> : 판의 중립축으로부터 볼트까지의 거리(mm)
 
@@ -1792,7 +1792,7 @@ $$
 
 <img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> : 이음선 외측 총단면의 단면1차모멘트로 플레이트거더 총단면의 중립축에 대한 값(mm3)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image"> : 부재 총단면의 중립축에 대한 단면2차모멘트(mm4)
+$`j`$ : 부재 총단면의 중립축에 대한 단면2차모멘트(mm4)
 
 <img src="../../assets/4309b2eaccb6c2d808e12cf37d4e215fadea0f2f0b6506a40f7bb51bdc72dd01.gif" alt="KCSC image"> : 고장력볼트의 피치(mm)
 
@@ -1816,9 +1816,9 @@ $$
 
 여기서, $`f`$ : 이음판의 연단에 생기는 응력(MPa)
 
-<img src="../../assets/fd696813c070d6f613fc4ec99e8fbda2cf4518cbd527a5aebe57d266f366138c.gif" alt="KCSC image"> :이음판 총단면에 작용하는 휨모멘트(N·mm)
+$`M`$ :이음판 총단면에 작용하는 휨모멘트(N·mm)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image"> :부재의 중립축에 관한 이음판 총단면의 단면2차모멘트(mm4)
+$`j`$ :부재의 중립축에 관한 이음판 총단면의 단면2차모멘트(mm4)
 
 <img src="../../assets/68eac92bc991f8bd25e88d570168540fc00b9bfb5c4cf283dc8e2750e9bd0680.gif" alt="KCSC image"> :부재의 중립축으로부터 이음판 연단까지의 거리(mm)
 
@@ -1900,7 +1900,7 @@ $$
 
 $`\alpha`$ : 볼트와 모재와의 허용전단응력의 비
 
-<img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image"> : 나사부 바깥지름을 기준으로 계산한 볼트의 공칭단면적(mm2)
+$`A`$ : 나사부 바깥지름을 기준으로 계산한 볼트의 공칭단면적(mm2)
 
 $`t`$ : 1면 전단의 경우에는 얇은 쪽 판의 두께(mm)
 
@@ -2152,7 +2152,7 @@ $$
 
 <img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> : 총단면의 중립축에 관한 플랜지판의 단면1차모멘트(mm3)
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image"> : 플레이트거더의 총단면의 중립축에 대한 단면2차모멘트(mm4)
+$`j`$ : 플레이트거더의 총단면의 중립축에 대한 단면2차모멘트(mm4)
 
 <img src="../../assets/3e2c6481d5272bb37ec1520f232227b81936f3d1e472b2489d35f2c59e718add.gif" alt="KCSC image"> : 목두께의 합계(mm)
 
@@ -2620,7 +2620,7 @@ $`t`$ : 온도차, <img src="../../assets/1fa3e6f0726f968b5bc327587ab02068c2b393
 
 <img src="../../assets/575500817b693211c28498d6c92e8c98526856656e6bff96018ee8f8f25fc951.gif" alt="KCSC image">: 스터드에 작용하는 최대전단응력(MPa)
 
-<img src="../../assets/c2231d951aee0bdfeff734b9635b40f0b3aa193f2ea000c6ccc206b8f308358a.gif" alt="KCSC image"> : 스터드의 전 높이(mm)
+$`H`$ : 스터드의 전 높이(mm)
 
 <img src="../../assets/57adfee48ac38c5be5d46905e1625e2be8cf004f5e10459acf76d67f8fe95062.gif" alt="KCSC image">  : 스터드의 줄기지름(mm)
 

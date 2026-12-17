@@ -138,9 +138,9 @@ $$
 
 <img src="../../assets/331ee9785a0be6ce1b018b0ca627266789c6e06889569aab6956ca994f0373c7.gif" alt="KCSC image"> : 강우에 대하여 배수유역의 특성에 따라 결정되는 유출계수
 
-<img src="../../assets/fac4206b2d59fa905ae70f5da7d1d14b1ab2ccab3755a9cc1a814cd255a9e06e.gif" alt="KCSC image"> : 강우지속시간이 t인 설계강우강도(mm/hr)
+$`j`$ : 강우지속시간이 t인 설계강우강도(mm/hr)
 
-<img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image"> : 유역면적(<img src="../../assets/cb4268983f3169037bb6c40e12708893fb3bce69880b1143a979b50b4bbd6d6c.gif" alt="KCSC image">)
+$`A`$ : 유역면적(<img src="../../assets/cb4268983f3169037bb6c40e12708893fb3bce69880b1143a979b50b4bbd6d6c.gif" alt="KCSC image">)
 
 가. 합리식은 강우유출과 직접 연관을 가지며, 유역면적이 4.0 <img src="../../assets/cfa5a3556f0b1d5d0c6dda710f9f5ed761eff65952201f9c8932d506782c5d20.gif" alt="KCSC image"> 이내일 때 적용하며 해석적인 면에서 0.8% 이내의 오차가 있으므로 모든 수문계산 시 간이해석으로 사용해야 한다.
 
@@ -338,7 +338,7 @@ $$
 
 여기서, <img src="../../assets/11e5c73f85ae5cb3e2286c34853b3672350f34616e345323e323048d25c05148.gif" alt="KCSC image"> 는 통수유량(m3/sec)
 
-<img src="../../assets/5c6bea051e7f361e212fc7da0c7ac044ba3fb80e657a9b650089d7dc814f6f10.gif" alt="KCSC image"> 는 통수단면적(m2)
+$`A`$ 는 통수단면적(m2)
 
 <img src="../../assets/16a032f7c9799ad39cc586bb10881fc6400204c0ec08f7ebc3ca5c38fe2e9180.gif" alt="KCSC image"> 는 평균유속(m/sec)이다.
 
