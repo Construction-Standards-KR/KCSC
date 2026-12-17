@@ -458,7 +458,7 @@ $$
 
 2축대칭 H형단면의 경우, <img src="../../assets/10dac4ee080e3e88de95770c9936f740290753d37bb0ece342e8022558313fe6.gif" alt="KCSC image"> 값을 사용할 수 있다. 여기서, $`h_0`$는 플랜지 도심 간의 거리를 나타낸다. T형강과  쌍ㄱ형강의 경우, <img src="../../assets/e73365ce984345dc7f3179740f1ba285b29db5416fed2bb77b3909596b56a8d6.gif" alt="KCSC image">를 계산할 때 $`C_\omega`$를 포함한 항을 삭제하고 <img src="../../assets/7dd7cc2282363dd1d13482f88aaad30a7f8f10b0df444e6dfb98d63f553c7134.gif" alt="KCSC image">를 0으로 놓는다.
 
-④  전단중심으로부터 떨어진 횡지지를 갖는 부재의 경우, 탄성비틀림좌굴하중 <img src="../../assets/b8ed7aceaf94b02832396d00fab4ffcc4cc06f78579894e4a9100be88dba6329.gif" alt="KCSC image">은 해석을 통해 결정한다.
+④  전단중심으로부터 떨어진 횡지지를 갖는 부재의 경우, 탄성비틀림좌굴하중 $`F_e`$은 해석을 통해 결정한다.
 
 #### 4.2.5 단일ㄱ형강 압축부재
 
