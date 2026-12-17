@@ -1110,7 +1110,7 @@ $$
 \mu_{\phi} = \frac{\mu_{\Delta} - 0.5 \left\{ 0.7 + 0.75 \left( \frac{h}{L_s} \right) \right\}}{0.13 \left( 1.1 + \frac{h}{L_s} \right)} \tag{2-5}
 $$
 
-여기서, <img src="../../assets/06e27fcf1e80a7e565eac02b0c02e72c74fb484407d5972f8d11f3ae46e362f1.gif" alt="KCSC image"> : 고려하는 방향으로의 단면 최대 두께
+여기서, $`h`$ : 고려하는 방향으로의 단면 최대 두께
 
 <img src="../../assets/7fadeccb2bc45d5ea989ddeb603a97fba17a73d26ec5418470e2ac3a7daa96cb.gif" alt="KCSC image">: 기둥 형상비의 기준이 되는 기둥 길이(캔틸레버로 거동하는 방향에 대하여는 기둥 하단에서 수평하중이 작용하는 위치까지의 길이, 다주가구에서 골조로 거동하는 방향에 대하여는 기둥 순높이의 1/2)
 
@@ -1240,6 +1240,6 @@ $$
 
 여기서, <img src="../../assets/95aa543fcb03a4ce3db4f7893e6208e980dfd8991876528001101150400ef705.gif" alt="KCSC image"> : 교각의 최소 계수축력(N)
 
-<img src="../../assets/06e27fcf1e80a7e565eac02b0c02e72c74fb484407d5972f8d11f3ae46e362f1.gif" alt="KCSC image"> : 고려하는 방향으로의 단면 최대 두께
+$`h`$ : 고려하는 방향으로의 단면 최대 두께
 
 <img src="../../assets/7fadeccb2bc45d5ea989ddeb603a97fba17a73d26ec5418470e2ac3a7daa96cb.gif" alt="KCSC image"> : 기둥 형상비의 기준이 되는 기둥 길이(캔틸레버로 거동하는 방향에 대하여는 기둥 하단에서 수평하중이 작용하는 위치까지의 길이, 다주가구에서 골조로 거동하는 방향에 대하여는 기둥 순높이의 1/2)

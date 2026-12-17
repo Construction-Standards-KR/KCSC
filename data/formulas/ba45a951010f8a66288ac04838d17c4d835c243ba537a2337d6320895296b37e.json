@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "SC_i = i\\text{역의 점수}\\\\SD_i = i\\text{역의 이용객수}\\\\SO_i = i\\text{역의 }KTX\\text{정차 횟수}\\\\LP_i = i\\text{역이 위치한 도시의 인구수}\\\\LE_i = i\\text{역이 위치한 도시의 1인당 산업매출액}\\\\SL_i = i\\text{역의 입지특성}"
+}
