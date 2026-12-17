@@ -222,7 +222,7 @@ captured_blocks_sha256: "5001ba5f75e15a680a6a6452b2c69b7773e4a66b85a17bccc993c82
 
 이수용량 = 최대부족수량 + 농업용 댐 손실량
 
-= Max{관개시기별<img src="../../assets/108aa623f475bf25a7b698e456f50d74dbd33ee5ab965a21e337e1a62210cac5.gif" alt="KCSC image">\[조용수량 - 하천유량\]}+ 농업용 댐 손실량
+= Max{관개시기별$`\Sigma`$\[조용수량 - 하천유량\]}+ 농업용 댐 손실량
 
 여기서 농업용 댐 손실량은 최대부족수량의 5%를 취한다.
 

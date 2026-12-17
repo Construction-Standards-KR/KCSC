@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "(= \\frac{S_0 (1 + \\frac{u_2}{P_a})}{1 + \\frac{u_2}{P_a} (1 - h) \\frac{S_0}{100}})"
+}

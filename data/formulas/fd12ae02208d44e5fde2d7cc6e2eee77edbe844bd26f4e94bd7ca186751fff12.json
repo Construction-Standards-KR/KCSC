@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta u = \\frac{(P_a - u_2) \\frac{\\Delta H'}{H_o}}{n_2 \\left(1 - (1 - h) \\frac{S_2}{100}\\right) - \\frac{\\Delta H'}{H_o}} (1 - A)"
+}
