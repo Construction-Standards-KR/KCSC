@@ -198,25 +198,25 @@ $$
 U = 1.4(D + F) \tag{4.2-1}
 $$
 
-<img src="../../assets/d11dfc6374082961f0c5bebbe8eff4fcaf98c250f978844e137c5b5bd639a3ff.gif" alt="U=1.2(D+F+T)+1.6(L+ alpha   _{H} H  _{v} +H  _{h} )"><img src="../../assets/d3e0d2c97faf63b4272eaf1cb7852a4eeaf5b878977dd47798815f537081767f.gif" alt="`+0.5(L  _{r} ````또는````S````또는````R)">     (4.2-2)
+$`U=1.2(D+F+T)+1.6(L+\alpha_H H_v+H_h)`$$`+0.5(L_r \text{ 또는 } S \text{ 또는 } R)`$     (4.2-2)
 
-<img src="../../assets/776114a96136d735cb432658f323ae521a6318d49be44375b95790537e327b1f.gif" alt="U=1.2D+1.6(L  _{r} ````또는````S````또는````R)"><img src="../../assets/f075a896cc4cb56b7dfdcdffa44399ea97937cd5f317d8583a3649e52e312cea.gif" alt="`+(1.0L````또는````0.65W)">               (4.2-3)
+$`U = 1.2D + 1.6(L_r \text{ 또는 } S \text{ 또는 } R)`$$`+ (1.0L \text{ 또는 } 0.65W)`$               (4.2-3)
 
-<img src="../../assets/3e5beb50052f45fbd35486deb2316ec2e492d23b1a2a17bec3927b3a32bd7237.gif" alt="U=1.2D+1.3W+1.0L"><img src="../../assets/8ba38c4e20b9261359d3531ab0008f0f2d91e5d9d3520cb966c4111cbea00a91.gif" alt="+0.5(L  _{r} ````또는````S````또는````R)">                      (4.2-4)
+$`U = 1.2D + 1.3W + 1.0L`$$`+0.5(L_r \text{ 또는 } S \text{ 또는 } R)`$                      (4.2-4)
 
-<img src="../../assets/799490a23e876b091878aaa860ab5a8cefd17981578604de7361da5635be8cca.gif" alt="U=1.2(D+H  _{v} )+1.0E+1.0L+0.2S`"><img src="../../assets/60a971c3ca55ea54fcba414ecee44fd17fb50655e7a5da947432a0eb9c1b8435.gif" alt="`+(1.0H  _{h} `````또는`````0.5H  _{h} )">            (4.2-5)
+$`U = 1.2(D + H_v) + 1.0E + 1.0L + 0.2S`$$`+ (1.0H_h \text{ 또는 } 0.5H_h)`$            (4.2-5)
 
-<img src="../../assets/2480a832e666f04f737cd5b469e9af97bc5fede023ed6c971125ffa179278c2b.gif" alt="U=1.2(D+F+T)+1.6(L+ alpha   _{H} H  _{v} )"><img src="../../assets/b45894ddf18503a6e3673417c20284ba6f2eec46c478bfefdb79dd59396ecdc4.gif" alt="+0.8H  _{h} +0.5(L  _{r} ````또는````S````또는````R)">   (4.2-6)
+$`U = 1.2(D + F + T) + 1.6(L + \alpha_H H_v)`$$`+0.8H_h + 0.5(L_r \text{ 또는 } S \text{ 또는 } R)`$   (4.2-6)
 
-<img src="../../assets/22d8ec18764643e3a15eadf6020aafad9933490f6ee8858d78c71d5f780d1884.gif" alt="U=0.9(D+H  _{v} )+1.3W"><img src="../../assets/4120c0de74bfcdaff36eebf7bbcb60d679e23ca7bf021b938c9c59e8370b521a.gif" alt="+(1.6H  _{h} ````또는`````0.8H  _{h} )">                         (4.2-7)
+$`U = 0.9(D + H_v) + 1.3W`$$`+ (1.6H_h \text{ 또는 } 0.8H_h)`$                         (4.2-7)
 
-<img src="../../assets/98be82810bdfc375675ba88e1edbe6b54e2f0399fddcd31ad2022539877a2253.gif" alt="U=0.9(D+H  _{v} )+1.0E"><img src="../../assets/a5f9fd4e500be0e4e14c0b766370f28b3b5faf2477333ffa259fe3556747ffc8.gif" alt="+(1.0H  _{h} `````또는`````0.5H  _{h} )">                         (4.2-8)
+$`U = 0.9(D + H_v) + 1.0E`$$`+ (1.0H_h \text{ 또는 } 0.5H_h)`$                         (4.2-8)
 
-다만, $`\alpha_H`$는 연직방향 하중 $`H_v`$에 대한 보정계수로서, <img src="../../assets/da811c04651c794a4d705d57e7bd085787492806659e125a48520e32cec099d9.gif" alt="h leq `2 rm ``m">에 대해서 <img src="../../assets/ea697c3b01ffae5750fcf611c183b7abbcb289704eef0a2b8d8b2cdb585074ae.gif" alt=" alpha _{ H } ``= ``1.0">이며, <img src="../../assets/5e6df9ea4af44f0155d8d02f400ae67d9bde076963a424767e29941547ce493d.gif" alt="h&gt;2 rm ``m">에 대해서 <img src="../../assets/c2abbfb07e14b50b3776d2505d091a906a6e319607ec2cf4e65215d56f6f63ce.gif" alt=" alpha _{ H } `` ="><img src="../../assets/cac147acd37508b5d385817f42bcec167a3eb2f4e5ad41b122b4cc8f432cf9bf.gif" alt="1.05-0.025h GEQ 0.875">이다.
+다만, $`\alpha_H`$는 연직방향 하중 $`H_v`$에 대한 보정계수로서, $`h \le 2 \text{ m}`$에 대해서 $`\alpha_H = 1.0`$이며, $`h > 2 \text{ m}`$에 대해서 $`\alpha_H =`$$`1.05 - 0.025h \geqq 0.875`$이다.
 
 (2) 차고, 공공집회 장소 및 $`L`$이 5.0kN/m2 이상인 모든 장소 이외에는 식 (4.2-3), (4.2-4) 및 (4.2-5)에서 $`L`$에 대한 하중계수를 0.5로 감소시킬 수 있다.
 
-(3) 구조물에 충격의 영향이 있는 경우 활하중($`L`$)을 충격효과($`I`$)가 포함된 (<img src="../../assets/8b0015e85bb52c7f49c88103e104c9dcb4e1f1cd17c0b222d01927d01f38a569.gif" alt="L+I`">)로 대체하여 상기 식들을 적용하여야 한다.
+(3) 구조물에 충격의 영향이 있는 경우 활하중($`L`$)을 충격효과($`I`$)가 포함된 ($`L + I`$)로 대체하여 상기 식들을 적용하여야 한다.
 
 (4) 부등침하, 크리프, 건조수축, 팽창콘크리트의 팽창량 및 온도변화는 사용구조물의 실제적 상황을 고려하여 계산하여야 한다.
 
@@ -236,7 +236,7 @@ $$
 
 나. 그 외의 철근콘크리트 부재                                         0.65
 
-다. 공칭강도에서 최외단 인장철근의 순인장변형률 <img src="../../assets/5b47003396e8f321db8df6e8699d6d7540aff9bd8127bb0ac388b729f8df6b91.gif" alt="varepsilon   _{t} `">가 압축지배와 인장지배단면 사이일 경우에는, <img src="../../assets/5b47003396e8f321db8df6e8699d6d7540aff9bd8127bb0ac388b729f8df6b91.gif" alt="varepsilon   _{t} `">가 압축지배변형률 한계에서 인장지배변형률 한계로 증가함에 따라 $`\phi`$값을 압축지배단면에 대한 값에서 0.85까지 증가시킨다.
+다. 공칭강도에서 최외단 인장철근의 순인장변형률 $`\mathcal{E}_t`$가 압축지배와 인장지배단면 사이일 경우에는, $`\mathcal{E}_t`$가 압축지배변형률 한계에서 인장지배변형률 한계로 증가함에 따라 $`\phi`$값을 압축지배단면에 대한 값에서 0.85까지 증가시킨다.
 
 ③ 전단력과 비틀림모멘트                                                 0.75
 
@@ -288,21 +288,21 @@ $$
 
 가. 최외측 경간
 
-불연속 단부가 구속되지 않은 경우                 <img src="../../assets/3bb2b5f02f0cf0d070b22380d86ace36cb7ea181bf39f0387e14f6a3185ca898.gif" alt="w_u l_n `^2  /11">
+불연속 단부가 구속되지 않은 경우                 $`w_u {l_n}^2 / 11`$
 
-불연속 단부가 받침부와 일체로 된 경우            <img src="../../assets/76cbfe5d86be2d6ed34e50b16c68dc27e17b877791269023e79e0b3e9326db55.gif" alt="w_u l_n `^2  /14">
+불연속 단부가 받침부와 일체로 된 경우            $`w_u {l_n}^2 / 14`$
 
-나. 내부 경간                                           <img src="../../assets/8c60bdf977c5479674c8b248202db7e380b7a437197bb1c69d681ebfc5ecc3a9.gif" alt="w_u l_n `^2  /16">
+나. 내부 경간                                           $`w_u {l_n}^2 / 16`$
 
 ② 부모멘트
 
 가. 첫 번째 내부 받침부 외측면 부모멘트
 
-2개의 경간일 때                                    <img src="../../assets/5ac1aece91cbb8323889cb32a1a12ff071c447fca9e6dac88973d35cb7d3627d.gif" alt="w_u l_n `^2  /9">
+2개의 경간일 때                                    $`w_u {l_n}^2 / 9`$
 
 3개 이상의 경간일 때                               <img src="../../assets/5c429f4e3efb95a62b6d15a8494a2199c285414792d20550f1309dc11a80faae.gif" alt="w_u l_n `^2  /10">
 
-나. 가 이외의 내부 받침부의 부모멘트                 <img src="../../assets/3bb2b5f02f0cf0d070b22380d86ace36cb7ea181bf39f0387e14f6a3185ca898.gif" alt="w_u l_n `^2  /11">
+나. 가 이외의 내부 받침부의 부모멘트                 $`w_u {l_n}^2 / 11`$
 
 다. 모든 받침부면의 부모멘트로서 경간 3m 이하인 슬래브와 경간의 각 단부에서 보 강성에 대한 기둥 강성의 합의 비가 8 이상인 보 <img src="../../assets/d244b623f9f642f9c663239342330edc68b464bbb8d838c5a0753ea963db3894.gif" alt="w_u l_n `^2  /12">
 
@@ -310,7 +310,7 @@ $$
 
 받침부가 테두리보인 경우                         <img src="../../assets/ef01f73fca7f901f8b3a3e5ae562b404049cd002b3d07fb4876f54720282871e.gif" alt="w_u l_n `^2  /24">
 
-받침부가 기둥인 경우                               <img src="../../assets/8c60bdf977c5479674c8b248202db7e380b7a437197bb1c69d681ebfc5ecc3a9.gif" alt="w_u l_n `^2  /16">
+받침부가 기둥인 경우                               $`w_u {l_n}^2 / 16`$
 
 ③ 전단력
 
@@ -324,7 +324,7 @@ $$
 
 (2)경간 내의 단면에 대한 휨모멘트의 계산은 수정된 부모멘트를 사용하여야 하며, 휨모멘트 재분배 이후에도 정적 평형은 유지되어야 한다.
 
-(3)휨모멘트의 재분배는 휨모멘트를 감소시킬 단면에서 최외단 인장철근의 순인장변형률 <img src="../../assets/5b47003396e8f321db8df6e8699d6d7540aff9bd8127bb0ac388b729f8df6b91.gif" alt="varepsilon_t `">가 0.0075 이상인 경우에만 가능하다.
+(3)휨모멘트의 재분배는 휨모멘트를 감소시킬 단면에서 최외단 인장철근의 순인장변형률 $`\mathcal{E}_t`$가 0.0075 이상인 경우에만 가능하다.
 
 #### 4.3.3 탄성계수
 
