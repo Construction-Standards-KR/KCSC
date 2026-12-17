@@ -1628,7 +1628,7 @@ $`t_w`$ : 웨브의 두께(mm)
 
 나. 4.3.2.1.2.3은 인장역작용을 고려하여 산정한다.
 
-②   설계전단강도 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image"> 산정을 위하여 저항계수는 <img src="../../assets/91598361018e32e709b915b99e4ba8fc1cf5d490cfc3c295e71db3d401dafc96.gif" alt="KCSC image">를 적용한다. 다만,   4.3.2.1.2.2(1)②가의 경우 $`\phi_v = 1.0`$을 적용한다.
+②   설계전단강도 $`\phi_v V_n`$ 산정을 위하여 저항계수는 <img src="../../assets/91598361018e32e709b915b99e4ba8fc1cf5d490cfc3c295e71db3d401dafc96.gif" alt="KCSC image">를 적용한다. 다만,   4.3.2.1.2.2(1)②가의 경우 $`\phi_v = 1.0`$을 적용한다.
 
 ###### 4.3.2.1.2.2 비보강 또는 보강 웨브를 가진 부재
 
@@ -5272,7 +5272,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/ed22a31319fbe8c7b0d344da875974dcc95eab08b689ae3956699458eb0f5d38.gif" alt="KCSC image"> : 시공 중 작용하는 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">) <img src="../../assets/c15b6d3e8d7bf878a297971fd4c47f4aa2c7b624c8595edc1f479534dadd97b8.gif" alt="KCSC image">
 
-<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
 <img src="../../assets/f347af8ef22416fbe24b2a8e98ed086192131acf156458d097073ab30f875120.gif" alt="KCSC image">
 
@@ -5358,7 +5358,7 @@ $`F_y`$ : 파형강판의 항복강도 (MPa)
 
 <img src="../../assets/a3caf6349ac35a8579470e2cc0506827998940f5226facce481e8c138d5a7d01.gif" alt="KCSC image">
 
-<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
+$`M_1`$ : 상부 아치 정점부까지 고정하중에 의한 휨모멘트 (<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image">)
 
 <img src="../../assets/f347af8ef22416fbe24b2a8e98ed086192131acf156458d097073ab30f875120.gif" alt="KCSC image">
 
@@ -5900,9 +5900,9 @@ $`\hbar`$ : 상·하부 플랜지 중심선 사이의 높이 (mm)
 
 <img src="../../assets/6932f66755adc805cce4ad99c9ed2e9ce5002da034254d9a6fb7d29d4a518f79.gif" alt="KCSC image"> : 비지지길이 구간 중앙점에서의 강축에 대한 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. 이 모멘트는 계수하중에 의한 것으로 플랜지가 압축을 받는 경우가 양의 값이며 인장을 받는 경우는 음의 값이다. (N·mm)
 
-<img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> : <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">에 대응하는 반대편 브레이싱 지점의 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. 이 모멘트는 계수하중에 의한 것으로 플랜지가 압축을 받는 경우가 양의 값이며 인장을 받는 경우는 음의 값이다.(N·mm)
+<img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> : $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, 휨모멘트 포락선으로부터 이 점에서 플랜지에 최대 압축응력을 발생시키거나, 압축이 전혀 발생하지 않는 경우에는 최소 인장응력을 발생시키는 모멘트로 한다. 이 모멘트는 계수하중에 의한 것으로 플랜지가 압축을 받는 경우가 양의 값이며 인장을 받는 경우는 음의 값이다.(N·mm)
 
-<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> : <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">에 대응하는 반대편 브레이싱 지점의 휨모멘트로, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">와 <img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> 또는 <img src="../../assets/6932f66755adc805cce4ad99c9ed2e9ce5002da034254d9a6fb7d29d4a518f79.gif" alt="KCSC image">를 선형 보간하여 구한 모멘트 중 $`C_b`$ 값을 작게 발생시키는 것으로 다음과 같이 구한다.(N·mm)
+$`M_1`$ : $`M_2`$에 대응하는 반대편 브레이싱 지점의 휨모멘트로, $`M_2`$와 <img src="../../assets/0724648b635bd02a8da085df07a956de0ccea70de364cee1629840fe2ee93e42.gif" alt="KCSC image"> 또는 <img src="../../assets/6932f66755adc805cce4ad99c9ed2e9ce5002da034254d9a6fb7d29d4a518f79.gif" alt="KCSC image">를 선형 보간하여 구한 모멘트 중 $`C_b`$ 값을 작게 발생시키는 것으로 다음과 같이 구한다.(N·mm)
 
 ● 브레이싱점 간의 전 구간에서 모멘트의 변화가 오목한 형태라면
 
@@ -5916,7 +5916,7 @@ $$
 M_1=2M_{mid}-M_2\ge M_0 \tag{A.3.3-12}
 $$
 
-<img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image"> : 브레이싱 양단지점에서 플랜지에 압축응력을 발생시키는 강축에 대한 휨모멘트의 최댓값. 계수하중에 의한 모멘트 포락선으로부터 결정하며 양의 값을 갖는다. 브레이싱 양 지점에서 모멘트가 0이거나 플랜지에 인장응력을 발생시키는 경우에는 0으로 한다.(N·mm)
+$`M_2`$ : 브레이싱 양단지점에서 플랜지에 압축응력을 발생시키는 강축에 대한 휨모멘트의 최댓값. 계수하중에 의한 모멘트 포락선으로부터 결정하며 양의 값을 갖는다. 브레이싱 양 지점에서 모멘트가 0이거나 플랜지에 인장응력을 발생시키는 경우에는 0으로 한다.(N·mm)
 
 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> : B.2의 규정으로 구한 압축플랜지 항복기준 항복모멘트 (N·mm)
 

@@ -1474,7 +1474,7 @@ $`t_{\ddagger}`$  : 보 웨브의 두께, mm
 
 ##### 4.1.6.2 전단스티프너
 
-(1) 전단스티프너가 요구되는 위치에서의 소요전단강도가 4.5.2의 설계전단강도, <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">를 초과하지 않도록 전단스티프너의 간격을 결정하여 설치하고, <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">는 <img src="../../assets/039f5168a3f683f130987f09eb1320f3abc9a06bb9bd8e3537bf6d36f1b8f496.gif" alt="KCSC image"> 또한 3.0을 초과하지 않아야 한다.
+(1) 전단스티프너가 요구되는 위치에서의 소요전단강도가 4.5.2의 설계전단강도, $`\phi_v V_n`$를 초과하지 않도록 전단스티프너의 간격을 결정하여 설치하고, <img src="../../assets/b4ba17ac408371877d13ac4055cfdb55320a2ce7b413316f83625eb2b60c6f2f.gif" alt="KCSC image">는 <img src="../../assets/039f5168a3f683f130987f09eb1320f3abc9a06bb9bd8e3537bf6d36f1b8f496.gif" alt="KCSC image"> 또한 3.0을 초과하지 않아야 한다.
 
 (2) 설치된 한 쌍의 전단스티프너 또는 단일 전단스티프너의 실제 단면2차모멘트 $`I_s`$는 보 웨브 면 내 한 축을 기준으로 다음의 최솟값 이상이어야 한다.
 
@@ -2216,7 +2216,7 @@ $`j`$ : <img src="../../assets/9dc7158b1a29e4536e9daf4a8a4d1c8a3035f0c820f075334
 
 #### 4.5.2 전단력만이 작용할 때의 강도
 
-(1) 설계전단강도, <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">은 다음 식으로 산정한다.
+(1) 설계전단강도, $`\phi_v V_n`$은 다음 식으로 산정한다.
 
 <img src="../../assets/f1aa616b92a1265ce41edbca2cb4aa1dd6ca4446d8b6e021ef39d23b4b19dc2b.gif" alt="KCSC image">
 
@@ -2224,7 +2224,7 @@ $$
 V_n = \frac{4\cdot 84 E_o t^3 (G_s / G_0)}{h} \tag{4.5-26}
 $$
 
-단, <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">은 0.95<img src="../../assets/d5849c365733a45db8c38e22a40c27efb54bd028cfe67c432b4d9b34d2678398.gif" alt="KCSC image"> 이하이어야 한다.
+단, $`\phi_v V_n`$은 0.95<img src="../../assets/d5849c365733a45db8c38e22a40c27efb54bd028cfe67c432b4d9b34d2678398.gif" alt="KCSC image"> 이하이어야 한다.
 
 여기서, $`\phi_v`$ : 전단저항계수
 
@@ -2250,7 +2250,7 @@ $$
 \left( \frac{M_u}{\phi_b M_n} \right)^2 + \left( \frac{V_u}{\phi_v V_n} \right)^2 \le 1.0 \tag{4.5-27}
 $$
 
-횡방향 웨브 스티프너를 갖는 보의 경우, 소요휨강도와 소요전단강도는 각각 $`\phi_b M_n`$과 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">를 초과하여서는 안된다. <img src="../../assets/b10ad94501643c52907e97802b760df32dd148f8209502bbfec5d9cdafe777d8.gif" alt="KCSC image"> &gt; 0.5 및 <img src="../../assets/ac83b20952bcbf6da2398ec017161d9d15df206fac66e22ccfe066fef5dfafc0.gif" alt="KCSC image">&gt; 0.7인 경우, $`M_u`$와 $`V_u`$는 다음의 상관관계식을 만족하여야 한다.
+횡방향 웨브 스티프너를 갖는 보의 경우, 소요휨강도와 소요전단강도는 각각 $`\phi_b M_n`$과 $`\phi_v V_n`$를 초과하여서는 안된다. <img src="../../assets/b10ad94501643c52907e97802b760df32dd148f8209502bbfec5d9cdafe777d8.gif" alt="KCSC image"> &gt; 0.5 및 <img src="../../assets/ac83b20952bcbf6da2398ec017161d9d15df206fac66e22ccfe066fef5dfafc0.gif" alt="KCSC image">&gt; 0.7인 경우, $`M_u`$와 $`V_u`$는 다음의 상관관계식을 만족하여야 한다.
 
 $$
 0\cdot 6 \frac{M_u}{\phi_b M_n} + \frac{V_u}{\phi_v V_n} \le 1.3 \tag{4.5-28}

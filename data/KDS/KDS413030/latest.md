@@ -1972,7 +1972,7 @@ $$
 C_m = 0.6 - 0.4 (M_1 / M_2) \tag{4.1-8}
 $$
 
-여기서, <img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image">, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image"> : 고려대상의 휨평면에서 비지지된 부재 단부에서의 최소휨모멘트와 최대휨모멘트. <img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image">과 <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">는 1차 탄성해석으로부터 산정한다.
+여기서, $`M_1`$, $`M_2`$ : 고려대상의 휨평면에서 비지지된 부재 단부에서의 최소휨모멘트와 최대휨모멘트. $`M_1`$과 $`M_2`$는 1차 탄성해석으로부터 산정한다.
 
 <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image">의 부호 : 부재의 변형이 복곡률이면 양수, 단곡률이면 음수이다.
 
@@ -2736,7 +2736,7 @@ $`\sigma_{ex} = \frac{\pi^{2}E}{(K_{x}L_{x}/r_{x})^{2}}`$                       
 
 <img src="../../assets/562cd30027e21ae17a580a14761ba15bc05f986a23c23f15c8b39b45c1d4480b.gif" alt="KCSC image">                       (4.4-14)<img src="../../assets/19a9b3f164d47d9e97294f6b59c6a971766263ceac42664f0eaa2237e50bd7d2.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image">, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image"> : 휨을 받는 면에서 비지지길이의 단부에서 발생하는 최소 및 최대 휨모멘트; 단부 모멘트의 비율인 <img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image"> / <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">는 <img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image">과<img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image">가 동일한 부호 (복곡률)를 갖는 경우 양수이고 반대 부호 (단곡률)일 경우 음수이다. 비지지 길이 내의 어느 지점에서든 휨모멘트가 비지지길이 단부값보다 큰 경우 <img src="../../assets/01bba09f67301511da508ef8ec3ef66ba2efa624e8602350f1b959eb8d6863d7.gif" alt="KCSC image">는 1.0으로 할 수 있다.
+여기서, $`M_1`$, $`M_2`$ : 휨을 받는 면에서 비지지길이의 단부에서 발생하는 최소 및 최대 휨모멘트; 단부 모멘트의 비율인 $`M_1`$ / $`M_2`$는 $`M_1`$과$`M_2`$가 동일한 부호 (복곡률)를 갖는 경우 양수이고 반대 부호 (단곡률)일 경우 음수이다. 비지지 길이 내의 어느 지점에서든 휨모멘트가 비지지길이 단부값보다 큰 경우 <img src="../../assets/01bba09f67301511da508ef8ec3ef66ba2efa624e8602350f1b959eb8d6863d7.gif" alt="KCSC image">는 1.0으로 할 수 있다.
 
 <img src="../../assets/229f2d60c7f0e1946ccd5593d2adc9148d217a47e9bbfa867dd43f7acf3c4ae0.gif" alt="KCSC image">             (4.4-15)<img src="../../assets/f05afda8f73e8ce38bb04aa529be0139d8334e9885079d8f0cc35cd232d84213.gif" alt="KCSC image">
 
@@ -3660,7 +3660,7 @@ $`P_{re}`$ : 4.3.2에 정의된 항복 및 전체좌굴에 대한 공칭축강�
 
 #### 4.6.2 휨과 전단을 받는 부재
 
-(1) 휨과 전단을 받는 보의 경우, 소요휨강도 $`M_u`$ 와 소요전단강도 $`V_u`$ 는 $`\phi_b M_n`$과 <img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image">을 각각 초과하지 않아야 한다.
+(1) 휨과 전단을 받는 보의 경우, 소요휨강도 $`M_u`$ 와 소요전단강도 $`V_u`$ 는 $`\phi_b M_n`$과 $`\phi_v V_n`$을 각각 초과하지 않아야 한다.
 
 4.5.4에 정의된 횡방향 웨브 스티프너가 없는 보의 경우, 소요휨강도 $`M_u`$와 소요전단강도 $`V_u`$는 다음의 상관관계식을 만족하여야 한다
 
@@ -3680,7 +3680,7 @@ $`V_u`$ : 소요전단강도
 
 $`\phi_b M_n`$ : 휨만 고려할 경우에 4.4에 따라 산정한 설계휨강도
 
-<img src="../../assets/eb5ac9a0f2c859c7c1987fdcc386c8fbec9e4b7f406a6745613138b3b7f6bf08.gif" alt="KCSC image"> : 전단만 고려할 경우에 4.5.2~ 4.5.4에 따라 산정한 설계전단강도
+$`\phi_v V_n`$ : 전단만 고려할 경우에 4.5.2~ 4.5.4에 따라 산정한 설계전단강도
 
 <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 전체적으로 횡지지된 부재에 대하여 다음에 따라 산정한 설계휨강도:
 
@@ -7090,7 +7090,7 @@ $$
 
 <img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image"> : 단면형상변형좌굴을 구속하는 구속점 사이의 거리 (연속적으로 구속된 부재의 경우 <img src="../../assets/757ffbe06eefffb3c6676b9e86b10541a2ba0458c907f838b835f3db4dc1f848.gif" alt="KCSC image">)
 
-<img src="../../assets/8e2b327cbb4dc701e3ce4f1e668b7bb13e48cef5ede9ea6eaba4e0ae86f56d17.gif" alt="KCSC image">, <img src="../../assets/2c0f57c55fc3633f804c2dcb140ae7d4ad2e84376f02fae03c04f0dcb1f70e2f.gif" alt="KCSC image"> : 보의 비지지구간(<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">)에서의 최대, 최소 모멘트이다. <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image"> 는 모멘트가 역 곡률을 일으킬 때는 양수, 단일 곡률로 구부릴 때는 음수이다.
+$`M_1`$, $`M_2`$ : 보의 비지지구간(<img src="../../assets/72e8b9f669ba1f933755f740b8252a858cba3a1659274d921a57d0446a8946c7.gif" alt="KCSC image">)에서의 최대, 최소 모멘트이다. <img src="../../assets/3a8462ff4e0b5c14f9746d0970f9478ec59dd2d563daf431efb623c4d80eee2a.gif" alt="KCSC image"> 는 모멘트가 역 곡률을 일으킬 때는 양수, 단일 곡률로 구부릴 때는 음수이다.
 
 <img src="../../assets/fc0d1c43423c01367a95daabc913962c8e82da80bd362e00e327ce8ce366320a.gif" alt="KCSC image"> : 플랜지에 의해 플랜지/웨브 접속부로 제공되는 탄성회전강성으로 식 4.13-11에 의해 주어진다.
 
