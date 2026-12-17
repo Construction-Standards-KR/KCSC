@@ -744,9 +744,9 @@ $$
 
 다. 4.4.4(2)③에 규정된 최소전단연결재가 있고, 접촉면이 청결하고 부유물이 없으며 표면이 대략 6 mm 깊이로 거칠게 만들어진 경우,
 
-공칭수평전단강도 <img src="../../assets/571fc0e7c70f675d87a79e400de7a105b16284def8f997c2fb5b7f83afd69561.gif" alt="KCSC image">는 <img src="../../assets/cec0aad066a1c87cf57a86a59c9c8c0db39b78cc862408199ce5aafe578c8fba.gif" alt="KCSC image">로 하며, <img src="../../assets/2bc9fdce1e5f74580ec92b46f93fc5bbc6e55dceb39bdb636a53a87233ee4f34.gif" alt="KCSC image">보다 크게 취할 수 없다. 여기서, $`\rho_u`$는 <img src="../../assets/bc902714c43af32fe60f79e6dee35cadc64c2fa5069788a74805f8387aa073fd.gif" alt="KCSC image">이다.
+공칭수평전단강도 <img src="../../assets/571fc0e7c70f675d87a79e400de7a105b16284def8f997c2fb5b7f83afd69561.gif" alt="KCSC image">는 <img src="../../assets/cec0aad066a1c87cf57a86a59c9c8c0db39b78cc862408199ce5aafe578c8fba.gif" alt="KCSC image">로 하며, <img src="../../assets/2bc9fdce1e5f74580ec92b46f93fc5bbc6e55dceb39bdb636a53a87233ee4f34.gif" alt="KCSC image">보다 크게 취할 수 없다. 여기서, $`\rho_u`$는 $`A_{v}/(b_{v}s)`$이다.
 
-라. 고려하는 단면에서 계수전단력 $`V_u`$가 <img src="../../assets/07456864256d0c3c61b2f32029a281490290ed5e39f167ca80c3b6300576ec6f.gif" alt="KCSC image">를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6)의 전단마찰 규정에 부합되도록 해야 한다.
+라. 고려하는 단면에서 계수전단력 $`V_u`$가 $`\phi(3.5b_{v}d)`$를 초과하는 경우, 수평전단력에 대한 설계는 KDS 14 20 22(4.6)의 전단마찰 규정에 부합되도록 해야 한다.
 
 마. 4.4.4(2)에서 $`d'`$는 긴장재와 종방향 인장철근의 중심에서 압축측 연단까지의 거리이며, 프리스트레스트콘크리트 부재의경우 <img src="../../assets/10de90c068dfa0c33b3cb96cce78764a34770189c479dfc33736af86d2a42d17.gif" alt="KCSC image"> 이상이어야 한다.
 

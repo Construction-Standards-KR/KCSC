@@ -282,7 +282,7 @@ $$
 
 (4)가장자리에 인접하고 그에 평행한 경간은 식 (4.1-2)의 $`l_2`$는 가장자리부터 슬래브 판 중심선까지 거리로 하여야 한다.
 
-(5)순경간 $`z_n`$은 기둥, 기둥머리, 브래킷 또는 벽체의 내면 사이의 거리이다. 다만, 식 (4.1-2)의 $`z_n`$값은 <img src="../../assets/fffa0fbb5f65ee1c79228be00890affca2e5a712065a3277de293373a56eff6d.gif" alt="0.65``l  _{1}">이상으로 하여야 한다. 원형이나 정다각형 받침부는 같은 단면적의 정사각형 받침부로 취급하여야 한다.
+(5)순경간 $`z_n`$은 기둥, 기둥머리, 브래킷 또는 벽체의 내면 사이의 거리이다. 다만, 식 (4.1-2)의 $`z_n`$값은 $`0\cdot 65 l_1`$이상으로 하여야 한다. 원형이나 정다각형 받침부는 같은 단면적의 정사각형 받침부로 취급하여야 한다.
 
 ##### 4.1.3.3 정 및 부계수휨모멘트
 
@@ -302,7 +302,7 @@ $$
 
 (5)슬래브 단부 또는 테두리보는 외부 받침부의 부계수휨모멘트가 분배되는 만큼 비틀림에 견디도록 설계하여야 한다.
 
-(6)4.1.2.3(2)에 따라 슬래브와 외부 기둥 사이에 전달되는 연직하중에 대한 휨모멘트는 <img src="../../assets/d02e1d66f44e69f20c8f8d10a582600faf03358206ffa3ccba4bbc9ab02a5c93.gif" alt="0.3`M  _{o}">로 하여야 한다.
+(6)4.1.2.3(2)에 따라 슬래브와 외부 기둥 사이에 전달되는 연직하중에 대한 휨모멘트는 $`0\cdot 3 M_o`$로 하여야 한다.
 
 ##### 4.1.3.4 주열대의 계수휨모멘트
 
@@ -324,9 +324,9 @@ $$
 
 ##### 4.1.3.5 보의 계수휨모멘트
 
-(1)(<img src="../../assets/83fb23dd960d5542141552a1a382f22306a0579af30b8c6303a909bf613f9761.gif" alt="alpha   _{1} l  _{2} /l  _{1}">)값이 1.0 이상인 경우, 받침부 사이의 보는 주열대 휨모멘트의 85%를 견디도록 설계하여야 한다.
+(1)($`\alpha_1 l_2 / l_1`$)값이 1.0 이상인 경우, 받침부 사이의 보는 주열대 휨모멘트의 85%를 견디도록 설계하여야 한다.
 
-(2)(<img src="../../assets/83fb23dd960d5542141552a1a382f22306a0579af30b8c6303a909bf613f9761.gif" alt="alpha   _{1} l  _{2} /l  _{1}">)값이 1.0과 0 사이인 경우는 보의 주열대 휨모멘트 분담률을 85%와 0% 사이를 직선보간하여 구하여야 한다.
+(2)($`\alpha_1 l_2 / l_1`$)값이 1.0과 0 사이인 경우는 보의 주열대 휨모멘트 분담률을 85%와 0% 사이를 직선보간하여 구하여야 한다.
 
 (3)보는 (1), (2)와 4.1.3.2(2)의 규정에 따라 등분포하중에 대하여 산정한 휨모멘트뿐만 아니라, 슬래브 상하로 내민보 부분의 무게와 보에 직접 작용하는 집중하중이나 분포하중에 의한 휨모멘트에 견디도록 설계하여야 한다.
 
@@ -344,9 +344,9 @@ $$
 
 ##### 4.1.3.8 보가 있는 슬래브의 계수전단력
 
-(1)(<img src="../../assets/83fb23dd960d5542141552a1a382f22306a0579af30b8c6303a909bf613f9761.gif" alt="alpha   _{1} l  _{2} /l  _{1}">)의 값이 1 이상인 보는 슬래브 판의 네 모퉁이에서 변과 45°의 각을 이루는 선과 장변에 평행한 슬래브 판 중심선이 만드는 재하면적에 작용하는 계수하중에 의한 전단력에 견디도록 설계하여야 한다.
+(1)($`\alpha_1 l_2 / l_1`$)의 값이 1 이상인 보는 슬래브 판의 네 모퉁이에서 변과 45°의 각을 이루는 선과 장변에 평행한 슬래브 판 중심선이 만드는 재하면적에 작용하는 계수하중에 의한 전단력에 견디도록 설계하여야 한다.
 
-(2)(<img src="../../assets/83fb23dd960d5542141552a1a382f22306a0579af30b8c6303a909bf613f9761.gif" alt="alpha   _{1} l  _{2} /l  _{1}">)의 값이 1 미만일 때에는 <img src="../../assets/64b991b30554f215ecac538697c246c72df3edb0bd518f575abdfbac77876c09.gif" alt="alpha_1 = 0">인 경우 보가 하중을 받지 않는다고 가정하여 직선보간하여 보가 분담하는 전단력을 구할 수 있다.
+(2)($`\alpha_1 l_2 / l_1`$)의 값이 1 미만일 때에는 $`\alpha_1 = 0`$인 경우 보가 하중을 받지 않는다고 가정하여 직선보간하여 보가 분담하는 전단력을 구할 수 있다.
 
 (3)보는 (1)과 (2)에 따라 산정한 전단력뿐만 아니라 보에 직접 작용하는 계수하중에 의한 전단력에 견디도록 설계하여야 한다.
 
@@ -364,7 +364,7 @@ $$
 M = 0.07[(w_d + 0.5w_l)l_2 l_n^2 - w_d' l_2' (l_n')^2] \tag{4.1-3}
 $$
 
-여기서, <img src="../../assets/f1256d25f663bd3cce0737745f061019ab07e5057e002114e12b041a620c5401.gif" alt="w  _{d} &#x27;">, <img src="../../assets/5fdf64c057d3f811654012f02cc0491df0d64b4b34968dd4f6c775aeb27e2ae1.gif" alt="l  _{2} &#x27;">, <img src="../../assets/df17d1d06836a6da127e633ae8ee19f9c23d98bb56f3c689078db27476097e2c.gif" alt="l  _{n} &#x27;">는 짧은 경간에 대한 값이다.
+여기서, $`w_d'`$, $`l_2'`$, $`l_n'`$는 짧은 경간에 대한 값이다.
 
 #### 4.1.4 등가골조법
 
@@ -396,7 +396,7 @@ $$
 
 (2)골조를 해석할 때 슬래브-보의 축을 따라 변하는 단면2차모멘트 변화를 고려하여야 한다.
 
-(3)기둥 중심에서 기둥, 브래킷 및 기둥머리 면까지의 슬래브-보의 단면2차모멘트는 기둥, 브래킷 및 기둥머리 면의 단면2차모멘트를 <img src="../../assets/e70a52762eb72e0b09b5103b453f3fa54470bb493282ab2989a977bea7b8056e.gif" alt="(1-c  _{2} /l  _{2} )  ^{2}">으로 나눈 값과 같다고 가정하여야 한다. 여기서, $`c_2`$와 $`l_2`$는 휨모멘트를 산정하는 경간에서 직교방향으로 측정한 값들이다.
+(3)기둥 중심에서 기둥, 브래킷 및 기둥머리 면까지의 슬래브-보의 단면2차모멘트는 기둥, 브래킷 및 기둥머리 면의 단면2차모멘트를 $`(1 - c_2 / l_2)^2`$으로 나눈 값과 같다고 가정하여야 한다. 여기서, $`c_2`$와 $`l_2`$는 휨모멘트를 산정하는 경간에서 직교방향으로 측정한 값들이다.
 
 ##### 4.1.4.4 기둥
 
@@ -444,7 +444,7 @@ $$
 
 ##### 4.1.4.7 계수휨모멘트
 
-(1)내부 받침부의 부계수휨모멘트(주열대 및 중간대)에 대한 위험단면은 직사각형 받침부 면으로 하며, 기둥 중심에서 <img src="../../assets/f1be448e4db2dd4229c447e945370239af50327698b82cd56d2371699d420f1f.gif" alt="0.175``l  _{1}"> 이내에 있어야 한다.
+(1)내부 받침부의 부계수휨모멘트(주열대 및 중간대)에 대한 위험단면은 직사각형 받침부 면으로 하며, 기둥 중심에서 $`0\cdot 175 l_1`$ 이내에 있어야 한다.
 
 (2)브래킷이나 기둥머리가 있는 외부 받침부의 가장자리와 직각방향의 부계수휨모멘트에 대한 위험단면은 받침부 면에서 브래킷이나 기둥머리의 돌출길이의 1/2 이내에 있어야 한다.
 
@@ -714,9 +714,9 @@ $$
 
 (1)중간대에서 단변방향과 장변방향의 휨모멘트는 부록 표 4-1, 표 4-2 및 표 4-3을 사용하여 다음 부록 식 (4.2-1)과 식 (4.2-2)를 사용하여 각각 계산하여야 한다.
 
-<img src="../../assets/88dfad12ec4709a2af3f8c248cd9de5999b2b2351e34fe3bebd3a8ee045af3d2.gif" alt="M sub a~ ＝  ~ C_A w sub u {l sub 1} ^2   ">               부록 식 (4.2-1)
+$`M_a = C_A w_u l_1^2`$               부록 식 (4.2-1)
 
-<img src="../../assets/9699b79acfddb84ff112652576aac7bccae351cf4a51a07739c1297e03cebd70.gif" alt=" M sub b ~＝ ~ C_B w sub u{l sub 2} ^2   ">               부록 식 (4.2-2)
+$`M_b = C_B w_u l_2^2`$               부록 식 (4.2-2)
 
 (2)주열대 휨모멘트는 중간대와 경계선에서는 $`M_a`$와 $`M_b`$의 전체 값으로 하고, 패널의 단부로 가면서 이들 값의 1/3로 직선적으로 감소하는 것으로 계산하여야 한다.
 
@@ -732,7 +732,7 @@ $$
 
 (2)어떤 경우에도 단면 단부에 연한 보에 작용하는 하중이 모서리에서 그은 45°선의 교차점으로 둘러싸인 면적 내의 하중 이상이어야 한다.
 
-(3)단변 보에 작용하는 단위길이당 등가 등분포하중은 <img src="../../assets/2d5361c4daf9eefb6b4c6548445a3840d413a7e593a6a9ac978cc4724e1da4ae.gif" alt="w_u l_1 /3">으로 계산하여야 한다.
+(3)단변 보에 작용하는 단위길이당 등가 등분포하중은 $`w_{u}l_{1}/3`$으로 계산하여야 한다.
 
 <table><caption>부록 표 4-1 슬래브의 부모멘트에 대한 계수<code>\omega_u</code>는 등분포 고정하중과 활하중에 하중계수를 곱한 합(<code>\omega_u = 1.2D + 1.6L</code>)</caption><tbody><tr> <td rowspan="4"> <code>m = l_1/l_2</code> </td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td> <code>C_A</code>neg 1.00  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.045   0.045 </td> <td colspan="3">     0.076 </td> <td colspan="3"> 0.050   0.050 </td> <td colspan="3"> 0.075     </td> <td colspan="3"> 0.071     </td> <td colspan="3">     0.071 </td> <td colspan="3"> 0.033   0.061 </td> <td colspan="3"> 0.061   0.033 </td></tr><tr> <td> <code>C_A</code>neg 0.95  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.050   0.041 </td> <td colspan="3">     0.072 </td> <td colspan="3"> 0.055   0.045 </td> <td colspan="3"> 0.079     </td> <td colspan="3"> 0.075     </td> <td colspan="3">     0.067 </td> <td colspan="3"> 0.038   0.056 </td> <td colspan="3"> 0.065   0.029 </td></tr><tr> <td> <code>C_A</code>neg 0.90  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.055   0.037 </td> <td colspan="3">     0.070 </td> <td colspan="3"> 0.060   0.040 </td> <td colspan="3"> 0.080     </td> <td colspan="3"> 0.079     </td> <td colspan="3">     0.062 </td> <td colspan="3"> 0.043   0.052 </td> <td colspan="3"> 0.068   0.025 </td></tr><tr> <td> <code>C_A</code>neg 0.85  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.060   0.031 </td> <td colspan="3">     0.065 </td> <td colspan="3"> 0066   0.034 </td> <td colspan="3"> 0.082     </td> <td colspan="3"> 0.083     </td> <td colspan="3">     0.057 </td> <td colspan="3"> 0.049   0.046 </td> <td colspan="3"> 0.072   0.021 </td></tr><tr> <td> <code>C_A</code>neg 0.80  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.065   0.027 </td> <td colspan="3">     0.061 </td> <td colspan="3"> 0.071   0.029 </td> <td colspan="3"> 0.083     </td> <td colspan="3"> 0.086     </td> <td colspan="3">     0.051 </td> <td colspan="3"> 0.055   0.041 </td> <td colspan="3"> 0.075   0.017 </td></tr><tr> <td> <code>C_A</code>neg 0.75  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.069   0.022 </td> <td colspan="3">     0.056 </td> <td colspan="3"> 0.076   0.024 </td> <td colspan="3"> 0.085     </td> <td colspan="3"> 0.088     </td> <td colspan="3">     0.044 </td> <td colspan="3"> 0.061   0.036 </td> <td colspan="3"> 0.078   0.014 </td></tr><tr> <td> <code>C_A</code>neg 0.70  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.074   0.017 </td> <td colspan="3">     0.050 </td> <td colspan="3"> 0.081   0.019 </td> <td colspan="3"> 0.086     </td> <td colspan="3"> 0.091     </td> <td colspan="3">     0.038 </td> <td colspan="3"> 0.068   0.029 </td> <td colspan="3"> 0.081   0.011 </td></tr><tr> <td> <code>C_A</code>neg 0.65  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.077   0.014 </td> <td colspan="3">     0.043 </td> <td colspan="3"> 0.085   0.015 </td> <td colspan="3"> 0.087     </td> <td colspan="3"> 0.093     </td> <td colspan="3">     0.031 </td> <td colspan="3"> 0.074   0.024 </td> <td colspan="3"> 0.083   0.008 </td></tr><tr> <td> <code>C_A</code>neg 0.60  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3">     0.035 </td> <td colspan="3"> 0.089   0.011 </td> <td colspan="3"> 0.088     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.024 </td> <td colspan="3"> 0.080   0.018 </td> <td colspan="3"> 0.085   0.006 </td></tr><tr> <td> <code>C_A</code>neg 0.55  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.084   0.007 </td> <td colspan="3">     0.028 </td> <td colspan="3"> 0.092   0.008 </td> <td colspan="3"> 0.089     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.019 </td> <td colspan="3"> 0.085   0.014 </td> <td colspan="3"> 0.086   0.005 </td></tr><tr> <td> <code>C_A</code>neg 0.50  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.086   0.006 </td> <td colspan="3">     0.022 </td> <td colspan="3"> 0.094   0.006 </td> <td colspan="3"> 0.090     </td> <td colspan="3"> 0.097     </td> <td colspan="3">     0.014 </td> <td colspan="3"> 0.089   0.010 </td> <td colspan="3"> 0.088   0.003 </td></tr><tr> <td colspan="28"> * 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다. 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다. * <code>C_A</code>는 짧은 경간 구속단부에서 부모멘트계수이고, <code>C_B</code>는 긴 경간 구속단부에서 부모멘트게수이다(구속이 1변에만 이루어진 경우는 구속단부에서 부모멘트계수이다). </td></tr></tbody></table>
 
