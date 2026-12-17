@@ -458,7 +458,7 @@ $$
 
 $`N`$ : 축력
 
-<img src="../../assets/046219595c7a4936a49eb5a2f3a69ee3e80251ad2e98304fe43e8f2b422f19e4.gif" alt="KCSC image"> : 모멘트
+$`M`$ : 모멘트
 
 $`A`$ : 단면적
 

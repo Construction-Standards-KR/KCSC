@@ -116,7 +116,7 @@ $$
 B_t = 0.2 A_b f_y \tag{4.1-8}
 $$
 
-여기서, <img src="../../assets/a937222c6a09714897cfed36cfa293f3304eb0d71fbba9311dad1516397fbca8.gif" alt="KCSC image"> ：앵커볼트의 허용인장력(N)
+여기서, $`B_x`$ ：앵커볼트의 허용인장력(N)
 
 $`A_p`$ ：조적조에 삽입되어 묻힌 앵커볼트에 의한 콘크리트 깔때기형태의 원면적(mm2)
 
@@ -152,7 +152,7 @@ $$
 B_v = 0.12 A_b f_y \tag{4.1-12}
 $$
 
-여기서, <img src="../../assets/25435333b784808028b411ec655f3bb68e05cb820fdbcf80018f1eb97ddcdc7e.gif" alt="KCSC image"> ：앵커볼트의 허용전단력(N)
+여기서, $`B_y`$ ：앵커볼트의 허용전단력(N)
 
 $`A_c`$ ：앵커볼트의 단면적(mm2)
 
@@ -172,7 +172,7 @@ $$
 
 여기서, $`h_p`$ ：앵커볼트에 작용하는 계산된 인장력(N)
 
-<img src="../../assets/04726487a0af2ac99be6fa2c45f96ea52f1e39ac61ad2eca0b9fd11f80dafb0d.gif" alt="KCSC image"> ：앵커볼트에 작용하는 계산된 전단력(N)
+$`b_s`$ ：앵커볼트에 작용하는 계산된 전단력(N)
 
 #### 4.1.5 벽과 기둥의 압축
 
@@ -184,7 +184,7 @@ $$
 f_a = P / A_e \tag{4.1-14}
 $$
 
-여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
+여기서, $`f_a`$ ：설계축하중에 의한 축압축응력(MPa)
 
 $`F`$ ：설계용축하중(N)
 
@@ -196,7 +196,7 @@ $`A_e`$ ：조적조의 유효단면적(mm2)
 
 ##### 4.1.5.3 기둥에 휨모멘트와 축하중이 작용할 떄
 
-(1) 휨모멘트와 축하중이 기둥에 작용하는 응력은 <img src="../../assets/44dec25815e6f9315fb2e9ff79b7554cef33ed3f55618d64b91d17f4da55a7b2.gif" alt="KCSC image">을 <img src="../../assets/dc2c37914ed33d7c8648b30c169201c54119b55e71a5036c2a091fe2afd30131.gif" alt="KCSC image">로 바꿔서 4.3.7의 조건을 만족해야 한다. 휨모멘트가 작용하는 기둥은 휨설계에 대한 적용 가능한 조건들을 만족해야 한다.
+(1) 휨모멘트와 축하중이 기둥에 작용하는 응력은 $`f_a / F_a`$을 $`P / P_a`$로 바꿔서 4.3.7의 조건을 만족해야 한다. 휨모멘트가 작용하는 기둥은 휨설계에 대한 적용 가능한 조건들을 만족해야 한다.
 
 ### 4.2 합성조적조
 
@@ -250,15 +250,15 @@ $`A_e`$ ：조적조의 유효단면적(mm2)
 
 (1) 이형철근이나 이형철선에 대해 요구되는 정착길이는 다음과 같이 산정된다.
 
-<img src="../../assets/acb159acfd9c253a76565d999b941e4ffcf6355015d76e1a7563a23fcad13884.gif" alt="KCSC image"> 인장력을 받는 경우               (4.3-1)
+$`l_d = 0.29d_b f_s`$ 인장력을 받는 경우               (4.3-1)
 
-<img src="../../assets/10c2206640edad57f8ee1f435066ac4b081c868e14753afb5b47813faed96c62.gif" alt="KCSC image"> 압축력을 받는 경우               (4.3-2)
+$`l_d = 0.22d_b f_s`$ 압축력을 받는 경우               (4.3-2)
 
 여기서, $`i_d`$ ：필요한 철근콘크리트의 정착길이(mm)
 
 $`d_b`$ ：철근직경(mm)
 
-<img src="../../assets/5afcba4a48103956779522cdaaaed2994267c6e0d1ba3716cc40d2cd002b9fb8.gif" alt="KCSC image"> ：설계하중에 의한 철근의 응력(MPa)
+$`f_s`$ ：설계하중에 의한 철근의 응력(MPa)
 
 (2) 원형철근에 대한 정착길이는 식 (4.3-1)의 2배이다.
 
@@ -314,27 +314,27 @@ $`d_b`$ ：철근직경(mm)
 
 (1) 보강조적조기둥 외의 부재에 대한 허용압축응력 $`F_a`$는 다음과 같이 결정된다.
 
-<img src="../../assets/dfe8c0dfba0a69d2e54fc770e6a88a667a531188bb73125a99918bf9ce603a8c.gif" alt="KCSC image"><img src="../../assets/b6a8714cc83a129c75aa1d8c168c65594006de4238bcd9d3f2acf3c2c8d28a49.gif" alt="KCSC image">인 경우        (4.3-3)
+$`F_a = 0\cdot 25 f_m' \left[ 1 - \left( \frac{h'}{140r} \right)^2 \right]`$$`h'/r \leqq 99`$인 경우        (4.3-3)
 
-<img src="../../assets/a3dbfa7028318a179ccd7ec4a6653a2ab4dccdbb5a0e6e303f723e1f5942bcc3.gif" alt="KCSC image"><img src="../../assets/ed49606ccecfa4f8c5fab9075ac4537d02bf541248c1f3e9868ce9b5e4a4a89f.gif" alt="KCSC image">인 경우            (4.3-4)
+$`F_a = 0\cdot 25 f_m' \left( \frac{70r}{h'} \right)^2`$$`h'/r > 99`$인 경우            (4.3-4)
 
 여기서, $`F_a`$ ：기둥에서 중심축하중만 작용할 때의 허용평균축압축응력(MPa)
 
 $`f_m'`$ ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
-<img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：벽이나 기둥의 유효높이(mm)
+$`h'`$ ：벽이나 기둥의 유효높이(mm)
 
 $`\gamma`$  ：단면2차반경(mm)
 
 (2) 보강조적조기둥의 경우 허용압축력 $`P_a`$는 다음과 같이 결정된다.
 
-① <img src="../../assets/b6a8714cc83a129c75aa1d8c168c65594006de4238bcd9d3f2acf3c2c8d28a49.gif" alt="KCSC image">인 경우
+① $`h'/r \leqq 99`$인 경우
 
 $$
 P_a = [0.25 f_m' A_e + 0.65 A_s F_{sc}] \left[ 1 - \left( \frac{h'}{140r} \right)^2 \right] \tag{4.3-5}
 $$
 
-② <img src="../../assets/ed49606ccecfa4f8c5fab9075ac4537d02bf541248c1f3e9868ce9b5e4a4a89f.gif" alt="KCSC image">인 경우
+② $`h'/r > 99`$인 경우
 
 $$
 P_a = [0.25 f_m' A_e + 0.65 A_s F_{sc}] \left( \frac{70r}{h'} \right)^2 \tag{4.3-6}
@@ -344,11 +344,11 @@ $$
 
 $`A_e`$ ：조적조의 유효단면적(mm2)
 
-<img src="../../assets/fe94a31a1f1d2a47db5ba2e1b3f1d1f3d5b10be04948c7cb867de01ae24edb2f.gif" alt="KCSC image"> ：기둥철근의 허용압축응력(MPa)
+$`F_{sc}`$ ：기둥철근의 허용압축응력(MPa)
 
 $`f_m'`$ ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
-<img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：기둥의 유효높이(mm)
+$`h'`$ ：기둥의 유효높이(mm)
 
 $`\gamma`$  ：단면2차반경(mm)
 
@@ -356,7 +356,7 @@ $`\gamma`$  ：단면2차반경(mm)
 
 (1) 허용휨압축응력 $`F_b`$는 다음 값으로 한다.
 
-<img src="../../assets/e207efa2f78f5011518f7ca9e05e7e0196dcce14500186d2fa785cd4dc456818.gif" alt="KCSC image">, (최대：13.8 MPa)                (4.3-7)
+$`F_b = 0.33 f_m'`$, (최대：13.8 MPa)                (4.3-7)
 
 #### 4.3.7 조합압축응력
 
@@ -366,37 +366,37 @@ $$
 \frac{f_a}{F_a} + \frac{f_b}{F_b} \leqq 1 \tag{4.3-8}
 $$
 
-여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
+여기서, $`f_a`$ ：설계축하중에 의한 축압축응력(MPa)
 
-<img src="../../assets/9601557cd24bb1d57ba06a211a5e64d7337f4033e3de35bf037b16f575606cbd.gif" alt="KCSC image"> ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
+$`f_b`$ ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
 
 #### 4.3.8 휨부재의 허용전단응력
 
 (1) 전단보강근이 없을 때, 휨부재의 허용전단응력 $`F_v`$는 다음 식과 같다.
 
-<img src="../../assets/e30568dbadd5718237eb7e3bb0dba893301980a9948d4a8a08cd9a31b77d623d.gif" alt="KCSC image">  (최대：0.345 MPa)             (4.3-9)
+$`F_v = 0.083 \sqrt{f_m'}`$  (최대：0.345 MPa)             (4.3-9)
 
 다만, 변곡점에서의 거리가 순경간의 1/16보다 작을 때 최대응력은 0.140MPa이 된다.
 
-<img src="../../assets/536e277e47ef0a71ebc8b387e693718595935437fb9ecf8135f5728a8959af4e.gif" alt="KCSC image">  (최대：1.0 MPa)             (4.3-10)
+$`F_v = 0.25 \sqrt{f_m'}`$  (최대：1.0 MPa)             (4.3-10)
 
 #### 4.3.9 전단벽의 허용전단응력
 
 (1) 면내 휨모멘트에 대한 철근배근된 조적전단벽이 조적재만으로 발휘하는 전단벽의 허용전단응력 $`F_v`$는 다음 식과 같다.
 
-<img src="../../assets/0bc9627e4a7a7e19ef1afd7ab0f3718d226d0ba61256416b4c54e7cdfd75fdc0.gif" alt="KCSC image">일 때,
+$`\frac{M}{Vd} < 1`$일 때,
 
-<img src="../../assets/47fff33dd66f3a19f5ccfa033312cd3d2e567075def415e01bbe479c6f36cc2e.gif" alt="KCSC image">  (최대：<img src="../../assets/4df29234f765d6df3612d2225ee705e320e80ee54336bedcf373595a8bd2dbb0.gif" alt="KCSC image">)        (4.3-11)
+$`F_v = \frac{1}{36} \left( 4 - \frac{M}{Vd} \right) \sqrt{f_m'}`$  (최대：$`(80 - 45 \frac{M}{Vd})`$)        (4.3-11)
 
-<img src="../../assets/5eddad34c9e77df67330c60455b14fe1ca9d4cdece1102f7cd2e3ced46becf99.gif" alt="KCSC image">일 때,
+$`\frac{M}{Vd} \geqq 1`$일 때,
 
-<img src="../../assets/375544d763fd15f0e47cf0d264fb606782c102a16024572690195375711c7daa.gif" alt="KCSC image">  (최대：0.24 MPa)             (4.3-12)
+$`F_v = \frac{1}{12} \sqrt{f_m'}`$  (최대：0.24 MPa)             (4.3-12)
 
-여기서, <img src="../../assets/046219595c7a4936a49eb5a2f3a69ee3e80251ad2e98304fe43e8f2b422f19e4.gif" alt="KCSC image"> ：설계모멘트(N·mm)
+여기서, $`M`$ ：설계모멘트(N·mm)
 
 $`\bar{v}`$ ：총 설계전단력(N)
 
-<img src="../../assets/8241fddec747a0aaa3b27547c676a87f51069a7c4ffd90c70d1c5191333e3898.gif" alt="KCSC image"> ：조적조의 허용전단력(MPa)
+$`F_v`$ ：조적조의 허용전단력(MPa)
 
 $`d`$ ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm)
 
@@ -404,23 +404,23 @@ $`f_m'`$ ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
 (2) 모든 전단력을 전단보강근이 저항하도록 설계된 경우 전단벽의 허용전단응력 $`F_v`$는
 
-<img src="../../assets/0bc9627e4a7a7e19ef1afd7ab0f3718d226d0ba61256416b4c54e7cdfd75fdc0.gif" alt="KCSC image">일 때,
+$`\frac{M}{Vd} < 1`$일 때,
 
-<img src="../../assets/ec0f97e438cac52b883b3b8fd1e73243422ae294f1c5c1d41283863034baf11f.gif" alt="KCSC image">  (최대：<img src="../../assets/9eead0d509673bee4472a9f20744e32ee4562338b62e5d66830a4cc8a6a3f439.gif" alt="KCSC image">)      (4.3-13)
+$`F_v = \frac{1}{24} \left(4 - \frac{M}{Vd}\right) \sqrt{f_m'}`$  (최대：$`(120 - 45 \frac{M}{Vd})`$)      (4.3-13)
 
-<img src="../../assets/5eddad34c9e77df67330c60455b14fe1ca9d4cdece1102f7cd2e3ced46becf99.gif" alt="KCSC image">일 때,
+$`\frac{M}{Vd} \geqq 1`$일 때,
 
-<img src="../../assets/15c42594fe363e294692ea14c316821bcf87f5e9e1e45bbb4f52f44034941e8a.gif" alt="KCSC image">  (최대：0.52 MPa)             (4.3-14)
+$`F_v = 0.12 \sqrt{f_m'}`$  (최대：0.52 MPa)             (4.3-14)
 
 #### 4.3.10 허용지압응력
 
-(1) 부재가 조적개체의 전면적으로 저항할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
+(1) 부재가 조적개체의 전면적으로 저항할 때 허용지압응력 $`F_{bs}`$는 다음 식과 같다.
 
 $$
 f_b = 0.26 f_m' \tag{4.3-15}
 $$
 
-(2) 부재가 조적개체의 1/3 이하의 면적으로 지지할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
+(2) 부재가 조적개체의 1/3 이하의 면적으로 지지할 때 허용지압응력 $`F_{bs}`$는 다음 식과 같다.
 
 $$
 f_b = 0.38 f_m' \tag{4.3-16}
@@ -436,21 +436,21 @@ $$
 
 (1) 이형철근
 
-<img src="../../assets/34adc731df9739e734e4400560c176dd2e0cc02c81c304a39f1617f565395790.gif" alt="KCSC image">  (최대：165 MPa)               (4.3-17)
+$`F_s = 0.5 f_y`$  (최대：165 MPa)               (4.3-17)
 
 (2) 와이어 철근
 
-<img src="../../assets/34adc731df9739e734e4400560c176dd2e0cc02c81c304a39f1617f565395790.gif" alt="KCSC image">  (최대：207 MPa)               (4.3-18)
+$`F_s = 0.5 f_y`$  (최대：207 MPa)               (4.3-18)
 
 (3) 띠철근, 앵커 또는 원형철근
 
-<img src="../../assets/73e125a1c429ba95aa3e1ab0089641acc8ba2f933fe21bfd3c3fff58e34357a4.gif" alt="KCSC image">  (최대：138 MPa)                (4.3-19)
+$`F_s = 0.4 f_y`$  (최대：138 MPa)                (4.3-19)
 
 ##### 4.3.11.2 압축응력
 
 (1) 기둥에서의 이형철근
 
-<img src="../../assets/2d05f21dfaee52bdccb95f195c0aee3387f0f69f4f12a98a60e50d26320241ac.gif" alt="KCSC image"> (최대：165 MPa)                (4.3-20)
+$`F_{sc} = 0.4 f_y`$ (최대：165 MPa)                (4.3-20)
 
 (2) 휨부재에서의 이형철근
 
@@ -490,7 +490,7 @@ $$
 f_b = \frac{M}{b d^2} \left( \frac{1}{j k} \right) f_b \tag{4.3-23}
 $$
 
-여기서, <img src="../../assets/046219595c7a4936a49eb5a2f3a69ee3e80251ad2e98304fe43e8f2b422f19e4.gif" alt="KCSC image"> ：설계모멘트(N·mm)
+여기서, $`M`$ ：설계모멘트(N·mm)
 
 $`b`$  ：직사각형부재나 T형 또는 I형 단면의 플랜지의 폭(mm)
 
@@ -500,7 +500,7 @@ $`d`$ ：휨부재의 압축면과 길이방향 인장철근의 중심 거리(mm
 
 $`k`$ ：휨재에서 춤 $`d'`$에 대한 압축응력블록의 깊이 비
 
-<img src="../../assets/9601557cd24bb1d57ba06a211a5e64d7337f4033e3de35bf037b16f575606cbd.gif" alt="KCSC image"> ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
+$`f_b`$ ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
 
 ② 길이방향 철근의 인장응력
 
@@ -510,7 +510,7 @@ $$
 
 여기서, $`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
-<img src="../../assets/5afcba4a48103956779522cdaaaed2994267c6e0d1ba3716cc40d2cd002b9fb8.gif" alt="KCSC image"> ：설계하중에 의한 철근의 응력(MPa)
+$`f_s`$ ：설계하중에 의한 철근의 응력(MPa)
 
 ③ 설계계수
 
@@ -576,7 +576,7 @@ $$
 
 $`f_m'`$ ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
-<img src="../../assets/d954394f03f04a1879a97848298dd8aa47d13bd43e3e1d22d9d6d3585b16985d.gif" alt="KCSC image"> ：벽이나 기둥의 유효높이(mm)
+$`h'`$ ：벽이나 기둥의 유효높이(mm)
 
 $`\gamma`$  ：단면2차반경(mm)
 
@@ -594,9 +594,9 @@ $$
 \frac{f_a}{F_b} + \frac{f_b}{F_b} \leqq 1 \tag{4.4-4}
 $$
 
-여기서, <img src="../../assets/e946c89d63b68d37ce63404350db1be5d05e5b4fad4812541ebc05940c3986fb.gif" alt="KCSC image"> ：설계축하중에 의한 축압축응력(MPa)
+여기서, $`f_a`$ ：설계축하중에 의한 축압축응력(MPa)
 
-<img src="../../assets/9601557cd24bb1d57ba06a211a5e64d7337f4033e3de35bf037b16f575606cbd.gif" alt="KCSC image"> ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
+$`f_b`$ ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
 
 #### 4.4.5 허용인장응력
 
@@ -628,13 +628,13 @@ $$
 
 #### 4.4.8 허용지압응력
 
-(1) 부재가 조적요소의 전면적으로 지탱할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
+(1) 부재가 조적요소의 전면적으로 지탱할 때 허용지압응력 $`F_{bs}`$는 다음 식과 같다.
 
 $$
 F_{br} = 0 \cdot 26 f_m' \tag{4.4-7}
 $$
 
-(2) 부재가 조적요소의 1/3 이하의 면적으로 지탱할 때 허용지압응력 <img src="../../assets/f3fe0e24cc1844fca8f5f62da729f99882c45fc2e1cea8abdd3179c4846c4d08.gif" alt="KCSC image">는 다음 식과 같다.
+(2) 부재가 조적요소의 1/3 이하의 면적으로 지탱할 때 허용지압응력 $`F_{bs}`$는 다음 식과 같다.
 
 $$
 F_{br} = 0 \cdot 38 f_m' \tag{4.4-8}
@@ -662,7 +662,7 @@ $$
 
 $`j`$  ：단면 중립축에서의 단면2차모멘트(mm4)
 
-<img src="../../assets/9601557cd24bb1d57ba06a211a5e64d7337f4033e3de35bf037b16f575606cbd.gif" alt="KCSC image"> ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
+$`f_b`$ ：설계휨하중에 의한 부재 맨 바깥쪽(최대) 휨응력(MPa)
 
 #### 4.4.12 휨부재와 전단벽의 전단
 
