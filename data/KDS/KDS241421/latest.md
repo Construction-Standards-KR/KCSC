@@ -2482,35 +2482,35 @@ $`t_c`$ = 횡방향 철근의 피복 두께
 
 그림 4.1-8 사용한 부호와 정의
 
-(2) 비틀림모멘트에 의해 유발된 각 벽체의 전단력 <img src="../../assets/001b36e26ac6b87f8798f486bde15f76f72a224c1ef4f9894819228c07d1cb34.gif" alt="KCSC image">는 4.1.2.3의 전단 규정에 따라 검증되어야 한다. 비틀림과 전단에 각각 필요한 횡방향 철근은 중첩하여 배치하여야 한다. 비틀림과 전단이 동시에 작용하는 부재의 최대 강도는 (4)의 규정을 만족하여야 한다.
+(2) 비틀림모멘트에 의해 유발된 각 벽체의 전단력 $`V_{u,i}`$는 4.1.2.3의 전단 규정에 따라 검증되어야 한다. 비틀림과 전단에 각각 필요한 횡방향 철근은 중첩하여 배치하여야 한다. 비틀림과 전단이 동시에 작용하는 부재의 최대 강도는 (4)의 규정을 만족하여야 한다.
 
-(3) 종방향 비틀림 철근의 소요 단면적 <img src="../../assets/e1b94851596be82c243a3052d4ec0c7f270af13e8ff7916cd1a2d15c8c9f8718.gif" alt="KCSC image">은 다음 식으로 산정 할 수 있다.
+(3) 종방향 비틀림 철근의 소요 단면적 $`\Sigma A_{sl}`$은 다음 식으로 산정 할 수 있다.
 
 $$
 \Sigma A_{sl} = \frac{T_u p_o}{2 \phi_s f_y A_o} \cot \theta \tag{4.1-38}
 $$
 
-여기서, $`p_o`$= 면적 <img src="../../assets/7d62b076fb74205fc86e3d4cd81dfc0931b984f1137ac782395b486fad3ca8a1.gif" alt="KCSC image">의 표면 둘레 길이
+여기서, $`p_o`$= 면적 $`A_o`$의 표면 둘레 길이
 
-<img src="../../assets/b482efff1b74672208839b01da64eedb01221a6bd8a4c44bac92be8bceb010e6.gif" alt="KCSC image">= 종방향 철근의 항복응력
+$`f_y`$= 종방향 철근의 항복응력
 
-$`\theta`$ = 압축 스트럿의 경사각으로 <img src="../../assets/f4f9dfe33e213833f1b025376fef38db62af44f5d21b5e3ab8a18e9326cfa890.gif" alt="KCSC image">에서 선정
+$`\theta`$ = 압축 스트럿의 경사각으로 $`22^\circ \le \theta \le 45^\circ`$에서 선정
 
 압축현재의 종방향 비틀림 철근량은 작용 휨압축력의 크기에 비례하여 감소시킬 수 있다. 인장현재의 종방향 비틀림 철근량은 휨철근량에 추가하여야 한다. 일반적으로 종방향 철근은 단면 둘레를 따라 분산 배치해야 한다. 비교적 작은 단면에서는 모서리에 집중 배치하여야 한다.
 
 (4) 비틀림과 전단이 동시에 작용하는 부재의 최대 강도는 압축스트럿의 강도에 의해 제한된다. 이 강도를 초과하지 않기 위해서는 다음 조건을 만족하여야 한다. 전단과 비틀림의 조합하중이 작용하는 박스형 단면 거더인 경우에는 최대설계전단강도 $`V_{d,\mathrm{max}}`$를 기준으로 콘크리트의 한계상태를 검토하여야 한다.
 
-<img src="../../assets/08ab6479d1a988963e5d022765a0921322ff24cf21309f392422bb44638d19e9.gif" alt="KCSC image">: 속찬 단면의 경우     (4.1-39)
+$`(T_u/T_{d,\mathrm{max}})^2 + (V_u/V_{d,\mathrm{max}})^2 \le 1.0`$: 속찬 단면의 경우     (4.1-39)
 
-<img src="../../assets/4b38486582bd0132f49ec070208d6b61fb64eaffe1a8584592e477f7f93e07c6.gif" alt="KCSC image"> : 속빈 단면의 경우       (4.1-40)
+$`T_u/T_{d,\mathrm{max}} + V_u/V_{d,\mathrm{max}} \le 1.0`$ : 속빈 단면의 경우       (4.1-40)
 
 여기서 $`T_u`$와 $`V_u`$ = 각각 비틀림모멘트와 전단력
 
-<img src="../../assets/5f3c1f67b5782a5413bcbd46851f817194cc083d88bcaa16f6803791f60bfca9.gif" alt="KCSC image">로 계산한 최대 설계비틀림강도
+$`T_{d,\mathrm{max}} = 2\phi_c\nu f_{ck}A_o t_f\sin\theta\cos\theta`$로 계산한 최대 설계비틀림강도
 
 <img src="../../assets/1eeb3464b5aef2b74a954b3692ccd5721bb9b4af33e3f41a4a62dd7b58d3808a.gif" alt="KCSC image"> = 식 (4.1-12)로 정의되는 콘크리트 유효강도 계수
 
-<img src="../../assets/3cf9616e310d6448221714af4f4a10267034f158c83f5b3c9f40c0f750bd93ba.gif" alt="KCSC image"> = 4.1.2.3에서 규정한 최대설계전단강도
+$`V_{d,\mathrm{max}}`$ = 4.1.2.3에서 규정한 최대설계전단강도
 
 (5) 속찬 직사각형 단면인 경우 다음 조건이 만족된다면 4.6.2.7에서 규정한 최소철근량 이 필요하다.
 
@@ -2536,7 +2536,7 @@ $$
 
 ##### 4.1.4.1 일반
 
-(1) 슬래브 또는 기초판에서 비교적 작은 재하 면적 <img src="../../assets/be159debaaf954b29d0c0ea8fcbc1cf876cdf21f6785aca97d645af547f61dcd.gif" alt="KCSC image">에 작용하는 집중하중이나 반력에 의해 유발되는 뚫림전단강도는 위험단면에서 검토하여야 한다.
+(1) 슬래브 또는 기초판에서 비교적 작은 재하 면적 $`A_{load}`$에 작용하는 집중하중이나 반력에 의해 유발되는 뚫림전단강도는 위험단면에서 검토하여야 한다.
 
 (2) 극한한계상태에서 뚫림전단파괴를 검토하기 위한 모델은 그림 4.1-9와 같다.
 
@@ -2550,19 +2550,19 @@ $$
 
 (1) 뚫림전단 설계 절차는 기본 위험단면과 유사한 형상을 갖는 일련의 위험단면 둘레에 대한 응력 검토에 기초한다. 위험단면에서 설계뚫림전단강도는 다음과 같이 구분하여 정의한다.
 
-<img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image"> : 검토하는 위험단면에 뚫림전단철근이 없는 슬래브의 설계뚫림전단강도(응력)
+$`v_{cd}`$ : 검토하는 위험단면에 뚫림전단철근이 없는 슬래브의 설계뚫림전단강도(응력)
 
-<img src="../../assets/3780c7206f5a6746cd281e544db9cc8ef68847d58ac9de451496d8c20a38745d.gif" alt="KCSC image"> : 검토하는 위험단면에 뚫림전단철근이 있는 슬래브의 설계뚫림전단강도(응력)
+$`v_{csd}`$ : 검토하는 위험단면에 뚫림전단철근이 있는 슬래브의 설계뚫림전단강도(응력)
 
-<img src="../../assets/cf10d87f6f689f8dcaa101cfdb17f49d3b6a691dd9722cd9ffd0ff7453bffaa7.gif" alt="KCSC image"> : 검토하는 위험단면에서 최대 설계뚫림전단강도(응력)
+$`v_{d,\mathrm{max}}`$ : 검토하는 위험단면에서 최대 설계뚫림전단강도(응력)
 
 (2) 뚫림전단 설계는 다음과 같이 하여야 한다.
 
-① 기둥 둘레 또는 재하면 둘레에서 계수하중에 의해 유발된 최대 뚫림전단응력은 $`v_u`$<img src="../../assets/649e82e8b6785f0eaf176f2239f4bf60ad79ce085946917b8fef036913a69383.gif" alt="KCSC image"> 조건을 만족하여야 한다.
+① 기둥 둘레 또는 재하면 둘레에서 계수하중에 의해 유발된 최대 뚫림전단응력은 $`v_u`$$`< v_{d,\mathrm{max}}`$ 조건을 만족하여야 한다.
 
-② 검토하는 위험단면에서 계수하중에 의한 최대 뚫림전단응력 $`v_u`$가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image"> 보다 작은 경우에는 뚫림전단철근을 배치할 필요가 없다.
+② 검토하는 위험단면에서 계수하중에 의한 최대 뚫림전단응력 $`v_u`$가 $`v_{cd}`$ 보다 작은 경우에는 뚫림전단철근을 배치할 필요가 없다.
 
-③ 검토하는 위험단면에서 $`v_u`$가 <img src="../../assets/cf49f8fd46e7fb24574f248ac7a9fd7ba552e7c21ed7fe4d560fb8461bb440b5.gif" alt="KCSC image">를 초과하는 경우에는 4.1.4.4의 규정에 따라 뚫림전단 보강 철근을 배치하여야 한다.
+③ 검토하는 위험단면에서 $`v_u`$가 $`v_{cd}`$를 초과하는 경우에는 4.1.4.4의 규정에 따라 뚫림전단 보강 철근을 배치하여야 한다.
 
 (3) 계수하중에 의한 최대 전단응력은 식 (4.1-43)으로 산정하여야 한다.
 
@@ -2570,11 +2570,11 @@ $$
 v_u = \frac{V_u}{b_w d} \tag{4.1-43}
 $$
 
-여기서, $`d`$ = 슬래브의 평균 유효깊이로써 <img src="../../assets/fdb7b01f40eb3643d33952609a01297d83281dba29a2cf7018e076b66d283223.gif" alt="KCSC image"> 값
+여기서, $`d`$ = 슬래브의 평균 유효깊이로써 $`(d_y + d_z)/2`$ 값
 
-<img src="../../assets/60d1c964ccac59acdb0ff648c2beadf922e1a3f4eadde184345174421fd68f15.gif" alt="KCSC image">와 $`d_{\tau}`$ = 각각위험단면에서 <img src="../../assets/fa440d7d10dd17bd40422081e28fdcfe9888e6b31ebfe5621c064e38d4434d64.gif" alt="KCSC image">방향 및 <img src="../../assets/e797b4d7541377deda3cc7325812618d7956c714d95270ef2c2b00ac37d9761b.gif" alt="KCSC image">방향 유효깊이
+$`d_x`$와 $`d_{\tau}`$ = 각각위험단면에서 $`y-`$방향 및 $`z-`$방향 유효깊이
 
-<img src="../../assets/aa02c98b587f5a0f7a8c3ee977201aee7a7e45cd889d0f0a27714eb03de6df9e.gif" alt="KCSC image"> = 검토하는 위험단면의 둘레길이
+$`u_i`$ = 검토하는 위험단면의 둘레길이
 
 (4) 받침점 반력이 위험단면 둘레에 대해 편심으로 작용하는 경우의 계수하중에 의한 최대 전단응력은 식 (4.1-43)의 값에 $`\theta`$를 곱하여야 하며, $`\theta`$의 값은 다음과 같이 구하여야 한다.
 
@@ -2584,15 +2584,15 @@ $$
 \beta = 1 + k\frac{M_u}{V_u} \cdot \frac{u_1}{W_1} \tag{4.1-44}
 $$
 
-여기서, <img src="../../assets/70195bf57081971f3f7ad189288d58bbabc65c847ffda945c77b4f15b815f0a7.gif" alt="KCSC image">= 기본 위험단면 둘레길이
+여기서, $`u_1`$= 기본 위험단면 둘레길이
 
-$`\bar{k}`$ = 기둥 치수 <img src="../../assets/dfb25bf9a4a0b15320f63586b788d8761a27dc7aa519d913386ddb35ed490278.gif" alt="KCSC image">과 <img src="../../assets/8def02aaa9c5fabb6714c01deb2d92a22458d7025de4fe82e27b9661646784a0.gif" alt="KCSC image">의 비에 따른 계수이며, 이 값은 비균등 전단 및 휨과 비틀림에 의한 불균형모멘트에 비례하는 함수이다(표 4.1-2 참조).
+$`\bar{k}`$ = 기둥 치수 $`c_1`$과 $`c_2`$의 비에 따른 계수이며, 이 값은 비균등 전단 및 휨과 비틀림에 의한 불균형모멘트에 비례하는 함수이다(표 4.1-2 참조).
 
 $`c_1`$ = 하중 편심방향과 평행한 방향의 기둥 치수
 
 $`c_2`$ = 하중 편심방향에 직각인 방향의 기둥 치수
 
-$`W_1`$ = <img src="../../assets/a991e97760b67ad5db69afb11bd38e4ccc7fe8bd798858534d01fff1f956ec4e.gif" alt="KCSC image"> : 그림 4.1-10과 같은 위험단면둘레 1차모멘트
+$`W_1`$ = $`\frac{c_1^2}{2} + c_1 c_2 + 4 c_2 d + 16 d^2 + 2 \pi d c_1`$ : 그림 4.1-10과 같은 위험단면둘레 1차모멘트
 
 ② 내부 원형기둥인 경우
 
@@ -2600,7 +2600,7 @@ $$
 \beta = 1 + 0.6\pi \frac{e}{D+4d} \tag{4.1-45}
 $$
 
-여기서, <img src="../../assets/028c939732843cd7f1cce2c666150c48eba169f654b401732ab190d4f06aa91a.gif" alt="KCSC image">: 편심 거리
+여기서, $`e = M_u / D`$: 편심 거리
 
 $`D`$ = 원형 단면 기둥의 지름
 
@@ -2654,17 +2654,17 @@ $$
 v_{cd} = 0.85\phi_c\kappa(100\rho_l f_{ck})^{1/3} + 0.10 f_n \ge (0.4\phi_c f_{ctk} + 0.10 f_n) \tag{4.1-46}
 $$
 
-여기서, <img src="../../assets/7bbcb9b29237e77fd201393a76f35c922a6512c894d18db7c56b20b34805698e.gif" alt="KCSC image">와 $`f_{ctk}`$= 콘크리트 기준압축강도와 인장강도로 MPa 단위
+여기서, $`f_{ck}`$와 $`f_{ctk}`$= 콘크리트 기준압축강도와 인장강도로 MPa 단위
 
-<img src="../../assets/9aa547bf7958e5d674de5403b3656bd64586b48b94b58ddb325e7c92dbcdeb13.gif" alt="KCSC image"> 이며, $`d`$는 mm 단위
+$`k = 1 + \sqrt{200/d} \le 2.0`$ 이며, $`d`$는 mm 단위
 
-<img src="../../assets/c65775e72fe6c03d4e7ef86124ea7f4942440c319f0d0795fc6bd840a3ad8b73.gif" alt="KCSC image"> 로, <img src="../../assets/96d415598b8a9d1b0f999b0df42cdae01d138f9a9fd0c0bb2760a2814095e2f6.gif" alt="KCSC image">과 <img src="../../assets/d224e024e07bafd2ae909a75d37ba90b3c652da694a7b09c9e5c778805b2e8c3.gif" alt="KCSC image">는 각각 <img src="../../assets/fa440d7d10dd17bd40422081e28fdcfe9888e6b31ebfe5621c064e38d4434d64.gif" alt="KCSC image">방향 및 <img src="../../assets/e797b4d7541377deda3cc7325812618d7956c714d95270ef2c2b00ac37d9761b.gif" alt="KCSC image">방향의 인장철근비.
+$`\rho_l = \sqrt{\rho_{ly} \rho_{lz}} \le 0.02`$ 로, $`\rho_{ly}`$과 $`\rho_{lz}`$는 각각 $`y-`$방향 및 $`z-`$방향의 인장철근비.
 
-<img src="../../assets/96d415598b8a9d1b0f999b0df42cdae01d138f9a9fd0c0bb2760a2814095e2f6.gif" alt="KCSC image">,<img src="../../assets/d224e024e07bafd2ae909a75d37ba90b3c652da694a7b09c9e5c778805b2e8c3.gif" alt="KCSC image">은 각 방향의 슬래브 폭을 (재하폭<img src="../../assets/da57f991e96f67bbb406cb9362ebd2a8280e32ded26c7ed9facc4d515fa39a50.gif" alt="KCSC image">)로 한 평균값
+$`\rho_{ly}`$,$`\rho_{lz}`$은 각 방향의 슬래브 폭을 (재하폭$`+ 3d`$)로 한 평균값
 
-<img src="../../assets/202cb6893a1a2d42cb7e60ef6b15e0a73a7c6012c3d279cb1c626c543ca9c1a1.gif" alt="KCSC image"> 로, <img src="../../assets/b25e8335f4eadb775782036143d97d6a4458489ceb5d9f8abf5959d59d5252dd.gif" alt="KCSC image">, <img src="../../assets/f081e0f31bed133389511bc2710308d56af82a267ecaf4c9fce8e0b4e0baf71b.gif" alt="KCSC image">인 법선응력(압축이 +)
+$`f_n = (f_{ny} + f_{nz})/2`$ 로, $`f_{ny} = \frac{N_{uy}}{A_{cy}}`$, $`f_{nz} = \frac{N_{uz}}{A_{cz}}`$인 법선응력(압축이 +)
 
-<img src="../../assets/b6be8506d6b52f793dd71fd8d856290b10fc5bd2578c489c76c60721cdab2851.gif" alt="KCSC image">,<img src="../../assets/a59f7f97b28959a137519685ae39322cf17a5a6bdaae8b00c322fbbb8ccba331.gif" alt="KCSC image"> = 내부 기둥인 경우 기둥 사이의 지간의 종방향 힘이고, 가장자리 외측 기둥인 경우 위험단면에 작용하는 계수 종방향력이다. 이 힘은 작용 계수하중 또는 프리스트레스에 의해 유발된다. $`A_c`$는 $`N_u`$를 결정할 때 사용한 콘크리트 면적이다.
+$`N_{uy}`$,$`N_{uz}`$ = 내부 기둥인 경우 기둥 사이의 지간의 종방향 힘이고, 가장자리 외측 기둥인 경우 위험단면에 작용하는 계수 종방향력이다. 이 힘은 작용 계수하중 또는 프리스트레스에 의해 유발된다. $`A_c`$는 $`N_u`$를 결정할 때 사용한 콘크리트 면적이다.
 
 (2) 기둥 기초판의 설계뚫림전단강도는 다음과 같이 산정한다.
 
@@ -2684,7 +2684,7 @@ $$
 
 여기서, $`A_y`$ = 기둥 주변의 각 위험단면의 전단철근의 면적
 
-<img src="../../assets/aac24cfe55a4317db7c73dfcb32ebd826d6d1f1b570f7a1e2ddaf989c27bfb5a.gif" alt="KCSC image"> = 전단철근의 반경 방향 간격
+$`s_r`$ = 전단철근의 반경 방향 간격
 
 <img src="../../assets/1734b0d01b465c552efa3a7b4aa4cb6f0e9fca0fe890e7b510073a7800da3559.gif" alt="KCSC image">= 뚫림전단철근의 유효 설계강도
 
@@ -2704,7 +2704,7 @@ $$
 
 전단철근의 가장 바깥쪽의 둘레는 <img src="../../assets/aab8ed46b7fd74a3bdf6191400d265a7757f0ab13b9a1520f49da29fd30dd85a.gif" alt="KCSC image"> (또는 <img src="../../assets/704efc733063332668cbe2ab1b91967b0f36a37a733cf3211805f5900d0bb3b1.gif" alt="KCSC image">, 그림.4.1-11 참조) 안쪽으로 <img src="../../assets/6e94b95347420a29fce02e577f2c0b1dcffc9c9de2ed7217e93ca6a4f588a9b7.gif" alt="KCSC image"> 이하의 거리에 위치해야 한다.
 
-(4) 폐합된 수직철근, 굽힘철근 또는 철망 이외 형태의 전단철근의 경우, <img src="../../assets/3780c7206f5a6746cd281e544db9cc8ef68847d58ac9de451496d8c20a38745d.gif" alt="KCSC image">는 실험을 통해 결정한다.
+(4) 폐합된 수직철근, 굽힘철근 또는 철망 이외 형태의 전단철근의 경우, $`v_{csd}`$는 실험을 통해 결정한다.
 
 <img src="../../assets/7c53c9084849e2abe23ba62abd4e551e9da5c8e3e8bd8560cec29804c23999b4.gif" alt="KCSC image">
 

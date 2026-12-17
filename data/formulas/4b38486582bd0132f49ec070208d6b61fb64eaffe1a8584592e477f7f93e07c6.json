@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "T_u/T_{d,\\mathrm{max}} + V_u/V_{d,\\mathrm{max}} \\le 1.0"
+}

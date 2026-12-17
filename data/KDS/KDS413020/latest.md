@@ -608,7 +608,7 @@ $$
 
 여기서,  $`\lambda`$, $`\lambda_p`$와 $`\lambda_r`$은 표 4.1-2의 판폭(직경)두께비 제한값
 
-<img src="../../assets/97220ccf79190e7fb4ea4fc5e7fd344c713655353e6bef36ceaf1e64075bbee8.gif" alt="KCSC image">인장플랜지의 항복과 압축플랜지의 첫 항복에 대응하는 항복모멘트, N⋅mm. 첫 항복에서의 저항능력은 0.7$`f_{ck}`$의 최대콘크리트압축응력과 <img src="../../assets/b482efff1b74672208839b01da64eedb01221a6bd8a4c44bac92be8bceb010e6.gif" alt="KCSC image">의 최대강재응력의 선형탄성응력분포로 가정하여 계산한다.
+<img src="../../assets/97220ccf79190e7fb4ea4fc5e7fd344c713655353e6bef36ceaf1e64075bbee8.gif" alt="KCSC image">인장플랜지의 항복과 압축플랜지의 첫 항복에 대응하는 항복모멘트, N⋅mm. 첫 항복에서의 저항능력은 0.7$`f_{ck}`$의 최대콘크리트압축응력과 $`f_y`$의 최대강재응력의 선형탄성응력분포로 가정하여 계산한다.
 
 ③ 세장단면
 
