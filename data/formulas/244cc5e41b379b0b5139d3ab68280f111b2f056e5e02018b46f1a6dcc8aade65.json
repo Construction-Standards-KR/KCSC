@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L = \\frac{|\\mathcal{S}_1 - \\mathcal{S}_2| D^2}{100(2h + D \\cdot \\tan\\theta)}"
+}

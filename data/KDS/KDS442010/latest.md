@@ -224,9 +224,9 @@ $$
 
 $`v`$      : 주행속도(m/sec)
 
-<img src="../../assets/1cc9c78050fdc0dd6fc89b42d0b01d0e2b5504679201e6623b39c0d91b8bce4d.gif" alt="KCSC image">      : 주행속도(km/h)
+$`V`$      : 주행속도(km/h)
 
-<img src="../../assets/01451f54011f07e47e44529f820ce93d952edafc1f14c138e4ef1880a6c1dd53.gif" alt="KCSC image">       : 반응시간(2.5sec)
+$`t`$       : 반응시간(2.5sec)
 
 ② 제동거리
 
@@ -236,21 +236,21 @@ $$
 d_2 = \frac{v^2}{2gf} = \frac{V^2}{254f} \tag{4.2-2}
 $$
 
-여기서, <img src="../../assets/919b44a7d614d4e9b19b98c89e30dae2f14511809f9c76dfcf53a0feb0807815.gif" alt="KCSC image">      : 제동거리
+여기서, $`d_2`$      : 제동거리
 
-<img src="../../assets/fca0c7298edc71f17a3f48253c9b92b67422d34c67c34ef1f6b1996342ef2575.gif" alt="KCSC image">      : 중력 가속도(9.8m/sec2)
+$`g`$      : 중력 가속도(9.8m/sec2)
 
 $`f`$      : 노면과 타이어 간의 종방향미끄럼마찰계수
 
 $`v`$      : 주행속도(m/sec)
 
-<img src="../../assets/1cc9c78050fdc0dd6fc89b42d0b01d0e2b5504679201e6623b39c0d91b8bce4d.gif" alt="KCSC image">      : 주행속도(km/h)
+$`V`$      : 주행속도(km/h)
 
 ③ 정지시거의 계산
 
 가. 정지시거(D)는 반응시간동안의 주행거리와 제동정지거리의 합이며, 다음과 같이 산정한다.
 
-<img src="../../assets/684b4d9ad6b24daf5b90dc9c98c6a6fbafad2b0b28fa36d1057cbab0856b22bb.gif" alt="KCSC image"><img src="../../assets/1b30b62ce3606f62a9bd0f167f9f792728191ae734585e6d4ba5ee6b58d3c0e2.gif" alt="KCSC image">      (4.2-3)
+$`D = d_1 + d_2 = \frac{V}{3\cdot 6} \cdot t + \frac{V^2}{2g \cdot f(3\cdot 6)^2}`$$`= 0\cdot 694V + \frac{V^2}{254f}`$      (4.2-3)
 
 여기서, D : 정지시거(m)
 
@@ -330,9 +330,9 @@ $$
 
 a       : 평균가속도(m/sec2)
 
-<img src="../../assets/013236ef9654716a99790faacced18b4752fbf39c056bcd706b03e4a9cb8b3a7.gif" alt="KCSC image">      : 가속시간(sec), 2.7∼4.3초 사이
+$`t_1`$      : 가속시간(sec), 2.7∼4.3초 사이
 
-② 고속 자동차가 반대편 차로로 진입하여 앞지르기할 때까지 주행하는 거리 - <img src="../../assets/096926a7576797a1a15611d2d4bed503dca25b6f7c86c51d4a73bf03fb8ff5b6.gif" alt="KCSC image">
+② 고속 자동차가 반대편 차로로 진입하여 앞지르기할 때까지 주행하는 거리 - $`d_2`$
 
 $$
 d_2 = \frac{V}{3.6} \cdot t_2 \tag{4.2-8}
@@ -342,11 +342,11 @@ $$
 
 t2 : 앞지르기를 시작하여 완료하기까지의 시간(sec), 8.2∼10.4초 사이
 
-③ 고속자동차가 앞지르기 완료한 후 반대편 차로의 자동차와의 여유 거리 - <img src="../../assets/bbbe82e7f7126e78f42dedb4b30d8df4f64f3b6b62e28d4afce742d76d4bfc39.gif" alt="KCSC image">
+③ 고속자동차가 앞지르기 완료한 후 반대편 차로의 자동차와의 여유 거리 - $`d_3`$
 
-<img src="../../assets/95f66f428af4bcb28f61038081c975916004d97e0ea29437cc0ecd93350668b7.gif" alt="KCSC image">적용
+$`d_3 : 15.0 \sim 70.0\text{ m}`$적용
 
-④ 고속자동차가 앞지르기 완료할 때까지 마주 오는 자동차가 주행한 거리 - <img src="../../assets/d84e79fcc6b7569d6be5ba00e406d17ca59570570f85cf27cb344c78ed0a24d4.gif" alt="KCSC image">
+④ 고속자동차가 앞지르기 완료할 때까지 마주 오는 자동차가 주행한 거리 - $`d_4`$
 
 $$
 d_4 = \frac{2}{3} d_2 = \frac{2}{3} \cdot \frac{V}{3.6} \cdot t_2 = \frac{V}{5.4} t_2 \tag{4.2-9}
@@ -386,7 +386,7 @@ $$
 
 가. 편경사 설치의 기준점을 취하는 방법에는 도로 또는 차도의 중심선을 회전축으로 설정하는 경우와 차도의 끝단을 회전축으로 설정하는 경우 등 2가지가 있으며, 일반적으로 차도 중심선을 회전축으로 설정하는 경우가 끝단을 중심선으로 설치하는 것 보다 유리하다. 그러나 평면선형이 분리된 분리차도 또는 인터체인지의 일방향 연결로의 경우 차도 바깥쪽 가장자리를 편경사 설치의 기준점으로 한다.
 
-<img src="../../assets/f0a4bbf36c6044f5fc9dabce39699d752a2a71a01e764333ace402065f5ff107.png" alt="KCSC image"><img src="../../assets/d2b7931615397a6e0fa493b00af53c6e066dd11db452c08b220f3fc5c417b6b2.gif" alt="KCSC image"><img src="../../assets/8c00acec92a3a30bbba06c00b1c0cde4287acf3068648adc08363922d27669a9.gif" alt="KCSC image"><img src="../../assets/10c107d209a6b0e1477dc4f51451e89f9ceaafd9c2a7588b31e50be07d5d95dd.gif" alt="KCSC image"><img src="../../assets/0b47d014d2d80d21dd6d62faf4965166c3986a8cb5caecc1b41798b8c4bbca6b.gif" alt="KCSC image"><img src="../../assets/838e26efde93f30fcfbd38455da7494f07d4f09f369c6e98f92d33c818dd4a63.gif" alt="KCSC image"><img src="../../assets/5bcb29df46654ad20dbf6d05c097ad0b2f54dc6a9c360e465669dc2d628b7e35.gif" alt="KCSC image"><img src="../../assets/cfc09e0d8966a38abe333a6ebac014e3bf11dc42e8bc37c5415dfa008f57f71a.png" alt="KCSC image">$`A`$<img src="../../assets/22ea095e89b0829eb449035b3211c3a27ae1c58b6faad69eb1e029c680b0ca3a.gif" alt="KCSC image">$`B'`$<img src="../../assets/1ad5733f93dca965b7e1f25d1c1daf73e8c111b69b5b27bef5d7a7c803ca81c0.gif" alt="KCSC image"><img src="../../assets/10c107d209a6b0e1477dc4f51451e89f9ceaafd9c2a7588b31e50be07d5d95dd.gif" alt="KCSC image"><img src="../../assets/0b47d014d2d80d21dd6d62faf4965166c3986a8cb5caecc1b41798b8c4bbca6b.gif" alt="KCSC image">
+<img src="../../assets/f0a4bbf36c6044f5fc9dabce39699d752a2a71a01e764333ace402065f5ff107.png" alt="KCSC image">$`\bar{A}`$$`A'`$$`c_l`$$`c_r`$$`B'`$$`\bar{B}`$<img src="../../assets/cfc09e0d8966a38abe333a6ebac014e3bf11dc42e8bc37c5415dfa008f57f71a.png" alt="KCSC image">$`A`$$`\bar{A}'`$$`B'`$$`B`$$`c_l`$$`c_r`$
 
 <table><caption>그림 4.3-2 편경사 설치방법</caption><tbody><tr> <td> ① 비분리도로 </td> <td> ② 분리도로 </td></tr><tr> <td> <img src="../../assets/8c1c4985991fabbe83c75b31a8c07c4f32ead8366ecaa6bd06a073135026d15c.png" alt="KCSC image"><code>A</code><code>A'</code><code>B</code><code>B'</code><code>C</code>①-1 </td> <td> ②-1   </td></tr><tr> <td> <img src="../../assets/a6c92ceeb9b0dfbe2b31d3a7f2660999e2d31a8fde46f0b4cb44ce048da55a9b.png" alt="KCSC image"><code>A</code><code>B'</code><code>B</code><code>c'</code><code>C</code>①-2 </td> <td> ②-1 </td></tr></tbody></table>
 
@@ -430,7 +430,7 @@ $$
 L_s = \frac{B \cdot \Delta i}{q} \tag{4.3-3}
 $$
 
-여기서, <img src="../../assets/5bc571da0b99e3364a965b9a0dda929658ee6e41b26a7fe3d67d68e0ad366f7d.gif" alt="KCSC image">     : 편경사의 접속설치길이(m)
+여기서, $`\bar{L}_a`$     : 편경사의 접속설치길이(m)
 
 B      : 기준선에서 편경사가 설치되는 곳까지의 폭(m)
 
@@ -488,15 +488,15 @@ $$
 K = \frac{D^2}{385} \tag{4.4-5}
 $$
 
-여기서, <img src="../../assets/53b60c166d2755bf3b56f792b671775cfaa686f36393c6eefe8ae25078d27414.gif" alt="KCSC image">      : 볼록형 종단곡선 변화비율(m/%)
+여기서, $`\bar{K}`$      : 볼록형 종단곡선 변화비율(m/%)
 
-<img src="../../assets/c1615b84d1ed87cb4218c1ff8488d4657243c0ef953fd22adfb8b4651c9eb678.gif" alt="KCSC image">      : 최소정지시거(m)
+$`\bar{D}`$      : 최소정지시거(m)
 
 ② 오목형 종단곡선: 전조등의 야간투시에 의한 종단곡선길이
 
 가. 2점이 종단곡선 상에 있는 경우
 
-<img src="../../assets/244cc5e41b379b0b5139d3ab68280f111b2f056e5e02018b46f1a6dcc8aade65.gif" alt="KCSC image"><img src="../../assets/78eca982ba2c9d90d361b61df6893046f8b962040e40b5d6913a0aec3a9b6ccf.gif" alt="KCSC image">  (4.4-6)
+$`L = \frac{|\mathcal{S}_1 - \mathcal{S}_2| D^2}{100(2h + D \cdot \tan\theta)}`$$`= \frac{|S_1 - S_2| D^2}{120 + 3.5D}`$  (4.4-6)
 
 여기서, h : 전조등의 높이(0.6m)
 
@@ -512,7 +512,7 @@ $`\theta`$ : 전조등이 비쳐지는 상향각도(1°)
 
 그림 4.4-6 종단곡선길이
 
-<img src="../../assets/1ec38f1153c2d8d6be600c664bc8079313c728fa9dc90ca4d26da968181e59dd.gif" alt="KCSC image"><img src="../../assets/5d808b17748e3b28fa618c370c64c77d91d16daff25f87eefeeb48b5bee29d65.gif" alt="KCSC image">      (4.4-7)
+$`L = 2D - \frac{2(h - D \cdot \tan\theta)}{|S_1 - S_2|}`$$`= 2D - \frac{120 + 3.5D}{|S_1 - S_2|}`$      (4.4-7)
 
 다. 위의 값에서 식 (4.4-6)과 식 (4.4-7)을 비교하면 (4.4-6)의 값이 항상 크다. 그러므로 오목형 종단곡선의 길이는 (4.4-6)으로 산정하며 이 식을 종단곡선 변화비율로 나타내면 다음과 같다.
 
@@ -520,9 +520,9 @@ $$
 K = \frac{D^2}{120 + 3\cdot 5D} \tag{4.4-8}
 $$
 
-여기서, <img src="../../assets/467808746cf6d8e7b9adc7065bfae2d5e246e0acccd75b0d946ef3cc3b912a85.gif" alt="KCSC image">: 오목형 종단곡선 변화비율(m/%)
+여기서, $`K`$: 오목형 종단곡선 변화비율(m/%)
 
-<img src="../../assets/6f9b8288a8ead36a6d35e6a254941cf19a8f3fe8c9726e39935620d2555710e5.gif" alt="KCSC image">: 최소정지시거(m)
+$`D`$: 최소정지시거(m)
 
 <table><caption>표 4.4-3 종단곡선 최소 변화 비율</caption><tbody><tr> <td rowspan="2"> 설계속도 (km/h) </td> <td colspan="2"> 종단곡선 변화 비율 (m/%) </td></tr><tr> <td> 볼록형 </td> <td> 오목형 </td></tr><tr> <td> 120 </td> <td> 120.0 </td> <td> 55.0 </td></tr><tr> <td> 110 </td> <td>  90.0 </td> <td> 45.0 </td></tr><tr> <td> 100 </td> <td>  60.0 </td> <td> 35.0 </td></tr><tr> <td>  90 </td> <td>  45.0 </td> <td> 30.0 </td></tr><tr> <td>  80 </td> <td>  30.0 </td> <td> 25.0 </td></tr><tr> <td>  70 </td> <td>  25.0 </td> <td> 20.0 </td></tr><tr> <td>  60 </td> <td>  15.0 </td> <td> 15.0 </td></tr><tr> <td>  50 </td> <td>   8.0 </td> <td> 10.0 </td></tr><tr> <td>  40 </td> <td>   4.0 </td> <td>  6.0 </td></tr><tr> <td>  30 </td> <td>   3.0 </td> <td>  4.0 </td></tr><tr> <td>  20 </td> <td>   1.0 </td> <td>  2.0 </td></tr></tbody></table>
 
