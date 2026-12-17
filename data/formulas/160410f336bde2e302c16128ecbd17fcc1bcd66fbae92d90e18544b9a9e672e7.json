@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_t = \\frac{Z_t}{\\sqrt{1+(X/R)^2}} = \\frac{0.0040432}{\\sqrt{1+(10.47)^2}} = 0.00038442"
+}
