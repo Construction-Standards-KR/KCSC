@@ -2958,9 +2958,9 @@ $$
 M_{n\ell} = S_e F_n \le S_{et} F_y \tag{4.4-33}
 $$
 
-여기서, <img src="../../assets/bad956cb36830593134f461f3faf99f38ba752e94d7fff6203604675b64c34af.gif" alt="KCSC image"> : 4.4.3.1(1)에서 4.4.3.1(3)에 의한 압축연단의 응력이 <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image">일 때 산정한 유효단면계수
+여기서, <img src="../../assets/bad956cb36830593134f461f3faf99f38ba752e94d7fff6203604675b64c34af.gif" alt="KCSC image"> : 4.4.3.1(1)에서 4.4.3.1(3)에 의한 압축연단의 응력이 $`F_n`$일 때 산정한 유효단면계수
 
-<img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image"> : 4.4.2에 정의된 전체 휨응력
+$`F_n`$ : 4.4.2에 정의된 전체 휨응력
 
 <img src="../../assets/765d2b3a456cb14b021ed16b73aa6bf811c342eb37bd22edae52676511974855.gif" alt="KCSC image"> : 인장연단의 응력이 $`F_y`$일 때 산정한 유효단면계수
 
@@ -3930,7 +3930,7 @@ $`\phi_c`$  = 0.85
 
 ② 국부좌굴
 
-국부좌굴에 대한 공칭압축강도 <img src="../../assets/1ece130c7a9324d040ad6d4b6e6218857d4a6c41c43cadec97bb96cfd6261890.gif" alt="KCSC image">은 4.3.3에 따라 산정한다. 단, <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image"> 또는 <img src="../../assets/7ebde83e40857df7a358199ba0437e08c2d28bb0227ea3a178552b523904f1c2.gif" alt="KCSC image">는 데크 또는 외장판에 의한 횡방향 강성, 회전 강성 및 합성 강성을 고려하여 산정한다.
+국부좌굴에 대한 공칭압축강도 <img src="../../assets/1ece130c7a9324d040ad6d4b6e6218857d4a6c41c43cadec97bb96cfd6261890.gif" alt="KCSC image">은 4.3.3에 따라 산정한다. 단, $`F_n`$ 또는 <img src="../../assets/7ebde83e40857df7a358199ba0437e08c2d28bb0227ea3a178552b523904f1c2.gif" alt="KCSC image">는 데크 또는 외장판에 의한 횡방향 강성, 회전 강성 및 합성 강성을 고려하여 산정한다.
 
 ③ 단면형상변형좌굴
 
@@ -3950,7 +3950,7 @@ $`\phi_c`$  = 0.90
 
 ② 국부좌굴
 
-국부좌굴에 대한 공칭휨강도 $`M_{ni}`$은 4.4.3에 따라 산정한다. 단, <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image"> 또는 <img src="../../assets/795f8ca3ec995239cc1fbd147ffb011feffb6192035aecf92b4d3cc28db2ff6a.gif" alt="KCSC image">는 데크 또는 외장판에 의한 횡방향 강성, 회전 강성 및 합성 강성을 고려하여 산정한다.
+국부좌굴에 대한 공칭휨강도 $`M_{ni}`$은 4.4.3에 따라 산정한다. 단, $`F_n`$ 또는 <img src="../../assets/795f8ca3ec995239cc1fbd147ffb011feffb6192035aecf92b4d3cc28db2ff6a.gif" alt="KCSC image">는 데크 또는 외장판에 의한 횡방향 강성, 회전 강성 및 합성 강성을 고려하여 산정한다.
 
 ③ 단면형상변형좌굴
 
@@ -5950,13 +5950,13 @@ $`\lambda`$는 세장비, <img src="../../assets/d7717e0a263669154fec0807501a40c
 
 휨부재에서:
 
-① 전체, 단면형상변형과 국부좌굴을 고려할 때 $`f`$는 4.4에 따라 산정한 <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image">과 같다.
+① 전체, 단면형상변형과 국부좌굴을 고려할 때 $`f`$는 4.4에 따라 산정한 $`F_n`$과 같다.
 
 ② 비탄성 여유를 고려할 때 $`f`$는 압축요소의 응력이다.
 
 ③ 4.4.2.4(1)을 이용한다면, $`f`$는 유효단면을 기준으로 산정된 공칭휨강도 $`M_n`$에서 고려하는 요소의 응력이다.
 
-압축재에서, $`f`$는 4.3에 따라 정의된 <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image">과 같다.
+압축재에서, $`f`$는 4.3에 따라 정의된 $`F_n`$과 같다.
 
 $$
 F_{cr} = k \frac{\pi^2 E}{12 (1 - \mu^2)} \left(\frac{t}{w}\right)^2 \tag{4.12-4}

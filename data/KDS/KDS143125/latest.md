@@ -166,7 +166,7 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 ###### 4.1.2.1.2 부분용입 그루브용접
 
-(1) 토목구조물의 경우, 부분용입 그루브용접의 유효목두께는 <img src="../../assets/3bec172b99aa172c1e4d86fe4daf61b4e90a0ea901bed4294f7e689db415c165.gif" alt="KCSC image"> (mm) 이상으로 한다. 여기서, $`t_{\ddagger}`$는 연결부(접합부)의 두꺼운 쪽 판의 두께이다.  단, 부분용입 그루브용접의 유효목두께는 얇은 쪽 판의 두께 이하이어야 한다.
+(1) 토목구조물의 경우, 부분용입 그루브용접의 유효목두께는 $`\sqrt{2t}`$ (mm) 이상으로 한다. 여기서, $`t_{\ddagger}`$는 연결부(접합부)의 두꺼운 쪽 판의 두께이다.  단, 부분용입 그루브용접의 유효목두께는 얇은 쪽 판의 두께 이하이어야 한다.
 
 (2) 건축구조물의 경우, 부분용입 그루브용접의 최소유효목두께는 계산에 의한 응력전달에 필요한 값 이상, 또한 표 4.1-3의 값 이상으로 한다. 다만, 표에서 $`t_{\ddagger}`$는 접합되는 얇은쪽 판두께이다.
 
@@ -204,9 +204,9 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 (2) 겹침이음의 필릿용접 최대치수 s는 연단이 용접되는 판의 두께  $`t_{\ddagger}`$에 대해서,
 
-①  <img src="../../assets/09a78ee2c7c4de7c809970900dc99e5a00d87579eec95717e6b9f81fea9cd321.gif" alt="KCSC image">일 때, <img src="../../assets/e035b8c9d4a4cdf36c9536606ac4231fab8a3d2941f31ded5a8881c01bde5eeb.gif" alt="KCSC image">
+①  $`t < 6\mathrm{mm}`$일 때, $`s = t`$
 
-②  <img src="../../assets/216b4310617bf5ecb4a3075b8c7a866315505e246f9cf5f5fb4e5ec0664f0164.gif" alt="KCSC image">일 때, <img src="../../assets/c74a60cce02c667a51a05a5e3d7b6ef766a0e88c660bed418e22236101a4417a.gif" alt="KCSC image">
+②  $`t \geqq 6\text{mm}`$일 때, $`s = t - 2\text{mm}`$
 
 (3) 강도를 기반으로 하여 설계되는 필릿용접의 최소길이는 공칭용접치수의 4배 이상으로 하여야 한다. 또는 유효용접치수는 그 유효길이의 1/4 이하로 하여야 한다.
 
@@ -268,7 +268,7 @@ $$
 \phi R_n = \phi F_{nw} A_w \tag{4.1-2}
 $$
 
-단, $`\phi`$와 <img src="../../assets/77555a922742b696c0db8cde108602dc8ca65abce9abe510d7cd2aa63a8b8f6a.gif" alt="KCSC image">의 값은 표 4.1-7에 따른다.
+단, $`\phi`$와 $`F_{nw}`$의 값은 표 4.1-7에 따른다.
 
 ②  필릿용접의 단위길이 당 소요강도, $`P_u`$는 용접의 단위길이 당 작용하는 모든 방향의 힘들의 합력의 크기이다. 여기서 합력의 크기는 임의의 방향으로 작용하는 힘들의 벡터 합으로 구할 수 있으며, 작용하는 힘을 용접의 유효면에서 서로 직각인 3방향으로 구분한 경우에는 다음 식과 같이 계산할 수 있다.
 
@@ -276,11 +276,11 @@ $$
 P_u = \sqrt{P_{\perp}^2 + V_{\perp}^2 + V_{\parallel}^2} \tag{4.1-3}
 $$
 
-여기서, <img src="../../assets/90cf8fb883021fba2a619150a4384efa2b1861e1081620f0d8ed90814eead6b3.gif" alt="KCSC image"> : 필릿용접의 유효면에 작용하는 수직력
+여기서, $`P_{\perp}`$ : 필릿용접의 유효면에 작용하는 수직력
 
-<img src="../../assets/06f1d756f114cd33ae9cf1ac9f6bd821c5b61d340fa6375db51ea60490bf5857.gif" alt="KCSC image"> : 필릿용접의 유효면에서 용접축에 직각방향으로 작용하는 전단력
+$`V_{\perp}`$ : 필릿용접의 유효면에서 용접축에 직각방향으로 작용하는 전단력
 
-<img src="../../assets/d0d260980eaac902f820c1701c176f860a868c02c772a71b1c6c3f2708ae23b5.gif" alt="KCSC image"> : 필릿용접의 유효면에서 용접축에 평행으로 작용하는 전단력
+$`V_{\parallel}`$ : 필릿용접의 유효면에서 용접축에 평행으로 작용하는 전단력
 
 (2) 건축구조물의 용접부의 설계강도 $`\phi R_n`$은 모재의 인장파단, 전단파단 한계상태에 의한 강도와 용접재의 파단한계상태 강도 중 작은 값으로 하고 다음 식으로 산정한다.
 
@@ -290,9 +290,9 @@ $$
 R_n = F_{nBM} A_{BM} \tag{4.1-4}
 $$
 
-여기서,  <img src="../../assets/b65aaa732d51934eff98878afaee598fea2b8fdcf8415564db622a9741600096.gif" alt="KCSC image">：모재의 공칭강도, MPa
+여기서,  $`F_{nBM}`$：모재의 공칭강도, MPa
 
-<img src="../../assets/a1faabc5992290a6368ae6d01c9ab16bbe5ebd9c79e63c7f76de965be4659952.gif" alt="KCSC image">：모재의 단면적, mm2
+$`A_{BM}`$：모재의 단면적, mm2
 
 ② 용접재 강도
 
@@ -302,9 +302,9 @@ $$
 
 여기서, $`F_{n\omega}`$：용접재의 공칭강도, MPa
 
-<img src="../../assets/ded5828d533a140bde736864a330082417343e9dc9a049a2b33bfeefa0ad7fa5.gif" alt="KCSC image">：용접재의 유효면적, mm2
+$`A_{we}`$：용접재의 유효면적, mm2
 
-<img src="../../assets/ded6a3451e0af3f5630acf522113d47c7fb39c7d8f3c9eebbc19e3550455749c.gif" alt="KCSC image"> 값은 표 4.1-8에 따른다.
+$`\phi, F_{nBM}, F_{nw}`$ 값은 표 4.1-8에 따른다.
 
 <table><caption>표 4.1-7 용접부 응력의 공칭강도 (MPa)  </caption><tbody><tr> <td> 용접구분 </td> <td> 응력구분 </td> <td> 공칭강도 (<code>F_u</code>) </td> <td> 저항계수 (<code>\dot{\phi}</code>) </td></tr><tr> <td rowspan="4"> 완전용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 직각인 압축 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td rowspan="6"> 부분용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.8 </td></tr><tr> <td> 4.1.1.5(1)에 따른 기둥의 선단밀착접합부 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 4.1.1.5(2)에 따른 기둥 외의 선단밀착접합부 압축 </td> <td> <code>0.\dot{6} F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td> 선단밀착접합부 외의 압축 </td> <td> <code>0.58 F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 필릿용접 </td> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 플러그, 슬롯용접 </td> <td> 접합면에 평행한 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td colspan="4"> 주 1) 용접부 모재의 인장강도이며, 언더매칭용접의 경우에는 용접재의 인장강도를 적용한다. 주 2) 인장강도 600MPa의 강종(HSB460)은 <code>0.56 F_u</code>, 800MPa의 강종(HSA650, HSB690)은 <code>0.45 F_u</code>을 적용하며, 인장강도가 이들 사이인 강종의 경우에는 보간법을 적용한다.  </td></tr></tbody></table>
 
@@ -354,7 +354,7 @@ $$
 R_n = F_n A_b \tag{4.1-6}
 $$
 
-여기서, <img src="../../assets/5f36eab482cee6e3d8c147514337212c159fba58435de3076fb2735ab6fc1af7.gif" alt="KCSC image"> : 표 4.1-9에 따른 공칭인장강도 $`F_{np}`$, 또는 공칭전단강도 $`F_{nu}`$ (MPa)
+여기서, $`F_n`$ : 표 4.1-9에 따른 공칭인장강도 $`F_{np}`$, 또는 공칭전단강도 $`F_{nu}`$ (MPa)
 
 $`A_c`$ : 볼트, 또는 나사 강봉의 나사가 없는 부분의 공칭단면적 (mm2)
 
@@ -370,7 +370,7 @@ $$
 R_n = F_{nt}' A_b \tag{4.1-7}
 $$
 
-여기서, <img src="../../assets/a7b1bcd851fb6f345a4b359ff9f22350adb1dc271104072e1e20a50bc7d99e9b.gif" alt="KCSC image">: 전단응력의 효과를 고려한 공칭 인장강도 (MPa)
+여기서, $`F_{n\perp}'`$: 전단응력의 효과를 고려한 공칭 인장강도 (MPa)
 
 $$
 F_{nt}' = 1.3 F_{nt} - \frac{F_{nt}}{\phi F_{nv}} f_v \le F_{nt} \tag{4.1-8}

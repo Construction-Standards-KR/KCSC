@@ -3062,7 +3062,7 @@ $$
 
 <img src="../../assets/a9ed1079495cc327b5b12ecd476c8ab59df00a258e88808bfb7def81ded7cffe.gif" alt="KCSC image"> : 비틈모멘트
 
-<img src="../../assets/749f110ba215c15634831f8e04203ac70aaf00e7b1e7d68e69166cd15a336775.gif" alt="KCSC image"> : 극관성모멘트
+$`I_s`$ : 극관성모멘트
 
 허용비틈전단응력 <img src="../../assets/2bd0f3891f0fa5593e8f4b7ca568f2ee19443fa8af0aab8b7d17f93ff0c47495.gif" alt="KCSC image">는 다음과 같다.
 
