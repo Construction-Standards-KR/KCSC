@@ -478,9 +478,9 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (1) 점성토의 비배수 전단강도($`S_u`$)
 
-(2) 점성토의 배수 전단강도(내부마찰각(<img src="../../assets/866a1a4f48a1327f64fde2816f7fb67d3d68013e27d0c233d922b28ace52c23a.gif" alt="KCSC image">), 점착력(<img src="../../assets/227b98886e21efc0fb533eccdf664a893fe749e3a1748135a7379b057b145000.gif" alt="KCSC image">))
+(2) 점성토의 배수 전단강도(내부마찰각($`\Phi'`$), 점착력($`c'`$))
 
-(3) 사질토의 배수 전단강도(내부마찰각(<img src="../../assets/866a1a4f48a1327f64fde2816f7fb67d3d68013e27d0c233d922b28ace52c23a.gif" alt="KCSC image">))
+(3) 사질토의 배수 전단강도(내부마찰각($`\Phi'`$))
 
 ##### 4.2.6.3 흙의 변형
 
@@ -490,7 +490,7 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (2)점성토의 압밀정수(압축지수($`C_c`$), 재압축지수($`C_r`$), 2차압축지수($`C_a`$), 압밀계수($`C_v`$) 및 선행압밀응력($`\sigma'_p`$))
 
-(3) 내진설계를 위한 지반의 압축파속도(<img src="../../assets/7d2c61c741dc2ab438ea02e25eb8feb3e8ec26ea30f8775bd0f4d44109eab3ca.gif" alt="KCSC image">), 전단파 속도($`V_s`$)
+(3) 내진설계를 위한 지반의 압축파속도($`V_{p}`$), 전단파 속도($`V_s`$)
 
 ##### 4.2.6.4 암반의 강도
 

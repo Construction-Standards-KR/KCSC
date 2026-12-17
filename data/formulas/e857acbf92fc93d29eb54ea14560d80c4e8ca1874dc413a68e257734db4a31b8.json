@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_{u}=\\frac{1}{\\ln(30/z_{0})}\\cdot\\left(\\frac{30}{z}\\right)^{\\alpha},\\quad z_{b}<z<100\\\\ =\\frac{1}{\\ln(30/z_{0})}\\cdot\\left(\\frac{30}{z_{b}}\\right)^{\\alpha},\\quad z\\le z_{b}"
+}
