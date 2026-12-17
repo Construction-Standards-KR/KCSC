@@ -4143,13 +4143,13 @@ $$
 
 여기서, $`t_{0,min}`$ = 부착에 대한 요구사항을 만족하는 최소피복두께(mm)
 
-<img src="../../assets/0a7dabcc15c04258ba31f2ee60226beec2c946836b1893f60345404d9123df2f.gif" alt="KCSC image">= 환경조건에 대한 요구사항을 만족하는 최소피복두께(mm)
+$`t_{0\mathrm{min}.dw}`$= 환경조건에 대한 요구사항을 만족하는 최소피복두께(mm)
 
-<img src="../../assets/52621cd2952f8d0f4287b706fd616964d8fb6f1ef98148ab5297a2c89678879c.gif" alt="KCSC image">= 고부식성 노출환경에서 이 절 (5)항의 규정에 의한 피복두께 증가값(mm)
+$`\Delta t_{c.dur,\gamma}`$= 고부식성 노출환경에서 이 절 (5)항의 규정에 의한 피복두께 증가값(mm)
 
-<img src="../../assets/6a8dc1b61230c278a95ceb67d477d3686f593de7f41e5b35416172519b0d459b.gif" alt="KCSC image">= 스테인리스 철근을 사용할 때 이 절 (7)항에 의한 피복두께 감소값(mm)
+$`\Delta t_{c.dur.st}`$= 스테인리스 철근을 사용할 때 이 절 (7)항에 의한 피복두께 감소값(mm)
 
-<img src="../../assets/28be99ad3a98881b75a7922ee58f43d38a8c6a5765327587d88b5fd1cbaee548.gif" alt="KCSC image">= 코팅과 같은 추가 보호 조치를 취한 경우 이 절 (8)항에 의한 피복두께 감소값(mm)
+$`\Delta t_{c.dur,add}`$= 코팅과 같은 추가 보호 조치를 취한 경우 이 절 (8)항에 의한 피복두께 감소값(mm)
 
 (3) 부착력을 안전하게 전달하고 충분한 다짐을 위하여 최소피복두께는 표 4.4-3에 주어진 $`t_{c,\mathrm{min},b}`$값보다 더 큰 값을 사용하여야 한다.
 
@@ -4428,13 +4428,13 @@ D19이상의 철근</td>
 
 위의 조건을 만족하지 않는 경우에 콘크리트의 손상을 막기 위한 최소 내면 지름은 식 (4.5-1)과 같다.
 
-<img src="../../assets/3bbcb9aff078abd096cbb2f8153c178fddde7bb9143fac79c266acbb827315e1.gif" alt="KCSC image">≥<img src="../../assets/29fe441c03cd39824cb24818f48f38b53cef67925509148a04042242705944a7.gif" alt="KCSC image">                (4.5-1)
+$`\phi_m`$≥$`T_{bt}((1/a_b)+1/(2d_b))/f_{cd}`$                (4.5-1)
 
-여기서, <img src="../../assets/1c6c44d705d99e7c6d47b3e6583f3e4cd8fd5267a4559be5c23ccc0b8dade1a5.gif" alt="KCSC image">= 철근 또는 서로 접촉된 철근망의 굽힘 시작점 위치에서의 극한하중에 의한 인장력
+여기서, $`T_{bt}`$= 철근 또는 서로 접촉된 철근망의 굽힘 시작점 위치에서의 극한하중에 의한 인장력
 
-<img src="../../assets/3bbcb9aff078abd096cbb2f8153c178fddde7bb9143fac79c266acbb827315e1.gif" alt="KCSC image">= 구부림 지름
+$`\phi_m`$= 구부림 지름
 
-<img src="../../assets/bdf76d6f0133aee8e108d74a1f7c3cf0d26d6d1c6d89e727de579d8e2a9bc124.gif" alt="KCSC image"> = 굽힘 면에 수직인 철근(접촉된 철근망)의 중심사이 거리의 1/2, 부재 표면에 인접한 철근 또는 철근망의 경우 <img src="../../assets/bdf76d6f0133aee8e108d74a1f7c3cf0d26d6d1c6d89e727de579d8e2a9bc124.gif" alt="KCSC image">는 피복두께에 $`d`$/2를 더하여야 한다.
+$`a_b`$ = 굽힘 면에 수직인 철근(접촉된 철근망)의 중심사이 거리의 1/2, 부재 표면에 인접한 철근 또는 철근망의 경우 $`a_b`$는 피복두께에 $`d`$/2를 더하여야 한다.
 
 이 식에서 $`f_{cd}`$는 $`f_{ck}`$≤55MPa의 설계압축강도 보다 클 수 없다.
 
@@ -4564,23 +4564,23 @@ $$
 f_{bd} = \phi_c 2\cdot 25 \eta_1 \eta_2 f_{ctk} \tag{4.5-2}
 $$
 
-여기서, $`f_{ck}`$= 콘크리트 기준인장강도 <img src="../../assets/a6b9d15a3692c7a5b9824b84427700dabc1054a8bcfc0ff582c53ade74fecd42.gif" alt="KCSC image">
+여기서, $`f_{ck}`$= 콘크리트 기준인장강도 $`f_{ctk}=0.21f_{cm}^{2/3}`$
 
 $`\phi_c`$ = 콘크리트의 재료계수(표 1.4-1)
 
-고강도 콘크리트의 경우 취성이 커지기 때문에 평균부착강도가 $`f_{ck}`$=50MPa일 때의 값 이상으로 커진다는 것이 입증되지 않으면 $`f_{ctk}`$값은 $`f_{ck}`$=50MPa일 때의 값(<img src="../../assets/0e9b2c34bb2734f894e7125c98544351202f76ad325027f15c6411e4ad8a306b.gif" alt="KCSC image">3.07MPa)로 제한되어야 한다.
+고강도 콘크리트의 경우 취성이 커지기 때문에 평균부착강도가 $`f_{ck}`$=50MPa일 때의 값 이상으로 커진다는 것이 입증되지 않으면 $`f_{ctk}`$값은 $`f_{ck}`$=50MPa일 때의 값($`f_{ctk}=`$3.07MPa)로 제한되어야 한다.
 
-<img src="../../assets/0138f6897e0bf6de05399f88d98085bd5a7cf7f84b9cbf4feeb7b56bf97f9c5e.gif" alt="KCSC image"> = 부착조건과 콘크리트 타설 시의 철근의 위치에 관계되는 계수,
+$`\eta_1`$ = 부착조건과 콘크리트 타설 시의 철근의 위치에 관계되는 계수,
 
-<img src="../../assets/0138f6897e0bf6de05399f88d98085bd5a7cf7f84b9cbf4feeb7b56bf97f9c5e.gif" alt="KCSC image"> = 1.0 : 양호한 조건의 경우
+$`\eta_1`$ = 1.0 : 양호한 조건의 경우
 
-<img src="../../assets/0138f6897e0bf6de05399f88d98085bd5a7cf7f84b9cbf4feeb7b56bf97f9c5e.gif" alt="KCSC image"> = 0.7 : 그 외의 경우와 양호한 부착조건이 아닌 슬립폼으로 만들어진 구조 부재 내의 철근의 경우
+$`\eta_1`$ = 0.7 : 그 외의 경우와 양호한 부착조건이 아닌 슬립폼으로 만들어진 구조 부재 내의 철근의 경우
 
-<img src="../../assets/bab2be6026dd0153df3ce93d750c22710f792944f067cbb807f6d90b4f181230.gif" alt="KCSC image"> = 철근의 지름에 관계되는 계수
+$`\eta_2`$ = 철근의 지름에 관계되는 계수
 
-<img src="../../assets/bab2be6026dd0153df3ce93d750c22710f792944f067cbb807f6d90b4f181230.gif" alt="KCSC image"> = 1.0, $`d_b`$＜32mm
+$`\eta_2`$ = 1.0, $`d_b`$＜32mm
 
-<img src="../../assets/bab2be6026dd0153df3ce93d750c22710f792944f067cbb807f6d90b4f181230.gif" alt="KCSC image"> = (132-$`d_b`$)/100, $`d_b`$＞32mm의 경우
+$`\eta_2`$ = (132-$`d_b`$)/100, $`d_b`$＞32mm의 경우
 
 <img src="../../assets/5d7a9af8bc5f2d794609f1888660a2de27cd6e966645c9ff4adacc18a93b815f.gif" alt="KCSC image">
 
@@ -4592,7 +4592,7 @@ c)와 d) 빗금치지 않은 영역-양호한 부착조건 빗금 친 영역-불
 
 ##### 4.5.4.4 기본정착길이
 
-(1) 기본정착길이($`l_b`$)는 균일한 부착응력 <img src="../../assets/f9fe3d362770ef746fc2394c10f673ac12e6429eb0921ead0a3dbf3aba85b83c.gif" alt="KCSC image">을 가정하여 철근의 힘 <img src="../../assets/7ef5b35bd2c4524e8976c97bd3173a6e65834d5a4af9d97fb535b0041ecf31c0.gif" alt="KCSC image">를 정착하는데 필요한 직선구간 길이이다. 기본정착길이의 산정에는 철근의 종류와 철근의 부착특성을 고려하여야 한다.
+(1) 기본정착길이($`l_b`$)는 균일한 부착응력 $`f_{bd}`$을 가정하여 철근의 힘 $`A_s f_{yd}`$를 정착하는데 필요한 직선구간 길이이다. 기본정착길이의 산정에는 철근의 종류와 철근의 부착특성을 고려하여야 한다.
 
 (2) 절곡 철근의 정착길이는 철근의 중심선을 따라 잰 값으로 한다.
 
@@ -4602,11 +4602,11 @@ $$
 l_b = (d_b / 4)(\sigma_{sd} / f_{bd}) \tag{4.5-3}
 $$
 
-여기서, <img src="../../assets/5f25b873c44510bb698c85698abf7ba6eb2e75365b1863e15bbadef320a1d87e.gif" alt="KCSC image">：철근의 설계 응력
+여기서, $`\sigma_{sd}`$：철근의 설계 응력
 
-<img src="../../assets/f9fe3d362770ef746fc2394c10f673ac12e6429eb0921ead0a3dbf3aba85b83c.gif" alt="KCSC image">는 4.5.4.3에서 계산한 값이다.
+$`f_{bd}`$는 4.5.4.3에서 계산한 값이다.
 
-(4) 와이어나 철근의 다발(pairs of wires/bars)이 용접된 섬유구조(welded fabric)인 경우에는 식 (4.5-3)의 지름 $`d_b`$는 등가의 지름 <img src="../../assets/475ccad6b3a1401ab86c32a516f4ae56f6f235a7d15d86d3a08ed6f178a69943.gif" alt="KCSC image">로 바꾸어 계산한다.
+(4) 와이어나 철근의 다발(pairs of wires/bars)이 용접된 섬유구조(welded fabric)인 경우에는 식 (4.5-3)의 지름 $`d_b`$는 등가의 지름 $`d_{b,n} = d_b \sqrt{2}`$로 바꾸어 계산한다.
 
 ##### 4.5.4.5 설계정착길이
 
@@ -4616,11 +4616,11 @@ $$
 l_{bd} = \alpha_1 \alpha_2 \alpha_3 \alpha_4 \alpha_5 \alpha_6 l_b \ge l_{b,min} \tag{4.5-4}
 $$
 
-여기서 <img src="../../assets/b8a35f6e846190186f04fb5138b893d36e26f8acb373ef8c99ade3d43dcadee4.gif" alt="KCSC image">는 표 4.5-4의 계수이다.
+여기서 $`\alpha_1 \alpha_2 \alpha_3 \alpha_4 \alpha_5`$는 표 4.5-4의 계수이다.
 
 $`\alpha_1`$ : 적절한 피복두께를 가진 철근의 형상효과(그림 4.5-1 참조)
 
-<img src="../../assets/37661b3630a1af3e1bb10da0ce6c0734d4d14e59737db8ee3c32f0da03862cd6.gif" alt="KCSC image"> : 콘크리트 피복두께의 효과(그림 4.5-3 참조)
+$`\alpha_2`$ : 콘크리트 피복두께의 효과(그림 4.5-3 참조)
 
 <table>
 <caption>
@@ -4650,23 +4650,23 @@ c) 루프 철근</td>
 </tbody>
 </table>
 
-<img src="../../assets/d2afcac7b002e63d07c1f9cbe508d2c5ce095e4432b7d6e08f44f4973940ed3a.gif" alt="KCSC image"> : 횡철근에 의한 구속 효과
+$`\alpha_3`$ : 횡철근에 의한 구속 효과
 
-<img src="../../assets/6c2f3ca48b0d482c877b5d7866d79bad30a05cbfc277000449b3cff169bc7b4a.gif" alt="KCSC image"> : 설계정착길이 <img src="../../assets/e699028eda02a22ad728c87f73c4068b10d47d9fd502c7ad716e3763ab385a09.gif" alt="KCSC image">내에 하나 또는 하나 이상의 용접된 횡철근의 영향, 여기서 <img src="../../assets/f8b3c766c3db0dd271d1a5d898bbd370b769eaaa6e8c5e027c36d6af7d0086d1.gif" alt="KCSC image">는 횡철근의 지름으로 <img src="../../assets/18f3bab8c3eb3a6c971724391c60f93afc12cafeb20ddfe3b87c99fadc2dcd8a.gif" alt="KCSC image">이어야 한다.
+$`\alpha_4`$ : 설계정착길이 $`l_{bd}`$내에 하나 또는 하나 이상의 용접된 횡철근의 영향, 여기서 $`d_{b,t}`$는 횡철근의 지름으로 $`d_{b,t} > 0 \cdot 6 d_b`$이어야 한다.
 
-<img src="../../assets/b0d4b10867ed230bd7c2be7c2c205e609b32af505f05efac883adf77bc5a9ddb.gif" alt="KCSC image"> : 설계정착길이를 따라 발생하는 쪼갬 면(plane of splitting)을 가로지르는 압력에 대한 효과 (<img src="../../assets/1d4f518a17c77df43490f411015c64e3a4621b572f0919b5674dc35c4f3536a1.gif" alt="KCSC image">)의 곱 ≥ 0.7
+$`\alpha_5`$ : 설계정착길이를 따라 발생하는 쪼갬 면(plane of splitting)을 가로지르는 압력에 대한 효과 ($`\alpha_2 \alpha_3 \alpha_5`$)의 곱 ≥ 0.7
 
-<img src="../../assets/26f338987cd5889bb84ecea11e4577aca2fb9f768d7b29a5ad280bdd5648ad9b.gif" alt="KCSC image"> : 표준갈고리의 전 정착길이에 배근된 띠철근이나 스터럽에 의한 구속 효과
+$`\alpha_6`$ : 표준갈고리의 전 정착길이에 배근된 띠철근이나 스터럽에 의한 구속 효과
 
 여기서 표준갈고리란 그림 4.5-3의 조건을 만족하는 갈고리를 뜻한다.
 
 $`l_b`$ : 식 (4.5-3)과 같다.
 
-<img src="../../assets/4cf7f3b8289f0779649be100f10db25816cdc104d0544e1bffb0d6b8a736444a.gif" alt="KCSC image"> : 다른 제한 조건이 더 이상 적용되지 않는 경우, 최소 정착길이
+$`l_{b,\mathrm{min}}`$ : 다른 제한 조건이 더 이상 적용되지 않는 경우, 최소 정착길이
 
-∙ 인장측에서의 정착길이 : <img src="../../assets/7bf228350a98c57ec528385826f6a563ad2b22ce603be16bebedaadbcd836780.gif" alt="KCSC image">
+∙ 인장측에서의 정착길이 : $`l_{b,\mathrm{min}} > \max(0-3l_b ; 15d_b ; 100 \mathrm{mm})`$
 
-∙ 압축측에서의 정착길이 : <img src="../../assets/4e739e251dacfeb5ebaa713d53c9c6115f16cf2ffb1cf209f6de41b0763cb2a9.gif" alt="KCSC image">
+∙ 압축측에서의 정착길이 : $`l_{b,\mathrm{min}} > \max(0-6l_b ; 15d_b ; 100 \mathrm{mm})`$
 
 <table>
 <caption>
@@ -4813,17 +4813,17 @@ $$
 \lambda = (\sum A_{st} - \sum A_{st,min}) / A_s \tag{4.5-5}
 $$
 
-<img src="../../assets/61b66cf715f22b74dd7e16e5c52d8233cf2744b17ce112a1cb20aff870ba379a.gif" alt="KCSC image">  : 설계정착길이 <img src="../../assets/e699028eda02a22ad728c87f73c4068b10d47d9fd502c7ad716e3763ab385a09.gif" alt="KCSC image">내의 횡철근의 단면적
+$`\sum A_{s+}`$  : 설계정착길이 $`l_{bd}`$내의 횡철근의 단면적
 
-<img src="../../assets/10184c5c4d5fc838f4374b2932b1f1919319ca819e65780dc51d654a02758c90.gif" alt="KCSC image">: 최소 횡철근의 단면적. (<img src="../../assets/120be0c30b691caeba1e487411b11d69501245cb1521a90e5755ba85c020d9c4.gif" alt="KCSC image">(보) , 0(슬래브))
+$`\sum A_{s+,\mathrm{min}}`$: 최소 횡철근의 단면적. ($`=0.25A_s`$(보) , 0(슬래브))
 
 $`A_s`$     : 최대지름을 가진 정착철근 한 개의 단면적
 
 $`K'`$     : 그림 4.5-4에 나타난 크기
 
-$`\breve{y}`$      : <img src="../../assets/b92a6d111730b1cde18a00adcb0e32a9b35e05e78e06d0bf11577e9eb7c28f84.gif" alt="KCSC image"> 내의 극한상태에서의 횡방향 압력(MPa)
+$`\breve{y}`$      : $`l_{bd}`$ 내의 극한상태에서의 횡방향 압력(MPa)
 
-\* 4.5.4.7에 따르면 직접 지지부(direct support)의 경우, <img src="../../assets/e699028eda02a22ad728c87f73c4068b10d47d9fd502c7ad716e3763ab385a09.gif" alt="KCSC image">는 <img src="../../assets/4cf7f3b8289f0779649be100f10db25816cdc104d0544e1bffb0d6b8a736444a.gif" alt="KCSC image">보다 작아야 하고 지지부내에는 하나 이상의 횡방향 용접와이어를 배치해야 한다. 또한, 받침부 면으로부터 15mm 이상이어야 한다.
+\* 4.5.4.7에 따르면 직접 지지부(direct support)의 경우, $`l_{bd}`$는 $`l_{b,\mathrm{min}}`$보다 작아야 하고 지지부내에는 하나 이상의 횡방향 용접와이어를 배치해야 한다. 또한, 받침부 면으로부터 15mm 이상이어야 한다.
 
 <img src="../../assets/4a326b99d1a4961d531305c3664898a80a6fb4a12771a1de874e4fb64ec4c2d8.gif" alt="KCSC image">
 
@@ -4889,7 +4889,7 @@ $$
 F_{btd} = l_{td} d_{b,t} \sigma_{td} \le F_{wd} \tag{4.5-6}
 $$
 
-여기서, <img src="../../assets/a023103ea488a3e3888d8f55c5961c0b405d95048497c7c61a2c1aa2fbbd4da1.gif" alt="KCSC image"> = 용접의 설계전단강도(항복력 <img src="../../assets/e71999a85cc357c9684bc6c6b79bbe36c43ca933674c7ba77dc54235acd0b995.gif" alt="KCSC image">에 계수를 곱하여 정한다. 예를 들어 <img src="../../assets/2662470c3d713c8f07d02df8e5388f5e268b34b963e54785537dd3755c56c8d3.gif" alt="KCSC image">, $`A_s`$는 정착철근의 단면적, <img src="../../assets/6bde0394f2538ff300bd36d27786929267df4f7d6f72de721b19f915ebc65507.gif" alt="KCSC image">는 설계 항복강도)
+여기서, $`F_{wd}`$ = 용접의 설계전단강도(항복력 $`A_s f_y`$에 계수를 곱하여 정한다. 예를 들어 <img src="../../assets/2662470c3d713c8f07d02df8e5388f5e268b34b963e54785537dd3755c56c8d3.gif" alt="KCSC image">, $`A_s`$는 정착철근의 단면적, <img src="../../assets/6bde0394f2538ff300bd36d27786929267df4f7d6f72de721b19f915ebc65507.gif" alt="KCSC image">는 설계 항복강도)
 
 <img src="../../assets/b56585c0fce12da5524155fc3ecf862643b20122b732dcd601a299dc233f2c18.gif" alt="KCSC image"> = 횡방향 철근의 설계길이
 
@@ -4915,11 +4915,11 @@ $$
 
 여기서, <img src="../../assets/a1fa1e0ed4b55406db0a800d47919d0103ddf2482a6b836eb7cae09fe73b693b.gif" alt="KCSC image"> = 용접의 설계전단강도(식 (4.5-6) 참조)
 
-<img src="../../assets/f8b3c766c3db0dd271d1a5d898bbd370b769eaaa6e8c5e027c36d6af7d0086d1.gif" alt="KCSC image"> = 횡방향 철근의 지름 <img src="../../assets/f5600adc3f882fc7646133c3c60b032e13b8219b855e71a3394cf25cac13a367.gif" alt="KCSC image">
+$`d_{b,t}`$ = 횡방향 철근의 지름 <img src="../../assets/f5600adc3f882fc7646133c3c60b032e13b8219b855e71a3394cf25cac13a367.gif" alt="KCSC image">
 
 $`d_b`$  = 정착철근의 지름 <img src="../../assets/2871db84a3820a61bf230238d472b946b1f939dc1cc5feb53dd9c39fe02ffb41.gif" alt="KCSC image">
 
-<img src="../../assets/f8b3c766c3db0dd271d1a5d898bbd370b769eaaa6e8c5e027c36d6af7d0086d1.gif" alt="KCSC image"> 보다 작은 간격으로 두개의 용접된 철근을 사용하는 경우, 식 (4.5-7)의 정착길이는 1.4배 하여야 한다.
+$`d_{b,t}`$ 보다 작은 간격으로 두개의 용접된 철근을 사용하는 경우, 식 (4.5-7)의 정착길이는 1.4배 하여야 한다.
 
 ##### 4.5.4.8 기계적 장치에 의한 정착
 
@@ -4989,7 +4989,7 @@ $$
 l_{0,min} > \max(0.3 \alpha_6 l_b ; 15 d_b ; 200 \text{ mm}) \tag{4.5-9}
 $$
 
-<img src="../../assets/c6b7cf128c49e402fbf72809d4c93a8bf33a1e8fb6dbbc1c262f794a892d4e9b.gif" alt="KCSC image">의 값들은 표 4.5-4와 같다. 그러나, <img src="../../assets/d2afcac7b002e63d07c1f9cbe508d2c5ce095e4432b7d6e08f44f4973940ed3a.gif" alt="KCSC image">의 계산에 있어서 <img src="../../assets/f6e347ac0019f6509ed5ba5b46b594a572bdfb51f1210d1e95a3ff4c15e65ddd.gif" alt="KCSC image">는 <img src="../../assets/1bf270786927e43df0a4e4523b33b277dfeb3b1e9e9219abe7504aeaf8c2fbfa.gif" alt="KCSC image">로 하여야 한다. $`A_s`$는 겹침이음철근 1개의 면적이다. <img src="../../assets/ca7afee27b7a4935a0a2ba1b88fbbf3674b99048f4a84d77deddf159ec2de192.gif" alt="KCSC image">는 필요 철근 단면적이며, <img src="../../assets/94b05aa27d468cd030f410a902a0038907255a97f3105dbf535f8ae4d8436c33.gif" alt="KCSC image">는 사용한 철근의 단면적이다.
+<img src="../../assets/c6b7cf128c49e402fbf72809d4c93a8bf33a1e8fb6dbbc1c262f794a892d4e9b.gif" alt="KCSC image">의 값들은 표 4.5-4와 같다. 그러나, $`\alpha_3`$의 계산에 있어서 <img src="../../assets/f6e347ac0019f6509ed5ba5b46b594a572bdfb51f1210d1e95a3ff4c15e65ddd.gif" alt="KCSC image">는 <img src="../../assets/1bf270786927e43df0a4e4523b33b277dfeb3b1e9e9219abe7504aeaf8c2fbfa.gif" alt="KCSC image">로 하여야 한다. $`A_s`$는 겹침이음철근 1개의 면적이다. <img src="../../assets/ca7afee27b7a4935a0a2ba1b88fbbf3674b99048f4a84d77deddf159ec2de192.gif" alt="KCSC image">는 필요 철근 단면적이며, <img src="../../assets/94b05aa27d468cd030f410a902a0038907255a97f3105dbf535f8ae4d8436c33.gif" alt="KCSC image">는 사용한 철근의 단면적이다.
 
 <img src="../../assets/cd550ffe62a64b27bb76b0d11ee4721a3c8adc101f88651753187f857ade4aa6.gif" alt="KCSC image">이지만 1.5를 넘어서는 안된다. 여기서, <img src="../../assets/cd7375825ad5a6d2bd4cbd1d182cccec70c83a4f5c811d8005a0e736f366fda5.gif" alt="KCSC image">은 고려하는 겹침길이의 중앙으로부터 0.65 <img src="../../assets/9856c010ae8b16c8d8124441ffa356022e66ff47b42cae51c64fee03610ce6d2.gif" alt="KCSC image">내에 겹침이음된 철근의 비이다.(그림 4.5-11참조) <img src="../../assets/4849b6494f5095ee2e8a43bd6b72571908cc0ba058632fc25be9c5e136d995df.gif" alt="KCSC image">의 값은 표 4.5-5에 주어져 있다.
 
@@ -5194,7 +5194,7 @@ $$
 
 (1) 인장 영역의 다발철근은 단부 지점부와 중간 지점부를 넘어 자를 수 있다. 등가 지름이 32mm미만인 다발은 엇갈리지 않고 지점부 근처에서 자를 수 있다. 지점부 근처에서 정착된 등가 지름이 32mm 이상의 다발철근은 그림 4.5-15에 나타낸 것과 같이 종방향으로 서로 엇갈리게 배치되어야 한다.
 
-(2)개별 철근이 <img src="../../assets/63d8f55d58ebdff6cc065f8b99916c2087561989ffdf844125240206442eaa1b.gif" alt="KCSC image">(여기서 $`l_b`$는 개별철근의 지름에 따른 값이다)보다 큰 엇갈림 거리로 정착되는 경우, <img src="../../assets/e699028eda02a22ad728c87f73c4068b10d47d9fd502c7ad716e3763ab385a09.gif" alt="KCSC image">(그림 4.5-15 참조)를 산정할 때 철근의 지름을 사용할 수 있다. 그 외의 경우에는 다발철근의 지름 <img src="../../assets/54341f0ab91f52eb03dd48a3438b759abed35672f420b319ba50c20ddac61699.gif" alt="KCSC image">을 사용하여야 한다.
+(2)개별 철근이 <img src="../../assets/63d8f55d58ebdff6cc065f8b99916c2087561989ffdf844125240206442eaa1b.gif" alt="KCSC image">(여기서 $`l_b`$는 개별철근의 지름에 따른 값이다)보다 큰 엇갈림 거리로 정착되는 경우, $`l_{bd}`$(그림 4.5-15 참조)를 산정할 때 철근의 지름을 사용할 수 있다. 그 외의 경우에는 다발철근의 지름 <img src="../../assets/54341f0ab91f52eb03dd48a3438b759abed35672f420b319ba50c20ddac61699.gif" alt="KCSC image">을 사용하여야 한다.
 
 <img src="../../assets/1d0e02d952a1a29f91447d61803200056443a1e2e9a4926ec0c6971a2d90ab96.gif" alt="KCSC image">
 
