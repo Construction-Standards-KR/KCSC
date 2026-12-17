@@ -3506,7 +3506,7 @@ $`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
 <table><caption>표 4.5.5-4 단일 모자형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.10 </td> <td> 0.07 </td> <td> 0.03 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.22 </td> <td> 0.02 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr></tbody></table>
 
-⑤ 표 4.5.5-5는 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/ccc2fe97589efeca5bcbda76fe910f827d2f79e7f0ac62ad10e921063acf4664.gif" alt="KCSC image">, 그리고 <img src="../../assets/70dbe7977c9d80cd7fc6e064a1c3e6773026ee4c7aba61c75383105e35ae8860.gif" alt="KCSC image">을 충족하는 다중 웨브 단면 부재에 적용한다.
+⑤ 표 4.5.5-5는 <img src="../../assets/052bd64238a39baf3aacd1c2949a8ff958cb0197c241fb7ac65920febf3d3e25.gif" alt="KCSC image">, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/ccc2fe97589efeca5bcbda76fe910f827d2f79e7f0ac62ad10e921063acf4664.gif" alt="KCSC image">, 그리고 $`45^\circ \le \theta \le 90^\circ`$을 충족하는 다중 웨브 단면 부재에 적용한다.
 
 표 4.5.5-5 다중 웨브 데크 단면의 강도저항계수 및 기타 계수
 
@@ -3732,7 +3732,7 @@ $$
 
 가. 식(4.6-9)은 다음의 제한사항을 충족하는 단면형상에 적용한다.
 
-(가) <img src="../../assets/96986593607a35792f73c68dd1a0bb7f3d10f74fec9516f10e017cbde85949b4.gif" alt="KCSC image">
+(가) $`h/t \le 150`$
 
 (나) <img src="../../assets/9be41b6ad24c079098424dc7b7a525ce80367847e3dd2d56a6f56b24a19ff5d1.gif" alt="KCSC image">
 

@@ -2324,39 +2324,39 @@ $`P_n`$ : 웨브 당 집중하중 또는 반력에 대한 공칭강도, N
 
 $`C_{\ddagger}`$ : 6.9
 
-$`C_1`$ : $`(1.22 - 0.22k)k`$ (<img src="../../assets/b59576666f5e586060d46528f4c2d62fd901ad1e442b3097abfb6aefd5512f08.gif" alt="KCSC image"> 일 때)
+$`C_1`$ : $`(1.22 - 0.22k)k`$ ($`F_y / (91.5 C_v) \le 1.0`$ 일 때)
 
-<img src="../../assets/767a10af508ae158242f178945e5d96d3db410ce5ca3e949c8b30d60e05b38c2.gif" alt="KCSC image"> (<img src="../../assets/cf05a31f9ddd4e1bb3c70068fccf75376f2c25dff9dcd93aefa691980edb6b39.gif" alt="KCSC image"> 일 때 )          (4.5-38)
+$`1.69`$ ($`F_y / (91.5 C_v) > 1.0`$ 일 때 )          (4.5-38)
 
-$`C_2`$ : <img src="../../assets/aeca3fdedf110ad42b23604aeb39616d2e89b1e58c1edd8175a8509fa41a04f8.gif" alt="KCSC image">                 (4.5-39)
+$`C_2`$ : $`(1.06 - \frac{0.06R}{t}) \le 1.0`$                 (4.5-39)
 
-<img src="../../assets/0082e7894e5c740e88e4079242541278bfb46cb844f595bc175ecec16698444f.gif" alt="KCSC image"> : <img src="../../assets/0aa43b46bf798389e6c7b16a0297f542e57913c35876d7d39fb1934a25702810.gif" alt="KCSC image"> (<img src="../../assets/da9996206dbb464eceba30e90d1c412ae7a4f2979990cecc378773e1949ae594.gif" alt="KCSC image"> 일 때)
+$`C_3`$ : $`(1.33 - 0.33k)k`$ ($`F_y / (66.5 C_v) \le 1.0`$ 일 때)
 
-<img src="../../assets/41d9a5deb9f23c741924c5275e5c015ad74ed355c4c310952b17b999e2a9f717.gif" alt="KCSC image"> (<img src="../../assets/66d4d5f38c90bd707485975c4b4a3683d5448f98d7ff8fb34b2137023c9ebcb2.gif" alt="KCSC image"> 일 때)          (4.5-40)
+$`1.34`$ ($`F_y / (66.5 C_v) > 1.0`$ 일 때)          (4.5-40)
 
-<img src="../../assets/fc4cf5b72426c34fa8d71c38a1b98bd440e2fbe69c02c75ab2a2e315858d34bb.gif" alt="KCSC image"> : <img src="../../assets/a98cc2dd9c8268df4e3d98ba2d98a6e8524bb2031f976a1f452a66254efb1a64.gif" alt="KCSC image"> (단, <img src="../../assets/6013ade882e69fb1a21d06faa44c97354e0801c69624249aff9056c8ad26759f.gif" alt="KCSC image">)    (4.5-41)
+$`C_4`$ : $`(1.15 - 015R/t) \le 1.0`$ (단, $`C_4 \ge 0.5`$)    (4.5-41)
 
-<img src="../../assets/23851bc16489d99c731e933e7ac70fa59e9ad6369855e12e917e506fce708328.gif" alt="KCSC image"> : <img src="../../assets/fe86a42b9067d105db46d1564bc18442006b4f365f1aacc0e08732b7ac8fbf1d.gif" alt="KCSC image">                  (4.5-42)
+$`C_5`$ : $`(1.49 - 0.53k) \ge 0.6`$                  (4.5-42)
 
-<img src="../../assets/8036ba49a3d7abb883ed348a5d363e3954a0cc5e27c6ad9b5317392d1b1637cc.gif" alt="KCSC image"> : <img src="../../assets/8d26206a536715f8bd2b5fca6905158f489b52225c9b442521c50d9b6eafd3e0.gif" alt="KCSC image"> (<img src="../../assets/96986593607a35792f73c68dd1a0bb7f3d10f74fec9516f10e017cbde85949b4.gif" alt="KCSC image"> 일 때)             (4.5-43)
+$`C_6`$ : $`1 + \frac{h/t}{750}`$ ($`h/t \le 150`$ 일 때)             (4.5-43)
 
-1.2 (<img src="../../assets/220eb4d84abb8c370b462a762994486b7f39f52e36dce07091d792c11ad63e16.gif" alt="KCSC image"> 일 때)                  (4.5-44)
+1.2 ($`h/t > 150`$ 일 때)                  (4.5-44)
 
-<img src="../../assets/97132bafc0032f44ccb3baabe7ecf27e695478590555447a2d4e1a906348cd7c.gif" alt="KCSC image"> : <img src="../../assets/4a2f165b405f1b1a7ce4102235c79d3a214ab92e6cd3ea6f3bc0d0c39b5868a6.gif" alt="KCSC image"> (<img src="../../assets/ed53f1da155d37d6493abd9a68b22e4787149c2e491526381156c168ad99adf9.gif" alt="KCSC image"> 일 때)                 (4.5-45)
+$`C_7`$ : $`1/k`$ ($`h/t \le 66.5`$ 일 때)                 (4.5-45)
 
-<img src="../../assets/15c1498cada1c03a3f040be3f1141f3b06a19915315a96887f48d17fdebb0d9d.gif" alt="KCSC image"> (<img src="../../assets/d74ac5736e4ad0d36386ee8d5e06d758b090b07ed37afc689fa6d2e4992f35fd.gif" alt="KCSC image"> 일 때)    (4.5-46)
+$`\left(1.10 - \frac{h/t}{665}\right) \left(\frac{1}{k}\right)`$ ($`h/t > 66.5`$ 일 때)    (4.5-46)
 
-<img src="../../assets/1a2449e54308898bdf2c0c5d03b16b589f60cc3cfc4d95be94fb07f2289d47bb.gif" alt="KCSC image"> : <img src="../../assets/6dc91628d5b96d3f74b19d416f725d1b647d3c2c64b4205465bbbc9e65d6c156.gif" alt="KCSC image">                     (4.5-47)
+$`C_8`$ : $`\left(0.98-\frac{h/t}{865}\right)\left(\frac{1}{k}\right)`$                     (4.5-47)
 
-<img src="../../assets/9315ffcb76b1b18b6df8adcd0b66586728593a5947eb9370efb31378512cb23a.gif" alt="KCSC image"> : <img src="../../assets/d60d3be25c6a88ce520fc54a201b44188984ddbc3a69a5e2b778168cf0d210c8.gif" alt="KCSC image">                      (4.5-48)
+$`C_e`$ : $`0.7+0.3\left(\frac{\theta}{90}\right)^2`$                      (4.5-48)
 
 $`F_x`$ : 종방향 압축상태에서의 항복강도, MPa
 
 $`h`$ : 웨브면을 따라 측정한 웨브의 평판 부분의 춤, mm
 
-$`\bar{k}`$ : <img src="../../assets/0ae8523e5a2ad795269c0c696f682073905b65294f9da1e079c099103198b625.gif" alt="KCSC image">                          (4.5-49)
+$`\bar{k}`$ : $`F_y/(33C_t)`$                          (4.5-49)
 
-$`m`$ : <img src="../../assets/6a1e84ab83a7f3fd28285a9e85af07e99399d26e4e00af4c096a6d694213f8b9.gif" alt="KCSC image">                              (4.5-50)
+$`m`$ : $`t/1.91`$                              (4.5-50)
 
 $`t_{\ddagger}`$  : 웨브 두께, mm
 
@@ -2364,7 +2364,7 @@ $`N`$ : 지압의 실제길이. 동일하지 않는 지압길이에 대해 분�
 
 $`R`$ : 내부 휨 반경, mm
 
-$`\theta`$ : 웨브 평면과 지압면의 평면 사이 각도(<img src="../../assets/70dbe7977c9d80cd7fc6e064a1c3e6773026ee4c7aba61c75383105e35ae8860.gif" alt="KCSC image">)
+$`\theta`$ : 웨브 평면과 지압면의 평면 사이 각도($`45^\circ \le \theta \le 90^\circ`$)
 
 #### 4.5.5 휨과 웨브 크리플링의 조합강도
 
@@ -2384,7 +2384,7 @@ $$
 \frac{0.82P_u}{\phi_w P_n} + \frac{M_u}{\phi_b M_n} \le 1.32 \tag{4.5-52}
 $$
 
-예외) 폭두께비 <img src="../../assets/35b7e8a8623d55fce972ec7909fc5ef56c67beb61a5f4d6f12561775d324764c.gif" alt="KCSC image"> 와 $`\lambda \le 0.673`$ 의 경우, 공칭집중하중 또는 반력은 4.5.4에 따라 산정한다.
+예외) 폭두께비 $`h/t \le 2.33/\sqrt{(F_y/E_0)}`$ 와 $`\lambda \le 0.673`$ 의 경우, 공칭집중하중 또는 반력은 4.5.4에 따라 산정한다.
 
 여기서, $`\phi_b`$ : 휨저항계수(4.5.1)
 
@@ -2396,7 +2396,7 @@ $`P_n`$ : 4.5.4에서 산정된 휨모멘트가 작용하지 않을 때 집중�
 
 $`M_u`$ : 집중하중 점 또는 반력이 작용하는 점 또는 바로 인접한 곳에서의 소요휨강도, N·mm
 
-<img src="../../assets/aeffb49c02abcd94951326237afd0b69e5960c42c4b78b034cd34ef6085ea4d9.gif" alt="KCSC image"> : 휨만이 작용하고 있으면 4.5.1.1에 따라 산정한 공칭휨강도, N·mm
+$`M_n`$ : 휨만이 작용하고 있으면 4.5.1.1에 따라 산정한 공칭휨강도, N·mm
 
 $`w`$ : 지압판과 접촉하는 보 플랜지의 평판폭, mm
 
@@ -2412,7 +2412,7 @@ $`\lambda`$ : 4.2.2.1의 세장계수
 
 #### 4.6.2 축하중과 휨의 조합
 
-(1) 소요강도 <img src="../../assets/3c636edaf29ef9bad4caf451c59e66d9371cf72a7aff54b6fab4d50610a1569a.gif" alt="KCSC image"> $`M_{ux}`$와 $`M_{uy}`$는 다음의 상관식을 만족하여야 한다.
+(1) 소요강도 $`P_u,`$ $`M_{ux}`$와 $`M_{uy}`$는 다음의 상관식을 만족하여야 한다.
 
 $$
 \frac{P_u}{\phi_c P_n} + \frac{C_{mx}M_{ux}}{\phi_b M_{nx}\alpha_{nx}} + \frac{C_{my}M_{uy}}{\phi_b M_{ny}\alpha_{ny}} \le 1.0 \tag{4.6-1}
@@ -2422,7 +2422,7 @@ $$
 \frac{P_u}{\phi_c P_{no}} + \frac{M_{ux}}{\phi_b M_{nx}} + \frac{M_{uy}}{\phi_b M_{ny}} \le 1.0 \tag{4.6-2}
 $$
 
-<img src="../../assets/4bf52f1590fdb0b09951321d8af0861cf11d3d61e5b9c08fc187aa987e48fa87.gif" alt="KCSC image">인 경우, 상기의 식을 대신하여 다음 식을 적용할 수 있다.
+$`P_u/\phi_c P_n \le 0.15`$인 경우, 상기의 식을 대신하여 다음 식을 적용할 수 있다.
 
 $$
 \frac{P_u}{\phi_c P_n} + \frac{M_{ux}}{\phi_b M_{nx}} + \frac{M_{uy}}{\phi_b M_{ny}} \le 1.0 \tag{4.6-3}
@@ -2440,7 +2440,7 @@ $`M_{nx}`$, $`M_{ny}`$ : 4.5에 따라 산정된 도심축에 대한 공칭휨�
 
 $`1/\alpha_{nx}`$, $`1/\alpha_{ny}`$ : 모멘트 증폭계수
 
-= <img src="../../assets/3861b5629f534a927d146ce456e402adf6dcb174f339471956b83ef2a5878e50.gif" alt="KCSC image">             (4.6-4)
+= $`\frac{1}{(1-P_u/P_E)}`$             (4.6-4)
 
 $`\phi_b`$ : 휨강도저항계수
 
@@ -2452,7 +2452,7 @@ $`\phi_b`$ : 휨강도저항계수
 
 $`\phi_c`$ : 압축저항계수(= 0.85)
 
-<img src="../../assets/82bf646b32309fecfc487f64286a17c9839fc80613c75fb93e6dd81a6593cc58.gif" alt="KCSC image">: <img src="../../assets/5c26e442c36351c833dd660effb4c60c6eef3c1485d8623d4088b153b8eff3d5.gif" alt="KCSC image">                           (4.6-5)
+$`P_E`$: <img src="../../assets/5c26e442c36351c833dd660effb4c60c6eef3c1485d8623d4088b153b8eff3d5.gif" alt="KCSC image">                           (4.6-5)
 
 $`I_b`$ : 휨축에 대한 비저감 전단면의 관성모멘트, mm4
 
