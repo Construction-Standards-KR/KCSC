@@ -118,7 +118,7 @@ $$
 
 여기서, <img src="../../assets/a937222c6a09714897cfed36cfa293f3304eb0d71fbba9311dad1516397fbca8.gif" alt="KCSC image"> ：앵커볼트의 허용인장력(N)
 
-<img src="../../assets/85e92939c1698f357b15003fc2ad3b1bcd94a877db014d442ceb8090135ff7a5.gif" alt="KCSC image"> ：조적조에 삽입되어 묻힌 앵커볼트에 의한 콘크리트 깔때기형태의 원면적(mm2)
+$`A_p`$ ：조적조에 삽입되어 묻힌 앵커볼트에 의한 콘크리트 깔때기형태의 원면적(mm2)
 
 <img src="../../assets/1fd3b3d7b90e5e5115d501c40283a990a42a8145ce8e645537c4efc69122efe6.gif" alt="KCSC image"> ：앵커볼트의 단면적(mm2)
 

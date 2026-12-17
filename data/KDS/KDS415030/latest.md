@@ -710,7 +710,7 @@ $`\mathfrak{F}_{\mu b}`$: 래그나사못의 휨항복내력
 
 $`G`$:목재의 비중 =0.35(삼나무류), 0.40(잣나무류), 0.45(소나무류), 0.50(낙엽송류)
 
-<img src="../../assets/0b7d46a410e4ec0c243d012ccbf8207b95ea3df5fc46287268271e3bbfaac143.gif" alt="KCSC image">＝<img src="../../assets/2582c573213d8b62d95c5d6ff185847093050352be6e86e16ba66b4994827e37.gif" alt="KCSC image">
+$`k`$＝<img src="../../assets/2582c573213d8b62d95c5d6ff185847093050352be6e86e16ba66b4994827e37.gif" alt="KCSC image">
 
 <img src="../../assets/b8cde417587450c5fd995732a8a333d841c429665d21fb4396b5a9451602562e.gif" alt="KCSC image">＝1＋(<img src="../../assets/278d3718cf6bba69f3422d9714d7f7c2c99029d236b491a5347dd9d5e3db8e57.gif" alt="KCSC image">/360°)
 
