@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\tan(\\Psi - \\phi_r) = \\frac{-\\tan(\\phi_r - \\beta) + \\sqrt{\\tan(\\phi_r - \\beta)[\\tan(\\phi_r - \\beta) + \\cot(\\phi_r + \\theta - 90^\\circ)][1 + \\tan(\\delta + 90^\\circ - \\theta)]\\cot(\\phi_r + \\theta - 90^\\circ)}}{[1 + \\tan(\\delta + 90^\\circ - \\theta)][\\tan(\\phi_r - \\beta) + \\cot(\\phi_r + \\theta - 90^\\circ)]}"
+}
