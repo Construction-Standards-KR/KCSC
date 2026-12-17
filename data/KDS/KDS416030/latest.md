@@ -334,7 +334,7 @@ $$
 P_n = 0.80 [0.85 f_m'(A_e - A_s) + f_y A_s] \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
+여기서, $`A_e`$ ：조적조의 유효단면적(mm2)
 
 $`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
@@ -654,7 +654,7 @@ $$
 
 여기서, <img src="../../assets/735b38b89c2fd1afd2f0287221183c1a3a3e1f89cdeb734b6a6ad7393f7655fc.gif" alt="KCSC image"> ：휨이 발생하지 않은 조적조에서 공칭축하중(N)
 
-<img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
+$`A_e`$ ：조적조의 유효단면적(mm2)
 
 $`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 

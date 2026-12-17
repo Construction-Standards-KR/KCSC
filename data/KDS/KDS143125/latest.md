@@ -380,7 +380,7 @@ $`F_{np}`$ : 표 4.1-9에 의한 공칭인장강도 (MPa)
 
 $`F_{nu}`$ : 표 4.1-9에 의한 공칭전단강도 (MPa)
 
-<img src="../../assets/ddf1b8e0b76fc93aea5052db5e9226b9928de18f7078b9caa6a0058d69e24efa.gif" alt="KCSC image"> : 소요전단응력 (MPa)
+$`f_u`$ : 소요전단응력 (MPa)
 
 (2) 볼트의 설계전단응력이 단위면적 당 전단소요응력 $`f_{v}`$ 이상이 되도록 설계한다.
 
@@ -448,7 +448,7 @@ $$
 
 =0.3 (무도장이고 흑피를 제거한 강재 표면 또는 블라스트 처리한 강재에 미끄럼계수 0.3 발현이 실험적으로 검증된 코팅을 한 표변)
 
-<img src="../../assets/10fd43c1061d02d7cbe3db51e878af5389f8f86a2dd8154a7ee8f7c141d7071a.gif" alt="KCSC image">: 끼움재계수(필러 계수)
+$`h_f`$: 끼움재계수(필러 계수)
 
 =1.0 : 끼움재를 사용하지 않는 경우와 끼움재 내 하중의 분산을 위하여 볼트를 추가한 경우 또는 끼움재 내 하중의 분산을 위해 볼트를 추가하지 않은 경우로서 접합되는 재료 사이에 1개의  끼움재가 있는 경우
 
@@ -456,7 +456,7 @@ $$
 
 $`T_a`$: 표 4.1-10의 고장력볼트의 설계볼트장력 (kN)
 
-<img src="../../assets/e78a2d5d63ad221ae3fc3dfbb6898249965894bd464f99bfeda9181cf3e658f9.gif" alt="KCSC image">: 전단면의 수
+$`N_s`$: 전단면의 수
 
 <table><caption>표 4.1-10 고장력볼트의 설계볼트장력</caption><tbody><tr> <td> 볼트의 등급 </td> <td> 볼트의 호칭 </td> <td> 공칭단면적(mm2) </td> <td> 설계볼트장력2) (<code>T_0</code>)kN  </td></tr><tr> <td rowspan="4"> F8T </td> <td> M16 </td> <td> 201 </td> <td> 84 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 132 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 160 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 190 </td></tr><tr> <td rowspan="6"> F10T </td> <td> M16 </td> <td> 201 </td> <td> 106 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 165 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 200 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 237 </td></tr><tr> <td> M27 </td> <td> 573 </td> <td> 301 </td></tr><tr> <td> M30 </td> <td> 707 </td> <td> 371 </td></tr><tr> <td rowspan="4"> F13T1) </td> <td> M16 </td> <td> 201 </td> <td> 137 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 214 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 259 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 308 </td></tr><tr> <td colspan="4"> 주 1) KS B 1010에 의하여 수소지연파괴민감도에 대하여 합격된 시험성적표가 첨부된 제품에 한하여 사용하여야 한다. 주  2) 설계볼트장력은 볼트의 인장강도의 0.7배에 볼트의 유효단면적을 곱한 값            볼트의 유효단면적은 공칭단면적의 0.75배 </td></tr></tbody></table>
 
@@ -476,15 +476,15 @@ $`T_u`$ : 소요인장력 (kN)
 
 ##### 4.1.3.8 핀접합
 
-(1) 휨모멘트를 받는 핀의 설계강도 $`\phi M_n`$은 다음과 같이 산정한다.(<img src="../../assets/e9334ffe1a3e1ccd018d98c64053faddd5f99f08d27176095941dc319c7e6141.gif" alt="KCSC image">)
+(1) 휨모멘트를 받는 핀의 설계강도 $`\phi M_n`$은 다음과 같이 산정한다.($`\phi = 0.90`$)
 
 $$
 M_n = 1.00 F_y Z \tag{4.1-14}
 $$
 
-여기서, <img src="../../assets/630115116f0e988f8d394ce085b6d12171a099e4f1a26ac5c3740e7777b0b54c.gif" alt="KCSC image"> : 핀의 항복강도 (MPa)
+여기서, $`F_v`$ : 핀의 항복강도 (MPa)
 
-<img src="../../assets/7bf2857c8dd36b4c7c90229f92d77800a668740c67c28ce32e58fbf80dd05af5.gif" alt="KCSC image"> : 핀의 소성단면계수 (mm3)
+$`\bar{z}`$ : 핀의 소성단면계수 (mm3)
 
 (2) 휨모멘트를 받는 핀의 설계전단강도 $`\phi V_n`$은 다음과 같이 산정한다.($`\phi = 0.9`$)
 
@@ -492,7 +492,7 @@ $$
 V_n = 0.6 F_y A_p \tag{4.1-15}
 $$
 
-여기서, <img src="../../assets/e21d29501db583f3890c1e8a283bd9a0408d039675bdb3fd54f7bf65bb04ecb9.gif" alt="KCSC image"> : 핀의 단면적 (mm2)
+여기서, $`A_p`$ : 핀의 단면적 (mm2)
 
 #### 4.1.4 접합부재의 설계강도
 
@@ -512,19 +512,19 @@ $$
 R_n = F_u A_e \tag{4.1-17}
 $$
 
-여기서, <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image">: 유효단면적 (mm2), 볼트접합부의 경우에는 <img src="../../assets/a8760733b4b541f04a36562bad54205ec4b5e9ecbd0e1c55f3b60597dea66562.gif" alt="KCSC image">
+여기서, $`A_e`$: 유효단면적 (mm2), 볼트접합부의 경우에는 $`A_e = A_n \le 0.85A_g`$
 
 ##### 4.1.4.2 설계전단강도
 
 (1) 접합부재의 설계전단강도 $`\phi R_n`$은 전단항복과 전단파단의 한계상태에 따라 다음 중 작은 값으로 산정한다.
 
-① 접합부재의 전단항복에 대하여(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image">)
+① 접합부재의 전단항복에 대하여($`\phi = 1.00`$)
 
 $$
 R_n = 0.60 F_y A_{gv} \tag{4.1-18}
 $$
 
-여기서, <img src="../../assets/0c7799bd0a71006f6e34bc8e5bd31304fbbf8877d2f41d0e1ae87ae368d3a1b3.gif" alt="KCSC image"> : 전단력을 받는 총단면적 (mm2)
+여기서, $`A_{gv}`$ : 전단력을 받는 총단면적 (mm2)
 
 ② 접합부재의 전단파단에 대하여($`\phi = 0.75`$)
 
@@ -532,7 +532,7 @@ $$
 R_n = 0.6 F_u A_{nv} \tag{4.1-19}
 $$
 
-여기서,  <img src="../../assets/a89664e23dc1c9c9d79451e464ae54165791427dda3b3ab2e068f2d2bd31a550.gif" alt="KCSC image"> : 유효전단단면적 (mm2)
+여기서,  $`A_{nv}`$ : 유효전단단면적 (mm2)
 
 ##### 4.1.4.3 블록전단강도
 
@@ -544,25 +544,25 @@ $$
 R_n = [0.6 F_u A_{nv} + U_{bs} F_u A_{nt}] \le [0.6 F_y A_{gv} + U_{bs} F_u A_{nt}] \tag{4.1-20}
 $$
 
-여기서, <img src="../../assets/0c7799bd0a71006f6e34bc8e5bd31304fbbf8877d2f41d0e1ae87ae368d3a1b3.gif" alt="KCSC image"> : 전단저항 총단면적 (mm2)
+여기서, $`A_{gv}`$ : 전단저항 총단면적 (mm2)
 
-<img src="../../assets/a89664e23dc1c9c9d79451e464ae54165791427dda3b3ab2e068f2d2bd31a550.gif" alt="KCSC image"> : 전단저항 순단면적 (mm2)
+$`A_{nv}`$ : 전단저항 순단면적 (mm2)
 
 $`A_{n1}`$ : 인장저항 순단면적 (mm2)
 
-<img src="../../assets/ac7209f9f5a60bbf71351fb40f7ca614578de39b256386c2f06b7c3b99b5440e.gif" alt="KCSC image"> : 인장응력이 균일할 경우 1.0, 불균일할 경우 0.5 적용
+$`U_{bs}`$ : 인장응력이 균일할 경우 1.0, 불균일할 경우 0.5 적용
 
 ##### 4.1.4.4 설계압축강도
 
 (1) 접합부재의 압축강도는 다음과 같이 산정한다.
 
-① <img src="../../assets/7ea118514246bddd99a0bd8f4b73343bfaf5e1f2818caa0f7c3041ca23a810f9.gif" alt="KCSC image">인 경우($`\phi = 0.90`$)
+① $`KL/r \le 25`$인 경우($`\phi = 0.90`$)
 
 $$
 P_n = F_y A_g \tag{4.1-21}
 $$
 
-② <img src="../../assets/c88b2b26512140878612facab975205ba36eb278d9848a8eb28d780adad07e93.gif" alt="KCSC image">인 경우, KDS 14 31 10(4.2)의 압축부재를 적용한다.
+② $`KL/r > 25`$인 경우, KDS 14 31 10(4.2)의 압축부재를 적용한다.
 
 #### 4.1.5 끼움재
 
@@ -572,7 +572,7 @@ $$
 
 (3) 볼트접합에서 끼움재의 두께가 6 mm 이하이면 전단강도는 감소하지 않는다고 가정한다.
 
-(4) 볼트접합에서 끼움재의 두께가 6 mm 초과하고 19 mm 이하일 때 감소계수 <img src="../../assets/e43683d84657c4591e6b28a77fa6f483a3e8577d2ebd66267f36e362ab0a9004.gif" alt="KCSC image"><img src="../../assets/4649222fd806f592d0b0efeaeeaac2885c59bc0f8e271a66cc117cffbbdcc3ff.gif" alt="KCSC image">를 곱한다. 여기서 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 끼움재의 전체두께이다.
+(4) 볼트접합에서 끼움재의 두께가 6 mm 초과하고 19 mm 이하일 때 감소계수 $`[1-0.0154`$$`(t-6)]`$를 곱한다. 여기서 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 끼움재의 전체두께이다.
 
 #### 4.1.6 이음
 
@@ -594,17 +594,17 @@ $$
 
 여기서, $`F_y`$  : 항복강도 (MPa)
 
-<img src="../../assets/ed15acedfa89aff602c3e0a91f938337a86c57d522fb2659ca313e5afbd830de.gif" alt="KCSC image"> : 투영된 지압면적 (mm2)
+$`A_{pb}`$ : 투영된 지압면적 (mm2)
 
 ##### 4.1.7.2 확장롤러 및 확장록커
 
-(1) <img src="../../assets/91fcf7d25f5f3699f6858d74cbc919086540c1896b22ec3ada531ef8d7bfa99c.gif" alt="KCSC image">인 경우
+(1) $`d \le 635\text{ mm}`$인 경우
 
 $$
 R_n = 1.2(F_y - 90) l d / 20 \tag{4.1-23}
 $$
 
-(2) <img src="../../assets/e7516f73642d77e5f02bebb478760d6945b156a40c1e29e6b731fa94c70c249e.gif" alt="KCSC image">인 경우
+(2) $`d > 635\text{ mm}`$인 경우
 
 $$
 R_n = 30.2(F_y - 90) l \sqrt{d} / 20 \tag{4.1-24}
@@ -618,7 +618,7 @@ $`i`$ : 지압길이 (mm)
 
 (1) 주각부는 기둥의 하중과 모멘트를 기초에 전달할 수 있도록 설계되어야 한다.
 
-(2) 콘크리트의 설계지압강도 <img src="../../assets/388a1d0ba6ec19ba044ef85ae6278c5699c15b6033638cfb384cce1596f27823.gif" alt="KCSC image">(<img src="../../assets/7a2bd07c60d4b78d95fb616049c9ba4e0534d3c91cce9d0089a8c966c060c838.gif" alt="KCSC image">)는 콘크리트압괴의 한계상태에 대하여 다음과 같이 산정한다. 단, 무근콘크리트인 경우 <img src="../../assets/7506ecc26251dd659a5137349d5034d092ec1bab02e629b63db824cb536fbfbe.gif" alt="KCSC image">를 적용한다.
+(2) 콘크리트의 설계지압강도 $`\phi_c P_p`$($`\phi_c = 0.65`$)는 콘크리트압괴의 한계상태에 대하여 다음과 같이 산정한다. 단, 무근콘크리트인 경우 $`\phi_c = 0.55`$를 적용한다.
 
 ① 콘크리트 총단면이 지압을 받는 경우
 
@@ -634,7 +634,7 @@ $$
 
 여기서, $`A_1`$ : 베이스플레이트의 면적 (mm2)
 
-<img src="../../assets/c60f5effc060ddac06e7223bb2d225cbb149691c66f95db9036c6ad3c3f12dc8.gif" alt="KCSC image"> : 베이스플레이트와 닮은꼴의 콘크리트 지지부분의 최대면적 (mm2)
+$`A_2`$ : 베이스플레이트와 닮은꼴의 콘크리트 지지부분의 최대면적 (mm2)
 
 #### 4.1.9 앵커볼트
 
@@ -666,13 +666,13 @@ $$
 R_n = 6.25t_f^2 F_{yf} \tag{4.1-27}
 $$
 
-여기서, <img src="../../assets/d31bb3f6d9f5f1056238eaf24d776c527e8f0d352217e331419f346f4af266c4.gif" alt="KCSC image"> :  플랜지의 항복강도 (MPa)
+여기서, $`F_{yf}`$ :  플랜지의 항복강도 (MPa)
 
 $`t_j`$  : 하중을 받는 플랜지의 두께 (mm)
 
-(2) 부재 플랜지에 걸쳐 작용하는 하중구간의 길이가 <img src="../../assets/05fd7a41a5cd23c3aac4c6c2f737bf874f69bb03e5b2094e6b47bde01672c0d4.gif" alt="KCSC image">보다 작으면 (여기서, $`b_i`$는 부재의 플랜지 폭), 식 (4.1-25)의 검토는 필요하지 않다.
+(2) 부재 플랜지에 걸쳐 작용하는 하중구간의 길이가 $`0.15b_f`$보다 작으면 (여기서, $`b_i`$는 부재의 플랜지 폭), 식 (4.1-25)의 검토는 필요하지 않다.
 
-(3) 부재 단부로부터 집중하중에 저항하는 거리가 <img src="../../assets/0dc006e878fd5a402363063245e7f5fbe33164002943d2a0ad234104201b9197.gif" alt="KCSC image">보다 작은 경우 $`R_n`$의 50%를 저감하여야 한다.
+(3) 부재 단부로부터 집중하중에 저항하는 거리가 $`10t_f`$보다 작은 경우 $`R_n`$의 50%를 저감하여야 한다.
 
 (4) 필요한 경우, 수직보강재 한 쌍을 설치한다.
 
@@ -680,7 +680,7 @@ $`t_j`$  : 하중을 받는 플랜지의 두께 (mm)
 
 (1) 이 조항은 단일 집중하중과 2중 집중하중의 인장·압축 두 요소에 모두 적용된다.
 
-(2) 집중하중이 작용하는 지점에서 웨브 국부항복 한계상태에 대한 설계강도 $`\phi R_n`$(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image">)은 다음에 의해 산정한다.
+(2) 집중하중이 작용하는 지점에서 웨브 국부항복 한계상태에 대한 설계강도 $`\phi R_n`$($`\phi = 1.00`$)은 다음에 의해 산정한다.
 
 ① 인장 또는 압축 집중하중의 작용점에서 재단까지의 거리가 부재깊이 $`d`$를 초과할 경우
 
@@ -696,7 +696,7 @@ $$
 
 여기서,    $`k`$ : 플랜지의 바깥쪽 면으로부터 웨브 필릿선단까지의 거리 (mm)
 
-<img src="../../assets/f3682673c38932e1805837f99e3391d8ad1d3f9c911e6c4e9e4513c0aec02354.gif" alt="KCSC image"> : 웨브의 항복응력 (MPa)
+$`F_{yw}`$ : 웨브의 항복응력 (MPa)
 
 $`N`$ : 집중하중이 작용하는 폭 (다만 $`k`$보다 작지 않을 것) (mm)
 
@@ -710,7 +710,7 @@ $`d`$ : 부재의 전체깊이 (mm)
 
 (1) 압축 단일 집중하중과 2중 집중하중의 압축요소에 적용된다.
 
-(2) 웨브 국부크리플링 한계상태에 대한 설계강도 <img src="../../assets/9e2aa2b1c425e0529f0a9ded1af1cf034e8a6b06598d58f264dd500f8d4f8ef6.gif" alt="KCSC image">($`\phi = 0.75`$)은 다음에 의해 산정한다.
+(2) 웨브 국부크리플링 한계상태에 대한 설계강도 $`\phi R_n`$($`\phi = 0.75`$)은 다음에 의해 산정한다.
 
 ① 집중하중이 재단에서 $`d/2`$ 이상 떨어진 지점에 작용할 때
 
@@ -720,13 +720,13 @@ $$
 
 ② 집중하중이 재단에서 $`d/2`$ 미만 떨어진 지점에 작용할 때
 
-가. <img src="../../assets/a73e5839426d1caf7e53f74e6843b0262c9dc7279bae2280cda83d0134863d46.gif" alt="KCSC image">인 경우
+가. $`N/d \le 0.2`$인 경우
 
 $$
 R_n = 0.40t_w^2\left[1+3\left(\frac{N}{d}\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{4.1-31}
 $$
 
-나. <img src="../../assets/7ab24d5611df5b204aec13ff26274582875b2cf1bea67149c18101c9fbdb0650.gif" alt="KCSC image">인 경우
+나. $`N/d > 0.2`$인 경우
 
 $$
 R_n = 0.40t_w^2\left[1+\left(\frac{4N}{d}-0.2\right)\left(\frac{t_w}{t_f}\right)^{1.5}\right]\sqrt{\frac{EF_{yw}t_f}{t_w}} \tag{4.1-32}
@@ -740,29 +740,29 @@ $$
 
 (1) 집중 압축하중을 받는 휨부재의 하중작용점에서의 압축플랜지와 인장플랜지의 상대적 횡방향이동이 구속되어 있지 않은 경우에 적용된다.
 
-(2) 웨브 횡좌굴 한계상태에 대한 설계강도 $`\phi R_n`$(<img src="../../assets/284ae21edc4f0d4a62cf76465e30ead8f696764b20f97a47dc567b5ba295a3d6.gif" alt="KCSC image">)은 다음에 의해 산정한다.
+(2) 웨브 횡좌굴 한계상태에 대한 설계강도 $`\phi R_n`$($`\phi = 0.85`$)은 다음에 의해 산정한다.
 
 ① 압축플랜지가 회전에 대해서 구속될 때,
 
-가. <img src="../../assets/e852357eaad4c45211d19a00cc673c0476772dc124da0bbd9d18475c2bb97720.gif" alt="KCSC image">일 때,
+가. $`(h/t_w)/(l/b_f) \le 2.3`$일 때,
 
 $$
 R_n = \frac{C_r t_w^3 t_f}{h^2}\left[1+0.4\left(\frac{h/t_w}{l/b_f}\right)^3\right] \tag{4.1-33}
 $$
 
-나. <img src="../../assets/3abd66aa12356248e62f7f4cf669b7aa94e02cf343dbdfe0f98208fe2f69ca5a.gif" alt="KCSC image">일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
+나. $`(h/t_w)/(l/b_f) > 2.3`$일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
 
 웨브의 소요강도가 설계강도를 초과할 때, 국부 가로방향 가새를 인장플랜지에 설치하거나 또는 한 쌍의 수직보강재 또는 2중플레이트를 설치한다.
 
 ②  압축플랜지가 회전에 대해서 구속되지 않을 때,
 
-가. <img src="../../assets/3e81c78be4b6687e909850b048fb79a4ed8a18f858e90b29aaa19fc8cb8c963b.gif" alt="KCSC image">일 때,
+가. $`(h/t_w)/(l/b_f) \le 1.7`$일 때,
 
 $$
 R_n = \frac{C_r t_w^3 t_f}{h^2}\left[0.4\left(\frac{h/t_w}{l/b_f}\right)^3\right] \tag{4.1-34}
 $$
 
-나. <img src="../../assets/591e400325e06390266577bd768323e8c8deaaf5c9ceb302db3b8359664f58f8.gif" alt="KCSC image">일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
+나. $`(h/t_w)/(l/b_f) > 1.7`$일 때, 웨브 횡좌굴의 한계상태에 대한 검토는 필요하지 않다.
 
 웨브의 소요강도가 설계강도를 초과할 때, 국부횡가새를 집중하중이 작용하는 지점의 양측 플랜지에 설치한다.
 
@@ -1232,7 +1232,7 @@ $`S`$ : 주강관의 탄성단면계수 (mm2)
 
 T, Y, X형 접합에서 지강관의 설계강도 $`\phi P_n`$은 주강관 소성화, 전단항복(뚫림), 측벽강도, 비균일 하중분포로 인한 국부항복의 한계상태들에 따라 얻어진 값들 중 최솟값으로 한다. 또한 4.2.2.2.1의 적용범위 $`\theta`$는 0.25 이하로 할 수 없다.
 
-(1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image">)
+(1) 주강관벽 소성화의 한계상태($`\phi = 1.00`$)
 
 $$
 P_n \sin\theta = F_y t^2 [2\eta / (1 - \beta) + 4 / (1 - \beta)^{0.5}] Q_f \tag{4.2-25}
@@ -1252,7 +1252,7 @@ $$
 
 주강관과 지강관이 같은 폭(<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image">)이 아니라면 이 한계상태는 검토할 필요가 없다.
 
-①  국부항복의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+①  국부항복의 한계상태($`\phi = 1.00`$ )
 
 $$
 P_n \sin\theta = 2F_y t[5k+N] \tag{4.2-27}
@@ -1618,7 +1618,7 @@ $`S`$ : 주강관의 탄성단면계수 (mm2)
 
 설계강도 $`\phi M_n`$은 주강관 소성화, 측벽 국부항복, 비균일 하중분포로 인한 국부항복의 한계상태들에 따라 구한 최솟값이다.
 
-(1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+(1) 주강관벽 소성화의 한계상태($`\phi = 1.00`$ )
 
 $$
 M_n = F_y t^2 H_b [(1/2\eta) + 2/(1-\beta)^{0\cdot 5} + \eta/(1-\beta)] Q_f \tag{4.2-60}
@@ -1626,7 +1626,7 @@ $$
 
 <img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 
-(2) 측벽 국부좌굴의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+(2) 측벽 국부좌굴의 한계상태($`\phi = 1.00`$ )
 
 $$
 M_n = 0\cdot 5 F_y^* t (H_b + 5t)^2 \tag{4.2-61}
@@ -1654,7 +1654,7 @@ $`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 (mm2)
 
 설계강도 $`\phi M_n`$은 주강관벽 소성화, 측벽 국부항복, 비균일 하중분포로 인한 국부항복, 주강관의 뒴파단의 한계상태들에 따라 구한 최솟값으로 한다.
 
-(1) 주강관벽 소성화의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+(1) 주강관벽 소성화의 한계상태($`\phi = 1.00`$ )
 
 $$
 M_n = F_y t^2 [0\cdot 5 H_b(1+\beta)/(1-\beta) + [2BB_b(1+\beta)/(1-\beta)]^{0\cdot 5}] Q_f \tag{4.2-64}
@@ -1662,7 +1662,7 @@ $$
 
 <img src="../../assets/809871d586718ba284bfd1fd46da30a0763f5a609b8b011f83060b3c294df642.gif" alt="KCSC image"> 이상이면 이 한계상태는 검토할 필요가 없다.
 
-(2) 측벽 국부항복의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+(2) 측벽 국부항복의 한계상태($`\phi = 1.00`$ )
 
 $$
 M_n = F_y^* t(B-t)(H_b+5t) \tag{4.2-65}
@@ -1686,7 +1686,7 @@ $`Z_y`$ : 휨축에 대한 지강관의 소성단면계수 ($`\text{mm}^2`$)
 
 <img src="../../assets/093a07106c13d6588627a459245a4c7c55458df22e9647651733f3804739f648.gif" alt="KCSC image">이면 이 한계상태는 검토할 필요가 없다.
 
-(4) 주강관 뒤틀림의 한계상태(<img src="../../assets/4847ca4e00ec271bab7f9011ca6208518763dafbd76e28cb4fb067c7c9104158.gif" alt="KCSC image"> )
+(4) 주강관 뒤틀림의 한계상태($`\phi = 1.00`$ )
 
 $$
 M_n = 2F_y t [ H_b t + [BHt(B+H)]^{0\cdot 5} ] \tag{4.2-68}
