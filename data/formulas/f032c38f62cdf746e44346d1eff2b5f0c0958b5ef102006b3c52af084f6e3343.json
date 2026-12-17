@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "m = \\frac{w_f dt}{4I_x} \\left[ w_f d + 2d_0 \\left( d - \\frac{4d_0^2}{3d} \\right) \\right]"
+}
