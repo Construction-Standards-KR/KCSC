@@ -1022,7 +1022,7 @@ $`f_{av}`$ : 전체 플랜지 폭에서 평균응력(유효설계폭 개념에 �
 
 ##### 4.1.1.2 웨브 최대 폭두께비
 
-(1) 휨재 웨브의 폭두께비, <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">는 다음의 제한조건 이하이어야 한다.
+(1) 휨재 웨브의 폭두께비, $`h/t`$는 다음의 제한조건 이하이어야 한다.
 
 ① 비보강 웨브
 
@@ -2268,7 +2268,7 @@ $`V_n`$ : 전단만이 작용할 때 공칭전단강도(4.5.2), N·mm
 
 (1) 기준은 집중하중 또는 반력을 받는 휨부재의 웨브 또는 부재의 길이방향에 수직으로 작용하는 요소와 웨브에 압축응력을 유발하는 요소에 적용할 수 있다.
 
-(2) 폭두께비 <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">가 200 이하인 휨부재의 무보강 평판 웨브의 크리플링을 방지하기 위해서, 집중하중과 반력에 대한 소요강도는 <img src="../../assets/a1ca4c5ccfc4dfd8fe663f738a867943588a334775111194d92dcacef2bde349.gif" alt="KCSC image">을 초과하여서는 안된다. 하나의 무보강 웨브와 H형 단면의 경우 <img src="../../assets/ab0796e6e0a3154dd778cc86e174bd82186e451f667bbac6e2380e5190e3124e.gif" alt="KCSC image">이고, $`P_n`$은 표 4.5-1에 주어져 있다. 폭두께비 <img src="../../assets/b894f28997a5cee8bd05254ac80d4359b83cae5f65bc16af536b2a513609663b.gif" alt="KCSC image">가 200을 초과하는 휨부재의 웨브는 웨브에 직접적으로 집중하중 또는 반력을 전달하는 적절한 방법을 제공하여야 한다.
+(2) 폭두께비 $`h/t`$가 200 이하인 휨부재의 무보강 평판 웨브의 크리플링을 방지하기 위해서, 집중하중과 반력에 대한 소요강도는 <img src="../../assets/a1ca4c5ccfc4dfd8fe663f738a867943588a334775111194d92dcacef2bde349.gif" alt="KCSC image">을 초과하여서는 안된다. 하나의 무보강 웨브와 H형 단면의 경우 <img src="../../assets/ab0796e6e0a3154dd778cc86e174bd82186e451f667bbac6e2380e5190e3124e.gif" alt="KCSC image">이고, $`P_n`$은 표 4.5-1에 주어져 있다. 폭두께비 $`h/t`$가 200을 초과하는 휨부재의 웨브는 웨브에 직접적으로 집중하중 또는 반력을 전달하는 적절한 방법을 제공하여야 한다.
 
 (3) 표 4.5-1의 식은 <img src="../../assets/d7ce1ffd00015e6e83cdf36db286410dbcb513695b759b897a11aff5412b2018.gif" alt="KCSC image"> ≤ 210, <img src="../../assets/bc6e9832a01fd8020359e85f85639ac10a11a7461761134ba4aeef2c9be3d14d.gif" alt="KCSC image"> ≤ 3.5일 때, <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 6인 보와 <img src="../../assets/ce149fca39a476deafb2809147cb2c08884d70503b30829f2dd63f48f5779be3.gif" alt="KCSC image"> ≤ 7인 데크에 적용하여야 한다.
 
