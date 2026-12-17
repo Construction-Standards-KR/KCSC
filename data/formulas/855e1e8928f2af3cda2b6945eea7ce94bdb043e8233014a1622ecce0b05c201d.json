@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{막면적}(\\text{m}^2) = \\frac{\\text{여과수량}(\\text{m}^3/\\text{d})}{\\text{막여과유속}[\\text{m}^3/(\\text{m}^2 \\cdot \\text{d})]}"
+}

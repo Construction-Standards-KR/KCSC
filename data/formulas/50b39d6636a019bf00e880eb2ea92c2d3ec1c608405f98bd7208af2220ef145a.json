@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{C}{q(C_s - C)} = \\frac{1}{A_m V_m} + \\left(\\frac{A - 1}{A_m V_m}\\right) \\frac{C}{C_s}"
+}
