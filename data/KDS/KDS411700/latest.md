@@ -568,11 +568,11 @@ $$
 S_{D1} = S \times F_v \times 2/3 \tag{4.2-5}
 $$
 
-여기서, $`F_a`$와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">는 각각 표 4.2-1과 표 4.2-2에 규정된 지반증폭계수이다.
+여기서, $`F_a`$와 $`F_v`$는 각각 표 4.2-1과 표 4.2-2에 규정된 지반증폭계수이다.
 
-(2) 기반암의 깊이가 20 m를 초과하고 지반의 평균 전단파속도가 360 m/s 이상인 경우, 표 4.2-2에 규정된 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">의 80%를 적용한다.
+(2) 기반암의 깊이가 20 m를 초과하고 지반의 평균 전단파속도가 360 m/s 이상인 경우, 표 4.2-2에 규정된 $`F_v`$의 80%를 적용한다.
 
-(3) 지반분류가 <img src="../../assets/e57e8f779e680d1727f421b5ca3704093db10445da0617ab4ad3b64557da2d7d.gif" alt="KCSC image"> 이고 기반암의 깊이가 불분명한 경우, 표 4.2-1과 표 4.2-2에 규정된 $`F_a`$와 <img src="../../assets/c7fad5f428a44e68c4519be68a967b7c70844e47b6027aeb604302cead3b1a5e.gif" alt="KCSC image">의 110%를 적용한다.
+(3) 지반분류가 $`S_{\phi}`$ 이고 기반암의 깊이가 불분명한 경우, 표 4.2-1과 표 4.2-2에 규정된 $`F_a`$와 $`F_v`$의 110%를 적용한다.
 
 #### 4.2.3 지반증폭계수
 
@@ -600,7 +600,7 @@ $$
 
 ### 5.2 내진설계범주의 결정
 
-(1) 모든 구조물은 2.2에 따라 결정된 내진등급과 4.2.2에 따라 결정된 설계스펙트럼가속도 <img src="../../assets/b71cd3b372a03b126d5d877295a935846100f4cbc69bf7a07380f0cc9983fac7.gif" alt="KCSC image"> 및 $`S_{D1}`$을 사용하여, 표5.2-1과 표 5.2-2로부터 내진설계범주를 결정한다. 표 5.2-1과 표 5.2-2에 따라 결정한 내진설계범주가 다를 경우에는 높은 내진설계범주로 분류한다.
+(1) 모든 구조물은 2.2에 따라 결정된 내진등급과 4.2.2에 따라 결정된 설계스펙트럼가속도 $`S_{D3}`$ 및 $`S_{D1}`$을 사용하여, 표5.2-1과 표 5.2-2로부터 내진설계범주를 결정한다. 표 5.2-1과 표 5.2-2에 따라 결정한 내진설계범주가 다를 경우에는 높은 내진설계범주로 분류한다.
 
 <table><caption>표 5.2-1 단주기설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2"> <img src="../../assets/9987c041fc17af429cd101aa78ac2a092d103b7c613041d445ca8d96a1968069.gif" alt="KCSC image">의 값 </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 0.50≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image"> </td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td> 0.33≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.50 </td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td> 0.17≤<img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.33 </td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td> <img src="../../assets/836482184f0a9fcec7eea18fe70476a2ea84653fa5c99444b9729479253c645c.gif" alt="KCSC image">＜0.17 </td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
 
@@ -630,7 +630,7 @@ $$
 
 ### 6.1 지진력저항시스템의 설계계수
 
-(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/892eaabbd22934eb22c775fe081ada171b00127738d5325f1f67338499418ab5.gif" alt="KCSC image">, 그리고 변위증폭계수 <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 $`C_d`$를 사용할 수 있다.
+(1) 밑면전단력, 부재력, 층간변위를 산정할 때에는 표 6.2-1에 정해진 적절한 반응수정계수 $`R`$, 시스템초과강도계수 $`\Omega_0`$, 그리고 변위증폭계수 $`C_d`$를 사용해야 한다. 표 6.2-1에 열거되지 않은 지진력저항시스템을 사용할 경우에도 해석과 실험을 통하여 평가된 횡력저항능력과 에너지소산능력이 표 6.2-1에 열거된 구조시스템 중 하나와 유사하다고 입증된다면 해당 시스템의 반응수정계수 $`R`$, 시스템초과강도계수 $`\Omega_0`$, 그리고 변위증폭계수 $`C_d`$를 사용할 수 있다.
 
 ### 6.2 지진력저항시스템의 정의
 
@@ -670,7 +670,7 @@ $$
 
 ### 6.3 서로 다른 축에서 시스템의 조합
 
-(1) 구조물의 직교하는 2축을 따라 서로 다른 지진력저항시스템을 사용할 경우에는 표 6.2-1에서 각 시스템에 해당하는 반응수정계수 $`R`$, 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">, 그리고 변위증폭계수 $`C_d`$를 사용하여야 한다.
+(1) 구조물의 직교하는 2축을 따라 서로 다른 지진력저항시스템을 사용할 경우에는 표 6.2-1에서 각 시스템에 해당하는 반응수정계수 $`R`$, 시스템초과강도계수 $`\Omega_0`$, 그리고 변위증폭계수 $`C_d`$를 사용하여야 한다.
 
 ### 6.4 동일축에서 시스템의 조합
 
@@ -680,9 +680,9 @@ $$
 
 (1) 동일방향의 지진하중에 대하여 지진력저항시스템이 수직으로 조합되어 사용된 구조물의 경우, 다음 요구사항을 따른다. 단, 지하구조물은 이 절의 적용대상에서 제외한다.
 
-① 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 더 작은 경우, 상부 시스템의 설계에는 상부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 사용할 수 있다. 하부 시스템의 설계에는 하부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 적용하여야 하고, 또한 상부 시스템으로부터 하부 시스템으로 전달되는 힘은 상부 시스템의 $`R`$을 하부 시스템의 $`R`$로 나눈 값을 곱하여 증가시켜야 한다.
+① 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 더 작은 경우, 상부 시스템의 설계에는 상부 시스템의 설계계수($`R`$, $`\Omega_0`$, 및 $`C_d`$)를 사용할 수 있다. 하부 시스템의 설계에는 하부 시스템의 설계계수($`R`$, $`\Omega_0`$, 및 $`C_d`$)를 적용하여야 하고, 또한 상부 시스템으로부터 하부 시스템으로 전달되는 힘은 상부 시스템의 $`R`$을 하부 시스템의 $`R`$로 나눈 값을 곱하여 증가시켜야 한다.
 
-② 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 큰 경우, 상부 시스템의 설계계수($`R`$, <img src="../../assets/67a4ad5c3ab08239ea7bb95b8a277fed83e0de1371054eb5b509605ad9d73432.gif" alt="KCSC image">, 및 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image">)를 상부 및 하부 시스템 모두에 적용하여야 한다.
+② 하부 시스템의 $`R`$이 상부 시스템의 $`R`$보다 큰 경우, 상부 시스템의 설계계수($`R`$, $`\Omega_0`$, 및 $`C_d`$)를 상부 및 하부 시스템 모두에 적용하여야 한다.
 
 (2) 다만, 다음의 경우는 예외로 한다.
 
@@ -706,7 +706,7 @@ $$
 
 #### 6.4.3 수평 조합에 대한 계수
 
-(1) 반응수정계수 $`R`$은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 $`R`$값 중 최솟값을 사용하여야 한다. 변위증폭계수 <img src="../../assets/1785d0e8420a90a39750dab6186492032af1bf9a1161a633cd904b4ec3bdc1f0.gif" alt="KCSC image"> 및 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">는 그 방향의 $`R`$에 상응하는 값을 사용하여야 한다.
+(1) 반응수정계수 $`R`$은 옥상층을 제외하고, 상부층들의 동일방향 지진력저항시스템에 대한 $`R`$값 중 최솟값을 사용하여야 한다. 변위증폭계수 $`C_d`$ 및 시스템초과강도계수 $`\Omega_0`$는 그 방향의 $`R`$에 상응하는 값을 사용하여야 한다.
 
 #### 6.4.4 조합골조의 설계
 
@@ -762,7 +762,7 @@ $$
 V = C_s W \tag{7.2-1}
 $$
 
-여기서,  <img src="../../assets/ca165060e0c7b61163a1a5dfe6683b8038cee5076ccda6999601c929b107fc2b.gif" alt="KCSC image">：식 (7.2-2)에 따라 산정한 지진응답계수
+여기서,  $`C_s`$：식 (7.2-2)에 따라 산정한 지진응답계수
 
 $`W`$：고정하중과 아래에 기술한 하중을 포함한 유효 건물 중량
 
@@ -786,13 +786,13 @@ $$
 
 식 (7.2-2)에 따라 산정한 지진응답계수 $`C_s`$는 다음 값을 초과하지 않아도 된다.
 
-<img src="../../assets/5aeb83cdcf872b37937283c12286b4643dadb637c9ecde15486dce396802b4a5.gif" alt="KCSC image">:
+$`T \le T_L`$:
 
 $$
 C_s = \frac{S_{D1}}{\left[\frac{R}{I_E}\right] T} \tag{7.2-3}
 $$
 
-<img src="../../assets/2ac766722904759837479597193e36913f1a1cc5b36be673aa035063ef557022.gif" alt="KCSC image">:
+$`T > T_L`$:
 
 $$
 C_s = \frac{S_{D1} T_L}{\left[\frac{R}{I_E}\right] T^2} \tag{7.2-4}
@@ -814,11 +814,11 @@ $`S_{D1}`$ ：4.2에 따라 결정한 주기 1초에서의 설계스펙트럼가
 
 $`\mathcal{T}`$ ：7.2.3에 따라 산정한 건축물의 고유주기(초)
 
-<img src="../../assets/ccfe3d6fc133687ddfae61a6795d1551d31456f44b2b1bb6a323246bb36b3158.gif" alt="KCSC image"> ：5초
+$`T_L`$ ：5초
 
 #### 7.2.3 고유주기 산정법
 
-(1) 구조물의 고유주기는 7.2.4의 약산식에 따라 산정하거나 저항요소의 변형특성과 구조적 특성을 고려한 수치해석적 방법으로 구할 수 있다. 다만, 수치해석적 방법에 의하여 산정한 고유주기는 약산식에 따라 구한 고유주기 $`T_a`$에 표 7.2-1의 주기상한계수 <img src="../../assets/4a2eb6e4e21089ac2fa898289d6708bb06ebd21b7af589be6a7aef01437dac96.gif" alt="KCSC image">를 곱한 값을 초과할 수 없다.
+(1) 구조물의 고유주기는 7.2.4의 약산식에 따라 산정하거나 저항요소의 변형특성과 구조적 특성을 고려한 수치해석적 방법으로 구할 수 있다. 다만, 수치해석적 방법에 의하여 산정한 고유주기는 약산식에 따라 구한 고유주기 $`T_a`$에 표 7.2-1의 주기상한계수 $`C_u`$를 곱한 값을 초과할 수 없다.
 
 <table><caption>표 7.2-1 주기상한계수, <img src="../../assets/4814592c826e0f778fe073dd7facd7b606d1992de8518e85ddd7da65dc268a7c.gif" alt="KCSC image"></caption><tbody><tr> <td> <img src="../../assets/dbfaa3cb53405288bf1b980872ebbc4472a490e9ca13cbe7355dbf9403439962.gif" alt="KCSC image"> </td> <td> <code>c_{\mathbf{b}}</code> </td></tr><tr> <td> 0.4 이상 </td> <td> 1.4 </td></tr><tr> <td> 0.3 </td> <td> 1.4 </td></tr><tr> <td> 0.2 </td> <td> 1.5 </td></tr><tr> <td> 0.15 </td> <td> 1.6 </td></tr><tr> <td> 0.1 이하 </td> <td> 1.7 </td></tr><tr> <td colspan="2"> ※<img src="../../assets/4a1af1561319d5243dea2efe076c555338b5b89af09a2dfcd16ef5ca35abc90d.gif" alt="KCSC image">의 중간값에 해당할 경우 주기상한계수 <code>c_{\mathbf{L}}</code>는 직선보간한다. </td></tr></tbody></table>
 
@@ -838,17 +838,17 @@ $`C_{\ddagger}`$＝0.0731,  $`x`$=0.75：철골 편심가새골조 및  철골 �
 
 $`C_{\ddagger}`$＝0.0488,  $`x`$=0.75：철근콘크리트전단벽구조, 기타골조
 
-<img src="../../assets/d61b0a1c1acbc4db9a9f17768079260626e546c8a7404e87ad836546eb34e3e4.gif" alt="KCSC image">:건축물의 밑면으로부터 최상층까지의 전체높이  (m)
+$`h_n`$:건축물의 밑면으로부터 최상층까지의 전체높이  (m)
 
 (2) 강성에 영향을 줄 수 있는 비보강채움벽이 있는 철근콘크리트모멘트골조, 철골모멘트골조의 주기는 상기식에 2/3를 곱하여 산정한다. 콘크리트 전단벽체가 주요 횡저항 시스템인 경우에는 기타골조의 주기식을 적용한다.
 
-(3) 철근콘크리트와 철골 모멘트저항골조에서 12층을 넘지 않고 층의 최소높이가 3m 이상일 때 근사고유주기 <img src="../../assets/8e6b586daa4e1da44aa225e9cacf32054e31a16793fb7c81ef97c710912b8863.gif" alt="KCSC image">는 아래 식에 의하여 구할 수 있다.
+(3) 철근콘크리트와 철골 모멘트저항골조에서 12층을 넘지 않고 층의 최소높이가 3m 이상일 때 근사고유주기 $`T_a`$는 아래 식에 의하여 구할 수 있다.
 
 $$
 T_a = 0.1 N \tag{7.2-7}
 $$
 
-여기서, <img src="../../assets/1f35a01aa08653858bf983bae4779ea3bb010049220825be8d0145df3d1a6653.gif" alt="KCSC image">：층수
+여기서, $`N`$：층수
 
 #### 7.2.5 지진력의 연직분포
 
@@ -862,21 +862,21 @@ $$
 C_{vx} = \frac{w_x h_x^k}{\sum_{i=1}^n w_i h_i^k} \tag{7.2-9}
 $$
 
-여기서, <img src="../../assets/403b08e88f2fea9f9aaca7dc4d74f6af617af358abfb926eb717858c1e8d8ffa.gif" alt="KCSC image">：수직분포계수
+여기서, $`C_{ux}`$：수직분포계수
 
 $`\bar{k}`$：건축물 주기에 따른 분포계수
 
-<img src="../../assets/05de66048b1ae7229e3085f8ecfa4a253a9f78a594830679a03e92b37f4654eb.gif" alt="KCSC image">：0.5초 이하의 주기를 가진 건축물
+$`k = 1`$：0.5초 이하의 주기를 가진 건축물
 
-<img src="../../assets/975ca066c960479fe851ab2fa07e27b61381fa8e4c760b1c54aa52259abd7035.gif" alt="KCSC image">：2.5초 이상의 주기를 가진 건축물
+$`k = 2`$：2.5초 이상의 주기를 가진 건축물
 
 단, 0.5초와 2.5초 사이의 주기를 가진 건축물의 경우 $`k`$는 1과 2 사이의 값을 직선보간하여 구한다.
 
-<img src="../../assets/61a71d8b6c1fd6fe590b6b4e8c395393411aa520df446797fc639031a929f8c8.gif" alt="KCSC image">：밑면으로부터 $`i`$ 또는 $`x`$층까지의 높이
+$`h_i, h_x`$：밑면으로부터 $`i`$ 또는 $`x`$층까지의 높이
 
 $`V`$：밑면전단력
 
-<img src="../../assets/7243c1ada24e86bc5bd66db68cc2a6eb615dca63ab1426bcd6144a9a3f4ca224.gif" alt="KCSC image">：$`i`$ 또는 $`x`$층 바닥에서의 중량
+$`w_i, w_x`$：$`i`$ 또는 $`x`$층 바닥에서의 중량
 
 $`n`$：층수
 
@@ -902,33 +902,33 @@ $$
 
 ##### 7.2.6.4 수평비틀림모멘트
 
-(1) 격막이 유연하지 않을 경우에는 설계 시 수평비틀림모멘트를 고려하여야 한다. 수평비틀림모멘트는 구조물의 질량 중심과 강성 중심 간의 편심에 의한 비틀림모멘트 <img src="../../assets/68c646d443ec063c9c51c4b2e28162225ef130b8ae38a93b52d478bc393257f0.gif" alt="KCSC image">와 우발비틀림모멘트 <img src="../../assets/50e98e715daff6ac309cbcd8cb1b611e6280f4d81720b51c1bebd6e8666e3ea1.gif" alt="KCSC image">의 합으로 한다. 이때 비틀림모멘트 <img src="../../assets/68c646d443ec063c9c51c4b2e28162225ef130b8ae38a93b52d478bc393257f0.gif" alt="KCSC image">는 편심거리에 층전단력을 곱하여 산정하고, 우발비틀림모멘트 <img src="../../assets/50e98e715daff6ac309cbcd8cb1b611e6280f4d81720b51c1bebd6e8666e3ea1.gif" alt="KCSC image">는 지진력 작용방향에 직각인 평면치수의 5%에 해당하는 우발편심과 층전단력을 곱하여 산정한 모멘트로 한다. 우발편심은 질량 중심에 대하여 양방향 모두 고려하여야 한다.
+(1) 격막이 유연하지 않을 경우에는 설계 시 수평비틀림모멘트를 고려하여야 한다. 수평비틀림모멘트는 구조물의 질량 중심과 강성 중심 간의 편심에 의한 비틀림모멘트 $`M_i`$와 우발비틀림모멘트 $`M_{ia}`$의 합으로 한다. 이때 비틀림모멘트 $`M_i`$는 편심거리에 층전단력을 곱하여 산정하고, 우발비틀림모멘트 $`M_{ia}`$는 지진력 작용방향에 직각인 평면치수의 5%에 해당하는 우발편심과 층전단력을 곱하여 산정한 모멘트로 한다. 우발편심은 질량 중심에 대하여 양방향 모두 고려하여야 한다.
 
 ##### 7.2.6.5 비틀림의 동적증폭
 
-(1) 표 5.3-1에 의한 비틀림비정형(유형 H－1) 건물이 5.2에 따라 내진설계범주 ʻCʼ 또는 ʻDʼ로 분류되는 경우에는 다음 식에 의한 비틀림증폭계수 <img src="../../assets/cf90cba6ea3f4cd307c2388162eda1a27144cbbdee4a0681db061dd3d768eaa0.gif" alt="KCSC image">를 각 층에서 우발비틀림모멘트 <img src="../../assets/50e98e715daff6ac309cbcd8cb1b611e6280f4d81720b51c1bebd6e8666e3ea1.gif" alt="KCSC image">에 곱하여야 한다.
+(1) 표 5.3-1에 의한 비틀림비정형(유형 H－1) 건물이 5.2에 따라 내진설계범주 ʻCʼ 또는 ʻDʼ로 분류되는 경우에는 다음 식에 의한 비틀림증폭계수 $`A_x`$를 각 층에서 우발비틀림모멘트 $`M_{ia}`$에 곱하여야 한다.
 
 $$
 A_x = \left[ \frac{\delta_{max}}{1.2 \delta_{avg}} \right]^2 \tag{7.2-11}
 $$
 
-여기서,        <img src="../../assets/2f8b5fdf5ff8b5a9ffac16c9c8e51306f90edfefb672eee19ce8839589f69780.gif" alt="KCSC image"> ：$`x`$층 바닥에서의 최대변위
+여기서,        $`\delta_{max}`$ ：$`x`$층 바닥에서의 최대변위
 
-<img src="../../assets/c2751afe540c32eebe56e0472d3044a523a921ea8627ccae7a4cd3a94e0108a4.gif" alt="KCSC image">：$`x`$층 바닥에서 건물 각 모서리 변위의 평균
+$`\delta_{avg}`$：$`x`$층 바닥에서 건물 각 모서리 변위의 평균
 
-(2) 단, 비틀림증폭계수 <img src="../../assets/cf90cba6ea3f4cd307c2388162eda1a27144cbbdee4a0681db061dd3d768eaa0.gif" alt="KCSC image">가 3.0을 초과할 필요는 없다. 각 부재의 설계 시 가장 불리한 하중조건을 고려하여야 한다.
+(2) 단, 비틀림증폭계수 $`A_x`$가 3.0을 초과할 필요는 없다. 각 부재의 설계 시 가장 불리한 하중조건을 고려하여야 한다.
 
 #### 7.2.7 전도모멘트
 
 (1) 건축물은 7.2에 따라 결정된 지진하중으로 인한 전도모멘트에 대하여 저항할 수 있도록 설계하여야 한다.
 
-$`x`$층에서의 전도모멘트 <img src="../../assets/3a741981eaaa040c3ac78c9bc0d5dfab0a1a3be0bf138a05e037108dae4a0b74.gif" alt="KCSC image">는 다음 식에 따라 결정한다.
+$`x`$층에서의 전도모멘트 $`M_y`$는 다음 식에 따라 결정한다.
 
 $$
 M_x = \tau \sum_{i=x}^n F_i (h_i - h_x) \tag{7.2-12}
 $$
 
-여기서, $`F_i`$：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층바닥에 작용하는 지진력
+여기서, $`F_i`$：$`\bar{i}`$층바닥에 작용하는 지진력
 
 $`h_i`$ 및 $`h_r`$：밑면으로부터 층바닥 $`i`$ 또는 $`x`$까지의 높이(m)
 
@@ -940,7 +940,7 @@ $`\tau`$：다음에 의해 결정되는 전도모멘트감소계수
 
 ③ 최상층으로부터 10번째 층과 20번째 층 사이는 1.0과 0.8 사이를 직선보간한 값
 
-#### 7.2.8 층간변위 결정과 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
+#### 7.2.8 층간변위 결정과 $`P-\Delta`$효과
 
 ##### 7.2.8.1 층간변위의 결정
 
@@ -954,17 +954,17 @@ $$
 
 여기서, $`C_d`$：표 6.2-1에 의한 변위증폭계수
 
-<img src="../../assets/16d4c8222af22bc50765273c881da3c51a5af94fbc649bf0bfc25405995ad880.gif" alt="KCSC image">：지진력저항시스템의 탄성해석에 의한 층변위
+$`\delta_{xe}`$：지진력저항시스템의 탄성해석에 의한 층변위
 
-<img src="../../assets/b3bc09cc6230ebc830952bd796bc82315dcfa2fe71700afa9ad69c5e61062818.gif" alt="KCSC image">：표 2.2-1에 따른 건축물의 중요도계수
+$`I_E`$：표 2.2-1에 따른 건축물의 중요도계수
 
 표 8.2-1에 있는 허용층간변위에 대한 판정에 있어서 $`x`$층에서의 변위 $`\delta_y`$는 이 조항의 규정에 따라 산정하여야 한다.
 
 (3) 변위해석만을 목적으로 할 경우에는 건축물의 고유주기 $`\mathcal{T}`$의 산정에 7.2-3에 제시된 주기의 상한값을 적용할 필요는 없다.
 
-또한, 설계층간변위 $`\Delta`$는 $`P - \Delta`$효과에 의한 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
+또한, 설계층간변위 $`\Delta`$는 $`P - \Delta`$효과에 의한 증폭계수 $`a_d`$＝1.0$`/(1-\theta)`$를 곱하여 산정한다. 여기서, $`\theta`$는 7.2.8.2에 정의된 안정계수이다.
 
-##### 7.2.8.2 <img src="../../assets/7897c02021e787e2543a143b430f2f262f7558c119a786136c7d19e2d21f4211.gif" alt="KCSC image">효과
+##### 7.2.8.2 $`P-\Delta`$효과
 
 (1) 다음 식에 따라 산정한 안정계수 $`\theta`$가 0.1 이하인 경우에는 층전단력과 모멘트로 인한 부재력 및 층간변위의 산정에 $`P-\Delta`$효과를 고려하지 않아도 좋다.
 
@@ -972,11 +972,11 @@ $$
 \theta = \frac{P_x \Delta}{V_x h_{sx} C_d} \tag{7.2-14}
 $$
 
-여기서, <img src="../../assets/b4824ef0c0037ddafdae2adb72b8eefffa209f2d81d0b73fbddabf3b87515f25.gif" alt="KCSC image">：$`x`$층 및 그 상부층의 수직하중 합. 단, <img src="../../assets/b4824ef0c0037ddafdae2adb72b8eefffa209f2d81d0b73fbddabf3b87515f25.gif" alt="KCSC image"> 산정 시 각 하중의 하중계수는 1.0을 넘을 필요가 없다.
+여기서, $`P_y`$：$`x`$층 및 그 상부층의 수직하중 합. 단, $`P_y`$ 산정 시 각 하중의 하중계수는 1.0을 넘을 필요가 없다.
 
-<img src="../../assets/ec6b1f4c7c704cbb036519769b0696a7628fee1958bac3c8e67b746510a7b321.gif" alt="KCSC image">：$`V_x`$에 의한 설계층간변위
+$`\Delta`$：$`V_x`$에 의한 설계층간변위
 
-$`V_x`$：$`x`$층과 <img src="../../assets/ccb268be806752a9c73bc0eb761164edd1c8abaa28b293187c8841781e6b100e.gif" alt="KCSC image">층 사이의 지진하중 전단력
+$`V_x`$：$`x`$층과 $`x-1`$층 사이의 지진하중 전단력
 
 <img src="../../assets/ef2f52e3b39db2302fdfab64cd523f073c728682b7a32b66ade6d7b85cd30380.gif" alt="KCSC image">：$`x`$층 아래의 층높이
 
@@ -988,9 +988,9 @@ $$
 \theta_{max} = \frac{0.5}{\beta C_d} \leqq 0.25 \tag{7.2-15}
 $$
 
-여기서, $`\theta`$：$`x`$층과 <img src="../../assets/ccb268be806752a9c73bc0eb761164edd1c8abaa28b293187c8841781e6b100e.gif" alt="KCSC image">층 사이의 설계전단강도에 대한 소요전단강도의 비이며, 별도의 산정 없이 안전측으로 <img src="../../assets/9266ee9c96cd599570f250cedd13d2959ba9e07a9630d3e14b6c3823e51cf604.gif" alt="KCSC image">을 사용할 수 있다.
+여기서, $`\theta`$：$`x`$층과 $`x-1`$층 사이의 설계전단강도에 대한 소요전단강도의 비이며, 별도의 산정 없이 안전측으로 <img src="../../assets/9266ee9c96cd599570f250cedd13d2959ba9e07a9630d3e14b6c3823e51cf604.gif" alt="KCSC image">을 사용할 수 있다.
 
-(3)안정계수 $`\theta`$가 0.1보다 크고, $`\theta_{\max}`$ 이하일 경우에는 합리적인 방법으로 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석을 수행하여 층간변위와 부재력을 구하여야 한다. <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석 대신에 증폭계수 <img src="../../assets/df3ef0407628285c2bc4ca046a64d8f32351eb0157544783bd168420ba441b88.gif" alt="KCSC image">＝1.0<img src="../../assets/0c7224cff3b1de926e72ca27274e6ceaa029999c503241cbda2b53cc2e897144.gif" alt="KCSC image">를 곱하여 층간변위와 부재력을 증대하여 사용하여도 좋다.
+(3)안정계수 $`\theta`$가 0.1보다 크고, $`\theta_{\max}`$ 이하일 경우에는 합리적인 방법으로 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석을 수행하여 층간변위와 부재력을 구하여야 한다. <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석 대신에 증폭계수 $`a_d`$＝1.0$`/(1-\theta)`$를 곱하여 층간변위와 부재력을 증대하여 사용하여도 좋다.
 
 (4)<img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">효과가 자동적으로 고려되는 해석을 하더라도 식 (7.2-15)의 제한값을 만족하여야 한다. 이 경우에는 <img src="../../assets/ddfc28d3e5a355d6b08c08e4b7b8b42961b37ace7d050571463f197f7c96a5e1.gif" alt="KCSC image">해석에 의한 결과값으로 식 (7.2-14)의 $`\theta`$를 산정하고, 이 값을 (1＋$`\theta`$)로 나눈 값을 안정계수 $`\theta`$로 하여 식 (7.2-15)의 제한값을 검토하여도 좋다.
 
@@ -1108,7 +1108,7 @@ $$
 
 <img src="../../assets/d80e6229f507e7864fc9ea6b58592e79d7cd91a3fedffd3a4194475b5f905e36.gif" alt="KCSC image">：식 (7.3-1)에 의하여 산정된 $`m`$차 모드의 밑면전단력
 
-<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">,<img src="../../assets/0cd899a220dac33c720d6df86187677c60988acf4ee10f6d4b3b1ed2af21ad0a.gif" alt="KCSC image">：<img src="../../assets/e5118dba0cb207e42fc1d4f58e853a71c4591d40b887031ccda517b5e54b4d0d.gif" alt="KCSC image">층과 $`x`$층의 유효중량
+<img src="../../assets/0d1c52b5efc0db8839c32be894e30c32ff297534186c00406f51d6d8a0200e35.gif" alt="KCSC image">,<img src="../../assets/0cd899a220dac33c720d6df86187677c60988acf4ee10f6d4b3b1ed2af21ad0a.gif" alt="KCSC image">：$`\bar{i}`$층과 $`x`$층의 유효중량
 
 <img src="../../assets/d223e4649538cfb598e356716ec05a95d4f1b7832ca9d378f3cc5005ac32428e.gif" alt="KCSC image">：$`m`$차 모드벡터의 $`i`$층 성분
 
@@ -1122,7 +1122,7 @@ $$
 
 여기서, $`C_d`$：표 6.2-1에 의한 변위증폭계수
 
-<img src="../../assets/b3bc09cc6230ebc830952bd796bc82315dcfa2fe71700afa9ad69c5e61062818.gif" alt="KCSC image">：표 2.2-1에 따라 결정되는 중요도계수
+$`I_E`$：표 2.2-1에 따라 결정되는 중요도계수
 
 <img src="../../assets/41c1b32bd269191cb1b931394b1d68978b14e04c3c3cf1caa5fdffc075f0df40.gif" alt="KCSC image">：탄성해석으로 구한 $`m`$차 모드의 $`x`$층 질량중심의 변위
 
@@ -1280,7 +1280,7 @@ $$
 
 #### 8.3.1 수직시스템의 불연속
 
-(1) 표 5.3-2에 정의된 수직 비정형의 유형 V-5와 같이 횡력저항능력이 불연속이며, 약층의 강도가 바로 윗층 강도의 65% 미만인 구조물의 높이는 2층 또는 9m 이하이어야 한다. 단, 약층이 설계하중에 시스템초과강도계수 <img src="../../assets/0cb3d1785a70fdc5642573e5a58a12407f99d7e54c995d5732d68baa2acdc754.gif" alt="KCSC image">를 곱한 지진력을 지지할 수 있다면 높이 제한을 적용하지 않는다.
+(1) 표 5.3-2에 정의된 수직 비정형의 유형 V-5와 같이 횡력저항능력이 불연속이며, 약층의 강도가 바로 윗층 강도의 65% 미만인 구조물의 높이는 2층 또는 9m 이하이어야 한다. 단, 약층이 설계하중에 시스템초과강도계수 $`\Omega_0`$를 곱한 지진력을 지지할 수 있다면 높이 제한을 적용하지 않는다.
 
 #### 8.3.2 역추형 구조물
 
@@ -3442,7 +3442,7 @@ $$
 \delta_x = \frac{C_d \delta_{xe}}{I_E} \tag{19.4-1}
 $$
 
-여기서, <img src="../../assets/06c563a2dfcaa234d69909dec29a7e4e312ac0dc4ab5b6db0df251b36673365b.gif" alt="KCSC image">：표 19.3-1의 변위증폭계수
+여기서, $`C_d`$：표 19.3-1의 변위증폭계수
 
 $`\delta_{ye}`$：설계지진력을 사용하여 산정된 변위
 
