@@ -598,7 +598,7 @@ $$
 \frac{kl_u}{r} \le 29 - 12 (M_1 / M_2) \tag{4.2-14}
 $$
 
-여기서, <img src="../../assets/47b0dc4ac0d677d7b2d2ec6f5740401fd604bd268ef160404bbd9d2e570fe972.gif" alt="KCSC image">의 값은 기둥이 단일 곡률일 때 양(＋)으로 이중 곡률일 때 음(－)으로 취하며, <img src="../../assets/4dc526df3dac06a394ef0559b88729ea1e4c64aead8e45696ceb491f1d094b3e.gif" alt="KCSC image">는 35를 초과할 수 없다.
+여기서, $`M_1 / M_2`$의 값은 기둥이 단일 곡률일 때 양(＋)으로 이중 곡률일 때 음(－)으로 취하며, <img src="../../assets/4dc526df3dac06a394ef0559b88729ea1e4c64aead8e45696ceb491f1d094b3e.gif" alt="KCSC image">는 35를 초과할 수 없다.
 
 ##### 4.2.4.2 확대휨모멘트에 대한 일반 사항
 
