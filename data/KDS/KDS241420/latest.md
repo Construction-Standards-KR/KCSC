@@ -1782,9 +1782,9 @@ $$
 
 여기서, <img src="../../assets/f1baabc69c8d7e7e6e7f610ac40f66834a47ce00c4c2849caf042e9e16ad27e1.gif" alt="KCSC image">：위험단면에서의 계수전단력
 
-<img src="../../assets/41a0aa84af431c9e2b221f65bc626b5194e99481965408d3531ccb7a51b1c3d4.gif" alt="KCSC image">: 콘크리트가 부담하는 공칭전단강도
+$`V_c`$: 콘크리트가 부담하는 공칭전단강도
 
-<img src="../../assets/c99f278d4d6ab955fcff0fe972a6bbfb8299539b8f04b385a84766781cb70362.gif" alt="KCSC image">：전단철근이 부담하는 공칭전단강도
+$`V_s`$：전단철근이 부담하는 공칭전단강도
 
 ④ 작용하중에 의한 반력이 부재의 단부 부근에 압축력을 유발할 때, 지점면으로부터 <img src="../../assets/831c838548c6ab4f810e36bf0c50a0c404e83338c80bd390329444811fb2e80f.gif" alt="KCSC image">보다 작은 거리에 위치한 단면은 <img src="../../assets/831c838548c6ab4f810e36bf0c50a0c404e83338c80bd390329444811fb2e80f.gif" alt="KCSC image">지점에서 계산한 계수전단력 <img src="../../assets/f1baabc69c8d7e7e6e7f610ac40f66834a47ce00c4c2849caf042e9e16ad27e1.gif" alt="KCSC image">에 대해 전단설계를 한다.
 
@@ -1900,7 +1900,7 @@ $$
 V_s = \frac{A_v f_y d}{s} \tag{4.5-39}
 $$
 
-여기서, <img src="../../assets/b64362871bad16aecfbd1ab37451148a296b77786d7899d6d3a4ccf9e48408d3.gif" alt="KCSC image">는 간격 s내에 있는 전단철근의 단면적이다. <img src="../../assets/c99f278d4d6ab955fcff0fe972a6bbfb8299539b8f04b385a84766781cb70362.gif" alt="KCSC image">는 <img src="../../assets/d15e0658247955539997a56b3579ad1841c1ed61323d02583bbfd17a26e3494f.gif" alt="KCSC image">보다 크게 취해서는 안 되고, d를 0.8$`h`$보다 작게 취할 필요는 없다.
+여기서, <img src="../../assets/b64362871bad16aecfbd1ab37451148a296b77786d7899d6d3a4ccf9e48408d3.gif" alt="KCSC image">는 간격 s내에 있는 전단철근의 단면적이다. $`V_s`$는 <img src="../../assets/d15e0658247955539997a56b3579ad1841c1ed61323d02583bbfd17a26e3494f.gif" alt="KCSC image">보다 크게 취해서는 안 되고, d를 0.8$`h`$보다 작게 취할 필요는 없다.
 
 나. 전단철근의 간격 s는 0.75 $`\hbar`$ 또는 600 mm보다 커서는 안 된다. 다만 $`V_s`$가 <img src="../../assets/9e897264be9a682b67e2d48225102cf07020b5a29456de553a0eada32dfaa112.gif" alt="KCSC image">를 초과하면 최대 철근간격은 1/2로 감소시킨다.
 
