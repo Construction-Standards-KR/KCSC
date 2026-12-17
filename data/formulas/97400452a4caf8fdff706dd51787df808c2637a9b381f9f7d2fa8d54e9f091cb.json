@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "B / C = \\frac{G_w - C_w - (G_o - C_o)}{I + O \\& M} = \\frac{(G_w - G_o) - (C_w - C_o)}{I + O \\& M} = \\frac{\\text{증가농업순수익}}{\\text{투자} + \\text{유지관리비}}"
+}

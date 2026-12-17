@@ -1522,7 +1522,7 @@ $$
 
 ·저 릴랙세이션 강연선(1ow relaxation strands)       <img src="../../assets/87ee757b7769e3f9e0ea3532f34d5ab4c912dc21f0d41f6c632ef2bf67c21e58.gif" alt="KCSC image">
 
-정착장치의 활동에 의한 손실을 상쇄하기 위해서 짧은 시간동안에 응력이 <img src="../../assets/1f9d656d5372e0e321892d5c40e9b5ae9127bd6770a81bce7a81ca153f3fb8c2.gif" alt="KCSC image">까지 증가하는 것을 허용하며, 정착후의 응력은 위의 값을 초과하지 않아야 한다.
+정착장치의 활동에 의한 손실을 상쇄하기 위해서 짧은 시간동안에 응력이 $`0.80 f_{pu}`$까지 증가하는 것을 허용하며, 정착후의 응력은 위의 값을 초과하지 않아야 한다.
 
 ㉯ 포스트텐션 부재                                  <img src="../../assets/74f763e944a8e9b5b82be250c94fa4e619eceec0e21a648f4aa8029b38a71a2c.gif" alt="KCSC image">
 
@@ -1536,7 +1536,7 @@ $$
 
 ㉮ 압축응력
 
-·프리텐션 부재            <img src="../../assets/410897a2acd61ff6bb1715c264fe7c6ba4e2307ecb13dc941f68b6ede63fe060.gif" alt="KCSC image">
+·프리텐션 부재            $`0.60 f_{ci}`$
 
 ·포스트텐션 부재          <img src="../../assets/e9ade4134e65b8a150b78a9c0033af5dbd857aa6dbbde99eca986c947a155e02.gif" alt="KCSC image">
 
@@ -1648,7 +1648,7 @@ $$
 
 (4) PS강재의 응력($`f_{ps}`$)
 
-① 변형률 적합방법 등의 자세한 해석을 수행하여 얻은 정확한 강재의 응력 $`f_{ps}`$값을 모르는 경우에 대하여 $`f_{pe}`$의 값이 <img src="../../assets/f926279656c40338c28b7645b906949ebdd81986051b12997647e203da223e53.gif" alt="KCSC image">이상이면 $`f_{ps}`$값을 식 (4.5-22)와 같이 근사적으로 취한다.
+① 변형률 적합방법 등의 자세한 해석을 수행하여 얻은 정확한 강재의 응력 $`f_{ps}`$값을 모르는 경우에 대하여 $`f_{pe}`$의 값이 $`0.5 f_{pu}`$이상이면 $`f_{ps}`$값을 식 (4.5-22)와 같이 근사적으로 취한다.
 
 가. PS긴장재가 부착된 부재
 
