@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "V = \\frac{q \\times A \\times N}{(P_2 + 1) - (P_1 + 1)}"
+}

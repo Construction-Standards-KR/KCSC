@@ -1074,7 +1074,7 @@ $$
 
 여기서, <img src="../../assets/c522fa694e6a899569f3cc607f45fce06d0ab2351dd201a7c87deab10ba0cde2.gif" alt="KCSC image">：표 2.2-1에 따라 결정되는 중요도계수
 
-<img src="../../assets/5e24513af1c612f8143894a98cef0ed3ce4bca376a095d73e906f900b93e2f10.gif" alt="KCSC image">：설계스펙트럼 또는 대지특성에 맞는 응답스펙트럼에 따라 결정되는 모드별 주기 <img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">에 대응하는 모드 설계스펙트럼가속도
+<img src="../../assets/5e24513af1c612f8143894a98cef0ed3ce4bca376a095d73e906f900b93e2f10.gif" alt="KCSC image">：설계스펙트럼 또는 대지특성에 맞는 응답스펙트럼에 따라 결정되는 모드별 주기 $`T_{m}`$에 대응하는 모드 설계스펙트럼가속도
 
 $`R`$：표 6.2-1에 의한 반응수정계수
 
@@ -1090,7 +1090,7 @@ $`R`$ ：표 6.2-1에 의한 반응수정계수
 
 $`S_{Ds}`$：4.2에 의한 단주기 설계스펙트럼가속도
 
-<img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">：$`m`$차 모드의 진동주기
+$`T_{m}`$：$`m`$차 모드의 진동주기
 
 ##### 7.3.3.3 모드 층지진력, 변위, 층간변위
 
@@ -1136,7 +1136,7 @@ $$
 
 $`g`$ ：중력가속도
 
-<img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image">：<img src="../../assets/2eb06d82d83b0ffa850456784e7c4c5fbc2c8f32249e829dab600caa100800b6.gif" alt="KCSC image">차 모드의 진동주기
+$`T_{m}`$：<img src="../../assets/2eb06d82d83b0ffa850456784e7c4c5fbc2c8f32249e829dab600caa100800b6.gif" alt="KCSC image">차 모드의 진동주기
 
 <img src="../../assets/0cd899a220dac33c720d6df86187677c60988acf4ee10f6d4b3b1ed2af21ad0a.gif" alt="KCSC image">：$`x`$층의 유효중량
 

@@ -1148,9 +1148,9 @@ b. 플라이트 컨베이어 : 20° 이하 경사각을 유지한다.
 
 ② 소화조에 유입되는 유기물의 온도를 소화에 적정 온도로 높이기 위한 요구되는 열량은 다음식과 같다.
 
-<img src="../../assets/7bad78d38910ce1086fa6113908f7c6e7c56136e91b90f6095397680eed1d0fe.gif" alt="KCSC image">
+$`Q_1 = C Q_i (T_p - T_s) \times 1,000`$
 
-<img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image"> : 유입유기물 온도를 소화온도까지 상승시키는데 필요한 열량(kcal/hr)
+$`Q_1`$ : 유입유기물 온도를 소화온도까지 상승시키는데 필요한 열량(kcal/hr)
 
 C : 유기물의 비열 (≒ 1 kcal/(kg·℃))
 
@@ -1166,9 +1166,9 @@ $`T_s`$ : 유입 유기물의 온도(℃)
 
 가. 단일조의 경우
 
-<img src="../../assets/2978e59df5fa156544f6a3862a731887c4e9fc337b438c8e952685ec9b9d01f8.gif" alt="KCSC image">
+$`Q_2 = [\Sigma K_1 \times A_1 (T_D - T_A) + \Sigma K_2 \times A_2 (T_D - T_B)] \times 1\cdot 2`$
 
-<img src="../../assets/467f3ef4ca50ff9b8b17aac92facb6bc6176876203ca751f9754fbadc0a43a85.gif" alt="KCSC image"> : 소화조 외부로 방사되는 열량(kcal/hr)
+$`Q_2`$ : 소화조 외부로 방사되는 열량(kcal/hr)
 
 $`A_1`$ : 소화조 벽면 등의 방열 면적(m2)
 
@@ -1178,31 +1178,31 @@ $`K_1`$ : 소화조 벽면, 덮개 등의 총열전달계수 (kcal/(m2·℃·hr)
 
 $`K_2`$ : 소화조 바닥벽 등의 총열전달계수 (kcal/(m2·℃·hr))
 
-<img src="../../assets/cd09cbe5d51bcef09af73b64765ec1223069cbc971f7be4c4a85538d89296049.gif" alt="KCSC image"> : 대기 온도 (℃)
+$`T_A`$ : 대기 온도 (℃)
 
-<img src="../../assets/21af9900a17ab2618c7dd7ac9f2bd7271d2c3b0a87dd97217ea0cb86ab51570c.gif" alt="KCSC image"> : 땅속 온도 (℃)
+$`T_B`$ : 땅속 온도 (℃)
 
 나. 이중조의 경우
 
-<img src="../../assets/85344d0d0a2891f073a28ee23b1d9e69bc6f0b48e223e61dda0573f55cd02a30.gif" alt="KCSC image">
+$`Q_2 = [\Sigma K_1 \times A_1 (T_D - T_A) + \Sigma K_2 \times A_2 (T_D - T_B) + \Sigma K_3 \times A_3 (T_D - T_1)] \times 1\cdot 2`$
 
-<img src="../../assets/467f3ef4ca50ff9b8b17aac92facb6bc6176876203ca751f9754fbadc0a43a85.gif" alt="KCSC image"> : 소화조 외부로 방사되는 열량(kcal/hr)
+$`Q_2`$ : 소화조 외부로 방사되는 열량(kcal/hr)
 
 $`A_1`$ : 내측조 지붕 등의 방열 면적(m2)
 
 $`A_2`$ : 내측 바닥벽 등의 방열 면적(m2)
 
-<img src="../../assets/1fb4b2fee856003216517e0a35358b66da876530d3240b1b1d643fe57306360e.gif" alt="KCSC image"> : 내측 벽면 등의 방열 면적(m2)
+$`A_3`$ : 내측 벽면 등의 방열 면적(m2)
 
 $`K_1`$ : 내측조 지붕 등의 총열전달계수 (kcal/(m2·℃·hr))
 
 $`K_2`$ : 내측 바닥벽 등의 총열전달계수 (kcal/(m2·℃·hr))
 
-<img src="../../assets/b5b449f8d383e2495f4bc4ab4a9ff74547634a799caa035186b6b713c47f008b.gif" alt="KCSC image"> : 내측 벽면 등의 총열전달계수 (kcal/(m2·℃·hr))
+$`K_{3}`$ : 내측 벽면 등의 총열전달계수 (kcal/(m2·℃·hr))
 
-<img src="../../assets/cd09cbe5d51bcef09af73b64765ec1223069cbc971f7be4c4a85538d89296049.gif" alt="KCSC image"> : 대기 온도 (℃)
+$`T_A`$ : 대기 온도 (℃)
 
-<img src="../../assets/21af9900a17ab2618c7dd7ac9f2bd7271d2c3b0a87dd97217ea0cb86ab51570c.gif" alt="KCSC image"> : 땅속 온도 (℃)
+$`T_B`$ : 땅속 온도 (℃)
 
 $`T_1`$ : 외측조의 유기물 온도 (℃)
 
@@ -1210,41 +1210,41 @@ $`T_1`$ : 외측조의 유기물 온도 (℃)
 
 ④ 열교환기 등의 방사열량은 다음 식으로 계산한다.
 
-<img src="../../assets/61d18b2a9811f5555a105af4b75a629e9c523d9f59fbef29a3030cb8080f95b7.gif" alt="KCSC image">
+$`Q_{3} = \sum K \times A (T_{m} - T_{A}) \times 1\cdot 2`$
 
-<img src="../../assets/052283c2adfc38fb3d670a64a0940ff17187e8fd7dafad2169e3c7041c964acc.gif" alt="KCSC image"> : 열교환기에서 외계로 방사되는 열량(kcal/hr)
+$`Q_{3}`$ : 열교환기에서 외계로 방사되는 열량(kcal/hr)
 
 $`A`$ : 열교환기의 방열면적(m2)
 
 $`K'`$ : 열교환기의 총열전달계수 (kcal/(m2·℃·hr))
 
-<img src="../../assets/1e73c66fc04b4a770b96cfd1e22e52ccc715d881e7ec1fb5e6da5bde7d61352a.gif" alt="KCSC image"> : 보일러 출구와 입구에서의 온수온도의 평균치, 보일러 출구와 조 입구에서의 증기온도의 평균치 온도 (℃)
+$`T_{m}`$ : 보일러 출구와 입구에서의 온수온도의 평균치, 보일러 출구와 조 입구에서의 증기온도의 평균치 온도 (℃)
 
 ⑤ 따라서, 온수, 증기, 가온 배관 등의 열손실을 고려한 소화조의 가온열량 및 보일러 소요발생열량은 다음식으로 계산한다.
 
 가. 소화조 가온열량
 
-<img src="../../assets/631de0b81b0e66fcc2ef0f63e69bc636c1ef6b25e29b9e6be77f7bb92c377dc2.gif" alt="KCSC image">
+$`Q_{IN} = Q_{1} + Q_{2}`$
 
-<img src="../../assets/d303d06b7ccc5ec34a85031e4961e18c6ceeebd912b3b49a60f389c84a7bb946.gif" alt="KCSC image"> : 유입유기물 온도를 소화온도까지 상승시키는데 필요한 열량(kcal/hr)
+$`Q_1`$ : 유입유기물 온도를 소화온도까지 상승시키는데 필요한 열량(kcal/hr)
 
-<img src="../../assets/467f3ef4ca50ff9b8b17aac92facb6bc6176876203ca751f9754fbadc0a43a85.gif" alt="KCSC image"> : 소화조 외부로 방사되는 열량(kcal/hr)
+$`Q_2`$ : 소화조 외부로 방사되는 열량(kcal/hr)
 
 나. 보일러 소요발생열량
 
-<img src="../../assets/8915ac57a17a725aeb5f0a3ca7218603c75685067b69a74e7356fd9d76ae5732.gif" alt="KCSC image">
+$`Q_{\max} = Q_{1,\max} + Q_{2,\max} + Q_{3,\max}`$
 
-<img src="../../assets/069f2862df2e6546a4f9b698b776838c8097301f9e7df4dee27f8da781b1b105.gif" alt="KCSC image"> : 유입유기물 온도를 소화온도까지 상승시키는 최대열량(kcal/hr)
+$`Q_{1,\max}`$ : 유입유기물 온도를 소화온도까지 상승시키는 최대열량(kcal/hr)
 
-<img src="../../assets/17ab39661a1ef1be938e552c2f436c467d09183399b8ed6599fd8f9edd5fc88d.gif" alt="KCSC image"> : 소화조 외부로 방사되는 최대열량(kcal/hr)
+$`Q_{2,\max}`$ : 소화조 외부로 방사되는 최대열량(kcal/hr)
 
-<img src="../../assets/51e31012d65e4bbd5acf3e16349193a70d3a0647c09a1732e032436bf7b14526.gif" alt="KCSC image"> : 열교환기 등의 방사되는(외부가온식의 경우) 최대열량(kcal/hr)
+$`Q_{3,\max}`$ : 열교환기 등의 방사되는(외부가온식의 경우) 최대열량(kcal/hr)
 
 ⑥ 소화조의 가온에 소요되는 최대열량은 중온소화에서는 35~37℃, 고온소화인 경우 55℃ 정도로 유지되도록 하며 유기물의 부하에 따라 소화온도가 조정되도록 한다.
 
 ⑦ 보온재를 2종 이상 조합하여 사용하는 경우의 열전달계수는 아래 식을 이용하여 계산한다.
 
-<img src="../../assets/035f4bd39b5f9ec444db02788a2e83ce1ccf0e24599597c0cc3a23a64faab5cb.gif" alt="KCSC image">
+$`\frac{1}{K} = \frac{1}{\alpha_{1}} + \frac{\delta_{1}}{\lambda_{1}} + \frac{\delta_{2}}{\lambda_{2}} + \frac{1}{\alpha_{2}}`$
 
 K : 총열전달계수 (kcal/(m2․℃․hr))
 
@@ -1260,7 +1260,7 @@ K : 총열전달계수 (kcal/(m2․℃․hr))
 
 가. 보일러의 용량은 아래식과 같이 계산한다.
 
-<img src="../../assets/68aa74341f728bae82d4225d30d76fe11b06219c21f938e1dc6151f52b829e8a.gif" alt="KCSC image">
+$`G_{e} = \frac{G(I' - I_{1})}{I}`$
 
 Ge : 보일러의 용량(대당 증발량) (kg/hr)
 
@@ -1280,9 +1280,9 @@ Qmax : 보일러의 필요발생열량 (kcal/hr)
 
 나. 온수보일러의 용량은 아래식과 같다.
 
-<img src="../../assets/5215361dd1fa5b03a94d6f015f31c79e0246b48b824d04bebc998f07842d1305.gif" alt="KCSC image">
+$`Q_{H} = \frac{Q_{\max}(I_{H} - I_{1})}{I_{H} - I'}`$
 
-<img src="../../assets/22e6cccf8c7d58aeda7dff1e3f2895f955ba0c65e861ab6929b181800a9c4d65.gif" alt="KCSC image"> : 온수보일러 용량 (kcal/hr)
+$`Q_H`$ : 온수보일러 용량 (kcal/hr)
 
 $`I_H`$ : 온수보일러 상용 사용온도에서의 엔탈피(kcal/kg)
 
@@ -1530,9 +1530,9 @@ VS 기준 : 0.5 ~ 2.5 kg VSin/m3·day
 
 다. 바이오가스의 온도를 제거하기 위한 필요 전열면적을 산출한다.
 
-<img src="../../assets/da960cf3409bcee77958a3302d47c065d3ea39a20632952625e66fb94b9228c4.gif" alt="KCSC image">
+$`Q = AK \Delta T (LMTD)`$
 
-<img src="../../assets/58ce36ade03a1d5cbba857603688424124f052b1c609962bcd4ed611bd15c865.gif" alt="KCSC image">
+$`\Delta T [LMTD] = \frac{\Delta T_a - \Delta T_b}{\ln (\frac{\Delta T_a}{\Delta T_b})}`$
 
 Q : 열량(kcal)
 

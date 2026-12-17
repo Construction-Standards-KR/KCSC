@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q_2 = [\\Sigma K_1 \\times A_1 (T_D - T_A) + \\Sigma K_2 \\times A_2 (T_D - T_B) + \\Sigma K_3 \\times A_3 (T_D - T_1)] \\times 1\\cdot 2"
+}

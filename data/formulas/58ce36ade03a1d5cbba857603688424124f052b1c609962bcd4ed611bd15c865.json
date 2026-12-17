@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\Delta T [LMTD] = \\frac{\\Delta T_a - \\Delta T_b}{\\ln (\\frac{\\Delta T_a}{\\Delta T_b})}"
+}
