@@ -334,7 +334,7 @@ $`v`$：포아송비
 
 ① PS강재의 특성 중 고려할 사항은 다음과 같다.
 
-가. 긴장재의 공칭 단면적, <img src="../../assets/8fe78937fe435e95cbdefa7e4b0528aefdb2fcc96d6a5d53ba0c2c767a3d20f5.gif" alt="KCSC image">
+가. 긴장재의 공칭 단면적, $`A_p`$
 
 나. 긴장재의 인장강도($`f_{pu}`$) 및 항복강도($`f_{pu}`$)
 
@@ -346,9 +346,9 @@ $`v`$：포아송비
 
 바. 종방향 탄성계수
 
-②PS강재의 온도팽창계수는 <img src="../../assets/7ba04fabcf7a88a2f335fe481345cff3dfad2a1a608f324360b54d0001e0fed0.gif" alt="KCSC image">/$`^{\circ}\mathrm{C}`$의 값을 사용한다.
+②PS강재의 온도팽창계수는 $`10.0\times 10^{-6}`$/$`^{\circ}\mathrm{C}`$의 값을 사용한다.
 
-③PS강재의 종방향탄성계수(<img src="../../assets/d7ee772022c69011a4cbf3d04e60b85391be6e93d0c22fa2d23f465f25ec8823.gif" alt="KCSC image">)는 PS강선인 경우나 PS강연선 모두 200,000 MPa의 값을 사용한다.
+③PS강재의 종방향탄성계수($`E_p`$)는 PS강선인 경우나 PS강연선 모두 200,000 MPa의 값을 사용한다.
 
 ④ PS강재는 고강도의 강재로서 시험에 의하여 그 품질이 확인된 것이어야 하며 저 릴랙세이션 강재를 사용해야 한다.
 
@@ -440,7 +440,7 @@ $$
 
 (4) 교량의 신축
 
-① 일반적으로 단순지간에서는 지간길이가 12 <img src="../../assets/0e5f7096d2a2a0f6fd081c1463d2c57f470f41f3f67feebd6698bca7bd3418ca.gif" alt="KCSC image">를 초과할 때는 온도변화에 대해 고려해야 한다.
+① 일반적으로 단순지간에서는 지간길이가 12 $`m`$를 초과할 때는 온도변화에 대해 고려해야 한다.
 
 ② 연속교량에서는 설계 시 온도응력 또는 로커, 활동판, 탄성패드(elastomeric pad) 등을 사용하는 방법으로 온도이동 조절을 고려해야 한다.
 
@@ -454,11 +454,11 @@ $$
 
 가. 대칭 T형거더의 경우
 
-유효폭<img src="../../assets/30407d33328b6d32244aa84ed7672def48f57946a5ee04713551c1f7972eb819.gif" alt="KCSC image">는 <img src="../../assets/b0758dd3614c7d848a4c83d1cd45810ce3e22304bb7133705b89fc5cf1fe281c.gif" alt="KCSC image">, 양쪽 슬래브의 중심간 거리, 거더 경간의 1/4  가운데 가장 작은 값으로 해야 한다. 여기서 <img src="../../assets/6c61e0cf3bc878f3ab5cf1ac1c07f5a208f9f8efa0259b1040451125a4de4912.gif" alt="KCSC image">는 거더의 복부폭, <img src="../../assets/ec67b397098dd867ee8267c2f40249aaba592e4c6b76670818a42e723a8797c0.gif" alt="KCSC image">는 플랜지의 두께이다.
+유효폭$`b`$는 $`12h_f+b_w`$, 양쪽 슬래브의 중심간 거리, 거더 경간의 1/4  가운데 가장 작은 값으로 해야 한다. 여기서 $`b_w`$는 거더의 복부폭, $`h_f`$는 플랜지의 두께이다.
 
 나. 반T형거더의 경우
 
-유효폭<img src="../../assets/11548eb11abe56ca45bbdf9e11cfd7f15ac5080ba9e158000d8df89fca2e9d9b.gif" alt="KCSC image">는 <img src="../../assets/f330e3c7b0cab1ac9c7e98b1d2683c2b1ea01b6c7fb78ea68992fba09e1055c3.gif" alt="KCSC image">, 거더경간/12<img src="../../assets/5e28262c98405bf3c90738749f306c13d2ef79edb1a8cf17eef82b91282279e0.gif" alt="KCSC image">, 인접거더와의 순경간/2<img src="../../assets/5e28262c98405bf3c90738749f306c13d2ef79edb1a8cf17eef82b91282279e0.gif" alt="KCSC image"> 가운데 가장 작은 값으로 해야 한다. 여기서 $`b_w`$은 거더의 복부폭에 돌출된 플랜지의 길이를 더한 거리이다.
+유효폭$`b`$는 $`6h_f+b_w`$, 거더경간/12$`+b_w`$, 인접거더와의 순경간/2$`+b_w`$ 가운데 가장 작은 값으로 해야 한다. 여기서 $`b_w`$은 거더의 복부폭에 돌출된 플랜지의 길이를 더한 거리이다.
 
 다. 독립 T형거더의 경우
 
@@ -532,55 +532,55 @@ $$
 
 (2) 기호
 
-<img src="../../assets/ed0336342e9d30bcf81cb83d7270e83dc3057a3ad6e6439104fe743bf4b5ee96.gif" alt="KCSC image">  = 전단전달에 저항하는 콘크리트의 단면적($`\text{mm}^2`$)
+$`A_c`$  = 전단전달에 저항하는 콘크리트의 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/4254292f019434aa113c2c3ade7a41099d58425b38f439939def0a9ca17c587f.gif" alt="KCSC image"> = 콘크리트 단면의 바깥 둘레로 둘러싸인 단면적. 뚫린 단면에서도 뚫린 면적을 포함함($`\text{mm}^2`$)
+$`A_{cp}`$ = 콘크리트 단면의 바깥 둘레로 둘러싸인 단면적. 뚫린 단면에서도 뚫린 면적을 포함함($`\text{mm}^2`$)
 
-<img src="../../assets/732eda635ee3ef53e5ae86738abb8bc5b954d7359a078b752225131e6447bb7e.gif" alt="KCSC image">  = 브래킷이나 내민받침에서 계수휨모멘트
+$`A_j`$  = 브래킷이나 내민받침에서 계수휨모멘트
 
-\[<img src="../../assets/c6c8ea87aeba1d81a84aaaf979f3cad793926eb471915c836e4d53defae7867f.gif" alt="KCSC image">\]에 저항하는 철근의 단면적($`\text{mm}^2`$)
+\[$`V_u a_v + N_{uc}(h-d)`$\]에 저항하는 철근의 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/71be8e4f9acaf5b0edd6236405dda37dcb995f445d9a0501e33ea3eebb0ce326.gif" alt="KCSC image">  = 단면의 총단면적($`\text{mm}^2`$)
+$`A_g`$  = 단면의 총단면적($`\text{mm}^2`$)
 
-<img src="../../assets/2b3e737913054a29ef4c41543ab4600e54fdddabac3a68a7cc37599b6e081074.gif" alt="KCSC image">  = 비틀림에 저항하는 종방향 철근의 전체단면적($`\text{mm}^2`$)
+$`A_i`$  = 비틀림에 저항하는 종방향 철근의 전체단면적($`\text{mm}^2`$)
 
-<img src="../../assets/7e969710575450cec007be14a326c443f0bbac2e61b376f06d35ad81c4b7c16b.gif" alt="KCSC image">  = 브래킷이나 내민받침에서 인장력<img src="../../assets/034b35f51f65ed68fd5d54707f35a5f1c7acee2411837977d26efee539f66a3a.gif" alt="KCSC image">에 저항하는 철근의 면적($`\text{mm}^2`$)
+$`A_n`$  = 브래킷이나 내민받침에서 인장력$`N_{uc}`$에 저항하는 철근의 면적($`\text{mm}^2`$)
 
-<img src="../../assets/d46d4742509539eec7bacb5b892bd4dde09a60c95de8e941601ae7313d046270.gif" alt="KCSC image"> = 가장 바깥의 비틀림 저항철근의 중심선으로 폐합된 면적($`\text{mm}^2`$)
+$`A_{oh}`$ = 가장 바깥의 비틀림 저항철근의 중심선으로 폐합된 면적($`\text{mm}^2`$)
 
-<img src="../../assets/245718995c71e0fa7e3b2665e26b2deb1d6c1f789304142d970fa044fac2acde.gif" alt="KCSC image">  = 인장철근의 단면적($`\text{mm}^2`$)
+$`A_s`$  = 인장철근의 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/ee9eb255a2202b55c9614afb39e4a66b294c3055ab3539b7f77285b31bd62294.gif" alt="KCSC image"> = 압축철근의 단면적($`\text{mm}^2`$)
+$`A_s'`$ = 압축철근의 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/cac561b3c5d4d66768390daf710c855fdc042d79f094b7cdb9569c21ecd17c21.gif" alt="KCSC image"> = 축방향 철근의 총단면적($`\text{mm}^2`$)
+$`A_{st}`$ = 축방향 철근의 총단면적($`\text{mm}^2`$)
 
-<img src="../../assets/c7ca6328d6a50d51ee9ca0dd1fd196b43ffc8ef56c09f014219e55a5fb65afc2.gif" alt="KCSC image">  = 거리<img src="../../assets/98ec98a7dbd83b9f58209d31a705a978e86333a02a4e592cbb7e2a0156c081f1.gif" alt="KCSC image">내의 비틀림에 저항하는 폐쇄스터럽의 다리 1개의 면적($`\text{mm}^2`$)
+$`A_t`$  = 거리$`s`$내의 비틀림에 저항하는 폐쇄스터럽의 다리 1개의 면적($`\text{mm}^2`$)
 
-<img src="../../assets/75914019c6f7f169400f309308e6eb7a89baef6aa10bdf47cec0a4b66fcf66f6.gif" alt="KCSC image">  = 거리 <img src="../../assets/98ec98a7dbd83b9f58209d31a705a978e86333a02a4e592cbb7e2a0156c081f1.gif" alt="KCSC image">내의 전단철근의 단면적 또는 깊은 보의 경우 간격 <img src="../../assets/98ec98a7dbd83b9f58209d31a705a978e86333a02a4e592cbb7e2a0156c081f1.gif" alt="KCSC image">내의 휨인장철근에 수직한 전단철근의 전체 단면적($`\text{mm}^2`$)
+$`A_v`$  = 거리 $`s`$내의 전단철근의 단면적 또는 깊은 보의 경우 간격 $`s`$내의 휨인장철근에 수직한 전단철근의 전체 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/70fb6f9c8c17a1bb5dec11d7e6c15bf78bcf6c67f7c95b371793b7bd532920d5.gif" alt="KCSC image">   = 등가사각형 응력분포의 깊이
+$`a`$   = 등가사각형 응력분포의 깊이
 
-<img src="../../assets/9f5c8b93047ca56cd545c8a44f57564f13af679aeebcffc7dcdeed4e8edb762d.gif" alt="KCSC image">   = 단면의 폭
+$`b`$   = 단면의 폭
 
-<img src="../../assets/c7d59fdbdc2274340474677272ca90f854499ae868241cc11f9193a748615e0d.gif" alt="KCSC image">  = 수평전단을 고려할 때의 접촉면의 단면폭(mm)
+$`b_v`$  = 수평전단을 고려할 때의 접촉면의 단면폭(mm)
 
-<img src="../../assets/7f7897ed43a76360fe1dcacb94927da36ace20f7d398ab553d4bdc2ee1e3221e.gif" alt="KCSC image">  = 복부의 폭
+$`b_w`$  = 복부의 폭
 
-<img src="../../assets/5f5ffc4706aa099cb428aaf2d2b6220242bc16bc74b8ba131afa0b8ac4567dab.gif" alt="KCSC image"> = 등가모멘트 수정계수
+$`C_m`$ = 등가모멘트 수정계수
 
-<img src="../../assets/ed907dea96d9e80023aeb50e1bfc58cb1cb1f2d24e2174282bb7276917abcf98.gif" alt="KCSC image">   = 최대 압축변형률이 발생하는 연단에서 중립축까지의 수직거리
+$`c`$   = 최대 압축변형률이 발생하는 연단에서 중립축까지의 수직거리
 
 $`d`$   = 압축연단에서 인장철근의 중심까지의 거리(유효깊이)
 
 $`d'`$  = 압축연단에서 압축철근의 중심까지의 거리
 
-<img src="../../assets/3c1b882ef46e54d92aa10d570fb7ad7ded28c89c49f1118aa7f6b00e9b9a0505.gif" alt="KCSC image">  = 총단면의 중심에서부터 압축철근의 중심까지의 거리
+$`d''`$  = 총단면의 중심에서부터 압축철근의 중심까지의 거리
 
-<img src="../../assets/a9ca4a0d5eceae72caf2643c1566b96ee302cb733963ee9104a2824d0e197579.gif" alt="KCSC image">  = 철근의 탄성계수(MPa)
+$`E_s`$  = 철근의 탄성계수(MPa)
 
-<img src="../../assets/510b1e9da9e94850d7d2de00f769121cc6e5866dc5c3c68dada16938e8f8283b.gif" alt="KCSC image">  = 콘크리트의 설계기준압축강도(MPa)
+$`f_{ck}`$  = 콘크리트의 설계기준압축강도(MPa)
 
-<img src="../../assets/f03fdc3adc7d8ebcb4ff7a04352e81812ce545449154d2265d716bf762a9c650.gif" alt="KCSC image">  = 경량 콘크리트의 평균쪼갬인장강도(MPa)
+$`f_{ct}`$  = 경량 콘크리트의 평균쪼갬인장강도(MPa)
 
 <img src="../../assets/eedd9817839224951be5609f809d8b6c67aacc7cb84873c5e83ada34f75a0427.gif" alt="KCSC image"> = 평형변형률 상태의 압축철근의 응력(MPa)
 
@@ -750,7 +750,7 @@ $$
 
 마. 4.4.4(2)에서 $`d'`$는 긴장재와 종방향 인장철근의 중심에서 압축측 연단까지의 거리이며, 프리스트레스트콘크리트 부재의경우 <img src="../../assets/10de90c068dfa0c33b3cb96cce78764a34770189c479dfc33736af86d2a42d17.gif" alt="KCSC image"> 이상이어야 한다.
 
-바. 수평전단력은 합성부재의 임의 요소에서의 압축력이나 인장력의 실제 변화량을 계산하여 구하며,  이러한 힘은 이를 지지하는 요소에 수평전단력으로 전달할 수 있도록 조치하여야 한다. 계수수평전단력은 4.4.4(2)②에 규정된 수평전단강도 <img src="../../assets/c6344a9f3e6c6256a39d316e0e14b00bffe26decfb105fd92e11e9c270e1fe95.gif" alt="KCSC image"> 이하이어야 한다. 이때, <img src="../../assets/c5573ca220d6e446bbf363bf3a53316b7c30cdaad532e75a952c901c8b4b02b0.gif" alt="KCSC image">대신에 접촉면적 <img src="../../assets/ed0336342e9d30bcf81cb83d7270e83dc3057a3ad6e6439104fe743bf4b5ee96.gif" alt="KCSC image">를 사용해야 한다.
+바. 수평전단력은 합성부재의 임의 요소에서의 압축력이나 인장력의 실제 변화량을 계산하여 구하며,  이러한 힘은 이를 지지하는 요소에 수평전단력으로 전달할 수 있도록 조치하여야 한다. 계수수평전단력은 4.4.4(2)②에 규정된 수평전단강도 <img src="../../assets/c6344a9f3e6c6256a39d316e0e14b00bffe26decfb105fd92e11e9c270e1fe95.gif" alt="KCSC image"> 이하이어야 한다. 이때, <img src="../../assets/c5573ca220d6e446bbf363bf3a53316b7c30cdaad532e75a952c901c8b4b02b0.gif" alt="KCSC image">대신에 접촉면적 $`A_c`$를 사용해야 한다.
 
 사. 수평전단력에 저항하는 전단연결재를 4.4.4(2)②바에 만족되도록 설계할 때, 부재축을 따라 전단연결재의 간격과 단면적은 부재 내의 전단력 분포를 반영하여 결정하여야 한다.
 
