@@ -226,7 +226,7 @@ $$
 Q = C L_e H_e^{3/2} \tag{4.2-3}
 $$
 
-식에서, $`Q`$ : 유량(<img src="../../assets/8dd729387dce1270b78ecaa7caf3e866140b440698c2b4efe978c5eedb00dd51.gif" alt="KCSC image">)
+식에서, $`Q`$ : 유량($`m^3/s`$)
 
 $`c`$ : 유량계수
 
