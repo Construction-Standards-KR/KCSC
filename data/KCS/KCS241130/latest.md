@@ -588,7 +588,7 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 
 (6)거더의 솟음은 긴장력 도입 전, 후와 가설 직전 단계에서 각각 측정하는 것을 원칙으로 하며, 측정 횟수는 단계별 최소 1회, 총 최소 3회 이상으로 관리한다.
 
-(7)횡만곡 측정 위치는 거더 길이방향으로 단부에서 <img src="../../assets/9da77b20dd152e8ea9e05df7caacc4703186407be07c18e705b8c94399b3d147.gif" alt="KCSC image">/4 떨어진 지점과 중앙부를 포함하여 최소 3개소로 하며, 거더 상단과 하단에서 각각 측정한다.
+(7)횡만곡 측정 위치는 거더 길이방향으로 단부에서 $`L`$/4 떨어진 지점과 중앙부를 포함하여 최소 3개소로 하며, 거더 상단과 하단에서 각각 측정한다.
 
 (8) 솟음은 계획된 단계별 설계값과 비교 및 확인하여야 하며, 거더 종방향으로 단부에서 $`L`$/4 떨어진 지점과 중앙부를 포함하여 최소 3개소에서 측정한다.
 
@@ -630,17 +630,17 @@ captured_blocks_sha256: "768c343cccdfd01652d2bea381f5552325113970f06dcdca347c99b
 </tbody>
 </table>
 
-여기서,  $`L`$   : PSC 거더 길이 (mm)         <img src="../../assets/d29ccea82e83c8ff8a0f6f34a9a3770aea53904452b03a69b7db34f7de943b9e.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)
+여기서,  $`L`$   : PSC 거더 길이 (mm)         $`B_T`$  : 상부플랜지 폭 (mm)
 
-<img src="../../assets/23c0aebcef23ed96a8bdda9975074666d45dbfedcc399667fcc570aa52e899b6.gif" alt="KCSC image">  : 상부플랜지 폭 (mm)         $`H`$   : PSC 거더 높이 (mm)
+$`B_B`$  : 상부플랜지 폭 (mm)         $`H`$   : PSC 거더 높이 (mm)
 
-<img src="../../assets/d8528a975148424e59b37e1edc7c47f9e768aaff691bcce8d637569fb8270b65.gif" alt="KCSC image"> : 상부헌치 높이 (mm)         <img src="../../assets/4cb0f691a4ec734320d71d3f39ea79bcec674502cbe3d532448221607956ab61.gif" alt="KCSC image"> : 하부헌치 높이 (mm)
+$`h_{cT}`$ : 상부헌치 높이 (mm)         $`h_{cB}`$ : 하부헌치 높이 (mm)
 
 $`W`$  : 웹 두께 (mm)                $`F_T`$  : 상부플랜지 두께 (mm)
 
-<img src="../../assets/3a9b9b4ff26b28a8f0d2d0d7cc9368075a1d3837aa9b33c044592600871a73e6.gif" alt="KCSC image">  : 하부플랜지 두께 (mm)       $`S_{\omega}`$  : 횡만곡 (mm)
+$`F_B`$  : 하부플랜지 두께 (mm)       $`S_{\omega}`$  : 횡만곡 (mm)
 
-$`C`$   : 솟음 (mm)                    <img src="../../assets/9b7394e7b71df8c150394abc6e1aba6b68528ddb2ebcbc53f42f0553e9ee4100.gif" alt="KCSC image">  : 긴장재 또는 쉬스의 배치 (mm)
+$`C`$   : 솟음 (mm)                    $`S_h`$  : 긴장재 또는 쉬스의 배치 (mm)
 
 $`S`$   : 전단연결재 높이 (mm)
 

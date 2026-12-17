@@ -118,16 +118,16 @@ captured_blocks_sha256: "39b94056c4aa580a632768cc6d14f1041b778996a3701c6c65daef0
 
  제빙에 필요한 열량은 물을 동결시키는데 필요한 열량에 외부에서 제빙장치로 침입하는 부하를 합산하여 계산한다.
 
-① 물을 얼음으로 만드는 제빙부하(<img src="../../assets/f9a114a53aea49bfabd534827b03ef75ee066dd3228ab603eb0114738ecc4ef2.gif" alt="KCSC image">)는 다음 식으로 계산한다.
+① 물을 얼음으로 만드는 제빙부하($`q_0`$)는 다음 식으로 계산한다.
 
 $$
 q_0 = C_w \cdot (t_w - 0) + q_l + C_i \cdot (0 - t_b) \tag{4.2-1}
 $$
 
-여기서 <img src="../../assets/f9a114a53aea49bfabd534827b03ef75ee066dd3228ab603eb0114738ecc4ef2.gif" alt="KCSC image"> : 제빙부하\[<img src="../../assets/762b6b89264d16149b05125e287be879d035ed6335bc791f3087d9872413d724.gif" alt="KCSC image">\]
+여기서 $`q_0`$ : 제빙부하\[$`kJ/kg`$\]
 $`C_w`$: 물의 비열 \[<img src="../../assets/29c882fa32f82098f13a3f2b797a3581529dd4c8041d066430b41a87702096de.gif" alt="KCSC image">\]
 <img src="../../assets/ec03c9fa6e66030c0abf0783ee62f99c1b995488ffe78c36e2ca908015c4babe.gif" alt="KCSC image"> : 원료수의 초기온도 \[K\]
-<img src="../../assets/4e49e051907b676106ba642ff1529d482b96d2ae1e5b73d9a5751f916bc93cb7.gif" alt="KCSC image">: 물의 동결잠열 \[<img src="../../assets/762b6b89264d16149b05125e287be879d035ed6335bc791f3087d9872413d724.gif" alt="KCSC image">\]
+<img src="../../assets/4e49e051907b676106ba642ff1529d482b96d2ae1e5b73d9a5751f916bc93cb7.gif" alt="KCSC image">: 물의 동결잠열 \[$`kJ/kg`$\]
 <img src="../../assets/a75c0242eaeddde9f4f45fec2b6f2ec98ac0da8a84fc4762e6f74e1f964567bf.gif" alt="KCSC image">: 얼음의 비열 \[<img src="../../assets/29c882fa32f82098f13a3f2b797a3581529dd4c8041d066430b41a87702096de.gif" alt="KCSC image">\]
 <img src="../../assets/4928b356f493c8731887fbcc3b3cb0bcc1cbf4af5d7c6d254d2438d0493b655d.gif" alt="KCSC image"> : 브라인의  온도 \[K\]
 

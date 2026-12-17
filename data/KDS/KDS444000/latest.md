@@ -447,7 +447,7 @@ S      : 수로경사(m/m)
 
 #### 2.7.3 소요 통수단면
 
-Qi =  A⋅V = <img src="../../assets/ca7ba7d20ce9075586c1a637d1f808029a48d1efbc746f39f2ead5a3ef64fae7.gif" alt="KCSC image">    (2.7-2)
+Qi =  A⋅V = $`A \frac{1}{n} R^{\frac{2}{3}} S^{\frac{1}{2}}`$    (2.7-2)
 
 여기서, Qi     : 통수유량(㎥/s)
         A      : 통수단면적(㎡)

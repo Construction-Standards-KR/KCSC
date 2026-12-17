@@ -72,7 +72,7 @@ captured_blocks_sha256: "a7d29c5ee5170dfcb97a123acf63409b9d915bbf8e391a47d99cdd2
 
 (2) 우수받이 간격: S
 
-S = <img src="../../assets/b5685457f2efad740e5b244cfaf127350097111b21d2ff0bee967ccf3c7ee82c.gif" alt="KCSC image">   (4.1-1)
+S = $`\frac{3.6 \times 10^6 \times Q \times r}{C \times I \times W}`$   (4.1-1)
 
 여기서, S: 우수받이 간격(m)
 
