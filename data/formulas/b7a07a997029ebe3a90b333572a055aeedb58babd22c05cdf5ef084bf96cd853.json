@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_L = [0.265 - 0.053 \\log_{10}(N_f)] / (H_c / D_h)^{0.75} \\le 1.0"
+}
