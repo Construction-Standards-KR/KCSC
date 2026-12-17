@@ -2778,7 +2778,7 @@ $`D_{AF}`$: 비구조요소의 동적증폭계수. 비구조요소의 고유주�
 
 <img src="../../assets/2578cc1a5134ff29d0af30ffe7105f03fa3c63f15319ab6204a515acb3d00606.png" alt="KCSC image">
 
-그림 18.2-1 비구조요소의 동적증폭계수 <img src="../../assets/7b7689f92f76597d08c83ccb40ce65ebf78bca7645c8b5ec2bdc8f3ecc5f6d9a.gif" alt="KCSC image">
+그림 18.2-1 비구조요소의 동적증폭계수 $`D_{AF}`$
 
 #### 18.2.3 상대변위
 

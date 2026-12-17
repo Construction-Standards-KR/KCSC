@@ -4000,7 +4000,7 @@ $`\bar{k}`$ = 그림 3.2-10에 제시한 경험적 지지력계수
 </tbody>
 </table>
 
-그림 3.2-10 경험적인 지지력계수 값, <img src="../../assets/215f788f7ca0762939b1045fcce8e16dade6cf89010d96ca127dedb47ce10f35.gif" alt="KCSC image">(캐나다 지반공학회, 1985)
+그림 3.2-10 경험적인 지지력계수 값, $`\bar{k}`$(캐나다 지반공학회, 1985)
 
 (4) 평판재하시험
 
@@ -4520,7 +4520,7 @@ $`\lambda`$   = 그림 3.3-4에서 제시한 경험 계수
 
 <img src="../../assets/30cd79bea77ce2afe2952e068017ac2858a24a47f4c725ba14f81f5b49d5d95f.gif" alt="KCSC image">
 
-그림 3.3-4 타입 강관말뚝에 대한 <img src="../../assets/7f56298abc637169bf22aa531548e5c9fbc167a47032c4549633a4ac4727983b.gif" alt="KCSC image"> 계수(Vijayvergiya 와 Focht, 1972)
+그림 3.3-4 타입 강관말뚝에 대한 $`\lambda`$ 계수(Vijayvergiya 와 Focht, 1972)
 
 ④ 사질토층에 대한 Nordlund/Thurman 방법
 
@@ -4558,7 +4558,7 @@ $$
 
 <img src="../../assets/6869b6ff24010e2c0979421a3e6ba36a8209742b1a62f2b35389d08a23f09cca.gif" alt="KCSC image">
 
-그림 3.3-9 <img src="../../assets/1bbd98f3639e083dfa03fa20cb51b1a2b5892771072a84963e7b57c2adb2a909.gif" alt="KCSC image">≠<img src="../../assets/32a276cab461ce9f0aeda86864b64977977508267da383840cd0da7936e81112.gif" alt="KCSC image">일 경우 <img src="../../assets/ba6986a5fed64f711b7b43a6c33263f543162de3536b06954cae1750f65ea313.gif" alt="KCSC image">의 수정계수 (Hannigan 등, 2006)
+그림 3.3-9 $`\delta`$≠<img src="../../assets/32a276cab461ce9f0aeda86864b64977977508267da383840cd0da7936e81112.gif" alt="KCSC image">일 경우 <img src="../../assets/ba6986a5fed64f711b7b43a6c33263f543162de3536b06954cae1750f65ea313.gif" alt="KCSC image">의 수정계수 (Hannigan 등, 2006)
 
 <img src="../../assets/fb360032aafd57247443f70a086eb7cf1c55b7b00c77ab34598222b01fc1220f.gif" alt="KCSC image">
 

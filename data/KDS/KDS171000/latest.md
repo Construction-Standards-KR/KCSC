@@ -264,13 +264,13 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 (1) 부지특성평가를 위한 지반조사는 지층의 구성, 각 지층의 동역학적 특성 파악 및 실내시험용 시료채취 등을 수행하는 현장시험과 채취된 시료를 이용한 실내시험을 포함하여야 한다.
 
-(2) 내진설계는 지진에 대한 설계 지반운동을 결정하기 위하여 기반암을 확인할 수 있는 심도까지 시추를 수행한다. 기반암은 전단파속도 <img src="../../assets/d22bd9bce9809a1a5ff95a2db342aa797e7a83c83d41a991e8e8726d80f493d2.gif" alt="KCSC image"> 이상으로 하여야 한다.
+(2) 내진설계는 지진에 대한 설계 지반운동을 결정하기 위하여 기반암을 확인할 수 있는 심도까지 시추를 수행한다. 기반암은 전단파속도 $`V_s = 760\ m/s`$ 이상으로 하여야 한다.
 
 (3) 설계지반운동 결정을 위하여 지반의 층상구조, 기반암 깊이, 각 층의 밀도, 지하수위, 전단파속도 주상도, 각 지층의 변형률 크기에 따른 전단탄성계수 감소곡선과 감쇠비 곡선 등을 조사하여야 한다.
 
 (4) 지반조사를 통해 지진 시 지반의 반복저항응력비를 구하기 위해 필요한 정보를 획득하여야 한다.
 
-① 시추주상도와 지하수위를 획득할 수 있는 지반조사를 실시하여야 하며, 표준관입시험의 <img src="../../assets/4973c202036c753cad2f85426e19d17207e967bd1d1009f9c81e5b1d1280c538.gif" alt="KCSC image">값, 콘관입시험의 $`q_{c1N}`$값 또는 전단파속도 $`V_s`$값 중 최소 하나의 정보에 대한 주상도를 획득하여야 한다.
+① 시추주상도와 지하수위를 획득할 수 있는 지반조사를 실시하여야 하며, 표준관입시험의 $`(N_1)_{60}`$값, 콘관입시험의 $`q_{c1N}`$값 또는 전단파속도 $`V_s`$값 중 최소 하나의 정보에 대한 주상도를 획득하여야 한다.
 
 ② 현장에서 획득한 시료를 대상으로 액상화 위험지층의 소성지수, 입도분포 곡선을 결정하여야 한다.
 
@@ -370,9 +370,9 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 (2) S2 ~ S6 지반의 평균전단파속도($`V_{s,soil}`$)는 탄성파시험 결과가 있을 경우 이를 우선적으로 적용한다. 이때, 탄성파시험은 시추조사를 바탕으로 가장 불리한 시추공에서 수행하는 것을 원칙으로 한다. S2 ~ S6 지반의 평균전단파속도는 식(4.2-1)으로 결정할 수 있다.
 
-<img src="../../assets/46679fd0e2e31bf4a67898d8173fc06347ed4b3e8eb7fc60085eb17488e0e446.gif" alt="KCSC image">         (4.2-1)
+$`V_{s.soil} = \frac{\sum_{i=1}^{n} d_i}{\sum_{i=1}^{n} \frac{d_i}{V_{si}}}`$         (4.2-1)
 
-여기서, $`d_i`$와 <img src="../../assets/1a1743496f3b89934510db4aaa7454d36f5b7a7172b62ddcaf24caf0889c475f.gif" alt="KCSC image">는 각각 기반암까지의 $`i`$번째 지반의 두께(m)와 전단파속도(m/s)이며, $`n`$은 기반암까지 지층의 개수를 나타낸다.
+여기서, $`d_i`$와 $`V_{si}`$는 각각 기반암까지의 $`i`$번째 지반의 두께(m)와 전단파속도(m/s)이며, $`n`$은 기반암까지 지층의 개수를 나타낸다.
 
 (3)기반암 깊이와 무관하게 토층평균전단파속도가 120m/s 이하인 지반은 $`S_5`$지반으로 분류한다.
 
@@ -460,7 +460,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ④ 기반암의 설계지반운동 시간이력은 (9)에 기술된 실지진기록을 활용한 지반운동 시간이력 또는 (10)에 기술된 인공합성 지반운동 시간이력을 사용한다.
 
-⑤지반응답해석으로 계산된 S2 ~ S6 지반의 설계지반운동의 가속도 시간이력의 평균 응답스펙트럼은 4.2.1.4(3)에 따라 결정된 가속도표준설계응답스펙트럼의 $`\bar{T}_0`$부터 <img src="../../assets/0ad7590389b7b09fcb76cbbe1869cb5a3678abe7871752242820bfa023500066.gif" alt="KCSC image"> 주기 영역에서 80% 이상이어야 한다.
+⑤지반응답해석으로 계산된 S2 ~ S6 지반의 설계지반운동의 가속도 시간이력의 평균 응답스펙트럼은 4.2.1.4(3)에 따라 결정된 가속도표준설계응답스펙트럼의 $`\bar{T}_0`$부터 $`2T_L`$ 주기 영역에서 80% 이상이어야 한다.
 
 (9) 실지진기록 활용 지반운동 시간이력
 
@@ -470,7 +470,7 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ③ 선정된 지진기록은 S1 지반의 표준설계응답스펙트럼에 맞추어 수정 적용한다. 수정 시 원본파형의 왜곡을 최소화하기 위해 기존파형의 응답스펙트럼을 설계응답스펙트럼에 맞추어 보정(스펙트럼보정)할 수 있다. 이때, 설계 대상구조물의 탁월주기를 주 대상으로 보정할 수 있다.
 
-④ 다수의 입력 지진기록 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 <img src="../../assets/0ad7590389b7b09fcb76cbbe1869cb5a3678abe7871752242820bfa023500066.gif" alt="KCSC image">주기 영역에서 표준설계응답스펙트럼의 90% 이상이어야 한다. 또한 지진기록의 평균 최대지반가속도는 유효수평지반가속도(S)의 90% 이상이어야 한다.
+④ 다수의 입력 지진기록 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 $`2T_L`$주기 영역에서 표준설계응답스펙트럼의 90% 이상이어야 한다. 또한 지진기록의 평균 최대지반가속도는 유효수평지반가속도(S)의 90% 이상이어야 한다.
 
 (10) 인공합성 지반운동 시간이력
 
@@ -480,13 +480,13 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ③ 시간이력의 차단진동수는 최소 50Hz 이상이어야 한다.
 
-④ 인공합성 지반운동의 지속시간은 지진의 규모와 특성, 전파경로 및 부지의 국지적인 조건이 미치는 영향을 고려하여야 하며, 지진규모에 따른 구간선형 포락함수의 형상과 지속시간은 그림 4.2-3 및 표 4.2-9와 같다. 이 때 강진동지속시간(<img src="../../assets/4629be894b7e9ff4f55c24caf4e45a4f31496f9414ae1b6219d443ee8e30e2d5.gif" alt="KCSC image">)의 한쪽 파워스펙트럼밀도는 식(4.2-3)과 같이 구할 수 있다.
+④ 인공합성 지반운동의 지속시간은 지진의 규모와 특성, 전파경로 및 부지의 국지적인 조건이 미치는 영향을 고려하여야 하며, 지진규모에 따른 구간선형 포락함수의 형상과 지속시간은 그림 4.2-3 및 표 4.2-9와 같다. 이 때 강진동지속시간($`\dot{t}_m`$)의 한쪽 파워스펙트럼밀도는 식(4.2-3)과 같이 구할 수 있다.
 
 $$
 \mathcal{S}(f) = \frac{|F(f)|^2}{\pi t_m} \tag{4.2-3}
 $$
 
-여기서, <img src="../../assets/b97cccd90650c9cdf9942cd1e2aec0caaf005e1344b5c08977e2de94bc133cbe.gif" alt="KCSC image">는 강진동지속시간 구간에 해당되는 가속도시간이력의 푸리에진폭이다.
+여기서, $`F(f)`$는 강진동지속시간 구간에 해당되는 가속도시간이력의 푸리에진폭이다.
 
 <img src="../../assets/8dba002b8c082da6c07dd8833ebd138c2a44aa6c3345d7e5cab971860d9ff922.png" alt="KCSC image">
 
@@ -496,17 +496,17 @@ $$
 
 <table><caption></caption><tbody><tr> <td> 지진규모 </td> <td> 상승시간 ( <code>\dot{t}_{s}</code>) </td> <td> 강진동지속시간 ( <code>\dot{t}_{m}</code>) </td> <td> 하강시간 ( <code>\dot{t}_{d}</code>) </td></tr><tr> <td> 7.0 이상-7.5 미만 </td> <td> 2  </td> <td> 12.5  </td> <td> 13.5  </td></tr><tr> <td> 6.5 이상-7.0 미만 </td> <td> 1.5  </td> <td> 9  </td> <td> 10.5  </td></tr><tr> <td> 6.0 이상-6.5 미만 </td> <td> 1  </td> <td> 7  </td> <td> 9  </td></tr><tr> <td> 5.5 이상-6.0 미만 </td> <td> 1  </td> <td> 5.5  </td> <td> 8.0  </td></tr><tr> <td> 5.0 이상-5.5 미만 </td> <td> 1 </td> <td> 5  </td> <td> 7.5  </td></tr></tbody></table>
 
-⑤ 그림 4.2-3의 포락함수가 적용되지 않은 경우 강진동지속시간(<img src="../../assets/784f5b3c1ce40a8b42b7e40c1a16b65d32f4716e3d72269028d89d405bd5b7ab.gif" alt="KCSC image">)은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다. 누적에너지는 식(4.2-4)와 같이 정의된다.
+⑤ 그림 4.2-3의 포락함수가 적용되지 않은 경우 강진동지속시간($`\dot{t}_m`$)은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다. 누적에너지는 식(4.2-4)와 같이 정의된다.
 
 $$
 E(t) = \int_0^t a^2(\tau) d\tau \tag{4.2-4}
 $$
 
-여기서, <img src="../../assets/c81447970ede2bb1431f360ee2650b1780620fa9c337334e6a2a88256ea76639.gif" alt="KCSC image">는 지반가속도시간이력이다.
+여기서, $`a(\tau)`$는 지반가속도시간이력이다.
 
-⑥ 다수의 인공합성가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 <img src="../../assets/0ad7590389b7b09fcb76cbbe1869cb5a3678abe7871752242820bfa023500066.gif" alt="KCSC image"> 주기 영역에서 표준설계응답스펙트럼의 90% 이상이어야 한다. 또한 시간이력의 평균 최대지반가속도는 유효수평지반가속도($`S`$)의 90% 이상이어야 한다.
+⑥ 다수의 인공합성가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 $`2T_L`$ 주기 영역에서 표준설계응답스펙트럼의 90% 이상이어야 한다. 또한 시간이력의 평균 최대지반가속도는 유효수평지반가속도($`S`$)의 90% 이상이어야 한다.
 
-⑦ 다수의 인공합성가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 <img src="../../assets/0ad7590389b7b09fcb76cbbe1869cb5a3678abe7871752242820bfa023500066.gif" alt="KCSC image"> 주기 영역에서 표준설계응답스펙트럼의 130% 이하여야 한다.
+⑦ 다수의 인공합성가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 $`\bar{T}_0`$부터 $`2T_L`$ 주기 영역에서 표준설계응답스펙트럼의 130% 이하여야 한다.
 
 ⑧ 어떤 두 개의 가속도시간이력 간의 상관계수는 0.16을 초과할 수 없다.
 
@@ -770,11 +770,11 @@ $$
 \text{반복전단응력비}(CSR) = 0.65 \frac{(\tau_{\max})_{d, GRA}}{\sigma_v} \tag{4.7-2}
 $$
 
-여기서,<img src="../../assets/5cbc152c481f2096e8fcc328387e604c85cab82aa7f24e98a21c3ded29cf2bf1.gif" alt="KCSC image">는 지반응답해석으로 얻어진 최대 전단응력이며, <img src="../../assets/0639913a97f43c56fd6763afeb908c70cccd44dac4753917cc1e318a37179f87.gif" alt="KCSC image">는 반복전단응력비를 산정하는 깊이의 연직유효응력이다. 반복전단응력비는 지반응답해석으로부터 산정된 지표면 최대지반가속도와 응력감소계수를 이용하여 결정할 수도 있다. 단, 지표면 최대지반가속도는 기반암에서의 유효수평지반가속도와 단주기지반증폭계수의 곱보다 크거나 같아야 한다.
+여기서,$`(\tau_{max})_{d, GRA}`$는 지반응답해석으로 얻어진 최대 전단응력이며, $`\dot{\sigma}_v`$는 반복전단응력비를 산정하는 깊이의 연직유효응력이다. 반복전단응력비는 지반응답해석으로부터 산정된 지표면 최대지반가속도와 응력감소계수를 이용하여 결정할 수도 있다. 단, 지표면 최대지반가속도는 기반암에서의 유효수평지반가속도와 단주기지반증폭계수의 곱보다 크거나 같아야 한다.
 
 ② 반복저항응력비(CRR)는 다음의 현장시험 결과값을 현장여건을 고려하고 선택하여 결정한다. 단, 현장상황에 따라 비배수 반복삼축강도시험 또는 비배수 반복직접단순전단시험 등의 실내시험을 이용하여 결정할 수도 있다. 이때 2개 이상의 현장시험을 사용한 경우에는 최소 안전율을 사용한다.
 
-가. 표준관입시험(SPT)방법의 <img src="../../assets/35aa565536f1fa42fa44dec3133d69e21442956a685340f40adf7af678242517.gif" alt="KCSC image"> 및 $`MSF`$ 계산
+가. 표준관입시험(SPT)방법의 $`CRR`$ 및 $`MSF`$ 계산
 
 $$
 CRR_{7.5} = \exp \left( \frac{(N_1)_{60cs}}{14.1} + \left( \frac{(N_1)_{60cs}}{126} \right)^2 - \left( \frac{(N_1)_{60cs}}{23.6} \right)^3 + \left( \frac{(N_1)_{60cs}}{25.4} \right)^4 - 2.8 \right) \tag{4.7-3}
@@ -800,9 +800,9 @@ $$
 MSF = 1 + 0.376 \times (MSF_{\text{max}} - 1) \tag{4.7-8}
 $$
 
-여기서, <img src="../../assets/25ed91bfda7315244a88659585b254c09e58bee28a9ca41cac939ce713d4592c.gif" alt="KCSC image">, <img src="../../assets/95c2a9d61e263b83825e101b13d040ae1d1a58ac130016231e435a19848aacf5.gif" alt="KCSC image">이다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×$`K_{\sigma}`$×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며,
+여기서, $`m = 0.784 - 0.0768 \times \sqrt{(N_1)_{60cs}}`$, $`MSF_{\text{max}} = 1.09 + \left( \frac{(N_1)_{60cs}}{31.5} \right)^2 \le 2.2`$이다. 최종 $`CRR`$은 $`CRR_{M=7.5}`$에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수($`MSF`$)를 곱하여($`CRR`$=$`CRR_{M=7.5}`$×$`K_{\sigma}`$×$`MSF`$) 산정하며,
 
-<img src="../../assets/168a5d2ca221d60035ae7170ba8b840a8fc6c9291fcfa81aaac0015897afb3e7.gif" alt="KCSC image">, <img src="../../assets/34a81decbf54ebf7958acd4dff0a1cf09dcdd8ef21841978c5a6c77fa4ec8cf5.gif" alt="KCSC image">이다.
+$`K_\sigma = 1 - C_\sigma \times \ln \left( \frac{\sigma'_v}{P_a} \right) \le 1.1`$, $`C_\sigma = \frac{1}{18.9 - 2.55 \times \sqrt{(N_1)_{60cs}}} \le 0.3`$이다.
 
 나. 콘관입시험(CPT)방법의 CRR 및 $`MSF`$ 계산
 
@@ -822,7 +822,7 @@ $$
 \Delta q_{c1N} = \left( 11.9 + \frac{q_{c1N}}{14.6} \right) \times \exp \left( 1.63 - \frac{9.7}{FC + 2} - \left( \frac{15.7}{FC + 2} \right)^2 \right) \tag{4.7-12}
 $$
 
-여기서, $`C_n`$과 $`MSF`$는 식(4.7-7)과 식(4.7-8)을 이용하고, <img src="../../assets/43fe4044cab9ae9a49e26fec1a31498bd6d76fbdfb46a9f76e1aa3e040443625.gif" alt="KCSC image">과 <img src="../../assets/04c753538ca6fb0d76b82c5bc832fe8c947eeac1361acb6d83434efd5889da15.gif" alt="KCSC image">을 적용한다. 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수(<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×$`K_{\sigma}`$×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정하며, $`K_{\sigma}`$는 SPT 방법에 제시된 것과 같고 <img src="../../assets/f467be2b58d9048cdfb58d61c022401743759d747e337f08c38e5c0156ffcecb.gif" alt="KCSC image">이다.
+여기서, $`C_n`$과 $`MSF`$는 식(4.7-7)과 식(4.7-8)을 이용하고, $`m = 1.338 - 0.249 \times (q_{c1Ncs})^{0.264}`$과 $`MSF_{\text{max}} = 1.09 + \left( \frac{q_{c1Ncs}}{180} \right)^3 \le 2.2`$을 적용한다. 최종 $`CRR`$은 $`CRR_{M=7.5}`$에 상재압 보정계수($`K_{\sigma}`$)와 규모보정계수($`MSF`$)를 곱하여($`CRR`$=$`CRR_{M=7.5}`$×$`K_{\sigma}`$×$`MSF`$) 산정하며, $`K_{\sigma}`$는 SPT 방법에 제시된 것과 같고 $`C_\sigma = \frac{1}{37.3 - 8.27 \times (q_{c1Ncs})^{0.264}} \le 0.3`$이다.
 
 다.전단파속도(VS)를 바탕으로 CRR 및 MSF를 계산하는 경우에는 다음의 방법 1)과 방법2)로 계산된 CRR 중 작은 값을 안전율 계산에 적용한다.
 
@@ -840,7 +840,7 @@ $$
 C_v = \left( \frac{P_a}{\sigma'_v} \right)^{0.25} \le 1.5 \tag{4.7-15}
 $$
 
-여기서, 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 규모보정계수(<img src="../../assets/3bde4566335d5c1cbf9e850d681c26a1d2203b528e4fcd00dfb62a3fcb6ba7bd.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정한다.
+여기서, 최종 $`CRR`$은 $`CRR_{M=7.5}`$에 규모보정계수($`MSF = 1.2165`$)를 곱하여($`CRR`$=$`CRR_{M=7.5}`$×$`MSF`$) 산정한다.
 
 2\) 방법 2
 
@@ -860,7 +860,7 @@ $$
 V_{S1}^* = \begin{cases} 215 & \text{for } FC \le 5\% \\ 215 - 0.5 \times (FC - 5) & \text{for } 5\% < FC < 35\% \\ 200 & \text{for } FC \ge 35\% \end{cases} \tag{4.7-19}
 $$
 
-여기서, 최종 <img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">은 <img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">에 규모보정계수(<img src="../../assets/a098ae88421b39e76ff8e686ba1784b9eb89cad5794d23d4fb2f6e1b0790a497.gif" alt="KCSC image">)를 곱하여(<img src="../../assets/7e07c16ac9f514ecf0be3da8549ef95412a50ec3c87591641d3e373db26e1d2c.gif" alt="KCSC image">=<img src="../../assets/337c3ebf94c724115b6b125402b7985b1b98fde819988c76981260a1261b93ad.gif" alt="KCSC image">×<img src="../../assets/328dd58888592c86f60ebb9674161ad2c7f2a0b43c8760fdceca70b4f74c607e.gif" alt="KCSC image">) 산정한다.
+여기서, 최종 $`CRR`$은 $`CRR_{M=7.5}`$에 규모보정계수($`MSF = 1.2987`$)를 곱하여($`CRR`$=$`CRR_{M=7.5}`$×$`MSF`$) 산정한다.
 
 (7) 본 평가에서 액상화에 대한 안전율이 1 이하 또는 이 기준의 4.4에 따라 성능기반 내진설계를 수행하는 경우 액상화의 영향을 반영하여 기초 및 지반과 시설물의 안정성 평가를 수행한다.
 

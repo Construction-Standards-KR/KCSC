@@ -4074,7 +4074,7 @@ $`E`$ : 강재의 탄성계수
 
 <table><tbody><tr> <td> <img src="../../assets/d28a6640e805f021833846aa4f820c973bce499cba4ef9808168157fc0d8dab1.png" alt="KCSC image"> </td> <td> Z형 단면의 경우, <code>x = \frac{a}{b}</code>  C형 단면의 경우, <code>x = \frac{b-a}{b}</code>  </td></tr></tbody></table>
 
-그림 4.7-1 <img src="../../assets/b5161d9e59d2a24b083030149c7e6e6c41ba152e35ae9368017ef521294a8df7.gif" alt="KCSC image">의 정의
+그림 4.7-1 $`\mathcal{X}`$의 정의
 
 식 (4.7-7)의 적용은 다음 조건들을 충족하는 지붕 및 벽체 시스템으로 제한하여야 한다.
 

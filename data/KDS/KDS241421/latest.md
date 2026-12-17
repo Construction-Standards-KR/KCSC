@@ -4624,7 +4624,7 @@ $`\alpha_1`$ : 적절한 피복두께를 가진 철근의 형상효과(그림 4.
 
 <table>
 <caption>
-그림 4.5-3 보와 슬래브에서 <img src="../../assets/2fb9ef245660c84ebd04bab9e319c263abceea85a575ed7a6627d6308a0d76cb.gif" alt="KCSC image">의 크기
+그림 4.5-3 보와 슬래브에서 <code>C_d</code>의 크기
 </caption>
 <tbody>
 <tr>
@@ -4827,7 +4827,7 @@ $`\breve{y}`$      : <img src="../../assets/b92a6d111730b1cde18a00adcb0e32a9b35e
 
 <img src="../../assets/4a326b99d1a4961d531305c3664898a80a6fb4a12771a1de874e4fb64ec4c2d8.gif" alt="KCSC image">
 
-그림 4.5-4 보 또는 슬래브의 <img src="../../assets/b7a8e5b14854194d22afa5e3577de2390c5f00e9352420e90c3cd01e38bbbe5e.gif" alt="KCSC image">값
+그림 4.5-4 보 또는 슬래브의 $`K'`$값
 
 <table>
 <tbody>

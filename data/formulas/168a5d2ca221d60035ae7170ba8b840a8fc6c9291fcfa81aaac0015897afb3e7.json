@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "K_\\sigma = 1 - C_\\sigma \\times \\ln \\left( \\frac{\\sigma'_v}{P_a} \\right) \\le 1.1"
+}
