@@ -142,7 +142,7 @@ $$
 \tau_b = 4 (P_u / P_y) [1 - (P_u / P_y)] \tag{4.2-3}
 $$
 
-여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합으로 구해진 소요축압축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+여기서, $`P_u`$ : 하중조합으로 구해진 소요축압축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
 <img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 축항복강도(<img src="../../assets/470919dd58ab6ebc76269f6b623fdf95652a922a5f7239b63a7584c8ca8b73ed.gif" alt="KCSC image">) (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
@@ -366,7 +366,7 @@ $`B_2`$ : 구조물의 각 층의 층횡변위의 방향에 대한 <img src="../
 
 <img src="../../assets/59ee7beecbe200378ebee658cf6dd244654f5cf63bfa1e845514790778a2e36d.gif" alt="KCSC image"> : 골조의 횡변위가 발생하지 않을 때의 하중으로 구해진 1차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합으로 구해진 소요 2차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+$`P_u`$ : 하중조합으로 구해진 소요 2차축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
 ##### 4.5.2.1 $`P-\delta`$효과에 대한 증폭계수 <img src="../../assets/5f21a4df19b7a357f2ea32939021056ef16a5b3e5290fff1c9cdde755650350a.gif" alt="KCSC image">
 
@@ -404,7 +404,7 @@ $`L`$ : 층고(mm)
 
 $`K_1`$ : 횡방향으로 구속된 골조에 대해 계산한 휨평면에 대한 유효길이계수
 
-식 (4.5-5)의 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">은 1차해석에 의한 <img src="../../assets/b13e60c2ce9041695e68409ade1998b62bccde1c752f8b2e3b43f261ee6c897b.gif" alt="KCSC image">으로 적용될 수 있다.
+식 (4.5-5)의 $`P_u`$은 1차해석에 의한 <img src="../../assets/b13e60c2ce9041695e68409ade1998b62bccde1c752f8b2e3b43f261ee6c897b.gif" alt="KCSC image">으로 적용될 수 있다.
 
 <table><caption>표 4.5-1 증폭계수 <img src="../../assets/8540277cf3f3eee5da23fa46f417a1970c518ec7e9fe4f6e97bfab65851e5d7f.gif" alt="KCSC image">와 <code>C_m</code></caption><tbody><tr> <td> 단부조건 및 하중상태 </td> <td> <img src="../../assets/8540277cf3f3eee5da23fa46f417a1970c518ec7e9fe4f6e97bfab65851e5d7f.gif" alt="KCSC image"> </td> <td> <code>C_m</code> </td></tr><tr> <td>  <img src="../../assets/e03c3494fdfe31bb85887ca56b662abe648bda59ce08b6d5c4a9ff12c60c336e.gif" alt="KCSC image"> </td> <td> <code>0</code> </td> <td> <code>1.0</code> </td></tr><tr> <td> <img src="../../assets/26789a8aa7bd192928ff4bd1faae8ec6b988f1116f795b0cfc2bab90e09a448b.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/144f3ba07be92842a288a655a3a18989b32a826732846059db465b6cad6b66e5.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/882bda928318f72c5e11c09e83b827799c4bee55b4c41c49c168e3c016ea04c9.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/ec075e2f2f10fb27756df682cd54479b43788a467826c0e5f19764fe89dafddc.gif" alt="KCSC image"> </td> <td> <code>-0.3</code> </td> <td> <code>1-0.3\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/dbbb6b28e61e28106575cdee567363828231252deb96430f8560d700b33dc15f.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr></tbody></table>
 

@@ -1082,7 +1082,7 @@ $$
 
 여기서, <img src="../../assets/92b614d8c0da4c84589769fb574e7838dc49e0530795089bd65034e01e4dd753.gif" alt="KCSC image">
 
-<img src="../../assets/ac12ba5b9383db58499bdf8b2183a6bdd14ef36cb4a4310e83faeaf2e3493e07.gif" alt="KCSC image"> : 기둥단면의 높이  (mm)
+$`d_c`$ : 기둥단면의 높이  (mm)
 
 <img src="../../assets/221b17e92304b5071613399cfd60d2eebd77ee3671bc4f77681c75f64f782ecb.gif" alt="KCSC image"> : 기둥 단면의 복부판 두께 (mm)
 

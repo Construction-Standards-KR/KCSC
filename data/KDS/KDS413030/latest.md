@@ -1956,9 +1956,9 @@ $`B_2`$ : 구조물의 각층별로 정해지는 P-Δ 효과(골조효과)를 �
 
 <img src="../../assets/59ee7beecbe200378ebee658cf6dd244654f5cf63bfa1e845514790778a2e36d.gif" alt="KCSC image"> : 횡변위가 구속된 구조물에 대해 계수하중을 적용하여 1차탄성해석으로 구한 축력
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">: 2차효과가 포함된 소요축강도
+$`P_u`$: 2차효과가 포함된 소요축강도
 
-P-δ 효과에 의한 증폭계수 $`B_1`$은 식 4.1-7에 의해 산정한다. 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">는 반복해석에 의해 산정하거나, <img src="../../assets/57c56044ff88c1e8fecdcbddee8adff614570f30294d6fb88c8f563927faf6c8.gif" alt="KCSC image">로 할 수 있다.
+P-δ 효과에 의한 증폭계수 $`B_1`$은 식 4.1-7에 의해 산정한다. 여기서, $`P_u`$는 반복해석에 의해 산정하거나, <img src="../../assets/57c56044ff88c1e8fecdcbddee8adff614570f30294d6fb88c8f563927faf6c8.gif" alt="KCSC image">로 할 수 있다.
 
 $$
 B_1 = C_m / (1 - P_u / P_{e1}) \ge 1.0 \tag{4.1-7}
@@ -3192,7 +3192,7 @@ $$
 
 여기서, $`\dagger`$ : 보 웨브의 모재 판두께
 
-<img src="../../assets/c65c8c59efbe6529897af77b15f8a8b5a96c490bf35fa0c2029a1cda4a7c90ec.gif" alt="KCSC image"> : 지압스티프너의 총단면적
+$`A_s`$ : 지압스티프너의 총단면적
 
 <img src="../../assets/5f2b1a0be1883d0ad16e57bdb22d169c1fd4f92601056ea96bd018db0316aa42.gif" alt="KCSC image">, 내부 지점 또는 집중하중 점의 지압스티프너의 경우                                                               (4.4-61)
 
@@ -5574,7 +5574,7 @@ $`\hat{\phi}`$ =  0.50
 
 ② 설계기준압축강도 $`f_{ck}`$ = 17.2 MPa 이상인 보통중량콘크리트
 
-③ <img src="../../assets/ac12ba5b9383db58499bdf8b2183a6bdd14ef36cb4a4310e83faeaf2e3493e07.gif" alt="KCSC image"> ≥  3<img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image">,
+③ $`d_c`$ ≥  3<img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image">,
 
 ④ <img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image"> ≥  25mm,
 
@@ -5582,7 +5582,7 @@ $`\hat{\phi}`$ =  0.50
 
 여기서, $`d_s`$ : 파스너몸체의 공칭지름
 
-<img src="../../assets/ac12ba5b9383db58499bdf8b2183a6bdd14ef36cb4a4310e83faeaf2e3493e07.gif" alt="KCSC image"> : 지지 콘크리트의 두께
+$`d_c`$ : 지지 콘크리트의 두께
 
 <img src="../../assets/95330ec6f478882a742516d9a4a90422d67186b3d0fe14af843e1842ce0854a7.gif" alt="KCSC image"> :  파스너의 콘크리트 속 매입깊이
 
@@ -5688,7 +5688,7 @@ m : 자유도 (= n - 1)
 
 = <img src="../../assets/81fd3bd82a93ddf2c4160609133975efca46a580ea350b51c0d02f8163180ab3.gif" alt="KCSC image"> (설계강도가 4.9.2.1(1)②에 따라 결정될 경우)    (4.9-6)
 
-여기서, <img src="../../assets/39f829d0edcdab622ac1d7b93eacd689441d4dd92c143f7f73267851d56e8f44.gif" alt="KCSC image"> : 모든 실험결과의 표준편차,
+여기서, $`\delta_j`$ : 모든 실험결과의 표준편차,
 
 <img src="../../assets/d7de2cae5859d097b3c66be1c5b63a471dc8fa1a1ea8b329d947b894608ff9f5.gif" alt="KCSC image"> : 모든 실험결과에 대한 <img src="../../assets/e355a604e8f4ae3ca34168ede5bb1bfbcb0a675bdaf933a4c2b31af56157a9b5.gif" alt="KCSC image">/<img src="../../assets/d997376d3c8e6d2455495db1988fe683daa2f9ba889605c29487c3de66e7f199.gif" alt="KCSC image">의 표준편차
 

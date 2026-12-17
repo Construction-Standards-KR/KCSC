@@ -5522,11 +5522,11 @@ $$
 
 가. 긴장재의 배치방향의 변화로 발생하는 면내력은 다음과 같다.
 
-$`F_{u-in}`$ = <img src="../../assets/253a574fe41cb65e0b3f8ce5c15a6da157263bd0e23ac3b72329096c9ca31e8d.gif" alt="KCSC image">                       (4.6-11)
+$`F_{u-in}`$ = $`\frac{P_u}{R}`$                       (4.6-11)
 
-여기서, <img src="../../assets/61e2e9491a3223693cf18620c566726c651805ddba8f36fd88cb4541adc214e5.gif" alt="KCSC image"> = 긴장재의 단위길이당 곡률면내 방향변환력(N/mm)
+여기서, $`F_{u-in}`$ = 긴장재의 단위길이당 곡률면내 방향변환력(N/mm)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">= KDS 24 12 11(4.1.2)에 의한 계수 긴장력(N)
+$`P_u`$= KDS 24 12 11(4.1.2)에 의한 계수 긴장력(N)
 
 $`R`$= 검토대상 위치의 긴장재의 곡률 반지름(mm)
 
@@ -5544,13 +5544,13 @@ $$
 V_d = 0.33 d_c \sqrt{\phi_c f_{ci}} \tag{4.6-13}
 $$
 
-여기서, <img src="../../assets/f726134de87cb1d61230802011a3c66901dbad54092ec8a2ef5bb0c726b5b05c.gif" alt="KCSC image"> = 단위길이당 전단저항면 2면의 설계전단강도(N/mm)
+여기서, $`V_d`$ = 단위길이당 전단저항면 2면의 설계전단강도(N/mm)
 
-<img src="../../assets/ac12ba5b9383db58499bdf8b2183a6bdd14ef36cb4a4310e83faeaf2e3493e07.gif" alt="KCSC image">= 덕트의 최소 콘크리트 피복두께 + 덕트 지름의 $`1/2`$(mm)
+$`d_c`$= 덕트의 최소 콘크리트 피복두께 + 덕트 지름의 $`1/2`$(mm)
 
 $`\phi_c`$ = 1.4.2.3의 콘크리트 재료계수
 
-<img src="../../assets/3478f0341a314f45f5fd4fa6032d1b046f3d953100fcc5d6ad6a98c75ca6ad5e.gif" alt="KCSC image">= 초기 재하 시 또는 긴장 시의 콘크리트 압축강도(MPa)
+$`f_{ck}`$= 초기 재하 시 또는 긴장 시의 콘크리트 압축강도(MPa)
 
 라. 계수 면내 방향변환력이 식 (4.6-12)에 규정된 콘크리트 피복의 설계전단강도를 초과하면, 면내 방향변환력에 저항할 수 있도록 완전히 정착된 철근이나 긴장재로 묶어서 보강하여야 한다.
 
@@ -5570,11 +5570,11 @@ $`\phi_c`$ = 1.4.2.3의 콘크리트 재료계수
 
 가. 연선의 쐐기작용에 의하여 덕트에 작용하게 되는 면외력은 다음과 같이 산정할 수 있다.
 
-<img src="../../assets/2c2cde9ea0a16a945e595a2a25dd97ef18f0de8730f4485c76a5bf2079c8a14b.gif" alt="KCSC image"> = <img src="../../assets/5dbc069787fbd2bf24c6b43830d85293905f27011bcf9a61787433544cf022f4.gif" alt="KCSC image">                      (4.6-14)
+$`F_{u-out}`$ = $`\frac{P_u}{\pi R}`$                      (4.6-14)
 
-여기서, <img src="../../assets/fd876e747706e78eb4468b7b04c47da2585a7107204b7ad36a8b76a8ae051a89.gif" alt="KCSC image">= 긴장재의 단위길이 당 면외력(N/mm)
+여기서, $`F_{u-out}`$= 긴장재의 단위길이 당 면외력(N/mm)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">= KDS 24 12 11:2016(4.1.3)에 의한 긴장력(N)
+$`P_u`$= KDS 24 12 11:2016(4.1.3)에 의한 긴장력(N)
 
 $`R`$ = 검토대상 위치에서 긴장재의 연직면 곡률반지름(mm)
 
@@ -5594,15 +5594,15 @@ $`R`$ = 검토대상 위치에서 긴장재의 연직면 곡률반지름(mm)
 
 ③ 철근 최대간격에 관한 규정은 다음과 같다.
 
-가. 주철근 : <img src="../../assets/b5fbe321f127eaa2efcc87dc45ee707815f1103334770583d5b28885383857ab.gif" alt="KCSC image">($`\hbar`$는 슬래브 깊이)
+가. 주철근 : $`3 h \le 400 \text{ mm}`$($`\hbar`$는 슬래브 깊이)
 
-나. 배력철근 : <img src="../../assets/23ca3552022ef82c010c166b1d802f0912e0472b89d218d6c8e3a945b8359ebe.gif" alt="KCSC image">
+나. 배력철근 : $`3.5 h \le 450 \text{ mm}`$
 
 ④ 집중하중 또는 최대 휨모멘트가 작용하는 영역에 대해서는 다음 철근간격 규정을 적용한다.
 
-가. 주철근 : <img src="../../assets/22c3ac05e9b962dc29b3b5041c8755fd005c55a89e907b3d1b595bf6e5ef0488.gif" alt="KCSC image">
+가. 주철근 : $`2 h \le 250 \text{ mm}`$
 
-나. 배력철근 : <img src="../../assets/b5fbe321f127eaa2efcc87dc45ee707815f1103334770583d5b28885383857ab.gif" alt="KCSC image">
+나. 배력철근 : $`3 h \le 400 \text{ mm}`$
 
 ⑤ 슬래브에 대하여 4.6.2.2의 규정에서$`a_i`$을 $`d`$로 대체하여 해당 규정의 조항을 적용할 수 있다.
 
@@ -5640,7 +5640,7 @@ $$
 
 굽힘철근의 종방향 최대간격은 :
 
-<img src="../../assets/72d4194a87ff3ac5688651907fe50f70a2554e29e4619802c156adcda2c9b387.gif" alt="KCSC image">                        (4.6.16)
+$`s_{\max} = d`$                        (4.6.16)
 
 #### 4.6.4 플랫 슬래브
 
@@ -5660,9 +5660,9 @@ $$
 
 (3) 패널은 그림4.6-9와 같이 주열대와 중간대로 나누어 설계하며, 휨모멘트는 표 4.6-1과 같이 배분한다.
 
-(4) 그림 4.6-9에 나타낸 것과 같이 주열대의 폭이 <img src="../../assets/8711b110870b231cec8481aabbb8fe35a95315d1aa9ae758907bf7ae39609dcc.gif" alt="KCSC image">와 다른 경우, 예를 들어 지판의 폭과 같은 경우, 주열대와 중간대에 의해 저항되는 설계휨모멘트는 수정된 폭에 비례하여 조정하여야 한다.
+(4) 그림 4.6-9에 나타낸 것과 같이 주열대의 폭이 $`0.5 l_y`$와 다른 경우, 예를 들어 지판의 폭과 같은 경우, 주열대와 중간대에 의해 저항되는 설계휨모멘트는 수정된 폭에 비례하여 조정하여야 한다.
 
-(5) 비틀림에 대해 적절하게 설계된 테두리 보가 없는 경우에 외부기둥 또는 모서리 기둥으로 전달되는 휨모멘트는 사각형 기둥의 경우 <img src="../../assets/82d989927b28b7c0d56811055df4144d44bed5d9563ea1b0a001e9b820d86c2c.gif" alt="KCSC image">(<img src="../../assets/8f06f740691b6794f69aaf4329c6f19458f43a0474f86a7647307f931556666e.gif" alt="KCSC image">의 정의는 그림 4.6-10 참조)이하이어야 한다. 이 경우 외측경간의 정 모멘트는 적절하게 조정하여야 한다. 사각형 단면이 아닌 기둥의 경우에는 등가 사각형 단면으로 치환하여 적용한다.
+(5) 비틀림에 대해 적절하게 설계된 테두리 보가 없는 경우에 외부기둥 또는 모서리 기둥으로 전달되는 휨모멘트는 사각형 기둥의 경우 $`0.17 b_e d^2 f_{ck}`$($`b_e`$의 정의는 그림 4.6-10 참조)이하이어야 한다. 이 경우 외측경간의 정 모멘트는 적절하게 조정하여야 한다. 사각형 단면이 아닌 기둥의 경우에는 등가 사각형 단면으로 치환하여 적용한다.
 
 <table>
 <caption>
@@ -5702,7 +5702,7 @@ $$
 
 <img src="../../assets/1eb6a25029764754bdfc4137d9576e9f8b6be1625238007da6b42c9a2b991c67.gif" alt="KCSC image">
 
-참고: 지판의 폭이 (<img src="../../assets/9bc75cf53781a0015d4fb1bb665b5a45531d3eb185d6da40f7e2d74f7535e89b.gif" alt="KCSC image">/3) 보다 큰 경우, 주열대는 지판의 폭을 사용한다.
+참고: 지판의 폭이 ($`l_y`$/3) 보다 큰 경우, 주열대는 지판의 폭을 사용한다.
 
  중간대의 폭은 적절하게 조정하여야 한다.
 
@@ -5710,11 +5710,11 @@ $$
 
 <img src="../../assets/2472f270763d239bd7de43afb9c004fc255ca810cfb193101f44e9084d120c20.gif" alt="KCSC image">
 
-참고: <img src="../../assets/e823044e5b5a911d15a268c9945c2d5358963b976b31ae96c573f0a0c851b072.gif" alt="KCSC image">는 <img src="../../assets/27f55952614c667977eba938c0f1414f62065d658b35ad59c0f5b56ecac33759.gif" alt="KCSC image"> 보다 클 수 있다.Note: $`x`$는 <img src="../../assets/42f8b60aad1e716a61a5e3c45b5cec5355db766b89a103d7efabca6c44b24607.gif" alt="KCSC image"> 보다 클 수 있고, <img src="../../assets/e823044e5b5a911d15a268c9945c2d5358963b976b31ae96c573f0a0c851b072.gif" alt="KCSC image">는 <img src="../../assets/27f55952614c667977eba938c0f1414f62065d658b35ad59c0f5b56ecac33759.gif" alt="KCSC image"> 보다 클 수 있다.
+참고: $`u`$는 $`C_y`$ 보다 클 수 있다.Note: $`x`$는 $`C_x`$ 보다 클 수 있고, $`u`$는 $`C_y`$ 보다 클 수 있다.
 
 a) 가장자리 기둥 b) 모서리 기둥
 
-참고: <img src="../../assets/e823044e5b5a911d15a268c9945c2d5358963b976b31ae96c573f0a0c851b072.gif" alt="KCSC image">는 슬래브 모서리로부터 기둥의 가장 안쪽 표면까지의 거리
+참고: $`u`$는 슬래브 모서리로부터 기둥의 가장 안쪽 표면까지의 거리
 
 그림 4.6-10 슬래브 모서리의 유효폭의 정의
 
@@ -5734,7 +5734,7 @@ a) 가장자리 기둥 b) 모서리 기둥
 
 (1) 내측 기둥부 슬래브 철근
 
-① 플랫 슬래브의 내측 기둥에는 기둥 중심선을 양방향 대칭으로 0.67<img src="../../assets/c65c3d1265b82a1bdf2bdff8285f60a89d2194c14ff2d1d6d0ae0bb46030f3af.gif" alt="KCSC image">의 상부 철근을 주열대 폭의 1/2 내부에 배치하여야 한다. <img src="../../assets/c65c3d1265b82a1bdf2bdff8285f60a89d2194c14ff2d1d6d0ae0bb46030f3af.gif" alt="KCSC image">는 주열대에서 부모멘트에 저항하기 위한 소요 철근량을 나타낸다(그림 4.6-9 참조).
+① 플랫 슬래브의 내측 기둥에는 기둥 중심선을 양방향 대칭으로 0.67$`A_{cs}`$의 상부 철근을 주열대 폭의 1/2 내부에 배치하여야 한다. $`A_{cs}`$는 주열대에서 부모멘트에 저항하기 위한 소요 철근량을 나타낸다(그림 4.6-9 참조).
 
 ② 각각의 직교축 방향으로 기둥을 통과하는 2개 이상의 하부 철근을 내측 기둥부에 배치하여야 한다.
 
@@ -5748,19 +5748,19 @@ a) 가장자리 기둥 b) 모서리 기둥
 
   위험단면 둘레 주변의 전단철근 간격은 첫 번째 지배단면 전단철근이 필요하지 않은 첫 번째 위치(재하면에서 2 $`d`$ 떨어진 위치) 내에서 1.5 $`d`$ 이하이어야 하며, 첫 번째 지배단면을 벗어난 위치에서는 2 $`d`$ 이하이어야 한다.(그림 4.1-9 참조)
 
-② 2방향 전단철근이 필요한 위치에서의 최소 전단철근량 <img src="../../assets/c9889c73e856e17d8e3c73b91f3373e4fca2733d8586cbcef8386add54d50f06.gif" alt="KCSC image">은 식 (4.6-17)과 같다.
+② 2방향 전단철근이 필요한 위치에서의 최소 전단철근량 $`A_{v,\min}`$은 식 (4.6-17)과 같다.
 
 $$
 A_{v,\min}(1.5 \sin\alpha + \cos\alpha)/(s, s_t) \ge (0.08 \sqrt{f_{ck}} / f_y \tag{4.6-17}
 $$
 
-여기서, $`a`$ = 주철근과 전단철근 사이의 경사각(예, 수직전단철근 <img src="../../assets/b42a0bc6d84958672b54247412fa553167d4b498b8f9694c0328697a4e3439d3.gif" alt="KCSC image">, <img src="../../assets/f0734aa741d5ec4c348ca4ce3ed9203232627389c8a0e951781ce3769eb38b39.gif" alt="KCSC image">)
+여기서, $`a`$ = 주철근과 전단철근 사이의 경사각(예, 수직전단철근 $`\alpha = 90^\circ`$, $`\sin\alpha = 1`$)
 
-<img src="../../assets/a2e277a8142de699e96d8ea250ca7b4ad29151a0de8d7adc225e7e4aa997b2c9.gif" alt="KCSC image">= 경사방향의 전단철근 간격
+$`\delta_r`$= 경사방향의 전단철근 간격
 
-<img src="../../assets/39f829d0edcdab622ac1d7b93eacd689441d4dd92c143f7f73267851d56e8f44.gif" alt="KCSC image">= 접선방향의 전단철근 간격
+$`\delta_j`$= 접선방향의 전단철근 간격
 
-<img src="../../assets/12b21f089f458a5e7828b3c3e278ce1892ff4e0a5ab2ffebfce6f8c36ebf4821.gif" alt="KCSC image"> = 1MPa
+$`f_{c\infty}`$ = 1MPa
 
 ③ 굽힘철근이 재하면을 통과하거나, 재하면으로부터 0.25$`d`$ 이내에 있는 경우 굽힘철근을 전단철근으로 사용할 수 있다.
 
@@ -5780,11 +5780,11 @@ $$
 
 여기서 L은 바닥판 받침부의 중심간 거리이다.
 
-① 사람의 통행이 없는 바닥판; <img src="../../assets/72522ea335b9dadbefeecdca5d00666bebc1db9c5cc7ff82e6467fd38b1728b1.gif" alt="KCSC image">
+① 사람의 통행이 없는 바닥판; $`L/800`$
 
-② 제한된 수의 사람이 통행하는 바닥판; <img src="../../assets/5ebe9b96cbde05f05a97c6002a86c3cbd9facd404eec3ce7be1d0e0203b30022.gif" alt="KCSC image">
+② 제한된 수의 사람이 통행하는 바닥판; $`L/1000`$
 
-③  많은 사람이 통행하는 바닥판; <img src="../../assets/f6e0788cb8166092a9392c6f4f364d0d39423ef51cf4ff1ee32fc14b7df24dde.gif" alt="KCSC image">
+③  많은 사람이 통행하는 바닥판; $`L/1200`$
 
 (3) 콘크리트 슬래브 바닥판의 피로한계상태에 대한 검증을 수행하지 않아도 된다.
 
@@ -5878,11 +5878,11 @@ $$
 
 가. 주철근이 차량 및 열차진행 방향에 직각인 경우
 
-<img src="../../assets/b1220266a282911a7e33c00fb08816dd89421fc74433eb33f6899c65434e20e4.gif" alt="KCSC image">
+$`\frac{120}{\sqrt{L}} \le 67\%`$
 
 나. 주철근이 차량 및 열차 진행 방향에 평행한 경우
 
-<img src="../../assets/ac2c0604037fb40e5ec46c54eee7aff04727da3078e29b02fb40e0dfe9f05c9f.gif" alt="KCSC image">
+$`\frac{55}{\sqrt{L}} \le 50\%`$
 
 단, 합성거더교에 적용되는 장지간 교량바닥판에서는 KDS 24 10 11(4.6.2.4(3)와 4.6.2.5(3))의 교축방향 설계휨모멘트를 고려하여 배력철근(교축방향철근)량을 산정해야 한다.
 
@@ -5908,11 +5908,11 @@ $$
 \frac{A_{ps} f_{pe}}{A_g f_{ck}} \le 0.3 \tag{4.6-19}
 $$
 
-여기서, <img src="../../assets/c65c8c59efbe6529897af77b15f8a8b5a96c490bf35fa0c2029a1cda4a7c90ec.gif" alt="KCSC image"> = 겹침이음된 철근을 포함한 모든 철근의 총 단면적($`\text{mm}^2`$)
+여기서, $`A_s`$ = 겹침이음된 철근을 포함한 모든 철근의 총 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/9e97fd33a2f8f7b1a3f01350be02615ecc90c3622c46e6d8f91f5c698a40cd73.gif" alt="KCSC image"> = 기둥의 단면적($`\text{mm}^2`$)
+$`A_2`$ = 기둥의 단면적($`\text{mm}^2`$)
 
-<img src="../../assets/ecbee92df728b1ee1de763738a566e7b0161da236d6f8bd963f3c2bd07339903.gif" alt="KCSC image">= 프리스트레싱 강재의 단면적($`\text{mm}^2`$)
+$`A_{pc}`$= 프리스트레싱 강재의 단면적($`\text{mm}^2`$)
 
 <img src="../../assets/142bc0cb353d12be28acd67c989871a80f534715cea05ef443f23eaf3c2978de.gif" alt="KCSC image"> = 프리스트레싱 강재의 설계인장강도(MPa)
 

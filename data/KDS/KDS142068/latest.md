@@ -1418,7 +1418,7 @@ $$
 
 (2) 정밀한 구조해석에 의하지 않는 한, 각 집중하중에 대한 벽체의 유효수평길이는 KDS 14 20 72(4.1(4))에 따른다.
 
-(3) 벽체는 4.2의 규정에 따라 각 하중조합에 대한 계수 축력 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">와 계수 휨모멘트 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image">에 대하여 설계하여야 한다.
+(3) 벽체는 4.2의 규정에 따라 각 하중조합에 대한 계수 축력 $`P_u`$와 계수 휨모멘트 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image">에 대하여 설계하여야 한다.
 
 (4) 벽체는 4.3의 규정에 따라 최대 면내 및 면외 전단력 $`V_u`$에 대해 설계되어야 한다.
 

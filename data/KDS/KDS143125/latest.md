@@ -1066,7 +1066,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image"> ; 유용성비       (4.2-14)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 주강관의 소요압축강도(N); K-이음에서 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">은 더 작은 압축응력을 갖는 이음부분에서 결정한다.(작은 $`U`$값)
+$`P_u`$ : 주강관의 소요압축강도(N); K-이음에서 $`P_u`$은 더 작은 압축응력을 갖는 이음부분에서 결정한다.(작은 $`U`$값)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
 
@@ -1184,7 +1184,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비                       (4.2-24)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 주강관의 소요축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">); 간격 K형 접합에서 <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image">는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
+$`P_u`$ : 주강관의 소요축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">); 간격 K형 접합에서 $`P_u`$는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
 
@@ -1478,7 +1478,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비             (4.2-52)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 주강관의 소요축강도 (N)
+$`P_u`$ : 주강관의 소요축강도 (N)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
 
@@ -1552,7 +1552,7 @@ $$
 (P_u/\phi P_n)+(M_{u-ip}/\phi M_{n-ip})^2+(M_{u-op}/\phi M_{n-op}) \le 1\cdot 0 \tag{4.2-57}
 $$
 
-여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합을 사용하는 지강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+여기서, $`P_u`$ : 하중조합을 사용하는 지강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
 <img src="../../assets/57aebff994325485bca09a2d3cbe81584476f561bc6e67fe784c92e3a3898d92.gif" alt="KCSC image"> : 4.2.2.2.2로부터 구한 설계강도
 
@@ -1580,7 +1580,7 @@ $$
 
 여기서, <img src="../../assets/a3be1092bbdfdbb8916344f7ba22d179f252aad3f8ab8901005aff5d19f253bc.gif" alt="KCSC image">; 유용성비    (4.2-59)
 
-<img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 주강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
+$`P_u`$ : 주강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
 <img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
 
@@ -1702,7 +1702,7 @@ $$
 (P_u/\phi P_n)+(M_{u-ip}/\phi M_{n-ip})^2+(M_{u-op}/\phi M_{n-op}) \le 1\cdot 0 \tag{4.2-69}
 $$
 
-여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> : 하중조합을 사용하는 지강관의 소요축강도 (N)
+여기서, $`P_u`$ : 하중조합을 사용하는 지강관의 소요축강도 (N)
 
 <img src="../../assets/57aebff994325485bca09a2d3cbe81584476f561bc6e67fe784c92e3a3898d92.gif" alt="KCSC image"> : 4.2.2.2.2로부터 구한 설계강도
 
