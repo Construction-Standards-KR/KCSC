@@ -3126,13 +3126,13 @@ $`v_c`$ : 4.2.2에 규정된 허용전단응력 또는 0.45$`f_{ta}`$
 
 (가) $`R \leqq 1,500\text{mm}`$
 
-(나)  <img src="../../assets/f8ed9447b56d3ac39b1b13049b50d532b2cd62636662fed754b32a3d6ea0e83f.gif" alt="KCSC image">
+(나)  $`t_f \leqq 25\text{mm}`$
 
-(다)  <img src="../../assets/dc7e95a96470ed3394bf26e9df1c993121f6101c271a97c019d8c2250aef27a1.gif" alt="KCSC image"> 
+(다)  $`r \leqq R/2`$ 
 
-(라)  <img src="../../assets/71ed9ec28d42286c38a9596a307427b058ab84d988fb23888a5325d1d192a2c4.gif" alt="KCSC image">
+(라)  $`t_{dw} \geqq t_f \text{ 및 } t_{dw} \geqq b_{dw}/17`$
 
-(마)  <img src="../../assets/5fbc0b16ff2322f52f1fdb871c37af14574f147eab57e92de7cfe1c039c06f2d.gif" alt="KCSC image">
+(마)  $`t_{df} \cdot b_d \geqq 250 t_f`$
 
 여기서, $`\bar{R}`$：원형 기둥의 반경(mm)
 
@@ -3144,9 +3144,9 @@ $`t_{dw}`$：다이아프램의 복부판 두께(mm)
 
 $`t_{df}`$：다이아프램의 플랜지 두께(mm)
 
-<img src="../../assets/ce666a6e4e1eacf2bcb40912f60415ab3845b2652b59bf30d7bbf208f91f583a.gif" alt="KCSC image">：다이아프램의 플랜지 폭(mm)
+$`b_d`$：다이아프램의 플랜지 폭(mm)
 
-<img src="../../assets/c03b61dbfb1a99b70077b68dfd11cf72e3ea6fe64283f44f7c996a2356c7aaed.gif" alt="KCSC image">：다이아프램의 복부판 높이(mm)
+$`b_{dw}`$：다이아프램의 복부판 높이(mm)
 
 <img src="../../assets/5476e0aec56f9b3f8ebb57ecc9d153d43ccb3bcc7e3e4d62789f5fd0102259df.gif" alt="KCSC image">
 
@@ -3170,23 +3170,23 @@ $`t_{df}`$：다이아프램의 플랜지 두께(mm)
 
 <img src="../../assets/43e7919c97a87f21a3d956cd75dbf8825785551a1d15c7816fc0c911d803029b.gif" alt="KCSC image">                      (4.12-8)
 
-여기서, <img src="../../assets/575f81233b191a99764e7df0c0065c62cae019b8002215ec91b3b3f884230e03.gif" alt="KCSC image">：베이스 플레이트가 받는 휨모멘트(N·mm/mm)
+여기서, $`m`$：베이스 플레이트가 받는 휨모멘트(N·mm/mm)
 
-$`\bar{k}`$ ：계수, 앵커볼트 구멍이 있는 구획에 대해 <img src="../../assets/d65e5e2bfb0ec1deff1d41af353687300ffba4383103d122b38cc70ed66d1e99.gif" alt="KCSC image">, 앵커볼트 구멍이 없는 구획<img src="../../assets/d6880887c7bbcd9f44c391bd09f4394da916867e9fbd3f041057fc9653a54710.gif" alt="KCSC image">
+$`\bar{k}`$ ：계수, 앵커볼트 구멍이 있는 구획에 대해 $`k = 1.7`$, 앵커볼트 구멍이 없는 구획$`k = 1.0`$
 
 $`p`$ ：베이스 플레이트에 작용하는 최대등분포압축력(MPa)
 
-<img src="../../assets/c47e474a39a1952a218e240741c0839afbd848bd3adc6b1000c86eea0ab8d6f7.gif" alt="KCSC image">  ：리브의 내측간격(mm)
+$`Q_f`$  ：리브의 내측간격(mm)
 
-<img src="../../assets/8608f898af1ae0f5fdeffb349fd7f75bb13534c87649a7eeab888a06dea361a3.gif" alt="KCSC image"> ：계수. 표 4.12-1
+$`\sigma`$ ：계수. 표 4.12-1
 
 $$
 t_b > \sqrt{\frac{6m}{f_{sa}}} \tag{4.12-9}
 $$
 
-여기서, <img src="../../assets/344d30a786d9bf3d747d9cb7025e97a84e9a2d05208b2b3f4d1650ddea8cfa7a.gif" alt="KCSC image"> ： 베이스 플레이트의 판두께(mm)≥25mm
+여기서, $`t_l`$ ： 베이스 플레이트의 판두께(mm)≥25mm
 
-또한, 앞 식에 의해 결정되는 판두께에 대해서는 전단응력에 대한 검토를 해야 한다. 베이스 플레이트에 작용하는 전단력(<img src="../../assets/9ffe98ac84318c28e22b8afca53b73ad371a76871bcb3db9cb09862311f40c64.gif" alt="KCSC image">)은
+또한, 앞 식에 의해 결정되는 판두께에 대해서는 전단응력에 대한 검토를 해야 한다. 베이스 플레이트에 작용하는 전단력($`a`$)은
 
 $$
 q = k \alpha p a_r \tag{4.12-10}
@@ -3220,7 +3220,7 @@ $$
 
 (다) 합응력 - 콘크리트의 지압을 받는 플랜지의 판두께는 ㉮와 ㉯에서 계산한 응력의 합으로 검토하여 판두께를 결정한다.
 
-(라) 전단저항면 - 인장력을 받는 앵커볼트군의 인발력에 대해서는 콘크리트의 전단저항면을 고려해야 한다. 이때 콘크리트의 허용전단응력은 주하중에 대해서<img src="../../assets/418aeb2dd22b7be12a3d762629c76c1de15b73afb855655b4f06978b67e2a429.gif" alt="KCSC image">＝ 0.5 MPa로 해야 한다.
+(라) 전단저항면 - 인장력을 받는 앵커볼트군의 인발력에 대해서는 콘크리트의 전단저항면을 고려해야 한다. 이때 콘크리트의 허용전단응력은 주하중에 대해서$`v_c`$＝ 0.5 MPa로 해야 한다.
 
 #### 4.12.3 구조상세
 
@@ -3286,11 +3286,11 @@ $$
 
 ① 강재교각상에 설치하는 교량받침은 용접에 의해 연결하는 것을 표준으로 한다.
 
-② 교량받침의 용접은 거더의 상부 플랜지와 교량 받침사이의 높이에 따라 다음과 같이 적용해야 한다. 여기서<img src="../../assets/199fcb3aa727d5487ae6c674d0b51654eb1d9c365368de74775b5abc589c06a0.gif" alt="KCSC image">는 네모서리 중에 제일 낮은 높이로 취한다.
+② 교량받침의 용접은 거더의 상부 플랜지와 교량 받침사이의 높이에 따라 다음과 같이 적용해야 한다. 여기서$`H`$는 네모서리 중에 제일 낮은 높이로 취한다.
 
-가. <img src="../../assets/231e77678dcdc71c7cde72fab507fb43f2e086dbdbf15ffd1df30f1730204e20.gif" alt="KCSC image"> &lt; 130 mm인 경우 판 받침 사용
+가. $`H`$ &lt; 130 mm인 경우 판 받침 사용
 
-나. <img src="../../assets/231e77678dcdc71c7cde72fab507fb43f2e086dbdbf15ffd1df30f1730204e20.gif" alt="KCSC image"> ≥ 130 mm인 경우 박스형 받침 사용
+나. $`H`$ ≥ 130 mm인 경우 박스형 받침 사용
 
 다만, 용접목두께가 12 mm를 초과하는 등 부득이한 경우에는 볼트로 연결해야 한다.
 
@@ -3306,7 +3306,7 @@ $$
 
 (1) 라멘기둥의 유효좌굴길이($`l`$)는 특별히 엄밀한 계산을 하지 않을 때는 표 4.2-4를 따른다.
 
-(2) 축방향 압축력과 휨모멘트가 함께 작용하는 라멘부재의 좌굴에 대한 검토는 4.3.3의 규정을 따른다. 이 경우 허용압축응력(<img src="../../assets/9abc3f84db385e4b345642afa22ae945efd4ae50ae597afa8e3a710b48eada8a.gif" alt="KCSC image">)은 표 4.2-4에 표시한 유효좌굴길이($`l`$)를 사용하여 4.2.2의 규정에 따라 구한다. 그러나 특수한 구조형식의 라멘이나 단면이 현저하게 변화하는 경우에 대해서는 별도로 엄밀한 검토를 해야 한다.
+(2) 축방향 압축력과 휨모멘트가 함께 작용하는 라멘부재의 좌굴에 대한 검토는 4.3.3의 규정을 따른다. 이 경우 허용압축응력($`f_{ca}`$)은 표 4.2-4에 표시한 유효좌굴길이($`l`$)를 사용하여 4.2.2의 규정에 따라 구한다. 그러나 특수한 구조형식의 라멘이나 단면이 현저하게 변화하는 경우에 대해서는 별도로 엄밀한 검토를 해야 한다.
 
 #### 4.12.5 방식
 
