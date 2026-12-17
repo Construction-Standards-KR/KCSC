@@ -398,7 +398,7 @@ $$
 
 여기서, <img src="../../assets/009447cacacdeff65400f56e4dea687753af41e61e7ec292257f689f1c5456cc.gif" alt="KCSC image">: 해석에서 사용되는 휨강성(직접해석법 : <img src="../../assets/8707a3983f8f062357e1b78fbd9712ba49e61218f4fa599d1a70b7652161d4c1.gif" alt="KCSC image">, 유효길이법과 1차해석법 : <img src="../../assets/fe5fbbf14f86d783d3a8c3667f6f4359b9b8511ba00ab5cbd0f879b689e323ed.gif" alt="KCSC image">)
 
-<img src="../../assets/223670ce68b637f172bc43f788a855b26a4c1412fff961b8f0ef3d438ff91f1f.gif" alt="KCSC image">  : 휨평면에 대한 단면2차모멘트(mm4)
+$`j`$  : 휨평면에 대한 단면2차모멘트(mm4)
 
 $`L`$ : 층고(mm)
 

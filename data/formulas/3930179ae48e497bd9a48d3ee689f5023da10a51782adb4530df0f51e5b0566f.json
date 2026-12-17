@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\frac{l}{d} = k \\left[ 11 + 1.5 \\sqrt{f_{ck}} \\frac{\\rho_0}{\\rho - \\rho'} + \\frac{1}{12} \\sqrt{f_{ck}} \\sqrt{\\frac{\\rho'}{\\rho_0}} \\right]"
+}
