@@ -6036,7 +6036,7 @@ $`M_y`$는 압축플랜지 항복모멘트 $`M_{cx}`$ 또는 인장플랜지 항
 
 ##### B.2.3 부모멘트부 합성단면
 
-부모멘트부 합성단면의 경우 B.2.2의 규정에 따라 구한다. 이 때 단기 합성과 장기 합성모멘트에 대한 합성단면은 콘크리트 바닥판 유효폭 내의 종방향 철근과 강재 단면으로 구성된 단면으로 하며 결과적으로 $`S_{gT}`$와 <img src="../../assets/3f0b210dc3920ef4f1e1eb677b420903cbd5ca00e1298435e3bd77327dfe61cf.gif" alt="KCSC image">는 같은 값이다. 또한, $`M_{yz}`$는 인장플랜지 또는 종방향 철근 중에 먼저 항복에 도달할 때에 대응되는 모멘트이다.
+부모멘트부 합성단면의 경우 B.2.2의 규정에 따라 구한다. 이 때 단기 합성과 장기 합성모멘트에 대한 합성단면은 콘크리트 바닥판 유효폭 내의 종방향 철근과 강재 단면으로 구성된 단면으로 하며 결과적으로 $`S_{gT}`$와 $`S_{LT}`$는 같은 값이다. 또한, $`M_{yz}`$는 인장플랜지 또는 종방향 철근 중에 먼저 항복에 도달할 때에 대응되는 모멘트이다.
 
 ##### B.2.4 덮개판을 갖는 단면
 
@@ -6060,13 +6060,13 @@ $$
 
 $`f_c`$: 아래의 여러 하중에 의해 발생된 압축플랜지 휨응력의 합 (MPa)
 
-<img src="../../assets/83c4641478ed00abca8dd2dbbe893d1b5db43dceacd6c34ca6cfb322ecbe1a7b.gif" alt="KCSC image">: 비합성단면에 작용하는 고정하중
+$`DC1`$: 비합성단면에 작용하는 고정하중
 
-<img src="../../assets/edd8b40a19eae9cb1bf269cde7673a6eeb9bdead5ee674c6e6d33d0e20b95ec7.gif" alt="KCSC image">: 장기 합성단면에 작용하는 고정하중
+$`DC2`$: 장기 합성단면에 작용하는 고정하중
 
-<img src="../../assets/1584c380d29c738d20ed82d5af48bdca8afff8452e01816cc950b4a51712c224.gif" alt="KCSC image">: 포장하중
+$`DW`$: 포장하중
 
-<img src="../../assets/071ae1863cc8e23613ab62b285563aa4c78749fa698b78d81d7c04fdd3af061b.gif" alt="KCSC image">: 충격하중을 포함한 활하중
+$`LL + IM`$: 충격하중을 포함한 활하중
 
 $`f_c`$는 압축응력이 음이다. 계산 시 플랜지 횡방향 휨은 무시해야 한다.
 
@@ -6084,17 +6084,17 @@ $$
 
 여기서, $`A_c`$ : 압축플랜지 단면적 (mm2)
 
-<img src="../../assets/27056516e93f0d5f1184924824c9808b3268c251b8a7578466396549d37cb377.gif" alt="KCSC image"> : 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (mm2)
+$`A_{fs}`$ : 콘크리트 바닥판 유효폭 내의 종방향 철근의 총단면적 (mm2)
 
 $`A_s`$ : 콘크리트 바닥판의 단면적 (mm2)
 
-<img src="../../assets/9d242527f296b23d294f4224e6f956d43c60dbc074513fa91fd557c62a6edb21.gif" alt="KCSC image"> : 인장플랜지 단면적 (mm2)
+$`A_{\frac{t}{2}}`$ : 인장플랜지 단면적 (mm2)
 
 $`A_w`$ : 웨브 단면적 (mm2)
 
 $`D_{cp}`$ : 소성모멘트에서 압축을 받는 웨브의 높이 (mm)
 
-<img src="../../assets/4f485837b6b55af0d3f43a10ad2f43de8bafac79e0ec65895ce53625c31da991.gif" alt="KCSC image">:  종방향보강재의 항복강도 (MPa)
+$`F_{yrs}`$:  종방향보강재의 항복강도 (MPa)
 
 정모멘트를 받는 다른 모든 합성단면의 $`D_{cp}`$는 0이다.
 
@@ -6120,7 +6120,7 @@ $$
 
 다른 모든 비합성단면에서 $`D_{cp}`$는 $`D`$와 같다.
 
-#### B.4 <img src="../../assets/e53012c88f95cd01512f6a3dec63a76dcaaef558dd7fe7bdb469f01e593480c6.gif" alt="KCSC image">&gt;1.0인 경우의 횡비틀림좌굴식
+#### B.4 $`C_B`$&gt;1.0인 경우의 횡비틀림좌굴식
 
 ##### B.4.1 4.3.3.1.8.2(3)의 규정
 
@@ -6134,7 +6134,7 @@ $$
 
 ● $`L_p < L_b \le L_r`$인 경우
 
-\- <img src="../../assets/351ac0bce00efc45e3b2169ddb86a1328fa910af596caeff5475a210545b17ed.gif" alt="KCSC image">이면
+\- $`L_b \le L_p + \frac{\left(1 - \frac{1}{C_b}\right)}{\left(1 - \frac{F_{yr}}{R_h F_{yc}}\right)} (L_r - L_p)`$이면
 
 $$
 F_{nc} = R_b R_h F_{yc} \tag{B.4.1-2}
@@ -6148,7 +6148,7 @@ $$
 
 ● $`L_b > L_r`$ 인 경우
 
-\- <img src="../../assets/a319808d5c6499a2838a526c4dfa79e1369de46537dba15dd1b9e4028954fe51.gif" alt="KCSC image"> 이면
+\- $`L_b \le \pi r_t \sqrt{\frac{C_b E}{R_h F_{yc}}}`$ 이면
 
 $$
 F_{nc} = R_b R_h F_{yc} \tag{B.4.1-4}
@@ -6174,7 +6174,7 @@ $$
 
 ● $`L_p < L_b \le L_r`$ 인 경우
 
-\- <img src="../../assets/65e3f658ad366a2d99a7b0df12d783aeb33596bebcf54b11a1383aa2c2d18471.gif" alt="KCSC image"> 인 경우
+\- $`L_b \le L_p + \frac{\left(1 - \frac{1}{C_b}\right)}{\left(1 - \frac{F_{yr} S_{xc}}{R_{pc} M_{yc}}\right)} (L_r - L_p)`$ 인 경우
 
 $$
 M_{nc} = R_{pc} M_{yc} \tag{B.4.2-2}
