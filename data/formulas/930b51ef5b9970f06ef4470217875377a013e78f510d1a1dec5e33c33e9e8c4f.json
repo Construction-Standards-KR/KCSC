@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "W_f + (1 + \\frac{W_l}{100}) \\times (W_o - W_f)"
+}

@@ -708,9 +708,9 @@ W : 1회 발파당 폭약사용량 (㎏)
 
 α : 허용농도(ppm)
 
-<img src="../../assets/664599555cdd1d7ad4ef86ef9898e69b72c0a40ebc54917255add74e92c523db.gif" alt="KCSC image"> : 소요환기시간 (=발파대피시간) <img src="../../assets/f573d64b5ea2f81c6b8ba503cd5717dd5e2510aef9899ddc8661abe8a7b1cb46.gif" alt="KCSC image">
+$`\vec{r}`$ : 소요환기시간 (=발파대피시간) (min)
 
-$`k`$ : 환기계수 <img src="../../assets/8842c43bc3cea82b8eb865a6d54da08633482bef7dc083bc2fc94b722f750586.gif" alt="KCSC image">
+$`k`$ : 환기계수 $`(k=0.4/R)`$
 
 $`R`$ : 송기식은 1, 송배기 병용식은 0.7
 
@@ -748,15 +748,15 @@ $$
 Q_F = Q_a / （1 - m） = Q_a / （1 - \beta L / 100） \tag{3.8-2}
 $$
 
-여기서,  <img src="../../assets/965995570d94833074efa30b65a79f4f3a2812f432409b708a24ff1c9cc315a8.gif" alt="KCSC image"> : 팬의 풍량 (㎥/min)
+여기서,  $`Q_F`$ : 팬의 풍량 (㎥/min)
 
-<img src="../../assets/936c957177461f30e3581b3a79c25190adef6f397f34c97a767ab0bff44fe532.gif" alt="KCSC image"> : 소요 환기량 (㎥/min)
+$`Q_0`$ : 소요 환기량 (㎥/min)
 
 $`m`$ : 송풍관 전체의 새는 바람의 율
 
-<img src="../../assets/39d541af5ed7bd0f65ad385ff1661f4b7b953129c4a901a4bf3ff2227e412479.gif" alt="KCSC image"> : 송풍관의 100m당 새는 바람의 율
+$`\beta`$ : 송풍관의 100m당 새는 바람의 율
 
-<img src="../../assets/56f35acad99a6b92df853018272f155881e55b21720df003eec3a3860e5e6802.gif" alt="KCSC image"> : 송풍관의 연장거리 (m)
+$`L`$ : 송풍관의 연장거리 (m)
 
 ③ 팬 동력 및 송풍관
 
@@ -766,7 +766,7 @@ $$
 v = \frac{Q_F}{60a} = \frac{Q_F}{15\pi \cdot D} \tag{3.8-3}
 $$
 
-<img src="../../assets/356943a4d329d632e31eef063bfc9cd99197359c21b93afa577273cc577b768e.gif" alt="KCSC image">γ                   (3.8-4)
+$`h = \lambda \cdot \frac{L}{D} \cdot \frac{v^2}{2g}.`$γ                   (3.8-4)
 
 $$
 H_1 = \frac{Q_F \cdot h}{6,120} \tag{3.8-5}
@@ -776,23 +776,23 @@ $$
 H_2 = \frac{H_1}{\eta} \tag{3.8-6}
 $$
 
-여기서,  <img src="../../assets/76e987dc1b569919f2c106aa925efcc3038d9ccd9f0d5c13514101344dfb28cb.gif" alt="KCSC image"> : 송풍관내의 평균유속 (m/s) <img src="../../assets/f626d3583bba86ff058f24ff35df4a222e4f872c492289e0c1eccd617d1f3de6.gif" alt="KCSC image"> : 중력가속도 (9.8m/s2)
+여기서,  $`v`$ : 송풍관내의 평균유속 (m/s) $`g`$ : 중력가속도 (9.8m/s2)
 
-<img src="../../assets/bc83384d369f021884684fc07e576e7f7284f525ac77f53ac551749cb4cb2410.gif" alt="KCSC image"> : 송풍관의 단면적 (㎡)     γ : 공기의 비중량 (일반적으로 1.2kg/㎥)
+$`\mathfrak{a}`$ : 송풍관의 단면적 (㎡)     γ : 공기의 비중량 (일반적으로 1.2kg/㎥)
 
-<img src="../../assets/965995570d94833074efa30b65a79f4f3a2812f432409b708a24ff1c9cc315a8.gif" alt="KCSC image"> : 팬의 풍량 (㎥/min)     $`H_1`$ : 팬의 이론동력 (kW)
+$`Q_F`$ : 팬의 풍량 (㎥/min)     $`H_1`$ : 팬의 이론동력 (kW)
 
-<img src="../../assets/9d481648ab22838f36392990150c368a136b4ba9ef49e3a6ad4a07ef99318cec.gif" alt="KCSC image"> : 압력손실 (㎜H2O)       $`H_2`$ : 팬의 축동력 (kW)
+$`\mathfrak{k}`$ : 압력손실 (㎜H2O)       $`H_2`$ : 팬의 축동력 (kW)
 
-λ : 압력손실계수           <img src="../../assets/bdd19aa593006549907034b67c1d6f9f04bc103fec933b0f02380bdae63cc5e0.gif" alt="KCSC image"> : 송풍기 효율
+λ : 압력손실계수           $`\mathfrak{n}`$ : 송풍기 효율
 
 (경질관 ----- 0.025)         (축류팬 40～70%)
 
 (연질관 ----- 0.035)         (곤돌라형팬 75～85%)
 
-<img src="../../assets/56f35acad99a6b92df853018272f155881e55b21720df003eec3a3860e5e6802.gif" alt="KCSC image"> : 송풍관의 길이(m)       (원심팬(다익)40～55%)
+$`L`$ : 송풍관의 길이(m)       (원심팬(다익)40～55%)
 
-<img src="../../assets/9b91b2329cc1d632967faff59e9253a742480bb1681fbc0c4edb9f8ef5943f63.gif" alt="KCSC image"> : 송풍관의 직경(m)       (  〃    (터보) 55～70%)
+$`\mathfrak{D}`$ : 송풍관의 직경(m)       (  〃    (터보) 55～70%)
 
 (원심송풍기40～75%)
 

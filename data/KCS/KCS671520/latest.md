@@ -110,7 +110,7 @@ captured_blocks_sha256: "bc1b61b359de166d139875a0698997a543424064714f3827b40f77c
 
 (3) 사용전력량은 다음의 식으로 개략적으로 계산할 수 있다.
 
-<img src="../../assets/9594e23b2a1bc9d9af6d43addd99a8ca2afb184e7fb772f573970e4958e04468.gif" alt="KCSC image">∼<img src="../../assets/943961e571b2a6379c5a28748dc4d57b9700fd2a5379808ad685752de97360b0.gif" alt="KCSC image">                   (3.3-1)
+$`C=(0.25`$∼$`0.3)T\cdot D\cdot K`$                   (3.3-1)
 
 여기서, $`C`$ : 한달평균사용 전력량 (kWh)
 

@@ -116,9 +116,9 @@ captured_blocks_sha256: "961b38266a34915860f556f219a3fb2b2078e6f42bc05d2ac25ef6e
 
 (1) 필터재료는 필터재로 보호되는 재료보다 투수성이 커야 하며, 일반적으로 다음 조건을 만족시켜야 한다.
 
-① <img src="../../assets/67d9287d9223ebdd7a2ac3991b86dbff67684046247cf6b62f3be8252c88d010.gif" alt="KCSC image">
+① $`\frac{\text{필터재료의 } 15\% \text{ 입경}}{\text{필터로 보호되는 재료의 } 15\% \text{ 입경}} > 5`$
 
-② <img src="../../assets/ef36ecdafe8ad8865ed1888663ad6e4a741cad8ca09459c0d0a352b34dc83666.gif" alt="KCSC image">
+② $`\frac{\text{필터재료의 } 15\% \text{입경}}{\text{필터로 보호되는 재료의 } 85\% \text{ 입경}} < 5`$
 
 (2) 필터재료의 입도곡선은 보호되는 재료의 입도곡선과 거의 평행인 것이 좋다.
 
@@ -1522,7 +1522,7 @@ $$
 \text{현장함수비로 다짐한 건조밀도} = \frac{\text{다짐곡선상0\%시의습윤밀도}}{1 + (W_f / 100)} \tag{3.10-7}
 $$
 
-최적함수비 = <img src="../../assets/930b51ef5b9970f06ef4470217875377a013e78f510d1a1dec5e33c33e9e8c4f.gif" alt="KCSC image">        (3.10-8)
+최적함수비 = $`W_f + (1 + \frac{W_l}{100}) \times (W_o - W_f)`$        (3.10-8)
 
 ③ 현장밀도측정
 
@@ -1682,7 +1682,7 @@ $$
 k = \frac{Q}{2\pi H^3} [ H \log_e \{ \frac{H}{Y} + \sqrt{1 + (\frac{H}{Y})^2} \} - \sqrt{Y^2 + H^2} + Y \tag{3.10-13}
 $$
 
-여기서 Ｑ ： 단위시간당 주수량(㎤/s), <img src="../../assets/d6d200518a8a48f22a2de98e5bebf293b4a5c76126a63d562e07d48c3d1f853e.gif" alt="KCSC image">  ： 수직공의 반경(cm)
+여기서 Ｑ ： 단위시간당 주수량(㎤/s), $`\Upsilon`$  ： 수직공의 반경(cm)
 
 Ｈ ： 수직공 안의 수심(cm)
 
