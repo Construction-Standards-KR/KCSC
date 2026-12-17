@@ -340,7 +340,7 @@ $$
 P_a = [0.25 f_m' A_e + 0.65 A_s F_{sc}] \left( \frac{70r}{h'} \right)^2 \tag{4.3-6}
 $$
 
-여기서, <img src="../../assets/a6af9254b527e03385308f8906ad0980237e409385d281f0aa6c05eab8eeb6b6.gif" alt="KCSC image"> ：보강조적조기둥에서 허용중심축하중(N)
+여기서, $`P_a`$ ：보강조적조기둥에서 허용중심축하중(N)
 
 <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{SRT(일)} = \\frac{\\text{수처리 시스템 내에 존재하는 활성슬러지량(kg)}}{\\text{하루에 시스템 외부로 배출되는 활성슬러지량(kg/d)}} = \\frac{V \\cdot X}{Q_W \\cdot X_W}"
+}
