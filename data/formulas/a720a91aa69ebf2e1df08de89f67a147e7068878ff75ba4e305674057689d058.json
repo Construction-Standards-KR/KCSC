@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "f_{nt2} = \\frac{m_u}{z_c t_2} = \\frac{m_u}{[t - (t_1 + t_2)/2] t_2}"
+}

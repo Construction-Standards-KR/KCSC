@@ -840,7 +840,7 @@ $$
 
 <img src="../../assets/90f7ea3eb88742cd0591e2a7091252c9a9f69867ca0bb76f1556667786aa7554.gif" alt="KCSC image"> : 표 4.3-2에 제시된 비조밀단면 플랜지의 한계 폭두께비
 
-<img src="../../assets/cf3cff6ec1254383b39c083df80b74e7d475be1f6e92a90c79ec8b04288d236a.gif" alt="KCSC image"> , 0.35≤<img src="../../assets/a79fb4905f06682cabfb8f9f967501e5f8f64d5ef2afabb12ad11ade51978b35.gif" alt="KCSC image">≤0.76
+<img src="../../assets/cf3cff6ec1254383b39c083df80b74e7d475be1f6e92a90c79ec8b04288d236a.gif" alt="KCSC image"> , 0.35≤$`k_c`$≤0.76
 
 $`\hbar`$ :  표 4.3-2에 명시된 값
 
@@ -982,7 +982,7 @@ $$
 
 <img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : 웨브 소성화계수. 4.3.2.1.1.4(2)나 에 따라 산정한다.
 
-<img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤<img src="../../assets/a79fb4905f06682cabfb8f9f967501e5f8f64d5ef2afabb12ad11ade51978b35.gif" alt="KCSC image">≤0.76
+<img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤$`k_c`$≤0.76
 
 <img src="../../assets/9708306b6ab4136ef44deba2c7a04b3b034bdff3c8707a17974d8c18a6dbad51.gif" alt="KCSC image">
 
@@ -1096,7 +1096,7 @@ $$
 F_{cr} = \frac{0.9 E k_c}{\left( \frac{b_f}{2 t_f} \right)^2} \tag{4.3-35}
 $$
 
-여기서, <img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤<img src="../../assets/a79fb4905f06682cabfb8f9f967501e5f8f64d5ef2afabb12ad11ade51978b35.gif" alt="KCSC image">≤0.76
+여기서, <img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤$`k_c`$≤0.76
 
 <img src="../../assets/9708306b6ab4136ef44deba2c7a04b3b034bdff3c8707a17974d8c18a6dbad51.gif" alt="KCSC image">
 
@@ -5796,7 +5796,7 @@ $$
 =0.95\sqrt{\frac{Ek_c}{F_{yr}}} \tag{A.3.2-5}
 $$
 
-<img src="../../assets/a79fb4905f06682cabfb8f9f967501e5f8f64d5ef2afabb12ad11ade51978b35.gif" alt="KCSC image"> : 플랜지 국부좌굴계수
+$`k_c`$ : 플랜지 국부좌굴계수
 
 ● 조립단면인 경우
 
