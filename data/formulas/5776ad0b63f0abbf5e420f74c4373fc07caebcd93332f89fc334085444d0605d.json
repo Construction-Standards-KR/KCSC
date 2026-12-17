@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{자중 } Wd = t_1 \\cdot h \\cdot r_c + \\frac{1}{2}B \\cdot W_c + \\frac{1}{2}t_4^2 \\cdot r_c(kN/m) \\\\ \\text{물하중 } W_{W2} = \\frac{1}{2} \\cdot (B \\cdot H - t_4^2) \\cdot r_W(kN/m) \\\\ ---------------------------------------- \\\\ \\text{계 } W_2 = W_d + W_{W2}(kN/m) \\\\ \\text{수압강도 } P_W = H \\cdot r_W(kN/m^2)"
+}

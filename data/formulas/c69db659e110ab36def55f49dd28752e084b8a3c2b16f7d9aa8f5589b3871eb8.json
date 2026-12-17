@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S = \\frac{1}{2} \\cdot W_1 \\cdot B - \\frac{1}{2} \\cdot W_1 \\cdot t_2 = \\frac{1}{2}W_1(B - t_2)"
+}

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{통수단면적 } A : \\\\ \\text{사다리꼴단면 } A = \\frac{1}{2}(T+B)H \\\\ \\text{직사각형 단면에서는 } T=B \\text{ 이므로 } A=BH \\\\ \\text{삼각형 단면에서는 } B=0\\text{로서 } A=\\frac{T \\cdot H}{2} \\\\ \\text{일반적으로 어떤 단면이든 한계수심의 조건은} \\\\ \\frac{Q^2}{g} = \\frac{A_c^3}{T_c} \\\\ \\text{윗식을 연립하면,} \\\\ \\frac{Q^2}{g} = \\frac{(T_c+B_c)^3}{2^3 T_c} H_c \\\\ \\text{한계단면의 유속수두는} \\\\ h_c = \\frac{A_c}{2T_c} \\\\ H_c = \\frac{(Q^2/g)^{1/3} 2 T_c^{1/3}}{T_c+B_c} = \\frac{2KT_c^{1/3}}{T_c+B_c} = \\alpha E \\\\ \\text{다만, } K = (\\frac{Q^2}{g})^{1/3}"
+}

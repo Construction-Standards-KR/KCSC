@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S = \\frac{T_c-B_c}{2H_c} = \\frac{T_c - T_c \\frac{4(1-a)}{a} - 1}{2aE} \\\\ = \\frac{1}{2}(1-a)^{3/2} \\frac{2-4(1-a)}{a} \\frac{K^{-3/2}/E^{5/2}}{2a}"
+}

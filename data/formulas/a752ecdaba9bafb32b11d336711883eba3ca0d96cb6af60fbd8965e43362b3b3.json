@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{지금 } M = \\frac{1}{2}(1-a)^{3/2} \\frac{4(1-a)}{a} - 1 - \\\\ N = \\frac{1}{2}(1-a)^{3/2} 2 - \\frac{4(1-a)}{a} / 2a \\text{라 놓으면,} \\\\ B_c = M(\\frac{K}{E})^{3/2} \\\\ S = N(\\frac{K^{-3/2}}{E^{5/2}})"
+}
