@@ -4954,7 +4954,7 @@ $`E_s`$ : 점성토의 변형계수, 67$`S_u`$ (MPa)
 
 $`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
-<img src="../../assets/1de8f51d64a843ad7e6dc6b7e7c34db3d8ac0a16a906814f59a8df77737f30db.gif" alt="KCSC image"> : 깊이에 따른 사질토의 변형계수 증가율 (MPa/mm)
+$`n_h`$ : 깊이에 따른 사질토의 변형계수 증가율 (MPa/mm)
 
 <table><caption>표 4.5-1 깊이에 따른 사질토의 변형계수 증가율 (<code>n_k</code>)</caption><tbody><tr> <td> 연경도(밀도) </td> <td> 건조 또는 습윤 </td> <td> 포화 </td></tr><tr> <td> 느슨 </td> <td> 9.4×<code>10^{-3}</code> </td> <td> 4.7×<code>10^{-3}</code> </td></tr><tr> <td> 중간 </td> <td> 0.025 </td> <td> 0.013 </td></tr><tr> <td> 조밀 </td> <td> 0.063 </td> <td> 0.031 </td></tr></tbody></table>
 
@@ -4964,9 +4964,9 @@ $`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
 (2) 최대 허용항타력은 다음을 초과해서는 안 된다.
 
-①  압축 : 0.9<img src="../../assets/ad777b0f5b882ac7fc2c143fd4e312d136dba6721a45e6adddf3e7e4d82519bf.gif" alt="KCSC image">
+①  압축 : 0.9$`F_y A_a`$
 
-②  인장 : 0.9<img src="../../assets/6837c0bc220f153735e1e9ed33d8e4d4a4e00b4d3ca12e317d098188211d1dbb.gif" alt="KCSC image">
+②  인장 : 0.9$`F_y A_n`$
 
 #### 4.5.4 파형강판 구조물
 
@@ -5014,7 +5014,7 @@ $`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
 ###### 4.5.4.1.7 토피고
 
-(1) 파형강판 구조물의 상부 뒤채움 흙의 높이는 활하중에 의한 응력집중을 분산시켜 구조물의 안정성을 확보할 수 있도록 구조물형식에 따른 최소토피고 <img src="../../assets/1db4cf4e911282cd6d82c401d98f13662cb5a31c5c9fd171b0062243f0714dd5.gif" alt="KCSC image"> 이상 확보해야 한다. 설계토피고 $`H`$는 그림 4.5-7과 같이 산정하는데 최소토피고가 확보되지 않는 경우에는 콘크리트 등으로 적절한 보강이 필요하다.
+(1) 파형강판 구조물의 상부 뒤채움 흙의 높이는 활하중에 의한 응력집중을 분산시켜 구조물의 안정성을 확보할 수 있도록 구조물형식에 따른 최소토피고 $`H_{\mathrm{min}}`$ 이상 확보해야 한다. 설계토피고 $`H`$는 그림 4.5-7과 같이 산정하는데 최소토피고가 확보되지 않는 경우에는 콘크리트 등으로 적절한 보강이 필요하다.
 
 <img src="../../assets/c727f42817cb3df84ec18dfd9412f544b031cd902c78407d63e6e881440d26eb.gif" alt="KCSC image"> <img src="../../assets/a8f3d54092eb1abddc55be86aa832e71aa24c99210bcde4bcc51558dc0469426.gif" alt="KCSC image"> <img src="../../assets/bb6d522e20c5e89ea83a77eeaadca5e5759777ac9ef22f8fc1de9fe877f55f09.gif" alt="KCSC image">
 
@@ -5046,7 +5046,7 @@ $`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
 ###### 4.5.4.2.1 적용범위
 
-(1) 그림 4.5-8과 같은 아치형 파형강판 구조물은 구조물 높이(Rise)와 지간(Span)의 비가 0.3 이상이고, 아치단면의 최소곡률반경 <img src="../../assets/9c2c94abf57c818ca5439c4b150d5ef8d793e4105e203c723a8860b5a5377853.gif" alt="KCSC image">이 상부아치의 정점부 곡률반경 $`R_c`$의 0.2배 이상이고, 종방향 이음부에서 인접하는 두 파형강판의 곡률반경 간의 비가 8 이하인 구조물설계에 적용한다. 그림 4.5-9는 다양한 아치형 파형강판 구조물의 단면형상과 지간 $`D_h`$ 및 높이 $`D_v`$의 정의를 보여준다.
+(1) 그림 4.5-8과 같은 아치형 파형강판 구조물은 구조물 높이(Rise)와 지간(Span)의 비가 0.3 이상이고, 아치단면의 최소곡률반경 $`R_{\mathrm{min}}`$이 상부아치의 정점부 곡률반경 $`R_c`$의 0.2배 이상이고, 종방향 이음부에서 인접하는 두 파형강판의 곡률반경 간의 비가 8 이하인 구조물설계에 적용한다. 그림 4.5-9는 다양한 아치형 파형강판 구조물의 단면형상과 지간 $`D_h`$ 및 높이 $`D_v`$의 정의를 보여준다.
 
 <img src="../../assets/1612aa93e4907d59139451ac7e126c2528acb2de9b1ea464e0811ef71e815854.gif" alt="KCSC image">
 
@@ -5056,9 +5056,9 @@ $`S_u`$ : 점성토의 비배수전단강도 (MPa)
 
 ###### 4.5.4.2.2 최소토피고
 
-(1) 최소토피고 <img src="../../assets/1db4cf4e911282cd6d82c401d98f13662cb5a31c5c9fd171b0062243f0714dd5.gif" alt="KCSC image">는 아치형 파형강판 지중구조물의 단면 정점부에서 뒤채움 흙의 최소높이로서, 다음 3가지 값 중 가장 큰 값으로 결정한다.
+(1) 최소토피고 $`H_{\mathrm{min}}`$는 아치형 파형강판 지중구조물의 단면 정점부에서 뒤채움 흙의 최소높이로서, 다음 3가지 값 중 가장 큰 값으로 결정한다.
 
-0.6(m),<img src="../../assets/c8a15b919f72fbd6aa2bfafb51c743217229cfa5500b363e6e4e5218951b82cd.gif" alt="KCSC image">(m),<img src="../../assets/ef3f826902a445f059adb73e14c4439861e943cb7d60a402922e8db9d4d40414.gif" alt="KCSC image">(m)           (4.5-20)
+0.6(m),$`\frac{D_h}{6}\left(\frac{D_h}{D_v}\right)^{0-5}`$(m),$`0.4\left(\frac{D_{h}}{D_{v}}\right)^{2}`$(m)           (4.5-20)
 
 여기서, $`D_h`$ : 구조물 스프링라인 사이 거리 (m)
 
@@ -5074,17 +5074,17 @@ $$
 T_f = \alpha_D T_D + \max\{\alpha_L T_L (1 + i), \alpha_E T_E\} \tag{4.5-21}
 $$
 
-여기서, <img src="../../assets/8cab6eda6b2c689d091baf590868abe313e0a6b31695b7f7304162c4830a2fa1.gif" alt="KCSC image"> : 고정하중에 의한 압축력 (kN/m)
+여기서, $`T_{D}`$ : 고정하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/41c18b8caa9bccdaf56e47bf0cf28556d17bf3a0be26d5fdddb31451d6519909.gif" alt="KCSC image"> : 활하중에 의한 압축력 (kN/m)
+$`T_{L}`$ : 활하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/3fa6f5e2dd9970ef8f7eb41918bd27335524e4ad7befaa6854dedbf49d2b519e.gif" alt="KCSC image"> : 지진하중에 의한 압축력 (kN/m)
+$`T_{E}`$ : 지진하중에 의한 압축력 (kN/m)
 
 $`\alpha_D`$ : 고정하중 하중계수
 
 $`\alpha_L`$ : 활하중 하중계수
 
-<img src="../../assets/6b277b2b5f7756d9546c204625ec15cf7b95073865d3334d5a1b9c86a66d7bb3.gif" alt="KCSC image"> : 지진하중 하중계수
+$`\alpha_{E}`$ : 지진하중 하중계수
 
 <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image"> : 충격계수
 
@@ -5092,9 +5092,9 @@ $`\alpha_L`$ : 활하중 하중계수
 
 (1) 상부 토피하중에 의한 압축력 $`T_D`$는 다음과 같이 산정한다.
 
-<img src="../../assets/8c3244f56cceb50e32ee819ff0791e6c9e60cc63ea730a4cd3a965d1a3f62ce6.gif" alt="KCSC image"> (kN/m)            (4.5-22)
+$`T_{D}=0.5(1.0-0.1C_{s})A_{f}W`$ (kN/m)            (4.5-22)
 
-여기서, <img src="../../assets/d6177315a6f2c6f75d098cbdad8cbf86249eb41a651ca7700747e30aa50cbe27.gif" alt="KCSC image"> : 뒤채움 흙과 구조물의 상대 축강성 매개변수 <img src="../../assets/5c90d89438122e7b7bc4ff5ab8119a3177d3237ed580de722ff7e7c3f5dc7570.gif" alt="KCSC image">
+여기서, $`C_s`$ : 뒤채움 흙과 구조물의 상대 축강성 매개변수 $`\left(C_s = \frac{1000E_sD_0}{EA}\right)`$
 
 $`E_s`$ : 뒤채움 흙의 할선탄성계수 (MPa)
 
@@ -5104,9 +5104,9 @@ $`E`$ : 파형강판의 탄성계수 (MPa)
 
 $`A`$ : 파형강판의 단면적 (mm2/mm)
 
-<img src="../../assets/6d6e74c8d6f469c78a59a41b2cee0284cd94c809b6a6c4e580a21e87b5811b8f.gif" alt="KCSC image"> : 단면형상과 토피고에 따른 무차원 아칭계수(그림 4.5-4),
+$`A_f`$ : 단면형상과 토피고에 따른 무차원 아칭계수(그림 4.5-4),
 
-<img src="../../assets/6663cbd8458a467c7acbe5dae6781458c60847ec45909c0901f43da3380c7242.gif" alt="KCSC image">값이 0.2보다 작은 경우는 외삽하여 사용할 수 있다.
+$`H/D_h`$값이 0.2보다 작은 경우는 외삽하여 사용할 수 있다.
 
 $`W'`$ : 상부아치 위 뒤채움 흙과 포장의 자중 (kN/m)
 
@@ -5114,7 +5114,7 @@ $`W'`$ : 상부아치 위 뒤채움 흙과 포장의 자중 (kN/m)
 
 그림 4.5-10 단면형상과 토피고에 따른
 
-무차원 아칭계수(<img src="../../assets/6d6e74c8d6f469c78a59a41b2cee0284cd94c809b6a6c4e580a21e87b5811b8f.gif" alt="KCSC image">)와 흙의 자중($`W`$)
+무차원 아칭계수($`A_f`$)와 흙의 자중($`W`$)
 
 ###### 4.5.4.2.3.2 활하중에 의한 압축력
 
@@ -5124,43 +5124,43 @@ $$
 T_L = 0.5 D_h f_L m_f \tag{4.5-23}
 $$
 
-<img src="../../assets/0ad3e17bc9e5cd9ad8fb71345d390d14cb759ef0bf5191fc1be457c6e055e766.gif" alt="KCSC image">
+$`= 0.5l_tf_Lm_f(\mathrm{kN/m})`$
 
-여기서,  <img src="../../assets/e29554b6f6faf27eef6b07f9101e0bfd5cb962d7c7986c1d9d281fbd1bc56cae.gif" alt="KCSC image"> : 등가활하중 (kN/m2) <img src="../../assets/808e3c042588b7b9a395137b828b4d08214cca1f5ed2dd77e7bdc27b4d255ae6.gif" alt="KCSC image">
+여기서,  $`f_L`$ : 등가활하중 (kN/m2) $`\left(f_L = \frac{n \times P_{DB}}{l_t \times l_l}\right)`$
 
 $`\eta`$ : 차선수
 
 $`D_h`$ : 설계지간 (m)
 
-<img src="../../assets/a5880a7ebfb9c1a7eb1c137245b7ade3ad9bab9127b4c9eb3effdad528b7e0ff.gif" alt="KCSC image">: 축당 설계하중 (kN)
+$`P_{DB}`$: 축당 설계하중 (kN)
 
-<img src="../../assets/588ed4055739b90afe44e127806ec5a48a051d05c8adc894d0483f36b70c6f4f.gif" alt="KCSC image"> : 연직 대 수평경사 2:1로 산정한 차량진행 직각방향 활하중분포 폭(m)
+$`l_t`$ : 연직 대 수평경사 2:1로 산정한 차량진행 직각방향 활하중분포 폭(m)
 
 $`l_{b,t}`$ : 연직 대 수평경사 1:1로 산정한 차량진행 방향 활하중분포 폭 (m)
 
 단, 분산된 하중이 겹칠 때는 하중이 각각의 분산면적 가장자리에 쌓이는 사각형 면적에 균일하게 분포되는 것으로 가정한다.
 
-<img src="../../assets/0cd0c43388554608f42a1e199a7e9eb3aee2b8e18f184235f82608715ca24e60.gif" alt="KCSC image"> : 차량하중이 재하되는 차선수에 따른 보정계수
+$`m_f`$ : 차량하중이 재하되는 차선수에 따른 보정계수
 
-차선수 <img src="../../assets/6fbc261bd8e4748bc2277a8a9fbe74eebac1aefead5e828299cab279d54417d2.gif" alt="KCSC image">일 때 1.0, <img src="../../assets/2d9438fa556e6c5a0246556c703aab8c35529d4454ec549f6ccc3cd836a8acf0.gif" alt="KCSC image">일 때 0.9, <img src="../../assets/e3e93669ab012972b460c67ae5a7b3878279ff8652d7846fd0d56bf6d87a814b.gif" alt="KCSC image">일 때 0.8,
+차선수 $`n=1`$일 때 1.0, $`n=2`$일 때 0.9, $`n=3`$일 때 0.8,
 
-<img src="../../assets/b827b07f3161954db9436f0c4a5ca1c979b150726e913ee2043b7983bf4e83ee.gif" alt="KCSC image">일 때 0.70, <img src="../../assets/734b9349899964ffc07b13e0e5359334a59387a7e18aa0b4673869c0a3a10609.gif" alt="KCSC image">일 때 0.6, <img src="../../assets/a9f9eecc0a05db4403d3e82173f70443b65d2855d5d035c85d021758a836d377.gif" alt="KCSC image">일 때 0.55
+$`n=4`$일 때 0.70, $`n=5`$일 때 0.6, $`n \ge 6`$일 때 0.55
 
 ###### 4.5.4.2.3.3 지진하중에 의한 압축력
 
-(1) 지진하중에 의한 압축력 <img src="../../assets/3fa6f5e2dd9970ef8f7eb41918bd27335524e4ad7befaa6854dedbf49d2b519e.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1) 지진하중에 의한 압축력 $`T_{E}`$는 다음과 같이 산정한다.
 
-<img src="../../assets/36268b5ca91aedcb3b221ac5848258b312cb02ae87d84b2f45b3572194208fb6.gif" alt="KCSC image"> (kN/m)                   (4.5-24)
+$`T_E = T_D A_v`$ (kN/m)                   (4.5-24)
 
-여기서, <img src="../../assets/8cab6eda6b2c689d091baf590868abe313e0a6b31695b7f7304162c4830a2fa1.gif" alt="KCSC image"> : 고정하중에 의한 압축력 (kN/m)
+여기서, $`T_{D}`$ : 고정하중에 의한 압축력 (kN/m)
 
-<img src="../../assets/dea0c62e728339a769185f9f2d5a66257f64fe10c142b915af57eaf62cef9129.gif" alt="KCSC image"> : 수직가속도계수 <img src="../../assets/45c136a2de8edd71963bb1f33b9a8e3c5e8f495efc4738d3759640d3c1a5fd41.gif" alt="KCSC image">
+$`A_v`$ : 수직가속도계수 $`(A_v = \frac{2}{3} A_H)`$
 
-<img src="../../assets/9cdaf33c4d7f1e04ca0e8a8b57a282a1d80b4e85bb63736b285c958e2e8cf596.gif" alt="KCSC image"> : 수평가속도계수
+$`A_H`$ : 수평가속도계수
 
 ###### 4.5.4.2.3.4 충격계수
 
-(1) 도로의 지중구조물인 경우에는 활하중에 따른 충격계수를 적용하며, 충격계수 $`i`$는 토피고 $`H`$에 따라 다음과 같이 산정한다. 최소 충격계수 <img src="../../assets/38e7e15ce963e92a0b519ddc9060a4d87134950328a33a8d4b04821552d90026.gif" alt="KCSC image">는 0.1을 적용한다.
+(1) 도로의 지중구조물인 경우에는 활하중에 따른 충격계수를 적용하며, 충격계수 $`i`$는 토피고 $`H`$에 따라 다음과 같이 산정한다. 최소 충격계수 $`i_{\min}`$는 0.1을 적용한다.
 
 $$
 i = 0.4 (1 - 0.5 \times H) \ge 0.1 \tag{4.5-25}
@@ -5178,13 +5178,13 @@ $$
 
 여기서, $`f_c`$ : 설계압축응력 (MPa)
 
-<img src="../../assets/82b79badd1e1a14be8a8446989d063a9a4a666eaa1cf866768fd15308ee91866.gif" alt="KCSC image"> : 설계압축력 (kN/m)
+$`T_f`$ : 설계압축력 (kN/m)
 
 $`A`$ : 파형강판의 단면적 (mm2/mm)
 
-<img src="../../assets/1d5fa65fd027c82841b5c1adc1a8a82223790eb36acfb5c86239406738a4f1fb.gif" alt="KCSC image"> : 설계좌굴강도 (MPa)
+$`f_0`$ : 설계좌굴강도 (MPa)
 
-(2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 <img src="../../assets/e2ad1d2d629270efb5058b5ceb125c77636828930977da50a868e7e2321ac731.gif" alt="KCSC image">(<img src="../../assets/d898bb0c3d361b3c971e6ec7188460680bab8328dcde46c890ad169561791f7b.gif" alt="KCSC image">)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
+(2) 4.5.4.2.4에서 아치구조물의 정점부의 곡률중심과 정점부를 연결하는 직선에서 각도 $`\pm \theta_0`$(<img src="../../assets/d898bb0c3d361b3c971e6ec7188460680bab8328dcde46c890ad169561791f7b.gif" alt="KCSC image">)만큼 이격되고 정점부 곡률중심을 지나는 두 직선 사이의 아치부분을 상부라 하고 그 이외의 부분을 하부라 한다.
 
 (3) 아치단면의 곡률반경 $`R`$과 등가곡률반경 $`R_e`$에 따라 설계좌굴강도 $`f_b`$는 다음과 같이 산정한다.
 
@@ -5258,7 +5258,7 @@ $$
 
 여기서, <img src="../../assets/bab0c4d47eaab99c939e8c65bdae807379992d145f63bf84d411dc7281dd6162.gif" alt="KCSC image"> : 시공 중 작용하는 압축력 (kN/m) <img src="../../assets/f773c56c1386fc2101b54e97b9c8232119f6eb5ff475ac348f34388c1921d5ac.gif" alt="KCSC image">
 
-<img src="../../assets/8cab6eda6b2c689d091baf590868abe313e0a6b31695b7f7304162c4830a2fa1.gif" alt="KCSC image"> : 파형강판에 작용하는 고정하중에 의한 압축력 (kN/m)
+$`T_{D}`$ : 파형강판에 작용하는 고정하중에 의한 압축력 (kN/m)
 
 <img src="../../assets/79f1cdc187e1edbab7f52ffcc9a6ad65d350be1829fb9ddf3245b48976c9ea21.gif" alt="KCSC image"> : 파형강판에 작용하는 시공장비에 의한 압축력 (kN/m)
 
@@ -5396,7 +5396,7 @@ $$
 T_f < \phi_j \cdot S_s \tag{4.5-31}
 $$
 
-여기서, <img src="../../assets/82b79badd1e1a14be8a8446989d063a9a4a666eaa1cf866768fd15308ee91866.gif" alt="KCSC image"> : 설계압축력 (kN/m)
+여기서, $`T_f`$ : 설계압축력 (kN/m)
 
 $`\phi_f`$ : 이음부 저항계수
 
@@ -5458,7 +5458,7 @@ $`\alpha_D`$ : 고정하중 하중계수
 
 $`\alpha_L`$  : 활하중 하중계수
 
-<img src="../../assets/6b277b2b5f7756d9546c204625ec15cf7b95073865d3334d5a1b9c86a66d7bb3.gif" alt="KCSC image">  : 지진하중 하중계수
+$`\alpha_{E}`$  : 지진하중 하중계수
 
 <img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">  : 충격계수
 
@@ -5542,9 +5542,9 @@ $$
 
 여기서, <img src="../../assets/bfa3081a424d3bc1b2506634969ca60ab06a77d591f065494f35d99da8dcbba0.gif" alt="KCSC image"> : 지진하중에 의한 휨모멘트(<img src="../../assets/5abc476769a4dddd3d7cc1a54cf508d22bd8cb8d2b179d983561d237781893f6.gif" alt="KCSC image"> ) (<img src="../../assets/d93df798bfbf8c33512287d70d1c8490ad49be5efeb678992d0c2f0043d6db8a.gif" alt="KCSC image">)
 
-<img src="../../assets/dea0c62e728339a769185f9f2d5a66257f64fe10c142b915af57eaf62cef9129.gif" alt="KCSC image"> : 수직가속도계수 <img src="../../assets/45c136a2de8edd71963bb1f33b9a8e3c5e8f495efc4738d3759640d3c1a5fd41.gif" alt="KCSC image">
+$`A_v`$ : 수직가속도계수 $`(A_v = \frac{2}{3} A_H)`$
 
-<img src="../../assets/9cdaf33c4d7f1e04ca0e8a8b57a282a1d80b4e85bb63736b285c958e2e8cf596.gif" alt="KCSC image"> : 수평가속도계수
+$`A_H`$ : 수평가속도계수
 
 ###### 4.5.4.3.4 휨강도 검토
 
@@ -5568,7 +5568,7 @@ $`F_y`$: 파형강판의 항복강도 (MPa)
 
 ###### 4.5.4.3.6 구조적 뒤채움 범위
 
-최소토피고 <img src="../../assets/1db4cf4e911282cd6d82c401d98f13662cb5a31c5c9fd171b0062243f0714dd5.gif" alt="KCSC image">는 0.3 m이고, 박스형 파형강판 구조물의 횡방향 구조적 뒤채움 최소범위는 그림 4.5-12과 같다.
+최소토피고 $`H_{\mathrm{min}}`$는 0.3 m이고, 박스형 파형강판 구조물의 횡방향 구조적 뒤채움 최소범위는 그림 4.5-12과 같다.
 
 <img src="../../assets/97d71fc31edb5065c125eafdef53b6befb76bc4c8013f523d3e42139f99e4066.gif" alt="KCSC image">
 

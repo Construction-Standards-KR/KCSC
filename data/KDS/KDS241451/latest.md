@@ -4872,7 +4872,7 @@ $`E_s`$ = 점성토의 탄성계수 = 67$`S_u`$(MPa)
 
 $`S_u`$ = 점성토의 비배수 전단강도(MPa)
 
-<img src="../../assets/1de8f51d64a843ad7e6dc6b7e7c34db3d8ac0a16a906814f59a8df77737f30db.gif" alt="KCSC image"> = 표 3.3-1에 규정된 사질토의 깊이에 따른 탄성계수 증가비(MPa/mm)
+$`n_h`$ = 표 3.3-1에 규정된 사질토의 깊이에 따른 탄성계수 증가비(MPa/mm)
 
 <table>
 <caption>
@@ -5149,7 +5149,7 @@ $$
 
 <img src="../../assets/41971e9d867c0fb7d29d2ef4c4f95895cb6578588876e0f6f8d9ff7df4c0dec3.gif" alt="KCSC image"> = 대기압(=0.101 MPa)
 
-<img src="../../assets/6b277b2b5f7756d9546c204625ec15cf7b95073865d3334d5a1b9c86a66d7bb3.gif" alt="KCSC image"> = 암반 절리를 고려한 감소계수(표 3.4-1)
+$`\alpha_{E}`$ = 암반 절리를 고려한 감소계수(표 3.4-1)
 
 <img src="../../assets/00c78daf0f98082ea1e74d5b467e09afafc01e1db1ea0cd2b496538bc2ee3c27.gif" alt="KCSC image"> = 콘크리트 압축강도(MPa)
 
