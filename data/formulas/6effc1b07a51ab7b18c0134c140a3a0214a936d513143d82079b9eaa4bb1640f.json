@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = C \\cdot b \\cdot h^{3/2}\nC = 1.785 + \\frac{0.00295}{h} + 0.237 \\frac{h}{D} - 0.428 \\sqrt{\\frac{(B - b) \\cdot h}{B \\cdot D}} + 0.034 \\sqrt{\\frac{B}{D}}"
+}

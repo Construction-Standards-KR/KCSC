@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = K \\sqrt{h}\nK = \\frac{\\mu \\cdot \\pi D_1^2 D_2^2 \\sqrt{2g}}{4 \\sqrt{D_1^4 - D_2^4}}"
+}

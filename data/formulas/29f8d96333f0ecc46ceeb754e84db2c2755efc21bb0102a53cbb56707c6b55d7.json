@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "Q = C \\cdot h^{5/2}\nC = 2.361 \\tan \\frac{\\theta}{2} \\cdot 0.5330 + 0.0195 \\tan \\frac{\\theta}{2} + \\cot \\frac{\\theta}{2} (0.0050 + \\frac{0.001055}{h})"
+}
