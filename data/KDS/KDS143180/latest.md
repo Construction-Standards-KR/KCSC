@@ -570,7 +570,7 @@ $$
 
 여기서, $`A_s`$ : 콘크리트 슬래브의 유효폭 내에 있는 적절하게 정착된 길이방향 철근의 단면적(mm2)
 
-<img src="../../assets/9d49ef2da655ab97be95c2445a01168a4f7bbc8984899a6fe17b8cf12a80e1f3.gif" alt="KCSC image"> : 철근의 설계기준 항복강도 (MPa)
+$`F_{yr}`$ : 철근의 설계기준 항복강도 (MPa)
 
 나. 강재 전단연결재의 강도
 
@@ -626,19 +626,19 @@ $`M_n`$ : 인장플랜지의 항복과 압축플랜지의 첫 항복에 대응�
 
 #### 4.6.1 충전형 및 매입형 합성부재
 
-충전형 및 매입형 합성부재의 설계전단강도 <img src="../../assets/a758573d0be6961f0b73bf4df47196694139c00a85f5c914e8d66ea9d8b19e5f.gif" alt="KCSC image">은 다음 중에서 한 가지 방법으로 구한다.
+충전형 및 매입형 합성부재의 설계전단강도 $`\phi_v V_n`$은 다음 중에서 한 가지 방법으로 구한다.
 
 (1)  강재 단면 만의 설계전단강도
 
 (2) KDS 14 20 22에 따른 철근콘크리트(콘크리트와 철근의 합)만의 전단강도. 강도저감계수는 다음 값을 사용한다.
 
-<img src="../../assets/5776dcd613a8876b4abfa6cf06a5df37017443483be29aec5ded4992c0574645.gif" alt="KCSC image">
+$`\phi_v = 0.75`$
 
 단, 무근콘크리트로 채운 충전형 합성부재는 KDS 14 20 00에 따른다.
 
 (3) 강재 단면의 공칭전단강도와 KDS 14 20 00에 따른 철근의 공칭전단강도의 합. 강도저감계수는 다음 값을 사용한다.
 
-<img src="../../assets/5776dcd613a8876b4abfa6cf06a5df37017443483be29aec5ded4992c0574645.gif" alt="KCSC image">
+$`\phi_v = 0.75`$
 
 #### 4.6.2 데크플레이트를 사용한 합성보
 
@@ -674,41 +674,41 @@ $`M_n`$ : 인장플랜지의 항복과 압축플랜지의 첫 항복에 대응�
 
 ##### 4.8.2.1 스터드 앵커(전단연결재)의 강도
 
-(1) 콘크리트 슬래브 또는 합성슬래브에 매입된 스터드 전단연결재 1개의 공칭강도 <img src="../../assets/f9ecea7c2b6e59c04142758715c3d954c815a1a1ba8e35e8c4987e359307bb74.gif" alt="KCSC image">은 다음과 같이 산정한다.
+(1) 콘크리트 슬래브 또는 합성슬래브에 매입된 스터드 전단연결재 1개의 공칭강도 $`Q_n`$은 다음과 같이 산정한다.
 
 $$
 Q_n = 0.5 A_{sc} \sqrt{f_{ck} E_c} \le R_g R_p A_{sc} F_u \tag{4.8-1}
 $$
 
-여기서, <img src="../../assets/693467584aec8abd80ef4631334a7461516990320daa1af6120ea272a858eeb8.gif" alt="KCSC image"> : 스터드 전단연결재의 단면적(mm2)
+여기서, $`A_{sc}`$ : 스터드 전단연결재의 단면적(mm2)
 
 $`E_c`$ : 콘크리트의 탄성계수(MPa)
 
 $`F_{u}`$ : 스터드 전단연결재의 인장강도(MPa)
 
-<img src="../../assets/9a76a1c3d6489e72b38bdf3af7f8223d9b2ffef44c0dc4eb07688903a07c746f.gif" alt="KCSC image"> : (a) 데크플레이트의 골방향이 강재보에 직각이며 골 내에 용접되는 스터드 전단연결재의 개수가 1개인 경우
+$`R_g = 1`$ : (a) 데크플레이트의 골방향이 강재보에 직각이며 골 내에 용접되는 스터드 전단연결재의 개수가 1개인 경우
 
 (b) 스터드 전단연결재가 일렬로 강재에 직접 용접된 경우
 
 (c) 데크플레이트의 골방향이 강재보와 평행하며 스터드 전단연결재가 데크를 통해 일렬로 용접되며 골의 평균폭과 골의 높이의 비가 1.5 이상인 경우
 
-<img src="../../assets/25a9b83d1172ee0b6cbca89d07544811a00818fb983a9468526d55e5c1e2df41.gif" alt="KCSC image"> : (a) 데크플레이트의 골방향이 강재보에 직각이며 골 당 스터드 전단연결재의 개수가 2개인 경우
+$`R_g = 0.85`$ : (a) 데크플레이트의 골방향이 강재보에 직각이며 골 당 스터드 전단연결재의 개수가 2개인 경우
 
 (b)데크플레이트의 골방향이 강재보와 평행하며, 스터드 전단연결재가 데크를 통해 용접되며 골의 평균폭과 골의 높이의 비가 1.5보다 작으며 스터드 전단연결재의 개수가 1개인 경우
 
-<img src="../../assets/0c4d1cde375fa9475620fa73cf4d8dfe1bf0d59a544ebd57d046ff72d1d77d2b.gif" alt="KCSC image">  : 데크플레이트의 골방향이 강재보에 직각이며 골 내에 용접되는 스터드 전단연결재의 개수가 3개 이상인 경우
+$`R_g = 0.7`$  : 데크플레이트의 골방향이 강재보에 직각이며 골 내에 용접되는 스터드 전단연결재의 개수가 3개 이상인 경우
 
-<img src="../../assets/df0ffb77afe9d91c81695b914c851b5530dfa74d064e6dc98d450a4f44d2c715.gif" alt="KCSC image"> : (a) 형강에 직접 용접된 스터드 전단연결재
+$`R_p = 0.75`$ : (a) 형강에 직접 용접된 스터드 전단연결재
 
-(b) 데크플레이트의 골방향이 강재보에 직각이며 <img src="../../assets/9e3794330b7a68ff84858564abd91272b5b6984daf6144840d33fff362cdc1df.gif" alt="KCSC image">50 mm인 합성슬래브에 용접되는 스터드 전단연결재의 경우
+(b) 데크플레이트의 골방향이 강재보에 직각이며 $`e_{mid-ht} \ge`$50 mm인 합성슬래브에 용접되는 스터드 전단연결재의 경우
 
 (c) 데크플레이트의 골방향이 강재보와 평행하며 합성슬래브에 매입되는 스터드 전단연결재가 데크플레이트를 통해 용접되는 경우
 
 (d)거더의 채움재로 (큰보의 강재보와 데크플레이트 사이의 길쭉한 틈에) 사용되는 강재 데크 또는 평판을 통하여 용접된 스터드 전단연결재, 데크플레이트의 골방향이 강재보와 평행한 합성슬래브에 매입되는 스터드 전단연결재의 경우
 
-<img src="../../assets/13af1ec0842ab9b80c14f9a0d1d3d45fafa35eaa1f5f87ab08255b79ae19f588.gif" alt="KCSC image"> : 데크플레이트의 골방향이 강재보에 직각이며 <img src="../../assets/d43b2ef8dc1b31dabc902d9041762936c845b08d603ff771ff139b5b66750733.gif" alt="KCSC image">$`<`$50 mm인 합성슬래브에 용접되는 스터드의 경우
+$`R_p = 0.6`$ : 데크플레이트의 골방향이 강재보에 직각이며 $`e_{mid-ht}`$$`<`$50 mm인 합성슬래브에 용접되는 스터드의 경우
 
-<img src="../../assets/d43b2ef8dc1b31dabc902d9041762936c845b08d603ff771ff139b5b66750733.gif" alt="KCSC image"> : 스터드 몸체의 바깥면으로부터 데크플레이트 웨브(데크골의 중간높이)까지의 거리이며 스터드의 하중저항방향, 즉 단순보에서 최대모멘트의 방향으로의 거리
+$`e_{mid-ht}`$ : 스터드 몸체의 바깥면으로부터 데크플레이트 웨브(데크골의 중간높이)까지의 거리이며 스터드의 하중저항방향, 즉 단순보에서 최대모멘트의 방향으로의 거리
 
 $`w_c`$ : 콘크리트의 단위체적 당 무게($`1,500 \le w_c \le 2,500`$ kg/m3)
 
@@ -724,11 +724,11 @@ $$
 Q_n = 0.3 (t_f + 0.5 t_w) L_a \sqrt{f_{ck} E_c} \tag{4.8-2}
 $$
 
-여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지두께(mm)
+여기서, $`t_j`$ : ㄷ형강 전단연결재의 플랜지두께(mm)
 
 $`t_w`$ : ㄷ형강 전단연결재의 웨브두께(mm)
 
-<img src="../../assets/a4317d13e421c9b9752cc30f9e02dc6d7ecda73a58613dfd9997670b8c3b309c.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 길이(mm)
+$`L_a`$ : ㄷ형강 전단연결재의 길이(mm)
 
 (2) ㄷ형강 전단연결재는 편심의 영향을 고려하여 $`Q_{\pi}`$의 힘을 받을 수 있도록 보플랜지에 용접해야 한다.
 
@@ -772,11 +772,11 @@ $$
 Q_{nv} = F_u A_{sa} \tag{4.8-3}
 $$
 
-<img src="../../assets/6950362a86a3ab8dcec80ec2ada6bde986b5a7ba66a41a89319712e41d1975aa.gif" alt="KCSC image">
+$`\phi_v = 0.65`$
 
-여기서, <img src="../../assets/909093b27036021e53b76ed2d2e25e9f8c18f3770157afea23fac3122489f409.gif" alt="KCSC image"> : 스터드 전단연결재의 공칭전단강도 (N)
+여기서, $`Q_{nv}`$ : 스터드 전단연결재의 공칭전단강도 (N)
 
-<img src="../../assets/8a9bca56617fbf71ac0832a1033b44e616e2aa8d49d4e4fa5e46513224fdada5.gif" alt="KCSC image"> : 스터드 전단연결재의 단면적 (mm2)
+$`A_{sa}`$ : 스터드 전단연결재의 단면적 (mm2)
 
 $`F_{u}`$ : 스터드 전단연결재의 설계기준인장강도  (MPa)
 
@@ -794,11 +794,11 @@ $$
 Q_{nt} = F_u A_{sa} \tag{4.8-4}
 $$
 
-<img src="../../assets/86ace169e8a52335e2681b7f67ff300c2d8a148ac7fbb1fa3421edb47c0aa9e0.gif" alt="KCSC image">
+$`\phi_t = 0.75`$
 
-여기서, <img src="../../assets/fe3990a09b43cae9ac0a3ede2d12fd308986efc110f8adf59d3f1ae769b7f564.gif" alt="KCSC image"> : 강재 스터드 전단연결재의 공칭인장강도 (N)
+여기서, $`Q_{nt}`$ : 강재 스터드 전단연결재의 공칭인장강도 (N)
 
-<img src="../../assets/8a9bca56617fbf71ac0832a1033b44e616e2aa8d49d4e4fa5e46513224fdada5.gif" alt="KCSC image"> : 강재 스터드 전단연결재의 단면적 (mm2)
+$`A_{sa}`$ : 강재 스터드 전단연결재의 단면적 (mm2)
 
 $`F_{u}`$ : 강재 스터드 전단연결재의 설계기준 인장강도 (MPa)
 
@@ -816,19 +816,19 @@ $$
 \left[ \left( \frac{Q_{rt}}{Q_{ct}} \right)^{5/3} + \left( \frac{Q_{rv}}{Q_{cv}} \right)^{5/3} \right] \le 1.0 \tag{4.8-5}
 $$
 
-여기서, <img src="../../assets/d1591ea61d4a8fa2a7690aea2286cb56db113183213fd538fed04c756aa32d96.gif" alt="KCSC image"> :소요인장강도 (N)
+여기서, $`Q_{nt}`$ :소요인장강도 (N)
 
-<img src="../../assets/defce7dc03b65ea3c329834f4713b13ea34db85e1de33efd9bf38ab0113324b2.gif" alt="KCSC image"> :설계인장강도 (N)
+$`Q_{ct} = \phi_t Q_{nt}`$ :설계인장강도 (N)
 
-<img src="../../assets/3bf66e291d10da1a90e0e590728a41eb2cef7d5554ca613f2b10e44728ce6e69.gif" alt="KCSC image">  :소요전단강도 (N)
+$`Q_{nv}`$  :소요전단강도 (N)
 
-<img src="../../assets/dc444e13d2a854a8de06d6b832ddb2c9a0fcfdc68e7596c3ac9f57e05da44b65.gif" alt="KCSC image"> :설계전단강도 (N)
+$`Q_{cv} = \phi_v Q_{nv}`$ :설계전단강도 (N)
 
 소요인장강도 $`Q_{r\hat{t}}`$와 소요전단강도 $`Q_{rv}`$는 설계요구사항에 따른 하중조합에서 요구하는 강도이다. 강도저항계수는 다음과 같다.
 
-<img src="../../assets/86ace169e8a52335e2681b7f67ff300c2d8a148ac7fbb1fa3421edb47c0aa9e0.gif" alt="KCSC image"> , 인장저항계수
+$`\phi_t = 0.75`$ , 인장저항계수
 
-<img src="../../assets/6950362a86a3ab8dcec80ec2ada6bde986b5a7ba66a41a89319712e41d1975aa.gif" alt="KCSC image"> , 전단저항계수
+$`\phi_v = 0.65`$ , 전단저항계수
 
 (2) 한계상태가 콘크리트 전단파괴강도인 경우이거나, 전단연결재의 중심에서 스터드 전단연결재의 높이에 직교한 콘크리트 단부까지의 거리가 스터드 전단연결재 상단까지 높이의 1.5배 미만이거나, 스터드 전단연결재의 중심간 간격이 스터드 전단연결재 상단까지 높이의 3배 미만인 경우, 스터드 전단연결재의 1개에 대한 전단과 인장의 상호작용에 대한 공칭강도는 다음 중 한 가지 방법으로 구한다.
 
@@ -844,13 +844,13 @@ $$
 Q_n = 0.3 (t_f + 0.5 t_w) L_a \sqrt{f_{ck} E_c} \tag{4.8-6}
 $$
 
-<img src="../../assets/5776dcd613a8876b4abfa6cf06a5df37017443483be29aec5ded4992c0574645.gif" alt="KCSC image">
+$`\phi_v = 0.75`$
 
-여기서, <img src="../../assets/c637465423ed1c02d0d1e3033542ee84e62bbc5d5915ad00182aab3684194161.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 플랜지 두께 (mm)
+여기서, $`t_j`$ : ㄷ형강 전단연결재의 플랜지 두께 (mm)
 
 $`t_w`$ : ㄷ형강 전단연결재의 웨브 두께 (mm)
 
-<img src="../../assets/a4317d13e421c9b9752cc30f9e02dc6d7ecda73a58613dfd9997670b8c3b309c.gif" alt="KCSC image"> : ㄷ형강 전단연결재의 길이 (mm)
+$`L_a`$ : ㄷ형강 전단연결재의 길이 (mm)
 
 (2) ㄷ형강 전단연결재의 강도는 편심의 영향을 고려하여 $`Q_{\pi}`$의 힘을 받을 수 있도록 보플랜지에 용접되어야 한다.
 
@@ -894,25 +894,25 @@ $`t_w`$ : ㄷ형강 전단연결재의 웨브 두께 (mm)
 
 (2) 슬래브콘크리트 등가직사각형 압축응력블록의 깊이 $`a`$와 모멘트저항팔길이 $`d_e`$는 다음 식으로 구한다.
 
-<img src="../../assets/58fbcd8304f5200177320d5d088af9d3e11b540b02c109cc83494155eeebf147.gif" alt="KCSC image">, mm                  (4.9-1)
+$`a = \frac{\phi_t F_y A_{gt}}{\phi_c 0\cdot 85 f_{ck} b_e} \le t_c`$, mm                  (4.9-1)
 
-<img src="../../assets/496c56c48facbe5ac1a702286bc8fa36b119371f033c09a15e6d60b4a3686bf3.gif" alt="KCSC image">, mm               (4.9-2)
+$`d_e = d_j - y_{bc} + h_r + t_c - a/2`$, mm               (4.9-2)
 
 여기서,  $`d_e`$：모멘트저항 팔길이, 즉 하현재의 단면중심에서 슬래브콘크리트 압축블록의 중심까지 거리, mm
 
 $`a`$ ：콘크리트압축응력블록의 깊이, mm
 
-<img src="../../assets/4edf7aa06bfffe9c92a39fa2be4ca74df490712f095f03120efedfa4b5ad00c1.gif" alt="KCSC image">：하현재의 인장저항 총단면적, mm2
+$`A_{st}`$：하현재의 인장저항 총단면적, mm2
 
 $`b_e`$ ：트러스 상부에 있는 콘크리트슬래브의 유효폭, mm
 
-<img src="../../assets/307ca2d81d3c720980a9513581a2cec2e2efcb6e9eab5e4642acc8607d5d8634.gif" alt="KCSC image"> ：강재트러스의 전체 춤, mm
+$`d_j`$ ：강재트러스의 전체 춤, mm
 
 $`h_s`$ ：강재데크플레이트 리브의 공칭높이, mm
 
 $`t_c`$ ：데크 위에 있는 콘크리트슬래브의 두께, mm
 
-<img src="../../assets/e1100459632db94981240fc9fb4806fec2899ff85769a7c4a71f5d998fde1f0f.gif" alt="KCSC image"> ：하현재의 최하부면으로부터 하현재의 단면 중심축까지의 거리, mm
+$`y_{bc}`$ ：하현재의 최하부면으로부터 하현재의 단면 중심축까지의 거리, mm
 
 (3) 합성트러스의 설계휨강도는 다음 한계상태 중에서 최솟값으로 한다.
 
@@ -922,25 +922,25 @@ $$
 \phi M_n = \phi_t F_y A_{gt} d_e \tag{4.9-3}
 $$
 
-② 하현재의 인장파단：<img src="../../assets/43cfbbb43e17aa6836caeb26ec630bd7ada33ccd98b8eab5c26ab325accd1485.gif" alt="KCSC image">
+② 하현재의 인장파단：$`\phi_{tr} = 0.75`$
 
 $$
 \phi M_n = \phi_{tr} F_u A_{nt} d_e \tag{4.9-4}
 $$
 
-③ 콘크리트 압괴：<img src="../../assets/18ddae20dbdbee38b3870645246d9c5a01af7b70b29fcab902635be382a9cf71.gif" alt="KCSC image">
+③ 콘크리트 압괴：$`\phi_c = 0.85`$
 
 $$
 \phi M_n = \phi_c 0.85 f_{ck} b_e t_c d_e \tag{4.9-5}
 $$
 
-④  전단연결재의 강도：<img src="../../assets/5699a8f501f2ee87fcdf67271cf0b592823521a7caf94a1cbd2e3689bec180a1.gif" alt="KCSC image">
+④  전단연결재의 강도：$`\phi_{stud} = 0.90`$
 
 $$
 \phi M_n = \phi_{stud} N Q_n d_e \ge 0.50 \phi_t F_y A_b d_e \tag{4.9-6}
 $$
 
-여기서,  <img src="../../assets/4edf7aa06bfffe9c92a39fa2be4ca74df490712f095f03120efedfa4b5ad00c1.gif" alt="KCSC image">＝하현재의 인장저항 총단면적, mm2
+여기서,  $`A_{st}`$＝하현재의 인장저항 총단면적, mm2
 
 $`A_{nt}`$＝하현재의 인장저항 순단면적, mm2
 
@@ -972,11 +972,11 @@ $$
 V_{c\min} = \frac{(1.6w_L)L}{8} \tag{4.9-7}
 $$
 
-여기서,  <img src="../../assets/2025d8c7c13d5d704e1f8f1c99238c27c23f6eb618bb116fdd89caf930e59266.gif" alt="KCSC image">＝등분포활하중, kN/m
+여기서,  $`w_L`$＝등분포활하중, kN/m
 
 $`L`$＝합성트러스의 설계길이, mm
 
-<img src="../../assets/0ab05ec2e8cb06f4f6e4d6437a809fc37d65e7f95a55f203a9325cded3917d9e.gif" alt="KCSC image">＝인장웨브재 부재의 최소계수압축설계전단력, kN
+$`V_{c,min}`$＝인장웨브재 부재의 최소계수압축설계전단력, kN
 
 (5) 변형형 와렌트러스 형태에 사용하는 내부 웨브재는 부재가 지지하는 하중에 합성거동시에 작용하는 하현재 축력의 2%를 합한 하중을 저항할 수 있도록 설계되어야 한다.
 
