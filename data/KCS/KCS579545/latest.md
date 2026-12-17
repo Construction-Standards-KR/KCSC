@@ -82,9 +82,9 @@ KS B ISO TR12765 관로내에서의 액체 유량 측정-전파시간 초음파 
 
 ⑴ 측정범위 : 0~0.3-10m/s
 
-⑵ 정    도 : 관경 <img src="../../assets/51cecd3a289e56eba78861cdc9e15af9791866cebb92cab2fe858c431fc523ef.gif" alt="KCSC image">300mm 이하 ±1.5％ FS 이내
+⑵ 정    도 : 관경 $`\phi`$300mm 이하 ±1.5％ FS 이내
 
-<img src="../../assets/51cecd3a289e56eba78861cdc9e15af9791866cebb92cab2fe858c431fc523ef.gif" alt="KCSC image">350mm 이상 ±1.0％ FS 이내
+$`\phi`$350mm 이상 ±1.0％ FS 이내
 
 ⑶ 출력신호 : 4~20mADC, 적산펄스
 
