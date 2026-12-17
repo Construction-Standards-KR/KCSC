@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\sqrt{\\sum (\\frac{f_i}{a_i^2})} = \\frac{1}{K}"
+}

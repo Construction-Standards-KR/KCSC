@@ -334,7 +334,7 @@ captured_blocks_sha256: "de98c08b2236d65e8c1d58bb9c60286feaa1299b55652fbaaf20f1b
 
 (3) 두께는 암반과 구조물의 변위를 고려하여 기초처리 시 그라우트 압력에 저항할 수 있도록 특수한 지반을 제외하고는 0.25∼0.4MPa의 압력이 작용하는 경우로써 아래식과 같이 산정할 수 있다.
 
-<img src="../../assets/7b19bc67457fb507a29981fb04079f78b0914a232024702cfbe5b6d6420163fc.gif" alt="KCSC image">                               (식 4.1.-1)
+$`P = S_W + A_f > 0\cdot 25 \sim 0\cdot 4`$                               (식 4.1.-1)
 
 여기서,  $`p`$ : 그라우트 압력에 저항하는 힘(MPa)
 
@@ -418,11 +418,11 @@ $`A_y`$ : 앵커바 인장력(MPa)
 
 ① 설계홍수위 기준 : 설계홍수위 (FWL) + $`H_f`$
 
-여기서, <img src="../../assets/a7ec438c143242490e1795d028e07d5d3094e34e5622c3002b45dfc37db4526c.gif" alt="KCSC image">
+여기서, $`H_f \ge R + \frac{h_e}{2} + h_a + h_i`$
 
 ② 최고수위 기준 : 최고수위(MWL) + $`H_f`$
 
-여기서, <img src="../../assets/f74378032c5226ea3869e7712852ece30d52b9b1f63fe290c15f9a802e411596.gif" alt="KCSC image">
+여기서, $`H_f \ge R + h_a + h_i`$
 
 여기서,
 
@@ -446,11 +446,11 @@ FWL : 설계홍수량 유입시 저수지 최고 상승수위(EL.m)
 
 ① 설계홍수위 기준 : $`H_p`$=설계홍수위(FWL)+$`H_f`$
 
-여기서, <img src="../../assets/a7ec438c143242490e1795d028e07d5d3094e34e5622c3002b45dfc37db4526c.gif" alt="KCSC image">
+여기서, $`H_f \ge R + \frac{h_e}{2} + h_a + h_i`$
 
 ② 최고수위 기준 : $`H_p`$=최고수위(MWL)+$`H_f`$
 
-여기서, <img src="../../assets/6bc18ea406c80c9e9835617f3cfac44abdf97286573da8ae55a937277fdbe6dc.gif" alt="KCSC image">
+여기서, $`H_f \ge h_w + h_a + h_i`$
 
 여기서, $`H_p`$ : 파라페트월의 상단표고(EL.m)
 
@@ -734,7 +734,7 @@ D15B, D50B, D85B : 차수벽 지지존의 15%, 50%, 85% 입경크기(mm)
 
 (1) 단부보강 구간에 대한 허용균열폭(Wa)은 일반적으로 다음과 같이 산정한다.
 
-허용균열폭(㎜) : <img src="../../assets/70fc4e8940d769ee2c0ecf35bd98d7e571e2af0e45ec152560108e7e7a4f5070.gif" alt="KCSC image">
+허용균열폭(㎜) : $`W_a = 0.0004 \times C`$
 
 여기서, $`c`$ : 철근콘크리트의 최소피복두께(mm)
 

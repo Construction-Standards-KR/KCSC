@@ -324,9 +324,9 @@ captured_blocks_sha256: "46c349bbf657d3807c747278a10de9842f1bd3cd403691508f1fd67
 
 ①  필터재료는 필터로 보호되는 재료보다 투수성이 커야 하며, 일반적으로 다음 조건을 만족시켜야 한다.
 
-· <img src="../../assets/c0a5a5077f0c2e2174fc133a13dd247b7b1e40fa2a308e72e9f1f253f9124b41.gif" alt="KCSC image">                          식 (3.3.-1)
+· $`\frac{\text{필터재료의 15\% 입경}}{\text{필터로 보호되는 재료의 15\% 입경}} > 5`$                          식 (3.3.-1)
 
-· <img src="../../assets/08ffae90fabf26564bc94ef21c1493bdc988ce05b44a21b2daa17eb74f5c6d5a.gif" alt="KCSC image">                           식 (3.3.-2)
+· $`\frac{\text{필터재료의 15\% 입경}}{\text{필터로 보호되는 재료의 85\% 입경}} < 5`$                           식 (3.3.-2)
 
 ② 필터재료의 입도곡선은 보호되는 재료의 입도곡선과 거의 평행인 것이 좋다.
 
@@ -596,13 +596,13 @@ captured_blocks_sha256: "46c349bbf657d3807c747278a10de9842f1bd3cd403691508f1fd67
 
 ① 자연 블랭킷
 
-투수성 기초의 표층에 불투수성 흙이 퇴적하여 자연 블랭킷을 형성하고 있을 경우, 블랭킷에 의하여 생기는 유효 침투로 길이를 <img src="../../assets/233eb784bb0b1e3f7e5ca6a4e9a1874a907793ed01d4c14f7f899a8e8c12f9a0.gif" alt="KCSC image">(m) 이라고 하면,  수평 침투수량<img src="../../assets/bdfde35de537968760fe41c315811a5d645857595e58ff1b48396ed6ae4881f2.gif" alt="KCSC image">(m³/sec)는 다음식으로 나타낼 수 있다.
+투수성 기초의 표층에 불투수성 흙이 퇴적하여 자연 블랭킷을 형성하고 있을 경우, 블랭킷에 의하여 생기는 유효 침투로 길이를 $`x_r`$(m) 이라고 하면,  수평 침투수량$`a_f`$(m³/sec)는 다음식으로 나타낼 수 있다.
 
-<img src="../../assets/bdfde35de537968760fe41c315811a5d645857595e58ff1b48396ed6ae4881f2.gif" alt="KCSC image"> = <img src="../../assets/2f03af246653235580d2e16dec70436aba27c8ffe53729ee49e21516e7459506.gif" alt="KCSC image"> h․d                 --------- 식(4.1.1)
+$`a_f`$ = $`\frac{k}{x_r + x_d}`$ h․d                 --------- 식(4.1.1)
 
-여기서, $`\bar{k}`$는 기초의 투수계수(m/sec), h는 저수위와 하류수위와의 차(m), d는 기초의 두께(m)를 나타낸다. 그리고  <img src="../../assets/233eb784bb0b1e3f7e5ca6a4e9a1874a907793ed01d4c14f7f899a8e8c12f9a0.gif" alt="KCSC image"> 은 다음 식으로 구한다.
+여기서, $`\bar{k}`$는 기초의 투수계수(m/sec), h는 저수위와 하류수위와의 차(m), d는 기초의 두께(m)를 나타낸다. 그리고  $`x_r`$ 은 다음 식으로 구한다.
 
-<img src="../../assets/68a095b7264890005868035c2a34d6c808c149604b41bc1c29ae686eff48442a.gif" alt="KCSC image">                   --------- 식(4.1.2)
+$`x_r = \sqrt{\frac{t \cdot d \cdot k}{k_1}}`$                   --------- 식(4.1.2)
 
 여기서, t는 블랭킷의 두께(m), $`k_1`$은 블랭킷의 연직방향 투수계수(m/sec)이다.
 
@@ -612,7 +612,7 @@ captured_blocks_sha256: "46c349bbf657d3807c747278a10de9842f1bd3cd403691508f1fd67
 
 블랭킷의 길이는
 
-<img src="../../assets/13af3411686931c62328a6f3319fa773cec3f7e553b49d80adb43b7036719bb1.gif" alt="KCSC image">  (m)             --------- 식(4.1.3)
+$`x = \sqrt{\frac{2 \cdot t \cdot d \cdot k}{k_1}}`$  (m)             --------- 식(4.1.3)
 
 기초 침투수량은
 
