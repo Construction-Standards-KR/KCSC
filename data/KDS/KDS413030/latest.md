@@ -3404,21 +3404,21 @@ $`L_h`$ : 웨브구멍의 길이
 
 $`q_s = 1.0`$
 
-② <img src="../../assets/72ca3413da4a5de7584bb8bb585a7f7eee3bf8c0b30c85a0092e3502c65a36ca.gif" alt="KCSC image">일 때
+② $`5 < c/t < 54`$일 때
 
 $$
 q_s = c/(54t) \tag{4.5-15}
 $$
 
-여기서, <img src="../../assets/eebd0f3ddc24113318d478310b8371398cbce22e003a0dee2dd35ac91d73973c.gif" alt="KCSC image">(원형 구멍인 경우)              (4.5-16)
+여기서, $`c = h/2 - d_h/2.83`$(원형 구멍인 경우)              (4.5-16)
 
-<img src="../../assets/3806543abf92d62c5910674d9783018d1720bf084faf40c7a871eef3175b4597.gif" alt="KCSC image">(원형 구멍이 아닌 경우)             (4.5-17)
+$`= h/2 - d_h/2`$(원형 구멍이 아닌 경우)             (4.5-17)
 
 #### 4.5.4 횡방향 웨브 스티프너
 
 ##### 4.5.4.1 규정에 따른 횡방향 웨브 스티프너
 
-(1) 전단에 대한 횡방향 웨브 스티프너가 필요한 경우, 그 간격은 4.5.2.2절에 따라 산정하는 공칭전단강도 $`V_n`$에 맞추어야 하며, $`a/h`$는 <img src="../../assets/7b5c7307185c84349dd87f5d3b0096d81f5d9efe98b4c9ae44ac0427ad086775.gif" alt="KCSC image"> 와 3.0을 초과하지 않아야 한다.
+(1) 전단에 대한 횡방향 웨브 스티프너가 필요한 경우, 그 간격은 4.5.2.2절에 따라 산정하는 공칭전단강도 $`V_n`$에 맞추어야 하며, $`a/h`$는 $`[260/(h/t)]^2`$ 와 3.0을 초과하지 않아야 한다.
 
 한 쌍의 횡방향 웨브 스티프너 또는 단일 횡방향 웨브 스티프너의 웨브 면내의 한 축에 대한 실제 단면2차모멘트 $`I_s`$의 최솟값은 다음과 같이 식(4.5-18)에 따라 산정한다.
 
@@ -3436,13 +3436,13 @@ $$
 A_{st} = \frac{1 - C_v}{2} \left[ \frac{a}{h} - \frac{(a/h)^2}{(a/h) + \sqrt{1 + (a/h)^2}} \right] Y D h t \tag{4.5-19}
 $$
 
-여기서, <img src="../../assets/962eb00a14088ec5d0a67339ef4b30b4e5362b8afd4c2db4e8128d4665f3df50.gif" alt="KCSC image">($`C_v \le 0.8`$일 때)                       (4.5-20)
+여기서, $`C_v = \frac{1.53Ek_v}{F_v(h/t)^2}`$($`C_v \le 0.8`$일 때)                       (4.5-20)
 
-<img src="../../assets/f856ce99362b8005eedac7faebeae026cd9c4f022e6b23a6947d641cd58891fc.gif" alt="KCSC image">($`C_v > 0.8`$일 때)                 (4.5-21)
+$`= \frac{1.11}{h/t}\sqrt{\frac{Ek_v}{F_v}}`$($`C_v > 0.8`$일 때)                 (4.5-21)
 
 $`k_v = 4.00 + \frac{5.34}{(a/h)^2}`$($`a/h \le 1.0`$일 때)              (4.5-22)
 
-<img src="../../assets/b0008c8d7c4805f994c050d3503fe1ef9af976b54dcbd1fe8fa207382b2c4d55.gif" alt="KCSC image">($`a/h > 1.0`$일 때)              (4.5-23)
+$`= 5.34 + \frac{4.00}{(a/h)^2}`$($`a/h > 1.0`$일 때)              (4.5-23)
 
 $`Y'`$ = 스티프너 강재에 대한 웨브 강재의 항복강도의 비
 
@@ -3474,7 +3474,7 @@ $`t_{\ddagger}`$ : 웨브두께
 
 $`F_x`$: 3.4.1에 따라 산정한 설계항복강도
 
-$`\theta`$ : 웨브면과 지압면 사이 각도(<img src="../../assets/e44720899a72aec33c99b128eddf061127918c38d32e884ad67c3b2586740aa1.gif" alt="KCSC image">)
+$`\theta`$ : 웨브면과 지압면 사이 각도($`45^\circ \le \theta \le 90^\circ`$)
 
 $`C_R`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 안쪽 구부림 반지름 계수
 
@@ -3488,25 +3488,25 @@ $`C_h`$ : 표 4.5.5-1, 4.5.5-2, 4.5.5-3, 4.5.5-4, 또는 4.5.5-5의 웨브의 �
 
 $`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
-① 표 4.5.5-1은 $`h/t \le 200`$, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/191ae5b66e4497ac7353fefa721e237b44f316248e388919748b0a2cb0479a70.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 두 개의 C형 단면의 등을 맞대어 조립한  I형 단면 보에 적용한다.
+① 표 4.5.5-1은 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 1`$, 그리고 $`\theta = 90^\circ`$인 두 개의 C형 단면의 등을 맞대어 조립한  I형 단면 보에 적용한다.
 
 <table><caption>표 4.5.5-1 맞댄 웨브로 조립된 단면에 대한 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="2"> 지점에 접합한 부재 </td> <td rowspan="2"> 구속 또는  부분구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지에 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td rowspan="6"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 15.5 </td> <td> 0.09 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td> 내부 </td> <td> 36 </td> <td> 0.14 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 3</code> </td></tr></tbody></table>
 
-② 표 4.5.5-2는 $`h/t \le 200`$, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의 C형 단면 부재에 적용한다. 표 4.5.5-2에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
+② 표 4.5.5-2는 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 2`$, 그리고 $`\theta = 90^\circ`$인 단일 웨브의 C형 단면 부재에 적용한다. 표 4.5.5-2에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
 표 4.5.5-2 단일 웨브 C형 단면의 강도저항계수 및 기타 계수
 
 <table><caption>주 1) d : 웨브 평면의 단면 전체 깊이</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 9</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 7.5 </td> <td> 0.08 </td> <td> 0.12 </td> <td> 0.048 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td> 내부 </td> <td> 20 </td> <td> 0.10 </td> <td> 0.08 </td> <td> 0.031 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> <code>d^1 \ge 110\text{mm}</code> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.80 </td> <td rowspan="2"> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
-③ 표 4.5.5-3은 $`h/t \le 200`$, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, 그리고 <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">인 단일 웨브의  Z형 단면 부재에 적용한다. 표 4.5.5-3에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
+③ 표 4.5.5-3은 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 2`$, 그리고 $`\theta = 90^\circ`$인 단일 웨브의  Z형 단면 부재에 적용한다. 표 4.5.5-3에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
 <table><caption>표 4.5.5-3 단일 웨브 Z형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 9</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <code>\frac{R}{t} \le 5.5</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.05 </td> <td> 0.16 </td> <td> 0.052 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.07 </td> <td> 0.07 </td> <td> 0.04 </td> <td> 0.80 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 5 </td> <td> 0.09 </td> <td> 0.02 </td> <td> 0.001 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
-④ 표 4.5.5-4는 $`h/t \le 200`$, <img src="../../assets/54dfd2b01ede8a9ed409e957726aeed90eab8dea23ed63f7f21d376cbdfd6166.gif" alt="KCSC image">, <img src="../../assets/b7eb76a9cb5bc78fc3a5bb8358a0af28d4dc2a8e7fd62a826faac4bcc495d673.gif" alt="KCSC image">, and <img src="../../assets/e755003c2ef31002ee843eb7bdf1c67869bc8a86af464732370b73052a656a9b.gif" alt="KCSC image">을 충족하는 단일 모자형 단면부재에 적용한다.
+④ 표 4.5.5-4는 $`h/t \le 200`$, $`N/t \le 200`$, $`N/h \le 2`$, and $`\theta = 90^\circ`$을 충족하는 단일 모자형 단면부재에 적용한다.
 
 <table><caption>표 4.5.5-4 단일 모자형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.10 </td> <td> 0.07 </td> <td> 0.03 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.22 </td> <td> 0.02 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr></tbody></table>
 
-⑤ 표 4.5.5-5는 $`h/t \le 200`$, <img src="../../assets/6bf65e90badaed57af12b11bec0f76c997dd80a204fab7913e70ea39aae8b173.gif" alt="KCSC image">, <img src="../../assets/ccc2fe97589efeca5bcbda76fe910f827d2f79e7f0ac62ad10e921063acf4664.gif" alt="KCSC image">, 그리고 $`45^\circ \le \theta \le 90^\circ`$을 충족하는 다중 웨브 단면 부재에 적용한다.
+⑤ 표 4.5.5-5는 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 3`$, 그리고 $`45^\circ \le \theta \le 90^\circ`$을 충족하는 다중 웨브 단면 부재에 적용한다.
 
 표 4.5.5-5 다중 웨브 데크 단면의 강도저항계수 및 기타 계수
 
@@ -3528,7 +3528,7 @@ $`L_0`$ : 지압면 가장자리에서 부재 단부까지의 돌출 길이
 
 $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한쪽 플랜지 하중조건의 공칭    웨브크리플링 강도
 
-① 식(4.5-25)는 <img src="../../assets/8272bd0b1fe64f128e54e8a0584c4322fb35fb751c89c6df9a76a605535b3661.gif" alt="KCSC image">이고 <img src="../../assets/3ee90e69e481788b0c2fbd8032e02c1c1e287e01b7a6ab30314b43b1a08b5247.gif" alt="KCSC image">인 경우로 제한된다. 이러한 제한범위를 벗어난 <img src="../../assets/547f224ab602161cb557ba43887ba77853608f99fd7258f42fc47db70d233f0e.gif" alt="KCSC image"> 또는 $`h/t`$의 경우, <img src="../../assets/79cef422dd2ab7469eb3ea3dd8f4ecfe39ffe74343b1570061dc4c377f763ac8.gif" alt="KCSC image">이다.
+① 식(4.5-25)는 $`0.5 \le L_0/h \le 1.5`$이고 $`h/t \le 154`$인 경우로 제한된다. 이러한 제한범위를 벗어난 $`L_0/h`$ 또는 $`h/t`$의 경우, $`\alpha = 1`$이다.
 
 ② $`h/t`$의 값이 200보다 큰 휨재의 웨브에 대해서는 집중하중 또는 반력을 웨브에 직접적으로 전달하도록 적절한 조치를 한다.
 
@@ -3558,11 +3558,11 @@ $`P_n`$ : 식(4.5-24) 및 표 4.5.5-2 및 4.5.5-3에 의해 산정된 단부 한
 
 ④ 구멍 간 순간격$`\ge`$450 mm
 
-⑤ 부재 끝단과 구멍 가장자리 사이의 거리<img src="../../assets/f2a4ad14b49e332d78872bfdfad93b0a1ffa1de3ede3c26b17e668f515d53ef9.gif" alt="KCSC image">
+⑤ 부재 끝단과 구멍 가장자리 사이의 거리$`\ge d`$
 
 ⑥ 원형 구멍이 아닌 경우, 모서리 반지름$`\ge 2t`$
 
-⑦ 원형 구멍이 아닌 경우, <img src="../../assets/06002e2b74c94c36ad8d3c6a9b06ff43384fa9572d043f1cdf05c4afa49e75da.gif" alt="KCSC image">63.5 mm이고 <img src="../../assets/6fb66336c487067d8313a16a37bf4c967b74cbb272a9b710c3adf27653ed9b06.gif" alt="KCSC image">114 mm
+⑦ 원형 구멍이 아닌 경우, $`d_h \le`$63.5 mm이고 $`L_h \le`$114 mm
 
 ⑧ 원형 구멍의 경우, 지름$`\le`$150 mm
 
@@ -3584,7 +3584,7 @@ $$
 R_c = 1.01 - 0.325 d_h/h + 0.083 x/h \le 1.0 \tag{4.5-27}
 $$
 
-<img src="../../assets/0d99838d9778e8f9a388d411c148190828b7208a9e642510a22ed4f90324188b.gif" alt="KCSC image">25 mm
+$`N \ge`$25 mm
 
 (3) 웨브 구멍의 어느 부분도 지압길이 내에 있지 않은 내부 한쪽 플랜지 반력\[식(4.5-24), 표(4.5.5-2) 적용\]에 대한 감소계수 $`R_c`$는 다음과 같이 산정한다.
 
@@ -3592,7 +3592,7 @@ $$
 R_c = 0.9 - 0.047 d_h/h + 0.053 x/h \le 1.0 \tag{4.5-28}
 $$
 
-<img src="../../assets/0d99838d9778e8f9a388d411c148190828b7208a9e642510a22ed4f90324188b.gif" alt="KCSC image">75 mm
+$`N \ge`$75 mm
 
 여기서, $`x`$ : 웨브 구멍과 지압면 가장자리 사이의 최단거리
 
@@ -3620,7 +3620,7 @@ $$
 
 $`T_u`$ : 소요축인장강도
 
-<img src="../../assets/587acc80858b65729a0e3375670ecfb5407f4bc6e9e35408401647467ec3232e.gif" alt="KCSC image"> : 인장항복을 고려한 각 도심축에 대한 설계휨강도
+$`\phi_b M_{nxt}, \phi_b M_{nyt}`$ : 인장항복을 고려한 각 도심축에 대한 설계휨강도
 
 $$
 = \phi_b S_{ft} F_y \tag{4.6-3}
@@ -3632,7 +3632,7 @@ $`F_x`$ : 3.3.1에 따라 산정한 강재의 설계항복강도
 
 $`\phi_b`$ = 0.90
 
-<img src="../../assets/86a41526a80309318ad665f19c312e0982697e05f920052d55df36f7b147bbb7.gif" alt="KCSC image"> : 4.4에 따라 산정한 압축좌굴을 고려한 각 도심축에 대한 설계휨강도
+$`\phi_b M_{nx}, \phi_b M_{ny}`$ : 4.4에 따라 산정한 압축좌굴을 고려한 각 도심축에 대한 설계휨강도
 
 $`\phi_t T_n`$ : 4.2절에 따라 산정한 설계축인장강도
 
@@ -3640,7 +3640,7 @@ $`\phi_t T_n`$ : 4.2절에 따라 산정한 설계축인장강도
 
 (1) 소요강도 $`P_u`$, $`M_{ux}`$, $`M_{uy}`$는 4.1.1에 따라 산정한다. 식 (4.6-4)의 각 항의 비는 1.0을 초과하지 않아야 한다.
 
-유효단면적이 감소되지 않는 1축대칭 비구속 L형 단면 또는 <img src="../../assets/d463801c19943f4d09095cce6335fbe70dd44ced7d9ef139bd28629b8386fd79.gif" alt="KCSC image">인 단면의 경우에는 $`M_{uy}`$를 소요휨강도만으로 취할 수 있다. 그 밖의 L형 단면이나 항복응력 $`F_x`$에서의 유효단면적 $`A_e`$가 원단면적 $`A`$ 미만인 1축 대칭 비구속 L형 단면 또는 <img src="../../assets/c0d435c69c28bde1c25286ab5655d0d19379479e8027655d7c909bf18fd9986b.gif" alt="KCSC image">인 단면의 경우에는 $`M_{uy}`$를 소요휨강도 또는 소요휨강도에 <img src="../../assets/ae999a4f7ee0c4756eb1b489073cff6183726ef6aed39218d942ac082d027058.gif" alt="KCSC image">을 더한 값 중에서 허용되는  $`P_u`$의 값이 더 작아지는 쪽으로 한다.
+유효단면적이 감소되지 않는 1축대칭 비구속 L형 단면 또는 $`P_{nl} = P_{ne}`$인 단면의 경우에는 $`M_{uy}`$를 소요휨강도만으로 취할 수 있다. 그 밖의 L형 단면이나 항복응력 $`F_x`$에서의 유효단면적 $`A_e`$가 원단면적 $`A`$ 미만인 1축 대칭 비구속 L형 단면 또는 $`P_{nl} < P_{ne}`$인 단면의 경우에는 $`M_{uy}`$를 소요휨강도 또는 소요휨강도에 $`(P)L/1,000`$을 더한 값 중에서 허용되는  $`P_u`$의 값이 더 작아지는 쪽으로 한다.
 
 $$
 \frac{P_u}{\phi_c P_n} + \frac{M_{ux}}{\phi_b M_{nx}} + \frac{M_{uy}}{\phi_b M_{ny}} \le 1.0 \tag{4.6-4}
@@ -3648,11 +3648,11 @@ $$
 
 여기서, $`P_u`$ : 4.1.1에 따라 산정한 소요축압축강도
 
-<img src="../../assets/1019e741cc4edee917b6d8f76db40d9618e61d674228c709f4ca00ec07cdecbc.gif" alt="KCSC image">: 4.3장에 따라 산정한 설계축압축강도
+$`\phi_b P_n`$: 4.3장에 따라 산정한 설계축압축강도
 
 $`M_{ux}`$, $`M_{uy}`$ :  4.1.1에 따라 산정한 소요휨강도
 
-<img src="../../assets/86a41526a80309318ad665f19c312e0982697e05f920052d55df36f7b147bbb7.gif" alt="KCSC image"> : 4.4에 따라 산정한 도심축에 대한 설계휨강도
+$`\phi_b M_{nx}, \phi_b M_{ny}`$ : 4.4에 따라 산정한 도심축에 대한 설계휨강도
 
 $`P_{n,1}`$ : 4.3.3.2에 정의된 국부좌굴에 대한 공칭축강도
 
@@ -3668,7 +3668,7 @@ $$
 \sqrt{\left(\frac{M_u}{\phi_b M_{nlo}}\right)^2 + \left(\frac{V_u}{\phi_v V_n}\right)^2} \le 1.0 \tag{4.6-5}
 $$
 
-<img src="../../assets/49500da473dab5c3525a150115fda43ed269bd0c7bb5c9d940c044df7336f087.gif" alt="KCSC image">이고 <img src="../../assets/33b92131712e9679936ab206f26318d61d1a86e566d00dcaee883cc264342d30.gif" alt="KCSC image">일 때, 4.5.4에 정의된 횡방향 웨브 스티프너가 있는 보의 경우에 $`M_u`$과 $`V_u`$는 다음의 상관관계식을 만족하여야 한다
+$`M_u / \phi_b M_{nlo} > 0.5`$이고 $`V_u / \phi_b V_n > 0.7`$일 때, 4.5.4에 정의된 횡방향 웨브 스티프너가 있는 보의 경우에 $`M_u`$과 $`V_u`$는 다음의 상관관계식을 만족하여야 한다
 
 $$
 0.6\left(\frac{M_u}{\phi_b M_{nlo}}\right) + \left(\frac{V_u}{\phi_v V_n}\right) \le 1.3 \tag{4.6-6}
@@ -3682,11 +3682,11 @@ $`\phi_b M_n`$ : 휨만 고려할 경우에 4.4에 따라 산정한 설계휨강
 
 $`\phi_v V_n`$ : 전단만 고려할 경우에 4.5.2~ 4.5.4에 따라 산정한 설계전단강도
 
-<img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 전체적으로 횡지지된 부재에 대하여 다음에 따라 산정한 설계휨강도:
+$`\phi_b M_{nlo}`$ : 전체적으로 횡지지된 부재에 대하여 다음에 따라 산정한 설계휨강도:
 
-(1) 횡방향 웨브 스티프너가 없는 부재인 경우, <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image">은 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$으로 하여 4.4.3에 따라 산정한다.
+(1) 횡방향 웨브 스티프너가 없는 부재인 경우, $`\phi_b M_{nlo}`$은 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$으로 하여 4.4.3에 따라 산정한다.
 
-(2) 횡방향 웨브 스티프너가 있는 부재인 경우, <img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image">은 다음 값 중에서 작은 값이다.
+(2) 횡방향 웨브 스티프너가 있는 부재인 경우, $`\phi_b M_{nlo}`$은 다음 값 중에서 작은 값이다.
 
 ① 4.4에서 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$으로 하여 얻어진 $`M_{ni}`$
 
@@ -3702,7 +3702,7 @@ $`M_{\mu}`$ : 4.4.2.1에 따른 항복모멘트
 
 #### 4.6.3 휨과 웨브크리플링이 조합된 부재
 
-(1) 휨과 집중하중 또는 반력을 받는 횡방향 스티프너가 없는 웨브는 소요휨강도 $`M_u`$와 집중하중 또는 반력 $`P_u`$가 <img src="../../assets/de20a44ae242c7d5b322a4ec641f8956c8110a8f24c7aa60812d0229ee4d415f.gif" alt="KCSC image">와 <img src="../../assets/f310663dafdb174658c6c5aae423c655b47d9fe8d1c4f0a7a8f501004747f6b5.gif" alt="KCSC image">를 충족하도록 설계하여야 한다. 추가로 다음의 ①, ②, ③의 요구사항도 만족하여야 한다.
+(1) 휨과 집중하중 또는 반력을 받는 횡방향 스티프너가 없는 웨브는 소요휨강도 $`M_u`$와 집중하중 또는 반력 $`P_u`$가 $`M_u \le \phi_b M_{nlo}`$와 $`P_u \le \phi_c P_n`$를 충족하도록 설계하여야 한다. 추가로 다음의 ①, ②, ③의 요구사항도 만족하여야 한다.
 
 ① 횡방향 스티프너가 없는 단일  웨브 단면에 대해서는, 다음과 같이 식(4.6-7)을 만족하여야 한다.
 
@@ -3734,11 +3734,11 @@ $$
 
 (가) $`h/t \le 150`$
 
-(나) <img src="../../assets/9be41b6ad24c079098424dc7b7a525ce80367847e3dd2d56a6f56b24a19ff5d1.gif" alt="KCSC image">
+(나) $`N/t \le 140`$
 
-(다) <img src="../../assets/520ed05b7123509c4c4d65cde419fcf322dbf4e635af62ed008a084c8e5fdf4a.gif" alt="KCSC image">
+(다) $`F_y \le 480\text{MPa}`$
 
-(라) <img src="../../assets/515863bd2e29084f4c3ac58fe1f02870ead0413073577f8d826621eedb4edfe9.gif" alt="KCSC image">
+(라) $`R/t \le 5.5`$
 
 여기서, $`h`$  : 웨브 면을 따라 측정한 웨브의 평판 부분 춤(중간스티프너 무시)
 
@@ -3768,7 +3768,7 @@ $`M_u`$ : 집중하중 또는 반력 $`P_u`$의 작용점 또는 그 부근에�
 
 $`\phi_w P_n`$ : 4.5.5와 4.5.6 중 적용할 수 있는 조항에 따라 산정한 휨모멘트가 없을 때의 집중하중 또는 반력에 대한 설계웨브크리플링강도
 
-<img src="../../assets/a8c3a6c20499d4b7124be45eca845d8aebde134b099a71e30754c14b936490eb.gif" alt="KCSC image"> : 축력이 없을 때 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$ 로 하여 4.4.3절에 따라 도심축 $`x`$에 대하여 산정한 설계휨강도
+$`\phi_b M_{nlo}`$ : 축력이 없을 때 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$ 로 하여 4.4.3절에 따라 도심축 $`x`$에 대하여 산정한 설계휨강도
 
 $`M_{nlo}`$ : 축력이 없을 때 $`F_n = F_y`$ 또는 $`M_{ne} = M_y`$ 로 하여 4.4.3에 따라 도심축 $`x`$에 대하여 산정     한 공칭휨강도
 
