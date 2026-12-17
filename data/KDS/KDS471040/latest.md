@@ -256,7 +256,7 @@ $$
 P = \gamma_w \cdot h \tag{4.2-4}
 $$
 
-여기서,  <img src="../../assets/26421641b698e06c165f8df7e2be1a694133efcedd21d5d95096f539ecf9dd74.gif" alt="KCSC image">  : 정수압($`\text{kN/m}^2`$)
+여기서,  $`\mathcal{F}`$  : 정수압($`\text{kN/m}^2`$)
 
 <img src="../../assets/9df64270711b8aabd839e436d09771d5c5fe6acf94ca4bffb2fd4411038e74b4.gif" alt="KCSC image"> : 물의 단위체적중량($`\text{kN/m}^a`$)
 
