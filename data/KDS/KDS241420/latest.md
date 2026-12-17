@@ -2698,9 +2698,9 @@ $`B`$      : 슬래브의 전폭(m)
 
 $`b`$      : 환산복부폭(mm)
 
-<img src="../../assets/7e1865c2e379e8c86ff37b3ffc096a004a9c3a669c71f3bed6f99d7334a99620.gif" alt="KCSC image">     : 속빈 부분과 슬래브측면의 최소폭(mm)
+$`d_1`$     : 속빈 부분과 슬래브측면의 최소폭(mm)
 
-<img src="../../assets/74b7b8d32e4ddb05cce420a628bbf95282eec94e669f836258b4f868fac5ecee.gif" alt="KCSC image">     : 속빈 부분간의 최소폭(mm)
+$`d_2`$     : 속빈 부분간의 최소폭(mm)
 
 $`h_0`$     : 슬래브의 두께(mm)
 
