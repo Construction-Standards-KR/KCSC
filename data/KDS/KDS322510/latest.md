@@ -358,7 +358,7 @@ captured_blocks_sha256: "f1ee21c8dea7390db1addb9143e5c948d3dea1df3df8526effaf001
 
 <img src="../../assets/d0e88c77ed1d2eb6107fc02a72898876abfb240e453eccb9bb7e20defde85c0c.png" alt="KCSC image">
 
-<table><tbody><tr> <td> 주) <img src="../../assets/231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif" alt="KCSC image"> : 회로의 설계전류,   <img src="../../assets/bdd39f787e3253c8c9a2b872f95975e3fa5b5c1c59f4aac4f1fbf79cc0ef8772.gif" alt="KCSC image"> : 보호장치 정격전류  <img src="../../assets/bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif" alt="KCSC image"> : 도체의 허용전류,   <img src="../../assets/e9e8fda27adf506ebee52dcc68e1d80332c02258b8f9ed3b489d9ccf8380ce93.gif" alt="KCSC image"> : 보호장치 규약동작전류  <img src="../../assets/9d98e0ee585baa064e9e4fe337bd4363b4c47f1a70f8d862d99355b5bf96b56a.gif" alt="KCSC image"> : 보호장치 동작시간,  <img src="../../assets/295c3ba4a80189003571da32acd3293118d25e74dd45130c43f4f6890c42ad18.gif" alt="KCSC image">: 도체 허용온도 도달시간 </td></tr></tbody></table>
+<table><tbody><tr> <td> 주) <code>I_B</code> : 회로의 설계전류,   <code>I_n</code> : 보호장치 정격전류  <code>I_{\bar{l}}</code> : 도체의 허용전류,   <code>I_2</code> : 보호장치 규약동작전류  <code>t_n</code> : 보호장치 동작시간,  <code>t_2</code>: 도체 허용온도 도달시간 </td></tr></tbody></table>
 
 그림 4.1-1 설계 순서도
 
@@ -382,27 +382,27 @@ captured_blocks_sha256: "f1ee21c8dea7390db1addb9143e5c948d3dea1df3df8526effaf001
 
 ⑦ 예비전원의 필요성(소방부하, 비상부하, 정전 시 운전이 필요한 부하)
 
-##### 4.1.2.2 부하용량 및 회로의 설계전류(<img src="../../assets/231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif" alt="KCSC image">) 산출
+##### 4.1.2.2 부하용량 및 회로의 설계전류($`I_B`$) 산출
 
 (1) 부하마다 출력용량을 입력용량으로 환산하여 부하용량을 산정한다.
 
-(2) 분기회로는 부하용량을 고려하여 회로별로 설계전류(<img src="../../assets/231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif" alt="KCSC image">)를 산정한다.
+(2) 분기회로는 부하용량을 고려하여 회로별로 설계전류($`I_B`$)를 산정한다.
 
-(3) 간선은 분기회로별로 산정한 입력용량을 모두 합산한 후 여기에 수용률, 부하 불평형률, 장래 부하증가율 등을 감안하여 설계전류(<img src="../../assets/231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif" alt="KCSC image">)를 산정한다.
+(3) 간선은 분기회로별로 산정한 입력용량을 모두 합산한 후 여기에 수용률, 부하 불평형률, 장래 부하증가율 등을 감안하여 설계전류($`I_B`$)를 산정한다.
 
 ##### 4.1.2.3 배선방식 결정 및 허용전류 산출
 
 (1) 도체의 종류, 배선설비 공사방법 등을 결정한다.
 
-(2) 도체의 허용전류(<img src="../../assets/bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif" alt="KCSC image">)는 시설상태에 따른 배선설비 공사방법, 주위온도, 집합계수 등을 고려하여 산정하여야 한다.
+(2) 도체의 허용전류($`I_{\bar{l}}`$)는 시설상태에 따른 배선설비 공사방법, 주위온도, 집합계수 등을 고려하여 산정하여야 한다.
 
 ##### 4.1.2.4 도체 단면적 및 보호장치 정격 선정
 
-(1) 보호장치의 정격전류(<img src="../../assets/bdd39f787e3253c8c9a2b872f95975e3fa5b5c1c59f4aac4f1fbf79cc0ef8772.gif" alt="KCSC image">)는 회로의 설계전류(<img src="../../assets/231d7c569702a5f81071aa64a1c5ec8a003a5e5c5b3e729b41148509a9193be7.gif" alt="KCSC image">)와 같거나 큰 것을 선정하되 장래 부하증설이 예상되는 경우 이를 반영한다.
+(1) 보호장치의 정격전류($`I_n`$)는 회로의 설계전류($`I_B`$)와 같거나 큰 것을 선정하되 장래 부하증설이 예상되는 경우 이를 반영한다.
 
-(2) 도체의 허용전류(<img src="../../assets/bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif" alt="KCSC image">)는 보호장치의 정격전류(<img src="../../assets/bdd39f787e3253c8c9a2b872f95975e3fa5b5c1c59f4aac4f1fbf79cc0ef8772.gif" alt="KCSC image">) 이상의 것을 선정한다.
+(2) 도체의 허용전류($`I_{\bar{l}}`$)는 보호장치의 정격전류($`I_n`$) 이상의 것을 선정한다.
 
-(3) 보호장치의 규약동작전류(<img src="../../assets/e9e8fda27adf506ebee52dcc68e1d80332c02258b8f9ed3b489d9ccf8380ce93.gif" alt="KCSC image">)는 전선의 허용전류(<img src="../../assets/bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif" alt="KCSC image">)의 1.45배 이하의 것을 선정한다.
+(3) 보호장치의 규약동작전류($`I_2`$)는 전선의 허용전류($`I_{\bar{l}}`$)의 1.45배 이하의 것을 선정한다.
 
 ##### 4.1.2.5 허용 전압강하 검토
 
@@ -424,9 +424,9 @@ captured_blocks_sha256: "f1ee21c8dea7390db1addb9143e5c948d3dea1df3df8526effaf001
 
 ##### 4.1.2.7 보호장치 정격 및 도체 단면적 평가 조정
 
-(1) 보호장치의 동작전류(<img src="../../assets/e9e8fda27adf506ebee52dcc68e1d80332c02258b8f9ed3b489d9ccf8380ce93.gif" alt="KCSC image">) 값이 도체 허용전류(<img src="../../assets/bfe87cc0f812fbef60e3f8cad04378566ced78f55d15ff18ecceebcbc0c8790b.gif" alt="KCSC image">)의 1.45배를 초과할 경우에는 4.1.2.4의 (3)항에 만족하는 도체의 굵기를 선정한다.
+(1) 보호장치의 동작전류($`I_2`$) 값이 도체 허용전류($`I_{\bar{l}}`$)의 1.45배를 초과할 경우에는 4.1.2.4의 (3)항에 만족하는 도체의 굵기를 선정한다.
 
-(2) 배선의 단시간허용온도에 도달하는 시간을 검토(<img src="../../assets/9d98e0ee585baa064e9e4fe337bd4363b4c47f1a70f8d862d99355b5bf96b56a.gif" alt="KCSC image">&lt;<img src="../../assets/295c3ba4a80189003571da32acd3293118d25e74dd45130c43f4f6890c42ad18.gif" alt="KCSC image">)하여야 하고, 예상단락전류($`I_s`$)에 대한 보호장치의 동작시간(<img src="../../assets/9d98e0ee585baa064e9e4fe337bd4363b4c47f1a70f8d862d99355b5bf96b56a.gif" alt="KCSC image">)이 도체의 허용온도 도달시간(<img src="../../assets/295c3ba4a80189003571da32acd3293118d25e74dd45130c43f4f6890c42ad18.gif" alt="KCSC image">)보다 짧아야 한다.
+(2) 배선의 단시간허용온도에 도달하는 시간을 검토($`t_n`$&lt;$`t_2`$)하여야 하고, 예상단락전류($`I_s`$)에 대한 보호장치의 동작시간($`t_n`$)이 도체의 허용온도 도달시간($`t_2`$)보다 짧아야 한다.
 
 ##### 4.1.2.8 최종 도체 단면적과 과전류보호장치 정격 선정
 
