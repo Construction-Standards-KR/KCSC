@@ -1298,17 +1298,17 @@ $$
 
 $`E_c`$：정착시의 콘크리트의 탄성계수
 
-<img src="../../assets/e712139f449082732324f0bab1b9ef389f1fd6c5584559d77546832ec617f890.gif" alt="KCSC image"> (MPa)
+$`E_{ci} = 0.77 m_c^{1.5} \sqrt[3]{f_{cu}}`$ (MPa)
 
-여기서, <img src="../../assets/f3d4113a50ea8d1abad95fbf700cb0c1599cc916ddaaaa69d4fa43f7a57c06b6.gif" alt="KCSC image">：콘크리트의 단위질량(kg/m<img src="../../assets/65e8d90271548f9b467e6c22bbbf6818b8213514e033633b7436c29f559b379a.gif" alt="KCSC image">)
+여기서, $`m_c`$：콘크리트의 단위질량(kg/m$`3`$)
 
-<img src="../../assets/17916be76dc53034a8e26c901e3521285ae390ed719a622bf670af54ac5d5a42.gif" alt="KCSC image">：재령 28일에서 콘크리트의 평균압축강도(MPa)
+$`f_{cu}`$：재령 28일에서 콘크리트의 평균압축강도(MPa)
 
-<img src="../../assets/1b069f31bf9a7da805994e8bce670e117a1c0d4b199d88bc00c229f803e3c695.gif" alt="KCSC image">로 취하며, <img src="../../assets/1950505de5182dec3004496ef9c89a35c3b3608346c273ceb3a38a8954652eb1.gif" alt="KCSC image">는 $`f_{ck}`$가 40MPa 이하이면 4MPa, 60MPa 이상이면 6MPa이며, 그 사이는 직선보간으로 구한다.
+$`f_{cu} = f_{ck} + \Delta f`$로 취하며, $`\Delta f`$는 $`f_{ck}`$가 40MPa 이하이면 4MPa, 60MPa 이상이면 6MPa이며, 그 사이는 직선보간으로 구한다.
 
-<img src="../../assets/4363ad29f1bd17bc521ce0f4ad3379179b5baf2ddd5525f3b41bad154dafe331.gif" alt="KCSC image">：프리스트레스 도입시의 콘크리트 압축강도(MPa)
+$`f_{ck}`$：프리스트레스 도입시의 콘크리트 압축강도(MPa)
 
-<img src="../../assets/96ba4553e9d71fe1e7e3ae0d754279e2ce2bddf3d55cca3e31d80a887ead32dd.gif" alt="KCSC image">：정착 직후 보의 고정하중과 프리스트레스 힘에 의해 발생하는 긴장재 중심에서의 콘크리트 응력으로서 <img src="../../assets/96ba4553e9d71fe1e7e3ae0d754279e2ce2bddf3d55cca3e31d80a887ead32dd.gif" alt="KCSC image">은 최대모멘트가 발생하는 단면에서 계산한다. 이 단계에서, 프리텐션 부재에서는 콘크리트의 치기와 양생기간 동안에 발생하는 콘크리트의 탄성수축 및 긴장재의 릴랙세이션에 의해 긴장재의 초기응력이 감소하며, 포스트텐션 부재에서는 콘크리트의 탄성수축과 긴장재의 마찰에 의해서 긴장재의 초기응력이 감소한다. 이와 같은 인자들에 의한 긴장재의 초기응력감소를 평가할 수 있으며, 감소된 긴장재의 응력은 응력제거 강연선(stress relieved strand)에 대해서는<img src="../../assets/497e92ac3219327b0cb66e66973ec3ba8816c55b397fa2b71f31e5bc06133071.gif" alt="KCSC image">, 저릴랙세이션 강연선 (1ow relaxation strand)에 대해서는 <img src="../../assets/cbf3fc1ef233f33875864882f2225c1d39a7a5741151c825de6bfa6bbc2ab093.gif" alt="KCSC image">로 취할 수 있다.
+$`f_{cds}`$：정착 직후 보의 고정하중과 프리스트레스 힘에 의해 발생하는 긴장재 중심에서의 콘크리트 응력으로서 $`f_{cds}`$은 최대모멘트가 발생하는 단면에서 계산한다. 이 단계에서, 프리텐션 부재에서는 콘크리트의 치기와 양생기간 동안에 발생하는 콘크리트의 탄성수축 및 긴장재의 릴랙세이션에 의해 긴장재의 초기응력이 감소하며, 포스트텐션 부재에서는 콘크리트의 탄성수축과 긴장재의 마찰에 의해서 긴장재의 초기응력이 감소한다. 이와 같은 인자들에 의한 긴장재의 초기응력감소를 평가할 수 있으며, 감소된 긴장재의 응력은 응력제거 강연선(stress relieved strand)에 대해서는$`0.63 f_{pu}`$, 저릴랙세이션 강연선 (1ow relaxation strand)에 대해서는 $`0.69 f_{pu}`$로 취할 수 있다.
 
 라. 콘크리트의 크리프에 의한 손실량
 
@@ -1318,7 +1318,7 @@ $$
 \Delta f_{pcr} = 12 f_{cir} - 7 f_{cds} \tag{4.5-6}
 $$
 
-여기서, <img src="../../assets/ca1f5fbc6bcc09dd57cc028d28b6bde2ebbe126c74472e7c4c03595c415e6efa.gif" alt="KCSC image">：프리스트레스를 가한 당시 존재하는 고정하중을 제외한 그 이후에 추가되는 모든 고정하중에 의해 발생하는 긴장재 중심에서의 콘크리트의 응력(MPa)
+여기서, $`f_{cds}`$：프리스트레스를 가한 당시 존재하는 고정하중을 제외한 그 이후에 추가되는 모든 고정하중에 의해 발생하는 긴장재 중심에서의 콘크리트의 응력(MPa)
 
 마. 콘크리트의 건조수축에 의한 손실량
 
@@ -1378,11 +1378,11 @@ $$
 
 인장강도가 1,015∼1,120MPa인 강봉에서
 
-<img src="../../assets/5303d4af4337ad6dc5b2482a47a048721d8a113e6e1ddb5a4078552bae599b0a.gif" alt="KCSC image">MPa                      (4.5-14)
+$`\Delta f_{pr} = 21`$MPa                      (4.5-14)
 
-여기서, <img src="../../assets/039c13b1f87d0f21acfaecb539f6e630c2860cd7b2635333959cf9a0aa422a1d.gif" alt="KCSC image">：고려되는 시점인 <img src="../../assets/ed46799533277a6ca021aa0dc9463b3c4fbb3858c216ab2d504d80912ec3b8ef.gif" alt="KCSC image"> 수준 이하에서 마찰 손실에 의한 응력 감소로 4.5.6(4)③가 항 에 의해 계산한다.
+여기서, $`\Delta f_{pf}`$：고려되는 시점인 $`0.\bar{7}f_{pu}`$ 수준 이하에서 마찰 손실에 의한 응력 감소로 4.5.6(4)③가 항 에 의해 계산한다.
 
-<img src="../../assets/84bcbadd92188e325bc17cc6a04ae503e0f68ddeabf9172c2e10973a3dacb4bf.gif" alt="KCSC image">, <img src="../../assets/8759d8d80783b7ae5151fe89e671a7ce6a18909ba17e2961fec29a229fdbba12.gif" alt="KCSC image">, <img src="../../assets/efcf468aea7d586c6bc9e48311301d497e64542cd051e036512ffcc93e12e2f8.gif" alt="KCSC image">: 프리텐션 또는 포스트텐션 부재에 대해 결정된 손실
+$`\Delta f_{pel}`$, $`\Delta f_{psh}`$, $`\Delta f_{pcr}`$: 프리텐션 또는 포스트텐션 부재에 대해 결정된 손실
 
 ④ 프리스트레스 전체 손실량의 간이계산법
 
@@ -1518,17 +1518,17 @@ $$
 
 ㉮ 프리텐션 부재
 
-·응력제거 강연선(stress relieved strands)            <img src="../../assets/74f763e944a8e9b5b82be250c94fa4e619eceec0e21a648f4aa8029b38a71a2c.gif" alt="KCSC image">
+·응력제거 강연선(stress relieved strands)            $`0.70f_{pu}`$
 
-·저 릴랙세이션 강연선(1ow relaxation strands)       <img src="../../assets/87ee757b7769e3f9e0ea3532f34d5ab4c912dc21f0d41f6c632ef2bf67c21e58.gif" alt="KCSC image">
+·저 릴랙세이션 강연선(1ow relaxation strands)       $`0.75f_{pu}`$
 
 정착장치의 활동에 의한 손실을 상쇄하기 위해서 짧은 시간동안에 응력이 $`0.80 f_{pu}`$까지 증가하는 것을 허용하며, 정착후의 응력은 위의 값을 초과하지 않아야 한다.
 
-㉯ 포스트텐션 부재                                  <img src="../../assets/74f763e944a8e9b5b82be250c94fa4e619eceec0e21a648f4aa8029b38a71a2c.gif" alt="KCSC image">
+㉯ 포스트텐션 부재                                  $`0.70f_{pu}`$
 
-정착장치의 활동에 의한 손실과 마찰에 의한 손실을 상쇄하기 위해서 짧은 시간동안에 응력이 <img src="../../assets/caeabe5dc490b487bc779fde90c86fa1055e28902c472d89d6c62afbb214e00a.gif" alt="KCSC image">까지 증가하는 것을 허용하며, 정착 후 정착부에서의 응력은 위의 값을 초과하지 않아야 한다. 정착 후에 정착장치의 활동에 의한 손실구역의 끝부분에서의 응력은 <img src="../../assets/840c4def18e852918991fd9eab9954f18d07fdbdc50ce74fcae05a7d601a6f60.gif" alt="KCSC image">를 초과하지 않아야 한다.
+정착장치의 활동에 의한 손실과 마찰에 의한 손실을 상쇄하기 위해서 짧은 시간동안에 응력이 $`0.90f_{pu}`$까지 증가하는 것을 허용하며, 정착 후 정착부에서의 응력은 위의 값을 초과하지 않아야 한다. 정착 후에 정착장치의 활동에 의한 손실구역의 끝부분에서의 응력은 $`0.83f_{pu}`$를 초과하지 않아야 한다.
 
-(나) 손실이 일어난 후 사용하중 상태에서의 응력      <img src="../../assets/ed7810c3ee3eb50f414c4c2962b9b71ee69ab0518c8ebc08973a2b122578394b.gif" alt="KCSC image">
+(나) 손실이 일어난 후 사용하중 상태에서의 응력      $`0.80f_{pu}`$
 
 나. 콘크리트의 허용응력
 
@@ -1538,17 +1538,17 @@ $$
 
 ·프리텐션 부재            $`0.60 f_{ci}`$
 
-·포스트텐션 부재          <img src="../../assets/e9ade4134e65b8a150b78a9c0033af5dbd857aa6dbbde99eca986c947a155e02.gif" alt="KCSC image">
+·포스트텐션 부재          $`0.55f_{ci}`$
 
 ㉯ 인장응력
 
 ·미리 압축력을 가한 인장구역: 일시적인 허용응력이 규정되어 있지 않다.(4.5.9(1)②가(나)항에 있는 손실 후의 허용응력 참조)
 
-·그 외 지역 : 부착된 철근이 없는 인장구역 1.4 MPa 또는 <img src="../../assets/d8e0470c4df279c184af5e0d4ec5076c1552b479ecfb40b422a9750bdbf62edb.gif" alt="KCSC image"> 계산된 인장응력이 위의 값을 초과하는 부분에서는 비균열단면으로 가정해서 계산된 콘크리트의 총 인장력에 저항하도록 부착된 철근을 배근해야 한다. 이때 최대 인장응력은 <img src="../../assets/aa975b57ee71accb20071fe3a96abf3e8b73ddb41482ae7cedca0ec02cb15327.gif" alt="KCSC image">를 넘지 않아야 한다.
+·그 외 지역 : 부착된 철근이 없는 인장구역 1.4 MPa 또는 $`0.25\sqrt{f_{ci}}`$ 계산된 인장응력이 위의 값을 초과하는 부분에서는 비균열단면으로 가정해서 계산된 콘크리트의 총 인장력에 저항하도록 부착된 철근을 배근해야 한다. 이때 최대 인장응력은 $`0.5\sqrt{f_{ci}}`$를 넘지 않아야 한다.
 
 (나) 사용하중 상태에서의 응력(모든 손실이 일어난 후의 응력)
 
-㉮ 허용압축응력                                  <img src="../../assets/e4e6185ca8d3d2a804d7a9907b3c43aa77538e4fab9be1de3a1fd6af3c11b164.gif" alt="KCSC image">
+㉮ 허용압축응력                                  $`0.40f_{ck}`$
 
 ㉯ 미리 압축력을 가한 인장구역에서의 인장응력     0
 
@@ -1556,23 +1556,23 @@ $$
 
 실험으로부터 얻은 휨인장강도를 사용하되, 실험자료가 없을 경우에는 다음 값을 적용한다.
 
-㉮ 보통 콘크리트                    <img src="../../assets/2f66225e8b8710362d4331a34317e20926d017af14136928cc774fa58f743559.gif" alt="KCSC image">
+㉮ 보통 콘크리트                    $`0.63\sqrt{f_{ck}}`$
 
-㉯ 모래 경량 콘크리트               <img src="../../assets/b94b7e3ab234bc19849409b10c6d7aaa79fb1bf9a73fd394cb54f332ad31024a.gif" alt="KCSC image">
+㉯ 모래 경량 콘크리트               $`0.54\sqrt{f_{ck}}`$
 
-㉯ 전 경량 콘크리트                 <img src="../../assets/fc98eab2f70f48351ea3c8aa9e715cb62959d1e1cd5485fb6b24d176d386504f.gif" alt="KCSC image">
+㉯ 전 경량 콘크리트                 $`0.47\sqrt{f_{ck}}`$
 
 (라) 정착부의 지압응력
 
 부재단부에 적절한 철근을 배치한 포스트텐션 부재의 정착장치에 의해 발생되는 콘크리트의 지압응력은 다음 값 이하로 해야 한다.
 
-㉮ 긴장재 정착 직후         <img src="../../assets/3908d82a16db47ae9c2fb21cbe39d1e3e4edda2b6f89f749d38dfc326dc85250.gif" alt="KCSC image">
+㉮ 긴장재 정착 직후         $`0\cdot 7f_{ci}\sqrt{A'_{b}/A_{b}-0\cdot 2}\le 1\cdot 1f_{ci}`$
 
-㉯ 프리스트레스 손실 발생 후 <img src="../../assets/8b8644fa1d83fe924c69bf0b55acb63486b806316e2f799d2f4658ab6f700ca6.gif" alt="KCSC image">
+㉯ 프리스트레스 손실 발생 후 $`0\cdot 5f_{ck}\sqrt{A'_{b}/A_{b}}\le 0\cdot 9f_{ck}`$
 
 다. 철근의 허용응력
 
-㉮ 휨철근의 허용응력: <img src="../../assets/07c0430dd908164053ebd8d9d468ae0f405ffdb7f96c89aa482b1c79257e41d5.gif" alt="KCSC image"> (130 MPa≤ <img src="../../assets/d7220477d836b959e76f420313d39ba16af40c03bdabd843df986c7727faa897.gif" alt="KCSC image"> ≤180 MPa)
+㉮ 휨철근의 허용응력: $`f_{ca}=0.50f_{y}`$ (130 MPa≤ $`f_{sa}`$ ≤180 MPa)
 
 ㉯ 압축철근의 허용응력: 철근의 항복강도의 40%
 
@@ -1610,11 +1610,11 @@ $$
 \phi M_n = \phi \left[ A_{ps} f_{ps} d_p \left\{ 1 - 0.59 \frac{\rho_p f_{ps}}{f_{ck}} \right\} \right] \tag{4.5-18}
 $$
 
-<img src="../../assets/be026b4a2a23b47854db946587b6e95690f2b7e196a5949f2f1c07d54043b6f1.gif" alt="KCSC image">
+$`=\phi\left[A_{ps}f_{ps}\left(d_{p}-\frac{a}{2}\right)\right]`$
 
-여기서, <img src="../../assets/e8bc173adb979276c282d4ed517ba5b81fb61aeded3aa2a6f53d2c7c22c1eef0.gif" alt="KCSC image">
+여기서, $`a=\frac{A_{ps}f_{ps}}{0.85f_{ck}b}`$
 
-② 강재지수 <img src="../../assets/6c2a11b494e44d3489f29c572e07a9f55d3818bdf273fc7db406465532f86ef6.gif" alt="KCSC image">가 <img src="../../assets/4c6033612409ea3e6844ae45dd56f47dce5f1a8686696b95db70c5d28ff26f52.gif" alt="KCSC image">보다 큰 사각형단면에 대한 설계휨강도는 압축측 콘크리트가 먼저 파괴되는 취성거동을 방지하기 위하여 식 (4.5-19) 값보다 크지 않게 취해야 한다.
+② 강재지수 $`\rho_{p}f_{ps}/f_{ck}`$가 <img src="../../assets/4c6033612409ea3e6844ae45dd56f47dce5f1a8686696b95db70c5d28ff26f52.gif" alt="KCSC image">보다 큰 사각형단면에 대한 설계휨강도는 압축측 콘크리트가 먼저 파괴되는 취성거동을 방지하기 위하여 식 (4.5-19) 값보다 크지 않게 취해야 한다.
 
 $$
 \phi M_n = \phi \left[ f_{ck} ( 0.36 \beta_1 - 0.08 \beta_1^2 ) b d_p^2 \right] \tag{4.5-19}
