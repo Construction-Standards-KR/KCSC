@@ -204,7 +204,7 @@ $$
 
 <img src="../../assets/8c27f81f1d1b136f0fe73cd93b14378f50e96a41c09b5a1cb8f9436ef578bd2e.gif" alt="KCSC image"> : 정지토압계수(<img src="../../assets/6a5b53655a5bc2b6f9b428ce975d58883b51c347165ac81f0dfeeda9a6176b5b.gif" alt="KCSC image">)
 
-<img src="../../assets/6c06c1665c605372ad467f88c06e43bc68e57f400faab28be295a042b088006f.gif" alt="KCSC image"> : 상재하중($`\text{kN/m}^2`$)
+$`L`$ : 상재하중($`\text{kN/m}^2`$)
 
 <img src="../../assets/d1a598f685a6198bd4d202ca6405f1297ea1b8646ca1379ba91dc1c3ed0967fb.gif" alt="KCSC image"> : 지하수면 이상의 흙의 단위체적중량($`\text{kN/m}^a`$)
 
