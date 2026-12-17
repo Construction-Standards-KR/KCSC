@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "K_{s} = K_{si} + 0.0015 (h / L_{0})^{-2.87} (H_{0} / L_{0})^{1.27}, K_{si} = [(1 + 2kh / \\sinh 2kh) \\tanh kh]^{-0.5}"
+}

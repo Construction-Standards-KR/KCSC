@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "H_{\\max} = \\begin{cases} 1.8 H & : h / L_0 \\ge 0.2 \\\\ \\min \\{ (\\beta_0^* H_0 + \\beta_1^* h), \\beta_{\\max}^* H_0, 1.8 H_s \\} & : h / L_0 < 0.2 \\end{cases}"
+}

@@ -466,7 +466,7 @@ $`p`$     = 한 차로에서의 트럭교통량 비율(표 4.3-5)
 
 중복파 : $`\frac{h}{H_s} > 2`$                     (4.9-1)
 
-쇄파 : <img src="../../assets/fe4c7dbe736ae7069326ed565801817649003051453b6a686bf2138e5a421432.gif" alt="KCSC image">                      (4.9-2)
+쇄파 : $`\frac{h}{H_s} \le 2`$                      (4.9-2)
 
 여기서,
 
@@ -476,37 +476,37 @@ $`H_s`$     = 유의파고
 
 중복파와 쇄파 조건에서 설계파고인 최대파고는 다음과 같이 산정한다.
 
-중복파 : <img src="../../assets/28934e9d86ccfe298e9e6add31c15c327a632bcfa8401cc304990c1cdd9f0d76.gif" alt="KCSC image">                  (4.9-3)
+중복파 : $`H_{\max} = 1.8 H_s`$                  (4.9-3)
 
-쇄파 : <img src="../../assets/48545f37e8035cd754d8431f253671a0f782ce74b8b069713b6100b92c79db6c.gif" alt="KCSC image"> (4.9-4)
+쇄파 : $`H_{\max} = \begin{cases} 1.8 H & : h / L_0 \ge 0.2 \\ \min \{ (\beta_0^* H_0 + \beta_1^* h), \beta_{\max}^* H_0, 1.8 H_s \} & : h / L_0 < 0.2 \end{cases}`$ (4.9-4)
 
 여기서
 
-<img src="../../assets/45f6aac737b61a660f6f82fc8ec4f53ea9db55d52f147586e7d3cdb47545d046.gif" alt="KCSC image">      = 개별파의 상위 1/3을 평균한 값으로 정의되는 유의파고
+$`H_s = H_{1/3}`$      = 개별파의 상위 1/3을 평균한 값으로 정의되는 유의파고
 
 (구조물의 목표성능에 따른 재현기간별 유의파고)
 
 $`T_s`$             =유의파고 계산에 사용된 개별파의 주기를 평균하여 구한 유의주기
 
-<img src="../../assets/c50e5c6adee21368d245a910948031dffe676a111e0143ba630e90468a4ba746.gif" alt="KCSC image">   = 개별파의 상위 <img src="../../assets/7c30f0ea916b14b96035df5279968af64e57c14328ea5c8e136ed72723361cd0.gif" alt="KCSC image">을 평균한 값으로 정의되는 최대파고
+$`H_{\max} = H_{1/250}`$   = 개별파의 상위 $`1/250`$을 평균한 값으로 정의되는 최대파고
 
-<img src="../../assets/6ec26be0012be52c71a6136c3b0e4887ae7325fe2722919c055976e35c43a65a.gif" alt="KCSC image">       =구조물의 위치에서 유의파고 <img src="../../assets/12c0eb10649132ec718007d582c4beda835af4fbe57c9370bcefc783f8acdf03.gif" alt="KCSC image">와 천수계수 $`K_s`$로 표현되는 환산심해파고
+$`H_0 = \frac{H_s}{K_s}`$       =구조물의 위치에서 유의파고 $`H_s`$와 천수계수 $`K_s`$로 표현되는 환산심해파고
 
-<img src="../../assets/d169ddedc108c44289d4595e6a9cab788ba70b7758e4fc3aec838fe2eb5f767f.gif" alt="KCSC image">, (심해파장), <img src="../../assets/7e2baccc4f53eeffda9486e7773b0605b20065d4982fe47496250d701983c0eb.gif" alt="KCSC image">바닥경사
+$`\beta_0^* = 0.052 (\frac{H_0'}{L_0})^{-0.38} \exp(20 \tan^{1.5} \theta), L_0 = 1.56 T_s^2`$, (심해파장), $`\tan \theta`$바닥경사
 
-<img src="../../assets/da617b7b85a45a7d782a6cf94a08a3bb70ae79352ce86ba8f66f537665615d01.gif" alt="KCSC image">
+$`\beta_1^* = 0.63 \exp(3.7 \tan \theta)`$
 
-<img src="../../assets/853ac7b5ba8e063bf45135dd2403fc65927f268cc51daa2b4b734b166b9ad012.gif" alt="KCSC image">
+$`\beta_{\max} = \max \left\{ 1.65, 0.53 (\frac{H_0}{L_0})^{-0.29} \exp(2.4 \tan \theta) \right\}`$
 
-<img src="../../assets/88b29d52fb09a0c1a73b8189f371ea7917bed7857dc3602d9fb6cd4740f73b07.gif" alt="KCSC image">
+$`K_{s} = K_{si} + 0.0015 (h / L_{0})^{-2.87} (H_{0} / L_{0})^{1.27}, K_{si} = [(1 + 2kh / \sinh 2kh) \tanh kh]^{-0.5}`$
 
-<img src="../../assets/ae70ad632214914d826d442a9621c28c6ec75faf921a81dd0119bc05223c3901.gif" alt="KCSC image">파수, <img src="../../assets/771c397c0acf7a9f9a9665d2674f6268578d6742ad36e63eee47647281d45a24.gif" alt="KCSC image">
+$`k(=2\pi/L)`$파수, $`(2\pi/T_{s})^{2} = gk \tanh(kh)`$
 
 #### 4.9.3 기초 및 상부교각의 파력
 
 ##### 4.9.3.1 파압산정식
 
-(1)파압의 작용높이 $`\eta^*`$와 기초 및 상부교각에 작용하는 파압 <img src="../../assets/dc613441a274aa56f4b81345e2c30983f6dc4cda812ca887d6e2095fe4c1284c.gif" alt="KCSC image">, <img src="../../assets/7072b66bfc85fbe043ad0a531fe79c973c3bdfe1c09e0fd0bc56e1290325e22e.gif" alt="KCSC image">, <img src="../../assets/befa4facb8901fc60d6db0c433b796c69bfd22a0d654c5964b74523a5282d787.gif" alt="KCSC image"> 그리고 <img src="../../assets/72ba3f5b2d827a25ec35760fe96796b38c1b2780567c50c8ff69def68b5cc7ed.gif" alt="KCSC image">는 다음과 같이 산정한다.
+(1)파압의 작용높이 $`\eta^*`$와 기초 및 상부교각에 작용하는 파압 $`p_{1}`$, $`p_{2}`$, $`p_{3}`$ 그리고 $`p_{4}`$는 다음과 같이 산정한다.
 
 $$
 \eta^* = 0.75(1 + \cos \beta) H_{\max} \tag{4.9-5}
@@ -532,7 +532,7 @@ $$
 
 $`\beta`$ = 파향이 구조물의 법선과 이루는 각(angle)
 
-<img src="../../assets/c1cbe8af828af00be7dea5d19395ec5b89d566d9ac6ccfb80afce49fac8a9b44.gif" alt="KCSC image">
+$`\alpha_{1} = 0.6 + \frac{1}{2} \left[ \frac{4\pi h / L}{\sinh(4\pi h / L)} \right]^{2}`$
 
 <img src="../../assets/5ac240e13f4591a5a0e2398afee80f5939245f08c7807ddca5f731174d0abf1a.png" alt="KCSC image">
 
@@ -560,11 +560,11 @@ $`A`$      =흐름방향으로 구조물이 투영된 단위 길이 당 면적(�
 
 $`V`$      =직각방향으로 구조물의 단위 길이 당 체적
 
-(원형파일인 경우 : <img src="../../assets/e5412f5d62dd292b2b0b5ca28e601f5a0473b164dfcdae3196db58b79560121b.gif" alt="KCSC image">)
+(원형파일인 경우 : $`V = \pi D^{2} / 4`$)
 
 $`u`$      =물입자의 속도
 
-<img src="../../assets/50128ed3d4646c78d131172e37548c412a1e58c74f54577bb91fd51e2e05b265.gif" alt="KCSC image">    =물입자의 가속도
+$`\frac{du}{dt}`$    =물입자의 가속도
 
 파랑이 파일기초의 지지파일에 작용할 때 수면 높이에 따른 파력분포는 다음의 그림 4.9-2와 같다. 식 (4.9-10)을 바닥부터 파랑 자유수면 $`\eta`$까지 적분하면 식 (4.9-11)과 같이 파일 전체에 작용하는 파력이 산정된다.
 
@@ -588,9 +588,9 @@ $$
 
 여기서,
 
-<img src="../../assets/a99ed826367cb5c555eb4a9e8e39b4eefcc667b14eeedbd9996e6320068bdcfb.gif" alt="KCSC image"> (각 주파수)
+$`\sigma = 2\pi / T`$ (각 주파수)
 
-위 식을 바닥(<img src="../../assets/d1dd2d119530e17629b33e4da9556ea4253bbd12f240e06f4e11f4ae4a6e90f6.gif" alt="KCSC image">)에서 <img src="../../assets/a7130f4a934d0afbac106aa912c376f891b49fb4fd6ed08d276b0a4c05c01673.gif" alt="KCSC image">까지 적분하면 구조물 전체에 작용하는 항력은 다음과 같다.
+위 식을 바닥($`z = -h`$)에서 $`z=-h_1`$까지 적분하면 구조물 전체에 작용하는 항력은 다음과 같다.
 
 $$
 F_D = \frac{1}{32k} \rho C_D D (H\sigma)^2 \left[ \frac{\sinh 2k(h-h_1) + 2k(h-h_1)}{\sinh^2 kh} \right] |\cos\sigma t| \cos\sigma t \tag{4.9-13}
@@ -604,7 +604,7 @@ $$
 f_I = \rho C_I \frac{\pi D^2}{4} \frac{H}{2} \sigma^2 \frac{\infty sh k(h+z)}{\sinh kh} sin(-\sigma t) \tag{4.9-14}
 $$
 
-위 식을 바닥(<img src="../../assets/d1dd2d119530e17629b33e4da9556ea4253bbd12f240e06f4e11f4ae4a6e90f6.gif" alt="KCSC image">)에서 <img src="../../assets/a7130f4a934d0afbac106aa912c376f891b49fb4fd6ed08d276b0a4c05c01673.gif" alt="KCSC image">까지 적분하면 구조물 전체에 작용하는 관성력은 다음 식과 같다.
+위 식을 바닥($`z = -h`$)에서 $`z=-h_1`$까지 적분하면 구조물 전체에 작용하는 관성력은 다음 식과 같다.
 
 $$
 F_I = -\frac{\rho C_I}{2k} \frac{\pi D^2}{4} \sigma^2 H \frac{\sinh k(h-h_1)}{\sinh kh} \sin\sigma t \tag{4.9-15}
@@ -672,7 +672,7 @@ $$
 
 ##### 4.11.2.1 부재 내 온도차
 
-(1)바닥판이 콘크리트인 강재나 콘크리트 상부구조에서 수직온도경사는 표 4.11-2 및 그림 4.11-1을 택한다. 상부의 온도가 높을 때 <img src="../../assets/e59e8222c3192c490a827d0ddecb98f56fbd2e763ef5219d28e974f1dd1f6179.gif" alt="KCSC image">과 <img src="../../assets/30dff3aa68fca51b351d07526f33663fd73726d073ce016dda27eeb56c74136c.gif" alt="KCSC image">의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을 아스팔트 포장에는 -0.2를 곱하여 구한다.
+(1)바닥판이 콘크리트인 강재나 콘크리트 상부구조에서 수직온도경사는 표 4.11-2 및 그림 4.11-1을 택한다. 상부의 온도가 높을 때 $`T_1`$과 $`T_2`$의 값은 표 4.11-2와 같다. 하부의 온도가 높을 때의 값은 표 4.11-2에 정해진 값에 콘크리트 포장에는 -0.3을 아스팔트 포장에는 -0.2를 곱하여 구한다.
 
 <table><caption>표 4.11-2  온도차 기본값</caption><tbody><tr> <td> <code>T_1</code> </td> <td colspan="2"> 23℃ </td></tr><tr> <td> <code>T_2</code> </td> <td colspan="2"> 6℃ </td></tr><tr> <td> <code>T_3</code> </td> <td colspan="2"> 0℃, 또는 조사에 의한 값(최대 3℃) </td></tr><tr> <td rowspan="3"> <code>A</code> </td> <td> 두께가 400mm 이상 콘크리트부재 </td> <td> 300mm </td></tr><tr> <td> 두께가 400mm 미만 콘크리트부재 </td> <td> 실제 두께보다 100mm 작은 값 </td></tr><tr> <td> 강재 부재(<code>t_{\ddagger}</code>는 바닥판 두께) </td> <td> 300mm </td></tr></tbody></table>
 
@@ -710,9 +710,9 @@ $$
 
 부정정 구조물에서 지반의 압밀침하 등으로 인하여 장기간에 걸친 지점의 이동 및 회전의 영향을 고려하여야 할 경우에는 최종이동량을 산정하여 단면력을 산정하여야 한다. 마땅한 자료의 확보가 불가능할 경우, 다음의 기준이동량을 참고할 수 있으며, KDS 24 14 52(4.7.2.4) 에 따라 확인하여야 한다.
 
-(1)주탑 기면의 회전변위 : <img src="../../assets/480d1af69ffb0290bcd0008d395afb3f76140881a079269d7f363423996f9408.gif" alt="KCSC image">(10-4rad)
+(1)주탑 기면의 회전변위 : $`\theta=1.8(L/H_p)`$(10-4rad)
 
-(2)앵커리지 스프레이 점의 교축방향 변위 : <img src="../../assets/190ff7ceeeab09ea474d9ca304727183b3f50bdc9dce49642b1ee7a586c28bd8.gif" alt="KCSC image">(m)
+(2)앵커리지 스프레이 점의 교축방향 변위 : $`L/5,000`$(m)
 
 여기서,
 
@@ -768,37 +768,37 @@ $$
 
 여기서,
 
-<img src="../../assets/c13605ae62fe8dcf605ea877487eb750fd371fb4c3d1f1d1b10f5b614c58f978.gif" alt="KCSC image">    = 교량구성부재에 작용하는 연간 선박충돌하중의 상보누적분포함수
+$`G_Q`$    = 교량구성부재에 작용하는 연간 선박충돌하중의 상보누적분포함수
 
 $`N`$      =형태, 크기 및 하중조건에 의해 분류된, 교량 밑을 통과하는 연간 선박의 수
 
-<img src="../../assets/93fc69033285fffddcbcb5712fe263c2bdf8476b38b2015567190c586afa8033.gif" alt="KCSC image">   =교량구성부재에 작용하는 해당 선박등급에 대한 충돌하중의 조건부 상보누적분포함수
+$`G_{Q|E}`$   =교량구성부재에 작용하는 해당 선박등급에 대한 충돌하중의 조건부 상보누적분포함수
 
 $`PY`$    =해당 등급의 선박이 교량구성부재와 충돌할 사건의 연간선박충돌사건 발생확률
 
-<img src="../../assets/c13605ae62fe8dcf605ea877487eb750fd371fb4c3d1f1d1b10f5b614c58f978.gif" alt="KCSC image">는 각 교량구성부재와 선박등급별로 계산되어야 한다. 각 교량구성부재에 대한 충돌하중 확률분포는 모든 선박등급의 <img src="../../assets/c13605ae62fe8dcf605ea877487eb750fd371fb4c3d1f1d1b10f5b614c58f978.gif" alt="KCSC image">를 합하여 구한 상보누적분포함수이다.
+$`G_Q`$는 각 교량구성부재와 선박등급별로 계산되어야 한다. 각 교량구성부재에 대한 충돌하중 확률분포는 모든 선박등급의 $`G_Q`$를 합하여 구한 상보누적분포함수이다.
 
 ##### 4.17.3.3 선박의 빈도분포
 
-(1)크기, 형태, 적재조건 및 이용가능수심에 근거하여 교량 밑을 통과하는 연간 선박의 수(<img src="../../assets/c95228ffda09e8928c46b492de77a1ffb5fa3b3d0df95accfddfe59b8b7fe510.gif" alt="KCSC image">)를 각각 교각과 경간구성부재들에 대하여 구한다. 수로의 상태에 따른 왕래하는 선박의 수와 적재조건 간의 차이를 고려하여야 한다.
+(1)크기, 형태, 적재조건 및 이용가능수심에 근거하여 교량 밑을 통과하는 연간 선박의 수($`N_s`$)를 각각 교각과 경간구성부재들에 대하여 구한다. 수로의 상태에 따른 왕래하는 선박의 수와 적재조건 간의 차이를 고려하여야 한다.
 
 ##### 4.17.3.4 선박충돌하중의 조건부 상보누적분포함수
 
 (1)해석적 방법
 
-이 기준 식 (4.17-1)의 해당 선박등급에 대한 선박충돌하중의 조건부 상보누적분포함수 <img src="../../assets/93fc69033285fffddcbcb5712fe263c2bdf8476b38b2015567190c586afa8033.gif" alt="KCSC image">는 선박과 교각의 강성, 충돌각, 충돌에너지 등을 고려하여 계산한 해석적 방법으로 결정 할 수 있다.
+이 기준 식 (4.17-1)의 해당 선박등급에 대한 선박충돌하중의 조건부 상보누적분포함수 $`G_{Q|E}`$는 선박과 교각의 강성, 충돌각, 충돌에너지 등을 고려하여 계산한 해석적 방법으로 결정 할 수 있다.
 
 (2)근사적 방법
 
-이 기준 식 (4.17-1)의 해당 선박등급에 대한 선박충돌하중의 조건부 상보누적분포함수 <img src="../../assets/93fc69033285fffddcbcb5712fe263c2bdf8476b38b2015567190c586afa8033.gif" alt="KCSC image">는 조건부 확률밀도함수 <img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">로부터 다음 식 (4.17-2)와 같이 구할 수 있다.
+이 기준 식 (4.17-1)의 해당 선박등급에 대한 선박충돌하중의 조건부 상보누적분포함수 $`G_{Q|E}`$는 조건부 확률밀도함수 $`f_{Q|E}`$로부터 다음 식 (4.17-2)와 같이 구할 수 있다.
 
 $$
 G_{Q|E} = 1 - \int_{-\infty}^{q} f_{Q|E} dq \tag{4.17-2}
 $$
 
-<img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">는 다음 식 (4.17-3)으로 주어지는 $`P_S`$를 평균충돌하중으로 하고, 이 값의 50%를 상한과 하한으로 하는 대칭삼각형분포를 사용할 수 있다.
+$`f_{Q|E}`$는 다음 식 (4.17-3)으로 주어지는 $`P_S`$를 평균충돌하중으로 하고, 이 값의 50%를 상한과 하한으로 하는 대칭삼각형분포를 사용할 수 있다.
 
-<img src="../../assets/5c91730540ce76ec0bf9147de9877b032b7367e387e92d23943f53730095547b.gif" alt="KCSC image">(MN)              (4.17-3)
+$`P_{\mathcal{S}}=0.88(DWT)^{1/2}\left(\frac{V}{8.2}\right)`$(MN)              (4.17-3)
 
 여기서,
 
@@ -808,7 +808,7 @@ $`V`$      = 이 기준 4.17.4에 정의된 설계충돌속도(m/s)
 
 MN    = 1×106N
 
-식 (4.17-3)의 평균충돌하중을 사용한 선박충돌하중의 조건부 확률밀도함수 <img src="../../assets/e1a7ac79df18241430c62b890c4802ace2b42344a40be07b72750bd8216ea302.gif" alt="KCSC image">는 다음 식 (4.17-4)와 같다.
+식 (4.17-3)의 평균충돌하중을 사용한 선박충돌하중의 조건부 확률밀도함수 $`f_{Q|E}`$는 다음 식 (4.17-4)와 같다.
 
 $$
 f_{Q|E} = \begin{bmatrix} \frac{4}{P_S^2}(Q-0.5P_S) & 0.5P_S \le Q \le P_S \\ -\frac{4}{P_S^2}(Q-1.5P_S) & P_S \le Q \le 1.5P_S \\ 0 & \text{기타} \end{bmatrix} \tag{4.17-4}
@@ -946,7 +946,7 @@ $$
 
 교량부근에서 항로를 이탈한 선박의 항로를 모형화하는데 정규분포를 이용할 수 있다. 기하학적확률($`PG`$)은 그림 4.17-3에 나타낸 바와 같이 교각의 양 측면에 놓인 두 선박의 중심선 사이의 범위에서 정규분포곡선을 적분한 면적이다. 이 정규분포의 표준편차($`\sigma`$)는 이 기준의 4.17.3.3에 따라서 선택된 선박분류등급에 따른 선박의 전체길이($`LOA`$)와 같다고 가정한다.
 
-이 정규분포의 평균위치는 선박통과경로의 중심선으로 잡아야 한다. $`PG`$는 각 선박분류등급에 대한 선박의 폭(<img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">)과 충돌부 유효폭($`B_P`$)에 근거하여 결정될 수 있다.
+이 정규분포의 평균위치는 선박통과경로의 중심선으로 잡아야 한다. $`PG`$는 각 선박분류등급에 대한 선박의 폭($`B_M`$)과 충돌부 유효폭($`B_P`$)에 근거하여 결정될 수 있다.
 
 <img src="../../assets/84aa2096684a79bf88bac25f1ccd84f8c829e9ae143b207f1cb7c3ca7a7bcef7.png" alt="KCSC image">
 
@@ -954,7 +954,7 @@ $$
 
 여기서
 
-<img src="../../assets/45c644031c94a2b4947d94258946c265ebcd7205b31b3ed3f0ff5837a87a0ce7.gif" alt="KCSC image">    = 선박의 폭
+$`B_M`$    = 선박의 폭
 
 $`B_P`$     = 충돌부 유효폭
 
@@ -1054,7 +1054,7 @@ $`H_L`$     = 바지선 선수부 깊이
 
 (1)주탑의 설계에서는 탑기면의 수평도 오차, 탑주의 제작 및 가설오차, 케이블 제작 및 가설오차를 아래 식과 같은 교축방향의 탑정변위로 환산하여 고려한다.
 
-강주탑 <img src="../../assets/7b0745fe062cbcb382ea34bf0851db47a5097eee9a8dd6582920a6e688818696.gif" alt="KCSC image"> (m)                 (4.19-1)
+강주탑 $`\delta_T=\frac{h_T}{2,000}`$ (m)                 (4.19-1)
 
 콘크리트주탑 <img src="../../assets/c25f8a1d98e4b24d1c0aa97730f9e493e096e03f41a58b87f3195c92c885e6ce.gif" alt="KCSC image"> (m)             (4.19-2)
 

@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\beta_{\\max} = \\max \\left\\{ 1.65, 0.53 (\\frac{H_0}{L_0})^{-0.29} \\exp(2.4 \\tan \\theta) \\right\\}"
+}
