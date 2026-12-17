@@ -576,13 +576,13 @@ $`\Delta_{fmax}`$：2번째 실험을 시작할 때의 구조물의 위치를 �
 
 나. 측정된 최대처짐이 다음 조건 중 하나를 만족하여야 한다.
 
-<img src="../../assets/23b1624aa65d512eb66786ac2a2a834a830638942e540e5ca349f49513da5c17.gif" alt="KCSC image"> ≦ <img src="../../assets/df74a0a373cf23921a23feb51a15001beb23fefdb119a2a8d8f43a61b5b7850e.gif" alt="KCSC image">                    (9.3-1)
+$`\Delta_{max}`$ ≦ $`\frac{l_t^2}{20,000h}`$                    (9.3-1)
 
-<img src="../../assets/3e1343df4bdc01b820d6619f1e155f9e3949c6d0965963f6eb21704fc6627de0.gif" alt="KCSC image"> ≦ <img src="../../assets/b39483dc6590d70d5495283fd371d196ffc2a564e57374242aacb22408a98d8a.gif" alt="KCSC image">                     (9.3-2)
+$`\Delta_{rmax}`$ ≦ $`\frac{\Delta_{max}}{4}`$                     (9.3-2)
 
 측정된 최대처짐과 잔류처짐이 식(9.3-1)이나 식(9.3-2)를 만족하지 않을 때 재하실험을 반복할 수 있다. 반복실험은 처음 실험하중 제거 후 72시간이 경과한 후에 다시 시행할 수 있다. 이때 재실험한 구조물의 해당 부분의 회복이 다음 조건을 만족할 때 수용할 수 있다.
 
-<img src="../../assets/3e1343df4bdc01b820d6619f1e155f9e3949c6d0965963f6eb21704fc6627de0.gif" alt="KCSC image"> ≦ <img src="../../assets/79384ee3f7d1b444ae4b7d53f0605802380907687bf7a89e6028ab11d506e9a4.gif" alt="KCSC image">                      (9.3-3)
+$`\Delta_{rmax}`$ ≦ $`\frac{\Delta_{fmax}}{5}`$                      (9.3-3)
 
 다. 실험 대상 구조부재는 스터럽 철근의 항복 혹은 일체성을 상실할 정도의 정착손실 등 갑작스러운 전단파괴의 가능성을 예시하는 균열이 없어야 한다.
 
