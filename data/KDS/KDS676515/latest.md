@@ -346,7 +346,7 @@ captured_blocks_sha256: "1516a19b908536c8956960e67c10e68daf32709de90f6595a4bd1ff
 
 ##### 2.4.3.3 우물에서의 용수량
 
-(1) 우물에서의 용수량은 양수시험에 의하여 투수계수 <img src="../../assets/fa7346dae19ee602a2ed0ac13a1eeb96bf856ee265e60863cc97a97d722fdda3.gif" alt="KCSC image">, 영향권 <img src="../../assets/413e8cc1b1daa48adf8bd12d38bd4920a3e09cadc45b7e09177cd2317a26b5ef.gif" alt="KCSC image">, <img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image">대수층의 두께 m를 알고, 우물 지름 <img src="../../assets/413e8cc1b1daa48adf8bd12d38bd4920a3e09cadc45b7e09177cd2317a26b5ef.gif" alt="KCSC image">이 결정되면 우물 안 수심 <img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image">에 대한 용수량 <img src="../../assets/79e318b6d53692cb60366921975350d208c24734f65b9f59e30c25adf8d4df59.gif" alt="KCSC image">(㎥/sec)를 계산할 수 있다.
+(1) 우물에서의 용수량은 양수시험에 의하여 투수계수 $`K`$, 영향권 <img src="../../assets/413e8cc1b1daa48adf8bd12d38bd4920a3e09cadc45b7e09177cd2317a26b5ef.gif" alt="KCSC image">, <img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image">대수층의 두께 m를 알고, 우물 지름 <img src="../../assets/413e8cc1b1daa48adf8bd12d38bd4920a3e09cadc45b7e09177cd2317a26b5ef.gif" alt="KCSC image">이 결정되면 우물 안 수심 <img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image">에 대한 용수량 <img src="../../assets/79e318b6d53692cb60366921975350d208c24734f65b9f59e30c25adf8d4df59.gif" alt="KCSC image">(㎥/sec)를 계산할 수 있다.
 
 ① 자유면지하수를 채수하는 경우
 
@@ -354,7 +354,7 @@ captured_blocks_sha256: "1516a19b908536c8956960e67c10e68daf32709de90f6595a4bd1ff
 
 <img src="../../assets/33ea2065fe3ef245e5b1107a858c516fb68d00eae03db0d97e2922cc786b94cb.gif" alt="KCSC image">
 
-여기서,  <img src="../../assets/79e318b6d53692cb60366921975350d208c24734f65b9f59e30c25adf8d4df59.gif" alt="KCSC image"> : 용출수량 (㎥/day), <img src="../../assets/fa7346dae19ee602a2ed0ac13a1eeb96bf856ee265e60863cc97a97d722fdda3.gif" alt="KCSC image"> : 투수계수 (m/day)
+여기서,  <img src="../../assets/79e318b6d53692cb60366921975350d208c24734f65b9f59e30c25adf8d4df59.gif" alt="KCSC image"> : 용출수량 (㎥/day), $`K`$ : 투수계수 (m/day)
 
 <img src="../../assets/8d476626cef627c5c7f72cf889026aaa2cb96a88fb2602df73f4c81d066375db.gif" alt="KCSC image"> : 수위강하전의 수위 (m), <img src="../../assets/7eee4f8777c92d8c8f751ddf7d16bc8fe66e1e1bb0e1b6865dc0cb33e81c1357.gif" alt="KCSC image"> : 수위강하후의 수위 (m)
 
