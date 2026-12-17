@@ -834,13 +834,13 @@ $$
 M_n = \frac{0.9 E k_c S_x}{\lambda^2} \tag{4.3-10}
 $$
 
-여기서, <img src="../../assets/3d826048c9e16dc249c0754d70d536b7429f51562c36b36dff09015220f8dd7c.gif" alt="KCSC image">
+여기서, $`\lambda = \frac{b_f}{2t_f}`$
 
-<img src="../../assets/dc906102f6bef169df85c530363f3337249149deacad5e2becb5c5d81c9427ff.gif" alt="KCSC image"> : 표 4.3-2에 제시된 조밀단면 플랜지의 한계 폭두께비
+$`\lambda_{pf} = \lambda_p`$ : 표 4.3-2에 제시된 조밀단면 플랜지의 한계 폭두께비
 
-<img src="../../assets/90f7ea3eb88742cd0591e2a7091252c9a9f69867ca0bb76f1556667786aa7554.gif" alt="KCSC image"> : 표 4.3-2에 제시된 비조밀단면 플랜지의 한계 폭두께비
+$`\lambda_{pf} = \lambda`$ : 표 4.3-2에 제시된 비조밀단면 플랜지의 한계 폭두께비
 
-<img src="../../assets/cf3cff6ec1254383b39c083df80b74e7d475be1f6e92a90c79ec8b04288d236a.gif" alt="KCSC image"> , 0.35≤$`k_c`$≤0.76
+$`k_c = \frac{4}{\sqrt{h/t_w}}`$ , 0.35≤$`k_c`$≤0.76
 
 $`\hbar`$ :  표 4.3-2에 명시된 값
 
@@ -854,7 +854,7 @@ $$
 M_n = R_{pc} M_{yc} = R_{pc} F_y S_{xc} \tag{4.3-11}
 $$
 
-여기서,  <img src="../../assets/06ca68cefc7c6cbc6097e3a3c7ff66428873139baeb4a0d56708d2266384803b.gif" alt="KCSC image">는 압축플랜지의 항복모멘트(N·mm)이다.
+여기서,  $`M_{yc}`$는 압축플랜지의 항복모멘트(N·mm)이다.
 
 (2) 횡비틀림좌굴강도
 
@@ -872,21 +872,21 @@ $$
 M_n = F_{cr}S_{xc} \le R_{pc}M_{yc} \tag{4.3-13}
 $$
 
-여기서, <img src="../../assets/65bdc2c4b67308264f41bf317cb73f6284bb9a1d5065e8be410d37395f80a754.gif" alt="KCSC image">      (4.3-14)
+여기서, $`M_{yc} = F_y S_{xc}`$      (4.3-14)
 
 $$
 F_{cr} = \frac{C_b \pi^2 E}{\left(\frac{L_b}{r_t}\right)^2} \sqrt{1 + 0.078 \frac{J}{S_{xc}h_0}\left(\frac{L_b}{r_t}\right)^2} \tag{4.3-15}
 $$
 
-가. <img src="../../assets/72a6fdb016d384640fb00408d57af95a0001e6700a8a95db329d6b4f7f6387b0.gif" alt="KCSC image">의 경우, $`J`$의 값은 0으로 한다. $`I_{yc}`$는 $`y`$축에 대한 압축플랜지의 단면2차모멘트이다. 응력 $`F_L`$은 다음과 같이 산정한다.
+가. $`\frac{I_{yc}}{I_y} \le 0.23`$의 경우, $`J`$의 값은 0으로 한다. $`I_{yc}`$는 $`y`$축에 대한 압축플랜지의 단면2차모멘트이다. 응력 $`F_L`$은 다음과 같이 산정한다.
 
-(가) <img src="../../assets/f9bc8b40f032e5402cfbc65a7fff3f93263c342b3f250ca3525f39019f0727fd.gif" alt="KCSC image">의 경우
+(가) $`\frac{S_{xt}}{S_{xc}} \ge 0.7`$의 경우
 
 $$
 F_L = 0.7 F_y \tag{4.3-16a}
 $$
 
-(나) <img src="../../assets/52f67bb94ba67e66538aa89182ba3d4adc153b4930ae652c36c3b9f60c164fcc.gif" alt="KCSC image">의 경우
+(나) $`\frac{S_{xt}}{S_{xc}} < 0.7`$의 경우
 
 $$
 F_L = F_y \frac{S_{xt}}{S_{xc}} \ge 0.5 F_y \tag{4.3-16b}
@@ -906,39 +906,39 @@ $$
 
 나. 웨브 소성화계수 $`R_{pc}`$는 다음과 같이 산정한다.
 
-(가) <img src="../../assets/72d3da4331f4f46d0632676e8a9aa0d721893b4c1b92e73081961e7599d8e21f.gif" alt="KCSC image">의 경우
+(가) $`I_{yc} / I_y > 0.23`$의 경우
 
-㉮   <img src="../../assets/2db0e13e82b5863d47039d5aff34570fb0aa7c2577b42baae9f0c06b5ca4d919.gif" alt="KCSC image">일 때;
+㉮   $`\frac{h_c}{t_w} \le \lambda_{pw}`$일 때;
 
 $$
 R_{pc} = \frac{M_p}{M_{yc}} \tag{4.3-19a}
 $$
 
-㉯  <img src="../../assets/0b593af0ce617343cfa6bb4284f4c8de289482f35813f78d7b246ce895d20f24.gif" alt="KCSC image">일 때;
+㉯  $`\frac{h_c}{t_w} > \lambda_{pw}`$일 때;
 
 $$
 R_{pc} = \left[\frac{M_p}{M_{yc}} - \left(\frac{M_p}{M_{yc}} - 1\right)\left(\frac{\lambda - \lambda_{pw}}{\lambda_{rw} - \lambda_{pw}}\right)\right] \le \frac{M_p}{M_{yc}} \tag{4.3-19b}
 $$
 
-(나) <img src="../../assets/74db557d3193121ca746c0c73da30a4ff5c7b6e696f973695666f41000122eca.gif" alt="KCSC image">의 경우
+(나) $`I_{yc}/I_y \le 0.23`$의 경우
 
 $$
 R_{pc} = 1.0 \tag{4.3-19c}
 $$
 
-여기서, <img src="../../assets/9db1a556d0b8d626897b42f578c61774bbb4737110660f47e7824dcbf31077ae.gif" alt="KCSC image">
+여기서, $`M_p = Z_x F_y \le 1.6 S_{xc} F_y`$
 
-<img src="../../assets/f97267e0275d37440d38f7ee9d5a5ece27c5ed4da2a3cb62e324812e927a40d7.gif" alt="KCSC image"> : 압축, 인장플랜지 각각의 탄성단면계수(mm3)
+$`S_{xc}, S_{xt}`$ : 압축, 인장플랜지 각각의 탄성단면계수(mm3)
 
-<img src="../../assets/d0e06f1d00d50f68a61c7dcf28aac0091593c3bb3fbd229f84d8bf8a21c31c7a.gif" alt="KCSC image">
+$`\lambda = \frac{h_c}{t_w}`$
 
-<img src="../../assets/84740bb3f5261bc35a7be2454f1d424e128b6f0ea60da45b30fa3fe2a7331337.gif" alt="KCSC image"> : 압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 모살 또는 코너반경을 제외한 거리의 2배 값; 조립단면의 경우 중립축으로부터 파스너선 사이의 거리  또는 용접한 경우에는 플랜지의 내측면 거리의 2배 값(mm)
+$`h_c`$ : 압연형강의 경우 중립축으로부터 압축플랜지의 내측면 거리에서 모살 또는 코너반경을 제외한 거리의 2배 값; 조립단면의 경우 중립축으로부터 파스너선 사이의 거리  또는 용접한 경우에는 플랜지의 내측면 거리의 2배 값(mm)
 
 $`t_w`$ : 웨브두께(mm)
 
-<img src="../../assets/6cab258e34b593659a5c50db6022353a08e81932e34fcc2740d23b945bdf0468.gif" alt="KCSC image"> :  표 4.3-2의 조밀단면 웨브의 한계 폭두께비
+$`\lambda_{pw} = \lambda_p`$ :  표 4.3-2의 조밀단면 웨브의 한계 폭두께비
 
-<img src="../../assets/d13d540130ff71a563870c328a1c318f676142d3cfce1f79f19d8283c1a55362.gif" alt="KCSC image"> :  표 4.3-2의 비조밀단면 웨브의 한계 폭두께비
+$`\lambda_{rw} = \lambda_r`$ :  표 4.3-2의 비조밀단면 웨브의 한계 폭두께비
 
 다. 횡비틀림좌굴에 대한 유효단면2차반경 $`r_{\ddagger}`$는 다음과 같이 산정한다.
 
@@ -948,11 +948,11 @@ $$
 r_t = \frac{b_{fc}}{\sqrt{12\left(\frac{h_0}{d} + \frac{1}{6}a_w \frac{h^2}{h_0 d}\right)}} \tag{4.3-20}
 $$
 
-여기서, <img src="../../assets/2ecc8e4c96e3b386cf71acc1adf0ba9e7c56de9dd2a99a375179fa00a324113e.gif" alt="KCSC image">       (4.3-21)
+여기서, $`a_w = \frac{h_c t_w}{b_{fc} t_{fc}}`$       (4.3-21)
 
-<img src="../../assets/13c890c43db5ee1bf800bbb85c04c5359da2070b0c64b2e56209a3941359d154.gif" alt="KCSC image"> : 압축플랜지의 폭(mm)
+$`b_{fc}`$ : 압축플랜지의 폭(mm)
 
-<img src="../../assets/cac0f31e44b7e69a86f8e2020da2697c0a2738e3f03fe05742cb23e8e301c982.gif" alt="KCSC image"> : 압축플랜지의 두께(mm)
+$`t_{fc}`$ : 압축플랜지의 두께(mm)
 
 (나) 압축플랜지에 ㄷ형강으로 캡을 씌우거나 커버플레이트가 부착된 H형강 부재의 경우 사각형 압축플랜지를 갖는 H형강 부재의 경우, 다음의 근사식을 대신 사용할 수 있다.
 
@@ -960,7 +960,7 @@ $$
 r_t = \frac{b_{fc}}{\sqrt{12\left(1 + \frac{1}{6}a_w\right)}} \tag{4.3-22}
 $$
 
-여기서, <img src="../../assets/8bc0f233bd155de8e519cc3f25bca20a7a5846053a85464b32e5ffcc9d253e7c.gif" alt="KCSC image"> : 압축플랜지와 압축 측 웨브의 1/3에 해당하는 면적을 합한 단면의 $`\mu`$축에 대한 단면2차반경(mm)
+여기서, $`Y_t`$ : 압축플랜지와 압축 측 웨브의 1/3에 해당하는 면적을 합한 단면의 $`\mu`$축에 대한 단면2차반경(mm)
 
 (3) 압축플랜지 국부좌굴강도
 
@@ -978,59 +978,59 @@ $$
 M_n = \frac{0.9Ek_cS_{xc}}{\lambda^2} \tag{4.3-24}
 $$
 
-여기서, <img src="../../assets/4bec94b6c9daabdc2b23143eb64c349558cf1d42d9bb6ad4b2a7d862bc4714df.gif" alt="KCSC image"> : 식 (4.3-16a) 또는 식 (4.3-16b)에 따라 산정한다.
+여기서, $`F_L`$ : 식 (4.3-16a) 또는 식 (4.3-16b)에 따라 산정한다.
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : 웨브 소성화계수. 4.3.2.1.1.4(2)나 에 따라 산정한다.
+$`R_{pc}`$ : 웨브 소성화계수. 4.3.2.1.1.4(2)나 에 따라 산정한다.
 
-<img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤$`k_c`$≤0.76
+$`k_c = \frac{4}{\sqrt{h/t_w}}`$, 0.35≤$`k_c`$≤0.76
 
-<img src="../../assets/9708306b6ab4136ef44deba2c7a04b3b034bdff3c8707a17974d8c18a6dbad51.gif" alt="KCSC image">
+$`\lambda = \frac{b_{fc}}{2t_{fc}}`$
 
-<img src="../../assets/50a7c6aa9519e874bc26dab95559c1e777069a0b7f057728951f35367a1f92d2.gif" alt="KCSC image"> : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
+$`\lambda_{pf} = \lambda_p`$ : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
 
-<img src="../../assets/93ff3e37d17c5c6fa8a9d114e11c667ca04ebb04b037ac8ff8b31a7a5390abd4.gif" alt="KCSC image"> : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
+$`\lambda_{rf} = \lambda_r`$ : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
 
 (4) 인장플랜지 항복강도
 
-①  <img src="../../assets/30ad334852844fa18f0d6dfb0edd9edeb10b125f797624bdf1fcd37929542bd1.gif" alt="KCSC image">의 경우 인장플랜지 항복강도를 산정하지 않는다.
+①  $`S_{xt} \ge S_{xc}`$의 경우 인장플랜지 항복강도를 산정하지 않는다.
 
-②  <img src="../../assets/75661a4ed04bfbe9461d47cc3c060450aedf66466a49c8f8572f493c70c81be6.gif" alt="KCSC image">의 경우
+②  $`S_{xt} < S_{xc}`$의 경우
 
 $$
 M_n = R_{pt}M_{yt} \tag{4.3-25}
 $$
 
-여기서, <img src="../../assets/f546ad88191cb6aefbb68626a3ce291a471af3629ee0c6a3be5de88d1ef68869.gif" alt="KCSC image">
+여기서, $`M_y = F_y S_{xt}`$
 
 인장플랜지 항복 시 적용하는 웨브단면 소성화계수 $`R_{pt}`$는 다음과 같이 산정한다.
 
-가. <img src="../../assets/72d3da4331f4f46d0632676e8a9aa0d721893b4c1b92e73081961e7599d8e21f.gif" alt="KCSC image">의 경우
+가. $`I_{yc} / I_y > 0.23`$의 경우
 
-(가)  <img src="../../assets/d0cdfbb9f8031d0cef68e33685cc54934f006cf998a78ce7a2fe2dabc6720e91.gif" alt="KCSC image">일 때
+(가)  $`\frac{h_c}{t_w} \le \lambda_{pw}`$일 때
 
 $$
 R_{pt} = \frac{M_p}{M_{yt}} \tag{4.3-26a}
 $$
 
-(나)  <img src="../../assets/4f2c4c88fca572faa5872e128a3e2504386d7eac0e34b2a605231733c68d16ec.gif" alt="KCSC image">일 때
+(나)  $`\frac{h_c}{t_w} > \lambda_{pw}`$일 때
 
 $$
 R_{pt} = \left[ \frac{M_p}{M_{yt}} - \left( \frac{M_p}{M_{yt}} - 1 \right) \left( \frac{\lambda - \lambda_{pw}}{\lambda_{rw} - \lambda_{pw}} \right) \right] \le \frac{M_p}{M_{yt}} \tag{4.3-26b}
 $$
 
-나. <img src="../../assets/74db557d3193121ca746c0c73da30a4ff5c7b6e696f973695666f41000122eca.gif" alt="KCSC image">의 경우
+나. $`I_{yc}/I_y \le 0.23`$의 경우
 
 $$
 R_{pt} = 1.0 \tag{4.3-26c}
 $$
 
-여기서, <img src="../../assets/d539715e7331162406163adc46d1c4bb433deb754e212e9cbca2f551c09af2c6.gif" alt="KCSC image">
+여기서, $`M_p = F_y Z_y \le 1.6 F_y S_y`$
 
-<img src="../../assets/d0e06f1d00d50f68a61c7dcf28aac0091593c3bb3fbd229f84d8bf8a21c31c7a.gif" alt="KCSC image">
+$`\lambda = \frac{h_c}{t_w}`$
 
-<img src="../../assets/6cab258e34b593659a5c50db6022353a08e81932e34fcc2740d23b945bdf0468.gif" alt="KCSC image"> : 표 4.3-2의 조밀단면 웨브 한계 폭두께비
+$`\lambda_{pw} = \lambda_p`$ : 표 4.3-2의 조밀단면 웨브 한계 폭두께비
 
-<img src="../../assets/d13d540130ff71a563870c328a1c318f676142d3cfce1f79f19d8283c1a55362.gif" alt="KCSC image"> : 표 4.3-2의 비조밀단면 웨브 한계 폭두께비
+$`\lambda_{rw} = \lambda_r`$ : 표 4.3-2의 비조밀단면 웨브 한계 폭두께비
 
 ###### 4.3.2.1.1.5 강축 휨을 받는 세장판 단면웨브를 갖는 1축 또는 2축대칭 H형강 부재
 
@@ -1074,7 +1074,7 @@ $$
 R_{pg} = 1 - \frac{a_w}{1200 + 300a_w} \left( \frac{h_c}{t_w} - 5.7 \sqrt{\frac{E}{F_y}} \right) \le 1.0 \tag{4.3-32}
 $$
 
-여기서,<img src="../../assets/33c0bd945d29f0bfcd893c9b84fc2321a2b7bd926b4e0e4c43eced6c5f7a5044.gif" alt="KCSC image">는 식 (4.3-21)에 따라 산정하며 10을 초과할 수 없다. $`r_{\ddagger}`$는 4.3.2.1.1.4에 제시된 횡좌굴에 대한 유효단면2차반경이다.
+여기서,$`a_w`$는 식 (4.3-21)에 따라 산정하며 10을 초과할 수 없다. $`r_{\ddagger}`$는 4.3.2.1.1.4에 제시된 횡좌굴에 대한 유효단면2차반경이다.
 
 (3) 압축플랜지 국부좌굴강도
 
@@ -1096,13 +1096,13 @@ $$
 F_{cr} = \frac{0.9 E k_c}{\left( \frac{b_f}{2 t_f} \right)^2} \tag{4.3-35}
 $$
 
-여기서, <img src="../../assets/cfcc7c54527907bf5a4bd05dbd45c5af853e524c35065f96482beb78adc9cd15.gif" alt="KCSC image">, 0.35≤$`k_c`$≤0.76
+여기서, $`k_c = \frac{4}{\sqrt{h/t_w}}`$, 0.35≤$`k_c`$≤0.76
 
-<img src="../../assets/9708306b6ab4136ef44deba2c7a04b3b034bdff3c8707a17974d8c18a6dbad51.gif" alt="KCSC image">
+$`\lambda = \frac{b_{fc}}{2t_{fc}}`$
 
-<img src="../../assets/50a7c6aa9519e874bc26dab95559c1e777069a0b7f057728951f35367a1f92d2.gif" alt="KCSC image"> : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
+$`\lambda_{pf} = \lambda_p`$ : 표 4.3-2의 조밀단면 플랜지 한계 폭두께비
 
-<img src="../../assets/93ff3e37d17c5c6fa8a9d114e11c667ca04ebb04b037ac8ff8b31a7a5390abd4.gif" alt="KCSC image"> : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
+$`\lambda_{rf} = \lambda_r`$ : 표 4.3-2의 비조밀단면 플랜지 한계 폭두께비
 
 $`\hbar`$ : 압연강재의 경우 모살 또는 코너반경을 제외한 플랜지 간 순거리, 조립단면의 경우           파스너선 사이의 거리 또는 용접한 경우에는 플랜지 간 순거리 (mm)
 
@@ -1110,9 +1110,9 @@ $`t_w`$ : 웨브두께(mm)
 
 (4) 인장플랜지 항복강도
 
-①  <img src="../../assets/30ad334852844fa18f0d6dfb0edd9edeb10b125f797624bdf1fcd37929542bd1.gif" alt="KCSC image">의 경우 인장플랜지 항복강도를 산정하지 않는다.
+①  $`S_{xt} \ge S_{xc}`$의 경우 인장플랜지 항복강도를 산정하지 않는다.
 
-②  <img src="../../assets/75661a4ed04bfbe9461d47cc3c060450aedf66466a49c8f8572f493c70c81be6.gif" alt="KCSC image">의 경우
+②  $`S_{xt} < S_{xc}`$의 경우
 
 $$
 M_n = F_y S_{xt} \tag{4.3-36}
@@ -1742,7 +1742,7 @@ $$
 
 <img src="../../assets/0d7eb789f9926e884a654eccc19d1e9f3e8aa4dc63a4cdeac7b06a02128729b6.gif" alt="KCSC image"> : 인장플랜지의 단면적(mm2)
 
-<img src="../../assets/13c890c43db5ee1bf800bbb85c04c5359da2070b0c64b2e56209a3941359d154.gif" alt="KCSC image"> : 압축플랜지의 폭(mm)
+$`b_{fc}`$ : 압축플랜지의 폭(mm)
 
 <img src="../../assets/f49f9844fad7f5bf8cc9db1932a79898237eb9071a4c8a6f648ccb6fe6aa8112.gif" alt="KCSC image"> : 인장플랜지의 폭(mm)
 
@@ -3982,7 +3982,7 @@ $`F_{yr}`$<img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d
 
 <img src="../../assets/b1f5c376c7dd975a581eb8aaa858133b87195cc85bf620bbabafbbf88bb5a3dc.gif" alt="KCSC image"> : 전단에 대한 강도저항계수
 
-<img src="../../assets/13c890c43db5ee1bf800bbb85c04c5359da2070b0c64b2e56209a3941359d154.gif" alt="KCSC image"> : 웨브 사이의 압축플랜지 폭 (mm)
+$`b_{fc}`$ : 웨브 사이의 압축플랜지 폭 (mm)
 
 <img src="../../assets/0f75be58948579953364633f3a72acd341246fc448f0dfc3417751359155f278.gif" alt="KCSC image"> : 박스거더 단면의 폐합단면적 (mm2)
 
@@ -5650,7 +5650,7 @@ $$
 
 여기서, <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> : B.2의 규정으로 구한 압축플랜지 항복기준 항복모멘트 (N·mm)
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : A.2.1 또는 A.2.2에 규정된 압축플랜지의 웨브 소성화계수
+$`R_{pc}`$ : A.2.1 또는 A.2.2에 규정된 압축플랜지의 웨브 소성화계수
 
 ##### A.1.4 연속적으로 횡지지된 인장플랜지
 
@@ -5712,7 +5712,7 @@ $$
 
 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : B.2의 규정으로 구한 인장플랜지 항복기준 항복모멘트 (N·mm)
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : 압축플랜지에 대한 웨브 소성화계수
+$`R_{pc}`$ : 압축플랜지에 대한 웨브 소성화계수
 
 <img src="../../assets/2a96da9e1b06e81778b88268404433f463a531b833f7c523c0c989cc3b8533c2.gif" alt="KCSC image"> : 인장플랜지에 대한 웨브 소성화계수
 
@@ -5818,7 +5818,7 @@ $$
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image">  : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image">  : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
+$`R_{pc}`$  : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
 
 <img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image">  : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
 
@@ -5886,7 +5886,7 @@ $$
 =\frac{Dt_w^3}{3}+\frac{b_{fc}t_{fc}^3}{3}\left(1-0.63\frac{t_{fc}}{b_{fc}}\right)+\frac{b_{ft}t_{ft}^3}{3}\left(1-0.63\frac{t_{ft}}{b_{ft}}\right) \tag{A.3.3-9}
 $$
 
-<img src="../../assets/8bc0f233bd155de8e519cc3f25bca20a7a5846053a85464b32e5ffcc9d253e7c.gif" alt="KCSC image"> $`\equiv`$ 횡비틀림좌굴에 대한 유효회전반경 (mm)
+$`Y_t`$ $`\equiv`$ 횡비틀림좌굴에 대한 유효회전반경 (mm)
 
 $$
 = \frac{b_{fc}}{\sqrt{12 \left(1 + \frac{1}{3} \frac{D_c t_w}{b_{fc} t_{fc}}\right)}} \tag{A.3.3-10}
@@ -5924,7 +5924,7 @@ $`M_2`$ : 브레이싱 양단지점에서 플랜지에 압축응력을 발생시
 
 <img src="../../assets/50c1671f96dc897c76d4e1c9f1106c7c5253e699fc46dd12d838a05d699f267f.gif" alt="KCSC image"> : 4.3.3.1.1.10(1)에 규정된 하이브리드 단면의 플랜지 응력감소계수
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
+$`R_{pc}`$ : A.2.1 또는 A.2.2의 규정으로 구한 압축플랜지에 대한 웨브 소성화계수
 
 <img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : <img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">로 구하는 압축플랜지의 강축에 대한 탄성단면계수 (mm3)
 
@@ -5946,7 +5946,7 @@ $$
 
 여기서, <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : B.2의 규정으로 구한 인장플랜지 항복기준 항복모멘트 (N·mm)
 
-<img src="../../assets/4536d40374485a47dbc5c71105df88bb42013cae062bc1ebc98727fb71df2906.gif" alt="KCSC image"> : A.2.1 또는 A.2.2의 규정으로 구한 인장플랜지에 대한 웨브소성계수
+$`R_{pc}`$ : A.2.1 또는 A.2.2의 규정으로 구한 인장플랜지에 대한 웨브소성계수
 
 ### B. 휨부재의 특성계산
 

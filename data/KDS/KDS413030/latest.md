@@ -3050,7 +3050,7 @@ $$
 
 <img src="../../assets/2bde3a80c297178903e2b2fd821d50d880d5277931b35d84b97a14af741f380a.gif" alt="KCSC image"> : 4.4.2.1에 따른 항복모멘트
 
-<img src="../../assets/06ca68cefc7c6cbc6097e3a3c7ff66428873139baeb4a0d56708d2266384803b.gif" alt="KCSC image">: 압축항복 시작점의 모멘트 (인장항복 이후)
+$`M_{yc}`$: 압축항복 시작점의 모멘트 (인장항복 이후)
 
 <img src="../../assets/e5c2e57484d3d99a6ab29f1db79e6f3554d227db598d88d452c9226574e90263.gif" alt="KCSC image"> (보수적 근사치로 사용될 수 있음)
 
