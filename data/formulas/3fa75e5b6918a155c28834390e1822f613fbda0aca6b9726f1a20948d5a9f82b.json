@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L = \\frac{C_i^2 h}{g} \\left[ \\frac{1}{5} \\frac{\\varepsilon g h}{V_0^2} - 2 + \\sqrt[3]{\\frac{V_0^2}{\\varepsilon g h}} - \\frac{6}{5} ( \\sqrt[3]{\\frac{V_0^2}{\\varepsilon g h}} )^2 \\right]"
+}

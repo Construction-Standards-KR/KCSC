@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "i_{cr} = r_{sub} / r_w \\\\ r_{sub} = r_{sat} - r_w = \\frac{G_s - 1}{1 + e} r_w \\\\ \\therefore i_{cr} = \\frac{r_{sub}}{r_w} = \\frac{G_s - 1}{1 + e}"
+}

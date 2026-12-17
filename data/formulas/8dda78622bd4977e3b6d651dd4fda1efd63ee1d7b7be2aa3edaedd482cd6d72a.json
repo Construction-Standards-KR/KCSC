@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "F_x = (\\frac{W_x \\times H_x^k}{\\sum_{i=1}^{n} W_i \\times H_i^k}) \\times V"
+}
