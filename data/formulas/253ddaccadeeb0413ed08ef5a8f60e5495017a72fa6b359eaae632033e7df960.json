@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "\\text{SOR} = \\frac{\\text{AOR} \\cdot \\text{C}_{\\text{S1}} \\cdot \\gamma}{1.024^{\\text{T}_2 - \\text{T}_1} \\cdot \\alpha \\cdot (\\beta \\cdot \\text{C}_{\\text{S}\\infty} \\cdot \\gamma - \\text{C}_{\\text{O}})} \\times \\frac{101.3}{\\text{P}}"
+}

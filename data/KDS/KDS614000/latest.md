@@ -33,11 +33,11 @@ captured_blocks_sha256: "03cff6406643f9f00a6fb9e48a59f668abfd803cdc37783eb5fdb78
 유량은 자연유하일 경우 식(1,1.1) 매닝(Manning)공식 또는 식(1.1.2) 쿠터(Kutter)공식을 사용하고, 압송식일 경우 식(1.1.3) 하젠윌리암스(Hazen-Williams)공식을 사용하여 산출한다.
 
 (1) 유량계산 공식
-<img src="../../assets/f638b9d71fd123d1bcce960db69b9014fa2ec678f5cd9554c6472029657bf659.gif" alt="KCSC image">
+$`Q = A \cdot V`$
 
 
   (Manning 공식)
-<img src="../../assets/33ec3462badcbc8eb5ebffafd507f426921b0a6dfc1f69edea3428d475d95518.gif" alt="KCSC image">                                                          (1.1.1)
+$`V = \frac{1}{n} \cdot R^{2/3} \cdot I^{1/2}`$                                                          (1.1.1)
 
   여기서, Q  : 유량(m3/s)
 
@@ -55,15 +55,15 @@ I   : 동수경사(분수 또는 소수)
 
 (Kutter 공식)
 
-<img src="../../assets/6a97f473102183a0cb44e17055e592fd906c805c3db1670d006b647cebe56e28.gif" alt="KCSC image"><img src="../../assets/22c321afd51ec86297f949d73f9cba1494abb4044744295b718dd549f7c419ea.gif" alt="KCSC image">                               (1.1.2)
+$`V = \frac{23 + \frac{1}{n} + \frac{0.00155}{I}}{1 + \left( 23 + \frac{0.00155}{I} \right) \frac{n}{\sqrt{R}}} \cdot \sqrt{R \cdot I}`$$`= \frac{N \cdot R}{\sqrt{R} \div D}`$                               (1.1.2)
 
-여기서, N  : <img src="../../assets/401624a50b03b8653cac8e3c34250ef827d472c8e656c563162a11c5284f536e.gif" alt="KCSC image">
+여기서, N  : $`\left( 23 + \frac{1}{n} + \frac{0.00155}{I} \right) \sqrt{I}`$
 
-  D  : <img src="../../assets/30a8e46c2407f0cebfb9f7af2cc527a2f081dcf066019d7cf7d08fee71642444.gif" alt="KCSC image">
+  D  : $`\left( 23 + \frac{0.00155}{I} \right) n`$
 
 (Hazen･Williams 공식, 압송의 경우)
 
-<img src="../../assets/0f9f80d153424f5e37fea3116016ffcad0135bb7104460d663e3903e8bb74962.gif" alt="KCSC image"> (1.1.3)
+$`V = 0.84935 \cdot C \cdot R^{0.63} \cdot I^{0.54}`$ (1.1.3)
 
 여기서, V  : 평균유속(m/s)
 
@@ -856,7 +856,7 @@ CSOs저류시설의 계획은 다음 각 항을 고려하여 정한다.
 
 (3) 우수월류위어의 위어길이를 계산할 때는 식(1.13.1)에 의한다.
 
-<img src="../../assets/f3ec6ac3ab01cc063185231d15573058619ceb2f1f6f49f25c7f132567e1922d.gif" alt="KCSC image">                                                             (1.13.1)
+$`L = \frac{Q}{1.8 H^{3/2}}`$                                                             (1.13.1)
 
 여기서, L  : 위어(weir)길이(m)
 

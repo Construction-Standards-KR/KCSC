@@ -537,19 +537,19 @@ $`S_0`$  : 유입 용해성 기질 농도, ㎎/L
 
 $`S`$  : 유출 용해성 기질 농도, ㎎/L
 
-$`k_d`$  : 종속영양미생물 사멸계수, <img src="../../assets/6d8fd904f9f09226a39f75f27585d7fd0ce4688132f21d2e50088f2e18e5c107.gif" alt="KCSC image">
+$`k_d`$  : 종속영양미생물 사멸계수, $`\bar{d}^{-1}`$
 
-<img src="../../assets/01b46cd2ec3dc651b6e29484e46e5828eee7fe8270d4ac84ea10b7191f334fd7.gif" alt="KCSC image">  : 고형물(미생물)체류시간, <img src="../../assets/6d8fd904f9f09226a39f75f27585d7fd0ce4688132f21d2e50088f2e18e5c107.gif" alt="KCSC image">
+$`\theta_c`$  : 고형물(미생물)체류시간, $`\bar{d}^{-1}`$
 
-<img src="../../assets/d5d8887f49b44ce934f17b4ed3f6ff23dd9d893ea7690e0f3678d32c84359a79.gif" alt="KCSC image">  : 독립영양미생물(질산화미생물) 증식계수, ㎎/㎎
+$`Y_n`$  : 독립영양미생물(질산화미생물) 증식계수, ㎎/㎎
 
-<img src="../../assets/fed83d211fd16a7f44b01ddf1a1b945fc4a6a10bb89a7aadf0cfc5314826b0c0.gif" alt="KCSC image"> : 질산화된 유입수의 암모니아성 질소 농도, ㎎/L
+$`NO_x`$ : 질산화된 유입수의 암모니아성 질소 농도, ㎎/L
 
-<img src="../../assets/ab2bdf799bcad71467ac2c9e99a08dc11937670dc13a43a415e7a4037a2c97c3.gif" alt="KCSC image">  : 독립영양미생물 사멸계수, <img src="../../assets/6d8fd904f9f09226a39f75f27585d7fd0ce4688132f21d2e50088f2e18e5c107.gif" alt="KCSC image">
+$`k_{dn}`$  : 독립영양미생물 사멸계수, $`\bar{d}^{-1}`$
 
 $`f_d`$  : 활성미생물중 비생분해성분율,
 
-<img src="../../assets/cdcd31ed1bebda976dfabd1978bf14f2ccbd63ddf859bfcf32a77889eb887313.gif" alt="KCSC image"> : 유입수내 비생분해성 VSS, ㎎/L
+$`X_{o,i}`$ : 유입수내 비생분해성 VSS, ㎎/L
 
 #### 5.1.7 찌꺼기(슬러지) 침강성
 
@@ -557,7 +557,7 @@ $`f_d`$  : 활성미생물중 비생분해성분율,
 
  찌꺼기(슬러지)지표는 활성슬러지의 침강성을 보여주는 지표로서 광범위하게 사용되며, 간단히 찌꺼기(슬러지)지표라고 하면 통상 슬러지용량지표(SVI: sludge volume index)를 의미하며, SVI는 반응조내 혼합액을 30분간 정체한 경우 1g의 활성슬러지 부유물질이 포함하는 용적을 m<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">로 표시한 것이며, 동일한 시료에 대해 MLSS농도 및 활성슬러지 침전율(SV30: 용적 1<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">의 메스실린더에 시료를 30분간 정체시킨 후의 침전찌꺼기(슬러지)량을 그 시료량에 대한 백분율로 표시한 것)을 측정하여 다음의 식에 의해 산출한다.
 
-<img src="../../assets/54a9ab441619631fd9f081e81cf467917c09a095cda73e3cc07aeedf58d4c6d7.gif" alt="KCSC image">
+$`\text{SVI} = \frac{\text{SV}_{30}(\%) \times 10,000}{\text{MLSS농도}(\text{mg}/l)}`$
 
 (2) 활성슬러지계면의 초기침강속도
 
@@ -583,7 +583,7 @@ OD4  : 용존산소농도의 유지에 필요한 산소량
 
 필요공기량의 산출에 사용되는 포기장치의 산소이동효율은 청수상태에서의 성능이기 때문에, 필요산소량(AOR)은 청수상태에서의 산소공급량(SOR)으로 환산하고, 그 산소이동효율에서 실제필요공기량(Gs)을 구한다.
 
-<img src="../../assets/253ddaccadeeb0413ed08ef5a8f60e5495017a72fa6b359eaae632033e7df960.gif" alt="KCSC image">
+$`\text{SOR} = \frac{\text{AOR} \cdot \text{C}_{\text{S1}} \cdot \gamma}{1.024^{\text{T}_2 - \text{T}_1} \cdot \alpha \cdot (\beta \cdot \text{C}_{\text{S}\infty} \cdot \gamma - \text{C}_{\text{O}})} \times \frac{101.3}{\text{P}}`$
 
 여기서, SOR  : T1℃에서의 청수상태에서의 산소공급량, kgO2/d
 
@@ -605,7 +605,7 @@ CO : 혼합액의 DO농도
 
 γ  : 산기수심에 의한 Cs의 보정계수
 
-여기서, <img src="../../assets/a457ca4918cba6cd5f3640b8e58540459e625f8f2ef69a5fed4d672b581f1672.gif" alt="KCSC image">
+여기서, $`\gamma = \frac{1}{2} \cdot \left( \frac{10.332 + \text{h}}{10.332} + 1 \right)`$
 
 h :산기수심(m)
 
