@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "erf(s) = \\frac{2}{\\pi^{1/2}} \\int_0^s e^{-\\lambda^2} d\\lambda"
+}

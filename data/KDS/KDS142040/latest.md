@@ -274,13 +274,13 @@ $$
 \gamma_PA_P\leqq\phi_KA_K \tag{2.2-1}
 $$
 
-여기서, <img src="../../assets/67030378a5db18c814af9ac0b98f6f26386256c803f442f29440f487e4d4a1c1.gif" alt="gamma   _{P}"> : 콘크리트 구조물에 관한 환경계수
+여기서, $`\gamma_p`$ : 콘크리트 구조물에 관한 환경계수
 
-<img src="../../assets/936cede683d5dfde27fee25095b4766fbcae4ffc60099e4057cef2d472d8ff5d.gif" alt="` phi   _{K}"> : 콘크리트 구조물에 관한 내구성 감소계수
+$`\phi_K`$ : 콘크리트 구조물에 관한 내구성 감소계수
 
-<img src="../../assets/afcd94377bfd8f635f6fc2b51bd5d372b88b8d4a8294533776a9c37c5c35d554.gif" alt="A  _{P}"> : 콘크리트 구조물의 내구성능 예측값
+$`A_p`$ : 콘크리트 구조물의 내구성능 예측값
 
-<img src="../../assets/ef890ca99400fe436f53d7fb5c4337299a588c58421c932b290123df131d0ed7.gif" alt="A  _{K}"> : 콘크리트 구조물의 내구성능 특성값
+$`A_K`$ : 콘크리트 구조물의 내구성능 특성값
 
 ##### 4.2.3 배합 콘크리트의 내구성 평가 원칙
 
@@ -292,11 +292,11 @@ $$
 
 여기서, $`\gamma_p`$ : 콘크리트에 관한 환경계수
 
-<img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi   _{k}"> : 콘크리트에 관한 내구성 감소계수
+$`\phi_k`$ : 콘크리트에 관한 내구성 감소계수
 
-<img src="../../assets/cdaf6cd76e369eed8a7f6124f4704e920f6c4a80e64ec19fe59f6b29f4fb2f2f.gif" alt="B  _{p}"> : 콘크리트의 내구성능 예측값
+$`B_p`$ : 콘크리트의 내구성능 예측값
 
-<img src="../../assets/2b289f3bfca3423852e61b62fcee32238f2afe7f41167b9374dcd6ae6509e5ce.gif" alt="B  _{k}"> : 콘크리트의 내구성능 특성값
+$`B_k`$ : 콘크리트의 내구성능 특성값
 
 ##### 4.2.4 환경계수와 내구성 감소계수
 
@@ -322,17 +322,17 @@ $$
 
 ###### 4.3.2.1 해당구조물의 염해 환경 설정
 
-(1)염해를 받을 수 있는 환경에 놓인 콘크리트 구조물의 환경조건은 국내 해안선으로부터의 거리에 따라 계측한 콘크리트 표면의 염소이온 농도 <img src="../../assets/12d4fe165c14d2c86ef2e6dcef6b2d564722e7e654e8ba3dd739d6d5a72c4434.gif" alt="C  _{S}"> (kg/m³)를 설정하여야 한다.
+(1)염해를 받을 수 있는 환경에 놓인 콘크리트 구조물의 환경조건은 국내 해안선으로부터의 거리에 따라 계측한 콘크리트 표면의 염소이온 농도 $`C_8`$ (kg/m³)를 설정하여야 한다.
 
 ###### 4.3.2.2 철근부식 임계염소이온 농도 설정
 
-(1)철근부식을 일으키는 임계 염소이온농도 <img src="../../assets/664592b01a56b912213fcf7a6d41d29773d1d93f2df35ad7d919ba76281911dc.gif" alt="C  _{lim _{} {}}">는 부록 식 (3.2-1)을 사용하여 구할 수 있다.
+(1)철근부식을 일으키는 임계 염소이온농도 $`C_{\mathrm{lim}}`$는 부록 식 (3.2-1)을 사용하여 구할 수 있다.
 
 $$
 C_{lim}=0.004C_{bind} \tag{3.2-1}
 $$
 
-여기서, <img src="../../assets/8c60045b85cddf74523c694cb2fb743936ff7f4fd99a252b164381706eacd138.gif" alt="C  _{rm bind it}"> : 단위결합재량(kg/m3)
+여기서, $`C_{\mathrm{bind}}`$ : 단위결합재량(kg/m3)
 
 ###### 4.3.2.3 콘크리트 구조물의 염해 내구성 평가
 
@@ -342,13 +342,13 @@ $$
 \gamma_PC_d\leqq\phi_KC_{lim} \tag{3.2-2}
 $$
 
-여기서, <img src="../../assets/67030378a5db18c814af9ac0b98f6f26386256c803f442f29440f487e4d4a1c1.gif" alt="gamma   _{P}"> : 염해에 대한 환경계수로서 일반적으로 1.11
+여기서, $`\gamma_p`$ : 염해에 대한 환경계수로서 일반적으로 1.11
 
-<img src="../../assets/4550908a1687aa3961b8a7c39a066a84597c1ba1d1dadaf1e8dfc5d32baee05c.gif" alt="phi   _{K}"> : 염해에 대한 내구성 감소계수로서 일반적으로 0.86
+$`\phi_K`$ : 염해에 대한 내구성 감소계수로서 일반적으로 0.86
 
-<img src="../../assets/664592b01a56b912213fcf7a6d41d29773d1d93f2df35ad7d919ba76281911dc.gif" alt="C  _{lim _{} {}}"> : 철근부식이 시작될 때의 임계염소이온 농도
+$`C_{\mathrm{lim}}`$ : 철근부식이 시작될 때의 임계염소이온 농도
 
-<img src="../../assets/59feb3f4f2ddafd82ce199026e0a44cbac0f7c57dba6c7931839e69dabcb03ef.gif" alt="C  _{d}"> : 철근 위치에서 염소이온 농도의 예측값
+$`C_d`$ : 철근 위치에서 염소이온 농도의 예측값
 
 (2)염해에 대한 콘크리트 구조물의 내구성 평가를 위한 염소이온 농도는 콘크리트 중의 염소이온의 확산에 관한 기초방정식인 피크(Fick)의 제2법칙을 유한요소법 또는 유한차분법을 사용하여 구하거나, 부록 식 (3.2-3)을 사용하여 구할 수 있다.
 
@@ -356,23 +356,23 @@ $$
 C_d-C_i=(C_S-C_i)\left(1-erf\left(\frac{x}{2\sqrt{D_d t}}\right)\right) \tag{3.2-3}
 $$
 
-여기서, <img src="../../assets/dd7a81458d10f59474f47c78d12d840b9283e20d7515d14601cf635c1545cd77.gif" alt="C`  _{d}"> : 위치 <img src="../../assets/cfaf8220d65db12d77f087082320f7cdd9ff6c1f094baa90f0a81d7d5637c991.gif" alt="x">(cm), 시간 <img src="../../assets/73ac096fabfa2c3f5f176cc5c82544e81a9cbb21e4f92f08f4fa5ff4d544fce8.gif" alt="t">(년(y), 또는 초(s))에서 염소이온 농도의 설계값 (kg/m3)
+여기서, $`C_d`$ : 위치 $`x`$(cm), 시간 $`f`$(년(y), 또는 초(s))에서 염소이온 농도의 설계값 (kg/m3)
 
-<img src="../../assets/d7a07c3b0c96d5d216ab1def13bbb9fd6e911a63d65d103fcc763f8e3766d213.gif" alt="C  _{i}"> : 초기 염소이온 농도로서 최댓값으로 0.3 kg/m3
+$`C_f`$ : 초기 염소이온 농도로서 최댓값으로 0.3 kg/m3
 
-<img src="../../assets/12d4fe165c14d2c86ef2e6dcef6b2d564722e7e654e8ba3dd739d6d5a72c4434.gif" alt="C  _{S}"> : 표면 염소이온 농도
+$`C_8`$ : 표면 염소이온 농도
 
-<img src="../../assets/ea2b481b64bbb9e29e40fdb3214be21109e65bbc0089a8820039d1505a356361.gif" alt="erf"> : 오차함수,
+$`erf`$ : 오차함수,
 
-<img src="../../assets/0bf2ea5ee687530840aa23e0c347ef4ba5df6c2e0d160359f6f31feb1a18ec86.gif" alt="erf(s)`=` {2} over {pi   ^{1/2}}  int _{0} ^{s} {} e`  ^{- lambda   ^{2}} `d lambda ">
+$`erf(s) = \frac{2}{\pi^{1/2}} \int_0^s e^{-\lambda^2} d\lambda`$
 
-<img src="../../assets/a9bd66ef5472dbd9a335c21b26699390320c014db55ed65d9a23cda6022db29c.gif" alt="D  _{d}"> : 염소이온의 유효확산계수(m2/y, 또는 m2/s)
+$`D_d`$ : 염소이온의 유효확산계수(m2/y, 또는 m2/s)
 
-<img src="../../assets/2c8a2d7bea1ac53695dc1078dec191b5c0e0ce68654f1f5d2ec573db20a88937.gif" alt="D  _{d} `=` gamma   _{c} `D  _{k} `">
+$`D_d = \gamma_c D_x`$
 
-<img src="../../assets/9c834b4ff8b45c026aa9370ea6b783f342ca5826d2bc13f215772abd1fac5807.gif" alt="gamma   _{c}"> : 콘크리트의 재료계수로서 일반적으로 1.0이 사용되며, 구조물의 최상부에는 1.3
+$`\gamma_c`$ : 콘크리트의 재료계수로서 일반적으로 1.0이 사용되며, 구조물의 최상부에는 1.3
 
-<img src="../../assets/9715604a6e2ee8983ed52435f8811b7f06b4bb4ab740b563ae5654f86f3a5d8b.gif" alt="D  _{k}"> : 콘크리트 염소이온 확산계수의 특성값(m2/y, 또는 m2/s)
+$`D_x`$ : 콘크리트 염소이온 확산계수의 특성값(m2/y, 또는 m2/s)
 
 (다만, 1.0×10-12m2/s = 0.31536×10-4m2/y)
 
@@ -400,7 +400,7 @@ $$
 
 <img src="../../assets/c451e0c31ae8cadf9365e29df860e5fada780f2437cfb9140e13703aff325938.gif" alt="y  _{rm lim _{} {} it} `=`c`-c  _{k}">
 
-<img src="../../assets/da13ffb4ee8c50eb7bc61f90afb3ff6eed692bdc16623e8100160f7c222950dd.gif" alt="c"> : 설계피복두께(mm)
+$`c`$ : 설계피복두께(mm)
 
 <img src="../../assets/9fe90325f1a18a144f6d16d46181e1c68b8490405ccdd6ebcf972ff7d77342ad.gif" alt="c_k"> : 한계 탄산화 깊이 여유값으로서, 자연환경에서는 10 mm, 심한 염해환경에서는 25 mm
 
@@ -424,7 +424,7 @@ $$
 
 <img src="../../assets/d76bbbfc76a1ae3a4b6bbdf74125b8bf56d3dce9587c5bb7501c3b0d784fb269.gif" alt=" gamma _{ c }   "> : 콘크리트의 재료계수로서 일반적으로 1.0이고, 구조물의 상면 부위에서는 1.3으로 하나, 구조물의 콘크리트와 표준양생공시체 간에 품질의 차이가 생기지 않는 경우에는 1.0
 
-<img src="../../assets/100fe93e38139cff97de08145af32859c79f99e4b51457ec22ce02f8c24c548f.gif" alt="t"> : 재령(<img src="../../assets/a4954f862e3c16d4946b16c01bf01925973a2acac2a76eac189233c03c215be9.gif" alt="rm y">)
+$`t`$ : 재령(<img src="../../assets/a4954f862e3c16d4946b16c01bf01925973a2acac2a76eac189233c03c215be9.gif" alt="rm y">)
 
 ##### 4.3.4 동해에 관한 내구성 평가
 
@@ -496,7 +496,7 @@ $$
 
 <img src="../../assets/1e06ebf5053e2cd4bb6c1e1dc3d5a3c174b543474e5ae24df26027d74be88885.gif" alt="Z_{rm lim}`=`c`-c_k  ">
 
-<img src="../../assets/da13ffb4ee8c50eb7bc61f90afb3ff6eed692bdc16623e8100160f7c222950dd.gif" alt="c "> : 설계피복두께(mm)
+$`c`$ : 설계피복두께(mm)
 
 <img src="../../assets/9fe90325f1a18a144f6d16d46181e1c68b8490405ccdd6ebcf972ff7d77342ad.gif" alt="c_k"> : 한계 화학적 침식 깊이 여유값으로서, 일반적으로 철근의 직경을 사용함
 
@@ -556,9 +556,9 @@ $$
 
 여기서, $`\gamma_p`$ : 염해에 대한 환경계수로서 일반적으로 1.11
 
-<img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi_k"> : 염해에 대한 내구성감소계수로서 일반적으로 0.86
+$`\phi_k`$ : 염해에 대한 내구성감소계수로서 일반적으로 0.86
 
-<img src="../../assets/9715604a6e2ee8983ed52435f8811b7f06b4bb4ab740b563ae5654f86f3a5d8b.gif" alt="D_k"> : 콘크리트의 염소이온 확산계수의 특성값(m²/y, 또는 m²/s)
+$`D_x`$ : 콘크리트의 염소이온 확산계수의 특성값(m²/y, 또는 m²/s)
 
 <img src="../../assets/3616c6bd9c2f6fc1df35b23e054b722bf19d88011a7e2efe2f8db31e474027ed.gif" alt="D_p"> : 콘크리트의 염소이온 확산계수의 예측값(m²/y, 또는 m²/s)
 
@@ -644,7 +644,7 @@ $$
 
 여기서, $`\gamma_p`$ : 동해에 대한 환경계수로서 일반적으로 1.0
 
-<img src="../../assets/61c99ea03dbfc4899ee6a013285f99a4d73297cb15079f075743ab1b620bf763.gif" alt="phi _k"> : 동해에 대한 내구성 감소계수로서 일반적으로 0.8~1.0을 사용하고, KS F 2456(A법)에 따라서 콘크리트의 상대동탄성계수를 구하는 경우에는 일반적으로 1.0
+$`\phi_k`$ : 동해에 대한 내구성 감소계수로서 일반적으로 0.8~1.0을 사용하고, KS F 2456(A법)에 따라서 콘크리트의 상대동탄성계수를 구하는 경우에는 일반적으로 1.0
 
 <img src="../../assets/5dcd39ef341b9b481b50f6a883af323ee7894183e65118d99b115878dd7549af.gif" alt="F_d"> : 상대동탄성계수의 예측값의 역수
 
