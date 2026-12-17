@@ -726,7 +726,7 @@ $`i`$      = 신축거더 길이(mm)
 
 <img src="../../assets/b3baebb69e6e3c9b47add72a82aeca9bd4aaf314c9381b3a2980a2495ad01d48.gif" alt="P  _{i}">     = 프리스트레싱 직후의 PS 강재에 작용하는 인장력(N)
 
-<img src="../../assets/068ce36c72151f94652846b4245dc63eaaf001a9900159d7e4501cfe84304d93.gif" alt="A  _{c}">    = 콘크리트 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+<img src="../../assets/068ce36c72151f94652846b4245dc63eaaf001a9900159d7e4501cfe84304d93.gif" alt="A  _{c}">    = 콘크리트 단면적($`\mathrm{mm}^2`$)
 
 <img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="E  _{c}">     = 콘크리트 탄성계수(MPa)
 
@@ -818,7 +818,7 @@ $$
 K_h=G\frac{A}{T_r} \tag{4.2-6}
 $$
 
-여기서, <img src="../../assets/8f8181c08b5d843031554ce44d12afef358b42b49875476d36d5b84315160e3f.gif" alt="A">      = 탄성받침의 단면적(<img src="../../assets/67ed32ce2c516c8de07d7d3cdec12cc59c256c1d0fb14666c28809f8f37c9a76.gif" alt="rm mm^2">)
+여기서, <img src="../../assets/8f8181c08b5d843031554ce44d12afef358b42b49875476d36d5b84315160e3f.gif" alt="A">      = 탄성받침의 단면적($`\mathrm{mm}^2`$)
 
 <img src="../../assets/fdfad21a8c5b3952059434585abe936249bc9af4911fcc0e8a797f4cbe9b5456.gif" alt="E  _{c}">      = 탄성받침의 압축탄성계수(MPa)
 
@@ -1588,7 +1588,7 @@ $`\rho_s`$    = 전단력에 의한 볼트 1개의 작용력(kN)
 
 <img src="../../assets/5394978b217c8f56a81687127e2c9666a1162783ee200b76c522f8ea7ef1758b.gif" alt="p"> = 볼트의 응력방향의 간격(mm)
 
-<img src="../../assets/f62bd72400e79673be0740545d4bc18bb0a417922ce06cea93e30f4efee339f8.gif" alt="g"> = 볼트의 응력에 직각방향의 간격(mm)
+$`g`$ = 볼트의 응력에 직각방향의 간격(mm)
 
 (7) 볼트구멍 중심으로부터 연단까지의 최소거리는 표 4.2-23에 표시한 값으로 한다.
 

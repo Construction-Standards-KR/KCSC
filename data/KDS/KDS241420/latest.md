@@ -2036,7 +2036,7 @@ $$
 A_b = \max \begin{cases} \max(A_{bj}) \\ 0\cdot 15 \frac{\max(F_{j0})}{f_{s,\mathrm{lim}}} \end{cases} \tag{4.5-46}
 $$
 
-바. <img src="../../assets/1becac3966a62f7af11c3bc24be6b6a36d239ccc2ff7e9a6f0ad02c1dbc5f41d.gif" alt="KCSC image">는 정착단면(<img src="../../assets/d69cb3a8a2afc39bb1a5cefd76d3c906a6eee427b52116d1831c40296d9b007e.gif" alt="KCSC image">)으로부터 <img src="../../assets/fa4f87e56cd4bdd813a830b0d0ff5f7e224405a6b1fe64ba3c6e0b6a5792e58b.gif" alt="KCSC image"> 떨어진 곳까지 배치해야 한다.
+바. <img src="../../assets/1becac3966a62f7af11c3bc24be6b6a36d239ccc2ff7e9a6f0ad02c1dbc5f41d.gif" alt="KCSC image">는 정착단면($`S_a`$)으로부터 <img src="../../assets/fa4f87e56cd4bdd813a830b0d0ff5f7e224405a6b1fe64ba3c6e0b6a5792e58b.gif" alt="KCSC image"> 떨어진 곳까지 배치해야 한다.
 
 <img src="../../assets/7e64069fde1f74741d36fc52361bd7fa53620f466e0493538902d655ab58b983.gif" alt="묶음 개체입니다.">
 
@@ -2102,7 +2102,7 @@ $$
 
 ③ 철근
 
-가. 정착단면(<img src="../../assets/d69cb3a8a2afc39bb1a5cefd76d3c906a6eee427b52116d1831c40296d9b007e.gif" alt="KCSC image">)와 일반단면(<img src="../../assets/20a91861e88028e7767b19d177a2a7f4400c92c9ab15c1093b321c9f64c746d7.gif" alt="KCSC image">) 사이에 배치해야 하는 철근량은 식 (4.5-52) 같이 결정할 수 있다.
+가. 정착단면($`S_a`$)와 일반단면(<img src="../../assets/20a91861e88028e7767b19d177a2a7f4400c92c9ab15c1093b321c9f64c746d7.gif" alt="KCSC image">) 사이에 배치해야 하는 철근량은 식 (4.5-52) 같이 결정할 수 있다.
 
 $$
 A_t = \frac{|V_{xe}| - N_{te}}{f_{s,\mathrm{lim}}} \tag{4.5-52}

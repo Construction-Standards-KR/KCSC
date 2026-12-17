@@ -154,7 +154,7 @@ $$
 
 여기서,  <img src="../../assets/fb849f2af62cd15f0d2d7266ba73e92edc124e6571ab36ae0364b55157e9d8e8.gif" alt="S  _{v}"> : 스펙트럼속도 (m/s)
 
-<img src="../../assets/d69cb3a8a2afc39bb1a5cefd76d3c906a6eee427b52116d1831c40296d9b007e.gif" alt="S  _{a}"> : 스펙트럼가속도 (m/s2)
+$`S_a`$ : 스펙트럼가속도 (m/s2)
 
 <img src="../../assets/513cfe5859dc632327ddaccdf70586527b6ec71c3361b86e58840d74b486575e.gif" alt="T``"> : 고유주기 (s)
 
@@ -284,7 +284,7 @@ $$
 
 <img src="../../assets/a31cece50a4c65f0449488ddcd6a444edc75f7f68e0c84821ca1592b7192382d.gif" alt="G _{D}"> : 지반의 동적전단탄성계수 (kN/m2)  (성능수준별 지반변형률 크기에 대하여 보정한 값)
 
-<img src="../../assets/f62bd72400e79673be0740545d4bc18bb0a417922ce06cea93e30f4efee339f8.gif" alt="g"> : 중력가속도 (m/s2)
+$`g`$ : 중력가속도 (m/s2)
 
 <img src="../../assets/81ca4be3c2c3146323f8c1755b4ebdb709593abb9c746a5c82ac24bcfe844585.gif" alt="a_{i}">  : 해당깊이에 대해 보정한 수평방향가속도 (m/s2)  (기반면에서 <img src="../../assets/ba84038bb0bf505965ddf89e6bf3ff6c6f4e2ec2a29c9205569a6f1ed5b7db8b.gif" alt="S">, 지표면에서 <img src="../../assets/6b9bca3571634949918a6219eed1eddf35f72f5561969648b1e91923277530a3.gif" alt="F _{a}  CDOT S">를 적용하여 깊이에 따라 직선보간한 값)
 
