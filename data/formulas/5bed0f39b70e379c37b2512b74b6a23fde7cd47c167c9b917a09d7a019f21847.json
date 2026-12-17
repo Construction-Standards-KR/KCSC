@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_{PG} = 1 - 0.0005 \\left( \\frac{A_w}{A_f} \\right) \\left( \\frac{h}{t} - \\frac{2,000}{\\sqrt{F_b}} \\right) \\le 1.0"
+}

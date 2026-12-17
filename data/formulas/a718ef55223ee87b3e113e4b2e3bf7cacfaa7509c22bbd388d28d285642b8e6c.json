@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "R_e = \\frac{12 + \\left( \\frac{A_w}{A_f} \\right) (3\\alpha - \\alpha^3)}{12 + 2 \\left( \\frac{A_w}{A_f} \\right)} \\le 1.0"
+}
