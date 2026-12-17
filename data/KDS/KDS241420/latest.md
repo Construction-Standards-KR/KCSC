@@ -284,11 +284,11 @@ $`v`$       ＝ 콘크리트의 포아송비
 
 (1) 설계기준 압축강도
 
-① 콘크리트의 설계기준 압축강도 <img src="../../assets/38c60595b85dce853e1d7e0d05f09b587d129f7f8666140ad000349e52fc244c.gif" alt="KCSC image">는 표 3.2-1에 규정된 값 이상이라야 한다.
+① 콘크리트의 설계기준 압축강도 $`f_{\ddot{a}}`$는 표 3.2-1에 규정된 값 이상이라야 한다.
 
 <table><caption>표 3.2-1 콘크리트의 최저 설계기준압축강도</caption><tbody><tr> <td colspan="2"> 부재의 종류 </td> <td> 최저 설계기준압축강도(MPa) </td></tr><tr> <td colspan="2"> 무근 콘크리트 부재 </td> <td> 18 </td></tr><tr> <td colspan="2"> 철근 콘크리트 부재 </td> <td> 21 </td></tr><tr> <td rowspan="2"> 프리스트레스트 콘크리트 부재 </td> <td> 프리텐션  방식 </td> <td> 35 </td></tr><tr> <td> 포스트텐션 방식 </td> <td> 30 </td></tr><tr> <td colspan="3"> 주) PSM(Precast Span Method)공법 및 FCM(Free Cantilevered Method)공법의 경우 콘크리트 최저 설계기준압축강도 40 MPa로 해야 한다. </td></tr></tbody></table>
 
-② 콘크리트 타설 후$`j`$일의 압축강도는 <img src="../../assets/87c6b993a604954681256005d4a266d9175047afbd79b59d01d3b7369885df44.gif" alt="KCSC image">로 표시한다.
+② 콘크리트 타설 후$`j`$일의 압축강도는 $`f_{cj}`$로 표시한다.
 
 (2) 콘크리트의 탄성계수
 
@@ -302,7 +302,7 @@ $$
 G_c = \frac{E_c}{2(1 + \nu)} \tag{3.2-1}
 $$
 
-여기서, <img src="../../assets/9818d68d7fcc3e92368c68b77f64151f0b1d28d224f148a9373bc615116ce77d.gif" alt="KCSC image">：콘크리트의 전단탄성계수(MPa)
+여기서, $`G_c`$：콘크리트의 전단탄성계수(MPa)
 
 $`E_c`$：콘크리트의 탄성계수(MPa)
 
@@ -310,7 +310,7 @@ $`v`$：포아송비
 
 (5) 온도팽창계수
 
-① 보통 콘크리트의 온도팽창계수는 일반적으로 <img src="../../assets/c7a682a1f3d1c8f26bd44ab61e9ff9be4328a62072d593a5b39fbd971a807af5.gif" alt="KCSC image">로 가정한다.
+① 보통 콘크리트의 온도팽창계수는 일반적으로 $`10.0 \times 10^{-6}/^{\circ}\mathrm{C}`$로 가정한다.
 
 ② 경량 콘크리트의 온도팽창계수는 콘크리트에 배합된 경량골재의 온도팽창계수를 고려하여 정해야 한다.
 
@@ -324,11 +324,11 @@ $`v`$：포아송비
 
 ① 프리스트레싱 긴장재를 제외하고는 철근의 설계기준항복강도 $`f_{\bar{u}}`$는 600 MPa를 초과하지 않아야 한다.  다만, 전단철근의 항복강도$`f_{\bar{u}}`$는 500 MPa 보다 더 큰 값으로 설계할 수 없다.
 
-② 철근의 탄성계수는 <img src="../../assets/110ecf0c983c9de767f185d509e86f3366e18c7022c1f744abdcd9f0ecc2c149.gif" alt="KCSC image"><img src="../../assets/0301fb31cf086e92aa31a34a6ebabcfc74f9bdf123bd05080aa3e28eb705fd80.gif" alt="KCSC image"> (MPa) 값으로 한다.
+② 철근의 탄성계수는 $`E_s`$$`= 200,000`$ (MPa) 값으로 한다.
 
-③ 형강의 탄성계수는 <img src="../../assets/31998330336dce305f983294ec5fd1aba3d40d108cd406c9bf88f3abbd8ef1d6.gif" alt="KCSC image"><img src="../../assets/680180f696586d2013f8bb4501bb7b4bd80953c16ad7863ea06db24686f19590.gif" alt="KCSC image"> (MPa) 값으로 한다.
+③ 형강의 탄성계수는 $`E_{ss}`$$`= 205,000`$ (MPa) 값으로 한다.
 
-(2) 강재의 온도팽창계수는 <img src="../../assets/c7a682a1f3d1c8f26bd44ab61e9ff9be4328a62072d593a5b39fbd971a807af5.gif" alt="KCSC image">로 한다.
+(2) 강재의 온도팽창계수는 $`10.0 \times 10^{-6}/^{\circ}\mathrm{C}`$로 한다.
 
 (3) 프리스트레싱용 강재
 
