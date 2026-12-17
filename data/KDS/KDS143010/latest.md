@@ -1036,13 +1036,13 @@ $`t_f`$: 플랜지의 두께 (mm)
 
 (1) 집중 압축하중을 받는 부재가 보강재 또는 가새에 의해 플랜지의 횡방향 이동이 구속되어 있지 않고 압축력이 다음의 제한값 $`R`$을 초과할 때, 복부판에 지압형 보강재를 설치한다.
 
-① 하중을 받는 플랜지가 회전에 대해 구속되어 있고 <img src="../../assets/9c6baf11412f1b51015c5f19769ddf5f81e7eec49b197e98208d770678df67d9.gif" alt="KCSC image">가 2.3미만일 때
+① 하중을 받는 플랜지가 회전에 대해 구속되어 있고 $`(d_c/t_w)/(l/b_f)`$가 2.3미만일 때
 
 $$
 R = \frac{48,000t_w^3}{h}\left[1+0.4\left(\frac{d_c/t_w}{l/b_f}\right)^3\right] \tag{4.5-52}
 $$
 
-② 하중을 받는 플랜지가 회전에 대해 구속되어 있지 않고 <img src="../../assets/9c6baf11412f1b51015c5f19769ddf5f81e7eec49b197e98208d770678df67d9.gif" alt="KCSC image">가 1.7미만일 때
+② 하중을 받는 플랜지가 회전에 대해 구속되어 있지 않고 $`(d_c/t_w)/(l/b_f)`$가 1.7미만일 때
 
 $$
 R = \frac{48,000t_w^3}{h}\left[0.4\left(\frac{d_c/t_w}{l/b_f}\right)^3\right] \tag{4.5-53}
@@ -1052,9 +1052,9 @@ $$
 
 $`b_i`$ : 플랜지의 폭 (mm)
 
-<img src="../../assets/715d4a8c333891cef2f141b6640bb7181dd3a206a5aded954481fea57e13b51a.gif" alt="KCSC image"> : 필렛 부분을 공제한 복부판의 순 높이(mm)
+$`d_c = d - 2k`$ : 필렛 부분을 공제한 복부판의 순 높이(mm)
 
-(2) 다만, <img src="../../assets/9c6baf11412f1b51015c5f19769ddf5f81e7eec49b197e98208d770678df67d9.gif" alt="KCSC image">의 값이 2.3 또는 1.7을 초과하거나 복부판가 등분포하중을 받는 경우 식 (4.5-52) 또는 식 (4.5-53)의 검토는 필요하지 않다.
+(2) 다만, $`(d_c/t_w)/(l/b_f)`$의 값이 2.3 또는 1.7을 초과하거나 복부판가 등분포하중을 받는 경우 식 (4.5-52) 또는 식 (4.5-53)의 검토는 필요하지 않다.
 
 ##### 4.5.7.5 복부판의 압축좌굴강도
 
@@ -1066,7 +1066,7 @@ $$
 
 여기서, $`P_{bf}`$ : 접합부에서의 보 플랜지의 내력(N)
 
-<img src="../../assets/1ccdc4f027374261b6dd5b31430b2e59935c021d50d32292e2ba1ad57bc7e0a6.gif" alt="KCSC image"> : 기둥 복부판의 두께 (mm)
+$`t_{wc}`$ : 기둥 복부판의 두께 (mm)
 
 $`F_{yc}`$ : 기둥의 항복강도 (MPa)
 
@@ -1080,13 +1080,13 @@ $$
 f_s = \frac{1}{A_p}\left[\frac{(M_{b1}+M_{b2})}{(d_b-t_f)}-V_c\right] \tag{4.5-55}
 $$
 
-여기서, <img src="../../assets/92b614d8c0da4c84589769fb574e7838dc49e0530795089bd65034e01e4dd753.gif" alt="KCSC image">
+여기서, $`A_p = d_c t_{wc}`$
 
 $`d_c`$ : 기둥단면의 높이  (mm)
 
-<img src="../../assets/221b17e92304b5071613399cfd60d2eebd77ee3671bc4f77681c75f64f782ecb.gif" alt="KCSC image"> : 기둥 단면의 복부판 두께 (mm)
+$`t_{wc}`$ : 기둥 단면의 복부판 두께 (mm)
 
-<img src="../../assets/c1a10a823d4aac3727d9ca99cd2626ff1edd3220e637b94bcc4ccc8b3465134f.gif" alt="KCSC image">  : 양단보의 휨모멘트 (N·mm)
+$`M_{b1}, M_{bc}`$  : 양단보의 휨모멘트 (N·mm)
 
 $`d_b`$ : 보의 높이 (mm)
 
@@ -1098,7 +1098,7 @@ $`V_c`$ : 기둥의 전단력 (N)
 
 (1) 보 또는 기둥의 중간부에 집중력이 작용하는 점 또는 보 단부에서는 필요시 4.5.7.1~4.5.7.5에 따라 복부판의 양측에 한 쌍의 보강재를 배치한다.
 
-(2) 4.5.7.1, 4.5.7.2 또는 식 (4.5-56)에 따라 보강재가 필요한 경우, 다음의 경우를 제외하고 보강재의 길이를 복부판 높이의 절반보다 길게 할 필요가 없다. 4.5.7.3과 4.5.7.5에 따라 보강재를 산정하는 경우, 복부판 높이 전체에 한 쌍의 보강재를 배치하고, 부재 중간(복부판 유효폭 25 $`t_w`$) 및 단부(복부판 유효폭 12 $`t_w`$)의 보강재는 ＋자형 단면으로서 유효좌굴길이 <img src="../../assets/463d40513c2c7d4523e2675948ebde4910d788fa036e20dca3edcae208818e55.gif" alt="KCSC image">의 압축부재로 4.4.3에 따라 설계한다.
+(2) 4.5.7.1, 4.5.7.2 또는 식 (4.5-56)에 따라 보강재가 필요한 경우, 다음의 경우를 제외하고 보강재의 길이를 복부판 높이의 절반보다 길게 할 필요가 없다. 4.5.7.3과 4.5.7.5에 따라 보강재를 산정하는 경우, 복부판 높이 전체에 한 쌍의 보강재를 배치하고, 부재 중간(복부판 유효폭 25 $`t_w`$) 및 단부(복부판 유효폭 12 $`t_w`$)의 보강재는 ＋자형 단면으로서 유효좌굴길이 $`0.75 h`$의 압축부재로 4.4.3에 따라 설계한다.
 
 (3) 플랜지에 수직으로 작용하는 힘이 인장력인 경우, 보강재는 집중력을 받는 플랜지에 용접한다. 플랜지에 수직으로 작용하는 힘이 압축력의 경우, 보강재는 집중력을 받는 플랜지에 밀착시키거나 용접한다.
 
@@ -1140,7 +1140,7 @@ $$
 \frac{f_c}{0.60 F_y} + \frac{f_{bx}}{F_{bx}} + \frac{f_{by}}{F_{by}} \le 1.0 \tag{4.6-2}
 $$
 
-(2) 다만, <img src="../../assets/32e3461e2492e98c8fd40cfc3ebbb48e0538dbfa8ef4f844510d2b56eebadff8.gif" alt="KCSC image"> 일 경우 식 (4.6-1)과 식 (4.6-2) 대신에 식 (4.6-3)을 적용할 수 있다.
+(2) 다만, $`f_d/F_c \leqq 0.15`$ 일 경우 식 (4.6-1)과 식 (4.6-2) 대신에 식 (4.6-3)을 적용할 수 있다.
 
 $$
 \frac{f_c}{F_c} + \frac{f_{bx}}{F_{bx}} + \frac{f_{by}}{F_{by}} \le 1.0 \tag{4.6-3}
@@ -1150,11 +1150,11 @@ $$
 
 $`F_c`$ : 휨모멘트만이 존재할 때의 허용휨응력 (MPa)
 
-<img src="../../assets/25c8f235d788737947b6288dbc1035ac2766ca0628a93425a9d46180b820e6e9.gif" alt="KCSC image"> = <img src="../../assets/1f6c373fb85991eb11b66d686cc2f2cb84c3b013bc354dca9bd5251ee92f8a15.gif" alt="KCSC image"> : 안전율을 포함한 오일러 좌굴응력 (MPa)
+$`F_e'`$ = $`\frac{12\pi^2 E_s}{23(KL_b/r_b)^2}`$ : 안전율을 포함한 오일러 좌굴응력 (MPa)
 
 $`L_r`$ : 휨부재의 비지지길이 (mm)
 
-<img src="../../assets/613f3dfc4c093c994dafc53df4e919199baf20dca4fd6c477d790c9545b44cc7.gif" alt="KCSC image"> : $`L_r`$에 대응하는 단면2차반경 (mm)
+$`r_b`$ : $`L_r`$에 대응하는 단면2차반경 (mm)
 
 $`K'`$ : 좌굴길이계수
 
@@ -1162,7 +1162,7 @@ $`f_c`$ : 축압축응력 (MPa)
 
 $`f_0`$ : 휨압축응력 (MPa)
 
-$`C_m`$ :  1) 휨면 내에서 절점의 이동이 구속되고, 그 지지점 사이에 수평하중을 받지 않는 골조 내에서 구속된 압축부재의 경우 : <img src="../../assets/f348ae53c4523c9407484fcb0d84f2e7c1c005619cbfae0eae3de9698f7a05c7.gif" alt="KCSC image">
+$`C_m`$ :  1) 휨면 내에서 절점의 이동이 구속되고, 그 지지점 사이에 수평하중을 받지 않는 골조 내에서 구속된 압축부재의 경우 : $`C_m = 0.6 - 0.4 (M_1/M_2)`$
 
 여기서, $`M_1/M_2`$는 휨면 내에서 구속되지 않은 부재 양단부 모멘트 중 큰 단부모멘트에 대한 작은 단부모멘트의 비율이다. 그리고$`M_1/M_2`$의 부호는 부재가 단곡률 휨인 경우 부(-), 복곡률 휨인 경우 정(+)이다.
 
@@ -1220,7 +1220,7 @@ $`f_0`$ : 휨인장응력 (MPa)
 
 ① 합성기둥 단면에서의 강재 단면적은 총단면적의 1% 이상으로 한다.
 
-② 콘크리트의 설계기준강도<img src="../../assets/4faf709b2cde1883bad93c743cf99a580406b80098b3bfd9243ad5b2d2603fb7.gif" alt="KCSC image">는 21 MPa 이상으로 한다.
+② 콘크리트의 설계기준강도$`f_{ck}`$는 21 MPa 이상으로 한다.
 
 ③ 강재와 철근의 설계기준 항복강도는 650 MPa 이하로 한다. 다만, 교량의 합성기둥인 경우,  공칭압축강도 계산을 위한 강재의 길이방향 철근의 항복강도는 420 MPa 를 넘지 않도록 한다.
 
@@ -1236,7 +1236,7 @@ $$
 \frac{A_h}{hs} \ge 0.001 \tag{4.7-1}
 $$
 
-여기서, <img src="../../assets/3b5fcdddcb371e937c1fe3e8bdee9a7452d378291f98896327ec33540d609750.gif" alt="KCSC image"> : 띠철근 총단면적 (mm2)
+여기서, $`A_h`$ : 띠철근 총단면적 (mm2)
 
 $`\hbar`$ : 장변방향의 기둥 폭 (mm)
 
@@ -1248,7 +1248,7 @@ $`s`$ : 띠철근 간격 (mm)
 
 (3) 충전형 합성기둥의 구조 제한
 
-① 각형강관의 판폭두께비<img src="../../assets/b94219c2a043a6d76b833345f1b6fa1965bd453d48791b701219f45ea27677ba.gif" alt="KCSC image">는 <img src="../../assets/c452626ea1f42f56297f5d3a8f0475d6d58f3bcc464003a7ec8ba31c3931cb4a.gif" alt="KCSC image">이하이며, 원형강관의 지름두께비 <img src="../../assets/515972bd8bb2fc09e87c5a6dd0a489c7152a41c5e550487448dd0dd0e52a99f6.gif" alt="KCSC image">는 <img src="../../assets/0c7a1263aa81a1f36dc63d0b0f373ff5f02d028397db5dbd81cc09ceb3b5932a.gif" alt="KCSC image">이하이어야 한다.
+① 각형강관의 판폭두께비$`b/t`$는 $`\sqrt{3E_s/F_y}`$이하이며, 원형강관의 지름두께비 $`D/t`$는 $`\sqrt{8E_s/F_y}`$이하이어야 한다.
 
 ② 주근이 포함될 경우, 주근비는 4% 미만이어야 한다.
 
@@ -1256,7 +1256,7 @@ $`s`$ : 띠철근 간격 (mm)
 
 합성기둥 부재의 허용응력 산정에서 사용되는 단면적, 항복강도, 단면2차반경, 탄성계수는 다음과 같다.
 
-(1) 합성단면적 <img src="../../assets/0956b4c1339eabc05525ebc13b976b20a2dcbc830d3934f047d715f5b61b541e.gif" alt="KCSC image">
+(1) 합성단면적 $`A_m`$
 
 합성단면적은 강재만의 단면적$`A_s`$를 사용한다.
 
@@ -1284,17 +1284,17 @@ $$
 F_{ym} = F_y + F_{yr} \frac{A_r}{A_s} + \left(1 + 1.8 \frac{t}{D} \frac{F_y}{f_{ck}}\right) 0.6 f_{ck} \frac{A_c}{A_s} \tag{4.7-5}
 $$
 
-여기서, <img src="../../assets/14093161428f76e810cd375ff25ce6ec41e533d4c174d6e8b1ee68745a5cc34e.gif" alt="KCSC image"> :   주근 항복강도 (MPa)
+여기서, $`F_{yr}`$ :   주근 항복강도 (MPa)
 
-<img src="../../assets/de15663eeac905a891a15a50a35413b1457770f37c90839ee0a7e27af61f0368.gif" alt="KCSC image"> : 주근 단면적 (mm2)
+$`A_s`$ : 주근 단면적 (mm2)
 
-<img src="../../assets/13be32d9c00565ac3bffe8a3f32cb8d2e412eafd662fe756c9e118cba06d304d.gif" alt="KCSC image"> : 콘크리트 단면적 (mm2)
+$`A_c`$ : 콘크리트 단면적 (mm2)
 
-<img src="../../assets/50eeaf53960bb8032f80d1046549baf3401eadf7ccba1a4b0569c56ea6a5df19.gif" alt="KCSC image"> : 원형강관 두께 (mm)
+$`t`$ : 원형강관 두께 (mm)
 
-<img src="../../assets/ecb559023773171722836d937143fc20858a569bf2dc9c2025384686b1eb8fd6.gif" alt="KCSC image"> : 원형강관 외경 (mm)
+$`D`$ : 원형강관 외경 (mm)
 
-(3) 합성단면의 단면2차회전반경 <img src="../../assets/1247da7d74f00912e7ecebc7d3db8177a4cc6a6fe5cea40aa606e917b7253381.gif" alt="KCSC image">
+(3) 합성단면의 단면2차회전반경 $`r_m`$
 
 $$
 r_m = r_s \tag{4.7-6}
@@ -1318,9 +1318,9 @@ $$
 E_m = E_s + 0.4 E_c \frac{A_c}{A_s} \tag{4.7-8}
 $$
 
-여기서,  <img src="../../assets/cc4e018910e05a151161113641e2ee76746016cf990ed9c739280236142e934d.gif" alt="KCSC image">는 KDS 14 20 10(4.3)에 따른다.
+여기서,  $`E_c`$는 KDS 14 20 10(4.3)에 따른다.
 
-(5) 합성단면계수 <img src="../../assets/05aa6fcf19812238cbf25025827c0e80cb83ad4d9d695d6afaa0345ae4f920c0.gif" alt="KCSC image">
+(5) 합성단면계수 $`S_m`$
 
 ① 매입형 합성기둥
 
@@ -1334,21 +1334,21 @@ $$
 S_m = S_s + \frac{A_r}{3} (h_2 - 2 c_r) \frac{F_{yr}}{F_y} \tag{4.7-10}
 $$
 
-여기서, <img src="../../assets/bd1b41d21fbff3d932fa243c29530192152fcf26c9c906b3948589215d897d90.gif" alt="KCSC image">: 강재의 단면계수 (mm3)
+여기서, $`S_s`$: 강재의 단면계수 (mm3)
 
-<img src="../../assets/680ebea6bf6d39fd561e3a280419e6e676ebdf12421cde15d1181ba47c8cc395.gif" alt="KCSC image">: 강재의 복부판 단면적 (mm2)
+$`A_v`$: 강재의 복부판 단면적 (mm2)
 
-<img src="../../assets/fbe6f71e377613364075bbe8902712543033c111c47410d59615bfd97a6e04e9.gif" alt="KCSC image"> : 휨면에 대한 기둥 전체 단면의 폭 (mm)
+$`h_1`$ : 휨면에 대한 기둥 전체 단면의 폭 (mm)
 
-<img src="../../assets/9f694778967ecd24eda14be5ff84a3ca0b8909e0028037db78e0fd23ee7b11b5.gif" alt="KCSC image"> : 휨면에 대한 기둥 전체 단면의 높이 (mm)
+$`h_2`$ : 휨면에 대한 기둥 전체 단면의 높이 (mm)
 
-<img src="../../assets/421f03fc8dcfbf1da28b6f38b9c9efd647ece25b1dcc2dff4b05c815ea66ce10.gif" alt="KCSC image"> : 압축측 주근 중심으로부터 측정한 압축측 콘크리트 면까지의 거리와 인장측 주근 중심으로부터 측정한 인장측 콘크리트 면까지의 거리의 평균값 (mm)
+$`c_s`$ : 압축측 주근 중심으로부터 측정한 압축측 콘크리트 면까지의 거리와 인장측 주근 중심으로부터 측정한 인장측 콘크리트 면까지의 거리의 평균값 (mm)
 
 ##### 4.7.2.4 합성기둥의 허용응력
 
 (1) 허용압축응력
 
-합성기둥의 허용압축응력 <img src="../../assets/1c1596efd597218d98e9d48842cf9cbc4af5745f1dce2e513ef60f05295eed10.gif" alt="KCSC image"> 산정은 4.4의 강재 허용압축응력 산정방법과 동일하며, 다만 합성부재의 단면성능 <img src="../../assets/7c468fa45d241bd5c6351dd83f81ccc7f138d8d106a277abb30834dcbea45339.gif" alt="KCSC image">,$`r_m`$,<img src="../../assets/74dcbbd4f5a8f109129c3219a20a3272ed92105a42846831f05d00ceabc7793e.gif" alt="KCSC image">,<img src="../../assets/80581ef98e7e08e0cd7a919ae91e8832e834b7f49e82da90fcad5eeb4fb721a1.gif" alt="KCSC image">을 4.4의 압축부재 식의 <img src="../../assets/b2dcf4c16c42bd946ddc9e3280d09f68723373ea8d0caaae1c49c36b5ee30d37.gif" alt="KCSC image">,<img src="../../assets/a498db61dc2c0661202f728478773a5917aa521a4b37d8981f42b3097cd7f080.gif" alt="KCSC image">,<img src="../../assets/a4cf749ab031aea728924f782b538775e6ee04712260053d1ae2bfc6b668825c.gif" alt="KCSC image">,<img src="../../assets/996000d190839138e44f8f5e80b9e4d674260995b157fa4e90f100c52e5aabaf.gif" alt="KCSC image"> 대신에 각각 적용하여 산정한다.
+합성기둥의 허용압축응력 $`F_c`$ 산정은 4.4의 강재 허용압축응력 산정방법과 동일하며, 다만 합성부재의 단면성능 $`A_m`$,$`r_m`$,$`F_{ym}`$,$`E_m`$을 4.4의 압축부재 식의 <img src="../../assets/b2dcf4c16c42bd946ddc9e3280d09f68723373ea8d0caaae1c49c36b5ee30d37.gif" alt="KCSC image">,<img src="../../assets/a498db61dc2c0661202f728478773a5917aa521a4b37d8981f42b3097cd7f080.gif" alt="KCSC image">,<img src="../../assets/a4cf749ab031aea728924f782b538775e6ee04712260053d1ae2bfc6b668825c.gif" alt="KCSC image">,<img src="../../assets/996000d190839138e44f8f5e80b9e4d674260995b157fa4e90f100c52e5aabaf.gif" alt="KCSC image"> 대신에 각각 적용하여 산정한다.
 
 (2) 허용휨응력
 
@@ -1446,7 +1446,7 @@ $$
 
 (1) 데크플레이트와 결합된 노출형 합성보
 
-① 동바리를 사용하지 않을 경우, 콘크리트가 설계기준강도<img src="../../assets/4faf709b2cde1883bad93c743cf99a580406b80098b3bfd9243ad5b2d2603fb7.gif" alt="KCSC image">의 75%에 도달하기 전에 작용하는 모든 시공하중을 지지할 수 있도록 강재단면을 설계하여야 한다.
+① 동바리를 사용하지 않을 경우, 콘크리트가 설계기준강도$`f_{ck}`$의 75%에 도달하기 전에 작용하는 모든 시공하중을 지지할 수 있도록 강재단면을 설계하여야 한다.
 
 ② 데크플레이트의 공칭 골 깊이는 75 mm 이하이어야 하며, 골의 폭 또는 헌치의 평균 폭 <img src="../../assets/a81b4d1ef2c44e6102d4ce9644338dbe1278b6ded15607e1d7c21128431eb6f0.gif" alt="KCSC image">은 50 mm 이상이어야 한다.
 
@@ -1652,7 +1652,7 @@ $$
 
 여기서, <img src="../../assets/cbe7c6a1c04fe8ab5f76a85a310f8551361046a251927a4116a2dad66864bca9.gif" alt="KCSC image"> : 강재보의 단면적 (mm2)
 
-<img src="../../assets/13be32d9c00565ac3bffe8a3f32cb8d2e412eafd662fe756c9e118cba06d304d.gif" alt="KCSC image"> : 슬래브의 유효폭 내에 있는 콘크리트 단면적 (mm2)
+$`A_c`$ : 슬래브의 유효폭 내에 있는 콘크리트 단면적 (mm2)
 
 <img src="../../assets/f494a14883c362d7424cb9e386992ab63053effdd33138662bd100952d8bc7fd.gif" alt="KCSC image"> : 콘크리트의 설계기준강도 (MPa)
 
@@ -1664,9 +1664,9 @@ $$
 V_h = \frac{F_{yr} A_r}{2} \tag{4.7-34}
 $$
 
-여기서, <img src="../../assets/14093161428f76e810cd375ff25ce6ec41e533d4c174d6e8b1ee68745a5cc34e.gif" alt="KCSC image">: 철근의 설계기준항복강도 (MPa)
+여기서, $`F_{yr}`$: 철근의 설계기준항복강도 (MPa)
 
-<img src="../../assets/de15663eeac905a891a15a50a35413b1457770f37c90839ee0a7e27af61f0368.gif" alt="KCSC image"> : 슬래브의 유효폭 내에 있는 보강철근 단면적 (mm2)
+$`A_s`$ : 슬래브의 유효폭 내에 있는 보강철근 단면적 (mm2)
 
 다만, 기둥면에서의 정모멘트를 합성보로 설계할 경우, 다음 값과 비교하여 큰 값으로 한다.
 
