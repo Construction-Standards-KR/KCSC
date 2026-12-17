@@ -3920,7 +3920,7 @@ $`E`$ : 강재의 탄성계수
 
 공칭압축강도 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image">은 4.7.6.1(1)①절 ~ 4.7.6.1(1)③절에서 규정한 <img src="../../assets/771a0f7fda434ac4f15ed1c183bffbcb5f9fd2486fa6f5e4bbde669f3abb198c.gif" alt="KCSC image">, <img src="../../assets/1ece130c7a9324d040ad6d4b6e6218857d4a6c41c43cadec97bb96cfd6261890.gif" alt="KCSC image"> 및 <img src="../../assets/9c1c8ff69bd37b50a8dee1e6336b6ea5a35f4de9505b51bf53baffd4a7ab6bed.gif" alt="KCSC image">중에서 최솟값으로 한다. 1.5.4의 기하학적 및 재료적 제한을 만족하는 부재에 대한  강도저항계수는 다음과 같다.
 
-<img src="../../assets/7e237ca36b16391d29431e9dc3cd4e6adc480b79a4592de29a87f9905707db01.gif" alt="KCSC image">  = 0.85
+$`\phi_c`$  = 0.85
 
 그 외의 모든 부재에 대한 강도저항계수는 1.2.2(3)을 적용한다. 설계강도는 1.5.3.3에 따라 산정한다.
 
@@ -3940,7 +3940,7 @@ $`E`$ : 강재의 탄성계수
 
 공칭휨강도 $`M_n`$은 4.7.6.1(2)① ~ 4.7.6.1(2)③에 규정한 $`M_{ne}`$, $`M_{ni}`$ 및 $`M_{nd}`$의 최솟값으로 한다. 1.6.4의 기하학적 및 재료 제한을 만족하는 부재들에 대한 강도저항계수는 다음과 같다.
 
-<img src="../../assets/7e237ca36b16391d29431e9dc3cd4e6adc480b79a4592de29a87f9905707db01.gif" alt="KCSC image">  = 0.90
+$`\phi_c`$  = 0.90
 
 설계강도는 1.5.3.3에 따라 산정한다.
 
@@ -5938,7 +5938,7 @@ $$
 
 여기서, <img src="../../assets/8fb77318a52e70f2f1ad4e60e0f42d0b18db0742ef2f8e2c5910949c8d1707af.gif" alt="KCSC image"> : 평판 폭 (그림 4.12-1 참조)
 
-<img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image"> : 국부감소계수로서 다음과 같이 산정한다.
+$`a`$ : 국부감소계수로서 다음과 같이 산정한다.
 
 <img src="../../assets/7c55a6a00eb2110858d57f51b5fdd29bd80e8282dc34f719bcc924178788e864.gif" alt="KCSC image">일 때, <img src="../../assets/7d02b57d3414496eeaaf57e4e4c6f5970149042fc999cb2801429900cb75afc1.gif" alt="KCSC image">
 
@@ -5984,9 +5984,9 @@ $`\rho`$ : 국부감소계수로서 다음의 2가지 방법 중에서 한가지
 
 ① 유효폭의 보수적인 예측으로 4.12.1(1)에 의하며, $`f`$를 <img src="../../assets/7c5faf5c765bcf3d9f1ede1eb3bab4f977655c17d64aa819c7fb0c8570a642be.gif" alt="KCSC image">로 대체한다. 여기서 <img src="../../assets/7c5faf5c765bcf3d9f1ede1eb3bab4f977655c17d64aa819c7fb0c8570a642be.gif" alt="KCSC image">는 고려하는 요소의 계산된 압축응력이다.
 
-② 길이방향 모서리의 웨브에 의해 지지되는 구속판요소에 대해서는, 다음과 같이 국부감소계수(<img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image">)를 계산함으로서 유효폭에 대해 개선된 예측값을 구한다.
+② 길이방향 모서리의 웨브에 의해 지지되는 구속판요소에 대해서는, 다음과 같이 국부감소계수($`a`$)를 계산함으로서 유효폭에 대해 개선된 예측값을 구한다.
 
-단, 모든 경우에서 <img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image">는 1 이하이다.
+단, 모든 경우에서 $`a`$는 1 이하이다.
 
 가. <img src="../../assets/7c55a6a00eb2110858d57f51b5fdd29bd80e8282dc34f719bcc924178788e864.gif" alt="KCSC image">일 때, <img src="../../assets/7d02b57d3414496eeaaf57e4e4c6f5970149042fc999cb2801429900cb75afc1.gif" alt="KCSC image">
 

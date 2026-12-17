@@ -1216,7 +1216,7 @@ $$
 
 <img src="../../assets/1fd3b3d7b90e5e5115d501c40283a990a42a8145ce8e645537c4efc69122efe6.gif" alt="KCSC image"> : 수평경계요소의 단면적 (mm2)
 
-<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> : 수직경계요소의 단면적 (mm2)
+$`A_c`$ : 수직경계요소의 단면적 (mm2)
 
 <img src="../../assets/04f3916929f0c545cae9ff886d71b9dede881ac0142a84b0a4bf0761539ed29b.gif" alt="KCSC image"> : 웨브 판에 수직인 축에 대한 수직경계요소의 단면2차모멘트 (mm4)
 

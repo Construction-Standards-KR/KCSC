@@ -176,9 +176,9 @@ $$
 = \pi^2 (EI_{eff}) / (KL)^2 \tag{4.4-5}
 $$
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> : 강재 단면적(mm2)
+$`A_s`$ : 강재 단면적(mm2)
 
-<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> : 콘크리트 단면적(mm2); 단, 강재 코아의 설계기준 항복강도가 450 MPa를 초과할 경우는 <img src="../../assets/c20bb8a2ef05ba0e4494d36204aa94ebe7828693d8b6025b824154c89bce6dd7.gif" alt="KCSC image">로 해야 한다.
+$`A_c`$ : 콘크리트 단면적(mm2); 단, 강재 코아의 설계기준 항복강도가 450 MPa를 초과할 경우는 <img src="../../assets/c20bb8a2ef05ba0e4494d36204aa94ebe7828693d8b6025b824154c89bce6dd7.gif" alt="KCSC image">로 해야 한다.
 
 <img src="../../assets/79a4cad5a19a8f1058a1fe7e55d0ad19f397c8c475ea0b6502fdc43650e99bee.gif" alt="KCSC image"> : 피복두께와 띠철근 직경을 제외한 심부콘크리트 유효단면적(mm2)
 
@@ -210,7 +210,7 @@ $`L`$ : 부재의 횡지지길이(mm)
 
 <img src="../../assets/251aaf3472d5b1e30d33a761dbf4d999d16bb10b0bdb43f10f4575e8ac70c983.gif" alt="KCSC image"> : 콘크리트의 단위체적 당 무게 (<img src="../../assets/7e1a474796e8953c5c64dd1efee2e60df1f69fd4e8ceac3a2319bbf5944c45e0.gif" alt="KCSC image">kg/m3)
 
-<img src="../../assets/4d9e3c609a6b078351a1f982f16115731544dae222f1d5fab35c0b0ee1e26826.gif" alt="KCSC image"> : 합성단면의 유효강성(N·mm2). 단, 설계기준강도가 450MPa 초과하여도 콘크리트 전체단면적(<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image">)을 사용한다.
+<img src="../../assets/4d9e3c609a6b078351a1f982f16115731544dae222f1d5fab35c0b0ee1e26826.gif" alt="KCSC image"> : 합성단면의 유효강성(N·mm2). 단, 설계기준강도가 450MPa 초과하여도 콘크리트 전체단면적($`A_c`$)을 사용한다.
 
 $$
 EI_{eff} = E_s I_s + 0.5 E_{sr} I_{sr} + C_1 E_c I_c \tag{4.2-6}
@@ -552,9 +552,9 @@ $$
 V' = \sum Q_n \tag{4.5-1c}
 $$
 
-여기서, <img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> : 유효폭 내의 콘크리트 단면적(mm2)
+여기서, $`A_c`$ : 유효폭 내의 콘크리트 단면적(mm2)
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> : 강재 단면적(mm2)
+$`A_s`$ : 강재 단면적(mm2)
 
 <img src="../../assets/869e77015e9260e76deadd88e0bd90862c66d010487372b3d544c3e9ce939cfa.gif" alt="KCSC image"> : 정모멘트가 최대가 되는 위치와 모멘트가 0인 위치 사이 강재 전단연결재 공칭강도의 합(N)
 

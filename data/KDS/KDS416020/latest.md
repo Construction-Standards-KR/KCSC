@@ -508,7 +508,7 @@ $$
 f_s = \frac{M}{A_s j d} \tag{4.3-24}
 $$
 
-여기서, <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> ：기둥이나 휨부재의 철근의 유효단면적(mm2)
+여기서, $`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
 <img src="../../assets/5afcba4a48103956779522cdaaaed2994267c6e0d1ba3716cc40d2cd002b9fb8.gif" alt="KCSC image"> ：설계하중에 의한 철근의 응력(MPa)
 
@@ -532,7 +532,7 @@ $$
 
 $`\eta`$ ：탄성계수비<img src="../../assets/b1266a5d6bc1e4b8822aeb0bbad45192ce93cd345be9c46b60148d713a31036a.gif" alt="KCSC image">
 
-<img src="../../assets/e48e89ff5a344bff30159395d348357e963ef54f6fd89d5ac1f4acc568fe0d9f.gif" alt="KCSC image">  ：면적 <img src="../../assets/18403e633d95d4479d9fef2104ce2d719c6645c91b0b28ed505b907d7a3411a2.gif" alt="KCSC image">에 대한 휨인장철근면적 <img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">의 비율
+$`a`$  ：면적 <img src="../../assets/18403e633d95d4479d9fef2104ce2d719c6645c91b0b28ed505b907d7a3411a2.gif" alt="KCSC image">에 대한 휨인장철근면적 $`A_s`$의 비율
 
 #### 4.3.16 휨철근의 부착
 
@@ -674,7 +674,7 @@ $$
 
 여기서, <img src="../../assets/70183571024ab20afbfc6ec483da6b4d6385b58b8dc010f0df53a5800e31a4c6.gif" alt="KCSC image"> ：총 설계전단력(N)
 
-<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> ：부재의 전체단면적(mm2)
+$`A_c`$ ：부재의 전체단면적(mm2)
 
 <img src="../../assets/8906096455361316a0ddea7c5143476c531581c95cb92a04b2700faad3a6355d.gif" alt="KCSC image"> ：설계하중에 의한 전단응력(MPa)
 

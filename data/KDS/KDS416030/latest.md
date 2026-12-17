@@ -92,7 +92,7 @@ $$
 
 여기서, <img src="../../assets/8769058cd1eb2d2f63f1acc53c28fe58b9d3163e6dd2810e601ec3bfe785e4fd.gif" alt="KCSC image"> ：계수축하중(N)
 
-<img src="../../assets/77306f4fd3a9c28dbe82f3224d7597ecfd967d3c465f0695b2a8fe511ff16dc2.gif" alt="KCSC image"> ：부재의 전체단면적(mm2)
+$`A_c`$ ：부재의 전체단면적(mm2)
 
 <img src="../../assets/311c33b675ada1492d837736ba61dc235a8293db93377541e49874eb94eedbbb.gif" alt="KCSC image"> ：28일 양생일 때 조적의 규정 압축강도(MPa)
 
@@ -336,7 +336,7 @@ $$
 
 여기서, <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> ：기둥이나 휨부재의 철근의 유효단면적(mm2)
+$`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
 (2) 공칭전단강도는 식 (4.2-5)에 의해 결정된다.
 
@@ -656,7 +656,7 @@ $$
 
 <img src="../../assets/70925289128b2fbf730ef247c6be22cea3f618a7c25aa7b57161a775ba6e0f7b.gif" alt="KCSC image"> ：조적조의 유효단면적(mm2)
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> ：기둥이나 휨부재의 철근의 유효단면적(mm2)
+$`A_s`$ ：기둥이나 휨부재의 철근의 유효단면적(mm2)
 
 전단벽의 단면을 통하여 발휘되는 축방향 설계강도는 식 (4.2-24)를 만족하여야 한다.
 

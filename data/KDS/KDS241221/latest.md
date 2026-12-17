@@ -714,7 +714,7 @@ $$
 
 <img src="../../assets/813cfead82de5c42252404663372c02c4520eed05a420fced4f4c32042fc0781.gif" alt="KCSC image">: 난류길이
 
-<img src="../../assets/3f00517bf854193db58631b5934d72bd5f4a0f2b16211f985f813f23c6f081ff.gif" alt="KCSC image"> : <img src="../../assets/db1c3da6ba993aab5fe6b686816320d63fe2c953b568f9a8756040c94d9c4bc3.gif" alt="KCSC image"> 와 5m 중 큰 값
+<img src="../../assets/3f00517bf854193db58631b5934d72bd5f4a0f2b16211f985f813f23c6f081ff.gif" alt="KCSC image"> : $`\hat{z}`$ 와 5m 중 큰 값
 
 <img src="../../assets/800229749967cb5d42eefc0831f4adae9821a3a6b02beae06bab519a2a83e940.gif" alt="KCSC image">: 풍압보정계수
 

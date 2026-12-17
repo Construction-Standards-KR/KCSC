@@ -170,7 +170,7 @@ $`s`$ : 구조부재의 길이방향으로 측정된 횡방향철근의 간격 (
 
 $`F_y`$ : 강재 코아의 항복강도 (MPa)
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image"> : 강재 코아의 단면적 (mm2)
+$`A_s`$ : 강재 코아의 단면적 (mm2)
 
 <img src="../../assets/279d506a54d7339115a51800b33963e81635d911dd2c01fa13169ccf670b4943.gif" alt="KCSC image"> : KDS 14 31 80(4.4) 에 따라 계산된 합성기둥의 공칭압축강도 (N)
 

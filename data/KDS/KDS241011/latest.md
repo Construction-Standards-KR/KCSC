@@ -1968,7 +1968,7 @@ $`B`$    = 그림 4.6.11에서 보인 간격(mm)
 
 <img src="../../assets/2156c9e0f7d8a9786ec5cfd138769a10d59217f382a0fdc10fe9c8af6a23564b.gif" alt="KCSC image"> = 그림 4.6.11에서 보인 변곡점 간의 거리
 
-<img src="../../assets/343fda875b48d06de42c115cad79018b9556b73c9838fd803449ddefb37c656a.gif" alt="KCSC image">   = 보강재의 전체 면적(mm2)
+$`A_s`$   = 보강재의 전체 면적(mm2)
 
 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">     = 플랜지 판의 두께(mm)
 

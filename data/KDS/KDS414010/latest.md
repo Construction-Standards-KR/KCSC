@@ -460,7 +460,7 @@ $$
 
 (1) 합성단면의 설계강도 산정시 강재, 콘크리트 및 철근의 재료강도에 다음의 재료설계강도계수를 적용한다.
 
-① 강재 <img src="../../assets/064c388d153a64d3826e2cdd728def53429487d1e8eb6ce63b57e5d7b95b548a.gif" alt="KCSC image">= 0.9
+① 강재 $`\phi_s`$= 0.9
 
 ② 콘크리트 <img src="../../assets/1926cfa0d96adc1ca46dfe660bbde27a4a633c3bbbcb70e39fc57fecca93e81c.gif" alt="KCSC image">= 0.65
 
