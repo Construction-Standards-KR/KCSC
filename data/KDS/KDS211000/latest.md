@@ -146,7 +146,7 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 가. 설계차량하중($`L_u`$)
 
-나. 작업하중(<img src="../../assets/ca1119aff7878a7be40ba1700d87b4001de0754a0de5e3cc82d3161bd5dcaa9f.gif" alt="KCSC image">)
+나. 작업하중($`L_{i}`$)
 
 ③ 공사차량하중($`w`$)
 

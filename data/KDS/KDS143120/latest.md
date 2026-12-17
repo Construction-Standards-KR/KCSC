@@ -64,7 +64,7 @@ $$
 \gamma (\Delta f) \le (\Delta F)_n \tag{4.1-1}
 $$
 
-여기서, <img src="../../assets/c149b960e57464e28fec91e4d564a409c033bde09a6da4671920fc6ea9a0d1e8.gif" alt="KCSC image"> : 하중조합 규정에 명시된 하중계수
+여기서, $`\eta`$ : 하중조합 규정에 명시된 하중계수
 
 (<img src="../../assets/b027e8e4841420a3ed6afa199cc33ba0974ec0f4fdfd6aa76652d1e2dbe8508d.gif" alt="KCSC image">) :하중효과, 즉 피로설계하중 통과 시 발생되는 활하중 응력범위(MPa)
 

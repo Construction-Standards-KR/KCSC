@@ -5594,7 +5594,7 @@ $`R`$ = 검토대상 위치에서 긴장재의 연직면 곡률반지름(mm)
 
 ③ 철근 최대간격에 관한 규정은 다음과 같다.
 
-가. 주철근 : <img src="../../assets/b5fbe321f127eaa2efcc87dc45ee707815f1103334770583d5b28885383857ab.gif" alt="KCSC image">(<img src="../../assets/995c6eceb976238dcc61fa71e717461e7d4a0d901b55cde3cf5cf4d20144a69a.gif" alt="KCSC image">는 슬래브 깊이)
+가. 주철근 : <img src="../../assets/b5fbe321f127eaa2efcc87dc45ee707815f1103334770583d5b28885383857ab.gif" alt="KCSC image">($`\hbar`$는 슬래브 깊이)
 
 나. 배력철근 : <img src="../../assets/23ca3552022ef82c010c166b1d802f0912e0472b89d218d6c8e3a945b8359ebe.gif" alt="KCSC image">
 

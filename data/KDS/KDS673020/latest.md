@@ -572,7 +572,7 @@ captured_blocks_sha256: "623da8ee044db05359cc9b32a02a86d57eb9eec503e2b12feb0b229
 
 <img src="../../assets/badbd53fd23f9887e332da154f7e3d30574bfcb0c06f372bdde95c08ae69f1fe.gif" alt="KCSC image"> : 원동기의 출력 (kW)
 
-<img src="../../assets/c149b960e57464e28fec91e4d564a409c033bde09a6da4671920fc6ea9a0d1e8.gif" alt="KCSC image"> : 물의 비중량 (N/㎥)
+$`\eta`$ : 물의 비중량 (N/㎥)
 
 <img src="../../assets/5611a6c432acfb06721b1721ae775c584b585454f29e85e3709be06a16be1d0f.gif" alt="KCSC image"> : 펌프 토출량 (㎥/min)
 
