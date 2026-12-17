@@ -750,23 +750,23 @@ $$
 
 $`f_{cr}`$ : 재령 28일 배합강도 (MPa)
 
-<img src="../../assets/e8255bb41154a24b3d69c2607925b34cca9e6c848ef700e785df44cb1801dfa3.gif" alt="KCSC image"> : 탈형 시 소요강도 (MPa)
+$`F_A`$ : 탈형 시 소요강도 (MPa)
 
-<img src="../../assets/3f8d333e1d27fb87f2f2002e00a7440b7abe5d87efc54bd04a6e4a1bb5bdb6e4.gif" alt="KCSC image"> : 출하 시 소요강도 (MPa)
+$`F_B`$ : 출하 시 소요강도 (MPa)
 
-<img src="../../assets/e2eb948c48d6ca8ba0f3329baf0dff992c5dae5d3614c5e65c9a4cd634df7a56.gif" alt="KCSC image"> : 제품의 양생조건과 동일하게 양생한 공시체의 특정 재령 소요강도 (MPa)
+$`F_C`$ : 제품의 양생조건과 동일하게 양생한 공시체의 특정 재령 소요강도 (MPa)
 
-<img src="../../assets/4c44fcba5e2daec827aeefc1f55213d52769578422944421b0407da8eff95247.gif" alt="KCSC image"> : 품질기준강도(<img src="../../assets/4b67987d96961664c83bb8b08373a61f6e5fbf51e610a163ef1931c7be9df84c.gif" alt="KCSC image">)와 제품의 양생조건과 동일하게 양생한 공시체의 탈형 시 압축강도 간의 차이에 의한 콘크리트 강도 보정 값 (MPa)
+$`T_A`$ : 품질기준강도($`f_{cq}`$)와 제품의 양생조건과 동일하게 양생한 공시체의 탈형 시 압축강도 간의 차이에 의한 콘크리트 강도 보정 값 (MPa)
 
-<img src="../../assets/7dc06a29261085940d4d314efa34c266a4cd3b608c7773c793a0e8aa65ac5ad3.gif" alt="KCSC image"> : 품질기준강도(<img src="../../assets/4b67987d96961664c83bb8b08373a61f6e5fbf51e610a163ef1931c7be9df84c.gif" alt="KCSC image">)와 제품의 양생조건과 동일하게 양생한 공시체의 최단 출하 시 압축강도 간의 차이에 의한 콘크리트 강도 보정 값 (MPa)
+$`T_B`$ : 품질기준강도($`f_{cq}`$)와 제품의 양생조건과 동일하게 양생한 공시체의 최단 출하 시 압축강도 간의 차이에 의한 콘크리트 강도 보정 값 (MPa)
 
-$`T_C`$ : 품질기준강도(<img src="../../assets/4b67987d96961664c83bb8b08373a61f6e5fbf51e610a163ef1931c7be9df84c.gif" alt="KCSC image">)와 제품의 양생조건과 동일하게 양생한 공시체의 특정 재령 압축강도 간의 차이에 대한 콘크리트 강도 보정 값 (MPa)
+$`T_C`$ : 품질기준강도($`f_{cq}`$)와 제품의 양생조건과 동일하게 양생한 공시체의 특정 재령 압축강도 간의 차이에 대한 콘크리트 강도 보정 값 (MPa)
 
-<img src="../../assets/02c34be79029f07da563d7c857be0b9eeaeda12d9b8dedfea6d673c954ab9cff.gif" alt="KCSC image"> : 콘크리트 압축강도 표준편차 (MPa)
+$`\sigma`$ : 콘크리트 압축강도 표준편차 (MPa)
 
-(2) 품질기준강도(<img src="../../assets/4b67987d96961664c83bb8b08373a61f6e5fbf51e610a163ef1931c7be9df84c.gif" alt="KCSC image">)와 제품의 양생조건과 동일하게 양생한 공시체의 탈형, 최단 출하 시 소요강도 및 특정 재령 소요강도와의 차이에 의한 콘크리트 강도의 보정값 <img src="../../assets/4c44fcba5e2daec827aeefc1f55213d52769578422944421b0407da8eff95247.gif" alt="KCSC image">, <img src="../../assets/7dc06a29261085940d4d314efa34c266a4cd3b608c7773c793a0e8aa65ac5ad3.gif" alt="KCSC image">, $`T_C`$는 시험 또는 신뢰할 수 있는 자료에 근거하여 정하여야 한다.
+(2) 품질기준강도($`f_{cq}`$)와 제품의 양생조건과 동일하게 양생한 공시체의 탈형, 최단 출하 시 소요강도 및 특정 재령 소요강도와의 차이에 의한 콘크리트 강도의 보정값 $`T_A`$, $`T_B`$, $`T_C`$는 시험 또는 신뢰할 수 있는 자료에 근거하여 정하여야 한다.
 
-(3) 콘크리트 강도의 표준편차는 제품 제조공장의 실적에 의해 정한다. 실적이 없는 경우 2.5MPa 또는 <img src="../../assets/e395f5476ff8596f8cf42e71823820fbbef514892e9fab7b40d7800283ef9ab0.gif" alt="KCSC image"> 중 큰 값으로 한다.
+(3) 콘크리트 강도의 표준편차는 제품 제조공장의 실적에 의해 정한다. 실적이 없는 경우 2.5MPa 또는 $`0.1f_{ck}`$ 중 큰 값으로 한다.
 
 #### 2.3.3 물-결합재비
 

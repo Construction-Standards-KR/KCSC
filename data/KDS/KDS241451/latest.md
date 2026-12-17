@@ -3455,7 +3455,7 @@ $`B`$ = 기초 폭(mm)
 
 $`D_f`$  = 기초의 근입깊이(mm)
 
-<img src="../../assets/39b8149e9cc3c3523b38c4a788e7145586e0699086bdf3d00092df7a58c6620f.gif" alt="KCSC image"> = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
+$`R_1`$ = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
 
 $`H`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수평하중
 
@@ -3881,7 +3881,7 @@ $`B`$ = 기초 폭(mm)
 
 $`D_f`$ = 기초의 근입깊이(mm)
 
-<img src="../../assets/39b8149e9cc3c3523b38c4a788e7145586e0699086bdf3d00092df7a58c6620f.gif" alt="KCSC image"> = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
+$`R_1`$ = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
 
 <img src="../../assets/f1bb51c4a207b7f28836788883cfd5b276422a99cdf3e0cabf97f664a553deef.gif" alt="KCSC image">, <img src="../../assets/0127d95abe183bb9ed3d288809e6fd56c3b839ee2b3861396eaee4d968907cc3.gif" alt="KCSC image"> = 표 3.2-5에 나타낸 지하수 영향 보정계수
 
@@ -3899,7 +3899,7 @@ $`\bar{k}`$ = 그림 3.2-10에 제시한 경험적 지지력계수
 
 <img src="../../assets/88a8c4e38b336a08f3fecda61cb9463bb7def640b479bd6d8926d497f9a808f3.gif" alt="KCSC image"> = 기초저면 위치의 총수평압력(MPa)
 
-<img src="../../assets/39b8149e9cc3c3523b38c4a788e7145586e0699086bdf3d00092df7a58c6620f.gif" alt="KCSC image"> = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
+$`R_1`$ = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
 
 나. 만약 기초저면 아래위로 1.5B 사이의 <img src="../../assets/a91d57df446a7eefc7b4c82b70b2ea395a9537e53a17880bd0b7692872fb7a20.gif" alt="KCSC image">값이 크게 변하면 특별한 평균기법을 사용해야 한다.
 
