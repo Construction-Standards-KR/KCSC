@@ -3410,7 +3410,7 @@ $`\phi`$ : 강도감소계수
 
 ③ 허용지압응력, <img src="../../assets/555b8b971b0fb19cf38f5740e8dd79adc7d790c655f56ff85e0b6227748686ab.gif" alt="KCSC image">
 
-가. 전단면에 재하될 때                                               <img src="../../assets/310594ab0dc0a9b2debf85d4cad01ad58911e0df75c294cc543f0008cc8b4e9e.gif" alt="KCSC image">
+가. 전단면에 재하될 때                                               $`0.25f_{ck}`$
 
 나. 부분적으로 재하될 때                                        <img src="../../assets/7c4047a5ab1abcd5d7b4fda8e3e8db4a9f1babf706ad22006e9252cc6708ad85.gif" alt="KCSC image">
 
