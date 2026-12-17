@@ -1988,7 +1988,7 @@ $$
 
 $`L`$ : 부재의 비지지길이
 
-$`K_1`$ : 부재의 양단부에 횡변위가 없다고 가정하여 산정한 휨좌굴에 대한 유효길이계수, 휨평면에 따라 <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image">또는 <img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image">를 적용함
+$`K_1`$ : 부재의 양단부에 횡변위가 없다고 가정하여 산정한 휨좌굴에 대한 유효길이계수, 휨평면에 따라 $`K_x`$또는 $`K_y`$를 적용함
 
 = 1.0, 해석에 의해 더 작은 값을 확정할 수 없는 경우
 
@@ -2688,7 +2688,7 @@ $$
 
 여기서, $`E`$ : 강재의 탄성계수
 
-<img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : y축에 대한 유효좌굴길이계수
+$`K_y`$ : y축에 대한 유효좌굴길이계수
 
 <img src="../../assets/7931d61c9f86a384a49dd74e8f010bcce70c8240b57c7ba9cb47263ec5ef9adc.gif" alt="KCSC image"> : y축에 대한 휨을 받는 부재의 비지지길이
 
@@ -2730,7 +2730,7 @@ $`I_{yc}`$ : 웨브에 평행한 전체단면(저감되지 않은 원단면) 도
 
 $`\sigma_{ex} = \frac{\pi^{2}E}{(K_{x}L_{x}/r_{x})^{2}}`$                                 (4.4-13)<img src="../../assets/9e2b75f3ee80544fbc1b83d51fe1ffa22ee2c28f7df075b91b9ede6b844cfb56.gif" alt="KCSC image">
 
-여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image">  : $`x`$축에 대한 유효좌굴길이계수
+여기서, $`K_x`$  : $`x`$축에 대한 유효좌굴길이계수
 
 <img src="../../assets/c75ad68daa6c5a4982e890716301788588ce2095fc868cd97a50c81d6a979658.gif" alt="KCSC image">  : $`x`$축에 대한 휨을 받는 압축재의 비지지길이
 
@@ -6676,7 +6676,7 @@ $$
 
 여기서, <img src="../../assets/5bbcc84784575121b9328c35872a0df89a8f211caf304fda2b019ab5292f04b2.gif" alt="KCSC image"> : 압축에 대한 탄성좌굴강도로서, <img src="../../assets/671344d5d447d9ba7abb61074d8de2b06c487fbf58a2df3fad26c607d46a7870.gif" alt="KCSC image">-전체(휨, 비틀림, 또는 휨비틀림)좌굴강도, <img src="../../assets/7ebde83e40857df7a358199ba0437e08c2d28bb0227ea3a178552b523904f1c2.gif" alt="KCSC image">-국부좌굴강도, 또는 <img src="../../assets/f51b0e88d59bd8de1b4032e64d4adfae1387b6477ce7c9d48d08a82e16f2c9b9.gif" alt="KCSC image">-단면형상변형좌굴강도.
 
-<img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : 압축에 대한 탄성좌굴응력으로서, <img src="../../assets/d09fc52291b579cb458be25296cd7491cb6c4a109d494b8914da14b5a3716072.gif" alt="KCSC image">- 전체(휨, 비틀림, 또는 휨비틀림)좌굴응력,  <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">- 국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">- 단면형상변형좌굴응력.
+$`F_{cr}`$ : 압축에 대한 탄성좌굴응력으로서, <img src="../../assets/d09fc52291b579cb458be25296cd7491cb6c4a109d494b8914da14b5a3716072.gif" alt="KCSC image">- 전체(휨, 비틀림, 또는 휨비틀림)좌굴응력,  <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">- 국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">- 단면형상변형좌굴응력.
 
 $`A_g`$ : 부재의 총단면적
 
@@ -6688,7 +6688,7 @@ $$
 
 여기서, $`N_0`$ : <img src="../../assets/2cf4aeaebc6395a56cbb5afcf35f63802ddea93eb2080bd3338db0d1bd1f7f8f.gif" alt="KCSC image">-전체좌굴모멘트(횡비틀림), <img src="../../assets/795f8ca3ec995239cc1fbd147ffb011feffb6192035aecf92b4d3cc28db2ff6a.gif" alt="KCSC image">-국부좌굴모멘트, 또는 <img src="../../assets/0c986eaff8e34e792b55f4f7d08c305b9354324d380ca070214f76df87ae0b26.gif" alt="KCSC image">-휨 축에 대한 탄성단면형상변형좌굴모멘트
 
-<img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : <img src="../../assets/d09fc52291b579cb458be25296cd7491cb6c4a109d494b8914da14b5a3716072.gif" alt="KCSC image">-전체좌굴응력(횡비틀림), <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">-국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">-최외측압축단에 대한 탄성단면형상변형좌굴응력
+$`F_{cr}`$ : <img src="../../assets/d09fc52291b579cb458be25296cd7491cb6c4a109d494b8914da14b5a3716072.gif" alt="KCSC image">-전체좌굴응력(횡비틀림), <img src="../../assets/5222db207db07ee300dff0fe1981f803e1e0c3e0f166ef634edc7d7759c41359.gif" alt="KCSC image">-국부좌굴응력, 또는 <img src="../../assets/319c1440fc706a292951ca522e538228da618d938edc7bf47438c7da8409e891.gif" alt="KCSC image">-최외측압축단에 대한 탄성단면형상변형좌굴응력
 
 <img src="../../assets/493a1ba5e358508fcc31d91547b19c14787ae3972b72b66081765fe03880b039.gif" alt="KCSC image"> : 최외측압축단에서 산정된 감소하지 않은 총단면의 탄성단면계수
 
@@ -6700,7 +6700,7 @@ $$
 
 여기서, <img src="../../assets/a5e17b48e126b0dc629c7a0af81a0a6a58d74fbe6bd2096873fe927030a06ee5.gif" alt="KCSC image"> : 전단탄성좌굴강도
 
-<img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : 전단탄성좌굴응력
+$`F_{cr}`$ : 전단탄성좌굴응력
 
 <img src="../../assets/5b7baaf3f4eeb60f8edab0d3b7a1fe46afe4a10cdda57dc2134b5d78e5ffe311.gif" alt="KCSC image"> : 웨브의 총단면적
 
@@ -6756,9 +6756,9 @@ $$
 \sigma_{t} = \frac{1}{A_{g}r_{o}^{2}}\left[GJ+\frac{\pi^{2}EC_{w}}{(K_{t}L_{t})^{2}}\right] \tag{4.13-7}
 $$
 
-여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image"> : 4.1에 따른 $`\mathcal{X}`$축에 대한 휨을 받는 유효길이계수
+여기서, $`K_x`$ : 4.1에 따른 $`\mathcal{X}`$축에 대한 휨을 받는 유효길이계수
 
-<img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : 4.1에 따른 $`\mu`$축에 대한 휨을 받는 유효길이계수
+$`K_y`$ : 4.1에 따른 $`\mu`$축에 대한 휨을 받는 유효길이계수
 
 <img src="../../assets/cee6120c294f3d4c7c67a5943665cb97406f6137b8e802c90178eb1279254042.gif" alt="KCSC image"> : 4.1에 따른 비틀림을 받는 유효길이계수
 
@@ -6990,7 +6990,7 @@ $$
 \sigma_t = \frac{1}{A_g r_{o,avg}^2} \left[ G J_{avg} + \frac{\pi^2 E C_{w,net}}{(K_t L_t)^2} \right] \tag{4.13-26}
 $$
 
-여기서, <img src="../../assets/4ef41221f832ad2754d82e4ec70061171ae26845daf68fa9c0f031aec0226ee5.gif" alt="KCSC image">, <img src="../../assets/11d768006c988c66f2274b9ef5493d7ff8f79939d0273f1b18d0ad8abc3219c9.gif" alt="KCSC image"> : C장에 따라 정해진 각 주축 ($`\mathcal{X}`$축, $`\mu`$축)에 대한 유효길이계수
+여기서, $`K_x`$, $`K_y`$ : C장에 따라 정해진 각 주축 ($`\mathcal{X}`$축, $`\mu`$축)에 대한 유효길이계수
 
 <img src="../../assets/cee6120c294f3d4c7c67a5943665cb97406f6137b8e802c90178eb1279254042.gif" alt="KCSC image"> : 4.1에 따라 정해진 비틀림에 대한 유효길이계수
 
