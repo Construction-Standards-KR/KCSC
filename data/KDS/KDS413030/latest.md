@@ -2178,7 +2178,7 @@ $$
 P_{L1} = P_{L2} = K' P \tag{4.1-22}
 $$
 
-여기서, <img src="../../assets/bc0870a4ba8031f516df073bae3362c9c82972a09b3708b0b947ce426d1fd12e.gif" alt="KCSC image"> ,<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 집중하중 $`F`$의 x방향 및 y방향 성분으로 양의 x와 y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
+여기서, <img src="../../assets/bc0870a4ba8031f516df073bae3362c9c82972a09b3708b0b947ce426d1fd12e.gif" alt="KCSC image"> ,$`P_y`$ : 집중하중 $`F`$의 x방향 및 y방향 성분으로 양의 x와 y방향을 가리킬 경우 양의 부호를 갖는 것으로 한다.
 
 <img src="../../assets/a5101658f8ef3a29c67d210d8c4c3e495d06da2879cc1b5792003ad36c0643d8.gif" alt="KCSC image">               (C형 단면의 경우)
 

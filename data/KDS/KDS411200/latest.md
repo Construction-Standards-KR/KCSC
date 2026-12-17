@@ -1558,7 +1558,7 @@ $$
 
 <img src="../../assets/a2a804923b93d22a7dfa66d0c870ea2761cdd019830c06afe95dd8e51a8624fe.gif" alt="KCSC image"> : 내력벽이 없고 외장재만으로 이루어진 모멘트저항골조
 
-<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image"> : 중앙에 코어가 있는 모멘트저항골조 또는 큰 기둥과 전단가새로 이루어진   건축구조물
+$`\beta = 1.0`$ : 중앙에 코어가 있는 모멘트저항골조 또는 큰 기둥과 전단가새로 이루어진   건축구조물
 
 <img src="../../assets/0ca7668becc9406e3182b82a8d0f3da5f7447e07344eae0a242d618afb69849a.gif" alt="KCSC image"> : 세장한 캔틸레버형 건축구조물 및 중앙의 철근콘크리트 코어에 의해 지지되는 건축구조물
 
@@ -2010,7 +2010,7 @@ $`n_L`$：풍직각방향1차고유진동수 (Hz)
 
 <img src="../../assets/8e0d7a100308289c3c01e46f50c1f7b712b1a87b9a533c37a890aca48a88a5b2.gif" alt="KCSC image">                                                               (5.9-1.d)
 
-<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image"> : 중앙부에 코어가 있는 모멘트저항골조 건축구조물 또는 큰 기둥과 전단가새로  이루어진 건축구조물
+$`\beta = 1.0`$ : 중앙부에 코어가 있는 모멘트저항골조 건축구조물 또는 큰 기둥과 전단가새로  이루어진 건축구조물
 
 <img src="../../assets/0ca7668becc9406e3182b82a8d0f3da5f7447e07344eae0a242d618afb69849a.gif" alt="KCSC image"> : 세장한 캔틸레버형 건축구조물 및 중앙의 철근콘크리트 코어에 의해 지지되는  건축구조물
 
@@ -2132,7 +2132,7 @@ $$
 
 <img src="../../assets/6d5aa396d707b177376b6a447127cf1352031757fe1fa0a37b7cc0a8bf482607.gif" alt="KCSC image">                                                (5.10-1.e)
 
-<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image"> : 중앙부에 코어가 있는 모멘트저항골조 건축구조물  또는 큰  기둥과 전단가새로 이루어진 건축구조물
+$`\beta = 1.0`$ : 중앙부에 코어가 있는 모멘트저항골조 건축구조물  또는 큰  기둥과 전단가새로 이루어진 건축구조물
 
 <img src="../../assets/0ca7668becc9406e3182b82a8d0f3da5f7447e07344eae0a242d618afb69849a.gif" alt="KCSC image"> : 세장한 캔틸레버형 건축구조물 및 중앙의 철근콘크리트 코어에 의해 지지되는 건축구조물
 

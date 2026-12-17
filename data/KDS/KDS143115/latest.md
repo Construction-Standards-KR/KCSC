@@ -144,7 +144,7 @@ $$
 
 여기서, $`P_u`$ : 하중조합으로 구해진 소요축압축강도 ($`N`$)
 
-<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> : 축항복강도(<img src="../../assets/470919dd58ab6ebc76269f6b623fdf95652a922a5f7239b63a7584c8ca8b73ed.gif" alt="KCSC image">) (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
+$`P_y`$ : 축항복강도(<img src="../../assets/470919dd58ab6ebc76269f6b623fdf95652a922a5f7239b63a7584c8ca8b73ed.gif" alt="KCSC image">) (<img src="../../assets/ce3563f5867150e14fd12b021343574d79996bb14af1ff54914df9f5f645ee1f.gif" alt="KCSC image">)
 
 강구조 부재 구조해석에서 <img src="../../assets/17965555c3fec15c836b87519c8ee676a6197f3d95fb01113538c1c1f02b7edc.gif" alt="KCSC image">에 <img src="../../assets/cd58bb530756b71d8498b6223af6544e4af99f3ba06bc6ff40b2de01da8df7db.gif" alt="KCSC image">배, <img src="../../assets/cafe9f00cfd143b9773661bab064556e23bda2c7a17936d19ecce81362e33ee3.gif" alt="KCSC image">에 0.8배를 하여 계산한다.
 

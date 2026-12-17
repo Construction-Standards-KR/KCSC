@@ -770,9 +770,9 @@ $$
 
 $`b_j`$     : 플랜지폭 (mm)
 
-<img src="../../assets/dc7db96d6581790aaf9b23711e2ef0c0e2b3b9e24bef5e1c15cb8a2d110ab689.gif" alt="KCSC image">    : 하중작용 지점에서 <img src="../../assets/ba72020bd93230b8fff71a7d9a8972dd432b278adc84eb672623567aeeee1762.gif" alt="KCSC image"> 일 때, <img src="../../assets/c2be0e6cd2f26e724966d8a1e497c3037eb6651b950cae3de59f95235331ab93.gif" alt="KCSC image"> (MPa)
+$`C_r`$    : 하중작용 지점에서 $`M_u < M_y`$ 일 때, $`6.62 \times 10^6`$ (MPa)
 
-하중작용 지점에서 <img src="../../assets/a77acb94d9c3d379cbe2eae582cbce4451b8a3df7d36e5e31ca9e825c0d1c95b.gif" alt="KCSC image"> 일 때, <img src="../../assets/c068ae340c8edc30f329c1aef673f0fb8b9c1c48379aba0545b5638b5e0e4ce3.gif" alt="KCSC image"> (MPa)
+하중작용 지점에서 $`M_u \geq M_y`$ 일 때, $`3.31 \times 10^6`$ (MPa)
 
 $`\hbar`$     : 플랜지 사이의 순거리 (mm)
 
@@ -806,13 +806,13 @@ $$
 
 ①  골조 안정성에 대한 패널존 변형의 효과가 해석에 고려되지 않을 때
 
-가. <img src="../../assets/82e5e3d996d166661c3c0c790c6418ea9861e1d40c272294f71403e76ade4731.gif" alt="KCSC image">일 때,
+가. $`P_r \leq 0.4 P_c`$일 때,
 
 $$
 R_n = 0.60 F_y d_c t_w \tag{4.1-36}
 $$
 
-나. <img src="../../assets/ac52f0fb5a27f0ab9cccb1ed110d769f4402925e8cb2c37beaf3ea9ea7b3db46.gif" alt="KCSC image">일 때,
+나. $`P_r > 0.4 P_c`$일 때,
 
 $$
 R_n = 0.60 F_y d_c t_w \left(1.4 - \frac{P_r}{P_c}\right) \tag{4.1-37}
@@ -820,13 +820,13 @@ $$
 
 ②  골조 안정성에 대한 소성 패널존 변형을 포함하는 것이 해석에 고려될 때
 
-가. <img src="../../assets/89cdf7ef61eafcec38968fcbd599c09ca2d219bdc73dbf14176a88ac70f48c84.gif" alt="KCSC image">일 때,
+가. $`P_r \leq 0.75 P_c`$일 때,
 
 $$
 R_n = 0.60 F_y d_c t_w \left(1 + \frac{3 b_{cf} t_{cf}^2}{d_b d_c t_w}\right) \tag{4.1-38}
 $$
 
-나. <img src="../../assets/e9804e605ebec6da4abcef692cdf49f9e57a5ee61db07f7fb9d117d56ddccf89.gif" alt="KCSC image">일 때,
+나. $`P_r > 0.75 P_c`$일 때,
 
 $$
 R_n = 0.60 F_y d_c t_w \left(1 + \frac{3b_{cf}t_{cf}^2}{d_b d_c t_w}\right) \left(1.9 - \frac{1.2P_r}{P_c}\right) \tag{4.1-39}
@@ -836,19 +836,19 @@ $$
 
 $`A`$     : 기둥 횡단면적 (mm2)
 
-<img src="../../assets/4d7cb33b41c4cfba4b51c3dd95b3fa9be4e5e4d26ba4a650816078cda7f75b3e.gif" alt="KCSC image">     : 기둥 플랜지의 폭 (mm)
+$`b_{cf}`$     : 기둥 플랜지의 폭 (mm)
 
 $`d_b`$     : 보 깊이 (mm)
 
 $`F_y`$     : 기둥 웨브의 명시된 최소 항복강도 (MPa)
 
-<img src="../../assets/4217fbeeb76c556ed49dbdab5dfc657d54e993ab16d1347360b91dd0a8500dbd.gif" alt="KCSC image">     : <img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image"> (N)
+$`P_c`$     : $`P_y`$ (N)
 
 $`P_r`$     : 소요강도 (N)
 
-<img src="../../assets/af566520ca51897e80e5715befee5ffd3a3a6eb26483f96a9c7200876ec33574.gif" alt="KCSC image">     : <img src="../../assets/10586749e9c6bc1f75d8b9014682d2a971d4e5171dc94ec391da287be5506091.gif" alt="KCSC image">, 기둥의 축방향 항복강도 (N)
+$`P_y`$     : $`F_y A`$, 기둥의 축방향 항복강도 (N)
 
-<img src="../../assets/da0bfd23e292fce69b1402b501d0a0109a063bec1fa6e793017edbfa2a668021.gif" alt="KCSC image">     : 기둥 플랜지의 두께 (mm)
+$`t_{cf}`$     : 기둥 플랜지의 두께 (mm)
 
 $`t_w`$     : 기둥 웨브의 두께 (mm)
 
@@ -860,7 +860,7 @@ $`t_w`$     : 기둥 웨브의 두께 (mm)
 
 (2) 압축 집중하중에 저항하기 위해 요구되는 보강재는  4.1.4.4와 KDS 14 31 10(4.2.6.2) 에 의해 설계한다. 보강재를 플랜지에 용접하는 경우, 소요강도와 설계강도의 차이만큼 용접설계한다. 보강재를 웨브에 용접하는 경우, 보강재의 단부에 작용한 압축력의 차이만큼을 웨브에 전달할 수 있도록 설계한다.
 
-(3) 압축력에 저항하는 전체깊이에 걸친 수직보강재는  4.1.4.4와 KDS 14 31 10(4.2.6.2) 에 따라 축방향 압축력을 받는 부재로 설계한다. 부재의 성능은 유효좌굴길이를 0.75 $`h`$로 하고 유효단면은 2개의 보강재와 부재 안쪽으로 폭 <img src="../../assets/473545fa3cb1cdee560678841aad7acd85f85120db1a8286d88eae62c1db1d25.gif" alt="KCSC image">, 부재 단부 쪽으로 폭 <img src="../../assets/a9816a19027fd49597b9965772ba3744dc4b00eea8b48649736a130c689273c1.gif" alt="KCSC image">를 가지는 웨브의 스트립으로 구성되는 십자형 단면을 사용하여 결정한다.
+(3) 압축력에 저항하는 전체깊이에 걸친 수직보강재는  4.1.4.4와 KDS 14 31 10(4.2.6.2) 에 따라 축방향 압축력을 받는 부재로 설계한다. 부재의 성능은 유효좌굴길이를 0.75 $`h`$로 하고 유효단면은 2개의 보강재와 부재 안쪽으로 폭 $`25 t_w`$, 부재 단부 쪽으로 폭 $`12 t_w`$를 가지는 웨브의 스트립으로 구성되는 십자형 단면을 사용하여 결정한다.
 
 (4) 수직 그리고 대각보강재는 다음의 추가적인 기준을 만족해야 한다.
 
@@ -890,17 +890,17 @@ $`t_w`$     : 기둥 웨브의 두께 (mm)
 
 ###### 4.2.1.1.1 강도
 
-(1) 강관에 대하여 <img src="../../assets/942e8587ad20a3a903092943aafa4110d59066ab2ff492d37b4422aa3b8c74fc.gif" alt="KCSC image">
+(1) 강관에 대하여 $`F_y \le 360 \text{ MPa}`$
 
 ###### 4.2.1.1.2 연성
 
-(1) 강관에 대하여 <img src="../../assets/1709b9a28ac5938f111fead22a11f1cb6ab4389acc89612e6645b9063153b1df.gif" alt="KCSC image">
+(1) 강관에 대하여 $`F_y / F_u \le 0.8`$
 
 ##### 4.2.1.2 축직각방향 집중하중
 
 ###### 4.2.1.2.1 원형강관
 
-(1) 집중하중이 강관축에 직각으로 분포할 때, 국부항복 한계상태에 관한 설계강도 <img src="../../assets/5be26fb22a8d103707c5464260cac799243e9984b1180ccc619647d86783cb7c.gif" alt="KCSC image">(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)은 다음과 같이 산정한다.
+(1) 집중하중이 강관축에 직각으로 분포할 때, 국부항복 한계상태에 관한 설계강도 $`\phi R_n`$($`\phi = 0.90`$)은 다음과 같이 산정한다.
 
 $$
 \phi R_n = F_y t^2 [5.5 / (1 - 0.81 B_p / D)] Q_f \tag{4.2-1}
@@ -910,41 +910,41 @@ $$
 
 (2) 추가적인 제한 요건은 다음과 같다.
 
-① <img src="../../assets/aa2fa1f83f93a205293aa4c82d4906fdeb7f95cab4d52911e8b56ac99a389edb.gif" alt="KCSC image">
+① $`0.2 < B_p / D \le 1.0`$
 
-② T형 접합에 대하여 <img src="../../assets/cdb09143e8ccb37f67a76a26800a4ae32c84328347311b724ba4cdc875bdfb83.gif" alt="KCSC image">, X형 접합에 대하여 <img src="../../assets/92303ca20c0337587f2bfc18e9edf5fb738698f885b1a9581dcaec2aac40ee61.gif" alt="KCSC image">
+② T형 접합에 대하여 $`D / t \le 50`$, X형 접합에 대하여 $`D / t \le 40`$
 
 ###### 4.2.1.2.2 각형강관
 
-(1) 집중하중이 강관축에 직각으로 분포할 때, 설계강도 <img src="../../assets/5be26fb22a8d103707c5464260cac799243e9984b1180ccc619647d86783cb7c.gif" alt="KCSC image">은 비균일 하중분포로 인한 국부항복, 전단항복(뚫림), 측벽강도의 한계상태에 따라 구한 값 중에서 최솟값으로 한다.
+(1) 집중하중이 강관축에 직각으로 분포할 때, 설계강도 $`\phi R_n`$은 비균일 하중분포로 인한 국부항복, 전단항복(뚫림), 측벽강도의 한계상태에 따라 구한 값 중에서 최솟값으로 한다.
 
 (2) 추가적인 제한요건은 다음과 같다.
 
-① <img src="../../assets/dca319fcd161c2f4d79352267bd03d7ee3c7e34aeb1b467e56f29719d5b2a62a.gif" alt="KCSC image">
+① $`0.25 < B_p / B \le 1.0`$
 
-② 하중을 받는 관벽의 두께에 대해 <img src="../../assets/cc797ea5c49a8d1cf1361784695d2fc37aae5b84b976b3bb77244f811edc01da.gif" alt="KCSC image">
+② 하중을 받는 관벽의 두께에 대해 $`B/t \le 35`$
 
-가. 하중이 전달된 판내의 비균일 하중분포에 의한 판재의 국부항복 한계상태(<img src="../../assets/460c247cde6ade70b8e67fc04e6d41ab64547a028fbdcdcc75fd031371dce049.gif" alt="KCSC image">)
+가. 하중이 전달된 판내의 비균일 하중분포에 의한 판재의 국부항복 한계상태($`\phi = 0.95`$)
 
 $$
 R_n = [10 F_y t / (B/t)] B_p \le F_{yp} t_p B_p \tag{4.2-2}
 $$
 
-나. 전단항복(뚫림)의 한계상태(<img src="../../assets/460c247cde6ade70b8e67fc04e6d41ab64547a028fbdcdcc75fd031371dce049.gif" alt="KCSC image">)
+나. 전단항복(뚫림)의 한계상태($`\phi = 0.95`$)
 
 $$
 R_n = 0.6 F_y t [2t_p + 2B_{ep}] \tag{4.2-3}
 $$
 
-여기서, <img src="../../assets/acd64139cf52a38d72fd15b6797a3e28fc311ef107d85379e41b653ce16757e6.gif" alt="KCSC image">
+여기서, $`B_{ep} = 10B_p / (B/t) \le B_p`$
 
-<img src="../../assets/522ab80698c44b210a52a597247d7fb91c30e79ea7dc51c412f61a24d9eb24e5.gif" alt="KCSC image">인 경우와 <img src="../../assets/adae1e6a41878f5dec30b96900e3418f02b5c215963167329839c1425f69e786.gif" alt="KCSC image">인 경우 한계상태는 검토할 필요가 없다.
+$`B_p > (B - 2t)`$인 경우와 $`B_p < 0.85B`$인 경우 한계상태는 검토할 필요가 없다.
 
 다. 인장력을 받는 측벽의 한계상태의 경우, 설계강도는 측벽의 국부항복응력으로 한다. 압축력을 받는 측벽의 한계상태의 경우, 설계강도는 측벽의 국부항복응력, 측벽의 국부크리플링, 측벽의 국부좌굴 한계상태 일 때의 값 중에서 최솟값으로 한다.
 
-주강관과 지강관의 폭이 동일(<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image">)하지 않다면 이러한 한계상태는 검토할 필요가 없다.
+주강관과 지강관의 폭이 동일($`\beta = 1.0`$)하지 않다면 이러한 한계상태는 검토할 필요가 없다.
 
-(가) 측벽 국부항복의 한계상태(<img src="../../assets/291320c9d6224f1f3ff00c00edacda0cb72f2d24ccbb647a706862fa319d606c.gif" alt="KCSC image">)
+(가) 측벽 국부항복의 한계상태($`\phi = 1.0`$)
 
 $$
 R_n = 2 F_y t [5k + N] \tag{4.2-4}
@@ -952,7 +952,7 @@ $$
 
 여기서, $`\bar{k}`$ : 강관모서리의 외부반경, 명확하지 않을 경우에 1.5$`t_{\ddagger}`$로 한다.
 
-(나) T형 접합에서 측벽의 국부크리플링의 한계상태(<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
+(나) T형 접합에서 측벽의 국부크리플링의 한계상태($`\phi = 0.75`$)
 
 $$
 R_n = 1.6 t^2 [1 + 3N / (H - 3t)] (E F_y)^{0.5} Q_f \tag{4.2-5}
@@ -960,7 +960,7 @@ $$
 
 여기서, $`Q_i`$는 식 (4.2-22)에 따른다.
 
-(다) X형 접합에서 측벽의 국부좌굴의 한계상태(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)
+(다) X형 접합에서 측벽의 국부좌굴의 한계상태($`\phi = 0.90`$)
 
 $$
 R_n = [48 t^3 / (H - 3t)] (E F_y)^{0.5} Q_f \tag{4.2-6}
@@ -978,11 +978,11 @@ $$
 
 ##### 4.2.1.3 중공단면 폭의 중심에 종방향으로 분포된 횡방향 집중하중
 
-(1) 집중하중이 강관의 축에 직각방향으로 작용하고(또는 강관의 축방향에 직각인 분력을 가지거나), 강관의 축을 따라 강관의 지름 또는 폭의 중심에 종방향으로 분포되는 경우, 강관의 축에 직각방향의 설계강도 <img src="../../assets/5be26fb22a8d103707c5464260cac799243e9984b1180ccc619647d86783cb7c.gif" alt="KCSC image">은 주강관 소성화 한계상태에 대하여 다음과 같이 산정한다.
+(1) 집중하중이 강관의 축에 직각방향으로 작용하고(또는 강관의 축방향에 직각인 분력을 가지거나), 강관의 축을 따라 강관의 지름 또는 폭의 중심에 종방향으로 분포되는 경우, 강관의 축에 직각방향의 설계강도 $`\phi R_n`$은 주강관 소성화 한계상태에 대하여 다음과 같이 산정한다.
 
 ① 원형강관
 
-추가적인 제한요건 : T형 접합에 대하여 <img src="../../assets/cdb09143e8ccb37f67a76a26800a4ae32c84328347311b724ba4cdc875bdfb83.gif" alt="KCSC image">, X형 접합에 대하여 <img src="../../assets/92303ca20c0337587f2bfc18e9edf5fb738698f885b1a9581dcaec2aac40ee61.gif" alt="KCSC image">(<img src="../../assets/3785245b2e0b79f0c74c665cc146e4bcee384d98ac619ef3d5f43d3e4e760ec7.gif" alt="KCSC image">)
+추가적인 제한요건 : T형 접합에 대하여 $`D / t \le 50`$, X형 접합에 대하여 $`D / t \le 40`$($`\phi = 0.90`$)
 
 $$
 R_n = 5.5 F_y t^2 (1 + 0.25 N / D) Q_f \tag{4.2-8}
@@ -992,13 +992,13 @@ $$
 
 ② 각형강관
 
-추가적인 제한요건 : 하중을 받는 관 벽에 관한 <img src="../../assets/9a372f9e5efdb94e32beaff8ab99e28f265ecee2f76071a8a3905a48659922d2.gif" alt="KCSC image">(<img src="../../assets/0c82f560a3dab83100c931599e7eebfd690a831551c67e963c4c24cfd1f2d264.gif" alt="KCSC image">)
+추가적인 제한요건 : 하중을 받는 관 벽에 관한 $`B/t \le 40`$($`\phi = 1.00`$)
 
 $$
 R_n = [F_y t^2 / (1 - t_p / B)] [2N / B + 4(1 - t_p / B)^{0.5} Q_f] \tag{4.2-9}
 $$
 
-여기서,<img src="../../assets/972b550b4ece53f16965fb3e7517d4f6f93ece2d4006adef6345d3932c5f8aa2.gif" alt="KCSC image">,  $`U`$는 식 (4.2-24)에 따른다.
+여기서,$`Q_f = (1 - U^2)^{0.5}`$,  $`U`$는 식 (4.2-24)에 따른다.
 
 ##### 4.2.1.4 강관폭의 중심에 종방향으로 분포된 종방향 집중하중
 
@@ -1010,15 +1010,15 @@ $$
 
 ##### 4.2.1.5 각형강관의 단부 마구리판에 작용하는 축방향 집중하중
 
-(1) 강관의 단부가 마구리판으로 막힌 면에 부재축방향의 집중하중이 작용할 때, 설계강도 <img src="../../assets/5be26fb22a8d103707c5464260cac799243e9984b1180ccc619647d86783cb7c.gif" alt="KCSC image">은 전단뒴을 고려하여, 벽체의 국부항복(인장력 또는 압축력으로 인한)과 벽체의 국부 크리플링(압축력만으로 인한)의 한계상태에 대하여 다음과 같이 산정해야 한다.
+(1) 강관의 단부가 마구리판으로 막힌 면에 부재축방향의 집중하중이 작용할 때, 설계강도 $`\phi R_n`$은 전단뒴을 고려하여, 벽체의 국부항복(인장력 또는 압축력으로 인한)과 벽체의 국부 크리플링(압축력만으로 인한)의 한계상태에 대하여 다음과 같이 산정해야 한다.
 
-① 한 개의 벽체에 대한 국부항복 한계상태 (<img src="../../assets/0c82f560a3dab83100c931599e7eebfd690a831551c67e963c4c24cfd1f2d264.gif" alt="KCSC image">)
+① 한 개의 벽체에 대한 국부항복 한계상태 ($`\phi = 1.00`$)
 
 $$
 R_n = F_y t [5t_p + N] \le B F_y t \tag{4.2-11}
 $$
 
-② 한 개의 벽체에 대한 국부 크리플링 한계상태 (<img src="../../assets/5463982798c5e69e3c419fa72a8df9266019910331ae030ce2fd8db6824b6e7c.gif" alt="KCSC image">)
+② 한 개의 벽체에 대한 국부 크리플링 한계상태 ($`\phi = 0.75`$)
 
 $$
 R_n = 0.8t^2 [1 + (6N/B)(t/t_p)^{1.5}] [EF_y t_p / t]^{0.5} \tag{4.2-12}
@@ -1026,7 +1026,7 @@ $$
 
 (2) 위의 절차는, 집중하중이 마구리판(두께 $`t_p`$)을 통하여 2.5:1의 경사로 폭이 B인 강관의 두 벽체에 분포하여 전달된다고 가정한 것이다.
 
-(3) <img src="../../assets/85508fbfa8e40d81b9b43fe3246f04fc12b2fb9687879e5dfa65a866a7e026d5.gif" alt="KCSC image"> 인 경우, 강관의 설계강도는 4개의 벽체가 부담하는 값으로 한다.
+(3) $`5t_p + N \ge B`$ 인 경우, 강관의 설계강도는 4개의 벽체가 부담하는 값으로 한다.
 
 (4) <img src="../../assets/1f9764363ca65ab012fe6907417a58ba6b59fd78d16765ac8021cd4b7f927cfa.gif" alt="KCSC image"> 인 경우, 강관의 설계강도는 하중이 분포하는 2개의 벽체가 부담하는 값으로 한다.
 
@@ -1250,7 +1250,7 @@ $$
 
 (3) 측벽강도의 한계상태에 관하여 인장 지강관의 설계강도는 측벽 국부항복의 설계강도로 취급한다. 측벽강도의 한계상태에 관하여 압축 지강관의 설계강도는 측벽 국부항복응력과 측벽 국부크리플링강도 중에서 작은 값으로 한다. 90$`0`$보다 작은 지강관을 갖는 X형 접합에 대하여는, 주강관 측벽의 전단파괴에 관하여  KDS 14 31 10(4.3.2.1.2.5)에 추가적으로 검토해야 한다.
 
-주강관과 지강관이 같은 폭(<img src="../../assets/2bb96cad5936bcce87fba29cf8e587e80335d28fb8d587640861ff88f4eb0d6c.gif" alt="KCSC image">)이 아니라면 이 한계상태는 검토할 필요가 없다.
+주강관과 지강관이 같은 폭($`\beta = 1.0`$)이 아니라면 이 한계상태는 검토할 필요가 없다.
 
 ①  국부항복의 한계상태($`\phi = 1.00`$ )
 
