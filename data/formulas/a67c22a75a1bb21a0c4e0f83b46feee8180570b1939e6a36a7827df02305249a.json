@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "C = \\frac{W h^2}{16} \\sqrt{\\frac{g L}{2 \\pi} \\tan h \\frac{2 \\pi h}{L}} (1 + \\frac{4 \\pi h / L}{\\sin \\frac{4 \\pi h}{L}})"
+}
