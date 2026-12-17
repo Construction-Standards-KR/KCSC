@@ -1986,7 +1986,7 @@ $$
 
 <img src="../../assets/e0561cad99286e5e04dffe929ebea24966353211cca6b5a4931ea738bbe5d6a1.gif" alt="KCSC image"> : 4.3.3.1.8.2(3)에 규정된 비지지길이 한계 (mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 고려 대상 플랜지압축부의 비지지길이 내에서 작용하는 주축에 대한 휨모멘트 중 가장 큰 값 (N·mm)
+$`M_u`$ : 고려 대상 플랜지압축부의 비지지길이 내에서 작용하는 주축에 대한 휨모멘트 중 가장 큰 값 (N·mm)
 
 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image"> : 부록 B.2에 규정된 압축플랜지에 대한 항복모멘트 (N·mm)
 
@@ -2010,7 +2010,7 @@ $$
 
 <img src="../../assets/ec3c21dc6a9f572c325c972ce8fa597db4d44de06e451a7c6a1686201017dbb8.gif" alt="KCSC image"> : 식 (4.3-174) 또는 부록 식 (A.3.3-8)로부터 결정된 플랜지의 탄성 횡비틀림좌굴응력. 식 (A.3.3-8)은 웨브가 조밀 또는 비조밀인 직선 I-거더교에도 적용할 수 있다.
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 고려 대상 플랜지압축부의 비지지길이 내에서 작용하는 주축에 대한 휨모멘트 중 가장 큰 값
+$`M_u`$ : 고려 대상 플랜지압축부의 비지지길이 내에서 작용하는 주축에 대한 휨모멘트 중 가장 큰 값
 
 <img src="../../assets/44d5021aa7a819af80316c50936a57c5fa1ca70cca4e5cfc659841e8d067a5cd.gif" alt="KCSC image"> : 압축플랜지의 주축에 대한 탄성단면계수(=<img src="../../assets/2c1640c59cd1621d52c107c982156727146afd9ce3df9376842b1eff31cfbe5d.gif" alt="KCSC image">)(mm3)
 
@@ -2490,7 +2490,7 @@ $$
 
 $`M_n`$ : 4.3.3.1.7.1(2)에 규정된 공칭휨강도 (N·mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 4.3.3.1.1.6에 규정된 단면의 주축에 대한 휨모멘트 (N·mm)
+$`M_u`$ : 4.3.3.1.1.6에 규정된 단면의 주축에 대한 휨모멘트 (N·mm)
 
 <img src="../../assets/12ba387818fe208d4dd80b861067ed5975b954ce4c398f3cf5100aaa7db76a30.gif" alt="KCSC image"> : 부록 B.2에 규정된 인장플랜지에 관한 항복모멘트 (N·mm)
 
@@ -3784,7 +3784,7 @@ $$
 
 $`M_n`$ : 4.3.3.2.7.1(2)에 규정된 단면의 공칭휨강도 (N·mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 계수하중에 의한 단면의 주축에 대한 휨모멘트 (N·mm)
+$`M_u`$ : 계수하중에 의한 단면의 주축에 대한 휨모멘트 (N·mm)
 
 (2) 공칭휨강도
 
@@ -4618,7 +4618,7 @@ $$
 
 <img src="../../assets/eeaf68f124e3ffae863877a768c46215f585390fea103ae6a05fae8331f492d8.gif" alt="KCSC image"> : 4.1 또는 4.2에 따라 산정된 설계인장강도 또는 설계압축강도 (<img src="../../assets/a90572b1751d2d101685f8b5db7c12084ca16b97be03a692cbaa9fb9e911318d.gif" alt="KCSC image">)(N)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 하중조합으로 구한 소요휨강도 (N·mm)
+$`M_u`$ : 하중조합으로 구한 소요휨강도 (N·mm)
 
 <img src="../../assets/7b8a073adac35cb6d0bd737adfda692aebe12e7e71276fcf15d0ff822ee495d8.gif" alt="KCSC image"> : 4.3에 따라 산정된 설계휨강도(<img src="../../assets/5223438248e929b78bc7338242d09c29e89d494eb4f26b0b1396a208f8bad735.gif" alt="KCSC image">) (N·mm)
 
@@ -4764,7 +4764,7 @@ $`C_d`$ : 단곡률인 경우 1.0, 복곡률인 경우 2.0 (단, 변곡점에 �
 
 <img src="../../assets/78f7a4866bcab4285a04febf618886cd15b65d3ece36164941d1ea03203e5b87.gif" alt="KCSC image"> : 횡적 비지지길이 (mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 소요휨강도 (N·mm)
+$`M_u`$ : 소요휨강도 (N·mm)
 
 ###### 4.5.1.3.1.2 절점구속 가새
 
@@ -4834,7 +4834,7 @@ $`\dot{t}_s`$ : 웨브 보강재의 두께 (mm)
 
 <img src="../../assets/9fc43e5d9f942e7b56d05f1b84f95fa56717851d8c5d2a4ccca59e05857a0e6a.gif" alt="KCSC image"> : 웨브의 비틀림강성 (N·mm/rad)(웨브의 중간보강재가 있는 경우 이의 효과를 포함)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 소요휨강도 (N·mm)
+$`M_u`$ : 소요휨강도 (N·mm)
 
 만약, <img src="../../assets/71a6704e2b3a417049b8b23ef84254619ebbc1d52245e8eed2a8cc9cad6134df.gif" alt="KCSC image">이면, 식 (4.5-10)은 음수가 되는데, 이는 웨브의 비틀림강성이 부적절하기 때문에 보의 비틀림좌굴가새가 비효율적임을 가리킨다.
 
@@ -4866,7 +4866,7 @@ $$
 
 여기서, $`D`$ : 핀의 직경 (mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 설계하중에 의한 휨모멘트 (N·mm)
+$`M_u`$ : 설계하중에 의한 휨모멘트 (N·mm)
 
 $`V_u`$ : 설계하중에 의한 전단력 (N)
 
@@ -4876,7 +4876,7 @@ $`F_y`$ : 핀의 항복강도 (MPa)
 
 <img src="../../assets/68a38104967e934b4b9e0f5e25c09deb145f5cdd5db54083235fb7ecc6021bb5.gif" alt="KCSC image"> : 전단에 대한 저항계수로서 <img src="../../assets/68a38104967e934b4b9e0f5e25c09deb145f5cdd5db54083235fb7ecc6021bb5.gif" alt="KCSC image"><img src="../../assets/34a2698bf8963d1246483352cbaf1e67eb5ef28855ec39d226ebe3c35b1d1c78.gif" alt="KCSC image">1.0
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image">와 $`V_u`$는 동일한 단면에서 구한 값을 사용한다.
+$`M_u`$와 $`V_u`$는 동일한 단면에서 구한 값을 사용한다.
 
 ###### 4.5.2.2.2 지압
 
@@ -5620,7 +5620,7 @@ $$
 
 <img src="../../assets/11cc3a7f929db543d38b4bcfed30edb7f2a295ce68efcd99aa0a791996373c9e.gif" alt="KCSC image">: A.3의 규정에 따라 구한 압축플랜지 항복기준 공칭휨저항강도 (N·mm)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image">: 4.3.3.1.1.6의 규정에 따라 구한 강축에 대한 단면의 휨모멘트 (N·mm)
+$`M_u`$: 4.3.3.1.1.6의 규정에 따라 구한 강축에 대한 단면의 휨모멘트 (N·mm)
 
 <img src="../../assets/d673c0b4754e680b98fce0d3032db153402d5eec0d331ca4c3e7188437b31aca.gif" alt="KCSC image">: B.2의 규정으로 구한 압축플랜지 항복기준 항복모멘트 (N·mm)
 

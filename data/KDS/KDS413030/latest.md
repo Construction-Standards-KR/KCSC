@@ -1950,7 +1950,7 @@ $`B_2`$ : 구조물의 각층별로 정해지는 P-Δ 효과(골조효과)를 �
 
 <img src="../../assets/22afad9da4e9e3073fb90a64ab28edd15707fea62fc28d4fda771ca4f78ec057.gif" alt="KCSC image"> : 횡변위가 구속된 구조물에 대해 하중조합을 사용한 1차 탄성해석으로 구한 모멘트
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 2차효과(모멘트증폭효과)가 고려된 소요휨강도
+$`M_u`$ : 2차효과(모멘트증폭효과)가 고려된 소요휨강도
 
 <img src="../../assets/ec7a9c2a8ff7b5f082949dc12fa478c7d4d6183c842c12ec863d08df1dc31a00.gif" alt="KCSC image"> : 구조물에 횡변위가 발생하는 비횡구속골조에 계수하중을 적용하여 1차 탄성해석으로 구한 축력.
 
@@ -4730,7 +4730,7 @@ $$
 P_{nv2} = t_2 L F_{u2} \tag{4.8-26}
 $$
 
-<img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
+$`\phi = 0.65`$
 
 여기서, $`t_1`$, $`t_2`$ : 접합부재의 각 두께 (그림 4.8-12, 그림 4.8-13 참조)
 
@@ -4878,7 +4878,7 @@ $`R_1`$, $`R_2`$ : 그림 4.8-18의 외측 곡률반경
 
 (1) 전기저항(점)용접의 공칭전단강도 $`P_{n,v}`$이 장의 규정에 따라 산정한다.
 
-<img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
+$`\phi = 0.65`$
 
 ① 0.25 mm ≤t &lt; 3.56 mm 일 때
 

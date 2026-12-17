@@ -1602,7 +1602,7 @@ $$
 
 (1) 설계지압강도는 다음과 같이 결정하여야 한다.
 
-<img src="../../assets/d90e6d254476b4458364098a289bf58daf0a6e4be17a4f0410c06eb426681074.gif" alt="KCSC image">
+$`\phi = 0.65`$
 
 $$
 P_n = F_p d t \tag{4.2-6}

@@ -1068,7 +1068,7 @@ $$
 
 $`P_u`$ : 주강관의 소요압축강도(N); K-이음에서 $`P_u`$은 더 작은 압축응력을 갖는 이음부분에서 결정한다.(작은 $`U`$값)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
+$`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
 $`A_g`$ : 주강관의 총단면적 (mm2)
 
@@ -1186,7 +1186,7 @@ $$
 
 $`P_u`$ : 주강관의 소요축강도(<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">); 간격 K형 접합에서 $`P_u`$는 더 큰 압축응력을 갖는 연결부(접합부)분에서 결정한다.(더 큰 $`U`$값)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
+$`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
 $`A_g`$ : 주강관의 총단면적 (mm2)
 
@@ -1480,7 +1480,7 @@ $$
 
 $`P_u`$ : 주강관의 소요축강도 (N)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
+$`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
 $`A_g`$ : 주강관의 총단면적 (mm2)
 
@@ -1582,7 +1582,7 @@ $$
 
 $`P_u`$ : 주강관의 소요축강도 (<img src="../../assets/109b50e2c255027abfb89e5da8d01e4c873dbeace6cbc24075dfdcac8fb303bf.gif" alt="KCSC image">)
 
-<img src="../../assets/6971149f92c87615de9769b70c8c3df29ab3f7d1d2cb27e7fef7bf27aa8ad961.gif" alt="KCSC image"> : 주강관의 소요휨강도 (N·mm)
+$`M_u`$ : 주강관의 소요휨강도 (N·mm)
 
 $`A_g`$ : 주강관의 총단면적 (mm2)
 
