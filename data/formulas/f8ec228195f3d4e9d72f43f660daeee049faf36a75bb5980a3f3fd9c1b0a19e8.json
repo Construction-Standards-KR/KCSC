@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k_t = \\begin{cases} 1.4 & : \\text{경사지} \\\\ 1.4 + 3.6(\\phi_d - 0.05) \\le 3.2 & : \\text{언덕,산} \\end{cases}"
+}

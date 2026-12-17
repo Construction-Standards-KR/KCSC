@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "I_z = \\begin{cases} 0.1 \\left( \\frac{z}{Z_g} \\right)^{-\\alpha - 0.05} & , & z_b < z \\le Z_g \\\\ 0.1 \\left( \\frac{z_b}{Z_g} \\right)^{-\\alpha - 0.05} & , & z < z_b \\end{cases}"
+}

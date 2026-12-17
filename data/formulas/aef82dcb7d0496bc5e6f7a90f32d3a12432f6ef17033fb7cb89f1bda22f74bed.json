@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "k = \\begin{cases} 0.33 & : H \\geqq B \\\\ -0.33 & : H < B \\end{cases}"
+}

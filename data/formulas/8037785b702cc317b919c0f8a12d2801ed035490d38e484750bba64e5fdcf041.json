@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "S_D = \\frac{1}{\\left(1 + 4.0 \\frac{n_D B}{V_H}\\right) \\left(1 + 2.3 \\frac{n_D H}{V_H}\\right)}"
+}

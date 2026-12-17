@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "L_H = \\begin{cases} 100\\left(\\frac{H}{30}\\right)^{0.5} & , & 30\\text{m} < H \\le Z_g \\\\ 100 & , & H \\le 30\\text{m} \\end{cases}"
+}

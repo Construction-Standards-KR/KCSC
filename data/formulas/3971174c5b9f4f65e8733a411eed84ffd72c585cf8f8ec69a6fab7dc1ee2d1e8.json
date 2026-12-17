@@ -1,0 +1,8 @@
+{
+  "kind": "latex",
+  "model": "gemini-3.6-flash",
+  "reviewed": false,
+  "schema": 1,
+  "source": "gemini",
+  "value": "s = \\begin{cases} \\left( 1 - \\frac{|x|}{1.5 L^*} \\right) \\left( 1 - \\frac{z}{L_u} \\right) & : \\phi \\le 0.3 \\\\ \\left( 1 - \\frac{|x|}{1.5 L^*} \\right) \\left( 1 - \\frac{0.6 z}{H} \\right) & : \\phi > 0.3 \\end{cases}"
+}
