@@ -90,13 +90,13 @@ captured_blocks_sha256: "38c90e83f71ca4ca776543395666e45f9ed56c86c442283f033c55f
 
 (2) 각 영역별로 하류 하상에 미치는 에너지의 크기가 다르고, 따라서 세굴의 위험도가 다르기 때문에 바닥보호공의 설계도 이에 따라 달라진다.
 
-① I 영역(사류) : 하류수심 <img src="../../assets/84c5e9a345bb6e6451b93d719ebd8fe01fca850b3e309074f1f51b12e4afad57.png" alt="KCSC image">가 보의 하류 비탈 끝에서의 수심 <img src="../../assets/501b37158ad4e142fd02d41f6e676d637d72a402da86f55aae3a1adc369a996e.png" alt="KCSC image">에 대응하는 공액수심 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">보다 작은 경우로, 사류가 하류로 진행한다. 따라서 하상을 따라 고속의 흐름이 생기고 국부 세굴이 가장 크게 일어나는 수리영역이다.
+① I 영역(사류) : 하류수심 $`h_1`$가 보의 하류 비탈 끝에서의 수심 $`h_0`$에 대응하는 공액수심 $`h_2`$보다 작은 경우로, 사류가 하류로 진행한다. 따라서 하상을 따라 고속의 흐름이 생기고 국부 세굴이 가장 크게 일어나는 수리영역이다.
 
-② II 영역(완전 도수) : 하류수심 <img src="../../assets/84c5e9a345bb6e6451b93d719ebd8fe01fca850b3e309074f1f51b12e4afad57.png" alt="KCSC image">가 공액수심 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">와 일치하는 때로서 비탈 끝에서 도수가 일어나 에너지가 소멸되어, 가장 이상적인 감세가 생기는 수리영역이다.
+② II 영역(완전 도수) : 하류수심 $`h_1`$가 공액수심 $`h_2`$와 일치하는 때로서 비탈 끝에서 도수가 일어나 에너지가 소멸되어, 가장 이상적인 감세가 생기는 수리영역이다.
 
-③ III 영역(불완전 도수) : 하류수심 <img src="../../assets/84c5e9a345bb6e6451b93d719ebd8fe01fca850b3e309074f1f51b12e4afad57.png" alt="KCSC image">에 의한 수위가 보마루에서의 한계수심 <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">에 의한 수위보다 낮고, 비탈 끝에서의 수심 <img src="../../assets/501b37158ad4e142fd02d41f6e676d637d72a402da86f55aae3a1adc369a996e.png" alt="KCSC image">에 대응하는 공액수심 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">에 의한 수위보다 높은 경우이다. 이 영역에서는 최대유속이 바닥층의 흐름에서 나타나므로 바닥보호공법의 선정에 주의가 필요하다.
+③ III 영역(불완전 도수) : 하류수심 $`h_1`$에 의한 수위가 보마루에서의 한계수심 $`h_c`$에 의한 수위보다 낮고, 비탈 끝에서의 수심 $`h_0`$에 대응하는 공액수심 $`h_2`$에 의한 수위보다 높은 경우이다. 이 영역에서는 최대유속이 바닥층의 흐름에서 나타나므로 바닥보호공법의 선정에 주의가 필요하다.
 
-④ IV 영역(잠긴 흐름) : 보마루에서의 한계수심 <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">에 의한 수위보다 하류수심 <img src="../../assets/84c5e9a345bb6e6451b93d719ebd8fe01fca850b3e309074f1f51b12e4afad57.png" alt="KCSC image">에 의한 수위가 더 높은 경우로 잠긴 흐름이다. 이 경우는 최대유속이 수면 부근에 나타나 국부세굴의 위험이 가장 낮다.
+④ IV 영역(잠긴 흐름) : 보마루에서의 한계수심 $`h_c`$에 의한 수위보다 하류수심 $`h_1`$에 의한 수위가 더 높은 경우로 잠긴 흐름이다. 이 경우는 최대유속이 수면 부근에 나타나 국부세굴의 위험이 가장 낮다.
 
 ⑤ V 영역(게이트 부분개방시의 사류) : 게이트 부분개방에 따른 부정류 흐름으로 사류가 하류로 진행하며, 개방시간이 길어질수록 사류에 의한 국부세굴의 영향이 커진다.
 
@@ -108,17 +108,17 @@ captured_blocks_sha256: "38c90e83f71ca4ca776543395666e45f9ed56c86c442283f033c55f
 
 (1) 설계를 착수하기 전에 주어진 보의 높이와 유량에 따라서 하류하천의 유수영역이 어떻게 달라지는가 판정하여야 한다.
 
-(2) 보의 높이 <img src="../../assets/9acc3a6df0e20fb0e18e2f4b69b54db20960ec46e47936cc961ae28ad28f6813.png" alt="KCSC image">와 단위나비당 유량 <img src="../../assets/f37294cd40ea0c14f3bd2564d92aad37fb55c0fc8b9161d15654b4c3276d22d5.png" alt="KCSC image">에 대응하는 한계수심 <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">하류 공액수심 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 관계로서 유수영역을 판정할 수 있다.
+(2) 보의 높이 $`D`$와 단위나비당 유량 $`q`$에 대응하는 한계수심 $`h_c`$하류 공액수심 $`h_2`$의 관계로서 유수영역을 판정할 수 있다.
 
-① 그림에서 <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선은 단위나비당 유량에 대응하는 한계수심 <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">를 보의 높이 <img src="../../assets/9acc3a6df0e20fb0e18e2f4b69b54db20960ec46e47936cc961ae28ad28f6813.png" alt="KCSC image">와 합한 값으로, 이보다 하류수위가 높으면 잠긴 흐름이 된다. 그리고 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선은 단위나비당 유량 <img src="../../assets/f37294cd40ea0c14f3bd2564d92aad37fb55c0fc8b9161d15654b4c3276d22d5.png" alt="KCSC image">에 대응한 보의 높이 <img src="../../assets/9acc3a6df0e20fb0e18e2f4b69b54db20960ec46e47936cc961ae28ad28f6813.png" alt="KCSC image">에 대한 완전월류시의 공액수심을 나타내며, <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">의 실선은 단위나비당 유량 <img src="../../assets/f37294cd40ea0c14f3bd2564d92aad37fb55c0fc8b9161d15654b4c3276d22d5.png" alt="KCSC image">에 대응하는 한계수심이다.
+① 그림에서 $`D+h_c`$의 점선은 단위나비당 유량에 대응하는 한계수심 $`h_c`$를 보의 높이 $`D`$와 합한 값으로, 이보다 하류수위가 높으면 잠긴 흐름이 된다. 그리고 $`h_2`$의 실선은 단위나비당 유량 $`q`$에 대응한 보의 높이 $`D`$에 대한 완전월류시의 공액수심을 나타내며, $`h_c`$의 실선은 단위나비당 유량 $`q`$에 대응하는 한계수심이다.
 
-② <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선과의 교점으로 구해지는 유량보다 큰 유량에 있어서는 완전 도수가 일어나지 않는다.
+② $`D+h_c`$의 점선과 $`h_2`$의 실선과의 교점으로 구해지는 유량보다 큰 유량에 있어서는 완전 도수가 일어나지 않는다.
 
-③ <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선과의 교점으로 구해지는 유량보다 작은 유량에 있어서 그 유량이 <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선으로 둘러싸인 범위안에 있는 경우는 잠긴 흐름이 되고 고속 흐름이 바닥층에 생긴다.
+③ $`D+h_c`$의 점선과 $`h_2`$의 실선과의 교점으로 구해지는 유량보다 작은 유량에 있어서 그 유량이 $`D+h_c`$의 점선과 $`h_2`$의 실선으로 둘러싸인 범위안에 있는 경우는 잠긴 흐름이 되고 고속 흐름이 바닥층에 생긴다.
 
-④ <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선과의 교점으로 구해지는 유량보다 작은 유량에 있어서 그 유량이 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선과 <img src="../../assets/329717967e4acfae0536c3cb400373ab5a987fd44ece777e98b3737938e9837a.png" alt="KCSC image">의 실선으로 둘러싸인 범위안에 있는 영역은 노출사류가 진행하거나 파상 흐름이 된다.
+④ $`D+h_c`$의 점선과 $`h_2`$의 실선과의 교점으로 구해지는 유량보다 작은 유량에 있어서 그 유량이 $`h_2`$의 실선과 $`h_c`$의 실선으로 둘러싸인 범위안에 있는 영역은 노출사류가 진행하거나 파상 흐름이 된다.
 
-⑤ <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선과의 교점으로 구해지는 유량보다 큰 유량에 있어서 <img src="../../assets/f7230536e5a41008a376c60cd9db85e0a6b5bcdf2126f4460ec4e18a24bb5bf9.png" alt="KCSC image">의 점선과 <img src="../../assets/cd621ab748bea2a408c09dbcd30f3d367ca6a60df9975722f20a4537156f9a40.png" alt="KCSC image">의 실선으로 둘러싸인 범위안에 있는 영역은 파상 흐름이 된다.
+⑤ $`D+h_c`$의 점선과 $`h_2`$의 실선과의 교점으로 구해지는 유량보다 큰 유량에 있어서 $`D+h_c`$의 점선과 $`h_2`$의 실선으로 둘러싸인 범위안에 있는 영역은 파상 흐름이 된다.
 
 (3) 바닥보호공의 설계에 있어서는 평수량에서 설계 홍수량까지 몇 개의 유량에 대해 하류수심을 구하고, 바닥보호공 설계상 가장 위험한 경우를 찾아서 검토하여야 하며, 게이트 조작에 따른 노출사류 발생의 위험성도 검토하여야 한다.
 
@@ -180,7 +180,7 @@ captured_blocks_sha256: "38c90e83f71ca4ca776543395666e45f9ed56c86c442283f033c55f
 
 (1) 물방석
 
-① 보 하류 비탈 끝에 정수지를 만들어 이 정수지로 수세를 감쇄하는 공법이다. 비탈 끝에서 발생하는 사류수심(<img src="../../assets/501b37158ad4e142fd02d41f6e676d637d72a402da86f55aae3a1adc369a996e.png" alt="KCSC image">)에 대응하는 도수심(<img src="../../assets/4067183dc5c87f421d2abf1c4c943b6438f59d48128386e70c77973e7250d535.png" alt="KCSC image">)이 하류측 하천수심(<img src="../../assets/cfa15512f482c797b631a9666f99d8760f6bc3365337a2c6c75590434993b15a.png" alt="KCSC image">)보다 높은 상태일 때 유효한 것으로 설계를 잘못하면 효과가 작다.
+① 보 하류 비탈 끝에 정수지를 만들어 이 정수지로 수세를 감쇄하는 공법이다. 비탈 끝에서 발생하는 사류수심($`h_0`$)에 대응하는 도수심(<img src="../../assets/4067183dc5c87f421d2abf1c4c943b6438f59d48128386e70c77973e7250d535.png" alt="KCSC image">)이 하류측 하천수심(<img src="../../assets/cfa15512f482c797b631a9666f99d8760f6bc3365337a2c6c75590434993b15a.png" alt="KCSC image">)보다 높은 상태일 때 유효한 것으로 설계를 잘못하면 효과가 작다.
 
 ② 물방석을 만들자면 보의 비탈 끝을 하류측 하상보다 깊이 파서 정수지를 만드는 것과 부언(end sill, 끝턱)을 설치하는 방법이 있다. 후자는 부언의 비탈 끝이 다시 패일위험이 있으므로 전자가 더 바람직하다.
 
