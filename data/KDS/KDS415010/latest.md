@@ -118,7 +118,7 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 ##### 3.1.4.3 습윤계수 <img src="../../assets/13a1fcd5addaa66a8ddaefebd7d940adadd06c8317d08c773b5b5ea9bf39dd73.gif" alt="KCSC image">
 
-(1) 구조부재의 기준허용응력은 건조사용조건에 근거한 값이다. 구조부재의 사용함수율이 건조사용조건보다 높은 경우 기준허용응력에 표 3.1-8에 명시된 습윤계수 <img src="../../assets/79b3890993b915ec71f7bd24affcae87bc883daf7488f6ed90a94c92176779da.gif" alt="KCSC image">을 적용하여 보정한다.
+(1) 구조부재의 기준허용응력은 건조사용조건에 근거한 값이다. 구조부재의 사용함수율이 건조사용조건보다 높은 경우 기준허용응력에 표 3.1-8에 명시된 습윤계수 $`C_M`$을 적용하여 보정한다.
 
 <table><caption>표 3.1-8 습윤계수, <code>C_N</code></caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 두께 </td> <td colspan="6"> 습윤계수, <code>C_N</code> </td></tr><tr> <td> <code>F_b</code> </td> <td> <code>F_t</code> </td> <td> <code>F_p</code> </td> <td> <code>F_{n\perp}</code> </td> <td> <code>F_{r}</code> </td> <td> <code>E</code> </td></tr><tr> <td rowspan="2"> 육안등급 구조재 </td> <td> 89mm 이하 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.97 </td> <td> 0.67 </td> <td> 0.8 </td> <td> 0.9 </td></tr><tr> <td> 114mm 이상 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 0.67 </td> <td> 0.91 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 기계등급구조재 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.8 </td> <td> － </td> <td> － </td> <td> 0.9 </td></tr></tbody></table>
 
