@@ -4410,7 +4410,7 @@ $`\phi = 0.50`$
 
 $`d_e`$ : 용융 영역의 유효지름
 
-= <img src="../../assets/66b4add8b43d92fe6de31d857d9e93173e18b559cfecc6f8554464e9888011a2.gif" alt="KCSC image">                          (4.8-8)
+= $`0.7d - 1.5t \le 0.55d`$                          (4.8-8)
 
 여기서, $`d`$ : 아크점용접의 표면 지름
 
@@ -4428,7 +4428,7 @@ $`F_{rr}`$ : 용접재의 인장강도
 
 $`d_a`$ : 두께 t의 중간에서의 아크점용접의 평균지름
 
-여기서, $`d_a`$는 지지판 위에 단일 박판 혹은 4장이 넘지 않는 다중 박판 접합인 경우에, <img src="../../assets/a001bf7dd402e80784e0baaa9d99ecc5f972edfe2085b8b5c938e30685b29383.gif" alt="KCSC image">로 계산한다(지름의 정의는 그림 4.8-5과 4.8-6을 참조).
+여기서, $`d_a`$는 지지판 위에 단일 박판 혹은 4장이 넘지 않는 다중 박판 접합인 경우에, $`d_a = (d - t)`$로 계산한다(지름의 정의는 그림 4.8-5과 4.8-6을 참조).
 
 $`E`$ : 강재의 탄성계수
 
@@ -4450,7 +4450,7 @@ $`t_{\ddagger}`$ : 단일 용접 시트의 모재 두께(도금 두께 제외)
 
 $`d_a`$ : 두께 t의 중간에서의 아크점용접의 평균지름(지름의 정의는 그림 4.8-7 참조)
 
-= <img src="../../assets/3fe41b66f26e88fc919ab2baf011c82efc554d32af76abbeca3c4da43b2009b6.gif" alt="KCSC image">                                   (4.8-10)
+= $`(d - t)`$                                   (4.8-10)
 
 여기서, $`d`$ : 아크점용접의 표면 지름
 
@@ -4458,9 +4458,9 @@ $`F_u`$ : 3.2 또는 3.3에 따라 결정된 인장강도
 
 추가적으로 다음과 같은 제한을 적용한다.
 
-가. <img src="../../assets/963dceb19eef773aa7fbb1e9d3589c27348afc822664b4b89ffa2e68b975d9d0.gif" alt="KCSC image"> 400 MPa
+가. $`F_u \le`$ 400 MPa
 
-나. <img src="../../assets/b6c7d234a5da2be339c954147001701874bd1c294592eb17e8d27f69c60a2010.gif" alt="KCSC image">
+나. $`F_{yy} = F_u`$
 
 다. 0.70 mm ≤ $`t_{\ddagger}`$ ≤ 1.60 mm
 
@@ -4492,7 +4492,7 @@ $`\phi = 0.50`$
 
 추가적으로 다음과 같은 제한을 적용한다.
 
-가. <img src="../../assets/ac4296cd99283cd5df06e07af01237263d48355fbc08e14f44070c47fe9542f2.gif" alt="KCSC image"> ≤ 13.3 kN,
+가. $`t d_a F_u`$ ≤ 13.3 kN,
 
 나. $`F_{rr}`$ ≥  410 MPa,
 
@@ -4514,17 +4514,17 @@ $`\phi = 0.50`$
 
 전단과 인장의 조합력을 받는 아크점용접 접합의 경우 다음의 상호작용 검토를 해야 한다.
 
-<img src="../../assets/373e4aa0e87ecf976551e95e9afe18faade46be315cf43646c3230debd2782a4.gif" alt="KCSC image">인 경우 상호작용 검토 불필요
+$`\left( \frac{T_u}{\phi P_{nt}} \right)^{1.5} \le 1.5`$인 경우 상호작용 검토 불필요
 
-<img src="../../assets/87309b81a00c0ec221ef1ecb447d758744ffab1e68e2e51597090e97cda6d5b0.gif" alt="KCSC image"> 인 경우  <img src="../../assets/ca8888d60f55d9f6b36477573b90afe6aba4914189adcc728cb19186ed6a8e05.gif" alt="KCSC image">     (4.8-13)
+$`\left( \frac{T_u}{\phi P_{nt}} \right)^{1.5} > 1.5`$ 인 경우  $`\left( \frac{V_u}{\phi P_{nv}} \right)^{1.5} + \left( \frac{T_u}{\phi P_{nt}} \right)^{1.5} \le 1`$     (4.8-13)
 
 여기서, $`T_u`$ : 하중조합에 따른 연결 파스너 별 소요인장강도
 
 $`V_u`$ : 하중조합에 따른 연결 파스너 별 소요전단강도
 
-<img src="../../assets/42851a936db42f04501e728068f6127849d6802e59ccaf38e2740bb79b7a8f5c.gif" alt="KCSC image"> : 4.8.2.2(3)의 설계인장강도
+$`\phi P_{nt}`$ : 4.8.2.2(3)의 설계인장강도
 
-<img src="../../assets/c563939494bd5be8d5607fa3768a705445feed8249e63743f598486bf3a74fca.gif" alt="KCSC image"> : 4.8.2.2(2)의 설계전단강도
+$`\phi P_{nv}`$ : 4.8.2.2(2)의 설계전단강도
 
 추가적으로 다음과 같은 제한을 만족하여야 한다.
 
@@ -4532,9 +4532,9 @@ $`V_u`$ : 하중조합에 따른 연결 파스너 별 소요전단강도
 
 나. $`F_{rr}`$ ≥  410 MPa,
 
-다. <img src="../../assets/ac4296cd99283cd5df06e07af01237263d48355fbc08e14f44070c47fe9542f2.gif" alt="KCSC image"> ≤ 13.3 kN,
+다. $`t d_a F_u`$ ≤ 13.3 kN,
 
-라. <img src="../../assets/1ad7d7f41353c55e7a2ece92a1e0399de2947756a5bced7cc40c400a28ff0b59.gif" alt="KCSC image"> ≥ 1.02,
+라. $`F_u / F_y`$ ≥ 1.02,
 
 마. 11.9 mm ≤ $`d`$ ≤ 25.9 mm.
 
@@ -4590,7 +4590,7 @@ $`L`$ : 반원형 단부를 제외한 봉합용접의 길이
 
 $`d_a`$ : 아크봉합용접의 평균 폭
 
-= <img src="../../assets/3fe41b66f26e88fc919ab2baf011c82efc554d32af76abbeca3c4da43b2009b6.gif" alt="KCSC image"> 단일 또는 이중 박판인 경우             (4.8-17)
+= $`(d - t)`$ 단일 또는 이중 박판인 경우             (4.8-17)
 
 $`F_u`$, $`F_{rr}`$, $`t_{\ddagger}`$ 의 정의는 4.8.2.2(2)①절을 참조
 
@@ -4608,7 +4608,7 @@ $`\phi = 0.70`$
 
 $`d_a`$ : 두께 중간 지점에서의 아크봉합용접의 평균 폭(폭의 정의는 그림 4.8-10 참조)
 
-= <img src="../../assets/3fe41b66f26e88fc919ab2baf011c82efc554d32af76abbeca3c4da43b2009b6.gif" alt="KCSC image">                                    (4.8-19)
+= $`(d - t)`$                                    (4.8-19)
 
 여기서, $`d`$ : 아크봉합용접의 표면 폭
 
