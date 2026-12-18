@@ -1,19 +1,8 @@
 {
   "counts": {
-    "blank_image": 10,
     "unpaired_visible_delimiter": 19
   },
   "issues": [
-    {
-      "asset": "61b72fc0b1d6ddde1ad2493115349abeb78d64aa94474a3f9a7f0a15fc20d1cf.gif",
-      "file": "KCS/KCS413304/revisions/2021-08-13-4591.md",
-      "kind": "blank_image",
-      "line": 139,
-      "size": [
-        25,
-        23
-      ]
-    },
     {
       "file": "KCS/KCS671010/revisions/2018-04-24-1127.md",
       "kind": "unpaired_visible_delimiter",
@@ -43,66 +32,6 @@
       "kind": "unpaired_visible_delimiter",
       "latex": "(t-6)]",
       "line": 755
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
-    },
-    {
-      "asset": "e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif",
-      "file": "KDS/KDS241220/revisions/2021-04-12-4183.md",
-      "kind": "blank_image",
-      "line": 273,
-      "size": [
-        1,
-        1
-      ]
     },
     {
       "file": "KDS/KDS241421/revisions/2025-08-22-5741.md",
@@ -147,26 +76,6 @@
       "line": 891
     },
     {
-      "asset": "bd03de2ce8d83532c02d39cc4d0eeddf269dd8467c0754dadc7987bf32969ea2.gif",
-      "file": "KDS/KDS241710/revisions/2018-08-30-2494.md",
-      "kind": "blank_image",
-      "line": 223,
-      "size": [
-        10,
-        8
-      ]
-    },
-    {
-      "asset": "675c7264b1a48865ba396f55f4ced73db9b2d52040a8d3f4b6088708cd23438f.gif",
-      "file": "KDS/KDS411200/revisions/2022-10-11-5022.md",
-      "kind": "blank_image",
-      "line": 1073,
-      "size": [
-        42,
-        19
-      ]
-    },
-    {
       "file": "KDS/KDS413030/revisions/2022-10-11-5013.md",
       "kind": "unpaired_visible_delimiter",
       "latex": "\\frac{n\\sum R_{t,i}R_{n,i}-(\\sum R_{t,i})\\sum R_{n,i})}{\\sqrt{n(\\sum R_{t,i}^2)-(\\sum R_{t,i})^2}\\sqrt{n(\\sum R_{n,i}^2)-(\\sum R_{n,i})^2}}",
@@ -183,16 +92,6 @@
       "kind": "unpaired_visible_delimiter",
       "latex": "0.8 W)",
       "line": 315
-    },
-    {
-      "asset": "5dfe9edddb79a0cde461cd69663665590e733f9ff3f97c245e8e2d7daaa7cd32.gif",
-      "file": "KDS/KDS423000/revisions/2022-10-11-5048.md",
-      "kind": "blank_image",
-      "line": 567,
-      "size": [
-        1,
-        1
-      ]
     },
     {
       "file": "KDS/KDS471015/revisions/2019-04-08-3212.md",

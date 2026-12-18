@@ -1070,7 +1070,7 @@ $`S_s = C_s \cdot S_f`$ (kN/m2)                    (4.4-1)
 
 <img src="../../assets/2bebed661445c1d5cfbdbc83a7d092bd94a49d732b0585de55fc7734f7cbd952.png" alt="KCSC image">
 
-<img src="../../assets/675c7264b1a48865ba396f55f4ced73db9b2d52040a8d3f4b6088708cd23438f.gif" alt="KCSC image">   그림 4.6-2 몰림적설 깊이 $`h_d`$
+   그림 4.6-2 몰림적설 깊이 $`h_d`$
 
 ##### 4.6.1.3 인접한 구조물이나 주위환경
 
