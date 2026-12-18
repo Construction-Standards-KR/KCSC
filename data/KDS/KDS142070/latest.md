@@ -308,17 +308,69 @@ $$
 
 (1)주열대는 내부 받침부의 부계수휨모멘트를 표 4.1-2의 비율로 분배한 휨모멘트에 견디도록 설계하여야 한다.
 
-<table><caption>표 4.1-2 주열대 내부 받침부의 분배백분율(%)</caption><tbody><tr> <td> <code>l_2/l_1</code> </td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td> (<code>\alpha_1 l_2/l_1</code>)＝0 </td> <td> 75 </td> <td> 75 </td> <td> 75 </td></tr><tr> <td> (<code>\alpha_1 l_2/l_1</code>)≥1.0 </td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="4"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
+<table><caption>표 4.1-2 주열대 내부 받침부의 분배백분율(%)</caption><tbody><tr> <td>
+
+$`l_2/l_1`$
+
+</td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td>
+
+($`\alpha_1 l_2/l_1`$)＝0
+
+</td> <td> 75 </td> <td> 75 </td> <td> 75 </td></tr><tr> <td>
+
+($`\alpha_1 l_2/l_1`$)≥1&#46;0
+
+</td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="4"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
 
 (2)주열대는 외부 받침부의 부계수휨모멘트를 표 4.1-3의 비율로 분배한 휨모멘트에 견디도록 설계하여야 한다.
 
-<table><caption>표 4.1-3 주열대 외부 받침부의 분배배분율(%)</caption><tbody><tr> <td colspan="2"> <code>l_2/l_1</code> </td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td rowspan="2"> (<code>\alpha_1 l_2/l_1</code>)＝0 </td> <td> <code>\beta_t</code>＝0 </td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td> <code>\beta_t</code>≥2.5 </td> <td> 75 </td> <td> 75 </td> <td> 75 </td></tr><tr> <td rowspan="2"> (<code>\alpha_1 l_2/l_1</code>)≥1.0 </td> <td> <code>\beta_t</code>＝0 </td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td> <code>\beta_t</code>≥2.5 </td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="5"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
+<table><caption>표 4.1-3 주열대 외부 받침부의 분배배분율(%)</caption><tbody><tr> <td colspan="2">
+
+$`l_2/l_1`$
+
+</td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td rowspan="2">
+
+($`\alpha_1 l_2/l_1`$)＝0
+
+</td> <td>
+
+$`\beta_t`$＝0
+
+</td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td>
+
+$`\beta_t`$≥2&#46;5
+
+</td> <td> 75 </td> <td> 75 </td> <td> 75 </td></tr><tr> <td rowspan="2">
+
+($`\alpha_1 l_2/l_1`$)≥1&#46;0
+
+</td> <td>
+
+$`\beta_t`$＝0
+
+</td> <td> 100 </td> <td> 100 </td> <td> 100 </td></tr><tr> <td>
+
+$`\beta_t`$≥2&#46;5
+
+</td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="5"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
 
 (3)$`M_o`$ 계산에 사용한 경간 $`l_2`$의 3/4 이상이 기둥이나 벽체로 지지되는 경우, 부모멘트는 $`l_2`$를 따라 균등하게 분포한다고 간주할 수 있다.
 
 (4)주열대는 정계수휨모멘트를 표 4.1-4의 비율로 분배한 휨모멘트에 견디도록 설계하여야 한다.
 
-<table><caption>표 4.1-4 주열대 중앙부의 분배백분율(%)</caption><tbody><tr> <td> <code>l_2/l_1</code> </td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td> (<code>\alpha_1 l_2/l_1</code>)＝0 </td> <td> 60 </td> <td> 60 </td> <td> 60 </td></tr><tr> <td> (<code>\alpha_1 l_2/l_1</code>)≥1.0 </td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="4"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
+<table><caption>표 4.1-4 주열대 중앙부의 분배백분율(%)</caption><tbody><tr> <td>
+
+$`l_2/l_1`$
+
+</td> <td> 0.5 </td> <td> 1.0 </td> <td> 2.0 </td></tr><tr> <td>
+
+($`\alpha_1 l_2/l_1`$)＝0
+
+</td> <td> 60 </td> <td> 60 </td> <td> 60 </td></tr><tr> <td>
+
+($`\alpha_1 l_2/l_1`$)≥1&#46;0
+
+</td> <td> 90 </td> <td> 75 </td> <td> 45 </td></tr><tr> <td colspan="4"> 위의 값 사이에서는 직선보간법을 적용한다. </td></tr></tbody></table>
 
 (5)받침부 사이에 보가 있는 슬래브의 주열대는 보가 부담하지 않는 주열대 휨모멘트에 견디도록 설계하여야 한다.
 
@@ -734,10 +786,234 @@ $`M_b = C_B w_u l_2^2`$               부록 식 (4.2-2)
 
 (3)단변 보에 작용하는 단위길이당 등가 등분포하중은 $`w_{u}l_{1}/3`$으로 계산하여야 한다.
 
-<table><caption>부록 표 4-1 슬래브의 부모멘트에 대한 계수<code>\omega_u</code>는 등분포 고정하중과 활하중에 하중계수를 곱한 합(<code>\omega_u = 1.2D + 1.6L</code>)</caption><tbody><tr> <td rowspan="4"> <code>m = l_1/l_2</code> </td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td> <code>C_A</code>neg 1.00  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.045   0.045 </td> <td colspan="3">     0.076 </td> <td colspan="3"> 0.050   0.050 </td> <td colspan="3"> 0.075     </td> <td colspan="3"> 0.071     </td> <td colspan="3">     0.071 </td> <td colspan="3"> 0.033   0.061 </td> <td colspan="3"> 0.061   0.033 </td></tr><tr> <td> <code>C_A</code>neg 0.95  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.050   0.041 </td> <td colspan="3">     0.072 </td> <td colspan="3"> 0.055   0.045 </td> <td colspan="3"> 0.079     </td> <td colspan="3"> 0.075     </td> <td colspan="3">     0.067 </td> <td colspan="3"> 0.038   0.056 </td> <td colspan="3"> 0.065   0.029 </td></tr><tr> <td> <code>C_A</code>neg 0.90  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.055   0.037 </td> <td colspan="3">     0.070 </td> <td colspan="3"> 0.060   0.040 </td> <td colspan="3"> 0.080     </td> <td colspan="3"> 0.079     </td> <td colspan="3">     0.062 </td> <td colspan="3"> 0.043   0.052 </td> <td colspan="3"> 0.068   0.025 </td></tr><tr> <td> <code>C_A</code>neg 0.85  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.060   0.031 </td> <td colspan="3">     0.065 </td> <td colspan="3"> 0066   0.034 </td> <td colspan="3"> 0.082     </td> <td colspan="3"> 0.083     </td> <td colspan="3">     0.057 </td> <td colspan="3"> 0.049   0.046 </td> <td colspan="3"> 0.072   0.021 </td></tr><tr> <td> <code>C_A</code>neg 0.80  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.065   0.027 </td> <td colspan="3">     0.061 </td> <td colspan="3"> 0.071   0.029 </td> <td colspan="3"> 0.083     </td> <td colspan="3"> 0.086     </td> <td colspan="3">     0.051 </td> <td colspan="3"> 0.055   0.041 </td> <td colspan="3"> 0.075   0.017 </td></tr><tr> <td> <code>C_A</code>neg 0.75  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.069   0.022 </td> <td colspan="3">     0.056 </td> <td colspan="3"> 0.076   0.024 </td> <td colspan="3"> 0.085     </td> <td colspan="3"> 0.088     </td> <td colspan="3">     0.044 </td> <td colspan="3"> 0.061   0.036 </td> <td colspan="3"> 0.078   0.014 </td></tr><tr> <td> <code>C_A</code>neg 0.70  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.074   0.017 </td> <td colspan="3">     0.050 </td> <td colspan="3"> 0.081   0.019 </td> <td colspan="3"> 0.086     </td> <td colspan="3"> 0.091     </td> <td colspan="3">     0.038 </td> <td colspan="3"> 0.068   0.029 </td> <td colspan="3"> 0.081   0.011 </td></tr><tr> <td> <code>C_A</code>neg 0.65  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.077   0.014 </td> <td colspan="3">     0.043 </td> <td colspan="3"> 0.085   0.015 </td> <td colspan="3"> 0.087     </td> <td colspan="3"> 0.093     </td> <td colspan="3">     0.031 </td> <td colspan="3"> 0.074   0.024 </td> <td colspan="3"> 0.083   0.008 </td></tr><tr> <td> <code>C_A</code>neg 0.60  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3">     0.035 </td> <td colspan="3"> 0.089   0.011 </td> <td colspan="3"> 0.088     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.024 </td> <td colspan="3"> 0.080   0.018 </td> <td colspan="3"> 0.085   0.006 </td></tr><tr> <td> <code>C_A</code>neg 0.55  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.084   0.007 </td> <td colspan="3">     0.028 </td> <td colspan="3"> 0.092   0.008 </td> <td colspan="3"> 0.089     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.019 </td> <td colspan="3"> 0.085   0.014 </td> <td colspan="3"> 0.086   0.005 </td></tr><tr> <td> <code>C_A</code>neg 0.50  <code>C_B</code>neg </td> <td colspan="3">   </td> <td colspan="3"> 0.086   0.006 </td> <td colspan="3">     0.022 </td> <td colspan="3"> 0.094   0.006 </td> <td colspan="3"> 0.090     </td> <td colspan="3"> 0.097     </td> <td colspan="3">     0.014 </td> <td colspan="3"> 0.089   0.010 </td> <td colspan="3"> 0.088   0.003 </td></tr><tr> <td colspan="28"> * 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다. 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다. * <code>C_A</code>는 짧은 경간 구속단부에서 부모멘트계수이고, <code>C_B</code>는 긴 경간 구속단부에서 부모멘트게수이다(구속이 1변에만 이루어진 경우는 구속단부에서 부모멘트계수이다). </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>부록 표 4-2 슬래브의 고정하중에 의한 정모멘트계수<code>\omega_u</code>는 등분포 고정하중과 활하중에 하중계수를 곱한 합(<code>\omega_u = 1.2D</code>)</caption><tbody><tr> <td rowspan="4"> <code>m = l_1/l_2</code> </td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td> <code>C_A</code>DL 1.00 <code>C_B</code>DL </td> <td colspan="3"> 0.036   0.036 </td> <td colspan="3"> 0.018   0.018 </td> <td colspan="3"> 0.018   0.027 </td> <td colspan="3"> 0.027   0.027 </td> <td colspan="3"> 0.027   0.018 </td> <td colspan="3"> 0.033   0.027 </td> <td colspan="3"> 0.027   0.033 </td> <td colspan="3"> 0.020   0.023 </td> <td colspan="3"> 0.023   0.020 </td></tr><tr> <td> <code>C_A</code>DL 0.95 <code>C_B</code>DL </td> <td colspan="3"> 0.040   0.033 </td> <td colspan="3"> 0.020   0.016 </td> <td colspan="3"> 0.021   0.025 </td> <td colspan="3"> 0.030   0.024 </td> <td colspan="3"> 0.028   0.015 </td> <td colspan="3"> 0.036   0.024 </td> <td colspan="3"> 0.031   0.031 </td> <td colspan="3"> 0.022   0.021 </td> <td colspan="3"> 0.024   0.017 </td></tr><tr> <td> <code>C_A</code>DL 0.90 <code>C_B</code>DL </td> <td colspan="3"> 0.045   0.029 </td> <td colspan="3"> 0.022   0.014 </td> <td colspan="3"> 0.025   0.024 </td> <td colspan="3"> 0.033   0.022 </td> <td colspan="3"> 0.029   0.013 </td> <td colspan="3"> 0.039   0.021 </td> <td colspan="3"> 0.025   0.028 </td> <td colspan="3"> 0.025   0.019 </td> <td colspan="3"> 0.026   0.015 </td></tr><tr> <td> <code>C_A</code>DL 0.85 <code>C_B</code>DL </td> <td colspan="3"> 0.050   0.026 </td> <td colspan="3"> 0.024   0.012 </td> <td colspan="3"> 0.029   0.022 </td> <td colspan="3"> 0.036   0.019 </td> <td colspan="3"> 0.031   0.011 </td> <td colspan="3"> 0.042   0.017 </td> <td colspan="3"> 0.040   0.025 </td> <td colspan="3"> 0.029   0.017 </td> <td colspan="3"> 0.028   0.013 </td></tr><tr> <td> <code>C_A</code>DL 0.80 <code>C_B</code>DL </td> <td colspan="3"> 0.056   0.023 </td> <td colspan="3"> 0.026   0.011 </td> <td colspan="3"> 0.034   0.020 </td> <td colspan="3"> 0.039   0.016 </td> <td colspan="3"> 0.032   0.009 </td> <td colspan="3"> 0.045   0.015 </td> <td colspan="3"> 0.045   0.022 </td> <td colspan="3"> 0.032   0.015 </td> <td colspan="3"> 0.029   0.010 </td></tr><tr> <td> <code>C_A</code>DL 0.75 <code>C_B</code>DL </td> <td colspan="3"> 0.061   0.019 </td> <td colspan="3"> 0.028   0.009 </td> <td colspan="3"> 0.040   0.018 </td> <td colspan="3"> 0.043   0.013 </td> <td colspan="3"> 0.033   0.007 </td> <td colspan="3"> 0.048   0.012 </td> <td colspan="3"> 0.051   0.020 </td> <td colspan="3"> 0.036   0.013 </td> <td colspan="3"> 0.031   0.007 </td></tr><tr> <td> <code>C_A</code>DL 0.70 <code>C_B</code>DL </td> <td colspan="3"> 0.068   0.016 </td> <td colspan="3"> 0.030   0.007 </td> <td colspan="3"> 0.046   0.016 </td> <td colspan="3"> 0.046   0.011 </td> <td colspan="3"> 0.035   0.005 </td> <td colspan="3"> 0.051   0.009 </td> <td colspan="3"> 0.058   0.017 </td> <td colspan="3"> 0.040   0.011 </td> <td colspan="3"> 0.033   0.006 </td></tr><tr> <td> <code>C_A</code>DL 0.65 <code>C_B</code>DL </td> <td colspan="3"> 0.074   0.013 </td> <td colspan="3"> 0.032   0.006 </td> <td colspan="3"> 0.054   0.014 </td> <td colspan="3"> 0.050   0.009 </td> <td colspan="3"> 0.036   0.004 </td> <td colspan="3"> 0.054   0.007 </td> <td colspan="3"> 0.065   0.014 </td> <td colspan="3"> 0.044   0.009 </td> <td colspan="3"> 0.034   0.005 </td></tr><tr> <td> <code>C_A</code>DL 0.60 <code>C_B</code>DL </td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3"> 0.034   0.004 </td> <td colspan="3"> 0.062   0.011 </td> <td colspan="3"> 0.053   0.007 </td> <td colspan="3"> 0.037   0.003 </td> <td colspan="3"> 0.056   0.006 </td> <td colspan="3"> 0.073   0.012 </td> <td colspan="3"> 0.048   0.007 </td> <td colspan="3"> 0.036   0.004 </td></tr><tr> <td> <code>C_A</code>DL 0.55 <code>C_B</code>DL </td> <td colspan="3"> 0.088   0.008 </td> <td colspan="3"> 0.035   0.003 </td> <td colspan="3"> 0.071   0.009 </td> <td colspan="3"> 0.056   0.005 </td> <td colspan="3"> 0.038   0.002 </td> <td colspan="3"> 0.058   0.004 </td> <td colspan="3"> 0.081   0.009 </td> <td colspan="3"> 0.052   0.005 </td> <td colspan="3"> 0.037   0.003 </td></tr><tr> <td> <code>C_A</code>DL 0.50 <code>C_B</code>DL </td> <td colspan="3"> 0.095   0.006 </td> <td colspan="3"> 0.037   0.002 </td> <td colspan="3"> 0.080   0.007 </td> <td colspan="3"> 0.059   0.004 </td> <td colspan="3"> 0.039   0.001 </td> <td colspan="3"> 0.061   0.003 </td> <td colspan="3"> 0.089   0.007 </td> <td colspan="3"> 0.056   0.004 </td> <td colspan="3"> 0.038   0.002 </td></tr><tr> <td colspan="28"> * 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다. 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다. * <code>C_A</code>는 짧은 경간 구속단부에서 부모멘트계수이고, <code>C_B</code>는 긴 경간 구속단부에서 부모멘트게수이다(구속이 1변에만 이루어진 경우는 구속단부에서 부모멘트계수이다). </td></tr></tbody></table>
+부록 표 4&#45;1 슬래브의 부모멘트에 대한 계수$`\omega_u`$는 등분포 고정하중과 활하중에 하중계수를 곱한 합($`\omega_u = 1.2D + 1.6L`$)
 
-<table><caption>부록 표 4-3 슬래브의 활화중에 의한 정모멘트계수<code>\omega_u</code>는 등분포 활하중에 하중계수를 곱한 하중(<code>\omega_s = 1.6L</code>)</caption><tbody><tr> <td rowspan="4"> <code>m = l_1/l_2</code> </td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td> <code>C_A</code>LL 1.00 <code>C_B</code>DL </td> <td colspan="3"> 0.036   0.036 </td> <td colspan="3"> 0.027   0.027 </td> <td colspan="3"> 0.027   0.032 </td> <td colspan="3"> 0.032   0.032 </td> <td colspan="3"> 0.032   0.027 </td> <td colspan="3"> 0.035   0.032 </td> <td colspan="3"> 0.032   0.035 </td> <td colspan="3"> 0.028   0.030 </td> <td colspan="3"> 0.030   0.028 </td></tr><tr> <td> <code>C_A</code>LL 0.95 <code>C_B</code>DL </td> <td colspan="3"> 0.040   0.033 </td> <td colspan="3"> 0.030   0.025 </td> <td colspan="3"> 0.031   0.029 </td> <td colspan="3"> 0.035   0.029 </td> <td colspan="3"> 0.034   0.024 </td> <td colspan="3"> 0.038   0.029 </td> <td colspan="3"> 0.036   0.032 </td> <td colspan="3"> 0.031   0.027 </td> <td colspan="3"> 0.032   0.025 </td></tr><tr> <td> <code>C_A</code>LL 0.90 <code>C_B</code>DL </td> <td colspan="3"> 0.045   0.029 </td> <td colspan="3"> 0.034   0.022 </td> <td colspan="3"> 0.035   0.027 </td> <td colspan="3"> 0.039   0.026 </td> <td colspan="3"> 0.037   0.021 </td> <td colspan="3"> 0.042   0.025 </td> <td colspan="3"> 0.040   0.029 </td> <td colspan="3"> 0.035   0.024 </td> <td colspan="3"> 0.036   0.022 </td></tr><tr> <td> <code>C_A</code>LL 0.85 <code>C_B</code>DL </td> <td colspan="3"> 0.050   0.026 </td> <td colspan="3"> 0.037   0.019 </td> <td colspan="3"> 0.040   0.024 </td> <td colspan="3"> 0.043   0.023 </td> <td colspan="3"> 0.041   0.019 </td> <td colspan="3"> 0.046   0.022 </td> <td colspan="3"> 0.045   0.026 </td> <td colspan="3"> 0.040   0.022 </td> <td colspan="3"> 0.039   0.020 </td></tr><tr> <td> <code>C_A</code>LL 0.80 <code>C_B</code>DL </td> <td colspan="3"> 0.056   0.023 </td> <td colspan="3"> 0.041   0.017 </td> <td colspan="3"> 0.045   0.022 </td> <td colspan="3"> 0.048   0.020 </td> <td colspan="3"> 0.044   0.016 </td> <td colspan="3"> 0.051   0.019 </td> <td colspan="3"> 0.051   0.023 </td> <td colspan="3"> 0.044   0.019 </td> <td colspan="3"> 0.042   0.017 </td></tr><tr> <td> <code>C_A</code>LL 0.75 <code>C_B</code>DL </td> <td colspan="3"> 0.061   0.019 </td> <td colspan="3"> 0.045   0.014 </td> <td colspan="3"> 0.051   0.019 </td> <td colspan="3"> 0.052   0.016 </td> <td colspan="3"> 0.047   0.013 </td> <td colspan="3"> 0.055   0.016 </td> <td colspan="3"> 0.056   0.020 </td> <td colspan="3"> 0.049   0.016 </td> <td colspan="3"> 0.046   0.013 </td></tr><tr> <td> <code>C_A</code>LL 0.70 <code>C_B</code>DL </td> <td colspan="3"> 0.068   0.016 </td> <td colspan="3"> 0.049   0.012 </td> <td colspan="3"> 0.057   0.016 </td> <td colspan="3"> 0.057 . 0.014 </td> <td colspan="3"> 0.051   0.011 </td> <td colspan="3"> 0.060   0.013 </td> <td colspan="3"> 0.063   0.017 </td> <td colspan="3"> 0.054   0.014 </td> <td colspan="3"> 0.050   0.011 </td></tr><tr> <td> <code>C_A</code>LL 0.65 <code>C_B</code>DL </td> <td colspan="3"> 0.074   0.013 </td> <td colspan="3"> 0.053   0.010 </td> <td colspan="3"> 0.064   0.014 </td> <td colspan="3"> 0.062   0.011 </td> <td colspan="3"> 0.055   0.009 </td> <td colspan="3"> 0.064   0.010 </td> <td colspan="3"> 0.070   0.014 </td> <td colspan="3"> 0.059   0.011 </td> <td colspan="3"> 0.054   0.009 </td></tr><tr> <td> <code>C_A</code>LL 0.60 <code>C_B</code>DL </td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3"> 0.058   0.007 </td> <td colspan="3"> 0.071   0.011 </td> <td colspan="3"> 0.067   0.009 </td> <td colspan="3"> 0.059   0.007 </td> <td colspan="3"> 0.068   0.008 </td> <td colspan="3"> 0.077   0.011 </td> <td colspan="3"> 0.065   0.009 </td> <td colspan="3"> 0.059   0.007 </td></tr><tr> <td> <code>C_A</code>LL 0.55 <code>C_B</code>DL </td> <td colspan="3"> 0.088   0.008 </td> <td colspan="3"> 0.062   0.006 </td> <td colspan="3"> 0.080   0.009 </td> <td colspan="3"> 0.072   0.007 </td> <td colspan="3"> 0.063   0.005 </td> <td colspan="3"> 0.073   0.006 </td> <td colspan="3"> 0.085   0.009 </td> <td colspan="3"> 0.070   0.007 </td> <td colspan="3"> 0.063   0.006 </td></tr><tr> <td> <code>C_A</code>LL 0.50 <code>C_B</code>DL </td> <td colspan="3"> 0.095   0.005 </td> <td colspan="3"> 0.066   0.004 </td> <td colspan="3"> 0.088   0.007 </td> <td colspan="3"> 0.077   0.005 </td> <td colspan="3"> 0.067   0.004 </td> <td colspan="3"> 0.078   0.005 </td> <td colspan="3"> 0.092   0.007 </td> <td colspan="3"> 0.076   0.005 </td> <td colspan="3"> 0.067   0.004 </td></tr><tr> <td colspan="28"> * 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다. 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다. * <code>C_A</code>는 짧은 경간 중앙부에서 정모멘트계수이고, <code>C_B</code>는 긴 경간 중앙부에서 정모멘트계수이다. </td></tr></tbody></table>
+</caption><tbody><tr> <td rowspan="4">
 
-<table><caption>부록 표 4-4 슬래브 전단력과 받침점 하중의 계산을 위한 계수등분포하중 <code>w_u</code>의  <code>l_1</code>과 <code>l_2</code>방향의 분포비</caption><tbody><tr> <td rowspan="4"> <code>m = l_1/l_2</code> </td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>  <code>W_A</code>  1.00  <code>W_B</code> </td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.17   0.83 </td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.83   0.17 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.29   0.71 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.67   0.33 </td></tr><tr> <td>  <code>W_A</code>  0.95  <code>W_B</code> </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.20   0.80 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.75   0.25 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.38   0.62 </td> <td colspan="3"> 0.71   0.29 </td></tr><tr> <td>  <code>W_A</code>  0.90  <code>W_B</code> </td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.23   0.77 </td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.88   0.12 </td> <td colspan="3"> 0.79   0.21 </td> <td colspan="3"> 0.38   0.62 </td> <td colspan="3"> 0.43   0.57 </td> <td colspan="3"> 0.75   0.25 </td></tr><tr> <td>  <code>W_A</code>  0.85  <code>W_B</code> </td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.28   0.72 </td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.90   0.10 </td> <td colspan="3"> 0.83   0.17 </td> <td colspan="3"> 0.43   0.57 </td> <td colspan="3"> 0.49   0.51 </td> <td colspan="3"> 0.79   0.21 </td></tr><tr> <td>  <code>W_A</code>  0.80  <code>W_B</code> </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.49   0.51 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.83   0.17 </td></tr><tr> <td>  <code>W_A</code>  0.75  <code>W_B</code> </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.39   0.61 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.88   0.12 </td> <td colspan="3"> 0.56   0.44 </td> <td colspan="3"> 0.61   0.39 </td> <td colspan="3"> 0.86   0.14 </td></tr><tr> <td>  <code>W_A</code>  0.70  <code>W_B</code> </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.45   0.55 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.95   0.05 </td> <td colspan="3"> 0.91   0.09 </td> <td colspan="3"> 0.62   0.38 </td> <td colspan="3"> 0.68   0.32 </td> <td colspan="3"> 0.89   0.11 </td></tr><tr> <td>  <code>W_A</code>  0.65  <code>W_B</code> </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.53   0.47 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.96   0.04 </td> <td colspan="3"> 0.93   0.07 </td> <td colspan="3"> 0.69   0.31 </td> <td colspan="3"> 0.74   0.26 </td> <td colspan="3"> 0.92   0.08 </td></tr><tr> <td>  <code>W_A</code>  0.60  <code>W_B</code> </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.61   0.39 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.97   0.03 </td> <td colspan="3"> 0.95   0.05 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.80   0.20 </td> <td colspan="3"> 0.94   0.06 </td></tr><tr> <td>  <code>W_A</code>  0.55  <code>W_B</code> </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.69   0.31 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.98   0.02 </td> <td colspan="3"> 0.96   0.04 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.95   0.05 </td></tr><tr> <td>  <code>W_A</code>  0.50  <code>W_B</code> </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.99   0.01 </td> <td colspan="3"> 0.97   0.03 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.97   0.03 </td></tr><tr> <td colspan="28"> * 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다. 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다. * <code>W_A</code>는 짧은 경간 중앙부에서 정단력계수이고, <code>W_B</code>는 긴 경간 단부에서 전단력계수이다. </td></tr></tbody></table>
+$`m = l_1/l_2`$
+
+</td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>
+
+$`C_A`$neg 1&#46;00 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.045   0.045 </td> <td colspan="3">     0.076 </td> <td colspan="3"> 0.050   0.050 </td> <td colspan="3"> 0.075     </td> <td colspan="3"> 0.071     </td> <td colspan="3">     0.071 </td> <td colspan="3"> 0.033   0.061 </td> <td colspan="3"> 0.061   0.033 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;95 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.050   0.041 </td> <td colspan="3">     0.072 </td> <td colspan="3"> 0.055   0.045 </td> <td colspan="3"> 0.079     </td> <td colspan="3"> 0.075     </td> <td colspan="3">     0.067 </td> <td colspan="3"> 0.038   0.056 </td> <td colspan="3"> 0.065   0.029 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;90 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.055   0.037 </td> <td colspan="3">     0.070 </td> <td colspan="3"> 0.060   0.040 </td> <td colspan="3"> 0.080     </td> <td colspan="3"> 0.079     </td> <td colspan="3">     0.062 </td> <td colspan="3"> 0.043   0.052 </td> <td colspan="3"> 0.068   0.025 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;85 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.060   0.031 </td> <td colspan="3">     0.065 </td> <td colspan="3"> 0066   0.034 </td> <td colspan="3"> 0.082     </td> <td colspan="3"> 0.083     </td> <td colspan="3">     0.057 </td> <td colspan="3"> 0.049   0.046 </td> <td colspan="3"> 0.072   0.021 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;80 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.065   0.027 </td> <td colspan="3">     0.061 </td> <td colspan="3"> 0.071   0.029 </td> <td colspan="3"> 0.083     </td> <td colspan="3"> 0.086     </td> <td colspan="3">     0.051 </td> <td colspan="3"> 0.055   0.041 </td> <td colspan="3"> 0.075   0.017 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;75 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.069   0.022 </td> <td colspan="3">     0.056 </td> <td colspan="3"> 0.076   0.024 </td> <td colspan="3"> 0.085     </td> <td colspan="3"> 0.088     </td> <td colspan="3">     0.044 </td> <td colspan="3"> 0.061   0.036 </td> <td colspan="3"> 0.078   0.014 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;70 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.074   0.017 </td> <td colspan="3">     0.050 </td> <td colspan="3"> 0.081   0.019 </td> <td colspan="3"> 0.086     </td> <td colspan="3"> 0.091     </td> <td colspan="3">     0.038 </td> <td colspan="3"> 0.068   0.029 </td> <td colspan="3"> 0.081   0.011 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;65 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.077   0.014 </td> <td colspan="3">     0.043 </td> <td colspan="3"> 0.085   0.015 </td> <td colspan="3"> 0.087     </td> <td colspan="3"> 0.093     </td> <td colspan="3">     0.031 </td> <td colspan="3"> 0.074   0.024 </td> <td colspan="3"> 0.083   0.008 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;60 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3">     0.035 </td> <td colspan="3"> 0.089   0.011 </td> <td colspan="3"> 0.088     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.024 </td> <td colspan="3"> 0.080   0.018 </td> <td colspan="3"> 0.085   0.006 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;55 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.084   0.007 </td> <td colspan="3">     0.028 </td> <td colspan="3"> 0.092   0.008 </td> <td colspan="3"> 0.089     </td> <td colspan="3"> 0.096     </td> <td colspan="3">     0.019 </td> <td colspan="3"> 0.085   0.014 </td> <td colspan="3"> 0.086   0.005 </td></tr><tr> <td>
+
+$`C_A`$neg 0&#46;50 $`C_B`$neg
+
+</td> <td colspan="3">   </td> <td colspan="3"> 0.086   0.006 </td> <td colspan="3">     0.022 </td> <td colspan="3"> 0.094   0.006 </td> <td colspan="3"> 0.090     </td> <td colspan="3"> 0.097     </td> <td colspan="3">     0.014 </td> <td colspan="3"> 0.089   0.010 </td> <td colspan="3"> 0.088   0.003 </td></tr><tr> <td colspan="28">
+
+&#42; 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다&#46; 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다&#46; &#42; $`C_A`$는 짧은 경간 구속단부에서 부모멘트계수이고, $`C_B`$는 긴 경간 구속단부에서 부모멘트게수이다(구속이 1변에만 이루어진 경우는 구속단부에서 부모멘트계수이다)&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>
+
+부록 표 4&#45;2 슬래브의 고정하중에 의한 정모멘트계수$`\omega_u`$는 등분포 고정하중과 활하중에 하중계수를 곱한 합($`\omega_u = 1.2D`$)
+
+</caption><tbody><tr> <td rowspan="4">
+
+$`m = l_1/l_2`$
+
+</td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>
+
+$`C_A`$DL 1&#46;00 $`C_B`$DL
+
+</td> <td colspan="3"> 0.036   0.036 </td> <td colspan="3"> 0.018   0.018 </td> <td colspan="3"> 0.018   0.027 </td> <td colspan="3"> 0.027   0.027 </td> <td colspan="3"> 0.027   0.018 </td> <td colspan="3"> 0.033   0.027 </td> <td colspan="3"> 0.027   0.033 </td> <td colspan="3"> 0.020   0.023 </td> <td colspan="3"> 0.023   0.020 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;95 $`C_B`$DL
+
+</td> <td colspan="3"> 0.040   0.033 </td> <td colspan="3"> 0.020   0.016 </td> <td colspan="3"> 0.021   0.025 </td> <td colspan="3"> 0.030   0.024 </td> <td colspan="3"> 0.028   0.015 </td> <td colspan="3"> 0.036   0.024 </td> <td colspan="3"> 0.031   0.031 </td> <td colspan="3"> 0.022   0.021 </td> <td colspan="3"> 0.024   0.017 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;90 $`C_B`$DL
+
+</td> <td colspan="3"> 0.045   0.029 </td> <td colspan="3"> 0.022   0.014 </td> <td colspan="3"> 0.025   0.024 </td> <td colspan="3"> 0.033   0.022 </td> <td colspan="3"> 0.029   0.013 </td> <td colspan="3"> 0.039   0.021 </td> <td colspan="3"> 0.025   0.028 </td> <td colspan="3"> 0.025   0.019 </td> <td colspan="3"> 0.026   0.015 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;85 $`C_B`$DL
+
+</td> <td colspan="3"> 0.050   0.026 </td> <td colspan="3"> 0.024   0.012 </td> <td colspan="3"> 0.029   0.022 </td> <td colspan="3"> 0.036   0.019 </td> <td colspan="3"> 0.031   0.011 </td> <td colspan="3"> 0.042   0.017 </td> <td colspan="3"> 0.040   0.025 </td> <td colspan="3"> 0.029   0.017 </td> <td colspan="3"> 0.028   0.013 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;80 $`C_B`$DL
+
+</td> <td colspan="3"> 0.056   0.023 </td> <td colspan="3"> 0.026   0.011 </td> <td colspan="3"> 0.034   0.020 </td> <td colspan="3"> 0.039   0.016 </td> <td colspan="3"> 0.032   0.009 </td> <td colspan="3"> 0.045   0.015 </td> <td colspan="3"> 0.045   0.022 </td> <td colspan="3"> 0.032   0.015 </td> <td colspan="3"> 0.029   0.010 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;75 $`C_B`$DL
+
+</td> <td colspan="3"> 0.061   0.019 </td> <td colspan="3"> 0.028   0.009 </td> <td colspan="3"> 0.040   0.018 </td> <td colspan="3"> 0.043   0.013 </td> <td colspan="3"> 0.033   0.007 </td> <td colspan="3"> 0.048   0.012 </td> <td colspan="3"> 0.051   0.020 </td> <td colspan="3"> 0.036   0.013 </td> <td colspan="3"> 0.031   0.007 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;70 $`C_B`$DL
+
+</td> <td colspan="3"> 0.068   0.016 </td> <td colspan="3"> 0.030   0.007 </td> <td colspan="3"> 0.046   0.016 </td> <td colspan="3"> 0.046   0.011 </td> <td colspan="3"> 0.035   0.005 </td> <td colspan="3"> 0.051   0.009 </td> <td colspan="3"> 0.058   0.017 </td> <td colspan="3"> 0.040   0.011 </td> <td colspan="3"> 0.033   0.006 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;65 $`C_B`$DL
+
+</td> <td colspan="3"> 0.074   0.013 </td> <td colspan="3"> 0.032   0.006 </td> <td colspan="3"> 0.054   0.014 </td> <td colspan="3"> 0.050   0.009 </td> <td colspan="3"> 0.036   0.004 </td> <td colspan="3"> 0.054   0.007 </td> <td colspan="3"> 0.065   0.014 </td> <td colspan="3"> 0.044   0.009 </td> <td colspan="3"> 0.034   0.005 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;60 $`C_B`$DL
+
+</td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3"> 0.034   0.004 </td> <td colspan="3"> 0.062   0.011 </td> <td colspan="3"> 0.053   0.007 </td> <td colspan="3"> 0.037   0.003 </td> <td colspan="3"> 0.056   0.006 </td> <td colspan="3"> 0.073   0.012 </td> <td colspan="3"> 0.048   0.007 </td> <td colspan="3"> 0.036   0.004 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;55 $`C_B`$DL
+
+</td> <td colspan="3"> 0.088   0.008 </td> <td colspan="3"> 0.035   0.003 </td> <td colspan="3"> 0.071   0.009 </td> <td colspan="3"> 0.056   0.005 </td> <td colspan="3"> 0.038   0.002 </td> <td colspan="3"> 0.058   0.004 </td> <td colspan="3"> 0.081   0.009 </td> <td colspan="3"> 0.052   0.005 </td> <td colspan="3"> 0.037   0.003 </td></tr><tr> <td>
+
+$`C_A`$DL 0&#46;50 $`C_B`$DL
+
+</td> <td colspan="3"> 0.095   0.006 </td> <td colspan="3"> 0.037   0.002 </td> <td colspan="3"> 0.080   0.007 </td> <td colspan="3"> 0.059   0.004 </td> <td colspan="3"> 0.039   0.001 </td> <td colspan="3"> 0.061   0.003 </td> <td colspan="3"> 0.089   0.007 </td> <td colspan="3"> 0.056   0.004 </td> <td colspan="3"> 0.038   0.002 </td></tr><tr> <td colspan="28">
+
+&#42; 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다&#46; 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다&#46; &#42; $`C_A`$는 짧은 경간 구속단부에서 부모멘트계수이고, $`C_B`$는 긴 경간 구속단부에서 부모멘트게수이다(구속이 1변에만 이루어진 경우는 구속단부에서 부모멘트계수이다)&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>
+
+부록 표 4&#45;3 슬래브의 활화중에 의한 정모멘트계수$`\omega_u`$는 등분포 활하중에 하중계수를 곱한 하중($`\omega_s = 1.6L`$)
+
+</caption><tbody><tr> <td rowspan="4">
+
+$`m = l_1/l_2`$
+
+</td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>
+
+$`C_A`$LL 1&#46;00 $`C_B`$DL
+
+</td> <td colspan="3"> 0.036   0.036 </td> <td colspan="3"> 0.027   0.027 </td> <td colspan="3"> 0.027   0.032 </td> <td colspan="3"> 0.032   0.032 </td> <td colspan="3"> 0.032   0.027 </td> <td colspan="3"> 0.035   0.032 </td> <td colspan="3"> 0.032   0.035 </td> <td colspan="3"> 0.028   0.030 </td> <td colspan="3"> 0.030   0.028 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;95 $`C_B`$DL
+
+</td> <td colspan="3"> 0.040   0.033 </td> <td colspan="3"> 0.030   0.025 </td> <td colspan="3"> 0.031   0.029 </td> <td colspan="3"> 0.035   0.029 </td> <td colspan="3"> 0.034   0.024 </td> <td colspan="3"> 0.038   0.029 </td> <td colspan="3"> 0.036   0.032 </td> <td colspan="3"> 0.031   0.027 </td> <td colspan="3"> 0.032   0.025 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;90 $`C_B`$DL
+
+</td> <td colspan="3"> 0.045   0.029 </td> <td colspan="3"> 0.034   0.022 </td> <td colspan="3"> 0.035   0.027 </td> <td colspan="3"> 0.039   0.026 </td> <td colspan="3"> 0.037   0.021 </td> <td colspan="3"> 0.042   0.025 </td> <td colspan="3"> 0.040   0.029 </td> <td colspan="3"> 0.035   0.024 </td> <td colspan="3"> 0.036   0.022 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;85 $`C_B`$DL
+
+</td> <td colspan="3"> 0.050   0.026 </td> <td colspan="3"> 0.037   0.019 </td> <td colspan="3"> 0.040   0.024 </td> <td colspan="3"> 0.043   0.023 </td> <td colspan="3"> 0.041   0.019 </td> <td colspan="3"> 0.046   0.022 </td> <td colspan="3"> 0.045   0.026 </td> <td colspan="3"> 0.040   0.022 </td> <td colspan="3"> 0.039   0.020 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;80 $`C_B`$DL
+
+</td> <td colspan="3"> 0.056   0.023 </td> <td colspan="3"> 0.041   0.017 </td> <td colspan="3"> 0.045   0.022 </td> <td colspan="3"> 0.048   0.020 </td> <td colspan="3"> 0.044   0.016 </td> <td colspan="3"> 0.051   0.019 </td> <td colspan="3"> 0.051   0.023 </td> <td colspan="3"> 0.044   0.019 </td> <td colspan="3"> 0.042   0.017 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;75 $`C_B`$DL
+
+</td> <td colspan="3"> 0.061   0.019 </td> <td colspan="3"> 0.045   0.014 </td> <td colspan="3"> 0.051   0.019 </td> <td colspan="3"> 0.052   0.016 </td> <td colspan="3"> 0.047   0.013 </td> <td colspan="3"> 0.055   0.016 </td> <td colspan="3"> 0.056   0.020 </td> <td colspan="3"> 0.049   0.016 </td> <td colspan="3"> 0.046   0.013 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;70 $`C_B`$DL
+
+</td> <td colspan="3"> 0.068   0.016 </td> <td colspan="3"> 0.049   0.012 </td> <td colspan="3"> 0.057   0.016 </td> <td colspan="3"> 0.057 . 0.014 </td> <td colspan="3"> 0.051   0.011 </td> <td colspan="3"> 0.060   0.013 </td> <td colspan="3"> 0.063   0.017 </td> <td colspan="3"> 0.054   0.014 </td> <td colspan="3"> 0.050   0.011 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;65 $`C_B`$DL
+
+</td> <td colspan="3"> 0.074   0.013 </td> <td colspan="3"> 0.053   0.010 </td> <td colspan="3"> 0.064   0.014 </td> <td colspan="3"> 0.062   0.011 </td> <td colspan="3"> 0.055   0.009 </td> <td colspan="3"> 0.064   0.010 </td> <td colspan="3"> 0.070   0.014 </td> <td colspan="3"> 0.059   0.011 </td> <td colspan="3"> 0.054   0.009 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;60 $`C_B`$DL
+
+</td> <td colspan="3"> 0.081   0.010 </td> <td colspan="3"> 0.058   0.007 </td> <td colspan="3"> 0.071   0.011 </td> <td colspan="3"> 0.067   0.009 </td> <td colspan="3"> 0.059   0.007 </td> <td colspan="3"> 0.068   0.008 </td> <td colspan="3"> 0.077   0.011 </td> <td colspan="3"> 0.065   0.009 </td> <td colspan="3"> 0.059   0.007 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;55 $`C_B`$DL
+
+</td> <td colspan="3"> 0.088   0.008 </td> <td colspan="3"> 0.062   0.006 </td> <td colspan="3"> 0.080   0.009 </td> <td colspan="3"> 0.072   0.007 </td> <td colspan="3"> 0.063   0.005 </td> <td colspan="3"> 0.073   0.006 </td> <td colspan="3"> 0.085   0.009 </td> <td colspan="3"> 0.070   0.007 </td> <td colspan="3"> 0.063   0.006 </td></tr><tr> <td>
+
+$`C_A`$LL 0&#46;50 $`C_B`$DL
+
+</td> <td colspan="3"> 0.095   0.005 </td> <td colspan="3"> 0.066   0.004 </td> <td colspan="3"> 0.088   0.007 </td> <td colspan="3"> 0.077   0.005 </td> <td colspan="3"> 0.067   0.004 </td> <td colspan="3"> 0.078   0.005 </td> <td colspan="3"> 0.092   0.007 </td> <td colspan="3"> 0.076   0.005 </td> <td colspan="3"> 0.067   0.004 </td></tr><tr> <td colspan="28">
+
+&#42; 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다&#46; 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다&#46; &#42; $`C_A`$는 짧은 경간 중앙부에서 정모멘트계수이고, $`C_B`$는 긴 경간 중앙부에서 정모멘트계수이다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>
+
+부록 표 4&#45;4 슬래브 전단력과 받침점 하중의 계산을 위한 계수등분포하중 $`w_u`$의 $`l_1`$과 $`l_2`$방향의 분포비
+
+</caption><tbody><tr> <td rowspan="4">
+
+$`m = l_1/l_2`$
+
+</td> <td colspan="3"> Case1 </td> <td colspan="3"> Case2 </td> <td colspan="3"> Case3 </td> <td colspan="3"> Case4 </td> <td colspan="3"> Case5 </td> <td colspan="3"> Case6 </td> <td colspan="3"> Case7 </td> <td colspan="3"> Case8 </td> <td colspan="3"> Case9 </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>
+
+$`W_A`$ 1&#46;00 $`W_B`$
+
+</td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.17   0.83 </td> <td colspan="3"> 0.50   0.50 </td> <td colspan="3"> 0.83   0.17 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.29   0.71 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.67   0.33 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;95 $`W_B`$
+
+</td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.20   0.80 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.75   0.25 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.38   0.62 </td> <td colspan="3"> 0.71   0.29 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;90 $`W_B`$
+
+</td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.23   0.77 </td> <td colspan="3"> 0.60   0.40 </td> <td colspan="3"> 0.88   0.12 </td> <td colspan="3"> 0.79   0.21 </td> <td colspan="3"> 0.38   0.62 </td> <td colspan="3"> 0.43   0.57 </td> <td colspan="3"> 0.75   0.25 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;85 $`W_B`$
+
+</td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.28   0.72 </td> <td colspan="3"> 0.66   0.34 </td> <td colspan="3"> 0.90   0.10 </td> <td colspan="3"> 0.83   0.17 </td> <td colspan="3"> 0.43   0.57 </td> <td colspan="3"> 0.49   0.51 </td> <td colspan="3"> 0.79   0.21 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;80 $`W_B`$
+
+</td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.33   0.67 </td> <td colspan="3"> 0.71   0.29 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.49   0.51 </td> <td colspan="3"> 0.55   0.45 </td> <td colspan="3"> 0.83   0.17 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;75 $`W_B`$
+
+</td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.39   0.61 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.88   0.12 </td> <td colspan="3"> 0.56   0.44 </td> <td colspan="3"> 0.61   0.39 </td> <td colspan="3"> 0.86   0.14 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;70 $`W_B`$
+
+</td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.45   0.55 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.95   0.05 </td> <td colspan="3"> 0.91   0.09 </td> <td colspan="3"> 0.62   0.38 </td> <td colspan="3"> 0.68   0.32 </td> <td colspan="3"> 0.89   0.11 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;65 $`W_B`$
+
+</td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.53   0.47 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.96   0.04 </td> <td colspan="3"> 0.93   0.07 </td> <td colspan="3"> 0.69   0.31 </td> <td colspan="3"> 0.74   0.26 </td> <td colspan="3"> 0.92   0.08 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;60 $`W_B`$
+
+</td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.61   0.39 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.97   0.03 </td> <td colspan="3"> 0.95   0.05 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.80   0.20 </td> <td colspan="3"> 0.94   0.06 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;55 $`W_B`$
+
+</td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.69   0.31 </td> <td colspan="3"> 0.92   0.08 </td> <td colspan="3"> 0.98   0.02 </td> <td colspan="3"> 0.96   0.04 </td> <td colspan="3"> 0.81   0.19 </td> <td colspan="3"> 0.85   0.15 </td> <td colspan="3"> 0.95   0.05 </td></tr><tr> <td>
+
+$`W_A`$ 0&#46;50 $`W_B`$
+
+</td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.76   0.24 </td> <td colspan="3"> 0.94   0.06 </td> <td colspan="3"> 0.99   0.01 </td> <td colspan="3"> 0.97   0.03 </td> <td colspan="3"> 0.86   0.14 </td> <td colspan="3"> 0.89   0.11 </td> <td colspan="3"> 0.97   0.03 </td></tr><tr> <td colspan="28">
+
+&#42; 굵은 선으로 된 연단은 그 슬래브가 받침점을 지나서 연속되었거나 받침점에서 고정된 것을 가리킨다&#46; 아무 표시가 없는 연단은 비틀림 저항을 무시할 수 있는 받침점을 가리킨다&#46; &#42; $`W_A`$는 짧은 경간 중앙부에서 정단력계수이고, $`W_B`$는 긴 경간 단부에서 전단력계수이다&#46;
+
+</td></tr></tbody></table>

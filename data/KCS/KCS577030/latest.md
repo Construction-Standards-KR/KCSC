@@ -104,7 +104,15 @@ captured_blocks_sha256: "f695239e89fea945f9525b65886bdbca64c377d05ac54ed28de9f6c
 
 ⑴ 종류 : “표 2.2-1”와 같이 표준관, 중압관으로 분류한다.
 
-<table><caption>표 2.2-1  추진관의 종류</caption><tbody><tr> <td colspan="3"> 종  류 </td> <td> 콘크리트 강도(MPa) </td></tr><tr> <td> 표준관 </td> <td colspan="2"> <code>\phi</code>800~2,600 </td> <td> 70 </td></tr><tr> <td> 중압관 </td> <td> S.T형 </td> <td> <code>\phi</code>1,000~2,600 </td> <td> 70 </td></tr></tbody></table>
+<table><caption>표 2.2-1  추진관의 종류</caption><tbody><tr> <td colspan="3"> 종  류 </td> <td> 콘크리트 강도(MPa) </td></tr><tr> <td> 표준관 </td> <td colspan="2">
+
+$`\phi`$800&#126;2,600
+
+</td> <td> 70 </td></tr><tr> <td> 중압관 </td> <td> S.T형 </td> <td>
+
+$`\phi`$1,000&#126;2,600
+
+</td> <td> 70 </td></tr></tbody></table>
 
 ⑵ 형상 및 치수
 
@@ -142,7 +150,19 @@ captured_blocks_sha256: "f695239e89fea945f9525b65886bdbca64c377d05ac54ed28de9f6c
 
 그림 2.2-5  표준관용 고무링의 형상
 
-<table><caption>표 2.2-8  표준관용 고무링의 치수                                                         (단위:mm)</caption><tbody><tr> <td> 호  칭  경 </td> <td> B </td> <td> H </td> <td> H' </td> <td> h </td> <td> a </td></tr><tr> <td> <code>\phi</code>800~1,200 </td> <td> 50 </td> <td> 15 </td> <td> 10 </td> <td> 2 </td> <td> 5 </td></tr><tr> <td> <code>\phi</code>1,350~2,200 </td> <td> 50 </td> <td> 20 </td> <td> 14 </td> <td> 3 </td> <td> 6 </td></tr><tr> <td> <code>\phi</code>2,400~2,600 </td> <td> 60 </td> <td> 23.5 </td> <td> 16.5 </td> <td> 5 </td> <td> 7 </td></tr></tbody></table>
+<table><caption>표 2.2-8  표준관용 고무링의 치수                                                         (단위:mm)</caption><tbody><tr> <td> 호  칭  경 </td> <td> B </td> <td> H </td> <td> H' </td> <td> h </td> <td> a </td></tr><tr> <td>
+
+$`\phi`$800&#126;1,200
+
+</td> <td> 50 </td> <td> 15 </td> <td> 10 </td> <td> 2 </td> <td> 5 </td></tr><tr> <td>
+
+$`\phi`$1,350&#126;2,200
+
+</td> <td> 50 </td> <td> 20 </td> <td> 14 </td> <td> 3 </td> <td> 6 </td></tr><tr> <td>
+
+$`\phi`$2,400&#126;2,600
+
+</td> <td> 60 </td> <td> 23.5 </td> <td> 16.5 </td> <td> 5 </td> <td> 7 </td></tr></tbody></table>
 
 \* 길이는 장착부위의 85%임(치수허용오차=±13%).
 
@@ -150,7 +170,19 @@ captured_blocks_sha256: "f695239e89fea945f9525b65886bdbca64c377d05ac54ed28de9f6c
 
 그림 2.2-6  중압관용 고무링의 형상
 
-<table><caption>표 2.2-9  표준관용 고무링의 치수                                                           (단위:mm)</caption><tbody><tr> <td> 호  칭  경 </td> <td> B </td> <td> H </td> <td> H' </td> <td> h </td> <td> a </td></tr><tr> <td> <code>\phi</code>800~1,200 </td> <td> 26 </td> <td> 13 </td> <td> 6 </td> <td> 7 </td> <td rowspan="3"> 길이는 장착부위의 90% </td></tr><tr> <td> <code>\phi</code>1,350~2,200 </td> <td> 30 </td> <td> 19 </td> <td> 9 </td> <td> 10 </td></tr><tr> <td> <code>\phi</code>2,400~2,600 </td> <td> 34 </td> <td> 22.5 </td> <td> 11.5 </td> <td> 11 </td></tr></tbody></table>
+<table><caption>표 2.2-9  표준관용 고무링의 치수                                                           (단위:mm)</caption><tbody><tr> <td> 호  칭  경 </td> <td> B </td> <td> H </td> <td> H' </td> <td> h </td> <td> a </td></tr><tr> <td>
+
+$`\phi`$800&#126;1,200
+
+</td> <td> 26 </td> <td> 13 </td> <td> 6 </td> <td> 7 </td> <td rowspan="3"> 길이는 장착부위의 90% </td></tr><tr> <td>
+
+$`\phi`$1,350&#126;2,200
+
+</td> <td> 30 </td> <td> 19 </td> <td> 9 </td> <td> 10 </td></tr><tr> <td>
+
+$`\phi`$2,400&#126;2,600
+
+</td> <td> 34 </td> <td> 22.5 </td> <td> 11.5 </td> <td> 11 </td></tr></tbody></table>
 
 #### 2.2.2 추진관 재료
 

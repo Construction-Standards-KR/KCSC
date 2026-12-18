@@ -70,7 +70,31 @@ $`R_{d2}`$ : 정의 반력을 생기게 하는 부분의 고정하중에 의한 
 
 ① 가동받침의 종류 및 그의 적용은 표 4.1-1에 제시한 것과 같다. 다만 한 구조물에서 가동받침은 다른 종류의 것과 혼동되지 않도록 한다.
 
-<table><caption>표 4.1-1 가동받침의 종류</caption><tbody><tr> <td> 받침종류 </td> <td> 소울판과 받침판을 조합한 받침 </td> <td colspan="2"> 주철 또는 주강의 미끄럼 받침, 탄성받침 및 포트받침 </td> <td colspan="2"> 동합금 받침, 롤러 받침, 탄성받침 및 포트받침 </td></tr><tr> <td>  ℓ(m)  거더 </td> <td> <code>l &lt; 8</code> </td> <td> <code>8 \le l &lt; 35</code> </td> <td> <code>l \ge 35</code> </td> <td> <code>8 \le l &lt; 35</code> </td> <td> <code>l \ge 35</code> </td></tr><tr> <td> 단경간 </td> <td> 반력과 무관하게 사용 </td> <td>  R≤ 2000kN </td> <td> _ </td> <td>  R &gt; 2000kN </td> <td> 반력과 무관하게 사용 </td></tr><tr> <td> 신축이  두경간 이상 </td> <td> _ </td> <td>  R≤ 2000kN </td> <td>  R≤ 1000kN </td> <td>  R≤ 2000kN </td> <td>  R &gt; 1000kN </td></tr><tr> <td colspan="6"> 주 : 가. <code>l</code>은 교량에서 신축을 고려한 길이     나. <code>R</code>은 지점에서 최대 반력이고 복선재하인 경우 위 표 값의 1.5배로 한다. </td></tr></tbody></table>
+<table><caption>표 4.1-1 가동받침의 종류</caption><tbody><tr> <td> 받침종류 </td> <td> 소울판과 받침판을 조합한 받침 </td> <td colspan="2"> 주철 또는 주강의 미끄럼 받침, 탄성받침 및 포트받침 </td> <td colspan="2"> 동합금 받침, 롤러 받침, 탄성받침 및 포트받침 </td></tr><tr> <td>  ℓ(m)  거더 </td> <td>
+
+$`l < 8`$
+
+</td> <td>
+
+$`8 \le l < 35`$
+
+</td> <td>
+
+$`l \ge 35`$
+
+</td> <td>
+
+$`8 \le l < 35`$
+
+</td> <td>
+
+$`l \ge 35`$
+
+</td></tr><tr> <td> 단경간 </td> <td> 반력과 무관하게 사용 </td> <td>  R≤ 2000kN </td> <td> _ </td> <td>  R &gt; 2000kN </td> <td> 반력과 무관하게 사용 </td></tr><tr> <td> 신축이  두경간 이상 </td> <td> _ </td> <td>  R≤ 2000kN </td> <td>  R≤ 1000kN </td> <td>  R≤ 2000kN </td> <td>  R &gt; 1000kN </td></tr><tr> <td colspan="6">
+
+주 : 가&#46; $`l`$은 교량에서 신축을 고려한 길이     나&#46; $`R`$은 지점에서 최대 반력이고 복선재하인 경우 위 표 값의 1&#46;5배로 한다&#46;
+
+</td></tr></tbody></table>
 
 ② 신축을 고려하는 주거더의 길이와 받침에 생기는 반력의 크기에 따라 받침의 종류를 명확히 해야 한다. 신축을 고려하는 거더 길이는 그림 4.1-1과 같이 단순거더의 경우에는 그 단일지간이며, 연속거더, 캔틸레버 및 여러 경간을 갖는 단순거더가 라멘교각에 실리는 경우 등에서는 신축의 관계를 합계한 길이이다.
 
@@ -122,7 +146,11 @@ $`\Delta T`$ : 건조수축에 해당하는 온도변화
 
 <table><caption>표 4.1-2 건조수축, 크리프의 저감계수, β</caption><tbody><tr> <td> 콘크리트의 재령(월) </td> <td> 0.25 </td> <td> 0.5 </td> <td> 1 </td> <td> 3 </td> <td> 6 </td> <td> 12 </td> <td> 24 </td></tr><tr> <td> 건조수축, 크리프의 저감계수(β) </td> <td> 0.8 </td> <td> 0.7 </td> <td> 0.6 </td> <td> 0.4 </td> <td> 0.3 </td> <td> 0.2 </td> <td> 0.1 </td></tr></tbody></table>
 
-<table><caption>표 4.1-3 콘크리트의 크리프계수와 건조수축량</caption><tbody><tr> <td> 콘크리트의 크리프 계수 </td> <td> <code>\phi</code> = 2.0  </td></tr><tr> <td> 콘크리트의 건조 수축 </td> <td> 20℃하강상당 </td></tr></tbody></table>
+<table><caption>표 4.1-3 콘크리트의 크리프계수와 건조수축량</caption><tbody><tr> <td> 콘크리트의 크리프 계수 </td> <td>
+
+$`\phi`$ &#61; 2&#46;0
+
+</td></tr><tr> <td> 콘크리트의 건조 수축 </td> <td> 20℃하강상당 </td></tr></tbody></table>
 
 ③ 가동받침의 이동량 산정에는 상기의 계산이동량 외에 설치할 때의 오차와 하부구조의 예상 밖의 변위 등에 대처할 수 있도록 여유량을 고려해야 한다. 이 여유량은 교량의 규모에 따라서 다른데, 일반 중소지간 교량의 경우에는 설치여유량으로서 ±10 mm, 부가여유량으로서 ±20 mm, 합계 ±30 mm로 보는 것이 보통이다.
 

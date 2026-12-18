@@ -243,7 +243,10 @@ captured_blocks_sha256: "9d67c70b296af864695df2f2f77eca89b77e373a2c68b95c2afccb2
 <td>
 KS K ISO 10319</td>
 <td rowspan="3">
-20,000<code>\mathrm{m}^3</code>마다, 제조회사별, 제품규격마다</td>
+
+20,000$`\mathrm{m}^3`$마다, 제조회사별, 제품규격마다
+
+</td>
 </tr>
 <tr>
 <td>

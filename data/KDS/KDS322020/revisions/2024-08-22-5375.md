@@ -338,7 +338,11 @@ $`GP`$ : 발전기 용량(kVA)
 
 $`\Sigma P`$ : 전동기 이외 부하의 입력용량 합계(단, VVVF(인버터)제어 전동기 포함)(kVA)
 
-<table><tbody><tr> <td> 가. 입력용량(고조파발생부하 제외)   P=<code>\frac{\text{부하용량}(kW)}{\text{부하효율} \times \text{역률}}</code>                                              (4.1-2) 나. 고조파발생부하의 입력용량 합계(kVA) ㉮ UPS의 입력용량   P=(<code>\frac{UPS\text{출력}(kVA)}{UPS\text{효율}}</code>×<code>\lambda</code>)+축전지충전용량         (4.1-3)    (※축전지충전용량은 UPS용량의 6~10% 적용) ㉯ VVVF(인버터)제어 전동기   P<code>= \frac{\text{인버터 또는 }VVVF\text{용량}(kW)}{\text{효율} \times \text{역률}} \times \lambda</code>                   (4.1-4) ㉰ LED램프 등 고조파발생부하   P=<code>[\frac{\text{부하용량}(kW)}{\text{효율} \times \text{역률}}] \times \lambda</code>                                          (4.1-5)  (※<code>\lambda</code>(THD 가중값)는 KS C IEC 61000-3-6의 표 6을 참고한다. 다만, 고조파발생부하기기의 특성을 알 수 없는 경우에는 일반적으로 가중값 2.5를 적용하며, 발전기로 유입되는 고조파에 대한 저감장치를 설치한 경우에는 각 부하기기별 가중값을 조정하여 적용할 수 있다.) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+가&#46; 입력용량(고조파발생부하 제외) P&#61;$`\frac{\text{부하용량}(kW)}{\text{부하효율} \times \text{역률}}`$ (4&#46;1&#45;2) 나&#46; 고조파발생부하의 입력용량 합계(kVA) ㉮ UPS의 입력용량 P&#61;($`\frac{UPS\text{출력}(kVA)}{UPS\text{효율}}`$×$`\lambda`$)&#43;축전지충전용량 (4&#46;1&#45;3) (※축전지충전용량은 UPS용량의 6&#126;10% 적용) ㉯ VVVF(인버터)제어 전동기 P$`= \frac{\text{인버터 또는 }VVVF\text{용량}(kW)}{\text{효율} \times \text{역률}} \times \lambda`$ (4&#46;1&#45;4) ㉰ LED램프 등 고조파발생부하 P&#61;$`[\frac{\text{부하용량}(kW)}{\text{효율} \times \text{역률}}] \times \lambda`$ (4&#46;1&#45;5) (※$`\lambda`$(THD 가중값)는 KS C IEC 61000&#45;3&#45;6의 표 6을 참고한다&#46; 다만, 고조파발생부하기기의 특성을 알 수 없는 경우에는 일반적으로 가중값 2&#46;5를 적용하며, 발전기로 유입되는 고조파에 대한 저감장치를 설치한 경우에는 각 부하기기별 가중값을 조정하여 적용할 수 있다&#46;)
+
+</td></tr></tbody></table>
 
 $`\Sigma P m`$ : 전동기 부하용량 합계(단, VVVF(인버터)제어 전동기 제외)(kW)
 
@@ -348,11 +352,23 @@ $`a`$ : 전동기의 kW당 입력용량 계수 (※ $`a`$의 추천값은 고효
 
 c : 전동기의 기동계수
 
-<table><tbody><tr> <td> ㉮ 직입 기동 : 추천값 6(범위 5∼7) ㉯ Y-<code>\Delta</code>기동 : 추천값 2(범위 2∼3) ㉰ VVVF(인버터) 기동 : 추천값 1.5(범위 1∼1.5) ㉱ 리액터 기동방식의 추천 값  <table><tbody><tr> <td rowspan="2"> 구  분 </td> <td colspan="3">  탭(Tap) </td></tr><tr> <td> 50% </td> <td> 65% </td> <td> 80% </td></tr><tr> <td> 기동계수(c) </td> <td> 3 </td> <td> 3.9 </td> <td> 4.8 </td></tr></tbody></table> </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+㉮ 직입 기동 : 추천값 6(범위 5∼7) ㉯ Y&#45;$`\Delta`$기동 : 추천값 2(범위 2∼3) ㉰ VVVF(인버터) 기동 : 추천값 1&#46;5(범위 1∼1&#46;5) ㉱ 리액터 기동방식의 추천 값
+
+<table><tbody><tr> <td rowspan="2"> 구  분 </td> <td colspan="3">  탭(Tap) </td></tr><tr> <td> 50% </td> <td> 65% </td> <td> 80% </td></tr><tr> <td> 기동계수(c) </td> <td> 3 </td> <td> 3.9 </td> <td> 4.8 </td></tr></tbody></table> </td></tr></tbody></table>
 
 $`k`$ : 발전기 허용전압강하 계수는 표 4.1-1를 참조한다. 다만, 명확하지 않은 경우                1.07~1.13으로 할 수 있다.
 
-<table><caption>표 4.1-1 발전기 허용전압강하계수(<code>k</code>)</caption><tbody><tr> <td colspan="2" rowspan="2"> 구  분 </td> <td colspan="6"> 발전기 정수 <code>x_d''</code>(%) </td></tr><tr> <td> 20 </td> <td> 21 </td> <td> 22 </td> <td> 23 </td> <td> 24 </td> <td> 25 </td></tr><tr> <td rowspan="6"> 발전기 허용 전압 강하율 (%) </td> <td> 15 </td> <td> 1.13 </td> <td> 1.19 </td> <td> 1.25 </td> <td> 1.30 </td> <td> 1.36 </td> <td> 1.42 </td></tr><tr> <td> 16 </td> <td> 1.05 </td> <td> 1.10 </td> <td> 1.16 </td> <td> 1.21 </td> <td> 1.26 </td> <td> 1.31 </td></tr><tr> <td> 17 </td> <td> 0.98 </td> <td> 1.03 </td> <td> 1.07 </td> <td> 1.12 </td> <td> 1.17 </td> <td> 1.22 </td></tr><tr> <td> 18 </td> <td> 0.91 </td> <td> 0.96 </td> <td> 1.00 </td> <td> 1.05 </td> <td> 1.09 </td> <td> 1.14 </td></tr><tr> <td> 19 </td> <td> 0.85 </td> <td> 0.90 </td> <td> 0.94 </td> <td> 0.98 </td> <td> 1.02 </td> <td> 1.07 </td></tr><tr> <td> 20 </td> <td> 0.80 </td> <td> 0.84 </td> <td> 0.88 </td> <td> 0.92 </td> <td> 0.96 </td> <td> 1.00 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;1 발전기 허용전압강하계수($`k`$)
+
+</caption><tbody><tr> <td colspan="2" rowspan="2"> 구  분 </td> <td colspan="6">
+
+발전기 정수 $`x_d''`$(%)
+
+</td></tr><tr> <td> 20 </td> <td> 21 </td> <td> 22 </td> <td> 23 </td> <td> 24 </td> <td> 25 </td></tr><tr> <td rowspan="6"> 발전기 허용 전압 강하율 (%) </td> <td> 15 </td> <td> 1.13 </td> <td> 1.19 </td> <td> 1.25 </td> <td> 1.30 </td> <td> 1.36 </td> <td> 1.42 </td></tr><tr> <td> 16 </td> <td> 1.05 </td> <td> 1.10 </td> <td> 1.16 </td> <td> 1.21 </td> <td> 1.26 </td> <td> 1.31 </td></tr><tr> <td> 17 </td> <td> 0.98 </td> <td> 1.03 </td> <td> 1.07 </td> <td> 1.12 </td> <td> 1.17 </td> <td> 1.22 </td></tr><tr> <td> 18 </td> <td> 0.91 </td> <td> 0.96 </td> <td> 1.00 </td> <td> 1.05 </td> <td> 1.09 </td> <td> 1.14 </td></tr><tr> <td> 19 </td> <td> 0.85 </td> <td> 0.90 </td> <td> 0.94 </td> <td> 0.98 </td> <td> 1.02 </td> <td> 1.07 </td></tr><tr> <td> 20 </td> <td> 0.80 </td> <td> 0.84 </td> <td> 0.88 </td> <td> 0.92 </td> <td> 0.96 </td> <td> 1.00 </td></tr></tbody></table>
 
 (7) 보호도체의 굵기 산정
 

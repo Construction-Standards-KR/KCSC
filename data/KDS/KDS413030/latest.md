@@ -1548,7 +1548,63 @@ $`R_n`$：4.1, 4.9, 4.11에서 규정한 공칭강도
 
 (1) 유효폭법 또는 직접강도법에 따라 설계되고, 4.3 ~ 4.6의 강도저항계수($`\phi`$)를 적용하는 부재는 표 1.6-1의 치수제한 조건을 만족해야 한다.
 
-<table><caption>표 1.6-1 유효폭법 또는 직접강도법에 의할 경우 4.3 ~ 4.6의 부재설계에 대한 적용 한계</caption><tbody><tr> <td> 조건 </td> <td> 제한 변수1) </td> <td> 유효폭법 </td> <td> 직접강도법 </td></tr><tr> <td> 압축을 받는 구속판요소 </td> <td> <code>w/t</code>2) </td> <td> ≤ 500 </td> <td> ≤ 500 </td></tr><tr> <td> 압축을 받는 단부 구속판 요소 </td> <td> <code>b/t</code> </td> <td>  <code>I_a</code> ≥ <code>I_k</code>인 경우, ≤ 90  <code>I_a</code> &lt; <code>I_k</code>인 경우, ≤ 60  </td> <td> ≤ 160 </td></tr><tr> <td> 압축을 받는 비구속판 요소 </td> <td> <code>d/t</code>2) </td> <td> ≤ 60 </td> <td> ≤ 60 </td></tr><tr> <td> 휨을 받는 구속판요소 (웨브 등) </td> <td>   <code>h/t</code> </td> <td> 비보강 웨브  &lt; 200 지압스티프너3)  ≤ 260 지압 및 중간 스티프너3) ≤ 300 </td> <td>   ≤ 300 </td></tr><tr> <td> 안쪽 구부림 반지름 </td> <td> <code>R_y/t</code> </td> <td> ≤ 104)  </td> <td> ≤ 20 </td></tr><tr> <td> 단순 끝단스티프너 길이/폭 비 </td> <td> <code>d_0/b_0</code> </td> <td> ≤ 0.7 </td> <td> ≤ 0.7 </td></tr><tr> <td> 끝단스티프너 유형 </td> <td>   </td> <td> 단순 </td> <td> 단순 및 복합 </td></tr><tr> <td> <code>u</code>에서 중간스티프너의 최대 개수 </td> <td> <code>n_f</code> </td> <td> 4 </td> <td> 4 </td></tr><tr> <td> <code>\dot{\theta}</code>에서 중간스티프너의 최대 개수 </td> <td> <code>n_{fe}</code> </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> <code>h</code>에서 중간스티프너의 개수 </td> <td> <code>n_u</code> </td> <td> 0 </td> <td> 4 </td></tr><tr> <td> 공칭항복강도 </td> <td> <code>F_y</code> </td> <td> &lt; 552 MPa5)  </td> <td> &lt; 655 MPa5)  </td></tr></tbody></table>
+<table><caption>표 1.6-1 유효폭법 또는 직접강도법에 의할 경우 4.3 ~ 4.6의 부재설계에 대한 적용 한계</caption><tbody><tr> <td> 조건 </td> <td> 제한 변수1) </td> <td> 유효폭법 </td> <td> 직접강도법 </td></tr><tr> <td> 압축을 받는 구속판요소 </td> <td>
+
+$`w/t`$2)
+
+</td> <td> ≤ 500 </td> <td> ≤ 500 </td></tr><tr> <td> 압축을 받는 단부 구속판 요소 </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`I_a`$ ≥ $`I_k`$인 경우, ≤ 90 $`I_a`$ &lt; $`I_k`$인 경우, ≤ 60
+
+</td> <td> ≤ 160 </td></tr><tr> <td> 압축을 받는 비구속판 요소 </td> <td>
+
+$`d/t`$2)
+
+</td> <td> ≤ 60 </td> <td> ≤ 60 </td></tr><tr> <td> 휨을 받는 구속판요소 (웨브 등) </td> <td>
+
+$`h/t`$
+
+</td> <td> 비보강 웨브  &lt; 200 지압스티프너3)  ≤ 260 지압 및 중간 스티프너3) ≤ 300 </td> <td>   ≤ 300 </td></tr><tr> <td> 안쪽 구부림 반지름 </td> <td>
+
+$`R_y/t`$
+
+</td> <td> ≤ 104)  </td> <td> ≤ 20 </td></tr><tr> <td> 단순 끝단스티프너 길이/폭 비 </td> <td>
+
+$`d_0/b_0`$
+
+</td> <td> ≤ 0.7 </td> <td> ≤ 0.7 </td></tr><tr> <td> 끝단스티프너 유형 </td> <td>   </td> <td> 단순 </td> <td> 단순 및 복합 </td></tr><tr> <td>
+
+$`u`$에서 중간스티프너의 최대 개수
+
+</td> <td>
+
+$`n_f`$
+
+</td> <td> 4 </td> <td> 4 </td></tr><tr> <td>
+
+$`\dot{\theta}`$에서 중간스티프너의 최대 개수
+
+</td> <td>
+
+$`n_{fe}`$
+
+</td> <td> 2 </td> <td> 2 </td></tr><tr> <td>
+
+$`h`$에서 중간스티프너의 개수
+
+</td> <td>
+
+$`n_u`$
+
+</td> <td> 0 </td> <td> 4 </td></tr><tr> <td> 공칭항복강도 </td> <td>
+
+$`F_y`$
+
+</td> <td> &lt; 552 MPa5)  </td> <td> &lt; 655 MPa5)  </td></tr></tbody></table>
 
 주 1) 변수 정의
 
@@ -1604,7 +1660,19 @@ $`F_y`$ : 공칭항복강도
 
 표 1.6-2 넓은 플랜지를 가진 단경간 보의 실제폭($`w`$)에 대한 유효설계폭($`b`$)의 최대 허용비
 
-<table><caption>주 1) <code>L</code> = 단순보의 전 경간, 연속보의 변곡점 사이의 거리, 캔틸레버보 길이의 2배 2) <code>w_f</code> =  I형단면 보 또는 이와 유사한 단면에서는 웨브 면에서 돌출한 플랜지의 폭, 상자형 또는 U형 단면에서는 웨브 사이의 거리의 절반         (끝단스티프너로 보강된 I형 보 또는 이와 유사한 단면의 플랜지의 경우 <code>w_f</code>는 웨브에서 돌출된 플랜지 폭에 끝단스티프너의 깊이를 더하여 계산한다)</caption><tbody><tr> <td> <code>L/w_i</code> </td> <td> <code>b/w</code> </td></tr><tr> <td> 30 </td> <td> 1.00 </td></tr><tr> <td> 25 </td> <td> 0.96 </td></tr><tr> <td> 20 </td> <td> 0.91 </td></tr><tr> <td> 18 </td> <td> 0.89 </td></tr><tr> <td> 16 </td> <td> 0.86 </td></tr><tr> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 6 </td> <td> 0.55 </td></tr></tbody></table>
+<table><caption>
+
+주 1) $`L`$ &#61; 단순보의 전 경간, 연속보의 변곡점 사이의 거리, 캔틸레버보 길이의 2배 2) $`w_f`$ &#61; I형단면 보 또는 이와 유사한 단면에서는 웨브 면에서 돌출한 플랜지의 폭, 상자형 또는 U형 단면에서는 웨브 사이의 거리의 절반 (끝단스티프너로 보강된 I형 보 또는 이와 유사한 단면의 플랜지의 경우 $`w_f`$는 웨브에서 돌출된 플랜지 폭에 끝단스티프너의 깊이를 더하여 계산한다)
+
+</caption><tbody><tr> <td>
+
+$`L/w_i`$
+
+</td> <td>
+
+$`b/w`$
+
+</td></tr><tr> <td> 30 </td> <td> 1.00 </td></tr><tr> <td> 25 </td> <td> 0.96 </td></tr><tr> <td> 20 </td> <td> 0.91 </td></tr><tr> <td> 18 </td> <td> 0.89 </td></tr><tr> <td> 16 </td> <td> 0.86 </td></tr><tr> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 6 </td> <td> 0.55 </td></tr></tbody></table>
 
 #### 1.6.5 부재단면특성
 
@@ -1648,21 +1716,85 @@ $`F_y`$ : 공칭항복강도
 
 <table><caption>표 3.2-1 주요 강재의 재질규격</caption><tbody><tr> <td> 번호 </td> <td> 명칭 </td> <td> 강종 </td></tr><tr> <td> KS D 3030  </td> <td> 용융 아연 마그네슘 알루미늄 합금 도금 강판 및 강대 </td> <td> SGMH245Y, SGMH295Y, SGMH335Y, SGMH365Y, SGMH400Y, SGMC245Y, SGMC295Y, SGMC335Y, SGMC365Y, SGMC560Y </td></tr><tr> <td> KS D 3503 </td> <td> 일반 구조용 압연 강재 </td> <td> SS235, SS275, SS315, SS410, SS450, SS550 </td></tr><tr> <td> KS D 3506 </td> <td> 용융 아연 도금 강판 및 강대 </td> <td> SGH245Y, SGH295Y, SGH335Y, SGH365Y, SGH400Y, SGC245Y, SGC295Y, SGC335Y, SGC365Y SGC560Y </td></tr><tr> <td> KS D 3512 </td> <td> 냉간 압연 강판 및 강대 </td> <td> SPCD, SPCE, SPCF, SPCG </td></tr><tr> <td> KS D 3515  </td> <td> 용접 구조용 압연 강재  </td> <td> SM275A, B, C, D, -TMC SM355A, B, C, D, -TMC SM420A, B, C, D, -TMC SM460B, C, -TMC </td></tr><tr> <td> KS D 3529  </td> <td> 용접 구조용 내후성 열간압연 강재 </td> <td> SMA275AW, AP, BW, BP, CW, CP SMA355AW, AP, BW, BP, CW, CP </td></tr><tr> <td> KS D 3530  </td> <td> 일반 구조용 경량 형강 </td> <td> SSC275 </td></tr><tr> <td> KS D 3542  </td> <td> 고 내후성 압연 강재 </td> <td> SPA-H, SPA-C </td></tr><tr> <td> KS D 3566  </td> <td> 일반 구조용 탄소 강관 </td> <td> SGT275, SGT355, SGT410, SGT450, SGT550 </td></tr><tr> <td> KS D 3568  </td> <td> 일반 구조용 각형 강관 </td> <td> SRT275, SRT355, SRT410, SRT450, SRT550 </td></tr><tr> <td> KS D 3632  </td> <td> 건축 구조용 탄소 강관 </td> <td> SNT275E, SNT355E, SNT460E, SNT275A, SNT355A, SNT460A </td></tr><tr> <td> KS D 3770  </td> <td> 용융 55% 알루미늄 아연 합금 도금 강판 및 강대 </td> <td> SGLH295Y, SGLH335Y, SGLH365Y, SGLH400Y, SGLC295Y, SGLC335Y, SGLC365Y, SGLC560Y </td></tr><tr> <td> KS D 3781  </td> <td> 철탑용 고장력강 강재 </td> <td> SH450P, SH450S </td></tr><tr> <td> KS D 3854  </td> <td> 건축 구조용 표면 처리 경량 형강 </td> <td> ZSS295Y </td></tr><tr> <td> KS D 3861  </td> <td> 건축 구조용 압연 강재 </td> <td> SN275A, B, C SN355B, C SN460B, C </td></tr><tr> <td> KS D 3864  </td> <td> 건축 구조용 냉간 각형 탄소 강관 </td> <td> SNRT295E, SNRT360E,  SNRT275A, SNRT355A </td></tr></tbody></table>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) </caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SGMH245Y SGMC245Y1) SGH245Y3) SGC245Y4) </td> <td> SGMH295Y SGMC295Y1) SGH295Y3) SGC295Y4) </td> <td> SGMH335Y SGMC335Y1) SGH335Y3) SGC335Y4) </td> <td> SGMH365Y SGMC365Y1) SGH365Y3) SGC365Y4) </td> <td> SGMH400Y SGH400Y3) </td> <td> SGMC560Y2) SGC560Y5) </td></tr><tr> <td> <code>F_y</code> </td> <td> 1.0mm 이상  5.0mm 이하 </td> <td> 245 </td> <td> 295 </td> <td> 335 </td> <td> 365 </td> <td> 400 </td> <td>   </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 1.0mm 이상  5.0mm 이하 </td> <td> 340 </td> <td> 400 </td> <td> 440 </td> <td> 490 </td> <td> 540 </td> <td>   </td></tr><tr> <td colspan="8"> 주 1) SGMC245Y, SGMC295Y, SGMC335Y, SGMC365Y의 판두께는 0.25mm 이상 2.3mm 이하      2) SGMC560Y의 판두께는 0.25mm 이상 2.0mm 이하      3) SGH245Y, SGH295Y, SGH335Y, SGH365Y, SGH400Y의 판두께는 1.2mm 이상 6.0mm 이하      4) SGC245Y, SGC295Y, SGC335Y, SGC365Y의 판 두께는 0.25mm 이상 2.0mm 이하      5) SGC560Y의 판두께는 0.25mm 이상 2.0mm 이하 </td></tr></tbody></table>
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) </caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SGMH245Y SGMC245Y1) SGH245Y3) SGC245Y4) </td> <td> SGMH295Y SGMC295Y1) SGH295Y3) SGC295Y4) </td> <td> SGMH335Y SGMC335Y1) SGH335Y3) SGC335Y4) </td> <td> SGMH365Y SGMC365Y1) SGH365Y3) SGC365Y4) </td> <td> SGMH400Y SGH400Y3) </td> <td> SGMC560Y2) SGC560Y5) </td></tr><tr> <td>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속) </caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SGLH295Y SGLC295Y1) </td> <td> SGLH335Y SGLC335Y1) </td> <td> SGLH365Y SGLC365Y1) </td> <td> SGLH400Y </td> <td> SGLC560Y2) </td></tr><tr> <td> <code>F_y</code> </td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 295 </td> <td> 335 </td> <td> 365 </td> <td> 400 </td> <td> 560 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 400 </td> <td> 440 </td> <td> 490 </td> <td> 540 </td> <td> 570 </td></tr><tr> <td colspan="7"> 주 1) SGLC295Y, SGLC335Y, SGLC365Y의 판두께는 0.25mm 이상 2.3mm 이하      2) SGLC560Y의 판두께는 0.25mm 이상 2.0mm 이하 </td></tr></tbody></table>
+$`F_y`$
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SPCD </td> <td> SPCE </td> <td> SPCF </td> <td> SPCG </td> <td> SSC275 </td> <td> SPA-H SPA-C </td> <td> SH450P SH450S </td> <td> ZSS295Y </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="4"> 0.6 이상 </td> <td> 1.6~6.0 </td> <td> 16 이하1) </td> <td> 6.0~352) </td> <td> 0.8~2.5 </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <code>F_1</code> </td> <td> 240 </td> <td> 220 </td> <td> 210 </td> <td> 190 </td> <td> 275 </td> <td> 335 </td> <td> 450 </td> <td> 295 </td></tr><tr> <td> <code>F_L</code> </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 410 </td> <td> 490 </td> <td> 590 </td> <td> 400 </td></tr><tr> <td colspan="10"> 주 1) SPA-C의 판두께는 0.6mm 이상 2.3mm 이하      2) SH450S의 판두께는 35mm 이하 </td></tr></tbody></table>
+</td> <td> 1.0mm 이상  5.0mm 이하 </td> <td> 245 </td> <td> 295 </td> <td> 335 </td> <td> 365 </td> <td> 400 </td> <td>   </td></tr><tr> <td>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SS315 </td> <td> SS410 </td> <td> SS450 </td> <td> SS550 </td></tr><tr> <td rowspan="2"> <code>F_y</code> </td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 315 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 305 </td> <td> 400 </td> <td> 440 </td> <td> 540 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 100mm 이하 </td> <td> 330 </td> <td> 410 </td> <td> 490 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr></tbody></table>
+$`F_{u}`$
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SM275 SMA275 </td> <td> SM355 SMA355 </td> <td> SM420 </td> <td> SM460 </td> <td> SN275 </td> <td> SN355 </td> <td> SN460 </td></tr><tr> <td rowspan="2"> <code>F_y</code> </td> <td> 16mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td> <td rowspan="2"> 275 </td> <td rowspan="2"> 355 </td> <td rowspan="2"> 460 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 265 </td> <td> 345 </td> <td> 410 </td> <td> 450 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 75mm 이하 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td></tr></tbody></table>
+</td> <td> 1.0mm 이상  5.0mm 이하 </td> <td> 340 </td> <td> 400 </td> <td> 440 </td> <td> 490 </td> <td> 540 </td> <td>   </td></tr><tr> <td colspan="8"> 주 1) SGMC245Y, SGMC295Y, SGMC335Y, SGMC365Y의 판두께는 0.25mm 이상 2.3mm 이하      2) SGMC560Y의 판두께는 0.25mm 이상 2.0mm 이하      3) SGH245Y, SGH295Y, SGH335Y, SGH365Y, SGH400Y의 판두께는 1.2mm 이상 6.0mm 이하      4) SGC245Y, SGC295Y, SGC335Y, SGC365Y의 판 두께는 0.25mm 이상 2.0mm 이하      5) SGC560Y의 판두께는 0.25mm 이상 2.0mm 이하 </td></tr></tbody></table>
 
-<table><caption>표 3.2-2 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호   판 두께  </td> <td> SM275-TMC SN275-TMC </td> <td> SM355-TMC SN355-TMC </td> <td> SM420-TMC </td> <td> SM460-TMC SN460-TMC </td></tr><tr> <td> <code>F_y</code> </td> <td> 80mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 80mm 이하 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr></tbody></table>
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속) </caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SGLH295Y SGLC295Y1) </td> <td> SGLH335Y SGLC335Y1) </td> <td> SGLH365Y SGLC365Y1) </td> <td> SGLH400Y </td> <td> SGLC560Y2) </td></tr><tr> <td>
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SNT275 </td> <td> SNT355 </td> <td> SNT460 </td> <td> SNRT275A </td> <td> SNRT295E </td> <td> SNRT355A </td> <td> SNRT360E </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="3"> 2.3~402) </td> <td colspan="4"> 6.0~402) </td></tr><tr> <td rowspan="2"> 강도 </td> <td> <code>F_1</code> </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 275 </td> <td> 295 </td> <td> 355 </td> <td> 360 </td></tr><tr> <td> <code>F_L</code> </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주 1) SNRT295E의 판두께는 22 mm 이하 </td></tr></tbody></table>
+$`F_y`$
 
-<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재         종별 판두께 </td> <td> SGT275 SRT2751) </td> <td> SGT355 SRT3551) </td> <td> SGT410 SRT4101) </td> <td> SGT450 SRT4501) </td> <td> SGT550 SRT5501) </td></tr><tr> <td> <code>F_1</code> </td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> <code>F_L</code> </td> <td> 40mm 이하 </td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr><tr> <td colspan="7"> 주 1) SRT275, SRT355, SRT410, SRT450, SRT550의 판두께는 30 mm 이하 </td></tr></tbody></table>
+</td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 295 </td> <td> 335 </td> <td> 365 </td> <td> 400 </td> <td> 560 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 1.6mm 이상  2.3mm 이하 </td> <td> 400 </td> <td> 440 </td> <td> 490 </td> <td> 540 </td> <td> 570 </td></tr><tr> <td colspan="7"> 주 1) SGLC295Y, SGLC335Y, SGLC365Y의 판두께는 0.25mm 이상 2.3mm 이하      2) SGLC560Y의 판두께는 0.25mm 이상 2.0mm 이하 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SPCD </td> <td> SPCE </td> <td> SPCF </td> <td> SPCG </td> <td> SSC275 </td> <td> SPA-H SPA-C </td> <td> SH450P SH450S </td> <td> ZSS295Y </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="4"> 0.6 이상 </td> <td> 1.6~6.0 </td> <td> 16 이하1) </td> <td> 6.0~352) </td> <td> 0.8~2.5 </td></tr><tr> <td rowspan="2"> 강도 </td> <td>
+
+$`F_1`$
+
+</td> <td> 240 </td> <td> 220 </td> <td> 210 </td> <td> 190 </td> <td> 275 </td> <td> 335 </td> <td> 450 </td> <td> 295 </td></tr><tr> <td>
+
+$`F_L`$
+
+</td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 270 </td> <td> 410 </td> <td> 490 </td> <td> 590 </td> <td> 400 </td></tr><tr> <td colspan="10"> 주 1) SPA-C의 판두께는 0.6mm 이상 2.3mm 이하      2) SH450S의 판두께는 35mm 이하 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SS315 </td> <td> SS410 </td> <td> SS450 </td> <td> SS550 </td></tr><tr> <td rowspan="2">
+
+$`F_y`$
+
+</td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 315 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 305 </td> <td> 400 </td> <td> 440 </td> <td> 540 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 100mm 이하 </td> <td> 330 </td> <td> 410 </td> <td> 490 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재 기호   판 두께  </td> <td> SM275 SMA275 </td> <td> SM355 SMA355 </td> <td> SM420 </td> <td> SM460 </td> <td> SN275 </td> <td> SN355 </td> <td> SN460 </td></tr><tr> <td rowspan="2">
+
+$`F_y`$
+
+</td> <td> 16mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td> <td rowspan="2"> 275 </td> <td rowspan="2"> 355 </td> <td rowspan="2"> 460 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 265 </td> <td> 345 </td> <td> 410 </td> <td> 450 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 75mm 이하 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호   판 두께  </td> <td> SM275-TMC SN275-TMC </td> <td> SM355-TMC SN355-TMC </td> <td> SM420-TMC </td> <td> SM460-TMC SN460-TMC </td></tr><tr> <td>
+
+$`F_y`$
+
+</td> <td> 80mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 80mm 이하 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td colspan="2"> 강재 종별 </td> <td> SNT275 </td> <td> SNT355 </td> <td> SNT460 </td> <td> SNRT275A </td> <td> SNRT295E </td> <td> SNRT355A </td> <td> SNRT360E </td></tr><tr> <td colspan="2"> 판두께 (mm) </td> <td colspan="3"> 2.3~402) </td> <td colspan="4"> 6.0~402) </td></tr><tr> <td rowspan="2"> 강도 </td> <td>
+
+$`F_1`$
+
+</td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 275 </td> <td> 295 </td> <td> 355 </td> <td> 360 </td></tr><tr> <td>
+
+$`F_L`$
+
+</td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주 1) SNRT295E의 판두께는 22 mm 이하 </td></tr></tbody></table>
+
+<table><caption>표 3.2-2 주요 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재         종별 판두께 </td> <td> SGT275 SRT2751) </td> <td> SGT355 SRT3551) </td> <td> SGT410 SRT4101) </td> <td> SGT450 SRT4501) </td> <td> SGT550 SRT5501) </td></tr><tr> <td>
+
+$`F_1`$
+
+</td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 450 </td> <td> 550 </td></tr><tr> <td>
+
+$`F_L`$
+
+</td> <td> 40mm 이하 </td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 590 </td> <td> 690 </td></tr><tr> <td colspan="7"> 주 1) SRT275, SRT355, SRT410, SRT450, SRT550의 판두께는 30 mm 이하 </td></tr></tbody></table>
 
 (2) 구조부재, 데크, 접합부 등에 사용되는 강재는 3.2와 3.3의 사용범위와 제한을 따른다.
 
@@ -3490,27 +3622,263 @@ $`h`$ : 웨브 평면을 따라 측정한 웨브의 평판 부분 춤
 
 ① 표 4.5.5-1은 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 1`$, 그리고 $`\theta = 90^\circ`$인 두 개의 C형 단면의 등을 맞대어 조립한  I형 단면 보에 적용한다.
 
-<table><caption>표 4.5.5-1 맞댄 웨브로 조립된 단면에 대한 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="2"> 지점에 접합한 부재 </td> <td rowspan="2"> 구속 또는  부분구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지에 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td rowspan="6"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 15.5 </td> <td> 0.09 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td> 내부 </td> <td> 36 </td> <td> 0.14 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 3</code> </td></tr></tbody></table>
+<table><caption>표 4.5.5-1 맞댄 웨브로 조립된 단면에 대한 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td>
+
+$`c`$
+
+</td> <td>
+
+$`C_{\bar{R}}`$
+
+</td> <td>
+
+$`C_{ji}`$
+
+</td> <td>
+
+$`C_h`$
+
+</td> <td>
+
+$`\phi_u`$
+
+</td> <td> 제한 </td></tr><tr> <td rowspan="2"> 지점에 접합한 부재 </td> <td rowspan="2"> 구속 또는  부분구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지에 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td rowspan="6"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 3`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 15.5 </td> <td> 0.09 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 3`$
+
+</td></tr><tr> <td> 내부 </td> <td> 36 </td> <td> 0.14 </td> <td> 0.08 </td> <td> 0.04 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.28 </td> <td> 0.001 </td> <td> 0.75 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 20.5 </td> <td> 0.17 </td> <td> 0.11 </td> <td> 0.001 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 3`$
+
+</td></tr></tbody></table>
 
 ② 표 4.5.5-2는 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 2`$, 그리고 $`\theta = 90^\circ`$인 단일 웨브의 C형 단면 부재에 적용한다. 표 4.5.5-2에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
 표 4.5.5-2 단일 웨브 C형 단면의 강도저항계수 및 기타 계수
 
-<table><caption>주 1) d : 웨브 평면의 단면 전체 깊이</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 9</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 7.5 </td> <td> 0.08 </td> <td> 0.12 </td> <td> 0.048 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td> 내부 </td> <td> 20 </td> <td> 0.10 </td> <td> 0.08 </td> <td> 0.031 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> <code>d^1 \ge 110\text{mm}</code> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.80 </td> <td rowspan="2"> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
+<table><caption>주 1) d : 웨브 평면의 단면 전체 깊이</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td>
+
+$`c`$
+
+</td> <td>
+
+$`C_{\bar{R}}`$
+
+</td> <td>
+
+$`C_{ji}`$
+
+</td> <td>
+
+$`C_h`$
+
+</td> <td>
+
+$`\phi_u`$
+
+</td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 9`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 7.5 </td> <td> 0.08 </td> <td> 0.12 </td> <td> 0.048 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 12`$
+
+</td></tr><tr> <td> 내부 </td> <td> 20 </td> <td> 0.10 </td> <td> 0.08 </td> <td> 0.031 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 12`$ $`d^1 \ge 110\text{mm}`$
+
+</td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.80 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 2`$
+
+</td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 2`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 1`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 1`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
 ③ 표 4.5.5-3은 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 2`$, 그리고 $`\theta = 90^\circ`$인 단일 웨브의  Z형 단면 부재에 적용한다. 표 4.5.5-3에서, 부재의 내부 양쪽 플랜지 하중 또는 반력에 대해서, 플랜지를 지점에 고정한 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  2.5$`h`$ 이상이어야 한다. 플랜지를 고정하지  않은 경우에는 지압면 가장자리로부터 부재의 단부까지의 거리는  1.5$`h`$ 이상 이어야 한다.
 
-<table><caption>표 4.5.5-3 단일 웨브 Z형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 9</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td> <code>\frac{R}{t} \le 5.5</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.05 </td> <td> 0.16 </td> <td> 0.052 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.07 </td> <td> 0.07 </td> <td> 0.04 </td> <td> 0.80 </td> <td> <code>\frac{R}{t} \le 12</code> </td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 5 </td> <td> 0.09 </td> <td> 0.02 </td> <td> 0.001 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 3</code> </td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 2</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2"> <code>\frac{R}{t} \le 1</code> </td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
+<table><caption>표 4.5.5-3 단일 웨브 Z형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td colspan="2"> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td>
+
+$`c`$
+
+</td> <td>
+
+$`C_{\bar{R}}`$
+
+</td> <td>
+
+$`C_{ji}`$
+
+</td> <td>
+
+$`C_h`$
+
+</td> <td>
+
+$`\phi_u`$
+
+</td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.14 </td> <td> 0.35 </td> <td> 0.02 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 9`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td> <td>
+
+$`\frac{R}{t} \le 5.5`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.05 </td> <td> 0.16 </td> <td> 0.052 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 12`$
+
+</td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.07 </td> <td> 0.07 </td> <td> 0.04 </td> <td> 0.80 </td> <td>
+
+$`\frac{R}{t} \le 12`$
+
+</td></tr><tr> <td rowspan="8"> 지점에 접합하지 않은 부재 </td> <td rowspan="4"> 구속 또는  부분 구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 5 </td> <td> 0.09 </td> <td> 0.02 </td> <td> 0.001 </td> <td> 0.85 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.23 </td> <td> 0.14 </td> <td> 0.01 </td> <td> 0.90 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.05 </td> <td> 0.04 </td> <td> 0.90 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 3`$
+
+</td></tr><tr> <td> 내부 </td> <td> 24 </td> <td> 0.52 </td> <td> 0.15 </td> <td> 0.001 </td> <td> 0.80 </td></tr><tr> <td rowspan="4"> 비구속 플랜지 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.40 </td> <td> 0.60 </td> <td> 0.03 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 2`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.32 </td> <td> 0.10 </td> <td> 0.01 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 1`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 2 </td> <td> 0.11 </td> <td> 0.37 </td> <td> 0.01 </td> <td> 0.75 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 1`$
+
+</td></tr><tr> <td> 내부 </td> <td> 13 </td> <td> 0.47 </td> <td> 0.25 </td> <td> 0.04 </td> <td> 0.80 </td></tr></tbody></table>
 
 ④ 표 4.5.5-4는 $`h/t \le 200`$, $`N/t \le 200`$, $`N/h \le 2`$, and $`\theta = 90^\circ`$을 충족하는 단일 모자형 단면부재에 적용한다.
 
-<table><caption>표 4.5.5-4 단일 모자형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.10 </td> <td> 0.07 </td> <td> 0.03 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.22 </td> <td> 0.02 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td> <code>\frac{R}{t} \le 10</code> </td></tr></tbody></table>
+<table><caption>표 4.5.5-4 단일 모자형 단면의 강도저항계수 및 기타 계수</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td>
+
+$`c`$
+
+</td> <td>
+
+$`C_{\bar{R}}`$
+
+</td> <td>
+
+$`C_{ji}`$
+
+</td> <td>
+
+$`C_h`$
+
+</td> <td>
+
+$`\phi_u`$
+
+</td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 10`$
+
+</td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.10 </td> <td> 0.07 </td> <td> 0.03 </td> <td> 0.85 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 10`$
+
+</td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.14 </td> <td> 0.22 </td> <td> 0.02 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.25 </td> <td> 0.68 </td> <td> 0.04 </td> <td> 0.75 </td> <td>
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.13 </td> <td> 0.13 </td> <td> 0.04 </td> <td> 0.85 </td> <td>
+
+$`\frac{R}{t} \le 10`$
+
+</td></tr></tbody></table>
 
 ⑤ 표 4.5.5-5는 $`h/t \le 200`$, $`N/t \le 210`$, $`N/h \le 3`$, 그리고 $`45^\circ \le \theta \le 90^\circ`$을 충족하는 다중 웨브 단면 부재에 적용한다.
 
 표 4.5.5-5 다중 웨브 데크 단면의 강도저항계수 및 기타 계수
 
-<table><caption>지점의 파스너 간격이 450mm보다 큰 다중 웨브 데크 단면은 지점에 접합하지 않은 부재 로 간주한다.</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td> <code>c</code> </td> <td> <code>C_{\bar{R}}</code> </td> <td> <code>C_{ji}</code> </td> <td> <code>C_h</code> </td> <td> <code>\phi_u</code> </td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.04 </td> <td> 0.25 </td> <td> 0.025 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 20</code> </td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.12 </td> <td> 0.14 </td> <td> 0.040 </td> <td> 0.85 </td> <td rowspan="2"> <code>\frac{R}{t} \le 10</code> </td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.11 </td> <td> 0.21 </td> <td> 0.020 </td> <td> 0.85 </td></tr><tr> <td rowspan="4"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 3 </td> <td> 0.04 </td> <td> 0.29 </td> <td> 0.028 </td> <td> 0.60 </td> <td rowspan="2"> <code>\frac{R}{t} \le 20</code> </td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 6 </td> <td> 0.16 </td> <td> 0.15 </td> <td> 0.050 </td> <td> 0.90 </td> <td rowspan="2"> <code>\frac{R}{t} \le 5</code> </td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.10 </td> <td> 0.10 </td> <td> 0.046 </td> <td> 0.90 </td></tr></tbody></table>
+<table><caption>지점의 파스너 간격이 450mm보다 큰 다중 웨브 데크 단면은 지점에 접합하지 않은 부재 로 간주한다.</caption><tbody><tr> <td> 지점과 플랜지의 조건 </td> <td colspan="2"> 하중 </td> <td>
+
+$`c`$
+
+</td> <td>
+
+$`C_{\bar{R}}`$
+
+</td> <td>
+
+$`C_{ji}`$
+
+</td> <td>
+
+$`C_h`$
+
+</td> <td>
+
+$`\phi_u`$
+
+</td> <td> 제한 </td></tr><tr> <td rowspan="4"> 지점에 접합한 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 4 </td> <td> 0.04 </td> <td> 0.25 </td> <td> 0.025 </td> <td> 0.90 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 20`$
+
+</td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 9 </td> <td> 0.12 </td> <td> 0.14 </td> <td> 0.040 </td> <td> 0.85 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 10`$
+
+</td></tr><tr> <td> 내부 </td> <td> 10 </td> <td> 0.11 </td> <td> 0.21 </td> <td> 0.020 </td> <td> 0.85 </td></tr><tr> <td rowspan="4"> 지점에 접합하지 않은 부재 </td> <td rowspan="2"> 한쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 3 </td> <td> 0.04 </td> <td> 0.29 </td> <td> 0.028 </td> <td> 0.60 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 20`$
+
+</td></tr><tr> <td> 내부 </td> <td> 8 </td> <td> 0.10 </td> <td> 0.17 </td> <td> 0.004 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> 양쪽 플랜지의 하중 또는 반력 </td> <td> 단부 </td> <td> 6 </td> <td> 0.16 </td> <td> 0.15 </td> <td> 0.050 </td> <td> 0.90 </td> <td rowspan="2">
+
+$`\frac{R}{t} \le 5`$
+
+</td></tr><tr> <td> 내부 </td> <td> 17 </td> <td> 0.10 </td> <td> 0.10 </td> <td> 0.046 </td> <td> 0.90 </td></tr></tbody></table>
 
 (2) 대안으로, 단부가 돌출된 C형 또는 Z형 단면 부재의 단부 한쪽 플랜지 하중조건인 경우, 공칭웨브크리플링강도 $`P_{rc}`$는 다음과 같이 산정하여야 하며, 내부 한쪽 플랜지 하중조건의 공칭웨브크리플링강도 보다 크지 않아야 한다.
 
@@ -3980,7 +4348,23 @@ $`\phi_b`$  = 0.90
 
 $`M_{n\ell o}`$ : $`F_{n\ell} = F_y`$ 또는 $`M_{ne} = M_y`$로 하여 4.4.3에 따라 산정한, 국부좌굴만을 고려한 공칭휨강도
 
-<table><caption>표 4.7-1 C형 또는 Z형 단면의 <code>R</code>값</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td> <code>R</code> </td></tr><tr> <td>  <code>d</code> <code>\le</code>165  165 &lt; <code>d</code> <code>\le</code>215  215 &lt; <code>d</code> <code>\le</code>305  215 &lt; <code>d</code> <code>\le</code>305 </td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2"> <code>R</code> </td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;7&#45;1 C형 또는 Z형 단면의 $`R`$값
+
+</caption><tbody><tr> <td colspan="4"> 단순지지 경간 </td></tr><tr> <td> 부재의 춤, mm </td> <td colspan="2"> 단면 형상 </td> <td>
+
+$`R`$
+
+</td></tr><tr> <td>
+
+$`d`$ $`\le`$165 165 &lt; $`d`$ $`\le`$215 215 &lt; $`d`$ $`\le`$305 215 &lt; $`d`$ $`\le`$305
+
+</td> <td colspan="2"> C 또는 Z C 또는 Z Z C </td> <td> 0.70 0.65 0.50 0.40 </td></tr><tr> <td colspan="4"> 연속지지 경간 </td></tr><tr> <td colspan="2"> 단면 형상 </td> <td colspan="2">
+
+$`R`$
+
+</td></tr><tr> <td colspan="2"> C Z </td> <td colspan="2"> 0.60 0.70 </td></tr></tbody></table>
 
 저감계수 $`R`$은 다음 조건들을 만족시키는 지붕 및 벽체 시스템에 한하여 적용한다.
 
@@ -4072,7 +4456,11 @@ $`A`$ : C형 또는 Z형 단면의 감소하지 않은 원단면적
 
 $`E`$ : 강재의 탄성계수
 
-<table><tbody><tr> <td> <img src="../../assets/d28a6640e805f021833846aa4f820c973bce499cba4ef9808168157fc0d8dab1.png" alt="KCSC image"> </td> <td> Z형 단면의 경우, <code>x = \frac{a}{b}</code>  C형 단면의 경우, <code>x = \frac{b-a}{b}</code>  </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/d28a6640e805f021833846aa4f820c973bce499cba4ef9808168157fc0d8dab1.png" alt="KCSC image"> </td> <td>
+
+Z형 단면의 경우, $`x = \frac{a}{b}`$ C형 단면의 경우, $`x = \frac{b-a}{b}`$
+
+</td></tr></tbody></table>
 
 그림 4.7-1 $`\mathcal{X}`$의 정의
 
@@ -4280,11 +4668,83 @@ $$
 \Delta_{tf} \le \phi \frac{d}{20} \tag{4.7-21}
 $$
 
-<table><caption>표 4.7-2 지점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td> <code>c1</code> </td> <td> <code>c2</code> </td> <td> <code>c3</code> </td> <td> <code>c4</code> </td> <td> <code>c5</code> </td> <td> <code>a_0</code> </td></tr><tr> <td rowspan="2"> 단순지지 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 0.5 </td> <td> 8.2 </td> <td> 33 </td> <td> 0.99 </td> <td> 0.43 </td> <td> 0.17 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 0.5 </td> <td> 8.3 </td> <td> 28 </td> <td> 0.61 </td> <td> 0.29 </td> <td> 0.051 </td></tr><tr> <td rowspan="6">       다중지지 경간 </td> <td rowspan="3">   관통 접합 </td> <td> 외부 골조 열 </td> <td> 0.5 </td> <td> 14 </td> <td> 6.9 </td> <td> 0.94 </td> <td> 0.073 </td> <td> 0.085 </td></tr><tr> <td> 첫 번째 내부 골조 열 </td> <td> 1.0 </td> <td> 4.2 </td> <td> 18 </td> <td> 0.99 </td> <td> 2.5 </td> <td> 0.43 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 6.8 </td> <td> 23 </td> <td> 0.99 </td> <td> 1.8 </td> <td> 0.36 </td></tr><tr> <td rowspan="3">   돌출 이음 </td> <td> 외부 골조 열 </td> <td> 0.5 </td> <td> 13 </td> <td> 11 </td> <td> 0.35 </td> <td> 2.4 </td> <td> 0.25 </td></tr><tr> <td> 첫 번째 내부 골조 열 </td> <td> 1.0 </td> <td> 1.7 </td> <td> 69 </td> <td> 0.77 </td> <td> 1.6 </td> <td> 0.13 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 4.3 </td> <td> 55 </td> <td> 0.71 </td> <td> 1.4 </td> <td> 0.17 </td></tr></tbody></table>
+<table><caption>표 4.7-2 지점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td>
 
-<table><caption>표 4.7-3 경간 2등분점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td> <code>c1</code> </td> <td> <code>c2</code> </td> <td> <code>c3</code> </td> <td> <code>c4</code> </td> <td> <code>c5</code> </td> <td> <code>a_0</code> </td></tr><tr> <td rowspan="2"> 단순 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 1.0 </td> <td> 7.6 </td> <td> 44 </td> <td> 0.96 </td> <td> 0.75 </td> <td> 0.42 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 1.0 </td> <td> 7.5 </td> <td> 15 </td> <td> 0.62 </td> <td> 0.35 </td> <td> 0.18 </td></tr><tr> <td rowspan="6">       다중 경간 </td> <td rowspan="3">   관통 접합 </td> <td> 단부 구간 </td> <td> 1.0 </td> <td> 8.3 </td> <td> 47 </td> <td> 0.95 </td> <td> 3.1 </td> <td> 0.33 </td></tr><tr> <td> 첫 번째 내부 구간 </td> <td> 1.0 </td> <td> 3.6 </td> <td> 53 </td> <td> 0.92 </td> <td> 3.9 </td> <td> 0.36 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 5.4 </td> <td> 46 </td> <td> 0.93 </td> <td> 3.1 </td> <td> 0.31 </td></tr><tr> <td rowspan="3">   돌출 이음 </td> <td> 단부 구간 </td> <td> 1.0 </td> <td> 7.9 </td> <td> 19 </td> <td> 0.54 </td> <td> 2.0 </td> <td> 0.080 </td></tr><tr> <td> 첫 번째 내부 구간 </td> <td> 1.0 </td> <td> 2.5 </td> <td> 41 </td> <td> 0.47 </td> <td> 2.6 </td> <td> 0.13 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 4.1 </td> <td> 31 </td> <td> 0.46 </td> <td> 2.7 </td> <td> 0.15 </td></tr></tbody></table>
+$`c1`$
 
-<table><caption>표 4.7-4 경간 3등분점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td> <code>c1</code> </td> <td> <code>c2</code> </td> <td> <code>c3</code> </td> <td> <code>c4</code> </td> <td> <code>c5</code> </td> <td> <code>a_0</code> </td></tr><tr> <td rowspan="2"> 단순 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 0.5 </td> <td> 7.8 </td> <td> 42 </td> <td> 0.98 </td> <td> 0.39 </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 0.5 </td> <td> 7.3 </td> <td> 21 </td> <td> 0.73 </td> <td> 0.19 </td> <td> 0.18 </td></tr><tr> <td rowspan="2">       다중 경간 </td> <td>   관통 접합 </td> <td> 단부 구간 외부 고정부 단부 구간 내부 고정부  첫 번째 내부 구간 외부 고정부 모든 다른 위치 </td> <td> 0.5 0.5   0.5 </td> <td> 15 2.4   6.1 </td> <td> 17 50   41 </td> <td> 0.98 0.96   0.96 </td> <td> 0.72 0.82   0.69 </td> <td> 0.043 0.20   0.12 </td></tr><tr> <td>   돌출 이음 </td> <td> 단부 구간 외부 고정부 단부 구간 내부 고정부 첫 번째 내부 구간 외부 고정부 모든 다른 위치 </td> <td> 0.5 0.5   0.5 </td> <td> 13 0.84   3.8 </td> <td> 13 56   45 </td> <td> 0.72 0.64   0.65 </td> <td> 0.59 0.20   0.10 </td> <td> 0.035 0.14   0.014 </td></tr></tbody></table>
+</td> <td>
+
+$`c2`$
+
+</td> <td>
+
+$`c3`$
+
+</td> <td>
+
+$`c4`$
+
+</td> <td>
+
+$`c5`$
+
+</td> <td>
+
+$`a_0`$
+
+</td></tr><tr> <td rowspan="2"> 단순지지 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 0.5 </td> <td> 8.2 </td> <td> 33 </td> <td> 0.99 </td> <td> 0.43 </td> <td> 0.17 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 0.5 </td> <td> 8.3 </td> <td> 28 </td> <td> 0.61 </td> <td> 0.29 </td> <td> 0.051 </td></tr><tr> <td rowspan="6">       다중지지 경간 </td> <td rowspan="3">   관통 접합 </td> <td> 외부 골조 열 </td> <td> 0.5 </td> <td> 14 </td> <td> 6.9 </td> <td> 0.94 </td> <td> 0.073 </td> <td> 0.085 </td></tr><tr> <td> 첫 번째 내부 골조 열 </td> <td> 1.0 </td> <td> 4.2 </td> <td> 18 </td> <td> 0.99 </td> <td> 2.5 </td> <td> 0.43 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 6.8 </td> <td> 23 </td> <td> 0.99 </td> <td> 1.8 </td> <td> 0.36 </td></tr><tr> <td rowspan="3">   돌출 이음 </td> <td> 외부 골조 열 </td> <td> 0.5 </td> <td> 13 </td> <td> 11 </td> <td> 0.35 </td> <td> 2.4 </td> <td> 0.25 </td></tr><tr> <td> 첫 번째 내부 골조 열 </td> <td> 1.0 </td> <td> 1.7 </td> <td> 69 </td> <td> 0.77 </td> <td> 1.6 </td> <td> 0.13 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 4.3 </td> <td> 55 </td> <td> 0.71 </td> <td> 1.4 </td> <td> 0.17 </td></tr></tbody></table>
+
+<table><caption>표 4.7-3 경간 2등분점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td>
+
+$`c1`$
+
+</td> <td>
+
+$`c2`$
+
+</td> <td>
+
+$`c3`$
+
+</td> <td>
+
+$`c4`$
+
+</td> <td>
+
+$`c5`$
+
+</td> <td>
+
+$`a_0`$
+
+</td></tr><tr> <td rowspan="2"> 단순 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 1.0 </td> <td> 7.6 </td> <td> 44 </td> <td> 0.96 </td> <td> 0.75 </td> <td> 0.42 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 1.0 </td> <td> 7.5 </td> <td> 15 </td> <td> 0.62 </td> <td> 0.35 </td> <td> 0.18 </td></tr><tr> <td rowspan="6">       다중 경간 </td> <td rowspan="3">   관통 접합 </td> <td> 단부 구간 </td> <td> 1.0 </td> <td> 8.3 </td> <td> 47 </td> <td> 0.95 </td> <td> 3.1 </td> <td> 0.33 </td></tr><tr> <td> 첫 번째 내부 구간 </td> <td> 1.0 </td> <td> 3.6 </td> <td> 53 </td> <td> 0.92 </td> <td> 3.9 </td> <td> 0.36 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 5.4 </td> <td> 46 </td> <td> 0.93 </td> <td> 3.1 </td> <td> 0.31 </td></tr><tr> <td rowspan="3">   돌출 이음 </td> <td> 단부 구간 </td> <td> 1.0 </td> <td> 7.9 </td> <td> 19 </td> <td> 0.54 </td> <td> 2.0 </td> <td> 0.080 </td></tr><tr> <td> 첫 번째 내부 구간 </td> <td> 1.0 </td> <td> 2.5 </td> <td> 41 </td> <td> 0.47 </td> <td> 2.6 </td> <td> 0.13 </td></tr><tr> <td> 모든 다른 위치 </td> <td> 1.0 </td> <td> 4.1 </td> <td> 31 </td> <td> 0.46 </td> <td> 2.7 </td> <td> 0.15 </td></tr></tbody></table>
+
+<table><caption>표 4.7-4 경간 3등분점 횡지지에 대한 계수</caption><tbody><tr> <td colspan="3">   </td> <td>
+
+$`c1`$
+
+</td> <td>
+
+$`c2`$
+
+</td> <td>
+
+$`c3`$
+
+</td> <td>
+
+$`c4`$
+
+</td> <td>
+
+$`c5`$
+
+</td> <td>
+
+$`a_0`$
+
+</td></tr><tr> <td rowspan="2"> 단순 경간 </td> <td colspan="2"> 관통 접합 </td> <td> 0.5 </td> <td> 7.8 </td> <td> 42 </td> <td> 0.98 </td> <td> 0.39 </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 돌출 이음 </td> <td> 0.5 </td> <td> 7.3 </td> <td> 21 </td> <td> 0.73 </td> <td> 0.19 </td> <td> 0.18 </td></tr><tr> <td rowspan="2">       다중 경간 </td> <td>   관통 접합 </td> <td> 단부 구간 외부 고정부 단부 구간 내부 고정부  첫 번째 내부 구간 외부 고정부 모든 다른 위치 </td> <td> 0.5 0.5   0.5 </td> <td> 15 2.4   6.1 </td> <td> 17 50   41 </td> <td> 0.98 0.96   0.96 </td> <td> 0.72 0.82   0.69 </td> <td> 0.043 0.20   0.12 </td></tr><tr> <td>   돌출 이음 </td> <td> 단부 구간 외부 고정부 단부 구간 내부 고정부 첫 번째 내부 구간 외부 고정부 모든 다른 위치 </td> <td> 0.5 0.5   0.5 </td> <td> 13 0.84   3.8 </td> <td> 13 56   45 </td> <td> 0.72 0.64   0.65 </td> <td> 0.59 0.20   0.10 </td> <td> 0.035 0.14   0.014 </td></tr></tbody></table>
 
 (4) 중도리에 대한 지붕시스템의 횡지지와 안정지지의 대안
 
@@ -4858,7 +5318,27 @@ $`w_f`$ : 용접면 폭
 
 그림 4.8-17 플레어-베벨 그루브용접
 
-<table><caption>표 4.8-1 플레어 베벨 그루브용접</caption><tbody><tr> <td> 용접법 </td> <td> 목두께 (<code>t_{\omega j}</code>) </td> <td> <code>\eta</code> </td></tr><tr> <td> SMAW, FCAW-S </td> <td> 5/16 <code>R</code> </td> <td> 0.274 </td></tr><tr> <td> GMAW, FCAW-G </td> <td> 5/8 <code>R</code> </td> <td> 0.073 </td></tr><tr> <td> SAW </td> <td> 5/16 <code>R</code> </td> <td> 0.274 </td></tr></tbody></table>
+<table><caption>표 4.8-1 플레어 베벨 그루브용접</caption><tbody><tr> <td> 용접법 </td> <td>
+
+목두께 ($`t_{\omega j}`$)
+
+</td> <td>
+
+$`\eta`$
+
+</td></tr><tr> <td> SMAW, FCAW-S </td> <td>
+
+5/16 $`R`$
+
+</td> <td> 0.274 </td></tr><tr> <td> GMAW, FCAW-G </td> <td>
+
+5/8 $`R`$
+
+</td> <td> 0.073 </td></tr><tr> <td> SAW </td> <td>
+
+5/16 $`R`$
+
+</td> <td> 0.274 </td></tr></tbody></table>
 
 나. 플레어V형그루브용접인 경우
 
@@ -4874,7 +5354,27 @@ $`R_1`$, $`R_2`$ : 그림 4.8-18의 외측 곡률반경
 
 그림 4.8-18 플레어V형그루브용접
 
-<table><caption>표 4.8-2 플레어V형그루브용접</caption><tbody><tr> <td> 용접법 </td> <td> 목두께 (<code>t_{\omega j}</code>) </td></tr><tr> <td> SMAW, FCAW-S </td> <td> 5/8 <code>R</code> </td></tr><tr> <td> GMAW, FCAW-G </td> <td> 3/4 <code>R</code> </td></tr><tr> <td> SAW </td> <td> 1/2 <code>R</code> </td></tr><tr> <td colspan="2"> 여기서, <code>R</code>은 <code>R_{1}</code>과 <code>R_{2}</code> 중 작은 값 </td></tr></tbody></table>
+<table><caption>표 4.8-2 플레어V형그루브용접</caption><tbody><tr> <td> 용접법 </td> <td>
+
+목두께 ($`t_{\omega j}`$)
+
+</td></tr><tr> <td> SMAW, FCAW-S </td> <td>
+
+5/8 $`R`$
+
+</td></tr><tr> <td> GMAW, FCAW-G </td> <td>
+
+3/4 $`R`$
+
+</td></tr><tr> <td> SAW </td> <td>
+
+1/2 $`R`$
+
+</td></tr><tr> <td colspan="2">
+
+여기서, $`R`$은 $`R_{1}`$과 $`R_{2}`$ 중 작은 값
+
+</td></tr></tbody></table>
 
 ##### 4.8.2.7 전기저항용접
 
@@ -4910,7 +5410,107 @@ t : 가장 얇은 외측 박판의 두께(mm)
 
 (5) 볼트 구멍의 크기는 표 4.8-3에서 규정된 크기를 초과해서는 안 된다. 단, 볼트가 콘크리트 벽체에 접합된 구조 시스템 또는 주각부 상세에 사용된 경우에는 예외로 한다.
 
-<table><caption>표 4.8-3 최대 볼트구멍 크기 (mm)</caption><tbody><tr> <td> 공칭 볼트 지름, <code>d</code> </td> <td> 표준 구멍 지름, <code>d_h</code> </td> <td> 대형 구멍 지름, <code>d_h</code> </td> <td> 단슬롯구멍 크기 </td> <td> 장슬롯구멍 크기 </td> <td> 대안 단슬롯 구멍1 크기 </td></tr><tr> <td> <code>d</code>&lt;12 </td> <td> <code>d</code>+1 </td> <td> <code>d</code>+2 </td> <td> (<code>d</code>+1)×(<code>d</code>+6) </td> <td> (<code>d</code>+1)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> 12≤<code>d</code>&lt;20 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+4 </td> <td> (<code>d</code>+2)×(<code>d</code>+6) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td> 15×23 </td></tr><tr> <td> 20≤<code>d</code>&lt;24 </td> <td> <code>d</code>+2 </td> <td> <code>d</code>+6 </td> <td> (<code>d</code>+2)×(<code>d</code>+8) </td> <td> (<code>d</code>+2)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td> <code>d</code>=24 </td> <td> 27 </td> <td> 30 </td> <td> 27×32 </td> <td> 27×60 </td> <td>   </td></tr><tr> <td> <code>d</code>≥24 </td> <td> <code>d</code>+3 </td> <td> <code>d</code>+8 </td> <td> (<code>d</code>+3)×(<code>d</code>+10) </td> <td> (<code>d</code>+3)×(2.5<code>d</code>) </td> <td>   </td></tr><tr> <td colspan="6"> 주 1) 대안 단슬롯 구멍은 공칭 볼트 지름, <code>d</code>=12mm인 경우에만 허용된다. </td></tr></tbody></table>
+<table><caption>표 4.8-3 최대 볼트구멍 크기 (mm)</caption><tbody><tr> <td>
+
+공칭 볼트 지름, $`d`$
+
+</td> <td>
+
+표준 구멍 지름, $`d_h`$
+
+</td> <td>
+
+대형 구멍 지름, $`d_h`$
+
+</td> <td> 단슬롯구멍 크기 </td> <td> 장슬롯구멍 크기 </td> <td> 대안 단슬롯 구멍1 크기 </td></tr><tr> <td>
+
+$`d`$&lt;12
+
+</td> <td>
+
+$`d`$&#43;1
+
+</td> <td>
+
+$`d`$&#43;2
+
+</td> <td>
+
+($`d`$&#43;1)×($`d`$&#43;6)
+
+</td> <td>
+
+($`d`$&#43;1)×(2&#46;5$`d`$)
+
+</td> <td>   </td></tr><tr> <td>
+
+12≤$`d`$&lt;20
+
+</td> <td>
+
+$`d`$&#43;2
+
+</td> <td>
+
+$`d`$&#43;4
+
+</td> <td>
+
+($`d`$&#43;2)×($`d`$&#43;6)
+
+</td> <td>
+
+($`d`$&#43;2)×(2&#46;5$`d`$)
+
+</td> <td> 15×23 </td></tr><tr> <td>
+
+20≤$`d`$&lt;24
+
+</td> <td>
+
+$`d`$&#43;2
+
+</td> <td>
+
+$`d`$&#43;6
+
+</td> <td>
+
+($`d`$&#43;2)×($`d`$&#43;8)
+
+</td> <td>
+
+($`d`$&#43;2)×(2&#46;5$`d`$)
+
+</td> <td>   </td></tr><tr> <td>
+
+$`d`$&#61;24
+
+</td> <td> 27 </td> <td> 30 </td> <td> 27×32 </td> <td> 27×60 </td> <td>   </td></tr><tr> <td>
+
+$`d`$≥24
+
+</td> <td>
+
+$`d`$&#43;3
+
+</td> <td>
+
+$`d`$&#43;8
+
+</td> <td>
+
+($`d`$&#43;3)×($`d`$&#43;10)
+
+</td> <td>
+
+($`d`$&#43;3)×(2&#46;5$`d`$)
+
+</td> <td>   </td></tr><tr> <td colspan="6">
+
+주 1) 대안 단슬롯 구멍은 공칭 볼트 지름, $`d`$&#61;12mm인 경우에만 허용된다&#46;
+
+</td></tr></tbody></table>
 
 ① 구멍의 변형을 고려하는 경우
 
@@ -4972,9 +5572,73 @@ $`t_{\ddagger}`$ : 비도장 강판의 두께
 
 $`F_u`$ : 3.2, 3.3에 따른 강재(접합판)의 인장강도
 
-<table><caption>표 4.8-4 지압계수, <code>C</code>1</caption><tbody><tr> <td>   </td> <td colspan="2"> 표준 구멍 접합부 </td> <td colspan="2"> 대형구멍 또는 단슬롯구멍 접합부 </td></tr><tr> <td> 접합부재의 두께, t (mm) </td> <td> 부재 두께에 대한 볼트 지름의 비, <code>d/t</code> </td> <td> <code>C</code> </td> <td> 부재 두께에 대한 볼트 지름의 비, <code>d/t</code> </td> <td> <code>C</code> </td></tr><tr> <td rowspan="3"> 0.61≤<code>t_{\ddagger}</code>＜4.76 </td> <td> <code>d/t</code>&lt;10 </td> <td> 3.0 </td> <td> <code>d/t</code>&lt;7 </td> <td> 3.0 </td></tr><tr> <td> 10≤<code>d/t</code>≤22 </td> <td> 4-0.1(<code>d/t</code>) </td> <td> 7≤<code>d/t</code>≤18 </td> <td> 1+14/(<code>d/t</code>) </td></tr><tr> <td> <code>d/t</code>&gt;22 </td> <td> 1.8 </td> <td> <code>d/t</code>＞18 </td> <td> 1.8 </td></tr><tr> <td colspan="5"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 4.8-5 지압접합의 유형1에 따른 보정계수, <code>m_i</code></caption><tbody><tr> <td> 지압접합의 유형 </td> <td> <code>m_i</code> </td></tr><tr> <td> 볼트 머리와 너트 아래에 모두 와셔가 있는 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 1.00 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용된 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.75 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 대형 구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.70 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 하중과 수직한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.55 </td></tr><tr> <td> 와셔의 유무와 상관없이, 표준구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.33 </td></tr><tr> <td> 와셔의 유무와 상관없이, 대형구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.10 </td></tr><tr> <td> 와셔의 유무와 상관없이, 하중과 수직한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 0.90 </td></tr><tr> <td colspan="2"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
+표 4&#46;8&#45;4 지압계수, $`C`$1
+
+</caption><tbody><tr> <td>   </td> <td colspan="2"> 표준 구멍 접합부 </td> <td colspan="2"> 대형구멍 또는 단슬롯구멍 접합부 </td></tr><tr> <td> 접합부재의 두께, t (mm) </td> <td>
+
+부재 두께에 대한 볼트 지름의 비, $`d/t`$
+
+</td> <td>
+
+$`C`$
+
+</td> <td>
+
+부재 두께에 대한 볼트 지름의 비, $`d/t`$
+
+</td> <td>
+
+$`C`$
+
+</td></tr><tr> <td rowspan="3">
+
+0&#46;61≤$`t_{\ddagger}`$＜4&#46;76
+
+</td> <td>
+
+$`d/t`$&lt;10
+
+</td> <td> 3.0 </td> <td>
+
+$`d/t`$&lt;7
+
+</td> <td> 3.0 </td></tr><tr> <td>
+
+10≤$`d/t`$≤22
+
+</td> <td>
+
+4&#45;0&#46;1($`d/t`$)
+
+</td> <td>
+
+7≤$`d/t`$≤18
+
+</td> <td>
+
+1&#43;14/($`d/t`$)
+
+</td></tr><tr> <td>
+
+$`d/t`$&gt;22
+
+</td> <td> 1.8 </td> <td>
+
+$`d/t`$＞18
+
+</td> <td> 1.8 </td></tr><tr> <td colspan="5"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;8&#45;5 지압접합의 유형1에 따른 보정계수, $`m_i`$
+
+</caption><tbody><tr> <td> 지압접합의 유형 </td> <td>
+
+$`m_i`$
+
+</td></tr><tr> <td> 볼트 머리와 너트 아래에 모두 와셔가 있는 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 1.00 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용된 표준 구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.75 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 대형 구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.70 </td></tr><tr> <td> 볼트 머리와 너트 아래에 와셔가 없거나, 혹은 어느 한 곳만 와셔가 사용되며 하중과 수직한 방향의 단슬롯구멍을 사용한 1면전단과 2면전단 접합의 외부 강판 </td> <td> 0.55 </td></tr><tr> <td> 와셔의 유무와 상관없이, 표준구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.33 </td></tr><tr> <td> 와셔의 유무와 상관없이, 대형구멍 또는 하중과 평행한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 1.10 </td></tr><tr> <td> 와셔의 유무와 상관없이, 하중과 수직한 방향의 단슬롯구멍을 사용한 2면전단 접합의 내부 강판 </td> <td> 0.90 </td></tr><tr> <td colspan="2"> 주 1) 4.8.3절에 따라 Z형단면 부재를 겹치거나 포갤 경우에 겹친 부분 내의 슬롯구멍 또는 대형구멍은 표준구멍으로 간주할 수 있다. </td></tr></tbody></table>
 
 ② 볼트구멍의 변형이 설계 고려사항인 경우의 지압강도
 
@@ -5294,7 +5958,19 @@ $`t_w`$ : 강재 와셔의 두께
 
 (1) 타정공구직결파스너의 중심간 최소 간격, 파스너의 중심에서 접합부 연단까지의 최소 거리는 힘의 방향에 관계없이 표 4.8-6에 따라 결정된다.
 
-<table><caption>표 4.8-6 강재 내의 최소 간격 및 최소 연단거리 (mm)</caption><tbody><tr> <td> 파스너 몸체의 지름, <code>d_s</code>  </td> <td> 파스너의 최소 간격 </td> <td> 최소 연단 거리 </td></tr><tr> <td> 2.69 ≤ <code>d_s</code> &lt; 5.08 </td> <td> 25.4 </td> <td> 12.7 </td></tr><tr> <td> 5.08 ≤ <code>d_s</code> &lt; 5.23 </td> <td> 40.6 </td> <td> 25.4 </td></tr></tbody></table>
+<table><caption>표 4.8-6 강재 내의 최소 간격 및 최소 연단거리 (mm)</caption><tbody><tr> <td>
+
+파스너 몸체의 지름, $`d_s`$
+
+</td> <td> 파스너의 최소 간격 </td> <td> 최소 연단 거리 </td></tr><tr> <td>
+
+2&#46;69 ≤ $`d_s`$ &lt; 5&#46;08
+
+</td> <td> 25.4 </td> <td> 12.7 </td></tr><tr> <td>
+
+5&#46;08 ≤ $`d_s`$ &lt; 5&#46;23
+
+</td> <td> 40.6 </td> <td> 25.4 </td></tr></tbody></table>
 
 ##### 4.8.5.2 인장을 받는 타정공구로 직결한 파스너
 
@@ -5424,7 +6100,11 @@ $`\hat{\phi}`$ = 0.60
 
 ④ 접합부의 설계파단강도는 표 4.8-7의 강도저항계수를 적용하여 산정한다.
 
-<table><caption>표 4.8-7 강도저항계수</caption><tbody><tr> <td> 접합 형태 </td> <td> 강도저항계수 (<code>\phi</code>) </td></tr><tr> <td> 용접 </td> <td> 0.60 </td></tr><tr> <td> 볼트 </td> <td> 0.65 </td></tr><tr> <td> 나사못, 타정공구직결파스너 </td> <td> 0.50 </td></tr></tbody></table>
+<table><caption>표 4.8-7 강도저항계수</caption><tbody><tr> <td> 접합 형태 </td> <td>
+
+강도저항계수 ($`\phi`$)
+
+</td></tr><tr> <td> 용접 </td> <td> 0.60 </td></tr><tr> <td> 볼트 </td> <td> 0.65 </td></tr><tr> <td> 나사못, 타정공구직결파스너 </td> <td> 0.50 </td></tr></tbody></table>
 
 ##### 4.8.6.1 전단파단
 
@@ -5524,7 +6204,39 @@ $`F_y`$   : 3.2 또는 3.3에 명시된 접합부의 항복 강도
 
 $`F_{u}`$  : 3.2 또는 3.3에 명시한 접합부의 인장 강도
 
-<table><caption>표 4.8-8 인장부재의 접합부 전단지연계수</caption><tbody><tr> <td colspan="2"> 요소 설명 </td> <td> 전단지연계수, <code>U_{s1}</code> </td></tr><tr> <td colspan="2"> (1)엇모배치 구멍이 아닌 평판접합 </td> <td> <code>U_{s1} = 0.9 + 0.1d/s</code>          (4.8-68) </td></tr><tr> <td colspan="2"> (2)엇모배치 구멍인 평판 접합 </td> <td> <code>U_{s1}</code> = 1.0 </td></tr><tr> <td rowspan="4"> (3)평판 접합이 아닌 경우 </td> <td> ① 횡방향 용접으로만 하중이 전달되는 경우 </td> <td> <code>U_{s1}</code> = 1.0 그리고 <code>A_{n1}</code> = 직접 연결된 요소의 단면적 </td></tr><tr> <td> ② 요소의 모든 단면으로 하중이 직접 전달되는 경우 </td> <td> <code>U_{s1}</code> = 1.0 </td></tr><tr> <td> ③ ①이나 ②를 충족하지 못하는 L형 단면 부재의 접합 </td> <td> 용접접합 ㄱ형강:  <code>U_{s1} = 1.0 - 1.20\bar{x}/L \le 0.9</code>    (4.8-69)  단, <code>U_{s1}</code>은 0.4 이상   볼트접합 ㄱ형강  <code>U_{s1}</code> = <code>\frac{1}{1.1 + \frac{0.5b_1}{b_2 + b_1} + \frac{2\bar{x}}{L}}</code>   (4.8-70) </td></tr><tr> <td> ④ ①나 ②를 충족하지 못하는 C형 단면 부재의 접합 </td> <td> 용접접합 ㄷ형강:  <code>U_{s1} = 1.0 - 0.36\bar{x}/L \le 0.9</code>    (4.8-71)  단, <code>U_{s1}</code>은 0.5 이상   볼트접합 ㄷ형강:  <code>U_{s1}</code> = <code>\frac{1}{1.1 + \frac{b_f}{b_w + 2b_f} + \frac{\bar{x}}{L}}</code>   (4.8-72) </td></tr><tr> <td colspan="3"> 주1) 표 4.8-8의 변수는 다음과 같이 정의한다. <code>\bar{x}</code> =  전단 평면에서 단면의 도심까지의 거리 <code>L</code> = 종방향 용접길이 또는 접합부 길이 <code>s</code> =  검토하는 단면 내의 볼트구멍의 개수로 나눈  박판의 폭  <code>d</code> = 공칭 볼트지름 <code>b_1</code> =  접합되지 않은 L형강 다리의 외측 기준 폭 <code>b_2</code> =  접합된 L형강 다리의 외측 기준 폭 <code>b_j</code> = 접합되지 않은 플랜지의  외측 기준 폭 <code>b_{\omega}</code> = 접합된 웨브의  외측 기준 폭 </td></tr></tbody></table>
+<table><caption>표 4.8-8 인장부재의 접합부 전단지연계수</caption><tbody><tr> <td colspan="2"> 요소 설명 </td> <td>
+
+전단지연계수, $`U_{s1}`$
+
+</td></tr><tr> <td colspan="2"> (1)엇모배치 구멍이 아닌 평판접합 </td> <td>
+
+$`U_{s1} = 0.9 + 0.1d/s`$ (4&#46;8&#45;68)
+
+</td></tr><tr> <td colspan="2"> (2)엇모배치 구멍인 평판 접합 </td> <td>
+
+$`U_{s1}`$ &#61; 1&#46;0
+
+</td></tr><tr> <td rowspan="4"> (3)평판 접합이 아닌 경우 </td> <td> ① 횡방향 용접으로만 하중이 전달되는 경우 </td> <td>
+
+$`U_{s1}`$ &#61; 1&#46;0 그리고 $`A_{n1}`$ &#61; 직접 연결된 요소의 단면적
+
+</td></tr><tr> <td> ② 요소의 모든 단면으로 하중이 직접 전달되는 경우 </td> <td>
+
+$`U_{s1}`$ &#61; 1&#46;0
+
+</td></tr><tr> <td> ③ ①이나 ②를 충족하지 못하는 L형 단면 부재의 접합 </td> <td>
+
+용접접합 ㄱ형강: $`U_{s1} = 1.0 - 1.20\bar{x}/L \le 0.9`$ (4&#46;8&#45;69) 단, $`U_{s1}`$은 0&#46;4 이상 볼트접합 ㄱ형강 $`U_{s1}`$ &#61; $`\frac{1}{1.1 + \frac{0.5b_1}{b_2 + b_1} + \frac{2\bar{x}}{L}}`$ (4&#46;8&#45;70)
+
+</td></tr><tr> <td> ④ ①나 ②를 충족하지 못하는 C형 단면 부재의 접합 </td> <td>
+
+용접접합 ㄷ형강: $`U_{s1} = 1.0 - 0.36\bar{x}/L \le 0.9`$ (4&#46;8&#45;71) 단, $`U_{s1}`$은 0&#46;5 이상 볼트접합 ㄷ형강: $`U_{s1}`$ &#61; $`\frac{1}{1.1 + \frac{b_f}{b_w + 2b_f} + \frac{\bar{x}}{L}}`$ (4&#46;8&#45;72)
+
+</td></tr><tr> <td colspan="3">
+
+주1) 표 4&#46;8&#45;8의 변수는 다음과 같이 정의한다&#46; $`\bar{x}`$ &#61; 전단 평면에서 단면의 도심까지의 거리 $`L`$ &#61; 종방향 용접길이 또는 접합부 길이 $`s`$ &#61; 검토하는 단면 내의 볼트구멍의 개수로 나눈 박판의 폭 $`d`$ &#61; 공칭 볼트지름 $`b_1`$ &#61; 접합되지 않은 L형강 다리의 외측 기준 폭 $`b_2`$ &#61; 접합된 L형강 다리의 외측 기준 폭 $`b_j`$ &#61; 접합되지 않은 플랜지의 외측 기준 폭 $`b_{\omega}`$ &#61; 접합된 웨브의 외측 기준 폭
+
+</td></tr></tbody></table>
 
 #### 4.8.7 다른 재료에 대한 접합
 
@@ -5562,7 +6274,23 @@ $`F_{u}`$  : 3.2 또는 3.3에 명시한 접합부의 인장 강도
 
 타정공구직결파스너의 중심간 최소간격과 중심으로부터의 접합부의 최소연단거리는 하중의 방향과 무관하게 표 4.8-9에 따라야 한다.
 
-<table><caption>표 4.8-9. 콘크리트에 타정한 파스너의 최소간격 및 연단거리</caption><tbody><tr> <td> 타정공구직결파스너의 직경<code>d_s</code> (mm) </td> <td> 타정공구직결파스너의 최소간격 (mm) </td> <td> 최소연단거리 (mm) </td></tr><tr> <td> 2.69 ≤ <code>d_s</code>&lt; 4.01 </td> <td> 100 </td> <td> 80 </td></tr><tr> <td> 4.01 ≤ <code>d_s</code>&lt; 5.00 </td> <td> 125 </td> <td> 90 </td></tr><tr> <td> 5.00 ≤ <code>d_s</code> &lt; 5.23 </td> <td> 150 </td> <td> 100 </td></tr></tbody></table>
+<table><caption>표 4.8-9. 콘크리트에 타정한 파스너의 최소간격 및 연단거리</caption><tbody><tr> <td>
+
+타정공구직결파스너의 직경$`d_s`$ (mm)
+
+</td> <td> 타정공구직결파스너의 최소간격 (mm) </td> <td> 최소연단거리 (mm) </td></tr><tr> <td>
+
+2&#46;69 ≤ $`d_s`$&lt; 4&#46;01
+
+</td> <td> 100 </td> <td> 80 </td></tr><tr> <td>
+
+4&#46;01 ≤ $`d_s`$&lt; 5&#46;00
+
+</td> <td> 125 </td> <td> 90 </td></tr><tr> <td>
+
+5&#46;00 ≤ $`d_s`$ &lt; 5&#46;23
+
+</td> <td> 150 </td> <td> 100 </td></tr></tbody></table>
 
 (2) 전단에 의한 파스너의 뽑힘강도
 
@@ -5720,7 +6448,23 @@ $`R_n`$ : 모든 실험결과의 평균값
 
 라. 설계두께와 실험에 사용된 시험체 두께 간의 차이에 대해서도 또한 고려하여야 한다.
 
-<table><caption>표 4.9-1 저항계수의 결정을 위한 통계 자료</caption><tbody><tr> <td> 요소 형식 </td> <td> <code>M_m</code> </td> <td> <code>V_m</code> </td> <td> <code>F_m</code> </td> <td> <code>V_F</code> </td></tr><tr> <td> 부재 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   인장 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   압축 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   휨 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   전단 및 웨브크리플링 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   조합 하중 </td> <td> 1.05 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   부재의 그 외 한계상태1) </td> <td> 1.00 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td> 접합부 및 조인트 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   용접 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   볼트 접합부 </td> <td> 1.10 </td> <td> 0.08 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   나사못 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   타정공구직결 파스너 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   다른 연결재 혹은 파스너2) </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.15 </td></tr><tr> <td>   콘크리트와의 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 0.90 </td> <td> 0.10 </td></tr><tr> <td>   목재와의 접합부 </td> <td> 1.10 </td> <td> 0.15 </td> <td> 1.00 </td> <td> 0.15 </td></tr><tr> <td colspan="5"> 주1) 실험에선 발생하나 본 기준에서 다루지 않는 부재의 한계상태에 대하여  2) 아직 표에는 없는 강재간 연결재 혹은 파스너에 대해  </td></tr></tbody></table>
+<table><caption>표 4.9-1 저항계수의 결정을 위한 통계 자료</caption><tbody><tr> <td> 요소 형식 </td> <td>
+
+$`M_m`$
+
+</td> <td>
+
+$`V_m`$
+
+</td> <td>
+
+$`F_m`$
+
+</td> <td>
+
+$`V_F`$
+
+</td></tr><tr> <td> 부재 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   인장 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   압축 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   휨 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   전단 및 웨브크리플링 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   조합 하중 </td> <td> 1.05 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   부재의 그 외 한계상태1) </td> <td> 1.00 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td> 접합부 및 조인트 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   용접 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   볼트 접합부 </td> <td> 1.10 </td> <td> 0.08 </td> <td> 1.00 </td> <td> 0.05 </td></tr><tr> <td>   나사못 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   타정공구직결 파스너 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.10 </td></tr><tr> <td>   다른 연결재 혹은 파스너2) </td> <td> 1.10 </td> <td> 0.10 </td> <td> 1.00 </td> <td> 0.15 </td></tr><tr> <td>   콘크리트와의 접합부 </td> <td> 1.10 </td> <td> 0.10 </td> <td> 0.90 </td> <td> 0.10 </td></tr><tr> <td>   목재와의 접합부 </td> <td> 1.10 </td> <td> 0.15 </td> <td> 1.00 </td> <td> 0.15 </td></tr><tr> <td colspan="5"> 주1) 실험에선 발생하나 본 기준에서 다루지 않는 부재의 한계상태에 대하여  2) 아직 표에는 없는 강재간 연결재 혹은 파스너에 대해  </td></tr></tbody></table>
 
 ##### 4.9.2.2 구조성능을 확인하기 위한 시험
 
@@ -5832,7 +6576,15 @@ $`c_i`$ : 플랜지 말림 변위량
 
 ⑦ 계약서에는 접합부에 대해 용접사이즈를 포함한 완벽한 상세를 제공하거나, 또는 계획된 설계수명과 모멘트, 전단력 및 반력의 최대범위를 규정하여야 한다.
 
-<table><caption>표 4.11-1 냉간성형 강구조물에 대한 피로 설계변수</caption><tbody><tr> <td> 요소 타입 </td> <td> 응력 범주 </td> <td> <code>C_i</code> </td> <td> <code>F_{TH}</code> (MPa) </td> <td> 참고 그림 </td></tr><tr> <td> 전단 단부 및 냉간성형 모서리를 포함하는 금속 모재 및 압연 표면처리된 요소 </td> <td> I </td> <td> 3.2×1010 </td> <td> 172 </td> <td> 그림 4.11-1 </td></tr><tr> <td> 길이방향으로의 연속 용접에 의해 접합된 부재에서 금속 모재 및 용접 금속 </td> <td> II </td> <td> 1.0×1010 </td> <td> 103 </td> <td> 그림 4.11-2 </td></tr><tr> <td> 플레이트나 보에 용접으로 부착된 요소, 50.8mm 이하의 횡방향 모살용접 및 연속적인 길이방향 모살용접, 볼트나 나사못 접합부, 점용접   </td> <td> III </td> <td> 3.2×109 </td> <td> 110 </td> <td> 그림 4.11-3 그림 4.11-4 </td></tr><tr> <td> 작용응력 방향과 평행한 50.8mm 초과의 길이방향 모살용접된 요소 및 작용응력 방향과 평행한 단속용접  </td> <td> IV </td> <td> 1.0×109 </td> <td> 62 </td> <td> 그림 4.11-4 </td></tr></tbody></table>
+<table><caption>표 4.11-1 냉간성형 강구조물에 대한 피로 설계변수</caption><tbody><tr> <td> 요소 타입 </td> <td> 응력 범주 </td> <td>
+
+$`C_i`$
+
+</td> <td>
+
+$`F_{TH}`$ (MPa)
+
+</td> <td> 참고 그림 </td></tr><tr> <td> 전단 단부 및 냉간성형 모서리를 포함하는 금속 모재 및 압연 표면처리된 요소 </td> <td> I </td> <td> 3.2×1010 </td> <td> 172 </td> <td> 그림 4.11-1 </td></tr><tr> <td> 길이방향으로의 연속 용접에 의해 접합된 부재에서 금속 모재 및 용접 금속 </td> <td> II </td> <td> 1.0×1010 </td> <td> 103 </td> <td> 그림 4.11-2 </td></tr><tr> <td> 플레이트나 보에 용접으로 부착된 요소, 50.8mm 이하의 횡방향 모살용접 및 연속적인 길이방향 모살용접, 볼트나 나사못 접합부, 점용접   </td> <td> III </td> <td> 3.2×109 </td> <td> 110 </td> <td> 그림 4.11-3 그림 4.11-4 </td></tr><tr> <td> 작용응력 방향과 평행한 50.8mm 초과의 길이방향 모살용접된 요소 및 작용응력 방향과 평행한 단속용접  </td> <td> IV </td> <td> 1.0×109 </td> <td> 62 </td> <td> 그림 4.11-4 </td></tr></tbody></table>
 
 <img src="../../assets/6ad0006b954716d28af18634c7f2d5f2075d56f3caa912076ce92ab45107db80.png" alt="KCSC image">
 
@@ -6480,7 +7232,35 @@ $`I_s`$ : 구속할 판요소와 평행한 자체 도심축에 대한 감소되�
 
 식 (4.12-43)와 식 (4.12-44)의 유효폭$`b`$는 , 다음 표 4.12-1에 주어진 판좌굴계수$`\bar{k}`$를 고려하여 4.12.1.1에 따라 산정한다.
 
-<table><caption>표 4.12-1 판 좌굴계수(<code>\bar{k}</code>)의 산정</caption><tbody><tr> <td colspan="2"> 단순끝단스티프너 (<code>40^\circ \le \theta \le 140^\circ</code>) </td></tr><tr> <td> <code>D/w \le 0.25</code> </td> <td> <code>0.25 &lt; D/w \le 0.8</code> </td></tr><tr> <td> <code>3.57(R_I)^n + 0.43 \le 4</code> </td> <td> <code>\left(4.82 - \frac{5D}{w}\right)(R_I)^n + 0.43 \le 4</code> </td></tr><tr> <td colspan="2"> 여기서, <code>n = \left(0.582 - \frac{w/t}{4S}\right) \ge \frac{1}{3}</code>            (4.12.3-50) </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;12&#45;1 판 좌굴계수($`\bar{k}`$)의 산정
+
+</caption><tbody><tr> <td colspan="2">
+
+단순끝단스티프너 ($`40^\circ \le \theta \le 140^\circ`$)
+
+</td></tr><tr> <td>
+
+$`D/w \le 0.25`$
+
+</td> <td>
+
+$`0.25 < D/w \le 0.8`$
+
+</td></tr><tr> <td>
+
+$`3.57(R_I)^n + 0.43 \le 4`$
+
+</td> <td>
+
+$`\left(4.82 - \frac{5D}{w}\right)(R_I)^n + 0.43 \le 4`$
+
+</td></tr><tr> <td colspan="2">
+
+여기서, $`n = \left(0.582 - \frac{w/t}{4S}\right) \ge \frac{1}{3}`$ (4&#46;12&#46;3&#45;50)
+
+</td></tr></tbody></table>
 
 <img src="../../assets/b0aa243eeecd257be5298e5be36efa5aac7ad9221feb2f06d4588d2c8778dec6.png" alt="KCSC image">
 
@@ -6882,7 +7662,15 @@ $`L_m`$ : 단면형상변형좌굴을 구속하는 구속점 사이의 거리
 
 변수 $`A_f`$, $`J_f`$, $`I_{xf}`$, $`I_{yf}`$, $`I_{xyf}`$, $`C_{wf}`$, $`x_{0f}`$, $`y_{0f}`$, $`h_{xf}`$ 는 표 2.3.1.3-1에서 정의되며 변수 $`L_x`$, $`L_y`$, $`L_z`$, $`E`$, $`G`$, $`\mu`$, $`A_g`$는 4.13.3.1과 4.13.3.1(2)에서 정의된다.
 
-<table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td> <img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> <code>A_{f} = (b+d)t</code> <code>J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3</code> <code>I_{xf} = \frac{t(t^2b^2 + 4bd^3 + t^2bd + d^4)}{12(b+d)}</code> <code>I_{yf} = \frac{t(b^4 + 4db^3)}{12(b+d)}</code> <code>I_{xyf} = \frac{tb^2d^2}{4(b+d)}</code> <code>C_{\omega f} = 0</code> <code>x_{0f} = \frac{b^2}{2(b+d)}</code> <code>h_{xf} = \frac{-(b^2 + 2db)}{2(b+d)}</code> <code>h_{yf} = y_{0f} = \frac{-d^2}{2(b+d)}</code> </td> <td> <img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> <code>A_{f} = (b+d)t</code> <code>J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3</code> <code>I_{xf} = \frac{t(t^2b^2 + 4bd^3 - 4bd^3\cos^2(\theta) + t^2bd + d^4 - d^4\cos^2(\theta))}{12(b+d)}</code> <code>I_{yf} = \frac{t(b^4 + 4db^3 + 6d^2b^2\cos(\theta) + 4d^3b\cos^2(\theta) + d^4\cos^2(\theta))}{12(b+d)}</code> <code>I_{xyf} = \frac{tbd^2\sin(\theta)(b+d\cos(\theta))}{4(b+d)}</code> <code>C_{\omega f} = 0</code> <code>x_{of} = \frac{b^2 - d^2\cos(\theta)}{2(b+d)}</code> <code>h_{xf} = \frac{-(b^2 + 2db + d^2\cos(\theta))}{2(b+d)}</code> <code>h_{yf} = y_{of} = \frac{-d^2\sin(\theta)}{2(b+d)}</code> </td></tr></tbody></table>
+<table><caption>표 4.13-1 C-단면과 Z-단면의 플랜지와 끝단스티프너의 기학학적 물성치 </caption><tbody><tr> <td>
+
+<img src="../../assets/2435b9fb70873abbf1928b6c6c572cc3cb10be637a3927c50777821e440d1122.png" alt="KCSC image"> $`A_{f} = (b+d)t`$ $`J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3`$ $`I_{xf} = \frac{t(t^2b^2 + 4bd^3 + t^2bd + d^4)}{12(b+d)}`$ $`I_{yf} = \frac{t(b^4 + 4db^3)}{12(b+d)}`$ $`I_{xyf} = \frac{tb^2d^2}{4(b+d)}`$ $`C_{\omega f} = 0`$ $`x_{0f} = \frac{b^2}{2(b+d)}`$ $`h_{xf} = \frac{-(b^2 + 2db)}{2(b+d)}`$ $`h_{yf} = y_{0f} = \frac{-d^2}{2(b+d)}`$
+
+</td> <td>
+
+<img src="../../assets/5f93ff9ae5b9b4484f0ed5733038038cd15a586a5f1872e1e161ee3496cca3cf.png" alt="KCSC image"> $`A_{f} = (b+d)t`$ $`J_{f} = \frac{1}{3}bt^3 + \frac{1}{3}dt^3`$ $`I_{xf} = \frac{t(t^2b^2 + 4bd^3 - 4bd^3\cos^2(\theta) + t^2bd + d^4 - d^4\cos^2(\theta))}{12(b+d)}`$ $`I_{yf} = \frac{t(b^4 + 4db^3 + 6d^2b^2\cos(\theta) + 4d^3b\cos^2(\theta) + d^4\cos^2(\theta))}{12(b+d)}`$ $`I_{xyf} = \frac{tbd^2\sin(\theta)(b+d\cos(\theta))}{4(b+d)}`$ $`C_{\omega f} = 0`$ $`x_{of} = \frac{b^2 - d^2\cos(\theta)}{2(b+d)}`$ $`h_{xf} = \frac{-(b^2 + 2db + d^2\cos(\theta))}{2(b+d)}`$ $`h_{yf} = y_{of} = \frac{-d^2\sin(\theta)}{2(b+d)}`$
+
+</td></tr></tbody></table>
 
 주1) $`b`$, $`d`$, $`\hbar`$는 단면의 중간선 치수이다.
 
@@ -6946,7 +7734,43 @@ $`A_g`$ : 부재의 총단면적
 
 $`I_{avg}`$ : 4.13-2에 정의된 좌굴 축에 대한 가중 평균 단면2차모멘트
 
-<table><caption>표 4.13-2 부재 길이의 중간정도 위치에 구멍이 대칭으로 분포한 경우 가중된 평균 단면 물성치</caption><tbody><tr> <td> 평균 특성 </td> <td> 공식 </td></tr><tr> <td> 단면적 </td> <td> <code>A_{avg} = \frac{A_g L_g + A_{net} L_{net}}{L}</code> </td></tr><tr> <td> 좌굴 축에 대한 단면2차모멘트 </td> <td> <code>I_{avg} = \frac{I_g L_g + I_{net} L_{net}}{L}</code> </td></tr><tr> <td> 비틀림상수 </td> <td> <code>J_{avg} = \frac{J_g L_g + J_{net} L_{net}}{L}</code> </td></tr><tr> <td> <code>\mathcal{X}</code>축 방향에서 도심으로부터 전단 중심까지의 거리 </td> <td> <code>x_{o,avg} = \frac{x_{o,g} L_g + x_{o,net} L_{net}}{L}</code> </td></tr><tr> <td> <code>\mu</code>축 방향에서 중심으로부터 전단 중심까지의 거리 </td> <td> <code>y_{o,avg} = \frac{y_{o,g} L_g + y_{o,net} L_{net}}{L}</code> </td></tr><tr> <td> 전단 중심에 대한 극관성반경 </td> <td> <code>r_{o,avg} = \sqrt{x_{o,avg}^2 + y_{o,avg}^2 + \frac{I_{x,avg} + I_{y,avg}}{A_{avg}}}</code> </td></tr><tr> <td colspan="2">  주 1) 변수 정의 <code>A_g</code>, <code>A_{n, e\pm}</code> : 총단면적, 순단면적 <code>L_2</code> : 구멍이 없는 부분의 길이 <code>L_{n, e\pm}</code> : 구멍의 길이, 또는 순 단면 길이 <code>L</code> : 좌굴 축에 대한 비지지길이     = <code>L_2 + L_{n, e\pm}</code> <code>I_2</code>, <code>I_{n, e\pm}</code> : 좌굴 축에 대한 총단면의 단면2차모멘트, 좌굴 축에 대한 순단면의 단면2차모멘트 <code>J_2</code>, <code>J_{n, e\pm}</code> : 총단면의 비틀림상수, 순단면의 비틀림상수 <code>x_{0,2}</code>, <code>x_{0, n, e\pm}</code> : <code>\mathcal{X}</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mathcal{X}</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <code>y_{0,2}</code>, <code>y_{0, n, e\pm}</code> : <code>\mu</code>축 방향 총단면 중심에서 총단면 전단중심까지의 거리, <code>\mu</code>축 방향 순단면 중심에서 순단면 전단중심까지의 거리 <code>\tau_{0,2}</code>, <code>r_{0, n, e\pm}</code> : 총단면의 전단중심에 대한 극관성반경, 순단면의 전단중심에 대한 극관성반경 </td></tr></tbody></table>
+<table><caption>표 4.13-2 부재 길이의 중간정도 위치에 구멍이 대칭으로 분포한 경우 가중된 평균 단면 물성치</caption><tbody><tr> <td> 평균 특성 </td> <td> 공식 </td></tr><tr> <td> 단면적 </td> <td>
+
+$`A_{avg} = \frac{A_g L_g + A_{net} L_{net}}{L}`$
+
+</td></tr><tr> <td> 좌굴 축에 대한 단면2차모멘트 </td> <td>
+
+$`I_{avg} = \frac{I_g L_g + I_{net} L_{net}}{L}`$
+
+</td></tr><tr> <td> 비틀림상수 </td> <td>
+
+$`J_{avg} = \frac{J_g L_g + J_{net} L_{net}}{L}`$
+
+</td></tr><tr> <td>
+
+$`\mathcal{X}`$축 방향에서 도심으로부터 전단 중심까지의 거리
+
+</td> <td>
+
+$`x_{o,avg} = \frac{x_{o,g} L_g + x_{o,net} L_{net}}{L}`$
+
+</td></tr><tr> <td>
+
+$`\mu`$축 방향에서 중심으로부터 전단 중심까지의 거리
+
+</td> <td>
+
+$`y_{o,avg} = \frac{y_{o,g} L_g + y_{o,net} L_{net}}{L}`$
+
+</td></tr><tr> <td> 전단 중심에 대한 극관성반경 </td> <td>
+
+$`r_{o,avg} = \sqrt{x_{o,avg}^2 + y_{o,avg}^2 + \frac{I_{x,avg} + I_{y,avg}}{A_{avg}}}`$
+
+</td></tr><tr> <td colspan="2">
+
+주 1) 변수 정의 $`A_g`$, $`A_{n, e\pm}`$ : 총단면적, 순단면적 $`L_2`$ : 구멍이 없는 부분의 길이 $`L_{n, e\pm}`$ : 구멍의 길이, 또는 순 단면 길이 $`L`$ : 좌굴 축에 대한 비지지길이 &#61; $`L_2 + L_{n, e\pm}`$ $`I_2`$, $`I_{n, e\pm}`$ : 좌굴 축에 대한 총단면의 단면2차모멘트, 좌굴 축에 대한 순단면의 단면2차모멘트 $`J_2`$, $`J_{n, e\pm}`$ : 총단면의 비틀림상수, 순단면의 비틀림상수 $`x_{0,2}`$, $`x_{0, n, e\pm}`$ : $`\mathcal{X}`$축 방향 총단면 중심에서 총단면 전단중심까지의 거리, $`\mathcal{X}`$축 방향 순단면 중심에서 순단면 전단중심까지의 거리 $`y_{0,2}`$, $`y_{0, n, e\pm}`$ : $`\mu`$축 방향 총단면 중심에서 총단면 전단중심까지의 거리, $`\mu`$축 방향 순단면 중심에서 순단면 전단중심까지의 거리 $`\tau_{0,2}`$, $`r_{0, n, e\pm}`$ : 총단면의 전단중심에 대한 극관성반경, 순단면의 전단중심에 대한 극관성반경
+
+</td></tr></tbody></table>
 
 ② 비틀림 또는 휨비틀림 좌굴을 받는 (구멍이 있는) 이중 또는 단일 대칭 단면
 

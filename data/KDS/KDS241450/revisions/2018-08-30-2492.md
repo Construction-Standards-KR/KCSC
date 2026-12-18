@@ -382,7 +382,23 @@ $`f_c`$: 콘크리트 단면의 연단압축응력(MPa)
 
 <table><caption>표 4.1-1 수중에서 시공하는 현장타설말뚝의 콘크리트 허용응력(MPa)</caption><tbody><tr> <td colspan="2"> 표준양생 공시체의 28일 압축강도 </td> <td> 30 </td> <td> 35 </td> <td> 40 </td></tr><tr> <td colspan="2"> 수중콘크리트의 설계기준강도 </td> <td> 24 </td> <td> 27 </td> <td> 30 </td></tr><tr> <td rowspan="2"> 압축응력 </td> <td> 휨압축응력 </td> <td> 9.6 </td> <td> 10.8 </td> <td> 12 </td></tr><tr> <td> 축압축응력 </td> <td> 6 </td> <td> 6.8 </td> <td> 7.5 </td></tr><tr> <td rowspan="2"> 전단응력 </td> <td> 콘크리트만으로 전단응력을 부담하는 경우 </td> <td> 0.39 </td> <td> 0.41 </td> <td> 0.43 </td></tr><tr> <td> 전단철근으로 보강된 경우 </td> <td> 1.8 </td> <td> 1.9 </td> <td> 2.0 </td></tr></tbody></table>
 
-<table><caption>표 4.1-2 무근콘크리트의 허용응력 (MPa)</caption><tbody><tr> <td> 응력의 종류 </td> <td> 허용응력 </td> <td> 비   고 </td></tr><tr> <td> 압축응력 </td> <td> <code>0.25 f_{ck} \leqq</code><code>5.5</code> </td> <td rowspan="3"> <code>f_d</code> : 콘크리트의 설계기준강도 </td></tr><tr> <td> 휨인장응력 </td> <td> <code>0.13 \sqrt{f_{\bar{c}}} \le 0.5</code> </td></tr><tr> <td> 지압응력 </td> <td> <code>0.25 f_{\bar{c}} &lt;</code><code>\bar{c}</code> </td></tr></tbody></table>
+<table><caption>표 4.1-2 무근콘크리트의 허용응력 (MPa)</caption><tbody><tr> <td> 응력의 종류 </td> <td> 허용응력 </td> <td> 비   고 </td></tr><tr> <td> 압축응력 </td> <td>
+
+$`0.25 f_{ck} \leqq`$$`5.5`$
+
+</td> <td rowspan="3">
+
+$`f_d`$ : 콘크리트의 설계기준강도
+
+</td></tr><tr> <td> 휨인장응력 </td> <td>
+
+$`0.13 \sqrt{f_{\bar{c}}} \le 0.5`$
+
+</td></tr><tr> <td> 지압응력 </td> <td>
+
+$`0.25 f_{\bar{c}} <`$$`\bar{c}`$
+
+</td></tr></tbody></table>
 
 ④ 프리스트레스트 콘크리트 부재
 
@@ -512,7 +528,31 @@ $`b`$  : 선로 직각방향에 대한 열차하중의 분포폭(m)
 
 ③ 벽면마찰각 $`\delta`$는 표 4.2-1의 값을 사용한다.
 
-<table><caption>표 4.2-1 벽면마찰각</caption><tbody><tr> <td rowspan="2"> 교대의 종류 </td> <td rowspan="2"> 계산의 구분 </td> <td colspan="2"> 벽면마찰각, <code>\delta</code> </td></tr><tr> <td> 평상시 </td> <td> 지진시 </td></tr><tr> <td rowspan="2"> 중력식 교대 반중력식 교대 </td> <td> 안정 계산 </td> <td> <code>\phi/3</code> </td> <td> 0 </td></tr><tr> <td> 벽의 단면계산 </td> <td> <code>\phi/3</code> </td> <td> 0 </td></tr><tr> <td rowspan="2"> 역T형 교대 부벽식 교대 </td> <td> 안정 계산 </td> <td> <code>\bar{g}</code> </td> <td> 0 </td></tr><tr> <td> 벽의 단면계산 </td> <td> <code>\phi/3</code> </td> <td> 0 </td></tr><tr> <td colspan="4"> 주) <code>\bar{\phi}</code> : 흙의 전단저항각 (내부마찰각, °), <code>\bar{g}</code> : 옹벽 배면 지표 경사각 </td></tr></tbody></table>
+<table><caption>표 4.2-1 벽면마찰각</caption><tbody><tr> <td rowspan="2"> 교대의 종류 </td> <td rowspan="2"> 계산의 구분 </td> <td colspan="2">
+
+벽면마찰각, $`\delta`$
+
+</td></tr><tr> <td> 평상시 </td> <td> 지진시 </td></tr><tr> <td rowspan="2"> 중력식 교대 반중력식 교대 </td> <td> 안정 계산 </td> <td>
+
+$`\phi/3`$
+
+</td> <td> 0 </td></tr><tr> <td> 벽의 단면계산 </td> <td>
+
+$`\phi/3`$
+
+</td> <td> 0 </td></tr><tr> <td rowspan="2"> 역T형 교대 부벽식 교대 </td> <td> 안정 계산 </td> <td>
+
+$`\bar{g}`$
+
+</td> <td> 0 </td></tr><tr> <td> 벽의 단면계산 </td> <td>
+
+$`\phi/3`$
+
+</td> <td> 0 </td></tr><tr> <td colspan="4">
+
+주) $`\bar{\phi}`$ : 흙의 전단저항각 (내부마찰각, °), $`\bar{g}`$ : 옹벽 배면 지표 경사각
+
+</td></tr></tbody></table>
 
 (3) 교대 저면에 작용하는 하중
 

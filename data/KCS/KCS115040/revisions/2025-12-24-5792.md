@@ -271,7 +271,10 @@ captured_blocks_sha256: "dd9365a980d39338a4821eac54ae3fe3f49c6700225f4c170321163
 <td rowspan="2">
 재하속도</td>
 <td colspan="2">
-하중증가 시 : <code>\frac{\text{계획최대하중}}{\text{하중단계수}}/\text{min}</code></td>
+
+하중증가 시 : $`\frac{\text{계획최대하중}}{\text{하중단계수}}/\text{min}`$
+
+</td>
 </tr>
 <tr>
 <td colspan="2">
@@ -1077,9 +1080,15 @@ captured_blocks_sha256: "dd9365a980d39338a4821eac54ae3fe3f49c6700225f4c170321163
 <td>
 하중속도</td>
 <td>
-<code>\frac{\text{계획최대하중}}{8\sim 20}</code>(톤/분)</td>
+
+$`\frac{\text{계획최대하중}}{8\sim 20}`$(톤/분)
+
+</td>
 <td>
-<code>\frac{\text{계획최대하중}}{4\sim 10}</code>(톤/분)</td>
+
+$`\frac{\text{계획최대하중}}{4\sim 10}`$(톤/분)
+
+</td>
 </tr>
 <tr>
 <td>

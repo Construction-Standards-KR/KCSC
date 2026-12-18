@@ -208,7 +208,23 @@ $`WL`$ : 차량하중에 작용하는 풍하중 또는 이에 따른 단면력
 
 지진의 영향을 고려할 때, 프리스트레스트 콘크리트 말뚝의 허용휨인장응력은 표 4.2-4에 주어진 값을 따른다.
 
-<table><caption>표 4.2-4 지진의 영향을 고려할 때 프리스트레스트 콘크리트 말뚝의 콘크리트 허용휨인장응력</caption><tbody><tr> <td> 유효프리스트레스<code>f_{ck}</code><code>(\mathrm{MPa})</code> </td> <td> <code>4 \leqq f_{ck} &lt; 7</code> </td> <td> <code>7 \leqq f_{ck}</code> </td></tr><tr> <td> 허용휨인장응력<code>(\mathrm{MPa})</code> </td> <td> 3 </td> <td> 5 </td></tr></tbody></table>
+<table><caption>표 4.2-4 지진의 영향을 고려할 때 프리스트레스트 콘크리트 말뚝의 콘크리트 허용휨인장응력</caption><tbody><tr> <td>
+
+유효프리스트레스$`f_{ck}`$$`(\mathrm{MPa})`$
+
+</td> <td>
+
+$`4 \leqq f_{ck} < 7`$
+
+</td> <td>
+
+$`7 \leqq f_{ck}`$
+
+</td></tr><tr> <td>
+
+허용휨인장응력$`(\mathrm{MPa})`$
+
+</td> <td> 3 </td> <td> 5 </td></tr></tbody></table>
 
 #### 4.2.4 강도설계법에 따른 하중조합
 

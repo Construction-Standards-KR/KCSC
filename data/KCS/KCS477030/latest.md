@@ -234,7 +234,11 @@ KCS 41 80 00, KCS 44 50 00, KCS 44 70 00을 따른다.
 
 (2)  PSD는 표 1.4-1의 성능을 보증하도록 한다.
 
-<table><caption>표 1.4-1 승강장 스크린도어(PSD)의 제원 </caption><tbody><tr> <td colspan="2"> 항목 </td> <td colspan="2"> 제원 </td></tr><tr> <td colspan="2"> 사용주위 환경 </td> <td colspan="2"> 온도: -30~60, 상대습도: 0~80 % </td></tr><tr> <td colspan="2"> 전원변동범위 </td> <td colspan="2"> ±15% </td></tr><tr> <td colspan="2"> 작용력 </td> <td colspan="2"> 400 N(40.1 kgf) 이하 </td></tr><tr> <td colspan="2"> 수동 개폐력 </td> <td colspan="2"> 100 N(10.1 kgf) 이하 </td></tr><tr> <td rowspan="2"> 구조물설계기준 (허용수평하중) </td> <td> 난간형 </td> <td colspan="2"> 안전보호벽 수평분포하중: 3,679 N(375 kgf) 이상 스크린도어 수평분포하중: 981 N(100 kgf) 이상 </td></tr><tr> <td> 반밀폐형 및 밀폐형 </td> <td colspan="2"> 수평분포하중: 981 N(100 kgf) 이상 피로하중: 500 N/<code>m^2</code>(51 kgf/<code>m^2</code>), 50만회 이상 내풍압: 최대 2,649 N/<code>m^2</code>(270 kgf/<code>m^2</code>) 순간풍속: 최대 30 m/s(지상: 50 m/s) </td></tr><tr> <td colspan="2"> 작동시간 </td> <td> 열림/닫힘 </td> <td> 4.5초 이하로서 조정 가능함 </td></tr><tr> <td colspan="2" rowspan="3"> 제어시스템 </td> <td> 전원변동범위 </td> <td> ±15% </td></tr><tr> <td> 절연저항 </td> <td> 5 ㏁ 이상(500 V DC 절연저항체) </td></tr><tr> <td> 내전압 </td> <td> AC 1,500 V 60 Hz(1분간) </td></tr></tbody></table>
+<table><caption>표 1.4-1 승강장 스크린도어(PSD)의 제원 </caption><tbody><tr> <td colspan="2"> 항목 </td> <td colspan="2"> 제원 </td></tr><tr> <td colspan="2"> 사용주위 환경 </td> <td colspan="2"> 온도: -30~60, 상대습도: 0~80 % </td></tr><tr> <td colspan="2"> 전원변동범위 </td> <td colspan="2"> ±15% </td></tr><tr> <td colspan="2"> 작용력 </td> <td colspan="2"> 400 N(40.1 kgf) 이하 </td></tr><tr> <td colspan="2"> 수동 개폐력 </td> <td colspan="2"> 100 N(10.1 kgf) 이하 </td></tr><tr> <td rowspan="2"> 구조물설계기준 (허용수평하중) </td> <td> 난간형 </td> <td colspan="2"> 안전보호벽 수평분포하중: 3,679 N(375 kgf) 이상 스크린도어 수평분포하중: 981 N(100 kgf) 이상 </td></tr><tr> <td> 반밀폐형 및 밀폐형 </td> <td colspan="2">
+
+수평분포하중: 981 N(100 kgf) 이상 피로하중: 500 N/$`m^2`$(51 kgf/$`m^2`$), 50만회 이상 내풍압: 최대 2,649 N/$`m^2`$(270 kgf/$`m^2`$) 순간풍속: 최대 30 m/s(지상: 50 m/s)
+
+</td></tr><tr> <td colspan="2"> 작동시간 </td> <td> 열림/닫힘 </td> <td> 4.5초 이하로서 조정 가능함 </td></tr><tr> <td colspan="2" rowspan="3"> 제어시스템 </td> <td> 전원변동범위 </td> <td> ±15% </td></tr><tr> <td> 절연저항 </td> <td> 5 ㏁ 이상(500 V DC 절연저항체) </td></tr><tr> <td> 내전압 </td> <td> AC 1,500 V 60 Hz(1분간) </td></tr></tbody></table>
 
 #### 1.4.2 운행선 근접공사 시스템
 

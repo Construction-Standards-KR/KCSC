@@ -610,7 +610,15 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 <table><caption>표 3.1-5 용접재료</caption><tbody><tr> <td> 규격 번호 </td> <td> 명칭 </td></tr><tr> <td> KS D 3508 </td> <td> 피복 아크 용접봉 심선재 </td></tr><tr> <td> KS D 3550 </td> <td> 피복 아크 용접봉 심선 </td></tr><tr> <td> KS D 7004 </td> <td> 연강용 피복아크 용접봉 </td></tr><tr> <td> KS D 7005 </td> <td> 연강용 가스 용접봉 </td></tr><tr> <td> KS D 7006 </td> <td> 고장력 강용 피복아크 용접봉 </td></tr><tr> <td> KS D 7023 </td> <td> 저온용 강용 피복아크 용접봉 </td></tr><tr> <td> KS D 7025 </td> <td> 연강 및 고장력강용 마그용 용접 솔리드 와이어 </td></tr><tr> <td> KS D 7101 </td> <td> 내후성강용 피복아크 용접봉   </td></tr><tr> <td> KS D 7104 </td> <td> 연강, 고장력강 및 저온용 강용 아크용접 플럭스 코아선 </td></tr><tr> <td> KS D 7105 </td> <td> 일렉트로 가스 아크용접용 플럭스 코아선 </td></tr><tr> <td> KS D 7106 </td> <td> 내후성강용 탄산가스 아크용접 솔리드 와이어 </td></tr><tr> <td> KS D 7109 </td> <td> 내후성강용 탄산가스 아크용접 플럭스 충전 와이어 </td></tr></tbody></table>
 
-<table><caption>표 3.1-6 용접재료의 강도</caption><tbody><tr> <td rowspan="2"> 용접재료  </td> <td colspan="2"> 강도(MPa) </td> <td rowspan="2"> 적용 가능 강종 </td></tr><tr> <td> <code>F_y</code> </td> <td> <code>F_{u}</code> </td></tr><tr> <td> KS D 7004 연강용 피복아크 용접봉 </td> <td> 345 </td> <td> 420 </td> <td> 인장강도 400MPa급 연강 </td></tr><tr> <td rowspan="7"> KS D 7006 고장력 강용 피복아크 용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="7"> 인장강도 490 MPa~780 MPa 고장력강 </td></tr><tr> <td> 410 </td> <td> 520 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td> 500 </td> <td> 610 </td></tr><tr> <td> 550 </td> <td> 690 </td></tr><tr> <td> 620 </td> <td> 750 </td></tr><tr> <td> 665 </td> <td> 780 </td></tr><tr> <td rowspan="4"> KS D 7104 연강, 고장력강 및 저온용 강용 아크용접 플럭스코어선 </td> <td> 340 </td> <td> 420 </td> <td rowspan="4"> 인장강도 400MPa급 연강 인장강도 490 MPa, 540 MPa, 590 MPa급 고장력강 </td></tr><tr> <td> 390 </td> <td> 490 </td></tr><tr> <td> 430 </td> <td> 540 </td></tr><tr> <td> 490 </td> <td> 590 </td></tr><tr> <td rowspan="3"> KS D 7025 연강 및 고장력강용 마그용접솔리드와이어 </td> <td> 345 </td> <td> 420 </td> <td rowspan="3"> 인장강도 400MPa급 연강인장강도 490 MPa, 590 MPa급 고장력강 </td></tr><tr> <td> 390 </td> <td> 490 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td rowspan="2"> KS D 7101 내후성강용 피복아크 용접봉 KS D 7106 내후성강용 탄산가스 아크용접 솔리드와이어 KS D 7109 내후성강용 탄산가스 아크용접 플럭스충전와이어 </td> <td> 390 </td> <td> 490 </td> <td rowspan="2"> 인장강도 400MPa ~ 570MPa급 내후성 고장력강 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td colspan="4"> 비고 1) 서브머지드아크용접(SAW) 용가재의 강도는 표의 피복아크 용접봉 값을 사용하거나, 구기준(KS B 0531 탄소강 및 저합금강용 서브머지드 아크 용착 금속의 품질 구분 및 시험방법)의 값을 참고한다. </td></tr></tbody></table>
+<table><caption>표 3.1-6 용접재료의 강도</caption><tbody><tr> <td rowspan="2"> 용접재료  </td> <td colspan="2"> 강도(MPa) </td> <td rowspan="2"> 적용 가능 강종 </td></tr><tr> <td>
+
+$`F_y`$
+
+</td> <td>
+
+$`F_{u}`$
+
+</td></tr><tr> <td> KS D 7004 연강용 피복아크 용접봉 </td> <td> 345 </td> <td> 420 </td> <td> 인장강도 400MPa급 연강 </td></tr><tr> <td rowspan="7"> KS D 7006 고장력 강용 피복아크 용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="7"> 인장강도 490 MPa~780 MPa 고장력강 </td></tr><tr> <td> 410 </td> <td> 520 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td> 500 </td> <td> 610 </td></tr><tr> <td> 550 </td> <td> 690 </td></tr><tr> <td> 620 </td> <td> 750 </td></tr><tr> <td> 665 </td> <td> 780 </td></tr><tr> <td rowspan="4"> KS D 7104 연강, 고장력강 및 저온용 강용 아크용접 플럭스코어선 </td> <td> 340 </td> <td> 420 </td> <td rowspan="4"> 인장강도 400MPa급 연강 인장강도 490 MPa, 540 MPa, 590 MPa급 고장력강 </td></tr><tr> <td> 390 </td> <td> 490 </td></tr><tr> <td> 430 </td> <td> 540 </td></tr><tr> <td> 490 </td> <td> 590 </td></tr><tr> <td rowspan="3"> KS D 7025 연강 및 고장력강용 마그용접솔리드와이어 </td> <td> 345 </td> <td> 420 </td> <td rowspan="3"> 인장강도 400MPa급 연강인장강도 490 MPa, 590 MPa급 고장력강 </td></tr><tr> <td> 390 </td> <td> 490 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td rowspan="2"> KS D 7101 내후성강용 피복아크 용접봉 KS D 7106 내후성강용 탄산가스 아크용접 솔리드와이어 KS D 7109 내후성강용 탄산가스 아크용접 플럭스충전와이어 </td> <td> 390 </td> <td> 490 </td> <td rowspan="2"> 인장강도 400MPa ~ 570MPa급 내후성 고장력강 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td colspan="4"> 비고 1) 서브머지드아크용접(SAW) 용가재의 강도는 표의 피복아크 용접봉 값을 사용하거나, 구기준(KS B 0531 탄소강 및 저합금강용 서브머지드 아크 용착 금속의 품질 구분 및 시험방법)의 값을 참고한다. </td></tr></tbody></table>
 
 ### 3.2 형상 및 치수
 
@@ -628,17 +636,65 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 (1) 표 3.1-1의 구조용 강재는 항복강도 및 인장강도로서 표 3.3-1~표 3.3-3에 나타낸 값을 사용한다. 다만, 표 3.3-1~표 3.3-3에 항복강도와 인장강도가 정의되지 않은 강재는 표 3.1-1의 관련 KS에 명시된 재료 강도값을 사용한다.
 
-<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SM275 SMA2751) </td> <td> SS315 </td> <td> SM355 SMA3551) </td> <td> SS410 </td> <td> SM420 </td> <td> SS450 </td> <td> SM4602) SMA4603) </td> <td> SS550 </td></tr><tr> <td rowspan="5"> <code>F_y</code> </td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 275 </td> <td> 315 </td> <td> 355 </td> <td> 410 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 265 </td> <td> 305 </td> <td> 345 </td> <td> 400 </td> <td> 410 </td> <td> 440 </td> <td> 450 </td> <td> 540 </td></tr><tr> <td> 40mm 초과 75mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 255 </td> <td> 295 </td> <td> 335 </td> <td> - </td> <td> 400 </td> <td> - </td> <td> 430 </td> <td> - </td></tr><tr> <td> 75mm 초과 100mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 245 </td> <td> 295 </td> <td> 325 </td> <td> - </td> <td> 390 </td> <td> - </td> <td> 420 </td> <td> - </td></tr><tr> <td> 100mm ~ 200 mm </td> <td> 195 </td> <td> 235 </td> <td> 235 </td> <td> 275 </td> <td> 305 </td> <td> - </td> <td> 380 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> <code>F_{u}</code> </td> <td>   </td> <td> 330 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td> <td> 540 </td> <td> 520 </td> <td> 590 </td> <td> 570 </td> <td> 690 </td></tr><tr> <td colspan="12"> 주1) SMA275CW,CP, SMA355CW, CP 적용두께 100mm 이하 주2) SM460B, C는 주문자 제조자 협정에 따라 150mm 이하  강판 제조 가능 주3) SMA460W, P 적용두께는 100mm 이하 </td></tr></tbody></table>
+<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호   판 두께  </td> <td> SS235 </td> <td> SS275 </td> <td> SM275 SMA2751) </td> <td> SS315 </td> <td> SM355 SMA3551) </td> <td> SS410 </td> <td> SM420 </td> <td> SS450 </td> <td> SM4602) SMA4603) </td> <td> SS550 </td></tr><tr> <td rowspan="5">
 
-<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호 판 두께  </td> <td> HSB380 HSM3801) </td> <td> HSB460 </td> <td> HSB6902) </td> <td> HSA6502) </td> <td> SM275-TMC3) </td> <td> SM355-TMC3) </td> <td> SM420-TMC3) </td> <td> SM460-TMC3) </td></tr><tr> <td> <code>F_y</code> </td> <td> 100 mm 이하 </td> <td> 380 </td> <td> 460 </td> <td> 690 </td> <td> 650 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 100 mm 이하 </td> <td> 500 </td> <td> 600  </td> <td> 800 </td> <td> 800 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr><tr> <td colspan="10"> 주1) HSM380 적용두께는 40mm 이하 주2) HSA650, HSB690 적용두께는 80mm 이하 주3) 열가공제어(TMC)를 한 경우 두께에 따른 항복강도의 저감없이 기준값(16mm이하의 항복강도)을 적용한다         건축 강구조에 적용되는 TMC강재의 적용두께는 80mm 이하 </td></tr></tbody></table>
+$`F_y`$
 
-<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호 판 두께  </td> <td> SN275 </td> <td> SN355 </td> <td> SN460 </td> <td> SHN2752) </td> <td> SHN3552) </td> <td> SHN4202) </td> <td> SHN4602) </td></tr><tr> <td rowspan="2"> <code>F_y</code> </td> <td> 6mm 초과  40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td rowspan="2"> 275 </td> <td rowspan="2"> 355 </td> <td rowspan="2"> 420 </td> <td rowspan="2"> 460 </td></tr><tr> <td> 40mm 초과 100mm이하 </td> <td> 2551) </td> <td> 335 </td> <td> 440 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 100mm이하 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr><tr> <td colspan="9"> 주1) SN275A의 항복강도는 265MPa 주2) SHN강의 적용두께는 75 mm 이내 </td></tr></tbody></table>
+</td> <td> 16mm 이하 </td> <td> 235 </td> <td> 275 </td> <td> 275 </td> <td> 315 </td> <td> 355 </td> <td> 410 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 550 </td></tr><tr> <td> 16mm 초과  40mm 이하 </td> <td> 225 </td> <td> 265 </td> <td> 265 </td> <td> 305 </td> <td> 345 </td> <td> 400 </td> <td> 410 </td> <td> 440 </td> <td> 450 </td> <td> 540 </td></tr><tr> <td> 40mm 초과 75mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 255 </td> <td> 295 </td> <td> 335 </td> <td> - </td> <td> 400 </td> <td> - </td> <td> 430 </td> <td> - </td></tr><tr> <td> 75mm 초과 100mm 이하 </td> <td> 205 </td> <td> 245 </td> <td> 245 </td> <td> 295 </td> <td> 325 </td> <td> - </td> <td> 390 </td> <td> - </td> <td> 420 </td> <td> - </td></tr><tr> <td> 100mm ~ 200 mm </td> <td> 195 </td> <td> 235 </td> <td> 235 </td> <td> 275 </td> <td> 305 </td> <td> - </td> <td> 380 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td>
 
-<table><caption>표 3.3-2 강관 재료강도(MPa) </caption><tbody><tr> <td> 강재  기호   강도 </td> <td> SGT2751) SRT2752) STP2755) </td> <td> SGT3551) SRT3552) STP3555) </td> <td> SGT4101) SRT4102)   </td> <td> STP380 STKM3804) </td> <td> SGT4501) SRT4502) STP450 </td> <td> SGT5501) SRT5502) STP550 </td> <td> SHT410 </td> <td> SHT4603) </td> <td> SKY400 </td> <td> SKY490 </td> <td> SKY500 </td></tr><tr> <td> <code>F_y</code> </td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 380 </td> <td> 450 </td> <td> 550 </td> <td> 410 </td> <td> 460 </td> <td> 235 </td> <td> 315 </td> <td> 380 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 500 </td> <td> 590 </td> <td> 690 </td> <td> 550 </td> <td> 590 </td> <td> 400 </td> <td> 490 </td> <td> 500 </td></tr><tr> <td colspan="12"> 주1) 적용두께는 40mm 이하 주2) 적용두께는  30mm 이하  주3) 적용두께는 25mm 이하, 세립 킬드강 주4) 적용두께는 40mm 이하 주5)  STP275, STP355강의 인장강도()는 각각 400, 490MPa 이상  비고1) 강제갑판(SDP)의 재료강도는 모재의 강도 적용 </td></tr></tbody></table>
+$`F_{u}`$
 
-<table><caption>표 3.3-2 강관 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호 판 두께  </td> <td> SNT275E SNT275A </td> <td> SNT355E SNT355A </td> <td> SNT460E SNT460A </td> <td> SNRT295E1) </td> <td> SNRT360E1) </td> <td> SNRT275A2) </td> <td> SNRT355A2) </td></tr><tr> <td rowspan="2"> <code>F_y</code> </td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 295 </td> <td> 360 </td> <td> 275 </td> <td> 355 </td></tr><tr> <td> 40mm 초과 100mm이하 </td> <td> 255 </td> <td> 335 </td> <td> 440 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 100mm이하 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 410 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주1) SNRT-E 강관의 적용두께는 6~22mm, 두께 12mm를 기준으로 항복비와 연신률이 다름 주2) SNRT-A 강관의 적용두께는 6~40mm, 두께 12mm를 기준으로 항복비와 연신률이 다름 </td></tr></tbody></table>
+</td> <td>   </td> <td> 330 </td> <td> 410 </td> <td> 410 </td> <td> 490 </td> <td> 490 </td> <td> 540 </td> <td> 520 </td> <td> 590 </td> <td> 570 </td> <td> 690 </td></tr><tr> <td colspan="12"> 주1) SMA275CW,CP, SMA355CW, CP 적용두께 100mm 이하 주2) SM460B, C는 주문자 제조자 협정에 따라 150mm 이하  강판 제조 가능 주3) SMA460W, P 적용두께는 100mm 이하 </td></tr></tbody></table>
 
-<table><caption>표 3.3-3 경량 및 기타 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강재  기호   강도 </td> <td> SWH275 SSC275 SHP2751)  </td> <td> SWH355 SHP3551) </td> <td> SWH420 </td> <td> SHP4501) </td> <td> SWH460 </td> <td> SPY3452)  </td> <td> SPY380M </td> <td> SPY450 </td> <td> SY300 </td> <td> SY400 </td> <td> SPA3)  </td></tr><tr> <td> <code>F_y</code> </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 345 </td> <td> 380 </td> <td> 450 </td> <td> 300 </td> <td> 400 </td> <td> 355 </td></tr><tr> <td> <code>F_{u}</code> </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 550 </td> <td> 570 </td> <td> 450 </td> <td> 500 </td> <td> 550 </td> <td> 500 </td> <td> 550 </td> <td> 4904) </td></tr><tr> <td colspan="12"> 주1) 16mm 이상의 SHP 강의 항복강도()는 각각 265, 345, 440MPa 주2) SPY345M의 인장강도()는 485MPa 이상  주3) SPA -H 적용두께는 16mm 이하 열간압연 강판, 강대 및 형강, SPA-C 적용두께는 0.6mm 이상, 2.3mm 이하 냉간압연 강판 및 강대 주4) 두께 3mm 미만 SPA-H  강판 및 강대의 인장강도는 주문자 제조자 협정에 따라 510 MPa 이상 적용가능 </td></tr></tbody></table>
+<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호 판 두께  </td> <td> HSB380 HSM3801) </td> <td> HSB460 </td> <td> HSB6902) </td> <td> HSA6502) </td> <td> SM275-TMC3) </td> <td> SM355-TMC3) </td> <td> SM420-TMC3) </td> <td> SM460-TMC3) </td></tr><tr> <td>
+
+$`F_y`$
+
+</td> <td> 100 mm 이하 </td> <td> 380 </td> <td> 460 </td> <td> 690 </td> <td> 650 </td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 460 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 100 mm 이하 </td> <td> 500 </td> <td> 600  </td> <td> 800 </td> <td> 800 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr><tr> <td colspan="10"> 주1) HSM380 적용두께는 40mm 이하 주2) HSA650, HSB690 적용두께는 80mm 이하 주3) 열가공제어(TMC)를 한 경우 두께에 따른 항복강도의 저감없이 기준값(16mm이하의 항복강도)을 적용한다         건축 강구조에 적용되는 TMC강재의 적용두께는 80mm 이하 </td></tr></tbody></table>
+
+<table><caption>표 3.3-1 주요 구조용 강재의 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td>    강재       기호 판 두께  </td> <td> SN275 </td> <td> SN355 </td> <td> SN460 </td> <td> SHN2752) </td> <td> SHN3552) </td> <td> SHN4202) </td> <td> SHN4602) </td></tr><tr> <td rowspan="2">
+
+$`F_y`$
+
+</td> <td> 6mm 초과  40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td rowspan="2"> 275 </td> <td rowspan="2"> 355 </td> <td rowspan="2"> 420 </td> <td rowspan="2"> 460 </td></tr><tr> <td> 40mm 초과 100mm이하 </td> <td> 2551) </td> <td> 335 </td> <td> 440 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 100mm이하 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 570 </td></tr><tr> <td colspan="9"> 주1) SN275A의 항복강도는 265MPa 주2) SHN강의 적용두께는 75 mm 이내 </td></tr></tbody></table>
+
+<table><caption>표 3.3-2 강관 재료강도(MPa) </caption><tbody><tr> <td> 강재  기호   강도 </td> <td> SGT2751) SRT2752) STP2755) </td> <td> SGT3551) SRT3552) STP3555) </td> <td> SGT4101) SRT4102)   </td> <td> STP380 STKM3804) </td> <td> SGT4501) SRT4502) STP450 </td> <td> SGT5501) SRT5502) STP550 </td> <td> SHT410 </td> <td> SHT4603) </td> <td> SKY400 </td> <td> SKY490 </td> <td> SKY500 </td></tr><tr> <td>
+
+$`F_y`$
+
+</td> <td> 275 </td> <td> 355 </td> <td> 410 </td> <td> 380 </td> <td> 450 </td> <td> 550 </td> <td> 410 </td> <td> 460 </td> <td> 235 </td> <td> 315 </td> <td> 380 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 410 </td> <td> 500 </td> <td> 540 </td> <td> 500 </td> <td> 590 </td> <td> 690 </td> <td> 550 </td> <td> 590 </td> <td> 400 </td> <td> 490 </td> <td> 500 </td></tr><tr> <td colspan="12"> 주1) 적용두께는 40mm 이하 주2) 적용두께는  30mm 이하  주3) 적용두께는 25mm 이하, 세립 킬드강 주4) 적용두께는 40mm 이하 주5)  STP275, STP355강의 인장강도()는 각각 400, 490MPa 이상  비고1) 강제갑판(SDP)의 재료강도는 모재의 강도 적용 </td></tr></tbody></table>
+
+<table><caption>표 3.3-2 강관 재료강도(MPa) (계속)</caption><tbody><tr> <td> 강도 </td> <td> 강재    기호 판 두께  </td> <td> SNT275E SNT275A </td> <td> SNT355E SNT355A </td> <td> SNT460E SNT460A </td> <td> SNRT295E1) </td> <td> SNRT360E1) </td> <td> SNRT275A2) </td> <td> SNRT355A2) </td></tr><tr> <td rowspan="2">
+
+$`F_y`$
+
+</td> <td> 40mm 이하 </td> <td> 275 </td> <td> 355 </td> <td> 460 </td> <td> 295 </td> <td> 360 </td> <td> 275 </td> <td> 355 </td></tr><tr> <td> 40mm 초과 100mm이하 </td> <td> 255 </td> <td> 335 </td> <td> 440 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 100mm이하 </td> <td> 410 </td> <td> 490 </td> <td> 570 </td> <td> 410 </td> <td> 490 </td> <td> 410 </td> <td> 490 </td></tr><tr> <td colspan="9"> 주1) SNRT-E 강관의 적용두께는 6~22mm, 두께 12mm를 기준으로 항복비와 연신률이 다름 주2) SNRT-A 강관의 적용두께는 6~40mm, 두께 12mm를 기준으로 항복비와 연신률이 다름 </td></tr></tbody></table>
+
+<table><caption>표 3.3-3 경량 및 기타 구조용 강재의 재료강도(MPa)</caption><tbody><tr> <td> 강재  기호   강도 </td> <td> SWH275 SSC275 SHP2751)  </td> <td> SWH355 SHP3551) </td> <td> SWH420 </td> <td> SHP4501) </td> <td> SWH460 </td> <td> SPY3452)  </td> <td> SPY380M </td> <td> SPY450 </td> <td> SY300 </td> <td> SY400 </td> <td> SPA3)  </td></tr><tr> <td>
+
+$`F_y`$
+
+</td> <td> 275 </td> <td> 355 </td> <td> 420 </td> <td> 450 </td> <td> 460 </td> <td> 345 </td> <td> 380 </td> <td> 450 </td> <td> 300 </td> <td> 400 </td> <td> 355 </td></tr><tr> <td>
+
+$`F_{u}`$
+
+</td> <td> 410 </td> <td> 490 </td> <td> 520 </td> <td> 550 </td> <td> 570 </td> <td> 450 </td> <td> 500 </td> <td> 550 </td> <td> 500 </td> <td> 550 </td> <td> 4904) </td></tr><tr> <td colspan="12"> 주1) 16mm 이상의 SHP 강의 항복강도()는 각각 265, 345, 440MPa 주2) SPY345M의 인장강도()는 485MPa 이상  주3) SPA -H 적용두께는 16mm 이하 열간압연 강판, 강대 및 형강, SPA-C 적용두께는 0.6mm 이상, 2.3mm 이하 냉간압연 강판 및 강대 주4) 두께 3mm 미만 SPA-H  강판 및 강대의 인장강도는 주문자 제조자 협정에 따라 510 MPa 이상 적용가능 </td></tr></tbody></table>
 
 (2) 표면처리제품, 단조품, 선재 및 선재2차제품의 항복강도   및 인장강도 는 해당 KS 표준에 명시된 재료의 강도 값을 사용한다. 특히, 단조품의 경우 해당 KS 표준에서 명시하고 있는 열처리 조건에 따른 재료의 강도 값을 사용해야 한다.
 
@@ -646,11 +702,19 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 (1) 고장력볼트의 규정 최소강도는 표 3.3-4에 나타낸 값으로 한다.
 
-<table><caption>표 3.3-4 고장력볼트의 재료강도(MPa)</caption><tbody><tr> <td> 볼트 등급    최소 강도 </td> <td> F8T </td> <td> F10T </td> <td> F13T </td></tr><tr> <td> <code>F_y</code> <code>F_{u}</code> </td> <td> 640 800 </td> <td> 900 1000 </td> <td> 1170 1300 </td></tr></tbody></table>
+<table><caption>표 3.3-4 고장력볼트의 재료강도(MPa)</caption><tbody><tr> <td> 볼트 등급    최소 강도 </td> <td> F8T </td> <td> F10T </td> <td> F13T </td></tr><tr> <td>
+
+$`F_y`$ $`F_{u}`$
+
+</td> <td> 640 800 </td> <td> 900 1000 </td> <td> 1170 1300 </td></tr></tbody></table>
 
 (2) 일반볼트의 규정 최소강도는 표 3.3-5에 나타낸 값으로 한다.
 
-<table><caption>표 3.3-5 일반볼트의 최소인장강도(MPa)</caption><tbody><tr> <td> 볼트 등급 최소강도 </td> <td> 4.61) </td></tr><tr> <td> <code>F_y</code> <code>F_{u}</code> </td> <td> 240 400 </td></tr><tr> <td colspan="2"> 주 1) KS B 1002에 따른 강도 등급 </td></tr></tbody></table>
+<table><caption>표 3.3-5 일반볼트의 최소인장강도(MPa)</caption><tbody><tr> <td> 볼트 등급 최소강도 </td> <td> 4.61) </td></tr><tr> <td>
+
+$`F_y`$ $`F_{u}`$
+
+</td> <td> 240 400 </td></tr><tr> <td colspan="2"> 주 1) KS B 1002에 따른 강도 등급 </td></tr></tbody></table>
 
 (3) 용접이음재료의 강도는 강재의 용접 후 모재의 재료강도 이상을 확보해야 한다.
 
@@ -662,7 +726,11 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 (1) 설계 계산에 사용되는 강재의 물리상수의 값은 표 3.3-6에 나타낸 값으로 한다.
 
-<table><caption>표 3.3-6 물리상수</caption><tbody><tr> <td> 종류 </td> <td> 물리상수의 값 </td></tr><tr> <td> 강과 주강의 탄성계수(MPa) </td> <td> 210,000  </td></tr><tr> <td> PS강선, PS강봉의 탄성계수(MPa) </td> <td> 205,000 </td></tr><tr> <td> PS강연선의 탄성계수(MPa) </td> <td> 195,000 </td></tr><tr> <td> 주철의 탄성계수(MPa) </td> <td> 100,000 </td></tr><tr> <td> 강의 전단탄성계수(MPa) </td> <td> 81,000  </td></tr><tr> <td> 강과 주강의 포아송비 </td> <td> 0.30 </td></tr><tr> <td> 주철의 포아송비 </td> <td> 0.25 </td></tr><tr> <td> 강의 열팽창계수(1/℃) </td> <td> 1.2×<code>10^{-\delta}</code> </td></tr></tbody></table>
+<table><caption>표 3.3-6 물리상수</caption><tbody><tr> <td> 종류 </td> <td> 물리상수의 값 </td></tr><tr> <td> 강과 주강의 탄성계수(MPa) </td> <td> 210,000  </td></tr><tr> <td> PS강선, PS강봉의 탄성계수(MPa) </td> <td> 205,000 </td></tr><tr> <td> PS강연선의 탄성계수(MPa) </td> <td> 195,000 </td></tr><tr> <td> 주철의 탄성계수(MPa) </td> <td> 100,000 </td></tr><tr> <td> 강의 전단탄성계수(MPa) </td> <td> 81,000  </td></tr><tr> <td> 강과 주강의 포아송비 </td> <td> 0.30 </td></tr><tr> <td> 주철의 포아송비 </td> <td> 0.25 </td></tr><tr> <td> 강의 열팽창계수(1/℃) </td> <td>
+
+1&#46;2×$`10^{-\delta}`$
+
+</td></tr></tbody></table>
 
 ### 3.5 기타 강재
 

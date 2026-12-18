@@ -610,7 +610,19 @@ $`t`$: 차수벽 깊이(m)
 
 ② 침투류 해석에 의하여 산출한 동수경사가 한계동수경사($`i_c`$)의 1/2 이하가 되도록 한다. 주된 토질의 $`C_c`$의 안전 값은 표 2.6-1과 같으며, 계산된 $`C_c`$가 각 흙에 대해서 제시된 표의 값보다 크면 파이핑에 대해 안전한 것으로 판단할 수 있다.
 
-<table><caption>표 2.6-1 크리프비(<code>C_c</code>)의 안전 값</caption><tbody><tr> <td> 구분 </td> <td> <code>C_c</code>의 값 </td> <td> 구분 </td> <td> <code>C_c</code>의 값 </td></tr><tr> <td> 아주 가는 모래(0.05mm~0.1mm)  또는 진흙 </td> <td> 8.5 </td> <td> 가는 자갈(2mm~4mm) </td> <td> 3.5 </td></tr><tr> <td> 가는 모래(0.1mm~0.25mm) </td> <td> 7.0 </td> <td> 돌을 포함한 굵은 자갈 (4mm~300mm) </td> <td> 3.0 </td></tr><tr> <td> 중간 모래(0.25mm~0.5mm) </td> <td> 6.0 </td> <td rowspan="2"> 돌과 자갈을 적게 포함한  호박돌(300mm이상) </td> <td rowspan="2"> 2.5 </td></tr><tr> <td> 굵은 모래(0.5mm~1.0mm) </td> <td> 5.0 </td></tr></tbody></table>
+<table><caption>
+
+표 2&#46;6&#45;1 크리프비($`C_c`$)의 안전 값
+
+</caption><tbody><tr> <td> 구분 </td> <td>
+
+$`C_c`$의 값
+
+</td> <td> 구분 </td> <td>
+
+$`C_c`$의 값
+
+</td></tr><tr> <td> 아주 가는 모래(0.05mm~0.1mm)  또는 진흙 </td> <td> 8.5 </td> <td> 가는 자갈(2mm~4mm) </td> <td> 3.5 </td></tr><tr> <td> 가는 모래(0.1mm~0.25mm) </td> <td> 7.0 </td> <td> 돌을 포함한 굵은 자갈 (4mm~300mm) </td> <td> 3.0 </td></tr><tr> <td> 중간 모래(0.25mm~0.5mm) </td> <td> 6.0 </td> <td rowspan="2"> 돌과 자갈을 적게 포함한  호박돌(300mm이상) </td> <td rowspan="2"> 2.5 </td></tr><tr> <td> 굵은 모래(0.5mm~1.0mm) </td> <td> 5.0 </td></tr></tbody></table>
 
 ### 2.7 댐 입지조건 조사
 

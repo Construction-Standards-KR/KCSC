@@ -738,9 +738,21 @@ $`h_s`$     = 거더의 중립축으로부터 받침의 회전중심까지의 �
 
 $`\theta_s`$     = 받침 상부의 거더의 회전각(rad)
 
-<table><caption>표 4.2-1 콘크리트의 크리프계수와 건조 수축량</caption><tbody><tr> <td> 콘크리트의 크리프 계수 </td> <td> <code>\phi = 2.0</code> </td></tr><tr> <td> 콘크리트의 건조수축 </td> <td> 20℃ 하강 상당 </td></tr></tbody></table>
+<table><caption>표 4.2-1 콘크리트의 크리프계수와 건조 수축량</caption><tbody><tr> <td> 콘크리트의 크리프 계수 </td> <td>
 
-<table><caption>표 4.2-2 건조수축, 크리프의 저감계수 <code>\mathcal{S}</code></caption><tbody><tr> <td> 콘크리트의 재령(월) </td> <td> 0.25 </td> <td> 0.5 </td> <td> 1 </td> <td> 3 </td> <td> 6 </td> <td> 12 </td> <td> 24 </td></tr><tr> <td> 건조수축, 크리프의 저감계수(<code>\beta</code>) </td> <td> 0.8 </td> <td> 0.7 </td> <td> 0.6 </td> <td> 0.4 </td> <td> 0.3 </td> <td> 0.2 </td> <td> 0.1 </td></tr></tbody></table>
+$`\phi = 2.0`$
+
+</td></tr><tr> <td> 콘크리트의 건조수축 </td> <td> 20℃ 하강 상당 </td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;2&#45;2 건조수축, 크리프의 저감계수 $`\mathcal{S}`$
+
+</caption><tbody><tr> <td> 콘크리트의 재령(월) </td> <td> 0.25 </td> <td> 0.5 </td> <td> 1 </td> <td> 3 </td> <td> 6 </td> <td> 12 </td> <td> 24 </td></tr><tr> <td>
+
+건조수축, 크리프의 저감계수($`\beta`$)
+
+</td> <td> 0.8 </td> <td> 0.7 </td> <td> 0.6 </td> <td> 0.4 </td> <td> 0.3 </td> <td> 0.2 </td> <td> 0.1 </td></tr></tbody></table>
 
 (3) 여유 이동량
 
@@ -780,7 +792,27 @@ $`\mu_{\mathrm{max}}`$    = 최대 마찰계수
 
 $`\alpha`$      = 받침 형식 및 수량에 따른 계수로 적절한 $`\alpha`$가 제시되지 않은 경우에는 다음 표에 따른다.
 
-<table><caption>표 4.2-3 <code>\boldsymbol{\alpha}</code> 계수</caption><tbody><tr> <td> <code>\mathbf{n}</code> </td> <td> <code>\boldsymbol{\alpha}</code> </td></tr><tr> <td> <code>\le 4</code> <code>4 &lt; n &lt; 10</code> <code>\ge 10</code> </td> <td> 1 <code>(16-n)/12</code> 0.5 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;3 $`\boldsymbol{\alpha}`$ 계수
+
+</caption><tbody><tr> <td>
+
+$`\mathbf{n}`$
+
+</td> <td>
+
+$`\boldsymbol{\alpha}`$
+
+</td></tr><tr> <td>
+
+$`\le 4`$ $`4 < n < 10`$ $`\ge 10`$
+
+</td> <td>
+
+1 $`(16-n)/12`$ 0&#46;5
+
+</td></tr></tbody></table>
 
 ##### 4.2.2.5 받침유격
 
@@ -868,9 +900,49 @@ $`T_s`$      = 탄성중합체층의 총두께(mm)
 
 표준 치수의 탄성받침에 적용될 수 있는 최소 및 최대 허용압력과 최대 허용회전은 다음과 같다. 표준 치수 이외의 탄성받침에 대해서는 충분한 시험에 의해 결정된 최소 및 최대 허용압력과 최대 허용회전을 사용하여야 한다.
 
-<table><caption>표 4.2-7 사각형 탄성받침의 허용압축응력</caption><tbody><tr> <td rowspan="2"> 최소 압력 (사각형) </td> <td> 전체치수(mm) </td> <td colspan="2"> 두께(mm) </td> <td rowspan="2"> 최대압력 <code>\sigma</code> (MPa) </td> <td colspan="3"> 회전각(rad) </td></tr><tr> <td> 나비×길이 (a)×(b) </td> <td> 개별 고무층 (<code>t_i</code>) </td> <td> 보강 강판 (<code>t_s</code>) </td> <td> <code>\alpha_a</code> </td> <td> <code>\alpha_h</code> </td> <td> <code>\alpha_{ab}</code> </td></tr><tr> <td rowspan="10"> 3 </td> <td> 100×150 </td> <td> 8 </td> <td> 3 </td> <td> 8.0 </td> <td> 0.0040 </td> <td> 0.0030 </td> <td> 0.0050 </td></tr><tr> <td> 100×200 </td> <td> 8 </td> <td> 3 </td> <td> 8.0 </td> <td> 0.0040 </td> <td> 0.0030 </td> <td> 0.0050 </td></tr><tr> <td> 150×200 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 150×250 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 200×250 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 200×300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0030 </td> <td> 0.0036 </td></tr><tr> <td> 200×350 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0015 </td> <td> 0.0034 </td></tr><tr> <td> 200×400 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0012 </td> <td> 0.0032 </td></tr><tr> <td> 250×300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td> <td> 0.0015 </td> <td> 0.0029 </td></tr><tr> <td> 250×400 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td> <td> 0.0010 </td> <td> 0.0027 </td></tr><tr> <td rowspan="14"> 5 </td> <td> 300×400 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0012 </td> <td> 0.0028 </td></tr><tr> <td> 300×500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0010 </td> <td> 0.0027 </td></tr><tr> <td> 300×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0008 </td> <td> 0.0026 </td></tr><tr> <td> 350×450 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0015 </td> <td> 0.0029 </td></tr><tr> <td> 400×500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 400×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 450×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 500×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 600×600 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0020 </td> <td> 0.0028 </td></tr><tr> <td> 600×700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0015 </td> <td> 0.0025 </td></tr><tr> <td> 700×700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td> <td> 0.0015 </td> <td> 0.0021 </td></tr><tr> <td> 700×800 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td> <td> 0.0010 </td> <td> 0.0018 </td></tr><tr> <td> 800×800 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td> <td> 0.0010 </td> <td> 0.0014 </td></tr><tr> <td> 900×900 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0005 </td> <td> 0.0005 </td> <td> 0.0007 </td></tr></tbody></table>
+<table><caption>표 4.2-7 사각형 탄성받침의 허용압축응력</caption><tbody><tr> <td rowspan="2"> 최소 압력 (사각형) </td> <td> 전체치수(mm) </td> <td colspan="2"> 두께(mm) </td> <td rowspan="2">
 
-<table><caption>표 4.2-8 원형 탄성받침의 허용압축응력</caption><tbody><tr> <td rowspan="2"> 최소압력 (원형) </td> <td> 지름 (mm) </td> <td colspan="2"> 두께 (mm) </td> <td rowspan="2"> 최대압력 <code>\sigma</code> (MPa) </td> <td> 회전각(rad) </td></tr><tr> <td> D </td> <td> 개별 고무층 (<code>t_i</code>) </td> <td> 보강 강판 (<code>t_s</code>) </td> <td> <code>\alpha_d</code> </td></tr><tr> <td rowspan="4"> 3 </td> <td> 200 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0040 </td></tr><tr> <td> 250 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td></tr><tr> <td> 300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td></tr><tr> <td> 350 </td> <td> 12 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td></tr><tr> <td rowspan="11"> 5 </td> <td> 400 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 450 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 550 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 600 </td> <td> 16 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 650 </td> <td> 16 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 750 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 800 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td></tr><tr> <td> 850 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td></tr><tr> <td> 900 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0005 </td></tr></tbody></table>
+최대압력 $`\sigma`$ (MPa)
+
+</td> <td colspan="3"> 회전각(rad) </td></tr><tr> <td> 나비×길이 (a)×(b) </td> <td>
+
+개별 고무층 ($`t_i`$)
+
+</td> <td>
+
+보강 강판 ($`t_s`$)
+
+</td> <td>
+
+$`\alpha_a`$
+
+</td> <td>
+
+$`\alpha_h`$
+
+</td> <td>
+
+$`\alpha_{ab}`$
+
+</td></tr><tr> <td rowspan="10"> 3 </td> <td> 100×150 </td> <td> 8 </td> <td> 3 </td> <td> 8.0 </td> <td> 0.0040 </td> <td> 0.0030 </td> <td> 0.0050 </td></tr><tr> <td> 100×200 </td> <td> 8 </td> <td> 3 </td> <td> 8.0 </td> <td> 0.0040 </td> <td> 0.0030 </td> <td> 0.0050 </td></tr><tr> <td> 150×200 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 150×250 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 200×250 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0025 </td> <td> 0.0039 </td></tr><tr> <td> 200×300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0030 </td> <td> 0.0036 </td></tr><tr> <td> 200×350 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0015 </td> <td> 0.0034 </td></tr><tr> <td> 200×400 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td> <td> 0.0012 </td> <td> 0.0032 </td></tr><tr> <td> 250×300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td> <td> 0.0015 </td> <td> 0.0029 </td></tr><tr> <td> 250×400 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td> <td> 0.0010 </td> <td> 0.0027 </td></tr><tr> <td rowspan="14"> 5 </td> <td> 300×400 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0012 </td> <td> 0.0028 </td></tr><tr> <td> 300×500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0010 </td> <td> 0.0027 </td></tr><tr> <td> 300×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0008 </td> <td> 0.0026 </td></tr><tr> <td> 350×450 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0025 </td> <td> 0.0015 </td> <td> 0.0029 </td></tr><tr> <td> 400×500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 400×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 450×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 500×600 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0010 </td> <td> 0.0022 </td></tr><tr> <td> 600×600 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0020 </td> <td> 0.0028 </td></tr><tr> <td> 600×700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0020 </td> <td> 0.0015 </td> <td> 0.0025 </td></tr><tr> <td> 700×700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td> <td> 0.0015 </td> <td> 0.0021 </td></tr><tr> <td> 700×800 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td> <td> 0.0010 </td> <td> 0.0018 </td></tr><tr> <td> 800×800 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td> <td> 0.0010 </td> <td> 0.0014 </td></tr><tr> <td> 900×900 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0005 </td> <td> 0.0005 </td> <td> 0.0007 </td></tr></tbody></table>
+
+<table><caption>표 4.2-8 원형 탄성받침의 허용압축응력</caption><tbody><tr> <td rowspan="2"> 최소압력 (원형) </td> <td> 지름 (mm) </td> <td colspan="2"> 두께 (mm) </td> <td rowspan="2">
+
+최대압력 $`\sigma`$ (MPa)
+
+</td> <td> 회전각(rad) </td></tr><tr> <td> D </td> <td>
+
+개별 고무층 ($`t_i`$)
+
+</td> <td>
+
+보강 강판 ($`t_s`$)
+
+</td> <td>
+
+$`\alpha_d`$
+
+</td></tr><tr> <td rowspan="4"> 3 </td> <td> 200 </td> <td> 8 </td> <td> 3 </td> <td> 10.0 </td> <td> 0.0040 </td></tr><tr> <td> 250 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0030 </td></tr><tr> <td> 300 </td> <td> 8 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td></tr><tr> <td> 350 </td> <td> 12 </td> <td> 3 </td> <td> 12.5 </td> <td> 0.0025 </td></tr><tr> <td rowspan="11"> 5 </td> <td> 400 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 450 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 500 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 550 </td> <td> 12 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 600 </td> <td> 16 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 650 </td> <td> 16 </td> <td> 4 </td> <td> 15.0 </td> <td> 0.0020 </td></tr><tr> <td> 700 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 750 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0015 </td></tr><tr> <td> 800 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td></tr><tr> <td> 850 </td> <td> 16 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0010 </td></tr><tr> <td> 900 </td> <td> 20 </td> <td> 5 </td> <td> 15.0 </td> <td> 0.0005 </td></tr></tbody></table>
 
 ##### 4.2.3.6 설계원리
 
@@ -1094,7 +1166,23 @@ $$
 
 $`K_s`$인자의 결정은 다음 표 4.2-9를 따른다.
 
-<table><caption>표 4.2-9 복원 모멘트 계수</caption><tbody><tr> <td> <code>b/a</code> </td> <td> 0.5 </td> <td> 0.75 </td> <td> 1 </td> <td> 1.2 </td> <td> 1.25 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td></tr><tr> <td> <code>K_s</code> </td> <td> 137 </td> <td> 100 </td> <td> 86.2 </td> <td> 80.4 </td> <td> 79.3 </td> <td> 78.4 </td> <td> 76.7 </td> <td> 75.3 </td></tr><tr> <td> <code>b/a</code> </td> <td> 1.6 </td> <td> 1.7 </td> <td> 1.8 </td> <td> 1.9 </td> <td> 2 </td> <td> 2.5 </td> <td> 10 </td> <td> ∞ </td></tr><tr> <td> <code>K_s</code> </td> <td> 74.1 </td> <td> 73.1 </td> <td> 72.2 </td> <td> 71.5 </td> <td> 70.8 </td> <td> 68.3 </td> <td> 61.9 </td> <td> 60 </td></tr></tbody></table>
+<table><caption>표 4.2-9 복원 모멘트 계수</caption><tbody><tr> <td>
+
+$`b/a`$
+
+</td> <td> 0.5 </td> <td> 0.75 </td> <td> 1 </td> <td> 1.2 </td> <td> 1.25 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td></tr><tr> <td>
+
+$`K_s`$
+
+</td> <td> 137 </td> <td> 100 </td> <td> 86.2 </td> <td> 80.4 </td> <td> 79.3 </td> <td> 78.4 </td> <td> 76.7 </td> <td> 75.3 </td></tr><tr> <td>
+
+$`b/a`$
+
+</td> <td> 1.6 </td> <td> 1.7 </td> <td> 1.8 </td> <td> 1.9 </td> <td> 2 </td> <td> 2.5 </td> <td> 10 </td> <td> ∞ </td></tr><tr> <td>
+
+$`K_s`$
+
+</td> <td> 74.1 </td> <td> 73.1 </td> <td> 72.2 </td> <td> 71.5 </td> <td> 70.8 </td> <td> 68.3 </td> <td> 61.9 </td> <td> 60 </td></tr></tbody></table>
 
 (4) 수직처짐
 
@@ -1312,7 +1400,15 @@ $`A_r`$    = 슬라이딩면의 유효접촉면적(mm2)
 
 (1) 마찰요소가 적용된 받침 및 구조물의 검증 시 마찰계수는 다음을 따른다. 다만, 지진지역과 같이 높은 동적 거동을 보이는 구조물에 적용할 수 없으며, 마찰요소는 수평력의 지지에 사용할 수 없다.
 
-<table><caption>표 4.2-11 마찰계수, <code>\mu_{\max}</code></caption><tbody><tr> <td> 접촉응력 <code>\sigma_p</code> (MPa) </td> <td> ≤5 </td> <td> 10 </td> <td> 20 </td> <td> ≥30 </td></tr><tr> <td> PTFE 딤플 / 스테인리스강 또는 경질 크롬판 </td> <td> 0.08 </td> <td> 0.06 </td> <td> 0.04 </td> <td> 0.03(0.025)* </td></tr><tr> <td> PTFE 딤플 / 알루미늄 합금 </td> <td> 0.12 </td> <td> 0.09 </td> <td> 0.06 </td> <td> 0.045(0.038)* </td></tr><tr> <td colspan="5"> * 곡면 슬라이딩 면인 경우 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;11 마찰계수, $`\mu_{\max}`$
+
+</caption><tbody><tr> <td>
+
+접촉응력 $`\sigma_p`$ (MPa)
+
+</td> <td> ≤5 </td> <td> 10 </td> <td> 20 </td> <td> ≥30 </td></tr><tr> <td> PTFE 딤플 / 스테인리스강 또는 경질 크롬판 </td> <td> 0.08 </td> <td> 0.06 </td> <td> 0.04 </td> <td> 0.03(0.025)* </td></tr><tr> <td> PTFE 딤플 / 알루미늄 합금 </td> <td> 0.12 </td> <td> 0.09 </td> <td> 0.06 </td> <td> 0.045(0.038)* </td></tr><tr> <td colspan="5"> * 곡면 슬라이딩 면인 경우 </td></tr></tbody></table>
 
 (2) PTFE와 스테인리스강의 마찰재료로 조합된 유도장치의 경우, 마찰계수는 접촉압력에 무관하게 다음 값을 사용한다.
 
@@ -1324,7 +1420,19 @@ PTFE : $`\mu_{\max} = 0.08`$     (4.2-31)
 
 ① PTFE의 원재료는 재생되거나 충진재 없이 순수 자유 소결된(free sintered) 폴리테트라플루오로에틸렌이다. PTFE의 기계적, 물리적 특성은 표 4.2-12에 주어진 요건을 만족해야 한다. 순PTFE가 아닌 PTFE를 사용하고자 하는 경우에는 적절한 성능평가 시험을 만족하는 것을 사용하도록 한다.
 
-<table><caption>표 4.2-12 PTFE의 기계적, 물리적 특성</caption><tbody><tr> <td> 특성 </td> <td> 시험기준 </td> <td> 요건 </td></tr><tr> <td> 밀도 </td> <td> KS M ISO 1183(전영역) </td> <td> <code>\rho_p = 2140 \sim 2200</code> [<code>kg/m^3</code>] </td></tr><tr> <td> 인장강도 </td> <td> KS M ISO 527-1 KS M ISO 527-3 </td> <td> <code>f_{ptk} = 29 \sim 40</code> [MPa] </td></tr><tr> <td> 파단 신장률 </td> <td> KS M ISO 527-1 KS M ISO 527-3 </td> <td> <code>\delta_p \ge 300</code> [%] </td></tr><tr> <td> 구 경도 </td> <td> KS M ISO 2039-1 </td> <td> H132/60 = 23 ~ 33 [MPa] </td></tr></tbody></table>
+<table><caption>표 4.2-12 PTFE의 기계적, 물리적 특성</caption><tbody><tr> <td> 특성 </td> <td> 시험기준 </td> <td> 요건 </td></tr><tr> <td> 밀도 </td> <td> KS M ISO 1183(전영역) </td> <td>
+
+$`\rho_p = 2140 \sim 2200`$ &#91;$`kg/m^3`$&#93;
+
+</td></tr><tr> <td> 인장강도 </td> <td> KS M ISO 527-1 KS M ISO 527-3 </td> <td>
+
+$`f_{ptk} = 29 \sim 40`$ &#91;MPa&#93;
+
+</td></tr><tr> <td> 파단 신장률 </td> <td> KS M ISO 527-1 KS M ISO 527-3 </td> <td>
+
+$`\delta_p \ge 300`$ &#91;%&#93;
+
+</td></tr><tr> <td> 구 경도 </td> <td> KS M ISO 2039-1 </td> <td> H132/60 = 23 ~ 33 [MPa] </td></tr></tbody></table>
 
 ② 딤플의 형상과 패턴은 그림 4.2.8을 따른다.
 
@@ -1384,7 +1492,11 @@ PTFE는 그림과 같이 지지판의 움푹 파인 곳에 위치시킨다.
 
 30℃ 이하의 받침온도에서 미끄럼요소 압축강도는 표 4.2-14를 따른다. 받침온도가 30℃를 초과하는 경우 48℃까지 설계압축강도를 1℃당 2 % 씩 감소시킨다.
 
-<table><caption>표 4.2-14 미끄럼요소에 대한 압축강도 특성</caption><tbody><tr> <td> 재료 </td> <td> 하중 </td> <td> <code>f_k</code>(MPa) </td></tr><tr> <td> 받침 표면을 위한 PTFE  </td> <td>  고정하중 및 활하중 </td> <td> 90 </td></tr><tr> <td rowspan="3"> 유도장치를 위한 PTFE  </td> <td>  활하중 </td> <td> 90 </td></tr><tr> <td>  온도, 건조수축, 크리프 </td> <td> 30 </td></tr><tr> <td>  고정하중 </td> <td> 10 </td></tr></tbody></table>
+<table><caption>표 4.2-14 미끄럼요소에 대한 압축강도 특성</caption><tbody><tr> <td> 재료 </td> <td> 하중 </td> <td>
+
+$`f_k`$(MPa)
+
+</td></tr><tr> <td> 받침 표면을 위한 PTFE  </td> <td>  고정하중 및 활하중 </td> <td> 90 </td></tr><tr> <td rowspan="3"> 유도장치를 위한 PTFE  </td> <td>  활하중 </td> <td> 90 </td></tr><tr> <td>  온도, 건조수축, 크리프 </td> <td> 30 </td></tr><tr> <td>  고정하중 </td> <td> 10 </td></tr></tbody></table>
 
 (2) PTFE 최소두께
 
@@ -1498,15 +1610,87 @@ $`A_r`$    = 미끄럼면의 유효 접촉면적(mm2)
 
 단기마찰계수는 표 4.2-16에서 주어진 값을 초과해서는 안 된다.
 
-<table><caption>표 4.2-16 평면 또는 곡면인 PTFE 시트의 단기마찰시험에 대한 최대마찰계수(접촉면 : 경질크롬판, 스테인리스강, 알루미늄합금)</caption><tbody><tr> <td> 시험 </td> <td> 온도 </td> <td colspan="4"> 경질 크롬판, 스테인리스강 </td> <td colspan="4"> 알루미늄 합금 </td></tr><tr> <td>   </td> <td>   </td> <td> <code>\mu_{S, 1}</code> </td> <td> <code>\mu_{dyn, 1}</code> </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td> <td> <code>\mu_{S, 1}</code> </td> <td> <code>\mu_{dyn, 1}</code> </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td></tr><tr> <td> C </td> <td> +21℃ </td> <td> 0.012 </td> <td> 0.005 </td> <td> - </td> <td> - </td> <td> 0.018 </td> <td> 0.008 </td> <td> - </td> <td> - </td></tr><tr> <td> D </td> <td> -35℃ </td> <td> 0.035 </td> <td> 0.02 </td> <td> - </td> <td> - </td> <td> 0.053 </td> <td> 0.038 </td> <td> - </td> <td> - </td></tr><tr> <td> E </td> <td> 0℃ </td> <td> 0.018 </td> <td> 0.012 </td> <td> - </td> <td> - </td> <td> 0.027 </td> <td> 0.018 </td> <td> - </td> <td> - </td></tr><tr> <td> E </td> <td> -35℃ </td> <td> - </td> <td> - </td> <td> 0.018 </td> <td> 0.012 </td> <td>   </td> <td>   </td> <td> 0.027 </td> <td> 0.018 </td></tr><tr> <td colspan="10"> <code>\mu_{S, 1}</code>    : 첫 번째 사이클에서 정적마찰계수 <code>\mu_{dyn, 1}</code>   : 첫 번째 사이클에서 동적마찰계수 <code>\mu_{S, T}</code>    : 이후 사이클에 대한 정적마찰계수 <code>\mu_{dyn, T}</code>  : 이후 사이클에서 동적마찰계수  </td></tr></tbody></table>
+<table><caption>표 4.2-16 평면 또는 곡면인 PTFE 시트의 단기마찰시험에 대한 최대마찰계수(접촉면 : 경질크롬판, 스테인리스강, 알루미늄합금)</caption><tbody><tr> <td> 시험 </td> <td> 온도 </td> <td colspan="4"> 경질 크롬판, 스테인리스강 </td> <td colspan="4"> 알루미늄 합금 </td></tr><tr> <td>   </td> <td>   </td> <td>
+
+$`\mu_{S, 1}`$
+
+</td> <td>
+
+$`\mu_{dyn, 1}`$
+
+</td> <td>
+
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td> <td>
+
+$`\mu_{S, 1}`$
+
+</td> <td>
+
+$`\mu_{dyn, 1}`$
+
+</td> <td>
+
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td></tr><tr> <td> C </td> <td> +21℃ </td> <td> 0.012 </td> <td> 0.005 </td> <td> - </td> <td> - </td> <td> 0.018 </td> <td> 0.008 </td> <td> - </td> <td> - </td></tr><tr> <td> D </td> <td> -35℃ </td> <td> 0.035 </td> <td> 0.02 </td> <td> - </td> <td> - </td> <td> 0.053 </td> <td> 0.038 </td> <td> - </td> <td> - </td></tr><tr> <td> E </td> <td> 0℃ </td> <td> 0.018 </td> <td> 0.012 </td> <td> - </td> <td> - </td> <td> 0.027 </td> <td> 0.018 </td> <td> - </td> <td> - </td></tr><tr> <td> E </td> <td> -35℃ </td> <td> - </td> <td> - </td> <td> 0.018 </td> <td> 0.012 </td> <td>   </td> <td>   </td> <td> 0.027 </td> <td> 0.018 </td></tr><tr> <td colspan="10">
+
+$`\mu_{S, 1}`$    : 첫 번째 사이클에서 정적마찰계수 $`\mu_{dyn, 1}`$   : 첫 번째 사이클에서 동적마찰계수 $`\mu_{S, T}`$    : 이후 사이클에 대한 정적마찰계수 $`\mu_{dyn, T}`$  : 이후 사이클에서 동적마찰계수
+
+</td></tr></tbody></table>
 
 (2) 장기마찰계수
 
 미끄럼요소를 조합한 경우의 장기마찰계수는 표 4.2-17, 표 4.2-18에서 주어진 값을 초과해서는 안 된다.
 
-<table><caption>표 4.2-17 평면 PTFE 시트의 장기마찰시험에 대한 최대마찰계수(접촉면: 스테인리스강)</caption><tbody><tr> <td> 온도 </td> <td colspan="4"> 전체 슬라이딩 거리 </td></tr><tr> <td>   </td> <td colspan="2"> 5,132m </td> <td colspan="2"> 10,242m </td></tr><tr> <td>   </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td></tr><tr> <td> -35℃ </td> <td> 0.030 </td> <td> 0.025 </td> <td> 0.050 </td> <td> 0.040 </td></tr><tr> <td> -20℃ </td> <td> 0.025 </td> <td> 0.020 </td> <td> 0.040 </td> <td> 0.030 </td></tr><tr> <td> 0℃ </td> <td> 0.020 </td> <td> 0.015 </td> <td> 0.025 </td> <td> 0.020 </td></tr><tr> <td> +21℃ </td> <td> 0.015 </td> <td> 0.010 </td> <td> 0.020 </td> <td> 0.015 </td></tr><tr> <td colspan="5"> <code>\mu_{S, T}</code> 와 <code>\mu_{dyn, T}</code> 는 해당 온도에서의 정적 및 동적 마찰계수이다. </td></tr></tbody></table>
+<table><caption>표 4.2-17 평면 PTFE 시트의 장기마찰시험에 대한 최대마찰계수(접촉면: 스테인리스강)</caption><tbody><tr> <td> 온도 </td> <td colspan="4"> 전체 슬라이딩 거리 </td></tr><tr> <td>   </td> <td colspan="2"> 5,132m </td> <td colspan="2"> 10,242m </td></tr><tr> <td>   </td> <td>
 
-<table><caption>표 4.2-18 곡면 PTFE 시트의 장기마찰시험에 대한 최대마찰계수(접촉면 : 경질크롬판, 스테인리스강, 알루미늄 합금)</caption><tbody><tr> <td> 온도 </td> <td colspan="4"> 전체 슬라이딩 거리 2,066m </td></tr><tr> <td>   </td> <td colspan="2"> 스테인리스강, 경질 크롬판 </td> <td colspan="2"> 알루미늄 합금 </td></tr><tr> <td>   </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td> <td> <code>\mu_{S, T}</code> </td> <td> <code>\mu_{dyn, T}</code> </td></tr><tr> <td> -35℃ </td> <td> 0.030 </td> <td> 0.025 </td> <td> 0.045 </td> <td> 0.038 </td></tr><tr> <td> -20℃ </td> <td> 0.025 </td> <td> 0.020 </td> <td> 0.038 </td> <td> 0.030 </td></tr><tr> <td> 0℃ </td> <td> 0.020 </td> <td> 0.015 </td> <td> 0.030 </td> <td> 0.022 </td></tr><tr> <td> +21℃ </td> <td> 0.015 </td> <td> 0.010 </td> <td> 0.022 </td> <td> 0.015 </td></tr></tbody></table>
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td> <td>
+
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td></tr><tr> <td> -35℃ </td> <td> 0.030 </td> <td> 0.025 </td> <td> 0.050 </td> <td> 0.040 </td></tr><tr> <td> -20℃ </td> <td> 0.025 </td> <td> 0.020 </td> <td> 0.040 </td> <td> 0.030 </td></tr><tr> <td> 0℃ </td> <td> 0.020 </td> <td> 0.015 </td> <td> 0.025 </td> <td> 0.020 </td></tr><tr> <td> +21℃ </td> <td> 0.015 </td> <td> 0.010 </td> <td> 0.020 </td> <td> 0.015 </td></tr><tr> <td colspan="5">
+
+$`\mu_{S, T}`$ 와 $`\mu_{dyn, T}`$ 는 해당 온도에서의 정적 및 동적 마찰계수이다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 4.2-18 곡면 PTFE 시트의 장기마찰시험에 대한 최대마찰계수(접촉면 : 경질크롬판, 스테인리스강, 알루미늄 합금)</caption><tbody><tr> <td> 온도 </td> <td colspan="4"> 전체 슬라이딩 거리 2,066m </td></tr><tr> <td>   </td> <td colspan="2"> 스테인리스강, 경질 크롬판 </td> <td colspan="2"> 알루미늄 합금 </td></tr><tr> <td>   </td> <td>
+
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td> <td>
+
+$`\mu_{S, T}`$
+
+</td> <td>
+
+$`\mu_{dyn, T}`$
+
+</td></tr><tr> <td> -35℃ </td> <td> 0.030 </td> <td> 0.025 </td> <td> 0.045 </td> <td> 0.038 </td></tr><tr> <td> -20℃ </td> <td> 0.025 </td> <td> 0.020 </td> <td> 0.038 </td> <td> 0.030 </td></tr><tr> <td> 0℃ </td> <td> 0.020 </td> <td> 0.015 </td> <td> 0.030 </td> <td> 0.022 </td></tr><tr> <td> +21℃ </td> <td> 0.015 </td> <td> 0.010 </td> <td> 0.022 </td> <td> 0.015 </td></tr></tbody></table>
 
 #### 4.2.7 연결 이음부 설계
 
@@ -1582,7 +1766,23 @@ $`p_a`$    = 볼트 1개의 허용력(kN)
 
 (6) 볼트의 최대 중심 간격은 표 4.2-22에 표시한 값 중에서 작은 것을 택하여야 한다.
 
-<table><caption>표 4.2-22 볼트의 최대 중심간격(mm)</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격 </td></tr><tr> <td colspan="2"> <code>\wp</code> </td> <td> <code>a</code> </td></tr><tr> <td> M24 </td> <td> 170 </td> <td rowspan="3"> <code>12t</code> 지그재그인 경우 : <code>15t - \frac{3}{8}a</code> 다만, <code>12t</code>이하 </td> <td rowspan="3"> <code>24t</code> 다만, 300 이하 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
+<table><caption>표 4.2-22 볼트의 최대 중심간격(mm)</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격 </td></tr><tr> <td colspan="2">
+
+$`\wp`$
+
+</td> <td>
+
+$`a`$
+
+</td></tr><tr> <td> M24 </td> <td> 170 </td> <td rowspan="3">
+
+$`12t`$ 지그재그인 경우 : $`15t - \frac{3}{8}a`$ 다만, $`12t`$이하
+
+</td> <td rowspan="3">
+
+$`24t`$ 다만, 300 이하
+
+</td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
 
 여기서,   $`t`$ = 외측의 판 또는 형강의 두께(mm)
 
@@ -1774,7 +1974,27 @@ $$
 \sigma_{max}=\frac{P_{max}}{A_e} \tag{4.3-18}
 $$
 
-<table><caption>표 4.3-2 최대압축응력</caption><tbody><tr> <td> 1차 형상계수 <code>S_1</code> </td> <td> 최대압축응력(MPa) </td></tr><tr> <td> <code>S_1 &lt; 8</code> </td> <td> 8 </td></tr><tr> <td> <code>8 \le S_1 &lt; 12</code> </td> <td> <code>S_1</code> </td></tr><tr> <td> <code>12 \le S_1</code> </td> <td> 12 </td></tr></tbody></table>
+<table><caption>표 4.3-2 최대압축응력</caption><tbody><tr> <td>
+
+1차 형상계수 $`S_1`$
+
+</td> <td> 최대압축응력(MPa) </td></tr><tr> <td>
+
+$`S_1 < 8`$
+
+</td> <td> 8 </td></tr><tr> <td>
+
+$`8 \le S_1 < 12`$
+
+</td> <td>
+
+$`S_1`$
+
+</td></tr><tr> <td>
+
+$`12 \le S_1`$
+
+</td> <td> 12 </td></tr></tbody></table>
 
 ##### 4.3.3.6 부반력으로 인한 안정성 검토
 
@@ -1784,7 +2004,27 @@ $$
 \sigma_t=\frac{V}{A_e}\le\sigma_{te} \tag{4.3-19}
 $$
 
-<table><caption>표 4.3-3 허용인장응력</caption><tbody><tr> <td> 구분 </td> <td colspan="2"> 허용인장응력 </td></tr><tr> <td> 상시 </td> <td colspan="2"> <code>\sigma_{te} = 0MPa</code> </td></tr><tr> <td rowspan="2"> 지진 시 </td> <td> <code>G = 0.8MPa</code> 일때 </td> <td> <code>\sigma_{te} = 1.6MPa</code> </td></tr><tr> <td> <code>G \ge 1.0MPa</code> 일때 </td> <td> <code>\sigma_{te} = 2.0MPa</code> </td></tr></tbody></table>
+<table><caption>표 4.3-3 허용인장응력</caption><tbody><tr> <td> 구분 </td> <td colspan="2"> 허용인장응력 </td></tr><tr> <td> 상시 </td> <td colspan="2">
+
+$`\sigma_{te} = 0MPa`$
+
+</td></tr><tr> <td rowspan="2"> 지진 시 </td> <td>
+
+$`G = 0.8MPa`$ 일때
+
+</td> <td>
+
+$`\sigma_{te} = 1.6MPa`$
+
+</td></tr><tr> <td>
+
+$`G \ge 1.0MPa`$ 일때
+
+</td> <td>
+
+$`\sigma_{te} = 2.0MPa`$
+
+</td></tr></tbody></table>
 
 #### 4.3.4 지진격리받침의 성능확인
 
@@ -1804,7 +2044,11 @@ $$
 
 (1) 전수의 지진격리받침을 대상으로 측정한 평균 유효강성은 설계값의 ±10% 이내이어야 하고, 각각의 유효강성은 설계값의 ±20 % 이내이어야 한다. 또한, 평균 EDC 값은 설계값의 $`-`$15% 이상이어야 하고 각각의 EDC 값은 설계값의 $`-`$25% 이상이어야 한다.
 
-<table><caption>표 4.3-4 지진격리받침 유효강성과 EDC의 품질 기준 </caption><tbody><tr> <td>   </td> <td> <code>k_{eff}</code> </td> <td> EDC </td></tr><tr> <td> 개체차 </td> <td> ±20% </td> <td> -25% </td></tr><tr> <td> 평균값 </td> <td> ±10% </td> <td> -15% </td></tr></tbody></table>
+<table><caption>표 4.3-4 지진격리받침 유효강성과 EDC의 품질 기준 </caption><tbody><tr> <td>   </td> <td>
+
+$`k_{eff}`$
+
+</td> <td> EDC </td></tr><tr> <td> 개체차 </td> <td> ±20% </td> <td> -25% </td></tr><tr> <td> 평균값 </td> <td> ±10% </td> <td> -15% </td></tr></tbody></table>
 
 (2) 성능시험에서 얻은 지진격리장치 특성의 변동 가능성과 품질시험에서 얻은 설계값과의 편차로 인해 교량의 지진응답은 설계값과 달라질 수 있다. 이러한 응답변화가 적정한지 검토하고자 할 경우에는 시험에서 얻은 지진격리장치 특성의 변동 가능범위를 지정하고 그 범위의 상한값과 하한값에 대해 각각 지진응답해석을 수행한다. 응답의 변화가 교량 안전성에 영향이 없거나 설계응답으로부터 ±15% 범위 이내이면 적정한 것으로 본다.
 

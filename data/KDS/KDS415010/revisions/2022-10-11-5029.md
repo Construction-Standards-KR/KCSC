@@ -90,13 +90,61 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (1) 침엽수 육안등급구조재의 기준허용응력은 표 3.1-4와 같다.
 
-<table><caption>표 3.1-4 침엽수 육안등급구조재의 기준허용응력(단위: MPa)</caption><tbody><tr> <td colspan="2" rowspan="2"> 수종 구분 </td> <td rowspan="2"> 등급 </td> <td colspan="6"> 기준허용응력 </td></tr><tr> <td> <code>F_g</code> </td> <td> <code>F_t</code> </td> <td> <code>F_p</code> </td> <td> <code>F_{p\perp}</code> </td> <td> <code>F_{p\parallel}</code> </td> <td> <code>\mathbf{E}</code> </td></tr><tr> <td rowspan="4"> 수종군 </td> <td> 낙엽송류 </td> <td> 1등급 2등급 3등급 </td> <td> 8.0 6.0 3.5 </td> <td> 5.5 4.0 2.5 </td> <td> 9.0 6.0 3.5 </td> <td> 3.5 3.5 3.5 </td> <td> 1.25 1.25 1.25 </td> <td> 12,200 10,800  9,300 </td></tr><tr> <td> 소나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 7.5 6.0 3.5 </td> <td> 5.0 3.5 2.0 </td> <td> 7.5 4.5 3.0 </td> <td> 3.0 3.0 3.0 </td> <td> 1.10 1.10 1.10 </td> <td> 10,300  9,000  8,300 </td></tr><tr> <td> 잣나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 5.0 3.0 </td> <td> 5.0 3.5 2.0 </td> <td> 7.0 4.5 3.0 </td> <td> 2.5 2.5 2.5 </td> <td> 0.95 0.95 0.95 </td> <td>  8,500  7,500  7,000 </td></tr><tr> <td> 삼나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 5.0 4.0 2.5 </td> <td> 4.0 2.5 1.5 </td> <td> 6.0 4.0 2.5 </td> <td> 2.5 2.5 2.5 </td> <td> 0.90 0.90 0.90 </td> <td>  8,000  7,000  6,000 </td></tr><tr> <td rowspan="6"> 개별 수종 </td> <td> 더글라스퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.8 6.2 3.6 </td> <td> 4.6 3.9 2.2 </td> <td> 10.2 9.2 5.3 </td> <td> 4.3 4.3 4.3 </td> <td> 1.20 1.20 1.20 </td> <td> 11,600 10,900 9,500 </td></tr><tr> <td> 남부헴퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.7 5.9 3.4 </td> <td> 4.3 3.6 2.0 </td> <td> 9.3 8.9 5.0 </td> <td> 2.8 2.8 2.8 </td> <td> 1.00 1.00 1.00 </td> <td> 10,300 9,000 8,300 </td></tr><tr> <td> 북부헴퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.9 6.9 3.9 </td> <td> 4.0 4.0 2.2 </td> <td> 10.0 10.0 5.8 </td> <td> 2.8 2.8 2.8 </td> <td> 1.00 1.00 1.00 </td> <td> 11,000 11,000 9,600 </td></tr><tr> <td> 남부SPF </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 5.3 3.1 </td> <td> 2.7 2.4 1.3 </td> <td> 7.2 6.9 3.9 </td> <td> 2.3 2.3 2.3 </td> <td> 0.90 0.90 0.90 </td> <td> 8,300 7,400 6,900 </td></tr><tr> <td> 북부SPF </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 6.0 3.4 </td> <td> 3.1 3.1 1.7 </td> <td> 7.9 7.9 4.4 </td> <td> 2.9 2.9 2.9 </td> <td> 0.90 0.90 0.90 </td> <td> 9,500 9,000 8,100 </td></tr><tr> <td> 남부 소나무 </td> <td> 1등급 2등급 3등급 </td> <td> 8.5 6.6 3.9 </td> <td> 4.6 3.7 2.2 </td> <td> 10.9 9.9 5.6 </td> <td> 3.8 3.8 3.8 </td> <td> 1.19 1.19 1.19 </td> <td> 11,600 10,900 9,500 </td></tr></tbody></table>
+<table><caption>표 3.1-4 침엽수 육안등급구조재의 기준허용응력(단위: MPa)</caption><tbody><tr> <td colspan="2" rowspan="2"> 수종 구분 </td> <td rowspan="2"> 등급 </td> <td colspan="6"> 기준허용응력 </td></tr><tr> <td>
+
+$`F_g`$
+
+</td> <td>
+
+$`F_t`$
+
+</td> <td>
+
+$`F_p`$
+
+</td> <td>
+
+$`F_{p\perp}`$
+
+</td> <td>
+
+$`F_{p\parallel}`$
+
+</td> <td>
+
+$`\mathbf{E}`$
+
+</td></tr><tr> <td rowspan="4"> 수종군 </td> <td> 낙엽송류 </td> <td> 1등급 2등급 3등급 </td> <td> 8.0 6.0 3.5 </td> <td> 5.5 4.0 2.5 </td> <td> 9.0 6.0 3.5 </td> <td> 3.5 3.5 3.5 </td> <td> 1.25 1.25 1.25 </td> <td> 12,200 10,800  9,300 </td></tr><tr> <td> 소나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 7.5 6.0 3.5 </td> <td> 5.0 3.5 2.0 </td> <td> 7.5 4.5 3.0 </td> <td> 3.0 3.0 3.0 </td> <td> 1.10 1.10 1.10 </td> <td> 10,300  9,000  8,300 </td></tr><tr> <td> 잣나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 5.0 3.0 </td> <td> 5.0 3.5 2.0 </td> <td> 7.0 4.5 3.0 </td> <td> 2.5 2.5 2.5 </td> <td> 0.95 0.95 0.95 </td> <td>  8,500  7,500  7,000 </td></tr><tr> <td> 삼나무류 </td> <td> 1등급 2등급 3등급 </td> <td> 5.0 4.0 2.5 </td> <td> 4.0 2.5 1.5 </td> <td> 6.0 4.0 2.5 </td> <td> 2.5 2.5 2.5 </td> <td> 0.90 0.90 0.90 </td> <td>  8,000  7,000  6,000 </td></tr><tr> <td rowspan="6"> 개별 수종 </td> <td> 더글라스퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.8 6.2 3.6 </td> <td> 4.6 3.9 2.2 </td> <td> 10.2 9.2 5.3 </td> <td> 4.3 4.3 4.3 </td> <td> 1.20 1.20 1.20 </td> <td> 11,600 10,900 9,500 </td></tr><tr> <td> 남부헴퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.7 5.9 3.4 </td> <td> 4.3 3.6 2.0 </td> <td> 9.3 8.9 5.0 </td> <td> 2.8 2.8 2.8 </td> <td> 1.00 1.00 1.00 </td> <td> 10,300 9,000 8,300 </td></tr><tr> <td> 북부헴퍼 </td> <td> 1등급 2등급 3등급 </td> <td> 6.9 6.9 3.9 </td> <td> 4.0 4.0 2.2 </td> <td> 10.0 10.0 5.8 </td> <td> 2.8 2.8 2.8 </td> <td> 1.00 1.00 1.00 </td> <td> 11,000 11,000 9,600 </td></tr><tr> <td> 남부SPF </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 5.3 3.1 </td> <td> 2.7 2.4 1.3 </td> <td> 7.2 6.9 3.9 </td> <td> 2.3 2.3 2.3 </td> <td> 0.90 0.90 0.90 </td> <td> 8,300 7,400 6,900 </td></tr><tr> <td> 북부SPF </td> <td> 1등급 2등급 3등급 </td> <td> 6.0 6.0 3.4 </td> <td> 3.1 3.1 1.7 </td> <td> 7.9 7.9 4.4 </td> <td> 2.9 2.9 2.9 </td> <td> 0.90 0.90 0.90 </td> <td> 9,500 9,000 8,100 </td></tr><tr> <td> 남부 소나무 </td> <td> 1등급 2등급 3등급 </td> <td> 8.5 6.6 3.9 </td> <td> 4.6 3.7 2.2 </td> <td> 10.9 9.9 5.6 </td> <td> 3.8 3.8 3.8 </td> <td> 1.19 1.19 1.19 </td> <td> 11,600 10,900 9,500 </td></tr></tbody></table>
 
 ##### 3.1.3.2 기계등급구조재의 기준허용응력
 
 (1) 침엽수 기계등급구조재의 기준허용응력은 표 3.1-5와 같다.
 
-<table><caption>표 3.1-5 침엽수 기계등급구조재의 기준허용(단위: MPa)</caption><tbody><tr> <td rowspan="2"> 등급 </td> <td colspan="6"> 기준허용응력 </td></tr><tr> <td> <code>F_g</code> </td> <td> <code>F_t</code> </td> <td> <code>F_p</code> </td> <td> <code>F_{p\perp}</code> </td> <td> <code>F_{p\parallel}</code> </td> <td> <code>\mathbf{E}</code> </td></tr><tr> <td> E6 </td> <td>  6.2 </td> <td>  2.4 </td> <td>  7.2 </td> <td> 2.0 </td> <td> 0.9 </td> <td>  6,000 </td></tr><tr> <td> E7 </td> <td>  7.2 </td> <td>  3.1 </td> <td>  8.5 </td> <td> 2.0 </td> <td> 0.9 </td> <td>  7,000 </td></tr><tr> <td> E8 </td> <td>  8.2 </td> <td>  4.1 </td> <td>  9.6 </td> <td> 2.5 </td> <td> 1.0 </td> <td>  8,000 </td></tr><tr> <td> E9 </td> <td>  9.0 </td> <td>  5.5 </td> <td> 10.1 </td> <td> 2.5 </td> <td> 1.0 </td> <td>  9,000 </td></tr><tr> <td> E10 </td> <td> 10.0 </td> <td>  6.0 </td> <td> 11.2 </td> <td> 3.0 </td> <td> 1.1 </td> <td> 10,000 </td></tr><tr> <td> E11 </td> <td> 11.3 </td> <td>  7.4 </td> <td> 11.7 </td> <td> 3.0 </td> <td> 1.1 </td> <td> 11,000 </td></tr><tr> <td> E12 </td> <td> 12.4 </td> <td>  8.2 </td> <td> 12.0 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 12,000 </td></tr><tr> <td> E13 </td> <td> 14.0 </td> <td> 10.7 </td> <td> 12.8 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 13,000 </td></tr><tr> <td> E14 </td> <td> 16.0 </td> <td> 13.0 </td> <td> 13.5 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 14,000 </td></tr></tbody></table>
+<table><caption>표 3.1-5 침엽수 기계등급구조재의 기준허용(단위: MPa)</caption><tbody><tr> <td rowspan="2"> 등급 </td> <td colspan="6"> 기준허용응력 </td></tr><tr> <td>
+
+$`F_g`$
+
+</td> <td>
+
+$`F_t`$
+
+</td> <td>
+
+$`F_p`$
+
+</td> <td>
+
+$`F_{p\perp}`$
+
+</td> <td>
+
+$`F_{p\parallel}`$
+
+</td> <td>
+
+$`\mathbf{E}`$
+
+</td></tr><tr> <td> E6 </td> <td>  6.2 </td> <td>  2.4 </td> <td>  7.2 </td> <td> 2.0 </td> <td> 0.9 </td> <td>  6,000 </td></tr><tr> <td> E7 </td> <td>  7.2 </td> <td>  3.1 </td> <td>  8.5 </td> <td> 2.0 </td> <td> 0.9 </td> <td>  7,000 </td></tr><tr> <td> E8 </td> <td>  8.2 </td> <td>  4.1 </td> <td>  9.6 </td> <td> 2.5 </td> <td> 1.0 </td> <td>  8,000 </td></tr><tr> <td> E9 </td> <td>  9.0 </td> <td>  5.5 </td> <td> 10.1 </td> <td> 2.5 </td> <td> 1.0 </td> <td>  9,000 </td></tr><tr> <td> E10 </td> <td> 10.0 </td> <td>  6.0 </td> <td> 11.2 </td> <td> 3.0 </td> <td> 1.1 </td> <td> 10,000 </td></tr><tr> <td> E11 </td> <td> 11.3 </td> <td>  7.4 </td> <td> 11.7 </td> <td> 3.0 </td> <td> 1.1 </td> <td> 11,000 </td></tr><tr> <td> E12 </td> <td> 12.4 </td> <td>  8.2 </td> <td> 12.0 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 12,000 </td></tr><tr> <td> E13 </td> <td> 14.0 </td> <td> 10.7 </td> <td> 12.8 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 13,000 </td></tr><tr> <td> E14 </td> <td> 16.0 </td> <td> 13.0 </td> <td> 13.5 </td> <td> 3.5 </td> <td> 1.2 </td> <td> 14,000 </td></tr></tbody></table>
 
 #### 3.1.4 기준허용응력의 보정
 
@@ -106,7 +154,215 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (1) 설계허용응력($`F_b'`$, $`F_t'`$, $`F_v'`$, $`F_{c\perp}'`$, $`F_c'`$, $`E'`$)은 기준허용응력($`F_b`$, $`F_t`$, $`F_v`$, $`F_{c\perp}`$, $`F_c`$, $`E`$)에 적용 가능한 모든 보정계수를 곱하여 결정한다. &lt;표 3.1-6&gt;은 구조재와 집성재에 적용할 보정계수를 나타낸다.
 
-<table><caption>표 3.1-6 설계허용응력의 보정계수</caption><tbody><tr> <td> 설계 허용 응력 </td> <td> 기준 허용 응력 </td> <td> 하중 기간 계수 </td> <td> 습윤 계수 </td> <td> 온도 계수 </td> <td> 보 안정 계수1) </td> <td> 치수  계수2) </td> <td> 부피  계수3) </td> <td> 평면 사용  계수4) </td> <td> 반복 부재  계수5) </td> <td> 곡률  계수6) </td> <td> 형상 계수 </td> <td> 기둥 안정 계수 </td> <td> 전단 응력 계수 </td> <td> 좌굴 강성  계수7) </td> <td> 지압 면적 계수 </td> <td> 인사 이징 계수 </td></tr><tr> <td> <code>F_g'</code>＝ </td> <td> <code>F_g</code> </td> <td> <code>c_{\Sigma}</code> </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> <code>a_g</code> </td> <td> <code>a_s</code> </td> <td> <code>a_v</code> </td> <td> <code>a_n</code> </td> <td> <code>c_r</code> </td> <td> <code>c_d</code> </td> <td> <code>c_s</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>F_t'</code>＝ </td> <td> <code>F_t</code> </td> <td> <code>c_{\Sigma}</code> </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> · </td> <td> <code>a_s</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>F_p'</code>＝ </td> <td> <code>F_c</code> </td> <td> <code>c_{\Sigma}</code> </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_g</code> </td> <td> · </td> <td> · </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>F_{o\perp}'</code>＝ </td> <td> <code>F_{o\perp}</code> </td> <td> · </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_b</code> </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>F_0'</code>＝ </td> <td> <code>F_0</code> </td> <td> <code>c_{\Sigma}</code> </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> · </td> <td> <code>a_s</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_c</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>E'</code>＝ </td> <td> <code>\bar{E}</code> </td> <td> · </td> <td> <code>c_y</code> </td> <td> <code>c_t</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> <code>c_2</code> </td> <td> · </td> <td> <code>c_f</code> </td></tr><tr> <td> <code>F_1'</code>＝ </td> <td> <code>F_1</code> </td> <td> <code>c_{\Sigma}</code> </td> <td> · </td> <td> <code>c_t</code> </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td></tr><tr> <td colspan="17"> 주 1) 휨하중을 받는 집성재에 대하여는 보안정계수 <code>c_s</code>과 부피계수 <code>c_v</code>를 함께 적용하지 아니하고, 두 보정계수 중에서 작은 값을 적용한다.    2) 치수계수 <code>c_g</code>는 휨하중을 받는 육안등급구조재와 원형단면 구조재에만 적용한다.    3) 부피계수 <code>c_v</code>는 휨하중을 받는 집성재에만 적용한다.    4) 평면사용계수 <code>c_{su}</code>는 휨하중을 받는 1종구조재(규격재) 및 집성재에만 적용한다.    5) 반복부재계수 <code>C_r</code>은 휨하중을 받는 1종구조재(규격재)에만 적용한다.    6) 곡률계수 <code>C_0</code>는 휨하중을 받는 집성재의 굽은 부분에만 적용한다.    7) 좌굴강성계수 <code>C_T</code>는 38×89mm 이하인 작은 치수의 구조재 트러스압축현재에만 적용한다. 이 규정은 트러스압축현재의 윗면에 두께 9mm 이상의 합판덮개를 못질하여 휨과 섬유방향 압축응력을 동시에 받는 경우에 한하여 적용한다. </td></tr></tbody></table>
+<table><caption>표 3.1-6 설계허용응력의 보정계수</caption><tbody><tr> <td> 설계 허용 응력 </td> <td> 기준 허용 응력 </td> <td> 하중 기간 계수 </td> <td> 습윤 계수 </td> <td> 온도 계수 </td> <td> 보 안정 계수1) </td> <td> 치수  계수2) </td> <td> 부피  계수3) </td> <td> 평면 사용  계수4) </td> <td> 반복 부재  계수5) </td> <td> 곡률  계수6) </td> <td> 형상 계수 </td> <td> 기둥 안정 계수 </td> <td> 전단 응력 계수 </td> <td> 좌굴 강성  계수7) </td> <td> 지압 면적 계수 </td> <td> 인사 이징 계수 </td></tr><tr> <td>
+
+$`F_g'`$＝
+
+</td> <td>
+
+$`F_g`$
+
+</td> <td>
+
+$`c_{\Sigma}`$
+
+</td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td>
+
+$`a_g`$
+
+</td> <td>
+
+$`a_s`$
+
+</td> <td>
+
+$`a_v`$
+
+</td> <td>
+
+$`a_n`$
+
+</td> <td>
+
+$`c_r`$
+
+</td> <td>
+
+$`c_d`$
+
+</td> <td>
+
+$`c_s`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`F_t'`$＝
+
+</td> <td>
+
+$`F_t`$
+
+</td> <td>
+
+$`c_{\Sigma}`$
+
+</td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td>
+
+$`a_s`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`F_p'`$＝
+
+</td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`c_{\Sigma}`$
+
+</td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_g`$
+
+</td> <td> · </td> <td> · </td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`F_{o\perp}'`$＝
+
+</td> <td>
+
+$`F_{o\perp}`$
+
+</td> <td> · </td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_b`$
+
+</td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`F_0'`$＝
+
+</td> <td>
+
+$`F_0`$
+
+</td> <td>
+
+$`c_{\Sigma}`$
+
+</td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td>
+
+$`a_s`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_c`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`E'`$＝
+
+</td> <td>
+
+$`\bar{E}`$
+
+</td> <td> · </td> <td>
+
+$`c_y`$
+
+</td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td>
+
+$`c_2`$
+
+</td> <td> · </td> <td>
+
+$`c_f`$
+
+</td></tr><tr> <td>
+
+$`F_1'`$＝
+
+</td> <td>
+
+$`F_1`$
+
+</td> <td>
+
+$`c_{\Sigma}`$
+
+</td> <td> · </td> <td>
+
+$`c_t`$
+
+</td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td> <td> · </td></tr><tr> <td colspan="17">
+
+주 1) 휨하중을 받는 집성재에 대하여는 보안정계수 $`c_s`$과 부피계수 $`c_v`$를 함께 적용하지 아니하고, 두 보정계수 중에서 작은 값을 적용한다&#46; 2) 치수계수 $`c_g`$는 휨하중을 받는 육안등급구조재와 원형단면 구조재에만 적용한다&#46; 3) 부피계수 $`c_v`$는 휨하중을 받는 집성재에만 적용한다&#46; 4) 평면사용계수 $`c_{su}`$는 휨하중을 받는 1종구조재(규격재) 및 집성재에만 적용한다&#46; 5) 반복부재계수 $`C_r`$은 휨하중을 받는 1종구조재(규격재)에만 적용한다&#46; 6) 곡률계수 $`C_0`$는 휨하중을 받는 집성재의 굽은 부분에만 적용한다&#46; 7) 좌굴강성계수 $`C_T`$는 38×89mm 이하인 작은 치수의 구조재 트러스압축현재에만 적용한다&#46; 이 규정은 트러스압축현재의 윗면에 두께 9mm 이상의 합판덮개를 못질하여 휨과 섬유방향 압축응력을 동시에 받는 경우에 한하여 적용한다&#46;
+
+</td></tr></tbody></table>
 
 ##### 3.1.4.2 하중기간계수 $`C_D`$
 
@@ -114,19 +370,79 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (2) 하중조합에 대한 하중기간계수 $`C_D`$는 해당조합에서 가장 짧은 하중기간의 하중기간계수로 한다. 위험하중조합은 적용 가능한 모든 하중조합을 평가하여 결정하며, 구조부재와 접합부는 위험하중조합에 근거하여 설계한다.
 
-<table><caption>표 3.1-7 하중기간계수, <code>C_D</code>1)</caption><tbody><tr> <td> 설계하중 </td> <td> 하중기간계수, <code>C_D</code> </td> <td> 하중기간 </td></tr><tr> <td> 고정하중 활하중 적설하중 시공하중 풍하중, 지진하중 충격하중 </td> <td> 0.9 1.0 1.15 1.25 1.6 2.0 </td> <td> 영구 10년 2개월 7일 10분 충격2) </td></tr><tr> <td colspan="3"> 주 1) 하중기간계수는 변형한계에 근거한 탄성계수 <code>E</code> 및 섬유직각방향기준 허용압축응력 <code>F_{0\perp}</code>에는 적용하지 아니한다. 가설구조물에서의 하중기간계수는 3개월 이내인 경우 1.20을 적용할 수 있다.    2)수용성방부제 또는 내화제로 가압처리된 구조부재에 대하여는 하중기간계수를 1.6 이하로 적용한다. 또한 접합부에는 충격에 대한 하중기간계수를 적용하지 아니한다. </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;7 하중기간계수, $`C_D`$1)
+
+</caption><tbody><tr> <td> 설계하중 </td> <td>
+
+하중기간계수, $`C_D`$
+
+</td> <td> 하중기간 </td></tr><tr> <td> 고정하중 활하중 적설하중 시공하중 풍하중, 지진하중 충격하중 </td> <td> 0.9 1.0 1.15 1.25 1.6 2.0 </td> <td> 영구 10년 2개월 7일 10분 충격2) </td></tr><tr> <td colspan="3">
+
+주 1) 하중기간계수는 변형한계에 근거한 탄성계수 $`E`$ 및 섬유직각방향기준 허용압축응력 $`F_{0\perp}`$에는 적용하지 아니한다&#46; 가설구조물에서의 하중기간계수는 3개월 이내인 경우 1&#46;20을 적용할 수 있다&#46; 2)수용성방부제 또는 내화제로 가압처리된 구조부재에 대하여는 하중기간계수를 1&#46;6 이하로 적용한다&#46; 또한 접합부에는 충격에 대한 하중기간계수를 적용하지 아니한다&#46;
+
+</td></tr></tbody></table>
 
 ##### 3.1.4.3 습윤계수 $`C_M`$
 
 (1) 구조부재의 기준허용응력은 건조사용조건에 근거한 값이다. 구조부재의 사용함수율이 건조사용조건보다 높은 경우 기준허용응력에 표 3.1-8에 명시된 습윤계수 $`C_M`$을 적용하여 보정한다.
 
-<table><caption>표 3.1-8 습윤계수, <code>C_N</code></caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 두께 </td> <td colspan="6"> 습윤계수, <code>C_N</code> </td></tr><tr> <td> <code>F_b</code> </td> <td> <code>F_t</code> </td> <td> <code>F_p</code> </td> <td> <code>F_{n\perp}</code> </td> <td> <code>F_{r}</code> </td> <td> <code>E</code> </td></tr><tr> <td rowspan="2"> 육안등급 구조재 </td> <td> 89mm 이하 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.97 </td> <td> 0.67 </td> <td> 0.8 </td> <td> 0.9 </td></tr><tr> <td> 114mm 이상 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 0.67 </td> <td> 0.91 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 기계등급구조재 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.8 </td> <td> － </td> <td> － </td> <td> 0.9 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;8 습윤계수, $`C_N`$
+
+</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 두께 </td> <td colspan="6">
+
+습윤계수, $`C_N`$
+
+</td></tr><tr> <td>
+
+$`F_b`$
+
+</td> <td>
+
+$`F_t`$
+
+</td> <td>
+
+$`F_p`$
+
+</td> <td>
+
+$`F_{n\perp}`$
+
+</td> <td>
+
+$`F_{r}`$
+
+</td> <td>
+
+$`E`$
+
+</td></tr><tr> <td rowspan="2"> 육안등급 구조재 </td> <td> 89mm 이하 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.97 </td> <td> 0.67 </td> <td> 0.8 </td> <td> 0.9 </td></tr><tr> <td> 114mm 이상 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 0.67 </td> <td> 0.91 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 기계등급구조재 </td> <td> 0.85 </td> <td> 1.0 </td> <td> 0.8 </td> <td> － </td> <td> － </td> <td> 0.9 </td></tr></tbody></table>
 
 ##### 3.1.4.4 온도계수 $`C_t`$
 
 (1) 허용응력은 일상적인 온도범위에서 주로 사용되며 65℃ 이하의 고온에 가끔 노출되는 구조부재에 적용한다. 65℃ 이하의 고온에 장시간 노출되는 구조부재에 대하여는 기준허용응력에 표 3.1-9의 온도계수 $`C_{t_i}`$를 적용하여 보정한다.
 
-<table><caption>표 3.1-9 온도계수, <code>C_{t}</code></caption><tbody><tr> <td rowspan="2"> 기준허용응력 </td> <td rowspan="2"> 사용함수율 조건 </td> <td colspan="3"> <code>c_{\mathbf{t}}</code> </td></tr><tr> <td> T≤35℃ </td> <td> 35℃＜T≤50℃ </td> <td> 50℃＜T≤65℃ </td></tr><tr> <td> <code>F_{t}, E</code> </td> <td> 습윤 또는 건조 </td> <td> 1.0 </td> <td> 0.9 </td> <td> 0.9 </td></tr><tr> <td rowspan="2"> <code>F_{b}, F_{p}</code> <code>F_{p}, F_{p\perp}</code> </td> <td> 건조 </td> <td> 1.0 </td> <td> 0.8 </td> <td> 0.7 </td></tr><tr> <td> 습윤 </td> <td> 1.0 </td> <td> 0.7 </td> <td> 0.5 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;9 온도계수, $`C_{t}`$
+
+</caption><tbody><tr> <td rowspan="2"> 기준허용응력 </td> <td rowspan="2"> 사용함수율 조건 </td> <td colspan="3">
+
+$`c_{\mathbf{t}}`$
+
+</td></tr><tr> <td> T≤35℃ </td> <td> 35℃＜T≤50℃ </td> <td> 50℃＜T≤65℃ </td></tr><tr> <td>
+
+$`F_{t}, E`$
+
+</td> <td> 습윤 또는 건조 </td> <td> 1.0 </td> <td> 0.9 </td> <td> 0.9 </td></tr><tr> <td rowspan="2">
+
+$`F_{b}, F_{p}`$ $`F_{p}, F_{p\perp}`$
+
+</td> <td> 건조 </td> <td> 1.0 </td> <td> 0.8 </td> <td> 0.7 </td></tr><tr> <td> 습윤 </td> <td> 1.0 </td> <td> 0.7 </td> <td> 0.5 </td></tr></tbody></table>
 
 ##### 3.1.4.5 보안정계수 $`C_L`$
 
@@ -136,7 +452,15 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (1) 원형단면 또는 대각면에 하중을 받는 정사각형단면(마름모꼴단면)의 휨부재에 대하여는 기준허용휨응력 $`\mathbb{F}_b`$에 표 3.1-10에 규정한 형상계수 $`C_f`$를 적용하여 보정한다. 테이퍼원형 단면부재의 경우 가변단면의 보로 취급한다.
 
-<table><caption>표 3.1-10 형상계수, <code>C_{p}</code></caption><tbody><tr> <td> 단면의 형상 </td> <td> 형상계수 <code>C_{r}</code> </td></tr><tr> <td> 원형단면 </td> <td> 1.18 </td></tr><tr> <td> 마름모꼴 단면 </td> <td> 1.414 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;10 형상계수, $`C_{p}`$
+
+</caption><tbody><tr> <td> 단면의 형상 </td> <td>
+
+형상계수 $`C_{r}`$
+
+</td></tr><tr> <td> 원형단면 </td> <td> 1.18 </td></tr><tr> <td> 마름모꼴 단면 </td> <td> 1.414 </td></tr></tbody></table>
 
 ##### 3.1.4.7 기둥안정계수 $`C_p`$
 
@@ -146,7 +470,23 @@ captured_blocks_sha256: "3bef3fd06fb924aee2a2ae2374cf472be8d56ccf3ba08b8bab87755
 
 (1) 전단응력계수는 1종구조재 및 2종구조재에 적용한다. 기준 전단허용응력은 구조용재에 할렬, 분할 및 윤할 등의 갈라짐이 발생하는 것을 고려하여 주어진 값이므로 구조용재에 발생한 이들 갈라짐의 길이가 알려져 있고 그 값이 사용중에 증가되지 않을 것으로 예상되는 경우 표 3.1-11의 전단응력계수를 곱할 수 있다. 표 3.1-11에서 중간길이의 갈라짐에 대하여는 직선보간법에 따라 전단응력계수를 산정할 수 있다.
 
-<table><caption>표 3.1-11 전단응력계수, <code>C_{n}</code></caption><tbody><tr> <td> 공칭두께가 50mm인 구조용재의 넓은 재면에서 갈라짐의 길이 </td> <td> <code>C_{f}</code> </td> <td> 공칭두께가 75mm 이상인 구조용재의 넓은 재면에서 갈라짐의 길이 </td> <td> <code>C_{f}</code> </td> <td> 공칭두께가 50mm 이상인 구조용재에서 윤할1)의 길이 </td> <td> <code>C_{f}</code> </td></tr><tr> <td> 분할 없음 </td> <td> 2.00 </td> <td> 분할 없음 </td> <td> 2.00 </td> <td> 분할 없음 </td> <td> 2.00 </td></tr><tr> <td> 0.5×너비 </td> <td> 1.67 </td> <td> 0.5×두께 </td> <td> 1.67 </td> <td> 1/6×너비 </td> <td> 1.67 </td></tr><tr> <td> 0.75×너비 </td> <td> 1.50 </td> <td> 0.75×두께 </td> <td> 1.50 </td> <td> 1/4×너비 </td> <td> 1.50 </td></tr><tr> <td> 1.0×너비 </td> <td> 1.33 </td> <td> 1.0×두께 </td> <td> 1.33 </td> <td> 1/3×너비 </td> <td> 1.33 </td></tr><tr> <td> 1.5×너비 이상 </td> <td> 1.00 </td> <td> 1.5×두께 이상 </td> <td> 1.00 </td> <td> 1/2×너비 이상 </td> <td> 1.00 </td></tr><tr> <td colspan="6"> 주 1) 윤할은 마구리에서 윤할의 양끝을 지나는 평행한 직선을 하중이 작용하는 면에 수직하게 그어서 이 두 직선 사이의 거리로 측정한다. </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;11 전단응력계수, $`C_{n}`$
+
+</caption><tbody><tr> <td> 공칭두께가 50mm인 구조용재의 넓은 재면에서 갈라짐의 길이 </td> <td>
+
+$`C_{f}`$
+
+</td> <td> 공칭두께가 75mm 이상인 구조용재의 넓은 재면에서 갈라짐의 길이 </td> <td>
+
+$`C_{f}`$
+
+</td> <td> 공칭두께가 50mm 이상인 구조용재에서 윤할1)의 길이 </td> <td>
+
+$`C_{f}`$
+
+</td></tr><tr> <td> 분할 없음 </td> <td> 2.00 </td> <td> 분할 없음 </td> <td> 2.00 </td> <td> 분할 없음 </td> <td> 2.00 </td></tr><tr> <td> 0.5×너비 </td> <td> 1.67 </td> <td> 0.5×두께 </td> <td> 1.67 </td> <td> 1/6×너비 </td> <td> 1.67 </td></tr><tr> <td> 0.75×너비 </td> <td> 1.50 </td> <td> 0.75×두께 </td> <td> 1.50 </td> <td> 1/4×너비 </td> <td> 1.50 </td></tr><tr> <td> 1.0×너비 </td> <td> 1.33 </td> <td> 1.0×두께 </td> <td> 1.33 </td> <td> 1/3×너비 </td> <td> 1.33 </td></tr><tr> <td> 1.5×너비 이상 </td> <td> 1.00 </td> <td> 1.5×두께 이상 </td> <td> 1.00 </td> <td> 1/2×너비 이상 </td> <td> 1.00 </td></tr><tr> <td colspan="6"> 주 1) 윤할은 마구리에서 윤할의 양끝을 지나는 평행한 직선을 하중이 작용하는 면에 수직하게 그어서 이 두 직선 사이의 거리로 측정한다. </td></tr></tbody></table>
 
 ##### 3.1.4.9 좌굴강성계수 $`C_T`$
 
@@ -192,13 +532,37 @@ $$
 
 (2) 금속판 및 와셔 등 작은 면적의 지압길이에 대하여는 식(3.1-3)에 따라 산정된 표 3.1-12에 규정한 지압면적계수 $`C_a`$값을 적용하여 보정한다. 와셔 등의 둥근지압면적의 경우, 지압길이 $`i_b`$는 와셔 등의 지름으로 한다.
 
-<table><caption>표 3.1-12 지압면적계수, <code>C_{b}</code></caption><tbody><tr> <td> <code>i_6</code>(mm) </td> <td> 20 </td> <td> 30 </td> <td> 40 </td> <td> 50 </td> <td> 75 </td> <td> 100 </td> <td> 150 이상 </td></tr><tr> <td> <code>c_b</code> </td> <td> 1.50 </td> <td> 1.33 </td> <td> 1.25 </td> <td> 1.20 </td> <td> 1.13 </td> <td> 1.10 </td> <td> 1.00 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;12 지압면적계수, $`C_{b}`$
+
+</caption><tbody><tr> <td>
+
+$`i_6`$(mm)
+
+</td> <td> 20 </td> <td> 30 </td> <td> 40 </td> <td> 50 </td> <td> 75 </td> <td> 100 </td> <td> 150 이상 </td></tr><tr> <td>
+
+$`c_b`$
+
+</td> <td> 1.50 </td> <td> 1.33 </td> <td> 1.25 </td> <td> 1.20 </td> <td> 1.13 </td> <td> 1.10 </td> <td> 1.00 </td></tr></tbody></table>
 
 ##### 3.1.4.11 인사이징계수 $`C_i`$
 
 (1) 구조재에 인사이징처리한 경우, 기준허용응력에 표 3.1-13의 인사이징계수를 적용하여 보정한다.
 
-<table><caption>표 3.1-13 인사이징계수, <code>C_i</code></caption><tbody><tr> <td> 기준허용응력 </td> <td> <code>C_r</code> </td></tr><tr> <td> <code>E</code> <code>F_b, F_t, F_o</code> <code>F_o, F_{o\perp}</code> </td> <td> 0.95 0.85 1.00 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;13 인사이징계수, $`C_i`$
+
+</caption><tbody><tr> <td> 기준허용응력 </td> <td>
+
+$`C_r`$
+
+</td></tr><tr> <td>
+
+$`E`$ $`F_b, F_t, F_o`$ $`F_o, F_{o\perp}`$
+
+</td> <td> 0.95 0.85 1.00 </td></tr></tbody></table>
 
 ##### 3.1.4.12 치수계수 $`C_F`$
 
@@ -208,13 +572,41 @@ $$
 
 (3) 지름 336mm 이상의 원형단면보 또는 대각선방향으로 하중을 받는 한 면의 치수가 235mm 이상의 정사각형보에 대한 치수계수는 정상적인 하중을 받는 동일한 단면적의 정사각형보에 근거하여 (2)에 따라 보정한다.
 
-<table><caption>표 3.1-14 치수계수, <code>C_{\bar{y}}</code></caption><tbody><tr> <td colspan="3"> 1종 구조재(1, 2, 3등급) </td> <td colspan="4"> 2종 구조재의 넓은재면에 수직한 하중을 받는 경우 </td></tr><tr> <td> 너비 (mm) </td> <td> 두께 38~ 89mm인 구조재의 <code>F_b, F_t</code> </td> <td> 두께 38~ 89mm인 구조재의 <code>F_p</code> </td> <td> 등급 </td> <td> <code>F_g</code> </td> <td> <code>\mathbf{E}</code> </td> <td> <code>F_g</code>와 <code>E</code>를 제외한 기타 허용응력 </td></tr><tr> <td> 38~89 </td> <td> 1.5 </td> <td> 1.15 </td> <td rowspan="4"> 1등급 </td> <td rowspan="4"> 0.74 </td> <td rowspan="4"> 0.90 </td> <td rowspan="4"> 1.00 </td></tr><tr> <td> 114 </td> <td> 1.4 </td> <td> 1.1 </td></tr><tr> <td> 140 </td> <td> 1.3 </td> <td> 1.1 </td></tr><tr> <td rowspan="2"> 184 </td> <td rowspan="2"> 1.2 </td> <td rowspan="2"> 1.05 </td></tr><tr> <td rowspan="4"> 2등급 </td> <td rowspan="4"> 1.00 </td> <td rowspan="4"> 1.00 </td> <td rowspan="4"> 1.00 </td></tr><tr> <td> 235 </td> <td> 1.1 </td> <td> 1.0 </td></tr><tr> <td> 286 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 336 이상 </td> <td> 0.9 </td> <td> 0.9 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;14 치수계수, $`C_{\bar{y}}`$
+
+</caption><tbody><tr> <td colspan="3"> 1종 구조재(1, 2, 3등급) </td> <td colspan="4"> 2종 구조재의 넓은재면에 수직한 하중을 받는 경우 </td></tr><tr> <td> 너비 (mm) </td> <td>
+
+두께 38&#126; 89mm인 구조재의 $`F_b, F_t`$
+
+</td> <td>
+
+두께 38&#126; 89mm인 구조재의 $`F_p`$
+
+</td> <td> 등급 </td> <td>
+
+$`F_g`$
+
+</td> <td>
+
+$`\mathbf{E}`$
+
+</td> <td>
+
+$`F_g`$와 $`E`$를 제외한 기타 허용응력
+
+</td></tr><tr> <td> 38~89 </td> <td> 1.5 </td> <td> 1.15 </td> <td rowspan="4"> 1등급 </td> <td rowspan="4"> 0.74 </td> <td rowspan="4"> 0.90 </td> <td rowspan="4"> 1.00 </td></tr><tr> <td> 114 </td> <td> 1.4 </td> <td> 1.1 </td></tr><tr> <td> 140 </td> <td> 1.3 </td> <td> 1.1 </td></tr><tr> <td rowspan="2"> 184 </td> <td rowspan="2"> 1.2 </td> <td rowspan="2"> 1.05 </td></tr><tr> <td rowspan="4"> 2등급 </td> <td rowspan="4"> 1.00 </td> <td rowspan="4"> 1.00 </td> <td rowspan="4"> 1.00 </td></tr><tr> <td> 235 </td> <td> 1.1 </td> <td> 1.0 </td></tr><tr> <td> 286 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 336 이상 </td> <td> 0.9 </td> <td> 0.9 </td></tr></tbody></table>
 
 ##### 3.1.4.13 평면사용계수 $`C_{fu}`$
 
 (1) 두께 38~89mm의 구조재가 넓은재면에 하중을 받는 경우 기준허용휨응력 $`F_b`$에 표 3.1-15에 규정된 평면사용계수 $`C_{iu}`$를 적용하여 조정한다.
 
-<table><caption>표 3.1-15 평면사용계수, <code>C_{fu}</code></caption><tbody><tr> <td colspan="2"> 너비 </td> <td> 38mm </td> <td> 89mm </td> <td> 114mm </td> <td> 140mm </td> <td> 184mm </td> <td> 235mm 이상 </td></tr><tr> <td rowspan="2"> 두께 </td> <td> 38mm </td> <td> 1.0 </td> <td> 1.1 </td> <td> 1.1 </td> <td> 1.15 </td> <td> 1.15 </td> <td> 1.2 </td></tr><tr> <td> 89mm </td> <td> － </td> <td> 1.0 </td> <td> 1.05 </td> <td> 1.05 </td> <td> 1.05 </td> <td> 1.1 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;1&#45;15 평면사용계수, $`C_{fu}`$
+
+</caption><tbody><tr> <td colspan="2"> 너비 </td> <td> 38mm </td> <td> 89mm </td> <td> 114mm </td> <td> 140mm </td> <td> 184mm </td> <td> 235mm 이상 </td></tr><tr> <td rowspan="2"> 두께 </td> <td> 38mm </td> <td> 1.0 </td> <td> 1.1 </td> <td> 1.1 </td> <td> 1.15 </td> <td> 1.15 </td> <td> 1.2 </td></tr><tr> <td> 89mm </td> <td> － </td> <td> 1.0 </td> <td> 1.05 </td> <td> 1.05 </td> <td> 1.05 </td> <td> 1.1 </td></tr></tbody></table>
 
 ##### 3.1.4.14 반복부재계수 $`C_r`$
 
@@ -232,13 +624,137 @@ $$
 
 (1) 같은 등급 구성 집성재와 대칭 또는 비대칭 다른 등급 구성 집성재의 등급별기준허용응력은 표 3.2-1, 표 3.2-2, 표 3.2-3 및 표 3.2-4와 같다. 각 등급별 집성재 층재의 구성방법은 KS F 3021에 따른다.
 
-<table><caption>표 3.2-1 같은 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="3"> 적층수 </td> <td rowspan="3"> 등급 </td> <td colspan="7"> 기준허용응력 </td></tr><tr> <td colspan="2"> <code>X-X</code>축에 대한 휨 </td> <td colspan="2"> <code>Y-Y</code>축에 대한 휨 </td> <td colspan="3"> 축하중 </td></tr><tr> <td> <code>F_{m-r}</code>1) </td> <td> <code>E_{r-r}</code>2) </td> <td> <code>F_{t_{m-r}}</code>3) </td> <td> <code>E_{r-r}</code>4) </td> <td> <code>F_t</code>5) </td> <td> <code>F_p</code>6) </td> <td> <code>\mathbf{E}</code>7) </td></tr><tr> <td rowspan="9"> 4매 이상 </td> <td> 17S-54B </td> <td> 18 </td> <td> 14,000 </td> <td> 13 </td> <td> 13,000 </td> <td> 13 </td> <td> 15 </td> <td> 13,000 </td></tr><tr> <td> 15S-46B </td> <td> 15 </td> <td> 12,000 </td> <td> 10 </td> <td> 11,000 </td> <td> 11 </td> <td> 13 </td> <td> 11,000 </td></tr><tr> <td> 13S-40B </td> <td> 13 </td> <td> 11,000 </td> <td> 9 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 11 </td> <td> 10,000 </td></tr><tr> <td> 12S-37B </td> <td> 12 </td> <td> 10,000 </td> <td> 8 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 10 </td> <td> 9,000 </td></tr><tr> <td> 10S-34B </td> <td> 11 </td> <td> 9,000 </td> <td> 7.5 </td> <td> 8,000 </td> <td> 8 </td> <td> 9.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-31B </td> <td> 10.5 </td> <td> 8,000 </td> <td> 7 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8.5 </td> <td> 7,000 </td></tr><tr> <td> 8S-30B </td> <td> 10 </td> <td> 7,000 </td> <td> 6.5 </td> <td> 6,000 </td> <td> 7 </td> <td> 8 </td> <td> 6,000 </td></tr><tr> <td> 7S-27B </td> <td> 9 </td> <td> 6,000 </td> <td> 6 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 7.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-25B </td> <td> 8.5 </td> <td> 5,000 </td> <td> 5.5 </td> <td> 4,000 </td> <td> 6 </td> <td> 7 </td> <td> 4,000 </td></tr><tr> <td rowspan="9"> 3매 </td> <td> 17S-49B </td> <td> 16 </td> <td> 14,000 </td> <td> 11 </td> <td> 13,000 </td> <td> 13 </td> <td> 14 </td> <td> 13,000 </td></tr><tr> <td> 15S-43B </td> <td> 14 </td> <td> 12,000 </td> <td> 10 </td> <td> 11,000 </td> <td> 11 </td> <td> 12 </td> <td> 11,000 </td></tr><tr> <td> 13S-37B </td> <td> 12 </td> <td> 11,000 </td> <td> 8 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-33B </td> <td> 11 </td> <td> 10,000 </td> <td> 7.5 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 9 </td> <td> 9,000 </td></tr><tr> <td> 10S-30B </td> <td> 10 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 8 </td> <td> 8.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-28B </td> <td> 9.5 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8 </td> <td> 7,000 </td></tr><tr> <td> 8S-27B </td> <td> 9 </td> <td> 7,000 </td> <td> 6 </td> <td> 6,000 </td> <td> 7 </td> <td> 7.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-25B </td> <td> 8.5 </td> <td> 6,000 </td> <td> 5.5 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 6.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-24B </td> <td> 8 </td> <td> 5,000 </td> <td> 5 </td> <td> 4,000 </td> <td> 6 </td> <td> 6 </td> <td> 4,000 </td></tr><tr> <td rowspan="9"> 2매 </td> <td> 17S-45B </td> <td> 15 </td> <td> 14,000 </td> <td> 11 </td> <td> 13,000 </td> <td> 13 </td> <td> 14 </td> <td> 13,000 </td></tr><tr> <td> 15S-39B </td> <td> 13 </td> <td> 12,000 </td> <td> 9 </td> <td> 11,000 </td> <td> 11 </td> <td> 12 </td> <td> 11,000 </td></tr><tr> <td> 13S-34B </td> <td> 11 </td> <td> 11,000 </td> <td> 7.5 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-30B </td> <td> 10 </td> <td> 10,000 </td> <td> 6.5 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 9 </td> <td> 9,000 </td></tr><tr> <td> 10S-28B </td> <td> 9.5 </td> <td> 9,000 </td> <td> 6 </td> <td> 8,000 </td> <td> 8 </td> <td> 8.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-27B </td> <td> 9 </td> <td> 8,000 </td> <td> 5.5 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8 </td> <td> 7,000 </td></tr><tr> <td> 8S-25B </td> <td> 8.5 </td> <td> 7,000 </td> <td> 5 </td> <td> 6,000 </td> <td> 7 </td> <td> 7.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-24B </td> <td> 8 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 6.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-22B </td> <td> 7.5 </td> <td> 5,000 </td> <td> 4 </td> <td> 4,000 </td> <td> 6 </td> <td> 6 </td> <td> 4,000 </td></tr><tr> <td colspan="9"> 주 1) <code>\bar{x}-\bar{x}</code>축에 대한 기준허용휨응력(<code>\bar{x}-\bar{x}</code>축은 하중 또는 처짐의 방향이 적층면과 직교하게 작용하는 경우)    2) <code>\bar{x}-\bar{x}</code>축에 대한 기준 휨탄성계수(<code>MOE</code>)    3) <code>\bar{y}-\bar{y}</code>축에 대한 기준허용휨응력(<code>\bar{y}-\bar{y}</code>축은 하중 또는 처짐의 방향이 적층면과 평행하게 작용하는 경우)    4) <code>\bar{y}-\bar{y}</code>축에 대한 기준 휨탄성계수(<code>MOE</code>)    5) 기준섬유방향 인장허용응력    6) 기준섬유방향 압축허용응력    7) 기준탄성계수 </td></tr></tbody></table>
+<table><caption>표 3.2-1 같은 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="3"> 적층수 </td> <td rowspan="3"> 등급 </td> <td colspan="7"> 기준허용응력 </td></tr><tr> <td colspan="2">
 
-<table><caption>표 3.2-2 대칭 다른 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="3"> 등급 </td> <td colspan="7"> 기준허용응력 </td></tr><tr> <td colspan="2"> <code>X-X</code>축에 대한 휨 </td> <td colspan="2"> <code>Y-Y</code>축에 대한 휨 </td> <td colspan="3"> 축하중 </td></tr><tr> <td> <code>F_{m-r}</code>1) </td> <td> <code>E_{r-r}</code>2) </td> <td> <code>F_{t_{m-r}}</code>3) </td> <td> <code>E_{r-r}</code>4) </td> <td> <code>F_t</code>5) </td> <td> <code>F_p</code>6) </td> <td> <code>\mathbf{E}</code>7) </td></tr><tr> <td> 15S-43B </td> <td> 14 </td> <td> 12,000 </td> <td> 9 </td> <td> 11,000 </td> <td> 9 </td> <td> 11 </td> <td> 11,000 </td></tr><tr> <td> 13S-37B </td> <td> 12 </td> <td> 11,000 </td> <td> 8 </td> <td> 10,000 </td> <td> 8 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-33B </td> <td> 11 </td> <td> 10,000 </td> <td> 7.5 </td> <td> 9,000 </td> <td> 7 </td> <td> 8 </td> <td> 9,000 </td></tr><tr> <td> 10S-30B </td> <td> 10 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-27B </td> <td> 9 </td> <td> 8,000 </td> <td> 6 </td> <td> 7,000 </td> <td> 6 </td> <td> 7 </td> <td> 7,000 </td></tr><tr> <td> 8S-25B </td> <td> 8 </td> <td> 7,000 </td> <td> 5 </td> <td> 6,000 </td> <td> 5.5 </td> <td> 6.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-24B </td> <td> 7 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,500 </td> <td> 5 </td> <td> 6 </td> <td> 5,500 </td></tr><tr> <td> 6S-22B </td> <td> 6 </td> <td> 5,000 </td> <td> 4 </td> <td> 5,000 </td> <td> 4.5 </td> <td> 5.5 </td> <td> 5,000 </td></tr><tr> <td colspan="8"> 주 1), 2), 3), 4), 5), 6), 7) 표 3.2-1의 주와 같음 </td></tr></tbody></table>
+$`X-X`$축에 대한 휨
 
-<table><caption>표 3.2-3 비대칭 다른 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="4"> 등급 </td> <td colspan="8"> 기준허용응력 </td></tr><tr> <td colspan="3"> <code>X-X</code>축에 대한 휨 </td> <td colspan="2"> <code>Y-Y</code>축에 대한 휨 </td> <td colspan="3"> 축하중 </td></tr><tr> <td colspan="2"> <code>F_{m-r}</code>1) </td> <td rowspan="2"> <code>E_{r-r}</code>2) </td> <td rowspan="2"> <code>F_{t_{m-r}}</code>3) </td> <td rowspan="2"> <code>E_{r-r}</code>4) </td> <td rowspan="2"> <code>F_t</code>5) </td> <td rowspan="2"> <code>F_p</code>6) </td> <td rowspan="2"> <code>\mathbf{E}</code>7) </td></tr><tr> <td> Ⅰ형8) </td> <td> Ⅱ형9) </td></tr><tr> <td> 14S-42B </td> <td> 14 </td> <td> 9 </td> <td> 11,000 </td> <td> 9 </td> <td> 10,000 </td> <td> 9 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-36B </td> <td> 12 </td> <td> 8.5 </td> <td> 10,000 </td> <td> 8 </td> <td> 9,000 </td> <td> 8 </td> <td> 9.5 </td> <td> 9,000 </td></tr><tr> <td> 11S-31B </td> <td> 10 </td> <td> 8 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 7 </td> <td> 8 </td> <td> 8,000 </td></tr><tr> <td> 10S-28B </td> <td> 9.5 </td> <td> 7.5 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7,000 </td> <td> 6 </td> <td> 7.5 </td> <td> 7,000 </td></tr><tr> <td> 9S-25B </td> <td> 8.5 </td> <td> 7 </td> <td> 7,000 </td> <td> 5.5 </td> <td> 6,500 </td> <td> 6 </td> <td> 7 </td> <td> 6,500 </td></tr><tr> <td> 8S-24B </td> <td> 8 </td> <td> 6.5 </td> <td> 6,500 </td> <td> 5 </td> <td> 6,000 </td> <td> 5 </td> <td> 6 </td> <td> 6,000 </td></tr><tr> <td> 7S-22B </td> <td> 7.5 </td> <td> 6 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,500 </td> <td> 4.5 </td> <td> 5.5 </td> <td> 5,500 </td></tr><tr> <td> 6S-21B </td> <td> 7 </td> <td> 5.5 </td> <td> 5,000 </td> <td> 4 </td> <td> 5,000 </td> <td> 4.5 </td> <td> 5 </td> <td> 5,000 </td></tr><tr> <td colspan="9"> 주 1), 2), 3), 4), 5), 6), 7)  표 3.2-1의 주와 같음    8) <code>\bar{x}-\bar{x}</code>축에 대한 휨에서 인장쪽 최외층재에 인장응력이 작용하는 경우    9) <code>\bar{x}-\bar{x}</code>축에 대한 췸에서 압축쪽 최외층재에 인장응력이 작용하는 경우 </td></tr></tbody></table>
+</td> <td colspan="2">
 
-<table><caption>표 3.2-4 구조용 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td> 수종군1) </td> <td> <code>F_{p\parallel}</code> </td> <td> <code>F_{p\perp}</code> </td></tr><tr> <td> A B C D </td> <td> 2.0 1.6 1.4 1.2 </td> <td> 3.5 3.0 2.5 2.0 </td></tr><tr> <td colspan="3"> 주 1) 표 3.2-5의 수종구분을 나타내며 여러 가지 수종들이 혼합된 집성재의 경우에는 사용된 수종들 중에서 가장 약한 수종이 포함되는 수종군에 대한 값을 적용함 </td></tr></tbody></table>
+$`Y-Y`$축에 대한 휨
+
+</td> <td colspan="3"> 축하중 </td></tr><tr> <td>
+
+$`F_{m-r}`$1)
+
+</td> <td>
+
+$`E_{r-r}`$2)
+
+</td> <td>
+
+$`F_{t_{m-r}}`$3)
+
+</td> <td>
+
+$`E_{r-r}`$4)
+
+</td> <td>
+
+$`F_t`$5)
+
+</td> <td>
+
+$`F_p`$6)
+
+</td> <td>
+
+$`\mathbf{E}`$7)
+
+</td></tr><tr> <td rowspan="9"> 4매 이상 </td> <td> 17S-54B </td> <td> 18 </td> <td> 14,000 </td> <td> 13 </td> <td> 13,000 </td> <td> 13 </td> <td> 15 </td> <td> 13,000 </td></tr><tr> <td> 15S-46B </td> <td> 15 </td> <td> 12,000 </td> <td> 10 </td> <td> 11,000 </td> <td> 11 </td> <td> 13 </td> <td> 11,000 </td></tr><tr> <td> 13S-40B </td> <td> 13 </td> <td> 11,000 </td> <td> 9 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 11 </td> <td> 10,000 </td></tr><tr> <td> 12S-37B </td> <td> 12 </td> <td> 10,000 </td> <td> 8 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 10 </td> <td> 9,000 </td></tr><tr> <td> 10S-34B </td> <td> 11 </td> <td> 9,000 </td> <td> 7.5 </td> <td> 8,000 </td> <td> 8 </td> <td> 9.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-31B </td> <td> 10.5 </td> <td> 8,000 </td> <td> 7 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8.5 </td> <td> 7,000 </td></tr><tr> <td> 8S-30B </td> <td> 10 </td> <td> 7,000 </td> <td> 6.5 </td> <td> 6,000 </td> <td> 7 </td> <td> 8 </td> <td> 6,000 </td></tr><tr> <td> 7S-27B </td> <td> 9 </td> <td> 6,000 </td> <td> 6 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 7.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-25B </td> <td> 8.5 </td> <td> 5,000 </td> <td> 5.5 </td> <td> 4,000 </td> <td> 6 </td> <td> 7 </td> <td> 4,000 </td></tr><tr> <td rowspan="9"> 3매 </td> <td> 17S-49B </td> <td> 16 </td> <td> 14,000 </td> <td> 11 </td> <td> 13,000 </td> <td> 13 </td> <td> 14 </td> <td> 13,000 </td></tr><tr> <td> 15S-43B </td> <td> 14 </td> <td> 12,000 </td> <td> 10 </td> <td> 11,000 </td> <td> 11 </td> <td> 12 </td> <td> 11,000 </td></tr><tr> <td> 13S-37B </td> <td> 12 </td> <td> 11,000 </td> <td> 8 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-33B </td> <td> 11 </td> <td> 10,000 </td> <td> 7.5 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 9 </td> <td> 9,000 </td></tr><tr> <td> 10S-30B </td> <td> 10 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 8 </td> <td> 8.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-28B </td> <td> 9.5 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8 </td> <td> 7,000 </td></tr><tr> <td> 8S-27B </td> <td> 9 </td> <td> 7,000 </td> <td> 6 </td> <td> 6,000 </td> <td> 7 </td> <td> 7.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-25B </td> <td> 8.5 </td> <td> 6,000 </td> <td> 5.5 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 6.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-24B </td> <td> 8 </td> <td> 5,000 </td> <td> 5 </td> <td> 4,000 </td> <td> 6 </td> <td> 6 </td> <td> 4,000 </td></tr><tr> <td rowspan="9"> 2매 </td> <td> 17S-45B </td> <td> 15 </td> <td> 14,000 </td> <td> 11 </td> <td> 13,000 </td> <td> 13 </td> <td> 14 </td> <td> 13,000 </td></tr><tr> <td> 15S-39B </td> <td> 13 </td> <td> 12,000 </td> <td> 9 </td> <td> 11,000 </td> <td> 11 </td> <td> 12 </td> <td> 11,000 </td></tr><tr> <td> 13S-34B </td> <td> 11 </td> <td> 11,000 </td> <td> 7.5 </td> <td> 10,000 </td> <td> 9.5 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-30B </td> <td> 10 </td> <td> 10,000 </td> <td> 6.5 </td> <td> 9,000 </td> <td> 8.5 </td> <td> 9 </td> <td> 9,000 </td></tr><tr> <td> 10S-28B </td> <td> 9.5 </td> <td> 9,000 </td> <td> 6 </td> <td> 8,000 </td> <td> 8 </td> <td> 8.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-27B </td> <td> 9 </td> <td> 8,000 </td> <td> 5.5 </td> <td> 7,000 </td> <td> 7.5 </td> <td> 8 </td> <td> 7,000 </td></tr><tr> <td> 8S-25B </td> <td> 8.5 </td> <td> 7,000 </td> <td> 5 </td> <td> 6,000 </td> <td> 7 </td> <td> 7.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-24B </td> <td> 8 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,000 </td> <td> 6.5 </td> <td> 6.5 </td> <td> 5,000 </td></tr><tr> <td> 6S-22B </td> <td> 7.5 </td> <td> 5,000 </td> <td> 4 </td> <td> 4,000 </td> <td> 6 </td> <td> 6 </td> <td> 4,000 </td></tr><tr> <td colspan="9">
+
+주 1) $`\bar{x}-\bar{x}`$축에 대한 기준허용휨응력($`\bar{x}-\bar{x}`$축은 하중 또는 처짐의 방향이 적층면과 직교하게 작용하는 경우) 2) $`\bar{x}-\bar{x}`$축에 대한 기준 휨탄성계수($`MOE`$) 3) $`\bar{y}-\bar{y}`$축에 대한 기준허용휨응력($`\bar{y}-\bar{y}`$축은 하중 또는 처짐의 방향이 적층면과 평행하게 작용하는 경우) 4) $`\bar{y}-\bar{y}`$축에 대한 기준 휨탄성계수($`MOE`$) 5) 기준섬유방향 인장허용응력 6) 기준섬유방향 압축허용응력 7) 기준탄성계수
+
+</td></tr></tbody></table>
+
+<table><caption>표 3.2-2 대칭 다른 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="3"> 등급 </td> <td colspan="7"> 기준허용응력 </td></tr><tr> <td colspan="2">
+
+$`X-X`$축에 대한 휨
+
+</td> <td colspan="2">
+
+$`Y-Y`$축에 대한 휨
+
+</td> <td colspan="3"> 축하중 </td></tr><tr> <td>
+
+$`F_{m-r}`$1)
+
+</td> <td>
+
+$`E_{r-r}`$2)
+
+</td> <td>
+
+$`F_{t_{m-r}}`$3)
+
+</td> <td>
+
+$`E_{r-r}`$4)
+
+</td> <td>
+
+$`F_t`$5)
+
+</td> <td>
+
+$`F_p`$6)
+
+</td> <td>
+
+$`\mathbf{E}`$7)
+
+</td></tr><tr> <td> 15S-43B </td> <td> 14 </td> <td> 12,000 </td> <td> 9 </td> <td> 11,000 </td> <td> 9 </td> <td> 11 </td> <td> 11,000 </td></tr><tr> <td> 13S-37B </td> <td> 12 </td> <td> 11,000 </td> <td> 8 </td> <td> 10,000 </td> <td> 8 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-33B </td> <td> 11 </td> <td> 10,000 </td> <td> 7.5 </td> <td> 9,000 </td> <td> 7 </td> <td> 8 </td> <td> 9,000 </td></tr><tr> <td> 10S-30B </td> <td> 10 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7.5 </td> <td> 8,000 </td></tr><tr> <td> 9S-27B </td> <td> 9 </td> <td> 8,000 </td> <td> 6 </td> <td> 7,000 </td> <td> 6 </td> <td> 7 </td> <td> 7,000 </td></tr><tr> <td> 8S-25B </td> <td> 8 </td> <td> 7,000 </td> <td> 5 </td> <td> 6,000 </td> <td> 5.5 </td> <td> 6.5 </td> <td> 6,000 </td></tr><tr> <td> 7S-24B </td> <td> 7 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,500 </td> <td> 5 </td> <td> 6 </td> <td> 5,500 </td></tr><tr> <td> 6S-22B </td> <td> 6 </td> <td> 5,000 </td> <td> 4 </td> <td> 5,000 </td> <td> 4.5 </td> <td> 5.5 </td> <td> 5,000 </td></tr><tr> <td colspan="8"> 주 1), 2), 3), 4), 5), 6), 7) 표 3.2-1의 주와 같음 </td></tr></tbody></table>
+
+<table><caption>표 3.2-3 비대칭 다른 등급 구성 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="4"> 등급 </td> <td colspan="8"> 기준허용응력 </td></tr><tr> <td colspan="3">
+
+$`X-X`$축에 대한 휨
+
+</td> <td colspan="2">
+
+$`Y-Y`$축에 대한 휨
+
+</td> <td colspan="3"> 축하중 </td></tr><tr> <td colspan="2">
+
+$`F_{m-r}`$1)
+
+</td> <td rowspan="2">
+
+$`E_{r-r}`$2)
+
+</td> <td rowspan="2">
+
+$`F_{t_{m-r}}`$3)
+
+</td> <td rowspan="2">
+
+$`E_{r-r}`$4)
+
+</td> <td rowspan="2">
+
+$`F_t`$5)
+
+</td> <td rowspan="2">
+
+$`F_p`$6)
+
+</td> <td rowspan="2">
+
+$`\mathbf{E}`$7)
+
+</td></tr><tr> <td> Ⅰ형8) </td> <td> Ⅱ형9) </td></tr><tr> <td> 14S-42B </td> <td> 14 </td> <td> 9 </td> <td> 11,000 </td> <td> 9 </td> <td> 10,000 </td> <td> 9 </td> <td> 10 </td> <td> 10,000 </td></tr><tr> <td> 12S-36B </td> <td> 12 </td> <td> 8.5 </td> <td> 10,000 </td> <td> 8 </td> <td> 9,000 </td> <td> 8 </td> <td> 9.5 </td> <td> 9,000 </td></tr><tr> <td> 11S-31B </td> <td> 10 </td> <td> 8 </td> <td> 9,000 </td> <td> 7 </td> <td> 8,000 </td> <td> 7 </td> <td> 8 </td> <td> 8,000 </td></tr><tr> <td> 10S-28B </td> <td> 9.5 </td> <td> 7.5 </td> <td> 8,000 </td> <td> 6.5 </td> <td> 7,000 </td> <td> 6 </td> <td> 7.5 </td> <td> 7,000 </td></tr><tr> <td> 9S-25B </td> <td> 8.5 </td> <td> 7 </td> <td> 7,000 </td> <td> 5.5 </td> <td> 6,500 </td> <td> 6 </td> <td> 7 </td> <td> 6,500 </td></tr><tr> <td> 8S-24B </td> <td> 8 </td> <td> 6.5 </td> <td> 6,500 </td> <td> 5 </td> <td> 6,000 </td> <td> 5 </td> <td> 6 </td> <td> 6,000 </td></tr><tr> <td> 7S-22B </td> <td> 7.5 </td> <td> 6 </td> <td> 6,000 </td> <td> 4.5 </td> <td> 5,500 </td> <td> 4.5 </td> <td> 5.5 </td> <td> 5,500 </td></tr><tr> <td> 6S-21B </td> <td> 7 </td> <td> 5.5 </td> <td> 5,000 </td> <td> 4 </td> <td> 5,000 </td> <td> 4.5 </td> <td> 5 </td> <td> 5,000 </td></tr><tr> <td colspan="9">
+
+주 1), 2), 3), 4), 5), 6), 7) 표 3&#46;2&#45;1의 주와 같음 8) $`\bar{x}-\bar{x}`$축에 대한 휨에서 인장쪽 최외층재에 인장응력이 작용하는 경우 9) $`\bar{x}-\bar{x}`$축에 대한 췸에서 압축쪽 최외층재에 인장응력이 작용하는 경우
+
+</td></tr></tbody></table>
+
+<table><caption>표 3.2-4 구조용 집성재의 기준허용응력(단위：MPa)</caption><tbody><tr> <td> 수종군1) </td> <td>
+
+$`F_{p\parallel}`$
+
+</td> <td>
+
+$`F_{p\perp}`$
+
+</td></tr><tr> <td> A B C D </td> <td> 2.0 1.6 1.4 1.2 </td> <td> 3.5 3.0 2.5 2.0 </td></tr><tr> <td colspan="3"> 주 1) 표 3.2-5의 수종구분을 나타내며 여러 가지 수종들이 혼합된 집성재의 경우에는 사용된 수종들 중에서 가장 약한 수종이 포함되는 수종군에 대한 값을 적용함 </td></tr></tbody></table>
 
 <table><caption>표 3.2-5 구조용 집성재 제조에 사용되는 층재의 수종 구분</caption><tbody><tr> <td> 수종군 </td> <td> 포함 수종 </td></tr><tr> <td> A </td> <td> 낙엽송류1), 더글라스퍼, 북부헴퍼, 단풍나무, 자작나무, 너도밤나무, 참나무, 느티나무 또는 전건비중 0.55 이상의 수종 </td></tr><tr> <td> B </td> <td> 소나무류1), 남부헴퍼, 북부 SPF, 해송, 물푸레나무, 느릅나무, 남부소나무, 라왕 또는 전건비중 0.5 이상 0.55 미만의 수종 </td></tr><tr> <td> C </td> <td> 잣나무류1), 남부 SPF, 로지폴소나무, 폰데로사소나무 또는 전건비중 0.45 이상 0.5 미만의 수종 </td></tr><tr> <td> D </td> <td> 삼나무류1), 알래스카 삼나무 또는 전건비중 0.4 이상 0.45 미만의 수종 </td></tr><tr> <td colspan="2"> 주 1) 각 수종군에 포함된 수종은 표 3.1-3에 따른다. </td></tr></tbody></table>
 
@@ -302,13 +818,81 @@ $`t/R`$≤침엽수에 대하여 1/125
 
 (1) 구조용 합판의 기준허용응력은 표 3.3-2, 표 3.3-3, 표 3.3-4, 표 3.3-5와 같다.
 
-<table><caption>표 3.3-2 구조용 합판의 기준허용응력 (단위：MPa)</caption><tbody><tr> <td rowspan="3"> 두께 (mm) </td> <td rowspan="3"> 단판 매수 </td> <td colspan="6"> 표판의 섬유방향 기준허용응력 </td> <td colspan="6"> 표판의 섬유직각방향 기준허용응력 </td></tr><tr> <td colspan="2"> <code>_{k}F_{b}</code> </td> <td colspan="2"> <code>_{k}F_{t}</code> </td> <td colspan="2"> <code>_{k}F_{0}</code> </td> <td colspan="2"> <code>_{k}F_{b}</code> </td> <td colspan="2"> <code>_{k}F_{t}</code> </td> <td colspan="2"> <code>_{k}F_{0}</code> </td></tr><tr> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 5 5 7 7 7 9 9 </td> <td> 8.0 6.5 6.0 6.0 6.5 6.5 6.5 </td> <td> 7.0 6.0 5.5 5.5 6.0 6.0 6.0 </td> <td> 5.0 5.0 4.0 5.0 5.0 5.0 5.0 </td> <td> 4.5 4.5 3.5 4.5 4.5 4.5 4.5 </td> <td> 3.5 3.5 3.0 3.5 3.5 3.5 3.5 </td> <td> 3.5 3.5 3.0 3.5 3.5 3.5 3.5 </td> <td> 4.0 5.0 5.0 5.0 4.5 4.5 4.5 </td> <td> 4.0 5.0 5.0 5.0 4.5 4.5 4.5 </td> <td> 4.5 4.5 5.5 4.5 4.5 4.5 4.5 </td> <td> 4.5 4.5 5.5 4.5 4.5 4.5 4.5 </td> <td> 3.5 3.5 4.0 3.5 3.5 3.5 3.5 </td> <td> 3.5 3.5 4.0 3.5 3.5 3.5 3.5 </td></tr><tr> <td colspan="14"> 주) 구조용 합판 1급에 대한 값임. </td></tr></tbody></table>
+<table><caption>표 3.3-2 구조용 합판의 기준허용응력 (단위：MPa)</caption><tbody><tr> <td rowspan="3"> 두께 (mm) </td> <td rowspan="3"> 단판 매수 </td> <td colspan="6"> 표판의 섬유방향 기준허용응력 </td> <td colspan="6"> 표판의 섬유직각방향 기준허용응력 </td></tr><tr> <td colspan="2">
 
-<table><caption>표 3.3-3 구조용 합판 표판의 섬유와 일정각도를 가진 방향에 대한 기준허용인장, 압축, 전단응력 (단위：MPa)</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 표판의 섬유방향에 대한 응력의 방향 </td> <td colspan="3"> 기준허용응력 </td></tr><tr> <td> <code>_{k}F</code> </td> <td> 1등급 </td> <td> 2등급 </td></tr><tr> <td> 인장 </td> <td> 45° </td> <td> <code>_{s}F_{t}</code> </td> <td> 1.8 </td> <td> 1.6 </td></tr><tr> <td> 압축 </td> <td> 45° </td> <td> <code>_{s}F_{0}</code> </td> <td> 2.4 </td> <td> 2.3 </td></tr><tr> <td rowspan="2"> 층전단 (rolling shear of plywood) </td> <td> 0°, 90° </td> <td> <code>_{s}F_{r}</code> </td> <td> 0.4 </td> <td> 0.4 </td></tr><tr> <td> 45° </td> <td> <code>_{s}F_{r}</code> </td> <td> 0.5 </td> <td> 0.5 </td></tr><tr> <td rowspan="2"> 면전단  </td> <td> 0°, 90° </td> <td> <code>{}_i F_3</code> </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> 45° </td> <td> <code>{}_i F_3</code> </td> <td> 2.8 </td> <td> 2.6 </td></tr><tr> <td colspan="5"> 주) 구조용 합판 1급에 대한 값임. </td></tr></tbody></table>
+$`_{k}F_{b}`$
 
-<table><caption>표 3.3-4 구조용 합판의 탄성계수 (단위：MPa)</caption><tbody><tr> <td rowspan="4"> 두께 (mm) </td> <td rowspan="4"> 단판 매수 </td> <td colspan="4"> 탄성계수(<code>\mathcal{B}</code>) </td></tr><tr> <td colspan="2"> 휨탄성계수 </td> <td colspan="2"> 인장 및 압축 탄성계수 </td></tr><tr> <td> 0° </td> <td> 90° </td> <td> 0° </td> <td> 90° </td></tr><tr> <td> 1, 2등급 </td> <td> 1, 2등급 </td> <td> 1, 2등급 </td> <td> 1, 2등급 </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 5 5 7 7 7 9 9 </td> <td> 6,500 5,500 5,000 5,000 5,500 5,500 5,500 </td> <td> 2,500 3,500 4,000 4,000 3,500 3,500 3,500 </td> <td> 4,500 4,500 4,000 4,500 4,500 4,500 4,500 </td> <td> 4,500 4,500 4,500 4,500 4,500 4,500 4,500 </td></tr><tr> <td colspan="6"> 주) 구조용 합판 1급에 대한 값이며, 0°, 90°의 각도는 표판의 섬유방향에 대한 응력의 방향을 나타낸 것임. </td></tr></tbody></table>
+</td> <td colspan="2">
 
-<table><caption>표 3.3-5 구조용 합판의 허용응력과 탄성계수 (단위：MPa)</caption><tbody><tr> <td rowspan="3"> 두께 (mm) </td> <td colspan="4"> 허용응력  </td> <td colspan="2"> 탄성계수  </td></tr><tr> <td colspan="2"> <code>_{k}F_{b}</code> </td> <td rowspan="2"> <code>_{s}F_{r}</code>   </td> <td rowspan="2"> <code>{}_i F_3</code>   </td> <td colspan="2"> 휨탄성계수 </td></tr><tr> <td> 0° </td> <td> 90° </td> <td> 0° </td> <td> 90° </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 3.9 3.3 2.7 2.4 2.2 2.2 2.0 </td> <td> 0.8 </td> <td> 0.4 </td> <td> 0.8 </td> <td> 5,000 4,000 4,000 4,000 4,000 3,500 3,300 </td> <td> 300 300 600 1,100 1,100 1,400 1,700 </td></tr><tr> <td colspan="7"> 주) 구조용 합판 2급에 대한 값이며, 0°, 90°의 각도는 표판의 섬유방향에 대한 응력의 방향을 나타낸 것임. </td></tr></tbody></table>
+$`_{k}F_{t}`$
+
+</td> <td colspan="2">
+
+$`_{k}F_{0}`$
+
+</td> <td colspan="2">
+
+$`_{k}F_{b}`$
+
+</td> <td colspan="2">
+
+$`_{k}F_{t}`$
+
+</td> <td colspan="2">
+
+$`_{k}F_{0}`$
+
+</td></tr><tr> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td> <td> 1등급 </td> <td> 2등급 </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 5 5 7 7 7 9 9 </td> <td> 8.0 6.5 6.0 6.0 6.5 6.5 6.5 </td> <td> 7.0 6.0 5.5 5.5 6.0 6.0 6.0 </td> <td> 5.0 5.0 4.0 5.0 5.0 5.0 5.0 </td> <td> 4.5 4.5 3.5 4.5 4.5 4.5 4.5 </td> <td> 3.5 3.5 3.0 3.5 3.5 3.5 3.5 </td> <td> 3.5 3.5 3.0 3.5 3.5 3.5 3.5 </td> <td> 4.0 5.0 5.0 5.0 4.5 4.5 4.5 </td> <td> 4.0 5.0 5.0 5.0 4.5 4.5 4.5 </td> <td> 4.5 4.5 5.5 4.5 4.5 4.5 4.5 </td> <td> 4.5 4.5 5.5 4.5 4.5 4.5 4.5 </td> <td> 3.5 3.5 4.0 3.5 3.5 3.5 3.5 </td> <td> 3.5 3.5 4.0 3.5 3.5 3.5 3.5 </td></tr><tr> <td colspan="14"> 주) 구조용 합판 1급에 대한 값임. </td></tr></tbody></table>
+
+<table><caption>표 3.3-3 구조용 합판 표판의 섬유와 일정각도를 가진 방향에 대한 기준허용인장, 압축, 전단응력 (단위：MPa)</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 표판의 섬유방향에 대한 응력의 방향 </td> <td colspan="3"> 기준허용응력 </td></tr><tr> <td>
+
+$`_{k}F`$
+
+</td> <td> 1등급 </td> <td> 2등급 </td></tr><tr> <td> 인장 </td> <td> 45° </td> <td>
+
+$`_{s}F_{t}`$
+
+</td> <td> 1.8 </td> <td> 1.6 </td></tr><tr> <td> 압축 </td> <td> 45° </td> <td>
+
+$`_{s}F_{0}`$
+
+</td> <td> 2.4 </td> <td> 2.3 </td></tr><tr> <td rowspan="2"> 층전단 (rolling shear of plywood) </td> <td> 0°, 90° </td> <td>
+
+$`_{s}F_{r}`$
+
+</td> <td> 0.4 </td> <td> 0.4 </td></tr><tr> <td> 45° </td> <td>
+
+$`_{s}F_{r}`$
+
+</td> <td> 0.5 </td> <td> 0.5 </td></tr><tr> <td rowspan="2"> 면전단  </td> <td> 0°, 90° </td> <td>
+
+$`{}_i F_3`$
+
+</td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> 45° </td> <td>
+
+$`{}_i F_3`$
+
+</td> <td> 2.8 </td> <td> 2.6 </td></tr><tr> <td colspan="5"> 주) 구조용 합판 1급에 대한 값임. </td></tr></tbody></table>
+
+<table><caption>표 3.3-4 구조용 합판의 탄성계수 (단위：MPa)</caption><tbody><tr> <td rowspan="4"> 두께 (mm) </td> <td rowspan="4"> 단판 매수 </td> <td colspan="4">
+
+탄성계수($`\mathcal{B}`$)
+
+</td></tr><tr> <td colspan="2"> 휨탄성계수 </td> <td colspan="2"> 인장 및 압축 탄성계수 </td></tr><tr> <td> 0° </td> <td> 90° </td> <td> 0° </td> <td> 90° </td></tr><tr> <td> 1, 2등급 </td> <td> 1, 2등급 </td> <td> 1, 2등급 </td> <td> 1, 2등급 </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 5 5 7 7 7 9 9 </td> <td> 6,500 5,500 5,000 5,000 5,500 5,500 5,500 </td> <td> 2,500 3,500 4,000 4,000 3,500 3,500 3,500 </td> <td> 4,500 4,500 4,000 4,500 4,500 4,500 4,500 </td> <td> 4,500 4,500 4,500 4,500 4,500 4,500 4,500 </td></tr><tr> <td colspan="6"> 주) 구조용 합판 1급에 대한 값이며, 0°, 90°의 각도는 표판의 섬유방향에 대한 응력의 방향을 나타낸 것임. </td></tr></tbody></table>
+
+<table><caption>표 3.3-5 구조용 합판의 허용응력과 탄성계수 (단위：MPa)</caption><tbody><tr> <td rowspan="3"> 두께 (mm) </td> <td colspan="4"> 허용응력  </td> <td colspan="2"> 탄성계수  </td></tr><tr> <td colspan="2">
+
+$`_{k}F_{b}`$
+
+</td> <td rowspan="2">
+
+$`_{s}F_{r}`$
+
+</td> <td rowspan="2">
+
+$`{}_i F_3`$
+
+</td> <td colspan="2"> 휨탄성계수 </td></tr><tr> <td> 0° </td> <td> 90° </td> <td> 0° </td> <td> 90° </td></tr><tr> <td>  9.0 12.0 15.0 18.0 21.0 24.0 28.0 </td> <td> 3.9 3.3 2.7 2.4 2.2 2.2 2.0 </td> <td> 0.8 </td> <td> 0.4 </td> <td> 0.8 </td> <td> 5,000 4,000 4,000 4,000 4,000 3,500 3,300 </td> <td> 300 300 600 1,100 1,100 1,400 1,700 </td></tr><tr> <td colspan="7"> 주) 구조용 합판 2급에 대한 값이며, 0°, 90°의 각도는 표판의 섬유방향에 대한 응력의 방향을 나타낸 것임. </td></tr></tbody></table>
 
 ##### 3.3.1.2 기준허용응력의 보정
 
@@ -326,7 +910,43 @@ $`t/R`$≤침엽수에 대하여 1/125
 
 (1) 구조용 OSB의 기준허용응력은 표 3.3-8, 표 3.3-9와 같다. KS 등에 정해진 시험 및 평가방법에 따라 구조용으로 타당한 것으로 확인된 제품도 구조용 OSB로 사용할 수 있다.
 
-<table><caption>표 3.3-8 구조용 OSB의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="2"> 경간 등급 </td> <td rowspan="2"> 최소 두께 (mm) </td> <td colspan="4"> 강축방향 </td> <td colspan="4"> 약축방향 </td> <td rowspan="2"> <code>{}_x F_c</code>1) </td></tr><tr> <td> <code>_{k}F_{b}</code> </td> <td> <code>_{k}F_{t}</code> </td> <td> <code>_{k}F_{0}</code> </td> <td> <code>{}_x F_3</code> </td> <td> <code>_{k}F_{b}</code> </td> <td> <code>_{k}F_{t}</code> </td> <td> <code>_{k}F_{0}</code> </td> <td> <code>{}_x F_3</code> </td></tr><tr> <td> R-24 R-24/F-16 R-32/F-16 R-40/F-20 R-48/F-24 SF-16 SF-20 SF-24 SF-32 SF-48 </td> <td> 9.5 11 12 15 18 15 15 18 22 28.5 </td> <td> 7.4 6.9 7.0 7.3 6.7 4.9 5.6 5.1 4.7 5.2 </td> <td> 3.5 3.4 3.4 2.8 3.2 2.5 2.8 2.7 2.6 2.9 </td> <td> 4.4 4.3 4.4 4.1 4.0 3.9 4.1 4.0 4.1 4.1 </td> <td> 0.3 </td> <td> 2.4 2.1 2.6 2.6 2.7 1.8 2.4 2.6 3.1 3.3 </td> <td> 1.2 1.7 2.0 2.0 2.0 1.8 2.0 2.0 2.1 2.4 </td> <td> 3.8 3.3 3.8 3.9 3.4 3.5 3.9 3.4 4.1 3.4 </td> <td> 0.3 </td> <td> 0.4 0.3 0.3 0.3 0.3 0.2 0.3 0.3 0.2 0.2 </td></tr><tr> <td colspan="11"> 주 1) 기준전단허용응력은 강축방향과 약축방향에 대하여 동일한 값을 적용함 </td></tr></tbody></table>
+<table><caption>표 3.3-8 구조용 OSB의 기준허용응력(단위：MPa)</caption><tbody><tr> <td rowspan="2"> 경간 등급 </td> <td rowspan="2"> 최소 두께 (mm) </td> <td colspan="4"> 강축방향 </td> <td colspan="4"> 약축방향 </td> <td rowspan="2">
+
+$`{}_x F_c`$1)
+
+</td></tr><tr> <td>
+
+$`_{k}F_{b}`$
+
+</td> <td>
+
+$`_{k}F_{t}`$
+
+</td> <td>
+
+$`_{k}F_{0}`$
+
+</td> <td>
+
+$`{}_x F_3`$
+
+</td> <td>
+
+$`_{k}F_{b}`$
+
+</td> <td>
+
+$`_{k}F_{t}`$
+
+</td> <td>
+
+$`_{k}F_{0}`$
+
+</td> <td>
+
+$`{}_x F_3`$
+
+</td></tr><tr> <td> R-24 R-24/F-16 R-32/F-16 R-40/F-20 R-48/F-24 SF-16 SF-20 SF-24 SF-32 SF-48 </td> <td> 9.5 11 12 15 18 15 15 18 22 28.5 </td> <td> 7.4 6.9 7.0 7.3 6.7 4.9 5.6 5.1 4.7 5.2 </td> <td> 3.5 3.4 3.4 2.8 3.2 2.5 2.8 2.7 2.6 2.9 </td> <td> 4.4 4.3 4.4 4.1 4.0 3.9 4.1 4.0 4.1 4.1 </td> <td> 0.3 </td> <td> 2.4 2.1 2.6 2.6 2.7 1.8 2.4 2.6 3.1 3.3 </td> <td> 1.2 1.7 2.0 2.0 2.0 1.8 2.0 2.0 2.1 2.4 </td> <td> 3.8 3.3 3.8 3.9 3.4 3.5 3.9 3.4 4.1 3.4 </td> <td> 0.3 </td> <td> 0.4 0.3 0.3 0.3 0.3 0.2 0.3 0.3 0.2 0.2 </td></tr><tr> <td colspan="11"> 주 1) 기준전단허용응력은 강축방향과 약축방향에 대하여 동일한 값을 적용함 </td></tr></tbody></table>
 
 <table><caption>표 3.3-9 구조용 OSB의 탄성계수(단위：MPa)</caption><tbody><tr> <td rowspan="2"> 경간 등급 </td> <td rowspan="2"> 최소 두께 (mm) </td> <td colspan="2"> 강축방향 </td> <td colspan="2"> 약축방향 </td> <td rowspan="2"> 전단 탄성계수 </td></tr><tr> <td> 휨 탄성계수 </td> <td> 축방향  탄성계수 </td> <td> 휨 탄성계수 </td> <td> 축방향  탄성계수 </td></tr><tr> <td> R-24 R-24/F-16 R-32/F-16 R-40/F-20 R-48/F-24 SF-16 SF-20 SF-24 SF-32 SF-48 </td> <td> 9.5 11 12 15 18 15 15 18 22 28.5 </td> <td> 7,800 6,500 7,600 7,400 7,800 4,900 7,100 5,700 6,800 5,700 </td> <td> 3,400 3,400 3,500 3,500 3,500 3,500 3,500 3,500 3,400 3,400 </td> <td> 1,300 1,200 1,500 1,700 1,600 1,000 1,200 1,400 2,300 2,200 </td> <td> 2,000 2,000 2,000 2,000 2,000 2,000 2,000 2,000 2,000 1,700 </td> <td> 1,000 1,000   900   800   700   700   700   600   600   700 </td></tr></tbody></table>
 

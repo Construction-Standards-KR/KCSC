@@ -548,7 +548,15 @@ $`h_i`$  : 댐형식에 의한 안전고(보통 1.0m)
 
 ① 누수시 차수벽 지지존의 세굴을 방지하기 위해 다음과 같은 입도조건을 고려하여야 한다.
 
-<table><tbody><tr> <td> <code>\frac{D_{15F}}{D_{85B}} &lt; 5, \frac{D_{50F}}{D_{50B}} &lt; 25</code>, </td> <td> <code>5 &lt; \frac{D_{15F}}{D_{15B}} &lt; 20</code> </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`\frac{D_{15F}}{D_{85B}} < 5, \frac{D_{50F}}{D_{50B}} < 25`$,
+
+</td> <td>
+
+$`5 < \frac{D_{15F}}{D_{15B}} < 20`$
+
+</td></tr></tbody></table>
 
 여기서,
 

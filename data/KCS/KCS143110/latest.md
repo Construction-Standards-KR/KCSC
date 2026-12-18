@@ -492,18 +492,154 @@ captured_blocks_sha256: "34ead68613168a4e3b51b2276969a8303ca8e74b5f8a60b89e473aa
 
 #### 1.1 토목 구조물
 
-<table><tbody><tr> <td colspan="4"> 부표 1.1 제작치수 허용오차 및 가조립정밀도 (토목구조물) </td></tr><tr> <td colspan="2"> 항목 </td> <td> 허용 오차(mm) </td> <td> 적용 </td></tr><tr> <td colspan="2"> 전장 지간 </td> <td> ± (10 + 0.1 L)  L = 지간(m) </td> <td> 게르버교 등에서는 한 세트의 지간에도 적용 <img src="../../assets/c691a6667251b5b4695a9a3a5fc2c97ce64503f6c59f99c61567ee7e64e29e07.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스의  중심 간격 </td> <td> ± (3 + 0.50 B) B = 주거더 또는 주트러스의 중심 간격(m) </td> <td>   </td></tr><tr> <td colspan="2"> 상부중심 간격과 하부중심 간격 차이 </td> <td> (2 + 2 B) ≤ 10 B = 주거더 또는 트러스의 중심 간격 (m) 다만 최대 10 </td> <td> 플레이트 거더류에서는 상부 플랜지 중심 간격과 하부 플랜지 중심 간격, 트러스에서는 상현재 중심 간격과 하현재 중심 간격 </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스 높이 </td> <td> ± (4 + 0.5 H) H = 주거더 또는 주 트러스의 높이 (m) </td> <td>   </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스의 경사 </td> <td> <code>\delta</code> = 3 + H H = 주거더 또는 주 트러스의 높이 (m) </td> <td> <img src="../../assets/4303cc9e549480c1888a0db0e765786d3c04596e83d9220923b86a701c51d4dc.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 지지부의 고저차 </td> <td> 5 </td> <td> 같은 거더, 모든 받침 상호의 고저차 </td></tr><tr> <td rowspan="2"> 지간 중앙의  제작 솟음(치올림) </td> <td> 과대시 </td> <td> 3 + 0.15 L ≤ 20 L = 지간 (m) </td> <td rowspan="2"> 좌우 주거더가 단독이고  고정하중을 적용치 않을 때 | (실측 솟음(치올림)) - (필요 솟음(치올림))| </td></tr><tr> <td> 부족시   </td> <td> 3 + 0.05 L ≤ 6 L = 지간 (m) </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="4"> 부표 1.1 제작치수 허용오차 및 가조립정밀도 (토목구조물) </td></tr><tr> <td colspan="2"> 항목 </td> <td> 허용 오차(mm) </td> <td> 적용 </td></tr><tr> <td colspan="2"> 전장 지간 </td> <td> ± (10 + 0.1 L)  L = 지간(m) </td> <td> 게르버교 등에서는 한 세트의 지간에도 적용 <img src="../../assets/c691a6667251b5b4695a9a3a5fc2c97ce64503f6c59f99c61567ee7e64e29e07.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스의  중심 간격 </td> <td> ± (3 + 0.50 B) B = 주거더 또는 주트러스의 중심 간격(m) </td> <td>   </td></tr><tr> <td colspan="2"> 상부중심 간격과 하부중심 간격 차이 </td> <td> (2 + 2 B) ≤ 10 B = 주거더 또는 트러스의 중심 간격 (m) 다만 최대 10 </td> <td> 플레이트 거더류에서는 상부 플랜지 중심 간격과 하부 플랜지 중심 간격, 트러스에서는 상현재 중심 간격과 하현재 중심 간격 </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스 높이 </td> <td> ± (4 + 0.5 H) H = 주거더 또는 주 트러스의 높이 (m) </td> <td>   </td></tr><tr> <td colspan="2"> 주거더 또는  주트러스의 경사 </td> <td>
 
-<table><tbody><tr> <td colspan="2"> 항목 </td> <td colspan="2"> 허용오차(mm) </td> <td> 적용 </td></tr><tr> <td rowspan="3"> 트러스 격점의 높이 차이 </td> <td> 교축방향으로 인접한 격점들 </td> <td colspan="2"> 5 </td> <td> <img src="../../assets/5e22035b7e117c9143ec744494f9abca7762e68cdbdbbc07f11984df5cbe8de9.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 교축 직각방향에  대치되는 격점들 </td> <td> 단  선 </td> <td> 5 </td> <td rowspan="2"> <img src="../../assets/7dcde7fc3678252708b616476ca698fed66d285cff27ffb40760278d896c5639.gif" alt="KCSC image"> </td></tr><tr> <td> 복  선 </td> <td> 7 </td></tr><tr> <td> 지점간의 수평차 </td> <td> 지간 중앙에서 </td> <td colspan="2"> δ=3+0.1L ≤ 12 L=지간(m) </td> <td> <img src="../../assets/ad6ffa0d9301247eb90f76d25a4512e4abdd6acf88b7c390bfee462181220ea6.gif" alt="KCSC image"> </td></tr><tr> <td> 중간부의 수평 차이 </td> <td> 임의의 위치에서 측정 길이 20m의 중앙에서 </td> <td colspan="2"> <code>\delta</code> = 5 </td> <td> <img src="../../assets/4a01eeb33b78c3503358b02108b03632346c397895888ded11b4605aeefb1649.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="3"> 침목 지지면의 고저 차이 </td> <td> 침목의 좌우받이  부분의 높이차 </td> <td colspan="2"> 3 </td> <td rowspan="3"> <img src="../../assets/84e92d951cd876442f240a1c07d92018a307c0192c73da36289c850705bacbe1.gif" alt="KCSC image"> </td></tr><tr> <td> 하로 플레이트거더에서 인접된 침목받이 상부면의 높이차 </td> <td colspan="2"> 3 </td></tr><tr> <td> 하로 플레이트거더에서 플랜지 상면에서 침목 받이 상면까지의 높이 </td> <td colspan="2"> ± 3 </td></tr><tr> <td rowspan="2"> 플랜지 폭 </td> <td> 부족량 </td> <td colspan="2"> <code>1+\frac{W}{1000}</code> </td> <td rowspan="2"> W = 플랜지 폭 (m) </td></tr><tr> <td> 초과량 </td> <td colspan="2"> <code>2+\frac{1.5W}{1000}</code> </td></tr><tr> <td> 용접 Ⅰ형의 웨브판과  플랜지의 각도오차  (합성거더 상부플랜지는 제외) </td> <td> 웨브판, 플랜지 </td> <td colspan="2"> <code>\delta=\frac{W}{200}</code> <code>W</code>=플랜지폭 (mm) </td> <td> <img src="../../assets/6d3eb6461be679f30987befcdf7636280b0277151eb0ed98408001af6678c0fa.gif" alt="KCSC image"> </td></tr><tr> <td> 플랜지 끝의 요철 (합성거더 상부플랜지는 제외) </td> <td> 임의의 위치에서 측정 길이 1.5 m에 대한 그 중간지점에서 </td> <td colspan="2">  <code>\delta=2</code>  </td> <td> <img src="../../assets/71bd90148f6fb1f1f3181fe6fffe076b5835b186fb1b43f5419d414a610b7a3c.gif" alt="KCSC image"> </td></tr><tr> <td colspan="5">  주 1) 기준 솟음(치올림)선은 완성 솟음(치올림)에서 지간중앙의 제작솟음(치올림) 허용오차를 고려하여 결정한다. </td></tr></tbody></table>
+$`\delta`$ &#61; 3 &#43; H H &#61; 주거더 또는 주 트러스의 높이 (m)
 
-<table><tbody><tr> <td colspan="3"> 항목 </td> <td> 허용 오차(mm) </td> <td> 적 용 </td></tr><tr> <td> 주요부재의 휨 </td> <td colspan="2"> 임의의 중간지점에서 </td> <td> <code>\delta=\frac{L}{1000}</code> ≤ 8   L = 부재길이(mm) </td> <td> <img src="../../assets/2560d02c55663edbfcc85ab63ae60591dbd82e671e6ba6da3a29ef322279d2a9.gif" alt="KCSC image"> </td></tr><tr> <td colspan="3"> 웨브판의 솟음 </td> <td> <code>\delta_1=\frac{H}{250}</code> 또는 (2/3)t 중 작은 쪽 <code>H</code>:웨브판 높이(mm) t = 웨브판 두께(mm) </td> <td rowspan="3"> <img src="../../assets/075f51ab8c4cad7dba96f832873a6f0957bca84b6bf9600ea2df7e6318d00e01.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 플랜지의 솟음 </td> <td colspan="2"> 웨브판에서 </td> <td> <code>\delta_2 = \frac{W_1}{150}</code> 또는 t 중 작은 쪽 <code>W_1</code>:웨브중심간격(mm) t = 플랜지 두께(mm) </td></tr><tr> <td colspan="2"> 웨브판과 리브사이, 또는 리브사이에서 </td> <td> <code>\delta_3 = \frac{W_2}{150}</code> <code>W_2</code>:웨브중심과 리브중심간격 또는 리브와 리브의 중심간격(mm) </td></tr><tr> <td rowspan="3"> 라멘교각 </td> <td colspan="2"> 기둥중심간격(L : m) 기둥 길이 (h : m) 보의 길이 (b : m) 대각 길이 (d : m) (평면, 입면) </td> <td> ± (5 + 0.15 L) ± (5 + 0.15 h) ± (5 + 0.15 b) ± (5 + 0.15 d) </td> <td> <img src="../../assets/b322a60a41c2a66ef24a4b605f70aed886d6aa30adecfab7f9cf10b58bbf9e33.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 보의 솟음(치올림) 및  기둥의 휨 </td> <td> <code>\delta \le \frac{L}{1000}</code> L = 측정길이(mm) </td> <td> <img src="../../assets/1580033dcee6ca3ce66d7188dba10015fb422d36a200ed7af3a306ae5e0ab726.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 받침판의 수평도 </td> <td> <code>\delta \le \frac{b}{200}</code> <code>b</code>:받침의 변형부분의 폭(mm) </td> <td> <img src="../../assets/1c389d4e0727a2d3e6ae74f47291bb4d47c60a685f736281bba5ab7c7fb838f3.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 침목받이 </td> <td> 수직재의 경사 </td> <td> δ1～δ2 </td> <td> 2 이내 </td> <td rowspan="2"> <img src="../../assets/8f4cb7ba23b7ff9808ea52ae5fffb0b4ce448a3945cc3e6b2d2db3a205792065.gif" alt="KCSC image"> </td></tr><tr> <td> 베이스 플레이트의 평면도 </td> <td> δ3 </td> <td> 0.5 이내 </td></tr></tbody></table>
+</td> <td> <img src="../../assets/4303cc9e549480c1888a0db0e765786d3c04596e83d9220923b86a701c51d4dc.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 지지부의 고저차 </td> <td> 5 </td> <td> 같은 거더, 모든 받침 상호의 고저차 </td></tr><tr> <td rowspan="2"> 지간 중앙의  제작 솟음(치올림) </td> <td> 과대시 </td> <td> 3 + 0.15 L ≤ 20 L = 지간 (m) </td> <td rowspan="2"> 좌우 주거더가 단독이고  고정하중을 적용치 않을 때 | (실측 솟음(치올림)) - (필요 솟음(치올림))| </td></tr><tr> <td> 부족시   </td> <td> 3 + 0.05 L ≤ 6 L = 지간 (m) </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="2"> 항목 </td> <td colspan="2"> 허용오차(mm) </td> <td> 적용 </td></tr><tr> <td rowspan="3"> 트러스 격점의 높이 차이 </td> <td> 교축방향으로 인접한 격점들 </td> <td colspan="2"> 5 </td> <td> <img src="../../assets/5e22035b7e117c9143ec744494f9abca7762e68cdbdbbc07f11984df5cbe8de9.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 교축 직각방향에  대치되는 격점들 </td> <td> 단  선 </td> <td> 5 </td> <td rowspan="2"> <img src="../../assets/7dcde7fc3678252708b616476ca698fed66d285cff27ffb40760278d896c5639.gif" alt="KCSC image"> </td></tr><tr> <td> 복  선 </td> <td> 7 </td></tr><tr> <td> 지점간의 수평차 </td> <td> 지간 중앙에서 </td> <td colspan="2"> δ=3+0.1L ≤ 12 L=지간(m) </td> <td> <img src="../../assets/ad6ffa0d9301247eb90f76d25a4512e4abdd6acf88b7c390bfee462181220ea6.gif" alt="KCSC image"> </td></tr><tr> <td> 중간부의 수평 차이 </td> <td> 임의의 위치에서 측정 길이 20m의 중앙에서 </td> <td colspan="2">
+
+$`\delta`$ &#61; 5
+
+</td> <td> <img src="../../assets/4a01eeb33b78c3503358b02108b03632346c397895888ded11b4605aeefb1649.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="3"> 침목 지지면의 고저 차이 </td> <td> 침목의 좌우받이  부분의 높이차 </td> <td colspan="2"> 3 </td> <td rowspan="3"> <img src="../../assets/84e92d951cd876442f240a1c07d92018a307c0192c73da36289c850705bacbe1.gif" alt="KCSC image"> </td></tr><tr> <td> 하로 플레이트거더에서 인접된 침목받이 상부면의 높이차 </td> <td colspan="2"> 3 </td></tr><tr> <td> 하로 플레이트거더에서 플랜지 상면에서 침목 받이 상면까지의 높이 </td> <td colspan="2"> ± 3 </td></tr><tr> <td rowspan="2"> 플랜지 폭 </td> <td> 부족량 </td> <td colspan="2">
+
+$`1+\frac{W}{1000}`$
+
+</td> <td rowspan="2"> W = 플랜지 폭 (m) </td></tr><tr> <td> 초과량 </td> <td colspan="2">
+
+$`2+\frac{1.5W}{1000}`$
+
+</td></tr><tr> <td> 용접 Ⅰ형의 웨브판과  플랜지의 각도오차  (합성거더 상부플랜지는 제외) </td> <td> 웨브판, 플랜지 </td> <td colspan="2">
+
+$`\delta=\frac{W}{200}`$ $`W`$&#61;플랜지폭 (mm)
+
+</td> <td> <img src="../../assets/6d3eb6461be679f30987befcdf7636280b0277151eb0ed98408001af6678c0fa.gif" alt="KCSC image"> </td></tr><tr> <td> 플랜지 끝의 요철 (합성거더 상부플랜지는 제외) </td> <td> 임의의 위치에서 측정 길이 1.5 m에 대한 그 중간지점에서 </td> <td colspan="2">
+
+$`\delta=2`$
+
+</td> <td> <img src="../../assets/71bd90148f6fb1f1f3181fe6fffe076b5835b186fb1b43f5419d414a610b7a3c.gif" alt="KCSC image"> </td></tr><tr> <td colspan="5">  주 1) 기준 솟음(치올림)선은 완성 솟음(치올림)에서 지간중앙의 제작솟음(치올림) 허용오차를 고려하여 결정한다. </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="3"> 항목 </td> <td> 허용 오차(mm) </td> <td> 적 용 </td></tr><tr> <td> 주요부재의 휨 </td> <td colspan="2"> 임의의 중간지점에서 </td> <td>
+
+$`\delta=\frac{L}{1000}`$ ≤ 8 L &#61; 부재길이(mm)
+
+</td> <td> <img src="../../assets/2560d02c55663edbfcc85ab63ae60591dbd82e671e6ba6da3a29ef322279d2a9.gif" alt="KCSC image"> </td></tr><tr> <td colspan="3"> 웨브판의 솟음 </td> <td>
+
+$`\delta_1=\frac{H}{250}`$ 또는 (2/3)t 중 작은 쪽 $`H`$:웨브판 높이(mm) t &#61; 웨브판 두께(mm)
+
+</td> <td rowspan="3"> <img src="../../assets/075f51ab8c4cad7dba96f832873a6f0957bca84b6bf9600ea2df7e6318d00e01.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 플랜지의 솟음 </td> <td colspan="2"> 웨브판에서 </td> <td>
+
+$`\delta_2 = \frac{W_1}{150}`$ 또는 t 중 작은 쪽 $`W_1`$:웨브중심간격(mm) t &#61; 플랜지 두께(mm)
+
+</td></tr><tr> <td colspan="2"> 웨브판과 리브사이, 또는 리브사이에서 </td> <td>
+
+$`\delta_3 = \frac{W_2}{150}`$ $`W_2`$:웨브중심과 리브중심간격 또는 리브와 리브의 중심간격(mm)
+
+</td></tr><tr> <td rowspan="3"> 라멘교각 </td> <td colspan="2"> 기둥중심간격(L : m) 기둥 길이 (h : m) 보의 길이 (b : m) 대각 길이 (d : m) (평면, 입면) </td> <td> ± (5 + 0.15 L) ± (5 + 0.15 h) ± (5 + 0.15 b) ± (5 + 0.15 d) </td> <td> <img src="../../assets/b322a60a41c2a66ef24a4b605f70aed886d6aa30adecfab7f9cf10b58bbf9e33.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 보의 솟음(치올림) 및  기둥의 휨 </td> <td>
+
+$`\delta \le \frac{L}{1000}`$ L &#61; 측정길이(mm)
+
+</td> <td> <img src="../../assets/1580033dcee6ca3ce66d7188dba10015fb422d36a200ed7af3a306ae5e0ab726.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2"> 받침판의 수평도 </td> <td>
+
+$`\delta \le \frac{b}{200}`$ $`b`$:받침의 변형부분의 폭(mm)
+
+</td> <td> <img src="../../assets/1c389d4e0727a2d3e6ae74f47291bb4d47c60a685f736281bba5ab7c7fb838f3.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 침목받이 </td> <td> 수직재의 경사 </td> <td> δ1～δ2 </td> <td> 2 이내 </td> <td rowspan="2"> <img src="../../assets/8f4cb7ba23b7ff9808ea52ae5fffb0b4ce448a3945cc3e6b2d2db3a205792065.gif" alt="KCSC image"> </td></tr><tr> <td> 베이스 플레이트의 평면도 </td> <td> δ3 </td> <td> 0.5 이내 </td></tr></tbody></table>
 
 #### 1.2 건축 구조물
 
-<table><caption>부표 1.2 제작치수 허용오차 및 가조립 정밀도(건축구조물)(단위 : mm)</caption><tbody><tr> <td> 명칭 </td> <td> 그림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정 기기 </td> <td> 측정방법 </td></tr><tr> <td> T 이음의 틈새 (모살 용접) e </td> <td> <img src="../../assets/a17d234b18521c47e3f79cfda58cfd554a036465f1036e4fe66c70b81d596388.gif" alt="KCSC image"> </td> <td> e≦2 mm </td> <td> e≦3 mm 다만, e가 2 mm를 초과 하는 경우는 사이즈가 e만큼 증가한다. </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/8a50191168e0afa6ddafb83cbca99defb585b4758450c56f025e8ded3c1bdd20.png" alt="KCSC image"> </td></tr><tr> <td> 겹침이음의  틈새  e </td> <td> <img src="../../assets/fa98e4a3ab52c640b37f8ac829f8bd1e7ecc56c42e7d642f7deeda4a1a9e37a7.gif" alt="KCSC image"> </td> <td> e≦2 mm </td> <td> e≦3 mm 다만, e가 2 mm를 초과 하는 경우는 사이즈가 e만큼 증가한다. </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/736ef15bbf9924e3f7b546c2769f9dfb0a863a28dfd0228bf655eed67f0bf181.png" alt="KCSC image"> </td></tr><tr> <td> 맞댐이음의 면차이  e </td> <td> <img src="../../assets/b7cf72f7a9bbd8d649e661039cd31be0f444484b296ebc5018e1cb9c4fc8a722.gif" alt="KCSC image"> </td> <td> t≦15 mm   e≦1mm t＞15 mm e≦t/15 또한  e≦2 mm </td> <td> t≦15 mm   e≦1.5 mm t＞15 mm e≦t/10 또한  e≦3 mm </td> <td> 금속제 직각자 금속제 곧은자 틈새 게이지 용접 게이지 </td> <td> <img src="../../assets/edb1ed63683f5fd04031a07fd98632f03161763165d2ad0a223f2f9d59b0d1f3.gif" alt="KCSC image"> </td></tr><tr> <td> 루트간격 (백 가우징) e </td> <td> <img src="../../assets/5fee38769ff02846f036666cbb7e14ea45449d0a789af9b93b67379e03ffa79c.gif" alt="KCSC image"> </td> <td> 아크 수동용접 0≦e≦2.5 mm 서브머지드 아크 자동용접 0≦e≦1 mm 가스실드 아크 반자동용접 0≦e≦2 mm 플럭스 코어드 아크 반자동용접 0≦e≦2 mm </td> <td> 아크 수동용접 0≦e≦4 mm 서브머지드  아크 자동용접 0≦e≦2 mm 가스실드  아크 반자동용접 0≦e≦3 mm 플럭스 코어드 아크 반자동용접 0≦e≦3 mm </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/ee7bc14d6c4e0d51d31cfa306d01ec66ead22ad82bc3113f373a8a78d169ac01.png" alt="KCSC image"> </td></tr><tr> <td> 루트간격 (뒷댐재 부착) <code>\Delta a</code> </td> <td> <img src="../../assets/35c39d06aaf6fb886988b5081aaeaa3c7ef5abe84c9ab542e3e292ff29996a36.gif" alt="KCSC image"> </td> <td> 아크 수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 <code>\Delta a</code>≧-2 mm -2 mm≦<code>\Delta a</code>≦ +2 mm </td> <td> 아크 수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 <code>\Delta a</code>≧-3 mm -3 mm ≦<code>\Delta a</code> ≦ +3 mm </td> <td> 한계 게이지 </td> <td> <img src="../../assets/964f54decb84605db34b636845b9d4a8bc69df38416933896c2136ae48c6be6a.png" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>부표 1.2 제작치수 허용오차 및 가조립 정밀도(건축구조물)(단위 : mm)</caption><tbody><tr> <td> 명칭 </td> <td> 그림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정 기기 </td> <td> 측정방법 </td></tr><tr> <td> T 이음의 틈새 (모살 용접) e </td> <td> <img src="../../assets/a17d234b18521c47e3f79cfda58cfd554a036465f1036e4fe66c70b81d596388.gif" alt="KCSC image"> </td> <td> e≦2 mm </td> <td> e≦3 mm 다만, e가 2 mm를 초과 하는 경우는 사이즈가 e만큼 증가한다. </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/8a50191168e0afa6ddafb83cbca99defb585b4758450c56f025e8ded3c1bdd20.png" alt="KCSC image"> </td></tr><tr> <td> 겹침이음의  틈새  e </td> <td> <img src="../../assets/fa98e4a3ab52c640b37f8ac829f8bd1e7ecc56c42e7d642f7deeda4a1a9e37a7.gif" alt="KCSC image"> </td> <td> e≦2 mm </td> <td> e≦3 mm 다만, e가 2 mm를 초과 하는 경우는 사이즈가 e만큼 증가한다. </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/736ef15bbf9924e3f7b546c2769f9dfb0a863a28dfd0228bf655eed67f0bf181.png" alt="KCSC image"> </td></tr><tr> <td> 맞댐이음의 면차이  e </td> <td> <img src="../../assets/b7cf72f7a9bbd8d649e661039cd31be0f444484b296ebc5018e1cb9c4fc8a722.gif" alt="KCSC image"> </td> <td> t≦15 mm   e≦1mm t＞15 mm e≦t/15 또한  e≦2 mm </td> <td> t≦15 mm   e≦1.5 mm t＞15 mm e≦t/10 또한  e≦3 mm </td> <td> 금속제 직각자 금속제 곧은자 틈새 게이지 용접 게이지 </td> <td> <img src="../../assets/edb1ed63683f5fd04031a07fd98632f03161763165d2ad0a223f2f9d59b0d1f3.gif" alt="KCSC image"> </td></tr><tr> <td> 루트간격 (백 가우징) e </td> <td> <img src="../../assets/5fee38769ff02846f036666cbb7e14ea45449d0a789af9b93b67379e03ffa79c.gif" alt="KCSC image"> </td> <td> 아크 수동용접 0≦e≦2.5 mm 서브머지드 아크 자동용접 0≦e≦1 mm 가스실드 아크 반자동용접 0≦e≦2 mm 플럭스 코어드 아크 반자동용접 0≦e≦2 mm </td> <td> 아크 수동용접 0≦e≦4 mm 서브머지드  아크 자동용접 0≦e≦2 mm 가스실드  아크 반자동용접 0≦e≦3 mm 플럭스 코어드 아크 반자동용접 0≦e≦3 mm </td> <td> 틈새 게이지 </td> <td> <img src="../../assets/ee7bc14d6c4e0d51d31cfa306d01ec66ead22ad82bc3113f373a8a78d169ac01.png" alt="KCSC image"> </td></tr><tr> <td>
 
-<table><tbody><tr> <td> 명 칭 </td> <td> 그 림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정기기 </td> <td> 측정방법 </td></tr><tr> <td> 루트면 <code>\Delta a</code> </td> <td> <img src="../../assets/b55d999b28b4432d6733cdcbe10859c53967990e4311340f855af1dae2095eaf.gif" alt="KCSC image"> </td> <td> 아크수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 뒷댐재 없음   <code>\Delta a</code>≤2 mm 뒷댐재 있음   <code>\Delta a</code>≤2 mm 서브머지드 아크 자동용접  <code>\Delta a</code>≤2 mm </td> <td> 아크수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 뒷댐재 없음   <code>\Delta a</code>≤3 mm 뒷댐재 있음   <code>\Delta a</code>≤3 mm 서브머지드 아크 자동용접  <code>\Delta a</code>≤2 mm </td> <td> 콘벡스 룰 (convex rule) 금속제 곧은자 </td> <td> <img src="../../assets/196348e085d204c3b0a84502ff6ea40dbaa651067b35e7b09dba296094c376ce.png" alt="KCSC image"> </td></tr><tr> <td> 베벨각도 <code>\Delta a</code> </td> <td> <img src="../../assets/eb98a018562e4b69e334746c51298433d23af034bbdda52eeaec619553b94e9e.gif" alt="KCSC image"> </td> <td> <code>\Delta a</code>≥-2.5˚ </td> <td> <code>\Delta a</code>≥-5˚ </td> <td> 용접용 게이지 개선 게이지 </td> <td> <img src="../../assets/d8b4f540a2bbaae63fb9ea984ffec32c3d38161a0f64a6448d66fa2fa864e1a1.png" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 개선각도 <code>\Delta a</code> </td> <td> <img src="../../assets/84b34605ef5e37836b9e36daa046df817b602d5e32131b357d05e203d8b41dbd.gif" alt="KCSC image"> </td> <td> <code>\underline{\Delta a}_1</code>≥-5˚ </td> <td> <code>\underline{\Delta a}_1</code>≥-10˚ </td> <td rowspan="2"> 한계 게이지 </td> <td rowspan="2"> <img src="../../assets/1886b431458626c42de45c8c52b3fc273ab1ba40a5f4b2a7ba634ea929ba1e1f.png" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/d9c93c3a56e5c5e2e2725bd9a6dbcc8ab6543a0a66a3e28390c4f23899ba2d13.gif" alt="KCSC image"> </td> <td> <code>\underline{\Delta a}_2</code>≥-2.5˚ </td> <td> <code>\underline{\Delta a}_2</code>≥-5˚ </td></tr><tr> <td> 가스절단면의 거칠기 </td> <td> <img src="../../assets/af542c1c5aaa21855cdd4df03ee18d8886600348659569a4e9fbfc752a278a3b.png" alt="KCSC image"> </td> <td> 개선내 200 ㎛Ry 자유연단  100 ㎛Ry </td> <td> 개선내 200 ㎛Ry 자유연단  100 ㎛Ry </td> <td>   </td> <td> 모델과의비교   보통은 목측으로판단 </td></tr><tr> <td> 가스절단면의 노치깊이 d </td> <td> <img src="../../assets/7ea9eb06e0e41c8291dc2365b93446263cdf3796cd53ddc03046e702df7db449.png" alt="KCSC image"> </td> <td> 개선내 d≤1mm 자유연단 d≤0.5mm </td> <td> 개선내 d≤2mm 자유연단 d≤1mm </td> <td> 용접용 게이지 </td> <td> 보통은 목측으로판단 </td></tr><tr> <td> 가스절단에 의한 절단연의 직각도 e </td> <td> <img src="../../assets/35b053e1611e5ebac08086d5b79b35ab95b053e4c0f18f35c004ab0b56cacabc.gif" alt="KCSC image"> </td> <td> t≦20 mm e≦1 mm   t＞20 mm e＜t/20 </td> <td> t≦20 mm e≦2 mm   t＞20 mm e＜t/10 </td> <td> 금속제 직각자 틈새 게이지 용접용 게이지 </td> <td>   </td></tr></tbody></table>
+루트간격 (뒷댐재 부착) $`\Delta a`$
+
+</td> <td> <img src="../../assets/35c39d06aaf6fb886988b5081aaeaa3c7ef5abe84c9ab542e3e292ff29996a36.gif" alt="KCSC image"> </td> <td>
+
+아크 수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 $`\Delta a`$≧&#45;2 mm &#45;2 mm≦$`\Delta a`$≦ &#43;2 mm
+
+</td> <td>
+
+아크 수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 $`\Delta a`$≧&#45;3 mm &#45;3 mm ≦$`\Delta a`$ ≦ &#43;3 mm
+
+</td> <td> 한계 게이지 </td> <td> <img src="../../assets/964f54decb84605db34b636845b9d4a8bc69df38416933896c2136ae48c6be6a.png" alt="KCSC image"> </td></tr></tbody></table>
+
+<table><tbody><tr> <td> 명 칭 </td> <td> 그 림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정기기 </td> <td> 측정방법 </td></tr><tr> <td>
+
+루트면 $`\Delta a`$
+
+</td> <td> <img src="../../assets/b55d999b28b4432d6733cdcbe10859c53967990e4311340f855af1dae2095eaf.gif" alt="KCSC image"> </td> <td>
+
+아크수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 뒷댐재 없음 $`\Delta a`$≤2 mm 뒷댐재 있음 $`\Delta a`$≤2 mm 서브머지드 아크 자동용접 $`\Delta a`$≤2 mm
+
+</td> <td>
+
+아크수동용접 가스실드 아크 반자동용접 플럭스 코어드 아크 반자동용접 뒷댐재 없음 $`\Delta a`$≤3 mm 뒷댐재 있음 $`\Delta a`$≤3 mm 서브머지드 아크 자동용접 $`\Delta a`$≤2 mm
+
+</td> <td> 콘벡스 룰 (convex rule) 금속제 곧은자 </td> <td> <img src="../../assets/196348e085d204c3b0a84502ff6ea40dbaa651067b35e7b09dba296094c376ce.png" alt="KCSC image"> </td></tr><tr> <td>
+
+베벨각도 $`\Delta a`$
+
+</td> <td> <img src="../../assets/eb98a018562e4b69e334746c51298433d23af034bbdda52eeaec619553b94e9e.gif" alt="KCSC image"> </td> <td>
+
+$`\Delta a`$≥&#45;2&#46;5˚
+
+</td> <td>
+
+$`\Delta a`$≥&#45;5˚
+
+</td> <td> 용접용 게이지 개선 게이지 </td> <td> <img src="../../assets/d8b4f540a2bbaae63fb9ea984ffec32c3d38161a0f64a6448d66fa2fa864e1a1.png" alt="KCSC image"> </td></tr><tr> <td rowspan="2">
+
+개선각도 $`\Delta a`$
+
+</td> <td> <img src="../../assets/84b34605ef5e37836b9e36daa046df817b602d5e32131b357d05e203d8b41dbd.gif" alt="KCSC image"> </td> <td>
+
+$`\underline{\Delta a}_1`$≥&#45;5˚
+
+</td> <td>
+
+$`\underline{\Delta a}_1`$≥&#45;10˚
+
+</td> <td rowspan="2"> 한계 게이지 </td> <td rowspan="2"> <img src="../../assets/1886b431458626c42de45c8c52b3fc273ab1ba40a5f4b2a7ba634ea929ba1e1f.png" alt="KCSC image"> </td></tr><tr> <td> <img src="../../assets/d9c93c3a56e5c5e2e2725bd9a6dbcc8ab6543a0a66a3e28390c4f23899ba2d13.gif" alt="KCSC image"> </td> <td>
+
+$`\underline{\Delta a}_2`$≥&#45;2&#46;5˚
+
+</td> <td>
+
+$`\underline{\Delta a}_2`$≥&#45;5˚
+
+</td></tr><tr> <td> 가스절단면의 거칠기 </td> <td> <img src="../../assets/af542c1c5aaa21855cdd4df03ee18d8886600348659569a4e9fbfc752a278a3b.png" alt="KCSC image"> </td> <td> 개선내 200 ㎛Ry 자유연단  100 ㎛Ry </td> <td> 개선내 200 ㎛Ry 자유연단  100 ㎛Ry </td> <td>   </td> <td> 모델과의비교   보통은 목측으로판단 </td></tr><tr> <td> 가스절단면의 노치깊이 d </td> <td> <img src="../../assets/7ea9eb06e0e41c8291dc2365b93446263cdf3796cd53ddc03046e702df7db449.png" alt="KCSC image"> </td> <td> 개선내 d≤1mm 자유연단 d≤0.5mm </td> <td> 개선내 d≤2mm 자유연단 d≤1mm </td> <td> 용접용 게이지 </td> <td> 보통은 목측으로판단 </td></tr><tr> <td> 가스절단에 의한 절단연의 직각도 e </td> <td> <img src="../../assets/35b053e1611e5ebac08086d5b79b35ab95b053e4c0f18f35c004ab0b56cacabc.gif" alt="KCSC image"> </td> <td> t≦20 mm e≦1 mm   t＞20 mm e＜t/20 </td> <td> t≦20 mm e≦2 mm   t＞20 mm e＜t/10 </td> <td> 금속제 직각자 틈새 게이지 용접용 게이지 </td> <td>   </td></tr></tbody></table>
 
 <table><tbody><tr> <td> 명칭 </td> <td> 그림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정기기 </td> <td> 측정방법 </td></tr><tr> <td> 가스절단에 의한 절단연의 직각도 e </td> <td> <img src="../../assets/35b053e1611e5ebac08086d5b79b35ab95b053e4c0f18f35c004ab0b56cacabc.gif" alt="KCSC image"> </td> <td> t≦20 mm e≦1 mm   t＞20 mm e＜t/20 </td> <td> t≦20 mm e≦2 mm   t＞20 mm e＜t/10 </td> <td> 금속제 직각자 틈새 게이지 용접용 게이지 </td> <td>   </td></tr><tr> <td> 접합부 어긋남 (다이어프램과 플랜지의 어긋남) e </td> <td> <img src="../../assets/7ad4c12ac85c2031d27c9ea28217a14ec05ec889a65f4020324662af5ae4a603.gif" alt="KCSC image"> </td> <td> t1≧t2 e≦2 t1/15 또한  e≦3 mm   t1＜t2 e≦t1/6 또한  e≦4 mm </td> <td> t1≧t2 e≦t1/5 또한  e≦4 mm   t1＜t2 e≦t1/4 또한  e≦5 mm </td> <td> 콘벡스 룰 틈새 게이지 특정지그 </td> <td> 박스기둥 등의 폐쇄단면에 대하여는 다이어프램 위치가 표면으로부터 확인할 수 있도록 사전에 금긋기가 필요하다.   <img src="../../assets/52111886a4d5ec5aed270d24071df7974dfcbdb24fac1d67a049cc22b352647e.gif" alt="KCSC image"> </td></tr><tr> <td> 용접 조립재 단부의 분균일 e </td> <td> <img src="../../assets/883def5d78d5004360a2a606dc709a51ffa43239c96ce713e4e868041c2630b3.gif" alt="KCSC image"> </td> <td> e≦2 mm </td> <td> e≦3 mm </td> <td> 금속제 직각자 콘벡스 룰 </td> <td> <img src="../../assets/83b3d13f0b93c47f7e5001dcbfd9d57b91a0c2c698dc3850f765bf9dc86859e1.gif" alt="KCSC image"> </td></tr></tbody></table>
 
-<table><caption>부표 1.3 공사현장</caption><tbody><tr> <td> 명 칭 </td> <td colspan="2"> 그  림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정기기 </td> <td> 측정방법 </td></tr><tr> <td> 1) 건물의기울기 e </td> <td colspan="2"> <img src="../../assets/dc228682857c4b2d583b707aec899ef4eb0f18c19fce549e7e0e70a6017b043e.gif" alt="KCSC image"> </td> <td>  e≦<code>\frac{H}{4000}</code>＋7mm     또한 e ≦ 30mm </td> <td> e≦<code>\frac{H}{2500}</code>＋10mm     또한 e ≦ 50mm </td> <td>   </td> <td> 기둥 각 절의 기울기로부터 산출한다.     </td></tr><tr> <td> 2) 건물의굴곡 e </td> <td colspan="2"> <img src="../../assets/ce244c799916d14a3caeb138c58be67132dd1278edc95e5582410daf260482ba.gif" alt="KCSC image"> </td> <td>  e ≦<code>\frac{L}{4000}</code>     또한 e ≦ 20mm </td> <td>  e ≦ <code>\frac{L}{2500}</code>     또한 e ≦ 25mm </td> <td> 피아노선 또는 강제 줄자    금속제 곧은자  </td> <td>  <img src="../../assets/6a6474db06e87ef09e0cd753b7e675c1aba22df68d4f1ab0552912570b4997d1.gif" alt="KCSC image">   네 모퉁이의 기둥 등 미리 결정된 기준 기둥과의 고르지 않음을 측정하여 그 값으로부터 산출한다. </td></tr><tr> <td rowspan="2"> 3) 중심선과앵커볼트위치의어긋남 e </td> <td rowspan="2"> <img src="../../assets/ceebb8beafff0c6c515da9903c8a710421468b94d17283f5d702481219dc2311.gif" alt="KCSC image"> </td> <td>  A 종 </td> <td> －3mm ≦ e    ≦＋3mm </td> <td> －5mm ≦ e    ≦＋5mm </td> <td rowspan="2"> 베이스 플레이트 형판(템 플레이트) 콘벡스 룰 </td> <td rowspan="2"> <img src="../../assets/9a90b875cdecc0f624870738746a4a62c08b3b59a27e1e2693a39d0992888750.gif" alt="KCSC image">   앵커볼트 직경 ＋2mm의 구멍을 뚫은 베이스 플레이트 형판을 만들어, 중심선 먹매김과 베이스 플레이트 형판의 중심선 금긋기선을 맞추어 구멍에 앵커볼트가 들어가도록 조정한다. </td></tr><tr> <td>  B 종 </td> <td> －5mm ≦ e    ≦＋5mm </td> <td> －8mm ≦ e    ≦＋8mm </td></tr><tr> <td> 4) 기둥 끝에붙은 면의높이 <img src="../../assets/7d20d79140b3a0af995495a8f443702d4a2e994ad8106c3b9b98b01b48ff45d3.gif" alt="KCSC image">H </td> <td colspan="2"> <img src="../../assets/f3da417a0598689c5cef4d75dba59501970f55c33b321bbb32bde1ffb675606a.gif" alt="KCSC image"> </td> <td> －3mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋3mm </td> <td> －5mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋5mm </td> <td> 레벨 레이저 레벨 스태프 (표척, staff) </td> <td> <img src="../../assets/18762c2f1696cc56447ae6a633e46d608a3fd4e965bfbfb35dc0a6eb575b27b6.gif" alt="KCSC image">    레벨을 사용하여 각 기둥마다에 4개소 이상 측정한다.     </td></tr><tr> <td> 5) 공사현장이음층의층높이 <img src="../../assets/7d20d79140b3a0af995495a8f443702d4a2e994ad8106c3b9b98b01b48ff45d3.gif" alt="KCSC image">H </td> <td colspan="2"> <img src="../../assets/390afd347b907826be368d5f1bcda15105926a1d713f57af76d28999210c886e.gif" alt="KCSC image"> </td> <td> －5mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋5mm </td> <td> －8mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋8mm </td> <td> 레벨 강제 줄자 </td> <td> <img src="../../assets/b751e2ff999a45005e42cef9106701348e56ddb4dc8b2654c7b494be82209c30.gif" alt="KCSC image">    레벨로 기둥에 기준점을 잡고, A와 B의 치수를 강제 줄자로 측정한다.  </td></tr><tr> <td> 6) 보의 수평도 e </td> <td colspan="2"> <img src="../../assets/d415571ce505d65fd1dc8092aae246feaeee1f84d2ded6ec0f04492b23d1717a.gif" alt="KCSC image"> </td> <td> e≦<code>\frac{L}{1000}</code>＋3mm    또한 e ≦ 10mm </td> <td> e ≦ <code>\frac{L}{700}</code>＋5mm    또한 e ≦ 15mm </td> <td> 레벨 강제 줄자 스태프 </td> <td> <img src="../../assets/af5ae16c7cff84ca8797c0d512a0eaaceec9323fd1ffabe7ddc0a97101c59339.gif" alt="KCSC image">    레벨로 A와 B의 보 높이를 측정한다.      e=B－A </td></tr><tr> <td> 7) 기둥의 기울기 e </td> <td colspan="2"> <img src="../../assets/5645643e3d0d632f4fd689eaca7be73c3f4ce379824a900a91538b79ea1e8f12.gif" alt="KCSC image"> </td> <td>  e≦<code>\frac{H}{1000}</code>    또한 e ≦10mm </td> <td>  e ≦ <code>\frac{H}{700}</code>    또한 e≦15mm </td> <td> 연직트랜싯 타겟트 레이저 연직기   광학 연직기  강제 줄자 금속제 직각자 </td> <td> <img src="../../assets/34ccf148cad476b03b5a097b8f00d6f6c7cc356f00a70d8674251a2c72e8d7d4.gif" alt="KCSC image">     <img src="../../assets/96b86be104ecf20e3f81f9f7f3afafedddd3d8b52633bb2d07e142bc5e8a7d1d.gif" alt="KCSC image"> </td></tr><tr> <td>   </td> <td colspan="2">   </td> <td>   </td> <td>   </td> <td>   </td> <td> <img src="../../assets/ce5665dd3d00861792d7930dd60c2fa251810fdadd9e27e95fed65a4297cf64e.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>부표 1.3 공사현장</caption><tbody><tr> <td> 명 칭 </td> <td colspan="2"> 그  림 </td> <td> 관리허용차 </td> <td> 한계허용차 </td> <td> 측정기기 </td> <td> 측정방법 </td></tr><tr> <td> 1) 건물의기울기 e </td> <td colspan="2"> <img src="../../assets/dc228682857c4b2d583b707aec899ef4eb0f18c19fce549e7e0e70a6017b043e.gif" alt="KCSC image"> </td> <td>
+
+e≦$`\frac{H}{4000}`$＋7mm 또한 e ≦ 30mm
+
+</td> <td>
+
+e≦$`\frac{H}{2500}`$＋10mm 또한 e ≦ 50mm
+
+</td> <td>   </td> <td> 기둥 각 절의 기울기로부터 산출한다.     </td></tr><tr> <td> 2) 건물의굴곡 e </td> <td colspan="2"> <img src="../../assets/ce244c799916d14a3caeb138c58be67132dd1278edc95e5582410daf260482ba.gif" alt="KCSC image"> </td> <td>
+
+e ≦$`\frac{L}{4000}`$ 또한 e ≦ 20mm
+
+</td> <td>
+
+e ≦ $`\frac{L}{2500}`$ 또한 e ≦ 25mm
+
+</td> <td> 피아노선 또는 강제 줄자    금속제 곧은자  </td> <td>  <img src="../../assets/6a6474db06e87ef09e0cd753b7e675c1aba22df68d4f1ab0552912570b4997d1.gif" alt="KCSC image">   네 모퉁이의 기둥 등 미리 결정된 기준 기둥과의 고르지 않음을 측정하여 그 값으로부터 산출한다. </td></tr><tr> <td rowspan="2"> 3) 중심선과앵커볼트위치의어긋남 e </td> <td rowspan="2"> <img src="../../assets/ceebb8beafff0c6c515da9903c8a710421468b94d17283f5d702481219dc2311.gif" alt="KCSC image"> </td> <td>  A 종 </td> <td> －3mm ≦ e    ≦＋3mm </td> <td> －5mm ≦ e    ≦＋5mm </td> <td rowspan="2"> 베이스 플레이트 형판(템 플레이트) 콘벡스 룰 </td> <td rowspan="2"> <img src="../../assets/9a90b875cdecc0f624870738746a4a62c08b3b59a27e1e2693a39d0992888750.gif" alt="KCSC image">   앵커볼트 직경 ＋2mm의 구멍을 뚫은 베이스 플레이트 형판을 만들어, 중심선 먹매김과 베이스 플레이트 형판의 중심선 금긋기선을 맞추어 구멍에 앵커볼트가 들어가도록 조정한다. </td></tr><tr> <td>  B 종 </td> <td> －5mm ≦ e    ≦＋5mm </td> <td> －8mm ≦ e    ≦＋8mm </td></tr><tr> <td> 4) 기둥 끝에붙은 면의높이 <img src="../../assets/7d20d79140b3a0af995495a8f443702d4a2e994ad8106c3b9b98b01b48ff45d3.gif" alt="KCSC image">H </td> <td colspan="2"> <img src="../../assets/f3da417a0598689c5cef4d75dba59501970f55c33b321bbb32bde1ffb675606a.gif" alt="KCSC image"> </td> <td> －3mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋3mm </td> <td> －5mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋5mm </td> <td> 레벨 레이저 레벨 스태프 (표척, staff) </td> <td> <img src="../../assets/18762c2f1696cc56447ae6a633e46d608a3fd4e965bfbfb35dc0a6eb575b27b6.gif" alt="KCSC image">    레벨을 사용하여 각 기둥마다에 4개소 이상 측정한다.     </td></tr><tr> <td> 5) 공사현장이음층의층높이 <img src="../../assets/7d20d79140b3a0af995495a8f443702d4a2e994ad8106c3b9b98b01b48ff45d3.gif" alt="KCSC image">H </td> <td colspan="2"> <img src="../../assets/390afd347b907826be368d5f1bcda15105926a1d713f57af76d28999210c886e.gif" alt="KCSC image"> </td> <td> －5mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋5mm </td> <td> －8mm ≦<img src="../../assets/428b204ee3641d1071d00392071f14b0fe72de1e1e61f85eaecc75bfdf73ee6d.gif" alt="KCSC image">H   ≦＋8mm </td> <td> 레벨 강제 줄자 </td> <td> <img src="../../assets/b751e2ff999a45005e42cef9106701348e56ddb4dc8b2654c7b494be82209c30.gif" alt="KCSC image">    레벨로 기둥에 기준점을 잡고, A와 B의 치수를 강제 줄자로 측정한다.  </td></tr><tr> <td> 6) 보의 수평도 e </td> <td colspan="2"> <img src="../../assets/d415571ce505d65fd1dc8092aae246feaeee1f84d2ded6ec0f04492b23d1717a.gif" alt="KCSC image"> </td> <td>
+
+e≦$`\frac{L}{1000}`$＋3mm 또한 e ≦ 10mm
+
+</td> <td>
+
+e ≦ $`\frac{L}{700}`$＋5mm 또한 e ≦ 15mm
+
+</td> <td> 레벨 강제 줄자 스태프 </td> <td> <img src="../../assets/af5ae16c7cff84ca8797c0d512a0eaaceec9323fd1ffabe7ddc0a97101c59339.gif" alt="KCSC image">    레벨로 A와 B의 보 높이를 측정한다.      e=B－A </td></tr><tr> <td> 7) 기둥의 기울기 e </td> <td colspan="2"> <img src="../../assets/5645643e3d0d632f4fd689eaca7be73c3f4ce379824a900a91538b79ea1e8f12.gif" alt="KCSC image"> </td> <td>
+
+e≦$`\frac{H}{1000}`$ 또한 e ≦10mm
+
+</td> <td>
+
+e ≦ $`\frac{H}{700}`$ 또한 e≦15mm
+
+</td> <td> 연직트랜싯 타겟트 레이저 연직기   광학 연직기  강제 줄자 금속제 직각자 </td> <td> <img src="../../assets/34ccf148cad476b03b5a097b8f00d6f6c7cc356f00a70d8674251a2c72e8d7d4.gif" alt="KCSC image">     <img src="../../assets/96b86be104ecf20e3f81f9f7f3afafedddd3d8b52633bb2d07e142bc5e8a7d1d.gif" alt="KCSC image"> </td></tr><tr> <td>   </td> <td colspan="2">   </td> <td>   </td> <td>   </td> <td>   </td> <td> <img src="../../assets/ce5665dd3d00861792d7930dd60c2fa251810fdadd9e27e95fed65a4297cf64e.gif" alt="KCSC image"> </td></tr></tbody></table>

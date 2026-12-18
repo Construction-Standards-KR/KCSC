@@ -194,7 +194,19 @@ captured_blocks_sha256: "7f71f081e5f5a5ea499ec90dc3b80b413ba682a29a50bee02417976
 
 (2) 현장여건에 따라 토질조사를 실시하고 시험을 통하여 구한 흙의 단위중량, 내부마찰각, 정지토압계수 등의 특성 값을 사용하는 것이 바람직하며, 이 값이 없는 경우에는 다음  표의 값을 사용할 수 있다. 다만, 제시된 값과 상이한 재료를 사용하는 경우에는 사용재료의 특성을 고려하여 구조안전성을 재검토하여야 한다.
 
-<table><caption>표 3.3-1 쌓기 재료 특성</caption><tbody><tr> <td> 구  분 </td> <td> 단위 </td> <td> 토사 </td> <td> 암 </td></tr><tr> <td> 흙의 단위중량(<code>\gamma_t</code>)  </td> <td> kN/m3 </td> <td> 19 </td> <td> 20 </td></tr><tr> <td> 내부마찰각    (<code>\phi</code>)  </td> <td> ° </td> <td> 30 </td> <td> 35 </td></tr><tr> <td> 정지토압계수 (<code>1-\sin(\phi)</code> ) </td> <td>   </td> <td> 0.50 </td> <td> 0.426 </td></tr></tbody></table>
+<table><caption>표 3.3-1 쌓기 재료 특성</caption><tbody><tr> <td> 구  분 </td> <td> 단위 </td> <td> 토사 </td> <td> 암 </td></tr><tr> <td>
+
+흙의 단위중량($`\gamma_t`$)
+
+</td> <td> kN/m3 </td> <td> 19 </td> <td> 20 </td></tr><tr> <td>
+
+내부마찰각    ($`\phi`$)
+
+</td> <td> ° </td> <td> 30 </td> <td> 35 </td></tr><tr> <td>
+
+정지토압계수 ($`1-\sin(\phi)`$ )
+
+</td> <td>   </td> <td> 0.50 </td> <td> 0.426 </td></tr></tbody></table>
 
 ## 4. 구조기준
 
@@ -324,7 +336,11 @@ $`\overline{W}_{\ell}`$ : 암거 내 물 또는 활하중
 
 (1) 재료계수는 각 하중조합에 대해 표 4.3-2에서 주어진 값을 적용하여야 한다.
 
-<table><caption>표 4.3-2 재료계수</caption><tbody><tr> <td> 하중조합 </td> <td> 콘크리트 <code>\phi_c</code> </td> <td> 철근  </td></tr><tr> <td> 극한하중조합-I 사용하중조합-Ⅴ 극단상황하중조합-I </td> <td> 0.65 1.0 1.0 </td> <td> 0.90 1.0 1.0 </td></tr></tbody></table>
+<table><caption>표 4.3-2 재료계수</caption><tbody><tr> <td> 하중조합 </td> <td>
+
+콘크리트 $`\phi_c`$
+
+</td> <td> 철근  </td></tr><tr> <td> 극한하중조합-I 사용하중조합-Ⅴ 극단상황하중조합-I </td> <td> 0.65 1.0 1.0 </td> <td> 0.90 1.0 1.0 </td></tr></tbody></table>
 
 ### 4.4 구조해석
 

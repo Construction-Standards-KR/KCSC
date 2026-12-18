@@ -162,7 +162,23 @@ captured_blocks_sha256: "d1cd64a49448598ef26707988d6294fe3e77427dd98bf021a7a0041
 
 (바)기초부 두께는 기초부 위에 암거를 설치하고 난 뒤 그리고 되메우기를 설치하기 전의 두께이다.
 
-<table><caption>표 3.2-1  표준 쌓기 설치 토양과 최소다짐 요구사항</caption><tbody><tr> <td> 설치 형태 </td> <td> 기초부 두께 </td> <td> 헌치와 바깥쪽 기초부 </td> <td> 아래쪽 측면 되메우기 </td></tr><tr> <td> 유형 1 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 95% SW </td> <td> 90% SW, 95% ML 또는 100% CL </td></tr><tr> <td> 유형 2:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 90% SW 또는 95% ML </td> <td> 85% SW, 90% ML 또는 95% CL </td></tr><tr> <td> 유형 3:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 85% SW, 90% ML 또는 95% CL </td> <td> 85% SW, 90% ML 또는 95% CL </td></tr><tr> <td> 유형 4 </td> <td> 토질기초:기초부 필요 없음 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> CL일 경우 85% CL, 그 외 무다짐 </td> <td> CL일 경우 85% CL,  그 외 무다짐 </td></tr><tr> <td colspan="4"> 주:통일분류법에 의한 흙의 분류기호 SW, ML, CL에 대한 분류방법은 KDS 44 30 00을 참조 </td></tr></tbody></table>
+<table><caption>표 3.2-1  표준 쌓기 설치 토양과 최소다짐 요구사항</caption><tbody><tr> <td> 설치 형태 </td> <td> 기초부 두께 </td> <td> 헌치와 바깥쪽 기초부 </td> <td> 아래쪽 측면 되메우기 </td></tr><tr> <td> 유형 1 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 95% SW </td> <td> 90% SW, 95% ML 또는 100% CL </td></tr><tr> <td> 유형 2:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 90% SW 또는 95% ML </td> <td> 85% SW, 90% ML 또는 95% CL </td></tr><tr> <td> 유형 3:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 85% SW, 90% ML 또는 95% CL </td> <td> 85% SW, 90% ML 또는 95% CL </td></tr><tr> <td> 유형 4 </td> <td>
+
+토질기초:기초부 필요 없음 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> CL일 경우 85% CL, 그 외 무다짐 </td> <td> CL일 경우 85% CL,  그 외 무다짐 </td></tr><tr> <td colspan="4"> 주:통일분류법에 의한 흙의 분류기호 SW, ML, CL에 대한 분류방법은 KDS 44 30 00을 참조 </td></tr></tbody></table>
 
 <table><caption>표 3.2-2  SIDD(Standard Installation Direct Design) 토질 분류표기에 대한 등가 USCS와 AASHTO 토질 분류</caption><tbody><tr> <td rowspan="2"> 표준설치 토질 </td> <td colspan="2"> 대표 토질 종류 </td> <td colspan="2"> 다짐도(%) </td></tr><tr> <td> USCS </td> <td> AASHTO </td> <td> 표준 프록터 (standard proctor) </td> <td> 수정 프록터 (modified proctor) </td></tr><tr> <td> 자갈 Gravelly Sand(SW) </td> <td> SW, SP, GW, GP </td> <td> A1, A3 </td> <td> 100 95 90 85 80 61 </td> <td> 95 90 85 80 75 59 </td></tr><tr> <td> 혼성갯벌 Sandy Silt (ML) </td> <td> GM, SM, ML (75μm체를 20% 미만 통과하는 GC, SC) </td> <td> A2, A4 </td> <td> 100 95 90 85 80 49 </td> <td> 95 90 85 80 75 46 </td></tr><tr> <td rowspan="2"> 실트질 점토 Silty Clay (CL) </td> <td> GL, MH, GC, SC </td> <td> A5, A6 </td> <td> 100 95 90 85 80 45 </td> <td> 90 85 80 75 70 40 </td></tr><tr> <td> CH (헌치와 기초부에는 사용 안됨) </td> <td> A7 </td> <td> 100 95 90 45 </td> <td> 90 85 80 40 </td></tr><tr> <td colspan="5"> 주:USCS와 AASHTO의 토질 종류에 의한 분류방법은 KDS 44 30 00을 참조 </td></tr></tbody></table>
 
@@ -184,7 +200,23 @@ captured_blocks_sha256: "d1cd64a49448598ef26707988d6294fe3e77427dd98bf021a7a0041
 
 (아)기초부 두께는 기초부 위에 암거를 설치하고 난 뒤 그리고 되메우기를 설치하기 전의 두께이다.
 
-<table><caption>표 3.2-3  표준 깍기 설치 토양과 최소다짐 요구사항</caption><tbody><tr> <td> 설치형태 </td> <td> 기초부 두께 </td> <td> 헌치와 바깥쪽 기초부 </td> <td> 아래쪽 측면 되메우기 </td></tr><tr> <td> 유형 1 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 95% SW </td> <td> 90% SW, 95% ML 또는 100% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 2:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 90% SW 또는 95% ML </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 3:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td> 토질기초:<code>B_c</code>/600mm와 80mm 이상 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> 85% SW, 90% ML 또는 95% CL </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 4 </td> <td> 토질기초:기초부  필요 없음 암반기초:<code>B_c</code>/300mm와 150mm 이상 </td> <td> CL일 경우 85% CL, 그 외 무다짐 </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr></tbody></table>
+<table><caption>표 3.2-3  표준 깍기 설치 토양과 최소다짐 요구사항</caption><tbody><tr> <td> 설치형태 </td> <td> 기초부 두께 </td> <td> 헌치와 바깥쪽 기초부 </td> <td> 아래쪽 측면 되메우기 </td></tr><tr> <td> 유형 1 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 95% SW </td> <td> 90% SW, 95% ML 또는 100% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 2:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 90% SW 또는 95% ML </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 3:수평·수직 타원형, 아치형 단면에 사용가능 </td> <td>
+
+토질기초:$`B_c`$/600mm와 80mm 이상 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> 85% SW, 90% ML 또는 95% CL </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr><tr> <td> 유형 4 </td> <td>
+
+토질기초:기초부 필요 없음 암반기초:$`B_c`$/300mm와 150mm 이상
+
+</td> <td> CL일 경우 85% CL, 그 외 무다짐 </td> <td> 85% SW, 90% ML 또는 95% CL, 또는 동급의 경도를 가지는 자연토사 </td></tr></tbody></table>
 
 다.그림 3.2-1부터 그림 3.2-4에 나타낸 토사의 면적과 원형·아치형·타원형 암거 단면의 치수 상세를 만족하여야 한다.
 

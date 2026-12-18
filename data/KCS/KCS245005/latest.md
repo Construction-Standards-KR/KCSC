@@ -92,7 +92,27 @@ captured_blocks_sha256: "c70236152e8f96faeb9c35a1356073f33c1c9b0e16ec1baf98fe4a7
 
 (2) GFRP 보강근의 단면특성은 표 2.1-1을 따른다.
 
-<table><caption>표 2.1-1 GFRP 보강근 단면특성</caption><tbody><tr> <td rowspan="2"> 호칭명 </td> <td colspan="2"> 공칭치수 </td> <td colspan="2"> 측정단면한계 </td> <td rowspan="2"> 최소인장 하중(<code>kN</code>) </td></tr><tr> <td> 공칭지름(<code>mm</code>) </td> <td> 공칭단면적(<code>mm^2</code>) </td> <td> 최소(<code>mm^2</code>) </td> <td> 최대(<code>mm^2</code>) </td></tr><tr> <td> G10 </td> <td> 9.53 </td> <td> 71.33 </td> <td> 67.05 </td> <td> 75.61 </td> <td> 57 </td></tr><tr> <td> G13 </td> <td> 12.7 </td> <td> 126.7 </td> <td> 119.10 </td> <td> 134.30 </td> <td> 101 </td></tr><tr> <td> G16 </td> <td> 15.9 </td> <td> 198.6 </td> <td> 188.67 </td> <td> 208.53 </td> <td> 160 </td></tr><tr> <td> G19 </td> <td> 19.1 </td> <td> 286.5 </td> <td> 272.18 </td> <td> 300.83 </td> <td> 218 </td></tr><tr> <td> G22 </td> <td> 22.2 </td> <td> 387.1 </td> <td> 367.75 </td> <td> 406.46 </td> <td> 294 </td></tr><tr> <td> G25 </td> <td> 25.4 </td> <td> 506.7 </td> <td> 481.37 </td> <td> 532.04 </td> <td> 385 </td></tr><tr> <td> G29 </td> <td> 28.6 </td> <td> 642.4 </td> <td> 616.70 </td> <td> 668.10 </td> <td> 493 </td></tr><tr> <td> G32 </td> <td> 31.8 </td> <td> 794.2 </td> <td> 762.43 </td> <td> 825.97 </td> <td> 610 </td></tr></tbody></table>
+<table><caption>표 2.1-1 GFRP 보강근 단면특성</caption><tbody><tr> <td rowspan="2"> 호칭명 </td> <td colspan="2"> 공칭치수 </td> <td colspan="2"> 측정단면한계 </td> <td rowspan="2">
+
+최소인장 하중($`kN`$)
+
+</td></tr><tr> <td>
+
+공칭지름($`mm`$)
+
+</td> <td>
+
+공칭단면적($`mm^2`$)
+
+</td> <td>
+
+최소($`mm^2`$)
+
+</td> <td>
+
+최대($`mm^2`$)
+
+</td></tr><tr> <td> G10 </td> <td> 9.53 </td> <td> 71.33 </td> <td> 67.05 </td> <td> 75.61 </td> <td> 57 </td></tr><tr> <td> G13 </td> <td> 12.7 </td> <td> 126.7 </td> <td> 119.10 </td> <td> 134.30 </td> <td> 101 </td></tr><tr> <td> G16 </td> <td> 15.9 </td> <td> 198.6 </td> <td> 188.67 </td> <td> 208.53 </td> <td> 160 </td></tr><tr> <td> G19 </td> <td> 19.1 </td> <td> 286.5 </td> <td> 272.18 </td> <td> 300.83 </td> <td> 218 </td></tr><tr> <td> G22 </td> <td> 22.2 </td> <td> 387.1 </td> <td> 367.75 </td> <td> 406.46 </td> <td> 294 </td></tr><tr> <td> G25 </td> <td> 25.4 </td> <td> 506.7 </td> <td> 481.37 </td> <td> 532.04 </td> <td> 385 </td></tr><tr> <td> G29 </td> <td> 28.6 </td> <td> 642.4 </td> <td> 616.70 </td> <td> 668.10 </td> <td> 493 </td></tr><tr> <td> G32 </td> <td> 31.8 </td> <td> 794.2 </td> <td> 762.43 </td> <td> 825.97 </td> <td> 610 </td></tr></tbody></table>
 
 (3) GFRP 보강근은 이형의 봉상 형태로 하되, 형상의 규격과 관계없이 콘크리트에 대한 인발 부착강도는 KDS 24 50 05 (3.2.2.3) 을 따른다. 인장강도, 탄성계수, 파괴변형률 등 역학적 특성은 표 2.1-2를 표준으로 한다.
 
@@ -108,7 +128,11 @@ captured_blocks_sha256: "c70236152e8f96faeb9c35a1356073f33c1c9b0e16ec1baf98fe4a7
 
 (1) GFRP 보강근 고임재 및 간격재의 표준은 표 2.2-1에 따른다.
 
-<table><caption>표 2.2-1 GFRP 보강근 고임재 및 간격재 표준</caption><tbody><tr> <td> 부위 </td> <td> 종류 </td> <td> 수량 또는 배치간격 </td></tr><tr> <td> 기초 </td> <td> 절연재, 콘크리트 </td> <td>  8 개 / 4 <code>m^2</code>, 20 개 / 16 <code>m^2</code> </td></tr><tr> <td> 지중보 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 1.5 m, 단부는 1.5 m 이내 </td></tr><tr> <td> 보 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 1.5 m, 단부는 1.5 m 이내 </td></tr><tr> <td> 슬래브 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 상·하부 GFRP 보강근 각각 가로 세로 1 m </td></tr></tbody></table>
+<table><caption>표 2.2-1 GFRP 보강근 고임재 및 간격재 표준</caption><tbody><tr> <td> 부위 </td> <td> 종류 </td> <td> 수량 또는 배치간격 </td></tr><tr> <td> 기초 </td> <td> 절연재, 콘크리트 </td> <td>
+
+8 개 / 4 $`m^2`$, 20 개 / 16 $`m^2`$
+
+</td></tr><tr> <td> 지중보 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 1.5 m, 단부는 1.5 m 이내 </td></tr><tr> <td> 보 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 1.5 m, 단부는 1.5 m 이내 </td></tr><tr> <td> 슬래브 </td> <td> 절연재, 콘크리트 </td> <td>  간격은 상·하부 GFRP 보강근 각각 가로 세로 1 m </td></tr></tbody></table>
 
 (2) GFRP 보강근 고임재 및 간격재는 전기가 통하지 않는 재료를 이용하여 제작된 제품을 사용하여야 한다. 단, 철 성분이 포함된 지지물은 반드시 에폭시나 폴리머 등의 절연재를 이용하여 코팅하여야 한다.
 
@@ -128,7 +152,11 @@ captured_blocks_sha256: "c70236152e8f96faeb9c35a1356073f33c1c9b0e16ec1baf98fe4a7
 
 (2) GFRP 보강근의 자재 선정단계에서 확인하여야 할 품질 항목과 현장에 반입된 자재에 대해 실시해야 하는 품질 검사 항목, 시험 및 검사 방법, 판정 기준 등은 표 2.4-1을 표준으로 한다.
 
-<table><caption>표 2.4-1 GFRP 보강근의 품질 확인 및 검사 표준</caption><tbody><tr> <td> 구분 </td> <td> 항목 </td> <td> 상세 </td> <td> 검사시기 및 시험빈도 </td> <td> 시험 및 검사 방법 </td> <td> 판정기준 </td></tr><tr> <td rowspan="12"> 자재 선정단계 품질확인 </td> <td rowspan="2"> 단면특성 </td> <td> 공칭단면적 </td> <td rowspan="12"> - 선정 전 - 제작사별 - 제품규격별 </td> <td rowspan="9"> KS F ISO 10406-1 </td> <td rowspan="2"> 표 2.1-2에 따름 </td></tr><tr> <td> 공칭지름 </td></tr><tr> <td rowspan="2"> 인장특성 </td> <td> 극한인장강도 </td> <td> G19 미만 : 850 MPa 이상 G19 이상 : 800 MPa 이상  </td></tr><tr> <td> 탄성계수 </td> <td> ≥ 45 GPa </td></tr><tr> <td> 부착력 </td> <td> 부착강도 </td> <td> ≥ 10 MPa </td></tr><tr> <td rowspan="2"> 내알카리성 </td> <td> 극한인장강도 </td> <td> G19 미만 : 680 MPa 이상 G19 이상 : 640 MPa 이상  </td></tr><tr> <td> 탄성계수 </td> <td> ≥ 40 GPa </td></tr><tr> <td> 밀도 </td> <td> kg/m3 </td> <td> 1,900∼2,200 </td></tr><tr> <td> 온도팽창계수 </td> <td> 종방향온도팽창계수 </td> <td> 6.0∼10.0(<code>\times 10^{-6}/^\circ\text{C}</code>) </td></tr><tr> <td> 굽힘부 성능 시험 </td> <td> 극한인장강도 </td> <td> ASTM D7914/ D7914M-21 </td> <td> F19 미만 : 300 MPa 이상 F19 이상 : 280 MPa 이상 </td></tr><tr> <td> 유리함유량 </td> <td> 중량비 </td> <td> KS M ISO 1172 </td> <td> ≥ 75 % </td></tr><tr> <td> 유리전이 온도 </td> <td> 수지의 유리전이온도 </td> <td> KS M ISO 11357-2 / KS M ISO 11359-2 </td> <td> ≥ 100 ℃ </td></tr><tr> <td rowspan="5"> 현장 반입된 자재의 품질 검사 </td> <td rowspan="2"> 단면특성 </td> <td> 공칭단면적 </td> <td rowspan="5"> - 최초 반입 시 1회, 그 후 2개월마다 - 제작사별 - 제품규격별 </td> <td rowspan="4"> KS F ISO 10406-1 </td> <td rowspan="5"> 상동 </td></tr><tr> <td> 공칭지름 </td></tr><tr> <td rowspan="2"> 인장특성 탄성계수 </td> <td> 극한인장강도 </td></tr><tr> <td> 탄성계수 </td></tr><tr> <td> 유리함유량 </td> <td> 중량비 </td> <td> KS M ISO 1172 </td></tr></tbody></table>
+<table><caption>표 2.4-1 GFRP 보강근의 품질 확인 및 검사 표준</caption><tbody><tr> <td> 구분 </td> <td> 항목 </td> <td> 상세 </td> <td> 검사시기 및 시험빈도 </td> <td> 시험 및 검사 방법 </td> <td> 판정기준 </td></tr><tr> <td rowspan="12"> 자재 선정단계 품질확인 </td> <td rowspan="2"> 단면특성 </td> <td> 공칭단면적 </td> <td rowspan="12"> - 선정 전 - 제작사별 - 제품규격별 </td> <td rowspan="9"> KS F ISO 10406-1 </td> <td rowspan="2"> 표 2.1-2에 따름 </td></tr><tr> <td> 공칭지름 </td></tr><tr> <td rowspan="2"> 인장특성 </td> <td> 극한인장강도 </td> <td> G19 미만 : 850 MPa 이상 G19 이상 : 800 MPa 이상  </td></tr><tr> <td> 탄성계수 </td> <td> ≥ 45 GPa </td></tr><tr> <td> 부착력 </td> <td> 부착강도 </td> <td> ≥ 10 MPa </td></tr><tr> <td rowspan="2"> 내알카리성 </td> <td> 극한인장강도 </td> <td> G19 미만 : 680 MPa 이상 G19 이상 : 640 MPa 이상  </td></tr><tr> <td> 탄성계수 </td> <td> ≥ 40 GPa </td></tr><tr> <td> 밀도 </td> <td> kg/m3 </td> <td> 1,900∼2,200 </td></tr><tr> <td> 온도팽창계수 </td> <td> 종방향온도팽창계수 </td> <td>
+
+6&#46;0∼10&#46;0($`\times 10^{-6}/^\circ\text{C}`$)
+
+</td></tr><tr> <td> 굽힘부 성능 시험 </td> <td> 극한인장강도 </td> <td> ASTM D7914/ D7914M-21 </td> <td> F19 미만 : 300 MPa 이상 F19 이상 : 280 MPa 이상 </td></tr><tr> <td> 유리함유량 </td> <td> 중량비 </td> <td> KS M ISO 1172 </td> <td> ≥ 75 % </td></tr><tr> <td> 유리전이 온도 </td> <td> 수지의 유리전이온도 </td> <td> KS M ISO 11357-2 / KS M ISO 11359-2 </td> <td> ≥ 100 ℃ </td></tr><tr> <td rowspan="5"> 현장 반입된 자재의 품질 검사 </td> <td rowspan="2"> 단면특성 </td> <td> 공칭단면적 </td> <td rowspan="5"> - 최초 반입 시 1회, 그 후 2개월마다 - 제작사별 - 제품규격별 </td> <td rowspan="4"> KS F ISO 10406-1 </td> <td rowspan="5"> 상동 </td></tr><tr> <td> 공칭지름 </td></tr><tr> <td rowspan="2"> 인장특성 탄성계수 </td> <td> 극한인장강도 </td></tr><tr> <td> 탄성계수 </td></tr><tr> <td> 유리함유량 </td> <td> 중량비 </td> <td> KS M ISO 1172 </td></tr></tbody></table>
 
 주) 현장 반입 자재의 품질검사에 관한 세부 시행 방안은 발주자별로 결정한다.
 

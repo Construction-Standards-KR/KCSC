@@ -231,9 +231,15 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 사용기간</td>
 <td>
-인장재 극한하중(<code>T_H</code>)에 대하여</td>
+
+인장재 극한하중($`T_H`$)에 대하여
+
+</td>
 <td>
-인장재 항복하중(<code>T_R</code>)에 대하여</td>
+
+인장재 항복하중($`T_R`$)에 대하여
+
+</td>
 </tr>
 <tr>
 <td colspan="2">
@@ -241,9 +247,15 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 미만</td>
 <td>
-0.65<code>T_w</code></td>
+
+0&#46;65$`T_w`$
+
+</td>
 <td>
-0.80<code>T_x</code></td>
+
+0&#46;80$`T_x`$
+
+</td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -253,9 +265,15 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 이상</td>
 <td>
-0.60<code>T_w</code></td>
+
+0&#46;60$`T_w`$
+
+</td>
 <td>
-0.75<code>T_x</code></td>
+
+0&#46;75$`T_x`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -263,9 +281,15 @@ captured_blocks_sha256: "2a071ea1f21ed511f947e04bf87e6c4b4be25f1bf25ec7645082df8
 <td>
 2년 이상</td>
 <td>
-0.75<code>T_w</code></td>
+
+0&#46;75$`T_w`$
+
+</td>
 <td>
-0.90<code>T_x</code></td>
+
+0&#46;90$`T_x`$
+
+</td>
 </tr>
 </tbody>
 </table>

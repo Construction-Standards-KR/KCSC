@@ -142,7 +142,35 @@ $`\lambda`$    : 기둥 세장비
 
 (2) 부재설계시 설계기준 전단 및 압축 재료강도는 인장항복강도 $`F_{iy}`$로부터 표 1.6-1에 따라 결정한다.
 
-<table><caption>표 1.6-1 설계기준 전단 및 압축 재료강도</caption><tbody><tr> <td colspan="2"> 설계기준 재료강도 </td> <td> 값 </td></tr><tr> <td colspan="2"> 전단항복강도 <code>F_{sy}</code> </td> <td> 0.6<code>F_{iy}</code> </td></tr><tr> <td colspan="2"> 전단극한강도 <code>F_{su}</code> </td> <td> 0.6<code>F_{iu}</code> </td></tr><tr> <td rowspan="2"> 압축항복강도 <code>F_{cy}</code> </td> <td> 비용접-H 템퍼재료 </td> <td> 0.9<code>F_{iy}</code> </td></tr><tr> <td> 나머지 모든 재료 </td> <td> <code>F_{iy}</code> </td></tr></tbody></table>
+<table><caption>표 1.6-1 설계기준 전단 및 압축 재료강도</caption><tbody><tr> <td colspan="2"> 설계기준 재료강도 </td> <td> 값 </td></tr><tr> <td colspan="2">
+
+전단항복강도 $`F_{sy}`$
+
+</td> <td>
+
+0&#46;6$`F_{iy}`$
+
+</td></tr><tr> <td colspan="2">
+
+전단극한강도 $`F_{su}`$
+
+</td> <td>
+
+0&#46;6$`F_{iu}`$
+
+</td></tr><tr> <td rowspan="2">
+
+압축항복강도 $`F_{cy}`$
+
+</td> <td> 비용접-H 템퍼재료 </td> <td>
+
+0&#46;9$`F_{iy}`$
+
+</td></tr><tr> <td> 나머지 모든 재료 </td> <td>
+
+$`F_{iy}`$
+
+</td></tr></tbody></table>
 
 (3) 안정성 설계는 4.6에 따른다.
 
@@ -150,11 +178,171 @@ $`\lambda`$    : 기둥 세장비
 
 (1) 좌굴계수 $`B`$, $`D`$과 $`C`$는 표 1.6-2과 표 1.6-3에 따른다. 후좌굴계수 $`k_1`$과 $`k_2`$는 표 1.6-4에 따른다.
 
-<table><caption>표 1.6-2 열처리 명칭이 O, H, T1, T2, T2, T4로 시작하는 제품의 좌굴계수 공식</caption><tbody><tr> <td> 부재와 응력 종류 </td> <td> Y절편 (MPa) </td> <td> 기울기 </td> <td> 교차점 </td></tr><tr> <td> 기둥과 보 플랜지 압축 </td> <td> <code>B_c = F_{cy}\left(1 + \left(\frac{F_{cy}}{6900}\right)^{1/2}\right)</code> </td> <td> <code>D_c = \frac{B_c}{20}\left(\frac{6 B_c}{E}\right)^{1/2}</code> </td> <td> <code>C_c = \frac{2 B_c}{3 D_c}</code> </td></tr><tr> <td> 평판 요소의  축방향 압축 </td> <td> <code>B_p = F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{14.5}\right)</code> </td> <td> <code>D_p = \frac{B_p}{20}\left(\frac{6 B_p}{E}\right)^{1/2}</code> </td> <td> <code>C_p = \frac{2 B_p}{3 D_p}</code> </td></tr><tr> <td> 곡면 요소의  축방향 압축 </td> <td> <code>B_t = F_{cy}\left(1 + \frac{(F_{cy})^{1/5}}{8.5}\right)</code> </td> <td> <code>D_t = \frac{B_t}{3.7}\left(\frac{B_t}{E}\right)^{1/3}</code> </td> <td> <code>C_{\ddagger}</code>1) </td></tr><tr> <td> 평판 요소의  휨압축 </td> <td> <code>B_{br} = 1.3 F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{13.3}\right)</code> </td> <td> <code>D_{br} = \frac{B_{br}}{20}\left(\frac{6 B_{br}}{E}\right)^{1/2}</code> </td> <td> <code>C_{br} = \frac{2 B_{br}}{3 D_{br}}</code> </td></tr><tr> <td> 곡면 요소의  휨압축 </td> <td> <code>B_{tb} = 1.5 F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{8.5} \right)</code> </td> <td> <code>D_{tb} = \frac{B_{tb}}{2.7} \left( \frac{B_{tb}}{E} \right)^{1/3}</code> </td> <td> <code>C_{tb} = \left( \frac{B_{tb} - B_t}{D_{tb} - D_t} \right)^2</code> </td></tr><tr> <td> 평판 요소의  전단 </td> <td> <code>B_s = \frac{F_{ty}}{\sqrt{3}} \left( 1 + \frac{(F_{ty} / \sqrt{3})^{1/3}}{11.8} \right)</code> </td> <td> <code>D_s = \frac{B_s}{20} \left( \frac{6 B_s}{E} \right)^{1/2}</code> </td> <td> <code>C_s = \frac{2 B_s}{3 D_s}</code> </td></tr><tr> <td colspan="4"> 주 1) <code>C_{\ddagger}</code>는 탄성과 비탄성좌굴에 기반한 한계상태응력 곡선이나 시행착오방법을 통해서 결정한다.  </td></tr></tbody></table>
+<table><caption>표 1.6-2 열처리 명칭이 O, H, T1, T2, T2, T4로 시작하는 제품의 좌굴계수 공식</caption><tbody><tr> <td> 부재와 응력 종류 </td> <td> Y절편 (MPa) </td> <td> 기울기 </td> <td> 교차점 </td></tr><tr> <td> 기둥과 보 플랜지 압축 </td> <td>
 
-<table><caption>표 1.6-3 열처리 명칭이 T5, T6, T7, T8, T9로 시작하는 제품의 좌굴계수 공식</caption><tbody><tr> <td> 부재와 응력 종류 </td> <td> Y절편 (MPa) </td> <td> 기울기 </td> <td> 교차점 </td></tr><tr> <td> 기둥과 보 플랜지 압축 </td> <td> <code>B_c = F_{cy} \left( 1 + \left( \frac{F_{cy}}{15510} \right)^{1/2} \right)</code> </td> <td> <code>D_c = \frac{B_c}{10} \left( \frac{B_c}{E} \right)^{1/2}</code> </td> <td> <code>C_c = 0.41 \frac{B_c}{D_c}</code> </td></tr><tr> <td> 평판 요소의  축방향 압축 </td> <td> <code>B_p = F_{cy} \left( 1 + \frac{(F_{cy})^{1/3}}{21.7} \right)</code> </td> <td> <code>D_p = \frac{B_p}{10} \left( \frac{B_p}{E} \right)^{1/2}</code> </td> <td> <code>C_p = 0.41 \frac{B_p}{D_p}</code> </td></tr><tr> <td> 곡면 요소의  축방향 압축 </td> <td> <code>B_t = F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{12.8} \right)</code> </td> <td> <code>D_t = \frac{B_t}{4.5} \left( \frac{B_t}{E} \right)^{1/3}</code> </td> <td> <code>C_{\ddagger}</code>1) </td></tr><tr> <td> 평판 요소의  휨압축 </td> <td> <code>B_{br} = 1.3 F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{13.3}\right)</code> </td> <td> <code>D_{br} = \frac{B_{br}}{20}\left(\frac{6 B_{br}}{E}\right)^{1/2}</code> </td> <td> <code>C_{br} = \frac{2 B_{br}}{3 D_{br}}</code> </td></tr><tr> <td> 곡면 요소의  휨압축 </td> <td> <code>B_{tb} = 1.5 F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{12.8} \right)</code> </td> <td> <code>D_{tb} = \frac{B_{tb}}{2.7} \left( \frac{B_{tb}}{E} \right)^{1/3}</code> </td> <td> <code>C_{tb} = \left( \frac{B_{tb} - B_t}{D_{tb} - D_t} \right)^2</code> </td></tr><tr> <td> 평판 요소의  전단 </td> <td> <code>B_s = \frac{F_{ty}}{\sqrt{3}} \left( 1 + \frac{(F_{ty} / \sqrt{3})^{1/3}}{17.7} \right)</code> </td> <td> <code>D_s = \frac{B_s}{10} \left( \frac{B_s}{E} \right)^{1/2}</code> </td> <td> <code>C_s = 0.41 \frac{B_s}{D_s}</code> </td></tr><tr> <td colspan="4"> 주 1) <code>C_{\ddagger}</code>는 탄성과 비탄성좌굴에 기반한 한계상태응력 곡선이나 시행착오방법을 통해서 결정한다. </td></tr></tbody></table>
+$`B_c = F_{cy}\left(1 + \left(\frac{F_{cy}}{6900}\right)^{1/2}\right)`$
 
-<table><caption>표 1.6-4 좌굴후계수</caption><tbody><tr> <td> 부재의 종류 </td> <td> <code>k_1</code> </td> <td> <code>k_2</code> </td></tr><tr> <td> 압축을 받는 평판 부재 중 템퍼구분이 O, H, T1, T2, T2, T4인 경우, 전열처리 중 용접의 영향을 받는 구간 </td> <td> 0.50 </td> <td> 2.04 </td></tr><tr> <td> 압축을 받는 평판 부재 중 템퍼구분이 T5, T6, T7, T8, T9인 경우 </td> <td> 0.35 </td> <td> 2.27 </td></tr><tr> <td> 평판 부재의 휨 </td> <td> 0.50 </td> <td> 2.04 </td></tr></tbody></table>
+</td> <td>
+
+$`D_c = \frac{B_c}{20}\left(\frac{6 B_c}{E}\right)^{1/2}`$
+
+</td> <td>
+
+$`C_c = \frac{2 B_c}{3 D_c}`$
+
+</td></tr><tr> <td> 평판 요소의  축방향 압축 </td> <td>
+
+$`B_p = F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{14.5}\right)`$
+
+</td> <td>
+
+$`D_p = \frac{B_p}{20}\left(\frac{6 B_p}{E}\right)^{1/2}`$
+
+</td> <td>
+
+$`C_p = \frac{2 B_p}{3 D_p}`$
+
+</td></tr><tr> <td> 곡면 요소의  축방향 압축 </td> <td>
+
+$`B_t = F_{cy}\left(1 + \frac{(F_{cy})^{1/5}}{8.5}\right)`$
+
+</td> <td>
+
+$`D_t = \frac{B_t}{3.7}\left(\frac{B_t}{E}\right)^{1/3}`$
+
+</td> <td>
+
+$`C_{\ddagger}`$1)
+
+</td></tr><tr> <td> 평판 요소의  휨압축 </td> <td>
+
+$`B_{br} = 1.3 F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{13.3}\right)`$
+
+</td> <td>
+
+$`D_{br} = \frac{B_{br}}{20}\left(\frac{6 B_{br}}{E}\right)^{1/2}`$
+
+</td> <td>
+
+$`C_{br} = \frac{2 B_{br}}{3 D_{br}}`$
+
+</td></tr><tr> <td> 곡면 요소의  휨압축 </td> <td>
+
+$`B_{tb} = 1.5 F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{8.5} \right)`$
+
+</td> <td>
+
+$`D_{tb} = \frac{B_{tb}}{2.7} \left( \frac{B_{tb}}{E} \right)^{1/3}`$
+
+</td> <td>
+
+$`C_{tb} = \left( \frac{B_{tb} - B_t}{D_{tb} - D_t} \right)^2`$
+
+</td></tr><tr> <td> 평판 요소의  전단 </td> <td>
+
+$`B_s = \frac{F_{ty}}{\sqrt{3}} \left( 1 + \frac{(F_{ty} / \sqrt{3})^{1/3}}{11.8} \right)`$
+
+</td> <td>
+
+$`D_s = \frac{B_s}{20} \left( \frac{6 B_s}{E} \right)^{1/2}`$
+
+</td> <td>
+
+$`C_s = \frac{2 B_s}{3 D_s}`$
+
+</td></tr><tr> <td colspan="4">
+
+주 1) $`C_{\ddagger}`$는 탄성과 비탄성좌굴에 기반한 한계상태응력 곡선이나 시행착오방법을 통해서 결정한다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 1.6-3 열처리 명칭이 T5, T6, T7, T8, T9로 시작하는 제품의 좌굴계수 공식</caption><tbody><tr> <td> 부재와 응력 종류 </td> <td> Y절편 (MPa) </td> <td> 기울기 </td> <td> 교차점 </td></tr><tr> <td> 기둥과 보 플랜지 압축 </td> <td>
+
+$`B_c = F_{cy} \left( 1 + \left( \frac{F_{cy}}{15510} \right)^{1/2} \right)`$
+
+</td> <td>
+
+$`D_c = \frac{B_c}{10} \left( \frac{B_c}{E} \right)^{1/2}`$
+
+</td> <td>
+
+$`C_c = 0.41 \frac{B_c}{D_c}`$
+
+</td></tr><tr> <td> 평판 요소의  축방향 압축 </td> <td>
+
+$`B_p = F_{cy} \left( 1 + \frac{(F_{cy})^{1/3}}{21.7} \right)`$
+
+</td> <td>
+
+$`D_p = \frac{B_p}{10} \left( \frac{B_p}{E} \right)^{1/2}`$
+
+</td> <td>
+
+$`C_p = 0.41 \frac{B_p}{D_p}`$
+
+</td></tr><tr> <td> 곡면 요소의  축방향 압축 </td> <td>
+
+$`B_t = F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{12.8} \right)`$
+
+</td> <td>
+
+$`D_t = \frac{B_t}{4.5} \left( \frac{B_t}{E} \right)^{1/3}`$
+
+</td> <td>
+
+$`C_{\ddagger}`$1)
+
+</td></tr><tr> <td> 평판 요소의  휨압축 </td> <td>
+
+$`B_{br} = 1.3 F_{cy}\left(1 + \frac{(F_{cy})^{1/3}}{13.3}\right)`$
+
+</td> <td>
+
+$`D_{br} = \frac{B_{br}}{20}\left(\frac{6 B_{br}}{E}\right)^{1/2}`$
+
+</td> <td>
+
+$`C_{br} = \frac{2 B_{br}}{3 D_{br}}`$
+
+</td></tr><tr> <td> 곡면 요소의  휨압축 </td> <td>
+
+$`B_{tb} = 1.5 F_{cy} \left( 1 + \frac{(F_{cy})^{1/5}}{12.8} \right)`$
+
+</td> <td>
+
+$`D_{tb} = \frac{B_{tb}}{2.7} \left( \frac{B_{tb}}{E} \right)^{1/3}`$
+
+</td> <td>
+
+$`C_{tb} = \left( \frac{B_{tb} - B_t}{D_{tb} - D_t} \right)^2`$
+
+</td></tr><tr> <td> 평판 요소의  전단 </td> <td>
+
+$`B_s = \frac{F_{ty}}{\sqrt{3}} \left( 1 + \frac{(F_{ty} / \sqrt{3})^{1/3}}{17.7} \right)`$
+
+</td> <td>
+
+$`D_s = \frac{B_s}{10} \left( \frac{B_s}{E} \right)^{1/2}`$
+
+</td> <td>
+
+$`C_s = 0.41 \frac{B_s}{D_s}`$
+
+</td></tr><tr> <td colspan="4">
+
+주 1) $`C_{\ddagger}`$는 탄성과 비탄성좌굴에 기반한 한계상태응력 곡선이나 시행착오방법을 통해서 결정한다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 1.6-4 좌굴후계수</caption><tbody><tr> <td> 부재의 종류 </td> <td>
+
+$`k_1`$
+
+</td> <td>
+
+$`k_2`$
+
+</td></tr><tr> <td> 압축을 받는 평판 부재 중 템퍼구분이 O, H, T1, T2, T2, T4인 경우, 전열처리 중 용접의 영향을 받는 구간 </td> <td> 0.50 </td> <td> 2.04 </td></tr><tr> <td> 압축을 받는 평판 부재 중 템퍼구분이 T5, T6, T7, T8, T9인 경우 </td> <td> 0.35 </td> <td> 2.27 </td></tr><tr> <td> 평판 부재의 휨 </td> <td> 0.50 </td> <td> 2.04 </td></tr></tbody></table>
 
 #### 1.6.5 요소 강도
 
@@ -186,7 +374,47 @@ $`A_a`$    : 요소의 전단면적
 
 일단구속 평판요소가 균일한 압축 하중을 받을 때의 압축강도 $`F_c`$는 표 1.6-5에 의해 결정한다.
 
-<table><caption>표 1.6-5 일단구속 평판요소에 대한 압축강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{cy}</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_p - 5.0 D_p b/t</code> </td> <td> <code>\lambda_1 \le b/t \le \lambda_2</code> </td></tr><tr> <td colspan="3"> 좌굴모드의 축이 중립축과 상이한 기둥 </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\frac{\pi^2 E}{(5.0 b/t)^2}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr><tr> <td colspan="3"> 모든 기둥과 보 </td></tr><tr> <td> 좌굴후 </td> <td> <code>\frac{k_c \sqrt{B_p E}}{5.0 b/t}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>표 1.6-5 일단구속 평판요소에 대한 압축강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{cy}`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_p - 5.0 D_p b/t`$
+
+</td> <td>
+
+$`\lambda_1 \le b/t \le \lambda_2`$
+
+</td></tr><tr> <td colspan="3"> 좌굴모드의 축이 중립축과 상이한 기둥 </td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\frac{\pi^2 E}{(5.0 b/t)^2}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr><tr> <td colspan="3"> 모든 기둥과 보 </td></tr><tr> <td> 좌굴후 </td> <td>
+
+$`\frac{k_c \sqrt{B_p E}}{5.0 b/t}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -202,7 +430,39 @@ $`\lambda_2 = \frac{k_1 B_p}{5.0 D_p}`$(좌굴후 경우)                       
 
 양단구속 평판요소가 균일한 압축 하중을 받을 때의 압축강도 $`F_c`$는 표 1.6-6에 의해 결정한다.
 
-<table><caption>    표 1.6-6 양단구속 평판요소에 대한 압축강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{cy}</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_p - 1.6 D_p b/t</code> </td> <td> <code>\lambda_1 \le b/t \le \lambda_2</code> </td></tr><tr> <td> 좌굴후 </td> <td> <code>\frac{k_c \sqrt{B_p E}}{1.6 b/t}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>    표 1.6-6 양단구속 평판요소에 대한 압축강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{cy}`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_p - 1.6 D_p b/t`$
+
+</td> <td>
+
+$`\lambda_1 \le b/t \le \lambda_2`$
+
+</td></tr><tr> <td> 좌굴후 </td> <td>
+
+$`\frac{k_c \sqrt{B_p E}}{1.6 b/t}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -244,7 +504,39 @@ $`A_{ac}`$    : 요소의 전단면적 중 압축을 받는 면적
 
 양단구속 또는 압축단구속-인장단자유 평판요소의 휨압축강도 $`F_b`$는 표 1.6-7에 의해 결정한다.
 
-<table><caption>    표 1.6-7 양단구속 또는 압축단구속-인장단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>1.5 F_a</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_{\tau} - m D_{\tau} b/t</code> </td> <td> <code>\lambda_1 \le b/t \le \lambda_2</code> </td></tr><tr> <td> 좌굴후 </td> <td> <code>\frac{k_c \sqrt{B_{\tau} E}}{m b/t}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>    표 1.6-7 양단구속 또는 압축단구속-인장단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`1.5 F_a`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_{\tau} - m D_{\tau} b/t`$
+
+</td> <td>
+
+$`\lambda_1 \le b/t \le \lambda_2`$
+
+</td></tr><tr> <td> 좌굴후 </td> <td>
+
+$`\frac{k_c \sqrt{B_{\tau} E}}{m b/t}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -270,7 +562,39 @@ $`c_0`$ : 중심축에서 반대편 연단까지의 거리
 
 인장단구속-압축단자유인 평판 요소의 휨압축강도 $`F_b`$는 표 1.6-8에 의해 결정한다.
 
-<table><caption>    표 1.6-8 인장단구속-압축단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>1.5 F_a</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_{\tau} - 3.5 D_{\tau} b/t</code> </td> <td> <code>\lambda_1 \le b/t \le \lambda_2</code> </td></tr><tr> <td> 좌굴후  </td> <td> <code>\frac{k_c \sqrt{B_{\tau} E}}{3.5 b/t}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>    표 1.6-8 인장단구속-압축단자유 평판요소</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`1.5 F_a`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_{\tau} - 3.5 D_{\tau} b/t`$
+
+</td> <td>
+
+$`\lambda_1 \le b/t \le \lambda_2`$
+
+</td></tr><tr> <td> 좌굴후  </td> <td>
+
+$`\frac{k_c \sqrt{B_{\tau} E}}{3.5 b/t}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -294,25 +618,69 @@ $$
 
 (2) 알루미늄의 재료정수는 표 3.1-1에 따른다.
 
-<table><caption>    표 3.1-1 알루미늄의 재료정수</caption><tbody><tr> <td> 재료정수 </td> <td> 값 </td></tr><tr> <td> 푸아송비 <code>\nu</code> </td> <td> 0.33 </td></tr><tr> <td> 탄성계수 <code>E</code> (MPa) </td> <td> 70,000 </td></tr><tr> <td> 전단탄성계수 <code>G</code> (MPa) </td> <td> 26,000 </td></tr><tr> <td> 선팽창계수 <code>\alpha</code> (1/℃) </td> <td> 23×10-6 </td></tr><tr> <td> 밀도 <code>\gamma'</code> (kg/m3) </td> <td> 2.7×103 </td></tr></tbody></table>
+<table><caption>    표 3.1-1 알루미늄의 재료정수</caption><tbody><tr> <td> 재료정수 </td> <td> 값 </td></tr><tr> <td>
+
+푸아송비 $`\nu`$
+
+</td> <td> 0.33 </td></tr><tr> <td>
+
+탄성계수 $`E`$ (MPa)
+
+</td> <td> 70,000 </td></tr><tr> <td>
+
+전단탄성계수 $`G`$ (MPa)
+
+</td> <td> 26,000 </td></tr><tr> <td>
+
+선팽창계수 $`\alpha`$ (1/℃)
+
+</td> <td> 23×10-6 </td></tr><tr> <td>
+
+밀도 $`\gamma'`$ (kg/m3)
+
+</td> <td> 2.7×103 </td></tr></tbody></table>
 
 (3) 용접의 영향을 받지 않은 주조품의 재료 강도를 산정하기 위한 인장강도 $`F_{tu}`$와 항복강도 $`F_{ty}`$는 표 3.1-2에 따른다. 주조품의 용접 강도는 용접 절차 인정 시험에서 얻은 강도로 한다.
 
-<table><caption>표 3.1-2 알루미늄 주조품 공칭강도</caption><tbody><tr> <td> 합금 </td> <td> 열처리 </td> <td> KS규격 </td> <td> <code>F_{tu}</code> (MPa) </td> <td> <code>F_{ty}</code> (MPa) </td></tr><tr> <td> 356.0 </td> <td> T6 </td> <td> B26 </td> <td> 155 </td> <td> 105 </td></tr><tr> <td> A356.0 </td> <td> T6 </td> <td> B26 </td> <td> 175 </td> <td> 125 </td></tr><tr> <td rowspan="2"> 354.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 325 </td> <td> 250 </td></tr><tr> <td> 295 </td> <td> 230 </td></tr><tr> <td rowspan="2"> C355.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 275 </td> <td> 205 </td></tr><tr> <td> 255 </td> <td> 205 </td></tr><tr> <td> 356.0 </td> <td> T6 </td> <td> B108 </td> <td> 170 </td> <td> 110 </td></tr><tr> <td rowspan="2"> A356.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 230 </td> <td> 180 </td></tr><tr> <td> 195 </td> <td> 180 </td></tr><tr> <td rowspan="2"> A357.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 315 </td> <td> 250 </td></tr><tr> <td> 285 </td> <td> 215 </td></tr><tr> <td rowspan="2"> 359.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 310 </td> <td> 235 </td></tr><tr> <td> 275 </td> <td> 205 </td></tr><tr> <td rowspan="2"> 359.0 </td> <td rowspan="2"> T62 </td> <td rowspan="2"> B108 </td> <td> 325 </td> <td> 260 </td></tr><tr> <td> 275 </td> <td> 205 </td></tr><tr> <td> 535.0 </td> <td> F </td> <td> B108 </td> <td> 180 </td> <td> 95 </td></tr></tbody></table>
+<table><caption>표 3.1-2 알루미늄 주조품 공칭강도</caption><tbody><tr> <td> 합금 </td> <td> 열처리 </td> <td> KS규격 </td> <td>
+
+$`F_{tu}`$ (MPa)
+
+</td> <td>
+
+$`F_{ty}`$ (MPa)
+
+</td></tr><tr> <td> 356.0 </td> <td> T6 </td> <td> B26 </td> <td> 155 </td> <td> 105 </td></tr><tr> <td> A356.0 </td> <td> T6 </td> <td> B26 </td> <td> 175 </td> <td> 125 </td></tr><tr> <td rowspan="2"> 354.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 325 </td> <td> 250 </td></tr><tr> <td> 295 </td> <td> 230 </td></tr><tr> <td rowspan="2"> C355.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 275 </td> <td> 205 </td></tr><tr> <td> 255 </td> <td> 205 </td></tr><tr> <td> 356.0 </td> <td> T6 </td> <td> B108 </td> <td> 170 </td> <td> 110 </td></tr><tr> <td rowspan="2"> A356.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 230 </td> <td> 180 </td></tr><tr> <td> 195 </td> <td> 180 </td></tr><tr> <td rowspan="2"> A357.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 315 </td> <td> 250 </td></tr><tr> <td> 285 </td> <td> 215 </td></tr><tr> <td rowspan="2"> 359.0 </td> <td rowspan="2"> T61 </td> <td rowspan="2"> B108 </td> <td> 310 </td> <td> 235 </td></tr><tr> <td> 275 </td> <td> 205 </td></tr><tr> <td rowspan="2"> 359.0 </td> <td rowspan="2"> T62 </td> <td rowspan="2"> B108 </td> <td> 325 </td> <td> 260 </td></tr><tr> <td> 275 </td> <td> 205 </td></tr><tr> <td> 535.0 </td> <td> F </td> <td> B108 </td> <td> 180 </td> <td> 95 </td></tr></tbody></table>
 
 ### 3.2 접합재료의 강도
 
 (1) 알루미늄 볼트의 공칭재료강도는 표 3.2-1에 따른다.
 
-<table><caption>   표 3.2-1 알루미늄 볼트의 공칭강도</caption><tbody><tr> <td> 합금 및 열처리 </td> <td> 전단극한강도 <code>F_{su}</code> (MPa) </td> <td> 인장극한강도 <code>F_{iu}</code> (MPa) </td></tr><tr> <td> 2024-T4 </td> <td> 255 </td> <td> 425 </td></tr><tr> <td> 6061-T6   </td> <td> 170 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td> <td> 470 </td></tr></tbody></table>
+<table><caption>   표 3.2-1 알루미늄 볼트의 공칭강도</caption><tbody><tr> <td> 합금 및 열처리 </td> <td>
+
+전단극한강도 $`F_{su}`$ (MPa)
+
+</td> <td>
+
+인장극한강도 $`F_{iu}`$ (MPa)
+
+</td></tr><tr> <td> 2024-T4 </td> <td> 255 </td> <td> 425 </td></tr><tr> <td> 6061-T6   </td> <td> 170 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td> <td> 470 </td></tr></tbody></table>
 
 (2) 용접봉의 공칭강도는 표 3.2-2에 따른다.
 
-<table><caption>   표 3.2-2 용접봉의 공칭강도</caption><tbody><tr> <td> 용접봉 </td> <td> 인장극한강도 <code>F_{tuw}</code> (MPa) </td></tr><tr> <td> 1100 </td> <td> 75 </td></tr><tr> <td> 2319 </td> <td> 240 </td></tr><tr> <td> 4043 </td> <td> 165 </td></tr><tr> <td> 4047 </td> <td> 170 </td></tr><tr> <td> 5183 </td> <td> 275 </td></tr><tr> <td> 5356 </td> <td> 240 </td></tr><tr> <td> 5554 </td> <td> 215 </td></tr><tr> <td> 5556 </td> <td> 290 </td></tr><tr> <td> 5654 </td> <td> 205 </td></tr></tbody></table>
+<table><caption>   표 3.2-2 용접봉의 공칭강도</caption><tbody><tr> <td> 용접봉 </td> <td>
+
+인장극한강도 $`F_{tuw}`$ (MPa)
+
+</td></tr><tr> <td> 1100 </td> <td> 75 </td></tr><tr> <td> 2319 </td> <td> 240 </td></tr><tr> <td> 4043 </td> <td> 165 </td></tr><tr> <td> 4047 </td> <td> 170 </td></tr><tr> <td> 5183 </td> <td> 275 </td></tr><tr> <td> 5356 </td> <td> 240 </td></tr><tr> <td> 5554 </td> <td> 215 </td></tr><tr> <td> 5556 </td> <td> 290 </td></tr><tr> <td> 5654 </td> <td> 205 </td></tr></tbody></table>
 
 (3) 알루미늄 리벳의 공칭강도는 표 3.2-3에 따른다.
 
-<table><caption>표 3.2-3 알루미늄 리벳의 공칭강도</caption><tbody><tr> <td> 규격 </td> <td> 전단극한강도 <code>F_{su}</code> (MPa) </td></tr><tr> <td> 2017-T4 </td> <td> 225 </td></tr><tr> <td> 2024-T42 </td> <td> 255 </td></tr><tr> <td> 2117-T4 </td> <td> 180 </td></tr><tr> <td> 2219-T6 </td> <td> 205 </td></tr><tr> <td> 6053-T61 </td> <td> 135 </td></tr><tr> <td> 6061-T6 </td> <td> 170 </td></tr><tr> <td> 7050-T7 </td> <td> 270 </td></tr><tr> <td> 7075-T6 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td></tr><tr> <td> 7178-T6 </td> <td> 315 </td></tr></tbody></table>
+<table><caption>표 3.2-3 알루미늄 리벳의 공칭강도</caption><tbody><tr> <td> 규격 </td> <td>
+
+전단극한강도 $`F_{su}`$ (MPa)
+
+</td></tr><tr> <td> 2017-T4 </td> <td> 225 </td></tr><tr> <td> 2024-T42 </td> <td> 255 </td></tr><tr> <td> 2117-T4 </td> <td> 180 </td></tr><tr> <td> 2219-T6 </td> <td> 205 </td></tr><tr> <td> 6053-T61 </td> <td> 135 </td></tr><tr> <td> 6061-T6 </td> <td> 170 </td></tr><tr> <td> 7050-T7 </td> <td> 270 </td></tr><tr> <td> 7075-T6 </td> <td> 290 </td></tr><tr> <td> 7075-T73 </td> <td> 280 </td></tr><tr> <td> 7178-T6 </td> <td> 315 </td></tr></tbody></table>
 
 ## 4. 설계
 
@@ -364,7 +732,11 @@ $`k_i`$ : 인장재 설계를 위한 계수로 표 4.1-1에 의해 결정함
 
 인장 부재의 단부 접합부에 대한 블록전단 파단 강도는 KDS 14 31 10(4.1)에 따른다.
 
-<table><caption>    표 4.1-1 인장재 설계를 위한 계수 <code>k_{\Phi}</code></caption><tbody><tr> <td> 합금 및 열처리 </td> <td> 용접되지 않았거나 용접부로부터 25mm 떨어진 영역 </td> <td> 용접부로부터 25mm 이내인 영역  </td></tr><tr> <td> 2014-T6, -T651, -T6510, -T6511, 2014A-T6, -T651 </td> <td> 1.25 </td> <td> - </td></tr><tr> <td> 6066-T6, -T6510, -T6511 </td> <td> 1.1 </td> <td> - </td></tr><tr> <td> 6070-T6, -T62 </td> <td> 1.1 </td> <td> - </td></tr><tr> <td> 기타 </td> <td> 1.0 </td> <td> 1.0 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;1 인장재 설계를 위한 계수 $`k_{\Phi}`$
+
+</caption><tbody><tr> <td> 합금 및 열처리 </td> <td> 용접되지 않았거나 용접부로부터 25mm 떨어진 영역 </td> <td> 용접부로부터 25mm 이내인 영역  </td></tr><tr> <td> 2014-T6, -T651, -T6510, -T6511, 2014A-T6, -T651 </td> <td> 1.25 </td> <td> - </td></tr><tr> <td> 6066-T6, -T6510, -T6511 </td> <td> 1.1 </td> <td> - </td></tr><tr> <td> 6070-T6, -T62 </td> <td> 1.1 </td> <td> - </td></tr><tr> <td> 기타 </td> <td> 1.0 </td> <td> 1.0 </td></tr></tbody></table>
 
 #### 4.1.2 단면적의 산정
 
@@ -392,7 +764,39 @@ $$
 
 여기서, $`F_c`$는 한계상태에 따라 표 4.2-1에 의해 산정한다.
 
-<table><caption>    표 4.2-1 한계상태에 따른 좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_c</code> </td> <td> <code>\lambda</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{cy}</code> </td> <td> <code>\lambda \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>(B_c - D_c \lambda) \left( 0.85 + 0.15 \frac{C_c - \lambda}{C_c - \lambda_1} \right)</code> </td> <td> <code>\lambda_1 \le C_c</code> </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\frac{0.85 \pi^2 E}{\lambda^2}</code> </td> <td> <code>\lambda \le \lambda_2</code> </td></tr></tbody></table>
+<table><caption>    표 4.2-1 한계상태에 따른 좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_c`$
+
+</td> <td>
+
+$`\lambda`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{cy}`$
+
+</td> <td>
+
+$`\lambda \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`(B_c - D_c \lambda) \left( 0.85 + 0.15 \frac{C_c - \lambda}{C_c - \lambda_1} \right)`$
+
+</td> <td>
+
+$`\lambda_1 \le C_c`$
+
+</td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\frac{0.85 \pi^2 E}{\lambda^2}`$
+
+</td> <td>
+
+$`\lambda \le \lambda_2`$
+
+</td></tr></tbody></table>
 
 $$
 \lambda_1 = \frac{B_p - F_{cy}}{D_p} \tag{4.2-1}
@@ -524,7 +928,27 @@ $`c_{cs}`$ : 단면중심축에서부터 균일압축을 받는 요소의 최단
 
 (1) 횡비틀림좌굴 한계상태에서의 $`x`$축으로 지정된 공칭휨강도 $`M_{nmb}`$는 표 4.3-1과 같다.
 
-<table><caption>표 4.3-1 한계상태에 따른 횡비틀림좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>M_{nmb}</code> </td> <td> 세장비 제한 </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>M_{np} \left( 1 - \frac{\lambda}{C_c} \right) + \frac{\pi^2 E \lambda S_{xc}}{C_c^3}</code> </td> <td> <code>\lambda &lt; C_c</code> </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\pi^2 E S_{xc} / \lambda^2</code> </td> <td> <code>\lambda \ge C_c</code> </td></tr></tbody></table>
+<table><caption>표 4.3-1 한계상태에 따른 횡비틀림좌굴강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`M_{nmb}`$
+
+</td> <td> 세장비 제한 </td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`M_{np} \left( 1 - \frac{\lambda}{C_c} \right) + \frac{\pi^2 E \lambda S_{xc}}{C_c^3}`$
+
+</td> <td>
+
+$`\lambda < C_c`$
+
+</td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\pi^2 E S_{xc} / \lambda^2`$
+
+</td> <td>
+
+$`\lambda \ge C_c`$
+
+</td></tr></tbody></table>
 
 (2) 용접되지 않은 부재의 경우 횡비틀림좌굴강도 $`M_{nmb} = M_{nmbo}`$는 $`C_c`$를 사용하여 산정하며, 용접되지 않은 재료는 표 1.6-2와 표 1.6-3의 $`F_{c\omega}`$를 통해 산정된다.
 
@@ -558,7 +982,11 @@ $`c`$      : 중심축에서 압축연단까지의 거리.
 
 ② 캔틸레버 : 2축대칭인 단면 부재가 자유단에서 횡지지 되어 있지 않다면 $`C_b`$값은 하중의 경우에 따라 표 4.3-2에 의해 결정하여야 한다.
 
-<table><caption>표 4.3-2 하중에 따른 캔틸레버의 횡좌굴모멘트수정계수</caption><tbody><tr> <td> 하중 </td> <td> <code>C_b</code> </td></tr><tr> <td> 캔틸레버 자유단의 단면 도심에 집중하중이 작용하는 경우 </td> <td> 1.3 </td></tr><tr> <td> 길이 전체에 걸쳐 단면 도심에 등분포하중이 작용하는 경우 </td> <td> 2.1 </td></tr></tbody></table>
+<table><caption>표 4.3-2 하중에 따른 캔틸레버의 횡좌굴모멘트수정계수</caption><tbody><tr> <td> 하중 </td> <td>
+
+$`C_b`$
+
+</td></tr><tr> <td> 캔틸레버 자유단의 단면 도심에 집중하중이 작용하는 경우 </td> <td> 1.3 </td></tr><tr> <td> 길이 전체에 걸쳐 단면 도심에 등분포하중이 작용하는 경우 </td> <td> 2.1 </td></tr></tbody></table>
 
 ③ 1축 대칭 형태의 단면의 횡지지점 사이에 대한 $`C_b`$는 $`I_{yc}/I_y \leq 0.1`$ 이거나 $`I_{yc}/I_y \geq 0.9`$일 때, $`C_b = 1.0`$을 적용한다.
 
@@ -774,7 +1202,39 @@ $`D`$     : 봉의 지름
 
 ① 양단지지의 평판 웨브 부재의 경우, $`F_s`$는 표 4.3-1을 통해 결정한다.
 
-<table><caption>표 4.4-1 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_s</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{sy}</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_s - 1.25 D_s b/t</code> </td> <td> <code>\lambda_1 &lt; b/t &lt; \lambda_2</code> </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\frac{\pi^2 E}{(1.25 b/t)^2}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>표 4.4-1 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_s`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{sy}`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_s - 1.25 D_s b/t`$
+
+</td> <td>
+
+$`\lambda_1 < b/t < \lambda_2`$
+
+</td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\frac{\pi^2 E}{(1.25 b/t)^2}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -800,7 +1260,39 @@ $`a_2`$     : 웨브의 순 높이와 스티프너들 사이의 간격 중 큰 �
 
 ② 일단지지의 평판 웨브 부재의 경우, $`F_s`$는 표 4.4-2를 통해 결정한다.
 
-<table><caption>표 4.4-2 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_s</code> </td> <td> <code>b/t</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{sy}</code> </td> <td> <code>b/t \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>B_s - 1.25 D_s b/t</code> </td> <td> <code>\lambda_1 &lt; b/t &lt; \lambda_2</code> </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\frac{\pi^2 E}{(3.0 b/t)^2}</code> </td> <td> <code>b/t \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>표 4.4-2 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_s`$
+
+</td> <td>
+
+$`b/t`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{sy}`$
+
+</td> <td>
+
+$`b/t \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`B_s - 1.25 D_s b/t`$
+
+</td> <td>
+
+$`\lambda_1 < b/t < \lambda_2`$
+
+</td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\frac{\pi^2 E}{(3.0 b/t)^2}`$
+
+</td> <td>
+
+$`b/t \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 
@@ -816,7 +1308,39 @@ $`b`$      : 지지되지 않은 단부에서 지지요소의 두께 중간까�
 
 ③ 파이프, 원형 또는 타원형 강관 부재의 경우, $`F_s`$는 표 4.4-3을 통해 결정한다.
 
-<table><caption>표 4.4-3 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td> <code>F_s</code> </td> <td> <code>\lambda</code> </td></tr><tr> <td> 항복 </td> <td> <code>F_{sy}</code> </td> <td> <code>\lambda \le \lambda_1</code> </td></tr><tr> <td> 비탄성좌굴 </td> <td> <code>1.3 B_s - 1.63 D_s \lambda</code> </td> <td> <code>\lambda_1 &lt; \lambda &lt; \lambda_2</code> </td></tr><tr> <td> 탄성좌굴 </td> <td> <code>\frac{1.3 \pi^2 E}{(1.25 \lambda)^2}</code> </td> <td> <code>\lambda \ge \lambda_2</code> </td></tr></tbody></table>
+<table><caption>표 4.4-3 한계상태에 따른 전단강도</caption><tbody><tr> <td> 한계상태 </td> <td>
+
+$`F_s`$
+
+</td> <td>
+
+$`\lambda`$
+
+</td></tr><tr> <td> 항복 </td> <td>
+
+$`F_{sy}`$
+
+</td> <td>
+
+$`\lambda \le \lambda_1`$
+
+</td></tr><tr> <td> 비탄성좌굴 </td> <td>
+
+$`1.3 B_s - 1.63 D_s \lambda`$
+
+</td> <td>
+
+$`\lambda_1 < \lambda < \lambda_2`$
+
+</td></tr><tr> <td> 탄성좌굴 </td> <td>
+
+$`\frac{1.3 \pi^2 E}{(1.25 \lambda)^2}`$
+
+</td> <td>
+
+$`\lambda \ge \lambda_2`$
+
+</td></tr></tbody></table>
 
 여기서,
 

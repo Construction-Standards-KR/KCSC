@@ -246,19 +246,28 @@ captured_blocks_sha256: "02c2263892c128d589286c8c8bca7d4829bfd0a7dcc6fcde2ef8166
 <tbody>
 <tr>
 <td>
-<code>1.4(D + F + R_o) + T_o + C</code> </td>
+
+$`1.4(D + F + R_o) + T_o + C`$ 
+
+</td>
 <td>
 (4.1.2.2-1)</td>
 </tr>
 <tr>
 <td>
-<code>1\cdot 2(D+F+R_o)+1\cdot 6(L+H)+0\cdot 5(L_r\text{ 또는 }S\text{ 또는 }R)+1\cdot 2T_o+1\cdot 4C</code></td>
+
+$`1\cdot 2(D+F+R_o)+1\cdot 6(L+H)+0\cdot 5(L_r\text{ 또는 }S\text{ 또는 }R)+1\cdot 2T_o+1\cdot 4C`$
+
+</td>
 <td>
 (4.1.2.2-2)</td>
 </tr>
 <tr>
 <td>
-<code>1\cdot 2(D+F+R_o)+1\cdot 6(L_r\text{ 또는 }S\text{ 또는 }R)+0\cdot 8(L+H)+1\cdot 2T_o+1\cdot 4C</code></td>
+
+$`1\cdot 2(D+F+R_o)+1\cdot 6(L_r\text{ 또는 }S\text{ 또는 }R)+0\cdot 8(L+H)+1\cdot 2T_o+1\cdot 4C`$
+
+</td>
 <td>
 (4.1.2.2-3)</td>
 </tr>
@@ -271,13 +280,19 @@ captured_blocks_sha256: "02c2263892c128d589286c8c8bca7d4829bfd0a7dcc6fcde2ef8166
 <tbody>
 <tr>
 <td>
-<code>1\cdot 2(D+F+R_o)+0\cdot 8L+1\cdot 6H+0\cdot 2(L_r\text{ 또는 }S\text{ 또는 }R)+T_o+C+E_1</code></td>
+
+$`1\cdot 2(D+F+R_o)+0\cdot 8L+1\cdot 6H+0\cdot 2(L_r\text{ 또는 }S\text{ 또는 }R)+T_o+C+E_1`$
+
+</td>
 <td>
 (4.1.2.2-4)</td>
 </tr>
 <tr>
 <td>
-<code>1\cdot 2(D+F+R_o)+0\cdot 8L+1\cdot 6H+0\cdot 5(L_r\text{ 또는 }S\text{ 또는 }R)+T_o+C+0\cdot 65W</code></td>
+
+$`1\cdot 2(D+F+R_o)+0\cdot 8L+1\cdot 6H+0\cdot 5(L_r\text{ 또는 }S\text{ 또는 }R)+T_o+C+0\cdot 65W`$
+
+</td>
 <td>
 (4.1.2.2-5)</td>
 </tr>
@@ -290,13 +305,19 @@ captured_blocks_sha256: "02c2263892c128d589286c8c8bca7d4829bfd0a7dcc6fcde2ef8166
 <tbody>
 <tr>
 <td>
-<code>D+F+R_o+T_o+H+0\cdot 8L+C+E_2</code></td>
+
+$`D+F+R_o+T_o+H+0\cdot 8L+C+E_2`$
+
+</td>
 <td>
 (4.1.2.2-6)</td>
 </tr>
 <tr>
 <td>
-<code>D+F+R_o+T_o+H+0\cdot 8L+W</code></td>
+
+$`D+F+R_o+T_o+H+0\cdot 8L+W`$
+
+</td>
 <td>
 (4.1.2.2-7)</td>
 </tr>
@@ -317,25 +338,37 @@ captured_blocks_sha256: "02c2263892c128d589286c8c8bca7d4829bfd0a7dcc6fcde2ef8166
 <tbody>
 <tr>
 <td>
-<code>0\cdot 9(D+F)+1\cdot 2R_o+0\cdot 2R+T_o+E_1+\{C+0\cdot 8L+1\cdot 6H+0\cdot 2(L_r\text{ 또는 }S)\}</code></td>
+
+$`0\cdot 9(D+F)+1\cdot 2R_o+0\cdot 2R+T_o+E_1+\{C+0\cdot 8L+1\cdot 6H+0\cdot 2(L_r\text{ 또는 }S)\}`$
+
+</td>
 <td>
 (4.1.2.2-8)</td>
 </tr>
 <tr>
 <td>
-<code>0\cdot 9(D+F)+1\cdot 2R_o+0\cdot 5R+T_o+0\cdot 65W+\{C+0\cdot 8L+1\cdot 6H+0\cdot 5(L_r\text{ 또는 }S)\}</code></td>
+
+$`0\cdot 9(D+F)+1\cdot 2R_o+0\cdot 5R+T_o+0\cdot 65W+\{C+0\cdot 8L+1\cdot 6H+0\cdot 5(L_r\text{ 또는 }S)\}`$
+
+</td>
 <td>
 (4.1.2.2-9)</td>
 </tr>
 <tr>
 <td>
-<code>0\cdot 9(D+F)+R_o+T_o+E_2+\{H+0\cdot 8L+C\}</code></td>
+
+$`0\cdot 9(D+F)+R_o+T_o+E_2+\{H+0\cdot 8L+C\}`$
+
+</td>
 <td>
 (4.1.2.2-10)</td>
 </tr>
 <tr>
 <td>
-<code>0\cdot 9(D+F)+R_o+T_o+W+\{H+0\cdot 8L\}</code></td>
+
+$`0\cdot 9(D+F)+R_o+T_o+W+\{H+0\cdot 8L\}`$
+
+</td>
 <td>
 (4.1.2.2-11)</td>
 </tr>

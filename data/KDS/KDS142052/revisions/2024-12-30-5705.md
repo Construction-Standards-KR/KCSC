@@ -178,7 +178,27 @@ $$
 l_{db} = \frac{0.6 d_b f_y}{\lambda \sqrt{f_{ck}}} \tag{4.1-1}
 $$
 
-<table><caption>표 4.1-1 보정계수</caption><tbody><tr> <td>                  철근지름 조건 </td> <td> D19 이하의 철근과  이형철선 </td> <td> D22 이상의 철근 </td></tr><tr> <td> 정착되거나 이어지는 철근의 순간격이 <code>d_b</code> 이상이고, 피복 두께도 <code>d_b</code> 이상이면서 <code>i_d</code> 전 구간에 이 기준에서 규정된 최소 철근량 이상의 스터럽 또는 띠철근을 배치한 경우 또는 정착되거나 이어지는 철근의 순간격이 2<code>d_b</code> 이상이고 피복 두께가 <code>d_b</code> 이상인 경우 </td> <td> <code>0.8\alpha\beta</code> </td> <td> <code>\alpha\beta</code> </td></tr><tr> <td> 기타 </td> <td> <code>1.2\alpha\beta</code> </td> <td> <code>1.5\alpha\beta</code> </td></tr></tbody></table>
+<table><caption>표 4.1-1 보정계수</caption><tbody><tr> <td>                  철근지름 조건 </td> <td> D19 이하의 철근과  이형철선 </td> <td> D22 이상의 철근 </td></tr><tr> <td>
+
+정착되거나 이어지는 철근의 순간격이 $`d_b`$ 이상이고, 피복 두께도 $`d_b`$ 이상이면서 $`i_d`$ 전 구간에 이 기준에서 규정된 최소 철근량 이상의 스터럽 또는 띠철근을 배치한 경우 또는 정착되거나 이어지는 철근의 순간격이 2$`d_b`$ 이상이고 피복 두께가 $`d_b`$ 이상인 경우
+
+</td> <td>
+
+$`0.8\alpha\beta`$
+
+</td> <td>
+
+$`\alpha\beta`$
+
+</td></tr><tr> <td> 기타 </td> <td>
+
+$`1.2\alpha\beta`$
+
+</td> <td>
+
+$`1.5\alpha\beta`$
+
+</td></tr></tbody></table>
 
 그리고 표 4.1-1에 수록된 $`\alpha`$, $`\theta`$는 다음과 같이 구할 수 있다.
 

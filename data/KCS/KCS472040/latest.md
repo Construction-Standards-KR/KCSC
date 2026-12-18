@@ -290,15 +290,35 @@ captured_blocks_sha256: "77c0b74d1ad1580f2c9886a0d788be5e56a922ecb0429f26cfaa735
 
 ① 준비작업(운행선로 구간의 경우에 40 km/h 서행)
 
-<table><tbody><tr> <td> 작업조 편성 및 안전교육 (현장대리인 시행) </td> <td> <code>\cdot</code> </td> <td> 체결장치해체(1차) 절연블록 철거, 롤러배치 </td></tr></tbody></table>
+<table><tbody><tr> <td> 작업조 편성 및 안전교육 (현장대리인 시행) </td> <td>
+
+$`\cdot`$
+
+</td> <td> 체결장치해체(1차) 절연블록 철거, 롤러배치 </td></tr></tbody></table>
 
 ② 본 작업(운행선로 구간의 경우에 선로 일시 사용 중지)
 
-<table><tbody><tr> <td> 인장기 현장이동, 체결장치해체(2차), 레일 들기 및 롤러삽입 </td> <td> <code>\cdot</code> </td> <td> 레일인장· 레일타격 </td> <td> <code>\cdot</code> </td> <td> 롤러철거, 절연블록 삽입, 레일체결장치 체결 (1차) </td> <td> <code>\cdot</code> </td> <td> 레일체결장치 체결(2차), 인장기 철수 </td></tr></tbody></table>
+<table><tbody><tr> <td> 인장기 현장이동, 체결장치해체(2차), 레일 들기 및 롤러삽입 </td> <td>
+
+$`\cdot`$
+
+</td> <td> 레일인장· 레일타격 </td> <td>
+
+$`\cdot`$
+
+</td> <td> 롤러철거, 절연블록 삽입, 레일체결장치 체결 (1차) </td> <td>
+
+$`\cdot`$
+
+</td> <td> 레일체결장치 체결(2차), 인장기 철수 </td></tr></tbody></table>
 
 (13) 뒷정리작업(운행선로구간의 경우에 40 km/h 서행)
 
-<table><tbody><tr> <td> 체결누락분 레일체결장치 완전체결 및 뒷정리 </td> <td> <code>\cdot</code> </td> <td> 뒷정리상태와 선로 상태의 점검 (운행선의 경우에 최초 통과열차 점검포함) </td></tr></tbody></table>
+<table><tbody><tr> <td> 체결누락분 레일체결장치 완전체결 및 뒷정리 </td> <td>
+
+$`\cdot`$
+
+</td> <td> 뒷정리상태와 선로 상태의 점검 (운행선의 경우에 최초 통과열차 점검포함) </td></tr></tbody></table>
 
 (14) 장대레일 재설정 온도
 

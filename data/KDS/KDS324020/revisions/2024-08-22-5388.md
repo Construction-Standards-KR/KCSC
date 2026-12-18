@@ -230,7 +230,23 @@ captured_blocks_sha256: "f7002347701d5fac152b9f2e2624d123bad9d3d4b62f91bb723ba32
 
 ① 단면적을 표 4.4-1에 따라 정하는 경우
 
-<table><caption>표 4.4-1 보호도체의 최소단면적</caption><tbody><tr> <td rowspan="2"> 선도체의 단면적 S  (㎟, 구리) </td> <td colspan="2"> 보호도체의 최소 단면적(㎟, 구리) </td></tr><tr> <td> 보호도체의 재질이 선도체와 같은 경우 </td> <td> 보호도체의 재질이 선도체와 다른 경우 </td></tr><tr> <td> S ≤ 16 </td> <td> S </td> <td> <code>(k_1/k_2) \times S</code> </td></tr><tr> <td> 16 &lt; S ≤ 35 </td> <td> 16a </td> <td> <code>(k_1/k_2) \times 16</code> </td></tr><tr> <td> S &gt; 35 </td> <td> Sa/2 </td> <td> <code>(k_1/k_2) \times (S/2)</code> </td></tr><tr> <td colspan="3"> 여기서, <code>k_1</code>: 도체 및 절연의 재질에 따라 KS C IEC 60364-5-54의“표 A54.1 또는 KS C IEC 60364-4-43 표 43A에서 선정된 선 도체에 대한 k 값 <code>k_2</code>: KS C IEC 60364-5-54(저압전기설비-제5-54부 표 A.54.2)~표 A.54.6에서 선정된 보호도체에 대한 k 값  a: PEN 도체의 최소단면적은 중성선과 동일하게 적용한다[KS C IEC 60364-5-52 참조]. </td></tr></tbody></table>
+<table><caption>표 4.4-1 보호도체의 최소단면적</caption><tbody><tr> <td rowspan="2"> 선도체의 단면적 S  (㎟, 구리) </td> <td colspan="2"> 보호도체의 최소 단면적(㎟, 구리) </td></tr><tr> <td> 보호도체의 재질이 선도체와 같은 경우 </td> <td> 보호도체의 재질이 선도체와 다른 경우 </td></tr><tr> <td> S ≤ 16 </td> <td> S </td> <td>
+
+$`(k_1/k_2) \times S`$
+
+</td></tr><tr> <td> 16 &lt; S ≤ 35 </td> <td> 16a </td> <td>
+
+$`(k_1/k_2) \times 16`$
+
+</td></tr><tr> <td> S &gt; 35 </td> <td> Sa/2 </td> <td>
+
+$`(k_1/k_2) \times (S/2)`$
+
+</td></tr><tr> <td colspan="3">
+
+여기서, $`k_1`$: 도체 및 절연의 재질에 따라 KS C IEC 60364&#45;5&#45;54의“표 A54&#46;1 또는 KS C IEC 60364&#45;4&#45;43 표 43A에서 선정된 선 도체에 대한 k 값 $`k_2`$: KS C IEC 60364&#45;5&#45;54(저압전기설비&#45;제5&#45;54부 표 A&#46;54&#46;2)&#126;표 A&#46;54&#46;6에서 선정된 보호도체에 대한 k 값 a: PEN 도체의 최소단면적은 중성선과 동일하게 적용한다&#91;KS C IEC 60364&#45;5&#45;52 참조&#93;&#46;
+
+</td></tr></tbody></table>
 
 ② 차단시간이 5초 이내인 경우 단면적 계산식
 

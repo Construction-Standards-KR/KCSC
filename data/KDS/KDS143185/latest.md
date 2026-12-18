@@ -216,7 +216,39 @@ $`F_{jh}`$: 띠철근의 항복강도 (MPa)
 
 (4) 중간내진시스템 및 특수내진시스템에 사용되는 충전형 합성부재의 압축강재요소의 판폭두께비는 표 4.1-1의 한계값을 초과해서는 안 된다.
 
-<table><caption>표 4.1-1 충전형합성부재 압축강재요소의 판폭두께비 제한</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 판폭 두께비 </td> <td colspan="2"> 판폭두께비 제한값 </td> <td rowspan="2"> 사례 </td></tr><tr> <td> <code>\lambda_{m}</code>[a] (고연성) </td> <td> <code>\lambda_{mc}</code>[b] (중간연성) </td></tr><tr> <td> 각형강관 </td> <td> <code>\dot{w}_{i}</code> </td> <td> 1.4<code>\sqrt{\frac{E}{F_{y}}}</code> </td> <td> 2.26<code>\sqrt{\frac{E}{F_{y}}}</code> </td> <td> <img src="../../assets/35d11d55a1cc819d61fd3063784920894de4ee277bc6f293b9ec5d56a20876d1.png" alt="KCSC image"> </td></tr><tr> <td> 원형강관 </td> <td> <code>D/t</code> </td> <td> <code>\frac{0.076E}{F_y}</code> </td> <td> <code>\frac{0.15E}{F_y}</code> </td> <td> <img src="../../assets/ec4b4f79c674cc6ad5f45a7168e9fa1356d9fe002701649c63c17cd84740c4a6.png" alt="KCSC image"> </td></tr><tr> <td colspan="5"> [a] 4.4 합성특수모멘트골조의 보와 기둥, 4.7 합성특수중심가새골조의 기둥과 가새, 4.9 합성편심가새골조의 기둥에 요구됨. [b] 4.5 합성중간모멘트골조의 보와 기둥, 4.7 합성특수중심가새골조의 보, 4.8 합성보통가새골조의 가새 4.9 합성편심가새골조의 가새에 요구됨.  </td></tr></tbody></table>
+<table><caption>표 4.1-1 충전형합성부재 압축강재요소의 판폭두께비 제한</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> 판폭 두께비 </td> <td colspan="2"> 판폭두께비 제한값 </td> <td rowspan="2"> 사례 </td></tr><tr> <td>
+
+$`\lambda_{m}`$&#91;a&#93; (고연성)
+
+</td> <td>
+
+$`\lambda_{mc}`$&#91;b&#93; (중간연성)
+
+</td></tr><tr> <td> 각형강관 </td> <td>
+
+$`\dot{w}_{i}`$
+
+</td> <td>
+
+1&#46;4$`\sqrt{\frac{E}{F_{y}}}`$
+
+</td> <td>
+
+2&#46;26$`\sqrt{\frac{E}{F_{y}}}`$
+
+</td> <td> <img src="../../assets/35d11d55a1cc819d61fd3063784920894de4ee277bc6f293b9ec5d56a20876d1.png" alt="KCSC image"> </td></tr><tr> <td> 원형강관 </td> <td>
+
+$`D/t`$
+
+</td> <td>
+
+$`\frac{0.076E}{F_y}`$
+
+</td> <td>
+
+$`\frac{0.15E}{F_y}`$
+
+</td> <td> <img src="../../assets/ec4b4f79c674cc6ad5f45a7168e9fa1356d9fe002701649c63c17cd84740c4a6.png" alt="KCSC image"> </td></tr><tr> <td colspan="5"> [a] 4.4 합성특수모멘트골조의 보와 기둥, 4.7 합성특수중심가새골조의 기둥과 가새, 4.9 합성편심가새골조의 기둥에 요구됨. [b] 4.5 합성중간모멘트골조의 보와 기둥, 4.7 합성특수중심가새골조의 보, 4.8 합성보통가새골조의 가새 4.9 합성편심가새골조의 가새에 요구됨.  </td></tr></tbody></table>
 
 ### 4.2 합성접합부(연결부)
 

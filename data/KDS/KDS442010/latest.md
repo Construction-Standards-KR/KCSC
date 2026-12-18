@@ -162,7 +162,11 @@ t       : 주행시간(2sec)
 
 (6) 완화곡선을 생략하기 위한 한계 평면곡선반지름의 값은 완화구간의 길이를 최소로 하여 계산된 것이므로, 시각적으로나 주행상으로 운전자의 쾌적성이 저하되지 않도록 계산값의 3배 정도까지는 완화곡선을 생략하지 않는다.
 
-<table><caption>표 4.1-5 완화곡선을 생략할 수 있는 평면곡선반지름</caption><tbody><tr> <td> 설계속도(km/h) </td> <td> 계산값(m) </td> <td> 적용값(m) </td></tr><tr> <td> 120 100  80  70  60 </td> <td> 921.6 640.0 409.6 313.6 230.4 </td> <td> 3,000 2,000 1,300 1,000  700 </td></tr><tr> <td colspan="3"> 주) 완화곡선을 생략할 수 있는 평면곡선반지름 계산식은 <code>R = 0.064 V^2</code>이며, 적용 값은 계산 값의 3배 정도임. </td></tr></tbody></table>
+<table><caption>표 4.1-5 완화곡선을 생략할 수 있는 평면곡선반지름</caption><tbody><tr> <td> 설계속도(km/h) </td> <td> 계산값(m) </td> <td> 적용값(m) </td></tr><tr> <td> 120 100  80  70  60 </td> <td> 921.6 640.0 409.6 313.6 230.4 </td> <td> 3,000 2,000 1,300 1,000  700 </td></tr><tr> <td colspan="3">
+
+주) 완화곡선을 생략할 수 있는 평면곡선반지름 계산식은 $`R = 0.064 V^2`$이며, 적용 값은 계산 값의 3배 정도임&#46;
+
+</td></tr></tbody></table>
 
 #### 4.1.5 평면곡선부의 확폭
 
@@ -296,7 +300,15 @@ s       : 종단경사(%)
 
 (1) 평면선형을 설계할 때에는 설계속도에 따른 최소 평면곡선반지름과는 별도로 정지시거를 확보해야 하며, 확보방안으로는 정지시거를 확보할 수 있는 최소 평면곡선반지름 값 이상을 적용하거나 횡단폭원을 확폭하는 등의 방안을 수립하여야 한다.
 
-<table><tbody><tr> <td> 차도 중심선에서 장애물까지의 시거 확보폭   <code>M = (= CD) = R(1 - \mathrm{COS}\frac{\theta}{2}) = R(1 - \mathrm{COS}\frac{D}{2R})</code> (4.2-5) D : 시거(m) R : 평면곡선반지름   </td> <td> <img src="../../assets/7e3e84ba3fc66a745eeae2fd45cd9557a73396fc218ff12d8f0ba2c657337324.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2">  <code>M = \frac{D^2}{8R} - \frac{D^4}{384R^3} \cdots = \frac{D^2}{8R}(1 - \frac{D^2}{78R^2} \cdots) \fallingdotseq \frac{D^2}{8R}</code>        (4.2-6) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+차도 중심선에서 장애물까지의 시거 확보폭 $`M = (= CD) = R(1 - \mathrm{COS}\frac{\theta}{2}) = R(1 - \mathrm{COS}\frac{D}{2R})`$ (4&#46;2&#45;5) D : 시거(m) R : 평면곡선반지름
+
+</td> <td> <img src="../../assets/7e3e84ba3fc66a745eeae2fd45cd9557a73396fc218ff12d8f0ba2c657337324.gif" alt="KCSC image"> </td></tr><tr> <td colspan="2">
+
+$`M = \frac{D^2}{8R} - \frac{D^4}{384R^3} \cdots = \frac{D^2}{8R}(1 - \frac{D^2}{78R^2} \cdots) \fallingdotseq \frac{D^2}{8R}`$ (4&#46;2&#45;6)
+
+</td></tr></tbody></table>
 
 #### 4.2.3 앞지르기시거
 
@@ -372,7 +384,11 @@ $$
 
 가. 도로의 평면곡선부를 주행하는 자동차는 원심력을 받게 되는데, 노면에 편경사를 붙임으로서 노면과 타이어 간의 마찰에 의해서 안정된 주행을 유지할 수 있다.
 
-<table><caption>그림 4.3-1 자동차에 미치는 힘의 분력</caption><tbody><tr> <td> <img src="../../assets/36d74106d4503d538d4ac3be83539e362cee882085c947cc8416c4a0537b2466.gif" alt="KCSC image"> </td> <td> <code>F = \frac{W}{g} \times \frac{v^2}{R}</code>, <code>R \geqq \frac{v^2}{g(i + f)}</code>, <code>g_i + gf \ge \frac{v^2}{R}</code>  (4.3-1) <code>v</code>  : 속도(m/sec) <code>R</code> : 평면곡선반지름(m) <code>a</code>  : 중력 가속도(≒9.8m/sec2) <code>f</code>  : 마찰계수 <code>i</code>     : 편경사(%/100)=tanα <code>W'</code> : 자동차의 총 중량(㎏)  <code>F</code> : 원심력(㎏) </td></tr></tbody></table>
+<table><caption>그림 4.3-1 자동차에 미치는 힘의 분력</caption><tbody><tr> <td> <img src="../../assets/36d74106d4503d538d4ac3be83539e362cee882085c947cc8416c4a0537b2466.gif" alt="KCSC image"> </td> <td>
+
+$`F = \frac{W}{g} \times \frac{v^2}{R}`$, $`R \geqq \frac{v^2}{g(i + f)}`$, $`g_i + gf \ge \frac{v^2}{R}`$ (4&#46;3&#45;1) $`v`$ : 속도(m/sec) $`R`$ : 평면곡선반지름(m) $`a`$ : 중력 가속도(≒9&#46;8m/sec2) $`f`$ : 마찰계수 $`i`$ : 편경사(%/100)&#61;tanα $`W'`$ : 자동차의 총 중량(㎏) $`F`$ : 원심력(㎏)
+
+</td></tr></tbody></table>
 
 나. gi는 중력 가속도의 노면에 수직방향 성분이므로 차내의 사람에게는 불쾌감을 주는 것이 아니지만 gf는 차내의 사람을 횡방향으로 밀어내는 힘이 되어 인체에 불쾌감을 주게 된다. 따라서, 이 gf를 감소시키기 위해서 편경사는 될 수 있는 대로 크게 취하는 것이 필요하겠지만 설계속도보다 훨씬 느린 속도로 주행하는 자동차는 편경사 때문에 생기는 곡선부의 안쪽으로 향하는 힘에 대항하기 위해서 부자연스러운 핸들 조작을 강요당하게 될 뿐만 아니라 제동할 때 횡방향으로 미끄러지게 되며, 또 노면이 결빙되었을 때의 발진 등을 고려하면 너무 큰 값의 편경사를 설치하는 것은 불합리하다. 따라서 상기 양자를 모두 어느 정도 만족할 수 있는 값을 선택하여야 할 것이다. 설계속도별 평면곡선반지름에 따른 편경사의 값은 표 4.3-2, 표 4.3-3, 표 4.3-4와 같다.
 
@@ -388,7 +404,15 @@ $$
 
 <img src="../../assets/f0a4bbf36c6044f5fc9dabce39699d752a2a71a01e764333ace402065f5ff107.png" alt="KCSC image">$`\bar{A}`$$`A'`$$`c_l`$$`c_r`$$`B'`$$`\bar{B}`$<img src="../../assets/cfc09e0d8966a38abe333a6ebac014e3bf11dc42e8bc37c5415dfa008f57f71a.png" alt="KCSC image">$`A`$$`\bar{A}'`$$`B'`$$`B`$$`c_l`$$`c_r`$
 
-<table><caption>그림 4.3-2 편경사 설치방법</caption><tbody><tr> <td> ① 비분리도로 </td> <td> ② 분리도로 </td></tr><tr> <td> <img src="../../assets/8c1c4985991fabbe83c75b31a8c07c4f32ead8366ecaa6bd06a073135026d15c.png" alt="KCSC image"><code>A</code><code>A'</code><code>B</code><code>B'</code><code>C</code>①-1 </td> <td> ②-1   </td></tr><tr> <td> <img src="../../assets/a6c92ceeb9b0dfbe2b31d3a7f2660999e2d31a8fde46f0b4cb44ce048da55a9b.png" alt="KCSC image"><code>A</code><code>B'</code><code>B</code><code>c'</code><code>C</code>①-2 </td> <td> ②-1 </td></tr></tbody></table>
+<table><caption>그림 4.3-2 편경사 설치방법</caption><tbody><tr> <td> ① 비분리도로 </td> <td> ② 분리도로 </td></tr><tr> <td>
+
+<img src="../../assets/8c1c4985991fabbe83c75b31a8c07c4f32ead8366ecaa6bd06a073135026d15c.png" alt="KCSC image">$`A`$$`A'`$$`B`$$`B'`$$`C`$①&#45;1
+
+</td> <td> ②-1   </td></tr><tr> <td>
+
+<img src="../../assets/a6c92ceeb9b0dfbe2b31d3a7f2660999e2d31a8fde46f0b4cb44ce048da55a9b.png" alt="KCSC image">$`A`$$`B'`$$`B`$$`c'`$$`C`$①&#45;2
+
+</td> <td> ②-1 </td></tr></tbody></table>
 
 ③ 도시지역 도로의 편경사
 
@@ -462,13 +486,21 @@ q      : 편경사 접속 설치율(m/m)
 
 (3) 종단곡선의 길이는 설계속도 및 종단곡선 형태에 따라 산정한 종단곡선 변화비율 길이와 시각상 필요한 종단곡선의 길이 중 큰 값의 길이 이상이어야 한다.
 
-<table><tbody><tr> <td> <img src="../../assets/27f6c759140e585ae4b7110dc3289c179137cf2a93c7de9288805f34ad05abbc.gif" alt="KCSC image"> 그림 4.4-1 종단곡선 변화비율 </td> <td> <code>K = \frac{L}{|S_2 - S_1| \times 100} = \frac{L}{S}</code>        (4.4-1)   여기서, K: 종단곡선 변화비율(m/%)L: 종단곡선 길이(m)S: 종단경사의 대수차 <code>|S_1 - S_2| (\%)</code> </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/27f6c759140e585ae4b7110dc3289c179137cf2a93c7de9288805f34ad05abbc.gif" alt="KCSC image"> 그림 4.4-1 종단곡선 변화비율 </td> <td>
+
+$`K = \frac{L}{|S_2 - S_1| \times 100} = \frac{L}{S}`$ (4&#46;4&#45;1) 여기서, K: 종단곡선 변화비율(m/%)L: 종단곡선 길이(m)S: 종단경사의 대수차 $`|S_1 - S_2| (\%)`$
+
+</td></tr></tbody></table>
 
 (4) 충격 완화를 위한 종단곡선 길이
 
 ① 필요한 종단곡선의 길이는 다음 식으로 산정하여야 한다.
 
-<table><tbody><tr> <td> <img src="../../assets/0e3ce96582e3f8a1e178dc7f515e3268366e10066ded64ad5895ec2c3b894a4c.gif" alt="KCSC image">   </td> <td> <code>L = \frac{V^2 \cdot S}{360}</code>                (4.4-2) <code>K = \frac{V^2}{360}</code> </td></tr><tr> <td colspan="2"> 그림 4.4-2 종단곡선 설치길이 </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/0e3ce96582e3f8a1e178dc7f515e3268366e10066ded64ad5895ec2c3b894a4c.gif" alt="KCSC image">   </td> <td>
+
+$`L = \frac{V^2 \cdot S}{360}`$ (4&#46;4&#45;2) $`K = \frac{V^2}{360}`$
+
+</td></tr><tr> <td colspan="2"> 그림 4.4-2 종단곡선 설치길이 </td></tr></tbody></table>
 
 (5) 정지시거 확보를 위한 종단곡선 길이
 
@@ -476,11 +508,19 @@ q      : 편경사 접속 설치율(m/m)
 
 가. 두 점이 종단곡선 상에 위치할 때 정지시거를 확보하기 위한 볼록형 종단곡선 길이는 다음 식으로 나타낼 수 있다.
 
-<table><tbody><tr> <td> <img src="../../assets/c19c628a598002d34b7975d40e3fbd8db29dc531d0322d828a8ba01df6cc50a7.gif" alt="KCSC image"> 그림 4.4-3 종단곡선길이 </td> <td> <code>L = \frac{D^2 |S_2 - S_1|}{100(\sqrt{2h_1} + \sqrt{2h_2})^2}</code>  <code>= \frac{D^2 |S_2 - S_1|}{100(\sqrt{2 \times 1.0} + \sqrt{2 \times 0.15})^2}</code>  <code>= \frac{D^2 |S_2 - S_1|}{385}</code>                  (4.4-3) </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/c19c628a598002d34b7975d40e3fbd8db29dc531d0322d828a8ba01df6cc50a7.gif" alt="KCSC image"> 그림 4.4-3 종단곡선길이 </td> <td>
+
+$`L = \frac{D^2 |S_2 - S_1|}{100(\sqrt{2h_1} + \sqrt{2h_2})^2}`$ $`= \frac{D^2 |S_2 - S_1|}{100(\sqrt{2 \times 1.0} + \sqrt{2 \times 0.15})^2}`$ $`= \frac{D^2 |S_2 - S_1|}{385}`$ (4&#46;4&#45;3)
+
+</td></tr></tbody></table>
 
 나. 두 점이 종단곡선의 밖에 위치할 때 정지시거를 확보하기 위한 볼록형 종단곡선 길이는 다음 식으로 나타낼 수 있다.
 
-<table><tbody><tr> <td> <img src="../../assets/70f70cdea6f7e2ca17275776462e473f7e71bb0646ac3ea5a738116adaa18a42.gif" alt="KCSC image"> 그림 4.4-4 종단곡선길이 </td> <td> <code>L = 2D - \frac{200(\sqrt{h_1} + \sqrt{h_2})^2}{|S_2 - S_1|}</code>  <code>= 2D - \frac{200(\sqrt{1\cdot 0} + \sqrt{0\cdot 15})^2}{|S_2 - S_1|}</code>  <code>= 2D - \frac{385}{|S_2 - S_1|}</code>       (4.4-4) </td></tr></tbody></table>
+<table><tbody><tr> <td> <img src="../../assets/70f70cdea6f7e2ca17275776462e473f7e71bb0646ac3ea5a738116adaa18a42.gif" alt="KCSC image"> 그림 4.4-4 종단곡선길이 </td> <td>
+
+$`L = 2D - \frac{200(\sqrt{h_1} + \sqrt{h_2})^2}{|S_2 - S_1|}`$ $`= 2D - \frac{200(\sqrt{1\cdot 0} + \sqrt{0\cdot 15})^2}{|S_2 - S_1|}`$ $`= 2D - \frac{385}{|S_2 - S_1|}`$ (4&#46;4&#45;4)
+
+</td></tr></tbody></table>
 
 다. 위의 값에서 식 (4.4-3)과 식 (4.4-4)를 비교하면(4.4-3)이 항상 크므로 설계속도에 따른 정지시거를 확보하기 위해서는 (4.4-3)을 만족하여야 하며, 종단곡선 변화 비율로 나타내면 다음과 같다.
 

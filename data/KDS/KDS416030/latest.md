@@ -696,7 +696,27 @@ $$
 
 이 영역의 소요전단강도는 전단벽의 밑 부분으로부터 $`L_u`$/2의 거리에 있는 단면으로부터 구할 수 있으며, 층고의 1/2을 넘지 않는다. 다른 영역의 공칭전단강도는 식 (4.2-25)으로부터 구한다.
 
-<table><caption>표 4.2-1 공칭최대전단강도</caption><tbody><tr> <td> <code>M/V_k</code> </td> <td> <code>V_n</code> 최댓값 </td></tr><tr> <td> ≦0.25 </td> <td> 322<code>\sqrt{f'_m} A_c</code>≦1691<code>A_c</code> </td></tr><tr> <td> ≦1.0 </td> <td> 214<code>\sqrt{f'_m} A_c</code>≦1113<code>A_c</code> </td></tr><tr> <td colspan="2"> 주 1) <code>\mathcal{M}</code>는 고려하고 있는 단면에 작용하는 전단하중 <code>V</code>가 작용하는 시점의 최대 휨모멘트이다.0.25와 1.0 사이의 <code>\mathcal{M} / V_k</code> 값은 직선보간에 의한다.    2)<code>V_n</code>은 N 단위이며, <code>f'_m</code>는 (10-3N/mm2) 단위이다 </td></tr></tbody></table>
+<table><caption>표 4.2-1 공칭최대전단강도</caption><tbody><tr> <td>
+
+$`M/V_k`$
+
+</td> <td>
+
+$`V_n`$ 최댓값
+
+</td></tr><tr> <td> ≦0.25 </td> <td>
+
+322$`\sqrt{f'_m} A_c`$≦1691$`A_c`$
+
+</td></tr><tr> <td> ≦1.0 </td> <td>
+
+214$`\sqrt{f'_m} A_c`$≦1113$`A_c`$
+
+</td></tr><tr> <td colspan="2">
+
+주 1) $`\mathcal{M}`$는 고려하고 있는 단면에 작용하는 전단하중 $`V`$가 작용하는 시점의 최대 휨모멘트이다&#46;0&#46;25와 1&#46;0 사이의 $`\mathcal{M} / V_k`$ 값은 직선보간에 의한다&#46; 2)$`V_n`$은 N 단위이며, $`f'_m`$는 (10&#45;3N/mm2) 단위이다
+
+</td></tr></tbody></table>
 
 ##### 4.2.5.6 경계부위의 부재
 

@@ -122,7 +122,31 @@ captured_blocks_sha256: "d8d96754169c612ac537a9c5af932c2980f5a4726afdab402faff8b
 
 CDSV
 
-<table><caption>&lt;그림 3.1-1&gt;  덕타일주철관 새들분수전(CD용)<table><caption>&lt;그림 3.1-2&gt;  강관 및 폴리에틸렌관 새들분수전(SV용)<table><tbody><tr> <td> <img src="../../assets/b1172f00e29b9ebc4905ca9d7f6ab89d6d25f2c6f2f52c438f6d0014a6550d23.png" alt="KCSC image"> </td> <td> <img src="../../assets/ab894214fdbe20292c8b439d31798f74834c88263198155f330ca543fadebd79.png" alt="KCSC image"> </td></tr><tr> <td> &lt;그림 3.1-3&gt;덕타일주철관용 천공드릴 </td><td> &lt;그림 3.1-4&gt;폴리에틸렌관용 천공드릴 </td></tr></tbody><tbody><tr> <td> <img src="../../assets/28ce483ce3503b44d92161db1ebea11f6b3d9c1ac9380717711f8adb696d40a4.png" alt="KCSC image"> </td> <td> <img src="../../assets/1b51c1a34e06df7e473ed35c55cb5b71cf68e4aaadae7afa57df7a83a935bf97.gif" alt="KCSC image"> </td></tr></tbody><tbody><tr> <td> <img src="../../assets/c98ff8d930499866a8a62dfb14d15cce822409640a814f2be6081ebaa427b504.png" alt="KCSC image"> </td> <td> <img src="../../assets/98a61d65b38994c991b6a2744835e6ded3091449e4ab78739603e13ced918d28.gif" alt="KCSC image"> </td></tr></tbody></table><table><tbody><tr> <td> <img src="../../assets/fe63b3e1f98aaf45857c5c8db0dd87f3ef65cc506deef46dbf2bd33aac4049ef.png" alt="KCSC image"> </td> <td> <img src="../../assets/4fbe6de8a6e11ae4930c2e59e4c269615ab60701a8b9c4a6af92d68007c02682.gif" alt="KCSC image"> </td></tr><tr> <td> &lt;그림 3.1-5&gt; 링크립 미설치(25년 경과) </td><td> &lt;그림 3.1-6&gt; 링크립 설치 ⑿ 새들을 장착한 후 토양 부식을 방지하기 위한 방식 필름으로 새들분수전을 감싸듯이 감아준  다.⒀ 배수관 천공시 발생하는 쇳가루와 시멘트가루는 공구(자석봉 및 드레인 코크 등)를 사용하여 제거하여야 한다.<table><caption>&lt;표 3.2-1&gt;  천공기 드릴날 직경</caption><tbody><tr> <td> 규  격 </td> <td> 15A </td> <td> 20A </td> <td> 25A </td> <td> 30A </td> <td> 40A </td> <td> 50A </td></tr><tr> <td> 드릴치수(mm) </td> <td> <code>\hat{\phi}</code>13 </td> <td> <code>\hat{\phi}</code>18 </td> <td> <code>\hat{\phi}</code>23 </td> <td> <code>\hat{\phi}</code>28 </td> <td> <code>\hat{\phi}</code>37 </td> <td> <code>\hat{\phi}</code>47 </td></tr><tr> <td> 허용오차(mm) </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td></tr></tbody></table></td></tr></tbody></table></caption></table></caption></table>
+<table><caption>&lt;그림 3.1-1&gt;  덕타일주철관 새들분수전(CD용)<table><caption>&lt;그림 3.1-2&gt;  강관 및 폴리에틸렌관 새들분수전(SV용)<table><tbody><tr> <td> <img src="../../assets/b1172f00e29b9ebc4905ca9d7f6ab89d6d25f2c6f2f52c438f6d0014a6550d23.png" alt="KCSC image"> </td> <td> <img src="../../assets/ab894214fdbe20292c8b439d31798f74834c88263198155f330ca543fadebd79.png" alt="KCSC image"> </td></tr><tr> <td> &lt;그림 3.1-3&gt;덕타일주철관용 천공드릴 </td><td> &lt;그림 3.1-4&gt;폴리에틸렌관용 천공드릴 </td></tr></tbody><tbody><tr> <td> <img src="../../assets/28ce483ce3503b44d92161db1ebea11f6b3d9c1ac9380717711f8adb696d40a4.png" alt="KCSC image"> </td> <td> <img src="../../assets/1b51c1a34e06df7e473ed35c55cb5b71cf68e4aaadae7afa57df7a83a935bf97.gif" alt="KCSC image"> </td></tr></tbody><tbody><tr> <td> <img src="../../assets/c98ff8d930499866a8a62dfb14d15cce822409640a814f2be6081ebaa427b504.png" alt="KCSC image"> </td> <td> <img src="../../assets/98a61d65b38994c991b6a2744835e6ded3091449e4ab78739603e13ced918d28.gif" alt="KCSC image"> </td></tr></tbody></table><table><tbody><tr> <td> <img src="../../assets/fe63b3e1f98aaf45857c5c8db0dd87f3ef65cc506deef46dbf2bd33aac4049ef.png" alt="KCSC image"> </td> <td> <img src="../../assets/4fbe6de8a6e11ae4930c2e59e4c269615ab60701a8b9c4a6af92d68007c02682.gif" alt="KCSC image"> </td></tr><tr> <td> &lt;그림 3.1-5&gt; 링크립 미설치(25년 경과) </td><td> &lt;그림 3.1-6&gt; 링크립 설치 ⑿ 새들을 장착한 후 토양 부식을 방지하기 위한 방식 필름으로 새들분수전을 감싸듯이 감아준  다.⒀ 배수관 천공시 발생하는 쇳가루와 시멘트가루는 공구(자석봉 및 드레인 코크 등)를 사용하여 제거하여야 한다.<table><caption>&lt;표 3.2-1&gt;  천공기 드릴날 직경</caption><tbody><tr> <td> 규  격 </td> <td> 15A </td> <td> 20A </td> <td> 25A </td> <td> 30A </td> <td> 40A </td> <td> 50A </td></tr><tr> <td> 드릴치수(mm) </td> <td>
+
+$`\hat{\phi}`$13
+
+</td> <td>
+
+$`\hat{\phi}`$18
+
+</td> <td>
+
+$`\hat{\phi}`$23
+
+</td> <td>
+
+$`\hat{\phi}`$28
+
+</td> <td>
+
+$`\hat{\phi}`$37
+
+</td> <td>
+
+$`\hat{\phi}`$47
+
+</td></tr><tr> <td> 허용오차(mm) </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td> <td> ±0.15 </td></tr></tbody></table></td></tr></tbody></table></caption></table></caption></table>
 
 ### 3.3 급수관의 배관
 

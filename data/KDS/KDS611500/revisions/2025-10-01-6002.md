@@ -187,12 +187,17 @@ captured_blocks_sha256: "0dee8eeeebb921c212b91c7d218308f0958723d9993dfbd7675692a
 기반암1) 깊이,
 H (m)</td>
 <td>
-토층 평균 전단파속도,
-<code>V_{s,soil}</code> (m/s)</td>
+
+토층 평균 전단파속도, $`V_{s,soil}`$ (m/s)
+
+</td>
 </tr>
 <tr>
 <td>
-<code>S_1</code></td>
+
+$`S_1`$
+
+</td>
 <td>
 암반 지반</td>
 <td>
@@ -202,7 +207,10 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<code>S_2</code></td>
+
+$`S_2`$
+
+</td>
 <td>
 얕고 단단한 지반</td>
 <td rowspan="2">
@@ -212,7 +220,10 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<code>S_3</code></td>
+
+$`S_3`$
+
+</td>
 <td>
 얕고 연약한 지반</td>
 <td>
@@ -220,7 +231,10 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<code>S_4</code></td>
+
+$`S_4`$
+
+</td>
 <td>
 깊고 단단한 지반</td>
 <td rowspan="2">
@@ -230,7 +244,10 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<code>S_5</code></td>
+
+$`S_5`$
+
+</td>
 <td>
 깊고 연약한 지반</td>
 <td>
@@ -238,7 +255,10 @@ H (m)</td>
 </tr>
 <tr>
 <td>
-<code>S_6</code></td>
+
+$`S_6`$
+
+</td>
 <td colspan="3">
 부지 고유의 특성 평가 및 지반응답해석이 요구되는 지반</td>
 </tr>
@@ -274,18 +294,29 @@ H (m)</td>
 <td rowspan="2">
 구분</td>
 <td rowspan="2">
-<code>\alpha_A</code>
-(단주기스펙트럼증폭계수)</td>
+
+$`\alpha_A`$ (단주기스펙트럼증폭계수)
+
+</td>
 <td colspan="3">
 전이주기(sec)</td>
 </tr>
 <tr>
 <td>
-<code>T_0</code></td>
+
+$`T_0`$
+
+</td>
 <td>
-<code>T_S</code></td>
+
+$`T_S`$
+
+</td>
 <td>
-<code>T_L</code></td>
+
+$`T_L`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -308,7 +339,9 @@ H (m)</td>
 
 <table>
 <caption>
-표 4.3-3  감쇠보정계수(<code>C_D</code>)
+
+표 4&#46;3&#45;3  감쇠보정계수($`C_D`$)
+
 </caption>
 <tbody>
 <tr>
@@ -318,23 +351,36 @@ H (m)</td>
 <td>
 T=0</td>
 <td>
-0≤T≤<code>T_0</code></td>
+
+0≤T≤$`T_0`$
+
+</td>
 <td>
-<code>T_0</code>≤T</td>
+
+$`T_0`$≤T
+
+</td>
 </tr>
 <tr>
 <td>
-<code>C_D</code></td>
+
+$`C_D`$
+
+</td>
 <td>
 모든 감쇠비에
 대해서
 1.0</td>
 <td>
-T=0일 때, 1.0
-T=<code>T_0</code>일 때, <code>C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}</code>
-그 사이는 직선보간</td>
+
+T&#61;0일 때, 1&#46;0 T&#61;$`T_0`$일 때, $`C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}`$ 그 사이는 직선보간
+
+</td>
 <td>
-<code>C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}</code></td>
+
+$`C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^{0.48}`$
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -366,16 +412,24 @@ T=<code>T_0</code>일 때, <code>C_D = \left( \frac{6.42}{1.42 + \zeta} \right)^
 
 <table>
 <caption>
-표 4.3-4 지반증폭계수( <code>F_a</code> 및 <code>F_v</code> )
+
+표 4&#46;3&#45;4 지반증폭계수( $`F_a`$ 및 $`F_v`$ )
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
 지반분류</td>
 <td colspan="2">
-단주기 지반증폭계수, <code>F_a</code></td>
+
+단주기 지반증폭계수, $`F_a`$
+
+</td>
 <td colspan="2">
-장주기 지반증폭계수, <code>F_v</code></td>
+
+장주기 지반증폭계수, $`F_v`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -389,7 +443,10 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<code>S_2</code></td>
+
+$`S_2`$
+
+</td>
 <td>
 1.4</td>
 <td>
@@ -401,7 +458,10 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<code>S_3</code></td>
+
+$`S_3`$
+
+</td>
 <td>
 1.7</td>
 <td>
@@ -413,7 +473,10 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<code>S_4</code></td>
+
+$`S_4`$
+
+</td>
 <td>
 1.6</td>
 <td>
@@ -425,7 +488,10 @@ S=0.2</td>
 </tr>
 <tr>
 <td>
-<code>S_5</code></td>
+
+$`S_5`$
+
+</td>
 <td>
 1.8</td>
 <td>

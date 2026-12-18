@@ -180,7 +180,23 @@ $$
 C_t = \left(\frac{z_{G1}}{z_1}\right)^{\alpha_1} \tag{4.2-3}
 $$
 
-<table><caption>표 4.2-1  지표조도구분에 따른 풍속 프로파일 매개변수 </caption><tbody><tr> <td colspan="2"> 지표조도구분 </td> <td> <code>\alpha</code> </td> <td> <code>z_G</code> </td> <td> <code>z_h</code> </td> <td> <code>z_0</code> </td></tr><tr> <td> Ⅰ </td> <td> 해상, 해안 </td> <td> 0.12 </td> <td> 500 </td> <td> 5 </td> <td> 0.01 </td></tr><tr> <td> Ⅱ </td> <td> 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 600 </td> <td> 10 </td> <td> 0.05 </td></tr><tr> <td> Ⅲ </td> <td> 수목과 저층건축물이 밀집하여 있는 지역, 중, 고층 건물이 산재하여 있는 지역,  완만한 구릉지 </td> <td> 0.22 </td> <td> 700 </td> <td> 15 </td> <td> 0.3 </td></tr><tr> <td> Ⅳ </td> <td> 중, 고층 건물이 밀집하여 있는 지역, 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 700 </td> <td> 30 </td> <td> 1.0 </td></tr></tbody></table>
+<table><caption>표 4.2-1  지표조도구분에 따른 풍속 프로파일 매개변수 </caption><tbody><tr> <td colspan="2"> 지표조도구분 </td> <td>
+
+$`\alpha`$
+
+</td> <td>
+
+$`z_G`$
+
+</td> <td>
+
+$`z_h`$
+
+</td> <td>
+
+$`z_0`$
+
+</td></tr><tr> <td> Ⅰ </td> <td> 해상, 해안 </td> <td> 0.12 </td> <td> 500 </td> <td> 5 </td> <td> 0.01 </td></tr><tr> <td> Ⅱ </td> <td> 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 600 </td> <td> 10 </td> <td> 0.05 </td></tr><tr> <td> Ⅲ </td> <td> 수목과 저층건축물이 밀집하여 있는 지역, 중, 고층 건물이 산재하여 있는 지역,  완만한 구릉지 </td> <td> 0.22 </td> <td> 700 </td> <td> 15 </td> <td> 0.3 </td></tr><tr> <td> Ⅳ </td> <td> 중, 고층 건물이 밀집하여 있는 지역, 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 700 </td> <td> 30 </td> <td> 1.0 </td></tr></tbody></table>
 
 (6)교량 가설 지역의 지표조도는 교축방의 양쪽 풍향과 교축직각 방향의 양쪽 풍향을 모두 고려하여야 한다. 교축직각 방향의 경우 그림 4.2-1(a)에 보는 바와 같이 교량 상부 구조 높이의 100배 범위(최소 500m)에서의 평균 지표상황으로 결정하며, 교축 방향의 경우 그림 4.2-1(b)에 보는 바와 같이 주탑 높이의 100배 범위에서의 평균 지표상황으로 결정한다.
 

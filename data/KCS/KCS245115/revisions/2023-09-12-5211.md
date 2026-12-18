@@ -324,7 +324,23 @@ captured_blocks_sha256: "9b7b66d644eb3548a24b8753ce463b7031291a1c957445f5aff9362
 
 (2)말뚝 중심점의 수평 시공 허용오차 기준은 다음과 같다.
 
-<table><caption>표 3.4-1  말뚝 직경에 따른 말뚝 중심점 수평 시공 허용오차</caption><tbody><tr> <td> 말뚝 직경(<code>D</code>) </td> <td> 오  차 </td></tr><tr> <td> <code>D</code>≤0.6m </td> <td>  75mm </td></tr><tr> <td> 0.6m&lt;<code>D</code>&lt;1.5m </td> <td> 100mm </td></tr><tr> <td> 1.5m≤<code>D</code> </td> <td> 150mm </td></tr></tbody></table>
+<table><caption>표 3.4-1  말뚝 직경에 따른 말뚝 중심점 수평 시공 허용오차</caption><tbody><tr> <td>
+
+말뚝 직경($`D`$)
+
+</td> <td> 오  차 </td></tr><tr> <td>
+
+$`D`$≤0&#46;6m
+
+</td> <td>  75mm </td></tr><tr> <td>
+
+0&#46;6m&lt;$`D`$&lt;1&#46;5m
+
+</td> <td> 100mm </td></tr><tr> <td>
+
+1&#46;5m≤$`D`$
+
+</td> <td> 150mm </td></tr></tbody></table>
 
 (3)말뚝의 연직도나 경사도는 1/100 이내로 한다.
 
@@ -350,7 +366,35 @@ captured_blocks_sha256: "9b7b66d644eb3548a24b8753ce463b7031291a1c957445f5aff9362
 
 (4)검측관은 표 4.2-1에 해당하는 수량을 설치한다. 그리고, 현장타설말뚝에 대한 공대공 초음파검측 시험빈도는 표 4.2-2를 참조하여 결정한다.
 
-<table><caption>표 4.2-1  원형말뚝의 크기에 따른 검측관의 개수</caption><tbody><tr> <td> 원형말뚝의 크기(지름, <code>D</code>)(m) </td> <td> 검측관의 개수 </td></tr><tr> <td> <code>D</code>≤0.6 </td> <td> 2 이상 </td></tr><tr> <td> 0.6&lt;<code>D</code>≤1.2 </td> <td> 3 이상 </td></tr><tr> <td> 1.2&lt;<code>D</code>≤1.5 </td> <td> 4 이상 </td></tr><tr> <td> 1.5&lt;<code>D</code>≤2.0 </td> <td> 5 이상 </td></tr><tr> <td> 2.0&lt;<code>D</code>≤2.5 </td> <td> 7 이상 </td></tr><tr> <td> 2.5&lt;<code>D</code>  </td> <td> 8 이상 </td></tr></tbody></table>
+<table><caption>표 4.2-1  원형말뚝의 크기에 따른 검측관의 개수</caption><tbody><tr> <td>
+
+원형말뚝의 크기(지름, $`D`$)(m)
+
+</td> <td> 검측관의 개수 </td></tr><tr> <td>
+
+$`D`$≤0&#46;6
+
+</td> <td> 2 이상 </td></tr><tr> <td>
+
+0&#46;6&lt;$`D`$≤1&#46;2
+
+</td> <td> 3 이상 </td></tr><tr> <td>
+
+1&#46;2&lt;$`D`$≤1&#46;5
+
+</td> <td> 4 이상 </td></tr><tr> <td>
+
+1&#46;5&lt;$`D`$≤2&#46;0
+
+</td> <td> 5 이상 </td></tr><tr> <td>
+
+2&#46;0&lt;$`D`$≤2&#46;5
+
+</td> <td> 7 이상 </td></tr><tr> <td>
+
+2&#46;5&lt;$`D`$
+
+</td> <td> 8 이상 </td></tr></tbody></table>
 
 <table><caption>표 4.2-2  공대공 초음파검측 시험빈도</caption><tbody><tr> <td> 평균말뚝길이(m) </td> <td> 시험수량(%) </td> <td> 비고 </td></tr><tr> <td> 30 미만 </td> <td> 20 </td> <td rowspan="2"> 수량:교각기초(footing)당 말뚝수량에 대한 백분율(단, 교각기초(footing)당 최소 1개소 이상) </td></tr><tr> <td> 30 이상 </td> <td> 30 </td></tr><tr> <td colspan="3"> 주:상하행선이 분리된 교각기초의 경우는 각각 별도의 교각기초로 간주하여 수량을 결정하며, 단일말뚝기초(pile bent)의 경우에는 말뚝별로 검측을 실시한다. </td></tr></tbody></table>
 

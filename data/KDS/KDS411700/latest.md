@@ -458,7 +458,11 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 (3) 건축물이 구조적으로 분리된 2개 이상의 부분으로 구성된 경우에는 각 부분을 독립적으로 분류하여 설계할 수 있다. 다만, 한 구조물에서 구조적으로 분리된 부분이 더 높은 중요도를 가진 다른 부분에 대해 그 중요도에 부합하는 사용을 위해서 필수 불가결한 접근로나 탈출로를 제공하거나 인명안전 또는 기능수행 관련 요소를 공유할 경우에는 양쪽 부분 모두 높은 중요도를 적용하여야 한다.
 
-<table><caption>표 2.2-1 내진등급과 중요도계수</caption><tbody><tr> <td> 건축물의 중요도1) </td> <td> 내진등급 </td> <td> 내진설계 중요도계수 (<code>I_n</code>) </td></tr><tr> <td> 중요도(특) </td> <td> 특 </td> <td> 1.5 </td></tr><tr> <td> 중요도(1) </td> <td> I </td> <td> 1.2 </td></tr><tr> <td> 중요도(2), (3) </td> <td> II </td> <td> 1.0 </td></tr><tr> <td colspan="3"> 1) KDS 41 10 05(3.) 에 따름.  </td></tr></tbody></table>
+<table><caption>표 2.2-1 내진등급과 중요도계수</caption><tbody><tr> <td> 건축물의 중요도1) </td> <td> 내진등급 </td> <td>
+
+내진설계 중요도계수 ($`I_n`$)
+
+</td></tr><tr> <td> 중요도(특) </td> <td> 특 </td> <td> 1.5 </td></tr><tr> <td> 중요도(1) </td> <td> I </td> <td> 1.2 </td></tr><tr> <td> 중요도(2), (3) </td> <td> II </td> <td> 1.0 </td></tr><tr> <td colspan="3"> 1) KDS 41 10 05(3.) 에 따름.  </td></tr></tbody></table>
 
 ### 2.3 지진위험도
 
@@ -474,7 +478,19 @@ captured_blocks_sha256: "31170cd5fdfd56639172c5005afcbeb290383e334fdb97d1ea19c9f
 
 (2) 내진안전성을 위하여 건축물의 내진설계에서 고려되어야 하는 내진등급별 최소성능목표는 표 2.4-2와 같다. 또는 15장에 따라 성능기반설계를 수행하여 구조요소의 성능목표 만족여부를 직접 확인할 수 있다.
 
-<table><caption>표 2.4-2 건축물의 내진등급별  최소성능목표</caption><tbody><tr> <td rowspan="2"> 내진등급 </td> <td colspan="2"> 성능목표 </td> <td rowspan="2"> 설계지진 </td></tr><tr> <td> 재현주기 </td> <td> 성능수준 </td></tr><tr> <td rowspan="2"> 특 </td> <td> 2400년 </td> <td> 인명보호 </td> <td> 기본설계지진 × 중요도계수(<code>I_s</code>) </td></tr><tr> <td> 1000년 </td> <td> 기능수행 </td> <td> - </td></tr><tr> <td rowspan="2"> I </td> <td> 2400년 </td> <td> 붕괴방지 </td> <td> - </td></tr><tr> <td> 1400년 </td> <td> 인명보호 </td> <td> 기본설계지진 × 중요도계수(<code>I_s</code>) </td></tr><tr> <td rowspan="2"> II </td> <td> 2400년 </td> <td> 붕괴방지 </td> <td> - </td></tr><tr> <td> 1000년 </td> <td> 인명보호 </td> <td> 기본설계지진 × 중요도계수(<code>I_s</code>) </td></tr></tbody></table>
+<table><caption>표 2.4-2 건축물의 내진등급별  최소성능목표</caption><tbody><tr> <td rowspan="2"> 내진등급 </td> <td colspan="2"> 성능목표 </td> <td rowspan="2"> 설계지진 </td></tr><tr> <td> 재현주기 </td> <td> 성능수준 </td></tr><tr> <td rowspan="2"> 특 </td> <td> 2400년 </td> <td> 인명보호 </td> <td>
+
+기본설계지진 × 중요도계수($`I_s`$)
+
+</td></tr><tr> <td> 1000년 </td> <td> 기능수행 </td> <td> - </td></tr><tr> <td rowspan="2"> I </td> <td> 2400년 </td> <td> 붕괴방지 </td> <td> - </td></tr><tr> <td> 1400년 </td> <td> 인명보호 </td> <td>
+
+기본설계지진 × 중요도계수($`I_s`$)
+
+</td></tr><tr> <td rowspan="2"> II </td> <td> 2400년 </td> <td> 붕괴방지 </td> <td> - </td></tr><tr> <td> 1000년 </td> <td> 인명보호 </td> <td>
+
+기본설계지진 × 중요도계수($`I_s`$)
+
+</td></tr></tbody></table>
 
 (3) 구조요소는 이 기준에 따라 인명보호 성능수준의 설계지진에 대하여 강도설계법 또는 허용응력설계법을 적용하여 설계한 경우 표 2.4-2의 건축물 최소성능목표를 모두 만족하는 것으로 간주한다.
 
@@ -578,9 +594,89 @@ $$
 
 (1) 단주기 지반증폭계수 $`F_a`$와 1초 주기 지반증폭계수 $`F_u`$는 각각 표 4.2-1과 표 4.2-2에 따른다.
 
-<table><caption>표 4.2-1 단주기지반증폭계수, <code>F_a</code></caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td> <code>s</code>≦0.1 </td> <td> <code>s</code>＝0.2 </td> <td> <code>s</code>＝0.3 </td></tr><tr> <td> <code>s_1</code> </td> <td> 1.12 </td> <td> 1.12 </td> <td> 1.12 </td></tr><tr> <td> <code>s_2</code> </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td></tr><tr> <td> <code>S_4</code> </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td></tr><tr> <td> <code>S_5</code> </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td></tr><tr> <td colspan="4"> *<code>S</code>는 3.2에서 정의된 유효지반가속도의 값이다. 위 표에서 <code>S</code>의 중간값에 대하여는 직선보간한다. </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 4.2-2 1초주기 지반증폭계수, <code>\mathbf{F_v}</code></caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td> <code>s</code>≦0.1 </td> <td> <code>s</code>＝0.2 </td> <td> <code>s</code>＝0.3 </td></tr><tr> <td> <code>s_1</code> </td> <td> 0.84 </td> <td> 0.84 </td> <td> 0.84 </td></tr><tr> <td> <code>s_2</code> </td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td> <code>S_4</code> </td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td> <code>S_5</code> </td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr><tr> <td colspan="4"> *<code>S</code>는 3.2에서 정의된 유효지반가속도의 값이다. 위 표에서 <code>S</code>의 중간값에 대하여는 직선보간한다. </td></tr></tbody></table>
+표 4&#46;2&#45;1 단주기지반증폭계수, $`F_a`$
+
+</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td>
+
+$`s`$≦0&#46;1
+
+</td> <td>
+
+$`s`$＝0&#46;2
+
+</td> <td>
+
+$`s`$＝0&#46;3
+
+</td></tr><tr> <td>
+
+$`s_1`$
+
+</td> <td> 1.12 </td> <td> 1.12 </td> <td> 1.12 </td></tr><tr> <td>
+
+$`s_2`$
+
+</td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td>
+
+$`S_3`$
+
+</td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td></tr><tr> <td>
+
+$`S_4`$
+
+</td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td></tr><tr> <td>
+
+$`S_5`$
+
+</td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td></tr><tr> <td colspan="4">
+
+&#42;$`S`$는 3&#46;2에서 정의된 유효지반가속도의 값이다&#46; 위 표에서 $`S`$의 중간값에 대하여는 직선보간한다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;2&#45;2 1초주기 지반증폭계수, $`\mathbf{F_v}`$
+
+</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 지진지역 </td></tr><tr> <td>
+
+$`s`$≦0&#46;1
+
+</td> <td>
+
+$`s`$＝0&#46;2
+
+</td> <td>
+
+$`s`$＝0&#46;3
+
+</td></tr><tr> <td>
+
+$`s_1`$
+
+</td> <td> 0.84 </td> <td> 0.84 </td> <td> 0.84 </td></tr><tr> <td>
+
+$`s_2`$
+
+</td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td>
+
+$`S_3`$
+
+</td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td>
+
+$`S_4`$
+
+</td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td>
+
+$`S_5`$
+
+</td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr><tr> <td colspan="4">
+
+&#42;$`S`$는 3&#46;2에서 정의된 유효지반가속도의 값이다&#46; 위 표에서 $`S`$의 중간값에 대하여는 직선보간한다&#46;
+
+</td></tr></tbody></table>
 
 ① 지하층 및 지상층 건물의 설계에는 단일값의 대표지반증폭계수를 사용해야 하며, 이때 대표지반증폭계수는 각 지반조사 위치에서 결정된 값의 평균값으로 정하거나, 설계상에 가장 불리한 값으로 정한다. 하나의 지하층 구조로 연결된 복수의 지상층 건물의 설계에도 단일값의 대표지반증폭계수를 사용한다.
 
@@ -602,9 +698,49 @@ $$
 
 (1) 모든 구조물은 2.2에 따라 결정된 내진등급과 4.2.2에 따라 결정된 설계스펙트럼가속도 $`S_{D3}`$ 및 $`S_{D1}`$을 사용하여, 표5.2-1과 표 5.2-2로부터 내진설계범주를 결정한다. 표 5.2-1과 표 5.2-2에 따라 결정한 내진설계범주가 다를 경우에는 높은 내진설계범주로 분류한다.
 
-<table><caption>표 5.2-1 단주기설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2"> <code>\mathbf{S_{DS}}</code>의 값 </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 0.50≤<code>S_{DS}</code> </td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td> 0.33≤<code>S_{DS}</code>＜0.50 </td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td> 0.17≤<code>S_{DS}</code>＜0.33 </td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td> <code>S_{DS}</code>＜0.17 </td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
+<table><caption>표 5.2-1 단주기설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2">
 
-<table><caption>표 5.2-2 주기 1초 설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2"> <code>\mathbf{S_{\mathrm{D}1}}</code>의 값 </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 0.20≦<code>S_{D1}</code> </td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td> 0.14≦<code>S_{D1}</code>＜0.20 </td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td> 0.07≦<code>S_{D1}</code>＜0.14 </td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td> <code>S_{D1}</code>＜0.07 </td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
+$`\mathbf{S_{DS}}`$의 값
+
+</td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td>
+
+0&#46;50≤$`S_{DS}`$
+
+</td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td>
+
+0&#46;33≤$`S_{DS}`$＜0&#46;50
+
+</td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td>
+
+0&#46;17≤$`S_{DS}`$＜0&#46;33
+
+</td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td>
+
+$`S_{DS}`$＜0&#46;17
+
+</td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
+
+<table><caption>표 5.2-2 주기 1초 설계스펙트럼가속도에 따른 내진설계범주</caption><tbody><tr> <td rowspan="2">
+
+$`\mathbf{S_{\mathrm{D}1}}`$의 값
+
+</td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td>
+
+0&#46;20≦$`S_{D1}`$
+
+</td> <td> D </td> <td> D </td> <td> D </td></tr><tr> <td>
+
+0&#46;14≦$`S_{D1}`$＜0&#46;20
+
+</td> <td> D </td> <td> C </td> <td> C </td></tr><tr> <td>
+
+0&#46;07≦$`S_{D1}`$＜0&#46;14
+
+</td> <td> C </td> <td> B </td> <td> B </td></tr><tr> <td>
+
+$`S_{D1}`$＜0&#46;07
+
+</td> <td> A </td> <td> A </td> <td> A </td></tr></tbody></table>
 
 ### 5.3 건물의 비정형성
 
@@ -642,7 +778,19 @@ $$
 
 (1) 모멘트저항골조시스템은 수직하중과 횡하중을 보와 기둥으로 구성된 모멘트골조가 저항하는 지진력저항시스템이다.
 
-<table><caption>표 6.2-1 지진력저항시스템에 대한 설계계수</caption><tbody><tr> <td rowspan="2"> 기본 지진력저항시스템1) </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td> 반응수정 계수 <code>\mathbf{R}</code> </td> <td> 시스템 초과강도 계수 <code>\mathcal{E}_t</code> </td> <td> 변위증폭 계수 <code>\mathbf{C_d}</code> </td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td colspan="7"> 1. 내력벽시스템 </td></tr><tr> <td>    1－a. 철근콘크리트 특수전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    1－b. 철근콘크리트 보통전단벽 </td> <td> 4 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    1－c. 철근보강 조적 전단벽 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td>    1－d. 무보강 조적 전단벽 </td> <td> 1.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td>    1－e. 구조용 목재패널을 덧댄 경골목구조 전단벽 </td> <td> 6 </td> <td> 3 </td> <td> 4 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td>    1－f. 구조용 목재패널 또는 강판시트를 덧댄 경량철골조 전단벽 </td> <td> 6 </td> <td> 3 </td> <td> 4 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td colspan="7"> 2. 건물골조시스템 </td></tr><tr> <td>    2－a.철골 편심가새골조(링크 타단 모멘트 저항 접합) </td> <td> 8 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－b.철골 편심가새골조(링크 타단 비모멘트 저항접합) </td> <td> 7 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－c. 철골 특수중심가새골조 </td> <td> 6 </td> <td> 2 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－d. 철골 보통중심가새골조 </td> <td> 3.25 </td> <td> 2 </td> <td> 3.25 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－e. 합성 편심가새골조 </td> <td> 8 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－f. 합성 특수중심가새골조 </td> <td> 5 </td> <td> 2 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－g. 합성 보통중심가새골조 </td> <td> 3 </td> <td> 2 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－h. 합성 강판전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－i. 합성 특수전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－j. 합성 보통전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    2－k. 철골 특수강판전단벽 </td> <td> 7 </td> <td> 2 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－l.철골 좌굴방지가새골조(모멘트 저항 접합) </td> <td> 8 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－m.철골 좌굴방지가새골조(비모멘트 저항 접합) </td> <td> 7 </td> <td> 2 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－n. 철근콘크리트 특수전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－o. 철근콘크리트 보통전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    2－p. 철근보강 조적 전단벽 </td> <td> 3 </td> <td> 2.5 </td> <td> 2 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td>    2－q. 무보강 조적 전단벽 </td> <td> 1.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td>    2－r. 구조용 목조패널을 덧댄 경골목구조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td>    2－s. 구조용 목재패널 또는 강판시트를 덧댄 경량철골조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td colspan="7"> 3. 모멘트－저항골조 시스템 </td></tr><tr> <td>    3－a. 철골 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－b. 철골 중간모멘트골조 </td> <td> 4.5 </td> <td> 3 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－c. 철골 보통모멘트골조 </td> <td> 3.5 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－d. 합성 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－e. 합성 중간모멘트골조 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－f. 합성 보통모멘트골조 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－g. 합성 반강접모멘트골조 </td> <td> 6 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－h. 철근콘크리트 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－i. 철근콘크리트 중간모멘트골조 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－j. 철근콘크리트 보통모멘트골조 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 30 </td></tr><tr> <td colspan="7"> 4. 특수모멘트골조를 가진 이중골조시스템 </td></tr><tr> <td>    4－a. 철골 편심가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－b. 철골 특수중심가새골조 </td> <td> 7 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－c. 합성 편심가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－d. 합성 특수중심가새골조 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－e. 합성 강판전단벽 </td> <td> 7.5 </td> <td> 2.5 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－f. 합성 특수전단벽 </td> <td> 7 </td> <td> 2.5 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－g. 합성 보통전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－h. 철골 좌굴방지가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－i. 철골 특수강판전단벽 </td> <td> 8 </td> <td> 2.5 </td> <td> 6.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－j. 철근콘크리트 특수전단벽 </td> <td> 7 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－k. 철근콘크리트 보통전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td colspan="7"> 5. 중간모멘트골조를 가진 이중골조시스템 </td></tr><tr> <td>    5－a. 철골 특수중심가새골조 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－b. 철근콘크리트 특수전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－c. 철근콘크리트 보통전단벽 </td> <td> 5.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    5－d. 합성 특수중심가새골조 </td> <td> 5.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－e. 합성 보통중심가새골조 </td> <td> 3.5 </td> <td> 2.5 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－f. 합성 보통전단벽 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    5－g 철근보강 조적 전단벽 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td colspan="7"> 6. 역추형 시스템 </td></tr><tr> <td>    6－a. 캔틸레버 기둥 시스템  </td> <td> 2.5 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 10 </td></tr><tr> <td>    6－b. 철골 특수모멘트골조 </td> <td> 2.5 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    6－c. 철골 보통모멘트골조 </td> <td> 1.25 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 불가 </td></tr><tr> <td>    6－d. 철근콘크리트 특수모멘트골조 </td> <td> 2.5 </td> <td> 2.0 </td> <td> 1.25 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td> 7. 철근콘크리트 보통 전단벽－골조 상호작용 시스템 </td> <td> 4.5 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td> 8.6의 역추형 시스템에 속하지 않으면서 강구조기준의 일반규정만을 만족하는 철골구조시스템 </td> <td> 3 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td> 9.6의 역추형시스템에 속하지 않으면서 철근콘크리트구조기준의 일반규정만을 만족하는 철근콘크리트구조 시스템 </td> <td> 3 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> 30 </td></tr><tr> <td> 10. 지하외벽으로 둘러싸인 지하구조시스템 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="7"> 1) 시스템별 상세는 각 재료별 설계기준 및 또는 신뢰성 있는 연구기관에서 실시한 실험, 해석 등의 입증자료를 따른다. </td></tr></tbody></table>
+<table><caption>표 6.2-1 지진력저항시스템에 대한 설계계수</caption><tbody><tr> <td rowspan="2"> 기본 지진력저항시스템1) </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td>
+
+반응수정 계수 $`\mathbf{R}`$
+
+</td> <td>
+
+시스템 초과강도 계수 $`\mathcal{E}_t`$
+
+</td> <td>
+
+변위증폭 계수 $`\mathbf{C_d}`$
+
+</td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td colspan="7"> 1. 내력벽시스템 </td></tr><tr> <td>    1－a. 철근콘크리트 특수전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    1－b. 철근콘크리트 보통전단벽 </td> <td> 4 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    1－c. 철근보강 조적 전단벽 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td>    1－d. 무보강 조적 전단벽 </td> <td> 1.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td>    1－e. 구조용 목재패널을 덧댄 경골목구조 전단벽 </td> <td> 6 </td> <td> 3 </td> <td> 4 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td>    1－f. 구조용 목재패널 또는 강판시트를 덧댄 경량철골조 전단벽 </td> <td> 6 </td> <td> 3 </td> <td> 4 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td colspan="7"> 2. 건물골조시스템 </td></tr><tr> <td>    2－a.철골 편심가새골조(링크 타단 모멘트 저항 접합) </td> <td> 8 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－b.철골 편심가새골조(링크 타단 비모멘트 저항접합) </td> <td> 7 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－c. 철골 특수중심가새골조 </td> <td> 6 </td> <td> 2 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－d. 철골 보통중심가새골조 </td> <td> 3.25 </td> <td> 2 </td> <td> 3.25 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－e. 합성 편심가새골조 </td> <td> 8 </td> <td> 2 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－f. 합성 특수중심가새골조 </td> <td> 5 </td> <td> 2 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－g. 합성 보통중심가새골조 </td> <td> 3 </td> <td> 2 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－h. 합성 강판전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－i. 합성 특수전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－j. 합성 보통전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    2－k. 철골 특수강판전단벽 </td> <td> 7 </td> <td> 2 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－l.철골 좌굴방지가새골조(모멘트 저항 접합) </td> <td> 8 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－m.철골 좌굴방지가새골조(비모멘트 저항 접합) </td> <td> 7 </td> <td> 2 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－n. 철근콘크리트 특수전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    2－o. 철근콘크리트 보통전단벽 </td> <td> 5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    2－p. 철근보강 조적 전단벽 </td> <td> 3 </td> <td> 2.5 </td> <td> 2 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td>    2－q. 무보강 조적 전단벽 </td> <td> 1.5 </td> <td> 2.5 </td> <td> 1.5 </td> <td> － </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td>    2－r. 구조용 목조패널을 덧댄 경골목구조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td>    2－s. 구조용 목재패널 또는 강판시트를 덧댄 경량철골조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> - </td> <td> 20 </td> <td> 20 </td></tr><tr> <td colspan="7"> 3. 모멘트－저항골조 시스템 </td></tr><tr> <td>    3－a. 철골 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－b. 철골 중간모멘트골조 </td> <td> 4.5 </td> <td> 3 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－c. 철골 보통모멘트골조 </td> <td> 3.5 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－d. 합성 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－e. 합성 중간모멘트골조 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－f. 합성 보통모멘트골조 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－g. 합성 반강접모멘트골조 </td> <td> 6 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－h. 철근콘크리트 특수모멘트골조 </td> <td> 8 </td> <td> 3 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－i. 철근콘크리트 중간모멘트골조 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    3－j. 철근콘크리트 보통모멘트골조 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 30 </td></tr><tr> <td colspan="7"> 4. 특수모멘트골조를 가진 이중골조시스템 </td></tr><tr> <td>    4－a. 철골 편심가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－b. 철골 특수중심가새골조 </td> <td> 7 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－c. 합성 편심가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－d. 합성 특수중심가새골조 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－e. 합성 강판전단벽 </td> <td> 7.5 </td> <td> 2.5 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－f. 합성 특수전단벽 </td> <td> 7 </td> <td> 2.5 </td> <td> 6 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－g. 합성 보통전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－h. 철골 좌굴방지가새골조 </td> <td> 8 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－i. 철골 특수강판전단벽 </td> <td> 8 </td> <td> 2.5 </td> <td> 6.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－j. 철근콘크리트 특수전단벽 </td> <td> 7 </td> <td> 2.5 </td> <td> 5.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    4－k. 철근콘크리트 보통전단벽 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td colspan="7"> 5. 중간모멘트골조를 가진 이중골조시스템 </td></tr><tr> <td>    5－a. 철골 특수중심가새골조 </td> <td> 6 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－b. 철근콘크리트 특수전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－c. 철근콘크리트 보통전단벽 </td> <td> 5.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    5－d. 합성 특수중심가새골조 </td> <td> 5.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－e. 합성 보통중심가새골조 </td> <td> 3.5 </td> <td> 2.5 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    5－f. 합성 보통전단벽 </td> <td> 5 </td> <td> 3 </td> <td> 4.5 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td>    5－g 철근보강 조적 전단벽 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td> － </td> <td> 60 </td> <td> 불가 </td></tr><tr> <td colspan="7"> 6. 역추형 시스템 </td></tr><tr> <td>    6－a. 캔틸레버 기둥 시스템  </td> <td> 2.5 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 10 </td></tr><tr> <td>    6－b. 철골 특수모멘트골조 </td> <td> 2.5 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td>    6－c. 철골 보통모멘트골조 </td> <td> 1.25 </td> <td> 2.0 </td> <td> 2.5 </td> <td> － </td> <td> － </td> <td> 불가 </td></tr><tr> <td>    6－d. 철근콘크리트 특수모멘트골조 </td> <td> 2.5 </td> <td> 2.0 </td> <td> 1.25 </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td> 7. 철근콘크리트 보통 전단벽－골조 상호작용 시스템 </td> <td> 4.5 </td> <td> 2.5 </td> <td> 4 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td> 8.6의 역추형 시스템에 속하지 않으면서 강구조기준의 일반규정만을 만족하는 철골구조시스템 </td> <td> 3 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> 60 </td></tr><tr> <td> 9.6의 역추형시스템에 속하지 않으면서 철근콘크리트구조기준의 일반규정만을 만족하는 철근콘크리트구조 시스템 </td> <td> 3 </td> <td> 3 </td> <td> 3 </td> <td> － </td> <td> － </td> <td> 30 </td></tr><tr> <td> 10. 지하외벽으로 둘러싸인 지하구조시스템 </td> <td> 3 </td> <td> 3 </td> <td> 2.5 </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="7"> 1) 시스템별 상세는 각 재료별 설계기준 및 또는 신뢰성 있는 연구기관에서 실시한 실험, 해석 등의 입증자료를 따른다. </td></tr></tbody></table>
 
 #### 6.2.3 건물골조시스템
 
@@ -820,7 +968,23 @@ $`T_L`$ ：5초
 
 (1) 구조물의 고유주기는 7.2.4의 약산식에 따라 산정하거나 저항요소의 변형특성과 구조적 특성을 고려한 수치해석적 방법으로 구할 수 있다. 다만, 수치해석적 방법에 의하여 산정한 고유주기는 약산식에 따라 구한 고유주기 $`T_a`$에 표 7.2-1의 주기상한계수 $`C_u`$를 곱한 값을 초과할 수 없다.
 
-<table><caption>표 7.2-1 주기상한계수, <code>\mathbf{C_u}</code></caption><tbody><tr> <td> <code>\mathbf{S_{D1}}</code> </td> <td> <code>c_{\mathbf{b}}</code> </td></tr><tr> <td> 0.4 이상 </td> <td> 1.4 </td></tr><tr> <td> 0.3 </td> <td> 1.4 </td></tr><tr> <td> 0.2 </td> <td> 1.5 </td></tr><tr> <td> 0.15 </td> <td> 1.6 </td></tr><tr> <td> 0.1 이하 </td> <td> 1.7 </td></tr><tr> <td colspan="2"> ※<code>S_{D1}</code>의 중간값에 해당할 경우 주기상한계수 <code>c_{\mathbf{L}}</code>는 직선보간한다. </td></tr></tbody></table>
+<table><caption>
+
+표 7&#46;2&#45;1 주기상한계수, $`\mathbf{C_u}`$
+
+</caption><tbody><tr> <td>
+
+$`\mathbf{S_{D1}}`$
+
+</td> <td>
+
+$`c_{\mathbf{b}}`$
+
+</td></tr><tr> <td> 0.4 이상 </td> <td> 1.4 </td></tr><tr> <td> 0.3 </td> <td> 1.4 </td></tr><tr> <td> 0.2 </td> <td> 1.5 </td></tr><tr> <td> 0.15 </td> <td> 1.6 </td></tr><tr> <td> 0.1 이하 </td> <td> 1.7 </td></tr><tr> <td colspan="2">
+
+※$`S_{D1}`$의 중간값에 해당할 경우 주기상한계수 $`c_{\mathbf{L}}`$는 직선보간한다&#46;
+
+</td></tr></tbody></table>
 
 #### 7.2.4 고유주기의 약산법
 
@@ -1260,7 +1424,31 @@ $$
 
 (1) 설계층간변위 $`\Delta`$는 어느 층에서도 표 8.2-1에 규정한 허용층간변위 $`\Delta_a`$를 초과할 수 없다.
 
-<table><caption>표 8.2-1 허용층간변위 <code>\Delta_{\mathbf{k}}</code></caption><tbody><tr> <td rowspan="2">   </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td> 허용층간변위 <code>\Delta_{\mathbf{k}}</code> </td> <td> 0.010<code>\hbar_{\mathbf{s}\mathbf{t}}</code> </td> <td> 0.015<code>\hbar_{\mathbf{s}\mathbf{t}}</code> </td> <td> 0.020<code>\hbar_{\mathbf{s}\mathbf{t}}</code> </td></tr><tr> <td colspan="4"> <code>\hbar_{\mathbf{s}\mathbf{t}}</code>：<code>y_{\mathbf{s}}</code>층 층고 </td></tr></tbody></table>
+<table><caption>
+
+표 8&#46;2&#45;1 허용층간변위 $`\Delta_{\mathbf{k}}`$
+
+</caption><tbody><tr> <td rowspan="2">   </td> <td colspan="3"> 내진등급 </td></tr><tr> <td> 특 </td> <td> I </td> <td> II </td></tr><tr> <td>
+
+허용층간변위 $`\Delta_{\mathbf{k}}`$
+
+</td> <td>
+
+0&#46;010$`\hbar_{\mathbf{s}\mathbf{t}}`$
+
+</td> <td>
+
+0&#46;015$`\hbar_{\mathbf{s}\mathbf{t}}`$
+
+</td> <td>
+
+0&#46;020$`\hbar_{\mathbf{s}\mathbf{t}}`$
+
+</td></tr><tr> <td colspan="4">
+
+$`\hbar_{\mathbf{s}\mathbf{t}}`$：$`y_{\mathbf{s}}`$층 층고
+
+</td></tr></tbody></table>
 
 #### 8.2.4 건물간의 거리
 
@@ -2088,7 +2276,19 @@ $`T_M`$：최대변위에서 면진구조물의 유효주기
 
 $`T_M = 2\pi \sqrt{\frac{W}{k_{Mmin}g}}`$
 
-<table><caption>표 16.3-1 유효감쇠에 따른 감쇠계수, <code>B_{\mathbf{B}}</code> 또는 <code>B_{\mathbf{N}}</code></caption><tbody><tr> <td> 유효 감쇠, <code>S_{\mathbf{D}}</code> 또는 <code>S_{\mathbf{N}}</code>(임계퍼센트)a,b </td> <td> <code>B_{\mathbf{D}}</code> 또는 <code>B_{\mathbf{N}}</code> </td></tr><tr> <td> ≤2 </td> <td> 0.8 </td></tr><tr> <td> 5 </td> <td> 1.0 </td></tr><tr> <td> 10 </td> <td> 1.2 </td></tr><tr> <td> 20 </td> <td> 1.5 </td></tr><tr> <td> 30 </td> <td> 1.7 </td></tr><tr> <td> 40 </td> <td> 1.9 </td></tr><tr> <td> ≥50 </td> <td> 2.0 </td></tr><tr> <td colspan="2"> a 감쇠계수는 16.5.3(2)에 따라 결정된 면진시스템의 유효감쇠에 근거해야 한다. b 주어진 유효감쇠 이외의 유효감쇠에 해당하는 감쇠계수는 선형보간으로 구한다. </td></tr></tbody></table>
+<table><caption>
+
+표 16&#46;3&#45;1 유효감쇠에 따른 감쇠계수, $`B_{\mathbf{B}}`$ 또는 $`B_{\mathbf{N}}`$
+
+</caption><tbody><tr> <td>
+
+유효 감쇠, $`S_{\mathbf{D}}`$ 또는 $`S_{\mathbf{N}}`$(임계퍼센트)a,b
+
+</td> <td>
+
+$`B_{\mathbf{D}}`$ 또는 $`B_{\mathbf{N}}`$
+
+</td></tr><tr> <td> ≤2 </td> <td> 0.8 </td></tr><tr> <td> 5 </td> <td> 1.0 </td></tr><tr> <td> 10 </td> <td> 1.2 </td></tr><tr> <td> 20 </td> <td> 1.5 </td></tr><tr> <td> 30 </td> <td> 1.7 </td></tr><tr> <td> 40 </td> <td> 1.9 </td></tr><tr> <td> ≥50 </td> <td> 2.0 </td></tr><tr> <td colspan="2"> a 감쇠계수는 16.5.3(2)에 따라 결정된 면진시스템의 유효감쇠에 근거해야 한다. b 주어진 유효감쇠 이외의 유효감쇠에 해당하는 감쇠계수는 선형보간으로 구한다. </td></tr></tbody></table>
 
 (2) 면진시스템 요소들의 총 설계변위 $`D_{TD}`$와 총 최대변위 $`D_{TM}`$는 다음 식보다 작아서는 안 된다.
 
@@ -3082,7 +3282,23 @@ $`D_{p1}`$ = 상대변위 요구량 (mm)
 
 (2) 치장벽돌벽체는 지지구조체에 전단강도 345kPa 이상인 접착제를 적용하여 접착하거나, 압축강도 12.5MPa 이상, 두께 9.5mm 이상 32mm 이하인 모르타르로 접착하여야 한다. 접착제나 모르타르는 치장벽돌벽체와 지지구조체 사이에 밀실하게 채워져야 한다. 모르타르를 적용할 경우 조적개체 설치 시 마지막에는 두드려서 약간의 압력을 가하여야 하며, 줄눈은 오목줄눈을 사용하여 모르타르가 압력을 받게 눌러져야 한다.
 
-<table><caption>    표 18.3-1 건축비구조요소의 설계계수</caption><tbody><tr> <td> 건축비구조요소 </td> <td> 증폭계수 <code>a_p</code> </td> <td> 반응수정계수 <code>R_p</code> </td> <td> 초과강도계수 <code>\Omega_0</code> </td></tr><tr> <td colspan="4"> 내부 비구조벽체 및 칸막이벽  </td></tr><tr> <td>    비보강조적벽  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td>    그밖의 벽과 칸막이  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캔틸레버 부재(횡지지되어 있지 않거나 질량중심 아래에서 구조체에 횡지지된 경우) </td></tr><tr> <td>    파라펫 및 내부 캔틸레버 비구조벽체 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    굴뚝 및 골조구조에 지지된 수직 배기구 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    기타 캔틸레버형 수직구조물 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캔틸레버 부재(질량중심 위에서 구조체에 횡지지된 경우) </td></tr><tr> <td>    파라펫 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    굴뚝 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    외측 비구조벽체 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 외측 비구조벽체 부재 및 접합부 </td></tr><tr> <td>    벽체 부재  </td> <td> 1 </td> <td> 2.5 </td> <td> NA </td></tr><tr> <td>    벽체패널 접합부의 몸체  </td> <td> 1 </td> <td> 2.5 </td> <td> NA </td></tr><tr> <td>    연결시스템의 조임구  </td> <td> 1.25 </td> <td> 1 </td> <td> 1 </td></tr><tr> <td colspan="4"> 표면 마감재  </td></tr><tr> <td>    변형이 제한된 부재 및 부착물  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    변형성능이 낮은 부재 및 부착물 </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td> 옥탑(건물골조가 연장된 골조의 경우 제외) </td> <td> 2.5 </td> <td> 3.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 천장 </td></tr><tr> <td>    전체  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캐비넷  </td></tr><tr> <td>    바닥판에 영구적으로 지지된 높이가 1,800 mm 이상인 캐비닛 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    바닥판에 영구적으로 지지된 높이가 1,800 mm 이상인 책장 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 실험실 장비  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 이중바닥  </td></tr><tr> <td>    특수 이중바닥 (18.3.6.2를 만족하는 경우) </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    그 밖의 모든 것  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td> 부속 장치 및 장식물  </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 간판  </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td colspan="4"> 기타 강체요소   </td></tr><tr> <td>    대변형이 가능한 부재 및 부착물  </td> <td> 1 </td> <td> 3.5 </td> <td> 2 </td></tr><tr> <td>    변형이 제한된 부재 및 부착물 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    변형성능이 낮은 재료 및 부착물  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td colspan="4"> 그밖의 유연한 비구조요소  </td></tr><tr> <td>    대변형이 가능한 부재 및 부착물  </td> <td> 2.5 </td> <td> 3.5 </td> <td> 2.5 </td></tr><tr> <td>    변형이 제한된 부재 및 부착물   </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2.5 </td></tr><tr> <td>    변형성능이 낮은 재료 및 부착물  </td> <td> 2.5 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td> 건물의 지진력저항시스템에 포함되지 않은 출구 계단 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 출구 계단 및 램프 체결 장치 및 부착 장치 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2.5 </td></tr><tr> <td colspan="4"> a.  강체요소와 단단히 부착된 요소의 경우 <code>a_p</code> = 1이며, 유연한 요소와 유연하게 부착된 요소의 경우 <code>a_p</code> = 2.5이다. 상세한 동적해석에 의해 증명되는 경우 표에 규정된 값보다 더 낮은 <code>a_p</code>를 사용할 수 있다. <code>a_p</code>의 값은 1보다 작아서는 안 된다. b. 초과강도계수는 콘크리트 및 조적조에 비연성앵커가 사용되었을 경우 적용한다.  </td></tr></tbody></table>
+<table><caption>    표 18.3-1 건축비구조요소의 설계계수</caption><tbody><tr> <td> 건축비구조요소 </td> <td>
+
+증폭계수 $`a_p`$
+
+</td> <td>
+
+반응수정계수 $`R_p`$
+
+</td> <td>
+
+초과강도계수 $`\Omega_0`$
+
+</td></tr><tr> <td colspan="4"> 내부 비구조벽체 및 칸막이벽  </td></tr><tr> <td>    비보강조적벽  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td>    그밖의 벽과 칸막이  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캔틸레버 부재(횡지지되어 있지 않거나 질량중심 아래에서 구조체에 횡지지된 경우) </td></tr><tr> <td>    파라펫 및 내부 캔틸레버 비구조벽체 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    굴뚝 및 골조구조에 지지된 수직 배기구 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    기타 캔틸레버형 수직구조물 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캔틸레버 부재(질량중심 위에서 구조체에 횡지지된 경우) </td></tr><tr> <td>    파라펫 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    굴뚝 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    외측 비구조벽체 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 외측 비구조벽체 부재 및 접합부 </td></tr><tr> <td>    벽체 부재  </td> <td> 1 </td> <td> 2.5 </td> <td> NA </td></tr><tr> <td>    벽체패널 접합부의 몸체  </td> <td> 1 </td> <td> 2.5 </td> <td> NA </td></tr><tr> <td>    연결시스템의 조임구  </td> <td> 1.25 </td> <td> 1 </td> <td> 1 </td></tr><tr> <td colspan="4"> 표면 마감재  </td></tr><tr> <td>    변형이 제한된 부재 및 부착물  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    변형성능이 낮은 부재 및 부착물 </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td> 옥탑(건물골조가 연장된 골조의 경우 제외) </td> <td> 2.5 </td> <td> 3.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 천장 </td></tr><tr> <td>    전체  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 캐비넷  </td></tr><tr> <td>    바닥판에 영구적으로 지지된 높이가 1,800 mm 이상인 캐비닛 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    바닥판에 영구적으로 지지된 높이가 1,800 mm 이상인 책장 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 실험실 장비  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 이중바닥  </td></tr><tr> <td>    특수 이중바닥 (18.3.6.2를 만족하는 경우) </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    그 밖의 모든 것  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td> 부속 장치 및 장식물  </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 간판  </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td colspan="4"> 기타 강체요소   </td></tr><tr> <td>    대변형이 가능한 부재 및 부착물  </td> <td> 1 </td> <td> 3.5 </td> <td> 2 </td></tr><tr> <td>    변형이 제한된 부재 및 부착물 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td>    변형성능이 낮은 재료 및 부착물  </td> <td> 1 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td colspan="4"> 그밖의 유연한 비구조요소  </td></tr><tr> <td>    대변형이 가능한 부재 및 부착물  </td> <td> 2.5 </td> <td> 3.5 </td> <td> 2.5 </td></tr><tr> <td>    변형이 제한된 부재 및 부착물   </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2.5 </td></tr><tr> <td>    변형성능이 낮은 재료 및 부착물  </td> <td> 2.5 </td> <td> 1.5 </td> <td> 1.5 </td></tr><tr> <td> 건물의 지진력저항시스템에 포함되지 않은 출구 계단 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 출구 계단 및 램프 체결 장치 및 부착 장치 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2.5 </td></tr><tr> <td colspan="4">
+
+a&#46; 강체요소와 단단히 부착된 요소의 경우 $`a_p`$ &#61; 1이며, 유연한 요소와 유연하게 부착된 요소의 경우 $`a_p`$ &#61; 2&#46;5이다&#46; 상세한 동적해석에 의해 증명되는 경우 표에 규정된 값보다 더 낮은 $`a_p`$를 사용할 수 있다&#46; $`a_p`$의 값은 1보다 작아서는 안 된다&#46; b&#46; 초과강도계수는 콘크리트 및 조적조에 비연성앵커가 사용되었을 경우 적용한다&#46;
+
+</td></tr></tbody></table>
 
 ### 18.4 기계 및 전기 비구조요소
 
@@ -3226,7 +3442,23 @@ $`D_{p1}`$ = 상대변위 요구량 (mm)
 
 라. 비연성재료로 이루어진 나사부분의 경우 공칭인장강도의 8%
 
-<table><tbody><tr> <td> 기계 및 전기비구조요소  </td> <td> 증폭계수<code>a_p</code> </td> <td> 반응수정계수<code>R_p</code> </td> <td> 초과강도계수<code>\Omega_0</code> </td></tr><tr> <td colspan="4"> 기계 및 전기 비구조요소 </td></tr><tr> <td> 건기측 HVACR, 팬, 공조기, 냉난방장치, 캐비닛히터, 공기분배기 및 금속판금으로 이루어진 기타 기계요소 </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 습기측 HVACR, 보일러, 용광로, 공기탱크, 칠러, 온열기, 열교환기, 증발기, 공기분리기, 제조장비, 고변형성 재료로 구성된 기계요소 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 에어 쿨러 (핀 팬), 공냉식 열교환기, 응축기, 건식쿨러, 원격 라디에이터 및 일체형 구조강 또는 판금지지부를 가진 기계요소 </td> <td> 2.5 </td> <td> 3 </td> <td> 1.5 </td></tr><tr> <td> 스커트지지로 지지되지 않고 19장에 포함되지 않은 엔진, 터빈, 펌프, 압축기 및 압력 용기 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 19장에 포함되지 않으면서 스커트지지로 지지되는 압력용기  </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 엘리베이터 및 에스컬레이터 구성품 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 발전기, 배터리, 인버터, 모터, 변압기 및 고변형재료로 구성된 전기요소 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 모터 컨트롤 센터, 패널 보드, 스위치 기어, 계기 캐비닛 및 그 빆의 금속판금으로 이루어진 유사한 비구조요소  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 통신 장비, 컴퓨터, 계측기 및 제어 장치 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 질량중심 아래에서 횡지지된 냉각 및 전기타워, 지붕에 설치된 굴뚝  </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 질량중심 위에서 횡지지된 냉각 및 전기타워, 지붕에 설치된 굴뚝 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 조명기구  </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td> 기타 기계 또는 전기 비구조요소  </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 진동격리된 부품 및 시스템 </td></tr><tr> <td> 탄성중합체 완충장치 또는 탄성주변정지장치를 가진 네오프렌 요소 및 네오프렌 격리층으로 격리된 요소 및 시스템 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 탄성중합체 완충장치 또는 탄성주변정지장치를 가진 스프링 격리 장치 및 진동격리 바닥으로 격리된 요소 및 시스템 </td> <td> 2.5 </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> 내부적으로 격리된 요소 및 시스템  </td> <td> 2.5 </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> 매달림 형태의 진동방지장치를 가진 덕트 및 요소 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 배관시스템 </td></tr><tr> <td> 관련전문기준에 따른 파이프로 용접 또는 납땜을 사용한 접합부를 가진 경우 </td> <td> 2.5 </td> <td> 12 </td> <td> 2 </td></tr><tr> <td> 관련전문기준에 따른 파이프로 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 나사, 본드, 압축커플링, 그루브 커플링의 접합부를 가진 경우   </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 관련전문기준을 따르지 않는 파이프 및 튜브로 대변형이 가능한 재료로 이루어져 있으면서 용접 또는 납땜을 사용한 접합부를 가진 경우 </td> <td> 2.5 </td> <td> 9 </td> <td> 2 </td></tr><tr> <td> 관련전문기준을 따르지 않는 파이프 및 튜브로 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 나사, 본드, 압축커플링, 그루브 커플링의 접합부를 가진 경우   </td> <td> 2.5 </td> <td> 4.5 </td> <td> 2 </td></tr><tr> <td> 주철, 유리 및 비연성 플라스틱과 같이 변형이 적은 재료로 제작 된 파이프 및 튜브 </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 대변형이 가능한 재료로 이루어져 있으면서 용접 또는 납땜 접합부를 가진 덕트  </td> <td> 2.5 </td> <td> 9 </td> <td> 2 </td></tr><tr> <td> 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 용접 또는 납땜이 아닌 형식의 접합부를 가진 덕트  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 주철, 유리 및 비연성 플라스틱 등의 변형이 적은 재료로 제작 된 덕트 </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 전기 전선 및 케이블 트레이  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 버스 덕트  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 급배수 배관 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 공압 튜브 수송 시스템  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td colspan="4"> a. 강체요소와 단단히 부착된 요소의 경우 <code>a_p</code> = 1이며, 유연한 요소와 유연하게 부착된 요소의 경우 <code>a_p</code> = 2.5이다. 상세한 동적해석에 의해 증명되는 경우 표에 규정된 값보다 더 낮은 <code>a_p</code>를 사용할 수 있다. <code>a_p</code>의 값은 1보다 작아서는 안 된다.  b. 방진 장치에 장착된 부품은 각 수평 방향으로 범퍼구속 또는 완충장치가 있어야 한다. 설계하중은 공칭유격이 6 mm보다 큰 경우 2<code>F_p</code>로 하고 시공도면에 명시된 공칭유격이 6 mm이하일 경우 <code>F_p</code>로 할 수 있다.  c. 초과강도계수는 콘크리트 및 조적조에 비연성앵커가 사용되었을 경우 적용한다 </td></tr></tbody></table>
+<table><tbody><tr> <td> 기계 및 전기비구조요소  </td> <td>
+
+증폭계수$`a_p`$
+
+</td> <td>
+
+반응수정계수$`R_p`$
+
+</td> <td>
+
+초과강도계수$`\Omega_0`$
+
+</td></tr><tr> <td colspan="4"> 기계 및 전기 비구조요소 </td></tr><tr> <td> 건기측 HVACR, 팬, 공조기, 냉난방장치, 캐비닛히터, 공기분배기 및 금속판금으로 이루어진 기타 기계요소 </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 습기측 HVACR, 보일러, 용광로, 공기탱크, 칠러, 온열기, 열교환기, 증발기, 공기분리기, 제조장비, 고변형성 재료로 구성된 기계요소 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 에어 쿨러 (핀 팬), 공냉식 열교환기, 응축기, 건식쿨러, 원격 라디에이터 및 일체형 구조강 또는 판금지지부를 가진 기계요소 </td> <td> 2.5 </td> <td> 3 </td> <td> 1.5 </td></tr><tr> <td> 스커트지지로 지지되지 않고 19장에 포함되지 않은 엔진, 터빈, 펌프, 압축기 및 압력 용기 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 19장에 포함되지 않으면서 스커트지지로 지지되는 압력용기  </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 엘리베이터 및 에스컬레이터 구성품 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 발전기, 배터리, 인버터, 모터, 변압기 및 고변형재료로 구성된 전기요소 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 모터 컨트롤 센터, 패널 보드, 스위치 기어, 계기 캐비닛 및 그 빆의 금속판금으로 이루어진 유사한 비구조요소  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 통신 장비, 컴퓨터, 계측기 및 제어 장치 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 질량중심 아래에서 횡지지된 냉각 및 전기타워, 지붕에 설치된 굴뚝  </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 질량중심 위에서 횡지지된 냉각 및 전기타워, 지붕에 설치된 굴뚝 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 조명기구  </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td> 기타 기계 또는 전기 비구조요소  </td> <td> 1 </td> <td> 1.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 진동격리된 부품 및 시스템 </td></tr><tr> <td> 탄성중합체 완충장치 또는 탄성주변정지장치를 가진 네오프렌 요소 및 네오프렌 격리층으로 격리된 요소 및 시스템 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 탄성중합체 완충장치 또는 탄성주변정지장치를 가진 스프링 격리 장치 및 진동격리 바닥으로 격리된 요소 및 시스템 </td> <td> 2.5 </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> 내부적으로 격리된 요소 및 시스템  </td> <td> 2.5 </td> <td> 2 </td> <td> 2 </td></tr><tr> <td> 매달림 형태의 진동방지장치를 가진 덕트 및 요소 </td> <td> 2.5 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td colspan="4"> 배관시스템 </td></tr><tr> <td> 관련전문기준에 따른 파이프로 용접 또는 납땜을 사용한 접합부를 가진 경우 </td> <td> 2.5 </td> <td> 12 </td> <td> 2 </td></tr><tr> <td> 관련전문기준에 따른 파이프로 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 나사, 본드, 압축커플링, 그루브 커플링의 접합부를 가진 경우   </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 관련전문기준을 따르지 않는 파이프 및 튜브로 대변형이 가능한 재료로 이루어져 있으면서 용접 또는 납땜을 사용한 접합부를 가진 경우 </td> <td> 2.5 </td> <td> 9 </td> <td> 2 </td></tr><tr> <td> 관련전문기준을 따르지 않는 파이프 및 튜브로 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 나사, 본드, 압축커플링, 그루브 커플링의 접합부를 가진 경우   </td> <td> 2.5 </td> <td> 4.5 </td> <td> 2 </td></tr><tr> <td> 주철, 유리 및 비연성 플라스틱과 같이 변형이 적은 재료로 제작 된 파이프 및 튜브 </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 대변형이 가능한 재료로 이루어져 있으면서 용접 또는 납땜 접합부를 가진 덕트  </td> <td> 2.5 </td> <td> 9 </td> <td> 2 </td></tr><tr> <td> 대변형이 가능한 재료 혹은 변형이 제한된 재료로 이루어져 있으면서 용접 또는 납땜이 아닌 형식의 접합부를 가진 덕트  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 주철, 유리 및 비연성 플라스틱 등의 변형이 적은 재료로 제작 된 덕트 </td> <td> 2.5 </td> <td> 3 </td> <td> 2 </td></tr><tr> <td> 전기 전선 및 케이블 트레이  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td> 버스 덕트  </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 급배수 배관 </td> <td> 1 </td> <td> 2.5 </td> <td> 2 </td></tr><tr> <td> 공압 튜브 수송 시스템  </td> <td> 2.5 </td> <td> 6 </td> <td> 2 </td></tr><tr> <td colspan="4">
+
+a&#46; 강체요소와 단단히 부착된 요소의 경우 $`a_p`$ &#61; 1이며, 유연한 요소와 유연하게 부착된 요소의 경우 $`a_p`$ &#61; 2&#46;5이다&#46; 상세한 동적해석에 의해 증명되는 경우 표에 규정된 값보다 더 낮은 $`a_p`$를 사용할 수 있다&#46; $`a_p`$의 값은 1보다 작아서는 안 된다&#46; b&#46; 방진 장치에 장착된 부품은 각 수평 방향으로 범퍼구속 또는 완충장치가 있어야 한다&#46; 설계하중은 공칭유격이 6 mm보다 큰 경우 2$`F_p`$로 하고 시공도면에 명시된 공칭유격이 6 mm이하일 경우 $`F_p`$로 할 수 있다&#46; c&#46; 초과강도계수는 콘크리트 및 조적조에 비연성앵커가 사용되었을 경우 적용한다
+
+</td></tr></tbody></table>
 
 표 18.4-1 기계 및 전기비구조요소의 설계계수
 
@@ -3326,15 +3558,55 @@ $$
 C_s = 0\cdot 044 S_{DS} I_E \geqq 0\cdot 03 \tag{19.3-2}
 $$
 
-<table><caption>표 19.3-1 건물과 유사한 건물외구조물의 설계계수</caption><tbody><tr> <td rowspan="2"> 지진력저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td> 반응수정 계수 <code>\mathbf{R}</code> </td> <td> 시스템초과 강도계수<code>\mathcal{E}_t</code> </td> <td> 변위증폭 계수 <code>c_{\mathbf{r}}</code> </td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td> 1. 골조시스템    a. 철골 특수중심가새골조    b. 철골 보통중심가새골조 </td> <td>   6 3.25 </td> <td>   2 2 </td> <td>   5 3.25 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 2. 모멘트저항골조시스템    a. 철골 특수모멘트골조    b. 철근콘크리트 특수모멘트골조    c. 철골 중간모멘트골조    d. 철근콘크리트 중간모멘트골조    e. 철골 보통모멘트골조    f. 철근콘크리트 보통모멘트골조 </td> <td>   8 8 4.5 5 3.5 3 </td> <td>   3 3 3 3 3 3 </td> <td>   5.5 5.5 4 4.5 3 2.5 </td> <td>   - - - - - - </td> <td>   - - - - - - </td> <td>   - - - - - 30 </td></tr><tr> <td> 3. 철제 적재 선반 </td> <td> 4 </td> <td> 2 </td> <td> 3.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 4. 철제 형강 캔틸레버 적재 선반    a. 보통모멘트골조    b. 보통가새골조 </td> <td>   2.5 3 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 5. 철제 박판 캔틸레버 적재 선반    a. 보통모멘트골조    b. 보통가새골조 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr></tbody></table>
+<table><caption>표 19.3-1 건물과 유사한 건물외구조물의 설계계수</caption><tbody><tr> <td rowspan="2"> 지진력저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td>
 
-<table><caption>표 19.3-2 건물과 유사하지 않은 건물외구조물의 설계계수</caption><tbody><tr> <td rowspan="2"> 지진력저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td> 반응수정 계수 <code>\mathbf{R}</code> </td> <td> 시스템초과 강도계수<code>\mathcal{E}_t</code> </td> <td> 변위증폭 계수 <code>c_{\mathbf{r}}</code> </td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td> 1.고가탱크, 저장용기, 저장 상자 또는 깔대기형 상자1)    a. 대칭형 가새지주에 지지된 경우    b. 비가새지주 또는 비대칭 가새지주에 지지된 경우 </td> <td>     3 3   </td> <td>     2 2   </td> <td>     2.5 2.5   </td> <td>     - -   </td> <td>     - -   </td> <td>     50 30   </td></tr><tr> <td> 2.안장형 받침대에 지지된 용접접합의 철골조 수평저장용기 </td> <td> 3 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 3.지면에 지지된 하부가 평평한 탱크 및 저장용기    a. 철골조 또는 섬유보강 플라스틱조       기계적 앵커로 고정된 경우       자체고정식일 경우    b. 철근콘크리트조 또는 프리스트레스 콘크리트조       미끄럼방지 밑면일 경우       고정된 유연한 밑면일 경우       고정되지 않은 유연한 밑면일 경우    c. 기타 </td> <td>       3 2.5     2 3.25 1.5 1.5 </td> <td>       2 2     2 2 1.5 1.5 </td> <td>       2.5 2     2 2 1.5 1.5 </td> <td>       - -     - - - - </td> <td>       - -     - - - - </td> <td>       - -     - - - - </td></tr><tr> <td> 4.기초까지 연속된 벽체를 사용한 현장타설 콘크리트 사일로, 연도, 굴뚝 </td> <td> 3 </td> <td> 1.75 </td> <td> 3 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 5. 보강조적조 구조물 </td> <td> 2 </td> <td> 2.5 </td> <td> 1.75 </td> <td> - </td> <td> 50 </td> <td> 불가 </td></tr><tr> <td> 6. 비보강조적조 구조물 </td> <td> 1.25 </td> <td> 2 </td> <td> 1.5 </td> <td> - </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td> 7. 굴뚝 및 연도    a. 콘크리트조    b. 철골조 </td> <td>   2 2 </td> <td>   1.5 2 </td> <td>   2 2 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 8. 표에서 언급되지 않은, 분포된 질량을 갖는 철골조 및 철근콘크리트조 단일 기둥 또는 스커트 지지 캔틸레버 구조물 (연도, 굴뚝, 사일로, 스커트 지지 수직 저장용기를 포함)    a. 용접 철골    b. 특수상세를 가진 용접 철골    c. 프리스트레스 또는 철근 콘크리트    d. 특수상세를 가진 프리스트레스 또는 철근 콘크리트 </td> <td>           2 3 2 3   </td> <td>           2 2 2 2   </td> <td>           2 2 2 2   </td> <td>           - - - -   </td> <td>           - - - -   </td> <td>           - - - -   </td></tr><tr> <td> 9.트러스형 탑(자립형 또는 버팀줄형), 버팀줄지지 연도 및 굴뚝 </td> <td> 3 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 10. 냉각탑    a. 콘크리트조 또는 철골조    b. 목구조 골조 </td> <td>   3.5 3.5 </td> <td>   1.75 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 11.통신용 탑    a. 트러스：철골    b. 장대：철골             목구조             콘크리트    c. 골조：철골             목구조             콘크리트 </td> <td>   3 1.5 1.5 1.5 3 1.5 2 </td> <td>   1.5 1.5 1.5 1.5 1.5 1.5 1.5 </td> <td>   3 1.5 1.5 1.5 1.5 1.5 1.5 </td> <td>   - - - - - - - </td> <td>   - - - - - - - </td> <td>   - - - - - - - </td></tr><tr> <td> 12. 육상풍력발전기의 철골 지지구조물 </td> <td> 1.5 </td> <td> 1.5 </td> <td> 1.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 13. 놀이시설 구조물과 기념물 </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 14. 역추형 구조물 (고가탱크 및 저장용기는 제외)2) </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 15. 지면지지 캔틸레버 벽체 또는 울타리 </td> <td> 1.25 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 16. 간판, 표지판, 광고판 </td> <td> 3.0 </td> <td> 1.75 </td> <td> 3 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 17.위에 포함되지 않은 자립형 구조물, 탱크 또는 저장용기 </td> <td> 1.25 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> 15 </td></tr><tr> <td colspan="7"> 1) 5.3에서 정의한 비정형성을 갖는 타워 2) 조명탑과 집중조명기 등을 포함 </td></tr></tbody></table>
+반응수정 계수 $`\mathbf{R}`$
+
+</td> <td>
+
+시스템초과 강도계수$`\mathcal{E}_t`$
+
+</td> <td>
+
+변위증폭 계수 $`c_{\mathbf{r}}`$
+
+</td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td> 1. 골조시스템    a. 철골 특수중심가새골조    b. 철골 보통중심가새골조 </td> <td>   6 3.25 </td> <td>   2 2 </td> <td>   5 3.25 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 2. 모멘트저항골조시스템    a. 철골 특수모멘트골조    b. 철근콘크리트 특수모멘트골조    c. 철골 중간모멘트골조    d. 철근콘크리트 중간모멘트골조    e. 철골 보통모멘트골조    f. 철근콘크리트 보통모멘트골조 </td> <td>   8 8 4.5 5 3.5 3 </td> <td>   3 3 3 3 3 3 </td> <td>   5.5 5.5 4 4.5 3 2.5 </td> <td>   - - - - - - </td> <td>   - - - - - - </td> <td>   - - - - - 30 </td></tr><tr> <td> 3. 철제 적재 선반 </td> <td> 4 </td> <td> 2 </td> <td> 3.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 4. 철제 형강 캔틸레버 적재 선반    a. 보통모멘트골조    b. 보통가새골조 </td> <td>   2.5 3 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 5. 철제 박판 캔틸레버 적재 선반    a. 보통모멘트골조    b. 보통가새골조 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr></tbody></table>
+
+<table><caption>표 19.3-2 건물과 유사하지 않은 건물외구조물의 설계계수</caption><tbody><tr> <td rowspan="2"> 지진력저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td>
+
+반응수정 계수 $`\mathbf{R}`$
+
+</td> <td>
+
+시스템초과 강도계수$`\mathcal{E}_t`$
+
+</td> <td>
+
+변위증폭 계수 $`c_{\mathbf{r}}`$
+
+</td> <td> 내진설계 범주 A 또는 B </td> <td> 내진설계 범주 C </td> <td> 내진설계 범주 D </td></tr><tr> <td> 1.고가탱크, 저장용기, 저장 상자 또는 깔대기형 상자1)    a. 대칭형 가새지주에 지지된 경우    b. 비가새지주 또는 비대칭 가새지주에 지지된 경우 </td> <td>     3 3   </td> <td>     2 2   </td> <td>     2.5 2.5   </td> <td>     - -   </td> <td>     - -   </td> <td>     50 30   </td></tr><tr> <td> 2.안장형 받침대에 지지된 용접접합의 철골조 수평저장용기 </td> <td> 3 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 3.지면에 지지된 하부가 평평한 탱크 및 저장용기    a. 철골조 또는 섬유보강 플라스틱조       기계적 앵커로 고정된 경우       자체고정식일 경우    b. 철근콘크리트조 또는 프리스트레스 콘크리트조       미끄럼방지 밑면일 경우       고정된 유연한 밑면일 경우       고정되지 않은 유연한 밑면일 경우    c. 기타 </td> <td>       3 2.5     2 3.25 1.5 1.5 </td> <td>       2 2     2 2 1.5 1.5 </td> <td>       2.5 2     2 2 1.5 1.5 </td> <td>       - -     - - - - </td> <td>       - -     - - - - </td> <td>       - -     - - - - </td></tr><tr> <td> 4.기초까지 연속된 벽체를 사용한 현장타설 콘크리트 사일로, 연도, 굴뚝 </td> <td> 3 </td> <td> 1.75 </td> <td> 3 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 5. 보강조적조 구조물 </td> <td> 2 </td> <td> 2.5 </td> <td> 1.75 </td> <td> - </td> <td> 50 </td> <td> 불가 </td></tr><tr> <td> 6. 비보강조적조 구조물 </td> <td> 1.25 </td> <td> 2 </td> <td> 1.5 </td> <td> - </td> <td> 불가 </td> <td> 불가 </td></tr><tr> <td> 7. 굴뚝 및 연도    a. 콘크리트조    b. 철골조 </td> <td>   2 2 </td> <td>   1.5 2 </td> <td>   2 2 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 8. 표에서 언급되지 않은, 분포된 질량을 갖는 철골조 및 철근콘크리트조 단일 기둥 또는 스커트 지지 캔틸레버 구조물 (연도, 굴뚝, 사일로, 스커트 지지 수직 저장용기를 포함)    a. 용접 철골    b. 특수상세를 가진 용접 철골    c. 프리스트레스 또는 철근 콘크리트    d. 특수상세를 가진 프리스트레스 또는 철근 콘크리트 </td> <td>           2 3 2 3   </td> <td>           2 2 2 2   </td> <td>           2 2 2 2   </td> <td>           - - - -   </td> <td>           - - - -   </td> <td>           - - - -   </td></tr><tr> <td> 9.트러스형 탑(자립형 또는 버팀줄형), 버팀줄지지 연도 및 굴뚝 </td> <td> 3 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 10. 냉각탑    a. 콘크리트조 또는 철골조    b. 목구조 골조 </td> <td>   3.5 3.5 </td> <td>   1.75 3 </td> <td>   3 3 </td> <td>   - - </td> <td>   - - </td> <td>   - - </td></tr><tr> <td> 11.통신용 탑    a. 트러스：철골    b. 장대：철골             목구조             콘크리트    c. 골조：철골             목구조             콘크리트 </td> <td>   3 1.5 1.5 1.5 3 1.5 2 </td> <td>   1.5 1.5 1.5 1.5 1.5 1.5 1.5 </td> <td>   3 1.5 1.5 1.5 1.5 1.5 1.5 </td> <td>   - - - - - - - </td> <td>   - - - - - - - </td> <td>   - - - - - - - </td></tr><tr> <td> 12. 육상풍력발전기의 철골 지지구조물 </td> <td> 1.5 </td> <td> 1.5 </td> <td> 1.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 13. 놀이시설 구조물과 기념물 </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 14. 역추형 구조물 (고가탱크 및 저장용기는 제외)2) </td> <td> 2 </td> <td> 2 </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 15. 지면지지 캔틸레버 벽체 또는 울타리 </td> <td> 1.25 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 16. 간판, 표지판, 광고판 </td> <td> 3.0 </td> <td> 1.75 </td> <td> 3 </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 17.위에 포함되지 않은 자립형 구조물, 탱크 또는 저장용기 </td> <td> 1.25 </td> <td> 2 </td> <td> 2.5 </td> <td> - </td> <td> - </td> <td> 15 </td></tr><tr> <td colspan="7"> 1) 5.3에서 정의한 비정형성을 갖는 타워 2) 조명탑과 집중조명기 등을 포함 </td></tr></tbody></table>
 
 #### 19.3.4 건물외구조물의 중요도 계수
 
 (1) 건물외구조물의 중요도계수는 표 19.3-3에 주어진 값으로 한다. 구조물의 내진등급, 위험성, 기능성을 고려하여 가장 큰 중요도계수를 적용한다.
 
-<table><caption>표 19.3-3 건물외구조물의 중요도계수(<code>I_{\bar{n}}</code>)와 내진등급의 분류</caption><tbody><tr> <td> 중요도계수 </td> <td> <code>I_{\bar{p}}</code>＝1.0 </td> <td> <code>I_{\bar{p}}</code>＝1.2 </td> <td> <code>I_{\bar{p}}</code>＝1.5 </td></tr><tr> <td> 2.2에 따른 내진등급 </td> <td> Ⅱ </td> <td> I </td> <td> 특 </td></tr><tr> <td> 위험성 </td> <td> H－1 </td> <td> H－1 </td> <td> H－2 </td></tr><tr> <td> 기능성 </td> <td> F－1 </td> <td> F－1 </td> <td> F－2 </td></tr><tr> <td colspan="4"> H－1＝저장된 물품이 생물학적 또는 환경적으로 양호한 경우; 화재 또는 물리적 위험이 적은 경우 H－2＝저장된 물품이 소방법, 유해화학물질관리법 또는 산업안전보건법에 의해 건강장해물질, 환경유해성 물질 또는 물리적 위험물로 분류되는 경우 F－1＝F－2로 분류되지 않은 건물외구조물 F－2＝내진특등급에 해당하는 건물외구조물 또는 내진특등급으로 분류되는 지정된 부속물로서 내진특등급에 해당하는 구조물의 운용에 필요한 건물외구조물(통신탑, 연료저장탱크, 냉각탑 또는 전력변전 구조물과 같은 구조물 등) </td></tr></tbody></table>
+<table><caption>
+
+표 19&#46;3&#45;3 건물외구조물의 중요도계수($`I_{\bar{n}}`$)와 내진등급의 분류
+
+</caption><tbody><tr> <td> 중요도계수 </td> <td>
+
+$`I_{\bar{p}}`$＝1&#46;0
+
+</td> <td>
+
+$`I_{\bar{p}}`$＝1&#46;2
+
+</td> <td>
+
+$`I_{\bar{p}}`$＝1&#46;5
+
+</td></tr><tr> <td> 2.2에 따른 내진등급 </td> <td> Ⅱ </td> <td> I </td> <td> 특 </td></tr><tr> <td> 위험성 </td> <td> H－1 </td> <td> H－1 </td> <td> H－2 </td></tr><tr> <td> 기능성 </td> <td> F－1 </td> <td> F－1 </td> <td> F－2 </td></tr><tr> <td colspan="4"> H－1＝저장된 물품이 생물학적 또는 환경적으로 양호한 경우; 화재 또는 물리적 위험이 적은 경우 H－2＝저장된 물품이 소방법, 유해화학물질관리법 또는 산업안전보건법에 의해 건강장해물질, 환경유해성 물질 또는 물리적 위험물로 분류되는 경우 F－1＝F－2로 분류되지 않은 건물외구조물 F－2＝내진특등급에 해당하는 건물외구조물 또는 내진특등급으로 분류되는 지정된 부속물로서 내진특등급에 해당하는 구조물의 운용에 필요한 건물외구조물(통신탑, 연료저장탱크, 냉각탑 또는 전력변전 구조물과 같은 구조물 등) </td></tr></tbody></table>
 
 #### 19.3.5 강체 건물외구조물
 
@@ -3674,7 +3946,19 @@ $`D`$ : 탱크 직경
 
 $`\bar{W}_s`$ : 탱크 외벽의 총중량
 
-<table><tbody><tr> <td colspan="2"> 표 19.6-2 고정비에 따른 자체고정식 탱크의 판정 </td></tr><tr> <td> 고정비 J </td> <td> 기준 </td></tr><tr> <td> <code>j</code> &lt; 0.785 </td> <td> 자체고정식 탱크 : 설계지진전도모멘트 작용 시  인발력이 발생하지 않음 </td></tr><tr> <td> 0.785 &lt; <code>j</code> &lt; 1.54 </td> <td> 자체고정식 탱크 : 인발력이 발생할 수 있으나 탱크 가 압축력을 견딜 수 있을 경우 설계하중에 대하여 안정적임. </td></tr><tr> <td> <code>j</code> &gt; 1.54 </td> <td> 탱크는 인발력에 대하여 불안정하며, 기계적 정착이 요구됨. </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="2"> 표 19.6-2 고정비에 따른 자체고정식 탱크의 판정 </td></tr><tr> <td> 고정비 J </td> <td> 기준 </td></tr><tr> <td>
+
+$`j`$ &lt; 0&#46;785
+
+</td> <td> 자체고정식 탱크 : 설계지진전도모멘트 작용 시  인발력이 발생하지 않음 </td></tr><tr> <td>
+
+0&#46;785 &lt; $`j`$ &lt; 1&#46;54
+
+</td> <td> 자체고정식 탱크 : 인발력이 발생할 수 있으나 탱크 가 압축력을 견딜 수 있을 경우 설계하중에 대하여 안정적임. </td></tr><tr> <td>
+
+$`j`$ &gt; 1&#46;54
+
+</td> <td> 탱크는 인발력에 대하여 불안정하며, 기계적 정착이 요구됨. </td></tr></tbody></table>
 
 #### 19.6.5 정착 및 고정
 

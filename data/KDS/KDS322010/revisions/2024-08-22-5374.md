@@ -552,7 +552,19 @@ $`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \ti
 
 ① 한국전력공사 배전용 변압기 %Z(자기용량 기준)
 
-<table><tbody><tr> <td> 정격용량 </td> <td> 권  선 </td> <td> %Z 표기 </td> <td> 용량 </td> <td> %Z </td></tr><tr> <td rowspan="3"> 60 MVA </td> <td> 1차-2차 </td> <td> <code>\%Z_{HM}</code> </td> <td> 60 MVA </td> <td> 20.0 </td></tr><tr> <td> 2차-3차 </td> <td> <code>\%Z_{ML}</code> </td> <td> 20 MVA </td> <td>  3.0 </td></tr><tr> <td> 3차-1차 </td> <td> <code>\%Z_{HL}</code> </td> <td> 20 MVA </td> <td> 10.0 </td></tr></tbody></table>
+<table><tbody><tr> <td> 정격용량 </td> <td> 권  선 </td> <td> %Z 표기 </td> <td> 용량 </td> <td> %Z </td></tr><tr> <td rowspan="3"> 60 MVA </td> <td> 1차-2차 </td> <td>
+
+$`\%Z_{HM}`$
+
+</td> <td> 60 MVA </td> <td> 20.0 </td></tr><tr> <td> 2차-3차 </td> <td>
+
+$`\%Z_{ML}`$
+
+</td> <td> 20 MVA </td> <td>  3.0 </td></tr><tr> <td> 3차-1차 </td> <td>
+
+$`\%Z_{HL}`$
+
+</td> <td> 20 MVA </td> <td> 10.0 </td></tr></tbody></table>
 
 ② 배전선로의 선도체 ACSR 160 ㎟, 중성선 ACSR 95 ㎟
 
@@ -718,7 +730,15 @@ $`k = 226 \times \sqrt{\ln(\frac{\beta + \theta_f}{\beta + \theta_i})} = 226 \ti
 
 (3) 변압기 %임피던스(표준소비효율-몰드변압기 기준)
 
-<table><tbody><tr> <td colspan="2"> 변압기 정격전압 22.9 kV/380-220 V </td> <td colspan="2"> 변압기 정격전압 6.6(3.3) kV/380-220 V </td></tr><tr> <td> 변압기 용량[kVA] </td> <td> %<code>Z</code> </td> <td> 변압기 용량[kVA] </td> <td> %<code>Z</code> </td></tr><tr> <td> 300 ~ 750 </td> <td> 6.0 </td> <td> 300 ~ 500 </td> <td> 5.0 </td></tr><tr> <td> 1,000 ~ 3,000 </td> <td> 7.0 </td> <td> 600 ~ 1,000 </td> <td> 6.0 </td></tr><tr> <td> - </td> <td> - </td> <td> 1,250 ~ 3,000 </td> <td> 7.0 </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="2"> 변압기 정격전압 22.9 kV/380-220 V </td> <td colspan="2"> 변압기 정격전압 6.6(3.3) kV/380-220 V </td></tr><tr> <td> 변압기 용량[kVA] </td> <td>
+
+%$`Z`$
+
+</td> <td> 변압기 용량[kVA] </td> <td>
+
+%$`Z`$
+
+</td></tr><tr> <td> 300 ~ 750 </td> <td> 6.0 </td> <td> 300 ~ 500 </td> <td> 5.0 </td></tr><tr> <td> 1,000 ~ 3,000 </td> <td> 7.0 </td> <td> 600 ~ 1,000 </td> <td> 6.0 </td></tr><tr> <td> - </td> <td> - </td> <td> 1,250 ~ 3,000 </td> <td> 7.0 </td></tr></tbody></table>
 
 (4) 변압기 사고
 

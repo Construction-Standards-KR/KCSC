@@ -176,7 +176,27 @@ captured_blocks_sha256: "032060cb06e8acad8868883710ba1fddca8b7a693292b279ddc47cb
 
 (1) 용접부의 허용응력은 표 4.2-4에 따른다. 다만, 각 강종에 적합한 용접재료를 사용하여야 한다.
 
-<table><caption>표 4.2-4 용접의 허용응력 (MPa)</caption><tbody><tr> <td> 용접 구분 </td> <td> 응력 구분 </td> <td> 허용응력 </td></tr><tr> <td rowspan="3"> 완접 용입용접 </td> <td> 유효단면에 직교 인장 또는 압축 </td> <td rowspan="2"> 모재와 동일 </td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td></tr><tr> <td> 유효단면에 전단 </td> <td> <code>0.4F_y</code> </td></tr><tr> <td rowspan="4"> 부분 용입용접 </td> <td> 유효단면에 직교압축 </td> <td rowspan="2"> 모재와 동일 </td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td></tr><tr> <td> 용접선에 평행한 전단 </td> <td> <code>0.4F_y</code> </td></tr><tr> <td> 유효단면 직교인장 </td> <td> <code>0.4F_y</code> </td></tr><tr> <td rowspan="2"> 필릿용접 </td> <td> 유효단면의 전단 </td> <td> <code>0.4F_y</code> </td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td> <td> 모재와 동일 </td></tr><tr> <td> 플러그 및 슬롯용접 </td> <td> 유효단면에 평행한 전단 </td> <td> <code>0.4F_y</code> </td></tr></tbody></table>
+<table><caption>표 4.2-4 용접의 허용응력 (MPa)</caption><tbody><tr> <td> 용접 구분 </td> <td> 응력 구분 </td> <td> 허용응력 </td></tr><tr> <td rowspan="3"> 완접 용입용접 </td> <td> 유효단면에 직교 인장 또는 압축 </td> <td rowspan="2"> 모재와 동일 </td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td></tr><tr> <td> 유효단면에 전단 </td> <td>
+
+$`0.4F_y`$
+
+</td></tr><tr> <td rowspan="4"> 부분 용입용접 </td> <td> 유효단면에 직교압축 </td> <td rowspan="2"> 모재와 동일 </td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td></tr><tr> <td> 용접선에 평행한 전단 </td> <td>
+
+$`0.4F_y`$
+
+</td></tr><tr> <td> 유효단면 직교인장 </td> <td>
+
+$`0.4F_y`$
+
+</td></tr><tr> <td rowspan="2"> 필릿용접 </td> <td> 유효단면의 전단 </td> <td>
+
+$`0.4F_y`$
+
+</td></tr><tr> <td> 용접선에 평행한 인장 또는 압축 </td> <td> 모재와 동일 </td></tr><tr> <td> 플러그 및 슬롯용접 </td> <td> 유효단면에 평행한 전단 </td> <td>
+
+$`0.4F_y`$
+
+</td></tr></tbody></table>
 
 #### 4.2.6 용접의 혼용
 
@@ -198,7 +218,15 @@ captured_blocks_sha256: "032060cb06e8acad8868883710ba1fddca8b7a693292b279ddc47cb
 
 고장력 볼트의 허용응력은 표 4.3-3에 따르며, 허용응력은 볼트 축단면적에 대해 산정한다. 지압이음용 고장력 볼트의 허용전단응력 및 모재의 허용지압응력은 표 4.3-4 및 표 4.3-5에 따른다.
 
-<table><caption>표 4.3-3 고장력 볼트의 허용응력 (MPa)</caption><tbody><tr> <td> 고장력 볼트의 종류 </td> <td> 인장(<code>F_t</code>) </td> <td> 전단(<code>F_u</code>) </td></tr><tr> <td> F8T F10T </td> <td> 250 310 </td> <td> 120 150 </td></tr></tbody></table>
+<table><caption>표 4.3-3 고장력 볼트의 허용응력 (MPa)</caption><tbody><tr> <td> 고장력 볼트의 종류 </td> <td>
+
+인장($`F_t`$)
+
+</td> <td>
+
+전단($`F_u`$)
+
+</td></tr><tr> <td> F8T F10T </td> <td> 250 310 </td> <td> 120 150 </td></tr></tbody></table>
 
 <table><caption>표 4.3-4 지압이음용 고장력 볼트의 허용전단응력(MPa)</caption><tbody><tr> <td> 볼트의 등급 </td> <td> B8T </td> <td> B10T </td></tr><tr> <td> 허용전단응력 </td> <td> 150 </td> <td> 190 </td></tr></tbody></table>
 

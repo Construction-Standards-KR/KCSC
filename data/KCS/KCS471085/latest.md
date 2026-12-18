@@ -218,7 +218,19 @@ captured_blocks_sha256: "03d193bc380ad221d2ab93e4e41524fcfe5d7c857e485e4488530e3
 
 (나) 양면의 두께가 같은 도금의 양면 최소 부착량: 표 2.1-6 참조
 
-<table><caption>표 2.1-6 후면판 및 측면판의 최소 아연부착량</caption><tbody><tr> <td> 도금구분 </td> <td> 도금의 아연 부착량 표시기포 </td> <td> 양면의 3점법 평균 부착량 </td> <td> 양변 1점 최소 부착량 </td> <td> 호칭 부착량 </td></tr><tr> <td> 비합금화 </td> <td> Z 27 </td> <td> 275<code>g/m^2</code> </td> <td> 234<code>g/m^2</code> </td> <td> 381<code>g/m^2</code> </td></tr></tbody></table>
+<table><caption>표 2.1-6 후면판 및 측면판의 최소 아연부착량</caption><tbody><tr> <td> 도금구분 </td> <td> 도금의 아연 부착량 표시기포 </td> <td> 양면의 3점법 평균 부착량 </td> <td> 양변 1점 최소 부착량 </td> <td> 호칭 부착량 </td></tr><tr> <td> 비합금화 </td> <td> Z 27 </td> <td>
+
+275$`g/m^2`$
+
+</td> <td>
+
+234$`g/m^2`$
+
+</td> <td>
+
+381$`g/m^2`$
+
+</td></tr></tbody></table>
 
 다. 양극 산화 피막
 
@@ -376,7 +388,11 @@ captured_blocks_sha256: "03d193bc380ad221d2ab93e4e41524fcfe5d7c857e485e4488530e3
 
 (4) 아연도금의 부착량은 표 2.2-1과 같다.
 
-<table><caption>표 2.2-1 강재의 아연부착량</caption><tbody><tr> <td> 아연부착량(<code>g/m^2</code>) </td> <td> 유산동 시험횟수 </td> <td> 적용대상 </td></tr><tr> <td> 350 이상 </td> <td> 4회 이상 </td> <td> · 볼트, 너트, 와셔 </td></tr><tr> <td> 450 이상 </td> <td> 5회 이상 </td> <td> · 애자금구, 경완철 </td></tr><tr> <td> 500 이상 </td> <td> 5회 이상 </td> <td> · 가선금구, 밴드, 터널금구 </td></tr><tr> <td> 550 이상 </td> <td> 6회 이상 </td> <td> · 철주, 롯드, 완철, 물이나 땅에 접하는 강재 </td></tr></tbody></table>
+<table><caption>표 2.2-1 강재의 아연부착량</caption><tbody><tr> <td>
+
+아연부착량($`g/m^2`$)
+
+</td> <td> 유산동 시험횟수 </td> <td> 적용대상 </td></tr><tr> <td> 350 이상 </td> <td> 4회 이상 </td> <td> · 볼트, 너트, 와셔 </td></tr><tr> <td> 450 이상 </td> <td> 5회 이상 </td> <td> · 애자금구, 경완철 </td></tr><tr> <td> 500 이상 </td> <td> 5회 이상 </td> <td> · 가선금구, 밴드, 터널금구 </td></tr><tr> <td> 550 이상 </td> <td> 6회 이상 </td> <td> · 철주, 롯드, 완철, 물이나 땅에 접하는 강재 </td></tr></tbody></table>
 
 (5) 철강재는 홈, 굴곡, 단접과 용접개소가 없는 것을 사용해야 한다.
 

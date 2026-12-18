@@ -300,7 +300,27 @@ captured_blocks_sha256: "259d53c3455d375d48d836ec99223e2b0080690297d05ba9475f532
 
 ④ 변화부 반경은 단면 폭($`\bar{u}`$)의 2.5배 이상 또는 구조해석을 통해 응력집중도(=변화부 응력/시험단면 응력)가 1.1 이하가 되도록 설정한다. 표 1.5-1은 판두께 별 피로시험체의 크기와 형상에 대한 예시이다.
 
-<table><caption>표 1.5-1  판두께별 피로시험체의 크기와 형상의 예시(단위:mm)</caption><tbody><tr> <td> 판두께 (<code>T</code>) </td> <td> 그립부폭 (<code>B</code>) </td> <td> 단면폭 (<code>W</code>) </td> <td>  평행부 길이(<code>L</code>) </td> <td> 변화부 반경(<code>R</code>) </td> <td> 그립부 길이 </td> <td> 시험체 총길이 </td></tr><tr> <td> 20 </td> <td>  90 </td> <td>  40 </td> <td> 170 </td> <td> 100 </td> <td> 250 </td> <td>  802 </td></tr><tr> <td> 40 </td> <td> 100 </td> <td>  60 </td> <td> 200 </td> <td> 160 </td> <td> 250 </td> <td>  855 </td></tr><tr> <td> 60 </td> <td> 140 </td> <td>  90 </td> <td> 250 </td> <td> 240 </td> <td> 250 </td> <td>  963 </td></tr><tr> <td> 80 </td> <td> 190 </td> <td> 120 </td> <td> 350 </td> <td> 320 </td> <td> 250 </td> <td> 1,141 </td></tr></tbody></table>
+<table><caption>표 1.5-1  판두께별 피로시험체의 크기와 형상의 예시(단위:mm)</caption><tbody><tr> <td>
+
+판두께 ($`T`$)
+
+</td> <td>
+
+그립부폭 ($`B`$)
+
+</td> <td>
+
+단면폭 ($`W`$)
+
+</td> <td>
+
+평행부 길이($`L`$)
+
+</td> <td>
+
+변화부 반경($`R`$)
+
+</td> <td> 그립부 길이 </td> <td> 시험체 총길이 </td></tr><tr> <td> 20 </td> <td>  90 </td> <td>  40 </td> <td> 170 </td> <td> 100 </td> <td> 250 </td> <td>  802 </td></tr><tr> <td> 40 </td> <td> 100 </td> <td>  60 </td> <td> 200 </td> <td> 160 </td> <td> 250 </td> <td>  855 </td></tr><tr> <td> 60 </td> <td> 140 </td> <td>  90 </td> <td> 250 </td> <td> 240 </td> <td> 250 </td> <td>  963 </td></tr><tr> <td> 80 </td> <td> 190 </td> <td> 120 </td> <td> 350 </td> <td> 320 </td> <td> 250 </td> <td> 1,141 </td></tr></tbody></table>
 
 (4)시험체의 정합도 평가
 
@@ -630,7 +650,19 @@ captured_blocks_sha256: "259d53c3455d375d48d836ec99223e2b0080690297d05ba9475f532
 
 ②필릿용접의 최소치수는 표 3.3-1에 따른다.
 
-<table><caption>표 3.3-1  필릿용접의 최소치수(단위:mm)</caption><tbody><tr> <td> 스터드 지름 </td> <td> 최소치수 </td></tr><tr> <td> <code>\varphi</code>≤10mm </td> <td> 6 </td></tr><tr> <td> 10mm＜<code>\varphi</code>≤25mm </td> <td> 8 </td></tr><tr> <td> <code>\varphi</code>＞25mm </td> <td> 10 </td></tr></tbody></table>
+<table><caption>표 3.3-1  필릿용접의 최소치수(단위:mm)</caption><tbody><tr> <td> 스터드 지름 </td> <td> 최소치수 </td></tr><tr> <td>
+
+$`\varphi`$≤10mm
+
+</td> <td> 6 </td></tr><tr> <td>
+
+10mm＜$`\varphi`$≤25mm
+
+</td> <td> 8 </td></tr><tr> <td>
+
+$`\varphi`$＞25mm
+
+</td> <td> 10 </td></tr></tbody></table>
 
 ③ 스터드의 필릿용접은 다음 규정에 준하여 시행한다.
 
@@ -834,9 +866,17 @@ $$
 
 ④생산용접 WPS의 예열 및 층간 온도는 이 기준 3.2에 따른다.
 
-<table><caption>그림 4.2-5  WPS 인정 및 사전시험의 용접시험판</caption><tbody><tr> <td> <img src="../../assets/d6fed1e05b2133c5c1bbf730cb8cd66dccf6f3e409a075e75407d474dbbf5173.png" alt="KCSC image"> Note : 1. 용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다. 2. 시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다. 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다. 3. 용접부 표준상세는 B-U2a, B-U2-S, B-U2a-GF, B-U4a, B-U4a-GF 중에서 사용하는 용접방법과 자세에 따라 선택해야 한다. 단, 루트간격 5mm, 개선각 <code>a</code>=30°인 B-U2a-GF와 B-U4a-GF 상세는 사용할 수 없다.  </td></tr></tbody></table>
+<table><caption>그림 4.2-5  WPS 인정 및 사전시험의 용접시험판</caption><tbody><tr> <td>
 
-<table><caption>그림 4.2-6  WPS 검증시험의 용접시험판</caption><tbody><tr> <td> <img src="../../assets/1f6ddfa285e5dedb2a26985c3831c425bb13f11cde4ba5fd5e7cf01436668efb.png" alt="KCSC image"> Note :1.용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다. 2.시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다. 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다. 3.시험은 승인된 시험기관에서 수행하여야 한다. 이 경우 다른 대리인의 입회는 필요하지 않다. 4.용접부 표준상세는 B-U2a, B-U2-S, B-U2a-GF, B-U4a, B-U4a-GF 중에서 사용하는 용접방법과 자세에 따라 선택해야 한다. 단, 루트간격 5mm, 개선각 <code>a</code>=30°인 B-U2a-GF와 B-U4a-GF 상세는 사용할 수 없다.  </td></tr></tbody></table>
+<img src="../../assets/d6fed1e05b2133c5c1bbf730cb8cd66dccf6f3e409a075e75407d474dbbf5173.png" alt="KCSC image"> Note : 1&#46; 용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다&#46; 2&#46; 시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다&#46; 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다&#46; 3&#46; 용접부 표준상세는 B&#45;U2a, B&#45;U2&#45;S, B&#45;U2a&#45;GF, B&#45;U4a, B&#45;U4a&#45;GF 중에서 사용하는 용접방법과 자세에 따라 선택해야 한다&#46; 단, 루트간격 5mm, 개선각 $`a`$&#61;30°인 B&#45;U2a&#45;GF와 B&#45;U4a&#45;GF 상세는 사용할 수 없다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>그림 4.2-6  WPS 검증시험의 용접시험판</caption><tbody><tr> <td>
+
+<img src="../../assets/1f6ddfa285e5dedb2a26985c3831c425bb13f11cde4ba5fd5e7cf01436668efb.png" alt="KCSC image"> Note :1&#46;용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다&#46; 2&#46;시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다&#46; 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다&#46; 3&#46;시험은 승인된 시험기관에서 수행하여야 한다&#46; 이 경우 다른 대리인의 입회는 필요하지 않다&#46; 4&#46;용접부 표준상세는 B&#45;U2a, B&#45;U2&#45;S, B&#45;U2a&#45;GF, B&#45;U4a, B&#45;U4a&#45;GF 중에서 사용하는 용접방법과 자세에 따라 선택해야 한다&#46; 단, 루트간격 5mm, 개선각 $`a`$&#61;30°인 B&#45;U2a&#45;GF와 B&#45;U4a&#45;GF 상세는 사용할 수 없다&#46;
+
+</td></tr></tbody></table>
 
 <table><caption>표 4.2-6  WPS 입열량 인정을 위한 허용 전류 범위</caption><tbody><tr> <td> 용접법 </td> <td> 용접봉 직경(mm) </td> <td> 최소 전류(A) </td> <td> 최대 전류(A) </td></tr><tr> <td rowspan="6"> SAW  (solid) </td> <td> 1.6 </td> <td> 200 </td> <td> 500 </td></tr><tr> <td> 2.0 </td> <td> 235 </td> <td> 600 </td></tr><tr> <td> 2.4 </td> <td> 250 </td> <td> 700 </td></tr><tr> <td> 3.2 </td> <td> 300 </td> <td> 800 </td></tr><tr> <td> 4.0 </td> <td> 400 </td> <td> 1000 </td></tr><tr> <td> 4.8 </td> <td> 480 </td> <td> 1100 </td></tr><tr> <td rowspan="4"> SAW  (cored) </td> <td> 2.4 </td> <td> 200 </td> <td> 650 </td></tr><tr> <td> 3.2 </td> <td> 250 </td> <td> 900 </td></tr><tr> <td> 4.0 </td> <td> 400 </td> <td> 1000 </td></tr><tr> <td> 4.8 </td> <td> 500 </td> <td> 1200 </td></tr><tr> <td rowspan="5"> FCAW (gas shielded) </td> <td> 1.2 </td> <td> 175 </td> <td> 340 </td></tr><tr> <td> 1.4 </td> <td> 185 </td> <td> 425 </td></tr><tr> <td> 1.6 </td> <td> 200 </td> <td> 480 </td></tr><tr> <td> 2.0 </td> <td> 250 </td> <td> 550 </td></tr><tr> <td> 2.4 </td> <td> 235 </td> <td> 650 </td></tr><tr> <td rowspan="5"> FCAW (self shieled) </td> <td> 1.6 </td> <td> 175 </td> <td> 315 </td></tr><tr> <td> 1.8 </td> <td> 190 </td> <td> 400 </td></tr><tr> <td> 2.0 </td> <td> 195 </td> <td> 435 </td></tr><tr> <td> 2.4 </td> <td> 200 </td> <td> 525 </td></tr><tr> <td> 2.8 </td> <td> 310 </td> <td> 620 </td></tr><tr> <td rowspan="5"> GMAW  (solid) </td> <td> 0.9 </td> <td> 175 </td> <td> 250 </td></tr><tr> <td> 1.0 </td> <td> 200 </td> <td> 320 </td></tr><tr> <td> 1.2 </td> <td> 240 </td> <td> 380 </td></tr><tr> <td> 1.4 </td> <td> 280 </td> <td> 430 </td></tr><tr> <td> 1.6 </td> <td> 290 </td> <td> 430 </td></tr><tr> <td rowspan="5"> GMAW  (metal cored) </td> <td> 1.2 </td> <td> 190 </td> <td> 390 </td></tr><tr> <td> 1.4 </td> <td> 200 </td> <td> 470 </td></tr><tr> <td> 1.6 </td> <td> 230 </td> <td> 510 </td></tr><tr> <td> 2.0 </td> <td> 275 </td> <td> 550 </td></tr><tr> <td> 2.4 </td> <td> 325 </td> <td> 600 </td></tr></tbody></table>
 
@@ -892,7 +932,11 @@ $$
 
 (6)생산용접 WPS의 예열 및 층간 온도는 이 기준 3.2에 따른 적절한 값을 사용한다.
 
-<table><caption>그림 4.2-7  비 표준상세 용접부의 용접시험판</caption><tbody><tr> <td> <img src="../../assets/47e34b1d24420936eeb8a9fceaae4d3a6cc1cf0f4b5fa5241675550db68b39e3.png" alt="KCSC image"> 주:1)매크로시험편은 두께 10mm, 폭 “<code>T</code>”이며, 공사감독자가 검사할 수 있도록 매끈하게 연마한 후 에칭 처리해야 한다. 2)그림의 그루브 형상은 예시이며, 생산용접에 사용할 그루브형상과 동일하게 해야 한다.    Note :1.용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다. 2. 시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다. 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다. 3. 시험은 승인된 시험기관에서 수행하여야 한다. 이 경우 다른 대리인의 입회는 필요하지 않다. </td></tr></tbody></table>
+<table><caption>그림 4.2-7  비 표준상세 용접부의 용접시험판</caption><tbody><tr> <td>
+
+<img src="../../assets/47e34b1d24420936eeb8a9fceaae4d3a6cc1cf0f4b5fa5241675550db68b39e3.png" alt="KCSC image"> 주:1)매크로시험편은 두께 10mm, 폭 “$`T`$”이며, 공사감독자가 검사할 수 있도록 매끈하게 연마한 후 에칭 처리해야 한다&#46; 2)그림의 그루브 형상은 예시이며, 생산용접에 사용할 그루브형상과 동일하게 해야 한다&#46; Note :1&#46;용접 및 기계가공은 공사감독자 또는 공사감독자가 승인한 제 3자가 입회하여야 한다&#46; 2&#46; 시험편과 시험에 사용한 모든 변수를 보여주는 PQR은 공사감독자가 볼 수 있도록 하여야 한다&#46; 시험편은 검사 목적으로만 원천 승인권자가 보관할 수 있다&#46; 3&#46; 시험은 승인된 시험기관에서 수행하여야 한다&#46; 이 경우 다른 대리인의 입회는 필요하지 않다&#46;
+
+</td></tr></tbody></table>
 
 <table><caption>표 4.2-7  재인정이 요구되는 PQR 필수변수</caption><tbody><tr> <td rowspan="2"> 필수변수 </td> <td colspan="4"> 용접방법 </td></tr><tr> <td> 피복금속 아크용접 (SMAW) </td> <td> 서브머지드 아크용접 (SAW) </td> <td> 가스금속 아크용접 (GMAW) </td> <td> 플럭스 코어드 아크용접 (FCAW) </td></tr><tr> <td colspan="5"> 용가재 </td></tr><tr> <td> 1) 보충용 분말 또는 입상 용가재, 또는 절단와이어의 추가 또는 제외  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 2) 보충용 분말 또는 입상 용가재, 또는 절단와이어 양의 증감  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 3) 보충용 분말 용가재가 용접금속의 합금원소 함유량을 크게 좌우하는 경우, 용착금속의 중요 합금원소가 WPS의 화학성분 요구조건에 맞지 않는 결과를 초래하는 WPS의 모든 변경 </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 4) 전극에 대한 보충용 분말 또는 입상 용가재, 또는 절단와이어 양의 비율 변경  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td colspan="5"> 전극 </td></tr><tr> <td> 5) 한 단계의 호칭 치수를 초과하는 전극 직경의 변경 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 6) 전극 개수의 변경 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 7) 전류의 변경 </td> <td> 전극 제조사 추천값 이상 </td> <td> 10% 초과 증감 </td> <td> 10% 초과 증감 </td> <td> 10% 초과 증감 </td></tr><tr> <td> 8) 전류 종류(AC 또는 DC) 또는 극성의 변경 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 9) 용착금속 이행형태의 변경 </td> <td> X </td> <td> X </td> <td> ◯ </td> <td> X </td></tr><tr> <td> 10) 전압의 변경 </td> <td> X </td> <td> 7% 초과 증감 </td> <td> 7% 초과 증감 </td> <td> 7% 초과 증감 </td></tr><tr> <td> 11)합금 또는 활성플럭스 사용의 경우 최대 전압의 변경  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 12) 용접속도의 변경 </td> <td> X </td> <td> 15% 초과 증감 </td> <td> 10% 초과 증감 </td> <td> 10% 초과 증감 </td></tr><tr> <td> 13) 20%를 초과하는 입열량의 증감2) </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td colspan="5"> 다중전극 SAW </td></tr><tr> <td> 14) 10% 또는 3mm 중 큰 값을 초과하는 아크 종방향 간격의 변경 </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 15) 10% 또는 2mm 중 큰 값을 초과하는 아크 횡방향 간격의 변경 </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 16) 10°를 초과하는 병렬전극 각도의 증감  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 17) 자동 SAW의 경우, 용접 진행방향으로 3°를 초과하는 전극 각도의 증감  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td> 18) 자동 SAW의 경우, 용접 직각방향으로 5°를 초과하는 전극 각도의 증감  </td> <td> X </td> <td> ◯ </td> <td> X </td> <td> X </td></tr><tr> <td colspan="5"> 일반사항 </td></tr><tr> <td> 19) PQR 그루브 면적에 대해 25%를 초과하는 용접패스 개수의 증감1),3) </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td colspan="5">  그루브용접에 대한 인정  </td></tr><tr> <td> 20) U형에서 V형으로의 그루브 형상의 변경(반대의 경우는 적용 안 됨)  </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 21) I형으로의 그루브 형상 변경, 또는 그 반대로의 변경  </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 22) 허용치를 초과하는 용접부 표준상세 그루브의 형상 또는 치수의 변경 및 다음의 경우 포함(a)그루브 각도 감소(b)루트 간격 감소 (c)백가우징으로 제거하지 않는 루트면 증가 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 23) 뒷댐재 또는 백가우징의 생략 (추가의 경우는 적용 안 됨) </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 24) 후열처리의 추가 또는 생략 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 25) HSB 800 강재의 경우, 12mm를 초과하는 두께 감소, 또는 25mm를 초과하는 두께 증가 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td colspan="5">  필릿용접에 대한 인정  </td></tr><tr> <td> 26) 그림 4.2-8과 일치하지 않는 필릿용접의 공칭치수 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 27) 동일한 용접치수에 대해 25%를 초과하는 용접패스 개수의 증감 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td> 28) 10°를 초과하는 필릿용접 두 평면 사이 각도의 증감 </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td> <td> ◯ </td></tr><tr> <td colspan="5"> 주:1)생산용접의 그루브 면적이 PQR의 면적과 다른 경우, 용접패스의 개수는 별도의 인정 절차 없이 그루브 면적에 비례하여 변경할 수 있음.    2)HSB 800 강종의 경우, 허용 입열량의 증감은 10%로 제한됨.    3)HSB 800 강종의 경우, 그루브 용접패스 개수(그루브 면적에 따라 비례로 변경한 것은 제외)가 변경되면 다시 인정을 받아야 함.   Note :1. “◯”와 “X”는 각각 “적용 됨”과 “적용 안 됨”을 표시함. 2. 생산용접에서의 예열온도와 층간온도는, 다른 방법으로 입증된 경우에는, PQR의 온도보다 낮은 값을 적용할 수 있음. 3. 용가재 기준에 적합한 솔리드 용접와아어는 재인정 절차 없이 바꾸어 사용 가능함. 4. 이들 제한사항은 아크 길이 또는 용착률의 자동 함수가 아닌 용접속도에 적용하며, 공사감독자의 승인에 따라 접합부 간격의 변화에 따른 보상이 필요한 경우에는 적용할 수 없음. 5. 용접재료에 대해서는 표 4.2-3에 따름. </td></tr></tbody></table>
 
@@ -908,7 +952,19 @@ $$
 
 ③ 인정 받은 필릿용접 WPS는 표 4.2-7에 주어진 필수변수 값의 범위 내에서 사용할 수 있다.
 
-<table><caption>그림 4.2-8  필릿용접부 WPS 인정시험의 매크로시험편</caption><tbody><tr> <td> <img src="../../assets/38c14ed245dcaf0fe0640bdc104a9bd76d9b25507f8756e9f4165f06222e6911.png" alt="KCSC image"> <img src="../../assets/8aa357e3ce0e6948f471563a9c3f095cd8def961d4d29d5b74614cf75b9da65a.png" alt="KCSC image"> <table><tbody><tr> <td> 용접치수(mm) </td> <td> 최소 <code>T_1</code>(mm) </td> <td> 최소 <code>T_2</code>(mm) </td></tr><tr> <td> 5 </td> <td> 12 </td> <td> 12 </td></tr><tr> <td> 6 </td> <td> 20 </td> <td> 12 </td></tr><tr> <td> 8 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 10 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 12 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 16 </td> <td> 25 </td> <td> 16 </td></tr><tr> <td> 20 </td> <td> 25 </td> <td> 20 </td></tr><tr> <td> 20 초과  </td> <td> 25 </td> <td> 25 </td></tr></tbody></table> Note :1. 사용하는 강재의 최대 두께가 위 표의 값보다 작을 경우에는 사용하는 강재 중 가장 두꺼운 강재로 <code>T_1</code>과 <code>T_2</code>를 대체할 수 있다. 2. 제작자의 선택에 따라 한 시험체로 두 시험(예:<code>\psi_1</code>=70°와 <code>\psi_2</code>=110°)을 수행할 수 있다. 3. 루트 간격은 2mm를 초과하면 안 된다. 이 조건을 만족시키기 위해 강판을 베벨링 할 수 있다. 4. 용접 평면 사이의 각도 <code>\psi</code>는 이 시험에 의해 인정 받아야 한다. </td></tr></tbody></table>
+<table><caption>그림 4.2-8  필릿용접부 WPS 인정시험의 매크로시험편</caption><tbody><tr> <td> <img src="../../assets/38c14ed245dcaf0fe0640bdc104a9bd76d9b25507f8756e9f4165f06222e6911.png" alt="KCSC image"> <img src="../../assets/8aa357e3ce0e6948f471563a9c3f095cd8def961d4d29d5b74614cf75b9da65a.png" alt="KCSC image"> <table><tbody><tr> <td> 용접치수(mm) </td> <td>
+
+최소 $`T_1`$(mm)
+
+</td> <td>
+
+최소 $`T_2`$(mm)
+
+</td></tr><tr> <td> 5 </td> <td> 12 </td> <td> 12 </td></tr><tr> <td> 6 </td> <td> 20 </td> <td> 12 </td></tr><tr> <td> 8 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 10 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 12 </td> <td> 25 </td> <td> 12 </td></tr><tr> <td> 16 </td> <td> 25 </td> <td> 16 </td></tr><tr> <td> 20 </td> <td> 25 </td> <td> 20 </td></tr><tr> <td> 20 초과  </td> <td> 25 </td> <td> 25 </td></tr></tbody></table>
+
+Note :1&#46; 사용하는 강재의 최대 두께가 위 표의 값보다 작을 경우에는 사용하는 강재 중 가장 두꺼운 강재로 $`T_1`$과 $`T_2`$를 대체할 수 있다&#46; 2&#46; 제작자의 선택에 따라 한 시험체로 두 시험(예:$`\psi_1`$&#61;70°와 $`\psi_2`$&#61;110°)을 수행할 수 있다&#46; 3&#46; 루트 간격은 2mm를 초과하면 안 된다&#46; 이 조건을 만족시키기 위해 강판을 베벨링 할 수 있다&#46; 4&#46; 용접 평면 사이의 각도 $`\psi`$는 이 시험에 의해 인정 받아야 한다&#46;
+
+</td></tr></tbody></table>
 
 #### 4.2.13 시험편 시험 방법
 
@@ -940,7 +996,11 @@ $$
 
 ⑤굽혀진 시험체의 내측직경을 형성하는 포머의 직경(d)은 표 4.2-8과 같다.
 
-<table><caption>표 4.2-8  굽힘시험 포머의 직경</caption><tbody><tr> <td> 최소 규정  모재항복강도 </td> <td> 345MPa 이하 </td> <td> 345MPa 초과  620MPa 이하 </td> <td> 620MPa 초과 </td></tr><tr> <td> 포머 직경(<code>d</code>) </td> <td> 38.1mm </td> <td> 50.8mm </td> <td> 63.5mm </td></tr><tr> <td colspan="4"> 주:1) 포머와 형틀 내측 면은 매끄럽게 기계가공 한다.    2) 포머의 직경은 가공된 시험편 용접면의 폭 이상이어야 한다. 이 조건이 충족되지 않는 경우에는 시험편의 두께를 조정한다. </td></tr></tbody></table>
+<table><caption>표 4.2-8  굽힘시험 포머의 직경</caption><tbody><tr> <td> 최소 규정  모재항복강도 </td> <td> 345MPa 이하 </td> <td> 345MPa 초과  620MPa 이하 </td> <td> 620MPa 초과 </td></tr><tr> <td>
+
+포머 직경($`d`$)
+
+</td> <td> 38.1mm </td> <td> 50.8mm </td> <td> 63.5mm </td></tr><tr> <td colspan="4"> 주:1) 포머와 형틀 내측 면은 매끄럽게 기계가공 한다.    2) 포머의 직경은 가공된 시험편 용접면의 폭 이상이어야 한다. 이 조건이 충족되지 않는 경우에는 시험편의 두께를 조정한다. </td></tr></tbody></table>
 
 (8) Y형 용접균열 시험은 KS B ISO 17642-2에 따른다.
 
@@ -1056,7 +1116,19 @@ $$
 
 ②시험체는 다음의 그림 4.3-1~그림 4.3-6을 따른다.
 
-<table><caption>표 4.3-2 자격인정 시험편 및 허용 두께 범위</caption><tbody><tr> <td rowspan="3"> 용접부 종류 </td> <td rowspan="3"> 시험용  판의 두께 (mm) </td> <td rowspan="3"> 육안 검사  </td> <td colspan="5"> 시험편 개수 </td> <td rowspan="3"> 인정되는 판 두께 (mm) </td></tr><tr> <td colspan="3"> 굽힘시험5) </td> <td rowspan="2"> T-이음 파단 </td> <td rowspan="2"> 매크로 시험 </td></tr><tr> <td> 표면 </td> <td> 루트 </td> <td> 측면 </td></tr><tr> <td>  그루브6) </td> <td> 10 이하 </td> <td> 적용 </td> <td> 1 </td> <td> 1 </td> <td> - </td> <td> - </td> <td> - </td> <td> 최대 203),7) </td></tr><tr> <td> 그루브 </td> <td> 10&lt;<code>T</code>&lt;25 </td> <td> 적용 </td> <td> - </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td> 최대 2<code>T</code>3),4) </td></tr><tr> <td> 그루브 </td> <td> 25 이상 </td> <td> 적용 </td> <td> - </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td>  무제한3) </td></tr><tr> <td> 필릿(선택1)1) </td> <td> 10 </td> <td> 적용 </td> <td> - </td> <td> - </td> <td> - </td> <td> 1 </td> <td> 1 </td> <td> 무제한 </td></tr><tr> <td> 필릿(선택2)2) </td> <td> 10 </td> <td> 적용 </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td> <td> 무제한 </td></tr><tr> <td colspan="9"> 주:1) 그림 4.3-5 참조    2) 그림 4.3-6 참조    3) 필릿용접에 대해서 두께 제한 없이 인정    4) 자동용접사의 경우 최대 <code>T</code>까지 인정    5) 굽힘시험 대신 RT로 할 수 있음. GMAW-S를 적용한 경우에는 대체 불가.    6) 자동용접사의 경우에는 적용 안 됨.    7) 그림 4.3-3과 그림 4.3-4 참조 </td></tr></tbody></table>
+<table><caption>표 4.3-2 자격인정 시험편 및 허용 두께 범위</caption><tbody><tr> <td rowspan="3"> 용접부 종류 </td> <td rowspan="3"> 시험용  판의 두께 (mm) </td> <td rowspan="3"> 육안 검사  </td> <td colspan="5"> 시험편 개수 </td> <td rowspan="3"> 인정되는 판 두께 (mm) </td></tr><tr> <td colspan="3"> 굽힘시험5) </td> <td rowspan="2"> T-이음 파단 </td> <td rowspan="2"> 매크로 시험 </td></tr><tr> <td> 표면 </td> <td> 루트 </td> <td> 측면 </td></tr><tr> <td>  그루브6) </td> <td> 10 이하 </td> <td> 적용 </td> <td> 1 </td> <td> 1 </td> <td> - </td> <td> - </td> <td> - </td> <td> 최대 203),7) </td></tr><tr> <td> 그루브 </td> <td>
+
+10&lt;$`T`$&lt;25
+
+</td> <td> 적용 </td> <td> - </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td>
+
+최대 2$`T`$3),4)
+
+</td></tr><tr> <td> 그루브 </td> <td> 25 이상 </td> <td> 적용 </td> <td> - </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td>  무제한3) </td></tr><tr> <td> 필릿(선택1)1) </td> <td> 10 </td> <td> 적용 </td> <td> - </td> <td> - </td> <td> - </td> <td> 1 </td> <td> 1 </td> <td> 무제한 </td></tr><tr> <td> 필릿(선택2)2) </td> <td> 10 </td> <td> 적용 </td> <td> - </td> <td> 2 </td> <td> - </td> <td> - </td> <td> - </td> <td> 무제한 </td></tr><tr> <td colspan="9">
+
+주:1) 그림 4&#46;3&#45;5 참조 2) 그림 4&#46;3&#45;6 참조 3) 필릿용접에 대해서 두께 제한 없이 인정 4) 자동용접사의 경우 최대 $`T`$까지 인정 5) 굽힘시험 대신 RT로 할 수 있음&#46; GMAW&#45;S를 적용한 경우에는 대체 불가&#46; 6) 자동용접사의 경우에는 적용 안 됨&#46; 7) 그림 4&#46;3&#45;3과 그림 4&#46;3&#45;4 참조
+
+</td></tr></tbody></table>
 
 <table><caption>그림 4.3-1  수동용접사 자격인정 시험편(두께 무제한)</caption><tbody><tr> <td> <img src="../../assets/7e38b3078fdbdd4f12d3ebb4bd9db524906538d2e20720c5745d5d060fb6cafa.png" alt="KCSC image"> 주:1)용접 뒷댐재의 두께는 6mm 이상, 10mm 이하이며, 뒷댐재의 폭은 RT를 위해 제거하지 않는 경우 75mm 이상, 제거하는 경우에는 25mm 이상이어야 한다.  Note: RT를 하는 경우에는 검사구간 내에 가붙임용접이 없어야 한다. </td></tr></tbody></table>
 
@@ -1380,7 +1452,27 @@ $$
 
 그루브 용접부 표준상세도의 기호 및 표시 설명
 
-<table><tbody><tr> <td> 용접 이음 형태 기호 </td> <td> 용접방법 약어에 대한 설명 </td></tr><tr> <td> <code>B</code> : 맞대기이음 <code>c</code> : 모서리이음 <code>T</code> : T-이음 <code>BC</code> : 맞대기 또는 모서리이음 <code>TC</code> : T 또는 모서리이음 <code>BTC</code> : 맞대기, T 또는 모서리이음 </td> <td> SMAW(shielded metal arc welding):     피복금속아크용접 GMAW(gas metal arc welding):    가스금속아크용접 FCAW(flux cored metal arc welding):   플럭스코어드아크용접 SAW(submerged arc welding):   서브머지드 아크용접 </td></tr><tr> <td> 모재두께 및 용입깊이에 대한 기호 </td> <td> 용접자세 </td></tr><tr> <td> <code>L</code> : 두께 제한 있는 완전용입그루브용접 <code>U</code> : 두께 제한 없는 완전용입그루브용접 <code>F</code> : 부분용입그루브용접 </td> <td> F : 아래보기자세(flat) H : 수평자세(horizontal) V : 수직자세(vertical) OH : 위보기자세(overhead) </td></tr><tr> <td> 그루브 형상 및 배치에 따른 기호 </td> <td> 치수 표시 기호 </td></tr><tr> <td> 1 : I형 그루브용접 2 : V형 그루브용접 3 : 양면 V형 그루브용접 4 : L형 그루브용접 5 : K형 그루브용접 6 : U형 그루브용접 7 : 양면 U형 그루브용접 8 : J형 그루브용접 9 : 양면 J형 그루브용접 </td> <td> <code>R</code> : 루트 간격(root opening)  <code>\alpha</code>, <code>\theta</code> : 그루브 열림각(groove angles) <code>f</code> : 루트면(root face) 높이 <code>\gamma</code> : J형 또는 U형 그루브의 반경 <code>S</code>, <code>S_1</code>, <code>S_2</code> : 부분용입그루브용접의 용입깊이 <code>E</code>, <code>E_1</code>, <code>E_c</code> : 부분용입그루브용접의 용입깊이에따른 용접치수 </td></tr><tr> <td> SMAW이 아닌 용접방법의 기호 </td> <td> 용접부 상세기호 </td></tr><tr> <td> <code>S</code> : SAW  <code>G</code> : GMAW <code>F</code> : FCAW </td> <td> 소문자(예: <code>a</code>, <code>b</code>, <code>c</code> 등)는 유사한 용접부 중 서로다른 것을 표시하기 위해 용접부 상세기호에 사용한다. </td></tr></tbody></table>
+<table><tbody><tr> <td> 용접 이음 형태 기호 </td> <td> 용접방법 약어에 대한 설명 </td></tr><tr> <td>
+
+$`B`$ : 맞대기이음 $`c`$ : 모서리이음 $`T`$ : T&#45;이음 $`BC`$ : 맞대기 또는 모서리이음 $`TC`$ : T 또는 모서리이음 $`BTC`$ : 맞대기, T 또는 모서리이음
+
+</td> <td> SMAW(shielded metal arc welding):     피복금속아크용접 GMAW(gas metal arc welding):    가스금속아크용접 FCAW(flux cored metal arc welding):   플럭스코어드아크용접 SAW(submerged arc welding):   서브머지드 아크용접 </td></tr><tr> <td> 모재두께 및 용입깊이에 대한 기호 </td> <td> 용접자세 </td></tr><tr> <td>
+
+$`L`$ : 두께 제한 있는 완전용입그루브용접 $`U`$ : 두께 제한 없는 완전용입그루브용접 $`F`$ : 부분용입그루브용접
+
+</td> <td> F : 아래보기자세(flat) H : 수평자세(horizontal) V : 수직자세(vertical) OH : 위보기자세(overhead) </td></tr><tr> <td> 그루브 형상 및 배치에 따른 기호 </td> <td> 치수 표시 기호 </td></tr><tr> <td> 1 : I형 그루브용접 2 : V형 그루브용접 3 : 양면 V형 그루브용접 4 : L형 그루브용접 5 : K형 그루브용접 6 : U형 그루브용접 7 : 양면 U형 그루브용접 8 : J형 그루브용접 9 : 양면 J형 그루브용접 </td> <td>
+
+$`R`$ : 루트 간격(root opening) $`\alpha`$, $`\theta`$ : 그루브 열림각(groove angles) $`f`$ : 루트면(root face) 높이 $`\gamma`$ : J형 또는 U형 그루브의 반경 $`S`$, $`S_1`$, $`S_2`$ : 부분용입그루브용접의 용입깊이 $`E`$, $`E_1`$, $`E_c`$ : 부분용입그루브용접의 용입깊이에따른 용접치수
+
+</td></tr><tr> <td> SMAW이 아닌 용접방법의 기호 </td> <td> 용접부 상세기호 </td></tr><tr> <td>
+
+$`S`$ : SAW $`G`$ : GMAW $`F`$ : FCAW
+
+</td> <td>
+
+소문자(예: $`a`$, $`b`$, $`c`$ 등)는 유사한 용접부 중 서로다른 것을 표시하기 위해 용접부 상세기호에 사용한다&#46;
+
+</td></tr></tbody></table>
 
 그루브 용접부 표준상세도의 관련 참고사항 설명
 
@@ -1408,84 +1500,3172 @@ $$
 
 (l)이 용접부상세는 V형 또는 U형 그루브 상세가 적용 가능한 경우에는 사용하여서는 안 됨.
 
-<table><tbody><tr> <td colspan="10"> I형 그루브용접 (1)<img src="../../assets/b34107e7bff4ffd2f5d53bfd0348f4854bbefdd65d167bad8fcf7e38845c854b.png" alt="KCSC image"><img src="../../assets/a568eb68619cce2194a5fc2047ec1f400b8e6f3483b14b32898bacd0ff2ab1f2.png" alt="KCSC image"> 맞대기이음 (B) 모서리이음 (C)     </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 용접 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트 간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 (2.12.1) </td> <td> 조립 시 (3.3.4) </td></tr><tr> <td rowspan="2"> SMAW </td> <td> B-L1a </td> <td> 최대 6 </td> <td> - </td> <td> <code>R</code>=<code>T_1</code> </td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> - </td> <td> a, h </td></tr><tr> <td> C-L1a </td> <td> 최대 6 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=<code>T_{1s}</code> </td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> - </td> <td> a </td></tr><tr> <td> FCAW GMAW </td> <td> B-L1a-GF </td> <td> 최대 10 </td> <td> - </td> <td> <code>R</code>=<code>T_{1s}</code> </td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="10"> I형 그루브용접 (1)<img src="../../assets/b34107e7bff4ffd2f5d53bfd0348f4854bbefdd65d167bad8fcf7e38845c854b.png" alt="KCSC image"><img src="../../assets/a568eb68619cce2194a5fc2047ec1f400b8e6f3483b14b32898bacd0ff2ab1f2.png" alt="KCSC image"> 맞대기이음 (B) 모서리이음 (C)     </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 용접 상세기호 </td> <td colspan="2" rowspan="2">
 
-<table><tbody><tr> <td colspan="7"> I형 그루브용접 (1)<img src="../../assets/6622846c180cf8325a641b15db323d361a5bc680158645e68fe96f6d2fcb07d1.png" alt="KCSC image"> 맞대기이음 (B)   </td> <td colspan="3"> 백가우징 (B-L1-S 제외)             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트 간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-L1b </td> <td> 최대 6 </td> <td> - </td> <td> <code>R</code>=<code>\frac{T_1}{2}</code> </td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1b-GF </td> <td> 최대 10 </td> <td> - </td> <td> <code>R</code>=0 to 3 </td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> B-L1-S </td> <td> 최대 10 </td> <td> - </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> e, h </td></tr><tr> <td> SAW </td> <td> B-L1a-S </td> <td> 최대 16 </td> <td> - </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+모재 두께 ($`\bar{c}`$&#61;무제한)
 
-<table><tbody><tr> <td colspan="8"> <img src="../../assets/6d156f9b9f233052310cc8ce3aa2a544f333ea417ac08f4fdf3e90225fda2968.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C) </td> <td colspan="3"> 백가우징           </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> C-U2 </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 3 <code>f</code>=0 to 3 <code>\alpha</code>=60° </td> <td> +2, -0 +2, -0 +10°, -0° </td> <td> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> C-U2-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 3 <code>f</code>=0 to 3 <code>\alpha</code>=60° </td> <td> +2, -0 +2, -0 +10°, -0° </td> <td> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> C-U2b-S </td> <td> 최소 25 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 <code>f</code>=최대 6 <code>\alpha</code>=60° </td> <td> ±0 +6, -0 +10°, -0° </td> <td> +2, -0 ±2 +10°, -5° </td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트 간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="11"> <img src="../../assets/0628e6c3b292f82ceeba937ae2443982092b3cbe02e877cedfdfe1c1d847e8f2.png" alt="KCSC image">양면 V형 그루브용접 (3) 맞대기이음 (C)     </td> <td rowspan="11"> 백가우징             </td> <td colspan="5"> B-U3c-S 경우에만 적용 </td></tr><tr> <td colspan="3"> <code>T_1</code> </td> <td colspan="2"> S<code>1</code> </td></tr><tr> <td> Over </td> <td colspan="2"> to </td> <td colspan="2" rowspan="2"> 35 </td></tr><tr> <td> 50 </td> <td colspan="2"> 60 </td></tr><tr> <td> 60 </td> <td colspan="2"> 80 </td> <td colspan="2"> 45 </td></tr><tr> <td> 80 </td> <td colspan="2"> 90 </td> <td colspan="2"> 55 </td></tr><tr> <td> 90 </td> <td colspan="2"> 100 </td> <td colspan="2"> 60 </td></tr><tr> <td> 100 </td> <td colspan="2"> 120 </td> <td colspan="2"> 70 </td></tr><tr> <td> 120 </td> <td colspan="2"> 140 </td> <td colspan="2"> 80 </td></tr><tr> <td> 140 </td> <td colspan="2"> 160 </td> <td colspan="2"> 95 </td></tr><tr> <td colspan="5"> <code>T_1</code>＞160 또는 <code>T_1</code>≤50 경우 <code>S_1</code>=2/3(<code>T_1</code>-6) </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U3b </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td rowspan="2"> <code>R</code>=0 to 3 <code>f</code>=0 to 3 <code>\alpha</code>=<code>\beta</code>=60° </td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a,c,f,h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U3-GF </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> B-U3c-S </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=0 <code>f</code>=최소 6 <code>\alpha</code>=<code>\beta</code>=60° </td> <td> +2, -0 +6, -0 +10, -0° </td> <td colspan="2"> +2, -0 +6, -0 +10°, -5° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> c, f, h </td></tr><tr> <td colspan="4"> <code>S_1</code>은 이 표의 우측 상단 참조 <code>S_2</code>=<code>T_1</code>-(<code>S_1</code>+<code>f</code>) </td></tr></tbody></table>
+$`T_1`$
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/6f7bc9cb49b6aa7f21b7276c9e0e79c7d515b4d4a01e603bdc9f776819bf8bb1.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+6, -2 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> C-U2a </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>  <code>R</code>=12 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> C-U2a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td> <code>R</code>=5 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-L2a-S </td> <td> 최대 50 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-U2-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td>  <code>R</code>=16 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> k </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="8"> <img src="../../assets/d132b8253cd0a3ab812c9f3e6a1cee7727da5d565ff630f78e1cf448c3f029c1.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="3"> 백가우징             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U2 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 3 <code>f</code>=0 to 3 <code>\alpha</code>=60° </td> <td> +2,-0 +2,-0 +10°,-0° </td> <td> +2, -3 제한없음 +10°,-5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U2-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 3 <code>f</code>=0 to 3 <code>\alpha</code>=60° </td> <td> +2,-0 +2,-0 +10°,-0° </td> <td> +2, -3 제한없음 +10°,-5° </td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td rowspan="3"> SAW </td> <td rowspan="3"> B-L2c-S </td> <td> Over 12 to 25 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 6 <code>\alpha</code>=60° </td> <td rowspan="3"> <code>R</code>=±0 <code>f</code>=+6, -0 <code>\alpha</code>=+10°, -0° </td> <td rowspan="3"> +2,-0 제한없음 +10°,-5° </td> <td colspan="2" rowspan="3"> F </td> <td rowspan="3"> - </td> <td rowspan="3"> c, h </td></tr><tr> <td> Over 25 to 38 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 10 <code>\alpha</code>=60° </td></tr><tr> <td> Over 38 to 50 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 12 <code>\alpha</code>=60° </td></tr></tbody></table>
+$`T_2`$
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/acea71842115f35837e9da356e208ec1b2dc6c86d40814d01732072a20e4f44d.png" alt="KCSC image">I형 그루브 용접 (1) T이음 (T) 모서리이음 (C)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="3"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트 간격 </td> <td colspan="3"> 허용치 </td></tr><tr> <td rowspan="2"> 설계 시 </td> <td colspan="2" rowspan="2"> 조립 시 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td></tr><tr> <td> SMAW </td> <td> TC-L1b </td> <td> 최대 6 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=<code>\frac{T_1}{2}</code> </td> <td> +2, -0 </td> <td colspan="2"> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c </td></tr><tr> <td> GMAW FCAW </td> <td> TC-L1-GF </td> <td> 최대 10 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> +2, -0 </td> <td colspan="2"> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c </td></tr><tr> <td> SAW </td> <td> TC-L1-S </td> <td> 최대 10 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td colspan="2"> +2, -0 </td> <td> F </td> <td> - </td> <td> c </td></tr></tbody></table>
+</td> <td> 설계 시 (2.12.1) </td> <td> 조립 시 (3.3.4) </td></tr><tr> <td rowspan="2"> SMAW </td> <td> B-L1a </td> <td> 최대 6 </td> <td> - </td> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/0a986f2f8893881676d84dddc6999669eaec1e96c2d2af41db25b44b7bcebb80.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+6, -2 </td></tr><tr> <td colspan="2"> <code>a</code>=+10°, -0° </td> <td colspan="2"> <code>a</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> B-U2a </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>  <code>R</code>=12 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U2a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td> <code>R</code>=5 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-L2a-S </td> <td> 최대 50 </td> <td> - </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-U2-S </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td>  <code>R</code>=16 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr></tbody></table>
+$`R`$&#61;$`T_1`$
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) <img src="../../assets/c7830fc1dc33aa6b8c0dc9ce2d1901a5b8c09fe0b4cb164c5bc6c86973f54986.png" alt="KCSC image">맞대기이음 (B) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+6, -2 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U4a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U4a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td> <code>R</code>=5 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+</td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> - </td> <td> a, h </td></tr><tr> <td> C-L1a </td> <td> 최대 6 </td> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) T이음 (T) <img src="../../assets/21b51372e28ceacb03cbb46f67327f2e3b3b7f3f536e6fc19b13e49a42c3a3fe.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=6, -2 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U4a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, OH, H </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> TC-U4a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td> <code>R</code>=5 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> TC-U4a-S </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td>  <code>R</code>=10 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> k </td></tr><tr> <td> <code>R</code>=6 </td> <td> <code>\alpha</code>=45° </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="7"> L형 그루브용접 (4) 맞대기이음 (B) <img src="../../assets/45a3866ad9c735a3bf6bd0c10f59bd657acad39f4527ecba379f8caa4937febc.png" alt="KCSC image">   </td> <td colspan="4">                 백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U4b </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td rowspan="2"> <code>R</code>=0~3 <code>f</code>=0~3 <code>\alpha</code>=45° </td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 10°, -5° </td> <td> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U4b-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr></tbody></table>
+</td> <td>
+
+$`R`$&#61;$`T_{1s}`$
+
+</td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> - </td> <td> a </td></tr><tr> <td> FCAW GMAW </td> <td> B-L1a-GF </td> <td> 최대 10 </td> <td> - </td> <td>
+
+$`R`$&#61;$`T_{1s}`$
+
+</td> <td> +2, -0 </td> <td> +6, -2 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> I형 그루브용접 (1)<img src="../../assets/6622846c180cf8325a641b15db323d361a5bc680158645e68fe96f6d2fcb07d1.png" alt="KCSC image"> 맞대기이음 (B)   </td> <td colspan="3"> 백가우징 (B-L1-S 제외)             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트 간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-L1b </td> <td> 최대 6 </td> <td> - </td> <td>
+
+$`R`$&#61;$`\frac{T_1}{2}`$
+
+</td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1b-GF </td> <td> 최대 10 </td> <td> - </td> <td>
+
+$`R`$&#61;0 to 3
+
+</td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> B-L1-S </td> <td> 최대 10 </td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> e, h </td></tr><tr> <td> SAW </td> <td> B-L1a-S </td> <td> 최대 16 </td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8"> <img src="../../assets/6d156f9b9f233052310cc8ce3aa2a544f333ea417ac08f4fdf3e90225fda2968.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C) </td> <td colspan="3"> 백가우징           </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> C-U2 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 3 $`f`$&#61;0 to 3 $`\alpha`$&#61;60°
+
+</td> <td> +2, -0 +2, -0 +10°, -0° </td> <td> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> C-U2-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 3 $`f`$&#61;0 to 3 $`\alpha`$&#61;60°
+
+</td> <td> +2, -0 +2, -0 +10°, -0° </td> <td> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> C-U2b-S </td> <td> 최소 25 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최대 6 $`\alpha`$&#61;60°
+
+</td> <td> ±0 +6, -0 +10°, -0° </td> <td> +2, -0 ±2 +10°, -5° </td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="11"> <img src="../../assets/0628e6c3b292f82ceeba937ae2443982092b3cbe02e877cedfdfe1c1d847e8f2.png" alt="KCSC image">양면 V형 그루브용접 (3) 맞대기이음 (C)     </td> <td rowspan="11"> 백가우징             </td> <td colspan="5"> B-U3c-S 경우에만 적용 </td></tr><tr> <td colspan="3">
+
+$`T_1`$
+
+</td> <td colspan="2">
+
+S$`1`$
+
+</td></tr><tr> <td> Over </td> <td colspan="2"> to </td> <td colspan="2" rowspan="2"> 35 </td></tr><tr> <td> 50 </td> <td colspan="2"> 60 </td></tr><tr> <td> 60 </td> <td colspan="2"> 80 </td> <td colspan="2"> 45 </td></tr><tr> <td> 80 </td> <td colspan="2"> 90 </td> <td colspan="2"> 55 </td></tr><tr> <td> 90 </td> <td colspan="2"> 100 </td> <td colspan="2"> 60 </td></tr><tr> <td> 100 </td> <td colspan="2"> 120 </td> <td colspan="2"> 70 </td></tr><tr> <td> 120 </td> <td colspan="2"> 140 </td> <td colspan="2"> 80 </td></tr><tr> <td> 140 </td> <td colspan="2"> 160 </td> <td colspan="2"> 95 </td></tr><tr> <td colspan="5">
+
+$`T_1`$＞160 또는 $`T_1`$≤50 경우 $`S_1`$&#61;2/3($`T_1`$&#45;6)
+
+</td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U3b </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td rowspan="2">
+
+$`R`$&#61;0 to 3 $`f`$&#61;0 to 3 $`\alpha`$&#61;$`\beta`$&#61;60°
+
+</td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a,c,f,h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U3-GF </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> B-U3c-S </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 6 $`\alpha`$&#61;$`\beta`$&#61;60°
+
+</td> <td> +2, -0 +6, -0 +10, -0° </td> <td colspan="2"> +2, -0 +6, -0 +10°, -5° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> c, f, h </td></tr><tr> <td colspan="4">
+
+$`S_1`$은 이 표의 우측 상단 참조 $`S_2`$&#61;$`T_1`$&#45;($`S_1`$&#43;$`f`$)
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/6f7bc9cb49b6aa7f21b7276c9e0e79c7d515b4d4a01e603bdc9f776819bf8bb1.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;6, &#45;2
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> C-U2a </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>
+
+$`R`$&#61;12
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> C-U2a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;5
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-L2a-S </td> <td> 최대 50 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-U2-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;16
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8"> <img src="../../assets/d132b8253cd0a3ab812c9f3e6a1cee7727da5d565ff630f78e1cf448c3f029c1.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="3"> 백가우징             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U2 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 3 $`f`$&#61;0 to 3 $`\alpha`$&#61;60°
+
+</td> <td> +2,-0 +2,-0 +10°,-0° </td> <td> +2, -3 제한없음 +10°,-5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U2-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 3 $`f`$&#61;0 to 3 $`\alpha`$&#61;60°
+
+</td> <td> +2,-0 +2,-0 +10°,-0° </td> <td> +2, -3 제한없음 +10°,-5° </td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td rowspan="3"> SAW </td> <td rowspan="3"> B-L2c-S </td> <td> Over 12 to 25 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 6 $`\alpha`$&#61;60°
+
+</td> <td rowspan="3">
+
+$`R`$&#61;±0 $`f`$&#61;&#43;6, &#45;0 $`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td rowspan="3"> +2,-0 제한없음 +10°,-5° </td> <td colspan="2" rowspan="3"> F </td> <td rowspan="3"> - </td> <td rowspan="3"> c, h </td></tr><tr> <td> Over 25 to 38 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 10 $`\alpha`$&#61;60°
+
+</td></tr><tr> <td> Over 38 to 50 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 12 $`\alpha`$&#61;60°
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/acea71842115f35837e9da356e208ec1b2dc6c86d40814d01732072a20e4f44d.png" alt="KCSC image">I형 그루브 용접 (1) T이음 (T) 모서리이음 (C)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="3">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트 간격 </td> <td colspan="3"> 허용치 </td></tr><tr> <td rowspan="2"> 설계 시 </td> <td colspan="2" rowspan="2"> 조립 시 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td></tr><tr> <td> SMAW </td> <td> TC-L1b </td> <td> 최대 6 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;$`\frac{T_1}{2}`$
+
+</td> <td> +2, -0 </td> <td colspan="2"> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c </td></tr><tr> <td> GMAW FCAW </td> <td> TC-L1-GF </td> <td> 최대 10 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td> +2, -0 </td> <td colspan="2"> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c </td></tr><tr> <td> SAW </td> <td> TC-L1-S </td> <td> 최대 10 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td colspan="2"> +2, -0 </td> <td> F </td> <td> - </td> <td> c </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/0a986f2f8893881676d84dddc6999669eaec1e96c2d2af41db25b44b7bcebb80.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;6, &#45;2
+
+</td></tr><tr> <td colspan="2">
+
+$`a`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`a`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> B-U2a </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>
+
+$`R`$&#61;12
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U2a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;5
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-L2a-S </td> <td> 최대 50 </td> <td> - </td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-U2-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;16
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) <img src="../../assets/c7830fc1dc33aa6b8c0dc9ce2d1901a5b8c09fe0b4cb164c5bc6c86973f54986.png" alt="KCSC image">맞대기이음 (B) </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;6, &#45;2
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U4a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U4a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;5
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) T이음 (T) <img src="../../assets/21b51372e28ceacb03cbb46f67327f2e3b3b7f3f536e6fc19b13e49a42c3a3fe.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;6, &#45;2
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U4a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, OH, H </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> TC-U4a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;5
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> TC-U4a-S </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;10
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> k </td></tr><tr> <td>
+
+$`R`$&#61;6
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> L형 그루브용접 (4) 맞대기이음 (B) <img src="../../assets/45a3866ad9c735a3bf6bd0c10f59bd657acad39f4527ecba379f8caa4937febc.png" alt="KCSC image">   </td> <td colspan="4">                 백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U4b </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td rowspan="2">
+
+$`R`$&#61;0&#126;3 $`f`$&#61;0&#126;3 $`\alpha`$&#61;45°
+
+</td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 10°, -5° </td> <td> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U4b-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr></tbody></table>
 
 백가우징
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/12e1b3cd96452e210159e78e268c3c1332e0fa3b74c0d5bc2e2c21b190d8cf81.png" alt="KCSC image">L형 그루브용접 (4) T이음 (T) 모서리이음 (C)   </td> <td colspan="4">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U4b </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td rowspan="2"> <code>R</code>=0~3 <code>f</code>=0~3 <code>\alpha</code>=45° </td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U4b-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> TC-U4b-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 <code>f</code>=최대 6 <code>\alpha</code>=60° </td> <td> ±0 +0, -3 +10°, -0° </td> <td colspan="2"> +6, -0 ±2 10°, -5° </td> <td> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/12e1b3cd96452e210159e78e268c3c1332e0fa3b74c0d5bc2e2c21b190d8cf81.png" alt="KCSC image">L형 그루브용접 (4) T이음 (T) 모서리이음 (C)   </td> <td colspan="4">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/46c5057172f9fc71fae7462ae1aec0596ab4802cdabbe10cdd437bf2a9ed3bf3.png" alt="KCSC image">K형 그루브용접 (5) 맞대기이음 (B)     </td> <td colspan="3">             백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U5a </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~3 <code>f</code>=0~3 <code>\alpha</code>=45° <code>\beta</code>=0°~15° </td> <td> +2, -0 +2, -0 <code>\alpha</code>+<code>\beta</code>=+10°, -0° </td> <td> +2, -3 제한없음 <code>\alpha</code>+<code>\beta</code>=+10°, -5° </td> <td> F, H </td> <td> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U5-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~3 <code>f</code>=0~3 <code>\alpha</code>=45° <code>\beta</code>=0°~15° </td> <td> +2, -0 +2, -0 <code>\alpha</code>+<code>\beta</code>=+10°, -0° </td> <td> +2, -3 제한없음 <code>\alpha</code>+<code>\beta</code>=+10°, -5° </td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+모재 두께 ($`\bar{c}`$&#61;무제한)
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/fcdf6fc6a242181967952c7efb9ce7841f1b852f4c49c2fbc6f2a01318863bcf.png" alt="KCSC image">K형 그루브용접 (5) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="3">   </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="3"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td rowspan="2"> 설계 시 </td> <td rowspan="2"> 조립 시 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td></tr><tr> <td> SMAW </td> <td> TC-U5b </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td rowspan="2"> <code>R</code>=0~3 <code>f</code>=0~3 <code>\alpha</code>=45° </td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td rowspan="2"> +2, -3 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U5-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U5-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 <code>f</code>=최대 5 <code>\alpha</code>=60° </td> <td> ±0 +0, -5 +10°, -0° </td> <td> +2, -0 ±2 +10°, -5° </td> <td> F </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td>
 
-<table><tbody><tr> <td colspan="8" rowspan="7">  U형 그루브용접 (6)  맞대기이음 (B) 백가우징백가우징<img src="../../assets/0899b09d7b49b8ece5366b27d0f5df35a8410604cfd26e2b84183da3df52daba.png" alt="KCSC image"><img src="../../assets/9c9c3f196cd109796a9d7a9cf4b5fd1e8bbd6be6a97960ba51b1e07efae9d403.png" alt="KCSC image"> 모서리이음 (C)     </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=±2 </td> <td colspan="2"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+3, -0 </td> <td colspan="2"> <code>r</code>=+3, -0 </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="4"> SMAW </td> <td rowspan="2"> B-U6 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td rowspan="2"> C-U6 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, k </td></tr><tr> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, k </td></tr><tr> <td rowspan="2"> GMAW FCAW </td> <td> B-U6-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> C-U6-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td rowspan="2"> SAW </td> <td> B-U6-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=최소 6 </td> <td> <code>r</code>=6 </td> <td> F </td> <td colspan="2"> - </td> <td> c, h </td></tr><tr> <td> C-U6-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=최소 6 </td> <td> <code>r</code>=6 </td> <td> F </td> <td colspan="2"> - </td> <td> c, k </td></tr></tbody></table>
+$`T_1`$
 
-<table><tbody><tr> <td colspan="7" rowspan="11"> <img src="../../assets/17ed6aaf5feda29194570d175e25004fa83cf1d4a1d94e704e52f15f193dc8e3.png" alt="KCSC image">양면 U형 그루브용접 (7) 맞대기이음 (B) </td> <td colspan="2" rowspan="11"> 백가우징             </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="5"> B-U7와 B-U7-GF의 경우 </td></tr><tr> <td colspan="3"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="3"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="3"> <code>f</code>=±2, -0 </td> <td colspan="2"> <code>f</code>=무제한 </td></tr><tr> <td colspan="3"> <code>r</code>=+6, -0 </td> <td colspan="2"> <code>r</code>=±2 </td></tr><tr> <td colspan="5"> B-U7-S 경우 </td></tr><tr> <td colspan="3"> <code>R</code>=±0 </td> <td colspan="2"> <code>R</code>=+2, -0 </td></tr><tr> <td colspan="3"> <code>f</code>=+0, -6 </td> <td colspan="2"> <code>f</code>=±2 </td></tr><tr> <td colspan="3">   </td> <td colspan="2">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="6"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td colspan="2"> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U7 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=6 </td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U7-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=6 </td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td> SAW </td> <td> B-U7-S </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> <code>f</code>=최대 6 </td> <td colspan="2"> <code>r</code>=6 </td> <td> F </td> <td colspan="2"> - </td> <td> c, f, h </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="8" rowspan="7"> J형 그루브용접 (8) 맞대기이음 (B) <img src="../../assets/06a91c670c9564720c430a5c365cd86b99d6d43984076b0f5f8bd9be4dbe9305.png" alt="KCSC image">                  백가우징       </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="3"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="3"> <code>f</code>=+2, -0 </td> <td colspan="2"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="3"> <code>r</code>=+6, -0 </td> <td colspan="2"> <code>r</code>=±2 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U8 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> F, H </td> <td colspan="2"> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U8-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> 수평자세 </td> <td colspan="2"> 보호가스불필요 </td> <td> c, h </td></tr></tbody></table>
+$`T_2`$
 
-<table><tbody><tr> <td colspan="8" rowspan="7"> <img src="../../assets/9192774b518caf2f5e5a538baedd52c0b08f782daf0e1a701cc1eeed256ec625.png" alt="KCSC image"> J형 그루브용접 (8)  T이음 (T) 백가우징 모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="3"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="3"> <code>f</code>=+2, -0 </td> <td colspan="2"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="3"> <code>r</code>=+6, -0 </td> <td colspan="2"> <code>r</code>=±2 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td rowspan="2"> 개선각 </td> <td rowspan="2"> 루트면 </td> <td colspan="2" rowspan="2"> 반경 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U8a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U8a-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> TC-U8a-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td> <code>R</code>=0  </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=최소 6 </td> <td colspan="2"> <code>r</code>=10 </td> <td> F </td> <td colspan="2"> - </td> <td> c, h </td></tr></tbody></table>
+</td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U4b </td> <td>
 
-<table><tbody><tr> <td colspan="8" rowspan="7">  양면 J형 그루브용접 (9)  맞대기이음 (B) <img src="../../assets/76984ec4853afdfa1b663457c69607531ea91c68227f50176bca749b1e6d834d.png" alt="KCSC image">                 백가우징       </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=+2, -0 </td> <td colspan="2"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+3, -0 </td> <td colspan="2"> <code>r</code>=±2 </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U9 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=10 </td> <td> F, H </td> <td colspan="2"> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U9-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td> <code>r</code>=10 </td> <td> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="8" rowspan="7"> <img src="../../assets/8b7a6f544f662180794279baaa9946e21fd01d9846593bf22482c02d3bdf9585.png" alt="KCSC image">양면 J형 그루브용접 (9) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3"> <code>R</code>=+2, -0 </td> <td colspan="2"> <code>R</code>=+2, -3 </td></tr><tr> <td colspan="3"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="3"> <code>f</code>=+2, -0 </td> <td colspan="2"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="3"> <code>r</code>=+3, -0 </td> <td colspan="2"> <code>r</code>=±2 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U9a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, k </td></tr><tr> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> F, OH </td> <td colspan="2"> - </td> <td> c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U9a-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~3 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=3 </td> <td colspan="2"> <code>r</code>=10 </td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U9a-S </td> <td> 최소10 </td> <td> 최소10 </td> <td> <code>R</code>=0  </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=6 </td> <td colspan="2"> <code>r</code>=10 </td> <td> F </td> <td colspan="2"> - </td> <td> c, f, k </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="10"> <img src="../../assets/8acc7e8d52a36874e805ba95084e2593926a039819b82feaee327c4913562e27.png" alt="KCSC image"><img src="../../assets/05e4909441a4a243a46f75083df2f815580e779dd258ac212ba30ffad1963b00.png" alt="KCSC image">I형 그루브용접 (1) 맞대기이음 (B) 모서리이음 (C)   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td rowspan="2"> SMAW </td> <td> B-L1a </td> <td> 최대 1/4 </td> <td> - </td> <td> <code>R</code>=<code>T_1</code> </td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> - </td> <td> a, h </td></tr><tr> <td> C-L1a </td> <td> 최대 1/4 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=<code>T_1</code> </td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> - </td> <td> h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1a-GF </td> <td> 최대 3/8 </td> <td> - </td> <td> <code>R</code>=<code>T_1</code> </td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/788a8698845c7aef885faac935109e0d405a9e8aaf17c8f8a133f7d1ea83de37.png" alt="KCSC image">I형 그루브용접 (1) 맞대기이음 (B)   </td> <td colspan="3"> 백가우징 (B-L1-S 제외)                 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-L1b </td> <td> 최대 1/4 </td> <td> - </td> <td> <code>R</code>=<code>\frac{T_1}{2}</code> </td> <td> +1/16,-0 </td> <td> +1/16, -1/8 </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1b-GF </td> <td> 최대 3/8 </td> <td> - </td> <td> <code>R</code>=0~1/8 </td> <td> +1/16,-0 </td> <td> +1/16, -1/8 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> B-L1-S </td> <td> 최대 3/8 </td> <td> - </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td> +1/16, -0 </td> <td> F </td> <td> - </td> <td> e, h </td></tr><tr> <td> SAW </td> <td> B-L1a-S </td> <td> 최대 5/8 </td> <td> - </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td> +1/16, -0 </td> <td> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+</td> <td rowspan="2">
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/a9e418298d1e3dfca68dbcd9fad25c4ca64c32316cd99521bb5ac7d3dc849355.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트간격 루트면 개선각 </td> <td colspan="3" rowspan="2"> 허용치 </td></tr><tr> <td rowspan="2"> <code>T_1</code> </td> <td rowspan="2"> <code>T_2</code> </td></tr><tr> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> C-U2 </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=60° </td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> C-U2-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=60° </td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> C-U2b-S </td> <td> 최소 1 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 <code>f</code>=최대 1/4 <code>\alpha</code>=60° </td> <td> ±0 +1/4, -0 +10°, -0° </td> <td colspan="2"> +1/16, -0 ±1/16 +10°, -5° </td> <td> F </td> <td> - </td> <td> e, k </td></tr></tbody></table>
+$`R`$&#61;0&#126;3 $`f`$&#61;0&#126;3 $`\alpha`$&#61;45°
 
-<table><tbody><tr> <td colspan="6" rowspan="11"> <img src="../../assets/d670a3cfe951d9e7345abb765b4118382c17beda65076a9a03e2e684d7eec9a7.png" alt="KCSC image">양면 V형 그루브용접 (3) 맞대기이음 (C)   </td> <td colspan="2" rowspan="11"> 백가우징                 </td> <td colspan="6"> B-U3c-S에만 적용 </td></tr><tr> <td colspan="4"> <code>T_1</code> </td> <td colspan="2"> S<code>1</code> </td></tr><tr> <td colspan="2"> 초과 </td> <td colspan="2"> 이하 </td> <td colspan="2" rowspan="2"> 1-3/8 </td></tr><tr> <td colspan="2"> 2 </td> <td colspan="2"> 2-1/2 </td></tr><tr> <td colspan="2"> 2-1/2 </td> <td colspan="2"> 3 </td> <td colspan="2"> 1-3/4 </td></tr><tr> <td colspan="2"> 3 </td> <td colspan="2"> 3-5/8 </td> <td colspan="2"> 2-1/8 </td></tr><tr> <td colspan="2"> 3-5/8 </td> <td colspan="2"> 4 </td> <td colspan="2"> 2-1/2 </td></tr><tr> <td colspan="2"> 4 </td> <td colspan="2"> 4-3/4 </td> <td colspan="2"> 2-3/4 </td></tr><tr> <td colspan="2"> 4-3/4 </td> <td colspan="2"> 5-1/2 </td> <td colspan="2"> 3 </td></tr><tr> <td colspan="2"> 5-1/2 </td> <td colspan="2"> 6-1/4 </td> <td colspan="2"> 3-3/4 </td></tr><tr> <td colspan="6"> <code>T_1</code>＞6-1/4 또는 <code>T_1</code>≤2 경우 <code>S_1</code>=2/3(<code>T_1</code>-1/4) </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="4"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U3b </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td rowspan="2"> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=<code>\beta</code>=60° </td> <td colspan="2" rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U3-GF </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> B-U3c-S </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=0 <code>f</code>=최소1/4 <code>\alpha</code>=<code>\beta</code>=60° </td> <td colspan="2"> +1/16, -0 +1/4, -0 +10, -0° </td> <td colspan="2"> +1/16, -0 +1/4, -0 +10°, -5° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> c, f, h </td></tr><tr> <td colspan="5"> <code>S_1</code>:표 우측 상단 참조 <code>S_2</code>=<code>T_1</code> - (<code>S_1</code>+<code>f</code>) </td></tr></tbody></table>
+</td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +2, -3 제한없음 10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U4b-GF </td> <td>
 
-<table><tbody><tr> <td colspan="6" rowspan="5"> <img src="../../assets/3b20f15dc8b3463112b3868e5f98afbc6650b3a7318f9ed1d1e75ea5169016c7.png" alt="KCSC image"> V형 그루브용접 (2)  모서리이음 (C)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="2"> <code>R</code>=+1/4, -1/16 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> C-U2a </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td> <code>R</code>=1/2 </td> <td> <code>\alpha</code>=20° </td> <td> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> C-U2a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td>  <code>R</code>=3/16 </td> <td> <code>\alpha</code>=30° </td> <td> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-L2a-S </td> <td> 최대 2 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=30° </td> <td> F </td> <td colspan="2"> - </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-U2-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=5/8 </td> <td> <code>\alpha</code>=20° </td> <td> F </td> <td colspan="2"> - </td> <td> k </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/24ce8856cc39b90f346157108f904c49ad8840d8519fb7f7215e7860545debd1.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U2 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 1/8 <code>f</code>=0 to 1/8 <code>\alpha</code>=60° </td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U2-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 1/8 <code>f</code>=0 to 1/8 <code>\alpha</code>=60° </td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td rowspan="3"> SAW </td> <td rowspan="3"> B-L2c-S </td> <td> 1/2 초과 1 이하 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 1/4 <code>\alpha</code>=60° </td> <td rowspan="3"> <code>R</code>=±0 <code>f</code>=+1/4, -0 <code>\alpha</code>=+10°, -0° </td> <td colspan="2" rowspan="3"> +1/16, -0 제한없음 +10°, -5° </td> <td rowspan="3"> F </td> <td rowspan="3"> - </td> <td rowspan="3"> c, h </td></tr><tr> <td> 1 초과 1-1/2 이하 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 3/8 <code>\alpha</code>=60° </td></tr><tr> <td> 1-1/2 초과 2 이하 </td> <td> - </td> <td> <code>R</code>=0 <code>f</code>=최소 1/2 <code>\alpha</code>=60° </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="7"> <img src="../../assets/3916ab4c020349a18a722f42c9b1cbd785bac4edb1b5ede8ce1864467218b15d.png" alt="KCSC image">Square-groove weld (1) T이음 (T) 모서리이음 (C)   </td> <td colspan="3"> 백가우징             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-L1b </td> <td> 최대 6 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=<code>\frac{T_1}{2}</code> </td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c </td></tr><tr> <td> GMAW FCAW </td> <td> TC-L1-GF </td> <td> 최대 10 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 3 </td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c </td></tr><tr> <td> SAW </td> <td> TC-L1-S </td> <td> 최대 10 </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 </td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> c </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/0a986f2f8893881676d84dddc6999669eaec1e96c2d2af41db25b44b7bcebb80.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="2"> <code>R</code>=+1/4, -1/16 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> B-U2a </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td> <code>R</code>=1/2 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U2a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td>  <code>R</code>=3/16 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-L2a-S </td> <td> 최대 2 </td> <td> - </td> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-U2-S </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=5/8 </td> <td> <code>\alpha</code>=20° </td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr></tbody></table>
+</td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> TC-U4b-S </td> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) <img src="../../assets/79c9dd29b2927e8975b0fb50f0585710a4b01795bf368cb6b3a77e28936869b3.png" alt="KCSC image">맞대기이음 (B)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="2"> <code>R</code>=+1/4, -1/16 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U4a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U4a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> - </td> <td>  <code>R</code>=3/16 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="5" rowspan="5"> L형 그루브용접 (4) T이음 (T) <img src="../../assets/4de028bfe190c9ee27807654b7c85517a7bec46b44f6a9ecdc94c71162badc02.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="3" rowspan="4">   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="2"> <code>R</code>=+1/4, -1/16 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="2"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="7"> <img src="../../assets/4ff98af3689c566a522c6595d5a1a0be15b3c843a328d5590f62d0f2614976d4.png" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td colspan="2"> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U4a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td colspan="2"> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td colspan="2"> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F, OH, H </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> TC-U4a-GF </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td rowspan="3"> <code>\bar{c}</code> </td> <td colspan="2">  <code>R</code>=3/16 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td colspan="2"> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td colspan="2"> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> TC-U4a-S </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td colspan="2"> <code>R</code>=3/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> k </td></tr><tr> <td colspan="2"> <code>R</code>=1/4 </td> <td> <code>\alpha</code>=45° </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="7">  L형 그루브용접 (4)  맞대기이음 (B) <img src="../../assets/a6589886021e27d34a7725686aa10897dae7b66d609803f726ad9e7ffc8c80fa.png" alt="KCSC image"> </td> <td colspan="3">                   백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U4b </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td rowspan="2"> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=45° </td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 10°, -5° </td> <td> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U4b-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr></tbody></table>
+$`\bar{c}`$
 
-<table><tbody><tr> <td colspan="8"> <img src="../../assets/12e1b3cd96452e210159e78e268c3c1332e0fa3b74c0d5bc2e2c21b190d8cf81.png" alt="KCSC image">L형 그루브용접 (4) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="3">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U4b </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td rowspan="2"> <code>R</code>=0 to 1/8 <code>f</code>=0 to 1/8 <code>\alpha</code>=45° </td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U4b-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> TC-U4b-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 <code>f</code>=최대 1/4 <code>\alpha</code>=60° </td> <td> ±0 +0, -1/8 +10°, -0° </td> <td> +1/4, -0 ±1/16 10°, -5° </td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="8"> K형 그루브용접 (5) <img src="../../assets/a82ae15ebacf8e393536b9b8ff708fd4bab2d89f232cae2b0822b4fe5e59c31a.png" alt="KCSC image">맞대기이음 (B)   </td> <td colspan="3">             백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U5a </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=45° <code>\beta</code>=0°~15° </td> <td> +1/16, -0 +1/16, -0 <code>\alpha</code>+<code>\beta</code>=+10°, -0° </td> <td> +1/16, -1/8 제한없음 <code>\alpha</code>+<code>\beta</code>=+10°, -5° </td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U5-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 1/8 <code>f</code>=0 to 1/8 <code>\alpha</code>=45° <code>\beta</code>=0° to 15° </td> <td> +1/16, -0 +1/16, -0 <code>\alpha</code>+<code>\beta</code>=+10°, -0° </td> <td> +1/16, -1/8 제한없음 <code>\alpha</code>+<code>\beta</code>=+10°, -5° </td> <td colspan="2"> H </td> <td> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+$`R`$&#61;0 $`f`$&#61;최대 6 $`\alpha`$&#61;60°
 
-<table><tbody><tr> <td colspan="8"> <img src="../../assets/de7eea41848987a4e7109ea07cf49bc1e2860a2dd50cf0cca3a070c6db331987.png" alt="KCSC image">K형 그루브용접 (5) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="2">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U5b </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td rowspan="2"> <code>R</code>=0~1/8 <code>f</code>=0~1/8 <code>\alpha</code>=45° </td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U5-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U5-S </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 <code>f</code>=최대 3/16 <code>\alpha</code>=60° </td> <td> ±0 +0, -3/16 +10°, -0° </td> <td> +1/16, -0 ±1/16 +10°, -5° </td> <td> F </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>
+</td> <td> ±0 +0, -3 +10°, -0° </td> <td colspan="2"> +6, -0 ±2 10°, -5° </td> <td> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
 
-<table><tbody><tr> <td colspan="8" rowspan="7"> U형 그루브용접 (6) 맞대기이음 (B) 백가우징백가우징<img src="../../assets/0899b09d7b49b8ece5366b27d0f5df35a8410604cfd26e2b84183da3df52daba.png" alt="KCSC image"><img src="../../assets/9c9c3f196cd109796a9d7a9cf4b5fd1e8bbd6be6a97960ba51b1e07efae9d403.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, -1/8 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=±1/16 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+1/8, -0 </td> <td colspan="3"> <code>r</code>=+1/8, -0 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="4"> SMAW </td> <td rowspan="2"> B-U6 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, h </td></tr><tr> <td rowspan="2"> C-U6 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, k </td></tr><tr> <td rowspan="2"> GMAW FCAW </td> <td> B-U6-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr><tr> <td> B-U6-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, k </td></tr><tr> <td rowspan="2"> SAW </td> <td> B-U6-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=최소 1/4 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> F </td> <td> - </td> <td> c, h </td></tr><tr> <td> C-U6-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td> <code>R</code>=0  </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=최소 1/4 </td> <td colspan="2"> <code>r</code>=1/4 </td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/46c5057172f9fc71fae7462ae1aec0596ab4802cdabbe10cdd437bf2a9ed3bf3.png" alt="KCSC image">K형 그루브용접 (5) 맞대기이음 (B)     </td> <td colspan="3">             백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
 
-<table><tbody><tr> <td colspan="6" rowspan="11"> 양면 U형 그루브용접 (7) <img src="../../assets/6fb763f23cf4fa9d80df41884e20ff7fb18046e1645dd29bf5221923bbbac44b.png" alt="KCSC image">맞대기이음 (B)   </td> <td rowspan="11"> 백가우징         </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="5"> B-U7, B-U7-GF의 경우 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, 1/8 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=±1/16, -0 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+1/8, -0 </td> <td colspan="3"> <code>r</code>=±1/16 </td></tr><tr> <td colspan="5"> B-U7-S의 경우 </td></tr><tr> <td colspan="2"> <code>R</code>=±0 </td> <td colspan="3"> <code>R</code>=+1/16, -0 </td></tr><tr> <td colspan="2"> <code>f</code>=+0, -1/4 </td> <td colspan="3"> <code>f</code>=±1/16 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트 간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U7 </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> - </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, f, h </td></tr><tr> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=1/4 </td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U7-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 to 1/8 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=1/4 </td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, f, h </td></tr><tr> <td> SAW </td> <td> B-U7-S </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=20° </td> <td> <code>f</code>=최대 1/4 </td> <td> <code>r</code>=1/4 </td> <td colspan="2"> 아래보기자세 </td> <td> - </td> <td> c, f, h </td></tr></tbody></table>
+모재 두께 ($`\bar{c}`$&#61;무제한)
 
-<table><tbody><tr> <td colspan="7" rowspan="7"> J형 그루브용접 (8) 맞대기이음 (B) <img src="../../assets/06a91c670c9564720c430a5c365cd86b99d6d43984076b0f5f8bd9be4dbe9305.png" alt="KCSC image">                백가우징         </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, -1/8 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=+1/16, -0 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+1/4, -0 </td> <td colspan="3"> <code>r</code>=±1/16 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U8 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U8-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> F </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr></tbody></table>
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="7"> <img src="../../assets/387dca4b1b4050bb51ef8b160af2093718362202d378256a3df0e8638cdbef7a.png" alt="KCSC image">J형 그루브용접 (8) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="6"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="3"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, -1/8 </td></tr><tr> <td colspan="3"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="3"> <code>f</code>=+1/16, -0 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="3"> <code>r</code>=+1/4, -0 </td> <td colspan="3"> <code>r</code>=±1/16 </td></tr><tr> <td colspan="6">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td colspan="2"> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U8a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=45° </td> <td colspan="2"> <code>f</code>=/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U8a-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> TC-U8a-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=30° </td> <td colspan="2"> <code>f</code>=최소 1/4 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+$`T_1`$
 
-<table><tbody><tr> <td colspan="8" rowspan="7"> 양면 J형 그루브용접 (9) <img src="../../assets/465a13bbbb8f02dc07a5d7f36b0db08d7536ded6222b50b3afe66c956fac9861.png" alt="KCSC image">맞대기이음 (B)               백가우징       </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, -1/8 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=+1/16, -0 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+1/8, -0 </td> <td colspan="3"> <code>r</code>=±1/16 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U9 </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=3/8 </td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U9-GF </td> <td> <code>\bar{c}</code> </td> <td> - </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=1/8 </td> <td colspan="2"> <code>r</code>=3/8 </td> <td colspan="2"> H </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td colspan="7" rowspan="7"> <img src="../../assets/de7eea41848987a4e7109ea07cf49bc1e2860a2dd50cf0cca3a070c6db331987.png" alt="KCSC image">양면 J형 그루브용접 (9) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2"> <code>R</code>=+1/16, -0 </td> <td colspan="3"> <code>R</code>=+1/16, -1/8 </td></tr><tr> <td colspan="2"> <code>\alpha</code>=+10°, -0° </td> <td colspan="3"> <code>\alpha</code>=+10°, -5° </td></tr><tr> <td colspan="2"> <code>f</code>=+1/16, -0 </td> <td colspan="3"> <code>f</code>=제한없음 </td></tr><tr> <td colspan="2"> <code>r</code>=+1/8, -0 </td> <td colspan="3"> <code>r</code>=±1/16 </td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2"> 모재 두께 (<code>\bar{c}</code>=무제한) </td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td> <code>T_1</code> </td> <td> <code>T_2</code> </td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U9a </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td rowspan="2"> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=45° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> F, OH </td> <td> - </td> <td> c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U9a-GF </td> <td> <code>\bar{c}</code> </td> <td> <code>\bar{c}</code> </td> <td> <code>R</code>=0~1/8 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=1/8 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U9a-S </td> <td> 최소 3/8 </td> <td> 최소 3/8 </td> <td> <code>R</code>=0 </td> <td> <code>\alpha</code>=30° </td> <td> <code>f</code>=1/4 </td> <td> <code>r</code>=3/8 </td> <td colspan="2"> 아래보기자세 </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U5a </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;3 $`f`$&#61;0&#126;3 $`\alpha`$&#61;45° $`\beta`$&#61;0°&#126;15°
+
+</td> <td>
+
+&#43;2, &#45;0 &#43;2, &#45;0 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;0°
+
+</td> <td>
+
+&#43;2, &#45;3 제한없음 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;5°
+
+</td> <td> F, H </td> <td> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U5-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;3 $`f`$&#61;0&#126;3 $`\alpha`$&#61;45° $`\beta`$&#61;0°&#126;15°
+
+</td> <td>
+
+&#43;2, &#45;0 &#43;2, &#45;0 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;0°
+
+</td> <td>
+
+&#43;2, &#45;3 제한없음 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;5°
+
+</td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/fcdf6fc6a242181967952c7efb9ce7841f1b852f4c49c2fbc6f2a01318863bcf.png" alt="KCSC image">K형 그루브용접 (5) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="3">   </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="3">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td rowspan="2"> 설계 시 </td> <td rowspan="2"> 조립 시 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td></tr><tr> <td> SMAW </td> <td> TC-U5b </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`R`$&#61;0&#126;3 $`f`$&#61;0&#126;3 $`\alpha`$&#61;45°
+
+</td> <td rowspan="2"> +2, -0 +2, -0 +10°, -0° </td> <td rowspan="2"> +2, -3 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U5-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U5-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최대 5 $`\alpha`$&#61;60°
+
+</td> <td> ±0 +0, -5 +10°, -0° </td> <td> +2, -0 ±2 +10°, -5° </td> <td> F </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7">  U형 그루브용접 (6)  맞대기이음 (B) 백가우징백가우징<img src="../../assets/0899b09d7b49b8ece5366b27d0f5df35a8410604cfd26e2b84183da3df52daba.png" alt="KCSC image"><img src="../../assets/9c9c3f196cd109796a9d7a9cf4b5fd1e8bbd6be6a97960ba51b1e07efae9d403.png" alt="KCSC image"> 모서리이음 (C)     </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;±2
+
+</td> <td colspan="2">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;3, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;&#43;3, &#45;0
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="4"> SMAW </td> <td rowspan="2"> B-U6 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td rowspan="2"> C-U6 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, k </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, k </td></tr><tr> <td rowspan="2"> GMAW FCAW </td> <td> B-U6-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> C-U6-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td rowspan="2"> SAW </td> <td> B-U6-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;최소 6
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> c, h </td></tr><tr> <td> C-U6-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;최소 6
+
+</td> <td>
+
+$`r`$&#61;6
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> c, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="11"> <img src="../../assets/17ed6aaf5feda29194570d175e25004fa83cf1d4a1d94e704e52f15f193dc8e3.png" alt="KCSC image">양면 U형 그루브용접 (7) 맞대기이음 (B) </td> <td colspan="2" rowspan="11"> 백가우징             </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="5"> B-U7와 B-U7-GF의 경우 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;±2, &#45;0
+
+</td> <td colspan="2">
+
+$`f`$&#61;무제한
+
+</td></tr><tr> <td colspan="3">
+
+$`r`$&#61;&#43;6, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;±2
+
+</td></tr><tr> <td colspan="5"> B-U7-S 경우 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;±0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;&#43;0, &#45;6
+
+</td> <td colspan="2">
+
+$`f`$&#61;±2
+
+</td></tr><tr> <td colspan="3">   </td> <td colspan="2">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="6"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td colspan="2"> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U7 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2">
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2">
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;6
+
+</td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U7-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2">
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;6
+
+</td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td> SAW </td> <td> B-U7-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2">
+
+$`f`$&#61;최대 6
+
+</td> <td colspan="2">
+
+$`r`$&#61;6
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> c, f, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7"> J형 그루브용접 (8) 맞대기이음 (B) <img src="../../assets/06a91c670c9564720c430a5c365cd86b99d6d43984076b0f5f8bd9be4dbe9305.png" alt="KCSC image">                  백가우징       </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="3">
+
+$`r`$&#61;&#43;6, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;±2
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U8 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> F, H </td> <td colspan="2"> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U8-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> 수평자세 </td> <td colspan="2"> 보호가스불필요 </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7"> <img src="../../assets/9192774b518caf2f5e5a538baedd52c0b08f782daf0e1a701cc1eeed256ec625.png" alt="KCSC image"> J형 그루브용접 (8)  T이음 (T) 백가우징 모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="3">
+
+$`r`$&#61;&#43;6, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;±2
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td rowspan="2"> 개선각 </td> <td rowspan="2"> 루트면 </td> <td colspan="2" rowspan="2"> 반경 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U8a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> F, OH </td> <td colspan="2"> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U8a-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> TC-U8a-S </td> <td> 최소 16 </td> <td> 최소 16 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;최소 6
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7">  양면 J형 그루브용접 (9)  맞대기이음 (B) <img src="../../assets/76984ec4853afdfa1b663457c69607531ea91c68227f50176bca749b1e6d834d.png" alt="KCSC image">                 백가우징       </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;3, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;±2
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U9 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;10
+
+</td> <td> F, H </td> <td colspan="2"> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U9-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td>
+
+$`r`$&#61;10
+
+</td> <td> H </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7"> <img src="../../assets/8b7a6f544f662180794279baaa9946e21fd01d9846593bf22482c02d3bdf9585.png" alt="KCSC image">양면 J형 그루브용접 (9) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;2, &#45;3
+
+</td></tr><tr> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;&#43;2, &#45;0
+
+</td> <td colspan="2">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="3">
+
+$`r`$&#61;&#43;3, &#45;0
+
+</td> <td colspan="2">
+
+$`r`$&#61;±2
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U9a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, k </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> F, OH </td> <td colspan="2"> - </td> <td> c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U9a-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;3
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;3
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U9a-S </td> <td> 최소10 </td> <td> 최소10 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;6
+
+</td> <td colspan="2">
+
+$`r`$&#61;10
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> c, f, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="10"> <img src="../../assets/8acc7e8d52a36874e805ba95084e2593926a039819b82feaee327c4913562e27.png" alt="KCSC image"><img src="../../assets/05e4909441a4a243a46f75083df2f815580e779dd258ac212ba30ffad1963b00.png" alt="KCSC image">I형 그루브용접 (1) 맞대기이음 (B) 모서리이음 (C)   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td rowspan="2"> SMAW </td> <td> B-L1a </td> <td> 최대 1/4 </td> <td> - </td> <td>
+
+$`R`$&#61;$`T_1`$
+
+</td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> - </td> <td> a, h </td></tr><tr> <td> C-L1a </td> <td> 최대 1/4 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;$`T_1`$
+
+</td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> - </td> <td> h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1a-GF </td> <td> 최대 3/8 </td> <td> - </td> <td>
+
+$`R`$&#61;$`T_1`$
+
+</td> <td> +1/16, -0 </td> <td> +1/4, -1/16 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/788a8698845c7aef885faac935109e0d405a9e8aaf17c8f8a133f7d1ea83de37.png" alt="KCSC image">I형 그루브용접 (1) 맞대기이음 (B)   </td> <td colspan="3"> 백가우징 (B-L1-S 제외)                 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-L1b </td> <td> 최대 1/4 </td> <td> - </td> <td>
+
+$`R`$&#61;$`\frac{T_1}{2}`$
+
+</td> <td> +1/16,-0 </td> <td> +1/16, -1/8 </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-L1b-GF </td> <td> 최대 3/8 </td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td> +1/16,-0 </td> <td> +1/16, -1/8 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> B-L1-S </td> <td> 최대 3/8 </td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td> +1/16, -0 </td> <td> F </td> <td> - </td> <td> e, h </td></tr><tr> <td> SAW </td> <td> B-L1a-S </td> <td> 최대 5/8 </td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td> +1/16, -0 </td> <td> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/a9e418298d1e3dfca68dbcd9fad25c4ca64c32316cd99521bb5ac7d3dc849355.png" alt="KCSC image">V형 그루브용접 (2) 모서리이음 (C)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="4"> 용접 방법 </td> <td rowspan="4"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="4"> 허용 용접자세 </td> <td rowspan="4"> FCAW 보호가스 </td> <td rowspan="4"> 비고 </td></tr><tr> <td rowspan="3"> 루트간격 루트면 개선각 </td> <td colspan="3" rowspan="2"> 허용치 </td></tr><tr> <td rowspan="2">
+
+$`T_1`$
+
+</td> <td rowspan="2">
+
+$`T_2`$
+
+</td></tr><tr> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> C-U2 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;60°
+
+</td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> C-U2-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;60°
+
+</td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> C-U2b-S </td> <td> 최소 1 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최대 1/4 $`\alpha`$&#61;60°
+
+</td> <td> ±0 +1/4, -0 +10°, -0° </td> <td colspan="2"> +1/16, -0 ±1/16 +10°, -5° </td> <td> F </td> <td> - </td> <td> e, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="6" rowspan="11"> <img src="../../assets/d670a3cfe951d9e7345abb765b4118382c17beda65076a9a03e2e684d7eec9a7.png" alt="KCSC image">양면 V형 그루브용접 (3) 맞대기이음 (C)   </td> <td colspan="2" rowspan="11"> 백가우징                 </td> <td colspan="6"> B-U3c-S에만 적용 </td></tr><tr> <td colspan="4">
+
+$`T_1`$
+
+</td> <td colspan="2">
+
+S$`1`$
+
+</td></tr><tr> <td colspan="2"> 초과 </td> <td colspan="2"> 이하 </td> <td colspan="2" rowspan="2"> 1-3/8 </td></tr><tr> <td colspan="2"> 2 </td> <td colspan="2"> 2-1/2 </td></tr><tr> <td colspan="2"> 2-1/2 </td> <td colspan="2"> 3 </td> <td colspan="2"> 1-3/4 </td></tr><tr> <td colspan="2"> 3 </td> <td colspan="2"> 3-5/8 </td> <td colspan="2"> 2-1/8 </td></tr><tr> <td colspan="2"> 3-5/8 </td> <td colspan="2"> 4 </td> <td colspan="2"> 2-1/2 </td></tr><tr> <td colspan="2"> 4 </td> <td colspan="2"> 4-3/4 </td> <td colspan="2"> 2-3/4 </td></tr><tr> <td colspan="2"> 4-3/4 </td> <td colspan="2"> 5-1/2 </td> <td colspan="2"> 3 </td></tr><tr> <td colspan="2"> 5-1/2 </td> <td colspan="2"> 6-1/4 </td> <td colspan="2"> 3-3/4 </td></tr><tr> <td colspan="6">
+
+$`T_1`$＞6&#45;1/4 또는 $`T_1`$≤2 경우 $`S_1`$&#61;2/3($`T_1`$&#45;1/4)
+
+</td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td colspan="2" rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="4"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U3b </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td rowspan="2">
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;$`\beta`$&#61;60°
+
+</td> <td colspan="2" rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2" rowspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U3-GF </td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> c, f, h </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> B-U3c-S </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소1/4 $`\alpha`$&#61;$`\beta`$&#61;60°
+
+</td> <td colspan="2"> +1/16, -0 +1/4, -0 +10, -0° </td> <td colspan="2"> +1/16, -0 +1/4, -0 +10°, -5° </td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> c, f, h </td></tr><tr> <td colspan="5">
+
+$`S_1`$:표 우측 상단 참조 $`S_2`$&#61;$`T_1`$ &#45; ($`S_1`$&#43;$`f`$)
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="6" rowspan="5"> <img src="../../assets/3b20f15dc8b3463112b3868e5f98afbc6650b3a7318f9ed1d1e75ea5169016c7.png" alt="KCSC image"> V형 그루브용접 (2)  모서리이음 (C)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;1/4, &#45;1/16
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> C-U2a </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td>
+
+$`R`$&#61;1/2
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td> F, V, OH </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> C-U2a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;3/16
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-L2a-S </td> <td> 최대 2 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> k </td></tr><tr> <td> SAW </td> <td> C-U2-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;5/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td> F </td> <td colspan="2"> - </td> <td> k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/24ce8856cc39b90f346157108f904c49ad8840d8519fb7f7215e7860545debd1.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="4"> 백가우징           </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="3"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U2 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 1/8 $`f`$&#61;0 to 1/8 $`\alpha`$&#61;60°
+
+</td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U2-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 1/8 $`f`$&#61;0 to 1/8 $`\alpha`$&#61;60°
+
+</td> <td> +1/16, -0 +1/16, -0 +10°, -0° </td> <td colspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr><tr> <td rowspan="3"> SAW </td> <td rowspan="3"> B-L2c-S </td> <td> 1/2 초과 1 이하 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 1/4 $`\alpha`$&#61;60°
+
+</td> <td rowspan="3">
+
+$`R`$&#61;±0 $`f`$&#61;&#43;1/4, &#45;0 $`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2" rowspan="3"> +1/16, -0 제한없음 +10°, -5° </td> <td rowspan="3"> F </td> <td rowspan="3"> - </td> <td rowspan="3"> c, h </td></tr><tr> <td> 1 초과 1-1/2 이하 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 3/8 $`\alpha`$&#61;60°
+
+</td></tr><tr> <td> 1-1/2 초과 2 이하 </td> <td> - </td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최소 1/2 $`\alpha`$&#61;60°
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7"> <img src="../../assets/3916ab4c020349a18a722f42c9b1cbd785bac4edb1b5ede8ce1864467218b15d.png" alt="KCSC image">Square-groove weld (1) T이음 (T) 모서리이음 (C)   </td> <td colspan="3"> 백가우징             </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-L1b </td> <td> 최대 6 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;$`\frac{T_1}{2}`$
+
+</td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> - </td> <td> a, c </td></tr><tr> <td> GMAW FCAW </td> <td> TC-L1-GF </td> <td> 최대 10 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 3
+
+</td> <td> +2, -0 </td> <td> +2, -3 </td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c </td></tr><tr> <td> SAW </td> <td> TC-L1-S </td> <td> 최대 10 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0
+
+</td> <td> ±0 </td> <td> +2, -0 </td> <td> F </td> <td> - </td> <td> c </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> <img src="../../assets/0a986f2f8893881676d84dddc6999669eaec1e96c2d2af41db25b44b7bcebb80.png" alt="KCSC image">V형 그루브용접 (2) 맞대기이음 (B)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;1/4, &#45;1/16
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="3"> SMAW </td> <td rowspan="3"> B-U2a </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td>
+
+$`R`$&#61;1/2
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> - </td> <td> a, h </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U2a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;3/16
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F, V, OH </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-L2a-S </td> <td> 최대 2 </td> <td> - </td> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr><tr> <td> SAW </td> <td> B-U2-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;5/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> - </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="5"> L형 그루브용접 (4) <img src="../../assets/79c9dd29b2927e8975b0fb50f0585710a4b01795bf368cb6b3a77e28936869b3.png" alt="KCSC image">맞대기이음 (B)   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;1/4, &#45;1/16
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="4">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="2"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U4a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, H </td> <td colspan="2"> - </td> <td> a, h, l </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> B-U4a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3"> - </td> <td>
+
+$`R`$&#61;3/16
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr><tr> <td>
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="5" rowspan="5"> L형 그루브용접 (4) T이음 (T) <img src="../../assets/4de028bfe190c9ee27807654b7c85517a7bec46b44f6a9ecdc94c71162badc02.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="3" rowspan="4">   </td> <td colspan="4"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="2"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="2">
+
+$`R`$&#61;&#43;1/4, &#45;1/16
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="7"> <img src="../../assets/4ff98af3689c566a522c6595d5a1a0be15b3c843a328d5590f62d0f2614976d4.png" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td colspan="2" rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td colspan="2"> 루트간격 </td> <td> 그루브각도 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U4a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td colspan="2">
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F, OH, H </td> <td colspan="2"> - </td> <td> a, k </td></tr><tr> <td rowspan="3"> GMAW FCAW </td> <td rowspan="3"> TC-U4a-GF </td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td rowspan="3">
+
+$`\bar{c}`$
+
+</td> <td colspan="2">
+
+$`R`$&#61;3/16
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 필요 </td> <td> k </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2"> F </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2"> 모든자세 </td> <td colspan="2"> 보호가스 불필요 </td> <td> k </td></tr><tr> <td rowspan="2"> SAW </td> <td rowspan="2"> TC-U4a-S </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td colspan="2">
+
+$`R`$&#61;3/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2" rowspan="2"> F </td> <td colspan="2" rowspan="2"> - </td> <td rowspan="2"> k </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;1/4
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7">  L형 그루브용접 (4)  맞대기이음 (B) <img src="../../assets/a6589886021e27d34a7725686aa10897dae7b66d609803f726ad9e7ffc8c80fa.png" alt="KCSC image"> </td> <td colspan="3">                   백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U4b </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td rowspan="2">
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;45°
+
+</td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 10°, -5° </td> <td> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U4b-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td> H </td> <td> 보호가스 불필요 </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8"> <img src="../../assets/12e1b3cd96452e210159e78e268c3c1332e0fa3b74c0d5bc2e2c21b190d8cf81.png" alt="KCSC image">L형 그루브용접 (4) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="3">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U4b </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`R`$&#61;0 to 1/8 $`f`$&#61;0 to 1/8 $`\alpha`$&#61;45°
+
+</td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 10°, -5° </td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U4b-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, k </td></tr><tr> <td> SAW </td> <td> TC-U4b-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 $`f`$&#61;최대 1/4 $`\alpha`$&#61;60°
+
+</td> <td> ±0 +0, -1/8 +10°, -0° </td> <td> +1/4, -0 ±1/16 10°, -5° </td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8"> K형 그루브용접 (5) <img src="../../assets/a82ae15ebacf8e393536b9b8ff708fd4bab2d89f232cae2b0822b4fe5e59c31a.png" alt="KCSC image">맞대기이음 (B)   </td> <td colspan="3">             백가우징 </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td colspan="2" rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> B-U5a </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;45° $`\beta`$&#61;0°&#126;15°
+
+</td> <td>
+
+&#43;1/16, &#45;0 &#43;1/16, &#45;0 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;0°
+
+</td> <td>
+
+&#43;1/16, &#45;1/8 제한없음 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;5°
+
+</td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, f, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U5-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 1/8 $`f`$&#61;0 to 1/8 $`\alpha`$&#61;45° $`\beta`$&#61;0° to 15°
+
+</td> <td>
+
+&#43;1/16, &#45;0 &#43;1/16, &#45;0 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;0°
+
+</td> <td>
+
+&#43;1/16, &#45;1/8 제한없음 $`\alpha`$&#43;$`\beta`$&#61;&#43;10°, &#45;5°
+
+</td> <td colspan="2"> H </td> <td> 보호가스 불필요 </td> <td> c, f, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8"> <img src="../../assets/de7eea41848987a4e7109ea07cf49bc1e2860a2dd50cf0cca3a070c6db331987.png" alt="KCSC image">K형 그루브용접 (5) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="2">   </td></tr><tr> <td rowspan="3"> 용접 방법 </td> <td rowspan="3"> 이음 상세기호 </td> <td colspan="2" rowspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="3"> 그루브 가공 </td> <td rowspan="3"> 허용 용접자세 </td> <td rowspan="3"> FCAW 보호가스 </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 루트간격 루트면 개선각 </td> <td colspan="2"> 허용치 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 설계 시 </td> <td> 조립 시 </td></tr><tr> <td> SMAW </td> <td> TC-U5b </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;0&#126;1/8 $`\alpha`$&#61;45°
+
+</td> <td rowspan="2"> +1/16, -0 +1/16, -0 +10°, -0° </td> <td rowspan="2"> +1/16, -1/8 제한없음 +10°, -5° </td> <td> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U5-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td> 모든자세 </td> <td> 보호가스 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U5-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8 $`f`$&#61;최대 3/16 $`\alpha`$&#61;60°
+
+</td> <td> ±0 +0, -3/16 +10°, -0° </td> <td> +1/16, -0 ±1/16 +10°, -5° </td> <td> F </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7"> U형 그루브용접 (6) 맞대기이음 (B) 백가우징백가우징<img src="../../assets/0899b09d7b49b8ece5366b27d0f5df35a8410604cfd26e2b84183da3df52daba.png" alt="KCSC image"><img src="../../assets/9c9c3f196cd109796a9d7a9cf4b5fd1e8bbd6be6a97960ba51b1e07efae9d403.png" alt="KCSC image">모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;1/8
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;±1/16
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;1/8, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;&#43;1/8, &#45;0
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td rowspan="4"> SMAW </td> <td rowspan="2"> B-U6 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, h </td></tr><tr> <td rowspan="2"> C-U6 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, k </td></tr><tr> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, k </td></tr><tr> <td rowspan="2"> GMAW FCAW </td> <td> B-U6-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr><tr> <td> B-U6-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, k </td></tr><tr> <td rowspan="2"> SAW </td> <td> B-U6-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;최소 1/4
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> F </td> <td> - </td> <td> c, h </td></tr><tr> <td> C-U6-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;최소 1/4
+
+</td> <td colspan="2">
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> F </td> <td> - </td> <td> c, k </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="6" rowspan="11"> 양면 U형 그루브용접 (7) <img src="../../assets/6fb763f23cf4fa9d80df41884e20ff7fb18046e1645dd29bf5221923bbbac44b.png" alt="KCSC image">맞대기이음 (B)   </td> <td rowspan="11"> 백가우징         </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="5"> B-U7, B-U7-GF의 경우 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, 1/8
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;±1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;1/8, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;±1/16
+
+</td></tr><tr> <td colspan="5"> B-U7-S의 경우 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;±0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;&#43;0, &#45;1/4
+
+</td> <td colspan="3">
+
+$`f`$&#61;±1/16
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트 간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> B-U7 </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2"> - </td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, f, h </td></tr><tr> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, f, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U7-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0 to 1/8
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, f, h </td></tr><tr> <td> SAW </td> <td> B-U7-S </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;20°
+
+</td> <td>
+
+$`f`$&#61;최대 1/4
+
+</td> <td>
+
+$`r`$&#61;1/4
+
+</td> <td colspan="2"> 아래보기자세 </td> <td> - </td> <td> c, f, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="7"> J형 그루브용접 (8) 맞대기이음 (B) <img src="../../assets/06a91c670c9564720c430a5c365cd86b99d6d43984076b0f5f8bd9be4dbe9305.png" alt="KCSC image">                백가우징         </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;1/8
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;1/4, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;±1/16
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U8 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, h, l </td></tr><tr> <td> GMAW FCAW </td> <td> B-U8-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="7"> <img src="../../assets/387dca4b1b4050bb51ef8b160af2093718362202d378256a3df0e8638cdbef7a.png" alt="KCSC image">J형 그루브용접 (8) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="6"> 허용치 </td></tr><tr> <td colspan="3"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;1/8
+
+</td></tr><tr> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="3">
+
+$`f`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="3">
+
+$`r`$&#61;&#43;1/4, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;±1/16
+
+</td></tr><tr> <td colspan="6">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td colspan="2"> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U8a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td colspan="2">
+
+$`f`$&#61;/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, h </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2">
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F, OH </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U8a-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2">
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr><tr> <td> SAW </td> <td> TC-U8a-S </td> <td> 최소 5/8 </td> <td> 최소 5/8 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td colspan="2">
+
+$`f`$&#61;최소 1/4
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F </td> <td> - </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="8" rowspan="7"> 양면 J형 그루브용접 (9) <img src="../../assets/465a13bbbb8f02dc07a5d7f36b0db08d7536ded6222b50b3afe66c956fac9861.png" alt="KCSC image">맞대기이음 (B)               백가우징       </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;1/8
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;1/8, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;±1/16
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="5"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td colspan="2"> 반경 </td></tr><tr> <td> SMAW </td> <td> B-U9 </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F, H </td> <td> - </td> <td> a, c, h </td></tr><tr> <td> GMAW FCAW </td> <td> B-U9-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td> - </td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td colspan="2">
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> H </td> <td> 보호자세 불필요 </td> <td> c, h </td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="7" rowspan="7"> <img src="../../assets/de7eea41848987a4e7109ea07cf49bc1e2860a2dd50cf0cca3a070c6db331987.png" alt="KCSC image">양면 J형 그루브용접 (9) T이음 (T) 백가우징모서리이음 (C)   </td> <td colspan="5"> 허용치 </td></tr><tr> <td colspan="2"> 설계 시 </td> <td colspan="3"> 조립 시 </td></tr><tr> <td colspan="2">
+
+$`R`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`R`$&#61;&#43;1/16, &#45;1/8
+
+</td></tr><tr> <td colspan="2">
+
+$`\alpha`$&#61;&#43;10°, &#45;0°
+
+</td> <td colspan="3">
+
+$`\alpha`$&#61;&#43;10°, &#45;5°
+
+</td></tr><tr> <td colspan="2">
+
+$`f`$&#61;&#43;1/16, &#45;0
+
+</td> <td colspan="3">
+
+$`f`$&#61;제한없음
+
+</td></tr><tr> <td colspan="2">
+
+$`r`$&#61;&#43;1/8, &#45;0
+
+</td> <td colspan="3">
+
+$`r`$&#61;±1/16
+
+</td></tr><tr> <td colspan="5">   </td></tr><tr> <td rowspan="2"> 용접 방법 </td> <td rowspan="2"> 이음 상세기호 </td> <td colspan="2">
+
+모재 두께 ($`\bar{c}`$&#61;무제한)
+
+</td> <td colspan="4"> 그루브 가공 </td> <td colspan="2" rowspan="2"> 허용 용접자세 </td> <td rowspan="2"> FCAW 보호가스 </td> <td rowspan="2"> 비고 </td></tr><tr> <td>
+
+$`T_1`$
+
+</td> <td>
+
+$`T_2`$
+
+</td> <td> 루트간격 </td> <td> 개선각 </td> <td> 루트면 </td> <td> 반경 </td></tr><tr> <td rowspan="2"> SMAW </td> <td rowspan="2"> TC-U9a </td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td rowspan="2">
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;45°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> 모든자세 </td> <td> - </td> <td> a, c, f, k </td></tr><tr> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> F, OH </td> <td> - </td> <td> c, f, k </td></tr><tr> <td> GMAW FCAW </td> <td> TC-U9a-GF </td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`\bar{c}`$
+
+</td> <td>
+
+$`R`$&#61;0&#126;1/8
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;1/8
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> 모든자세 </td> <td> 보호자세 불필요 </td> <td> c, f, k </td></tr><tr> <td> SAW </td> <td> TC-U9a-S </td> <td> 최소 3/8 </td> <td> 최소 3/8 </td> <td>
+
+$`R`$&#61;0
+
+</td> <td>
+
+$`\alpha`$&#61;30°
+
+</td> <td>
+
+$`f`$&#61;1/4
+
+</td> <td>
+
+$`r`$&#61;3/8
+
+</td> <td colspan="2"> 아래보기자세 </td> <td> - </td> <td> c, f, k </td></tr></tbody></table>

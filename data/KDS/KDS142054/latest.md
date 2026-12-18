@@ -262,19 +262,28 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장에 의한 콘크리트 브레이크아웃파괴</td>
 <td>
-3<code>h_{ef}</code></td>
+
+3$`h_{ef}`$
+
+</td>
 </tr>
 <tr>
 <td>
 인장에 의한 부착 파괴</td>
 <td>
-2<code>c_{Na}</code></td>
+
+2$`c_{Na}`$
+
+</td>
 </tr>
 <tr>
 <td>
 전단에 의한 콘크리트 브레이크아웃파괴</td>
 <td>
-3<code>c_{a1}</code></td>
+
+3$`c_{a1}`$
+
+</td>
 </tr>
 <tr>
 <td colspan="2">
@@ -420,9 +429,15 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장을 받는 앵커의 강재강도 (4.3.1)</td>
 <td>
-<code>\phi N_{sa} \ge N_{ua}</code></td>
+
+$`\phi N_{sa} \ge N_{ua}`$
+
+</td>
 <td>
-<code>\phi N_{sa} \ge N_{ua,i}</code></td>
+
+$`\phi N_{sa} \ge N_{ua,i}`$
+
+</td>
 <td>
  </td>
 </tr>
@@ -430,19 +445,31 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장을 받는 앵커의 콘크리트 브레이크아웃강도 (4.3.2)</td>
 <td>
-<code>\phi N_{cb} \ge N_{ua}</code></td>
+
+$`\phi N_{cb} \ge N_{ua}`$
+
+</td>
 <td>
  </td>
 <td>
-<code>\phi N_{cbg} \ge N_{ua,o}</code></td>
+
+$`\phi N_{cbg} \ge N_{ua,o}`$
+
+</td>
 </tr>
 <tr>
 <td>
 인장을 받는 앵커의 뽑힘강도 (4.3.3)</td>
 <td>
-<code>\phi N_{cbg} \ge N_{ua}</code></td>
+
+$`\phi N_{cbg} \ge N_{ua}`$
+
+</td>
 <td>
-<code>\phi N_{cbg} \ge N_{ua,i}</code></td>
+
+$`\phi N_{cbg} \ge N_{ua,i}`$
+
+</td>
 <td>
  </td>
 </tr>
@@ -450,29 +477,47 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 인장을 받는 앵커의 콘크리트 측면파열강도 (4.3.4)</td>
 <td>
-<code>\phi N_{cb} \ge N_{ua}</code></td>
+
+$`\phi N_{cb} \ge N_{ua}`$
+
+</td>
 <td>
  </td>
 <td>
-<code>\phi N_{cbg} \ge N_{ua,o}</code></td>
+
+$`\phi N_{cbg} \ge N_{ua,o}`$
+
+</td>
 </tr>
 <tr>
 <td>
 인장을 받는 앵커의 부착강도 (4.3.5)</td>
 <td>
-<code>\phi N_{sa} \ge N_{ua}</code></td>
+
+$`\phi N_{sa} \ge N_{ua}`$
+
+</td>
 <td>
  </td>
 <td>
-<code>\phi N_{sa} \ge N_{ua,o}</code></td>
+
+$`\phi N_{sa} \ge N_{ua,o}`$
+
+</td>
 </tr>
 <tr>
 <td>
 전단을 받는 앵커의 강재강도 (4.4.1)</td>
 <td>
-<code>\phi V_{cbg} \ge V_{ua}</code></td>
+
+$`\phi V_{cbg} \ge V_{ua}`$
+
+</td>
 <td>
-<code>\phi V_{cbg} \ge V_{ua,i}</code></td>
+
+$`\phi V_{cbg} \ge V_{ua,i}`$
+
+</td>
 <td>
  </td>
 </tr>
@@ -480,21 +525,33 @@ captured_blocks_sha256: "771f3fd5dc620341a3b2d3b97c0ffc760971b35d66624717732bf6f
 <td>
 전단을 받는 앵커의 콘크리트 브레이크아웃강도 (4.4.2)</td>
 <td>
-<code>\phi V_{cb} \ge V_{ua}</code></td>
+
+$`\phi V_{cb} \ge V_{ua}`$
+
+</td>
 <td>
  </td>
 <td>
-<code>\phi V_{cbg} \ge V_{ua,o}</code></td>
+
+$`\phi V_{cbg} \ge V_{ua,o}`$
+
+</td>
 </tr>
 <tr>
 <td>
 전단을 받는 앵커의 콘크리트 프라이아웃강도 (4.4.3)</td>
 <td>
-<code>\phi V_{us} \ge V_{ux}</code></td>
+
+$`\phi V_{us} \ge V_{ux}`$
+
+</td>
 <td>
  </td>
 <td>
-<code>\phi V_{us,0} \ge V_{ux,0}</code></td>
+
+$`\phi V_{us,0} \ge V_{ux,0}`$
+
+</td>
 </tr>
 <tr>
 <td colspan="4">
@@ -782,9 +839,15 @@ $$
 <td>
 콘크리트의 최고 사용 온도 (℃)</td>
 <td>
-<code>\mathcal{T}_{\alpha}</code> MPa</td>
+
+$`\mathcal{T}_{\alpha}`$ MPa
+
+</td>
 <td>
-<code>\mathcal{T}_{un\alpha}</code> MPa</td>
+
+$`\mathcal{T}_{un\alpha}`$ MPa
+
+</td>
 </tr>
 <tr>
 <td>
@@ -812,9 +875,10 @@ $$
 </tr>
 <tr>
 <td colspan="5">
-1) 앵커 설계 시 지속 인장하중이 포함되는 경우는 <code>\mathcal{T}_{\alpha}</code>과 <code>\mathcal{T}_{un\alpha}</code>에 0.4를 곱한다.
-2) 앵커 설계 시 지진하중(지진구역II의 내진특등급과 지진구역I의 내진I등급 및 내진특등급 구조물)이 포함되는 경우는 <code>\mathcal{T}_{\alpha}</code>에는 0.8, <code>\mathcal{T}_{un\alpha}</code>에는 0.4를 곱한다.
- </td>
+
+1) 앵커 설계 시 지속 인장하중이 포함되는 경우는 $`\mathcal{T}_{\alpha}`$과 $`\mathcal{T}_{un\alpha}`$에 0&#46;4를 곱한다&#46; 2) 앵커 설계 시 지진하중(지진구역II의 내진특등급과 지진구역I의 내진I등급 및 내진특등급 구조물)이 포함되는 경우는 $`\mathcal{T}_{\alpha}`$에는 0&#46;8, $`\mathcal{T}_{un\alpha}`$에는 0&#46;4를 곱한다&#46;  
+
+</td>
 </tr>
 </tbody>
 </table>

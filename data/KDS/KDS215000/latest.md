@@ -166,9 +166,37 @@ $$
 P = C_{\omega} \cdot C_c \left[ 7.2 + \frac{1160 + 240 R}{T + 18} \right] \tag{1.6-4}
 $$
 
-<table><caption>표 1.6-1 단위중량 계수(<code>C_{\omega}</code>)</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td> <code>C_u</code> </td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td> <code>C_w</code>＝0.5[1＋(<code>W</code>/23kN/m3)] 다만, 0.8 이상이어야 한다.  </td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td> <code>C_w</code> = 1.0 </td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td> <code>C_w</code>＝<code>W'</code>/23kN/m3 </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 1.6-2 첨가물 계수(<code>C_c</code>)</caption><tbody><tr> <td> 시멘트 타입 및 첨가물 </td> <td> <code>C_c</code> </td></tr><tr> <td> 지연제를 사용하지 않은 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.0 </td></tr><tr> <td> 지연제를 사용한 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제 없이 40％ 이하의 플라이 애쉬 또는  70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제를 사용한 40％ 이하의 플라이 애쉬  또는 70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td> 70％ 이상의 슬래그 또는 40％ 이상의 플라이 애쉬가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td colspan="2"> 주) 여기서, 지연제란 콘크리트의 경화를 지연시키는 모든 첨가물로서, 감수제, 중간단계의 감수제, 고성능 감수제(유동화제)를 포함한다. </td></tr></tbody></table>
+표 1&#46;6&#45;1 단위중량 계수($`C_{\omega}`$)
+
+</caption><tbody><tr> <td> 콘크리트의 단위중량 </td> <td>
+
+$`C_u`$
+
+</td></tr><tr> <td> 22.5kN/m3 이하인 경우 </td> <td>
+
+$`C_w`$＝0&#46;5&#91;1＋($`W`$/23kN/m3)&#93; 다만, 0&#46;8 이상이어야 한다&#46;
+
+</td></tr><tr> <td> 22.5 초과 ∼ 24kN/m3 이하인 경우 </td> <td>
+
+$`C_w`$ &#61; 1&#46;0
+
+</td></tr><tr> <td> 24kN/m3 초과인 경우 </td> <td>
+
+$`C_w`$＝$`W'`$/23kN/m3
+
+</td></tr></tbody></table>
+
+<table><caption>
+
+표 1&#46;6&#45;2 첨가물 계수($`C_c`$)
+
+</caption><tbody><tr> <td> 시멘트 타입 및 첨가물 </td> <td>
+
+$`C_c`$
+
+</td></tr><tr> <td> 지연제를 사용하지 않은 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.0 </td></tr><tr> <td> 지연제를 사용한 KS L 5201의 1, 2, 3종 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제 없이 40％ 이하의 플라이 애쉬 또는  70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.2 </td></tr><tr> <td> 다른 타입의 시멘트 또는 지연제를 사용한 40％ 이하의 플라이 애쉬  또는 70％ 이하의 슬래그가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td> 70％ 이상의 슬래그 또는 40％ 이상의 플라이 애쉬가 혼합된 시멘트 </td> <td> 1.4 </td></tr><tr> <td colspan="2"> 주) 여기서, 지연제란 콘크리트의 경화를 지연시키는 모든 첨가물로서, 감수제, 중간단계의 감수제, 고성능 감수제(유동화제)를 포함한다. </td></tr></tbody></table>
 
 (5) 재진동을 하거나 거푸집 진동기를 사용할 경우, 묽은 반죽의 콘크리트를 타설하는 경우 또는 응결이 지연되는 콘크리트를 사용할 경우에는 전문가의 권장 값에 따라 측압을 증가시켜야 한다.
 
@@ -268,7 +296,23 @@ $`F`$ : 비초과 확률(60%)
 
 (1) 거푸집 널의 변형기준은 공사시방서에 따르며, 달리 명시가 없는 경우는 표면의 평탄하기 등급에 따라 순 간격($`i_n`$) 1.5m 이내의 변형이 표 1.9-1의 상대변형과 절대변형 중 작은 값 이하가 되어야 한다.
 
-<table><caption>표 1.9-1 거푸집 널의 변형기준</caption><tbody><tr> <td> 표면의 등급 </td> <td> 상대변형 </td> <td> 절대변형 </td></tr><tr> <td> A급 </td> <td> <code>l_k</code>/360 </td> <td>  3mm </td></tr><tr> <td> B급 </td> <td> <code>l_k</code>/270 </td> <td>  6mm </td></tr><tr> <td> C급 </td> <td> <code>l_k</code>/180 </td> <td> 13mm </td></tr><tr> <td colspan="3">  주 1) A급 - 미관상 중요한 노출콘크리트 면,  B급 - 마감이 있는 콘크리트 면, C급 - 미관상 중요하지 않은 노출콘크리트 면 2) 순간격(<code>l_k</code>)은 거푸집을 지지하는 동바리 또는 거푸집 긴결재의 지간거리를 의미한다. </td></tr></tbody></table>
+<table><caption>표 1.9-1 거푸집 널의 변형기준</caption><tbody><tr> <td> 표면의 등급 </td> <td> 상대변형 </td> <td> 절대변형 </td></tr><tr> <td> A급 </td> <td>
+
+$`l_k`$/360
+
+</td> <td>  3mm </td></tr><tr> <td> B급 </td> <td>
+
+$`l_k`$/270
+
+</td> <td>  6mm </td></tr><tr> <td> C급 </td> <td>
+
+$`l_k`$/180
+
+</td> <td> 13mm </td></tr><tr> <td colspan="3">
+
+주 1) A급 &#45; 미관상 중요한 노출콘크리트 면, B급 &#45; 마감이 있는 콘크리트 면, C급 &#45; 미관상 중요하지 않은 노출콘크리트 면 2) 순간격($`l_k`$)은 거푸집을 지지하는 동바리 또는 거푸집 긴결재의 지간거리를 의미한다&#46;
+
+</td></tr></tbody></table>
 
 ### 1.10 구조설계
 
@@ -434,7 +478,11 @@ $`F`$ : 비초과 확률(60%)
 
 (2) 파이프 서포트의 압축성능은 표 2.6-1과 같다.
 
-<table><caption>표 2.6-1 파이프 서포트의 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td> 길이 (mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 6,000 이하 </td> <td> 40 </td></tr></tbody></table>
+<table><caption>
+
+표 2&#46;6&#45;1 파이프 서포트의 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td> 길이 (mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 6,000 이하 </td> <td> 40 </td></tr></tbody></table>
 
 #### 2.6.2 시스템 동바리
 
@@ -442,9 +490,17 @@ $`F`$ : 비초과 확률(60%)
 
 (2) 시스템 동바리 각 부재의 인장성능은 허용인장응력을 따르고, 수직재와 가새재의 압축성능은 표 2.6-2 및 표 2.6-3과 같다.
 
-<table><caption>표 2.6-2 수직재의 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td rowspan="2"> 호칭길이 (mm) </td> <td colspan="2"> 압축성능 (kN) </td></tr><tr> <td> 1종 </td> <td> 2종 </td></tr><tr> <td> 900 미만 </td> <td> 160  </td> <td> 90  </td></tr><tr> <td>  900 이상 1,200 미만 </td> <td> 140  </td> <td> 70  </td></tr><tr> <td> 1,200 이상 1,500 미만 </td> <td> 120  </td> <td> 55  </td></tr><tr> <td> 1,500 이상 1,800 미만 </td> <td> 90  </td> <td> 40  </td></tr><tr> <td> 1,800 이상 2,100 미만 </td> <td> 70  </td> <td> 30  </td></tr><tr> <td> 2,100 이상 2,400 미만 </td> <td> 60  </td> <td> 25  </td></tr><tr> <td> 2,400 이상 2,700 미만 </td> <td> 50  </td> <td> 20  </td></tr><tr> <td> 2,700 이상 3,000 미만 </td> <td> 40  </td> <td> 17  </td></tr><tr> <td> 3,000 이상 3,300 미만 </td> <td> 35  </td> <td> 14  </td></tr><tr> <td> 3,300 이상 3,600 미만 </td> <td> 30  </td> <td> 12  </td></tr><tr> <td> 3,600 이상 </td> <td> 25  </td> <td> 10  </td></tr><tr> <td colspan="3"> 주 ① 1종 : 수직재 바깥지름이 60.2mm 이상인 부재  ② 2종 : 수직재 바깥지름이 48.3mm 이상 60.2mm 미만인 부재  </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 2.6-3 가새재의 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td> 호칭길이(mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 1,500 미만 </td> <td> 15 </td></tr><tr> <td> 1,500 이상 2,400 미만 </td> <td> 12  </td></tr><tr> <td> 2,400 이상 </td> <td>  8  </td></tr></tbody></table>
+표 2&#46;6&#45;2 수직재의 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td rowspan="2"> 호칭길이 (mm) </td> <td colspan="2"> 압축성능 (kN) </td></tr><tr> <td> 1종 </td> <td> 2종 </td></tr><tr> <td> 900 미만 </td> <td> 160  </td> <td> 90  </td></tr><tr> <td>  900 이상 1,200 미만 </td> <td> 140  </td> <td> 70  </td></tr><tr> <td> 1,200 이상 1,500 미만 </td> <td> 120  </td> <td> 55  </td></tr><tr> <td> 1,500 이상 1,800 미만 </td> <td> 90  </td> <td> 40  </td></tr><tr> <td> 1,800 이상 2,100 미만 </td> <td> 70  </td> <td> 30  </td></tr><tr> <td> 2,100 이상 2,400 미만 </td> <td> 60  </td> <td> 25  </td></tr><tr> <td> 2,400 이상 2,700 미만 </td> <td> 50  </td> <td> 20  </td></tr><tr> <td> 2,700 이상 3,000 미만 </td> <td> 40  </td> <td> 17  </td></tr><tr> <td> 3,000 이상 3,300 미만 </td> <td> 35  </td> <td> 14  </td></tr><tr> <td> 3,300 이상 3,600 미만 </td> <td> 30  </td> <td> 12  </td></tr><tr> <td> 3,600 이상 </td> <td> 25  </td> <td> 10  </td></tr><tr> <td colspan="3"> 주 ① 1종 : 수직재 바깥지름이 60.2mm 이상인 부재  ② 2종 : 수직재 바깥지름이 48.3mm 이상 60.2mm 미만인 부재  </td></tr></tbody></table>
+
+<table><caption>
+
+표 2&#46;6&#45;3 가새재의 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td> 호칭길이(mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 1,500 미만 </td> <td> 15 </td></tr><tr> <td> 1,500 이상 2,400 미만 </td> <td> 12  </td></tr><tr> <td> 2,400 이상 </td> <td>  8  </td></tr></tbody></table>
 
 (3) 위 (1)항 외 제품은 공인시험기관에서 성능시험을 통하여 확인된 값을 적용하여야 한다.
 
@@ -454,9 +510,17 @@ $`F`$ : 비초과 확률(60%)
 
 (2) 강관틀 동바리 각 부재의 인장성능은 허용인장응력을 따르고, 주틀과 가새재의 압축성능은 표 2.6-4 및 표 2.6-5와 같다.
 
-<table><caption>표 2.6-4 주틀의 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td> 길  이 (mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 900 </td> <td> 360  </td></tr><tr> <td> 1,200 </td> <td> 300  </td></tr><tr> <td> 1,500 </td> <td> 240  </td></tr><tr> <td> 1,800 </td> <td> 180  </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 2.6-5 가새재의 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td> 종  류 </td> <td> 길  이(mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td rowspan="3"> 단일가새 </td> <td> 1,500 미만 </td> <td> 15 </td></tr><tr> <td> 1,500 이상 2,400 미만 </td> <td> 12  </td></tr><tr> <td> 2,400 이상 </td> <td>  8  </td></tr><tr> <td> 교차가새 </td> <td> - </td> <td> 15  </td></tr></tbody></table>
+표 2&#46;6&#45;4 주틀의 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td> 길  이 (mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td> 900 </td> <td> 360  </td></tr><tr> <td> 1,200 </td> <td> 300  </td></tr><tr> <td> 1,500 </td> <td> 240  </td></tr><tr> <td> 1,800 </td> <td> 180  </td></tr></tbody></table>
+
+<table><caption>
+
+표 2&#46;6&#45;5 가새재의 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td> 종  류 </td> <td> 길  이(mm) </td> <td> 압축성능 (kN) </td></tr><tr> <td rowspan="3"> 단일가새 </td> <td> 1,500 미만 </td> <td> 15 </td></tr><tr> <td> 1,500 이상 2,400 미만 </td> <td> 12  </td></tr><tr> <td> 2,400 이상 </td> <td>  8  </td></tr><tr> <td> 교차가새 </td> <td> - </td> <td> 15  </td></tr></tbody></table>
 
 (3) 위 (1) 외 제품은 공인시험기관에서 성능시험을 통하여 확인된 값을 적용하여야 한다.
 
@@ -480,7 +544,11 @@ $`F`$ : 비초과 확률(60%)
 
 (2) 받침철물의 종류 및 압축성능은 표 2.7-1과 같다.
 
-<table><caption>표 2.7-1 받침철물 종류 및 압축성능(<code>P_{;\sigma}</code>)</caption><tbody><tr> <td> 종류 </td> <td> 압축성능 (kN) </td></tr><tr> <td> 조절형 받침철물 </td> <td rowspan="2"> 40  </td></tr><tr> <td> 피벗형 받침철물 </td></tr></tbody></table>
+<table><caption>
+
+표 2&#46;7&#45;1 받침철물 종류 및 압축성능($`P_{;\sigma}`$)
+
+</caption><tbody><tr> <td> 종류 </td> <td> 압축성능 (kN) </td></tr><tr> <td> 조절형 받침철물 </td> <td rowspan="2"> 40  </td></tr><tr> <td> 피벗형 받침철물 </td></tr></tbody></table>
 
 (3) 위 (1) 외 제품은 공인시험기관에서 성능시험을 통하여 확인된  값을 적용하여야 한다.
 

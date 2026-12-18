@@ -508,7 +508,11 @@ $`\rho_s`$ : 나선철근체적비 (나선철근체적/콘크리트체적)
 
 (3) 콘크리트 또는 충전재를 압송하는 경우, 슬럼프를 포함한 배합설계는 압송이 가능한 배합이 되도록 조절하여야 한다.
 
-<table><caption>표 4.1-1 콘크리트 또는 충전재의 최소 설계기준압축강도</caption><tbody><tr> <td> 기초 요소 또는 조건 </td> <td> 최소 설계기준 압축강도 <code>f_{ck}</code>(MPa) </td></tr><tr> <td> 1. 내진설계범주 A, B, C에 해당하는 구조의 기초 </td> <td> 18 </td></tr><tr> <td> 2a. 내진설계범주 ‘D’에 해당하는 경량골조 및 2층 이하 높이 구조  </td> <td> 18 </td></tr><tr> <td> 2b. 내진설계범주 ‘D’에 해당하는 2a에 규정하지 않은 이외 구조의 기초 </td> <td> 21 </td></tr><tr> <td> 3. 기성콘크리트파일 </td> <td> 27 </td></tr><tr> <td> 4. 천공정착피어 </td> <td> 27 </td></tr><tr> <td> 5. 마이크로파일 </td> <td> 27 </td></tr><tr> <td> 6. 프리스트레스트 기성콘크리트파일 </td> <td> 35 </td></tr></tbody></table>
+<table><caption>표 4.1-1 콘크리트 또는 충전재의 최소 설계기준압축강도</caption><tbody><tr> <td> 기초 요소 또는 조건 </td> <td>
+
+최소 설계기준 압축강도 $`f_{ck}`$(MPa)
+
+</td></tr><tr> <td> 1. 내진설계범주 A, B, C에 해당하는 구조의 기초 </td> <td> 18 </td></tr><tr> <td> 2a. 내진설계범주 ‘D’에 해당하는 경량골조 및 2층 이하 높이 구조  </td> <td> 18 </td></tr><tr> <td> 2b. 내진설계범주 ‘D’에 해당하는 2a에 규정하지 않은 이외 구조의 기초 </td> <td> 21 </td></tr><tr> <td> 3. 기성콘크리트파일 </td> <td> 27 </td></tr><tr> <td> 4. 천공정착피어 </td> <td> 27 </td></tr><tr> <td> 5. 마이크로파일 </td> <td> 27 </td></tr><tr> <td> 6. 프리스트레스트 기성콘크리트파일 </td> <td> 35 </td></tr></tbody></table>
 
 ##### 4.1.7.2 콘크리트 피복두께
 
@@ -972,7 +976,75 @@ KDS 41 17 00의 내진설계범주 ‘C’ 또는 ‘D’에 해당하는 구조
 
 말뚝에 사용하는 재료의 허용응력은 표 4.5-1에서 규정한 값을 초과해서는 안 된다.
 
-<table><caption>표 4.5-1 말뚝에 사용하는 재료의 허용응력</caption><tbody><tr> <td> 재료 종류 및 조건 </td> <td> 최대허용응력1) </td></tr><tr> <td> 1. 압축을 받는 콘크리트 또는 그라우트2) </td> <td>   </td></tr><tr> <td> • 4.5.3.2(7)에 따른 영구케이싱된 현장타설 </td> <td> <code>0.40f_{ck}</code> </td></tr><tr> <td> • 강관 및 기타 영구케이싱 또는 암반 속 현장타설 </td> <td> <code>0.33f_{ck}</code> </td></tr><tr> <td> • 영구케이싱이 없는 현장타설 </td> <td> <code>0.30f_{ck}</code> </td></tr><tr> <td> • 프리캐스트 </td> <td> <code>0.33f_{ck}</code> </td></tr><tr> <td> • 프리스트레스트 프리캐스트 </td> <td> <code>0.33f_{ck}-0.27f_{pc}</code> </td></tr><tr> <td> 2. 압축을 받는 철근   </td> <td> <code>0.40f_y \le 200\text{MPa}</code> </td></tr><tr> <td> 3. 압축을 받는 강재 </td> <td>   </td></tr><tr> <td> • 콘크리트충전강관 내부의 코어 </td> <td> <code>0.50F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <code>0.50F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 마이크로파일용 강관 </td> <td> <code>0.40F_y \le 220\text{MPa}</code> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <code>0.35F_y \le 110\text{MPa}</code> </td></tr><tr> <td> • 나선형 강재 </td> <td> <code>0.60F_y \le 0.50F_u</code> </td></tr><tr> <td> 4. 인장을 받는 철근 </td> <td>   </td></tr><tr> <td> • 마이크로파일 내부 철근 </td> <td> <code>0.60f_y</code>  </td></tr><tr> <td> • 이외 철근 </td> <td> <code>0.50f_y \le 165\text{MPa}</code> </td></tr><tr> <td> 5. 인장을 받는 강재 </td> <td>   </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td> <code>0.50F_y &lt; 220\text{MPa}</code> </td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td> <code>0.35F_y \le 110\text{MPa}</code> </td></tr><tr> <td> • 나선형 강재 </td> <td> <code>0.60F_y \le 0.50F_u</code> </td></tr><tr> <td> 6. 목재 </td> <td>  KDS 41 50 00에 따른다. </td></tr><tr> <td colspan="2"> 1) <code>f_{ck}</code>는 콘크리트 또는 그라우트의 설계기준압축강도, <code>f_{pc}</code>는 유효 프리스트레스 힘에 의한 총콘크리트단면에 대한 압축응력, <code>f_y</code>는 철근의 설계기준항복강도, <code>F_x</code>는 강재의 설계기준항복강도, <code>F_u</code>는 강재의 최소인장강도. 2) 콘크리트 순단면적에 적용하는 응력(콘크리트 표면 안의 총단면에 적용하는 응력. 임시 또는 영구 케이싱이 사용되는 경우 케이싱의 내면이 콘크리트 표면으로 고려되어야 한다.). </td></tr></tbody></table>
+<table><caption>표 4.5-1 말뚝에 사용하는 재료의 허용응력</caption><tbody><tr> <td> 재료 종류 및 조건 </td> <td> 최대허용응력1) </td></tr><tr> <td> 1. 압축을 받는 콘크리트 또는 그라우트2) </td> <td>   </td></tr><tr> <td> • 4.5.3.2(7)에 따른 영구케이싱된 현장타설 </td> <td>
+
+$`0.40f_{ck}`$
+
+</td></tr><tr> <td> • 강관 및 기타 영구케이싱 또는 암반 속 현장타설 </td> <td>
+
+$`0.33f_{ck}`$
+
+</td></tr><tr> <td> • 영구케이싱이 없는 현장타설 </td> <td>
+
+$`0.30f_{ck}`$
+
+</td></tr><tr> <td> • 프리캐스트 </td> <td>
+
+$`0.33f_{ck}`$
+
+</td></tr><tr> <td> • 프리스트레스트 프리캐스트 </td> <td>
+
+$`0.33f_{ck}-0.27f_{pc}`$
+
+</td></tr><tr> <td> 2. 압축을 받는 철근   </td> <td>
+
+$`0.40f_y \le 200\text{MPa}`$
+
+</td></tr><tr> <td> 3. 압축을 받는 강재 </td> <td>   </td></tr><tr> <td> • 콘크리트충전강관 내부의 코어 </td> <td>
+
+$`0.50F_y \le 220\text{MPa}`$
+
+</td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td>
+
+$`0.50F_y \le 220\text{MPa}`$
+
+</td></tr><tr> <td> • 마이크로파일용 강관 </td> <td>
+
+$`0.40F_y \le 220\text{MPa}`$
+
+</td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td>
+
+$`0.35F_y \le 110\text{MPa}`$
+
+</td></tr><tr> <td> • 나선형 강재 </td> <td>
+
+$`0.60F_y \le 0.50F_u`$
+
+</td></tr><tr> <td> 4. 인장을 받는 철근 </td> <td>   </td></tr><tr> <td> • 마이크로파일 내부 철근 </td> <td>
+
+$`0.60f_y`$
+
+</td></tr><tr> <td> • 이외 철근 </td> <td>
+
+$`0.50f_y \le 165\text{MPa}`$
+
+</td></tr><tr> <td> 5. 인장을 받는 강재 </td> <td>   </td></tr><tr> <td> • 4.5.3.2(8)에 따라 입증된 강관 또는 H형강 </td> <td>
+
+$`0.50F_y < 220\text{MPa}`$
+
+</td></tr><tr> <td> • 이외 강관 또는 H형강 </td> <td>
+
+$`0.35F_y \le 110\text{MPa}`$
+
+</td></tr><tr> <td> • 나선형 강재 </td> <td>
+
+$`0.60F_y \le 0.50F_u`$
+
+</td></tr><tr> <td> 6. 목재 </td> <td>  KDS 41 50 00에 따른다. </td></tr><tr> <td colspan="2">
+
+1) $`f_{ck}`$는 콘크리트 또는 그라우트의 설계기준압축강도, $`f_{pc}`$는 유효 프리스트레스 힘에 의한 총콘크리트단면에 대한 압축응력, $`f_y`$는 철근의 설계기준항복강도, $`F_x`$는 강재의 설계기준항복강도, $`F_u`$는 강재의 최소인장강도&#46; 2) 콘크리트 순단면적에 적용하는 응력(콘크리트 표면 안의 총단면에 적용하는 응력&#46; 임시 또는 영구 케이싱이 사용되는 경우 케이싱의 내면이 콘크리트 표면으로 고려되어야 한다&#46;)&#46;
+
+</td></tr></tbody></table>
 
 (7) 케이싱된 현장타설말뚝의 허용압축응력 증가
 

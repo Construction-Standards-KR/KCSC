@@ -80,7 +80,47 @@ captured_blocks_sha256: "868eb24d218a0d8f4942a13a32e06545878795fad4a211d0fb1a190
 
 (4) 바닥구조의 최대처짐량은 표 4.2-1의 값을 초과할 수 없다.
 
-<table><caption>표 4.2-1 활하중(지붕 및 바닥) 및 풍하중(벽) 하에서 주요구조부의 최대처짐 허용한계</caption><tbody><tr> <td colspan="2"> 주요구조부 </td> <td> 활하중에 의한 처짐1)  </td></tr><tr> <td colspan="2"> 서까래 밑면에 천장 마감재료가 부착되지 않은 경사각 15도 이상의 지붕 서까래 </td> <td> <code>\bar{E}</code>/180 </td></tr><tr> <td rowspan="2"> 천장 </td> <td> 강성이 높은 마감재료(드라이비트 등)가 부착된 경우 </td> <td> <code>\bar{E}</code>/360 </td></tr><tr> <td> 유연한 마감재료(석고보드 등)가 부착된 경우 </td> <td> <code>\bar{E}</code>/240 </td></tr><tr> <td colspan="2"> 바닥 </td> <td> <code>\bar{E}</code>/360 </td></tr><tr> <td colspan="2"> 실내벽 및 칸막이벽 </td> <td> <code>\bar{E}</code>/180 </td></tr><tr> <td rowspan="3"> 외벽2) </td> <td> 드라이비트가 부착된 경우 </td> <td> <code>\bar{E}</code>/360 </td></tr><tr> <td> 다른 강성이 높은 마감 재료가 부착된 경우 </td> <td> <code>\bar{E}</code>/240 </td></tr><tr> <td> 유연한 마감 재료가 부착된 경우 </td> <td> <code>\bar{E}</code>/1203) </td></tr><tr> <td colspan="2"> 기타 모든 구조부재 </td> <td> <code>\bar{E}</code>/240 </td></tr><tr> <td colspan="3"> 주 1) <code>\bar{E}</code>: 경간, 외팔보의 경우에는 부재 길이의 2배로 한다.    2) 이 규정의 처짐한계를 결정하기 위한 목적으로 적용하는 풍하중은 건축물에 작용하는 풍하중에 0.7을 곱한 값으로 한다.    3) 외벽의 실내쪽 벽면에 석고보드가 부착된 경우에는 허용처짐한계를 L/180로 제한한다. </td></tr></tbody></table>
+<table><caption>표 4.2-1 활하중(지붕 및 바닥) 및 풍하중(벽) 하에서 주요구조부의 최대처짐 허용한계</caption><tbody><tr> <td colspan="2"> 주요구조부 </td> <td> 활하중에 의한 처짐1)  </td></tr><tr> <td colspan="2"> 서까래 밑면에 천장 마감재료가 부착되지 않은 경사각 15도 이상의 지붕 서까래 </td> <td>
+
+$`\bar{E}`$/180
+
+</td></tr><tr> <td rowspan="2"> 천장 </td> <td> 강성이 높은 마감재료(드라이비트 등)가 부착된 경우 </td> <td>
+
+$`\bar{E}`$/360
+
+</td></tr><tr> <td> 유연한 마감재료(석고보드 등)가 부착된 경우 </td> <td>
+
+$`\bar{E}`$/240
+
+</td></tr><tr> <td colspan="2"> 바닥 </td> <td>
+
+$`\bar{E}`$/360
+
+</td></tr><tr> <td colspan="2"> 실내벽 및 칸막이벽 </td> <td>
+
+$`\bar{E}`$/180
+
+</td></tr><tr> <td rowspan="3"> 외벽2) </td> <td> 드라이비트가 부착된 경우 </td> <td>
+
+$`\bar{E}`$/360
+
+</td></tr><tr> <td> 다른 강성이 높은 마감 재료가 부착된 경우 </td> <td>
+
+$`\bar{E}`$/240
+
+</td></tr><tr> <td> 유연한 마감 재료가 부착된 경우 </td> <td>
+
+$`\bar{E}`$/1203)
+
+</td></tr><tr> <td colspan="2"> 기타 모든 구조부재 </td> <td>
+
+$`\bar{E}`$/240
+
+</td></tr><tr> <td colspan="3">
+
+주 1) $`\bar{E}`$: 경간, 외팔보의 경우에는 부재 길이의 2배로 한다&#46; 2) 이 규정의 처짐한계를 결정하기 위한 목적으로 적용하는 풍하중은 건축물에 작용하는 풍하중에 0&#46;7을 곱한 값으로 한다&#46; 3) 외벽의 실내쪽 벽면에 석고보드가 부착된 경우에는 허용처짐한계를 L/180로 제한한다&#46;
+
+</td></tr></tbody></table>
 
 ### 4.3 구조벽
 

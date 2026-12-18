@@ -266,7 +266,11 @@ $`A`$ : 교각의 연직투영면적 (m2)
 
 $`H`$ : 수심 (m)
 
-<table><caption>표 4.1-3 교각형상에 따른 저항계수, <code>K'</code></caption><tbody><tr> <td> 교각의 유수방향 </td> <td> 단부의 형상 </td> <td> 계수 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b96c1703180eb8ca8614c5ecc2e634d63ed7026f4d08f45739d6bc0d6d93338c.gif" alt="KCSC image"> <img src="../../assets/c559865cd1703f7e93b5f5de4323c56a7301d82687d732f4311d30fe684f89b0.gif" alt="KCSC image"> </td> <td> 0.7 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/115acda3011ee4646a496f52eb661102aa6d84ba85f470499809c9323d8ab0aa.gif" alt="KCSC image"> <img src="../../assets/327bc733766f735348dcb669e01ee2a4d68826b5271774c317b0a98cbd09d8cd.gif" alt="KCSC image"> <img src="../../assets/b73645bcfe593d5cdc870b6aa4725ce7126ec570ae358f618766e316ba12a434.gif" alt="KCSC image"> </td> <td> 0.4 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e5888551a8322add42aeae0868646b26a4ded17720e371d84a030ce61cb1acb4.gif" alt="KCSC image"> </td> <td> 0.2 </td></tr><tr> <td>   </td> <td> 유송잡물이 집적되는 교각 </td> <td> 0.7 </td></tr><tr> <td colspan="3">주)  유송잡물이란 집중호우 시 우수의 흐름에 의해 나뭇가지, 토사, 자갈, 유목 등이 원 지반으로부터 분리되어 이송되는 것을 말한다. </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;3 교각형상에 따른 저항계수, $`K'`$
+
+</caption><tbody><tr> <td> 교각의 유수방향 </td> <td> 단부의 형상 </td> <td> 계수 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/b96c1703180eb8ca8614c5ecc2e634d63ed7026f4d08f45739d6bc0d6d93338c.gif" alt="KCSC image"> <img src="../../assets/c559865cd1703f7e93b5f5de4323c56a7301d82687d732f4311d30fe684f89b0.gif" alt="KCSC image"> </td> <td> 0.7 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/115acda3011ee4646a496f52eb661102aa6d84ba85f470499809c9323d8ab0aa.gif" alt="KCSC image"> <img src="../../assets/327bc733766f735348dcb669e01ee2a4d68826b5271774c317b0a98cbd09d8cd.gif" alt="KCSC image"> <img src="../../assets/b73645bcfe593d5cdc870b6aa4725ce7126ec570ae358f618766e316ba12a434.gif" alt="KCSC image"> </td> <td> 0.4 </td></tr><tr> <td> <img src="../../assets/e20a6fb63885a7e81f1f4eadad78bfa1e50d9806a14f87884256bb28c8716857.gif" alt="KCSC image"> </td> <td> <img src="../../assets/e5888551a8322add42aeae0868646b26a4ded17720e371d84a030ce61cb1acb4.gif" alt="KCSC image"> </td> <td> 0.2 </td></tr><tr> <td>   </td> <td> 유송잡물이 집적되는 교각 </td> <td> 0.7 </td></tr><tr> <td colspan="3">주)  유송잡물이란 집중호우 시 우수의 흐름에 의해 나뭇가지, 토사, 자갈, 유목 등이 원 지반으로부터 분리되어 이송되는 것을 말한다. </td></tr></tbody></table>
 
 나. 세굴의 영향이 있는 경우의 유수압을 산출할 때 사용하는 수심은 평상시에는 하부구조에 의한 세굴의 영향이 없을 때의 수심에 평상시 하부구조의 영향에 의해 발생하는 세굴의 깊이와 교량의 내용기간 중에 예상되는 전반적인 하상 저하량을 더한 깊이로 해야 한다. 홍수 시에는 평상시의 설계수심에 홍수 시 수위의 증가와 홍수 시 세굴깊이를 더한 깊이로 해야 한다. 곧, 교각부근의 수심은 세굴이 있는 경우 일반적으로 그림 4.1-1과 같은 양상을 보인다고 생각하면 된다. 이와 같은 경우의 전유수압은 식  (4.1-12) 혹은 식  (4.1-13)으로 산출하면 된다.
 
@@ -400,7 +404,11 @@ $`Z_s`$ : 설계적설깊이 (m)
 
 ① 프리스트레스 손실량 산정시 콘크리트의 건조수축 변형률은 표 4.1-4의 값을 사용하도록 한다. 콘크리트의 건조수축 변형률의 크기는 표 4.1-4의 값보다 실제 더 큰 값을 나타내지만 이 표의 값은 콘크리트 내에 배치되어 있는 축방향 강재량에 의한 영향을 어느 정도 고려하여 정한 것이다.
 
-<table><caption>표 4.1-4 콘크리트의 건조수축 변형률<code>(10^{-6})</code></caption><tbody><tr> <td> 프리스트레스를 도입할 때  콘크리트의 재령(일) </td> <td> 4-5 </td> <td> 28 </td> <td> 90 </td> <td> 365 </td></tr><tr> <td> 건조수축 변형률 </td> <td> 270 </td> <td> 200 </td> <td> 140 </td> <td> 70 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;4 콘크리트의 건조수축 변형률$`(10^{-6})`$
+
+</caption><tbody><tr> <td> 프리스트레스를 도입할 때  콘크리트의 재령(일) </td> <td> 4-5 </td> <td> 28 </td> <td> 90 </td> <td> 365 </td></tr><tr> <td> 건조수축 변형률 </td> <td> 270 </td> <td> 200 </td> <td> 140 </td> <td> 70 </td></tr></tbody></table>
 
 표 4.1-4는 상대습도 70 % ~ 75 %, 증기양생, 등가 부재두께 130 mm 등의 표준조건에 해당하는 옥외의 경우에 대해 나타낸 값이다. 옥외의 경우라는 것은 부재가 외기에 접촉하는 상태이고, 옥내의 경우라는 것은 외기와 차단되는 상태를 의미한다.
 
@@ -548,7 +556,43 @@ $$
 
 바. 충격계수가 적용된 하중은 다음과 같은 부분의 설계에 적용해야 한다.
 
-<table><caption>표 4.1-6 충격계수 산정을 위한 구조물 길이 특성치 <code>L_c</code></caption><tbody><tr> <td> 번호 </td> <td colspan="3"> 교량 부재, 교량 유형 </td> <td colspan="6"> <code>L_c</code> </td></tr><tr> <td colspan="10"> 바닥 부재 </td></tr><tr> <td> 1 </td> <td colspan="3"> 레일베어러(Rail Bearer) </td> <td colspan="6"> 가로거더 간격<code>+</code>3.0 m </td></tr><tr> <td> 2 </td> <td colspan="3"> 단순 지지된 레일베어러에 의해 재하된 가로거더 </td> <td colspan="6"> 가로거더 간격의 2배<code>+</code>3.0 m </td></tr><tr> <td> 3 </td> <td colspan="3"> 연속 상판 부재에 의해 재하된 가로거더 </td> <td colspan="6"> 주거더의 지간 또는 가로거더 지간의 2배 중 작은 값 </td></tr><tr> <td> 4 </td> <td colspan="3"> 단부 가로거더 </td> <td colspan="6"> 4.0 m </td></tr><tr> <td> 5 </td> <td colspan="3"> 상판 슬라브 </td> <td colspan="6"> 각각의 주 지간 방향에 대하여 번호 1-4에 해당하는 값 </td></tr><tr> <td> 6 </td> <td colspan="3"> 캔틸레버로 된 가로거더 </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 7 </td> <td colspan="3"> 캔틸레버로 된 레일베어러 </td> <td colspan="6"> 0.50m </td></tr><tr> <td> 8 </td> <td colspan="3"> 오직 가로거더에 의해서만 재하된 서스펜션 바(Suspension Bars) 또는 지지(Supports)  </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 9 </td> <td colspan="3"> 박스거더 돌출(Box Girder Overhang) </td> <td colspan="6"> 2<code>x</code>돌출 폭 </td></tr><tr> <td> 10 </td> <td colspan="3"> 박스거더 슬라브 </td> <td colspan="6"> 복부 사이 거리 </td></tr><tr> <td colspan="10"> 주거더 </td></tr><tr> <td> 11 </td> <td rowspan="3"> 거더 </td> <td colspan="2"> 2개 지지점 위에서 </td> <td colspan="6"> 주거더의 지간 </td></tr><tr> <td> 12 </td> <td colspan="2" rowspan="2"> n개 지간에 걸쳐서 연속 <code>L_m = \frac{1}{n} (L_1 + L_2 ... + L_n)</code> </td> <td>   </td> <td> 2 </td> <td> 3 </td> <td> 4 </td> <td> 5 </td> <td> 지간 </td></tr><tr> <td>   </td> <td> Lc </td> <td> 1.2 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td> <td> <code>x</code>Lm (최소 Lmax) </td></tr><tr> <td> 13 </td> <td colspan="2" rowspan="2"> 캔틸레버/ 현수(Suspended) 지간 교량 </td> <td> 캔틸레버 거더 </td> <td colspan="6"> 거더의 지간 </td></tr><tr> <td> 14 </td> <td> 현수 거더 </td> <td colspan="6"> 현수 거더의 지간 </td></tr><tr> <td> 15 </td> <td colspan="3"> 아치 </td> <td colspan="6"> 지간 절반 </td></tr><tr> <td> 16 </td> <td colspan="3"> 주거더 위에 침목을 바로 놓는 경우, 보와 이음매에 대하여 </td> <td colspan="6"> 주거더의 Lc </td></tr><tr> <td> 17 </td> <td colspan="9"> 교량 부재의 <code>\overline{L}_c</code>는 강기둥, 지지 뼈대(Support Frame), 가로보, 연결 조인트, 받침, 앵커, 주춧돌(Bed Stone) 등과 같은 부재들과 주춧돌과 벽돌 사이 및 받침 아래의 압력의 지지에 적용된다. </td></tr><tr> <td> 18 </td> <td colspan="9"> 부재에서의 총 응력이 몇 몇 항들의 합인 경우, 각 상응하는 지지 함수, 즉, 상판 슬라브 또는 레일베어러 경우의 방정식은 만약, 그 단면이 주거더의 계산에 고려된다면, 총 응력의 각 항은 상응하는 특성치 지간 <code>\overline{L}_c</code>를 사용하여(4, 14번은 제외), 문제에 있어서의 운반 함수(Carrying Function)에 대한 동적 인자를 고려하여 계산되어야 한다.  </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;6 충격계수 산정을 위한 구조물 길이 특성치 $`L_c`$
+
+</caption><tbody><tr> <td> 번호 </td> <td colspan="3"> 교량 부재, 교량 유형 </td> <td colspan="6">
+
+$`L_c`$
+
+</td></tr><tr> <td colspan="10"> 바닥 부재 </td></tr><tr> <td> 1 </td> <td colspan="3"> 레일베어러(Rail Bearer) </td> <td colspan="6">
+
+가로거더 간격$`+`$3&#46;0 m
+
+</td></tr><tr> <td> 2 </td> <td colspan="3"> 단순 지지된 레일베어러에 의해 재하된 가로거더 </td> <td colspan="6">
+
+가로거더 간격의 2배$`+`$3&#46;0 m
+
+</td></tr><tr> <td> 3 </td> <td colspan="3"> 연속 상판 부재에 의해 재하된 가로거더 </td> <td colspan="6"> 주거더의 지간 또는 가로거더 지간의 2배 중 작은 값 </td></tr><tr> <td> 4 </td> <td colspan="3"> 단부 가로거더 </td> <td colspan="6"> 4.0 m </td></tr><tr> <td> 5 </td> <td colspan="3"> 상판 슬라브 </td> <td colspan="6"> 각각의 주 지간 방향에 대하여 번호 1-4에 해당하는 값 </td></tr><tr> <td> 6 </td> <td colspan="3"> 캔틸레버로 된 가로거더 </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 7 </td> <td colspan="3"> 캔틸레버로 된 레일베어러 </td> <td colspan="6"> 0.50m </td></tr><tr> <td> 8 </td> <td colspan="3"> 오직 가로거더에 의해서만 재하된 서스펜션 바(Suspension Bars) 또는 지지(Supports)  </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 9 </td> <td colspan="3"> 박스거더 돌출(Box Girder Overhang) </td> <td colspan="6">
+
+2$`x`$돌출 폭
+
+</td></tr><tr> <td> 10 </td> <td colspan="3"> 박스거더 슬라브 </td> <td colspan="6"> 복부 사이 거리 </td></tr><tr> <td colspan="10"> 주거더 </td></tr><tr> <td> 11 </td> <td rowspan="3"> 거더 </td> <td colspan="2"> 2개 지지점 위에서 </td> <td colspan="6"> 주거더의 지간 </td></tr><tr> <td> 12 </td> <td colspan="2" rowspan="2">
+
+n개 지간에 걸쳐서 연속 $`L_m = \frac{1}{n} (L_1 + L_2 ... + L_n)`$
+
+</td> <td>   </td> <td> 2 </td> <td> 3 </td> <td> 4 </td> <td> 5 </td> <td> 지간 </td></tr><tr> <td>   </td> <td> Lc </td> <td> 1.2 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td> <td>
+
+$`x`$Lm (최소 Lmax)
+
+</td></tr><tr> <td> 13 </td> <td colspan="2" rowspan="2"> 캔틸레버/ 현수(Suspended) 지간 교량 </td> <td> 캔틸레버 거더 </td> <td colspan="6"> 거더의 지간 </td></tr><tr> <td> 14 </td> <td> 현수 거더 </td> <td colspan="6"> 현수 거더의 지간 </td></tr><tr> <td> 15 </td> <td colspan="3"> 아치 </td> <td colspan="6"> 지간 절반 </td></tr><tr> <td> 16 </td> <td colspan="3"> 주거더 위에 침목을 바로 놓는 경우, 보와 이음매에 대하여 </td> <td colspan="6"> 주거더의 Lc </td></tr><tr> <td> 17 </td> <td colspan="9">
+
+교량 부재의 $`\overline{L}_c`$는 강기둥, 지지 뼈대(Support Frame), 가로보, 연결 조인트, 받침, 앵커, 주춧돌(Bed Stone) 등과 같은 부재들과 주춧돌과 벽돌 사이 및 받침 아래의 압력의 지지에 적용된다&#46;
+
+</td></tr><tr> <td> 18 </td> <td colspan="9">
+
+부재에서의 총 응력이 몇 몇 항들의 합인 경우, 각 상응하는 지지 함수, 즉, 상판 슬라브 또는 레일베어러 경우의 방정식은 만약, 그 단면이 주거더의 계산에 고려된다면, 총 응력의 각 항은 상응하는 특성치 지간 $`\overline{L}_c`$를 사용하여(4, 14번은 제외), 문제에 있어서의 운반 함수(Carrying Function)에 대한 동적 인자를 고려하여 계산되어야 한다&#46;
+
+</td></tr></tbody></table>
 
 (가) 상부구조, 강재 또는 콘크리트로 지지하는 기둥, 라멘구조의기둥, 그리고 일반적으로 일부 주 기초에 까지 이르는 구조부분도 확장 적용해야 할 필요가 있다.
 

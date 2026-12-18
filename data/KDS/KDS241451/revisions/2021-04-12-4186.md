@@ -226,7 +226,10 @@ KS F 2592 콘관입시험
 <td rowspan="6">
 지지력</td>
 <td rowspan="6">
-<code>\phi_r</code></td>
+
+$`\phi_r`$
+
+</td>
 <td>
 이론적방법(Munfakh 등, 2001), 점성토</td>
 <td>
@@ -266,7 +269,10 @@ KS F 2592 콘관입시험
 <td rowspan="5">
 활동</td>
 <td rowspan="4">
-<code>\phi_{\bar{r}}</code></td>
+
+$`\phi_{\bar{r}}`$
+
+</td>
 <td>
 사질토 위에 설치된 프리캐스트 콘크리트</td>
 <td>
@@ -292,7 +298,10 @@ KS F 2592 콘관입시험
 </tr>
 <tr>
 <td>
-<code>\phi_{ep}</code></td>
+
+$`\phi_{ep}`$
+
+</td>
 <td>
 활동에 저항하는 수동토압</td>
 <td>
@@ -314,7 +323,10 @@ KS F 2592 콘관입시험
 </tr>
 <tr>
 <td rowspan="5">
-외말뚝의 연직압축저항-동역학적 해석법과 정재하시험, <code>\phi_{dyn}</code></td>
+
+외말뚝의 연직압축저항&#45;동역학적 해석법과 정재하시험, $`\phi_{dyn}`$
+
+</td>
 <td>
 정재하시험에 의해 항타관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로서 항타관리를 수행함  </td>
 <td>
@@ -358,7 +370,10 @@ Engineering News Record 공식 </td>
 현장 정재하시험
 수행횟수</td>
 <td colspan="3">
-저항계수, <code>\phi_0</code></td>
+
+저항계수, $`\phi_0`$
+
+</td>
 </tr>
 <tr>
 <td colspan="3">
@@ -526,14 +541,15 @@ Engineering News Record 공식 </td>
 </tr>
 <tr>
 <td rowspan="3">
-외말뚝의 연직압축저항력-정역학적 해석법과 정재하시험, <code>\phi_{stat}</code></td>
+
+외말뚝의 연직압축저항력&#45;정역학적 해석법과 정재하시험, $`\phi_{stat}`$
+
+</td>
 <td>
-주면마찰력과 선단지지: 점성토와 혼합토
-  <code>\alpha</code> 방법 (Tomlinson, 1987; Skempton, 1951)
-  <code>\beta</code> 방법 (Esrig과 Kirby, 1979; Skempton, 1951)
-  <code>\lambda</code> 방법 (Vijayvergiya와 Focht, 1972; Skempton, 1951)
- 정역학적 저항력공식 (한국지반공학회, 2009): 선단부 SPT N 값 50 미만
- 정역학적 저항력공식 (한국지반공학회, 2009): 선단부 SPT N 값 50 이상</td>
+
+주면마찰력과 선단지지: 점성토와 혼합토   $`\alpha`$ 방법 (Tomlinson, 1987; Skempton, 1951)   $`\beta`$ 방법 (Esrig과 Kirby, 1979; Skempton, 1951)   $`\lambda`$ 방법 (Vijayvergiya와 Focht, 1972; Skempton, 1951)  정역학적 저항력공식 (한국지반공학회, 2009): 선단부 SPT N 값 50 미만  정역학적 저항력공식 (한국지반공학회, 2009): 선단부 SPT N 값 50 이상
+
+</td>
 <td>
 
 0.35
@@ -568,7 +584,10 @@ CPT 방법 (Schmertmann)
 </tr>
 <tr>
 <td>
-블록파괴, <code>\phi_{tx}</code></td>
+
+블록파괴, $`\phi_{tx}`$
+
+</td>
 <td>
 점성토</td>
 <td>
@@ -576,15 +595,15 @@ CPT 방법 (Schmertmann)
 </tr>
 <tr>
 <td>
-외말뚝의 인발저항력, <code>\phi_u</code><code>\phi_{up}</code></td>
+
+외말뚝의 인발저항력, $`\phi_u`$$`\phi_{up}`$
+
+</td>
 <td>
-Nordlund 방법
-<code>\alpha</code> 방법
-<code>\beta</code> 방법
-<code>\lambda</code> 방법
-SPT 방법
-CPT 방법
-재하시험</td>
+
+Nordlund 방법 $`\alpha`$ 방법 $`\beta`$ 방법 $`\lambda`$ 방법 SPT 방법 CPT 방법 재하시험
+
+</td>
 <td>
 0.35
 0.25
@@ -596,7 +615,10 @@ CPT 방법
 </tr>
 <tr>
 <td>
-무리말뚝의 인발저항력, <code>\phi_{ug}</code></td>
+
+무리말뚝의 인발저항력, $`\phi_{ug}`$
+
+</td>
 <td>
 사질토와 점성토</td>
 <td>
@@ -620,8 +642,10 @@ CPT 방법
 </tr>
 <tr>
 <td>
-말뚝의 항타
-관입성 분석, <code>\phi_{da}</code></td>
+
+말뚝의 항타 관입성 분석, $`\phi_{da}`$
+
+</td>
 <td colspan="2">
 강관말뚝 (6.5.4.2KDS 24 14 31:2016(4.1.4.2)  참조)
 콘크리트 말뚝 (5.2.3.2KDS 24 14 31:2016(4.1.4.2)  참조)</td>
@@ -642,11 +666,17 @@ CPT 방법
 </tr>
 <tr>
 <td rowspan="10">
-외말뚝의 연직압축 저항, <code>\phi_{stat}</code></td>
+
+외말뚝의 연직압축 저항, $`\phi_{stat}`$
+
+</td>
 <td>
 점성토의 주면마찰력</td>
 <td>
-<code>\alpha</code>방법(O'Neill과 Reese, 1999)</td>
+
+$`\alpha`$방법(O'Neill과 Reese, 1999)
+
+</td>
 <td>
 0.45</td>
 </tr>
@@ -662,7 +692,10 @@ CPT 방법
 <td>
 사질토의 주면마찰력</td>
 <td>
-<code>\beta</code> 방법(O'Neill과 Reese, 1999)</td>
+
+$`\beta`$ 방법(O'Neill과 Reese, 1999)
+
+</td>
 <td>
 0.55</td>
 </tr>
@@ -729,11 +762,17 @@ AASHTO(1996)</td>
 </tr>
 <tr>
 <td rowspan="3">
-외말뚝의 인발저항력, <code>\phi_u</code><code>\phi_{up}</code></td>
+
+외말뚝의 인발저항력, $`\phi_u`$$`\phi_{up}`$
+
+</td>
 <td>
 점성토</td>
 <td>
-<code>\alpha</code> 방법(O'Neill과 Reese, 1999)</td>
+
+$`\alpha`$ 방법(O'Neill과 Reese, 1999)
+
+</td>
 <td>
 0.35</td>
 </tr>
@@ -741,7 +780,10 @@ AASHTO(1996)</td>
 <td>
 사질토</td>
 <td>
-<code>\beta</code> 방법(O'Neill과 Reese, 1999)</td>
+
+$`\beta`$ 방법(O'Neill과 Reese, 1999)
+
+</td>
 <td>
 0.45</td>
 </tr>
@@ -764,7 +806,10 @@ Carter와 Kulhawy (1988)</td>
 </tr>
 <tr>
 <td>
-블록파괴, <code>\phi_{tx}</code></td>
+
+블록파괴, $`\phi_{tx}`$
+
+</td>
 <td colspan="2">
 점성토</td>
 <td>
@@ -780,7 +825,10 @@ Carter와 Kulhawy (1988)</td>
 </tr>
 <tr>
 <td>
-정재하시험(압축), <code>\phi_{road}</code></td>
+
+정재하시험(압축), $`\phi_{road}`$
+
+</td>
 <td colspan="2">
 모든 재료</td>
 <td>
@@ -789,7 +837,10 @@ Carter와 Kulhawy (1988)</td>
 </tr>
 <tr>
 <td>
-정재하시험(인발), <code>\phi_{upload}</code></td>
+
+정재하시험(인발), $`\phi_{upload}`$
+
+</td>
 <td colspan="2">
 모든 재료</td>
 <td>
@@ -1090,18 +1141,29 @@ $`q_c`$ = 콘 관입저항력(MPa)
 <td>
 값의 전형적인 범위</td>
 <td rowspan="2">
-포아송 비
-<code>\nu</code></td>
+
+포아송 비 $`\nu`$
+
+</td>
 <td colspan="2">
-N값을 이용한 <code>E_s</code>의 산정</td>
+
+N값을 이용한 $`E_s`$의 산정
+
+</td>
 </tr>
 <tr>
 <td>
-탄성계수, <code>E_s</code>(MPa)</td>
+
+탄성계수, $`E_s`$(MPa)
+
+</td>
 <td>
 흙의 종류</td>
 <td>
-<code>E_s</code>(MPa)</td>
+
+$`E_s`$(MPa)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1131,19 +1193,10 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 
 사질토질의 자갈과 자갈</td>
 <td>
-0.4<code>N_1</code>
 
+0&#46;4$`N_1`$ 0&#46;7$`N_1`$ 1&#46;0$`N_1`$ 1&#46;1$`N_1`$
 
-
-0.7<code>N_1</code>
-
-
-
-1.0<code>N_1</code>
-
-
-
-1.1<code>N_1</code></td>
+</td>
 </tr>
 <tr>
 <td>
@@ -1159,8 +1212,10 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 사질토질의 자갈과 자갈
  </td>
 <td>
-1.1<code>N_1</code>
- </td>
+
+1&#46;1$`N_1`$  
+
+</td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -1177,7 +1232,10 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 
 0.25</td>
 <td colspan="2">
-<code>S_u</code>을 이용한 <code>E_s</code>의 산정</td>
+
+$`S_u`$을 이용한 $`E_s`$의 산정
+
+</td>
 </tr>
 <tr>
 <td rowspan="2">
@@ -1185,10 +1243,10 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 중간정도 굳거나 굳은 점성토
 매우 굳은 점성토</td>
 <td rowspan="2">
- 400<code>S_u</code>~1000<code>S_u</code>
-1500<code>S_u</code>~2400<code>S_u</code>
 
-3000<code>S_u</code>~4000<code>S_u</code></td>
+ 400$`S_u`$&#126;1000$`S_u`$ 1500$`S_u`$&#126;2400$`S_u`$ 3000$`S_u`$&#126;4000$`S_u`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1224,13 +1282,19 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 
 0.3~0.4</td>
 <td colspan="2">
-<code>a_c</code>을 이용한 <code>E_s</code>의 산정</td>
+
+$`a_c`$을 이용한 $`E_s`$의 산정
+
+</td>
 </tr>
 <tr>
 <td>
 사질토질의 흙</td>
 <td>
-4<code>a_c</code></td>
+
+4$`a_c`$
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -1244,9 +1308,15 @@ N값을 이용한 <code>E_s</code>의 산정</td>
 <td>
 L/B</td>
 <td>
-연성, <code>\beta_z</code> (평균)</td>
+
+연성, $`\beta_z`$ (평균)
+
+</td>
 <td>
-강성, <code>\beta_z</code></td>
+
+강성, $`\beta_z`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1478,7 +1548,10 @@ $`\alpha_E = 0.0231(RQD) - 1.32 \ge 0.15`$             (3.2.17)
 <td rowspan="2">
 암석 종류의 번호</td>
 <td colspan="3">
-포아송비, <code>\nu</code></td>
+
+포아송비, $`\nu`$
+
+</td>
 <td rowspan="2">
 평균 오차</td>
 </tr>
@@ -1714,7 +1787,10 @@ $`\alpha_E = 0.0231(RQD) - 1.32 \ge 0.15`$             (3.2.17)
 <td rowspan="2">
 암석 종류의 번호</td>
 <td colspan="3">
-탄성계수, <code>E_0</code> (<code>MPa \times 10^3</code>)</td>
+
+탄성계수, $`E_0`$ ($`MPa \times 10^3`$)
+
+</td>
 <td rowspan="2">
 평균 오차</td>
 </tr>
@@ -2177,16 +2253,27 @@ $`N_{\gamma m}`$ = 지반공학적 수정 지지력계수
 
 <table>
 <caption>
-표 3.2-5 여러 가지 지하수위에 대한 <code>C_{d1}</code>, <code>C_{d2}</code> 계수
+
+표 3&#46;2&#45;5 여러 가지 지하수위에 대한 $`C_{d1}`$, $`C_{d2}`$ 계수
+
 </caption>
 <tbody>
 <tr>
 <td>
-<code>D_y</code></td>
+
+$`D_y`$
+
+</td>
 <td>
-<code>C_{d1}</code></td>
+
+$`C_{d1}`$
+
+</td>
 <td>
-<code>C_{d2}</code></td>
+
+$`C_{d2}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2198,7 +2285,10 @@ $`N_{\gamma m}`$ = 지반공학적 수정 지지력계수
 </tr>
 <tr>
 <td>
-<code>D_i</code></td>
+
+$`D_i`$
+
+</td>
 <td>
 0.5</td>
 <td>
@@ -2206,7 +2296,10 @@ $`N_{\gamma m}`$ = 지반공학적 수정 지지력계수
 </tr>
 <tr>
 <td>
- 1.5<code>B</code> + <code>D_f</code></td>
+
+ 1&#46;5$`B`$ &#43; $`D_f`$
+
+</td>
 <td>
 1.0</td>
 <td>
@@ -2249,16 +2342,27 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-6 사질토 위 기초의 지지력계수 <code>N_\gamma</code>, <code>N_c</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;6 사질토 위 기초의 지지력계수 $`N_\gamma`$, $`N_c`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td>
-마찰각, <code>\phi_f</code>(°)</td>
+
+마찰각, $`\phi_f`$(°)
+
+</td>
 <td>
-<code>N_\gamma</code></td>
+
+$`N_\gamma`$
+
+</td>
 <td>
-<code>N_c</code></td>
+
+$`N_c`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2345,24 +2449,44 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-7 사질토 위 기초의 형상계수 <code>s_c</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;7 사질토 위 기초의 형상계수 $`s_c`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-마찰각, <code>\phi_f</code>(°)</td>
+
+마찰각, $`\phi_f`$(°)
+
+</td>
 <td colspan="4">
-<code>s_c</code></td>
+
+$`s_c`$
+
+</td>
 </tr>
 <tr>
 <td>
-<code>L/B=1</code></td>
+
+$`L/B=1`$
+
+</td>
 <td>
-<code>L/B=2</code></td>
+
+$`L/B=2`$
+
+</td>
 <td>
-<code>L/B=5</code></td>
+
+$`L/B=5`$
+
+</td>
 <td>
-<code>L/B=10</code></td>
+
+$`L/B=10`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2489,14 +2613,22 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-8 사질토 위 기초의 형상계수 <code>s_{\gamma}</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;8 사질토 위 기초의 형상계수 $`s_{\gamma}`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td>
-<code>L/B</code></td>
+
+$`L/B`$
+
+</td>
 <td>
-<code>s_{\gamma}</code></td>
+
+$`s_{\gamma}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2527,27 +2659,49 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-9 사질토 위 정사각형 기초의 압축계수 <code>c_{\gamma}</code>, <code>c_{q}</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;9 사질토 위 정사각형 기초의 압축계수 $`c_{\gamma}`$, $`c_{q}`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-상대밀도,
-<code>D_{r}</code>(%)</td>
+
+상대밀도, $`D_{r}`$(%)
+
+</td>
 <td rowspan="2">
-마찰각, <code>\phi_f</code>(°)</td>
+
+마찰각, $`\phi_f`$(°)
+
+</td>
 <td colspan="4">
-<code>c_{\gamma}=c_{q}</code> </td>
+
+$`c_{\gamma}=c_{q}`$ 
+
+</td>
 </tr>
 <tr>
 <td>
-<code>\begin{array}{c} q=0.024 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.024 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.048 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.048 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.096 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.096 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.192 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.192 \\ MPa \end{array}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2666,27 +2820,49 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-10 사질토 위 띠 기초의 압축계수 <code>c_{\gamma}</code>, <code>c_{q}</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;10 사질토 위 띠 기초의 압축계수 $`c_{\gamma}`$, $`c_{q}`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-상대밀도,
-<code>D_{r}</code>(%)</td>
+
+상대밀도, $`D_{r}`$(%)
+
+</td>
 <td rowspan="2">
-마찰각, <code>\phi_f</code>(°)</td>
+
+마찰각, $`\phi_f`$(°)
+
+</td>
 <td colspan="4">
-<code>c_{\gamma}=c_{q}</code></td>
+
+$`c_{\gamma}=c_{q}`$
+
+</td>
 </tr>
 <tr>
 <td>
-<code>\begin{array}{c} q=0.024 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.024 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.048 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.048 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.096 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.096 \\ MPa \end{array}`$
+
+</td>
 <td>
-<code>\begin{array}{c} q=0.192 \\ MPa \end{array}</code></td>
+
+$`\begin{array}{c} q=0.192 \\ MPa \end{array}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2805,28 +2981,45 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-11 기초 폭 방향으로 하중이 경사졌을 때의 경사하중계수 <code>i_\gamma</code>, <code>i_c</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;11 기초 폭 방향으로 하중이 경사졌을 때의 경사하중계수 $`i_\gamma`$, $`i_c`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<code>E/V</code></td>
+
+$`E/V`$
+
+</td>
 <td colspan="3">
-<code>i_\gamma</code></td>
+
+$`i_\gamma`$
+
+</td>
 <td colspan="3">
-<code>i_c</code></td>
+
+$`i_c`$
+
+</td>
 </tr>
 <tr>
 <td>
 띠</td>
 <td>
-<code>L/B=2</code></td>
+
+$`L/B=2`$
+
+</td>
 <td>
 정사각형</td>
 <td>
 띠</td>
 <td>
-<code>L/B=2</code></td>
+
+$`L/B=2`$
+
+</td>
 <td>
 정사각형</td>
 </tr>
@@ -3059,28 +3252,45 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-12 기초 길이 방향으로 하중이 경사졌을 때의 경사하중계수 <code>i_\gamma</code>, <code>i_c</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;12 기초 길이 방향으로 하중이 경사졌을 때의 경사하중계수 $`i_\gamma`$, $`i_c`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<code>E/V</code></td>
+
+$`E/V`$
+
+</td>
 <td colspan="3">
-<code>i_\gamma</code></td>
+
+$`i_\gamma`$
+
+</td>
 <td colspan="3">
-<code>i_c</code></td>
+
+$`i_c`$
+
+</td>
 </tr>
 <tr>
 <td>
 띠</td>
 <td>
-<code>L/B=2</code></td>
+
+$`L/B=2`$
+
+</td>
 <td>
 정사각형</td>
 <td>
 띠</td>
 <td>
-<code>L/B=2</code></td>
+
+$`L/B=2`$
+
+</td>
 <td>
 정사각형</td>
 </tr>
@@ -3313,16 +3523,27 @@ $`d_p`$ = 표 3.2-13에 제시된 깊이계수
 
 <table>
 <caption>
-표 3.2-13 사질토의 깊이계수 <code>d_c</code>(Barker 등, 1991)
+
+표 3&#46;2&#45;13 사질토의 깊이계수 $`d_c`$(Barker 등, 1991)
+
 </caption>
 <tbody>
 <tr>
 <td>
-마찰각, <code>\phi_f</code>(°)</td>
+
+마찰각, $`\phi_f`$(°)
+
+</td>
 <td>
-<code>D_f/B</code></td>
+
+$`D_f/B`$
+
+</td>
 <td>
-<code>d_c</code></td>
+
+$`d_c`$
+
+</td>
 </tr>
 <tr>
 <td rowspan="4">
@@ -3463,22 +3684,39 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 
 <table>
 <caption>
-표 3.2-14 정사각형 기초에 대한 하중경사계수, <code>R_i</code>
+
+표 3&#46;2&#45;14 정사각형 기초에 대한 하중경사계수, $`R_i`$
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="2">
-<code>E/V</code></td>
+
+$`E/V`$
+
+</td>
 <td colspan="3">
-하중경사계수, <code>R_i</code></td>
+
+하중경사계수, $`R_i`$
+
+</td>
 </tr>
 <tr>
 <td>
-<code>D_f/B=0</code></td>
+
+$`D_f/B=0`$
+
+</td>
 <td>
-<code>D_f/B=1</code></td>
+
+$`D_f/B=1`$
+
+</td>
 <td>
-<code>D_f/B=5</code></td>
+
+$`D_f/B=5`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -3605,14 +3843,22 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 
 <table>
 <caption>
-표 3.2-15 직사각형 기초에 대한 하중경사계수, <code>R_i</code>
+
+표 3&#46;2&#45;15 직사각형 기초에 대한 하중경사계수, $`R_i`$
+
 </caption>
 <tbody>
 <tr>
 <td rowspan="3">
-<code>E/V</code></td>
+
+$`E/V`$
+
+</td>
 <td colspan="3">
-하중경사계수, <code>R_i</code></td>
+
+하중경사계수, $`R_i`$
+
+</td>
 </tr>
 <tr>
 <td colspan="3">
@@ -3620,11 +3866,20 @@ $`v`$  = 표 3.2-14와 표 3.2-15의 H/V 비를 결정하기 위한 실제 수�
 </tr>
 <tr>
 <td>
-<code>D_f/B=0</code></td>
+
+$`D_f/B=0`$
+
+</td>
 <td>
-<code>D_f/B=1</code></td>
+
+$`D_f/B=1`$
+
+</td>
 <td>
-<code>D_f/B=5</code></td>
+
+$`D_f/B=5`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -3913,7 +4168,10 @@ $`R_1`$ = 표 3.2-14와 표 3.2-15에 나타낸 하중경사 보정계수
 <td>
 연경도 또는 밀도</td>
 <td>
-(<code>p_L</code>-<code>p_0</code>) (MPa)</td>
+
+($`p_L`$&#45;$`p_0`$) (MPa)
+
+</td>
 <td>
 등급(class)</td>
 </tr>
@@ -4444,15 +4702,27 @@ $`\beta`$  = 그림 3.3-3에서 제시한 계수
 <tbody>
 <tr>
 <td rowspan="2">
-<code>OCR</code></td>
+
+$`OCR`$
+
+</td>
 <td colspan="2">
-<code>\beta</code></td>
+
+$`\beta`$
+
+</td>
 </tr>
 <tr>
 <td>
-<code>PI = 30</code></td>
+
+$`PI = 30`$
+
+</td>
 <td>
-<code>PI = 50</code></td>
+
+$`PI = 50`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -4496,8 +4766,10 @@ $`\beta`$  = 그림 3.3-3에서 제시한 계수
 </tr>
 <tr>
 <td colspan="3">
-*<code>\beta</code>가 한계 값인
-2.0을 초과</td>
+
+&#42;$`\beta`$가 한계 값인 2&#46;0을 초과
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -4876,7 +5148,9 @@ $`n_h`$ = 표 3.3-1에 규정된 사질토의 깊이에 따른 탄성계수 증�
 
 <table>
 <caption>
-표 3.3-1 사질토의 깊이에 따른 탄성계수의 증가 비 <code>n_k</code>(MPa/mm)
+
+표 3&#46;3&#45;1 사질토의 깊이에 따른 탄성계수의 증가 비 $`n_k`$(MPa/mm)
+
 </caption>
 <tbody>
 <tr>
@@ -4891,9 +5165,15 @@ $`n_h`$ = 표 3.3-1에 규정된 사질토의 깊이에 따른 탄성계수 증�
 <td>
 느슨</td>
 <td>
-<code>9.4\times 10^{-3}</code></td>
+
+$`9.4\times 10^{-3}`$
+
+</td>
 <td>
-<code>4.7\times 10^{-3}</code></td>
+
+$`4.7\times 10^{-3}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -5155,14 +5435,22 @@ $`f_c'`$ = 콘크리트 압축강도(MPa)
 
 <table>
 <caption>
-표 3.4-1 감소계수 <code>\alpha_B</code>(O'Neill과 Reese(1999))
+
+표 3&#46;4&#45;1 감소계수 $`\alpha_B`$(O'Neill과 Reese(1999))
+
 </caption>
 <tbody>
 <tr>
 <td>
-<code>E_m/E_i;</code></td>
+
+$`E_m/E_i;`$
+
+</td>
 <td>
-<code>\alpha_B</code></td>
+
+$`\alpha_B`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -5253,8 +5541,10 @@ E</td>
 실험실 규격 시료상으로 절리가 없음
 CSIR 등급: RMR=100</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 7.00
 1.00</td>
@@ -5278,8 +5568,10 @@ Tightly interlocking undisturbed rock with unweathered joints at
 절리가 풍화되지 않고, 단단히 결속된 불교란 상태(900~3000mm 크기에서)
 CSIR 등급: RMR=85</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 2.40
 0.082</td>
@@ -5303,8 +5595,10 @@ CSIR 등급: RMR=85</td>
 교란된 상태(900~3000mm 크기에서)
 CSIR 등급: RMR=65</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 0.575
 0.00293</td>
@@ -5327,8 +5621,10 @@ CSIR 등급: RMR=65</td>
 보통 정도 풍화된 절리를 다수 가지는 상태 (간격 300~900mm)
 CSIR 등급: RMR=44</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 0.128
 0.00009</td>
@@ -5351,8 +5647,10 @@ CSIR 등급: RMR=44</td>
 50~300mm 간격의 풍화된 절리가 많고 비지(gouge)가 있는 상태; clean compacted waste rock.
 CSIR 등급: RMR=23</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 0.0029
 3×10-6</td>
@@ -5375,8 +5673,10 @@ CSIR 등급: RMR=23</td>
 간격 50mm 미만의 절리가 매우 많고 비지가 있음. Waste rock with fines.
 CSIR 등급: RMR=3</td>
 <td>
-<code>m</code>
-<code>s</code></td>
+
+$`m`$ $`s`$
+
+</td>
 <td>
 0.007
 1×10-7</td>
@@ -6072,14 +6372,19 @@ $`R_c`$ = 3.9.6.4(1)의 보강재 점유율
 
 <table>
 <caption>
-표 3.9-1 크기효과 보정계수, <code>\alpha</code>의 기본값
+
+표 3&#46;9&#45;1 크기효과 보정계수, $`\alpha`$의 기본값
+
 </caption>
 <tbody>
 <tr>
 <td>
 보강재 형태</td>
 <td>
-<code>\alpha</code>의 기본값</td>
+
+$`\alpha`$의 기본값
+
+</td>
 </tr>
 <tr>
 <td>
@@ -6309,7 +6614,10 @@ GRI 테스트 방법 GG7</td>
 단위면적당 무게
 (ASTM D5261)</td>
 <td>
-최소 270<code>g/m^2</code></td>
+
+최소 270$`g/m^2`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -6371,7 +6679,9 @@ $`RF_D`$ = 화학적 및 생물학적인 성능저하로 인한 보강재의 파
 
 <table>
 <caption>
-표 3.9-3 토목섬유 극한 한계 상태 강도 감소 계수, <code>RF</code>에 대한 기본과 최솟값
+
+표 3&#46;9&#45;3 토목섬유 극한 한계 상태 강도 감소 계수, $`RF`$에 대한 기본과 최솟값
+
 </caption>
 <tbody>
 <tr>
@@ -6384,7 +6694,10 @@ $`RF_D`$ = 화학적 및 생물학적인 성능저하로 인한 보강재의 파
 <td>
 모든 적용 사례, 그러나 Elias 등(2001) Elias(2000)에 따라 시험 시방 자료가 있는 경우</td>
 <td>
-모든 감소계수는 물품시방자료에 기초를 둔다. <code>RF_{ID}</code>와 <code>RF_D</code> 둘 다 1.1보다 작지 않다.</td>
+
+모든 감소계수는 물품시방자료에 기초를 둔다&#46; $`RF_{ID}`$와 $`RF_D`$ 둘 다 1&#46;1보다 작지 않다&#46;
+
+</td>
 </tr>
 <tr>
 <td>

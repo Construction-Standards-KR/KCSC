@@ -228,9 +228,17 @@ $`R_r`$     = 계수저항 : 콘크리트 부재에 대하여는 $`R_r = R\{\phi
 
 (3)케이블교량의 설계수명 기간 중에 보수, 보강 혹은 교체가 가능한 부재에 대해서는 설계단계에서 설계자에 의해 보수, 보강 혹은 교체하도록 계획된 부재에 한하여 4.1.6을 통해 조정된 목표신뢰도지수에 상응하는 저항수정계수를 적용할 수 있다. 케이블부재를 제외한 여러 부재들의 사용수명에 따른 저항수정계수는 1등급 케이블교량과 특등급 케이블교량에 대하여 각각 아래의 표 4.1-5와 표 4.1-6에 정의되어 있다.
 
-<table><caption>표 4.1-5 부재의 사용수명에 따른 저항수정계수 - 1등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<code>\phi_{rm}</code>) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="2"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="2"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
+<table><caption>표 4.1-5 부재의 사용수명에 따른 저항수정계수 - 1등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2">
 
-<table><caption>표 4.1-6 부재의 사용수명에 따른 저항수정계수 - 특등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2"> 저항수정계수 (<code>\phi_{rm}</code>) </td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="3"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.95 </td> <td> 0.95 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.05 1.03 1.01 </td> <td> 1.05 1.03 1.01 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="3"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.90 </td> <td> 0.90 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.04 1.01 0.96 </td> <td> 1.10 1.07 1.02 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
+저항수정계수 ($`\phi_{rm}`$)
+
+</td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="2"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="2"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 부부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
+
+<table><caption>표 4.1-6 부재의 사용수명에 따른 저항수정계수 - 특등급 케이블교량</caption><tbody><tr> <td rowspan="2"> 한계상태 (하중조합) </td> <td colspan="2" rowspan="2"> 부재 종류 </td> <td rowspan="2"> 부재 사용수명 </td> <td colspan="2">
+
+저항수정계수 ($`\phi_{rm}`$)
+
+</td></tr><tr> <td> 설계수명 100년 기준 </td> <td> 설계수명 200년 기준 </td></tr><tr> <td rowspan="3"> 극한한계상태  하중조합  I, II, IV, V, Ⅶ </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.95 </td> <td> 0.95 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.05 1.03 1.01 </td> <td> 1.05 1.03 1.01 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.07 1.05 1.03 </td> <td> 1.07 1.05 1.03 </td></tr><tr> <td rowspan="3"> 극한한계상태 하중조합  III, VI </td> <td rowspan="2"> 주부재 </td> <td> 영구부재 </td> <td> 설계수명 </td> <td> 0.90 </td> <td> 0.90 </td></tr><tr> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.04 1.01 0.96 </td> <td> 1.10 1.07 1.02 </td></tr><tr> <td> 부부재 </td> <td> 보수가능부재 교체가능부재 </td> <td> 20년 30년 50년 </td> <td> 1.15 1.11 1.06 </td> <td> 1.23 1.18 1.13 </td></tr></tbody></table>
 
 (4)케이블부재에 대하여 극한한계상태에 대한 저항수정계수는 아래에 제시된 값을 사용한다.
 
@@ -240,7 +248,35 @@ $`R_r`$     = 계수저항 : 콘크리트 부재에 대하여는 $`R_r = R\{\phi
 
 이 기준의 4.1.6(4)에서 명시한 바와 같이, 발주자의 동의가 있을 경우 설계자는 현수교 주 케이블에 대하여 6.4~7.0 사이의 값을, 현수교 행어로프와 사장교 케이블에 대하여 5.2~6.0 사이의 값을 선택할 수 있다. 이러한 경우 표 4.1-7에 따라 각각의 목표신뢰도지수에 상응하도록 설정된 저항수정계수를 적용할 수 있다.
 
-<table><caption>표 4.1-7 목표신뢰도지수에 따른 저항수정계수(<code>\phi_{rm}</code>)</caption><tbody><tr> <td colspan="3"> 현수교 주 케이블 </td> <td colspan="3"> 현수교 행어로프/사장교 케이블 </td></tr><tr> <td> <code>\theta</code>=6.4 </td> <td> <code>\theta</code>=6.7 </td> <td> <code>\theta</code>=7.0 </td> <td> <code>\theta</code>=5.2 </td> <td> <code>\theta</code>=5.6 </td> <td> <code>\theta</code>=6.0 </td></tr><tr> <td> 0.74 </td> <td> 0.71 </td> <td> 0.68 </td> <td> 0.84 </td> <td> 0.79 </td> <td> 0.75 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;7 목표신뢰도지수에 따른 저항수정계수($`\phi_{rm}`$)
+
+</caption><tbody><tr> <td colspan="3"> 현수교 주 케이블 </td> <td colspan="3"> 현수교 행어로프/사장교 케이블 </td></tr><tr> <td>
+
+$`\theta`$&#61;6&#46;4
+
+</td> <td>
+
+$`\theta`$&#61;6&#46;7
+
+</td> <td>
+
+$`\theta`$&#61;7&#46;0
+
+</td> <td>
+
+$`\theta`$&#61;5&#46;2
+
+</td> <td>
+
+$`\theta`$&#61;5&#46;6
+
+</td> <td>
+
+$`\theta`$&#61;6&#46;0
+
+</td></tr><tr> <td> 0.74 </td> <td> 0.71 </td> <td> 0.68 </td> <td> 0.84 </td> <td> 0.79 </td> <td> 0.75 </td></tr></tbody></table>
 
 ##### 4.1.7.4 극단상황한계상태
 

@@ -176,9 +176,33 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 (5) 부분용입 그루브용접의 공칭강도는 용접축에 평행으로 작용하는 인장 또는 압축에 대해서는 고려할 필요가 없으며, 그 외의 경우에는 토목구조물은 표 4.1-7, 건축구조물은 표 4.1-8에 따른다.
 
-<table><caption>표 4.1-3 판두께에 따른 부분용입용접(PJP)의 최소 유효목두께</caption><tbody><tr> <td> 연결부(접합부)의 얇은쪽 소재 두께 <code>\hat{t}</code>(mm) </td> <td> 최소 유효목두께(mm) </td></tr><tr> <td>  <code>\hat{i}</code>≦6 6 ＜<code>\hat{i}</code>≦13 13＜<code>\hat{i}</code>≦19 19＜<code>\hat{i}</code>≦38 38＜<code>\hat{i}</code>≦57 57＜<code>\hat{i}</code>≦150  <code>\hat{i}</code>＞150 </td> <td> 3 5 6 8 10 13 16 </td></tr></tbody></table>
+<table><caption>표 4.1-3 판두께에 따른 부분용입용접(PJP)의 최소 유효목두께</caption><tbody><tr> <td>
 
-<table><caption>표 4.1-4 용접방법에 따른 부분용입그루브용접의 유효목두께</caption><tbody><tr> <td> 용접방법  </td> <td> 용접자세 F(하향) H(수평) V(수직) OH(상향) </td> <td> 그루브 형상 및 개선각도 </td> <td> 유효목두께 </td></tr><tr> <td> 실드메탈 아크용접 (SMAW) 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 모든 자세 </td> <td> J 또는 U 그루브, 60<code>o</code> V 그루브 </td> <td rowspan="3"> 그루브 깊이 </td></tr><tr> <td> 서브머지드 아크용접 (SAW) </td> <td> 아래보기 자세(F) </td> <td> J 또는 U 그루브,  60<code>o</code> 베벨 또는 V 그루브 </td></tr><tr> <td> 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 아래보기 자세(F) 수평 자세(H) </td> <td> 45<code>o</code> 베벨 </td></tr><tr> <td> 실드메탈 아크용접 (SMAW) </td> <td> 모든 자세 </td> <td rowspan="2"> 45<code>o</code> 베벨 </td> <td rowspan="2"> 그루브 깊이에서 3mm 공제 </td></tr><tr> <td> 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 수직 자세(V) 위보기 자세(OH) </td></tr></tbody></table>
+연결부(접합부)의 얇은쪽 소재 두께 $`\hat{t}`$(mm)
+
+</td> <td> 최소 유효목두께(mm) </td></tr><tr> <td>
+
+$`\hat{i}`$≦6 6 ＜$`\hat{i}`$≦13 13＜$`\hat{i}`$≦19 19＜$`\hat{i}`$≦38 38＜$`\hat{i}`$≦57 57＜$`\hat{i}`$≦150 $`\hat{i}`$＞150
+
+</td> <td> 3 5 6 8 10 13 16 </td></tr></tbody></table>
+
+<table><caption>표 4.1-4 용접방법에 따른 부분용입그루브용접의 유효목두께</caption><tbody><tr> <td> 용접방법  </td> <td> 용접자세 F(하향) H(수평) V(수직) OH(상향) </td> <td> 그루브 형상 및 개선각도 </td> <td> 유효목두께 </td></tr><tr> <td> 실드메탈 아크용접 (SMAW) 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 모든 자세 </td> <td>
+
+J 또는 U 그루브, 60$`o`$ V 그루브
+
+</td> <td rowspan="3"> 그루브 깊이 </td></tr><tr> <td> 서브머지드 아크용접 (SAW) </td> <td> 아래보기 자세(F) </td> <td>
+
+J 또는 U 그루브, 60$`o`$ 베벨 또는 V 그루브
+
+</td></tr><tr> <td> 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 아래보기 자세(F) 수평 자세(H) </td> <td>
+
+45$`o`$ 베벨
+
+</td></tr><tr> <td> 실드메탈 아크용접 (SMAW) </td> <td> 모든 자세 </td> <td rowspan="2">
+
+45$`o`$ 베벨
+
+</td> <td rowspan="2"> 그루브 깊이에서 3mm 공제 </td></tr><tr> <td> 가스메탈 아크용접 (GMAW) 플럭스코어드 아크용접 (FCAW) </td> <td> 수직 자세(V) 위보기 자세(OH) </td></tr></tbody></table>
 
 <table><caption>표 4.1-5 플레어그루브용접의 유효 목두께</caption><tbody><tr> <td colspan="3"> 플레어그루브용접의 유효목두께 </td></tr><tr> <td> 용접과정 </td> <td> 플레어베벨용접 </td> <td> 플레어V용접 </td></tr><tr> <td> 가스메탈 아크용접, 플럭스코어드 아크용접-G </td> <td> 5/8 R </td> <td> 3/4 R </td></tr><tr> <td> 실드메탈 아크용접, 플럭스코어드 아크용접-S </td> <td> 5/16 R </td> <td> 5/8 R </td></tr><tr> <td> 서브머지드 아크용접 </td> <td> 5/16 R </td> <td> 1/2 R </td></tr><tr> <td colspan="3"> 주) 반경이 1 0 mm 이내(R＜10 mm)인 플레어베벨용접의 경우, 민면으로(평평하게) 채운  조인트에 보강필릿용접만을 사용한다. R＝접합 표면의 반경(강관의 경우 2t로 산정할 수 있다.) </td></tr></tbody></table>
 
@@ -198,9 +222,25 @@ captured_blocks_sha256: "5b3fd4e3aaee3966bcac3f565adbfe076526648b6e0d15f2f5a403b
 
 (1) 필릿용접의 최소치수는 건축구조물의 경우 표 4.1-6(a)에 따르고, 토목구조물의 경우 표 4.1-6(b)에 따른다.
 
-<table><caption>표 4.1-6(a) 건축구조물 필릿용접의 최소치수 (mm)</caption><tbody><tr> <td> 연결부(접합부)의 얇은 쪽 소재 두께 <code>t</code> </td> <td> 필릿용접의 최소치수  </td></tr><tr> <td>  <code>t &lt; 6</code>  <code>6 \le t &lt; 13</code> <code>13 \le t &lt; 20</code> <code>20 \le t</code> </td> <td> 3 5 6 8 </td></tr></tbody></table>
+<table><caption>표 4.1-6(a) 건축구조물 필릿용접의 최소치수 (mm)</caption><tbody><tr> <td>
 
-<table><caption>표 4.1-6(b) 토목구조물 필릿용접의 최소치수 (mm)</caption><tbody><tr> <td> 연결부(접합부)의 두꺼운 쪽 소재 두께 <code>t</code> </td> <td> 필릿용접의 최소치수  </td></tr><tr> <td>  <code>t \le 20</code> <code>t &gt; 20</code> </td> <td> 6 8 </td></tr></tbody></table>
+연결부(접합부)의 얇은 쪽 소재 두께 $`t`$
+
+</td> <td> 필릿용접의 최소치수  </td></tr><tr> <td>
+
+$`t < 6`$ $`6 \le t < 13`$ $`13 \le t < 20`$ $`20 \le t`$
+
+</td> <td> 3 5 6 8 </td></tr></tbody></table>
+
+<table><caption>표 4.1-6(b) 토목구조물 필릿용접의 최소치수 (mm)</caption><tbody><tr> <td>
+
+연결부(접합부)의 두꺼운 쪽 소재 두께 $`t`$
+
+</td> <td> 필릿용접의 최소치수  </td></tr><tr> <td>
+
+$`t \le 20`$ $`t > 20`$
+
+</td> <td> 6 8 </td></tr></tbody></table>
 
 (2) 겹침이음의 필릿용접 최대치수 s는 연단이 용접되는 판의 두께  $`t_{\ddagger}`$에 대해서,
 
@@ -306,9 +346,137 @@ $`A_{we}`$：용접재의 유효면적, mm2
 
 $`\phi, F_{nBM}, F_{nw}`$ 값은 표 4.1-8에 따른다.
 
-<table><caption>표 4.1-7 용접부 응력의 공칭강도 (MPa)  </caption><tbody><tr> <td> 용접구분 </td> <td> 응력구분 </td> <td> 공칭강도 (<code>F_u</code>) </td> <td> 저항계수 (<code>\dot{\phi}</code>) </td></tr><tr> <td rowspan="4"> 완전용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 직각인 압축 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td rowspan="6"> 부분용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.8 </td></tr><tr> <td> 4.1.1.5(1)에 따른 기둥의 선단밀착접합부 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 4.1.1.5(2)에 따른 기둥 외의 선단밀착접합부 압축 </td> <td> <code>0.\dot{6} F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td> 선단밀착접합부 외의 압축 </td> <td> <code>0.58 F_u</code>1) </td> <td> 0.8 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 필릿용접 </td> <td> 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 플러그, 슬롯용접 </td> <td> 접합면에 평행한 전단 </td> <td> <code>0.\dot{6} F_u</code>1), 2) </td> <td> 0.75 </td></tr><tr> <td colspan="4"> 주 1) 용접부 모재의 인장강도이며, 언더매칭용접의 경우에는 용접재의 인장강도를 적용한다. 주 2) 인장강도 600MPa의 강종(HSB460)은 <code>0.56 F_u</code>, 800MPa의 강종(HSA650, HSB690)은 <code>0.45 F_u</code>을 적용하며, 인장강도가 이들 사이인 강종의 경우에는 보간법을 적용한다.  </td></tr></tbody></table>
+<table><caption>표 4.1-7 용접부 응력의 공칭강도 (MPa)  </caption><tbody><tr> <td> 용접구분 </td> <td> 응력구분 </td> <td>
 
-<table><caption>표 4.1-8 용접조인트 강도표</caption><tbody><tr> <td> 하중 유형 및 방향 </td> <td> 적용재료 </td> <td> <code>\phi</code> </td> <td> 공칭강도 <code>(F_{aw} F_{av})</code> (MPa) </td> <td> 유효면적 <code>(A_{aw} A_{av})</code> (mm2) </td> <td> 용접재 소요강도1), 2) </td></tr><tr> <td colspan="6"> 완전용입그루브용접 </td></tr><tr> <td> 용접선에 직교인장 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재가 사용되어야 한다. 뒷댐재가 남아 있는 T조인트와 모서리조인트는 노치인성 용접재를 사용한다(섭씨 4도에서 27J 이상의 CVN 인성값 이상). </td></tr><tr> <td> 용접선에 직교압축 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재 또는 이 보다 한단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td> <td> 매칭용접재 또는 이 보다 한단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 전단 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재를 사용해야 한다.3) </td></tr><tr> <td colspan="6"> 부분용입그루브용접(플레어V그루브용접, 플레어베벨그루브용접 포함) </td></tr><tr> <td rowspan="2"> 용접선에 직교인장 </td> <td> 모재 </td> <td> <code>\delta</code>=0.75 </td> <td> <code>F_L</code> </td> <td> 4.1.4 참조 </td> <td rowspan="10"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.80 </td> <td> 0.60<code>F_L</code> </td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td> 4.1.1.5(1)에 따라 설계된 기둥주각부와 기둥이음부의 압축 </td> <td colspan="4"> 해당 용접부 설계에서 압축응력은 고려하지 않아도 된다. </td></tr><tr> <td rowspan="2"> 기둥을 제외한 부재의 지압접합부의 압축  </td> <td> 모재 </td> <td> <code>\delta</code>=0.90 </td> <td> <code>F_1</code> </td> <td> 4.1.4 참조 </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.80 </td> <td> 0.60<code>F_L</code> </td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td rowspan="2"> 지압응력을 전달할 수 있도록 마감되지 않은 접합부의 압축 </td> <td> 모재 </td> <td> <code>\delta</code>=0.90 </td> <td> <code>F_1</code> </td> <td> 4.1.4 참조 </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.80 </td> <td> 0.90<code>F_L</code> </td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td></tr><tr> <td rowspan="2"> 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4에 따른다. </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.75 </td> <td> 0.60<code>F_L</code> </td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td colspan="6"> 필릿용접(구멍, 슬롯, 빗방향 T조인트 필릿 포함) </td></tr><tr> <td rowspan="2"> 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4 에 따른다. </td> <td rowspan="3"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.75 </td> <td> 0.60<code>F_L</code> </td> <td> 4.1.2.2.1 참조 </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td></tr><tr> <td colspan="6"> 플러그 및 슬롯 용접 </td></tr><tr> <td rowspan="2"> 유효면적의 접합면에 평행한 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4 에 따른다. </td> <td rowspan="2"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td> <code>\delta</code>=0.75 </td> <td> 0.60<code>F_L</code> </td> <td> 4.1.2.3.1 참조 </td></tr><tr> <td colspan="6"> 주 1) <code>F_L</code>는 용접재의 등급강도 곧 용접재의 인장강도이다.    2)원칙적으로 매칭용접재(matching weld metal)는 용접재의 인장강도가 모재의 인장강도와 같거나 거의 동등한 수준을 지칭한다. 일반적으로 용접재와 모재가 동일한 인장강도를 지녀도 용접재의 항복강도가 모재항복강도보다 크므로 보통 모재의 항복이 선행된다. 용접재의 인장강도가 모재의 인장강도를 상회/하회하는 경우 각각 오버매칭(overmatching), 언더매칭(undermatching)이라 칭한다. 용접재에서 ʻ1단계 강도ʼ는 70 MPa의 강도크기를 지칭하며, ʻ1단계 강도ʼ를 상회하는 오버매칭 용접재의 사용은 불필요한 열영향의 증대 등 부작용을 고려하여 권장되지 않는다. 그러나 국내외의 사례에서 보듯이 경험과 실험결과를 바탕으로 종종 오버매칭 용접재가 사용되기도 한다(예를 들어, 인장강도 350~400 MPa급 모재에 대해 인장강도 490 MPa급 용접재가 사용되고 있음).   3)전단하중을 전달하는 조립단면의 웨브와 플랜지 사이의 그루브용접부 또는 높은 구속이 우려되는 곳의 그루브용접부에는 언더매칭용접재를 사용할 수 있다. 이 방법을 적용할 경우에는 해당 용접부를 지정하여야 하고, 용접부의 설계에서 유효목두께는 모재두께로 하고, 강도저항계수는 <code>\delta</code>=0.8, 공칭강도는 0.6<code>F_L</code>를 적용한다. </td></tr></tbody></table>
+공칭강도 ($`F_u`$)
+
+</td> <td>
+
+저항계수 ($`\dot{\phi}`$)
+
+</td></tr><tr> <td rowspan="4"> 완전용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 직각인 압축 </td> <td colspan="2"> 모재와 동일 (4.1.2.1.1) </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td>
+
+$`0.\dot{6} F_u`$1)
+
+</td> <td> 0.8 </td></tr><tr> <td rowspan="6"> 부분용입 그루브용접 </td> <td> 용접축에 직각인 인장 </td> <td>
+
+$`0.\dot{6} F_u`$1), 2)
+
+</td> <td> 0.8 </td></tr><tr> <td> 4.1.1.5(1)에 따른 기둥의 선단밀착접합부 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 4.1.1.5(2)에 따른 기둥 외의 선단밀착접합부 압축 </td> <td>
+
+$`0.\dot{6} F_u`$1)
+
+</td> <td> 0.8 </td></tr><tr> <td> 선단밀착접합부 외의 압축 </td> <td>
+
+$`0.58 F_u`$1)
+
+</td> <td> 0.8 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 전단 </td> <td>
+
+$`0.\dot{6} F_u`$1), 2)
+
+</td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 필릿용접 </td> <td> 전단 </td> <td>
+
+$`0.\dot{6} F_u`$1), 2)
+
+</td> <td> 0.75 </td></tr><tr> <td> 용접축에 평행한 인장, 압축 </td> <td colspan="2"> 별도 검토하지 않음 </td></tr><tr> <td> 플러그, 슬롯용접 </td> <td> 접합면에 평행한 전단 </td> <td>
+
+$`0.\dot{6} F_u`$1), 2)
+
+</td> <td> 0.75 </td></tr><tr> <td colspan="4">
+
+주 1) 용접부 모재의 인장강도이며, 언더매칭용접의 경우에는 용접재의 인장강도를 적용한다&#46; 주 2) 인장강도 600MPa의 강종(HSB460)은 $`0.56 F_u`$, 800MPa의 강종(HSA650, HSB690)은 $`0.45 F_u`$을 적용하며, 인장강도가 이들 사이인 강종의 경우에는 보간법을 적용한다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 4.1-8 용접조인트 강도표</caption><tbody><tr> <td> 하중 유형 및 방향 </td> <td> 적용재료 </td> <td>
+
+$`\phi`$
+
+</td> <td>
+
+공칭강도 $`(F_{aw} F_{av})`$ (MPa)
+
+</td> <td>
+
+유효면적 $`(A_{aw} A_{av})`$ (mm2)
+
+</td> <td> 용접재 소요강도1), 2) </td></tr><tr> <td colspan="6"> 완전용입그루브용접 </td></tr><tr> <td> 용접선에 직교인장 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재가 사용되어야 한다. 뒷댐재가 남아 있는 T조인트와 모서리조인트는 노치인성 용접재를 사용한다(섭씨 4도에서 27J 이상의 CVN 인성값 이상). </td></tr><tr> <td> 용접선에 직교압축 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재 또는 이 보다 한단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td> <td> 매칭용접재 또는 이 보다 한단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 전단 </td> <td colspan="4"> 용접조인트 강도는 모재에 의해 제한된다. </td> <td> 매칭용접재를 사용해야 한다.3) </td></tr><tr> <td colspan="6"> 부분용입그루브용접(플레어V그루브용접, 플레어베벨그루브용접 포함) </td></tr><tr> <td rowspan="2"> 용접선에 직교인장 </td> <td> 모재 </td> <td>
+
+$`\delta`$&#61;0&#46;75
+
+</td> <td>
+
+$`F_L`$
+
+</td> <td> 4.1.4 참조 </td> <td rowspan="10"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;80
+
+</td> <td>
+
+0&#46;60$`F_L`$
+
+</td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td> 4.1.1.5(1)에 따라 설계된 기둥주각부와 기둥이음부의 압축 </td> <td colspan="4"> 해당 용접부 설계에서 압축응력은 고려하지 않아도 된다. </td></tr><tr> <td rowspan="2"> 기둥을 제외한 부재의 지압접합부의 압축  </td> <td> 모재 </td> <td>
+
+$`\delta`$&#61;0&#46;90
+
+</td> <td>
+
+$`F_1`$
+
+</td> <td> 4.1.4 참조 </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;80
+
+</td> <td>
+
+0&#46;60$`F_L`$
+
+</td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td rowspan="2"> 지압응력을 전달할 수 있도록 마감되지 않은 접합부의 압축 </td> <td> 모재 </td> <td>
+
+$`\delta`$&#61;0&#46;90
+
+</td> <td>
+
+$`F_1`$
+
+</td> <td> 4.1.4 참조 </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;80
+
+</td> <td>
+
+0&#46;90$`F_L`$
+
+</td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td></tr><tr> <td rowspan="2"> 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4에 따른다. </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;75
+
+</td> <td>
+
+0&#46;60$`F_L`$
+
+</td> <td> 4.1.2.1.2 참조 </td></tr><tr> <td colspan="6"> 필릿용접(구멍, 슬롯, 빗방향 T조인트 필릿 포함) </td></tr><tr> <td rowspan="2"> 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4 에 따른다. </td> <td rowspan="3"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;75
+
+</td> <td>
+
+0&#46;60$`F_L`$
+
+</td> <td> 4.1.2.2.1 참조 </td></tr><tr> <td> 용접선에 평행한 인장, 압축 </td> <td colspan="4"> 용접에 평행하게 접합된 요소들에 작용하는 인장 또는 압축은 그 요소들을 접합하는 용접부 설계에 고려할 필요가 없다. </td></tr><tr> <td colspan="6"> 플러그 및 슬롯 용접 </td></tr><tr> <td rowspan="2"> 유효면적의 접합면에 평행한 전단 </td> <td> 모재 </td> <td colspan="3"> 4.1.4 에 따른다. </td> <td rowspan="2"> 매칭용접재 또는 이보다 한 단계 낮은 강도의 용접재가 사용될 수 있다. </td></tr><tr> <td> 용접재 </td> <td>
+
+$`\delta`$&#61;0&#46;75
+
+</td> <td>
+
+0&#46;60$`F_L`$
+
+</td> <td> 4.1.2.3.1 참조 </td></tr><tr> <td colspan="6">
+
+주 1) $`F_L`$는 용접재의 등급강도 곧 용접재의 인장강도이다&#46; 2)원칙적으로 매칭용접재(matching weld metal)는 용접재의 인장강도가 모재의 인장강도와 같거나 거의 동등한 수준을 지칭한다&#46; 일반적으로 용접재와 모재가 동일한 인장강도를 지녀도 용접재의 항복강도가 모재항복강도보다 크므로 보통 모재의 항복이 선행된다&#46; 용접재의 인장강도가 모재의 인장강도를 상회/하회하는 경우 각각 오버매칭(overmatching), 언더매칭(undermatching)이라 칭한다&#46; 용접재에서 ʻ1단계 강도ʼ는 70 MPa의 강도크기를 지칭하며, ʻ1단계 강도ʼ를 상회하는 오버매칭 용접재의 사용은 불필요한 열영향의 증대 등 부작용을 고려하여 권장되지 않는다&#46; 그러나 국내외의 사례에서 보듯이 경험과 실험결과를 바탕으로 종종 오버매칭 용접재가 사용되기도 한다(예를 들어, 인장강도 350&#126;400 MPa급 모재에 대해 인장강도 490 MPa급 용접재가 사용되고 있음)&#46; 3)전단하중을 전달하는 조립단면의 웨브와 플랜지 사이의 그루브용접부 또는 높은 구속이 우려되는 곳의 그루브용접부에는 언더매칭용접재를 사용할 수 있다&#46; 이 방법을 적용할 경우에는 해당 용접부를 지정하여야 하고, 용접부의 설계에서 유효목두께는 모재두께로 하고, 강도저항계수는 $`\delta`$&#61;0&#46;8, 공칭강도는 0&#46;6$`F_L`$를 적용한다&#46;
+
+</td></tr></tbody></table>
 
 (3) 책임구조기술자가 별도로 용접재의 강도  등급을 선택하여 용접부를 설계하는 경우에는 상기 (1) 대신에 용접재와 모재의 강도를 고려하여 용접부의 강도를 결정할 수 있다.
 
@@ -360,7 +528,15 @@ $`A_c`$ : 볼트, 또는 나사 강봉의 나사가 없는 부분의 공칭단�
 
 (2) 소요인장강도는 연결부(접합부)의 변형에 의한 지레작용을 고려한 인장력으로 한다.
 
-<table><caption>표 4.1-9 볼트의 공칭강도 (MPa)</caption><tbody><tr> <td colspan="2" rowspan="2"> 강종 강도 </td> <td colspan="3"> 고장력볼트 </td> <td> 일반볼트 </td></tr><tr> <td> F8T </td> <td> F10T </td> <td> F13T </td> <td> 4.65) </td></tr><tr> <td colspan="2"> 공칭인장강도, <code>F_{np}</code>1) </td> <td> 600 </td> <td> 750 </td> <td> 975 </td> <td> 300 </td></tr><tr> <td rowspan="2"> 지압접합의 공칭 전단강도, <code>F_{nu}</code>2) </td> <td> 나사부가 전단면에 포함될 경우3) </td> <td> 320 </td> <td> 400 </td> <td> 520 </td> <td> 160 </td></tr><tr> <td> 나사부가 전단면에 포함되지 않을 경우4) </td> <td> 400 </td> <td> 500 </td> <td> 650 </td> <td> 200 </td></tr><tr> <td colspan="6"> 주 1) 인장강도의 0.75배 주 2) 힘 작용 방향으로 볼트접합부의 첫 번째 볼트와 맨 끝 볼트의 중심 거리가 800 mm 이하인 경우에 대한 것임. 이를 초과하는 경우에는 주어진 값의 85%를 적용함.KS B 1010에 의하여 수소지연파괴민감도에 대하여 합격된 시험성적표가 첨부된 제품에 한하여 사용하여야 한다. 주 3) 인장강도의 0.4배 주 4) 인장강도의 0.5배 주 5) KS B 1002에 따른 강도 구분 4.6에 해당 </td></tr></tbody></table>
+<table><caption>표 4.1-9 볼트의 공칭강도 (MPa)</caption><tbody><tr> <td colspan="2" rowspan="2"> 강종 강도 </td> <td colspan="3"> 고장력볼트 </td> <td> 일반볼트 </td></tr><tr> <td> F8T </td> <td> F10T </td> <td> F13T </td> <td> 4.65) </td></tr><tr> <td colspan="2">
+
+공칭인장강도, $`F_{np}`$1)
+
+</td> <td> 600 </td> <td> 750 </td> <td> 975 </td> <td> 300 </td></tr><tr> <td rowspan="2">
+
+지압접합의 공칭 전단강도, $`F_{nu}`$2)
+
+</td> <td> 나사부가 전단면에 포함될 경우3) </td> <td> 320 </td> <td> 400 </td> <td> 520 </td> <td> 160 </td></tr><tr> <td> 나사부가 전단면에 포함되지 않을 경우4) </td> <td> 400 </td> <td> 500 </td> <td> 650 </td> <td> 200 </td></tr><tr> <td colspan="6"> 주 1) 인장강도의 0.75배 주 2) 힘 작용 방향으로 볼트접합부의 첫 번째 볼트와 맨 끝 볼트의 중심 거리가 800 mm 이하인 경우에 대한 것임. 이를 초과하는 경우에는 주어진 값의 85%를 적용함.KS B 1010에 의하여 수소지연파괴민감도에 대하여 합격된 시험성적표가 첨부된 제품에 한하여 사용하여야 한다. 주 3) 인장강도의 0.4배 주 4) 인장강도의 0.5배 주 5) KS B 1002에 따른 강도 구분 4.6에 해당 </td></tr></tbody></table>
 
 ##### 4.1.3.4 지압접합에서 인장과 전단의 조합
 
@@ -458,7 +634,11 @@ $`T_a`$: 표 4.1-10의 고장력볼트의 설계볼트장력 (kN)
 
 $`N_s`$: 전단면의 수
 
-<table><caption>표 4.1-10 고장력볼트의 설계볼트장력</caption><tbody><tr> <td> 볼트의 등급 </td> <td> 볼트의 호칭 </td> <td> 공칭단면적(mm2) </td> <td> 설계볼트장력2) (<code>T_0</code>)kN  </td></tr><tr> <td rowspan="4"> F8T </td> <td> M16 </td> <td> 201 </td> <td> 84 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 132 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 160 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 190 </td></tr><tr> <td rowspan="6"> F10T </td> <td> M16 </td> <td> 201 </td> <td> 106 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 165 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 200 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 237 </td></tr><tr> <td> M27 </td> <td> 573 </td> <td> 301 </td></tr><tr> <td> M30 </td> <td> 707 </td> <td> 371 </td></tr><tr> <td rowspan="4"> F13T1) </td> <td> M16 </td> <td> 201 </td> <td> 137 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 214 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 259 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 308 </td></tr><tr> <td colspan="4"> 주 1) KS B 1010에 의하여 수소지연파괴민감도에 대하여 합격된 시험성적표가 첨부된 제품에 한하여 사용하여야 한다. 주  2) 설계볼트장력은 볼트의 인장강도의 0.7배에 볼트의 유효단면적을 곱한 값            볼트의 유효단면적은 공칭단면적의 0.75배 </td></tr></tbody></table>
+<table><caption>표 4.1-10 고장력볼트의 설계볼트장력</caption><tbody><tr> <td> 볼트의 등급 </td> <td> 볼트의 호칭 </td> <td> 공칭단면적(mm2) </td> <td>
+
+설계볼트장력2) ($`T_0`$)kN
+
+</td></tr><tr> <td rowspan="4"> F8T </td> <td> M16 </td> <td> 201 </td> <td> 84 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 132 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 160 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 190 </td></tr><tr> <td rowspan="6"> F10T </td> <td> M16 </td> <td> 201 </td> <td> 106 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 165 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 200 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 237 </td></tr><tr> <td> M27 </td> <td> 573 </td> <td> 301 </td></tr><tr> <td> M30 </td> <td> 707 </td> <td> 371 </td></tr><tr> <td rowspan="4"> F13T1) </td> <td> M16 </td> <td> 201 </td> <td> 137 </td></tr><tr> <td> M20 </td> <td> 314 </td> <td> 214 </td></tr><tr> <td> M22 </td> <td> 380 </td> <td> 259 </td></tr><tr> <td> M24 </td> <td> 452 </td> <td> 308 </td></tr><tr> <td colspan="4"> 주 1) KS B 1010에 의하여 수소지연파괴민감도에 대하여 합격된 시험성적표가 첨부된 제품에 한하여 사용하여야 한다. 주  2) 설계볼트장력은 볼트의 인장강도의 0.7배에 볼트의 유효단면적을 곱한 값            볼트의 유효단면적은 공칭단면적의 0.75배 </td></tr></tbody></table>
 
 ##### 4.1.3.7 마찰접합에서 인장과 전단의 조합
 
@@ -1030,9 +1210,65 @@ $$
 
 (4) $`5t_p + N < B`$ 인 경우, 강관의 설계강도는 하중이 분포하는 2개의 벽체가 부담하는 값으로 한다.
 
-<table><tbody><tr> <td colspan="2"> 표 4.2-1 각형강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td> 접합형태 </td> <td> 연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> <img src="../../assets/b6a49b9cecf6cde592041a810577e0457dca4b71e1b4dd7cab459aed8241f1e4.gif" alt="KCSC image"> </td> <td> <code>\beta \le 0.85</code>    기본: 주강관의 소성화 </td></tr><tr> <td> <code>R_n = \frac{F_y t^2}{1 - \frac{t_p}{B}} \left( \frac{2N}{B} + 4 \sqrt{1 - \frac{t_p}{B}} Q_f \right)</code> </td></tr><tr> <td rowspan="6"> <img src="../../assets/bb0d4237f2658021924619a41ec581de0f6ca53fbe21b97a5f4429505ab4d739.gif" alt="KCSC image"> </td> <td> <code>\beta \approx 1.0</code>   기본: 강관의 측벽강도 </td></tr><tr> <td> 인장과 압축: <code>R_n = 2 F_y t [5k + N]</code> T형 접합의 압축 : <code>R_n = 1.6 t^2 \left[ 1 + \frac{3N}{H - 3t} \right] \sqrt{E F_y} Q_f</code> X형 접합의 압축: <code>R_n = \frac{48 t^3}{H - 3t} \sqrt{E F_y} Q_f</code> </td></tr><tr> <td> <code>0.85 \le \beta \le 1 - 2t/B</code>   기본: 뚫림전단 파괴 </td></tr><tr> <td> <code>R_n = 0.6 F_y t [2t_p + 2B_{ep}]</code> </td></tr><tr> <td> 모든 <code>\beta</code> 기본: 비균일 하중분포 </td></tr><tr> <td> <code>R_n = \frac{10}{B/t} F_y t B_p \le F_{yp} t_p B_p</code> </td></tr><tr> <td colspan="2"> 수식과 사용범위 </td></tr><tr> <td colspan="2"> <code>\frac{B}{t} \le 35</code> : 횡방향 판의 경우   <code>\le 40</code> : 종방향 판의 경우 <code>0.25 &lt; \frac{B_p}{B} \le 1.0</code> : 횡방향 판의 경우 <code>B_{ep} : \frac{10B_p}{B/t} \le B_p</code> <code>k</code>  : 강관의 모서리 외부반경 <code>\ge 1.5t</code> <code>Q_f :</code> 1.0 (주관이 인장을 받는 횡방향 판 접합) <code>Q_f : 1.3 - 0.4 \frac{U}{\beta} \le 1.0</code> (주관이 압축을 받는 횡방향 판 접합) <code>Q_f : \sqrt{1 - U^2}</code> (종방향 판의 경우) </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="2"> 표 4.2-1 각형강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td> 접합형태 </td> <td> 연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> <img src="../../assets/b6a49b9cecf6cde592041a810577e0457dca4b71e1b4dd7cab459aed8241f1e4.gif" alt="KCSC image"> </td> <td>
 
-<table><tbody><tr> <td colspan="4"> 표 4.2-2 강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> 접합형태 </td> <td colspan="3"> 연결부(접합부)의 공칭강도 </td></tr><tr> <td> 축력 </td> <td> 면내 휨 </td> <td> 면외 휨 </td></tr><tr> <td> <img src="../../assets/d3f5bf366196063e41586a7df42811f4de4e100a137ccb5b63e1f18e935a8c27.gif" alt="KCSC image"> </td> <td> 주관의 소성화 <code>R_n = 5.5 F_y t^2 \left( 1 + 0.25 \frac{N}{D} \right) Q_f</code> </td> <td> <code>M_n = 0.8 N R_n</code> </td> <td> - </td></tr><tr> <td> <img src="../../assets/bf3425efe1bcab751929f99ef568da6cd0cd086883b7f2e78ed2a4564971e6b2.gif" alt="KCSC image"> </td> <td> <code>R_n = F_y t^2 \left[ \frac{5.5}{1 - 0.81 \frac{B_p}{D}} \right] Q_f</code> </td> <td> - </td> <td> <code>M_n = 0.5 B_p R_n</code> </td></tr><tr> <td colspan="4"> 함수 및 타당성 범위 </td></tr><tr> <td colspan="4"> <code>\frac{D}{t} \le 50</code> : T형 접합인 경우, <code>\frac{D}{t} \le 40</code> : X형 접합인 경우 <code>0.2 &lt; \frac{B_p}{D} \le 1.0</code> (횡방향 판의 경우) <code>Q_f : 1.0</code> (인장을 받는 주관) <code>Q_f : 1.0 - 0.3 U(1+U) \le 1.0</code>   (압축을 받는 주관) </td></tr></tbody></table>
+$`\beta \le 0.85`$ 기본: 주강관의 소성화
+
+</td></tr><tr> <td>
+
+$`R_n = \frac{F_y t^2}{1 - \frac{t_p}{B}} \left( \frac{2N}{B} + 4 \sqrt{1 - \frac{t_p}{B}} Q_f \right)`$
+
+</td></tr><tr> <td rowspan="6"> <img src="../../assets/bb0d4237f2658021924619a41ec581de0f6ca53fbe21b97a5f4429505ab4d739.gif" alt="KCSC image"> </td> <td>
+
+$`\beta \approx 1.0`$ 기본: 강관의 측벽강도
+
+</td></tr><tr> <td>
+
+인장과 압축: $`R_n = 2 F_y t [5k + N]`$ T형 접합의 압축 : $`R_n = 1.6 t^2 \left[ 1 + \frac{3N}{H - 3t} \right] \sqrt{E F_y} Q_f`$ X형 접합의 압축: $`R_n = \frac{48 t^3}{H - 3t} \sqrt{E F_y} Q_f`$
+
+</td></tr><tr> <td>
+
+$`0.85 \le \beta \le 1 - 2t/B`$ 기본: 뚫림전단 파괴
+
+</td></tr><tr> <td>
+
+$`R_n = 0.6 F_y t [2t_p + 2B_{ep}]`$
+
+</td></tr><tr> <td>
+
+모든 $`\beta`$ 기본: 비균일 하중분포
+
+</td></tr><tr> <td>
+
+$`R_n = \frac{10}{B/t} F_y t B_p \le F_{yp} t_p B_p`$
+
+</td></tr><tr> <td colspan="2"> 수식과 사용범위 </td></tr><tr> <td colspan="2">
+
+$`\frac{B}{t} \le 35`$ : 횡방향 판의 경우 $`\le 40`$ : 종방향 판의 경우 $`0.25 < \frac{B_p}{B} \le 1.0`$ : 횡방향 판의 경우 $`B_{ep} : \frac{10B_p}{B/t} \le B_p`$ $`k`$ : 강관의 모서리 외부반경 $`\ge 1.5t`$ $`Q_f :`$ 1&#46;0 (주관이 인장을 받는 횡방향 판 접합) $`Q_f : 1.3 - 0.4 \frac{U}{\beta} \le 1.0`$ (주관이 압축을 받는 횡방향 판 접합) $`Q_f : \sqrt{1 - U^2}`$ (종방향 판의 경우)
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td colspan="4"> 표 4.2-2 강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> 접합형태 </td> <td colspan="3"> 연결부(접합부)의 공칭강도 </td></tr><tr> <td> 축력 </td> <td> 면내 휨 </td> <td> 면외 휨 </td></tr><tr> <td> <img src="../../assets/d3f5bf366196063e41586a7df42811f4de4e100a137ccb5b63e1f18e935a8c27.gif" alt="KCSC image"> </td> <td>
+
+주관의 소성화 $`R_n = 5.5 F_y t^2 \left( 1 + 0.25 \frac{N}{D} \right) Q_f`$
+
+</td> <td>
+
+$`M_n = 0.8 N R_n`$
+
+</td> <td> - </td></tr><tr> <td> <img src="../../assets/bf3425efe1bcab751929f99ef568da6cd0cd086883b7f2e78ed2a4564971e6b2.gif" alt="KCSC image"> </td> <td>
+
+$`R_n = F_y t^2 \left[ \frac{5.5}{1 - 0.81 \frac{B_p}{D}} \right] Q_f`$
+
+</td> <td> - </td> <td>
+
+$`M_n = 0.5 B_p R_n`$
+
+</td></tr><tr> <td colspan="4"> 함수 및 타당성 범위 </td></tr><tr> <td colspan="4">
+
+$`\frac{D}{t} \le 50`$ : T형 접합인 경우, $`\frac{D}{t} \le 40`$ : X형 접합인 경우 $`0.2 < \frac{B_p}{D} \le 1.0`$ (횡방향 판의 경우) $`Q_f : 1.0`$ (인장을 받는 주관) $`Q_f : 1.0 - 0.3 U(1+U) \le 1.0`$ (압축을 받는 주관)
+
+</td></tr></tbody></table>
 
 #### 4.2.2 강관 간의 트러스접합
 

@@ -296,7 +296,11 @@ C종: 홈 내에서의 물의 체류를 허용하는 것
 
 ② 복층 유리 및 이중창의 끼우기 유리의 성능값에 대해서는 공사시방서에 따른다.
 
-<table><caption>표 2.1-3 차음성능</caption><tbody><tr> <td colspan="3"> (단위：mm) </td></tr><tr> <td colspan="2"> 성능 구분 <code>R_m</code> </td> <td> STC(dB) </td></tr><tr> <td> 단판유리 </td> <td> 6 12 </td> <td> 31 36 </td></tr><tr> <td> 복층 유리 </td> <td> 5(6)/6(12) AS/5(6) </td> <td> 35 </td></tr><tr> <td> 접합 유리 </td> <td> 3/0.76 pvb/3 3/1.52 pvb/3 12/1.52 pvb/6 </td> <td> 35 35 44 </td></tr><tr> <td> 접합 복층 유리 </td> <td> 6접합/12 AS/5 6접합/12 AS/6 </td> <td> 39 39 </td></tr><tr> <td> 양면접합 복층 유리 </td> <td> 6접합/12 AS/접합 </td> <td> 42 </td></tr><tr> <td> 삼중유리 </td> <td> 6/12AS/6/12AS/6 6접합/12AS/6접합/12AS/6 </td> <td> 39 49 </td></tr><tr> <td colspan="3"> 주 1)GANA Glazing Manual page-52, VII. Sound Transmission, Table 10 Typical Sound Transmission Losses for Various Glass Configurations. </td></tr></tbody></table>
+<table><caption>표 2.1-3 차음성능</caption><tbody><tr> <td colspan="3"> (단위：mm) </td></tr><tr> <td colspan="2">
+
+성능 구분 $`R_m`$
+
+</td> <td> STC(dB) </td></tr><tr> <td> 단판유리 </td> <td> 6 12 </td> <td> 31 36 </td></tr><tr> <td> 복층 유리 </td> <td> 5(6)/6(12) AS/5(6) </td> <td> 35 </td></tr><tr> <td> 접합 유리 </td> <td> 3/0.76 pvb/3 3/1.52 pvb/3 12/1.52 pvb/6 </td> <td> 35 35 44 </td></tr><tr> <td> 접합 복층 유리 </td> <td> 6접합/12 AS/5 6접합/12 AS/6 </td> <td> 39 39 </td></tr><tr> <td> 양면접합 복층 유리 </td> <td> 6접합/12 AS/접합 </td> <td> 42 </td></tr><tr> <td> 삼중유리 </td> <td> 6/12AS/6/12AS/6 6접합/12AS/6접합/12AS/6 </td> <td> 39 49 </td></tr><tr> <td colspan="3"> 주 1)GANA Glazing Manual page-52, VII. Sound Transmission, Table 10 Typical Sound Transmission Losses for Various Glass Configurations. </td></tr></tbody></table>
 
 (6) 열깨짐 방지성
 
@@ -328,7 +332,11 @@ C종: 홈 내에서의 물의 체류를 허용하는 것
 
 <table><caption>표 2.1-6 유리 구성 종류 별 유리 중심부 열관류율(W/m2K)</caption><tbody><tr> <td> 구  분 </td> <td> 공기층/알곤층 </td> <td> 투명 무코팅 </td> <td> Low-e1) e=0.05 </td> <td> Low-e1) e=0.10 </td> <td> Low-e1) e=0.20 </td></tr><tr> <td> 단판유리 </td> <td>   </td> <td> 5.91 </td> <td> n/a </td> <td> n/a </td> <td> 3.86 </td></tr><tr> <td> 복층 유리 </td> <td> 6mm 공기층 6mm 알곤층2) 12mm 공기층 12mm 알곤층2) </td> <td> 3.12 2.84 2.73 2.61 </td> <td> 2.27 1.87 1.70 1.42 </td> <td> 2.38 1.99 1.76 1.53 </td> <td> 2.50 2.16 1.99 1.76 </td></tr><tr> <td> 삼중유리 (Low-e 일면) </td> <td> 6mm 공기층 6mm 알곤층2) 12mm 공기층 12mm 알곤층2) </td> <td> 2.10 1.93 1.76 1.65 </td> <td> 1.70 1.42 1.25 1.08 </td> <td> 1.76 1.48 1.31 1.14 </td> <td> 1.82 1.59 1.42 1.25 </td></tr><tr> <td> 삼중유리 (Low-e 양면) </td> <td> 6mm 공기층 6mm 알곤층2) 12mm 공기층 12mm 알곤층2) </td> <td>   </td> <td> 1.42 1.14 0.91 0.74 </td> <td> 1.48 1.19 1.02 0.79 </td> <td> 1.59 1.31 1.14 0.97 </td></tr><tr> <td colspan="6"> 주 1) e=emissivity 2) 90% 알곤충진 3) GANA Glazing manual TABLE 8, Center of Glass U-Value 4) 표의 유리 중심부 열관류율은 NFRC 기준으로 산정된 값으로, 국내 KS규격 계산 값과는 차이가 있음 </td></tr></tbody></table>
 
-<table><caption>표 2.1-7 태양열 제거율로 나타낸 반사차폐성능의 구분과 해당하는 유리의 종류</caption><tbody><tr> <td colspan="2"> 성능 구분 </td> <td> 1-<code>\eta</code> </td> <td> 0.10 이상  </td> <td> 0.25 이상 </td> <td> 0.45 이상 </td> <td> 0.60 이상 </td></tr><tr> <td colspan="2"> 플로트 판유리 </td> <td> 3∼12mm 15, 19mm </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선 흡수 판유리 </td> <td> 3mm 5∼15mm </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선반사 판유리 </td> <td> 6∼12mm </td> <td> ○ </td> <td> ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선흡수, 열선반사 판유리 </td> <td> 6mm 8, 10, 12mm </td> <td> ○ ○ </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td></tr></tbody></table>
+<table><caption>표 2.1-7 태양열 제거율로 나타낸 반사차폐성능의 구분과 해당하는 유리의 종류</caption><tbody><tr> <td colspan="2"> 성능 구분 </td> <td>
+
+1&#45;$`\eta`$
+
+</td> <td> 0.10 이상  </td> <td> 0.25 이상 </td> <td> 0.45 이상 </td> <td> 0.60 이상 </td></tr><tr> <td colspan="2"> 플로트 판유리 </td> <td> 3∼12mm 15, 19mm </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선 흡수 판유리 </td> <td> 3mm 5∼15mm </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선반사 판유리 </td> <td> 6∼12mm </td> <td> ○ </td> <td> ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 열선흡수, 열선반사 판유리 </td> <td> 6mm 8, 10, 12mm </td> <td> ○ ○ </td> <td> ○ ○ </td> <td>   ○ </td> <td>   </td></tr></tbody></table>
 
 (9) 에너지 효과적 유리 선정 지침 제안
 
@@ -442,7 +450,15 @@ KS F 4903에 적합한 제품이거나, 동등 이상으로 하며 치수, 형�
 
 다. 절단각도에 대해서 45° 이상 135° 이하로 한다. 이 범위 이외의 각도 및 곡선절단에 대해서는 공사시방서에 따른다.
 
-<table><caption>표 2.1-8 절단면의 기준</caption><tbody><tr> <td> 결함의 종류 </td> <td> 허용 한도 </td> <td> 비고 </td></tr><tr> <td> 구멍흠집 </td> <td> 없을 것 </td> <td rowspan="3"> <img src="../../assets/21405a1b0537df199209efdf0a98e0452004ad38fd970f52884c12dd1276de9e.gif" alt="KCSC image"> </td></tr><tr> <td> 조개피 </td> <td> <code>l_1</code>: 10mm 이하, <code>t</code> 이하 <code>h_1</code>: 10mm 이하, <code>t</code> 이하 <code>d</code>: 2mm 이하 </td></tr><tr> <td> 경사절단 </td> <td> <code>h_2 \leqq t/4</code> </td></tr></tbody></table>
+<table><caption>표 2.1-8 절단면의 기준</caption><tbody><tr> <td> 결함의 종류 </td> <td> 허용 한도 </td> <td> 비고 </td></tr><tr> <td> 구멍흠집 </td> <td> 없을 것 </td> <td rowspan="3"> <img src="../../assets/21405a1b0537df199209efdf0a98e0452004ad38fd970f52884c12dd1276de9e.gif" alt="KCSC image"> </td></tr><tr> <td> 조개피 </td> <td>
+
+$`l_1`$: 10mm 이하, $`t`$ 이하 $`h_1`$: 10mm 이하, $`t`$ 이하 $`d`$: 2mm 이하
+
+</td></tr><tr> <td> 경사절단 </td> <td>
+
+$`h_2 \leqq t/4`$
+
+</td></tr></tbody></table>
 
 ② 절단면 처리: 절단면 처리에 대한 기준은 표 2.1-9에 따른다. 단, 이 표 이외의 절단면 처리는 공사시방서에 따른다.
 
@@ -450,7 +466,15 @@ KS F 4903에 적합한 제품이거나, 동등 이상으로 하며 치수, 형�
 
 ③ 구멍뚫기: 구멍뚫기의 기준은 표 2.1-10에 따른다. 단, 외부에 사용할 경우에는 강화가공을 한다.
 
-<table><caption>표 2.1-10 구멍뚫기의 기준</caption><tbody><tr> <td> 종류 </td> <td> 기준 </td> <td> 비고 </td></tr><tr> <td> 원구멍 뚫기 </td> <td> ·구멍직경 <code>D</code>는 판두께 <code>\dagger</code> 이상, 5mm 이상으로 한다. ·단부로부터의 거리 X, Y는 구멍 직경 <code>D</code> 이상, 30mm 이상으로 한다. </td> <td> <img src="../../assets/70e24080e56f717e2c4f285271fc1a1eda11e41dde1baf788290788fb9b31806.gif" alt="KCSC image"> </td></tr><tr> <td> 각구멍 뚫기 </td> <td> ·구멍 단변길이 <code>A</code>는 25mm 이상으로 한다. ·구멍 단부로부터의 거리 X, Y는 (구멍의 단변길이＋판두께 <code>\dagger</code> 이상)으로 한다. ·모서리의 곡률반경(<code>R</code>)은 2.5mm 이상으로 한다. </td> <td> <img src="../../assets/5f54e8e6ea9e0944cbe63713c7e0b5b578413cf933739f9d34f9dfde3dfd5d38.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 2.1-10 구멍뚫기의 기준</caption><tbody><tr> <td> 종류 </td> <td> 기준 </td> <td> 비고 </td></tr><tr> <td> 원구멍 뚫기 </td> <td>
+
+·구멍직경 $`D`$는 판두께 $`\dagger`$ 이상, 5mm 이상으로 한다&#46; ·단부로부터의 거리 X, Y는 구멍 직경 $`D`$ 이상, 30mm 이상으로 한다&#46;
+
+</td> <td> <img src="../../assets/70e24080e56f717e2c4f285271fc1a1eda11e41dde1baf788290788fb9b31806.gif" alt="KCSC image"> </td></tr><tr> <td> 각구멍 뚫기 </td> <td>
+
+·구멍 단변길이 $`A`$는 25mm 이상으로 한다&#46; ·구멍 단부로부터의 거리 X, Y는 (구멍의 단변길이＋판두께 $`\dagger`$ 이상)으로 한다&#46; ·모서리의 곡률반경($`R`$)은 2&#46;5mm 이상으로 한다&#46;
+
+</td> <td> <img src="../../assets/5f54e8e6ea9e0944cbe63713c7e0b5b578413cf933739f9d34f9dfde3dfd5d38.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 ④ 따내기: 따내기의 기준은 표 2.1-11에 따른다. 단, 유리면적이 2.5m² 이하의 것에 대해서 따내기를 하여서는 안 된다. 또한 외부에 사용할 경우는 강화가공을 한다.
 
@@ -470,7 +494,15 @@ KS F 4903에 적합한 제품이거나, 동등 이상으로 하며 치수, 형�
 
 다. 곡가공에 대한 기준은 표 2.1-12에 따르고, 이 표에 없는 사항은 공사시방서에 따른다.
 
-<table><caption>표 2.1-12 곡가공의 표준</caption><tbody><tr> <td rowspan="2"> 형상 </td> <td> 최대 치수(mm) </td> <td rowspan="2"> 면의 정밀도 </td></tr><tr> <td> <code>W \times H</code> </td></tr><tr> <td> <img src="../../assets/502fe2a4ffd89a950e04304b46e2a251a814509205e35c4e0ce4d8ac86ce9a50.gif" alt="KCSC image"> </td> <td>   2,600×5,500 5,500×2,600 단, <code>D</code>≦1,000<code>R</code> ≧ 4000＜<code>\theta</code>＜120° </td> <td>   기준면으로부터의 편차 ·판두께 6mm 미만은 3mm 이하 ·판두께 6mm 이상은 판두께의 1/2 이하 </td></tr></tbody></table>
+<table><caption>표 2.1-12 곡가공의 표준</caption><tbody><tr> <td rowspan="2"> 형상 </td> <td> 최대 치수(mm) </td> <td rowspan="2"> 면의 정밀도 </td></tr><tr> <td>
+
+$`W \times H`$
+
+</td></tr><tr> <td> <img src="../../assets/502fe2a4ffd89a950e04304b46e2a251a814509205e35c4e0ce4d8ac86ce9a50.gif" alt="KCSC image"> </td> <td>
+
+2,600×5,500 5,500×2,600 단, $`D`$≦1,000$`R`$ ≧ 4000＜$`\theta`$＜120°
+
+</td> <td>   기준면으로부터의 편차 ·판두께 6mm 미만은 3mm 이하 ·판두께 6mm 이상은 판두께의 1/2 이하 </td></tr></tbody></table>
 
 ⑥ 표면가공
 
@@ -1246,7 +1278,15 @@ SSG 시스템은 건물의 창과 외벽을 구성하는 유리와 패널류를 
 
 ⑤ 최대 및 최소 줄눈단면 형상: SSG 공법의 최대·최소 줄눈의 단면형상은 공사시방서에 따르며, 공사시방서에 정한바가 없을 경우는 아래 표 3.2-8에 따른다. 또한 형상계수($`d/a`$)는 1＜$`d/a`$＜1.5 범위 내에 들도록 한다.
 
-<table><caption>표 3.2-8 SSG 공법의 최대ㆍ최소 줄눈단면 형상</caption><tbody><tr> <td> 구분 </td> <td> 최소치(mm) </td> <td> 최대치(mm) </td></tr><tr> <td> 접착 두께(<code>a</code>) </td> <td> 8 </td> <td> 20 </td></tr><tr> <td> 접착폭(<code>d</code>) </td> <td> 10 </td> <td> 25 </td></tr></tbody></table>
+<table><caption>표 3.2-8 SSG 공법의 최대ㆍ최소 줄눈단면 형상</caption><tbody><tr> <td> 구분 </td> <td> 최소치(mm) </td> <td> 최대치(mm) </td></tr><tr> <td>
+
+접착 두께($`a`$)
+
+</td> <td> 8 </td> <td> 20 </td></tr><tr> <td>
+
+접착폭($`d`$)
+
+</td> <td> 10 </td> <td> 25 </td></tr></tbody></table>
 
 (3) SSG 공법의 시공
 

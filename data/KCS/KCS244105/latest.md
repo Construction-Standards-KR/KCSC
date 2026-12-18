@@ -290,7 +290,19 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 (1) 설치된 받침이 표 3.1-1의 검사기준을 만족하지 못하면 교정하거나, 공사감독자의 지시에 따라야 한다.
 
-<table><caption>표 3.1-1 받침 설치 검사기준</caption><tbody><tr> <td colspan="2"> 검사항목 </td> <td> 콘크리트교 </td> <td> 강교 </td></tr><tr> <td colspan="2"> 받침 중심간격(교축직각방향) </td> <td> ±5mm </td> <td> 4+0.5(B-2)mm<code>1)</code> </td></tr><tr> <td colspan="2"> 가동받침의 이동가능량 </td> <td colspan="2"> 설계이동량 + 10mm 이상 </td></tr><tr> <td colspan="2"> 가동받침의 교축방향의 이동편차 동일 받침선 상의 상대오차 </td> <td colspan="2"> 5mm </td></tr><tr> <td colspan="2"> 설치 높이 </td> <td colspan="2"> ±5mm </td></tr><tr> <td colspan="2"> 교량 전체 받침의 상대높이 오차 </td> <td colspan="2"> 6mm </td></tr><tr> <td colspan="2"> 단일 box를 지지하는 인접 받침의 상대높이 오차 </td> <td colspan="2"> 3mm<code>3)</code> </td></tr><tr> <td> 받침의 수평도<code>2)</code> (교축 및 직각방향) </td> <td> 포트받침 </td> <td colspan="2"> 1/300 </td></tr><tr> <td>   </td> <td> 기타 받침 </td> <td colspan="2"> 1/100 </td></tr><tr> <td colspan="2"> 앵커볼트의 연직도 </td> <td colspan="2"> 1/100 </td></tr><tr> <td colspan="4"> 주 1) B:받침 중심간격(m)2) 받침의 상ㆍ하면 사이의 수평도3) 받침에 유해한 영향이 있는 경우는 공사감독자의 지시에 따른다. </td></tr></tbody></table>
+<table><caption>표 3.1-1 받침 설치 검사기준</caption><tbody><tr> <td colspan="2"> 검사항목 </td> <td> 콘크리트교 </td> <td> 강교 </td></tr><tr> <td colspan="2"> 받침 중심간격(교축직각방향) </td> <td> ±5mm </td> <td>
+
+4&#43;0&#46;5(B&#45;2)mm$`1)`$
+
+</td></tr><tr> <td colspan="2"> 가동받침의 이동가능량 </td> <td colspan="2"> 설계이동량 + 10mm 이상 </td></tr><tr> <td colspan="2"> 가동받침의 교축방향의 이동편차 동일 받침선 상의 상대오차 </td> <td colspan="2"> 5mm </td></tr><tr> <td colspan="2"> 설치 높이 </td> <td colspan="2"> ±5mm </td></tr><tr> <td colspan="2"> 교량 전체 받침의 상대높이 오차 </td> <td colspan="2"> 6mm </td></tr><tr> <td colspan="2"> 단일 box를 지지하는 인접 받침의 상대높이 오차 </td> <td colspan="2">
+
+3mm$`3)`$
+
+</td></tr><tr> <td>
+
+받침의 수평도$`2)`$ (교축 및 직각방향)
+
+</td> <td> 포트받침 </td> <td colspan="2"> 1/300 </td></tr><tr> <td>   </td> <td> 기타 받침 </td> <td colspan="2"> 1/100 </td></tr><tr> <td colspan="2"> 앵커볼트의 연직도 </td> <td colspan="2"> 1/100 </td></tr><tr> <td colspan="4"> 주 1) B:받침 중심간격(m)2) 받침의 상ㆍ하면 사이의 수평도3) 받침에 유해한 영향이 있는 경우는 공사감독자의 지시에 따른다. </td></tr></tbody></table>
 
 #### 3.1.4 방식처리
 
@@ -306,7 +318,19 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 (2)탄성받침은 유해한 상처 또는 흠, 기공 등이 없어야 한다.
 
-<table><caption>표 3.2-1  제작 허용오차(단위:mm)</caption><tbody><tr> <td colspan="2"> 구  분 </td> <td> 허용오차 </td></tr><tr> <td rowspan="3"> 완제품 치수 </td> <td> 길이 </td> <td rowspan="2"> +6, -0  </td></tr><tr> <td> 폭 </td></tr><tr> <td> 전체 평균두께(<code>H</code>) </td> <td> <code>H</code>≤32:-0, +3 <code>H</code>&gt;32:-0, +6 </td></tr><tr> <td> 내부 고무층 두께(<code>t_{\ddagger}</code>) </td> <td> 받침 내부의 모든 곳 </td> <td> 설계값의 ±20% (다만 ±3mm 이하) </td></tr><tr> <td rowspan="2"> 반대편 면과의 평행성 </td> <td> 상단과 하단 </td> <td> 0.005rad 이하 </td></tr><tr> <td> 측면 </td> <td> 0.02rad 이하 </td></tr><tr> <td> 연결 부재의 노출 위치 </td> <td> 구멍, 끼움새나 홈 </td> <td> ±3 </td></tr><tr> <td rowspan="2"> 고무 덮개층 </td> <td> 상하 두께 </td> <td> 설계값의 -0, +2.0mm와 공칭표층두께의 +20% 중 작은 값 </td></tr><tr> <td> 측면 두께 </td> <td> 설계값의 -0, +3 </td></tr><tr> <td> 크기 </td> <td> 구멍, 끼움새나 홈 </td> <td> 설계값의 ±3 </td></tr><tr> <td rowspan="2"> 내부 보강 강판 </td> <td> 길이 </td> <td rowspan="2"> +2, -1 </td></tr><tr> <td> 폭 </td></tr></tbody></table>
+<table><caption>표 3.2-1  제작 허용오차(단위:mm)</caption><tbody><tr> <td colspan="2"> 구  분 </td> <td> 허용오차 </td></tr><tr> <td rowspan="3"> 완제품 치수 </td> <td> 길이 </td> <td rowspan="2"> +6, -0  </td></tr><tr> <td> 폭 </td></tr><tr> <td>
+
+전체 평균두께($`H`$)
+
+</td> <td>
+
+$`H`$≤32:&#45;0, &#43;3 $`H`$&gt;32:&#45;0, &#43;6
+
+</td></tr><tr> <td>
+
+내부 고무층 두께($`t_{\ddagger}`$)
+
+</td> <td> 받침 내부의 모든 곳 </td> <td> 설계값의 ±20% (다만 ±3mm 이하) </td></tr><tr> <td rowspan="2"> 반대편 면과의 평행성 </td> <td> 상단과 하단 </td> <td> 0.005rad 이하 </td></tr><tr> <td> 측면 </td> <td> 0.02rad 이하 </td></tr><tr> <td> 연결 부재의 노출 위치 </td> <td> 구멍, 끼움새나 홈 </td> <td> ±3 </td></tr><tr> <td rowspan="2"> 고무 덮개층 </td> <td> 상하 두께 </td> <td> 설계값의 -0, +2.0mm와 공칭표층두께의 +20% 중 작은 값 </td></tr><tr> <td> 측면 두께 </td> <td> 설계값의 -0, +3 </td></tr><tr> <td> 크기 </td> <td> 구멍, 끼움새나 홈 </td> <td> 설계값의 ±3 </td></tr><tr> <td rowspan="2"> 내부 보강 강판 </td> <td> 길이 </td> <td rowspan="2"> +2, -1 </td></tr><tr> <td> 폭 </td></tr></tbody></table>
 
 #### 3.2.2 품질 보증
 
@@ -322,7 +346,27 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 ①탄성받침의 성능시험은 KS F 4420에 규정된 완제품 성능시험 규정 및 시험방법에 따라 시험하며 그 기준을 요약하면 표 3.2-2와 같다.
 
-<table><caption>표 3.2-2  탄성받침 완제품 성능 규정</caption><tbody><tr> <td colspan="2"> 시험항목 </td> <td colspan="3"> 품 질 기 준 </td> <td> 비  고 </td></tr><tr> <td rowspan="3"> 전단 계수 </td> <td> (<code>G_k</code>)MPa </td> <td> 0.7 </td> <td> 0.9 </td> <td> 1.15 </td> <td> 23℃±2℃(형식시험) 23℃±5℃(정기시험) </td></tr><tr> <td> 저온 </td> <td colspan="3"> <code>G</code>(저온)≤3<code>G_k</code> </td> <td> -25℃±2℃에서  7일간 냉각 </td></tr><tr> <td> 노화 후 </td> <td colspan="3"> <code>G</code>(노화 후)≤<code>G_k</code>+0.15MPa </td> <td> 70℃에서 3일간 </td></tr><tr> <td rowspan="2"> 전단 부착 </td> <td> 대기온도 </td> <td colspan="3"> 최대 변형률에서 고무의 균열이 없어야 한다. </td> <td> 23℃±5℃ </td></tr><tr> <td> 노화 후 </td> <td colspan="3"> 최대 변형률에서 고무의 균열이 없어야 한다. </td> <td> 70℃에서 3일간 </td></tr><tr> <td colspan="2"> 압축강도 </td> <td colspan="3"> ·압축특성을 결정하기 위하여 실시하고 형식시험과 정기시험으로 수행 ·상세 시험방법 및 성능규정은 KS F 4420 참조 </td> <td> 23℃±2℃(형식시험) 23℃±5℃(정기시험) </td></tr><tr> <td colspan="2"> 압축반복 재하 (피로시험) </td> <td colspan="3"> ·낮은 주파수로 압축이 반복될 때의 탄성받침의 성능을 측정, 형식시험으로 수행 ·압축계수 증가율이 피로시험전의 +12% 이내 ·접착흠, 균열등의 결점이 없어야 한다. </td> <td> 시험반복횟수:2,000,000회 주파수＜3Hz 응력변화는 7.5MPa ∼25MPa 이내 </td></tr><tr> <td rowspan="2"> 정적 회전 </td> <td> 편심  재하시험 </td> <td colspan="3"> 편심이 가해진 상태에서 최대회전각의 검증 </td> <td> 23℃±2℃ </td></tr><tr> <td> 복원모멘트시험(<code>M_E</code>) </td> <td colspan="3"> 설계값 이내 </td> <td> 23℃±2℃ 압축하중 7MPa로 회전 0.03Hz 이하 주파수로 10회 반복재하 </td></tr><tr> <td colspan="2"> 오존저항시험 </td> <td colspan="3"> 균열이나 부착결함이 없어야 함 </td> <td> 압축응력 1.3<code>G</code>․SF, 전단변형률  <code>V_x</code>=0.7․<code>\bar{T}_0</code>, 40℃±2℃에서 72시간 </td></tr></tbody></table>
+<table><caption>표 3.2-2  탄성받침 완제품 성능 규정</caption><tbody><tr> <td colspan="2"> 시험항목 </td> <td colspan="3"> 품 질 기 준 </td> <td> 비  고 </td></tr><tr> <td rowspan="3"> 전단 계수 </td> <td>
+
+($`G_k`$)MPa
+
+</td> <td> 0.7 </td> <td> 0.9 </td> <td> 1.15 </td> <td> 23℃±2℃(형식시험) 23℃±5℃(정기시험) </td></tr><tr> <td> 저온 </td> <td colspan="3">
+
+$`G`$(저온)≤3$`G_k`$
+
+</td> <td> -25℃±2℃에서  7일간 냉각 </td></tr><tr> <td> 노화 후 </td> <td colspan="3">
+
+$`G`$(노화 후)≤$`G_k`$&#43;0&#46;15MPa
+
+</td> <td> 70℃에서 3일간 </td></tr><tr> <td rowspan="2"> 전단 부착 </td> <td> 대기온도 </td> <td colspan="3"> 최대 변형률에서 고무의 균열이 없어야 한다. </td> <td> 23℃±5℃ </td></tr><tr> <td> 노화 후 </td> <td colspan="3"> 최대 변형률에서 고무의 균열이 없어야 한다. </td> <td> 70℃에서 3일간 </td></tr><tr> <td colspan="2"> 압축강도 </td> <td colspan="3"> ·압축특성을 결정하기 위하여 실시하고 형식시험과 정기시험으로 수행 ·상세 시험방법 및 성능규정은 KS F 4420 참조 </td> <td> 23℃±2℃(형식시험) 23℃±5℃(정기시험) </td></tr><tr> <td colspan="2"> 압축반복 재하 (피로시험) </td> <td colspan="3"> ·낮은 주파수로 압축이 반복될 때의 탄성받침의 성능을 측정, 형식시험으로 수행 ·압축계수 증가율이 피로시험전의 +12% 이내 ·접착흠, 균열등의 결점이 없어야 한다. </td> <td> 시험반복횟수:2,000,000회 주파수＜3Hz 응력변화는 7.5MPa ∼25MPa 이내 </td></tr><tr> <td rowspan="2"> 정적 회전 </td> <td> 편심  재하시험 </td> <td colspan="3"> 편심이 가해진 상태에서 최대회전각의 검증 </td> <td> 23℃±2℃ </td></tr><tr> <td>
+
+복원모멘트시험($`M_E`$)
+
+</td> <td colspan="3"> 설계값 이내 </td> <td> 23℃±2℃ 압축하중 7MPa로 회전 0.03Hz 이하 주파수로 10회 반복재하 </td></tr><tr> <td colspan="2"> 오존저항시험 </td> <td colspan="3"> 균열이나 부착결함이 없어야 함 </td> <td>
+
+압축응력 1&#46;3$`G`$․SF, 전단변형률 $`V_x`$&#61;0&#46;7․$`\bar{T}_0`$, 40℃±2℃에서 72시간
+
+</td></tr></tbody></table>
 
 ②KS F 4420에 주어진 규격 이외의 규격에 대해서는 실 규격의 제품을 이용하여 시험하여야 한다.
 
@@ -340,7 +384,31 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 ③시료크기
 
-<table><caption>표 3.2-3  시료형식에 따른 크기(단위:mm)</caption><tbody><tr> <td> 시료형식(type) </td> <td> <code>a</code> </td> <td> <code>b</code> </td> <td> 고무층수 </td> <td> 고무층과 보강판의 두께 </td></tr><tr> <td> Ⅰ </td> <td> 200 </td> <td> 300 </td> <td> 3 </td> <td> 8(<code>t_e</code>)+3(<code>t_s</code>) </td></tr><tr> <td> Ⅱ </td> <td> 400 </td> <td> 500 </td> <td> 5 </td> <td> 12(<code>t_e</code>)+4(<code>t_s</code>) </td></tr><tr> <td> Ⅲ </td> <td> 600 </td> <td> 700 </td> <td> 7 </td> <td> 16(<code>t_e</code>)+5(<code>t_s</code>) </td></tr><tr> <td colspan="5">  여기서, <code>a</code>:가로 길이  <code>b</code>:세로 길이  <code>\dot{t}_e</code>:고무층 두께  <code>\dot{t}_s</code>:보강판 두께 </td></tr></tbody></table>
+<table><caption>표 3.2-3  시료형식에 따른 크기(단위:mm)</caption><tbody><tr> <td> 시료형식(type) </td> <td>
+
+$`a`$
+
+</td> <td>
+
+$`b`$
+
+</td> <td> 고무층수 </td> <td> 고무층과 보강판의 두께 </td></tr><tr> <td> Ⅰ </td> <td> 200 </td> <td> 300 </td> <td> 3 </td> <td>
+
+8($`t_e`$)&#43;3($`t_s`$)
+
+</td></tr><tr> <td> Ⅱ </td> <td> 400 </td> <td> 500 </td> <td> 5 </td> <td>
+
+12($`t_e`$)&#43;4($`t_s`$)
+
+</td></tr><tr> <td> Ⅲ </td> <td> 600 </td> <td> 700 </td> <td> 7 </td> <td>
+
+16($`t_e`$)&#43;5($`t_s`$)
+
+</td></tr><tr> <td colspan="5">
+
+여기서, $`a`$:가로 길이 $`b`$:세로 길이 $`\dot{t}_e`$:고무층 두께 $`\dot{t}_s`$:보강판 두께
+
+</td></tr></tbody></table>
 
 ④ 재료특성 시험형식 및 시험빈도
 
@@ -348,7 +416,15 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 ⑤ 완제품의 시료형식 및 시험빈도
 
-<table><caption>표 3.2-5  시험항목에 따른 시험․시료형식 및 시험 빈도수</caption><tbody><tr> <td> No. </td> <td> 시험항목 </td> <td> 시험형식 </td> <td> 시료형식 </td> <td> 빈도수(회/년) </td></tr><tr> <td> 1   2 3 </td> <td> 전단계수(<code>G</code>) 대기온도(상온) 저온 노화 후 </td> <td> 형식시험 정기시험 형식시험 형식시험 </td> <td> Ⅰ, Ⅱ, Ⅲ 생산되는 전 규격 Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 1 생산 시마다 1 1 </td></tr><tr> <td> 4   5 </td> <td> 전단부착 대기온도(상온) 노화 후 </td> <td> 형식시험 정기시험 형식시험 </td> <td> Ⅰ, Ⅱ, Ⅲ Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 1 생산 시마다 1 </td></tr><tr> <td> 6 </td> <td> 압축강도 </td> <td> 형식시험 정기시험 </td> <td> Ⅰ, Ⅱ, Ⅲ 생산되는 전 규격 </td> <td> 1 생산 시마다 </td></tr><tr> <td> 7 </td> <td> 반복압축재하 </td> <td> 형식시험 </td> <td> Ⅰ </td> <td> 1 </td></tr><tr> <td> 8 </td> <td> 복원모멘트 편심률재하 </td> <td> 형식시험 </td> <td> Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 지정된 경우 </td></tr><tr> <td> 9 </td> <td> 오존저항 </td> <td> 형식시험 </td> <td> Ⅰ </td> <td> 지정된 경우 </td></tr><tr> <td colspan="5"> 주:압축강도시험은 제품의 특성(<code>G</code>:전단계수)값의 차이로 상이함. </td></tr></tbody></table>
+<table><caption>표 3.2-5  시험항목에 따른 시험․시료형식 및 시험 빈도수</caption><tbody><tr> <td> No. </td> <td> 시험항목 </td> <td> 시험형식 </td> <td> 시료형식 </td> <td> 빈도수(회/년) </td></tr><tr> <td> 1   2 3 </td> <td>
+
+전단계수($`G`$) 대기온도(상온) 저온 노화 후
+
+</td> <td> 형식시험 정기시험 형식시험 형식시험 </td> <td> Ⅰ, Ⅱ, Ⅲ 생산되는 전 규격 Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 1 생산 시마다 1 1 </td></tr><tr> <td> 4   5 </td> <td> 전단부착 대기온도(상온) 노화 후 </td> <td> 형식시험 정기시험 형식시험 </td> <td> Ⅰ, Ⅱ, Ⅲ Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 1 생산 시마다 1 </td></tr><tr> <td> 6 </td> <td> 압축강도 </td> <td> 형식시험 정기시험 </td> <td> Ⅰ, Ⅱ, Ⅲ 생산되는 전 규격 </td> <td> 1 생산 시마다 </td></tr><tr> <td> 7 </td> <td> 반복압축재하 </td> <td> 형식시험 </td> <td> Ⅰ </td> <td> 1 </td></tr><tr> <td> 8 </td> <td> 복원모멘트 편심률재하 </td> <td> 형식시험 </td> <td> Ⅰ Ⅰ, Ⅱ, Ⅲ </td> <td> 지정된 경우 </td></tr><tr> <td> 9 </td> <td> 오존저항 </td> <td> 형식시험 </td> <td> Ⅰ </td> <td> 지정된 경우 </td></tr><tr> <td colspan="5">
+
+주:압축강도시험은 제품의 특성($`G`$:전단계수)값의 차이로 상이함&#46;
+
+</td></tr></tbody></table>
 
 #### 3.2.4 설치
 
@@ -456,7 +532,11 @@ captured_blocks_sha256: "7c8afc2f79a9d8cfe3c1101ccf28862cea05ee2c7d198dfb25e6016
 
 (2)지진격리받침의 품질시험에 의해 측정한 전단유효강성($`k_{eff}`$)의 평균은 설계값의 ±10% 이내이어야 하고, 각각의 전단유효강성은 설계값의 ±20% 이내이어야 한다. 또한, EDC 값의 평균은 설계값의 -15% 이상이어야 하고 각각의 EDC 값은 설계값의 -25% 이상이어야 한다.
 
-<table><caption>표 3.5-1  지진격리받침 전단유효강성과 EDC의 품질 기준</caption><tbody><tr> <td> 구분 </td> <td> <code>\dot{k}_{ess}</code> </td> <td> EDC1) </td></tr><tr> <td> 평균값 </td> <td> ±10% </td> <td> -15% 이상 </td></tr><tr> <td> 개체차 </td> <td> ±20% </td> <td> -25% 이상 </td></tr><tr> <td colspan="3"> 주:1) EDC(energy dissipation per cycle):지진격리장치의 하중-변위 이력곡선의 면적  </td></tr></tbody></table>
+<table><caption>표 3.5-1  지진격리받침 전단유효강성과 EDC의 품질 기준</caption><tbody><tr> <td> 구분 </td> <td>
+
+$`\dot{k}_{ess}`$
+
+</td> <td> EDC1) </td></tr><tr> <td> 평균값 </td> <td> ±10% </td> <td> -15% 이상 </td></tr><tr> <td> 개체차 </td> <td> ±20% </td> <td> -25% 이상 </td></tr><tr> <td colspan="3"> 주:1) EDC(energy dissipation per cycle):지진격리장치의 하중-변위 이력곡선의 면적  </td></tr></tbody></table>
 
 (3)지진격리받침의 전단유효강성 및 등가감쇠비는 설계변위를 연속적으로 반복 재하하는 경우에도 설계 시 요구하는 성능을 유지하여야 한다.
 

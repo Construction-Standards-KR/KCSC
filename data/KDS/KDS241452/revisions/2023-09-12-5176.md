@@ -574,17 +574,121 @@ captured_blocks_sha256: "55b6317716a4c1748f70f4124d74938630211d94fbb712c03af4aad
 
 (5)기초에 사용하는 콘크리트부재와 강부재는 각각 KDS 24 14 22에 규정된 재료계수, KDS 24 14 32에 규정된 저항계수를 적용하여 설계강도를 산정한다.
 
-<table><caption>표 4.3-1  얕은기초의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="3"> 방법 / 흙 / 조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="7"> 저항력 </td> <td rowspan="7"> <code>\phi_b</code> </td> <td> 이론적방법(Munfakh et al., 2001), 점성토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, CPT 사용 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, SPT 사용 </td> <td> 0.45 </td></tr><tr> <td> 반경험적방법(Meyerhof, 1957), 모든 지반 </td> <td> 0.45 </td></tr><tr> <td> 암반위에 설치된 기초 </td> <td> 0.45 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화암 </td> <td> 0.44 </td></tr><tr> <td rowspan="6"> 활동 </td> <td rowspan="4"> <code>\phi_y</code> </td> <td> 평판재하시험 </td> <td> 0.55 </td></tr><tr> <td> 사질토 위에 설치된 프리캐스트 콘크리트 </td> <td> 0.90 </td></tr><tr> <td> 사질토 위에 설치된 현장타설 콘크리트 </td> <td> 0.80 </td></tr><tr> <td> 점성토 위에 설치된 프리캐스트 콘크리트 또는 현장타설 콘크리트 </td> <td> 0.85 </td></tr><tr> <td rowspan="2"> <code>\phi_{cp}</code> </td> <td> 흙 위에 흙이 존재하는 경우 </td> <td> 0.90 </td></tr><tr> <td> 활동에 저항하는 수동토압 </td> <td> 0.50 </td></tr></tbody></table>
+<table><caption>표 4.3-1  얕은기초의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="3"> 방법 / 흙 / 조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="7"> 저항력 </td> <td rowspan="7">
 
-<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="2"> 조건 / 저항력 결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="5"> 외말뚝의  축방향  압축저항- 동역학적  해석법과  동재하시험, <code>\phi_{dyn}</code> </td> <td> 정재하시험에 의해 타입관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로써 항타관리를 수행함. </td> <td> 표 4.3-2a 참조 </td></tr><tr> <td> 교각 당 한개 이상 또는 표 4.3-2b에서 제시된 횟수 이상의 말뚝에 대해서 초기 항타 시 동재하시험의 결과를 신호분석해석을 이용하여 항타관리기준을 설정한 경우. 잔여 말뚝은 상기 설정된 항타관리기준이나 동재하시험으로 항타관리를 수행함. </td> <td> 0.65 </td></tr><tr> <td> 말뚝의 응력파 측정 없이 파동방정식해석 </td> <td> 0.40 </td></tr><tr> <td> FHWA 수정 Gates 공식 </td> <td> 0.40 </td></tr><tr> <td> Engineering New Record 공식 </td> <td> 0.10 </td></tr></tbody></table>
+$`\phi_b`$
 
-<table><caption>표 4.3-2a  현장에서 수행하는 정재하시험 횟수와 저항계수의 관계(Paikowsky 등, 2004)</caption><tbody><tr> <td rowspan="3"> 현장 정재하시험 수행 횟수 </td> <td colspan="3"> 저항계수, <code>\hat{\phi}</code> </td></tr><tr> <td colspan="3"> 현장 변동성 </td></tr><tr> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 1 </td> <td> 0.80 </td> <td> 0.70 </td> <td> 0.55 </td></tr><tr> <td> 2 </td> <td> 0.90 </td> <td> 0.75 </td> <td> 0.65 </td></tr><tr> <td> 3 </td> <td> 0.90 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> ≥4 </td> <td> 0.90 </td> <td> 0.90 </td> <td> 0.80 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt; 25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
+</td> <td> 이론적방법(Munfakh et al., 2001), 점성토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, CPT 사용 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Munfakh et al., 2001), 사질토, SPT 사용 </td> <td> 0.45 </td></tr><tr> <td> 반경험적방법(Meyerhof, 1957), 모든 지반 </td> <td> 0.45 </td></tr><tr> <td> 암반위에 설치된 기초 </td> <td> 0.45 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화토 </td> <td> 0.50 </td></tr><tr> <td> 이론적방법(Meyerhof, 1951), 풍화암 </td> <td> 0.44 </td></tr><tr> <td rowspan="6"> 활동 </td> <td rowspan="4">
+
+$`\phi_y`$
+
+</td> <td> 평판재하시험 </td> <td> 0.55 </td></tr><tr> <td> 사질토 위에 설치된 프리캐스트 콘크리트 </td> <td> 0.90 </td></tr><tr> <td> 사질토 위에 설치된 현장타설 콘크리트 </td> <td> 0.80 </td></tr><tr> <td> 점성토 위에 설치된 프리캐스트 콘크리트 또는 현장타설 콘크리트 </td> <td> 0.85 </td></tr><tr> <td rowspan="2">
+
+$`\phi_{cp}`$
+
+</td> <td> 흙 위에 흙이 존재하는 경우 </td> <td> 0.90 </td></tr><tr> <td> 활동에 저항하는 수동토압 </td> <td> 0.50 </td></tr></tbody></table>
+
+<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="2"> 조건 / 저항력 결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="5">
+
+외말뚝의 축방향 압축저항&#45; 동역학적 해석법과 동재하시험, $`\phi_{dyn}`$
+
+</td> <td> 정재하시험에 의해 타입관리기준이 검증된 경우. 동재하시험이나 보정된 파동방정식 또는 재하시험에 사용된 해머의 최소 항타저항으로써 항타관리를 수행함. </td> <td> 표 4.3-2a 참조 </td></tr><tr> <td> 교각 당 한개 이상 또는 표 4.3-2b에서 제시된 횟수 이상의 말뚝에 대해서 초기 항타 시 동재하시험의 결과를 신호분석해석을 이용하여 항타관리기준을 설정한 경우. 잔여 말뚝은 상기 설정된 항타관리기준이나 동재하시험으로 항타관리를 수행함. </td> <td> 0.65 </td></tr><tr> <td> 말뚝의 응력파 측정 없이 파동방정식해석 </td> <td> 0.40 </td></tr><tr> <td> FHWA 수정 Gates 공식 </td> <td> 0.40 </td></tr><tr> <td> Engineering New Record 공식 </td> <td> 0.10 </td></tr></tbody></table>
+
+<table><caption>표 4.3-2a  현장에서 수행하는 정재하시험 횟수와 저항계수의 관계(Paikowsky 등, 2004)</caption><tbody><tr> <td rowspan="3"> 현장 정재하시험 수행 횟수 </td> <td colspan="3">
+
+저항계수, $`\hat{\phi}`$
+
+</td></tr><tr> <td colspan="3"> 현장 변동성 </td></tr><tr> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 1 </td> <td> 0.80 </td> <td> 0.70 </td> <td> 0.55 </td></tr><tr> <td> 2 </td> <td> 0.90 </td> <td> 0.75 </td> <td> 0.65 </td></tr><tr> <td> 3 </td> <td> 0.90 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> ≥4 </td> <td> 0.90 </td> <td> 0.90 </td> <td> 0.80 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt; 25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
 
 <table><caption>표 4.3-2b  현장에서 수행하여야 하는 동재하시험 횟수(Paikowsky 등, 2004)</caption><tbody><tr> <td> 현장 변동성 </td> <td> 낮음1) </td> <td> 보통1) </td> <td> 높음1) </td></tr><tr> <td> 현장내의 말뚝 수 </td> <td colspan="3"> 신호분석해석을 포함한 동재하시험 수행 횟수(초기 항타 시) </td></tr><tr> <td> ≤15 </td> <td> 3 </td> <td> 4 </td> <td> 6 </td></tr><tr> <td> 16∼25 </td> <td> 3 </td> <td> 5 </td> <td> 8 </td></tr><tr> <td> 26∼50 </td> <td> 4 </td> <td> 6 </td> <td> 9 </td></tr><tr> <td> 51∼100 </td> <td> 4 </td> <td> 7 </td> <td> 10 </td></tr><tr> <td> 101∼500 </td> <td> 4 </td> <td> 7 </td> <td> 12 </td></tr><tr> <td> &gt;500 </td> <td> 4 </td> <td> 7 </td> <td> 12 </td></tr><tr> <td colspan="4"> 주 1) 변동계수(COV, coefficient of variation)의 값으로써 아래와 같이 구분됨.i ) COV&lt;25% : 낮음,   ii ) 25≤COV&lt;40% : 보통,   iii ) COV≥40% : 높음 </td></tr></tbody></table>
 
-<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수(계속)</caption><tbody><tr> <td colspan="2"> 조건 / 저항력결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="3"> 외말뚝의 축방향 압축저항력 정역학적 해석법과  정재하시험, <code>\phi_{stat}</code> </td> <td> 주면마찰력과 선단지지력 : 점성토와 혼합토 α방법(Tomlinson, 1987; Skempton, 1951) β방법(Esrig &amp; Kirby, 1979; Skempton, 1951) λ방법(Vijayvergiya &amp; Focht, 1972; Skempton, 1951) 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td>   0.35 0.25 0.40   0.37   0.35 </td></tr><tr> <td> 주면마찰력과 선단지지력 : 사질토 Nordlund/Thurman 방법(Hannigan 등, 2005) SPT 방법(Meyerhof) SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td> 0.45 0.30 0.38     0.29   </td></tr><tr> <td> CPT 방법(Schmertmann) 암반에 선단근입된 경우 (캐나다지반공학회, 1985) </td> <td> 0.50 0.45   </td></tr><tr> <td> 블록파괴, <code>\phi_w</code> </td> <td> 점성토 </td> <td> 0.60 </td></tr><tr> <td> 외말뚝의 인발저항력, <code>\phi_{up}</code> </td> <td> Nordlund 방법 α방법 β방법 λ방법 SPT 방법 CPT 방법 재하시험 </td> <td> 0.35 0.25 0.20 0.30 0.25 0.40 0.60 </td></tr><tr> <td> 무리말뚝의 인발저항력, <code>\phi_{u_A}</code> </td> <td> 사질토와 점성토 </td> <td> 0.50 </td></tr><tr> <td> 외말뚝 또는 무리말뚝의 횡방향 저항 </td> <td> 모든 토질과 암반 </td> <td> 1.0 </td></tr><tr> <td> 구조한계상태 </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr><tr> <td> 말뚝의 항타 관입성 분석, <code>\phi_{da}</code> </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr></tbody></table>
+<table><caption>표 4.3-2  축하중을 받는 타입말뚝의 극한한계상태에 대한 저항계수(계속)</caption><tbody><tr> <td colspan="2"> 조건 / 저항력결정 방법 </td> <td> 저항계수 </td></tr><tr> <td rowspan="3">
 
-<table><caption>표 4.3-3  축하중을 받는 현장타설말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="4"> 방법/흙/조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="10"> 외말뚝의 축방향 압축저항, <code>\phi_{stat}</code> </td> <td colspan="2"> 점성토의 주면마찰력 </td> <td> α방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 점성토의 선단지지력 </td> <td> 전응력(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 사질토의 주면마찰력 </td> <td> β방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 사질토의 선단지지력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2"> IGM1)의 주면마찰력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.60 </td></tr><tr> <td colspan="2"> IGM1)의 선단저항력 </td> <td> O<code>,</code>Neill and Reese(1999) </td> <td> 0.55 </td></tr><tr> <td colspan="2"> 암반의 주면마찰력 </td> <td> Horvath and Kenney(1979)  O<code>,</code>Neill and Reese(1999) Carter and Kulhawy(1988) Williams 등(1980) NAVFAC(1982) Horvath(1982) 캐나다지반공학회(1992) </td> <td> 0.55 0.55 0.50 0.70 0.34 0.33 0.33 </td></tr><tr> <td colspan="2"> 암반의 선단저항력 </td> <td> 캐나다지반공학회(1985) 프레셔미터 시험법(캐나다지반공학회, 1985) O<code>,</code>Neill and Reese(1999) </td> <td> 0.50 </td></tr><tr> <td colspan="2" rowspan="2"> 암반의 주면마찰력과 선단저항력 </td> <td> Carter and Kulhawy(1988) </td> <td> 0.70 </td></tr><tr> <td> AASHTO(1996) </td> <td> 0.51 </td></tr><tr> <td> 블록파괴, <code>\phi_w</code> </td> <td colspan="3"> 점성토 </td> <td> 0.55 </td></tr><tr> <td rowspan="3"> 외말뚝의 인발저항력, <code>\phi_{up}</code> </td> <td colspan="2"> 점성토 </td> <td> α방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.35 </td></tr><tr> <td colspan="2"> 사질토 </td> <td> β방법(O<code>,</code>Neill and Reese, 1999) </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 암반 </td> <td> Horvath &amp; Kenney(1979) Carter &amp; Kulhawy(1988) </td> <td> 0.40 </td></tr><tr> <td colspan="2"> 무리말뚝의 인발저항력, <code>\phi_{u_A}</code> </td> <td colspan="2"> 사질토와 점성토 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 외말뚝 또는 무리 말뚝의 횡방향저항 </td> <td colspan="2"> 모든 재료 </td> <td> 1.0 </td></tr><tr> <td colspan="2"> 정재하시험(압축), <code>\phi_{load}</code> </td> <td colspan="2"> 모든 재료 </td> <td> 표 4.3-2a 참조(다만, 0.7보다 크지 않아야 함) </td></tr><tr> <td colspan="2"> 정재하시험(인발), <code>\phi_{upload}</code> </td> <td colspan="2"> 모든 재료 </td> <td> 0.60 </td></tr><tr> <td colspan="5"> 주 1) IGM(intermediate geomaterials) : 토사와 암반의 중간에 있는 지반으로서, 중간토라 불리우며 국내에서는 자갈지반, 풍화토지반 등이 포함될 수 있다(O’Neill &amp; Reese, 1999). </td></tr></tbody></table>
+외말뚝의 축방향 압축저항력 정역학적 해석법과 정재하시험, $`\phi_{stat}`$
+
+</td> <td> 주면마찰력과 선단지지력 : 점성토와 혼합토 α방법(Tomlinson, 1987; Skempton, 1951) β방법(Esrig &amp; Kirby, 1979; Skempton, 1951) λ방법(Vijayvergiya &amp; Focht, 1972; Skempton, 1951) 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 정역학적 저항력공식(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td>   0.35 0.25 0.40   0.37   0.35 </td></tr><tr> <td> 주면마찰력과 선단지지력 : 사질토 Nordlund/Thurman 방법(Hannigan 등, 2005) SPT 방법(Meyerhof) SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 미만 SPT 방법(한국지반공학회, 2009) :  선단부 SPT N값 50 이상 </td> <td> 0.45 0.30 0.38     0.29   </td></tr><tr> <td> CPT 방법(Schmertmann) 암반에 선단근입된 경우 (캐나다지반공학회, 1985) </td> <td> 0.50 0.45   </td></tr><tr> <td>
+
+블록파괴, $`\phi_w`$
+
+</td> <td> 점성토 </td> <td> 0.60 </td></tr><tr> <td>
+
+외말뚝의 인발저항력, $`\phi_{up}`$
+
+</td> <td> Nordlund 방법 α방법 β방법 λ방법 SPT 방법 CPT 방법 재하시험 </td> <td> 0.35 0.25 0.20 0.30 0.25 0.40 0.60 </td></tr><tr> <td>
+
+무리말뚝의 인발저항력, $`\phi_{u_A}`$
+
+</td> <td> 사질토와 점성토 </td> <td> 0.50 </td></tr><tr> <td> 외말뚝 또는 무리말뚝의 횡방향 저항 </td> <td> 모든 토질과 암반 </td> <td> 1.0 </td></tr><tr> <td> 구조한계상태 </td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr><tr> <td>
+
+말뚝의 항타 관입성 분석, $`\phi_{da}`$
+
+</td> <td> 강관말뚝 콘크리트 말뚝 </td> <td> KDS 241422, KDS 241432 참조 </td></tr></tbody></table>
+
+<table><caption>표 4.3-3  축하중을 받는 현장타설말뚝의 극한한계상태에 대한 저항계수</caption><tbody><tr> <td colspan="4"> 방법/흙/조건 </td> <td> 저항계수 </td></tr><tr> <td rowspan="10">
+
+외말뚝의 축방향 압축저항, $`\phi_{stat}`$
+
+</td> <td colspan="2"> 점성토의 주면마찰력 </td> <td>
+
+α방법(O$`,`$Neill and Reese, 1999)
+
+</td> <td> 0.45 </td></tr><tr> <td colspan="2"> 점성토의 선단지지력 </td> <td>
+
+전응력(O$`,`$Neill and Reese, 1999)
+
+</td> <td> 0.40 </td></tr><tr> <td colspan="2"> 사질토의 주면마찰력 </td> <td>
+
+β방법(O$`,`$Neill and Reese, 1999)
+
+</td> <td> 0.55 </td></tr><tr> <td colspan="2"> 사질토의 선단지지력 </td> <td>
+
+O$`,`$Neill and Reese(1999)
+
+</td> <td> 0.50 </td></tr><tr> <td colspan="2"> IGM1)의 주면마찰력 </td> <td>
+
+O$`,`$Neill and Reese(1999)
+
+</td> <td> 0.60 </td></tr><tr> <td colspan="2"> IGM1)의 선단저항력 </td> <td>
+
+O$`,`$Neill and Reese(1999)
+
+</td> <td> 0.55 </td></tr><tr> <td colspan="2"> 암반의 주면마찰력 </td> <td>
+
+Horvath and Kenney(1979) O$`,`$Neill and Reese(1999) Carter and Kulhawy(1988) Williams 등(1980) NAVFAC(1982) Horvath(1982) 캐나다지반공학회(1992)
+
+</td> <td> 0.55 0.55 0.50 0.70 0.34 0.33 0.33 </td></tr><tr> <td colspan="2"> 암반의 선단저항력 </td> <td>
+
+캐나다지반공학회(1985) 프레셔미터 시험법(캐나다지반공학회, 1985) O$`,`$Neill and Reese(1999)
+
+</td> <td> 0.50 </td></tr><tr> <td colspan="2" rowspan="2"> 암반의 주면마찰력과 선단저항력 </td> <td> Carter and Kulhawy(1988) </td> <td> 0.70 </td></tr><tr> <td> AASHTO(1996) </td> <td> 0.51 </td></tr><tr> <td>
+
+블록파괴, $`\phi_w`$
+
+</td> <td colspan="3"> 점성토 </td> <td> 0.55 </td></tr><tr> <td rowspan="3">
+
+외말뚝의 인발저항력, $`\phi_{up}`$
+
+</td> <td colspan="2"> 점성토 </td> <td>
+
+α방법(O$`,`$Neill and Reese, 1999)
+
+</td> <td> 0.35 </td></tr><tr> <td colspan="2"> 사질토 </td> <td>
+
+β방법(O$`,`$Neill and Reese, 1999)
+
+</td> <td> 0.45 </td></tr><tr> <td colspan="2"> 암반 </td> <td> Horvath &amp; Kenney(1979) Carter &amp; Kulhawy(1988) </td> <td> 0.40 </td></tr><tr> <td colspan="2">
+
+무리말뚝의 인발저항력, $`\phi_{u_A}`$
+
+</td> <td colspan="2"> 사질토와 점성토 </td> <td> 0.45 </td></tr><tr> <td colspan="2"> 외말뚝 또는 무리 말뚝의 횡방향저항 </td> <td colspan="2"> 모든 재료 </td> <td> 1.0 </td></tr><tr> <td colspan="2">
+
+정재하시험(압축), $`\phi_{load}`$
+
+</td> <td colspan="2"> 모든 재료 </td> <td> 표 4.3-2a 참조(다만, 0.7보다 크지 않아야 함) </td></tr><tr> <td colspan="2">
+
+정재하시험(인발), $`\phi_{upload}`$
+
+</td> <td colspan="2"> 모든 재료 </td> <td> 0.60 </td></tr><tr> <td colspan="5"> 주 1) IGM(intermediate geomaterials) : 토사와 암반의 중간에 있는 지반으로서, 중간토라 불리우며 국내에서는 자갈지반, 풍화토지반 등이 포함될 수 있다(O’Neill &amp; Reese, 1999). </td></tr></tbody></table>
 
 #### 4.3.5 극단상황한계상태
 

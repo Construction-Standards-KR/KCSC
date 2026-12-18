@@ -58,7 +58,15 @@ captured_blocks_sha256: "2a973e43acb61a083ee18d0aa899a4f7f6bc71159f365bc1c0467f9
 
 (3)설계상황을 반영하는 각 하중조합에서 한계상태를 검증할 때 적용하는 재료계수는 표 1.4-1에서 주어진 값을 적용하여야 한다.
 
-<table><caption>표 1.4-1  재료계수</caption><tbody><tr> <td> 한계상태 하중조합 </td> <td> 콘크리트, <code>\phi_c</code> </td> <td> 철근 또는 프리스트레싱 강재, <code>\phi_s</code> </td></tr><tr> <td> 극한한계상태-Ⅰ, -Ⅱ, -Ⅲ, -Ⅳ, -Ⅴ, -Ⅵ, -Ⅶ 극단상황한계상태-Ⅰ, -Ⅱ, -Ⅲ 사용한계상태-Ⅰ, -Ⅲ, -Ⅳ, -Ⅴ, -Ⅵ 피로한계상태 </td> <td> 0.65 1.0 1.0 1.0 </td> <td> 0.90 1.0 1.0 1.0 </td></tr></tbody></table>
+<table><caption>표 1.4-1  재료계수</caption><tbody><tr> <td> 한계상태 하중조합 </td> <td>
+
+콘크리트, $`\phi_c`$
+
+</td> <td>
+
+철근 또는 프리스트레싱 강재, $`\phi_s`$
+
+</td></tr><tr> <td> 극한한계상태-Ⅰ, -Ⅱ, -Ⅲ, -Ⅳ, -Ⅴ, -Ⅵ, -Ⅶ 극단상황한계상태-Ⅰ, -Ⅱ, -Ⅲ 사용한계상태-Ⅰ, -Ⅲ, -Ⅳ, -Ⅴ, -Ⅵ 피로한계상태 </td> <td> 0.65 1.0 1.0 1.0 </td> <td> 0.90 1.0 1.0 1.0 </td></tr></tbody></table>
 
 ##### 1.6.2.2 극한한계상태 및 극단상황한계상태
 
@@ -294,7 +302,11 @@ $`\%SG`$=시멘트 중량 대비 고로슬래그 혼입율(%)$`\le`$70%
 
 (1) 목표 신뢰도는 표 4.5-1에 따라 유지보수비용 대비 초기 비용의 수준을 감안하여 설정한다.
 
-<table><caption>표 4.5-1  목표 신뢰도 수준</caption><tbody><tr> <td> 유지보수비용 대비 부식확률을 낮추기 위한 초기 비용 수준 </td> <td> 신뢰도 등급 </td> <td> 신뢰도 지수 <code>\boldsymbol{\beta}</code> </td> <td> 부식확률(%) </td></tr><tr> <td> 낮음 </td> <td> Ⅰ </td> <td> 1.96 </td> <td> 2.5 </td></tr><tr> <td> 보통 </td> <td> Ⅱ </td> <td> 1.65 </td> <td> 5.0 </td></tr><tr> <td> 높음 </td> <td> Ⅲ </td> <td> 1.28 </td> <td> 10.0 </td></tr></tbody></table>
+<table><caption>표 4.5-1  목표 신뢰도 수준</caption><tbody><tr> <td> 유지보수비용 대비 부식확률을 낮추기 위한 초기 비용 수준 </td> <td> 신뢰도 등급 </td> <td>
+
+신뢰도 지수 $`\boldsymbol{\beta}`$
+
+</td> <td> 부식확률(%) </td></tr><tr> <td> 낮음 </td> <td> Ⅰ </td> <td> 1.96 </td> <td> 2.5 </td></tr><tr> <td> 보통 </td> <td> Ⅱ </td> <td> 1.65 </td> <td> 5.0 </td></tr><tr> <td> 높음 </td> <td> Ⅲ </td> <td> 1.28 </td> <td> 10.0 </td></tr></tbody></table>
 
 ##### 4.5.5.5 설계절차
 
@@ -308,11 +320,39 @@ $`\%SG`$=시멘트 중량 대비 고로슬래그 혼입율(%)$`\le`$70%
 
 (1)임계 염소이온 농도, 표면 염소이온 농도, 피복두께, 확산계수 및 확산계수의 재령계수는 반드시 확률변수로 고려해야 한다. 확률분포의 종류는 표 4.5-2를 기본으로 하되, 신뢰할 수 있는 실험 또는 실측 데이터가 있는 경우 확률분포의 종류를 달리 가정할 수 있다.
 
-<table><caption>표 4.5-2  설계변수별 확률분포의 가정</caption><tbody><tr> <td> 확률변수 </td> <td> 기호 </td> <td> 확률분포 </td> <td> 평균 </td> <td> 변동계수 </td></tr><tr> <td> 임계 염소이온 농도 </td> <td> <code>C_{cr}</code> </td> <td> 정규분포 </td> <td> 표 4.5-3 </td> <td> 표 4.5-3 </td></tr><tr> <td> 표면 염소이온 농도 </td> <td> <code>C_s</code> </td> <td> 정규분포 </td> <td> 표 4.5-4 </td> <td> 표 4.5-4 </td></tr><tr> <td> 확산계수 </td> <td> <code>D_0</code> </td> <td> 정규분포 </td> <td> 변수 </td> <td> 0.2 </td></tr><tr> <td> 재령계수 </td> <td> <code>m</code> </td> <td> 베타분포 </td> <td> 식 (4.5-8) </td> <td> 0.2 </td></tr><tr> <td> 피복두께 </td> <td> <code>d_c</code> </td> <td> 대수분포 </td> <td> 변수 </td> <td> 0.1 </td></tr></tbody></table>
+<table><caption>표 4.5-2  설계변수별 확률분포의 가정</caption><tbody><tr> <td> 확률변수 </td> <td> 기호 </td> <td> 확률분포 </td> <td> 평균 </td> <td> 변동계수 </td></tr><tr> <td> 임계 염소이온 농도 </td> <td>
+
+$`C_{cr}`$
+
+</td> <td> 정규분포 </td> <td> 표 4.5-3 </td> <td> 표 4.5-3 </td></tr><tr> <td> 표면 염소이온 농도 </td> <td>
+
+$`C_s`$
+
+</td> <td> 정규분포 </td> <td> 표 4.5-4 </td> <td> 표 4.5-4 </td></tr><tr> <td> 확산계수 </td> <td>
+
+$`D_0`$
+
+</td> <td> 정규분포 </td> <td> 변수 </td> <td> 0.2 </td></tr><tr> <td> 재령계수 </td> <td>
+
+$`m`$
+
+</td> <td> 베타분포 </td> <td> 식 (4.5-8) </td> <td> 0.2 </td></tr><tr> <td> 피복두께 </td> <td>
+
+$`d_c`$
+
+</td> <td> 대수분포 </td> <td> 변수 </td> <td> 0.1 </td></tr></tbody></table>
 
 (2)임계 염소이온 농도의 평균과 변동계수는 노출환경과 결합재 종류에 따라 표 4.5-3과 같이 가정할 수 있고, 신뢰할 수 있는 실험 또는 실측 데이터가 있는 경우 다른 값을 적용할 수 있다. 제설염 적용 시에는 해상대기중과 동일하게 가정할 수 있다.
 
-<table><caption>표 4.5-3 임계 염소이온 농도</caption><tbody><tr> <td rowspan="2"> 노출환경 </td> <td colspan="2"> 평균(%, 결합재질량비) </td> <td rowspan="2"> 변동계수 (-) </td></tr><tr> <td> <code>C_3A \ge 8\%</code>인 포틀랜드 시멘트 또는 혼합시멘트 </td> <td> <code>C_3A &lt; 8\%</code>인  포틀랜드 시멘트 </td></tr><tr> <td> 해 중 </td> <td> 2.2 </td> <td> 0.7 </td> <td> 0.10 </td></tr><tr> <td> 간만대/물보라 지역 </td> <td> 0.7 </td> <td> 0.2 </td> <td> 0.15 </td></tr><tr> <td> 해상대기중 </td> <td> 0.7 </td> <td> 0.2 </td> <td> 0.15 </td></tr></tbody></table>
+<table><caption>표 4.5-3 임계 염소이온 농도</caption><tbody><tr> <td rowspan="2"> 노출환경 </td> <td colspan="2"> 평균(%, 결합재질량비) </td> <td rowspan="2"> 변동계수 (-) </td></tr><tr> <td>
+
+$`C_3A \ge 8\%`$인 포틀랜드 시멘트 또는 혼합시멘트
+
+</td> <td>
+
+$`C_3A < 8\%`$인 포틀랜드 시멘트
+
+</td></tr><tr> <td> 해 중 </td> <td> 2.2 </td> <td> 0.7 </td> <td> 0.10 </td></tr><tr> <td> 간만대/물보라 지역 </td> <td> 0.7 </td> <td> 0.2 </td> <td> 0.15 </td></tr><tr> <td> 해상대기중 </td> <td> 0.7 </td> <td> 0.2 </td> <td> 0.15 </td></tr></tbody></table>
 
 (3)표면 염소이온 농도의 평균과 변동계수는 노출환경에 따라 표 4.5-4와 같이 가정할 수 있고, 신뢰할 수 있는 실험 또는 실측 데이터가 있는 경우 다른 값을 적용할 수 있다. 제설염 적용 시에는 해당지역의 제설염 살포주기와 살포량을 토대로 평균과 변동계수를 산정해야 한다.
 

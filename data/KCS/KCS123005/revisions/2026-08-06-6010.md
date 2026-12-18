@@ -150,7 +150,10 @@ S는 점간거리의 계산값</td>
 <td>
 1급 수준점</td>
 <td>
-2.5mm<code>\sqrt{S}</code> 이하</td>
+
+2&#46;5mm$`\sqrt{S}`$ 이하
+
+</td>
 <td rowspan="4">
 S는 편도 관측 거리
 단위는 Km</td>
@@ -159,19 +162,28 @@ S는 편도 관측 거리
 <td>
 2급 수준점</td>
 <td>
-5mm<code>\sqrt{S}</code> 이하</td>
+
+5mm$`\sqrt{S}`$ 이하
+
+</td>
 </tr>
 <tr>
 <td>
 3급 수준점</td>
 <td>
-10mm<code>\sqrt{S}</code> 이하</td>
+
+10mm$`\sqrt{S}`$ 이하
+
+</td>
 </tr>
 <tr>
 <td>
 4급 수준점</td>
 <td>
-20mm<code>\sqrt{S}</code> 이하</td>
+
+20mm$`\sqrt{S}`$ 이하
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -275,7 +287,10 @@ S는 편도 관측 거리
 <td colspan="2">
 수준측량 왕복 오차</td>
 <td>
-8<code>\sqrt{I}</code>mm 이내</td>
+
+8$`\sqrt{I}`$mm 이내
+
+</td>
 <td>
 L：km</td>
 </tr>
@@ -319,7 +334,10 @@ L：km</td>
 <td colspan="2">
 두 수준점 사이의 오차</td>
 <td>
-5<code>\sqrt{I}</code>mm 이내</td>
+
+5$`\sqrt{I}`$mm 이내
+
+</td>
 <td>
 L：km</td>
 </tr>

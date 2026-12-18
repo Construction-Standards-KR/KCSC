@@ -864,7 +864,19 @@ captured_blocks_sha256: "f329f2c4e2c52ffeef16fccf453f34d0d8dfe97a04b621c9c22d7d7
 
 ⑷ 비드(bead)의 덧살(excess metal)은 모재두께에 따라 표준높이 이하이어야 하며 그 기준 은 &lt;표&gt;.2-1&gt;과 같다.
 
-<table><caption>&lt;표 3.2-1&gt;  모재두께와 덧살의 표준높이</caption><tbody><tr> <td> 모재두께 <code>t</code>(mm) </td> <td> 덧살높이(mm) </td></tr><tr> <td> <code>t</code>≤12.7 </td> <td> 3.2 이하 </td></tr><tr> <td> <code>t</code>＞12.7 </td> <td> 4.8 이하 </td></tr></tbody></table>
+<table><caption>&lt;표 3.2-1&gt;  모재두께와 덧살의 표준높이</caption><tbody><tr> <td>
+
+모재두께 $`t`$(mm)
+
+</td> <td> 덧살높이(mm) </td></tr><tr> <td>
+
+$`t`$≤12&#46;7
+
+</td> <td> 3.2 이하 </td></tr><tr> <td>
+
+$`t`$＞12&#46;7
+
+</td> <td> 4.8 이하 </td></tr></tbody></table>
 
 ⑸ 아크용접은 용접부의 수축응력이나 용접변형을 적게 하기 위하여 용접열의 분포가 균등 하게 되도록 용접순서에 유의하여야 한다.
 
@@ -916,7 +928,23 @@ captured_blocks_sha256: "f329f2c4e2c52ffeef16fccf453f34d0d8dfe97a04b621c9c22d7d7
 
 (18) 용접시 용접봉에 따른 적정전류는 &lt;표&gt;3.2-2&gt;와 같다.
 
-<table><caption>&lt;표 3.2-2&gt;  용접봉에 따른 적정전류</caption><tbody><tr> <td colspan="2" rowspan="2"> 구 분 </td> <td rowspan="2"> 용접방법 </td> <td colspan="4"> 용접봉 지름 </td></tr><tr> <td> <code>\phi</code>3.2mm </td> <td> <code>\phi</code>4mm </td> <td> <code>\phi</code>5mm </td> <td> <code>\phi</code>6mm </td></tr><tr> <td rowspan="4"> 전   류 </td> <td rowspan="2"> 일루미나이트계 </td> <td> 하향 </td> <td> 80~130 </td> <td> 120 </td> <td> 170~250 </td> <td> 240~310 </td></tr><tr> <td> 상향, 입향 </td> <td> 60~110 </td> <td> 100 </td> <td> 130~200 </td> <td>   </td></tr><tr> <td rowspan="2"> 저수소계 </td> <td> 하향 </td> <td> 90~120 </td> <td> 120 </td> <td> 180~230 </td> <td> 240~300 </td></tr><tr> <td> 상향, 입향 </td> <td> 80~110 </td> <td> 110 </td> <td> 170~210 </td> <td>   </td></tr></tbody></table>
+<table><caption>&lt;표 3.2-2&gt;  용접봉에 따른 적정전류</caption><tbody><tr> <td colspan="2" rowspan="2"> 구 분 </td> <td rowspan="2"> 용접방법 </td> <td colspan="4"> 용접봉 지름 </td></tr><tr> <td>
+
+$`\phi`$3&#46;2mm
+
+</td> <td>
+
+$`\phi`$4mm
+
+</td> <td>
+
+$`\phi`$5mm
+
+</td> <td>
+
+$`\phi`$6mm
+
+</td></tr><tr> <td rowspan="4"> 전   류 </td> <td rowspan="2"> 일루미나이트계 </td> <td> 하향 </td> <td> 80~130 </td> <td> 120 </td> <td> 170~250 </td> <td> 240~310 </td></tr><tr> <td> 상향, 입향 </td> <td> 60~110 </td> <td> 100 </td> <td> 130~200 </td> <td>   </td></tr><tr> <td rowspan="2"> 저수소계 </td> <td> 하향 </td> <td> 90~120 </td> <td> 120 </td> <td> 180~230 </td> <td> 240~300 </td></tr><tr> <td> 상향, 입향 </td> <td> 80~110 </td> <td> 110 </td> <td> 170~210 </td> <td>   </td></tr></tbody></table>
 
 #### 3.2.4 탄산가스아크 반자동용접
 

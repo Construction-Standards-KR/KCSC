@@ -109,7 +109,10 @@ N값</td>
 </tr>
 <tr>
 <td>
-<code>q_u</code> (kN/㎡)</td>
+
+$`q_u`$ (kN/㎡)
+
+</td>
 <td>
 60 이하</td>
 <td>
@@ -119,7 +122,10 @@ N값</td>
 </tr>
 <tr>
 <td>
-<code>q_c</code> (kN/㎡)</td>
+
+$`q_c`$ (kN/㎡)
+
+</td>
 <td>
 800 이하 </td>
 <td>

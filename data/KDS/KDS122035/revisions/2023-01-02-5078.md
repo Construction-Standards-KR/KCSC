@@ -132,7 +132,11 @@ captured_blocks_sha256: "a503994d6ec7eb7a3455c0a99bb055a05d2c5a8b9e130c0686b57f5
 
 (1) 설계기준점 평면위치측량에서 GNSS관측 데이터 점검계산은 단위 삼각망의 환폐합차 및 중복관측된 기선벡터의 교차를 구하며, 다음 표 4.3-1의 허용범위를 초과할 경우 재측량을 하여야 한다.
 
-<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td> 25mm<code>\sqrt{N}</code> </td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
+<table><caption>표 4.3-1 설계기준점 평면위치측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검사항 </td> <td> 허용범위 </td> <td> 비고 </td></tr><tr> <td> 단위삼각망 </td> <td> 기선해석에 의한 △X, △Y, △Z,  각 성분의 폐합차 </td> <td>
+
+25mm$`\sqrt{N}`$
+
+</td> <td> N: 기선(변)수 </td></tr><tr> <td> 중복 관측변 </td> <td> 기선해석에 의한△X, △Y, △Z,  각 성분의 교차 </td> <td> 25mm </td> <td>   </td></tr></tbody></table>
 
 (2) 터널기준점측량 시 결합트래버스망 계산의 방향각의 결합차는 5″ + 7″$`\sqrt{n}`$ (n: 측각수) 이내로 하며, 평면위치의 결합비는 1:50,000 이하이며 허용오차 규정은 “공공측량작업규정”에 준한다.
 
@@ -154,11 +158,31 @@ captured_blocks_sha256: "a503994d6ec7eb7a3455c0a99bb055a05d2c5a8b9e130c0686b57f5
 
 (8) 횡단측량에서 중심점과 끝점의 거리 및 표고의 측정값과 점검 측량값의 교차의 허용범위는 다음 표 4.3-5에 따른다.
 
-<table><caption>표 4.3-5 횡단측량 허용범위</caption><tbody><tr> <td> 구분 </td> <td> 거리 </td> <td> 표고 </td> <td> 비고 </td></tr><tr> <td> 평지 </td> <td> L/500 </td> <td> 0.02m + 0.05m<code>\sqrt{L/100}</code> </td> <td rowspan="2"> L은 중심말뚝과 말단 시준말뚝 간의 측정거리(m 단위) </td></tr><tr> <td> 산지 </td> <td> L/300 </td> <td> 0.05m + 0.15m<code>\sqrt{L/100}</code> </td></tr></tbody></table>
+<table><caption>표 4.3-5 횡단측량 허용범위</caption><tbody><tr> <td> 구분 </td> <td> 거리 </td> <td> 표고 </td> <td> 비고 </td></tr><tr> <td> 평지 </td> <td> L/500 </td> <td>
+
+0&#46;02m &#43; 0&#46;05m$`\sqrt{L/100}`$
+
+</td> <td rowspan="2"> L은 중심말뚝과 말단 시준말뚝 간의 측정거리(m 단위) </td></tr><tr> <td> 산지 </td> <td> L/300 </td> <td>
+
+0&#46;05m &#43; 0&#46;15m$`\sqrt{L/100}`$
+
+</td></tr></tbody></table>
 
 (9) 설계기준점 표고측량에서 수준측량계산부로부터 노선왕복차, 환폐합차 또는 기지점에서 다른 기지점까지 폐합차를 구하고 다음 표 4.3-6의 허용범위를 초과할 경우 재측량하여야 한다.
 
-<table><caption>표 4.3-6 설계기준점 표고측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td> 5mm<code>\sqrt{S}</code> </td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td> 15mm<code>\sqrt{S}</code> </td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td> 5mm<code>\sqrt{S}</code> </td></tr></tbody></table>
+<table><caption>표 4.3-6 설계기준점 표고측량 허용범위</caption><tbody><tr> <td> 대상 </td> <td> 점검 사항 </td> <td> 허용 범위 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 수준노선 </td> <td> 왕복차 </td> <td>
+
+5mm$`\sqrt{S}`$
+
+</td> <td rowspan="3"> S: 편도거리 (km) </td></tr><tr> <td> 기지점간 결합오차 </td> <td>
+
+15mm$`\sqrt{S}`$
+
+</td></tr><tr> <td> 수준환 </td> <td> 환폐합차 </td> <td>
+
+5mm$`\sqrt{S}`$
+
+</td></tr></tbody></table>
 
 ### 4.4 터널 설계측량 성과품
 

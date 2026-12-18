@@ -182,7 +182,11 @@ $$
 
 4.3.1.2는 재하차로수에 관계없이 한대의 피로설계트럭하중이 재하 되는 피로설계에는 적용되지 않는다. 특별한 언급이 없는 한, 활하중의 최대 영향은 표 4.3-1의 다차로 재하계수를 곱한 재하차로의 모든 가능한 조합에 의한 영향을 비교하여 결정되어야 한다. 4.3.4에 규정된 보도하중과 1차로 이상의 차량하중을 포함하는 하중조건의 경우에 보도하중을 하나의 재하차로로 취할 수 있다.
 
-<table><caption>표 4.3-1 다차로 재하계수</caption><tbody><tr> <td> 재하차로의 수 </td> <td> 다차로         재하계수, ʻ<code>\mathfrak{m}</code>ʼ </td></tr><tr> <td> 1 </td> <td> 1.0 </td></tr><tr> <td> 2 </td> <td> 0.9 </td></tr><tr> <td> 3 </td> <td> 0.8 </td></tr><tr> <td> 4 </td> <td> 0.7 </td></tr><tr> <td> 5 이상 </td> <td> 0.65 </td></tr></tbody></table>
+<table><caption>표 4.3-1 다차로 재하계수</caption><tbody><tr> <td> 재하차로의 수 </td> <td>
+
+다차로 재하계수, ʻ$`\mathfrak{m}`$ʼ
+
+</td></tr><tr> <td> 1 </td> <td> 1.0 </td></tr><tr> <td> 2 </td> <td> 0.9 </td></tr><tr> <td> 3 </td> <td> 0.8 </td></tr><tr> <td> 4 </td> <td> 0.7 </td></tr><tr> <td> 5 이상 </td> <td> 0.65 </td></tr></tbody></table>
 
 ##### 4.3.1.3 설계 차량활하중
 
@@ -204,7 +208,27 @@ $$
 
 (2) 횡방향으로는 3,000mm의 폭으로 균등하게 분포되어있다. 표준차로하중의 영향에는 충격하중을 적용하지 않는다.
 
-<table><caption>표 4.3-2 표준차로하중</caption><tbody><tr> <td> <code>L</code> ≤ 60m </td> <td> <code>\omega = 12.7</code>  (kN/m) </td></tr><tr> <td> <code>L</code> &gt; 60m </td> <td> <code>\omega = 12.7 \times \left(\frac{60}{L}\right)^{0-10}</code> (kN/m) </td></tr><tr> <td colspan="2"> <code>L</code> : 표준차로하중이 재하되는 부분의 지간 </td></tr></tbody></table>
+<table><caption>표 4.3-2 표준차로하중</caption><tbody><tr> <td>
+
+$`L`$ ≤ 60m
+
+</td> <td>
+
+$`\omega = 12.7`$ (kN/m)
+
+</td></tr><tr> <td>
+
+$`L`$ &gt; 60m
+
+</td> <td>
+
+$`\omega = 12.7 \times \left(\frac{60}{L}\right)^{0-10}`$ (kN/m)
+
+</td></tr><tr> <td colspan="2">
+
+$`L`$ : 표준차로하중이 재하되는 부분의 지간
+
+</td></tr></tbody></table>
 
 ##### 4.3.1.4 바닥판과 바닥틀을 설계하는 경우의 설계차량활하중
 
@@ -372,7 +396,27 @@ $`H_e`$ : 그림 4.3(철)-3 참조 (m)
 
 ③ 보도나 보행자 또는 자전거용 교량에서 유지관리용 또는 이에 부수되는 차량통행이 예상되는 경우 이 하중은 설계에 고려되어야한다. 이 차량에 대해 충격하중은 고려하지 않는다.
 
-<table><caption>표 4.3-4 보도 등에 재하하는 등분포하중</caption><tbody><tr> <td> 지간장 <code>L</code>(m) </td> <td> <code>L</code> ≤ 80 </td> <td> 80〈 <code>L</code> ≤ 130 </td> <td> <code>L</code> 〉130 </td></tr><tr> <td> 등분포하중의 크기(kN/m2) </td> <td> 3.5 </td> <td> (4.3-0.01<code>L</code>) </td> <td> 3.0 </td></tr></tbody></table>
+<table><caption>표 4.3-4 보도 등에 재하하는 등분포하중</caption><tbody><tr> <td>
+
+지간장 $`L`$(m)
+
+</td> <td>
+
+$`L`$ ≤ 80
+
+</td> <td>
+
+80〈 $`L`$ ≤ 130
+
+</td> <td>
+
+$`L`$ 〉130
+
+</td></tr><tr> <td> 등분포하중의 크기(kN/m2) </td> <td> 3.5 </td> <td>
+
+(4&#46;3&#45;0&#46;01$`L`$)
+
+</td> <td> 3.0 </td></tr></tbody></table>
 
 (2) 철도교에 대한 군중하중, 승강장에 재하되는 하중
 
@@ -460,7 +504,43 @@ IM $`= 40(1.0 - 41 \times 10^{-4} D_E) \geqq 0\%`$             (4.4-1)
 
 (4) 충격계수의 값은 구조물의 길이 특성치 $`L_e`$(m)에 의존해야 한다. $`L_e`$(m)의 크기는 표 4.4(철)-1를 따른다.
 
-<table><caption>표 4.4(철)-1 충격계수 산정을 위한 구조물 길이 특성치 <code>L_e</code></caption><tbody><tr> <td> 번호 </td> <td colspan="3"> 교량 부재, 교량 유형 </td> <td colspan="6"> <code>L_c</code> </td></tr><tr> <td colspan="10"> 바닥 부재 </td></tr><tr> <td> 1 </td> <td colspan="3"> 레일베어러(Rail Bearer) </td> <td colspan="6"> 가로거더 간격<code>+</code>3.0 m </td></tr><tr> <td> 2 </td> <td colspan="3"> 단순 지지된 레일베어러에 의해 재하된 가로거더 </td> <td colspan="6"> 가로거더 간격의 2배<code>+</code>3.0 m </td></tr><tr> <td> 3 </td> <td colspan="3"> 연속 상판 부재에 의해 재하된 가로거더 </td> <td colspan="6"> 주거더의 지간 또는 가로거더 지간의 2배 중 작은 값 </td></tr><tr> <td> 4 </td> <td colspan="3"> 단부 가로거더 </td> <td colspan="6"> 4.0 m </td></tr><tr> <td> 5 </td> <td colspan="3"> 상판 슬라브 </td> <td colspan="6"> 각각의 주 지간 방향에 대하여 번호 1-4에 해당하는 값 </td></tr><tr> <td> 6 </td> <td colspan="3"> 캔틸레버로 된 가로거더 </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 7 </td> <td colspan="3"> 캔틸레버로 된 레일베어러 </td> <td colspan="6"> 0.50 m </td></tr><tr> <td> 8 </td> <td colspan="3"> 오직 가로거더에 의해서만 재하된 서스펜션 바(Suspension Bars) 또는 지지(Supports)  </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 9 </td> <td colspan="3"> 박스거더 돌출(Box Girder Overhang) </td> <td colspan="6"> 2<code>x</code>돌출 폭 </td></tr><tr> <td> 10 </td> <td colspan="3"> 박스거더 슬라브 </td> <td colspan="6"> 복부 사이 거리 </td></tr><tr> <td colspan="10"> 주거더 </td></tr><tr> <td> 11 </td> <td rowspan="3"> 거더 </td> <td colspan="2"> 2개 지지점 위에서 </td> <td colspan="6"> 주거더의 지간 </td></tr><tr> <td> 12 </td> <td colspan="2" rowspan="2"> n개 지간에 걸쳐서 연속 <code>L_m = \frac{1}{n}(L_1 + L_2... + L_n)</code> </td> <td>   </td> <td> 2 </td> <td> 3 </td> <td> 4 </td> <td> 5 </td> <td> 지간 </td></tr><tr> <td>   </td> <td> Lc </td> <td> 1.2 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td> <td> <code>x</code>Lm (최소 Lmax) </td></tr><tr> <td> 13 </td> <td colspan="2" rowspan="2"> 캔틸레버/ 현수(Suspended) 지간 교량 </td> <td> 캔틸레버 거더 </td> <td colspan="6"> 거더의 지간 </td></tr><tr> <td> 14 </td> <td> 현수 거더 </td> <td colspan="6"> 현수 거더의 지간 </td></tr><tr> <td> 15 </td> <td colspan="3"> 아치 </td> <td colspan="6"> 지간 절반 </td></tr><tr> <td> 16 </td> <td colspan="3"> 주거더 위에 침목을 바로 놓는 경우, 보와 이음매에 대하여 </td> <td colspan="6"> 주거더의 Lc </td></tr><tr> <td> 17 </td> <td colspan="9"> 교량 부재의 <code>L_c</code>는 강기둥, 지지 뼈대(Support Frame), 가로보, 연결 조인트, 받침, 앵커, 주춧돌(Bed Stone) 등과 같은 부재들과 주춧돌과 벽돌 사이 및 받침 아래의 압력의 지지에 적용된다. </td></tr><tr> <td> 18 </td> <td colspan="9"> 부재에서의 총 응력이 몇 몇 항들의 합인 경우, 각 상응하는 지지 함수, 즉, 상판 슬라브 또는 레일베어러 경우의 방정식은 만약, 그 단면이 주거더의 계산에 고려된다면, 총 응력의 각 항은 상응하는 특성치 지간 <code>L_c</code>를 사용하여(4, 14번은 제외), 문제에 있어서의 운반 함수(Carrying Function)에 대한 동적 인자를 고려하여 계산되어야 한다.  </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4(철)&#45;1 충격계수 산정을 위한 구조물 길이 특성치 $`L_e`$
+
+</caption><tbody><tr> <td> 번호 </td> <td colspan="3"> 교량 부재, 교량 유형 </td> <td colspan="6">
+
+$`L_c`$
+
+</td></tr><tr> <td colspan="10"> 바닥 부재 </td></tr><tr> <td> 1 </td> <td colspan="3"> 레일베어러(Rail Bearer) </td> <td colspan="6">
+
+가로거더 간격$`+`$3&#46;0 m
+
+</td></tr><tr> <td> 2 </td> <td colspan="3"> 단순 지지된 레일베어러에 의해 재하된 가로거더 </td> <td colspan="6">
+
+가로거더 간격의 2배$`+`$3&#46;0 m
+
+</td></tr><tr> <td> 3 </td> <td colspan="3"> 연속 상판 부재에 의해 재하된 가로거더 </td> <td colspan="6"> 주거더의 지간 또는 가로거더 지간의 2배 중 작은 값 </td></tr><tr> <td> 4 </td> <td colspan="3"> 단부 가로거더 </td> <td colspan="6"> 4.0 m </td></tr><tr> <td> 5 </td> <td colspan="3"> 상판 슬라브 </td> <td colspan="6"> 각각의 주 지간 방향에 대하여 번호 1-4에 해당하는 값 </td></tr><tr> <td> 6 </td> <td colspan="3"> 캔틸레버로 된 가로거더 </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 7 </td> <td colspan="3"> 캔틸레버로 된 레일베어러 </td> <td colspan="6"> 0.50 m </td></tr><tr> <td> 8 </td> <td colspan="3"> 오직 가로거더에 의해서만 재하된 서스펜션 바(Suspension Bars) 또는 지지(Supports)  </td> <td colspan="6"> 가로거더에 해당하는 값 (번호 2-4) </td></tr><tr> <td> 9 </td> <td colspan="3"> 박스거더 돌출(Box Girder Overhang) </td> <td colspan="6">
+
+2$`x`$돌출 폭
+
+</td></tr><tr> <td> 10 </td> <td colspan="3"> 박스거더 슬라브 </td> <td colspan="6"> 복부 사이 거리 </td></tr><tr> <td colspan="10"> 주거더 </td></tr><tr> <td> 11 </td> <td rowspan="3"> 거더 </td> <td colspan="2"> 2개 지지점 위에서 </td> <td colspan="6"> 주거더의 지간 </td></tr><tr> <td> 12 </td> <td colspan="2" rowspan="2">
+
+n개 지간에 걸쳐서 연속 $`L_m = \frac{1}{n}(L_1 + L_2... + L_n)`$
+
+</td> <td>   </td> <td> 2 </td> <td> 3 </td> <td> 4 </td> <td> 5 </td> <td> 지간 </td></tr><tr> <td>   </td> <td> Lc </td> <td> 1.2 </td> <td> 1.3 </td> <td> 1.4 </td> <td> 1.5 </td> <td>
+
+$`x`$Lm (최소 Lmax)
+
+</td></tr><tr> <td> 13 </td> <td colspan="2" rowspan="2"> 캔틸레버/ 현수(Suspended) 지간 교량 </td> <td> 캔틸레버 거더 </td> <td colspan="6"> 거더의 지간 </td></tr><tr> <td> 14 </td> <td> 현수 거더 </td> <td colspan="6"> 현수 거더의 지간 </td></tr><tr> <td> 15 </td> <td colspan="3"> 아치 </td> <td colspan="6"> 지간 절반 </td></tr><tr> <td> 16 </td> <td colspan="3"> 주거더 위에 침목을 바로 놓는 경우, 보와 이음매에 대하여 </td> <td colspan="6"> 주거더의 Lc </td></tr><tr> <td> 17 </td> <td colspan="9">
+
+교량 부재의 $`L_c`$는 강기둥, 지지 뼈대(Support Frame), 가로보, 연결 조인트, 받침, 앵커, 주춧돌(Bed Stone) 등과 같은 부재들과 주춧돌과 벽돌 사이 및 받침 아래의 압력의 지지에 적용된다&#46;
+
+</td></tr><tr> <td> 18 </td> <td colspan="9">
+
+부재에서의 총 응력이 몇 몇 항들의 합인 경우, 각 상응하는 지지 함수, 즉, 상판 슬라브 또는 레일베어러 경우의 방정식은 만약, 그 단면이 주거더의 계산에 고려된다면, 총 응력의 각 항은 상응하는 특성치 지간 $`L_c`$를 사용하여(4, 14번은 제외), 문제에 있어서의 운반 함수(Carrying Function)에 대한 동적 인자를 고려하여 계산되어야 한다&#46;
+
+</td></tr></tbody></table>
 
 (5) 식 (4.4(철)-1)로 충격계수를 계산하여 적용한다.
 
@@ -578,7 +658,11 @@ $`C_D`$ = 표 4.9-1에 의해 주어지는 교각의 기하학적 형상에 따�
 
 $`V`$ = 설계홍수시의 설계유속(m/s)
 
-<table><caption>표 4.9-1 항력계수</caption><tbody><tr> <td> 교각의 단면 형상 </td> <td> <code>C_D</code> </td></tr><tr> <td> 반원형(선단) 교각 </td> <td> 0.7 </td></tr><tr> <td> 사각형 교각 </td> <td> 1.4 </td></tr><tr> <td> 부유물질이 부착·집적된 교각 </td> <td> 1.4 </td></tr><tr> <td> 쐐기형 선단 교각(선단각 90o이하) </td> <td> 0.8 </td></tr><tr> <td> 타원형 </td> <td> 0.4 </td></tr></tbody></table>
+<table><caption>표 4.9-1 항력계수</caption><tbody><tr> <td> 교각의 단면 형상 </td> <td>
+
+$`C_D`$
+
+</td></tr><tr> <td> 반원형(선단) 교각 </td> <td> 0.7 </td></tr><tr> <td> 사각형 교각 </td> <td> 1.4 </td></tr><tr> <td> 부유물질이 부착·집적된 교각 </td> <td> 1.4 </td></tr><tr> <td> 쐐기형 선단 교각(선단각 90o이하) </td> <td> 0.8 </td></tr><tr> <td> 타원형 </td> <td> 0.4 </td></tr></tbody></table>
 
 (2) 종방향 항력은 종방향 동수압과 흐름에 노출된 투영면적을 곱하여 구한다.
 
@@ -598,7 +682,11 @@ $`C_L`$= 표 4.9-2로 주어지는 횡방향 항력계수
 
 그림 4.9.1 동수압을 보여 주는 교각의 평면도
 
-<table><caption>표 4.9-2 횡방향 항력계수</caption><tbody><tr> <td> 흐름과 교각의 종축이 이루는 각도, θ </td> <td> <code>C_L</code> </td></tr><tr> <td> 0o </td> <td> 0.0 </td></tr><tr> <td> 5o </td> <td> 0.5 </td></tr><tr> <td> 10o </td> <td> 0.7 </td></tr><tr> <td> 20o </td> <td> 0.9 </td></tr><tr> <td> ≥ 30o </td> <td> 1.0 </td></tr></tbody></table>
+<table><caption>표 4.9-2 횡방향 항력계수</caption><tbody><tr> <td> 흐름과 교각의 종축이 이루는 각도, θ </td> <td>
+
+$`C_L`$
+
+</td></tr><tr> <td> 0o </td> <td> 0.0 </td></tr><tr> <td> 5o </td> <td> 0.5 </td></tr><tr> <td> 10o </td> <td> 0.7 </td></tr><tr> <td> 20o </td> <td> 0.9 </td></tr><tr> <td> ≥ 30o </td> <td> 1.0 </td></tr></tbody></table>
 
 (2) 횡방향 항력은 횡방향 동수압과 흐름에 노출된 면적의 곱으로 구한다.
 
@@ -622,7 +710,11 @@ KDS 24 10 11(2.6.4(4)) 의 규정이 적용된다. 세굴설계홍수로 인한 
 
 기본풍속($`V_{10}`$)이란 재현기간 100년에 해당하는 개활지에서의 지상 10m의 10분 평균 풍속을 말한다. 기본풍속은 대상지역 인근 기상관측소의 장기풍속기록(태풍 또는 계절풍)과 지역적 위치를 동시에 고려하여 극치분포로부터 추정하거나 태풍자료의 시뮬레이션 등의 합리적인 방법으로 추정한다. 단 대상지역의 풍속자료가 가용치 못한 경우에는 표 4.10-1에 주어진 지역별 기본풍속을 사용할 수 있다.
 
-<table><caption>표 4.10-1 지역별 기본풍속(<code>V_{10}</code>)</caption><tbody><tr> <td> 구분 </td> <td> 지역 </td> <td> 지명 </td> <td> 기본풍속(m/s) </td></tr><tr> <td> Ⅰ </td> <td> 내륙 </td> <td> 서울, 대구, 대전, 춘천, 청주, 수원, 추풍령, 전주, 익산, 진주, 광주 </td> <td> 30 </td></tr><tr> <td> Ⅱ </td> <td> 서해안 </td> <td> 서산, 인천 </td> <td> 35 </td></tr><tr> <td> Ⅲ </td> <td> 서남해안 남해안 동남해안 </td> <td> 군산 여수, 통영, 부산 포항, 울산 </td> <td> 40 </td></tr><tr> <td> Ⅳ </td> <td> 동해안 제주지역 특수지역 </td> <td> 속초, 강릉 제주, 서귀포 목포 </td> <td> 45 </td></tr><tr> <td> Ⅴ </td> <td>   </td> <td> 울릉도 </td> <td> 50 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;10&#45;1 지역별 기본풍속($`V_{10}`$)
+
+</caption><tbody><tr> <td> 구분 </td> <td> 지역 </td> <td> 지명 </td> <td> 기본풍속(m/s) </td></tr><tr> <td> Ⅰ </td> <td> 내륙 </td> <td> 서울, 대구, 대전, 춘천, 청주, 수원, 추풍령, 전주, 익산, 진주, 광주 </td> <td> 30 </td></tr><tr> <td> Ⅱ </td> <td> 서해안 </td> <td> 서산, 인천 </td> <td> 35 </td></tr><tr> <td> Ⅲ </td> <td> 서남해안 남해안 동남해안 </td> <td> 군산 여수, 통영, 부산 포항, 울산 </td> <td> 40 </td></tr><tr> <td> Ⅳ </td> <td> 동해안 제주지역 특수지역 </td> <td> 속초, 강릉 제주, 서귀포 목포 </td> <td> 45 </td></tr><tr> <td> Ⅴ </td> <td>   </td> <td> 울릉도 </td> <td> 50 </td></tr></tbody></table>
 
 ##### 4.10.1.2 설계기준풍속
 
@@ -642,7 +734,23 @@ $`V_D`$ = 설계고도 $`\hat{z}`$에서의 10분 평균 설계기준풍속(m/s)
 
 $`z_D`$ = $`\hat{z}`$와 표 4.10-2의 $`z_{b}`$ 중에서 큰 값
 
-<table><caption>표 4.10-2 지표조도구분에 의한 각종 계수들</caption><tbody><tr> <td> 지표조도 구분 </td> <td> 지표 상황 </td> <td> a </td> <td> a2 </td> <td> <code>\delta</code> </td> <td> c </td> <td> ε </td> <td> <code>i</code>(m) </td> <td> <code>z_0</code>(m) </td> <td> <code>z_G</code>(m) </td></tr><tr> <td> I </td> <td> · 해상, 해안 </td> <td> 0.12 </td> <td> 0.174 </td> <td> 1.25 </td> <td> 0.15 </td> <td> 0.125 </td> <td> 200 </td> <td> 2 </td> <td> 200 </td></tr><tr> <td> II </td> <td> · 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 0.210 </td> <td> 1.54 </td> <td> 0.20 </td> <td> 0.200 </td> <td> 150 </td> <td> 5 </td> <td> 300 </td></tr><tr> <td> III </td> <td> · 수목과 저층건축물이 밀집하여 있는 지역 · 중, 고층 건물이 산재하여 있는 지역 · 완만한 구릉지 </td> <td> 0.22 </td> <td> 0.286 </td> <td> 2.22 </td> <td> 0.30 </td> <td> 0.333 </td> <td> 100 </td> <td> 10 </td> <td> 400 </td></tr><tr> <td> IV </td> <td> · 중, 고층 건물이 밀집하여 있는 지역 · 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 0.400 </td> <td> 3.33 </td> <td> 0.45 </td> <td> 0.500 </td> <td> 50 </td> <td> 20 </td> <td> 500 </td></tr></tbody></table>
+<table><caption>표 4.10-2 지표조도구분에 의한 각종 계수들</caption><tbody><tr> <td> 지표조도 구분 </td> <td> 지표 상황 </td> <td> a </td> <td> a2 </td> <td>
+
+$`\delta`$
+
+</td> <td> c </td> <td> ε </td> <td>
+
+$`i`$(m)
+
+</td> <td>
+
+$`z_0`$(m)
+
+</td> <td>
+
+$`z_G`$(m)
+
+</td></tr><tr> <td> I </td> <td> · 해상, 해안 </td> <td> 0.12 </td> <td> 0.174 </td> <td> 1.25 </td> <td> 0.15 </td> <td> 0.125 </td> <td> 200 </td> <td> 2 </td> <td> 200 </td></tr><tr> <td> II </td> <td> · 개활지, 농지, 전원 수목과 저층건축물이 산재하여 있는 지역 </td> <td> 0.16 </td> <td> 0.210 </td> <td> 1.54 </td> <td> 0.20 </td> <td> 0.200 </td> <td> 150 </td> <td> 5 </td> <td> 300 </td></tr><tr> <td> III </td> <td> · 수목과 저층건축물이 밀집하여 있는 지역 · 중, 고층 건물이 산재하여 있는 지역 · 완만한 구릉지 </td> <td> 0.22 </td> <td> 0.286 </td> <td> 2.22 </td> <td> 0.30 </td> <td> 0.333 </td> <td> 100 </td> <td> 10 </td> <td> 400 </td></tr><tr> <td> IV </td> <td> · 중, 고층 건물이 밀집하여 있는 지역 · 기복이 심한 구릉지 </td> <td> 0.29 </td> <td> 0.400 </td> <td> 3.33 </td> <td> 0.45 </td> <td> 0.500 </td> <td> 50 </td> <td> 20 </td> <td> 500 </td></tr></tbody></table>
 
 ##### 4.10.1.3 시공기준풍속
 
@@ -658,7 +766,19 @@ $$
 
 (1) 박스거더교, 플레이트거더교, 슬래브교에 작용하는 풍압은 표 4.10-3에 나타낸 값으로 한다.
 
-<table><caption>표 4.10-3 거더교의 풍압(kPa)</caption><tbody><tr> <td> 단면형상 </td> <td> 풍압(kPa) </td></tr><tr> <td> <code>1 \le B/D &lt; 8</code> </td> <td> <code>(4.0 - 0.2 \frac{B}{D})</code> </td></tr><tr> <td> <code>8 \le B/D</code> </td> <td> 2.4 </td></tr></tbody></table>
+<table><caption>표 4.10-3 거더교의 풍압(kPa)</caption><tbody><tr> <td> 단면형상 </td> <td> 풍압(kPa) </td></tr><tr> <td>
+
+$`1 \le B/D < 8`$
+
+</td> <td>
+
+$`(4.0 - 0.2 \frac{B}{D})`$
+
+</td></tr><tr> <td>
+
+$`8 \le B/D`$
+
+</td> <td> 2.4 </td></tr></tbody></table>
 
 여기서, $`B`$ = 교량 총폭(m) (그림 4.10-1 참조)
 
@@ -796,7 +916,15 @@ A = 300mm, t = 콘크리트 바닥판의 두께
 
 (3) 온도경사를 고려할 때 양 또는 음의 온도변화에 의한 내부응력과 구조변형은 KDS 24 10 11(4.6.13) 에 의하여 결정하여야 한다.
 
-<table><caption>표 4.11-2 온도경사 기본값</caption><tbody><tr> <td> <code>T_1</code>(oC) </td> <td> <code>T_2</code>(oC) </td></tr><tr> <td> 23 </td> <td> 6 </td></tr></tbody></table>
+<table><caption>표 4.11-2 온도경사 기본값</caption><tbody><tr> <td>
+
+$`T_1`$(oC)
+
+</td> <td>
+
+$`T_2`$(oC)
+
+</td></tr><tr> <td> 23 </td> <td> 6 </td></tr></tbody></table>
 
 <img src="../../assets/59acf0f0e5f6dc42ce6fd2289086abb71c50f09cf5e414c47520fd2347fc96e6.gif" alt="KCSC image">
 

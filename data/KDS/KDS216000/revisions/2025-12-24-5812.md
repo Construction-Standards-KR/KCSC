@@ -142,14 +142,22 @@ $`F`$ : 비계 위치에 대한 보정계수
 
 <table>
 <caption>
-표 1.6-1 안전시설물의 기본풍력계수(<code>c_0</code>)
+
+표 1&#46;6&#45;1 안전시설물의 기본풍력계수($`c_0`$)
+
 </caption>
 <tbody>
 <tr>
 <td>
-<code>\dot{\phi}_0</code></td>
+
+$`\dot{\phi}_0`$
+
+</td>
 <td>
-<code>c_0</code></td>
+
+$`c_0`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -183,8 +191,10 @@ $`F`$ : 비계 위치에 대한 보정계수
 </tr>
 <tr>
 <td colspan="2">
-주 1) <code>\phi</code> : 충실률(유효수압면적 / 외곽 전면적)
-2) 사이 값은 직선보간값을 적용한다.</td>
+
+주 1) $`\phi`$ : 충실률(유효수압면적 / 외곽 전면적) 2) 사이 값은 직선보간값을 적용한다&#46;
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -236,7 +246,10 @@ $`\mathcal{J}`$ : 망 또는 패널의 길이
 <td>
 전 부분</td>
 <td>
-<code>F=1.0</code></td>
+
+$`F=1.0`$
+
+</td>
 </tr>
 <tr>
 <td rowspan="5">
@@ -246,13 +259,19 @@ $`\mathcal{J}`$ : 망 또는 패널의 길이
 <td>
 상부 2개층</td>
 <td>
-<code>F=1.0</code></td>
+
+$`F=1.0`$
+
+</td>
 </tr>
 <tr>
 <td>
 기타 부분</td>
 <td>
-<code>F=1+0.31\phi</code></td>
+
+$`F=1+0.31\phi`$
+
+</td>
 </tr>
 <tr>
 <td rowspan="3">
@@ -260,23 +279,35 @@ $`\mathcal{J}`$ : 망 또는 패널의 길이
 <td>
 개구부 인접부 및 돌출부</td>
 <td>
-<code>F=-1.0</code></td>
+
+$`F=-1.0`$
+
+</td>
 </tr>
 <tr>
 <td>
 우각부에서 2스팬 이내</td>
 <td>
-<code>F=-1+0.23\phi</code></td>
+
+$`F=-1+0.23\phi`$
+
+</td>
 </tr>
 <tr>
 <td>
 기타 부분</td>
 <td>
-<code>F=-1+0.38\phi</code></td>
+
+$`F=-1+0.38\phi`$
+
+</td>
 </tr>
 <tr>
 <td colspan="4">
-주 1) <code>\phi</code> : 충실률</td>
+
+주 1) $`\phi`$ : 충실률
+
+</td>
 </tr>
 </tbody>
 </table>
@@ -367,7 +398,9 @@ $`\mathcal{J}`$ : 망 또는 패널의 길이
 
 <table>
 <caption>
-표 2.4-1 주틀의 압축성능(<code>P_{;\sigma}</code>)
+
+표 2&#46;4&#45;1 주틀의 압축성능($`P_{;\sigma}`$)
+
 </caption>
 <tbody>
 <tr>
@@ -397,7 +430,9 @@ $`\mathcal{J}`$ : 망 또는 패널의 길이
 
 <table>
 <caption>
-표 2.5-1 주틀의 압축성능(<code>P_{;\sigma}</code>)
+
+표 2&#46;5&#45;1 주틀의 압축성능($`P_{;\sigma}`$)
+
 </caption>
 <tbody>
 <tr>

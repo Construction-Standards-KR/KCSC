@@ -174,7 +174,15 @@ $`l`$ : 압축부재의 횡방향지지거리
 
 (3) 직사각형기둥에 대한 세장비 $`l_e/d`$는 $`l_{e1}/d_1`$와 $`l_{e2}/d_2`$ 중에서 큰 값으로 결정한다. 여기서 각각의 비는  표 4.3-1에 있는 적절한 좌굴길이계수 $`K_e`$에 따라 보정한다.
 
-<table><caption>표 4.3-1 좌굴길이계수, <code>K_{\boldsymbol{\sigma}}</code></caption><tbody><tr> <td> 좌굴 형태 </td> <td> <img src="../../assets/b94619dbcde579874c5a5d8725b1b53fd412d469ae4704a5edb668c0825dd59e.png" alt="KCSC image"> </td> <td colspan="2"> <img src="../../assets/06320d958801b27a16e8b385b6b64eea688b1159cda281ec6b47f733804de122.png" alt="KCSC image"> </td> <td> <img src="../../assets/be5bb3e5b431e9d663bd0b4771874161000b84f28a077402005077e8c7a71f15.png" alt="KCSC image"> </td> <td> <img src="../../assets/73deb1a734160680e6a1508c5e5b7aee14644be6d69dbf7887f76216df573f3d.png" alt="KCSC image"> </td> <td> <img src="../../assets/e6bf0c7f6e943546ead76efac60052e154fc6db4d0ea4d132f343b809097d965.png" alt="KCSC image"> </td> <td> <img src="../../assets/8e96a7366c292d0ebf637b8fd478e6675292531815f7fc397fd16f78138b57f2.png" alt="KCSC image"> </td></tr><tr> <td> <code>K_{\mathbf{T}}</code> </td> <td> 0.65 </td> <td colspan="2"> 0.80 </td> <td> 1.2 </td> <td> 1.0 </td> <td> 2.1 </td> <td> 2.4 </td></tr><tr> <td rowspan="4"> 단부의 지지 조건 </td> <td colspan="2"> <img src="../../assets/eccb082c60aa7742c7db5b611b40e2e156e17d408496e3739f0000115fd5b2cc.png" alt="KCSC image"> </td> <td colspan="5"> 회전, 이동 모두 고정 </td></tr><tr> <td colspan="2"> <img src="../../assets/7c4e2be264175053bf8bfe668bae5de053e54b5353b13aa54e40a6438d491e0b.png" alt="KCSC image"> </td> <td colspan="5"> 회전 자유, 이동 고정 </td></tr><tr> <td colspan="2"> <img src="../../assets/afce535d51cf22cf24f705b8b62e4cead6ea9012101939fce70f671ad10f240e.png" alt="KCSC image"> </td> <td colspan="5"> 회전 고정, 이동 자유 </td></tr><tr> <td colspan="2"> <img src="../../assets/23a5d4523ae1a5f72478f893fcccc7f4d2ab2711e7beef18391567a36f379c52.png" alt="KCSC image"> </td> <td colspan="5"> 회전, 이동 모두 자유 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;3&#45;1 좌굴길이계수, $`K_{\boldsymbol{\sigma}}`$
+
+</caption><tbody><tr> <td> 좌굴 형태 </td> <td> <img src="../../assets/b94619dbcde579874c5a5d8725b1b53fd412d469ae4704a5edb668c0825dd59e.png" alt="KCSC image"> </td> <td colspan="2"> <img src="../../assets/06320d958801b27a16e8b385b6b64eea688b1159cda281ec6b47f733804de122.png" alt="KCSC image"> </td> <td> <img src="../../assets/be5bb3e5b431e9d663bd0b4771874161000b84f28a077402005077e8c7a71f15.png" alt="KCSC image"> </td> <td> <img src="../../assets/73deb1a734160680e6a1508c5e5b7aee14644be6d69dbf7887f76216df573f3d.png" alt="KCSC image"> </td> <td> <img src="../../assets/e6bf0c7f6e943546ead76efac60052e154fc6db4d0ea4d132f343b809097d965.png" alt="KCSC image"> </td> <td> <img src="../../assets/8e96a7366c292d0ebf637b8fd478e6675292531815f7fc397fd16f78138b57f2.png" alt="KCSC image"> </td></tr><tr> <td>
+
+$`K_{\mathbf{T}}`$
+
+</td> <td> 0.65 </td> <td colspan="2"> 0.80 </td> <td> 1.2 </td> <td> 1.0 </td> <td> 2.1 </td> <td> 2.4 </td></tr><tr> <td rowspan="4"> 단부의 지지 조건 </td> <td colspan="2"> <img src="../../assets/eccb082c60aa7742c7db5b611b40e2e156e17d408496e3739f0000115fd5b2cc.png" alt="KCSC image"> </td> <td colspan="5"> 회전, 이동 모두 고정 </td></tr><tr> <td colspan="2"> <img src="../../assets/7c4e2be264175053bf8bfe668bae5de053e54b5353b13aa54e40a6438d491e0b.png" alt="KCSC image"> </td> <td colspan="5"> 회전 자유, 이동 고정 </td></tr><tr> <td colspan="2"> <img src="../../assets/afce535d51cf22cf24f705b8b62e4cead6ea9012101939fce70f671ad10f240e.png" alt="KCSC image"> </td> <td colspan="5"> 회전 고정, 이동 자유 </td></tr><tr> <td colspan="2"> <img src="../../assets/23a5d4523ae1a5f72478f893fcccc7f4d2ab2711e7beef18391567a36f379c52.png" alt="KCSC image"> </td> <td colspan="5"> 회전, 이동 모두 자유 </td></tr></tbody></table>
 
 (4) 기둥에 대한 세장비 $`l_e/d`$는 50을 초과하지 않도록 한다. 단, 시공 중에 75를 초과하지 않도록 한다.
 
@@ -198,7 +206,15 @@ $`c`$ ＝0.8(구조용 목재)
 
 ＝0.9(집성재)
 
-<table><caption>표 4.3-2 구조용 목재와 집성재에 대한 탄성계수의 변이계수(<code>COV_{\mathbf{\Pi}}</code>)</caption><tbody><tr> <td> 구   분 </td> <td> <code>COV_{\mathbf{m}}</code> </td></tr><tr> <td> 육안등급구조재 </td> <td> 0.25 </td></tr><tr> <td> 기계등급구조재(MSR) </td> <td> 0.11 </td></tr><tr> <td> 집성재 </td> <td> 0.10 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;3&#45;2 구조용 목재와 집성재에 대한 탄성계수의 변이계수($`COV_{\mathbf{\Pi}}`$)
+
+</caption><tbody><tr> <td> 구   분 </td> <td>
+
+$`COV_{\mathbf{m}}`$
+
+</td></tr><tr> <td> 육안등급구조재 </td> <td> 0.25 </td></tr><tr> <td> 기계등급구조재(MSR) </td> <td> 0.11 </td></tr><tr> <td> 집성재 </td> <td> 0.10 </td></tr></tbody></table>
 
 ##### 4.3.2.2 변단면기둥
 
@@ -366,7 +382,95 @@ $`K_{hE}`$＝0.745－1.225·$`COV_E`$
 
 (7) 양방향 휨을 받는 부재는 4.5.2에 따라 설계한다.
 
-<table><caption>표 4.4-1 휨부재의 유효길이, <code>i_{\sigma}</code></caption><tbody><tr> <td> 캔틸레버1) </td> <td> <code>i_{\mathbf{m}}/d</code>＜7일 때 </td> <td> <code>i_{\mathbf{m}}/d</code>≥7일 때 </td></tr><tr> <td> 등분포하중 </td> <td> <code>i_{\mathbf{c}}</code>＝1.33<code>i_{\mathbf{L}}</code> </td> <td> <code>i_{\mathbf{c}}</code>＝0.90<code>i_{\mathbf{L}}</code>＋3<code>d</code> </td></tr><tr> <td> 비지지 단에서의 집중하중 </td> <td> <code>i_{\mathbf{c}}</code>＝1.87<code>i_{\mathbf{L}}</code> </td> <td> <code>i_{\mathbf{c}}</code>＝1.44<code>i_{\mathbf{L}}</code>＋3<code>d</code> </td></tr><tr> <td> 단순보1),2) </td> <td> <code>i_{\mathbf{m}}/d</code>＜7일 때 </td> <td> <code>i_{\mathbf{m}}/d</code>≥7일 때 </td></tr><tr> <td> 등분포하중 </td> <td> <code>i_{\mathbf{c}}</code>＝2.06<code>i_{\mathbf{L}}</code> </td> <td> <code>i_{\mathbf{c}}</code>＝1.63<code>i_{\mathbf{L}}</code>＋3<code>d</code> </td></tr><tr> <td> 중간에 버팀지지가 없고 중앙에 집중하중 </td> <td> <code>i_{\mathbf{c}}</code>＝1.80<code>i_{\mathbf{L}}</code> </td> <td> <code>i_{\mathbf{c}}</code>＝1.37<code>i_{\mathbf{L}}</code>＋3<code>d</code> </td></tr><tr> <td> 중앙에 버팀지지가 있고 중앙에 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.11<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 1/3점에 버팀지지가 있고 1/3 점에 2개의 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.68<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 1/4점에 버팀지지가 있고 1/4 점에 3개의 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.54<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 1/5점에 버팀지지가 있고 1/5 점에 4개의 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.68<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 1/6점에 버팀지지가 있고 1/6 점에 5개의 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.73<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 1/7점에 버팀지지가 있고 1/7 점에 6개의 집중하중 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.78<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 7개 이상의 집중하중과 각 하중점에 버팀지지 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.84<code>i_{\mathbf{L}}</code> </td></tr><tr> <td> 단부모멘트 </td> <td colspan="2"> <code>i_{\mathbf{c}}</code>＝1.84<code>i_{\mathbf{L}}</code> </td></tr><tr> <td colspan="3"> 주 1) 표 4.4-1에 규정되지 않은 하중상태를 가진 단순보 혹은 캔틸레버 휨부재에 대하여  <code>i_{\mathbf{c}}</code>＝2.06<code>i_{\mathbf{L}}</code>         (<code>i_{\mathbf{m}}/d</code>＜7)  <code>i_{\mathbf{c}}</code>＝1.63<code>i_{\mathbf{L}}</code>＋3<code>d</code>    (7≤<code>i_{\mathbf{m}}/d</code>≤14.3)  <code>i_{\mathbf{c}}</code>＝1.84<code>i_{\mathbf{L}}</code>         (<code>i_{\mathbf{m}}/d</code>＞14.3)    2) 연속보의 경우 표의 값이나 구조해석에 기초하여 적용한다. </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4&#45;1 휨부재의 유효길이, $`i_{\sigma}`$
+
+</caption><tbody><tr> <td> 캔틸레버1) </td> <td>
+
+$`i_{\mathbf{m}}/d`$＜7일 때
+
+</td> <td>
+
+$`i_{\mathbf{m}}/d`$≥7일 때
+
+</td></tr><tr> <td> 등분포하중 </td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;33$`i_{\mathbf{L}}`$
+
+</td> <td>
+
+$`i_{\mathbf{c}}`$＝0&#46;90$`i_{\mathbf{L}}`$＋3$`d`$
+
+</td></tr><tr> <td> 비지지 단에서의 집중하중 </td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;87$`i_{\mathbf{L}}`$
+
+</td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;44$`i_{\mathbf{L}}`$＋3$`d`$
+
+</td></tr><tr> <td> 단순보1),2) </td> <td>
+
+$`i_{\mathbf{m}}/d`$＜7일 때
+
+</td> <td>
+
+$`i_{\mathbf{m}}/d`$≥7일 때
+
+</td></tr><tr> <td> 등분포하중 </td> <td>
+
+$`i_{\mathbf{c}}`$＝2&#46;06$`i_{\mathbf{L}}`$
+
+</td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;63$`i_{\mathbf{L}}`$＋3$`d`$
+
+</td></tr><tr> <td> 중간에 버팀지지가 없고 중앙에 집중하중 </td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;80$`i_{\mathbf{L}}`$
+
+</td> <td>
+
+$`i_{\mathbf{c}}`$＝1&#46;37$`i_{\mathbf{L}}`$＋3$`d`$
+
+</td></tr><tr> <td> 중앙에 버팀지지가 있고 중앙에 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;11$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 1/3점에 버팀지지가 있고 1/3 점에 2개의 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;68$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 1/4점에 버팀지지가 있고 1/4 점에 3개의 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;54$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 1/5점에 버팀지지가 있고 1/5 점에 4개의 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;68$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 1/6점에 버팀지지가 있고 1/6 점에 5개의 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;73$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 1/7점에 버팀지지가 있고 1/7 점에 6개의 집중하중 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;78$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 7개 이상의 집중하중과 각 하중점에 버팀지지 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;84$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td> 단부모멘트 </td> <td colspan="2">
+
+$`i_{\mathbf{c}}`$＝1&#46;84$`i_{\mathbf{L}}`$
+
+</td></tr><tr> <td colspan="3">
+
+주 1) 표 4&#46;4&#45;1에 규정되지 않은 하중상태를 가진 단순보 혹은 캔틸레버 휨부재에 대하여 $`i_{\mathbf{c}}`$＝2&#46;06$`i_{\mathbf{L}}`$ ($`i_{\mathbf{m}}/d`$＜7) $`i_{\mathbf{c}}`$＝1&#46;63$`i_{\mathbf{L}}`$＋3$`d`$ (7≤$`i_{\mathbf{m}}/d`$≤14&#46;3) $`i_{\mathbf{c}}`$＝1&#46;84$`i_{\mathbf{L}}`$ ($`i_{\mathbf{m}}/d`$＞14&#46;3) 2) 연속보의 경우 표의 값이나 구조해석에 기초하여 적용한다&#46;
+
+</td></tr></tbody></table>
 
 #### 4.4.3 전단
 
@@ -682,7 +786,19 @@ $`\theta`$:하중이 가해지는 방향과 섬유방향(부재의 길이방향�
 
 목구조에 적용되는 지진력저항시스템에 대한 설계계수는 표 4.7-1과 같다.
 
-<table><caption>표 4.7-1 목구조의 지진력저항시스템에 대한 설계계수</caption><tbody><tr> <td rowspan="2"> 기본 지진력 저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 내진설계 범주에 따른 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td> 반응보정계수  <code>\mathbf{R}</code> </td> <td> 시스템초과   강도계수 <code>\Omega_{\mathbf{r}}</code> </td> <td> 변위증폭계수 <code>c_{\mathbf{r}}</code> </td> <td> A 또는 B </td> <td> C </td> <td> D </td></tr><tr> <td colspan="7"> 1. 내력벽 시스템 </td></tr><tr> <td>  1-e 경골목구조 전단벽 </td> <td> 6.0 </td> <td> 3.0 </td> <td> 4.0 </td> <td> 허용 </td> <td> 허용 </td> <td> 허용 </td></tr><tr> <td colspan="7"> 2. 건물 골조 시스템 </td></tr><tr> <td>  2-r 경골목구조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> 허용 </td> <td> 허용 </td> <td> 허용 </td></tr></tbody></table>
+<table><caption>표 4.7-1 목구조의 지진력저항시스템에 대한 설계계수</caption><tbody><tr> <td rowspan="2"> 기본 지진력 저항시스템 </td> <td colspan="3"> 설계계수 </td> <td colspan="3"> 내진설계 범주에 따른 시스템의 제한과 높이(m) 제한 </td></tr><tr> <td>
+
+반응보정계수 $`\mathbf{R}`$
+
+</td> <td>
+
+시스템초과 강도계수 $`\Omega_{\mathbf{r}}`$
+
+</td> <td>
+
+변위증폭계수 $`c_{\mathbf{r}}`$
+
+</td> <td> A 또는 B </td> <td> C </td> <td> D </td></tr><tr> <td colspan="7"> 1. 내력벽 시스템 </td></tr><tr> <td>  1-e 경골목구조 전단벽 </td> <td> 6.0 </td> <td> 3.0 </td> <td> 4.0 </td> <td> 허용 </td> <td> 허용 </td> <td> 허용 </td></tr><tr> <td colspan="7"> 2. 건물 골조 시스템 </td></tr><tr> <td>  2-r 경골목구조 전단벽 </td> <td> 6.5 </td> <td> 2.5 </td> <td> 4.5 </td> <td> 허용 </td> <td> 허용 </td> <td> 허용 </td></tr></tbody></table>
 
 (2) 기본진동주기
 
@@ -710,9 +826,25 @@ KDS 41 17 00(7.2.5) 의 식 (7.2-8)과 식 (7.2-9)에서 지진력의 연직분�
 
 (1) 허용처짐은 수평격막과 이와 접합된 하중분산 또는 저항구조가 설계하중조건하에서 구조적인 성능을 유지하고 건축물 내의 사람이나 재산에 피해를 주지 않으면서 작용하중을 지지할 수 있는 정도의 처짐으로 한다. 수평격막구조의 처짐에 대한 산정에는 일반적인 휨 및 전단 요소들뿐만 아니라 수평격막의 처짐에 영향을 주는 파스너의 변형 같은 다른 요소들까지 고려한다.
 
-<table><caption>표 4.7-2 못의 미끄러짐에 따른 수평 및 수직격막의 처짐산정에 사용하는 <code>e_m</code>값1,4)</caption><tbody><tr> <td rowspan="3"> 못 1개당 작용하중(N)3) </td> <td colspan="3"> 못의 종류별 <code>c_m</code>값(mm)2) </td></tr><tr> <td colspan="3"> 못 </td></tr><tr> <td> 6d </td> <td> 8d </td> <td> 10d </td></tr><tr> <td> 300  </td> <td> 0.23 </td> <td> 0.15 </td> <td> 0.12 </td></tr><tr> <td> 400  </td> <td> 0.38 </td> <td> 0.23 </td> <td> 0.18 </td></tr><tr> <td> 500  </td> <td> 0.60 </td> <td> 0.32 </td> <td> 0.25 </td></tr><tr> <td> 600  </td> <td> 0.95 </td> <td> 0.44 </td> <td> 0.33 </td></tr><tr> <td> 700  </td> <td> 1.49 </td> <td> 0.61 </td> <td> 0.43 </td></tr><tr> <td> 800  </td> <td> － </td> <td> 0.85 </td> <td> 0.57 </td></tr><tr> <td> 900  </td> <td> － </td> <td> 1.17 </td> <td> 0.74 </td></tr><tr> <td> 1,000  </td> <td> － </td> <td> －  </td> <td> 0.98 </td></tr><tr> <td colspan="4"> 주 1) 구조용 1급 이외의 다른 등급의 합판에 대하여는 <code>c_n</code>값을 20% 증가시킨다.    2) 표의 값들은 보통못 표에 적용한다.    3)못 1개당 작용하중(N)＝수평격막의 가장자리 또는 전단벽의 상부에서 단위길이당 최대전단력에 판재 측면에서의 못질간격을 곱한 값     4) 미건조목재(함수율 19% 이상)에 대하여 표의 값을 2배로 한다. </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 4.7-3 수평격막의 처짐을 산정하기 위하여 적용하는 덮개용 목질판상재의 전단강성계수</caption><tbody><tr> <td rowspan="4"> 목질판상재의 종류 </td> <td rowspan="4"> 경간 등급 </td> <td colspan="8"> 전단강성계수(<code>G_t</code>)(N/mm 목질판상재의 너비 또는 두께) </td></tr><tr> <td colspan="4"> 1등급 </td> <td colspan="4"> 2등급 </td></tr><tr> <td colspan="3"> 합판 </td> <td rowspan="2"> OSB </td> <td colspan="3"> 합판 </td> <td rowspan="2"> OSB </td></tr><tr> <td> 3매 합판 </td> <td> 4매 합판 </td> <td> 5매 합판1) </td> <td> 3매 합판 </td> <td> 4매 합판 </td> <td> 5매 합판1) </td></tr><tr> <td rowspan="5"> 일반덮개용 (바닥 밑판에 적용하는 경우) </td> <td> R-24 </td> <td> 5,600  </td> <td> 7,400 </td> <td> 7,200 </td> <td> 13,500 </td> <td> 4,300  </td> <td> 5,600  </td> <td> 6,500  </td> <td> 13,500 </td></tr><tr> <td> R-24/F-16 </td> <td> 6,100 </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> R-32/F-16 </td> <td> 6,100 </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> R-40/F-20 </td> <td> 6,400 </td> <td> 8,400 </td> <td> 8,300  </td> <td> 15,400 </td> <td> 4,900 </td> <td> 6,400  </td> <td> 7,500  </td> <td> 15,400 </td></tr><tr> <td> R-48/F-24 </td> <td> 7,000 </td> <td> 9,100 </td> <td> 8,900  </td> <td> 16,800 </td> <td> 5,400 </td> <td> 7,000  </td> <td> 8,100  </td> <td> 16,800 </td></tr><tr> <td rowspan="5"> 일체형 덮개용 (바닥 밑판에 적용하지 않는 경우) </td> <td> SF-16 </td> <td> 6,100  </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> SF-20 </td> <td> 6,300  </td> <td> 8,300 </td> <td> 8,000 </td> <td> 14,600 </td> <td> 4,900 </td> <td> 6,300  </td> <td> 7,300  </td> <td> 14,600 </td></tr><tr> <td> SF-24 </td> <td> 6,800 </td> <td> 8,800 </td> <td> 8,600 </td> <td> 15,400 </td> <td> 5,200  </td> <td> 6,800  </td> <td> 7,800  </td> <td> 15,400 </td></tr><tr> <td> SF-32 </td> <td> 8,200 </td> <td> 10,600 </td> <td> 10,400  </td> <td> 19,200 </td> <td> 6,300  </td> <td> 8,200  </td> <td> 9,400  </td> <td> 19,200 </td></tr><tr> <td> SF-48 </td> <td> 11,400 </td> <td> 15,000 </td> <td> 14,600  </td> <td> 27,100 </td> <td> 8,800  </td> <td> 11,400  </td> <td> 13,300  </td> <td> 27,100 </td></tr><tr> <td colspan="10"> 주 1) 5층 이상을 갖는 합판에 대해서는 5매 합판의 값을 적용한다. 5매/3층 합판에 대해서는 4매 합판에 대한 값을 적용한다. </td></tr></tbody></table>
+표 4&#46;7&#45;2 못의 미끄러짐에 따른 수평 및 수직격막의 처짐산정에 사용하는 $`e_m`$값1,4)
+
+</caption><tbody><tr> <td rowspan="3"> 못 1개당 작용하중(N)3) </td> <td colspan="3">
+
+못의 종류별 $`c_m`$값(mm)2)
+
+</td></tr><tr> <td colspan="3"> 못 </td></tr><tr> <td> 6d </td> <td> 8d </td> <td> 10d </td></tr><tr> <td> 300  </td> <td> 0.23 </td> <td> 0.15 </td> <td> 0.12 </td></tr><tr> <td> 400  </td> <td> 0.38 </td> <td> 0.23 </td> <td> 0.18 </td></tr><tr> <td> 500  </td> <td> 0.60 </td> <td> 0.32 </td> <td> 0.25 </td></tr><tr> <td> 600  </td> <td> 0.95 </td> <td> 0.44 </td> <td> 0.33 </td></tr><tr> <td> 700  </td> <td> 1.49 </td> <td> 0.61 </td> <td> 0.43 </td></tr><tr> <td> 800  </td> <td> － </td> <td> 0.85 </td> <td> 0.57 </td></tr><tr> <td> 900  </td> <td> － </td> <td> 1.17 </td> <td> 0.74 </td></tr><tr> <td> 1,000  </td> <td> － </td> <td> －  </td> <td> 0.98 </td></tr><tr> <td colspan="4">
+
+주 1) 구조용 1급 이외의 다른 등급의 합판에 대하여는 $`c_n`$값을 20% 증가시킨다&#46; 2) 표의 값들은 보통못 표에 적용한다&#46; 3)못 1개당 작용하중(N)＝수평격막의 가장자리 또는 전단벽의 상부에서 단위길이당 최대전단력에 판재 측면에서의 못질간격을 곱한 값 4) 미건조목재(함수율 19% 이상)에 대하여 표의 값을 2배로 한다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 4.7-3 수평격막의 처짐을 산정하기 위하여 적용하는 덮개용 목질판상재의 전단강성계수</caption><tbody><tr> <td rowspan="4"> 목질판상재의 종류 </td> <td rowspan="4"> 경간 등급 </td> <td colspan="8">
+
+전단강성계수($`G_t`$)(N/mm 목질판상재의 너비 또는 두께)
+
+</td></tr><tr> <td colspan="4"> 1등급 </td> <td colspan="4"> 2등급 </td></tr><tr> <td colspan="3"> 합판 </td> <td rowspan="2"> OSB </td> <td colspan="3"> 합판 </td> <td rowspan="2"> OSB </td></tr><tr> <td> 3매 합판 </td> <td> 4매 합판 </td> <td> 5매 합판1) </td> <td> 3매 합판 </td> <td> 4매 합판 </td> <td> 5매 합판1) </td></tr><tr> <td rowspan="5"> 일반덮개용 (바닥 밑판에 적용하는 경우) </td> <td> R-24 </td> <td> 5,600  </td> <td> 7,400 </td> <td> 7,200 </td> <td> 13,500 </td> <td> 4,300  </td> <td> 5,600  </td> <td> 6,500  </td> <td> 13,500 </td></tr><tr> <td> R-24/F-16 </td> <td> 6,100 </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> R-32/F-16 </td> <td> 6,100 </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> R-40/F-20 </td> <td> 6,400 </td> <td> 8,400 </td> <td> 8,300  </td> <td> 15,400 </td> <td> 4,900 </td> <td> 6,400  </td> <td> 7,500  </td> <td> 15,400 </td></tr><tr> <td> R-48/F-24 </td> <td> 7,000 </td> <td> 9,100 </td> <td> 8,900  </td> <td> 16,800 </td> <td> 5,400 </td> <td> 7,000  </td> <td> 8,100  </td> <td> 16,800 </td></tr><tr> <td rowspan="5"> 일체형 덮개용 (바닥 밑판에 적용하지 않는 경우) </td> <td> SF-16 </td> <td> 6,100  </td> <td> 7,900 </td> <td> 7,700 </td> <td> 14,600 </td> <td> 4,700  </td> <td> 6,100  </td> <td> 7,000  </td> <td> 14,600 </td></tr><tr> <td> SF-20 </td> <td> 6,300  </td> <td> 8,300 </td> <td> 8,000 </td> <td> 14,600 </td> <td> 4,900 </td> <td> 6,300  </td> <td> 7,300  </td> <td> 14,600 </td></tr><tr> <td> SF-24 </td> <td> 6,800 </td> <td> 8,800 </td> <td> 8,600 </td> <td> 15,400 </td> <td> 5,200  </td> <td> 6,800  </td> <td> 7,800  </td> <td> 15,400 </td></tr><tr> <td> SF-32 </td> <td> 8,200 </td> <td> 10,600 </td> <td> 10,400  </td> <td> 19,200 </td> <td> 6,300  </td> <td> 8,200  </td> <td> 9,400  </td> <td> 19,200 </td></tr><tr> <td> SF-48 </td> <td> 11,400 </td> <td> 15,000 </td> <td> 14,600  </td> <td> 27,100 </td> <td> 8,800  </td> <td> 11,400  </td> <td> 13,300  </td> <td> 27,100 </td></tr><tr> <td colspan="10"> 주 1) 5층 이상을 갖는 합판에 대해서는 5매 합판의 값을 적용한다. 5매/3층 합판에 대해서는 4매 합판에 대한 값을 적용한다. </td></tr></tbody></table>
 
 전체적으로 균일하게 못박기하고 보막이를 한 목재수평격막구조의 처짐$`(\Delta)`$은 식(4.7-1)에 따라 산정한다. 불균일하게 못박기한 수평격막구조에 대하여는 식(4.7-1)에서 세 번째 항의 계수인 0.000614를 시험이나 이론적 분석에 근거하여 보정한다.
 
@@ -750,7 +882,11 @@ $`\sum(\Delta_c X_c)`$ :수평격막의 양측면에 존재하는 현재 이음�
 
 <table><caption>표 4.7-5 구조용 목질판상재의 경간, 두께 및 허용하중1,2,3)</caption><tbody><tr> <td colspan="2"> 구조용 목질판상재의 경간등급 </td> <td colspan="4"> 지붕4) </td> <td> 바닥5) </td></tr><tr> <td rowspan="2"> 경간등급 (지붕/바닥) </td> <td rowspan="2"> 두께 (mm) </td> <td colspan="2"> 최대경간(mm) </td> <td colspan="2"> 허용하중6)(kPa) </td> <td rowspan="2"> 최대경간 (mm) </td></tr><tr> <td> 측면지지7) </td> <td> 측면비지지 </td> <td> 총하중 </td> <td> 활하중 </td></tr><tr> <td> R-24/F-0 </td> <td> 9,12 </td> <td> 600 </td> <td> 5008) </td> <td> 1.9 </td> <td> 1.4 </td> <td> 0 </td></tr><tr> <td> R-24/F-16 </td> <td> 9,12 </td> <td> 600 </td> <td> 600 </td> <td> 2.3 </td> <td> 1.9 </td> <td> 410 </td></tr><tr> <td> R-32/F-16 </td> <td> 12,15 </td> <td> 800 </td> <td> 700 </td> <td> 1.9 </td> <td> 1.4 </td> <td> 4109) </td></tr><tr> <td> R-40/F-20 </td> <td> 15,18,21 </td> <td> 1,000 </td> <td> 800 </td> <td> 1.9 </td> <td> 1.4 </td> <td> 5109,10) </td></tr><tr> <td> R-48/F-24 </td> <td> 18,21 </td> <td> 1,200 </td> <td> 900 </td> <td> 2.1 </td> <td> 1.6 </td> <td> 610 </td></tr><tr> <td colspan="7"> 주 1) 목질판상재의 너비가 600mm 이상인 경우에 적용한다.     2) 구조용 목질판상재에 관한 규정은 KDS 41 50 10(3.3) 에 따른다.     3) 강축방향이 지지점과 수직이고 2개 이상의 경간에 걸쳐 사용될 때 적용한다.    4) 등분포하중조건에서 고정하중과 활하중을 합한 경우 처짐의 제한요건은 경간의 1/180, 활하중만 있는 경우 처짐의 제한요건은 경간의 1/240로 한다.    5) 최소두께 6mm의 바닥덮개나 38mm의 경량콘크리트바닥이 바탕바닥 위에 있지 않으면, 구조용 목질판상재의 측면은 제혀쪽매로 하여 있거나 아니면 보막이로 지지하여야 한다. 등분포허용하중에 따른 허용처짐이 경간의 1/360인 경우 610mm 경간은 3.2kPa을 기준으로 한 것이며, 이외의 경간은 4.6kPa을 기준으로 한 것이다.    6) 최대경간에서 허용하중    7) 소재보막이만으로 보막이된 격막의 요건에 적합하다.    8) 12mm 목질판상재의 경우 최대경간은 610mm로 하여야 한다.    9) 장선에 직각으로 19mm의 목재쪽마루를 시공할 경우 경간은 610mm까지 허용한다.    10) 38mm의 경량콘크리트를 목질판상재 위에 시공할 경우 경간은 610mm까지 허용한다. </td></tr></tbody></table>
 
-<table><caption>표 4.7-6 낙엽송류1)로 골조를 구성한 수평격막의 허용단위전단내력2)(단위：kN/m)</caption><tbody><tr> <td rowspan="5"> 못의 크기 </td> <td rowspan="5"> 목질 판재의 최소 두께 (mm) </td> <td rowspan="5"> 골조 부재의 최소 너비4) (mm) </td> <td colspan="4"> 보막이가 있는 수평격막  </td> <td colspan="2"> 보막이가 없는 격막  </td></tr><tr> <td colspan="4"> 격막의 경계부(모든 경우), 하중에 평행한 연속된 목질판상재의 가장자리(III, IV형 격막)에서 못박기 간격(mm)3) </td> <td colspan="2"> 지지되는 가장자리에서  못박기 최대간격 150mm3)  </td></tr><tr> <td> 150 </td> <td> 100 </td> <td> 60  </td> <td> 50 </td> <td rowspan="3"> I형 격막 </td> <td rowspan="3"> I형 격막 이외의 경우  </td></tr><tr> <td colspan="4"> 위와는 다른 모든 판재의 가장자리에서 못박기 간격(I, II, III, IV형 격막의 경우)(mm)3) </td></tr><tr> <td> 150 </td> <td> 150 </td> <td> 100 </td> <td> 75 </td></tr><tr> <td rowspan="2"> 6d5) </td> <td rowspan="2"> 9 </td> <td> 38 </td> <td> 2.5 </td> <td> 3.4 </td> <td> 5.1 </td> <td> 5.7 </td> <td> 2.2 </td> <td> 1.7 </td></tr><tr> <td> 64 </td> <td> 2.8 </td> <td> 3.8 </td> <td> 5.7 </td> <td> 6.4 </td> <td> 2.5 </td> <td> 1.9 </td></tr><tr> <td rowspan="4"> 8d </td> <td rowspan="2"> 9 </td> <td> 38 </td> <td> 3.2 </td> <td> 4.3 </td> <td> 6.5 </td> <td> 7.4 </td> <td> 2.9 </td> <td> 2.2 </td></tr><tr> <td> 64 </td> <td> 3.6 </td> <td> 4.9 </td> <td> 7.3 </td> <td> 8.3 </td> <td> 3.2 </td> <td> 2.4 </td></tr><tr> <td rowspan="2"> 12 </td> <td> 38 </td> <td> 3.6 </td> <td> 4.9 </td> <td> 7.2 </td> <td> 8.1 </td> <td> 3.2 </td> <td> 2.4 </td></tr><tr> <td> 64 </td> <td> 4.1 </td> <td> 5.4 </td> <td> 8.1 </td> <td> 9.2 </td> <td> 3.6 </td> <td> 2.7 </td></tr><tr> <td rowspan="6"> 10d    </td> <td rowspan="2"> 12 </td> <td> 38 </td> <td> 3.9 </td> <td> 5.2 </td> <td> 7.8 </td> <td> 8.9 </td> <td> 3.4 </td> <td> 2.6 </td></tr><tr> <td> 64 </td> <td> 4.4 </td> <td> 5.8 </td> <td> 8.8 </td> <td> 10 </td> <td> 3.9 </td> <td> 2.9 </td></tr><tr> <td rowspan="2"> 15 </td> <td> 38 </td> <td> 4.3 </td> <td> 5.8 </td> <td> 8.7 </td> <td> 9.9 </td> <td> 3.9 </td> <td> 2.9 </td></tr><tr> <td> 64 </td> <td> 4.9 </td> <td> 6.5 </td> <td> 9.8 </td> <td> 11.1 </td> <td> 4.3 </td> <td> 3.2 </td></tr><tr> <td rowspan="2"> 18 </td> <td> 64 </td> <td> － </td> <td> 8.76) </td> <td> 12.76) </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td> 89 </td> <td> － </td> <td> 10.26) </td> <td> 14.66) </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td colspan="9"> 주 1) 다른 수종의 경우 해당 수종의 비중을 찾아서 비중계수＝1－(0.5－<code>s/2</code>)를 구하여 해당 허용전단내력에 이 조정계수를 곱하여 허용단위전단내력을 산출한다.       여기서 <code>s/2</code>는 골조부재의 비중이며 이 비중계수는 1을 초과할 수 없다.    2) 이 표의 값은 건조조건에서 정상하중기간에 근거한 값이다.     3)중간의 골재부재를 따라 못박기 간격 300mm 이하(지지대의 간격이 1,200mm이면 150mm)    4) 가장자리나 목질판상재의 인접부에 위치하지 않는 골조부재의 최소너비는 38mm 이상이어야 한다.    5)표에서 규정한 못의 크기가 아닌 다른 종류의 못을 사용할 경우 표의 값에 다음 식에서 구한 보정계수를 적용한다.  <code>\left(\frac{d_1}{d_2}\right)^2</code>, <code>d_1 &lt; d_2</code>  여기서 <code>d_1</code>：표준이 아닌 못의 직경  <code>d_2</code>：표준 못의 직경    6) 못을 2열로 박는다. </td></tr></tbody></table>
+<table><caption>표 4.7-6 낙엽송류1)로 골조를 구성한 수평격막의 허용단위전단내력2)(단위：kN/m)</caption><tbody><tr> <td rowspan="5"> 못의 크기 </td> <td rowspan="5"> 목질 판재의 최소 두께 (mm) </td> <td rowspan="5"> 골조 부재의 최소 너비4) (mm) </td> <td colspan="4"> 보막이가 있는 수평격막  </td> <td colspan="2"> 보막이가 없는 격막  </td></tr><tr> <td colspan="4"> 격막의 경계부(모든 경우), 하중에 평행한 연속된 목질판상재의 가장자리(III, IV형 격막)에서 못박기 간격(mm)3) </td> <td colspan="2"> 지지되는 가장자리에서  못박기 최대간격 150mm3)  </td></tr><tr> <td> 150 </td> <td> 100 </td> <td> 60  </td> <td> 50 </td> <td rowspan="3"> I형 격막 </td> <td rowspan="3"> I형 격막 이외의 경우  </td></tr><tr> <td colspan="4"> 위와는 다른 모든 판재의 가장자리에서 못박기 간격(I, II, III, IV형 격막의 경우)(mm)3) </td></tr><tr> <td> 150 </td> <td> 150 </td> <td> 100 </td> <td> 75 </td></tr><tr> <td rowspan="2"> 6d5) </td> <td rowspan="2"> 9 </td> <td> 38 </td> <td> 2.5 </td> <td> 3.4 </td> <td> 5.1 </td> <td> 5.7 </td> <td> 2.2 </td> <td> 1.7 </td></tr><tr> <td> 64 </td> <td> 2.8 </td> <td> 3.8 </td> <td> 5.7 </td> <td> 6.4 </td> <td> 2.5 </td> <td> 1.9 </td></tr><tr> <td rowspan="4"> 8d </td> <td rowspan="2"> 9 </td> <td> 38 </td> <td> 3.2 </td> <td> 4.3 </td> <td> 6.5 </td> <td> 7.4 </td> <td> 2.9 </td> <td> 2.2 </td></tr><tr> <td> 64 </td> <td> 3.6 </td> <td> 4.9 </td> <td> 7.3 </td> <td> 8.3 </td> <td> 3.2 </td> <td> 2.4 </td></tr><tr> <td rowspan="2"> 12 </td> <td> 38 </td> <td> 3.6 </td> <td> 4.9 </td> <td> 7.2 </td> <td> 8.1 </td> <td> 3.2 </td> <td> 2.4 </td></tr><tr> <td> 64 </td> <td> 4.1 </td> <td> 5.4 </td> <td> 8.1 </td> <td> 9.2 </td> <td> 3.6 </td> <td> 2.7 </td></tr><tr> <td rowspan="6"> 10d    </td> <td rowspan="2"> 12 </td> <td> 38 </td> <td> 3.9 </td> <td> 5.2 </td> <td> 7.8 </td> <td> 8.9 </td> <td> 3.4 </td> <td> 2.6 </td></tr><tr> <td> 64 </td> <td> 4.4 </td> <td> 5.8 </td> <td> 8.8 </td> <td> 10 </td> <td> 3.9 </td> <td> 2.9 </td></tr><tr> <td rowspan="2"> 15 </td> <td> 38 </td> <td> 4.3 </td> <td> 5.8 </td> <td> 8.7 </td> <td> 9.9 </td> <td> 3.9 </td> <td> 2.9 </td></tr><tr> <td> 64 </td> <td> 4.9 </td> <td> 6.5 </td> <td> 9.8 </td> <td> 11.1 </td> <td> 4.3 </td> <td> 3.2 </td></tr><tr> <td rowspan="2"> 18 </td> <td> 64 </td> <td> － </td> <td> 8.76) </td> <td> 12.76) </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td> 89 </td> <td> － </td> <td> 10.26) </td> <td> 14.66) </td> <td> － </td> <td> － </td> <td> － </td></tr><tr> <td colspan="9">
+
+주 1) 다른 수종의 경우 해당 수종의 비중을 찾아서 비중계수＝1－(0&#46;5－$`s/2`$)를 구하여 해당 허용전단내력에 이 조정계수를 곱하여 허용단위전단내력을 산출한다&#46; 여기서 $`s/2`$는 골조부재의 비중이며 이 비중계수는 1을 초과할 수 없다&#46; 2) 이 표의 값은 건조조건에서 정상하중기간에 근거한 값이다&#46; 3)중간의 골재부재를 따라 못박기 간격 300mm 이하(지지대의 간격이 1,200mm이면 150mm) 4) 가장자리나 목질판상재의 인접부에 위치하지 않는 골조부재의 최소너비는 38mm 이상이어야 한다&#46; 5)표에서 규정한 못의 크기가 아닌 다른 종류의 못을 사용할 경우 표의 값에 다음 식에서 구한 보정계수를 적용한다&#46; $`\left(\frac{d_1}{d_2}\right)^2`$, $`d_1 < d_2`$ 여기서 $`d_1`$：표준이 아닌 못의 직경 $`d_2`$：표준 못의 직경 6) 못을 2열로 박는다&#46;
+
+</td></tr></tbody></table>
 
 #### 4.7.4 목재전단벽의 설계
 
@@ -872,13 +1008,25 @@ $`h`$:모멘트저항요소간의 중심간 거리
 
 지진하중에 대한 산정에서 개구부가 없는 전단벽 부위의 너비의 합 $`\sum L_i`$을 산정하기 위하여 고려되는 개구부가 없는 전단벽부위 중의 어느 하나라도 그 높이 대 너비비가 2：1을 초과하고 3.5：1을 초과하지 않는 경우 기준단위전단내력에 $`\frac{2w}{h}`$를 곱하여야 한다.
 
-<table><caption>표 4.7-8 낙엽송류1)로 골조를 구성한 전단벽의 허용전단내력2)(단위：kN/m)</caption><tbody><tr> <td rowspan="3"> 못의 크기 </td> <td rowspan="3"> 목질판상재의 최소 두께 (mm) </td> <td colspan="4"> 목질판상재는 골조에 직접 설치 </td></tr><tr> <td colspan="4">  못박기 간격(mm)3) </td></tr><tr> <td> 150 </td> <td> 100 </td> <td> 75 </td> <td> 50 </td></tr><tr> <td> 6d5) </td> <td> 9 </td> <td> 2.7 </td> <td> 4.1 </td> <td> 5.3 </td> <td> 7.0 </td></tr><tr> <td rowspan="2"> 8d </td> <td> 9 </td> <td> 3.0 </td> <td> 4.4 </td> <td> 5.6 </td> <td> 7.2 </td></tr><tr> <td> 12 </td> <td> 3.6 </td> <td> 5.2 </td> <td> 6.7 </td> <td> 8.7 </td></tr><tr> <td rowspan="2"> 10d  </td> <td> 12 </td> <td> 4.2 </td> <td> 6.3 </td> <td> 8.2 </td> <td> 10.5 </td></tr><tr> <td> 15 </td> <td> 4.6 </td> <td> 7.0 </td> <td> 9.1 </td> <td> 11.9 </td></tr><tr> <td colspan="6"> 주 1) 다른 수종의 경우 해당 수종의 비중을 찾아서 비중조정인자＝1－(0.5－<code>s/2</code>)를 구하여 해당 허용전단내력에 이 조정인자를 곱하여 허용전단내력을 산출한다.       여기서 <code>s/2</code>는 골조부재의 비중이며 이 비중 인자는 1을 초과할 수 없다.    2) 이 표의 값은 건조조건에서 정상하중기간에 근거한 값이다.     3)중간의 골재부재를 따라 못박기 간격 300mm 이하(지지대의 간격이 1,200mm이면 150mm)    4)가장자리나 목질판상재의 인접부에 위치하지 않는 골조부재의 최소너비는 38mm 이상이어야 한다.    5)표에서 규정한 못의 크기가 아닌 다른 종류의 못을 사용할 경우 표의 값에다 다음 식에서 구한 보정계수를 적용한다.  <code>\left(\frac{d_1}{d_2}\right)^2</code>, <code>d_1 &lt; d_2</code>  여기서 <code>d_1</code>：표준이 아닌 못의 직경  <code>d_2</code>：표준 못의 직경 </td></tr></tbody></table>
+<table><caption>표 4.7-8 낙엽송류1)로 골조를 구성한 전단벽의 허용전단내력2)(단위：kN/m)</caption><tbody><tr> <td rowspan="3"> 못의 크기 </td> <td rowspan="3"> 목질판상재의 최소 두께 (mm) </td> <td colspan="4"> 목질판상재는 골조에 직접 설치 </td></tr><tr> <td colspan="4">  못박기 간격(mm)3) </td></tr><tr> <td> 150 </td> <td> 100 </td> <td> 75 </td> <td> 50 </td></tr><tr> <td> 6d5) </td> <td> 9 </td> <td> 2.7 </td> <td> 4.1 </td> <td> 5.3 </td> <td> 7.0 </td></tr><tr> <td rowspan="2"> 8d </td> <td> 9 </td> <td> 3.0 </td> <td> 4.4 </td> <td> 5.6 </td> <td> 7.2 </td></tr><tr> <td> 12 </td> <td> 3.6 </td> <td> 5.2 </td> <td> 6.7 </td> <td> 8.7 </td></tr><tr> <td rowspan="2"> 10d  </td> <td> 12 </td> <td> 4.2 </td> <td> 6.3 </td> <td> 8.2 </td> <td> 10.5 </td></tr><tr> <td> 15 </td> <td> 4.6 </td> <td> 7.0 </td> <td> 9.1 </td> <td> 11.9 </td></tr><tr> <td colspan="6">
+
+주 1) 다른 수종의 경우 해당 수종의 비중을 찾아서 비중조정인자＝1－(0&#46;5－$`s/2`$)를 구하여 해당 허용전단내력에 이 조정인자를 곱하여 허용전단내력을 산출한다&#46; 여기서 $`s/2`$는 골조부재의 비중이며 이 비중 인자는 1을 초과할 수 없다&#46; 2) 이 표의 값은 건조조건에서 정상하중기간에 근거한 값이다&#46; 3)중간의 골재부재를 따라 못박기 간격 300mm 이하(지지대의 간격이 1,200mm이면 150mm) 4)가장자리나 목질판상재의 인접부에 위치하지 않는 골조부재의 최소너비는 38mm 이상이어야 한다&#46; 5)표에서 규정한 못의 크기가 아닌 다른 종류의 못을 사용할 경우 표의 값에다 다음 식에서 구한 보정계수를 적용한다&#46; $`\left(\frac{d_1}{d_2}\right)^2`$, $`d_1 < d_2`$ 여기서 $`d_1`$：표준이 아닌 못의 직경 $`d_2`$：표준 못의 직경
+
+</td></tr></tbody></table>
 
 (라)설계허용단위전단내력은기준허용단위전단내력에 표 4.7-9의 허용전단저항보정계수를 곱한 값이어야 한다. 표 4.7-9에서 전체높이에 덮개가 설치된 비율과 최대개구부높이의 중간값에 대한 허용전단저항보정계수는 직선보간법에 따라 결정한다.
 
 (마)개구부가있는전단벽의설계허용단위전단내력은 설계허용단위전단내력에 개구부가 없는 전단벽 부위의 너비의 합을 곱한 값이다.
 
-<table><caption>표 4.7-9 전단저항보정계수, <code>C_m</code></caption><tbody><tr> <td rowspan="2"> 전체높이에 덮개가 설치된 비율3) (%) </td> <td colspan="5"> 최대개구부 높이1)에 대한 전단저항보정계수, <code>C_m</code> </td></tr><tr> <td> h/32) </td> <td> h/22) </td> <td> 2h/32) </td> <td> 5h/62) </td> <td> h2) </td></tr><tr> <td> 10 </td> <td> 1.00 </td> <td> 0.69 </td> <td> 0.53 </td> <td> 0.43 </td> <td> 0.36 </td></tr><tr> <td> 20 </td> <td> 1.00 </td> <td> 0.71 </td> <td> 0.56 </td> <td> 0.45 </td> <td> 0.38 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 0.74 </td> <td> 0.59 </td> <td> 0.49 </td> <td> 0.42 </td></tr><tr> <td> 40 </td> <td> 1.00 </td> <td> 0.77 </td> <td> 0.63 </td> <td> 0.53 </td> <td> 0.45 </td></tr><tr> <td> 50 </td> <td> 1.00 </td> <td> 0.80 </td> <td> 0.67 </td> <td> 0.57 </td> <td> 0.50 </td></tr><tr> <td> 60 </td> <td> 1.00 </td> <td> 0.83 </td> <td> 0.71 </td> <td> 0.63 </td> <td> 0.56 </td></tr><tr> <td> 70 </td> <td> 1.00 </td> <td> 0.87 </td> <td> 0.77 </td> <td> 0.69 </td> <td> 0.63 </td></tr><tr> <td> 80 </td> <td> 1.00 </td> <td> 0.91 </td> <td> 0.83 </td> <td> 0.77 </td> <td> 0.71 </td></tr><tr> <td> 90 </td> <td> 1.00 </td> <td> 0.95 </td> <td> 0.91 </td> <td> 0.87 </td> <td> 0.83 </td></tr><tr> <td> 100 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td></tr><tr> <td colspan="6"> 주 1) 4.7.4.9(2)②(나) 참조    2) h : 벽의 높이    3) 4.7.4.9(2)②(가) 참조 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;7&#45;9 전단저항보정계수, $`C_m`$
+
+</caption><tbody><tr> <td rowspan="2"> 전체높이에 덮개가 설치된 비율3) (%) </td> <td colspan="5">
+
+최대개구부 높이1)에 대한 전단저항보정계수, $`C_m`$
+
+</td></tr><tr> <td> h/32) </td> <td> h/22) </td> <td> 2h/32) </td> <td> 5h/62) </td> <td> h2) </td></tr><tr> <td> 10 </td> <td> 1.00 </td> <td> 0.69 </td> <td> 0.53 </td> <td> 0.43 </td> <td> 0.36 </td></tr><tr> <td> 20 </td> <td> 1.00 </td> <td> 0.71 </td> <td> 0.56 </td> <td> 0.45 </td> <td> 0.38 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 0.74 </td> <td> 0.59 </td> <td> 0.49 </td> <td> 0.42 </td></tr><tr> <td> 40 </td> <td> 1.00 </td> <td> 0.77 </td> <td> 0.63 </td> <td> 0.53 </td> <td> 0.45 </td></tr><tr> <td> 50 </td> <td> 1.00 </td> <td> 0.80 </td> <td> 0.67 </td> <td> 0.57 </td> <td> 0.50 </td></tr><tr> <td> 60 </td> <td> 1.00 </td> <td> 0.83 </td> <td> 0.71 </td> <td> 0.63 </td> <td> 0.56 </td></tr><tr> <td> 70 </td> <td> 1.00 </td> <td> 0.87 </td> <td> 0.77 </td> <td> 0.69 </td> <td> 0.63 </td></tr><tr> <td> 80 </td> <td> 1.00 </td> <td> 0.91 </td> <td> 0.83 </td> <td> 0.77 </td> <td> 0.71 </td></tr><tr> <td> 90 </td> <td> 1.00 </td> <td> 0.95 </td> <td> 0.91 </td> <td> 0.87 </td> <td> 0.83 </td></tr><tr> <td> 100 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td></tr><tr> <td colspan="6"> 주 1) 4.7.4.9(2)②(나) 참조    2) h : 벽의 높이    3) 4.7.4.9(2)②(가) 참조 </td></tr></tbody></table>
 
 다. 고정 및 하중전달경로：개구부가 있는 전단벽의 고정 및 하중 전달경로에 대한 설계는 다음에 따르거나 또는 역학적인 원리에 근거한다. 이 항에서 보정된 것을 제외한 벽의 골조, 덮개, 덮개의 부착 및 파스너박기 계획 등은 4.7.2.4 및 표 4.7-5에 적합하여야 한다.
 

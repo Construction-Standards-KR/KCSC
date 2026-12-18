@@ -917,8 +917,10 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 <tbody>
 <tr>
 <td>
-<code>E_{2m} = \Omega_0 E_2 \pm (0\cdot 56F_a S)D</code>  (암반지반)
-<code>E_{2m} = \Omega_0 E_2 \pm (0\cdot 50F_a S)D</code>  (토사지반)</td>
+
+$`E_{2m} = \Omega_0 E_2 \pm (0\cdot 56F_a S)D`$  (암반지반) $`E_{2m} = \Omega_0 E_2 \pm (0\cdot 50F_a S)D`$  (토사지반)
+
+</td>
 <td>
 (4.4-1)</td>
 </tr>
@@ -933,26 +935,36 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 
 <table>
 <caption>
-표 4.4-1 지진력저항시스템의 응답수정계수(<code>\mathbf{R}</code>) 및 시스템초과강도계수(<code>\mathcal{E}_t</code>)
+
+표 4&#46;4&#45;1 지진력저항시스템의 응답수정계수($`\mathbf{R}`$) 및 시스템초과강도계수($`\mathcal{E}_t`$)
+
 </caption>
 <tbody>
 <tr>
 <td>
 기본 지진력저항시스템</td>
 <td>
-응답수정
-계수 <code>\mathbf{R}</code></td>
+
+응답수정 계수 $`\mathbf{R}`$
+
+</td>
 <td>
-시스템초과강도
-계수 <code>\mathcal{E}_t</code></td>
+
+시스템초과강도 계수 $`\mathcal{E}_t`$
+
+</td>
 <td>
 기본 지진력저항시스템</td>
 <td>
-응답수정
-계수 <code>\mathbf{R}</code></td>
+
+응답수정 계수 $`\mathbf{R}`$
+
+</td>
 <td>
-시스템초과강도
-계수 <code>\mathcal{E}_t</code></td>
+
+시스템초과강도 계수 $`\mathcal{E}_t`$
+
+</td>
 </tr>
 <tr>
 <td colspan="6">
@@ -1425,13 +1437,19 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 <tbody>
 <tr>
 <td>
-<code>\Delta_d = R_o \Delta_y</code>  </td>
+
+$`\Delta_d = R_o \Delta_y`$  
+
+</td>
 <td>
 (4.7-1)</td>
 </tr>
 <tr>
 <td>
-<code>\Delta_d = \left[ (R_o - 1) \frac{1.25 T_s}{T} + 1 \right] \Delta_y</code></td>
+
+$`\Delta_d = \left[ (R_o - 1) \frac{1.25 T_s}{T} + 1 \right] \Delta_y`$
+
+</td>
 <td>
 (4.7-2)</td>
 </tr>
@@ -1578,14 +1596,19 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 
 <table>
 <caption>
-표 4.9.2.2-1 지상 저장탱크의 응답수정계수(<code>\bar{R}</code>)
+
+표 4&#46;9&#46;2&#46;2&#45;1 지상 저장탱크의 응답수정계수($`\bar{R}`$)
+
 </caption>
 <tbody>
 <tr>
 <td>
 탱크 유형</td>
 <td>
-<code>\bar{R}</code></td>
+
+$`\bar{R}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1634,14 +1657,19 @@ b) 정착 기초</td>
 
 <table>
 <caption>
-표 4.9.2.2-2 고가 저장탱크의 응답수정계수(<code>\bar{R}</code>)
+
+표 4&#46;9&#46;2&#46;2&#45;2 고가 저장탱크의 응답수정계수($`\bar{R}`$)
+
 </caption>
 <tbody>
 <tr>
 <td>
 탱크 유형</td>
 <td>
-<code>\bar{R}</code></td>
+
+$`\bar{R}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1690,13 +1718,19 @@ RC 프레임으로 지지된 저장탱크</td>
 <tbody>
 <tr>
 <td>
-<code>d_{max} = \frac{(S_a)_c}{g} R \frac{D}{2}</code>         (원형탱크) </td>
+
+$`d_{max} = \frac{(S_a)_c}{g} R \frac{D}{2}`$         (원형탱크)
+
+</td>
 <td>
 (4.9.2.2-1)</td>
 </tr>
 <tr>
 <td>
-<code>d_{max} = \frac{(S_a)_c}{g} R \frac{L}{2}</code>       (사각형탱크)</td>
+
+$`d_{max} = \frac{(S_a)_c}{g} R \frac{L}{2}`$       (사각형탱크)
+
+</td>
 <td>
 (4.9.2.2-2)</td>
 </tr>
@@ -1819,7 +1853,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>\varepsilon_j</code></td>
+
+$`\varepsilon_j`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1829,7 +1866,10 @@ $$
 <td>
  </td>
 <td>
-<code>\nu</code></td>
+
+$`\nu`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1839,7 +1879,10 @@ $$
 <td>
  </td>
 <td>
-<code>P</code></td>
+
+$`P`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1849,7 +1892,10 @@ $$
 <td>
  </td>
 <td>
-<code>D</code></td>
+
+$`D`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1859,7 +1905,10 @@ $$
 <td>
  </td>
 <td>
-<code>t</code></td>
+
+$`t`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1869,7 +1918,10 @@ $$
 <td>
  </td>
 <td>
-<code>E</code></td>
+
+$`E`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1890,7 +1942,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>\varepsilon_0</code></td>
+
+$`\varepsilon_0`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1900,7 +1955,10 @@ $$
 <td>
  </td>
 <td>
-<code>W_m</code></td>
+
+$`W_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1910,7 +1968,10 @@ $$
 <td>
  </td>
 <td>
-<code>K_v</code></td>
+
+$`K_v`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1920,7 +1981,10 @@ $$
 <td>
  </td>
 <td>
-<code>D</code></td>
+
+$`D`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1930,7 +1994,10 @@ $$
 <td>
  </td>
 <td>
-<code>Z</code></td>
+
+$`Z`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1940,7 +2007,10 @@ $$
 <td>
  </td>
 <td>
-<code>I</code></td>
+
+$`I`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1957,7 +2027,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>P_m</code></td>
+
+$`P_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1967,7 +2040,10 @@ $$
 <td>
  </td>
 <td>
-<code>C_m</code></td>
+
+$`C_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1977,7 +2053,10 @@ $$
 <td>
  </td>
 <td>
-<code>a</code></td>
+
+$`a`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1987,7 +2066,10 @@ $$
 <td>
  </td>
 <td>
-<code>h</code></td>
+
+$`h`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -1997,7 +2079,10 @@ $$
 <td>
  </td>
 <td>
-<code>\theta</code></td>
+
+$`\theta`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2007,7 +2092,10 @@ $$
 <td>
  </td>
 <td>
-<code>i</code></td>
+
+$`i`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2025,7 +2113,10 @@ $$
 <td>
 토 피(m)</td>
 <td>
-충격계수(<code>i</code>)</td>
+
+충격계수($`i`$)
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2060,7 +2151,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>V_m</code></td>
+
+$`V_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2070,7 +2164,10 @@ $$
 <td>
  </td>
 <td>
-<code>C</code></td>
+
+$`C`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2085,19 +2182,28 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <tbody>
 <tr>
 <td>
-<code>\frac{Hf}{V_s} \le 0.25</code>일 때 <code>C = 0.875 V_0</code></td>
+
+$`\frac{Hf}{V_s} \le 0.25`$일 때 $`C = 0.875 V_0`$
+
+</td>
 <td>
 (4.9.3.3-4)</td>
 </tr>
 <tr>
 <td>
-<code>0.25 \le \frac{Hf}{V_s} \le 0.50</code>일 때 <code>C = 0.875 V_0 - \frac{0.875 V_0 - V_s}{0.25} (\frac{Hf}{V_s} - 0.25)</code></td>
+
+$`0.25 \le \frac{Hf}{V_s} \le 0.50`$일 때 $`C = 0.875 V_0 - \frac{0.875 V_0 - V_s}{0.25} (\frac{Hf}{V_s} - 0.25)`$
+
+</td>
 <td>
 (4.9.3.3-5)</td>
 </tr>
 <tr>
 <td>
-<code>0.50 \le \frac{Hf}{V_s}</code>일 때 <code>C = V_s</code></td>
+
+$`0.50 \le \frac{Hf}{V_s}`$일 때 $`C = V_s`$
+
+</td>
 <td>
 (4.9.3.3-6)</td>
 </tr>
@@ -2110,7 +2216,10 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <td>
 여기서,</td>
 <td>
-<code>V_0</code></td>
+
+$`V_0`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2120,7 +2229,10 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <td>
  </td>
 <td>
-<code>V_s</code></td>
+
+$`V_s`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2130,7 +2242,10 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <td>
  </td>
 <td>
-<code>H</code></td>
+
+$`H`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2140,7 +2255,10 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <td>
  </td>
 <td>
-<code>f</code></td>
+
+$`f`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2161,7 +2279,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>\lambda</code></td>
+
+$`\lambda`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2171,7 +2292,10 @@ Rayleigh 파의 겉보기 파장(m)</td>
 <td>
  </td>
 <td>
-<code>C</code></td>
+
+$`C`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2181,7 +2305,10 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 <td>
  </td>
 <td>
-<code>f</code></td>
+
+$`f`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2214,7 +2341,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>V_m</code></td>
+
+$`V_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2224,7 +2354,10 @@ $$
 <td>
  </td>
 <td>
-<code>S_v</code></td>
+
+$`S_v`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2234,7 +2367,10 @@ $$
 <td>
  </td>
 <td>
-<code>T</code></td>
+
+$`T`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2244,7 +2380,10 @@ $$
 <td>
  </td>
 <td>
-<code>\xi</code></td>
+
+$`\xi`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2265,7 +2404,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>f_m</code></td>
+
+$`f_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2275,7 +2417,10 @@ $$
 <td>
  </td>
 <td>
-<code>L</code></td>
+
+$`L`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2285,7 +2430,10 @@ $$
 <td>
  </td>
 <td>
-<code>E</code></td>
+
+$`E`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2295,7 +2443,10 @@ $$
 <td>
  </td>
 <td>
-<code>A</code></td>
+
+$`A`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2316,7 +2467,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>\mu</code></td>
+
+$`\mu`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2326,7 +2480,10 @@ $$
 <td>
  </td>
 <td>
-<code>\gamma</code></td>
+
+$`\gamma`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2336,7 +2493,10 @@ $$
 <td>
  </td>
 <td>
-<code>\tilde{z}</code></td>
+
+$`\tilde{z}`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2346,7 +2506,10 @@ $$
 <td>
  </td>
 <td>
-<code>k_s</code></td>
+
+$`k_s`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2356,7 +2519,10 @@ $$
 <td>
  </td>
 <td>
-<code>D</code></td>
+
+$`D`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2385,7 +2551,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>\bar{\varepsilon}_p</code></td>
+
+$`\bar{\varepsilon}_p`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2395,7 +2564,10 @@ $$
 <td>
  </td>
 <td>
-<code>\epsilon_p</code></td>
+
+$`\epsilon_p`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2424,7 +2596,10 @@ $$
 <td>
 여기서,</td>
 <td>
-<code>f_m</code></td>
+
+$`f_m`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2434,7 +2609,10 @@ $$
 <td>
  </td>
 <td>
-<code>L'</code></td>
+
+$`L'`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2444,7 +2622,10 @@ $$
 <td>
  </td>
 <td>
-<code>A</code></td>
+
+$`A`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2454,7 +2635,10 @@ $$
 <td>
  </td>
 <td>
-<code>E</code></td>
+
+$`E`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2469,13 +2653,19 @@ $$
 <tbody>
 <tr>
 <td>
-L형관일 때 <code>L' = \frac{4}{3} \Omega (\sqrt{1 + \frac{3 \epsilon_p A B}{2 f_m \Omega}} - 1)</code></td>
+
+L형관일 때 $`L' = \frac{4}{3} \Omega (\sqrt{1 + \frac{3 \epsilon_p A B}{2 f_m \Omega}} - 1)`$
+
+</td>
 <td>
 (4.9.3.3-16)</td>
 </tr>
 <tr>
 <td>
-T형관일 때 <code>L' = \frac{1}{2} \Omega (\sqrt{1 + \frac{4 \epsilon_p A B}{2 f_m \Omega}} - 1)</code></td>
+
+T형관일 때 $`L' = \frac{1}{2} \Omega (\sqrt{1 + \frac{4 \epsilon_p A B}{2 f_m \Omega}} - 1)`$
+
+</td>
 <td>
 (4.9.3.3-17)</td>
 </tr>
@@ -2488,47 +2678,74 @@ T형관일 때 <code>L' = \frac{1}{2} \Omega (\sqrt{1 + \frac{4 \epsilon_p A B}{
 <td>
 여기서,</td>
 <td>
-<code>\epsilon_a</code></td>
+
+$`\epsilon_a`$
+
+</td>
 <td>
 =</td>
 <td>
-지반변형률( = <code>\frac{V_m}{C}</code> )</td>
+
+지반변형률( &#61; $`\frac{V_m}{C}`$ )
+
+</td>
 </tr>
 <tr>
 <td>
  </td>
 <td>
-<code>\Omega</code></td>
+
+$`\Omega`$
+
+</td>
 <td>
 =</td>
 <td>
-<code>A B \frac{\beta}{k}</code></td>
+
+$`A B \frac{\beta}{k}`$
+
+</td>
 </tr>
 <tr>
 <td>
  </td>
 <td>
-<code>f_m</code></td>
+
+$`f_m`$
+
+</td>
 <td>
 =</td>
 <td>
-<code>\mu \cdot \gamma \cdot z \frac{1 + k_\delta}{2} \pi \Sigma</code></td>
+
+$`\mu \cdot \gamma \cdot z \frac{1 + k_\delta}{2} \pi \Sigma`$
+
+</td>
 </tr>
 <tr>
 <td>
  </td>
 <td>
-<code>k</code></td>
+
+$`k`$
+
+</td>
 <td>
 =</td>
 <td>
-<code>k_0 D</code></td>
+
+$`k_0 D`$
+
+</td>
 </tr>
 <tr>
 <td>
  </td>
 <td>
-<code>k_0</code></td>
+
+$`k_0`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2538,17 +2755,26 @@ T형관일 때 <code>L' = \frac{1}{2} \Omega (\sqrt{1 + \frac{4 \epsilon_p A B}{
 <td>
  </td>
 <td>
-<code>\beta</code></td>
+
+$`\beta`$
+
+</td>
 <td>
 =</td>
 <td>
-<code>\sqrt[4]{\frac{k}{4 E I}}</code></td>
+
+$`\sqrt[4]{\frac{k}{4 E I}}`$
+
+</td>
 </tr>
 <tr>
 <td>
  </td>
 <td>
-<code>I</code></td>
+
+$`I`$
+
+</td>
 <td>
 =</td>
 <td>
@@ -2590,9 +2816,10 @@ T형관일 때 <code>L' = \frac{1}{2} \Omega (\sqrt{1 + \frac{4 \epsilon_p A B}{
 <td rowspan="2">
 1</td>
 <td rowspan="6">
-인장 허용변형률
-또는
-<code>30\frac{t}{D}</code> 중 작은 값</td>
+
+인장 허용변형률 또는 $`30\frac{t}{D}`$ 중 작은 값
+
+</td>
 </tr>
 <tr>
 <td>
@@ -2623,7 +2850,10 @@ PE</td>
 </tr>
 <tr>
 <td colspan="5">
-여기서,  <code>t</code> = 배관의 두께(m), <code>D</code> = 배관의 외경(m)이다.</td>
+
+여기서,  $`t`$ &#61; 배관의 두께(m), $`D`$ &#61; 배관의 외경(m)이다&#46;
+
+</td>
 </tr>
 </tbody>
 </table>

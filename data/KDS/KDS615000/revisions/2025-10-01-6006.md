@@ -506,7 +506,10 @@ SRT를 관리하기 위해서는 HRT, 활성슬러지 미생물량, 유기물량
 <tbody>
 <tr>
 <td colspan="5">
-<code>P_{x,vss}=\frac{QY(S_o-S)}{1+k_d\theta_c}+\frac{QY_n(NO_x)}{1+k_{dn}\theta_c}+\frac{f_d k_d YQ(S_o-S)\theta_c}{1+k_d\theta_c}+QX_{o,i}</code></td>
+
+$`P_{x,vss}=\frac{QY(S_o-S)}{1+k_d\theta_c}+\frac{QY_n(NO_x)}{1+k_{dn}\theta_c}+\frac{f_d k_d YQ(S_o-S)\theta_c}{1+k_d\theta_c}+QX_{o,i}`$
+
+</td>
 </tr>
 <tr>
 <td>
@@ -1184,7 +1187,10 @@ BOD용적부하 (kgBOD/㎡･d)</td>
 </tr>
 <tr>
 <td>
-MLSS농도 (mg/<code>l</code>)</td>
+
+MLSS농도 (mg/$`l`$)
+
+</td>
 <td>
 3,000∼4,000</td>
 </tr>
@@ -2098,7 +2104,10 @@ MLDO</td>
 <td>
 하수의 종류</td>
 <td>
-주입률(mg/<code>l</code>)</td>
+
+주입률(mg/$`l`$)
+
+</td>
 </tr>
 <tr>
 <td>

@@ -657,14 +657,19 @@ $`S`$   : 전단연결재 높이 (mm)
 </tr>
 <tr>
 <td colspan="3">
-PSC 거더 단면 부재치수
-(<code>L</code>, <code>B</code>, <code>H</code>, <code>h_c</code>, <code>W</code>, <code>F</code>)</td>
+
+PSC 거더 단면 부재치수 ($`L`$, $`B`$, $`H`$, $`h_c`$, $`W`$, $`F`$)
+
+</td>
 <td>
 설계치수의 ±2% 또는 ±20mm 중에서 작은 값</td>
 </tr>
 <tr>
 <td colspan="3">
-전단연결재 높이(<code>S</code>)</td>
+
+전단연결재 높이($`S`$)
+
+</td>
 <td>
 설계치수의 ±3% 또는 ±30mm 중에서 작은 값.
 다만, 최소 피복두께는 확보</td>
@@ -678,15 +683,27 @@ PSC 거더 단면 부재치수
 </tr>
 <tr>
 <td colspan="3">
-횡만곡(<code>S_{\omega}</code>)</td>
+
+횡만곡($`S_{\omega}`$)
+
+</td>
 <td>
-±<code>L</code>/1,000 (mm)</td>
+
+±$`L`$/1,000 (mm)
+
+</td>
 </tr>
 <tr>
 <td colspan="3">
-솟음(<code>C</code>)</td>
+
+솟음($`C`$)
+
+</td>
 <td>
-±<code>L</code>/1,000 (mm)</td>
+
+±$`L`$/1,000 (mm)
+
+</td>
 </tr>
 <tr>
 <td rowspan="6">

@@ -200,7 +200,31 @@ $`M`$ : 지형도축척의 도수 (예: 축척 1/5,000인 경우 5,000)
 
 실제로 작업을 할 때에는 사용하는 지형도의 축척에 따라 다음 표와 같은 조견표를 작성한다.
 
-<table><caption>&lt;표 2.5-1&gt; 경사도의 조견표</caption><tbody><tr> <td colspan="6"> 축척 1/25,000 (M=25,000), 표고차 50m (h=50)인 경우 </td></tr><tr> <td> <code>a</code> (㎝) </td> <td> <code>\ominus</code> (도) </td> <td> <code>a</code> (㎝) </td> <td> <code>\ominus</code> (도) </td> <td> <code>a</code> (㎝) </td> <td> <code>\ominus</code> (도) </td></tr><tr> <td> 11.458 2.286 1.134 </td> <td> 1 5 10 </td> <td> 0.746 0.579 0.429 </td> <td> 15 20 25 </td> <td> 0.346 0.286 0.238 </td> <td> 30 35 40 </td></tr></tbody></table>
+<table><caption>&lt;표 2.5-1&gt; 경사도의 조견표</caption><tbody><tr> <td colspan="6"> 축척 1/25,000 (M=25,000), 표고차 50m (h=50)인 경우 </td></tr><tr> <td>
+
+$`a`$ (㎝)
+
+</td> <td>
+
+$`\ominus`$ (도)
+
+</td> <td>
+
+$`a`$ (㎝)
+
+</td> <td>
+
+$`\ominus`$ (도)
+
+</td> <td>
+
+$`a`$ (㎝)
+
+</td> <td>
+
+$`\ominus`$ (도)
+
+</td></tr><tr> <td> 11.458 2.286 1.134 </td> <td> 1 5 10 </td> <td> 0.746 0.579 0.429 </td> <td> 15 20 25 </td> <td> 0.346 0.286 0.238 </td> <td> 30 35 40 </td></tr></tbody></table>
 
 표층지질도는 지형·표층지질·표층지질의 층두께·구성지질·지질의 경도 등의 조사결과를 표시 식으로 나타낸다.
 

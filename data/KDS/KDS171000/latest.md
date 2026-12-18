@@ -352,11 +352,19 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 (2) 지진구역계수 $`\bar{Z}`$는 표 4.2-2와 같다.
 
-<table><caption>표 4.2-2 지진구역계수 (평균재현주기 500년에 해당)</caption><tbody><tr> <td> 지진구역 </td> <td> Ⅰ </td> <td> Ⅱ </td></tr><tr> <td>  지진구역계수, <code>\bar{Z}</code> </td> <td> 0.11 </td> <td> 0.07 </td></tr></tbody></table>
+<table><caption>표 4.2-2 지진구역계수 (평균재현주기 500년에 해당)</caption><tbody><tr> <td> 지진구역 </td> <td> Ⅰ </td> <td> Ⅱ </td></tr><tr> <td>
+
+지진구역계수, $`\bar{Z}`$
+
+</td> <td> 0.11 </td> <td> 0.07 </td></tr></tbody></table>
 
 (3) 평균재현주기별 위험도계수 $`I`$는 표 4.2-3과 같다.
 
-<table><caption>표 4.2-3 위험도계수</caption><tbody><tr> <td> 평균재현주기 (년) </td> <td> 50 </td> <td> 100 </td> <td> 200 </td> <td> 500 </td> <td> 1,000 </td> <td> 2,400 </td> <td> 4,800 </td></tr><tr> <td> 위험도계수, <code>I</code> </td> <td> 0.40 </td> <td> 0.57 </td> <td> 0.73 </td> <td> 1 </td> <td> 1.4 </td> <td> 2.0 </td> <td> 2.6 </td></tr></tbody></table>
+<table><caption>표 4.2-3 위험도계수</caption><tbody><tr> <td> 평균재현주기 (년) </td> <td> 50 </td> <td> 100 </td> <td> 200 </td> <td> 500 </td> <td> 1,000 </td> <td> 2,400 </td> <td> 4,800 </td></tr><tr> <td>
+
+위험도계수, $`I`$
+
+</td> <td> 0.40 </td> <td> 0.57 </td> <td> 0.73 </td> <td> 1 </td> <td> 1.4 </td> <td> 2.0 </td> <td> 2.6 </td></tr></tbody></table>
 
 (4) 특정 부지에 대해 지진위험도(지진재해도)를 정밀하게 평가하고자 할 경우에는 행정안전부장관이 정한 국가지진위험지도를 내진설계에 활용할 수 있다.
 
@@ -366,7 +374,35 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 (1) 국지적인 토질조건, 지질조건과 지표 및 지하 지형이 지반운동에 미치는 영향을 고려하기 위하여 지반을 표 4.2-4에서와 같이 $`S_1`$, $`S_2`$, $`S_3`$, $`S_4`$, $`S_5`$, $`S_d`$의 6종으로 분류한다. 다만, 기반암은 전단파속도가 760m/s 이상인 지층으로 정의한다.
 
-<table><caption>표 4.2-4 지반의 분류</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td rowspan="2"> 지반종류의 호칭 </td> <td colspan="2"> 분류기준 </td></tr><tr> <td> 기반암 깊이, H (m) </td> <td> 토층평균전단파속도,<code>V_{s,soil}</code> (m/s)  </td></tr><tr> <td> <code>S_1</code> </td> <td> 암반 지반 </td> <td> 1 미만 </td> <td> - </td></tr><tr> <td> <code>S_2</code> </td> <td> 얕고 단단한 지반 </td> <td rowspan="2"> 1∼20 이하 </td> <td> 260 이상 </td></tr><tr> <td> <code>S_3</code> </td> <td> 얕고 연약한 지반 </td> <td> 260 미만 </td></tr><tr> <td> <code>S_4</code> </td> <td> 깊고 단단한 지반 </td> <td rowspan="2"> 20 초과 </td> <td> 180 이상 </td></tr><tr> <td> <code>S_5</code> </td> <td> 깊고 연약한 지반 </td> <td> 180 미만 </td></tr><tr> <td> <code>S_d</code> </td> <td colspan="3"> 부지 고유의 특성평가 및 지반응답해석이 필요한 지반 </td></tr></tbody></table>
+<table><caption>표 4.2-4 지반의 분류</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td rowspan="2"> 지반종류의 호칭 </td> <td colspan="2"> 분류기준 </td></tr><tr> <td> 기반암 깊이, H (m) </td> <td>
+
+토층평균전단파속도,$`V_{s,soil}`$ (m/s)
+
+</td></tr><tr> <td>
+
+$`S_1`$
+
+</td> <td> 암반 지반 </td> <td> 1 미만 </td> <td> - </td></tr><tr> <td>
+
+$`S_2`$
+
+</td> <td> 얕고 단단한 지반 </td> <td rowspan="2"> 1∼20 이하 </td> <td> 260 이상 </td></tr><tr> <td>
+
+$`S_3`$
+
+</td> <td> 얕고 연약한 지반 </td> <td> 260 미만 </td></tr><tr> <td>
+
+$`S_4`$
+
+</td> <td> 깊고 단단한 지반 </td> <td rowspan="2"> 20 초과 </td> <td> 180 이상 </td></tr><tr> <td>
+
+$`S_5`$
+
+</td> <td> 깊고 연약한 지반 </td> <td> 180 미만 </td></tr><tr> <td>
+
+$`S_d`$
+
+</td> <td colspan="3"> 부지 고유의 특성평가 및 지반응답해석이 필요한 지반 </td></tr></tbody></table>
 
 (2) S2 ~ S6 지반의 평균전단파속도($`V_{s,soil}`$)는 탄성파시험 결과가 있을 경우 이를 우선적으로 적용한다. 이때, 탄성파시험은 시추조사를 바탕으로 가장 불리한 시추공에서 수행하는 것을 원칙으로 한다. S2 ~ S6 지반의 평균전단파속도는 식(4.2-1)으로 결정할 수 있다.
 
@@ -412,15 +448,107 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 그림 4.2-1 가속도표준설계응답스펙트럼(암반지반)
 
-<table><caption> 표 4.2-5 가속도표준설계응답스펙트럼 전이주기 </caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2"> <code>\alpha_A</code> (단주기스펙트럼 증폭계수) </td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td> <code>T_o</code> </td> <td> <code>T_S</code> </td> <td> <code>T_L</code> </td></tr><tr> <td> 수 평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
+<table><caption> 표 4.2-5 가속도표준설계응답스펙트럼 전이주기 </caption><tbody><tr> <td rowspan="2"> 구분 </td> <td rowspan="2">
 
-<table><caption> 표 4.2-6 주기영역별 설계스펙트럼가속도(<code>S_a</code>)</caption><tbody><tr> <td> 주기(<code>T</code>, sec) </td> <td> <code>0 \le T \le T_0</code> </td> <td> <code>T_0 \le T \le T_g</code> </td> <td> <code>T_g \le T \le T_L</code> </td> <td> <code>T_L \le T</code> </td></tr><tr> <td> 설계스펙트럼가속도 (<code>S_a</code>, g) </td> <td> <code>(1+30T)\times S</code> </td> <td> <code>2.8S</code> </td> <td> <code>\frac{0.84}{T}\times S</code> </td> <td> <code>\frac{2.52}{T^2}\times S</code> </td></tr></tbody></table>
+$`\alpha_A`$ (단주기스펙트럼 증폭계수)
+
+</td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td>
+
+$`T_o`$
+
+</td> <td>
+
+$`T_S`$
+
+</td> <td>
+
+$`T_L`$
+
+</td></tr><tr> <td> 수 평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;2&#45;6 주기영역별 설계스펙트럼가속도($`S_a`$)
+
+</caption><tbody><tr> <td>
+
+주기($`T`$, sec)
+
+</td> <td>
+
+$`0 \le T \le T_0`$
+
+</td> <td>
+
+$`T_0 \le T \le T_g`$
+
+</td> <td>
+
+$`T_g \le T \le T_L`$
+
+</td> <td>
+
+$`T_L \le T`$
+
+</td></tr><tr> <td>
+
+설계스펙트럼가속도 ($`S_a`$, g)
+
+</td> <td>
+
+$`(1+30T)\times S`$
+
+</td> <td>
+
+$`2.8S`$
+
+</td> <td>
+
+$`\frac{0.84}{T}\times S`$
+
+</td> <td>
+
+$`\frac{2.52}{T^2}\times S`$
+
+</td></tr></tbody></table>
 
 ② 5% 감쇠비에 대한 수직설계지반운동의 가속도표준설계응답스펙트럼은 ①에 있는 수평설계지반운동의 가속도표준설계응답스펙트럼과 동일한 형상을 가지며, 최대 유효수평지반가속도에 대한 최대 유효수직지반가속도의 비는 0.77이다.
 
 ③ 수평 및 수직 설계지반운동의 가속도표준설계응답스펙트럼의 감쇠비($`\xi`$, %단위)에 따른 스펙트럼 형상은 표 4.2-7에 제시한 감쇠보정계수 $`C_D`$를  표준설계응답스펙트럼에 곱해서 구할 수 있다. 단, 감쇠비가 0.5%보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 응답이력해석(=시간이력해석)을 권장한다.
 
-<table><caption>표 4.2-7 감쇠보정계수(<code>C_D</code>)</caption><tbody><tr> <td> 주기(<code>T</code>, sec) </td> <td> <code>T=0</code> </td> <td> <code>0\le T\le T_{0}</code> </td> <td> <code>T_{0}\le T</code> </td></tr><tr> <td> <code>C_D</code> </td> <td> 모든 감쇠비에 대해서 1.0 </td> <td> <code>T=0</code>일 때,  1.0 <code>T=T_{0}</code>일 때, <code>\left(\frac{6.42}{1.42+\xi}\right)^{0.48}</code> 그 사이는 직선보간 </td> <td> <code>\left(\frac{6.42}{1.42+\xi}\right)^{0.48}</code> </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;7 감쇠보정계수($`C_D`$)
+
+</caption><tbody><tr> <td>
+
+주기($`T`$, sec)
+
+</td> <td>
+
+$`T=0`$
+
+</td> <td>
+
+$`0\le T\le T_{0}`$
+
+</td> <td>
+
+$`T_{0}\le T`$
+
+</td></tr><tr> <td>
+
+$`C_D`$
+
+</td> <td> 모든 감쇠비에 대해서 1.0 </td> <td>
+
+$`T=0`$일 때, 1&#46;0 $`T=T_{0}`$일 때, $`\left(\frac{6.42}{1.42+\xi}\right)^{0.48}`$ 그 사이는 직선보간
+
+</td> <td>
+
+$`\left(\frac{6.42}{1.42+\xi}\right)^{0.48}`$
+
+</td></tr></tbody></table>
 
 (3) 토사지반($`S_2`$~$`S_5`$지반) 설계지반운동의 가속도표준설계응답스펙트럼은 다음과 같다.
 
@@ -432,7 +560,35 @@ captured_blocks_sha256: "1451c7b1b9bc124a76539c97316ddc6c0cae32d55b66cc5c17d1d24
 
 ② 유효수평지반가속도($`S`$)에 따른 단주기지반증폭계수($`F_a`$)와 장주기지반증폭계수($`F_v`$)는 표 4.2-8을 이용하여 결정한다. 유효수평지반가속도($`S`$)의 값이 중간 값에 해당할 경우 직선보간하여 결정한다.
 
-<table><caption>표 4.2-8 지반증폭계수(<code>F_a</code> 및 <code>F_v</code>)</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3"> 단주기지반증폭계수, <code>F_a</code> </td> <td colspan="3"> 장주기지반증폭계수, <code>F_v</code> </td></tr><tr> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td></tr><tr> <td> <code>S_2</code> </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> <code>S_3</code> </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td> <code>S_4</code> </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td> <code>S_5</code> </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;8 지반증폭계수($`F_a`$ 및 $`F_v`$)
+
+</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td colspan="3">
+
+단주기지반증폭계수, $`F_a`$
+
+</td> <td colspan="3">
+
+장주기지반증폭계수, $`F_v`$
+
+</td></tr><tr> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td> <td> S ≤ 0.1 </td> <td> S = 0.2 </td> <td> S = 0.3 </td></tr><tr> <td>
+
+$`S_2`$
+
+</td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td>
+
+$`S_3`$
+
+</td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td>
+
+$`S_4`$
+
+</td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td>
+
+$`S_5`$
+
+</td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr></tbody></table>
 
 ③ 감쇠비에 따른 스펙트럼 형상은 해당 토사지반에 적합한 가속도시간이력을 이용하여 공학적으로 적절한 분석과정을 통해 결정할 수 있다.
 
@@ -496,7 +652,19 @@ $$
 
 표 4.2-9 가속도시간이력 구간선형 포락함수에 대한 지진규모별 지속시간(단위: 초)
 
-<table><caption></caption><tbody><tr> <td> 지진규모 </td> <td> 상승시간 ( <code>\dot{t}_{s}</code>) </td> <td> 강진동지속시간 ( <code>\dot{t}_{m}</code>) </td> <td> 하강시간 ( <code>\dot{t}_{d}</code>) </td></tr><tr> <td> 7.0 이상-7.5 미만 </td> <td> 2  </td> <td> 12.5  </td> <td> 13.5  </td></tr><tr> <td> 6.5 이상-7.0 미만 </td> <td> 1.5  </td> <td> 9  </td> <td> 10.5  </td></tr><tr> <td> 6.0 이상-6.5 미만 </td> <td> 1  </td> <td> 7  </td> <td> 9  </td></tr><tr> <td> 5.5 이상-6.0 미만 </td> <td> 1  </td> <td> 5.5  </td> <td> 8.0  </td></tr><tr> <td> 5.0 이상-5.5 미만 </td> <td> 1 </td> <td> 5  </td> <td> 7.5  </td></tr></tbody></table>
+<table><caption></caption><tbody><tr> <td> 지진규모 </td> <td>
+
+상승시간 ( $`\dot{t}_{s}`$)
+
+</td> <td>
+
+강진동지속시간 ( $`\dot{t}_{m}`$)
+
+</td> <td>
+
+하강시간 ( $`\dot{t}_{d}`$)
+
+</td></tr><tr> <td> 7.0 이상-7.5 미만 </td> <td> 2  </td> <td> 12.5  </td> <td> 13.5  </td></tr><tr> <td> 6.5 이상-7.0 미만 </td> <td> 1.5  </td> <td> 9  </td> <td> 10.5  </td></tr><tr> <td> 6.0 이상-6.5 미만 </td> <td> 1  </td> <td> 7  </td> <td> 9  </td></tr><tr> <td> 5.5 이상-6.0 미만 </td> <td> 1  </td> <td> 5.5  </td> <td> 8.0  </td></tr><tr> <td> 5.0 이상-5.5 미만 </td> <td> 1 </td> <td> 5  </td> <td> 7.5  </td></tr></tbody></table>
 
 ⑤ 그림 4.2-3의 포락함수가 적용되지 않은 경우 강진동지속시간($`\dot{t}_m`$)은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다. 누적에너지는 식(4.2-4)와 같이 정의된다.
 

@@ -398,7 +398,19 @@ $$
 
 ⑩ 프리즘은 28일간 보양하는 것을 기준으로 한다.
 
-<table><caption>표 4.4-1 프리즘 <code>h/t</code> 비에 따른 압축강도 수정계수</caption><tbody><tr> <td> <code>h/\bar{t}</code> </td> <td> 1.0 </td> <td> 2.0 </td> <td> 3.0 </td> <td> 4.0 </td> <td> 5.0 </td></tr><tr> <td> 수정계수 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.85 </td> <td> 0.9 </td> <td> 1.0 </td></tr><tr> <td colspan="6"> <code>h</code>：프리즘의 높이, <code>\hat{i}</code>：프리즘의 두께 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4&#45;1 프리즘 $`h/t`$ 비에 따른 압축강도 수정계수
+
+</caption><tbody><tr> <td>
+
+$`h/\bar{t}`$
+
+</td> <td> 1.0 </td> <td> 2.0 </td> <td> 3.0 </td> <td> 4.0 </td> <td> 5.0 </td></tr><tr> <td> 수정계수 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.85 </td> <td> 0.9 </td> <td> 1.0 </td></tr><tr> <td colspan="6">
+
+$`h`$：프리즘의 높이, $`\hat{i}`$：프리즘의 두께
+
+</td></tr></tbody></table>
 
 ### 4.5 내진설계
 

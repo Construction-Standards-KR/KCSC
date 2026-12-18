@@ -176,7 +176,35 @@ captured_blocks_sha256: "7745d51198162745d27b721e255dac522f5a369b5e25d2bfad4e805
 
 $`t = \frac{D_o}{[\frac{2KE_LC}{PN(1-\nu^2)}]^{\frac{1}{3}} + 1}`$
 
-<table><tbody><tr> <td> 여기서, </td> <td> <code>P</code> </td> <td> = </td> <td>  지하수 수압 (kg/cm2) </td></tr><tr> <td>   </td> <td> <code>K</code>   </td> <td> =   </td> <td>  지지향상계수  (기존 관에 대한 전체지지 경우의 최소값 7.0) </td></tr><tr> <td>   </td> <td> <code>E_{L}</code> </td> <td> = </td> <td>  라이너의 장기 휨 탄성계수 (kg/cm2) </td></tr><tr> <td>   </td> <td> <code>v</code> </td> <td> = </td> <td>  포아송 비 (평균 0.3) </td></tr><tr> <td>   </td> <td> SDR </td> <td> = </td> <td>  라이너의 표준 치수비(D/t) </td></tr><tr> <td>   </td> <td> D </td> <td> = </td> <td>  기존관의 직경 (외경, mm) </td></tr><tr> <td>   </td> <td> t </td> <td> = </td> <td>  라이너 두께 (mm) </td></tr><tr> <td>   </td> <td> <code>C</code> </td> <td> = </td> <td>  형상 감소계수 =<code>[(1 - \frac{q}{100}) / (1 + \frac{q}{100})^2]^3</code> </td></tr><tr> <td>   </td> <td> <code>N</code> </td> <td> = </td> <td>  안전계수 </td></tr></tbody></table>
+<table><tbody><tr> <td> 여기서, </td> <td>
+
+$`P`$
+
+</td> <td> = </td> <td>  지하수 수압 (kg/cm2) </td></tr><tr> <td>   </td> <td>
+
+$`K`$  
+
+</td> <td> =   </td> <td>  지지향상계수  (기존 관에 대한 전체지지 경우의 최소값 7.0) </td></tr><tr> <td>   </td> <td>
+
+$`E_{L}`$
+
+</td> <td> = </td> <td>  라이너의 장기 휨 탄성계수 (kg/cm2) </td></tr><tr> <td>   </td> <td>
+
+$`v`$
+
+</td> <td> = </td> <td>  포아송 비 (평균 0.3) </td></tr><tr> <td>   </td> <td> SDR </td> <td> = </td> <td>  라이너의 표준 치수비(D/t) </td></tr><tr> <td>   </td> <td> D </td> <td> = </td> <td>  기존관의 직경 (외경, mm) </td></tr><tr> <td>   </td> <td> t </td> <td> = </td> <td>  라이너 두께 (mm) </td></tr><tr> <td>   </td> <td>
+
+$`C`$
+
+</td> <td> = </td> <td>
+
+ 형상 감소계수 &#61;$`[(1 - \frac{q}{100}) / (1 + \frac{q}{100})^2]^3`$
+
+</td></tr><tr> <td>   </td> <td>
+
+$`N`$
+
+</td> <td> = </td> <td>  안전계수 </td></tr></tbody></table>
 
 #### 1.2.3 배합
 

@@ -220,7 +220,11 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 <table><caption>표 3.2-6 철근콘크리트용 봉강의 기계적 성질</caption><tbody><tr> <td rowspan="2"> 종류의 기호 </td> <td colspan="4"> 인장시험 </td> <td colspan="2"> 굽힘성  </td></tr><tr> <td> 항복점 혹은 0.2% 내력(MPa) </td> <td> 인장 강도 (MPa) </td> <td> 인장시험편 </td> <td> 연신율 (%) </td> <td> 굽힘 각도 </td> <td> 안쪽 반지름 </td></tr><tr> <td rowspan="2"> SD300 </td> <td rowspan="2"> 300이상 </td> <td rowspan="2"> 440이상 </td> <td> 2호에 준한 것 </td> <td> 16이상 </td> <td rowspan="2"> 180° </td> <td> D16 이하: 공칭지름의 1.5배 </td></tr><tr> <td> 3호에 준한 것 </td> <td> 18이상 </td> <td> D16을 넘는 것: 공칭지름의 2배 </td></tr><tr> <td rowspan="4"> SD350 </td> <td rowspan="4"> 350이상 </td> <td rowspan="4"> 490이상 </td> <td rowspan="2"> 2호에 준한 것 </td> <td rowspan="2"> 18이상 </td> <td rowspan="4"> 180° </td> <td> D16 이하: 공칭지름의 1.5배 </td></tr><tr> <td rowspan="2"> D16이상 D41이하: 공칭지름의 2배 </td></tr><tr> <td rowspan="2"> 3호에 준한 것 </td> <td rowspan="2"> 20이상 </td></tr><tr> <td> D51: 공칭지름의 2.5배 </td></tr><tr> <td rowspan="2"> SD400 </td> <td rowspan="2"> 400이상 </td> <td rowspan="2"> 560이상 </td> <td> 2호에 준한 것 </td> <td> 16이상 </td> <td rowspan="2"> 180° </td> <td rowspan="2"> 공칭지름의 2.5배 </td></tr><tr> <td> 3호에 준한 것 </td> <td> 18이상 </td></tr></tbody></table>
 
-<table><caption>표 3.2-7 이형 봉강의 단위중량과 표준치수</caption><tbody><tr> <td> 호칭명 </td> <td> 단위중량 (N/m) </td> <td> 공칭지름(d) (mm) </td> <td> 공칭단면적(s) (mm2) </td> <td> 공칭둘레(<code>j</code>) (mm) </td></tr><tr> <td> D  6 D 10 D 13 D 16 D 19 D 22 D 25 D 29 D 32 D 35 D 38 D 41 D 51 </td> <td> 2.49 5.60 9.95 15.6 22.5 30.4 39.8 50.4 62.3 75.1 89.5 105.0 159.0 </td> <td> 6.35 9.53 12.7 15.9 19.1 22.2 25.4 28.6 31.8 34.9 38.1 41.3 50.8 </td> <td> 31.67 71.33 126.7 198.6 286.5 387.1 506.7 642.4 794.2 956.6 1140 1340 2027 </td> <td> 20 30 40 50 60 70 80 90 100 110 120 130 160 </td></tr></tbody></table>
+<table><caption>표 3.2-7 이형 봉강의 단위중량과 표준치수</caption><tbody><tr> <td> 호칭명 </td> <td> 단위중량 (N/m) </td> <td> 공칭지름(d) (mm) </td> <td> 공칭단면적(s) (mm2) </td> <td>
+
+공칭둘레($`j`$) (mm)
+
+</td></tr><tr> <td> D  6 D 10 D 13 D 16 D 19 D 22 D 25 D 29 D 32 D 35 D 38 D 41 D 51 </td> <td> 2.49 5.60 9.95 15.6 22.5 30.4 39.8 50.4 62.3 75.1 89.5 105.0 159.0 </td> <td> 6.35 9.53 12.7 15.9 19.1 22.2 25.4 28.6 31.8 34.9 38.1 41.3 50.8 </td> <td> 31.67 71.33 126.7 198.6 286.5 387.1 506.7 642.4 794.2 956.6 1140 1340 2027 </td> <td> 20 30 40 50 60 70 80 90 100 110 120 130 160 </td></tr></tbody></table>
 
 ### 3.3 연결용 재료
 
@@ -228,7 +232,15 @@ captured_blocks_sha256: "27034de781f254ede3c7e71a870bc7811ade9bb2af9d19215fe4980
 
 ① 용접봉의 선택은 양호한 용접을 하기 위해 중요하며, 제작에 있어서는 작업성 및 제품의 성능 등에 대해 충분한 검토가 있어야만 한다. 수동 용접에 사용되는 용접봉은 각 강종에 대해서 KS의 규격에 적합한 것을 사용하는 것이 원칙이지만 490 MPa급 강재 이상에서는 저수소계의 것을 사용한다. 또한 49 0MPa급 강재와 400 MPa급 강재를 연결하는 경우에도 저수소계의 용접봉을 사용하고, 400 MPa급 강재에서도 후판이나 구속이 큰 부분을 용접하는 경우에는 저수소계의 용접봉을 사용한다. 용접봉의 규격은 표 3.3-1을 따른다.
 
-<table><caption>표 3.3-1 용접재료</caption><tbody><tr> <td rowspan="2"> 용접재료 </td> <td colspan="2"> 강도(MPa) </td> <td rowspan="2"> 적용 가능 강종 </td></tr><tr> <td> <code>\overline{K}_a</code> </td> <td> <code>\overline{K}_u</code> </td></tr><tr> <td> KS D 7004 연강용 피복아크 용접봉 </td> <td> 345 </td> <td> 420 </td> <td> 인장강도 400㎫급 연강 </td></tr><tr> <td rowspan="7"> KS D 7006 고장력 강용 피복아크 용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="7"> 인장강도 490㎫ ~ 780㎫ 고장력강 </td></tr><tr> <td> 410 </td> <td> 520 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td> 500 </td> <td> 610 </td></tr><tr> <td> 550 </td> <td> 690 </td></tr><tr> <td> 620 </td> <td> 750 </td></tr><tr> <td> 665 </td> <td> 780 </td></tr><tr> <td rowspan="2"> KS D 7101 내후성강용  피복 아크용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="2"> 인장강도 400㎫ ~ 570㎫급 내후성 고장력강 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr></tbody></table>
+<table><caption>표 3.3-1 용접재료</caption><tbody><tr> <td rowspan="2"> 용접재료 </td> <td colspan="2"> 강도(MPa) </td> <td rowspan="2"> 적용 가능 강종 </td></tr><tr> <td>
+
+$`\overline{K}_a`$
+
+</td> <td>
+
+$`\overline{K}_u`$
+
+</td></tr><tr> <td> KS D 7004 연강용 피복아크 용접봉 </td> <td> 345 </td> <td> 420 </td> <td> 인장강도 400㎫급 연강 </td></tr><tr> <td rowspan="7"> KS D 7006 고장력 강용 피복아크 용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="7"> 인장강도 490㎫ ~ 780㎫ 고장력강 </td></tr><tr> <td> 410 </td> <td> 520 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr><tr> <td> 500 </td> <td> 610 </td></tr><tr> <td> 550 </td> <td> 690 </td></tr><tr> <td> 620 </td> <td> 750 </td></tr><tr> <td> 665 </td> <td> 780 </td></tr><tr> <td rowspan="2"> KS D 7101 내후성강용  피복 아크용접봉 </td> <td> 390 </td> <td> 490 </td> <td rowspan="2"> 인장강도 400㎫ ~ 570㎫급 내후성 고장력강 </td></tr><tr> <td> 490 </td> <td> 570 </td></tr></tbody></table>
 
 ② 서브머지드 아크용접에 있어서 목적에 따라 강선이나 용제의 적정한 조합을 택하는 것이 중요하다. 최근 탄산가스 아크용접이 많이 사용되고 있으며, 이 경우에도 용접하는 강재에 따라 알맞은 것을 선택할 필요가 있다.
 
@@ -462,19 +474,219 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 (a) 축방향압축응력(총단면적 기준)
 
-<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SS235 </td> <td> SS275 </td> <td> SM275 SMA275 </td> <td> SS315 </td> <td> SM355 SMA355 </td></tr><tr> <td> 16   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9.5:   140   9.5&lt;<code>\frac{f}{\gamma}</code>≤130: 140-0.78(<code>\frac{f}{\gamma}</code>-9.5)   <code>\frac{f}{\gamma}</code>&gt;130: 772,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5:   165   8.5&lt;<code>\frac{f}{\gamma}</code>≤120: 165-1.0(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;120: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5:   165   8.5&lt;<code>\frac{f}{\gamma}</code>≤120: 165-1.0(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;120: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8:   190   8&lt;<code>\frac{f}{\gamma}</code>≤115: 190-1.23(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;115: 781,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.5:   215   7.5&lt;<code>\frac{f}{\gamma}</code>≤105: 215-1.47(<code>\frac{f}{\gamma}</code>-7.5)   <code>\frac{f}{\gamma}</code>&gt;105: 785,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 16   초과   40   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9.5:     135   9.5&lt;<code>\frac{f}{\gamma}</code>≤135: 135-0.74(<code>\frac{f}{\gamma}</code>-9.5)   <code>\frac{f}{\gamma}</code>&gt;135: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:     160   9&lt;<code>\frac{f}{\gamma}</code>≤125: 160-0.95(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;125: 780,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:    160   9&lt;<code>\frac{f}{\gamma}</code>≤125: 160-0.95(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;125: 780,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8:   185   8&lt;<code>\frac{f}{\gamma}</code>≤115: 185-1.18(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;115: 786,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8:     210   8&lt;<code>\frac{f}{\gamma}</code>≤110: 210-1.42(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;110: 790,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 40   초과   75   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤10:     125   10&lt;<code>\frac{f}{\gamma}</code>≤140: 125-0.65(<code>\frac{f}{\gamma}</code>-10)   <code>\frac{f}{\gamma}</code>&gt;140: 790,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:     145   9&lt;<code>\frac{f}{\gamma}</code>≤130: 145-0.83(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;130: 765,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:     155   9&lt;<code>\frac{f}{\gamma}</code>≤125: 155-0.90(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;125: 787,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5:   175   8.5&lt;<code>\frac{f}{\gamma}</code>≤115: 175-1.10(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;115: 768,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8:     200   8&lt;<code>\frac{f}{\gamma}</code>≤110: 200-1.33(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;110: 773,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 75   초과   100   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤10:     125   10&lt;<code>\frac{f}{\gamma}</code>≤140: 125-0.65(<code>\frac{f}{\gamma}</code>-10)   <code>\frac{f}{\gamma}</code>&gt;140: 790,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:     145   9&lt;<code>\frac{f}{\gamma}</code>≤130: 145-0.83(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;130: 765,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9:     145   9&lt;<code>\frac{f}{\gamma}</code>≤130: 145-0.83(<code>\frac{f}{\gamma}</code>-9)   <code>\frac{f}{\gamma}</code>&gt;130 765,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5:   175   8.5&lt;<code>\frac{f}{\gamma}</code>≤115: 175-1.10(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;115: 768,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8:     195   8&lt;<code>\frac{f}{\gamma}</code>≤110: 195-1.28(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;110 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 100   초과 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤10.5: 115   10.5&lt;<code>\frac{f}{\gamma}</code>≤145: 115-0.58(<code>\frac{f}{\gamma}</code>-10.5)   <code>\frac{f}{\gamma}</code>&gt;145: 764,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9.5: 140   9.5&lt;<code>\frac{f}{\gamma}</code>≤130: 140-0.78(<code>\frac{f}{\gamma}</code>-9.5)   <code>\frac{f}{\gamma}</code>&gt;130: 770,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤9.5: 140   9.5&lt;<code>\frac{f}{\gamma}</code>≤130: 140-0.78(<code>\frac{f}{\gamma}</code>-9.5)   <code>\frac{f}{\gamma}</code>&gt;130: 770,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5:   165   8.5&lt;<code>\frac{f}{\gamma}</code>≤120: 165-1.0(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;120: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8: 185   8&lt;<code>\frac{f}{\gamma}</code>≤115: 185-1.18(<code>\frac{f}{\gamma}</code>-8)   <code>\frac{f}{\gamma}</code>&gt;115: 785,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr></tbody></table>
+<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SS235 </td> <td> SS275 </td> <td> SM275 SMA275 </td> <td> SS315 </td> <td> SM355 SMA355 </td></tr><tr> <td> 16   이하 </td> <td>
 
-<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SS410 </td> <td> SM420 </td> <td> SS450 </td> <td> SM460 SMA460 </td> <td> SS550 </td></tr><tr> <td> 16   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:   245   7.0&lt;<code>\frac{f}{\gamma}</code>≤100: 245-1.81(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 774,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:   250   7.0&lt;<code>\frac{f}{\gamma}</code>≤100: 250-1.86(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 771,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:   270   7.0&lt;<code>\frac{f}{\gamma}</code>≤95: 270-2.08(<code>\frac{f}{\gamma}</code>-7.0)   <code>\frac{f}{\gamma}</code>&gt;95: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤6.5:   275   6.5&lt;<code>\frac{f}{\gamma}</code>≤95: 275-2.15(<code>\frac{f}{\gamma}</code>-6.5)   <code>\frac{f}{\gamma}</code>&gt;95: 774,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤6.0:   330   6.0&lt;<code>\frac{f}{\gamma}</code>≤85: 330-2.82(<code>\frac{f}{\gamma}</code>-6.0)   <code>\frac{f}{\gamma}</code>&gt;85: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 16   초과   40   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:   240   7.0&lt;<code>\frac{f}{\gamma}</code>≤100: 240-1.75(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:     245   7&lt;<code>\frac{f}{\gamma}</code>≤100: 245-1.80(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 774,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.0:   265   7.0&lt;<code>\frac{f}{\gamma}</code>≤95: 265-2.02(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;95: 780,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7:     270   7&lt;<code>\frac{f}{\gamma}</code>≤95: 270-2.08(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;95: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤6.0:   325   6.0&lt;<code>\frac{f}{\gamma}</code>≤85: 325-2.75(<code>\frac{f}{\gamma}</code>-6.0)   <code>\frac{f}{\gamma}</code>&gt;85: 780,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr><tr> <td> 40   초과   75   이하 </td> <td>   </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7:     240   7&lt;<code>\frac{f}{\gamma}</code>≤100: 240-1.75(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td>   </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7:     260   7&lt;<code>\frac{f}{\gamma}</code>≤95: 260-1.95(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;95: 783,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td>   </td></tr><tr> <td> 75   초과   100   이하 </td> <td>   </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.5:   235     7.5&lt;<code>\frac{f}{\gamma}</code>≤100: 235-1.70(<code>\frac{f}{\gamma}</code>-7.5)   <code>\frac{f}{\gamma}</code>&gt;100: 780,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td>   </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7:     250   7&lt;<code>\frac{f}{\gamma}</code>≤100: 250-1.85(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 771,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td>   </td></tr><tr> <td> 100   초과 </td> <td>   </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.5: 230   7&lt;<code>\frac{f}{\gamma}</code>≤105: 230-1.63(<code>\frac{f}{\gamma}</code>-7.5)   <code>\frac{f}{\gamma}</code>&gt;105: 784,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td>   </td> <td>   </td> <td>   </td></tr></tbody></table>
+0&lt;$`\frac{f}{\gamma}`$≤9&#46;5:  140   9&#46;5&lt;$`\frac{f}{\gamma}`$≤130: 140&#45;0&#46;78($`\frac{f}{\gamma}`$&#45;9&#46;5)   $`\frac{f}{\gamma}`$&gt;130: 772,000/$`\left( \frac{f}{\gamma} \right)^2`$
 
-<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SM275-TMC </td> <td> SM355-TMC </td> <td> SM420-TMC </td> <td> SM460-TMC </td></tr><tr> <td> 100   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤8.5: 165   8.5&lt;<code>\frac{f}{\gamma}</code>≤120: 165-1.0(<code>\frac{f}{\gamma}</code>-8.5)   <code>\frac{f}{\gamma}</code>&gt;120: 777,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.5: 215   7.5&lt;<code>\frac{f}{\gamma}</code>≤105: 215-1.47(<code>\frac{f}{\gamma}</code>-7.5)   <code>\frac{f}{\gamma}</code>&gt;105: 785,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7: 250   7&lt;<code>\frac{f}{\gamma}</code>≤100: 250-1.86(<code>\frac{f}{\gamma}</code>-7)   <code>\frac{f}{\gamma}</code>&gt;100: 771,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤6.5: 275   7&lt;<code>\frac{f}{\gamma}</code>≤95: 275-2.15(<code>\frac{f}{\gamma}</code>-6.5)   <code>\frac{f}{\gamma}</code>&gt;95: 774,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr></tbody></table>
+</td> <td>
 
-<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> HSB380 </td> <td> HSB460 </td> <td> HSB690 </td></tr><tr> <td> 100   이하 </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤7.5: 230   7.5&lt;<code>\frac{f}{\gamma}</code>≤105: 230-1.63(<code>\frac{f}{\gamma}</code>-7.5)   <code>\frac{f}{\gamma}</code>&gt;105: 784,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤6.5 275   6.5&lt;<code>\frac{f}{\gamma}</code>≤95 275-2.15(<code>\frac{f}{\gamma}</code>-6.5)   <code>\frac{f}{\gamma}</code>&gt;95: 774,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td> <td> 0&lt;<code>\frac{f}{\gamma}</code>≤5.5 415   5.5&lt;<code>\frac{f}{\gamma}</code>≤75: 415-3.97(<code>\frac{f}{\gamma}</code>-5.5)   <code>\frac{f}{\gamma}</code>&gt;75: 779,000/<code>\left( \frac{f}{\gamma} \right)^2</code> </td></tr></tbody></table>
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5:  165   8&#46;5&lt;$`\frac{f}{\gamma}`$≤120: 165&#45;1&#46;0($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;120: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5:  165   8&#46;5&lt;$`\frac{f}{\gamma}`$≤120: 165&#45;1&#46;0($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;120: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8:  190   8&lt;$`\frac{f}{\gamma}`$≤115: 190&#45;1&#46;23($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;115: 781,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;5:  215   7&#46;5&lt;$`\frac{f}{\gamma}`$≤105: 215&#45;1&#46;47($`\frac{f}{\gamma}`$&#45;7&#46;5)   $`\frac{f}{\gamma}`$&gt;105: 785,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 16   초과   40   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9&#46;5:    135   9&#46;5&lt;$`\frac{f}{\gamma}`$≤135: 135&#45;0&#46;74($`\frac{f}{\gamma}`$&#45;9&#46;5)   $`\frac{f}{\gamma}`$&gt;135: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:    160   9&lt;$`\frac{f}{\gamma}`$≤125: 160&#45;0&#46;95($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;125: 780,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:   160   9&lt;$`\frac{f}{\gamma}`$≤125: 160&#45;0&#46;95($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;125: 780,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8:  185   8&lt;$`\frac{f}{\gamma}`$≤115: 185&#45;1&#46;18($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;115: 786,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8:    210   8&lt;$`\frac{f}{\gamma}`$≤110: 210&#45;1&#46;42($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;110: 790,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 40   초과   75   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤10:    125   10&lt;$`\frac{f}{\gamma}`$≤140: 125&#45;0&#46;65($`\frac{f}{\gamma}`$&#45;10)   $`\frac{f}{\gamma}`$&gt;140: 790,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:    145   9&lt;$`\frac{f}{\gamma}`$≤130: 145&#45;0&#46;83($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;130: 765,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:    155   9&lt;$`\frac{f}{\gamma}`$≤125: 155&#45;0&#46;90($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;125: 787,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5:  175   8&#46;5&lt;$`\frac{f}{\gamma}`$≤115: 175&#45;1&#46;10($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;115: 768,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8:    200   8&lt;$`\frac{f}{\gamma}`$≤110: 200&#45;1&#46;33($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;110: 773,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 75   초과   100   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤10:    125   10&lt;$`\frac{f}{\gamma}`$≤140: 125&#45;0&#46;65($`\frac{f}{\gamma}`$&#45;10)   $`\frac{f}{\gamma}`$&gt;140: 790,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:    145   9&lt;$`\frac{f}{\gamma}`$≤130: 145&#45;0&#46;83($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;130: 765,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9:    145   9&lt;$`\frac{f}{\gamma}`$≤130: 145&#45;0&#46;83($`\frac{f}{\gamma}`$&#45;9)   $`\frac{f}{\gamma}`$&gt;130 765,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5:  175   8&#46;5&lt;$`\frac{f}{\gamma}`$≤115: 175&#45;1&#46;10($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;115: 768,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8:    195   8&lt;$`\frac{f}{\gamma}`$≤110: 195&#45;1&#46;28($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;110 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 100   초과 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤10&#46;5: 115   10&#46;5&lt;$`\frac{f}{\gamma}`$≤145: 115&#45;0&#46;58($`\frac{f}{\gamma}`$&#45;10&#46;5)   $`\frac{f}{\gamma}`$&gt;145: 764,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9&#46;5: 140   9&#46;5&lt;$`\frac{f}{\gamma}`$≤130: 140&#45;0&#46;78($`\frac{f}{\gamma}`$&#45;9&#46;5)   $`\frac{f}{\gamma}`$&gt;130: 770,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤9&#46;5: 140   9&#46;5&lt;$`\frac{f}{\gamma}`$≤130: 140&#45;0&#46;78($`\frac{f}{\gamma}`$&#45;9&#46;5)   $`\frac{f}{\gamma}`$&gt;130: 770,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5:  165   8&#46;5&lt;$`\frac{f}{\gamma}`$≤120: 165&#45;1&#46;0($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;120: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8: 185   8&lt;$`\frac{f}{\gamma}`$≤115: 185&#45;1&#46;18($`\frac{f}{\gamma}`$&#45;8)   $`\frac{f}{\gamma}`$&gt;115: 785,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SS410 </td> <td> SM420 </td> <td> SS450 </td> <td> SM460 SMA460 </td> <td> SS550 </td></tr><tr> <td> 16   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:  245   7&#46;0&lt;$`\frac{f}{\gamma}`$≤100: 245&#45;1&#46;81($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 774,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:  250   7&#46;0&lt;$`\frac{f}{\gamma}`$≤100: 250&#45;1&#46;86($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 771,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:  270   7&#46;0&lt;$`\frac{f}{\gamma}`$≤95: 270&#45;2&#46;08($`\frac{f}{\gamma}`$&#45;7&#46;0)   $`\frac{f}{\gamma}`$&gt;95: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤6&#46;5:  275   6&#46;5&lt;$`\frac{f}{\gamma}`$≤95: 275&#45;2&#46;15($`\frac{f}{\gamma}`$&#45;6&#46;5)   $`\frac{f}{\gamma}`$&gt;95: 774,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤6&#46;0:  330   6&#46;0&lt;$`\frac{f}{\gamma}`$≤85: 330&#45;2&#46;82($`\frac{f}{\gamma}`$&#45;6&#46;0)   $`\frac{f}{\gamma}`$&gt;85: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 16   초과   40   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:  240   7&#46;0&lt;$`\frac{f}{\gamma}`$≤100: 240&#45;1&#46;75($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:    245   7&lt;$`\frac{f}{\gamma}`$≤100: 245&#45;1&#46;80($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 774,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;0:  265   7&#46;0&lt;$`\frac{f}{\gamma}`$≤95: 265&#45;2&#46;02($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;95: 780,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7:    270   7&lt;$`\frac{f}{\gamma}`$≤95: 270&#45;2&#46;08($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;95: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤6&#46;0:  325   6&#46;0&lt;$`\frac{f}{\gamma}`$≤85: 325&#45;2&#46;75($`\frac{f}{\gamma}`$&#45;6&#46;0)   $`\frac{f}{\gamma}`$&gt;85: 780,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr><tr> <td> 40   초과   75   이하 </td> <td>   </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7:    240   7&lt;$`\frac{f}{\gamma}`$≤100: 240&#45;1&#46;75($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>   </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7:    260   7&lt;$`\frac{f}{\gamma}`$≤95: 260&#45;1&#46;95($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;95: 783,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>   </td></tr><tr> <td> 75   초과   100   이하 </td> <td>   </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;5:  235     7&#46;5&lt;$`\frac{f}{\gamma}`$≤100: 235&#45;1&#46;70($`\frac{f}{\gamma}`$&#45;7&#46;5)   $`\frac{f}{\gamma}`$&gt;100: 780,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>   </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7:    250   7&lt;$`\frac{f}{\gamma}`$≤100: 250&#45;1&#46;85($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 771,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>   </td></tr><tr> <td> 100   초과 </td> <td>   </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;5: 230   7&lt;$`\frac{f}{\gamma}`$≤105: 230&#45;1&#46;63($`\frac{f}{\gamma}`$&#45;7&#46;5)   $`\frac{f}{\gamma}`$&gt;105: 784,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>   </td> <td>   </td> <td>   </td></tr></tbody></table>
+
+<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> SM275-TMC </td> <td> SM355-TMC </td> <td> SM420-TMC </td> <td> SM460-TMC </td></tr><tr> <td> 100   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤8&#46;5: 165   8&#46;5&lt;$`\frac{f}{\gamma}`$≤120: 165&#45;1&#46;0($`\frac{f}{\gamma}`$&#45;8&#46;5)   $`\frac{f}{\gamma}`$&gt;120: 777,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;5: 215   7&#46;5&lt;$`\frac{f}{\gamma}`$≤105: 215&#45;1&#46;47($`\frac{f}{\gamma}`$&#45;7&#46;5)   $`\frac{f}{\gamma}`$&gt;105: 785,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7: 250   7&lt;$`\frac{f}{\gamma}`$≤100: 250&#45;1&#46;86($`\frac{f}{\gamma}`$&#45;7)   $`\frac{f}{\gamma}`$&gt;100: 771,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤6&#46;5: 275   7&lt;$`\frac{f}{\gamma}`$≤95: 275&#45;2&#46;15($`\frac{f}{\gamma}`$&#45;6&#46;5)   $`\frac{f}{\gamma}`$&gt;95: 774,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr></tbody></table>
+
+<table><tbody><tr> <td> 강종 판두께 (mm) </td> <td> HSB380 </td> <td> HSB460 </td> <td> HSB690 </td></tr><tr> <td> 100   이하 </td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤7&#46;5: 230   7&#46;5&lt;$`\frac{f}{\gamma}`$≤105: 230&#45;1&#46;63($`\frac{f}{\gamma}`$&#45;7&#46;5)   $`\frac{f}{\gamma}`$&gt;105: 784,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤6&#46;5 275   6&#46;5&lt;$`\frac{f}{\gamma}`$≤95 275&#45;2&#46;15($`\frac{f}{\gamma}`$&#45;6&#46;5)   $`\frac{f}{\gamma}`$&gt;95: 774,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td> <td>
+
+0&lt;$`\frac{f}{\gamma}`$≤5&#46;5 415   5&#46;5&lt;$`\frac{f}{\gamma}`$≤75: 415&#45;3&#46;97($`\frac{f}{\gamma}`$&#45;5&#46;5)   $`\frac{f}{\gamma}`$&gt;75: 779,000/$`\left( \frac{f}{\gamma} \right)^2`$
+
+</td></tr></tbody></table>
 
 (b) 휨압축응력(총단면적 기준)
 
-<table><tbody><tr> <td> 강종   휨 축 </td> <td> SS235 </td> <td colspan="2"> SS275 SM275 SMA275 SM275- TMC </td> <td colspan="2"> SS315 </td> <td colspan="2"> SM355 SM355- TMC </td> <td colspan="2"> SS410 </td> <td colspan="2"> SM420 SMA420 SM420- TMC </td> <td colspan="2"> SS450 </td> <td colspan="2"> SM460 SMA460 SM460- TMC </td> <td colspan="2"> SS550 </td> <td colspan="2"> HSB380 </td> <td colspan="2"> HSB460 </td> <td colspan="2"> HSB690 </td></tr><tr> <td> 강축에 대한 휨 </td> <td colspan="23"> 표(a) 의 세장비<code>(f/\gamma)</code>대신에 다음 식으로 표시한 등가세장비<code>(f/\gamma)_c</code>를 사용. <code>\left( \frac{f}{\gamma} \right)_c = F \frac{f}{b^*}</code> 여기서, Ⅰ형단면의 경우<code>F = \sqrt{12 + 2\beta/\alpha}</code> 박스거더단면의 경우 <code>\beta &lt; \beta_c</code>:<code>F = 0</code> <code>\beta_0 \le \beta &lt; 1</code>:<code>F = \frac{1.05(\beta - \beta_0)}{1 - \beta_0} \sqrt{3a + 1} \sqrt{b/l}</code> <code>1 \le \beta &lt; 2</code>:<code>F = 0.74 \sqrt{(3a + \beta)(\beta + 1)} \sqrt{b/l}</code> <code>2 \le \beta</code>:<code>F = 1.28 \sqrt{3a + \beta} \sqrt{b/l}</code> <code>\beta_0 = \frac{14 + 12a}{5 + 21a}</code> U형단면의 경우 <code>F = 1.1 \sqrt{12 + 2\beta/a}</code> </td></tr><tr> <td> 약축에 대한 휨 </td> <td colspan="2"> 140 </td> <td colspan="2"> 165 </td> <td colspan="2"> 190 </td> <td colspan="2"> 215 </td> <td colspan="2"> 245 </td> <td colspan="2"> 250 </td> <td colspan="2"> 270 </td> <td colspan="2"> 275 </td> <td colspan="2"> 330 </td> <td colspan="2"> 230 </td> <td colspan="2"> 275 </td> <td> 415 </td></tr><tr> <td colspan="24"> 주) ① 표(a)의 <code>l</code>은 부재의 좌굴길이(mm), <code>r</code>은 고려하는 축에 대한 총단면의 단면 2차 반지름(mm)을 나타낸다. 또한 <code>j</code>의 값은 표 4.2-3을 따른다.       ② 표(b)의 <code>j</code>은 플랜지의 고정점간거리(mm), <code>b</code>는 플랜지의 폭(mm)을 나타낸다. 다만, ∗표시의 <code>b</code>는 박스거더단면 및 U형단면의 경우 복부판 중심간격(mm)을, 하로 플레이트거더의 경우 주거더 중심간격(mm)을 나타낸다. <code>\alpha</code>는 플랜지의 두께(<code>t_f</code>)와 복부판 두께(<code>t_w</code>)의 비(<code>\dot{t}_r / \dot{t}_c</code>), <code>\xi</code>는 복부판 높이(<code>\hbar</code>)와 플랜지폭(<code>b</code>)의 비(<code>\hbar / e</code>)이다. </td></tr></tbody></table>
+<table><tbody><tr> <td> 강종   휨 축 </td> <td> SS235 </td> <td colspan="2"> SS275 SM275 SMA275 SM275- TMC </td> <td colspan="2"> SS315 </td> <td colspan="2"> SM355 SM355- TMC </td> <td colspan="2"> SS410 </td> <td colspan="2"> SM420 SMA420 SM420- TMC </td> <td colspan="2"> SS450 </td> <td colspan="2"> SM460 SMA460 SM460- TMC </td> <td colspan="2"> SS550 </td> <td colspan="2"> HSB380 </td> <td colspan="2"> HSB460 </td> <td colspan="2"> HSB690 </td></tr><tr> <td> 강축에 대한 휨 </td> <td colspan="23">
 
-<table><caption>표 4.2-3 부재의 좌굴길이</caption><tbody><tr> <td> 부재 </td> <td> <code>i</code> </td></tr><tr> <td> 트러스의 현재 트러스의 복부재(면외) 트러스의 복부재(면내) 수평브레이싱 및 수직브레이싱 </td> <td> 골조길이 골조길이 골조길이의 0.9 골조길이 </td></tr></tbody></table>
+표(a) 의 세장비$`(f/\gamma)`$대신에 다음 식으로 표시한 등가세장비$`(f/\gamma)_c`$를 사용&#46; $`\left( \frac{f}{\gamma} \right)_c = F \frac{f}{b^*}`$ 여기서, Ⅰ형단면의 경우$`F = \sqrt{12 + 2\beta/\alpha}`$ 박스거더단면의 경우 $`\beta < \beta_c`$:$`F = 0`$ $`\beta_0 \le \beta < 1`$:$`F = \frac{1.05(\beta - \beta_0)}{1 - \beta_0} \sqrt{3a + 1} \sqrt{b/l}`$ $`1 \le \beta < 2`$:$`F = 0.74 \sqrt{(3a + \beta)(\beta + 1)} \sqrt{b/l}`$ $`2 \le \beta`$:$`F = 1.28 \sqrt{3a + \beta} \sqrt{b/l}`$ $`\beta_0 = \frac{14 + 12a}{5 + 21a}`$ U형단면의 경우 $`F = 1.1 \sqrt{12 + 2\beta/a}`$
+
+</td></tr><tr> <td> 약축에 대한 휨 </td> <td colspan="2"> 140 </td> <td colspan="2"> 165 </td> <td colspan="2"> 190 </td> <td colspan="2"> 215 </td> <td colspan="2"> 245 </td> <td colspan="2"> 250 </td> <td colspan="2"> 270 </td> <td colspan="2"> 275 </td> <td colspan="2"> 330 </td> <td colspan="2"> 230 </td> <td colspan="2"> 275 </td> <td> 415 </td></tr><tr> <td colspan="24">
+
+주) ① 표(a)의 $`l`$은 부재의 좌굴길이(mm), $`r`$은 고려하는 축에 대한 총단면의 단면 2차 반지름(mm)을 나타낸다&#46; 또한 $`j`$의 값은 표 4&#46;2&#45;3을 따른다&#46;       ② 표(b)의 $`j`$은 플랜지의 고정점간거리(mm), $`b`$는 플랜지의 폭(mm)을 나타낸다&#46; 다만, ∗표시의 $`b`$는 박스거더단면 및 U형단면의 경우 복부판 중심간격(mm)을, 하로 플레이트거더의 경우 주거더 중심간격(mm)을 나타낸다&#46; $`\alpha`$는 플랜지의 두께($`t_f`$)와 복부판 두께($`t_w`$)의 비($`\dot{t}_r / \dot{t}_c`$), $`\xi`$는 복부판 높이($`\hbar`$)와 플랜지폭($`b`$)의 비($`\hbar / e`$)이다&#46;
+
+</td></tr></tbody></table>
+
+<table><caption>표 4.2-3 부재의 좌굴길이</caption><tbody><tr> <td> 부재 </td> <td>
+
+$`i`$
+
+</td></tr><tr> <td> 트러스의 현재 트러스의 복부재(면외) 트러스의 복부재(면내) 수평브레이싱 및 수직브레이싱 </td> <td> 골조길이 골조길이 골조길이의 0.9 골조길이 </td></tr></tbody></table>
 
 (3) 좌굴길이($`l`$)의 산정방법
 
@@ -538,7 +750,31 @@ $`\eta`$   : 기둥의 유효좌굴길이 계산 시 곱하는 계수($`n = l / 
 
 그림 4.2.10 라멘교각
 
-<table><caption>표 4.2-4 라멘구조의 좌굴길이</caption><tbody><tr> <td colspan="2"> 기둥의 받침조건   부재 </td> <td> 힌지 </td> <td> 고정 </td></tr><tr> <td colspan="2"> 거더 </td> <td> <code>l = B</code> </td> <td> <code>l = B</code> </td></tr><tr> <td rowspan="2"> 기둥 </td> <td> 라멘 면내 </td> <td> <code>n = 1.64 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 2.32</code> </td> <td> <code>n = 0.82 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 1.16</code> </td></tr><tr> <td> 라멘 면외 </td> <td> <code>n = \left(\frac{4a}{B} + 0.3\right)\left(1 - \frac{b}{B}\right)^2 + 0.7</code> <code>\text{단, } n \geqq 1</code> </td> <td> <code>n = 2</code> </td></tr></tbody></table>
+<table><caption>표 4.2-4 라멘구조의 좌굴길이</caption><tbody><tr> <td colspan="2"> 기둥의 받침조건   부재 </td> <td> 힌지 </td> <td> 고정 </td></tr><tr> <td colspan="2"> 거더 </td> <td>
+
+$`l = B`$
+
+</td> <td>
+
+$`l = B`$
+
+</td></tr><tr> <td rowspan="2"> 기둥 </td> <td> 라멘 면내 </td> <td>
+
+$`\begin{gathered}n = 1.64 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 2.32\end{gathered}`$
+
+</td> <td>
+
+$`\begin{gathered}n = 0.82 \sqrt{\frac{B}{B - a}} \\ \text{단, } n \leqq 1.16\end{gathered}`$
+
+</td></tr><tr> <td> 라멘 면외 </td> <td>
+
+$`n = \left(\frac{4a}{B} + 0.3\right)\left(1 - \frac{b}{B}\right)^2 + 0.7`$ $`\text{단, } n \geqq 1`$
+
+</td> <td>
+
+$`n = 2`$
+
+</td></tr></tbody></table>
 
 여기서, $`B, H, b, a`$ : 그림 4.2-10 참조
 
@@ -576,7 +812,11 @@ $`\eta`$ : 기둥의 좌굴 계산시 기둥길이에 곱하는 계수
 
 <table><caption>표 4.2-7 응력반복횟수(N)</caption><tbody><tr> <td> 부재설명 </td> <td> 휨부재 및 트러스부재의 지간(L) 및 하중조건 </td> <td> 일정응력범위의 반복횟수(N) </td></tr><tr> <td> 분류 1 - 종방향 휨부재와 그 연결부, 단주를 포함하는 트러스 현재와 그 연결부 </td> <td> L &gt; 30m   L ≤ 30m </td> <td> 2,000,000회 미만   2,000,000회 이상 </td></tr><tr> <td> 분류 2 - 가로보와 연결부, 가로보의 반력만을 전달하는 트러스 행어, 부사재와 그 연결부, 트러스 복부부재와 그 연결부 </td> <td> 양궤도 하중   단일궤도 하중 </td> <td> 2,000,000회 미만   2,000,000회 이상 </td></tr><tr> <td colspan="3"> 주) 표 4.2-7은  KDS 24 12 20(4.1.3)에 규정된 활하중에 의하여 설계된 교량에 적용한다. </td></tr></tbody></table>
 
-<table><caption>표 4.2-8 허용피로응력범위(<code>\mathbf{f_{Rfat}}</code>) (단위: MPa)</caption><tbody><tr> <td rowspan="2"> 상세범주 </td> <td colspan="2"> 응력반복횟수(N) </td></tr><tr> <td> 2,000,000회 미만 </td> <td> 2,000,000회 이상 </td></tr><tr> <td> A </td> <td> 168 </td> <td> 168 </td></tr><tr> <td> B </td> <td> 126 </td> <td> 112 </td></tr><tr> <td> B' </td> <td> 101 </td> <td> 84 </td></tr><tr> <td> C </td> <td> 91 </td> <td>  70 또는 841) </td></tr><tr> <td> D </td> <td> 70 </td> <td> 49 </td></tr><tr> <td> E </td> <td> 56 </td> <td> 31 </td></tr><tr> <td> E' </td> <td> 40 </td> <td> 18 </td></tr><tr> <td> F </td> <td> 63 </td> <td> 56 </td></tr><tr> <td colspan="3"> 주  1) 복부판과 플랜지의 수직보강재 용접부 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;8 허용피로응력범위($`\mathbf{f_{Rfat}}`$) (단위: MPa)
+
+</caption><tbody><tr> <td rowspan="2"> 상세범주 </td> <td colspan="2"> 응력반복횟수(N) </td></tr><tr> <td> 2,000,000회 미만 </td> <td> 2,000,000회 이상 </td></tr><tr> <td> A </td> <td> 168 </td> <td> 168 </td></tr><tr> <td> B </td> <td> 126 </td> <td> 112 </td></tr><tr> <td> B' </td> <td> 101 </td> <td> 84 </td></tr><tr> <td> C </td> <td> 91 </td> <td>  70 또는 841) </td></tr><tr> <td> D </td> <td> 70 </td> <td> 49 </td></tr><tr> <td> E </td> <td> 56 </td> <td> 31 </td></tr><tr> <td> E' </td> <td> 40 </td> <td> 18 </td></tr><tr> <td> F </td> <td> 63 </td> <td> 56 </td></tr><tr> <td colspan="3"> 주  1) 복부판과 플랜지의 수직보강재 용접부 </td></tr></tbody></table>
 
 <img src="../../assets/ccdeb4cf0b45cf3a5d3e03997be7a3ea5906315065ec0a30b4a2c882a6e01d0f.gif" alt="KCSC image">
 
@@ -988,11 +1228,63 @@ $`v`$    : 전단응력(보강재 사이의 평균치)(MPa)
 
 ③ 작용응력이 허용응력에 비해서 작은 부재 및 가설 시에 일시적인 압축응력을 받는 부재에 대해서 표 4.4-1의 판의 최대폭-두께비에 표 4.4-2의 계수를 곱해서 완화할 수 있다. 이 경우의 허용압축응력은 표 4.4-3에 의해 계산한다.
 
-<table><caption>표 4.4-1 판의 최대폭-두께비(<code>(b/t)_o</code>)</caption><tbody><tr> <td> 판 끝의 지지조건   강종 </td> <td> 자유 돌출판 </td> <td> 양연 지지판 </td> <td> 양연 지지되고 판 폭의 n등분선 상에 각각 보강재가 있는 판(보강된 판) </td></tr><tr> <td> SS235 </td> <td> 13 </td> <td> 40 </td> <td> 28n </td></tr><tr> <td> SS275, SM275,  SMA275 SM275-TMC </td> <td> 12 </td> <td> 37 </td> <td> 26n </td></tr><tr> <td> SS315 </td> <td> 11 </td> <td> 34 </td> <td> 24n </td></tr><tr> <td> SM355, SMA355 SM355-TMC </td> <td> 10.5 </td> <td> 32 </td> <td> 23n </td></tr><tr> <td> SS410, SM420 SM420-TMC </td> <td> 9.5 </td> <td> 30 </td> <td> 21n </td></tr><tr> <td> SS450 </td> <td> 9.5 </td> <td> 29 </td> <td> 20n </td></tr><tr> <td> SM460, SMA460 SM460-TMC </td> <td> 9 </td> <td> 28 </td> <td> 20n </td></tr><tr> <td> SS550 </td> <td> 8.5 </td> <td> 26 </td> <td> 18n </td></tr><tr> <td> HSB380 </td> <td> 10 </td> <td> 31 </td> <td> 22n </td></tr><tr> <td> HSB460 </td> <td> 9 </td> <td> 28 </td> <td> 20n </td></tr><tr> <td> HSB690 </td> <td> 7.5 </td> <td> 23 </td> <td> 16n </td></tr><tr> <td rowspan="2"> 적용예 </td> <td> <img src="../../assets/35e27a3a210136d4baa2b07c2f034e3f98fd4a5b3fe2a5930831d586d6788493.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ace3a03face4c9d0d633bedb5bf66817a630851a75e8a6d1114c38b0297de56f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8e3932cf6de558038801fb73cf22f9af85590ee23c0e70459552a78934140ffc.gif" alt="KCSC image"> </td></tr><tr> <td> ① </td> <td> ② </td> <td> ③ </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 4.4-2 판의 최대폭-두께비 완화계수 및 상한치</caption><tbody><tr> <td rowspan="2"> 부재명 </td> <td rowspan="2"> 판의 종류 </td> <td> 상시 </td> <td colspan="2"> 가설 시 </td></tr><tr> <td> 계수 </td> <td> 계수 </td> <td> 폭-두께비 상한치 </td></tr><tr> <td rowspan="3"> 기둥 </td> <td> 자유 돌출판 </td> <td rowspan="2"> <code>\sqrt{\frac{f_{cag}}{f}}</code> 단, 1.2 이하 </td> <td rowspan="2"> <code>\sqrt{\frac{f_{cag}}{f}}</code> </td> <td> 16 </td></tr><tr> <td> 양연 지지판 </td> <td> 60 </td></tr><tr> <td> 보강판 </td> <td> <code>3-\frac{2f}{f_{cag}}</code> 단, 1.7 이하 </td> <td> <code>3-\frac{2f}{f_{cag}}</code> </td> <td> 60n </td></tr><tr> <td rowspan="3"> 거더의 압축플랜지 </td> <td> 자유 돌출판 </td> <td rowspan="2"> <code>\sqrt{\frac{f_{cao}}{f}}</code> 단, 1.2 이하 </td> <td rowspan="2"> <code>\sqrt{\frac{f_{cao}}{f}}</code> </td> <td> 16 </td></tr><tr> <td> 양연 지지판 </td> <td> 60 </td></tr><tr> <td> 보강판 </td> <td> <code>3-\frac{2f}{f_{cao}}</code> 단, 1.7 이하 </td> <td> <code>3-\frac{2f}{f_{cao}}</code> </td> <td> 60n </td></tr></tbody></table>
+표 4&#46;4&#45;1 판의 최대폭&#45;두께비($`(b/t)_o`$)
 
-<table><caption>표 4.4-3 최대폭-두께비 완화에 따른 허용압축응력</caption><tbody><tr> <td> 부재명 </td> <td> 판의 종류 </td> <td> 허용압축응력 </td></tr><tr> <td rowspan="3"> 기둥 </td> <td> 자유 돌출판 </td> <td rowspan="2"> <code>f_{ca}=f_{cag}\cdot\frac{(b/t)_o^2}{(b/t)_s^2}</code> </td></tr><tr> <td> 양연 지지판 </td></tr><tr> <td> 보강판 </td> <td> <code>f_{ca}=f_{cag}\cdot\left\{1.5-\frac{(b/t)_s}{2(b/t)_o}\right\}</code> </td></tr><tr> <td rowspan="3"> 거더의  압축플랜지 </td> <td> 자유 돌출판 </td> <td rowspan="2"> <code>f_{ca}=f_{cao}\cdot\frac{(b/t)_o^2}{(b/t)_s^2}</code>  , 단 <code>f_{cag}</code> 이하 </td></tr><tr> <td> 양연 지지판 </td></tr><tr> <td> 보강판 </td> <td> <code>f_{ca} = f_{cao} \cdot \left\{ 1.5 - \frac{(b/t)_s}{2(b/t)_o} \right\}</code> , 단 <code>f_{cag}</code> 이하 </td></tr></tbody></table>
+</caption><tbody><tr> <td> 판 끝의 지지조건   강종 </td> <td> 자유 돌출판 </td> <td> 양연 지지판 </td> <td> 양연 지지되고 판 폭의 n등분선 상에 각각 보강재가 있는 판(보강된 판) </td></tr><tr> <td> SS235 </td> <td> 13 </td> <td> 40 </td> <td> 28n </td></tr><tr> <td> SS275, SM275,  SMA275 SM275-TMC </td> <td> 12 </td> <td> 37 </td> <td> 26n </td></tr><tr> <td> SS315 </td> <td> 11 </td> <td> 34 </td> <td> 24n </td></tr><tr> <td> SM355, SMA355 SM355-TMC </td> <td> 10.5 </td> <td> 32 </td> <td> 23n </td></tr><tr> <td> SS410, SM420 SM420-TMC </td> <td> 9.5 </td> <td> 30 </td> <td> 21n </td></tr><tr> <td> SS450 </td> <td> 9.5 </td> <td> 29 </td> <td> 20n </td></tr><tr> <td> SM460, SMA460 SM460-TMC </td> <td> 9 </td> <td> 28 </td> <td> 20n </td></tr><tr> <td> SS550 </td> <td> 8.5 </td> <td> 26 </td> <td> 18n </td></tr><tr> <td> HSB380 </td> <td> 10 </td> <td> 31 </td> <td> 22n </td></tr><tr> <td> HSB460 </td> <td> 9 </td> <td> 28 </td> <td> 20n </td></tr><tr> <td> HSB690 </td> <td> 7.5 </td> <td> 23 </td> <td> 16n </td></tr><tr> <td rowspan="2"> 적용예 </td> <td> <img src="../../assets/35e27a3a210136d4baa2b07c2f034e3f98fd4a5b3fe2a5930831d586d6788493.gif" alt="KCSC image"> </td> <td> <img src="../../assets/ace3a03face4c9d0d633bedb5bf66817a630851a75e8a6d1114c38b0297de56f.gif" alt="KCSC image"> </td> <td> <img src="../../assets/8e3932cf6de558038801fb73cf22f9af85590ee23c0e70459552a78934140ffc.gif" alt="KCSC image"> </td></tr><tr> <td> ① </td> <td> ② </td> <td> ③ </td></tr></tbody></table>
+
+<table><caption>표 4.4-2 판의 최대폭-두께비 완화계수 및 상한치</caption><tbody><tr> <td rowspan="2"> 부재명 </td> <td rowspan="2"> 판의 종류 </td> <td> 상시 </td> <td colspan="2"> 가설 시 </td></tr><tr> <td> 계수 </td> <td> 계수 </td> <td> 폭-두께비 상한치 </td></tr><tr> <td rowspan="3"> 기둥 </td> <td> 자유 돌출판 </td> <td rowspan="2">
+
+$`\sqrt{\frac{f_{cag}}{f}}`$ 단, 1&#46;2 이하
+
+</td> <td rowspan="2">
+
+$`\sqrt{\frac{f_{cag}}{f}}`$
+
+</td> <td> 16 </td></tr><tr> <td> 양연 지지판 </td> <td> 60 </td></tr><tr> <td> 보강판 </td> <td>
+
+$`3-\frac{2f}{f_{cag}}`$ 단, 1&#46;7 이하
+
+</td> <td>
+
+$`3-\frac{2f}{f_{cag}}`$
+
+</td> <td> 60n </td></tr><tr> <td rowspan="3"> 거더의 압축플랜지 </td> <td> 자유 돌출판 </td> <td rowspan="2">
+
+$`\sqrt{\frac{f_{cao}}{f}}`$ 단, 1&#46;2 이하
+
+</td> <td rowspan="2">
+
+$`\sqrt{\frac{f_{cao}}{f}}`$
+
+</td> <td> 16 </td></tr><tr> <td> 양연 지지판 </td> <td> 60 </td></tr><tr> <td> 보강판 </td> <td>
+
+$`3-\frac{2f}{f_{cao}}`$ 단, 1&#46;7 이하
+
+</td> <td>
+
+$`3-\frac{2f}{f_{cao}}`$
+
+</td> <td> 60n </td></tr></tbody></table>
+
+<table><caption>표 4.4-3 최대폭-두께비 완화에 따른 허용압축응력</caption><tbody><tr> <td> 부재명 </td> <td> 판의 종류 </td> <td> 허용압축응력 </td></tr><tr> <td rowspan="3"> 기둥 </td> <td> 자유 돌출판 </td> <td rowspan="2">
+
+$`f_{ca}=f_{cag}\cdot\frac{(b/t)_o^2}{(b/t)_s^2}`$
+
+</td></tr><tr> <td> 양연 지지판 </td></tr><tr> <td> 보강판 </td> <td>
+
+$`f_{ca}=f_{cag}\cdot\left\{1.5-\frac{(b/t)_s}{2(b/t)_o}\right\}`$
+
+</td></tr><tr> <td rowspan="3"> 거더의  압축플랜지 </td> <td> 자유 돌출판 </td> <td rowspan="2">
+
+$`f_{ca}=f_{cao}\cdot\frac{(b/t)_o^2}{(b/t)_s^2}`$  , 단 $`f_{cag}`$ 이하
+
+</td></tr><tr> <td> 양연 지지판 </td></tr><tr> <td> 보강판 </td> <td>
+
+$`f_{ca} = f_{cao} \cdot \left\{ 1.5 - \frac{(b/t)_s}{2(b/t)_o} \right\}`$ , 단 $`f_{cag}`$ 이하
+
+</td></tr></tbody></table>
 
 여기서, $`(b/t)_o`$: 표 4.4-1에서 정하는 최대폭-두께비
 
@@ -1076,9 +1368,81 @@ $`\varepsilon`$ : 보강재 1개의 단면적$`(A_s)`$과 보강판의 단면적
 
 ① 축방향의 압축력과 휨모멘트를 받는 판의 최대폭-두께비는 판의 양단이 지지되어 있는 경우, 판의 보강재 개수를 고려한 표 4.4-4의 값을 적용한다. 작용응력이 허용응력에 비해서 작은 부재 및 가설시 일시적인 압축응력을 받는 부재에 대해서는 표 4.4-4의 판의 최대폭-두께비에 표 4.4-5의 계수를 곱하여 완화할 수 있다. 이 경우의 허용압축 응력은 표 4.4-3의 기둥에 대한 규정을 적용한다.
 
-<table><caption>표 4.4-4 판의 최대폭-두께비</caption><tbody><tr> <td> 보강재 배치 및 수 </td> <td> <code>\Psi</code>의 범위 </td> <td> 판의 최대폭-두께비 <code>(b/t)_o</code> </td> <td colspan="2"> 적용 </td></tr><tr> <td rowspan="2"> 보강재가 없는 경우 </td> <td> <code>-1.0 \leqq \Psi \leqq 0.25</code> </td> <td> <code>\frac{710 - 1020\Psi}{\sqrt{f_{cao}}}</code> </td> <td> <img src="../../assets/f54d9173e2d48abfb47db069e4f45f7f54e48d9867474dd56a14117f3ea0e0a6.gif" alt="KCSC image"> </td> <td rowspan="2"> ① </td></tr><tr> <td> <code>0.25 &lt; \Psi \leqq 1.0</code> </td> <td> <code>\frac{455}{\sqrt{f_{cao}}}</code> </td> <td> <img src="../../assets/9d6c7c807c129655d96191f4c42f916cec4443db0e7be9b79bd667d16d7ceac5.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 판 폭의 중앙 부근에 1개의 보강재가 있는 경우 </td> <td> <code>-1.0 \leqq \Psi \leqq 0</code> </td> <td> <code>\frac{940 - 285\Psi}{\sqrt{f_{cao}}}</code> </td> <td> <img src="../../assets/41389a1b8491fc9aa67f3e26b34ade338a917a49fa6f3af6ec213977d7036188.gif" alt="KCSC image"> </td> <td rowspan="3"> ② </td></tr><tr> <td> <code>0 &lt; \Psi \leqq 1.0</code> </td> <td> <code>\frac{940 - 285\Psi}{\sqrt{f_{cao}}}</code> </td> <td> <img src="../../assets/b2f72d61d19b12625e8534d6cbe8cf7a7a30cf78f2060bd8e8d262f09566a8aa.gif" alt="KCSC image"> </td></tr><tr> <td> 2개 이상의 보강재가 같은 간격으로 있는 경우 </td> <td> <code>-1.0 \leqq \Psi \leqq 1.0</code> </td> <td> <code>\frac{325n+(1-\Psi)(345-11n)}{\sqrt{f_{ao}}}</code> </td> <td> <img src="../../assets/9791e70706b5594c2014b2200bbcc1b6c39173de948ca922666ffc80e94d4cbc.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.4-4 판의 최대폭-두께비</caption><tbody><tr> <td> 보강재 배치 및 수 </td> <td>
 
-<table><caption>표 4.4-5 판의 최대폭-두께비 완화계수 및 상한치</caption><tbody><tr> <td rowspan="2"> 판의 종류 </td> <td> 상시 </td> <td colspan="2"> 가설시 </td></tr><tr> <td> 계수 </td> <td> 계수 </td> <td> 폭-두께비 상한치 </td></tr><tr> <td> 양연 지지판 </td> <td>  <code>\sqrt{\frac{f_{cag}}{f_1}}</code>  단, 1.2 이하 </td> <td> <code>\sqrt{\frac{f_{cag}}{f_1}}</code> </td> <td> <code>60</code> </td></tr><tr> <td> 보 강 판 </td> <td>  <code>3-\frac{2f_1}{f_{cag}}</code> 단, 1.7 이하 </td> <td> <code>3-\frac{2f_1}{f_{cag}}</code> </td> <td> <code>60n</code> </td></tr></tbody></table>
+$`\Psi`$의 범위
+
+</td> <td>
+
+판의 최대폭&#45;두께비 $`(b/t)_o`$
+
+</td> <td colspan="2"> 적용 </td></tr><tr> <td rowspan="2"> 보강재가 없는 경우 </td> <td>
+
+$`-1.0 \leqq \Psi \leqq 0.25`$
+
+</td> <td>
+
+$`\frac{710 - 1020\Psi}{\sqrt{f_{cao}}}`$
+
+</td> <td> <img src="../../assets/f54d9173e2d48abfb47db069e4f45f7f54e48d9867474dd56a14117f3ea0e0a6.gif" alt="KCSC image"> </td> <td rowspan="2"> ① </td></tr><tr> <td>
+
+$`0.25 < \Psi \leqq 1.0`$
+
+</td> <td>
+
+$`\frac{455}{\sqrt{f_{cao}}}`$
+
+</td> <td> <img src="../../assets/9d6c7c807c129655d96191f4c42f916cec4443db0e7be9b79bd667d16d7ceac5.gif" alt="KCSC image"> </td></tr><tr> <td rowspan="2"> 판 폭의 중앙 부근에 1개의 보강재가 있는 경우 </td> <td>
+
+$`-1.0 \leqq \Psi \leqq 0`$
+
+</td> <td>
+
+$`\frac{940 - 285\Psi}{\sqrt{f_{cao}}}`$
+
+</td> <td> <img src="../../assets/41389a1b8491fc9aa67f3e26b34ade338a917a49fa6f3af6ec213977d7036188.gif" alt="KCSC image"> </td> <td rowspan="3"> ② </td></tr><tr> <td>
+
+$`0 < \Psi \leqq 1.0`$
+
+</td> <td>
+
+$`\frac{940 - 285\Psi}{\sqrt{f_{cao}}}`$
+
+</td> <td> <img src="../../assets/b2f72d61d19b12625e8534d6cbe8cf7a7a30cf78f2060bd8e8d262f09566a8aa.gif" alt="KCSC image"> </td></tr><tr> <td> 2개 이상의 보강재가 같은 간격으로 있는 경우 </td> <td>
+
+$`-1.0 \leqq \Psi \leqq 1.0`$
+
+</td> <td>
+
+$`\frac{325n+(1-\Psi)(345-11n)}{\sqrt{f_{ao}}}`$
+
+</td> <td> <img src="../../assets/9791e70706b5594c2014b2200bbcc1b6c39173de948ca922666ffc80e94d4cbc.gif" alt="KCSC image"> </td></tr></tbody></table>
+
+<table><caption>표 4.4-5 판의 최대폭-두께비 완화계수 및 상한치</caption><tbody><tr> <td rowspan="2"> 판의 종류 </td> <td> 상시 </td> <td colspan="2"> 가설시 </td></tr><tr> <td> 계수 </td> <td> 계수 </td> <td> 폭-두께비 상한치 </td></tr><tr> <td> 양연 지지판 </td> <td>
+
+ $`\sqrt{\frac{f_{cag}}{f_1}}`$  단, 1&#46;2 이하
+
+</td> <td>
+
+$`\sqrt{\frac{f_{cag}}{f_1}}`$
+
+</td> <td>
+
+$`60`$
+
+</td></tr><tr> <td> 보 강 판 </td> <td>
+
+ $`3-\frac{2f_1}{f_{cag}}`$ 단, 1&#46;7 이하
+
+</td> <td>
+
+$`3-\frac{2f_1}{f_{cag}}`$
+
+</td> <td>
+
+$`60n`$
+
+</td></tr></tbody></table>
 
 여기서, $`(b/t)_c`$: 표 4.4-4에 규정된 최대폭-두께비(4.4.3(3)과 동일)
 
@@ -1158,7 +1522,11 @@ $`(b/t)_s`$ : 실제의 설계에 사용하는 보강판의 전 폭에서의 폭
 
 ① 중간수직보강재가 있는 경우의 복부판의 최대폭-두께비는 사용재료별로 표 4.4-6을 따른다. 수평보강재가 없는 경우에 작용응력이 허용응력에 비해서 작은 부재에서는 표 4.4-6의 판의 최대폭-두께비를 $`\sqrt{f_{cao}/f}`$배 증가시킬 수 있다. 다만, 1.2배를 초과할 수 없다.
 
-<table><caption>표 4.4-6 복부판의 최대폭-두께비(<code>(D/t)_c</code>)</caption><tbody><tr> <td rowspan="2"> 재료 </td> <td colspan="2"> 수평보강재가 없는 경우 </td> <td colspan="2"> 수평보강재가 1단인 경우 </td></tr><tr> <td> 동일강종 단면 </td> <td> 하이브리드 단면 </td> <td> 동일강종 단면 </td> <td> 하이브리드 단면 </td></tr><tr> <td> SS235 </td> <td> 145 </td> <td> 135 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SS275, SM275-TMC, SM275, SMA275 </td> <td> 135  </td> <td> 115 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SS315 </td> <td> 125 </td> <td> 110 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SM355, SMA355, SM355-TMC </td> <td> 120  </td> <td> 110 </td> <td> 250  </td> <td> 250 </td></tr><tr> <td> HSB380 </td> <td> 115  </td> <td> 105 </td> <td> 250   </td> <td> 240 </td></tr><tr> <td> SS410 </td> <td> 110 </td> <td> 105 </td> <td> 250 </td> <td> 240 </td></tr><tr> <td> SM420, SM420-TMC,  </td> <td> 110  </td> <td> 105 </td> <td> 250   </td> <td> 240 </td></tr><tr> <td> SS450 </td> <td> 105 </td> <td> 95 </td> <td> 240 </td> <td> 220 </td></tr><tr> <td> SM460, SMA460, SM460-TMC, HSB460 </td> <td> 105  </td> <td> 85 </td> <td> 240 </td> <td> 195 </td></tr><tr> <td> SS550 </td> <td> 95 </td> <td> 85 </td> <td> 220 </td> <td> 195 </td></tr><tr> <td> HSB690 </td> <td> 85 </td> <td> - </td> <td> 195 </td> <td> - </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4&#45;6 복부판의 최대폭&#45;두께비($`(D/t)_c`$)
+
+</caption><tbody><tr> <td rowspan="2"> 재료 </td> <td colspan="2"> 수평보강재가 없는 경우 </td> <td colspan="2"> 수평보강재가 1단인 경우 </td></tr><tr> <td> 동일강종 단면 </td> <td> 하이브리드 단면 </td> <td> 동일강종 단면 </td> <td> 하이브리드 단면 </td></tr><tr> <td> SS235 </td> <td> 145 </td> <td> 135 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SS275, SM275-TMC, SM275, SMA275 </td> <td> 135  </td> <td> 115 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SS315 </td> <td> 125 </td> <td> 110 </td> <td> 250 </td> <td> 250 </td></tr><tr> <td> SM355, SMA355, SM355-TMC </td> <td> 120  </td> <td> 110 </td> <td> 250  </td> <td> 250 </td></tr><tr> <td> HSB380 </td> <td> 115  </td> <td> 105 </td> <td> 250   </td> <td> 240 </td></tr><tr> <td> SS410 </td> <td> 110 </td> <td> 105 </td> <td> 250 </td> <td> 240 </td></tr><tr> <td> SM420, SM420-TMC,  </td> <td> 110  </td> <td> 105 </td> <td> 250   </td> <td> 240 </td></tr><tr> <td> SS450 </td> <td> 105 </td> <td> 95 </td> <td> 240 </td> <td> 220 </td></tr><tr> <td> SM460, SMA460, SM460-TMC, HSB460 </td> <td> 105  </td> <td> 85 </td> <td> 240 </td> <td> 195 </td></tr><tr> <td> SS550 </td> <td> 95 </td> <td> 85 </td> <td> 220 </td> <td> 195 </td></tr><tr> <td> HSB690 </td> <td> 85 </td> <td> - </td> <td> 195 </td> <td> - </td></tr></tbody></table>
 
 여기서, $`(D/t)_o`$: 표 4.4-6에서 정한 최대폭-두께비
 
@@ -1174,7 +1542,19 @@ $`f_{cao}`$: 표 4.2-2에서 세장비가$`U_{\nu}`$≒0일 때의 허용압축�
 
 ① 중간수직보강재를 설치할 필요가 없는 복부판의 최대폭-두께비는 열차하중의 재하조건과 사용재료별로 표 4.4-7의 값을 적용한다.
 
-<table><caption>표 4.4-7 중간수직보강재가 없는 복부판의 최대폭-두께비(<code>(D/t)_c</code>)</caption><tbody><tr> <td> 재료 </td> <td> 플랜지에 직접 재하하는 부재의 복부판 </td> <td> 플랜지에 직접 재하하지 않는 부재의 복부판 </td></tr><tr> <td> SS235 </td> <td> 70 </td> <td rowspan="8"> <code>630/\sqrt{v}</code>   단, 110이하 </td></tr><tr> <td> SS275, SM275-TMC, SM275, SMA275 </td> <td> 50 </td></tr><tr> <td> SS315 </td> <td> 45 </td></tr><tr> <td> SM355, SMA355, SM355-TMC </td> <td> 45 </td></tr><tr> <td> HSB380 </td> <td> 45 </td></tr><tr> <td> SS410 </td> <td> 40 </td></tr><tr> <td> SM420, SM420-TMC,  </td> <td> 40 </td></tr><tr> <td> SS450 </td> <td> 40 </td></tr><tr> <td> SM460, SMA460, SM460-TMC, HSB460 </td> <td> 40 </td> <td rowspan="3"> <code>630/\sqrt{v}</code>   단, 100이하 </td></tr><tr> <td> SS550 </td> <td> 35 </td></tr><tr> <td> HSB690 </td> <td> 30 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4&#45;7 중간수직보강재가 없는 복부판의 최대폭&#45;두께비($`(D/t)_c`$)
+
+</caption><tbody><tr> <td> 재료 </td> <td> 플랜지에 직접 재하하는 부재의 복부판 </td> <td> 플랜지에 직접 재하하지 않는 부재의 복부판 </td></tr><tr> <td> SS235 </td> <td> 70 </td> <td rowspan="8">
+
+$`630/\sqrt{v}`$   단, 110이하
+
+</td></tr><tr> <td> SS275, SM275-TMC, SM275, SMA275 </td> <td> 50 </td></tr><tr> <td> SS315 </td> <td> 45 </td></tr><tr> <td> SM355, SMA355, SM355-TMC </td> <td> 45 </td></tr><tr> <td> HSB380 </td> <td> 45 </td></tr><tr> <td> SS410 </td> <td> 40 </td></tr><tr> <td> SM420, SM420-TMC,  </td> <td> 40 </td></tr><tr> <td> SS450 </td> <td> 40 </td></tr><tr> <td> SM460, SMA460, SM460-TMC, HSB460 </td> <td> 40 </td> <td rowspan="3">
+
+$`630/\sqrt{v}`$   단, 100이하
+
+</td></tr><tr> <td> SS550 </td> <td> 35 </td></tr><tr> <td> HSB690 </td> <td> 30 </td></tr></tbody></table>
 
 여기서, $`v`$는 4.3.4에서 규정한 전단응력(MPa). 다만, 허용응력을 증가시켜도 좋은 하중조합인 경우에는  KDS 24 12 10(표 4.2-1)에서의 허용응력증가계수로 나눈 값을 취한다.
 
@@ -1202,7 +1582,11 @@ $$
 \left( \frac{D}{100t} \right)^4 \left\{ \left( \frac{f}{325} \right)^2 + \left[ \frac{v}{72 + 54 \left( \frac{D}{d} \right)^2} \right]^2 \right\} \leqq 1 \tag{4.4-16}
 $$
 
-<table><caption>표 4.4-8 복부판 연단의 휨압축응력(수평보강재가 없는 경우)</caption><tbody><tr> <td> 재료 </td> <td> <code>f</code>(MPa) </td></tr><tr> <td> SS235 </td> <td> 80 </td></tr><tr> <td>  SS275, SM275-TMC, SM275, SMA275 </td> <td> 95 </td></tr><tr> <td> SS315 </td> <td> 110 </td></tr><tr> <td>  SM355, SM355-TMC, SMA355 </td> <td> 120 </td></tr><tr> <td>  HSB380 </td> <td> 130 </td></tr><tr> <td> SS410 </td> <td> 135 </td></tr><tr> <td>  SM420, SM420-TMC </td> <td> 145 </td></tr><tr> <td> SS450 </td> <td> 155 </td></tr><tr> <td>  SM460, SMA460, SM460-TMC, HSB460 </td> <td> 155 </td></tr><tr> <td> SS550 </td> <td> 185 </td></tr><tr> <td>  HSB690 </td> <td> 225 </td></tr></tbody></table>
+<table><caption>표 4.4-8 복부판 연단의 휨압축응력(수평보강재가 없는 경우)</caption><tbody><tr> <td> 재료 </td> <td>
+
+$`f`$(MPa)
+
+</td></tr><tr> <td> SS235 </td> <td> 80 </td></tr><tr> <td>  SS275, SM275-TMC, SM275, SMA275 </td> <td> 95 </td></tr><tr> <td> SS315 </td> <td> 110 </td></tr><tr> <td>  SM355, SM355-TMC, SMA355 </td> <td> 120 </td></tr><tr> <td>  HSB380 </td> <td> 130 </td></tr><tr> <td> SS410 </td> <td> 135 </td></tr><tr> <td>  SM420, SM420-TMC </td> <td> 145 </td></tr><tr> <td> SS450 </td> <td> 155 </td></tr><tr> <td>  SM460, SMA460, SM460-TMC, HSB460 </td> <td> 155 </td></tr><tr> <td> SS550 </td> <td> 185 </td></tr><tr> <td>  HSB690 </td> <td> 225 </td></tr></tbody></table>
 
 나. 수평보강재를 압축 플랜지로부터 $`0.2D`$부근에 1단으로 배치할 경우
 
@@ -1224,7 +1608,11 @@ $$
 \left( \frac{D}{100t} \right)^4 \left\{ \left( \frac{f}{1750} \right)^2 + \left[ \frac{v}{113 + 54 \left( \frac{D}{d} \right)^2} \right]^2 \right\} \leqq 1 \tag{4.4-19}
 $$
 
-<table><caption>표 4.4-9 복부판 연단의 휨압축응력(수평보강재가 있는 경우)</caption><tbody><tr> <td> 재료 </td> <td> <code>f</code>(MPa) </td></tr><tr> <td> SS235 </td> <td> 155 </td></tr><tr> <td>  SS275, SM275-TMC, SM275, SMA275 </td> <td> 150 </td></tr><tr> <td> SS315 </td> <td> 140 </td></tr><tr> <td>  SM355, SM355-TMC, SMA355 </td> <td> 135 </td></tr><tr> <td>  HSB380 </td> <td> 130 </td></tr><tr> <td> SS410 </td> <td> 125 </td></tr><tr> <td>  SM420, SM420-TMC </td> <td> 125 </td></tr><tr> <td> SS450 </td> <td> 135 </td></tr><tr> <td>  SM460, SMA460, SM460-TMC, HSB460 </td> <td> 140 </td></tr><tr> <td> SS550 </td> <td> 165 </td></tr><tr> <td>  HSB690 </td> <td> 205 </td></tr></tbody></table>
+<table><caption>표 4.4-9 복부판 연단의 휨압축응력(수평보강재가 있는 경우)</caption><tbody><tr> <td> 재료 </td> <td>
+
+$`f`$(MPa)
+
+</td></tr><tr> <td> SS235 </td> <td> 155 </td></tr><tr> <td>  SS275, SM275-TMC, SM275, SMA275 </td> <td> 150 </td></tr><tr> <td> SS315 </td> <td> 140 </td></tr><tr> <td>  SM355, SM355-TMC, SMA355 </td> <td> 135 </td></tr><tr> <td>  HSB380 </td> <td> 130 </td></tr><tr> <td> SS410 </td> <td> 125 </td></tr><tr> <td>  SM420, SM420-TMC </td> <td> 125 </td></tr><tr> <td> SS450 </td> <td> 135 </td></tr><tr> <td>  SM460, SMA460, SM460-TMC, HSB460 </td> <td> 140 </td></tr><tr> <td> SS550 </td> <td> 165 </td></tr><tr> <td>  HSB690 </td> <td> 205 </td></tr></tbody></table>
 
 여기서,  $`d_c`$ : 중간수직보강재의 간격(mm)으로서, 그 값은 보강재가 용접되어 있는 경우에는 보강재 중심간격, 볼트로 연결되어 있는 경우에는 볼트선 간격으로 결정한다.( 4.4.4(5),(6)에 있어서도  일한 의미를 나타낸다.)
 
@@ -1300,7 +1688,15 @@ $`\hat{r}`$ : 구멍 끝의 곡률반경(mm)
 
 ② 구멍 뚫린 판을 가진 부재의 단면2차반경 및 유효단면적은 구멍의 폭이 최대인 단면에 대해서 계산하는 것으로 한다. 또한 2개 이상의 구멍이 뚫린 판을 사용하고 구멍의 위치가 상호 엇갈리는 경우에도 같은 단면에 구멍이 있는 것으로 고려하여 계산하는 것으로 한다.
 
-<table><caption>표 4.4-10 구멍 뚫린 판</caption><tbody><tr> <td> 강종 </td> <td> 최소 판두께(<code>t</code>)(mm) </td> <td> 안쪽 용접선으로부터 구멍까지의 최대폭(<code>s</code>)(mm) </td></tr><tr> <td> SS235 SS275, SM275-TMC SM275 SMA275 SS315 </td> <td> b/50 </td> <td> 13t </td></tr><tr> <td> SM355 SM355-TMC SM420 SM420-TMC SMA460, HSB380 SS410 SS450 </td> <td> b/40 </td> <td> 11t </td></tr><tr> <td> SM460 SS550 SM460-TMC SMA460, HSB460 </td> <td> b/35 </td> <td> 10t </td></tr></tbody></table>
+<table><caption>표 4.4-10 구멍 뚫린 판</caption><tbody><tr> <td> 강종 </td> <td>
+
+최소 판두께($`t`$)(mm)
+
+</td> <td>
+
+안쪽 용접선으로부터 구멍까지의 최대폭($`s`$)(mm)
+
+</td></tr><tr> <td> SS235 SS275, SM275-TMC SM275 SMA275 SS315 </td> <td> b/50 </td> <td> 13t </td></tr><tr> <td> SM355 SM355-TMC SM420 SM420-TMC SMA460, HSB380 SS410 SS450 </td> <td> b/40 </td> <td> 11t </td></tr><tr> <td> SM460 SS550 SM460-TMC SMA460, HSB460 </td> <td> b/35 </td> <td> 10t </td></tr></tbody></table>
 
 ### 4.5 바닥틀과 바닥판
 
@@ -1336,7 +1732,23 @@ $`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
 
 ② 전단력은 단순보로 가정하여 계산한다.
 
-<table><caption>표 4.5-1 연속세로보의 휨모멘트</caption><tbody><tr> <td> 위  치 </td> <td> 휨모멘트 </td></tr><tr> <td> 단부 세로보 및 그것에 준하는 세로보의 지간 중앙의 휨모멘트 </td> <td> <code>0.8 \mathcal{M}_0 (0.95 \mathcal{M}_0)</code> </td></tr><tr> <td> 중간 세로보의 지간 중앙의 휨모멘트 </td> <td> <code>0.7 \mathcal{M}_0 (0.9 \mathcal{M}_0)</code> </td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td> <code>-0.7 \mathcal{M}_0 (0.8 \mathcal{M}_0)</code> </td></tr><tr> <td colspan="2"> 주) ① <code>\mathcal{M}_c</code>는 세로보를 단순거더로 보고 계산한 지간 중앙의(궤도-구조물간의 상호작용을 제외한) 주하중에 의한 휨모멘트이다.       ② ( ) 안은 피로검산에 사용되는 식을 나타낸다.       ③ 고정하중의 비율이 높은 도상식 등의 경우, 활하중에 대해서는 이 조항을 적용하고 고정하중에 대해서는 이 조항을 적용하지 않는다. </td></tr></tbody></table>
+<table><caption>표 4.5-1 연속세로보의 휨모멘트</caption><tbody><tr> <td> 위  치 </td> <td> 휨모멘트 </td></tr><tr> <td> 단부 세로보 및 그것에 준하는 세로보의 지간 중앙의 휨모멘트 </td> <td>
+
+$`0.8 \mathcal{M}_0 (0.95 \mathcal{M}_0)`$
+
+</td></tr><tr> <td> 중간 세로보의 지간 중앙의 휨모멘트 </td> <td>
+
+$`0.7 \mathcal{M}_0 (0.9 \mathcal{M}_0)`$
+
+</td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td>
+
+$`-0.7 \mathcal{M}_0 (0.8 \mathcal{M}_0)`$
+
+</td></tr><tr> <td colspan="2">
+
+주) ① $`\mathcal{M}_c`$는 세로보를 단순거더로 보고 계산한 지간 중앙의(궤도&#45;구조물간의 상호작용을 제외한) 주하중에 의한 휨모멘트이다&#46;       ② ( ) 안은 피로검산에 사용되는 식을 나타낸다&#46;       ③ 고정하중의 비율이 높은 도상식 등의 경우, 활하중에 대해서는 이 조항을 적용하고 고정하중에 대해서는 이 조항을 적용하지 않는다&#46;
+
+</td></tr></tbody></table>
 
 (3) 가로보
 
@@ -1382,7 +1794,43 @@ $`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
 
 다. 모멘트 및 전단력: 지간모멘트, 지점모멘트 및 세로리브와 가로리브와의 연결부에서의 전단력은 표 4.5-2의 값을 표준으로 한다. 이 경우의 허용응력은 인장 및 전단에 관해서는 4.2.2(1)에서 규정한 허용응력, 또 압축에 관해서는 4.2.2(2)에서 규정한 허용좌굴 응력에서 l /r =0 인 경우의 허용응력을 적용한다.
 
-<table><caption>표 4.5-2 리브의 모멘트 및 전단력 산정</caption><tbody><tr> <td> 강종 위치 </td> <td> SM275, SMA275 </td> <td> SM355, SMA355 </td></tr><tr> <td> 단세로리브 및 이에 준하는 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>1.0 \mathcal{M}_c</code> </td> <td> <code>1.2 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 세로리브의 지간 중앙의 휨모멘트 </td> <td> <code>0.8 \mathcal{M}_c</code> </td> <td> <code>1.0 \mathcal{M}_c</code> </td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td> <code>0.75 \mathcal{M}_c</code> </td> <td> <code>0.9 \mathcal{M}_c</code> </td></tr><tr> <td> 세로리브와 가로리브의 연결부에서의 전단력 </td> <td> <code>1.2 S_c</code> </td> <td> <code>1.2 S_c</code> </td></tr><tr> <td colspan="3"> 주) <code>\mathcal{M}_c</code> : 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트       <code>S_c</code> : 세로리브를 단순거더로 보고 계산한 지점상의 반력 </td></tr></tbody></table>
+<table><caption>표 4.5-2 리브의 모멘트 및 전단력 산정</caption><tbody><tr> <td> 강종 위치 </td> <td> SM275, SMA275 </td> <td> SM355, SMA355 </td></tr><tr> <td> 단세로리브 및 이에 준하는 세로리브의 지간 중앙의 휨모멘트 </td> <td>
+
+$`1.0 \mathcal{M}_c`$
+
+</td> <td>
+
+$`1.2 \mathcal{M}_c`$
+
+</td></tr><tr> <td> 중간 세로리브의 지간 중앙의 휨모멘트 </td> <td>
+
+$`0.8 \mathcal{M}_c`$
+
+</td> <td>
+
+$`1.0 \mathcal{M}_c`$
+
+</td></tr><tr> <td> 중간 지점상의 휨모멘트 </td> <td>
+
+$`0.75 \mathcal{M}_c`$
+
+</td> <td>
+
+$`0.9 \mathcal{M}_c`$
+
+</td></tr><tr> <td> 세로리브와 가로리브의 연결부에서의 전단력 </td> <td>
+
+$`1.2 S_c`$
+
+</td> <td>
+
+$`1.2 S_c`$
+
+</td></tr><tr> <td colspan="3">
+
+주) $`\mathcal{M}_c`$ : 세로리브를 단순거더로 보고 계산한 지간 중앙의 휨모멘트       $`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
+
+</td></tr></tbody></table>
 
 (3) 강바닥판 가로리브의 설계
 
@@ -1420,7 +1868,35 @@ $`S_c`$ : 세로리브를 단순거더로 보고 계산한 지점상의 반력
 
 ① 궤도부분 바닥판의 최소두께는 표 4.5-3으로부터 얻어지는 값과 200 mm 중에서 큰 값으로 해야 한다. 그러나 바닥판에 손상이 생기면 보수작업이 곤란한 경우나 바닥판을 지지하는 거더의 강성이 현저히 차이가 나서 휨모멘트가 부가되는 경우 등 특수한 조건하에 있는 철도교의 바닥판 최소두께는 표 4.5-3에 있는 두께보다 크게 설계하는 것이 바람직하다.
 
-<table><caption>표 4.5-3 바닥판의 최소두께(mm)</caption><tbody><tr> <td rowspan="2"> 판의 구분 </td> <td colspan="2"> 바닥판 지간의 방향 </td></tr><tr> <td> 차량 진행방향에 직각 </td> <td> 차량 진행방향에 평행 </td></tr><tr> <td> 단 순 판 </td> <td> <code>0.040 L + 110</code> </td> <td> <code>0.065 L + 130</code> </td></tr><tr> <td> 연 속 판 </td> <td> <code>0.030 L + 110</code> </td> <td> <code>0.050 L + 130</code> </td></tr><tr> <td> 캔틸레버판 </td> <td> <code>\begin{array}{ll} 0 &lt; L \leqq 250 &amp; 0.280 L + 160 \\ L &gt; 250 &amp; 0.080 L + 210 \end{array}</code> </td> <td> <code>0.240 L + 130</code> </td></tr><tr> <td colspan="3"> 주) <code>\underline{l}</code> : 4.5.4(2)에 규정된 하중에 대한 바닥판의 지간 (mm) </td></tr></tbody></table>
+<table><caption>표 4.5-3 바닥판의 최소두께(mm)</caption><tbody><tr> <td rowspan="2"> 판의 구분 </td> <td colspan="2"> 바닥판 지간의 방향 </td></tr><tr> <td> 차량 진행방향에 직각 </td> <td> 차량 진행방향에 평행 </td></tr><tr> <td> 단 순 판 </td> <td>
+
+$`0.040 L + 110`$
+
+</td> <td>
+
+$`0.065 L + 130`$
+
+</td></tr><tr> <td> 연 속 판 </td> <td>
+
+$`0.030 L + 110`$
+
+</td> <td>
+
+$`0.050 L + 130`$
+
+</td></tr><tr> <td> 캔틸레버판 </td> <td>
+
+$`\begin{array}{ll} 0 < L \leqq 250 & 0.280 L + 160 \\ L > 250 & 0.080 L + 210 \end{array}`$
+
+</td> <td>
+
+$`0.240 L + 130`$
+
+</td></tr><tr> <td colspan="3">
+
+주) $`\underline{l}`$ : 4&#46;5&#46;4(2)에 규정된 하중에 대한 바닥판의 지간 (mm)
+
+</td></tr></tbody></table>
 
 ② 보도부분 바닥판의 최소두께는 140 mm로 한다.
 
@@ -1610,7 +2086,7 @@ $`p_c`$  : 고장력볼트 한 개의 허용력(kN)
 
 <img src="../../assets/55a3edc1187b9d3d83aa4309417023fdb53041f27022c788609116701c899aa0.gif" alt="KCSC image">
 
-그림 4.6-5 연결판 용접 단부와 판이음 용접선 사이의 거리<img src="../../assets/16f80a4b23f722f8ebcb25319b6be1741a9bf869969a696a060c36783de1bf08.gif" alt="KCSC image">
+그림 4.6-5 연결판 용접 단부와 판이음 용접선 사이의 거리
 
 (5) 필릿용접의 치수
 
@@ -1864,7 +2340,11 @@ $`\mathfrak{a}`$ : 볼트의 선간거리(mm)
 
 ① 이음 및 조립 압축부재에 있어서 볼트의 최대 중심간격은 표 4.6-3에 나타낸 값 중 작은 쪽의 값으로 한다.
 
-<table><caption>표 4.6-3 볼트의 최대 중심간격</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격(mm) </td></tr><tr> <td colspan="2"> p </td> <td> g </td></tr><tr> <td> M30 </td> <td> 210 </td> <td rowspan="5"> 12t, 지그재그배치의 경우는  <code>15t - \frac{3}{8} a</code>       다만, 12t 이하 </td> <td rowspan="5"> 24t, 다만, 300mm이하 </td></tr><tr> <td> M27 </td> <td> 190 </td></tr><tr> <td> M24 </td> <td> 170 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
+<table><caption>표 4.6-3 볼트의 최대 중심간격</caption><tbody><tr> <td rowspan="2"> 볼트의 호칭 </td> <td colspan="3"> 최대 중심간격(mm) </td></tr><tr> <td colspan="2"> p </td> <td> g </td></tr><tr> <td> M30 </td> <td> 210 </td> <td rowspan="5">
+
+12t, 지그재그배치의 경우는 $`15t - \frac{3}{8} a`$       다만, 12t 이하
+
+</td> <td rowspan="5"> 24t, 다만, 300mm이하 </td></tr><tr> <td> M27 </td> <td> 190 </td></tr><tr> <td> M24 </td> <td> 170 </td></tr><tr> <td> M22 </td> <td> 150 </td></tr><tr> <td> M20 </td> <td> 130 </td></tr></tbody></table>
 
 여기서, $`t`$ : 외측 판 또는 형강의 두께(mm)
 
@@ -2130,7 +2610,11 @@ $`b/l \leqq 0\cdot 02`$인 경우 $`\lambda_1, \lambda_2 = b`$(전폭유효)
 
 $`b/l > 0\cdot 02`$인 경우 $`\lambda_1, \lambda_2 = \{1\cdot 06 - 3\cdot 2(b/l) + 4\cdot 5(b/l)^2\}b`$
 
-<table><caption>표 4.8-3 등가 지간장과 적용식</caption><tbody><tr> <td> 등가 지간장 </td> <td> 지간 중앙부( I ) l = 0.8 L_1 <code>\text{지간 중앙부(II) } l = 0.6 L_2</code> <code>\text{중 간 지 점} \quad l = 0.2(L_1 + L_2)</code> </td></tr><tr> <td> 유효폭의   변화 상태 </td> <td> <img src="../../assets/767eb71fd796477bd946bef971ce2a4442de9cbbd288aa8882ccaf9b806b19b7.gif" alt="KCSC image"> </td></tr></tbody></table>
+<table><caption>표 4.8-3 등가 지간장과 적용식</caption><tbody><tr> <td> 등가 지간장 </td> <td>
+
+지간 중앙부( I ) l &#61; 0&#46;8 L&#95;1 $`\text{지간 중앙부(II) } l = 0.6 L_2`$ $`\text{중 간 지 점} \quad l = 0.2(L_1 + L_2)`$
+
+</td></tr><tr> <td> 유효폭의   변화 상태 </td> <td> <img src="../../assets/767eb71fd796477bd946bef971ce2a4442de9cbbd288aa8882ccaf9b806b19b7.gif" alt="KCSC image"> </td></tr></tbody></table>
 
 (다) 중간지점과 지감 중앙부의 사이
 
@@ -2358,7 +2842,23 @@ $`y_{\varepsilon}`$ :V-V에서 강거더의 하연까지의 거리(mm)
 
 (2) 바닥판 콘크리트의 기준허용응력은 표 4.9-1에 표시된 값으로 한다.
 
-<table><caption>표 4.9-1 바닥판 콘크리트의 허용응력</caption><tbody><tr> <td rowspan="2">   </td> <td rowspan="2"> 종별 </td> <td colspan="3"> 허용응력(MPa) </td></tr><tr> <td> <code>f_{ck} &lt; 30</code> </td> <td> <code>30 \leqq f_{ck} &lt; 40</code> </td> <td> <code>40 \leqq f_{ck} \leqq 50</code> </td></tr><tr> <td rowspan="2"> 휨압축응력 </td> <td> 바닥판 </td> <td colspan="3" rowspan="2"> <code>0.40 f_{ci}</code> </td></tr><tr> <td> 합성거더 플랜지 </td></tr><tr> <td rowspan="2"> 전단응력 </td> <td> 사인장철근을 두지 않는 경우 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.1 </td></tr><tr> <td> 사인장철근을 두는 경우 </td> <td> 2.0 </td> <td> 2.2 </td> <td> 2.4 </td></tr></tbody></table>
+<table><caption>표 4.9-1 바닥판 콘크리트의 허용응력</caption><tbody><tr> <td rowspan="2">   </td> <td rowspan="2"> 종별 </td> <td colspan="3"> 허용응력(MPa) </td></tr><tr> <td>
+
+$`f_{ck} < 30`$
+
+</td> <td>
+
+$`30 \leqq f_{ck} < 40`$
+
+</td> <td>
+
+$`40 \leqq f_{ck} \leqq 50`$
+
+</td></tr><tr> <td rowspan="2"> 휨압축응력 </td> <td> 바닥판 </td> <td colspan="3" rowspan="2">
+
+$`0.40 f_{ci}`$
+
+</td></tr><tr> <td> 합성거더 플랜지 </td></tr><tr> <td rowspan="2"> 전단응력 </td> <td> 사인장철근을 두지 않는 경우 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.1 </td></tr><tr> <td> 사인장철근을 두는 경우 </td> <td> 2.0 </td> <td> 2.2 </td> <td> 2.4 </td></tr></tbody></table>
 
 (3) 바닥판에 사용되는 철근의 허용인장응력은 표 4.9-2에 표시된 값을 적용한다. 다만, 주거더 단면 일부로서의 작용과 바닥판으로서의 작용을 동시에 고려할 경우에는 허용응력의 20%를 증가시킬 수 있다.
 
@@ -2564,7 +3064,15 @@ $`t`$ : 온도차, $`t`$앞의 부호는 바닥판이 강거더보다 낮은 경
 
 ② 사교 바닥판의 둔각부 지점의 상측에는 보강철근을 그림 4.9-8에 표시된 범위로 배치하는 것을 표준으로 해야 한다. 이때 가외철근량은 바닥판 지간 중앙의 정(正)휨모멘트에 표 4.9-4에 표시된 계수를 곱한 값의 부(負)모멘트가 생기는 것으로 하여 구한다.
 
-<table><caption>표 4.9-4 휨모멘트의 계수</caption><tbody><tr> <td> 사각 </td> <td> 휨모멘트의 계수 </td></tr><tr> <td> <code>\theta</code> ≤ 15° </td> <td> 0.6 </td></tr><tr> <td> 15° &lt; <code>\theta</code> ≤ 30° </td> <td> 0.8 </td></tr></tbody></table>
+<table><caption>표 4.9-4 휨모멘트의 계수</caption><tbody><tr> <td> 사각 </td> <td> 휨모멘트의 계수 </td></tr><tr> <td>
+
+$`\theta`$ ≤ 15°
+
+</td> <td> 0.6 </td></tr><tr> <td>
+
+15° &lt; $`\theta`$ ≤ 30°
+
+</td> <td> 0.8 </td></tr></tbody></table>
 
 <img src="../../assets/21cfa17e3ce4bb1d9b82be8b4458dac310459d37d4e2ae8eeed10678158324e0.gif" alt="KCSC image">
 
@@ -2712,7 +3220,11 @@ $$
 
 또한 그림 4.10-3(b)에 표시된 K트러스의 수직재 $`\overline{aa}`$와 같이 $`\overline{ab}`$, $`\overline{ba}`$에 부호가 반대인 축력이 작용하고 트러스면 외에 부팀부재가 없는 경우, 부재$`\overline{aa}`$의 트러스면 외에 대한 유효좌굴길이($`l`$)는 식 (4.10-1)에 의해 구할 수 있다.
 
-<table><tbody><tr> <td> <code>l = \left(0.75 - 0.25 \frac{P_2}{P_1}\right) L \quad (P_1 \geqq P_2) \\ l = 0.5 L \quad (P_1 &lt; P_2)</code> </td> <td> } </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`\begin{gathered}l = \left(0.75 - 0.25 \frac{P_2}{P_1}\right) L \quad (P_1 \geqq P_2) \\ l = 0.5 L \quad (P_1 < P_2)\end{gathered}`$
+
+</td> <td> } </td></tr></tbody></table>
 
 (4.10-2)
 
@@ -2820,7 +3332,19 @@ $`\alpha`$: 표 4.11-1에 표시한 아치의 면내좌굴계수
 
 $`\gamma'`$ : 표 4.11-1에 표시한 보정계수
 
-<table><caption>표 4.11-1 면내좌굴계수(<code>Q</code>) 및 보정계수()</caption><tbody><tr> <td colspan="4" rowspan="2">                   <code>f_j</code>   구조형식 </td> <td colspan="5"> <code>,</code> </td> <td rowspan="2">  </td></tr><tr> <td> 0.00 </td> <td> 0.10 </td> <td> 0.15 </td> <td> 0.20 </td> <td> 0.30 </td></tr><tr> <td rowspan="2"> 무보강 아치 </td> <td colspan="3"> 2힌지 아치 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="2"> 9 </td></tr><tr> <td colspan="3"> 고정 아치 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td rowspan="7"> 보강거더에 축방향력이 생기지 않는 2힌지 보강아치 </td> <td colspan="3"> 측경간이 없는 경우 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="7"> 12 </td></tr><tr> <td rowspan="6"> 측경간이  있는 경우 </td> <td rowspan="6">  </td> <td> 0.00 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td> 0.25 </td> <td> 63.0 </td> <td> 58.5 </td> <td> 52.5 </td> <td> 47.0 </td> <td> 34.5 </td></tr><tr> <td> 0.50 </td> <td> 55.5 </td> <td> 51.5 </td> <td> 46.5 </td> <td> 41.5 </td> <td> 30.5 </td></tr><tr> <td> 0.75 </td> <td> 51.5 </td> <td> 48.0 </td> <td> 43.0 </td> <td> 38.5 </td> <td> 28.5 </td></tr><tr> <td> 1.00 </td> <td> 49.0 </td> <td> 45.5 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 27.0 </td></tr><tr> <td> 2.00 </td> <td> 45.0 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 32.0 </td> <td> 22.5 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;11&#45;1 면내좌굴계수($`Q`$) 및 보정계수()
+
+</caption><tbody><tr> <td colspan="4" rowspan="2">
+
+                  $`f_j`$   구조형식
+
+</td> <td colspan="5">
+
+$`,`$
+
+</td> <td rowspan="2">  </td></tr><tr> <td> 0.00 </td> <td> 0.10 </td> <td> 0.15 </td> <td> 0.20 </td> <td> 0.30 </td></tr><tr> <td rowspan="2"> 무보강 아치 </td> <td colspan="3"> 2힌지 아치 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="2"> 9 </td></tr><tr> <td colspan="3"> 고정 아치 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td rowspan="7"> 보강거더에 축방향력이 생기지 않는 2힌지 보강아치 </td> <td colspan="3"> 측경간이 없는 경우 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="7"> 12 </td></tr><tr> <td rowspan="6"> 측경간이  있는 경우 </td> <td rowspan="6">  </td> <td> 0.00 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td> 0.25 </td> <td> 63.0 </td> <td> 58.5 </td> <td> 52.5 </td> <td> 47.0 </td> <td> 34.5 </td></tr><tr> <td> 0.50 </td> <td> 55.5 </td> <td> 51.5 </td> <td> 46.5 </td> <td> 41.5 </td> <td> 30.5 </td></tr><tr> <td> 0.75 </td> <td> 51.5 </td> <td> 48.0 </td> <td> 43.0 </td> <td> 38.5 </td> <td> 28.5 </td></tr><tr> <td> 1.00 </td> <td> 49.0 </td> <td> 45.5 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 27.0 </td></tr><tr> <td> 2.00 </td> <td> 45.0 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 32.0 </td> <td> 22.5 </td></tr></tbody></table>
 
 여기서, ⒜$`\lambda=\frac{a}{L}(1+I_A/I_G)`$                       (4.11-2)
 
@@ -2902,7 +3426,11 @@ $`f_{cc}`$ : 편측 아치부재의 $`L`$/4점의 허용축방향 압축응력(M
 
 ③ ②의 검토에 있어서 유효좌굴길이($`|`$ ) 및 단면2차반지름($`y`$ )은 각각 식 (4.11-7)을 따른다.
 
-<table><tbody><tr> <td> <code>l = \phi \beta L \\ r = \sqrt{\{I_z + A_g (b / 2)^2\} / A_g}</code> </td> <td> } </td> <td> (4.11-7) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`\begin{gathered}l = \phi \beta L \\ r = \sqrt{\{I_z + A_g (b / 2)^2\} / A_g}\end{gathered}`$
+
+</td> <td> } </td> <td> (4.11-7) </td></tr></tbody></table>
 
 여기서, $`I_x`$ : 편측 아치부재의 연직축 주위에 대한 단면2차모멘트의 평균치(mm4)
 
@@ -2918,7 +3446,23 @@ $`\hat{c}`$ : 식  (4.11-8)에 규정하는 값
 
 $`\bar{k}`$ : 그림 4.11-1의 재하상태에 있어서 행어 또는 지주가 분담하는 하중을$`(p+w)k`$로 보고 구해지는 $`k`$의 값. 다만, 상로 보강 아치에서 아치와 보강 거더를 아치 크라운부위에서 강결하지 않았을 때는 $`k=1`$로 한다.
 
-<table><caption>표 4.11-2 면외좌굴에 대한<img src="../../assets/c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td rowspan="2">         아치높이의 비                  <code>f /</code>            단면 </td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td> <code>I_z</code>= 일정 </td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td> <code>\boldsymbol{I_z(x)=I_{z,c}/\cos\theta(x)}</code> </td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;11&#45;2 면외좌굴에 대한$`\boldsymbol{\beta}`$의 값
+
+</caption><tbody><tr> <td rowspan="2">
+
+        아치높이의 비                  $`f /`$            단면
+
+</td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td>
+
+$`I_z`$&#61; 일정
+
+</td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td>
+
+$`\boldsymbol{I_z(x)=I_{z,c}/\cos\theta(x)}`$
+
+</td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
 
 #### 4.11.4 부재의 설계
 
@@ -3048,11 +3592,19 @@ $`W_1, W_2`$ : 거더 및 기둥의 단면계수(mm3)
 
 (가) 휨모멘트와 축력에 의한 수직응력
 
-<table><tbody><tr> <td> <code>f_{c1} = \frac{M_1}{W_1} - \frac{N_1}{A_1}, f_{t1} = -\frac{M_1}{W_1} - \frac{N_1}{A_1} \\ f_{c2} = \frac{M_2}{W_2} - \frac{N_2}{A_2}, f_{t2} = -\frac{M_2}{W_2} - \frac{N_2}{A_2}</code> </td> <td> } </td> <td>      (4.12-1) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`\begin{gathered}f_{c1} = \frac{M_1}{W_1} - \frac{N_1}{A_1}, f_{t1} = -\frac{M_1}{W_1} - \frac{N_1}{A_1} \\ f_{c2} = \frac{M_2}{W_2} - \frac{N_2}{A_2}, f_{t2} = -\frac{M_2}{W_2} - \frac{N_2}{A_2}\end{gathered}`$
+
+</td> <td> } </td> <td>      (4.12-1) </td></tr></tbody></table>
 
 (나) 전단지연에 의한 수직응력
 
-<table><tbody><tr> <td> <code>f_{sl} = \frac{b}{d} \cdot \frac{F}{A_w} \cdot S_r</code> <code>S = \frac{A_w}{A_f}</code> <code>\mathcal{S}_I = 7.805 \times \frac{\mathcal{S}}{(\mathcal{S}+3)^2} \sqrt{\frac{10\mathcal{S}+30}{10\mathcal{S}+3}}</code> </td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`f_{sl} = \frac{b}{d} \cdot \frac{F}{A_w} \cdot S_r`$ $`S = \frac{A_w}{A_f}`$ $`\mathcal{S}_I = 7.805 \times \frac{\mathcal{S}}{(\mathcal{S}+3)^2} \sqrt{\frac{10\mathcal{S}+30}{10\mathcal{S}+3}}`$
+
+</td> <td> } </td> <td>            (4.12-2) </td></tr></tbody></table>
 
 (다) 플랜지의 최대수직응력
 
@@ -3084,7 +3636,11 @@ $`\dot{a}`$ : 거더 및 기둥의 플랜지 중심간격(mm)
 
 $`\mathcal{F}`$ : 플랜지의 집중력. 그림 4.12-2로 거더의 전단지연응력은 기둥의 것을, 기둥의 전단지연응력은 거더의 것을 사용해야 한다.
 
-<table><tbody><tr> <td> <code>F_{o1} = \frac{M_1}{d_1} - \frac{N_1}{2} , F_{i1} = \frac{M_1}{d_1} + \frac{N_1}{2} \\ F_{o2} = \frac{M_2}{d_2} - \frac{N_2}{2} , F_{i2} = \frac{M_2}{d_2} + \frac{N_2}{2}</code> </td> <td> } </td> <td>          (4.12-4) </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`\begin{gathered}F_{o1} = \frac{M_1}{d_1} - \frac{N_1}{2} , F_{i1} = \frac{M_1}{d_1} + \frac{N_1}{2} \\ F_{o2} = \frac{M_2}{d_2} - \frac{N_2}{2} , F_{i2} = \frac{M_2}{d_2} + \frac{N_2}{2}\end{gathered}`$
+
+</td> <td> } </td> <td>          (4.12-4) </td></tr></tbody></table>
 
 <img src="../../assets/f3964a9289143c6bccb56b509dbc7d4ecd42e08e16d133a64528911645d41432.gif" alt="KCSC image">
 
@@ -3212,9 +3768,33 @@ $$
 
 여기서,   $`\alpha`$ ：계수 표 4.12-2
 
-<table><caption>표 4.12-1 휨에 대한 계수<code>(\beta)</code></caption><tbody><tr> <td> <code>b/a</code> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <code>g</code> </td> <td> 0.0728 </td> <td> 0.0764 </td> <td> 0.0793 </td> <td> 0.0817 </td> <td> 0.0834 </td> <td> 0.0847 </td> <td> 0.0823 </td></tr></tbody></table>
+<table><caption>
 
-<table><caption>표 4.12-2 전단력에 대한 계수<code>(\alpha)</code></caption><tbody><tr> <td> <code>b/a</code> </td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td> <code>\alpha</code> </td> <td> 0.750 </td> <td> 0.717 </td> <td> 0.685 </td> <td> 0.656 </td> <td> 0.628 </td> <td> 0.570 </td> <td> 0.527 </td></tr></tbody></table>
+표 4&#46;12&#45;1 휨에 대한 계수$`(\beta)`$
+
+</caption><tbody><tr> <td>
+
+$`b/a`$
+
+</td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td>
+
+$`g`$
+
+</td> <td> 0.0728 </td> <td> 0.0764 </td> <td> 0.0793 </td> <td> 0.0817 </td> <td> 0.0834 </td> <td> 0.0847 </td> <td> 0.0823 </td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;12&#45;2 전단력에 대한 계수$`(\alpha)`$
+
+</caption><tbody><tr> <td>
+
+$`b/a`$
+
+</td> <td> 0.6 </td> <td> 0.7 </td> <td> 0.8 </td> <td> 0.9 </td> <td> 1.0 </td> <td> 1.25 </td> <td> 1.5이상 </td></tr><tr> <td>
+
+$`\alpha`$
+
+</td> <td> 0.750 </td> <td> 0.717 </td> <td> 0.685 </td> <td> 0.656 </td> <td> 0.628 </td> <td> 0.570 </td> <td> 0.527 </td></tr></tbody></table>
 
 라. 상하 베이스 플레이트 사이에는 리브를 설치하며, 리브의 판두께는 앵커볼트로 부터의 압축력, 전단력, 그리고 편심에 의한 휨모멘트를 검토하여 결정한다.
 

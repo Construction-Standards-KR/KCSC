@@ -328,7 +328,51 @@ $`S_2`$ : 성토사면 길이 $`B_1`$ : 중심점에서 상단 비탈
 
 $`c`$ : 경지폭            머리까지의 거리
 
-<table><caption>&lt;표 4.1-2&gt; 원경사별 계단밭 단면 제원</caption><tbody><tr> <td> <code>\ominus^\circ</code> </td> <td> <code>x</code> </td> <td> <code>C_s = (B_g)</code> </td> <td> <code>B_j</code> </td> <td> <code>B - B_j</code> </td> <td> <code>\hbar_1</code> </td> <td> <code>\hbar_2</code> </td> <td> <code>S_1</code> </td> <td> <code>S_2</code> </td> <td> <code>H</code> </td></tr><tr> <td> 15.0 17.5 20.0 22.5 25.0 27.5 30.5 </td> <td> 0.515b 0.520b 0.526b 0.532b 0.538b 0.548b 0.559b </td> <td> 0.0347b2 0.0458b2 0.0586b2 0.0663b2 0.0907b2 0.1132b2 0.1416b2 </td> <td> 0.569b 0.590b 0.614b 0.642b 0.671b 0.711b 0.751b </td> <td> 0.604b 0.640b 0.681b 0.729b 0.790b 0.860b 0.952b </td> <td> 0.107b 0.141b 0.207b 0.219b 0.266b 0.325b 0.384b </td> <td> 0.119b 0.159b 0.207b 0.261b 0.328b 0.408b 0.511b </td> <td> 0.120b 0.158b 0.199b 0.145b 0.297b 0.363b 0.439b </td> <td> 0.168b 0.225b 0.293b 0.369b 0.464b 0.577b 0.723b </td> <td> 0.314b 0.388b 0.491b 0.568b 0.681b 0.823b 0.984b </td></tr><tr> <td colspan="10"> 주) <code>\alpha = 5^\circ, \beta = 63^\circ 26' (\tan\beta = 2), e = 45^\circ</code> </td></tr></tbody></table>
+<table><caption>&lt;표 4.1-2&gt; 원경사별 계단밭 단면 제원</caption><tbody><tr> <td>
+
+$`\ominus^\circ`$
+
+</td> <td>
+
+$`x`$
+
+</td> <td>
+
+$`C_s = (B_g)`$
+
+</td> <td>
+
+$`B_j`$
+
+</td> <td>
+
+$`B - B_j`$
+
+</td> <td>
+
+$`\hbar_1`$
+
+</td> <td>
+
+$`\hbar_2`$
+
+</td> <td>
+
+$`S_1`$
+
+</td> <td>
+
+$`S_2`$
+
+</td> <td>
+
+$`H`$
+
+</td></tr><tr> <td> 15.0 17.5 20.0 22.5 25.0 27.5 30.5 </td> <td> 0.515b 0.520b 0.526b 0.532b 0.538b 0.548b 0.559b </td> <td> 0.0347b2 0.0458b2 0.0586b2 0.0663b2 0.0907b2 0.1132b2 0.1416b2 </td> <td> 0.569b 0.590b 0.614b 0.642b 0.671b 0.711b 0.751b </td> <td> 0.604b 0.640b 0.681b 0.729b 0.790b 0.860b 0.952b </td> <td> 0.107b 0.141b 0.207b 0.219b 0.266b 0.325b 0.384b </td> <td> 0.119b 0.159b 0.207b 0.261b 0.328b 0.408b 0.511b </td> <td> 0.120b 0.158b 0.199b 0.145b 0.297b 0.363b 0.439b </td> <td> 0.168b 0.225b 0.293b 0.369b 0.464b 0.577b 0.723b </td> <td> 0.314b 0.388b 0.491b 0.568b 0.681b 0.823b 0.984b </td></tr><tr> <td colspan="10">
+
+주) $`\alpha = 5^\circ, \beta = 63^\circ 26' (\tan\beta = 2), e = 45^\circ`$
+
+</td></tr></tbody></table>
 
 (1) 전면 경사도$`(a)`$
 
@@ -342,7 +386,15 @@ $`c`$ : 경지폭            머리까지의 거리
 
 성토, 절토의 사면기울기는 토질에 따라 사면의 안정을 유지할 수 있도록 결정한다. 토질 시험에 의한 상세한 값을 기본으로 원호활동면법으로 이론적인 산출을 하는 방법도 있으나, 개간공사의 실태에서 볼 때, 경험적 값을 사용해도 지장이 없다. 토양에 의한 일반적인 기준은 &lt;표 4.1-3&gt;과 같다.
 
-<table><caption>&lt;표 4.1-3&gt; 사면의 경사기준</caption><tbody><tr> <td> 토  양 </td> <td> 절토기울기<code>(\beta)</code> </td> <td> 성토기울기<code>(\varepsilon)</code> </td></tr><tr> <td> 화강암질 고생층질 안산암질 </td> <td> 1 : 1.0 1 : 0.5~1.0 1 : 0.3~0.5 </td> <td> 1 : 1.0~1.5 1 : 0.8~1.0 1 : 0.8~1.0 </td></tr><tr> <td colspan="3"> 주) 성토 높이는 1.5m 이내로 하고, 부득이한 경우라도 2.0m를 한도로 한다. </td></tr></tbody></table>
+<table><caption>&lt;표 4.1-3&gt; 사면의 경사기준</caption><tbody><tr> <td> 토  양 </td> <td>
+
+절토기울기$`(\beta)`$
+
+</td> <td>
+
+성토기울기$`(\varepsilon)`$
+
+</td></tr><tr> <td> 화강암질 고생층질 안산암질 </td> <td> 1 : 1.0 1 : 0.5~1.0 1 : 0.3~0.5 </td> <td> 1 : 1.0~1.5 1 : 0.8~1.0 1 : 0.8~1.0 </td></tr><tr> <td colspan="3"> 주) 성토 높이는 1.5m 이내로 하고, 부득이한 경우라도 2.0m를 한도로 한다. </td></tr></tbody></table>
 
 (4) 계단밭의 길이와 종단기울기
 

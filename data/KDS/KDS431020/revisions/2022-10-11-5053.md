@@ -122,7 +122,11 @@ captured_blocks_sha256: "2d5cb49e74b33149ccd78ece70dc4aa081a02636d1c04975dd42eaa
 
 (1) 케이블 재료의 탄성계수는 시험결과에 따라 구하는 것을 원칙으로 한다. 시험을 하지 않은 경우, 케이블 재료의 프리스트레싱 후의 탄성계수는 표 3.2-2의 값을 사용할 수 있다.
 
-<table><caption>표 3.2-2 프리스트레싱 후의 탄성계수 </caption><tbody><tr> <td> 케이블 재료 </td> <td> 탄성계수(<code>\text{N/mm}^2</code>) </td></tr><tr> <td> 구조용 스트랜드 로프 </td> <td> 140,000 </td></tr><tr> <td> 구조용 스파이럴 로프 구조용 록 코일 로프 </td> <td> 160,000 </td></tr><tr> <td> 평행연 스트랜드 피복 평행연 스트랜드 </td> <td> 200,000 </td></tr><tr> <td> PC 강연선 (7 가닥 꼬임,19 가닥 꼬임) </td> <td> 190,000 </td></tr></tbody></table>
+<table><caption>표 3.2-2 프리스트레싱 후의 탄성계수 </caption><tbody><tr> <td> 케이블 재료 </td> <td>
+
+탄성계수($`\text{N/mm}^2`$)
+
+</td></tr><tr> <td> 구조용 스트랜드 로프 </td> <td> 140,000 </td></tr><tr> <td> 구조용 스파이럴 로프 구조용 록 코일 로프 </td> <td> 160,000 </td></tr><tr> <td> 평행연 스트랜드 피복 평행연 스트랜드 </td> <td> 200,000 </td></tr><tr> <td> PC 강연선 (7 가닥 꼬임,19 가닥 꼬임) </td> <td> 190,000 </td></tr></tbody></table>
 
 #### 1.6.4 크리프
 

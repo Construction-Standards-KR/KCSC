@@ -218,7 +218,11 @@ $$
 
 (1)KCS 44 50 15(2.2.1) 에 따른다. 실리카흄의 경우 KS F 2567에 적합한 것으로 사용하여야 하며, 라텍스는 표 2.1-1의 기준을 따른다.
 
-<table><caption>표 2.1-1  콘크리트 혼입용 라텍스의 품질기준 </caption><tbody><tr> <td> 구  분 </td> <td> 시험방법 </td> <td> 기  준 </td></tr><tr> <td> 고형분 함유량(%) </td> <td> KS M 6516 </td> <td> 46∼53 </td></tr><tr> <td> pH </td> <td> KS M 6516 </td> <td> 8.5∼12.0 </td></tr><tr> <td> 응고량(%) </td> <td> KS M 6516 </td> <td> 0.1 이하 </td></tr><tr> <td> 표면장력(dyn/cm) </td> <td> KS M 6516 </td> <td> 50 이하(최초 승인값의 ±5) </td></tr><tr> <td> 200번체 잔류량(g/ℓ) </td> <td> KS M 6516 </td> <td> 0.5 이하 </td></tr><tr> <td> 평균 입자크기(<code>\mathring{A}</code>) </td> <td> KS A ISO 13320-1 </td> <td> 1,400∼2,500(최초 승인값의 ±300) </td></tr><tr> <td> 동결 융해 안정성 </td> <td> KS M 6403 </td> <td> 응고량:0.1% 이하 </td></tr><tr> <td> 부타디엔 함유량(%) </td> <td> FHWA-RD-78-35 </td> <td> 30∼40 </td></tr></tbody></table>
+<table><caption>표 2.1-1  콘크리트 혼입용 라텍스의 품질기준 </caption><tbody><tr> <td> 구  분 </td> <td> 시험방법 </td> <td> 기  준 </td></tr><tr> <td> 고형분 함유량(%) </td> <td> KS M 6516 </td> <td> 46∼53 </td></tr><tr> <td> pH </td> <td> KS M 6516 </td> <td> 8.5∼12.0 </td></tr><tr> <td> 응고량(%) </td> <td> KS M 6516 </td> <td> 0.1 이하 </td></tr><tr> <td> 표면장력(dyn/cm) </td> <td> KS M 6516 </td> <td> 50 이하(최초 승인값의 ±5) </td></tr><tr> <td> 200번체 잔류량(g/ℓ) </td> <td> KS M 6516 </td> <td> 0.5 이하 </td></tr><tr> <td>
+
+평균 입자크기($`\mathring{A}`$)
+
+</td> <td> KS A ISO 13320-1 </td> <td> 1,400∼2,500(최초 승인값의 ±300) </td></tr><tr> <td> 동결 융해 안정성 </td> <td> KS M 6403 </td> <td> 응고량:0.1% 이하 </td></tr><tr> <td> 부타디엔 함유량(%) </td> <td> FHWA-RD-78-35 </td> <td> 30∼40 </td></tr></tbody></table>
 
 ### 2.2 골재의 입도
 

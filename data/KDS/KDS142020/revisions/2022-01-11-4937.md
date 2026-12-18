@@ -302,7 +302,31 @@ $$
 
 ③ 포물선-직선 형상의 응력-변형률 관계에 의하여 콘크리트에 작용하는 압축응력의 평균값은 $`\alpha(0.85f_{ck})`$로, 압축연단으로부터 합력의 작용위치는 중립축 깊이 $`c`$와 $`\beta`$의 곱으로 나타내며, 응력분포의 각 변수 및 계수는 표 4.1-1의 값을 적용한다.
 
-<table><caption>표 4.1-1 응력분포의 변수 및 계수 값</caption><tbody><tr> <td> <code>f_{\dot{\alpha}}</code>(MPa) </td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td> <code>n</code> </td> <td> 2.0 </td> <td> 1.92 </td> <td> 1.50 </td> <td> 1.29 </td> <td> 1.22 </td> <td> 1.20 </td></tr><tr> <td> <code>\varepsilon_{\infty}</code> </td> <td> 0.002 </td> <td> 0.0021 </td> <td> 0.0022 </td> <td> 0.0023 </td> <td> 0.0024 </td> <td> 0.0025 </td></tr><tr> <td> <code>\varepsilon_{\alpha\alpha}</code> </td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td> <code>a</code> </td> <td> 0.80 </td> <td> 0.78 </td> <td> 0.72 </td> <td> 0.67 </td> <td> 0.63 </td> <td> 0.59 </td></tr><tr> <td> <code>\beta</code> </td> <td> 0.40 </td> <td> 0.40 </td> <td> 0.38 </td> <td> 0.37 </td> <td> 0.36 </td> <td> 0.35 </td></tr></tbody></table>
+<table><caption>표 4.1-1 응력분포의 변수 및 계수 값</caption><tbody><tr> <td>
+
+$`f_{\dot{\alpha}}`$(MPa)
+
+</td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td>
+
+$`n`$
+
+</td> <td> 2.0 </td> <td> 1.92 </td> <td> 1.50 </td> <td> 1.29 </td> <td> 1.22 </td> <td> 1.20 </td></tr><tr> <td>
+
+$`\varepsilon_{\infty}`$
+
+</td> <td> 0.002 </td> <td> 0.0021 </td> <td> 0.0022 </td> <td> 0.0023 </td> <td> 0.0024 </td> <td> 0.0025 </td></tr><tr> <td>
+
+$`\varepsilon_{\alpha\alpha}`$
+
+</td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td>
+
+$`a`$
+
+</td> <td> 0.80 </td> <td> 0.78 </td> <td> 0.72 </td> <td> 0.67 </td> <td> 0.63 </td> <td> 0.59 </td></tr><tr> <td>
+
+$`\beta`$
+
+</td> <td> 0.40 </td> <td> 0.40 </td> <td> 0.38 </td> <td> 0.37 </td> <td> 0.36 </td> <td> 0.35 </td></tr></tbody></table>
 
 (8)상기 (6)의 규정은 상기 (7)에 규정된 포물선-직선 형상의 응력-변형률 관계 대신 다음에 정의되는 등가 직사각형 압축응력블록으로 나타낼 수 있다.
 
@@ -312,7 +336,23 @@ $$
 
 ③ 계수 $`\eta`$와 $`\beta_1`$은 표 4.1-2의 값을 적용한다.
 
-<table><caption>표 4.1-2 등가직사각형 응력분포 변수 값</caption><tbody><tr> <td> <code>f_{\dot{\alpha}}</code>(MPa) </td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td> <code>\varepsilon_{\alpha\alpha}</code> </td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td> <code>\eta</code> </td> <td> 1.00 </td> <td> 0.97 </td> <td> 0.95 </td> <td> 0.91 </td> <td> 0.87 </td> <td> 0.84 </td></tr><tr> <td> <code>\beta_1</code> </td> <td> 0.80 </td> <td> 0.80 </td> <td> 0.76 </td> <td> 0.74 </td> <td> 0.72 </td> <td> 0.70 </td></tr></tbody></table>
+<table><caption>표 4.1-2 등가직사각형 응력분포 변수 값</caption><tbody><tr> <td>
+
+$`f_{\dot{\alpha}}`$(MPa)
+
+</td> <td> ≤40 </td> <td> 50 </td> <td> 60 </td> <td> 70 </td> <td> 80 </td> <td> 90 </td></tr><tr> <td>
+
+$`\varepsilon_{\alpha\alpha}`$
+
+</td> <td> 0.0033 </td> <td> 0.0032 </td> <td> 0.0031 </td> <td> 0.003 </td> <td> 0.0029 </td> <td> 0.0028 </td></tr><tr> <td>
+
+$`\eta`$
+
+</td> <td> 1.00 </td> <td> 0.97 </td> <td> 0.95 </td> <td> 0.91 </td> <td> 0.87 </td> <td> 0.84 </td></tr><tr> <td>
+
+$`\beta_1`$
+
+</td> <td> 0.80 </td> <td> 0.80 </td> <td> 0.76 </td> <td> 0.74 </td> <td> 0.72 </td> <td> 0.70 </td></tr></tbody></table>
 
 (9) 횡방향 철근으로 구속된 휨부재와 압축부재는 다음과 같이 횡구속 효과를 고려한 응력-변형률 관계를 사용하여 단면의 강도와 변형 성능을 검증할 수 있다.
 

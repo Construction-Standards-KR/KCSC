@@ -622,7 +622,43 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 여기서,
 
-<table><tbody><tr> <td> <code>D</code> </td> <td> = 고정하중 </td></tr><tr> <td> <code>L</code> </td> <td> = 활하중 </td></tr><tr> <td> <code>L_r</code> </td> <td> = 지붕활하중 </td></tr><tr> <td> <code>S</code> </td> <td> = 적설하중 </td></tr><tr> <td> <code>W</code> </td> <td> = 풍하중 </td></tr><tr> <td> <code>E</code> </td> <td> = 지진하중 </td></tr><tr> <td> <code>T</code> </td> <td> = 온도하중 </td></tr><tr> <td> <code>F</code> </td> <td> = 유체압 </td></tr><tr> <td> <code>R</code> </td> <td> = 강우하중 </td></tr></tbody></table>
+<table><tbody><tr> <td>
+
+$`D`$
+
+</td> <td> = 고정하중 </td></tr><tr> <td>
+
+$`L`$
+
+</td> <td> = 활하중 </td></tr><tr> <td>
+
+$`L_r`$
+
+</td> <td> = 지붕활하중 </td></tr><tr> <td>
+
+$`S`$
+
+</td> <td> = 적설하중 </td></tr><tr> <td>
+
+$`W`$
+
+</td> <td> = 풍하중 </td></tr><tr> <td>
+
+$`E`$
+
+</td> <td> = 지진하중 </td></tr><tr> <td>
+
+$`T`$
+
+</td> <td> = 온도하중 </td></tr><tr> <td>
+
+$`F`$
+
+</td> <td> = 유체압 </td></tr><tr> <td>
+
+$`R`$
+
+</td> <td> = 강우하중 </td></tr></tbody></table>
 
 (4) 주차장과 공공집회 장소를 제외하고 기본등분포활하중이 5 $`kN/m^2`$ 이하인 용도에 대해서는 (3)항의 하중조합 ③, ④ 및 ⑤에서 활하중에 대한 하중계수를 0.5로 조정할 수 있다.
 
@@ -862,17 +898,97 @@ captured_blocks_sha256: "8c1843e3d45c5731c01394e6572295959d10e6f63dd2c2400b0b982
 
 (1) 3.2.1의 냉간성형 구조용 스테인리스강의 강판 및 강대, ㄱ형강, ㄷ형강, 립ㄷ형강, 모자형강, 봉강, 강관과 볼트의 항복강도 및 인장강도는 KS에 규정된 값을 기초로 하며 표 3.5-1~표 3.5-6에 나타낸 값으로 한다.
 
-<table><caption>표 3.5-1 냉간성형 스테인리스강 강판 및 강대의 재료강도(KS D 3698), (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <code>F_x</code> </td> <td> 최소인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS439 </td> <td> 175 </td> <td> 360 </td></tr><tr> <td> STS430J1L </td> <td> 205 </td> <td> 390 </td></tr><tr> <td> STS445NF </td> <td> 245 </td> <td> 410 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329LD </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329FLD </td> <td> 450 </td> <td> 620 </td></tr></tbody></table>
+<table><caption>표 3.5-1 냉간성형 스테인리스강 강판 및 강대의 재료강도(KS D 3698), (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
 
-<table><caption>표 3.5-2 냉간성형 스테인리스강 형강의 재료강도(KS D 3690) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 최소항복강도, <code>F_x</code> </td> <td> 최소인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304  </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS304N2 </td> <td> 345 </td> <td> 690 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS444 </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+최소항복강도, $`F_x`$
 
-<table><caption>표 3.5-3 냉간가공 스테인리스 강봉 (스테인리스 강봉)의 재료강도(KS D 3692) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="4"> 오스테나이트계 </td> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr></tbody></table>
+</td> <td>
 
-<table><caption>표 3.5-4 기계구조용 스테인리스강 강관의 재료강도(KS D 3536) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TKA STS304 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TKA STS316 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD TKA STS329FLD TKA </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 TKA STS430 TKC </td> <td> 245 </td> <td> 410 </td></tr><tr> <td> STS439 TKC </td> <td> 205 </td> <td> 410 </td></tr></tbody></table>
+최소인장강도, $`F_u`$
 
-<table><caption>표 3.5-5 배관용 스테인리스 강관의 재료강도(KS D 3576) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> 항복강도, <code>F_x</code> </td> <td> 인장강도, <code>F_u</code> </td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD J3LTP STS329FLD LDTP </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> 페라이트계 </td> <td> STS430 TP </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+</td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS439 </td> <td> 175 </td> <td> 360 </td></tr><tr> <td> STS430J1L </td> <td> 205 </td> <td> 390 </td></tr><tr> <td> STS445NF </td> <td> 245 </td> <td> 410 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329LD </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> STS329FLD </td> <td> 450 </td> <td> 620 </td></tr></tbody></table>
 
-<table><caption>표 3.5-6 스테인리스강 볼트, 스크류 및 스터드의 재료강도(KS B 0241)</caption><tbody><tr> <td> 스테인리스강 강재 종별 </td> <td> 등급 </td> <td> 강도구분 </td> <td> 나사지름범위 </td> <td> 인장강도 (MPa) </td> <td> 0.2% 영구변형시 응력 (MPa) </td> <td> 파단후 신장,  (mm) </td></tr><tr> <td rowspan="3"> 오스테나이트계 </td> <td rowspan="3"> A1, A2, A3, A4, A5 </td> <td> 50 </td> <td> <code>\le</code>M39 </td> <td> 500 </td> <td> 210 </td> <td> 0.6<code>d</code> </td></tr><tr> <td> 70 </td> <td> <code>\le</code>M24 </td> <td> 700 </td> <td> 450 </td> <td> 0.4<code>d</code> </td></tr><tr> <td> 80 </td> <td> <code>\le</code>M24 </td> <td> 800 </td> <td> 600 </td> <td> 0.3<code>d</code> </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td rowspan="2"> F1 </td> <td> 45 </td> <td rowspan="2"> <code>d \le</code>24mm </td> <td> 450 </td> <td> 250 </td> <td> 0.2<code>d</code> </td></tr><tr> <td> 60 </td> <td> 600 </td> <td> 410 </td> <td> 0.2<code>d</code> </td></tr><tr> <td colspan="7">    * 오스테나이트계 강도구분 70과 80의 호칭 나사 지름이 24 mm를 초과하는 볼트의 기계적 성질은 사용자와 생산자간의 협약에 따르고 이 표에 따라 강도구분을 표시한다.   ** <code>d</code>는 호칭 나사지름  *** 너트는 볼트와 동일등급에 대해 동일 인장강도를 확보하여야 한다. **** 스테인리스강 평와셔는 KS B 1326에 따라 비커스 경도 HV 120 이상을 확보하여야 한다. </td></tr></tbody></table>
+<table><caption>표 3.5-2 냉간성형 스테인리스강 형강의 재료강도(KS D 3690) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+최소항복강도, $`F_x`$
+
+</td> <td>
+
+최소인장강도, $`F_u`$
+
+</td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301L </td> <td> 215 </td> <td> 550 </td></tr><tr> <td> STS304  </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS304N2 </td> <td> 345 </td> <td> 690 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 </td> <td> 205 </td> <td> 450 </td></tr><tr> <td> STS444 </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+
+<table><caption>표 3.5-3 냉간가공 스테인리스 강봉 (스테인리스 강봉)의 재료강도(KS D 3692) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+항복강도, $`F_x`$
+
+</td> <td>
+
+인장강도, $`F_u`$
+
+</td></tr><tr> <td rowspan="4"> 오스테나이트계 </td> <td> STS304 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS304L </td> <td> 175 </td> <td> 480 </td></tr><tr> <td> STS316 </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316L </td> <td> 175 </td> <td> 480 </td></tr></tbody></table>
+
+<table><caption>표 3.5-4 기계구조용 스테인리스강 강관의 재료강도(KS D 3536) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+항복강도, $`F_x`$
+
+</td> <td>
+
+인장강도, $`F_u`$
+
+</td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TKA STS304 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TKA STS316 TKC </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD TKA STS329FLD TKA </td> <td> 450 </td> <td> 620 </td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td> STS430 TKA STS430 TKC </td> <td> 245 </td> <td> 410 </td></tr><tr> <td> STS439 TKC </td> <td> 205 </td> <td> 410 </td></tr></tbody></table>
+
+<table><caption>표 3.5-5 배관용 스테인리스 강관의 재료강도(KS D 3576) (MPa)</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+항복강도, $`F_x`$
+
+</td> <td>
+
+인장강도, $`F_u`$
+
+</td></tr><tr> <td rowspan="2"> 오스테나이트계 </td> <td> STS304 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> STS316 TP </td> <td> 205 </td> <td> 520 </td></tr><tr> <td> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329FLD J3LTP STS329FLD LDTP </td> <td> 450 </td> <td> 620 </td></tr><tr> <td> 페라이트계 </td> <td> STS430 TP </td> <td> 245 </td> <td> 410 </td></tr></tbody></table>
+
+<table><caption>표 3.5-6 스테인리스강 볼트, 스크류 및 스터드의 재료강도(KS B 0241)</caption><tbody><tr> <td> 스테인리스강 강재 종별 </td> <td> 등급 </td> <td> 강도구분 </td> <td> 나사지름범위 </td> <td> 인장강도 (MPa) </td> <td> 0.2% 영구변형시 응력 (MPa) </td> <td> 파단후 신장,  (mm) </td></tr><tr> <td rowspan="3"> 오스테나이트계 </td> <td rowspan="3"> A1, A2, A3, A4, A5 </td> <td> 50 </td> <td>
+
+$`\le`$M39
+
+</td> <td> 500 </td> <td> 210 </td> <td>
+
+0&#46;6$`d`$
+
+</td></tr><tr> <td> 70 </td> <td>
+
+$`\le`$M24
+
+</td> <td> 700 </td> <td> 450 </td> <td>
+
+0&#46;4$`d`$
+
+</td></tr><tr> <td> 80 </td> <td>
+
+$`\le`$M24
+
+</td> <td> 800 </td> <td> 600 </td> <td>
+
+0&#46;3$`d`$
+
+</td></tr><tr> <td rowspan="2"> 페라이트계 </td> <td rowspan="2"> F1 </td> <td> 45 </td> <td rowspan="2">
+
+$`d \le`$24mm
+
+</td> <td> 450 </td> <td> 250 </td> <td>
+
+0&#46;2$`d`$
+
+</td></tr><tr> <td> 60 </td> <td> 600 </td> <td> 410 </td> <td>
+
+0&#46;2$`d`$
+
+</td></tr><tr> <td colspan="7">
+
+&#42; 오스테나이트계 강도구분 70과 80의 호칭 나사 지름이 24 mm를 초과하는 볼트의 기계적 성질은 사용자와 생산자간의 협약에 따르고 이 표에 따라 강도구분을 표시한다&#46; &#42;&#42; $`d`$는 호칭 나사지름 &#42;&#42;&#42; 너트는 볼트와 동일등급에 대해 동일 인장강도를 확보하여야 한다&#46; &#42;&#42;&#42;&#42; 스테인리스강 평와셔는 KS B 1326에 따라 비커스 경도 HV 120 이상을 확보하여야 한다&#46;
+
+</td></tr></tbody></table>
 
 #### 3.5.2 재료정수
 
@@ -916,7 +1032,15 @@ $$
 
 ③ 할선탄성계수 및 접선탄성계수를 구하기 위한 $`n`$값은 표 3.5-7에 나타낸 값으로 하며, 이 기준에 포함되지 않은 스테인리스강에 대해서는 스테인리스강의 인장강도시험 결과를 통해 얻어진 두 재료정수를 적용하고자 하는 경우에는 다음의 식(3.5-4)를 사용하여 그 값을 산정한다.
 
-<table><caption>표 3.5-7 스테인리스강 강재 종별 <code>n</code>값 </caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> <code>n</code>값 </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 10.30 </td></tr><tr> <td> STS301L </td> <td> 5.94 </td></tr><tr> <td> STS304 </td> <td> 7.74 </td></tr><tr> <td> STS304L </td> <td> 11.80 </td></tr><tr> <td> STS316 </td> <td> 7.59 </td></tr><tr> <td> STS316L </td> <td> 11.51 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 9.81 </td></tr><tr> <td> STS439 </td> <td> 11.95 </td></tr><tr> <td> STS430J1L </td> <td> 14.92 </td></tr><tr> <td> STS445NF </td> <td> 12.86 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 6.94 </td></tr><tr> <td> STS329LD </td> <td> 12.0 </td></tr><tr> <td> STS329FLD </td> <td> 7.62 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;5&#45;7 스테인리스강 강재 종별 $`n`$값
+
+</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+$`n`$값
+
+</td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 10.30 </td></tr><tr> <td> STS301L </td> <td> 5.94 </td></tr><tr> <td> STS304 </td> <td> 7.74 </td></tr><tr> <td> STS304L </td> <td> 11.80 </td></tr><tr> <td> STS316 </td> <td> 7.59 </td></tr><tr> <td> STS316L </td> <td> 11.51 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 9.81 </td></tr><tr> <td> STS439 </td> <td> 11.95 </td></tr><tr> <td> STS430J1L </td> <td> 14.92 </td></tr><tr> <td> STS445NF </td> <td> 12.86 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 6.94 </td></tr><tr> <td> STS329LD </td> <td> 12.0 </td></tr><tr> <td> STS329FLD </td> <td> 7.62 </td></tr></tbody></table>
 
 $$
 n = \ln(20) / \ln(F_y / R_{p0.01}) \tag{3.5-4}
@@ -944,7 +1068,15 @@ $$
 
 (1) 유효비례한계 대 항복강도 비, $`F_{pr}/F_y`$는 표 3.5.8에 나타낸 값으로 하며, 이 기준에 포함되지 않은 스테인리스강에 대해서는 4.8 스테인리스강 시험 결과를 통해 얻을 수 있다.
 
-<table><caption>표 3.5-8 스테인리스강 강재 종별 <code>F_{pr}/F_y</code>값 </caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td> <code>F_{pr}/F_y</code>값 </td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 0.62 </td></tr><tr> <td> STS301L </td> <td> 0.49 </td></tr><tr> <td> STS304 </td> <td> 0.40 </td></tr><tr> <td> STS304L </td> <td> 0.52 </td></tr><tr> <td> STS316 </td> <td> 0.53 </td></tr><tr> <td> STS316L </td> <td> 0.53 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 0.58 </td></tr><tr> <td> STS439 </td> <td> 0.59 </td></tr><tr> <td> STS430J1L </td> <td> 0.67 </td></tr><tr> <td> STS445NF </td> <td> 0.67 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 0.52 </td></tr><tr> <td> STS329LD </td> <td> 0.43 </td></tr><tr> <td> STS329FLD </td> <td> 0.44 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;5&#45;8 스테인리스강 강재 종별 $`F_{pr}/F_y`$값
+
+</caption><tbody><tr> <td colspan="2"> 스테인리스강 강재 종별 </td> <td>
+
+$`F_{pr}/F_y`$값
+
+</td></tr><tr> <td rowspan="6"> 오스테나이트계 </td> <td> STS301 </td> <td> 0.62 </td></tr><tr> <td> STS301L </td> <td> 0.49 </td></tr><tr> <td> STS304 </td> <td> 0.40 </td></tr><tr> <td> STS304L </td> <td> 0.52 </td></tr><tr> <td> STS316 </td> <td> 0.53 </td></tr><tr> <td> STS316L </td> <td> 0.53 </td></tr><tr> <td rowspan="4"> 페라이트계 </td> <td> STS430 </td> <td> 0.58 </td></tr><tr> <td> STS439 </td> <td> 0.59 </td></tr><tr> <td> STS430J1L </td> <td> 0.67 </td></tr><tr> <td> STS445NF </td> <td> 0.67 </td></tr><tr> <td rowspan="3"> 듀플렉스계 (오스테나이트계・페라이트계) </td> <td> STS329J3L </td> <td> 0.52 </td></tr><tr> <td> STS329LD </td> <td> 0.43 </td></tr><tr> <td> STS329FLD </td> <td> 0.44 </td></tr></tbody></table>
 
 ## 4. 설계
 
@@ -1018,7 +1150,19 @@ $`f_{av}`$ : 전체 플랜지 폭에서 평균응력(유효설계폭 개념에 �
 
 보의 경간길이가 30$`w_f`$보다 짧고 단일 집중하중을 받는 경우 또는 2$`w_f`$보다 큰 간격의 다중 하중을 받는 경우, 인장 또는 압축플랜지의 유효설계폭은 다음 표 4.1-1과 같이 유효설계폭비 이하이어야 한다.
 
-<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td> <code>L/w_i</code> </td> <td> 유효설계폭비 </td> <td> <code>L/w_i</code> </td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">    * <code>L</code> : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배  ** <code>w_f</code> : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 *** H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, <code>w_f</code>는 웨브 위에 플랜지 투영길이와 립춤의 합이다. </td></tr></tbody></table>
+<table><caption>표 4.1-1 짧은 H형강의 허용 가능한 실제 폭에 대한 유효설계폭비</caption><tbody><tr> <td>
+
+$`L/w_i`$
+
+</td> <td> 유효설계폭비 </td> <td>
+
+$`L/w_i`$
+
+</td> <td> 유효설계폭비 </td></tr><tr> <td> 30 </td> <td> 1.00 </td> <td> 14 </td> <td> 0.82 </td></tr><tr> <td> 25 </td> <td> 0.96 </td> <td> 12 </td> <td> 0.78 </td></tr><tr> <td> 20 </td> <td> 0.91 </td> <td> 10 </td> <td> 0.73 </td></tr><tr> <td> 18 </td> <td> 0.89 </td> <td> 8 </td> <td> 0.67 </td></tr><tr> <td> 16 </td> <td> 0.86 </td> <td> 6 </td> <td> 0.55 </td></tr><tr> <td colspan="4">
+
+&#42; $`L`$ : 단순보의 전체 경간길이, 연속보에서의 변곡점 사이 거리 또는 캔틸레버 보 길이의 2배 &#42;&#42; $`w_f`$ : H형 보와 유사단면의 웨브 위에 투영되는 플랜지 폭 또는 각형강관, U형 단면의 웨브간 거리의 1/2 &#42;&#42;&#42; H형 보 또는 바깥쪽 연단이 립으로 보강된 유사한 형태의 단면의 플랜지의 경우, $`w_f`$는 웨브 위에 플랜지 투영길이와 립춤의 합이다&#46;
+
+</td></tr></tbody></table>
 
 ##### 4.1.1.2 웨브 최대 폭두께비
 
@@ -1222,9 +1366,61 @@ $`f_1`$, $`f_2`$  : 그림 4.1-2에서 유효단면을 기초로 산정한 응�
 
 (1) 이 절에서 사용된 기호의 정의는 다음과 같다.
 
-<table><tbody><tr> <td> <code>S</code> </td> <td> = <code>1.28 \sqrt{E_0 / f}</code>                                 (4.1-20)     </td></tr><tr> <td> <code>\bar{k}</code> </td> <td> = 판 좌굴계수; </td></tr><tr> <td> <code>b_0</code> </td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td> <code>d</code>, <code>w</code>, <code>D</code> </td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td> <code>d_s</code> </td> <td> = 이 절에서 규정한 스티프너의 감소 유효폭으로, <code>d_s</code>는 4.1.4.2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4.1-5 참조)., mm </td></tr><tr> <td> <code>d'_s</code> </td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td> <code>C_1</code>, <code>C_2</code> </td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+<table><tbody><tr> <td>
 
-<table><tbody><tr> <td> <code>A_s</code> </td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td> <code>I_a</code> </td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>I_s</code> </td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td> <code>A'_s</code> </td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
+$`S`$
+
+</td> <td>
+
+&#61; $`1.28 \sqrt{E_0 / f}`$ (4&#46;1&#45;20)
+
+</td></tr><tr> <td>
+
+$`\bar{k}`$
+
+</td> <td> = 판 좌굴계수; </td></tr><tr> <td>
+
+$`b_0`$
+
+</td> <td> = 그림 4.1-4에 표시된 치수, mm </td></tr><tr> <td>
+
+$`d`$, $`w`$, $`D`$
+
+</td> <td> = 그림 4.1-5에 표시된 치수, mm </td></tr><tr> <td>
+
+$`d_s`$
+
+</td> <td>
+
+&#61; 이 절에서 규정한 스티프너의 감소 유효폭으로, $`d_s`$는 4&#46;1&#46;4&#46;2에 따라 산정하며 전체 유효단면 성질을 계산할 때 사용된다(그림 4&#46;1&#45;5 참조)&#46;, mm
+
+</td></tr><tr> <td>
+
+$`d'_s`$
+
+</td> <td> = 4.1.3.1에 따라 계산한 스티프너 유효폭(그림 4.1-5참조), mm </td></tr><tr> <td>
+
+$`C_1`$, $`C_2`$
+
+</td> <td> = 그림 4.1-4 및 4.1-5에 정의된 계수 </td></tr></tbody></table>
+
+<table><tbody><tr> <td>
+
+$`A_s`$
+
+</td> <td> = 이 절에 규정된 스티프너의 감소면적으로 전체 유효단면 성질을 계산할 때 사용된다. 스티프너의 도심은 스티프너 전체면적의 도심으로 가정한다. 도심축에 대한 스티프너의 단면2차모멘트는 스티프너 전체단면의 단면2차모멘트로 한다., mm2 </td></tr><tr> <td>
+
+$`I_a`$
+
+</td> <td> = 각 압축요소가 구속판요소 요소로 거동할 때 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td>
+
+$`I_s`$
+
+</td> <td> = 구속된 요소와 평행한 중립축에 대한 스티프너 단면2차모멘트, mm4 </td></tr><tr> <td>
+
+$`A'_s`$
+
+</td> <td> = 스티프너 유효단면적. 연단스티프너의 경우, 스티프너와 구속될 요소 사이의 곡면 코너부는 스티프너의 일부로 고려하지 않는다., mm2 </td></tr></tbody></table>
 
 그림 4.1-5의 연단스티프너의 경우,
 
@@ -1526,7 +1722,47 @@ $`t_{\ddagger}`$  : 웨브의 두께, mm
 
 (2) 볼트 구멍의 크기는 표 4.2-1에서 명시된 크기를 초과하지 않아야 한다. 예외적으로, 기둥기초 상세와 콘크리트 벽체에 연결된 구조시스템에는 더 큰 구멍을 사용할 수 있다.
 
-<table><caption>   표 4.2-1 볼트 구멍의 최대치수</caption><tbody><tr> <td> 공칭 볼트 직경 <code>d</code> (mm) </td> <td> 표준구멍 <code>d_h</code> (mm) </td> <td> 대형구멍 (mm) </td> <td> 단슬롯구멍 (mm) </td> <td> 장슬롯구멍 (mm) </td></tr><tr> <td> &lt; 12.0 </td> <td> <code>d</code> + 0.7 </td> <td> <code>d</code> + 1.5 </td> <td> (<code>d</code> + 0.7) × (<code>d</code> + 6.3) </td> <td> (<code>d</code> + 0.7) × 2.5<code>d</code> </td></tr><tr> <td> ≥ 12.0 </td> <td> <code>d</code> + 1.5 </td> <td> <code>d</code> + 3.1 </td> <td> (<code>d</code> + 1.5) × (<code>d</code> + 6.3) </td> <td> (<code>d</code>+ 1.5) × 2.5<code>d</code> </td></tr></tbody></table>
+<table><caption>   표 4.2-1 볼트 구멍의 최대치수</caption><tbody><tr> <td>
+
+공칭 볼트 직경 $`d`$ (mm)
+
+</td> <td>
+
+표준구멍 $`d_h`$ (mm)
+
+</td> <td> 대형구멍 (mm) </td> <td> 단슬롯구멍 (mm) </td> <td> 장슬롯구멍 (mm) </td></tr><tr> <td> &lt; 12.0 </td> <td>
+
+$`d`$ &#43; 0&#46;7
+
+</td> <td>
+
+$`d`$ &#43; 1&#46;5
+
+</td> <td>
+
+($`d`$ &#43; 0&#46;7) × ($`d`$ &#43; 6&#46;3)
+
+</td> <td>
+
+($`d`$ &#43; 0&#46;7) × 2&#46;5$`d`$
+
+</td></tr><tr> <td> ≥ 12.0 </td> <td>
+
+$`d`$ &#43; 1&#46;5
+
+</td> <td>
+
+$`d`$ &#43; 3&#46;1
+
+</td> <td>
+
+($`d`$ &#43; 1&#46;5) × ($`d`$ &#43; 6&#46;3)
+
+</td> <td>
+
+($`d`$&#43; 1&#46;5) × 2&#46;5$`d`$
+
+</td></tr></tbody></table>
 
 (3) 볼트접합부에는 표준구멍을 사용하여야 한다. 단, 예외적으로 책임구조기술자가 허용할 경우 대형구멍이나 슬롯구멍을 사용할 수 있다. 단, 슬롯구멍의 길이는 전단하중의 방향에 수직이어야 한다.
 
@@ -1638,7 +1874,15 @@ $$
 
 $`F`$ : = 표 4.2-2에서 공칭전단강도 $`F_{nv}`$ 또는 공칭인장강도 $`F_{ni}`$, MPa
 
-<table><caption>  표 4.2-2 스테인리스강 볼트의 공칭전단강도 및 공칭인장강도</caption><tbody><tr> <td rowspan="2"> 스테인리스 강종 </td> <td rowspan="2"> 볼트 직경 d (mm) </td> <td colspan="2"> 공칭전단강도 <code>F_{nv}</code>; <code>\hat{\phi}</code> = 0.65 </td> <td rowspan="2"> 공칭인장강도 <code>F_{ni}</code> <code>\hat{\phi}</code>=0.75 (MPa) </td> <td rowspan="2"> 소재인장강도a (MPa) </td></tr><tr> <td> 나사부가 전단면에 포함되지 않은 경우 (MPa) </td> <td> 나사부가 전단면에 포함된 경우 (MPa) </td></tr><tr> <td rowspan="3"> 오스테나이트계  (A1, A2, A3, A4, A5) </td> <td> ≤ 39 </td> <td> 250 </td> <td> 187 </td> <td> 375 </td> <td> 500 </td></tr><tr> <td> ≤ 24 </td> <td> 350 </td> <td> 262 </td> <td> 525 </td> <td> 700 </td></tr><tr> <td> ≤ 24 </td> <td> 400 </td> <td> 300 </td> <td> 600 </td> <td> 800 </td></tr><tr> <td rowspan="2"> 페라이트계 (F1) </td> <td rowspan="2"> ≤ 24 </td> <td> 225 </td> <td> 168 </td> <td> 337 </td> <td> 450 </td></tr><tr> <td> 300 </td> <td> 225 </td> <td> 450 </td> <td> 600 </td></tr><tr> <td colspan="6"> a. KS B 0241에 의한다. </td></tr></tbody></table>
+<table><caption>  표 4.2-2 스테인리스강 볼트의 공칭전단강도 및 공칭인장강도</caption><tbody><tr> <td rowspan="2"> 스테인리스 강종 </td> <td rowspan="2"> 볼트 직경 d (mm) </td> <td colspan="2">
+
+공칭전단강도 $`F_{nv}`$; $`\hat{\phi}`$ &#61; 0&#46;65
+
+</td> <td rowspan="2">
+
+공칭인장강도 $`F_{ni}`$ $`\hat{\phi}`$&#61;0&#46;75 (MPa)
+
+</td> <td rowspan="2"> 소재인장강도a (MPa) </td></tr><tr> <td> 나사부가 전단면에 포함되지 않은 경우 (MPa) </td> <td> 나사부가 전단면에 포함된 경우 (MPa) </td></tr><tr> <td rowspan="3"> 오스테나이트계  (A1, A2, A3, A4, A5) </td> <td> ≤ 39 </td> <td> 250 </td> <td> 187 </td> <td> 375 </td> <td> 500 </td></tr><tr> <td> ≤ 24 </td> <td> 350 </td> <td> 262 </td> <td> 525 </td> <td> 700 </td></tr><tr> <td> ≤ 24 </td> <td> 400 </td> <td> 300 </td> <td> 600 </td> <td> 800 </td></tr><tr> <td rowspan="2"> 페라이트계 (F1) </td> <td rowspan="2"> ≤ 24 </td> <td> 225 </td> <td> 168 </td> <td> 337 </td> <td> 450 </td></tr><tr> <td> 300 </td> <td> 225 </td> <td> 450 </td> <td> 600 </td></tr><tr> <td colspan="6"> a. KS B 0241에 의한다. </td></tr></tbody></table>
 
 (2) 전단과 인장의 조합력을 받는 볼트의 경우, 소요인장강도는 설계강도, $`\phi P_n`$를 초과하지 않아야 한다. 여기서, $`\phi = 0.75`$와 $`P_n = A_b F'_{nt}`$이다. $`F'_{nt}`$는 다음에 의거하여 결정하여야 한다.
 
@@ -1762,7 +2006,15 @@ $`F_{rr}`$ : 용접봉의 인장강도(표 4.2-3 참조), MPa
 
 $`S_1, S_2`$ : 필릿용접치수, mm
 
-<table><caption>     표 4.2-3 피복아크 용접봉의 기계적 성질(KS D 7014)</caption><tbody><tr> <td> KS  용접봉 종류 </td> <td> 최소인장강도 <code>F_{rr}</code> (MPa) </td> <td> 최소연신율 <code>E_{xx}</code>(%) </td></tr><tr> <td> E308 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E308L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E308N2 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td> E309 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Nb </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309NbL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Mo </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309MoL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E312 </td> <td> 660 </td> <td> 22 </td></tr><tr> <td> E16-8-2 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E316 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E316L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E316J1L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E317 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E317L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E318 </td> <td> 550 </td> <td> 25 </td></tr><tr> <td> E329J1 </td> <td> 590 </td> <td> 18 </td></tr><tr> <td> E347 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E347L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E349 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td colspan="3"> 주) 상기에 언급되지 않은 용접봉의 경우 KS D 7014에 규정된 시험 또는 이와 동등한 공인기관의 용접시험을 통하여 용접봉 및 이를 사용한 용접부의 건전성을 반드시 확인하여야 하며, 관련 결과를 근거로 품질관리 기관의 사용허가를 득한 후 사용하여야 한다. </td></tr></tbody></table>
+<table><caption>     표 4.2-3 피복아크 용접봉의 기계적 성질(KS D 7014)</caption><tbody><tr> <td> KS  용접봉 종류 </td> <td>
+
+최소인장강도 $`F_{rr}`$ (MPa)
+
+</td> <td>
+
+최소연신율 $`E_{xx}`$(%)
+
+</td></tr><tr> <td> E308 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E308L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E308N2 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td> E309 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Nb </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309NbL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E309Mo </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E309MoL </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E312 </td> <td> 660 </td> <td> 22 </td></tr><tr> <td> E16-8-2 </td> <td> 550 </td> <td> 35 </td></tr><tr> <td> E316 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E316L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E316J1L </td> <td> 510 </td> <td> 35 </td></tr><tr> <td> E317 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E317L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E318 </td> <td> 550 </td> <td> 25 </td></tr><tr> <td> E329J1 </td> <td> 590 </td> <td> 18 </td></tr><tr> <td> E347 </td> <td> 550 </td> <td> 30 </td></tr><tr> <td> E347L </td> <td> 510 </td> <td> 30 </td></tr><tr> <td> E349 </td> <td> 690 </td> <td> 25 </td></tr><tr> <td colspan="3"> 주) 상기에 언급되지 않은 용접봉의 경우 KS D 7014에 규정된 시험 또는 이와 동등한 공인기관의 용접시험을 통하여 용접봉 및 이를 사용한 용접부의 건전성을 반드시 확인하여야 하며, 관련 결과를 근거로 품질관리 기관의 사용허가를 득한 후 사용하여야 한다. </td></tr></tbody></table>
 
 ### 4.3 인장재
 
@@ -2272,7 +2524,19 @@ $`V_n`$ : 전단만이 작용할 때 공칭전단강도(4.5.2), N·mm
 
 (3) 표 4.5-1의 식은 $`N / t`$ ≤ 210, $`N / h`$ ≤ 3.5일 때, $`R / t`$ ≤ 6인 보와 $`R / t`$ ≤ 7인 데크에 적용하여야 한다.
 
-<table><caption>   표 4.5-1 웨브 크리플링 공칭강도, <code>P_n</code></caption><tbody><tr> <td colspan="2" rowspan="2"> 하중조건 </td> <td colspan="2"> 단일 웨브를 가지는 형상 </td> <td> H형 단면 또는 유사한 단면a </td></tr><tr> <td> 보강 또는 부분 보강된 플랜지 </td> <td> 비보강 플랜지 </td> <td> 보강, 부분보강, 비보강 플랜지 </td></tr><tr> <td rowspan="2"> 반력 간격 &gt;<code>1.5h^b</code> </td> <td> 단부반력 c </td> <td> 식(4.5-29) </td> <td> 식(4.5-30) </td> <td> 식(4.5-31) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-32) </td> <td> 식(4.5-32) </td> <td> 식(4.5-33) </td></tr><tr> <td rowspan="2"> 반력 간격 <code>\le 1.5h^e</code> </td> <td> 단부반력 c </td> <td> 식(4.5-34) </td> <td> 식(4.5-34) </td> <td> 식(4.5-35) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-36) </td> <td> 식(4.5-36) </td> <td> 식(4.5-37) </td></tr><tr> <td colspan="5"> a 웨브를 맞대어 연결된 두개의 ㄷ 형강으로 만든 H형 단면 또는 웨브의 회전이 구속된 유사 단면 (예를 들어 두 ㄱ형강을 ㄷ형강에 용접하여 만들어진 H형 단면) b 상부플랜지 또는 하부플랜지에 하나의 집중하중 또는 반력이 작용하는 조건에서, 지압부 연단과 인접하는 반대 집중하중 또는 반력 사이의 순거리가 1.5h보다 클 때  c 보의 단부반력 또는 캔틸레버 끝단에 집중하중이 작용하는 조건에서 지압부 연단에서 보의 단부까지의 거리가 1.5h미만일 때 d 지압부 끝단에서 보의 단부까지의 거리가 1.5h이상일 때 반력과 집중하중에 대해 e 상부플랜지 및 하부플랜지에 동시에 반대방향으로 두 개의 집중하중이 작용하거나 집중하중과 반력이 같은 작용선상에 위치하는 경우로써 인접한 지압부 연단 사이거리가 1.5h이하일 때  </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;5&#45;1 웨브 크리플링 공칭강도, $`P_n`$
+
+</caption><tbody><tr> <td colspan="2" rowspan="2"> 하중조건 </td> <td colspan="2"> 단일 웨브를 가지는 형상 </td> <td> H형 단면 또는 유사한 단면a </td></tr><tr> <td> 보강 또는 부분 보강된 플랜지 </td> <td> 비보강 플랜지 </td> <td> 보강, 부분보강, 비보강 플랜지 </td></tr><tr> <td rowspan="2">
+
+반력 간격 &gt;$`1.5h^b`$
+
+</td> <td> 단부반력 c </td> <td> 식(4.5-29) </td> <td> 식(4.5-30) </td> <td> 식(4.5-31) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-32) </td> <td> 식(4.5-32) </td> <td> 식(4.5-33) </td></tr><tr> <td rowspan="2">
+
+반력 간격 $`\le 1.5h^e`$
+
+</td> <td> 단부반력 c </td> <td> 식(4.5-34) </td> <td> 식(4.5-34) </td> <td> 식(4.5-35) </td></tr><tr> <td> 내부반력 d </td> <td> 식(4.5-36) </td> <td> 식(4.5-36) </td> <td> 식(4.5-37) </td></tr><tr> <td colspan="5"> a 웨브를 맞대어 연결된 두개의 ㄷ 형강으로 만든 H형 단면 또는 웨브의 회전이 구속된 유사 단면 (예를 들어 두 ㄱ형강을 ㄷ형강에 용접하여 만들어진 H형 단면) b 상부플랜지 또는 하부플랜지에 하나의 집중하중 또는 반력이 작용하는 조건에서, 지압부 연단과 인접하는 반대 집중하중 또는 반력 사이의 순거리가 1.5h보다 클 때  c 보의 단부반력 또는 캔틸레버 끝단에 집중하중이 작용하는 조건에서 지압부 연단에서 보의 단부까지의 거리가 1.5h미만일 때 d 지압부 끝단에서 보의 단부까지의 거리가 1.5h이상일 때 반력과 집중하중에 대해 e 상부플랜지 및 하부플랜지에 동시에 반대방향으로 두 개의 집중하중이 작용하거나 집중하중과 반력이 같은 작용선상에 위치하는 경우로써 인접한 지압부 연단 사이거리가 1.5h이하일 때  </td></tr></tbody></table>
 
 ① $`P_n`$은 상부플랜지와 하부플랜지를 연결하는 하나의 웨브에 집중하중 또는 반력이 작용하는 경우 공칭강도를 나타낸다. 두 개 또는 그 이상의 웨브의 경우, $`P_n`$은 각각의 웨브에 대해 계산하고 그 결과를 합하여 산정한다.
 

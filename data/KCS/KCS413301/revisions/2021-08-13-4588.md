@@ -696,7 +696,87 @@ KCS 41 10 00 (1.6) 에 따른다.
 
 ⑥ 섬유에 평행 또는 직각방향 하중을 받는 볼트에 대한 연단거리, 끝면거리, 볼트 사이의 간격 및 볼트 열 사이의 간격은 설계도서에 따르며 설계도서에서 특별히 정해진 것이 없는 경우에는 표 3.3-4에 따른다.
 
-<table><caption>표 3.3-4 볼트 접합부에 대한 최소 연단거리, 끝면거리 및 간격</caption><tbody><tr> <td> 구분 </td> <td colspan="2"> 하중 방향 </td> <td> 최소 연단거리 </td></tr><tr> <td rowspan="4"> 연단거리 </td> <td rowspan="2"> 섬유에 평행방향 하중 </td> <td> <code>l/D</code><code>\preccurlyeq</code>61) </td> <td> 1.5<code>\mathcal{D}</code> </td></tr><tr> <td>   <code>l/D</code><code>\succ</code>6 </td> <td> 1.5<code>\mathcal{D}</code>와 볼트 열 사이의 간격 중에서 큰 값 </td></tr><tr> <td rowspan="2"> 섬유에 직각방향 하중 </td> <td> 부하 측면 </td> <td> 4<code>\mathcal{D}</code> </td></tr><tr> <td> 비부하 측면 </td> <td> 1.5<code>\mathcal{D}</code> </td></tr><tr> <td rowspan="4"> 끝면거리 </td> <td colspan="2"> 섬유에 평행방향 압축하중 </td> <td> 4<code>\mathcal{D}</code> </td></tr><tr> <td colspan="2"> 섬유에 직각방향 하중 </td> <td> 4<code>\mathcal{D}</code> </td></tr><tr> <td rowspan="2"> 섬유에 평행방향 인장하중 </td> <td> 침엽수 </td> <td> 7<code>\mathcal{D}</code> </td></tr><tr> <td> 활엽수 </td> <td> 5<code>\mathcal{D}</code> </td></tr><tr> <td rowspan="2"> 1열 내의 볼트 간격 </td> <td colspan="2"> 섬유에 평행방향 하중 </td> <td> 5<code>\mathcal{D}</code> </td></tr><tr> <td colspan="2"> 섬유에 직각방향 하중 </td> <td> 5<code>\mathcal{D}</code> </td></tr><tr> <td rowspan="4"> 볼트 열 사이의 간격 </td> <td colspan="2"> 섬유에 평행방향 하중 </td> <td> 1.5<code>\mathcal{D}</code> </td></tr><tr> <td rowspan="3"> 섬유에 직각방향 하중 </td> <td> <code>l/D</code><code>\preccurlyeq</code>2(1) </td> <td> 2.5<code>\mathcal{D}</code> </td></tr><tr> <td> 2<code>\prec</code><code>l/D</code><code>\prec</code>6 </td> <td> (5<code>\mathcal{J}</code>＋10<code>\mathcal{D}</code>)/8 </td></tr><tr> <td>   <code>l/D</code><code>\succcurlyeq</code>6 </td> <td> 5<code>\mathcal{D}</code> </td></tr><tr> <td colspan="4"> 주 1)유<code>l/D</code>의 값은 (주부재 내의 볼트 길이/볼트 지름)과 (측면 부재 내의 볼트 길이의 합/볼트 지름) 중에서 작은 값으로 한다. </td></tr></tbody></table>
+<table><caption>표 3.3-4 볼트 접합부에 대한 최소 연단거리, 끝면거리 및 간격</caption><tbody><tr> <td> 구분 </td> <td colspan="2"> 하중 방향 </td> <td> 최소 연단거리 </td></tr><tr> <td rowspan="4"> 연단거리 </td> <td rowspan="2"> 섬유에 평행방향 하중 </td> <td>
+
+$`l/D`$$`\preccurlyeq`$61)
+
+</td> <td>
+
+1&#46;5$`\mathcal{D}`$
+
+</td></tr><tr> <td>
+
+  $`l/D`$$`\succ`$6
+
+</td> <td>
+
+1&#46;5$`\mathcal{D}`$와 볼트 열 사이의 간격 중에서 큰 값
+
+</td></tr><tr> <td rowspan="2"> 섬유에 직각방향 하중 </td> <td> 부하 측면 </td> <td>
+
+4$`\mathcal{D}`$
+
+</td></tr><tr> <td> 비부하 측면 </td> <td>
+
+1&#46;5$`\mathcal{D}`$
+
+</td></tr><tr> <td rowspan="4"> 끝면거리 </td> <td colspan="2"> 섬유에 평행방향 압축하중 </td> <td>
+
+4$`\mathcal{D}`$
+
+</td></tr><tr> <td colspan="2"> 섬유에 직각방향 하중 </td> <td>
+
+4$`\mathcal{D}`$
+
+</td></tr><tr> <td rowspan="2"> 섬유에 평행방향 인장하중 </td> <td> 침엽수 </td> <td>
+
+7$`\mathcal{D}`$
+
+</td></tr><tr> <td> 활엽수 </td> <td>
+
+5$`\mathcal{D}`$
+
+</td></tr><tr> <td rowspan="2"> 1열 내의 볼트 간격 </td> <td colspan="2"> 섬유에 평행방향 하중 </td> <td>
+
+5$`\mathcal{D}`$
+
+</td></tr><tr> <td colspan="2"> 섬유에 직각방향 하중 </td> <td>
+
+5$`\mathcal{D}`$
+
+</td></tr><tr> <td rowspan="4"> 볼트 열 사이의 간격 </td> <td colspan="2"> 섬유에 평행방향 하중 </td> <td>
+
+1&#46;5$`\mathcal{D}`$
+
+</td></tr><tr> <td rowspan="3"> 섬유에 직각방향 하중 </td> <td>
+
+$`l/D`$$`\preccurlyeq`$2(1)
+
+</td> <td>
+
+2&#46;5$`\mathcal{D}`$
+
+</td></tr><tr> <td>
+
+2$`\prec`$$`l/D`$$`\prec`$6
+
+</td> <td>
+
+(5$`\mathcal{J}`$＋10$`\mathcal{D}`$)/8
+
+</td></tr><tr> <td>
+
+  $`l/D`$$`\succcurlyeq`$6
+
+</td> <td>
+
+5$`\mathcal{D}`$
+
+</td></tr><tr> <td colspan="4">
+
+주 1)유$`l/D`$의 값은 (주부재 내의 볼트 길이/볼트 지름)과 (측면 부재 내의 볼트 길이의 합/볼트 지름) 중에서 작은 값으로 한다&#46;
+
+</td></tr></tbody></table>
 
 ⑦ 섬유에 직각방향 하중을 받는 볼트 접합부에 2개 이상의 볼트가 사용되는 경우에는 가능하면 부재의 중심축에 대하여 볼트를 서로 엇갈리도록 대칭으로 배치한다.
 
@@ -706,7 +786,35 @@ KCS 41 10 00 (1.6) 에 따른다.
 
 ① 래그나사못은 목재에 표 3.3-5에 따라 미리 뚫은 구멍에 삽입하여 설치하며 래그나사못을 삽입하기 위하여 망치로 충격을 가하지 않고 렌치로 돌려서 설치한다.
 
-<table><caption>표 3.3-5 래그나사못 설치를 위한 구멍의 지름 및 깊이</caption><tbody><tr> <td rowspan="2"> 목재의 비중(<code>G'</code>) </td> <td rowspan="2"> 못대를 위한 구멍의 지름 및 깊이 </td> <td colspan="2"> 나삿니 부분을 위한 구멍 </td></tr><tr> <td> 지름 </td> <td> 깊이 </td></tr><tr> <td> <code>G'</code><code>\succ</code>0.6 </td> <td rowspan="3"> 못대의 지름 및 길이와 동일한 지름 및 깊이 </td> <td> 0.7<code>\mathcal{D}</code>∼0.8<code>\mathcal{D}</code> </td> <td rowspan="3"> 나삿니 부분의 길이와 동일한 깊이 </td></tr><tr> <td> 0.5<code>\prec</code><code>G</code><code>\le</code>0.6 </td> <td> 0.6<code>\mathcal{D}</code>∼0.7<code>\mathcal{D}</code> </td></tr><tr> <td> <code>G</code><code>\le</code>0.5 </td> <td> 0.4<code>\mathcal{D}</code>∼0.6<code>\mathcal{D}</code> </td></tr></tbody></table>
+<table><caption>표 3.3-5 래그나사못 설치를 위한 구멍의 지름 및 깊이</caption><tbody><tr> <td rowspan="2">
+
+목재의 비중($`G'`$)
+
+</td> <td rowspan="2"> 못대를 위한 구멍의 지름 및 깊이 </td> <td colspan="2"> 나삿니 부분을 위한 구멍 </td></tr><tr> <td> 지름 </td> <td> 깊이 </td></tr><tr> <td>
+
+$`G'`$$`\succ`$0&#46;6
+
+</td> <td rowspan="3"> 못대의 지름 및 길이와 동일한 지름 및 깊이 </td> <td>
+
+0&#46;7$`\mathcal{D}`$∼0&#46;8$`\mathcal{D}`$
+
+</td> <td rowspan="3"> 나삿니 부분의 길이와 동일한 깊이 </td></tr><tr> <td>
+
+0&#46;5$`\prec`$$`G`$$`\le`$0&#46;6
+
+</td> <td>
+
+0&#46;6$`\mathcal{D}`$∼0&#46;7$`\mathcal{D}`$
+
+</td></tr><tr> <td>
+
+$`G`$$`\le`$0&#46;5
+
+</td> <td>
+
+0&#46;4$`\mathcal{D}`$∼0&#46;6$`\mathcal{D}`$
+
+</td></tr></tbody></table>
 
 ② 래그나사못 설치를 용이하게 하고 목재의 손상을 방지하기 위하여 필요한 경우에는 비누 등의 윤할 물질을 사용할 수 있다.
 

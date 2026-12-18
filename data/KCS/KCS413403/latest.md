@@ -56,7 +56,35 @@ KCS 41 34 01 (1.6) 에 따른다.
 
 (3) 내화벽돌의 종류는 표준형 벽돌과 이형 벽돌(표준형 벽돌 이외의 것)의 2종류로 한다. 표준형 벽돌은 다음 표 2.1-1에 따르고, 이형 벽돌의 기준은 한국산업표준에 따른다.
 
-<table><caption>표 2.1-1 표준형 내화벽돌의 치수</caption><tbody><tr> <td colspan="2" rowspan="2">   </td> <td colspan="5"> 치수(mm) </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2"> 길이(<code>i</code>) </td> <td colspan="2"> 너비<code>W</code> </td> <td colspan="2"> 두께 <code>i</code> </td></tr><tr> <td> 기호 </td> <td> 명칭 </td> <td> <code>W_1</code> </td> <td> <code>W_2</code> </td> <td> <code>i_1</code> </td> <td> <code>i_2</code> </td></tr><tr> <td> D </td> <td> 보통형 </td> <td> 230 </td> <td colspan="2"> 114 </td> <td colspan="2"> 65 </td> <td> <img src="../../assets/9387a0e83fdeb4e210ee1476b78b5208d0f43724b0408df66535e53e2c7d176b.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> Y1 Y2 Y3 </td> <td> 가로형 </td> <td> 230 230 230 </td> <td colspan="2"> 114 114 114 </td> <td> 65 65 65 </td> <td> 59 50 32 </td> <td> <img src="../../assets/643cac829f4a666a2bdefa6adabf8ffeb7fdba498ad7800493a9d7e932a7205f.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> T1 T2 T3 </td> <td> 세로형 </td> <td> 230 230 230 </td> <td colspan="2"> 114 114 114 </td> <td> 65 65 65 </td> <td> 55 45 35 </td> <td> <img src="../../assets/bb05f56affa93b540ad9779a79233e5073797398bea81272ae3d96f0f05c4ec8.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> B1 B2 B3 </td> <td> 쐐기형 </td> <td> 230 230 230 </td> <td> 114 114 114 </td> <td> 105 85 65 </td> <td colspan="2"> 65 65 65 </td> <td> <img src="../../assets/7b202dbfe0204f4ee03524d97dd0fb237c80e08a7d92b2fcf580353e81f2d988.gif" alt="묶음 개체입니다."> </td></tr><tr> <td colspan="2"> 허용차 </td> <td> ±1.5% 이내 </td> <td colspan="2"> ±1.5% 이내 </td> <td colspan="2"> ±2% 이내 </td> <td>   </td></tr></tbody></table>
+<table><caption>표 2.1-1 표준형 내화벽돌의 치수</caption><tbody><tr> <td colspan="2" rowspan="2">   </td> <td colspan="5"> 치수(mm) </td> <td rowspan="3"> 비고 </td></tr><tr> <td rowspan="2">
+
+길이($`i`$)
+
+</td> <td colspan="2">
+
+너비$`W`$
+
+</td> <td colspan="2">
+
+두께 $`i`$
+
+</td></tr><tr> <td> 기호 </td> <td> 명칭 </td> <td>
+
+$`W_1`$
+
+</td> <td>
+
+$`W_2`$
+
+</td> <td>
+
+$`i_1`$
+
+</td> <td>
+
+$`i_2`$
+
+</td></tr><tr> <td> D </td> <td> 보통형 </td> <td> 230 </td> <td colspan="2"> 114 </td> <td colspan="2"> 65 </td> <td> <img src="../../assets/9387a0e83fdeb4e210ee1476b78b5208d0f43724b0408df66535e53e2c7d176b.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> Y1 Y2 Y3 </td> <td> 가로형 </td> <td> 230 230 230 </td> <td colspan="2"> 114 114 114 </td> <td> 65 65 65 </td> <td> 59 50 32 </td> <td> <img src="../../assets/643cac829f4a666a2bdefa6adabf8ffeb7fdba498ad7800493a9d7e932a7205f.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> T1 T2 T3 </td> <td> 세로형 </td> <td> 230 230 230 </td> <td colspan="2"> 114 114 114 </td> <td> 65 65 65 </td> <td> 55 45 35 </td> <td> <img src="../../assets/bb05f56affa93b540ad9779a79233e5073797398bea81272ae3d96f0f05c4ec8.gif" alt="묶음 개체입니다."> </td></tr><tr> <td> B1 B2 B3 </td> <td> 쐐기형 </td> <td> 230 230 230 </td> <td> 114 114 114 </td> <td> 105 85 65 </td> <td colspan="2"> 65 65 65 </td> <td> <img src="../../assets/7b202dbfe0204f4ee03524d97dd0fb237c80e08a7d92b2fcf580353e81f2d988.gif" alt="묶음 개체입니다."> </td></tr><tr> <td colspan="2"> 허용차 </td> <td> ±1.5% 이내 </td> <td colspan="2"> ±1.5% 이내 </td> <td colspan="2"> ±2% 이내 </td> <td>   </td></tr></tbody></table>
 
 ### 2.2 단열 모르타르
 

@@ -908,7 +908,19 @@ $$
 
 (3) 시공 풍하중의 설계풍속은 KDS 41 12 00의 기본풍속에 다음 표 4.5-1의 항목에 따라 중요도계수($`I_{u}`$)를 적용한다. 다만, 중요도계수($`I_{u}`$)의 최솟값은 0.52로 한다.
 
-<table><caption>표 4.5-1 시공기간에 따른 설계풍속 중요도계수</caption><tbody><tr> <td> 시공기간 (<code>\lambda</code>)1) </td> <td> 계수(<code>I_u</code>) </td></tr><tr> <td> 1년 이하 </td> <td> 0.52 </td></tr><tr> <td> 1년 초과 </td> <td> <code>I_{\omega} = 0.48 + 0.09 \ln(T_{\omega})</code> <code>T_{\omega} = \frac{1}{1 - P^{\frac{1}{N}}}</code>   여기서, <code>I_{\omega}</code> : 재현기간에 따른 중요도계수<code>T_{\omega}</code> : 재현기간(년)<code>N</code> : 가시설물의 존치기간(년)<code>F</code> : 비초과 확률(60%) </td></tr><tr> <td colspan="2"> 1) 시공기간은 외장재 설치를 포함한 각 독립적인 구조체의 최초의 구축부터 구조적인 완공까지의 시간 간격으로 고려해야 함.  </td></tr></tbody></table>
+<table><caption>표 4.5-1 시공기간에 따른 설계풍속 중요도계수</caption><tbody><tr> <td>
+
+시공기간 ($`\lambda`$)1)
+
+</td> <td>
+
+계수($`I_u`$)
+
+</td></tr><tr> <td> 1년 이하 </td> <td> 0.52 </td></tr><tr> <td> 1년 초과 </td> <td>
+
+$`I_{\omega} = 0.48 + 0.09 \ln(T_{\omega})`$ $`T_{\omega} = \frac{1}{1 - P^{\frac{1}{N}}}`$ 여기서, $`I_{\omega}`$ : 재현기간에 따른 중요도계수$`T_{\omega}`$ : 재현기간(년)$`N`$ : 가시설물의 존치기간(년)$`F`$ : 비초과 확률(60%)
+
+</td></tr><tr> <td colspan="2"> 1) 시공기간은 외장재 설치를 포함한 각 독립적인 구조체의 최초의 구축부터 구조적인 완공까지의 시간 간격으로 고려해야 함.  </td></tr></tbody></table>
 
 (4) 외장재가 설치되지 않은 구조물에 적용하는 풍하중은 다음의 사항을 검토하여야 한다.
 

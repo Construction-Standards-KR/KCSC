@@ -128,7 +128,19 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 (3) 여러 강재의 $`R_x`$ 및 $`R_i`$값은 표 3.2-1과 같다. 만약 규정된 강재등급에 대한 요구조건에 따라서 비슷한 재질 및 크기의 표본에 대해 수행된 실험으로 결정된 값이라면 다른 $`R_x`$ 및 $`R_i`$ 값을 사용할 수 있다.
 
-<table><caption>표 3.2-1 강재의 종류별 <code>R_y</code> 및 <code>R_z</code> 값 </caption><tbody><tr> <td colspan="2"> 적용 </td> <td> <code>R_y</code> </td> <td> <code>R_z</code> </td></tr><tr> <td rowspan="3"> 구조용 압연형강  및 냉간가공재 </td> <td> KS D 3503 SS275 KS D 3530 SSC275 KS D 3558 SWH275 KS D 3632 SNT275, SNT355 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3515 SM275, SM355, SM420 KS D 3864 SNRT295E,  SNRT275A,SNRT355A </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3861 SN275, SN355 KS D 3866 SHN275, SHN355, SHN460 </td> <td> 1.1 </td> <td> 1.1 </td></tr><tr> <td rowspan="3"> 플레이트 </td> <td> KS D 3503 SS275 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3515 SM355, SM355TMC,                 SM420, SM420TMC,                  SM460, SM460TMC, KS D 3529 SMA275, SMA355 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3861 SN275, SN355 KS D 5994 HSA650 </td> <td> 1.1 </td> <td> 1.1 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;2&#45;1 강재의 종류별 $`R_y`$ 및 $`R_z`$ 값
+
+</caption><tbody><tr> <td colspan="2"> 적용 </td> <td>
+
+$`R_y`$
+
+</td> <td>
+
+$`R_z`$
+
+</td></tr><tr> <td rowspan="3"> 구조용 압연형강  및 냉간가공재 </td> <td> KS D 3503 SS275 KS D 3530 SSC275 KS D 3558 SWH275 KS D 3632 SNT275, SNT355 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3515 SM275, SM355, SM420 KS D 3864 SNRT295E,  SNRT275A,SNRT355A </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3861 SN275, SN355 KS D 3866 SHN275, SHN355, SHN460 </td> <td> 1.1 </td> <td> 1.1 </td></tr><tr> <td rowspan="3"> 플레이트 </td> <td> KS D 3503 SS275 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3515 SM355, SM355TMC,                 SM420, SM420TMC,                  SM460, SM460TMC, KS D 3529 SMA275, SMA355 </td> <td> 1.2 </td> <td> 1.2 </td></tr><tr> <td> KS D 3861 SN275, SN355 KS D 5994 HSA650 </td> <td> 1.1 </td> <td> 1.1 </td></tr></tbody></table>
 
 ### 3.3 후판 단면의 샤르피V노치(CVN)인성 요건
 
@@ -158,7 +170,115 @@ captured_blocks_sha256: "541509035cf73a34955c26e0f52d8a6691a01e61f19069af101744f
 
 ##### 4.1.2.2 내진 조밀단면
 
-<table><caption>표 4.1-1 압축 및 휨요소에 대한 판폭두께비 상한 값</caption><tbody><tr> <td colspan="2" rowspan="2"> 요소 설명 </td> <td rowspan="2"> 판폭 두께비 </td> <td> 판폭두께비 상한값 </td></tr><tr> <td> <code>\lambda_{ps}</code>(내진조밀) </td></tr><tr> <td rowspan="8"> 자 유 돌 출 판 </td> <td> 휨을 받는 압연 및 조립 H형강의 플랜지[a], [c], [e], [f]  </td> <td> <code>b/t</code> </td> <td> <code>0.30\sqrt{E/F_y}</code> </td></tr><tr> <td> 균등압축을 받는 압연 및 조립 H형강의  플랜지[b], [f] </td> <td> <code>b/t</code> </td> <td> <code>0.30\sqrt{E/F_y}</code> </td></tr><tr> <td> 균등압축을 받는  압연 및 조립 H형강의  플랜지[d]  </td> <td> <code>b/t</code> </td> <td> <code>0.38\sqrt{E/F_y}</code> </td></tr><tr> <td> ㄷ형강의 플랜지, 연속으로 접합된 앵글의 다리, 가새 플랜지의 균등압축[c] </td> <td> <code>b/t</code> </td> <td> <code>0.30\sqrt{E/F_y}</code> </td></tr><tr> <td> H파일 단면의 플랜지의 균등압축 </td> <td> <code>b/t</code> </td> <td> <code>0.45\sqrt{E/F_y}</code> </td></tr><tr> <td> 평강  </td> <td> <code>b/t</code> </td> <td> <code>2.5</code> </td></tr><tr> <td> 단일 앵글의 다리, 끼움판을 갖는 더블 앵글의 다리, T형강의 플랜지의 균등압축  </td> <td> <code>b/t</code> </td> <td> <code>0.30\sqrt{E/F_y}</code> </td></tr><tr> <td> 균일압축을 받는 T형강 스템    </td> <td> <code>b/t</code> </td> <td> <code>0.30\sqrt{E/F_y}</code> </td></tr><tr> <td rowspan="5"> 양 연 지 지 판 </td> <td> 달리 지정되지 않는 한 특수 모멘트골조 보의(휨에 의한 압축을 받는) 웨브  </td> <td> <code>h/t_w</code> </td> <td>  <code>2.45\sqrt{E/F_y}</code> </td></tr><tr> <td> 휨에 의한 압축 또는 휨과 압축의 조합력을 받는 웨브[a], [c], [f], [g], [h] </td> <td> <code>h/t_w</code> </td> <td>  <code>C_a \le 0.125</code>[i] <code>3.14\sqrt{\frac{E}{F_y}}(1-1.54C_a)</code> </td></tr><tr> <td>  <code>C_a &gt; 0.125</code>[i]  <code>1.12\sqrt{\frac{E}{F_y}}(2.33-C_a)\ge 1.49\sqrt{\frac{E}{F_y}}</code> </td> <td>   </td> <td>   </td></tr><tr> <td> 축력에 의한 압축, 축력과 휨에 의한 압축, 또는 휨에 의한 압축을 받는 원형강관[c]  </td> <td> <code>D/t</code> </td> <td>  <code>0.044E/F_y</code> </td></tr><tr> <td> 축력에 의한 압축, 축력과 휨에 의한 압축, 또는 휨에 의한 압축을 받는 직사각형 강관[c] </td> <td> <code>b/t</code> 또는 <code>h/t_w</code> </td> <td>  <code>0.64\sqrt{E/F_y}</code> </td></tr><tr> <td colspan="4"> [a] 4.3의 특수모멘트골조, 4.10의 특수강판전단벽의 보에 요구됨. [b] 식 (4.3.5-1)의 비가 2.0 이하인 경우 4.3의 특수모멘트골조 기둥에 요구됨. 식 (4.3.5-1)의 비가 2.0보다 큰 경우, KDS 14 31 10 표 4.2-2의 <code>\lambda_r</code>의 사용을 허용함. [c] 4.6의 특수중심가새골조의 기둥 및 가새와 4.7의 보통중심가새골조의 가새에 요구됨.   [d] 4.8의 편심가새골조 기둥은 KDS 14 31 10 표 4.2-2의 <code>\lambda_r</code>를 사용하는 것을 허용함. [e] 4.8의 편심가새골조의 링크에 대한 요구조건; 단, 링크길이가 <code>1.6M_c/V_c</code> 이하인 플랜지의 경우 KDS 14 31 10 표 4.2-2의 <code>\lambda_r</code>을 사용하는 것을 허용함.  [f] 4.9의 좌굴방지가새골조의 보와 기둥에 대한 요구조건 [g] 4.10의 특수강판전단벽 기둥에 대한 요구조건 [h] 4.8의 편심가새골조의 기둥; 링크길이가 <code>1.6M_c/V_c</code> 이하인 편심가새골조의 웨브에 대해서는, 아래의 <code>\lambda_p</code>를 사용하는 것을 허용함.  <code>C_a \le 0.125</code>, <code>\lambda_p = 3.76\sqrt{\frac{E}{F_y}}(1-2.75C_a)</code>,   <code>C_a &gt; 0.125</code>, <code>\lambda_p = 1.12\sqrt{\frac{E}{F_y}}(2.33-C_a) \ge 1.49\sqrt{\frac{E}{F_y}}</code> [i] <code>C_a = \frac{P_u}{\phi_c P_y}</code>(여기서, <code>P_u</code> : 소요압축강도 (N),  <code>P_y</code> : 압축항복강도 (N),  <code>\phi_c</code>=0.90) </td></tr></tbody></table>
+<table><caption>표 4.1-1 압축 및 휨요소에 대한 판폭두께비 상한 값</caption><tbody><tr> <td colspan="2" rowspan="2"> 요소 설명 </td> <td rowspan="2"> 판폭 두께비 </td> <td> 판폭두께비 상한값 </td></tr><tr> <td>
+
+$`\lambda_{ps}`$(내진조밀)
+
+</td></tr><tr> <td rowspan="8"> 자 유 돌 출 판 </td> <td> 휨을 받는 압연 및 조립 H형강의 플랜지[a], [c], [e], [f]  </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.30\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> 균등압축을 받는 압연 및 조립 H형강의  플랜지[b], [f] </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.30\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> 균등압축을 받는  압연 및 조립 H형강의  플랜지[d]  </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.38\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> ㄷ형강의 플랜지, 연속으로 접합된 앵글의 다리, 가새 플랜지의 균등압축[c] </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.30\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> H파일 단면의 플랜지의 균등압축 </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.45\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> 평강  </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`2.5`$
+
+</td></tr><tr> <td> 단일 앵글의 다리, 끼움판을 갖는 더블 앵글의 다리, T형강의 플랜지의 균등압축  </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.30\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> 균일압축을 받는 T형강 스템    </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`0.30\sqrt{E/F_y}`$
+
+</td></tr><tr> <td rowspan="5"> 양 연 지 지 판 </td> <td> 달리 지정되지 않는 한 특수 모멘트골조 보의(휨에 의한 압축을 받는) 웨브  </td> <td>
+
+$`h/t_w`$
+
+</td> <td>
+
+$`2.45\sqrt{E/F_y}`$
+
+</td></tr><tr> <td> 휨에 의한 압축 또는 휨과 압축의 조합력을 받는 웨브[a], [c], [f], [g], [h] </td> <td>
+
+$`h/t_w`$
+
+</td> <td>
+
+$`C_a \le 0.125`$&#91;i&#93; $`3.14\sqrt{\frac{E}{F_y}}(1-1.54C_a)`$
+
+</td></tr><tr> <td>
+
+$`C_a > 0.125`$&#91;i&#93; $`1.12\sqrt{\frac{E}{F_y}}(2.33-C_a)\ge 1.49\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>   </td> <td>   </td></tr><tr> <td> 축력에 의한 압축, 축력과 휨에 의한 압축, 또는 휨에 의한 압축을 받는 원형강관[c]  </td> <td>
+
+$`D/t`$
+
+</td> <td>
+
+$`0.044E/F_y`$
+
+</td></tr><tr> <td> 축력에 의한 압축, 축력과 휨에 의한 압축, 또는 휨에 의한 압축을 받는 직사각형 강관[c] </td> <td>
+
+$`b/t`$ 또는 $`h/t_w`$
+
+</td> <td>
+
+$`0.64\sqrt{E/F_y}`$
+
+</td></tr><tr> <td colspan="4">
+
+&#91;a&#93; 4&#46;3의 특수모멘트골조, 4&#46;10의 특수강판전단벽의 보에 요구됨&#46; &#91;b&#93; 식 (4&#46;3&#46;5&#45;1)의 비가 2&#46;0 이하인 경우 4&#46;3의 특수모멘트골조 기둥에 요구됨&#46; 식 (4&#46;3&#46;5&#45;1)의 비가 2&#46;0보다 큰 경우, KDS 14 31 10 표 4&#46;2&#45;2의 $`\lambda_r`$의 사용을 허용함&#46; &#91;c&#93; 4&#46;6의 특수중심가새골조의 기둥 및 가새와 4&#46;7의 보통중심가새골조의 가새에 요구됨&#46; &#91;d&#93; 4&#46;8의 편심가새골조 기둥은 KDS 14 31 10 표 4&#46;2&#45;2의 $`\lambda_r`$를 사용하는 것을 허용함&#46; &#91;e&#93; 4&#46;8의 편심가새골조의 링크에 대한 요구조건; 단, 링크길이가 $`1.6M_c/V_c`$ 이하인 플랜지의 경우 KDS 14 31 10 표 4&#46;2&#45;2의 $`\lambda_r`$을 사용하는 것을 허용함&#46; &#91;f&#93; 4&#46;9의 좌굴방지가새골조의 보와 기둥에 대한 요구조건 &#91;g&#93; 4&#46;10의 특수강판전단벽 기둥에 대한 요구조건 &#91;h&#93; 4&#46;8의 편심가새골조의 기둥; 링크길이가 $`1.6M_c/V_c`$ 이하인 편심가새골조의 웨브에 대해서는, 아래의 $`\lambda_p`$를 사용하는 것을 허용함&#46; $`C_a \le 0.125`$, $`\lambda_p = 3.76\sqrt{\frac{E}{F_y}}(1-2.75C_a)`$, $`C_a > 0.125`$, $`\lambda_p = 1.12\sqrt{\frac{E}{F_y}}(2.33-C_a) \ge 1.49\sqrt{\frac{E}{F_y}}`$ &#91;i&#93; $`C_a = \frac{P_u}{\phi_c P_y}`$(여기서, $`P_u`$ : 소요압축강도 (N), $`P_y`$ : 압축항복강도 (N), $`\phi_c`$&#61;0&#46;90)
+
+</td></tr></tbody></table>
 
 (1) 이 기준에 의해 내진 조밀단면이 요구될 때, 지진력저항시스템의 부재는 웨브와 연속적으로 접합된 플랜지로 이루어져야 하며, 압축 및 휨요소의 판폭두께비는 이의 한계 판폭두께비 $`\lambda_{ps}`$를 초과해서는 안 된다.(표 4.1-1 참조)
 

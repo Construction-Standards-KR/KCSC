@@ -716,7 +716,23 @@ $$
 
 $`\bar{k}`$ = 표 4.11.1에 규정된 보강재의 좌굴계수
 
-<table><caption>표 4.11-1 아치의 보강재 세장비</caption><tbody><tr> <td> 조건 </td> <td> <code>\bar{k}</code> </td> <td> <code>I_s</code> </td></tr><tr> <td> 수평보강재가 없는 경우 </td> <td> 1.25 </td> <td> - </td></tr><tr> <td> 수평보강재가 1단인 경우 </td> <td> 1.88 </td> <td> <code>l_a = 0.75 D_{\bar{c}w}^s</code> </td></tr><tr> <td> 수평보강재가 2단인 경우 </td> <td> 2.51 </td> <td> <code>l_a = 2.2 D_{\bar{c}w}^s</code> </td></tr></tbody></table>
+<table><caption>표 4.11-1 아치의 보강재 세장비</caption><tbody><tr> <td> 조건 </td> <td>
+
+$`\bar{k}`$
+
+</td> <td>
+
+$`I_s`$
+
+</td></tr><tr> <td> 수평보강재가 없는 경우 </td> <td> 1.25 </td> <td> - </td></tr><tr> <td> 수평보강재가 1단인 경우 </td> <td> 1.88 </td> <td>
+
+$`l_a = 0.75 D_{\bar{c}w}^s`$
+
+</td></tr><tr> <td> 수평보강재가 2단인 경우 </td> <td> 2.51 </td> <td>
+
+$`l_a = 2.2 D_{\bar{c}w}^s`$
+
+</td></tr></tbody></table>
 
 (2) 보강재가 부착된 복부판 표면을 기준으로 한 보강재의 단면2차 모멘트는 표 4.11-1에 규정된 값 이상이어야 한다.
 

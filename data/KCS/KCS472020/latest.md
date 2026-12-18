@@ -446,7 +446,19 @@ $`f_{ct}`$ = $`f_{ck}`$ + 2.33s - 3.5 (MPa)
 
 라. 콘크리트 압축강도의 표준편차를 모를 때, 또는 압축강도의 시험횟수가 15회 미만인 경우 콘크리트의 배합강도는 표 2.1-2에 따른다.
 
-<table><caption>표 2.1-2 압축강도의 시험횟수가 15회 미만인 경우의 배합강도</caption><tbody><tr> <td> 설계기준강도 <code>f_{cd}</code>(㎫) </td> <td> 배합강도 <code>f_{c1}</code>(㎫) </td></tr><tr> <td> 21 미만 21 이상  35 이하 35 초과 </td> <td>    <code>f_{cd}</code> + 7     <code>f_{cd}</code> + 8.5    <code>f_{cd}</code> + 10 </td></tr></tbody></table>
+<table><caption>표 2.1-2 압축강도의 시험횟수가 15회 미만인 경우의 배합강도</caption><tbody><tr> <td>
+
+설계기준강도 $`f_{cd}`$(㎫)
+
+</td> <td>
+
+배합강도 $`f_{c1}`$(㎫)
+
+</td></tr><tr> <td> 21 미만 21 이상  35 이하 35 초과 </td> <td>
+
+   $`f_{cd}`$ &#43; 7    $`f_{cd}`$ &#43; 8&#46;5    $`f_{cd}`$ &#43; 10
+
+</td></tr></tbody></table>
 
 ② 굵은골재의 최대치수
 
@@ -478,7 +490,15 @@ $`f_{ct}`$ = $`f_{ck}`$ + 2.33s - 3.5 (MPa)
 
 ⑧ 배합의 표시는 표 2.1-3과 같이한다.
 
-<table><caption>표 2.1-3 콘크리트의 배합 표시법</caption><tbody><tr> <td rowspan="3"> 굵은골재의 최대치수(㎜) </td> <td rowspan="3"> 슬럼프의 범위 (㎜) </td> <td rowspan="3"> 공기량의 범위 (％) </td> <td rowspan="3"> 물- 시멘트비(W/C) (％) </td> <td rowspan="3"> 잔골 재율 (S/a) (％) </td> <td colspan="7"> 단위량(<code>kg/m^3</code>) </td></tr><tr> <td rowspan="2"> 물 (W) </td> <td rowspan="2"> 시멘트 (C) </td> <td rowspan="2"> 잔골재 (S) </td> <td colspan="2"> 굵은골재(G) </td> <td colspan="2"> 혼화재료 </td></tr><tr> <td> ㎜~㎜ </td> <td> ㎜~㎜ </td> <td> 혼화재 (g) </td> <td> 혼화제 (g) </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="12"> 주 1) 혼화제는 물을 타지 않은 것을 <code>ml/m^3</code>또는 <code>g/m^2</code>으로 표시한다. </td></tr></tbody></table>
+<table><caption>표 2.1-3 콘크리트의 배합 표시법</caption><tbody><tr> <td rowspan="3"> 굵은골재의 최대치수(㎜) </td> <td rowspan="3"> 슬럼프의 범위 (㎜) </td> <td rowspan="3"> 공기량의 범위 (％) </td> <td rowspan="3"> 물- 시멘트비(W/C) (％) </td> <td rowspan="3"> 잔골 재율 (S/a) (％) </td> <td colspan="7">
+
+단위량($`kg/m^3`$)
+
+</td></tr><tr> <td rowspan="2"> 물 (W) </td> <td rowspan="2"> 시멘트 (C) </td> <td rowspan="2"> 잔골재 (S) </td> <td colspan="2"> 굵은골재(G) </td> <td colspan="2"> 혼화재료 </td></tr><tr> <td> ㎜~㎜ </td> <td> ㎜~㎜ </td> <td> 혼화재 (g) </td> <td> 혼화제 (g) </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="12">
+
+주 1) 혼화제는 물을 타지 않은 것을 $`ml/m^3`$또는 $`g/m^2`$으로 표시한다&#46;
+
+</td></tr></tbody></table>
 
 #### 2.1.6 현장시험배합
 
@@ -1448,7 +1468,11 @@ $`f_{ct}`$ = $`f_{ck}`$ + 2.33s - 3.5 (MPa)
 
 라. 온도변화에 따른 고결제 소요량은 표 3.7-1을 참조하되, 숙련된 전문가의 지시를 따른다.
 
-<table><caption>표 3.7-1 온도에 따른 고결제 소요량</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td colspan="4"> 온도 (℃) </td> <td rowspan="2"> 비 고 </td></tr><tr> <td> 5~7 </td> <td> 7~10 </td> <td> 10~20 </td> <td> 20 이상 </td></tr><tr> <td> 자갈면적당 소요량(<code>kg/m^2</code>) </td> <td> 12 </td> <td> 10 </td> <td> 8 </td> <td> 7 </td> <td>   </td></tr></tbody></table>
+<table><caption>표 3.7-1 온도에 따른 고결제 소요량</caption><tbody><tr> <td rowspan="2"> 구분 </td> <td colspan="4"> 온도 (℃) </td> <td rowspan="2"> 비 고 </td></tr><tr> <td> 5~7 </td> <td> 7~10 </td> <td> 10~20 </td> <td> 20 이상 </td></tr><tr> <td>
+
+자갈면적당 소요량($`kg/m^2`$)
+
+</td> <td> 12 </td> <td> 10 </td> <td> 8 </td> <td> 7 </td> <td>   </td></tr></tbody></table>
 
 ③ 궤도자갈고결 작업절차
 

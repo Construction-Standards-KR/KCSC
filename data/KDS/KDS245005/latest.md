@@ -380,7 +380,15 @@ $$
 
 (4) 환경감소계수 $`C_B`$는 콘크리트 구조물의 노출 환경에 따라 표 3.2-1의 값을 표준으로 한다.
 
-<table><caption>표 3.2-1 환경감소계수(<code>C_B</code>)</caption><tbody><tr> <td> 노출 조건 </td> <td> 환경감소계수 <code>C_E</code> </td></tr><tr> <td> 옥내 또는 흙에 접하지 않는 콘크리트 </td> <td> 0.8 </td></tr><tr> <td> 옥외 또는 흙에 접하는 콘크리트 </td> <td> 0.7 </td></tr></tbody></table>
+<table><caption>
+
+표 3&#46;2&#45;1 환경감소계수($`C_B`$)
+
+</caption><tbody><tr> <td> 노출 조건 </td> <td>
+
+환경감소계수 $`C_E`$
+
+</td></tr><tr> <td> 옥내 또는 흙에 접하지 않는 콘크리트 </td> <td> 0.8 </td></tr><tr> <td> 옥외 또는 흙에 접하는 콘크리트 </td> <td> 0.7 </td></tr></tbody></table>
 
 (5) GFRP 보강근을 굽힘 가공하는 경우 직선형에 비하여 설계인장강도는 감소하며, 식 (3.2-6)으로 산정한다.
 
@@ -572,7 +580,39 @@ $$
 
 (1) 일방향 슬래브와 보에 대한 최소두께는 표 5.5-1과 같다. 이 기준은 초기 설계단계에서만 고려하며, 개별 구조물별로 처짐 제한은 별도로 검토하여야 한다.
 
-<table><caption>표 5.5-1 GFRP 보강근을 사용한 프리스트레스되지 않은 보와 일방향 슬래브에 권장되는 최소두께</caption><tbody><tr> <td> 구  분 </td> <td> 단순지지 </td> <td> 1단 연속 </td> <td> 2단 연속 </td> <td> 캔틸레버 </td></tr><tr> <td> 일방향 슬래브 </td> <td> <code>l/13</code> </td> <td> <code>l/17</code> </td> <td> <code>l/22</code> </td> <td> <code>l/5.5</code> </td></tr><tr> <td> 보 </td> <td> <code>l/10</code> </td> <td> <code>l/12</code> </td> <td> <code>l/16</code> </td> <td> <code>l/4</code> </td></tr></tbody></table>
+<table><caption>표 5.5-1 GFRP 보강근을 사용한 프리스트레스되지 않은 보와 일방향 슬래브에 권장되는 최소두께</caption><tbody><tr> <td> 구  분 </td> <td> 단순지지 </td> <td> 1단 연속 </td> <td> 2단 연속 </td> <td> 캔틸레버 </td></tr><tr> <td> 일방향 슬래브 </td> <td>
+
+$`l/13`$
+
+</td> <td>
+
+$`l/17`$
+
+</td> <td>
+
+$`l/22`$
+
+</td> <td>
+
+$`l/5.5`$
+
+</td></tr><tr> <td> 보 </td> <td>
+
+$`l/10`$
+
+</td> <td>
+
+$`l/12`$
+
+</td> <td>
+
+$`l/16`$
+
+</td> <td>
+
+$`l/4`$
+
+</td></tr></tbody></table>
 
 ##### 5.5.3.3 단기 처짐
 

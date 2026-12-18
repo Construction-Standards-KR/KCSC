@@ -188,7 +188,15 @@ $`DL`$            = 케이블 설계수명(년)
 
 $`ADTT_{SL}`$       = 한 방향 한 차로의 일일트럭교통량의 설계수명기간 동안 평균값
 
-<table><caption>표 4.1-1  일정진폭 피로한계값</caption><tbody><tr> <td> 케이블 종류 </td> <td> <code>N_{TH}</code>(ⅹ106) </td> <td> <code>(\Delta F)_{TH}</code>(MPa) </td></tr><tr> <td> 평행연선케이블(parallel strand cable) 평행소선케이블(parallel wire cable) 강봉(epoxy bar) </td> <td> 2.95 2.44 6.51 </td> <td> 110 145 48 </td></tr></tbody></table>
+<table><caption>표 4.1-1  일정진폭 피로한계값</caption><tbody><tr> <td> 케이블 종류 </td> <td>
+
+$`N_{TH}`$(ⅹ106)
+
+</td> <td>
+
+$`(\Delta F)_{TH}`$(MPa)
+
+</td></tr><tr> <td> 평행연선케이블(parallel strand cable) 평행소선케이블(parallel wire cable) 강봉(epoxy bar) </td> <td> 2.95 2.44 6.51 </td> <td> 110 145 48 </td></tr></tbody></table>
 
 (3) 피로한계상태에 대한 케이블 부재의 저항계수는 1.0을 취한다.
 

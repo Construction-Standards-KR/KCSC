@@ -332,9 +332,15 @@ captured_blocks_sha256: "08718fa279c9dd04fc8f44bd40b280e8fd2706b71574c748361f464
 <td>
 식</td>
 <td>
-<code>a</code></td>
+
+$`a`$
+
+</td>
 <td>
-<code>T_1</code></td>
+
+$`T_1`$
+
+</td>
 <td>
 설명</td>
 </tr>
@@ -342,11 +348,17 @@ captured_blocks_sha256: "08718fa279c9dd04fc8f44bd40b280e8fd2706b71574c748361f464
 <td>
 Weibull</td>
 <td>
-<code>\frac{i}{n+1}</code></td>
+
+$`\frac{i}{n+1}`$
+
+</td>
 <td>
 0 </td>
 <td>
-<code>n+1</code></td>
+
+$`n+1`$
+
+</td>
 <td>
 불편초과확률분포형에 적용</td>
 </tr>
@@ -354,11 +366,17 @@ Weibull</td>
 <td>
 Median</td>
 <td>
-<code>\frac{i-0.3175}{n+0.365}</code></td>
+
+$`\frac{i-0.3175}{n+0.365}`$
+
+</td>
 <td>
 0.3175</td>
 <td>
-<code>1.47n+0.5</code></td>
+
+$`1.47n+0.5`$
+
+</td>
 <td>
 중앙초과확률분포형에 적용</td>
 </tr>
@@ -366,11 +384,17 @@ Median</td>
 <td>
 APL</td>
 <td>
-<code>\frac{i-0.35}{n}</code></td>
+
+$`\frac{i-0.35}{n}`$
+
+</td>
 <td>
 ~ 0.35</td>
 <td>
-<code>1.54n</code></td>
+
+$`1.54n`$
+
+</td>
 <td>
 확률가중모멘트에 적용</td>
 </tr>
@@ -378,11 +402,17 @@ APL</td>
 <td>
 Blom</td>
 <td>
-<code>\frac{i-3/8}{n+1/4}</code></td>
+
+$`\frac{i-3/8}{n+1/4}`$
+
+</td>
 <td>
 0.375</td>
 <td>
-<code>1.60n+0.4</code></td>
+
+$`1.60n+0.4`$
+
+</td>
 <td>
 불편정규량에 적용</td>
 </tr>
@@ -390,11 +420,17 @@ Blom</td>
 <td>
 Cunnane</td>
 <td>
-<code>\frac{i-0.40}{n+0.2}</code></td>
+
+$`\frac{i-0.40}{n+0.2}`$
+
+</td>
 <td>
 0.40</td>
 <td>
-<code>1.67n+0.3</code></td>
+
+$`1.67n+0.3`$
+
+</td>
 <td>
 분위불편량에 적용</td>
 </tr>
@@ -402,11 +438,17 @@ Cunnane</td>
 <td>
 Gringorten</td>
 <td>
-<code>\frac{i-0.44}{n+0.12}</code></td>
+
+$`\frac{i-0.44}{n+0.12}`$
+
+</td>
 <td>
 0.44</td>
 <td>
-<code>1.79n+0.2</code></td>
+
+$`1.79n+0.2`$
+
+</td>
 <td>
 Gumbel분포에 대한 최적화에 적용</td>
 </tr>
@@ -414,17 +456,26 @@ Gumbel분포에 대한 최적화에 적용</td>
 <td>
 Hazen</td>
 <td>
-<code>\frac{i-0.5}{n}</code></td>
+
+$`\frac{i-0.5}{n}`$
+
+</td>
 <td>
 0.50</td>
 <td>
-<code>2n</code></td>
+
+$`2n`$
+
+</td>
 <td>
 기본적인 방법</td>
 </tr>
 <tr>
 <td colspan="5">
-주) 여기서, <code>a</code>는 도시 매개변수, <code>T_1</code>은 표본크기 <code>n</code>에서 가장 큰 관측값에 할당된 도시(plotting position)의 재현기간임</td>
+
+주) 여기서, $`a`$는 도시 매개변수, $`T_1`$은 표본크기 $`n`$에서 가장 큰 관측값에 할당된 도시(plotting position)의 재현기간임
+
+</td>
 </tr>
 </tbody>
 </table>

@@ -250,11 +250,179 @@ $$
 
 가. 가시설에 적용하는 강재의 허용응력은 표 3.3-1의 값 이하로 한다.
 
-<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa)</caption><tbody><tr> <td colspan="3"> 종류 </td> <td> SS275, SM275, SHP275, SHP275W </td> <td> SM355, SHP355W </td> <td> 비고 </td></tr><tr> <td colspan="3"> 축방향인장 (순단면) </td> <td> 240 </td> <td> 315 </td> <td> 160×1.5=240 210×1.5=315 </td></tr><tr> <td colspan="3" rowspan="3"> 축방향압축 (총단면) </td> <td> <code>\frac{L}{r} \le 20</code>일 경우 240 </td> <td> <code>\frac{L}{r} \le 16</code>일 경우 315 </td> <td rowspan="3">  <code>L</code>(mm)：유효좌굴장 <code>r</code>(mm)：단면2차반경 </td></tr><tr> <td> <code>20 &lt; \frac{L}{r} \le 90</code>일 경우 <code>240 - 1.5 \left( \frac{L}{r} - 20 \right)</code> </td> <td> <code>16 &lt; \frac{L}{r} \le 80</code>일 경우 <code>315 - 2.2 \left( \frac{L}{r} - 16 \right)</code> </td></tr><tr> <td> <code>\frac{L}{r} &gt; 90</code>일 경우 <code>\left[ \frac{1,900,000}{6,000 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} &gt; 80</code>일 경우 <code>\left[ \frac{1,900,000}{4,500 + \left( \frac{L}{r} \right)^2} \right]</code> </td></tr><tr> <td rowspan="3">   휨 응 력   </td> <td colspan="2"> 인장연 (순단면) </td> <td> 240 </td> <td> 315 </td> <td>   </td></tr><tr> <td colspan="2" rowspan="2"> 압축연 (총단면) </td> <td> <code>\frac{L}{b} \le 4.5 ; 240</code> </td> <td> <code>\frac{L}{b} \le 4.0 ; 315</code> </td> <td rowspan="2"> <code>L</code>：플랜지의 고정점    간 거리 <code>b</code>：압축플랜지 폭 </td></tr><tr> <td> <code>4.5 &lt; \frac{L}{b} \le 30</code> <code>240 - 2.9 \left( \frac{L}{b} - 4.5 \right)</code> </td> <td> <code>4.0 &lt; \frac{L}{b} \le 27</code> <code>315 - 4.3 \left( \frac{L}{b} - 4.0 \right)</code> </td></tr><tr> <td colspan="3"> 전단응력 (총단면) </td> <td> 135 </td> <td> 180 </td> <td>   </td></tr><tr> <td colspan="3"> 지압응력 </td> <td> 360 </td> <td> 465 </td> <td> 강판과 강판 </td></tr><tr> <td colspan="2" rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
+<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa)</caption><tbody><tr> <td colspan="3"> 종류 </td> <td> SS275, SM275, SHP275, SHP275W </td> <td> SM355, SHP355W </td> <td> 비고 </td></tr><tr> <td colspan="3"> 축방향인장 (순단면) </td> <td> 240 </td> <td> 315 </td> <td> 160×1.5=240 210×1.5=315 </td></tr><tr> <td colspan="3" rowspan="3"> 축방향압축 (총단면) </td> <td>
 
-<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa) (계속)</caption><tbody><tr> <td colspan="2"> 종류 </td> <td> SM420 </td> <td> SHP450W </td> <td> SM460 </td> <td> 비고 </td></tr><tr> <td colspan="2"> 축방향인장 (순단면) </td> <td> 365 </td> <td> 395 </td> <td> 405 </td> <td> 245×1.5=365 265×1.5=395 270×1.5=405 </td></tr><tr> <td colspan="2" rowspan="3"> 축방향압축 (총단면) </td> <td> <code>\frac{L}{r} \le 15</code>일 경우 365 </td> <td> <code>\frac{L}{r} \le 14</code>일 경우 395 </td> <td> <code>\frac{L}{r} \le 14</code>일 경우 405 </td> <td rowspan="3"> <code>L</code>(mm)：유효좌굴장 <code>r</code>(mm)：단면2차반경 </td></tr><tr> <td> <code>15 &lt; \frac{L}{r} \le 74</code>일 경우 <code>365 - 2.6\left( \frac{L}{r} - 15 \right)</code> </td> <td> <code>14 &lt; \frac{L}{r} \le 72</code>일 경우 <code>395 - 2.9\left( \frac{L}{r} - 14 \right)</code> </td> <td> <code>14 &lt; \frac{L}{r} \le 70</code>일 경우 <code>405 - 3.0\left( \frac{L}{r} - 14 \right)</code> </td></tr><tr> <td> <code>\frac{L}{r} &gt; 74</code>일 경우 <code>\left[ \frac{1,900,000}{3,500 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} &gt; 72</code>일 경우 <code>\left[ \frac{1,900,000}{3,200 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} &gt; 70</code>일 경우 <code>\left[ \frac{1,900,000}{3,100 + \left( \frac{L}{r} \right)^2} \right]</code> </td></tr><tr> <td rowspan="3">   휨 응 력   </td> <td> 인장연 (순단면) </td> <td> 365 </td> <td> 395 </td> <td> 405 </td> <td>   </td></tr><tr> <td rowspan="2"> 압축연 (총단면) </td> <td> <code>\frac{L}{b} \le 3.6 ; 365</code> </td> <td> <code>\frac{L}{b} \le 3.5 ; 395</code> </td> <td> <code>\frac{L}{b} \le 3.5 ; 405</code> </td> <td rowspan="2"> <code>L</code>：플랜지의 고정점    간 거리 <code>b</code>：압축플랜지 폭 </td></tr><tr> <td> <code>3.6 &lt; \frac{L}{b} \le 27</code> <code>365 - 4.6 \left( \frac{L}{b} - 3.6 \right)</code> </td> <td> <code>3.5 &lt; \frac{L}{b} \le 25</code> <code>395 - 5.5 \left( \frac{L}{b} - 3.5 \right)</code> </td> <td> <code>3.5 &lt; \frac{L}{b} \le 25</code> <code>405 - 5.6 \left( \frac{L}{b} - 3.5 \right)</code> </td></tr><tr> <td colspan="2"> 전단응력 (총단면) </td> <td> 210 </td> <td> 225 </td> <td> 230 </td> <td>   </td></tr><tr> <td colspan="2"> 지압응력 </td> <td> 520 </td> <td> 550 </td> <td> 570 </td> <td> 강판과 강판 </td></tr><tr> <td rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
+$`\frac{L}{r} \le 20`$일 경우 240
 
-<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa) (계속)</caption><tbody><tr> <td colspan="2"> 종류 </td> <td> STP275S </td> <td> STP355S </td> <td> STP450S </td> <td> STP550S </td> <td> 비고 </td></tr><tr> <td colspan="2"> 축방향인장 (순단면) 휨응력인장 </td> <td> 240 </td> <td> 315 </td> <td> 395 </td> <td> 480 </td> <td> 160×1.5=240 210×1.5=315 265×1.5=395 320×1.5=480 </td></tr><tr> <td colspan="2" rowspan="3"> 축방향압축 (총단면) 휨응력압축 </td> <td> <code>\frac{L}{r} \le 20</code>일  경우 240 </td> <td> <code>\frac{L}{r} \le 16</code>일  경우 315 </td> <td> <code>\frac{L}{r} \le 14</code>일  경우 395 </td> <td> <code>\frac{L}{r} \le 13</code>일  경우 480 </td> <td rowspan="3"> <code>L</code>(mm)：유효 좌굴장 <code>r</code>(mm)：단면 2차반경 </td></tr><tr> <td> <code>20 &lt; \frac{L}{r} \le 90</code> 일 경우 <code>240 - 1.5 \left( \frac{L}{r} - 20 \right)</code> </td> <td> <code>16 &lt; \frac{L}{r} \le 80</code> 일 경우 <code>315 - 2.2 \left( \frac{L}{r} - 16 \right)</code> </td> <td> <code>14 &lt; \frac{L}{r} \le 72</code> 일 경우 <code>395 - 2.9 \left( \frac{L}{r} - 14 \right)</code> </td> <td> <code>13 &lt; \frac{L}{r} \le 65</code> 일 경우 <code>480 - 4.0 \left( \frac{L}{r} - 13 \right)</code> </td></tr><tr> <td> <code>\frac{L}{r} &gt; 90</code> 일 경우 <code>\left[ \frac{1,900,000}{6,000 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} \ge 80</code> 일 경우 <code>\left[ \frac{1,900,000}{4,500 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} \ge 72</code> 일 경우 <code>\left[ \frac{1,900,000}{3,200 + \left( \frac{L}{r} \right)^2} \right]</code> </td> <td> <code>\frac{L}{r} \ge 65</code> 일 경우 <code>\left[ \frac{1,900,000}{2,800 + \left( \frac{L}{r} \right)^2} \right]</code> </td></tr><tr> <td colspan="2"> 전단응력 (총단면) </td> <td> 135 </td> <td> 180 </td> <td> 225 </td> <td> 275 </td> <td>   </td></tr><tr> <td colspan="2"> 지압응력 </td> <td> 360 </td> <td> 465 </td> <td> 550 </td> <td> 690 </td> <td>   </td></tr><tr> <td rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
+</td> <td>
+
+$`\frac{L}{r} \le 16`$일 경우 315
+
+</td> <td rowspan="3">
+
+$`L`$(mm)：유효좌굴장 $`r`$(mm)：단면2차반경
+
+</td></tr><tr> <td>
+
+$`20 < \frac{L}{r} \le 90`$일 경우 $`240 - 1.5 \left( \frac{L}{r} - 20 \right)`$
+
+</td> <td>
+
+$`16 < \frac{L}{r} \le 80`$일 경우 $`315 - 2.2 \left( \frac{L}{r} - 16 \right)`$
+
+</td></tr><tr> <td>
+
+$`\frac{L}{r} > 90`$일 경우 $`\left[ \frac{1,900,000}{6,000 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} > 80`$일 경우 $`\left[ \frac{1,900,000}{4,500 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td></tr><tr> <td rowspan="3">   휨 응 력   </td> <td colspan="2"> 인장연 (순단면) </td> <td> 240 </td> <td> 315 </td> <td>   </td></tr><tr> <td colspan="2" rowspan="2"> 압축연 (총단면) </td> <td>
+
+$`\frac{L}{b} \le 4.5 ; 240`$
+
+</td> <td>
+
+$`\frac{L}{b} \le 4.0 ; 315`$
+
+</td> <td rowspan="2">
+
+$`L`$：플랜지의 고정점 간 거리 $`b`$：압축플랜지 폭
+
+</td></tr><tr> <td>
+
+$`4.5 < \frac{L}{b} \le 30`$ $`240 - 2.9 \left( \frac{L}{b} - 4.5 \right)`$
+
+</td> <td>
+
+$`4.0 < \frac{L}{b} \le 27`$ $`315 - 4.3 \left( \frac{L}{b} - 4.0 \right)`$
+
+</td></tr><tr> <td colspan="3"> 전단응력 (총단면) </td> <td> 135 </td> <td> 180 </td> <td>   </td></tr><tr> <td colspan="3"> 지압응력 </td> <td> 360 </td> <td> 465 </td> <td> 강판과 강판 </td></tr><tr> <td colspan="2" rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
+
+<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa) (계속)</caption><tbody><tr> <td colspan="2"> 종류 </td> <td> SM420 </td> <td> SHP450W </td> <td> SM460 </td> <td> 비고 </td></tr><tr> <td colspan="2"> 축방향인장 (순단면) </td> <td> 365 </td> <td> 395 </td> <td> 405 </td> <td> 245×1.5=365 265×1.5=395 270×1.5=405 </td></tr><tr> <td colspan="2" rowspan="3"> 축방향압축 (총단면) </td> <td>
+
+$`\frac{L}{r} \le 15`$일 경우 365
+
+</td> <td>
+
+$`\frac{L}{r} \le 14`$일 경우 395
+
+</td> <td>
+
+$`\frac{L}{r} \le 14`$일 경우 405
+
+</td> <td rowspan="3">
+
+$`L`$(mm)：유효좌굴장 $`r`$(mm)：단면2차반경
+
+</td></tr><tr> <td>
+
+$`15 < \frac{L}{r} \le 74`$일 경우 $`365 - 2.6\left( \frac{L}{r} - 15 \right)`$
+
+</td> <td>
+
+$`14 < \frac{L}{r} \le 72`$일 경우 $`395 - 2.9\left( \frac{L}{r} - 14 \right)`$
+
+</td> <td>
+
+$`14 < \frac{L}{r} \le 70`$일 경우 $`405 - 3.0\left( \frac{L}{r} - 14 \right)`$
+
+</td></tr><tr> <td>
+
+$`\frac{L}{r} > 74`$일 경우 $`\left[ \frac{1,900,000}{3,500 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} > 72`$일 경우 $`\left[ \frac{1,900,000}{3,200 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} > 70`$일 경우 $`\left[ \frac{1,900,000}{3,100 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td></tr><tr> <td rowspan="3">   휨 응 력   </td> <td> 인장연 (순단면) </td> <td> 365 </td> <td> 395 </td> <td> 405 </td> <td>   </td></tr><tr> <td rowspan="2"> 압축연 (총단면) </td> <td>
+
+$`\frac{L}{b} \le 3.6 ; 365`$
+
+</td> <td>
+
+$`\frac{L}{b} \le 3.5 ; 395`$
+
+</td> <td>
+
+$`\frac{L}{b} \le 3.5 ; 405`$
+
+</td> <td rowspan="2">
+
+$`L`$：플랜지의 고정점 간 거리 $`b`$：압축플랜지 폭
+
+</td></tr><tr> <td>
+
+$`3.6 < \frac{L}{b} \le 27`$ $`365 - 4.6 \left( \frac{L}{b} - 3.6 \right)`$
+
+</td> <td>
+
+$`3.5 < \frac{L}{b} \le 25`$ $`395 - 5.5 \left( \frac{L}{b} - 3.5 \right)`$
+
+</td> <td>
+
+$`3.5 < \frac{L}{b} \le 25`$ $`405 - 5.6 \left( \frac{L}{b} - 3.5 \right)`$
+
+</td></tr><tr> <td colspan="2"> 전단응력 (총단면) </td> <td> 210 </td> <td> 225 </td> <td> 230 </td> <td>   </td></tr><tr> <td colspan="2"> 지압응력 </td> <td> 520 </td> <td> 550 </td> <td> 570 </td> <td> 강판과 강판 </td></tr><tr> <td rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
+
+<table><caption>표 3.3-1 가시설물에 사용되는 강재의 허용응력 (MPa) (계속)</caption><tbody><tr> <td colspan="2"> 종류 </td> <td> STP275S </td> <td> STP355S </td> <td> STP450S </td> <td> STP550S </td> <td> 비고 </td></tr><tr> <td colspan="2"> 축방향인장 (순단면) 휨응력인장 </td> <td> 240 </td> <td> 315 </td> <td> 395 </td> <td> 480 </td> <td> 160×1.5=240 210×1.5=315 265×1.5=395 320×1.5=480 </td></tr><tr> <td colspan="2" rowspan="3"> 축방향압축 (총단면) 휨응력압축 </td> <td>
+
+$`\frac{L}{r} \le 20`$일 경우 240
+
+</td> <td>
+
+$`\frac{L}{r} \le 16`$일 경우 315
+
+</td> <td>
+
+$`\frac{L}{r} \le 14`$일 경우 395
+
+</td> <td>
+
+$`\frac{L}{r} \le 13`$일 경우 480
+
+</td> <td rowspan="3">
+
+$`L`$(mm)：유효 좌굴장 $`r`$(mm)：단면 2차반경
+
+</td></tr><tr> <td>
+
+$`20 < \frac{L}{r} \le 90`$ 일 경우 $`240 - 1.5 \left( \frac{L}{r} - 20 \right)`$
+
+</td> <td>
+
+$`16 < \frac{L}{r} \le 80`$ 일 경우 $`315 - 2.2 \left( \frac{L}{r} - 16 \right)`$
+
+</td> <td>
+
+$`14 < \frac{L}{r} \le 72`$ 일 경우 $`395 - 2.9 \left( \frac{L}{r} - 14 \right)`$
+
+</td> <td>
+
+$`13 < \frac{L}{r} \le 65`$ 일 경우 $`480 - 4.0 \left( \frac{L}{r} - 13 \right)`$
+
+</td></tr><tr> <td>
+
+$`\frac{L}{r} > 90`$ 일 경우 $`\left[ \frac{1,900,000}{6,000 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} \ge 80`$ 일 경우 $`\left[ \frac{1,900,000}{4,500 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} \ge 72`$ 일 경우 $`\left[ \frac{1,900,000}{3,200 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td> <td>
+
+$`\frac{L}{r} \ge 65`$ 일 경우 $`\left[ \frac{1,900,000}{2,800 + \left( \frac{L}{r} \right)^2} \right]`$
+
+</td></tr><tr> <td colspan="2"> 전단응력 (총단면) </td> <td> 135 </td> <td> 180 </td> <td> 225 </td> <td> 275 </td> <td>   </td></tr><tr> <td colspan="2"> 지압응력 </td> <td> 360 </td> <td> 465 </td> <td> 550 </td> <td> 690 </td> <td>   </td></tr><tr> <td rowspan="2"> 용접 강도 </td> <td> 공장 </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td> 모재의 100% </td> <td>   </td></tr><tr> <td> 현장 </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td> 모재의 90% </td> <td>   </td></tr></tbody></table>
 
 주) 1) 엄지말뚝으로 H형강을 사용할 경우에는 KS F 4603(SHP)의 적합한 제품을 사용한다(참조. KCS 21 30 00).
 
@@ -490,7 +658,27 @@ $`f_k`$ : 허용 좌굴응력(MPa)
 
 (5) 경사고임대를 지지하는 블록 또는 말뚝에서의 수동토압에 의한 반력은 주동변위와 수동변위를 고려하여 감소시켜 정하여야 한다.
 
-<table><caption>표 3.3-5  지반 종류별 예상 수동토압</caption><tbody><tr> <td> 지반 종류 </td> <td> 예상 수동토압(<code>P'_p</code>) </td></tr><tr> <td> 매립토, 퇴적토 </td> <td> (1/2)<code>P_p</code> </td></tr><tr> <td> 풍화토, 풍화암 </td> <td> (2/3)<code>P_p</code> </td></tr><tr> <td> 연암 이상 </td> <td> <code>P_p</code> </td></tr><tr> <td colspan="2"> <code>P_p</code> : Rankine 또는 Coulomb 이론에 의한 수동토압 </td></tr></tbody></table>
+<table><caption>표 3.3-5  지반 종류별 예상 수동토압</caption><tbody><tr> <td> 지반 종류 </td> <td>
+
+예상 수동토압($`P'_p`$)
+
+</td></tr><tr> <td> 매립토, 퇴적토 </td> <td>
+
+(1/2)$`P_p`$
+
+</td></tr><tr> <td> 풍화토, 풍화암 </td> <td>
+
+(2/3)$`P_p`$
+
+</td></tr><tr> <td> 연암 이상 </td> <td>
+
+$`P_p`$
+
+</td></tr><tr> <td colspan="2">
+
+$`P_p`$ : Rankine 또는 Coulomb 이론에 의한 수동토압
+
+</td></tr></tbody></table>
 
 (6) 경사고임대 지지체의 수동토압은 흙막이 벽체의 주동변위 이내의 수동변위에 해당하는 수동토압을 사용하는 것을 원칙으로 설계하여야 한다.
 

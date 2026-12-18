@@ -204,7 +204,15 @@ STS 304 동등이상의 내식성을 가지는 제품은 KS D 0238에 의거 공
 
 (4) 도면 및 공사시방서에서 철물의 규격에 대해 따로 정한 바가 없을 때에는 석재 쌓기 공사의 경우는 표 2.2-2를 표준으로 하고 방청처리한다.
 
-<table><caption>표 2.2-2 철물 규격(최소규격, 단위：mm)</caption><tbody><tr> <td colspan="2"> 봉강(棒鋼) </td></tr><tr> <td> 촉 </td> <td> 꺾쇠 </td></tr><tr> <td> <code>\phi</code>9 또는 D10 </td> <td> <code>\phi</code>9 또는 D10 </td></tr><tr> <td> 길이 100 </td> <td> 적용길이 150 </td></tr></tbody></table>
+<table><caption>표 2.2-2 철물 규격(최소규격, 단위：mm)</caption><tbody><tr> <td colspan="2"> 봉강(棒鋼) </td></tr><tr> <td> 촉 </td> <td> 꺾쇠 </td></tr><tr> <td>
+
+$`\phi`$9 또는 D10
+
+</td> <td>
+
+$`\phi`$9 또는 D10
+
+</td></tr><tr> <td> 길이 100 </td> <td> 적용길이 150 </td></tr></tbody></table>
 
 (5) 도면 및 공사시방서에 정한 바가 없을 때에 습식공법 공사의 경우는 표 2.2-3을 표준으로 한다.
 

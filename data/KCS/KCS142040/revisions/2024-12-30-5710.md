@@ -124,7 +124,15 @@ captured_blocks_sha256: "0ee3b2346560864cdc18af819363be391a40e718a053d58989a1123
 
 (8) 호칭강도와 물-결합재비는 적산온도방식에 의해 결정할 수 있다. 이 경우 (4), (5)항에서 규정한 기온보정값($`T_n`$)을 적용하지 않는다.
 
-<table><caption>표 2.2-1 한중 콘크리트 강도의 기온에 따른 보정값(<code>T_n</code>)</caption><tbody><tr> <td> 시멘트 종류 </td> <td> 재령 (일) </td> <td colspan="3"> 콘크리트 타설일로부터 재령(n)일까지의 예상평균기온의 범위(°C) </td></tr><tr> <td rowspan="4"> 보통포틀랜드시멘트 플라이 애시 시멘트 1종 고로 슬래그 시멘트 1종 플라이 애시 시멘트 2종 고로 슬래그 시멘트 2종 </td> <td> 28 </td> <td> - </td> <td> - </td> <td> 0이상 ∼4미만1) </td></tr><tr> <td> 42 </td> <td> - </td> <td> - </td> <td> 0이상 ∼4미만 </td></tr><tr> <td> 56 </td> <td> - </td> <td> 0이상 ∼4미만 </td> <td> - </td></tr><tr> <td> 91 </td> <td> 0이상∼ 4미만 </td> <td> - </td> <td> - </td></tr><tr> <td colspan="2"> 콘크리트 강도의 기온보정값 <code>T_n</code>(MPa) </td> <td> 0 </td> <td> 3 </td> <td> 6 </td></tr><tr> <td colspan="5"> 1) 재령 28일 이내에 품질기준강도가 발현될 수 있도록 초기 및 계속 보온 양생 계획을 수립하여 책임기술자의 승인을 받은 경우에 한함.  </td></tr></tbody></table>
+<table><caption>
+
+표 2&#46;2&#45;1 한중 콘크리트 강도의 기온에 따른 보정값($`T_n`$)
+
+</caption><tbody><tr> <td> 시멘트 종류 </td> <td> 재령 (일) </td> <td colspan="3"> 콘크리트 타설일로부터 재령(n)일까지의 예상평균기온의 범위(°C) </td></tr><tr> <td rowspan="4"> 보통포틀랜드시멘트 플라이 애시 시멘트 1종 고로 슬래그 시멘트 1종 플라이 애시 시멘트 2종 고로 슬래그 시멘트 2종 </td> <td> 28 </td> <td> - </td> <td> - </td> <td> 0이상 ∼4미만1) </td></tr><tr> <td> 42 </td> <td> - </td> <td> - </td> <td> 0이상 ∼4미만 </td></tr><tr> <td> 56 </td> <td> - </td> <td> 0이상 ∼4미만 </td> <td> - </td></tr><tr> <td> 91 </td> <td> 0이상∼ 4미만 </td> <td> - </td> <td> - </td></tr><tr> <td colspan="2">
+
+콘크리트 강도의 기온보정값 $`T_n`$(MPa)
+
+</td> <td> 0 </td> <td> 3 </td> <td> 6 </td></tr><tr> <td colspan="5"> 1) 재령 28일 이내에 품질기준강도가 발현될 수 있도록 초기 및 계속 보온 양생 계획을 수립하여 책임기술자의 승인을 받은 경우에 한함.  </td></tr></tbody></table>
 
 ### 2.3 재료 품질관리
 

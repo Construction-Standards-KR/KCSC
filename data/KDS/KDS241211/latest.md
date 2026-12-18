@@ -92,11 +92,187 @@ $$
 
 (9) 극단상황한계상태조합Ⅰ에서의 활하중계수($`\gamma_{EQ}`$)는 공사별 특별시방에 의해 결정하여야 한다.
 
-<table><caption>표 4.1-1 하중조합과 하중계수 (도로교)</caption><tbody><tr> <td rowspan="2"> 하중   한계상태 하중조합 </td> <td rowspan="2"> DC DD DW EH EV ES EL PS CR SH </td> <td rowspan="2"> LL IM BR PL LS CF </td> <td rowspan="2"> WA BP WP </td> <td rowspan="2"> WS </td> <td rowspan="2"> WL </td> <td rowspan="2"> FR </td> <td rowspan="2"> TU </td> <td rowspan="2"> TG </td> <td rowspan="2"> GD SD </td> <td colspan="5"> 이 하중들은 한 번에 한 가지만 고려 </td></tr><tr> <td> EQ </td> <td colspan="2"> IC </td> <td> CT </td> <td> CV </td></tr><tr> <td> 극한Ⅰ </td> <td> <code>\gamma_p</code> </td> <td> 1.80 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅱ </td> <td> <code>\gamma_p</code> </td> <td> 1.40 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅲ </td> <td> <code>\gamma_p</code> </td> <td> - </td> <td> 1.00 </td> <td> 1.40 </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅳ -  EH, EV, ES, DW DC만 고려 </td> <td> <code>\gamma_p</code> </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅴ </td> <td> <code>\gamma_p</code> </td> <td> 1.40 </td> <td> 1.00 </td> <td> 0.40 </td> <td> 1.0 </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅰ </td> <td> <code>\gamma_p</code> </td> <td> <code>\gamma_{EQ}</code> </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅱ </td> <td> <code>\gamma_p</code> </td> <td> 0.50 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td colspan="2"> 1.00 </td> <td> 1.00 </td></tr><tr> <td> 사용Ⅰ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 0.30 </td> <td> 1.0 </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용Ⅱ </td> <td> 1.00 </td> <td> 1.30 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용Ⅲ </td> <td> 1.00 </td> <td> 0.80 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용IV </td> <td> 1.00 </td> <td> - </td> <td> 1.00 </td> <td> 0.70 </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용V </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 0.50 </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td> <td> - </td></tr><tr> <td> 피로 - LL, IM &amp; CF만 고려 </td> <td> - </td> <td> 0.75 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr></tbody></table>
+<table><caption>표 4.1-1 하중조합과 하중계수 (도로교)</caption><tbody><tr> <td rowspan="2"> 하중   한계상태 하중조합 </td> <td rowspan="2"> DC DD DW EH EV ES EL PS CR SH </td> <td rowspan="2"> LL IM BR PL LS CF </td> <td rowspan="2"> WA BP WP </td> <td rowspan="2"> WS </td> <td rowspan="2"> WL </td> <td rowspan="2"> FR </td> <td rowspan="2"> TU </td> <td rowspan="2"> TG </td> <td rowspan="2"> GD SD </td> <td colspan="5"> 이 하중들은 한 번에 한 가지만 고려 </td></tr><tr> <td> EQ </td> <td colspan="2"> IC </td> <td> CT </td> <td> CV </td></tr><tr> <td> 극한Ⅰ </td> <td>
 
-<table><caption>표 4.1(철)-1 하중조합과 하중계수 (철도교)</caption><tbody><tr> <td rowspan="2"> 하중           한계상태 하중조합 </td> <td rowspan="2"> DC DD DW EH EV ES EL PS CR SH </td> <td rowspan="2"> LL IM PL LS </td> <td rowspan="2"> WA BP WP </td> <td rowspan="2"> WS </td> <td rowspan="2"> WL </td> <td rowspan="2"> TU </td> <td rowspan="2"> TG </td> <td rowspan="2"> GD SD </td> <td rowspan="2"> CF (LF) </td> <td rowspan="2"> SB LR </td> <td colspan="5"> 이 하중들은 한 번에 한 가지만 고려 </td></tr><tr> <td> EQ </td> <td> IC </td> <td> CT </td> <td> CV </td> <td> DR </td></tr><tr> <td> 극한Ⅰ </td> <td> <code>\gamma_p</code> </td> <td> 1.85 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> 1.35 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅱ </td> <td> <code>\gamma_p</code> </td> <td> 1.40 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> 1.35 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅲ </td> <td> <code>\gamma_p</code> </td> <td> - </td> <td> 1.00 </td> <td> 1.35 </td> <td> - </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅳ -  EH, EV, ES, DW DC만 고려 </td> <td> <code>\gamma_p</code> </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅴ </td> <td> <code>\gamma_p</code> </td> <td> 1.40 </td> <td> 1.00 </td> <td> 0.70 </td> <td> 1.35 </td> <td> 0.50/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> 1.35 </td> <td> 1.40 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅰ </td> <td> <code>\gamma_p</code> </td> <td> <code>\gamma_{EQ}</code> </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅱ </td> <td> <code>\gamma_p</code> </td> <td> 0.50 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td></tr><tr> <td> 극단상황Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td></tr><tr> <td> 사용Ⅰ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 0.30 </td> <td> 1.0 </td> <td> 1.00/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용Ⅱ </td> <td> 1.00 </td> <td> 1.30 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> - </td> <td> 1.30 </td> <td> 1.30 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00/ 1.20 </td> <td> <code>\gamma_{TG}</code> </td> <td> <code>\gamma_{2D}</code> </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용IV </td> <td> 1.00 </td> <td> - </td> <td> 1.00 </td> <td> 0.70 </td> <td> - </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용V </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 0.50 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 피로 - LL, IM &amp; CF만 고려 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr></tbody></table>
+$`\gamma_p`$
 
-<table><caption>표 4.1-2 <code>\gamma_p</code>에 관한 하중계수</caption><tbody><tr> <td rowspan="2"> 하중의 종류 </td> <td colspan="2"> 하중계수 </td></tr><tr> <td> 최대 </td> <td> 최소 </td></tr><tr> <td>  DC : 구조부재와 비구조적 부착물 </td> <td> 1.25 1.50(극한한계상태 조합IV에서만) </td> <td> 0.90 </td></tr><tr> <td>  DD : 말뚝부마찰력 </td> <td> 1.80 </td> <td> 0.45 </td></tr><tr> <td>  DW : 포장(도로교), 자갈도상(철도교)과 시설물 </td> <td> 1.50 </td> <td> 0.65 </td></tr><tr> <td>  EH : 수평토압  주동  정지 </td> <td>   1.50 1.35 </td> <td>   0.90 0.90 </td></tr><tr> <td>  EV : 연직토압  전체 안정성  옹벽 및 교대  강성 암거 (예, 콘크리트 박스)  뼈대형 강성구조물 (예, 라멘형)  연성 암거 (예, 파형강관)  박스형 연성 강재암거 </td> <td>   1.00 1.35 1.30 1.35 1.95 1.50 </td> <td>   - 1.00 0.90 0.90 0.90 0.90 </td></tr><tr> <td>  ES : 상재토하중 </td> <td> 1.50 </td> <td> 0.75 </td></tr><tr> <td>  EL : 시공중 발생하는 구속응력 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td>  PS : 프리스트레스힘  세그멘탈콘크리트교량의 상부, 하부구조  비세그멘탈콘크리트교량 상부구조  비세그멘탈콘크리트교량 하부구조   - <code>I_\eta</code>를 사용하는 경우   - <code>I_{effective}</code>를 사용하는 경우  강재 하부구조 </td> <td colspan="2">   1.0 1.0   0.5 1.0 1.0 </td></tr><tr> <td>  CR, SH : 크리프, 건조수축  세그멘탈콘크리트교량의 상부,하부구조  비세그멘탈콘크리트교량 상부구조  비세그멘탈콘크리트교량 하부구조   - <code>I_\eta</code>를 사용하는 경우   - <code>I_{effective}</code>를 사용하는 경우  강재 하부구조 </td> <td colspan="2">   DC에 대한 <code>\gamma_p</code>사용 1.0   0.5 1.0 1.0 </td></tr></tbody></table>
+</td> <td> 1.80 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅱ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 1.40 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅲ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> - </td> <td> 1.00 </td> <td> 1.40 </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅳ -  EH, EV, ES, DW DC만 고려 </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극한Ⅴ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 1.40 </td> <td> 1.00 </td> <td> 0.40 </td> <td> 1.0 </td> <td> 1.00 </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅰ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td>
+
+$`\gamma_{EQ}`$
+
+</td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅱ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 0.50 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td colspan="2"> 1.00 </td> <td> 1.00 </td></tr><tr> <td> 사용Ⅰ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 0.30 </td> <td> 1.0 </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용Ⅱ </td> <td> 1.00 </td> <td> 1.30 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용Ⅲ </td> <td> 1.00 </td> <td> 0.80 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용IV </td> <td> 1.00 </td> <td> - </td> <td> 1.00 </td> <td> 0.70 </td> <td> - </td> <td> 1.00 </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr><tr> <td> 사용V </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 0.50 </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td> <td> - </td></tr><tr> <td> 피로 - LL, IM &amp; CF만 고려 </td> <td> - </td> <td> 0.75 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td colspan="2"> - </td> <td> - </td></tr></tbody></table>
+
+<table><caption>표 4.1(철)-1 하중조합과 하중계수 (철도교)</caption><tbody><tr> <td rowspan="2"> 하중           한계상태 하중조합 </td> <td rowspan="2"> DC DD DW EH EV ES EL PS CR SH </td> <td rowspan="2"> LL IM PL LS </td> <td rowspan="2"> WA BP WP </td> <td rowspan="2"> WS </td> <td rowspan="2"> WL </td> <td rowspan="2"> TU </td> <td rowspan="2"> TG </td> <td rowspan="2"> GD SD </td> <td rowspan="2"> CF (LF) </td> <td rowspan="2"> SB LR </td> <td colspan="5"> 이 하중들은 한 번에 한 가지만 고려 </td></tr><tr> <td> EQ </td> <td> IC </td> <td> CT </td> <td> CV </td> <td> DR </td></tr><tr> <td> 극한Ⅰ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 1.85 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> 1.35 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅱ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 1.40 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> 1.35 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅲ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> - </td> <td> 1.00 </td> <td> 1.35 </td> <td> - </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅳ -  EH, EV, ES, DW DC만 고려 </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 0.50/ 1.20 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극한Ⅴ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 1.40 </td> <td> 1.00 </td> <td> 0.70 </td> <td> 1.35 </td> <td> 0.50/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> 1.35 </td> <td> 1.40 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅰ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td>
+
+$`\gamma_{EQ}`$
+
+</td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 극단상황Ⅱ </td> <td>
+
+$`\gamma_p`$
+
+</td> <td> 0.50 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td></tr><tr> <td> 극단상황Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.00 </td></tr><tr> <td> 사용Ⅰ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> 0.30 </td> <td> 1.0 </td> <td> 1.00/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용Ⅱ </td> <td> 1.00 </td> <td> 1.30 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> - </td> <td> 1.30 </td> <td> 1.30 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용Ⅲ </td> <td> 1.00 </td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> 1.00/ 1.20 </td> <td>
+
+$`\gamma_{TG}`$
+
+</td> <td>
+
+$`\gamma_{2D}`$
+
+</td> <td> 1.00 </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용IV </td> <td> 1.00 </td> <td> - </td> <td> 1.00 </td> <td> 0.70 </td> <td> - </td> <td> 1.00/ 1.20 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 사용V </td> <td> 1.00 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 0.50 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr><tr> <td> 피로 - LL, IM &amp; CF만 고려 </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> 1.0 </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td> <td> - </td></tr></tbody></table>
+
+<table><caption>
+
+표 4&#46;1&#45;2 $`\gamma_p`$에 관한 하중계수
+
+</caption><tbody><tr> <td rowspan="2"> 하중의 종류 </td> <td colspan="2"> 하중계수 </td></tr><tr> <td> 최대 </td> <td> 최소 </td></tr><tr> <td>  DC : 구조부재와 비구조적 부착물 </td> <td> 1.25 1.50(극한한계상태 조합IV에서만) </td> <td> 0.90 </td></tr><tr> <td>  DD : 말뚝부마찰력 </td> <td> 1.80 </td> <td> 0.45 </td></tr><tr> <td>  DW : 포장(도로교), 자갈도상(철도교)과 시설물 </td> <td> 1.50 </td> <td> 0.65 </td></tr><tr> <td>  EH : 수평토압  주동  정지 </td> <td>   1.50 1.35 </td> <td>   0.90 0.90 </td></tr><tr> <td>  EV : 연직토압  전체 안정성  옹벽 및 교대  강성 암거 (예, 콘크리트 박스)  뼈대형 강성구조물 (예, 라멘형)  연성 암거 (예, 파형강관)  박스형 연성 강재암거 </td> <td>   1.00 1.35 1.30 1.35 1.95 1.50 </td> <td>   - 1.00 0.90 0.90 0.90 0.90 </td></tr><tr> <td>  ES : 상재토하중 </td> <td> 1.50 </td> <td> 0.75 </td></tr><tr> <td>  EL : 시공중 발생하는 구속응력 </td> <td> 1.0 </td> <td> 1.0 </td></tr><tr> <td>
+
+ PS : 프리스트레스힘  세그멘탈콘크리트교량의 상부, 하부구조  비세그멘탈콘크리트교량 상부구조  비세그멘탈콘크리트교량 하부구조   &#45; $`I_\eta`$를 사용하는 경우   &#45; $`I_{effective}`$를 사용하는 경우  강재 하부구조
+
+</td> <td colspan="2">   1.0 1.0   0.5 1.0 1.0 </td></tr><tr> <td>
+
+ CR, SH : 크리프, 건조수축  세그멘탈콘크리트교량의 상부,하부구조  비세그멘탈콘크리트교량 상부구조  비세그멘탈콘크리트교량 하부구조   &#45; $`I_\eta`$를 사용하는 경우   &#45; $`I_{effective}`$를 사용하는 경우  강재 하부구조
+
+</td> <td colspan="2">
+
+  DC에 대한 $`\gamma_p`$사용 1&#46;0   0&#46;5 1&#46;0 1&#46;0
+
+</td></tr></tbody></table>
 
 #### 4.1.2 가설 시 하중에 대한 하중계수
 

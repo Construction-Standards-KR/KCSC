@@ -74,7 +74,19 @@ captured_blocks_sha256: "d589af0588259898a7b7bc8559377690f1d0e90fae7c8bf405c3209
 
 (1)철근 배치에 관한 허용 오차는 표 3.5-1의 값으로 하여야 한다.
 
-<table><caption>표 3.5-1  철근배치에 관한 시공 허용오차</caption><tbody><tr> <td> 조건 </td> <td> 피복두께와 관련 없는 철근 위치의 허용오차 </td> <td> 피복두께를 결정하는  철근 위치의 허용오차 </td></tr><tr> <td> 바닥판 이외의 부재 </td> <td> 부재 두께의 ±3% 또는 ±30mm 중 작은 값 </td> <td> -<code>\Delta t_{c,dev}</code> </td></tr><tr> <td> 바닥판 </td> <td> ±10mm </td> <td> -<code>\Delta t_{c,dev}</code> </td></tr><tr> <td colspan="3"> 주:<code>\Delta t_{c\cdot dev}</code>는 KDS 24 14 21(4.4.4.3)로, <code>\Delta t_{c\cdot dev}</code>의 값은 기본적으로 10mm이지만 모니터링 항목에 콘크리트의 피복두께 측정을 포함하는 품질보증 시스템을 적용하는 경우에는 <code>\Delta t_{c\cdot dev}</code>를 5mm 이상 10mm 이하의 값을 사용할 수 있다. 모니터링에 매우 정밀한 측정 장치를 사용하는 프리캐스트 부재 등의 경우에는 <code>\Delta t_{c\cdot dev}</code>를 0으로 하거나 10mm 이하의 값을 사용할 수 있다. </td></tr></tbody></table>
+<table><caption>표 3.5-1  철근배치에 관한 시공 허용오차</caption><tbody><tr> <td> 조건 </td> <td> 피복두께와 관련 없는 철근 위치의 허용오차 </td> <td> 피복두께를 결정하는  철근 위치의 허용오차 </td></tr><tr> <td> 바닥판 이외의 부재 </td> <td> 부재 두께의 ±3% 또는 ±30mm 중 작은 값 </td> <td>
+
+&#45;$`\Delta t_{c,dev}`$
+
+</td></tr><tr> <td> 바닥판 </td> <td> ±10mm </td> <td>
+
+&#45;$`\Delta t_{c,dev}`$
+
+</td></tr><tr> <td colspan="3">
+
+주:$`\Delta t_{c\cdot dev}`$는 KDS 24 14 21(4&#46;4&#46;4&#46;3)로, $`\Delta t_{c\cdot dev}`$의 값은 기본적으로 10mm이지만 모니터링 항목에 콘크리트의 피복두께 측정을 포함하는 품질보증 시스템을 적용하는 경우에는 $`\Delta t_{c\cdot dev}`$를 5mm 이상 10mm 이하의 값을 사용할 수 있다&#46; 모니터링에 매우 정밀한 측정 장치를 사용하는 프리캐스트 부재 등의 경우에는 $`\Delta t_{c\cdot dev}`$를 0으로 하거나 10mm 이하의 값을 사용할 수 있다&#46;
+
+</td></tr></tbody></table>
 
 ### 3.6 철근이음
 

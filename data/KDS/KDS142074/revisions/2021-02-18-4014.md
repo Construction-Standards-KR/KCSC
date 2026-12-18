@@ -222,7 +222,19 @@ $`i`$ : 기초의 고정도를 고려한 경간(mm)
 
 ② 고정아치의 경우는 아치 경간$`+`$2$`\times`$최하단 아치 리브 깊이$`\times`$$`\cos\theta`$ ($`\theta`$는 받침부에서 아치 축선의 경사각)
 
-<table><caption>표 4.2-1 계수 <code>\delta</code></caption><tbody><tr> <td> <code>h/l</code> </td> <td> 0.1 </td> <td> 0.15 </td> <td> 0.2 </td> <td> 0.25 </td> <td> 0.3 </td> <td> 0.35 </td> <td> 0.4 </td> <td> 0.45 </td> <td> 0.5 </td></tr><tr> <td> 고정 </td> <td> 0.360 </td> <td> 0.375 </td> <td> 0.396 </td> <td> 0.422 </td> <td> 0.453 </td> <td> 0.495 </td> <td> 0.544 </td> <td> 0.596 </td> <td> 0.648 </td></tr><tr> <td> 1힌지 </td> <td> 0.484 </td> <td> 0.498 </td> <td> 0.514 </td> <td> 0.536 </td> <td> 0.562 </td> <td> 0.591 </td> <td> 0.623 </td> <td> 0.662 </td> <td> 0.706 </td></tr><tr> <td> 2힌지 </td> <td> 0.524 </td> <td> 0.553 </td> <td> 0.594 </td> <td> 0.647 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.915 </td> <td> 1.059 </td></tr><tr> <td> 3힌지 </td> <td> 0.591 </td> <td> 0.610 </td> <td> 0.635 </td> <td> 0.670 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.956 </td> <td> 1.059 </td></tr><tr> <td colspan="10">주) <code>h/l</code>는 아치 경간(<code>i</code>)에 대한 높이(<code>h</code>)의 비 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;2&#45;1 계수 $`\delta`$
+
+</caption><tbody><tr> <td>
+
+$`h/l`$
+
+</td> <td> 0.1 </td> <td> 0.15 </td> <td> 0.2 </td> <td> 0.25 </td> <td> 0.3 </td> <td> 0.35 </td> <td> 0.4 </td> <td> 0.45 </td> <td> 0.5 </td></tr><tr> <td> 고정 </td> <td> 0.360 </td> <td> 0.375 </td> <td> 0.396 </td> <td> 0.422 </td> <td> 0.453 </td> <td> 0.495 </td> <td> 0.544 </td> <td> 0.596 </td> <td> 0.648 </td></tr><tr> <td> 1힌지 </td> <td> 0.484 </td> <td> 0.498 </td> <td> 0.514 </td> <td> 0.536 </td> <td> 0.562 </td> <td> 0.591 </td> <td> 0.623 </td> <td> 0.662 </td> <td> 0.706 </td></tr><tr> <td> 2힌지 </td> <td> 0.524 </td> <td> 0.553 </td> <td> 0.594 </td> <td> 0.647 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.915 </td> <td> 1.059 </td></tr><tr> <td> 3힌지 </td> <td> 0.591 </td> <td> 0.610 </td> <td> 0.635 </td> <td> 0.670 </td> <td> 0.711 </td> <td> 0.781 </td> <td> 0.855 </td> <td> 0.956 </td> <td> 1.059 </td></tr><tr> <td colspan="10">
+
+주) $`h/l`$는 아치 경간($`i`$)에 대한 높이($`h`$)의 비
+
+</td></tr></tbody></table>
 
 ##### 4.2.2.2 좌굴에 대한 검토
 

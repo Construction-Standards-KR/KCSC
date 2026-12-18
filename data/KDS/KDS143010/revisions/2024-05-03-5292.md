@@ -172,7 +172,147 @@ $`w`$ : 플레이트 폭 (용접선 사이의 거리) (mm)
 
 (1) 세장압축요소를 갖는 휨이나 압축단면은 국부좌굴을 고려하여 설계한다.
 
-<table><caption>표 4.1-1 압축요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 요소에 대한 설명 </td> <td rowspan="2"> 폭두 께비 </td> <td colspan="2"> 한계 폭두께비 </td></tr><tr> <td> <code>\lambda_p</code> </td> <td> <code>\lambda_r</code> </td></tr><tr> <td> - 압연 H형강과 ⊏형강 휨부재1)의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 용접 H형강 휨부재의 플랜지 </td> <td> <code>b/t</code> </td> <td> <code>171/\sqrt{F_y}</code> </td> <td> <code>250/\sqrt{(F_y)/k_c}</code>3) </td></tr><tr> <td> - 서로 접한 쌍ㄱ형강의 내민 다리 - 압연형강의 보 또는 기둥에서 돌출된 ㄱ형강 및 플레이트 - 플레이트거더의 보강재 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y}</code> </td></tr><tr> <td> - 큰보, 조립기둥 또는 기타 압축부재에서 돌출된 ㄱ형강 또는 플레이트 - 플레이트거더의 압축 플랜지 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>250/\sqrt{F_y/k_c}</code> </td></tr><tr> <td> - T 형강의 스템 </td> <td> <code>d/t</code> </td> <td> - </td> <td> <code>330/\sqrt{F_y}</code> </td></tr><tr> <td> - 단일 ㄱ형강의 다리, 서로 접하지 않는 쌍 ㄱ형강의 다리 또는 십자단면의 부재와 같이 한쪽 면으로만 단순지지된 비구속 요소 </td> <td> <code>b/t</code> </td> <td> - </td> <td> <code>200/\sqrt{F_y}</code> </td></tr><tr> <td> - 휨 또는 압축을 받고 단면의 두께가 일정한 각형강관의 플랜지 - 파스너열 또는 용접선 사이에 있는 플랜지 덧판과 다이아프램 플레이트 </td> <td> <code>b/t</code> </td> <td> <code>500/\sqrt{F_y}</code> </td> <td> <code>630/\sqrt{F_y}</code> </td></tr><tr> <td> - 연속적인 개구부가 있는 유공 덧판의 비지지폭2) </td> <td> <code>b/t</code> </td> <td>  - </td> <td> <code>830/\sqrt{F_y}</code> </td></tr><tr> <td> - 등분포 압축을 받는 다른 모든 구속 요소 </td> <td> <code>b/t</code> <code>h/t_w</code> </td> <td>  - </td> <td> <code>660/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="2"> - 휨압축부재에서의 복부1) </td> <td> <code>d/t</code> </td> <td>  <code>1,650/\sqrt{F_y}</code> </td> <td> - </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td rowspan="3"> - 휨과 축압축을 함께 받는 부재의 복부 </td> <td rowspan="2"> <code>d/t_w</code> </td> <td>  <code>f_a/F_a \le 0.15</code> 인 경우 <code>\frac{1,650}{\sqrt{F_y}}\left[1-3.74\frac{f_a}{F_y}\right]</code> </td> <td rowspan="2"> - </td></tr><tr> <td>  <code>f_a/F_a &gt; 0.15</code> 인 경우 <code>675/\sqrt{F_y}</code> </td></tr><tr> <td> <code>h/t_w</code> </td> <td> - </td> <td>  <code>2,550/\sqrt{F_y}</code> </td></tr><tr> <td> - 원형강관     ·압축부재   ·휨부재 </td> <td> <code>D/t</code> </td> <td>   <code>23,000/F_y</code> <code>23,000/F_y</code> </td> <td>   - - </td></tr><tr> <td colspan="4"> 주 1) 하이브리드보의 경우, <code>F_y</code> 대신 플랜지의 항복강도<code>F_a</code>를 사용한다.   2) 가장 폭이 큰 구멍이 있는 위치에서 플레이트의 순단면적을 가정한다.   3) <code>h/t &gt; 70</code> 인 경우 <code>k_c = \frac{4.05}{(h/t)^{0.46}}</code> , <code>h/t \le 70</code> 인 경우 <code>k_c = 1.0</code> </td></tr></tbody></table>
+<table><caption>표 4.1-1 압축요소의 폭두께비</caption><tbody><tr> <td rowspan="2"> 요소에 대한 설명 </td> <td rowspan="2"> 폭두 께비 </td> <td colspan="2"> 한계 폭두께비 </td></tr><tr> <td>
+
+$`\lambda_p`$
+
+</td> <td>
+
+$`\lambda_r`$
+
+</td></tr><tr> <td> - 압연 H형강과 ⊏형강 휨부재1)의 플랜지 </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`171/\sqrt{F_y}`$
+
+</td> <td>
+
+$`250/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 용접 H형강 휨부재의 플랜지 </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`171/\sqrt{F_y}`$
+
+</td> <td>
+
+$`250/\sqrt{(F_y)/k_c}`$3)
+
+</td></tr><tr> <td> - 서로 접한 쌍ㄱ형강의 내민 다리 - 압연형강의 보 또는 기둥에서 돌출된 ㄱ형강 및 플레이트 - 플레이트거더의 보강재 </td> <td>
+
+$`b/t`$
+
+</td> <td> - </td> <td>
+
+$`250/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 큰보, 조립기둥 또는 기타 압축부재에서 돌출된 ㄱ형강 또는 플레이트 - 플레이트거더의 압축 플랜지 </td> <td>
+
+$`b/t`$
+
+</td> <td> - </td> <td>
+
+$`250/\sqrt{F_y/k_c}`$
+
+</td></tr><tr> <td> - T 형강의 스템 </td> <td>
+
+$`d/t`$
+
+</td> <td> - </td> <td>
+
+$`330/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 단일 ㄱ형강의 다리, 서로 접하지 않는 쌍 ㄱ형강의 다리 또는 십자단면의 부재와 같이 한쪽 면으로만 단순지지된 비구속 요소 </td> <td>
+
+$`b/t`$
+
+</td> <td> - </td> <td>
+
+$`200/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 휨 또는 압축을 받고 단면의 두께가 일정한 각형강관의 플랜지 - 파스너열 또는 용접선 사이에 있는 플랜지 덧판과 다이아프램 플레이트 </td> <td>
+
+$`b/t`$
+
+</td> <td>
+
+$`500/\sqrt{F_y}`$
+
+</td> <td>
+
+$`630/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 연속적인 개구부가 있는 유공 덧판의 비지지폭2) </td> <td>
+
+$`b/t`$
+
+</td> <td>  - </td> <td>
+
+$`830/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 등분포 압축을 받는 다른 모든 구속 요소 </td> <td>
+
+$`b/t`$ $`h/t_w`$
+
+</td> <td>  - </td> <td>
+
+$`660/\sqrt{F_y}`$
+
+</td></tr><tr> <td rowspan="2"> - 휨압축부재에서의 복부1) </td> <td>
+
+$`d/t`$
+
+</td> <td>
+
+$`1,650/\sqrt{F_y}`$
+
+</td> <td> - </td></tr><tr> <td>
+
+$`h/t_w`$
+
+</td> <td> - </td> <td>
+
+$`2,550/\sqrt{F_y}`$
+
+</td></tr><tr> <td rowspan="3"> - 휨과 축압축을 함께 받는 부재의 복부 </td> <td rowspan="2">
+
+$`d/t_w`$
+
+</td> <td>
+
+$`f_a/F_a \le 0.15`$ 인 경우 $`\frac{1,650}{\sqrt{F_y}}\left[1-3.74\frac{f_a}{F_y}\right]`$
+
+</td> <td rowspan="2"> - </td></tr><tr> <td>
+
+$`f_a/F_a > 0.15`$ 인 경우 $`675/\sqrt{F_y}`$
+
+</td></tr><tr> <td>
+
+$`h/t_w`$
+
+</td> <td> - </td> <td>
+
+$`2,550/\sqrt{F_y}`$
+
+</td></tr><tr> <td> - 원형강관     ·압축부재   ·휨부재 </td> <td>
+
+$`D/t`$
+
+</td> <td>
+
+$`23,000/F_y`$ $`23,000/F_y`$
+
+</td> <td>   - - </td></tr><tr> <td colspan="4">
+
+주 1) 하이브리드보의 경우, $`F_y`$ 대신 플랜지의 항복강도$`F_a`$를 사용한다&#46; 2) 가장 폭이 큰 구멍이 있는 위치에서 플레이트의 순단면적을 가정한다&#46; 3) $`h/t > 70`$ 인 경우 $`k_c = \frac{4.05}{(h/t)^{0.46}}`$ , $`h/t \le 70`$ 인 경우 $`k_c = 1.0`$
+
+</td></tr></tbody></table>
 
 #### 4.1.7 지지점의 비틀림 구속
 

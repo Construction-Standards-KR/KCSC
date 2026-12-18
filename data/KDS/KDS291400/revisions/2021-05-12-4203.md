@@ -686,7 +686,11 @@ captured_blocks_sha256: "2e163a8e0cea3185bd256b917d00d1ae9130658f9dabaa1a9e6431e
 
 가. 고정하중을 산출할 때 재료의 질량은 표 4.1-2의 단위중량을 기준으로 하며 실 질량이 명확한 것은 그 값을 적용한다.
 
-<table><caption>표 4.1-2 재료의 단위중량                                                 (단위 : <code>\mathrm{kN/m}^3</code>)</caption><tbody><tr> <td> 재료 </td> <td> 단위중량 </td> <td> 재료 </td> <td> 단위중량 </td></tr><tr> <td> 강재, 주강, 단강 </td> <td> 77.0 </td> <td> 도상자갈, 쇄석 </td> <td> 19.0 </td></tr><tr> <td> 주철 </td> <td> 71.0 </td> <td> 목재 </td> <td>  8.0 </td></tr><tr> <td> 알루미늄 </td> <td> 27.5 </td> <td> 역청재 (방수용) </td> <td> 11.0 </td></tr><tr> <td> 철근콘크리트 </td> <td> 24.5 </td> <td> 역청포장 </td> <td> 23.0 </td></tr><tr> <td> 무근 콘크리트 </td> <td> 23.0 </td> <td> 석괴포장 </td> <td> 26.0 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 24.5 </td> <td> 벽돌포장 </td> <td> 24.0 </td></tr><tr> <td> 시멘트 모르타르 </td> <td> 21.0 </td> <td> 벽돌 쌓음 </td> <td> 20.0 </td></tr><tr> <td> 석재 </td> <td> 26.0 </td> <td>   </td> <td>   </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;2 재료의 단위중량                                                 (단위 : $`\mathrm{kN/m}^3`$)
+
+</caption><tbody><tr> <td> 재료 </td> <td> 단위중량 </td> <td> 재료 </td> <td> 단위중량 </td></tr><tr> <td> 강재, 주강, 단강 </td> <td> 77.0 </td> <td> 도상자갈, 쇄석 </td> <td> 19.0 </td></tr><tr> <td> 주철 </td> <td> 71.0 </td> <td> 목재 </td> <td>  8.0 </td></tr><tr> <td> 알루미늄 </td> <td> 27.5 </td> <td> 역청재 (방수용) </td> <td> 11.0 </td></tr><tr> <td> 철근콘크리트 </td> <td> 24.5 </td> <td> 역청포장 </td> <td> 23.0 </td></tr><tr> <td> 무근 콘크리트 </td> <td> 23.0 </td> <td> 석괴포장 </td> <td> 26.0 </td></tr><tr> <td> 프리스트레스트 콘크리트 </td> <td> 24.5 </td> <td> 벽돌포장 </td> <td> 24.0 </td></tr><tr> <td> 시멘트 모르타르 </td> <td> 21.0 </td> <td> 벽돌 쌓음 </td> <td> 20.0 </td></tr><tr> <td> 석재 </td> <td> 26.0 </td> <td>   </td> <td>   </td></tr></tbody></table>
 
 나. 기계실하중
 
@@ -702,11 +706,39 @@ captured_blocks_sha256: "2e163a8e0cea3185bd256b917d00d1ae9130658f9dabaa1a9e6431e
 
 그림 4.1-13 공동구 설치 예
 
-<table><caption>표 4.1-4 D/B0 ≥ 0.5인 경우의 노면활하중(<code>DB</code>-24 기준)</caption><tbody><tr> <td> 토피고(<code>D</code>, m) </td> <td> 노면활하중 <code>(P_{v1}, kN/m^2)</code> </td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39.0 </td> <td rowspan="6">  매설깊이 중간값은 노면활하중 상위값 적용 </td></tr><tr> <td> 1.5 </td> <td> 25.0 </td></tr><tr> <td> 2.0 </td> <td> 18.0 </td></tr><tr> <td> 2.5 </td> <td> 14.0 </td></tr><tr> <td> 3.0 </td> <td> 11.0 </td></tr><tr> <td> 3.5 이상 </td> <td> 10.0 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;4 D/B0 ≥ 0&#46;5인 경우의 노면활하중($`DB`$&#45;24 기준)
+
+</caption><tbody><tr> <td>
+
+토피고($`D`$, m)
+
+</td> <td>
+
+노면활하중 $`(P_{v1}, kN/m^2)`$
+
+</td> <td> 비고 </td></tr><tr> <td> 1.0 </td> <td> 39.0 </td> <td rowspan="6">  매설깊이 중간값은 노면활하중 상위값 적용 </td></tr><tr> <td> 1.5 </td> <td> 25.0 </td></tr><tr> <td> 2.0 </td> <td> 18.0 </td></tr><tr> <td> 2.5 </td> <td> 14.0 </td></tr><tr> <td> 3.0 </td> <td> 11.0 </td></tr><tr> <td> 3.5 이상 </td> <td> 10.0 </td></tr></tbody></table>
 
 나. $`\frac{D}{B_o}`$〈 0.5인 경우에는 표 4.1-5와 같다.
 
-<table><caption>표 4.1-5 D/B0 &lt; 0.5인 경우의 노면활하중(<code>DB</code>-24 기준)</caption><tbody><tr> <td> <code>\frac{D}{B_o}</code> </td> <td> 노면활하중 <code>(P_{v1} \times D, \mathrm{kN/m}^2)</code> </td> <td> 비고 </td></tr><tr> <td> 0.1 </td> <td> 17.0 </td> <td rowspan="4"> <code>\frac{D}{B_o}</code>의 중간값은 <code>P_{v1} \times D</code>의 상위값을 적용, 노면활하중 <code>P_{v1}</code>은 표의 값을 <code>D</code>로 나누어 구함 </td></tr><tr> <td> 0.2 </td> <td> 27.0 </td></tr><tr> <td> 0.3 </td> <td> 33.0 </td></tr><tr> <td> 0.4 이상 </td> <td> 36.0 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;5 D/B0 &lt; 0&#46;5인 경우의 노면활하중($`DB`$&#45;24 기준)
+
+</caption><tbody><tr> <td>
+
+$`\frac{D}{B_o}`$
+
+</td> <td>
+
+노면활하중 $`(P_{v1} \times D, \mathrm{kN/m}^2)`$
+
+</td> <td> 비고 </td></tr><tr> <td> 0.1 </td> <td> 17.0 </td> <td rowspan="4">
+
+$`\frac{D}{B_o}`$의 중간값은 $`P_{v1} \times D`$의 상위값을 적용, 노면활하중 $`P_{v1}`$은 표의 값을 $`D`$로 나누어 구함
+
+</td></tr><tr> <td> 0.2 </td> <td> 27.0 </td></tr><tr> <td> 0.3 </td> <td> 33.0 </td></tr><tr> <td> 0.4 이상 </td> <td> 36.0 </td></tr></tbody></table>
 
 ※ $`D`$ : 토피고($`m`$)
 
@@ -896,7 +928,15 @@ $`\tan \delta`$ : 지반 파괴면이 구조물에 인접하여 있으므로 안
 
 안전율(Fs) = 저항력(R) / 부력(B)   (4.1-5)
 
-<table><caption>표 4.1-6 부력에 대한 안전율 기준</caption><tbody><tr> <td> 공사 중 </td> <td> 완공 후 </td></tr><tr> <td> <code>F_s \ge 1 \cdot 1</code> </td> <td> <code>F_s \ge 1 \cdot 2</code> </td></tr><tr> <td colspan="2"> ㈜ 지하수위가 홍수조건과 같이 일시적으로 지표하 1.0m 이상으로 높은 경우에는 안전율     Fs≧1.05를 적용할 수 있다. </td></tr></tbody></table>
+<table><caption>표 4.1-6 부력에 대한 안전율 기준</caption><tbody><tr> <td> 공사 중 </td> <td> 완공 후 </td></tr><tr> <td>
+
+$`F_s \ge 1 \cdot 1`$
+
+</td> <td>
+
+$`F_s \ge 1 \cdot 2`$
+
+</td></tr><tr> <td colspan="2"> ㈜ 지하수위가 홍수조건과 같이 일시적으로 지표하 1.0m 이상으로 높은 경우에는 안전율     Fs≧1.05를 적용할 수 있다. </td></tr></tbody></table>
 
 나. 부력에 대한 안전율이 확보되지 않을 경우에는 부상방지키 설치 또는 부상 방지용 앵커나 소구경말뚝 설치 등 별도의 필요한 조치를 한다.
 
@@ -922,11 +962,19 @@ $`\tan \delta`$ : 지반 파괴면이 구조물에 인접하여 있으므로 안
 
 가. 콘크리트: 콘크리트의 설계기준 강도는 구조물의 목적에 적합한 강도를 선정하여 통일을 기하며 구조물 종류별로는 표 4.1-7과 같다.
 
-<table><caption>표 4.1-7 구조물 종류별 콘크리트 설계 기준강도</caption><tbody><tr> <td> 설계기준강도<code>f_{ck}</code>(MPa) </td> <td> 적용 구조물 </td></tr><tr> <td> 40 이상 </td> <td> PSC 구조물  </td></tr><tr> <td> 27 이상 </td> <td> RC 구조물 </td></tr><tr> <td> 24 이상 </td> <td> 터널 구조물  </td></tr><tr> <td> 16 이상 </td> <td> 버림 콘크리트: 생산가능 한 설계기준강도 적용 </td></tr></tbody></table>
+<table><caption>표 4.1-7 구조물 종류별 콘크리트 설계 기준강도</caption><tbody><tr> <td>
+
+설계기준강도$`f_{ck}`$(MPa)
+
+</td> <td> 적용 구조물 </td></tr><tr> <td> 40 이상 </td> <td> PSC 구조물  </td></tr><tr> <td> 27 이상 </td> <td> RC 구조물 </td></tr><tr> <td> 24 이상 </td> <td> 터널 구조물  </td></tr><tr> <td> 16 이상 </td> <td> 버림 콘크리트: 생산가능 한 설계기준강도 적용 </td></tr></tbody></table>
 
 나. 철근: 철근의 항복점강도는 구조물의 목적에 적합한 강도를 선정하여 통일을 기하며 철근 종류별로는 표 4.1-8과 같다.
 
-<table><caption>표 4.1-8 철근의 항복점 강도</caption><tbody><tr> <td> 철근의 종류 </td> <td> 항복점 강도 <code>f_{\bar{u}}</code> (MPa) </td></tr><tr> <td> SD 400 </td> <td> 400 </td></tr><tr> <td> SD 350 </td> <td> 350 </td></tr><tr> <td> SD 300 </td> <td> 300 </td></tr></tbody></table>
+<table><caption>표 4.1-8 철근의 항복점 강도</caption><tbody><tr> <td> 철근의 종류 </td> <td>
+
+항복점 강도 $`f_{\bar{u}}`$ (MPa)
+
+</td></tr><tr> <td> SD 400 </td> <td> 400 </td></tr><tr> <td> SD 350 </td> <td> 350 </td></tr><tr> <td> SD 300 </td> <td> 300 </td></tr></tbody></table>
 
 ③ 강구조물의 허용응력
 
@@ -1016,11 +1064,23 @@ $`\tan \delta`$ : 지반 파괴면이 구조물에 인접하여 있으므로 안
 
 가. Bjerrum(1981)이 제안한 각변위 한계 (L: span, $`\delta`$: 부등침하량)는 그림 4.1-16과 같다.
 
-<table><caption>그림 4.1-16 각변위 한계</caption><tbody><tr> <td colspan="2"> 1/100 </td> <td colspan="2"> 1/200 </td> <td colspan="2"> 1/300 </td> <td colspan="2"> 1/400 </td> <td colspan="2"> 1/500 </td> <td colspan="2"> 1/600 </td> <td colspan="2"> 1/700 </td> <td colspan="2"> 1/800 </td> <td colspan="2"> 1/900 </td> <td colspan="2"> 1/1000 </td> <td colspan="4"> ← 각변위 (경사도) </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="2"> <code>\delta / L</code> </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="6"> ← 침하에 예민한 기계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="6">    기초의 작업곤란 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="9"> ← 경사부재를 가진 뼈대의 위험 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="11"> ← 건물에 균열이 없도록 하는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="15"> ← 칸막이벽이나 바닥에 첫 균열이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="15"> ← 고가크레인의 작업곤란이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="16"> ← 강성의 고층빌딩의 기울어짐이 눈에 띌 수 있는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 칸막이벽이나 벽돌벽에 상당한 균열이 있는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 가요성 벽돌벽의 안전 한계(L/H＞4) </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 일반적인 건물(라멘타입의 건물)의 구조적 손상이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr></tbody></table>
+<table><caption>그림 4.1-16 각변위 한계</caption><tbody><tr> <td colspan="2"> 1/100 </td> <td colspan="2"> 1/200 </td> <td colspan="2"> 1/300 </td> <td colspan="2"> 1/400 </td> <td colspan="2"> 1/500 </td> <td colspan="2"> 1/600 </td> <td colspan="2"> 1/700 </td> <td colspan="2"> 1/800 </td> <td colspan="2"> 1/900 </td> <td colspan="2"> 1/1000 </td> <td colspan="4"> ← 각변위 (경사도) </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="2">
+
+$`\delta / L`$
+
+</td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="6"> ← 침하에 예민한 기계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="6">    기초의 작업곤란 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="9"> ← 경사부재를 가진 뼈대의 위험 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="11"> ← 건물에 균열이 없도록 하는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="15"> ← 칸막이벽이나 바닥에 첫 균열이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="15"> ← 고가크레인의 작업곤란이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td colspan="16"> ← 강성의 고층빌딩의 기울어짐이 눈에 띌 수 있는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 칸막이벽이나 벽돌벽에 상당한 균열이 있는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 가요성 벽돌벽의 안전 한계(L/H＞4) </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>   </td> <td>   </td> <td colspan="18"> ← 일반적인 건물(라멘타입의 건물)의 구조적 손상이 예상되는 한계 </td> <td>   </td> <td>   </td> <td>   </td> <td>   </td></tr></tbody></table>
 
 나. Skempton(1956)이 제안한 구조물의 손상 한계는 표 4.1-10과 같다.
 
-<table><caption>표 4.1-10 기초별 기준</caption><tbody><tr> <td colspan="2"> 기준 </td> <td> 독립기초 </td> <td> 확대기초 </td></tr><tr> <td colspan="2"> 각 변 위 ( <code>\delta / L</code> ) </td> <td colspan="2"> 1 / 300 (L: Span, <code>\delta</code>: 부등침하량 ) </td></tr><tr> <td rowspan="2"> 최대 부등 침하량 </td> <td> 점  토 </td> <td colspan="2"> 44 mm (38 mm) </td></tr><tr> <td> 사질토 </td> <td colspan="2"> 32 mm (25 mm) </td></tr><tr> <td rowspan="2"> 최대 침하량 </td> <td> 점  토 </td> <td> 79 mm (64 mm) </td> <td> 76～127 mm (64 mm) </td></tr><tr> <td> 사질토 </td> <td> 51 mm </td> <td> 51～76 mm (38～64 mm) </td></tr><tr> <td colspan="4">주) ( ) 내의 값은 추천되는 최대값임. </td></tr></tbody></table>
+<table><caption>표 4.1-10 기초별 기준</caption><tbody><tr> <td colspan="2"> 기준 </td> <td> 독립기초 </td> <td> 확대기초 </td></tr><tr> <td colspan="2">
+
+각 변 위 ( $`\delta / L`$ )
+
+</td> <td colspan="2">
+
+1 / 300 (L: Span, $`\delta`$: 부등침하량 )
+
+</td></tr><tr> <td rowspan="2"> 최대 부등 침하량 </td> <td> 점  토 </td> <td colspan="2"> 44 mm (38 mm) </td></tr><tr> <td> 사질토 </td> <td colspan="2"> 32 mm (25 mm) </td></tr><tr> <td rowspan="2"> 최대 침하량 </td> <td> 점  토 </td> <td> 79 mm (64 mm) </td> <td> 76～127 mm (64 mm) </td></tr><tr> <td> 사질토 </td> <td> 51 mm </td> <td> 51～76 mm (38～64 mm) </td></tr><tr> <td colspan="4">주) ( ) 내의 값은 추천되는 최대값임. </td></tr></tbody></table>
 
 다. Sowers(1962)가 제안한 구조물의 허용침하량은 표 4.1-11과 같다.
 

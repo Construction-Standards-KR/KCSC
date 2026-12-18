@@ -192,7 +192,23 @@ $`P_y`$ : 축항복강도($`= F_y A_g`$) ($`N`$)
 
 (1) 회전과 병진운동에 대한 기둥의 양단 지지조건을 적절히 고려하기 위하여 유효길이계수 $`K'`$를 기둥의 실제 길이에 곱해야 한다. 이상화된 구속 조건이 실제 구속조건을 완전히 충족시킬 수 없기 때문에 표 4.3-1에서 주어진 바와 같이 이상화된 구속 조건에 대한 $`K'`$의 이론치보다 큰 값을 설계시의 $`K'`$ 값으로 사용하여야 한다.
 
-<table><caption>표 4.3-1 유효길이계수, <code>K'</code></caption><tbody><tr> <td colspan="7"> 유효길이계수, <code>K'</code> </td></tr><tr> <td> 점선은 좌굴 형상 </td> <td>   (a) <img src="../../assets/d00774a0934e46a28e9095b4339f88d536731b15551e2fb737ba286b751011f3.png" alt="KCSC image"> </td> <td>   (b) <img src="../../assets/0cb57f783bbc459a1b118be6b3f7699dec9432fed04e7c91bd2e9f384f04ef1b.png" alt="KCSC image"> </td> <td>   © <img src="../../assets/31f314ec7868ea9abab503bfa55d69777b5b322d5c2d06d1ab6a7a8c80dac524.png" alt="KCSC image"> </td> <td>   (d) <img src="../../assets/93b32792032f31f7aab91a3f69fac1af0f2de7b03885120e32c47b1c702ee27d.png" alt="KCSC image"> </td> <td>   (e) <img src="../../assets/a820990a92dd8be0b93b97298b7b5d2ef36c6ab03dc173c828ff06737e0e258f.png" alt="KCSC image"> </td> <td>   (f) <img src="../../assets/2ce7bee78b144ed8cf4b65e28fcc97972fafbf52cb1914d5326a8ddba933d195.png" alt="KCSC image"> </td></tr><tr> <td> <code>K</code>의 이론치 </td> <td> 0.5 </td> <td> 0.7 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 2.0 </td> <td> 2.0 </td></tr><tr> <td> 이상화된 지지조건이 근사적으로 성립할 경우 <code>K</code>의 설계치  </td> <td> 0.65 </td> <td> 0.80 </td> <td> 1.2 </td> <td> 1.0 </td> <td> 2.1 </td> <td> 2.0 </td></tr><tr> <td> 지지 조건  </td> <td> <img src="../../assets/41a5aeca162baef0b1fddb309669af4644603fcdfd13e676b4f5252e6b66cd46.png" alt="KCSC image"> <img src="../../assets/e4a97efb7e9166a0e96537c8bb777657cf90a2cc1588a5f9a16fb40e063691fc.png" alt="KCSC image"> <img src="../../assets/c17fd2307e5c6aa3f6bd99ab96152f1730b23ce49a271694b8d0d76e8a4d6bb6.png" alt="KCSC image"> <img src="../../assets/5011935e847e7edbe8838fada295388fc3914b22d560b22553da31ec4023413a.png" alt="KCSC image"> </td> <td colspan="5"> 회전 변위 구속    수평 이동 구속 회전 변위 자유    수평 이동 구속 회전 변위 구속    수평 이동 자유 회전 변위 자유    수평 이동 자유 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;3&#45;1 유효길이계수, $`K'`$
+
+</caption><tbody><tr> <td colspan="7">
+
+유효길이계수, $`K'`$
+
+</td></tr><tr> <td> 점선은 좌굴 형상 </td> <td>   (a) <img src="../../assets/d00774a0934e46a28e9095b4339f88d536731b15551e2fb737ba286b751011f3.png" alt="KCSC image"> </td> <td>   (b) <img src="../../assets/0cb57f783bbc459a1b118be6b3f7699dec9432fed04e7c91bd2e9f384f04ef1b.png" alt="KCSC image"> </td> <td>   © <img src="../../assets/31f314ec7868ea9abab503bfa55d69777b5b322d5c2d06d1ab6a7a8c80dac524.png" alt="KCSC image"> </td> <td>   (d) <img src="../../assets/93b32792032f31f7aab91a3f69fac1af0f2de7b03885120e32c47b1c702ee27d.png" alt="KCSC image"> </td> <td>   (e) <img src="../../assets/a820990a92dd8be0b93b97298b7b5d2ef36c6ab03dc173c828ff06737e0e258f.png" alt="KCSC image"> </td> <td>   (f) <img src="../../assets/2ce7bee78b144ed8cf4b65e28fcc97972fafbf52cb1914d5326a8ddba933d195.png" alt="KCSC image"> </td></tr><tr> <td>
+
+$`K`$의 이론치
+
+</td> <td> 0.5 </td> <td> 0.7 </td> <td> 1.0 </td> <td> 1.0 </td> <td> 2.0 </td> <td> 2.0 </td></tr><tr> <td>
+
+이상화된 지지조건이 근사적으로 성립할 경우 $`K`$의 설계치
+
+</td> <td> 0.65 </td> <td> 0.80 </td> <td> 1.2 </td> <td> 1.0 </td> <td> 2.1 </td> <td> 2.0 </td></tr><tr> <td> 지지 조건  </td> <td> <img src="../../assets/41a5aeca162baef0b1fddb309669af4644603fcdfd13e676b4f5252e6b66cd46.png" alt="KCSC image"> <img src="../../assets/e4a97efb7e9166a0e96537c8bb777657cf90a2cc1588a5f9a16fb40e063691fc.png" alt="KCSC image"> <img src="../../assets/c17fd2307e5c6aa3f6bd99ab96152f1730b23ce49a271694b8d0d76e8a4d6bb6.png" alt="KCSC image"> <img src="../../assets/5011935e847e7edbe8838fada295388fc3914b22d560b22553da31ec4023413a.png" alt="KCSC image"> </td> <td colspan="5"> 회전 변위 구속    수평 이동 구속 회전 변위 자유    수평 이동 구속 회전 변위 구속    수평 이동 자유 회전 변위 자유    수평 이동 자유 </td></tr></tbody></table>
 
 (2) 모든 기둥이 탄성 거동을 하고, 동시에 좌굴한다고 가정하면, 유효길이계수를 다음과 같이 구할 수 있다.
 
@@ -244,7 +260,27 @@ $`K'`$ : 기둥의 유효길이계수
 
 ②  그림 4.3-1 및 4.3-2를 이용하여 $`K'`$를 계산할 경우, 모든 절점들은 강하게 결속되어 있다는 가정을 전제로 한다. 만약 거더의 원단(far end)에서 가정과 다른 경계조건을 갖는다면 거더길이는 표 4.3-2와 같이 수정할 필요가 있다. 즉 상대 강성비인 $`G`$값 계산시, 실제 거더길이 $`L_q`$대신에 수정 거더길이 $`L_q'`$을 적용하여야 한다.
 
-<table><caption>표 4.3-2 거더의 수정길이 <code>L_e'</code></caption><tbody><tr> <td> 원단의 경계조건 </td> <td> 브레이싱이 설치된 뼈대구조 </td> <td> 브레이싱이 없는 뼈대구조 </td></tr><tr> <td> 고정단 </td> <td> <code>0.5 L_e</code> </td> <td> 1.5<code>L_2</code> </td></tr><tr> <td> 힌지단 </td> <td> <code>L_2/1.5</code> </td> <td> 2.0<code>L_2</code> </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;3&#45;2 거더의 수정길이 $`L_e'`$
+
+</caption><tbody><tr> <td> 원단의 경계조건 </td> <td> 브레이싱이 설치된 뼈대구조 </td> <td> 브레이싱이 없는 뼈대구조 </td></tr><tr> <td> 고정단 </td> <td>
+
+$`0.5 L_e`$
+
+</td> <td>
+
+1&#46;5$`L_2`$
+
+</td></tr><tr> <td> 힌지단 </td> <td>
+
+$`L_2/1.5`$
+
+</td> <td>
+
+2&#46;0$`L_2`$
+
+</td></tr></tbody></table>
 
 ③ 기초와 일체로 시공된 기둥의 유효길이계수 계산 시에는 기초의 고정성(fixity)을 적절히 평가하여야 한다. 일반적으로 다음과 같은 값을 사용할 수 있다.
 
@@ -406,7 +442,67 @@ $`K_1`$ : 횡방향으로 구속된 골조에 대해 계산한 휨평면에 대�
 
 식 (4.5-5)의 $`P_u`$은 1차해석에 의한 $`P_u = P_{mf} + P_l`$으로 적용될 수 있다.
 
-<table><caption>표 4.5-1 증폭계수 <code>\boldsymbol{\psi}</code>와 <code>C_m</code></caption><tbody><tr> <td> 단부조건 및 하중상태 </td> <td> <code>\boldsymbol{\psi}</code> </td> <td> <code>C_m</code> </td></tr><tr> <td>  <img src="../../assets/e03c3494fdfe31bb85887ca56b662abe648bda59ce08b6d5c4a9ff12c60c336e.gif" alt="KCSC image"> </td> <td> <code>0</code> </td> <td> <code>1.0</code> </td></tr><tr> <td> <img src="../../assets/26789a8aa7bd192928ff4bd1faae8ec6b988f1116f795b0cfc2bab90e09a448b.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/144f3ba07be92842a288a655a3a18989b32a826732846059db465b6cad6b66e5.png" alt="KCSC image"> </td> <td> <code>-0.4</code> </td> <td> <code>1-0.4\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/882bda928318f72c5e11c09e83b827799c4bee55b4c41c49c168e3c016ea04c9.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/ec075e2f2f10fb27756df682cd54479b43788a467826c0e5f19764fe89dafddc.gif" alt="KCSC image"> </td> <td> <code>-0.3</code> </td> <td> <code>1-0.3\frac{P_u}{P_{e1}}</code> </td></tr><tr> <td> <img src="../../assets/dbbb6b28e61e28106575cdee567363828231252deb96430f8560d700b33dc15f.png" alt="KCSC image"> </td> <td> <code>-0.2</code> </td> <td> <code>1-0.2\frac{P_u}{P_{e1}}</code> </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;5&#45;1 증폭계수 $`\boldsymbol{\psi}`$와 $`C_m`$
+
+</caption><tbody><tr> <td> 단부조건 및 하중상태 </td> <td>
+
+$`\boldsymbol{\psi}`$
+
+</td> <td>
+
+$`C_m`$
+
+</td></tr><tr> <td>  <img src="../../assets/e03c3494fdfe31bb85887ca56b662abe648bda59ce08b6d5c4a9ff12c60c336e.gif" alt="KCSC image"> </td> <td>
+
+$`0`$
+
+</td> <td>
+
+$`1.0`$
+
+</td></tr><tr> <td> <img src="../../assets/26789a8aa7bd192928ff4bd1faae8ec6b988f1116f795b0cfc2bab90e09a448b.png" alt="KCSC image"> </td> <td>
+
+$`-0.4`$
+
+</td> <td>
+
+$`1-0.4\frac{P_u}{P_{e1}}`$
+
+</td></tr><tr> <td> <img src="../../assets/144f3ba07be92842a288a655a3a18989b32a826732846059db465b6cad6b66e5.png" alt="KCSC image"> </td> <td>
+
+$`-0.4`$
+
+</td> <td>
+
+$`1-0.4\frac{P_u}{P_{e1}}`$
+
+</td></tr><tr> <td> <img src="../../assets/882bda928318f72c5e11c09e83b827799c4bee55b4c41c49c168e3c016ea04c9.png" alt="KCSC image"> </td> <td>
+
+$`-0.2`$
+
+</td> <td>
+
+$`1-0.2\frac{P_u}{P_{e1}}`$
+
+</td></tr><tr> <td> <img src="../../assets/ec075e2f2f10fb27756df682cd54479b43788a467826c0e5f19764fe89dafddc.gif" alt="KCSC image"> </td> <td>
+
+$`-0.3`$
+
+</td> <td>
+
+$`1-0.3\frac{P_u}{P_{e1}}`$
+
+</td></tr><tr> <td> <img src="../../assets/dbbb6b28e61e28106575cdee567363828231252deb96430f8560d700b33dc15f.png" alt="KCSC image"> </td> <td>
+
+$`-0.2`$
+
+</td> <td>
+
+$`1-0.2\frac{P_u}{P_{e1}}`$
+
+</td></tr></tbody></table>
 
 ##### 4.5.2.2 $`P-\Delta`$에 대한 증폭계수 $`B_2`$
 

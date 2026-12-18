@@ -212,7 +212,19 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 (1) 거푸집 및 동바리, 비계 및 안전시설물 설계 시 하중조합 및 허용응력증가계수는 표 3.3-1에 따라 적용한다.
 
-<table><caption>표 3.3-1 거푸집 및 동바리 등의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <code>D + L_i + M</code> </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <code>D + W</code> </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td> <code>D + L_s + M + S</code> </td> <td> 1.50 </td></tr></tbody></table>
+<table><caption>표 3.3-1 거푸집 및 동바리 등의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td>
+
+$`D + L_i + M`$
+
+</td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td>
+
+$`D + W`$
+
+</td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td>
+
+$`D + L_s + M + S`$
+
+</td> <td> 1.50 </td></tr></tbody></table>
 
 #### 3.3.2 가설흙막이공
 
@@ -222,7 +234,31 @@ captured_blocks_sha256: "03d0bbd3ff285f52e2c5d3906f42205527e80074fcdb797087e446f
 
 (1) 가설교량 및 노면 복공 설계 시 하중조합 및 허용응력증가계수는 표 3.3-2에 따라 적용한다.
 
-<table><caption>표 3.3-2 가설교량 및 노면 복공의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중 조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td> <code>D + L_w</code>  </td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td> <code>D + L_w + I</code>  </td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td>  <code>D + L_w + W + T</code>  </td> <td> 1.25 </td></tr><tr> <td> 4 </td> <td>  <code>D + L_w + I + F + H + W + T</code> </td> <td> 1.50 </td></tr><tr> <td> 5 </td> <td> <code>D + w(\text{이동시}) + I + F + W + T</code> </td> <td> 1.50 </td></tr><tr> <td> 6 </td> <td> <code>D + w(\text{작업시}) + F + W + T</code> </td> <td> 1.50 </td></tr><tr> <td colspan="3"> 단, 재사용 강재일 경우 각 CASE별 허용응력 증가계수에 허용응력 감소계수 0.9를 곱하여 사용한다. </td></tr></tbody></table>
+<table><caption>표 3.3-2 가설교량 및 노면 복공의 하중조합 및 허용응력증가계수</caption><tbody><tr> <td> CASE </td> <td> 하중 조합 </td> <td> 허용응력증가계수 </td></tr><tr> <td> 1 </td> <td>
+
+$`D + L_w`$
+
+</td> <td> 1.00 </td></tr><tr> <td> 2 </td> <td>
+
+$`D + L_w + I`$
+
+</td> <td> 1.25 </td></tr><tr> <td> 3 </td> <td>
+
+$`D + L_w + W + T`$
+
+</td> <td> 1.25 </td></tr><tr> <td> 4 </td> <td>
+
+$`D + L_w + I + F + H + W + T`$
+
+</td> <td> 1.50 </td></tr><tr> <td> 5 </td> <td>
+
+$`D + w(\text{이동시}) + I + F + W + T`$
+
+</td> <td> 1.50 </td></tr><tr> <td> 6 </td> <td>
+
+$`D + w(\text{작업시}) + F + W + T`$
+
+</td> <td> 1.50 </td></tr><tr> <td colspan="3"> 단, 재사용 강재일 경우 각 CASE별 허용응력 증가계수에 허용응력 감소계수 0.9를 곱하여 사용한다. </td></tr></tbody></table>
 
 ### 3.4 구조해석
 

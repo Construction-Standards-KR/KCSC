@@ -114,7 +114,35 @@ captured_blocks_sha256: "e5b9990864af96ebad725f71fcafa32439f1878cc1ae456e13dc9d9
 
 (1) 막구조 의 허용응력설계법에 따른 하중조합은 표 1.6-2와 같으며 가장 불리한 경우로 설계한다.
 
-<table><caption>표 1.6-2 하중조합</caption><tbody><tr> <td> 구조형태 </td> <td> 하중의 종류 </td> <td> 하중조합 </td> <td> 비고 </td></tr><tr> <td rowspan="3"> 막구조 </td> <td> 장기하중 </td> <td> <code>D</code>＋<code>L</code>+<code>T_i</code>(<code>P_i</code>) </td> <td> (<code>P_i</code>: 공기막구조 내압) </td></tr><tr> <td rowspan="2"> 단기하중 </td> <td> <code>D</code>+<code>L</code>+<code>S</code>+<code>T_i</code>(<code>P_i</code>) </td> <td> (<code>P_i</code>: 공기막구조 내압) </td></tr><tr> <td> <code>D</code>+<code>L</code>+<code>w</code>+<code>T_i</code>(<code>P_i</code>) </td> <td> (<code>P_i</code>: 공기막구조 내압) </td></tr><tr> <td colspan="4"> <code>L</code>：고정하중 <code>L</code>：활하중  <code>S</code>：적설하중  <code>W</code>：풍하중  <code>T_i</code>：초기장력 <code>P_i</code>：내부압력 </td></tr></tbody></table>
+<table><caption>표 1.6-2 하중조합</caption><tbody><tr> <td> 구조형태 </td> <td> 하중의 종류 </td> <td> 하중조합 </td> <td> 비고 </td></tr><tr> <td rowspan="3"> 막구조 </td> <td> 장기하중 </td> <td>
+
+$`D`$＋$`L`$&#43;$`T_i`$($`P_i`$)
+
+</td> <td>
+
+($`P_i`$: 공기막구조 내압)
+
+</td></tr><tr> <td rowspan="2"> 단기하중 </td> <td>
+
+$`D`$&#43;$`L`$&#43;$`S`$&#43;$`T_i`$($`P_i`$)
+
+</td> <td>
+
+($`P_i`$: 공기막구조 내압)
+
+</td></tr><tr> <td>
+
+$`D`$&#43;$`L`$&#43;$`w`$&#43;$`T_i`$($`P_i`$)
+
+</td> <td>
+
+($`P_i`$: 공기막구조 내압)
+
+</td></tr><tr> <td colspan="4">
+
+$`L`$：고정하중 $`L`$：활하중 $`S`$：적설하중 $`W`$：풍하중 $`T_i`$：초기장력 $`P_i`$：내부압력
+
+</td></tr></tbody></table>
 
 ### 1.7 설계 고려사항
 
@@ -288,13 +316,61 @@ captured_blocks_sha256: "e5b9990864af96ebad725f71fcafa32439f1878cc1ae456e13dc9d9
 
 (1) 막재의 허용인장력은 접합등의 상황에 따라 표 4.3-1에 따른다.
 
-<table><caption>표 4.3-1 막재의 허용인장응력</caption><tbody><tr> <td>   </td> <td colspan="2"> 접합상황 </td> <td> 장기하중에 대한 허용인장응력 (<code>N/cm</code>) </td> <td> 단기하중에 대한 허용인장응력 (<code>N/cm</code>) </td></tr><tr> <td rowspan="2"> (1) </td> <td rowspan="2"> 접합부가 없는 경우 또는 접합폭 및 용착폭이 40mm 이상인 경우  </td> <td> 막재가 접히는 부분이 없는 경우 </td> <td> <code>\frac{F_i}{S}</code> </td> <td> <code>\frac{F_i}{A}</code> </td></tr><tr> <td> 개폐식 지붕과 같이  막재가 접혀지는 경우 </td> <td> <code>\frac{F_i}{S}</code> </td> <td> <code>\frac{F_{\ddagger}}{5}</code> </td></tr><tr> <td> (2) </td> <td colspan="2">  (1)항 이외의 경우 </td> <td> <code>\frac{F_{\ddagger}}{10}</code> </td> <td> <code>\frac{F_{\ddagger}}{5}</code> </td></tr><tr> <td colspan="5"> <code>F_t</code> : 막재 각 방향의 기준강도(<code>N/cm</code>) 다만, 막재 및 막면 정착부 이외의 구조부재는 그 부재와 관련된 관계기준을 따른다.  </td></tr></tbody></table>
+<table><caption>표 4.3-1 막재의 허용인장응력</caption><tbody><tr> <td>   </td> <td colspan="2"> 접합상황 </td> <td>
+
+장기하중에 대한 허용인장응력 ($`N/cm`$)
+
+</td> <td>
+
+단기하중에 대한 허용인장응력 ($`N/cm`$)
+
+</td></tr><tr> <td rowspan="2"> (1) </td> <td rowspan="2"> 접합부가 없는 경우 또는 접합폭 및 용착폭이 40mm 이상인 경우  </td> <td> 막재가 접히는 부분이 없는 경우 </td> <td>
+
+$`\frac{F_i}{S}`$
+
+</td> <td>
+
+$`\frac{F_i}{A}`$
+
+</td></tr><tr> <td> 개폐식 지붕과 같이  막재가 접혀지는 경우 </td> <td>
+
+$`\frac{F_i}{S}`$
+
+</td> <td>
+
+$`\frac{F_{\ddagger}}{5}`$
+
+</td></tr><tr> <td> (2) </td> <td colspan="2">  (1)항 이외의 경우 </td> <td>
+
+$`\frac{F_{\ddagger}}{10}`$
+
+</td> <td>
+
+$`\frac{F_{\ddagger}}{5}`$
+
+</td></tr><tr> <td colspan="5">
+
+$`F_t`$ : 막재 각 방향의 기준강도($`N/cm`$) 다만, 막재 및 막면 정착부 이외의 구조부재는 그 부재와 관련된 관계기준을 따른다&#46;
+
+</td></tr></tbody></table>
 
 ### 4.4 정착부의 허용인장응력
 
 (1) 막면 정착부의 허용인장응력은 표 4.4-1의 막재 허용인내력을 막면의 정착부 종류 및 형상에 따라 구한 유효단면적으로 나눈 수치로 하여야 한다.
 
-<table><caption>표 4.4-1 막면 정착부의 허용인장내력 </caption><tbody><tr> <td> 장기하중에 대한 인장의 허용내력 </td> <td> 단기하중에 대한 인장력의 허용내력 </td></tr><tr> <td> <code>\frac{F_j}{6}</code> </td> <td> <code>\frac{F_j}{3}</code> </td></tr><tr> <td colspan="2">   여기서, <code>F_j</code>는 실험에 따른 막면 정착부의 최대인장력(단위 N)     </td></tr></tbody></table>
+<table><caption>표 4.4-1 막면 정착부의 허용인장내력 </caption><tbody><tr> <td> 장기하중에 대한 인장의 허용내력 </td> <td> 단기하중에 대한 인장력의 허용내력 </td></tr><tr> <td>
+
+$`\frac{F_j}{6}`$
+
+</td> <td>
+
+$`\frac{F_j}{3}`$
+
+</td></tr><tr> <td colspan="2">
+
+여기서, $`F_j`$는 실험에 따른 막면 정착부의 최대인장력(단위 N)
+
+</td></tr></tbody></table>
 
 ### 4.5 막재의 접합부 설계
 

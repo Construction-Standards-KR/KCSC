@@ -1,0 +1,93 @@
+{
+  "editions": {
+    "KCS244005/2023-09-01-5140": {
+      "c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e": {
+        "kind": "omit",
+        "reason": "The table 3.2-3 header already contains literal b before the blank image. The corresponding HWP equation repeats b.",
+        "source_document_sha256": "b3823eb83a65c83a88d5720812abf882ff0580852577faaefafa38ff7b1111c9",
+        "source_locator": {
+          "equation_index": 0,
+          "paragraph_index": 638,
+          "section": "Section1"
+        },
+        "source_script": "rm b",
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2040%2005:2023-09-01"
+      }
+    },
+    "KDS241421/2025-08-22-5741": {
+      "fa91646b64ecdb495d3de5146779d10d28ba37e672f095029ad165bac9b459ae": {
+        "expected_occurrences": 2,
+        "kind": "omit",
+        "reason": "Both matching HWP equation objects are empty. The adjoining equation fragments remain in the displayed document.",
+        "source_document_sha256": "06508618df7e19a51ed88d1f900e600fd1bb02bf24cbcd17921b23a049f41565",
+        "source_locators": [
+          {
+            "equation_index": 1,
+            "paragraph_index": 3940,
+            "section": "Section1"
+          },
+          {
+            "equation_index": 1,
+            "paragraph_index": 4025,
+            "section": "Section1"
+          }
+        ],
+        "source_script": "",
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2014%2021:2025-08-22"
+      }
+    },
+    "KDS241430/2019-05-01-3302": {
+      "16f80a4b23f722f8ebcb25319b6be1741a9bf869969a696a060c36783de1bf08": {
+        "kind": "omit",
+        "reason": "The matching HWP paragraph contains the complete figure 4.6-5 caption as text.",
+        "source_document_sha256": "5c5fcb96cc51b83ae5fe7470cda82bad61301096c57b0f2c344593e3eebacd19",
+        "source_locator": {
+          "paragraph_index": 5200,
+          "section": "Section2"
+        },
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2014%2030:2019-05-01"
+      },
+      "c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e": {
+        "kind": "latex",
+        "source_document_sha256": "5c5fcb96cc51b83ae5fe7470cda82bad61301096c57b0f2c344593e3eebacd19",
+        "source_locator": {
+          "equation_index": 0,
+          "paragraph_index": 6368,
+          "section": "Section2"
+        },
+        "source_script": "{bold{beta }}",
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2014%2030:2019-05-01",
+        "value": "\\boldsymbol{\\beta}"
+      }
+    },
+    "KDS411200/2022-10-11-5022": {
+      "6e7f29b48ebac3a23b4afd5542023fad342745595e7087313dec85535c5549da": {
+        "kind": "omit",
+        "reason": "The first of two HWP equations in the table 5.8-10 pressure-area header is empty. The pressure coefficient follows it.",
+        "source_document_sha256": "6e4f683bdb579c1a06cdbf0af6cab5e5ab9761471a82f83a36169ec585fd0602",
+        "source_locator": {
+          "equation_index": 0,
+          "paragraph_index": 3531,
+          "section": "Section1"
+        },
+        "source_script": "",
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2012%2000:2022-10-11"
+      }
+    },
+    "KDS676520/2019-07-11-3317": {
+      "6e7f29b48ebac3a23b4afd5542023fad342745595e7087313dec85535c5549da": {
+        "kind": "omit",
+        "reason": "The first HWP equation object is empty. The formula for the horizontal seismic force is the second object.",
+        "source_document_sha256": "be43b46da77f96e462920620f56d57b26cee42413e001b25987d479f88041893",
+        "source_locator": {
+          "equation_index": 0,
+          "paragraph_index": 1066,
+          "section": "Section0"
+        },
+        "source_script": "",
+        "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2065%2020:2019-07-11"
+      }
+    }
+  },
+  "schema": 1
+}

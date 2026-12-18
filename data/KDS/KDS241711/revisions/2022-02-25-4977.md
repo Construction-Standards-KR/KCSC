@@ -344,7 +344,19 @@ $$
 
 (4) 벽식교각의 약축방향은 4.6의 기둥규정을 적용하여 설계할 수 있다. 이때 응답수정계수 R은 단일 기둥의 값을 적용할 수 있다.
 
-<table><caption>표 4.1-4 응답수정계수,<code>\mathcal{R}</code></caption><tbody><tr> <td> 하부구조 </td> <td> <code>\mathcal{R}</code> </td> <td> 연결부분(1)  </td> <td> <code>\mathcal{R}</code> </td></tr><tr> <td> 벽식 교각 </td> <td> 2 </td> <td rowspan="2"> 상부구조와 교대 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 철근콘크리트 말뚝 가구 (Bent) 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   3 2 </td></tr><tr> <td rowspan="2"> 상부구조의 한 지간내의 신축이음부 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 단일 기둥  </td> <td rowspan="2"> 3 </td></tr><tr> <td rowspan="2"> 기둥, 교각 또는 말뚝 가구와 캡빔 또는 상부구조 </td> <td rowspan="2"> 1.0 </td></tr><tr> <td rowspan="2"> 강재 또는 합성강재와 콘크리트말뚝가구 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   5 3 </td></tr><tr> <td rowspan="2"> 기둥 또는 교각과 기초  </td> <td rowspan="2"> 1.0 </td></tr><tr> <td> 다주 가구 </td> <td> 5 </td></tr><tr> <td colspan="4"> 주 1) 연결부분은 부재간에 전단력과 압축력을 전달하는 기구를 의미하며, 교량받침과 전단키 등이 이에 포함된다. 이때, 응답수정계수는 구속된 방향으로 작용하는 탄성지진력에 대해서만 적용된다. </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;1&#45;4 응답수정계수,$`\mathcal{R}`$
+
+</caption><tbody><tr> <td> 하부구조 </td> <td>
+
+$`\mathcal{R}`$
+
+</td> <td> 연결부분(1)  </td> <td>
+
+$`\mathcal{R}`$
+
+</td></tr><tr> <td> 벽식 교각 </td> <td> 2 </td> <td rowspan="2"> 상부구조와 교대 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 철근콘크리트 말뚝 가구 (Bent) 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   3 2 </td></tr><tr> <td rowspan="2"> 상부구조의 한 지간내의 신축이음부 </td> <td rowspan="2"> 0.8 </td></tr><tr> <td rowspan="2"> 단일 기둥  </td> <td rowspan="2"> 3 </td></tr><tr> <td rowspan="2"> 기둥, 교각 또는 말뚝 가구와 캡빔 또는 상부구조 </td> <td rowspan="2"> 1.0 </td></tr><tr> <td rowspan="2"> 강재 또는 합성강재와 콘크리트말뚝가구 1. 수직말뚝만 사용한 경우 2. 한 개 이상의 경사말뚝을 사용한 경우 </td> <td rowspan="2">   5 3 </td></tr><tr> <td rowspan="2"> 기둥 또는 교각과 기초  </td> <td rowspan="2"> 1.0 </td></tr><tr> <td> 다주 가구 </td> <td> 5 </td></tr><tr> <td colspan="4"> 주 1) 연결부분은 부재간에 전단력과 압축력을 전달하는 기구를 의미하며, 교량받침과 전단키 등이 이에 포함된다. 이때, 응답수정계수는 구속된 방향으로 작용하는 탄성지진력에 대해서만 적용된다. </td></tr></tbody></table>
 
 ### 4.2 해석 및 설계
 
@@ -1276,7 +1288,15 @@ $`L_s`$= 기둥 형상비의 기준이 되는 기둥 길이(캔틸레버로 거�
 
 (1)지진격리교량의 지진하중을 결정하는데 사용되는 지진격리교량의 지반계수는 표 4.7-1과 같으며, 지반종류는 표 4.7-2와 같다.
 
-<table><caption>표 4.7-1 지진격리교량의 지반계수 <code>S_i</code></caption><tbody><tr> <td rowspan="2"> 지진격리교량의 지반계수 </td> <td colspan="4"> 지반종류 </td></tr><tr> <td> I </td> <td> II </td> <td> III </td> <td> IV </td></tr><tr> <td> <code>S_j</code> </td> <td> 1.0 </td> <td> 1.5 </td> <td> 2.0 </td> <td> 2.7 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;7&#45;1 지진격리교량의 지반계수 $`S_i`$
+
+</caption><tbody><tr> <td rowspan="2"> 지진격리교량의 지반계수 </td> <td colspan="4"> 지반종류 </td></tr><tr> <td> I </td> <td> II </td> <td> III </td> <td> IV </td></tr><tr> <td>
+
+$`S_j`$
+
+</td> <td> 1.0 </td> <td> 1.5 </td> <td> 2.0 </td> <td> 2.7 </td></tr></tbody></table>
 
 <table><caption>표 4.7-2 지반의 분류</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td rowspan="2"> 지반종류의 호칭 </td> <td colspan="3"> 지표면 아래 30m 토층에 대한 평균값 </td></tr><tr> <td> 전단파속도(m/s) </td> <td> 표준관입시험(N치)1) </td> <td> 비배수전단강도(kPa) </td></tr><tr> <td> Ⅰ </td> <td> 경암지반 보통암지반 </td> <td> 760 이상 </td> <td> - </td> <td> - </td></tr><tr> <td> Ⅱ </td> <td> 매우 조밀한 토사지반 또는 연암지반 </td> <td> 360에서 760 </td> <td> &gt; 50 </td> <td> &gt; 100 </td></tr><tr> <td> Ⅲ </td> <td> 단단한 토사지반 </td> <td> 180에서 360 </td> <td> 15에서 50 </td> <td> 50에서 100 </td></tr><tr> <td> Ⅳ </td> <td> 연약한 토사지반 </td> <td> 180미만 </td> <td> &lt; 15 </td> <td> &lt; 50 </td></tr><tr> <td> Ⅴ </td> <td colspan="4"> 부지 고유의 특성평가가 요구되는 지반2) </td></tr><tr> <td colspan="5">  주 1) 비점착성 토층만을 고려한 평균 N치  주 2) 지반종류Ⅴ는 부지의 특성 조사가 요구되는 다음 경우에 속하는 지반으로서, 전문가가 작성한 부지종속         설계응답스펙트럼을 사용하여야 한다. ① 액상화가 일어날 수 있는 흙, 퀵클레이와 매우 민감한 점토, 붕괴될 정도로 결합력이 약한 붕괴성 흙과 같이 지진하중 작용 시 잠재적인 파괴나 붕괴에 취약한 지반 ② 이탄 또는 유기성이 매우 높은 점토지반 ③ 매우 높은 소성을 갖은 점토지반 ④ 층이 매우 두꺼우며 연약하거나 중간 정도로 단단한 점토 </td></tr></tbody></table>
 

@@ -518,8 +518,10 @@ $`\bar{h}`$ : 건물의 유효높이(보나 덕트의 하단) m
 <tbody>
 <tr>
 <td>
-        내용적, ㎥
-<code>\Delta t</code></td>
+
+        내용적, ㎥ $`\Delta t`$
+
+</td>
 <td>
 200</td>
 <td>

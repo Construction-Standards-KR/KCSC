@@ -340,7 +340,35 @@ captured_blocks_sha256: "f7279467a94c0ead4bf6e46c9dd24d8fc3993edf7415a4fdc5a41d3
 
 (1) 알루미늄 판재는 KS D 6701, KS D 6705, 또는 ASTM B209에 따른다.
 
-<table><caption>표 2.2-1  구조용 알루미늄재 산업표준</caption><tbody><tr> <td> 산업표준 </td> <td> 종류 </td> <td> 기호 </td> <td>   </td> <td> 두께 <code>t_{\ddagger}</code>(mm) </td></tr><tr> <td rowspan="2"> ASTM B209 (KS D 6701) </td> <td> A 5083 P </td> <td> H321 </td> <td> 판재 박판 </td> <td> 5≤<code>t</code>≤40 </td></tr><tr> <td> A 5456 P </td> <td> H116 </td> <td> 박판 판재 </td> <td> 5≤<code>t</code>≤30 </td></tr><tr> <td rowspan="2"> ASTM B209 또는 ASTM B221 </td> <td rowspan="2"> A 6061 P </td> <td> T6 </td> <td> 형상재 판재 </td> <td> 5≤<code>t_{\ddagger}</code>≤6.5 </td></tr><tr> <td> T651 </td> <td> 형상재 판재 </td> <td> 6.5≤<code>t_{\ddagger}</code>≤100 </td></tr><tr> <td> ASTM B209 </td> <td> A 5086 P </td> <td> H116 (H112-KS) </td> <td> 판재 </td> <td> 6.5≤<code>t_{\ddagger}</code>≤50 </td></tr><tr> <td> ASTM B221 </td> <td> 6063 </td> <td> T6 </td> <td> 형상재 </td> <td> 3≤<code>t_{\ddagger}</code>≤25 </td></tr><tr> <td colspan="5"> 주:교량용 부재는 두께 5mm 이상의 두께를 갖는 알루미늄판을 사용하는 것이 좋다. </td></tr></tbody></table>
+<table><caption>표 2.2-1  구조용 알루미늄재 산업표준</caption><tbody><tr> <td> 산업표준 </td> <td> 종류 </td> <td> 기호 </td> <td>   </td> <td>
+
+두께 $`t_{\ddagger}`$(mm)
+
+</td></tr><tr> <td rowspan="2"> ASTM B209 (KS D 6701) </td> <td> A 5083 P </td> <td> H321 </td> <td> 판재 박판 </td> <td>
+
+5≤$`t`$≤40
+
+</td></tr><tr> <td> A 5456 P </td> <td> H116 </td> <td> 박판 판재 </td> <td>
+
+5≤$`t`$≤30
+
+</td></tr><tr> <td rowspan="2"> ASTM B209 또는 ASTM B221 </td> <td rowspan="2"> A 6061 P </td> <td> T6 </td> <td> 형상재 판재 </td> <td>
+
+5≤$`t_{\ddagger}`$≤6&#46;5
+
+</td></tr><tr> <td> T651 </td> <td> 형상재 판재 </td> <td>
+
+6&#46;5≤$`t_{\ddagger}`$≤100
+
+</td></tr><tr> <td> ASTM B209 </td> <td> A 5086 P </td> <td> H116 (H112-KS) </td> <td> 판재 </td> <td>
+
+6&#46;5≤$`t_{\ddagger}`$≤50
+
+</td></tr><tr> <td> ASTM B221 </td> <td> 6063 </td> <td> T6 </td> <td> 형상재 </td> <td>
+
+3≤$`t_{\ddagger}`$≤25
+
+</td></tr><tr> <td colspan="5"> 주:교량용 부재는 두께 5mm 이상의 두께를 갖는 알루미늄판을 사용하는 것이 좋다. </td></tr></tbody></table>
 
 #### 2.2.2 알루미늄 압출재
 

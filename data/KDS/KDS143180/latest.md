@@ -108,7 +108,51 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께($`t_{\ddagger}`$)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
 
-<table><caption>표 4.3-1 압축력을 받는 충전형 합성부재 압축 강재요소의 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> 조밀/비조밀 </td> <td> <code>\lambda_r</code> 비조밀/세장 </td> <td> <code>\lambda_{\max}</code> 최대허용 </td></tr><tr> <td> 각형강관1) </td> <td> <code>b</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>D</code>/<code>t</code> </td> <td> <code>\frac{0.15E}{F_y}</code> </td> <td> <code>\frac{0.19E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
+<table><caption>표 4.3-1 압축력을 받는 충전형 합성부재 압축 강재요소의 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td>
+
+$`\lambda_p`$ 조밀/비조밀
+
+</td> <td>
+
+$`\lambda_r`$ 비조밀/세장
+
+</td> <td>
+
+$`\lambda_{\max}`$ 최대허용
+
+</td></tr><tr> <td> 각형강관1) </td> <td>
+
+$`b`$/$`t`$
+
+</td> <td>
+
+$`2.26\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`3.00\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`5.00\sqrt{\frac{E}{F_y}}`$
+
+</td></tr><tr> <td> 원형강관 </td> <td>
+
+$`D`$/$`t`$
+
+</td> <td>
+
+$`\frac{0.15E}{F_y}`$
+
+</td> <td>
+
+$`\frac{0.19E}{F_y}`$
+
+</td> <td>
+
+$`\frac{0.31E}{F_y}`$
+
+</td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
 #### 4.3.2 휨을 받는 충전형합성단면의 분류
 
@@ -116,7 +160,67 @@ captured_blocks_sha256: "f1195b275f4d9942288ca839ad6650d002a88b63e6d977e12fd6f0f
 
 (2) 각형강관과 원형강관의 폭($`b`$) 또는 직경($`D`$)과 두께($`t_{\ddagger}`$)에 대한 정의는 KDS 14 31 10의 표 4.2-2를 참고한다.
 
-<table><caption>표 4.3-2 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td> <code>\lambda_p</code> (조밀/비조밀) </td> <td> <code>\lambda_r</code> (비조밀/세장) </td> <td> <code>\lambda_{\max}</code> (최대허용) </td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td> <code>i</code>/<code>t</code> </td> <td> <code>2.26\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.00\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 각형강관1)의 웨브 </td> <td> <code>h</code>/<code>t</code> </td> <td> <code>3.00\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td> <td> <code>5.70\sqrt{\frac{E}{F_y}}</code> </td></tr><tr> <td> 원형강관 </td> <td> <code>L</code>/<code>t</code> </td> <td> <code>\frac{0.09E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td> <td> <code>\frac{0.31E}{F_y}</code> </td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
+<table><caption>표 4.3-2 휨을 받는 충전형 합성부재의 압축 강재요소에 대한 폭두께비 제한</caption><tbody><tr> <td> 구분 </td> <td> 폭두께비 </td> <td>
+
+$`\lambda_p`$ (조밀/비조밀)
+
+</td> <td>
+
+$`\lambda_r`$ (비조밀/세장)
+
+</td> <td>
+
+$`\lambda_{\max}`$ (최대허용)
+
+</td></tr><tr> <td> 각형강관1)의 플랜지 </td> <td>
+
+$`i`$/$`t`$
+
+</td> <td>
+
+$`2.26\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`3.00\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`5.00\sqrt{\frac{E}{F_y}}`$
+
+</td></tr><tr> <td> 각형강관1)의 웨브 </td> <td>
+
+$`h`$/$`t`$
+
+</td> <td>
+
+$`3.00\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`5.70\sqrt{\frac{E}{F_y}}`$
+
+</td> <td>
+
+$`5.70\sqrt{\frac{E}{F_y}}`$
+
+</td></tr><tr> <td> 원형강관 </td> <td>
+
+$`L`$/$`t`$
+
+</td> <td>
+
+$`\frac{0.09E}{F_y}`$
+
+</td> <td>
+
+$`\frac{0.31E}{F_y}`$
+
+</td> <td>
+
+$`\frac{0.31E}{F_y}`$
+
+</td></tr><tr> <td colspan="5"> 주 1) 사각형 강관 및 두께가 일정한 용접 사각형 강관을 나타냄. </td></tr></tbody></table>
 
 ### 4.4 축력을 받는 부재
 
@@ -414,7 +518,15 @@ $`F_{fn}`$ : 표 4.4-1에서 규정된 공칭부착응력(MPa)
 
 표 4.4-1의 공칭부착응력은 콘크리트와 접하는 강재단면 표면에 도장, 기름, 윤활유 및  녹 등이 없는 경우에 가정된 값이다.
 
-<table><caption>표 4.4-1 공칭부착응력, <code>F_{ex}</code> </caption><tbody><tr> <td colspan="2"> 단면 종류 </td> <td>  <code>F_{ex}</code>, <code>\text{MPa}</code> </td></tr><tr> <td colspan="2"> 콘크리트에 완전히 매입된 강재단면 </td> <td> 0.66 </td></tr><tr> <td rowspan="2"> 콘크리트충전 각형강관 단면 </td> <td> 조밀단면 </td> <td> 0.40 </td></tr><tr> <td> 비조밀, 세장단면  </td> <td> 0.40 </td></tr><tr> <td rowspan="2"> 콘크리트충전 원형강관 단면 </td> <td> 조밀단면 </td> <td> 1.22 </td></tr><tr> <td> 비조밀, 세장단면  </td> <td> 0.40 </td></tr><tr> <td colspan="3"> ※ 일반적이지 않은 형상은 별도의 실험으로 증명한 공칭부착응력을 사용할 수 있다. </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;4&#45;1 공칭부착응력, $`F_{ex}`$
+
+</caption><tbody><tr> <td colspan="2"> 단면 종류 </td> <td>
+
+$`F_{ex}`$, $`\text{MPa}`$
+
+</td></tr><tr> <td colspan="2"> 콘크리트에 완전히 매입된 강재단면 </td> <td> 0.66 </td></tr><tr> <td rowspan="2"> 콘크리트충전 각형강관 단면 </td> <td> 조밀단면 </td> <td> 0.40 </td></tr><tr> <td> 비조밀, 세장단면  </td> <td> 0.40 </td></tr><tr> <td rowspan="2"> 콘크리트충전 원형강관 단면 </td> <td> 조밀단면 </td> <td> 1.22 </td></tr><tr> <td> 비조밀, 세장단면  </td> <td> 0.40 </td></tr><tr> <td colspan="3"> ※ 일반적이지 않은 형상은 별도의 실험으로 증명한 공칭부착응력을 사용할 수 있다. </td></tr></tbody></table>
 
 표 4.4-1에 주어진 콘크리트에 완전 매입된 H형강  단면의 공칭부착응력 $`F_{in}`$은 플랜지에 대한 콘크리트의 최소 유효 피복두께가 40 mm이고 4.4.1.4의 (1)과 (2)를 만족하고,  4.4.1.1에 따른 횡방향 철근과 길이방향 철근이 있는 단면에 적용할 수 있다. 플랜지에 대한 유효 피복두께가 더 두껍고, 플랜지의 피복 콘크리트를 충분히 구속시킬 수 있는 횡방향 철근과 길이방향 철근이 있는 경우에는 좀 더 높은 부착응력 값을 사용할 수 있다. 피복두께를 고려한 공칭부착응력은 실험으로 증명되지 않는 한, $`\beta_c F_{in}`$값을 사용하여야 하며, $`\beta_c`$는 식 (4.4-25)에 의해 결정한다.
 
@@ -714,7 +826,31 @@ $`w_c`$ : 콘크리트의 단위체적 당 무게($`1,500 \le w_c \le 2,500`$ kg
 
 (2) 표 4.8-1은 여러 가지 경우에 대한 $`R_a`$와 $`R_p`$의 값을 나타낸 것이다.
 
-<table><caption>표 4.3-4 <code>R_g</code>와 <code>R_p</code>의 값</caption><tbody><tr> <td colspan="3"> 조건 </td> <td> <code>R_g</code> </td> <td> <code>R_p</code> </td></tr><tr> <td colspan="3"> 골데크플레이트를 사용하지 않은 경우 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 데크플레이트의 골방향이 강재보와 평행한 경우 </td> <td colspan="2">  <code>\frac{w_r}{h_r}\ge 1.5</code> </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td colspan="2"> <code>\frac{w_r}{h_r}&lt; 1.5</code> </td> <td> 0.85* </td> <td> 0.75 </td></tr><tr> <td rowspan="6"> 데크플레이트의 골방향이 강재보에 직각인 경우에 데크플레이트의 골 당 스터드 전단연결재의 개수 </td> <td rowspan="3"> 약한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.6 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.6 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.6 </td></tr><tr> <td rowspan="3"> 강한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.75 </td></tr><tr> <td colspan="5"> <code>h_r</code> : 리브의 공칭높이 (mm) <code>w_+</code> : 콘크리트 리브 또는 헌치의 평균 폭 (mm)  * : 스터드 전단연결재가 1개인 경우 ·약한 위치의 스터드 전단연결재 : <code>e_{mix-bt} &lt;</code>50 mm인 경우 ·강한 위치의 스터드 전단연결재 : <code>e_{mix-bt} \ge</code>50 mm인 경우 </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;3&#45;4 $`R_g`$와 $`R_p`$의 값
+
+</caption><tbody><tr> <td colspan="3"> 조건 </td> <td>
+
+$`R_g`$
+
+</td> <td>
+
+$`R_p`$
+
+</td></tr><tr> <td colspan="3"> 골데크플레이트를 사용하지 않은 경우 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td rowspan="2"> 데크플레이트의 골방향이 강재보와 평행한 경우 </td> <td colspan="2">
+
+$`\frac{w_r}{h_r}\ge 1.5`$
+
+</td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td colspan="2">
+
+$`\frac{w_r}{h_r}< 1.5`$
+
+</td> <td> 0.85* </td> <td> 0.75 </td></tr><tr> <td rowspan="6"> 데크플레이트의 골방향이 강재보에 직각인 경우에 데크플레이트의 골 당 스터드 전단연결재의 개수 </td> <td rowspan="3"> 약한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.6 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.6 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.6 </td></tr><tr> <td rowspan="3"> 강한 위치의 스터드 전단연결재 </td> <td> 1개 </td> <td> 1.0 </td> <td> 0.75 </td></tr><tr> <td> 2개 </td> <td> 0.85 </td> <td> 0.75 </td></tr><tr> <td> 3개 이상 </td> <td> 0.7 </td> <td> 0.75 </td></tr><tr> <td colspan="5">
+
+$`h_r`$ : 리브의 공칭높이 (mm) $`w_+`$ : 콘크리트 리브 또는 헌치의 평균 폭 (mm) &#42; : 스터드 전단연결재가 1개인 경우 ·약한 위치의 스터드 전단연결재 : $`e_{mix-bt} <`$50 mm인 경우 ·강한 위치의 스터드 전단연결재 : $`e_{mix-bt} \ge`$50 mm인 경우
+
+</td></tr></tbody></table>
 
 ##### 4.8.2.2  ㄷ형강 앵커(전단연결재)의 강도
 
@@ -762,7 +898,35 @@ $`L_a`$ : ㄷ형강 전단연결재의 길이(mm)
 
 (5) 표 4.8-2는 각 하중조건에 대한 스터드 전단연결재의 최소 길이 / 직경비($`h/d`$)를 나타낸 것이다.
 
-<table><caption>표 4.8-2 스터드 전단연결재의 최소 길이/직경비 <code>h/d</code></caption><tbody><tr> <td> 하중조건 </td> <td> 보통콘크리트 </td> <td> 경량콘크리트 </td></tr><tr> <td> 전단 </td> <td> <code>h/d \ge 5</code> </td> <td> <code>h/d \ge 7</code> </td></tr><tr> <td> 인장 </td> <td> <code>h/d \ge 8</code> </td> <td> <code>h/d \ge 10</code> </td></tr><tr> <td> 전단과 인장의 조합력 </td> <td> <code>h/d \ge 8</code> </td> <td> * </td></tr><tr> <td colspan="3"> <code>h/d =</code>몸체직경에 대한 스터드 전단연결재의 길이의 비 * 경량 콘크리트에 묻힌 전단연결재에 대한 조합력의 작용효과는 KDS 14 20 00에 따른다. </td></tr></tbody></table>
+<table><caption>
+
+표 4&#46;8&#45;2 스터드 전단연결재의 최소 길이/직경비 $`h/d`$
+
+</caption><tbody><tr> <td> 하중조건 </td> <td> 보통콘크리트 </td> <td> 경량콘크리트 </td></tr><tr> <td> 전단 </td> <td>
+
+$`h/d \ge 5`$
+
+</td> <td>
+
+$`h/d \ge 7`$
+
+</td></tr><tr> <td> 인장 </td> <td>
+
+$`h/d \ge 8`$
+
+</td> <td>
+
+$`h/d \ge 10`$
+
+</td></tr><tr> <td> 전단과 인장의 조합력 </td> <td>
+
+$`h/d \ge 8`$
+
+</td> <td> * </td></tr><tr> <td colspan="3">
+
+$`h/d =`$몸체직경에 대한 스터드 전단연결재의 길이의 비 &#42; 경량 콘크리트에 묻힌 전단연결재에 대한 조합력의 작용효과는 KDS 14 20 00에 따른다&#46;
+
+</td></tr></tbody></table>
 
 ##### 4.8.3.1 스터드 전단연결재의 전단강도
 
