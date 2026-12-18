@@ -64,11 +64,15 @@ captured_blocks_sha256: "04b235bd24dd6973105f1bd203b545d0ed243c3b7fc9105a3962f6a
 
 ① 여과재료가 노상토에 의하여 막히지 않기 위한 조건
 
-<table><tbody><tr> <td> <code>\frac{D_{15}(\text{여과재료})}{D_{85}(\text{노상토})}&lt;5</code> </td> <td> (2.1-1) </td></tr></tbody></table>
+$$
+\frac{D_{15}(\text{여과재료})}{D_{85}(\text{노상토})}<5 \tag{2.1-1}
+$$
 
 ② 여과재료가 노상토에 비하여 충분한 투수성을 갖기 위한 조건
 
-<table><tbody><tr> <td> <code>\frac{D_{15}(\text{여과재료})}{D_{15}(\text{노상토})}&gt;5</code> </td> <td> (2.1-2) </td></tr></tbody></table>
+$$
+\frac{D_{15}(\text{여과재료})}{D_{15}(\text{노상토})}>5 \tag{2.1-2}
+$$
 
 ③ D15, D85는 입경가적곡선에서 통과 백분율이 15%, 85%에 해당되는 입경을 말한다.
 
@@ -82,11 +86,15 @@ captured_blocks_sha256: "04b235bd24dd6973105f1bd203b545d0ed243c3b7fc9105a3962f6a
 
 ① 여과재료가 노상토에 의하여 막히거나 흙 입자 유실이 발생하지 않기 위한 조건
 
-<table><tbody><tr> <td> <code>\frac{D_{eos}(\text{여과재료})}{D_{85}(\text{노상토})}&lt;0.5 \sim 1.0</code> </td> <td> (2.1-3) </td></tr></tbody></table>
+$$
+\frac{D_{eos}(\text{여과재료})}{D_{85}(\text{노상토})}<0.5 \sim 1.0 \tag{2.1-3}
+$$
 
 ② 여과재료가 노상토에 비하여 충분한 투수성을 갖기 위한 조건
 
-<table><tbody><tr> <td> <code>\frac{K_g(\text{여과재료})}{K_s(\text{노상토})}&gt;10 \sim 100</code> </td> <td> (2.1-4) </td></tr></tbody></table>
+$$
+\frac{K_g(\text{여과재료})}{K_s(\text{노상토})}>10 \sim 100 \tag{2.1-4}
+$$
 
 ③ Deos는 토목섬유의 유효구멍크기(시료의 95% 통과입경으로 정함)이며 Ks와 Kg는 노상토와 토목섬유의 수직 투수계수(cm/s)를 말한다.
 

@@ -1,8 +1,17 @@
 {
   "kind": "latex",
-  "model": "gemini-3.6-flash",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": "k = \\frac{Q}{2\\pi H^3} [ H \\log_e \\{ \\frac{H}{Y} + \\sqrt{1 + (\\frac{H}{Y})^2} \\} - \\sqrt{Y^2 + H^2} + Y"
+  "source": "kcsc",
+  "source_document_sha256": "828d3f1e8db1b063be1d2e77bb0040b3745eee2f0d63ba0f34700645a860cf29",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 1043,
+    "section": "Section1"
+  },
+  "source_revision": "2018-04-24-1127",
+  "source_script": "rm k = Q over 2πH^3  〔H log_e ｛ H over ϒ + sqrt {1+ ({H} over {ϒ})^2 }｝- sqrt {ϒ^2 + H^2 }+ ϒ",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2067%2010%2010:2018-04-24",
+  "value": "\\mathrm{k}=\\frac{Q}{2\\pi H^3}[H\\log_e\\left\\{\\frac{H}{\\Upsilon}+\\sqrt{1+\\left(\\frac{H}{\\Upsilon}\\right)^2}\\right\\}-\\sqrt{\\Upsilon^2+H^2}+\\Upsilon"
 }

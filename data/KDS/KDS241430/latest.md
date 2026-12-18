@@ -2822,7 +2822,7 @@ $`\gamma'`$ : 표 4.11-1에 표시한 보정계수
 
 <table><caption>표 4.11-1 면내좌굴계수(<code>Q</code>) 및 보정계수()</caption><tbody><tr> <td colspan="4" rowspan="2">                   <code>f_j</code>   구조형식 </td> <td colspan="5"> <code>,</code> </td> <td rowspan="2">  </td></tr><tr> <td> 0.00 </td> <td> 0.10 </td> <td> 0.15 </td> <td> 0.20 </td> <td> 0.30 </td></tr><tr> <td rowspan="2"> 무보강 아치 </td> <td colspan="3"> 2힌지 아치 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="2"> 9 </td></tr><tr> <td colspan="3"> 고정 아치 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td rowspan="7"> 보강거더에 축방향력이 생기지 않는 2힌지 보강아치 </td> <td colspan="3"> 측경간이 없는 경우 </td> <td> 39.5 </td> <td> 36.0 </td> <td> 32.0 </td> <td> 28.0 </td> <td> 20.0 </td> <td rowspan="7"> 12 </td></tr><tr> <td rowspan="6"> 측경간이  있는 경우 </td> <td rowspan="6">  </td> <td> 0.00 </td> <td> 81.0 </td> <td> 76.0 </td> <td> 69.5 </td> <td> 63.0 </td> <td> 48.0 </td></tr><tr> <td> 0.25 </td> <td> 63.0 </td> <td> 58.5 </td> <td> 52.5 </td> <td> 47.0 </td> <td> 34.5 </td></tr><tr> <td> 0.50 </td> <td> 55.5 </td> <td> 51.5 </td> <td> 46.5 </td> <td> 41.5 </td> <td> 30.5 </td></tr><tr> <td> 0.75 </td> <td> 51.5 </td> <td> 48.0 </td> <td> 43.0 </td> <td> 38.5 </td> <td> 28.5 </td></tr><tr> <td> 1.00 </td> <td> 49.0 </td> <td> 45.5 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 27.0 </td></tr><tr> <td> 2.00 </td> <td> 45.0 </td> <td> 41.0 </td> <td> 36.5 </td> <td> 32.0 </td> <td> 22.5 </td></tr></tbody></table>
 
-여기서, ⒜$`\lambda = \frac{a}{L}(1+I_A/I_G`$                       (4.11-2)
+여기서, ⒜$`\lambda=\frac{a}{L}(1+I_A/I_G)`$                       (4.11-2)
 
 $`a`$: 보강거더의 측경간의 지간(mm)
 
@@ -2918,7 +2918,7 @@ $`\hat{c}`$ : 식  (4.11-8)에 규정하는 값
 
 $`\bar{k}`$ : 그림 4.11-1의 재하상태에 있어서 행어 또는 지주가 분담하는 하중을$`(p+w)k`$로 보고 구해지는 $`k`$의 값. 다만, 상로 보강 아치에서 아치와 보강 거더를 아치 크라운부위에서 강결하지 않았을 때는 $`k=1`$로 한다.
 
-<table><caption>표 4.11-2 면외좌굴에 대한<img src="../../assets/c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td rowspan="2">         아치높이의 비                  <code>f /</code>            단면 </td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td> <code>I_z</code>= 일정 </td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td> <code>I_{z}(x)=I_{z,c}/\cos\theta(x</code> </td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
+<table><caption>표 4.11-2 면외좌굴에 대한<img src="../../assets/c6a3e171379cbde3128a9082be1d0cb0c2e14d86e7163300c4db232fd7f8986e.gif" alt="KCSC image">의 값</caption><tbody><tr> <td rowspan="2">         아치높이의 비                  <code>f /</code>            단면 </td> <td colspan="5"> <img src="../../assets/400a259ff6e137e6d271513224e7a3fc8b7625da11abff2085f665cfa619d0a7.gif" alt="KCSC image"> </td></tr><tr> <td> 0.05 </td> <td> 0.10 </td> <td> 0.20 </td> <td> 0.30 </td> <td> 0.40 </td></tr><tr> <td> <code>I_z</code>= 일정 </td> <td> 0.50 </td> <td> 0.54 </td> <td> 0.65 </td> <td> 0.82 </td> <td> 1.07 </td></tr><tr> <td> <code>\boldsymbol{I_z(x)=I_{z,c}/\cos\theta(x)}</code> </td> <td> 0.50 </td> <td> 0.52 </td> <td> 0.59 </td> <td> 0.71 </td> <td> 0.86 </td></tr></tbody></table>
 
 #### 4.11.4 부재의 설계
 
@@ -2952,7 +2952,7 @@ $`f_{ca}^a`$ : 구조용 강재 및 용접부의 허용응력의 규정에 의�
 
 $`f_{\pm a}`$: 보강거더의 하부플랜지의 허용인장응력의 평균값(MPa)
 
-$`\mathcal{B}`$ :$`1.75 (0.04 + 0.004 \frac{l}{r}`$(보강 거더에 축력이 생기는 경우)
+$`\mathcal{B}`$ :$`1.75\left(0.04+0.004\frac{l}{r}\right)`$(보강 거더에 축력이 생기는 경우)
 
 $`0.04 \div 0.004 =`$(보강 거더에 축력이 생기지 않는 경우)
 
@@ -3102,7 +3102,9 @@ $`\mathcal{F}`$ : 플랜지의 집중력. 그림 4.12-2로 거더의 전단지�
 
 마. 복부판의 판두께는 전단응력에 의해 결정한다. 다만, L. S. Beedle의 방법으로 전단응력으로 검토시 허용전단응력 $`v_o`$을 $`0.45 f_{t0}`$ 이하로 할 수 있다. 복부판의 최대전단응력을 상세해석에 의해 산출한 경우는 허용전단응력 4.2.1에 규정된 $`v_o`$ 이하가 되도록 한다. 복부판의 전단응력은 식 (4.12-5)에 따라 구한다.(그림 4.12-2 참조)
 
-<table><tbody><tr> <td> <code>v_{o1} = \frac{F_{o1}}{2d_2t} \\ v_{i1} = \frac{F_{i1} - V_2}{2d_2t} = v_{o1} \\ v_{o2} = \frac{F_{o2}}{2d_1t} \\ v_{i2} = \frac{F_{i2} - V_1}{2d_1t} = v_{o2}</code> </td> <td> (4.12-5) </td></tr></tbody></table>
+$$
+\begin{gathered}v_{o1} = \frac{F_{o1}}{2d_2t} \\ v_{i1} = \frac{F_{i1} - V_2}{2d_2t} = v_{o1} \\ v_{o2} = \frac{F_{o2}}{2d_1t} \\ v_{i2} = \frac{F_{i2} - V_1}{2d_1t} = v_{o2}\end{gathered} \tag{4.12-5}
+$$
 
 여기서, $`F_{o1}, F_{c1}`$ : 기둥에 작용하는 보의 플랜지로부터의 집중력(N)
 

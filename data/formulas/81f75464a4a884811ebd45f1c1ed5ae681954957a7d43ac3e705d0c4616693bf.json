@@ -1,8 +1,17 @@
 {
   "kind": "latex",
-  "model": "gemini-3.6-flash",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": "("
+  "source": "kcsc",
+  "source_document_sha256": "b208104275d0e8d6a2712c5adad771ff00f63dc194b6d272cb5a4d68548199cb",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 200,
+    "section": "Section1"
+  },
+  "source_revision": "2016-06-30-18",
+  "source_script": "Q",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2012%2010:2016-06-30",
+  "value": "Q"
 }

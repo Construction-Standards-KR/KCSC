@@ -5751,7 +5751,7 @@ a) 가장자리 기둥 b) 모서리 기둥
 ② 2방향 전단철근이 필요한 위치에서의 최소 전단철근량 $`A_{v,\min}`$은 식 (4.6-17)과 같다.
 
 $$
-A_{v,\min}(1.5 \sin\alpha + \cos\alpha)/(s, s_t) \ge (0.08 \sqrt{f_{ck}} / f_y \tag{4.6-17}
+A_{v,\min}(1.5\sin\alpha+\cos\alpha)/(s_r\,s_t)\ge(0.08\sqrt{f_{ck}}/f_y \tag{4.6-17}
 $$
 
 여기서, $`a`$ = 주철근과 전단철근 사이의 경사각(예, 수직전단철근 $`\alpha = 90^\circ`$, $`\sin\alpha = 1`$)

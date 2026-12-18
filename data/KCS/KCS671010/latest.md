@@ -1679,7 +1679,7 @@ W10 : 시험공 및 깔때기속 모래무게(g),   W11：시험공을 채우는
 (라) 측정한 수위로 수직공 안의 수심(H)를 구하고 주수량을 주수시간으로 나누어 단위시간당 주수량(Q)을 계산하여 다음식으로 현장투수계수를 구한다.
 
 $$
-k = \frac{Q}{2\pi H^3} [ H \log_e \{ \frac{H}{Y} + \sqrt{1 + (\frac{H}{Y})^2} \} - \sqrt{Y^2 + H^2} + Y \tag{3.10-13}
+\mathrm{k}=\frac{Q}{2\pi H^3}[H\log_e\left\{\frac{H}{\Upsilon}+\sqrt{1+\left(\frac{H}{\Upsilon}\right)^2}\right\}-\sqrt{\Upsilon^2+H^2}+\Upsilon \tag{3.10-13}
 $$
 
 여기서 Ｑ ： 단위시간당 주수량(㎤/s), $`\Upsilon`$  ： 수직공의 반경(cm)

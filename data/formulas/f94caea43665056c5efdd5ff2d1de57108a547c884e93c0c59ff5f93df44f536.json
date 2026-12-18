@@ -4,5 +4,5 @@
   "reviewed": false,
   "schema": 1,
   "source": "gemini",
-  "value": "v_{o1} = \\frac{F_{o1}}{2d_2t} \\\\ v_{i1} = \\frac{F_{i1} - V_2}{2d_2t} = v_{o1} \\\\ v_{o2} = \\frac{F_{o2}}{2d_1t} \\\\ v_{i2} = \\frac{F_{i2} - V_1}{2d_1t} = v_{o2}"
+  "value": "\\begin{gathered}v_{o1} = \\frac{F_{o1}}{2d_2t} \\\\ v_{i1} = \\frac{F_{i1} - V_2}{2d_2t} = v_{o1} \\\\ v_{o2} = \\frac{F_{o2}}{2d_1t} \\\\ v_{i2} = \\frac{F_{i2} - V_1}{2d_1t} = v_{o2}\\end{gathered}"
 }

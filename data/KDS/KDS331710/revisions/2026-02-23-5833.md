@@ -1809,16 +1809,9 @@ RC 프레임으로 지지된 저장탱크</td>
 
 ① 내압에 의한 축방향 변형률은 다음과 같이 산정한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\varepsilon_i = \frac{P(D-t)}{2t B} \nu</code></td>
-<td>
-(4.9.3.3-1)</td>
-</tr>
-</tbody>
-</table>
+$$
+\varepsilon_i = \frac{P(D-t)}{2t B} \nu \tag{4.9.3.3-1}
+$$
 
 <table>
 <tbody>
@@ -1887,16 +1880,9 @@ RC 프레임으로 지지된 저장탱크</td>
 
 ② 상재하중(차량하중)에 의한 축방향 변형률은 다음과 같이 산정한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\varepsilon_o = \frac{0.322 W_m}{ZB} \sqrt{\frac{EI}{K_v D}}</code></td>
-<td>
-(4.9.3.3-2)</td>
-</tr>
-</tbody>
-</table>
+$$
+\varepsilon_o = \frac{0.322 W_m}{ZB} \sqrt{\frac{EI}{K_v D}} \tag{4.9.3.3-2}
+$$
 
 <table>
 <tbody>
@@ -2064,16 +2050,9 @@ h 〈 1.5</td>
 
 ③ 지진하중에 의한 지반변형률은 다음과 같이 산정한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\varepsilon_a = \frac{V_m}{C}</code></td>
-<td>
-(4.9.3.3-3)</td>
-</tr>
-</tbody>
-</table>
+$$
+\varepsilon_a = \frac{V_m}{C} \tag{4.9.3.3-3}
+$$
 
 <table>
 <tbody>
@@ -2172,16 +2151,9 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 Rayleigh 파의 겉보기 파장은 다음 식으로 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\lambda = \frac{C}{f}</code></td>
-<td>
-(4.9.3.3-7)</td>
-</tr>
-</tbody>
-</table>
+$$
+\lambda = \frac{C}{f} \tag{4.9.3.3-7}
+$$
 
 <table>
 <tbody>
@@ -2220,42 +2192,21 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 분리길이는 다음 식으로 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>L = \frac{\lambda}{4}</code></td>
-<td>
-(4.9.3.3-8)</td>
-</tr>
-</tbody>
-</table>
+$$
+L = \frac{\lambda}{4} \tag{4.9.3.3-8}
+$$
 
 진동주기는 다음 식으로 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>T = \frac{1}{f}</code></td>
-<td>
-(4.9.3.3-9)</td>
-</tr>
-</tbody>
-</table>
+$$
+T = \frac{1}{f} \tag{4.9.3.3-9}
+$$
 
 지반의 최대입자속도는 속도 표준응답스펙트럼으로부터 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>V_m = S_v(T, \xi)</code></td>
-<td>
-(4.9.3.3-10)</td>
-</tr>
-</tbody>
-</table>
+$$
+V_m = S_v(T, \xi) \tag{4.9.3.3-10}
+$$
 
 <table>
 <tbody>
@@ -2304,16 +2255,9 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 ④ 지반-배관 마찰변형률은 다음 식으로 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\epsilon_f = \frac{f_m \cdot L}{E A}</code></td>
-<td>
-(4.9.3.3-11)</td>
-</tr>
-</tbody>
-</table>
+$$
+\epsilon_f = \frac{f_m \cdot L}{E A} \tag{4.9.3.3-11}
+$$
 
 <table>
 <tbody>
@@ -2362,16 +2306,9 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 마찰저항력 $`f_m`$은 다음 식으로 구한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>f_m = \mu \cdot \gamma \cdot z \frac{1+k_s}{2} \pi D</code></td>
-<td>
-(4.9.3.3-12)</td>
-</tr>
-</tbody>
-</table>
+$$
+f_m = \mu \cdot \gamma \cdot z \frac{1+k_s}{2} \pi D \tag{4.9.3.3-12}
+$$
 
 <table>
 <tbody>
@@ -2432,29 +2369,15 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 ⑥ 지반변형률과 마찰변형률을 분리길이 $`L`$ 의 함수로 나타내면 지반변형률과 마찰변형률이 같을 때, 즉 $`\varepsilon_f = \varepsilon_g`$ 가 될 때의 분리길이가 배관의 변형을 지배하는 분리길이 $`L^*`$ 이 되며 그때의 변형률이 배관의 설계변형률이 된다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\epsilon_p = \epsilon_q(\mathcal{L}^*) = \epsilon_f(\mathcal{L}^*)</code></td>
-<td>
-(4.9.3.3-13)</td>
-</tr>
-</tbody>
-</table>
+$$
+\epsilon_p = \epsilon_q(\mathcal{L}^*) = \epsilon_f(\mathcal{L}^*) \tag{4.9.3.3-13}
+$$
 
 이음매(용접부)의 변형률은 직관변형률 값의 2배로 한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\bar{\epsilon}_p = 2.0 \epsilon_p</code></td>
-<td>
-(4.9.3.3-14)</td>
-</tr>
-</tbody>
-</table>
+$$
+\bar{\epsilon}_p = 2.0 \epsilon_p \tag{4.9.3.3-14}
+$$
 
 <table>
 <tbody>
@@ -2491,16 +2414,9 @@ Rayleigh 파의 겉보기 전파속도(m/sec)</td>
 
 ④ L형관과 T형관 등의 이형배관계의 배관변형률은 다음 식으로 계산한다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>\epsilon_p = \frac{f_m L'}{2 A B}</code></td>
-<td>
-(4.9.3.3-15)</td>
-</tr>
-</tbody>
-</table>
+$$
+\epsilon_p = \frac{f_m L'}{2 A B} \tag{4.9.3.3-15}
+$$
 
 <table>
 <tbody>
@@ -2986,16 +2902,9 @@ PE</td>
 
 (2) 구조물이 정형구조물인 경우, 다음 식에 따라 증폭계수 $`C_i`$를 계산할 수 있다.
 
-<table>
-<tbody>
-<tr>
-<td>
-<code>C_z = 1 + 2\frac{z}{h}</code></td>
-<td>
-(A.3.3-1)</td>
-</tr>
-</tbody>
-</table>
+$$
+C_z = 1 + 2\frac{z}{h} \tag{A.3.3-1}
+$$
 
 여기서,
 
