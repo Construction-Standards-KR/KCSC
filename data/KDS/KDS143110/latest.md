@@ -78,7 +78,7 @@ $$
 
 $`d`$ : 연결재의 구멍 공칭치수(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 부재의 두께(mm)
+$`t`$ : 부재의 두께(mm)
 
 ② 불규칙배치(엇모배치)인 경우
 
@@ -192,11 +192,11 @@ $$
 
 $`\phi_t = 0.75`$
 
-여기서, $`b_{eff}`$ : 유효연단거리 (= 2<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">+16)(mm)
+여기서, $`b_{eff}`$ : 유효연단거리 (= 2$`t`$+16)(mm)
 
 다만, 볼트구멍 연단으로부터 작용하는 힘의 직각방향으로 측정한 부재의 연단까지 거리보다 크지 않아야 한다.
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판재의 두께(mm)
+$`t`$ : 판재의 두께(mm)
 
 $`F_{u}`$ : 인장강도(MPa)
 
@@ -216,7 +216,7 @@ $`a`$ : 핀구멍의 연단으로부터 힘의 방향과 평행하게 측정한 
 
 $`d`$ : 핀직경(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판재의 두께(mm)
+$`t`$ : 판재의 두께(mm)
 
 ###### 4.1.5.1.3 핀의 투영면적에 대한 지압
 
@@ -1252,7 +1252,7 @@ $`S`$ : 탄성단면계수(mm3)
 
 $`D`$ : 원형강관의 외경(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 원형강관의 두께(mm)
+$`t`$  : 원형강관의 두께(mm)
 
 ###### 4.3.2.1.1.9 T형강 및 쌍ㄱ형강
 
@@ -1424,9 +1424,9 @@ $`I_z`$ : 약축에 대한 단면2차모멘트(mm4)
 
 $`r_z`$ : 약축에 대한 단면2차반경(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : ㄱ형강다리의 두께
+$`t`$ : ㄱ형강다리의 두께
 
-$`\beta_w =`$<img src="../../assets/c0c19f3dbdb67a4b1fd2b87db7dd0fb043b009751c3c8094372651f4033df5ab.gif" alt="KCSC image">
+$`\beta_w =`$$`\frac{1}{I_w}=\int_A z(w^2+z^2)\,dA-2z_0`$
 
 여기서,  $`z_0`$는 단면중심에서 $`\hat{z}`$축의 전단중심까지의 거리이고 $`I_{\omega}`$는 주축에 대한 단면2차모멘트이다. 압축을 받는 다리길이가 짧은 경우 (+)의 값을, 압축을 받는 다리길이가 긴 경우 ($`-`$)의 값을 갖는다.
 
@@ -1488,7 +1488,7 @@ $$
 F_{cr} = \frac{1.9 E C_b}{\frac{L_b d}{t^2}} \tag{4.3-74}
 $$
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 휨축과 평행한 방향의 강봉단면의 폭(mm)
+$`t`$ : 휨축과 평행한 방향의 강봉단면의 폭(mm)
 
 $`d`$ : 각형강봉의 두께(mm)
 
@@ -1832,7 +1832,7 @@ $`D`$ : 강관의 외경(mm)
 
 $`L_y`$ : 최대전단력 작용점과 전단력이 0인 점 사이의 거리(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 강관의 두께(mm)
+$`t`$ : 강관의 두께(mm)
 
 ###### 4.3.2.1.2.7 약축에 대해 전단이 작용하는 1축 또는 2축대칭 단면
 
@@ -4210,7 +4210,7 @@ $`I_y`$ : 휨축에 수직한 축에 대한 단면2차모멘트(mm4)
 
 $`b`$ : 판 사이의 순간격(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 판 두께(mm)
+$`t`$  : 판 두께(mm)
 
 (3) 원형강관
 
@@ -4222,7 +4222,7 @@ $`2\sqrt{\frac{E}{F_y}}<\frac{D}{t}\le 8.8\sqrt{\frac{E}{F_y}}`$인 경우 : $`M
 
 여기서, $`D`$ : 원형강관의 외경(mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 강관의 두께(mm)
+$`t`$ : 강관의 두께(mm)
 
 (4) ⊏형강, L형강, T형강 및 강봉
 
@@ -4598,7 +4598,7 @@ $$
 
 여기서, $`\hbar`$ : 4.2.1.1.2에 정의된 내측 모서리 반경을 감한 플랜지 사이의 순간격 (mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 설계벽두께
+$`t`$ : 설계벽두께
 
 (2) 비틀림전단상수 $`C`$는 다음과 같이 안전측으로 취할 수 있다.
 
@@ -4890,7 +4890,7 @@ $$
 (R_{pB})_n = 1\cdot 5 t D F_y \tag{4.5-16}
 $$
 
-여기서, <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image"> : 판의 두께 (mm)
+여기서, $`t`$ : 판의 두께 (mm)
 
 $`D`$ : 핀의 직경 (mm)
 
@@ -5086,7 +5086,7 @@ $`\alpha_L`$ : 활하중 하중계수
 
 $`\alpha_{E}`$ : 지진하중 하중계수
 
-<img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image"> : 충격계수
+$`i`$ : 충격계수
 
 ###### 4.5.4.2.3.1 고정하중에 의한 압축력
 
@@ -5200,7 +5200,7 @@ $$
 f_b = \frac{3 \phi_t \rho F_m E}{(K R / r)^2} \tag{4.5-28}
 $$
 
-여기서, <img src="../../assets/c624e343c18241b285b98bb51b9814b4e28bca671926573ea019957826444c31.gif" alt="KCSC image"> : 좌굴저항계수
+여기서, $`\phi_t`$ : 좌굴저항계수
 
 $`F_y`$ : 파형강판의 항복강도 (MPa)
 
@@ -5460,7 +5460,7 @@ $`\alpha_L`$  : 활하중 하중계수
 
 $`\alpha_{E}`$  : 지진하중 하중계수
 
-<img src="../../assets/d0e08624e8ef73e8e031c45d3648210d7b8ea5bf33ccfa667f0eeb29bb411f58.gif" alt="KCSC image">  : 충격계수
+$`i`$  : 충격계수
 
 ###### 4.5.4.3.3.1 고정하중에 의한 휨모멘트
 

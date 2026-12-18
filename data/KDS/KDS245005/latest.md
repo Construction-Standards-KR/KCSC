@@ -186,7 +186,7 @@ captured_blocks_sha256: "b658086dda10326c3fa6f02021ffeabd1ae76cf28889c72fdad9a44
 
 ·$`\bar{k}`$     : 압축단으로부터 중립축과 인장보강근 중심과의 거리 비
 
-·<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">     : 부재의 길이, m
+·$`l`$     : 부재의 길이, m
 
 ·$`i_q`$    : 받침부에서 그 중심선을 지난 묻힘길이 또는 변곡점을 지난 묻힘길이. 변곡점의 경우 부재의 유효깊이와 12$`d_b`$ 중에서 큰 값, mm
 

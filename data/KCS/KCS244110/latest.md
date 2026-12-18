@@ -254,7 +254,7 @@ $`L`$ = 신축길이(m)
 
 (2) 현장으로 반입된 신축이음장치는 (1)의 설치 시 유간을 확보하기 위해 다음 식만큼 유간을 조정하여 설치하여야 한다.
 
-<img src="../../assets/f533792b58d240be54f4eebfc8b984b172e5382d48b6d05994d18181fe442c84.gif" alt="KCSC image">
+$`\Delta l_{cal}=\Delta l_{set}-\Delta l_m`$
 
 여기서,   $`\Delta l_{cal}`$ = 제품의 유간 조정량(mm)
 

@@ -526,7 +526,7 @@ captured_blocks_sha256: "8d0302ea2ee73eff769cbcce16ac51fff77603fe1b9c859476a25f1
 
 ● $`k_C`$       :       자유돌출 세장판 요소의 계수 또는 플랜지 국부좌굴계수
 
-● <img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">          :       유효용접길이 (mm) 또는 타이로드 설치 간격 (mm)
+● $`l`$          :       유효용접길이 (mm) 또는 타이로드 설치 간격 (mm)
 
 ● $`i_c`$         :       집중하중이 작용하는 폭 (mm)
 

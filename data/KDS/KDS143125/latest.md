@@ -416,7 +416,7 @@ $`F_{u}`$ : 피접합재의 공칭인장강도 (MPa)
 
 $`L_c`$ : 하중방향 순간격, 구멍의 끝과 피접합재의 끝 또는 인접구멍의 끝까지의 거리 (mm)
 
-<img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">  : 피접합재의 두께 (mm)
+$`t`$  : 피접합재의 두께 (mm)
 
 (2) 연결부(접합부)에 대하여 지압강도는 각각 볼트의 지압강도의 합으로 산정한다.
 
@@ -572,7 +572,7 @@ $$
 
 (3) 볼트접합에서 끼움재의 두께가 6 mm 이하이면 전단강도는 감소하지 않는다고 가정한다.
 
-(4) 볼트접합에서 끼움재의 두께가 6 mm 초과하고 19 mm 이하일 때 감소계수 $`[1-0.0154`$$`(t-6)]`$를 곱한다. 여기서 <img src="../../assets/c4dcb51e46e01d4b56d5b026178db3dc22fd602be4ec63a75e41696f49a28890.gif" alt="KCSC image">는 끼움재의 전체두께이다.
+(4) 볼트접합에서 끼움재의 두께가 6 mm 초과하고 19 mm 이하일 때 감소계수 $`[1-0.0154`$$`(t-6)]`$를 곱한다. 여기서 $`t`$는 끼움재의 전체두께이다.
 
 #### 4.1.6 이음
 
@@ -1030,7 +1030,7 @@ $$
 
 (4) $`5t_p + N < B`$ 인 경우, 강관의 설계강도는 하중이 분포하는 2개의 벽체가 부담하는 값으로 한다.
 
-<table><tbody><tr> <td colspan="2"> 표 4.2-1 각형강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td> 접합형태 </td> <td> 연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> <img src="../../assets/b6a49b9cecf6cde592041a810577e0457dca4b71e1b4dd7cab459aed8241f1e4.gif" alt="KCSC image"> </td> <td> <code>\beta \le 0.85</code>    기본: 주강관의 소성화 </td></tr><tr> <td> <code>R_n = \frac{F_y t^2}{1 - \frac{t_p}{B}} \left( \frac{2N}{B} + 4 \sqrt{1 - \frac{t_p}{B}} Q_f \right)</code> </td></tr><tr> <td rowspan="6"> <img src="../../assets/bb0d4237f2658021924619a41ec581de0f6ca53fbe21b97a5f4429505ab4d739.gif" alt="KCSC image"> </td> <td> <code>\beta \approx 1.0</code>   기본: 강관의 측벽강도 </td></tr><tr> <td> 인장과 압축: <code>R_n = 2 F_y t [5k + N]</code> T형 접합의 압축 : <code>R_n = 1.6 t^2 \left[ 1 + \frac{3N}{H - 3t} \right] \sqrt{E F_y} Q_f</code> X형 접합의 압축: <code>R_n = \frac{48 t^3}{H - 3t} \sqrt{E F_y} Q_f</code> </td></tr><tr> <td> <code>0.85 \le \beta \le 1 - 2t/B</code>   기본: 뚫림전단 파괴 </td></tr><tr> <td> <code>R_n = 0.6 F_y t [2t_p + 2B_{ep}]</code> </td></tr><tr> <td> 모든 <img src="../../assets/4ff9e8b6f63a9bcf0627146ea5664fb6c7b510564868ea2a99ad76b25bf43133.gif" alt="KCSC image"> 기본: 비균일 하중분포 </td></tr><tr> <td> <code>R_n = \frac{10}{B/t} F_y t B_p \le F_{yp} t_p B_p</code> </td></tr><tr> <td colspan="2"> 수식과 사용범위 </td></tr><tr> <td colspan="2"> <code>\frac{B}{t} \le 35</code> : 횡방향 판의 경우   <code>\le 40</code> : 종방향 판의 경우 <code>0.25 &lt; \frac{B_p}{B} \le 1.0</code> : 횡방향 판의 경우 <code>B_{ep} : \frac{10B_p}{B/t} \le B_p</code> <code>k</code>  : 강관의 모서리 외부반경 <code>\ge 1.5t</code> <code>Q_f :</code> 1.0 (주관이 인장을 받는 횡방향 판 접합) <code>Q_f : 1.3 - 0.4 \frac{U}{\beta} \le 1.0</code> (주관이 압축을 받는 횡방향 판 접합) <code>Q_f : \sqrt{1 - U^2}</code> (종방향 판의 경우) </td></tr></tbody></table>
+<table><tbody><tr> <td colspan="2"> 표 4.2-1 각형강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td> 접합형태 </td> <td> 연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> <img src="../../assets/b6a49b9cecf6cde592041a810577e0457dca4b71e1b4dd7cab459aed8241f1e4.gif" alt="KCSC image"> </td> <td> <code>\beta \le 0.85</code>    기본: 주강관의 소성화 </td></tr><tr> <td> <code>R_n = \frac{F_y t^2}{1 - \frac{t_p}{B}} \left( \frac{2N}{B} + 4 \sqrt{1 - \frac{t_p}{B}} Q_f \right)</code> </td></tr><tr> <td rowspan="6"> <img src="../../assets/bb0d4237f2658021924619a41ec581de0f6ca53fbe21b97a5f4429505ab4d739.gif" alt="KCSC image"> </td> <td> <code>\beta \approx 1.0</code>   기본: 강관의 측벽강도 </td></tr><tr> <td> 인장과 압축: <code>R_n = 2 F_y t [5k + N]</code> T형 접합의 압축 : <code>R_n = 1.6 t^2 \left[ 1 + \frac{3N}{H - 3t} \right] \sqrt{E F_y} Q_f</code> X형 접합의 압축: <code>R_n = \frac{48 t^3}{H - 3t} \sqrt{E F_y} Q_f</code> </td></tr><tr> <td> <code>0.85 \le \beta \le 1 - 2t/B</code>   기본: 뚫림전단 파괴 </td></tr><tr> <td> <code>R_n = 0.6 F_y t [2t_p + 2B_{ep}]</code> </td></tr><tr> <td> 모든 <code>\beta</code> 기본: 비균일 하중분포 </td></tr><tr> <td> <code>R_n = \frac{10}{B/t} F_y t B_p \le F_{yp} t_p B_p</code> </td></tr><tr> <td colspan="2"> 수식과 사용범위 </td></tr><tr> <td colspan="2"> <code>\frac{B}{t} \le 35</code> : 횡방향 판의 경우   <code>\le 40</code> : 종방향 판의 경우 <code>0.25 &lt; \frac{B_p}{B} \le 1.0</code> : 횡방향 판의 경우 <code>B_{ep} : \frac{10B_p}{B/t} \le B_p</code> <code>k</code>  : 강관의 모서리 외부반경 <code>\ge 1.5t</code> <code>Q_f :</code> 1.0 (주관이 인장을 받는 횡방향 판 접합) <code>Q_f : 1.3 - 0.4 \frac{U}{\beta} \le 1.0</code> (주관이 압축을 받는 횡방향 판 접합) <code>Q_f : \sqrt{1 - U^2}</code> (종방향 판의 경우) </td></tr></tbody></table>
 
 <table><tbody><tr> <td colspan="4"> 표 4.2-2 강관과 강판연결부(접합부)의 공칭강도 </td></tr><tr> <td rowspan="2"> 접합형태 </td> <td colspan="3"> 연결부(접합부)의 공칭강도 </td></tr><tr> <td> 축력 </td> <td> 면내 휨 </td> <td> 면외 휨 </td></tr><tr> <td> <img src="../../assets/d3f5bf366196063e41586a7df42811f4de4e100a137ccb5b63e1f18e935a8c27.gif" alt="KCSC image"> </td> <td> 주관의 소성화 <code>R_n = 5.5 F_y t^2 \left( 1 + 0.25 \frac{N}{D} \right) Q_f</code> </td> <td> <code>M_n = 0.8 N R_n</code> </td> <td> - </td></tr><tr> <td> <img src="../../assets/bf3425efe1bcab751929f99ef568da6cd0cd086883b7f2e78ed2a4564971e6b2.gif" alt="KCSC image"> </td> <td> <code>R_n = F_y t^2 \left[ \frac{5.5}{1 - 0.81 \frac{B_p}{D}} \right] Q_f</code> </td> <td> - </td> <td> <code>M_n = 0.5 B_p R_n</code> </td></tr><tr> <td colspan="4"> 함수 및 타당성 범위 </td></tr><tr> <td colspan="4"> <code>\frac{D}{t} \le 50</code> : T형 접합인 경우, <code>\frac{D}{t} \le 40</code> : X형 접합인 경우 <code>0.2 &lt; \frac{B_p}{D} \le 1.0</code> (횡방향 판의 경우) <code>Q_f : 1.0</code> (인장을 받는 주관) <code>Q_f : 1.0 - 0.3 U(1+U) \le 1.0</code>   (압축을 받는 주관) </td></tr></tbody></table>
 

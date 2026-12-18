@@ -1,8 +1,17 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_document_sha256": "acbbe0cd660eef1bed186cd24864806e36dd202e9c6e7df0ac15832447f24f16",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 2957,
+    "section": "Section1"
+  },
+  "source_revision": "2022-10-11-5013",
+  "source_script": "K _{\"total \"_{i}} GEQK _{req}",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2041%2030%2030:2022-10-11",
+  "value": "K_{\\mathrm{total}_{i}}\\ge K_{req}"
 }

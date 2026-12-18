@@ -131,13 +131,13 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 판폭 두께비</td>
 <td>
-<img src="../../assets/815bbb959eb860c2fdf7d915e0717d772d8bc8664d4eb746ed83e189c736cf27.gif" alt="KCSC image">
+<code>\boldsymbol{\lambda_p}</code>
 조밀/비조밀</td>
 <td>
 <code>\lambda_r</code>
 비조밀/세장</td>
 <td>
-<img src="../../assets/372353d9edccafcf610c8667c341ccf626e108a7a7838687410762028aad0b39.gif" alt="KCSC image">
+<code>\boldsymbol{\lambda_{max}}</code>
 최대허용</td>
 </tr>
 <tr>
@@ -182,13 +182,13 @@ captured_blocks_sha256: "077d31d2a8e02e2d2e4ae84a7a91f0a61536d9bfac124f22c91aa07
 <td>
 판폭 두께비</td>
 <td>
-<img src="../../assets/815bbb959eb860c2fdf7d915e0717d772d8bc8664d4eb746ed83e189c736cf27.gif" alt="KCSC image">
+<code>\boldsymbol{\lambda_p}</code>
 조밀/비조밀</td>
 <td>
 <code>\lambda_r</code>
 비조밀/세장</td>
 <td>
-<img src="../../assets/372353d9edccafcf610c8667c341ccf626e108a7a7838687410762028aad0b39.gif" alt="KCSC image">
+<code>\boldsymbol{\lambda_{max}}</code>
 최대허용</td>
 </tr>
 <tr>

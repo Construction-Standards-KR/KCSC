@@ -1,8 +1,17 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_document_sha256": "02962ddb88252dd7310b6360d9b1c7a10a622489237295973f6f3cdbb3bb641a",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 587,
+    "section": "Section1"
+  },
+  "source_revision": "2024-05-18-5316",
+  "source_script": "S=Z`` times ``I",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2017%2010%2000:2024-05-18",
+  "value": "S=Z\\times I"
 }

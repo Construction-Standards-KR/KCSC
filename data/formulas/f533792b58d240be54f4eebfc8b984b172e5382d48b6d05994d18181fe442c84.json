@@ -1,8 +1,17 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_document_sha256": "6000f85517a74643999a174737236ccda3760203818565a916cfd6b1e5981597",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 336,
+    "section": "Section0"
+  },
+  "source_revision": "2023-09-12-5202",
+  "source_script": "DELTA l  _{cal} ```=``` DELTA l  _{set} ```-``` DELTA l  _{m}",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2024%2041%2010:2023-09-12",
+  "value": "\\Delta l_{cal}=\\Delta l_{set}-\\Delta l_m"
 }

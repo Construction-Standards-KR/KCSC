@@ -1,8 +1,17 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_document_sha256": "c03309a441cf1299f1ea3c57b896ae55b447901d8e9e02c4d4dbedc6d3aae90e",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 339,
+    "section": "Section0"
+  },
+  "source_revision": "2023-09-12-5173",
+  "source_script": "{bold{beta }}",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2024%2014%2022:2023-09-12",
+  "value": "\\boldsymbol{\\beta}"
 }

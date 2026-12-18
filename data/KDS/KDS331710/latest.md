@@ -933,7 +933,7 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 
 <table>
 <caption>
-표 4.4-1 지진력저항시스템의 응답수정계수(<img src="../../assets/1c9e8781a4b321eeb12087d472d61914d26187d554cef9a0d506c0841b195b56.gif" alt="KCSC image">) 및 시스템초과강도계수(<code>\mathcal{E}_t</code>)
+표 4.4-1 지진력저항시스템의 응답수정계수(<code>\mathbf{R}</code>) 및 시스템초과강도계수(<code>\mathcal{E}_t</code>)
 </caption>
 <tbody>
 <tr>
@@ -941,7 +941,7 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 기본 지진력저항시스템</td>
 <td>
 응답수정
-계수 <img src="../../assets/1c9e8781a4b321eeb12087d472d61914d26187d554cef9a0d506c0841b195b56.gif" alt="KCSC image"></td>
+계수 <code>\mathbf{R}</code></td>
 <td>
 시스템초과강도
 계수 <code>\mathcal{E}_t</code></td>
@@ -949,7 +949,7 @@ captured_blocks_sha256: "3c190734cfdff3c324936b1d79432e86ca1a7c835964d620fdd568f
 기본 지진력저항시스템</td>
 <td>
 응답수정
-계수 <img src="../../assets/1c9e8781a4b321eeb12087d472d61914d26187d554cef9a0d506c0841b195b56.gif" alt="KCSC image"></td>
+계수 <code>\mathbf{R}</code></td>
 <td>
 시스템초과강도
 계수 <code>\mathcal{E}_t</code></td>

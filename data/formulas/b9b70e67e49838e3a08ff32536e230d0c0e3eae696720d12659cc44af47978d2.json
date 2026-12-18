@@ -1,8 +1,17 @@
 {
-  "kind": "uncertain",
-  "model": "gemini-3.6-flash",
+  "kind": "latex",
   "reviewed": false,
   "schema": 1,
-  "source": "gemini",
-  "value": ""
+  "source": "kcsc",
+  "source_document_sha256": "efa2fd24fac8e1314aae9c6ffdd079a41de41592110bb120e5653714926790b7",
+  "source_format": "hwp-equation",
+  "source_locator": {
+    "equation_index": 0,
+    "paragraph_index": 1051,
+    "section": "Section0"
+  },
+  "source_revision": "2018-04-24-1042",
+  "source_script": "sum _{} ^{} f  _{b}  TIMES h  _{V3}",
+  "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KDS%2067%2020%2020:2018-04-24",
+  "value": "\\sum f_b\\times h_{V3}"
 }

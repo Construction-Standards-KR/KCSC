@@ -18,7 +18,7 @@ captured_blocks_sha256: "217f465f7ae4dc1504b8f9b505a8b9d2272c9a1fd836a9e60e1f772
 
 계획발생찌꺼기(슬러지)량(고형물량 t/d)＝
 
-계획1일최대오수량(m3/d) ×계획유입SS농도(mg/<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">)×1/108 ×수처리시설에서의종합SS제거율(%)×제거 SS량 당 찌꺼기(슬러지)발생률
+계획1일최대오수량(m3/d) ×계획유입SS농도(mg/$`l`$)×1/108 ×수처리시설에서의종합SS제거율(%)×제거 SS량 당 찌꺼기(슬러지)발생률
 
 ### 1.2 찌꺼기(슬러지) 처리 및 처분방법
 
@@ -659,15 +659,15 @@ $`V = \frac{Q_i (X_i \div Y \cdot S_i)}{X \left( b \cdot P_v \div \frac{1}{S R T
 
 Q : 평균찌꺼기(슬러지)유입량(m3/d)
 
-X : 유입찌꺼기(슬러지)의 부유물농도(mg/<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">)
+X : 유입찌꺼기(슬러지)의 부유물농도(mg/$`l`$)
 
 Y : 유입찌꺼기(슬러지)의 BOD 중에서 1차찌꺼기(슬러지)가 차지하는 비율
 
-Si : 유입찌꺼기(슬러지)의 BOD(mg/<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">)
+Si : 유입찌꺼기(슬러지)의 BOD(mg/$`l`$)
 
-X : 소화조의 부유물농도(mg/<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">)
+X : 소화조의 부유물농도(mg/$`l`$)
 
-b : 내호흡률(<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image">/d)
+b : 내호흡률($`l`$/d)
 
 Pv : 소화조의 부유물 중에서 휘발성 고형물이 차지하는 비율
 
@@ -727,7 +727,7 @@ K :상수(\[그림 5.5.5\]의 A 곡선과 같이 질산화를 일으키지 않�
 
 찌꺼기(슬러지) 세정장치는 다음 사항을 고려하여 설계한다.
 
-(1) 찌꺼기(슬러지)의 알칼리도를 400~600mg/<img src="../../assets/7143c71b94ea4a16e3385cf596ff859cae36e50a19bbe570c065df06c191af22.gif" alt="KCSC image"> 정도로 낮추기 위하여 최종처리수 등을 이용하여 세정한다.
+(1) 찌꺼기(슬러지)의 알칼리도를 400~600mg/$`l`$ 정도로 낮추기 위하여 최종처리수 등을 이용하여 세정한다.
 
 (2) 세정조의 고형물부하는 50~90kg/m2･d 정도로 한다.
 
