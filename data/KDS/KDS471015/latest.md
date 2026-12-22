@@ -1,11 +1,11 @@
 ---
 code: "KDS 47 10 15"
-source_id: 3212
-revision_date: "2019-04-08"
-effective_date: "2019-04-08"
-source_url: "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2015:2019-04-08"
+source_id: 6122
+revision_date: "2026-12-21"
+effective_date: "2026-12-21"
+source_url: "https://www.kcsc.re.kr/standardCode/viewer/KDS%2047%2010%2015:2026-12-21"
 name: "철도계획"
-captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff131ea1e10"
+captured_blocks_sha256: "7092772c386d5fc92c1ff7d1047864faa098b7ab05417ae4927332e227df7bdc"
 ---
 
 # KDS 47 10 15 철도계획
@@ -22,7 +22,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ### 1.3 참고 기준
 
-내용 없음
+ㆍ철도건설규칙
 
 ### 1.4 용어의 정의
 
@@ -42,11 +42,11 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (1) 건설사업계획
 
-① 철도건설 및 개량사업(이하 ‘건설사업’이라 한다.)은 건설계획, 예비타당성조사, 기본계획수립, 기본설계, 실시설계, 공사 집행·시공, 준공·시운전, 개통·영업개시 등 단계별로 구분하여 효율적으로 추진한다.
+① 철도건설 및 개량사업(이하 ‘건설사업’이라 한다.)은 건설계획, 예비타당성조사, 기본계획수립, 기본설계, 실시설계, 공사 집행⋅시공, 준공⋅시운전, 개통⋅영업개시 등 단계별로 구분하여 효율적으로 추진한다.
 
-② 건설계획은 건설사업의 목적과 필요성, 철도시스템, 선로구간 및 연장, 정거장입지, 건설기간 및 건설비추정 등을 구상하여 예비타당성조사, 기본계획수립, 기본설계, 실시설계, 공사 집행·시공, 준공·시운전, 개통·영업개시 등 단계별 시행계획을 수립하여 추진한다.
+② 건설계획은 건설사업의 목적과 필요성, 철도시스템, 선로구간 및 연장, 정거장입지, 건설기간 및 건설비추정 등을 구상하여 예비타당성조사, 기본계획수립, 기본설계, 실시설계, 공사 집행⋅시공, 준공⋅시운전, 개통⋅영업개시 등 단계별 시행계획을 수립하여 추진한다.
 
-③ 예비타당성조사는 도로·철도부분의 예비타당성조사 표준지침(한국개발연구원)에 따라 타당성조사 업무를 시행한다.
+③ 예비타당성조사는 도로⋅철도부분의 예비타당성조사 표준지침(한국개발연구원)에 따라 타당성조사 업무를 시행한다.
 
 ④ 기본계획 수립은 예비타당성조사를 토대로 건설사업의 시스템 및 사업규모검토, 노선 및 정거장입지 선정, 교통영향 분석에 따른 수송수요 등 기술성과 경제성을 평가하여 노선 및 시설계획, 투자계획, 재원조달계획, 연차별 시행계획 등 건설사업계획을 수립할 수 있도록 시행한다.
 
@@ -58,15 +58,88 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 가. 기타공사방식
 
-<table><tbody><tr> <td> 기본구상 </td> <td> → </td> <td> 예비·타당성조사 </td> <td> → </td> <td> 기본계획수립 </td> <td> → </td> <td> 기본설계 </td> <td> → </td> <td> 실시설계 </td></tr></tbody></table>
+<table>
+<tbody>
+<tr>
+<td>
+기본구상</td>
+<td>
+→</td>
+<td>
+예비⋅타당성조사</td>
+<td>
+→</td>
+<td>
+기본계획수립</td>
+<td>
+→</td>
+<td>
+기본설계</td>
+<td>
+→</td>
+<td>
+실시설계</td>
+</tr>
+</tbody>
+</table>
 
-<table><tbody><tr> <td>  → </td> <td> 공사 집행 및 시공 </td> <td> → </td> <td> 준공 및 시운전 </td> <td> → </td> <td> 개통 및 영업개시 </td></tr></tbody></table>
+<table>
+<tbody>
+<tr>
+<td>
+ →</td>
+<td>
+공사 집행 및 시공</td>
+<td>
+→</td>
+<td>
+준공 및 시운전</td>
+<td>
+→</td>
+<td>
+개통 및 영업개시</td>
+</tr>
+</tbody>
+</table>
 
 나. 설계시공 일괄입찰공사방식
 
-<table><tbody><tr> <td> 기본구상 </td> <td> → </td> <td> 예비·타당성조사 </td> <td> → </td> <td> 기본계획수립 </td> <td> → </td> <td> 설계시공 일괄입찰공사 집행 및 시공 </td></tr></tbody></table>
+<table>
+<tbody>
+<tr>
+<td>
+기본구상</td>
+<td>
+→</td>
+<td>
+예비⋅타당성조사</td>
+<td>
+→</td>
+<td>
+기본계획수립</td>
+<td>
+→</td>
+<td>
+설계시공 일괄입찰공사
+집행 및 시공</td>
+</tr>
+</tbody>
+</table>
 
-<table><tbody><tr> <td> → </td> <td> 준공 및 시운전 </td> <td> → </td> <td> 개통 및 영업개시 </td></tr></tbody></table>
+<table>
+<tbody>
+<tr>
+<td>
+→</td>
+<td>
+준공 및 시운전</td>
+<td>
+→</td>
+<td>
+개통 및 영업개시</td>
+</tr>
+</tbody>
+</table>
 
 (3) 기본계획수립 조사 일반
 
@@ -76,7 +149,458 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ③ 기본계획수립조사는 그림 2.1.1-1의 흐름도와 같은 내용으로 실시한다.
 
-<table><caption>그림 2.1.1-1 기본계획수립조사 흐름도</caption><tbody><tr> <td colspan="2" rowspan="2">   </td> <td colspan="2" rowspan="2">   </td> <td colspan="4" rowspan="2"> 기본계획수립 조사시행계획수립 </td> <td>   </td> <td colspan="4" rowspan="2"> ·발주처 </td> <td rowspan="2">   </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td>   </td> <td>   </td> <td colspan="4">   </td> <td>   </td></tr><tr> <td colspan="2" rowspan="2">   </td> <td colspan="2" rowspan="2">   </td> <td colspan="4" rowspan="2"> 기본계획수립조사시행 </td> <td>   </td> <td colspan="5" rowspan="2"> ·조사과 업수행자선정 과업수행계약 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td>   </td> <td>   </td> <td colspan="5">   </td></tr><tr> <td colspan="2" rowspan="2">   </td> <td colspan="2" rowspan="2">   </td> <td colspan="4" rowspan="2"> 과업수행착수 </td> <td>   </td> <td colspan="4" rowspan="2"> ·과업수행자 </td> <td rowspan="2">   </td></tr><tr> <td>   </td></tr><tr> <td colspan="2" rowspan="2">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td>   </td> <td colspan="2">   </td> <td colspan="4" rowspan="2">   </td></tr><tr> <td colspan="2">   </td> <td colspan="3">   </td> <td>   </td> <td colspan="2">   </td></tr><tr> <td colspan="4"> 기술 분야 </td> <td colspan="4">   </td> <td colspan="5"> 학술분야 </td> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 관련 계획 조사분석 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 사회경제지표현황분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 철도시스템 계획 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 교통현황분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 건설기준 계획 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 장래여건분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 노선선정 및 정거장입지선정 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 교통수요모형정립 및 수요예측 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 노선측량(예측) </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 경제성분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 노선 노반구조물 및 정거장계획  </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 재무성분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 열차운행계획 검토 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 최적대안 세부계획 및 건설효과분석 </td></tr><tr> <td>   </td></tr><tr> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="3">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 노반공사 수량산출 및 공사비추정 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 재원조달계획 </td></tr><tr> <td>   </td></tr><tr> <td>   </td> <td colspan="3">   </td> <td colspan="4">   </td> <td colspan="3">   </td> <td colspan="2">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2"> 총 건설비 및 총 공기 추정 </td> <td colspan="4" rowspan="2">   </td> <td colspan="5" rowspan="2"> 설명회 등 지자체협의 및 자문기타 </td></tr><tr> <td>   </td></tr><tr> <td colspan="3">   </td> <td>   </td> <td>   </td> <td colspan="3">   </td> <td colspan="4">   </td> <td>   </td> <td rowspan="2">   </td></tr><tr> <td colspan="3" rowspan="2">   </td> <td rowspan="2">   </td> <td rowspan="2">   </td> <td colspan="3" rowspan="2">   </td> <td colspan="4" rowspan="2">   </td> <td rowspan="2">   </td></tr><tr> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2">   </td> <td colspan="4" rowspan="2"> 기본계획수립 (안) 작성 </td> <td colspan="5" rowspan="2">   </td></tr><tr> <td>   </td></tr><tr> <td colspan="4">   </td> <td colspan="2">   </td> <td colspan="2">   </td> <td colspan="5">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2">   </td> <td colspan="4" rowspan="2"> 기본계획수립조사 성과물작성 </td> <td colspan="5" rowspan="2">   </td></tr><tr> <td>   </td></tr><tr> <td colspan="4">   </td> <td colspan="3">   </td> <td>   </td> <td colspan="5">   </td> <td rowspan="2">   </td></tr><tr> <td colspan="4" rowspan="2">   </td> <td colspan="4" rowspan="2"> 과업수행완료 </td> <td colspan="5" rowspan="2">   </td></tr><tr> <td>   </td></tr></tbody></table>
+<table>
+<caption>
+그림 2.1.1-1 기본계획수립조사 흐름도
+<br>
+</caption>
+<tbody>
+<tr>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+기본계획수립 조사시행계획수립</td>
+<td>
+ </td>
+<td colspan="4" rowspan="2">
+⋅발주처</td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+<td colspan="4">
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+기본계획수립조사시행</td>
+<td>
+ </td>
+<td colspan="5" rowspan="2">
+⋅조사과 업수행자선정 과업수행계약</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+<td colspan="5">
+ </td>
+</tr>
+<tr>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+과업수행착수</td>
+<td>
+ </td>
+<td colspan="4" rowspan="2">
+⋅과업수행자</td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2" rowspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td colspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4">
+기술 분야</td>
+<td colspan="4">
+ </td>
+<td colspan="5">
+학술분야</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+관련 계획 조사분석</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+사회경제지표현황분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+철도시스템 계획</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+교통현황분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+건설기준 계획</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+장래여건분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+노선선정 및 정거장입지선정</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+교통수요모형정립 및 수요예측</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+노선측량(예측)</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+경제성분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+노선 노반구조물 및 정거장계획 </td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+재무성분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+열차운행계획 검토</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+최적대안 세부계획 및 건설효과분석</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="3">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+노반공사 수량산출 및 공사비추정</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+재원조달계획</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+<td colspan="3">
+ </td>
+<td colspan="4">
+ </td>
+<td colspan="3">
+ </td>
+<td colspan="2">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+총 건설비 및 총 공기 추정</td>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="5" rowspan="2">
+설명회 등 지자체협의 및 자문기타</td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+<td colspan="3">
+ </td>
+<td colspan="4">
+ </td>
+<td>
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="3" rowspan="2">
+ </td>
+<td rowspan="2">
+ </td>
+<td rowspan="2">
+ </td>
+<td colspan="3" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+기본계획수립 (안) 작성</td>
+<td colspan="5" rowspan="2">
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="4">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="2">
+ </td>
+<td colspan="5">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+기본계획수립조사 성과물작성</td>
+<td colspan="5" rowspan="2">
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="4">
+ </td>
+<td colspan="3">
+ </td>
+<td>
+ </td>
+<td colspan="5">
+ </td>
+<td rowspan="2">
+ </td>
+</tr>
+<tr>
+<td colspan="4" rowspan="2">
+ </td>
+<td colspan="4" rowspan="2">
+과업수행완료</td>
+<td colspan="5" rowspan="2">
+ </td>
+</tr>
+<tr>
+<td>
+ </td>
+</tr>
+</tbody>
+</table>
 
 #### 2.1.2 관련 계획 조사 분석
 
@@ -96,7 +620,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 #### 2.1.3 인문사회 현황 조사 분석
 
-(1) 사회·경제지표 등 교통 관련 자료 분석, 직접 및 간접 대상지역의  인구·고용·산업·교육 등 수송수요에 영향을 미칠 수 있는 주요 사회·경제적 자료를 수집 분석한다.
+(1) 사회⋅경제지표 등 교통 관련 자료 분석, 직접 및 간접 대상지역의  인구⋅고용⋅산업⋅교육 등 수송수요에 영향을 미칠 수 있는 주요 사회⋅경제적 자료를 수집 분석한다.
 
 (2) 대상지역의 토지이용계획, 도시기본계획, 지역개발계획, 교통수요를 유발시키는 산업단지 개발계획, 대규모 위락시설계획 등 관련 계획의 개발방향을 분석하고, 장기 철도망 정비계획과 주변 도로망의 신설 및 확장 등 교통시설 개발계획을 분석한다.
 
@@ -104,13 +628,13 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (4) 교통 현황조사 및 분석
 
-① 장래의 시설기준, 애로구간 판단 및 시설용량 등의 설정을 위해 철도·도로·항공 등 수송수단별로 현재의 시설상태, 운영체계, 수송능력, 한계용량 도달시기 및 연계 교통체계 등을 조사 분석한다.
+① 장래의 시설기준, 애로구간 판단 및 시설용량 등의 설정을 위해 철도⋅도로⋅항공 등 수송수단별로 현재의 시설상태, 운영체계, 수송능력, 한계용량 도달시기 및 연계 교통체계 등을 조사 분석한다.
 
 ② 교통수단별 특성과 역할을 정립하기 위하여 교통량은 당해 지역 내의 수단별 통계자료 및 기존 관련조사 보고서를 활용하고 차종별, 방향별 통과량에 대한 교통량을 조사 분석한다.
 
-③ 기존의 여객 이용실태 및 화물 유통체계를 감안한 장래 수송체계를 수립하기 위하여 수단별, 여객·화물별 지역 간 시·종점을 조사한다.
+③ 기존의 여객 이용실태 및 화물 유통체계를 감안한 장래 수송체계를 수립하기 위하여 수단별, 여객⋅화물별 지역 간 시⋅종점을 조사한다.
 
-④ 새로운 교통체계의 도입 및 개선에 따른 여객 성향조사, 이용실태 조사를 통하여 차종별 평균 승차인원, 수단별 통행량 및 새로운 수단에 대한 전환율을 분석하고 화물은 차종별·품목별 평균적재톤수, 차종별 공차율 등의 실태를 분석한다.
+④ 새로운 교통체계의 도입 및 개선에 따른 여객 성향조사, 이용실태 조사를 통하여 차종별 평균 승차인원, 수단별 통행량 및 새로운 수단에 대한 전환율을 분석하고 화물은 차종별⋅품목별 평균적재톤수, 차종별 공차율 등의 실태를 분석한다.
 
 ⑤ 철도, 공로, 항공 등 수단별 운행비용 및 물류 시간가치를 분석한다.
 
@@ -130,7 +654,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (1) 철도건설사업의 행정계획수립 단계에서는 환경정책기본법에 의한 사전환경성검토 및 자연재해대책법에 의한 사전재해영향성 검토 결과를 반영한다.
 
-(2) 철도건설사업의 설계단계에서는 환경영향평가법에 의한 환경영향평가 및 도시교통정비촉진법에 의한 교통영향분석·개선대책 수립 결과를 반영한다.
+(2) 철도건설사업의 설계단계에서는 환경영향평가법에 의한 환경영향평가 및 도시교통정비촉진법에 의한 교통영향분석⋅개선대책 수립 결과를 반영한다.
 
 #### 2.1.7 철도 시스템 계획
 
@@ -138,9 +662,9 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (2) 기존철도의 개량 및 복선화, 신선건설, 전철화, 장대레일화 등은 선로 구조물의 상태를 검토하여 계획한다.
 
-(3) 정거장배선은 시·종점 정거장, 중간정거장, 중간분기 정거장 등의 기능에 따라 통과대피선 및 유효장을 고려하여 계획한다.
+(3) 정거장배선은 시⋅종점 정거장, 중간정거장, 중간분기 정거장 등의 기능에 따라 통과대피선 및 유효장을 고려하여 계획한다.
 
-(4) 선로구축물 및 궤도구조는 궤간, 레일, 침목, 체결구, 유·무도상의 유지보수 관리를 고려하여 계획한다.
+(4) 선로구축물 및 궤도구조는 궤간, 레일, 침목, 체결구, 유⋅무도상의 유지보수 관리를 고려하여 계획한다.
 
 (5) 구조물은 여객열차와 화물열차의 속도향상과 서비스(안전성, 쾌적성, 안락성 등)를 고려하여 계획한다.
 
@@ -164,7 +688,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (4) 노반과 궤도의 선로구축물을 설계하기 위한 표준활하중, 곡선반경, 선로기울기, 건축한계 등의 건설기준을 선정한다.
 
-(5) 시·종점 및 중간 분기정거장 등 그 기능적 특성에 따라 정거장 유효장 등 배선계획기준을 선정한다.
+(5) 시⋅종점 및 중간 분기정거장 등 그 기능적 특성에 따라 정거장 유효장 등 배선계획기준을 선정한다.
 
 #### 2.1.9 노선선정 및 정거장 입지 선정
 
@@ -244,7 +768,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 (1) 국토종합개발계획, 국가기간 교통망 계획, 지역사회 개발계획 등을 검토하여 장래 여건에 미치는 영향을 조사분석
 
-(2) 대상지역 및 주변지역에 대해 장래 사회·경제지표를 전망하고 분석
+(2) 대상지역 및 주변지역에 대해 장래 사회⋅경제지표를 전망하고 분석
 
 #### 2.2.5 장래 교통수요 예측
 
@@ -370,7 +894,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ① 하천지역에 설치되는 교량은 KDS 51 40 05에 따라 경간장 등을 정해야 한다.
 
-② 교량은 해당 하천의 하천정비계획 등 수리·수문 조사결과에 따라 경간장과 교량의 높이와 길이를 정해야 하며, 하천정비계획이 수립되지 않은 하천은 수리·수문조사를 시행해야 한다.
+② 교량은 해당 하천의 하천정비계획 등 수리⋅수문 조사결과에 따라 경간장과 교량의 높이와 길이를 정해야 하며, 하천정비계획이 수립되지 않은 하천은 수리⋅수문조사를 시행해야 한다.
 
 ③ 하천정비계획은 수립되었으나, 하천정비사업이 시행되지 않은 하천은 하천정비계획을 토대로 하여 제방의 여유고 등을 확보할 수 있게 교량을 계획해야 한다.
 
@@ -384,7 +908,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ⑧ 다리밑 공간높이는 하천의 경우 KDS 51 40 05를, 도로의 경우는 KDS 44 20 25에 따라야 하며, 해상 등 선박이 통행하는 교량은 이를 고려하여 교량을 계획해야 한다.
 
-⑨ 농경지의 농로와 마을간 도로에 설치되는 교량은 농경용 차량·장비와 농산품 운반차량이 원활하게 통행할 수 있게 교량의 경간과 다리밑 공간높이를 정해야 한다.
+⑨ 농경지의 농로와 마을간 도로에 설치되는 교량은 농경용 차량⋅장비와 농산품 운반차량이 원활하게 통행할 수 있게 교량의 경간과 다리밑 공간높이를 정해야 한다.
 
 ⑩ 주거지역에 근접한 교량은 환경영향 평가결과 등을 토대로 하여 경관성 및 환경성을 최적화할 수 있게 해야 한다.
 
@@ -410,13 +934,13 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ① 정거장위치는 선형 상 철도건설규칙 등 관계규정에서 정한 범위내에서 가급적 수평의 직선구간으로서 장래 확장 개량이 가능하고, 노선 및 정거장의 기능과 규모에 따라 필요한 시설을 배치할 수 있게 선정해야 한다.
 
-② 정거장은 노선의 기능과 열차운행계획 등에 따라 시·종착정거장, 중간 또는 분기정거장으로 구분하여 여객과 화물혼용이나 여객전용설비를 해야 한다.
+② 정거장은 노선의 기능과 열차운행계획 등에 따라 시⋅종착정거장, 중간 또는 분기정거장으로 구분하여 여객과 화물혼용이나 여객전용설비를 해야 한다.
 
-③ 정거장 부지규모는 최종 목표연도를 기준으로 하여 계획하되 장래 확장 가능성을 감안해야 하며, 정거장설비는 장·단기로 구분하여 단계별 건설계획을 검토해야 한다.
+③ 정거장 부지규모는 최종 목표연도를 기준으로 하여 계획하되 장래 확장 가능성을 감안해야 하며, 정거장설비는 장⋅단기로 구분하여 단계별 건설계획을 검토해야 한다.
 
 ④ 정거장시설은 기능과 교통영향평가에 따라 계획하며 여객접근과 편의시설, 운전취급과 열차제어설비, 환승 및 연계 교통시설, 역세권 개발 등을 감안하여 시설종류와 규모를 검토해야 한다.
 
-⑤ 시·종점에 위치하는 정거장은 차량의 차량기지 진출입을 고려하여 시설의 종류와 규모를 검토해야 한다.
+⑤ 시⋅종점에 위치하는 정거장은 차량의 차량기지 진출입을 고려하여 시설의 종류와 규모를 검토해야 한다.
 
 ⑥ 정거장의 배선은 열차운행계획에 따라 열차운행이 원활하도록 계획해야 한다.
 
@@ -430,7 +954,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 #### 2.4.1 일반사항
 
-(1) 사업시행 환경조사는 환경영향평가, 교통영향평가, 수리·수문조사 외 실시설계 및 시공단계에서 철도입지주변을 조사하는 것이다.
+(1) 사업시행 환경조사는 환경영향평가, 교통영향평가, 수리⋅수문조사 외 실시설계 및 시공단계에서 철도입지주변을 조사하는 것이다.
 
 (2) 사업시행 환경조사는 목적물의 건설에 영향을 미치거나 이로 인해 영향을 받을 수 있는 사항에 대한 조사로서 지장물 조사, 지표수리시설과 지하수 부존 특성조사, 공사용 설비조사, 보상 및 관계 법령, 지형조사, 환경조사, 사토장 및 토취장조사 등으로 구분하여 시행한다.
 
@@ -616,7 +1140,7 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ② 시설물형식은 시공 시 품질관리가 용이하고, 완공 후 유지관리가 용이한 단순한 구조형식을 적용할 수 있도록 계획해야 한다.
 
-③ 주위의 자연환경과 어울리는 환경친화적인 계획을 하고, 특히 소음·진동이 적거나 또는 소음·진동 저감방안을 검토해야 한다.
+③ 주위의 자연환경과 어울리는 환경친화적인 계획을 하고, 특히 소음⋅진동이 적거나 또는 소음⋅진동 저감방안을 검토해야 한다.
 
 ④ 철도운행으로 인하여 인접구조물에 미치는 영향이 예상될 경우 최소화 시킬 수 있는 대책을 강구하는 계획을 해야 한다.
 
@@ -664,11 +1188,11 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 가. 유지관리용 접근로
 
-토공, 교량, 터널 등의 구조물에 차량이 접근할 수 있는 진입로 설치는 가급적 기존도로를 최대한 활용하고, 신설할 경우는 용지 및 공사비를 최대한 절감할 수 있도록 계획해야 한다.
+ 토공, 교량, 터널 등의 구조물에 차량이 접근할 수 있는 진입로 설치는 가급적 기존도로를 최대한 활용하고, 신설할 경우는 용지 및 공사비를 최대한 절감할 수 있도록 계획해야 한다.
 
 나. 주차장
 
-접근로 종점부에는 점검차량과 유지보수용 자재를 적치할 수 있는 주차장을 설치하되 대상구조물에서 이용이 편리한 위치를 선정해야 한다.
+ 접근로 종점부에는 점검차량과 유지보수용 자재를 적치할 수 있는 주차장을 설치하되 대상구조물에서 이용이 편리한 위치를 선정해야 한다.
 
 다. 방호울타리
 
@@ -686,35 +1210,104 @@ captured_blocks_sha256: "bd78d271ca9014d42e3062abbe008637c49c7f1e800a55ab9f353ff
 
 ② 직선 선로구간 건축한계는 그림 4.1-1에 따른다.
 
-<img src="../../assets/059f5faf6c77c4bb76a816c08a43ddc78dabb7023ccd7633adeba9460add7865.gif" alt="묶음 개체입니다.">
+<img src="../../assets/34933019a66b90de254d4af8a5a066eb63448bccf3bda1aea37b40f5a1543fed.gif" alt="KCSC image">
 
 그림 4.1-1 건축한계
 
 ③ 전기동차 전용선인 경우에는 표 4.1-1을 따른다. 다만, 도시철도와 연결 되는 경우에는 연계성을 고려하여 이에 맞도록 해야 한다.
 
-<table><caption>표 4.1-1 전기동차 전용선의 건축한계 및 구축한계 (단위: mm)</caption><tbody><tr> <td> 항목 </td> <td colspan="2"> 구간별 </td> <td> 폭 </td> <td> 높이 </td> <td> 비고 </td></tr><tr> <td rowspan="2"> 건축한계 </td> <td colspan="2"> 지상·고가 </td> <td> 3,600 </td> <td> 5,300 </td> <td rowspan="4"> 높이: RL기준 </td></tr><tr> <td colspan="2"> 지하 </td> <td> 3,600 </td> <td> 4,800 </td></tr><tr> <td rowspan="3"> 구축한계 </td> <td colspan="2"> 지상·고가 </td> <td> 3,600 </td> <td> 5,800 </td></tr><tr> <td rowspan="2"> 지하 </td> <td> 단선 </td> <td> 4,700 </td> <td> 4,850 </td></tr><tr> <td> 복선 </td> <td> 4,100 </td> <td> 4,850 </td> <td> 폭: 중앙기둥제외 </td></tr></tbody></table>
+<table>
+<caption>
+표 4.1-1 전기동차 전용선의 건축한계 및 구축한계 (단위: mm)
+</caption>
+<tbody>
+<tr>
+<td>
+항목</td>
+<td colspan="2">
+구간별</td>
+<td>
+폭</td>
+<td>
+높이</td>
+<td>
+비고</td>
+</tr>
+<tr>
+<td rowspan="2">
+건축한계</td>
+<td colspan="2">
+지상⋅고가</td>
+<td>
+3,600</td>
+<td>
+5,300</td>
+<td rowspan="4">
+높이: RL기준</td>
+</tr>
+<tr>
+<td colspan="2">
+지하</td>
+<td>
+3,600</td>
+<td>
+4,800</td>
+</tr>
+<tr>
+<td rowspan="3">
+구축한계</td>
+<td colspan="2">
+지상⋅고가</td>
+<td>
+3,600</td>
+<td>
+5,800</td>
+</tr>
+<tr>
+<td rowspan="2">
+지하</td>
+<td>
+단선</td>
+<td>
+4,700</td>
+<td>
+4,850</td>
+</tr>
+<tr>
+<td>
+복선</td>
+<td>
+4,100</td>
+<td>
+4,850</td>
+<td>
+폭: 중앙기둥제외</td>
+</tr>
+</tbody>
+</table>
 
 ④ 곡선구간 건축한계
 
 가. 곡선 선로구간 건축한계의 폭은 직선구간
 
-건축한계에서 식 (4.1-1)에 의하여 산출한 치수 이상을 확보해야 한다. 다만, 가공 전 차선과 그 현수장치를 제외한 상부의 한계는 그러하지 않는다.
+ 건축한계에서 식 (4.1-1)에 의하여 산출한 치수 이상을 확보해야 한다. 다만, 가공 전 차선과 그 현수장치를 제외한 상부의 한계는 그러하지 않는다.
 
-$`w = \frac{50,000}{R}`$(전기동차 전용선인 경우 $`\frac{24,000}{R})`$        (4.1-1)
+<img src="../../assets/a95bde3fdfecf6d480c6f87095b24d880726f8714fa633421ec2dfcc53b8a55f.gif" alt="KCSC image">(전기동차 전용선인 경우 <img src="../../assets/adb6dd6baf613801e7cfa593c69a8cca22c98bb18e3fb51c828ab036fb042406.gif" alt="KCSC image">        (4.1-1)
 
-여기서, $`\mathfrak{u}.`$：궤도중심의 각 측으로 확대할 치수(mm)
+여기서, $`W'`$：궤도중심의 각 측으로 확대할 치수(mm)
+$`R`$：선로 곡선반경(m)
 
-$`\bar{R}`$：선로 곡선반경(m)
-
-나. 위의 규정에 의한 확대치수는 완화곡선구간에서 이를 체감해야한다. 완화곡선이 없는 경우에는 원곡선 시·종점에 접속한 직선 구간 26m 이상의 길이에서 이를 체감해야 한다.
+나. 위의 규정에 의한 확대치수는 완화곡선구간에서 이를 체감해야한다. 완화곡선이 없는 경우에는 원곡선 시⋅종점에 접속한 직선 구간 26m 이상의 길이에서 이를 체감해야 한다.
 
 다. 곡선구간 건축한계는 캔트에 따라 경사된 건축한계로 해야 한다.
 
 라. 철도를 횡단하는 시설물이 설치되는 구간의 건축한계의 높이는 전차선 가설높이에 지장이 없도록 건축한계의 높이를 일반철도는 RL에서 7,010mm 이상, 고속철도는 RL에서 8,050mm 이상 확보해야 한다. 다만, 기존선 개량 등 부득이한 경우에는 승인을 받아 전차선 가설에 지장이 없는 범위로 축소할 수 있다.
 
+⑤ 「철도건설규칙」제14조 제2항에 따라 ①부터 ④까지에도 불구하고 건축한계의 폭을 이보다 축소하여 적용할 경우에는 해당 선로에 운행하는 열차의 차량한계 최대 폭, 차량의 최대 정ㆍ동적 횡방향 거동량, 여유 간격의 합 이상으로 설정하여 열차 운행 안전성이 확보되도록 하여야 하고, 발주처의 승인을 받아야 한다.
+
 (2) 도로횡단 시설한계
 
-① 도로횡단 시설한계(도로의 구조·시설기준에 관한 규칙 제18조.)의 통과높이 H는 4.5m로 한다. 동계 적설에 의한 한계높이의 감소 또는 포장 덧씌우기 등이 예상되는 경우를 고려하여 5.0m 이상으로 하는 것이 바람직하다. 다만, 부득이한 경우에는 도로의 구조·시설기준에 관한 규칙에 따라 축소할 수 있다.
+① 도로횡단 시설한계(도로의 구조⋅시설기준에 관한 규칙 제18조.)의 통과높이 H는 4.5m로 한다. 동계 적설에 의한 한계높이의 감소 또는 포장 덧씌우기 등이 예상되는 경우를 고려하여 5.0m 이상으로 하는 것이 바람직하다. 다만, 부득이한 경우에는 도로의 구조⋅시설기준에 관한 규칙에 따라 축소할 수 있다.
 
 ② 도로횡단 철도구조물이 규정된 다리밑 공간을 확보한 경우에도 적재높이 제한 위반차량으로 인한 충격이나 파손이 우려되는 개소는 차량통과한계틀을 설치해야 한다.
 
@@ -746,19 +1339,64 @@ $`\bar{R}`$：선로 곡선반경(m)
 
 ② 교량 계획 시 조사한 계획 홍수위가 주거더 밑에 있도록 계획해야 한다. 선박의 운항이 없는 하천의 경우에는 하천설계 기준의 계획홍수량에 따라 표 4.1-2의 값을 표준으로 하되, 하상변동에 의한 수위상승과 만곡부의 수위상승, 수리계산 오차 등을 고려하여 제방여유고 이상을 확보해야 한다.
 
-<table><caption>표 4.1-2 계획홍수량에 따른 다리밑 공간</caption><tbody><tr> <td>
-
-계획홍수량 ($`m^s/\text{sec}`$)
-
-</td> <td> 다리밑 공간 (m) </td></tr><tr> <td> 200 미만 </td> <td> 0.6 이상 </td></tr><tr> <td> 200 이상∼500 미만 </td> <td> 0.8 이상 </td></tr><tr> <td> 500 이상∼2,000 미만 </td> <td> 1.0 이상 </td></tr><tr> <td> 2,000 이상∼5,000 미만 </td> <td> 1.2 이상 </td></tr><tr> <td> 5,000 이상∼10,000 미만 </td> <td> 1.5 이상 </td></tr><tr> <td> 10,000 이상 </td> <td> 2.0 이상 </td></tr><tr> <td colspan="2">
-
-1) 하천에서의 다리밑 공간은 홍수위로부터 교각이나 교대 중 가장 낮은 위치의 받침하면까지의 높이를 말하며, 라멘교의 경우에는 헌치 하단까지의 높이를 말한다&#46; 2) 다만, 계획홍수량이 50$`m^3/\text{sec}`$ 이하이고 제방고가 1&#46;0 m 이하이고 다리밑 공간은 0&#46;3m 이상을 확보해야 한다&#46;
-
-</td></tr></tbody></table>
+<table>
+<caption>
+표 4.1-2 계획홍수량에 따른 다리밑 공간
+</caption>
+<tbody>
+<tr>
+<td>
+계획홍수량 (<img src="../../assets/91cf7c610e28e83c9e06e021b7e7fa3e40635289006b6c68b10fa8f136de8bda.gif" alt="KCSC image">)</td>
+<td>
+다리밑 공간 (m)</td>
+</tr>
+<tr>
+<td>
+200 미만</td>
+<td>
+0.6 이상</td>
+</tr>
+<tr>
+<td>
+200 이상∼500 미만</td>
+<td>
+0.8 이상</td>
+</tr>
+<tr>
+<td>
+500 이상∼2,000 미만</td>
+<td>
+1.0 이상</td>
+</tr>
+<tr>
+<td>
+2,000 이상∼5,000 미만</td>
+<td>
+1.2 이상</td>
+</tr>
+<tr>
+<td>
+5,000 이상∼10,000 미만</td>
+<td>
+1.5 이상</td>
+</tr>
+<tr>
+<td>
+10,000 이상</td>
+<td>
+2.0 이상</td>
+</tr>
+<tr>
+<td colspan="2">
+1) 하천에서의 다리밑 공간은 홍수위로부터 교각이나 교대 중 가장 낮은 위치의 받침하면까지의 높이를 말하며, 라멘교의 경우에는 헌치 하단까지의 높이를 말한다.
+2) 다만, 계획홍수량이 50<img src="../../assets/d534de4f42b87ebbcc02b0c7ebdf695335332028697651e022de2da79c37f578.gif" alt="KCSC image"> 이하이고 제방고가 1.0 m 이하이고 다리밑 공간은 0.3m 이상을 확보해야 한다.</td>
+</tr>
+</tbody>
+</table>
 
 (4) 지하 구조물의 최소토피
 
-① 철도 관련 지하시설물의 윗면에서부터 도로면, 지상면, 하천 하상고까지의 최소토피는 다른 지하매설물의 영향이 철도 운행에 미치지 않고, 철도시설물의 보호 및 안전이 확보되어 일정 이상의 토피를 유지 할 수 있도록 계획·설계해야 한다.
+① 철도 관련 지하시설물의 윗면에서부터 도로면, 지상면, 하천 하상고까지의 최소토피는 다른 지하매설물의 영향이 철도 운행에 미치지 않고, 철도시설물의 보호 및 안전이 확보되어 일정 이상의 토피를 유지 할 수 있도록 계획⋅설계해야 한다.
 
 ② 도로 및 지상부 최소토피는 기존도로 지하에 기 매설되어있는 시설물의 안전을 고려하고, 그 이외의 구간은 장래시설물의 설치 필요 공간을 확보하기 위하여, 도로면 또는 지면으로부터 지하구조물 윗면까지 일정 이상의 토피를 유지 할 수 있도록 계획해야 한다. 다만 현지여건상 부득이한 사유가 있거나 도로개구부 등 지형 상 특별한 경우에는 철도 시설물의 성능을 저하시키지 않는 범위에서 관리청과 협의하여 최소토피를 조정할 수 있다.
 
@@ -772,9 +1410,9 @@ $`\bar{R}`$：선로 곡선반경(m)
 
 (1) 철도노반공사의 설계업무는 사업추진단계별로 과업목적과 특성에 맞게 표준화하여 설계성과의 품질향상과 설계업무의 효율화 및 내실화 할 수 있게 해야 한다.
 
-(2) 조사업무는 현지답사 각종 자연환경조사, 자료수집 등 각 설계용역단계에서 명시한 내용들을 조사·검토 분석하고, 그 결과를 종합해야 한다.
+(2) 조사업무는 현지답사 각종 자연환경조사, 자료수집 등 각 설계용역단계에서 명시한 내용들을 조사⋅검토 분석하고, 그 결과를 종합해야 한다.
 
-(3) 계획업무는 조사업무를 토대로 하여, 실행 가능한 여러 대안을 계획하고, 비교·분석하여 과업목적에 적합한 최적안을 선정할 수 있게 해야 한다.
+(3) 계획업무는 조사업무를 토대로 하여, 실행 가능한 여러 대안을 계획하고, 비교⋅분석하여 과업목적에 적합한 최적안을 선정할 수 있게 해야 한다.
 
 (4) 설계업무는 조사와 계획업무의 결과에 따라 선정된 최적안을 바탕으로 하여 과업목적에 적합한 시설물과 부대사항 등을 기술적으로 구체화 해야 한다.
 
@@ -796,31 +1434,445 @@ $`\bar{R}`$：선로 곡선반경(m)
 
 ① 타당성조사(기본계획 포함)
 
-대상사업의 기본구상을 토대로 하여 사업목표와 이를 위한 수단을 설정하여 경제적 및 기술적, 사회적, 환경적 타당성을 종합적으로 검토하여 사업시행의 타당성을 판단하며, 목적 시설물의 실현방법에 대한 여러 대안을 비교·검토하여 최적대안을 선정한 후 이에 대한 기본계획을 수립하고, 기본설계에 대한 기본방침과 기술자료를 작성하는 단계
+  대상사업의 기본구상을 토대로 하여 사업목표와 이를 위한 수단을 설정하여 경제적 및 기술적, 사회적, 환경적 타당성을 종합적으로 검토하여 사업시행의 타당성을 판단하며, 목적 시설물의 실현방법에 대한 여러 대안을 비교⋅검토하여 최적대안을 선정한 후 이에 대한 기본계획을 수립하고, 기본설계에 대한 기본방침과 기술자료를 작성하는 단계
 
 ② 기본설계
 
-타당성조사를 토대로 하여 목적 시설물의 규모, 배치, 형태, 공사방법, 공사기간, 공사비 등에 대한 일반적인 조사 및 분석, 비교·검토를 거쳐 최적안을 선정하고, 주요시설에 대해서만 예비설계를 수행하며, 설계기준과 설계조건 등 실시설계에 필요한 기술자료를 작성하는 단계
+  타당성조사를 토대로 하여 목적 시설물의 규모, 배치, 형태, 공사방법, 공사기간, 공사비 등에 대한 일반적인 조사 및 분석, 비교⋅검토를 거쳐 최적안을 선정하고, 주요시설에 대해서만 예비설계를 수행하며, 설계기준과 설계조건 등 실시설계에 필요한 기술자료를 작성하는 단계
 
 ③ 실시설계
 
-기본설계를 토대로 하여 목적 시설물의 규모, 배치, 형태, 공사방법, 공사기간, 공사비, 유지관리 등에 대한 세부조사 및 분석, 비교·검토를 거쳐 최적안을 선정하고, 상세 설계를 수행하며, 시공 및 유지관리에 필요한 기술자료를 작성하는 단계
+  기본설계를 토대로 하여 목적 시설물의 규모, 배치, 형태, 공사방법, 공사기간, 공사비, 유지관리 등에 대한 세부조사 및 분석, 비교⋅검토를 거쳐 최적안을 선정하고, 상세 설계를 수행하며, 시공 및 유지관리에 필요한 기술자료를 작성하는 단계
 
 ④ 설계용역수행을 위한 각 단계별 업무는 조사업무와 계획업무, 설계업무로 표 4.2-1와 같으며, 건설기술진흥법 시행령 제75조 설계의 경제성 등 검토에 의한 설계의 경제성 등 검토를 시행해야 한다.
 
-<table><caption>표 4.2-1 설계용역 수행을 위한 각 단계별 업무  ○: 수행하는 업무 △: 필요시 수행하는 업무</caption><tbody><tr> <td colspan="3"> 구분 </td> <td> 타당성 조사 </td> <td> 기본 설계 </td> <td> 실시 설계 </td> <td> 비고 </td></tr><tr> <td rowspan="10"> 조   사   업   무 </td> <td colspan="2">  1. 관련 계획 조사 및 검토 </td> <td> ○ </td> <td> △ </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  2. 현지조사/답사 </td> <td> ○ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  3. 수리·수문조사    (기상, 해상, 선박운행조사) </td> <td> ○ (△) </td> <td> ○ (△) </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  4. 교통량 및 교통시설조사 </td> <td> ○ </td> <td> △ </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  5. 환경영향조사(문화재조사) </td> <td> △ </td> <td> ○ </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  6. 측량 </td> <td> △ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  7. 지질 및 지반조사(폐광, 지하공동) </td> <td> △ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  8. 지장물, 구조물조사(지하매설물) </td> <td>   </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  9. 토취장, 사토장, 재료원 </td> <td>   </td> <td> △ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2"> 10. 용지조사 </td> <td>   </td> <td> △ </td> <td> ○ </td> <td>   </td></tr><tr> <td rowspan="15"> 계   획   업   무 </td> <td colspan="2">  1. 전 단계 성과물 검토 </td> <td>   </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  2. 수송수요 예측 및 평가 </td> <td> ○ </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2">  3. 철도시스템 검토(인터페이스 검토) </td> <td> ○ </td> <td> (△) </td> <td> (△) </td> <td>   </td></tr><tr> <td colspan="2">  4. 건설기준/설계기준 검토 </td> <td> ○ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td rowspan="2">  5. 노선선정 </td> <td>  노선대안 </td> <td> ○ </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>  최적 노선선정 </td> <td> △ </td> <td> ○ </td> <td> △ </td> <td>   </td></tr><tr> <td rowspan="2">  6. 정거장선정 </td> <td>  경유지 선정 </td> <td> ○ </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td>  위치선정 </td> <td> △ </td> <td> ○ </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  7. 구조물계획(터널, 교량 등) </td> <td> △ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2">  8. 열차운행계획 검토 </td> <td> ○ </td> <td> △ </td> <td> △ </td> <td>   </td></tr><tr> <td colspan="2">  9. 경제성, 재무분석 </td> <td> ○ </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2"> 10. 환경 및 교통영향성 검토 </td> <td> ○ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2"> 11. 수리·수문검토 </td> <td> △ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2"> 12. 관계기관 협의 </td> <td> ○ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td colspan="2"> 13. 민원 검토 </td> <td> ○ </td> <td> ○ </td> <td> ○ </td> <td>   </td></tr><tr> <td rowspan="3"> 설계 업무 </td> <td colspan="2">  1. 개략설계 </td> <td> ○ </td> <td>   </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2">  2. 예비설계 </td> <td>   </td> <td> ○ </td> <td>   </td> <td>   </td></tr><tr> <td colspan="2">  3. 상세설계 </td> <td>   </td> <td>   </td> <td> ○ </td> <td>   </td></tr></tbody></table>
+<table>
+<caption>
+표 4.2-1 설계용역 수행을 위한 각 단계별 업무  ○: 수행하는 업무 △: 필요시 수행하는 업무
+</caption>
+<tbody>
+<tr>
+<td colspan="3">
+구분</td>
+<td>
+타당성
+조사</td>
+<td>
+기본
+설계</td>
+<td>
+실시
+설계</td>
+<td>
+비고</td>
+</tr>
+<tr>
+<td rowspan="10">
+조
+
+사
+
+업
+
+무</td>
+<td colspan="2">
+ 1. 관련 계획 조사 및 검토</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 2. 현지조사/답사</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 3. 수리⋅수문조사
+   (기상, 해상, 선박운행조사)</td>
+<td>
+○
+(△)</td>
+<td>
+○
+(△)</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 4. 교통량 및 교통시설조사</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 5. 환경영향조사(문화재조사)</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 6. 측량</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 7. 지질 및 지반조사(폐광, 지하공동)</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 8. 지장물, 구조물조사(지하매설물)</td>
+<td>
+ </td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 9. 토취장, 사토장, 재료원</td>
+<td>
+ </td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+10. 용지조사</td>
+<td>
+ </td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td rowspan="15">
+계
+
+획
+
+업
+
+무</td>
+<td colspan="2">
+ 1. 전 단계 성과물 검토</td>
+<td>
+ </td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 2. 수송수요 예측 및 평가</td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 3. 철도시스템 검토(인터페이스 검토)</td>
+<td>
+○</td>
+<td>
+(△)</td>
+<td>
+(△)</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 4. 건설기준/설계기준 검토</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td rowspan="2">
+ 5. 노선선정</td>
+<td>
+ 노선대안</td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td>
+ 최적 노선선정</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td rowspan="2">
+ 6. 정거장선정</td>
+<td>
+ 경유지 선정</td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td>
+ 위치선정</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 7. 구조물계획(터널, 교량 등)</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 8. 열차운행계획 검토</td>
+<td>
+○</td>
+<td>
+△</td>
+<td>
+△</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 9. 경제성, 재무분석</td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+10. 환경 및 교통영향성 검토</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+11. 수리⋅수문검토</td>
+<td>
+△</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+12. 관계기관 협의</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+13. 민원 검토</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+<tr>
+<td rowspan="3">
+설계
+업무</td>
+<td colspan="2">
+ 1. 개략설계</td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 2. 예비설계</td>
+<td>
+ </td>
+<td>
+○</td>
+<td>
+ </td>
+<td>
+ </td>
+</tr>
+<tr>
+<td colspan="2">
+ 3. 상세설계</td>
+<td>
+ </td>
+<td>
+ </td>
+<td>
+○</td>
+<td>
+ </td>
+</tr>
+</tbody>
+</table>
 
 ### 4.3 내진설계
 
 (1) 기본방침
 
-KDS 24 17 10 (1.2) 를 따른다.
+KDS 24 17 10 (1.2)를 따른다.
 
 (2) 설계일반
 
 ① 내진등급 - 철도 구조물은 구조물의 중요도를 고려하여 표 4.3-1과 같이 내진등급을 분류한다.
 
-<table><caption>표 4.3-1 철도의 내진등급</caption><tbody><tr> <td> 내진 등급 </td> <td> 구분 내용 </td> <td> 설계지진의 평균재현주기 </td></tr><tr> <td> 내진 1등급 </td> <td> 설계지진 발생 후에도 교통수단을 유지하기 위한 중요시설물 </td> <td> 1000년 (단, 열차주행안전성 검토는 100년) </td></tr><tr> <td> 내진 2등급 </td> <td> 내진1등급에 속하지 않는 철도구조물 </td> <td> 500년 </td></tr></tbody></table>
+<table>
+<caption>
+표 4.3-1 철도의 내진등급
+</caption>
+<tbody>
+<tr>
+<td>
+내진 등급</td>
+<td>
+구분 내용</td>
+<td>
+설계지진의 평균재현주기</td>
+</tr>
+<tr>
+<td>
+내진 1등급</td>
+<td>
+설계지진 발생 후에도 교통수단을 유지하기 위한 중요시설물</td>
+<td>
+1000년
+(단, 열차주행안전성 검토는 100년)</td>
+</tr>
+<tr>
+<td>
+내진 2등급</td>
+<td>
+내진1등급에 속하지 않는 철도구조물</td>
+<td>
+500년</td>
+</tr>
+</tbody>
+</table>
 
 ② 철도의 내진설계 시 검토해야 할 사항
 
@@ -898,19 +1950,103 @@ KDS 24 17 10 (1.2) 를 따른다.
 
 가. 지진구역 및 지진구역계수(Z, 재현주기 500년 기준)는 표 4.3-2와 같다.
 
-<table><caption>표 4.3-2 지진구역구분</caption><tbody><tr> <td> 지진구역 </td> <td colspan="2"> 행정구역 </td> <td> 구역계수, Z </td></tr><tr> <td rowspan="2"> I </td> <td> 시 </td> <td> 서울, 인천, 대전, 부산, 대구, 울산, 광주, 세종 </td> <td rowspan="2"> 0.11g </td></tr><tr> <td> 도 </td> <td> 경기, 충북, 충남, 경북, 경남, 전북, 전남, 강원 남부* </td></tr><tr> <td> Ⅱ </td> <td> 도 </td> <td> 강원 북부**, 제주 </td> <td> 0.07g </td></tr><tr> <td colspan="4"> * 강원 남부 : 영월, 정선, 삼척, 강릉, 동해, 원주, 태백 ** 강원 북부 : 홍천, 철원, 화천, 횡성, 평창, 양구, 인제, 고성, 양양, 춘천, 속초 </td></tr></tbody></table>
+<table>
+<caption>
+표 4.3-2 지진구역구분
+</caption>
+<tbody>
+<tr>
+<td>
+지진구역</td>
+<td colspan="2">
+행정구역</td>
+<td>
+구역계수, Z</td>
+</tr>
+<tr>
+<td rowspan="2">
+I</td>
+<td>
+시</td>
+<td>
+서울, 인천, 대전, 부산, 대구, 울산, 광주, 세종</td>
+<td rowspan="2">
+0.11g</td>
+</tr>
+<tr>
+<td>
+도</td>
+<td>
+경기, 충북, 충남, 경북, 경남, 전북, 전남, 강원 남부*</td>
+</tr>
+<tr>
+<td>
+Ⅱ</td>
+<td>
+도</td>
+<td>
+강원 북부**, 제주</td>
+<td>
+0.07g</td>
+</tr>
+<tr>
+<td colspan="4">
+* 강원 남부 : 영월, 정선, 삼척, 강릉, 동해, 원주, 태백
+** 강원 북부 : 홍천, 철원, 화천, 횡성, 평창, 양구, 인제, 고성, 양양, 춘천, 속초</td>
+</tr>
+</tbody>
+</table>
 
 나. 위험도계수(I)는 각 내진등급에 따른 평균재현주기별로, 500년 평균재현주기에 대한 최대지진지반가속도의 비를 나타내며 표 4.3-3과 같다.
 
-<table><caption>
+<table>
+<caption>
 
-표 4&#46;3&#45;3 위험도계수, $`\mathbf{i}`$
+표 4&#46;3&#45;3 위험도계수, $`i`$
 
-</caption><tbody><tr> <td> 평균재현주기(년) </td> <td> 50 </td> <td> 100 </td> <td> 200 </td> <td> 500 </td> <td> 1,000 </td> <td> 2,400 </td> <td> 4,800 </td></tr><tr> <td>
+</caption>
+<tbody>
+<tr>
+<td>
+평균재현주기(년)</td>
+<td>
+50</td>
+<td>
+100</td>
+<td>
+200</td>
+<td>
+500</td>
+<td>
+1,000</td>
+<td>
+2,400</td>
+<td>
+4,800</td>
+</tr>
+<tr>
+<td>
 
-위험도계수, $`\mathbf{i}`$
+위험도계수, $`i`$
 
-</td> <td> 0.4 </td> <td> 0.57 </td> <td> 0.73 </td> <td> 1.0 </td> <td> 1.4 </td> <td> 2.0 </td> <td> 2.6 </td></tr></tbody></table>
+</td>
+<td>
+0.4</td>
+<td>
+0.57</td>
+<td>
+0.73</td>
+<td>
+1.0</td>
+<td>
+1.4</td>
+<td>
+2.0</td>
+<td>
+2.6</td>
+</tr>
+</tbody>
+</table>
 
 다. 유효수평지반가속도(S)는 다음과 같이 결정한다.
 
@@ -936,39 +2072,104 @@ S = Z × I              (4.3-1)
 
 다. 지반의 자세한 분류 절차는 \[별표1\]과 같다.
 
-<table><caption>표 4.3-4 지반분류체계</caption><tbody><tr> <td rowspan="2"> 지반종류 </td> <td rowspan="2"> 지반종류의 호칭 </td> <td colspan="2"> 분류기준 </td></tr><tr> <td> 기반암 *깊이, H (m) </td> <td>
+<table>
+<caption>
+표 4.3-4 지반분류체계
+</caption>
+<tbody>
+<tr>
+<td rowspan="2">
+지반종류</td>
+<td rowspan="2">
+지반종류의 호칭</td>
+<td colspan="2">
+분류기준</td>
+</tr>
+<tr>
+<td>
+기반암 *깊이, H (m)</td>
+<td>
 
 토층 평균전단파속도,$`V_{s,soil}`$ (m/s)
 
-</td></tr><tr> <td>
+</td>
+</tr>
+<tr>
+<td>
 
 $`S_1`$
 
-</td> <td> 암반 지반 </td> <td> 1 미만 </td> <td> - </td></tr><tr> <td>
+</td>
+<td>
+암반 지반</td>
+<td>
+1 미만</td>
+<td>
+-</td>
+</tr>
+<tr>
+<td>
 
 $`S_2`$
 
-</td> <td> 얕고 단단한 지반 </td> <td rowspan="2"> 1∼20 이하 </td> <td> 260 이상 </td></tr><tr> <td>
+</td>
+<td>
+얕고 단단한 지반</td>
+<td rowspan="2">
+1∼20 이하</td>
+<td>
+260 이상</td>
+</tr>
+<tr>
+<td>
 
 $`S_3`$
 
-</td> <td> 얕고 연약한 지반 </td> <td> 260 미만 </td></tr><tr> <td>
+</td>
+<td>
+얕고 연약한 지반</td>
+<td>
+260 미만</td>
+</tr>
+<tr>
+<td>
 
 $`S_4`$
 
-</td> <td> 깊고 단단한 지반 </td> <td rowspan="2"> 20 초과 </td> <td> 180 이상 </td></tr><tr> <td>
+</td>
+<td>
+깊고 단단한 지반</td>
+<td rowspan="2">
+20 초과</td>
+<td>
+180 이상</td>
+</tr>
+<tr>
+<td>
 
 $`S_5`$
 
-</td> <td> 깊고 연약한 지반 </td> <td> 180 미만 </td></tr><tr> <td>
+</td>
+<td>
+깊고 연약한 지반</td>
+<td>
+180 미만</td>
+</tr>
+<tr>
+<td>
 
-$`S_6`$
+$`S_d`$
 
-</td> <td colspan="3"> 부지 고유의 특성평가 및 지반응답해석이 요구되는 지반 </td></tr></tbody></table>
+</td>
+<td colspan="3">
+부지 고유의 특성평가 및 지반응답해석이 요구되는 지반</td>
+</tr>
+</tbody>
+</table>
 
 \*기반암(bed rock) : 전단파속도가 760m/s 이상을 나타내는 지층
 
-\*기반암 깊이와 무관하게 토층 평균 전단파속도가 120m/s 이하인 지반은 $`S_c`$ 지반으로 분류
+\*기반암 깊이와 무관하게 토층 평균 전단파속도가 120m/s 이하인 지반은 $`S_{\phi}`$ 지반으로 분류
 
 라. 지반종류 S6 는 별도로 부지에 대한 고유의 특성 평가 및 지반응답해석이 요구되는 지반으로서 다음의 경우에는 전문가가 작성한 부지종속 설계응답스펙트럼을 사용해야 한다.
 
@@ -986,37 +2187,66 @@ $`S_6`$
 
 (가) 암반지반인 S1 의 5 % 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼은 그림 4.3-1과 같다.
 
-<img src="../../assets/24399de262cc655342b97a5d911821e8b9461eb4d9f6d2e04cf6b9a2ad7b41f9.png" alt="그림입니다.원본 그림의 이름: noname03.bmp원본 그림의 크기: 가로 1175pixel, 세로 684pixel">
+<img src="../../assets/49f0b4861743e0fad975b4d2aa40c5a6bdf7e76f502fe2e858cae7d22f6116cb.png" alt="KCSC image">
 
 그림 4.3-1 암반지반 수평설계지반운동의 가속도 표준설계응답스펙트럼
 
 ㉮ 전이주기(절점주기)는 표 4.3-5와 같다.
 
-<table><caption>   표 4.3-5 수평설계지반운동의 가속도 표준설계응답스펙트럼 전이주기</caption><tbody><tr> <td rowspan="2"> 구 분 </td> <td rowspan="2">
+표 4.3-5 수평설계지반운동의 가속도 표준설계응답스펙트럼 전이주기
+
+<table>
+<tbody>
+<tr>
+<td rowspan="2">
+구 분</td>
+<td rowspan="2">
 
 $`\alpha_A`$ (단주기스펙트럼 증폭계수)
 
-</td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td>
+</td>
+<td colspan="3">
+전이주기(sec)</td>
+</tr>
+<tr>
+<td>
 
-$`T_c`$
+$`T_o`$
 
-</td> <td>
+</td>
+<td>
 
-$`T_s`$
+$`T_S`$
 
-</td> <td>
+</td>
+<td>
 
-$`T_I`$
+$`T_L`$
 
-</td></tr><tr> <td> 수 평 </td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.3 </td> <td> 3 </td></tr></tbody></table>
+</td>
+</tr>
+<tr>
+<td>
+수 평</td>
+<td>
+2.8</td>
+<td>
+0.06</td>
+<td>
+0.3</td>
+<td>
+3</td>
+</tr>
+</tbody>
+</table>
 
-㉯ 감쇠비($`\xi`$, %단위)에 따른 스펙트럼 형상은 다음에 제시한 감쇠보정계수 $`C_L`$를  표준설계응답스펙트럼에 곱해서 구할 수 있다. 단, 감쇠비가 0.5 %보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다.
+㉯ 감쇠비($`\xi`$, %단위)에 따른 스펙트럼 형상은 다음에 제시한 감쇠보정계수 $`C_D`$를  표준설계응답스펙트럼에 곱해서 구할 수 있다. 단, 감쇠비가 0.5 %보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다.
 
-· $`T=0`$ 초 , 모든 감쇠비에 대해서 $`C_D=1.0`$
+· $`T=0`$ 초 , 모든 감쇠비에 대해서 <img src="../../assets/b23fccfb9f2c92e6a6d46f2f1cb0b5d02eeffb0266c8b7b14f70d37353b67cc9.gif" alt="KCSC image">
 
-· $`0 \le T \le T_0`$, $`T=0`$ 초에서 $`C_D=1.0`$, $`T=T_0`$ 에서 $`C_D=\left(\frac{6.42}{1.42+\xi}\right)^{0.48}`$이며 그 사이는 직선보간
+· $`0 \le T \le T_0`$, $`T=0`$ 초에서 <img src="../../assets/b23fccfb9f2c92e6a6d46f2f1cb0b5d02eeffb0266c8b7b14f70d37353b67cc9.gif" alt="KCSC image">, <img src="../../assets/254b5811d6e60745fbfdd224a2f18055217ed7bf3881afe14e6ecdffbb83a006.gif" alt="KCSC image"> 에서 <img src="../../assets/305b90288758a7ba06c0006c9d10426fd5ac4b0ffdb0ead9619b7646cdbf3376.gif" alt="KCSC image">이며 그 사이는 직선보간
 
-· $`T_0 \le T`$ , $`C_D=\left(\frac{6.42}{1.42+\xi}\right)^{0.48}`$
+· $`T_{0}\le T`$ , <img src="../../assets/305b90288758a7ba06c0006c9d10426fd5ac4b0ffdb0ead9619b7646cdbf3376.gif" alt="KCSC image">
 
 ㉰ 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼이 필요한 경우 \[별표2\]의 기준을 적용할 수 있다.
 
@@ -1032,7 +2262,7 @@ $`T_I`$
 
 (가) 토사지반인 S2, S3, S4, S5 지반의 5% 감쇠비에 대한 수평설계지반운동의 가속도 표준설계응답스펙트럼은 기반암의 스펙트럼 가속도와 지표면의 스펙트럼 가속도의 증폭비율을 의미하는 ‘지반증폭계수(Fa, Fv)’로부터 그림 4.3-2와 같이 구할 수 있다.
 
-<img src="../../assets/235790d2e1263c5e026c5eeb954c0f8362de696421d132fd20eb11a95fe77b1e.png" alt="그림입니다.원본 그림의 이름: CLP00001a284898.bmp원본 그림의 크기: 가로 613pixel, 세로 336pixel">
+<img src="../../assets/ee61f437ef7c573b21c2b0650d56a0d2ebd7fd0fe544d2d0271c85b09855a454.png" alt="KCSC image">
 
 그림 4.3-2 토사지반 수평설계지반운동의 가속도 표준설계응답스펙트럼
 
@@ -1044,7 +2274,98 @@ $`T_I`$
 
 ㉮ 5 % 감쇠비에 대한 S2 ~ S5 지반의 수직설계지반운동의 가속도 표준설계응답스펙트럼은 (가)에 있는 수평설계지반운동의 가속도 표준설계응답스펙트럼과 같은 전이주기를 갖는다.
 
-<table><caption>   표 4.3-6 지반증폭계수</caption><tbody><tr> <td rowspan="2"> 지반분류 </td> <td colspan="3"> 단주기 증폭계수, Fa </td> <td colspan="3"> 장주기 증폭계수, Fv </td></tr><tr> <td> S≤0.1 </td> <td> S=0.2 </td> <td> S=0.3 </td> <td> S≤0.1 </td> <td> S=0.2 </td> <td> S=0.3 </td></tr><tr> <td> S2 </td> <td> 1.4 </td> <td> 1.4 </td> <td> 1.3 </td> <td> 1.5 </td> <td> 1.4 </td> <td> 1.3 </td></tr><tr> <td> S3 </td> <td> 1.7 </td> <td> 1.5 </td> <td> 1.3 </td> <td> 1.7 </td> <td> 1.6 </td> <td> 1.5 </td></tr><tr> <td> S4  </td> <td> 1.6 </td> <td> 1.4 </td> <td> 1.2 </td> <td> 2.2 </td> <td> 2.0 </td> <td> 1.8 </td></tr><tr> <td> S5 </td> <td> 1.8 </td> <td> 1.3 </td> <td> 1.3 </td> <td> 3.0 </td> <td> 2.7 </td> <td> 2.4 </td></tr></tbody></table>
+표 4.3-6 지반증폭계수
+
+<table>
+<tbody>
+<tr>
+<td rowspan="2">
+지반분류</td>
+<td colspan="3">
+단주기 증폭계수, Fa</td>
+<td colspan="3">
+장주기 증폭계수, Fv</td>
+</tr>
+<tr>
+<td>
+S≤0.1</td>
+<td>
+S=0.2</td>
+<td>
+S=0.3</td>
+<td>
+S≤0.1</td>
+<td>
+S=0.2</td>
+<td>
+S=0.3</td>
+</tr>
+<tr>
+<td>
+S2</td>
+<td>
+1.4</td>
+<td>
+1.4</td>
+<td>
+1.3</td>
+<td>
+1.5</td>
+<td>
+1.4</td>
+<td>
+1.3</td>
+</tr>
+<tr>
+<td>
+S3</td>
+<td>
+1.7</td>
+<td>
+1.5</td>
+<td>
+1.3</td>
+<td>
+1.7</td>
+<td>
+1.6</td>
+<td>
+1.5</td>
+</tr>
+<tr>
+<td>
+S4 </td>
+<td>
+1.6</td>
+<td>
+1.4</td>
+<td>
+1.2</td>
+<td>
+2.2</td>
+<td>
+2.0</td>
+<td>
+1.8</td>
+</tr>
+<tr>
+<td>
+S5</td>
+<td>
+1.8</td>
+<td>
+1.3</td>
+<td>
+1.3</td>
+<td>
+3.0</td>
+<td>
+2.7</td>
+<td>
+2.4</td>
+</tr>
+</tbody>
+</table>
 
 ㉯ 최대 유효 수평지반가속도에 대한 최대 유효 수직지반가속도의 비는 공학적 판단에 의해 값을 결정할 수 있다.
 
@@ -1062,144 +2383,381 @@ $`T_I`$
 
 ③ 시공중에 특별한 검토를 요구하는 중요한 시설물의 부재는 설계도면에서 확인이 되어야 하고, 이에 대한 검토방법이 제시되어야 한다.
 
-## 부 록. 내진설계기준 별표
+## 부록.  내진설계기준 별표
 
 \[별표1\] 지반분류(S1, S2, S3, S4, S5, S6)
 
-<table><tbody><tr> <td>
+<table>
+<tbody>
+<tr>
+<td>
+□ 지반분류 절차
+  1. 범위
+   여기서는 표 4.3-4에 따라서 지반을 S1부터 S6 까지 6종으로 분류하는 절차를 기술한다.
+  2. 정의
+   (1) 지반의 종류는 다음과 같이 정의된다.
+   S1 : 전단파속도가 760 m/s 이상인 기반암의 깊이(H)가 1m 미만인 지반
+   S2 : H ≤ 20 m이고, VS,Soil ≥ 260 m/s인, 기반암 깊이가 얕고 단단한 지반
+   S3 : H ≤ 20 m이고, VS,Soil &lt; 260 m/s인, 기반암 깊이가 얕고 연약한 지반
+   S4 : H &gt; 20 m이고, VS,Soil ≥ 180 m/s인, 기반암 깊이가 깊고 단단한 지반
+   S5 : H &gt; 20 m이고, VS,Soil &lt; 180 m/s인, 기반암 깊이가 깊고 연약한 지반
+   S6 : 부지 고유의 특성 평가 및 지반응답해석이 요구되는 다음 경우에 속하는 지반
 
-□ 지반분류 절차   1&#46; 범위    여기서는 표 4&#46;3&#45;4에 따라서 지반을 S1부터 S6 까지 6종으로 분류하는 절차를 기술한다&#46;   2&#46; 정의    (1) 지반의 종류는 다음과 같이 정의된다&#46;    S1 : 전단파속도가 760 m/s 이상인 기반암의 깊이(H)가 1m 미만인 지반    S2 : H ≤ 20 m이고, VS,Soil ≥ 260 m/s인, 기반암 깊이가 얕고 단단한 지반    S3 : H ≤ 20 m이고, VS,Soil &lt; 260 m/s인, 기반암 깊이가 얕고 연약한 지반    S4 : H &gt; 20 m이고, VS,Soil ≥ 180 m/s인, 기반암 깊이가 깊고 단단한 지반    S5 : H &gt; 20 m이고, VS,Soil &lt; 180 m/s인, 기반암 깊이가 깊고 연약한 지반    S6 : 부지 고유의 특성 평가 및 지반응답해석이 요구되는 다음 경우에 속하는 지반        ① 액상화가 일어날 수 있는 흙, 예민비가 8이상인 점토, 붕괴될 정도로 결합력이 약한 붕괴성 흙과 같이 지진하중 작용 시 잠재적인 파괴나 붕괴에 취약한 지반      ② 이탄 또는 유기성이 매우 높은 점토지반(지층의 두께 &gt; 3 m)      ③ 매우 높은 소성을 띤 점토지반(지층의 두께 &gt; 7 m 이고, 소성지수(PI: Plasticity Index) &gt; 75)      ④ 층이 매우 두껍고 연약하거나 중간 정도로 단단한 점토(지층의 두께 &gt; 36 m)      ⑤ 기반암이 깊이 50 m 를 초과하여 존재하는 지반        ※ 예외: VS,Soil이 120m/s 이하인 지반은 기반암 깊이에 관계없이 S5 지반으로 분류한다&#46;      부지 고유의 특성 평가 및 지반응답해석이 요구되는 지반, 즉 S6로 분류할 때는 상기 S6에 대한 정의에서 제시한 기준이 고려되어야 한다&#46; 만약 해당 부지가 이 기준과 일치하면 그 부지는 지반 종류 S6으로 분류되어야 하며, 부지 고유의 특성 평가 및 지반응답해석이 이루어져야 한다&#46;       2&#46;1 기반암에 대한 정의      기반암은 전단파속도 760 m/s 이상을 나타내는 지층이다&#46;     2&#46;2 토층 평균 전단파속도(VS,Soil)      VS,Soil은 다음 공식에 따라 결정된다&#46;                                      $`V_{S.S.btl} = \frac{\sum_{i=1}^n d_i}{\sum_{i=1}^n \frac{d_i}{V_{Si}}}`$                 여기서,  di&#61; 기반암 깊이까지의 i번째 토층의 두께, m                             VSi &#61; 기반암 깊이까지의 i번째 토층의 전단파속도, m/s       2&#46;3 표준관입시험 관입저항치의 전단파속도로의 변환      표준관입시험 관입저항치(SPT&#45;N치)를 전단파속도로 변환할 수 있다&#46; 변환에는 국내 지반에 대해 제안된 상관관계식(Sun et al&#46; 2013&#42;, 등)을 활용할 수 있다&#46; 표준관입시험 시 단단한 암질에 도달하여 항타수가 50에 이르러도 30cm 깊이를 관입하지 못할 경우 50타수 이상의 N값은 선형적인 비례관계를 토대로 30cm 두께 관입 시 N값으로 환산한다&#46; 이때 환산 N치의 최대값은 300이다&#46;   &#42; Sun, C&#46; G&#46;, Cho, C&#46; S&#46;, Son, M&#46;, &amp; Shin, J&#46; S&#46; (2013)&#46; Correlations between shear wave velocity and in&#45;situ penetration test results for Korean soil deposits&#46; Pure and Applied Geophysics, 170(3), 271&#45;281&#46;
+     ① 액상화가 일어날 수 있는 흙, 예민비가 8이상인 점토, 붕괴될 정도로 결합력이 약한 붕괴성 흙과 같이 지진하중 작용 시 잠재적인 파괴나 붕괴에 취약한 지반
+     ② 이탄 또는 유기성이 매우 높은 점토지반(지층의 두께 &gt; 3 m)
+     ③ 매우 높은 소성을 띤 점토지반(지층의 두께 &gt; 7 m 이고, 소성지수(PI: Plasticity Index) &gt; 75)
+     ④ 층이 매우 두껍고 연약하거나 중간 정도로 단단한 점토(지층의 두께 &gt; 36 m)
+     ⑤ 기반암이 깊이 50 m 를 초과하여 존재하는 지반
+       ※ 예외: VS,Soil이 120m/s 이하인 지반은 기반암 깊이에 관계없이 S5 지반으로 분류한다.
 
-</td></tr></tbody></table>
+   부지 고유의 특성 평가 및 지반응답해석이 요구되는 지반, 즉 S6로 분류할 때는 상기 S6에 대한 정의에서 제시한 기준이 고려되어야 한다. 만약 해당 부지가 이 기준과 일치하면 그 부지는 지반 종류 S6으로 분류되어야 하며, 부지 고유의 특성 평가 및 지반응답해석이 이루어져야 한다.
+
+    2.1 기반암에 대한 정의
+     기반암은 전단파속도 760 m/s 이상을 나타내는 지층이다.
+    2.2 토층 평균 전단파속도(VS,Soil)
+     VS,Soil은 다음 공식에 따라 결정된다.
+                                     (예)<img src="../../assets/be2adcda89461a22f1ffb5fc3f921e621fec94493860881545ba105bbf9bfa40.gif" alt="KCSC image">
+                여기서,  di= 기반암 깊이까지의 i번째 토층의 두께, m
+                            VSi = 기반암 깊이까지의 i번째 토층의 전단파속도, m/s
+
+    2.3 표준관입시험 관입저항치의 전단파속도로의 변환
+     표준관입시험 관입저항치(SPT-N치)를 전단파속도로 변환할 수 있다. 변환에는 국내 지반에 대해 제안된 상관관계식(Sun et al. 2013*, 등)을 활용할 수 있다. 표준관입시험 시 단단한 암질에 도달하여 항타수가 50에 이르러도 30cm 깊이를 관입하지 못할 경우 50타수 이상의 N값은 선형적인 비례관계를 토대로 30cm 두께 관입 시 N값으로 환산한다. 이때 환산 N치의 최대값은 300이다.
+  * Sun, C. G., Cho, C. S., Son, M., &amp; Shin, J. S. (2013). Correlations between shear wave velocity and in-situ penetration test results for Korean soil deposits. Pure and Applied Geophysics, 170(3), 271-281.</td>
+</tr>
+</tbody>
+</table>
 
 \[별표2\] 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼
 
-<table><tbody><tr> <td>
+<table>
+<tbody>
+<tr>
+<td>
 
-  1&#46; 표준설계응답스펙트럼에 대응하는 수평지반운동에 대한 비탄성응답스펙트럼은 변위연성도($`\mu`$)와 감쇠비($`\xi`$)의 함수로 정의된다&#46;     2&#46; 감쇠비 $`5\%`$에 대한 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼의 형상은 그림1의 수평설계응답스펙트럼과 같은 형상을 갖는다&#46; <img src="../../assets/4351ebbd11832ae4e1b9af31847a58d1f4576250d7895accbf99d3f1d70af7be.png" alt="그림입니다.원본 그림의 이름: CLP0000129012b5.bmp원본 그림의 크기: 가로 906pixel, 세로 569pixel"> 그림 1&#46; 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼 기준(T&#61;0&#46;01초에서 Sa&#61;1g로 정규화)     3&#46; 비탄성응답스펙트럼의 유사가속도 스펙트럼에 대한 단주기스펙트럼증폭계수($`\alpha_A`$)와 전이주기는 표 1를 따른다&#46;   표 1&#46; 비탄성응답스펙트럼의 유사가속도 스펙트럼과 전이주기
+  1&#46; 표준설계응답스펙트럼에 대응하는 수평지반운동에 대한 비탄성응답스펙트럼은 변위연성도($`\mu`$)와 감쇠비($`\xi`$)의 함수로 정의된다&#46;   2&#46; 감쇠비 <img src="../../assets/66372e25b07ff373e17b9e1f6754d4067e41c9ab143aae40faa7a5742ef3d054.gif" alt="KCSC image">에 대한 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼의 형상은 그림1의 수평설계응답스펙트럼과 같은 형상을 갖는다&#46; <img src="../../assets/84b47c24fbe7cd0274ece5a69bd8a124bc408553d354363416a0e97ae3653085.png" alt="KCSC image"> 그림 1&#46; 표준설계응답스펙트럼에 대응하는 비탄성응답스펙트럼 기준(T&#61;0&#46;01초에서 Sa&#61;1g로 정규화)   3&#46; 비탄성응답스펙트럼의 유사가속도 스펙트럼에 대한 단주기스펙트럼증폭계수(<img src="../../assets/18c1b88ddba537b88b515d5e9cd5da0cc78da199ab360d00e531c38595b27d87.gif" alt="KCSC image">)와 전이주기는 표 1를 따른다&#46; 표 1&#46; 비탄성응답스펙트럼의 유사가속도 스펙트럼과 전이주기
 
-<table><tbody><tr> <td rowspan="2"> 구 분 </td> <td rowspan="2">
+<table>
+<tbody>
+<tr>
+<td rowspan="2">
+구 분</td>
+<td rowspan="2">
+<img src="../../assets/18c1b88ddba537b88b515d5e9cd5da0cc78da199ab360d00e531c38595b27d87.gif" alt="KCSC image"></td>
+<td colspan="3">
+전이주기(sec)</td>
+</tr>
+<tr>
+<td>
 
-$`\alpha_A`$
+$`T_a`$
 
-</td> <td colspan="3"> 전이주기(sec) </td></tr><tr> <td>
+</td>
+<td>
+<img src="../../assets/402ebd1fe2c70f34d3380e71964acb47839a1c80787e839eda565d7a1adaed0a.gif" alt="KCSC image"></td>
+<td>
 
-$`T_c`$
+$`T_{L}`$
 
-</td> <td>
-
-$`T_d`$
-
-</td> <td>
-
-$`T_e`$
-
-</td></tr><tr> <td>
+</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;1&#46;0(표준설계응답스펙트럼)
 
-</td> <td> 2.8 </td> <td> 0.06 </td> <td> 0.30 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+2.8</td>
+<td>
+0.06</td>
+<td>
+0.30</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;1&#46;5
 
-</td> <td> 2.0 </td> <td> 0.05 </td> <td> 0.27 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+2.0</td>
+<td>
+0.05</td>
+<td>
+0.27</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;2
 
-</td> <td> 1.65 </td> <td> 0.044 </td> <td> 0.24 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+1.65</td>
+<td>
+0.044</td>
+<td>
+0.24</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;3
 
-</td> <td> 1.33 </td> <td> 0.036 </td> <td> 0.21 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+1.33</td>
+<td>
+0.036</td>
+<td>
+0.21</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;4
 
-</td> <td> 1.17 </td> <td> 0.03 </td> <td> 0.20 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+1.17</td>
+<td>
+0.03</td>
+<td>
+0.20</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;5
 
-</td> <td> 1.07 </td> <td> 0.02 </td> <td> 0.18 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+1.07</td>
+<td>
+0.02</td>
+<td>
+0.18</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;8
 
-</td> <td> 0.74 </td> <td> 0.2 </td> <td> 0.2 </td> <td> 3 </td></tr><tr> <td>
+</td>
+<td>
+0.74</td>
+<td>
+0.2</td>
+<td>
+0.2</td>
+<td>
+3</td>
+</tr>
+<tr>
+<td>
 
 $`\mu`$&#61;10
 
-</td> <td> 0.64 </td> <td> 0.2 </td> <td> 0.2 </td> <td> 3 </td></tr></tbody></table>
+</td>
+<td>
+0.64</td>
+<td>
+0.2</td>
+<td>
+0.2</td>
+<td>
+3</td>
+</tr>
+</tbody>
+</table>
 
-※ 표 1에 열거된 변위연성도($`\mu`$)는 대표적인 값들이며 예시된 변위연성도 이외의 사이값에 대해서는 보간한 값을 적용할 수 있다&#46; 단, 변위연성도에 대하여 증폭비와 전이주기를 로그단위로 보간하도록 한다&#46;   4&#46; 감쇠비에 대한 스펙트럼 형상은 다음에 제시한 감쇠보정계수 $`C_{\Sigma}`$를 비탄성응답스펙트럼에  곱해서 구할 수 있다&#46; 각 변위연성도에 대한 감쇠보정계수는 표 2의 값을 따른다&#46; 변위연성도가   8이상의 경우 감쇠보정계수는 1을 사용한다&#46; 단, 감쇠비가 0&#46;5%보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다&#46;          표 2&#46; 비탄성스펙트럼의 감쇠보정계수
+※ 표 1에 열거된 변위연성도($`\mu`$)는 대표적인 값들이며 예시된 변위연성도 이외의 사이값에 대해서는 보간한 값을 적용할 수 있다&#46; 단, 변위연성도에 대하여 증폭비와 전이주기를 로그단위로 보간하도록 한다&#46; 4&#46; 감쇠비에 대한 스펙트럼 형상은 다음에 제시한 감쇠보정계수 $`C_D`$를 비탄성응답스펙트럼에  곱해서 구할 수 있다&#46; 각 변위연성도에 대한 감쇠보정계수는 표 2의 값을 따른다&#46; 변위연성도가   8이상의 경우 감쇠보정계수는 1을 사용한다&#46; 단, 감쇠비가 0&#46;5%보다 작은 경우에는 적용하지 않으며 해당 구조물의 경우 시간이력해석을 권장한다&#46;        표 2&#46; 비탄성스펙트럼의 감쇠보정계수
 
-<table><tbody><tr> <td> 변위연성도 1.5 </td> <td> 변위연성도 2 </td> <td> 변위연성도 3 </td></tr><tr> <td>
+<table>
+<tbody>
+<tr>
+<td>
+변위연성도 1.5</td>
+<td>
+변위연성도 2</td>
+<td>
+변위연성도 3</td>
+</tr>
+<tr>
+<td>
+<img src="../../assets/31f9dca8741f7e83f80c54e6fa953cd60d3db52dd0b1ff555164e578c59a0073.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/dd1cbfdaed659c3f6c432f014fe19476cb62e5da7b73a53ef31af199559fe05f.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/b2e3881655f91414b9d00c3a41159a98331fef60f5bd95225f1a403e7d03a8c4.gif" alt="KCSC image"></td>
+</tr>
+<tr>
+<td>
+변위연성도 4</td>
+<td>
+변위연성도 5</td>
+<td>
+변위연성도 8 이상</td>
+</tr>
+<tr>
+<td>
+<img src="../../assets/e2c6ce63bec82d1d745ce510131b2d8f9a707bd6fa22a5cf605789bf9b30768d.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/026f9dc6281e7bf6e748ef4afe688e15ad7970784bab1b92692956811c0d07e0.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/089c7710c73054db5830156c6aa3f3195bd8d9899c5ff82635bad546b5d1fb3d.gif" alt="KCSC image"></td>
+</tr>
+</tbody>
+</table>
 
-$`C_{D16} = \left(\frac{7.23}{2.23 \div \xi}\right)^{0.42}`$
+       ※ 표 2에 열거된 변위연성도($`\mu`$)는 대표적인 값들이며 예시된 변위연성도 이외의 사이값에 대해서는 가까운 변위연성도의 감쇠보정계수 중 큰 값을 사용한다&#46;            ① <img src="../../assets/c317ff1baf9c5c90a5542a58ced4bfeb0f841a679375d97913cb7b664178ca0d.gif" alt="KCSC image">초 , 모든 감쇠비에 대해서 <img src="../../assets/4a334d2b7a5778f001a87f71a2d65753e4cfc50fd365aeeffc123220186464b8.gif" alt="KCSC image">            ② <img src="../../assets/aca418da548757b585b8dc15c10645d3ed95d3b83d57e000d655d614fc4e38a0.gif" alt="KCSC image"> , <img src="../../assets/c317ff1baf9c5c90a5542a58ced4bfeb0f841a679375d97913cb7b664178ca0d.gif" alt="KCSC image">초에서 <img src="../../assets/4a334d2b7a5778f001a87f71a2d65753e4cfc50fd365aeeffc123220186464b8.gif" alt="KCSC image">, <img src="../../assets/aa12dd459aeef385bb60bc5e872ce9caf063641e43c3b2a5859416005e333e6a.gif" alt="KCSC image">에서 <img src="../../assets/95e4eb6d5d592beaffec3d8a9bcd77a0eef0fe7eb29e1df806baf3c88a002e9f.gif" alt="KCSC image">이며 그 사이는 직선보간            ③ <img src="../../assets/631efe8af6f8d144b6098415f5ec4db0221ed4be9230f6a9f28dcc67e477294a.gif" alt="KCSC image"> , <img src="../../assets/95e4eb6d5d592beaffec3d8a9bcd77a0eef0fe7eb29e1df806baf3c88a002e9f.gif" alt="KCSC image">
 
-</td> <td>
-
-$`C_{D2} = \left(\frac{7.70}{2.70 \div \xi}\right)^{0.37}`$
-
-</td> <td>
-
-$`C_{D3} = \left(\frac{6.68}{1.68 \div \xi}\right)^{0.24}`$
-
-</td></tr><tr> <td> 변위연성도 4 </td> <td> 변위연성도 5 </td> <td> 변위연성도 8 이상 </td></tr><tr> <td>
-
-$`C_{D4} = \left(\frac{6.47}{1.47 \div \xi}\right)^{0.21}`$
-
-</td> <td>
-
-$`C_{D_b} = \left( \frac{6.17}{1.17 + \xi} \right)^{0.16}`$
-
-</td> <td>
-
-$`C_D = 1`$
-
-</td></tr></tbody></table>
-
-       ※ 표 2에 열거된 변위연성도($`\mu`$)는 대표적인 값들이며 예시된 변위연성도 이외의 사이값에 대해서는 가까운 변위연성도의 감쇠보정계수 중 큰 값을 사용한다&#46;              ① $`T = 0`$초 , 모든 감쇠비에 대해서 $`C_D = 1.0`$            ② $`0 \le T \le T_c`$ , $`T = 0`$초에서 $`C_D = 1.0`$, $`T = T_c`$에서 $`C_D = C_{D, \mu}`$이며 그 사이는 직선보간            ③ $`T \ge T_c`$ , $`C_D = C_{D, \mu}`$
-
-</td></tr></tbody></table>
+</td>
+</tr>
+</tbody>
+</table>
 
 \[별표3\] 표준설계응답스펙트럼에 대응하는 가속도시간이력 작성 기준
 
-<table><tbody><tr> <td> □ 인공합성 가속도시간이력 작성  인공합성가속도시간이력의 포락함수에 대한 최소 요구조건은 다음과 같다.   1. 시간이력의 절단(cut off) 진동수는 최소 50Hz 이상이어야 한다.      2. 규모에 따른 구간선형 포락함수의 형상과 지속시간은 그림 2 및 표 3과 같다. <img src="../../assets/2ae5a29aed778ea7b96c3121dd0567fa03412593d6c338480501165dc217787f.gif" alt="묶음 개체입니다."> 그림 2. 가속도시간이력의 구간선형 포락함수        표 3. 가속도시간이력 구간선형 포락함수에 대한 지진규모별 지속시간 <table><caption></caption><tbody><tr> <td> 지진규모 </td> <td>
+<table>
+<tbody>
+<tr>
+<td>
+□ 인공합성 가속도시간이력 작성
+ 인공합성가속도시간이력의 포락함수에 대한 최소 요구조건은 다음과 같다.
+  1. 시간이력의 절단(cut off) 진동수는 최소 50Hz 이상이어야 한다.
 
-상승시간 ( $`t_r`$)
+  2. 규모에 따른 구간선형 포락함수의 형상과 지속시간은 그림 2 및 표 3과 같다.
+<img src="../../assets/2ae5a29aed778ea7b96c3121dd0567fa03412593d6c338480501165dc217787f.gif" alt="KCSC image">
+그림 2. 가속도시간이력의 구간선형 포락함수
+       표 3. 가속도시간이력 구간선형 포락함수에 대한 지진규모별 지속시간
 
-</td> <td>
+<table>
+<caption>
+<br>
+</caption>
+<tbody>
+<tr>
+<td>
+지진규모</td>
+<td>
+상승시간 ( <img src="../../assets/bf0f2a8cb96a754ee6d3d166f41697591b6ded1c41925ddea790c3ce9495b70a.gif" alt="KCSC image">)</td>
+<td>
+강진동지속시간 ( <img src="../../assets/acd897d9852139e792285e69a516b4a1aeb86942c2ac7394ac5a4804aca1fb6a.gif" alt="KCSC image">)</td>
+<td>
+하강시간 ( <img src="../../assets/ca72dc1e90c5d4b0b72ffd8f00d7bfedbd1fb74c3149861892da73ea94722c0d.gif" alt="KCSC image">)</td>
+</tr>
+<tr>
+<td>
+7.0이상-7.5미만</td>
+<td>
+2 </td>
+<td>
+12.5 </td>
+<td>
+13.5 </td>
+</tr>
+<tr>
+<td>
+6.5이상-7.0미만</td>
+<td>
+1.5 </td>
+<td>
+9 </td>
+<td>
+10.5 </td>
+</tr>
+<tr>
+<td>
+6.0이상-6.5미만</td>
+<td>
+1 </td>
+<td>
+7 </td>
+<td>
+9 </td>
+</tr>
+<tr>
+<td>
+5.5이상-6.0미만</td>
+<td>
+1 </td>
+<td>
+5.5 </td>
+<td>
+8.0 </td>
+</tr>
+<tr>
+<td>
+5.0이상-5.5미만</td>
+<td>
+1</td>
+<td>
+5 </td>
+<td>
+7.5 </td>
+</tr>
+</tbody>
+</table>
 
-강진동지속시간 ( $`t_m`$)
+    강진동지속시간($`\dot{t}_m`$)의 한쪽 파워스펙트럼밀도(PSD; Power Spectral Density)는 다음과 같이 구할 수 있다&#46; $`\mathcal{S}(f) = \frac{|F(f)|^2}{\pi t_m}`$     여기서, $`F(f)`$는 강진동지속시간의 푸리에 변환이다&#46;   3&#46; 그림 2의 포락함수가 적용되지 않은 경우 강진동지속시간 $`\dot{t}_m`$은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다&#46; 누적 에너지는 다음과 같이 정의된다&#46; $`E(t) = \int_0^t a^2(\tau) d\tau`$                    여기서, $`a(\tau)`$는 지반가속도시간이력이다&#46;   4&#46; 다수의 인공합성 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 전체 주기 영역에서 표준설계응답스펙트럼의 10%보다 작아서는 안 된다&#46;   5&#46; 다수의 인공합성 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 0&#46;04초와 10초 주기 영역에서 표준설계응답스펙트럼의 30%를 초과해서는 안 된다&#46;   6&#46; 어떤 두 개의 가속도시간이력 간의 상관계수는 0&#46;16을 초과할 수 없다&#46;   7&#46; 시간이력 생성을 위해 표준설계응답스펙트럼에 대응하는 파워스펙트럼이 필요한 경우 수정 Kanai&#45;Tajimi 모델로 정해지는 파워스펙트럼 형상을 사용할 수 있다&#46; <img src="../../assets/44828a296b09aa97efcbe8ce0b112da94806c5820776856877ca3bcd073bd893.gif" alt="KCSC image"> 그림 3&#46; 수정 Kanai&#45;Tajimi 모델의 형상     표 4&#46; 수정 Kanai&#45;Tajimi 모델 파라미터 (제곱평균제곱근 가속도 0&#46;5g)
 
-</td> <td>
+<table>
+<tbody>
+<tr>
+<td>
+수정 Kanai-Tajimi 파라미터</td>
+<td>
+<img src="../../assets/53067806bacfe86207424a21aeed8d70e9937d15502b5df1f0c122122f915edf.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/3f6bade32f4f98e013f2ce0120fb7605e0c0ce7adabc3b94e44240383c96ee38.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/ea13944a6af984ba564aadb4e4cbbf981d3145acf2abefff49899556a518efcf.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/459e1e80c81f88308322eb9bb5140be5ea625120e7b220de708a836ee63a0888.gif" alt="KCSC image"></td>
+<td>
+<img src="../../assets/728ff7440ac749a79bf8b57f8b2632f6b5abb4e4504c4ecfbe271e44b6a966a2.gif" alt="KCSC image"></td>
+</tr>
+<tr>
+<td>
+값</td>
+<td>
+0.35 m2/s3</td>
+<td>
+25.02 rad/s</td>
+<td>
+1.00</td>
+<td>
+5.63 rad/s</td>
+<td>
+0.64</td>
+</tr>
+</tbody>
+</table>
 
-하강시간 ( $`t_d`$)
 
-</td></tr><tr> <td> 7.0이상-7.5미만 </td> <td> 2  </td> <td> 12.5  </td> <td> 13.5  </td></tr><tr> <td> 6.5이상-7.0미만 </td> <td> 1.5  </td> <td> 9  </td> <td> 10.5  </td></tr><tr> <td> 6.0이상-6.5미만 </td> <td> 1  </td> <td> 7  </td> <td> 9  </td></tr><tr> <td> 5.5이상-6.0미만 </td> <td> 1  </td> <td> 5.5  </td> <td> 8.0  </td></tr><tr> <td> 5.0이상-5.5미만 </td> <td> 1 </td> <td> 5  </td> <td> 7.5  </td></tr></tbody></table>
+        <img src="../../assets/3d9436a9f9a83f66210c7230bcf1c6a152ae2e63d8e7815e99a3fdb1aad624db.gif" alt="KCSC image">
 
-    강진동지속시간($`t_m`$)의 한쪽 파워스펙트럼밀도(PSD; Power Spectral Density)는 다음과 같이 구할 수 있다&#46; $`\mathcal{S}(f) = \frac{|F(f)|^2}{\pi t_m}`$     여기서, $`F(f)`$는 강진동지속시간의 푸리에 변환이다&#46;     3&#46; 그림 2의 포락함수가 적용되지 않은 경우 강진동지속시간 $`t_m`$은 가속도시간이력의 누적에너지가 5%에서 75%에 도달하는 구간으로 정의된다&#46; 누적 에너지는 다음과 같이 정의된다&#46; $`E(t) = \int_0^t a^2(\tau) d\tau`$                    여기서, $`a(\tau)`$는 지반가속도시간이력이다&#46;     4&#46; 다수의 인공합성 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 전체 주기 영역에서 표준설계응답스펙트럼의 10%보다 작아서는 안 된다&#46;     5&#46; 다수의 인공합성 가속도시간이력으로부터 계산된 5% 감쇠비 응답스펙트럼의 평균은 0&#46;04초와 10초 주기 영역에서 표준설계응답스펙트럼의 30%를 초과해서는 안 된다&#46;     6&#46; 어떤 두 개의 가속도시간이력 간의 상관계수는 0&#46;16을 초과할 수 없다&#46;     7&#46; 시간이력 생성을 위해 표준설계응답스펙트럼에 대응하는 파워스펙트럼이 필요한 경우 수정 Kanai&#45;Tajimi 모델로 정해지는 파워스펙트럼 형상을 사용할 수 있다&#46; <img src="../../assets/44828a296b09aa97efcbe8ce0b112da94806c5820776856877ca3bcd073bd893.gif" alt="묶음 개체입니다."> 그림 3&#46; 수정 Kanai&#45;Tajimi 모델의 형상       표 4&#46; 수정 Kanai&#45;Tajimi 모델 파라미터 (제곱평균제곱근 가속도 0&#46;5g)
+  8. 제곱평균제곱근(RMS; Root Mean Square) 지반가속도가 0.5g가 아닌 경우에는 목표 파워스펙트럼밀도를 제곱평균제곱근 지반가속도의 제곱으로 눈금을 바꾸어야 한다.
 
-<table><tbody><tr> <td> 수정 Kanai-Tajimi 파라미터 </td> <td>
+ □ 실지진기록을 활용한 가속도시간이력 작성
+  1. 실지진 기록은 국내여건과 유사한 판 내부(intra-plate) 지역에서 계측된 기록을 선정한다. 이때, 관측소 하부지반이 S1 지반 혹은 이에 준하는 보통암 지반에서 계측된, 고려하는 설계지진과 유사규모의 기록을 선정하여야 한다.
 
-$`S_c`$
+  2. 선정된 지진기록은 S1 지반의 수평설계지반운동의 가속도 표준설계응답스펙트럼(그림 4.4-1)에 맞추어 수정 적용한다. 수정 시, 원본파형의 왜곡을 최소화하기 위해 기존파형의 응답스펙트럼을 설계응답스펙트럼에 맞추어 보정(Spectral Matching)하는 것을 추천한다. 이때, 설계 대상구조물의 탁월주기(dominant period)를 주 대상으로 보정하는 것이 바람직하다.
 
-</td> <td>
-
-$`\omega_g`$
-
-</td> <td>
-
-$`\xi_g`$
-
-</td> <td>
-
-$`\omega_{cp}`$
-
-</td> <td>
-
-$`\xi_{cp}`$
-
-</td></tr><tr> <td> 값 </td> <td> 0.35 m2/s3 </td> <td> 25.02 rad/s </td> <td> 1.00 </td> <td> 5.63 rad/s </td> <td> 0.64 </td></tr></tbody></table>
-
-          $`S_g^{1-sided}(\omega) = S_0^{1-sided} \frac{1+4\xi_g^2(\omega/\omega_g)^2}{[1-(\omega/\omega_g)^2]^2+4\xi_g^2(\omega/\omega_g)^2} \times \frac{(\omega/\omega_{cp})^4}{[1-(\omega/\omega_{cp})^2]^2+4\xi_{cp}^2(\omega/\omega_{cp})^2}`$     8&#46; 제곱평균제곱근(RMS; Root Mean Square) 지반가속도가 0&#46;5g가 아닌 경우에는 목표 파워스펙트럼밀도를 제곱평균제곱근 지반가속도의 제곱으로 눈금을 바꾸어야 한다&#46;    □ 실지진기록을 활용한 가속도시간이력 작성   1&#46; 실지진 기록은 국내여건과 유사한 판 내부(intra&#45;plate) 지역에서 계측된 기록을 선정한다&#46; 이때, 관측소 하부지반이 S1 지반 혹은 이에 준하는 보통암 지반에서 계측된, 고려하는 설계지진과 유사규모의 기록을 선정하여야 한다&#46;     2&#46; 선정된 지진기록은 S1 지반의 수평설계지반운동의 가속도 표준설계응답스펙트럼(그림 4&#46;4&#45;1)에 맞추어 수정 적용한다&#46; 수정 시, 원본파형의 왜곡을 최소화하기 위해 기존파형의 응답스펙트럼을 설계응답스펙트럼에 맞추어 보정(Spectral Matching)하는 것을 추천한다&#46; 이때, 설계 대상구조물의 탁월주기(dominant period)를 주 대상으로 보정하는 것이 바람직하다&#46;     3&#46; 입력 지진기록 최대지반가속도(PGA; Peak Ground Acceleration)의 절대크기가 중요한 경우, 상기 절차로 보정된 지진기록에 대하여 최대지반가속도를 보정할 수 있다&#46;
-
-</td></tr></tbody></table>
+  3. 입력 지진기록 최대지반가속도(PGA; Peak Ground Acceleration)의 절대크기가 중요한 경우, 상기 절차로 보정된 지진기록에 대하여 최대지반가속도를 보정할 수 있다.</td>
+</tr>
+</tbody>
+</table>

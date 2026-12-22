@@ -7186,7 +7186,7 @@
       "status": "archived"
     },
     "KCS314000": {
-      "attempts": 16,
+      "attempts": 17,
       "listing": {
         "api_updated_at": "2026-02-24T17:29:54.336548",
         "api_version": "2026",
@@ -33933,6 +33933,10 @@
     "KDS471015": {
       "history": [
         {
+          "revision_date": "2026-12-21",
+          "source_id": 6122
+        },
+        {
           "revision_date": "2019-04-08",
           "source_id": 3212
         },
@@ -33954,11 +33958,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2019-05-17T15:43:00",
-        "api_version": "2019",
+        "api_updated_at": "2026-12-22T09:04:46.539347",
+        "api_version": "2026",
         "code": "KDS 47 10 15",
         "name": "철도계획",
-        "source_id": 3212
+        "source_id": 6122
       },
       "past_bodies_not_collected": [
         {
