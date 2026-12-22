@@ -1,6 +1,6 @@
 {
   "counts": {
-    "unpaired_visible_delimiter": 19
+    "unpaired_visible_delimiter": 20
   },
   "issues": [
     {
@@ -100,6 +100,12 @@
       "line": 703
     },
     {
+      "file": "KDS/KDS471015/revisions/2026-12-21-6122.md",
+      "kind": "unpaired_visible_delimiter",
+      "latex": "\\frac{24,000}{R})",
+      "line": 1295
+    },
+    {
       "file": "KDS/KDS672020/revisions/2018-04-24-1042.md",
       "kind": "unpaired_visible_delimiter",
       "latex": "-\\sqrt{\\frac{H_{em}}{L}/10)}",
@@ -118,6 +124,6 @@
       "line": 3663
     }
   ],
-  "scanned_editions": 1285,
+  "scanned_editions": 1286,
   "schema": 1
 }
