@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 10 35",
-  "latest_key": "2018-08-30-2643",
+  "latest_key": "2026-12-31-6130",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2643,
       "source_sha256": "a0b3e5de5a30fad5588b99f80020a3285effb60891f97f833193f9785c631f81",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2035:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "67481f45bfe50c477f5d9b45f9ff4a70989c51b7d31cf22a001b19bdb1c667be",
+      "api_updated_at": "2026-12-31T11:15:05.535062",
+      "code": "KCS 10 10 35",
+      "derived_sha256": {
+        "catalogue": "914bcc7d11040109ff25ef6b62ac0c5d3a191f5d70107723fcbed280fa277b83",
+        "keywords": "5d852ac1825bb10cabfbb4a39a2c69593bac554b607d551043db100347c73517",
+        "references": "79d5ca2ad3df52c64127efcf00f7efe9c5b5a1161f60678b5fd3f273b3af819f"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6130",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "24f57af639566c39c009dc86747cf50b1a0214fc8f75922439fc926808e46f36",
+      "markdown_sha256": "24f57af639566c39c009dc86747cf50b1a0214fc8f75922439fc926808e46f36",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시공 및 준공요건",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 66,
+      "source_id": 6130,
+      "source_sha256": "c2273646160852fb8020b50185ccf0f4a48f0b4acb31ff76915d6c2977b98cc6",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2035:2026-12-31",
       "table_count": 0
     }
   ],

@@ -1,0 +1,108 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.5.1"
+      ],
+      "source_code": "KCS101020_010601_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS101020",
+        "code": "KCS101020_010501",
+        "id": "KCS101020_010501",
+        "kind": "section",
+        "revision": "2026-12-31-6127"
+      }
+    },
+    {
+      "evidence": [
+        "1.5.2"
+      ],
+      "source_code": "KCS101020_010602_01",
+      "target": {
+        "appendix": "",
+        "book": "KCS101020",
+        "code": "KCS101020_010502",
+        "id": "KCS101020_010502",
+        "kind": "section",
+        "revision": "2026-12-31-6127"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.5.1",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS101020_010601_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS101020",
+          "code": "KCS101020_010501",
+          "id": "KCS101020_010501",
+          "kind": "section",
+          "revision": "2026-12-31-6127"
+        }
+      ]
+    },
+    {
+      "expression": "1.5.2",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS101020_010602_01",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS101020",
+          "code": "KCS101020_010502",
+          "id": "KCS101020_010502",
+          "kind": "section",
+          "revision": "2026-12-31-6127"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS101020",
+    "key": "2026-12-31-6127",
+    "revision_date": "2026-12-31",
+    "source_id": 6127
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "03"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      },
+      "expression": "①부터 ③까지",
+      "is_range": true,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS101020_010603_02_04",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "circled",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}

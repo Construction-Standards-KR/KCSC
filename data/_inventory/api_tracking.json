@@ -15,6 +15,10 @@
     "KCS101005": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6124
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2637
         },
@@ -24,11 +28,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:08:59.825644",
+        "api_version": "2026",
         "code": "KCS 10 10 05",
         "name": "공사일반",
-        "source_id": 2637
+        "source_id": 6124
       },
       "past_bodies_not_collected": [
         {
@@ -40,6 +44,10 @@
     },
     "KCS101010": {
       "history": [
+        {
+          "revision_date": "2026-12-31",
+          "source_id": 6125
+        },
         {
           "revision_date": "2021-05-12",
           "source_id": 4232
@@ -54,11 +62,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2021-05-18T10:47:00",
-        "api_version": "2021",
+        "api_updated_at": "2026-12-31T11:09:59.021872",
+        "api_version": "2026",
         "code": "KCS 10 10 10",
         "name": "공무행정요건",
-        "source_id": 4232
+        "source_id": 6125
       },
       "past_bodies_not_collected": [
         {
@@ -70,10 +78,15 @@
           "source_id": 197
         }
       ],
-      "status": "archived"
+      "reason": "Ruleunit count fell by more than 20%: 111 -> 87",
+      "status": "compiler_review"
     },
     "KCS101015": {
       "history": [
+        {
+          "revision_date": "2026-12-31",
+          "source_id": 6126
+        },
         {
           "revision_date": "2018-08-30",
           "source_id": 2639
@@ -84,11 +97,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:11:12.89816",
+        "api_version": "2026",
         "code": "KCS 10 10 15",
         "name": "품질관리",
-        "source_id": 2639
+        "source_id": 6126
       },
       "past_bodies_not_collected": [
         {
@@ -101,6 +114,10 @@
     "KCS101020": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6127
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2640
         },
@@ -110,11 +127,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:12:12.05352",
+        "api_version": "2026",
         "code": "KCS 10 10 20",
         "name": "자재관리",
-        "source_id": 2640
+        "source_id": 6127
       },
       "past_bodies_not_collected": [
         {
@@ -127,6 +144,10 @@
     "KCS101025": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6128
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2641
         },
@@ -136,11 +157,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:13:06.356816",
+        "api_version": "2026",
         "code": "KCS 10 10 25",
         "name": "안전 및 보건 관리",
-        "source_id": 2641
+        "source_id": 6128
       },
       "past_bodies_not_collected": [
         {
@@ -153,6 +174,10 @@
     "KCS101030": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6129
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2642
         },
@@ -162,11 +187,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:14:10.348102",
+        "api_version": "2026",
         "code": "KCS 10 10 30",
         "name": "환경관리",
-        "source_id": 2642
+        "source_id": 6129
       },
       "past_bodies_not_collected": [
         {
@@ -179,6 +204,10 @@
     "KCS101035": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6130
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2643
         },
@@ -188,11 +217,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:15:05.535062",
+        "api_version": "2026",
         "code": "KCS 10 10 35",
         "name": "시공 및 준공요건",
-        "source_id": 2643
+        "source_id": 6130
       },
       "past_bodies_not_collected": [
         {
@@ -205,6 +234,10 @@
     "KCS102005": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6131
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2646
         },
@@ -214,11 +247,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:16:20.412626",
+        "api_version": "2026",
         "code": "KCS 10 20 05",
         "name": "입지환경조사",
-        "source_id": 2646
+        "source_id": 6131
       },
       "past_bodies_not_collected": [
         {
@@ -231,6 +264,10 @@
     "KCS102010": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6132
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2647
         },
@@ -240,11 +277,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:17:25.776493",
+        "api_version": "2026",
         "code": "KCS 10 20 10",
         "name": "해상조사",
-        "source_id": 2647
+        "source_id": 6132
       },
       "past_bodies_not_collected": [
         {
@@ -257,6 +294,10 @@
     "KCS102015": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6133
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2648
         },
@@ -266,11 +307,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:18:22.693219",
+        "api_version": "2026",
         "code": "KCS 10 20 15",
         "name": "항만환경조사",
-        "source_id": 2648
+        "source_id": 6133
       },
       "past_bodies_not_collected": [
         {
@@ -283,6 +324,10 @@
     "KCS102020": {
       "history": [
         {
+          "revision_date": "2026-12-31",
+          "source_id": 6134
+        },
+        {
           "revision_date": "2018-08-30",
           "source_id": 2649
         },
@@ -292,11 +337,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2018",
+        "api_updated_at": "2026-12-31T11:19:18.482245",
+        "api_version": "2026",
         "code": "KCS 10 20 20",
         "name": "지반조사",
-        "source_id": 2649
+        "source_id": 6134
       },
       "past_bodies_not_collected": [
         {
@@ -307,49 +352,23 @@
       "status": "archived"
     },
     "KCS103005": {
-      "history": [
-        {
-          "revision_date": "2021-12-17",
-          "source_id": 4894
-        },
-        {
-          "revision_date": "2021-05-12",
-          "source_id": 4233
-        },
-        {
-          "revision_date": "2018-08-30",
-          "source_id": 2644
-        },
-        {
-          "revision_date": "2016-06-30",
-          "source_id": 207
-        }
-      ],
+      "attempts": 1,
       "listing": {
-        "api_updated_at": "2021-12-27T10:30:00",
-        "api_version": "2021",
+        "api_updated_at": "2026-12-31T11:27:27.017354",
+        "api_version": "2026",
         "code": "KCS 10 30 05",
         "name": "건설공사 측량",
-        "source_id": 4894
+        "source_id": 6137
       },
-      "past_bodies_not_collected": [
-        {
-          "revision_date": "2021-05-12",
-          "source_id": 4233
-        },
-        {
-          "revision_date": "2018-08-30",
-          "source_id": 2644
-        },
-        {
-          "revision_date": "2016-06-30",
-          "source_id": 207
-        }
-      ],
-      "status": "archived"
+      "reason": "CodeViewer has no uniquely addressable current body",
+      "status": "api_unavailable"
     },
     "KCS103015": {
       "history": [
+        {
+          "revision_date": "2026-12-31",
+          "source_id": 6135
+        },
         {
           "revision_date": "2021-12-16",
           "source_id": 4895
@@ -364,11 +383,11 @@
         }
       ],
       "listing": {
-        "api_updated_at": "2021-12-27T10:31:00",
-        "api_version": "2021",
+        "api_updated_at": "2026-12-31T11:20:29.886652",
+        "api_version": "2026",
         "code": "KCS 10 30 15",
         "name": "수심측량",
-        "source_id": 4895
+        "source_id": 6135
       },
       "past_bodies_not_collected": [
         {
@@ -380,21 +399,26 @@
           "source_id": 208
         }
       ],
-      "status": "archived"
+      "reason": "Ruleunit count fell by more than 20%: 71 -> 12",
+      "status": "compiler_review"
     },
     "KCS104000": {
       "history": [
+        {
+          "revision_date": "2026-12-31",
+          "source_id": 6136
+        },
         {
           "revision_date": "2016-06-30",
           "source_id": 132
         }
       ],
       "listing": {
-        "api_updated_at": "2018-09-03T16:41:00",
-        "api_version": "2016",
+        "api_updated_at": "2026-12-31T11:21:38.569244",
+        "api_version": "2026",
         "code": "KCS 10 40 00",
         "name": "시험",
-        "source_id": 132
+        "source_id": 6136
       },
       "past_bodies_not_collected": [],
       "status": "archived"
@@ -7186,7 +7210,7 @@
       "status": "archived"
     },
     "KCS314000": {
-      "attempts": 34,
+      "attempts": 35,
       "listing": {
         "api_updated_at": "2026-02-24T17:29:54.336548",
         "api_version": "2026",
@@ -7194,7 +7218,7 @@
         "name": "냉동냉장설비공사",
         "source_id": 5941
       },
-      "reason": "API request failed: endpoint=code-info stage=http_retries error=RetryError cause=RetryError retries=exhausted",
+      "reason": "CodeViewer returned a different edition than CodeList",
       "status": "retry"
     },
     "KCS315010": {
@@ -24217,11 +24241,11 @@
     "KDS101000": {
       "attempts": 1,
       "listing": {
-        "api_updated_at": "2021-05-18T10:46:00",
-        "api_version": "2021",
+        "api_updated_at": "2026-12-31T11:05:48.761503",
+        "api_version": "2026",
         "code": "KDS 10 10 00",
         "name": "설계기준 총칙",
-        "source_id": 4231
+        "source_id": 6123
       },
       "reason": "CodeViewer has no uniquely addressable current body",
       "status": "api_unavailable"

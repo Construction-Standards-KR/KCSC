@@ -1,0 +1,104 @@
+{
+  "edges": [
+    {
+      "evidence": [
+        "1.12"
+      ],
+      "source_code": "KCS101030_0104_05",
+      "target": {
+        "appendix": "",
+        "book": "KCS101030",
+        "code": "KCS101030_0112",
+        "id": "KCS101030_0112",
+        "kind": "section",
+        "revision": "2026-12-31-6129"
+      }
+    },
+    {
+      "evidence": [
+        "1.12"
+      ],
+      "source_code": "KCS101030_0105_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS101030",
+        "code": "KCS101030_0112",
+        "id": "KCS101030_0112",
+        "kind": "section",
+        "revision": "2026-12-31-6129"
+      }
+    },
+    {
+      "evidence": [
+        "1.12"
+      ],
+      "source_code": "KCS101030_0106_06",
+      "target": {
+        "appendix": "",
+        "book": "KCS101030",
+        "code": "KCS101030_0112",
+        "id": "KCS101030_0112",
+        "kind": "section",
+        "revision": "2026-12-31-6129"
+      }
+    }
+  ],
+  "references": [
+    {
+      "expression": "1.12",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS101030_0104_05",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS101030",
+          "code": "KCS101030_0112",
+          "id": "KCS101030_0112",
+          "kind": "section",
+          "revision": "2026-12-31-6129"
+        }
+      ]
+    },
+    {
+      "expression": "1.12",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS101030_0105_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS101030",
+          "code": "KCS101030_0112",
+          "id": "KCS101030_0112",
+          "kind": "section",
+          "revision": "2026-12-31-6129"
+        }
+      ]
+    },
+    {
+      "expression": "1.12",
+      "is_range": false,
+      "kind": "section",
+      "source_code": "KCS101030_0106_06",
+      "targets": [
+        {
+          "appendix": "",
+          "book": "KCS101030",
+          "code": "KCS101030_0112",
+          "id": "KCS101030_0112",
+          "kind": "section",
+          "revision": "2026-12-31-6129"
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "book": "KCS101030",
+    "key": "2026-12-31-6129",
+    "revision_date": "2026-12-31",
+    "source_id": 6129
+  },
+  "schema": 1,
+  "unresolved": []
+}

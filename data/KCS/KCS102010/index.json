@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 20 10",
-  "latest_key": "2018-08-30-2647",
+  "latest_key": "2026-12-31-6132",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2647,
       "source_sha256": "9539143e3983a33da8f545ee882164f54bcbf0162c9b7531ecd2516d7c7a351c",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2010:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e4043bc1ee8adafb1cfb901e37a5acaca023c893a4dd9b795141ef42486dedf5",
+      "api_updated_at": "2026-12-31T11:17:25.776493",
+      "code": "KCS 10 20 10",
+      "derived_sha256": {
+        "catalogue": "aaca973ad3999c41bc975edb25534ecdd16893063880ddf4ee5df2944bcb4762",
+        "keywords": "5b318cd4f0cd253648be3123b9bee07b60a1563b6372d007738413caf792d4b7",
+        "references": "c07c21a66764434974fcb2c5507799b360c6488974f4610847552ce3d0ae3fa0"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6132",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "ff57d7e41f8736e78660b8ccc63dc17214ef3272a281a6beafad36192e3b377a",
+      "markdown_sha256": "ff57d7e41f8736e78660b8ccc63dc17214ef3272a281a6beafad36192e3b377a",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "해상조사",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 74,
+      "source_id": 6132,
+      "source_sha256": "b0fb22582c5c8a4472fae977cc9cf7db3c5ce3a10b3f6b5d581bdaddf8a368a0",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2010:2026-12-31",
       "table_count": 0
     }
   ],

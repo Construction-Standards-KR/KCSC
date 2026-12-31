@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 20 15",
-  "latest_key": "2018-08-30-2648",
+  "latest_key": "2026-12-31-6133",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2648,
       "source_sha256": "34c64137e6184ba2281d7a3a6be32e142fe58f4635c32899dbede2803cfaa383",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2015:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "8ebd0bfb4066a47b005fcaccbe04282ce20db95a85e0ce0e172270d16fc26864",
+      "api_updated_at": "2026-12-31T11:18:22.693219",
+      "code": "KCS 10 20 15",
+      "derived_sha256": {
+        "catalogue": "a46ad209feb4700b850b23f4ffd8aab74a5c87af451a914f7baaa9dadb48c06a",
+        "keywords": "8501fbd1e9a2621772d6d30875bd86502422a92916b0a66361b137fe40293019",
+        "references": "2701dcca1c40a1b72b3b04b59b2843708d966e3f4bc76cc2d804bedc0543a72f"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6133",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "876564ea3dc375e08406eaa3bb229b8077aa23b839d1a0675130dacea1ad9548",
+      "markdown_sha256": "876564ea3dc375e08406eaa3bb229b8077aa23b839d1a0675130dacea1ad9548",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "항만환경조사",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 21,
+      "source_id": 6133,
+      "source_sha256": "09d5fae1eeecc019fbc3a8e3b1e5a424049695951c05d78e5097daaa1e7d46ca",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2020%2015:2026-12-31",
       "table_count": 0
     }
   ],

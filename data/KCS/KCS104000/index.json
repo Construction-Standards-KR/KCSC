@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 40 00",
-  "latest_key": "2016-06-30-132",
+  "latest_key": "2026-12-31-6136",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 132,
       "source_sha256": "c61dcfd49f4596e4744911636e24f9d3dc45bf75b191812aa865e4d40f5764cc",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2040%2000:2016-06-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "3a9739dc1ff125644a1e2b744f1cc0c934c1f3f81a3ced568e44049691f20fc5",
+      "api_updated_at": "2026-12-31T11:21:38.569244",
+      "code": "KCS 10 40 00",
+      "derived_sha256": {
+        "catalogue": "8241d65fac283faa08cb714bb0e7d4375d0e54fc519abc4fa9be95b6b8b5947d",
+        "keywords": "f18aefe47d861652ab75379a8c17096ebff549899c288c65b4f7f2a8872911f7",
+        "references": "7007564320727e3852f0b5cb110a3ca23703b0115501de6ca7e6323ebd0e832e"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6136",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "a04b7a5e4433999883d0a4eb1f0e80f3b309cd03f2e9edffbaebe8f3c90beb0f",
+      "markdown_sha256": "a04b7a5e4433999883d0a4eb1f0e80f3b309cd03f2e9edffbaebe8f3c90beb0f",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "시험",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 37,
+      "source_id": 6136,
+      "source_sha256": "dddc03c44239797b842b110e73536382ef2c9019ef0d0eab0659f5dc5d9d60c4",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2040%2000:2026-12-31",
       "table_count": 0
     }
   ],

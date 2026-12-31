@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 10 30",
-  "latest_key": "2018-08-30-2642",
+  "latest_key": "2026-12-31-6129",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2642,
       "source_sha256": "7f224b4b70390ed280b0a6737a07d092e2bed120e5a44cf45b3963199f188626",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2030:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "1117e9c7b3ab8ffbc5d90269df90074ad66381a6b83ad14d79f0ae52cec70562",
+      "api_updated_at": "2026-12-31T11:14:10.348102",
+      "code": "KCS 10 10 30",
+      "derived_sha256": {
+        "catalogue": "d3eada20869d7f368350965b0eff6691b15e804ec15e70d26b7631b4a5bac39a",
+        "keywords": "e9130db8ef121d321bd7a777019236f95d98b9da3d52cf1116a8dc3ff03d8ce9",
+        "references": "1f2e66da87915fae587e8035769ab0f90d5cafac9e56119d09e88c94e2ac4fce"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6129",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "35c547033797ab0779f28cf5769b3e9ee4a241bf8517de049c25e27d5446a3dc",
+      "markdown_sha256": "35c547033797ab0779f28cf5769b3e9ee4a241bf8517de049c25e27d5446a3dc",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "환경관리",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 56,
+      "source_id": 6129,
+      "source_sha256": "9ea77a0f6b887a783058bfeda3ef645a3882af283af576ba24b183355357062d",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2030:2026-12-31",
       "table_count": 0
     }
   ],

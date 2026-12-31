@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 10 25",
-  "latest_key": "2018-08-30-2641",
+  "latest_key": "2026-12-31-6128",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2641,
       "source_sha256": "fe7510cc4f8bb92bbe187baba722520224ccab9e3ef02ecfa4fcda00bcbf1eb8",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2025:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "dfc8505536e726dea146a2ced92f21569c18c8a36e0a7c6ee96f4a6b8dd32964",
+      "api_updated_at": "2026-12-31T11:13:06.356816",
+      "code": "KCS 10 10 25",
+      "derived_sha256": {
+        "catalogue": "a4abfc3d61d110c7842b7628e713e8d86d27e8f983ceb6937c8388d4f6b83776",
+        "keywords": "94048adba2a21fe7f5ada51d25c2734ceae954ee8f7095f6fcfd0efeea220943",
+        "references": "2604ce34d583674ea18799ba83e548826c20373b7c403761bd72c8a45905f091"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6128",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "bfc7f664ca6285cca9ff8e8468bdbcf4e0cab977eb2a0c551aad82bed58a4853",
+      "markdown_sha256": "bfc7f664ca6285cca9ff8e8468bdbcf4e0cab977eb2a0c551aad82bed58a4853",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "안전 및 보건 관리",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 15,
+      "source_id": 6128,
+      "source_sha256": "7226302af504f0a96b657e5ab43c3e5d351b7135b2b97d6a195be359ab759d28",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2025:2026-12-31",
       "table_count": 0
     }
   ],

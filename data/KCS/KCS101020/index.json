@@ -1,6 +1,6 @@
 {
   "code": "KCS 10 10 20",
-  "latest_key": "2018-08-30-2640",
+  "latest_key": "2026-12-31-6127",
   "revisions": [
     {
       "acquisition": "KCSC OpenAPI CodeViewer",
@@ -25,6 +25,31 @@
       "source_id": 2640,
       "source_sha256": "21a6f6a903e3761f3420a756da388ad6b5bfa89bfea936f0e8eaafe10acef12c",
       "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2020:2018-08-30",
+      "table_count": 0
+    },
+    {
+      "acquisition": "KCSC OpenAPI CodeViewer",
+      "api_body_sha256": "e9204b0de597172dace8cb7ad5b9355a9968ae5a218626d8c459cee896ec13c3",
+      "api_updated_at": "2026-12-31T11:12:12.05352",
+      "code": "KCS 10 10 20",
+      "derived_sha256": {
+        "catalogue": "5a72d667678a21ddf483b83e84afb5461c28996e282e9b692a8af0af383acb1b",
+        "keywords": "21a85b1c1fedd1136a8f74b5d3dc4d23137ed8e55da0f60a4234ec9d5bd900cb",
+        "references": "596fab0956953cfaee2aca8d2343c211695ad44bde8a08328ac4c15f807f17a6"
+      },
+      "effective_date": "2026-12-31",
+      "key": "2026-12-31-6127",
+      "keywords_extractor": "bareun-baropy-nouns-v1",
+      "latest_markdown_sha256": "f74b8e2dda0f0dedbe9eb9159b928603204d1b4d79cbedafca1a2b5272718b29",
+      "markdown_sha256": "f74b8e2dda0f0dedbe9eb9159b928603204d1b4d79cbedafca1a2b5272718b29",
+      "media": [],
+      "media_occurrences": 0,
+      "name": "자재관리",
+      "revision_date": "2026-12-31",
+      "ruleunit_count": 58,
+      "source_id": 6127,
+      "source_sha256": "47a504b4c6598cb4cba3ad47c5373e49398905ccb1e4ce676631a55bd4a4ce5a",
+      "source_url": "https://www.kcsc.re.kr/standardCode/viewer/KCS%2010%2010%2020:2026-12-31",
       "table_count": 0
     }
   ],

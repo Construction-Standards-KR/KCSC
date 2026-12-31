@@ -1,0 +1,34 @@
+{
+  "edges": [],
+  "references": [],
+  "revision": {
+    "book": "KCS102020",
+    "key": "2026-12-31-6134",
+    "revision_date": "2026-12-31",
+    "source_id": 6134
+  },
+  "schema": 1,
+  "unresolved": [
+    {
+      "end": null,
+      "expression": "(1)",
+      "is_range": false,
+      "kind": "section",
+      "reason": "target_not_found",
+      "source_code": "KCS102020_0106_03",
+      "start": {
+        "alpha": false,
+        "appendix": null,
+        "book": null,
+        "items": [
+          "01"
+        ],
+        "kind": "section",
+        "marker_family": "paren",
+        "number": "",
+        "sections": [],
+        "tagged": false
+      }
+    }
+  ]
+}
